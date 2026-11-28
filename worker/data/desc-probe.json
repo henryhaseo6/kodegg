@@ -9368,7 +9368,7 @@
   "audi": {
    "tulis": "Audi",
    "pertama": 1790456730584,
-   "terakhir": "2026-10-24"
+   "terakhir": "2026-11-28"
   },
   "autumn": {
    "tulis": "Autumn",
@@ -24652,6 +24652,11 @@
    "tulis": "FALLOWEEN",
    "pertama": 1794074760685,
    "terakhir": "2026-11-21"
+  },
+  "creepy": {
+   "tulis": "CREEPY",
+   "pertama": 1795903580359,
+   "terakhir": "2026-11-28"
   }
  },
  "dinosaur-simulator": {
@@ -56622,6 +56627,16 @@
   "ssjgod": {
    "tulis": "SSJGOD",
    "pertama": 1794103507828,
+   "terakhir": "2026-11-28"
+  },
+  "newera": {
+   "tulis": "NewEra",
+   "pertama": 1795903580359,
+   "terakhir": "2026-11-28"
+  },
+  "fruitawakening": {
+   "tulis": "FruitAwakening",
+   "pertama": 1795903580359,
    "terakhir": "2026-11-28"
   }
  },
