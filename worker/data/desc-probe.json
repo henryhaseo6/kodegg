@@ -10694,7 +10694,7 @@
   "hatchable": {
    "tulis": "Hatchable",
    "pertama": 1791659080123,
-   "terakhir": "2026-10-17"
+   "terakhir": "2026-11-28"
   },
   "hourly": {
    "tulis": "Hourly",
@@ -10866,6 +10866,31 @@
   "lasts": {
    "tulis": "lasts",
    "pertama": 1795208732628,
+   "terakhir": "2026-11-28"
+  },
+  "affected": {
+   "tulis": "affected",
+   "pertama": 1795896369553,
+   "terakhir": "2026-11-28"
+  },
+  "candycane": {
+   "tulis": "Candycane",
+   "pertama": 1795896369553,
+   "terakhir": "2026-11-28"
+  },
+  "spent": {
+   "tulis": "spent",
+   "pertama": 1795896369553,
+   "terakhir": "2026-11-28"
+  },
+  "giftshop": {
+   "tulis": "Giftshop",
+   "pertama": 1795896369553,
+   "terakhir": "2026-11-28"
+  },
+  "present": {
+   "tulis": "Present",
+   "pertama": 1795896369553,
    "terakhir": "2026-11-28"
   }
  },
@@ -96632,6 +96657,16 @@
   "immortalrealm": {
    "tulis": "IMMORTALREALM",
    "pertama": 1795277200599,
+   "terakhir": "2026-11-28"
+  },
+  "sectwars": {
+   "tulis": "SECTWARS",
+   "pertama": 1795896369553,
+   "terakhir": "2026-11-28"
+  },
+  "shards": {
+   "tulis": "Shards",
+   "pertama": 1795896369553,
    "terakhir": "2026-11-28"
   }
  },
