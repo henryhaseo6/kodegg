@@ -81792,7 +81792,7 @@
   "100xhatch": {
    "tulis": "100XHATCH",
    "pertama": 1795345576503,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-11-28",
    "sudahPunya": true
   },
   "x100": {
@@ -81808,6 +81808,16 @@
   "finalhalloween": {
    "tulis": "FINALHALLOWEEN",
    "pertama": 1795374369288,
+   "terakhir": "2026-11-28"
+  },
+  "rerun": {
+   "tulis": "RERUN",
+   "pertama": 1795907223918,
+   "terakhir": "2026-11-28"
+  },
+  "tomorrow": {
+   "tulis": "TOMORROW",
+   "pertama": 1795907223918,
    "terakhir": "2026-11-28"
   }
  },
