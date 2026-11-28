@@ -55878,7 +55878,7 @@
   "trials": {
    "tulis": "trials",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-10",
+   "terakhir": "2026-11-28",
    "awal": true
   },
   "realm": {
@@ -62816,6 +62816,16 @@
   "repotime": {
    "tulis": "REPOTIME",
    "pertama": 1795122478289,
+   "terakhir": "2026-11-28"
+  },
+  "serialized": {
+   "tulis": "Serialized",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
+  },
+  "rallyseason": {
+   "tulis": "RALLYSEASON",
+   "pertama": 1795878398135,
    "terakhir": "2026-11-28"
   }
  },
@@ -83245,7 +83255,7 @@
   "trials": {
    "tulis": "TRIALS",
    "pertama": 1791965085156,
-   "terakhir": "2026-11-10"
+   "terakhir": "2026-11-28"
   },
   "arbiter": {
    "tulis": "Arbiter",
@@ -91027,6 +91037,36 @@
    "tulis": "LABYRINTH",
    "pertama": 1795277200599,
    "terakhir": "2026-11-28"
+  },
+  "antares": {
+   "tulis": "Antares",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
+  },
+  "domain": {
+   "tulis": "Domain",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
+  },
+  "revived": {
+   "tulis": "revived",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
+  },
+  "phases": {
+   "tulis": "phases",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
+  },
+  "finalarise": {
+   "tulis": "FINALARISE",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
+  },
+  "finalmonarch": {
+   "tulis": "FINALMONARCH",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
   }
  },
  "wheelie-a-kukirin-escooter-simulator": {
@@ -91099,7 +91139,7 @@
   "trials": {
    "tulis": "trials",
    "pertama": 1793459147042,
-   "terakhir": "2026-11-10"
+   "terakhir": "2026-11-28"
   },
   "courses": {
    "tulis": "courses",
@@ -94822,6 +94862,16 @@
    "tulis": "Gaea",
    "pertama": 1795280772791,
    "terakhir": "2026-11-28"
+  },
+  "hercules": {
+   "tulis": "Hercules",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
+  },
+  "four-hit": {
+   "tulis": "four-hit",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
   }
  },
  "30-floors-up": {
@@ -96217,6 +96267,11 @@
    "tulis": "STARFALL",
    "pertama": 1794585928120,
    "terakhir": "2026-11-21"
+  },
+  "frostfall": {
+   "tulis": "FROSTFALL",
+   "pertama": 1795878398135,
+   "terakhir": "2026-11-28"
   }
  },
  "clover-adventure": {

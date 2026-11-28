@@ -734,9 +734,9 @@
   "nama": "Slayers 2"
  },
  "dream-car-collection": {
-  "at": 1793282576703,
+  "at": 1795878151532,
   "place": 76841016201110,
-  "kode": 9,
+  "kode": 22,
   "nama": "Dream Car Collection"
  },
  "blue-lock-farm": {
@@ -2523,12 +2523,6 @@
   "kode": 1,
   "nama": "Fur Infection Outbreak"
  },
- "taho": {
-  "at": 1795831388209,
-  "place": 96190085560355,
-  "kode": 35,
-  "nama": "TAHO!"
- },
  "sniper-bhop": {
   "at": 1795852965902,
   "place": 132574656992851,
@@ -2547,12 +2541,6 @@
   "kode": 5,
   "nama": "Boats Go BOOM"
  },
- "steal-a-balut": {
-  "at": 1795871009596,
-  "place": 90773083590844,
-  "kode": 15,
-  "nama": "Steal A Balut"
- },
  "arcane101": {
   "at": 1795871009596,
   "place": 109209384799809,
@@ -2564,5 +2552,11 @@
   "place": 116744559769479,
   "kode": 5,
   "nama": "Unfound"
+ },
+ "pixel-boxing": {
+  "at": 1795878151532,
+  "place": 121146239585289,
+  "kode": 4,
+  "nama": "Pixel Boxing"
  }
 }
