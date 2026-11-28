@@ -864,39 +864,39 @@
   "nama": "Pet Store Tycoon"
  },
  "chop-a-forest": {
-  "at": 1793278980201,
+  "at": 1795871009596,
   "place": 103363457515322,
-  "kode": 2,
+  "kode": 3,
   "nama": "Chop A Forest"
  },
  "pinkie-promise": {
-  "at": 1793278980201,
+  "at": 1795871009596,
   "place": 75815532269840,
-  "kode": 1,
+  "kode": 2,
   "nama": "PINKIE PROMISE"
  },
  "bey-rivals": {
-  "at": 1793278980201,
+  "at": 1795871009596,
   "place": 79726149410614,
-  "kode": 23,
+  "kode": 58,
   "nama": "Bey Rivals"
  },
  "1-shrink-worm-escape": {
-  "at": 1793278980201,
+  "at": 1795871009596,
   "place": 124917616810851,
   "kode": 1,
   "nama": "+1 Shrink Worm Escape"
  },
  "night-rider": {
-  "at": 1793278980201,
+  "at": 1795871009596,
   "place": 71335623205843,
-  "kode": 3,
+  "kode": 7,
   "nama": "Night Rider"
  },
  "steal-an-anime-pack": {
-  "at": 1793278980201,
+  "at": 1795871009596,
   "place": 133151378618377,
-  "kode": 2,
+  "kode": 18,
   "nama": "Steal an Anime Pack"
  },
  "urban-reload": {
@@ -2546,5 +2546,17 @@
   "place": 80364693006131,
   "kode": 5,
   "nama": "Boats Go BOOM"
+ },
+ "steal-a-balut": {
+  "at": 1795871009596,
+  "place": 90773083590844,
+  "kode": 15,
+  "nama": "Steal A Balut"
+ },
+ "arcane101": {
+  "at": 1795871009596,
+  "place": 109209384799809,
+  "kode": 5,
+  "nama": "Arcane101"
  }
 }
