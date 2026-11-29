@@ -3936,7 +3936,7 @@
   "seas": {
    "tulis": "seas",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-11-29",
    "awal": true
   },
   "fisch": {
@@ -42687,7 +42687,7 @@
   "requests": {
    "tulis": "requests",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-24",
+   "terakhir": "2026-11-29",
    "awal": true
   },
   "surveys": {
@@ -53159,7 +53159,7 @@
   "requests": {
    "tulis": "requests",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-24",
+   "terakhir": "2026-11-29",
    "awal": true
   },
   "linked": {
@@ -66299,7 +66299,7 @@
   "seas": {
    "tulis": "SEAS",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-11-29"
   },
   "docks": {
    "tulis": "docks",
@@ -81783,6 +81783,46 @@
   "ahoy": {
    "tulis": "AHOY",
    "pertama": 1795381599925,
+   "terakhir": "2026-11-29"
+  },
+  "lantern": {
+   "tulis": "Lantern",
+   "pertama": 1795986442553,
+   "terakhir": "2026-11-29"
+  },
+  "north": {
+   "tulis": "north",
+   "pertama": 1795986442553,
+   "terakhir": "2026-11-29"
+  },
+  "voyages": {
+   "tulis": "Voyages",
+   "pertama": 1795986442553,
+   "terakhir": "2026-11-29"
+  },
+  "uncharted": {
+   "tulis": "Uncharted",
+   "pertama": 1795986442553,
+   "terakhir": "2026-11-29"
+  },
+  "sloop": {
+   "tulis": "Sloop",
+   "pertama": 1795986442553,
+   "terakhir": "2026-11-29"
+  },
+  "serpent": {
+   "tulis": "Serpent",
+   "pertama": 1795986442553,
+   "terakhir": "2026-11-29"
+  },
+  "navigator": {
+   "tulis": "Navigator",
+   "pertama": 1795986442553,
+   "terakhir": "2026-11-29"
+  },
+  "setsail": {
+   "tulis": "SETSAIL",
+   "pertama": 1795986442553,
    "terakhir": "2026-11-29"
   }
  },
@@ -99527,7 +99567,7 @@
   "seas": {
    "tulis": "SEAS",
    "pertama": 1795140446040,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-11-29"
   },
   "dawn": {
    "tulis": "DAWN",
@@ -102871,6 +102911,11 @@
   "itsyu": {
    "tulis": "itsyu",
    "pertama": 1795525716076,
+   "terakhir": "2026-11-29"
+  },
+  "requests": {
+   "tulis": "requests",
+   "pertama": 1795986442553,
    "terakhir": "2026-11-29"
   }
  },
