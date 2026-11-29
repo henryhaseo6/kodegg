@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-11-29T09:03:11.309Z",
+  "updatedAt": "2026-11-29T10:02:58.773Z",
   "counts": {
-    "active": 87,
+    "active": 86,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Dragonfire Mirage W-Engine Showcase",
+        "id": "Dragonfire Mirage W-Engine Showcase"
+      },
+      "excerpt": {
+        "en": "The \"Dragonfire Mirage\" Signal Search event is about to begin! After the Version 3.4 update – 2027/01/12 14:59 (server time), reception rate for the limited S-Rank W-Engine Dragonf",
+        "id": "The \"Dragonfire Mirage\" Signal Search event is about to begin! After the Version 3.4 update – 2027/01/12 14:59 (server time), reception rate for the limited S-Rank W-Engine Dragonf"
+      },
+      "image": "https://vod-static.hoyolab.com/4/2026-11-29/transcoded/142126555012716023808_captions.0000000.jpg",
+      "url": "https://www.hoyolab.com/article/47599780",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-29T10:00:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -276,22 +292,6 @@
       "url": "https://www.hoyolab.com/article/47570417",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-26T10:00:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Agent Mechanics Intro | Sunbringer",
-        "id": "Pengenalan Mekanisme Agen | Sunbringer"
-      },
-      "excerpt": {
-        "en": "The update is almost complete... Combat-related information for Sunbringer has been recorded in the database. Key content analysis complete. Please take a look. \"The name Sunbringe",
-        "id": "Update akan segera selesai... Informasi terkait pertarungan dari Agen Sunbringer telah dicatat di database. Analisis informasi krusial telah selesai. Silakan diperiksa! \"Nama Sunbr"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/0/d15048af52ab07b6909444a0e379d1b5_1285001460561939160.jpeg",
-      "url": "https://www.hoyolab.com/article/47568244",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-26T04:30:07.000Z"
     },
     {
       "game": "tot",
@@ -1380,7 +1380,9 @@
       "url": "https://www.hoyolab.com/article/47252072",
       "source": "HoYoLAB",
       "publishedAt": "2026-10-30T12:20:07.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -1395,10 +1397,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/29/49075542ff416eadedc0d8684264faec_2781613162207541616.jpg",
       "url": "https://www.hoyolab.com/article/47250718",
       "source": "HoYoLAB",
-      "publishedAt": "2026-10-30T10:00:05.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-10-30T10:00:05.000Z",
+      "archivedAt": "2026-11-29T10:02:58.773Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -4781,23 +4782,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-06-25T03:00:04.000Z",
       "archivedAt": "2026-07-25T03:00:38.144Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Assemble! Mock Exam Comeback Plan\" Event Details",
-        "id": "\"Berkumpul! Rencana Kebangkitan Simulasi Ujian\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration 2026/06/26 10:00 (server time) – 2026/07/27 03:59 (server time) Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate ",
-        "id": "[Waktu Event] 2026/06/26 10:00 (waktu server) - 2026/07/27 03:59 (waktu server) [Syarat Partisipasi] Proxy dapat berpartisipasi setelah mencapai Inter-Knot Lv. 20 dan menyelesaikan"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/06/29/76d54a4947976207f283534b92052778_2461365999062500688.png",
-      "url": "https://www.hoyolab.com/article/45582273",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-06-24T04:00:05.000Z",
-      "archivedAt": "2026-07-24T04:00:51.662Z"
     }
   ]
 }
