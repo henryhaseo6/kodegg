@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T12:02:53.564Z",
+  "updatedAt": "2026-11-29T12:23:37.477Z",
   "counts": {
-    "active": 86,
+    "active": 85,
     "archived": 200
   },
   "articles": [
@@ -1364,7 +1364,9 @@
       "url": "https://www.hoyolab.com/article/47252509",
       "source": "HoYoLAB",
       "publishedAt": "2026-10-30T12:45:07.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -1379,10 +1381,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/30/09d22b6552bf3f58ab9c4aaba917fc94_172118495244651005.png",
       "url": "https://www.hoyolab.com/article/47252072",
       "source": "HoYoLAB",
-      "publishedAt": "2026-10-30T12:20:07.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-10-30T12:20:07.000Z",
+      "archivedAt": "2026-11-29T12:23:37.477Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -4765,23 +4766,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-06-25T08:00:05.000Z",
       "archivedAt": "2026-07-25T08:01:56.726Z"
-    },
-    {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v8.9 \"Lives Flourish Where Feathers Fall\" Update Announcement",
-        "id": "Pengumuman Update v8.9 Gugurnya Bulu, Mekarnya Kehidupan"
-      },
-      "excerpt": {
-        "en": "\"As long as I am here, life's final chapter won't be written so carelessly.\" Welcome to v8.9: Lives Flourish Where Feathers Fall (JUN 25 ~ AUG 20)! Update Content ★ New S-rank SD-t",
-        "id": "\"Selama aku masih ada, titik akhir kehidupan ini tidak akan ditentukan begitu saja.\" Selamat datang di v8.9 Gugurnya Bulu, Mekarnya Kehidupan (25 Juni - 20 Agustus)! Konten Baru ★ "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/06/23/4a9932e8ad4c03a16230a9623dffeed6_2658526829560304296.png",
-      "url": "https://www.hoyolab.com/article/45593871",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-06-25T03:00:04.000Z",
-      "archivedAt": "2026-07-25T03:00:38.144Z"
     }
   ]
 }

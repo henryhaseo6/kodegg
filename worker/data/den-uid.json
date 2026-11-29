@@ -2481,12 +2481,6 @@
   "kode": 1,
   "nama": "Anime Champions X"
  },
- "arcane101": {
-  "at": 1795871009596,
-  "place": 109209384799809,
-  "kode": 5,
-  "nama": "Arcane101"
- },
  "paper-to-plane": {
   "at": 1795910547367,
   "place": 132583639194663,
@@ -2534,5 +2528,17 @@
   "place": 80693163245976,
   "kode": 1,
   "nama": "+1 Blow Bubbles"
+ },
+ "1-muay-thai-evolution": {
+  "at": 1795955022267,
+  "place": 133081981709881,
+  "kode": 2,
+  "nama": "+1 Muay Thai Evolution"
+ },
+ "boats-go-boom": {
+  "at": 1795955022267,
+  "place": 80364693006131,
+  "kode": 5,
+  "nama": "Boats Go BOOM"
  }
 }
