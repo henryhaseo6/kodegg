@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-11-29T04:03:09.949Z",
+  "updatedAt": "2026-11-29T05:02:38.961Z",
   "counts": {
     "active": 87,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Ridu Renovation Talk Vol. 16 | Return to Ridu",
+        "id": "Bincang-bincang Renovasi Ridu Vol. 16 丨 Kembali ke Ridu"
+      },
+      "excerpt": {
+        "en": "Hey, Proxies! This time, we're bringing you a special Return to Ridu edition, packed with tons of upgrade and experience optimization content, plus a massive haul of rewards for re",
+        "id": "Halo, Proxy! Kali ini kami akan memperkenalkan edisi spesial Kembali ke Ridu, yang mencakup berbagai konten pengembangan dan peningkatan pengalaman bermain, serta berbagai bonus ke"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/3a7befeef3e5ddeb007a86c0fe8fdba8_3194860945953352298.gif",
+      "url": "https://www.hoyolab.com/article/47597511",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-29T05:00:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Final Battle Before Dawn | Resources Sharing",
+        "id": "Pertarungan Penentuan Menjelang Fajar | Bagi-bagi Materi"
+      },
+      "excerpt": {
+        "en": "\"Pfft, I told you! The Proxy would totally guess it!\" \"That's amazing!\" \"...Your conclusion is flawless. Such insight deserves commendation.\" Stickers and wallpapers from the \"The ",
+        "id": "\"Heh, sudah kuduga! Proxy pasti bisa menebaknya!\" \"Kamu memang hebat!\" \"...Kesimpulan yang tepat. Pengamatanmu yang tajam layak diapresiasi.\" Stiker dan wallpaper event \"Pertarunga"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/fca8a03cd86ca71a09ae590023d280b7_2112037569351776338.png",
+      "url": "https://www.hoyolab.com/article/47597306",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-29T04:30:05.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -262,22 +294,6 @@
       "publishedAt": "2026-11-26T04:30:07.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Random Play | Holographic Trial - Sunbringer & Robin",
-        "id": "Random Play | Holographic Trial - Sunbringer & Robin"
-      },
-      "excerpt": {
-        "en": "\"The lighthouse still stands, because we have stood shoulder to shoulder.\" \"Don't fear the dark... We'll sing through it together.\" *In development. Not representative of the post-",
-        "id": "\"The lighthouse still stands, because we have stood shoulder to shoulder.\" \"Don't fear the dark... We'll sing through it together.\" *In development. Not representative of the post-"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-11-26/transcoded/142125529193524744192_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47568017",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-26T04:00:01.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -308,22 +324,6 @@
       "url": "https://www.hoyolab.com/article/47559323",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T06:00:08.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Unarchived Agent Footage | Sunbringers",
-        "id": "Video Agen Non-Arsip: Sunbringer"
-      },
-      "excerpt": {
-        "en": "\"Don't worry, I'll handle everything.\" \"'We'll' handle everything~\"",
-        "id": "\"Jangan khawatir, aku akan mengatasi semuanya.\" \"Bukan 'aku', tapi 'kita'!\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/0/9a2c599d02a90970c1264fc5a8899554_3157997922937305081.jpeg",
-      "url": "https://www.hoyolab.com/article/47558871",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T05:00:08.000Z"
     },
     {
       "game": "hsr",
