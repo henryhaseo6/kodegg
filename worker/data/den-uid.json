@@ -1219,12 +1219,6 @@
   "at": 1794704568321,
   "gagal": true
  },
- "1-mech-evolution": {
-  "at": 1794963743535,
-  "place": 132452392091065,
-  "kode": 3,
-  "nama": "+1 Mech Evolution"
- },
  "barber-simulator": {
   "at": 1794963743535,
   "place": 134026357772960,
@@ -2471,12 +2465,6 @@
   "kode": 1,
   "nama": "Anime Champions X"
  },
- "paper-to-plane": {
-  "at": 1795910547367,
-  "place": 132583639194663,
-  "kode": 8,
-  "nama": "Paper To Plane"
- },
  "mangingisda": {
   "at": 1795914170911,
   "place": 83672252722635,
@@ -2531,10 +2519,22 @@
   "kode": 5,
   "nama": "Unfound"
  },
- "pixel-boxing": {
-  "at": 1795968166810,
-  "place": 121146239585289,
-  "kode": 4,
-  "nama": "Pixel Boxing"
+ "moto-empire": {
+  "at": 1795971812326,
+  "place": 81225487834060,
+  "kode": 10,
+  "nama": "Moto Empire"
+ },
+ "ragdoll-mma": {
+  "at": 1795971812326,
+  "place": 76205942520539,
+  "kode": 2,
+  "nama": "Ragdoll MMA"
+ },
+ "ultimate-dodgeball": {
+  "at": 1795971812326,
+  "place": 11106338443,
+  "kode": 1,
+  "nama": "Ultimate Dodgeball"
  }
 }
