@@ -1,145 +1,10 @@
 {
-  "updatedAt": "2026-11-29T19:03:10.726Z",
+  "updatedAt": "2026-11-29T20:02:46.374Z",
   "counts": {
-    "active": 51,
+    "active": 46,
     "archived": 200
   },
   "events": [
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "\"Data Bounty: Combat Simulation\" Event Details",
-        "id": "\"Bounty Data: Simulasi Pertempuran\" | Penjelasan Event"
-      },
-      "subtitle": {
-        "en": "\"Data Bounty: Combat Simulation\" Event Details",
-        "id": "\"Bounty Data: Simulasi Pertempuran\" | Penjelasan Event"
-      },
-      "desc": {
-        "en": "Event Duration 2026/11/25 04:00 (server time) – 2026/11/30 03:59 (server time) Requirements Unlock Combat Simulation in Main Story Chapter 1 \"Cat's Lost & Found\" Event Details • During the \"Data Bounty: Combat Simulation\" event, Proxies can enter Combat Simulation, select any enemy card, and successfully complete challenges to obtain double rewards! • During the event, 5 enemy cards will be buffed each day. Buffs will be reset each day at 04:00 (server time).",
-        "id": "[Waktu Event] 2026/11/25 04:00 (waktu server) - 2026/11/30 03:59 (waktu server) [Syarat Partisipasi] Buka \"Ruang Simulasi Pertempuran\" di Cerita Utama Chapter 1 \"Di Balik Harta si Kucing\". [Penjelasan Event] • Selama event \"Bounty Data: Simulasi Pertempuran\" berlangsung, Proxy dapat memilih Kartu Monster mana pun melalui \"Ruang Simulasi Pertempuran\", menyelesaikan tantangan, dan mendapatkan hadiah dengan jumlah dobel! • Selama event berlangsung, Proxy dapat memberikan buff untuk 5 Kartu Monster setiap hari. Efek buff akan direset pada jam 04:00 (waktu server) setiap hari."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/8b1808e30e9ee5e820e165b9605c49b5_5990213197090078061_transformed.jpg",
-      "startsAt": "2026-11-23T04:00:00.000Z",
-      "endsAt": "2026-11-29T19:59:00.000Z",
-      "postedAt": "2026-11-23T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "\"Repair! Drifting Art\" Event Details",
-        "id": "\"Perbaiki! Lukisan Terapung\" | Penjelasan Event"
-      },
-      "subtitle": {
-        "en": "\"Repair! Drifting Art\" Event Details",
-        "id": "\"Perbaiki! Lukisan Terapung\" | Penjelasan Event"
-      },
-      "desc": {
-        "en": "Event Duration 2026/11/16 10:00 (server time) – 2026/11/30 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • During the event, Proxies can head to Booastrum and talk with the Drifting Art Launcherboo to repair the art collection and complete puzzles. • There are a total of 5 sets of puzzles, and they will unlock one after the other at specified times. • Complete the event puzzles to obtain Polychromes, Boopons, and upgrade materials as rewards.",
-        "id": "[Waktu Event] 2026/11/16 10:00 (waktu server) - 2026/11/30 03:59 (waktu server) [Hadiah Event] [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission. [Penjelasan Event] • Selama event berlangsung, Proxy dapat pergi ke Booastrum dan berbicara dengan Launcherboo 'Lukisan Terapung' untuk memperbaiki buku gambar yang hanyut dan menyelesaikan gameplay puzzle. • Terdapat 5 set puzzle pada event. Setiap set puzzle akan terbuka secara berurutan pada waktu yang ditentukan. • Selesaikan event puzzle untuk mendapatkan Polychrome, Boopon, dan berbagai hadiah material pengembangan."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/06/38f18365b0860fe3068b1d4e7279bf9a_2800978738502432550_transformed.jpg",
-      "startsAt": "2026-11-13T04:00:00.000Z",
-      "endsAt": "2026-11-29T19:59:00.000Z",
-      "postedAt": "2026-11-13T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "\"Trails of the Hobbling Crow\" Event Details",
-        "id": "\"Jejak si Gagak Pincang\" | Penjelasan Event"
-      },
-      "subtitle": {
-        "en": "\"Trails of the Hobbling Crow\" Event Details",
-        "id": "\"Jejak si Gagak Pincang\" | Penjelasan Event"
-      },
-      "desc": {
-        "en": "Event Duration 2026/11/11 10:00 (server time) – 2026/11/30 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Gameplay Details • During the event, Proxies will once again act as temporary detective assistants for The Hobbling Crow Detective Agency to investigate a poisoning case and the strange events behind it. • The event includes 5 commission incidents: \"Poison Before Sleep,\" \"Crow's Footprints,\" \"The Nonexistent Server,\" \"Scarecrow and Crow,\" and \"Shadows in the Cup.\" Complete the previous commission incident and reach the specified time to unlock the next one. • Complete the event commissions to obtain Tuning Calibrator, Polychromes, and various upgrade materials as rewards.",
-        "id": "[Waktu Event] 2026/11/11 10:00 (waktu server) - 2026/11/30 03:59 (waktu server) [Hadiah Event] [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission. [Penjelasan Gameplay] • Selama event berlangsung, Proxy akan kembali mengemban tanggung jawab sebagai Asisten Detektif Sementara di Biro Detektif Si Gagak Pincang dan menyelidiki serangkaian peristiwa aneh yang bermula dari kasus peracunan. • Event mencakup 5 kontrak insiden: \"Racun Sebelum Tidur\", \"Jejak sang Gagak\", \"Pelayan yang Tak Pernah Ada\", \"Orang-orangan Sawah dan Gagak\", dan \"Bayangan dalam Cangkir\". Kontrak insiden berikutnya akan terbuka setelah menyelesaikan kontrak insiden sebelumnya dan mencapai waktu yang ditentukan. • Selesaikan Kontrak Event untuk mendapatkan Tuning Calibrator, Polychrome dan berbagai hadiah material pengembangan."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/06/40ab1673a65094220ed9c3e1da82202d_1647191806937138590_transformed.png",
-      "startsAt": "2026-11-09T06:15:00.000Z",
-      "endsAt": "2026-11-29T19:59:00.000Z",
-      "postedAt": "2026-11-09T06:15:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"Stress Block Smashing Project\" Event: Digging Challenge",
-        "id": "Event \"Rencana Penghancuran Balok Tekanan\": Tantangan Menggali"
-      },
-      "subtitle": {
-        "en": "Stress Block Smashing Project",
-        "id": "Rencana Penghancuran Balok Tekanan"
-      },
-      "desc": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 2026/11/20 10:00 – 2026/11/30 03:59 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※Complete Archon Quests Chapter VII: Act VI \"A Yesterday Sent From Beyond\" and Story Quest \"Tapirus Somniator Chapter: Act I\" first to get the best experience from this event. 〓Event Details〓 ● During the event, Travelers need to operate the \"Diggytron\" to dig up various blocks within the area. ● Dig up blocks to earn score. Once your score reaches specified thresholds, you can claim the corresponding rewards. ● There are a total of 5 stages and a new stage will be unlocked each day for the first 5 days of the event.",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 2026/11/20 10:00 - 2026/11/30 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※Selesaikan Quest Archon Chapter VII:Bag . V I \"Hari Kemarin dari Seberang Sana\" dan Quest Story \"Chapter Tapirus Somniator Bag. I\" terlebih dahulu untuk pengalaman bermain yang lebih baik. 〓 Penjelasan Event 〓 ● Dalam event ini, Traveler perlu mengoperasikan \"Diggytron\" untuk menggali berbagai blok di area permainan. ● Menggali blok akan memberikan skor yang sesuai. Jika skor permainan mencapai target yang ditentukan, pemain akan mendapatkan hadiah yang sesuai. ● Dalam 5 hari pertama setelah event dimulai, satu stage baru akan terbuka setiap harinya dengan total 5 stage."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/26e63efacb631860bb8d404707efe35e_390885997757580082_transformed.png",
-      "startsAt": "2026-11-18T04:00:00.000Z",
-      "endsAt": "2026-11-29T19:59:59.000Z",
-      "postedAt": "2026-11-18T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47482557"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "Version 3.3 New Eridu City Fund Details",
-        "id": "Penjelasan Dana Kota New Eridu V3.3"
-      },
-      "subtitle": {
-        "en": "Version 3.3 New Eridu City Fund Details",
-        "id": "Penjelasan Dana Kota New Eridu V3.3"
-      },
-      "desc": {
-        "en": "Dear Proxies, During this event, you can earn generous rewards by raising your City Fund Level in New Eridu City Fund. Unlock the Growth Plan to instantly receive Polychrome ×680 and the exclusive avatar Trick or Treat! . Unlock the Premium Plan to get additional instant rewards including Polychrome ×208, menu decoration set, W-Engine Microcontroller Unit, Resonating Core, and Ether Batteries! After unlocking the Growth Plan or Premium Plan, you can earn exclusive rewards by raising your City Fund Level, including the exclusive namecard Horror Tale: Childhood Edition , W-Engine Microcontroller Unit, Resonating Core, Hamster Cage Pass, and upgrade materials! You can also choose your desired type of upgrade materials to be obtained. Event Duration After the Version 3.3 update – 2026/11/30 03:59 (server time) ※ Purchasing of the Growth Plan, Premium Plan, and Plan Upgrade for the current event will close on 2026/11/30 02:59 (server time) . After purchasing is closed, Proxies may still complete Expansion Tasks and claim rewards. Please pay attention to purchase availability times and the event duration. Requirements Unlock Combat Simulation in Main Story Chapter 1 \"Cat's Lost & Found\" Event Details • At the start of each season of the New Eridu City Fund, the Basic Plan is automatically unlocked. Proxies can complete Expansion Tasks for experience and increase their Fund Level to obtain more rewards. • Proxies who have already unlocked the Growth Plan can purchase the Plan Upgrade to upgrade to the Premium Plan. • The New Eridu City Fund rewards will also include a new W-Engine suited for Armorer Agents. After unlocking the Growth Plan or Premium Plan, reaching City Fund Level Lv. 30, and claiming the Great Builder's Certificate, Proxies can choose one from 7 W-Engines, including the A-Rank W-Engine Bloodmarrow Coffer . The Great Builder's Certificate is a time-limited reward for the current City Fund period and will not be retained for the next New Eridu City fund period. It will expire automatically if not used within the time limit. • Please see New Eridu City Fund in-game for more details.",
-        "id": "Dear Proxy: Selama event berlangsung, Proxy bisa mendapatkan hadiah berlimpah dengan cara meningkatkan Level Dana Kota di Dana Kota New Eridu! Buka \"Rencana Ekspansi\" dan langsung dapatkan Polychrome ×680 dan Avatar Eksklusif \"Trick or Treat!\" . Buka \"Rencana Premium\" untuk langsung mendapatkan hadiah tambahan berupa Polychrome ×208, \"Dekorasi\", W-Engine Microcontroller Unit, Resonating Core, dan Ether Battery! Setelah membuka Rencana Ekspansi atau Rencana Premium, kamu juga bisa mendapatkan Kartu Nama Eksklusif \"Legenda Horor: Versi Anak-anak\" , W-Engine Microcontroller Unit, Resonating Core, Hamster Cage Pass, material pengembangan, dan hadiah lainnya dengan meningkatkan Level Dana Kota! Untuk material pengembangan, Proxy dapat memilih jenis material yang ingin didapatkan. [Waktu Event] Setelah update V3.3 - 2026/11/30 03:59 (waktu server) ※ 2026/11/30 02:59 (waktu server) adalah batas waktu untuk membeli Rencana Ekspansi, Rencana Premium, dan Peningkatan Level. Namun, setelah batas waktu berakhir, Proxy masih bisa menyelesaikan Misi Ekspansi dan mengambil hadiahnya. Mohon perhatikan waktu pembelian dan durasi event. [Syarat Partisipasi] Buka \"Ruang Simulasi Pertempuran\" di Cerita Utama Chapter 1 \"Di Balik Harta si Kucing\" [Penjelasan Event] • Saat periode Dana Kota New Eridu dimulai, Rencana Dasar akan terbuka secara otomatis. Proxy dapat menyelesaikan Misi Ekspansi untuk mendapatkan EXP Dana Kota dan meningkatkan Level Dana Kota agar bisa mendapatkan lebih banyak hadiah. • Proxy yang sudah membuka Rencana Ekspansi bisa membeli Peningkatan Level untuk meningkatkan Rencana Dasar ke Rencana Premium. • Hadiah \"Dana Kota New Eridu\" juga akan menambahkan W-Engine yang cocok untuk Agen Armorer . Setelah membuka \"Rencana Ekspansi\" atau \"Rencana Premium\", meningkatkan Level Dana Kota ke Lv. 30, kamu dapat memilih 1 dari 7 W-Engine termasuk W-Engine Tier-A \"Bloodmarrow Coffer\" setelah mengambil \"Great Builder's Certificate\". Great Builder's Certificate merupakan hadiah terbatas periode saat ini dan tidak akan diteruskan ke Dana Kota New Eridu periode berikutnya. Item ini akan hangus jika tidak digunakan sebelum periode berakhir. • Untuk detail lainnya, silakan merujuk pada Dana Kota New Eridu dalam game."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/16/59c6b893e22bc1177935746ce486a306_6749114708394249211_transformed.png",
-      "startsAt": "2026-10-20T06:00:00.000Z",
-      "endsAt": "2026-11-29T19:59:59.000Z",
-      "postedAt": "2026-10-20T06:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
-    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -1354,6 +1219,31 @@
     }
   ],
   "archive": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "\"Stress Block Smashing Project\" Event: Digging Challenge",
+        "id": "Event \"Rencana Penghancuran Balok Tekanan\": Tantangan Menggali"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 2026/11/20 10:00 – 2026/11/30 03:59 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※Complete Archon Quests Chapter VII: Act VI \"A Yesterday ",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 2026/11/20 10:00 - 2026/11/30 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※Selesaikan Quest Archon Chapter VII:Bag. "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/16/26e63efacb631860bb8d404707efe35e_4438943964407842424.png",
+      "startsAt": "2026-11-20T02:00:00.000Z",
+      "endsAt": "2026-11-29T19:59:00.000Z",
+      "postedAt": "2026-11-18T04:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47482557",
+      "archivedAt": "2026-11-29T20:02:46.374Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -6554,31 +6444,6 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/45747564",
-      "archivedAt": "2026-07-17T10:14:30.147Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "En-Nah Gang Initiation Trial",
-        "id": "Ujian Masuk Geng Ehn-Nah"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Dear Proxies, The En-Nah Gang is urgently recruiting! Head over to the official Discord Server now, complete the trials, and earn your spot as a proud En-Nah Gang member for a chance to win epic prizes! ▼ How to Participate",
-        "id": "Dear Proxy: Geng Ehn-Nah sedang membuka rekrutmen! Kunjungi Server Discord resmi sekarang untuk menyelesaikan ujian, dan jadilah anggota Geng Ehn-Nah yang terhormat, serta kesempatan memenangkan hadiah! ▼ Cara Partisipasi"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/06/25/0/4acfe8b62c33a12039989cc7ff36cfe0_1159736506136012457.jpeg",
-      "startsAt": "2026-06-26T11:00:00.000Z",
-      "endsAt": "2026-07-10T15:59:59.000Z",
-      "postedAt": "2026-06-26T11:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/45612985",
       "archivedAt": "2026-07-17T10:14:30.147Z"
     }
   ]
