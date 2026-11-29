@@ -2249,12 +2249,6 @@
   "kode": 1,
   "nama": "Wake Up An Animal"
  },
- "bikelife-italy": {
-  "at": 1795698905854,
-  "place": 74999022860770,
-  "kode": 1,
-  "nama": "Bikelife Italy"
- },
  "animal-hospital-anomaly": {
   "at": 1795698905854,
   "gagal": true
@@ -2483,12 +2477,6 @@
   "kode": 8,
   "nama": "Paper To Plane"
  },
- "fur-infection-outbreak": {
-  "at": 1795914170911,
-  "place": 120550559221143,
-  "kode": 1,
-  "nama": "Fur Infection Outbreak"
- },
  "mangingisda": {
   "at": 1795914170911,
   "place": 83672252722635,
@@ -2531,10 +2519,22 @@
   "kode": 5,
   "nama": "Boats Go BOOM"
  },
- "moto-empire": {
-  "at": 1795964567109,
-  "place": 81225487834060,
-  "kode": 10,
-  "nama": "Moto Empire"
+ "multiversal-piece": {
+  "at": 1795968166810,
+  "place": 95893349603648,
+  "kode": 5,
+  "nama": "Multiversal Piece"
+ },
+ "unfound": {
+  "at": 1795968166810,
+  "place": 116744559769479,
+  "kode": 5,
+  "nama": "Unfound"
+ },
+ "pixel-boxing": {
+  "at": 1795968166810,
+  "place": 121146239585289,
+  "kode": 4,
+  "nama": "Pixel Boxing"
  }
 }
