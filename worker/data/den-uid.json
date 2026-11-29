@@ -1823,12 +1823,6 @@
   "kode": 2,
   "nama": "Throw Food For Baddies"
  },
- "build-to-space": {
-  "at": 1795179786426,
-  "place": 76453946861871,
-  "kode": 3,
-  "nama": "Build to Space"
- },
  "1-anime-speed": {
   "at": 1795179786426,
   "place": 73633929910601,
@@ -2506,5 +2500,17 @@
   "place": 11106338443,
   "kode": 1,
   "nama": "Ultimate Dodgeball"
+ },
+ "passport-plz": {
+  "at": 1795993401202,
+  "place": 81260950969822,
+  "kode": 2,
+  "nama": "passport plz"
+ },
+ "boats-go-boom": {
+  "at": 1795993401202,
+  "place": 80364693006131,
+  "kode": 5,
+  "nama": "Boats Go BOOM"
  }
 }
