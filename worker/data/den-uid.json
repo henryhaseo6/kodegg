@@ -900,25 +900,27 @@
   "nama": "Steal an Anime Pack"
  },
  "urban-reload": {
-  "at": 1793365318169,
-  "gagal": true
+  "at": 1795957377052,
+  "place": 84448037861644,
+  "kode": 7,
+  "nama": "Urban Reload"
  },
  "ragdoll-playground": {
-  "at": 1793365318169,
+  "at": 1795957377052,
   "place": 106521346673466,
-  "kode": 3,
+  "kode": 5,
   "nama": "Ragdoll Playground"
  },
  "depth-incremental": {
-  "at": 1793365318169,
+  "at": 1795957377052,
   "place": 119101118479978,
   "kode": 1,
   "nama": "Depth Incremental"
  },
  "world-of-nukes": {
-  "at": 1793365318169,
+  "at": 1795957377052,
   "place": 139707731553337,
-  "kode": 1,
+  "kode": 4,
   "nama": "World of Nukes"
  },
  "practical-basketball": {
@@ -2535,10 +2537,22 @@
   "kode": 2,
   "nama": "+1 Muay Thai Evolution"
  },
- "boats-go-boom": {
-  "at": 1795955022267,
-  "place": 80364693006131,
+ "karinderya": {
+  "at": 1795957377052,
+  "place": 116497287371701,
+  "kode": 25,
+  "nama": "Karinderya!"
+ },
+ "moto-empire": {
+  "at": 1795957377052,
+  "place": 81225487834060,
+  "kode": 10,
+  "nama": "Moto Empire"
+ },
+ "arcane101": {
+  "at": 1795957377052,
+  "place": 109209384799809,
   "kode": 5,
-  "nama": "Boats Go BOOM"
+  "nama": "Arcane101"
  }
 }

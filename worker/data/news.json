@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T12:23:37.477Z",
+  "updatedAt": "2026-11-29T13:02:54.546Z",
   "counts": {
-    "active": 85,
+    "active": 83,
     "archived": 200
   },
   "articles": [
@@ -326,22 +326,6 @@
       "publishedAt": "2026-11-25T06:00:08.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
-        "id": "\"Galeri Pom-Pom | Kini, Sematkan Tawa pada Seluruh Bintang (I)\""
-      },
-      "excerpt": {
-        "en": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
-        "id": "\"Setelah hari ini, seluruh galaksi akan tahu bahwa di balik Astral Express terdapat dua dewa yang kembali bergandengan tangan dan memulai perjalanannya.\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
-      "url": "https://www.hoyolab.com/article/47558482",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -354,6 +338,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
       "url": "https://www.hoyolab.com/article/47558483",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-25T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
+        "id": "\"Galeri Pom-Pom | Kini, Sematkan Tawa pada Seluruh Bintang (I)\""
+      },
+      "excerpt": {
+        "en": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
+        "id": "\"Setelah hari ini, seluruh galaksi akan tahu bahwa di balik Astral Express terdapat dua dewa yang kembali bergandengan tangan dan memulai perjalanannya.\""
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
+      "url": "https://www.hoyolab.com/article/47558482",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },
@@ -1332,7 +1332,9 @@
       "url": "https://www.hoyolab.com/article/47271288",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-01T03:00:05.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -1347,7 +1349,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/30/0b3e7a986a821b4e34e9875ba053239a_2747945596507353206.png",
       "url": "https://www.hoyolab.com/article/47252649",
       "source": "HoYoLAB",
-      "publishedAt": "2026-10-30T12:55:04.000Z"
+      "publishedAt": "2026-10-30T12:55:04.000Z",
+      "archivedAt": "2026-11-29T13:02:54.546Z"
     },
     {
       "game": "hsr",
@@ -1363,10 +1366,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/29/89bb5e1b0033f7915090bfe1c8e9cea5_8205611972943861976.png",
       "url": "https://www.hoyolab.com/article/47252509",
       "source": "HoYoLAB",
-      "publishedAt": "2026-10-30T12:45:07.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-10-30T12:45:07.000Z",
+      "archivedAt": "2026-11-29T13:02:54.546Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -4732,40 +4734,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-06-26T06:50:47.000Z",
       "archivedAt": "2026-07-26T07:02:20.631Z"
-    },
-    {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "Limited-time Twitch Drops available! Watch Honkai Impact 3rd live streams and claim up to 120 Crystals!",
-        "id": "Twitch Drops waktu terbatas hadir! Tonton live stream konten Honkai Impact 3 dan dapatkan hingga 120 Crystal!"
-      },
-      "excerpt": {
-        "en": "Tune in to Twitch live streams with drops and watch for a specific amount of time to claim fabulous in-game rewards! >>https://hoyo.link/sKebfrCFo Time: 18:00, JUN 25 ~ 18:00, JUL ",
-        "id": "Tonton live stream Twitch dengan drops dan tonton selama waktu tertentu untuk mendapatkan banyak hadiah dalam game! >>https://hoyo.link/sKebfrCFo Waktu Event: 25 Juni 17:00 - 23 Ju"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/06/22/6ec5a2495400ae3f2e7a078b2eaeeb8e_9018704377289144567.png",
-      "url": "https://www.hoyolab.com/article/45597399",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-06-25T10:30:05.000Z",
-      "archivedAt": "2026-07-25T11:01:26.810Z"
-    },
-    {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "★ Wings of Panacea Tutorial Video ★ Honkai Impact 3rd",
-        "id": "★ Video Panduan Wings of Panacea ★ — Honkai Impact 3"
-      },
-      "excerpt": {
-        "en": "New SD-type Lightning DMG S-rank battlesuit Wings of Panacea debuts! When life is lost within the mire of illness and suffering, a gentle light of healing shines through the gaps b",
-        "id": "Battlesuit Rank-S baru tipe SD yang mengakibatkan Lightning DMG \"Wings of Panacea\" debut! Ketika kehidupan terjebak dalam labirin penyakit, secercah cahaya penyembuhan akan terpanc"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/06/24/c95891c1c3d1ed173e25bfe5c96d0226_7127091939303216002.jpg",
-      "url": "https://www.hoyolab.com/article/45595970",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-06-25T08:00:05.000Z",
-      "archivedAt": "2026-07-25T08:01:56.726Z"
     }
   ]
 }
