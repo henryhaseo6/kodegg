@@ -1971,12 +1971,6 @@
   "kode": 1,
   "nama": "Cosmic Playground"
  },
- "multiversal-piece": {
-  "at": 1795525484901,
-  "place": 95893349603648,
-  "kode": 7,
-  "nama": "Multiversal Piece"
- },
  "chaos-city": {
   "at": 1795525484901,
   "place": 87209034472544,
@@ -2543,16 +2537,16 @@
   "kode": 25,
   "nama": "Karinderya!"
  },
- "moto-empire": {
-  "at": 1795957377052,
-  "place": 81225487834060,
-  "kode": 10,
-  "nama": "Moto Empire"
- },
  "arcane101": {
   "at": 1795957377052,
   "place": 109209384799809,
   "kode": 5,
   "nama": "Arcane101"
+ },
+ "boats-go-boom": {
+  "at": 1795961009847,
+  "place": 80364693006131,
+  "kode": 5,
+  "nama": "Boats Go BOOM"
  }
 }
