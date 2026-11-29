@@ -2499,12 +2499,6 @@
   "kode": 5,
   "nama": "Unfound"
  },
- "ragdoll-mma": {
-  "at": 1795885372645,
-  "place": 76205942520539,
-  "kode": 2,
-  "nama": "Ragdoll MMA"
- },
  "ultimate-dodgeball": {
   "at": 1795885372645,
   "place": 11106338443,
@@ -2546,5 +2540,17 @@
   "place": 96190085560355,
   "kode": 35,
   "nama": "TAHO!"
+ },
+ "moto-empire": {
+  "at": 1795935749949,
+  "place": 81225487834060,
+  "kode": 10,
+  "nama": "Moto Empire"
+ },
+ "bikelife-poland": {
+  "at": 1795935749949,
+  "place": 78523422056857,
+  "kode": 5,
+  "nama": "Bikelife Poland"
  }
 }
