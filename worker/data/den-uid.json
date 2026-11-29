@@ -2493,18 +2493,6 @@
   "kode": 1,
   "nama": "Anime Champions X"
  },
- "sniper-bhop": {
-  "at": 1795852965902,
-  "place": 132574656992851,
-  "kode": 16,
-  "nama": "SNIPER BHOP"
- },
- "passport-plz": {
-  "at": 1795863768969,
-  "place": 81260950969822,
-  "kode": 2,
-  "nama": "passport plz"
- },
  "boats-go-boom": {
   "at": 1795867383587,
   "place": 80364693006131,
@@ -2534,5 +2522,17 @@
   "place": 11106338443,
   "kode": 1,
   "nama": "Ultimate Dodgeball"
+ },
+ "plants-vs-brainrots": {
+  "at": 1795910547367,
+  "place": 127742093697776,
+  "kode": 5,
+  "nama": "Plants Vs Brainrots"
+ },
+ "paper-to-plane": {
+  "at": 1795910547367,
+  "place": 132583639194663,
+  "kode": 8,
+  "nama": "Paper To Plane"
  }
 }
