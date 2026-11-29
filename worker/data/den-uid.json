@@ -1915,12 +1915,6 @@
   "at": 1795266183052,
   "gagal": true
  },
- "1-blow-bubbles": {
-  "at": 1795266183052,
-  "place": 80693163245976,
-  "kode": 1,
-  "nama": "+1 Blow Bubbles"
- },
  "undead-rng": {
   "at": 1795266183052,
   "place": 134259072195641,
@@ -2493,12 +2487,6 @@
   "kode": 5,
   "nama": "Arcane101"
  },
- "unfound": {
-  "at": 1795874529168,
-  "place": 116744559769479,
-  "kode": 5,
-  "nama": "Unfound"
- },
  "ultimate-dodgeball": {
   "at": 1795885372645,
   "place": 11106338443,
@@ -2523,22 +2511,16 @@
   "kode": 10,
   "nama": "Mangingisda"
  },
- "taho": {
-  "at": 1795917759282,
-  "place": 96190085560355,
-  "kode": 35,
-  "nama": "TAHO!"
- },
- "moto-empire": {
-  "at": 1795935749949,
-  "place": 81225487834060,
-  "kode": 10,
-  "nama": "Moto Empire"
- },
  "bikelife-poland": {
   "at": 1795935749949,
   "place": 78523422056857,
   "kode": 5,
   "nama": "Bikelife Poland"
+ },
+ "sniper-bhop": {
+  "at": 1795942997655,
+  "place": 132574656992851,
+  "kode": 16,
+  "nama": "SNIPER BHOP"
  }
 }
