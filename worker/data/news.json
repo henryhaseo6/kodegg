@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-11-29T10:02:58.773Z",
+  "updatedAt": "2026-11-29T11:02:51.840Z",
   "counts": {
     "active": 86,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Zenless Zone Zero Version 3.4 Highlights Recap",
+        "id": "Rekap Zenless Zone Zero Versi 3.4"
+      },
+      "excerpt": {
+        "en": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" is coming soon, featuring the arrival of the new Void Hunter and first-ever Enchainer Agent, Sunbringer! The Zenless Zone Ze",
+        "id": "Zenless Zone Zero versi 3.4 \"Senjakala Hari Itu\" akan segera dirilis! Void Hunter baru dan Agen Enchainer pertama \"Sunbringer\" akan segera hadir! Event kolaborasi Zenless Zone Zero"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/15993a8115543e9e1390f11ec20aec7e_7576124851997509446.jpg",
+      "url": "https://www.hoyolab.com/article/47600285",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-29T11:00:02.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -276,22 +292,6 @@
       "url": "https://www.hoyolab.com/article/47570535",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-26T10:15:09.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "For Display Only | Sunbringer",
-        "id": "For Display Only | Sunbringer"
-      },
-      "excerpt": {
-        "en": "\"Alrighty! Three— two— one— cheese!\" \"Yay—!!!\" \"Haven't we taken enough photos recently?\" ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative namecard! https://ho",
-        "id": "\"Alrighty! Three— two— one— cheese!\" \"Yay—!!!\" \"Haven't we taken enough photos recently?\" ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative namecard! https://ho"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-11-26/transcoded/142125865375777411072_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47570417",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-26T10:00:03.000Z"
     },
     {
       "game": "tot",
