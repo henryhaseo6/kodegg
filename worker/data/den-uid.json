@@ -1391,12 +1391,6 @@
   "kode": 4,
   "nama": "SCP Facility Experience"
  },
- "submerged": {
-  "at": 1795140162763,
-  "place": 89567479974950,
-  "kode": 5,
-  "nama": "Submerged"
- },
  "krn-crosshair": {
   "at": 1795140162763,
   "place": 129382295065915,
@@ -1476,12 +1470,6 @@
   "place": 106150504983711,
   "kode": 6,
   "nama": "State of War"
- },
- "trollge-rebirth": {
-  "at": 1795179786426,
-  "place": 130031996774546,
-  "kode": 3,
-  "nama": "Trollge Rebirth"
  },
  "huss-tackle": {
   "at": 1795179786426,
@@ -2362,5 +2350,29 @@
   "place": 83672252722635,
   "kode": 10,
   "nama": "Mangingisda"
+ },
+ "malam-sama-opah": {
+  "at": 1796011348871,
+  "place": 91246277860636,
+  "kode": 5,
+  "nama": "MALAM SAMA OPAH"
+ },
+ "undead-rng": {
+  "at": 1796011348871,
+  "place": 134259072195641,
+  "kode": 5,
+  "nama": "Undead RNG"
+ },
+ "taho": {
+  "at": 1796011348871,
+  "place": 96190085560355,
+  "kode": 35,
+  "nama": "TAHO!"
+ },
+ "pixel-boxing": {
+  "at": 1796011348871,
+  "place": 121146239585289,
+  "kode": 4,
+  "nama": "Pixel Boxing"
  }
 }
