@@ -1683,12 +1683,6 @@
   "at": 1795266183052,
   "gagal": true
  },
- "undead-rng": {
-  "at": 1795266183052,
-  "place": 134259072195641,
-  "kode": 5,
-  "nama": "Undead RNG"
- },
  "blade-odyssey": {
   "at": 1795266183052,
   "place": 136167497667219,
@@ -2255,12 +2249,6 @@
   "kode": 5,
   "nama": "Unfound"
  },
- "ragdoll-mma": {
-  "at": 1795971812326,
-  "place": 76205942520539,
-  "kode": 2,
-  "nama": "Ragdoll MMA"
- },
  "ultimate-dodgeball": {
   "at": 1795971812326,
   "place": 11106338443,
@@ -2374,17 +2362,5 @@
   "place": 83672252722635,
   "kode": 10,
   "nama": "Mangingisda"
- },
- "build-to-space": {
-  "at": 1796004206168,
-  "place": 76453946861871,
-  "kode": 3,
-  "nama": "Build to Space"
- },
- "pixel-boxing": {
-  "at": 1796004206168,
-  "place": 121146239585289,
-  "kode": 4,
-  "nama": "Pixel Boxing"
  }
 }
