@@ -17423,7 +17423,7 @@
   "fallen": {
    "tulis": "fallen",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-26",
+   "terakhir": "2026-11-30",
    "awal": true
   },
   "dead": {
@@ -21231,7 +21231,7 @@
   "thunder": {
    "tulis": "Thunder",
    "pertama": 1789236279713,
-   "terakhir": "2026-11-19"
+   "terakhir": "2026-11-30"
   }
  },
  "driving-empire": {
@@ -49441,7 +49441,7 @@
   "thunder": {
    "tulis": "Thunder",
    "pertama": 1789236279713,
-   "terakhir": "2026-11-19",
+   "terakhir": "2026-11-30",
    "sudahPunya": true
   }
  },
@@ -72512,7 +72512,7 @@
   "fallen": {
    "tulis": "fallen",
    "pertama": 1787835815310,
-   "terakhir": "2026-11-26"
+   "terakhir": "2026-11-30"
   },
   "barricade": {
    "tulis": "barricade",
@@ -95782,6 +95782,11 @@
    "tulis": "Rubber",
    "pertama": 1795363609225,
    "terakhir": "2026-11-22"
+  },
+  "thunder": {
+   "tulis": "Thunder",
+   "pertama": 1796061977344,
+   "terakhir": "2026-11-30"
   }
  },
  "beyond-nen": {
@@ -97965,6 +97970,26 @@
   "prop": {
    "tulis": "prop",
    "pertama": 1795440882384,
+   "terakhir": "2026-11-30"
+  },
+  "wren": {
+   "tulis": "wren",
+   "pertama": 1796061977344,
+   "terakhir": "2026-11-30"
+  },
+  "echo": {
+   "tulis": "echo",
+   "pertama": 1796061977344,
+   "terakhir": "2026-11-30"
+  },
+  "zephyr": {
+   "tulis": "zephyr",
+   "pertama": 1796061977344,
+   "terakhir": "2026-11-30"
+  },
+  "flint": {
+   "tulis": "flint",
+   "pertama": 1796061977344,
    "terakhir": "2026-11-30"
   }
  },
@@ -102326,7 +102351,7 @@
   "fallen": {
    "tulis": "Fallen",
    "pertama": 1795327645104,
-   "terakhir": "2026-11-26"
+   "terakhir": "2026-11-30"
   },
   "lineage": {
    "tulis": "Lineage",
