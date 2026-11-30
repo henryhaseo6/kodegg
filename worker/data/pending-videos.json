@@ -1,1 +1,2340 @@
-[]
+[
+  {
+    "platform": "ROBLOX",
+    "id": "mount-rng",
+    "name": "Mount RNG",
+    "displayName": "[🐲] MOUNT RNG",
+    "slug": "mount-rng",
+    "players": 2477,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2477,
+    "newCodes": [
+      {
+        "game": "mount-rng",
+        "gameName": "Mount RNG",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/mount-rng"
+        },
+        "code": "CHRISTMAS2026",
+        "reward": null,
+        "date": "2026-11-30T14:33:05.314Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "RICCY",
+        "reward": "Rice Shower Anime",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "RICCY",
+        "reward": "Rice Shower Anime",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "CHRISTMAS2026",
+      "RICCY"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "pixel-blade",
+    "name": "Pixel Blade",
+    "displayName": "[🔮MAGE CLASS] Pixel Blade",
+    "slug": "pixel-blade",
+    "players": 2429,
+    "redeemNote": {
+      "en": "To use codes in Pixel Blade, you must join the Frost Blade Games Roblox Community.",
+      "links": [
+        {
+          "label": "Frost Blade Games Roblox Community",
+          "url": "https://www.roblox.com/communities/8605341/Frost-Blade-Games#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 2429,
+    "newCodes": [
+      {
+        "game": "pixel-blade",
+        "gameName": "Pixel Blade",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/pixel-blade"
+        },
+        "code": "MAGECLASS",
+        "reward": null,
+        "date": "2026-11-30T14:34:13.859Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 17,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "MAGECLASS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FREELOOT",
+        "reward": "1 Wish, 2 Class Dice, 3 Revives, 1 Daily Chest, and 500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "NEWBANNER",
+        "reward": "OP Weapon",
+        "isNew": false
+      },
+      {
+        "code": "WISHINGSTAR",
+        "reward": "1 Wish, 30 Angler Fish, and 400 Coins",
+        "isNew": false
+      },
+      {
+        "code": "GOODLUCK",
+        "reward": "Relic Charm and a Wish",
+        "isNew": false
+      },
+      {
+        "code": "ILOVEFISHING",
+        "reward": "1 Wish and 25 Angler Fish",
+        "isNew": false
+      },
+      {
+        "code": "SERPENT",
+        "reward": "1 Wish and 250 Coins",
+        "isNew": false
+      },
+      {
+        "code": "MYTHICALS",
+        "reward": "Golden Tooth, 25 Angler Fish, and 500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "1MOREDAY",
+        "reward": "1 The Golden COD, 25 Angler Fish, 5 Class Dice, 300 Coins, and 67 Dead Sticks",
+        "isNew": false
+      },
+      {
+        "code": "NEWPATCH",
+        "reward": "Super Ring, 3 Revives and 500 Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "MAGECLASS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FREELOOT",
+        "reward": "1 Wish, 2 Class Dice, 3 Revives, 1 Daily Chest, and 500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "NEWBANNER",
+        "reward": "OP Weapon",
+        "isNew": false
+      },
+      {
+        "code": "WISHINGSTAR",
+        "reward": "1 Wish, 30 Angler Fish, and 400 Coins",
+        "isNew": false
+      },
+      {
+        "code": "GOODLUCK",
+        "reward": "Relic Charm and a Wish",
+        "isNew": false
+      },
+      {
+        "code": "ILOVEFISHING",
+        "reward": "1 Wish and 25 Angler Fish",
+        "isNew": false
+      },
+      {
+        "code": "SERPENT",
+        "reward": "1 Wish and 250 Coins",
+        "isNew": false
+      },
+      {
+        "code": "MYTHICALS",
+        "reward": "Golden Tooth, 25 Angler Fish, and 500 Coins",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "MAGECLASS",
+      "NEWBANNER",
+      "ILOVEFISHING",
+      "MYTHICALS",
+      "SPOOKY",
+      "SORRY4BUG",
+      "CHRONOS",
+      "FULL RELEASE",
+      "FREELOOT",
+      "WISHINGSTAR",
+      "GOODLUCK",
+      "SERPENT",
+      "1MOREDAY",
+      "NEWPATCH",
+      "OMEGAYT",
+      "FISHINGSTASH",
+      "12369"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "fishing-master",
+    "name": "Fishing Master",
+    "displayName": "[Remastered] Fishing Master",
+    "slug": "fishing-master",
+    "players": 2401,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2401,
+    "newCodes": [
+      {
+        "game": "fishing-master",
+        "gameName": "Fishing Master",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/fishing-master"
+        },
+        "code": "PRO700",
+        "reward": null,
+        "date": "2026-11-30T14:36:59.516Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "fishing-master",
+        "gameName": "Fishing Master",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/fishing-master"
+        },
+        "code": "NEWBIE100",
+        "reward": null,
+        "date": "2026-11-30T14:36:58.906Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "PRO700",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWBIE100",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "PRO700",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWBIE100",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "allCodes": [
+      "PRO700",
+      "NEWBIE100"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "anime-card-collection",
+    "name": "Anime Card Collection",
+    "displayName": "[⭐UPD] Anime Card Collection",
+    "slug": "anime-card-collection",
+    "players": 1849,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1849,
+    "newCodes": [
+      {
+        "game": "anime-card-collection",
+        "gameName": "Anime Card Collection",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-card-collection"
+        },
+        "code": "SeventySixCode",
+        "reward": null,
+        "date": "2026-11-30T14:36:04.687Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 82,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "SeventySixCode",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SeventyFiveCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyFourCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyThreeCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyTwoCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyOneCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "Halloween",
+        "reward": "1,000 Halloween Candies",
+        "isNew": false
+      },
+      {
+        "code": "SixtyNineCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SixtyEightCode",
+        "reward": "200 World Boss Tokens",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SeventySixCode",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SeventyFiveCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyFourCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyThreeCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyTwoCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyOneCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SeventyCode",
+        "reward": "200 Pet Tokens, 200 Trait Tokens and 200 Grade Tokens",
+        "isNew": false
+      },
+      {
+        "code": "Halloween",
+        "reward": "1,000 Halloween Candies",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "SeventySixCode",
+      "SeventyFiveCode",
+      "SeventyFourCode",
+      "SeventyThreeCode",
+      "SeventyTwoCode",
+      "SeventyOneCode",
+      "SeventyCode",
+      "Halloween",
+      "SixtyNineCode",
+      "SixtyEightCode",
+      "SixtySevenCode",
+      "SixtySixCode",
+      "SixtyFiveCode",
+      "SixtyFourCode",
+      "SixtyThreeCode",
+      "SixtyTwoCode",
+      "SixtyOneCode",
+      "SixtyCode",
+      "FiftyNinecode",
+      "FiftyEightCode",
+      "SummerCode3",
+      "SummerCode2",
+      "SummerCode1",
+      "SummerCode",
+      "FiftySevenCode",
+      "FiftySixCode",
+      "FiftyFiveCode",
+      "FiftyFourCode",
+      "FiftyThreeCode",
+      "FiftyTwoCode",
+      "FiftyOneCode",
+      "FiftyCode",
+      "FortyNineCode",
+      "FortyEightCode",
+      "FortySevenCode",
+      "FortySixCode",
+      "FortyFiveCode",
+      "FortyFourCode",
+      "FortyThreeCode",
+      "FortyTwoCode",
+      "FortyOneCode",
+      "FortyCode",
+      "ThirtyNineCode",
+      "ThirtyEightCode",
+      "ThirtySevenCode",
+      "ThirtySixCode",
+      "ThirtyFiveCode",
+      "sorry",
+      "ThirtyFourCode",
+      "ThirtyThreeCode",
+      "ThirtyTwoCode",
+      "ThirtyOneCode",
+      "ThirtyCode",
+      "TwentyNinthCode",
+      "TwentyEighthCode",
+      "TwentySeventhCode",
+      "TwentySixthCode",
+      "TwentyFourthCode",
+      "TwentyThirdCode",
+      "TwentySecondCode",
+      "TwentyFirstCode",
+      "TwentiethCode",
+      "NineteenthCode",
+      "EighteenthCode",
+      "SeventeenthCode",
+      "SixteenthCode",
+      "FifteenthCode",
+      "FourteenthCode",
+      "ThirteenthCode",
+      "TwelfthCode",
+      "EleventhCode",
+      "TenthCode",
+      "NinthCode",
+      "EighthCode",
+      "SeventhCode",
+      "SixthCode",
+      "FifthCode",
+      "FourthCode",
+      "ThirdCode",
+      "SecondCode",
+      "FirstCode",
+      "TwentyFifthCode"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "saber-simulator",
+    "name": "Saber Simulator",
+    "displayName": "[🏷️SALE] Saber Simulator",
+    "slug": "saber-simulator",
+    "players": 1746,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1746,
+    "newCodes": [
+      {
+        "game": "saber-simulator",
+        "gameName": "Saber Simulator",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/saber-simulator"
+        },
+        "code": "BLACKFRIDAY26",
+        "reward": null,
+        "date": "2026-11-30T14:34:11.412Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 112,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "BLACKFRIDAY26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TURKEYTURKEY",
+        "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "FRIDAYTHE13TH",
+        "reward": "35 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "LEAVESSS",
+        "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "BALLOON",
+        "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "HAUNTEDHOUSE31",
+        "reward": "31 Shiny, Rainbow, and Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "JACKOLANTERN",
+        "reward": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "HALLOWEEN26",
+        "reward": "31x Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "SPOOKYSZN",
+        "reward": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "FALL26",
+        "reward": "35 Void Charms, 35 Shiny Charms, and 35 Rainbow Charms",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "BLACKFRIDAY26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TURKEYTURKEY",
+        "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "FRIDAYTHE13TH",
+        "reward": "35 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "LEAVESSS",
+        "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "BALLOON",
+        "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "HAUNTEDHOUSE31",
+        "reward": "31 Shiny, Rainbow, and Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "JACKOLANTERN",
+        "reward": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "HALLOWEEN26",
+        "reward": "31x Void Charms",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "BLACKFRIDAY26",
+      "TURKEYTURKEY",
+      "FRIDAYTHE13TH",
+      "LEAVESSS",
+      "BALLOON",
+      "HAUNTEDHOUSE31",
+      "JACKOLANTERN",
+      "HALLOWEEN26",
+      "SPOOKYSZN",
+      "FALL26",
+      "ROBLOX20",
+      "CHALLENGE",
+      "FIXTRADE",
+      "CODE78",
+      "WATCH35",
+      "ENCHANTER",
+      "ABC",
+      "RETRO",
+      "USA250",
+      "TRIDENT",
+      "TROUT",
+      "SCUBA",
+      "RAIN",
+      "HORIZON",
+      "GALAXY",
+      "FRIED",
+      "BRUH",
+      "CODEEE",
+      "EASTERBUNNY",
+      "EASTER26",
+      "CURSED20",
+      "STPATTY",
+      "LUCKYLUCKY",
+      "SABERFEB",
+      "Saber",
+      "HEART26",
+      "ASLEEP",
+      "AWARE",
+      "SEASHORE",
+      "update100",
+      "prez",
+      "voidgg",
+      "yippee",
+      "defild",
+      "mirrawrxd",
+      "weekend",
+      "calixo",
+      "golden",
+      "petboost",
+      "oioi",
+      "telanthric",
+      "grim",
+      "subtoaustin",
+      "melihkardes",
+      "boss",
+      "legend",
+      "islands",
+      "release",
+      "straw",
+      "erick",
+      "mirrorrs",
+      "henrydev",
+      "5000followers",
+      "robzi",
+      "raven",
+      "mmistaken",
+      "100m",
+      "airstudio",
+      "2020",
+      "cookieclix",
+      "cookie",
+      "gravy",
+      "razor",
+      "slayer",
+      "MAGIC",
+      "AUG26",
+      "600M",
+      "CRISPY",
+      "FREECHARMS",
+      "CLASH",
+      "ALIENPLS",
+      "VALENTINESDAY26",
+      "BOMBCYCLONE",
+      "SNOWDAY",
+      "HAPPY26",
+      "NEWYEAR26",
+      "DEC25",
+      "WINT3R",
+      "GOBBLE",
+      "PLAZA",
+      "PUMPKIN",
+      "ELEMENTS",
+      "CLANS",
+      "CLASSIC",
+      "DIFFICULTY",
+      "BOSSING",
+      "DUNGEONS",
+      "MASTERY",
+      "AUTOCRAFT",
+      "HAPPY4TH",
+      "FIREWORKS",
+      "SANDY",
+      "BEACH",
+      "SUNNY",
+      "SUMMERPT2",
+      "SUMMERPT1",
+      "REVAMP",
+      "500M",
+      "MASTER3395",
+      "ASTRO",
+      "ZARCO",
+      "JS"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "throw-a-coin",
+    "name": "Throw a Coin",
+    "displayName": "[🌎W13] Throw a Coin",
+    "slug": "throw-a-coin",
+    "players": 1695,
+    "redeemNote": null,
+    "alias": [
+      "lempar koin"
+    ],
+    "rank": 1695,
+    "newCodes": [
+      {
+        "game": "throw-a-coin",
+        "gameName": "Throw a Coin",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/throw-a-coin"
+        },
+        "code": "WORLD13",
+        "reward": null,
+        "date": "2026-11-30T14:38:54.236Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "WORLD13",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WORLD12",
+        "reward": "x12 Luck (12 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WORLD11",
+        "reward": "x11 Luck Boost (11 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WORLD10",
+        "reward": "Mega Luck Boost (10 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "candy",
+        "reward": "5x Luck (10 Minutes)",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "WORLD13",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WORLD12",
+        "reward": "x12 Luck (12 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WORLD11",
+        "reward": "x11 Luck Boost (11 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WORLD10",
+        "reward": "Mega Luck Boost (10 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "candy",
+        "reward": "5x Luck (10 Minutes)",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "WORLD13",
+      "WORLD12",
+      "WORLD11",
+      "WORLD10",
+      "candy"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ninja-time",
+    "name": "Ninja Time",
+    "displayName": "[Typhoon + Intangible Eternal Eyes 🍥] Ninja Time",
+    "slug": "ninja-time",
+    "players": 1623,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1623,
+    "newCodes": [
+      {
+        "game": "ninja-time",
+        "gameName": "Ninja Time",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
+        },
+        "code": "TyphoonRework!",
+        "reward": "20 Spins",
+        "date": "2026-11-30T14:36:21.094Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "ninja-time",
+        "gameName": "Ninja Time",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
+        },
+        "code": "ImprovementsAllAround!",
+        "reward": "30 Spins",
+        "date": "2026-11-30T14:36:20.442Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "ninja-time",
+        "gameName": "Ninja Time",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
+        },
+        "code": "GivingThanks!",
+        "reward": "20 Spins",
+        "date": "2026-11-30T14:35:57.939Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "TyphoonRework!",
+        "reward": "20 Spins",
+        "isNew": true
+      },
+      {
+        "code": "ImprovementsAllAround!",
+        "reward": "30 Spins",
+        "isNew": true
+      },
+      {
+        "code": "GivingThanks!",
+        "reward": "20 Spins",
+        "isNew": true
+      },
+      {
+        "code": "RavenRework!",
+        "reward": "25 Spins",
+        "isNew": false
+      },
+      {
+        "code": "InventoryTouchups!",
+        "reward": "15 Spins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "TyphoonRework!",
+        "reward": "20 Spins",
+        "isNew": true
+      },
+      {
+        "code": "ImprovementsAllAround!",
+        "reward": "30 Spins",
+        "isNew": true
+      },
+      {
+        "code": "GivingThanks!",
+        "reward": "20 Spins",
+        "isNew": true
+      },
+      {
+        "code": "RavenRework!",
+        "reward": "25 Spins",
+        "isNew": false
+      },
+      {
+        "code": "InventoryTouchups!",
+        "reward": "15 Spins",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "TyphoonRework!",
+      "ImprovementsAllAround!",
+      "GivingThanks!",
+      "RavenRework!",
+      "InventoryTouchups!"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "build-a-phone-empire",
+    "name": "Build a Phone Empire",
+    "displayName": "📱 Build a Phone Empire",
+    "slug": "build-a-phone-empire",
+    "players": 1409,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1409,
+    "newCodes": [
+      {
+        "game": "build-a-phone-empire",
+        "gameName": "Build a Phone Empire",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/build-a-phone-empire"
+        },
+        "code": "MERRYXMAS",
+        "reward": null,
+        "date": "2026-11-30T14:37:05.375Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "MERRYXMAS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WELCOME",
+        "reward": "38,000 cash and 60 RP",
+        "isNew": false
+      },
+      {
+        "code": "LAPTOPS",
+        "reward": "75,000 cash and 90 RP",
+        "isNew": false
+      },
+      {
+        "code": "FLAGSHIP",
+        "reward": "38,000 Cash and 15 RP",
+        "isNew": false
+      },
+      {
+        "code": "CEO",
+        "reward": "23,000 cash and 30 RP",
+        "isNew": false
+      },
+      {
+        "code": "COMPANIES",
+        "reward": "38000 Cash, 60 RP",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "MERRYXMAS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WELCOME",
+        "reward": "38,000 cash and 60 RP",
+        "isNew": false
+      },
+      {
+        "code": "LAPTOPS",
+        "reward": "75,000 cash and 90 RP",
+        "isNew": false
+      },
+      {
+        "code": "FLAGSHIP",
+        "reward": "38,000 Cash and 15 RP",
+        "isNew": false
+      },
+      {
+        "code": "CEO",
+        "reward": "23,000 cash and 30 RP",
+        "isNew": false
+      },
+      {
+        "code": "COMPANIES",
+        "reward": "38000 Cash, 60 RP",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "MERRYXMAS",
+      "WELCOME",
+      "LAPTOPS",
+      "FLAGSHIP",
+      "CEO",
+      "COMPANIES"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "anime-breaker",
+    "name": "Anime Breaker",
+    "displayName": "[👻YOKAIS] Anime Breaker",
+    "slug": "anime-breaker",
+    "players": 1295,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1295,
+    "newCodes": [
+      {
+        "game": "anime-breaker",
+        "gameName": "Anime Breaker",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
+        },
+        "code": "OCCULTTREE",
+        "reward": null,
+        "date": "2026-11-30T14:38:51.960Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "anime-breaker",
+        "gameName": "Anime Breaker",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
+        },
+        "code": "MECHAFORGE",
+        "reward": null,
+        "date": "2026-11-30T14:38:50.728Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "anime-breaker",
+        "gameName": "Anime Breaker",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
+        },
+        "code": "LUCKYCATS",
+        "reward": null,
+        "date": "2026-11-30T14:38:49.025Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "anime-breaker",
+        "gameName": "Anime Breaker",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
+        },
+        "code": "HAUNTEDHOUSE",
+        "reward": null,
+        "date": "2026-11-30T14:38:48.260Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "anime-breaker",
+        "gameName": "Anime Breaker",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
+        },
+        "code": "CATAWAKENING",
+        "reward": null,
+        "date": "2026-11-30T14:38:47.800Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 87,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "OCCULTTREE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MECHAFORGE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LUCKYCATS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HAUNTEDHOUSE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CATAWAKENING",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WINGSPASSIVES",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "MINERSZONE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "AMULETSINGHOSTLY",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "ACCESSORYPASSIVES",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "OCCULTTREE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MECHAFORGE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LUCKYCATS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HAUNTEDHOUSE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CATAWAKENING",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WINGSPASSIVES",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "MINERSZONE",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "OCCULTTREE",
+      "MECHAFORGE",
+      "LUCKYCATS",
+      "HAUNTEDHOUSE",
+      "CATAWAKENING",
+      "WINGSPASSIVES",
+      "SORRYFORDELAY",
+      "MINERSZONE",
+      "AMULETSINGHOSTLY",
+      "ACCESSORYPASSIVES",
+      "126KFAVS",
+      "NEWBP",
+      "BEASTS",
+      "AVATARPASSIVE",
+      "EXTRAMASCOT",
+      "28MVISITS",
+      "DEVILCITY",
+      "CONTRACTS",
+      "RELICS",
+      "BROKEN",
+      "STAND",
+      "ROGERSTATS",
+      "HOLYKNIGHT",
+      "BIZARREPASSIVE",
+      "30KLIKES",
+      "HORSESTABLE",
+      "BIZARREDESERT",
+      "BIZARRECRAFT",
+      "AUTOTRIAL",
+      "27MVISITS",
+      "26MVISITS",
+      "COLLECTION",
+      "ENDLESSCASTLE",
+      "TRIALHARD",
+      "KURAMA",
+      "SHUTZOMBIES",
+      "25MVISITS",
+      "125KFAVORITES",
+      "HALLOWEENZONE3",
+      "BREATHING",
+      "NICHIRIN",
+      "ZANPAKUTOS",
+      "ESDEATH",
+      "23MVISITS",
+      "123KFAVORITES",
+      "HOLLOW",
+      "HALLOWEENZONE2",
+      "22MVISITS",
+      "122KFAVORITES",
+      "20MVISITS",
+      "18MVISITS",
+      "16MVISITS",
+      "14MVISITS",
+      "12MVISITS",
+      "10MVISITS",
+      "7MVISITS",
+      "120KFAVORITES",
+      "115KFAVORITES",
+      "110KFAVORITES",
+      "100KFAVORITES",
+      "90KFAVORITES",
+      "80KFAVORITES",
+      "17KCCU",
+      "16KCCU",
+      "NEWJEWELS",
+      "NEWCOMPANIONS",
+      "NEWGHOUL",
+      "NEWDEFENSE",
+      "CURSEDHIGH",
+      "SORRYFORGRIMS",
+      "NEWCRAFT",
+      "NEWTOWER",
+      "NEWKAGUNE",
+      "NEWGRIMOIRE",
+      "NEWTITAN",
+      "NEWCHIMERA",
+      "TALISMANS",
+      "HALLOWEEN",
+      "SHUTDOWN",
+      "TRIALMEDIUM",
+      "NEWAURA",
+      "29MVISITS",
+      "PUNCHCITY",
+      "DISASTER",
+      "METEORTOTEM",
+      "ORIGINS",
+      "SHUTSHUT"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "clover-retribution",
+    "name": "Clover Retribution",
+    "displayName": "[PAINT MAGIC!] Clover Retribution",
+    "slug": "clover-retribution",
+    "players": 1155,
+    "redeemNote": {
+      "en": "To use most of the codes in Clover Retribution, you must be in the Clover Retribution Roblox Community.",
+      "links": [
+        {
+          "label": "Clover Retribution Roblox Community",
+          "url": "https://www.roblox.com/share/g/15890651"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 1155,
+    "newCodes": [
+      {
+        "game": "clover-retribution",
+        "gameName": "Clover Retribution",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
+        },
+        "code": "!soloclosedprealpha",
+        "reward": "150 Spins",
+        "date": "2026-11-30T14:32:09.226Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "clover-retribution",
+        "gameName": "Clover Retribution",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
+        },
+        "code": "!latethanksgiving",
+        "reward": "100 Spins",
+        "date": "2026-11-30T14:32:08.760Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "!soloclosedprealpha",
+        "reward": "150 Spins",
+        "isNew": true
+      },
+      {
+        "code": "!latethanksgiving",
+        "reward": "100 Spins",
+        "isNew": true
+      },
+      {
+        "code": "!spins200surelythiswasntused",
+        "reward": "200 Spins",
+        "isNew": false
+      },
+      {
+        "code": "!treereset",
+        "reward": "1 Elixir of Reflection",
+        "isNew": false
+      },
+      {
+        "code": "!imbackfromthetrip",
+        "reward": "200 Spins.You need to be at least Level 40 to use this code",
+        "isNew": false
+      },
+      {
+        "code": "!bosshunter350",
+        "reward": "Boss Ticket",
+        "isNew": false
+      },
+      {
+        "code": "!freeracestorage5",
+        "reward": "Race Storage Slot",
+        "isNew": false
+      },
+      {
+        "code": "!freeskilltreeresettwo",
+        "reward": "Skill Tree Reset",
+        "isNew": false
+      },
+      {
+        "code": "!freeskilltreereset",
+        "reward": "Skill Reset",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "!soloclosedprealpha",
+        "reward": "150 Spins",
+        "isNew": true
+      },
+      {
+        "code": "!latethanksgiving",
+        "reward": "100 Spins",
+        "isNew": true
+      },
+      {
+        "code": "!spins200surelythiswasntused",
+        "reward": "200 Spins",
+        "isNew": false
+      },
+      {
+        "code": "!treereset",
+        "reward": "1 Elixir of Reflection",
+        "isNew": false
+      },
+      {
+        "code": "!imbackfromthetrip",
+        "reward": "200 Spins.You need to be at least Level 40 to use this code",
+        "isNew": false
+      },
+      {
+        "code": "!bosshunter350",
+        "reward": "Boss Ticket",
+        "isNew": false
+      },
+      {
+        "code": "!freeracestorage5",
+        "reward": "Race Storage Slot",
+        "isNew": false
+      },
+      {
+        "code": "!freeskilltreeresettwo",
+        "reward": "Skill Tree Reset",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "!spins200surelythiswasntused",
+      "!soloclosedprealpha",
+      "!latethanksgiving",
+      "!bosshunter350",
+      "!freeskilltreeresettwo",
+      "!freeskilltreereset",
+      "!treereset",
+      "!imbackfromthetrip",
+      "!freeracestorage5"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "anime-final-quest",
+    "name": "Anime Final Quest",
+    "displayName": "[ASTA] Anime Final Quest",
+    "slug": "anime-final-quest",
+    "players": 812,
+    "redeemNote": {
+      "en": "To use codes in Anime Final Quest, you must first join the Anime Final Quest Roblox Community.",
+      "links": [
+        {
+          "label": "Anime Final Quest Roblox Community",
+          "url": "https://www.roblox.com/communities/34258454/Anime-Final-Quest#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 812,
+    "newCodes": [
+      {
+        "game": "anime-final-quest",
+        "gameName": "Anime Final Quest",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
+        },
+        "code": "LORD",
+        "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
+        "date": "2026-11-30T14:31:56.420Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "anime-final-quest",
+        "gameName": "Anime Final Quest",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
+        },
+        "code": "HELLOHELLO",
+        "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
+        "date": "2026-11-30T14:31:55.896Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "anime-final-quest",
+        "gameName": "Anime Final Quest",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
+        },
+        "code": "ASTO",
+        "reward": "1 Shiny Crystal",
+        "date": "2026-11-30T14:31:54.013Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "LORD",
+        "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "HELLOHELLO",
+        "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
+        "isNew": true
+      },
+      {
+        "code": "ASTO",
+        "reward": "1 Shiny Crystal",
+        "isNew": true
+      },
+      {
+        "code": "REAWAKENUPDATECODE",
+        "reward": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "LORD",
+        "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "HELLOHELLO",
+        "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
+        "isNew": true
+      },
+      {
+        "code": "ASTO",
+        "reward": "1 Shiny Crystal",
+        "isNew": true
+      },
+      {
+        "code": "REAWAKENUPDATECODE",
+        "reward": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "LORD",
+      "HELLOHELLO",
+      "ASTO",
+      "REAWAKENUPDATECODE"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "catch-and-tame",
+    "name": "Catch And Tame",
+    "displayName": "[🎄] Catch And Tame!",
+    "slug": "catch-and-tame",
+    "players": 645,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 645,
+    "newCodes": [
+      {
+        "game": "catch-and-tame",
+        "gameName": "Catch And Tame",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/catch-and-tame"
+        },
+        "code": "CHRISTMASUPDATE",
+        "reward": null,
+        "date": "2026-11-30T14:35:29.969Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "CHRISTMASUPDATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ARCADEISLAND",
+        "reward": "25 Arcade Apples",
+        "isNew": false
+      },
+      {
+        "code": "COOKIEISLAND",
+        "reward": "25 Cookies",
+        "isNew": false
+      },
+      {
+        "code": "LOSTISLANDS",
+        "reward": "25 Rainbow Apples",
+        "isNew": false
+      },
+      {
+        "code": "UPSIDEDOWN",
+        "reward": "25 Corrupted Berry",
+        "isNew": false
+      },
+      {
+        "code": "Halloween",
+        "reward": "25 Spooky Pumpkins",
+        "isNew": false
+      },
+      {
+        "code": "SPOOKY",
+        "reward": "10 Spooky Pumpkins",
+        "isNew": false
+      },
+      {
+        "code": "COVEUPDATE",
+        "reward": "10 Spooky Pumpkins",
+        "isNew": false
+      },
+      {
+        "code": "KAIJUEVENT",
+        "reward": "10 Pizza",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "CHRISTMASUPDATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ARCADEISLAND",
+        "reward": "25 Arcade Apples",
+        "isNew": false
+      },
+      {
+        "code": "COOKIEISLAND",
+        "reward": "25 Cookies",
+        "isNew": false
+      },
+      {
+        "code": "LOSTISLANDS",
+        "reward": "25 Rainbow Apples",
+        "isNew": false
+      },
+      {
+        "code": "UPSIDEDOWN",
+        "reward": "25 Corrupted Berry",
+        "isNew": false
+      },
+      {
+        "code": "Halloween",
+        "reward": "25 Spooky Pumpkins",
+        "isNew": false
+      },
+      {
+        "code": "SPOOKY",
+        "reward": "10 Spooky Pumpkins",
+        "isNew": false
+      },
+      {
+        "code": "COVEUPDATE",
+        "reward": "10 Spooky Pumpkins",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "CHRISTMASUPDATE",
+      "ARCADEISLAND",
+      "COOKIEISLAND",
+      "LOSTISLANDS",
+      "UPSIDEDOWN",
+      "Halloween",
+      "SPOOKY",
+      "COVEUPDATE",
+      "KAIJUEVENT"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "destroy-a-vault",
+    "name": "Destroy a Vault",
+    "displayName": "[💰] Destroy a Vault",
+    "slug": "destroy-a-vault",
+    "players": 500,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 500,
+    "newCodes": [
+      {
+        "game": "destroy-a-vault",
+        "gameName": "Destroy a Vault",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/destroy-a-vault"
+        },
+        "code": "EMPEROR",
+        "reward": "1 Kingdom Commander Crate",
+        "date": "2026-11-30T14:35:36.502Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "destroy-a-vault",
+        "gameName": "Destroy a Vault",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/destroy-a-vault"
+        },
+        "code": "KINGDOM2",
+        "reward": "20 Admin Shards",
+        "date": "2026-11-30T14:35:35.733Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "destroy-a-vault",
+        "gameName": "Destroy a Vault",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/destroy-a-vault"
+        },
+        "code": "WORLDBOSS",
+        "reward": "1 Admin Crate",
+        "date": "2026-11-30T14:35:34.990Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 13,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "EMPEROR",
+        "reward": "1 Kingdom Commander Crate",
+        "isNew": true
+      },
+      {
+        "code": "KINGDOM2",
+        "reward": "20 Admin Shards",
+        "isNew": true
+      },
+      {
+        "code": "WORLDBOSS",
+        "reward": "1 Admin Crate",
+        "isNew": true
+      },
+      {
+        "code": "KINGSHARDS",
+        "reward": "20 Admin Shards",
+        "isNew": false
+      },
+      {
+        "code": "KINGDOM",
+        "reward": "1 Kingdom Commander Crate",
+        "isNew": false
+      },
+      {
+        "code": "ADMINCRATE",
+        "reward": "1 Admin Crate",
+        "isNew": false
+      },
+      {
+        "code": "RAIDS",
+        "reward": "1 Admin Crate",
+        "isNew": false
+      },
+      {
+        "code": "RAIDLUCKY",
+        "reward": "1 Lucky Roll",
+        "isNew": false
+      },
+      {
+        "code": "RAIDGEMS",
+        "reward": "Gems",
+        "isNew": false
+      },
+      {
+        "code": "FREECASH25",
+        "reward": "25.8K Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "EMPEROR",
+        "reward": "1 Kingdom Commander Crate",
+        "isNew": true
+      },
+      {
+        "code": "KINGDOM2",
+        "reward": "20 Admin Shards",
+        "isNew": true
+      },
+      {
+        "code": "WORLDBOSS",
+        "reward": "1 Admin Crate",
+        "isNew": true
+      },
+      {
+        "code": "KINGSHARDS",
+        "reward": "20 Admin Shards",
+        "isNew": false
+      },
+      {
+        "code": "KINGDOM",
+        "reward": "1 Kingdom Commander Crate",
+        "isNew": false
+      },
+      {
+        "code": "ADMINCRATE",
+        "reward": "1 Admin Crate",
+        "isNew": false
+      },
+      {
+        "code": "RAIDS",
+        "reward": "1 Admin Crate",
+        "isNew": false
+      },
+      {
+        "code": "RAIDLUCKY",
+        "reward": "1 Lucky Roll",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "EMPEROR",
+      "KINGDOM2",
+      "WORLDBOSS",
+      "KINGSHARDS",
+      "KINGDOM",
+      "ADMINCRATE",
+      "RAIDS",
+      "RAIDLUCKY",
+      "RAIDGEMS",
+      "FREECASH25",
+      "EVENMOREGEMS",
+      "COMMANDER",
+      "BASESKINS"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "1m-clicks-to-escape",
+    "name": "1M Clicks To Escape",
+    "displayName": "[☃️CRATES] 1M Clicks To Escape",
+    "slug": "1m-clicks-to-escape",
+    "players": 449,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 449,
+    "newCodes": [
+      {
+        "game": "1m-clicks-to-escape",
+        "gameName": "1M Clicks To Escape",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/1m-clicks-to-escape"
+        },
+        "code": "WINTER",
+        "reward": null,
+        "date": "2026-11-30T14:33:06.190Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "WINTER",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHAPTER4",
+        "reward": "250 Gems, 2x (2 Hours) Clicks and 2x Gems",
+        "isNew": false
+      },
+      {
+        "code": "ENDLESS",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CHAPTER3",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CHAPTER2",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "secretcodehaha",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CLASSES",
+        "reward": "250 Gems",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "WINTER",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHAPTER4",
+        "reward": "250 Gems, 2x (2 Hours) Clicks and 2x Gems",
+        "isNew": false
+      },
+      {
+        "code": "ENDLESS",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CHAPTER3",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CHAPTER2",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "secretcodehaha",
+        "reward": "250 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CLASSES",
+        "reward": "250 Gems",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "WINTER",
+      "CHAPTER4",
+      "ENDLESS",
+      "CHAPTER3",
+      "CHAPTER2",
+      "secretcodehaha",
+      "CLASSES"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "animatronic-nights",
+    "name": "Animatronic Nights",
+    "displayName": "❄Animatronic Nights",
+    "slug": "animatronic-nights",
+    "players": 288,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 288,
+    "newCodes": [
+      {
+        "game": "animatronic-nights",
+        "gameName": "Animatronic Nights",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/animatronic-nights"
+        },
+        "code": "WINTER2026",
+        "reward": null,
+        "date": "2026-11-30T14:33:55.338Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "WINTER2026",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "UPD44",
+        "reward": "Coins",
+        "isNew": false
+      },
+      {
+        "code": "SORRYMOON",
+        "reward": "333 Gems",
+        "isNew": false
+      },
+      {
+        "code": "PLAYBOX",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "150 Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "WINTER2026",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "UPD44",
+        "reward": "Coins",
+        "isNew": false
+      },
+      {
+        "code": "SORRYMOON",
+        "reward": "333 Gems",
+        "isNew": false
+      },
+      {
+        "code": "PLAYBOX",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "150 Coins",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "WINTER2026",
+      "UPD44",
+      "SORRYMOON",
+      "RELEASE",
+      "PLAYBOX"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "analog",
+    "name": "Analog",
+    "displayName": "[ELDER MIMIC PT. 2] ANALOG 📂[HORROR]",
+    "slug": "analog",
+    "players": 214,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 214,
+    "newCodes": [
+      {
+        "game": "analog",
+        "gameName": "Analog",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/analog"
+        },
+        "code": "SORRYFORDELAY200",
+        "reward": null,
+        "date": "2026-11-30T14:37:04.933Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "analog",
+        "gameName": "Analog",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/analog"
+        },
+        "code": "LUCKY3",
+        "reward": null,
+        "date": "2026-11-30T14:37:03.815Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      },
+      {
+        "game": "analog",
+        "gameName": "Analog",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/analog"
+        },
+        "code": "ELDERMIMICPART2",
+        "reward": null,
+        "date": "2026-11-30T14:37:03.247Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T15:02:32.822Z",
+        "fetchedAt": "2026-11-30T15:02:32.822Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "displayCodes": [
+      {
+        "code": "SORRYFORDELAY200",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LUCKY3",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ELDERMIMICPART2",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10MVISITS",
+        "reward": "5,000 Cash and 2 Lucky Rolls",
+        "isNew": false
+      },
+      {
+        "code": "NEWCODE",
+        "reward": "2,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "BIGBADWOLFREVAMP",
+        "reward": "2,000 Cash, 500 XP, and 1 Lucky Roll",
+        "isNew": false
+      },
+      {
+        "code": "DOESMIMICLIKEMONEY",
+        "reward": "1K Cash",
+        "isNew": false
+      },
+      {
+        "code": "COMMUNITY",
+        "reward": "3 Lucky Rolls",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SORRYFORDELAY200",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LUCKY3",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ELDERMIMICPART2",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10MVISITS",
+        "reward": "5,000 Cash and 2 Lucky Rolls",
+        "isNew": false
+      },
+      {
+        "code": "NEWCODE",
+        "reward": "2,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "BIGBADWOLFREVAMP",
+        "reward": "2,000 Cash, 500 XP, and 1 Lucky Roll",
+        "isNew": false
+      },
+      {
+        "code": "DOESMIMICLIKEMONEY",
+        "reward": "1K Cash",
+        "isNew": false
+      },
+      {
+        "code": "COMMUNITY",
+        "reward": "3 Lucky Rolls",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "SORRYFORDELAY200",
+      "LUCKY3",
+      "ELDERMIMICPART2",
+      "10MVISITS",
+      "NEWCODE",
+      "COMMUNITY",
+      "BIGBADWOLFREVAMP",
+      "DOESMIMICLIKEMONEY"
+    ]
+  }
+]
