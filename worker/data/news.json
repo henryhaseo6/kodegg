@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-11-30T11:02:30.885Z",
+  "updatedAt": "2026-11-30T12:03:22.011Z",
   "counts": {
-    "active": 88,
+    "active": 90,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "\"Lost in a Theatrical Dream\" Event Details",
+        "id": "\"Tidak Ada Tempat untuk Mimpi\" | Penjelasan Event"
+      },
+      "excerpt": {
+        "en": "Event Duration After the Version 3.4 update – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Ev",
+        "id": "[Waktu Event] Setelah update V3.4 - 2027/01/12 03:59 (waktu server) [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission [Penjelasan Ev"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/9a25fbbbafedd4438a05b8a390a33f73_6636854440695301655.gif",
+      "url": "https://www.hoyolab.com/article/47610417",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-30T11:30:07.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "New Story: Season 3 Chapter 5 \"The Finality of the Day\"",
+        "id": "Cerita Baru: Selesaikan Cerita Utama Season 3 Chapter 5 \"Senjakala Hari Itu\""
+      },
+      "excerpt": {
+        "en": "May the skies be clear and the lighthouse ever bright. Upon completing the required prerequisite story, Proxies can unlock Main Story Season 3 - Chapter 5 \"The Finality of the Day.",
+        "id": "Semoga langit tetap cerah dan mercusuar terus menyala. Setelah Proxy menyelesaikan prasyarat cerita, Cerita Utama Season 3 Chapter 5 \"Senjakala Hari Itu\" akan tersedia. [Waktu Buka"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/0/f93834b4250811dca16d0bfab0b1bf92_749601761207366438.jpeg",
+      "url": "https://www.hoyolab.com/article/47610256",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-30T11:10:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
