@@ -1,1193 +1,365 @@
 {
-  "generatedAt": "2026-11-30T15:02:32.822Z",
+  "generatedAt": "2026-11-30T16:02:55.489Z",
   "codes": [
     {
-      "game": "catch-and-tame",
-      "gameName": "Catch And Tame",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/catch-and-tame"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "CHRISTMASUPDATE",
+      "code": "HOPESPEAK",
+      "reward": "30 Lightning Pots, 30 Swift Pots, Transcendent Pot, Pocket Watch of Ethereal, 25 Premium Potion Crates, 25 Premium Goodie Crates",
+      "date": "2026-11-30T15:07:41.823Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
+    },
+    {
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
+      },
+      "code": "DESPAIR",
+      "reward": "3 Zoltraak Pots, Omega Pot, Sovereign Pot, Glitched Potion",
+      "date": "2026-11-30T15:07:17.022Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
+    },
+    {
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
+      },
+      "code": "DANGANRONPA",
+      "reward": "75 Premium Potion Crates, 75 Premium Goodie Crates",
+      "date": "2026-11-30T15:07:01.890Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
+    },
+    {
+      "game": "anime-story-2",
+      "gameName": "Anime Story 2",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-story-2"
+      },
+      "code": "onemorefloor",
       "reward": null,
-      "date": "2026-11-30T14:35:29.969Z",
+      "date": "2026-11-30T15:06:54.165Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "death-ball",
-      "gameName": "Death Ball",
+      "game": "anime-story-2",
+      "gameName": "Anime Story 2",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/death-ball"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-story-2"
       },
-      "code": "HARVEST",
+      "code": "finaleupgrade",
       "reward": null,
-      "date": "2026-11-30T14:33:10.813Z",
+      "date": "2026-11-30T15:06:53.794Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "death-ball",
-      "gameName": "Death Ball",
+      "game": "anime-story-2",
+      "gameName": "Anime Story 2",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/death-ball"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-story-2"
       },
-      "code": "AUTUMN",
+      "code": "anniversaryfinale",
       "reward": null,
-      "date": "2026-11-30T14:33:08.873Z",
+      "date": "2026-11-30T15:06:53.420Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "tank-game",
-      "gameName": "Tank Game",
+      "game": "dream-car-collection",
+      "gameName": "Dream Car Collection",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/tank-game"
+        "RoCodes.gg": "https://rocodes.gg/codes/dream-car-collection"
       },
-      "code": "4TEAMS",
-      "reward": "250K XP",
-      "date": "2026-11-30T14:32:55.391Z",
+      "code": "HOLYGEMS",
+      "reward": "5,000 Gems",
+      "date": "2026-11-30T15:14:25.465Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "tank-game",
-      "gameName": "Tank Game",
+      "game": "dream-car-collection",
+      "gameName": "Dream Car Collection",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/tank-game"
+        "RoCodes.gg": "https://rocodes.gg/codes/dream-car-collection"
       },
-      "code": "ANTICHEAT",
-      "reward": "150K XP",
-      "date": "2026-11-30T14:32:54.938Z",
+      "code": "UPDATE8SPIN",
+      "reward": "Code Spin",
+      "date": "2026-11-30T15:14:25.345Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "tank-game",
-      "gameName": "Tank Game",
+      "game": "dream-car-collection",
+      "gameName": "Dream Car Collection",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/tank-game"
+        "RoCodes.gg": "https://rocodes.gg/codes/dream-car-collection"
       },
-      "code": "DRONETANKS",
-      "reward": "250K XP",
-      "date": "2026-11-30T14:32:54.453Z",
+      "code": "VENENO",
+      "reward": "Code Spin",
+      "date": "2026-11-30T15:14:17.962Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "tank-game",
-      "gameName": "Tank Game",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/tank-game"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "EXCHANGE",
-      "reward": "50K Gems",
-      "date": "2026-11-30T14:32:53.757Z",
+      "code": "MAJORUPDATE",
+      "reward": "SP",
+      "date": "2026-11-30T15:08:43.596Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "tank-game",
-      "gameName": "Tank Game",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/tank-game"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "TRADEMARKET",
-      "reward": "25K Gems",
-      "date": "2026-11-30T14:32:53.319Z",
+      "code": "COOLLITTLEUPDATE",
+      "reward": "SP",
+      "date": "2026-11-30T15:08:43.286Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "anime-final-quest",
-      "gameName": "Anime Final Quest",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "LORD",
-      "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
-      "date": "2026-11-30T14:31:56.420Z",
+      "code": "MOREGIFTSFROMUS",
+      "reward": "5 Flow Spins, 5 Weapon Spins",
+      "date": "2026-11-30T15:08:43.091Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "anime-final-quest",
-      "gameName": "Anime Final Quest",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "HELLOHELLO",
-      "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
-      "date": "2026-11-30T14:31:55.896Z",
+      "code": "GIFTFROMUS",
+      "reward": "400 Ego Coins, 5 Lucky Flow Spins, 12 Flow Spins, 12 Weapon Spins, 5 Lucky Rolls",
+      "date": "2026-11-30T15:08:42.904Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "anime-final-quest",
-      "gameName": "Anime Final Quest",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "ASTO",
-      "reward": "1 Shiny Crystal",
-      "date": "2026-11-30T14:31:54.013Z",
+      "code": "SKIPMATCHFIXED",
+      "reward": "3 Lucky Flow Spins, 3 Lucky Rolls, 5 Flow Spins, 5 Weapon Spins",
+      "date": "2026-11-30T15:08:42.731Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "anime-card-collection",
-      "gameName": "Anime Card Collection",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-card-collection"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "SeventySixCode",
-      "reward": null,
-      "date": "2026-11-30T14:36:04.687Z",
+      "code": "CONSOLEFIXES",
+      "reward": "3 Lucky Flow Spins, 3 Lucky Rolls, 5 Flow Spins, 5 Weapon Spins",
+      "date": "2026-11-30T15:08:42.564Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "heavyweight-fishing",
-      "gameName": "Heavyweight Fishing",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/heavyweight-fishing"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "WeeklyUPD5",
-      "reward": null,
-      "date": "2026-11-30T14:35:32.254Z",
+      "code": "ANOTHERCODE",
+      "reward": "3 Lucky Flow Spins, 3 Lucky Rolls, 5 Flow Spins, 5 Weapon Spins",
+      "date": "2026-11-30T15:08:42.401Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "heavyweight-fishing",
-      "gameName": "Heavyweight Fishing",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/heavyweight-fishing"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "85MVisits",
-      "reward": null,
-      "date": "2026-11-30T14:35:31.419Z",
+      "code": "MANYFIXES",
+      "reward": "4 Lucky Flow Spins, 4 Lucky Rolls, 10 Flow Spins, 10 Weapon Spins",
+      "date": "2026-11-30T15:08:42.229Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "bubble-gum-simulator-infinity",
-      "gameName": "Bubble Gum Simulator INFINITY",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/bubble-gum-simulator-infinity"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "christmas2026",
-      "reward": null,
-      "date": "2026-11-30T14:36:23.807Z",
+      "code": "FIXERUP",
+      "reward": "3 Lucky Flow Spins, 3 Lucky Rolls, 5 Flow Spins, 5 Weapon Spins",
+      "date": "2026-11-30T15:08:42.049Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "saber-simulator",
-      "gameName": "Saber Simulator",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/saber-simulator"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "BLACKFRIDAY26",
-      "reward": null,
-      "date": "2026-11-30T14:34:11.412Z",
+      "code": "GIFTSTOTHECOMMUNITY",
+      "reward": "3 Lucky Flow Spins, 3 Lucky Rolls, 5 Flow Spins, 5 Weapon Spins",
+      "date": "2026-11-30T15:08:41.877Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     },
     {
-      "game": "clover-retribution",
-      "gameName": "Clover Retribution",
+      "game": "start-your-blue-lock-career",
+      "gameName": "Start Your Blue Lock Career",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
+        "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
       },
-      "code": "!soloclosedprealpha",
-      "reward": "150 Spins",
-      "date": "2026-11-30T14:32:09.226Z",
+      "code": "EVENMOREFIXES",
+      "reward": "3 Lucky Flow Spins, 3 Lucky Rolls, 5 Flow Spins, 5 Weapon Spins",
+      "date": "2026-11-30T15:08:41.677Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "clover-retribution",
-      "gameName": "Clover Retribution",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
-      },
-      "code": "!latethanksgiving",
-      "reward": "100 Spins",
-      "date": "2026-11-30T14:32:08.760Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "pixel-blade",
-      "gameName": "Pixel Blade",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/pixel-blade"
-      },
-      "code": "MAGECLASS",
-      "reward": null,
-      "date": "2026-11-30T14:34:13.859Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "noob-incremental",
-      "gameName": "Noob Incremental",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/noob-incremental"
-      },
-      "code": "JAPANWORLD",
-      "reward": null,
-      "date": "2026-11-30T14:36:00.768Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "noob-incremental",
-      "gameName": "Noob Incremental",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/noob-incremental"
-      },
-      "code": "REALM7ISHERE",
-      "reward": null,
-      "date": "2026-11-30T14:35:59.854Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "arm-wrestle-simulator",
-      "gameName": "Arm Wrestle Simulator",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/arm-wrestle-simulator"
-      },
-      "code": "christmasexpress",
-      "reward": null,
-      "date": "2026-11-30T14:32:59.336Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "throw-a-coin",
-      "gameName": "Throw a Coin",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/throw-a-coin"
-      },
-      "code": "WORLD13",
-      "reward": null,
-      "date": "2026-11-30T14:38:54.236Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "project-baki-3",
-      "gameName": "Project Baki 3",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/project-baki-3"
-      },
-      "code": "OUTLAWSINTHEAIR",
-      "reward": null,
-      "date": "2026-11-30T14:34:10.806Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "ninja-time",
-      "gameName": "Ninja Time",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
-      },
-      "code": "TyphoonRework!",
-      "reward": "20 Spins",
-      "date": "2026-11-30T14:36:21.094Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "ninja-time",
-      "gameName": "Ninja Time",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
-      },
-      "code": "ImprovementsAllAround!",
-      "reward": "30 Spins",
-      "date": "2026-11-30T14:36:20.442Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "ninja-time",
-      "gameName": "Ninja Time",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
-      },
-      "code": "GivingThanks!",
-      "reward": "20 Spins",
-      "date": "2026-11-30T14:35:57.939Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "resource-incremental",
-      "gameName": "Resource Incremental",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/resource-incremental"
-      },
-      "code": "7.5MEvent",
-      "reward": null,
-      "date": "2026-11-30T14:35:46.233Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "battle-for-dream-island-again",
-      "gameName": "Battle for Dream Island Again",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/battle-for-dream-island-again"
-      },
-      "code": "BFDIMEALCOMBO",
-      "reward": null,
-      "date": "2026-11-30T14:33:06.665Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "hots-rng",
-      "gameName": "Hot's RNG",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/hots-rng"
-      },
-      "code": "BlackFriday",
-      "reward": null,
-      "date": "2026-11-30T14:34:16.946Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "it-girl",
-      "gameName": "IT GIRL",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/it-girl"
-      },
-      "code": "TWOMILLIONMEMBERS",
-      "reward": "2,000 Diamonds",
-      "date": "2026-11-30T14:33:24.865Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "animatronic-nights",
-      "gameName": "Animatronic Nights",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/animatronic-nights"
-      },
-      "code": "WINTER2026",
-      "reward": null,
-      "date": "2026-11-30T14:33:55.338Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "the-forge",
-      "gameName": "The Forge",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/the-forge"
-      },
-      "code": "HOTFIXDUNGEONS",
-      "reward": null,
-      "date": "2026-11-30T14:36:03.364Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "the-forge",
-      "gameName": "The Forge",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/the-forge"
-      },
-      "code": "MASTERY",
-      "reward": null,
-      "date": "2026-11-30T14:36:02.790Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "ultimate-tower-defense",
-      "gameName": "Ultimate Tower Defense",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/ultimate-tower-defense"
-      },
-      "code": "WinterTomorrow",
-      "reward": "Double Gold Boost (1 day)",
-      "date": "2026-11-30T14:34:09.429Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "ultimate-tower-defense",
-      "gameName": "Ultimate Tower Defense",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/ultimate-tower-defense"
-      },
-      "code": "Update576",
-      "reward": null,
-      "date": "2026-11-30T14:34:02.349Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "mount-rng",
-      "gameName": "Mount RNG",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/mount-rng"
-      },
-      "code": "CHRISTMAS2026",
-      "reward": null,
-      "date": "2026-11-30T14:33:05.314Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-crusaders",
-      "gameName": "Anime Crusaders",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-crusaders"
-      },
-      "code": "NEWUPDATETOKYO",
-      "reward": null,
-      "date": "2026-11-30T14:38:34.378Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-crusaders",
-      "gameName": "Anime Crusaders",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-crusaders"
-      },
-      "code": "LETSGOGHOULS",
-      "reward": null,
-      "date": "2026-11-30T14:38:33.822Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-crusaders",
-      "gameName": "Anime Crusaders",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-crusaders"
-      },
-      "code": "GHOULYEAR",
-      "reward": null,
-      "date": "2026-11-30T14:38:33.199Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-crusaders",
-      "gameName": "Anime Crusaders",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-crusaders"
-      },
-      "code": "ETOSHINYSOON",
-      "reward": null,
-      "date": "2026-11-30T14:38:32.658Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-breaker",
-      "gameName": "Anime Breaker",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
-      },
-      "code": "OCCULTTREE",
-      "reward": null,
-      "date": "2026-11-30T14:38:51.960Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-breaker",
-      "gameName": "Anime Breaker",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
-      },
-      "code": "MECHAFORGE",
-      "reward": null,
-      "date": "2026-11-30T14:38:50.728Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-breaker",
-      "gameName": "Anime Breaker",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
-      },
-      "code": "LUCKYCATS",
-      "reward": null,
-      "date": "2026-11-30T14:38:49.025Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-breaker",
-      "gameName": "Anime Breaker",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
-      },
-      "code": "HAUNTEDHOUSE",
-      "reward": null,
-      "date": "2026-11-30T14:38:48.260Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-breaker",
-      "gameName": "Anime Breaker",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-breaker"
-      },
-      "code": "CATAWAKENING",
-      "reward": null,
-      "date": "2026-11-30T14:38:47.800Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "fishing-master",
-      "gameName": "Fishing Master",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/fishing-master"
-      },
-      "code": "PRO700",
-      "reward": null,
-      "date": "2026-11-30T14:36:59.516Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "fishing-master",
-      "gameName": "Fishing Master",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/fishing-master"
-      },
-      "code": "NEWBIE100",
-      "reward": null,
-      "date": "2026-11-30T14:36:58.906Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "destroy-a-vault",
-      "gameName": "Destroy a Vault",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/destroy-a-vault"
-      },
-      "code": "EMPEROR",
-      "reward": "1 Kingdom Commander Crate",
-      "date": "2026-11-30T14:35:36.502Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "destroy-a-vault",
-      "gameName": "Destroy a Vault",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/destroy-a-vault"
-      },
-      "code": "KINGDOM2",
-      "reward": "20 Admin Shards",
-      "date": "2026-11-30T14:35:35.733Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "destroy-a-vault",
-      "gameName": "Destroy a Vault",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/destroy-a-vault"
-      },
-      "code": "WORLDBOSS",
-      "reward": "1 Admin Crate",
-      "date": "2026-11-30T14:35:34.990Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "build-a-phone-empire",
-      "gameName": "Build a Phone Empire",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/build-a-phone-empire"
-      },
-      "code": "MERRYXMAS",
-      "reward": null,
-      "date": "2026-11-30T14:37:05.375Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-ball-duels",
-      "gameName": "Anime Ball Duels",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-ball-duels"
-      },
-      "code": "ANIMETOWER",
-      "reward": null,
-      "date": "2026-11-30T14:33:03.944Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-ball-duels",
-      "gameName": "Anime Ball Duels",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-ball-duels"
-      },
-      "code": "DARKTRIAD",
-      "reward": null,
-      "date": "2026-11-30T14:33:03.304Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "anime-ball-duels",
-      "gameName": "Anime Ball Duels",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-ball-duels"
-      },
-      "code": "RIPGPU",
-      "reward": null,
-      "date": "2026-11-30T14:33:02.883Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "harpoon-a-fish",
-      "gameName": "Harpoon a Fish",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/harpoon-a-fish"
-      },
-      "code": "SCARY",
-      "reward": "2 Bag Potions (Tier 3)",
-      "date": "2026-11-30T14:32:35.458Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "harpoon-a-fish",
-      "gameName": "Harpoon a Fish",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/harpoon-a-fish"
-      },
-      "code": "BERMUDA",
-      "reward": "Secret Key, 3,000 XP",
-      "date": "2026-11-30T14:32:35.028Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "sell-fries",
-      "gameName": "Sell Fries",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/sell-fries"
-      },
-      "code": "Jolly",
-      "reward": null,
-      "date": "2026-11-30T14:35:33.139Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "night-rider",
-      "gameName": "Night Rider",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/night-rider"
-      },
-      "code": "WINTEREVENT",
-      "reward": "15K Cash, Double Cash & XP (30 minutes)",
-      "date": "2026-11-30T14:36:19.460Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "power-lifters",
-      "gameName": "Power Lifters",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/power-lifters"
-      },
-      "code": "RESTART!",
-      "reward": "10K Cash, 1.5x Gains & Regen (15 minutes)",
-      "date": "2026-11-30T14:41:41.099Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "power-lifters",
-      "gameName": "Power Lifters",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/power-lifters"
-      },
-      "code": "CONSOLESUPPORT",
-      "reward": "20K Cash, 5 Gene Rolls, Double Gains & Regen (30 minutes)",
-      "date": "2026-11-30T14:41:40.024Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "analog",
-      "gameName": "Analog",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/analog"
-      },
-      "code": "SORRYFORDELAY200",
-      "reward": null,
-      "date": "2026-11-30T14:37:04.933Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "analog",
-      "gameName": "Analog",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/analog"
-      },
-      "code": "LUCKY3",
-      "reward": null,
-      "date": "2026-11-30T14:37:03.815Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "analog",
-      "gameName": "Analog",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/analog"
-      },
-      "code": "ELDERMIMICPART2",
-      "reward": null,
-      "date": "2026-11-30T14:37:03.247Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "1m-clicks-to-escape",
-      "gameName": "1M Clicks To Escape",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/1m-clicks-to-escape"
-      },
-      "code": "WINTER",
-      "reward": null,
-      "date": "2026-11-30T14:33:06.190Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
-    },
-    {
-      "game": "jujutsu-farm",
-      "gameName": "Jujutsu Farm",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-farm"
-      },
-      "code": "LAWYER",
-      "reward": null,
-      "date": "2026-11-30T14:38:54.724Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-11-30T15:02:32.822Z",
-      "fetchedAt": "2026-11-30T15:02:32.822Z"
+      "firstSeenAt": "2026-11-30T16:02:55.489Z",
+      "fetchedAt": "2026-11-30T16:02:55.489Z"
     }
   ],
   "bulkGames": []
