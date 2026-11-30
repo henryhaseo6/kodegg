@@ -1,290 +1,164 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "clover-retribution",
-    "name": "Clover Retribution",
-    "displayName": "[PAINT MAGIC!] Clover Retribution",
-    "slug": "clover-retribution",
-    "players": 1155,
-    "redeemNote": {
-      "en": "To use most of the codes in Clover Retribution, you must be in the Clover Retribution Roblox Community.",
-      "links": [
-        {
-          "label": "Clover Retribution Roblox Community",
-          "url": "https://www.roblox.com/share/g/15890651"
-        }
-      ],
-      "kind": "syarat"
-    },
+    "id": "collect-the-alphabet",
+    "name": "Collect The Alphabet",
+    "displayName": "[❄️] Collect The Alphabet",
+    "slug": "collect-the-alphabet",
+    "players": 681,
+    "redeemNote": null,
     "alias": null,
-    "rank": 1155,
+    "rank": 681,
     "newCodes": [
       {
-        "game": "clover-retribution",
-        "gameName": "Clover Retribution",
+        "game": "collect-the-alphabet",
+        "gameName": "Collect The Alphabet",
         "source": "RoCodes.gg",
         "sources": [
           "RoCodes.gg"
         ],
         "sourceUrls": {
-          "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
+          "RoCodes.gg": "https://rocodes.gg/codes/collect-the-alphabet"
         },
-        "code": "!soloclosedprealpha",
-        "reward": "150 Spins",
-        "date": "2026-11-30T14:32:09.226Z",
+        "code": "PART1",
+        "reward": null,
+        "date": "2026-11-30T16:11:00.057Z",
         "endsAt": null,
         "verified": false,
-        "firstSeenAt": "2026-11-30T15:02:32.822Z",
-        "fetchedAt": "2026-11-30T15:02:32.822Z"
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
       },
       {
-        "game": "clover-retribution",
-        "gameName": "Clover Retribution",
+        "game": "collect-the-alphabet",
+        "gameName": "Collect The Alphabet",
         "source": "RoCodes.gg",
         "sources": [
           "RoCodes.gg"
         ],
         "sourceUrls": {
-          "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
+          "RoCodes.gg": "https://rocodes.gg/codes/collect-the-alphabet"
         },
-        "code": "!latethanksgiving",
-        "reward": "100 Spins",
-        "date": "2026-11-30T14:32:08.760Z",
+        "code": "CHILLY",
+        "reward": null,
+        "date": "2026-11-30T16:10:59.592Z",
         "endsAt": null,
         "verified": false,
-        "firstSeenAt": "2026-11-30T15:02:32.822Z",
-        "fetchedAt": "2026-11-30T15:02:32.822Z"
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
       }
     ],
-    "activeCount": 9,
-    "fetchedAt": "2026-11-30T15:02:32.822Z",
+    "activeCount": 15,
+    "fetchedAt": "2026-11-30T17:02:32.149Z",
     "displayCodes": [
       {
-        "code": "!soloclosedprealpha",
-        "reward": "150 Spins",
+        "code": "PART1",
+        "reward": "",
         "isNew": true
       },
       {
-        "code": "!latethanksgiving",
-        "reward": "100 Spins",
+        "code": "CHILLY",
+        "reward": "",
         "isNew": true
       },
       {
-        "code": "!spins200surelythiswasntused",
-        "reward": "200 Spins",
+        "code": "WINTERSOON",
+        "reward": "",
         "isNew": false
       },
       {
-        "code": "!treereset",
-        "reward": "1 Elixir of Reflection",
+        "code": "CONSOLE",
+        "reward": "2 Mutation Luck Potions",
         "isNew": false
       },
       {
-        "code": "!imbackfromthetrip",
-        "reward": "200 Spins.You need to be at least Level 40 to use this code",
+        "code": "AUTUMN",
+        "reward": "4 Mythic Packs",
         "isNew": false
       },
       {
-        "code": "!bosshunter350",
-        "reward": "Boss Ticket",
+        "code": "GALAXY",
+        "reward": "4 Mythic Packs",
         "isNew": false
       },
       {
-        "code": "!freeracestorage5",
-        "reward": "Race Storage Slot",
+        "code": "GOLDEN",
+        "reward": "2 Double Mutation Luck Potions",
         "isNew": false
       },
       {
-        "code": "!freeskilltreeresettwo",
-        "reward": "Skill Tree Reset",
+        "code": "GREEK24",
+        "reward": "4 Mythic Packs",
         "isNew": false
       },
       {
-        "code": "!freeskilltreereset",
-        "reward": "Skill Reset",
+        "code": "ALPHABET2",
+        "reward": "4 Mythic Packs",
+        "isNew": false
+      },
+      {
+        "code": "MASTER",
+        "reward": "3x Mythic Packs, Double Luck Potion",
         "isNew": false
       }
     ],
     "descCodes": [
       {
-        "code": "!soloclosedprealpha",
-        "reward": "150 Spins",
+        "code": "PART1",
+        "reward": "",
         "isNew": true
       },
       {
-        "code": "!latethanksgiving",
-        "reward": "100 Spins",
+        "code": "CHILLY",
+        "reward": "",
         "isNew": true
       },
       {
-        "code": "!spins200surelythiswasntused",
-        "reward": "200 Spins",
+        "code": "WINTERSOON",
+        "reward": "",
         "isNew": false
       },
       {
-        "code": "!treereset",
-        "reward": "1 Elixir of Reflection",
+        "code": "CONSOLE",
+        "reward": "2 Mutation Luck Potions",
         "isNew": false
       },
       {
-        "code": "!imbackfromthetrip",
-        "reward": "200 Spins.You need to be at least Level 40 to use this code",
+        "code": "AUTUMN",
+        "reward": "4 Mythic Packs",
         "isNew": false
       },
       {
-        "code": "!bosshunter350",
-        "reward": "Boss Ticket",
+        "code": "GALAXY",
+        "reward": "4 Mythic Packs",
         "isNew": false
       },
       {
-        "code": "!freeracestorage5",
-        "reward": "Race Storage Slot",
+        "code": "GOLDEN",
+        "reward": "2 Double Mutation Luck Potions",
         "isNew": false
       },
       {
-        "code": "!freeskilltreeresettwo",
-        "reward": "Skill Tree Reset",
-        "isNew": false
-      }
-    ],
-    "allCodes": [
-      "!spins200surelythiswasntused",
-      "!soloclosedprealpha",
-      "!latethanksgiving",
-      "!bosshunter350",
-      "!freeskilltreeresettwo",
-      "!freeskilltreereset",
-      "!treereset",
-      "!imbackfromthetrip",
-      "!freeracestorage5"
-    ]
-  },
-  {
-    "platform": "ROBLOX",
-    "id": "anime-final-quest",
-    "name": "Anime Final Quest",
-    "displayName": "[ASTA] Anime Final Quest",
-    "slug": "anime-final-quest",
-    "players": 812,
-    "redeemNote": {
-      "en": "To use codes in Anime Final Quest, you must first join the Anime Final Quest Roblox Community.",
-      "links": [
-        {
-          "label": "Anime Final Quest Roblox Community",
-          "url": "https://www.roblox.com/communities/34258454/Anime-Final-Quest#!/about"
-        }
-      ],
-      "kind": "syarat"
-    },
-    "alias": null,
-    "rank": 812,
-    "newCodes": [
-      {
-        "game": "anime-final-quest",
-        "gameName": "Anime Final Quest",
-        "source": "RoCodes.gg",
-        "sources": [
-          "RoCodes.gg"
-        ],
-        "sourceUrls": {
-          "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
-        },
-        "code": "LORD",
-        "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
-        "date": "2026-11-30T14:31:56.420Z",
-        "endsAt": null,
-        "verified": false,
-        "firstSeenAt": "2026-11-30T15:02:32.822Z",
-        "fetchedAt": "2026-11-30T15:02:32.822Z"
-      },
-      {
-        "game": "anime-final-quest",
-        "gameName": "Anime Final Quest",
-        "source": "RoCodes.gg",
-        "sources": [
-          "RoCodes.gg"
-        ],
-        "sourceUrls": {
-          "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
-        },
-        "code": "HELLOHELLO",
-        "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
-        "date": "2026-11-30T14:31:55.896Z",
-        "endsAt": null,
-        "verified": false,
-        "firstSeenAt": "2026-11-30T15:02:32.822Z",
-        "fetchedAt": "2026-11-30T15:02:32.822Z"
-      },
-      {
-        "game": "anime-final-quest",
-        "gameName": "Anime Final Quest",
-        "source": "RoCodes.gg",
-        "sources": [
-          "RoCodes.gg"
-        ],
-        "sourceUrls": {
-          "RoCodes.gg": "https://rocodes.gg/codes/anime-final-quest"
-        },
-        "code": "ASTO",
-        "reward": "1 Shiny Crystal",
-        "date": "2026-11-30T14:31:54.013Z",
-        "endsAt": null,
-        "verified": false,
-        "firstSeenAt": "2026-11-30T15:02:32.822Z",
-        "fetchedAt": "2026-11-30T15:02:32.822Z"
-      }
-    ],
-    "activeCount": 4,
-    "fetchedAt": "2026-11-30T15:02:32.822Z",
-    "displayCodes": [
-      {
-        "code": "LORD",
-        "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
-        "isNew": true
-      },
-      {
-        "code": "HELLOHELLO",
-        "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
-        "isNew": true
-      },
-      {
-        "code": "ASTO",
-        "reward": "1 Shiny Crystal",
-        "isNew": true
-      },
-      {
-        "code": "REAWAKENUPDATECODE",
-        "reward": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "LORD",
-        "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
-        "isNew": true
-      },
-      {
-        "code": "HELLOHELLO",
-        "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
-        "isNew": true
-      },
-      {
-        "code": "ASTO",
-        "reward": "1 Shiny Crystal",
-        "isNew": true
-      },
-      {
-        "code": "REAWAKENUPDATECODE",
-        "reward": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
+        "code": "GREEK24",
+        "reward": "4 Mythic Packs",
         "isNew": false
       }
     ],
     "allCodes": [
-      "LORD",
-      "HELLOHELLO",
-      "ASTO",
-      "REAWAKENUPDATECODE"
+      "PART1",
+      "CHILLY",
+      "WINTERSOON",
+      "CONSOLE",
+      "AUTUMN",
+      "GALAXY",
+      "GOLDEN",
+      "GREEK24",
+      "ALPHABET2",
+      "MASTER",
+      "1MMEMBERS",
+      "UPDATE3",
+      "OPCODE",
+      "VOLCANO",
+      "TIME"
     ]
   },
   {
@@ -418,6 +292,230 @@
       "SPOOKY",
       "COVEUPDATE",
       "KAIJUEVENT"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "anime-apocalypse",
+    "name": "Anime Apocalypse",
+    "displayName": "[UPD!] Anime Apocalypse",
+    "slug": "anime-apocalypse",
+    "players": 507,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 507,
+    "newCodes": [
+      {
+        "game": "anime-apocalypse",
+        "gameName": "Anime Apocalypse",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-apocalypse"
+        },
+        "code": "SORRYFORSHUTDOWNN",
+        "reward": null,
+        "date": "2026-11-30T16:07:57.260Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
+      },
+      {
+        "game": "anime-apocalypse",
+        "gameName": "Anime Apocalypse",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-apocalypse"
+        },
+        "code": "INCARNATIONOFHOPE",
+        "reward": null,
+        "date": "2026-11-30T16:07:56.267Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
+      },
+      {
+        "game": "anime-apocalypse",
+        "gameName": "Anime Apocalypse",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-apocalypse"
+        },
+        "code": "ECLIPSEHOTFIX",
+        "reward": null,
+        "date": "2026-11-30T16:07:55.699Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
+      },
+      {
+        "game": "anime-apocalypse",
+        "gameName": "Anime Apocalypse",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-apocalypse"
+        },
+        "code": "BLOODSTAINEDWARRIOR",
+        "reward": null,
+        "date": "2026-11-30T16:07:55.136Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
+      }
+    ],
+    "activeCount": 41,
+    "fetchedAt": "2026-11-30T17:02:32.149Z",
+    "displayCodes": [
+      {
+        "code": "SORRYFORSHUTDOWNN",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "INCARNATIONOFHOPE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ECLIPSEHOTFIX",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BLOODSTAINEDWARRIOR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "INDOMITABLEHOTFIX",
+        "reward": "1,000,000 Coins, 100 Lucky Ability Spins and 100 Lucky Gadget Spins",
+        "isNew": false
+      },
+      {
+        "code": "SORCERERKILLERHOTFIX",
+        "reward": "1,000,000 Coins, 100 Lucky Ability Spins, and 100 Lucky Gadget Spins",
+        "isNew": false
+      },
+      {
+        "code": "SORCERERKILLER",
+        "reward": "300,000 Coins, 15 Raid Ticket, 20x Trait Reroll, 15x Lucky Ability Spins, 15x Lucky Gadgets Spins and x2 Drops (30 Mins)",
+        "isNew": false
+      },
+      {
+        "code": "INDOMITABLE",
+        "reward": "300,000 Coins, 15 Raid Ticket, 20x Trait Reroll, 15x Lucky Ability Spins, 15x Lucky Gadgets Spins and x2 Drops (30 Mins)",
+        "isNew": false
+      },
+      {
+        "code": "COSMICGAROU",
+        "reward": "300,000 Coins, 15 Raid Tickets, 20 Trait Rerolls, 10 Boss Fragments, 15 Lucky Ability Spins, 15 Lucky Gadget Spins, and 2x Coins (30 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "COSMICENTITY",
+        "reward": "300,000 Coins, 15 Raid Tickets, 20 Trait Rerolls, 15 Lucky Ability Spins, 15 Lucky Gadget Spins, and 2x Drops (30 Minutes)",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SORRYFORSHUTDOWNN",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "INCARNATIONOFHOPE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ECLIPSEHOTFIX",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BLOODSTAINEDWARRIOR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "INDOMITABLEHOTFIX",
+        "reward": "1,000,000 Coins, 100 Lucky Ability Spins and 100 Lucky Gadget Spins",
+        "isNew": false
+      },
+      {
+        "code": "SORCERERKILLERHOTFIX",
+        "reward": "1,000,000 Coins, 100 Lucky Ability Spins, and 100 Lucky Gadget Spins",
+        "isNew": false
+      },
+      {
+        "code": "SORCERERKILLER",
+        "reward": "300,000 Coins, 15 Raid Ticket, 20x Trait Reroll, 15x Lucky Ability Spins, 15x Lucky Gadgets Spins and x2 Drops (30 Mins)",
+        "isNew": false
+      },
+      {
+        "code": "INDOMITABLE",
+        "reward": "300,000 Coins, 15 Raid Ticket, 20x Trait Reroll, 15x Lucky Ability Spins, 15x Lucky Gadgets Spins and x2 Drops (30 Mins)",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "SORRYFORSHUTDOWNN",
+      "INCARNATIONOFHOPE",
+      "ECLIPSEHOTFIX",
+      "BLOODSTAINEDWARRIOR",
+      "INDOMITABLEHOTFIX",
+      "SORCERERKILLERHOTFIX",
+      "SORCERERKILLER",
+      "INDOMITABLE",
+      "COSMICGAROU",
+      "COSMICENTITY",
+      "ULTRAINSTINCT",
+      "TRUEWARRIOR",
+      "PSYCHIC100",
+      "THEESPER",
+      "WAHRWELT",
+      "THECHAINED",
+      "HUTAO",
+      "GHOSTOFTHEFLAME",
+      "CYBERPSYCHOHOTFIX",
+      "SANDEVISTAN",
+      "CYBERPSYCHO",
+      "RAIDENSHOGUN",
+      "MUSOUSHINSETSU",
+      "BOMBDEVILHUNT",
+      "NIGHTTOKYOREZE",
+      "COREDEFENSE",
+      "DEMONICUNION",
+      "HALLOWEEN",
+      "CHAINSAWMAN",
+      "MajesticHotfixes",
+      "CURSEDSHIBUYA",
+      "TRANSCENDENT",
+      "INVASION",
+      "STEELRIDER",
+      "JOHNNY",
+      "GUILDBATTLES",
+      "SUBARU",
+      "WORLDBOSS",
+      "ZOLTRAAK",
+      "GUILDWARS",
+      "COPYCAT"
     ]
   },
   {
@@ -806,6 +904,151 @@
       "SORRYMOON",
       "RELEASE",
       "PLAYBOX"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "fall-for-brainrots",
+    "name": "Fall For Brainrots",
+    "displayName": "Fall For Brainrots! 🪂",
+    "slug": "fall-for-brainrots",
+    "players": 216,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 216,
+    "newCodes": [
+      {
+        "game": "fall-for-brainrots",
+        "gameName": "Fall For Brainrots",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/fall-for-brainrots"
+        },
+        "code": "GIVEMEFRAGMENTS",
+        "reward": null,
+        "date": "2026-11-30T16:07:58.101Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
+      },
+      {
+        "game": "fall-for-brainrots",
+        "gameName": "Fall For Brainrots",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/fall-for-brainrots"
+        },
+        "code": "GIVEMEBARRIERS",
+        "reward": null,
+        "date": "2026-11-30T16:06:38.812Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-11-30T17:02:32.149Z",
+        "fetchedAt": "2026-11-30T17:02:32.149Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2026-11-30T17:02:32.149Z",
+    "displayCodes": [
+      {
+        "code": "GIVEMEFRAGMENTS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "GIVEMEBARRIERS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ALIENUPDATE",
+        "reward": "15,000 Barrier Tokens, 100 Admin Coins, 2 Spins, a 41 Lucky Block, and 250 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "4POINT5MILLMEMBERS",
+        "reward": "50,000 Barrier Tokens, 300 Admin Coins, 3 Spins, 3 41 Lucky Blocks, and 500 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "BOUNTYUPDATE",
+        "reward": "15,000 Barrier Tokens, 100 Admin Coins, 2 Spins, a 41 luck Block, and 250 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "1POINT5MILLFAVS",
+        "reward": "50,000 Barrier Tokens, 300 Admin Coins, 3 Spins, 3 41 luck Block, and 500 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "GIVEMEBUFFSUPDATE",
+        "reward": "50,000 Barrier Tokens, 300 Admin Coins, 3 Spins, 3 41 luck Block, and 500 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "3NEWZONES",
+        "reward": "50 Admin Coins, Galaxy Cappuccino Assassin",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "GIVEMEFRAGMENTS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "GIVEMEBARRIERS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ALIENUPDATE",
+        "reward": "15,000 Barrier Tokens, 100 Admin Coins, 2 Spins, a 41 Lucky Block, and 250 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "4POINT5MILLMEMBERS",
+        "reward": "50,000 Barrier Tokens, 300 Admin Coins, 3 Spins, 3 41 Lucky Blocks, and 500 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "BOUNTYUPDATE",
+        "reward": "15,000 Barrier Tokens, 100 Admin Coins, 2 Spins, a 41 luck Block, and 250 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "1POINT5MILLFAVS",
+        "reward": "50,000 Barrier Tokens, 300 Admin Coins, 3 Spins, 3 41 luck Block, and 500 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "GIVEMEBUFFSUPDATE",
+        "reward": "50,000 Barrier Tokens, 300 Admin Coins, 3 Spins, 3 41 luck Block, and 500 Fragments",
+        "isNew": false
+      },
+      {
+        "code": "3NEWZONES",
+        "reward": "50 Admin Coins, Galaxy Cappuccino Assassin",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "GIVEMEFRAGMENTS",
+      "GIVEMEBARRIERS",
+      "ALIENUPDATE",
+      "4POINT5MILLMEMBERS",
+      "BOUNTYUPDATE",
+      "1POINT5MILLFAVS",
+      "GIVEMEBUFFSUPDATE",
+      "3NEWZONES"
     ]
   },
   {
