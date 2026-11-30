@@ -1271,12 +1271,6 @@
   "at": 1795140162763,
   "gagal": true
  },
- "catch-big-bass": {
-  "at": 1795140162763,
-  "place": 74991411879273,
-  "kode": 5,
-  "nama": "Catch Big Bass"
- },
  "unfamiliar": {
   "at": 1795140162763,
   "place": 81556645008577,
@@ -2308,5 +2302,11 @@
   "place": 96190085560355,
   "kode": 35,
   "nama": "TAHO!"
+ },
+ "paper-to-plane": {
+  "at": 1796032949094,
+  "place": 132583639194663,
+  "kode": 8,
+  "nama": "Paper To Plane"
  }
 }
