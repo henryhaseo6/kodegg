@@ -1589,12 +1589,6 @@
   "kode": 5,
   "nama": "Okishima:1336"
  },
- "animon-odyssey": {
-  "at": 1795186927982,
-  "place": 93789099622557,
-  "kode": 5,
-  "nama": "Animon Odyssey"
- },
  "origin": {
   "at": 1795186927982,
   "place": 110188171384837,
@@ -2297,16 +2291,28 @@
   "kode": 5,
   "nama": "Bikelife Poland"
  },
- "taho": {
-  "at": 1796025779130,
-  "place": 96190085560355,
-  "kode": 35,
-  "nama": "TAHO!"
- },
  "paper-to-plane": {
   "at": 1796032949094,
   "place": 132583639194663,
   "kode": 8,
   "nama": "Paper To Plane"
+ },
+ "imperial-tycoon": {
+  "at": 1796036558288,
+  "place": 129945793487493,
+  "kode": 5,
+  "nama": "Imperial Tycoon"
+ },
+ "build-a-car-company": {
+  "at": 1796036558288,
+  "place": 100169861827044,
+  "kode": 2,
+  "nama": "Build a Car Company"
+ },
+ "clear-bamboo": {
+  "at": 1796036558288,
+  "place": 125543011983622,
+  "kode": 2,
+  "nama": "Clear Bamboo"
  }
 }

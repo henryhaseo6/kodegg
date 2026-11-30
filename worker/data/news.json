@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-11-30T10:02:19.946Z",
+  "updatedAt": "2026-11-30T11:02:30.885Z",
   "counts": {
-    "active": 87,
+    "active": 88,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Version 3.4 New Stock in the Store",
+        "id": "Toko V3.4 | Detail Update"
+      },
+      "excerpt": {
+        "en": "Dear Proxies, Exciting new items will be available in the Store after the Version 3.4 update! 1. New Agent outfit arrivals in \"Today's Outfit\" Sunbringer: Moonlit Promenade • Sale ",
+        "id": "Dear Proxy: Setelah update V3.4, akan ada item baru di toko loh! I. Menambahkan Outfit Agen Baru di Outfit Hari Ini Outfit Sunbringer - \"Kelana Malam Berseri\" • Waktu Penjualan: Pe"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/0/7cf6d958a54211e515a89d7706e6df40_2535958331192087864.jpeg",
+      "url": "https://www.hoyolab.com/article/47610158",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-30T11:00:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
