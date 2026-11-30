@@ -2993,7 +2993,7 @@
   "radio": {
    "tulis": "Radio",
    "pertama": 1794657918395,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-11-30"
   },
   "apps": {
    "tulis": "Apps",
@@ -17548,7 +17548,7 @@
   "radio": {
    "tulis": "radio",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-20",
+   "terakhir": "2026-11-30",
    "awal": true
   },
   "stations": {
@@ -26586,7 +26586,7 @@
   "modifiers": {
    "tulis": "modifiers",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-02",
+   "terakhir": "2026-11-30",
    "awal": true
   },
   "badges": {
@@ -28666,7 +28666,7 @@
   "modifiers": {
    "tulis": "modifiers",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-02",
+   "terakhir": "2026-11-30",
    "awal": true
   },
   "balloon": {
@@ -40841,7 +40841,7 @@
   "mech": {
    "tulis": "Mech",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-11-30",
    "awal": true
   },
   "harness": {
@@ -63646,7 +63646,7 @@
   "radio": {
    "tulis": "Radio",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-11-30"
   },
   "lobbies": {
    "tulis": "lobbies",
@@ -67254,7 +67254,7 @@
   "modifiers": {
    "tulis": "modifiers",
    "pertama": 1786766794418,
-   "terakhir": "2026-10-02"
+   "terakhir": "2026-11-30"
   },
   "consoles": {
    "tulis": "CONSOLES",
@@ -68315,6 +68315,11 @@
   "crossroads": {
    "tulis": "Crossroads",
    "pertama": 1792613117417,
+   "terakhir": "2026-11-30"
+  },
+  "approval": {
+   "tulis": "approval",
+   "pertama": 1796000814412,
    "terakhir": "2026-11-30"
   }
  },
@@ -74034,12 +74039,12 @@
   "tuff": {
    "tulis": "tuff",
    "pertama": 1795248338432,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "guys": {
    "tulis": "guys",
    "pertama": 1795248338432,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   }
  },
  "soccer-card-draft": {
@@ -79800,27 +79805,27 @@
   "asymetrical": {
    "tulis": "asymetrical",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "opposed": {
    "tulis": "opposed",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "forsaken": {
    "tulis": "forsaken",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "daylight": {
    "tulis": "daylight",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "tries": {
    "tulis": "tries",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "loop": {
    "tulis": "loop",
@@ -79830,22 +79835,22 @@
   "flare": {
    "tulis": "flare",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "whilst": {
    "tulis": "whilst",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "general": {
    "tulis": "general",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "gradually": {
    "tulis": "gradually",
    "pertama": 1790078661993,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   }
  },
  "catch-dragons-to-defend": {
@@ -87532,32 +87537,32 @@
   "rochess": {
    "tulis": "RoChess",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "rated": {
    "tulis": "rated",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "chess": {
    "tulis": "chess",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "review": {
    "tulis": "Review",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "accuracy": {
    "tulis": "accuracy",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "scores": {
    "tulis": "scores",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "brilliant": {
    "tulis": "brilliant",
@@ -87567,12 +87572,12 @@
   "blunders": {
    "tulis": "blunders",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "analysis": {
    "tulis": "Analysis",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "bots": {
    "tulis": "bots",
@@ -87592,27 +87597,27 @@
   "openings": {
    "tulis": "openings",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "recognised": {
    "tulis": "recognised",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "blitz": {
    "tulis": "Blitz",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "rapid": {
    "tulis": "Rapid",
    "pertama": 1792753517276,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   },
   "excellent": {
    "tulis": "excellent",
    "pertama": 1794593124742,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-11-30"
   }
  },
  "cameraman-tower-defense": {
@@ -90070,6 +90075,21 @@
    "tulis": "JELLY",
    "pertama": 1794794759476,
    "terakhir": "2026-11-24"
+  },
+  "ricknmorty": {
+   "tulis": "RickNMorty",
+   "pertama": 1796000814412,
+   "terakhir": "2026-11-30"
+  },
+  "5kmembers": {
+   "tulis": "5KMembers",
+   "pertama": 1796000814412,
+   "terakhir": "2026-11-30"
+  },
+  "delayy": {
+   "tulis": "DELAYY",
+   "pertama": 1796000814412,
+   "terakhir": "2026-11-30"
   }
  },
  "portals": {
@@ -99661,7 +99681,7 @@
   "mech": {
    "tulis": "mech",
    "pertama": 1795144095947,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-11-30"
   },
   "mechs": {
    "tulis": "MECHS",
@@ -100334,6 +100354,21 @@
   "latvian": {
    "tulis": "Latvian",
    "pertama": 1795975575838,
+   "terakhir": "2026-11-30"
+  },
+  "window": {
+   "tulis": "window",
+   "pertama": 1796000814412,
+   "terakhir": "2026-11-30"
+  },
+  "decals": {
+   "tulis": "decals",
+   "pertama": 1796000814412,
+   "terakhir": "2026-11-30"
+  },
+  "sleigh": {
+   "tulis": "Sleigh",
+   "pertama": 1796000814412,
    "terakhir": "2026-11-30"
   }
  },
@@ -102318,6 +102353,11 @@
   "paints": {
    "tulis": "paints",
    "pertama": 1795367182504,
+   "terakhir": "2026-11-30"
+  },
+  "mech": {
+   "tulis": "Mech",
+   "pertama": 1796000814412,
    "terakhir": "2026-11-30"
   }
  },
