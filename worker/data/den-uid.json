@@ -1413,12 +1413,6 @@
   "kode": 1,
   "nama": "Thrift&Flip: Resell Tycoon"
  },
- "white-house-roleplay": {
-  "at": 1795140162763,
-  "place": 4838322068,
-  "kode": 1,
-  "nama": "White House Roleplay"
- },
  "leviathan-evolution": {
   "at": 1795140162763,
   "place": 73435402573922,
@@ -1517,12 +1511,6 @@
   "kode": 4,
   "nama": "Kizuna"
  },
- "clone-builders": {
-  "at": 1795179786426,
-  "place": 98456203230140,
-  "kode": 1,
-  "nama": "Clone Builders"
- },
  "1-jump-to-reach-the-sky": {
   "at": 1795179786426,
   "place": 80843646346809,
@@ -1576,12 +1564,6 @@
   "place": 95651261712519,
   "kode": 3,
   "nama": "Evil Crawling Things"
- },
- "clear-bamboo": {
-  "at": 1795179786426,
-  "place": 125543011983622,
-  "kode": 1,
-  "nama": "Clear Bamboo"
  },
  "throw-food-for-baddies": {
   "at": 1795179786426,
@@ -2231,12 +2213,6 @@
   "kode": 5,
   "nama": "Multiversal Piece"
  },
- "unfound": {
-  "at": 1795968166810,
-  "place": 116744559769479,
-  "kode": 5,
-  "nama": "Unfound"
- },
  "shindo-life": {
   "at": 1795997000270,
   "place": 4616652839,
@@ -2351,12 +2327,6 @@
   "kode": 5,
   "nama": "MALAM SAMA OPAH"
  },
- "undead-rng": {
-  "at": 1796011348871,
-  "place": 134259072195641,
-  "kode": 5,
-  "nama": "Undead RNG"
- },
  "taho": {
   "at": 1796011348871,
   "place": 96190085560355,
@@ -2368,5 +2338,11 @@
   "place": 132583639194663,
   "kode": 8,
   "nama": "Paper To Plane"
+ },
+ "pixel-boxing": {
+  "at": 1796018590036,
+  "place": 121146239585289,
+  "kode": 4,
+  "nama": "Pixel Boxing"
  }
 }

@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-11-30T05:02:59.982Z",
+  "updatedAt": "2026-11-30T06:03:02.953Z",
   "counts": {
-    "active": 85,
+    "active": 86,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "\"Filmgoer Thank-You Gift\" Event Details",
+        "id": "\"Hadiah Apresiasi Penayangan\" | Penjelasan Event"
+      },
+      "excerpt": {
+        "en": "Event Duration After the Version 3.4 update – 2027/01/13 05:59 (UTC+8) Event Details • During the event, purchasing Monochromes, New Eridu City Fund, cash-bought Gifts, and Inter-K",
+        "id": "[Waktu Event] Setelah update V3.4 - 2027/01/13 05:59 (UTC+8) [Penjelasan Event] • Selama event berlangsung, Proxy akan mendapatkan sejumlah Potongan Tiket Memorial saat melakukan p"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/0e408c09fd0288321d62e3b0108b47d2_6392223804212156498.jpeg",
+      "url": "https://www.hoyolab.com/article/47607877",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-30T06:00:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
