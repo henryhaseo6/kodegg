@@ -13255,6 +13255,26 @@
    "tulis": "prohibited",
    "pertama": 1788362338242,
    "terakhir": "2026-09-02"
+  },
+  "lord": {
+   "tulis": "Lord",
+   "pertama": 1796025995946,
+   "terakhir": "2026-11-30"
+  },
+  "hughmaen": {
+   "tulis": "Hughmaen",
+   "pertama": 1796025995946,
+   "terakhir": "2026-11-30"
+  },
+  "manor": {
+   "tulis": "Manor",
+   "pertama": 1796025995946,
+   "terakhir": "2026-11-30"
+  },
+  "tenant": {
+   "tulis": "Tenant",
+   "pertama": 1796025995946,
+   "terakhir": "2026-11-30"
   }
  },
  "devil-hunter": {
@@ -67041,7 +67061,7 @@
   "2mvisits": {
    "tulis": "2MVisits",
    "pertama": 1786716381735,
-   "terakhir": "2026-11-18",
+   "terakhir": "2026-11-30",
    "sudahPunya": true
   },
   "4mvisits": {
@@ -81997,7 +82017,7 @@
   "2mvisits": {
    "tulis": "2MVISITS",
    "pertama": 1790687167211,
-   "terakhir": "2026-11-18",
+   "terakhir": "2026-11-30",
    "sudahPunya": true
   },
   "circuits": {
@@ -92565,7 +92585,7 @@
   "2mvisits": {
    "tulis": "2MVISITS",
    "pertama": 1794107100323,
-   "terakhir": "2026-11-18"
+   "terakhir": "2026-11-30"
   },
   "5mvisits": {
    "tulis": "5MVISITS",
@@ -98829,6 +98849,16 @@
   "world6": {
    "tulis": "WORLD6",
    "pertama": 1795413963304,
+   "terakhir": "2026-11-30"
+  },
+  "10kccu": {
+   "tulis": "10KCCU",
+   "pertama": 1796025995946,
+   "terakhir": "2026-11-30"
+  },
+  "update5": {
+   "tulis": "UPDATE5",
+   "pertama": 1796025995946,
    "terakhir": "2026-11-30"
   }
  },
