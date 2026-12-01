@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-01T05:02:43.872Z",
+  "updatedAt": "2026-12-01T06:03:12.945Z",
   "counts": {
     "active": 89,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Ridu Renovation Talk Vol. 17 | New Gameplay & System Optimizations",
+        "id": "Bincang-bincang Renovasi Ridu Vol. 17: Gameplay Baru & Optimalisasi Sistem"
+      },
+      "excerpt": {
+        "en": "Hey Proxies! This time, we're bringing you the new gameplay and system optimization updates for Version 3.4. Let's check them out!",
+        "id": "Halo, Proxy! Kali ini kami akan memperkenalkan intel gameplay baru dan optimalisasi sistem V3.4. Ayo kita lihat sama-sama!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/9c60cc7bc9289790153fd908c40476b5_3481116967875663132.gif",
+      "url": "https://www.hoyolab.com/article/47618883",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-01T06:00:05.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -356,22 +372,6 @@
       "url": "https://www.hoyolab.com/article/47586385",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-28T03:00:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Agent Record | Cecilia",
-        "id": "Agent Record | Cecilia"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-11-28/transcoded/142126308778514632704_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47586020",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-28T02:05:04.000Z"
     },
     {
       "game": "gi",
