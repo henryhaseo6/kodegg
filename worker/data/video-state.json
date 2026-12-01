@@ -1,8 +1,7 @@
 {
-  "date": "2026-11-30",
-  "todayCount": 51,
+  "date": "2026-12-01",
+  "todayCount": 1,
   "posted": {
-    "kayak-and-surf:LUNARNEWYEAR": true,
     "kayak-and-surf:HORSE": true,
     "kayak-and-surf:JOINGROUP": true,
     "kayak-and-surf:WELCOME25": true,
@@ -4001,9 +4000,18 @@
     "volleyball-spike-evolved:REVAMP!": true,
     "volleyball-spike-evolved:12KCCU": true,
     "throw-food-for-baddies:3KDISCORD": true,
-    "roll-your-heroes:autoprestige": true
+    "roll-your-heroes:autoprestige": true,
+    "zzz:3bringer1202": true
   },
   "log": [
+    {
+      "at": "2026-12-01T13:06:36.668Z",
+      "game": "zzz",
+      "name": "Zenless Zone Zero",
+      "videoId": "xZ_4efkFgmA",
+      "title": "Zenless Zone Zero Codes (December 2026) 🎁 Kode Terbaru Update 1 Desember 2026 — KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-01T03:06:53.931Z",
       "game": "roll-your-heroes",
@@ -6394,14 +6402,6 @@
       "name": "Backseat Offroad",
       "videoId": "qIUEPYITnn8",
       "title": "Backseat Offroad Codes (November 2026) 🎁 Semua Kode Aktif Update 25 November 2026 — KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-11-25T07:06:51.508Z",
-      "game": "bobbys-daycare",
-      "name": "Bobby's Daycare",
-      "videoId": "d2IA2nZkIq8",
-      "title": "Bobby's Daycare Codes (November 2026) 🎁 Semua Kode Aktif Update 25 November 2026 — KodeGG",
       "mode": "upload"
     }
   ],

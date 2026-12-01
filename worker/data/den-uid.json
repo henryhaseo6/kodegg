@@ -1735,12 +1735,6 @@
   "kode": 3,
   "nama": "Uma Farm"
  },
- "lucky-egg-game": {
-  "at": 1795568606030,
-  "place": 108135740913885,
-  "kode": 1,
-  "nama": "Lucky Egg Game"
- },
  "snack-defense": {
   "at": 1795568606030,
   "place": 99714898369873,
@@ -2236,5 +2230,29 @@
   "place": 81556645008577,
   "kode": 1,
   "nama": "UNFAMILIAR"
+ },
+ "steal-and-build": {
+  "at": 1796130189185,
+  "place": 139151309871836,
+  "kode": 1,
+  "nama": "Steal and Build"
+ },
+ "fur-infection-outbreak": {
+  "at": 1796130189185,
+  "place": 120550559221143,
+  "kode": 1,
+  "nama": "Fur Infection Outbreak"
+ },
+ "white-house-roleplay": {
+  "at": 1796130189185,
+  "place": 4838322068,
+  "kode": 1,
+  "nama": "White House Roleplay"
+ },
+ "build-the-strongest-basketball-team": {
+  "at": 1796130189185,
+  "place": 88517352636886,
+  "kode": 4,
+  "nama": "Build The Strongest Basketball Team"
  }
 }
