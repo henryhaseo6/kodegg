@@ -2153,12 +2153,6 @@
   "kode": 42,
   "nama": "Anime vs Anime"
  },
- "corporate-empire-office-tycoon": {
-  "at": 1796090596628,
-  "place": 85123832119612,
-  "kode": 5,
-  "nama": "Corporate Empire: Office Tycoon"
- },
  "bikelife-poland": {
   "at": 1796112153136,
   "place": 78523422056857,
@@ -2249,10 +2243,16 @@
   "kode": 1,
   "nama": "Clone Builders"
  },
- "1-fighter-jet-evolution": {
-  "at": 1796151786897,
-  "place": 94492993443653,
+ "your-bank": {
+  "at": 1796155362311,
+  "place": 138030613822538,
+  "kode": 5,
+  "nama": "Your Bank"
+ },
+ "passport-plz": {
+  "at": 1796155362311,
+  "place": 81260950969822,
   "kode": 2,
-  "nama": "+1 Fighter Jet Evolution"
+  "nama": "passport plz"
  }
 }
