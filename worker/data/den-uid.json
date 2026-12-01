@@ -2195,12 +2195,6 @@
   "kode": 5,
   "nama": "Imperial Tycoon"
  },
- "lucky-egg-game": {
-  "at": 1796141010927,
-  "place": 108135740913885,
-  "kode": 1,
-  "nama": "Lucky Egg Game"
- },
  "steal-and-build": {
   "at": 1796141010927,
   "place": 139151309871836,
@@ -2231,16 +2225,34 @@
   "kode": 1,
   "nama": "Clone Builders"
  },
- "steal-from-the-sea": {
-  "at": 1796158982329,
-  "place": 121616655464769,
-  "kode": 6,
-  "nama": "Steal from the Sea"
- },
  "arcane101": {
   "at": 1796158982329,
   "place": 109209384799809,
   "kode": 5,
   "nama": "Arcane101"
+ },
+ "1-fighter-jet-evolution": {
+  "at": 1796161841677,
+  "place": 94492993443653,
+  "kode": 2,
+  "nama": "+1 Fighter Jet Evolution"
+ },
+ "boosted-legends": {
+  "at": 1796161841677,
+  "place": 108527941165408,
+  "kode": 18,
+  "nama": "Boosted Legends"
+ },
+ "build-the-strongest-basketball-team": {
+  "at": 1796161841677,
+  "place": 88517352636886,
+  "kode": 4,
+  "nama": "Build The Strongest Basketball Team"
+ },
+ "catch-big-bass": {
+  "at": 1796161841677,
+  "place": 74991411879273,
+  "kode": 5,
+  "nama": "Catch Big Bass"
  }
 }
