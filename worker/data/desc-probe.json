@@ -56770,7 +56770,7 @@
   "dropper": {
    "tulis": "Dropper",
    "pertama": 1786021440182,
-   "terakhir": "2026-08-21"
+   "terakhir": "2026-12-01"
   },
   "upgrader": {
    "tulis": "Upgrader",
@@ -56925,6 +56925,21 @@
   "poll": {
    "tulis": "poll",
    "pertama": 1794859583124,
+   "terakhir": "2026-12-01"
+  },
+  "bells": {
+   "tulis": "bells",
+   "pertama": 1796119601016,
+   "terakhir": "2026-12-01"
+  },
+  "spawned": {
+   "tulis": "spawned",
+   "pertama": 1796119601016,
+   "terakhir": "2026-12-01"
+  },
+  "colored": {
+   "tulis": "colored",
+   "pertama": 1796119601016,
    "terakhir": "2026-12-01"
   }
  },

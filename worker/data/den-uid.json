@@ -1039,12 +1039,6 @@
   "kode": 8,
   "nama": "Rooster Rivals"
  },
- "simple-drift": {
-  "at": 1794963743535,
-  "place": 72708474319092,
-  "kode": 5,
-  "nama": "Simple Drift"
- },
  "tiny-snipers": {
   "at": 1794963743535,
   "place": 76740361051685,
@@ -1062,24 +1056,6 @@
   "place": 133368406610032,
   "kode": 1,
   "nama": "Anime Ragdoll Engine"
- },
- "planerng": {
-  "at": 1794963743535,
-  "place": 133112767606395,
-  "kode": 2,
-  "nama": "PlaneRNG"
- },
- "uma-dash": {
-  "at": 1794963743535,
-  "place": 116840648112042,
-  "kode": 8,
-  "nama": "UMA DASH"
- },
- "my-career-be-a-soccer-player": {
-  "at": 1794963743535,
-  "place": 90014279238954,
-  "kode": 5,
-  "nama": "My Career - Be a Soccer Player!"
  },
  "technical-ragdoll-mma": {
   "at": 1794963743535,
@@ -2248,5 +2224,11 @@
   "place": 87483534479816,
   "kode": 1,
   "nama": "Untitled Symbiote Suit Game"
+ },
+ "build-a-car-company": {
+  "at": 1796119391884,
+  "place": 100169861827044,
+  "kode": 2,
+  "nama": "Build a Car Company"
  }
 }

@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-01T09:02:47.213Z",
+  "updatedAt": "2026-12-01T10:03:03.789Z",
   "counts": {
-    "active": 91,
+    "active": 92,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "New Eridan Vol.08 I Moonlit Promenade",
+        "id": "New Eridan Vol. 08 I Kelana Malam Berseri"
+      },
+      "excerpt": {
+        "en": "Hi, Proxies! This time, we're introducing Sunbringer's brand-new multi-style outfit, \"Moonlit Promenade.\" Let's check it out!",
+        "id": "Halo, Proxy! Kali ini kami akan memperkenalkan Outfit multi tampilan baru Sunbringer \"Kelana Malam Berseri\"! Mari kita lihat bersama!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/0d4f573c292eaff84afae8934ba1cc1a_4005401758175397876.jpeg",
+      "url": "https://www.hoyolab.com/article/47620815",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-01T10:00:09.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -422,22 +438,6 @@
       "publishedAt": "2026-11-28T04:15:08.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Sunbringer EP - \"Triple Threat\" | Zenless Zone Zero",
-        "id": "EP Sunbringer \"Triple Threat\" | Zenless Zone Zero"
-      },
-      "excerpt": {
-        "en": "Maybe, in some world just like ours, yet completely different— \"Hey Dracie, what's for dinner tonight? Today has been super tiring!!\" \"Mmm~ We're having creamy broccoli stew!\" \"Bro",
-        "id": "Mungkin, di suatu dunia yang serupa dengan dunia kita, tapi juga sangat berbeda— \"Dracie, makan malam apa hari ini? Hari ini aku lelah sekali!\" \"Mmm~ Sup krim brokoli!\" \"Kenapa bro"
-      },
-      "image": null,
-      "url": "https://www.hoyolab.com/article/47586861",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-28T04:00:03.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -502,6 +502,22 @@
       "publishedAt": "2026-11-25T06:00:08.000Z"
     },
     {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
+        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
+      },
+      "excerpt": {
+        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
+        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
+      "url": "https://www.hoyolab.com/article/47558483",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-25T04:00:04.000Z"
+    },
+    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -518,20 +534,20 @@
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
       "title": {
-        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
-        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
+        "en": "Resonator Review | Host of Harmony — Suisui",
+        "id": "Resonator Review | Host of Harmony — Suisui"
       },
       "excerpt": {
-        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
-        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
+        "en": "Born into a noble family of Mingting, she is the brilliant young director of the Zhaoming Commerce Guild. Wielding a water fan, she weaves business deals into a grand tapestry of t",
+        "id": "Born into a noble family of Mingting, she is the brilliant young director of the Zhaoming Commerce Guild. Wielding a water fan, she weaves business deals into a grand tapestry of t"
       },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
-      "url": "https://www.hoyolab.com/article/47558483",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/a02j8hpwh2qajzpup1-1796105473488.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5811",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-11-24T08:44:08.000Z"
     },
     {
       "game": "wuwa",
