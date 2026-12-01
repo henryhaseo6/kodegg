@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-01T10:03:03.789Z",
+  "updatedAt": "2026-12-01T11:02:26.209Z",
   "counts": {
     "active": 92,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Exclusive Report 丨 The Finality of the Day",
+        "id": "Exclusive Report 丨 The Finality of the Day"
+      },
+      "excerpt": {
+        "en": "May the skies be clear and the lighthouse ever bright. Main Story Season 3 Chapter 5 drops on December 2! ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative name",
+        "id": "May the skies be clear and the lighthouse ever bright. Main Story Season 3 Chapter 5 drops on December 2! ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative name"
+      },
+      "image": "https://vod-static.hoyolab.com/4/2026-12-01/transcoded/142127692311988588544_captions.0000000.jpg",
+      "url": "https://www.hoyolab.com/article/47621105",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-01T10:30:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -422,22 +438,6 @@
       "publishedAt": "2026-11-28T10:00:00.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "New Eridan Vol. 08 | Cosmic Beat",
-        "id": "New Eridan Vol. 08 I Irama Galaksi"
-      },
-      "excerpt": {
-        "en": "Hey there, Proxies! This time, we're introducing Robin's brand-new outfit, \"Cosmic Beat.\" Let's check it out!",
-        "id": "Halo, Proxy! Kali ini kami akan memperkenalkan Outfit baru Robin, Irama Galaksi! Mari kita lihat bersama!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/f6e336301af8831b427ef2eee2f9d9b8_7666180296454389412.jpeg",
-      "url": "https://www.hoyolab.com/article/47586987",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-28T04:15:08.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -502,22 +502,6 @@
       "publishedAt": "2026-11-25T06:00:08.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
-        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
-      },
-      "excerpt": {
-        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
-        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
-      "url": "https://www.hoyolab.com/article/47558483",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -530,6 +514,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
       "url": "https://www.hoyolab.com/article/47558482",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-25T04:00:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
+        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
+      },
+      "excerpt": {
+        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
+        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
+      "url": "https://www.hoyolab.com/article/47558483",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },

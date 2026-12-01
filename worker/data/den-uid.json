@@ -1051,12 +1051,6 @@
   "kode": 4,
   "nama": "Ant Evolution"
  },
- "anime-ragdoll-engine": {
-  "at": 1794963743535,
-  "place": 133368406610032,
-  "kode": 1,
-  "nama": "Anime Ragdoll Engine"
- },
  "technical-ragdoll-mma": {
   "at": 1794963743535,
   "place": 100580661895757,
@@ -1240,12 +1234,6 @@
  "renovate-the-floor": {
   "at": 1795140162763,
   "gagal": true
- },
- "unfamiliar": {
-  "at": 1795140162763,
-  "place": 81556645008577,
-  "kode": 1,
-  "nama": "UNFAMILIAR"
  },
  "huss-city": {
   "at": 1795140162763,
@@ -1610,18 +1598,6 @@
   "place": 74919033309938,
   "kode": 1,
   "nama": "Cosmic Playground"
- },
- "chaos-city": {
-  "at": 1795525484901,
-  "place": 87209034472544,
-  "kode": 3,
-  "nama": "Chaos City"
- },
- "football-all-star-manager": {
-  "at": 1795525484901,
-  "place": 91101796462366,
-  "kode": 9,
-  "nama": "Football All Star Manager"
  },
  "bad-ragdoll-city": {
   "at": 1795525484901,
@@ -2230,5 +2206,11 @@
   "place": 100169861827044,
   "kode": 2,
   "nama": "Build a Car Company"
+ },
+ "clear-bamboo": {
+  "at": 1796122952659,
+  "place": 125543011983622,
+  "kode": 2,
+  "nama": "Clear Bamboo"
  }
 }
