@@ -1951,12 +1951,6 @@
   "kode": 8,
   "nama": "Shoot to Steal an Egg"
  },
- "kaiju-battles": {
-  "at": 1795802555807,
-  "place": 80344930760662,
-  "kode": 3,
-  "nama": "Kaiju Battles"
- },
  "detective-duck": {
   "at": 1795802555807,
   "place": 131572543049913,
@@ -2195,12 +2189,6 @@
   "kode": 2,
   "nama": "Clear Bamboo"
  },
- "paper-to-plane": {
-  "at": 1796126563409,
-  "place": 132583639194663,
-  "kode": 8,
-  "nama": "Paper To Plane"
- },
  "survive-the-scps": {
   "at": 1796126563409,
   "place": 127015467606551,
@@ -2243,10 +2231,28 @@
   "kode": 2,
   "nama": "passport plz"
  },
- "clone-builders": {
-  "at": 1796137364764,
-  "place": 98456203230140,
+ "lucky-egg-game": {
+  "at": 1796141010927,
+  "place": 108135740913885,
   "kode": 1,
-  "nama": "Clone Builders"
+  "nama": "Lucky Egg Game"
+ },
+ "steal-and-build": {
+  "at": 1796141010927,
+  "place": 139151309871836,
+  "kode": 1,
+  "nama": "Steal and Build"
+ },
+ "animon-odyssey": {
+  "at": 1796141010927,
+  "place": 93789099622557,
+  "kode": 7,
+  "nama": "Animon Odyssey"
+ },
+ "el-paso-roleplay": {
+  "at": 1796141010927,
+  "place": 109872214376771,
+  "kode": 2,
+  "nama": "El Paso Roleplay"
  }
 }
