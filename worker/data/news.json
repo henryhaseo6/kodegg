@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-01T22:02:20.161Z",
+  "updatedAt": "2026-12-01T23:03:06.152Z",
   "counts": {
     "active": 92,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Version 3.4 \"The Finality of the Day\" Update Announcement",
+        "id": "Pengumuman update versi 3.4 \"Senjakala Hari Itu\""
+      },
+      "excerpt": {
+        "en": "Dear Proxies, Below is the updated content and compensation for Version 3.4 \"The Finality of the Day.\" [Update Start Time] 2026/12/02 06:00 (UTC+8) It will take about five hours to",
+        "id": "Dear Proxy: Berikut adalah konten update dan kompensasi untuk V3.4 \"Senjakala Hari Itu\". [Waktu Update] 2026/12/02 06:00 (UTC+8) Update diperkirakan akan selesai dalam waktu 5 jam."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/5060f1b942be55814769dd3373f4bab2_7666577259089913543.jpeg",
+      "url": "https://www.hoyolab.com/article/47627486",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-01T23:00:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -1172,22 +1188,6 @@
       "url": "https://www.hoyolab.com/article/47376180",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-09T06:30:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Trails of the Hobbling Crow\" Event Details",
-        "id": "\"Jejak si Gagak Pincang\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration 2026/11/11 10:00 (server time) – 2026/11/30 03:59 (server time) Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate ",
-        "id": "[Waktu Event] 2026/11/11 10:00 (waktu server) - 2026/11/30 03:59 (waktu server) [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission. ["
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/07/0/aae4a47ba7269d6b5b5cecc2163e83a5_5074728376386206248.png",
-      "url": "https://www.hoyolab.com/article/47376055",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-09T06:15:05.000Z"
     },
     {
       "game": "hsr",

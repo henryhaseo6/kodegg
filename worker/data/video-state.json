@@ -1,8 +1,7 @@
 {
   "date": "2026-12-01",
-  "todayCount": 3,
+  "todayCount": 4,
   "posted": {
-    "kayak-and-surf:WELCOME25": true,
     "kayak-and-surf:THANKSGIVING": true,
     "kayak-and-surf:SEASON4": true,
     "kayak-and-surf:GOBBLE": true,
@@ -4001,9 +4000,18 @@
     "roll-your-heroes:autoprestige": true,
     "zzz:3bringer1202": true,
     "undertale-adventures:CATASTROPHICPITYBUG": true,
-    "anime-crusaders:DSISCOMINGYO": true
+    "anime-crusaders:DSISCOMINGYO": true,
+    "zzz:agentvrelease34": true
   },
   "log": [
+    {
+      "at": "2026-12-01T23:07:09.629Z",
+      "game": "zzz",
+      "name": "Zenless Zone Zero",
+      "videoId": "y_TJeAvSx7A",
+      "title": "Zenless Zone Zero Codes (December 2026) 🎁 Kode Terbaru Update 2 Desember 2026 — KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-01T21:55:10.709Z",
       "game": "anime-crusaders",
@@ -6394,14 +6402,6 @@
       "name": "Roll Your Heroes",
       "videoId": "xCWsrVPsW48",
       "title": "Roll Your Heroes Codes (December 2026) 🎁 Kode Terbaru Update 1 Desember 2026 — KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-12-01T13:06:36.668Z",
-      "game": "zzz",
-      "name": "Zenless Zone Zero",
-      "videoId": "xZ_4efkFgmA",
-      "title": "Zenless Zone Zero Codes (December 2026) 🎁 Kode Terbaru Update 1 Desember 2026 — KodeGG",
       "mode": "upload"
     }
   ],
