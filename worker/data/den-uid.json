@@ -1119,12 +1119,6 @@
   "kode": 2,
   "nama": "Flat the Mountain"
  },
- "run-a-police-station": {
-  "at": 1795140162763,
-  "place": 119269765124983,
-  "kode": 12,
-  "nama": "Run a Police Station"
- },
  "kpop-dice": {
   "at": 1795140162763,
   "place": 71436404487198,
@@ -1204,12 +1198,6 @@
  "renovate-the-floor": {
   "at": 1795140162763,
   "gagal": true
- },
- "huss-city": {
-  "at": 1795140162763,
-  "place": 114743964689366,
-  "kode": 4,
-  "nama": "Huss City"
  },
  "highway-racing": {
   "at": 1795140162763,
@@ -1334,10 +1322,6 @@
   "place": 104147770871116,
   "kode": 4,
   "nama": "King of Curses Evolution"
- },
- "party-minigames": {
-  "at": 1795140162763,
-  "gagal": true
  },
  "state-of-war": {
   "at": 1795179786426,
@@ -1644,12 +1628,6 @@
   "place": 100853775022572,
   "kode": 6,
   "nama": "Uproot"
- },
- "clean-a-junkyard": {
-  "at": 1795525484901,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
  },
  "volleyball-spike-evolved": {
   "at": 1795525484901,
@@ -2135,12 +2113,6 @@
   "kode": 5,
   "nama": "Survive The SCPs"
  },
- "unfamiliar": {
-  "at": 1796126563409,
-  "place": 81556645008577,
-  "kode": 1,
-  "nama": "UNFAMILIAR"
- },
  "white-house-roleplay": {
   "at": 1796130189185,
   "place": 4838322068,
@@ -2183,12 +2155,6 @@
   "kode": 5,
   "nama": "Arcane101"
  },
- "1-fighter-jet-evolution": {
-  "at": 1796161841677,
-  "place": 94492993443653,
-  "kode": 2,
-  "nama": "+1 Fighter Jet Evolution"
- },
  "build-the-strongest-basketball-team": {
   "at": 1796161841677,
   "place": 88517352636886,
@@ -2207,12 +2173,6 @@
   "kode": 6,
   "nama": "Steal from the Sea"
  },
- "unfound": {
-  "at": 1796169740531,
-  "place": 116744559769479,
-  "kode": 5,
-  "nama": "Unfound"
- },
  "boosted-legends": {
   "at": 1796169740531,
   "place": 108527941165408,
@@ -2224,5 +2184,17 @@
   "place": 110546355710189,
   "kode": 10,
   "nama": "8-Bit Tower Defense"
+ },
+ "imperial-tycoon": {
+  "at": 1796173344107,
+  "place": 129945793487493,
+  "kode": 5,
+  "nama": "Imperial Tycoon"
+ },
+ "super-realistic-ragdoll-playground": {
+  "at": 1796173344107,
+  "place": 70879749342544,
+  "kode": 2,
+  "nama": "SUPER Realistic Ragdoll Playground"
  }
 }
