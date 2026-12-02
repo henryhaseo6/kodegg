@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T19:03:05.863Z",
+  "updatedAt": "2026-12-02T20:02:15.022Z",
   "counts": {
-    "active": 52,
+    "active": 53,
     "archived": 200
   },
   "events": [
@@ -879,6 +879,33 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
+      "typeName": "Announcements",
+      "title": {
+        "en": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
+        "id": "Penjelasan Perubahan Nama Beberapa Ikatan di \"Adegan Pembuka: Kedatangan sang Kesatria\""
+      },
+      "subtitle": {
+        "en": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
+        "id": "Penjelasan Perubahan Nama Beberapa Ikatan di \"Adegan Pembuka: Kedatangan sang Kesatria\""
+      },
+      "desc": {
+        "en": "Dear Proxies, Recently, we've noticed Proxies have expressed concern and dissatisfaction with the naming and design of a certain bond in \"Opening Act: Enter the Knight.\" This was originally designed to provide a richer combat experience. We sincerely apologize for any inconvenience caused by our lack of foresight. Urgent revisions to the affected content have now been completed. Thank you for your understanding and support. We hope you will continue to support Zenless Zone Zero.",
+        "id": "Dear Proxy: Belakangan ini, kami menyadari bahwa para Proxy telah menyampaikan kekhawatiran dan ketidakpuasan atas penamaan serta desain beberapa Ikatan dalam gameplay \"Adegan Pembuka: Kedatangan sang Kesatria\". Desain efek tersebut pada awalnya dimaksudkan untuk memberikan pengalaman pertarungan yang lebih beragam. Kami memohon maaf sebesar-besarnya atas ketidaknyamanan yang dialami para Proxy yang disebabkan atas kurangnya pertimbangan dari pihak kami. Saat ini, konten terkait telah selesai direvisi secara darurat. Terima kasih atas pengertian dan dukungan dari para Proxy. Kami juga berharap kalian dapat terus mendukung Zenless Zone Zero."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/3e6444562860797ca4b0d82c239dd8fc_3332466310042551308_transformed.png",
+      "startsAt": "2026-12-02T16:00:00.000Z",
+      "endsAt": "2026-12-24T15:59:00.000Z",
+      "postedAt": "2026-12-02T16:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://zenless.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
       "typeName": null,
       "title": {
         "en": "[Polychrome Rewards] Version 3.4 HoYoverse Top-Up Center Share Event — Phase 1",
@@ -1150,8 +1177,8 @@
         "id": "Penjelasan Optimalisasi Game dan Masalah yang Sudah Teridentifikasi"
       },
       "desc": {
-        "en": "Dear Proxies, To reduce the impact brought about by abnormal Hollow fluctuations and ensure Proxies can live happily in New Eridu, we will make sure to take everyone's feedback into account and promptly address any issues that arise. [Known Issues] December 2 • There is a known issue that occurs on iPhone devices with 4GB of RAM and Android devices with 8GB of RAM, where Sunbringer's character model may be displayed abnormally during certain skills when entering combat with the outfit Moonlit Promenade equipped. This issue will be fixed in a future update. • There is a known issue where Sony Xperia 1 VIII, Sony Xperia 1 VII, and subsequent Sony devices equipped with Snapdragon 8 Elite or 5th Gen Snapdragon 8 Elite processors may experience intermittent lag and stuttering that disrupt normal gameplay. Proxies are advised to switch to a different device to experience the game. [Issue Fixes & Optimizations Summary] December 2 Update Details • Adds a pop-up prompt for Proxies confirming whether to redirect to the Starlit Stroll Limited Gift purchase screen when tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen. • Fixes an issue where, under certain circumstances, Agent Sunbringer's combat voice line volume was played abnormally when using certain skills. • Fixes an issue where, under certain circumstances, Agent Robin might fail to properly enter the Backstage Concerto state after using Special Attack: All Voices Sing With Me. • Fixes an issue where Proxies playing on PlayStation®5 may be unable to interact or move after launching the game.",
-        "id": "Dear Proxy: Demi mengurangi dampak dari fluktuasi anomali Hollow, kami akan memastikan untuk selalu mendengarkan masukan dari kalian. Kami juga akan merespons dan menangani berbagai masalah yang teridentifikasi dengan cepat untuk memastikan kehidupan sehari-hari kalian di New Eridu berjalan lancar. [Masalah yang Sudah Teridentifikasi] 2 Desember • Telah teridentifikasi masalah tampilan model pada beberapa gerakan saat Agen \"Sunbringer\" mengenakan Outfit \"Kelana Malam Berseri\" dan memasuki pertarungan ketika menggunakan perangkat iPhone dengan RAM 4GB dan perangkat Android dengan RAM 8GB. Masalah ini akan diperbaiki di update mendatang. • Telah teridentifikasi masalah lag dan stuttering yang dapat menyebabkan game tidak berjalan dengan normal pada perangkat Sony Xperia 1 VIII, Sony Xperia 1 VII, serta perangkat Sony seri berikutnya yang menggunakan Snapdragon 8 Elite dan Snapdragon 8 Elite Gen 5. Proxy disarankan menggunakan perangkat lain untuk pengalaman bermain yang lebih baik. [Detail Masalah yang Diperbaiki dan Konten Optimalisasi] Konten Update 2 Desember • Menambahkan pop-up konfirmasi saat Proxy menekan tombol \"Beli\" di halaman Outfit \"Kelana Malam Berseri\" milik Agen Sunbringer untuk memastikan apakah Proxy ingin diarahkan ke halaman pembelian Bundle Terbatas \"Menyusuri Malam Berbintang\". • Memperbaiki masalah volume suara pertarungan yang tidak normal saat Agen \"Sunbringer\" menggunakan beberapa Skill dalam kondisi tertentu. • Memperbaiki masalah yang menyebabkan setelah Agen \"Robin\" menggunakan \"Special Attack: All Voices Sing With Me\", ada kemungkinan dia tidak memasuki status \"Backstage Concerto\" dengan normal dalam kondisi tertentu. • Memperbaiki masalah yang menyebabkan Proxy mungkin tidak dapat berinteraksi dan bergerak setelah membuka game saat bermain menggunakan PlayStation®5."
+        "en": "Dear Proxies, To reduce the impact brought about by abnormal Hollow fluctuations and ensure Proxies can live happily in New Eridu, we will make sure to take everyone's feedback into account and promptly address any issues that arise. [Known Issues] December 2 • There is a known issue that occurs on iPhone devices with 4GB of RAM and Android devices with 8GB of RAM, where Sunbringer's character model may be displayed abnormally during certain skills when entering combat with the outfit Moonlit Promenade equipped. This issue will be fixed in a future update. • There is a known issue where Sony Xperia 1 VIII, Sony Xperia 1 VII, and subsequent Sony devices equipped with Snapdragon 8 Elite or 5th Gen Snapdragon 8 Elite processors may experience intermittent lag and stuttering that disrupt normal gameplay. Proxies are advised to switch to a different device to experience the game. [Issue Fixes & Optimizations Summary] December 3 Update Details • Adjusts the name and effect description of a bond in \"Opening Act: Enter the Knight.\" December 2 Update Details • Adds a pop-up prompt for Proxies confirming whether to redirect to the Starlit Stroll Limited Gift purchase screen when tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen. • Fixes an issue where, under certain circumstances, Agent Sunbringer's combat voice line volume was played abnormally when using certain skills. • Fixes an issue where, under certain circumstances, Agent Robin might fail to properly enter the Backstage Concerto state after using Special Attack: All Voices Sing With Me. • Fixes an issue where Proxies playing on PlayStation®5 may be unable to interact or move after launching the game.",
+        "id": "Dear Proxy: Demi mengurangi dampak dari fluktuasi anomali Hollow, kami akan memastikan untuk selalu mendengarkan masukan dari kalian. Kami juga akan merespons dan menangani berbagai masalah yang teridentifikasi dengan cepat untuk memastikan kehidupan sehari-hari kalian di New Eridu berjalan lancar. [Masalah yang Sudah Teridentifikasi] 2 Desember • Telah teridentifikasi masalah tampilan model pada beberapa gerakan saat Agen \"Sunbringer\" mengenakan Outfit \"Kelana Malam Berseri\" dan memasuki pertarungan ketika menggunakan perangkat iPhone dengan RAM 4GB dan perangkat Android dengan RAM 8GB. Masalah ini akan diperbaiki di update mendatang. • Telah teridentifikasi masalah lag dan stuttering yang dapat menyebabkan game tidak berjalan dengan normal pada perangkat Sony Xperia 1 VIII, Sony Xperia 1 VII, serta perangkat Sony seri berikutnya yang menggunakan Snapdragon 8 Elite dan Snapdragon 8 Elite Gen 5. Proxy disarankan menggunakan perangkat lain untuk pengalaman bermain yang lebih baik. [Detail Masalah yang Diperbaiki dan Konten Optimalisasi] Konten Update 3 Desember • Memperbaiki penamaan dan deskripsi efek beberapa Ikatan di gameplay \"Adegan Pembuka: Kedatangan sang Kesatria\". Konten Update 2 Desember • Menambahkan pop-up konfirmasi saat Proxy menekan tombol \"Beli\" di halaman Outfit \"Kelana Malam Berseri\" milik Agen Sunbringer untuk memastikan apakah Proxy ingin diarahkan ke halaman pembelian Bundle Terbatas \"Menyusuri Malam Berbintang\". • Memperbaiki masalah volume suara pertarungan yang tidak normal saat Agen \"Sunbringer\" menggunakan beberapa Skill dalam kondisi tertentu. • Memperbaiki masalah yang menyebabkan setelah Agen \"Robin\" menggunakan \"Special Attack: All Voices Sing With Me\", ada kemungkinan dia tidak memasuki status \"Backstage Concerto\" dengan normal dalam kondisi tertentu. • Memperbaiki masalah yang menyebabkan Proxy mungkin tidak dapat berinteraksi dan bergerak setelah membuka game saat bermain menggunakan PlayStation®5."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2025/12/30/5ec8bdc39053abce65b4afc95899149a_457255027549651735_transformed.png",
       "startsAt": "2026-12-01T22:00:00.000Z",
