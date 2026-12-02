@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-02T03:03:06.985Z",
+  "updatedAt": "2026-12-02T04:02:37.992Z",
   "counts": {
     "active": 94,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Bangboo Manual | Pom-Pom",
+        "id": "Buku Manual Bangboo | \"Pom-Pom\""
+      },
+      "excerpt": {
+        "en": "\"Out of the way! All you Ethereals up ahead, listen up:\" \"This whole area's getting cleaned up today, and Pom-Pom's in charge!\"",
+        "id": "\"Minggir! Para Ethereal, dengarkan baik-baik—\" \"Hari ini, Pom-Pom yang bertugas membersihkan area ini!\""
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/dc58f09ca211d68842af18ecb40b22cb_3924605325029808707.jpeg",
+      "url": "https://www.hoyolab.com/article/47629507",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-02T04:00:03.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Genshin Impact Version 7.3 Special Program Preview",
+        "id": "Preview Acara Khusus Versi 7.3 | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "Dear Traveler, it's announcement time! The special program for Genshin Impact's new version will premiere on the official Twitch and YouTube channels on 12/04/2026 at 07:00 AM (UTC",
+        "id": "Dear Traveler, ada pengumuman baru nih! Acara Khusus untuk versi baru Genshin Impact akan ditayangkan perdana di Twitch dan YouTube pada 4 Desember 2026 07:00 (UTC-5)! Acara Khusus"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/11a2083eed6c98ba458eb94b4223f5a9_3639366094075494541.jpeg",
+      "url": "https://www.hoyolab.com/article/47629506",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-02T04:00:02.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!",
+        "id": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!"
+      },
+      "excerpt": {
+        "en": "",
+        "id": ""
+      },
+      "image": "https://vod-static.hoyolab.com/4/2026-12-02/transcoded/142127702263135981568_captions.0000000.jpg",
+      "url": "https://www.hoyolab.com/article/47629217",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-02T03:30:02.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -438,22 +486,6 @@
       "publishedAt": "2026-11-29T05:00:06.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The Final Battle Before Dawn | Resources Sharing",
-        "id": "Pertarungan Penentuan Menjelang Fajar | Bagi-bagi Materi"
-      },
-      "excerpt": {
-        "en": "\"Pfft, I told you! The Proxy would totally guess it!\" \"That's amazing!\" \"...Your conclusion is flawless. Such insight deserves commendation.\" Stickers and wallpapers from the \"The ",
-        "id": "\"Heh, sudah kuduga! Proxy pasti bisa menebaknya!\" \"Kamu memang hebat!\" \"...Kesimpulan yang tepat. Pengamatanmu yang tajam layak diapresiasi.\" Stiker dan wallpaper event \"Pertarunga"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/fca8a03cd86ca71a09ae590023d280b7_2112037569351776338.png",
-      "url": "https://www.hoyolab.com/article/47597306",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-29T04:30:05.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -468,22 +500,6 @@
       "url": "https://www.hoyolab.com/article/47597060",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-29T04:00:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "ZTALK | Behind the Design of Sunbringer",
-        "id": "ZTALK | Di Balik Desain Sunbringer"
-      },
-      "excerpt": {
-        "en": "The first Enchainer Agent, Void Hunter Sunbringer, is about to make her debut! The development team will be on the show to reveal the design journey behind the three Sunbringers, s",
-        "id": "Agen Enchainer Pertama, Void Hunter \"Sunbringer\" Telah Hadir! Di acara ini, tim pengembang akan mengungkap proses desain karakter ketiga \"Sunbringer\" serta berbagi tantangan dan ki"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/90430c2c7a93f7e078db491a6834b190_1936561538723726429.jpg",
-      "url": "https://www.hoyolab.com/article/47597058",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-29T04:00:02.000Z"
     },
     {
       "game": "gi",
@@ -548,6 +564,22 @@
       "url": "https://www.hoyolab.com/article/47567417",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-26T02:00:03.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Resonator Review | Futures' Tithe — Hiyuki",
+        "id": "Resonator Review | Futures' Tithe — Hiyuki"
+      },
+      "excerpt": {
+        "en": "Hailing from Ashinohara, the Miko of Flaming Sakura now remains in Lahai-Roi as the last and only member of the Special Response Force.",
+        "id": "Hailing from Ashinohara, the Miko of Flaming Sakura now remains in Lahai-Roi as the last and only member of the Special Response Force."
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/4px7w8cxtzel27frbd-1796113527125.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5828",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-11-25T09:46:24.000Z"
     },
     {
       "game": "hsr",
@@ -884,22 +916,6 @@
       "url": "https://www.hoyolab.com/article/47464625",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-16T12:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Genshin Impact ｜ Paimon's Paintings Set 54 Emojis Now Available!",
-        "id": "Paket Emoji Genshin Impact - Lukisan Paimon Ke-54 Hadir!"
-      },
-      "excerpt": {
-        "en": "Greetings, Travelers! The latest emojis from Genshin Impact are now available on HoYoLAB~ Paimon's Paintings include a collection of chibi emojis of various Genshin Impact characte",
-        "id": "Halo Traveler! Paket emoji terbaru Genshin Impact sudah hadir di HoYoLAB loh! Ada berbagai emoji Karakter versi chibi di dalam Paket Emoji Lukisan Paimon ini. Semoga kalian suka ya"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/16/c92948da68531f37be43d29143e07060_3937028016318608000.jpg",
-      "url": "https://www.hoyolab.com/article/47459956",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-16T04:00:07.000Z"
     },
     {
       "game": "hsr",
@@ -1492,7 +1508,9 @@
       "url": "https://www.hoyolab.com/article/47295433",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-03T02:00:03.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -1507,10 +1525,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/8320fa8820ace261f98ca8e2caa97cfc_8201903188242373386.jpeg",
       "url": "https://www.hoyolab.com/article/47283828",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-02T03:10:05.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-02T03:10:05.000Z",
+      "archivedAt": "2026-12-02T04:02:37.992Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -4893,23 +4910,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-06-30T14:00:02.000Z",
       "archivedAt": "2026-07-30T14:02:14.801Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version \"Luna VIII\" Update Maintenance Preview",
-        "id": "Pemberitahuan Maintenance Update Versi Candra VIII"
-      },
-      "excerpt": {
-        "en": "Dear Traveler, The development team will begin update maintenance on 2026/07/01 06:00 (UTC+8). Once maintenance is complete, the game will be updated to the all-new Version \"Luna V",
-        "id": "Dear Traveler, Tim pengembang akan melakukan maintenance server untuk update versi pada 2026/07/01 06:00 (UTC+8). Setelah maintenance selesai, game akan diperbarui ke versi terbaru"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/06/26/0/8320fa8820ace261f98ca8e2caa97cfc_8489163827264510576.jpeg",
-      "url": "https://www.hoyolab.com/article/45647248",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-06-29T03:10:07.000Z",
-      "archivedAt": "2026-07-29T04:01:11.533Z"
     }
   ]
 }

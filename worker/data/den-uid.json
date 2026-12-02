@@ -1155,12 +1155,6 @@
   "kode": 1,
   "nama": "Block Tower"
  },
- "light-up-christmas": {
-  "at": 1795140162763,
-  "place": 92458743685236,
-  "kode": 5,
-  "nama": "Light Up Christmas!"
- },
  "mukbang-students": {
   "at": 1795140162763,
   "gagal": true
@@ -1170,12 +1164,6 @@
   "place": 74280534082174,
   "kode": 1,
   "nama": "Raise an Ant Colony"
- },
- "highway-racing": {
-  "at": 1795140162763,
-  "place": 134426802645223,
-  "kode": 4,
-  "nama": "Highway Racing"
  },
  "steal-an-anime-girl-card": {
   "at": 1795140162763,
@@ -2061,36 +2049,6 @@
   "kode": 1,
   "nama": "Untitled Symbiote Suit Game"
  },
- "build-a-car-company": {
-  "at": 1796119391884,
-  "place": 100169861827044,
-  "kode": 2,
-  "nama": "Build a Car Company"
- },
- "survive-the-scps": {
-  "at": 1796126563409,
-  "place": 127015467606551,
-  "kode": 5,
-  "nama": "Survive The SCPs"
- },
- "white-house-roleplay": {
-  "at": 1796130189185,
-  "place": 4838322068,
-  "kode": 1,
-  "nama": "White House Roleplay"
- },
- "steal-and-build": {
-  "at": 1796141010927,
-  "place": 139151309871836,
-  "kode": 1,
-  "nama": "Steal and Build"
- },
- "animon-odyssey": {
-  "at": 1796141010927,
-  "place": 93789099622557,
-  "kode": 7,
-  "nama": "Animon Odyssey"
- },
  "el-paso-roleplay": {
   "at": 1796141010927,
   "place": 109872214376771,
@@ -2102,12 +2060,6 @@
   "place": 80344930760662,
   "kode": 3,
   "nama": "Kaiju Battles"
- },
- "clone-builders": {
-  "at": 1796144610521,
-  "place": 98456203230140,
-  "kode": 1,
-  "nama": "Clone Builders"
  },
  "arcane101": {
   "at": 1796158982329,
@@ -2127,16 +2079,22 @@
   "kode": 18,
   "nama": "Boosted Legends"
  },
- "imperial-tycoon": {
-  "at": 1796173344107,
-  "place": 129945793487493,
+ "malam-sama-opah": {
+  "at": 1796184165719,
+  "place": 91246277860636,
   "kode": 5,
-  "nama": "Imperial Tycoon"
+  "nama": "MALAM SAMA OPAH"
  },
- "clean-a-junkyard": {
-  "at": 1796180592046,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
+ "steal-from-the-sea": {
+  "at": 1796184165719,
+  "place": 121616655464769,
+  "kode": 6,
+  "nama": "Steal from the Sea"
+ },
+ "mangingisda": {
+  "at": 1796184165719,
+  "place": 83672252722635,
+  "kode": 10,
+  "nama": "Mangingisda"
  }
 }
