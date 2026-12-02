@@ -1003,24 +1003,6 @@
   "at": 1794704568321,
   "gagal": true
  },
- "barber-simulator": {
-  "at": 1794963743535,
-  "place": 134026357772960,
-  "kode": 1,
-  "nama": "Barber Simulator"
- },
- "1-ghoul-evolution": {
-  "at": 1794963743535,
-  "place": 129383120986892,
-  "kode": 5,
-  "nama": "+1 Ghoul Evolution"
- },
- "dart-and-dash": {
-  "at": 1794963743535,
-  "place": 127976865482051,
-  "kode": 10,
-  "nama": "Dart & Dash"
- },
  "stand-out": {
   "at": 1794963743535,
   "place": 128828638194450,
@@ -1137,12 +1119,6 @@
   "kode": 2,
   "nama": "Flat the Mountain"
  },
- "ragdoll-craft-sandbox": {
-  "at": 1795140162763,
-  "place": 116857176249940,
-  "kode": 1,
-  "nama": "Ragdoll Craft Sandbox"
- },
  "run-a-police-station": {
   "at": 1795140162763,
   "place": 119269765124983,
@@ -1240,12 +1216,6 @@
   "place": 134426802645223,
   "kode": 4,
   "nama": "Highway Racing"
- },
- "cars-overboard": {
-  "at": 1795140162763,
-  "place": 110920665538163,
-  "kode": 14,
-  "nama": "Cars Overboard"
  },
  "steal-an-anime-girl-card": {
   "at": 1795140162763,
@@ -2177,12 +2147,6 @@
   "kode": 1,
   "nama": "White House Roleplay"
  },
- "imperial-tycoon": {
-  "at": 1796133758190,
-  "place": 129945793487493,
-  "kode": 5,
-  "nama": "Imperial Tycoon"
- },
  "steal-and-build": {
   "at": 1796141010927,
   "place": 139151309871836,
@@ -2236,5 +2200,29 @@
   "place": 74991411879273,
   "kode": 5,
   "nama": "Catch Big Bass"
+ },
+ "steal-from-the-sea": {
+  "at": 1796169740531,
+  "place": 121616655464769,
+  "kode": 6,
+  "nama": "Steal from the Sea"
+ },
+ "unfound": {
+  "at": 1796169740531,
+  "place": 116744559769479,
+  "kode": 5,
+  "nama": "Unfound"
+ },
+ "boosted-legends": {
+  "at": 1796169740531,
+  "place": 108527941165408,
+  "kode": 18,
+  "nama": "Boosted Legends"
+ },
+ "8-bit-tower-defense": {
+  "at": 1796169740531,
+  "place": 110546355710189,
+  "kode": 10,
+  "nama": "8-Bit Tower Defense"
  }
 }
