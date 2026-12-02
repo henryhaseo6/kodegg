@@ -1107,12 +1107,6 @@
   "kode": 2,
   "nama": "Flat the Mountain"
  },
- "kpop-dice": {
-  "at": 1795140162763,
-  "place": 71436404487198,
-  "kode": 9,
-  "nama": "KPOP Dice"
- },
  "build-a-turret-army": {
   "at": 1795140162763,
   "place": 96987641403428,
@@ -1176,10 +1170,6 @@
   "place": 74280534082174,
   "kode": 1,
   "nama": "Raise an Ant Colony"
- },
- "renovate-the-floor": {
-  "at": 1795140162763,
-  "gagal": true
  },
  "highway-racing": {
   "at": 1795140162763,
@@ -1510,12 +1500,6 @@
   "place": 111410533261470,
   "kode": 2,
   "nama": "Tiny Skies"
- },
- "cosmic-playground": {
-  "at": 1795525484901,
-  "place": 74919033309938,
-  "kode": 1,
-  "nama": "Cosmic Playground"
  },
  "bad-ragdoll-city": {
   "at": 1795525484901,
@@ -2137,28 +2121,22 @@
   "kode": 4,
   "nama": "Build The Strongest Basketball Team"
  },
- "steal-from-the-sea": {
-  "at": 1796169740531,
-  "place": 121616655464769,
-  "kode": 6,
-  "nama": "Steal from the Sea"
- },
  "boosted-legends": {
   "at": 1796169740531,
   "place": 108527941165408,
   "kode": 18,
   "nama": "Boosted Legends"
  },
- "8-bit-tower-defense": {
-  "at": 1796169740531,
-  "place": 110546355710189,
-  "kode": 10,
-  "nama": "8-Bit Tower Defense"
- },
  "imperial-tycoon": {
   "at": 1796173344107,
   "place": 129945793487493,
   "kode": 5,
   "nama": "Imperial Tycoon"
+ },
+ "clean-a-junkyard": {
+  "at": 1796180592046,
+  "place": 76622371397294,
+  "kode": 1,
+  "nama": "Clean a Junkyard"
  }
 }

@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-02T02:03:07.815Z",
+  "updatedAt": "2026-12-02T03:03:06.985Z",
   "counts": {
-    "active": 93,
+    "active": 94,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Finality of the Day | Version 3.4 Content Preview (Phase I)",
+        "id": "Senjakala Hari Itu | Preview Konten Versi 3.4 (Tahap 1)"
+      },
+      "excerpt": {
+        "en": "Hey Proxies, Version 3.4 is now live! S-Rank Agents Sunbringer (Genesis Flare - Armorer) and Robin (Ether - Defense), along with S-Rank W-Engines Dragonfire Mirage (Armorer) and Ir",
+        "id": "Halo, Proxy, versi 3.4 telah dimulai! Agen Tier-S Sunbringer (Genesis Flare - Armorer), Robin (Ether - Defense) serta W-Engine Tier-S Dragonfire Mirage (Armorer), Iridescent Starso"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/512a5bb33e55c96d1d47430bd9df1598_374121425491658725.jpeg",
+      "url": "https://www.hoyolab.com/article/47628931",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-02T03:00:04.000Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -470,22 +486,6 @@
       "publishedAt": "2026-11-29T04:00:02.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Iridescent Starsong W-Engine Showcase Video",
-        "id": "Iridescent Starsong W-Engine Showcase Video"
-      },
-      "excerpt": {
-        "en": "The \"Iridescent Starsong\" Signal Search event is about to begin! After the Version 3.4 update – 2027/01/12 14:59 (server time), reception rate for the limited S-Rank W-Engine Iride",
-        "id": "The \"Iridescent Starsong\" Signal Search event is about to begin! After the Version 3.4 update – 2027/01/12 14:59 (server time), reception rate for the limited S-Rank W-Engine Iride"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-11-28/transcoded/142126522963342905344_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47589520",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-28T10:00:00.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -516,6 +516,22 @@
       "url": "https://www.hoyolab.com/article/47576352",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-27T02:00:05.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]",
+        "id": "[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]"
+      },
+      "excerpt": {
+        "en": "[Voices on Azure Feathers] Featured Resonator Convene During the event, 5-Star Resonator: Yangyang: Xuanling, 4-Star Resonators: Danjin, Baizhi, and Yuanwu receive boosted drop rat",
+        "id": "[Voices on Azure Feathers] Featured Resonator Convene During the event, 5-Star Resonator: Yangyang: Xuanling, 4-Star Resonators: Danjin, Baizhi, and Yuanwu receive boosted drop rat"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/eo5beajldj5ct7edf2-1795662787982.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-11-26T03:25:33.000Z"
     },
     {
       "game": "tot",
@@ -688,7 +704,7 @@
         "en": "To protect her homeland, Zibai once put herself between it and divine retribution. In the end, however, she followed the moonlight home, back to the land she held dear. Greetings, ",
         "id": "Demi melindungi tanah kelahirannya, Zibai pernah menghadapi hukuman langit dengan jiwa raganya. Untungnya, ia akhirnya mengikuti cahaya bulan dan kembali ke tanah yang ia cintai. H"
       },
-      "image": null,
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6b31439e173d764b9fabe81ec0da0e0c_7824006328227305949.jpeg",
       "url": "https://www.hoyolab.com/article/47529570",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-22T10:00:06.000Z"
@@ -720,7 +736,7 @@
         "en": "Nod-Krai, Snezhnaya... The fate of Teyvat rests upon the battles raging on every front. Following the will of heaven can only lead us to a dead end. We must fight till the very las",
         "id": "Nod-Krai, Snezhnaya .... Nasib Teyvat kini bergantung pada setiap garis depan yang masih bertarung sengit. Mengikuti kehendak langit tidak akan membawa kita ke jalan keluar. Kita h"
       },
-      "image": null,
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/a6a5de5104e1eeb4e29ddd70941e0057_4130115114924420591.jpeg",
       "url": "https://www.hoyolab.com/article/47515888",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-21T04:00:03.000Z"
