@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-02T01:02:15.952Z",
+  "updatedAt": "2026-12-02T02:03:07.815Z",
   "counts": {
-    "active": 92,
+    "active": 93,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦ Event Shadow of Themis Limited-Time Rerun ✦",
+        "id": "✦ Event Shadow of Themis Limited-Time Rerun ✦"
+      },
+      "excerpt": {
+        "en": "On 2026/12/7, the Event Shadow of Themis Limited-Time Rerun for Mysteries of the Lost Gold, Secrets of the Tomb, Mystery of Bakerlon, and The Last Dragonbreath are back! ✦ Event Sh",
+        "id": "On 2026/12/7, the Event Shadow of Themis Limited-Time Rerun for Mysteries of the Lost Gold, Secrets of the Tomb, Mystery of Bakerlon, and The Last Dragonbreath are back! ✦ Event Sh"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/27/385af2b06cfc1927004a1a0cf412657d_4121537474299158100.jpg",
+      "url": "https://www.hoyolab.com/article/47628509",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-02T02:00:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -672,7 +688,7 @@
         "en": "To protect her homeland, Zibai once put herself between it and divine retribution. In the end, however, she followed the moonlight home, back to the land she held dear. Greetings, ",
         "id": "Demi melindungi tanah kelahirannya, Zibai pernah menghadapi hukuman langit dengan jiwa raganya. Untungnya, ia akhirnya mengikuti cahaya bulan dan kembali ke tanah yang ia cintai. H"
       },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6b31439e173d764b9fabe81ec0da0e0c_7824006328227305949.jpeg",
+      "image": null,
       "url": "https://www.hoyolab.com/article/47529570",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-22T10:00:06.000Z"
@@ -704,7 +720,7 @@
         "en": "Nod-Krai, Snezhnaya... The fate of Teyvat rests upon the battles raging on every front. Following the will of heaven can only lead us to a dead end. We must fight till the very las",
         "id": "Nod-Krai, Snezhnaya .... Nasib Teyvat kini bergantung pada setiap garis depan yang masih bertarung sengit. Mengikuti kehendak langit tidak akan membawa kita ke jalan keluar. Kita h"
       },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/a6a5de5104e1eeb4e29ddd70941e0057_4130115114924420591.jpeg",
+      "image": null,
       "url": "https://www.hoyolab.com/article/47515888",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-21T04:00:03.000Z"
