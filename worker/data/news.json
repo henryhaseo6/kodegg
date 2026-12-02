@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-02T09:01:51.782Z",
+  "updatedAt": "2026-12-02T10:02:48.308Z",
   "counts": {
-    "active": 94,
+    "active": 95,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
+        "id": "Penjelasan & Solusi Terkait Masalah Pembelian Outfit Sunbringer \"Kelana Malam Berseri\""
+      },
+      "excerpt": {
+        "en": "There is a known issue where Proxies tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen were not correctly redirected to the Starlit Stroll Limited Gift",
+        "id": "Masalah yang telah teridentifikasi: Saat Proxy menekan tombol \"Ambil\" di halaman Outfit \"Kelana Malam Berseri\" milik Agen Sunbringer, Proxy tidak diarahkan dengan benar ke halaman "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7519fb11d551f379b7d9ebd34af0eca9_3888412369098851966.png",
+      "url": "https://www.hoyolab.com/article/47633104",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-02T09:22:01.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -633,6 +649,22 @@
       "game": "wuwa",
       "gameName": "Wuthering Waves",
       "title": {
+        "en": "Upcoming Events in Wuthering Waves Version 3.8",
+        "id": "Upcoming Events in Wuthering Waves Version 3.8"
+      },
+      "excerpt": {
+        "en": "Here is a compilation of the upcoming events in Version 3.8. Don't miss out!",
+        "id": "Here is a compilation of the upcoming events in Version 3.8. Don't miss out!"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/w86l5m8qhkkawh0szr-1795510575151.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5813",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-11-24T08:57:53.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
         "en": "Resonator Review | Host of Harmony — Suisui",
         "id": "Resonator Review | Host of Harmony — Suisui"
       },
@@ -1172,22 +1204,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5769",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-10T12:59:16.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.3 New Stock in the Store",
-        "id": "Toko V3.3 | Detail Update"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, Exciting new items will be available in the Store in the second half of the Version 3.3 update! New Agent outfit arrivals in \"Today's Outfit\" Severian: Solemnly Impec",
-        "id": "Dear Proxy: Setelah update tahap kedua dari V3.3, akan ada item baru di toko loh! Menambahkan Outfit Agen Baru di \"Outfit Hari Ini\" Outfit \"Severian - Wibawa Tanpa Cela\" • Waktu Pe"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/09/0/01854eb260886f581b3be18945d70b86_4858957075812757203.jpeg",
-      "url": "https://www.hoyolab.com/article/47385589",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-10T04:00:06.000Z"
     },
     {
       "game": "wuwa",
