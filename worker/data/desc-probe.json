@@ -78233,7 +78233,7 @@
   "throne": {
    "tulis": "throne",
    "pertama": 1789581880745,
-   "terakhir": "2026-11-23"
+   "terakhir": "2026-12-02"
   },
   "queen": {
    "tulis": "Queen",
@@ -94096,7 +94096,7 @@
   "throne": {
    "tulis": "throne",
    "pertama": 1794567911700,
-   "terakhir": "2026-11-23"
+   "terakhir": "2026-12-02"
   },
   "texture": {
    "tulis": "texture",
@@ -94474,7 +94474,7 @@
   "throne": {
    "tulis": "throne",
    "pertama": 1794103507828,
-   "terakhir": "2026-11-23"
+   "terakhir": "2026-12-02"
   }
  },
  "build-a-striker": {
@@ -102838,6 +102838,21 @@
   "quadrillion": {
    "tulis": "QUADRILLION",
    "pertama": 1795460900652,
+   "terakhir": "2026-12-02"
+  },
+  "glowing": {
+   "tulis": "glowing",
+   "pertama": 1796220386645,
+   "terakhir": "2026-12-02"
+  },
+  "mystic": {
+   "tulis": "Mystic",
+   "pertama": 1796220386645,
+   "terakhir": "2026-12-02"
+  },
+  "grove": {
+   "tulis": "Grove",
+   "pertama": 1796220386645,
    "terakhir": "2026-12-02"
   }
  },
