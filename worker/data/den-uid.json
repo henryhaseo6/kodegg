@@ -2079,12 +2079,6 @@
   "kode": 2,
   "nama": "Build a Car Company"
  },
- "war-commander": {
-  "at": 1796212949762,
-  "place": 77445365142741,
-  "kode": 3,
-  "nama": "War Commander"
- },
  "cosmic-playground": {
   "at": 1796212949762,
   "place": 74919033309938,
@@ -2120,5 +2114,23 @@
   "place": 109872214376771,
   "kode": 2,
   "nama": "El Paso Roleplay"
+ },
+ "passport-plz": {
+  "at": 1796230936948,
+  "place": 81260950969822,
+  "kode": 2,
+  "nama": "passport plz"
+ },
+ "build-to-space": {
+  "at": 1796230936948,
+  "place": 76453946861871,
+  "kode": 3,
+  "nama": "Build to Space"
+ },
+ "survive-the-scps": {
+  "at": 1796230936948,
+  "place": 127015467606551,
+  "kode": 5,
+  "nama": "Survive The SCPs"
  }
 }
