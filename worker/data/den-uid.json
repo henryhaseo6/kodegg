@@ -1143,12 +1143,6 @@
   "kode": 2,
   "nama": "Dragon Arena"
  },
- "steal-a-sanrio-egg": {
-  "at": 1795140162763,
-  "place": 104345297504500,
-  "kode": 3,
-  "nama": "Steal A Sanrio Egg"
- },
  "block-tower": {
   "at": 1795140162763,
   "place": 138940214958285,
@@ -2084,5 +2078,11 @@
   "place": 137929512872008,
   "kode": 4,
   "nama": "Undertale: Timelines"
+ },
+ "build-a-car-company": {
+  "at": 1796209384264,
+  "place": 100169861827044,
+  "kode": 2,
+  "nama": "Build a Car Company"
  }
 }
