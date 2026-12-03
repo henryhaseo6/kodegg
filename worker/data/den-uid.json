@@ -1987,12 +1987,6 @@
   "at": 1796274174484,
   "gagal": true
  },
- "mangingisda": {
-  "at": 1796274174484,
-  "place": 83672252722635,
-  "kode": 10,
-  "nama": "Mangingisda"
- },
  "roll-your-teto": {
   "at": 1796278020881,
   "gagal": true
@@ -2043,12 +2037,6 @@
   "kode": 4,
   "nama": "Undertale: Timelines"
  },
- "cosmic-playground": {
-  "at": 1796299418073,
-  "place": 74919033309938,
-  "kode": 1,
-  "nama": "Cosmic Playground"
- },
  "origin": {
   "at": 1796299418073,
   "place": 110188171384837,
@@ -2060,12 +2048,6 @@
   "place": 125543011983622,
   "kode": 2,
   "nama": "Clear Bamboo"
- },
- "uproot": {
-  "at": 1796302994023,
-  "place": 100853775022572,
-  "kode": 6,
-  "nama": "Uproot"
  },
  "el-paso-roleplay": {
   "at": 1796306584006,
@@ -2091,10 +2073,16 @@
   "kode": 2,
   "nama": "passport plz"
  },
- "super-realistic-ragdoll-playground": {
-  "at": 1796317425018,
-  "place": 70879749342544,
-  "kode": 2,
-  "nama": "SUPER Realistic Ragdoll Playground"
+ "southwest-florida": {
+  "at": 1796321000891,
+  "place": 5104202731,
+  "kode": 5,
+  "nama": "Southwest Florida"
+ },
+ "build-to-space": {
+  "at": 1796321000891,
+  "place": 76453946861871,
+  "kode": 3,
+  "nama": "Build to Space"
  }
 }
