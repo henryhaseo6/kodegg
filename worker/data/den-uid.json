@@ -1121,12 +1121,6 @@
   "kode": 3,
   "nama": "Thamna"
  },
- "the-bizarre-journey": {
-  "at": 1795140162763,
-  "place": 112453860991361,
-  "kode": 7,
-  "nama": "The Bizarre Journey"
- },
  "dragon-arena": {
   "at": 1795140162763,
   "place": 83694443310872,
@@ -1212,12 +1206,6 @@
   "place": 94206080514907,
   "kode": 1,
   "nama": "Thrift&Flip: Resell Tycoon"
- },
- "leviathan-evolution": {
-  "at": 1795140162763,
-  "place": 73435402573922,
-  "kode": 2,
-  "nama": "Leviathan Evolution"
  },
  "state-of-war": {
   "at": 1795179786426,
@@ -2109,16 +2097,16 @@
   "kode": 5,
   "nama": "Bikelife Poland"
  },
- "build-a-car-company": {
-  "at": 1796284972793,
-  "place": 100169861827044,
+ "bettereh": {
+  "at": 1796288547505,
+  "place": 106605940421527,
   "kode": 2,
-  "nama": "Build a Car Company"
+  "nama": "BetterEH"
  },
- "shuffled": {
-  "at": 1796284972793,
-  "place": 97895487991697,
-  "kode": 4,
-  "nama": "Shuffled"
+ "clean-a-junkyard": {
+  "at": 1796288547505,
+  "place": 76622371397294,
+  "kode": 1,
+  "nama": "Clean a Junkyard"
  }
 }
