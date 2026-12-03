@@ -1191,12 +1191,6 @@
   "kode": 5,
   "nama": "Cave Casualties"
  },
- "anime-card-duels": {
-  "at": 1795140162763,
-  "place": 114301290313191,
-  "kode": 13,
-  "nama": "Anime Card Duels"
- },
  "scp-facility-experience": {
   "at": 1795140162763,
   "place": 78519483226735,
@@ -1963,12 +1957,6 @@
   "kode": 1,
   "nama": "Untitled Symbiote Suit Game"
  },
- "arcane101": {
-  "at": 1796234591429,
-  "place": 109209384799809,
-  "kode": 5,
-  "nama": "Arcane101"
- },
  "sell-moo-ping": {
   "at": 1796256196744,
   "place": 131921813450863,
@@ -2077,12 +2065,6 @@
   "at": 1796274174484,
   "gagal": true
  },
- "clean-a-junkyard": {
-  "at": 1796274174484,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
- },
  "mangingisda": {
   "at": 1796274174484,
   "place": 83672252722635,
@@ -2116,5 +2098,27 @@
   "place": 124965214217779,
   "kode": 4,
   "nama": "Kawaii Claw Machine Arcade"
+ },
+ "monster-hunter": {
+  "at": 1796284972793,
+  "gagal": true
+ },
+ "bikelife-poland": {
+  "at": 1796284972793,
+  "place": 78523422056857,
+  "kode": 5,
+  "nama": "Bikelife Poland"
+ },
+ "build-a-car-company": {
+  "at": 1796284972793,
+  "place": 100169861827044,
+  "kode": 2,
+  "nama": "Build a Car Company"
+ },
+ "shuffled": {
+  "at": 1796284972793,
+  "place": 97895487991697,
+  "kode": 4,
+  "nama": "Shuffled"
  }
 }
