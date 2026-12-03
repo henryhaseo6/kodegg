@@ -1033,10 +1033,6 @@
   "kode": 1,
   "nama": "Technical Ragdoll MMA"
  },
- "ragdoll-city": {
-  "at": 1795140162763,
-  "gagal": true
- },
  "voxel-wars": {
   "at": 1795140162763,
   "place": 78884249003161,
@@ -1189,12 +1185,6 @@
   "kode": 7,
   "nama": "Fallen Lineage"
  },
- "state-connect": {
-  "at": 1795140162763,
-  "place": 116065327538433,
-  "kode": 7,
-  "nama": "State Connect"
- },
  "slap-volleyball": {
   "at": 1795140162763,
   "place": 129047269843989,
@@ -1252,18 +1242,6 @@
   "place": 107891748573281,
   "kode": 1,
   "nama": "Gas Station [ANOMALY]"
- },
- "military-bunker-tycoon": {
-  "at": 1795140162763,
-  "place": 116276790095322,
-  "kode": 1,
-  "nama": "Military Bunker Tycoon"
- },
- "downhill-biking": {
-  "at": 1795140162763,
-  "place": 84409267903124,
-  "kode": 1,
-  "nama": "DOWNHILL BIKING"
  },
  "king-of-curses-evolution": {
   "at": 1795140162763,
@@ -2051,12 +2029,6 @@
   "kode": 5,
   "nama": "Arcane101"
  },
- "cosmic-playground": {
-  "at": 1796248971794,
-  "place": 74919033309938,
-  "kode": 1,
-  "nama": "Cosmic Playground"
- },
  "sell-moo-ping": {
   "at": 1796256196744,
   "place": 131921813450863,
@@ -2089,28 +2061,36 @@
   "kode": 6,
   "nama": "Steal from the Sea"
  },
- "passport-plz": {
-  "at": 1796263349446,
-  "place": 81260950969822,
-  "kode": 2,
-  "nama": "passport plz"
+ "throw-an-egg-into-space": {
+  "at": 1796266553850,
+  "gagal": true
  },
- "super-realistic-ragdoll-playground": {
-  "at": 1796263349446,
-  "place": 70879749342544,
-  "kode": 2,
-  "nama": "SUPER Realistic Ragdoll Playground"
+ "obby-but-you-get-tinier-every-stage": {
+  "at": 1796266553850,
+  "gagal": true
  },
- "shuffled": {
-  "at": 1796263349446,
-  "place": 97895487991697,
-  "kode": 4,
-  "nama": "Shuffled"
+ "animemon": {
+  "at": 1796266553850,
+  "gagal": true
  },
- "survive-the-scps": {
-  "at": 1796263349446,
-  "place": 127015467606551,
-  "kode": 5,
-  "nama": "Survive The SCPs"
+ "hide-and-block": {
+  "at": 1796266553850,
+  "gagal": true
+ },
+ "create-swords": {
+  "at": 1796266553850,
+  "gagal": true
+ },
+ "jujutsu-ragdoll-sandbox": {
+  "at": 1796266553850,
+  "gagal": true
+ },
+ "fake-a-player": {
+  "at": 1796266553850,
+  "gagal": true
+ },
+ "rideout-gang": {
+  "at": 1796266553850,
+  "gagal": true
  }
 }
