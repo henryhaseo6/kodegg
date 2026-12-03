@@ -1207,12 +1207,6 @@
   "kode": 5,
   "nama": "Cave Casualties"
  },
- "ride-a-bike-downhill": {
-  "at": 1795140162763,
-  "place": 133309434067088,
-  "kode": 1,
-  "nama": "Ride a Bike Downhill!"
- },
  "grow-as-anomaly": {
   "at": 1795140162763,
   "place": 120121152269725,
@@ -2033,12 +2027,6 @@
   "kode": 2,
   "nama": "Build a Car Company"
  },
- "clear-bamboo": {
-  "at": 1796212949762,
-  "place": 125543011983622,
-  "kode": 2,
-  "nama": "Clear Bamboo"
- },
  "imperial-tycoon": {
   "at": 1796220164143,
   "place": 129945793487493,
@@ -2050,12 +2038,6 @@
   "place": 4838322068,
   "kode": 1,
   "nama": "White House Roleplay"
- },
- "clone-builders": {
-  "at": 1796227465587,
-  "place": 98456203230140,
-  "kode": 1,
-  "nama": "Clone Builders"
  },
  "el-paso-roleplay": {
   "at": 1796227465587,
@@ -2085,10 +2067,50 @@
   "at": 1796259770217,
   "gagal": true
  },
- "trollge-rebirth": {
-  "at": 1796259770217,
-  "place": 130031996774546,
-  "kode": 3,
-  "nama": "Trollge Rebirth"
+ "find-the-anomaly": {
+  "at": 1796263349446,
+  "gagal": true
+ },
+ "kalye": {
+  "at": 1796263349446,
+  "gagal": true
+ },
+ "shadow-legends": {
+  "at": 1796263349446,
+  "gagal": true
+ },
+ "one-touch-soccer": {
+  "at": 1796263349446,
+  "gagal": true
+ },
+ "steal-from-the-sea": {
+  "at": 1796263349446,
+  "place": 121616655464769,
+  "kode": 6,
+  "nama": "Steal from the Sea"
+ },
+ "passport-plz": {
+  "at": 1796263349446,
+  "place": 81260950969822,
+  "kode": 2,
+  "nama": "passport plz"
+ },
+ "super-realistic-ragdoll-playground": {
+  "at": 1796263349446,
+  "place": 70879749342544,
+  "kode": 2,
+  "nama": "SUPER Realistic Ragdoll Playground"
+ },
+ "shuffled": {
+  "at": 1796263349446,
+  "place": 97895487991697,
+  "kode": 4,
+  "nama": "Shuffled"
+ },
+ "survive-the-scps": {
+  "at": 1796263349446,
+  "place": 127015467606551,
+  "kode": 5,
+  "nama": "Survive The SCPs"
  }
 }
