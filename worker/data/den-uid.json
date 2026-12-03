@@ -1605,12 +1605,6 @@
   "kode": 3,
   "nama": "Shoot to Escape"
  },
- "suspect-hunt": {
-  "at": 1795698905854,
-  "place": 73424130196505,
-  "kode": 10,
-  "nama": "Suspect Hunt"
- },
  "arise-a-shadow": {
   "at": 1795698905854,
   "place": 100162630501347,
@@ -1985,12 +1979,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "bikelife-poland": {
-  "at": 1796284972793,
-  "place": 78523422056857,
-  "kode": 5,
-  "nama": "Bikelife Poland"
- },
  "bettereh": {
   "at": 1796288547505,
   "place": 106605940421527,
@@ -2015,12 +2003,6 @@
   "kode": 4,
   "nama": "Undertale: Timelines"
  },
- "origin": {
-  "at": 1796299418073,
-  "place": 110188171384837,
-  "kode": 7,
-  "nama": "ORIGIN"
- },
  "clear-bamboo": {
   "at": 1796299418073,
   "place": 125543011983622,
@@ -2033,12 +2015,6 @@
   "kode": 2,
   "nama": "El Paso Roleplay"
  },
- "imperial-tycoon": {
-  "at": 1796310227178,
-  "place": 129945793487493,
-  "kode": 5,
-  "nama": "Imperial Tycoon"
- },
  "cosmic-playground": {
   "at": 1796335399455,
   "place": 74919033309938,
@@ -2050,5 +2026,11 @@
   "place": 100853775022572,
   "kode": 6,
   "nama": "Uproot"
+ },
+ "clone-builders": {
+  "at": 1796338967187,
+  "place": 98456203230140,
+  "kode": 1,
+  "nama": "Clone Builders"
  }
 }

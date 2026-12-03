@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T22:03:13.250Z",
+  "updatedAt": "2026-12-03T23:02:44.593Z",
   "counts": {
-    "active": 95,
+    "active": 94,
     "archived": 200
   },
   "articles": [
@@ -1508,7 +1508,9 @@
       "url": "https://www.hoyolab.com/article/47312224",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-04T07:16:27.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -1523,10 +1525,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/4fb6643771f39afd98e992be24db7c2a_1890517915922016676.jpeg",
       "url": "https://www.hoyolab.com/article/47306125",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-03T23:00:05.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-03T23:00:05.000Z",
+      "archivedAt": "2026-12-03T23:02:44.593Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -4909,23 +4910,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-06-30T23:00:03.000Z",
       "archivedAt": "2026-07-30T23:01:41.522Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "✨ UGREEN × Honkai: Star Rail | Now on Sale ✨",
-        "id": "✨ UGREEN × Honkai: Star Rail | Now on Sale ✨"
-      },
-      "excerpt": {
-        "en": "Let Yao Guang light up your charging experience! Our stunning limited-edition charging series, created in collaboration with UGREEN, is now available in North America! ▌UGREEN × Ho",
-        "id": "Let Yao Guang light up your charging experience! Our stunning limited-edition charging series, created in collaboration with UGREEN, is now available in North America! ▌UGREEN × Ho"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/06/30/afc73e201972b0df32af39b9e65f74ab_489661772366149738.png",
-      "url": "https://www.hoyolab.com/article/45665589",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-06-30T14:00:02.000Z",
-      "archivedAt": "2026-07-30T14:02:14.801Z"
     }
   ]
 }
