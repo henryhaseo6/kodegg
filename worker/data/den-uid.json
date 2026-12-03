@@ -1531,12 +1531,6 @@
   "kode": 13,
   "nama": "Anime Divine"
  },
- "forest-donations-a5j0": {
-  "at": 1795611872602,
-  "place": 78571457183315,
-  "kode": 6,
-  "nama": "Forest Donations"
- },
  "1-stickman-evolution": {
   "at": 1795698905854,
   "place": 74839641911648,
@@ -1971,10 +1965,6 @@
   "at": 1796274174484,
   "gagal": true
  },
- "rusaken": {
-  "at": 1796274174484,
-  "gagal": true
- },
  "roll-your-teto": {
   "at": 1796278020881,
   "gagal": true
@@ -2049,10 +2039,16 @@
   "kode": 5,
   "nama": "Imperial Tycoon"
  },
- "clone-builders": {
-  "at": 1796328201803,
-  "place": 98456203230140,
+ "cosmic-playground": {
+  "at": 1796335399455,
+  "place": 74919033309938,
   "kode": 1,
-  "nama": "Clone Builders"
+  "nama": "Cosmic Playground"
+ },
+ "uproot": {
+  "at": 1796335399455,
+  "place": 100853775022572,
+  "kode": 6,
+  "nama": "Uproot"
  }
 }
