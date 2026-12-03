@@ -1115,12 +1115,6 @@
   "kode": 1,
   "nama": "Dummy Lab"
  },
- "thamna": {
-  "at": 1795140162763,
-  "place": 136236219919447,
-  "kode": 3,
-  "nama": "Thamna"
- },
  "dragon-arena": {
   "at": 1795140162763,
   "place": 83694443310872,
@@ -1155,23 +1149,11 @@
   "kode": 29,
   "nama": "Grimoires Era"
  },
- "cast-a-magnet": {
-  "at": 1795140162763,
-  "place": 103265940798818,
-  "kode": 8,
-  "nama": "Cast a Magnet"
- },
  "aura-x": {
   "at": 1795140162763,
   "place": 140409667345323,
   "kode": 6,
   "nama": "AURA X"
- },
- "fallen-lineage": {
-  "at": 1795140162763,
-  "place": 107948734900810,
-  "kode": 7,
-  "nama": "Fallen Lineage"
  },
  "slap-volleyball": {
   "at": 1795140162763,
@@ -1200,12 +1182,6 @@
  "grapple-sniper-arena": {
   "at": 1795140162763,
   "gagal": true
- },
- "thriftandflip-resell-tycoon": {
-  "at": 1795140162763,
-  "place": 94206080514907,
-  "kode": 1,
-  "nama": "Thrift&Flip: Resell Tycoon"
  },
  "state-of-war": {
   "at": 1795179786426,
@@ -2108,5 +2084,11 @@
   "place": 76622371397294,
   "kode": 1,
   "nama": "Clean a Junkyard"
+ },
+ "build-a-car-company": {
+  "at": 1796292176522,
+  "place": 100169861827044,
+  "kode": 2,
+  "nama": "Build a Car Company"
  }
 }
