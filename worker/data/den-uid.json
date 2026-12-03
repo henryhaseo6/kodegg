@@ -3,8 +3,8 @@
   "at": 1795816953648,
   "gagal": true
  },
- "54": {
-  "at": 1795816953648,
+ "55": {
+  "at": 1796274174484,
   "gagal": true
  },
  "creatures-of-sonaria": {
@@ -1225,18 +1225,6 @@
   "kode": 2,
   "nama": "Leviathan Evolution"
  },
- "gas-station-anomaly": {
-  "at": 1795140162763,
-  "place": 107891748573281,
-  "kode": 1,
-  "nama": "Gas Station [ANOMALY]"
- },
- "king-of-curses-evolution": {
-  "at": 1795140162763,
-  "place": 104147770871116,
-  "kode": 4,
-  "nama": "King of Curses Evolution"
- },
  "state-of-war": {
   "at": 1795179786426,
   "place": 106150504983711,
@@ -1372,12 +1360,6 @@
   "place": 86355335942235,
   "kode": 5,
   "nama": "Okishima:1336"
- },
- "origin": {
-  "at": 1795186927982,
-  "place": 110188171384837,
-  "kode": 11,
-  "nama": "ORIGIN"
  },
  "bloxng": {
   "at": 1795266183052,
@@ -1987,12 +1969,6 @@
   "kode": 2,
   "nama": "Build a Car Company"
  },
- "white-house-roleplay": {
-  "at": 1796220164143,
-  "place": 4838322068,
-  "kode": 1,
-  "nama": "White House Roleplay"
- },
  "el-paso-roleplay": {
   "at": 1796227465587,
   "place": 109872214376771,
@@ -2093,10 +2069,42 @@
   "at": 1796270570051,
   "gagal": true
  },
- "uproot": {
-  "at": 1796270570051,
-  "place": 100853775022572,
-  "kode": 6,
-  "nama": "Uproot"
+ "larp-to-millionaire": {
+  "at": 1796274174484,
+  "gagal": true
+ },
+ "renpo": {
+  "at": 1796274174484,
+  "gagal": true
+ },
+ "eat-1-million-cookies": {
+  "at": 1796274174484,
+  "gagal": true
+ },
+ "anime-cards-x": {
+  "at": 1796274174484,
+  "gagal": true
+ },
+ "rusaken": {
+  "at": 1796274174484,
+  "gagal": true
+ },
+ "clean-a-junkyard": {
+  "at": 1796274174484,
+  "place": 76622371397294,
+  "kode": 1,
+  "nama": "Clean a Junkyard"
+ },
+ "clear-bamboo": {
+  "at": 1796274174484,
+  "place": 125543011983622,
+  "kode": 2,
+  "nama": "Clear Bamboo"
+ },
+ "mangingisda": {
+  "at": 1796274174484,
+  "place": 83672252722635,
+  "kode": 10,
+  "nama": "Mangingisda"
  }
 }

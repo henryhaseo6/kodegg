@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-03T04:02:44.628Z",
+  "updatedAt": "2026-12-03T05:02:49.686Z",
   "counts": {
     "active": 95,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Happy Birthday, Yixuan | Sect-Wide Celebration",
+        "id": "Selamat Ulang Tahun, Yixuan | Perayaan Bersama Sekte"
+      },
+      "excerpt": {
+        "en": "\"On this auspicious day, we are gathered here for the occasion of—\" \"Ahem... Alright, Fufu, no need to be so formal. There's no outsiders here with us.\" \"My dear disciples, seeing ",
+        "id": "\"Di hari yang istimewa ini, kita berkumpul di sini untuk—\" \"Ehem... sudah, Fufu. Tidak perlu seformal itu. Lagi pula, hari ini tidak ada orang luar di sini.\" \"Murid-muridku, aku sa"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/f384d15f8e62b7560810f8a5c78f23ab_6185139194485143508.jpeg",
+      "url": "https://www.hoyolab.com/article/47643179",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-03T04:15:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -500,22 +516,6 @@
       "url": "https://www.hoyolab.com/article/47606997",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-30T04:05:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Robin Character Demo - \"Intermission Flight\" | Zenless Zone Zero",
-        "id": "Demo Karakter Robin - \"Penerbangan Intermeso\" | Zenless Zone Zero"
-      },
-      "excerpt": {
-        "en": "Joy, anger, sorrow, fear — they're all but a fleeting dream. Fall into the next story, between light and shadow. There's no need to prepare — just move forward at will, guided by t",
-        "id": "Suka, duka, marah, dan takut, semua itu hanyalah ilusi yang fana. Di persimpangan cahaya dan kegelapan, larutlah dalam kisah berikutnya. Tak perlu persiapan, biarkan hati yang menu"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/db62ceb334182e59ec4a7cd077a66bd6_8225012434868992344.png",
-      "url": "https://www.hoyolab.com/article/47606971",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T04:00:05.000Z"
     },
     {
       "game": "hsr",
