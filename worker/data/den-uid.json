@@ -2015,18 +2015,6 @@
   "kode": 5,
   "nama": "Southwest Florida"
  },
- "clean-a-junkyard": {
-  "at": 1796187733750,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
- },
- "uproot": {
-  "at": 1796198543864,
-  "place": 100853775022572,
-  "kode": 6,
-  "nama": "Uproot"
- },
  "untitled-symbiote-suit-game": {
   "at": 1796198543864,
   "place": 87483534479816,
@@ -2092,5 +2080,15 @@
   "place": 131921813450863,
   "kode": 5,
   "nama": "Sell Moo Ping"
+ },
+ "snipe-for-animals": {
+  "at": 1796259770217,
+  "gagal": true
+ },
+ "trollge-rebirth": {
+  "at": 1796259770217,
+  "place": 130031996774546,
+  "kode": 3,
+  "nama": "Trollge Rebirth"
  }
 }
