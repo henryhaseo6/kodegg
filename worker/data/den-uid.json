@@ -1103,12 +1103,6 @@
   "kode": 2,
   "nama": "Flat the Mountain"
  },
- "build-a-turret-army": {
-  "at": 1795140162763,
-  "place": 96987641403428,
-  "kode": 3,
-  "nama": "Build a Turret Army"
- },
  "fish-for-secret-animals": {
   "at": 1795140162763,
   "place": 107192230357786,
@@ -1196,12 +1190,6 @@
   "place": 112611542562333,
   "kode": 5,
   "nama": "Cave Casualties"
- },
- "grow-as-anomaly": {
-  "at": 1795140162763,
-  "place": 120121152269725,
-  "kode": 3,
-  "nama": "Grow As Anomaly"
  },
  "anime-card-duels": {
   "at": 1795140162763,
@@ -1993,23 +1981,11 @@
   "kode": 1,
   "nama": "Untitled Symbiote Suit Game"
  },
- "undertale-timelines": {
-  "at": 1796205776974,
-  "place": 137929512872008,
-  "kode": 4,
-  "nama": "Undertale: Timelines"
- },
  "build-a-car-company": {
   "at": 1796209384264,
   "place": 100169861827044,
   "kode": 2,
   "nama": "Build a Car Company"
- },
- "imperial-tycoon": {
-  "at": 1796220164143,
-  "place": 129945793487493,
-  "kode": 5,
-  "nama": "Imperial Tycoon"
  },
  "white-house-roleplay": {
   "at": 1796220164143,
@@ -2055,12 +2031,6 @@
   "at": 1796263349446,
   "gagal": true
  },
- "steal-from-the-sea": {
-  "at": 1796263349446,
-  "place": 121616655464769,
-  "kode": 6,
-  "nama": "Steal from the Sea"
- },
  "throw-an-egg-into-space": {
   "at": 1796266553850,
   "gagal": true
@@ -2096,5 +2066,37 @@
  "anime-pixel-legends": {
   "at": 1796266996105,
   "gagal": true
+ },
+ "malam-sama-opah": {
+  "at": 1796270570051,
+  "place": 91246277860636,
+  "kode": 5,
+  "nama": "MALAM SAMA OPAH"
+ },
+ "toilet-masters-tower-defense": {
+  "at": 1796270570051,
+  "gagal": true
+ },
+ "ragdoll-streets": {
+  "at": 1796270570051,
+  "gagal": true
+ },
+ "mog-ascension": {
+  "at": 1796270570051,
+  "gagal": true
+ },
+ "my-kpop-store": {
+  "at": 1796270570051,
+  "gagal": true
+ },
+ "1-samurai-adventure": {
+  "at": 1796270570051,
+  "gagal": true
+ },
+ "uproot": {
+  "at": 1796270570051,
+  "place": 100853775022572,
+  "kode": 6,
+  "nama": "Uproot"
  }
 }

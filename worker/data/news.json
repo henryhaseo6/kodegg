@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-03T03:03:08.151Z",
+  "updatedAt": "2026-12-03T04:02:44.628Z",
   "counts": {
-    "active": 94,
+    "active": 95,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Genshin Impact Version 7.3 Miliastra Wonderland Preview",
+        "id": "Genshin Impact Version 7.3 Miliastra Wonderland Preview"
+      },
+      "excerpt": {
+        "en": "Dear Travelers, Paimon has a little Miliastra Wonderland teaser for you~ The Genshin Impact Version 7.3 Special Program will be broadcast on December 4 (Friday), 20:00 (UTC+8). Tun",
+        "id": "Dear Travelers, Paimon has a little Miliastra Wonderland teaser for you~ The Genshin Impact Version 7.3 Special Program will be broadcast on December 4 (Friday), 20:00 (UTC+8). Tun"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/1c278dcc2846c4546b50be320514a426_5895642631992529382.jpg",
+      "url": "https://www.hoyolab.com/article/47643019",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-03T04:00:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -614,22 +630,6 @@
       "publishedAt": "2026-11-25T06:00:08.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
-        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
-      },
-      "excerpt": {
-        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
-        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
-      "url": "https://www.hoyolab.com/article/47558483",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -642,6 +642,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
       "url": "https://www.hoyolab.com/article/47558482",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-25T04:00:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
+        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
+      },
+      "excerpt": {
+        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
+        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
+      "url": "https://www.hoyolab.com/article/47558483",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },
