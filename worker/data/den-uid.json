@@ -2079,12 +2079,6 @@
   "kode": 6,
   "nama": "Uproot"
  },
- "1-muay-thai-evolution": {
-  "at": 1796302994023,
-  "place": 133081981709881,
-  "kode": 2,
-  "nama": "+1 Muay Thai Evolution"
- },
  "fur-infection-outbreak": {
   "at": 1796302994023,
   "place": 120550559221143,
@@ -2097,22 +2091,28 @@
   "kode": 5,
   "nama": "Southwest Florida"
  },
- "war-commander": {
-  "at": 1796306584006,
-  "place": 77445365142741,
-  "kode": 3,
-  "nama": "War Commander"
- },
  "el-paso-roleplay": {
   "at": 1796306584006,
   "place": 109872214376771,
   "kode": 2,
   "nama": "El Paso Roleplay"
  },
- "build-to-space": {
-  "at": 1796306584006,
-  "place": 76453946861871,
-  "kode": 3,
-  "nama": "Build to Space"
+ "imperial-tycoon": {
+  "at": 1796310227178,
+  "place": 129945793487493,
+  "kode": 5,
+  "nama": "Imperial Tycoon"
+ },
+ "sniper-bhop": {
+  "at": 1796310227178,
+  "place": 132574656992851,
+  "kode": 15,
+  "nama": "SNIPER BHOP"
+ },
+ "passport-plz": {
+  "at": 1796310227178,
+  "place": 81260950969822,
+  "kode": 2,
+  "nama": "passport plz"
  }
 }
