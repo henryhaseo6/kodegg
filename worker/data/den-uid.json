@@ -2095,16 +2095,34 @@
   "kode": 1,
   "nama": "Clean a Junkyard"
  },
- "clear-bamboo": {
-  "at": 1796274174484,
-  "place": 125543011983622,
-  "kode": 2,
-  "nama": "Clear Bamboo"
- },
  "mangingisda": {
   "at": 1796274174484,
   "place": 83672252722635,
   "kode": 10,
   "nama": "Mangingisda"
+ },
+ "roll-your-teto": {
+  "at": 1796278020881,
+  "gagal": true
+ },
+ "gun-arena": {
+  "at": 1796278020881,
+  "gagal": true
+ },
+ "pull-a-root": {
+  "at": 1796278020881,
+  "gagal": true
+ },
+ "uproot": {
+  "at": 1796278020881,
+  "place": 100853775022572,
+  "kode": 6,
+  "nama": "Uproot"
+ },
+ "build-a-turret-army": {
+  "at": 1796278020881,
+  "place": 96987641403428,
+  "kode": 3,
+  "nama": "Build a Turret Army"
  }
 }
