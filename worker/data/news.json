@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-03T10:02:49.308Z",
+  "updatedAt": "2026-12-03T11:03:18.774Z",
   "counts": {
     "active": 95,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part I)",
+        "id": "Pengenalan Update Gameplay V3.4 \"Labirin Misterius\" (Bagian 1)"
+      },
+      "excerpt": {
+        "en": "Hello, Proxies! In this issue, we'll be introducing the season updates for Enigma of the Labyrinth in Version 3.4, along with the latest combat updates. Let's dive in!",
+        "id": "Halo, Proxy! Edisi ini akan memperkenalkan pembaruan musim \"Labirin Misterius\" versi 3.4 serta pembaruan terkait gameplay pertarungan. Mari kita simak bersama!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/cb8662ce5c249538b1e775882739d3d1_4325078808736206049.jpeg",
+      "url": "https://www.hoyolab.com/article/47646255",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-03T10:30:07.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The outfit, Sunbringer: Moonlit Promenade, is now available!",
+        "id": "The outfit, Sunbringer: Moonlit Promenade, is now available!"
+      },
+      "excerpt": {
+        "en": "",
+        "id": ""
+      },
+      "image": "https://vod-static.hoyolab.com/4/2026-12-03/transcoded/142128322218168668160_captions.0000000.jpg",
+      "url": "https://www.hoyolab.com/article/47646126",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-03T10:15:03.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -393,22 +425,6 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
-        "en": "ZZZ Dec 2026 Calendar Wallpaper",
-        "id": "Kalender Wallpaper ZZZ Desember 2026"
-      },
-      "excerpt": {
-        "en": "\"Going out for a stroll every once in a while isn't so bad. But I need to be back at the AAD by four, as I've got some reports to deal with.\" \"Are you hearing this, Dracie? We said",
-        "id": "\"Sesekali keluar jalan-jalan juga boleh. Tapi, aku harus kembali ke AAD sebelum jam empat. Masih ada laporan yang harus kuselesaikan.\" \"Dracie, coba dengar! Katanya hari ini kita m"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/2cf2bd0dfa5f1d939527b9fe5b880728_7028714136973379844.jpeg",
-      "url": "https://www.hoyolab.com/article/47617763",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T03:30:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
         "en": "\"Lost in a Theatrical Dream\" Event Details",
         "id": "\"Tidak Ada Tempat untuk Mimpi\" | Penjelasan Event"
       },
@@ -452,22 +468,6 @@
       "url": "https://www.hoyolab.com/article/47610158",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-30T11:00:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "For Display Only | Robin",
-        "id": "For Display Only | Robin"
-      },
-      "excerpt": {
-        "en": "\"Oh, you can't sleep too...? Want me to sing you a lullaby?\" ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative namecard! https://hoyo.link/5yqHKFHnS",
-        "id": "\"Oh, you can't sleep too...? Want me to sing you a lullaby?\" ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative namecard! https://hoyo.link/5yqHKFHnS"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-11-30/transcoded/142127323925984825344_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47609690",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T10:00:01.000Z"
     },
     {
       "game": "zzz",
@@ -630,22 +630,6 @@
       "publishedAt": "2026-11-25T06:00:08.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
-        "id": "\"Galeri Pom-Pom | Kini, Sematkan Tawa pada Seluruh Bintang (I)\""
-      },
-      "excerpt": {
-        "en": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
-        "id": "\"Setelah hari ini, seluruh galaksi akan tahu bahwa di balik Astral Express terdapat dua dewa yang kembali bergandengan tangan dan memulai perjalanannya.\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
-      "url": "https://www.hoyolab.com/article/47558482",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -658,6 +642,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
       "url": "https://www.hoyolab.com/article/47558483",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-25T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
+        "id": "\"Galeri Pom-Pom | Kini, Sematkan Tawa pada Seluruh Bintang (I)\""
+      },
+      "excerpt": {
+        "en": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
+        "id": "\"Setelah hari ini, seluruh galaksi akan tahu bahwa di balik Astral Express terdapat dua dewa yang kembali bergandengan tangan dan memulai perjalanannya.\""
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
+      "url": "https://www.hoyolab.com/article/47558482",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },

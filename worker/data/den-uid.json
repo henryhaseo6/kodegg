@@ -1057,12 +1057,6 @@
   "kode": 3,
   "nama": "CYBERPSYCHOSIS"
  },
- "black-gate-breakout": {
-  "at": 1795140162763,
-  "place": 82075020837675,
-  "kode": 6,
-  "nama": "Black Gate: Breakout"
- },
  "hitblox": {
   "at": 1795140162763,
   "place": 135079017614182,
@@ -1149,12 +1143,6 @@
   "kode": 29,
   "nama": "Grimoires Era"
  },
- "aura-x": {
-  "at": 1795140162763,
-  "place": 140409667345323,
-  "kode": 6,
-  "nama": "AURA X"
- },
  "slap-volleyball": {
   "at": 1795140162763,
   "place": 129047269843989,
@@ -1166,12 +1154,6 @@
   "place": 112611542562333,
   "kode": 5,
   "nama": "Cave Casualties"
- },
- "scp-facility-experience": {
-  "at": 1795140162763,
-  "place": 78519483226735,
-  "kode": 4,
-  "nama": "SCP Facility Experience"
  },
  "krn-crosshair": {
   "at": 1795140162763,
@@ -2047,12 +2029,6 @@
   "at": 1796278020881,
   "gagal": true
  },
- "build-a-turret-army": {
-  "at": 1796278020881,
-  "place": 96987641403428,
-  "kode": 3,
-  "nama": "Build a Turret Army"
- },
  "roll-knights-to-fight": {
   "at": 1796281374397,
   "gagal": true
@@ -2090,5 +2066,11 @@
   "place": 100169861827044,
   "kode": 2,
   "nama": "Build a Car Company"
+ },
+ "undertale-timelines": {
+  "at": 1796295807130,
+  "place": 137929512872008,
+  "kode": 4,
+  "nama": "Undertale: Timelines"
  }
 }

@@ -3476,7 +3476,7 @@
   "paper": {
    "tulis": "Paper",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-24",
+   "terakhir": "2026-12-03",
    "awal": true
   },
   "scissors": {
@@ -22482,7 +22482,7 @@
   "personal": {
    "tulis": "personal",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-26",
+   "terakhir": "2026-12-03",
    "awal": true
   },
   "records": {
@@ -35019,7 +35019,7 @@
   "personal": {
    "tulis": "Personal",
    "pertama": 1791450307228,
-   "terakhir": "2026-11-26"
+   "terakhir": "2026-12-03"
   },
   "chef": {
    "tulis": "chef",
@@ -51750,7 +51750,7 @@
   "appears": {
    "tulis": "appears",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-24",
+   "terakhir": "2026-12-03",
    "awal": true
   },
   "farther": {
@@ -52377,7 +52377,7 @@
   "varieties": {
    "tulis": "varieties",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-03",
    "awal": true
   },
   "grinders": {
@@ -56552,7 +56552,7 @@
   "appears": {
    "tulis": "appears",
    "pertama": 1786006947643,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-03"
   },
   "couple": {
    "tulis": "couple",
@@ -58869,6 +58869,11 @@
   "level-up": {
    "tulis": "level-up",
    "pertama": 1795687592289,
+   "terakhir": "2026-12-03"
+  },
+  "personal": {
+   "tulis": "personal",
+   "pertama": 1796295991066,
    "terakhir": "2026-12-03"
   }
  },
@@ -68595,7 +68600,7 @@
   "paper": {
    "tulis": "paper",
    "pertama": 1786935973394,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-03"
   },
   "writing": {
    "tulis": "Writing",
@@ -72347,7 +72352,7 @@
   "prize": {
    "tulis": "PRIZE",
    "pertama": 1787835815310,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-03"
   },
   "september": {
    "tulis": "SEPTEMBER",
@@ -75660,7 +75665,7 @@
   "prize": {
    "tulis": "Prize",
    "pertama": 1788678317163,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-03"
   },
   "prayer": {
    "tulis": "Prayer",
@@ -79554,7 +79559,7 @@
   "appears": {
    "tulis": "appears",
    "pertama": 1789909527727,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-03"
   },
   "earnt": {
    "tulis": "earnt",
@@ -89067,7 +89072,7 @@
   "varieties": {
    "tulis": "varieties",
    "pertama": 1793279173129,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-03"
   },
   "load": {
    "tulis": "load",
@@ -94940,6 +94945,11 @@
   "animeegg": {
    "tulis": "ANIMEEGG",
    "pertama": 1795874742378,
+   "terakhir": "2026-12-03"
+  },
+  "prize": {
+   "tulis": "prize",
+   "pertama": 1796295991066,
    "terakhir": "2026-12-03"
   }
  },
@@ -101330,7 +101340,7 @@
   "paper": {
    "tulis": "Paper",
    "pertama": 1795179986234,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-03"
   },
   "cutscenes": {
    "tulis": "cutscenes",
@@ -102097,6 +102107,11 @@
   "slingshot": {
    "tulis": "slingshot",
    "pertama": 1795324018554,
+   "terakhir": "2026-12-03"
+  },
+  "varieties": {
+   "tulis": "varieties",
+   "pertama": 1796295991066,
    "terakhir": "2026-12-03"
   }
  },
@@ -103799,6 +103814,26 @@
   "riverhunter": {
    "tulis": "RiverHunter",
    "pertama": 1795529990193,
+   "terakhir": "2026-12-03"
+  },
+  "waterfall": {
+   "tulis": "waterfall",
+   "pertama": 1796295991066,
+   "terakhir": "2026-12-03"
+  },
+  "seen": {
+   "tulis": "seen",
+   "pertama": 1796295991066,
+   "terakhir": "2026-12-03"
+  },
+  "statistics": {
+   "tulis": "statistics",
+   "pertama": 1796295991066,
+   "terakhir": "2026-12-03"
+  },
+  "soil": {
+   "tulis": "soil",
+   "pertama": 1796295991066,
    "terakhir": "2026-12-03"
   }
  },
