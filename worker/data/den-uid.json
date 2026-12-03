@@ -1963,18 +1963,6 @@
   "kode": 1,
   "nama": "Untitled Symbiote Suit Game"
  },
- "build-a-car-company": {
-  "at": 1796209384264,
-  "place": 100169861827044,
-  "kode": 2,
-  "nama": "Build a Car Company"
- },
- "el-paso-roleplay": {
-  "at": 1796227465587,
-  "place": 109872214376771,
-  "kode": 2,
-  "nama": "El Paso Roleplay"
- },
  "arcane101": {
   "at": 1796234591429,
   "place": 109209384799809,
@@ -2113,16 +2101,20 @@
   "at": 1796278020881,
   "gagal": true
  },
- "uproot": {
-  "at": 1796278020881,
-  "place": 100853775022572,
-  "kode": 6,
-  "nama": "Uproot"
- },
  "build-a-turret-army": {
   "at": 1796278020881,
   "place": 96987641403428,
   "kode": 3,
   "nama": "Build a Turret Army"
+ },
+ "roll-knights-to-fight": {
+  "at": 1796281374397,
+  "gagal": true
+ },
+ "kawaii-claw-machine-arcade": {
+  "at": 1796281374397,
+  "place": 124965214217779,
+  "kode": 4,
+  "nama": "Kawaii Claw Machine Arcade"
  }
 }
