@@ -1131,12 +1131,6 @@
   "kode": 1,
   "nama": "Raise an Ant Colony"
  },
- "steal-an-anime-girl-card": {
-  "at": 1795140162763,
-  "place": 126217275445399,
-  "kode": 4,
-  "nama": "Steal an Anime Girl Card"
- },
  "grimoires-era-62y4": {
   "at": 1795140162763,
   "place": 120299741604934,
@@ -1891,12 +1885,6 @@
   "kode": 3,
   "nama": "Kaiju Battles"
  },
- "untitled-symbiote-suit-game": {
-  "at": 1796198543864,
-  "place": 87483534479816,
-  "kode": 1,
-  "nama": "Untitled Symbiote Suit Game"
- },
  "sell-moo-ping": {
   "at": 1796256196744,
   "place": 131921813450863,
@@ -1958,12 +1946,6 @@
  "anime-pixel-legends": {
   "at": 1796266996105,
   "gagal": true
- },
- "malam-sama-opah": {
-  "at": 1796270570051,
-  "place": 91246277860636,
-  "kode": 5,
-  "nama": "MALAM SAMA OPAH"
  },
  "toilet-masters-tower-defense": {
   "at": 1796270570051,
@@ -2108,5 +2090,29 @@
   "place": 120550559221143,
   "kode": 1,
   "nama": "Fur Infection Outbreak"
+ },
+ "southwest-florida": {
+  "at": 1796306584006,
+  "place": 5104202731,
+  "kode": 5,
+  "nama": "Southwest Florida"
+ },
+ "war-commander": {
+  "at": 1796306584006,
+  "place": 77445365142741,
+  "kode": 3,
+  "nama": "War Commander"
+ },
+ "el-paso-roleplay": {
+  "at": 1796306584006,
+  "place": 109872214376771,
+  "kode": 2,
+  "nama": "El Paso Roleplay"
+ },
+ "build-to-space": {
+  "at": 1796306584006,
+  "place": 76453946861871,
+  "kode": 3,
+  "nama": "Build to Space"
  }
 }
