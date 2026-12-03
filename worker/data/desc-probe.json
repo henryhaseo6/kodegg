@@ -96281,12 +96281,12 @@
   "quickplay": {
    "tulis": "quickplay",
    "pertama": 1794488793255,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-03"
   },
   "referees": {
    "tulis": "referees",
    "pertama": 1794488793255,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-03"
   },
   "penalties": {
    "tulis": "penalties",
@@ -96301,7 +96301,7 @@
   "offsides": {
    "tulis": "offsides",
    "pertama": 1794488793255,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-03"
   },
   "queue": {
    "tulis": "queue",
@@ -96311,7 +96311,27 @@
   "patience": {
    "tulis": "patience",
    "pertama": 1794488793255,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-03"
+  },
+  "yellow": {
+   "tulis": "yellow",
+   "pertama": 1796332024787,
+   "terakhir": "2026-12-03"
+  },
+  "penalty": {
+   "tulis": "penalty",
+   "pertama": 1796332024787,
+   "terakhir": "2026-12-03"
+  },
+  "division": {
+   "tulis": "Division",
+   "pertama": 1796332024787,
+   "terakhir": "2026-12-03"
+  },
+  "appreciate": {
+   "tulis": "appreciate",
+   "pertama": 1796332024787,
+   "terakhir": "2026-12-03"
   }
  },
  "tesla-roadster-chase": {
