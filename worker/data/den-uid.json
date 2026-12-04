@@ -1205,12 +1205,6 @@
   "kode": 4,
   "nama": "Kizuna"
  },
- "1-jump-to-reach-the-sky": {
-  "at": 1795179786426,
-  "place": 80843646346809,
-  "kode": 6,
-  "nama": "+1 Jump to Reach the Sky"
- },
  "growblox": {
   "at": 1795179786426,
   "place": 112863874972771,
@@ -1973,12 +1967,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "bettereh": {
-  "at": 1796288547505,
-  "place": 106605940421527,
-  "kode": 2,
-  "nama": "BetterEH"
- },
  "clean-a-junkyard": {
   "at": 1796288547505,
   "place": 76622371397294,
@@ -2015,22 +2003,16 @@
   "kode": 1,
   "nama": "Cosmic Playground"
  },
- "uproot": {
-  "at": 1796335399455,
-  "place": 100853775022572,
-  "kode": 6,
-  "nama": "Uproot"
- },
- "clone-builders": {
-  "at": 1796338967187,
-  "place": 98456203230140,
+ "zone-stalker": {
+  "at": 1796346198641,
+  "place": 72072976067143,
   "kode": 1,
-  "nama": "Clone Builders"
+  "nama": "Zone STALKER"
  },
- "imperial-tycoon": {
-  "at": 1796342613158,
-  "place": 129945793487493,
+ "sell-moo-ping": {
+  "at": 1796346198641,
+  "place": 131921813450863,
   "kode": 5,
-  "nama": "Imperial Tycoon"
+  "nama": "Sell Moo Ping"
  }
 }
