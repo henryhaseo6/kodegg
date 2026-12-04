@@ -14,7 +14,7 @@
   "nama": "Creatures of Sonaria"
  },
  "murderers-vs-sheriffs": {
-  "at": 1793775823265,
+  "at": 1796371356295,
   "place": 135856908115931,
   "kode": 7,
   "nama": "Murderers VS Sheriffs"
@@ -1241,18 +1241,6 @@
   "kode": 3,
   "nama": "Evil Crawling Things"
  },
- "throw-food-for-baddies": {
-  "at": 1795179786426,
-  "place": 89727004942007,
-  "kode": 2,
-  "nama": "Throw Food For Baddies"
- },
- "1-anime-speed": {
-  "at": 1795179786426,
-  "place": 73633929910601,
-  "kode": 1,
-  "nama": "+1 Anime Speed"
- },
  "bloxng": {
   "at": 1795266183052,
   "place": 83784149502814,
@@ -1947,12 +1935,6 @@
   "kode": 1,
   "nama": "Clean a Junkyard"
  },
- "mangingisda": {
-  "at": 1796364194450,
-  "place": 83672252722635,
-  "kode": 10,
-  "nama": "Mangingisda"
- },
  "kawaii-claw-machine-arcade": {
   "at": 1796367785058,
   "place": 124965214217779,
@@ -1964,5 +1946,11 @@
   "place": 100169861827044,
   "kode": 2,
   "nama": "Build a Car Company"
+ },
+ "clear-bamboo": {
+  "at": 1796371356295,
+  "place": 125543011983622,
+  "kode": 2,
+  "nama": "Clear Bamboo"
  }
 }
