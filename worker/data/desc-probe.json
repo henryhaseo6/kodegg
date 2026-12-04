@@ -40117,7 +40117,7 @@
   "underwater": {
    "tulis": "underwater",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-03",
+   "terakhir": "2026-12-04",
    "awal": true
   },
   "rocky": {
@@ -53334,7 +53334,7 @@
   "underwater": {
    "tulis": "underwater",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-03",
+   "terakhir": "2026-12-04",
    "awal": true
   },
   "tube": {
@@ -60378,6 +60378,18 @@
    "tulis": "THXFOR550KCOMMUNITY",
    "pertama": 1794521148286,
    "terakhir": "2026-12-04"
+  },
+  "13mvisits": {
+   "tulis": "13MVISITS",
+   "pertama": 1796393167367,
+   "terakhir": "2026-12-04",
+   "sudahPunya": true
+  },
+  "600kcommunity": {
+   "tulis": "600KCOMMUNITY",
+   "pertama": 1796393167367,
+   "terakhir": "2026-12-04",
+   "sudahPunya": true
   }
  },
  "greedy-growers": {
@@ -95265,7 +95277,7 @@
   "underwater": {
    "tulis": "underwater",
    "pertama": 1794189901323,
-   "terakhir": "2026-12-03"
+   "terakhir": "2026-12-04"
   },
   "bass": {
    "tulis": "bass",
@@ -104079,6 +104091,36 @@
   "soil": {
    "tulis": "soil",
    "pertama": 1796295991066,
+   "terakhir": "2026-12-04"
+  },
+  "6-star": {
+   "tulis": "6-Star",
+   "pertama": 1796393167367,
+   "terakhir": "2026-12-04"
+  },
+  "raising": {
+   "tulis": "Raising",
+   "pertama": 1796393167367,
+   "terakhir": "2026-12-04"
+  },
+  "spiny": {
+   "tulis": "spiny",
+   "pertama": 1796393167367,
+   "terakhir": "2026-12-04"
+  },
+  "theft": {
+   "tulis": "theft",
+   "pertama": 1796393167367,
+   "terakhir": "2026-12-04"
+  },
+  "japanese-themed": {
+   "tulis": "Japanese-themed",
+   "pertama": 1796393167367,
+   "terakhir": "2026-12-04"
+  },
+  "decor": {
+   "tulis": "decor",
+   "pertama": 1796393167367,
    "terakhir": "2026-12-04"
   }
  },
