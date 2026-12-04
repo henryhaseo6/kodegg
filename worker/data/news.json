@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-04T12:02:47.395Z",
+  "updatedAt": "2026-12-04T13:03:32.911Z",
   "counts": {
     "active": 91,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 \"The World She Loves\" Events Overview | Genshin Impact",
+        "id": "Rangkuman Event Versi 7.3 \"Dunia yang Ia Cintai\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "Genshin Impact Version 7.3 \"The World She Loves\" will be released on December 16, 2026. Thank you for your support and companionship~ (*This is under development and is not indicat",
+        "id": "Genshin Impact Versi 7.3 \"Dunia yang Ia Cintai\" akan dirilis pada 16 Desember 2026. Terima kasih untuk para Traveler yang terus mendukung dan menemani kami~ (* Konten sedang dikemb"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f39f07555ccf9e62508c14d8618a1012_1641898976640783648.jpg",
+      "url": "https://www.hoyolab.com/article/47663960",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-04T12:55:07.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 \"The World She Loves\" Trailer | Genshin Impact",
+        "id": "Trailer Versi 7.3 Genshin Impact: \"Dunia yang Ia Cintai\""
+      },
+      "excerpt": {
+        "en": "Do not be too quick to speak of your love, for like frost and snow upon the wind, it leaves no trace. Offer your love to the world, for it is a snowflake born to drift free, not to",
+        "id": "Janganlah mengungkapkan cintamu secara gegabah, karena cinta itu bagaikan embun beku dan salju di tengah angin, tiada jejak. Berikanlah cinta kasihmu pada dunia, karena ia bagaikan"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0/a191483fa70d17eec90b5b126717d504_7270720308288436840.jpeg",
+      "url": "https://www.hoyolab.com/article/47663783",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-04T12:50:06.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -900,38 +932,6 @@
       "url": "https://www.hoyolab.com/article/47495002",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-19T08:10:07.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.2 Event Wishes Notice - Phase II",
-        "id": "Pengumuman Event Permohonan Versi 7.2: Edisi 2"
-      },
-      "excerpt": {
-        "en": "Event Wish \"Harmonious Abundance\" - Boosted Drop Rate for \"White Horse's Fleeting Spring\" Zibai (Geo)! Travelers, stock up on weapons and characters in the event wish to make your ",
-        "id": "Event Permohonan \"Harmoni Kelimpahan\": Persentase Perolehan \"White Horse's Fleeting Spring\" Zibai (Geo) Meningkat! Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat p"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/17/0/8700b4b1b39fed914d801bc31a7a5a0e_2458558035299318510.jpeg",
-      "url": "https://www.hoyolab.com/article/47494924",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-19T08:00:07.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Genius Invokation TCG\" Heated Battle Mode: Sprinting Stratagems",
-        "id": "Mode Pertarungan Panas \"Genius Invokation TCG\": Strategi Cepat Cermat"
-      },
-      "excerpt": {
-        "en": "〓Event Rewards〓 〓Special Rules〓 During the Roll Phase: Receive 4 Omni Dice and 4 different random Elemental Dice. The first Action Card played each Round will cost 2 fewer Elementa",
-        "id": "〓 Hadiah Event 〓 〓 Aturan Khusus 〓 Di Tahap Melempar, akan langsung mendapatkan 4 Dadu Omni dan 4 Dadu Elemental acak. Kartu Aksi pertama yang dimainkan pada setiap Ronde akan meng"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/17/84e7290fb24b81ac89b7e1809c4b26ed_593450085075218516.jpg",
-      "url": "https://www.hoyolab.com/article/47493297",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-19T04:00:04.000Z"
     },
     {
       "game": "hi3",

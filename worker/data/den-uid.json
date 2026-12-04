@@ -44,21 +44,21 @@
   "nama": "Survive the Apocalypse"
  },
  "gakuran": {
-  "at": 1793797385032,
+  "at": 1796389420682,
   "place": 128736949265057,
-  "kode": 13,
+  "kode": 16,
   "nama": "Gakuran"
  },
  "the-strongest-battlegrounds": {
-  "at": 1793797385032,
+  "at": 1796389420682,
   "place": 10449761463,
   "kode": 199,
   "nama": "The Strongest Battlegrounds Music"
  },
  "100-days-at-sea": {
-  "at": 1793797385032,
+  "at": 1796389420682,
   "place": 70411440483149,
-  "kode": 5,
+  "kode": 6,
   "nama": "100 Days At Sea"
  },
  "knife-vs-gun-duels": {
@@ -1906,5 +1906,17 @@
   "place": 100853775022572,
   "kode": 6,
   "nama": "Uproot"
+ },
+ "war-commander": {
+  "at": 1796389420682,
+  "place": 77445365142741,
+  "kode": 3,
+  "nama": "War Commander"
+ },
+ "parasite-simulator": {
+  "at": 1796389420682,
+  "place": 87935648944176,
+  "kode": 2,
+  "nama": "Parasite Simulator"
  }
 }
