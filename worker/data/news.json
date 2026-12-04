@@ -1,122 +1,10 @@
 {
-  "updatedAt": "2026-12-04T14:02:22.305Z",
+  "updatedAt": "2026-12-04T15:03:30.627Z",
   "counts": {
-    "active": 91,
+    "active": 42,
     "archived": 200
   },
   "articles": [
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Is Coming Soon",
-        "id": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Is Coming Soon"
-      },
-      "excerpt": {
-        "en": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Officially Begin on December 16~ The theme of this creation contest is \"Journey Together,\" with the followin",
-        "id": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Officially Begin on December 16~ The theme of this creation contest is \"Journey Together,\" with the followin"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a725d53003289fbf349ae22a3bf41904_8107160004632057445.jpg",
-      "url": "https://www.hoyolab.com/article/47665232",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T13:35:01.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 Event Calendar",
-        "id": "Kalender Event Versi 7.3"
-      },
-      "excerpt": {
-        "en": "Click the image to check out version benefits in real time",
-        "id": "Tekan untuk melihat gambar dan hadiah versi terbaru secara real-time"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/990d014ffc73d0ac2e206070ab37bfc3_5453680942087247774.jpg",
-      "url": "https://www.hoyolab.com/article/47665080",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T13:30:03.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Winter Funfair Frolic\" Is Coming Soon!",
-        "id": "\"Winter Funfair Frolic\" Is Coming Soon!"
-      },
-      "excerpt": {
-        "en": "The Miliastra Wonderland \"Winter Funfair Frolic\" Event Is Coming Soon~ Starting December 28, complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-them",
-        "id": "The Miliastra Wonderland \"Winter Funfair Frolic\" Event Is Coming Soon~ Starting December 28, complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-them"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d93ffc5ba2b196905ede05ca3190b4a_2928286292361282655.jpg",
-      "url": "https://www.hoyolab.com/article/47665078",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T13:30:01.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 \"The World She Loves\" Events Overview | Genshin Impact",
-        "id": "Rangkuman Event Versi 7.3 \"Dunia yang Ia Cintai\" | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "Genshin Impact Version 7.3 \"The World She Loves\" will be released on December 16, 2026. Thank you for your support and companionship~ (*This is under development and is not indicat",
-        "id": "Genshin Impact Versi 7.3 \"Dunia yang Ia Cintai\" akan dirilis pada 16 Desember 2026. Terima kasih untuk para Traveler yang terus mendukung dan menemani kami~ (* Konten sedang dikemb"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f39f07555ccf9e62508c14d8618a1012_1641898976640783648.jpg",
-      "url": "https://www.hoyolab.com/article/47663960",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T12:55:07.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 \"The World She Loves\" Trailer | Genshin Impact",
-        "id": "Trailer Versi 7.3 Genshin Impact: \"Dunia yang Ia Cintai\""
-      },
-      "excerpt": {
-        "en": "Do not be too quick to speak of your love, for like frost and snow upon the wind, it leaves no trace. Offer your love to the world, for it is a snowflake born to drift free, not to",
-        "id": "Janganlah mengungkapkan cintamu secara gegabah, karena cinta itu bagaikan embun beku dan salju di tengah angin, tiada jejak. Berikanlah cinta kasihmu pada dunia, karena ia bagaikan"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0/a191483fa70d17eec90b5b126717d504_7270720308288436840.jpeg",
-      "url": "https://www.hoyolab.com/article/47663783",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T12:50:06.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Zenless Zone Zero Version 3.4 Character Avatars",
-        "id": "Foto Profil Karakter V3.4 | Zenless Zone Zero"
-      },
-      "excerpt": {
-        "en": "Thank you for supporting Version 3.4 \"The Finality of the Day,\" Proxies! Sunbringer, Robin, and Kafka's avatars are now available. Feel free to give them a try~ ▼ Download https://",
-        "id": "Terima kasih atas dukungan para Proxy terhadap V3.4 \"Senjakala Hari Itu\"! Foto Profil Karakter Sunbringer, Robin, dan Kafka telah dirilis. Silakan dipakai ya, Proxy~ ▼ Unduh https:"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/ac87089e10e4e53eeed6d47148130f4b_6673240907955220532.png",
-      "url": "https://www.hoyolab.com/article/47655485",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T04:30:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part II)",
-        "id": "Pengenalan Update Gameplay V3.4 \"Labirin Misterius\" (Bagian 2)"
-      },
-      "excerpt": {
-        "en": "Hi, Proxies! In this issue, we'll introduce the new Processing Gold system and the limited-time game mode Enigma of the Labyrinth: Auction Tycoon, both coming in Version 3.4. Let's",
-        "id": "Halo, Proxy! Edisi ini akan memperkenalkan sistem baru \"Kalkulasi Emas\" dan gameplay waktu terbatas \"Labirin Misterius: Juragan Lelang\" di Labirin Misterius versi 3.4. Mari kita si"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/8701ac3e869e3de91817947c6e7e4560_3420773748381805156.jpeg",
-      "url": "https://www.hoyolab.com/article/47654971",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T04:00:04.000Z"
-    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -132,374 +20,6 @@
       "url": "https://www.hoyolab.com/article/47654715",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-04T03:31:32.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part I)",
-        "id": "Pengenalan Update Gameplay V3.4 \"Labirin Misterius\" (Bagian 1)"
-      },
-      "excerpt": {
-        "en": "Hello, Proxies! In this issue, we'll be introducing the season updates for Enigma of the Labyrinth in Version 3.4, along with the latest combat updates. Let's dive in!",
-        "id": "Halo, Proxy! Edisi ini akan memperkenalkan pembaruan musim \"Labirin Misterius\" versi 3.4 serta pembaruan terkait gameplay pertarungan. Mari kita simak bersama!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/cb8662ce5c249538b1e775882739d3d1_4325078808736206049.jpeg",
-      "url": "https://www.hoyolab.com/article/47646255",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T10:30:07.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The outfit, Sunbringer: Moonlit Promenade, is now available!",
-        "id": "The outfit, Sunbringer: Moonlit Promenade, is now available!"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-03/transcoded/142128322218168668160_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47646126",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T10:15:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Robin's outfit, Cosmic Beat, is now available!",
-        "id": "Robin's outfit, Cosmic Beat, is now available!"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-03/transcoded/142128064569273798656_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47646007",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T10:00:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Happy Birthday, Yixuan | Sect-Wide Celebration",
-        "id": "Selamat Ulang Tahun, Yixuan | Perayaan Bersama Sekte"
-      },
-      "excerpt": {
-        "en": "\"On this auspicious day, we are gathered here for the occasion of—\" \"Ahem... Alright, Fufu, no need to be so formal. There's no outsiders here with us.\" \"My dear disciples, seeing ",
-        "id": "\"Di hari yang istimewa ini, kita berkumpul di sini untuk—\" \"Ehem... sudah, Fufu. Tidak perlu seformal itu. Lagi pula, hari ini tidak ada orang luar di sini.\" \"Murid-muridku, aku sa"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/f384d15f8e62b7560810f8a5c78f23ab_6185139194485143508.jpeg",
-      "url": "https://www.hoyolab.com/article/47643179",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T04:15:03.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Genshin Impact Version 7.3 Miliastra Wonderland Preview",
-        "id": "Genshin Impact Version 7.3 Miliastra Wonderland Preview"
-      },
-      "excerpt": {
-        "en": "Dear Travelers, Paimon has a little Miliastra Wonderland teaser for you~ The Genshin Impact Version 7.3 Special Program will be broadcast on December 4 (Friday), 20:00 (UTC+8). Tun",
-        "id": "Dear Travelers, Paimon has a little Miliastra Wonderland teaser for you~ The Genshin Impact Version 7.3 Special Program will be broadcast on December 4 (Friday), 20:00 (UTC+8). Tun"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/1c278dcc2846c4546b50be320514a426_5895642631992529382.jpg",
-      "url": "https://www.hoyolab.com/article/47643019",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T04:00:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-        "id": "Penjelasan & Solusi Terkait Masalah Pembelian Outfit Sunbringer \"Kelana Malam Berseri\""
-      },
-      "excerpt": {
-        "en": "There is a known issue where Proxies tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen were not correctly redirected to the Starlit Stroll Limited Gift",
-        "id": "Masalah yang telah teridentifikasi: Saat Proxy menekan tombol \"Ambil\" di halaman Outfit \"Kelana Malam Berseri\" milik Agen Sunbringer, Proxy tidak diarahkan dengan benar ke halaman "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7519fb11d551f379b7d9ebd34af0eca9_3888412369098851966.png",
-      "url": "https://www.hoyolab.com/article/47633104",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T09:22:01.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Behind-the-Scenes | Sleepwalkerboo",
-        "id": "Behind-the-Scenes | Sleepwalkerboo"
-      },
-      "excerpt": {
-        "en": "May Roscaelifer shine eternal!",
-        "id": "May Roscaelifer shine eternal!"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-02/transcoded/142127975041657786368_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47630002",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:45:02.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Bangboo Manual | Sleepwalkerboo",
-        "id": "Buku Manual Bangboo | Sleepwalkerboo"
-      },
-      "excerpt": {
-        "en": "\"The dust of days gone by shall ultimately be scattered by the sparks—\" \"And just like that, the long night slipped away, and the world woke up again.\"",
-        "id": "\"Debu masa lalu pada akhirnya akan tersapu oleh percikan cahaya bintang...\" \"Begitulah, malam panjang pun berlalu dan dunia kembali terjaga.\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/7457cba8da694811c8526a9f6eb69847_7983052723422184387.jpeg",
-      "url": "https://www.hoyolab.com/article/47629830",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:30:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Behind-the-Scenes | Pom-Pom",
-        "id": "Behind-the-Scenes | Pom-Pom"
-      },
-      "excerpt": {
-        "en": "\"Activate! —Pom-pada-pommmm!\"",
-        "id": "\"Activate! —Pom-pada-pommmm!\""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-02/transcoded/142127971445513637888_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47629675",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:15:01.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Bangboo Manual | Pom-Pom",
-        "id": "Buku Manual Bangboo | \"Pom-Pom\""
-      },
-      "excerpt": {
-        "en": "\"Out of the way! All you Ethereals up ahead, listen up:\" \"This whole area's getting cleaned up today, and Pom-Pom's in charge!\"",
-        "id": "\"Minggir! Para Ethereal, dengarkan baik-baik—\" \"Hari ini, Pom-Pom yang bertugas membersihkan area ini!\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/dc58f09ca211d68842af18ecb40b22cb_3924605325029808707.jpeg",
-      "url": "https://www.hoyolab.com/article/47629507",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:00:03.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Genshin Impact Version 7.3 Special Program Preview",
-        "id": "Preview Acara Khusus Versi 7.3 | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "Dear Traveler, it's announcement time! The special program for Genshin Impact's new version will premiere on the official Twitch and YouTube channels on 12/04/2026 at 07:00 AM (UTC",
-        "id": "Dear Traveler, ada pengumuman baru nih! Acara Khusus untuk versi baru Genshin Impact akan ditayangkan perdana di Twitch dan YouTube pada 4 Desember 2026 07:00 (UTC-5)! Acara Khusus"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/11a2083eed6c98ba458eb94b4223f5a9_3639366094075494541.jpeg",
-      "url": "https://www.hoyolab.com/article/47629506",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:00:02.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!",
-        "id": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-02/transcoded/142127702263135981568_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47629217",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T03:30:02.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The Finality of the Day | Version 3.4 Content Preview (Phase I)",
-        "id": "Senjakala Hari Itu | Preview Konten Versi 3.4 (Tahap 1)"
-      },
-      "excerpt": {
-        "en": "Hey Proxies, Version 3.4 is now live! S-Rank Agents Sunbringer (Genesis Flare - Armorer) and Robin (Ether - Defense), along with S-Rank W-Engines Dragonfire Mirage (Armorer) and Ir",
-        "id": "Halo, Proxy, versi 3.4 telah dimulai! Agen Tier-S Sunbringer (Genesis Flare - Armorer), Robin (Ether - Defense) serta W-Engine Tier-S Dragonfire Mirage (Armorer), Iridescent Starso"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/512a5bb33e55c96d1d47430bd9df1598_374121425491658725.jpeg",
-      "url": "https://www.hoyolab.com/article/47628931",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T03:00:04.000Z"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦ Event Shadow of Themis Limited-Time Rerun ✦",
-        "id": "✦ Event Shadow of Themis Limited-Time Rerun ✦"
-      },
-      "excerpt": {
-        "en": "On 2026/12/7, the Event Shadow of Themis Limited-Time Rerun for Mysteries of the Lost Gold, Secrets of the Tomb, Mystery of Bakerlon, and The Last Dragonbreath are back! ✦ Event Sh",
-        "id": "On 2026/12/7, the Event Shadow of Themis Limited-Time Rerun for Mysteries of the Lost Gold, Secrets of the Tomb, Mystery of Bakerlon, and The Last Dragonbreath are back! ✦ Event Sh"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/27/385af2b06cfc1927004a1a0cf412657d_4121537474299158100.jpg",
-      "url": "https://www.hoyolab.com/article/47628509",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T02:00:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Known Issues & Game Optimizations in Version 3.4 (Updating)",
-        "id": "Penjelasan Optimalisasi Game dan Masalah yang Sudah Teridentifikasi di Versi 3.4 (Dalam Proses Pembaruan)"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, To reduce the impact brought about by abnormal Hollow fluctuations and ensure Proxies can live happily in New Eridu, we will make sure to take everyone's feedback int",
-        "id": "Dear Proxy: Demi mengurangi dampak dari fluktuasi anomali Hollow, kami akan memastikan untuk selalu mendengarkan masukan dari kalian. Kami juga akan merespons dan menangani berbaga"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a4844a7383592f90ab0681e2fe02f557_5421478461094809639.png",
-      "url": "https://www.hoyolab.com/article/47628017",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T00:21:46.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 \"The Finality of the Day\" Update Announcement",
-        "id": "Pengumuman update versi 3.4 \"Senjakala Hari Itu\""
-      },
-      "excerpt": {
-        "en": "Dear Proxies, Below is the updated content and compensation for Version 3.4 \"The Finality of the Day.\" [Update Start Time] 2026/12/02 06:00 (UTC+8) It will take about five hours to",
-        "id": "Dear Proxy: Berikut adalah konten update dan kompensasi untuk V3.4 \"Senjakala Hari Itu\". [Waktu Update] 2026/12/02 06:00 (UTC+8) Update diperkirakan akan selesai dalam waktu 5 jam."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/5060f1b942be55814769dd3373f4bab2_7666577259089913543.jpeg",
-      "url": "https://www.hoyolab.com/article/47627486",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T23:00:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Exclusive Report 丨 The Finality of the Day",
-        "id": "Exclusive Report 丨 The Finality of the Day"
-      },
-      "excerpt": {
-        "en": "May the skies be clear and the lighthouse ever bright. Main Story Season 3 Chapter 5 drops on December 2! ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative name",
-        "id": "May the skies be clear and the lighthouse ever bright. Main Story Season 3 Chapter 5 drops on December 2! ▼ Pre-Register for Version 3.4 to get Polychromes and a commemorative name"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-01/transcoded/142127692311988588544_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47621105",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T10:30:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "New Eridan Vol.08 I Moonlit Promenade",
-        "id": "New Eridan Vol. 08 I Kelana Malam Berseri"
-      },
-      "excerpt": {
-        "en": "Hi, Proxies! This time, we're introducing Sunbringer's brand-new multi-style outfit, \"Moonlit Promenade.\" Let's check it out!",
-        "id": "Halo, Proxy! Kali ini kami akan memperkenalkan Outfit multi tampilan baru Sunbringer \"Kelana Malam Berseri\"! Mari kita lihat bersama!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/0d4f573c292eaff84afae8934ba1cc1a_4005401758175397876.jpeg",
-      "url": "https://www.hoyolab.com/article/47620815",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T10:00:09.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Vivian, Ju Fufu Potential Activation Gameplay Details",
-        "id": "Pengenalan Mekanisme Aktivasi Potensi \"Vivian\" dan \"Ju Fufu\""
-      },
-      "excerpt": {
-        "en": "The update is almost complete... Combat-related information for Agents Vivian and Ju Fufu has been updated in the database. Key content analysis complete. Please take a look.",
-        "id": "Update akan segera selesai... Informasi terkait pertarungan dari Agen \"Vivian\" dan \"Ju Fufu\" yang tercatat di database telah diperbarui. Analisis informasi krusial telah selesai. S"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/5ca4bbf1d43c3ecb0cf2b4ea277ae266_7592390469826232500.jpeg",
-      "url": "https://www.hoyolab.com/article/47620291",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T09:00:09.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "New Arrival in \"An Outstanding Partner\"",
-        "id": "\"Partner Terbaik\" | Detail Update"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, New Bangboo available in \"An Outstanding Partner\"! After the Version 3.4 update, the S-Rank Bangboo Sleepwalkerboo will permanently join the Bangboo Channel. Signal S",
-        "id": "Dear Proxy: Bangboo baru akan hadir di FM \"Partner Terbaik\"! Setelah update V3.4, Bangboo Tier-S \"Sleepwalkerboo\" akan tersedia di FM Bangboo secara permanen. [Penjelasan FM] • Seb"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/d6405b25f091f1729dc37beb8d9f3a37_6379422666207765763.png",
-      "url": "https://www.hoyolab.com/article/47620030",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:30:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 New Eridu City Fund Details",
-        "id": "Penjelasan Dana Kota New Eridu V3.4"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, During this event, you can earn generous rewards by raising your City Fund Level in New Eridu City Fund. Unlock the Growth Plan to instantly receive Polychrome ×680 a",
-        "id": "Dear Proxy: Selama event berlangsung, Proxy bisa mendapatkan hadiah berlimpah dengan cara meningkatkan Level Dana Kota di Dana Kota New Eridu! Buka \"Rencana Ekspansi\" dan langsung "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/e1efced75c7b7a2cf438028b15a33c5a_9000534188733689107.jpeg",
-      "url": "https://www.hoyolab.com/article/47619957",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:20:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"All-New Program\" Event Details",
-        "id": "\"Program Terbaru\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration After the Version 3.4 update – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv. 5, and unlock the Event feature in the Main Story Prologue \"The Hare ",
-        "id": "[Waktu Event] Setelah update V3.4 - 2027/01/12 03:59 (waktu server) [Syarat Partisipasi] Capai Inter-Knot Lv. 5 dan selesaikan Prolog Cerita Utama \"Kelinci dan Proxy\", serta buka f"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/83b6c8bbbd10ac7007b8210138f4d935_4999218967417305182.png",
-      "url": "https://www.hoyolab.com/article/47619881",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:10:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Special Visitor\" Event Details",
-        "id": "\"Pengunjung Spesial\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration After the Version 3.4 update – 2027/02/24 05:59 (UTC+8) Requirements Reach Inter-Knot Lv. 5, and unlock the Event feature in the Main Story Prologue \"The Hare and th",
-        "id": "[Waktu Event] Setelah update V3.4 - 2027/02/24 05:59 (UTC+8) [Syarat Partisipasi] Capai Inter-Knot Lv. 5 dan selesaikan Prolog Cerita Utama \"Kelinci dan Proxy\", serta buka fitur Ev"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/458d99bc0fa5b118efe6bdd309f3eb56_5483106976760693537.png",
-      "url": "https://www.hoyolab.com/article/47619805",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:00:08.000Z"
     },
     {
       "game": "hsr",
@@ -518,102 +38,6 @@
       "publishedAt": "2026-12-01T04:00:05.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Lost in a Theatrical Dream\" Event Details",
-        "id": "\"Tidak Ada Tempat untuk Mimpi\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration After the Version 3.4 update – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Ev",
-        "id": "[Waktu Event] Setelah update V3.4 - 2027/01/12 03:59 (waktu server) [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission [Penjelasan Ev"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/9a25fbbbafedd4438a05b8a390a33f73_6636854440695301655.gif",
-      "url": "https://www.hoyolab.com/article/47610417",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T11:30:07.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "New Story: Season 3 Chapter 5 \"The Finality of the Day\"",
-        "id": "Cerita Baru: Selesaikan Cerita Utama Season 3 Chapter 5 \"Senjakala Hari Itu\""
-      },
-      "excerpt": {
-        "en": "May the skies be clear and the lighthouse ever bright. Upon completing the required prerequisite story, Proxies can unlock Main Story Season 3 - Chapter 5 \"The Finality of the Day.",
-        "id": "Semoga langit tetap cerah dan mercusuar terus menyala. Setelah Proxy menyelesaikan prasyarat cerita, Cerita Utama Season 3 Chapter 5 \"Senjakala Hari Itu\" akan tersedia. [Waktu Buka"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/0/f93834b4250811dca16d0bfab0b1bf92_749601761207366438.jpeg",
-      "url": "https://www.hoyolab.com/article/47610256",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T11:10:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 New Stock in the Store",
-        "id": "Toko V3.4 | Detail Update"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, Exciting new items will be available in the Store after the Version 3.4 update! 1. New Agent outfit arrivals in \"Today's Outfit\" Sunbringer: Moonlit Promenade • Sale ",
-        "id": "Dear Proxy: Setelah update V3.4, akan ada item baru di toko loh! I. Menambahkan Outfit Agen Baru di Outfit Hari Ini Outfit Sunbringer - \"Kelana Malam Berseri\" • Waktu Penjualan: Pe"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/0/7cf6d958a54211e515a89d7706e6df40_2535958331192087864.jpeg",
-      "url": "https://www.hoyolab.com/article/47610158",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T11:00:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Filmgoer Thank-You Gift\" Event Details",
-        "id": "\"Hadiah Apresiasi Penayangan\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration After the Version 3.4 update – 2027/01/13 05:59 (UTC+8) Event Details • During the event, purchasing Monochromes, New Eridu City Fund, cash-bought Gifts, and Inter-K",
-        "id": "[Waktu Event] Setelah update V3.4 - 2027/01/13 05:59 (UTC+8) [Penjelasan Event] • Selama event berlangsung, Proxy akan mendapatkan sejumlah Potongan Tiket Memorial saat melakukan p"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/0e408c09fd0288321d62e3b0108b47d2_6392223804212156498.jpeg",
-      "url": "https://www.hoyolab.com/article/47607877",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T06:00:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "V3.4 Limited-Time Channels",
-        "id": "FM Waktu Terbatas V3.4"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, The Agent and W-Engine Signal Search Event period is as follows: After the Version 3.4 Update – 2027/01/12 14:59 (server time). The Signal Search Event includes the f",
-        "id": "Dear Proxy: Waktu event Pencarian Sinyal W-Engine dan Agen Periode Ini: Setelah update V3.4 - 2027/01/12 14:59 (waktu server). Kontennya adalah sebagai berikut: \"Membakar Malam Hin"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/0/53a552f264b764867e9dd05acaa3ac2a_7639392692787061273.png",
-      "url": "https://www.hoyolab.com/article/47607045",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T04:10:06.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 \"The Finality of the Day\" Pre-Download & Update Notice",
-        "id": "Pengumuman Pembukaan Pra-unduh Update V3.4 \"Senjakala Hari Itu\""
-      },
-      "excerpt": {
-        "en": "Dear Proxies, Version 3.4 is now available for pre-download. Proxies can follow the instructions below to download part of the files in advance. This will allow you to access the g",
-        "id": "Dear Proxy: Pra-unduh V3.4 telah dibuka. Proxy dapat mengunduh sebagian data lebih awal dengan mengikuti panduan berikut. Setelahnya, Proxy dapat masuk ke dalam game lebih cepat se"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/18ab9d87b76af0a86b4b545ea126d66e_5475528592141892858.jpeg",
-      "url": "https://www.hoyolab.com/article/47606997",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T04:05:05.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -628,22 +52,6 @@
       "url": "https://www.hoyolab.com/article/47597060",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-29T04:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Genshin Impact Is Now on Threads!",
-        "id": "Genshin Impact Is Now on Threads!"
-      },
-      "excerpt": {
-        "en": "Genshin Impact's official Threads account is now live. Click the link below to join the event for a chance to win 800 Primogems! >>> https://hoyo.link/FCb4qLdAW",
-        "id": "Genshin Impact's official Threads account is now live. Click the link below to join the event for a chance to win 800 Primogems! >>> https://hoyo.link/FCb4qLdAW"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/6ece1b33dc8fbf09775e068f76348b6c_3203850141186357449.jpg",
-      "url": "https://www.hoyolab.com/article/47577044",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-27T04:11:00.000Z"
     },
     {
       "game": "hsr",
@@ -676,22 +84,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-26T03:25:33.000Z"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Thanksgiving Bonus✦",
-        "id": "✦Thanksgiving Bonus✦"
-      },
-      "excerpt": {
-        "en": "Thank you for a wonderful year of companionship. Happy Thanksgiving! Rewards: S-Chip ×60 + Potential Chip I ×6 + Skill Selection Bundle III ×1 RC: THANKSGIVING2026 Valid until: 202",
-        "id": "Thank you for a wonderful year of companionship. Happy Thanksgiving! Rewards: S-Chip ×60 + Potential Chip I ×6 + Skill Selection Bundle III ×1 RC: THANKSGIVING2026 Valid until: 202"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/23/50ce6d1581e369930589aa1f9a752d4b_8213222483947072924.jpg",
-      "url": "https://www.hoyolab.com/article/47567417",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-26T02:00:03.000Z"
     },
     {
       "game": "wuwa",
@@ -738,22 +130,6 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
       "url": "https://www.hoyolab.com/article/47558482",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
-        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
-      },
-      "excerpt": {
-        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
-        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
-      "url": "https://www.hoyolab.com/article/47558483",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },
@@ -806,38 +182,6 @@
       "publishedAt": "2026-11-24T08:31:26.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦ Stellis' Heartbeat - Luke ✦ Limited-Time Event Preview",
-        "id": "✦ Stellis' Heartbeat - Luke ✦ Limited-Time Event Preview"
-      },
-      "excerpt": {
-        "en": "On 2026/11/27, Luke's birthday event, Stellis' Heartbeat - Luke, is about to begin! A gentle breeze sweeps through the courtyard as snowflakes drift softly to the ground, while lay",
-        "id": "On 2026/11/27, Luke's birthday event, Stellis' Heartbeat - Luke, is about to begin! A gentle breeze sweeps through the courtyard as snowflakes drift softly to the ground, while lay"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/23/01ac4f5a667903e3d430d35b29707b41_4597211096756533511.jpg",
-      "url": "https://www.hoyolab.com/article/47546369",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-24T02:00:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Data Bounty: Combat Simulation\" Event Details",
-        "id": "\"Bounty Data: Simulasi Pertempuran\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration 2026/11/25 04:00 (server time) – 2026/11/30 03:59 (server time) Requirements Unlock Combat Simulation in Main Story Chapter 1 \"Cat's Lost & Found\" Event Details • Du",
-        "id": "[Waktu Event] 2026/11/25 04:00 (waktu server) - 2026/11/30 03:59 (waktu server) [Syarat Partisipasi] Buka \"Ruang Simulasi Pertempuran\" di Cerita Utama Chapter 1 \"Di Balik Harta si "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/21/0/9f3f969fd884bd79716ced967d775601_4438442277493840095.jpeg",
-      "url": "https://www.hoyolab.com/article/47537269",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-23T04:00:07.000Z"
-    },
-    {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
       "title": {
@@ -854,70 +198,6 @@
       "publishedAt": "2026-11-23T02:50:58.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "Luke's Birthday SSR ✦A Flight Rewritten✦ Trailer",
-        "id": "Luke's Birthday SSR ✦A Flight Rewritten✦ Trailer"
-      },
-      "excerpt": {
-        "en": "Stellis' Heartbeat - Luke Limited-Time Event is about to begin, and Luke Dearest Chapter Birthday SSR card \"A Flight Rewritten\" will be available to obtain. \"It's okay... I think..",
-        "id": "Stellis' Heartbeat - Luke Limited-Time Event is about to begin, and Luke Dearest Chapter Birthday SSR card \"A Flight Rewritten\" will be available to obtain. \"It's okay... I think.."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/20/01ac4f5a667903e3d430d35b29707b41_4853770261697195070.jpg",
-      "url": "https://www.hoyolab.com/article/47536574",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-23T02:00:01.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Then, as their god, I shall die among them — Notes on Zibai",
-        "id": "Kalau begitu, sebagai dewa mereka, aku akan mati bersama mereka. | Fakta Tentang Zibai"
-      },
-      "excerpt": {
-        "en": "To protect her homeland, Zibai once put herself between it and divine retribution. In the end, however, she followed the moonlight home, back to the land she held dear. Greetings, ",
-        "id": "Demi melindungi tanah kelahirannya, Zibai pernah menghadapi hukuman langit dengan jiwa raganya. Untungnya, ia akhirnya mengikuti cahaya bulan dan kembali ke tanah yang ia cintai. H"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6b31439e173d764b9fabe81ec0da0e0c_7824006328227305949.jpeg",
-      "url": "https://www.hoyolab.com/article/47529570",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-22T10:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The end may have already been marked out for us, but there is more than one path that leads to it | Notes on Linnea",
-        "id": "Garis akhir memang ada di sana, tapi jalan menuju ke sana ada banyak | Fakta Tentang Linnea"
-      },
-      "excerpt": {
-        "en": "Life is meant to be lived in every passing moment, not held in reserve for some distant day. While fate itself cannot be changed, there are things just as eternal, such as the bond",
-        "id": "Hidup harus dijalani di masa kini, bukan hanya dengan menunggu suatu hari di masa depan. Takdir memang tidak dapat diubah, tapi yang juga sama dengan itu adalah ikatan antar anggot"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6acf60d09463b3128af2391e6205fee6_8278289404686278285.jpeg",
-      "url": "https://www.hoyolab.com/article/47526860",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-22T04:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Before the Holy Soil Phenomenon Resumes - Interlude: \"Resistance\"",
-        "id": "Sebelum Penyucian Tanah Dimulai Kembali - Interlude \"Perlawanan\""
-      },
-      "excerpt": {
-        "en": "Nod-Krai, Snezhnaya... The fate of Teyvat rests upon the battles raging on every front. Following the will of heaven can only lead us to a dead end. We must fight till the very las",
-        "id": "Nod-Krai, Snezhnaya .... Nasib Teyvat kini bergantung pada setiap garis depan yang masih bertarung sengit. Mengikuti kehendak langit tidak akan membawa kita ke jalan keluar. Kita h"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/a6a5de5104e1eeb4e29ddd70941e0057_4130115114924420591.jpeg",
-      "url": "https://www.hoyolab.com/article/47515888",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-21T04:00:03.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -932,22 +212,6 @@
       "url": "https://www.hoyolab.com/article/47507004",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-20T11:15:03.000Z"
-    },
-    {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "★ Looking Back from Beyond the Future & Songs Rippling Through Memories - Original Soundtrack Albums Released ★",
-        "id": "★ Album OST \"Looking Back from Beyond the Future\" dan \"Songs Rippling Through Memories\" Telah Dirilis ★"
-      },
-      "excerpt": {
-        "en": "Honkai Impact 3rd - Looking Back from Beyond the Future - Original Soundtrack and Honkai Impact 3rd - Songs Rippling Through Memories - Original Soundtrack, two original soundtrack",
-        "id": "Album musik \"Honkai Impact 3 - Looking Back from Beyond the Future - OST\" dan \"Honkai Impact 3 - Songs Rippling Through Memories - OST\" telah dirilis! Kedua album masing-masing ber"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/16/4c3e6940adf3b39a614417cdfc28226c_120763908412349313.jpg",
-      "url": "https://www.hoyolab.com/article/47472245",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-17T04:00:03.000Z"
     },
     {
       "game": "hsr",
@@ -1012,22 +276,6 @@
       "url": "https://www.hoyolab.com/article/47424980",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-13T04:00:09.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Repair! Drifting Art\" Event Details",
-        "id": "\"Perbaiki! Lukisan Terapung\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration 2026/11/16 10:00 (server time) – 2026/11/30 03:59 (server time) Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate ",
-        "id": "[Waktu Event] 2026/11/16 10:00 (waktu server) - 2026/11/30 03:59 (waktu server) [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission. ["
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/10/0/20cd07d8753e9fc35befc43074956ffa_491943941160442589.jpeg",
-      "url": "https://www.hoyolab.com/article/47424979",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-13T04:00:07.000Z"
     },
     {
       "game": "hsr",
@@ -1172,22 +420,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-11T10:04:37.000Z"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "Artem SSS ✦The Bloom to Come✦ Limited-Time Event Preview",
-        "id": "Artem SSS ✦The Bloom to Come✦ Limited-Time Event Preview"
-      },
-      "excerpt": {
-        "en": "The Layers of Comfort - Artem limited-time event is about to begin. The Artem Dearest Chapter SSS card \"The Bloom to Come\" will become available. \"It's fine. I can do it alone. Wha",
-        "id": "The Layers of Comfort - Artem limited-time event is about to begin. The Artem Dearest Chapter SSS card \"The Bloom to Come\" will become available. \"It's fine. I can do it alone. Wha"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/10/dfffd2788f786a52f9390a6b72355318_7245580773339400032.jpg",
-      "url": "https://www.hoyolab.com/article/47395080",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-11T02:00:03.000Z"
     },
     {
       "game": "hsr",
@@ -1428,22 +660,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5710",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-06T07:17:24.000Z"
-    },
-    {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "[Wallpaper] The Sea Sings With the Voice of Fire | Wallpaper Download",
-        "id": "[Wallpaper] Lautan Sedang Bernyanyi Menggunakan Suara Api | Bagi-Bagi Wallpaper"
-      },
-      "excerpt": {
-        "en": "A perfect ending only grows more bloated with time. I prefer it as a neat full stop. Ai-chan hopes you love the CG wallpaper from Main Story Part 2 Afterstory: The Sea Sings With t",
-        "id": "Akhir cerita yang sempurna justru akan terasa bertele-tele seiring berjalannya waktu. Aku lebih suka saat dia masih berupa \"titik\" yang sederhana. Semoga Kapten suka wallpaper CG d"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/04/c6be9f2017d81f911d5da96925cfc555_3223771865156716540.png",
-      "url": "https://www.hoyolab.com/article/47339123",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-06T03:00:05.000Z"
     },
     {
       "game": "wuwa",
