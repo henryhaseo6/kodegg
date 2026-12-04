@@ -1321,12 +1321,6 @@
   "kode": 2,
   "nama": "Catch A Pet And Ride it"
  },
- "parasite-simulator": {
-  "at": 1795525484901,
-  "place": 87935648944176,
-  "kode": 2,
-  "nama": "Parasite Simulator"
- },
  "1-hedgehog-evolve": {
   "at": 1795525484901,
   "place": 70444385926758,
@@ -1925,12 +1919,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "el-paso-roleplay": {
-  "at": 1796306584006,
-  "place": 109872214376771,
-  "kode": 2,
-  "nama": "El Paso Roleplay"
- },
  "zone-stalker": {
   "at": 1796346198641,
   "place": 72072976067143,
@@ -1964,5 +1952,17 @@
   "place": 83672252722635,
   "kode": 10,
   "nama": "Mangingisda"
+ },
+ "kawaii-claw-machine-arcade": {
+  "at": 1796367785058,
+  "place": 124965214217779,
+  "kode": 4,
+  "nama": "Kawaii Claw Machine Arcade"
+ },
+ "build-a-car-company": {
+  "at": 1796367785058,
+  "place": 100169861827044,
+  "kode": 2,
+  "nama": "Build a Car Company"
  }
 }
