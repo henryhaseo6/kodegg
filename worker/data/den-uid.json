@@ -1575,12 +1575,6 @@
   "kode": 9,
   "nama": "Portal Tower Defense"
  },
- "engineered": {
-  "at": 1795816953648,
-  "place": 112465154947608,
-  "kode": 6,
-  "nama": "Engineered"
- },
  "conquer-the-galaxy": {
   "at": 1795816953648,
   "place": 127218464212704,
@@ -1837,12 +1831,6 @@
   "kode": 1,
   "nama": "Zone STALKER"
  },
- "sell-moo-ping": {
-  "at": 1796346198641,
-  "place": 131921813450863,
-  "kode": 5,
-  "nama": "Sell Moo Ping"
- },
  "rusaken": {
   "at": 1796359401227,
   "gagal": true
@@ -1894,5 +1882,11 @@
   "place": 5104202731,
   "kode": 5,
   "nama": "Southwest Florida"
+ },
+ "steal-and-build": {
+  "at": 1796421833316,
+  "place": 139151309871836,
+  "kode": 1,
+  "nama": "Steal and Build"
  }
 }
