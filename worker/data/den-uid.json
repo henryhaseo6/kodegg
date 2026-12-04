@@ -1265,12 +1265,6 @@
   "kode": 6,
   "nama": "Run an Airline"
  },
- "card-origins": {
-  "at": 1795179786426,
-  "place": 78312396550517,
-  "kode": 7,
-  "nama": "Card Origins"
- },
  "stay-alive": {
   "at": 1795179786426,
   "place": 73274756083320,
@@ -1282,12 +1276,6 @@
   "place": 95286376401706,
   "kode": 2,
   "nama": "Build A Mech"
- },
- "okishima1336": {
-  "at": 1795179786426,
-  "place": 86355335942235,
-  "kode": 5,
-  "nama": "Okishima:1336"
  },
  "bloxng": {
   "at": 1795266183052,
@@ -1991,16 +1979,22 @@
   "kode": 5,
   "nama": "Sell Moo Ping"
  },
- "imperial-tycoon": {
-  "at": 1796349792388,
-  "place": 129945793487493,
-  "kode": 5,
-  "nama": "Imperial Tycoon"
- },
  "origin": {
   "at": 1796353378148,
   "place": 110188171384837,
   "kode": 7,
   "nama": "ORIGIN"
+ },
+ "malam-sama-opah": {
+  "at": 1796357001497,
+  "place": 91246277860636,
+  "kode": 5,
+  "nama": "MALAM SAMA OPAH"
+ },
+ "clear-bamboo": {
+  "at": 1796357001497,
+  "place": 125543011983622,
+  "kode": 2,
+  "nama": "Clear Bamboo"
  }
 }

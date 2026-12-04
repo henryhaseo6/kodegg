@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-04T03:02:50.278Z",
+  "updatedAt": "2026-12-04T04:03:12.850Z",
   "counts": {
     "active": 94,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part II)",
+        "id": "Pengenalan Update Gameplay V3.4 \"Labirin Misterius\" (Bagian 2)"
+      },
+      "excerpt": {
+        "en": "Hi, Proxies! In this issue, we'll introduce the new Processing Gold system and the limited-time game mode Enigma of the Labyrinth: Auction Tycoon, both coming in Version 3.4. Let's",
+        "id": "Halo, Proxy! Edisi ini akan memperkenalkan sistem baru \"Kalkulasi Emas\" dan gameplay waktu terbatas \"Labirin Misterius: Juragan Lelang\" di Labirin Misterius versi 3.4. Mari kita si"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/8701ac3e869e3de91817947c6e7e4560_3420773748381805156.jpeg",
+      "url": "https://www.hoyolab.com/article/47654971",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-04T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "About Certain In-Game Errors",
+        "id": "Penjelasan Masalah Sebagian Ketidaknormalan dalam Game"
+      },
+      "excerpt": {
+        "en": "Dear Trailblazers, The following issues have been encountered due to PlayStation® service error. The relevant team is now investigating the cause of the problems and working urgent",
+        "id": "Dear Trailblazer, Masalah layanan PlayStation® telah menyebabkan munculnya masalah berikut. Staf teknisi sedang melakukan penyelidikan darurat dan perbaikan masalah. Ketidaknormala"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ef61c5823fab52ed7e4495af7aa90f89_8590949881557690221.png",
+      "url": "https://www.hoyolab.com/article/47654715",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-04T03:31:32.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -388,22 +420,6 @@
       "url": "https://www.hoyolab.com/article/47619805",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-01T08:00:08.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Ridu Renovation Talk Vol. 17 | New Gameplay & System Optimizations",
-        "id": "Bincang-bincang Renovasi Ridu Vol. 17: Gameplay Baru & Optimalisasi Sistem"
-      },
-      "excerpt": {
-        "en": "Hey Proxies! This time, we're bringing you the new gameplay and system optimization updates for Version 3.4. Let's check them out!",
-        "id": "Halo, Proxy! Kali ini kami akan memperkenalkan intel gameplay baru dan optimalisasi sistem V3.4. Ayo kita lihat sama-sama!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/9c60cc7bc9289790153fd908c40476b5_3481116967875663132.gif",
-      "url": "https://www.hoyolab.com/article/47618883",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T06:00:05.000Z"
     },
     {
       "game": "hsr",
@@ -914,22 +930,6 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/17/84e7290fb24b81ac89b7e1809c4b26ed_593450085075218516.jpg",
       "url": "https://www.hoyolab.com/article/47493297",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-19T04:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Before the Holy Soil Phenomenon Resumes - Part I: \"Hand in Hand\"",
-        "id": "Sebelum Penyucian Tanah Dimulai Kembali - Bag. I \"Bergandengan Tangan\""
-      },
-      "excerpt": {
-        "en": "Mondstadt, Liyue, Inazuma... The world's \"reset\" has been put on hold, but no one will accept the Heavenly Principles' proposal... Only allogenes can define themselves. And the \"fi",
-        "id": "Mondstadt, Liyue, Inazuma .... \"Pengaturan ulang\" dunia terhenti, tapi tidak ada yang mau menerima proposal Prinsip Langit... Hanya allogene sendiri yang dapat mendefinisikan diri "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/18/0/db2d6efce6b0a9514d1bc559554528bd_448999622252067488.jpeg",
-      "url": "https://www.hoyolab.com/article/47493298",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-19T04:00:04.000Z"
     },
