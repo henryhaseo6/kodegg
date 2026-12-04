@@ -1253,18 +1253,6 @@
   "kode": 1,
   "nama": "+1 Anime Speed"
  },
- "stay-alive": {
-  "at": 1795179786426,
-  "place": 73274756083320,
-  "kode": 1,
-  "nama": "STAY ALIVE"
- },
- "build-a-mech": {
-  "at": 1795179786426,
-  "place": 95286376401706,
-  "kode": 2,
-  "nama": "Build A Mech"
- },
  "bloxng": {
   "at": 1795266183052,
   "place": 83784149502814,
@@ -1970,5 +1958,11 @@
   "place": 76622371397294,
   "kode": 1,
   "nama": "Clean a Junkyard"
+ },
+ "mangingisda": {
+  "at": 1796364194450,
+  "place": 83672252722635,
+  "kode": 10,
+  "nama": "Mangingisda"
  }
 }
