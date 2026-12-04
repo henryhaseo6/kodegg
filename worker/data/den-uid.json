@@ -1831,10 +1831,6 @@
   "kode": 1,
   "nama": "Zone STALKER"
  },
- "rusaken": {
-  "at": 1796359401227,
-  "gagal": true
- },
  "clean-a-junkyard": {
   "at": 1796359401227,
   "place": 76622371397294,
@@ -1888,5 +1884,23 @@
   "place": 139151309871836,
   "kode": 1,
   "nama": "Steal and Build"
+ },
+ "engineered": {
+  "at": 1796425416960,
+  "place": 112465154947608,
+  "kode": 6,
+  "nama": "Engineered"
+ },
+ "ragdoll-test-physics": {
+  "at": 1796425416960,
+  "place": 89905195719755,
+  "kode": 4,
+  "nama": "Ragdoll Test Physics"
+ },
+ "steal-from-the-sea": {
+  "at": 1796425416960,
+  "place": 121616655464769,
+  "kode": 6,
+  "nama": "Steal from the Sea"
  }
 }
