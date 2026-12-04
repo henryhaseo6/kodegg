@@ -1967,12 +1967,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "clean-a-junkyard": {
-  "at": 1796288547505,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
- },
  "build-a-car-company": {
   "at": 1796292176522,
   "place": 100169861827044,
@@ -2014,5 +2008,17 @@
   "place": 131921813450863,
   "kode": 5,
   "nama": "Sell Moo Ping"
+ },
+ "uproot": {
+  "at": 1796349792388,
+  "place": 100853775022572,
+  "kode": 6,
+  "nama": "Uproot"
+ },
+ "imperial-tycoon": {
+  "at": 1796349792388,
+  "place": 129945793487493,
+  "kode": 5,
+  "nama": "Imperial Tycoon"
  }
 }
