@@ -1159,40 +1159,6 @@
   "at": 1795140162763,
   "gagal": true
  },
- "state-of-war": {
-  "at": 1795179786426,
-  "place": 106150504983711,
-  "kode": 6,
-  "nama": "State of War"
- },
- "huss-tackle": {
-  "at": 1795179786426,
-  "place": 74496549854171,
-  "kode": 2,
-  "nama": "Huss Tackle"
- },
- "respect-pvp": {
-  "at": 1795179786426,
-  "place": 103921126484906,
-  "kode": 3,
-  "nama": "Respect PVP"
- },
- "risky-pirates": {
-  "at": 1795179786426,
-  "place": 77276284223221,
-  "kode": 3,
-  "nama": "Risky Pirates"
- },
- "destroy-the-sun": {
-  "at": 1795179786426,
-  "place": 80761166368092,
-  "kode": 5,
-  "nama": "Destroy The Sun"
- },
- "clone-kingdom-tycoon": {
-  "at": 1795179786426,
-  "gagal": true
- },
  "kit-pvp-ffa": {
   "at": 1795179786426,
   "place": 75260404327641,
@@ -1544,18 +1510,6 @@
   "place": 75535615558301,
   "kode": 9,
   "nama": "Overflow"
- },
- "ragdoll-test-physics": {
-  "at": 1795802555807,
-  "place": 89905195719755,
-  "kode": 4,
-  "nama": "Ragdoll Test Physics"
- },
- "create-a-battle-bot": {
-  "at": 1795802555807,
-  "place": 117539492781318,
-  "kode": 3,
-  "nama": "Create a Battle Bot"
  },
  "clean-the-stadium": {
   "at": 1795802555807,
@@ -1935,16 +1889,22 @@
   "kode": 2,
   "nama": "BetterEH"
  },
- "undertale-timelines": {
-  "at": 1796378592378,
-  "place": 137929512872008,
-  "kode": 4,
-  "nama": "Undertale: Timelines"
- },
  "cosmic-playground": {
   "at": 1796382163979,
   "place": 74919033309938,
   "kode": 1,
   "nama": "Cosmic Playground"
+ },
+ "mayhem-resistance": {
+  "at": 1796385775662,
+  "place": 75806098597469,
+  "kode": 3,
+  "nama": "Mayhem: Resistance"
+ },
+ "uproot": {
+  "at": 1796385775662,
+  "place": 100853775022572,
+  "kode": 6,
+  "nama": "Uproot"
  }
 }
