@@ -1557,12 +1557,6 @@
   "at": 1795698905854,
   "gagal": true
  },
- "zone-stalker": {
-  "at": 1795698905854,
-  "place": 72072976067143,
-  "kode": 1,
-  "nama": "Zone STALKER"
- },
  "getaway-crew": {
   "at": 1795698905854,
   "place": 113570827833323,
@@ -2032,5 +2026,11 @@
   "place": 98456203230140,
   "kode": 1,
   "nama": "Clone Builders"
+ },
+ "imperial-tycoon": {
+  "at": 1796342613158,
+  "place": 129945793487493,
+  "kode": 5,
+  "nama": "Imperial Tycoon"
  }
 }
