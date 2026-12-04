@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-04T04:03:12.850Z",
+  "updatedAt": "2026-12-04T04:43:15.398Z",
   "counts": {
     "active": 94,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Zenless Zone Zero Version 3.4 Character Avatars",
+        "id": "Foto Profil Karakter V3.4 | Zenless Zone Zero"
+      },
+      "excerpt": {
+        "en": "Thank you for supporting Version 3.4 \"The Finality of the Day,\" Proxies! Sunbringer, Robin, and Kafka's avatars are now available. Feel free to give them a try~ ▼ Download https://",
+        "id": "Terima kasih atas dukungan para Proxy terhadap V3.4 \"Senjakala Hari Itu\"! Foto Profil Karakter Sunbringer, Robin, dan Kafka telah dirilis. Silakan dipakai ya, Proxy~ ▼ Unduh https:"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/ac87089e10e4e53eeed6d47148130f4b_6673240907955220532.png",
+      "url": "https://www.hoyolab.com/article/47655485",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-04T04:30:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -25,14 +41,14 @@
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
-        "en": "About Certain In-Game Errors",
-        "id": "Penjelasan Masalah Sebagian Ketidaknormalan dalam Game"
+        "en": "About Certain In-Game Error Fixes",
+        "id": "Penjelasan Perbaikan Masalah Sebagian Ketidaknormalan dalam Game"
       },
       "excerpt": {
         "en": "Dear Trailblazers, The following issues have been encountered due to PlayStation® service error. The relevant team is now investigating the cause of the problems and working urgent",
         "id": "Dear Trailblazer, Masalah layanan PlayStation® telah menyebabkan munculnya masalah berikut. Staf teknisi sedang melakukan penyelidikan darurat dan perbaikan masalah. Ketidaknormala"
       },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ef61c5823fab52ed7e4495af7aa90f89_8590949881557690221.png",
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ef61c5823fab52ed7e4495af7aa90f89_3759667044510806122.png",
       "url": "https://www.hoyolab.com/article/47654715",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-04T03:31:32.000Z"
@@ -340,22 +356,6 @@
       "url": "https://www.hoyolab.com/article/47620291",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-01T09:00:09.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "\"Potential Hypothesis: Thundering Feather\" Event Details",
-        "id": "\"Hipotesis Potensi - Flight Feather\" | Penjelasan Event"
-      },
-      "excerpt": {
-        "en": "Event Duration After the Version 3.4 update – 2027/01/13 05:59 (UTC+8) Event Details • During the event, Proxies can use designated squad formations to repeatedly experience Agent ",
-        "id": "[Waktu Event] Setelah update V3.4 - 2027/01/13 05:59 (UTC+8) [Penjelasan Event] • Selama event berlangsung, Proxy dapat menggunakan formasi tim yang ditentukan untuk memainkan ulan"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/6685d492166110a9241bc25e3e12233c_7005304065049559512.png",
-      "url": "https://www.hoyolab.com/article/47620104",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:40:05.000Z"
     },
     {
       "game": "zzz",

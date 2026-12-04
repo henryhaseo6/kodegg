@@ -1259,12 +1259,6 @@
   "kode": 1,
   "nama": "+1 Anime Speed"
  },
- "run-an-airline": {
-  "at": 1795179786426,
-  "place": 89967070535099,
-  "kode": 6,
-  "nama": "Run an Airline"
- },
  "stay-alive": {
   "at": 1795179786426,
   "place": 73274756083320,
@@ -1544,12 +1538,6 @@
   "place": 113570827833323,
   "kode": 3,
   "nama": "Getaway Crew"
- },
- "mayhem-resistance": {
-  "at": 1795698905854,
-  "place": 75806098597469,
-  "kode": 3,
-  "nama": "Mayhem: Resistance"
  },
  "shoot-arrows-for-animals": {
   "at": 1795698905854,
@@ -1955,12 +1943,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "build-a-car-company": {
-  "at": 1796292176522,
-  "place": 100169861827044,
-  "kode": 2,
-  "nama": "Build a Car Company"
- },
  "el-paso-roleplay": {
   "at": 1796306584006,
   "place": 109872214376771,
@@ -1979,22 +1961,20 @@
   "kode": 5,
   "nama": "Sell Moo Ping"
  },
- "origin": {
-  "at": 1796353378148,
-  "place": 110188171384837,
-  "kode": 7,
-  "nama": "ORIGIN"
- },
  "malam-sama-opah": {
   "at": 1796357001497,
   "place": 91246277860636,
   "kode": 5,
   "nama": "MALAM SAMA OPAH"
  },
- "clear-bamboo": {
-  "at": 1796357001497,
-  "place": 125543011983622,
-  "kode": 2,
-  "nama": "Clear Bamboo"
+ "rusaken": {
+  "at": 1796359401227,
+  "gagal": true
+ },
+ "clean-a-junkyard": {
+  "at": 1796359401227,
+  "place": 76622371397294,
+  "kode": 1,
+  "nama": "Clean a Junkyard"
  }
 }
