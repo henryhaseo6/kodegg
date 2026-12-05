@@ -38085,7 +38085,7 @@
   "respond": {
    "tulis": "Respond",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-14",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "situations": {
@@ -45272,7 +45272,7 @@
   "structures": {
    "tulis": "structures",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-17",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "fearsome": {
@@ -45740,7 +45740,7 @@
   "respond": {
    "tulis": "respond",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-14",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "calls": {
@@ -49715,7 +49715,7 @@
   "structures": {
    "tulis": "structures",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-17",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "avoiding": {
@@ -69018,6 +69018,11 @@
    "tulis": "trophies",
    "pertama": 1786940419066,
    "terakhir": "2026-08-22"
+  },
+  "structures": {
+   "tulis": "structures",
+   "pertama": 1796473931695,
+   "terakhir": "2026-12-05"
   }
  },
  "find-the-noobies-morphs": {
@@ -75983,6 +75988,11 @@
    "tulis": "appear",
    "pertama": 1788987899802,
    "terakhir": "2026-09-16"
+  },
+  "respond": {
+   "tulis": "Respond",
+   "pertama": 1796473931695,
+   "terakhir": "2026-12-05"
   }
  },
  "faith-incremental": {
