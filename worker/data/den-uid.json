@@ -138,21 +138,21 @@
   "nama": "Fisch"
  },
  "dandy-s-world": {
-  "at": 1793854980636,
+  "at": 1796450614207,
   "place": 16116270224,
   "kode": 5,
   "nama": "Dandy's World"
  },
  "anime-vanguards": {
-  "at": 1793854980636,
+  "at": 1796450614207,
   "place": 16146832113,
-  "kode": 28,
+  "kode": 35,
   "nama": "Anime Vanguards"
  },
  "rivals": {
-  "at": 1793854980636,
+  "at": 1796450614207,
   "place": 17625359962,
-  "kode": 16,
+  "kode": 15,
   "nama": "RIVALS"
  },
  "super-league-soccer": {
@@ -1549,10 +1549,6 @@
   "kode": 3,
   "nama": "Homeless Simulator"
  },
- "in-this-town-4ghw": {
-  "at": 1795816953648,
-  "gagal": true
- },
  "eldforge": {
   "at": 1795816953648,
   "place": 102667004801396,
@@ -1903,10 +1899,10 @@
   "at": 1796443372511,
   "gagal": true
  },
- "undead-rng": {
-  "at": 1796443372511,
-  "place": 134259072195641,
-  "kode": 5,
-  "nama": "Undead RNG"
+ "winch-log-simulator": {
+  "at": 1796450614207,
+  "place": 98572303171584,
+  "kode": 1,
+  "nama": "Winch Log Simulator"
  }
 }
