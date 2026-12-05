@@ -13357,7 +13357,7 @@
   "250k": {
    "tulis": "250K",
    "pertama": 1785996161549,
-   "terakhir": "2026-11-26",
+   "terakhir": "2026-12-05",
    "n": 1,
    "awal": true
   },
@@ -24744,7 +24744,7 @@
   "250k": {
    "tulis": "250K",
    "pertama": 1785996161549,
-   "terakhir": "2026-11-26",
+   "terakhir": "2026-12-05",
    "n": 1,
    "awal": true
   },
@@ -28947,6 +28947,11 @@
   "craftable": {
    "tulis": "craftable",
    "pertama": 1796270754814,
+   "terakhir": "2026-12-05"
+  },
+  "returns": {
+   "tulis": "returns",
+   "pertama": 1796483200779,
    "terakhir": "2026-12-05"
   }
  },
@@ -34602,7 +34607,7 @@
   "250k": {
    "tulis": "250K",
    "pertama": 1785996161549,
-   "terakhir": "2026-11-26",
+   "terakhir": "2026-12-05",
    "n": 1,
    "awal": true
   },
@@ -39676,7 +39681,7 @@
   "returns": {
    "tulis": "returns",
    "pertama": 1789992266731,
-   "terakhir": "2026-09-25"
+   "terakhir": "2026-12-05"
   },
   "executioner": {
    "tulis": "EXECUTIONER",
@@ -46230,25 +46235,25 @@
   "statue": {
    "tulis": "Statue",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-21",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "liberty": {
    "tulis": "Liberty",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-21",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "leaning": {
    "tulis": "Leaning",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-28",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "pisa": {
    "tulis": "Pisa",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-28",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "pyramids": {
@@ -46294,17 +46299,17 @@
   "mahal": {
    "tulis": "Mahal",
    "pertama": 1795273636691,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-05"
   },
   "rushmore": {
    "tulis": "Rushmore",
    "pertama": 1795273636691,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-05"
   },
   "shard": {
    "tulis": "Shard",
    "pertama": 1795273636691,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-05"
   },
   "snowflakes": {
    "tulis": "snowflakes",
@@ -46349,6 +46354,26 @@
   "redeemer": {
    "tulis": "Redeemer",
    "pertama": 1795874742378,
+   "terakhir": "2026-12-05"
+  },
+  "torch": {
+   "tulis": "torch",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "wing": {
+   "tulis": "wing",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "torchbearer": {
+   "tulis": "Torchbearer",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "lady": {
+   "tulis": "Lady",
+   "pertama": 1796483200779,
    "terakhir": "2026-12-05"
   }
  },
@@ -50313,7 +50338,7 @@
   "returns": {
    "tulis": "Returns",
    "pertama": 1787011666613,
-   "terakhir": "2026-09-25"
+   "terakhir": "2026-12-05"
   },
   "clearing": {
    "tulis": "Clearing",
@@ -63306,7 +63331,7 @@
   "tire": {
    "tulis": "TIRE",
    "pertama": 1792850650513,
-   "terakhir": "2026-11-07"
+   "terakhir": "2026-12-05"
   },
   "smokes": {
    "tulis": "SMOKES",
@@ -63452,7 +63477,7 @@
   "repo": {
    "tulis": "REPO",
    "pertama": 1795122478289,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-05"
   },
   "repotime": {
    "tulis": "REPOTIME",
@@ -63467,6 +63492,31 @@
   "rallyseason": {
    "tulis": "RALLYSEASON",
    "pertama": 1795878398135,
+   "terakhir": "2026-12-05"
+  },
+  "saturn": {
+   "tulis": "Saturn",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "aero": {
+   "tulis": "Aero",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "a023": {
+   "tulis": "A023",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "godmode": {
+   "tulis": "GODMODE",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "icanfly": {
+   "tulis": "ICANFLY",
+   "pertama": 1796483200779,
    "terakhir": "2026-12-05"
   }
  },
@@ -64707,7 +64757,7 @@
   "hotel": {
    "tulis": "hotel",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-05"
   },
   "foundation": {
    "tulis": "foundation",
@@ -69647,7 +69697,7 @@
   "hotel": {
    "tulis": "hotel",
    "pertama": 1787144935969,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-05"
   },
   "midnight": {
    "tulis": "midnight",
@@ -92183,6 +92233,56 @@
    "tulis": "FINALMONARCH",
    "pertama": 1795878398135,
    "terakhir": "2026-12-05"
+  },
+  "heavenly": {
+   "tulis": "Heavenly",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "absolute": {
+   "tulis": "Absolute",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "celestial": {
+   "tulis": "Celestial",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "host": {
+   "tulis": "Host",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "hitman": {
+   "tulis": "Hitman",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "harbor": {
+   "tulis": "Harbor",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "sakamoto": {
+   "tulis": "Sakamoto",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "shoten": {
+   "tulis": "Shoten",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "ultimates": {
+   "tulis": "ultimates",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "heavensgate": {
+   "tulis": "HEAVENSGATE",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
   }
  },
  "wheelie-a-kukirin-escooter-simulator": {
@@ -97261,7 +97361,7 @@
   "hotel": {
    "tulis": "HOTEL",
    "pertama": 1794539126237,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-05"
   },
   "somebody": {
    "tulis": "somebody",
@@ -97507,6 +97607,11 @@
   "frostfall": {
    "tulis": "FROSTFALL",
    "pertama": 1795878398135,
+   "terakhir": "2026-12-05"
+  },
+  "sunken": {
+   "tulis": "SUNKEN",
+   "pertama": 1796483200779,
    "terakhir": "2026-12-05"
   }
  },
@@ -100649,6 +100754,16 @@
   "families": {
    "tulis": "families",
    "pertama": 1795881973961,
+   "terakhir": "2026-12-05"
+  },
+  "gardens": {
+   "tulis": "gardens",
+   "pertama": 1796483200779,
+   "terakhir": "2026-12-05"
+  },
+  "chores": {
+   "tulis": "chores",
+   "pertama": 1796483200779,
    "terakhir": "2026-12-05"
   }
  },
@@ -104789,6 +104904,11 @@
   "10klikes": {
    "tulis": "10KLIKES",
    "pertama": 1796069177060,
+   "terakhir": "2026-12-05"
+  },
+  "megaupd": {
+   "tulis": "MEGAUPD",
+   "pertama": 1796483200779,
    "terakhir": "2026-12-05"
   }
  },
