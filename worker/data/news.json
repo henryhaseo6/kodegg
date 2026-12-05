@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-05T09:02:56.287Z",
+  "updatedAt": "2026-12-05T10:03:48.741Z",
   "counts": {
     "active": 91,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Her Chains, Her Love — Anecdotes of Anastasya",
+        "id": "Belenggu & Cinta Kasih Miliknya - Anekdot Anastasya"
+      },
+      "excerpt": {
+        "en": "Some say every bitter, frozen corner of Snezhnaya is reflected in the Tsaritsa's eyes... She must always make the right choice, even if it makes her seem cold, even harsh. Yet thos",
+        "id": "Ada yang mengatakan, mata Tsaritsa memantulkan setiap jengkal tanah Snezhnaya yang dingin dan keras... Ia harus membuat keputusan yang paling tepat, meskipun tampak kejam dan dingi"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg",
+      "url": "https://www.hoyolab.com/article/47682678",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-05T10:00:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -900,22 +916,6 @@
       "url": "https://www.hoyolab.com/article/47529570",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-22T10:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The end may have already been marked out for us, but there is more than one path that leads to it | Notes on Linnea",
-        "id": "Garis akhir memang ada di sana, tapi jalan menuju ke sana ada banyak | Fakta Tentang Linnea"
-      },
-      "excerpt": {
-        "en": "Life is meant to be lived in every passing moment, not held in reserve for some distant day. While fate itself cannot be changed, there are things just as eternal, such as the bond",
-        "id": "Hidup harus dijalani di masa kini, bukan hanya dengan menunggu suatu hari di masa depan. Takdir memang tidak dapat diubah, tapi yang juga sama dengan itu adalah ikatan antar anggot"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6acf60d09463b3128af2391e6205fee6_8278289404686278285.jpeg",
-      "url": "https://www.hoyolab.com/article/47526860",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-22T04:00:04.000Z"
     },
     {
       "game": "hsr",

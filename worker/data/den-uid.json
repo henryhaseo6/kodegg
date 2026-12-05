@@ -1191,12 +1191,6 @@
   "kode": 1,
   "nama": "BloxNG"
  },
- "the-phone": {
-  "at": 1795266183052,
-  "place": 138199295184592,
-  "kode": 4,
-  "nama": "THE PHONE"
- },
  "animal-ragdoll": {
   "at": 1795266183052,
   "gagal": true
@@ -1853,12 +1847,6 @@
   "kode": 6,
   "nama": "Engineered"
  },
- "ragdoll-test-physics": {
-  "at": 1796425416960,
-  "place": 89905195719755,
-  "kode": 4,
-  "nama": "Ragdoll Test Physics"
- },
  "kawaii-claw-machine-arcade": {
   "at": 1796429002039,
   "place": 124965214217779,
@@ -1892,5 +1880,11 @@
   "place": 77445365142741,
   "kode": 3,
   "nama": "War Commander"
+ },
+ "steal-and-build": {
+  "at": 1796465036509,
+  "place": 139151309871836,
+  "kode": 1,
+  "nama": "Steal and Build"
  }
 }
