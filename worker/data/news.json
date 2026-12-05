@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-05T03:03:54.570Z",
+  "updatedAt": "2026-12-05T04:02:50.052Z",
   "counts": {
     "active": 91,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Sunbringer Highlight - \"In the Name of Sunbringer\" | Zenless Zone Zero",
+        "id": "Sorotan Sunbringer - \"Atas Nama Sunbringer\" | Zenless Zone Zero"
+      },
+      "excerpt": {
+        "en": "\"In the name of Sunbringer, I make this promise to you.\" \"Roscaelifer's light will shine farther—\" \"Until the night is gone — until the break of dawn!\" ▼YouTube",
+        "id": "\"Atas nama Sunbringer, aku berjanji...\" \"Cahaya Roscaelifer akan bersinar lebih jauh...\" \"Hingga malam berakhir, hingga fajar menyingsing!\" ▼YouTube"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/b4cb14440a09dfd211213ce67c13b704_8463222128848554395.png",
+      "url": "https://www.hoyolab.com/article/47677689",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-05T04:00:07.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades",
+        "id": "Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades"
+      },
+      "excerpt": {
+        "en": "Genshin Impact Version 7.3 Coming Soon ✨ Let's take a look at the new creation features and optimizations the latest version brings to our talented Craftspeople!",
+        "id": "Genshin Impact Version 7.3 Coming Soon ✨ Let's take a look at the new creation features and optimizations the latest version brings to our talented Craftspeople!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ae21341c05c1ffb06a579631d9b5263_8118542734535178866.jpg",
+      "url": "https://www.hoyolab.com/article/47677688",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-05T04:00:05.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -425,22 +457,6 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
-        "en": "Vivian, Ju Fufu Potential Activation Gameplay Details",
-        "id": "Pengenalan Mekanisme Aktivasi Potensi \"Vivian\" dan \"Ju Fufu\""
-      },
-      "excerpt": {
-        "en": "The update is almost complete... Combat-related information for Agents Vivian and Ju Fufu has been updated in the database. Key content analysis complete. Please take a look.",
-        "id": "Update akan segera selesai... Informasi terkait pertarungan dari Agen \"Vivian\" dan \"Ju Fufu\" yang tercatat di database telah diperbarui. Analisis informasi krusial telah selesai. S"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/5ca4bbf1d43c3ecb0cf2b4ea277ae266_7592390469826232500.jpeg",
-      "url": "https://www.hoyolab.com/article/47620291",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T09:00:09.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
         "en": "New Arrival in \"An Outstanding Partner\"",
         "id": "\"Partner Terbaik\" | Detail Update"
       },
@@ -726,22 +742,6 @@
       "publishedAt": "2026-11-25T06:00:08.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
-        "id": "\"Galeri Pom-Pom | Kini, Sematkan Tawa pada Seluruh Bintang (I)\""
-      },
-      "excerpt": {
-        "en": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
-        "id": "\"Setelah hari ini, seluruh galaksi akan tahu bahwa di balik Astral Express terdapat dua dewa yang kembali bergandengan tangan dan memulai perjalanannya.\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
-      "url": "https://www.hoyolab.com/article/47558482",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -754,6 +754,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
       "url": "https://www.hoyolab.com/article/47558483",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-11-25T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
+        "id": "\"Galeri Pom-Pom | Kini, Sematkan Tawa pada Seluruh Bintang (I)\""
+      },
+      "excerpt": {
+        "en": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
+        "id": "\"Setelah hari ini, seluruh galaksi akan tahu bahwa di balik Astral Express terdapat dua dewa yang kembali bergandengan tangan dan memulai perjalanannya.\""
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
+      "url": "https://www.hoyolab.com/article/47558482",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },
@@ -900,22 +916,6 @@
       "url": "https://www.hoyolab.com/article/47526860",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-22T04:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Before the Holy Soil Phenomenon Resumes - Interlude: \"Resistance\"",
-        "id": "Sebelum Penyucian Tanah Dimulai Kembali - Interlude \"Perlawanan\""
-      },
-      "excerpt": {
-        "en": "Nod-Krai, Snezhnaya... The fate of Teyvat rests upon the battles raging on every front. Following the will of heaven can only lead us to a dead end. We must fight till the very las",
-        "id": "Nod-Krai, Snezhnaya .... Nasib Teyvat kini bergantung pada setiap garis depan yang masih bertarung sengit. Mengikuti kehendak langit tidak akan membawa kita ke jalan keluar. Kita h"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/a6a5de5104e1eeb4e29ddd70941e0057_4130115114924420591.jpeg",
-      "url": "https://www.hoyolab.com/article/47515888",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-21T04:00:03.000Z"
     },
     {
       "game": "hsr",

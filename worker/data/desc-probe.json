@@ -9381,7 +9381,7 @@
   "message": {
    "tulis": "message",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-07",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "property": {
@@ -35843,6 +35843,11 @@
    "tulis": "themed",
    "pertama": 1787835815310,
    "terakhir": "2026-11-28"
+  },
+  "removed": {
+   "tulis": "removed",
+   "pertama": 1796443556855,
+   "terakhir": "2026-12-05"
   }
  },
  "the-morgue-shift": {
@@ -56837,7 +56842,7 @@
   "message": {
    "tulis": "message",
    "pertama": 1786014129348,
-   "terakhir": "2026-09-07"
+   "terakhir": "2026-12-05"
   },
   "panel": {
    "tulis": "panel",
@@ -67839,6 +67844,11 @@
   "october": {
    "tulis": "October",
    "pertama": 1794056661087,
+   "terakhir": "2026-12-05"
+  },
+  "message": {
+   "tulis": "message",
+   "pertama": 1796443556855,
    "terakhir": "2026-12-05"
   }
  },
