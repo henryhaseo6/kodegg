@@ -804,20 +804,22 @@
   "nama": "Carolina Leaners"
  },
  "criminal-simulator": {
-  "at": 1793836933494,
+  "at": 1796429002039,
   "place": 83048653078891,
-  "kode": 1,
+  "kode": 5,
   "nama": "Criminal Simulator"
  },
  "hot-potato": {
-  "at": 1793836933494,
+  "at": 1796429002039,
   "place": 72001091182267,
   "kode": 2,
   "nama": "Hot Potato"
  },
  "mechanic-legends-wffi": {
-  "at": 1793836933494,
-  "gagal": true
+  "at": 1796429002039,
+  "place": 82854191372599,
+  "kode": 4,
+  "nama": "Mechanic Legends"
  },
  "net-a-fish": {
   "at": 1793926936852,
@@ -1837,12 +1839,6 @@
   "kode": 1,
   "nama": "Clean a Junkyard"
  },
- "bikelife-poland": {
-  "at": 1796375013075,
-  "place": 78523422056857,
-  "kode": 5,
-  "nama": "Bikelife Poland"
- },
  "bettereh": {
   "at": 1796378592378,
   "place": 106605940421527,
@@ -1897,10 +1893,16 @@
   "kode": 4,
   "nama": "Ragdoll Test Physics"
  },
- "steal-from-the-sea": {
-  "at": 1796425416960,
-  "place": 121616655464769,
-  "kode": 6,
-  "nama": "Steal from the Sea"
+ "kawaii-claw-machine-arcade": {
+  "at": 1796429002039,
+  "place": 124965214217779,
+  "kode": 4,
+  "nama": "Kawaii Claw Machine Arcade"
+ },
+ "sell-moo-ping": {
+  "at": 1796429002039,
+  "place": 131921813450863,
+  "kode": 5,
+  "nama": "Sell Moo Ping"
  }
 }
