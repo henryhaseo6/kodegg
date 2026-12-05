@@ -1880,5 +1880,33 @@
   "place": 77445365142741,
   "kode": 3,
   "nama": "War Commander"
+ },
+ "native-southerner": {
+  "at": 1796472184718,
+  "gagal": true
+ },
+ "throw-key-to-escape-prison": {
+  "at": 1796472184718,
+  "gagal": true
+ },
+ "flood-a-house": {
+  "at": 1796472184718,
+  "gagal": true
+ },
+ "break-apart-mech-battles": {
+  "at": 1796472184718,
+  "gagal": true
+ },
+ "ragdoll-test-physics": {
+  "at": 1796472184718,
+  "place": 89905195719755,
+  "kode": 4,
+  "nama": "Ragdoll Test Physics"
+ },
+ "steal-and-build": {
+  "at": 1796472184718,
+  "place": 139151309871836,
+  "kode": 1,
+  "nama": "Steal and Build"
  }
 }
