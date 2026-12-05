@@ -1841,12 +1841,6 @@
   "kode": 6,
   "nama": "Engineered"
  },
- "sell-moo-ping": {
-  "at": 1796429002039,
-  "place": 131921813450863,
-  "kode": 5,
-  "nama": "Sell Moo Ping"
- },
  "rusaken": {
   "at": 1796443372511,
   "gagal": true
@@ -1900,11 +1894,5 @@
   "place": 121616655464769,
   "kode": 6,
   "nama": "Steal from the Sea"
- },
- "create-a-battle-bot": {
-  "at": 1796508152859,
-  "place": 117539492781318,
-  "kode": 3,
-  "nama": "Create a Battle Bot"
  }
 }
