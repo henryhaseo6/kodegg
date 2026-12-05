@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:04:42.299Z",
+  "updatedAt": "2026-12-05T02:03:10.386Z",
   "counts": {
     "active": 59,
     "archived": 200
@@ -194,30 +194,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "Version 7.3 Preview Discussion Room! Intertwined Fate ×500 Giveaway!",
-        "id": "Ruang Diskusi Versi 7.3! Dapatkan 500 Intertwined Fate Gratis!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ The new version is coming soon! Let's chat about it! Participation Method 1: Version Discussion Room After the Version 7.3 Special Program starts, share the screenshot that left the deepest impression on you and your ",
-        "id": "Olah~ Apa kabar, Traveler? Versi baru sudah mau dimulai nih! Ayo diskusikan tentang konten versi terbaru! [Cara Partisipasi 1: Ruang Diskusi Versi] Setelah Acara Khusus Versi 7.3 dimulai, bagikan tangkapan layar konten yang paling berkesan "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d389e7e282c50b00f8384fe97056d65_1989457275206915622.jpg",
-      "startsAt": "2026-12-04T12:00:00.000Z",
-      "endsAt": "2026-12-08T15:59:59.000Z",
-      "postedAt": "2026-12-04T11:55:05.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47662629"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "Take part in the event and get a chance to win Intertwined Fate ×10!",
         "id": "Ikuti event ini untuk kesempatan mendapatkan Intertwined Fate ×10!"
       },
@@ -235,6 +211,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47660807"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Preview Discussion Room! Intertwined Fate ×500 Giveaway!",
+        "id": "Ruang Diskusi Versi 7.3! Dapatkan 500 Intertwined Fate Gratis!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The new version is coming soon! Let's chat about it! Participation Method 1: Version Discussion Room After the Version 7.3 Special Program starts, share the screenshot that left the deepest impression on you and your ",
+        "id": "Olah~ Apa kabar, Traveler? Versi baru sudah mau dimulai nih! Ayo diskusikan tentang konten versi terbaru! [Cara Partisipasi 1: Ruang Diskusi Versi] Setelah Acara Khusus Versi 7.3 dimulai, bagikan tangkapan layar konten yang paling berkesan "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d389e7e282c50b00f8384fe97056d65_1989457275206915622.jpg",
+      "startsAt": "2026-12-04T12:00:00.000Z",
+      "endsAt": "2026-12-08T15:59:59.000Z",
+      "postedAt": "2026-12-04T11:55:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47662629"
     },
     {
       "game": "zzz",
@@ -635,30 +635,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "The new limited-time web event \"Long Night\" is now available",
-        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
-        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
-      "startsAt": "2026-12-04T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-12-04T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47654973"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
         "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
       },
@@ -676,6 +652,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47546927"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The new limited-time web event \"Long Night\" is now available",
+        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
+        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
+      "startsAt": "2026-12-04T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-12-04T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47654973"
     },
     {
       "game": "gi",
