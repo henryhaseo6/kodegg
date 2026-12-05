@@ -1869,12 +1869,6 @@
   "kode": 2,
   "nama": "BetterEH"
  },
- "war-commander": {
-  "at": 1796457780933,
-  "place": 77445365142741,
-  "kode": 3,
-  "nama": "War Commander"
- },
  "native-southerner": {
   "at": 1796472184718,
   "gagal": true
@@ -1906,5 +1900,11 @@
  "in-this-town-4ghw": {
   "at": 1796473720622,
   "gagal": true
+ },
+ "steal-from-the-sea": {
+  "at": 1796493812652,
+  "place": 121616655464769,
+  "kode": 6,
+  "nama": "Steal from the Sea"
  }
 }
