@@ -5234,7 +5234,7 @@
   "overhaul": {
    "tulis": "Overhaul",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-17",
+   "terakhir": "2026-12-05",
    "awal": true
   },
   "14th": {
@@ -5494,6 +5494,12 @@
    "tulis": "Limeleaf",
    "pertama": 1795871196077,
    "terakhir": "2026-12-05"
+  },
+  "profile": {
+   "tulis": "Profile",
+   "pertama": 1796476014070,
+   "terakhir": "2026-12-05",
+   "sudahPunya": true
   }
  },
  "bloxstrike": {
@@ -7525,6 +7531,11 @@
   "cutscene": {
    "tulis": "Cutscene",
    "pertama": 1795813629254,
+   "terakhir": "2026-12-05"
+  },
+  "november": {
+   "tulis": "November",
+   "pertama": 1796476014070,
    "terakhir": "2026-12-05"
   }
  },
@@ -64458,6 +64469,11 @@
    "tulis": "October",
    "pertama": 1794056661087,
    "terakhir": "2026-11-08"
+  },
+  "november": {
+   "tulis": "November",
+   "pertama": 1796476014070,
+   "terakhir": "2026-12-05"
   }
  },
  "kaiju-universe": {
@@ -103330,6 +103346,16 @@
    "tulis": "Wraps",
    "pertama": 1795813629254,
    "terakhir": "2026-11-28"
+  },
+  "merryxmas": {
+   "tulis": "MERRYXMAS",
+   "pertama": 1796476014070,
+   "terakhir": "2026-12-05"
+  },
+  "wrapped": {
+   "tulis": "Wrapped",
+   "pertama": 1796476014070,
+   "terakhir": "2026-12-05"
   }
  },
  "fallen-lineage": {
@@ -105613,6 +105639,13 @@
   "overdrive": {
    "tulis": "OverDrive",
    "pertama": 1795802794762,
+   "terakhir": "2026-12-05"
+  }
+ },
+ "anime-guardians": {
+  "november": {
+   "tulis": "November",
+   "pertama": 1796476014070,
    "terakhir": "2026-12-05"
   }
  }
