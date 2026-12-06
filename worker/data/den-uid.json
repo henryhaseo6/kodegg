@@ -1841,10 +1841,6 @@
   "kode": 6,
   "nama": "Engineered"
  },
- "rusaken": {
-  "at": 1796443372511,
-  "gagal": true
- },
  "winch-log-simulator": {
   "at": 1796450614207,
   "place": 98572303171584,
@@ -1894,5 +1890,23 @@
   "place": 121616655464769,
   "kode": 6,
   "nama": "Steal from the Sea"
+ },
+ "plants-vs-brainrots": {
+  "at": 1796515358085,
+  "place": 127742093697776,
+  "kode": 5,
+  "nama": "Plants Vs Brainrots"
+ },
+ "kawaii-claw-machine-arcade": {
+  "at": 1796515358085,
+  "place": 124965214217779,
+  "kode": 4,
+  "nama": "Kawaii Claw Machine Arcade"
+ },
+ "sell-moo-ping": {
+  "at": 1796515358085,
+  "place": 131921813450863,
+  "kode": 6,
+  "nama": "Sell Moo Ping"
  }
 }
