@@ -1811,12 +1811,6 @@
   "kode": 3,
   "nama": "Mayhem: Resistance"
  },
- "parasite-simulator": {
-  "at": 1796389420682,
-  "place": 87935648944176,
-  "kode": 2,
-  "nama": "Parasite Simulator"
- },
  "engineered": {
   "at": 1796425416960,
   "place": 112465154947608,
@@ -2040,5 +2034,11 @@
   "place": 100853775022572,
   "kode": 6,
   "nama": "Uproot"
+ },
+ "war-commander": {
+  "at": 1796551417807,
+  "place": 77445365142741,
+  "kode": 3,
+  "nama": "War Commander"
  }
 }
