@@ -1863,12 +1863,6 @@
   "kode": 6,
   "nama": "Build It"
  },
- "malam-sama-opah": {
-  "at": 1796526262963,
-  "place": 91246277860636,
-  "kode": 5,
-  "nama": "MALAM SAMA OPAH"
- },
  "dont-steal-my-eggs": {
   "at": 1796526262963,
   "place": 135675416428111,
@@ -2040,5 +2034,11 @@
   "place": 106605940421527,
   "kode": 2,
   "nama": "BetterEH"
+ },
+ "uproot": {
+  "at": 1796547811659,
+  "place": 100853775022572,
+  "kode": 6,
+  "nama": "Uproot"
  }
 }
