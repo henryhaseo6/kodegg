@@ -1891,12 +1891,6 @@
   "kode": 6,
   "nama": "Build It"
  },
- "multiversal-piece": {
-  "at": 1796522626284,
-  "place": 95893349603648,
-  "kode": 6,
-  "nama": "Multiversal Piece"
- },
  "malam-sama-opah": {
   "at": 1796526262963,
   "place": 91246277860636,
@@ -1914,5 +1908,9 @@
   "place": 77445365142741,
   "kode": 3,
   "nama": "War Commander"
+ },
+ "rusaken": {
+  "at": 1796529816230,
+  "gagal": true
  }
 }

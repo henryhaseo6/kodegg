@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-06T03:04:06.661Z",
+  "updatedAt": "2026-12-06T04:03:29.687Z",
   "counts": {
-    "active": 89,
+    "active": 90,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Character Skill Showcase — \"Frostcrown Revival\" Anastasya",
+        "id": "Demo Skill Karakter - \"Frostcrown Revival\" Anastasya"
+      },
+      "excerpt": {
+        "en": "\"My liege, my cold and austere Tsaritsa...\" All who have braved the bitter cold by your side now follow your lead toward the end of the long night... And dawn itself shall bow befo",
+        "id": "\"Yang Mulia, Tsaritsa-ku yang dingin dan angkuh ....\" Mereka yang telah melewati dingin bersamamu, kini mengikutimu menuju ujung malam yang panjang ... Fajar pun akan tunduk di had"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/55713da1551e9d01042e56db19f81600_7942628010987015555.jpeg",
+      "url": "https://www.hoyolab.com/article/47695382",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-06T04:00:09.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Fairy's Exclusive Intelligence | The One Who Brings the Sun",
+        "id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\""
+      },
+      "excerpt": {
+        "en": "*This article contains spoilers. We recommend Proxies complete Season 3 Chapter 5 of the Main Story beforehand to ensure the best reading experience. \"I cannot dispel every shadow.",
+        "id": "* Konten ini mengandung beberapa spoiler. Proxy disarankan untuk menyelesaikan Cerita Utama Season 3 Chapter 5 terlebih dahulu supaya mendapatkan pengalaman yang terbaik. \"Aku tida"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/afbf0f9ba6e9c42e7005a46872ad6319_4744085970282515561.png",
+      "url": "https://www.hoyolab.com/article/47695381",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-06T04:00:06.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -468,22 +500,6 @@
       "url": "https://www.hoyolab.com/article/47621105",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-01T10:30:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "New Eridan Vol.08 I Moonlit Promenade",
-        "id": "New Eridan Vol. 08 I Kelana Malam Berseri"
-      },
-      "excerpt": {
-        "en": "Hi, Proxies! This time, we're introducing Sunbringer's brand-new multi-style outfit, \"Moonlit Promenade.\" Let's check it out!",
-        "id": "Halo, Proxy! Kali ini kami akan memperkenalkan Outfit multi tampilan baru Sunbringer \"Kelana Malam Berseri\"! Mari kita lihat bersama!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/0d4f573c292eaff84afae8934ba1cc1a_4005401758175397876.jpeg",
-      "url": "https://www.hoyolab.com/article/47620815",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T10:00:09.000Z"
     },
     {
       "game": "zzz",
