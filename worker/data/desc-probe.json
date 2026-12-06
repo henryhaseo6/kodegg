@@ -8098,6 +8098,11 @@
    "tulis": "PureSweetener",
    "pertama": 1794204310225,
    "terakhir": "2026-12-06"
+  },
+  "trick": {
+   "tulis": "trick",
+   "pertama": 1796562435257,
+   "terakhir": "2026-12-06"
   }
  },
  "jujutsu-zero": {
@@ -10249,7 +10254,7 @@
   "trick": {
    "tulis": "trick",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-09",
+   "terakhir": "2026-12-06",
    "awal": true
   },
   "melees": {
@@ -41898,7 +41903,7 @@
   "sight": {
    "tulis": "sight",
    "pertama": 1790334266851,
-   "terakhir": "2026-10-06"
+   "terakhir": "2026-12-06"
   },
   "neutrals": {
    "tulis": "neutrals",
@@ -42607,6 +42612,11 @@
   "treat": {
    "tulis": "Treat",
    "pertama": 1792256674710,
+   "terakhir": "2026-12-06"
+  },
+  "trick": {
+   "tulis": "Trick",
+   "pertama": 1796562435257,
    "terakhir": "2026-12-06"
   }
  },
@@ -60774,7 +60784,7 @@
   "hider": {
    "tulis": "HIDER",
    "pertama": 1786165328752,
-   "terakhir": "2026-10-06"
+   "terakhir": "2026-12-06"
   },
   "morph": {
    "tulis": "Morph",
@@ -65465,7 +65475,7 @@
   "sight": {
    "tulis": "sight",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-06"
+   "terakhir": "2026-12-06"
   },
   "protected": {
    "tulis": "protected",
@@ -79817,7 +79827,7 @@
   "hider": {
    "tulis": "HIDER",
    "pertama": 1789740244708,
-   "terakhir": "2026-10-06"
+   "terakhir": "2026-12-06"
   },
   "update2": {
    "tulis": "UPDATE2",
@@ -90574,6 +90584,11 @@
   "seeker": {
    "tulis": "SEEKER",
    "pertama": 1795440882384,
+   "terakhir": "2026-12-06"
+  },
+  "hider": {
+   "tulis": "HIDER",
+   "pertama": 1796562435257,
    "terakhir": "2026-12-06"
   }
  },
@@ -103416,6 +103431,11 @@
   "agonyupdate": {
    "tulis": "AGONYUPDATE",
    "pertama": 1796454399827,
+   "terakhir": "2026-12-06"
+  },
+  "sight": {
+   "tulis": "sight",
+   "pertama": 1796562435257,
    "terakhir": "2026-12-06"
   }
  },
