@@ -1833,12 +1833,6 @@
   "kode": 1,
   "nama": "Steal and Build"
  },
- "sell-moo-ping": {
-  "at": 1796515358085,
-  "place": 131921813450863,
-  "kode": 6,
-  "nama": "Sell Moo Ping"
- },
  "build-it": {
   "at": 1796518991203,
   "place": 5326576507,
@@ -1850,10 +1844,6 @@
   "place": 135675416428111,
   "kode": 4,
   "nama": "Don't Steal My Eggs!"
- },
- "rusaken": {
-  "at": 1796529816230,
-  "gagal": true
  },
  "signal-siege-defense": {
   "at": 1796533392897,
