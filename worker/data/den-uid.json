@@ -1835,18 +1835,6 @@
   "kode": 6,
   "nama": "Engineered"
  },
- "winch-log-simulator": {
-  "at": 1796450614207,
-  "place": 98572303171584,
-  "kode": 1,
-  "nama": "Winch Log Simulator"
- },
- "bettereh": {
-  "at": 1796454205819,
-  "place": 106605940421527,
-  "kode": 2,
-  "nama": "BetterEH"
- },
  "native-southerner": {
   "at": 1796472184718,
   "gagal": true
@@ -1902,5 +1890,11 @@
   "place": 5326576507,
   "kode": 6,
   "nama": "Build It"
+ },
+ "multiversal-piece": {
+  "at": 1796522626284,
+  "place": 95893349603648,
+  "kode": 6,
+  "nama": "Multiversal Piece"
  }
 }
