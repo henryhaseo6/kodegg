@@ -1811,12 +1811,6 @@
   "kode": 3,
   "nama": "Mayhem: Resistance"
  },
- "engineered": {
-  "at": 1796425416960,
-  "place": 112465154947608,
-  "kode": 6,
-  "nama": "Engineered"
- },
  "native-southerner": {
   "at": 1796472184718,
   "gagal": true
@@ -2045,12 +2039,6 @@
   "kode": 2,
   "nama": "Parasite Simulator"
  },
- "ragdoll-test-physics": {
-  "at": 1796576611012,
-  "place": 89905195719755,
-  "kode": 4,
-  "nama": "Ragdoll Test Physics"
- },
  "steal-from-the-sea": {
   "at": 1796580236264,
   "place": 121616655464769,
@@ -2254,11 +2242,5 @@
   "place": 74192124888778,
   "kode": 1,
   "nama": "Gym Monster"
- },
- "lucky-egg-game": {
-  "at": 1796583787349,
-  "place": 108135740913885,
-  "kode": 1,
-  "nama": "Lucky Egg Game"
  }
 }
