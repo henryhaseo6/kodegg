@@ -1385,12 +1385,6 @@
   "kode": 5,
   "nama": "Shake Bottles For Animals"
  },
- "anime-divine": {
-  "at": 1795611872602,
-  "place": 133024150942295,
-  "kode": 13,
-  "nama": "Anime Divine"
- },
  "1-stickman-evolution": {
   "at": 1795698905854,
   "place": 74839641911648,
@@ -1817,12 +1811,6 @@
   "kode": 3,
   "nama": "Mayhem: Resistance"
  },
- "uproot": {
-  "at": 1796385775662,
-  "place": 100853775022572,
-  "kode": 6,
-  "nama": "Uproot"
- },
  "parasite-simulator": {
   "at": 1796389420682,
   "place": 87935648944176,
@@ -1863,16 +1851,6 @@
   "kode": 1,
   "nama": "Steal and Build"
  },
- "in-this-town-4ghw": {
-  "at": 1796473720622,
-  "gagal": true
- },
- "steal-from-the-sea": {
-  "at": 1796493812652,
-  "place": 121616655464769,
-  "kode": 6,
-  "nama": "Steal from the Sea"
- },
  "kawaii-claw-machine-arcade": {
   "at": 1796515358085,
   "place": 124965214217779,
@@ -1902,12 +1880,6 @@
   "place": 135675416428111,
   "kode": 4,
   "nama": "Don't Steal My Eggs!"
- },
- "war-commander": {
-  "at": 1796526262963,
-  "place": 77445365142741,
-  "kode": 3,
-  "nama": "War Commander"
  },
  "rusaken": {
   "at": 1796529816230,
@@ -2063,10 +2035,10 @@
   "kode": 1,
   "nama": "+1 Keyboard Tube Slide"
  },
- "multiversal-piece": {
-  "at": 1796533392897,
-  "place": 95893349603648,
-  "kode": 6,
-  "nama": "Multiversal Piece"
+ "winch-log-simulator": {
+  "at": 1796536980109,
+  "place": 98572303171584,
+  "kode": 1,
+  "nama": "Winch Log Simulator"
  }
 }
