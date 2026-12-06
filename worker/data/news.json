@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T02:03:40.581Z",
+  "updatedAt": "2026-12-06T03:04:06.661Z",
   "counts": {
-    "active": 90,
+    "active": 89,
     "archived": 200
   },
   "articles": [
@@ -1428,7 +1428,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5710",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-06T07:17:24.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -1443,10 +1445,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/04/c6be9f2017d81f911d5da96925cfc555_3223771865156716540.png",
       "url": "https://www.hoyolab.com/article/47339123",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-06T03:00:05.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-06T03:00:05.000Z",
+      "archivedAt": "2026-12-06T03:04:06.661Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4829,23 +4830,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-02T03:33:57.000Z",
       "archivedAt": "2026-08-01T04:02:54.401Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Chisa's Deluxe Outfit \"Peach Parfait\" will be permanently available",
-        "id": "Chisa's Deluxe Outfit \"Peach Parfait\" will be permanently available"
-      },
-      "excerpt": {
-        "en": "\"The sky's colors melt into the sea. Splashing waves sparkle in the brilliant summer sun. A bird glides across the boundless blue overhead. A slice of watermelon and a perfectly ch",
-        "id": "\"The sky's colors melt into the sea. Splashing waves sparkle in the brilliant summer sun. A bird glides across the boundless blue overhead. A slice of watermelon and a perfectly ch"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1782921600000/ao51jlrb7ku55ge1pw-1782957482091.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/4959",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-02T02:01:45.000Z",
-      "archivedAt": "2026-08-01T02:02:57.018Z"
     }
   ]
 }
