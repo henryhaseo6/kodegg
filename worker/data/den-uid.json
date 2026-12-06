@@ -1839,12 +1839,6 @@
   "at": 1796472184718,
   "gagal": true
  },
- "ragdoll-test-physics": {
-  "at": 1796472184718,
-  "place": 89905195719755,
-  "kode": 4,
-  "nama": "Ragdoll Test Physics"
- },
  "steal-and-build": {
   "at": 1796472184718,
   "place": 139151309871836,
@@ -2041,10 +2035,10 @@
   "kode": 1,
   "nama": "Winch Log Simulator"
  },
- "uproot": {
-  "at": 1796540579750,
-  "place": 100853775022572,
-  "kode": 6,
-  "nama": "Uproot"
+ "bettereh": {
+  "at": 1796544180103,
+  "place": 106605940421527,
+  "kode": 2,
+  "nama": "BetterEH"
  }
 }
