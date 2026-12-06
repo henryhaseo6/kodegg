@@ -1787,12 +1787,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "zone-stalker": {
-  "at": 1796346198641,
-  "place": 72072976067143,
-  "kode": 1,
-  "nama": "Zone STALKER"
- },
  "clean-a-junkyard": {
   "at": 1796359401227,
   "place": 76622371397294,
@@ -2013,12 +2007,6 @@
   "kode": 6,
   "nama": "Uproot"
  },
- "anime-divine": {
-  "at": 1796555007746,
-  "place": 133024150942295,
-  "kode": 13,
-  "nama": "Anime Divine"
- },
  "in-this-town-4ghw": {
   "at": 1796565761875,
   "gagal": true
@@ -2028,12 +2016,6 @@
   "place": 87935648944176,
   "kode": 2,
   "nama": "Parasite Simulator"
- },
- "steal-from-the-sea": {
-  "at": 1796580236264,
-  "place": 121616655464769,
-  "kode": 6,
-  "nama": "Steal from the Sea"
  },
  "throw-meteor-for-aliens": {
   "at": 1796583787349,
@@ -2232,5 +2214,9 @@
   "place": 74192124888778,
   "kode": 1,
   "nama": "Gym Monster"
+ },
+ "steal-a": {
+  "at": 1796598177019,
+  "gagal": true
  }
 }
