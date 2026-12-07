@@ -2063,12 +2063,6 @@
   "kode": 1,
   "nama": "Zone STALKER"
  },
- "engineered": {
-  "at": 1796648578920,
-  "place": 112465154947608,
-  "kode": 6,
-  "nama": "Engineered"
- },
  "mayhem-resistance": {
   "at": 1796648578920,
   "place": 75806098597469,
@@ -2080,5 +2074,11 @@
   "place": 74919033309938,
   "kode": 1,
   "nama": "Cosmic Playground"
+ },
+ "ragdoll-test-physics": {
+  "at": 1796652101740,
+  "place": 89905195719755,
+  "kode": 4,
+  "nama": "Ragdoll Test Physics"
  }
 }
