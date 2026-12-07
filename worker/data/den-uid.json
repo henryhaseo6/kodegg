@@ -1575,12 +1575,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "mayhem-resistance": {
-  "at": 1796385775662,
-  "place": 75806098597469,
-  "kode": 3,
-  "nama": "Mayhem: Resistance"
- },
  "native-southerner": {
   "at": 1796472184718,
   "gagal": true
@@ -2035,20 +2029,14 @@
   "kode": 11,
   "nama": "Dragon Generations"
  },
- "zone-stalker": {
-  "at": 1796609001928,
-  "place": 72072976067143,
-  "kode": 1,
-  "nama": "Zone STALKER"
- },
- "clean-a-junkyard": {
-  "at": 1796612582910,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
- },
  "rusaken": {
   "at": 1796619813800,
   "gagal": true
+ },
+ "build-it": {
+  "at": 1796623371021,
+  "place": 5326576507,
+  "kode": 6,
+  "nama": "Build It"
  }
 }

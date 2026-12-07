@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-07T05:03:28.006Z",
+  "updatedAt": "2026-12-07T06:02:48.439Z",
   "counts": {
     "active": 88,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics",
+        "id": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics"
+      },
+      "excerpt": {
+        "en": "★Elite Cosmetics | Gallant Maneuvers A crisp, sharply tailored uniform with neat rows of buttons and a striking crimson collar. The refined military cap and adorable bear accessori",
+        "id": "★Elite Cosmetics | Gallant Maneuvers A crisp, sharply tailored uniform with neat rows of buttons and a striking crimson collar. The refined military cap and adorable bear accessori"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/048ee1f1df7a6e8e2f3802c89b41e93a_8357665252771626774.jpg",
+      "url": "https://www.hoyolab.com/article/47711261",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-07T06:00:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -468,22 +484,6 @@
       "url": "https://www.hoyolab.com/article/47629507",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-02T04:00:03.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Genshin Impact Version 7.3 Special Program Preview",
-        "id": "Preview Acara Khusus Versi 7.3 | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "Dear Traveler, it's announcement time! The special program for Genshin Impact's new version will premiere on the official Twitch and YouTube channels on 12/04/2026 at 07:00 AM (UTC",
-        "id": "Dear Traveler, ada pengumuman baru nih! Acara Khusus untuk versi baru Genshin Impact akan ditayangkan perdana di Twitch dan YouTube pada 4 Desember 2026 07:00 (UTC-5)! Acara Khusus"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/11a2083eed6c98ba458eb94b4223f5a9_3639366094075494541.jpeg",
-      "url": "https://www.hoyolab.com/article/47629506",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:00:02.000Z"
     },
     {
       "game": "zzz",
