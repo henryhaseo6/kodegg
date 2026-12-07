@@ -481,12 +481,6 @@
   "kode": 21,
   "nama": "Gym Star Simulator"
  },
- "neighbors-17": {
-  "at": 1795100534692,
-  "place": 14236925335,
-  "kode": 5,
-  "nama": "Neighbors (+17)"
- },
  "nfl-universe-football-1": {
   "at": 1795111359655,
   "place": 2338325648,
@@ -2017,10 +2011,6 @@
   "kode": 11,
   "nama": "Dragon Generations"
  },
- "rusaken": {
-  "at": 1796619813800,
-  "gagal": true
- },
  "winch-log-simulator": {
   "at": 1796627013578,
   "place": 98572303171584,
@@ -2045,12 +2035,6 @@
   "kode": 3,
   "nama": "Mayhem: Resistance"
  },
- "cosmic-playground": {
-  "at": 1796648578920,
-  "place": 74919033309938,
-  "kode": 1,
-  "nama": "Cosmic Playground"
- },
  "ragdoll-test-physics": {
   "at": 1796652466887,
   "place": 89905195719755,
@@ -2068,5 +2052,11 @@
   "place": 85872530241262,
   "kode": 2,
   "nama": "Tree Mansion Tycoon"
+ },
+ "zone-stalker": {
+  "at": 1796677387209,
+  "place": 72072976067143,
+  "kode": 1,
+  "nama": "Zone STALKER"
  }
 }
