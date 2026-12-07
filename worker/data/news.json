@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-07T09:03:22.580Z",
+  "updatedAt": "2026-12-07T10:03:11.098Z",
   "counts": {
     "active": 88,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
+        "id": "Program Khusus \"Honkai: Star Rail\" Versi 4.8 \"Pengembara dari Rol Film\""
+      },
+      "excerpt": {
+        "en": "🕙 2026/12/11 19:30 (UTC+8) The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program will release on 2026/12/11 19:30 (UTC+8). \"The phantom of Finality retur",
+        "id": "🕙 11 Desember 2026 19:30 (UTC+8) Program Khusus \"Honkai: Star Rail\" Versi 4.8 \"Pengembara dari Rol Film\" akan dirilis pada 11 Desember 2026 19:30 (UTC+8). Bayangan Finality muncul"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/65ed90282e63851c0e85b2a2287a950f_4079451476279926327.jpg",
+      "url": "https://www.hoyolab.com/article/47713469",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-07T10:00:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -1140,22 +1156,6 @@
       "url": "https://www.hoyolab.com/article/47414506",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-12T06:00:03.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Honkai: Star Rail EP: Ex Nihilo",
-        "id": "EP: \"Ex Nihilo\" | Honkai: Star Rail"
-      },
-      "excerpt": {
-        "en": "Upon the first echo of \"Aha,\" the Elation shall be born anew. Let's dance on the edge of illusion and reality! Tonight, a miracle will be created by all! \"Ex Nihilo\" Lyricist: 温菁 J",
-        "id": "Saat gema pertama \"Aha\" terdengar, \"Elation\" akan terlahir kembali. Menarilah di batas ilusi dan realita! Malam ini, keajaiban akan diciptakan oleh semua makhluk! \"Ex Nihilo\" Penul"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/3289730c7eebc25852d516f1970a6a6f_552201882796181795.jpg",
-      "url": "https://www.hoyolab.com/article/47413467",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-12T04:00:04.000Z"
     },
     {
       "game": "wuwa",
