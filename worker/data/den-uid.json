@@ -1639,12 +1639,6 @@
   "kode": 50,
   "nama": "BitSorcery"
  },
- "clean-a-ship-and-sail-it": {
-  "at": 1796533392897,
-  "place": 139598634829480,
-  "kode": 3,
-  "nama": "Clean a Ship and Sail It"
- },
  "edge-of-extinction-tower-defense": {
   "at": 1796533392897,
   "place": 17655491797,
@@ -1680,12 +1674,6 @@
   "place": 86860562705515,
   "kode": 4,
   "nama": "Restore the Stadium"
- },
- "tree-mansion-tycoon": {
-  "at": 1796533392897,
-  "place": 85872530241262,
-  "kode": 2,
-  "nama": "Tree Mansion Tycoon"
  },
  "build-a-brick-set": {
   "at": 1796533392897,
@@ -2080,5 +2068,11 @@
   "place": 89905195719755,
   "kode": 4,
   "nama": "Ragdoll Test Physics"
+ },
+ "engineered": {
+  "at": 1796659392698,
+  "place": 112465154947608,
+  "kode": 6,
+  "nama": "Engineered"
  }
 }
