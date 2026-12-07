@@ -1597,12 +1597,6 @@
   "at": 1796472184718,
   "gagal": true
  },
- "steal-and-build": {
-  "at": 1796472184718,
-  "place": 139151309871836,
-  "kode": 1,
-  "nama": "Steal and Build"
- },
  "dont-steal-my-eggs": {
   "at": 1796526262963,
   "place": 135675416428111,
@@ -2058,5 +2052,11 @@
   "place": 76622371397294,
   "kode": 1,
   "nama": "Clean a Junkyard"
+ },
+ "build-it": {
+  "at": 1796616204962,
+  "place": 5326576507,
+  "kode": 6,
+  "nama": "Build It"
  }
 }
