@@ -794,15 +794,15 @@
   "nama": "Bloodlines"
  },
  "bubu-and-dudu-obby": {
-  "at": 1794013341661,
+  "at": 1796605404448,
   "place": 127211126316775,
   "kode": 2,
   "nama": "Bubu & Dudu Obby"
  },
  "evermore-high": {
-  "at": 1794013341661,
+  "at": 1796605404448,
   "place": 138636753681976,
-  "kode": 2,
+  "kode": 4,
   "nama": "Evermore High"
  },
  "a-bizarre-run": {
@@ -1991,12 +1991,6 @@
   "kode": 3,
   "nama": "Wash a Car"
  },
- "zone-stalker": {
-  "at": 1796601816874,
-  "place": 72072976067143,
-  "kode": 1,
-  "nama": "Zone STALKER"
- },
  "sell-moo-ping": {
   "at": 1796601816874,
   "place": 131921813450863,
@@ -2074,5 +2068,15 @@
   "place": 4195834406,
   "kode": 11,
   "nama": "Dragon Generations"
+ },
+ "steal-a": {
+  "at": 1796605404448,
+  "gagal": true
+ },
+ "steal-from-the-sea": {
+  "at": 1796605404448,
+  "place": 121616655464769,
+  "kode": 7,
+  "nama": "Steal from the Sea"
  }
 }
