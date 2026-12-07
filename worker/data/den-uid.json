@@ -2062,5 +2062,23 @@
   "place": 72072976067143,
   "kode": 1,
   "nama": "Zone STALKER"
+ },
+ "engineered": {
+  "at": 1796648578920,
+  "place": 112465154947608,
+  "kode": 6,
+  "nama": "Engineered"
+ },
+ "mayhem-resistance": {
+  "at": 1796648578920,
+  "place": 75806098597469,
+  "kode": 3,
+  "nama": "Mayhem: Resistance"
+ },
+ "cosmic-playground": {
+  "at": 1796648578920,
+  "place": 74919033309938,
+  "kode": 1,
+  "nama": "Cosmic Playground"
  }
 }
