@@ -14265,6 +14265,12 @@
    "tulis": "Token",
    "pertama": 1793671534817,
    "terakhir": "2026-12-07"
+  },
+  "christmaspart1": {
+   "tulis": "CHRISTMASPART1",
+   "pertama": 1796674049353,
+   "terakhir": "2026-12-07",
+   "sudahPunya": true
   }
  },
  "daybreak": {
@@ -59397,6 +59403,11 @@
   "accessory": {
    "tulis": "Accessory",
    "pertama": 1796299655442,
+   "terakhir": "2026-12-07"
+  },
+  "value": {
+   "tulis": "value",
+   "pertama": 1796674049353,
    "terakhir": "2026-12-07"
   }
  },
@@ -105120,7 +105131,7 @@
   "value": {
    "tulis": "value",
    "pertama": 1795525716076,
-   "terakhir": "2026-11-27"
+   "terakhir": "2026-12-07"
   },
   "suck": {
    "tulis": "suck",
@@ -105964,7 +105975,7 @@
   "value": {
    "tulis": "value",
    "pertama": 1795568791629,
-   "terakhir": "2026-11-27"
+   "terakhir": "2026-12-07"
   }
  },
  "roll-your-heroes": {
