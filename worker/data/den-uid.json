@@ -1575,12 +1575,6 @@
   "at": 1796284972793,
   "gagal": true
  },
- "clean-a-junkyard": {
-  "at": 1796359401227,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
- },
  "cosmic-playground": {
   "at": 1796382163979,
   "place": 74919033309938,
@@ -2069,14 +2063,16 @@
   "kode": 11,
   "nama": "Dragon Generations"
  },
- "steal-a": {
-  "at": 1796605404448,
-  "gagal": true
- },
  "steal-from-the-sea": {
   "at": 1796605404448,
   "place": 121616655464769,
   "kode": 7,
   "nama": "Steal from the Sea"
+ },
+ "zone-stalker": {
+  "at": 1796609001928,
+  "place": 72072976067143,
+  "kode": 1,
+  "nama": "Zone STALKER"
  }
 }

@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-07T01:03:16.983Z",
+  "updatedAt": "2026-12-07T02:03:15.473Z",
   "counts": {
     "active": 89,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December!",
+        "id": "Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December!"
+      },
+      "excerpt": {
+        "en": "Hello, Traveler! The all-new \"Clamor Within\" Nicole Themed Headphones have arrived! Elegant wing-inspired styling and a sculpted custom magnetic shell give them a distinctive look,",
+        "id": "Hello, Traveler! The all-new \"Clamor Within\" Nicole Themed Headphones have arrived! Elegant wing-inspired styling and a sculpted custom magnetic shell give them a distinctive look,"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/984ba640dab55490de2931110dce7a4a_3313461738001632046.jpg",
+      "url": "https://www.hoyolab.com/article/47709315",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-07T02:00:05.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -802,22 +818,6 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
       "url": "https://www.hoyolab.com/article/47558482",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The \"Hour of Ruin\" wallpaper collection is now available!",
-        "id": "Wallpaper seri \"Detik-Detik Awal Kehancuran\" sudah dirilis!"
-      },
-      "excerpt": {
-        "en": "Click the link to download the wallpapers in different dimensions! https://hoyo.link/e3nNBVgb5",
-        "id": "Traveler bisa mengunduh wallpaper-nya dengan ukuran lain melalui link ini, loh~ https://hoyo.link/e3nNBVgb5"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg",
-      "url": "https://www.hoyolab.com/article/47558483",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-25T04:00:04.000Z"
     },
