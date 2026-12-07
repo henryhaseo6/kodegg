@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T04:03:16.660Z",
+  "updatedAt": "2026-12-07T05:03:28.006Z",
   "counts": {
-    "active": 89,
+    "active": 88,
     "archived": 200
   },
   "articles": [
@@ -1412,7 +1412,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-09T00:55:58.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -1427,10 +1429,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/06/68fd9ce3c1468e22ef6a797def913917_3276151572975679299.png",
       "url": "https://www.hoyolab.com/article/47351677",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-07T04:05:06.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-07T04:05:06.000Z",
+      "archivedAt": "2026-12-07T05:03:28.006Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4813,23 +4814,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-03T06:54:03.000Z",
       "archivedAt": "2026-08-02T07:01:56.759Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Post-Lament Anthropocene: Enemies — Collection of Small & Medium Size Echoes in Mengzhou: Land of Xuanfang",
-        "id": "Post-Lament Anthropocene: Enemies — Collection of Small & Medium Size Echoes in Mengzhou: Land of Xuanfang"
-      },
-      "excerpt": {
-        "en": "Post-Lament Anthropocene: Enemies Collection of Small & Medium Size Echoes in Mengzhou: Land of Xuanfang The Autopuppet spends year after year patrolling these halls, purging the T",
-        "id": "Post-Lament Anthropocene: Enemies Collection of Small & Medium Size Echoes in Mengzhou: Land of Xuanfang The Autopuppet spends year after year patrolling these halls, purging the T"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1782921600000/jz4qu12r6biw5s5d6n-1782964026485.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/4962",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-02T03:57:11.000Z",
-      "archivedAt": "2026-08-01T04:02:54.401Z"
     }
   ]
 }
