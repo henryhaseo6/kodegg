@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T23:02:45.235Z",
+  "updatedAt": "2026-12-07T00:03:27.048Z",
   "counts": {
-    "active": 57,
+    "active": 55,
     "archived": 200
   },
   "events": [
@@ -106,30 +106,6 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47662629"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Take part in the event and get a chance to win Intertwined Fate ×10!",
-        "id": "Ikuti event ini untuk kesempatan mendapatkan Intertwined Fate ×10!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Dear Traveler, the Version 7.3 Special Program will begin in 2 hours! Airs on 12/04/2026 at 7:00 AM (UTC-5) >>> Twitch: https://hoyo.link/36cuL6vzx YouTube: https://hoyo.link/5MOeFCAL This special program will feature juicy details about ne",
-        "id": "Dear Traveler, Acara Khusus Versi 7.3 akan dimulai dalam 2 jam! Siaran dimulai 04/12/2026 19:00 (WIB) >>> Twitch: https://hoyo.link/36cuL6vzx YouTube: https://hoyo.link/5MOeFCAL Acara Khusus kali ini akan mengenalkan konten dan perkembangan"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ed19e3bd96053210041aa5f73d2153c9_118778850821518427.jpg",
-      "startsAt": "2026-12-04T10:00:00.000Z",
-      "endsAt": "2026-12-08T15:59:59.000Z",
-      "postedAt": "2026-12-04T10:07:43.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47660807"
     },
     {
       "game": "zzz",
@@ -581,30 +557,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "The new limited-time web event \"Long Night\" is now available",
-        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
-        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
-      "startsAt": "2026-12-04T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-12-04T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47654973"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
         "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
       },
@@ -622,6 +574,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47546927"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The new limited-time web event \"Long Night\" is now available",
+        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
+        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
+      "startsAt": "2026-12-04T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-12-04T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47654973"
     },
     {
       "game": "gi",
@@ -916,30 +892,6 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 3.3 Twitch Drops Event Now Live",
-        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
-        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2026-12-23T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628510"
     },
     {
       "game": "zzz",
