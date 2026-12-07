@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T07:03:23.197Z",
+  "updatedAt": "2026-12-07T08:02:55.904Z",
   "counts": {
-    "active": 57,
+    "active": 58,
     "archived": 200
   },
   "events": [
@@ -916,6 +916,30 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 3.3 Twitch Drops Event Now Live",
+        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
+        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2026-12-23T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628510"
     },
     {
       "game": "zzz",
