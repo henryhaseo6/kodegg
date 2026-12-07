@@ -2033,12 +2033,6 @@
   "at": 1796619813800,
   "gagal": true
  },
- "build-it": {
-  "at": 1796623371021,
-  "place": 5326576507,
-  "kode": 6,
-  "nama": "Build It"
- },
  "winch-log-simulator": {
   "at": 1796627013578,
   "place": 98572303171584,
@@ -2050,5 +2044,11 @@
   "place": 124965214217779,
   "kode": 4,
   "nama": "Kawaii Claw Machine Arcade"
+ },
+ "clean-a-junkyard": {
+  "at": 1796634207198,
+  "place": 76622371397294,
+  "kode": 1,
+  "nama": "Clean a Junkyard"
  }
 }
