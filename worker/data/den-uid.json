@@ -1053,12 +1053,6 @@
   "at": 1795525484901,
   "gagal": true
  },
- "catch-a-pet-and-ride-it": {
-  "at": 1795525484901,
-  "place": 139317045424759,
-  "kode": 2,
-  "nama": "Catch A Pet And Ride it"
- },
  "1-hedgehog-evolve": {
   "at": 1795525484901,
   "place": 70444385926758,
@@ -1070,12 +1064,6 @@
   "place": 128223803884544,
   "kode": 3,
   "nama": "My KPOP Shop"
- },
- "sword-realms-simulator": {
-  "at": 1795525484901,
-  "place": 104191637085087,
-  "kode": 9,
-  "nama": "Sword Realms Simulator"
  },
  "backseat-offroad": {
   "at": 1795525484901,
@@ -1993,14 +1981,14 @@
   "kode": 2,
   "nama": "Tree Mansion Tycoon"
  },
- "sell-moo-ping": {
-  "at": 1796691828986,
-  "place": 131921813450863,
-  "kode": 5,
-  "nama": "Sell Moo Ping"
- },
  "rusaken": {
   "at": 1796706179225,
   "gagal": true
+ },
+ "winch-log-simulator": {
+  "at": 1796709753146,
+  "place": 98572303171584,
+  "kode": 1,
+  "nama": "Winch Log Simulator"
  }
 }

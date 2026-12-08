@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-08T05:02:52.456Z",
+  "updatedAt": "2026-12-08T06:02:24.761Z",
   "counts": {
     "active": 89,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 - Event Ode Elite Cosmetics",
+        "id": "Version 7.3 - Event Ode Elite Cosmetics"
+      },
+      "excerpt": {
+        "en": "★Elite Cosmetics | Mushroom Trails A lively, playful woodland ensemble with a broad hat shaped like a newly sprouted mushroom cap, complete with round spots. The light, layered hem",
+        "id": "★Elite Cosmetics | Mushroom Trails A lively, playful woodland ensemble with a broad hat shaped like a newly sprouted mushroom cap, complete with round spots. The light, layered hem"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/a4ba77f7f13912b528b609b4fa34f46a_6544468651977841394.jpg",
+      "url": "https://www.hoyolab.com/article/47723873",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-08T06:00:02.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -324,22 +340,6 @@
       "url": "https://www.hoyolab.com/article/47665080",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-04T13:30:03.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Winter Funfair Frolic\" Is Coming Soon!",
-        "id": "\"Winter Funfair Frolic\" Is Coming Soon!"
-      },
-      "excerpt": {
-        "en": "The Miliastra Wonderland \"Winter Funfair Frolic\" Event Is Coming Soon~ Starting December 28, complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-them",
-        "id": "The Miliastra Wonderland \"Winter Funfair Frolic\" Event Is Coming Soon~ Starting December 28, complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-them"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d93ffc5ba2b196905ede05ca3190b4a_2928286292361282655.jpg",
-      "url": "https://www.hoyolab.com/article/47665078",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T13:30:01.000Z"
     },
     {
       "game": "zzz",
