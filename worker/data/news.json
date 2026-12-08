@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-08T07:02:53.215Z",
+  "updatedAt": "2026-12-08T08:03:37.188Z",
   "counts": {
     "active": 89,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 - \"Raiment Collection\" Event Elite Cosmetics",
+        "id": "Version 7.3 - \"Raiment Collection\" Event Elite Cosmetics"
+      },
+      "excerpt": {
+        "en": "★Elite Cosmetics | Frostline Carver A sleek, streamlined racing outfit in crisp ice blue and pure white. Its lightweight, close-fitting design and professional windproof goggles gi",
+        "id": "★Elite Cosmetics | Frostline Carver A sleek, streamlined racing outfit in crisp ice blue and pure white. Its lightweight, close-fitting design and professional windproof goggles gi"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/a0287c1981e6d0563c4ce78835c370ad_8873223438428439767.jpg",
+      "url": "https://www.hoyolab.com/article/47724744",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-08T08:00:02.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -324,22 +340,6 @@
       "url": "https://www.hoyolab.com/article/47677688",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-05T04:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Is Coming Soon",
-        "id": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Is Coming Soon"
-      },
-      "excerpt": {
-        "en": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Officially Begin on December 16~ The theme of this creation contest is \"Journey Together,\" with the followin",
-        "id": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Officially Begin on December 16~ The theme of this creation contest is \"Journey Together,\" with the followin"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a725d53003289fbf349ae22a3bf41904_8107160004632057445.jpg",
-      "url": "https://www.hoyolab.com/article/47665232",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T13:35:01.000Z"
     },
     {
       "game": "zzz",
