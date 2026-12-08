@@ -1107,12 +1107,6 @@
   "kode": 5,
   "nama": "Defeat Ragdolls for Powers!"
  },
- "1-avengers-evolution": {
-  "at": 1795525484901,
-  "place": 110268718861848,
-  "kode": 3,
-  "nama": "+1 Avengers Evolution"
- },
  "volleyball-spike-evolved": {
   "at": 1795525484901,
   "place": 73956715002927,
@@ -2023,12 +2017,6 @@
   "kode": 2,
   "nama": "Tree Mansion Tycoon"
  },
- "cosmic-playground": {
-  "at": 1796681013544,
-  "place": 74919033309938,
-  "kode": 1,
-  "nama": "Cosmic Playground"
- },
  "steal-and-build": {
   "at": 1796684581903,
   "place": 139151309871836,
@@ -2046,5 +2034,11 @@
   "place": 76622371397294,
   "kode": 1,
   "nama": "Clean a Junkyard"
+ },
+ "zone-stalker": {
+  "at": 1796698969210,
+  "place": 72072976067143,
+  "kode": 1,
+  "nama": "Zone STALKER"
  }
 }
