@@ -2005,23 +2005,11 @@
   "kode": 11,
   "nama": "Dragon Generations"
  },
- "winch-log-simulator": {
-  "at": 1796627013578,
-  "place": 98572303171584,
-  "kode": 1,
-  "nama": "Winch Log Simulator"
- },
  "clean-a-junkyard": {
   "at": 1796634207198,
   "place": 76622371397294,
   "kode": 1,
   "nama": "Clean a Junkyard"
- },
- "bettereh": {
-  "at": 1796637796649,
-  "place": 106605940421527,
-  "kode": 2,
-  "nama": "BetterEH"
  },
  "mayhem-resistance": {
   "at": 1796648578920,
@@ -2058,5 +2046,11 @@
   "place": 139151309871836,
   "kode": 1,
   "nama": "Steal and Build"
+ },
+ "parasite-simulator": {
+  "at": 1796688196058,
+  "place": 87935648944176,
+  "kode": 2,
+  "nama": "Parasite Simulator"
  }
 }
