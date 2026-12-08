@@ -1107,12 +1107,6 @@
   "kode": 10,
   "nama": "Volleyball: Spike Evolved"
  },
- "brick-a-house": {
-  "at": 1795525484901,
-  "place": 96011561805257,
-  "kode": 3,
-  "nama": "Brick a House"
- },
  "climb-keyboard-dumpling-tower": {
   "at": 1795525484901,
   "place": 131716794339541,
@@ -1999,22 +1993,14 @@
   "kode": 2,
   "nama": "Tree Mansion Tycoon"
  },
- "steal-and-build": {
-  "at": 1796684581903,
-  "place": 139151309871836,
-  "kode": 1,
-  "nama": "Steal and Build"
- },
  "sell-moo-ping": {
   "at": 1796691828986,
   "place": 131921813450863,
   "kode": 5,
   "nama": "Sell Moo Ping"
  },
- "clean-a-junkyard": {
-  "at": 1796695369637,
-  "place": 76622371397294,
-  "kode": 1,
-  "nama": "Clean a Junkyard"
+ "rusaken": {
+  "at": 1796706179225,
+  "gagal": true
  }
 }
