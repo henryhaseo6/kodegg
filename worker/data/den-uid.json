@@ -1113,30 +1113,6 @@
   "kode": 3,
   "nama": "Uma Farm"
  },
- "snack-defense": {
-  "at": 1795568606030,
-  "place": 99714898369873,
-  "kode": 6,
-  "nama": "SNACK Defense!"
- },
- "throw-lucky-block-for-animals": {
-  "at": 1795568606030,
-  "place": 113644559335415,
-  "kode": 4,
-  "nama": "Throw Lucky Block For Animals"
- },
- "break-and-steal": {
-  "at": 1795568606030,
-  "place": 125730095621404,
-  "kode": 1,
-  "nama": "Break and Steal"
- },
- "skibidi-astro-tower-defense": {
-  "at": 1795568606030,
-  "place": 134030636172931,
-  "kode": 3,
-  "nama": "Skibidi Astro Tower Defense"
- },
  "rule-the-globe": {
   "at": 1795611872602,
   "place": 127135425701849,
@@ -2034,5 +2010,21 @@
   "place": 75205943460003,
   "kode": 2,
   "nama": "Aero"
+ },
+ "tale-of-cultivation": {
+  "at": 1796734991728,
+  "gagal": true
+ },
+ "engineered": {
+  "at": 1796734991728,
+  "place": 112465154947608,
+  "kode": 6,
+  "nama": "Engineered"
+ },
+ "zone-stalker": {
+  "at": 1796734991728,
+  "place": 72072976067143,
+  "kode": 1,
+  "nama": "Zone STALKER"
  }
 }
