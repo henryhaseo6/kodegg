@@ -1295,12 +1295,6 @@
   "kode": 1,
   "nama": "OverDrive"
  },
- "steel-zone": {
-  "at": 1795802555807,
-  "place": 18708308607,
-  "kode": 1,
-  "nama": "Steel Zone"
- },
  "homeless-simulator": {
   "at": 1795802555807,
   "place": 118697556586883,
@@ -1984,5 +1978,11 @@
   "place": 124965214217779,
   "kode": 4,
   "nama": "Kawaii Claw Machine Arcade"
+ },
+ "aero": {
+  "at": 1796720613235,
+  "place": 75205943460003,
+  "kode": 2,
+  "nama": "Aero"
  }
 }
