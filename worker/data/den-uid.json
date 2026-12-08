@@ -1107,12 +1107,6 @@
   "kode": 5,
   "nama": "Bobby's Daycare"
  },
- "uma-farm": {
-  "at": 1795568606030,
-  "place": 130440140104021,
-  "kode": 3,
-  "nama": "Uma Farm"
- },
  "rule-the-globe": {
   "at": 1795611872602,
   "place": 127135425701849,
@@ -2026,5 +2020,11 @@
   "place": 72072976067143,
   "kode": 1,
   "nama": "Zone STALKER"
+ },
+ "mayhem-resistance": {
+  "at": 1796738568752,
+  "place": 75806098597469,
+  "kode": 3,
+  "nama": "Mayhem: Resistance"
  }
 }
