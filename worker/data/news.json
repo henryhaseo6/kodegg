@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-08T09:03:22.298Z",
+  "updatedAt": "2026-12-08T10:02:09.875Z",
   "counts": {
     "active": 89,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 \"The World She Loves\" New Artifact Overview",
+        "id": "Penjelasan Artefak Baru Versi 7.3 \"Dunia yang Ia Cintai\""
+      },
+      "excerpt": {
+        "en": "Hello, Traveler~! Today, Paimon wants to introduce you to the brand-new artifact sets that will be appearing in Version 7.3! Come on, let's take a look~",
+        "id": "Halo Traveler semua~ Hari ini Paimon mau kenalkan set Artefak baru yang akan hadir di Versi 7.3. Ayo kita lihat bersama~"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/89f1fc6aa5b4af9b2390e34f3564408c_4566127484943687701.jpg",
+      "url": "https://www.hoyolab.com/article/47725768",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-08T10:00:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -324,22 +340,6 @@
       "url": "https://www.hoyolab.com/article/47677689",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-05T04:00:07.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades",
-        "id": "Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades"
-      },
-      "excerpt": {
-        "en": "Genshin Impact Version 7.3 Coming Soon ✨ Let's take a look at the new creation features and optimizations the latest version brings to our talented Craftspeople!",
-        "id": "Genshin Impact Version 7.3 Coming Soon ✨ Let's take a look at the new creation features and optimizations the latest version brings to our talented Craftspeople!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ae21341c05c1ffb06a579631d9b5263_8118542734535178866.jpg",
-      "url": "https://www.hoyolab.com/article/47677688",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-05T04:00:05.000Z"
     },
     {
       "game": "zzz",
