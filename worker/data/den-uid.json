@@ -1043,12 +1043,6 @@
   "kode": 9,
   "nama": "+1 Jutsu Evolution"
  },
- "tiny-skies": {
-  "at": 1795525484901,
-  "place": 111410533261470,
-  "kode": 2,
-  "nama": "Tiny Skies"
- },
  "bad-ragdoll-city": {
   "at": 1795525484901,
   "gagal": true
@@ -2034,5 +2028,11 @@
  "street-to-pro-soccer-career": {
   "at": 1796727758847,
   "gagal": true
+ },
+ "aero": {
+  "at": 1796731393380,
+  "place": 75205943460003,
+  "kode": 2,
+  "nama": "Aero"
  }
 }
