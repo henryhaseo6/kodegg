@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-08T06:02:24.761Z",
+  "updatedAt": "2026-12-08T07:02:53.215Z",
   "counts": {
     "active": 89,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 - Standard Ode Elite Cosmetics",
+        "id": "Version 7.3 - Standard Ode Elite Cosmetics"
+      },
+      "excerpt": {
+        "en": "★Elite Cosmetics | Orange Pop A bright, lively ensemble full of youthful energy, pairing fresh green with sunny orange-yellow tones. Light and easy to wear, it is adorned with plum",
+        "id": "★Elite Cosmetics | Orange Pop A bright, lively ensemble full of youthful energy, pairing fresh green with sunny orange-yellow tones. Light and easy to wear, it is adorned with plum"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/a06513fb8e822203253af55ebcd4cbde_5925563952931482942.jpg",
+      "url": "https://www.hoyolab.com/article/47724315",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-08T07:00:05.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -324,22 +340,6 @@
       "url": "https://www.hoyolab.com/article/47665232",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-04T13:35:01.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 Event Calendar",
-        "id": "Kalender Event Versi 7.3"
-      },
-      "excerpt": {
-        "en": "Click the image to check out version benefits in real time",
-        "id": "Tekan untuk melihat gambar dan hadiah versi terbaru secara real-time"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/990d014ffc73d0ac2e206070ab37bfc3_5453680942087247774.jpg",
-      "url": "https://www.hoyolab.com/article/47665080",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T13:30:03.000Z"
     },
     {
       "game": "zzz",
