@@ -1921,10 +1921,6 @@
   "kode": 2,
   "nama": "Tree Mansion Tycoon"
  },
- "rusaken": {
-  "at": 1796706179225,
-  "gagal": true
- },
  "winch-log-simulator": {
   "at": 1796709753146,
   "place": 98572303171584,
@@ -1990,5 +1986,11 @@
  "tale-of-cultivation": {
   "at": 1796734991728,
   "gagal": true
+ },
+ "mayhem-resistance": {
+  "at": 1796767393174,
+  "place": 75806098597469,
+  "kode": 3,
+  "nama": "Mayhem: Resistance"
  }
 }
