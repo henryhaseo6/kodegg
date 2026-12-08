@@ -584,9 +584,9 @@
   "nama": "Deagle Arena"
  },
  "anime-dice": {
-  "at": 1794103307340,
+  "at": 1796695369637,
   "place": 113290951185459,
-  "kode": 25,
+  "kode": 29,
   "nama": "Anime Dice"
  },
  "deep-fishing": {
@@ -638,7 +638,7 @@
   "nama": "Drill to Earth's Core"
  },
  "survive-a-million-monkeys": {
-  "at": 1794103307340,
+  "at": 1796695369637,
   "place": 99409088950210,
   "kode": 9,
   "nama": "Survive a Million Monkeys"
@@ -1076,12 +1076,6 @@
   "place": 136585124998723,
   "kode": 6,
   "nama": "+1 Shadow Army"
- },
- "drink-the-ocean": {
-  "at": 1795525484901,
-  "place": 78209250473851,
-  "kode": 1,
-  "nama": "Drink the Ocean"
  },
  "sword-realms-simulator": {
   "at": 1795525484901,
@@ -2046,5 +2040,11 @@
   "place": 131921813450863,
   "kode": 5,
   "nama": "Sell Moo Ping"
+ },
+ "clean-a-junkyard": {
+  "at": 1796695369637,
+  "place": 76622371397294,
+  "kode": 1,
+  "nama": "Clean a Junkyard"
  }
 }
