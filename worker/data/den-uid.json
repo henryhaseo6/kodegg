@@ -1979,12 +1979,6 @@
   "kode": 4,
   "nama": "Kawaii Claw Machine Arcade"
  },
- "aero": {
-  "at": 1796720613235,
-  "place": 75205943460003,
-  "kode": 2,
-  "nama": "Aero"
- },
  "open-a-kpop-album": {
   "at": 1796724137697,
   "place": 109452883596425,
@@ -2032,5 +2026,13 @@
   "place": 106605940421527,
   "kode": 2,
   "nama": "BetterEH"
+ },
+ "build-an-ai": {
+  "at": 1796727758847,
+  "gagal": true
+ },
+ "street-to-pro-soccer-career": {
+  "at": 1796727758847,
+  "gagal": true
  }
 }
