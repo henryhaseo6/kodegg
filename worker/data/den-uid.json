@@ -1951,12 +1951,6 @@
   "kode": 7,
   "nama": "The Pran"
  },
- "steel-zone": {
-  "at": 1796724137697,
-  "place": 18708308607,
-  "kode": 1,
-  "nama": "Steel Zone"
- },
  "build-an-ai": {
   "at": 1796727758847,
   "gagal": true
@@ -1984,11 +1978,5 @@
   "place": 98572303171584,
   "kode": 2,
   "nama": "Winch Log Simulator"
- },
- "aero": {
-  "at": 1796803367527,
-  "place": 75205943460003,
-  "kode": 2,
-  "nama": "Aero"
  }
 }
