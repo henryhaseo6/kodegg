@@ -226,9 +226,9 @@
   "gagal": true
  },
  "chicken-farm": {
-  "at": 1794236539267,
+  "at": 1796828623655,
   "place": 137233438285284,
-  "kode": 12,
+  "kode": 15,
   "nama": "Chicken Farm"
  },
  "ghost-driver": {
@@ -2003,6 +2003,52 @@
  },
  "jupiter-incident-2011": {
   "at": 1796824990155,
+  "gagal": true
+ },
+ "dont-steal-my-eggs": {
+  "at": 1796828623655,
+  "place": 135675416428111,
+  "kode": 4,
+  "nama": "Don't Steal My Eggs!"
+ },
+ "ultimate-draft": {
+  "at": 1796828623655,
+  "place": 104814069685531,
+  "kode": 2,
+  "nama": "Ultimate Draft"
+ },
+ "property-tycoon": {
+  "at": 1796828623655,
+  "place": 129403755544051,
+  "kode": 1,
+  "nama": "Property Tycoon"
+ },
+ "guess-flag-or-slap": {
+  "at": 1796828623655,
+  "place": 132984977120899,
+  "kode": 1,
+  "nama": "Guess Flag or SLAP"
+ },
+ "perfect-driveway": {
+  "at": 1796828623655,
+  "place": 127369006718953,
+  "kode": 4,
+  "nama": "Perfect Driveway"
+ },
+ "bike-engine": {
+  "at": 1796828623655,
+  "place": 127201779012941,
+  "kode": 1,
+  "nama": "Bike Engine"
+ },
+ "drag-an-egg": {
+  "at": 1796828623655,
+  "place": 129522611302751,
+  "kode": 3,
+  "nama": "Drag An Egg"
+ },
+ "fbi-raid-defense": {
+  "at": 1796828623655,
   "gagal": true
  }
 }
