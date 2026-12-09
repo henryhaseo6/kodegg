@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T04:03:27.791Z",
+  "updatedAt": "2026-12-09T05:02:36.024Z",
   "counts": {
-    "active": 88,
+    "active": 86,
     "archived": 200
   },
   "articles": [
@@ -1380,7 +1380,9 @@
       "url": "https://www.hoyolab.com/article/47375599",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-09T05:15:07.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -1395,7 +1397,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/07/89c496cdc2477fd388495d91a34493a0_6699095977596567875.png",
       "url": "https://www.hoyolab.com/article/47375521",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-09T05:00:07.000Z"
+      "publishedAt": "2026-11-09T05:00:07.000Z",
+      "archivedAt": "2026-12-09T05:02:36.024Z"
     },
     {
       "game": "wuwa",
@@ -1411,10 +1414,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/2zvhls3odz3hiiw8av-1794196911333.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5741",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-09T04:04:50.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-09T04:04:50.000Z",
+      "archivedAt": "2026-12-09T05:02:36.024Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4780,40 +4782,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-06T03:00:05.000Z",
       "archivedAt": "2026-08-05T03:01:12.167Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Profile Reveal | Voices of Azure Plume - Yangyang: Xuanling",
-        "id": "Profile Reveal | Voices of Azure Plume - Yangyang: Xuanling"
-      },
-      "excerpt": {
-        "en": "Loading Data>>> ✦Yangyang: Xuanling✦ Born the second daughter of a renowned musical family in Mingting, she is gentle yet strong, pure of heart and romantic, a lady who draws her s",
-        "id": "Loading Data>>> ✦Yangyang: Xuanling✦ Born the second daughter of a renowned musical family in Mingting, she is gentle yet strong, pure of heart and romantic, a lady who draws her s"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783180800000/3mqqoqnno90hzx0ft5-1783235312259.png",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5007",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-05T07:19:16.000Z",
-      "archivedAt": "2026-08-04T08:00:35.461Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Version 4.4 Store Update",
-        "id": "Baru di Toko Versi 4.4"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers! In Version 4.4, Sparxie's brand-new Outfit \"Candy-Coated Waves\" will be available in the in-game Store! Super value bundles will also be available for a limite",
-        "id": "Halo, Trailblazer! Di Versi 4.4, toko dalam game akan menambahkan Kostum baru Sparxie \"Candy-Coated Waves\"! Bundle promo juga akan tersedia untuk waktu terbatas! Toko Penukaran \"Ka"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/03/9d489677dbda433a3fb707624960c6b3_7759140323846393547.png",
-      "url": "https://www.hoyolab.com/article/45712451",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-03T13:05:06.000Z",
-      "archivedAt": "2026-08-02T14:02:24.893Z"
     }
   ]
 }
