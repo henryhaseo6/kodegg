@@ -1,34 +1,10 @@
 {
-  "updatedAt": "2026-12-09T15:03:32.265Z",
+  "updatedAt": "2026-12-09T16:03:27.092Z",
   "counts": {
-    "active": 54,
+    "active": 53,
     "archived": 200
   },
   "events": [
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Void Hunter & Enchainer Agent Sunbringer Release Celebration",
-        "id": "Event Perilisan Void Hunter & Agen \"Sunbringer\""
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Calm and Disciplined Eldreda Cheerful and Lively Lindverne Clever and Composed Dracaene They, who shoulder the heavy burden of the Roscaelifer, have to take a break occasionally, even if they're busy! Proxies, why not kick back and relax wi",
-        "id": "Eldreda yang tenang dan disiplin Lindverne yang ceria dan penuh semangat Dracaene yang cerdas dan tenang Bagi mereka yang mengemban tanggung jawab besar Roscaelifer... Di sela-sela kesibukan, juga harus sempatkan untuk istirahat, ya! Proxy,"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a59ee9d8c060be3b11dfb00d4fece187_5213889701155924097.jpg",
-      "startsAt": "2026-12-03T04:00:00.000Z",
-      "endsAt": "2026-12-09T15:59:59.000Z",
-      "postedAt": "2026-12-03T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47643023"
-    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -1417,6 +1393,31 @@
     }
   ],
   "archive": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Void Hunter & Enchainer Agent Sunbringer Release Celebration",
+        "id": "Event Perilisan Void Hunter & Agen \"Sunbringer\""
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Calm and Disciplined Eldreda Cheerful and Lively Lindverne Clever and Composed Dracaene They, who shoulder the heavy burden of the Roscaelifer, have to take a break occasionally, even if they're busy! Proxies, why not kick back and relax wi",
+        "id": "Eldreda yang tenang dan disiplin Lindverne yang ceria dan penuh semangat Dracaene yang cerdas dan tenang Bagi mereka yang mengemban tanggung jawab besar Roscaelifer... Di sela-sela kesibukan, juga harus sempatkan untuk istirahat, ya! Proxy,"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a59ee9d8c060be3b11dfb00d4fece187_5213889701155924097.jpg",
+      "startsAt": "2026-12-03T04:00:00.000Z",
+      "endsAt": "2026-12-09T15:59:59.000Z",
+      "postedAt": "2026-12-03T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47643023",
+      "archivedAt": "2026-12-09T16:03:27.092Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -6616,34 +6617,6 @@
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/45889420",
       "archivedAt": "2026-07-23T16:00:55.288Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "type": "event",
-      "typeName": "Notices",
-      "title": {
-        "en": "Planarcadia Brand-New OST \"Let There Be Laughter (Part 2)\" Now Online",
-        "id": "OST Baru Planarcadia \"Let There Be Laughter (Bagian 2)\" Resmi Dirilis"
-      },
-      "subtitle": {
-        "en": "Planarcadia Brand-New OST \"Let There Be Laughter (Part 2)\" Now Online",
-        "id": "OST Baru Planarcadia \"Let There Be Laughter (Bagian 2)\" Resmi Dirilis"
-      },
-      "desc": {
-        "en": "Hello, Trailblazers! The brand-new Planarcadia music album \"Let There Be Laughter (Part 2)\" is now officially online. The album includes 62 original tracks created by the HOYO-MiX music team for Honkai: Star Rail. Please give it a listen! Check it out",
-        "id": "Halo, Trailblazer: Album musik baru Planarcadia \"Let There Be Laughter (Bagian 2)\" sudah resmi dirilis. Di dalam album ini terdapat 62 soundtrack asli yang dibuat oleh tim musik HOYO-MiX untuk \"Honkai: Star Rail\". Kami mengundang semua Trailblazer untuk mendengar dan menikmatinya! Dengarkan Lagu"
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/07/ec680ef08ff0f7aa7a217832fac45c3b_7385073622906864184_transformed.jpg",
-      "startsAt": "2026-07-15T16:00:00.000Z",
-      "endsAt": "2026-07-22T03:00:00.000Z",
-      "postedAt": "2026-07-15T16:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://hsr.hoyoverse.com/en/news",
-      "archivedAt": "2026-07-22T04:00:33.525Z"
     }
   ]
 }
