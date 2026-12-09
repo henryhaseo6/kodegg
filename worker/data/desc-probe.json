@@ -3316,7 +3316,7 @@
   "laser": {
    "tulis": "laser",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-15",
+   "terakhir": "2026-12-09",
    "awal": true
   },
   "drones": {
@@ -20837,7 +20837,7 @@
   "metal": {
    "tulis": "Metal",
    "pertama": 1787414598237,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-09"
   },
   "omega": {
    "tulis": "Omega",
@@ -21333,6 +21333,16 @@
   "cheetah": {
    "tulis": "Cheetah",
    "pertama": 1796429238384,
+   "terakhir": "2026-12-09"
+  },
+  "rifts": {
+   "tulis": "rifts",
+   "pertama": 1796836078915,
+   "terakhir": "2026-12-09"
+  },
+  "armored": {
+   "tulis": "Armored",
+   "pertama": 1796836078915,
    "terakhir": "2026-12-09"
   }
  },
@@ -75632,7 +75642,7 @@
   "missile": {
    "tulis": "missile",
    "pertama": 1788329068099,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-09"
   },
   "heal": {
    "tulis": "heal",
@@ -81224,7 +81234,7 @@
   "missile": {
    "tulis": "Missile",
    "pertama": 1790262304818,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-09"
   },
   "fists": {
    "tulis": "Fists",
@@ -82218,7 +82228,7 @@
   "laser": {
    "tulis": "laser",
    "pertama": 1790604330175,
-   "terakhir": "2026-11-15"
+   "terakhir": "2026-12-09"
   },
   "defenders": {
    "tulis": "defenders",
@@ -86817,7 +86827,7 @@
   "missile": {
    "tulis": "missile",
    "pertama": 1792170320169,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-09"
   },
   "airstrike": {
    "tulis": "airstrike",
@@ -87772,7 +87782,7 @@
   "laser": {
    "tulis": "laser",
    "pertama": 1792591541968,
-   "terakhir": "2026-11-15"
+   "terakhir": "2026-12-09"
   },
   "engraving": {
    "tulis": "engraving",
