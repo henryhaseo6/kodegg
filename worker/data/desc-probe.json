@@ -47469,7 +47469,7 @@
   "robbery": {
    "tulis": "robbery",
    "pertama": 1786820820432,
-   "terakhir": "2026-09-05"
+   "terakhir": "2026-12-09"
   },
   "transformers": {
    "tulis": "transformers",
@@ -47569,6 +47569,11 @@
   "lockers": {
    "tulis": "Lockers",
    "pertama": 1794074760685,
+   "terakhir": "2026-12-09"
+  },
+  "heli": {
+   "tulis": "heli",
+   "pertama": 1796843243146,
    "terakhir": "2026-12-09"
   }
  },
