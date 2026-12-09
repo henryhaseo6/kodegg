@@ -1965,12 +1965,6 @@
   "at": 1796727758847,
   "gagal": true
  },
- "aero": {
-  "at": 1796731393380,
-  "place": 75205943460003,
-  "kode": 2,
-  "nama": "Aero"
- },
  "tale-of-cultivation": {
   "at": 1796734991728,
   "gagal": true
@@ -1979,14 +1973,16 @@
   "at": 1796785394249,
   "gagal": true
  },
- "steal-a": {
-  "at": 1796796198515,
-  "gagal": true
- },
  "kawaii-claw-machine-arcade": {
   "at": 1796796198515,
   "place": 124965214217779,
   "kode": 4,
   "nama": "Kawaii Claw Machine Arcade"
+ },
+ "winch-log-simulator": {
+  "at": 1796799794696,
+  "place": 98572303171584,
+  "kode": 2,
+  "nama": "Winch Log Simulator"
  }
 }
