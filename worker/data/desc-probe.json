@@ -88611,7 +88611,7 @@
   "update2": {
    "tulis": "Update2",
    "pertama": 1792721053819,
-   "terakhir": "2026-10-30",
+   "terakhir": "2026-12-09",
    "sudahPunya": true
   },
   "sadness": {
@@ -88751,32 +88751,32 @@
   "rochess": {
    "tulis": "RoChess",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "rated": {
    "tulis": "rated",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "chess": {
    "tulis": "chess",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "review": {
    "tulis": "Review",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "accuracy": {
    "tulis": "accuracy",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "scores": {
    "tulis": "scores",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "brilliant": {
    "tulis": "brilliant",
@@ -88786,12 +88786,12 @@
   "blunders": {
    "tulis": "blunders",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "analysis": {
    "tulis": "Analysis",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "bots": {
    "tulis": "bots",
@@ -88811,27 +88811,27 @@
   "openings": {
    "tulis": "openings",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "recognised": {
    "tulis": "recognised",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "blitz": {
    "tulis": "Blitz",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "rapid": {
    "tulis": "Rapid",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   },
   "excellent": {
    "tulis": "excellent",
    "pertama": 1794593124742,
-   "terakhir": "2026-12-08"
+   "terakhir": "2026-12-09"
   }
  },
  "cameraman-tower-defense": {
@@ -91183,6 +91183,12 @@
    "tulis": "2000LIKES",
    "pertama": 1793491505194,
    "terakhir": "2026-12-09"
+  },
+  "update2": {
+   "tulis": "UPDATE2",
+   "pertama": 1796785623347,
+   "terakhir": "2026-12-09",
+   "sudahPunya": true
   }
  },
  "1-slinky-escape": {
@@ -96551,6 +96557,12 @@
    "tulis": "SOLSTICE",
    "pertama": 1796501195534,
    "terakhir": "2026-12-09"
+  },
+  "update2": {
+   "tulis": "UPDATE2",
+   "pertama": 1796785623347,
+   "terakhir": "2026-12-09",
+   "sudahPunya": true
   }
  },
  "glorybound": {
@@ -105171,6 +105183,11 @@
   "conveyer": {
    "tulis": "Conveyer",
    "pertama": 1795525716076,
+   "terakhir": "2026-12-09"
+  },
+  "kingdom": {
+   "tulis": "KINGDOM",
+   "pertama": 1796785623347,
    "terakhir": "2026-12-09"
   }
  },

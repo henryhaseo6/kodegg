@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-09T02:02:33.586Z",
+  "updatedAt": "2026-12-09T03:03:00.770Z",
   "counts": {
     "active": 88,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "Vita | AstralOp Profile",
+        "id": "Vita | Arsip AstralOp"
+      },
+      "excerpt": {
+        "en": "Three reasons it's Vi's favorite outfit: \"It made my debut all the more wonderful.\" \"It shows just how sweet, cute, and kind I am.\" \"It blessed me with the chance to meet my friend",
+        "id": "Tiga alasan terpilih sebagai \"Outfit Favorit Vi\": \"Menciptakan penampilan perdana yang sangat indah.\" \"Menunjukkan sisi manis, imut, dan kebaikan hati Vi.\" \"Membawa keberuntungan b"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/07/33657960fb9e6ef757de86983f1c3ddd_8562027536005990002.jpg",
+      "url": "https://www.hoyolab.com/article/47733529",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-09T03:00:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -1396,7 +1412,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5741",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-09T04:04:50.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1411,10 +1429,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/mvkmqrg8i8bwki9vhw-1794221630174.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5737",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-09T02:42:22.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-09T02:42:22.000Z",
+      "archivedAt": "2026-12-09T03:03:00.770Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4797,23 +4814,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-03T13:05:06.000Z",
       "archivedAt": "2026-08-02T14:02:24.893Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Fate[UBW] Collaboration Warp Details",
-        "id": "Penjelasan Warp Kolaborasi Fate[UBW]"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers! Characters Rin Tohsaka and Gilgamesh, as well as Light Cones Flickering Stars and I Am As You Behold, will be added to the Fate[UBW] Collaboration Warp, and wi",
-        "id": "Halo, Trailblazer! Karakter \"Rin Tohsaka\" dan \"Gilgamesh\" serta Light Cone \"Flickering Stars\" dan \"I Am As You Behold\" akan ditambahkan ke dalam Warp Kolaborasi Fate[UBW], dan akan"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/03/2a1565ca466fadf7f61988700dd56c7e_3520316978314166816.png",
-      "url": "https://www.hoyolab.com/article/45712242",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-03T12:55:05.000Z",
-      "archivedAt": "2026-08-02T13:01:18.477Z"
     }
   ]
 }
