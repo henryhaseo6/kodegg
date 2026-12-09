@@ -1483,12 +1483,6 @@
   "at": 1796472184718,
   "gagal": true
  },
- "dont-steal-my-eggs": {
-  "at": 1796526262963,
-  "place": 135675416428111,
-  "kode": 4,
-  "nama": "Don't Steal My Eggs!"
- },
  "signal-siege-defense": {
   "at": 1796533392897,
   "place": 95319990469797,
@@ -1990,5 +1984,25 @@
   "place": 72072976067143,
   "kode": 1,
   "nama": "Zone STALKER"
+ },
+ "realistic-plane-crashing": {
+  "at": 1796824990155,
+  "gagal": true
+ },
+ "ability-ragdoll-testground": {
+  "at": 1796824990155,
+  "gagal": true
+ },
+ "basketball-duels": {
+  "at": 1796824990155,
+  "gagal": true
+ },
+ "roll-army-to-fight": {
+  "at": 1796824990155,
+  "gagal": true
+ },
+ "jupiter-incident-2011": {
+  "at": 1796824990155,
+  "gagal": true
  }
 }
