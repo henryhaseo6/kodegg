@@ -1107,12 +1107,6 @@
   "kode": 5,
   "nama": "Bobby's Daycare"
  },
- "rule-the-globe": {
-  "at": 1795611872602,
-  "place": 127135425701849,
-  "kode": 1,
-  "nama": "Rule The Globe"
- },
  "roll-your-heroes": {
   "at": 1795611872602,
   "place": 116401445503772,
@@ -1957,12 +1951,6 @@
   "at": 1796734991728,
   "gagal": true
  },
- "kawaii-claw-machine-arcade": {
-  "at": 1796796198515,
-  "place": 124965214217779,
-  "kode": 4,
-  "nama": "Kawaii Claw Machine Arcade"
- },
  "winch-log-simulator": {
   "at": 1796799794696,
   "place": 98572303171584,
@@ -1979,12 +1967,6 @@
   "kode": 1,
   "nama": "Steel Zone"
  },
- "bettereh": {
-  "at": 1796810599191,
-  "place": 106605940421527,
-  "kode": 2,
-  "nama": "BetterEH"
- },
  "build-a-bank": {
   "at": 1796814176455,
   "gagal": true
@@ -1992,5 +1974,11 @@
  "anime-warlords-simulator": {
   "at": 1796814176455,
   "gagal": true
+ },
+ "aero": {
+  "at": 1796817825642,
+  "place": 75205943460003,
+  "kode": 2,
+  "nama": "Aero"
  }
 }
