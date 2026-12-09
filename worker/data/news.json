@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T00:03:26.280Z",
+  "updatedAt": "2026-12-09T01:02:31.671Z",
   "counts": {
-    "active": 89,
+    "active": 88,
     "archived": 200
   },
   "articles": [
@@ -1412,7 +1412,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5737",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-09T02:42:22.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1427,10 +1429,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/dsy7c7ud461r2i5mm4-1794197446515.png",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-09T00:55:58.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-09T00:55:58.000Z",
+      "archivedAt": "2026-12-09T01:02:31.671Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -4813,23 +4814,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-03T12:55:05.000Z",
       "archivedAt": "2026-08-02T13:01:18.477Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "New Region Preview II | Mengzhou: Land of Xuanfang is coming soon! Get a first look at its quests and monsters!",
-        "id": "New Region Preview II | Mengzhou: Land of Xuanfang is coming soon! Get a first look at its quests and monsters!"
-      },
-      "excerpt": {
-        "en": "New Region Preview II | Mengzhou: Land of Xuanfang is coming soon! Get a first look at its quests and monsters!",
-        "id": "New Region Preview II | Mengzhou: Land of Xuanfang is coming soon! Get a first look at its quests and monsters!"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783008000000/jx8fa1vt28t27jdzos-1783061691333.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/4985",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-03T06:54:03.000Z",
-      "archivedAt": "2026-08-02T07:01:56.759Z"
     }
   ]
 }
