@@ -1125,12 +1125,6 @@
   "kode": 2,
   "nama": "Realistic Ragdoll MMA"
  },
- "shake-bottles-for-animals": {
-  "at": 1795611872602,
-  "place": 77457624242137,
-  "kode": 5,
-  "nama": "Shake Bottles For Animals"
- },
  "1-stickman-evolution": {
   "at": 1795698905854,
   "place": 74839641911648,
@@ -1963,10 +1957,6 @@
   "at": 1796734991728,
   "gagal": true
  },
- "rusaken": {
-  "at": 1796785394249,
-  "gagal": true
- },
  "kawaii-claw-machine-arcade": {
   "at": 1796796198515,
   "place": 124965214217779,
@@ -1994,5 +1984,13 @@
   "place": 106605940421527,
   "kode": 2,
   "nama": "BetterEH"
+ },
+ "build-a-bank": {
+  "at": 1796814176455,
+  "gagal": true
+ },
+ "anime-warlords-simulator": {
+  "at": 1796814176455,
+  "gagal": true
  }
 }
