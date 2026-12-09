@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-09T03:03:00.770Z",
+  "updatedAt": "2026-12-09T04:03:27.791Z",
   "counts": {
     "active": 88,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Character Teaser - \"Danica: Sea of Ice and Steel\" | Genshin Impact",
+        "id": "Kisah Karakter: \"Danica — Lautan Es dan Besi\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "In the brief span of our lives, we humans overcome our fears, our doubts, and our sense of insignificance to find our footing in this world. Then, with our eyes fixed on distant dr",
+        "id": "Dalam hidup yang singkat ini, kita berusaha melampaui ketakutan, keraguan, dan ketidakberdayaan untuk menemukan pijakan yang kokoh di dunia ini. Lalu sambil menatap teguh ke mimpi "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/09/0/e7f5a8b81fbd7dd9b1804dd91caa9a53_5531538249949504341.jpeg",
+      "url": "https://www.hoyolab.com/article/47733884",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-09T04:00:06.000Z"
+    },
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -324,22 +340,6 @@
       "url": "https://www.hoyolab.com/article/47683514",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-05T11:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Her Chains, Her Love — Anecdotes of Anastasya",
-        "id": "Belenggu & Cinta Kasih Miliknya - Anekdot Anastasya"
-      },
-      "excerpt": {
-        "en": "Some say every bitter, frozen corner of Snezhnaya is reflected in the Tsaritsa's eyes... She must always make the right choice, even if it makes her seem cold, even harsh. Yet thos",
-        "id": "Ada yang mengatakan, mata Tsaritsa memantulkan setiap jengkal tanah Snezhnaya yang dingin dan keras... Ia harus membuat keputusan yang paling tepat, meskipun tampak kejam dan dingi"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg",
-      "url": "https://www.hoyolab.com/article/47682678",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-05T10:00:04.000Z"
     },
     {
       "game": "zzz",
