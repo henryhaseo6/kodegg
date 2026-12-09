@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T09:03:33.275Z",
+  "updatedAt": "2026-12-09T10:03:08.774Z",
   "counts": {
-    "active": 83,
+    "active": 82,
     "archived": 200
   },
   "articles": [
@@ -1316,7 +1316,9 @@
       "url": "https://www.hoyolab.com/article/47385253",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-10T03:00:06.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1331,10 +1333,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/0tcfl26uutu87ic3ii-1794217188451.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5754",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-09T09:49:24.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-09T09:49:24.000Z",
+      "archivedAt": "2026-12-09T10:03:08.774Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -4717,23 +4718,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-08T12:50:24.000Z",
       "archivedAt": "2026-08-07T13:01:29.196Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Wuthering Waves Update Content | Version 3.5 \"Blade of Past Resounds, Lingering Dream Hymns\" Planned for Release on July 10 (UTC+8)",
-        "id": "Wuthering Waves Update Content | Version 3.5 \"Blade of Past Resounds, Lingering Dream Hymns\" Planned for Release on July 10 (UTC+8)"
-      },
-      "excerpt": {
-        "en": "Here's the event calendar for Version 3.5. Check it out for a quick overview of the event schedule! Full details about the update content can be viewed on our official website be s",
-        "id": "Here's the event calendar for Version 3.5. Check it out for a quick overview of the event schedule! Full details about the update content can be viewed on our official website be s"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783440000000/qj6odi3o309h7ul961-1783477712914.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5023",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-08T02:30:14.000Z",
-      "archivedAt": "2026-08-07T03:01:05.458Z"
     }
   ]
 }
