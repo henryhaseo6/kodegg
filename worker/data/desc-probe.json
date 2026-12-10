@@ -31300,6 +31300,16 @@
    "tulis": "Calendar",
    "pertama": 1795093674201,
    "terakhir": "2026-11-29"
+  },
+  "buff": {
+   "tulis": "Buff",
+   "pertama": 1796918798962,
+   "terakhir": "2026-12-10"
+  },
+  "gymxmas": {
+   "tulis": "GYMXMAS",
+   "pertama": 1796918798962,
+   "terakhir": "2026-12-10"
   }
  },
  "tower-defense-x": {
@@ -35860,6 +35870,11 @@
   "phase": {
    "tulis": "Phase",
    "pertama": 1794675930823,
+   "terakhir": "2026-12-10"
+  },
+  "reworked": {
+   "tulis": "Reworked",
+   "pertama": 1796918798962,
    "terakhir": "2026-12-10"
   }
  },
@@ -69150,6 +69165,11 @@
    "tulis": "Statuses",
    "pertama": 1792159515055,
    "terakhir": "2026-12-10"
+  },
+  "reworked": {
+   "tulis": "Reworked",
+   "pertama": 1796918798962,
+   "terakhir": "2026-12-10"
   }
  },
  "anime-jackpot": {
@@ -69527,7 +69547,7 @@
   "reworked": {
    "tulis": "reworked",
    "pertama": 1786935973394,
-   "terakhir": "2026-08-29"
+   "terakhir": "2026-12-10"
   },
   "puzzles": {
    "tulis": "puzzles",
