@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-10T03:03:49.326Z",
+  "updatedAt": "2026-12-10T04:03:24.041Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time",
+        "id": "Event \"Alam Keanehan\": Hadiah Ganda Cavern Relic untuk Waktu Terbatas"
+      },
+      "excerpt": {
+        "en": "▌Event Period 2026/12/11 04:00 (server time) - 2026/12/23 03:59 (UTC+8) ▌Participation Requirement Unlock Cavern of Corrosion: Path of Drifting ▌Event Details During the Realm of t",
+        "id": "▌Waktu Event 2026/12/11 04:00 (waktu server) - 2026/12/23 03:59 (UTC+8) ▌Syarat Partisipasi Buka \"Cavern of Corrosion: Path of Drifting\" ▌Penjelasan Event Selama event \"Alam Keaneh"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/a49d2403b3070c20a0ef7272ae4fa5b5_179144323964811515.png",
+      "url": "https://www.hoyolab.com/article/47743977",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-10T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Character Teaser - \"Anastasya: A Night of Peaceful Slumber\" | Genshin Impact",
+        "id": "Kisah Karakter: \"Anastasya — Malam yang Tenang\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "Like ice that has yet to thaw, the polar night catches the light of a distant dawn. And for those wandering through bitter cold and hatred, it brings a single night of peaceful slu",
+        "id": "Malam abadi bagai es yang belum mencair, memantulkan cahaya fajar di kejauhan. Bagi mereka yang hidup terombang-ambing dalam dingin dan kebencian, ini adalah sebuah malam yang penu"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/d633fbcf5b3cc4ea3057beacbf95e0ed_3132584522828734663.jpeg",
+      "url": "https://www.hoyolab.com/article/47743976",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-10T04:00:05.000Z"
+    },
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -356,22 +388,6 @@
       "url": "https://www.hoyolab.com/article/47695381",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-06T04:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Team Cryo Archon\" Offline Event is coming soon! ❄️",
-        "id": "Event \"Team Cryo Archon\" akan segera dimulai! ❄️"
-      },
-      "excerpt": {
-        "en": "Dear Travelers, An invitation from Snezhnaya has arrived! ❄️ The #TeamCryoArchon Offline Event is coming soon! We can't wait to meet you all at the event~ 〓Event Details〓 Klang Val",
-        "id": "Dear Traveler, Sebuah undangan dari Snezhnaya telah tiba! ❄️ Event offline #TeamCryoArchon akan segera hadir! Kami berharap dapat bertemu dengan para Traveler di lokasi event~ 〓 De"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/fa9bfe19f837f9eac8125b1500152100_7658235823939681328.png",
-      "url": "https://www.hoyolab.com/article/47683514",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-05T11:00:04.000Z"
     },
     {
       "game": "zzz",
@@ -1300,7 +1316,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5769",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-10T12:59:16.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1315,10 +1333,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1794240000000/x1f73xpdrhaxjd5gzq-1794280239689.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5757",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-10T03:16:20.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-10T03:16:20.000Z",
+      "archivedAt": "2026-12-10T04:03:24.041Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -4700,23 +4717,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5045",
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-09T02:51:14.000Z",
-      "archivedAt": "2026-08-08T03:01:19.499Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Resonator Review | Phase Transition - Luuk Herssen",
-        "id": "Resonator Review | Phase Transition - Luuk Herssen"
-      },
-      "excerpt": {
-        "en": "The attending physician of Startorch Academy's Resonator Nursing Unit, renowned for his keen intellect and unshakable composure. Rumor has it nobody has ever seen him lose control.",
-        "id": "The attending physician of Startorch Academy's Resonator Nursing Unit, renowned for his keen intellect and unshakable composure. Rumor has it nobody has ever seen him lose control."
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783526400000/1waacqyftl2hetsjvo-1783565580448.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5044",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-09T02:37:16.000Z",
       "archivedAt": "2026-08-08T03:01:19.499Z"
     }
   ]
