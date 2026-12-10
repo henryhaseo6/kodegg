@@ -58230,6 +58230,26 @@
    "tulis": "MADYEET",
    "pertama": 1793282755501,
    "terakhir": "2026-11-26"
+  },
+  "kaiser": {
+   "tulis": "Kaiser",
+   "pertama": 1796911670282,
+   "terakhir": "2026-12-10"
+  },
+  "24th": {
+   "tulis": "24th",
+   "pertama": 1796911670282,
+   "terakhir": "2026-12-10"
+  },
+  "xmas": {
+   "tulis": "Xmas",
+   "pertama": 1796911670282,
+   "terakhir": "2026-12-10"
+  },
+  "magicwinter": {
+   "tulis": "MAGICWINTER",
+   "pertama": 1796911670282,
+   "terakhir": "2026-12-10"
   }
  },
  "lowball": {
@@ -58448,6 +58468,12 @@
    "tulis": "GOBBLE",
    "pertama": 1794614710144,
    "terakhir": "2026-12-10"
+  },
+  "thanksgiving": {
+   "tulis": "THANKSGIVING",
+   "pertama": 1796911670282,
+   "terakhir": "2026-12-10",
+   "sudahPunya": true
   }
  },
  "supermarket-together": {
@@ -58695,6 +58721,11 @@
   "turkey": {
    "tulis": "Turkey",
    "pertama": 1796292411720,
+   "terakhir": "2026-12-10"
+  },
+  "thanksgiving": {
+   "tulis": "Thanksgiving",
+   "pertama": 1796911670282,
    "terakhir": "2026-12-10"
   }
  },
@@ -96402,6 +96433,11 @@
   "prize": {
    "tulis": "prize",
    "pertama": 1796295991066,
+   "terakhir": "2026-12-10"
+  },
+  "thanksgiving": {
+   "tulis": "THANKSGIVING",
+   "pertama": 1796911670282,
    "terakhir": "2026-12-10"
   }
  },
