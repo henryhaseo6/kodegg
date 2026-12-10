@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-10T01:03:46.751Z",
+  "updatedAt": "2026-12-10T02:03:47.834Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦ The Beginning of Always ✦ Honeymoon Destination Recommendations",
+        "id": "✦ The Beginning of Always ✦ Honeymoon Destination Recommendations"
+      },
+      "excerpt": {
+        "en": "Here are 4 amazing honeymoon destinations perfect for checking in! Save this list now! ✦ Velderhaven, the Romantic Capital The lavender fields of Geluk fill the air with fragrance,",
+        "id": "Here are 4 amazing honeymoon destinations perfect for checking in! Save this list now! ✦ Velderhaven, the Romantic Capital The lavender fields of Geluk fill the air with fragrance,"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/03/c169dcc6458f36db3a4ef849dfc5cc2d_2088006765570565998.jpg",
+      "url": "https://www.hoyolab.com/article/47743278",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-10T02:00:04.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -1236,22 +1252,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-11T10:04:37.000Z"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "Artem SSS ✦The Bloom to Come✦ Limited-Time Event Preview",
-        "id": "Artem SSS ✦The Bloom to Come✦ Limited-Time Event Preview"
-      },
-      "excerpt": {
-        "en": "The Layers of Comfort - Artem limited-time event is about to begin. The Artem Dearest Chapter SSS card \"The Bloom to Come\" will become available. \"It's fine. I can do it alone. Wha",
-        "id": "The Layers of Comfort - Artem limited-time event is about to begin. The Artem Dearest Chapter SSS card \"The Bloom to Come\" will become available. \"It's fine. I can do it alone. Wha"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/10/dfffd2788f786a52f9390a6b72355318_7245580773339400032.jpg",
-      "url": "https://www.hoyolab.com/article/47395080",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-11T02:00:03.000Z"
     },
     {
       "game": "hsr",
