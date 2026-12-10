@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-10T02:03:47.834Z",
+  "updatedAt": "2026-12-10T03:03:49.326Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "☆☆ New Version Outfits News ☆☆",
+        "id": "☆☆ Info Outfit Baru ☆☆"
+      },
+      "excerpt": {
+        "en": "After the v9.2 update, Fenghuang of Vicissitude's new outfit \"Dark Plumes Aloft\" can be obtained from the featured event \"Ready or Not, It's Showtime!\".",
+        "id": "Outfit baru Fenghuang of Vicissitude \"Dark Plumes Aloft\" dapat diperoleh melalui event pilihan \"Siap atau Tidak, Saatnya Beraksi!\" setelah update v9.2."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/07/b1ce3d782a7fd491a3995f96afc7da07_7409800066241986566.png",
+      "url": "https://www.hoyolab.com/article/47743543",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-10T03:00:02.000Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -1300,7 +1316,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5757",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-10T03:16:20.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -1315,10 +1333,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/09/fb1fcaf0b5d5470b20b230dde8dcb25e_4889943443179696435.png",
       "url": "https://www.hoyolab.com/article/47385253",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-10T03:00:06.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-10T03:00:06.000Z",
+      "archivedAt": "2026-12-10T03:03:49.326Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4701,23 +4718,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-09T02:37:16.000Z",
       "archivedAt": "2026-08-08T03:01:19.499Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "[Version 3.5 Featured Resonator/Weapon Convene: Phase I]",
-        "id": "[Version 3.5 Featured Resonator/Weapon Convene: Phase I]"
-      },
-      "excerpt": {
-        "en": "[When Winter Thaws] Featured Resonator Convene During the event, 5-Star Resonator: Luuk Herssen, 4-Star Resonators: Danjin, Chixia, and Aalto receive boosted drop rates! ✦Duration✦",
-        "id": "[When Winter Thaws] Featured Resonator Convene During the event, 5-Star Resonator: Luuk Herssen, 4-Star Resonators: Danjin, Chixia, and Aalto receive boosted drop rates! ✦Duration✦"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783440000000/blfvxjrg6ikqh5g3k0-1783515945643.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5039",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-08T12:50:24.000Z",
-      "archivedAt": "2026-08-07T13:01:29.196Z"
     }
   ]
 }
