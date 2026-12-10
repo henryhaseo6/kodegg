@@ -1939,12 +1939,6 @@
   "at": 1796734991728,
   "gagal": true
  },
- "winch-log-simulator": {
-  "at": 1796799794696,
-  "place": 98572303171584,
-  "kode": 2,
-  "nama": "Winch Log Simulator"
- },
  "warung-madura-tycoon": {
   "at": 1796810599191,
   "gagal": true
@@ -2032,5 +2026,17 @@
   "place": 135675416428111,
   "kode": 4,
   "nama": "Don't Steal My Eggs!"
+ },
+ "anime-vs-anime": {
+  "at": 1796861024180,
+  "place": 80007766855741,
+  "kode": 42,
+  "nama": "Anime vs Anime"
+ },
+ "aero": {
+  "at": 1796861024180,
+  "place": 75205943460003,
+  "kode": 2,
+  "nama": "Aero"
  }
 }
