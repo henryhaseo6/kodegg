@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-10T09:03:36.813Z",
+  "updatedAt": "2026-12-10T10:02:42.775Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Wallpaper Sharing | Sunbringer Themed Wallpapers",
+        "id": "Berbagi Wallpaper | Wallpaper Bertema Sunbringer"
+      },
+      "excerpt": {
+        "en": "Hey Proxies! Today, we're bringing you Sunbringer-themed wallpapers! Ehn nu-neh, it's Lady Sunbringer! Feel free to download & use them! ▼ More Wallpapers https://hoyo.link/RxzVzgz",
+        "id": "Hari ini kami membawakan wallpaper bertema Sunbringer untuk para Proxy! Ehn-ne-ne-ne! Ini Lady Sunbringer! Jangan lupa untuk mengunduh & menggunakannya ya~ ▼ Wallpaper Lainnya http"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/09/0/3665a48b9918047848847a28e14698d3_5418987237684697944.jpeg",
+      "url": "https://www.hoyolab.com/article/47746749",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-10T10:00:05.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -612,22 +628,6 @@
       "url": "https://www.hoyolab.com/article/47629217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-02T03:30:02.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The Finality of the Day | Version 3.4 Content Preview (Phase I)",
-        "id": "Senjakala Hari Itu | Preview Konten Versi 3.4 (Tahap 1)"
-      },
-      "excerpt": {
-        "en": "Hey Proxies, Version 3.4 is now live! S-Rank Agents Sunbringer (Genesis Flare - Armorer) and Robin (Ether - Defense), along with S-Rank W-Engines Dragonfire Mirage (Armorer) and Ir",
-        "id": "Halo, Proxy, versi 3.4 telah dimulai! Agen Tier-S Sunbringer (Genesis Flare - Armorer), Robin (Ether - Defense) serta W-Engine Tier-S Dragonfire Mirage (Armorer), Iridescent Starso"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/512a5bb33e55c96d1d47430bd9df1598_374121425491658725.jpeg",
-      "url": "https://www.hoyolab.com/article/47628931",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T03:00:04.000Z"
     },
     {
       "game": "tot",
