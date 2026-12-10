@@ -1,5 +1,42 @@
 {
-  "generatedAt": "2026-12-10T18:46:21.311Z",
-  "codes": [],
+  "generatedAt": "2026-12-10T19:02:49.961Z",
+  "codes": [
+    {
+      "game": "arise-shadow-hunt",
+      "gameName": "Arise-Shadow Hunt",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/arise-shadow-hunt"
+      },
+      "code": "K2D90a",
+      "reward": null,
+      "date": "2026-12-10T15:03:07.519Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-10T19:02:49.961Z",
+      "fetchedAt": "2026-12-10T19:02:49.961Z"
+    },
+    {
+      "game": "prism-runway-show",
+      "gameName": "Prism Runway Show",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/prism-runway-show"
+      },
+      "code": "STARRYCANDY",
+      "reward": null,
+      "date": "2026-12-10T15:03:05.461Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-10T19:02:49.961Z",
+      "fetchedAt": "2026-12-10T19:02:49.961Z"
+    }
+  ],
   "bulkGames": []
 }
