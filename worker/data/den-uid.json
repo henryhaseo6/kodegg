@@ -1119,12 +1119,6 @@
   "kode": 2,
   "nama": "Realistic Ragdoll MMA"
  },
- "1-stickman-evolution": {
-  "at": 1795698905854,
-  "place": 74839641911648,
-  "kode": 3,
-  "nama": "+1 Stickman Evolution"
- },
  "wake-up-an-animal": {
   "at": 1795698905854,
   "place": 122281262593872,
@@ -1134,22 +1128,6 @@
  "animal-hospital-anomaly": {
   "at": 1795698905854,
   "gagal": true
- },
- "aegis": {
-  "at": 1795698905854,
-  "place": 125269738749167,
-  "kode": 3,
-  "nama": "AEGIS"
- },
- "pull-a-lucky-fish": {
-  "at": 1795698905854,
-  "gagal": true
- },
- "getaway-crew": {
-  "at": 1795698905854,
-  "place": 113570827833323,
-  "kode": 3,
-  "nama": "Getaway Crew"
  },
  "shoot-arrows-for-animals": {
   "at": 1795698905854,
@@ -2005,6 +1983,10 @@
  },
  "roll-a-plant": {
   "at": 1796893429427,
+  "gagal": true
+ },
+ "construction-tycoon": {
+  "at": 1796900616261,
   "gagal": true
  }
 }

@@ -22789,7 +22789,7 @@
   "personal": {
    "tulis": "personal",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-10",
    "awal": true
   },
   "records": {
@@ -26139,7 +26139,7 @@
   "hakusan": {
    "tulis": "Hakusan",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-12",
+   "terakhir": "2026-12-10",
    "awal": true
   },
   "bundles": {
@@ -26178,7 +26178,7 @@
   "touge": {
    "tulis": "Touge",
    "pertama": 1788696371407,
-   "terakhir": "2026-11-05"
+   "terakhir": "2026-12-10"
   },
   "kilometer": {
    "tulis": "Kilometer",
@@ -26278,6 +26278,46 @@
   "roadto35kfavorites": {
    "tulis": "ROADTO35KFAVORITES",
    "pertama": 1794578726533,
+   "terakhir": "2026-12-10"
+  },
+  "category": {
+   "tulis": "Category",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "improvement": {
+   "tulis": "Improvement",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "discontinue": {
+   "tulis": "Discontinue",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "gachapon": {
+   "tulis": "Gachapon",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "dejpdec2026": {
+   "tulis": "DEJPDEC2026",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "dejp2ndanniversary": {
+   "tulis": "DEJP2NDANNIVERSARY",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "santaklaus": {
+   "tulis": "SANTAKLAUS",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "loadsamone": {
+   "tulis": "LOADSAMONE",
+   "pertama": 1796900807040,
    "terakhir": "2026-12-10"
   }
  },
@@ -35368,7 +35408,7 @@
   "personal": {
    "tulis": "Personal",
    "pertama": 1791450307228,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-10"
   },
   "chef": {
    "tulis": "chef",
@@ -59438,7 +59478,7 @@
   "attributes": {
    "tulis": "attributes",
    "pertama": 1795687592289,
-   "terakhir": "2026-12-03"
+   "terakhir": "2026-12-10"
   },
   "level-up": {
    "tulis": "level-up",
@@ -59493,6 +59533,36 @@
   "value": {
    "tulis": "value",
    "pertama": 1796674049353,
+   "terakhir": "2026-12-10"
+  },
+  "v5v1g1": {
+   "tulis": "V5V1G1",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "estimated": {
+   "tulis": "Estimated",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "optimization": {
+   "tulis": "optimization",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "gachas": {
+   "tulis": "gachas",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "revisions": {
+   "tulis": "revisions",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "suitable": {
+   "tulis": "suitable",
+   "pertama": 1796900807040,
    "terakhir": "2026-12-10"
   }
  },
@@ -61675,6 +61745,11 @@
   "11th": {
    "tulis": "11th",
    "pertama": 1796515572071,
+   "terakhir": "2026-12-10"
+  },
+  "personal": {
+   "tulis": "Personal",
+   "pertama": 1796900807040,
    "terakhir": "2026-12-10"
   }
  },
@@ -64764,6 +64839,36 @@
   "rigs": {
    "tulis": "rigs",
    "pertama": 1786695454025,
+   "terakhir": "2026-12-10"
+  },
+  "additional": {
+   "tulis": "additional",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "conquest": {
+   "tulis": "Conquest",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "forts": {
+   "tulis": "forts",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "airfield": {
+   "tulis": "airfield",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "operations": {
+   "tulis": "operations",
+   "pertama": 1796900807040,
+   "terakhir": "2026-12-10"
+  },
+  "peace": {
+   "tulis": "peace",
+   "pertama": 1796900807040,
    "terakhir": "2026-12-10"
   }
  },
