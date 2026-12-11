@@ -1887,12 +1887,6 @@
   "at": 1796810599191,
   "gagal": true
  },
- "steel-zone": {
-  "at": 1796810599191,
-  "place": 18708308607,
-  "kode": 1,
-  "nama": "Steel Zone"
- },
  "build-a-bank": {
   "at": 1796814176455,
   "gagal": true
@@ -2010,5 +2004,11 @@
  "track-and-field-dreams": {
   "at": 1796914975748,
   "gagal": true
+ },
+ "winch-log-simulator": {
+  "at": 1796972598811,
+  "place": 98572303171584,
+  "kode": 1,
+  "nama": "Winch Log Simulator"
  }
 }

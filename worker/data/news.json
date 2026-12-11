@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-11T06:03:22.324Z",
+  "updatedAt": "2026-12-11T07:03:09.006Z",
   "counts": {
-    "active": 81,
+    "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "New AstralOp Vita coming soon!",
+        "id": "AstralOp baru \"Vita\" segera hadir!"
+      },
+      "excerpt": {
+        "en": "Greetings, Captains! Today we will introduce you to the new AstralOp \"Vita\" coming in v9.2. Let's check her out together~ ◆ Character Intro Five reasons to choose Vi as your guide:",
+        "id": "Halo Kapten! Hari ini kami akan memperkenalkan info terkait AstralOp baru v9.2 \"Vita\". Ayo kita lihat bersama~ ◆ Pengenalan Battlesuit Lima alasan memilih Vi sebagai pemandumu: 1. "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/9b9ba801f0074e23784512fd48d77cd6_2499702131039458099.png",
+      "url": "https://www.hoyolab.com/article/47755170",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T06:21:36.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
