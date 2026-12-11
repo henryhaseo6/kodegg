@@ -569,6 +569,21 @@
    "tulis": "Uplifting",
    "pertama": 1796494056416,
    "terakhir": "2026-12-11"
+  },
+  "habitats": {
+   "tulis": "habitats",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11"
+  },
+  "reindeer": {
+   "tulis": "Reindeer",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11"
+  },
+  "profile": {
+   "tulis": "Profile",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11"
   }
  },
  "bladeball": {
@@ -1354,7 +1369,7 @@
   "fake": {
    "tulis": "Fake",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-11",
    "awal": true
   },
   "layup": {
@@ -34767,7 +34782,7 @@
   "mimics": {
    "tulis": "mimics",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-11",
    "awal": true
   },
   "reality": {
@@ -38198,7 +38213,7 @@
   "mimics": {
    "tulis": "Mimics",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-11",
    "awal": true
   },
   "bugfix": {
@@ -57620,7 +57635,7 @@
   "slightly": {
    "tulis": "Slightly",
    "pertama": 1792152318199,
-   "terakhir": "2026-11-16"
+   "terakhir": "2026-12-11"
   },
   "ghosts": {
    "tulis": "Ghosts",
@@ -57650,6 +57665,31 @@
   "colored": {
    "tulis": "colored",
    "pertama": 1796119601016,
+   "terakhir": "2026-12-11"
+  },
+  "neverfinity": {
+   "tulis": "Neverfinity",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11"
+  },
+  "require": {
+   "tulis": "require",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11"
+  },
+  "requirement": {
+   "tulis": "requirement",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11"
+  },
+  "lowered": {
+   "tulis": "lowered",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11"
+  },
+  "clone": {
+   "tulis": "Clone",
+   "pertama": 1797005214217,
    "terakhir": "2026-12-11"
   }
  },
@@ -80294,7 +80334,7 @@
   "update3": {
    "tulis": "UPDATE3",
    "pertama": 1790521550416,
-   "terakhir": "2026-11-27"
+   "terakhir": "2026-12-11"
   }
  },
  "uma-racing": {
@@ -91076,7 +91116,7 @@
   "fake": {
    "tulis": "Fake",
    "pertama": 1793282755501,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-11"
   },
   "revenge": {
    "tulis": "revenge",
@@ -96105,7 +96145,7 @@
   "update3": {
    "tulis": "UPDATE3",
    "pertama": 1794661507881,
-   "terakhir": "2026-11-27",
+   "terakhir": "2026-12-11",
    "sudahPunya": true
   },
   "update4": {
@@ -96345,6 +96385,11 @@
   "auto-roll": {
    "tulis": "auto-roll",
    "pertama": 1794867102490,
+   "terakhir": "2026-12-11"
+  },
+  "arrival": {
+   "tulis": "arrival",
+   "pertama": 1797005214217,
    "terakhir": "2026-12-11"
   }
  },
@@ -103265,7 +103310,7 @@
   "mimics": {
    "tulis": "Mimics",
    "pertama": 1795154755800,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-11"
   },
   "replicate": {
    "tulis": "replicate",
@@ -103947,6 +103992,12 @@
    "tulis": "angle",
    "pertama": 1795266400590,
    "terakhir": "2026-12-11"
+  },
+  "update3": {
+   "tulis": "UPDATE3",
+   "pertama": 1797005214217,
+   "terakhir": "2026-12-11",
+   "sudahPunya": true
   }
  },
  "the-phone": {
@@ -105122,7 +105173,7 @@
   "fake": {
    "tulis": "fake",
    "pertama": 1795460900652,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-11"
   },
   "attendance": {
    "tulis": "Attendance",
