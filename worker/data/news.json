@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-11T04:03:09.859Z",
+  "updatedAt": "2026-12-11T05:03:33.689Z",
   "counts": {
     "active": 81,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "What Could Possibly Fluster the Ever-Composed Head Maid Danica...?",
+        "id": "Apa Yang Bisa Membuat Kepala Pelayan Danica Gelisah ...?"
+      },
+      "excerpt": {
+        "en": "For Danica, Head Maid of the Zapolyarny Palace, perfection has always been the standard. No matter who's on the guest list or what complications arise, she sees to everything with ",
+        "id": "Sebagai Kepala Pelayan di Zapolyarny Palace, Danica selalu menganggap kesempurnaan sebagai standar pekerjaannya. Tidak peduli siapa tamu yang harus dijamu, tidak peduli situasi ser"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/1eb81dbce1edfb4fc8c20e27fa0b0c96_7001852358288199534.jpeg",
+      "url": "https://www.hoyolab.com/article/47754103",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T04:10:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -420,22 +436,6 @@
       "url": "https://www.hoyolab.com/article/47709315",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-07T02:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Character Skill Showcase — \"Frostcrown Revival\" Anastasya",
-        "id": "Demo Skill Karakter - \"Frostcrown Revival\" Anastasya"
-      },
-      "excerpt": {
-        "en": "\"My liege, my cold and austere Tsaritsa...\" All who have braved the bitter cold by your side now follow your lead toward the end of the long night... And dawn itself shall bow befo",
-        "id": "\"Yang Mulia, Tsaritsa-ku yang dingin dan angkuh ....\" Mereka yang telah melewati dingin bersamamu, kini mengikutimu menuju ujung malam yang panjang ... Fajar pun akan tunduk di had"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/55713da1551e9d01042e56db19f81600_7942628010987015555.jpeg",
-      "url": "https://www.hoyolab.com/article/47695382",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-06T04:00:09.000Z"
     },
     {
       "game": "zzz",
