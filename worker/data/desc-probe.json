@@ -29819,7 +29819,7 @@
   "5mvisits": {
    "tulis": "5MVISITS",
    "pertama": 1789095900935,
-   "terakhir": "2026-11-21"
+   "terakhir": "2026-12-11"
   },
   "textures": {
    "tulis": "Textures",
@@ -77090,6 +77090,21 @@
    "tulis": "Risks",
    "pertama": 1794128718449,
    "terakhir": "2026-12-11"
+  },
+  "january": {
+   "tulis": "January",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
+  },
+  "puffing": {
+   "tulis": "puffing",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
+  },
+  "globe": {
+   "tulis": "Globe",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
   }
  },
  "miraculous-rp": {
@@ -91283,7 +91298,7 @@
   "5mvisits": {
    "tulis": "5MVISITS",
    "pertama": 1793610338286,
-   "terakhir": "2026-11-21"
+   "terakhir": "2026-12-11"
   }
  },
  "roll-a-barber-rng": {
@@ -92878,6 +92893,31 @@
    "tulis": "RAINYNIGHT",
    "pertama": 1796501195534,
    "terakhir": "2026-12-11"
+  },
+  "wintercup": {
+   "tulis": "WINTERCUP",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
+  },
+  "snowday": {
+   "tulis": "SNOWDAY",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
+  },
+  "frostbite": {
+   "tulis": "FROSTBITE",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
+  },
+  "headlines": {
+   "tulis": "HEADLINES",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
+  },
+  "dailygrind": {
+   "tulis": "DAILYGRIND",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
   }
  },
  "arise-crossover": {
@@ -94374,7 +94414,7 @@
   "5mvisits": {
    "tulis": "5MVISITS",
    "pertama": 1794614710144,
-   "terakhir": "2026-11-21",
+   "terakhir": "2026-12-11",
    "sudahPunya": true
   },
   "10mvisits": {
@@ -101164,6 +101204,16 @@
    "pertama": 1796411222621,
    "terakhir": "2026-12-11",
    "sudahPunya": true
+  },
+  "7mvisits": {
+   "tulis": "7mvisits",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
+  },
+  "8mvisits": {
+   "tulis": "8mvisits",
+   "pertama": 1797012381155,
+   "terakhir": "2026-12-11"
   }
  },
  "stand-out": {
