@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-11T09:03:43.419Z",
+  "updatedAt": "2026-12-11T10:03:44.140Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Fate can be divined, and fortune draws near.",
+        "id": "Takdir dapat diramalkan, dan keberuntungan datang mendekat."
+      },
+      "excerpt": {
+        "en": "",
+        "id": ""
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/f614e2916e4ae7a45cee935a6b66bb76_3186303645350465313.jpeg",
+      "url": "https://www.hoyolab.com/article/47757008",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T10:00:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Genshin Impact Miliastra Wonderland\" Contest Season Overview",
+        "id": "\"Genshin Impact Miliastra Wonderland\" Contest Season Overview"
+      },
+      "excerpt": {
+        "en": "Hello, Traveler! Welcome to Miliastra Wonderland. The \"Contest Season\" is about to begin, so let's check out the benefits and events in this new version update!",
+        "id": "Hello, Traveler! Welcome to Miliastra Wonderland. The \"Contest Season\" is about to begin, so let's check out the benefits and events in this new version update!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0c9bdbfe82e3b003484d35cdea600cb_5036129399210333044.jpg",
+      "url": "https://www.hoyolab.com/article/47757006",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T10:00:02.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -390,22 +422,6 @@
       "publishedAt": "2026-12-07T06:00:03.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
-        "id": "Demo Skill Karakter — \"Winter Palace's Attendant Shadow\" Danica"
-      },
-      "excerpt": {
-        "en": "Danica, the ever-dutiful Head Maid of the palace, tends to her companions with great care. Yet when danger arises, she is just as ready to show her formidable side and sweep away w",
-        "id": "Danica, sang Kepala Pelayan istana yang setia menjalankan tugas dan merawat rekan-rekannya dengan penuh perhatian, mampu menunjukkan ketangguhannya di saat-saat kritis dan menyingk"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/44dc5d815c7b3412ffd3f8ab226b72f0_2794918758521668759.jpeg",
-      "url": "https://www.hoyolab.com/article/47710161",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-07T04:00:09.000Z"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
@@ -436,22 +452,6 @@
       "url": "https://www.hoyolab.com/article/47710157",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-07T04:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 - Event Ode Legendary Cosmetics",
-        "id": "Version 7.3 - Event Ode Legendary Cosmetics"
-      },
-      "excerpt": {
-        "en": "★Legendary Cosmetic | Crowned Gambit To hold the scepter is to know when to advance and when to yield. To don the crown is to decide the outcome. Deep black and stately crimson shi",
-        "id": "★Legendary Cosmetic | Crowned Gambit To hold the scepter is to know when to advance and when to yield. To don the crown is to decide the outcome. Deep black and stately crimson shi"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/6c45109e1ae215117f73748ab7ff9161_9005644187802690693.jpg",
-      "url": "https://www.hoyolab.com/article/47710156",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-07T04:00:04.000Z"
     },
     {
       "game": "zzz",
