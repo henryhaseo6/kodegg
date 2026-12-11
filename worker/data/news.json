@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-11T01:02:40.908Z",
+  "updatedAt": "2026-12-11T02:03:02.294Z",
   "counts": {
-    "active": 80,
+    "active": 81,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Winter Wishes and Whispers✦ Event Preview Trailer",
+        "id": "✦Winter Wishes and Whispers✦ Event Preview Trailer"
+      },
+      "excerpt": {
+        "en": "Love comes at a perfect time, and our journey is boundless. The Beginning of Always Limited-Time Event will be available on 12/15! Love is a journey without end. With every mile we",
+        "id": "Love comes at a perfect time, and our journey is boundless. The Beginning of Always Limited-Time Event will be available on 12/15! Love is a journey without end. With every mile we"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/9c4661bf0f06f10866d59437cc1e101c_49691092228871350.jpg",
+      "url": "https://www.hoyolab.com/article/47753290",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T02:00:06.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",

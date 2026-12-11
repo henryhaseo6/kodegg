@@ -17509,7 +17509,7 @@
   "less": {
    "tulis": "less",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-23",
+   "terakhir": "2026-12-11",
    "awal": true
   },
   "shown": {
@@ -33312,7 +33312,7 @@
   "less": {
    "tulis": "less",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-23",
+   "terakhir": "2026-12-11",
    "awal": true
   },
   "top-right": {
@@ -44804,7 +44804,7 @@
   "tsunami": {
    "tulis": "Tsunami",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-20",
+   "terakhir": "2026-12-11",
    "awal": true
   }
  },
@@ -49340,6 +49340,11 @@
   "aurora": {
    "tulis": "Aurora",
    "pertama": 1795817175122,
+   "terakhir": "2026-12-11"
+  },
+  "olympus": {
+   "tulis": "Olympus",
+   "pertama": 1796954787256,
    "terakhir": "2026-12-11"
   }
  },
@@ -58168,7 +58173,7 @@
   "throws": {
    "tulis": "Throws",
    "pertama": 1786028694473,
-   "terakhir": "2026-11-25"
+   "terakhir": "2026-12-11"
   },
   "rockets": {
    "tulis": "Rockets",
@@ -68265,7 +68270,7 @@
   "less": {
    "tulis": "less",
    "pertama": 1786755979972,
-   "terakhir": "2026-11-23"
+   "terakhir": "2026-12-11"
   },
   "likely": {
    "tulis": "likely",
@@ -89012,32 +89017,32 @@
   "rochess": {
    "tulis": "RoChess",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "rated": {
    "tulis": "rated",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "chess": {
    "tulis": "chess",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "review": {
    "tulis": "Review",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "accuracy": {
    "tulis": "accuracy",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "scores": {
    "tulis": "scores",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "brilliant": {
    "tulis": "brilliant",
@@ -89047,12 +89052,12 @@
   "blunders": {
    "tulis": "blunders",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "analysis": {
    "tulis": "Analysis",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "bots": {
    "tulis": "bots",
@@ -89072,27 +89077,27 @@
   "openings": {
    "tulis": "openings",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "recognised": {
    "tulis": "recognised",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "blitz": {
    "tulis": "Blitz",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "rapid": {
    "tulis": "Rapid",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   },
   "excellent": {
    "tulis": "excellent",
    "pertama": 1794593124742,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-11"
   }
  },
  "cameraman-tower-defense": {
@@ -96544,7 +96549,7 @@
   "tsunami": {
    "tulis": "Tsunami",
    "pertama": 1794189901323,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-12-11"
   },
   "tacos": {
    "tulis": "Tacos",
@@ -98864,7 +98869,7 @@
   "tsunami": {
    "tulis": "Tsunami",
    "pertama": 1794578726533,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-12-11"
   },
   "legs": {
    "tulis": "legs",
@@ -102202,6 +102207,101 @@
    "tulis": "Kaiju",
    "pertama": 1796259964416,
    "terakhir": "2026-12-11"
+  },
+  "january": {
+   "tulis": "January",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "merrymechmas": {
+   "tulis": "MERRYMECHMAS",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11",
+   "sudahPunya": true
+  },
+  "hohoho": {
+   "tulis": "HOHOHO",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11",
+   "sudahPunya": true
+  },
+  "snowman": {
+   "tulis": "SNOWMAN",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11",
+   "sudahPunya": true
+  },
+  "candycane": {
+   "tulis": "CANDYCANE",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11",
+   "sudahPunya": true
+  },
+  "krampus": {
+   "tulis": "KRAMPUS",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11",
+   "sudahPunya": true
+  },
+  "cane": {
+   "tulis": "Cane",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "frostbite": {
+   "tulis": "Frostbite",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "abominable": {
+   "tulis": "ABOMINABLE",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "reindeer": {
+   "tulis": "reindeer",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "bats": {
+   "tulis": "bats",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "rudolph": {
+   "tulis": "Rudolph",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "turbine": {
+   "tulis": "turbine",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "tesla": {
+   "tulis": "tesla",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "armour": {
+   "tulis": "armour",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "veterans": {
+   "tulis": "Veterans",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "beaten": {
+   "tulis": "beaten",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "resize": {
+   "tulis": "resize",
+   "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
   }
  },
  "flat-the-mountain": {
@@ -103823,6 +103923,11 @@
   "dances": {
    "tulis": "dances",
    "pertama": 1795579538654,
+   "terakhir": "2026-12-11"
+  },
+  "throws": {
+   "tulis": "throws",
+   "pertama": 1796954787256,
    "terakhir": "2026-12-11"
   }
  },
@@ -106342,6 +106447,11 @@
   "moments": {
    "tulis": "moments",
    "pertama": 1795612122630,
+   "terakhir": "2026-12-11"
+  },
+  "throws": {
+   "tulis": "throws",
+   "pertama": 1796954787256,
    "terakhir": "2026-12-11"
   }
  },
