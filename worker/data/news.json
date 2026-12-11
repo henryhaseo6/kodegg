@@ -1,10 +1,170 @@
 {
-  "updatedAt": "2026-12-11T12:03:13.740Z",
+  "updatedAt": "2026-12-11T13:02:38.400Z",
   "counts": {
-    "active": 82,
+    "active": 84,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Innominate Negative | Kafka",
+        "id": "Negatif Tanpa Nama | Kafka"
+      },
+      "excerpt": {
+        "en": "An anonymous old friend shall pluck the fruit of a wish. Welcome to Terra Innominata.",
+        "id": "Teman lama yang anonim akan memetik buah harapan. Selamat datang di Terra Innominata."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/d34b542210cae93fdd70196a71665ace_7008240095301975121.png",
+      "url": "https://www.hoyolab.com/article/47759078",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T13:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Innominate Negative | Xuan Quan",
+        "id": "Negatif Tanpa Nama | Xuan Quan"
+      },
+      "excerpt": {
+        "en": "The Vidyadhara General shall stir the Myriads that encompass all things. Welcome to Terra Innominata.",
+        "id": "Jenderal Vidyadhara akan mengguncang segala hal di alam semesta. Selamat datang di Terra Innominata."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
+      "url": "https://www.hoyolab.com/article/47759010",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:55:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Innominate Negative | Obsidian",
+        "id": "Negatif Tanpa Nama | Obsidian"
+      },
+      "excerpt": {
+        "en": "A haughty sanguivore shall sip upon the greed of all living beings. Welcome to Terra Innominata.",
+        "id": "Iblis darah yang angkuh akan menyesap keserakahan semua makhluk. Selamat datang di Terra Innominata."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
+      "url": "https://www.hoyolab.com/article/47758947",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:50:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Innominate Negative | Berta III",
+        "id": "Negatif Tanpa Nama | Berta III"
+      },
+      "excerpt": {
+        "en": "A genius-in-waiting shall offer a generous treat of sweets. Welcome to Terra Innominata.",
+        "id": "Kandidat jenius akan menjamumu dengan permen. Selamat datang di Terra Innominata."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
+      "url": "https://www.hoyolab.com/article/47758881",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:45:07.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Innominate Negative | Hearthlorn",
+        "id": "Negatif Tanpa Nama | Hearthlorn"
+      },
+      "excerpt": {
+        "en": "A hearth-lorn captain will return to the place he drowned. Welcome to Terra Innominata.",
+        "id": "Kapten yang kehilangan kampung halamannya akan berlayar kembali ke tempat di mana dia tenggelam. Selamat datang di Terra Innominata."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/52b3cae105e71db26d5bbe0f79e6d91c_112406720249665432.png",
+      "url": "https://www.hoyolab.com/article/47758810",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:40:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Innominate Negative | Terminus",
+        "id": "Negatif Tanpa Nama | Terminus"
+      },
+      "excerpt": {
+        "en": "Welcome to my darkroom, where destiny is developed.",
+        "id": "Selamat datang di kamar gelapku, tempat untuk mencuci takdir."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
+      "url": "https://www.hoyolab.com/article/47758731",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:35:05.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page Is Now Live",
+        "id": "Halaman Preview Versi 4.8 \"Pengembara dari Rol Film\" Sudah Dirilis"
+      },
+      "excerpt": {
+        "en": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Welc",
+        "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... Trailblaze"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/5cfeec316c448606d679ff3374b65020_261831007138647788.jpg",
+      "url": "https://www.hoyolab.com/article/47758570",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:25:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "A Brief on the Version 4.8 Special Program",
+        "id": "Ringkasan Informasi Program Khusus 4.8"
+      },
+      "excerpt": {
+        "en": "The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program has concluded. Brand-new characters, maps, and events are about to come online. Please board the Ast",
+        "id": "Program Khusus \"Honkai: Star Rail\" Versi 4.8 \"Pengembara dari Rol Film\" telah berakhir. Karakter baru, latar tempat baru, dan event baru akan segera hadir. Ayo naik ke Astral Expre"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de4eaa29c88f384638c7395bfc79f4a1_8465417860285933853.jpg",
+      "url": "https://www.hoyolab.com/article/47758481",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:20:08.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
+        "id": "Trailer Versi 4.8 \"Pengembara dari Rol Film\" | Honkai: Star Rail"
+      },
+      "excerpt": {
+        "en": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... ※ Th",
+        "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... ※ Video in"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/d1c25cc3b0923fbb2bef755fbc2984b6_6648217409001911485.png",
+      "url": "https://www.hoyolab.com/article/47758283",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:10:07.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Innominate Negative Trailer — \"Final Stop: Scene 1\" | Honkai: Star Rail",
+        "id": "Trailer Negatif Tanpa Nama: \"Perhentian Terakhir: Adegan 1\" | Honkai: Star Rail"
+      },
+      "excerpt": {
+        "en": "INT. Terra Innominata — Night. Finality. Trailblaze. Attention! Attention! The Astral Express is about to arrive at— It comes from the end of time, bound for the moment the univers",
+        "id": "Interior. Terra Innominata — Malam. Finality. Trailblaze. Perhatian! Perhatian! Astral Express akan segera tiba di— Ia datang dari ujung waktu, menuju saat alam semesta hancur berk"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/54d0b2082be6317a96f027dfb86e8c96_4320055059367529750.jpeg",
+      "url": "https://www.hoyolab.com/article/47758192",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T12:05:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -182,6 +342,22 @@
       "publishedAt": "2026-12-10T10:00:05.000Z"
     },
     {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Wuthering Waves Version Preview | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Scheduled for Release on December 22nd (UTC+8)",
+        "id": "Wuthering Waves Version Preview | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Scheduled for Release on December 22nd (UTC+8)"
+      },
+      "excerpt": {
+        "en": "",
+        "id": ""
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796832000000/6jufvurq83qkjqzx3s-1796896671232.png",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5881",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-10T09:22:12.000Z"
+    },
+    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -292,6 +468,22 @@
       "url": "https://www.hoyolab.com/article/47725768",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-08T10:00:03.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Wuthering Waves x Cyberpunk: Edgerunners Collab Convene Rerun Overview",
+        "id": "Wuthering Waves x Cyberpunk: Edgerunners Collab Convene Rerun Overview"
+      },
+      "excerpt": {
+        "en": "Wuthering Waves x Cyberpunk: Edgerunners Collab Convene, Illusive Coral Exchange, Sweetdream Tuning will become available in Version 4.0: Homebound, Into Twilight, Scars and All. H",
+        "id": "Wuthering Waves x Cyberpunk: Edgerunners Collab Convene, Illusive Coral Exchange, Sweetdream Tuning will become available in Version 4.0: Homebound, Into Twilight, Scars and All. H"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796745600000/pos5vtfrukky7dloq8-1796789444458.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5878",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-08T08:16:12.000Z"
     },
     {
       "game": "gi",
@@ -966,22 +1158,6 @@
       "publishedAt": "2026-11-29T04:00:05.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "New Honkai: Star Rail Merchandise Available on Amazon!",
-        "id": "New Honkai: Star Rail Merchandise Available on Amazon!"
-      },
-      "excerpt": {
-        "en": "This release, we're bringing major new drops, headlined by the Phainon Elite Gaming Controller With Haptic Feedback and the Cyrene Ripples of Past Reverie Mechanical Keyboard! The ",
-        "id": "This release, we're bringing major new drops, headlined by the Phainon Elite Gaming Controller With Haptic Feedback and the Cyrene Ripples of Past Reverie Mechanical Keyboard! The "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/5ab288af3b4921c395b9edfda24513b7_8812693894503570007.jpg",
-      "url": "https://www.hoyolab.com/article/47576352",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-27T02:00:05.000Z"
-    },
-    {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
       "title": {
@@ -1028,38 +1204,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5828",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-25T09:46:24.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "V4.7 Discord Quest Is Ending Soon!",
-        "id": "Quest Discord versi 4.7 akan segera berakhir!"
-      },
-      "excerpt": {
-        "en": "Trailblazers, the V4.7 Discord Quest will end on December 1! Remember to participate in the event and claim your rewards in time~ Join Now: https://hoyo.link/5nVmwECaT",
-        "id": "Para Trailblazer, Quest Discord Versi 4.7 akan berakhir pada 1 Desember! Jangan lupa untuk berpartisipasi dalam event dan mengambil hadiah tepat waktu ya~ Ikuti Event: https://hoyo"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/18/4f3cc35e64a76923a443a02a84b785a3_8496514012114198431.png",
-      "url": "https://www.hoyolab.com/article/47559323",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T06:00:08.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
-        "id": "\"Galeri Pom-Pom | Kini, Sematkan Tawa pada Seluruh Bintang (I)\""
-      },
-      "excerpt": {
-        "en": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
-        "id": "\"Setelah hari ini, seluruh galaksi akan tahu bahwa di balik Astral Express terdapat dua dewa yang kembali bergandengan tangan dan memulai perjalanannya.\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
-      "url": "https://www.hoyolab.com/article/47558482",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-25T04:00:04.000Z"
     },
     {
       "game": "wuwa",
@@ -1158,22 +1302,6 @@
       "publishedAt": "2026-11-23T02:00:01.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Log in to claim a limited 5-star character",
-        "id": "Log In dan Ambil Karakter 5★ Eksklusif"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers~ From after the Version 4.8 update until the end of Version 5.0, log in to claim the limited 5-star character Astra Yao (Harmony: Quantum) ×1 and materials to b",
-        "id": "Halo, Trailblazer~ Setelah update Versi 4.8 hingga akhir Versi 5.0, log in ke game untuk mendapatkan karakter 5★ eksklusif \"Astra Yao (Harmony: Quantum)\" ×1 beserta material upgrad"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/20/22db3247b2cb81d269efcfefa859fc79_6297321972937703389.jpg",
-      "url": "https://www.hoyolab.com/article/47507004",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-20T11:15:03.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -1188,102 +1316,6 @@
       "url": "https://www.hoyolab.com/article/47472245",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-17T04:00:03.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Astral Express Strategy Guide\" Website Update: Version 4.7 Strategy Guides Contest Event Is In Full Swing!",
-        "id": "Update Halaman Web \"Panduan Strategi Astral Express\", Event Pengumpulan Panduan Strategi Versi 4.7 Sedang Berlangsung"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers! Team comp secrets and build experience for Aeon ★ Aha, strategy considerations for the Treasures Lightward gameplay, flashes of inspiration when clearing stage",
-        "id": "Dear Trailblazer, Tips rahasia lineup dan pengalaman pengembangan \"Aeon ★ Aha\", ide panduan strategi dalam gameplay Harta Menuju Cahaya, momen penuh inspirasi saat menyelesaikan st"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/05/06ad34e165a0c69f0d8b1e3a722cbcd4_8717633232709488345.jpg",
-      "url": "https://www.hoyolab.com/article/47464625",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-16T12:00:05.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Welcome to Arcadia | Invitation from the Starfroster",
-        "id": "Selamat Datang di Utopia | Undangan dari Starfroster"
-      },
-      "excerpt": {
-        "en": "President! The wicked president sent an invitation, saying all the furbos at the agency are invited to visit the Starfroster~ The furbos are squeaky clean and smelling sweet, just ",
-        "id": "Presdir! Presdir jahat mengirimkan undangan, katanya mau mengundang semua anjing rakun di kantor redaksi untuk pergi mengunjungi Starfroster~ Para anjing rakun sudah mandi, bersih "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/13/0f08fa62a217dea6ccc5f73674f400ef_2260129078735765371.jpg",
-      "url": "https://www.hoyolab.com/article/47436372",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-14T04:00:07.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Reward Event\" Aeon ★ Aha Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Aeon ★ Aha"
-      },
-      "excerpt": {
-        "en": "To play, to trick, to hunt... Please bear witness to an improv tour where humans and gods dance as one! Aeon ★ Aha has arrived! We are inviting all Trailblazers to join in a charac",
-        "id": "Bermain, mengerjai, berburu ... saksikanlah pertunjukan improvisasi di mana dewa dan manusia menari bersama! Aeon ★ Aha telah hadir! Kami mengundang para Trailblazer untuk berparti"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/68edff10c1ad68d26dcd9d86482600f0_8462664871200745470.jpg",
-      "url": "https://www.hoyolab.com/article/47425538",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-13T05:00:04.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Destiny's Magic",
-        "id": "Sulap Takdir"
-      },
-      "excerpt": {
-        "en": "A deck of magic cards that foretell destiny. You're welcome to think of them as a friend's blessing: a wish that joy will always accompany you on the long journey ahead.",
-        "id": "Satu set kartu sulap yang meramalkan takdir. Kamu juga bisa menganggapnya sebagai doa dari seorang sahabat: Semoga sukacita senantiasa menyertaimu dalam perjalanan panjang di masa "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/b7cfae5b9186630858f7ce9c59b642f0_1643620569699003821.jpg",
-      "url": "https://www.hoyolab.com/article/47424980",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-13T04:00:09.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Powerful Enemy Dossifur | Divine Skull of Indulgence",
-        "id": "Catatan Anjing Rakun Terkait Penyelidikan Musuh Kuat | Divine Skull of Indulgence"
-      },
-      "excerpt": {
-        "en": "You're asking where the Paraprince went? Huh? You sent Paraprince to fight the Voracity? For real!? Hehe, for this issue, let's have the former president of Furbobo Weekly, the Aeo",
-        "id": "Kamu tanya Pangeran Semu pergi ke mana? Hah? Kamu suruh dia melawan Voracity? Yang benar saja! Hehe, untuk edisi kali ini, biarkan mantan presdir \"Mingguan Rakun\", sang Aeon \"Elati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/e25f1ff58801a3c6a5233652741eaa20_4297805326964139928.jpg",
-      "url": "https://www.hoyolab.com/article/47424584",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-13T03:00:08.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "New Honkai: Star Rail Merchandise Available on Amazon!",
-        "id": "New Honkai: Star Rail Merchandise Available on Amazon!"
-      },
-      "excerpt": {
-        "en": "The Gift+ Series \"Firefly 1/8 Figure Spring Missive Ver.\" makes its grand debut! The Firefly figure carries a spring theme, capturing her lively demeanor and a dreamy atmosphere~ A",
-        "id": "The Gift+ Series \"Firefly 1/8 Figure Spring Missive Ver.\" makes its grand debut! The Firefly figure carries a spring theme, capturing her lively demeanor and a dreamy atmosphere~ A"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/10/32007491898cf11e353355c00aebb65f_6371389341308109125.png",
-      "url": "https://www.hoyolab.com/article/47424274",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-13T02:00:01.000Z"
     },
     {
       "game": "wuwa",
