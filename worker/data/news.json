@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-11T07:03:09.006Z",
+  "updatedAt": "2026-12-11T08:03:08.728Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Team Cryo Archon\" In-Game Photo Taking Event 📸",
+        "id": "Event Tangkapan Layar dalam Game \"Team Cryo Archon\" 📸"
+      },
+      "excerpt": {
+        "en": "Dear Travelers, The #TeamCryoArchon Offline Event is just around the corner! ❄️ Are you ready to meet up? 🥳 Let's warm up with an online in-game photo taking event before we see y",
+        "id": "Dear Traveler, Event offline #TeamCryoArchon akan segera hadir! ❄️ Para Traveler, apa kalian sudah siap untuk saling bertemu? 🥳 Sebelum pertemuan resminya, yuk mulai dengan pemana"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/fa9bfe19f837f9eac8125b1500152100_259664577415621237.png",
+      "url": "https://www.hoyolab.com/article/47756018",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-11T08:00:04.000Z"
+    },
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -436,22 +452,6 @@
       "url": "https://www.hoyolab.com/article/47710156",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-07T04:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December!",
-        "id": "Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December!"
-      },
-      "excerpt": {
-        "en": "Hello, Traveler! The all-new \"Clamor Within\" Nicole Themed Headphones have arrived! Elegant wing-inspired styling and a sculpted custom magnetic shell give them a distinctive look,",
-        "id": "Hello, Traveler! The all-new \"Clamor Within\" Nicole Themed Headphones have arrived! Elegant wing-inspired styling and a sculpted custom magnetic shell give them a distinctive look,"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/984ba640dab55490de2931110dce7a4a_3313461738001632046.jpg",
-      "url": "https://www.hoyolab.com/article/47709315",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-07T02:00:05.000Z"
     },
     {
       "game": "zzz",
