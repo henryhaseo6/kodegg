@@ -1553,7 +1553,7 @@
   "edition": {
    "tulis": "Edition",
    "pertama": 1787328334084,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-11"
   },
   "limitbreakers": {
    "tulis": "Limitbreakers",
@@ -12523,6 +12523,21 @@
    "tulis": "Gingerbread",
    "pertama": 1796558851757,
    "terakhir": "2026-12-11"
+  },
+  "nutcracker": {
+   "tulis": "Nutcracker",
+   "pertama": 1797015985375,
+   "terakhir": "2026-12-11"
+  },
+  "winterstar": {
+   "tulis": "Winterstar",
+   "pertama": 1797015985375,
+   "terakhir": "2026-12-11"
+  },
+  "dashingsnow": {
+   "tulis": "DASHINGSNOW",
+   "pertama": 1797015985375,
+   "terakhir": "2026-12-11"
   }
  },
  "anime-eternal": {
@@ -21908,6 +21923,11 @@
   "stamp": {
    "tulis": "STAMP",
    "pertama": 1796411222621,
+   "terakhir": "2026-12-11"
+  },
+  "liveries": {
+   "tulis": "Liveries",
+   "pertama": 1797015985375,
    "terakhir": "2026-12-11"
   }
  },
@@ -48013,7 +48033,7 @@
   "edition": {
    "tulis": "Edition",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-04",
+   "terakhir": "2026-12-11",
    "awal": true
   },
   "written": {
@@ -90247,7 +90267,7 @@
   "edition": {
    "tulis": "Edition",
    "pertama": 1793293511204,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-11"
   },
   "shake": {
    "tulis": "Shake",
@@ -102456,6 +102476,11 @@
   "resize": {
    "tulis": "resize",
    "pertama": 1796954787256,
+   "terakhir": "2026-12-11"
+  },
+  "gingerbread": {
+   "tulis": "Gingerbread",
+   "pertama": 1797015985375,
    "terakhir": "2026-12-11"
   }
  },
