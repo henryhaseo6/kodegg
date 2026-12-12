@@ -1,6 +1,6 @@
 // Pembaca cache games.json untuk halaman Jelajah Game (SSG).
 
-import { readFile } from "node:fs/promises";
+import { readJson } from "./jsonCache.mjs";
 import { resolve } from "node:path";
 
 import { GAMES, gameSlug } from "../../../worker/src/games.mjs";
@@ -11,7 +11,7 @@ const CODES = process.env.KODEGG_CODES ?? resolve(process.cwd(), "../worker/data
 /** Set id game yang PUNYA kode aktif SAAT INI (bukan sekadar terdaftar). */
 async function gamesWithActiveCodes() {
   try {
-    const d = JSON.parse(await readFile(CODES, "utf8"));
+    const d = await readJson(CODES);
     return new Set((d.active ?? []).map((c) => c.game).filter(Boolean));
   } catch {
     return new Set();
@@ -41,7 +41,7 @@ const GENRE_ORDER = ["rpg", "gacha", "action", "moba", "br", "shooter", "strateg
 export async function loadCatalog() {
   let raw;
   try {
-    raw = JSON.parse(await readFile(CACHE, "utf8"));
+    raw = await readJson(CACHE);
   } catch {
     return { updatedAt: null, games: [] };
   }

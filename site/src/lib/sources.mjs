@@ -6,7 +6,7 @@
 // sumber yang belum dikenal tetap tampil apa adanya (jadi tetap ter-kredit).
 // URL = origin (homepage) dari URL sumber di data, kecuali ada URL_OVERRIDE.
 
-import { readFile } from "node:fs/promises";
+import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve } from "node:path";
 
 const P = (env, file) => process.env[env] ?? resolve(process.cwd(), `../worker/data/${file}`);
@@ -68,11 +68,13 @@ function collect(json, out) {
  * Baca semua cache & kembalikan daftar sumber unik untuk footer.
  * @returns {Promise<{name:string,url:string|null}[]>} diurutkan alfabetis (case-insensitive)
  */
-export async function loadSources() {
+// Sama untuk SEMUA halaman (footer) → dihitung sekali per build, bukan menyisir
+// ~50 ribu kode di tiap halaman. Lihat jsonCache.mjs.
+export const loadSources = memoOnFiles(FILES, async () => {
   const raw = new Map(); // technicalName → url mentah
   for (const f of FILES) {
     try {
-      collect(JSON.parse(await readFile(f, "utf8")), raw);
+      collect(await readJson(f), raw);
     } catch {
       // file belum ada saat build pertama — abaikan, sumber lain tetap terkumpul.
     }
@@ -83,4 +85,4 @@ export async function loadSources() {
       url: URL_OVERRIDE[name] ?? homepage(url),
     }))
     .sort((a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
-}
+});

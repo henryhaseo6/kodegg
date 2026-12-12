@@ -2,7 +2,7 @@
 // Sumber data = worker/data/roblox-codes.json (dari RoCodes.gg). Bentuk mirror
 // codes.mjs supaya bisa pakai pola kartu/sort yang sama.
 
-import { readFile } from "node:fs/promises";
+import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve } from "node:path";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -64,7 +64,7 @@ function shape(item, games) {
 
 async function read() {
   try {
-    return JSON.parse(await readFile(CACHE, "utf8"));
+    return await readJson(CACHE);
   } catch {
     return { updatedAt: null, active: [], archive: [], games: {} };
   }
@@ -209,13 +209,15 @@ export async function loadRobloxCatalog() {
 
 /** Daftar ringkas game Roblox (id + nama) untuk picker notifikasi. `id` = kunci
  * filter push-notify (cocok dg field `game` pada kode), bukan slug. */
-export async function loadRobloxGameList() {
+// Dipanggil lonceng notifikasi di header SETIAP halaman (bila VAPID di-set) →
+// diurutkan sekali per build, bukan 2.630 kali. Lihat jsonCache.mjs.
+export const loadRobloxGameList = memoOnFiles([CACHE], async () => {
   const raw = await read();
   return Object.entries(raw.games ?? {})
     .filter(([, g]) => !g.hilangSejak) // jangan tawarkan langganan game yang sudah hilang
     .map(([id, g]) => ({ id, name: g.name }))
     .sort((a, b) => a.name.localeCompare(b.name));
-}
+});
 
 /** Kode PROMO Roblox platform (halaman /roblox/promo-codes). */
 export async function loadRobloxPromo() {

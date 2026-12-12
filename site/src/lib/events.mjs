@@ -1,6 +1,6 @@
 // Pembaca cache events.json untuk halaman Event (SSG).
 
-import { readFile } from "node:fs/promises";
+import { readJson } from "./jsonCache.mjs";
 import { resolve } from "node:path";
 
 const CACHE = process.env.KODEGG_EVENTS ?? resolve(process.cwd(), "../worker/data/events.json");
@@ -19,7 +19,7 @@ import { pick, withLang } from "./news.mjs";
 export async function loadEvents(lang = "en") {
   let raw;
   try {
-    raw = JSON.parse(await readFile(CACHE, "utf8"));
+    raw = await readJson(CACHE);
   } catch {
     return { updatedAt: null, events: [], archive: [], games: [] };
   }

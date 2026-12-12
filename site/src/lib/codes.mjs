@@ -4,7 +4,7 @@
 // cache (lihat Cetak Biru Pipeline). Impor registry game langsung dari worker
 // supaya daftar game hanya hidup di satu tempat.
 
-import { readFile } from "node:fs/promises";
+import { readJson } from "./jsonCache.mjs";
 import { resolve } from "node:path";
 
 import { GAMES, iconUrl, gameSlug } from "../../../worker/src/games.mjs";
@@ -81,7 +81,7 @@ function shape(item) {
 export async function loadCodes() {
   let raw;
   try {
-    raw = JSON.parse(await readFile(CACHE, "utf8"));
+    raw = await readJson(CACHE);
   } catch {
     // Build tidak boleh gagal hanya karena worker belum pernah jalan.
     return { updatedAt: null, active: [], archive: [], games: [], counts: { active: 0, archived: 0 } };

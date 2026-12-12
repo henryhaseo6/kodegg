@@ -1,6 +1,6 @@
 // Pembaca cache news.json untuk halaman Berita (SSG).
 
-import { readFile } from "node:fs/promises";
+import { readJson } from "./jsonCache.mjs";
 import { resolve } from "node:path";
 
 const CACHE = process.env.KODEGG_NEWS ?? resolve(process.cwd(), "../worker/data/news.json");
@@ -14,7 +14,7 @@ export const withLang = (url, lang) =>
 export async function loadNews(lang = "en") {
   let raw;
   try {
-    raw = JSON.parse(await readFile(CACHE, "utf8"));
+    raw = await readJson(CACHE);
   } catch {
     return { updatedAt: null, articles: [], archive: [], games: [] };
   }
