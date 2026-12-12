@@ -6,7 +6,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 
-import { waktuServer, rapikanWaktuEvent, kalibrasiZona } from "../src/event-time.mjs";
+import { waktuServer, rapikanWaktuEvent, kalibrasiZona, keInstan } from "../src/event-time.mjs";
 import { parsePeriod } from "../src/sources/hoyolab.mjs";
 
 const ZZZ_TEKS =
@@ -74,4 +74,23 @@ test("kalibrasiZona: pasangan yang selisihnya bukan zona server diabaikan; tanpa
   assert.equal(r.zona, -5);
   assert.deepEqual(r.suara, { "-5": 1 });
   assert.equal(kalibrasiZona([{ end: "2026-12-20 00:00:00", teks: "" }]), null);
+});
+
+// Respons non-UTC+8 menulis akhir "03:59 server time" dalam jam lokal server
+// region-nya (diukur: 5/5 field jam-lokal = akhir 03:59; 0/85 field tergeser).
+test("keInstan: akhir 03:59 = jam server Asia di respons zona apa pun; selain itu ikut zona", () => {
+  assert.equal(keInstan("2026-12-21 03:59:00", -5, { akhir: true }), "2026-12-20T19:59:00.000Z", "battle pass HSR di respons UTC−5");
+  assert.equal(keInstan("2027-01-11 03:59:59", 1, { akhir: true }), "2027-01-10T19:59:59.000Z", "City Fund ZZZ di respons UTC+1");
+  assert.equal(keInstan("2026-12-18 14:59:59", -5, { akhir: true }), "2026-12-18T19:59:59.000Z", "akhir biasa tetap digeser zona");
+  assert.equal(keInstan("2026-12-01 03:59:00", -5), "2026-12-01T08:59:00.000Z", "aturan hanya untuk waktu BERAKHIR");
+});
+
+test("kalibrasiZona: sampel berakhir 03:59 = suara lemah, kalah dari suara kuat", () => {
+  const cityFund = "Event Duration 2026/12/02 10:00 - 2027/01/11 03:59 (server time)";
+  const r = kalibrasiZona([{ end: "2026-12-18 14:59:59", teks: TEKS_A }, { end: "2027-01-11 03:59:59", teks: cityFund }]);
+  assert.equal(r.zona, -5, "respons UTC−5 tak boleh terbaca 8 gara-gara item jam-lokal");
+  assert.equal(r.pasti, true);
+  const lemah = kalibrasiZona([{ end: "2026-12-19 03:59:59", teks: TEKS_A }]);
+  assert.equal(lemah.zona, 8);
+  assert.equal(lemah.pasti, false, "hanya suara lemah → tidak pasti");
 });

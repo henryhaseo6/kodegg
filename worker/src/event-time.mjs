@@ -41,16 +41,36 @@ export function waktuServer(s, tz = 8) {
 // berarti pasangan tanggal di teks bukan periode yang sama dengan API.
 const ZONA_SAH = new Set([8, 1, -5]);
 
+// JAM LOKAL SERVER. Respons non-UTC+8 tak seluruhnya "jam Asia yang digeser":
+// waktu BERAKHIR di batas reset harian (03:59, reset 04:00 waktu server) ditulis
+// sebagai jam lokal server region itu sendiri. Terukur 12 Des 2026, respons
+// UTC−5/UTC+1 dibanding UTC+8 untuk event yang sama: 5 dari 5 field "jam lokal"
+// = akhir 03:59 (HSR battle pass, City Fund & Store ZZZ); 0 dari 85 field yang
+// digeser zona berakhir di 03:59. Konvensi situs = server Asia, jadi akhir
+// 03:59 selalu dibaca UTC+8 — di respons zona mana pun.
+const RESET = /\s03:59(?::(?:00|59))?$/;
+const akhirReset = (raw) => RESET.test(String(raw ?? "").trim());
+
+/** start_time/end_time mentah → ISO, dengan aturan jam-lokal-server di atas. */
+export function keInstan(raw, zona, { akhir = false } = {}) {
+  return waktuServer(raw, akhir && akhirReset(raw) ? 8 : zona);
+}
+
 /**
  * Tebak zona waktu SATU respons getAnnList dari pengumuman yang menulis
  * periodenya di teks ("Event Duration 2026/12/14 04:00 - 2026/12/19 03:59").
  * Teks = server time UTC+8; API = jam dinding zona respons. Selisihnya
  * (dibulatkan ke jam) → zona. Suara terbanyak menang; seri → pilih 8.
+ *
+ * Sampel yang API-nya berakhir 03:59 = suara LEMAH: di respons zona apa pun ia
+ * cocok dengan teks (jam lokal server), jadi selalu "memilih" 8 tanpa membuktikan
+ * apa-apa. Dipakai hanya bila tak ada suara kuat — `pasti: false`.
  * @param {{ end: string, teks: string }[]} items  end = end_time mentah API
- * @returns {{ zona: number, suara: Record<string, number> } | null}
+ * @returns {{ zona: number, suara: Record<string, number>, pasti: boolean } | null}
  */
 export function kalibrasiZona(items) {
-  const suara = {};
+  const kuat = {};
+  const lemah = {};
   for (const { end, teks } of items ?? []) {
     const p = parsePeriod(teks);
     const apiNaif = Date.parse(String(end ?? "").trim().replace(" ", "T") + "Z");
@@ -60,10 +80,13 @@ export function kalibrasiZona(items) {
     if (Math.abs(selisih - Math.round(selisih)) > 0.05) continue; // teks presisi menit
     const zona = 8 - Math.round(selisih);
     if (!ZONA_SAH.has(zona)) continue;
-    suara[zona] = (suara[zona] ?? 0) + 1;
+    const kotak = akhirReset(end) ? lemah : kuat;
+    kotak[zona] = (kotak[zona] ?? 0) + 1;
   }
-  const urut = Object.entries(suara).sort((a, b) => b[1] - a[1] || (a[0] === "8" ? -1 : b[0] === "8" ? 1 : 0));
-  return urut.length ? { zona: Number(urut[0][0]), suara } : null;
+  const menang = (suara) => Object.entries(suara).sort((a, b) => b[1] - a[1] || (a[0] === "8" ? -1 : b[0] === "8" ? 1 : 0))[0];
+  if (Object.keys(kuat).length) return { zona: Number(menang(kuat)[0]), suara: kuat, pasti: true };
+  if (Object.keys(lemah).length) return { zona: Number(menang(lemah)[0]), suara: lemah, pasti: false };
+  return null;
 }
 
 /**

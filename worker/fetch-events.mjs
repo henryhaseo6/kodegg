@@ -17,7 +17,7 @@ import { fileURLToPath } from "node:url";
 
 import { GAMES as REGISTRY } from "./src/games.mjs";
 import { fetchHoyolabEvents } from "./src/sources/hoyolab.mjs";
-import { waktuServer, rapikanWaktuEvent, kalibrasiZona } from "./src/event-time.mjs";
+import { waktuServer, rapikanWaktuEvent, kalibrasiZona, keInstan } from "./src/event-time.mjs";
 
 const evKey = (e) => `${e.game}:${typeof e.title === "object" ? e.title.en : e.title}`;
 
@@ -112,10 +112,10 @@ async function fetchGame(id, meta) {
   // Zona waktu jam di respons ini. `list.timezone` TIDAK dipakai: ia selalu 8
   // walau jamnya ditulis di UTC+1/−5 (lihat src/event-time.mjs). Dikalibrasi dari
   // teks. Respons UTC+8 DIUTAMAKAN: itu jadwal server Asia (konvensi situs). Cache
-  // region lain menulis sebagian pengumuman dalam jam lokal server-nya sendiri
-  // ("03:59 server time" Amerika) — terukur 2 dari 16 pengumuman ZZZ meleset 13
-  // jam walau sudah dikalibrasi. Jadi: ambil ulang sampai dapat UTC+8 (maks 5x),
-  // baru pakai hasil kalibrasi bila tak kunjung dapat.
+  // region lain menulis akhir "03:59 server time" dalam jam lokal server-nya
+  // sendiri — itu ditangani keInstan() (akhir 03:59 selalu dibaca UTC+8). Respons
+  // UTC+8 tetap diutamakan karena paling sedikit asumsinya: ambil ulang sampai
+  // dapat (maks 5x), baru pakai hasil kalibrasi bila tak kunjung dapat.
   const kalibrasi = (l) =>
     kalibrasiZona((l.list ?? []).flatMap((g) => g.list ?? []).map((e) => ({ end: e.end_time, teks: descEn.get(e.ann_id) })));
   let kal = kalibrasi(list);
@@ -129,7 +129,7 @@ async function fetchGame(id, meta) {
   }
   if (cadangan) ({ list, kal } = cadangan);
   const tz = kal?.zona ?? 8;
-  console.log(`  [${id}] zona jam API: UTC${tz >= 0 ? "+" : ""}${tz} ${kal ? `(suara ${JSON.stringify(kal.suara)})` : "(TAK TERKALIBRASI — anggap +8)"}`);
+  console.log(`  [${id}] zona jam API: UTC${tz >= 0 ? "+" : ""}${tz} ${kal ? `(suara ${kal.pasti ? "" : "lemah "}${JSON.stringify(kal.suara)})` : "(TAK TERKALIBRASI — anggap +8)"}`);
   if (tz !== 8 || !kal) {
     const pesan = kal ? `hanya dapat respons UTC${tz >= 0 ? "+" : ""}${tz} — sebagian event ${id} bisa memakai jadwal server region lain` : `tak ada pengumuman berperiode di teks — jam event ${id} dianggap UTC+8, bisa meleset 7/13 jam`;
     if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Zona waktu event ${id}::${pesan}`);
@@ -152,7 +152,7 @@ async function fetchGame(id, meta) {
     for (const e of group.list ?? []) {
       if (!e.banner) continue; // tanpa banner = notis teks (maintenance dsb) → skip
       // Pengumuman PERMANEN (berakhir 2030/2035) = notice tetap, bukan event.
-      const endMs = Date.parse(toISO(e.end_time, tz) ?? "");
+      const endMs = Date.parse(keInstan(e.end_time, tz, { akhir: true }) ?? "");
       if (Number.isFinite(endMs) && endMs > FAR) continue;
       const title = strip(e.title);
       const sub = strip(e.subtitle);
@@ -160,7 +160,7 @@ async function fetchGame(id, meta) {
       const isBanner = BANNER_RE.test(title) || BANNER_RE.test(sub) || /卡池/.test(tag);
       // Mulai event sebenarnya dari teks ("Event Duration ..."), bila akhirnya cocok
       // dengan end_time API; kalau tidak, tetap waktu tayang pengumuman.
-      const waktu = rapikanWaktuEvent({ startsAt: toISO(e.start_time, tz), endsAt: toISO(e.end_time, tz), teks: descEn.get(e.ann_id) });
+      const waktu = rapikanWaktuEvent({ startsAt: toISO(e.start_time, tz), endsAt: keInstan(e.end_time, tz, { akhir: true }), teks: descEn.get(e.ann_id) });
       out.push({
         game: id,
         gameName: meta.name,
