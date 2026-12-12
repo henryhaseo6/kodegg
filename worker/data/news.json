@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-12T03:02:51.130Z",
+  "updatedAt": "2026-12-12T04:03:26.098Z",
   "counts": {
-    "active": 83,
+    "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
+        "id": "\"Fantasi Kosmis Tanpa Nama\" | Firefly • Afterflare"
+      },
+      "excerpt": {
+        "en": "\"It's been a while. Now that I've claimed the Glamoth legacy from Terra Innominata, I can finally meet you in the sunlight. Just an ordinary girl, getting to know you all over agai",
+        "id": "\"Sudah lama tidak berjumpa. Kini setelah mewarisi peninggalan Glamoth dari Terra Innominata, akhirnya aku bisa bertemu denganmu di bawah sinar matahari. Hanya seorang gadis biasa y"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/c3f6068de75c2d1fb015e2adec8e4249_787842982423419897.png",
+      "url": "https://www.hoyolab.com/article/47766117",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-12T04:00:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -644,22 +660,6 @@
       "url": "https://www.hoyolab.com/article/47722951",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-08T04:00:03.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
-        "id": "Program Khusus \"Honkai: Star Rail\" Versi 4.8 \"Pengembara dari Rol Film\""
-      },
-      "excerpt": {
-        "en": "🕙 2026/12/11 19:30 (UTC+8) The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program will release on 2026/12/11 19:30 (UTC+8). \"The phantom of Finality retur",
-        "id": "🕙 11 Desember 2026 19:30 (UTC+8) Program Khusus \"Honkai: Star Rail\" Versi 4.8 \"Pengembara dari Rol Film\" akan dirilis pada 11 Desember 2026 19:30 (UTC+8). Bayangan Finality muncul"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/65ed90282e63851c0e85b2a2287a950f_4079451476279926327.jpg",
-      "url": "https://www.hoyolab.com/article/47713469",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-07T10:00:03.000Z"
     },
     {
       "game": "gi",
@@ -1316,7 +1316,9 @@
       "url": "https://www.hoyolab.com/article/47472245",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-17T04:00:03.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1331,10 +1333,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1794412800000/zyz7tehp98nicjmwg4-1794454077364.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5788",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-12T03:33:54.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-12T03:33:54.000Z",
+      "archivedAt": "2026-12-12T04:03:26.098Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4716,23 +4717,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5076",
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-09T04:11:10.000Z",
-      "archivedAt": "2026-08-08T05:01:18.068Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Genshin Impact Version 7.0 Device Performance Requirements Preview",
-        "id": "Pemberitahuan Persyaratan Performa Perangkat untuk Genshin Impact Versi 7.0"
-      },
-      "excerpt": {
-        "en": "Dear Traveler, Now entering its sixth year since launch, Genshin Impact continues to evolve with frequent content updates and enhanced graphical presentation. And above all else, t",
-        "id": "Dear Traveler, Sejak resmi dirilis, Genshin Impact akan segera memasuki tahun keenam. Di samping terus menghadirkan konten baru dan meningkatkan kualitas visual, tim pengembang jug"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/08/05c288b456815fbaf6aeb54f362f4f9f_8460316244770188753.png",
-      "url": "https://www.hoyolab.com/article/45785814",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-09T04:10:05.000Z",
       "archivedAt": "2026-08-08T05:01:18.068Z"
     }
   ]
