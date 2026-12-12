@@ -134,8 +134,8 @@ const DICT = {
     "fav.metaTitle": "Game Favorit — KodeGG",
     "fav.metaDesc": "Game yang kamu simpan di KodeGG. Akses cepat ke kode & event game favoritmu.",
     "fav.title": "Game favorit",
-    "fav.desc": "Game yang kamu simpan. Klik ikon hati di Jelajah Game untuk menambah.",
-    "fav.empty": "Belum ada favorit. Buka Jelajah Game dan klik ikon hati untuk menyimpan.",
+    "fav.desc": "Game yang kamu simpan di perangkat ini. Tekan ★ di halaman game, Beranda, atau Jelajah untuk menambah.",
+    "fav.empty": "Belum ada favorit. Buka Jelajah atau halaman game mana pun, lalu tekan ★ untuk menyimpan.",
     "fav.browse": "Jelajah Game",
 
     "foot.updated": "Terakhir diperbarui",
@@ -266,8 +266,8 @@ const DICT = {
     "fav.metaTitle": "Saved Games — KodeGG",
     "fav.metaDesc": "The games you saved on KodeGG. Quick access to your favorite games' codes & events.",
     "fav.title": "Saved games",
-    "fav.desc": "Games you've saved. Tap the heart icon on Browse Games to add.",
-    "fav.empty": "No saved games yet. Open Browse Games and tap the heart icon to save.",
+    "fav.desc": "Games you've saved on this device. Tap ★ on a game page, Home, or Browse to add.",
+    "fav.empty": "No saved games yet. Open Browse or any game page and tap ★ to save.",
     "fav.browse": "Browse Games",
 
     "foot.updated": "Last updated",

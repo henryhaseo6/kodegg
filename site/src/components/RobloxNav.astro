@@ -1,0 +1,19 @@
+---
+// Sub-navigasi vertikal Roblox (tampilan Konsol): semua game · kode minggu ini
+// · kode promo. active = "all" | "week" | "promo".
+import { robloxHome } from "../lib/routes.mjs";
+const { lang, active = "all" } = Astro.props;
+const id = lang === "id";
+const items = [
+  { k: "all", label: id ? "Semua game" : "All games", href: robloxHome(lang) },
+  { k: "week", label: id ? "Kode minggu ini" : "Codes this week", href: `/${lang}/roblox/codes-this-week/` },
+  { k: "promo", label: id ? "Kode promo" : "Promo codes", href: `/${lang}/roblox/promo-codes/` },
+];
+---
+
+<nav class="rb-nav" aria-label="Roblox">
+  <span class="rb-nav-tag">ROBLOX</span>
+  {items.map((it) => (
+    <a href={it.href} class:list={{ on: it.k === active }} aria-current={it.k === active ? "page" : undefined}>{it.label}</a>
+  ))}
+</nav>

@@ -1,27 +1,33 @@
 ---
-// Beranda — agregasi ringkas: hero + kode redeem terbaru + berita & event +
-// game trending. Tiap section menaut ke halaman penuh.
+// Beranda — tampilan "Konsol" (Des 2026), acuan desain K10 (desktop) & K19
+// (HP). Isinya ringkasan yang menaut ke halaman penuh:
+//   kiri : kode baru masuk (mobile) · kode Roblox terbaru · berita & event · game trending
+//   kanan: berakhir segera · game kamu (favorit) · Roblox teramai · kode promo · YouTube
+// Di HP kedua kolom dilebur jadi satu urutan (display: contents + order).
+import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
-import FeedCard from "./FeedCard.astro";
+import CodeRow from "./CodeRow.astro";
+import FeedRow from "./FeedRow.astro";
 import FeedModal from "./FeedModal.astro";
+import CopyScript from "./CopyScript.astro";
 import CountdownScript from "./CountdownScript.astro";
 import { t } from "../lib/i18n.mjs";
-import { route, langPaths } from "../lib/routes.mjs";
+import { route, langPaths, robloxHome } from "../lib/routes.mjs";
+import { feedPayload } from "../lib/feedPayload.mjs";
+import { iconUrl } from "../../../worker/src/games.mjs";
+import { loadRobloxGame } from "../lib/roblox.mjs";
 
-const { lang, codes, catalog, feed, roblox } = Astro.props;
+const { lang, codes, catalog, feed, roblox, promo } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const L = (p) => `/${lang}${p}${p.endsWith("/") ? "" : "/"}`;
 const fmtNum = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
 const nowMs = Date.now();
-const fmtDate = (iso) =>
-  new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
 
-const topCodes = codes.active.slice(0, 8);
+const topCodes = codes.active.slice(0, 10);
 const topRoblox = roblox?.top ?? []; // kode Roblox terbaru (RoCodes)
 const trendingRoblox = roblox?.trending ?? []; // game Roblox teramai (dinamis/jam)
-// Pemain konkuren → ringkas. Hindari regex literal di frontmatter .astro.
 function fmtPlayers(n) {
   if (n >= 1e6) {
     const m = (n / 1e6).toFixed(1);
@@ -30,354 +36,500 @@ function fmtPlayers(n) {
   if (n >= 1e3) return Math.round(n / 1e3) + "K";
   return String(n);
 }
-const topFeed = feed.items.slice(0, 8); // event + berita tercampur, terbaru dulu
-const trending = [...catalog.games].sort((a, b) => a.pop - b.pop).slice(0, 7); // 7 = pas 1 baris desktop
+const topFeed = feed.items.slice(0, 6); // event + berita tercampur, terbaru dulu
+const trending = [...catalog.games].sort((a, b) => a.pop - b.pop).slice(0, 8);
+const slugOf = Object.fromEntries(catalog.games.map((g) => [g.id, g.slug]));
 
-// Statistik hero. Lime (--acc) = umum/mobile; ungu (--acc2) = vertikal Roblox.
-const stats = [
-  [fmtNum(codes.counts.active), tr("stat.active"), "var(--acc)"],
-  [fmtNum(catalog.games.length), tr("stat.games"), "var(--acc)"],
-  [fmtNum(roblox?.counts?.active ?? 0), id ? "kode Roblox" : "Roblox codes", "var(--acc2)"],
-  [fmtNum(roblox?.gamesCount ?? 0), id ? "game Roblox" : "Roblox games", "var(--acc2)"],
-  [fmtNum(feed.counts.events), id ? "event" : "events", "var(--acc)"],
-  [fmtNum(feed.counts.news), id ? "berita" : "articles", "var(--acc)"],
+// Berakhir segera: event/banner yang masih berjalan, paling cepat selesai dulu.
+const ending = feed.items
+  .filter((it) => it.kind === "event" && Date.parse(it.endsAt ?? "") > nowMs && Date.parse(it.startsAt ?? "") <= nowMs)
+  .sort((a, b) => Date.parse(a.endsAt) - Date.parse(b.endsAt))
+  .slice(0, 6);
+
+// Game kamu: daftar kecil semua game (mobile + Roblox teramai) untuk dicocokkan
+// dengan favorit di localStorage oleh skrip — HTML statis tak tahu favoritmu.
+const activeBy = {};
+for (const c of codes.active) activeBy[c.game] = (activeBy[c.game] ?? 0) + 1;
+const favPool = [
+  ...catalog.games.map((g) => ({ id: g.id, n: g.name, i: g.cover ?? "", h: g.hasCodes ? L(`/game/${g.slug}`) : "", c: activeBy[g.id] ?? 0 })),
+  ...trendingRoblox.map((g) => ({ id: g.id, n: g.name, i: g.icon, h: `${L("/roblox/")}${g.slug}/`, c: g.codeCount, r: 1 })),
 ];
 
-const SectionHead = "font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:26px; letter-spacing:-0.02em; color:#fff; margin:0;";
-const More = "font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:var(--acc); text-decoration:none;";
+const stats = [
+  { n: fmtNum(codes.counts.active), label: id ? "kode mobile aktif" : "active mobile codes", href: route("codes", lang) },
+  { n: fmtNum(roblox?.counts?.active ?? 0), label: id ? "kode Roblox aktif" : "active Roblox codes", href: robloxHome(lang), rbx: true },
+  { n: fmtNum(feed.counts.events), label: id ? "event & banner" : "events & banners", href: route("news", lang) },
+  { n: fmtNum(catalog.games.length), label: id ? "game mobile" : "mobile games", href: route("discover", lang) },
+];
+const promoCode = promo?.active?.[0] ?? null;
+
+// Pintasan di bawah kolom cari: game POPULER (statis, untuk pengunjung baru);
+// skrip menggantinya dengan "Game kamu" bila ada favorit di perangkat ini.
+const popular = [
+  ...trending.filter((g) => g.hasCodes).slice(0, 6).map((g) => ({ n: g.name, i: g.cover ?? "", h: L(`/game/${g.slug}`), c: activeBy[g.id] ?? 0 })),
+  ...trendingRoblox.filter((g) => g.codeCount > 0).slice(0, 2).map((g) => ({ n: g.name, i: g.icon, h: `${L("/roblox/")}${g.slug}/`, c: g.codeCount, r: 1 })),
+];
+// Kapan tiap kode aktif pertama kali tercatat, per game → badge "+N baru sejak
+// kunjunganmu" (dihitung di browser terhadap waktu kunjungan sebelumnya).
+const seen = {};
+for (const c of codes.active) if (c.firstSeenMs) (seen[c.game] ??= []).push(c.firstSeenMs);
+for (const g of await Promise.all(trendingRoblox.map((x) => loadRobloxGame(x.slug)))) {
+  if (!g) continue;
+  for (const c of g.active) {
+    const ms = Date.parse(c.firstSeenAt ?? "");
+    if (ms) (seen[g.id] ??= []).push(ms);
+  }
+}
+const nMobileMore = Math.max(0, codes.counts.active - 5);
 ---
 
 <Header lang={lang} active={null} paths={langPaths("home")} />
 
-<main id="main">
-  <!-- HERO -->
-  <section class="gg-hero" style="max-width:1280px; margin:0 auto; padding:36px 28px 26px;">
-    <div class="gg-hero-badge" style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.16em; color:var(--acc); margin-bottom:18px;">
-      <span class="gg-pulse" style="width:7px; height:7px; border-radius:50%; background:var(--ok); animation:glowPulse 1.8s infinite;"></span>
-      {id ? "OTOMATIS · DIPERBARUI TIAP JAM" : "AUTOMATED · UPDATED HOURLY"}
-    </div>
-    <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:clamp(28px,4.5vw,44px); line-height:1.04; letter-spacing:-0.03em; color:#fff; margin:0 0 18px; text-wrap:balance;">
-      {id ? "Semua info game online & Roblox, di satu tempat." : "All your online game & Roblox info, in one place."}
-    </h1>
-    <p style="font-size:17px; line-height:1.55; color:var(--muted); margin:0 0 30px;">
-      {id ? "Kode redeem game online & Roblox, event & banner, dan berita — ditarik otomatis dari sumber tepercaya dan diperbarui tiap jam." : "Redeem codes for online games & Roblox, events & banners, and news — pulled automatically from trusted sources and refreshed hourly."}
-    </p>
-    <div class="gg-stats" style="display:flex; flex-wrap:wrap; gap:26px;">
-      {stats.map(([n, label, color]) => (
-        <div class="gg-stat" style="display:flex; align-items:baseline; gap:8px;">
-          <span style={`font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:24px; color:${color};`}>{n}</span>
-          <span style="font-family:'Space Mono',monospace; font-size:11px; color:var(--faint); text-transform:uppercase; letter-spacing:0.06em;">{label}</span>
+<main id="main" class="hp">
+  <section class="hp-hero">
+    <div class="hp-hero-l">
+      <span class="hp-kicker"><span class="kp-dot" aria-hidden="true"></span>{id ? "OTOMATIS · DIPERBARUI TIAP JAM" : "AUTOMATED · UPDATED HOURLY"}</span>
+      <h1>{id ? "Kode redeem game online & Roblox, " : "Redeem codes for online games & Roblox, "}<span>{id ? "dicek tiap jam." : "checked every hour."}</span></h1>
+      <p>
+        {id
+          ? "Kode redeem game online & Roblox, event & banner, dan berita — ditarik otomatis dari sumber tepercaya dan diperbarui tiap jam."
+          : "Redeem codes for online games & Roblox, events & banners, and news — pulled automatically from trusted sources and refreshed hourly."}
+      </p>
+      <form class="hp-search" action={route("codes", lang)} method="get" role="search">
+        <span aria-hidden="true">›</span>
+        <input name="q" type="search" autocomplete="off" placeholder={id ? "cari game atau tempel kode…" : "search a game or paste a code…"} aria-label={id ? "Cari kode atau game" : "Search codes or games"} />
+        <button type="submit" class="kg-btn-acc">{id ? "CARI" : "SEARCH"}</button>
+      </form>
+      <a class="hp-since" data-hp-since href={route("codes", lang)} hidden></a>
+      <div class="hp-quick">
+        <span class="hp-qlb"><span data-quick-lb>{id ? "GAME POPULER" : "POPULAR GAMES"}</span><a href={route("saved", lang)} data-quick-manage hidden>{id ? "kelola" : "manage"} →</a></span>
+        <div class="hp-chips" data-quick>
+          {popular.map((g) => (
+            <a class:list={["hp-chip", { rbx: g.r }]} href={g.h}>
+              {g.i && <img src={g.i} alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />}
+              <span>{g.n}</span>
+              <b>{g.c}</b>
+            </a>
+          ))}
         </div>
-      ))}
-    </div>
-  </section>
-
-  <!-- REDEEM -->
-  <section class="gg-redeem" style="max-width:1280px; margin:0 auto; padding:28px 28px;">
-    <div class="gg-sechead" style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:16px; gap:12px;">
-      <h2 style={SectionHead}>{id ? "Kode redeem terbaru" : "Latest redeem codes"}</h2>
-      <a href={route("codes", lang)} style={More}>{id ? "Semua kode" : "All codes"} →</a>
-    </div>
-    <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:16px;">
-      {topCodes.map((c) => (
-        <div class:list={["gg-card", { "gg-new-card": c.isNew }]} style={`background:var(--surface); border:1px solid ${c.isNew ? "rgba(203,255,70,0.5)" : "var(--line)"}; border-radius:16px; padding:17px; display:flex; flex-direction:column; gap:11px;${c.isNew ? " box-shadow:0 0 0 1px rgba(203,255,70,0.12),0 10px 30px rgba(203,255,70,0.08);" : ""}`}>
-          <div style="display:flex; align-items:center; gap:9px;">
-            {c.icon && <img src={c.icon} alt="" width="30" height="30" style="border-radius:8px; object-fit:cover; flex:0 0 auto;" onerror="this.style.display='none'" />}
-            {c.game ? (
-              <a href={`/${lang}/game/${c.gameSlug}/`} class="gg-game-link" style="font-size:13.5px; font-weight:700; color:var(--txt); min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; text-decoration:none;">{c.name}</a>
-            ) : (
-              <span style="font-size:13.5px; font-weight:700; color:var(--txt); min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{c.name}</span>
-            )}
-            {c.isNew && (
-              <span class="gg-new" style="flex:0 0 auto; margin-left:auto; display:inline-flex; align-items:center; gap:5px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--ink); background:var(--acc); padding:3px 7px; border-radius:7px;">
-                <span class="gg-new-dot" aria-hidden="true" style="width:4px; height:4px; border-radius:50%; background:var(--ink);" />
-                {tr("card.new")}
-              </span>
-            )}
-          </div>
-          {c.reward && <div style="font-size:12px; color:var(--muted); line-height:1.4; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{c.reward}</div>}
-          <div style="display:flex; align-items:center; gap:8px; margin-top:auto;">
-            <code style="flex:1; min-width:0; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; color:var(--acc); background:var(--bg); border:1px dashed var(--line2); border-radius:9px; padding:9px 11px; text-align:center; overflow:hidden; text-overflow:ellipsis;">{c.code ?? "—"}</code>
-            {c.code && (
-              <button class="gg-copy" data-copy={c.code} data-label={tr("card.copy")} data-done={tr("card.copied")} type="button"
-                style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; border:1px solid var(--line2); color:var(--txt); background:var(--surface2); border-radius:9px; padding:9px 12px; transition:all .15s; flex:0 0 auto;">
-                {tr("card.copy")}
-              </button>
-            )}
-          </div>
-          <div style="display:flex; justify-content:center; align-items:center; min-height:14px;">
-            {c.perm ? (
-              <span style="font-family:'Space Mono',monospace; font-size:10.5px; font-weight:700; color:var(--ok);">{id ? "Tanpa batas" : "No expiry"}</span>
-            ) : c.endsAt && Date.parse(c.endsAt) > nowMs ? (
-              <span style="display:inline-flex; align-items:center; gap:5px;">
-                <span style="font-family:'Space Mono',monospace; font-size:10px; color:var(--faint);">{tr("ev.endsIn")}</span>
-                <span data-deadline={c.endsAt} data-ended={tr("ev.ended")} style="font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--warn); white-space:nowrap;">—</span>
-              </span>
-            ) : c.date ? (
-              <span style="font-family:'Space Mono',monospace; font-size:10.5px; color:var(--faint);">{id ? "Rilis" : "Released"} {fmtDate(c.date)}</span>
-            ) : c.firstSeenAt ? (
-              <span style="font-family:'Space Mono',monospace; font-size:10.5px; color:var(--faint);">{tr("card.seen")} {fmtDate(c.firstSeenAt)}</span>
-            ) : null}
-          </div>
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <!-- KODE ROBLOX — vertikal terpisah (RoCodes), aksen ungu utk bedakan -->
-  {topRoblox.length > 0 && (
-    <section style="max-width:1280px; margin:0 auto; padding:28px 28px; background:var(--bg2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-      <div class="gg-sechead" style="display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; gap:12px; flex-wrap:wrap;">
-        <div style="display:flex; align-items:center; gap:11px; flex-wrap:wrap;">
-          <h2 style={SectionHead}>{id ? "Kode Roblox terbaru" : "Latest Roblox codes"}</h2>
-          <span style="font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:var(--acc2); border:1px solid rgba(139,107,255,0.5); background:rgba(139,107,255,0.1); padding:4px 9px; border-radius:7px;">Roblox</span>
-          <span style="display:inline-flex; align-items:center; gap:6px; font-family:'Space Mono',monospace; font-size:11px; color:var(--muted);">
-            <span class="gg-pulse" style="width:7px; height:7px; border-radius:50%; background:var(--ok); animation:glowPulse 1.8s infinite;"></span>{id ? "sync cepat" : "fast sync"}
-          </span>
-        </div>
-        <a href={L("/roblox/codes-this-week")} style={`${More} color:var(--acc); margin-right:14px;`}>{id ? "Kode minggu ini" : "Codes this week"} →</a>
-        <a href={L("/roblox")} style={`${More} color:var(--acc2);`}>{id ? "Semua game Roblox" : "All Roblox games"} →</a>
       </div>
-      <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:16px;">
-        {topRoblox.map((c) => (
-          <div class="gg-card" style="background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:17px; display:flex; flex-direction:column; gap:11px;">
-            <div style="display:flex; align-items:center; gap:9px;">
-              {c.icon && <img src={c.icon} alt="" width="30" height="30" style="border-radius:8px; object-fit:cover; flex:0 0 auto;" onerror="this.style.display='none'" />}
-              <a href={`${L("/roblox/")}${c.gameSlug}/`} class="gg-game-link" style="font-size:13.5px; font-weight:700; color:var(--txt); min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; text-decoration:none;">{c.name}</a>
-              {/* Baru & Verified berdampingan (lihat CodeCard.astro). */}
-              <span style="flex:0 0 auto; margin-left:auto; display:inline-flex; align-items:center; gap:5px;">
-                {c.isNew && (
-                  <span style="display:inline-flex; align-items:center; gap:5px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:#fff; background:var(--acc2); padding:3px 7px; border-radius:7px;">
-                    {id ? "Baru" : "New"}
-                  </span>
-                )}
-                {/* Keraguan diperiksa DULU, sama seperti CodeCard.astro: badge
-                    Verified tak boleh menutupi sumber yang menyatakan ragu.
-                    Kode ber-check/srcCheck sudah disaring keluar dari section
-                    ini, jadi cabang ini pengaman lapis kedua — kalau saringannya
-                    kelak dilonggarkan, badgenya tetap jujur. */}
-                {c.verified && !c.check && !c.srcCheck && (
-                  <span style="display:inline-flex; align-items:center; gap:4px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--ink); background:var(--ok); padding:3px 7px; border-radius:7px;">
-                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5" /></svg>Verified
-                  </span>
-                )}
-                {(c.check || c.srcCheck) && (
-                  <span title={tr("card.checkHint")} style="display:inline-flex; align-items:center; gap:4px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--warn); background:rgba(255,177,60,0.16); padding:3px 7px; border-radius:7px; cursor:help;">
-                    {tr("card.check")}
-                  </span>
-                )}
+    </div>
+    <div class="hp-stats">
+      {stats.map((s) => (
+        <a href={s.href} class:list={{ rbx: s.rbx }}>
+          <b>{s.n}</b>
+          <span>{s.label}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <div class="hp-grid">
+    <div class="hp-col">
+      <!-- BARU MASUK — satu panel, tab MOBILE | ROBLOX. HP: 5 baris per tab. -->
+      <section class="hp-p o1" aria-labelledby="hp-baru">
+        <div class="hp-ph">
+          <h2 id="hp-baru">{id ? "Baru masuk" : "Just in"}</h2>
+          {topRoblox.length > 0 && (
+            <span class="hp-tabs" role="tablist" aria-label={id ? "Jenis kode" : "Code type"}>
+              <button type="button" role="tab" aria-selected="true" data-tab="m">MOBILE</button>
+              <button type="button" role="tab" aria-selected="false" data-tab="r" class="rb">ROBLOX</button>
+            </span>
+          )}
+          <span class="hp-fill"></span>
+          <a href={route("codes", lang)} data-tab-link="m">{id ? "semua kode" : "all codes"} →</a>
+          <a href={L("/roblox/codes-this-week")} class="rbx" data-tab-link="r" hidden>{id ? "minggu ini" : "this week"} →</a>
+        </div>
+        <div class="hp-pane" data-pane="m" role="tabpanel">
+          <div class="kr-head" aria-hidden="true"><span>GAME</span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
+          <div class="hp-rows">{topCodes.map((c) => <CodeRow card={c} lang={lang} />)}</div>
+          <a class="hp-allrow" href={route("codes", lang)}>{id ? `lihat ${fmtNum(nMobileMore)} kode lainnya →` : `see ${fmtNum(nMobileMore)} more codes →`}</a>
+        </div>
+        {topRoblox.length > 0 && (
+          <div class="hp-pane" data-pane="r" role="tabpanel" hidden>
+            <div class="kr-head" aria-hidden="true"><span>GAME</span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
+            <div class="hp-rows">{topRoblox.map((c) => <CodeRow card={c} lang={lang} gameBase="roblox" rbx />)}</div>
+            <a class="hp-allrow rbx" href={robloxHome(lang)}>{id ? `semua ${fmtNum(roblox?.gamesCount ?? 0)} game Roblox →` : `all ${fmtNum(roblox?.gamesCount ?? 0)} Roblox games →`}</a>
+          </div>
+        )}
+      </section>
+
+      <AdSlot kind="inline" lang={lang} class="o1" />
+
+      <!-- BERITA & EVENT — kartu klik → modal (gambar utuh) -->
+      {topFeed.length > 0 && (
+        <section class="hp-p o6" aria-labelledby="hp-news">
+          <div class="hp-ph"><h2 id="hp-news">{id ? "Berita & event terbaru" : "Latest news & events"}</h2><a href={route("news", lang)}>{id ? "semua update" : "all updates"} →</a></div>
+          <div class="hp-feed">{topFeed.map((it) => <FeedRow it={it} lang={lang} />)}</div>
+        </section>
+      )}
+
+      <!-- GAME TRENDING (mobile) -->
+      <section class="hp-p o7" aria-labelledby="hp-trend">
+        <div class="hp-ph"><h2 id="hp-trend">{id ? "Game trending" : "Trending games"}</h2><a href={route("discover", lang)}>{id ? "jelajah semua" : "browse all"} →</a></div>
+        <ul class="hp-trend">
+          {trending.map((g) => (
+            <li>
+              <span class="hp-ic">{g.cover && <img src={g.cover} alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.style.display='none'" />}</span>
+              <span class="hp-tx">
+                {g.hasCodes ? <a href={L(`/game/${g.slug}`)}>{g.name}</a> : <span>{g.name}</span>}
+                <small>{(g.genreLabels ?? []).slice(0, 2).join(" · ")}{g.rating ? ` · ★ ${g.rating}` : ""}</small>
               </span>
-            </div>
-            {c.reward && <div style="font-size:12px; color:var(--muted); line-height:1.4; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{c.reward}</div>}
-            <div style="display:flex; align-items:center; gap:8px; margin-top:auto;">
-              <code style="flex:1; min-width:0; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; color:var(--acc2); background:var(--bg); border:1px dashed var(--line2); border-radius:9px; padding:9px 11px; text-align:center; overflow:hidden; text-overflow:ellipsis;">{c.code ?? "—"}</code>
-              {c.code && (
-                <button class="gg-copy2" data-copy={c.code} data-label={tr("card.copy")} data-done={tr("card.copied")} type="button"
-                  style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; border:1px solid rgba(139,107,255,0.4); color:var(--acc2); background:var(--surface2); border-radius:9px; padding:9px 12px; transition:all .15s; flex:0 0 auto;">
-                  {tr("card.copy")}
+              {g.hasActiveCodes ? <b class="hp-has">{activeBy[g.id] ?? 0} {id ? "kode" : "codes"}</b> : <span class="hp-none">{tr("cat.browseOnly")}</span>}
+              <button class="hp-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={id ? "Favorit" : "Save"}>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"></path></svg>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+
+    <div class="hp-col hp-side">
+      <!-- BERAKHIR SEGERA -->
+      {ending.length > 0 && (
+        <section class="hp-p o2" aria-labelledby="hp-end">
+          <div class="hp-ph"><h2 id="hp-end" class="hp-warn">{id ? "Berakhir segera" : "Ending soon"}</h2><a href={route("news", lang)}>{id ? "semua event" : "all events"} →</a></div>
+          <ul class="hp-list">
+            {ending.map((it) => (
+              <li>
+                <button type="button" class="hp-row" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
+                  <span class="hp-ic sm"><img src={iconUrl(it.game)} alt="" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
+                  <span class="hp-tx">
+                    <span class="hp-t">{it.title}</span>
+                    <small>{it.gameName} · {it.type === "banner" ? "BANNER" : "EVENT"}</small>
+                  </span>
+                  <b class="hp-left" data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</b>
                 </button>
-              )}
-            </div>
-            <div style="display:flex; justify-content:center; align-items:center; min-height:14px;">
-              {c.endsAt && Date.parse(c.endsAt) > nowMs ? (
-                <span style="display:inline-flex; align-items:center; gap:5px;">
-                  <span style="font-family:'Space Mono',monospace; font-size:10px; color:var(--faint);">{tr("ev.endsIn")}</span>
-                  <span data-deadline={c.endsAt} data-ended={tr("ev.ended")} style="font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--warn); white-space:nowrap;">—</span>
-                </span>
-              ) : c.date ? (
-                <span style="font-family:'Space Mono',monospace; font-size:10.5px; color:var(--faint);">{id ? "Rilis" : "Released"} {fmtDate(c.date)}</span>
-              ) : c.firstSeenAt ? (
-                <span style="font-family:'Space Mono',monospace; font-size:10.5px; color:var(--faint);">{tr("card.seen")} {fmtDate(c.firstSeenAt)}</span>
-              ) : null}
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
-  <!-- BERITA & EVENT — kartu klik → modal (sama seperti halaman feed) -->
-  {topFeed.length > 0 && (
-    <section style="max-width:1280px; margin:0 auto; padding:28px 28px; background:var(--bg2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-      <div class="gg-sechead" style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:16px; gap:12px;">
-        <h2 style={SectionHead}>{id ? "Berita & event terbaru" : "Latest news & events"}</h2>
-        <a href={route("news", lang)} style={More}>{id ? "Semua update" : "All updates"} →</a>
-      </div>
-      <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(268px,100%),1fr)); gap:16px;">
-        {topFeed.map((it) => <FeedCard it={it} lang={lang} />)}
-      </div>
-    </section>
-  )}
+      <!-- GAME KAMU — diisi skrip dari favorit (localStorage) -->
+      <section class="hp-p o3" aria-labelledby="hp-mine">
+        <div class="hp-ph"><h2 id="hp-mine">{id ? "Game kamu" : "Your games"}</h2><a href={route("saved", lang)}>{id ? "kelola" : "manage"} →</a></div>
+        <ul class="hp-list" data-mine></ul>
+        <p class="hp-empty" data-mine-empty>
+          {id ? "Belum ada favorit. Tekan ★ di game mana pun — kodenya akan muncul di sini dan bisa dikirimi notifikasi." : "No favourites yet. Tap ★ on any game — its codes show up here and can send you notifications."}
+        </p>
+        <script type="application/json" data-mine-pool set:html={JSON.stringify(favPool)} />
+        <script type="application/json" data-hp-seen set:html={JSON.stringify(seen)} />
+      </section>
 
-  <!-- TRENDING GAMES -->
-  <section style="max-width:1280px; margin:0 auto; padding:28px 28px;">
-    <div class="gg-trend-head" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-bottom:16px;">
-      <h2 class="gg-trend-title" style={SectionHead}>{id ? "Game trending" : "Trending games"}</h2>
-      <a href={route("discover", lang)} style={`${More} margin-left:auto;`}>{id ? "Jelajah semua" : "Browse all"} →</a>
-    </div>
-    <div class="gg-trend-grid" style="display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:16px;">
-      {trending.map((g) => (
-        <article class="gg-card" style="display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; width:100%; max-width:260px; margin-inline:auto;">
-          <div style="position:relative; aspect-ratio:1/1; background:var(--surface2);">
-            {g.cover ? (
-              <img src={g.cover} alt={g.name} width="256" height="256" loading="lazy" decoding="async"
-                style="width:100%; height:100%; object-fit:cover; display:block;"
-                onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--surface2),var(--bg2))';" />
-            ) : (
-              <span aria-hidden="true" style="display:block; width:100%; height:100%; background:linear-gradient(135deg,var(--surface2),var(--bg2));" />
-            )}
-            <button class="gg-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={lang === "id" ? "Favorit" : "Save"}
-              style="position:absolute; top:8px; right:8px; width:30px; height:30px; border-radius:9px; border:1px solid var(--line2); background:rgba(9,12,18,0.72); color:var(--muted); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0;">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg>
-            </button>
-            {g.hasActiveCodes && (
-              <span style="position:absolute; bottom:8px; left:8px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--ink); background:var(--acc); padding:3px 7px; border-radius:6px;">
-                {tr("cat.hasCodes")}
-              </span>
-            )}
-          </div>
-          <div style="padding:12px 13px; display:flex; flex-direction:column; gap:6px; flex:1;">
-            <div style="font-size:13.5px; font-weight:700; color:var(--txt); line-height:1.2; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{g.name}</div>
-            <div style="font-family:'Space Mono',monospace; font-size:10.5px; color:var(--faint);">
-              {(g.genreLabels ?? []).slice(0, 2).join(" · ")}{g.rating ? ` · ★ ${g.rating}` : ""}
-            </div>
-            <div style="margin-top:auto; padding-top:4px;">
-              {g.hasCodes ? (
-                <a href={L(`/game/${g.slug}`)} style="display:inline-block; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--acc); text-decoration:none; border-bottom:1px solid rgba(203,255,70,0.35);">
-                  {tr("cat.viewCodes")} →
+      <!-- ROBLOX TERAMAI -->
+      {trendingRoblox.length > 0 && (
+        <section class="hp-p o5" aria-labelledby="hp-hot">
+          <div class="hp-ph"><h2 id="hp-hot">{id ? "Roblox teramai" : "Most-played Roblox"}</h2><a href={robloxHome(lang)} class="rbx">{fmtNum(roblox?.gamesCount ?? 0)} game →</a></div>
+          <ol class="hp-list hp-hot">
+            {trendingRoblox.map((g, i) => (
+              <li>
+                <a class="hp-row" href={`${L("/roblox/")}${g.slug}/`}>
+                  <span class="hp-rank">{String(i + 1).padStart(2, "0")}</span>
+                  <span class="hp-ic sm"><img src={g.icon} alt="" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
+                  <span class="hp-tx">
+                    <span class="hp-t">{g.name}</span>
+                    {g.players ? (
+                      <small class="hp-live" title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}>
+                        <i aria-hidden="true"></i><b>{fmtPlayers(g.players)}</b> {id ? "sedang main" : "playing now"}
+                      </small>
+                    ) : (
+                      <small>{g.genre}</small>
+                    )}
+                  </span>
+                  {g.codeCount > 0 ? <b class="hp-rbxn">{g.codeCount} {id ? "kode" : "codes"}</b> : <span class="hp-none">{id ? "0 kode" : "0 codes"}</span>}
                 </a>
-              ) : (
-                <span style="font-family:'Space Mono',monospace; font-size:11px; color:var(--faint);">{tr("cat.browseOnly")}</span>
-              )}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      <AdSlot kind="side" lang={lang} class="o5" />
+
+      <!-- KODE PROMO ROBLOX + YOUTUBE -->
+      <section class="hp-p o8" aria-labelledby="hp-promo">
+        {promoCode && (
+          <>
+            <div class="hp-ph"><h2 id="hp-promo">{id ? "Kode promo Roblox" : "Roblox promo code"}</h2><a href={L("/roblox/promo-codes")} class="rbx">{id ? "arsip promo" : "promo archive"} →</a></div>
+            <div class="hp-promo">
+              <code>{promoCode.code}</code>
+              <button class="kr-copy" data-copy={promoCode.code} data-label={tr("card.copy")} data-done={tr("card.copied")} type="button">{tr("card.copy")}</button>
+              <small>{promoCode.reward} · {id ? "ditukar di roblox.com/promocodes" : "redeem at roblox.com/promocodes"}</small>
             </div>
-          </div>
-        </article>
-      ))}
+          </>
+        )}
+        <a class="hp-yt" href="https://www.youtube.com/@KodeGGCodes" target="_blank" rel="me noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          <span><b>YOUTUBE KODEGG</b><small>{id ? "Video kode baru tiap hari · tiap game punya playlist" : "New-code videos daily · a playlist for every game"}</small></span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </section>
     </div>
-  </section>
-
-
-  <!-- TRENDING ROBLOX — game teramai (pemain terbanyak, dinamis tiap jam) -->
-  {trendingRoblox.length > 0 && (
-    <section style="max-width:1280px; margin:0 auto; padding:28px 28px;">
-      <div class="gg-trend-head" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-bottom:16px;">
-        <h2 class="gg-trend-title" style={SectionHead}>{id ? "Game Roblox trending" : "Trending Roblox games"}</h2>
-        <span style="flex:none; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:var(--acc2); border:1px solid rgba(139,107,255,0.5); background:rgba(139,107,255,0.1); padding:4px 9px; border-radius:7px;">Roblox</span>
-        <a href={L("/roblox")} style={`${More} color:var(--acc2); margin-left:auto;`}>{id ? "Jelajah semua" : "Browse all"} →</a>
-      </div>
-      <div class="gg-trend-grid" style="display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:16px;">
-        {trendingRoblox.map((g) => (
-          <article class="gg-card" style="display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; width:100%; max-width:260px; margin-inline:auto;">
-            <div style="position:relative; aspect-ratio:1/1; background:var(--surface2);">
-              <img src={g.icon} alt={g.name} width="256" height="256" loading="lazy" decoding="async"
-                style="width:100%; height:100%; object-fit:cover; display:block;"
-                onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--surface2),var(--bg2))';" />
-              <button class="gg-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={id ? "Favorit" : "Save"}
-                style="position:absolute; top:8px; right:8px; width:30px; height:30px; border-radius:9px; border:1px solid var(--line2); background:rgba(9,12,18,0.72); color:var(--muted); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0;">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg>
-              </button>
-              {/* Badge HANYA bila benar-benar ada kode aktif. Sebelumnya biner
-                  (Verified / "Ada kode") tanpa memeriksa jumlahnya, sehingga
-                  Murder Mystery 2 — 395rb pemain, 0 kode aktif, 22 di arsip —
-                  tetap memajang "Ada kode" dan menjanjikan sesuatu yang tak ada
-                  di halamannya. Kartu mobile sudah memakai disiplin ini
-                  (hasActiveCodes); di sini terlewat. */}
-              {g.codeCount > 0 && (g.verified ? (
-                <span style="position:absolute; bottom:8px; left:8px; display:inline-flex; align-items:center; gap:4px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--ink); background:var(--ok); padding:3px 7px; border-radius:6px;">✓ Verified</span>
-              ) : (
-                <span style="position:absolute; bottom:8px; left:8px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:#fff; background:var(--acc2); padding:3px 7px; border-radius:6px;">{tr("cat.hasCodes")}</span>
-              ))}
-            </div>
-            <div style="padding:12px 13px; display:flex; flex-direction:column; gap:6px; flex:1;">
-              <div style="font-size:13.5px; font-weight:700; color:var(--txt); line-height:1.2; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{g.name}</div>
-              <div style="font-family:'Space Mono',monospace; font-size:10.5px; color:var(--faint); display:flex; align-items:center; gap:5px;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                {g.players ? `${fmtPlayers(g.players)} ${id ? "pemain" : "players"}` : g.genre}
-              </div>
-              <div style="margin-top:auto; padding-top:4px;">
-                <a href={L(`/roblox/${g.slug}`)} style="display:inline-block; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--acc2); text-decoration:none; border-bottom:1px solid rgba(139,107,255,0.4);">
-                  {tr("cat.viewCodes")} →
-                </a>
-              </div>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  )}
+  </div>
 </main>
-
 <FeedModal lang={lang} />
 <Footer lang={lang} updatedAt={codes.updatedAt} />
+<CopyScript />
 <CountdownScript lang={lang} />
 
-<script is:inline>
-  // Salin kode di kartu homepage. Clipboard API dulu, JATUH ke execCommand
-  // (tetap jalan di konteks tanpa Clipboard API async).
+<style is:global>
+  .hp { font-family: var(--mono); }
+  .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 40px; padding: 26px 20px 22px; border-bottom: 1px solid var(--line); }
+  .hp-hero-l { flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+  .hp-kicker { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
+  .hp-hero h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
+  .hp-hero h1 span { color: var(--acc); }
+  .hp-hero p { margin: 0; max-width: 680px; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--muted); }
+  .hp-search { display: flex; align-items: center; gap: 10px; max-width: 620px; height: 44px; padding: 0 4px 0 14px; margin: 6px 0 0; background: var(--surface); border: 1px solid var(--line2); }
+  .hp-search:focus-within { border-color: var(--acc); }
+  .hp-search > span { color: var(--acc); font-size: 16px; }
+  .hp-search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 14px; }
+  .hp-search input::placeholder { color: var(--faint); }
+  .hp-stats { display: grid; grid-template-columns: repeat(2, minmax(150px, 1fr)); border: 1px solid var(--line3); flex: 0 1 auto; }
+  .hp-stats a { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; text-decoration: none; border-right: 1px solid var(--line3); border-bottom: 1px solid var(--line3); }
+  .hp-stats a:nth-child(2n) { border-right: 0; }
+  .hp-stats a:nth-child(n + 3) { border-bottom: 0; }
+  .hp-stats b { font-family: "Space Grotesk", sans-serif; font-size: 24px; color: var(--acc); }
+  .hp-stats a.rbx b { color: var(--rbx); }
+  .hp-stats span { font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
+  .hp-stats a:hover { background: #0a0d11; }
+  .hp-since { display: flex; align-items: center; gap: 8px; align-self: flex-start; max-width: 100%; box-sizing: border-box; padding: 8px 12px; border-left: 3px solid var(--acc); background: rgba(203, 255, 70, 0.06); font-size: 12px; color: var(--txt); text-decoration: none; }
+  .hp-since[hidden] { display: none; }
+  .hp-since b { color: var(--acc); }
+  .hp-since:hover { background: rgba(203, 255, 70, 0.1); }
+  .hp-quick { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .hp-qlb { display: flex; gap: 12px; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
+  .hp-qlb a { color: var(--acc); text-decoration: none; letter-spacing: 0; }
+  .hp-qlb a[hidden] { display: none; }
+  .hp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hp-chip { flex: none; display: flex; align-items: center; gap: 7px; padding: 5px 9px 5px 6px; border: 1px solid var(--line3); text-decoration: none; color: var(--txt); font-size: 12px; white-space: nowrap; }
+  .hp-chip img { width: 20px; height: 20px; border-radius: 5px; }
+  .hp-chip b { font-size: 11px; color: var(--acc); }
+  .hp-chip.rbx b { color: var(--rbx); }
+  .hp-chip b.new { background: var(--acc); color: var(--ink); padding: 0 5px; }
+  .hp-chip:hover { border-color: var(--acc); }
+  .hp-chip.add { color: var(--muted); border-style: dashed; }
+  .hp-ph h2:has(+ .hp-tabs) { flex: 0 1 auto; }
+  .hp-tabs { display: flex; border: 1px solid var(--line3); }
+  .hp-tabs button { cursor: pointer; background: none; border: 0; padding: 4px 10px; font-family: var(--mono); font-size: 10.5px; font-weight: 700; color: var(--muted); }
+  .hp-tabs button[aria-selected="true"] { background: var(--surface2); color: var(--acc); }
+  .hp-tabs button.rb[aria-selected="true"] { background: #15122a; color: var(--rbx); }
+  .hp-ph a[hidden], .hp-pane[hidden] { display: none; }
+  .hp-allrow { display: block; padding: 10px 20px 12px; font-size: 12px; color: var(--acc); text-decoration: none; }
+  .hp-allrow.rbx { color: var(--rbx); }
+  .hp-allrow:hover { text-decoration: underline; }
+  .hp-grid { max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 380px; align-items: start; }
+  .hp-col { min-width: 0; }
+  .hp-side { border-left: 1px solid var(--line); background: var(--bg2); }
+  .hp-p { border-bottom: 1px solid var(--line); }
+  .hp-ph { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 14px 20px 10px; }
+  .hp-ph h2 { margin: 0; flex: 1; font-family: var(--mono); font-weight: 700; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--txt); }
+  .hp-ph h2.hp-warn { color: var(--warn); }
+  .hp-ph a { font-size: 11.5px; color: var(--acc); text-decoration: none; }
+  .hp-ph a.rbx { color: var(--rbx); }
+  .hp-ph a:hover { text-decoration: underline; }
+  .hp-fill { flex: 1; }
+  .hp-ph h2:has(+ .hp-tag) { flex: 0 1 auto; }
+  .hp-tag { font-size: 10px; font-weight: 700; color: var(--rbx); border: 1px solid rgba(169, 148, 255, 0.5); padding: 1px 6px; }
+  .hp-feed { border-top: 1px solid #10141a; padding-bottom: 6px; }
+  .hp-trend { list-style: none; margin: 0; padding: 0 0 6px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .hp-trend li { min-width: 0; display: flex; align-items: center; gap: 11px; padding: 9px 20px; border-top: 1px solid #10141a; }
+  .hp-ic { width: 36px; height: 36px; flex: none; overflow: hidden; background: var(--surface2); }
+  .hp-ic img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 8px; }
+  .hp-ic.sm { width: 26px; height: 26px; }
+  .hp-ic.sm img { border-radius: 6px; }
+  .hp-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .hp-tx a, .hp-tx > span, .hp-t { font-family: "Satoshi", system-ui, sans-serif; font-weight: 700; font-size: 13.5px; color: #fff; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hp-tx a:hover { color: var(--acc); }
+  .hp-tx small { font-size: 10.5px; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hp-has { font-size: 11px; color: var(--acc); white-space: nowrap; }
+  .hp-none { font-size: 10.5px; color: var(--faint); white-space: nowrap; }
+  .hp-fav { cursor: pointer; flex: none; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line3); color: var(--muted); }
+  .hp-fav:hover, .hp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
+  .hp-list { list-style: none; margin: 0; padding: 0 0 8px; }
+  .hp-row { width: 100%; box-sizing: border-box; display: flex; align-items: center; gap: 10px; padding: 8px 20px; background: none; border: 0; border-top: 1px solid #10141a; text-align: left; cursor: pointer; text-decoration: none; color: var(--txt); font-family: var(--mono); }
+  .hp-row:hover { background: #0a0d11; }
+  .hp-row:hover .hp-t { color: var(--acc); }
+  .hp-left { font-size: 11.5px; color: var(--warn); white-space: nowrap; }
+  .hp-rank { width: 20px; font-size: 11px; color: var(--faint); }
+  /* Jumlah pemain "live": titik hijau berdenyut + angka hijau tebal. */
+  .hp-tx small.hp-live { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+  .hp-live i { width: 6px; height: 6px; flex: none; background: var(--ok); box-shadow: 0 0 8px rgba(55, 227, 139, 0.85); animation: glowPulse 1.6s ease-in-out infinite; }
+  .hp-live b { font-size: 12px; font-weight: 700; color: var(--ok); text-shadow: 0 0 10px rgba(55, 227, 139, 0.35); }
+  @media (prefers-reduced-motion: reduce) { .hp-live i { animation: none; } }
+  .hp-rbxn { font-size: 11px; color: var(--rbx); white-space: nowrap; }
+  .hp-empty { margin: 0; padding: 2px 20px 16px; font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; line-height: 1.5; color: var(--faint); }
+  .hp-empty[hidden] { display: none; }
+  .hp-promo { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; align-items: center; margin: 0 20px 14px; padding: 12px; border: 1px dashed var(--line2); background: var(--bg); }
+  .hp-promo code { font-family: var(--mono); font-size: 17px; font-weight: 700; color: var(--rbx); letter-spacing: 0.04em; }
+  .hp-promo small { grid-column: 1 / -1; font-family: "Satoshi", system-ui, sans-serif; font-size: 12.5px; color: var(--muted); }
+  .hp-yt { display: flex; align-items: center; gap: 12px; margin: 6px 20px 18px; padding: 12px 14px; border: 1px solid var(--line3); text-decoration: none; color: var(--txt); }
+  .hp-yt svg { color: #ff3355; flex: none; }
+  .hp-yt span:nth-child(2) { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+  .hp-yt b { font-size: 11.5px; letter-spacing: 0.1em; }
+  .hp-yt small { font-family: "Satoshi", system-ui, sans-serif; font-size: 12.5px; color: var(--muted); }
+  .hp-yt:hover { border-color: #ff3355; }
+
+  /* Lebar menengah: statistik turun ke baris sendiri → bentangkan jadi 1 baris
+     4 kolom selebar hero (2×2 menempel kiri menyisakan ruang kosong besar). */
+  @media (max-width: 1100px) {
+    .hp-hero-l { flex-basis: 100%; }
+    .hp-stats { width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .hp-stats a { border-bottom: 0; border-right: 1px solid var(--line3); }
+    .hp-stats a:nth-child(2n) { border-right: 1px solid var(--line3); }
+    .hp-stats a:last-child { border-right: 0; }
+  }
+  @media (max-width: 1100px) {
+    .hp-grid { grid-template-columns: minmax(0, 1fr); }
+    .hp-side { border-left: 0; background: transparent; }
+  }
+  /* HP: dua kolom dilebur jadi satu urutan sesuai desain K19. */
+  @media (max-width: 900px) {
+    .hp-grid { display: flex; flex-direction: column; align-items: stretch; }
+    .hp-p { min-width: 0; }
+    .hp-col { display: contents; }
+    .o3 { display: none; }
+    .o1 { order: 1; } .o2 { order: 2; } .o3 { order: 3; } .o4 { order: 4; } .o5 { order: 5; } .o6 { order: 6; } .o7 { order: 7; } .o8 { order: 8; }
+  }
+  @media (max-width: 760px) {
+    .hp-hero { padding: 16px 14px; gap: 12px; }
+    .hp-hero p { display: none; }
+    .hp-stats a { padding: 8px 6px; }
+    .hp-stats b { font-size: 16px; }
+    .hp-stats span { font-size: 8.5px; letter-spacing: 0.04em; }
+    .hp-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 0 14px; }
+    .hp-rows > .kr:nth-child(n + 6) { display: none; }
+    .hp-allrow { padding-left: 14px; padding-right: 14px; }
+    /* Berakhir segera → strip geser horizontal (satu baris, bukan 6). */
+    .o2 .hp-list { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 0 14px 12px; }
+    .o2 .hp-list li { flex: 0 0 80%; min-width: 0; }
+    .o2 .hp-row { height: 100%; border: 1px solid rgba(255, 177, 60, 0.4); padding: 10px 12px; }
+    .hp-ph, .hp-row, .hp-trend li { padding-left: 14px; padding-right: 14px; }
+    .hp-trend { grid-template-columns: minmax(0, 1fr); }
+    .hp-promo, .hp-yt { margin-left: 14px; margin-right: 14px; }
+  }
+</style>
+
+<script is:inline define:vars={{ LANG: lang }}>
   (function () {
-    function legacyCopy(text) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.setAttribute("readonly", "");
-      ta.style.cssText = "position:fixed;top:-9999px";
-      document.body.appendChild(ta);
-      ta.select();
-      ta.setSelectionRange(0, text.length);
-      let ok = false;
-      try { ok = document.execCommand("copy"); } catch { ok = false; }
-      document.body.removeChild(ta);
-      return ok;
+    const id = LANG === "id";
+    const KEY = "kodegg:fav";
+    let favs = [];
+    try { favs = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch {}
+    const set = new Set(favs);
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+    // Game kamu: cocokkan favorit dengan daftar game yang dikenal halaman ini.
+    function renderMine() {
+      const ul = document.querySelector("[data-mine]");
+      const empty = document.querySelector("[data-mine-empty]");
+      if (!ul) return;
+      let pool = [];
+      try { pool = JSON.parse(document.querySelector("[data-mine-pool]")?.textContent || "[]"); } catch {}
+      const by = new Map(pool.map((g) => [g.id, g]));
+      const mine = [...set].map((k) => by.get(k)).filter(Boolean).slice(0, 8);
+      ul.innerHTML = mine
+        .map((g) => {
+          const inner =
+            `<span class="hp-ic sm">${g.i ? `<img src="${esc(g.i)}" alt="" width="26" height="26" loading="lazy">` : ""}</span>` +
+            `<span class="hp-tx"><span class="hp-t">${esc(g.n)}</span><small>${g.r ? "ROBLOX" : id ? "MOBILE" : "MOBILE"}</small></span>` +
+            `<b class="${g.r ? "hp-rbxn" : "hp-has"}">${g.c} ${id ? "kode" : "codes"}</b>`;
+          return `<li>${g.h ? `<a class="hp-row" href="${esc(g.h)}">${inner}</a>` : `<span class="hp-row">${inner}</span>`}</li>`;
+        })
+        .join("");
+      const others = set.size - mine.length;
+      if (others > 0) ul.insertAdjacentHTML("beforeend", `<li><span class="hp-row"><small>+${others} ${id ? "favorit lain di halaman Favorit" : "more in Saved"}</small></span></li>`);
+      if (empty) empty.hidden = set.size > 0;
     }
-    for (const btn of document.querySelectorAll("[data-copy]")) {
-      btn.addEventListener("click", () => {
-        const code = btn.getAttribute("data-copy");
-        const done = btn.getAttribute("data-done") || "✓";
-        const label = btn.getAttribute("data-label") || "Copy";
-        const flash = () => {
-          btn.textContent = done;
-          btn.style.background = "var(--acc)";
-          btn.style.color = "var(--ink)";
-          btn.style.borderColor = "var(--acc)";
-          setTimeout(() => {
-            btn.textContent = label;
-            btn.style.background = "var(--surface2)";
-            btn.style.color = "var(--txt)";
-            btn.style.borderColor = "var(--line2)";
-          }, 1400);
-        };
-        let handled = false;
-        try {
-          if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
-            const pr = navigator.clipboard.writeText(code);
-            if (pr && typeof pr.then === "function") {
-              handled = true;
-              pr.then(flash).catch(() => { legacyCopy(code); flash(); });
-            }
-          }
-        } catch { /* jatuh ke legacy */ }
-        if (!handled) { legacyCopy(code); flash(); }
+
+    // ---------- Basis "sejak kunjungan terakhir" (sama dengan halaman Kode) ----------
+    const LV = "kodegg:lastVisit", SB = "kodegg:visitBase";
+    let base = 0;
+    try {
+      const s = sessionStorage.getItem(SB);
+      if (s !== null) base = Number(s) || 0;
+      else {
+        base = Number(localStorage.getItem(LV)) || 0;
+        sessionStorage.setItem(SB, String(base));
+      }
+      localStorage.setItem(LV, String(Date.now()));
+    } catch {}
+    let seen = {};
+    try { seen = JSON.parse(document.querySelector("[data-hp-seen]")?.textContent || "{}"); } catch {}
+    let poolAll = [];
+    try { poolAll = JSON.parse(document.querySelector("[data-mine-pool]")?.textContent || "[]"); } catch {}
+    const newFor = (g) => (base ? (seen[g] || []).filter((ms) => ms > base).length : 0);
+
+    // Strip: kode MOBILE baru sejak kunjungan (angka sama dengan strip di halaman Kode).
+    const since = document.querySelector("[data-hp-since]");
+    if (since && base) {
+      const total = poolAll.filter((g) => !g.r).reduce((n, g) => n + newFor(g.id), 0);
+      if (total > 0) {
+        since.innerHTML = `<b>${total}</b> ${id ? "kode baru sejak kunjunganmu" : "new codes since your last visit"} · <span data-kg-t="dt" data-a="${new Date(base).toISOString()}">${esc(new Date(base).toLocaleString())}</span> <b>→</b>`;
+        since.hidden = false;
+      }
+    }
+
+    // Chip di bawah kolom cari: "Game kamu" (favorit) bila ada, selain itu tetap populer.
+    function renderQuick() {
+      const box = document.querySelector("[data-quick]");
+      if (!box) return;
+      const by = new Map(poolAll.map((g) => [g.id, g]));
+      const mine = [...set].map((k) => by.get(k)).filter(Boolean);
+      const lb = document.querySelector("[data-quick-lb]");
+      const mg = document.querySelector("[data-quick-manage]");
+      box.dataset.orig ??= box.innerHTML;
+      lb.dataset.orig ??= lb.textContent;
+      if (!mine.length) {
+        // Favorit dihapus semua → kembali ke game populer.
+        box.innerHTML = box.dataset.orig;
+        lb.textContent = lb.dataset.orig;
+        if (mg) mg.hidden = true;
+        return;
+      }
+      lb.textContent = id ? "GAME KAMU" : "YOUR GAMES";
+      if (mg) mg.hidden = false;
+      box.innerHTML =
+        mine
+          .map((g) => {
+            const n = newFor(g.id);
+            const badge = n ? `<b class="new">+${n} ${id ? "baru" : "new"}</b>` : `<b>${g.c}</b>`;
+            const inner = `${g.i ? `<img src="${esc(g.i)}" alt="" width="20" height="20" loading="lazy">` : ""}<span>${esc(g.n)}</span>${badge}`;
+            return g.h ? `<a class="hp-chip${g.r ? " rbx" : ""}" href="${esc(g.h)}">${inner}</a>` : `<span class="hp-chip">${inner}</span>`;
+          })
+          .join("") + `<a class="hp-chip add" href="/${LANG}/${id ? "jelajah" : "discover"}/">+ ${id ? "tambah" : "add"}</a>`;
+    }
+
+    // Tab Baru masuk: MOBILE | ROBLOX.
+    const tabs = [...document.querySelectorAll("[data-tab]")];
+    for (const t of tabs) {
+      t.addEventListener("click", () => {
+        for (const x of tabs) x.setAttribute("aria-selected", String(x === t));
+        for (const p of document.querySelectorAll("[data-pane]")) p.hidden = p.dataset.pane !== t.dataset.tab;
+        for (const a of document.querySelectorAll("[data-tab-link]")) a.hidden = a.dataset.tabLink !== t.dataset.tab;
       });
     }
 
-    // Favorit game (localStorage) — sinkron dengan halaman Jelajah & Favorit.
-    const KEY = "kodegg:fav";
-    const favs = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
-    const paint = (btn, on) => {
-      btn.style.color = on ? "var(--acc)" : "var(--muted)";
-      btn.style.borderColor = on ? "var(--acc)" : "var(--line2)";
-      btn.setAttribute("aria-pressed", String(on));
-      btn.querySelector("svg").setAttribute("fill", on ? "var(--acc)" : "none");
-    };
+    // Tombol favorit (★) — sinkron dengan Jelajah/Favorit/halaman game.
     for (const btn of document.querySelectorAll("[data-fav]")) {
-      if (favs.has(btn.dataset.fav)) paint(btn, true);
+      const paint = (on) => {
+        btn.setAttribute("aria-pressed", String(on));
+        btn.querySelector("svg")?.setAttribute("fill", on ? "currentColor" : "none");
+      };
+      paint(set.has(btn.dataset.fav));
       btn.addEventListener("click", () => {
         const fid = btn.dataset.fav;
-        if (favs.has(fid)) favs.delete(fid);
-        else favs.add(fid);
-        localStorage.setItem(KEY, JSON.stringify([...favs]));
-        window.dispatchEvent(new Event("kodegg:fav")); // update badge header
-        paint(btn, favs.has(fid));
+        if (set.has(fid)) set.delete(fid); else set.add(fid);
+        localStorage.setItem(KEY, JSON.stringify([...set]));
+        window.dispatchEvent(new Event("kodegg:fav"));
+        paint(set.has(fid));
+        renderMine();
+        renderQuick();
       });
     }
+    renderMine();
+    renderQuick();
   })();
 </script>

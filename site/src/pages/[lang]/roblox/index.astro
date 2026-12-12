@@ -1,12 +1,15 @@
 ---
 // Hub Roblox: /{lang}/roblox — daftar semua game Roblox. Search + filter genre +
 // sort + pagination (client-side), siap skala ke ribuan game (Fase 3 auto-expand).
+import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
 import Footer from "../../../components/Footer.astro";
-import Breadcrumb from "../../../components/Breadcrumb.astro";
+import RobloxNav from "../../../components/RobloxNav.astro";
+import CopyScript from "../../../components/CopyScript.astro";
+import "../../../styles/roblox.css";
 import { LANGS } from "../../../lib/i18n.mjs";
-import { loadRobloxCatalog, loadRobloxHome, loadRobloxThisWeek } from "../../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxHome, loadRobloxThisWeek, loadRobloxPromo } from "../../../lib/roblox.mjs";
 import { robloxHomePaths } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 
@@ -27,7 +30,9 @@ const my = monthYear(lang);
 // Ringkasan "kode minggu ini" untuk banner — sumber data yang sama, sudah
 // di-cache oleh read(), jadi tak menambah I/O.
 const mingguIni = await loadRobloxThisWeek(7);
-const PAGE = 15; // game per halaman (grid 5 kolom → 3 baris penuh, tak ada sisa)
+const PAGE = 30; // baris tabel per halaman
+const promo = await loadRobloxPromo();
+const latest = home.top.slice(0, 8); // kode Roblox terbaru (maks 2 per game)
 
 // Label genre Roblox (istilah game — sama ID/EN). Chip hanya utk genre yg ada.
 const RGENRE = {
@@ -71,141 +76,132 @@ function fmtPlayers(n) {
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={robloxHomePaths()} jsonLd={jsonLd} ogImage="/assets/og/roblox-hub.png">
   <Header lang={lang} active={null} paths={robloxHomePaths()} />
-
-  <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, { label: "Roblox" }]} />
-
-  <main id="main" style="max-width:1280px; margin:0 auto; padding:22px 28px 60px;">
-    <div style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.14em; color:var(--acc2); margin-bottom:16px;">
-      <span class="gg-pulse" style="width:7px; height:7px; border-radius:50%; background:var(--ok); animation:glowPulse 1.8s infinite;"></span>
-      {id ? "ROBLOX · SYNC CEPAT" : "ROBLOX · FAST SYNC"}
-    </div>
-    <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:clamp(28px,4.5vw,44px); line-height:1.05; letter-spacing:-0.03em; color:#fff; margin:0 0 14px; text-wrap:balance;">
-      {id ? "Kode Roblox terbaru" : "Latest Roblox codes"}
-    </h1>
-    <p style="font-size:16px; line-height:1.55; color:var(--muted); margin:0 0 24px;">
-      {id
-        ? `Kode aktif untuk ${games.length} game Roblox populer — ditarik otomatis dari RoCodes.gg dan diperbarui cepat. Cari game, lalu klik untuk lihat semua kode + cara redeem.`
-        : `Active codes for ${games.length} popular Roblox games — auto-pulled from RoCodes.gg and refreshed fast. Search a game, then click for all its codes + how to redeem.`}
-    </p>
-    <div style="display:flex; flex-wrap:wrap; gap:24px; margin-bottom:26px;">
-      {[[games.length, id ? "game" : "games"], [home.counts.active, id ? "kode aktif" : "active codes"], [home.counts.archived, id ? "arsip" : "archived"]].map(([n, label]) => (
-        <div style="display:flex; align-items:baseline; gap:8px;">
-          <span style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:24px; color:var(--acc2);">{new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n)}</span>
-          <span style="font-family:'Space Mono',monospace; font-size:11px; color:var(--faint); text-transform:uppercase; letter-spacing:0.06em;">{label}</span>
-        </div>
-      ))}
-    </div>
-
-    {mingguIni.totalKode > 0 && (
-      <a href={`/${lang}/roblox/codes-this-week/`} style="display:flex; align-items:center; gap:12px; background:linear-gradient(90deg,rgba(203,255,70,0.12),transparent); border:1px solid rgba(203,255,70,0.35); border-radius:14px; padding:14px 18px; text-decoration:none; margin-bottom:12px;">
-        <span style="font-size:20px;">🗓️</span>
-        <span style="min-width:0;">
-          <span style="display:block; font-size:14.5px; font-weight:700; color:var(--txt);">
-            {id ? `Kode Roblox minggu ini — ${mingguIni.totalKode} kode baru` : `Roblox codes this week — ${mingguIni.totalKode} new codes`}
-          </span>
-          <span style="display:block; font-size:12.5px; color:var(--muted);">
-            {id ? `Rilis 7 hari terakhir dari ${mingguIni.totalGame} game, lengkap dengan tanggalnya` : `Released in the last 7 days across ${mingguIni.totalGame} games, each with its date`}
-          </span>
-        </span>
-        <span style="margin-left:auto; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:var(--acc); white-space:nowrap;">{id ? "Lihat" : "View"} →</span>
-      </a>
-    )}
-
-    <a href={`/${lang}/roblox/promo-codes/`} style="display:flex; align-items:center; gap:12px; background:linear-gradient(90deg,rgba(139,107,255,0.12),transparent); border:1px solid rgba(139,107,255,0.35); border-radius:14px; padding:14px 18px; text-decoration:none; margin-bottom:22px;">
-      <span style="font-size:20px;">🎁</span>
-      <span style="min-width:0;">
-        <span style="display:block; font-size:14.5px; font-weight:700; color:var(--txt);">{id ? "Kode Promo Roblox (item avatar gratis)" : "Roblox Promo Codes (free avatar items)"}</span>
-        <span style="display:block; font-size:12.5px; color:var(--muted);">{id ? "Kode platform yang ditukar di roblox.com — bukan di dalam game" : "Platform codes redeemed on roblox.com — not inside a game"}</span>
-      </span>
-      <span style="margin-left:auto; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:var(--acc2); white-space:nowrap;">{id ? "Lihat" : "View"} →</span>
-    </a>
-
-    <!-- CONTROLS: search + sort + filter genre -->
-    <div style="display:flex; flex-direction:column; gap:14px; margin-bottom:20px;">
-      <div class="gg-controls" style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
-        <div style="position:relative; flex:1; min-width:240px;">
-          <span aria-hidden="true" style="position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--faint); pointer-events:none;">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>
-          </span>
-          <input class="gg-ac-input" data-search type="search" autocomplete="off" aria-label={id ? "Cari game Roblox" : "Search Roblox games"} placeholder={id ? "Cari game Roblox…" : "Search Roblox games…"}
-            style="width:100%; box-sizing:border-box; font-family:'Satoshi',sans-serif; font-size:14.5px; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 14px 13px 40px; outline:none;" />
-        </div>
-        <select class="gg-sel" data-sort aria-label={id ? "Urutkan" : "Sort by"} style="font-family:'Satoshi',sans-serif; font-size:14px; font-weight:600; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 38px 13px 14px; cursor:pointer; outline:none; min-width:170px;">
-          {sorts.map(([v, label]) => <option value={v}>{id ? "Urutkan" : "Sort"}: {label}</option>)}
-        </select>
+  <RobloxNav lang={lang} active="all" />
+  <main id="main" class="rb">
+    <section class="rb-top">
+      <div>
+        <span class="rb-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "ROBLOX · SYNC CEPAT" : "ROBLOX · FAST SYNC"}</span>
+        <h1>{id ? "Kode Roblox terbaru" : "Latest Roblox codes"}</h1>
+        <p>
+          {id
+            ? `Kode aktif untuk ${games.length} game Roblox populer — ditarik otomatis dari RoCodes.gg dan diperbarui cepat. Cari game, lalu klik untuk lihat semua kode + cara redeem.`
+            : `Active codes for ${games.length} popular Roblox games — auto-pulled from RoCodes.gg and refreshed fast. Search a game, then click for all its codes + how to redeem.`}
+        </p>
       </div>
+      <div class="rb-stats">
+        {[[games.length, id ? "game" : "games"], [home.counts.active, id ? "kode aktif" : "active codes"], [home.counts.archived, id ? "arsip" : "archived"]].map(([n, label]) => (
+          <span><b>{new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n)}</b>{label}</span>
+        ))}
+      </div>
+    </section>
 
-      {genreFilters.length > 0 && (
-        <div style="display:flex; flex-wrap:wrap; gap:9px;">
-          <button class="gg-rchip" data-genre="all" type="button" aria-pressed="true"
-            style="cursor:pointer; font-family:'Satoshi',sans-serif; font-size:13px; font-weight:700; border:1px solid var(--acc2); background:var(--acc2); color:#fff; border-radius:10px; padding:8px 14px;">
-            {id ? "Semua" : "All"}
-          </button>
-          {genreFilters.map((k) => (
-            <button class="gg-rchip" data-genre={k} type="button" aria-pressed="false"
-              style="cursor:pointer; font-family:'Satoshi',sans-serif; font-size:13px; font-weight:700; border:1px solid var(--line); background:var(--surface); color:var(--muted); border-radius:10px; padding:8px 14px;">
-              {RGENRE[k] ?? k}
-            </button>
+    <div class="rb-body">
+      <section class="rb-main" aria-label={id ? "Daftar game Roblox" : "Roblox games"}>
+        <div class="rb-ctl">
+          <label class="kp-search">
+            <span aria-hidden="true">›</span>
+            <input data-search type="search" autocomplete="off" aria-label={id ? "Cari game Roblox" : "Search Roblox games"} placeholder={id ? "cari game Roblox…" : "search Roblox games…"} />
+          </label>
+          <span class="rb-chips" role="group" aria-label={id ? "Urutkan" : "Sort by"}>
+            {sorts.map(([v, label], i) => (
+              <button type="button" class:list={["kp-chip", { on: i === 0 }]} data-sort-btn={v} aria-pressed={i === 0 ? "true" : "false"}>{label}</button>
+            ))}
+          </span>
+        </div>
+        {genreFilters.length > 0 && (
+          <div class="rb-ctl rb-chips" role="group" aria-label="Genre">
+            <button class="kp-chip on gg-rchip" data-genre="all" type="button" aria-pressed="true">{id ? "Semua" : "All"}</button>
+            {genreFilters.map((k) => (
+              <button class="kp-chip gg-rchip" data-genre={k} type="button" aria-pressed="false">{RGENRE[k] ?? k}</button>
+            ))}
+            <span class="gp-fill"></span>
+            <span class="rb-count"><span data-count>{games.length}</span> {id ? "game" : "games"}</span>
+          </div>
+        )}
+        <div class="rb-head" aria-hidden="true"><span>#</span><span>GAME</span><span>{id ? "PEMAIN" : "PLAYERS"}</span><span>GENRE</span><span>{id ? "KODE" : "CODES"}</span><span>✓</span></div>
+        <div data-grid>
+          {games.map((g) => (
+            <a
+              href={`/${lang}/roblox/${g.slug}/`}
+              class="rb-row"
+              data-game-card
+              data-name={g.name}
+              data-search={g.name.toLowerCase()}
+              data-genre={g.genres.join(" ")}
+              data-active={g.activeCount}
+              data-newest={g.newestMs}
+              data-players={g.players}
+            >
+              <span class="rb-rank" data-rank></span>
+              <span class="rb-g">
+                <span class="rb-ic"><img src={g.icon} alt="" width="30" height="30" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'" /></span>
+                <span class="rb-name">{g.name}</span>
+              </span>
+              <span class="rb-pl" title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}><i aria-hidden="true"></i><b>{fmtPlayers(g.players || 0)}</b> <span class="rb-pl-lb">{id ? "sedang main" : "playing now"}</span></span>
+              <span class="rb-gen">{g.genres.slice(0, 2).map((k) => RGENRE[k] ?? k).join(" · ")}</span>
+              <span class:list={["rb-n", { zero: !g.activeCount }]}>{g.activeCount > 0 ? `${g.activeCount} ${id ? "kode" : "codes"}` : (id ? "arsip" : "archive")}</span>
+              <span class="rb-ver" title={g.verified ? (id ? "Kode dikonfirmasi situs editorial" : "Codes confirmed by an editorial site") : undefined}>{g.verified ? "✓" : ""}</span>
+            </a>
           ))}
         </div>
-      )}
-    </div>
+        <p data-empty class="rb-empty" style="display:none;">{id ? "Game tidak ditemukan." : "No games found."}</p>
+        <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
+        <AdSlot kind="inline" lang={lang} />
+      </section>
 
-    <div style="font-family:'Space Mono',monospace; font-size:12px; color:var(--faint); margin-bottom:14px;">
-      <span data-count>{games.length}</span> {id ? "game" : "games"}
-    </div>
-
-    <!-- GRID -->
-    <div data-grid style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr)); gap:16px;">
-      {games.map((g) => (
-        <a
-          href={`/${lang}/roblox/${g.slug}/`}
-          class="gg-card"
-          data-game-card
-          data-name={g.name}
-          data-search={g.name.toLowerCase()}
-          data-genre={g.genres.join(" ")}
-          data-active={g.activeCount}
-          data-newest={g.newestMs}
-          data-players={g.players}
-          style="display:flex; align-items:center; gap:13px; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:15px; text-decoration:none;"
-        >
-          <span style="width:52px; height:52px; border-radius:13px; overflow:hidden; flex:0 0 auto; background:var(--surface2); border:1px solid var(--line2); display:block;">
-            <img src={g.icon} alt={g.name} width="52" height="52" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block;"
-              onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--surface2),var(--bg2))';" />
-          </span>
-          <span style="min-width:0; flex:1;">
-            <span style="display:block; font-size:14.5px; font-weight:700; color:var(--txt); line-height:1.2; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{g.name}</span>
-            <span style="display:flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:11.5px; margin-top:4px;">
-              <span style="color:var(--acc2);">{g.activeCount > 0 ? `${g.activeCount} ${id ? "kode" : "codes"}` : (id ? "arsip" : "archive")}</span>
-              <span style="display:inline-flex; align-items:center; gap:4px; color:var(--faint);">
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 11a3 3 0 0 0 0-6M21.5 20a6.5 6.5 0 0 0-5-6.3"/></svg>
-                {fmtPlayers(g.players || 0)}
+      <aside class="rb-side">
+        <div class="rb-blk">
+          {mingguIni.totalKode > 0 && (
+            <a class="rb-tile" href={`/${lang}/roblox/codes-this-week/`}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+              <span>
+                <b>{id ? `KODE MINGGU INI · ${mingguIni.totalKode}` : `CODES THIS WEEK · ${mingguIni.totalKode}`}</b>
+                <small>{id ? `Rilis 7 hari terakhir dari ${mingguIni.totalGame} game, lengkap dengan tanggalnya` : `Released in the last 7 days across ${mingguIni.totalGame} games, each with its date`}</small>
               </span>
+              <span aria-hidden="true">→</span>
+            </a>
+          )}
+          <a class="rb-tile" href={`/${lang}/roblox/promo-codes/`}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+            <span>
+              <b>{id ? `KODE PROMO · ${promo.active.length} AKTIF` : `PROMO CODES · ${promo.active.length} ACTIVE`}</b>
+              <small>{id ? "Kode platform untuk item avatar gratis — ditukar di roblox.com, bukan di dalam game" : "Platform codes for free avatar items — redeemed on roblox.com, not inside a game"}</small>
             </span>
-          </span>
-        </a>
-      ))}
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <AdSlot kind="side" lang={lang} />
+        {latest.length > 0 && (
+          <div class="rb-blk">
+            <span class="rb-lbl">{id ? "Kode Roblox terbaru" : "Latest Roblox codes"}</span>
+            <div>
+              {latest.map((c) => (
+                <div class="rb-mini">
+                  <code>{c.code}</code>
+                  <button class="kr-copy" data-copy={c.code} data-label={id ? "Salin" : "Copy"} data-done={id ? "Tersalin ✓" : "Copied ✓"} type="button">{id ? "Salin" : "Copy"}</button>
+                  <small><a href={`/${lang}/roblox/${c.gameSlug}/`}>{c.name}</a>{c.reward ? ` · ${c.reward}` : ""}</small>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </aside>
     </div>
-    <p data-empty style="display:none; text-align:center; color:var(--muted); font-size:15px; padding:40px 0;">{id ? "Game tidak ditemukan." : "No games found."}</p>
-    <nav data-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:30px;"></nav>
   </main>
-
   <Footer lang={lang} updatedAt={home.updatedAt} />
-
+  <CopyScript />
   <script is:inline define:vars={{ PAGE }}>
     (function () {
       const grid = document.querySelector("[data-grid]");
       if (!grid) return;
       const cards = Array.from(grid.querySelectorAll("[data-game-card]"));
       const searchEl = document.querySelector("[data-search]");
-      const sortEl = document.querySelector("[data-sort]");
+      const sortBtns = Array.from(document.querySelectorAll("[data-sort-btn]"));
       const chips = Array.from(document.querySelectorAll(".gg-rchip"));
       const countEl = document.querySelector("[data-count]");
       const emptyEl = document.querySelector("[data-empty]");
       const pager = document.querySelector("[data-pager]");
-      const state = { q: "", genre: "all", sort: "newest", page: 1 };
-
+      const state = { q: "", genre: "all", sort: sortBtns[0]?.dataset.sortBtn || "newest", page: 1 };
       function filteredSorted() {
         const q = state.q.trim().toLowerCase();
         const shown = cards.filter((c) => {
@@ -221,38 +217,12 @@ function fmtPlayers(n) {
         });
         return shown;
       }
-
       function pageList(cur, total) {
         const want = new Set([1, total, cur, cur - 1, cur + 1]);
         const arr = [...want].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
         const out = []; let prev = 0;
         for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
         return out;
-      }
-      function pbtn(label, opts) {
-        const el = document.createElement("button");
-        el.type = "button"; el.textContent = label; el.disabled = !!opts.disabled;
-        el.style.cssText =
-          "cursor:pointer; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; min-width:38px; height:38px; padding:0 11px; border-radius:10px; border:1px solid " +
-          (opts.active ? "var(--acc2)" : "var(--line2)") + "; background:" + (opts.active ? "var(--acc2)" : "var(--surface)") +
-          "; color:" + (opts.active ? "#fff" : opts.disabled ? "var(--faint)" : "var(--txt)") + (opts.disabled ? "; opacity:0.5; cursor:default" : "") + ";";
-        if (opts.onClick && !opts.disabled) el.addEventListener("click", opts.onClick);
-        return el;
-      }
-      function renderPager(total) {
-        pager.innerHTML = "";
-        if (total <= 1) return;
-        const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
-        pager.appendChild(pbtn("‹", { disabled: state.page === 1, onClick: () => go(state.page - 1) }));
-        for (const n of pageList(state.page, total)) {
-          if (n === "…") {
-            const d = document.createElement("span");
-            d.textContent = "…";
-            d.style.cssText = "color:var(--faint); font-family:'Space Mono',monospace; padding:0 4px;";
-            pager.appendChild(d);
-          } else pager.appendChild(pbtn(String(n), { active: n === state.page, onClick: () => go(n) }));
-        }
-        pager.appendChild(pbtn("›", { disabled: state.page === total, onClick: () => go(state.page + 1) }));
       }
       function apply() {
         const shown = filteredSorted();
@@ -261,27 +231,40 @@ function fmtPlayers(n) {
         const start = (state.page - 1) * PAGE;
         const vis = new Set(shown.slice(start, start + PAGE));
         for (const c of cards) c.style.display = "none";
-        for (const c of shown) { c.style.display = vis.has(c) ? "flex" : "none"; grid.appendChild(c); }
+        shown.forEach((c, i) => {
+          if (vis.has(c)) { c.style.display = ""; const r = c.querySelector("[data-rank]"); if (r) r.textContent = String(i + 1).padStart(2, "0"); }
+          grid.appendChild(c);
+        });
         if (countEl) countEl.textContent = String(shown.length);
-        if (emptyEl) emptyEl.style.display = shown.length === 0 ? "block" : "none";
-        renderPager(total);
+        if (emptyEl) emptyEl.style.display = shown.length ? "none" : "block";
+        pager.innerHTML = "";
+        if (total <= 1) return;
+        const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
+        const b = (label, n, on, dis) => {
+          const x = document.createElement("button");
+          x.type = "button"; x.textContent = label; x.disabled = !!dis;
+          if (on) x.className = "on";
+          if (!dis) x.addEventListener("click", () => go(n));
+          pager.appendChild(x);
+        };
+        b("‹", state.page - 1, false, state.page === 1);
+        for (const n of pageList(state.page, total)) {
+          if (n === "…") { const sp = document.createElement("span"); sp.textContent = "…"; pager.appendChild(sp); }
+          else b(String(n), n, n === state.page, false);
+        }
+        b("›", state.page + 1, false, state.page === total);
       }
-
       searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; apply(); });
-      sortEl?.addEventListener("change", (e) => { state.sort = e.target.value; state.page = 1; apply(); });
-      chips.forEach((chip) =>
-        chip.addEventListener("click", () => {
-          state.genre = chip.dataset.genre; state.page = 1;
-          chips.forEach((c) => {
-            const on = c === chip;
-            c.setAttribute("aria-pressed", String(on));
-            c.style.background = on ? "var(--acc2)" : "var(--surface)";
-            c.style.color = on ? "#fff" : "var(--muted)";
-            c.style.borderColor = on ? "var(--acc2)" : "var(--line)";
-          });
-          apply();
-        }),
-      );
+      for (const btn of sortBtns) btn.addEventListener("click", () => {
+        state.sort = btn.dataset.sortBtn; state.page = 1;
+        for (const x of sortBtns) { x.classList.toggle("on", x === btn); x.setAttribute("aria-pressed", String(x === btn)); }
+        apply();
+      });
+      for (const chip of chips) chip.addEventListener("click", () => {
+        state.genre = chip.dataset.genre; state.page = 1;
+        for (const x of chips) { x.classList.toggle("on", x === chip); x.setAttribute("aria-pressed", String(x === chip)); }
+        apply();
+      });
       apply();
     })();
   </script>

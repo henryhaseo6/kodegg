@@ -1,0 +1,455 @@
+---
+// Satu baris kode di tabel "Stream kode" (tampilan Konsol, Des 2026). Isi &
+// aturannya sama persis dengan CodeCard — yang berubah cuma bentuknya:
+//  - badge keraguan dulu, baru kepercayaan (CEK DULU > Verified > AKTIF);
+//  - countdown hanya untuk kode yang punya endsAt di masa depan;
+//  - "Terdaftar" (tanggal sumber) / "Terpantau" (firstSeen) / "Tanpa batas";
+//  - batas server verbatim dari sumber; ejaan alternatif Roblox; atribusi
+//    sumber per kode (wajib — lisensi CC BY zenlesscodes, dll.).
+// Atribut data-* dibaca skrip halaman (filter, urut, panel detail, salin).
+import { t } from "../lib/i18n.mjs";
+import { GAMES } from "../../../worker/src/games.mjs";
+
+// hideGame: kolom game disembunyikan (halaman per game). check: kolom centang
+// "sudah ditukar" (disimpan di perangkat, kunci localStorage kodegg:done).
+// rbx: baris kode Roblox (aksen ungu).
+const { card, lang, linkGame = true, gameBase = "game", hideGame = false, check = false, rbx = false } = Astro.props;
+const tr = t(lang);
+const id = lang === "id";
+const gameHref = card.gameSlug ? `/${lang}/${gameBase}/${card.gameSlug}/` : null;
+const isClaim = !card.code && card.claimUrl;
+
+const fmtDate = (iso) =>
+  new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
+
+const allSources = card.sources?.length ? card.sources : card.source ? [card.source] : [];
+const primarySource = card.source ?? allSources[0] ?? null;
+const srcUrl = (s) => card.sourceUrls?.[s] ?? (s === primarySource ? card.sourceUrl : null);
+
+const endsMs = card.endsAt ? Date.parse(card.endsAt) : NaN;
+const hasCountdown = !card.perm && Number.isFinite(endsMs) && endsMs > Date.now();
+const soon = hasCountdown && endsMs - Date.now() < 7 * 86400e3;
+
+let when;
+if (card.perm) when = { label: id ? "Tanpa batas" : "No expiry", value: null, ok: true };
+else if (card.date) when = { label: id ? "Terdaftar" : "Listed", value: fmtDate(card.date) };
+else if (card.firstSeenAt) when = { label: tr("card.seen"), value: fmtDate(card.firstSeenAt) };
+else when = { label: "—", value: null };
+
+// Halaman tukar RESMI (bukan halaman sumber). HoYoverse menerima ?code= →
+// kolom kode langsung terisi.
+const officialRedeem = GAMES[card.game]?.redeemUrl ?? null;
+const redeemHref =
+  officialRedeem && card.code && /hoyoverse\.com\/.*(gift|redemption)/.test(officialRedeem)
+    ? `${officialRedeem}?code=${encodeURIComponent(card.code)}`
+    : officialRedeem;
+
+const status = card.check || card.srcCheck ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
+---
+
+<article
+  class:list={["kr", { "kr-new": card.isNew, "kr-g0": hideGame, "kr-c1": check, "kr-rbx": rbx }]}
+  data-code-card
+  data-done-key={check && card.code ? `${card.game}:${card.code}` : undefined}
+  data-game={card.game ?? ""}
+  data-name={card.name}
+  data-search={card.search}
+  data-rank={card.rankMs}
+  data-seen={card.firstSeenMs}
+  data-new={card.isNew ? "1" : "0"}
+  data-soon={soon ? "1" : "0"}
+  data-region={card.regions?.length ? "1" : "0"}
+  data-code={card.code ?? ""}
+  data-alt={card.altCode ?? ""}
+  data-reward={card.reward ?? ""}
+  data-icon={card.icon ?? ""}
+  data-href={gameHref ?? ""}
+  data-redeem={redeemHref ?? ""}
+  data-claim={isClaim ? card.claimUrl : ""}
+  data-ends={hasCountdown ? card.endsAt : ""}
+  data-when={when.value ? `${when.label} ${when.value}` : when.label}
+>
+  {
+    check && (
+      <label class="kr-ck">
+        {card.code && <input type="checkbox" data-done-box aria-label={id ? `Tandai ${card.code} sudah ditukar` : `Mark ${card.code} as redeemed`} />}
+      </label>
+    )
+  }
+  {!hideGame && (<div class="kr-game">
+    <span class="kr-ic">
+      {card.icon && <img src={card.icon} alt="" width="22" height="22" loading="lazy" decoding="async" onerror="this.style.display='none'" />}
+    </span>
+    {
+      linkGame && gameHref ? (
+        <a href={gameHref} class="kr-gname">{card.name}</a>
+      ) : (
+        <span class="kr-gname">{card.name}</span>
+      )
+    }
+  </div>)}
+
+  <div class="kr-code">
+    {isClaim ? <span class="kr-claim-lb">{id ? "giveaway" : "giveaway"}</span> : <code>{card.code}</code>}
+    {
+      card.altCode && (
+        <>
+          <code class="kr-alt" title={id ? "Penulisan sumber beda — kalau yang atas gagal, coba yang ini." : "Sources spell it differently — if the top one fails, try this."}>
+            {card.altCode}
+          </code>
+          <button class="kr-copy kr-copy-alt" data-copy={card.altCode} data-label={tr("card.copy")} data-done={tr("card.copied")} type="button">
+            {id ? "salin ejaan lain" : "copy alt spelling"}
+          </button>
+        </>
+      )
+    }
+  </div>
+
+  <div class="kr-rew">
+    {card.reward ? <span>{card.reward}</span> : <span class="kr-none">{tr("card.noReward")}</span>}
+    {
+      card.regions?.length > 0 && (
+        <span class="kr-region" title={id ? "Akun di server lain akan mendapat error saat menukar kode ini." : "Accounts on other servers will get an error with this code."}>
+          {id ? `Hanya server ${card.regions.join(", ")}` : `${card.regions.join(", ")} server only`}
+        </span>
+      )
+    }
+    {
+      allSources.length > 0 && (
+        <span class="kr-src">
+          {"via "}
+          {allSources.map((s, i) => (
+            <Fragment>
+              {i > 0 ? " · " : ""}
+              {srcUrl(s) ? (
+                <a href={srcUrl(s)} rel="noopener nofollow" target="_blank">
+                  {s}
+                </a>
+              ) : (
+                s
+              )}
+            </Fragment>
+          ))}
+        </span>
+      )
+    }
+  </div>
+
+  <div class="kr-st">
+    <span class="kr-badges">
+      {card.isNew && <b class="kr-b kr-b-new">{tr("card.new")}</b>}
+      {status === "check" && <b class="kr-b kr-b-check" title={tr("card.checkHint")}>{tr("card.check")}</b>}
+      {status === "verified" && <b class="kr-b kr-b-ok">VERIFIED</b>}
+      {status === "active" && <b class="kr-b">{tr("card.active")}</b>}
+    </span>
+    {
+      hasCountdown ? (
+        <span class="kr-when kr-soon">
+          {id ? "sisa " : "ends in "}
+          <span data-deadline={card.endsAt} data-ended={id ? "Berakhir" : "Ended"}>—</span>
+        </span>
+      ) : (
+        <span class:list={["kr-when", { "kr-perm": when.ok }]}>{when.value ? `${when.label} ${when.value}` : when.label}</span>
+      )
+    }
+  </div>
+
+  <div class="kr-act">
+    {
+      isClaim ? (
+        <a href={card.claimUrl} rel="noopener nofollow" target="_blank" class="kr-copy">
+          {tr("card.claim")} ↗
+        </a>
+      ) : (
+        <button class="kr-copy" data-copy={card.code} data-label={tr("card.copy")} data-done={tr("card.copied")} type="button">
+          {tr("card.copy")}
+        </button>
+      )
+    }
+  </div>
+</article>
+
+<style is:global>
+  /* Grid tabel dipakai bersama oleh kepala tabel (.kr-head) di halaman. */
+  .kr,
+  .kr-head {
+    display: grid;
+    grid-template-columns: 190px minmax(140px, 1fr) minmax(0, 1.35fr) 150px 84px;
+    gap: 14px;
+    align-items: center;
+    padding: 9px 20px;
+  }
+  .kr.kr-g0,
+  .kr-head.kr-g0 {
+    grid-template-columns: minmax(140px, 1fr) minmax(0, 1.35fr) 150px 84px;
+  }
+  .kr.kr-g0.kr-c1,
+  .kr-head.kr-g0.kr-c1 {
+    grid-template-columns: 22px minmax(140px, 1fr) minmax(0, 1.35fr) 150px 84px;
+  }
+  .kr-ck {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .kr-ck input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--acc);
+    cursor: pointer;
+  }
+  .kr.kr-isdone {
+    background: #08090b;
+  }
+  .kr.kr-isdone .kr-code code {
+    color: #5b6573;
+    text-decoration: line-through;
+  }
+  .kr.kr-isdone .kr-rew,
+  .kr.kr-isdone .kr-st {
+    opacity: 0.55;
+  }
+  .kr-head {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    color: var(--faint);
+    border-bottom: 1px solid var(--line);
+  }
+  .kr {
+    border-bottom: 1px solid #10141a;
+    font-family: var(--mono);
+    font-size: 13px;
+    cursor: default;
+    position: relative;
+  }
+  .kr:hover {
+    background: #0a0d11;
+  }
+  .kr.kr-sel {
+    background: #0b0f14;
+    box-shadow: inset 3px 0 0 var(--acc);
+  }
+  .kr-game {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+  }
+  .kr-ic {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    background: var(--surface2);
+    overflow: hidden;
+  }
+  .kr-ic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px;
+  }
+  .kr-gname {
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  a.kr-gname:hover {
+    color: var(--acc);
+  }
+  .kr-code {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    min-width: 0;
+  }
+  .kr-code code {
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--acc);
+    letter-spacing: 0.03em;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .kr.kr-rbx .kr-code code:not(.kr-alt) {
+    color: var(--rbx);
+  }
+  .kr-code code.kr-alt {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .kr-claim-lb {
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .kr-rew {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 13px;
+    color: var(--txt);
+    line-height: 1.4;
+  }
+  .kr-rew > span:first-child {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .kr-none {
+    color: var(--faint);
+    font-style: italic;
+  }
+  .kr-region {
+    align-self: flex-start;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--warn);
+    border: 1px solid rgba(255, 177, 60, 0.4);
+    padding: 1px 6px;
+    cursor: help;
+  }
+  .kr-src {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--faint);
+  }
+  .kr-src a {
+    color: var(--faint);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--line2);
+  }
+  .kr-src a:hover {
+    color: var(--acc);
+  }
+  .kr-st {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+  }
+  .kr-badges {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .kr-b {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--faint);
+    border: 1px solid var(--line3);
+    padding: 1px 6px;
+  }
+  .kr-b-new {
+    background: var(--acc);
+    border-color: var(--acc);
+    color: var(--ink);
+  }
+  .kr-b-ok {
+    color: var(--ok);
+    border-color: rgba(55, 227, 139, 0.45);
+  }
+  .kr-b-check {
+    color: var(--warn);
+    border-color: rgba(255, 177, 60, 0.45);
+    cursor: help;
+  }
+  .kr-when {
+    font-size: 10.5px;
+    color: var(--faint);
+    white-space: nowrap;
+  }
+  .kr-when.kr-soon,
+  .kr-when.kr-soon span {
+    color: var(--warn);
+    font-weight: 700;
+  }
+  .kr-when.kr-perm {
+    color: var(--ok);
+  }
+  .kr-act {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .kr-copy-alt {
+    padding: 2px 6px;
+    font-size: 10px;
+    color: var(--muted);
+    border-color: var(--line3);
+  }
+
+  /* HP & tablet sempit: baris jadi kartu ringkas. */
+  @media (max-width: 760px) {
+    .kr-head {
+      display: none;
+    }
+    .kr {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "game st"
+        "code act"
+        "rew rew";
+      gap: 6px 10px;
+      padding: 12px 14px;
+    }
+    .kr-game {
+      grid-area: game;
+    }
+    .kr-code {
+      grid-area: code;
+    }
+    .kr-rew {
+      grid-area: rew;
+    }
+    .kr-st {
+      grid-area: st;
+      align-items: flex-end;
+    }
+    .kr-act {
+      grid-area: act;
+      align-self: center;
+    }
+    .kr-code code {
+      font-size: 15px;
+    }
+    .kr.kr-g0 {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "code act"
+        "rew rew"
+        "st st";
+    }
+    .kr.kr-g0.kr-c1 {
+      grid-template-columns: 24px minmax(0, 1fr) auto;
+      grid-template-areas:
+        "ck code act"
+        "ck rew rew"
+        "ck st st";
+    }
+    .kr-ck {
+      grid-area: ck;
+      align-self: start;
+      padding-top: 3px;
+    }
+    .kr.kr-g0 .kr-st {
+      flex-direction: row;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+</style>

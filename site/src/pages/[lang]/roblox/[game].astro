@@ -1,10 +1,14 @@
 ---
 // Halaman kode Roblox per-game: /{lang}/roblox/{slug}. Sumber: RoCodes.gg.
+import AdSlot from "../../../components/AdSlot.astro";
+import { dateTime } from "../../../lib/time.mjs";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
 import Footer from "../../../components/Footer.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
-import CodeCard from "../../../components/CodeCard.astro";
+import CodeRow from "../../../components/CodeRow.astro";
+import GamePageScript from "../../../components/GamePageScript.astro";
+import "../../../styles/gamepage.css";
 import CopyScript from "../../../components/CopyScript.astro";
 import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
@@ -13,6 +17,7 @@ import RelatedGames from "../../../components/RelatedGames.astro";
 import { existsSync } from "node:fs";
 import { LANGS } from "../../../lib/i18n.mjs";
 import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated } from "../../../lib/roblox.mjs";
+import { archiveDeathDate } from "../../../lib/codes.mjs";
 import { robloxGamePaths, robloxHome } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 import { langkahRedeem, LANGKAH_STANDAR } from "../../../lib/robloxSteps.mjs";
@@ -160,23 +165,14 @@ jsonLd.push({
   mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 });
 
-const SectionHead = "font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; letter-spacing:-0.02em; color:#fff; margin:0;";
-// Ada kode ber-varian kapitalisasi di halaman ini? → kartu lain ikut memesan
-// ruang sebesar baris kedua agar kotak kode utama sejajar se-baris.
-// Pesan ruang HANYA bila varian cukup umum di halaman ini. Diukur 5 Agu
-// 2026: dari 9 halaman yang punya varian, rasionya terbelah tajam —
-// Blox Fruits 19/25 (76%), Bee Swarm 7/12 (58%), tapi Catch a Monster
-// 1/30 (3%) dan DOORS 1/27 (4%). Di rasio kecil, memesan ruang berarti
-// memberi jarak kosong pada 29 kartu demi menyejajarkan 1 — jauh lebih
-// mengganggu daripada satu kartu yang sedikit lebih tinggi.
-const _kode = (g.active ?? []);
-const adaAlt = _kode.length > 0 && _kode.filter((c) => c.altCode).length / _kode.length >= 0.5;
-
+const fmtDay = (iso) =>
+  new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
+const archRows = g.archive.map((c) => ({ code: c.code, reward: c.reward, dead: archiveDeathDate(c) }));
+const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
 ---
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={robloxGamePaths(slug)} jsonLd={jsonLd} ogImage={existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png"}>
   <Header lang={lang} active={null} paths={robloxGamePaths(slug)} />
-
   <Breadcrumb
     items={[
       { label: "KodeGG", href: `/${lang}/` },
@@ -184,357 +180,183 @@ const adaAlt = _kode.length > 0 && _kode.filter((c) => c.altCode).length / _kode
       { label: g.name },
     ]}
   />
-
-  <main id="main" style="max-width:1280px; margin:0 auto; padding:22px 28px 60px;">
-    <!-- HERO — baris atas: icon + aksi; lalu badges; lalu judul full-width.
-         (Hindari icon+badges+judul+tombol rebutan 1 baris → berantakan di HP.) -->
-    <header style="margin-bottom:8px;">
-      <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
-        <span style="width:60px; height:60px; border-radius:15px; overflow:hidden; flex:0 0 auto; background:var(--surface2); border:1px solid var(--line2); display:block;">
-          <img src={g.icon} alt={g.name} width="60" height="60" style="width:100%;height:100%;object-fit:cover;display:block;"
-            onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--surface2),var(--bg2))';" />
+  <main id="main" class:list={["gp", "gp-rbx", { "gp-gone": g.hilangSejak }]}>
+    <section class="gp-hero">
+      <img class:list={["gp-cover", { "gp-mute": g.hilangSejak }]} src={g.icon} alt={g.name} width="60" height="60" onerror="this.style.visibility='hidden'" />
+      <div class="gp-ttl">
+        <h1>{codesH1}</h1>
+        <span class="gp-sub">
+          <span class="gp-tag">ROBLOX</span>{" "}
+          {g.hilangSejak
+            ? <span class="gp-bad">{id ? `hilang dari Roblox sejak ${hilangTgl}` : `gone from Roblox since ${hilangTgl}`}</span>
+            : <span title={id ? "Pemain konkuren (data resmi Roblox, tiap jam)" : "Concurrent players (official Roblox data, hourly)"}><b>{fmtPlayers(g.players || 0)}</b> {id ? "pemain" : "players"}</span>}
+          <span> · <b>{g.active.length}</b> {id ? "kode aktif" : "active codes"}</span>
+          {g.verifiedCount > 0 && <span class="gp-ok"> · ✓ {g.verifiedCount} {id ? "terverifikasi" : "verified"}</span>}
+          {g.genres?.length ? <span> · {g.genres.slice(0, 2).join(" · ")}</span> : null}
         </span>
-        <div style="margin-left:auto; display:flex; align-items:center; gap:10px; flex:0 0 auto;">
-          <button
-            class="gg-fav"
-            data-fav={g.id}
-            type="button"
-            aria-pressed="false"
-            aria-label={id ? "Simpan ke favorit" : "Save to favorites"}
-            title={id ? "Simpan ke favorit" : "Save to favorites"}
-            style="flex:none; width:40px; height:40px; border-radius:10px; border:1px solid var(--line2); background:var(--surface); color:var(--muted); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0;"
-          >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg>
-          </button>
-          <ShareButton
-            url={`${site}/${lang}/roblox/${slug}/`}
-            text={id ? `Kode ${g.name} (Roblox) terbaru — KodeGG` : `Latest ${g.name} (Roblox) codes — KodeGG`}
-            lang={lang}
-          />
-        </div>
       </div>
-      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
-        <span style="font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:var(--acc2); border:1px solid rgba(139,107,255,0.5); background:rgba(139,107,255,0.1); padding:3px 8px; border-radius:6px;">Roblox</span>
-        {g.verifiedCount > 0 && (
-          <span style="display:inline-flex; align-items:center; gap:5px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--ok); background:rgba(55,227,139,0.12); border:1px solid rgba(55,227,139,0.35); padding:3px 8px; border-radius:6px;">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5" /></svg>
-            {g.verifiedCount} {id ? "terverifikasi" : "verified"}
-          </span>
+      <div class="gp-acts">
+        <button class="kg-btn gp-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={id ? "Simpan ke favorit" : "Save to favorites"}>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"></path></svg>
+          <span data-fav-label data-on={id ? "FAVORIT ✓" : "SAVED ✓"} data-off={id ? "FAVORIT" : "SAVE"}>{id ? "FAVORIT" : "SAVE"}</span>
+        </button>
+        <ShareButton
+          url={`${site}/${lang}/roblox/${slug}/`}
+          text={id ? `Kode ${g.name} (Roblox) terbaru — KodeGG` : `Latest ${g.name} (Roblox) codes — KodeGG`}
+          lang={lang}
+        />
+        {g.hilangSejak ? (
+          <span class="kg-btn gp-off" aria-disabled="true">{id ? "BUKA DI ROBLOX (TIDAK TERSEDIA)" : "OPEN IN ROBLOX (UNAVAILABLE)"}</span>
+        ) : g.rootPlaceId ? (
+          <a class="kg-btn gp-play" href={`https://www.roblox.com/games/${g.rootPlaceId}/`} target="_blank" rel="noopener">▶ {id ? "MAIN DI ROBLOX" : "PLAY ON ROBLOX"}</a>
+        ) : null}
+        {ytPlaylist && (
+          <a class="kg-btn gp-yt" href={ytPlaylist} target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+            {id ? "YOUTUBE ↗" : "YOUTUBE ↗"}
+          </a>
         )}
-        {!g.hilangSejak && (
-        <span style="display:inline-flex; align-items:center; gap:5px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--muted); background:var(--surface); border:1px solid var(--line2); padding:3px 8px; border-radius:6px;" title={id ? "Pemain konkuren (data resmi Roblox, tiap jam)" : "Concurrent players (official Roblox data, hourly)"}>
-          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 11a3 3 0 0 0 0-6M21.5 20a6.5 6.5 0 0 0-5-6.3"/></svg>
-          {fmtPlayers(g.players || 0)} {id ? "pemain" : "players"}
-        </span>
-        )}
-        {g.hilangSejak && (
-          <span style="display:inline-flex; align-items:center; gap:5px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:var(--danger); background:rgba(255,92,119,0.12); border:1px solid rgba(255,92,119,0.4); padding:3px 8px; border-radius:6px;">
-            {id ? "Tak tersedia" : "Unavailable"}
-          </span>
-        )}
-      </div>
-      <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:clamp(28px,4.5vw,44px); letter-spacing:-0.02em; color:#fff; margin:0; line-height:1.1;">
-        {codesH1}
-      </h1>
-      {/* Halaman TIDAK dihapus walau gamenya hilang: URL-nya sudah terindeks, dan
-          menghilangkannya menukar satu masalah (info usang) dengan yang lain
-          (404 + pembaca yang tak pernah tahu kenapa). Yang dilakukan sebaliknya:
-          berterus terang di paling atas, sebelum satu kode pun terbaca. Kodenya
-          tetap ditampilkan sebagai arsip — beberapa game pernah kembali online. */}
-      {g.hilangSejak && (
-        <div style="display:flex; gap:10px; align-items:flex-start; margin-top:14px; padding:12px 14px; border-radius:12px; background:rgba(255,92,119,0.08); border:1px solid rgba(255,92,119,0.3);">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--danger)" stroke-width="2.2" stroke-linecap="round" style="flex:none; margin-top:1px;"><path d="M12 8v5M12 17h.01"/><circle cx="12" cy="12" r="9.5"/></svg>
-          <div style="font-size:14px; line-height:1.5; color:var(--txt);">
-            <strong style="color:var(--danger);">{id ? "Game ini sudah tidak tersedia di Roblox." : "This game is no longer available on Roblox."}</strong>{" "}
-            {id
-              ? "Halaman experience-nya menjawab “Content not accessible”, jadi kode di bawah kemungkinan besar tak bisa lagi ditukar. Kami menyimpannya sebagai arsip."
-              : "Its experience page returns “Content not accessible”, so the codes below most likely cannot be redeemed anymore. We keep them as an archive."}
-          </div>
-        </div>
-      )}
-    </header>
-    <p style="color:var(--muted); font-size:15px; margin:0 0 26px;">
-      {id
-        ? `${g.active.length} kode aktif · ${g.archive.length} di arsip · ditarik otomatis dari RoCodes.gg`
-        : `${g.active.length} active codes · ${g.archive.length} archived · auto-pulled from RoCodes.gg`}
-      {g.crossCheck.length > 0 && (
-        <span style="color:var(--faint);"> · {id ? "cross-check" : "cross-checked with"} {g.crossCheck.join(", ")}</span>
-      )}
-      {g.checkedAt > 0 && (
-        <span style="color:var(--faint);">
-          {" · "}{id ? "dicek" : "checked"}{" "}
-          {new Date(g.checkedAt).toLocaleString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Jakarta" })} WIB
-        </span>
-      )}
-    </p>
-
-    <!-- KODE AKTIF -->
-    <section style="margin-bottom:38px;">
-      <div style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:16px; gap:12px; flex-wrap:wrap;">
-        <h2 style={SectionHead}>{id ? "Kode aktif" : "Active codes"} <span style="color:var(--faint); font-size:16px; font-weight:700;">({g.active.length})</span></h2>
-        <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
-          {g.active.some((c) => c.code) && (
-            <button
-              data-copy-all
-              data-codes={g.active.map((c) => c.code).filter(Boolean).join("\n")}
-              data-label={id ? "Salin semua" : "Copy all"}
-              data-done={id ? "Tersalin ✓" : "Copied ✓"}
-              type="button"
-              style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; border:1px solid rgba(139,107,255,0.4); color:var(--acc2); background:var(--surface2); border-radius:9px; padding:8px 13px; white-space:nowrap; transition:all .15s;"
-            >
-              {id ? "Salin semua" : "Copy all"}
-            </button>
-          )}
-          {g.rootPlaceId && (
-            <a href={`https://www.roblox.com/games/${g.rootPlaceId}/`} target="_blank" rel="noopener"
-              style="display:inline-flex; align-items:center; gap:6px; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:var(--ink); background:var(--acc); border-radius:9px; padding:8px 13px; text-decoration:none; white-space:nowrap;">
-              ▶ {id ? "Main di Roblox" : "Play on Roblox"}
-            </a>
-          )}
-          {ytPlaylist && (
-            <a href={ytPlaylist} target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:#fff; background:#FF0033; border-radius:9px; padding:8px 13px; text-decoration:none; white-space:nowrap;">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
-              {id ? "Video di YouTube" : "Watch on YouTube"}
-            </a>
-          )}
-          <a href={robloxHome(lang)} style="font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:var(--acc2); text-decoration:none; white-space:nowrap;">{id ? "Semua game Roblox" : "All Roblox games"} →</a>
-        </div>
-      </div>
-      {g.verifiedCount > 0 && (
-        <p style="font-size:12.5px; color:var(--faint); margin:0 0 16px; display:inline-flex; align-items:center; gap:7px; flex-wrap:wrap;">
-          <span style="display:inline-flex; align-items:center; gap:4px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--ink); background:var(--ok); padding:3px 7px; border-radius:6px;">
-            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5" /></svg>Verified
-          </span>
-          {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check)." : "= code also confirmed active by an editorial site (cross-check)."}
-        </p>
-      )}
-      {g.active.length > 0 ? (
-        <div data-code-grid style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:16px;">
-          {g.active.map((c) => <CodeCard card={c} lang={lang} linkGame={false} accent="var(--acc2)" gameBase="roblox" reserveAlt={adaAlt} />)}
-        </div>
-      ) : (
-        <p style="color:var(--muted); font-size:15px;">{id ? "Belum ada kode aktif saat ini. Cek arsip di bawah." : "No active codes right now. Check the archive below."}</p>
-      )}
-      <nav data-code-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:26px;"></nav>
-    </section>
-
-    <CodeInsights lang={lang} name={g.name} active={g.active} archive={g.archive} accent="var(--acc2)" />
-
-    <!-- CARA REDEEM -->
-    <section style="margin-bottom:38px;">
-      <h2 style={SectionHead}>{id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`}</h2>
-      <div style="margin-top:16px; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px; max-width:640px;">
-        {g.redeemNote && (
-          /* SYARAT redeem — ditaruh SEBELUM langkah karena kalau tak dipenuhi,
-             kode yang benar & masih aktif pun tetap ditolak game-nya. */
-          <p style="margin:0 0 16px; padding:12px 14px; border-radius:12px; background:rgba(255,177,60,0.09); border:1px solid rgba(255,177,60,0.35); font-size:13.5px; line-height:1.55; color:var(--warn);">
-            <strong style="font-family:'Space Mono',monospace; font-size:11.5px; letter-spacing:0.06em; display:block; margin-bottom:4px;">
-              {/* Den memakai kotak yang sama untuk SYARAT dan CATATAN biasa
-                  (mis. Shindo Life: batas 500 Spins). Label ikut jenisnya —
-                  menyebut "SYARAT" untuk hal yang bukan syarat menyesatkan. */}
-              {g.redeemNote.kind === "catatan" ? (id ? "CATATAN" : "NOTE") : (id ? "SYARAT" : "REQUIREMENT")}
-            </strong>
-            {g.redeemNote[lang] ?? g.redeemNote.en}
-            {Array.isArray(g.redeemNote.links) && g.redeemNote.links.length > 0 && (
-              /* Tautan langsung ke akun yg harus di-follow — tanpa ini pembaca
-                 harus mencarinya sendiri di Roblox & berisiko salah akun. */
-              <span style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
-                {g.redeemNote.links.map((l) => (
-                  <a href={l.url} target="_blank" rel="noopener nofollow" style="font-family:'Space Mono',monospace; font-size:11.5px; padding:5px 10px; border-radius:8px; background:rgba(255,177,60,0.14); border:1px solid rgba(255,177,60,0.4); color:var(--warn); text-decoration:none;">{l.label} ↗</a>
-                ))}
-              </span>
-            )}
-          </p>
-        )}
-        <ol style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px;">
-          {redeemSteps[lang].map((s, i) => (
-            <li style="display:flex; gap:12px; align-items:flex-start; font-size:14.5px; line-height:1.55; color:var(--txt);">
-              <span style="flex:none; width:24px; height:24px; border-radius:8px; background:var(--surface2); border:1px solid rgba(139,107,255,0.4); font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:var(--acc2); display:flex; align-items:center; justify-content:center;">{i + 1}</span>
-              <span>{s}</span>
-            </li>
-          ))}
-        </ol>
-        <p style="margin:16px 0 0; font-size:12.5px; color:var(--faint); font-family:'Space Mono',monospace;">
-          {id ? "Kode Roblox umumnya case-sensitive — salin persis." : "Roblox codes are usually case-sensitive — copy exactly."}
-        </p>
       </div>
     </section>
 
-    <!-- ARSIP -->
-    {g.archive.length > 0 && (
-      <section>
-        <details>
-          <summary style="cursor:pointer; display:flex; align-items:center; gap:10px; list-style:none;">
-            <h2 style={SectionHead}>{id ? "Arsip kode kedaluwarsa" : "Expired codes archive"} <span style="color:var(--faint); font-size:16px; font-weight:700;">({g.archive.length})</span></h2>
-            <svg class="gg-arch-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--faint)" stroke-width="2.5" stroke-linecap="round" style="transition:transform .2s;"><path d="M6 9l6 6 6-6"/></svg>
-          </summary>
-          <p style="color:var(--faint); font-size:13px; margin:12px 0 0; font-family:'Space Mono',monospace;">
-            {atCap
-              ? id
-                ? `Menyimpan ${ARCHIVE_CAP} kode kedaluwarsa terbaru per game (batas arsip; yang lebih lama dari itu terpangkas).`
-                : `Keeping the latest ${ARCHIVE_CAP} expired codes per game (archive cap; older ones are trimmed).`
-              : id
-                ? `${g.archive.length} kode kedaluwarsa — disimpan sebagai database, tidak dihapus.`
-                : `${g.archive.length} expired codes — kept as a database, never deleted.`}
-          </p>
-          <div data-arch-grid style="margin-top:16px; display:grid; grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr)); gap:12px;">
-            {g.archive.map((c) => (
-              <div data-arch-card style="background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px; opacity:.72;">
-                <div style="font-size:12.5px; font-weight:700; color:var(--muted); margin-bottom:8px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{c.reward || (id ? "Kode kedaluwarsa" : "Expired code")}</div>
-                <code style="display:block; font-family:'Space Mono',monospace; font-size:12.5px; font-weight:700; color:var(--faint); background:var(--bg); border:1px dashed var(--line2); border-radius:8px; padding:7px 9px; text-align:center; overflow:hidden; text-overflow:ellipsis; text-decoration:line-through;">{c.code}</code>
-              </div>
-            ))}
-          </div>
-          <nav data-arch-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:22px;" />
-        </details>
-      </section>
+    {/* Halaman TIDAK dihapus walau gamenya hilang: URL-nya sudah terindeks, dan
+        menghilangkannya menukar satu masalah (info usang) dengan yang lain
+        (404 + pembaca yang tak pernah tahu kenapa). Berterus terang di paling
+        atas, sebelum satu kode pun terbaca. Kodenya tetap tampil sebagai arsip. */}
+    {g.hilangSejak && (
+      <div class="gp-notice gp-danger">
+        <p>
+          <strong>{id ? "Game ini sudah tidak tersedia di Roblox." : "This game is no longer available on Roblox."}</strong>{" "}
+          {id
+            ? "Halaman experience-nya menjawab “Content not accessible”, jadi kode di bawah kemungkinan besar tak bisa lagi ditukar. Kami menyimpannya sebagai arsip."
+            : "Its experience page returns “Content not accessible”, so the codes below most likely cannot be redeemed anymore. We keep them as an archive."}
+        </p>
+      </div>
     )}
 
-    <!-- FAQ — jawaban dari data nyata (kode, cara redeem, cara kerja KodeGG) -->
-    <section style="margin-top:44px;">
-      <h2 style={SectionHead}>{id ? `Pertanyaan umum — ${g.name}` : `FAQ — ${g.name}`}</h2>
-      <div style="margin-top:16px; display:flex; flex-direction:column; gap:10px; max-width:820px;">
-        {faqs.map((f) => (
-          <details style="background:var(--surface); border:1px solid var(--line); border-radius:14px;">
-            <summary style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:15px 18px; cursor:pointer; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:15px; color:var(--txt); list-style:none;">
-              <span>{f.q}</span>
-              <svg class="gg-arch-chev" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="2.4" stroke-linecap="round" style="flex:0 0 auto; transition:transform .2s;"><path d="M6 9l6 6 6-6" /></svg>
-            </summary>
-            <div style="padding:0 18px 16px; font-size:14px; line-height:1.65; color:var(--muted);">{f.a}</div>
-          </details>
-        ))}
+    <div class="gp-body">
+      <div class="gp-main">
+        <!-- KODE AKTIF -->
+        <section aria-labelledby="gp-codes">
+          <div class="gp-sh">
+            <h2 id="gp-codes">{g.hilangSejak ? (id ? "Kode terakhir yang tercatat" : "Last recorded codes") : id ? "Kode aktif" : "Active codes"} <span class="gp-n">({g.active.length})</span></h2>
+            {g.active.some((c) => c.code) && !g.hilangSejak && (
+              <span class="gp-done" data-done-count data-total={g.active.filter((c) => c.code).length}>0/{g.active.filter((c) => c.code).length} {id ? "sudah ditukar" : "redeemed"}</span>
+            )}
+            <span class="gp-fill"></span>
+            {g.active.some((c) => c.code) && !g.hilangSejak && <span class="gp-hint">{id ? "kode Roblox case-sensitive — salin persis" : "Roblox codes are case-sensitive — copy exactly"}</span>}
+            {g.active.some((c) => c.code) && (
+              <button
+                class="kg-btn-acc"
+                data-copy-all
+                data-codes={g.active.map((c) => c.code).filter(Boolean).join("\n")}
+                data-label={id ? "SALIN SEMUA" : "COPY ALL"}
+                data-done={id ? "TERSALIN ✓" : "COPIED ✓"}
+                type="button"
+              >
+                {id ? "SALIN SEMUA" : "COPY ALL"}
+              </button>
+            )}
+          </div>
+          {g.verifiedCount > 0 && (
+            <p class="gp-legend"><b>VERIFIED</b> {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check)." : "= code also confirmed active by an editorial site (cross-check)."}</p>
+          )}
+          <div class="gp-sisa" data-sisa hidden>
+            <span class="gp-lbl">{id ? "HADIAH YANG BELUM KAMU AMBIL" : "REWARDS YOU HAVEN'T CLAIMED"}</span>
+            <b data-sisa-text></b>
+            <span class="gp-sisa-note" data-sisa-note></span>
+          </div>
+          {g.active.length > 0 ? (
+            <>
+              <div class="kr-head kr-g0 kr-c1" aria-hidden="true"><span></span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
+              <div data-code-grid>
+                {g.active.map((c) => <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check={!g.hilangSejak} rbx />)}
+              </div>
+            </>
+          ) : (
+            <p class="gp-empty">{id ? "Belum ada kode aktif saat ini. Cek arsip di bawah." : "No active codes right now. Check the archive below."}</p>
+          )}
+          <nav data-code-pager class="kp-pager" aria-label="Pagination"></nav>
+          <a class="gp-more" href={robloxHome(lang)}>{id ? "semua game Roblox →" : "all Roblox games →"}</a>
+        </section>
+
+        <AdSlot kind="inline" lang={lang} />
+
+        <!-- ARSIP -->
+        {archRows.length > 0 && (
+          <section aria-labelledby="gp-arch">
+            <div class="gp-sh">
+              <h2 id="gp-arch">{id ? "Arsip kode kedaluwarsa" : "Expired codes archive"} <span class="gp-n">({archRows.length})</span></h2>
+              <span class="gp-hint">
+                {atCap
+                  ? id ? `menyimpan ${ARCHIVE_CAP} kode kedaluwarsa terbaru per game` : `keeping the latest ${ARCHIVE_CAP} expired codes per game`
+                  : id ? "disimpan sebagai database, tidak pernah dihapus" : "kept as a database, never deleted"}
+              </span>
+            </div>
+            <div data-arch-grid>
+              {archRows.map((c) => (
+                <div class="gp-arow" data-arch-card>
+                  <code>{c.code}</code>
+                  <span class="gp-arew">{c.reward || (id ? "hadiah tidak dicatat sumber" : "reward not recorded by the source")}</span>
+                  <span class:list={["gp-adead", { unk: !c.dead }]}>{c.dead ? `${id ? "mati" : "died"} ${fmtDay(c.dead)}` : id ? "tgl mati tak diketahui" : "death date unknown"}</span>
+                </div>
+              ))}
+            </div>
+            <nav data-arch-pager class="kp-pager" aria-label="Pagination"></nav>
+          </section>
+        )}
+
+        <!-- FAQ — jawaban dari data nyata (kode, cara redeem, cara kerja KodeGG) -->
+        <section aria-labelledby="gp-faq" class="gp-faq">
+          <h2 id="gp-faq">{id ? `Pertanyaan umum — ${g.name}` : `FAQ — ${g.name}`}</h2>
+          {faqs.map((f) => (
+            <details>
+              <summary><span>{f.q}</span><span class="gp-plus" aria-hidden="true">+</span></summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </section>
       </div>
-    </section>
-    <RelatedGames lang={lang} title={id ? "Kode game Roblox serupa" : "Codes for similar Roblox games"} items={related} accent="var(--acc2)" />
 
+      <aside class="gp-side">
+        <section class="gp-blk">
+          <h2 class="gp-lbl">{id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`}</h2>
+          {g.redeemNote && (
+            /* SYARAT redeem — sebelum langkah: kalau tak dipenuhi, kode yang benar
+               & masih aktif pun ditolak. Label ikut jenisnya (SYARAT/CATATAN). */
+            <div class="gp-req gp-req-blk">
+              <b>{g.redeemNote.kind === "catatan" ? (id ? "CATATAN" : "NOTE") : (id ? "SYARAT" : "REQUIREMENT")}</b>
+              <span>{g.redeemNote[lang] ?? g.redeemNote.en}</span>
+              {Array.isArray(g.redeemNote.links) && g.redeemNote.links.length > 0 && (
+                <span class="gp-req-links">
+                  {g.redeemNote.links.map((l) => (
+                    <a href={l.url} target="_blank" rel="noopener nofollow">{l.label} ↗</a>
+                  ))}
+                </span>
+              )}
+            </div>
+          )}
+          <ol>{redeemSteps[lang].map((x) => <li>{x}</li>)}</ol>
+          <p class="gp-note">{id ? "Kode Roblox umumnya case-sensitive — salin persis." : "Roblox codes are usually case-sensitive — copy exactly."}</p>
+        </section>
+        <section class="gp-blk">
+          <span class="gp-lbl">{id ? "SUMBER DATA" : "DATA SOURCES"}</span>
+          <span class="gp-srcline">
+            {id ? "Ditarik otomatis dari RoCodes.gg" : "Auto-pulled from RoCodes.gg"}
+            {g.crossCheck.length > 0 && <>{" · "}{id ? "cross-check: " : "cross-checked with "}{g.crossCheck.join(", ")}</>}
+            {g.checkedAt > 0 && (
+              <>{" · "}{id ? "dicek " : "checked "}<span data-kg-t="dt" data-a={new Date(g.checkedAt).toISOString()}>{dateTime(new Date(g.checkedAt).toISOString(), lang)}</span></>
+            )}
+          </span>
+        </section>
+        <CodeInsights lang={lang} name={g.name} active={g.active} archive={g.archive} accent="var(--acc2)" side />
+        <AdSlot kind="side" lang={lang} />
+        <RelatedGames lang={lang} title={id ? "Game Roblox serupa" : "Similar Roblox games"} items={related} accent="var(--acc2)" side />
+      </aside>
+    </div>
   </main>
-
   <Footer lang={lang} updatedAt={g.updatedAt} />
   <CopyScript />
   <CountdownScript lang={lang} />
-
-  <!-- Favorit game (localStorage kodegg:fav) — sinkron dg Jelajah/Beranda/Saved. -->
-  <script is:inline>
-    (function () {
-      const KEY = "kodegg:fav";
-      let favs = [];
-      try { favs = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch {}
-      const set = new Set(favs);
-      const paint = (btn, on) => {
-        btn.style.color = on ? "var(--acc)" : "var(--muted)";
-        btn.style.borderColor = on ? "var(--acc)" : "var(--line2)";
-        btn.setAttribute("aria-pressed", String(on));
-        btn.querySelector("svg").setAttribute("fill", on ? "var(--acc)" : "none");
-      };
-      for (const btn of document.querySelectorAll("[data-fav]")) {
-        if (set.has(btn.dataset.fav)) paint(btn, true);
-        btn.addEventListener("click", () => {
-          const fid = btn.dataset.fav;
-          if (set.has(fid)) set.delete(fid);
-          else set.add(fid);
-          localStorage.setItem(KEY, JSON.stringify([...set]));
-          window.dispatchEvent(new Event("kodegg:fav"));
-          paint(btn, set.has(fid));
-        });
-      }
-    })();
-  </script>
-
-  {g.active.length > 8 && (
-    <script is:inline define:vars={{ CODE_PAGE: 8 }}>
-      (function () {
-        const grid = document.querySelector("[data-code-grid]");
-        const pager = document.querySelector("[data-code-pager]");
-        if (!grid || !pager) return;
-        const cards = Array.from(grid.querySelectorAll("[data-code-card]"));
-        let page = 1;
-        function pageList(cur, total) {
-          const want = new Set([1, total, cur, cur - 1, cur + 1]);
-          const arr = [...want].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
-          const out = []; let prev = 0;
-          for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
-          return out;
-        }
-        function pbtn(label, opts) {
-          const el = document.createElement("button");
-          el.type = "button"; el.textContent = label; el.disabled = !!opts.disabled;
-          el.style.cssText =
-            "cursor:pointer; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; min-width:38px; height:38px; padding:0 11px; border-radius:10px; border:1px solid " +
-            (opts.active ? "var(--acc2)" : "var(--line2)") + "; background:" + (opts.active ? "var(--acc2)" : "var(--surface)") +
-            "; color:" + (opts.active ? "#fff" : opts.disabled ? "var(--faint)" : "var(--txt)") + (opts.disabled ? "; opacity:0.5; cursor:default" : "") + ";";
-          if (opts.onClick && !opts.disabled) el.addEventListener("click", opts.onClick);
-          return el;
-        }
-        function render() {
-          const total = Math.max(1, Math.ceil(cards.length / CODE_PAGE));
-          if (page > total) page = total;
-          const start = (page - 1) * CODE_PAGE;
-          cards.forEach((c, i) => (c.style.display = i >= start && i < start + CODE_PAGE ? "flex" : "none"));
-          pager.innerHTML = "";
-          if (total <= 1) return;
-          const go = (n) => { page = n; render(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
-          pager.appendChild(pbtn("‹", { disabled: page === 1, onClick: () => go(page - 1) }));
-          for (const n of pageList(page, total)) {
-            if (n === "…") {
-              const d = document.createElement("span");
-              d.textContent = "…";
-              d.style.cssText = "color:var(--faint); font-family:'Space Mono',monospace; padding:0 4px;";
-              pager.appendChild(d);
-            } else pager.appendChild(pbtn(String(n), { active: n === page, onClick: () => go(n) }));
-          }
-          pager.appendChild(pbtn("›", { disabled: page === total, onClick: () => go(page + 1) }));
-        }
-        render();
-      })();
-    </script>
-  )}
-
-  {g.archive.length > ARCH_PAGE && (
-    <script is:inline define:vars={{ ARCH_PAGE }}>
-      (function () {
-        const grid = document.querySelector("[data-arch-grid]");
-        const pager = document.querySelector("[data-arch-pager]");
-        if (!grid || !pager) return;
-        const cards = Array.from(grid.querySelectorAll("[data-arch-card]"));
-        let page = 1;
-        function pageList(cur, total) {
-          const want = new Set([1, total, cur, cur - 1, cur + 1]);
-          const arr = [...want].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
-          const out = []; let prev = 0;
-          for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
-          return out;
-        }
-        function pbtn(label, opts) {
-          const el = document.createElement("button");
-          el.type = "button"; el.textContent = label; el.disabled = !!opts.disabled;
-          el.style.cssText =
-            "cursor:pointer; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; min-width:38px; height:38px; padding:0 11px; border-radius:10px; border:1px solid " +
-            (opts.active ? "var(--acc2)" : "var(--line2)") + "; background:" + (opts.active ? "var(--acc2)" : "var(--surface)") +
-            "; color:" + (opts.active ? "#fff" : opts.disabled ? "var(--faint)" : "var(--txt)") + (opts.disabled ? "; opacity:0.5; cursor:default" : "") + ";";
-          if (opts.onClick && !opts.disabled) el.addEventListener("click", opts.onClick);
-          return el;
-        }
-        function render() {
-          const total = Math.max(1, Math.ceil(cards.length / ARCH_PAGE));
-          if (page > total) page = total;
-          const start = (page - 1) * ARCH_PAGE;
-          cards.forEach((c, i) => (c.style.display = i >= start && i < start + ARCH_PAGE ? "" : "none"));
-          pager.innerHTML = "";
-          if (total <= 1) return;
-          const go = (n) => { page = n; render(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
-          pager.appendChild(pbtn("‹", { disabled: page === 1, onClick: () => go(page - 1) }));
-          for (const n of pageList(page, total)) {
-            if (n === "…") {
-              const d = document.createElement("span");
-              d.textContent = "…";
-              d.style.cssText = "color:var(--faint); font-family:'Space Mono',monospace; padding:0 4px;";
-              pager.appendChild(d);
-            } else pager.appendChild(pbtn(String(n), { active: n === page, onClick: () => go(n) }));
-          }
-          pager.appendChild(pbtn("›", { disabled: page === total, onClick: () => go(page + 1) }));
-        }
-        render();
-      })();
-    </script>
-  )}
+  <GamePageScript lang={lang} archPage={ARCH_PAGE} />
 </Base>

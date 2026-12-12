@@ -1,15 +1,20 @@
 ---
 // Halaman "Jelajah Game" — database game online. Search + filter genre + sort +
 // pagination + favorit (localStorage). Dipakai kedua route bahasa.
+import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
 import { t } from "../lib/i18n.mjs";
 import { langPaths } from "../lib/routes.mjs";
 import { GENRE_LABEL } from "../lib/catalog.mjs";
+import { loadCodes } from "../lib/codes.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
-const PAGE = 14; // 14 game per halaman (pagination) = 2 baris di desktop
+const PAGE = 30; // baris tabel per halaman
+const id = lang === "id";
+const activeBy = {};
+for (const c of (await loadCodes()).active) activeBy[c.game] = (activeBy[c.game] ?? 0) + 1;
 const fmtNum = (n) => new Intl.NumberFormat(lang === "id" ? "id-ID" : "en-GB").format(n);
 
 const sorts = [
@@ -21,114 +26,127 @@ const sorts = [
 ---
 
 <Header lang={lang} active="discover" paths={langPaths("discover")} />
-
-<main id="main">
-  <section style="max-width:1280px; margin:0 auto; padding:36px 28px 8px;">
-    <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(28px,4.5vw,44px); line-height:1.03; letter-spacing:-0.03em; color:#fff; margin:0 0 12px;">
-      {tr("cat.title")}
-    </h1>
-    <p style="font-size:16px; line-height:1.55; color:var(--muted); margin:0 0 6px;">
-      {tr("cat.desc")}
-    </p>
-    <div style="font-family:'Space Mono',monospace; font-size:12px; color:var(--faint); margin-top:8px;">
-      <span data-count>{data.games.length}</span> {tr("cat.shown")}
+<main id="main" class="jl">
+  <section class="jl-top">
+    <div>
+      <span class="jl-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "DATABASE GAME ONLINE" : "ONLINE GAME DATABASE"}</span>
+      <h1>{tr("cat.title")}</h1>
+      <p>{tr("cat.desc")}</p>
+    </div>
+    <div class="jl-stats">
+      <span><b>{data.games.length}</b>{id ? "game" : "games"}</span>
+      <span><b>{data.games.filter((g) => g.hasActiveCodes).length}</b>{id ? "punya kode aktif" : "with active codes"}</span>
+      <a href={`/${lang}/roblox/`} class="jl-rbx">ROBLOX →</a>
     </div>
   </section>
-
-  <!-- CONTROLS -->
-  <section style="max-width:1280px; margin:0 auto; padding:18px 28px 4px; display:flex; flex-direction:column; gap:14px;">
-    <div class="gg-controls" style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
-      <div style="position:relative; flex:1; min-width:240px;">
-        <span aria-hidden="true" style="position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--faint); pointer-events:none;">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>
+  <div class="jl-ctl">
+    <label class="kp-search">
+      <span aria-hidden="true">›</span>
+      <input data-search type="search" autocomplete="off" aria-label={tr("cat.search")} placeholder={tr("cat.search")} />
+    </label>
+    <span class="jl-chips" role="group" aria-label={tr("cat.sortBy")}>
+      {sorts.map(([v, label], i) => (
+        <button type="button" class:list={["kp-chip", { on: i === 0 }]} data-sort-btn={v} aria-pressed={i === 0 ? "true" : "false"}>{label}</button>
+      ))}
+    </span>
+  </div>
+  <div class="jl-ctl jl-chips" role="group" aria-label="Genre">
+    <button class="kp-chip on gg-fchip" data-genre="all" type="button" aria-pressed="true">{tr("cat.all")}</button>
+    {data.genreFilters.map((g) => (
+      <button class="kp-chip gg-fchip" data-genre={g} type="button" aria-pressed="false">{GENRE_LABEL[g]}</button>
+    ))}
+    <span class="gp-fill"></span>
+    <span class="jl-count"><span data-count>{data.games.length}</span> {tr("cat.shown")}</span>
+  </div>
+  <div class="jl-head" aria-hidden="true"><span>#</span><span>GAME</span><span>GENRE</span><span>RATING</span><span>{id ? "KODE AKTIF" : "ACTIVE CODES"}</span><span></span></div>
+  <div data-grid>
+    {data.games.map((g) => (
+      <article
+        class="jl-row"
+        data-game-card
+        data-genre={g.genres.join(" ")}
+        data-name={g.name}
+        data-search={g.search}
+        data-pop={g.pop}
+        data-rating={g.rating ?? 0}
+        data-new={g.releasedMs}
+      >
+        <span class="jl-rank" data-rank></span>
+        <span class="jl-g">
+          <span class="jl-ic">{g.cover && <img src={g.cover} alt="" width="34" height="34" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'" />}</span>
+          {g.hasCodes ? <a class="jl-name" href={`/${lang}/game/${g.slug}/`}>{g.name}</a> : <span class="jl-name">{g.name}</span>}
         </span>
-        <input class="gg-ac-input" data-search type="search" autocomplete="off" aria-label={tr("cat.search")} placeholder={tr("cat.search")}
-          style="width:100%; box-sizing:border-box; font-family:'Satoshi',sans-serif; font-size:14.5px; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 14px 13px 40px; outline:none;" />
-      </div>
-      <select class="gg-sel" data-sort aria-label={tr("cat.sortBy")} style="font-family:'Satoshi',sans-serif; font-size:14px; font-weight:600; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 38px 13px 14px; cursor:pointer; outline:none; min-width:150px;">
-        {sorts.map(([v, label]) => <option value={v}>{tr("cat.sortBy")}: {label}</option>)}
-      </select>
-    </div>
-
-    <div style="display:flex; flex-wrap:wrap; gap:9px;">
-      <button class="gg-fchip" data-genre="all" type="button" aria-pressed="true"
-        style="cursor:pointer; font-family:'Satoshi',sans-serif; font-size:13px; font-weight:700; border:1px solid var(--acc); background:var(--acc); color:var(--ink); border-radius:10px; padding:8px 14px;">
-        {tr("cat.all")}
-      </button>
-      {
-        data.genreFilters.map((g) => (
-          <button class="gg-fchip" data-genre={g} type="button" aria-pressed="false"
-            style="cursor:pointer; font-family:'Satoshi',sans-serif; font-size:13px; font-weight:700; border:1px solid var(--line); background:var(--surface); color:var(--muted); border-radius:10px; padding:8px 14px;">
-            {GENRE_LABEL[g]}
-          </button>
-        ))
-      }
-    </div>
-  </section>
-
-  <!-- GRID -->
-  <section style="max-width:1280px; margin:0 auto; padding:16px 28px 8px;">
-    <div data-grid style="display:grid; grid-template-columns:repeat(auto-fill,minmax(158px,1fr)); gap:16px;">
-      {
-        data.games.map((g) => (
-          <article
-            class="gg-card"
-            data-game-card
-            data-genre={g.genres.join(" ")}
-            data-name={g.name}
-            data-search={g.search}
-            data-pop={g.pop}
-            data-rating={g.rating ?? 0}
-            data-new={g.releasedMs}
-            style="display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; width:100%; max-width:260px; margin-inline:auto;"
-          >
-            <div style="position:relative; aspect-ratio:1/1; background:var(--surface2);">
-              {g.cover ? (
-                <img src={g.cover} alt={g.name} width="256" height="256" loading="lazy" decoding="async"
-                  style="width:100%; height:100%; object-fit:cover; display:block;"
-                  onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--surface2),var(--bg2))';" />
-              ) : (
-                <span aria-hidden="true" style="display:block; width:100%; height:100%; background:linear-gradient(135deg,var(--surface2),var(--bg2));" />
-              )}
-              <button class="gg-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={lang === "id" ? "Favorit" : "Save"}
-                style="position:absolute; top:8px; right:8px; width:30px; height:30px; border-radius:9px; border:1px solid var(--line2); background:rgba(9,12,18,0.72); color:var(--muted); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0;">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg>
-              </button>
-              {g.hasActiveCodes && (
-                <span style="position:absolute; bottom:8px; left:8px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--ink); background:var(--acc); padding:3px 7px; border-radius:6px;">
-                  {tr("cat.hasCodes")}
-                </span>
-              )}
-            </div>
-            <div style="padding:12px 13px; display:flex; flex-direction:column; gap:6px; flex:1;">
-              <div style="font-size:13.5px; font-weight:700; color:var(--txt); line-height:1.2; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
-                {g.name}
-              </div>
-              <div style="font-family:'Space Mono',monospace; font-size:10.5px; color:var(--faint);">
-                {g.genreLabels.slice(0, 3).join(" · ")}
-                {g.rating ? ` · ★ ${g.rating}` : ""}
-              </div>
-              <div style="margin-top:auto; padding-top:4px;">
-                {g.hasCodes ? (
-                  <a href={`/${lang}/game/${g.slug}/`}
-                    style="display:inline-block; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--acc); text-decoration:none; border-bottom:1px solid rgba(203,255,70,0.35);">
-                    {tr("cat.viewCodes")} →
-                  </a>
-                ) : (
-                  <span style="font-family:'Space Mono',monospace; font-size:11px; color:var(--faint);">{tr("cat.browseOnly")}</span>
-                )}
-              </div>
-            </div>
-          </article>
-        ))
-      }
-    </div>
-    <p data-empty style="display:none; text-align:center; color:var(--muted); font-size:15px; padding:40px 0;">{tr("cat.empty")}</p>
-    <nav data-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:30px;"></nav>
-  </section>
+        <span class="jl-gen">{g.genreLabels.slice(0, 3).join(" · ")}</span>
+        <span class="jl-rt">{g.rating ? `★ ${g.rating}` : "—"}</span>
+        <span class="jl-n">
+          {g.hasActiveCodes ? (
+            <a href={`/${lang}/game/${g.slug}/`}><b>{activeBy[g.id] ?? 0}</b> {id ? "kode" : "codes"} →</a>
+          ) : g.hasCodes ? (
+            <a class="mute" href={`/${lang}/game/${g.slug}/`}>{id ? "arsip →" : "archive →"}</a>
+          ) : (
+            <span class="mute">{tr("cat.browseOnly")}</span>
+          )}
+        </span>
+        <button class="hp-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={id ? "Favorit" : "Save"}>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"></path></svg>
+        </button>
+      </article>
+    ))}
+  </div>
+  <p data-empty class="jl-empty" style="display:none;">{tr("cat.empty")}</p>
+  <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
+  <AdSlot kind="inline" lang={lang} />
 </main>
-
 <Footer lang={lang} updatedAt={data.updatedAt} />
+
+<style is:global>
+  .jl { font-family: var(--mono); max-width: 1440px; margin: 0 auto; }
+  .jl-top { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 30px; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
+  .jl-top > div:first-child { flex: 1 1 520px; min-width: 0; }
+  .jl-kick { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
+  .jl-top h1 { margin: 8px 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
+  .jl-top p { margin: 0; max-width: 760px; font-family: "Satoshi", system-ui, sans-serif; font-size: 14.5px; line-height: 1.55; color: var(--muted); }
+  .jl-stats { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; font-size: 11.5px; color: var(--faint); text-transform: uppercase; }
+  .jl-stats b { font-family: "Space Grotesk", sans-serif; font-size: 20px; color: var(--acc); margin-right: 4px; }
+  .jl-rbx { color: var(--rbx); text-decoration: none; font-weight: 700; }
+  .jl-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
+  .jl-ctl .kp-search { flex: 1 1 240px; display: flex; align-items: center; gap: 9px; height: 34px; padding: 0 11px; border: 1px solid var(--line3); background: var(--surface); }
+  .jl-ctl .kp-search:focus-within { border-color: var(--acc); }
+  .jl-ctl .kp-search span { color: var(--acc); }
+  .jl-ctl .kp-search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 12.5px; }
+  .jl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .jl-count { font-size: 11.5px; color: var(--faint); }
+  .jl-row, .jl-head { display: grid; grid-template-columns: 42px minmax(0, 1fr) 220px 80px 130px 34px; gap: 12px; align-items: center; padding: 8px 20px; }
+  .jl-head { font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); border-bottom: 1px solid var(--line); }
+  .jl-row { border-bottom: 1px solid #10141a; }
+  .jl-row:hover { background: #0a0d11; }
+  .jl-rank { font-size: 11px; color: var(--faint); }
+  .jl-g { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .jl-ic { width: 34px; height: 34px; flex: none; overflow: hidden; background: var(--surface2); }
+  .jl-ic img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 8px; }
+  .jl-name { font-family: "Satoshi", system-ui, sans-serif; font-weight: 700; font-size: 14px; color: #fff; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  a.jl-name:hover { color: var(--acc); }
+  .jl-gen { font-size: 11px; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .jl-rt { font-size: 12px; color: var(--muted); }
+  .jl-n { font-size: 12px; }
+  .jl-n a { color: var(--acc); text-decoration: none; }
+  .jl-n .mute { color: var(--faint); }
+  .jl-n a:hover { text-decoration: underline; }
+  .jl-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
+  .hp-fav { cursor: pointer; flex: none; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line3); color: var(--muted); }
+  .hp-fav:hover, .hp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
+  @media (max-width: 760px) {
+    .jl-top, .jl-ctl { padding-left: 14px; padding-right: 14px; }
+    .jl-head { display: none; }
+    .jl-row { grid-template-columns: 26px minmax(0, 1fr) auto 32px; grid-template-areas: "r g n f" "r m m f"; gap: 2px 10px; padding: 10px 14px; }
+    .jl-rank { grid-area: r; }
+    .jl-g { grid-area: g; }
+    .jl-n { grid-area: n; }
+    .jl-gen { grid-area: m; }
+    .jl-rt { display: none; }
+    .jl-row .hp-fav { grid-area: f; }
+  }
+</style>
 
 <script is:inline define:vars={{ PAGE }}>
   (function () {
@@ -136,14 +154,13 @@ const sorts = [
     if (!grid) return;
     const cards = Array.from(grid.querySelectorAll("[data-game-card]"));
     const searchEl = document.querySelector("[data-search]");
-    const sortEl = document.querySelector("[data-sort]");
-    // HANYA chip filter (.gg-fchip). Kartu game juga punya data-genre.
+    const sortBtns = Array.from(document.querySelectorAll("[data-sort-btn]"));
+    // HANYA chip filter (.gg-fchip). Baris game juga punya data-genre.
     const chips = Array.from(document.querySelectorAll(".gg-fchip"));
     const countEl = document.querySelector("[data-count]");
     const emptyEl = document.querySelector("[data-empty]");
     const pager = document.querySelector("[data-pager]");
     const state = { q: "", genre: "all", sort: "pop", page: 1 };
-
     function filteredSorted() {
       const q = state.q.trim().toLowerCase();
       const shown = cards.filter((c) => {
@@ -159,43 +176,13 @@ const sorts = [
       });
       return shown;
     }
-
     function pageList(cur, total) {
       const want = new Set([1, total, cur, cur - 1, cur + 1]);
       const arr = [...want].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
-      const out = [];
-      let prev = 0;
+      const out = []; let prev = 0;
       for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
       return out;
     }
-    function pbtn(label, opts) {
-      const el = document.createElement("button");
-      el.type = "button";
-      el.textContent = label;
-      el.disabled = !!opts.disabled;
-      el.style.cssText =
-        "cursor:pointer; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; min-width:38px; height:38px; padding:0 11px; border-radius:10px; border:1px solid " +
-        (opts.active ? "var(--acc)" : "var(--line2)") + "; background:" + (opts.active ? "var(--acc)" : "var(--surface)") +
-        "; color:" + (opts.active ? "var(--ink)" : opts.disabled ? "var(--faint)" : "var(--txt)") + (opts.disabled ? "; opacity:0.5; cursor:default" : "") + ";";
-      if (opts.onClick && !opts.disabled) el.addEventListener("click", opts.onClick);
-      return el;
-    }
-    function renderPager(total) {
-      pager.innerHTML = "";
-      if (total <= 1) return;
-      const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
-      pager.appendChild(pbtn("‹", { disabled: state.page === 1, onClick: () => go(state.page - 1) }));
-      for (const n of pageList(state.page, total)) {
-        if (n === "…") {
-          const d = document.createElement("span");
-          d.textContent = "…";
-          d.style.cssText = "color:var(--faint); font-family:'Space Mono',monospace; padding:0 4px;";
-          pager.appendChild(d);
-        } else pager.appendChild(pbtn(String(n), { active: n === state.page, onClick: () => go(n) }));
-      }
-      pager.appendChild(pbtn("›", { disabled: state.page === total, onClick: () => go(state.page + 1) }));
-    }
-
     function apply() {
       const shown = filteredSorted();
       const total = Math.max(1, Math.ceil(shown.length / PAGE));
@@ -203,53 +190,57 @@ const sorts = [
       const start = (state.page - 1) * PAGE;
       const vis = new Set(shown.slice(start, start + PAGE));
       for (const c of cards) c.style.display = "none";
-      for (const c of shown) {
-        c.style.display = vis.has(c) ? "flex" : "none";
+      shown.forEach((c, i) => {
+        if (vis.has(c)) { c.style.display = ""; const r = c.querySelector("[data-rank]"); if (r) r.textContent = String(i + 1).padStart(2, "0"); }
         grid.appendChild(c); // jaga urutan terurut
-      }
+      });
       if (countEl) countEl.textContent = String(shown.length);
       if (emptyEl) emptyEl.style.display = shown.length === 0 ? "block" : "none";
-      renderPager(total);
+      pager.innerHTML = "";
+      if (total <= 1) return;
+      const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
+      const b = (label, n, on, dis) => {
+        const x = document.createElement("button");
+        x.type = "button"; x.textContent = label; x.disabled = !!dis;
+        if (on) x.className = "on";
+        if (!dis) x.addEventListener("click", () => go(n));
+        pager.appendChild(x);
+      };
+      b("‹", state.page - 1, false, state.page === 1);
+      for (const n of pageList(state.page, total)) {
+        if (n === "…") { const sp = document.createElement("span"); sp.textContent = "…"; pager.appendChild(sp); }
+        else b(String(n), n, n === state.page, false);
+      }
+      b("›", state.page + 1, false, state.page === total);
     }
-
     searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; apply(); });
-    sortEl?.addEventListener("change", (e) => { state.sort = e.target.value; state.page = 1; apply(); });
-    chips.forEach((chip) =>
-      chip.addEventListener("click", () => {
-        state.genre = chip.dataset.genre;
-        state.page = 1;
-        chips.forEach((c) => {
-          const on = c === chip;
-          c.setAttribute("aria-pressed", String(on));
-          c.style.background = on ? "var(--acc)" : "var(--surface)";
-          c.style.color = on ? "var(--ink)" : "var(--muted)";
-          c.style.borderColor = on ? "var(--acc)" : "var(--line)";
-        });
-        apply();
-      }),
-    );
-
-    // Favorit (localStorage) — tanpa backend.
-    const KEY = "kodegg:fav";
-    const favs = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
-    const paint = (btn, on) => {
-      btn.style.color = on ? "var(--acc)" : "var(--muted)";
-      btn.style.borderColor = on ? "var(--acc)" : "var(--line2)";
-      btn.setAttribute("aria-pressed", String(on));
-      btn.querySelector("svg").setAttribute("fill", on ? "var(--acc)" : "none");
-    };
-    grid.querySelectorAll("[data-fav]").forEach((btn) => {
-      if (favs.has(btn.dataset.fav)) paint(btn, true);
-      btn.addEventListener("click", () => {
-        const id = btn.dataset.fav;
-        if (favs.has(id)) favs.delete(id);
-        else favs.add(id);
-        localStorage.setItem(KEY, JSON.stringify([...favs]));
-        window.dispatchEvent(new Event("kodegg:fav")); // update badge header
-        paint(btn, favs.has(id));
-      });
+    for (const btn of sortBtns) btn.addEventListener("click", () => {
+      state.sort = btn.dataset.sortBtn; state.page = 1;
+      for (const x of sortBtns) { x.classList.toggle("on", x === btn); x.setAttribute("aria-pressed", String(x === btn)); }
+      apply();
+    });
+    for (const chip of chips) chip.addEventListener("click", () => {
+      state.genre = chip.dataset.genre; state.page = 1;
+      for (const x of chips) { x.classList.toggle("on", x === chip); x.setAttribute("aria-pressed", String(x === chip)); }
+      apply();
     });
 
+    // Favorit (localStorage) — sinkron dengan Beranda/Favorit/halaman game.
+    const KEY = "kodegg:fav";
+    let favs = [];
+    try { favs = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch {}
+    const set = new Set(favs);
+    for (const btn of document.querySelectorAll("[data-fav]")) {
+      const paint = (on) => { btn.setAttribute("aria-pressed", String(on)); btn.querySelector("svg")?.setAttribute("fill", on ? "currentColor" : "none"); };
+      paint(set.has(btn.dataset.fav));
+      btn.addEventListener("click", () => {
+        const fid = btn.dataset.fav;
+        if (set.has(fid)) set.delete(fid); else set.add(fid);
+        localStorage.setItem(KEY, JSON.stringify([...set]));
+        window.dispatchEvent(new Event("kodegg:fav"));
+        paint(set.has(fid));
+      });
+    }
     apply();
   })();
 </script>

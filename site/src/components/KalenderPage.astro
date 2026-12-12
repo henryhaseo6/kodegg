@@ -1,0 +1,325 @@
+---
+// Kalender event & banner — tampilan "Konsol" (desain K29 desktop / K30 HP).
+// HTML statis = daftar lengkap per game (EventRow: bisa dibaca crawler & tanpa
+// JS, klik → modal detail). Dengan JS: timeline 4 minggu (desktop) atau agenda
+// 7 hari (HP), digambar di browser supaya hari & jam mengikuti ZONA WAKTU
+// PENGUNJUNG (label GMT±X dari kgTime). Bar/agenda membuka modal lewat baris
+// daftar yang sama, jadi isinya identik.
+import AdSlot from "./AdSlot.astro";
+import Header from "./Header.astro";
+import Footer from "./Footer.astro";
+import EventRow from "./EventRow.astro";
+import EventModal from "./EventModal.astro";
+import CountdownScript from "./CountdownScript.astro";
+import { t } from "../lib/i18n.mjs";
+import { langPaths, route } from "../lib/routes.mjs";
+import { iconUrl } from "../../../worker/src/games.mjs";
+import "../styles/gamepage.css";
+
+const { lang, data } = Astro.props;
+const tr = t(lang);
+const id = lang === "id";
+const nowMs = Date.now();
+const events = (data.events ?? []).filter((e) => e.startsAt && e.endsAt);
+
+// Kelompok per game (urutan: game dengan event terbanyak dulu).
+const groups = [];
+const byGame = new Map();
+events.forEach((e, i) => {
+  if (!byGame.has(e.game)) {
+    const g = { id: e.game, name: e.gameName, icon: iconUrl(e.game), items: [] };
+    byGame.set(e.game, g);
+    groups.push(g);
+  }
+  byGame.get(e.game).items.push({ e, i });
+});
+groups.sort((a, b) => b.items.length - a.items.length);
+for (const g of groups)
+  g.items.sort((a, b) => (Date.parse(a.e.startsAt) > nowMs) - (Date.parse(b.e.startsAt) > nowMs) || Date.parse(a.e.endsAt) - Date.parse(b.e.endsAt));
+
+const running = events.filter((e) => Date.parse(e.startsAt) <= nowMs && Date.parse(e.endsAt) > nowMs).length;
+const upcoming = events.filter((e) => Date.parse(e.startsAt) > nowMs).length;
+const soon = events.filter((e) => Date.parse(e.startsAt) <= nowMs && Date.parse(e.endsAt) > nowMs && Date.parse(e.endsAt) - nowMs < 48 * 3600e3).length;
+
+const calJson = JSON.stringify(
+  events.map((e, i) => ({ i, g: e.game, n: e.gameName, ic: iconUrl(e.game), t: e.title, ty: e.type, s: e.startsAt, e: e.endsAt })),
+);
+const L = {
+  start: id ? "mulai" : "starts",
+  until: id ? "s.d." : "until",
+  ends: id ? "BERAKHIR" : "ENDS",
+  begins: id ? "MULAI" : "STARTS",
+  today: id ? "HARI INI" : "TODAY",
+  tomorrow: id ? "BESOK" : "TOMORROW",
+  more: id ? "lainnya" : "more",
+  now: id ? "SEKARANG" : "NOW",
+  fav: id ? "★ FAVORIT" : "★ SAVED",
+  empty: id ? "Tidak ada event di rentang ini." : "No events in this range.",
+  emptyFav: id ? "Belum ada game favorit — tekan ★ di halaman game." : "No saved games yet — tap ★ on a game page.",
+};
+---
+
+<Header lang={lang} active="news" paths={langPaths("calendar")} />
+<main id="main" class="cal">
+  <section class="cal-top">
+    <div>
+      <span class="fp-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "EVENT & BANNER · ZONA WAKTUMU" : "EVENTS & BANNERS · YOUR TIME ZONE"}</span>
+      <h1>{id ? "Kalender event" : "Event calendar"}</h1>
+      <p class="cal-sub">
+        {events.length} {id ? "event & banner" : "events & banners"} ·
+        <span class="cal-warn">{soon} {id ? "berakhir dalam 48 jam" : "ending within 48h"}</span> ·
+        <span class="cal-up">{upcoming} {id ? "belum mulai" : "not started yet"}</span> ·
+        {id ? "waktu lokalmu" : "your local time"} <span data-kg-zone>GMT+7</span>
+      </p>
+    </div>
+    <span class="cal-view">
+      <a href={route("news", lang)}>{id ? "DAFTAR" : "LIST"}</a>
+      <span class="on">{id ? "KALENDER" : "CALENDAR"}</span>
+    </span>
+  </section>
+
+  <div class="cal-ctl" data-cal-ctl hidden>
+    <span class="cal-chips" role="group" aria-label="Filter">
+      <button type="button" class="kp-chip on" data-scope="all" aria-pressed="true">{id ? "SEMUA GAME" : "ALL GAMES"} · {groups.length}</button>
+      <button type="button" class="kp-chip" data-scope="fav" aria-pressed="false">{L.fav}</button>
+      <button type="button" class="kp-chip on" data-type="all" aria-pressed="true">{id ? "SEMUA JENIS" : "ALL TYPES"}</button>
+      <button type="button" class="kp-chip" data-type="banner" aria-pressed="false">{id ? "HANYA BANNER" : "BANNERS ONLY"}</button>
+    </span>
+    <span class="cal-legend" aria-hidden="true">
+      <span><i class="lg-ev"></i>event</span><span><i class="lg-ban"></i>banner</span><span><i class="lg-soon"></i>{id ? "berakhir < 48 jam" : "ends < 48h"}</span><span><i class="lg-up"></i>{id ? "belum mulai" : "not started"}</span>
+    </span>
+    <span class="cal-nav">
+      <button type="button" data-shift="-7" aria-label={id ? "Minggu sebelumnya" : "Previous week"}>‹</button>
+      <span data-range></span>
+      <button type="button" data-shift="7" aria-label={id ? "Minggu berikutnya" : "Next week"}>›</button>
+    </span>
+  </div>
+  <div class="cal-vis" data-cal></div>
+
+  <AdSlot kind="inline" lang={lang} />
+  <section class="cal-list" aria-labelledby="cal-all">
+    <div class="gp-sh cal-sh"><h2 id="cal-all">{id ? "Semua event & banner" : "All events & banners"} <span class="gp-n">({events.length})</span></h2></div>
+    {events.length === 0 ? (
+      <p class="fp-empty">{id ? "Belum ada event berjalan." : "No live events right now."}</p>
+    ) : (
+      groups.map((g) => (
+        <div class="cal-grp" data-cal-grp={g.id}>
+          <div class="cal-gh"><img src={g.icon} alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" /><b>{g.name}</b><small>{g.items.length}</small></div>
+          <div class="er-head" aria-hidden="true"><span>{id ? "JENIS" : "TYPE"}</span><span>{id ? "JUDUL" : "TITLE"}</span><span>{id ? "PERIODE" : "PERIOD"}</span><span>STATUS</span></div>
+          {g.items.map(({ e, i }) => <div data-cal-idx={i}><EventRow e={e} lang={lang} /></div>)}
+        </div>
+      ))
+    )}
+    <p class="cal-note">{id ? "Sumber: pengumuman resmi penerbit · nama & waktu apa adanya. Baru game yang sumber event-nya tersedia." : "Source: official publisher announcements · names & times as published. Only games with an event source are included."}</p>
+  </section>
+</main>
+<EventModal lang={lang} />
+<Footer lang={lang} updatedAt={data.updatedAt} />
+<CountdownScript lang={lang} />
+<script type="application/json" data-cal-data set:html={calJson} />
+
+<style is:global>
+  .cal { font-family: var(--mono); }
+  .cal .fp-kick { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
+  .cal .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
+  .cal-top { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 30px; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
+  .cal-top > div:first-child { flex: 1 1 520px; min-width: 0; }
+  .cal-top h1 { margin: 8px 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
+  .cal-sub { margin: 0; font-size: 12px; color: var(--muted); }
+  .cal-warn { color: var(--warn); }
+  .cal-up { color: var(--acc); }
+  .cal-view { display: flex; border: 1px solid var(--line3); font-size: 11.5px; font-weight: 700; }
+  .cal-view > * { padding: 7px 12px; color: var(--muted); text-decoration: none; }
+  .cal-view .on { background: var(--surface2); color: var(--acc); }
+  .cal-ctl { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
+  .cal-ctl[hidden] { display: none; }
+  .cal-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .cal-legend { flex: 1; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 14px; font-size: 11px; color: var(--faint); }
+  .cal-legend span { display: flex; align-items: center; gap: 6px; }
+  .cal-legend i { width: 18px; height: 9px; display: inline-block; }
+  .lg-ev { background: #141a21; border: 1px solid var(--line2); }
+  .lg-ban { background: rgba(169, 148, 255, 0.22); border: 1px solid var(--rbx); }
+  .lg-soon { background: rgba(255, 177, 60, 0.16); border: 1px solid var(--warn); }
+  .lg-up { border: 1px dashed var(--acc); }
+  .cal-nav { display: flex; border: 1px solid var(--line3); font-size: 11.5px; }
+  .cal-nav button { cursor: pointer; background: none; border: 0; color: var(--muted); padding: 5px 10px; font-family: var(--mono); font-size: 13px; }
+  .cal-nav button:hover { color: var(--acc); }
+  .cal-nav span { padding: 5px 10px; border-left: 1px solid var(--line3); border-right: 1px solid var(--line3); color: var(--txt); white-space: nowrap; }
+  .cal-vis { max-width: 1440px; margin: 0 auto; }
+  /* Timeline (desktop) */
+  .tl { --left: 330px; position: relative; }
+  .tl-weeks, .tl-days { display: flex; margin-left: var(--left); }
+  .tl-weeks span { flex: 1; padding: 6px 8px; font-size: 10.5px; color: var(--muted); border-left: 1px solid var(--line3); }
+  .tl-days { border-bottom: 1px solid var(--line); }
+  .tl-days span { flex: 1; text-align: center; padding: 4px 0; font-size: 10px; color: #4b5563; border-left: 1px solid #10141a; }
+  .tl-days span.we { color: var(--muted); }
+  .tl-days span.td { color: var(--acc); background: rgba(203, 255, 70, 0.08); }
+  .tl-days span.mon { border-left-color: var(--line3); }
+  .tl-body { position: relative; }
+  .tl-grid { position: absolute; top: 0; bottom: 0; left: var(--left); right: 0; display: flex; pointer-events: none; }
+  .tl-grid span { flex: 1; border-left: 1px solid #0d1116; }
+  .tl-grid span.mon { border-left-color: #1a2029; }
+  .tl-now { position: absolute; top: -18px; bottom: 0; width: 0; border-left: 2px solid var(--acc); z-index: 2; pointer-events: none; }
+  .tl-now span { position: absolute; top: -16px; right: 4px; font-size: 9.5px; font-weight: 700; color: var(--ink); background: var(--acc); padding: 1px 5px; white-space: nowrap; }
+  .tl-gh { position: relative; z-index: 1; display: flex; align-items: center; gap: 10px; padding: 12px 20px 6px; border-top: 1px solid var(--line); }
+  .tl-gh img { width: 20px; height: 20px; border-radius: 5px; }
+  .tl-gh b { font-family: "Space Grotesk", sans-serif; font-size: 14px; color: #fff; }
+  .tl-gh small { font-size: 11px; color: var(--faint); }
+  .tl-gh .fav { font-size: 10px; color: var(--acc); }
+  .tl-gh button { margin-left: auto; cursor: pointer; background: none; border: 0; font-family: var(--mono); font-size: 11px; color: var(--acc); }
+  .tl-row { position: relative; z-index: 1; display: flex; height: 32px; }
+  .tl-name { flex: 0 0 var(--left); box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 0 12px 0 20px; min-width: 0; cursor: pointer; }
+  .tl-name em { flex: 0 0 52px; font-style: normal; font-size: 9.5px; font-weight: 700; color: var(--faint); }
+  .tl-name em.ban { color: var(--rbx); }
+  .tl-name span { font-family: "Satoshi", system-ui, sans-serif; font-size: 12.5px; color: var(--txt); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tl-name:hover span { color: var(--acc); }
+  .tl-track { flex: 1; position: relative; border-left: 1px solid var(--line); }
+  .tl-bar { position: absolute; top: 5px; bottom: 5px; display: flex; align-items: center; padding: 0 8px; overflow: hidden; white-space: nowrap; font-size: 10.5px; color: var(--muted); background: #141a21; border: 1px solid var(--line2); cursor: pointer; font-family: var(--mono); }
+  .tl-bar.ban { background: rgba(169, 148, 255, 0.22); border-color: var(--rbx); color: #c9bdff; }
+  .tl-bar.soon { background: rgba(255, 177, 60, 0.16); border-color: var(--warn); color: var(--warn); }
+  .tl-bar.up { background: transparent; border: 1px dashed var(--acc); color: var(--acc); }
+  .tl-bar.done { opacity: 0.4; }
+  .tl-bar:hover { filter: brightness(1.25); }
+  .tl-empty { padding: 30px 20px; text-align: center; font-size: 13px; color: var(--muted); }
+  /* Agenda (HP) */
+  .ag-day { display: flex; align-items: baseline; gap: 8px; padding: 12px 14px 6px; }
+  .ag-day b { font-size: 11px; color: var(--txt); }
+  .ag-day b.td { color: var(--acc); }
+  .ag-day small { font-size: 11px; color: var(--faint); }
+  .ag-it { width: 100%; box-sizing: border-box; display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: none; border: 0; border-bottom: 1px solid #10141a; text-align: left; cursor: pointer; color: var(--txt); font-family: var(--mono); }
+  .ag-k { flex: 0 0 64px; display: flex; flex-direction: column; font-size: 10px; color: var(--muted); }
+  .ag-k.st { color: var(--acc); }
+  .ag-k.soon { color: var(--warn); }
+  .ag-it img { width: 24px; height: 24px; border-radius: 6px; flex: none; }
+  .ag-it span:last-child { font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; color: #fff; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ag-more { display: block; padding: 6px 14px; font-size: 11px; color: var(--acc); }
+  .cal-list { max-width: 1440px; margin: 0 auto; border-top: 1px solid var(--line); }
+  .cal-sh { border-top: 0; }
+  .cal-grp { border-bottom: 1px solid var(--line); }
+  .cal-gh { display: flex; align-items: center; gap: 10px; padding: 12px 20px 6px; }
+  .cal-gh img { width: 20px; height: 20px; border-radius: 5px; }
+  .cal-gh b { font-family: "Space Grotesk", sans-serif; font-size: 14px; color: #fff; }
+  .cal-gh small { font-size: 11px; color: var(--faint); }
+  .cal-note { margin: 0; padding: 14px 20px 18px; font-size: 11px; color: var(--faint); }
+  @media (max-width: 760px) {
+    .cal-top, .cal-ctl, .cal-gh, .cal-note { padding-left: 14px; padding-right: 14px; }
+    .cal-legend { display: none; }
+  }
+</style>
+
+<script is:inline define:vars={{ LANG: lang, L }}>
+  (function () {
+    const id = LANG === "id";
+    const box = document.querySelector("[data-cal]");
+    const ctl = document.querySelector("[data-cal-ctl]");
+    if (!box) return;
+    let evs = [];
+    try { evs = JSON.parse(document.querySelector("[data-cal-data]")?.textContent || "[]"); } catch {}
+    if (!evs.length) return;
+    ctl.hidden = false;
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    const loc = id ? "id-ID" : "en-GB";
+    const dot = (s) => (id ? s.replace(/(\d{2}):(\d{2})/g, "$1.$2") : s);
+    const fDT = (d) => dot(new Intl.DateTimeFormat(loc, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false }).format(d)).replace(",", "");
+    const fT = (d) => dot(new Intl.DateTimeFormat(loc, { hour: "2-digit", minute: "2-digit", hour12: false }).format(d));
+    const fD = (d) => new Intl.DateTimeFormat(loc, { day: "numeric", month: "short" }).format(d).toUpperCase();
+    const DAY = 864e5;
+    const now = Date.now();
+    let favs = [];
+    try { favs = JSON.parse(localStorage.getItem("kodegg:fav") || "[]"); } catch {}
+    const fav = new Set(favs);
+    const state = { scope: "all", type: "all", start: (() => { const x = new Date(); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; })(), open: new Set() };
+    // Buka modal lewat baris daftar yang sama (sudah terikat ke EventModal).
+    const openIdx = (i) => document.querySelector(`[data-cal-idx="${i}"] [data-event]`)?.click();
+    box.addEventListener("click", (e) => {
+      const el = e.target.closest("[data-i]");
+      if (el) return openIdx(el.dataset.i);
+      const mo = e.target.closest("[data-more]");
+      if (mo) { const g = mo.dataset.more; state.open.has(g) ? state.open.delete(g) : state.open.add(g); render(); }
+    });
+    const pass = (ev) => (state.scope === "all" || fav.has(ev.g)) && (state.type === "all" || ev.ty === state.type);
+    const desktop = () => window.matchMedia("(min-width: 900px)").matches;
+
+    function timeline() {
+      const A = state.start.getTime();
+      const days = [...Array(28)].map((_, k) => { const d = new Date(state.start); d.setDate(d.getDate() + k); return d; });
+      const B = new Date(days[27]); B.setDate(B.getDate() + 1);
+      const span = B.getTime() - A;
+      const pct = (t) => Math.max(0, Math.min(100, ((t - A) / span) * 100));
+      document.querySelector("[data-range]").textContent = `${fD(days[0])} – ${fD(days[27])}`;
+      const today = new Date().toDateString();
+      let h = '<div class="tl">';
+      h += '<div class="tl-weeks">' + [0, 7, 14, 21].map((k) => `<span>${fD(days[k])} – ${fD(days[k + 6])}</span>`).join("") + "</div>";
+      h += '<div class="tl-days">' + days.map((d) => `<span class="${d.getDay() === 1 ? "mon " : ""}${d.getDay() === 0 || d.getDay() === 6 ? "we " : ""}${d.toDateString() === today ? "td" : ""}">${d.getDate()}</span>`).join("") + "</div>";
+      h += '<div class="tl-body"><div class="tl-grid" aria-hidden="true">' + days.map((d) => `<span class="${d.getDay() === 1 ? "mon" : ""}"></span>`).join("") + "</div>";
+      if (now >= A && now < B.getTime()) h += `<div class="tl-now" style="left:calc(var(--left) + (100% - var(--left)) * ${pct(now) / 100})"><span>${L.now} ${fT(new Date(now))}</span></div>`;
+      const inWin = evs.filter((ev) => pass(ev) && Date.parse(ev.e) > A && Date.parse(ev.s) < B.getTime());
+      const games = [];
+      const by = new Map();
+      for (const ev of inWin) { if (!by.has(ev.g)) { by.set(ev.g, []); games.push(ev.g); } by.get(ev.g).push(ev); }
+      games.sort((a, b) => fav.has(b) - fav.has(a) || by.get(b).length - by.get(a).length);
+      if (!games.length) h += `<p class="tl-empty">${esc(state.scope === "fav" && !fav.size ? L.emptyFav : L.empty)}</p>`;
+      for (const g of games) {
+        const list = by.get(g).sort((a, b) => (Date.parse(a.s) > now) - (Date.parse(b.s) > now) || Date.parse(a.e) - Date.parse(b.e));
+        const shown = state.open.has(g) ? list : list.slice(0, 5);
+        const f = list[0];
+        h += `<div class="tl-gh"><img src="${esc(f.ic)}" alt=""><b>${esc(f.n)}</b>${fav.has(g) ? `<span class="fav">★</span>` : ""}<small>${list.length}</small>${list.length > 5 ? `<button type="button" data-more="${esc(g)}">${state.open.has(g) ? "−" : `+${list.length - 5} ${L.more}`}</button>` : ""}</div>`;
+        for (const ev of shown) {
+          const s = Date.parse(ev.s), e = Date.parse(ev.e);
+          const up = s > now, done = e <= now, soon = !up && !done && e - now < 48 * 36e5;
+          const cls = ["tl-bar", ev.ty === "banner" ? "ban" : "", soon ? "soon" : "", up ? "up" : "", done ? "done" : ""].join(" ");
+          const l = pct(s), w = Math.max(pct(e) - l, 1.2);
+          const lab = (s < A ? "‹ " : "") + (up ? `${L.start} ${fDT(new Date(s))}` : `${L.until} ${fDT(new Date(e))}`) + (e > B.getTime() ? " ›" : "");
+          h += `<div class="tl-row"><span class="tl-name" data-i="${ev.i}"><em class="${ev.ty === "banner" ? "ban" : ""}">${ev.ty === "banner" ? "BANNER" : "EVENT"}</em><span>${esc(ev.t)}</span></span>`;
+          h += `<span class="tl-track"><button type="button" class="${cls}" data-i="${ev.i}" style="left:${l.toFixed(2)}%;width:${w.toFixed(2)}%" title="${esc(ev.t)}">${esc(lab)}</button></span></div>`;
+        }
+      }
+      return h + "</div></div>";
+    }
+
+    function agenda() {
+      const base = new Date(); base.setHours(0, 0, 0, 0);
+      let h = "";
+      for (let k = 0; k < 7; k++) {
+        const d0 = new Date(base); d0.setDate(d0.getDate() + k);
+        const d1 = new Date(d0); d1.setDate(d1.getDate() + 1);
+        const items = [];
+        for (const ev of evs) {
+          if (!pass(ev)) continue;
+          const s = Date.parse(ev.s), e = Date.parse(ev.e);
+          if (e >= d0 && e < d1 && e > now) items.push({ t: e, k: "end", ev });
+          if (s >= d0 && s < d1 && s > now) items.push({ t: s, k: "start", ev });
+        }
+        if (!items.length) continue;
+        items.sort((a, b) => a.t - b.t);
+        const lbl = k === 0 ? L.today : k === 1 ? L.tomorrow : new Intl.DateTimeFormat(loc, { weekday: "long" }).format(d0).toUpperCase();
+        h += `<div class="ag-day"><b class="${k === 0 ? "td" : ""}">${esc(lbl)}</b><small>${fD(d0)} · ${items.length}</small></div>`;
+        const key = "ag" + k;
+        const list = state.open.has(key) ? items : items.slice(0, 4);
+        for (const it of list) {
+          const soon = it.k === "end" && it.t - now < 48 * 36e5;
+          h += `<button type="button" class="ag-it" data-i="${it.ev.i}"><span class="ag-k ${it.k === "start" ? "st" : soon ? "soon" : ""}"><b>${it.k === "start" ? L.begins : L.ends}</b>${fT(new Date(it.t))}</span><img src="${esc(it.ev.ic)}" alt=""><span>${esc(it.ev.t)}</span></button>`;
+        }
+        if (items.length > 4) h += `<a href="#" class="ag-more" data-more="${key}">${state.open.has(key) ? "−" : `+${items.length - 4} ${L.more}`}</a>`;
+      }
+      return h || `<p class="tl-empty">${esc(state.scope === "fav" && !fav.size ? L.emptyFav : L.empty)}</p>`;
+    }
+
+    function render() {
+      box.innerHTML = desktop() ? timeline() : agenda();
+      document.querySelector(".cal-nav").style.display = desktop() ? "" : "none";
+      box.querySelectorAll("a[data-more]").forEach((a) => a.addEventListener("click", (e) => e.preventDefault()));
+    }
+    for (const b of document.querySelectorAll("[data-scope],[data-type]")) {
+      b.addEventListener("click", () => {
+        const k = b.hasAttribute("data-scope") ? "scope" : "type";
+        state[k] = b.dataset[k];
+        for (const x of document.querySelectorAll(`[data-${k}]`)) { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); }
+        render();
+      });
+    }
+    for (const b of document.querySelectorAll("[data-shift]")) b.addEventListener("click", () => { state.start.setDate(state.start.getDate() + Number(b.dataset.shift)); render(); });
+    window.matchMedia("(min-width: 900px)").addEventListener?.("change", render);
+    render();
+  })();
+</script>

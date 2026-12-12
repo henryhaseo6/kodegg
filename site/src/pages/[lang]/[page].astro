@@ -11,6 +11,8 @@ import TentangPage from "../../components/TentangPage.astro";
 import KontakPage from "../../components/KontakPage.astro";
 import PrivasiPage from "../../components/PrivasiPage.astro";
 import KetentuanPage from "../../components/KetentuanPage.astro";
+import KalenderPage from "../../components/KalenderPage.astro";
+import { loadEvents } from "../../lib/events.mjs";
 import { LANGS, t } from "../../lib/i18n.mjs";
 import { SLUGS, PAGE_KEYS, langPaths, route } from "../../lib/routes.mjs";
 import { loadCatalog } from "../../lib/catalog.mjs";
@@ -18,6 +20,7 @@ import { loadRobloxSavedCards } from "../../lib/roblox.mjs";
 import { loadCodes } from "../../lib/codes.mjs";
 import { loadFeed } from "../../lib/feed.mjs";
 import { monthYear } from "../../lib/seo.mjs";
+import { adsOn } from "../../lib/ads.mjs";
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) =>
@@ -72,14 +75,26 @@ if (key === "discover") {
   Comp = PrivasiPage;
   title = id ? "Kebijakan Privasi — KodeGG" : "Privacy Policy — KodeGG";
   desc = id
-    ? "Kebijakan privasi KodeGG: data notifikasi push yang disimpan, penyimpanan lokal, dan komitmen tanpa pelacakan."
-    : "KodeGG privacy policy: what push-notification data we store, local storage, and our no-tracking commitment.";
+    ? adsOn
+      ? "Kebijakan privasi KodeGG: data notifikasi push yang disimpan, penyimpanan lokal, analitik tanpa cookie, dan iklan Google AdSense."
+      : "Kebijakan privasi KodeGG: data notifikasi push yang disimpan, penyimpanan lokal, dan komitmen tanpa pelacakan."
+    : adsOn
+      ? "KodeGG privacy policy: what push-notification data we store, local storage, cookieless analytics, and Google AdSense ads."
+      : "KodeGG privacy policy: what push-notification data we store, local storage, and our no-tracking commitment.";
 } else if (key === "terms") {
   Comp = KetentuanPage;
   title = id ? "Ketentuan Layanan — KodeGG" : "Terms of Service — KodeGG";
   desc = id
     ? "Ketentuan layanan KodeGG: sifat informasi kode redeem, batas tanggung jawab, dan status non-afiliasi dengan penerbit game."
     : "KodeGG terms of service: the nature of redeem-code information, limits of liability, and our non-affiliation with game publishers.";
+} else if (key === "calendar") {
+  Comp = KalenderPage;
+  data = await loadEvents(lang);
+  const my = monthYear(lang);
+  title = id ? `Kalender Event Game Online ${my} — KodeGG` : `Online Game Event Calendar ${my} — KodeGG`;
+  desc = id
+    ? `Kalender event & banner ${my}: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, dan lainnya — jam mulai & selesai otomatis dalam zona waktumu.`
+    : `Event & banner calendar for ${my}: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, and more — start & end times shown in your own time zone.`;
 } else {
   Comp = KontakPage;
   title = id ? "Kontak — KodeGG" : "Contact — KodeGG";
@@ -91,7 +106,7 @@ if (key === "discover") {
 // (halaman terpenting) juga dapat HowTo (cara redeem) + ItemList kode aktif.
 const site = Astro.site.href.replace(/\/$/, "");
 const crumbName =
-  { discover: tr("nav.discover"), codes: tr("nav.codes"), news: tr("nav.news"), about: id ? "Tentang" : "About", contact: id ? "Kontak" : "Contact", privacy: id ? "Privasi" : "Privacy", terms: id ? "Ketentuan" : "Terms", saved: tr("nav.saved") }[key] ?? title;
+  { discover: tr("nav.discover"), codes: tr("nav.codes"), news: tr("nav.news"), calendar: id ? "Kalender event" : "Event calendar", about: id ? "Tentang" : "About", contact: id ? "Kontak" : "Contact", privacy: id ? "Privasi" : "Privacy", terms: id ? "Ketentuan" : "Terms", saved: tr("nav.saved") }[key] ?? title;
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -124,6 +139,6 @@ if (key === "codes") {
 }
 ---
 
-<Base lang={lang} title={title} description={desc} paths={langPaths(key)} noindex={key === "saved"} jsonLd={jsonLd}>
+<Base lang={lang} title={title} description={desc} paths={langPaths(key)} noindex={key === "saved"} noAds={key === "saved"} jsonLd={jsonLd}>
   <Comp lang={lang} data={data} />
 </Base>

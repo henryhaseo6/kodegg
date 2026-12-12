@@ -1,142 +1,265 @@
 ---
-// Halaman Berita & Event — SATU feed. Event (ada masa waktu) + berita (tanpa)
-// digabung, diurut dari postingan terbaru. Semua kartu klik → modal + tombol
-// ke sumber asli.
+// Halaman Berita & Event — tampilan "Konsol" (Des 2026), acuan desain K4/K8.
+// SATU feed: event (ada masa waktu) + berita digabung, terbaru dulu.
+//   atas  : strip "berakhir segera" + tautan Kalender
+//   kiri  : daftar (filter jenis + game, paginasi)
+//   kanan : panel baca — banner UTUH + ringkasan + tombol ke sumber (desktop)
+// Di HP panel baca tak tampil; klik membuka modal detail (FeedModal).
+import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
-import FeedCard from "./FeedCard.astro";
+import FeedRow from "./FeedRow.astro";
 import FeedModal from "./FeedModal.astro";
+import CountdownScript from "./CountdownScript.astro";
 import { t } from "../lib/i18n.mjs";
-import { langPaths } from "../lib/routes.mjs";
+import { langPaths, route } from "../lib/routes.mjs";
+import { feedPayload } from "../lib/feedPayload.mjs";
+import { loadCatalog } from "../lib/catalog.mjs";
+import { iconUrl } from "../../../worker/src/games.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
-const PAGE = 8; // item per halaman (pagination)
-const fmtNum = (n) => new Intl.NumberFormat(lang === "id" ? "id-ID" : "en-GB").format(n);
+const id = lang === "id";
+const PAGE = 12; // baris per halaman
+const fmtNum = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
+const nowMs = Date.now();
+
+// Event yang masih berjalan, paling cepat berakhir dulu (strip atas).
+const ending = data.items
+  .filter((it) => it.kind === "event" && Date.parse(it.endsAt ?? "") > nowMs && Date.parse(it.startsAt ?? "") <= nowMs)
+  .sort((a, b) => Date.parse(a.endsAt) - Date.parse(b.endsAt))
+  .slice(0, 4);
+const nEvents = data.items.filter((it) => it.kind === "event").length;
+
+// Game yang punya halaman kode → tombol "lihat kode" di panel baca.
+const catalog = await loadCatalog();
+const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map((g) => [g.id, { href: `/${lang}/game/${g.slug}/`, name: g.name }]));
 ---
 
 <Header lang={lang} active="news" paths={langPaths("news")} />
-
-<main id="main">
-  <section style="max-width:1280px; margin:0 auto; padding:36px 28px 8px;">
-    <div style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.16em; color:var(--acc); margin-bottom:14px;">
-      <span class="gg-pulse" style="width:7px; height:7px; border-radius:50%; background:var(--ok); animation:glowPulse 1.8s infinite;"></span>
-      {tr("feed.live")}
+<main id="main" class="fp">
+  <section class="fp-top">
+    <div>
+      <span class="fp-kick"><span class="kp-dot" aria-hidden="true"></span>{tr("feed.live")}</span>
+      <h1>{tr("feed.title")}</h1>
+      <p>{tr("feed.desc")}</p>
     </div>
-    <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(28px,4.5vw,44px); line-height:1.03; letter-spacing:-0.03em; color:#fff; margin:0 0 12px;">
-      {tr("feed.title")}
-    </h1>
-    <p style="font-size:16px; line-height:1.55; color:var(--muted); margin:0;">{tr("feed.desc")}</p>
+    <div class="fp-acts">
+      <span class="fp-stats"><b>{fmtNum(data.counts.news)}</b> {id ? "berita" : "articles"} · <b>{fmtNum(data.counts.events)}</b> event</span>
+      <a class="kg-btn-acc" href={route("calendar", lang)}>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+        {id ? "KALENDER EVENT" : "EVENT CALENDAR"}
+      </a>
+    </div>
   </section>
 
-  <!-- CONTROLS -->
-  <section style="max-width:1280px; margin:0 auto; padding:18px 28px 4px;">
-    <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
-      <div data-kind-tabs style="display:inline-flex; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:4px; gap:2px;">
-        <button data-kind="all" class="gg-kind is-on" type="button" style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12.5px; font-weight:700; border:none; background:transparent; color:var(--txt); padding:8px 14px; border-radius:9px;">{tr("feed.all")}</button>
-        <button data-kind="event" class="gg-kind" type="button" style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12.5px; font-weight:700; border:none; background:transparent; color:var(--muted); padding:8px 14px; border-radius:9px;">{tr("feed.events")}</button>
-        <button data-kind="news" class="gg-kind" type="button" style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12.5px; font-weight:700; border:none; background:transparent; color:var(--muted); padding:8px 14px; border-radius:9px;">{tr("feed.news")}</button>
-        <button data-kind="archive" class="gg-kind" type="button" style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12.5px; font-weight:700; border:none; background:transparent; color:var(--muted); padding:8px 14px; border-radius:9px;">{tr("feed.archive")}</button>
+  {ending.length > 0 && (
+    <section class="fp-strip" aria-label={id ? "Berakhir segera" : "Ending soon"}>
+      <span class="fp-strip-lb">{id ? "BERAKHIR SEGERA" : "ENDING SOON"}</span>
+      {ending.map((it) => (
+        <button type="button" class="fp-end" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
+          <img src={iconUrl(it.game)} alt="" width="28" height="28" loading="lazy" onerror="this.style.visibility='hidden'" />
+          <span><b>{it.title}</b><small>{it.gameName}</small></span>
+          <i data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</i>
+        </button>
+      ))}
+      <a class="fp-cal" href={route("calendar", lang)}>{id ? "KALENDER" : "CALENDAR"}<small>{nEvents} event →</small></a>
+    </section>
+  )}
+
+  <div class="fp-body">
+    <section class="fp-main" aria-label={tr("feed.title")}>
+      <div class="fp-ctl">
+        <div class="fp-chips" data-kind-tabs role="group" aria-label="Filter">
+          <button data-kind="all" class="kp-chip on" type="button" aria-pressed="true">{tr("feed.all")}</button>
+          <button data-kind="event" class="kp-chip" type="button" aria-pressed="false">{tr("feed.events")}</button>
+          <button data-kind="news" class="kp-chip" type="button" aria-pressed="false">{tr("feed.news")}</button>
+          <button data-kind="archive" class="kp-chip" type="button" aria-pressed="false">{tr("feed.archive")}</button>
+        </div>
+        <select class="kp-sel" data-game aria-label={tr("news.all")}>
+          <option value="all">{tr("news.all")}</option>
+          {data.games.map((g) => <option value={g.id}>{g.name}</option>)}
+        </select>
+        <span class="fp-count"><span data-count>{fmtNum(data.items.length)}</span> {tr("feed.shown")}</span>
       </div>
-      <select class="gg-sel" data-game aria-label={tr("news.all")}
-        style="font-family:'Satoshi',sans-serif; font-size:14px; font-weight:600; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 38px 13px 14px; cursor:pointer; outline:none; min-width:180px;">
-        <option value="all">{tr("news.all")}</option>
-        {data.games.map((g) => <option value={g.id}>{g.name}</option>)}
-      </select>
-      <div style="font-family:'Space Mono',monospace; font-size:12px; color:var(--faint);">
-        <span data-count>{fmtNum(data.items.length)}</span> {tr("feed.shown")}
+      <div data-grid>
+        {data.items.map((it) => <FeedRow it={it} lang={lang} />)}
+        {data.archive.map((it) => <FeedRow it={it} lang={lang} archived />)}
       </div>
-    </div>
-  </section>
+      <p data-empty class="fp-empty" style="display:none;">{tr("feed.empty")}</p>
+      <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
+      <AdSlot kind="inline" lang={lang} />
+    </section>
 
-  <!-- GRID -->
-  <section style="max-width:1280px; margin:0 auto; padding:20px 28px 8px;">
-    <div data-grid style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(268px,100%),1fr)); gap:18px;">
-      {data.items.map((it) => <FeedCard it={it} lang={lang} />)}
-      {data.archive.map((it) => <FeedCard it={it} lang={lang} archived />)}
-    </div>
-    <p data-empty style="display:none; text-align:center; color:var(--muted); font-size:15px; padding:40px 0;">{tr("feed.empty")}</p>
-    <nav data-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:30px;"></nav>
-  </section>
+    <aside class="fp-read" data-reader aria-live="polite">
+      <span class="fp-lbl">{id ? "DIBACA · KLIK BERITA DI KIRI" : "READING · PICK AN ITEM ON THE LEFT"}</span>
+      <div class="fp-r-img kg-media" data-r-img></div>
+      <span class="fp-r-meta" data-r-meta></span>
+      <h2 class="fp-r-title" data-r-title></h2>
+      <span class="fp-r-when" data-r-when hidden></span>
+      <p class="fp-r-desc" data-r-desc></p>
+      <div class="fp-r-btns">
+        <a class="kg-btn-acc" data-r-src href="#" target="_blank" rel="noopener nofollow"></a>
+        <a class="kg-btn" data-r-codes href="#" hidden></a>
+      </div>
+      <span class="fp-r-note">{id ? "ringkasan & banner dari sumber resmi; isi lengkap dibaca di situs sumbernya" : "summary & banner from the official source; read the full post on the source site"}</span>
+      <AdSlot kind="side" lang={lang} class="kg-ad-flush" />
+      <script type="application/json" data-code-pages set:html={JSON.stringify(codePages)} />
+    </aside>
+  </div>
 </main>
-
 <FeedModal lang={lang} />
 <Footer lang={lang} updatedAt={data.updatedAt} />
+<CountdownScript lang={lang} />
 
-<script is:inline define:vars={{ PAGE }}>
+<style is:global>
+  .fp { font-family: var(--mono); }
+  .fp-top { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 30px; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
+  .fp-top > div:first-child { flex: 1 1 520px; min-width: 0; }
+  .fp-kick { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
+  .fp-top h1 { margin: 8px 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
+  .fp-top p { margin: 0; max-width: 760px; font-family: "Satoshi", system-ui, sans-serif; font-size: 14.5px; line-height: 1.55; color: var(--muted); }
+  .fp-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .fp-stats { font-size: 11.5px; color: var(--faint); text-transform: uppercase; }
+  .fp-stats b { font-family: "Space Grotesk", sans-serif; font-size: 18px; color: #fff; }
+  .fp-strip { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; align-items: stretch; gap: 8px; padding: 12px 20px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+  .fp-strip-lb { flex: none; display: flex; align-items: center; padding-right: 6px; font-size: 10.5px; line-height: 1.3; letter-spacing: 0.12em; color: var(--warn); width: 76px; }
+  .fp-end { flex: 1 1 250px; min-width: 230px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: none; border: 1px solid rgba(255, 177, 60, 0.4); cursor: pointer; text-align: left; color: var(--txt); font-family: var(--mono); }
+  .fp-end:hover { border-color: var(--warn); }
+  .fp-end img { width: 28px; height: 28px; border-radius: 6px; flex: none; }
+  .fp-end span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .fp-end b { font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fp-end small { font-size: 10.5px; color: var(--faint); }
+  .fp-end i { font-style: normal; font-size: 12px; font-weight: 700; color: var(--warn); white-space: nowrap; }
+  .fp-cal { flex: none; display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 0 16px; border: 1px solid var(--line2); font-size: 11.5px; font-weight: 700; color: var(--acc); text-decoration: none; }
+  .fp-cal small { font-weight: 400; color: var(--muted); }
+  .fp-cal:hover { border-color: var(--acc); }
+  .fp-body { max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 440px; align-items: start; }
+  .fp-main { min-width: 0; border-right: 1px solid var(--line); }
+  .fp-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
+  .fp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .fp-count { font-size: 11.5px; color: var(--faint); }
+  .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
+  .fp-read { position: sticky; top: 57px; max-height: calc(100vh - 57px); overflow-y: auto; box-sizing: border-box; background: var(--bg2); padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 10px; }
+  .fp-lbl { font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
+  .fp-r-img { width: 100%; aspect-ratio: 16 / 9; max-height: 60vh; background: var(--surface2); border: 1px solid var(--line3); }
+  .fp-r-meta { font-size: 11px; color: var(--muted); }
+  .fp-r-title { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.3; color: #fff; }
+  .fp-r-when { font-size: 11.5px; color: var(--muted); }
+  .fp-r-when[hidden] { display: none; }
+  .fp-r-when b { color: var(--warn); }
+  .fp-r-desc { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; line-height: 1.65; color: #b7c1cd; white-space: pre-line; }
+  .fp-r-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .fp-r-btns > * { flex: 1 1 auto; }
+  .fp-r-note { font-size: 10.5px; line-height: 1.5; color: #4b5563; }
+  @media (max-width: 1100px) {
+    .fp-body { grid-template-columns: minmax(0, 1fr); }
+    .fp-main { border-right: 0; }
+    .fp-read { display: none; }
+  }
+  @media (max-width: 760px) {
+    .fp-top, .fp-ctl { padding-left: 14px; padding-right: 14px; }
+    .fp-strip { padding: 10px 14px; }
+    .fp-strip-lb { display: none; }
+    .fp-end { min-width: 240px; }
+  }
+</style>
+
+<script is:inline define:vars={{ PAGE, LANG: lang }}>
   (function () {
+    const id = LANG === "id";
     const grid = document.querySelector("[data-grid]");
     if (!grid) return;
     const cards = Array.from(grid.querySelectorAll("[data-feed]"));
     const gameEl = document.querySelector("[data-game]");
-    // HANYA tombol tab di [data-kind-tabs] — kartu feed juga punya data-kind.
     const kindBtns = Array.from(document.querySelectorAll("[data-kind-tabs] [data-kind]"));
     const countEl = document.querySelector("[data-count]");
     const emptyEl = document.querySelector("[data-empty]");
     const pager = document.querySelector("[data-pager]");
-    const gridTop = document.querySelector("[data-grid]");
     const state = { game: "all", kind: "all", page: 1 };
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+    // Status hitung mundur di baris: mulai vs berakhir dihitung ulang di klien.
+    for (const el of document.querySelectorAll("[data-fr-cd]")) {
+      const up = Date.parse(el.dataset.s) > Date.now();
+      el.classList.toggle("up", up);
+      el.querySelector("[data-fr-lb]").textContent = up ? (id ? "Mulai dalam" : "Starts in") : (id ? "Berakhir dalam" : "Ends in");
+      el.querySelector("[data-deadline]").setAttribute("data-deadline", up ? el.dataset.s : el.dataset.e);
+    }
+
+    // Deep-link ?game=… dari halaman lain.
+    const want = new URLSearchParams(location.search).get("game");
+    if (want && gameEl && [...gameEl.options].some((o) => o.value === want)) { state.game = want; gameEl.value = want; }
 
     const filtered = () =>
       cards.filter((c) => {
         if (state.game !== "all" && c.dataset.game !== state.game) return false;
         const isArch = c.hasAttribute("data-archive");
-        if (state.kind === "archive") return isArch; // tab Arsip = HANYA arsip
-        if (isArch) return false; // tab aktif (Semua/Event/Berita) sembunyikan arsip
+        if (state.kind === "archive") return isArch;
+        if (isArch) return false;
         return state.kind === "all" || c.dataset.kind === state.kind;
       });
-
-    // Nomor halaman yang ditampilkan: 1, sekitar current, terakhir; sisipkan "…".
     function pageList(cur, total) {
-      const want = new Set([1, total, cur, cur - 1, cur + 1]);
-      const arr = [...want].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
-      const out = [];
-      let prev = 0;
-      for (const n of arr) {
-        if (n - prev > 1) out.push("…");
-        out.push(n);
-        prev = n;
-      }
+      const w = new Set([1, total, cur, cur - 1, cur + 1]);
+      const arr = [...w].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
+      const out = []; let prev = 0;
+      for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
       return out;
     }
 
-    function btn(label, opts) {
-      const el = document.createElement("button");
-      el.type = "button";
-      el.textContent = label;
-      const on = opts.active;
-      el.disabled = !!opts.disabled;
-      el.style.cssText =
-        "cursor:pointer; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; min-width:38px; height:38px; padding:0 11px; border-radius:10px; border:1px solid " +
-        (on ? "var(--acc)" : "var(--line2)") +
-        "; background:" + (on ? "var(--acc)" : "var(--surface)") +
-        "; color:" + (on ? "var(--ink)" : opts.disabled ? "var(--faint)" : "var(--txt)") +
-        (opts.disabled ? "; opacity:0.5; cursor:default" : "") + ";";
-      if (opts.onClick && !opts.disabled) el.addEventListener("click", opts.onClick);
-      return el;
-    }
-
-    function renderPager(total) {
-      pager.innerHTML = "";
-      if (total <= 1) return;
-      const go = (n) => {
-        state.page = n;
-        apply();
-        gridTop.scrollIntoView({ behavior: "smooth", block: "start" });
-      };
-      pager.appendChild(btn("‹", { disabled: state.page === 1, onClick: () => go(state.page - 1) }));
-      for (const n of pageList(state.page, total)) {
-        if (n === "…") {
-          const dots = document.createElement("span");
-          dots.textContent = "…";
-          dots.style.cssText = "color:var(--faint); font-family:'Space Mono',monospace; padding:0 4px;";
-          pager.appendChild(dots);
-        } else {
-          pager.appendChild(btn(String(n), { active: n === state.page, onClick: () => go(n) }));
-        }
+    // ---------- Panel baca (desktop) ----------
+    const reader = document.querySelector("[data-reader]");
+    const R = (s) => reader?.querySelector(s);
+    let pages = {};
+    try { pages = JSON.parse(R("[data-code-pages]")?.textContent || "{}"); } catch {}
+    const readerOn = () => reader && getComputedStyle(reader).display !== "none";
+    let current = null;
+    function show(card) {
+      if (!reader) return;
+      let d = {};
+      try { d = JSON.parse(card.dataset.payload || "{}"); } catch {}
+      if (current) current.classList.remove("fr-sel");
+      current = card;
+      card.classList.add("fr-sel");
+      const box = R("[data-r-img]");
+      box.innerHTML = "";
+      box.style.aspectRatio = "16 / 9";
+      if (d.image) {
+        const bg = Object.assign(document.createElement("img"), { src: d.image, alt: "", className: "kg-media-bg", referrerPolicy: "no-referrer" });
+        const im = Object.assign(document.createElement("img"), { src: d.image, alt: "", className: "kg-media-img", referrerPolicy: "no-referrer" });
+        im.onload = () => { if (im.naturalWidth) box.style.aspectRatio = `${im.naturalWidth} / ${im.naturalHeight}`; };
+        im.onerror = () => { im.remove(); bg.remove(); };
+        box.append(bg, im);
       }
-      pager.appendChild(btn("›", { disabled: state.page === total, onClick: () => go(state.page + 1) }));
+      const kind = d.kind === "event" ? (d.type === "banner" ? "BANNER" : "EVENT") : (id ? "BERITA" : "NEWS");
+      R("[data-r-meta]").textContent = [kind, d.game, d.kind === "event" ? "" : d.posted, d.source].filter(Boolean).join(" · ");
+      R("[data-r-title]").textContent = d.title || "";
+      const when = R("[data-r-when]");
+      if (d.kind === "event" && d.startsAt && d.endsAt) {
+        const live = Date.parse(d.endsAt) > Date.now();
+        const up = Date.parse(d.startsAt) > Date.now();
+        // Jam diformat ke zona pengunjung oleh kgTime (Base.astro).
+        when.innerHTML = `<span data-kg-t="range" data-a="${esc(d.startsAt)}" data-b="${esc(d.endsAt)}">${esc(d.dates || "")}</span>` + (live ? ` · ${up ? (id ? "mulai dalam" : "starts in") : id ? "berakhir dalam" : "ends in"} <b data-deadline="${esc(up ? d.startsAt : d.endsAt)}" data-ended="${id ? "Berakhir" : "Ended"}">…</b>` : "");
+        when.hidden = false;
+        window.kgTime?.apply(when);
+      } else when.hidden = true;
+      R("[data-r-desc]").textContent = d.desc || "";
+      const src = R("[data-r-src]");
+      src.hidden = !d.url;
+      src.href = d.url || "#";
+      src.textContent = `${id ? "BUKA DI" : "OPEN ON"} ${(d.source || (id ? "SUMBER" : "SOURCE")).toUpperCase()} ↗`;
+      const cp = R("[data-r-codes]");
+      const pg = pages[card.dataset.game];
+      cp.hidden = !pg;
+      if (pg) { cp.href = pg.href; cp.textContent = `${id ? "LIHAT KODE" : "SEE CODES"} ${pg.name.toUpperCase()} →`; }
     }
+    // Desktop: klik mengisi panel baca (fase capture → modal tak ikut terbuka).
+    grid.addEventListener("click", (e) => {
+      const card = e.target.closest("[data-feed]");
+      if (!card || !readerOn()) return;
+      e.stopPropagation();
+      show(card);
+    }, true);
 
     function apply() {
       const shown = filtered();
@@ -144,23 +267,34 @@ const fmtNum = (n) => new Intl.NumberFormat(lang === "id" ? "id-ID" : "en-GB").f
       if (state.page > total) state.page = total;
       const start = (state.page - 1) * PAGE;
       const vis = new Set(shown.slice(start, start + PAGE));
-      for (const c of cards) c.style.display = vis.has(c) ? "flex" : "none";
+      for (const c of cards) c.style.display = vis.has(c) ? "" : "none";
       if (countEl) countEl.textContent = String(shown.length);
-      if (emptyEl) emptyEl.style.display = shown.length === 0 ? "block" : "none";
-      renderPager(total);
+      if (emptyEl) emptyEl.style.display = shown.length ? "none" : "block";
+      pager.innerHTML = "";
+      if (total > 1) {
+        const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
+        const b = (label, n, on, dis) => {
+          const x = document.createElement("button");
+          x.type = "button"; x.textContent = label; x.disabled = !!dis;
+          if (on) x.className = "on";
+          if (!dis) x.addEventListener("click", () => go(n));
+          pager.appendChild(x);
+        };
+        b("‹", state.page - 1, false, state.page === 1);
+        for (const n of pageList(state.page, total)) {
+          if (n === "…") { const sp = document.createElement("span"); sp.textContent = "…"; pager.appendChild(sp); }
+          else b(String(n), n, n === state.page, false);
+        }
+        b("›", state.page + 1, false, state.page === total);
+      }
+      if (readerOn() && shown[start] && (!current || !vis.has(current))) show(shown[start]);
     }
-
     gameEl?.addEventListener("change", (e) => { state.game = e.target.value; state.page = 1; apply(); });
     kindBtns.forEach((b) =>
       b.addEventListener("click", () => {
         state.kind = b.dataset.kind;
         state.page = 1;
-        kindBtns.forEach((x) => {
-          const on = x === b;
-          x.classList.toggle("is-on", on);
-          x.style.background = on ? "var(--surface2)" : "transparent";
-          x.style.color = on ? "var(--txt)" : "var(--muted)";
-        });
+        kindBtns.forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
         apply();
       }),
     );

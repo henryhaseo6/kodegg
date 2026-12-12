@@ -1,145 +1,397 @@
 ---
-// Header sticky — dipindah dari mockup. Perbedaan penting: toggle ID/EN bukan
-// lagi tombol yang menukar teks di klien, melainkan TAUTAN ke halaman bahasa
-// lain. Toggle klien membuat crawler hanya melihat satu bahasa (lihat schema.md).
+// Header gaya "Konsol" (Des 2026). Fungsi lama dipertahankan apa adanya:
+//  - toggle ID/EN = TAUTAN ke halaman bahasa lain (bukan tukar teks di klien —
+//    crawler harus melihat kedua bahasa, lihat schema.md);
+//  - lonceng notifikasi (NotifyBell) & badge jumlah favorit (data-saved-count);
+// Baru: kolom cari (GET ke halaman Kode ?q=, deep-link yang sama dengan
+// SearchAction), penanda waktu sinkron data, dan nav bawah di HP yang
+// menggantikan menu hamburger.
 import { t } from "../lib/i18n.mjs";
 import { route, langPaths, robloxHome } from "../lib/routes.mjs";
+import { loadSyncStamp } from "../lib/codes.mjs";
+import { STATIC_ZONE } from "../lib/time.mjs";
 import NotifyBell from "./NotifyBell.astro";
 
-// active = kunci halaman logis yang aktif (discover/codes/news/roblox) atau null.
-// paths = {id, en} untuk toggle bahasa; default ke Beranda bila tak diberikan.
+// active = kunci halaman logis yang aktif (discover/codes/news/roblox/saved) atau
+// null. Bila null, ditebak dari path: beranda, Roblox, atau halaman per game.
 const { lang, active = null, paths = langPaths("home") } = Astro.props;
 const tr = t(lang);
-const nav = [
-  { key: "nav.discover", page: "discover" },
-  { key: "nav.codes", page: "codes" },
-  { label: "Roblox", page: "roblox", href: robloxHome(lang) }, // vertikal terpisah, label brand
-  { key: "nav.news", page: "news" },
-].map((n) => ({ ...n, href: n.href ?? route(n.page, lang), current: n.page === active }));
+const id = lang === "id";
+const path = Astro.url.pathname;
+const cur =
+  active ??
+  (/^\/(id|en)\/?$/.test(path)
+    ? "home"
+    : /^\/(id|en)\/roblox(\/|$)/.test(path)
+      ? "roblox"
+      : /^\/(id|en)\/game\//.test(path)
+        ? "codes"
+        : null);
+
+const tabs = [
+  { label: tr("nav.codes"), page: "codes" },
+  { label: "Roblox", page: "roblox", href: robloxHome(lang) },
+  { label: tr("nav.news"), page: "news" },
+  { label: tr("nav.discover"), page: "discover" },
+].map((n) => ({ ...n, href: n.href ?? route(n.page, lang), on: n.page === cur }));
+
+const ICON = {
+  home: '<path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path>',
+  codes: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"></path>',
+  roblox: '<path d="M12 2l9 5v10l-9 5-9-5V7z"></path><path d="M12 22V12M21 7l-9 5-9-5"></path>',
+  news: '<path d="M4 4h13v16H6a2 2 0 0 1-2-2z"></path><path d="M17 8h3v10a2 2 0 0 1-2 2"></path><path d="M8 8h5M8 12h5M8 16h3"></path>',
+  saved: '<circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path>',
+};
+const bottom = [
+  { page: "home", label: id ? "Beranda" : "Home", href: `/${lang}/` },
+  { page: "codes", label: tr("nav.codes"), href: route("codes", lang) },
+  { page: "roblox", label: "Roblox", href: robloxHome(lang) },
+  { page: "news", label: id ? "Berita" : "News", href: route("news", lang) },
+  { page: "saved", label: id ? "Saya" : "Me", href: route("saved", lang) },
+];
+
+const stamp = await loadSyncStamp();
+const hhmm = stamp
+  ? new Intl.DateTimeFormat("id-ID", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Jakarta" })
+      .format(new Date(stamp))
+      .replace(":", ".")
+  : null;
 ---
 
-<header
-  style="position:sticky; top:0; z-index:60; background:rgba(9,12,18,0.72); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--line);"
->
-  <div
-    class="gg-headbar"
-    style="max-width:1280px; margin:0 auto; padding:0 28px; height:70px; display:flex; align-items:center; gap:30px;"
-  >
-    <a class="gg-logo" href={`/${lang}/`} style="display:flex; align-items:center; gap:11px; text-decoration:none; flex:none;">
-      <span
-        class="gg-logomark"
-        style="width:34px; height:34px; border-radius:10px; background:#0E121B; border:2px solid var(--acc); display:flex; align-items:center; justify-content:center; box-shadow:0 0 24px rgba(203,255,70,0.35); font-family:'Space Grotesk',sans-serif; font-weight:800; font-size:22px; color:var(--acc); letter-spacing:-0.04em; flex:none;"
-        >GG</span
-      >
-      <span
-        class="gg-wordmark"
-        style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; letter-spacing:-0.01em; color:var(--txt);"
-        >KODE<span style="color:var(--acc);">GG</span></span
-      >
-    </a>
+<header class="kg-head">
+  <div class="kg-bar">
+    <a class="kg-brand" href={`/${lang}/`} aria-label="KodeGG">KODE<span>GG</span></a>
 
-    <nav class="gg-headnav" style="display:flex; align-items:center; gap:24px; margin-left:6px;">
+    <nav class="kg-tabs" aria-label={id ? "Navigasi utama" : "Main navigation"}>
       {
-        nav.map((item) => (
-          <a
-            href={item.href}
-            class="gg-nav"
-            aria-current={item.current ? "page" : undefined}
-            style={`font-size:14.5px; font-weight:500; text-decoration:none; color:${item.current ? "var(--acc)" : "var(--muted)"};`}
-          >
-            {item.label ?? tr(item.key)}
+        tabs.map((n) => (
+          <a href={n.href} class:list={["kg-tab", { on: n.on, rb: n.page === "roblox" }]} aria-current={n.on ? "page" : undefined}>
+            {n.label}
           </a>
         ))
       }
     </nav>
 
-    <div class="gg-headright" style="margin-left:auto; display:flex; align-items:center; gap:12px;">
+    <form class="kg-search" action={route("codes", lang)} method="get" role="search">
+      <span class="kg-prompt" aria-hidden="true">›</span>
+      <input
+        data-head-search
+        name="q"
+        type="search"
+        autocomplete="off"
+        placeholder={id ? "ketik nama game atau kode…" : "type a game or code…"}
+        aria-label={id ? "Cari kode atau game" : "Search codes or games"}
+      />
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+
+    {
+      hhmm && (
+        <span class="kg-sync" title={id ? "Waktu data terakhir disinkronkan" : "Last data sync"}>
+          <span class="kg-dot" aria-hidden="true">●</span>
+          <span class="kg-sync-lb">{id ? "sinkron " : "synced "}</span>
+          <time data-sync-time data-kg-t="time0" data-a={stamp} datetime={stamp}>{hhmm}</time>
+          <span class="kg-sync-lb"> <span data-kg-zone data-a={stamp}>{STATIC_ZONE}</span></span>
+        </span>
+      )
+    }
+
+    <div class="kg-right">
+      <a class="kg-ib kg-find" href={route("discover", lang)} aria-label={tr("nav.discover")}>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      </a>
       <NotifyBell lang={lang} />
       <a
         href={route("saved", lang)}
-        class="gg-icon-btn"
+        class:list={["kg-ib", "kg-fav", { on: cur === "saved" }]}
         aria-label={tr("nav.saved")}
-        aria-current={active === "saved" ? "page" : undefined}
-        style={`position:relative; display:flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:10px; border:1px solid var(--line); background:var(--surface); color:${active === "saved" ? "var(--acc)" : "var(--muted)"}; text-decoration:none;`}
+        aria-current={cur === "saved" ? "page" : undefined}
       >
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg>
-        <span data-saved-count style="display:none; position:absolute; top:-6px; right:-6px; box-sizing:border-box; min-width:17px; height:17px; padding:0 4px; border-radius:9px; background:var(--acc); color:var(--ink); font-family:'Space Mono',monospace; font-size:10px; font-weight:700; align-items:center; justify-content:center; line-height:1;"></span>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"></path></svg>
+        <b data-saved-count style="display:none"></b>
       </a>
-      <div
-        class="gg-toggle"
-        style="display:flex; background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:2px; flex:none;"
-      >
+      <div class="kg-lang">
         {
-          ["id", "en"].map((l) => {
-            const on = l === lang;
-            return (
-              <a
-                href={paths[l]}
-                hreflang={l}
-                aria-current={on ? "true" : undefined}
-                style={`display:block; text-decoration:none; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; padding:5px 9px; border-radius:8px; background:${on ? "var(--surface2)" : "transparent"}; color:${on ? "var(--txt)" : "var(--faint)"};`}
-              >
-                {l.toUpperCase()}
-              </a>
-            );
-          })
+          ["id", "en"].map((l) => (
+            <a href={paths[l]} hreflang={l} class:list={{ on: l === lang }} aria-current={l === lang ? "true" : undefined}>
+              {l.toUpperCase()}
+            </a>
+          ))
         }
       </div>
-      <button
-        class="gg-menu-btn"
-        data-menu-btn
-        type="button"
-        aria-label="Menu"
-        aria-expanded="false"
-        style="display:none; cursor:pointer; width:40px; height:40px; border-radius:10px; border:1px solid var(--line); background:var(--surface); color:var(--txt); align-items:center; justify-content:center;"
-      >
-        <svg data-menu-open width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        <svg data-menu-close width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="display:none;"><path d="M6 6l12 12M18 6L6 18"></path></svg>
-      </button>
     </div>
   </div>
-
-  <!-- NAV MOBILE (muncul saat hamburger ditekan; disembunyikan di desktop) -->
-  <nav class="gg-mobile-nav" data-mobile-nav style="display:none; border-top:1px solid var(--line); padding:6px 20px 12px; background:rgba(9,12,18,0.96);">
-    {
-      nav.map((item) => (
-        <a
-          href={item.href}
-          aria-current={item.current ? "page" : undefined}
-          style={`display:block; padding:13px 6px; font-size:16px; font-weight:600; text-decoration:none; border-bottom:1px solid var(--line); color:${item.current ? "var(--acc)" : "var(--txt)"};`}
-        >
-          {item.label ?? tr(item.key)}
-        </a>
-      ))
-    }
-  </nav>
 </header>
 
+<nav class="kg-bottom" aria-label={id ? "Navigasi bawah" : "Bottom navigation"}>
+  {
+    bottom.map((b) => (
+      <a href={b.href} class:list={{ on: b.page === cur, rb: b.page === "roblox" }} aria-current={b.page === cur ? "page" : undefined}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={ICON[b.page]} />
+        {b.label}
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .kg-head {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: rgba(5, 6, 7, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .kg-bar {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: var(--mono);
+  }
+  .kg-brand {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: #fff;
+    text-decoration: none;
+    flex: none;
+  }
+  .kg-brand span {
+    color: var(--acc);
+  }
+  .kg-tabs {
+    display: flex;
+    gap: 2px;
+    flex: none;
+  }
+  .kg-tab {
+    padding: 8px 11px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .kg-tab:hover {
+    color: var(--txt);
+  }
+  .kg-tab.on {
+    background: var(--surface2);
+    color: var(--acc);
+  }
+  .kg-tab.on.rb {
+    background: #15122a;
+    color: var(--rbx);
+  }
+  .kg-search {
+    flex: 1 1 260px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 36px;
+    padding: 0 12px;
+    background: var(--surface);
+    border: 1px solid var(--line3);
+    margin: 0;
+    min-width: 0;
+  }
+  .kg-search:focus-within {
+    border-color: var(--acc);
+  }
+  .kg-prompt {
+    color: var(--acc);
+  }
+  .kg-search input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: 0;
+    outline: none;
+    color: var(--txt);
+    font-family: var(--mono);
+    font-size: 13px;
+  }
+  .kg-search input::placeholder {
+    color: var(--faint);
+  }
+  .kg-search input::-webkit-search-cancel-button {
+    display: none;
+  }
+  .kg-search kbd {
+    border: 1px solid var(--line2);
+    padding: 1px 6px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .kg-sync {
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+    flex: none;
+  }
+  .kg-dot {
+    color: var(--acc);
+  }
+  .kg-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: none;
+  }
+  .kg-ib {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 36px;
+    height: 36px;
+    box-sizing: border-box;
+    padding: 0 9px;
+    border: 1px solid var(--line3);
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .kg-ib:hover,
+  .kg-ib.on {
+    color: var(--acc);
+    border-color: var(--acc);
+  }
+  .kg-fav b {
+    font-size: 11px;
+    color: var(--acc);
+  }
+  .kg-find {
+    display: none;
+  }
+  .kg-lang {
+    display: flex;
+    border: 1px solid var(--line3);
+  }
+  .kg-lang a {
+    padding: 8px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .kg-lang a.on {
+    background: var(--acc);
+    color: var(--ink);
+  }
+  .kg-bottom {
+    display: none;
+  }
+
+  @media (max-width: 1100px) {
+    .kg-sync-lb {
+      display: none;
+    }
+  }
+  @media (max-width: 900px) {
+    .kg-search {
+      display: none;
+    }
+    .kg-find {
+      display: flex;
+    }
+  }
+  /* HP: tab pindah ke nav bawah (pola aplikasi), header tinggal brand + aksi. */
+  @media (max-width: 720px) {
+    .kg-bar {
+      padding: 10px 14px;
+      gap: 10px;
+    }
+    .kg-tabs {
+      display: none;
+    }
+    .kg-sync {
+      margin-left: auto;
+      font-size: 11px;
+    }
+    .kg-right {
+      gap: 6px;
+    }
+    .kg-bottom {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 70;
+      background: #080a0d;
+      border-top: 1px solid var(--line);
+      padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+      font-family: var(--mono);
+    }
+    .kg-bottom a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      font-size: 9.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .kg-bottom a.on {
+      color: var(--acc);
+    }
+    .kg-bottom a.on.rb {
+      color: var(--rbx);
+    }
+  }
+  @media (max-width: 380px) {
+    .kg-sync {
+      display: none;
+    }
+    .kg-right {
+      margin-left: auto;
+    }
+  }
+</style>
+
 <script is:inline>
+  // "/" memfokuskan kolom cari (kecuali sedang mengetik di input lain). Halaman
+  // yang punya pencarian sendiri (mis. Kode) didahulukan daripada kolom header.
   (function () {
-    const btn = document.querySelector("[data-menu-btn]");
-    const panel = document.querySelector("[data-mobile-nav]");
-    if (!btn || !panel) return;
-    const openI = btn.querySelector("[data-menu-open]");
-    const closeI = btn.querySelector("[data-menu-close]");
-    btn.addEventListener("click", () => {
-      const open = panel.style.display !== "none";
-      panel.style.display = open ? "none" : "block";
-      btn.setAttribute("aria-expanded", String(!open));
-      if (openI) openI.style.display = open ? "block" : "none";
-      if (closeI) closeI.style.display = open ? "none" : "block";
+    const box = document.querySelector("[data-search-input]") || document.querySelector("[data-head-search]");
+    if (!box) return;
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      if (box.offsetParent === null) return; // tersembunyi (layar sempit)
+      e.preventDefault();
+      box.focus();
     });
   })();
 
-  // Badge jumlah game favorit (localStorage). Update saat load, saat favorit
-  // diubah di tab ini (event "kodegg:fav" dari tombol favorit), & antar-tab.
+  // Penanda sinkron: jam saja bila data dari HARI INI di zona pengunjung, selain
+  // itu tanggal + jam. Diformat ulang oleh kgTime (Base.astro) ke zona lokal.
+  (function () {
+    const el = document.querySelector("[data-sync-time]");
+    if (!el) return;
+    const d = new Date(el.getAttribute("datetime"));
+    if (d.toDateString() !== new Date().toDateString()) el.setAttribute("data-kg-t", "dt");
+  })();
+
+  // Jumlah game favorit (localStorage). Update saat load, saat favorit diubah
+  // di tab ini (event "kodegg:fav" dari tombol favorit), & antar-tab.
   (function () {
     const el = document.querySelector("[data-saved-count]");
     if (!el) return;
     const refresh = () => {
       let n = 0;
       try { n = JSON.parse(localStorage.getItem("kodegg:fav") || "[]").length; } catch {}
-      if (n > 0) { el.textContent = n > 99 ? "99+" : String(n); el.style.display = "flex"; }
+      if (n > 0) { el.textContent = n > 99 ? "99+" : String(n); el.style.display = "inline"; }
       else el.style.display = "none";
     };
     refresh();

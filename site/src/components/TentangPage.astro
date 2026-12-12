@@ -27,15 +27,15 @@ const sections = id
 
 <Header lang={lang} active={null} paths={langPaths("about")} />
 <Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Tentang" : "About" }]} />
-<main style="max-width:820px; margin:0 auto; padding:22px 28px 8px;">
-  <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(28px,4.5vw,44px); line-height:1.05; letter-spacing:-0.03em; color:#fff; margin:0 0 26px;">
+<main id="main" class="kg-doc">
+  <h1>
     {id ? "Tentang KodeGG" : "About KodeGG"}
   </h1>
   {
     sections.map((s) => (
-      <section style="margin-bottom:26px;">
-        <h2 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:20px; color:var(--txt); margin:0 0 8px;">{s.h}</h2>
-        <p style="font-size:15.5px; line-height:1.7; color:var(--muted); margin:0;">{s.p}</p>
+      <section>
+        <h2>{s.h}</h2>
+        <p>{s.p}</p>
       </section>
     ))
   }

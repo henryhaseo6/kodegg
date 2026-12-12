@@ -1,0 +1,49 @@
+---
+// Satu slot iklan (lihat lib/ads.mjs). kind: "inline" (di konten, horizontal)
+// atau "side" (sidebar, kotak/vertikal). Tinggi DIPESAN di muka supaya halaman
+// tak "loncat" saat iklan muncul (CLS); slot yang tak terisi disembunyikan.
+import { ADS, adsOn } from "../lib/ads.mjs";
+const { kind = "inline", lang = "id", class: cls } = Astro.props;
+const id = lang === "id";
+const slot = ADS.slots[kind];
+const live = adsOn && !!slot;
+const show = live || ADS.preview;
+---
+
+{
+  show && (
+    <aside class:list={["kg-ad", `kg-ad-${kind}`, cls]} aria-label={id ? "Iklan" : "Advertisement"}>
+      <span class="kg-ad-lb">{id ? "IKLAN" : "ADVERTISEMENT"}</span>
+      {live ? (
+        <>
+          <ins
+            class="adsbygoogle"
+            style="display:block"
+            data-ad-client={ADS.client}
+            data-ad-slot={slot}
+            data-ad-format={kind === "side" ? "rectangle" : "auto"}
+            data-full-width-responsive={kind === "side" ? "false" : "true"}
+          />
+          <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </>
+      ) : (
+        <div class="kg-ad-ph">{id ? `slot iklan · ${kind}` : `ad slot · ${kind}`}</div>
+      )}
+    </aside>
+  )
+}
+
+<style is:global>
+  .kg-ad { box-sizing: border-box; margin: 18px 20px; display: flex; flex-direction: column; gap: 6px; font-family: var(--mono); }
+  .kg-ad-lb { font-size: 9.5px; letter-spacing: 0.14em; color: #4b5563; }
+  .kg-ad-inline { min-height: 132px; }
+  .kg-ad-side { min-height: 286px; }
+  .kg-ad.kg-ad-flush { margin: 8px 0 0; }
+  .kg-ad-ph { flex: 1; display: flex; align-items: center; justify-content: center; border: 1px dashed var(--line2); font-size: 11px; color: var(--faint); }
+  /* Unit yang tak terisi (tak ada iklan untuk slot ini) → jangan sisakan kotak kosong. */
+  .kg-ad:has(ins[data-ad-status="unfilled"]) { display: none; }
+  @media (max-width: 760px) {
+    .kg-ad { margin: 14px; }
+    .kg-ad-inline { min-height: 112px; }
+  }
+</style>
