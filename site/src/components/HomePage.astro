@@ -87,9 +87,13 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
 
 <main id="main" class="hp">
   <section class="hp-hero">
-    <div class="hp-hero-l">
+    <!-- Judul di baris sendiri selebar hero: satu baris selama muat, baru
+         turun ke dua baris kalau layarnya memang terlalu sempit. -->
+    <div class="hp-hero-top">
       <span class="hp-kicker"><span class="kp-dot" aria-hidden="true"></span>{id ? "OTOMATIS · DIPERBARUI TIAP JAM" : "AUTOMATED · UPDATED HOURLY"}</span>
       <h1>{id ? "Kode redeem game online & Roblox, " : "Redeem codes for online games & Roblox, "}<span>{id ? "dicek tiap jam." : "checked every hour."}</span></h1>
+    </div>
+    <div class="hp-hero-l">
       <p>
         {id
           ? "Kode redeem game online & Roblox, event & banner, dan berita — ditarik otomatis dari sumber tepercaya dan diperbarui tiap jam."
@@ -277,6 +281,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
 <style is:global>
   .hp { font-family: var(--mono); }
   .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 40px; padding: 26px 20px 22px; border-bottom: 1px solid var(--line); }
+  .hp-hero-top { flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
   .hp-hero-l { flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
   .hp-kicker { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
   .hp-hero h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
