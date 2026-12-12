@@ -46,10 +46,24 @@ const pad = (n) => String(n).padStart(2, "0");
 // Parse baris "Event Period: 2026/7/17 11:00 - 8/21 04:00 (UTC+9)" → {start,end}
 // ISO. Toleran: jam & UTC opsional (default 00:00–23:59, UTC+8), tahun END
 // kadang diomit (di-wrap dari start), tanda kurung bisa full-width.
+// Selain format HoYoLAB ("Event Period: 2026/7/17 11:00 - 8/21 04:00 (UTC+9)"),
+// juga membaca format pengumuman resmi HoYoverse (Des 2026):
+//   ZZZ : "[Event Duration] 2026/12/14 04:00 (server time) - 2026/12/19 03:59 (server time)"
+//   HSR : "Event Period 2026/12/03 12:00:00 - 2026/12/22 15:00:00 (server time)"
+// — detik opsional dan keterangan "(server time)" boleh menyela. "server time"
+// tanpa UTC = default UTC+8 (server Asia), sama dengan konvensi worker event.
+const SERVER = String.raw`(?:\s*[（(]\s*(?:server\s*time|waktu\s*server)\s*[)）])?`;
+const PERIOD_RE = new RegExp(
+  String.raw`event\s*(?:period|duration|time)[^\d]{0,10}(\d{4})\/(\d{1,2})\/(\d{1,2})(?:\s+(\d{1,2}):(\d{2})(?::\d{2})?)?` +
+    SERVER +
+    String.raw`\s*[-–—~]\s*(?:(\d{4})\/)?(\d{1,2})\/(\d{1,2})(?:\s+(\d{1,2}):(\d{2})(?::\d{2})?)?` +
+    SERVER +
+    String.raw`\s*[（(]?\s*(?:UTC\s*([+-]?\d{1,2}))?`,
+  "i",
+);
+
 export function parsePeriod(text) {
-  const m = (text ?? "").match(
-    /event\s*(?:period|duration|time)[^\d]{0,10}(\d{4})\/(\d{1,2})\/(\d{1,2})(?:\s+(\d{1,2}):(\d{2}))?\s*[-–—~]\s*(?:(\d{4})\/)?(\d{1,2})\/(\d{1,2})(?:\s+(\d{1,2}):(\d{2}))?\s*[（(]?\s*(?:UTC\s*([+-]?\d{1,2}))?/i,
-  );
+  const m = (text ?? "").match(PERIOD_RE);
   if (!m) return null;
   const [, sy, sM, sD, sh, sm, ey0, eM, eD, eh, em, tz] = m;
   let ey = ey0 ? +ey0 : +sy;
