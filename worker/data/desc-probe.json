@@ -5385,7 +5385,7 @@
   "12th": {
    "tulis": "12th",
    "pertama": 1789214702305,
-   "terakhir": "2026-09-19"
+   "terakhir": "2026-12-12"
   },
   "stem": {
    "tulis": "Stem",
@@ -5605,6 +5605,16 @@
    "pertama": 1796476014070,
    "terakhir": "2026-12-12",
    "sudahPunya": true
+  },
+  "frenzy": {
+   "tulis": "Frenzy",
+   "pertama": 1797080811940,
+   "terakhir": "2026-12-12"
+  },
+  "showdown": {
+   "tulis": "Showdown",
+   "pertama": 1797080811940,
+   "terakhir": "2026-12-12"
   }
  },
  "bloxstrike": {
