@@ -2344,7 +2344,7 @@
   "bait": {
    "tulis": "BAIT",
    "pertama": 1785996161549,
-   "terakhir": "2026-11-24",
+   "terakhir": "2026-12-12",
    "n": 1,
    "awal": true
   },
@@ -25228,7 +25228,7 @@
   "tint": {
    "tulis": "tint",
    "pertama": 1786223004504,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-12"
   },
   "popsicle": {
    "tulis": "Popsicle",
@@ -25268,6 +25268,21 @@
   "creepy": {
    "tulis": "CREEPY",
    "pertama": 1795903580359,
+   "terakhir": "2026-12-12"
+  },
+  "joyful": {
+   "tulis": "Joyful",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "frigid": {
+   "tulis": "Frigid",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "readded": {
+   "tulis": "readded",
+   "pertama": 1797101442257,
    "terakhir": "2026-12-12"
   }
  },
@@ -27449,7 +27464,7 @@
   "prevent": {
    "tulis": "Prevent",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-26",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "riot": {
@@ -55793,7 +55808,7 @@
   "pieces": {
    "tulis": "pieces",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-04",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "loops": {
@@ -64042,7 +64057,7 @@
   "astro": {
    "tulis": "ASTRO",
    "pertama": 1795284412200,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "hardest": {
    "tulis": "hardest",
@@ -64118,6 +64133,16 @@
    "tulis": "MONDAY",
    "pertama": 1796033157738,
    "terakhir": "2026-12-01"
+  },
+  "episode": {
+   "tulis": "EPISODE",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "camerawoman": {
+   "tulis": "Camerawoman",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
   }
  },
  "car-dealership-tycoon": {
@@ -68118,7 +68143,7 @@
   "bait": {
    "tulis": "bait",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-12"
   },
   "mutate": {
    "tulis": "Mutate",
@@ -73544,6 +73569,11 @@
    "tulis": "dead",
    "pertama": 1791245195183,
    "terakhir": "2026-10-22"
+  },
+  "prevent": {
+   "tulis": "prevent",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
   }
  },
  "san-diego-border-roleplay": {
@@ -77435,7 +77465,7 @@
   "pieces": {
    "tulis": "pieces",
    "pertama": 1793351152156,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-12"
   },
   "clever": {
    "tulis": "clever",
@@ -88591,7 +88621,7 @@
   "pieces": {
    "tulis": "pieces",
    "pertama": 1792760649756,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-12"
   }
  },
  "rally-panic": {
@@ -96995,6 +97025,11 @@
    "pertama": 1794186344404,
    "terakhir": "2026-12-12",
    "sudahPunya": true
+  },
+  "prevent": {
+   "tulis": "prevent",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
   }
  },
  "ride-an-egg": {
@@ -97274,7 +97309,7 @@
   "bait": {
    "tulis": "Bait",
    "pertama": 1794189901323,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-12"
   },
   "reels": {
    "tulis": "reels",
@@ -106517,7 +106552,7 @@
   "personal": {
    "tulis": "personal",
    "pertama": 1795529990193,
-   "terakhir": "2026-11-26"
+   "terakhir": "2026-12-12"
   },
   "striking": {
    "tulis": "striking",
@@ -106622,6 +106657,46 @@
   "decor": {
    "tulis": "decor",
    "pertama": 1796393167367,
+   "terakhir": "2026-12-12"
+  },
+  "12th": {
+   "tulis": "12th",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "outcome": {
+   "tulis": "outcome",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "firecrackers": {
+   "tulis": "firecrackers",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "disrupt": {
+   "tulis": "disrupt",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "opposing": {
+   "tulis": "opposing",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "decoration": {
+   "tulis": "decoration",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "volunteer": {
+   "tulis": "Volunteer",
+   "pertama": 1797101442257,
+   "terakhir": "2026-12-12"
+  },
+  "handcuffs": {
+   "tulis": "handcuffs",
+   "pertama": 1797101442257,
    "terakhir": "2026-12-12"
   }
  },
