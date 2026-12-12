@@ -33651,7 +33651,7 @@
   "luxury": {
    "tulis": "luxury",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "mansion": {
@@ -37100,7 +37100,7 @@
   "heaven": {
    "tulis": "Heaven",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "megabonk": {
@@ -46357,7 +46357,7 @@
   "harbor": {
    "tulis": "harbor",
    "pertama": 1786795590846,
-   "terakhir": "2026-12-06"
+   "terakhir": "2026-12-12"
   },
   "containers": {
    "tulis": "containers",
@@ -63348,7 +63348,7 @@
   "luxury": {
    "tulis": "luxury",
    "pertama": 1796403971212,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "calling": {
    "tulis": "calling",
@@ -64390,6 +64390,17 @@
    "tulis": "Fling",
    "pertama": 1796652650199,
    "terakhir": "2026-12-12"
+  },
+  "cookie": {
+   "tulis": "Cookie",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "winteriscoming": {
+   "tulis": "WINTERISCOMING",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12",
+   "sudahPunya": true
   }
  },
  "restaurant-tycoon-2": {
@@ -71589,7 +71600,7 @@
   "harbor": {
    "tulis": "Harbor",
    "pertama": 1787457812575,
-   "terakhir": "2026-12-06"
+   "terakhir": "2026-12-12"
   },
   "havoc": {
    "tulis": "Havoc",
@@ -75848,7 +75859,7 @@
   "glitch": {
    "tulis": "glitch",
    "pertama": 1788311097607,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "abuse": {
    "tulis": "abuse",
@@ -81947,7 +81958,7 @@
   "heaven": {
    "tulis": "HEAVEN",
    "pertama": 1790301862995,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "skateboarding": {
    "tulis": "skateboarding",
@@ -83356,7 +83367,7 @@
   "harbor": {
    "tulis": "harbor",
    "pertama": 1795381599925,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-12"
   },
   "requests": {
    "tulis": "requests",
@@ -84638,7 +84649,7 @@
   "underglow": {
    "tulis": "underglow",
    "pertama": 1791019547430,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "bodykits": {
    "tulis": "bodykits",
@@ -87535,7 +87546,7 @@
   "glitch": {
    "tulis": "Glitch",
    "pertama": 1792170320169,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "lift": {
    "tulis": "Lift",
@@ -93511,6 +93522,41 @@
    "tulis": "HEAVENSGATE",
    "pertama": 1796483200779,
    "terakhir": "2026-12-12"
+  },
+  "krampus": {
+   "tulis": "Krampus",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "elites": {
+   "tulis": "elites",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "yule": {
+   "tulis": "Yule",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "120-level": {
+   "tulis": "120-level",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "ogre": {
+   "tulis": "Ogre",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "caps": {
+   "tulis": "caps",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "winterfalls": {
+   "tulis": "WINTERFALLS",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
   }
  },
  "wheelie-a-kukirin-escooter-simulator": {
@@ -97881,7 +97927,7 @@
   "glitch": {
    "tulis": "Glitch",
    "pertama": 1795111630685,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "navy": {
    "tulis": "Navy",
@@ -98129,7 +98175,7 @@
   "luxury": {
    "tulis": "LUXURY",
    "pertama": 1794488793255,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "fortune": {
    "tulis": "fortune",
@@ -101856,7 +101902,7 @@
   "heaven": {
    "tulis": "Heaven",
    "pertama": 1796403971212,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "banner": {
    "tulis": "banner",
@@ -102258,6 +102304,21 @@
   "chores": {
    "tulis": "chores",
    "pertama": 1796483200779,
+   "terakhir": "2026-12-12"
+  },
+  "baking": {
+   "tulis": "baking",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "skating": {
+   "tulis": "skating",
+   "pertama": 1797088045947,
+   "terakhir": "2026-12-12"
+  },
+  "birthday": {
+   "tulis": "birthday",
+   "pertama": 1797088045947,
    "terakhir": "2026-12-12"
   }
  },
@@ -103089,7 +103150,7 @@
   "underglow": {
    "tulis": "underglow",
    "pertama": 1795151205052,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "turbo": {
    "tulis": "turbo",
@@ -103416,7 +103477,7 @@
   "underglow": {
    "tulis": "underglow",
    "pertama": 1795151205052,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "pays": {
    "tulis": "pays",
