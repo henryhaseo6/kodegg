@@ -11,6 +11,7 @@ export const SLUGS = {
   contact: { id: "kontak", en: "contact" },
   privacy: { id: "privasi", en: "privacy" },
   terms: { id: "ketentuan", en: "terms" },
+  calendar: { id: "kalender", en: "calendar" },
 };
 
 export const PAGE_KEYS = Object.keys(SLUGS);

@@ -43,7 +43,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Kirim notifikasi push (kode baru)
+      - name: Kirim notifikasi push (kode baru + pengingat event)
         if: ${{ inputs.test != true }}
         env:
           VAPID_PUBLIC: ${{ secrets.VAPID_PUBLIC }}
@@ -57,7 +57,16 @@ jobs:
           for f in worker/data/new-codes.json worker/data/new-roblox-codes.json; do
             [ -f "$f" ] && node -e "process.exit(((JSON.parse(require('fs').readFileSync('$f','utf8')).codes)||[]).length>0?0:1)" 2>/dev/null && HASNEW=1
           done
-          if [ "$HASNEW" = "0" ]; then echo "tak ada kode baru — selesai."; exit 0; fi
+          # Pengingat event: ada event yang berakhir 24-25 jam lagi? (logika sama
+          # dengan eventReminders di worker/push-notify.mjs)
+          HASEV=$(node -e "const H=Math.floor(Date.now()/36e5)*36e5;let n=0;try{n=(JSON.parse(require('fs').readFileSync('worker/data/events.json','utf8')).events||[]).filter(e=>{const t=Date.parse(e.endsAt||'');return t>H+24*36e5&&t<=H+25*36e5}).length}catch{}console.log(n>0?1:0)")
+          if [ "$HASNEW" = "0" ] && [ "$HASEV" = "0" ]; then echo "tak ada kode baru & tak ada pengingat event — selesai."; exit 0; fi
+          if [ "$HASNEW" = "0" ]; then
+            echo "hanya pengingat event → kirim tanpa menunggu deploy"
+            npm install web-push@^3 --no-save --no-audit --no-fund
+            node worker/push-notify.mjs
+            exit 0
+          fi
           # Tunggu deploy live dulu. Poll build-id.txt sampai == commit ini;
           # timeout ~16 mnt → notif tetap dikirim (telat lebih baik daripada
           # hilang). Wall-clock nyata = ANTRIAN Cloudflare + build, makanya

@@ -7,7 +7,7 @@
 //  - Lintas-origin (font CDN, gambar HoYo dsb): tidak diintersep.
 // Naikkan versi CACHE saat strategi berubah untuk membuang cache lama.
 
-const CACHE = "kodegg-v1";
+const CACHE = "kodegg-v2"; // v2: tampilan Konsol (Des 2026)
 
 self.addEventListener("install", () => self.skipWaiting());
 

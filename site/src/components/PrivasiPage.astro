@@ -1,4 +1,5 @@
 ---
+import { adsOn } from "../lib/ads.mjs";
 import Header from "./Header.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import Footer from "./Footer.astro";
@@ -11,34 +12,48 @@ const effective = id ? "Berlaku sejak Juli 2026" : "Effective July 2026";
 const sections = id
   ? [
       { h: "Ringkasan", p: "KodeGG tidak memungut data pribadi, tidak memakai akun, dan tidak melacak aktivitasmu. Kami hanya menyimpan yang benar-benar diperlukan agar fitur berjalan — dijelaskan di bawah." },
-      { h: "Notifikasi push", p: "Kalau kamu mengaktifkan notifikasi (ikon lonceng), browser membuat “push subscription” berisi alamat endpoint + kunci enkripsi. Kami menyimpannya di server (Cloudflare KV) bersama daftar game yang kamu pilih, semata-mata untuk mengirim pemberitahuan saat ada kode redeem baru. Matikan notifikasi kapan saja lewat ikon lonceng — subscription-mu langsung dihapus. Data ini tidak mengidentifikasi dirimu ke kami." },
-      { h: "Penyimpanan lokal", p: "Game favorit dan preferensi notifikasi disimpan di browser-mu sendiri (localStorage), tidak dikirim ke kami — kecuali daftar game pilihanmu yang ikut terkirim saat kamu mengaktifkan notifikasi (lihat di atas). Menghapus data situs di browser akan menghapusnya." },
+      { h: "Notifikasi push", p: "Kalau kamu mengaktifkan notifikasi (ikon lonceng), browser membuat “push subscription” berisi alamat endpoint + kunci enkripsi. Kami menyimpannya di server (Cloudflare KV) bersama daftar game dan jenis notifikasi yang kamu pilih (kode baru dan/atau pengingat event yang mau berakhir), semata-mata untuk mengirim pemberitahuan itu. Matikan notifikasi kapan saja lewat ikon lonceng — subscription-mu langsung dihapus. Data ini tidak mengidentifikasi dirimu ke kami." },
+      { h: "Penyimpanan lokal", p: "Game favorit dan preferensi notifikasi disimpan di browser-mu sendiri (localStorage), tidak dikirim ke kami — kecuali daftar game & jenis notifikasi pilihanmu yang ikut terkirim saat kamu mengaktifkan notifikasi (lihat di atas). Menghapus data situs di browser akan menghapusnya." },
       { h: "Analitik ringkas (tanpa cookie)", p: "Kami memakai Cloudflare Web Analytics untuk melihat jumlah kunjungan & halaman populer secara agregat — TANPA cookie, tanpa sidik jari perangkat, dan tanpa data yang mengidentifikasi kamu. Tidak ada Google Analytics, pixel iklan, atau pelacak yang membangun profil pengguna. Kami tidak menjual data apa pun." },
       { h: "Pihak ketiga", p: "Gambar cover game dimuat dari CDN Apple, dan font dari penyedia web font. Pengiriman notifikasi push melewati layanan push browser-mu (mis. Google/Mozilla/Apple) sesuai standar web — kami tidak mengontrol kebijakan mereka." },
       { h: "Kontak", p: "Ada pertanyaan soal privasi atau ingin datamu dihapus? Email support@kodegg.com." },
     ]
   : [
       { h: "Overview", p: "KodeGG collects no personal data, uses no accounts, and doesn't track your activity. We store only what's strictly needed for features to work — explained below." },
-      { h: "Push notifications", p: "If you enable notifications (the bell icon), your browser creates a “push subscription” containing an endpoint address + encryption keys. We store it on our server (Cloudflare KV) along with the games you selected, solely to notify you when new redeem codes appear. Turn notifications off anytime via the bell — your subscription is deleted immediately. This data doesn't identify you to us." },
-      { h: "Local storage", p: "Your favorite games and notification preferences are kept in your own browser (localStorage), not sent to us — except the list of games you pick, which is sent when you enable notifications (see above). Clearing site data in your browser removes them." },
+      { h: "Push notifications", p: "If you enable notifications (the bell icon), your browser creates a “push subscription” containing an endpoint address + encryption keys. We store it on our server (Cloudflare KV) along with the games and notification types you selected (new codes and/or reminders for events about to end), solely to send those notifications. Turn notifications off anytime via the bell — your subscription is deleted immediately. This data doesn't identify you to us." },
+      { h: "Local storage", p: "Your favorite games and notification preferences are kept in your own browser (localStorage), not sent to us — except the games and notification types you pick, which are sent when you enable notifications (see above). Clearing site data in your browser removes them." },
       { h: "Lightweight analytics (cookieless)", p: "We use Cloudflare Web Analytics to see aggregate visit counts & popular pages — with NO cookies, no device fingerprinting, and no data that identifies you. There's no Google Analytics, ad pixels, or profile-building trackers. We don't sell any data." },
       { h: "Third parties", p: "Game cover images load from Apple's CDN, and fonts from a web-font provider. Push delivery goes through your browser's push service (e.g. Google/Mozilla/Apple) per web standards — we don't control their policies." },
       { h: "Contact", p: "Privacy questions, or want your data deleted? Email support@kodegg.com." },
     ];
+// Iklan aktif (lib/ads.mjs) → kebijakan WAJIB ikut jujur: klaim "tanpa
+// pelacakan/pixel iklan" diganti, dan ada bagian khusus Google AdSense.
+if (adsOn) {
+  const ganti = (h, p) => { const s = sections.find((x) => x.h === h); if (s) s.p = p; };
+  if (id) {
+    ganti("Ringkasan", "KodeGG tidak memakai akun dan tidak meminta data pribadi. Fitur kami hanya menyimpan yang benar-benar diperlukan — dijelaskan di bawah. Satu pengecualian: iklan dari Google memakai cookie (lihat bagian Iklan).");
+    ganti("Analitik ringkas (tanpa cookie)", "Kami memakai Cloudflare Web Analytics untuk melihat jumlah kunjungan & halaman populer secara agregat — TANPA cookie, tanpa sidik jari perangkat, dan tanpa data yang mengidentifikasi kamu. Tidak ada Google Analytics. Kami tidak menjual data apa pun.");
+    sections.splice(sections.length - 1, 0, { h: "Iklan (Google AdSense)", p: "Sebagian halaman menampilkan iklan dari Google AdSense. Google dan mitranya memakai cookie untuk menayangkan iklan berdasarkan kunjunganmu ke situs ini dan situs lain. Pengunjung di Eropa/Inggris diminta persetujuan lebih dulu; kamu bisa menonaktifkan iklan yang dipersonalisasi lewat Setelan Iklan Google (adssettings.google.com). Cara Google memakai data: policies.google.com/technologies/partner-sites. Kategori iklan judi & taruhan kami blokir." });
+  } else {
+    ganti("Overview", "KodeGG uses no accounts and asks for no personal data. Our features store only what's strictly needed — explained below. One exception: ads from Google use cookies (see the Ads section).");
+    ganti("Lightweight analytics (cookieless)", "We use Cloudflare Web Analytics to see aggregate visit counts & popular pages — with NO cookies, no device fingerprinting, and no data that identifies you. There's no Google Analytics. We don't sell any data.");
+    sections.splice(sections.length - 1, 0, { h: "Ads (Google AdSense)", p: "Some pages show ads from Google AdSense. Google and its partners use cookies to serve ads based on your visits to this and other sites. Visitors in the EEA/UK are asked for consent first; you can turn off personalised ads in Google Ad Settings (adssettings.google.com). How Google uses data: policies.google.com/technologies/partner-sites. We block gambling & betting ad categories." });
+  }
+}
 ---
 
 <Header lang={lang} active={null} paths={langPaths("privacy")} />
 <Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Privasi" : "Privacy" }]} />
-<main id="main" style="max-width:820px; margin:0 auto; padding:22px 28px 8px;">
-  <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(28px,4.5vw,44px); line-height:1.05; letter-spacing:-0.03em; color:#fff; margin:0 0 6px;">
+<main id="main" class="kg-doc">
+  <h1>
     {id ? "Kebijakan Privasi" : "Privacy Policy"}
   </h1>
-  <p style="font-family:'Space Mono',monospace; font-size:12px; color:var(--faint); margin:0 0 26px;">{effective}</p>
+  <p>{effective}</p>
   {
     sections.map((s) => (
-      <section style="margin-bottom:26px;">
-        <h2 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:20px; color:var(--txt); margin:0 0 8px;">{s.h}</h2>
-        <p style="font-size:15.5px; line-height:1.7; color:var(--muted); margin:0;">{s.p}</p>
+      <section>
+        <h2>{s.h}</h2>
+        <p>{s.p}</p>
       </section>
     ))
   }

@@ -114,3 +114,25 @@ export async function loadCodes() {
     games,
   };
 }
+
+/** Waktu sinkron data kode terakhir (ISO) — untuk penanda "sinkron" di header.
+ *  Murah: readJson di-cache per build, tanpa membentuk ulang daftar kode. */
+export async function loadSyncStamp() {
+  try {
+    return (await readJson(CACHE)).updatedAt ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** Tanggal mati kode arsip (ISO) — HANYA bila kita menyaksikannya. Kode yang
+ *  sudah mati saat pertama kali tercatat (mis. impor riwayat dari sumber tanpa
+ *  tanggal kedaluwarsa) punya expiredAt = waktu impor, bukan tanggal mati →
+ *  null ("tak diketahui"), jangan dikarang. */
+export function archiveDeathDate(c) {
+  const x = Date.parse(c?.expiredAt ?? "");
+  if (!Number.isFinite(x)) return null;
+  const seen = Date.parse(c?.firstSeenAt ?? "");
+  if (Number.isFinite(seen) && Math.abs(x - seen) < 2 * 3600e3) return null;
+  return c.expiredAt;
+}

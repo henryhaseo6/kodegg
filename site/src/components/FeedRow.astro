@@ -1,0 +1,180 @@
+---
+// Satu baris feed (tampilan Konsol): gambar kecil UTUH (contain + blur) ·
+// jenis · game · waktu · sumber · judul · cuplikan. Klik → panel baca di
+// samping (desktop) atau modal detail (HP); payload dari lib/feedPayload.mjs.
+import { t } from "../lib/i18n.mjs";
+import { newsDate } from "../lib/news.mjs";
+import { feedPayload } from "../lib/feedPayload.mjs";
+import { dateRangeOnly } from "../lib/time.mjs";
+
+const { it, lang, archived = false } = Astro.props;
+const tr = t(lang);
+const isEvent = it.kind === "event";
+const isBanner = isEvent && it.type === "banner";
+const kindLabel = isBanner ? "BANNER" : isEvent ? "EVENT" : tr("feed.news").toUpperCase();
+const running = isEvent && it.endsAt && Date.parse(it.endsAt) > Date.now();
+// Belum mulai → hitung mundur ke MULAI (dikoreksi lagi di klien bila basi).
+const upcoming = running && it.startsAt && Date.parse(it.startsAt) > Date.now();
+---
+
+<button
+  class:list={["fr", { "fr-arch": archived }]}
+  type="button"
+  data-feed
+  data-game={it.game}
+  data-kind={it.kind}
+  data-archive={archived ? "1" : undefined}
+  data-search={it.search}
+  data-payload={feedPayload(it, lang)}
+>
+  <span class="fr-img kg-media">
+    {it.image ? (
+      <>
+        <img class="kg-media-bg" src={it.image} alt="" aria-hidden="true" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.remove()" />
+        <img class="kg-media-img" src={it.image} alt="" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.style.display='none'" />
+      </>
+    ) : (
+      <span class="fr-noimg">{it.gameName}</span>
+    )}
+    <span class:list={["fr-kind", { ban: isBanner, ev: isEvent && !isBanner }]}>{kindLabel}</span>
+  </span>
+  <span class="fr-tx">
+    <span class="fr-meta">
+      {it.gameName}
+      {" · "}
+      {isEvent && it.startsAt && it.endsAt ? (
+        <span data-kg-t="drange" data-a={it.startsAt} data-b={it.endsAt}>{dateRangeOnly(it.startsAt, it.endsAt, lang)}</span>
+      ) : (
+        newsDate(it.sortMs, lang)
+      )}
+      {it.source ? ` · ${it.source}` : ""}
+    </span>
+    <span class="fr-title">{it.title}</span>
+    {it.desc && <span class="fr-desc">{it.desc}</span>}
+    {running && (
+      <span class="fr-cd" data-fr-cd data-s={it.startsAt} data-e={it.endsAt}><span data-fr-lb>{upcoming ? (lang === "id" ? "Mulai dalam" : "Starts in") : tr("ev.endsIn")}</span> <b data-deadline={upcoming ? it.startsAt : it.endsAt} data-ended={tr("ev.ended")}>—</b></span>
+    )}
+  </span>
+</button>
+
+<style is:global>
+  .fr {
+    width: 100%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 176px minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+    padding: 12px 20px;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid #10141a;
+    text-align: left;
+    cursor: pointer;
+    color: var(--txt);
+    font-family: var(--mono);
+  }
+  .fr:hover {
+    background: #0a0d11;
+  }
+  .fr:hover .fr-title {
+    color: var(--acc);
+  }
+  .fr.fr-sel {
+    background: #0b0f14;
+    box-shadow: inset 3px 0 0 var(--acc);
+  }
+  .fr-arch {
+    opacity: 0.7;
+  }
+  .fr-img {
+    display: block;
+    aspect-ratio: 16 / 9;
+    background: var(--surface2);
+  }
+  .fr-noimg {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    text-align: center;
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .fr-kind {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    font-size: 9.5px;
+    font-weight: 700;
+    padding: 2px 6px;
+    background: rgba(5, 6, 7, 0.85);
+    color: var(--txt);
+    border: 1px solid var(--line2);
+  }
+  .fr-kind.ev {
+    background: var(--acc);
+    border-color: var(--acc);
+    color: var(--ink);
+  }
+  .fr-kind.ban {
+    background: var(--rbx);
+    border-color: var(--rbx);
+    color: #0b0716;
+  }
+  .fr-tx {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .fr-meta {
+    font-size: 10.5px;
+    color: var(--faint);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .fr-title {
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.3;
+    color: #fff;
+  }
+  .fr-desc {
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--muted);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .fr-cd {
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .fr-cd b {
+    color: var(--warn);
+  }
+  .fr-cd.up b {
+    color: var(--acc);
+  }
+  @media (max-width: 760px) {
+    .fr {
+      grid-template-columns: 112px minmax(0, 1fr);
+      gap: 10px;
+      padding: 10px 14px;
+    }
+    .fr-title {
+      font-size: 14px;
+    }
+    .fr-desc {
+      display: none;
+    }
+  }
+</style>

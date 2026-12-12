@@ -36,6 +36,13 @@
       const done = btn.getAttribute("data-done") || "✓";
       const label = btn.getAttribute("data-label") || btn.textContent;
       const flash = () => {
+        // Tombol gaya Konsol: cukup kelas kr-done (warna diatur CSS).
+        if (btn.matches(".kr-copy, .kg-btn, .kg-btn-acc")) {
+          btn.textContent = done;
+          btn.classList.add("kr-done");
+          setTimeout(() => { btn.textContent = label; btn.classList.remove("kr-done"); }, 1400);
+          return;
+        }
         btn.textContent = done;
         btn.style.background = "var(--acc)";
         btn.style.color = "var(--ink)";

@@ -22,7 +22,12 @@ export async function onRequestPost({ request, env }) {
   const games = Array.isArray(body?.games)
     ? [...new Set(body.games.filter((g) => typeof g === "string" && g.length < 30))].slice(0, 200)
     : [];
-  await env.SUBS.put("sub:" + (await hash(sub.endpoint)), JSON.stringify({ sub, games }));
+  // types = jenis notifikasi: "codes" (kode baru) dan/atau "events" (pengingat
+  // event/banner 24 jam sebelum berakhir). Tak dikirim (klien lama) → codes saja.
+  const ALLOWED = ["codes", "events"];
+  const types = Array.isArray(body?.types) ? ALLOWED.filter((t) => body.types.includes(t)) : ["codes"];
+  if (types.length === 0) return new Response("pick at least one type", { status: 400 });
+  await env.SUBS.put("sub:" + (await hash(sub.endpoint)), JSON.stringify({ sub, games, types }));
   return new Response("ok", { status: 201 });
 }
 

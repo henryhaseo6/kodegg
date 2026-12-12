@@ -1,0 +1,146 @@
+---
+// Satu baris event/banner (tabel Konsol) — pengganti EventCard di halaman
+// per game. Payload modal SAMA dengan EventCard, jadi EventModal tetap
+// membukanya (klik [data-event]). Status "MULAI dalam" / "SISA" dihitung ulang
+// di klien dari data-start/data-end — status saat build bisa sudah basi.
+import { t } from "../lib/i18n.mjs";
+import { dateRange } from "../lib/events.mjs";
+import { range as timeRange } from "../lib/time.mjs";
+
+const { e, lang } = Astro.props;
+const tr = t(lang);
+const id = lang === "id";
+
+const payload = JSON.stringify({
+  game: e.gameName, sub: e.sub ?? "", type: e.type, title: e.title,
+  desc: e.desc ?? "", image: e.image ?? "", endsAt: e.endsAt ?? "", startsAt: e.startsAt ?? "",
+  dates: dateRange(e.startsAt, e.endsAt, lang),
+  characters: e.characters ?? [], weapons: e.weapons ?? [], rewards: e.rewards ?? [],
+  url: e.url ?? "", source: e.source ?? "",
+});
+// Periode dengan jam — jam mulai/selesai penting untuk event HoYoverse. Statis
+// GMT+7; di browser diganti ke zona pengunjung (kgTime, lihat lib/time.mjs).
+const hasRange = !!(e.startsAt && e.endsAt);
+const period = hasRange ? timeRange(e.startsAt, e.endsAt, lang) : dateRange(e.startsAt, e.endsAt, lang);
+const upcoming = e.startsAt && Date.parse(e.startsAt) > Date.now();
+---
+
+<button
+  class="er"
+  type="button"
+  data-event
+  data-game={e.game}
+  data-type={e.type}
+  data-start={e.startsAt ?? ""}
+  data-end={e.endsAt ?? ""}
+  data-payload={payload}
+>
+  <span class:list={["er-type", { "er-ban": e.type === "banner" }]}>{e.type === "banner" ? tr("ev.banner") : tr("ev.event")}</span>
+  <span class="er-title">{e.title}</span>
+  <span class="er-period" data-kg-t={hasRange ? "range" : undefined} data-a={e.startsAt} data-b={e.endsAt}>{period}</span>
+  <span class:list={["er-st", { "er-up": upcoming }]}>
+    <span data-er-label>{upcoming ? (id ? "mulai" : "starts") : id ? "sisa" : "ends"}</span>
+    <span data-deadline={upcoming ? e.startsAt : e.endsAt} data-ended={tr("ev.ended")}>—</span>
+  </span>
+</button>
+
+<style is:global>
+  .er,
+  .er-head {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr) 230px 130px;
+    gap: 12px;
+    align-items: center;
+    padding: 9px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+    font-family: var(--mono);
+  }
+  .er {
+    cursor: pointer;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid #10141a;
+    color: var(--txt);
+  }
+  .er:hover {
+    background: #0a0d11;
+  }
+  .er:hover .er-title {
+    color: var(--acc);
+  }
+  .er-head {
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    color: var(--faint);
+    border-bottom: 1px solid var(--line);
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .er-type {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .er-type.er-ban {
+    color: var(--rbx);
+  }
+  .er-title {
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 13.5px;
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .er-period {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .er-st {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--warn);
+    white-space: nowrap;
+  }
+  .er-st.er-up {
+    color: var(--acc);
+  }
+  .er-st [data-er-label] {
+    margin-right: 5px;
+  }
+  @media (max-width: 760px) {
+    .er-head {
+      display: none;
+    }
+    .er {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "type st"
+        "title title"
+        "period period";
+      gap: 4px 10px;
+      padding: 11px 14px;
+    }
+    .er-type {
+      grid-area: type;
+    }
+    .er-title {
+      grid-area: title;
+      white-space: normal;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+    .er-period {
+      grid-area: period;
+      font-size: 11px;
+    }
+    .er-st {
+      grid-area: st;
+    }
+  }
+</style>

@@ -1,0 +1,167 @@
+---
+// Skrip halaman per game (mobile & Roblox): paginasi kode/event/arsip, filter
+// jenis event + status mulai/sisa, favorit, centang "sudah ditukar" + total
+// hadiah yang belum diambil, dan tombol notif yang membuka lonceng header.
+const { lang, archPage = 20 } = Astro.props;
+const ARCH_PAGE = archPage;
+---
+
+<script is:inline define:vars={{ LANG: lang, CODE_PAGE: 20, EV_PAGE: 10, ARCH_PAGE }}>
+  (function () {
+    const id = LANG === "id";
+    const $ = (s) => document.querySelector(s);
+
+    // ---------- Paginasi generik ----------
+    function pageList(cur, total) {
+      const want = new Set([1, total, cur, cur - 1, cur + 1]);
+      const arr = [...want].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
+      const out = [];
+      let prev = 0;
+      for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
+      return out;
+    }
+    function paginate(gridSel, itemSel, pagerSel, per, filter) {
+      const grid = $(gridSel), pager = $(pagerSel);
+      if (!grid || !pager) return () => {};
+      const items = Array.from(grid.querySelectorAll(itemSel));
+      let page = 1;
+      function render() {
+        const shown = filter ? items.filter(filter) : items;
+        const total = Math.max(1, Math.ceil(shown.length / per));
+        if (page > total) page = total;
+        const start = (page - 1) * per;
+        const vis = new Set(shown.slice(start, start + per));
+        for (const it of items) it.style.display = vis.has(it) ? "" : "none";
+        pager.innerHTML = "";
+        if (total <= 1) return;
+        const go = (n) => { page = n; render(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
+        const b = (label, n, on, dis) => {
+          const x = document.createElement("button");
+          x.type = "button"; x.textContent = label; x.disabled = !!dis;
+          if (on) x.className = "on";
+          if (!dis) x.addEventListener("click", () => go(n));
+          pager.appendChild(x);
+        };
+        b("‹", page - 1, false, page === 1);
+        for (const n of pageList(page, total)) {
+          if (n === "…") { const s = document.createElement("span"); s.textContent = "…"; pager.appendChild(s); }
+          else b(String(n), n, n === page, false);
+        }
+        b("›", page + 1, false, page === total);
+      }
+      render();
+      return () => { page = 1; render(); };
+    }
+    paginate("[data-code-grid]", "[data-code-card]", "[data-code-pager]", CODE_PAGE);
+    paginate("[data-arch-grid]", "[data-arch-card]", "[data-arch-pager]", ARCH_PAGE);
+
+    // ---------- Event: filter jenis + status mulai/sisa dihitung ulang ----------
+    let evType = "all";
+    const evRefresh = paginate("[data-ev-grid]", "[data-event]", "[data-ev-pager]", EV_PAGE, (el) => evType === "all" || el.dataset.type === evType);
+    for (const b of document.querySelectorAll("[data-ev-filter]")) {
+      b.addEventListener("click", () => {
+        evType = b.dataset.evFilter;
+        for (const x of document.querySelectorAll("[data-ev-filter]")) {
+          const on = x === b;
+          x.classList.toggle("on", on);
+          x.setAttribute("aria-pressed", String(on));
+        }
+        evRefresh();
+      });
+    }
+    const now = Date.now();
+    for (const r of document.querySelectorAll(".er[data-start]")) {
+      const s = Date.parse(r.dataset.start), e = Date.parse(r.dataset.end);
+      const up = s > now;
+      const st = r.querySelector(".er-st"), lb = r.querySelector("[data-er-label]"), dl = r.querySelector("[data-deadline]");
+      if (!st || !lb || !dl) continue;
+      st.classList.toggle("er-up", up);
+      lb.textContent = up ? (id ? "mulai" : "starts") : (id ? "sisa" : "ends");
+      dl.setAttribute("data-deadline", up ? r.dataset.start : r.dataset.end);
+    }
+    const nx = $("[data-next-start]");
+    if (nx) {
+      const s = Date.parse(nx.dataset.nextStart), up = s > now;
+      const lb = nx.querySelector("[data-next-label]"), dl = nx.querySelector("[data-deadline]");
+      if (lb) lb.textContent = up ? (id ? "mulai dalam " : "starts in ") : (id ? "berakhir dalam " : "ends in ");
+      if (dl) dl.setAttribute("data-deadline", up ? nx.dataset.nextStart : nx.dataset.nextEnd);
+    }
+
+    // ---------- Favorit (localStorage kodegg:fav) ----------
+    const KEY = "kodegg:fav";
+    let favs = [];
+    try { favs = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch {}
+    const fset = new Set(favs);
+    for (const btn of document.querySelectorAll("[data-fav]")) {
+      const lab = btn.querySelector("[data-fav-label]");
+      const paint = (on) => {
+        btn.setAttribute("aria-pressed", String(on));
+        btn.querySelector("svg")?.setAttribute("fill", on ? "currentColor" : "none");
+        if (lab) lab.textContent = on ? lab.dataset.on : lab.dataset.off;
+      };
+      paint(fset.has(btn.dataset.fav));
+      btn.addEventListener("click", () => {
+        const fid = btn.dataset.fav;
+        if (fset.has(fid)) fset.delete(fid); else fset.add(fid);
+        localStorage.setItem(KEY, JSON.stringify([...fset]));
+        window.dispatchEvent(new Event("kodegg:fav"));
+        paint(fset.has(fid));
+      });
+    }
+
+    // ---------- Centang "sudah ditukar" + total hadiah yang belum diambil ----------
+    const DK = "kodegg:done";
+    let done = {};
+    try { done = JSON.parse(localStorage.getItem(DK) || "{}") || {}; } catch {}
+    const rows = Array.from(document.querySelectorAll("[data-done-key]"));
+    const cnt = $("[data-done-count]");
+    const sisa = $("[data-sisa]"), sisaT = $("[data-sisa-text]"), sisaN = $("[data-sisa-note]");
+    const RE = /^(.+?)\s*×\s*([\d.,]+)$/;
+    function refresh() {
+      let n = 0;
+      const tot = new Map();
+      let bebas = 0, bisa = 0;
+      for (const r of rows) {
+        const isDone = !!done[r.dataset.doneKey];
+        r.classList.toggle("kr-isdone", isDone);
+        const box = r.querySelector("[data-done-box]");
+        if (box) box.checked = isDone;
+        if (isDone) { n++; continue; }
+        const parts = (r.dataset.reward || "").split("·").map((p) => p.trim().match(RE));
+        if (!r.dataset.reward || !parts.every(Boolean)) { bebas++; continue; }
+        bisa++;
+        for (const m of parts) tot.set(m[1], (tot.get(m[1]) || 0) + Number(m[2].replace(/[.,]/g, "")));
+      }
+      if (cnt) {
+        cnt.textContent = `${n}/${cnt.dataset.total} ${id ? "sudah ditukar" : "redeemed"}`;
+        cnt.classList.toggle("all", n > 0 && n === Number(cnt.dataset.total));
+      }
+      if (!sisa) return;
+      // Tampil hanya bila ada hadiah yang bisa dijumlah (format "Item ×N" dari sumber).
+      if (!rows.length || (!bisa && n < rows.length)) { sisa.hidden = true; return; }
+      sisa.hidden = false;
+      const fmt = new Intl.NumberFormat(id ? "id-ID" : "en-GB");
+      sisaT.textContent = tot.size ? [...tot].map(([k, v]) => `${k} ×${fmt.format(v)}`).join(" · ") : (id ? "semua sudah kamu ambil" : "you've claimed them all");
+      sisaN.textContent = bebas
+        ? (id ? `+ ${bebas} kode yang hadiahnya ditulis bebas oleh sumber (tidak ikut dijumlah)` : `+ ${bebas} code(s) whose reward text isn't itemised by the source (not counted)`)
+        : (id ? "dijumlah dari hadiah tiap kode, apa adanya" : "summed from each code's reward, as listed");
+    }
+    document.addEventListener("change", (e) => {
+      const box = e.target.closest("[data-done-box]");
+      if (!box) return;
+      const key = box.closest("[data-done-key]")?.dataset.doneKey;
+      if (!key) return;
+      if (box.checked) done[key] = Date.now(); else delete done[key];
+      try { localStorage.setItem(DK, JSON.stringify(done)); } catch {}
+      refresh();
+    });
+    refresh();
+
+    // ---------- Tombol notif: buka menu lonceng di header ----------
+    const nb = $("[data-gp-notif]"), bell = $("[data-notify-btn]");
+    if (nb && bell) {
+      setTimeout(() => { if (bell.style.display !== "none") nb.hidden = false; }, 0);
+      nb.addEventListener("click", () => { window.scrollTo({ top: 0, behavior: "smooth" }); bell.click(); });
+    }
+  })();
+</script>

@@ -5,12 +5,13 @@
 // tampil di 2.600+ halaman, dan atribut style inline sudah 1/3 ukuran HTML kita.
 //
 // items: [{ name, href, icon, meta }]
-const { lang, title, items = [], accent = "var(--acc)" } = Astro.props;
+// side: versi daftar ringkas untuk sidebar (tampilan Konsol).
+const { lang, title, items = [], accent = "var(--acc)", side = false } = Astro.props;
 ---
 
 {
   items.length > 0 && (
-    <section class="rg" style={`--rg-acc:${accent}`}>
+    <section class:list={["rg", { "rg-side": side }]} style={`--rg-acc:${accent}`}>
       <h2 class="rg-h">{title}</h2>
       <ul class="rg-grid">
         {items.map((it) => (
@@ -30,14 +31,19 @@ const { lang, title, items = [], accent = "var(--acc)" } = Astro.props;
 }
 
 <style>
-  .rg { max-width: 1280px; margin: 0 auto; padding: 36px 28px 12px; }
-  .rg-h { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; color: var(--txt); margin: 0 0 16px; }
-  .rg-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
-  .rg-card { display: flex; align-items: center; gap: 11px; padding: 11px 13px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; text-decoration: none; transition: border-color .15s, transform .15s; }
-  .rg-card:hover { border-color: var(--rg-acc); transform: translateY(-1px); }
-  .rg-ic { width: 40px; height: 40px; flex: 0 0 40px; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, var(--surface2), var(--bg2)); border: 1px solid var(--line); }
-  .rg-ic img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .rg-tx { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
-  .rg-nm { font-size: 14px; font-weight: 700; color: var(--txt); line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .rg-mt { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--faint); }
+  .rg { max-width: 1440px; margin: 0 auto; padding: 24px 20px 12px; box-sizing: border-box; }
+  .rg-h { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #fff; margin: 0 0 12px; }
+  .rg-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px; }
+  .rg-card { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--line3); text-decoration: none; }
+  .rg-card:hover { border-color: var(--rg-acc); }
+  .rg-card:hover .rg-nm { color: var(--rg-acc); }
+  .rg-ic { width: 28px; height: 28px; flex: 0 0 28px; overflow: hidden; background: var(--surface2); }
+  .rg-ic img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 6px; }
+  .rg-tx { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .rg-nm { font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--txt); line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rg-mt { font-family: var(--mono); font-size: 10.5px; color: var(--faint); }
+  .rg-side { padding: 18px 20px; }
+  .rg-side .rg-h { font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin: 0 0 8px; }
+  .rg-side .rg-grid { grid-template-columns: 1fr; gap: 0; }
+  .rg-side .rg-card { border: 0; border-bottom: 1px solid #10141a; padding: 7px 0; }
 </style>

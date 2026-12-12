@@ -1,201 +1,929 @@
 ---
-// Isi halaman Kode Redeem. Dipakai kedua route bahasa (/id, /en).
+// Halaman Kode Redeem — tampilan "Konsol" (Des 2026). Dipakai kedua route
+// bahasa (/id, /en). Fitur lama dipertahankan semua: cari, filter game, urut,
+// "baru saja", deep-link ?game= & ?q=, paginasi, arsip ber-windowing (JSON),
+// salin dengan fallback, countdown, cara pakai. Baru: daftar game di samping,
+// chip filter (segera berakhir / batas server), panel detail kode, pintasan
+// keyboard (j/k/c/enter), dan strip "sejak kunjungan terakhir".
+import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
-import CodeCard from "./CodeCard.astro";
+import CodeRow from "./CodeRow.astro";
 import CountdownScript from "./CountdownScript.astro";
 import { t } from "../lib/i18n.mjs";
-import { langPaths } from "../lib/routes.mjs";
+import { langPaths, robloxHome } from "../lib/routes.mjs";
+import { iconUrl } from "../../../worker/src/games.mjs";
+import { archiveDeathDate } from "../lib/codes.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
+const id = lang === "id";
 
-const fmtNum = (n) => new Intl.NumberFormat(lang === "id" ? "id-ID" : "en-GB").format(n);
-const fmtArchDate = (iso) =>
-  new Date(iso).toLocaleDateString(lang === "id" ? "id-ID" : "en-GB", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "Asia/Jakarta",
-  });
-const PAGE = 8; // kartu per halaman (pagination)
-const ARCH_PAGE = 24; // kartu arsip per halaman (pagination)
-const ARCH_RENDER = 1300; // batas kartu arsip yang dirender ke DOM (SSG), sisanya via count
+const fmtNum = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
+const fmtDate = (iso) =>
+  new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
+const PAGE = 20; // baris per halaman
+const ARCH_PAGE = 20; // baris arsip per halaman
+
+// Daftar game di samping: dari kode yang BENAR-BENAR aktif, urut jumlah kode.
+const perGame = new Map();
+for (const c of data.active) {
+  if (!c.game) continue;
+  const g = perGame.get(c.game) ?? { id: c.game, name: c.name, icon: c.icon, n: 0 };
+  g.n++;
+  perGame.set(c.game, g);
+}
+const sideGames = [...perGame.values()].sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+
+const now = Date.now();
+const nNew = data.active.filter((c) => c.isNew).length;
+const nSoon = data.active.filter((c) => {
+  const e = c.endsAt ? Date.parse(c.endsAt) : NaN;
+  return !c.perm && Number.isFinite(e) && e > now && e - now < 7 * 86400e3;
+}).length;
+const nRegion = data.active.filter((c) => c.regions?.length).length;
+
+// Arsip: tanggal mati hanya ditampilkan bila kita benar-benar menyaksikannya.
+// Kode yang SUDAH mati saat pertama kali kami lihat (mis. impor riwayat dari
+// sumber tanpa tanggal kedaluwarsa) → tanggalnya = waktu impor, bukan tanggal
+// mati → tampil "tak diketahui", jangan mengarang.
+const deathDate = (c) => {
+  const d = archiveDeathDate(c);
+  return d ? fmtDate(d) : "";
+};
+const archIcons = Object.fromEntries([...new Set(data.archive.map((c) => c.game).filter(Boolean))].map((g) => [g, iconUrl(g)]));
+const archJson = JSON.stringify({
+  icons: archIcons,
+  rows: data.archive.map((c) => ({ n: c.name, g: c.game ?? "", k: c.code ?? "", x: deathDate(c), s: c.search })),
+});
+
+const L = {
+  stream: id ? "Stream kode" : "Code stream",
+  all: id ? "Semua" : "All",
+  new: id ? "Baru" : "New",
+  soon: id ? "Segera berakhir" : "Ending soon",
+  region: id ? "Batas server" : "Server-locked",
+  arch: id ? "Arsip" : "Archive",
+  since: id ? "Sejak kunjunganmu" : "Since your visit",
+  yours: id ? "Game kamu" : "Your games",
+  allGames: id ? "Semua game · kode aktif" : "All games · active codes",
+  colGame: "GAME",
+  colCode: id ? "KODE" : "CODE",
+  colRew: id ? "HADIAH" : "REWARD",
+  colSt: "STATUS",
+  sort: id ? "urut" : "sort",
+  picked: id ? "DIPILIH" : "SELECTED",
+  copyCode: id ? "SALIN KODE" : "COPY CODE",
+  redeemWeb: id ? "TUKAR DI WEB ↗" : "REDEEM ON WEB ↗",
+  gamePage: id ? "HALAMAN GAME →" : "GAME PAGE →",
+  endsIn: id ? "BERAKHIR DALAM" : "ENDS IN",
+  inGame: id ? "kode aktif di game ini" : "active codes in this game",
+  keys: id ? "j / k pindah baris · c salin · enter buka game · / cari" : "j / k move · c copy · enter open game · / search",
+  archDead: id ? "mati" : "died",
+  archUnknown: id ? "tgl mati tak diketahui" : "death date unknown",
+};
 ---
 
 <Header lang={lang} active="codes" paths={langPaths("codes")} />
 
-<main id="main">
-  <!-- PAGE HEADER -->
-  <section style="max-width:1280px; margin:0 auto; padding:36px 28px 8px;">
-    <div style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.16em; color:var(--acc); margin-bottom:14px;">
-      <span class="gg-pulse" style="width:7px; height:7px; border-radius:50%; background:var(--ok); animation:glowPulse 1.8s infinite;"></span>
-      {tr("page.live")}
+<main id="main" class="kp">
+  <section class="kp-top">
+    <div>
+      <div class="kp-live"><span class="kp-dot" aria-hidden="true"></span>{tr("page.live")}</div>
+      <h1>{tr("page.title")}</h1>
+      <p>{tr("page.desc")}</p>
     </div>
-    <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(28px,4.5vw,44px); line-height:1.02; letter-spacing:-0.03em; color:#fff; margin:0 0 14px;">
-      {tr("page.title")}
-    </h1>
-    <p style="font-size:16.5px; line-height:1.55; color:var(--muted); margin:0 0 24px;">
-      {tr("page.desc")}
-    </p>
-    <div style="display:flex; flex-wrap:wrap; gap:22px; margin-bottom:6px;">
-      <div style="display:flex; align-items:baseline; gap:8px;">
-        <span style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; color:var(--acc);">{fmtNum(data.counts.active)}</span>
-        <span style="font-family:'Space Mono',monospace; font-size:11px; color:var(--faint); text-transform:uppercase; letter-spacing:0.06em;">{tr("stat.active")}</span>
-      </div>
-      <div style="display:flex; align-items:baseline; gap:8px;">
-        <span style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; color:var(--txt);">{fmtNum(data.games.length)}</span>
-        <span style="font-family:'Space Mono',monospace; font-size:11px; color:var(--faint); text-transform:uppercase; letter-spacing:0.06em;">{tr("stat.games")}</span>
-      </div>
-      <div style="display:flex; align-items:baseline; gap:8px;">
-        <span style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:22px; color:var(--txt);">{fmtNum(data.counts.archived)}</span>
-        <span style="font-family:'Space Mono',monospace; font-size:11px; color:var(--faint); text-transform:uppercase; letter-spacing:0.06em;">{tr("stat.archived")}</span>
-      </div>
+    <div class="kp-stats">
+      <span><b class="acc">{fmtNum(data.counts.active)}</b> {tr("stat.active")}</span>
+      <span><b>{fmtNum(data.games.length)}</b> {tr("stat.games")}</span>
+      <span><b>{fmtNum(data.counts.archived)}</b> {tr("stat.archived")}</span>
     </div>
   </section>
 
-  <!-- CONTROLS -->
-  <section style="max-width:1280px; margin:0 auto; padding:20px 28px 4px;">
-    <div class="gg-controls" style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
-      <div style="position:relative; flex:1; min-width:240px;">
-        <span aria-hidden="true" style="position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--faint); pointer-events:none;">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>
-        </span>
-        <input
-          class="gg-ac-input"
-          data-search-input
-          type="search"
-          autocomplete="off"
-          aria-label={tr("ctl.search")}
-          placeholder={tr("ctl.search")}
-          style="width:100%; box-sizing:border-box; font-family:'Satoshi',sans-serif; font-size:14.5px; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 14px 13px 40px; outline:none;"
-        />
+  <!-- Strip "sejak kunjungan terakhir" — diisi skrip dari localStorage. -->
+  <div class="kp-since" data-since hidden>
+    <b data-since-title></b>
+    <span class="kp-since-meta" data-since-meta></span>
+    <span class="kp-since-chips" data-since-chips></span>
+    <span class="kp-fill"></span>
+    <button type="button" class="kp-btn-acc" data-since-show>{id ? "TAMPILKAN YANG BARU" : "SHOW NEW ONES"}</button>
+    <button type="button" class="kp-link" data-since-dismiss>{id ? "tandai sudah dilihat" : "mark as seen"}</button>
+  </div>
+
+  <div class="kp-body">
+    <aside class="kp-side" aria-label={id ? "Pilih game" : "Pick a game"}>
+      <div class="kp-vert">
+        <span class="on">MOBILE {sideGames.length}</span>
+        <a href={robloxHome(lang)}>ROBLOX</a>
       </div>
-      <select class="gg-sel" data-game-select aria-label={tr("ctl.allGames")} style="font-family:'Satoshi',sans-serif; font-size:14px; font-weight:600; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 38px 13px 14px; cursor:pointer; outline:none; min-width:180px;">
-        <option value="all">{tr("ctl.allGames")}</option>
-        {data.games.map((g) => <option value={g.id}>{g.name}</option>)}
-      </select>
-      <select class="gg-sel" data-sort-select aria-label={tr("ctl.sortNew")} style="font-family:'Satoshi',sans-serif; font-size:14px; font-weight:600; color:var(--txt); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 38px 13px 14px; cursor:pointer; outline:none; min-width:168px;">
-        <option value="new">{tr("ctl.sortNew")}</option>
-        <option value="az">{tr("ctl.sortAZ")}</option>
-      </select>
-      <button data-new-toggle type="button" aria-pressed="false"
-        style="cursor:pointer; font-family:'Space Mono',monospace; font-size:12.5px; font-weight:700; color:var(--muted); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:13px 16px; display:inline-flex; align-items:center; gap:7px; white-space:nowrap; transition:all .15s;">
-        <span data-new-dot style="width:6px; height:6px; border-radius:50%; background:var(--faint); display:inline-block;"></span>
-        {lang === "id" ? "Baru saja" : "New only"}
+      <div data-fav-wrap hidden>
+        <span class="kp-lbl">{L.yours}</span>
+        <div data-fav-list></div>
+      </div>
+      <span class="kp-lbl">{L.allGames}</span>
+      <button type="button" class="kp-g on" data-game-btn="all">
+        <span class="kp-g-ic"></span><span class="kp-g-n">{tr("ctl.allGames")}</span><span class="kp-g-c">{data.active.length}</span>
       </button>
-    </div>
-    <div style="margin-top:14px; font-family:'Space Mono',monospace; font-size:12px; color:var(--faint);">
-      <span data-count>{data.active.length}</span> {tr("ctl.shown")}
-    </div>
-  </section>
+      {
+        sideGames.map((g) => (
+          <button type="button" class="kp-g" data-game-btn={g.id}>
+            <span class="kp-g-ic">{g.icon && <img src={g.icon} alt="" width="18" height="18" loading="lazy" decoding="async" />}</span>
+            <span class="kp-g-n">{g.name}</span>
+            <span class="kp-g-c">{g.n}</span>
+          </button>
+        ))
+      }
+    </aside>
 
-  <!-- ACTIVE GRID -->
-  <section style="max-width:1280px; margin:0 auto; padding:12px 28px 8px;">
-    <div data-code-grid style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:18px;">
-      {data.active.map((card) => <CodeCard card={card} lang={lang} />)}
-    </div>
-    <p data-empty style="display:none; text-align:center; color:var(--muted); font-size:15px; padding:40px 0;">
-      {tr("ctl.empty")}
-    </p>
-    <nav data-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:30px;"></nav>
-  </section>
-
-  <!-- ARCHIVE -->
-  <section style="max-width:1280px; margin:0 auto; padding:40px 28px 8px;">
-    <details>
-      <summary style="display:flex; align-items:center; gap:12px; padding:18px 20px; background:var(--surface); border:1px solid var(--line); border-radius:16px;">
-        <div style="flex:1;">
-          <div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; color:var(--txt);">{tr("arch.title")}</div>
-          <div style="font-size:13px; color:var(--muted); margin-top:3px;">{tr("arch.desc")}</div>
+    <section class="kp-main" aria-label={L.stream}>
+      <div class="kp-ctl">
+        <h2>{L.stream}</h2>
+        <div class="kp-chips" role="group" aria-label="Filter">
+          <button type="button" class="kp-chip on" data-mode="all" aria-pressed="true">{L.all}</button>
+          <button type="button" class="kp-chip" data-mode="new" aria-pressed="false" data-new-toggle>{L.new} · {nNew}</button>
+          {nSoon > 0 && <button type="button" class="kp-chip kp-chip-warn" data-mode="soon" aria-pressed="false">{L.soon} · {nSoon}</button>}
+          {nRegion > 0 && <button type="button" class="kp-chip" data-mode="region" aria-pressed="false">{L.region} · {nRegion}</button>}
+          <button type="button" class="kp-chip" data-mode="since" aria-pressed="false" data-since-chip hidden>{L.since}</button>
+          <a class="kp-chip kp-chip-mute" href="#arsip">{L.arch} · {fmtNum(data.counts.archived)}</a>
         </div>
-        <span style="font-family:'Space Mono',monospace; font-size:12px; color:var(--faint);">{fmtNum(data.archive.length)} {tr("arch.count")}</span>
-        <svg class="gg-arch-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="2.4" stroke-linecap="round" style="transition:transform .2s;"><path d="M6 9l6 6 6-6"></path></svg>
-      </summary>
+      </div>
+      <div class="kp-ctl2">
+        <label class="kp-search">
+          <span aria-hidden="true">›</span>
+          <input data-search-input type="search" autocomplete="off" aria-label={tr("ctl.search")} placeholder={tr("ctl.search")} />
+        </label>
+        <select class="kp-sel kp-sel-game" data-game-select aria-label={tr("ctl.allGames")}>
+          <option value="all">{tr("ctl.allGames")}</option>
+          {data.games.map((g) => <option value={g.id}>{g.name}</option>)}
+        </select>
+        <label class="kp-sort">
+          <span>{L.sort}:</span>
+          <select class="kp-sel" data-sort-select aria-label={tr("ctl.sortNew")}>
+            <option value="new">{tr("ctl.sortNew")}</option>
+            <option value="az">{tr("ctl.sortAZ")}</option>
+          </select>
+        </label>
+        <span class="kp-count"><span data-count>{data.active.length}</span> {tr("ctl.shown")}</span>
+      </div>
 
-      <div style="padding-top:16px;">
+      <div class="kr-head" aria-hidden="true"><span>{L.colGame}</span><span>{L.colCode}</span><span>{L.colRew}</span><span>{L.colSt}</span><span></span></div>
+      <div data-code-grid>
+        {data.active.map((card) => <CodeRow card={card} lang={lang} />)}
+      </div>
+      <p data-empty class="kp-empty" style="display:none;">{tr("ctl.empty")}</p>
+      <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
+      <AdSlot kind="inline" lang={lang} />
+
+      <section id="arsip" class="kp-arch">
+        <div class="kp-arch-h">
+          <h2>{tr("arch.title")}</h2>
+          <span>{fmtNum(data.archive.length)} {tr("arch.count")} · {id ? "disimpan, tidak dihapus" : "kept, never deleted"}</span>
+        </div>
+        <p class="kp-arch-desc">{tr("arch.desc")}</p>
         {
           data.archive.length === 0 ? (
-            <div style="text-align:center; padding:30px 0; color:var(--faint);">
-              <div style="font-weight:700; color:var(--muted); margin-bottom:4px;">{tr("arch.emptyTitle")}</div>
-              <div style="font-size:13px;">{tr("arch.emptyDesc")}</div>
+            <div class="kp-empty">
+              <b>{tr("arch.emptyTitle")}</b>
+              <div>{tr("arch.emptyDesc")}</div>
             </div>
           ) : (
             <>
-              {/* WINDOWING: data arsip diembed sebagai JSON (bukan ~1300 kartu di
-                  DOM). Kartu halaman aktif (ARCH_PAGE) dirender client-side saat
-                  arsip dibuka/difilter → DOM ringan meski arsip ribuan. */}
-              <div data-arch-grid style="display:grid; grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr)); gap:12px;"></div>
-              <script
-                type="application/json"
-                data-arch-data
-                set:html={JSON.stringify(
-                  data.archive.map((c) => ({ n: c.name, g: c.game ?? "", k: c.code ?? "", d: c.date ? fmtArchDate(c.date) : "", s: c.search })),
-                )}
-              />
-              <div data-arch-empty style="display:none; text-align:center; padding:24px 0; color:var(--faint); font-size:13px;">{tr("arch.noMatch")}</div>
-              <nav data-arch-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:22px;"></nav>
+              {/* WINDOWING: data arsip diembed sebagai JSON; baris halaman aktif
+                  dirender client-side → DOM ringan meski arsip ribuan. */}
+              <div data-arch-grid></div>
+              <script type="application/json" data-arch-data set:html={archJson} />
+              <div data-arch-empty class="kp-empty" style="display:none;">{tr("arch.noMatch")}</div>
+              <nav data-arch-pager class="kp-pager" aria-label="Pagination"></nav>
             </>
           )
         }
-      </div>
-    </details>
-  </section>
+      </section>
 
-  <!-- HOW TO -->
-  <section style="max-width:1280px; margin:0 auto; padding:44px 28px 8px;">
-    <h2 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:24px; color:var(--txt); margin:0 0 16px;">{tr("how.title")}</h2>
-    <ol style="margin:0; padding-left:20px; color:var(--muted); font-size:14.5px; line-height:1.9;">
-      <li>{tr("how.step1")}</li>
-      <li>{tr("how.step2")}</li>
-      <li>{tr("how.step3")}</li>
-    </ol>
-    <p style="margin:14px 0 0; font-size:13px; color:var(--faint); line-height:1.6;">{tr("how.note")}</p>
-  </section>
+      <section class="kp-how">
+        <h2>{tr("how.title")}</h2>
+        <ol>
+          <li>{tr("how.step1")}</li>
+          <li>{tr("how.step2")}</li>
+          <li>{tr("how.step3")}</li>
+        </ol>
+        <p>{tr("how.note")}</p>
+      </section>
+      <p class="kp-keys">{L.keys}</p>
+    </section>
+
+    <aside class="kp-panel" data-panel aria-live="polite">
+      <span class="kp-lbl">{L.picked}</span>
+      <div class="kp-p-game"><span class="kp-g-ic" data-p-icon></span><a data-p-game href="#"></a></div>
+      <code class="kp-p-code" data-p-code></code>
+      <code class="kp-p-alt" data-p-alt hidden></code>
+      <p class="kp-p-rew" data-p-rew></p>
+      <div class="kp-p-btns">
+        <button type="button" class="kp-btn-acc" data-copy="" data-p-copy data-label={L.copyCode} data-done={tr("card.copied")}>{L.copyCode}</button>
+        <a class="kp-btn" data-p-redeem href="#" target="_blank" rel="noopener nofollow" hidden>{L.redeemWeb}</a>
+        <a class="kp-btn" data-p-claim href="#" target="_blank" rel="noopener nofollow" hidden>{tr("card.claim")} ↗</a>
+      </div>
+      <div class="kp-p-cd" data-p-cdwrap hidden>
+        <span class="kp-lbl kp-warn">{L.endsIn}</span>
+        <b data-deadline="" data-p-cd data-ended={id ? "Berakhir" : "Ended"}></b>
+      </div>
+      <span class="kp-p-when" data-p-when></span>
+      <span class="kp-p-stat"><b data-p-n></b> {L.inGame}</span>
+      <a class="kp-btn" data-p-href href="#">{L.gamePage}</a>
+      <AdSlot kind="side" lang={lang} class="kg-ad-flush" />
+    </aside>
+  </div>
 </main>
 
 <Footer lang={lang} updatedAt={data.updatedAt} />
 <CountdownScript lang={lang} />
 
-<script is:inline define:vars={{ PAGE, ARCH_PAGE, L_EXPIRED: tr("card.expired") }}>
-  // Filter/sort/copy/muat-lebih. Menggantikan kelas Component dari support.js.
-  // Dijalankan atas markup yang sudah dirender server — progressive enhancement:
-  // tanpa JS, seluruh kartu tetap tampil dan bisa dibaca.
+<style is:global>
+  .kp {
+    font-family: var(--mono);
+  }
+  .kp-top {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 22px 20px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 14px 30px;
+    border-bottom: 1px solid var(--line);
+    box-sizing: border-box;
+  }
+  .kp-top > div:first-child {
+    flex: 1 1 520px;
+  }
+  .kp-live {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--acc);
+  }
+  .kp-top h1 {
+    margin: 8px 0 6px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: clamp(24px, 3.2vw, 32px);
+    color: #fff;
+    letter-spacing: -0.02em;
+  }
+  .kp-top p {
+    margin: 0;
+    max-width: 760px;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .kp-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    font-size: 11.5px;
+    color: var(--faint);
+    text-transform: uppercase;
+  }
+  .kp-stats b {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 20px;
+    color: #fff;
+    margin-right: 4px;
+  }
+  .kp-stats b.acc {
+    color: var(--acc);
+  }
+  .kp-since {
+    max-width: 1440px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--line);
+    border-left: 3px solid var(--acc);
+    background: rgba(203, 255, 70, 0.05);
+  }
+  .kp-since[hidden] {
+    display: none;
+  }
+  .kp-since b {
+    font-size: 12.5px;
+    color: #fff;
+  }
+  .kp-since-meta {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .kp-since-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .kp-since-chips span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 8px;
+    border: 1px solid var(--line3);
+    font-size: 11px;
+  }
+  .kp-since-chips span.fav {
+    border-color: rgba(203, 255, 70, 0.5);
+  }
+  .kp-since-chips img {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+  }
+  .kp-since-chips b {
+    color: var(--acc);
+    font-size: 11px;
+  }
+  .kp-fill {
+    flex: 1;
+  }
+  .kp-btn-acc,
+  .kp-btn {
+    cursor: pointer;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 8px 12px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .kp-btn-acc {
+    background: var(--acc);
+    color: var(--ink);
+    border: 1px solid var(--acc);
+  }
+  .kp-btn-acc.kr-done {
+    background: var(--ok);
+    border-color: var(--ok);
+  }
+  .kp-btn {
+    background: transparent;
+    color: var(--txt);
+    border: 1px solid var(--line2);
+  }
+  .kp-btn:hover {
+    border-color: var(--acc);
+    color: var(--acc);
+  }
+  .kp-btn[hidden],
+  .kp-btn-acc[hidden] {
+    display: none;
+  }
+  .kp-link {
+    cursor: pointer;
+    background: none;
+    border: 0;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .kp-link:hover {
+    color: var(--txt);
+  }
+  .kp-body {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr) 320px;
+    align-items: start;
+  }
+  .kp-side {
+    position: sticky;
+    top: 57px;
+    max-height: calc(100vh - 57px);
+    overflow-y: auto;
+    border-right: 1px solid var(--line);
+    padding: 14px 0 20px;
+    box-sizing: border-box;
+  }
+  .kp-vert {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 14px 12px;
+    border: 1px solid var(--line3);
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .kp-vert > * {
+    text-align: center;
+    padding: 7px 0;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .kp-vert .on {
+    background: var(--surface2);
+    color: var(--acc);
+  }
+  .kp-vert a:hover {
+    color: var(--rbx);
+  }
+  .kp-lbl {
+    display: block;
+    padding: 8px 16px 4px;
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    color: var(--faint);
+    text-transform: uppercase;
+  }
+  .kp-g {
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 6px 16px;
+    background: none;
+    border: 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+    text-align: left;
+  }
+  .kp-g:hover {
+    color: var(--txt);
+    background: #0a0d11;
+  }
+  .kp-g.on {
+    color: var(--acc);
+    background: var(--surface2);
+  }
+  .kp-g-ic {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    overflow: hidden;
+  }
+  .kp-g-ic img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 4px;
+  }
+  .kp-g-n {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .kp-g-c {
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .kp-main {
+    min-width: 0;
+  }
+  .kp-ctl {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 14px 20px 10px;
+  }
+  .kp-ctl h2 {
+    margin: 0 6px 0 0;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+  }
+  .kp-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .kp-ctl2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 0 20px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .kp-search {
+    flex: 1 1 260px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    height: 34px;
+    padding: 0 11px;
+    border: 1px solid var(--line3);
+    background: var(--surface);
+  }
+  .kp-search:focus-within {
+    border-color: var(--acc);
+  }
+  .kp-search span {
+    color: var(--acc);
+  }
+  .kp-search input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: 0;
+    outline: none;
+    color: var(--txt);
+    font-family: var(--mono);
+    font-size: 12.5px;
+  }
+  .kp-search input::placeholder {
+    color: var(--faint);
+  }
+  .kp-sel {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--txt);
+    background: var(--surface);
+    border: 1px solid var(--line3);
+    padding: 7px 8px;
+    outline: none;
+    cursor: pointer;
+  }
+  .kp-sel-game {
+    display: none;
+  }
+  .kp-sort {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--faint);
+  }
+  .kp-count {
+    font-size: 11.5px;
+    color: var(--faint);
+  }
+  .kp-empty {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    padding: 34px 20px;
+  }
+  .kp-arch {
+    border-top: 1px solid var(--line);
+    margin-top: 6px;
+    scroll-margin-top: 70px;
+  }
+  .kp-arch-h {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 12px;
+    padding: 18px 20px 4px;
+  }
+  .kp-arch-h h2 {
+    margin: 0;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+    color: #fff;
+  }
+  .kp-arch-h span {
+    font-size: 11.5px;
+    color: var(--faint);
+  }
+  .kp-arch-desc {
+    margin: 0;
+    padding: 0 20px 10px;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+  }
+  .ka {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr) 190px;
+    gap: 12px;
+    align-items: center;
+    padding: 8px 20px;
+    border-bottom: 1px solid #10141a;
+    font-size: 12.5px;
+  }
+  .ka-g {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    color: var(--muted);
+  }
+  .ka-g img {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    opacity: 0.7;
+    flex: none;
+  }
+  .ka-g span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ka code {
+    font-family: var(--mono);
+    color: var(--muted);
+    text-decoration: line-through;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .ka-x {
+    font-size: 10.5px;
+    color: var(--danger);
+    text-align: right;
+  }
+  .ka-x.unk {
+    color: var(--faint);
+  }
+  .kp-how {
+    padding: 20px;
+    border-top: 1px solid var(--line);
+  }
+  .kp-how h2 {
+    margin: 0 0 10px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+    color: #fff;
+  }
+  .kp-how ol {
+    margin: 0;
+    padding-left: 20px;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted);
+  }
+  .kp-how p {
+    margin: 10px 0 0;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--faint);
+  }
+  .kp-keys {
+    margin: 0;
+    padding: 12px 20px 4px;
+    font-size: 11px;
+    color: #4b5563;
+  }
+  .kp-panel {
+    position: sticky;
+    top: 57px;
+    border-left: 1px solid var(--line);
+    background: var(--bg2);
+    min-height: calc(100vh - 57px);
+    padding: 14px 18px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .kp-panel .kp-lbl {
+    padding: 0;
+  }
+  .kp-p-game {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .kp-p-game a {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: #fff;
+    text-decoration: none;
+  }
+  .kp-p-game a:hover {
+    color: var(--acc);
+  }
+  .kp-p-code {
+    display: block;
+    padding: 14px 12px;
+    border: 1px dashed var(--line2);
+    background: var(--bg);
+    font-family: var(--mono);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--acc);
+    text-align: center;
+    letter-spacing: 0.04em;
+    word-break: break-all;
+  }
+  .kp-p-alt {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .kp-p-alt[hidden] {
+    display: none;
+  }
+  .kp-p-rew {
+    margin: 0;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--txt);
+  }
+  .kp-p-btns {
+    display: flex;
+    gap: 8px;
+  }
+  .kp-p-btns > * {
+    flex: 1;
+  }
+  .kp-p-cd[hidden] {
+    display: none;
+  }
+  .kp-p-cd {
+    border: 1px solid rgba(255, 177, 60, 0.45);
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .kp-p-cd b {
+    font-size: 18px;
+    color: var(--warn);
+  }
+  .kp-warn {
+    color: var(--warn) !important;
+  }
+  .kp-p-when,
+  .kp-p-stat {
+    font-size: 11.5px;
+    color: var(--faint);
+  }
+  .kp-p-stat b {
+    color: var(--txt);
+  }
+
+  @media (max-width: 1250px) {
+    .kp-body {
+      grid-template-columns: 220px minmax(0, 1fr);
+    }
+    .kp-panel {
+      display: none;
+    }
+  }
+  @media (max-width: 900px) {
+    .kp-body {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .kp-side {
+      display: none;
+    }
+    .kp-sel-game {
+      display: block;
+    }
+    .kp-keys {
+      display: none;
+    }
+  }
+  @media (max-width: 760px) {
+    .ka {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: "g x" "c c";
+      padding: 9px 14px;
+    }
+    .ka-g {
+      grid-area: g;
+    }
+    .ka code {
+      grid-area: c;
+    }
+    .ka-x {
+      grid-area: x;
+    }
+    .kp-top,
+    .kp-ctl,
+    .kp-ctl2,
+    .kp-arch-h,
+    .kp-arch-desc,
+    .kp-how {
+      padding-left: 14px;
+      padding-right: 14px;
+    }
+    .kp-chips {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      max-width: 100%;
+      scrollbar-width: none;
+    }
+    .kp-chip {
+      flex: none;
+    }
+    .kp-since {
+      padding: 10px 14px;
+    }
+    /* HP: strip ringkas — rincian per game cukup di desktop. */
+    .kp-since-chips,
+    .kp-fill {
+      display: none;
+    }
+    .kp-since .kp-btn-acc {
+      padding: 6px 10px;
+      font-size: 11px;
+    }
+    .kr.kr-sel {
+      background: transparent;
+      box-shadow: none;
+    }
+  }
+</style>
+
+<script is:inline define:vars={{ PAGE, ARCH_PAGE, LANG: lang, L }}>
   (function () {
     const grid = document.querySelector("[data-code-grid]");
     if (!grid) return;
-    const cards = Array.from(grid.querySelectorAll("[data-code-card]"));
-    const searchEl = document.querySelector("[data-search-input]");
-    const gameEl = document.querySelector("[data-game-select]");
-    const sortEl = document.querySelector("[data-sort-select]");
-    const countEl = document.querySelector("[data-count]");
-    const emptyEl = document.querySelector("[data-empty]");
-    const pager = document.querySelector("[data-pager]");
+    const id = LANG === "id";
+    const rows = Array.from(grid.querySelectorAll("[data-code-card]"));
+    const $ = (s) => document.querySelector(s);
+    const searchEl = $("[data-search-input]");
+    const gameEl = $("[data-game-select]");
+    const sortEl = $("[data-sort-select]");
+    const countEl = $("[data-count]");
+    const emptyEl = $("[data-empty]");
+    const pager = $("[data-pager]");
+    const modeBtns = Array.from(document.querySelectorAll("[data-mode]"));
+    const escH = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
-    // Arsip: kartu kadaluarsa yang ikut kefilter game + search yang sama, jadi
-    // arsip berlaku sebagai database per-game (bukan daftar statis 60 kode).
-    const archGrid = document.querySelector("[data-arch-grid]");
-    // Windowing: data arsip dari JSON embed; kartu dirender per-halaman on-demand.
-    let archData = [];
-    try { archData = JSON.parse(document.querySelector("[data-arch-data]")?.textContent || "[]"); } catch {}
-    const escH = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    function archCard(c) {
-      return `<div style="background:var(--bg2); border:1px solid var(--line); border-radius:12px; padding:14px 16px; opacity:0.72;">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
-          <span style="font-size:13px; font-weight:700; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escH(c.n)}</span>
-          <span style="font-family:'Space Mono',monospace; font-size:10px; font-weight:700; color:var(--danger); background:rgba(255,92,119,0.12); border:1px solid rgba(255,92,119,0.28); padding:3px 7px; border-radius:6px; flex:0 0 auto;">${escH(L_EXPIRED)}</span>
-        </div>
-        ${c.k ? `<code style="display:block; margin-top:9px; font-family:'Space Mono',monospace; font-size:12.5px; color:var(--faint); text-decoration:line-through;">${escH(c.k)}</code>` : ""}
-        ${c.d ? `<div style="margin-top:7px; font-family:'Space Mono',monospace; font-size:10px; color:var(--faint);">${escH(c.d)}</div>` : ""}
-      </div>`;
+    const state = { q: "", game: "all", sort: "new", mode: "all", page: 1, archPage: 1, since: 0 };
+
+    // ---------- Sejak kunjungan terakhir ----------
+    // Basis per sesi: kunjungan pertama di sesi ini mengambil waktu kunjungan
+    // sebelumnya dari localStorage lalu mencatat "sekarang". Halaman lain di sesi
+    // yang sama memakai basis yang sama, jadi stripnya tak hilang saat pindah halaman.
+    const LV = "kodegg:lastVisit", SB = "kodegg:visitBase";
+    let base = 0;
+    try {
+      const s = sessionStorage.getItem(SB);
+      if (s !== null) base = Number(s) || 0;
+      else {
+        base = Number(localStorage.getItem(LV)) || 0;
+        sessionStorage.setItem(SB, String(base));
+      }
+      localStorage.setItem(LV, String(Date.now()));
+    } catch {}
+    let favs = [];
+    try { favs = JSON.parse(localStorage.getItem("kodegg:fav") || "[]"); } catch {}
+    const favSet = new Set(favs);
+    const sinceRows = base ? rows.filter((r) => Number(r.dataset.seen || 0) > base) : [];
+    const strip = $("[data-since]");
+    const sinceChip = $("[data-since-chip]");
+    if (sinceRows.length && strip) {
+      state.since = base;
+      const per = new Map();
+      for (const r of sinceRows) {
+        const g = r.dataset.game;
+        const e = per.get(g) || { n: 0, name: r.dataset.name, icon: r.dataset.icon };
+        e.n++;
+        per.set(g, e);
+      }
+      const list = [...per.entries()].sort((a, b) => favSet.has(b[0]) - favSet.has(a[0]) || b[1].n - a[1].n);
+      const nFav = list.filter(([g]) => favSet.has(g)).reduce((s, [, e]) => s + e.n, 0);
+      // Jam diformat ke zona pengunjung oleh kgTime (Base.astro) setelah halaman siap.
+      const bd = new Date(base);
+      $("[data-since-title]").textContent = id ? `${sinceRows.length} kode baru sejak kunjunganmu terakhir` : `${sinceRows.length} new codes since your last visit`;
+      $("[data-since-meta]").innerHTML =
+        `<span data-kg-t="dt" data-a="${bd.toISOString()}">${escH(bd.toLocaleString())}</span>` +
+        escH(favSet.size ? (id ? ` · ${nFav} dari game favoritmu` : ` · ${nFav} from your games`) : "");
+      window.kgTime?.apply(strip);
+      $("[data-since-chips]").innerHTML = list
+        .slice(0, 8)
+        .map(([g, e]) => `<span class="${favSet.has(g) ? "fav" : ""}">${e.icon ? `<img src="${escH(e.icon)}" alt="">` : ""}${escH(e.name)} <b>+${e.n}</b>${favSet.has(g) ? " ★" : ""}</span>`)
+        .join("");
+      strip.hidden = false;
+      if (sinceChip) { sinceChip.hidden = false; sinceChip.textContent = `${L.since} · ${sinceRows.length}`; }
+      $("[data-since-show]")?.addEventListener("click", () => setMode("since"));
+      $("[data-since-dismiss]")?.addEventListener("click", () => {
+        strip.hidden = true;
+        try { sessionStorage.setItem(SB, String(Date.now())); } catch {}
+        if (sinceChip) sinceChip.hidden = true;
+        if (state.mode === "since") setMode("all");
+      });
     }
-    const archEmptyEl = document.querySelector("[data-arch-empty]");
-    const archPager = document.querySelector("[data-arch-pager]");
 
-    const state = { q: "", game: "all", sort: "new", page: 1, archPage: 1, newOnly: false };
-    const newToggle = document.querySelector("[data-new-toggle]");
-    const newDot = document.querySelector("[data-new-dot]");
+    // ---------- Game kamu (favorit) di samping ----------
+    const favWrap = $("[data-fav-wrap]"), favList = $("[data-fav-list]");
+    if (favWrap && favList) {
+      const mine = Array.from(document.querySelectorAll(".kp-side > [data-game-btn]")).filter((b) => favSet.has(b.dataset.gameBtn));
+      if (mine.length) {
+        for (const b of mine) favList.appendChild(b.cloneNode(true));
+        favWrap.hidden = false;
+      }
+    }
+    const allGameBtns = () => Array.from(document.querySelectorAll("[data-game-btn]"));
 
+    // ---------- Paginasi ----------
     function pageList(cur, total) {
       const want = new Set([1, total, cur, cur - 1, cur + 1]);
       const arr = [...want].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
@@ -204,155 +932,170 @@ const ARCH_RENDER = 1300; // batas kartu arsip yang dirender ke DOM (SSG), sisan
       for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
       return out;
     }
-    function pbtn(label, opts) {
-      const el = document.createElement("button");
-      el.type = "button";
-      el.textContent = label;
-      el.disabled = !!opts.disabled;
-      el.style.cssText =
-        "cursor:pointer; font-family:'Space Mono',monospace; font-size:13px; font-weight:700; min-width:38px; height:38px; padding:0 11px; border-radius:10px; border:1px solid " +
-        (opts.active ? "var(--acc)" : "var(--line2)") + "; background:" + (opts.active ? "var(--acc)" : "var(--surface)") +
-        "; color:" + (opts.active ? "var(--ink)" : opts.disabled ? "var(--faint)" : "var(--txt)") + (opts.disabled ? "; opacity:0.5; cursor:default" : "") + ";";
-      if (opts.onClick && !opts.disabled) el.addEventListener("click", opts.onClick);
-      return el;
-    }
-    function renderPager(total) {
-      if (!pager) return;
-      pager.innerHTML = "";
+    function renderPager(el, cur, total, go) {
+      if (!el) return;
+      el.innerHTML = "";
       if (total <= 1) return;
-      const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
-      pager.appendChild(pbtn("‹", { disabled: state.page === 1, onClick: () => go(state.page - 1) }));
-      for (const n of pageList(state.page, total)) {
-        if (n === "…") {
-          const d = document.createElement("span");
-          d.textContent = "…";
-          d.style.cssText = "color:var(--faint); font-family:'Space Mono',monospace; padding:0 4px;";
-          pager.appendChild(d);
-        } else pager.appendChild(pbtn(String(n), { active: n === state.page, onClick: () => go(n) }));
+      const b = (label, n, on, dis) => {
+        const x = document.createElement("button");
+        x.type = "button";
+        x.textContent = label;
+        if (on) x.className = "on";
+        x.disabled = !!dis;
+        if (!dis) x.addEventListener("click", () => go(n));
+        el.appendChild(x);
+      };
+      b("‹", cur - 1, false, cur === 1);
+      for (const n of pageList(cur, total)) {
+        if (n === "…") { const s = document.createElement("span"); s.textContent = "…"; el.appendChild(s); }
+        else b(String(n), n, n === cur, false);
       }
-      pager.appendChild(pbtn("›", { disabled: state.page === total, onClick: () => go(state.page + 1) }));
+      b("›", cur + 1, false, cur === total);
     }
 
-    // Deep-link ?game=gi memfilter otomatis ke game itu. Selalu terapkan
-    // filternya; kalau game itu tak punya kode aktif, hasilnya empty state
-    // (BUKAN diam-diam menampilkan semua kode game lain).
+    // ---------- Deep-link ----------
     const params = new URLSearchParams(location.search);
     const wantGame = params.get("game");
     if (wantGame) {
       state.game = wantGame;
       if (gameEl && [...gameEl.options].some((o) => o.value === wantGame)) gameEl.value = wantGame;
     }
-    // Deep-link ?q=... (dipakai SearchAction schema → sitelinks searchbox Google).
     const wantQ = params.get("q");
     if (wantQ) {
       state.q = wantQ;
       if (searchEl) searchEl.value = wantQ;
     }
 
+    // ---------- Panel detail ----------
+    const P = (s) => document.querySelector(`[data-panel] ${s}`);
+    let selected = null;
+    function select(r) {
+      if (selected) selected.classList.remove("kr-sel");
+      selected = r;
+      if (!r) return;
+      r.classList.add("kr-sel");
+      const d = r.dataset;
+      const ic = P("[data-p-icon]");
+      if (ic) ic.innerHTML = d.icon ? `<img src="${escH(d.icon)}" alt="">` : "";
+      const g = P("[data-p-game]");
+      if (g) { g.textContent = d.name; g.href = d.href || "#"; }
+      const code = P("[data-p-code]");
+      if (code) code.textContent = d.code || "giveaway";
+      const alt = P("[data-p-alt]");
+      if (alt) { alt.hidden = !d.alt; alt.textContent = d.alt ? (id ? "ejaan lain: " : "alt spelling: ") + d.alt : ""; }
+      const rew = P("[data-p-rew]");
+      if (rew) rew.textContent = d.reward || "";
+      const cp = P("[data-p-copy]");
+      if (cp) { cp.hidden = !d.code; cp.setAttribute("data-copy", d.code || ""); }
+      const rd = P("[data-p-redeem]");
+      if (rd) { rd.hidden = !d.redeem; rd.href = d.redeem || "#"; }
+      const cl = P("[data-p-claim]");
+      if (cl) { cl.hidden = !d.claim; cl.href = d.claim || "#"; }
+      const cw = P("[data-p-cdwrap]"), cd = P("[data-p-cd]");
+      if (cw && cd) { cw.hidden = !d.ends; cd.setAttribute("data-deadline", d.ends || ""); cd.textContent = d.ends ? "…" : ""; }
+      const w = P("[data-p-when]");
+      if (w) w.textContent = d.when || "";
+      const n = P("[data-p-n]");
+      if (n) n.textContent = String(rows.filter((x) => x.dataset.game === d.game).length);
+      const h = P("[data-p-href]");
+      if (h) { h.hidden = !d.href; h.href = d.href || "#"; }
+    }
+    grid.addEventListener("click", (e) => {
+      if (e.target.closest("a, button")) return;
+      const r = e.target.closest("[data-code-card]");
+      if (r) select(r);
+    });
+
+    // ---------- Filter & urut ----------
+    let shownRows = [];
+    let visible = new Set();
     function apply() {
       const q = state.q.trim().toLowerCase();
-      let shown = cards.filter((c) => {
-        const okGame = state.game === "all" || c.dataset.game === state.game;
-        const okQ = !q || (c.dataset.search || "").includes(q);
-        const okNew = !state.newOnly || c.dataset.new === "1";
-        return okGame && okQ && okNew;
+      shownRows = rows.filter((c) => {
+        const d = c.dataset;
+        if (state.game !== "all" && d.game !== state.game) return false;
+        if (q && !(d.search || "").includes(q)) return false;
+        if (state.mode === "new" && d.new !== "1") return false;
+        if (state.mode === "soon" && d.soon !== "1") return false;
+        if (state.mode === "region" && d.region !== "1") return false;
+        if (state.mode === "since" && !(Number(d.seen || 0) > state.since)) return false;
+        return true;
       });
-
-      shown.sort((a, b) => {
+      shownRows.sort((a, b) => {
         if (state.sort === "az") return a.dataset.name.localeCompare(b.dataset.name);
-        // "Terbaru": rankMs (tanggal rilis; atau firstSeen bila genuine baru;
-        // 0 bila bulk-import) dulu, lalu firstSeen sebagai tiebreak.
-        return (
-          (Number(b.dataset.rank || 0) - Number(a.dataset.rank || 0)) ||
-          (Number(b.dataset.seen || 0) - Number(a.dataset.seen || 0))
-        );
+        return Number(b.dataset.rank || 0) - Number(a.dataset.rank || 0) || Number(b.dataset.seen || 0) - Number(a.dataset.seen || 0);
       });
-
-      const total = Math.max(1, Math.ceil(shown.length / PAGE));
+      const total = Math.max(1, Math.ceil(shownRows.length / PAGE));
       if (state.page > total) state.page = total;
       const start = (state.page - 1) * PAGE;
-      const visible = new Set(shown.slice(start, start + PAGE));
-      for (const c of cards) c.style.display = "none";
-      for (const c of shown) {
-        c.style.display = visible.has(c) ? "flex" : "none";
+      visible = new Set(shownRows.slice(start, start + PAGE));
+      for (const c of rows) c.style.display = "none";
+      for (const c of shownRows) {
+        c.style.display = visible.has(c) ? "" : "none";
         grid.appendChild(c);
       }
-
-      if (countEl) countEl.textContent = String(shown.length);
-      if (emptyEl) emptyEl.style.display = shown.length === 0 ? "block" : "none";
-      renderPager(total);
-
+      if (countEl) countEl.textContent = String(shownRows.length);
+      if (emptyEl) emptyEl.style.display = shownRows.length ? "none" : "block";
+      renderPager(pager, state.page, total, (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); });
+      if (!selected || !visible.has(selected)) select(shownRows[start] || null);
+      for (const b of allGameBtns()) b.classList.toggle("on", b.dataset.gameBtn === state.game);
+      if (gameEl && gameEl.value !== state.game && [...gameEl.options].some((o) => o.value === state.game)) gameEl.value = state.game;
       applyArchive(q);
     }
-
-    // Arsip: pager terpisah (banyak kode expired) — pakai pola pager yang sama
-    // dengan kode aktif, tapi state.archPage & elemen [data-arch-pager] sendiri.
-    function renderArchPager(total) {
-      if (!archPager) return;
-      archPager.innerHTML = "";
-      if (total <= 1) return;
-      const go = (n) => {
-        state.archPage = n;
-        applyArchive(state.q.trim().toLowerCase());
-        if (archGrid) archGrid.scrollIntoView({ behavior: "smooth", block: "start" });
-      };
-      archPager.appendChild(pbtn("‹", { disabled: state.archPage === 1, onClick: () => go(state.archPage - 1) }));
-      for (const n of pageList(state.archPage, total)) {
-        if (n === "…") {
-          const d = document.createElement("span");
-          d.textContent = "…";
-          d.style.cssText = "color:var(--faint); font-family:'Space Mono',monospace; padding:0 4px;";
-          archPager.appendChild(d);
-        } else archPager.appendChild(pbtn(String(n), { active: n === state.archPage, onClick: () => go(n) }));
+    function setMode(m) {
+      state.mode = m;
+      state.page = 1;
+      for (const b of modeBtns) {
+        const on = b.dataset.mode === m;
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", String(on));
       }
-      archPager.appendChild(pbtn("›", { disabled: state.archPage === total, onClick: () => go(state.archPage + 1) }));
+      apply();
+    }
+    function setGame(g) {
+      state.game = g;
+      state.page = 1;
+      state.archPage = 1;
+      apply();
     }
 
-    // Filter arsip pakai state game + query yang sama dengan kode aktif, lalu
-    // paginasi ARCH_PAGE per halaman (bukan muat-lebih yang menumpuk).
+    // ---------- Arsip (windowing) ----------
+    const archGrid = $("[data-arch-grid]"), archEmpty = $("[data-arch-empty]"), archPager = $("[data-arch-pager]");
+    let arch = { icons: {}, rows: [] };
+    try { arch = JSON.parse($("[data-arch-data]")?.textContent || "{}"); } catch {}
     function applyArchive(q) {
       if (!archGrid) return;
-      const shown = archData.filter((c) => (state.game === "all" || c.g === state.game) && (!q || (c.s || "").includes(q)));
+      const shown = (arch.rows || []).filter((c) => (state.game === "all" || c.g === state.game) && (!q || (c.s || "").includes(q)));
       const total = Math.max(1, Math.ceil(shown.length / ARCH_PAGE));
       if (state.archPage > total) state.archPage = total;
       const start = (state.archPage - 1) * ARCH_PAGE;
-      archGrid.innerHTML = shown.slice(start, start + ARCH_PAGE).map(archCard).join(""); // render hanya 1 halaman
-      if (archEmptyEl) archEmptyEl.style.display = shown.length === 0 ? "block" : "none";
-      renderArchPager(total);
+      archGrid.innerHTML = shown
+        .slice(start, start + ARCH_PAGE)
+        .map((c) => {
+          const ic = arch.icons?.[c.g];
+          return (
+            `<div class="ka"><span class="ka-g">${ic ? `<img src="${escH(ic)}" alt="" loading="lazy">` : ""}<span>${escH(c.n)}</span></span>` +
+            `<code>${escH(c.k || "—")}</code>` +
+            `<span class="ka-x${c.x ? "" : " unk"}">${c.x ? `${escH(L.archDead)} ${escH(c.x)}` : escH(L.archUnknown)}</span></div>`
+          );
+        })
+        .join("");
+      if (archEmpty) archEmpty.style.display = shown.length ? "none" : "block";
+      renderPager(archPager, state.archPage, total, (n) => { state.archPage = n; applyArchive(state.q.trim().toLowerCase()); archGrid.scrollIntoView({ behavior: "smooth", block: "start" }); });
     }
 
-    searchEl?.addEventListener("input", (e) => {
-      state.q = e.target.value;
-      state.page = 1;
-      state.archPage = 1;
-      apply();
-    });
-    gameEl?.addEventListener("change", (e) => {
-      state.game = e.target.value;
-      state.page = 1;
-      state.archPage = 1;
-      apply();
-    });
-    sortEl?.addEventListener("change", (e) => {
-      state.sort = e.target.value;
-      state.page = 1;
-      apply();
-    });
-    // Toggle "Baru saja" — filter ke kode yang baru rilis (data-new=1).
-    newToggle?.addEventListener("click", () => {
-      state.newOnly = !state.newOnly;
-      state.page = 1;
-      newToggle.setAttribute("aria-pressed", String(state.newOnly));
-      newToggle.style.color = state.newOnly ? "var(--ink)" : "var(--muted)";
-      newToggle.style.background = state.newOnly ? "var(--acc)" : "var(--surface)";
-      newToggle.style.borderColor = state.newOnly ? "var(--acc)" : "var(--line)";
-      if (newDot) newDot.style.background = state.newOnly ? "var(--ink)" : "var(--faint)";
-      apply();
+    // ---------- Event ----------
+    searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; state.archPage = 1; apply(); });
+    gameEl?.addEventListener("change", (e) => setGame(e.target.value));
+    sortEl?.addEventListener("change", (e) => { state.sort = e.target.value; state.page = 1; apply(); });
+    for (const b of modeBtns) b.addEventListener("click", () => setMode(state.mode === b.dataset.mode && b.dataset.mode !== "all" ? "all" : b.dataset.mode));
+    document.querySelector(".kp-side")?.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-game-btn]");
+      if (b) setGame(b.dataset.gameBtn);
     });
 
-    // Salin ke clipboard dengan fallback bertingkat. Metode legacy (textarea +
-    // execCommand) dijalankan pada gesture klik, jadi tetap bekerja di banyak
-    // konteks tempat Clipboard API async diblokir (mis. iframe tersandbox).
+    // Salin: Clipboard API, jatuh ke metode lama (textarea + execCommand) bila
+    // diblokir — tetap jalan di iframe tersandbox / konteks tak aman.
     function legacyCopy(text) {
       const ta = document.createElement("textarea");
       ta.value = text;
@@ -363,54 +1106,49 @@ const ARCH_RENDER = 1300; // batas kartu arsip yang dirender ke DOM (SSG), sisan
       ta.select();
       ta.setSelectionRange(0, text.length);
       let ok = false;
-      try {
-        ok = document.execCommand("copy");
-      } catch {
-        ok = false;
-      }
+      try { ok = document.execCommand("copy"); } catch { ok = false; }
       document.body.removeChild(ta);
       return ok;
     }
-
-    grid.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-copy]");
-      if (!btn) return;
+    function copyFrom(btn) {
       const code = btn.getAttribute("data-copy");
+      if (!code) return;
+      const label = btn.getAttribute("data-label") || btn.textContent;
       const done = btn.getAttribute("data-done") || "✓";
-      const label = btn.getAttribute("data-label") || "Copy";
       const flash = () => {
         btn.textContent = done;
-        btn.style.background = "var(--acc)";
-        btn.style.color = "var(--ink)";
-        btn.style.borderColor = "var(--acc)";
-        setTimeout(() => {
-          btn.textContent = label;
-          btn.style.background = "var(--surface2)";
-          btn.style.color = "var(--txt)";
-          btn.style.borderColor = "var(--line2)";
-        }, 1400);
+        btn.classList.add("kr-done");
+        setTimeout(() => { btn.textContent = label; btn.classList.remove("kr-done"); }, 1400);
       };
-
-      // Clipboard API dulu (butuh secure context + izin); kalau gagal/tak ada,
-      // JATUH ke legacy — bukan langsung menyerah seperti sebelumnya.
       let handled = false;
       try {
         if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
           const p = navigator.clipboard.writeText(code);
-          if (p && typeof p.then === "function") {
-            handled = true;
-            p.then(flash).catch(() => {
-              legacyCopy(code);
-              flash();
-            });
-          }
+          if (p && typeof p.then === "function") { handled = true; p.then(flash).catch(() => { legacyCopy(code); flash(); }); }
         }
-      } catch {
-        /* jatuh ke legacy di bawah */
-      }
-      if (!handled) {
-        legacyCopy(code);
-        flash();
+      } catch {}
+      if (!handled) { legacyCopy(code); flash(); }
+    }
+    document.querySelector(".kp")?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-copy]");
+      if (btn) copyFrom(btn);
+    });
+
+    // Pintasan keyboard (di luar kolom isian).
+    document.addEventListener("keydown", (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      const vis = shownRows.filter((r) => visible.has(r));
+      const i = vis.indexOf(selected);
+      if (e.key === "j" || e.key === "k") {
+        const n = vis[Math.min(vis.length - 1, Math.max(0, i + (e.key === "j" ? 1 : -1)))];
+        if (n) { select(n); n.scrollIntoView({ block: "nearest" }); }
+      } else if (e.key === "c" && selected) {
+        const b = selected.querySelector(".kr-act [data-copy]");
+        if (b) copyFrom(b);
+      } else if (e.key === "Enter" && selected?.dataset.href && t === document.body) {
+        location.href = selected.dataset.href;
       }
     });
 

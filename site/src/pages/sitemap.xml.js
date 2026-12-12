@@ -46,7 +46,7 @@ export async function GET() {
   }
   const catMod = day(catalog.updatedAt);
   const newsMod = day(feed.updatedAt);
-  const lmFor = (key) => (key === "codes" ? codesMod : key === "discover" ? catMod : key === "news" ? newsMod : build);
+  const lmFor = (key) => (key === "codes" ? codesMod : key === "discover" ? catMod : key === "news" || key === "calendar" ? newsMod : build);
 
   // Tiap entri = { paths:{id,en}, lastmod } agar loc + hreflang alternate benar.
   const entries = [{ paths: langPaths("home"), lastmod: codesMod }];

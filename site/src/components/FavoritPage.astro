@@ -1,79 +1,198 @@
 ---
-// Halaman Favorit — game tersimpan (localStorage "kodegg:fav" dari ikon hati di
-// Jelajah). Semua kartu dirender lalu difilter klien; hanya favorit yang tampil.
+// Halaman Favorit — tampilan "Konsol" (desain K12). Game tersimpan
+// (localStorage "kodegg:fav" dari tombol ★). Semua baris dirender lalu
+// difilter klien; hanya favorit yang tampil. Samping: notifikasi & pengingat
+// (membuka menu lonceng di header — satu tempat pengaturan untuk seluruh situs).
 import Header from "./Header.astro";
-import Breadcrumb from "./Breadcrumb.astro";
 import Footer from "./Footer.astro";
 import { t } from "../lib/i18n.mjs";
 import { route, langPaths } from "../lib/routes.mjs";
-
+import { loadCodes } from "../lib/codes.mjs";
+import { loadRobloxCatalog } from "../lib/roblox.mjs";
+import { ytPlaylistUrl } from "../lib/ytPlaylists.mjs";
 const { lang, data } = Astro.props;
 const tr = t(lang);
+const id = lang === "id";
+const activeBy = {};
+for (const c of (await loadCodes()).active) activeBy[c.game] = (activeBy[c.game] ?? 0) + 1;
+for (const g of await loadRobloxCatalog()) activeBy[g.id] = g.activeCount;
+const rows = await Promise.all(
+  data.games.map(async (g) => ({
+    ...g,
+    href: g.platform === "roblox" ? `/${lang}/roblox/${g.slug}/` : g.hasCodes ? `/${lang}/game/${g.slug}/` : route("discover", lang),
+    n: activeBy[g.id] ?? 0,
+    yt: g.platform === "roblox" ? null : await ytPlaylistUrl(g.id),
+  })),
+);
 ---
 
-<Header lang={lang} active={null} paths={langPaths("saved")} />
-<Breadcrumb items={[{ label: lang === "id" ? "Beranda" : "Home", href: route("home", lang) }, { label: tr("nav.saved") }]} />
-<main style="max-width:1280px; margin:0 auto; padding:22px 28px 8px;">
-  <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(28px,4.5vw,44px); letter-spacing:-0.03em; color:#fff; margin:0 0 12px;">{tr("fav.title")}</h1>
-  <p style="font-size:16px; color:var(--muted); margin:0 0 24px;">{tr("fav.desc")}</p>
+<Header lang={lang} active="saved" paths={langPaths("saved")} />
+<main id="main" class="fv">
+  <section class="fv-top">
+    <div>
+      <span class="fv-kick">{id ? "SAYA · TERSIMPAN DI PERANGKAT INI · TANPA AKUN" : "ME · SAVED ON THIS DEVICE · NO ACCOUNT"}</span>
+      <h1>{tr("fav.title")} <span class="fv-n" data-fav-n></span></h1>
+      <p>{tr("fav.desc")}</p>
+    </div>
+  </section>
+  <div class="fv-body">
+    <section class="fv-main">
+      <div data-grid>
+        {rows.map((g) => (
+          <div class="fv-row" data-fav-card data-id={g.id} style="display:none">
+            <a class="fv-g" href={g.href}>
+              <span class="fv-ic">{g.cover && <img src={g.cover} alt="" width="44" height="44" loading="lazy" onerror="this.style.visibility='hidden'" />}</span>
+              <span class="fv-tx">
+                <b>{g.name}</b>
+                <small>
+                  {g.platform === "roblox" ? <span class="fv-rbx">ROBLOX</span> : "MOBILE"}
+                  {g.genreLabels.length ? ` · ${g.genreLabels.slice(0, 2).join(" · ")}` : ""}
+                </small>
+              </span>
+              <span class:list={["fv-cnt", { rbx: g.platform === "roblox", zero: !g.n }]}>{g.n} {id ? "kode aktif" : "active codes"}</span>
+            </a>
+            <span class="fv-acts">
+              <a class="kg-btn" href={g.href}>{id ? "BUKA" : "OPEN"}</a>
+              {g.yt && <a class="kg-btn fv-yt" href={g.yt} target="_blank" rel="noopener" aria-label="YouTube">YOUTUBE ↗</a>}
+              <button class="kg-btn fv-rm" data-remove type="button" aria-label={id ? `Hapus ${g.name} dari favorit` : `Remove ${g.name} from saved`}>{id ? "HAPUS" : "REMOVE"}</button>
+            </span>
+          </div>
+        ))}
+      </div>
+      <div class="fv-empty" data-empty>
+        <p>{tr("fav.empty")}</p>
+        <a href={route("discover", lang)} class="kg-btn-acc">{tr("fav.browse")} →</a>
+      </div>
+      <a class="fv-add" href={route("discover", lang)}><span aria-hidden="true">+</span> {id ? "tambah favorit: cari game di Jelajah…" : "add a favourite: find a game in Browse…"}</a>
+    </section>
 
-  <div data-grid style="display:grid; grid-template-columns:repeat(auto-fill,minmax(158px,1fr)); gap:16px;">
-    {
-      data.games.map((g) => (
-        <div data-fav-card data-id={g.id} style="display:none; position:relative; flex-direction:column;">
-          <a href={g.platform === "roblox" ? `/${lang}/roblox/${g.slug}/` : g.hasCodes ? `/${lang}/game/${g.slug}/` : route("discover", lang)}
-            style="display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; text-decoration:none;">
-            <div style="aspect-ratio:1/1; background:var(--surface2);">
-              {g.cover && <img src={g.cover} alt={g.name} loading="lazy" style="width:100%; height:100%; object-fit:cover;" onerror="this.style.display='none'" />}
-            </div>
-            <div style="padding:11px 12px;">
-              <div style="font-size:13px; font-weight:700; color:var(--txt); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">{g.name}</div>
-              <div style="font-family:'Space Mono',monospace; font-size:10px; color:var(--faint); margin-top:2px;">{g.genreLabels.slice(0, 2).join(" · ")}</div>
-            </div>
-          </a>
-          <button data-remove type="button" aria-label={lang === "id" ? "Hapus dari favorit" : "Remove from saved"} title={lang === "id" ? "Hapus dari favorit" : "Remove from saved"}
-            class="gg-fav-remove"
-            style="position:absolute; top:8px; right:8px; width:28px; height:28px; border-radius:8px; border:1px solid var(--line2); background:rgba(9,12,18,0.78); color:var(--muted); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0; backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px);">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
-          </button>
-        </div>
-      ))
-    }
-  </div>
-  <div data-empty style="display:none; text-align:center; padding:50px 20px; color:var(--muted);">
-    <p style="font-size:15px; margin:0 0 18px;">{tr("fav.empty")}</p>
-    <a href={route("discover", lang)} class="gg-cta" style="display:inline-block; font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:14px; color:var(--ink); background:var(--acc); text-decoration:none; border-radius:12px; padding:12px 22px;">{tr("fav.browse")} →</a>
+    <aside class="fv-side">
+      <span class="fv-lbl">{id ? "NOTIFIKASI & PENGINGAT" : "NOTIFICATIONS & REMINDERS"}</span>
+      <p>
+        {id
+          ? "Dapat notifikasi di browser begitu kode baru masuk — termasuk kode livestream yang cuma berlaku sebentar — dan pengingat sebelum event di game pilihanmu selesai."
+          : "Get a browser notification the moment new codes land — including short-lived livestream codes — plus a reminder before events in your games end."}
+      </p>
+      <ul class="fv-types">
+        <li><b>{id ? "Kode baru masuk" : "New codes"}</b><span>{id ? "langsung saat kode tercatat" : "as soon as a code is recorded"}</span></li>
+        <li><b>{id ? "Event & banner mau berakhir" : "Events & banners ending"}</b><span>{id ? "24 jam sebelum selesai · sekali per event" : "24 hours before the end · once per event"}</span></li>
+      </ul>
+      <button type="button" class="kg-btn-acc" data-open-bell hidden>{id ? "ATUR NOTIFIKASI" : "SET UP NOTIFICATIONS"}</button>
+      <p class="fv-nosup" data-no-push hidden>{id ? "Browser ini belum mendukung notifikasi push. Coba Chrome/Edge/Firefox, atau di iPhone: tambahkan situs ke Layar Utama dulu." : "This browser doesn't support push notifications. Try Chrome/Edge/Firefox, or on iPhone add the site to your Home Screen first."}</p>
+      <span class="fv-note">{id ? "Dikirim lewat Web Push browser; tanpa email." : "Sent via browser Web Push; no email."} <a href={route("privacy", lang)}>{id ? "Kebijakan Privasi" : "Privacy Policy"}</a></span>
+      <span class="fv-lbl fv-lbl2">{id ? "BAHASA" : "LANGUAGE"}</span>
+      <span class="fv-lang">
+        <a href="/id/favorit/" class:list={{ on: id }}>ID</a>
+        <a href="/en/saved/" class:list={{ on: !id }}>EN</a>
+      </span>
+      <span class="fv-links">
+        <a href={route("about", lang)}>{id ? "Tentang" : "About"}</a>
+        <a href={route("contact", lang)}>{id ? "Kontak" : "Contact"}</a>
+        <a href={route("privacy", lang)}>{id ? "Privasi" : "Privacy"}</a>
+        <a href={route("terms", lang)}>{id ? "Ketentuan" : "Terms"}</a>
+        <a href="https://www.youtube.com/@KodeGGCodes" target="_blank" rel="me noopener">YouTube ↗</a>
+      </span>
+    </aside>
   </div>
 </main>
 <Footer lang={lang} updatedAt={null} />
 
+<style is:global>
+  .fv { font-family: var(--mono); max-width: 1440px; margin: 0 auto; }
+  .fv-top { padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
+  .fv-kick { font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
+  .fv-top h1 { margin: 8px 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); color: #fff; }
+  .fv-n { font-family: var(--mono); font-size: 14px; color: var(--faint); font-weight: 400; }
+  .fv-top p { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 14.5px; color: var(--muted); }
+  .fv-body { display: grid; grid-template-columns: minmax(0, 1fr) 380px; align-items: start; }
+  .fv-main { min-width: 0; border-right: 1px solid var(--line); }
+  .fv-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 12px 20px; border-bottom: 1px solid #10141a; }
+  .fv-g { flex: 1 1 320px; min-width: 0; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .fv-ic { width: 44px; height: 44px; flex: none; overflow: hidden; background: var(--surface2); }
+  .fv-ic img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px; }
+  .fv-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .fv-tx b { font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fv-g:hover .fv-tx b { color: var(--acc); }
+  .fv-tx small { font-size: 10.5px; color: var(--faint); }
+  .fv-rbx { color: var(--rbx); }
+  .fv-cnt { font-size: 12px; font-weight: 700; color: var(--acc); white-space: nowrap; }
+  .fv-cnt.rbx { color: var(--rbx); }
+  .fv-cnt.zero { color: var(--faint); font-weight: 400; }
+  .fv-acts { display: flex; gap: 6px; }
+  .fv-yt { color: #ff6f88; }
+  .fv-rm:hover { color: var(--danger) !important; border-color: var(--danger) !important; }
+  .fv-empty { padding: 30px 20px; text-align: center; }
+  .fv-empty p { margin: 0 0 14px; font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; color: var(--muted); }
+  .fv-add { display: block; margin: 14px 20px 20px; padding: 12px; border: 1px dashed var(--line2); font-size: 12px; color: var(--muted); text-decoration: none; }
+  .fv-add span { color: var(--acc); }
+  .fv-add:hover { border-color: var(--acc); color: var(--txt); }
+  .fv-side { background: var(--bg2); padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px; position: sticky; top: 57px; }
+  .fv-lbl { font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
+  .fv-lbl2 { margin-top: 10px; }
+  .fv-side p { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; line-height: 1.55; color: #b7c1cd; }
+  .fv-types { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .fv-types li { display: flex; flex-direction: column; gap: 2px; padding: 9px 11px; border: 1px solid var(--line3); }
+  .fv-types b { font-size: 12px; color: var(--txt); }
+  .fv-types span { font-size: 10.5px; color: var(--faint); }
+  .fv-side [hidden] { display: none; }
+  .fv-nosup { font-size: 13px !important; color: var(--warn) !important; }
+  .fv-note { font-size: 11px; color: var(--faint); line-height: 1.5; }
+  .fv-note a, .fv-links a { color: var(--muted); }
+  .fv-lang { display: flex; align-self: flex-start; border: 1px solid var(--line3); }
+  .fv-lang a { padding: 7px 12px; font-size: 11px; font-weight: 700; color: var(--muted); text-decoration: none; }
+  .fv-lang a.on { background: var(--acc); color: var(--ink); }
+  .fv-links { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 11.5px; }
+  @media (max-width: 1000px) {
+    .fv-body { grid-template-columns: minmax(0, 1fr); }
+    .fv-main { border-right: 0; }
+    .fv-side { position: static; }
+  }
+  @media (max-width: 760px) {
+    .fv-top, .fv-row { padding-left: 14px; padding-right: 14px; }
+    .fv-acts { width: 100%; }
+    .fv-acts > * { flex: 1; }
+    .fv-add { margin-left: 14px; margin-right: 14px; }
+  }
+</style>
+
 <script is:inline>
   (function () {
     const KEY = "kodegg:fav";
-    const favs = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+    let list = [];
+    try { list = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch {}
+    const favs = new Set(list);
     const cards = document.querySelectorAll("[data-fav-card]");
     const empty = document.querySelector("[data-empty]");
-    const grid = document.querySelector("[data-grid]");
-
-    const refreshEmpty = () => {
+    const nEl = document.querySelector("[data-fav-n]");
+    const refresh = () => {
       const shown = [...cards].filter((c) => c.style.display !== "none").length;
       if (empty) empty.style.display = shown === 0 ? "block" : "none";
-      if (grid) grid.style.display = shown === 0 ? "none" : "grid";
+      if (nEl) nEl.textContent = shown ? `· ${shown}` : "";
     };
-
+    // Tampilkan sesuai URUTAN favorit disimpan (terbaru di bawah).
+    const grid = document.querySelector("[data-grid]");
+    const byId = new Map([...cards].map((c) => [c.dataset.id, c]));
+    for (const fid of list) { const c = byId.get(fid); if (c) { c.style.display = ""; grid.appendChild(c); } }
     cards.forEach((c) => {
-      if (favs.has(c.dataset.id)) c.style.display = "flex";
-      const rm = c.querySelector("[data-remove]");
-      if (rm)
-        rm.addEventListener("click", (e) => {
-          e.preventDefault();
-          favs.delete(c.dataset.id);
-          localStorage.setItem(KEY, JSON.stringify([...favs]));
-          window.dispatchEvent(new Event("kodegg:fav")); // update badge header
-          c.style.display = "none";
-          refreshEmpty();
-        });
+      c.querySelector("[data-remove]")?.addEventListener("click", (e) => {
+        e.preventDefault();
+        favs.delete(c.dataset.id);
+        localStorage.setItem(KEY, JSON.stringify([...favs]));
+        window.dispatchEvent(new Event("kodegg:fav"));
+        c.style.display = "none";
+        refresh();
+      });
     });
-    refreshEmpty();
+    refresh();
+    // Notifikasi: satu tempat pengaturan = menu lonceng di header.
+    const bell = document.querySelector("[data-notify-btn]");
+    const open = document.querySelector("[data-open-bell]");
+    const nosup = document.querySelector("[data-no-push]");
+    setTimeout(() => {
+      const ok = bell && bell.style.display !== "none";
+      if (open) open.hidden = !ok;
+      if (nosup) nosup.hidden = !!ok;
+    }, 0);
+    open?.addEventListener("click", () => { window.scrollTo({ top: 0, behavior: "smooth" }); bell?.click(); });
   })();
 </script>

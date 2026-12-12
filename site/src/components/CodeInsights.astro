@@ -12,7 +12,8 @@
 // yang sama dengan naskah video: kita tak tahu jadwal developer.
 import { siklusRilis, kodeSekarat, kedalamanArsip } from "../../../worker/video/wawasan.mjs";
 
-const { lang, name, active = [], archive = [], accent = "var(--acc)" } = Astro.props;
+// side: versi ringkas untuk sidebar (tampilan Konsol).
+const { lang, name, active = [], archive = [], accent = "var(--acc)", side = false } = Astro.props;
 const id = lang === "id";
 const nowMs = Date.now();
 
@@ -64,7 +65,7 @@ if (arsip && arsip.mati > 0) {
 
 {
   tiles.length > 0 && (
-    <section class="ci" style={`--ci-acc:${accent}`}>
+    <section class:list={["ci", { "ci-side": side }]} style={`--ci-acc:${accent}`}>
       <h2 class="ci-h">{id ? `Statistik kode ${name}` : `${name} code stats`}</h2>
       <div class="ci-grid">
         {tiles.map((t) => (
@@ -84,14 +85,18 @@ if (arsip && arsip.mati > 0) {
 }
 
 <style>
-  .ci { max-width: 1280px; margin: 0 auto; padding: 28px 28px 8px; }
-  .ci-h { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; color: var(--txt); margin: 0 0 16px; }
-  .ci-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
-  .ci-tile { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; }
-  .ci-lb { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--faint); }
-  .ci-v { font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; color: var(--ci-acc); line-height: 1.15; }
+  .ci { max-width: 1440px; margin: 0 auto; padding: 22px 20px 8px; box-sizing: border-box; }
+  .ci-h { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #fff; margin: 0 0 12px; }
+  .ci-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; }
+  .ci-tile { border: 1px solid var(--line3); padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; }
+  .ci-lb { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+  .ci-v { font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; color: #fff; line-height: 1.2; }
+  .ci-warn { border-color: rgba(255, 177, 60, .45); }
   .ci-warn .ci-v { color: var(--warn); }
-  .ci-sub { font-size: 13.5px; color: var(--muted); line-height: 1.45; }
-  .ci-nt { font-family: 'Space Mono', monospace; font-size: 10.5px; color: var(--faint); }
-  .ci-cap { margin: 10px 0 0; font-size: 12px; color: var(--faint); }
+  .ci-sub { font-size: 12.5px; color: #b7c1cd; line-height: 1.45; }
+  .ci-nt { font-family: var(--mono); font-size: 10.5px; color: var(--faint); }
+  .ci-cap { margin: 8px 0 0; font-family: var(--mono); font-size: 10.5px; line-height: 1.5; color: #4b5563; }
+  .ci-side { padding: 18px 20px; border-bottom: 1px solid var(--line); }
+  .ci-side .ci-h { font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin: 0 0 8px; }
+  .ci-side .ci-grid { grid-template-columns: 1fr; }
 </style>
