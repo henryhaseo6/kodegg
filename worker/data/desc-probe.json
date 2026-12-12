@@ -15915,7 +15915,7 @@
   "mid-air": {
    "tulis": "Mid-air",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-28",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "intercept": {
@@ -16341,7 +16341,7 @@
   "barn": {
    "tulis": "Barn",
    "pertama": 1786806392785,
-   "terakhir": "2026-08-22"
+   "terakhir": "2026-12-12"
   },
   "vintagefixup": {
    "tulis": "VINTAGEFIXUP",
@@ -16646,6 +16646,31 @@
   "hittheorbs": {
    "tulis": "HITTHEORBS",
    "pertama": 1796486823853,
+   "terakhir": "2026-12-12"
+  },
+  "overhaul": {
+   "tulis": "overhaul",
+   "pertama": 1797091569361,
+   "terakhir": "2026-12-12"
+  },
+  "snowball": {
+   "tulis": "Snowball",
+   "pertama": 1797091569361,
+   "terakhir": "2026-12-12"
+  },
+  "pound": {
+   "tulis": "Pound",
+   "pertama": 1797091569361,
+   "terakhir": "2026-12-12"
+  },
+  "configurator": {
+   "tulis": "Configurator",
+   "pertama": 1797091569361,
+   "terakhir": "2026-12-12"
+  },
+  "xmaspart1": {
+   "tulis": "XMASPART1",
+   "pertama": 1797091569361,
    "terakhir": "2026-12-12"
   }
  },
@@ -65664,6 +65689,11 @@
    "tulis": "Typhorne",
    "pertama": 1795900026685,
    "terakhir": "2026-12-12"
+  },
+  "mid-air": {
+   "tulis": "mid-air",
+   "pertama": 1797091569361,
+   "terakhir": "2026-12-12"
   }
  },
  "the-foundation": {
@@ -89559,7 +89589,7 @@
   "mid-air": {
    "tulis": "mid-air",
    "pertama": 1792757159971,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-12"
   },
   "object": {
    "tulis": "object",
@@ -103320,6 +103350,11 @@
   "cuneo": {
    "tulis": "Cuneo",
    "pertama": 1796760466974,
+   "terakhir": "2026-12-12"
+  },
+  "quarter-mile": {
+   "tulis": "quarter-mile",
+   "pertama": 1797091569361,
    "terakhir": "2026-12-12"
   }
  },

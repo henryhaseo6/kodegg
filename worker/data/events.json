@@ -1,34 +1,10 @@
 {
-  "updatedAt": "2026-12-12T15:03:36.739Z",
+  "updatedAt": "2026-12-12T16:02:50.244Z",
   "counts": {
-    "active": 57,
+    "active": 56,
     "archived": 200
   },
   "events": [
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Luke's Birthday Event",
-        "id": "Luke's Birthday Event"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "When a heart-fluttering notification chime rings softly, ordinary days become full of surprises. It's the familiar face that is just a breath away from your lips. It's a special touch of warmth on long winter nights. It's the adorable momen",
-        "id": "When a heart-fluttering notification chime rings softly, ordinary days become full of surprises. It's the familiar face that is just a breath away from your lips. It's a special touch of warmth on long winter nights. It's the adorable momen"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/6399add20f3388935f3d1dea65220f36_5827222764676092952.webp",
-      "startsAt": "2026-12-05T03:00:00.000Z",
-      "endsAt": "2026-12-12T16:00:00.000Z",
-      "postedAt": "2026-12-05T03:00:05.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47676816"
-    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -1498,6 +1474,31 @@
     }
   ],
   "archive": [
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Luke's Birthday Event",
+        "id": "Luke's Birthday Event"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "When a heart-fluttering notification chime rings softly, ordinary days become full of surprises. It's the familiar face that is just a breath away from your lips. It's a special touch of warmth on long winter nights. It's the adorable momen",
+        "id": "When a heart-fluttering notification chime rings softly, ordinary days become full of surprises. It's the familiar face that is just a breath away from your lips. It's a special touch of warmth on long winter nights. It's the adorable momen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/6399add20f3388935f3d1dea65220f36_5827222764676092952.webp",
+      "startsAt": "2026-12-05T03:00:00.000Z",
+      "endsAt": "2026-12-12T16:00:00.000Z",
+      "postedAt": "2026-12-05T03:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47676816",
+      "archivedAt": "2026-12-12T16:02:50.244Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -6697,31 +6698,6 @@
       "source": "HoYoverse",
       "url": "https://zenless.hoyoverse.com/en/news",
       "archivedAt": "2026-07-26T13:01:35.713Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Depart Anew When the Phantasmoon is Full Share Screenshots to Win Stellar Jades and Gift Cards",
-        "id": "Berangkat Kembali Saat Bulan Imajinasi Purnama Bagikan Screenshot untuk Menangkan Stellar Jade dan Gift Card"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "The villain character comes charging in, yelling stuff about sacrifice and destruction! Hehe, good thing Himeko fulfilled her promise with a certain \"someone\" under the full Phantasmoon, obtained the strength of the giant robot \"Starblazer,",
-        "id": "Penjahat itu langsung menyerbu sambil meneriakkan hal-hal seperti pengorbanan, penghancuran — Hehe, untungnya Himeko dan kru yang telah memenuhi janji dengan \"seseorang\" saat Bulan Imajinasi purnama dan memperoleh kekuatan robot raksasa \"St"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/13/458da72b7faeb48f720f9099aa6f9a5a_6878259505548510034.jpg",
-      "startsAt": "2026-07-15T09:00:00.000Z",
-      "endsAt": "2026-07-25T15:59:00.000Z",
-      "postedAt": "2026-07-15T09:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/45858065",
-      "archivedAt": "2026-07-25T16:01:26.327Z"
     }
   ]
 }
