@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-12T05:02:50.050Z",
+  "updatedAt": "2026-12-12T06:02:32.373Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
+        "id": "\"Fantasi Kosmis Tanpa Nama\" | Trailblazer: Finality"
+      },
+      "excerpt": {
+        "en": "\"We chose our own destiny, not the other way around.\" A fateless one, a nameless land. A choice divides the path into light and shadow. Go against the river of time! The Trailblaze",
+        "id": "\"Kitalah yang memilih takdir, bukan takdir yang memilih kita.\" Seseorang tanpa takdir, negeri tanpa nama, pilihan membagi jalan menjadi cahaya dan bayangan. Berjalanlah melawan wak"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/a03ffa1a7f4208273ba4a2810f4e307f_5291231186965182766.png",
+      "url": "https://www.hoyolab.com/article/47767188",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-12T06:00:04.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -228,22 +244,6 @@
       "url": "https://www.hoyolab.com/article/47758192",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T12:05:06.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "New In Store | V4.8 Traveler from the Film Reel",
-        "id": "Baru di Toko | Versi 4.8 Pengembara dari Rol Film"
-      },
-      "excerpt": {
-        "en": "In Version 4.8, Yao Guang's brand-new outfit \"Fleeting Glow\" will be available in the in-game Store! The brand-new \"Bangboo Incoming\" Giftbox Bundle and Trailblaze Fashion - Back \"",
-        "id": "Pada Versi 4.8, toko dalam game akan menambahkan kostum baru \"Yao Guang\", \"Fleeting Glow\"! Bundle Giftbox baru \"Bangboo Menyerang!\" dan Gaya Perintis - Punggung \"Energi Idola\" juga"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/10abfbec5dc5d64944f23d456eb82cb1_1237379733463920952.jpg",
-      "url": "https://www.hoyolab.com/article/47758005",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T11:50:08.000Z"
     },
     {
       "game": "hsr",
