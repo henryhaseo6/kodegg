@@ -87,18 +87,18 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
 
 <main id="main" class="hp">
   <section class="hp-hero">
-    <!-- Judul di baris sendiri selebar hero: satu baris selama muat, baru
-         turun ke dua baris kalau layarnya memang terlalu sempit. -->
+    <!-- Judul + deskripsi di baris sendiri selebar hero: memanjang ke samping
+         dulu, baru turun ke baris berikutnya kalau memang tidak muat. -->
     <div class="hp-hero-top">
       <span class="hp-kicker"><span class="kp-dot" aria-hidden="true"></span>{id ? "OTOMATIS · DIPERBARUI TIAP JAM" : "AUTOMATED · UPDATED HOURLY"}</span>
       <h1>{id ? "Kode redeem game online & Roblox, " : "Redeem codes for online games & Roblox, "}<span>{id ? "dicek tiap jam." : "checked every hour."}</span></h1>
-    </div>
-    <div class="hp-hero-l">
       <p>
         {id
           ? "Kode redeem game online & Roblox, event & banner, dan berita — ditarik otomatis dari sumber tepercaya dan diperbarui tiap jam."
           : "Redeem codes for online games & Roblox, events & banners, and news — pulled automatically from trusted sources and refreshed hourly."}
       </p>
+    </div>
+    <div class="hp-hero-l">
       <form class="hp-search" action={route("codes", lang)} method="get" role="search">
         <span aria-hidden="true">›</span>
         <input name="q" type="search" autocomplete="off" placeholder={id ? "cari game atau tempel kode…" : "search a game or paste a code…"} aria-label={id ? "Cari kode atau game" : "Search codes or games"} />
@@ -292,7 +292,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
   @media (min-width: 761px) {
     .hp-hero h1:lang(en) { font-size: clamp(22px, calc((100vw - 60px) / 30), 40px); }
   }
-  .hp-hero p { margin: 0; max-width: 680px; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--muted); }
+  .hp-hero p { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--muted); }
   .hp-search { display: flex; align-items: center; gap: 10px; max-width: 620px; height: 44px; padding: 0 4px 0 14px; margin: 6px 0 0; background: var(--surface); border: 1px solid var(--line2); }
   .hp-search:focus-within { border-color: var(--acc); }
   .hp-search > span { color: var(--acc); font-size: 16px; }
