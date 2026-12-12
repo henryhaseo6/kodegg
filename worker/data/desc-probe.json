@@ -6492,7 +6492,7 @@
   "slime": {
    "tulis": "slime",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "sometimes": {
@@ -13123,7 +13123,7 @@
   "labyrinth": {
    "tulis": "Labyrinth",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "mostly": {
@@ -13575,7 +13575,7 @@
   "lord": {
    "tulis": "Lord",
    "pertama": 1796025995946,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "hughmaen": {
    "tulis": "Hughmaen",
@@ -21718,7 +21718,7 @@
   "wolf": {
    "tulis": "Wolf",
    "pertama": 1786402956547,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "nightmare": {
    "tulis": "Nightmare",
@@ -42924,7 +42924,7 @@
   "wolf": {
    "tulis": "Wolf",
    "pertama": 1792371877871,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "buddha": {
    "tulis": "Buddha",
@@ -45521,7 +45521,7 @@
   "wolf": {
    "tulis": "Wolf",
    "pertama": 1786402956547,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "erebus": {
    "tulis": "Erebus",
@@ -52376,7 +52376,7 @@
   "slime": {
    "tulis": "slime",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-12",
    "awal": true
   },
   "binder": {
@@ -78837,7 +78837,7 @@
   "labyrinth": {
    "tulis": "labyrinth",
    "pertama": 1789261448925,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "festering": {
    "tulis": "festering",
@@ -84475,7 +84475,7 @@
   "lord": {
    "tulis": "lord",
    "pertama": 1790780801169,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "rings": {
    "tulis": "rings",
@@ -92062,7 +92062,7 @@
   "slime": {
    "tulis": "Slime",
    "pertama": 1793365494790,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "volcano": {
    "tulis": "Volcano",
@@ -93591,7 +93591,7 @@
   "labyrinth": {
    "tulis": "LABYRINTH",
    "pertama": 1795277200599,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "antares": {
    "tulis": "Antares",
@@ -98112,7 +98112,7 @@
   "lord": {
    "tulis": "Lord",
    "pertama": 1795111630685,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "lady": {
    "tulis": "Lady",
@@ -100936,7 +100936,7 @@
   "banner": {
    "tulis": "BANNER",
    "pertama": 1794888365555,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-12"
   },
   "spiral": {
    "tulis": "Spiral",
@@ -101121,7 +101121,7 @@
   "acts": {
    "tulis": "acts",
    "pertama": 1795291533143,
-   "terakhir": "2026-11-24"
+   "terakhir": "2026-12-12"
   },
   "skull": {
    "tulis": "Skull",
@@ -101186,7 +101186,7 @@
   "capsules": {
    "tulis": "capsules",
    "pertama": 1795554399935,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-12"
   },
   "serial": {
    "tulis": "SERIAL",
@@ -101346,6 +101346,106 @@
   "demonlord": {
    "tulis": "DEMONLORD",
    "pertama": 1796501195534,
+   "terakhir": "2026-12-12"
+  },
+  "brondo": {
+   "tulis": "BRONDO",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "capsule": {
+   "tulis": "Capsule",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "diary": {
+   "tulis": "Diary",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "giorno": {
+   "tulis": "Giorno",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "giovonna": {
+   "tulis": "Giovonna",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "tooru": {
+   "tulis": "Tooru",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "josuke": {
+   "tulis": "Josuke",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "higashikoto": {
+   "tulis": "Higashikoto",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "pucchi": {
+   "tulis": "PUCCHI",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "caverns": {
+   "tulis": "CAVERNS",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "essence": {
+   "tulis": "Essence",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "familiars": {
+   "tulis": "familiars",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "familiar": {
+   "tulis": "FAMILIAR",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "kujo": {
+   "tulis": "Kujo",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "platinum": {
+   "tulis": "Platinum",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "president": {
+   "tulis": "President",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "jojoupdate": {
+   "tulis": "JOJOUPDATE",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "zawarudo": {
+   "tulis": "ZAWARUDO",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "oraora": {
+   "tulis": "ORAORA",
+   "pertama": 1797106020395,
+   "terakhir": "2026-12-12"
+  },
+  "madeinheaven": {
+   "tulis": "MADEINHEAVEN",
+   "pertama": 1797106020395,
    "terakhir": "2026-12-12"
   }
  },
