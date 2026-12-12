@@ -23,6 +23,7 @@ import { fetchWuwaStatus } from "./src/sources/wuwastatus.mjs";
 import { fetchHoyolabCodes } from "./src/sources/hoyolab.mjs";
 import { fetchTotWiki } from "./src/sources/totwiki.mjs";
 import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
+import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
 import { fetchWhiteout } from "./src/sources/whiteout.mjs";
 import { fetchEditorial } from "./src/sources/editorial.mjs";
@@ -50,13 +51,14 @@ async function main() {
   const now = new Date().toISOString();
 
   const log = (m) => console.log(`  ${m}`);
-  const [hoyo, wiki, wuwa, hylab, totw, cw, rct, wos, edi] = await Promise.all([
+  const [hoyo, wiki, wuwa, hylab, totw, cw, zc, rct, wos, edi] = await Promise.all([
     fetchHoyo({ userAgent: USER_AGENT, log }),
     fetchWiki({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchWuwaStatus({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchHoyolabCodes({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchTotWiki({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchCrimsonwitch({ games: GAMES, userAgent: USER_AGENT, log }),
+    fetchZenlessCodes({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchRedeemTracker({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchWhiteout({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchEditorial({ games: GAMES, log }),
@@ -81,6 +83,7 @@ async function main() {
     ...hylab.covered,
     ...totw.covered,
     ...cw.covered,
+    ...zc.covered,
     ...rct.covered,
     ...wos.covered,
     ...edi.covered,
@@ -89,9 +92,10 @@ async function main() {
 
   // Urutan penting untuk dedup reward: sumber resmi/live menang atas curated.
   // crimsonwitch tepat setelah API HoYo — reward terstruktur & tanggalnya
-  // memperkaya/mengoreksi. HoYoLAB (mining) paling belakang — pelengkap saja.
+  // memperkaya/mengoreksi. zenlesscodes.com (khusus ZZZ) menyusul — sumber info
+  // server (regions). HoYoLAB (mining) paling belakang — pelengkap saja.
   let freshItems = combineCodes(
-    [...hoyo.items, ...cw.items, ...rct.items, ...wos.items, ...edi.items, ...wuwa.items, ...wiki.items, ...totw.items, ...hylab.items],
+    [...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...wos.items, ...edi.items, ...wuwa.items, ...wiki.items, ...totw.items, ...hylab.items],
     curated.items,
   );
 
@@ -99,9 +103,10 @@ async function main() {
   //  - wiki (Legacy/Expired) → mis. seria menyajikan kode HI3 lama sebagai aktif.
   //  - tot.wiki (End Date lewat) → seria ToT mandek 2024, 24 dari 25 kodenya mati.
   //  - crimsonwitch (expires lewat) → cross-check tambahan untuk game HoYo.
+  //  - zenlesscodes.com (daftar expired) → arsip ZZZ bertanggal kedaluwarsa.
   // expiredItems (objek lengkap, bertanggal) mengisi arsip langsung.
-  const expiredKeys = new Set([...wiki.expired, ...totw.expired, ...cw.expired, ...rct.expired, ...wos.expired, ...edi.expired]);
-  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...rct.expiredItems, ...wos.expiredItems, ...edi.expiredItems];
+  const expiredKeys = new Set([...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...wos.expired, ...edi.expired]);
+  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...wos.expiredItems, ...edi.expiredItems];
   const beforeExpiryFilter = freshItems.length;
   freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item)));
 
@@ -160,7 +165,7 @@ async function main() {
   // Kegagalan per-sumber HARUS terlihat: kalau senyap, data game itu beku diam-diam
   // (kasus nyata: whiteout 403 dari IP Actions selama 3 hari, tak ada yang sadar).
   // Di GitHub Actions, ::warning:: muncul di ringkasan run, bukan cuma di log.
-  const perSource = { hoyo, wiki, wuwa, totw, cw, rct, wos, edi };
+  const perSource = { hoyo, wiki, wuwa, totw, cw, zc, rct, wos, edi };
   const totalFailed = Object.values(perSource).reduce((n, r) => n + (r.failed ?? 0), 0);
   if (totalFailed) {
     // Sebut GAME-nya bila sumber bisa merinci (editorial) — "edi(4)" saja bikin

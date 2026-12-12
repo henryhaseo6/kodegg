@@ -205,6 +205,23 @@ if (card.perm) {
   }
 
   {
+    /* BATAS SERVER. Sebagian kode hanya berlaku di server tertentu (mis.
+       SUNBRINGERCOMBAT34 khusus America) — pemain server lain mendapat error
+       dan mengira kodenya mati. Nama server VERBATIM dari sumber (saat ini
+       zenlesscodes.com), tidak diterjemahkan. Kuning = peringatan, bukan
+       vonis: kodenya tetap aktif bagi server yang disebut. */
+    card.regions?.length > 0 && (
+      <div
+        title={lang === "id" ? "Akun di server lain akan mendapat error saat menukar kode ini." : "Accounts on other servers will get an error with this code."}
+        style="align-self:flex-start; display:inline-flex; align-items:center; gap:6px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; color:var(--warn); background:rgba(255,177,60,0.1); border:1px solid rgba(255,177,60,0.28); padding:4px 9px; border-radius:8px; cursor:help;"
+      >
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M2 12h20" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
+        {lang === "id" ? `Hanya server ${card.regions.join(", ")}` : `${card.regions.join(", ")} server only`}
+      </div>
+    )
+  }
+
+  {
     isClaim ? (
       <a
         href={card.claimUrl}

@@ -26,6 +26,8 @@ const DISPLAY = {
   "redeem-code-tracker": "redeem-code-tracker",
   "whiteoutsurvival-community": "Whiteout Community",
   crimsonwitch: "crimsonwitch",
+  // CC BY 4.0 — kredit + link wajib; nama domain ditampilkan apa adanya.
+  "zenlesscodes.com": "zenlesscodes.com",
 };
 
 // Untuk sumber yang di data URL-nya menunjuk halaman spesifik satu game (mis.

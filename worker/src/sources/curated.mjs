@@ -129,6 +129,9 @@ export function combineCodes(sourceItems, curatedItems) {
       // Waktu kedaluwarsa (mis. crimsonwitch untuk kode livestream) — ambil dari
       // sumber mana pun yang punya, untuk countdown di kartu.
       if (!cur.endsAt && item.endsAt) cur.endsAt = item.endsAt;
+      // Batas server (mis. ["America"] dari zenlesscodes.com) — ambil dari
+      // sumber mana pun yang menyediakannya; sumber lain tak tahu, bukan "semua".
+      if (!cur.regions?.length && item.regions?.length) cur.regions = [...item.regions];
       // Permanen bila DITANDAI permanen oleh sumber mana pun (mis. tot.wiki
       // End Date 2099) — biar kartu tampil "Tanpa batas", bukan tanggal rilis.
       if (item.perm) cur.perm = true;
