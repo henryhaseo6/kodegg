@@ -23,6 +23,7 @@ import { ringkas as ringkasKuota, KUOTA_HARIAN } from "./video/yt-kuota.mjs";
 import { MAX_GAMES } from "./src/roblox-games.mjs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { bacaRoblox } from "./src/roblox-store.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 // KODEGG_DATA: samakan dengan audit-data.mjs — laporan ini MEMANGGIL audit lewat
@@ -50,7 +51,9 @@ const bagian = (judul) => L.push("", `## ${judul}`);
 const baris = (k, v) => L.push(`- ${k}: ${v}`);
 const perhatian = (t) => L.push(`- ⚠️ ${t}`);
 
-const rb = baca("roblox-codes.json", { games: {}, active: [], archive: [] });
+// Arsip Roblox di roblox-archive/ (src/roblox-store.mjs); berkas arsip hilang →
+// laporan tetap jalan dengan arsip kosong, audit yang melaporkan kerusakannya.
+const rb = (() => { try { return bacaRoblox(DATA); } catch { return { ...bacaRoblox(DATA, { arsip: false }), archive: [] }; } })();
 const mc = baca("codes.json", { active: [], archive: [] });
 const pl = baca("yt-playlists.json", {});
 const vs = baca("video-state.json", { log: [] });

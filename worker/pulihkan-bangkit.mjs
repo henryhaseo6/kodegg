@@ -24,26 +24,24 @@
 // Tanpa --tulis hanya melaporkan. Dijalankan sekali; disimpan di repo supaya
 // angkanya bisa diperiksa ulang, bukan untuk dijalankan rutin.
 
-import { execFileSync } from "node:child_process";
-import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { vonisHidup } from "./src/uji-vonis.mjs";
+import { bacaRoblox, bacaRobloxDariGit, tulisRoblox } from "./src/roblox-store.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
-const BERKAS = path.join(DIR, "data", "roblox-codes.json");
+const DATA = path.join(DIR, "data");
 const K = (c) => `${c.game}:${String(c.code).toLowerCase()}`;
 
 const sha = process.argv[2];
 const tulis = process.argv.includes("--tulis");
 if (!sha) { console.error("butuh sha commit data sebelum gelombang"); process.exit(1); }
 
-const lama = JSON.parse(
-  execFileSync("git", ["show", `${sha}:worker/data/roblox-codes.json`], {
-    cwd: path.join(DIR, ".."), maxBuffer: 1024 * 1024 * 512, encoding: "utf8",
-  }),
-);
-const kini = JSON.parse(fs.readFileSync(BERKAS, "utf8"));
+// Format lama (arsip di dalam roblox-codes.json) & baru (roblox-archive/) sama-
+// sama terbaca, jadi sha dari sebelum pemecahan arsip (Des 2026) tetap bisa dipakai.
+const lama = bacaRobloxDariGit(sha, path.join(DIR, ".."));
+const kini = bacaRoblox(DATA, { kosong: null });
+if (!kini) { console.error("roblox-codes.json tak ditemukan"); process.exit(1); }
 const hidup = vonisHidup(kini.games ?? {});
 
 // Hanya `primer` yang dipulihkan. Alasan arsip lain (endsAt, cek-mandek,
@@ -81,5 +79,5 @@ if (!tulis) { console.log("\n(mode laporan — tambahkan --tulis untuk menerapka
 kini.active = sisaAktif;
 kini.archive = [...kini.archive, ...tambah];
 kini.counts = { ...kini.counts, active: kini.active.length, archived: kini.archive.length };
-fs.writeFileSync(BERKAS, JSON.stringify(kini, null, 2));
+tulisRoblox(DATA, kini);
 console.log(`\n✓ ditulis — ${kini.active.length} aktif, ${kini.archive.length} arsip`);

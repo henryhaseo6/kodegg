@@ -14,6 +14,7 @@ import { buildMetadata } from "./video/metadata.mjs";
 import { uploadVideo, ytConfigured, attachToPlaylist, ytProjectCount } from "./video/upload.mjs";
 import { UNIT_PER_VIDEO, unitSisa, sisaPlaylist, PLAYLIST_HARIAN, ringkas as ringkasKuota } from "./video/yt-kuota.mjs";
 import { gameSlug } from "./src/games.mjs";
+import { bacaRoblox } from "./src/roblox-store.mjs";
 import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } from "./video/pending-thumbs.mjs";
 import { saringSusulan } from "./video/susulan.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
@@ -425,8 +426,11 @@ async function redeemRegistry() {
  *  diam. Kelihatan seperti fitur yang menolak jalan tanpa sebab.
  */
 function wawasanUntuk(c) {
-  const berkas = c.platform === "ROBLOX" ? "roblox-codes.json" : "codes.json";
-  const mc = readJSON(resolve(DATA, berkas), { active: [], archive: [] });
+  // Arsip Roblox ada di roblox-archive/ (src/roblox-store.mjs), bukan di
+  // roblox-codes.json — bacaRoblox menggabungkannya, format lama pun terbaca.
+  const mc = c.platform === "ROBLOX"
+    ? (() => { try { return bacaRoblox(DATA); } catch { return { active: [], archive: [] }; } })()
+    : readJSON(resolve(DATA, "codes.json"), { active: [], archive: [] });
   const aktif = (mc.active ?? []).filter((x) => x.game === c.id);
   const arsip = (mc.archive ?? []).filter((x) => x.game === c.id);
   if (!aktif.length) return null;

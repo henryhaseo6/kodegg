@@ -20,6 +20,7 @@
 // tak memajang cacat itu sampai run berikutnya tiba.
 import { readFileSync, writeFileSync } from "node:fs";
 import { decodeEntities } from "./src/normalize.mjs";
+import { bacaRoblox, tulisRoblox } from "./src/roblox-store.mjs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -63,8 +64,12 @@ if (lulus !== UJI.length) { console.error("pola tak lolos ujinya sendiri — ber
 let total = 0;
 for (const nama of ["codes.json", "roblox-codes.json"]) {
   const p = resolve(DATA, nama);
+  const roblox = nama === "roblox-codes.json";
   let mentah, d;
   try { mentah = readFileSync(p, "utf8"); d = JSON.parse(mentah); } catch { console.log(`${nama}: dilewati (tak terbaca)`); continue; }
+  // Arsip Roblox di roblox-archive/ (src/roblox-store.mjs) — dibaca & ditulis
+  // lewat modul itu, yang juga memegang format berkasnya sendiri.
+  if (roblox) { try { d = bacaRoblox(DATA); } catch (e) { console.log(`${nama}: dilewati (${e.message})`); continue; } }
   // FORMAT BERKAS DIPERTAHANKAN PERSIS. fetch-codes menulis dengan indent 2 dan
   // tanpa newline penutup; menulis ulang dengan gaya lain membuat diff-nya
   // seluruh berkas (ribuan baris) untuk perubahan yang sebenarnya 110 kata —
@@ -86,6 +91,9 @@ for (const nama of ["codes.json", "roblox-codes.json"]) {
   total += n;
   console.log(`${nama}: ${n} reward dirapikan`);
   for (const s of contoh) console.log(`   ${s}`);
-  if (n && TULIS) writeFileSync(p, JSON.stringify(d, null, indent) + (newlineAkhir ? "\n" : ""));
+  if (n && TULIS) {
+    if (roblox) tulisRoblox(DATA, d);
+    else writeFileSync(p, JSON.stringify(d, null, indent) + (newlineAkhir ? "\n" : ""));
+  }
 }
 console.log(TULIS ? `\n✓ ditulis (${total} reward)` : `\n(laporan saja — jalankan dengan --tulis untuk menyimpan ${total} perubahan)`);

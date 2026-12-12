@@ -7,10 +7,15 @@
 // URL = origin (homepage) dari URL sumber di data, kecuali ada URL_OVERRIDE.
 
 import { readJson, memoOnFiles } from "./jsonCache.mjs";
-import { resolve } from "node:path";
+import { readRobloxArchive } from "./roblox.mjs";
+import { resolve, dirname } from "node:path";
+import { DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 
 const P = (env, file) => process.env[env] ?? resolve(process.cwd(), `../worker/data/${file}`);
-const FILES = [P("KODEGG_CODES", "codes.json"), P("KODEGG_NEWS", "news.json"), P("KODEGG_EVENTS", "events.json"), P("KODEGG_ROBLOX", "roblox-codes.json")];
+const ROBLOX = P("KODEGG_ROBLOX", "roblox-codes.json");
+const FILES = [P("KODEGG_CODES", "codes.json"), P("KODEGG_NEWS", "news.json"), P("KODEGG_EVENTS", "events.json"), ROBLOX];
+// Arsip Roblox di berkas terpisah (lihat lib/roblox.mjs) — foldernya ikut kunci memo.
+const MEMO_KEYS = [...FILES, resolve(dirname(ROBLOX), DIR_ARSIP)];
 
 // Bukan sumber eksternal: "curated" = kode permanen yang kita rawat sendiri,
 // "editorial" = label meta cross-check (situs spesifiknya sudah terdaftar).
@@ -70,11 +75,15 @@ function collect(json, out) {
  */
 // Sama untuk SEMUA halaman (footer) → dihitung sekali per build, bukan menyisir
 // ~50 ribu kode di tiap halaman. Lihat jsonCache.mjs.
-export const loadSources = memoOnFiles(FILES, async () => {
+export const loadSources = memoOnFiles(MEMO_KEYS, async () => {
   const raw = new Map(); // technicalName → url mentah
   for (const f of FILES) {
     try {
-      collect(await readJson(f), raw);
+      const json = await readJson(f);
+      collect(json, raw);
+      // Arsip Roblox kini di berkas sendiri; kumpulkan sesudah `active`, urutan
+      // yang sama seperti saat arsip masih di dalam roblox-codes.json.
+      if (f === ROBLOX && !Array.isArray(json.archive)) collect({ archive: await readRobloxArchive() }, raw);
     } catch {
       // file belum ada saat build pertama — abaikan, sumber lain tetap terkumpul.
     }

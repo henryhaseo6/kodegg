@@ -32,6 +32,25 @@ Jargon teknis tanpa terjemahan resmi → biarkan satu string (bahasa asli).
 ```
 Kartu: `data-code-card data-game data-name data-search data-added data-expiry`.
 
+## data/roblox-codes.json + data/roblox-archive/*.json  → vertikal Roblox
+Bentuk kode sama dengan codes.json, tapi ARSIP-nya di berkas terpisah (sejak Des 2026,
+supaya tak menembus batas 100 MB per berkas GitHub). Baca/tulis SELALU lewat
+`src/roblox-store.mjs` (`bacaRoblox` / `tulisRoblox`); situs lewat `site/src/lib/roblox.mjs`.
+```jsonc
+// roblox-codes.json — tanpa indentasi, satu entri per baris
+{
+  "updatedAt": "…", "counts": { "active": 15001, "archived": 33248, "games": 1272 },
+  "archiveFiles": ["roblox-archive/1.json", "roblox-archive/a.json", /* … */],
+  "games": { "<id>": { "name": "…", "slug": "…", "universeId": 0, "players": 0 } },
+  "active": [ /* kode aktif */ ],
+  "promo": { "updatedAt": "…", "active": [], "archive": [] }   // promo Roblox: arsipnya tetap di sini
+}
+// roblox-archive/<huruf/angka awal id game>.json
+{ "count": 5642, "archive": [ /* kode expired. JANGAN dihapus */ ] }   // tanpa stempel waktu: isi sama = berkas sama
+```
+Format lama (`archive` di dalam roblox-codes.json) tetap terbaca: kalau berkas utama masih
+membawa `archive`, itu yang dipakai dan `roblox-archive/` diabaikan.
+
 ## data/games.json  → `Jelajah Game.dc.html`, kartu game
 ```jsonc
 {

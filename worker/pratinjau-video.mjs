@@ -19,6 +19,7 @@ import { makeVO, muxAudio } from "./video/make-audio.mjs";
 import { susunNaskah, perkiraanDetik } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { gambarGame, coverMobile } from "./src/game-media.mjs";
+import { bacaRoblox } from "./src/roblox-store.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -30,7 +31,7 @@ const nowMs = Date.now();
 
 // ── data game ────────────────────────────────────────────────────────────────
 const mob = baca(resolve(DATA, "codes.json"), { active: [], archive: [] });
-const rob = baca(resolve(DATA, "roblox-codes.json"), { games: {}, active: [], archive: [] });
+const rob = bacaRoblox(DATA); // + arsip dari roblox-archive/
 const platform = rob.games?.[id] ? "ROBLOX" : "MOBILE";
 const src = platform === "ROBLOX" ? rob : mob;
 const aktif = (src.active ?? []).filter((c) => c.game === id);
