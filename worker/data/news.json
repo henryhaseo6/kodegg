@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T01:02:44.389Z",
+  "updatedAt": "2026-12-12T02:02:32.447Z",
   "counts": {
-    "active": 84,
+    "active": 83,
     "archived": 200
   },
   "articles": [
@@ -1332,7 +1332,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5788",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-12T03:33:54.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1347,10 +1349,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1794412800000/v560dvaxs2tm5dxtxd-1794456842247.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5786",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-12T01:21:02.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-12T01:21:02.000Z",
+      "archivedAt": "2026-12-12T02:02:32.447Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4733,23 +4734,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-09T04:10:05.000Z",
       "archivedAt": "2026-08-08T05:01:18.068Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "[Starpath Reverbs] Reverb Resonator Convene",
-        "id": "[Starpath Reverbs] Reverb Resonator Convene"
-      },
-      "excerpt": {
-        "en": "During the event, selectable 5-Star Resonators: Jiyan, Yinlin, Jinhsi, Changli, Zhezhi, and Xiangli Yao, and 4-Star Resonators: Buling, Sanhua, and Yangyang receive boosted drop ra",
-        "id": "During the event, selectable 5-Star Resonators: Jiyan, Yinlin, Jinhsi, Changli, Zhezhi, and Xiangli Yao, and 4-Star Resonators: Buling, Sanhua, and Yangyang receive boosted drop ra"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783526400000/9kjau2xnp9qy1dpl56-1783568157696.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5065",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-09T03:36:15.000Z",
-      "archivedAt": "2026-08-08T04:01:26.732Z"
     }
   ]
 }
