@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T08:03:13.230Z",
+  "updatedAt": "2026-12-12T09:02:50.147Z",
   "counts": {
-    "active": 82,
+    "active": 83,
     "archived": 200
   },
   "articles": [
@@ -52,6 +52,22 @@
       "url": "https://www.hoyolab.com/article/47766117",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-12T04:00:06.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Post-Lament Anthropocene: Enemies — Collection of Small & Medium Size Echoes in the New Federation: Sierra Buffalo",
+        "id": "Post-Lament Anthropocene: Enemies — Collection of Small & Medium Size Echoes in the New Federation: Sierra Buffalo"
+      },
+      "excerpt": {
+        "en": "TDs shaped by the Storm Season, relics of a bygone era awakening once more, and human-made synthetic Tacet Discords all contribute to an ecosystem unique to the New Federation.",
+        "id": "TDs shaped by the Storm Season, relics of a bygone era awakening once more, and human-made synthetic Tacet Discords all contribute to an ecosystem unique to the New Federation."
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/rval5bze17ug0ruyt7-1796996686698.png",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5899",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-11T13:41:49.000Z"
     },
     {
       "game": "hsr",
