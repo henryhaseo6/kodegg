@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-12T04:03:26.098Z",
+  "updatedAt": "2026-12-12T05:02:50.050Z",
   "counts": {
     "active": 82,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
+        "id": "\"Fantasi Kosmis Tanpa Nama\" | Hearthlorn"
+      },
+      "excerpt": {
+        "en": "\"I've got quite a few titles to my name: 'Captain,' 'Watchmaker,' 'Governor of Trailhead Harbor'... But if you must ask who I really am, well, seeing as Terra Innominata, this univ",
+        "id": "\"Ada banyak gelar yang tersemat pada namaku: 'Kapten', 'Watchmaker', 'Gubernur Pelabuhan Keberangkatan' ... Tapi kalau kamu ingin tahu siapa aku, mengingat Terra Innominata ... ala"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/db42ef81da9b9f0ab014d09ec568083a_3820736633719163803.png",
+      "url": "https://www.hoyolab.com/article/47766653",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-12T05:00:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -340,22 +356,6 @@
       "url": "https://www.hoyolab.com/article/47754000",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T04:00:05.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "The Astral Express crew welcomes aboard Tifa!",
-        "id": "Selamat datang di Astral Express, Tifa!"
-      },
-      "excerpt": {
-        "en": "Honkai: Star Rail x FINAL FANTASY VII Remake Series Collaboration Will Commence in 2027 Stay tuned for more details!",
-        "id": "Kolaborasi \"\"Honkai: Star Rail\"\" x FINAL FANTASY VII Remake Series akan hadir pada tahun 2027 Informasi lebih lanjut akan diumumkan di masa mendatang!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/300e5b9d788f8693d0126b793309dda8_592970601389047483.png",
-      "url": "https://www.hoyolab.com/article/47753871",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T03:40:04.000Z"
     },
     {
       "game": "tot",
