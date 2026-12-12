@@ -286,6 +286,12 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
   .hp-kicker { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
   .hp-hero h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
   .hp-hero h1 span { color: var(--acc); }
+  /* Judul EN ±10% lebih panjang dari ID: dari tablet ke atas ukurannya
+     mengikuti lebar layar supaya tetap satu baris (±30px font per 1px lebar
+     teks pada Space Grotesk; 60px = padding hero + scrollbar). */
+  @media (min-width: 761px) {
+    .hp-hero h1:lang(en) { font-size: clamp(22px, calc((100vw - 60px) / 30), 40px); }
+  }
   .hp-hero p { margin: 0; max-width: 680px; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--muted); }
   .hp-search { display: flex; align-items: center; gap: 10px; max-width: 620px; height: 44px; padding: 0 4px 0 14px; margin: 6px 0 0; background: var(--surface); border: 1px solid var(--line2); }
   .hp-search:focus-within { border-color: var(--acc); }
