@@ -27,10 +27,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { bacaRoblox } from "./src/roblox-store.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const BERKAS = path.join(DIR, "data", "uji-lapangan.json");
-const SUMBER = path.join(DIR, "data", "roblox-codes.json");
 
 const baca = (p, kosong) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : kosong);
 
@@ -66,7 +66,7 @@ function potret(c, now) {
 
 function catat(slug, vonis, kode) {
   if (!["hidup", "mati"].includes(vonis)) throw new Error(`vonis harus "hidup" atau "mati", bukan "${vonis}"`);
-  const d = baca(SUMBER, null);
+  const d = bacaRoblox(path.join(DIR, "data"), { kosong: null }); // + arsip (roblox-archive/)
   if (!d) throw new Error("roblox-codes.json tak ditemukan");
   const gid = Object.keys(d.games).find((k) => (d.games[k].slug ?? "") === slug);
   if (!gid) throw new Error(`game dengan slug "${slug}" tak ada`);

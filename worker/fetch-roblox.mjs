@@ -1,4 +1,5 @@
-// KodeGG — penarik kode ROBLOX. Output: data/roblox-codes.json.
+// KodeGG — penarik kode ROBLOX. Output: data/roblox-codes.json + arsipnya di
+// data/roblox-archive/*.json (lihat src/roblox-store.mjs).
 //
 // DUA SUMBER PRIMER yang saling melengkapi + saling cross-check:
 //   - RoCodes.gg   (fetchRoCodes)   — punya universeId, howTo, tanggal.
@@ -37,6 +38,7 @@ import { fetchPromoCodes } from "./src/sources/roblox-promo.mjs";
 import { terapkanVonis } from "./src/promo-verifikasi.mjs";
 import { discoverPopularWithCodes, inferGenres } from "./src/roblox-discover.mjs";
 import { mergeWithPrevious } from "./src/archive.mjs";
+import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/roblox-codes.json");
@@ -60,12 +62,11 @@ const PRIMARIES = [
   { name: "Roblox Den", fetch: fetchRobloxDen, url: (s) => `https://robloxden.com/game-codes/${s}`, slugKey: "denSlug" },
 ];
 
+// Format lama (arsip di dalam roblox-codes.json) maupun baru (roblox-archive/)
+// terbaca sama. Berkas arsip yang didaftarkan tapi hilang = melempar, run
+// berhenti sebelum menulis apa pun — jangan sampai arsip tertimpa kosong.
 async function readPrevious() {
-  try {
-    return JSON.parse(await readFile(OUT, "utf8"));
-  } catch {
-    return { active: [], archive: [] };
-  }
+  return bacaRoblox(dirname(OUT), { kosong: { active: [], archive: [] } });
 }
 
 async function mapLimit(items, limit, fn) {
@@ -1813,7 +1814,7 @@ async function main() {
     archive,
     promo,
   };
-  await writeFile(OUT, JSON.stringify(payload, null, 2));
+  let ukuran = tulisRoblox(dirname(OUT), payload);
 
   // ── ISYARAT DEPLOY ───────────────────────────────────────────────────────
   // Gerbang deploy di update-codes.yml hemat build (batas Cloudflare 500/bln)
@@ -1905,7 +1906,7 @@ async function main() {
     await writeFile(P, JSON.stringify(gabung, null, 1));
     if (beda.length) console.log(`[audit-identitas] ${beda.length} game universeId-nya BEDA dari placeId Den: ${beda.map((b) => b.game).join(", ")}`);
     else console.log(`[audit-identitas] ${kandidat.length} game diperiksa, identitas cocok semua`);
-    await writeFile(OUT, JSON.stringify(payload, null, 2)); // uidAt ikut tersimpan
+    ukuran = tulisRoblox(dirname(OUT), payload); // uidAt ikut tersimpan
   } catch (e) {
     console.log(`[audit-identitas] dilewati: ${e.message}`);
   }
@@ -1993,6 +1994,7 @@ async function main() {
       `(+${newlyArchived} baru diarsipkan), ${covered.size}/${entries.length} game OK, ${Object.keys(mergedGames).length} total` +
       (failed ? `, ${failed} gagal` : ""),
   );
+  console.log(`  ukuran: ${ringkasUkuran(ukuran)}`);
 }
 
 main().catch((e) => {

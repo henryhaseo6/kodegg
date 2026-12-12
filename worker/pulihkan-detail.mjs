@@ -20,17 +20,18 @@
 //
 //   node worker/pulihkan-detail.mjs [--tulis]
 
-import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen } from "./src/sources/robloxden.mjs";
+import { bacaRoblox, tulisRoblox } from "./src/roblox-store.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
-const BERKAS = path.join(DIR, "data", "roblox-codes.json");
+const DATA = path.join(DIR, "data");
 const tulis = process.argv.includes("--tulis");
 
-const d = JSON.parse(fs.readFileSync(BERKAS, "utf8"));
+const d = bacaRoblox(DATA, { kosong: null }); // + arsip dari roblox-archive/
+if (!d) { console.error("roblox-codes.json tak ditemukan"); process.exit(1); }
 // Ciri entri karangan: TAK punya tanggal DAN tak punya reward. Kode asli nyaris
 // selalu membawa setidaknya satu di antaranya; yang kehilangan keduanya sekaligus
 // hampir pasti lahir dari cadangan itu.
@@ -72,5 +73,5 @@ const sisa = [...d.active, ...d.archive].filter((c) => !c.date && !c.reward).len
 console.log(`  masih kosong   : ${sisa} (sumbernya memang tak memberi keduanya)`);
 
 if (!tulis) { console.log("\n(mode laporan — tambahkan --tulis untuk menerapkan)"); process.exit(0); }
-fs.writeFileSync(BERKAS, JSON.stringify(d, null, 2));
+tulisRoblox(DATA, d);
 console.log("\n✓ ditulis");

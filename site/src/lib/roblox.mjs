@@ -1,11 +1,21 @@
 // Pembaca cache roblox-codes.json (vertikal Roblox) untuk build SSG.
 // Sumber data = worker/data/roblox-codes.json (dari RoCodes.gg). Bentuk mirror
 // codes.mjs supaya bisa pakai pola kartu/sort yang sama.
+//
+// ARSIP di berkas terpisah sejak 12 Des 2026 (worker/data/roblox-archive/*.json,
+// lihat worker/src/roblox-store.mjs): read() TIDAK lagi membawa `archive`.
+// Arsip diambil lewat readRobloxArchive() / arsipPerGame(), yang juga membaca
+// format lama (arsip di dalam roblox-codes.json) selama masa transisi.
 
 import { readJson, memoOnFiles } from "./jsonCache.mjs";
-import { resolve } from "node:path";
+import { resolve, dirname } from "node:path";
+import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
+const DATA_DIR = dirname(CACHE);
+// Folder ikut jadi kunci memo: berkas arsip ditulis lewat rename atomik, jadi
+// mtime foldernya berubah tiap kali isinya ditulis ulang (`astro dev`).
+const ARSIP = [CACHE, resolve(DATA_DIR, DIR_ARSIP)];
 
 const ICON_DIR = "/assets/roblox";
 export const robloxIconUrl = (id) => `${ICON_DIR}/${id}.png`;
@@ -70,6 +80,26 @@ async function read() {
   }
 }
 
+/** Semua kode arsip Roblox, format lama maupun baru. Berkas arsip yang
+ * didaftarkan tapi hilang = build gagal (sengaja: lebih baik situs lama tetap
+ * tayang daripada ribuan halaman terbit tanpa arsip). */
+export const readRobloxArchive = memoOnFiles(ARSIP, async () => {
+  const raw = await read();
+  const daftar = berkasArsip(raw);
+  if (daftar === null) return raw.archive ?? [];
+  const bagian = await Promise.all(daftar.map((rel) => readJson(resolve(DATA_DIR, rel))));
+  return bagian.flatMap((b) => b.archive ?? []);
+});
+
+// Arsip dikelompokkan per game SEKALI per build — halaman game (2.500+) cukup
+// mengambil miliknya, bukan menyaring puluhan ribu kode tiap halaman. Urutan
+// entri dalam satu game sama dengan urutan di berkas.
+const arsipPerGame = memoOnFiles(ARSIP, async () => {
+  const per = Object.create(null);
+  for (const c of await readRobloxArchive()) (per[c.game] ??= []).push(c);
+  return per;
+});
+
 // Pemecah seri srcNew disisipkan SEBELUM firstSeen, menyamai terbaruDulu di
 // worker/make-videos.mjs — kalau tidak, urutan kartu di situs berbeda dari urutan
 // kartu di video, dan pembaca yang menonton lalu membuka halaman game melihat dua
@@ -128,7 +158,7 @@ export async function loadRobloxHome(limit = 8) {
 
   return {
     updatedAt: raw.updatedAt ?? null,
-    counts: raw.counts ?? { active: active.length, archived: (raw.archive ?? []).length, games: Object.keys(games).length },
+    counts: raw.counts ?? { active: active.length, archived: (await readRobloxArchive()).length, games: Object.keys(games).length },
     top,
     trending,
     gamesCount: Object.keys(games).length,
@@ -297,7 +327,7 @@ export async function loadRobloxGame(slug) {
   if (!entry) return null;
   const [id, g] = entry;
   const active = (raw.active ?? []).filter((c) => c.game === id).map((c) => shape(c, games)).sort(bySort);
-  const archive = (raw.archive ?? []).filter((c) => c.game === id).map((c) => shape(c, games)).sort(bySort);
+  const archive = ((await arsipPerGame())[id] ?? []).map((c) => shape(c, games)).sort(bySort);
   return {
     id,
     slug,

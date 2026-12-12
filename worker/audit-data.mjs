@@ -12,16 +12,25 @@
 // kehilangan kepercayaan pada sinyal.
 //
 // Pakai: node worker/audit-data.mjs   (dijalankan juga tiap run update-codes)
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { bacaRoblox } from "./src/roblox-store.mjs";
 
 // KODEGG_DATA: arahkan ke direktori lain utk MENGUJI audit dg data rusak buatan.
 // (Audit yang tak pernah terbukti berbunyi tak ada gunanya.)
 const DATA = process.env.KODEGG_DATA || resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const baca = (f, d = null) => { try { return existsSync(resolve(DATA, f)) ? JSON.parse(readFileSync(resolve(DATA, f), "utf8")) : d; } catch { return d; } };
 
-const rb = baca("roblox-codes.json", { games: {}, active: [], archive: [] });
+// Arsip Roblox di roblox-archive/ (src/roblox-store.mjs). Berkas arsip yang
+// didaftarkan tapi hilang/rusak → audit tetap jalan, kerusakannya dilaporkan.
+let arsipRusak = null;
+const rb = (() => {
+  try { return bacaRoblox(DATA); } catch (e) {
+    arsipRusak = e.message;
+    try { return { ...bacaRoblox(DATA, { arsip: false }), archive: [] }; } catch { return { games: {}, active: [], archive: [] }; }
+  }
+})();
 const mc = baca("codes.json", { active: [], archive: [] });
 const gj = baca("games.json", { games: [] });
 const pl = baca("yt-playlists.json", {});
@@ -29,6 +38,24 @@ const st = baca("video-state.json", {});
 
 const temuan = [];
 const lapor = (parah, judul, detail) => temuan.push({ parah, judul, detail });
+if (arsipRusak) lapor("TINGGI", "arsip Roblox tak terbaca", `${arsipRusak} — fetch-roblox akan berhenti sebelum menulis sampai ini dibereskan`);
+
+// 0. Ukuran berkas data vs batas GitHub (peringatan 50 MB, push DITOLAK di atas
+//    100 MB → commit data bot tiap jam gagal total). roblox-codes.json pernah
+//    28 MB & tumbuh ±2,7 MB/bln sebelum arsipnya dipecah (Des 2026); ini jaring
+//    supaya berkas mana pun yang mulai mendekat ketahuan jauh sebelum terlambat.
+{
+  const besar = [];
+  const sapu = (dir, rel = "") => {
+    for (const f of readdirSync(dir, { withFileTypes: true })) {
+      if (f.isDirectory()) { if (!rel) sapu(resolve(dir, f.name), `${f.name}/`); continue; }
+      const mb = statSync(resolve(dir, f.name)).size / 1e6;
+      if (mb >= 30) besar.push(`${rel}${f.name} ${mb.toFixed(1)} MB`);
+    }
+  };
+  try { sapu(DATA); } catch { /* folder data tak ada — temuan lain yang bicara */ }
+  if (besar.length) lapor("SEDANG", "berkas data mendekati batas GitHub (50 MB peringatan, 100 MB ditolak)", besar.join(", "));
+}
 const kunciCI = (c) => `${c.game ?? "-"}:${String(c.code ?? "").toLowerCase()}`;
 const potong = (arr, n = 8) => arr.slice(0, n).join(", ") + (arr.length > n ? ` (+${arr.length - n} lagi)` : "");
 
