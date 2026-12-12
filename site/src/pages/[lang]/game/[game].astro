@@ -12,6 +12,9 @@ import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
 import EventCard from "../../../components/EventCard.astro";
 import EventModal from "../../../components/EventModal.astro";
+import CodeInsights from "../../../components/CodeInsights.astro";
+import RelatedGames from "../../../components/RelatedGames.astro";
+import { relatedMobile } from "../../../lib/related.mjs";
 import { LANGS, t } from "../../../lib/i18n.mjs";
 import { route } from "../../../lib/routes.mjs";
 import { redeemInfo } from "../../../lib/redeem.mjs";
@@ -42,6 +45,14 @@ const gameEvents = events.events.filter((e) => e.game === gid);
 // 20/halaman di klien (mirror halaman Roblox).
 const ARCH_PAGE = 20;
 const gameArchive = codes.archive.filter((c) => c.game === gid);
+
+// Game lain (tautan internal antar halaman game — lihat lib/related.mjs).
+const related = relatedMobile(await loadCatalog(), gid).map((g) => ({
+  name: g.name,
+  href: `/${lang}/game/${g.slug}/`,
+  icon: g.icon,
+  meta: g.genre,
+}));
 
 // Game PENSIUN: sumber kodenya sudah tidak ada (lihat worker/src/games.mjs).
 // Halamannya sengaja TETAP hidup — URL-nya sudah terindeks & arsipnya tetap
@@ -259,6 +270,8 @@ const adaAlt = _kode.length > 0 && _kode.filter((c) => c.altCode).length / _kode
       <nav data-code-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:26px;"></nav>
     </section>
 
+    <CodeInsights lang={lang} name={gameMeta.name} active={gameCodes} archive={gameArchive} />
+
     <!-- CARA REDEEM — spesifik per game (data terverifikasi di lib/redeem.mjs) -->
     <section style="max-width:1280px; margin:0 auto; padding:28px 28px 8px;">
       <div style="display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:6px;">
@@ -379,6 +392,8 @@ const adaAlt = _kode.length > 0 && _kode.filter((c) => c.altCode).length / _kode
         }
       </div>
     </section>
+
+    <RelatedGames lang={lang} title={id ? "Kode redeem game lain" : "Redeem codes for other games"} items={related} />
 
   </main>
   {gameEvents.length > 0 && <EventModal lang={lang} />}

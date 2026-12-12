@@ -219,6 +219,64 @@ export const loadRobloxGameList = memoOnFiles([CACHE], async () => {
     .sort((a, b) => a.name.localeCompare(b.name));
 });
 
+// --- GAME TERKAIT (tautan internal antar halaman game) ---------------------
+//
+// Kenapa ada (Des 2026): Search Console mencatat 2.118 halaman "Discovered –
+// currently not indexed" dan cuma ~465 terindeks. Halaman game Roblox tak
+// saling menaut — satu-satunya tautan masuknya dari hub /roblox/ (1.273 tautan
+// di satu halaman 2 MB), sisanya cuma sitemap. Bagi Google itu sinyal "halaman
+// tak penting": ditemukan, tapi tak diprioritaskan untuk di-crawl.
+//
+// Pilihan per halaman = TETANGGA (game segenre dg jumlah pemain terdekat) +
+// game TERPOPULER segenre. Tetangga yang membuat semua ini bekerja: tiap game
+// pasti ditaut oleh beberapa tetangganya, termasuk game kecil yang tak akan
+// pernah masuk daftar populer. Bagi pembaca: "game serupa", urutan stabil.
+
+const relatedIndex = memoOnFiles([CACHE], async () => {
+  const raw = await read();
+  const aktif = {};
+  for (const c of raw.active ?? []) aktif[c.game] = (aktif[c.game] ?? 0) + 1;
+  const byGenre = {};
+  const semua = [];
+  for (const [id, g] of Object.entries(raw.games ?? {})) {
+    if (g.hilangSejak) continue; // game hilang tak ditawarkan ke pembaca
+    const it = { id, name: g.name, slug: g.slug ?? id, icon: robloxIconUrl(id), players: g.players ?? 0, activeCount: aktif[id] ?? 0, genre: g.genres?.[0] ?? "_" };
+    (byGenre[it.genre] ??= []).push(it);
+    semua.push(it);
+  }
+  // Genre beranggota sedikit (mis. "anime" cuma 1 game) digabung ke "_": game
+  // satu-satunya di genrenya tak punya tetangga, jadi tak ada yang menautnya
+  // (terukur Des 2026: anime-warriors satu-satunya halaman yatim).
+  const MIN_GENRE = 7;
+  for (const [k, list] of Object.entries(byGenre)) {
+    if (k === "_" || list.length >= MIN_GENRE) continue;
+    for (const it of list) (byGenre._ ??= []).push(Object.assign(it, { genre: "_" }));
+    delete byGenre[k];
+  }
+  const urut = (a, b) => b.players - a.players || a.name.localeCompare(b.name);
+  for (const list of Object.values(byGenre)) list.sort(urut);
+  semua.sort(urut);
+  const genreOf = Object.fromEntries(semua.map((it) => [it.id, it.genre]));
+  return { byGenre, semua, genreOf };
+});
+
+/** Game Roblox terkait untuk halaman game `id` (maks `n`, tanpa dirinya). */
+export async function loadRobloxRelated(id, n = 12) {
+  const { byGenre, semua, genreOf } = await relatedIndex();
+  const list = byGenre[genreOf[id] ?? "_"] ?? [];
+  const i = list.findIndex((x) => x.id === id);
+  const pilih = [];
+  const ambil = (x) => {
+    if (x && x.id !== id && !pilih.includes(x) && pilih.length < n) pilih.push(x);
+  };
+  // Tetangga ±3 dulu (pasti tersebar ke seluruh katalog), lalu populer segenre,
+  // lalu populer lintas genre untuk genre yang anggotanya sedikit.
+  if (i >= 0) for (let d = 1; d <= 3; d++) ambil(list[i - d]), ambil(list[i + d]);
+  for (const x of list) ambil(x);
+  for (const x of semua) ambil(x);
+  return pilih;
+}
+
 /** Kode PROMO Roblox platform (halaman /roblox/promo-codes). */
 export async function loadRobloxPromo() {
   const raw = await read();

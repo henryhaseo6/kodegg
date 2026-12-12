@@ -1,0 +1,97 @@
+---
+// "Statistik kode" per game — angka yang DITURUNKAN dari riwayat kode yang kami
+// catat sendiri: ritme rilis, kode yang segera berakhir, dan kedalaman arsip.
+//
+// Kenapa di halaman (Des 2026): halaman kode pesaing (Game8, GamesRadar, Detik)
+// cuma daftar kode. Ini informasi yang tak bisa disalin dari agregator lain —
+// sinyal "konten orisinal" yang dibutuhkan domain muda untuk bersaing.
+//
+// Hitungannya SAMA PERSIS dengan adegan wawasan di video (worker/video/
+// wawasan.mjs), jadi angka di situs dan di video tak mungkin bertentangan.
+// Disajikan sebagai PENGAMATAN ("jaraknya 3-27 hari"), bukan ramalan — aturan
+// yang sama dengan naskah video: kita tak tahu jadwal developer.
+import { siklusRilis, kodeSekarat, kedalamanArsip } from "../../../worker/video/wawasan.mjs";
+
+const { lang, name, active = [], archive = [], accent = "var(--acc)" } = Astro.props;
+const id = lang === "id";
+const nowMs = Date.now();
+
+const siklus = active.length ? siklusRilis([...active, ...archive], { nowMs }) : null;
+const sekarat = kodeSekarat(active, { nowMs });
+const arsip = kedalamanArsip(active, archive);
+
+const fmt = (ms) =>
+  new Date(ms).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
+const hari = (n) => (id ? `${n} hari` : `${n} day${n === 1 ? "" : "s"}`);
+const lalu = (n) => (n === 0 ? (id ? "hari ini" : "today") : id ? `${n} hari lalu` : `${hari(n)} ago`);
+
+const tiles = [];
+if (siklus) {
+  const jarak = siklus.jedaMin === siklus.jedaMaks ? hari(siklus.jedaMin) : `${siklus.jedaMin}–${hari(siklus.jedaMaks)}`;
+  const status = siklus.jatuhTempo
+    ? id ? " — lebih lama dari jarak terpanjang yang pernah tercatat" : " — longer than the longest gap on record"
+    : siklus.dalamRentang
+      ? id ? " — sudah masuk rentang biasanya" : " — already within the usual range"
+      : "";
+  tiles.push({
+    label: id ? "Jarak antar rilis kode" : "Gap between code drops",
+    value: jarak,
+    sub: (id ? `Rilis terakhir ${lalu(siklus.hariSejak)}` : `Last drop ${lalu(siklus.hariSejak)}`) + status,
+    note: id ? `dari ${siklus.gelombang} rilis terakhir` : `from the last ${siklus.gelombang} drops`,
+  });
+}
+if (sekarat.length) {
+  const s = sekarat[0];
+  tiles.push({
+    label: id ? "Segera kedaluwarsa" : "Expiring soon",
+    value: id ? `${sekarat.length} kode` : `${sekarat.length} code${sekarat.length === 1 ? "" : "s"}`,
+    sub: id
+      ? `${s.code} berakhir ${s.sisaHari === 0 ? "hari ini" : `dalam ${hari(s.sisaHari)}`}`
+      : `${s.code} ends ${s.sisaHari === 0 ? "today" : `in ${hari(s.sisaHari)}`}`,
+    note: id ? "dalam 14 hari ke depan" : "within the next 14 days",
+    warn: true,
+  });
+}
+if (arsip && arsip.mati > 0) {
+  tiles.push({
+    label: id ? "Tercatat di KodeGG" : "Tracked on KodeGG",
+    value: id ? `${arsip.total} kode` : `${arsip.total} codes`,
+    sub: id ? `${arsip.aktif} aktif · ${arsip.mati} di arsip` : `${arsip.aktif} active · ${arsip.mati} archived`,
+    note: arsip.sejakMs ? (id ? `dipantau sejak ${fmt(arsip.sejakMs)}` : `tracked since ${fmt(arsip.sejakMs)}`) : null,
+  });
+}
+---
+
+{
+  tiles.length > 0 && (
+    <section class="ci" style={`--ci-acc:${accent}`}>
+      <h2 class="ci-h">{id ? `Statistik kode ${name}` : `${name} code stats`}</h2>
+      <div class="ci-grid">
+        {tiles.map((t) => (
+          <div class:list={["ci-tile", { "ci-warn": t.warn }]}>
+            <div class="ci-lb">{t.label}</div>
+            <div class="ci-v">{t.value}</div>
+            <div class="ci-sub">{t.sub}</div>
+            {t.note && <div class="ci-nt">{t.note}</div>}
+          </div>
+        ))}
+      </div>
+      <p class="ci-cap">
+        {id ? "Dihitung otomatis dari riwayat kode yang kami catat — pengamatan, bukan jadwal resmi developer." : "Calculated automatically from the code history we record — an observation, not an official developer schedule."}
+      </p>
+    </section>
+  )
+}
+
+<style>
+  .ci { max-width: 1280px; margin: 0 auto; padding: 28px 28px 8px; }
+  .ci-h { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; color: var(--txt); margin: 0 0 16px; }
+  .ci-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .ci-tile { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; }
+  .ci-lb { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--faint); }
+  .ci-v { font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; color: var(--ci-acc); line-height: 1.15; }
+  .ci-warn .ci-v { color: var(--warn); }
+  .ci-sub { font-size: 13.5px; color: var(--muted); line-height: 1.45; }
+  .ci-nt { font-family: 'Space Mono', monospace; font-size: 10.5px; color: var(--faint); }
+  .ci-cap { margin: 10px 0 0; font-size: 12px; color: var(--faint); }
+</style>

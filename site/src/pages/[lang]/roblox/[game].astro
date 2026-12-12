@@ -8,9 +8,11 @@ import CodeCard from "../../../components/CodeCard.astro";
 import CopyScript from "../../../components/CopyScript.astro";
 import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
+import CodeInsights from "../../../components/CodeInsights.astro";
+import RelatedGames from "../../../components/RelatedGames.astro";
 import { existsSync } from "node:fs";
 import { LANGS } from "../../../lib/i18n.mjs";
-import { loadRobloxCatalog, loadRobloxGame } from "../../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated } from "../../../lib/roblox.mjs";
 import { robloxGamePaths, robloxHome } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 import { langkahRedeem, LANGKAH_STANDAR } from "../../../lib/robloxSteps.mjs";
@@ -28,6 +30,14 @@ if (!g) return Astro.redirect(`/${lang}/roblox/`);
 
 const my = monthYear(lang);
 const ytPlaylist = await ytPlaylistUrl(g.id); // tautan playlist kode di YouTube (opsional)
+
+// Game serupa (tautan internal antar halaman game — lihat loadRobloxRelated).
+const related = (await loadRobloxRelated(g.id)).map((r) => ({
+  name: r.name,
+  href: `/${lang}/roblox/${r.slug}/`,
+  icon: r.icon,
+  meta: r.activeCount ? (id ? `${r.activeCount} kode aktif` : `${r.activeCount} active code${r.activeCount === 1 ? "" : "s"}`) : null,
+}));
 const ARCHIVE_CAP = 300; // = ARCHIVE_CAP di worker/fetch-roblox.mjs (batas arsip/game)
 const atCap = g.archive.length >= ARCHIVE_CAP; // mentok → teks "never deleted" tak akurat
 const ARCH_PAGE = 20; // arsip dipaginasi 20/halaman (klien)
@@ -308,6 +318,8 @@ const adaAlt = _kode.length > 0 && _kode.filter((c) => c.altCode).length / _kode
       <nav data-code-pager aria-label="Pagination" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px; margin-top:26px;"></nav>
     </section>
 
+    <CodeInsights lang={lang} name={g.name} active={g.active} archive={g.archive} accent="var(--acc2)" />
+
     <!-- CARA REDEEM -->
     <section style="margin-bottom:38px;">
       <h2 style={SectionHead}>{id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`}</h2>
@@ -393,6 +405,8 @@ const adaAlt = _kode.length > 0 && _kode.filter((c) => c.altCode).length / _kode
         ))}
       </div>
     </section>
+    <RelatedGames lang={lang} title={id ? "Kode game Roblox serupa" : "Codes for similar Roblox games"} items={related} accent="var(--acc2)" />
+
   </main>
 
   <Footer lang={lang} updatedAt={g.updatedAt} />

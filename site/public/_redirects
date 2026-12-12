@@ -1,6 +1,8 @@
 # Cloudflare Pages redirects.
 # Root → beranda bahasa default (ID). 302 supaya bisa ganti default nanti tanpa cache permanen.
-/            /id    302
+# Target BER-SLASH: dulu "/id" → CF menambah 308 ke "/id/" = rantai 2 lompatan
+# (terlihat di Search Console, Des 2026). Langsung ke "/id/" = 1 lompatan.
+/            /id/   302
 
 # Game: URL id lama → slug keyword (301 permanen). Cover versi tanpa- & dengan-
 # trailing-slash (CF pakai trailingSlash:always). Target ber-slash biar 1 hop.

@@ -2,7 +2,9 @@
 // Root: arahkan ke bahasa default (ID). Situs statis, jadi memakai meta-refresh;
 // di Cloudflare Pages nanti bisa diganti redirect 302 via _redirects.
 import { DEFAULT_LANG } from "../lib/i18n.mjs";
-const to = `/${DEFAULT_LANG}`;
+// Ber-slash: "/id" sendiri hanya redirect 308 ke "/id/" (trailingSlash:always),
+// dan canonical tak boleh menunjuk URL yang me-redirect.
+const to = `/${DEFAULT_LANG}/`;
 ---
 
 <!doctype html>
