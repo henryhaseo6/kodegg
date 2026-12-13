@@ -34,6 +34,9 @@ async function aktif(env, url) {
   return memo.set;
 }
 
+// Kunci cache tepi per game — dipakai GET (isi) & POST (buang setelah suara baru).
+const kunciCache = (origin, g) => new Request(`${origin}/api/vote?g=${encodeURIComponent(g)}`, { method: "GET" });
+
 export async function onRequestGet({ request, env }) {
   if (!env.DB) return jawab({ ok: false, alasan: "db" }, 503);
   const url = new URL(request.url);
@@ -41,7 +44,7 @@ export async function onRequestGet({ request, env }) {
   if (!sahGame(g)) return jawab({ ok: false, alasan: "g" }, 400);
   // Cache tepi 60 detik per game: satu kueri D1 per menit per halaman ramai.
   const cache = caches.default;
-  const kunci = new Request(`${url.origin}/api/vote?g=${encodeURIComponent(g)}`, { method: "GET" });
+  const kunci = kunciCache(url.origin, g);
   const ada = await cache.match(kunci);
   if (ada) return ada;
   await pastikanSkema(env.DB);
@@ -52,6 +55,12 @@ export async function onRequestGet({ request, env }) {
 
 export async function onRequestPost({ request, env }) {
   if (!env.DB) return jawab({ ok: false, alasan: "db" }, 503);
+  // Hanya dari situs ini. Form di situs lain bisa mengirim POST text/plain
+  // tanpa preflight CORS; mewajibkan JSON + Origin yang sama menutupnya.
+  const url = new URL(request.url);
+  const asal = request.headers.get("origin");
+  if (!(request.headers.get("content-type") ?? "").includes("application/json")) return jawab({ ok: false, alasan: "tipe" }, 415);
+  if (asal && asal !== url.origin) return jawab({ ok: false, alasan: "asal" }, 403);
   let b;
   try {
     b = await request.json();
@@ -67,5 +76,8 @@ export async function onRequestPost({ request, env }) {
   await pastikanSkema(env.DB);
   const ip = await hashIp(request.headers.get("cf-connecting-ip") ?? "?", env.VOTE_SALT || env.PUSH_SECRET || "kodegg");
   const r = await simpan(env.DB, { g: b?.g, c: b?.c, v: b?.v, dev: b?.d, ip }, { aktif: set });
+  // Suara baru → buang cache hitungan game ini, supaya muat ulang halaman
+  // langsung menampilkannya (bukan angka lama hingga 60 detik).
+  if (r.status === 200) await caches.default.delete(kunciCache(url.origin, b.g)).catch(() => {});
   return jawab({ ok: r.status === 200, pesan: r.pesan }, r.status);
 }
