@@ -38,6 +38,7 @@ concurrency:
 
 permissions:
   contents: write # untuk commit codes.json
+  issues: write # alarm sumber beku (worker/alarm-beku.mjs)
 
 jobs:
   fetch:
@@ -106,6 +107,16 @@ jobs:
             echo "::warning::Audit data menemukan masalah TINGGI — lihat log langkah ini."
           fi
           rm -f audit.txt
+
+      # Alarm SUMBER BEKU → GitHub Issue (dikirim GitHub ke email pemilik repo).
+      # Audit di atas sudah menandai "game MOBILE beku" sebagai TINGGI, tapi
+      # ringkasan run tak pernah dibuka: NIKKE beku 27 hari & Whiteout 87 hari
+      # tanpa ada yang tahu. Buka/perbarui satu issue saat ada game beku ≥48 jam,
+      # tutup sendiri saat pulih. Non-blocking, sama seperti audit.
+      - name: Alarm sumber beku (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-beku.mjs || true
 
       # Auto-video YouTube: kode baru run ini → Short (maks 3/hari, Unlisted).
       # Aman-dilewati bila YT belum di-set. Jalan SEBELUM commit → video-state.json
