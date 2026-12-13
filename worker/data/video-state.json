@@ -1,9 +1,7 @@
 {
   "date": "2026-12-12",
-  "todayCount": 20,
+  "todayCount": 21,
   "posted": {
-    "steal-an-anime-pack:EzGems": true,
-    "steal-an-anime-pack:BuublesGift": true,
     "steal-an-anime-pack:DoubleDugeon": true,
     "anime-astral-simulator:UPDATE21": true,
     "anime-astral-simulator:GACHIAKUTA": true,
@@ -4001,9 +3999,19 @@
     "anime-apocalypse:CHAINSAWMAN": true,
     "anime-apocalypse:GUILDBATTLES": true,
     "anime-apocalypse:SUBARU": true,
-    "anime-apocalypse:WORLDBOSS": true
+    "anime-apocalypse:WORLDBOSS": true,
+    "threshold:sorryforep1delay": true,
+    "threshold:anomalyupdate": true
   },
   "log": [
+    {
+      "at": "2026-12-13T07:07:25.702Z",
+      "game": "threshold",
+      "name": "THRESHOLD",
+      "videoId": "RoUBm_wiZ0w",
+      "title": "THRESHOLD Codes (December 2026) 🎁 Semua Kode Aktif Update 13 Desember 2026 — KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-12T21:06:54.394Z",
       "game": "anime-apocalypse",
@@ -6394,14 +6402,6 @@
       "name": "NBA Heroes",
       "videoId": "HTlgqpbgfpk",
       "title": "NBA Heroes Codes (December 2026) 🎁 Kode Terbaru Update 9 Desember 2026 — KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-12-09T09:07:25.322Z",
-      "game": "grab-and-decorate",
-      "name": "Grab and Decorate",
-      "videoId": "Lc9Kw0ZRPSw",
-      "title": "Grab and Decorate Codes (December 2026) 🎁 Kode Terbaru Update 9 Desember 2026 — KodeGG",
       "mode": "upload"
     }
   ],
