@@ -191,3 +191,16 @@ test("normalizeReward: sumber kosong → null, bukan karangan", () => {
   assert.equal(normalizeReward(null), null);
   assert.equal(normalizeReward(undefined), null);
 });
+
+test("arsip eksplisit tanpa reward (editorial, HURUF BESAR) mewarisi ejaan & reward entri aktif", () => {
+  const lama = { game: "dtrav", code: "Glory321", reward: "Diamonds ×100", status: "active", firstSeenAt: "2026-08-01T00:00:00Z", fetchedAt: NOW, stale: true };
+  const mati = { game: "dtrav", code: "GLORY321", reward: null, status: "expired", source: "editorial", expiredAt: "2026-11-02T00:00:00Z" };
+  const { active, archive } = mergeWithPrevious([], [mati], prevWith(lama), new Set(["dtrav"]), NOW, { ci: true });
+  assert.equal(active.length, 0);
+  assert.equal(archive.length, 1);
+  assert.equal(archive[0].code, "Glory321");
+  assert.equal(archive[0].reward, "Diamonds ×100");
+  assert.equal(archive[0].expiredAt, "2026-11-02T00:00:00Z"); // tanggal mati dari sumber, bukan sekarang
+  assert.equal(archive[0].firstSeenAt, "2026-08-01T00:00:00Z");
+  assert.equal(archive[0].stale, undefined);
+});

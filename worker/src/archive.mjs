@@ -189,7 +189,20 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
   };
 
   // (2) Arsip eksplisit dari sumber (section Legacy/Expired).
-  for (const item of freshArchive) addToArchive(item);
+  // Sumber yang cuma menyebut KODE-nya (editorial: huruf besar, tanpa reward)
+  // mewarisi ejaan & reward dari entri AKTIF sebelumnya. Tanpa ini kode aktif
+  // "Glory321" (Dragon Traveler, Des 2026) diarsip sebagai "GLORY321" tanpa
+  // hadiah — dan entri aktifnya yang lengkap dilewati di langkah (3).
+  const prevAktifByKey = new Map(prevActive.map((p) => [K(p), p]));
+  for (const item of freshArchive) {
+    const lama = prevAktifByKey.get(K(item));
+    if (!lama) {
+      addToArchive(item);
+      continue;
+    }
+    const { stale: _s, ...l } = lama;
+    addToArchive({ ...l, ...item, code: l.code, reward: item.reward ?? l.reward ?? null, date: item.date ?? l.date });
+  }
 
   // (4) Arsip lewat endsAt: sumber masih memajangnya, waktunya sudah habis.
   for (const item of freshKedaluwarsa) addToArchive(tandaiKedaluwarsa(item));

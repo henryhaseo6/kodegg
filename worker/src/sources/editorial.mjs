@@ -487,7 +487,13 @@ export async function fetchEditorial({ games, log = () => {} }) {
           }
         }
         const expiredUnion = new Set();
-        for (const r of ok) for (const c of r.expired) if (CODE_RE.test(c)) expiredUnion.add(c.toUpperCase());
+        const ejaanMati = new Map(); // HURUF BESAR → ejaan asli dari sumber
+        for (const r of ok)
+          for (const c of r.expired)
+            if (CODE_RE.test(c)) {
+              expiredUnion.add(c.toUpperCase());
+              if (!ejaanMati.has(c.toUpperCase())) ejaanMati.set(c.toUpperCase(), c);
+            }
         // Tanggal mati dari sumber yang menyebutnya (game.guide) — tanggal TERAWAL
         // bila lebih dari satu. Tanpa ini arsip mencatat waktu KITA menyadarinya.
         const matiPada = new Map();
@@ -526,7 +532,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
         }
         // Kode di section Expired sumber mana pun → arsip (database kode mati).
         for (const k of expiredUnion) {
-          expiredItems.push({ ...base, code: k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
+          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
           expired.add(`${id}:${k}`);
         }
 
