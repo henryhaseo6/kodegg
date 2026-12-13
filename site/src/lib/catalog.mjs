@@ -4,6 +4,7 @@ import { readJson } from "./jsonCache.mjs";
 import { resolve } from "node:path";
 
 import { GAMES, gameSlug } from "../../../worker/src/games.mjs";
+import { kodeBasi } from "./codes.mjs";
 
 const CACHE = process.env.KODEGG_GAMES ?? resolve(process.cwd(), "../worker/data/games.json");
 const CODES = process.env.KODEGG_CODES ?? resolve(process.cwd(), "../worker/data/codes.json");
@@ -12,7 +13,8 @@ const CODES = process.env.KODEGG_CODES ?? resolve(process.cwd(), "../worker/data
 async function gamesWithActiveCodes() {
   try {
     const d = await readJson(CODES);
-    return new Set((d.active ?? []).map((c) => c.game).filter(Boolean));
+    // Kode basi (sumber mati ≥ BASI_HARI) tak dihitung "punya kode aktif".
+    return new Set((d.active ?? []).filter((c) => !kodeBasi(c)).map((c) => c.game).filter(Boolean));
   } catch {
     return new Set();
   }

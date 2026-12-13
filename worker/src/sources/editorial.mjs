@@ -125,19 +125,29 @@ export const SITES = {
   pocketgamer: {
     // Struktur sama pockettactics: <li><strong>CODE</strong> - reward</li>,
     // batas section = heading "Expired codes".
+    //
+    // Sebagian halaman menaruh pemisah DI DALAM tag tebal —
+    // <li><strong>CODE -</strong> reward</li> (HSR, Des 2026: terbaca 0 kode).
+    // Pola longgar itu HANYA dipakai bila pola ketat tak menemukan satu kode pun.
+    // Diuji di 8 halaman: memakainya untuk semua halaman ikut menyedot kode lama
+    // yang nyangkut di daftar "aktif" mereka (WuWa 6→17 termasuk "expires June
+    // 23rd", 7DS 9→16) — kode-kode yang lalu terhitung KODE BARU & memicu notif.
     url: (slug) => `https://www.pocketgamer.com/${slug}/`,
     parse(html) {
       const cut = html.search(/Expired codes/i);
       const aHtml = cut > 0 ? html.slice(0, cut) : html;
       const eHtml = cut > 0 ? html.slice(cut) : "";
-      const grab = (h) => {
+      const KETAT = /<li>\s*<strong>([A-Za-z0-9]{4,30})<\/strong>([^<]*)/g;
+      const LONGGAR = /<li>\s*<strong>\s*([A-Za-z0-9]{4,30})(?:\s|&nbsp;|[-–—:])*<\/strong>([^<]*)/g;
+      const grab = (h, re) => {
         const out = [];
-        for (const m of h.matchAll(/<li>\s*<strong>([A-Za-z0-9]{4,30})<\/strong>([^<]*)/g)) {
+        for (const m of h.matchAll(re)) {
           out.push({ code: m[1], reward: reward(m[2]) });
         }
         return out;
       };
-      return { active: grab(aHtml), expired: grab(eHtml).map((x) => x.code) };
+      const re = grab(aHtml, KETAT).length ? KETAT : LONGGAR;
+      return { active: grab(aHtml, re), expired: grab(eHtml, re).map((x) => x.code) };
     },
   },
   game8: {
@@ -235,6 +245,10 @@ export const GAMES_CFG = {
     // pockettactics (66 aktif / 45 expired). Diuji 27 Agu 2026: irisannya 55 kode,
     // beda 2 masuk 2 keluar dari daftar beku yang tersimpan — output pasangan ini
     // praktis sama dengan pasangan lama, jadi menukarnya bukan penurunan mutu.
+    //
+    // Des 2026: destructoid IKUT 403 (sejak ~16 Nov, juga dari IP rumah) → NIKKE
+    // kembali tinggal 1 sumber & beku. Kode yang beku >14 hari tak lagi tampil
+    // sebagai aktif di situs (lihat site/src/lib/codes.mjs). Butuh situs kedua.
     sources: {
       pockettactics: "nikke",
       destructoid: "goddess-of-victory-nikke-codes",
@@ -258,7 +272,9 @@ export const GAMES_CFG = {
   wuwa: {
     // Wuthering Waves — sudah punya wuwastatus (tracker khusus), ini lapis kedua:
     // saat wuwastatus 403/berubah layout, kode tetap masuk lewat cross-check.
-    sources: { progameguides: "wuthering-waves/wuthering-waves-codes", pocketgamer: "wuthering-waves/codes", game8: "Wuthering-Waves" },
+    // progameguides dibuang (Des 2026): 403 ke semua klien sejak Agu 2026, cuma
+    // menambah baris gagal tiap jam. Dua sumber tersisa sudah cukup.
+    sources: { pocketgamer: "wuthering-waves/codes", game8: "Wuthering-Waves" },
   },
   nte: {
     // Neverness to Everness — pendamping redeem-code-tracker. game8 & pocketgamer
@@ -274,19 +290,17 @@ export const GAMES_CFG = {
   // dengan 162 kode terdaftar aktif — sumber sebasi itu cuma menambah kode mati
   // ke kolam cross-check. HSR juga tak butuh: API resmi HoYo tetap primer, dan
   // game8 masih hidup sebagai pasangan editorialnya.
-  hsr: { sources: { game8: "Honkai-Star-Rail", progameguides: "honkai-star-rail/honkai-star-rail-codes" } },
+  // progameguides diganti pocketgamer (Des 2026): progameguides 403 sejak Agu
+  // 2026, jadi lapis editorial HSR batal tiap run (1/2 sumber). Halaman HSR
+  // pocketgamer memakai format "<strong>KODE -</strong>" — lihat adapter.
+  hsr: { sources: { game8: "Honkai-Star-Rail", pocketgamer: "honkai-star-rail/codes" } },
   zzz: { sources: { game8: "Zenless-Zone-Zero", pocketgamer: "zenless-zone-zero/codes" } },
-  drr: {
-    // Dragon Raja: ReRise — cross-check pendamping redeem-code-tracker.
-    // destructoid ditambah sebagai sumber ketiga saat progameguides ditutup
-    // Cloudflare (lihat catatan di gov). Datanya tak pernah putus — tracker
-    // tetap primer — tapi tanpa ini lapis editorialnya batal tiap run.
-    sources: {
-      progameguides: "dragon-raja-rerise/dragon-raja-rerise-codes",
-      pocketgamer: "dragon-raja-rerise/codes",
-      destructoid: "dragon-raja-rerise-codes",
-    },
-  },
+  // drr (Dragon Raja: ReRise) DILEPAS dari lapis editorial (Des 2026): dua dari
+  // tiga situsnya (progameguides & destructoid, satu jaringan GAMURS) 403 ke
+  // semua klien, jadi cross-check batal tiap run dan hanya menambah peringatan.
+  // Datanya tak pernah bergantung ke sini — redeem-code-tracker sumber primer.
+  // Pasang lagi bila ada situs kedua yang hidup selain pocketgamer
+  // ("dragon-raja-rerise/codes", masih terbaca 4 kode).
   // Guardian Tales (gtales) DI-HOLD: dihapus dari redeem-code-tracker (404 sejak
   // ~21 Jul 2026) dan tak ada 2 sumber editorial yang bisa dipakai — progameguides
   // OK, tapi pocketgamer/guardian-tales/codes terparse 0 (layoutnya beda) dan

@@ -42,6 +42,14 @@ const id = lang === "id";
 
 const [codes, events] = await Promise.all([loadCodes(), loadEvents(lang)]);
 const gameCodes = codes.active.filter((c) => c.game === gid);
+// Kode BASI: sumbernya tak bisa ditarik ≥ BASI_HARI hari (lib/codes.mjs). Tak
+// dihitung aktif; ditampilkan terlipat di bawah daftar aktif dengan badge CEK DULU.
+const gameBasi = codes.unverified.filter((c) => c.game === gid);
+// Sejak kapan sumbernya mati: fetchedAt TERTUA di antara kode basi game ini.
+const basiSejakIso = gameBasi.map((c) => c.staleSince).filter(Boolean).sort()[0] ?? null;
+const basiSejak = basiSejakIso
+  ? new Date(basiSejakIso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" })
+  : null;
 const ytPlaylist = await ytPlaylistUrl(gid); // tautan playlist kode di YouTube (opsional)
 const gameEvents = events.events.filter((e) => e.game === gid);
 // Arsip kode kedaluwarsa (disimpan sbg database, TANPA cap → forever). Dipaginasi
@@ -103,10 +111,13 @@ faqs.push({
 });
 
 const my = monthYear(lang);
+// Jangan klaim "(Masih Aktif)" bila yang ada cuma kode basi — daftarnya justru
+// belum bisa dipastikan masih berlaku.
+const klaimAktif = gameCodes.length > 0 || gameBasi.length === 0;
 const meta = {
   title: id
-    ? `Kode Redeem ${gameMeta.name} ${my} (Masih Aktif) — KodeGG`
-    : `${gameMeta.name} Redeem Codes ${my} (Active) — KodeGG`,
+    ? `Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`
+    : `${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`,
   desc: id
     ? `Kode redeem ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Diperbarui otomatis tiap jam.`
     : `Latest active ${gameMeta.name} redeem codes for ${my} plus live events. Auto-updated hourly.`,
@@ -282,6 +293,23 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
           }
           <nav data-code-pager class="kp-pager" aria-label="Pagination"></nav>
           {gameCodes.length > 0 && <a class="gp-more" href={`${route("codes", lang)}?game=${gid}`}>{id ? "lihat di halaman semua kode →" : "see on the all-codes page →"}</a>}
+          {
+            gameBasi.length > 0 && (
+              <div class="gp-basi">
+                <p class="gp-basi-note">
+                  <b>{id ? "Sumber kode sedang tidak bisa dihubungi" : "Code source currently unreachable"}</b>
+                  {id
+                    ? ` — sejak ${basiSejak}. ${gameBasi.length} kode di bawah terakhir tercatat aktif, tapi belum bisa kami pastikan masih berlaku. Coba dulu di game; begitu sumbernya pulih, daftarnya diperbarui otomatis.`
+                    : ` — since ${basiSejak}. The ${gameBasi.length} codes below were last seen active, but we can't confirm they still work. Try them in-game first; the list updates automatically once the source recovers.`}
+                </p>
+                <details class="gp-basi-list">
+                  <summary>{id ? `Lihat ${gameBasi.length} kode belum terverifikasi` : `Show ${gameBasi.length} unverified codes`}</summary>
+                  <div class="kr-head kr-g0" aria-hidden="true"><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
+                  <div>{gameBasi.map((card) => <CodeRow card={card} lang={lang} linkGame={false} hideGame />)}</div>
+                </details>
+              </div>
+            )
+          }
         </section>
 
         <AdSlot kind="inline" lang={lang} />
