@@ -16,7 +16,8 @@ import CodeInsights from "../../../components/CodeInsights.astro";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import { existsSync } from "node:fs";
 import { LANGS } from "../../../lib/i18n.mjs";
-import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated } from "../../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated, loadRobloxGenreHubs } from "../../../lib/roblox.mjs";
+import { RGENRE_LABEL, genreHubPath } from "../../../lib/robloxGenres.mjs";
 import { archiveDeathDate } from "../../../lib/codes.mjs";
 import { robloxGamePaths, robloxHome } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
@@ -34,6 +35,12 @@ const g = await loadRobloxGame(slug);
 if (!g) return Astro.redirect(`/${lang}/roblox/`);
 
 const my = monthYear(lang);
+// Genre yang punya hub (lib/robloxGenres.mjs): genre pertama jadi level
+// breadcrumb, semuanya jadi tautan di kepala halaman. Game tanpa genre ber-hub
+// tetap punya breadcrumb KodeGG / Roblox / nama game.
+const hubBySlugKey = new Map((await loadRobloxGenreHubs()).map((h) => [h.key, h]));
+const genreHubs = (g.genres ?? []).map((k) => hubBySlugKey.get(k)).filter(Boolean);
+const genreUtama = genreHubs[0] ?? null;
 const ytPlaylist = await ytPlaylistUrl(g.id); // tautan playlist kode di YouTube (opsional)
 
 // Game serupa (tautan internal antar halaman game — lihat loadRobloxRelated).
@@ -138,7 +145,8 @@ const jsonLd = [
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "KodeGG", item: `${site}/${lang}/` },
       { "@type": "ListItem", position: 2, name: "Roblox", item: `${site}${robloxHome(lang)}` },
-      { "@type": "ListItem", position: 3, name: g.name, item: `${site}/${lang}/roblox/${slug}/` },
+      ...(genreUtama ? [{ "@type": "ListItem", position: 3, name: genreUtama.label, item: `${site}${genreHubPath(lang, genreUtama.slug)}` }] : []),
+      { "@type": "ListItem", position: genreUtama ? 4 : 3, name: g.name, item: `${site}/${lang}/roblox/${slug}/` },
     ],
   },
 ];
@@ -171,12 +179,13 @@ const archRows = g.archive.map((c) => ({ code: c.code, reward: c.reward, dead: a
 const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
 ---
 
-<Base lang={lang} title={meta.title} description={meta.desc} paths={robloxGamePaths(slug)} jsonLd={jsonLd} ogImage={existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png"}>
+<Base lang={lang} title={meta.title} description={meta.desc} paths={robloxGamePaths(slug)} jsonLd={jsonLd} noindex={!g.indexable} ogImage={existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png"}>
   <Header lang={lang} active={null} paths={robloxGamePaths(slug)} />
   <Breadcrumb
     items={[
       { label: "KodeGG", href: `/${lang}/` },
       { label: "Roblox", href: robloxHome(lang) },
+      ...(genreUtama ? [{ label: genreUtama.label, href: genreHubPath(lang, genreUtama.slug) }] : []),
       { label: g.name },
     ]}
   />
@@ -192,7 +201,9 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             : <span title={id ? "Pemain konkuren (data resmi Roblox, tiap jam)" : "Concurrent players (official Roblox data, hourly)"}><b>{fmtPlayers(g.players || 0)}</b> {id ? "pemain" : "players"}</span>}
           <span> · <b>{g.active.length}</b> {id ? "kode aktif" : "active codes"}</span>
           {g.verifiedCount > 0 && <span class="gp-ok"> · ✓ {g.verifiedCount} {id ? "terverifikasi" : "verified"}</span>}
-          {g.genres?.length ? <span> · {g.genres.slice(0, 2).join(" · ")}</span> : null}
+          {genreHubs.length
+            ? <span> · {genreHubs.slice(0, 2).map((h, i) => <>{i > 0 && " · "}<a class="gp-genre" href={genreHubPath(lang, h.slug)}>{h.label}</a></>)}</span>
+            : g.genres?.length ? <span> · {g.genres.slice(0, 2).map((k) => RGENRE_LABEL[k] ?? k).join(" · ")}</span> : null}
         </span>
       </div>
       <div class="gp-acts">

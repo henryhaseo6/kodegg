@@ -48,6 +48,10 @@
 .rb .kp-pager button.on { background: var(--rbx); border-color: var(--rbx); color: #0b0716; }
 .rb-blk { display: flex; flex-direction: column; gap: 8px; padding: 16px 20px; border-bottom: 1px solid var(--line); }
 .rb-lbl { font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); text-transform: uppercase; }
+.rb-gh { display: flex; flex-wrap: wrap; gap: 6px; }
+.rb-gh a { font-family: var(--mono); font-size: 11.5px; font-weight: 700; color: var(--txt); text-decoration: none; padding: 5px 9px; border: 1px solid var(--line3); }
+.rb-gh a:hover { border-color: var(--rbx); color: var(--rbx); }
+.rb-gh small { color: var(--faint); font-weight: 400; }
 .rb-tile { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid var(--line3); text-decoration: none; color: var(--txt); }
 .rb-tile:hover { border-color: var(--rbx); }
 .rb-tile svg { color: var(--rbx); flex: none; }

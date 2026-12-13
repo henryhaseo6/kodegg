@@ -9,7 +9,8 @@ import RobloxNav from "../../../components/RobloxNav.astro";
 import CopyScript from "../../../components/CopyScript.astro";
 import "../../../styles/roblox.css";
 import { LANGS } from "../../../lib/i18n.mjs";
-import { loadRobloxCatalog, loadRobloxHome, loadRobloxThisWeek, loadRobloxPromo } from "../../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxHome, loadRobloxThisWeek, loadRobloxPromo, loadRobloxGenreHubs } from "../../../lib/roblox.mjs";
+import { RGENRE_LABEL as RGENRE, RGENRE_ORDER as GORDER, genreHubPath } from "../../../lib/robloxGenres.mjs";
 import { robloxHomePaths } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 
@@ -34,13 +35,9 @@ const PAGE = 30; // baris tabel per halaman
 const promo = await loadRobloxPromo();
 const latest = home.top.slice(0, 8); // kode Roblox terbaru (maks 2 per game)
 
-// Label genre Roblox (istilah game — sama ID/EN). Chip hanya utk genre yg ada.
-const RGENRE = {
-  anime: "Anime", rpg: "RPG", adventure: "Adventure", sports: "Sports",
-  fighting: "Fighting", td: "Tower Defense", simulator: "Simulator",
-  casual: "Casual", roleplay: "Roleplay", mmorpg: "MMORPG", survival: "Survival",
-};
-const GORDER = ["anime", "rpg", "sports", "fighting", "td", "simulator", "adventure", "survival", "casual", "roleplay", "mmorpg"];
+// Label & urutan genre dari lib/robloxGenres.mjs (dipakai juga hub per genre).
+// Chip hanya utk genre yg ada.
+const genreHubs = await loadRobloxGenreHubs();
 const present = new Set(games.flatMap((g) => g.genres));
 const genreFilters = GORDER.filter((k) => present.has(k));
 
@@ -171,6 +168,16 @@ function fmtPlayers(n) {
           </a>
         </div>
         <AdSlot kind="side" lang={lang} />
+        {genreHubs.length > 0 && (
+          <nav class="rb-blk" aria-label={id ? "Kode Roblox per genre" : "Roblox codes by genre"}>
+            <span class="rb-lbl">{id ? "Kode per genre" : "Codes by genre"}</span>
+            <div class="rb-gh">
+              {genreHubs.map((h) => (
+                <a href={genreHubPath(lang, h.slug)}>{h.label} <small>{h.games.length}</small></a>
+              ))}
+            </div>
+          </nav>
+        )}
         {latest.length > 0 && (
           <div class="rb-blk">
             <span class="rb-lbl">{id ? "Kode Roblox terbaru" : "Latest Roblox codes"}</span>
