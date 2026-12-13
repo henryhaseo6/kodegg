@@ -137,7 +137,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
           {topRoblox.length > 0 && (
             <span class="hp-tabs" role="tablist" aria-label={id ? "Jenis kode" : "Code type"}>
               <button type="button" role="tab" aria-selected="true" data-tab="m">MOBILE</button>
-              <button type="button" role="tab" aria-selected="false" data-tab="r" class="rb">ROBLOX<span class="hp-tag-hot" aria-hidden="true">HOT</span></button>
+              <button type="button" role="tab" aria-selected="false" data-tab="r" class="rb">ROBLOX<svg class="hp-api" viewBox="0 0 24 24" width="17" height="19" aria-hidden="true" focusable="false"><defs><linearGradient id="hp-api-luar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d3d" /><stop offset="0.55" stop-color="#ff7a2f" /><stop offset="1" stop-color="#ffb13c" /></linearGradient><linearGradient id="hp-api-dalam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f" /><stop offset="1" stop-color="#fff4b8" /></linearGradient></defs><path class="hp-api-luar" fill="url(#hp-api-luar)" d="M12 1.5c.6 3.1-.9 5-2.6 6.9C7.8 10.2 6 12.2 6 15.3 6 19.1 8.7 22.5 12 22.5s6-3.3 6-7.1c0-2.7-1.3-4.6-2.7-6.1-.3 1.5-1 2.6-2.1 3.1.5-3.5-.3-7.3-1.2-10.7z" /><path class="hp-api-dalam" fill="url(#hp-api-dalam)" d="M12 22.5c-1.9 0-3.3-1.6-3.3-3.5 0-1.7 1-2.7 2-3.7.6-.6 1.1-1.3 1.2-2.4 1.4 1 3.4 3 3.4 5.9 0 2.2-1.4 3.7-3.3 3.7z" /></svg></button>
             </span>
           )}
           <span class="hp-fill"></span>
@@ -339,8 +339,30 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
     0%, 100% { box-shadow: inset 0 0 0 1px var(--rbx), 0 0 5px rgba(169, 148, 255, 0.35); }
     50% { box-shadow: inset 0 0 0 1px var(--rbx), 0 0 14px rgba(169, 148, 255, 0.8); }
   }
-  .hp-tag-hot { position: absolute; top: -9px; right: -9px; z-index: 1; padding: 1px 4px; background: var(--danger); color: #fff; font-size: 8.5px; font-weight: 800; letter-spacing: 0.06em; line-height: 1.25; pointer-events: none; }
-  @media (prefers-reduced-motion: reduce) { .hp-tabs button.rb { animation: none; } }
+  /* Ikon api menyala di pojok kanan atas tab ROBLOX — SVG sendiri, BUKAN emoji
+     (aturan CLAUDE.md). Api luar bergoyang dari pangkalnya, inti kuningnya
+     berdenyut dengan irama berbeda supaya terlihat hidup, plus pendar oranye. */
+  .hp-api { position: absolute; top: -13px; right: -10px; z-index: 1; overflow: visible; pointer-events: none; filter: drop-shadow(0 0 3px rgba(255, 122, 47, 0.85)); animation: hp-api-pendar 1.6s ease-in-out infinite; }
+  .hp-api-luar, .hp-api-dalam { transform-box: fill-box; transform-origin: 50% 100%; }
+  .hp-api-luar { animation: hp-api-goyang 0.9s ease-in-out infinite; }
+  .hp-api-dalam { animation: hp-api-inti 0.7s ease-in-out infinite; }
+  @keyframes hp-api-goyang {
+    0%, 100% { transform: rotate(-3deg) scale(1, 1); }
+    30% { transform: rotate(2deg) scale(1.05, 0.95); }
+    60% { transform: rotate(-1deg) scale(0.96, 1.07); }
+    80% { transform: rotate(2.5deg) scale(1.03, 0.98); }
+  }
+  @keyframes hp-api-inti {
+    0%, 100% { transform: scale(1, 1); }
+    50% { transform: scale(0.9, 1.14); }
+  }
+  @keyframes hp-api-pendar {
+    0%, 100% { filter: drop-shadow(0 0 2px rgba(255, 122, 47, 0.6)); }
+    50% { filter: drop-shadow(0 0 5px rgba(255, 90, 40, 1)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hp-tabs button.rb, .hp-api, .hp-api-luar, .hp-api-dalam { animation: none; }
+  }
   .hp-ph a[hidden], .hp-pane[hidden] { display: none; }
   .hp-allrow { display: block; padding: 10px 20px 12px; font-size: 12px; color: var(--acc); text-decoration: none; }
   .hp-allrow.rbx { color: var(--rbx); }
