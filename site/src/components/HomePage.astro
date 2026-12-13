@@ -137,7 +137,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
           {topRoblox.length > 0 && (
             <span class="hp-tabs" role="tablist" aria-label={id ? "Jenis kode" : "Code type"}>
               <button type="button" role="tab" aria-selected="true" data-tab="m">MOBILE</button>
-              <button type="button" role="tab" aria-selected="false" data-tab="r" class="rb">ROBLOX</button>
+              <button type="button" role="tab" aria-selected="false" data-tab="r" class="rb">ROBLOX<span class="hp-tag-hot" aria-hidden="true">HOT</span></button>
             </span>
           )}
           <span class="hp-fill"></span>
@@ -321,12 +321,26 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
   .hp-chip.rbx b { color: var(--rbx); }
   .hp-chip b.new { background: var(--acc); color: var(--ink); padding: 0 5px; }
   .hp-chip:hover { border-color: var(--acc); }
+  /* Chip game Roblox berborder ungu (warna vertikal Roblox) supaya beda dari game mobile. */
+  .hp-chip.rbx { border-color: rgba(169, 148, 255, 0.7); }
+  .hp-chip.rbx:hover { border-color: var(--rbx); background: #15122a; }
   .hp-chip.add { color: var(--muted); border-style: dashed; }
   .hp-ph h2:has(+ .hp-tabs) { flex: 0 1 auto; }
   .hp-tabs { display: flex; border: 1px solid var(--line3); }
   .hp-tabs button { cursor: pointer; background: none; border: 0; padding: 4px 10px; font-family: var(--mono); font-size: 10.5px; font-weight: 700; color: var(--muted); }
   .hp-tabs button[aria-selected="true"] { background: var(--surface2); color: var(--acc); }
   .hp-tabs button.rb[aria-selected="true"] { background: #15122a; color: var(--rbx); }
+  /* Tab ROBLOX dibuat menonjol (Des 2026): banyak pengunjung tak sadar tab ini
+     bisa diklik. Border ungu berpendar + tag HOT merah di pojok kanan atas.
+     Border lewat inset box-shadow supaya ukuran tab tak berubah. */
+  .hp-tabs button.rb { position: relative; color: var(--rbx); box-shadow: inset 0 0 0 1px var(--rbx), 0 0 10px rgba(169, 148, 255, 0.55); animation: hp-rbx-nyala 2.4s ease-in-out infinite; }
+  .hp-tabs button.rb:hover { background: #15122a; }
+  @keyframes hp-rbx-nyala {
+    0%, 100% { box-shadow: inset 0 0 0 1px var(--rbx), 0 0 5px rgba(169, 148, 255, 0.35); }
+    50% { box-shadow: inset 0 0 0 1px var(--rbx), 0 0 14px rgba(169, 148, 255, 0.8); }
+  }
+  .hp-tag-hot { position: absolute; top: -9px; right: -9px; z-index: 1; padding: 1px 4px; background: var(--danger); color: #fff; font-size: 8.5px; font-weight: 800; letter-spacing: 0.06em; line-height: 1.25; pointer-events: none; }
+  @media (prefers-reduced-motion: reduce) { .hp-tabs button.rb { animation: none; } }
   .hp-ph a[hidden], .hp-pane[hidden] { display: none; }
   .hp-allrow { display: block; padding: 10px 20px 12px; font-size: 12px; color: var(--acc); text-decoration: none; }
   .hp-allrow.rbx { color: var(--rbx); }
