@@ -9,7 +9,8 @@ import { LANGS } from "../lib/i18n.mjs";
 import { loadCatalog } from "../lib/catalog.mjs";
 import { loadCodes } from "../lib/codes.mjs";
 import { loadFeed } from "../lib/feed.mjs";
-import { loadRobloxCatalog, loadRobloxHome } from "../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "../lib/roblox.mjs";
+import { HUB_PER_PAGE, genreHubPath } from "../lib/robloxGenres.mjs";
 import { PAGE_KEYS, route, langPaths } from "../lib/routes.mjs";
 
 const SITE = "https://kodegg.com";
@@ -62,7 +63,16 @@ export async function GET() {
   // halaman itu dibuat adalah menyasar kueri generik ("roblox game codes this
   // week", 135rb/bln), dan halaman SEO yang tak terdaftar praktis tak ada.
   entries.push({ paths: { id: "/id/roblox/codes-this-week", en: "/en/roblox/codes-this-week" }, lastmod: robloxMod });
-  for (const g of robloxGames) entries.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(g.lastChangeMs ?? 0, robloxMod) });
+  // Halaman game ber-noindex (game hilang / kode terakhir mati > 30 hari, lihat
+  // robloxIndexable) tak dimasukkan: sitemap = daftar halaman yang MINTA diindeks.
+  for (const g of robloxGames.filter((x) => x.indexable))
+    entries.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(g.lastChangeMs ?? 0, robloxMod) });
+  // Hub per genre (+ halaman lanjutannya): pintu masuk crawl ke halaman game.
+  for (const h of await loadRobloxGenreHubs()) {
+    const lastmod = hariDari(Math.max(...h.games.map((x) => x.lastChangeMs ?? 0)), robloxMod);
+    for (let n = 1; n <= Math.ceil(h.games.length / HUB_PER_PAGE); n++)
+      entries.push({ paths: { id: genreHubPath("id", h.slug, n), en: genreHubPath("en", h.slug, n) }, lastmod });
+  }
 
   const body =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +

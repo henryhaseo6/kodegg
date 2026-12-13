@@ -1,0 +1,209 @@
+---
+// Hub per genre Roblox: /{lang}/roblox/genre/{genre}/ (+ /2/, /3/ …).
+//
+// Tujuan utamanya tautan internal (lihat lib/robloxGenres.mjs): halaman kecil
+// berisi ≤ HUB_PER_PAGE tautan ke halaman game, semuanya HTML statis (tanpa
+// filter/paginasi JS), supaya Google bisa menelusuri ke tiap game. Sekaligus
+// jadi halaman untuk kueri generik "kode roblox {genre}".
+import AdSlot from "../../../../../components/AdSlot.astro";
+import Base from "../../../../../layouts/Base.astro";
+import Header from "../../../../../components/Header.astro";
+import Footer from "../../../../../components/Footer.astro";
+import RobloxNav from "../../../../../components/RobloxNav.astro";
+import Breadcrumb from "../../../../../components/Breadcrumb.astro";
+import "../../../../../styles/roblox.css";
+import { LANGS } from "../../../../../lib/i18n.mjs";
+import { loadRobloxGenreHubs, loadRobloxHome } from "../../../../../lib/roblox.mjs";
+import { RGENRE_LABEL, HUB_PER_PAGE, genreHubPath } from "../../../../../lib/robloxGenres.mjs";
+import { robloxHome } from "../../../../../lib/routes.mjs";
+import { monthYear } from "../../../../../lib/seo.mjs";
+
+export async function getStaticPaths() {
+  const hubs = await loadRobloxGenreHubs();
+  return LANGS.flatMap((lang) =>
+    hubs.flatMap((hub) => {
+      const total = Math.ceil(hub.games.length / HUB_PER_PAGE);
+      return Array.from({ length: total }, (_, i) => ({
+        params: { lang, genre: hub.slug, page: i === 0 ? undefined : String(i + 1) },
+        props: { slug: hub.slug, pageNo: i + 1, total },
+      }));
+    }),
+  );
+}
+
+const { lang } = Astro.params;
+const { slug, pageNo, total } = Astro.props;
+const id = lang === "id";
+const hubs = await loadRobloxGenreHubs();
+const hub = hubs.find((h) => h.slug === slug);
+const home = await loadRobloxHome(0);
+const my = monthYear(lang);
+const start = (pageNo - 1) * HUB_PER_PAGE;
+const games = hub.games.slice(start, start + HUB_PER_PAGE);
+const totalKode = hub.games.reduce((n, g) => n + g.activeCount, 0);
+const label = hub.label;
+const nf = new Intl.NumberFormat(id ? "id-ID" : "en-GB");
+const hal = pageNo > 1 ? (id ? ` — Hal. ${pageNo}` : ` — Page ${pageNo}`) : "";
+
+const paths = { id: genreHubPath("id", slug, pageNo), en: genreHubPath("en", slug, pageNo) };
+const contoh = hub.games.slice(0, 3).map((g) => g.name).join(", ");
+const meta = id
+  ? {
+      title: `Kode Roblox ${label} ${my}${hal} — ${hub.games.length} Game | KodeGG`,
+      desc: `Kode aktif ${my} untuk ${hub.games.length} game Roblox ${label} (${contoh}, dll). ${nf.format(totalKode)} kode, diurutkan dari game paling ramai, diperbarui tiap jam.`,
+    }
+  : {
+      title: `Roblox ${label} Game Codes ${my}${hal} — ${hub.games.length} Games | KodeGG`,
+      desc: `Active ${my} codes for ${hub.games.length} Roblox ${label} games (${contoh}, and more). ${nf.format(totalKode)} codes, sorted by most played, updated hourly.`,
+    };
+
+const site = Astro.site.href.replace(/\/$/, "");
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "KodeGG", item: `${site}/${lang}/` },
+      { "@type": "ListItem", position: 2, name: "Roblox", item: `${site}${robloxHome(lang)}` },
+      { "@type": "ListItem", position: 3, name: label, item: `${site}${genreHubPath(lang, slug)}` },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: id ? `Kode Roblox ${label}` : `Roblox ${label} codes`,
+    itemListElement: games.map((g, i) => ({
+      "@type": "ListItem",
+      position: start + i + 1,
+      url: `${site}/${lang}/roblox/${g.slug}/`,
+      name: g.name,
+    })),
+  },
+];
+
+// Pemain konkuren → ringkas (270.7K / 1.2M). Sama dengan hub /roblox/.
+function fmtPlayers(n) {
+  if (n >= 1e6) {
+    const m = (n / 1e6).toFixed(1);
+    return (m.endsWith(".0") ? m.slice(0, -2) : m) + "M";
+  }
+  if (n >= 1e3) return Math.round(n / 1e3) + "K";
+  return String(n);
+}
+---
+
+<Base lang={lang} title={meta.title} description={meta.desc} paths={paths} jsonLd={jsonLd} ogImage="/assets/og/roblox-hub.png">
+  <Header lang={lang} active={null} paths={paths} />
+  <Breadcrumb
+    items={[
+      { label: "KodeGG", href: `/${lang}/` },
+      { label: "Roblox", href: robloxHome(lang) },
+      pageNo > 1 ? { label, href: genreHubPath(lang, slug) } : { label },
+      ...(pageNo > 1 ? [{ label: id ? `Hal. ${pageNo}` : `Page ${pageNo}` }] : []),
+    ]}
+  />
+  <RobloxNav lang={lang} active={null} />
+  <main id="main" class="rb">
+    <section class="rb-top">
+      <div>
+        <span class="rb-kick"><span class="kp-dot" aria-hidden="true"></span>{`ROBLOX · GENRE · ${label.toUpperCase()}`}</span>
+        <h1>{id ? `Kode Roblox ${label}` : `Roblox ${label} codes`}</h1>
+        <p>
+          {id
+            ? `Kode aktif ${my} untuk ${hub.games.length} game Roblox bergenre ${label}, diurutkan dari yang paling banyak dimainkan sekarang. Klik game untuk lihat semua kodenya dan cara redeem.`
+            : `Active ${my} codes for ${hub.games.length} Roblox ${label} games, sorted by how many people are playing right now. Click a game for all its codes and how to redeem them.`}
+        </p>
+      </div>
+      <div class="rb-stats">
+        {[[hub.games.length, id ? "game" : "games"], [totalKode, id ? "kode aktif" : "active codes"], [`${pageNo}/${total}`, id ? "halaman" : "page"]].map(([n, lb]) => (
+          <span><b>{typeof n === "number" ? nf.format(n) : n}</b>{lb}</span>
+        ))}
+      </div>
+    </section>
+
+    <div class="rb-body">
+      <section class="rb-main" aria-label={id ? `Game Roblox ${label}` : `Roblox ${label} games`}>
+        <nav class="rb-ctl rb-chips gh-genres" aria-label="Genre">
+          <a class="kp-chip" href={robloxHome(lang)}>{id ? "Semua" : "All"}</a>
+          {hubs.map((h) => (
+            <a class:list={["kp-chip", { on: h.slug === slug }]} href={genreHubPath(lang, h.slug)} aria-current={h.slug === slug ? "page" : undefined}>
+              {h.label} <small>{h.games.length}</small>
+            </a>
+          ))}
+        </nav>
+        <div class="rb-head" aria-hidden="true"><span>#</span><span>GAME</span><span>{id ? "PEMAIN" : "PLAYERS"}</span><span>GENRE</span><span>{id ? "KODE" : "CODES"}</span><span>✓</span></div>
+        <div>
+          {games.map((g, i) => (
+            <a href={`/${lang}/roblox/${g.slug}/`} class="rb-row">
+              <span class="rb-rank">{start + i + 1}</span>
+              <span class="rb-g">
+                <span class="rb-ic"><img src={g.icon} alt="" width="30" height="30" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'" /></span>
+                <span class="rb-name">{g.name}</span>
+              </span>
+              <span class="rb-pl" title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}><i aria-hidden="true"></i><b>{fmtPlayers(g.players || 0)}</b> <span class="rb-pl-lb">{id ? "sedang main" : "playing now"}</span></span>
+              <span class="rb-gen">{g.genres.slice(0, 2).map((k) => RGENRE_LABEL[k] ?? k).join(" · ")}</span>
+              <span class="rb-n">{`${g.activeCount} ${id ? "kode" : "codes"}`}</span>
+              <span class="rb-ver" title={g.verified ? (id ? "Kode dikonfirmasi situs editorial" : "Codes confirmed by an editorial site") : undefined}>{g.verified ? "✓" : ""}</span>
+            </a>
+          ))}
+        </div>
+        {total > 1 && (
+          <nav class="kp-pager gh-pager" aria-label={id ? "Halaman" : "Pages"}>
+            {pageNo > 1 && <a href={genreHubPath(lang, slug, pageNo - 1)} rel="prev">‹</a>}
+            {Array.from({ length: total }, (_, i) => i + 1).map((n) =>
+              n === pageNo ? <span class="on" aria-current="page">{n}</span> : <a href={genreHubPath(lang, slug, n)}>{n}</a>,
+            )}
+            {pageNo < total && <a href={genreHubPath(lang, slug, pageNo + 1)} rel="next">›</a>}
+          </nav>
+        )}
+        <AdSlot kind="inline" lang={lang} />
+      </section>
+
+      <aside class="rb-side">
+        <div class="rb-blk">
+          <a class="rb-tile" href={robloxHome(lang)}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg>
+            <span>
+              <b>{id ? "SEMUA GAME ROBLOX" : "ALL ROBLOX GAMES"}</b>
+              <small>{id ? "Cari game, urutkan berdasarkan kode terbaru atau terpopuler" : "Search games, sort by newest codes or most popular"}</small>
+            </span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="rb-tile" href={`/${lang}/roblox/codes-this-week/`}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+            <span>
+              <b>{id ? "KODE MINGGU INI" : "CODES THIS WEEK"}</b>
+              <small>{id ? "Kode yang rilis 7 hari terakhir, lengkap dengan tanggalnya" : "Codes released in the last 7 days, each with its date"}</small>
+            </span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <AdSlot kind="side" lang={lang} />
+      </aside>
+    </div>
+  </main>
+  <Footer lang={lang} updatedAt={home.updatedAt} />
+</Base>
+
+<style>
+  .gh-genres a { text-decoration: none; }
+  .gh-genres small { color: var(--faint); font-weight: 400; margin-left: 2px; }
+  .gh-pager a,
+  .gh-pager span.on {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    box-sizing: border-box;
+    border: 1px solid var(--line2);
+    color: var(--txt);
+    text-decoration: none;
+  }
+  .gh-pager a:hover { border-color: var(--acc); color: var(--acc); }
+  .gh-pager span.on { background: var(--acc); border-color: var(--acc); color: var(--ink); padding: 0 10px; }
+</style>

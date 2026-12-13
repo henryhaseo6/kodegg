@@ -10,6 +10,7 @@
 import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
+import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
 const DATA_DIR = dirname(CACHE);
@@ -99,6 +100,36 @@ const arsipPerGame = memoOnFiles(ARSIP, async () => {
   for (const c of await readRobloxArchive()) (per[c.game] ??= []).push(c);
   return per;
 });
+
+// --- HALAMAN YANG LAYAK DIINDEKS ---------------------------------------------
+//
+// Halaman game tanpa kode aktif yang kodenya sudah lama mati diberi noindex
+// (halamannya tetap ada untuk pembaca & tautan) dan dikeluarkan dari sitemap,
+// supaya jatah crawl Google terpakai untuk halaman yang berisi kode.
+//
+// Ambang 30 hari, bukan "begitu kosong": terukur 13 Des 2026, 22 dari 63 game
+// tanpa kode aktif baru kehabisan kode < 14 hari lalu — banyak yang segera
+// dapat kode baru. Kalau langsung noindex, halamannya keluar-masuk indeks, dan
+// halaman yang pernah di-noindex butuh berminggu-minggu untuk kembali.
+const NOINDEX_SETELAH_HARI = 30;
+
+// Kapan kode TERAKHIR sebuah game mati (expiredAt terbaru di arsipnya), ms.
+const kematianTerakhir = memoOnFiles(ARSIP, async () => {
+  const mati = Object.create(null);
+  for (const c of await readRobloxArchive()) {
+    const t = Date.parse(c.expiredAt ?? "") || 0;
+    if (t > (mati[c.game] ?? 0)) mati[c.game] = t;
+  }
+  return mati;
+});
+
+/** Layak diindeks: game masih ada di Roblox DAN (punya kode aktif ATAU kode
+ * terakhirnya mati < NOINDEX_SETELAH_HARI hari lalu). */
+export function robloxIndexable({ activeCount, hilang, lastDeathMs }, now = Date.now()) {
+  if (hilang) return false;
+  if (activeCount > 0) return true;
+  return now - (lastDeathMs || 0) < NOINDEX_SETELAH_HARI * 864e5;
+}
 
 // Pemecah seri srcNew disisipkan SEBELUM firstSeen, menyamai terbaruDulu di
 // worker/make-videos.mjs — kalau tidak, urutan kartu di situs berbeda dari urutan
@@ -196,6 +227,7 @@ export async function loadRobloxSavedCards() {
 export async function loadRobloxCatalog() {
   const raw = await read();
   const games = raw.games ?? {};
+  const mati = await kematianTerakhir();
   const activeByGame = {};
   const newestByGame = {};
   // lastChangeByGame = kapan ISI HALAMAN game ini terakhir berubah = saat kode
@@ -233,7 +265,9 @@ export async function loadRobloxCatalog() {
       // adalah daftar & pencarian, di pemanggilnya.
       hilang: !!g.hilangSejak,
       hilangSejak: g.hilangSejak ?? null,
+      lastDeathMs: mati[id] ?? 0, // kode terakhir mati → aturan noindex
     }))
+    .map((g) => ({ ...g, indexable: robloxIndexable(g) }))
     .sort((a, b) => b.newestMs - a.newestMs || b.activeCount - a.activeCount || a.name.localeCompare(b.name));
 }
 
@@ -262,14 +296,17 @@ export const loadRobloxGameList = memoOnFiles([CACHE], async () => {
 // pasti ditaut oleh beberapa tetangganya, termasuk game kecil yang tak akan
 // pernah masuk daftar populer. Bagi pembaca: "game serupa", urutan stabil.
 
-const relatedIndex = memoOnFiles([CACHE], async () => {
+const relatedIndex = memoOnFiles(ARSIP, async () => {
   const raw = await read();
   const aktif = {};
   for (const c of raw.active ?? []) aktif[c.game] = (aktif[c.game] ?? 0) + 1;
+  const mati = await kematianTerakhir();
   const byGenre = {};
   const semua = [];
   for (const [id, g] of Object.entries(raw.games ?? {})) {
-    if (g.hilangSejak) continue; // game hilang tak ditawarkan ke pembaca
+    // Game hilang & halaman ber-noindex tak ditawarkan: pembaca tak dapat kode
+    // di sana, dan tautan internal lebih berguna ke halaman yang diindeks.
+    if (!robloxIndexable({ activeCount: aktif[id] ?? 0, hilang: !!g.hilangSejak, lastDeathMs: mati[id] ?? 0 })) continue;
     const it = { id, name: g.name, slug: g.slug ?? id, icon: robloxIconUrl(id), players: g.players ?? 0, activeCount: aktif[id] ?? 0, genre: g.genres?.[0] ?? "_" };
     (byGenre[it.genre] ??= []).push(it);
     semua.push(it);
@@ -306,6 +343,17 @@ export async function loadRobloxRelated(id, n = 12) {
   for (const x of semua) ambil(x);
   return pilih;
 }
+
+/** Hub per genre: game ber-kode aktif di tiap genre (game multi-genre masuk ke
+ * semua genrenya), urut pemain terbanyak. Genre < HUB_MIN_GAMES dilewati.
+ * Hasil: [{ key, slug, label, games:[...] }] dalam urutan RGENRES. */
+export const loadRobloxGenreHubs = memoOnFiles(ARSIP, async () => {
+  const katalog = (await loadRobloxCatalog()).filter((g) => g.indexable && g.activeCount > 0);
+  const urut = (a, b) => b.players - a.players || b.activeCount - a.activeCount || a.name.localeCompare(b.name);
+  return RGENRES.map((gen) => ({ ...gen, games: katalog.filter((g) => g.genres.includes(gen.key)).sort(urut) })).filter(
+    (h) => h.games.length >= HUB_MIN_GAMES,
+  );
+});
 
 /** Kode PROMO Roblox platform (halaman /roblox/promo-codes). */
 export async function loadRobloxPromo() {
@@ -363,6 +411,11 @@ export async function loadRobloxGame(slug) {
       (raw.updatedAt ? Date.parse(raw.updatedAt) : 0),
     active,
     archive,
+    indexable: robloxIndexable({
+      activeCount: active.length,
+      hilang: !!g.hilangSejak,
+      lastDeathMs: ((await kematianTerakhir())[id] ?? 0),
+    }),
   };
 }
 

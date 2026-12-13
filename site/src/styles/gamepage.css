@@ -99,3 +99,5 @@
 .gp-req-links a { font-family: var(--mono); font-size: 11.5px; color: var(--rbx); }
 .gp-srcline { font-size: 11.5px; line-height: 1.6; color: var(--muted); }
 .gp-rbx .gp-next { border-left-color: var(--rbx); }
+.gp-genre { color: inherit; text-decoration: underline; text-decoration-color: var(--line2); text-underline-offset: 3px; }
+.gp-genre:hover { color: var(--rbx); text-decoration-color: currentColor; }
