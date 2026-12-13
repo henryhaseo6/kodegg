@@ -11,6 +11,7 @@ import { existsSync, mkdirSync, writeFileSync, readFileSync, copyFileSync } from
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { renderRoundup, renderRoundupThumb } from "./video/render-roundup.mjs";
+import { ikonRobloxBesar } from "./video/ikon-besar.mjs";
 import { localisasiID } from "./video/meta-long.mjs";
 import { simpanPending, buangPending, ambilPending } from "./video/pending-thumbs.mjs";
 import { sudahDibuat, catatDibuat } from "./src/video-harian.mjs";
@@ -33,7 +34,6 @@ const LIMIT = Math.max(1, Number(ARG.limit) || MAX_GAMES);
 const OUT_DIR = resolve(HERE, "../_video-out");
 const THUMB_DIR = resolve(HERE, "data/pending-thumbs"); // bertahan antar-run (di-commit workflow)
 const ASSETS = resolve(HERE, "../site/public/assets/roblox");
-const CACHE = resolve(HERE, "video/assets/roundup-cache");
 const SFX = ARG.sfx !== "0";
 
 const wibYMD = (off = 0) => { const s = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); const d = new Date(s + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + off); return d.toISOString().slice(0, 10); };
@@ -94,15 +94,19 @@ function loadGames() {
   return { list, totalGames: list.length, totalCodes: list.reduce((a, g) => a + g.codes.length, 0) };
 }
 
+// Ikon BESAR (512 px) dulu — roundup menggambar ikon 360 px, dan ikon situs
+// 128 px yang diperbesar 2,8× itu buram. Ikon situs jadi cadangan. Dulu
+// urutannya terbalik: unduhan 512 px hanya untuk game TANPA ikon situs, jadi
+// praktis tak pernah terpakai. Lihat video/ikon-besar.mjs.
 async function resolveIcons(games) {
-  mkdirSync(CACHE, { recursive: true });
-  const need = [];
-  for (const g of games) { const local = resolve(ASSETS, g.id + ".png"); if (existsSync(local)) g.iconPath = local; else { g.iconPath = null; if (g.universeId) need.push(g); } }
-  if (need.length) {
-    const ids = need.map((g) => g.universeId), iconUrl = {};
-    for (let i = 0; i < ids.length; i += 50) { const batch = ids.slice(i, i + 50).join(","); try { const r = await fetch(`https://thumbnails.roblox.com/v1/games/icons?universeIds=${batch}&size=512x512&format=Png&returnPolicy=PlaceHolder`); const j = await r.json(); for (const d of j.data || []) if (d.imageUrl) iconUrl[d.targetId] = d.imageUrl; } catch {} }
-    for (const g of need) { const cp = resolve(CACHE, g.universeId + ".png"); if (!existsSync(cp) && iconUrl[g.universeId]) { try { const r = await fetch(iconUrl[g.universeId]); writeFileSync(cp, Buffer.from(await r.arrayBuffer())); } catch {} } if (existsSync(cp)) g.iconPath = cp; }
+  const besar = await ikonRobloxBesar(games.map((g) => g.universeId));
+  let nBesar = 0;
+  for (const g of games) {
+    const local = resolve(ASSETS, g.id + ".png");
+    g.iconPath = besar[String(g.universeId)] ?? (existsSync(local) ? local : null);
+    if (besar[String(g.universeId)]) nBesar += 1;
   }
+  console.log(`[roundup] ikon 512 px: ${nBesar}/${games.length} (sisanya ikon situs 128 px)`);
 }
 
 function metadata(games, dateLbl, totalCodes, totalGames, chapters) {
