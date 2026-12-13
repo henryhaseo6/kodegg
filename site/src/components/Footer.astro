@@ -144,7 +144,8 @@ const sources = await loadSources();
     font-size: 12px;
     line-height: 1.6;
     color: var(--faint);
-    max-width: 900px;
+    /* Tanpa max-width: selebar kontainer footer (maks 1440px), sejajar menu di
+       atasnya. Dulu 900px → turun baris padahal kanannya masih kosong. */
   }
   @media (max-width: 1000px) {
     .kg-foot-row {

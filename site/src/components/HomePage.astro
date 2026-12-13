@@ -327,17 +327,18 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
   .hp-chip.add { color: var(--muted); border-style: dashed; }
   .hp-ph h2:has(+ .hp-tabs) { flex: 0 1 auto; }
   .hp-tabs { display: flex; border: 1px solid var(--line3); }
-  .hp-tabs button { cursor: pointer; background: none; border: 0; padding: 4px 10px; font-family: var(--mono); font-size: 10.5px; font-weight: 700; color: var(--muted); }
-  .hp-tabs button[aria-selected="true"] { background: var(--surface2); color: var(--acc); }
-  .hp-tabs button.rb[aria-selected="true"] { background: #15122a; color: var(--rbx); }
-  /* Tab ROBLOX dibuat menonjol (Des 2026): banyak pengunjung tak sadar tab ini
-     bisa diklik. Border ungu berpendar + tag HOT merah di pojok kanan atas.
-     Border lewat inset box-shadow supaya ukuran tab tak berubah. */
-  .hp-tabs button.rb { position: relative; color: var(--rbx); box-shadow: inset 0 0 0 1px var(--rbx), 0 0 10px rgba(169, 148, 255, 0.55); animation: hp-rbx-nyala 2.4s ease-in-out infinite; }
-  .hp-tabs button.rb:hover { background: #15122a; }
-  @keyframes hp-rbx-nyala {
-    0%, 100% { box-shadow: inset 0 0 0 1px var(--rbx), 0 0 5px rgba(169, 148, 255, 0.35); }
-    50% { box-shadow: inset 0 0 0 1px var(--rbx), 0 0 14px rgba(169, 148, 255, 0.8); }
+  /* Tab MOBILE | ROBLOX (Des 2026) — pola "nyala/redup":
+     - BELUM dipilih: border berpendar warna tabnya, tulisan redup → mengundang klik;
+     - DIPILIH: tulisan menyala warna tabnya, border redup & diam.
+     Warna per tab lewat variabel: lime untuk MOBILE, ungu untuk ROBLOX. Border
+     lewat inset box-shadow supaya ukuran tab tak berubah. */
+  .hp-tabs button { --tab-c: var(--acc); --tab-g: rgba(203, 255, 70, 0.5); --tab-d: rgba(203, 255, 70, 0.22); --tab-bg: var(--surface2); position: relative; cursor: pointer; background: none; border: 0; padding: 4px 10px; font-family: var(--mono); font-size: 10.5px; font-weight: 700; color: var(--muted); box-shadow: inset 0 0 0 1px var(--tab-c), 0 0 9px var(--tab-g); animation: hp-tab-nyala 2.4s ease-in-out infinite; }
+  .hp-tabs button.rb { --tab-c: var(--rbx); --tab-g: rgba(169, 148, 255, 0.6); --tab-d: rgba(169, 148, 255, 0.28); --tab-bg: #15122a; }
+  .hp-tabs button:hover { color: var(--txt); }
+  .hp-tabs button[aria-selected="true"] { background: var(--tab-bg); color: var(--tab-c); box-shadow: inset 0 0 0 1px var(--tab-d); animation: none; }
+  @keyframes hp-tab-nyala {
+    0%, 100% { box-shadow: inset 0 0 0 1px var(--tab-c), 0 0 4px var(--tab-g); }
+    50% { box-shadow: inset 0 0 0 1px var(--tab-c), 0 0 13px var(--tab-g); }
   }
   /* Ikon api menyala di pojok kanan atas tab ROBLOX — SVG sendiri, BUKAN emoji
      (aturan CLAUDE.md). Api luar bergoyang dari pangkalnya, inti kuningnya
@@ -361,7 +362,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
     50% { filter: drop-shadow(0 0 5px rgba(255, 90, 40, 1)); }
   }
   @media (prefers-reduced-motion: reduce) {
-    .hp-tabs button.rb, .hp-api, .hp-api-luar, .hp-api-dalam { animation: none; }
+    .hp-tabs button, .hp-api, .hp-api-luar, .hp-api-dalam { animation: none; }
   }
   .hp-ph a[hidden], .hp-pane[hidden] { display: none; }
   .hp-allrow { display: block; padding: 10px 20px 12px; font-size: 12px; color: var(--acc); text-decoration: none; }
