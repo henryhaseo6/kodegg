@@ -375,11 +375,14 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
     gap: 5px;
     flex-wrap: wrap;
   }
+  /* Badge dasar (AKTIF/ACTIVE) putih, bukan abu-abu redup (Des 2026): dulu
+     nyaris tak terbaca. Sengaja BUKAN hijau — dua hijau sudah terpakai (lime =
+     BARU, mint = VERIFIED); hijau ketiga akan tertukar dengan VERIFIED. */
   .kr-b {
     font-size: 10.5px;
     font-weight: 700;
-    color: var(--faint);
-    border: 1px solid var(--line3);
+    color: #f2f5f8;
+    border: 1px solid rgba(242, 245, 248, 0.4);
     padding: 1px 6px;
   }
   .kr-b-new {
@@ -518,15 +521,33 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
   .kr-v b {
     font-weight: 700;
   }
-  .kr-v-up:hover,
-  .kr-v-up[aria-pressed="true"] {
-    border-color: var(--ok);
+  /* Berwarna sejak awal (✓ hijau, ✕ merah) supaya terbaca sekilas; suara
+     SENDIRI = blok penuh berwarna, jadi tetap beda dari yang belum dipilih. */
+  .kr-v-up {
     color: var(--ok);
+    border-color: rgba(55, 227, 139, 0.5);
   }
-  .kr-v-dn:hover,
-  .kr-v-dn[aria-pressed="true"] {
-    border-color: var(--danger);
+  .kr-v-dn {
     color: var(--danger);
+    border-color: rgba(255, 92, 119, 0.5);
+  }
+  .kr-v-up:hover {
+    border-color: var(--ok);
+    background: rgba(55, 227, 139, 0.1);
+  }
+  .kr-v-dn:hover {
+    border-color: var(--danger);
+    background: rgba(255, 92, 119, 0.1);
+  }
+  .kr-v-up[aria-pressed="true"] {
+    background: var(--ok);
+    border-color: var(--ok);
+    color: var(--ink);
+  }
+  .kr-v-dn[aria-pressed="true"] {
+    background: var(--danger);
+    border-color: var(--danger);
+    color: var(--ink);
   }
   .kr-vote-note {
     flex-basis: 100%;
