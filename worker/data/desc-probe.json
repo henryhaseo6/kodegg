@@ -11859,7 +11859,7 @@
   "unexpected": {
    "tulis": "unexpected",
    "pertama": 1788019451970,
-   "terakhir": "2026-08-29"
+   "terakhir": "2026-12-13"
   },
   "anti-cheat": {
    "tulis": "anti-cheat",
@@ -20049,6 +20049,21 @@
    "tulis": "region",
    "pertama": 1797095157871,
    "terakhir": "2026-12-13"
+  },
+  "logic": {
+   "tulis": "logic",
+   "pertama": 1797199617332,
+   "terakhir": "2026-12-13"
+  },
+  "loads": {
+   "tulis": "loads",
+   "pertama": 1797199617332,
+   "terakhir": "2026-12-13"
+  },
+  "deepest": {
+   "tulis": "deepest",
+   "pertama": 1797199617332,
+   "terakhir": "2026-12-13"
   }
  },
  "jujutsu-randomizer": {
@@ -22992,7 +23007,7 @@
   "sorry": {
    "tulis": "Sorry",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-31",
+   "terakhir": "2026-12-13",
    "awal": true
   },
   "restarts": {
@@ -53129,7 +53144,7 @@
   "unexpected": {
    "tulis": "unexpected",
    "pertama": 1788019451970,
-   "terakhir": "2026-08-29"
+   "terakhir": "2026-12-13"
   }
  },
  "loomian-legacy": {
@@ -78386,7 +78401,7 @@
   "sorry": {
    "tulis": "sorry",
    "pertama": 1789452220223,
-   "terakhir": "2026-10-31"
+   "terakhir": "2026-12-13"
   },
   "colossal": {
    "tulis": "Colossal",
@@ -90993,6 +91008,11 @@
    "tulis": "forgotten",
    "pertama": 1796285207723,
    "terakhir": "2026-12-13"
+  },
+  "unexpected": {
+   "tulis": "unexpected",
+   "pertama": 1797199617332,
+   "terakhir": "2026-12-13"
   }
  },
  "kontra": {
@@ -94079,6 +94099,12 @@
    "tulis": "media",
    "pertama": 1797113172161,
    "terakhir": "2026-12-13"
+  },
+  "sorry": {
+   "tulis": "SORRY",
+   "pertama": 1797199617332,
+   "terakhir": "2026-12-13",
+   "sudahPunya": true
   }
  },
  "german-moped-days": {
