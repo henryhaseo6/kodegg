@@ -105,10 +105,15 @@ async function main() {
   //  - crimsonwitch (expires lewat) → cross-check tambahan untuk game HoYo.
   //  - zenlesscodes.com (daftar expired) → arsip ZZZ bertanggal kedaluwarsa.
   // expiredItems (objek lengkap, bertanggal) mengisi arsip langsung.
-  const expiredKeys = new Set([...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...wos.expired, ...edi.expired]);
+  // Tak peka huruf, sama seperti penggabungan jalur mobile (ci). Editorial
+  // menyimpan kunci expired-nya HURUF BESAR; dibanding case-sensitive, kode
+  // berhuruf campuran ("Glory321") tak pernah tersaring walau sumber bilang mati.
+  const expiredKeys = new Set(
+    [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...wos.expired, ...edi.expired].map((k) => k.toLowerCase()),
+  );
   const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...wos.expiredItems, ...edi.expiredItems];
   const beforeExpiryFilter = freshItems.length;
-  freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item)));
+  freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item, true)));
 
   // ToT: seria mandek 2024 & tak bisa dipercaya untuk status aktif. Jadikan
   // tot.wiki OTORITAS TUNGGAL kode aktif ToT — kode ToT hanya lolos bila tot.wiki
