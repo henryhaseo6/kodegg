@@ -81,6 +81,9 @@ async function read() {
   }
 }
 
+/** Kode Roblox aktif mentah (tanpa shape) — untuk indeks Cari Cepat. */
+export const readRobloxActive = async () => (await read()).active ?? [];
+
 /** Semua kode arsip Roblox, format lama maupun baru. Berkas arsip yang
  * didaftarkan tapi hilang = build gagal (sengaja: lebih baik situs lama tetap
  * tayang daripada ribuan halaman terbit tanpa arsip). */

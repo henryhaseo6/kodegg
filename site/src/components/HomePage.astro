@@ -99,7 +99,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
       </p>
     </div>
     <div class="hp-hero-l">
-      <form class="hp-search" action={route("codes", lang)} method="get" role="search">
+      <form class="hp-search" action={route("codes", lang)} method="get" role="search" data-cari>
         <span aria-hidden="true">›</span>
         <input name="q" type="search" autocomplete="off" placeholder={id ? "cari game atau tempel kode…" : "search a game or paste a code…"} aria-label={id ? "Cari kode atau game" : "Search codes or games"} />
         <button type="submit" class="kg-btn-acc">{id ? "CARI" : "SEARCH"}</button>

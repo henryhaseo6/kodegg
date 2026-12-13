@@ -31,6 +31,9 @@ self.addEventListener("fetch", (e) => {
     return;
   }
   if (url.origin !== self.location.origin) return; // biarkan lintas-origin apa adanya
+  // Indeks Cari Cepat (/cari-*.json?v=<build>) tidak disimpan: URL-nya berganti
+  // tiap build, jadi cache-first hanya menumpuk salinan basi. Cache HTTP cukup.
+  if (url.pathname.startsWith("/cari-")) return;
 
   // Navigasi halaman → network-first.
   if (req.mode === "navigate") {

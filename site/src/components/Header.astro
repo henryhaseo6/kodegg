@@ -5,12 +5,14 @@
 //  - lonceng notifikasi (NotifyBell) & badge jumlah favorit (data-saved-count);
 // Baru: kolom cari (GET ke halaman Kode ?q=, deep-link yang sama dengan
 // SearchAction), penanda waktu sinkron data, dan nav bawah di HP yang
-// menggantikan menu hamburger.
+// menggantikan menu hamburger. Saran langsung (game mobile + Roblox + kode) dan
+// layar cari penuh di HP (ikon kaca pembesar) dari CariCepat.astro.
 import { t } from "../lib/i18n.mjs";
 import { route, langPaths, robloxHome } from "../lib/routes.mjs";
 import { loadSyncStamp } from "../lib/codes.mjs";
 import { STATIC_ZONE } from "../lib/time.mjs";
 import NotifyBell from "./NotifyBell.astro";
+import CariCepat from "./CariCepat.astro";
 
 // active = kunci halaman logis yang aktif (discover/codes/news/roblox/saved) atau
 // null. Bila null, ditebak dari path: beranda, Roblox, atau halaman per game.
@@ -72,7 +74,7 @@ const hhmm = stamp
       }
     </nav>
 
-    <form class="kg-search" action={route("codes", lang)} method="get" role="search">
+    <form class="kg-search" action={route("codes", lang)} method="get" role="search" data-cari>
       <span class="kg-prompt" aria-hidden="true">›</span>
       <input
         data-head-search
@@ -97,7 +99,7 @@ const hhmm = stamp
     }
 
     <div class="kg-right">
-      <a class="kg-ib kg-find" href={route("discover", lang)} aria-label={tr("nav.discover")}>
+      <a class="kg-ib kg-find" href={route("codes", lang)} data-cari-buka aria-label={id ? "Cari game atau kode" : "Search games or codes"}>
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
       </a>
       <NotifyBell lang={lang} />
@@ -133,6 +135,10 @@ const hhmm = stamp
     ))
   }
 </nav>
+
+<!-- Di LUAR <header>: backdrop-filter header menjadikannya containing block
+     untuk elemen fixed, jadi layar cari penuh harus di luar. -->
+<CariCepat lang={lang} />
 
 <style>
   .kg-head {
