@@ -553,6 +553,118 @@ export const REDEEM = {
     },
   },
 
+  // --- Ditambah Des 2026. Langkah dicocokkan dari DUA sumber yang sama-sama
+  // menulisnya (game.guide & pocketgamer, 13 Des 2026). Nama tombol/menu in-game
+  // dibiarkan dalam bahasa aslinya (aturan CLAUDE.md). ---
+  lom: {
+    web: null,
+    account: null,
+    req: null,
+    note: {
+      id: "Kode di sini dikumpulkan untuk Legend of Mushroom versi global (Joy Nice Games). Versi Asia Tenggara “Legend of Mushroom: Rush - SEA” adalah aplikasi terpisah dari penerbit lain — kodenya bisa jadi tidak berlaku di sana.",
+      en: "These codes are collected for the global version of Legend of Mushroom (Joy Nice Games). The Southeast Asia version, “Legend of Mushroom: Rush - SEA”, is a separate app from another publisher — these codes may not work there.",
+    },
+    ingame: {
+      id: [
+        "Ketuk avatar kamu di pojok kiri atas, lalu ketuk lagi untuk membuka profil",
+        "Ketuk Redeem Code",
+        "Masukkan kode, lalu ketuk Exchange",
+      ],
+      en: [
+        "Tap your avatar in the top-left corner, then tap it again to open your profile",
+        "Tap Redeem Code",
+        "Enter the code and tap Exchange",
+      ],
+    },
+  },
+
+  ba: {
+    web: null,
+    account: null,
+    req: { id: "Selesaikan tutorial", en: "Finish the tutorial" },
+    note: {
+      id: "Untuk Blue Archive versi Global (NEXON), bukan server Jepang.",
+      en: "For the Global version of Blue Archive (NEXON), not the Japanese server.",
+    },
+    ingame: {
+      id: [
+        "Ketuk tombol menu di pojok kanan atas",
+        "Buka Account",
+        "Ketuk Coupon, masukkan kode, lalu konfirmasi",
+      ],
+      en: [
+        "Tap the menu button in the top-right corner",
+        "Open Account",
+        "Tap Coupon, enter the code and confirm",
+      ],
+    },
+  },
+
+  bsr: {
+    web: null,
+    account: null,
+    req: {
+      id: "Tamatkan stage 1-6 dan adegan atap sesudahnya (membuka menu Event)",
+      en: "Clear stage 1-6 and the rooftop scene after it (unlocks the Event menu)",
+    },
+    note: {
+      id: "Kode case-sensitive — salin persis. Dikumpulkan dari daftar kode versi Nuverse (Asia Tenggara), versi yang ada di toko aplikasi Indonesia; versi global Crunchyroll adalah aplikasi terpisah.",
+      en: "Codes are case-sensitive — copy them exactly. Collected from the code list for the Nuverse (Southeast Asia) version, the one in Indonesian app stores; Crunchyroll's global release is a separate app.",
+    },
+    ingame: {
+      id: [
+        "Ketuk tombol Event di pojok kanan atas (ikon kotak berbintang)",
+        "Buka tab terakhir, Treasure Redeem",
+        "Ketik kode, lalu ketuk Redeem",
+        "Ambil hadiahnya di Mailbox (Menu → Mailbox)",
+      ],
+      en: [
+        "Tap the Event button in the top-right corner (a box with a star)",
+        "Open the last tab, Treasure Redeem",
+        "Type the code and tap Redeem",
+        "Claim the rewards from your Mailbox (Menu → Mailbox)",
+      ],
+    },
+  },
+
+  crk: {
+    web: "https://coupon.devplay.com/coupon/ck/en",
+    account: "DevPlay",
+    req: null,
+    note: {
+      id: "Kode ditukar di halaman kupon resmi DevPlay memakai User ID kamu. Hadiah masuk ke mailbox dalam game — buka ulang game kalau belum muncul.",
+      en: "Codes are redeemed on DevPlay's official coupon page using your User ID. Rewards arrive in your in-game mailbox — restart the game if they don't show up.",
+    },
+    webSteps: {
+      id: [
+        "Buka halaman kupon resmi DevPlay (tombol di atas)",
+        "Masukkan User ID kamu (lihat langkah di dalam game)",
+        "Masukkan kode kupon, lalu klik Claim Reward",
+        "Buka ulang game — hadiah masuk ke mailbox",
+      ],
+      en: [
+        "Open DevPlay's official coupon page (button above)",
+        "Enter your User ID (see the in-game steps)",
+        "Enter the coupon code and click Claim Reward",
+        "Restart the game — rewards arrive in your mailbox",
+      ],
+    },
+    ingame: {
+      id: [
+        "Ketuk menu (ikon tiga garis) di pojok kanan atas",
+        "Buka Settings, lalu tab Info",
+        "Salin User ID kamu (email akun DevPlay atau GUEST-XXXXX)",
+        "Tukar kodenya di halaman kupon resmi DevPlay (bagian Lewat Web)",
+      ],
+      en: [
+        "Tap the menu (three-line icon) in the top-right corner",
+        "Open Settings, then the Info tab",
+        "Copy your User ID (your DevPlay account email or GUEST-XXXXX)",
+        "Redeem the code on DevPlay's official coupon page (Via Web section)",
+      ],
+    },
+  },
+
   dtrav: {
     web: null,
     account: null,

@@ -322,6 +322,57 @@ export const GAMES = {
     androidId: "com.netmarble.nanagb",
     iconFile: "sdsgc.png",
   },
+  // --- Ditambah Des 2026: game.guide + pocketgamer (editorial cross-check) ---
+  // Versi game dicocokkan dengan VERSI KODENYA. Beberapa game punya rilis
+  // regional terpisah dengan kode sendiri (dicek 13 Des 2026 di App Store ID/SG
+  // & Play Store gl=ID) — catatan versinya ada di site/src/lib/redeem.mjs.
+  lom: {
+    // Versi GLOBAL (Joy Nice Games) — versi yang daftar kodenya dipakai sumber.
+    // App Store ID/SG hanya memuat "Legend of Mushroom: Rush - SEA" (SPARKGAME,
+    // com.mxdzz.ios.sea), rilis terpisah; Play Store gl=ID memuat versi global.
+    name: "Legend of Mushroom",
+    codeSource: "editorial",
+    redeemUrl: null, // redeem in-game (profil → Redeem Code)
+    genres: ["idle", "rpg"],
+    appleId: "com.us.mxdzz.ios",
+    androidId: "com.mxdzzus.google",
+    iconFile: "lom.png",
+  },
+  ba: {
+    // Blue Archive GLOBAL (NEXON). Dulu di-hold: sumber lama melacak region
+    // berbeda (Global vs JP) → irisan 0. game.guide & pocketgamer sama-sama Global.
+    name: "Blue Archive",
+    codeSource: "editorial",
+    redeemUrl: null, // redeem in-game (Menu → Account → Coupon)
+    genres: ["rpg", "gacha"],
+    appleId: "com.nexon.bluearchive",
+    androidId: "com.nexon.bluearchive",
+    iconFile: "ba.png",
+  },
+  bsr: {
+    // Versi NUVERSE (Asia Tenggara) — satu-satunya versi di App Store ID/SG, dan
+    // versi yang ditaut sumber (ada kode "BSRSEAKOL"). Rilis global Crunchyroll
+    // (com.crunchyroll.bleachsoulres) adalah aplikasi terpisah.
+    name: "BLEACH: Soul Resonance",
+    codeSource: "editorial",
+    redeemUrl: null, // redeem in-game (Event → Treasure Redeem)
+    genres: ["action", "rpg", "gacha"],
+    appleId: "com.bladetw.bd",
+    androidId: "com.bladetw.bd",
+    iconFile: "bsr.png",
+  },
+  crk: {
+    name: "CookieRun: Kingdom",
+    // Slug dari ejaan yang DIKETIK orang ("cookie run kingdom"), bukan dari nama
+    // resmi "CookieRun" yang menghasilkan "cookierun-kingdom".
+    slug: "cookie-run-kingdom",
+    codeSource: "editorial",
+    redeemUrl: "https://coupon.devplay.com/coupon/ck/en", // halaman kupon resmi DevPlay
+    genres: ["rpg", "gacha"],
+    appleId: "com.devsisters.ck",
+    androidId: "com.devsisters.ck",
+    iconFile: "crk.png",
+  },
   // --- Game via whiteoutsurvival-community (sources/whiteout.mjs) ---
   wos: {
     name: "Whiteout Survival",
@@ -343,7 +394,9 @@ export const iconUrl = (id) => (GAMES[id]?.iconFile ? `${ICON_DIR}/${GAMES[id].i
 // data (codes.json, events, icon). Slug diturunkan dari nama → stabil selama
 // nama tak berubah. Semua slug terbukti unik (dicek saat migrasi).
 const slugify = (s) => (s ?? "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-export const GAME_SLUG = Object.fromEntries(Object.keys(GAMES).map((id) => [id, slugify(GAMES[id].name)]));
+// `slug` di registry (opsional) mengalahkan slug dari nama — dipakai bila ejaan
+// resmi beda dari yang diketik orang (CookieRun → cookie-run-kingdom).
+export const GAME_SLUG = Object.fromEntries(Object.keys(GAMES).map((id) => [id, GAMES[id].slug ?? slugify(GAMES[id].name)]));
 export const gameSlug = (id) => GAME_SLUG[id] ?? id;
 export const gameIdFromSlug = (slug) => Object.keys(GAME_SLUG).find((id) => GAME_SLUG[id] === slug) ?? null;
 

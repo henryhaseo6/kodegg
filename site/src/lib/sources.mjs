@@ -28,6 +28,8 @@ const DISPLAY = {
   pockettactics: "Pocket Tactics",
   progameguides: "Pro Game Guides",
   dexerto: "Dexerto",
+  gameguide: "game.guide",
+  memuplay: "MEmu Blog",
   "redeem-code-tracker": "redeem-code-tracker",
   "whiteoutsurvival-community": "Whiteout Community",
   crimsonwitch: "crimsonwitch",
