@@ -13,7 +13,9 @@ import { GAMES } from "../../../worker/src/games.mjs";
 // hideGame: kolom game disembunyikan (halaman per game). check: kolom centang
 // "sudah ditukar" (disimpan di perangkat, kunci localStorage kodegg:done).
 // rbx: baris kode Roblox (aksen ungu).
-const { card, lang, linkGame = true, gameBase = "game", hideGame = false, check = false, rbx = false } = Astro.props;
+// vote: tampilkan "Jalan? ✓ / ✕" (fase 1, Des 2026) — hanya di halaman per-game;
+// tersembunyi sampai VoteScript berhasil memuat hitungan (lihat functions/api/vote.js).
+const { card, lang, linkGame = true, gameBase = "game", hideGame = false, check = false, rbx = false, vote = false } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const gameHref = card.gameSlug ? `/${lang}/${gameBase}/${card.gameSlug}/` : null;
@@ -150,6 +152,20 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
         </span>
       ) : (
         <span class:list={["kr-when", { "kr-perm": when.ok }]}>{when.value ? `${when.label} ${when.value}` : when.label}</span>
+      )
+    }
+    {
+      vote && card.code && card.gameSlug && (
+        <span class="kr-vote" data-vote-g={`${gameBase}/${card.gameSlug}`} data-vote-c={card.code} hidden>
+          <span class="kr-vote-q">{id ? "Jalan?" : "Works?"}</span>
+          <button type="button" class="kr-v kr-v-up" data-v="1" title={id ? "Kode ini jalan" : "This code works"} aria-label={id ? `Kode ${card.code} jalan` : `Code ${card.code} works`} aria-pressed="false">
+            ✓ <b data-n>0</b>
+          </button>
+          <button type="button" class="kr-v kr-v-dn" data-v="-1" title={id ? "Kode ini gagal" : "This code failed"} aria-label={id ? `Kode ${card.code} gagal` : `Code ${card.code} failed`} aria-pressed="false">
+            ✕ <b data-n>0</b>
+          </button>
+          <span class="kr-vote-note" hidden>{id ? "banyak yang bilang gagal" : "many say it failed"}</span>
+        </span>
       )
     }
   </div>
@@ -470,6 +486,57 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
       flex-direction: row;
       align-items: center;
       gap: 8px;
+    }
+  }
+
+  /* "Jalan? ✓ / ✕" — suara pengunjung (fase 1). Kecil & tenang: data pendukung,
+     bukan ajakan utama; tombol SALIN tetap yang paling menonjol. */
+  .kr-vote {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
+    margin-top: 6px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--faint);
+  }
+  .kr-vote[hidden] {
+    display: none;
+  }
+  .kr-v {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 2px 6px;
+    background: transparent;
+    border: 1px solid var(--line2);
+    color: var(--muted);
+    font: inherit;
+    cursor: pointer;
+  }
+  .kr-v b {
+    font-weight: 700;
+  }
+  .kr-v-up:hover,
+  .kr-v-up[aria-pressed="true"] {
+    border-color: var(--ok);
+    color: var(--ok);
+  }
+  .kr-v-dn:hover,
+  .kr-v-dn[aria-pressed="true"] {
+    border-color: var(--danger);
+    color: var(--danger);
+  }
+  .kr-vote-note {
+    flex-basis: 100%;
+    color: var(--danger);
+  }
+  /* HP: area sentuh lebih besar (jari, bukan kursor). */
+  @media (max-width: 760px) {
+    .kr-v {
+      min-height: 30px;
+      padding: 4px 10px;
     }
   }
 </style>

@@ -34,6 +34,9 @@ self.addEventListener("fetch", (e) => {
   // Indeks Cari Cepat (/cari-*.json?v=<build>) tidak disimpan: URL-nya berganti
   // tiap build, jadi cache-first hanya menumpuk salinan basi. Cache HTTP cukup.
   if (url.pathname.startsWith("/cari-")) return;
+  // API dinamis (/api/vote dst.) tak pernah di-cache SW: hitungan suara harus
+  // segar, dan cache-first akan membekukannya di browser pengunjung.
+  if (url.pathname.startsWith("/api/")) return;
 
   // Navigasi halaman → network-first.
   if (req.mode === "navigate") {
