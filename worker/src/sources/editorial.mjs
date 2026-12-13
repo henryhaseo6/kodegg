@@ -24,7 +24,9 @@ import { fetchAsBrowser } from "../http.mjs";
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
   "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
-const CODE_RE = /^[A-Za-z0-9]{4,30}$/;
+// Garis bawah diizinkan (Des 2026): kode Epic Seven memakainya (OUR8TH_EPIC,
+// 8TH_ANN, E7WC_STANDTOLAST) dan dulu terbuang diam-diam di sini.
+const CODE_RE = /^[A-Za-z0-9_]{4,30}$/;
 // Kata umum yang sering ter-bold di artikel (bukan kode). Difilter agar tak
 // terhitung sebagai kandidat kode. Aman untuk kode asli (nama kode game bukan
 // kata kamus generik). Cross-check ≥2 sumber sudah menangkis kebanyakan noise;
@@ -46,6 +48,35 @@ function clean(s) {
 // Buang penanda pembuka & tag "(New)" lalu rapikan → reward siap-banding.
 function reward(raw) {
   return clean(raw).replace(/\(new\)/gi, "").replace(/^[\s\-–—:]+/, "").trim();
+}
+
+// Teks "berlaku sampai" → ISO, atau null bila tak yakin. Format yang terlihat
+// (memuplay, Des 2026): "November 24, 2026 23:59 (UTC+9)", "December 9, 23:59
+// (UTC+0)", "Until 30 Nov, 23:59 (UTC+9)". Tahun yang tak disebut = tahun yang
+// membuat tanggalnya paling dekat ke sekarang (±6 bulan). Zona tak disebut = UTC.
+const BULAN = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+export function tanggalBerakhir(teks, now = Date.now()) {
+  const t = clean(teks);
+  const bln = (s) => BULAN[String(s).slice(0, 3).toLowerCase()];
+  let mon, day, yr;
+  const a = t.match(/([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s*(\d{4})?/);
+  if (a && bln(a[1]) !== undefined) [mon, day, yr] = [bln(a[1]), +a[2], a[3]];
+  else {
+    const b = t.match(/(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s*(\d{4})?/);
+    if (!b || bln(b[2]) === undefined) return null;
+    [mon, day, yr] = [bln(b[2]), +b[1], b[3]];
+  }
+  if (!(day >= 1 && day <= 31)) return null;
+  const jm = t.match(/(\d{1,2}):(\d{2})/);
+  const [hh, mm] = jm ? [+jm[1], +jm[2]] : [23, 59];
+  const off = +(t.match(/UTC\s*([+-]\d{1,2})/i)?.[1] ?? 0);
+  const pada = (y) => Date.UTC(y, mon, day, hh - off, mm);
+  let ms = pada(yr ? +yr : new Date(now).getUTCFullYear());
+  if (!yr) {
+    if (ms - now > 183 * 864e5) ms = pada(new Date(now).getUTCFullYear() - 1);
+    else if (now - ms > 183 * 864e5) ms = pada(new Date(now).getUTCFullYear() + 1);
+  }
+  return Number.isFinite(ms) ? new Date(ms).toISOString() : null;
 }
 
 // Reward "kosong makna" (tak menyebut item spesifik) → jangan dipakai kalau ada
@@ -137,8 +168,8 @@ export const SITES = {
       const cut = html.search(/Expired codes/i);
       const aHtml = cut > 0 ? html.slice(0, cut) : html;
       const eHtml = cut > 0 ? html.slice(cut) : "";
-      const KETAT = /<li>\s*<strong>([A-Za-z0-9]{4,30})<\/strong>([^<]*)/g;
-      const LONGGAR = /<li>\s*<strong>\s*([A-Za-z0-9]{4,30})(?:\s|&nbsp;|[-–—:])*<\/strong>([^<]*)/g;
+      const KETAT = /<li>\s*<strong>([A-Za-z0-9_]{4,30})<\/strong>([^<]*)/g;
+      const LONGGAR = /<li>\s*<strong>\s*([A-Za-z0-9_]{4,30})(?:\s|&nbsp;|[-–—:])*<\/strong>([^<]*)/g;
       const grab = (h, re) => {
         const out = [];
         for (const m of h.matchAll(re)) {
@@ -148,6 +179,60 @@ export const SITES = {
       };
       const re = grab(aHtml, KETAT).length ? KETAT : LONGGAR;
       return { active: grab(aHtml, re), expired: grab(eHtml, re).map((x) => x.code) };
+    },
+  },
+  gameguide: {
+    // game.guide (Des 2026) — katalog kode terstruktur: section ber-id
+    // "active-codes" & "expired-codes", kode di tombol salin (.rcp-code), reward
+    // di .rcp-row-reward, dan kode mati membawa TANGGAL MATINYA (<time dateTime>).
+    // Halaman yang memang sedang tanpa kode aktif tetap SAH (badge 0) — NIKKE
+    // begitu: 0 aktif, 73 expired — dan justru daftar expired-nya yang berharga.
+    // Karena itu kosongSah = heading section aktif ada; tanpa heading berarti
+    // layout berubah → gagal seperti adapter lain.
+    url: (slug) => `https://www.game.guide/${slug}`,
+    parse(html) {
+      const iA = html.indexOf('id="active-codes"');
+      const iE = html.indexOf('id="expired-codes"');
+      const aHtml = iA >= 0 ? html.slice(iA, iE > iA ? iE : undefined) : "";
+      const eHtml = iE >= 0 ? html.slice(iE) : "";
+      const active = [];
+      for (const m of aHtml.matchAll(/<li class="rcp-row">([\s\S]*?)<\/li>/g)) {
+        const code = m[1].match(/class="rcp-code"[^>]*>([^<]+)</)?.[1];
+        if (!code) continue;
+        const rw = m[1].match(/class="rcp-row-reward">([\s\S]*?)<time/)?.[1];
+        active.push({ code: clean(code), reward: rw ? reward(rw.replace(/<!-- -->/g, "")) : null });
+      }
+      const expired = [];
+      const expiredAt = {};
+      for (const m of eHtml.matchAll(/class="rcp-expired-code">([^<]+)<\/span>(?:\s*<time[^>]*dateTime="([^"]+)")?/g)) {
+        const code = clean(m[1]);
+        expired.push(code);
+        const t = Date.parse(m[2] ?? "");
+        if (Number.isFinite(t)) expiredAt[code.toUpperCase()] = new Date(t).toISOString();
+      }
+      return { active, expired, expiredAt, kosongSah: iA >= 0 };
+    },
+  },
+  memuplay: {
+    // memuplay.com/blog (Des 2026) — tabel kode aktif (Kode | Hadiah | Berlaku
+    // sampai) setelah heading "Active/Latest … Codes", lalu
+    // <section class="memu-expired-codes">. Kolom "berlaku sampai" dibaca jadi
+    // endsAt: countdown di situs + arsip otomatis begitu lewat (tabelnya sendiri
+    // tak membuang kode yang sudah lewat). Tanggal yang tak terbaca → null.
+    url: (slug) => `https://www.memuplay.com/blog/${slug}.html`,
+    parse(html, now = Date.now()) {
+      const tabel = html.match(/<h2[^>]*>[^<]*(?:Active|Latest|Working)[^<]*Codes[^<]*<\/h2>[\s\S]*?<table[^>]*>([\s\S]*?)<\/table>/i)?.[1] ?? "";
+      const active = [];
+      for (const m of tabel.matchAll(/<tr>([\s\S]*?)<\/tr>/g)) {
+        const sel = [...m[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((x) => x[1]);
+        const code = sel[0]?.match(/class="code-copy-link"[^>]*>([^<]+)</)?.[1];
+        if (!code) continue; // baris judul kolom
+        const rw = reward((sel[1] ?? "").replace(/<br\s*\/?>/gi, ", "));
+        active.push({ code: clean(code), reward: rw || null, endsAt: tanggalBerakhir(sel[2] ?? "", now) });
+      }
+      const eHtml = html.match(/<section class="memu-expired-codes">([\s\S]*?)<\/section>/)?.[1] ?? "";
+      const expired = [...eHtml.matchAll(/class="code-item">([^<]+)</g)].map((m) => clean(m[1]));
+      return { active, expired };
     },
   },
   game8: {
@@ -249,10 +334,15 @@ export const GAMES_CFG = {
     // Des 2026: destructoid IKUT 403 (sejak ~16 Nov, juga dari IP rumah) → NIKKE
     // kembali tinggal 1 sumber & beku. Kode yang beku >14 hari tak lagi tampil
     // sebagai aktif di situs (lihat site/src/lib/codes.mjs). Butuh situs kedua.
+    //
+    // Des 2026 (lanjutan): destructoid & progameguides DIBUANG (403 ke semua
+    // klien), diganti game.guide + memuplay — dua-duanya segar (12 & 1 Des).
+    // game.guide sedang 0 aktif / 73 expired BERTANGGAL — 28 dari 55 kode beku
+    // kita ada di daftar matinya; memuplay membawa tanggal berlaku (endsAt).
     sources: {
       pockettactics: "nikke",
-      destructoid: "goddess-of-victory-nikke-codes",
-      progameguides: "nikke-goddess-of-victory/goddess-of-victory-nikke-codes",
+      gameguide: "nikke-codes",
+      memuplay: "goddess-of-victory-nikke-codes",
     },
   },
   mlbb: {
@@ -295,12 +385,20 @@ export const GAMES_CFG = {
   // pocketgamer memakai format "<strong>KODE -</strong>" — lihat adapter.
   hsr: { sources: { game8: "Honkai-Star-Rail", pocketgamer: "honkai-star-rail/codes" } },
   zzz: { sources: { game8: "Zenless-Zone-Zero", pocketgamer: "zenless-zone-zero/codes" } },
-  // drr (Dragon Raja: ReRise) DILEPAS dari lapis editorial (Des 2026): dua dari
-  // tiga situsnya (progameguides & destructoid, satu jaringan GAMURS) 403 ke
-  // semua klien, jadi cross-check batal tiap run dan hanya menambah peringatan.
-  // Datanya tak pernah bergantung ke sini — redeem-code-tracker sumber primer.
-  // Pasang lagi bila ada situs kedua yang hidup selain pocketgamer
-  // ("dragon-raja-rerise/codes", masih terbaca 4 kode).
+  // GAME REDEEM-CODE-TRACKER (Des 2026). Tracker itu tampak berhenti menambah
+  // kode sejak 19 Nov 2026 (tak ada createdAt lebih baru di 16 game) — Epic
+  // Seven: 12 kode aktif di luar sana, 0 di data kita. Lapis editorial ini
+  // membuat game-game RCT terbesar tak lagi bergantung satu sumber: game.guide
+  // (terstruktur, ber-tanggal mati) + pocketgamer (diperbarui 5–12 Des).
+  // Kode yang ada di daftar MATI salah satunya ikut mengarsipkan kode RCT.
+  e7: { sources: { gameguide: "epic-seven-codes", pocketgamer: "epic-seven/codes" } },
+  afkj: { sources: { gameguide: "afk-journey-codes", pocketgamer: "afk-journey/codes" } },
+  dtrav: { sources: { gameguide: "dragon-traveler-codes", pocketgamer: "dragon-traveler/codes" } },
+  sxs: { sources: { gameguide: "sword-x-staff-codes", pocketgamer: "sword-x-staff/codes" } },
+  mongil: { sources: { gameguide: "mongil-star-dive-codes", pocketgamer: "mongil-star-dive/codes" } },
+  // drr: dulu progameguides+pocketgamer+destructoid (dua 403 ke semua klien →
+  // batal tiap run). Kini game.guide + pocketgamer.
+  drr: { sources: { gameguide: "dragon-raja-rerise-codes", pocketgamer: "dragon-raja-rerise/codes" } },
   // Guardian Tales (gtales) DI-HOLD: dihapus dari redeem-code-tracker (404 sejak
   // ~21 Jul 2026) dan tak ada 2 sumber editorial yang bisa dipakai — progameguides
   // OK, tapi pocketgamer/guardian-tales/codes terparse 0 (layoutnya beda) dan
@@ -355,7 +453,9 @@ export async function fetchEditorial({ games, log = () => {} }) {
               // menyediakan resolve() async utk mencari halaman kodenya dulu.
               const url = SITES[site].resolve ? await SITES[site].resolve(slug) : SITES[site].url(slug);
               const parsed = SITES[site].parse(await fetchHtml(url, { forceProxy: SITES[site].alwaysProxy === true }));
-              if (parsed.active.length === 0) throw new Error("0 aktif terparse — layout berubah");
+              // Adapter yang bisa membuktikan section aktifnya ada (kosongSah)
+              // boleh 0 aktif — "sedang tak ada kode" itu data, bukan kerusakan.
+              if (parsed.active.length === 0 && !parsed.kosongSah) throw new Error("0 aktif terparse — layout berubah");
               return { site, slug, url, ...parsed };
             } catch (err) {
               log(`[${id}] · ${site} gagal: ${err.message}`);
@@ -377,17 +477,23 @@ export async function fetchEditorial({ games, log = () => {} }) {
         // Hitung suara "aktif" per kode + kumpulkan section expired (union).
         const votes = new Map(); // UPPER → { count, cands:[{code,reward,site}] }
         for (const r of ok) {
-          for (const { code, reward: rw } of r.active) {
+          for (const { code, reward: rw, endsAt } of r.active) {
             if (!CODE_RE.test(code) || NOISE.test(code)) continue;
             const k = code.toUpperCase();
             const v = votes.get(k) || { count: 0, cands: [] };
             v.count += 1;
-            v.cands.push({ code, reward: rw, site: r.site });
+            v.cands.push({ code, reward: rw, site: r.site, endsAt: endsAt ?? null });
             votes.set(k, v);
           }
         }
         const expiredUnion = new Set();
         for (const r of ok) for (const c of r.expired) if (CODE_RE.test(c)) expiredUnion.add(c.toUpperCase());
+        // Tanggal mati dari sumber yang menyebutnya (game.guide) — tanggal TERAWAL
+        // bila lebih dari satu. Tanpa ini arsip mencatat waktu KITA menyadarinya.
+        const matiPada = new Map();
+        for (const r of ok)
+          for (const [k, at] of Object.entries(r.expiredAt ?? {}))
+            if (!matiPada.has(k) || at < matiPada.get(k)) matiPada.set(k, at);
 
         const base = { game: id, gameName: meta.name, claimUrl: meta.redeemUrl ?? null, perm: false };
         // URL dipakai dari hasil fetch (game8 URL-nya di-resolve, tak bisa dihitung ulang).
@@ -402,10 +508,14 @@ export async function fetchEditorial({ games, log = () => {} }) {
           // Kredit SEMUA sumber yang ikut menyuarakan kode ini aktif (bukan cuma
           // pemenang reward) — atribusi cross-check jujur & footer auto-list lengkap.
           const sites = [...new Set(v.cands.map((c) => c.site))];
+          // endsAt: tanggal berakhir TERAWAL yang disebut sumber mana pun (memuplay)
+          // — konservatif; lewat → worker mengarsipkannya dengan tanggal itu.
+          const endsAt = v.cands.map((c) => c.endsAt).filter(Boolean).sort()[0] ?? null;
           items.push({
             ...base,
             code,
             reward: rw,
+            ...(endsAt ? { endsAt } : {}),
             status: "active",
             source: src.site,
             sourceUrl: urlOf(src.site),
@@ -416,7 +526,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
         }
         // Kode di section Expired sumber mana pun → arsip (database kode mati).
         for (const k of expiredUnion) {
-          expiredItems.push({ ...base, code: k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl });
+          expiredItems.push({ ...base, code: k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
           expired.add(`${id}:${k}`);
         }
 
