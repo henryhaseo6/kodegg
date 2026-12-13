@@ -1,145 +1,10 @@
 {
-  "updatedAt": "2026-12-13T19:03:36.247Z",
+  "updatedAt": "2026-12-13T20:02:46.550Z",
   "counts": {
-    "active": 54,
+    "active": 49,
     "archived": 200
   },
   "events": [
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"Ley Line Overflow\" Event - Double Drops From Blossoms of Wealth and Blossoms of Revelation!",
-        "id": "Event \"Luapan Ley Line\": Hadiah 2 Kali Lipat dari Blossom of Wealth dan Blossom of Revelation!"
-      },
-      "subtitle": {
-        "en": "Ley Line Overflow",
-        "id": "Luapan Ley Line"
-      },
-      "desc": {
-        "en": "During the event, successfully challenge a Blossom of Wealth or Blossom of Revelation to double your rewards. 〓Event Duration〓 2026/12/07 04:00 - 2026/12/14 03:59 〓Eligibility〓 Revitalize a Blossom of Wealth or a Blossom of Revelation 〓Event Details〓 ● During the \"Ley Line Overflow\" event, successfully challenge a Blossom of Wealth or Blossom of Revelation and consume Original Resin to double your rewards. You can double your rewards up to 3 times a day!",
-        "id": "Selama event berlangsung, selesaikan tantangan \"Ley Line Outcrop: Blossom of Revelation\" atau \"Ley Line Outcrop: Blossom of Wealth\" , dan dapatkan hadiah 2 kali lipat. 〓 Waktu Event 〓 2026/12/07 04:00 - 2026/12/14 03:59 〓 Syarat Partisipasi 〓 Setelah mengaktifkan \"Ley Line Outcrop: Blossom of Revelation\" atau \"Ley Line Outcrop: Blossom of Wealth\" 〓 Penjelasan Event 〓 ● Selama event Luapan Ley Line berlangsung, selesaikan tantangan \"Ley Line Outcrop: Blossom of Revelation\" atau \"Ley Line Outcrop: Blossom of Wealth\" , dan gunakan Original Resin untuk mendapat hadiah 2 kali lipat. Kesempatan ini hanya ada 3 kali setiap harinya loh!"
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/d76cdab75f5f952a213e564f6b0a5a51_4833124728348338813.jpg",
-      "startsAt": "2026-12-06T20:00:00.000Z",
-      "endsAt": "2026-12-13T19:59:59.000Z",
-      "postedAt": "2026-12-05T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"Sacred Spirit Chronicle\" Event Details",
-        "id": "Penjelasan Event Battle Pass \"Roh Agung\""
-      },
-      "subtitle": {
-        "en": "Sacred Spirit Chronicle",
-        "id": "Roh Agung"
-      },
-      "desc": {
-        "en": "Travelers can earn rich rewards in \"Sacred Spirit Chronicle\" during the event duration. Unlock Gnostic Hymn or Gnostic Chorus to further earn Intertwined Fate and a designated 4-star weapon ! Purchase Gnostic Chorus directly to get the exclusive BP namecard \"Travel Notes: Sacred Spirit\" and Furnishing Blueprint \"Rock-Paper-Scissors Companion\" and Dust of Enlightenment. 〓Event Duration〓 After the Version 7.2 update – 2026/12/14 03:59 〓Eligibility〓 Adventure Rank 20 or above 〓Event Details〓 ● Sojourner's Battle Pass will be unlocked by default every BP Period. Travelers can also unlock either Gnostic Hymn or Gnostic Chorus in order to earn even more rewards, or directly purchase Gnostic Chorus at a discounted price. ※ Travelers who have already unlocked Gnostic Hymn need only exchange the remaining difference in cost through purchasing Travel Notes in order to unlock Gnostic Chorus. ※ The purchasing of Gnostic Hymn, Gnostic Chorus, and Travel Notes for this Battle Pass will end on 2026/12/14 02:59 . Travelers can still complete Battle Pass Missions and claim rewards after the purchase period ends. Travelers, please take note of the purchase period and start time of the Battle Pass. ● After unlocking Gnostic Hymn or Gnostic Chorus, you will unlock the Chronicle Boon effect, granting a discount when purchasing the corresponding Miliastra Pass in Miliastra Wonderland. Likewise, unlocking Chronicles of the Realms or Epic of the Realms will grant the Battle Pass Boon effect, offering a discount when purchasing the corresponding Battle Pass in Teyvat. You can check the Boon button on the Miliastra Pass or Battle Pass purchase screen for more details. The Boon effect can only be activated once during the current event period. ● The Battle Pass and Miliastra Pass share the same start and end dates each period. Please be sure to check the time and claim your rewards promptly.",
-        "id": "Selama periode Battle Pass, Traveler bisa mendapatkan berbagai jenis hadiah yang melimpah! Buka \"Gnostic Hymn\" atau \"Gnostic Chorus\" untuk mendapatkan Intertwined Fate dan Senjata 4★ ! Segera beli Gnostic Chorus dan dapatkan Kartu nama BP eksklusif \"Catatan Perjalanan: Roh Suci\", Blueprint Perabotan \"Teman Bermain Gunting-Batu-Kertas\", dan Dust of Enlightenment. 〓 Waktu Event 〓 Setelah update v7.2 - 2026/12/14 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas 〓 Penjelasan Event 〓 ● Battle Pass Sojourner akan terbuka secara otomatis setiap periode Battle Pass dimulai. Traveler juga dapat membuka Gnostic Hymn atau Gnostic Chorus untuk mendapatkan lebih banyak hadiah. Ada diskon khusus juga untuk Traveler yang langsung membeli Gnostic Chorus. ※ Traveler yang telah membuka Gnostic Hymn dapat membayar selisih harga dengan membeli \"Travel Notes\" (bila diperlukan) untuk membuka Gnostic Chorus. ※ Pembelian Gnostic Hymn, Gnostic Chorus, dan Travel Notes periode ini akan berakhir pada 2026/12/14 02:59 . Traveler tetap dapat menyelesaikan misi BP dan mengambil hadiah setelah periode pembelian berakhir. Harap Traveler perhatikan waktu pembelian BP dan waktu pembukaannya dengan baik. ● Setelah membuka \"Gnostic Hymn\" atau \"Gnostic Chorus\", Traveler dapat menikmati Keuntungan Chronicle, menikmati diskon saat membeli Chronicle terkait di Miliastra Wonderland. Begitu pula, jika Traveler telah membuka \"Chronicles of the Realms\" atau \"Epic of the Realms\", Traveler juga dapat menikmati keuntungan Battle Pass saat membeli Battle Pass terkait di Teyvat. Penjelasan lebih detail dapat dilihat di tombol Keuntungan pada halaman pembelian Battle Pass atau Miliastra Pass. Keuntungan ini hanya berlaku satu kali untuk periode saat ini. ● Periode Battle Pass dan Miliastra Pass memiliki waktu mulai dan berakhir yang sama. Harap Traveler memperhatikan waktunya dan jangan lupa untuk mengambil hadiah."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/f386a39d6c016a8e9713fefde65263e0_7946567089703729544_transformed.png",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2026-12-13T19:59:59.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Miliastra Wonderland",
-      "title": {
-        "en": "Participate in \"Starlight Voyage: Spontaneous Composition\" to Obtain Prismatic Crystals, the Token for the Colorful Surprise Box",
-        "id": "Ikuti \"Perjalanan Kilau Bintang: Keceriaan Spontan\" untuk Mendapatkan Token Colorful Surprise Box \"Prismatic Crystal\""
-      },
-      "subtitle": {
-        "en": "Starlight Voyage: Spontaneous Composition",
-        "id": "Perjalanan Kilau Bintang: Keceriaan Spontan"
-      },
-      "desc": {
-        "en": "〓Event Duration〓 Event Duration: 2026/11/30 10:00 – 2026/12/14 03:59 Quest Completion Period: 2026/11/30 10:00 – 2026/12/10 04:00 〓Event Rewards〓 Prismatic Crystals 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Event Details〓 ● During the quest completion period, Travelers can obtain \"Sightseeing Experiences\" by completing Starlight Voyage event stages. ● After the event begins, the available stages in Starlight Voyage and the maximum obtainable Sightseeing Experiences will gradually increase over time. On Day 1, the cap is 800, and it will increase by 400 every two days thereafter, up to a maximum of 1,600. ● During the event, Travelers can obtain the corresponding event reward, \"Prismatic Crystals,\" by completing quests and accumulating Sightseeing Experiences. ※ Prismatic Crystals obtained from event rewards can only be used for a limited time. Don't forget to spend them before they expire.",
-        "id": "〓 Waktu Event 〓 Waktu event keseluruhan: 2026/11/30 10:00 - 2026/12/14 03:59 Waktu penyelesaian Quest: 2026/11/30 10:00 - 2026/12/10 04:00 〓 Hadiah Event 〓 Prismatic Crystal 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Event 〓 ● Selama waktu penyelesaian quest, Traveler bisa mendapatkan \"Sightseeing Experience\" dengan menyelesaikan stage event Perjalanan Kilau Bintang. ● Setelah event dimulai, area stage Perjalanan Kilau Bintang dan batas \"Sightseeing Experience\" yang bisa didapatkan akan meningkat secara bertahap seiring berjalannya waktu. Batas \"Sightseeing Experience\" di hari pertama adalah 800, kemudian bertambah 400 setiap dua hari, dengan batas maksimum 1.600. ● Selama event berlangsung, Traveler bisa mendapatkan hadiah event \"Prismatic Crystal\" dengan menyelesaikan misi dan mengumpulkan \"Sightseeing Experience\". ※ \"Prismatic Crystal\" yang didapatkan dari hadiah event memiliki batas waktu penggunaan. Mohon perhatikan waktunya dan segera gunakan hadiahnya."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/9d1cd8acd4db7535f308d8009ef8d9b4_6283565022499899306_transformed.jpg",
-      "startsAt": "2026-11-30T02:00:00.000Z",
-      "endsAt": "2026-12-13T19:59:59.000Z",
-      "postedAt": "2026-11-28T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Miliastra Wonderland",
-      "title": {
-        "en": "\"Wonderland Treasures: Frosty Court\" – New Manekin Cosmetics Now Available",
-        "id": "Kostum Manekin \"Harta Karun Wonderland·Taman Salju dan Embun Beku\" Telah Tersedia"
-      },
-      "subtitle": {
-        "en": "Wonderland Treasures: Frosty Court",
-        "id": "Harta Karun Wonderland: Taman Salju dan Embun Beku"
-      },
-      "desc": {
-        "en": "〓Event Ode Details〓 Event Ode Duration Limited Legendary (5-Star) Cosmetic Elite (4-Star) Cosmetics After the Version 7.2 update — 2026/12/15 14:59 \"Frosty Plume\" \"Winter's Warmth\" \"Wildpeak Echoes\" \"Healing Heart\" ● During the event, the limited Legendary (5-Star) Cosmetic \"Frosty Plume\" and Elite (4-Star) Cosmetics \"Winter's Warmth,\" \"Wildpeak Echoes,\" and \"Healing Heart\" will be available in the Manekin Cosmetic Event Ode 2! ● During the event, upon obtaining the limited Legendary (5-Star) Cosmetic \"Frosty Plume\" for the same Manekin/Manekina a second time (whether obtained in an Ode, redeemed at the shop, or received as a gift), you will unlock its Ascension \"Frosty Plume: Shadowed Verse.\" ※ Event Ode 2 for this event follows the same rules as previous events. For more information on Event Odes, go to the Event Ode screen and select Details in the bottom-left corner. ※ Manekin cosmetics and actions are for reference only. Please refer to the actual in-game appearance.",
-        "id": "〓 Keterangan Event Pengharapan 〓 Waktu Pengharapan Kostum Legendary (5★) Terbatas Kostum Elite (4★) Setelah update Versi 7.2 - 2026/12/15 14:59 \"Frosty Plume\" \"Winter's Warmth\" \"Wildpeak Echoes\" \"Healing Heart\" ● Selama event berlangsung, Kostum Legendary (5★) \"Frosty Plume\" serta Kostum Elite (4★) \"Winter's Warmth\", \"Wildpeak Echoes\", dan \"Healing Heart\" akan tersedia di Event Pengharapan Manekin-2! ● Selama event berlangsung, ketika mendapatkan Kostum Legendary (5★) \"Frosty Plume\" untuk Manekin Laki-Laki atau Perempuan untuk kedua kalinya melalui cara apa pun (termasuk namun tidak terbatas pada Pengharapan, penukaran di Toko, Pemberian Kostum, dll.), pemain akan membuka efek Ascension \"Frosty Plume: Shadowed Verse\" untuk Kostum 5★ tersebut. ※ Aturan Event Pengharapan-2 periode ini sama dengan aturan Event Pengharapan. Untuk keterangan lebih lanjut mengenai Event Pengharapan, silakan tekan tombol Rincian di pojok kiri bawah halaman Event Pengharapan. ※ Kosmetik dan aksi Manekin hanya sebagai referensi saja, harap mengacu pada tampilan asli di dalam game."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/a48d1fa02e0b52e1ba0e36c4bcd80464_9072444056486820371_transformed.jpg",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2026-12-13T19:59:59.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Miliastra Wonderland",
-      "title": {
-        "en": "\"Wonderland Treasures: Polyphonic Harmony\": New Manekin Cosmetics Now Available",
-        "id": "Kostum Manekin Baru \"Harta Karun Wonderland: Harmoni Polifonik\" Telah Tersedia"
-      },
-      "subtitle": {
-        "en": "Wonderland Treasures: Polyphonic Harmony",
-        "id": "Harta Karun Wonderland: Harmoni Polifonik"
-      },
-      "desc": {
-        "en": "During the event, Travelers can obtain desired Manekin Cosmetics via the \"Polyphonic Harmony\" Event Ode, Chronicle of Polyphony, or the Miliastra Shop! Play Popular Miliastra Wonderland stages with your new Sets or Try-On Capes equipped to obtain a Primogems ×60 reward! 〓Event Ode Details〓 Event Ode Duration Limited Legendary (5-Star) Cosmetic Elite (4-Star) Cosmetics After the Version 7.2 update — 2026/12/15 14:59 Polyphonic Variations Dreamkeeper Plush Tea-Time Enchantment A Study in Bloom ● During the event, the limited Legendary (5-Star) Cosmetic \"Polyphonic Variations\" and Elite (4-Star) Cosmetics \"Dreamkeeper Plush,\" \"Tea-Time Enchantment,\" and \"A Study in Bloom\" will be available in the Manekin Cosmetic Event Ode! ● During the event, upon obtaining the event-exclusive Legendary (5-Star) Cosmetic \"Polyphonic Variations\" for the same Manekin/Manekina a second time (whether obtained in an Ode, redeemed at the Shop, or received as a gift), you will unlock its Ascension \"Polyphonic Variations: Verdant Reverie.\" ※ The current Event Ode follows the same rules as previous events. For more information on Event Odes, go to the Event Ode screen and select Details in the bottom-left corner. ※ Manekin cosmetics and actions are for reference only. Please refer to the actual in-game appearance. 〓Miliastra Shop〓 Cosmetic Availability Period After the Version 7.2 update Available for 3 consecutive versions Limited-Time Discount Period After the Version 7.2 update — 2026/12/14 03:59 Elite (4-Star) Cosmetics Exceptional (3-Star) Cosmetics Manekin Cosmetic \"Pixel Motion\" Manekina Cosmetic \"Pixel Motion\" Manekin Cosmetic \"Masquerade\" Manekina Cosmetic \"Masquerade\" Manekin Cosmetic \"Afternoon Nectar\" Manekina Cosmetic \"Afternoon Nectar\" Manekin Cosmetic \"Fish on the Run\" Manekina Cosmetic \"Fish on the Run\" Manekin Cosmetic \"Prelude to Spring\" Manekina Cosmetic \"Prelude to Spring\" ● After the Version 7.2 update, a total of 6 Elite (4-Star) Cosmetics and 4 Exceptional (3-Star) Cosmetics will be available in the Miliastra Shop for a limited time. Each Cosmetic can be purchased once during its availability period. ● New Cosmetic Sets for Version 7.2! The featured Elite (4-Star) Cosmetic Sets in the current event are available for Chronal Nexus ×960 during the discount period and will revert to Chronal Nexus ×1,200 once the offer ends. The featured Exceptional (3-Star) Cosmetic Set \"Masquerade\" in the current event is available for Chronal Nexus ×160 during the discount period and will revert to Chronal Nexus ×200 once the offer ends. The \"Fish on the Run\" Cosmetic Set is available for Chronal Nexus ×240 during the discount period and will revert toChronal Nexus ×300 once the offer ends. ● New themed Cosmetic Sets can be purchased as bundles that include both the Manekin and Manekina versions. For the current event, the featured Elite (4-Star) Cosmetic Bundle is priced at Chronal Nexus ×1,440 while the featured Exceptional (3-Star) Cosmetic Bundle \"Masquerade\" is priced at Chronal Nexus ×240 . In addition, the \"Fish on the Run\" Set Bundle is priced at Chronal Nexus ×360 . These bundles are only available during the limited-time discount period for the corresponding Cosmetic Sets. For more details about Cosmetic Bundles, please visit the Miliastra Shop. ● After the Version 7.2 update, more information on the available Facial Makeup will be provided in the Miliastra Shop. ● You can view your purchased Manekin Cosmetics via Paimon Menu > Cosmetic Plans. 〓Chronicle of Polyphony〓 ● Event Duration: After the Version 7.2 update – 2026/12/14 03:59 ● During the event, Travelers can earn an abundance of rewards through the Miliastra Pass. By unlocking \"Chronicles of the Realms\" or \"Epic of the Realms,\" you'll obtain the limited (4-Star) Cosmetic \"Harmonic Insight\" ! Those who purchase Epic of the Realms directly will also receive the Miliastra Pass-exclusive lobby \"Nocturne Theater: Melodious Echoes.\" ※ Travelers who have already unlocked Chronicles of the Realms need only exchange the remaining difference in cost through purchasing Chronicle Recompilation in order to unlock Epic of the Realms. ※ The purchase of Chronicles of the Realms, Epic of the Realms, and Chronicle Recompilation for this Miliastra Pass period will be available until 2026/12/14 02:59. After the purchase period ends, you can still complete Chronicle Missions and claim rewards. Traveler, please take note of the purchase period and event duration of the Miliastra Pass. ● After unlocking Chronicles of the Realms or Epic of the Realms, you will unlock the \"Battle Pass Boon\" effect, granting a discount when purchasing the corresponding Battle Pass in Teyvat. Likewise, unlocking Gnostic Hymn or Gnostic Chorus will grant the \"Chronicle Boon\" effect, offering a discount when purchasing the corresponding Miliastra Pass in Miliastra Wonderland. You can check the Boon button on the Miliastra Pass or Battle Pass purchase screen for more details. The Boon effect can only be activated once during the current event period. ● The Miliastra Pass and Battle Pass share the same start and end dates each period. Please be sure to check the time and claim your rewards promptly. 〓New Standard Ode Set Catalog〓 After the Version 7.2 update, a new Elite (4-Star) Set Catalog \"Drifting with the Waves\" will be added to the Standard Ode \"Encounter Echoes.\" ※ For more information, go to the Standard Ode screen and select Details in the bottom-left corner.",
-        "id": "Selama event berlangsung, Traveler bisa mendapatkan Kostum Manekin melalui Event Pengharapan \"Harmoni Polifonik\", Perjalanan Polifonik, atau Toko Miliastra! Mainkan Stage Miliastra Wonderland Populer mengenakan Set atau Try-On Cape baru untuk mendapatkan hadiah 60 Primogem! 〓 Keterangan Event Pengharapan 〓 Waktu Pengharapan Kostum Legendary (5★) Terbatas Kostum Elite (4★) Setelah update Versi 7.2 - 2026/12/15 14:59 Polyphonic Variations Dreamkeeper Plush Tea-Time Enchantment A Study in Bloom ● Selama event berlangsung, Kostum Legendary (5★) \"Polyphonic Variations\" serta Kostum Elite (4★) \"Dreamkeeper Plush\", \"Tea-Time Enchantment\", dan \"A Study in Bloom\" akan tersedia di Event Pengharapan Manekin! ● Selama event berlangsung, ketika mendapatkan Kostum Legendary (5★) \"Polyphonic Variations\" dengan jenis kelamin yang sama untuk kedua kalinya melalui cara apa pun (termasuk namun tidak terbatas pada Pengharapan, penukaran di Toko, Pemberian Kostum, dll.), akan membuka efek Ascension \"Polyphonic Variations: Verdant Reverie\" untuk Kostum 5★ tersebut. ※ Aturan Event Pengharapan periode ini sama dengan aturan pada periode sebelumnya. Untuk keterangan lebih lanjut mengenai Event Pengharapan, silakan tekan tombol Rincian di pojok kiri bawah halaman Event Pengharapan. ※ Riasan dan aksi Manekin hanya sebagai referensi kombinasi, harap mengacu pada tampilan dalam game. 〓 Toko Miliastra 〓 Waktu Rilis Kostum Setelah update Versi 7.2 Tersedia selama tiga versi berturut-turut Waktu Diskon Terbatas Setelah update Versi 7.2 - 2026/12/14 03:59 Kostum Elite (4★) Kostum Exceptional (3★) Kostum Laki-Laki \"Pixel Motion\" Kostum Perempuan \"Pixel Motion\" Kostum Laki-Laki \"Masquerade\" Kostum Perempuan \"Masquerade\" Kostum Laki-Laki \"Afternoon Nectar\" Kostum Perempuan \"Afternoon Nectar\" Kostum Laki-Laki \"Fish on the Run\" Kostum Perempuan \"Fish on the Run\" Kostum Laki-Laki \"Prelude to Spring\" Kostum Perempuan \"Prelude to Spring\" ● Setelah update Versi 7.2, total ada 6 set Kostum Elite (4★) dan 4 set Kostum Exceptional (3★) yang akan tersedia secara terbatas di Toko Miliastra, dengan batas pembelian 1 kali untuk setiap kostum selama periode tersedia. ● Set Kostum baru Versi 7.2! Harga Set Kostum Elite (4★) pada periode diskon adalah 960 Chronal Nexus , setelah periode diskon berakhir harga akan kembali menjadi 1.200 Chronal Nexus . Harga Set Kostum Exceptional (3★) \"Masquerade\" pada periode diskon adalah 160 Chronal Nexus . Setelah periode diskon berakhir harga akan kembali menjadi 200 Chronal Nexus . Sedangkan harga Set \"Fish on the Run\" pada periode diskon adalah 240 Chronal Nexus . Setelah periode diskon berakhir harga akan kembali menjadi 300 Chronal Nexus . ● Pada periode ini, set baru dapat dibeli dalam bentuk Bundle Kostum, yang memungkinkanmu membeli Kostum Laki-Laki dan Kostum Perempuan dengan tema yang sama sekaligus. Harga Bundle Kostum Elite (4★) pada periode ini adalah 1.440 Chronal Nexus . Harga Bundle Kostum Exceptional (3★) \"Masquerade\" pada periode ini adalah 240 Chronal Nexus . sedangkan harga Set \"Fish on the Run\" adalah 360 Chronal Nexus . Bundle Kostum hanya tersedia selama periode diskon set terbatas. Untuk detail penjualan Bundle Kostum lainnya, silakan kunjungi Toko Miliastra. ● Setelah update Versi 7.2, informasi penjualan Rias Wajah lainnya dapat dilihat di Toko Miliastra. ● Setelah membeli kostum Manekin, kamu dapat melihatnya di Menu Paimon > Kombinasi Kostum. 〓 Perjalanan Polifonik 〓 ● Waktu Event: Setelah update v7.2 - 2026/12/14 03:59 ● Selama event berlangsung, Traveler dapat memperoleh hadiah berlimpah dari Miliastra Pass. Buka \"Chronicles of the Realms\" atau \"Epic of the Realms\" untuk mendapatkan Kostum 4★ terbatas \"Harmonic Insight\" ! Membeli Epic of the Realms secara langsung juga akan memberikan Lobi eksklusif Miliastra Pass \"Teater Nyanyian Malam: Irama Merdu\" . ※ Traveler yang telah membuka Chronicles of the Realms dapat membeli Chronicle Recompilation dengan membayar selisih harga tambahan untuk membuka Epic of the Realms jika diperlukan. ※ Pembelian Chronicles of the Realms, Epic of the Realms, dan Chronicle Recompilation untuk periode ini akan berakhir pada 2026/12/14 02:59. Traveler tetap dapat menyelesaikan Misi Chronicle dan mengambil hadiah setelah periode pembelian berakhir. Harap Traveler perhatikan waktu pembelian Miliastra Pass dan waktu pembukaannya dengan baik. ● Setelah membuka \"Chronicles of the Realms\" atau \"Epic of the Realms\", Traveler dapat menikmati Keuntungan Battle Pass, menikmati diskon saat membeli Battle Pass terkait di Teyvat. Begitu pula, jika Traveler telah membuka \"Gnostic Hymn\" atau \"Gnostic Chorus\", Traveler juga dapat menikmati Keuntungan Chronicle saat membeli Miliastra Pass terkait di Miliastra Wonderland. Penjelasan lebih detail dapat dilihat di tombol Keuntungan pada halaman pembelian Miliastra Pass atau Battle Pass. Keuntungan ini hanya berlaku satu kali untuk periode saat ini. ● Periode Miliastra Pass dan Battle Pass memiliki waktu mulai dan berakhir yang sama. Harap Traveler memperhatikan waktunya dan jangan lupa untuk mengambil hadiah. 〓 Penambahan Katalog Set Pengharapan Standar 〓 ● Setelah update Versi 7.2, Katalog Set Elite (4★) \"Drifting with the Waves\" akan ditambahkan ke dalam Pengharapan Standar \"Encounter Echoes\". ※ Untuk keterangan lebih lanjut, silakan mengacu ke halaman Rincian yang dapat diakses dari pojok kiri bawah halaman Pengharapan Standar."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/00f293903ce1f15f522e633f8eab1de5_6604583643147968203_transformed.jpg",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2026-12-13T19:59:59.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -386,30 +251,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ Bonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Luna ",
-        "id": "Olah! Apa kabar, Traveler? Event Berbagi HoYoverse Top-Up Center Versi 7.2 hadir dengan hadiah tambahan! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/48ecd577401ef62370fc54ff5e32e147_625809123837115234.jpg",
-      "startsAt": "2026-11-24T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-11-24T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47546927"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "The new limited-time web event \"Long Night\" is now available",
         "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
       },
@@ -427,6 +268,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47654973"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ Bonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Luna ",
+        "id": "Olah! Apa kabar, Traveler? Event Berbagi HoYoverse Top-Up Center Versi 7.2 hadir dengan hadiah tambahan! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/48ecd577401ef62370fc54ff5e32e147_625809123837115234.jpg",
+      "startsAt": "2026-11-24T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-11-24T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47546927"
     },
     {
       "game": "gi",
