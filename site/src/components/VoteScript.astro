@@ -7,32 +7,13 @@
 ---
 
 <script>
+  import { bacaLS, simpanLS, perangkat } from "../lib/komunitas";
+
   type Hitung = Record<string, [number, number]>;
   const GAGAL_MIN = 3; // sama dengan worker/src/vote-core.mjs (labelSuara)
 
   const kotak = Array.from(document.querySelectorAll<HTMLElement>("[data-vote-g]"));
   if (kotak.length) init();
-
-  function bacaLS<T>(k: string, def: T): T {
-    try {
-      return JSON.parse(localStorage.getItem(k) ?? "") ?? def;
-    } catch {
-      return def;
-    }
-  }
-  function perangkat(): string {
-    let d = "";
-    try {
-      d = localStorage.getItem("kodegg:dev") ?? "";
-      if (!d) {
-        d = crypto.randomUUID();
-        localStorage.setItem("kodegg:dev", d);
-      }
-    } catch {
-      d = crypto.randomUUID();
-    }
-    return d;
-  }
 
   async function init() {
     const games = [...new Set(kotak.map((k) => k.dataset.voteG!))];
@@ -99,9 +80,7 @@
           else delete saya[kunci];
           tampil(k);
         }
-        try {
-          localStorage.setItem("kodegg:vote", JSON.stringify(saya));
-        } catch {}
+        simpanLS("kodegg:vote", saya);
         k.querySelectorAll<HTMLButtonElement>(".kr-v").forEach((x) => (x.disabled = false));
       });
     }

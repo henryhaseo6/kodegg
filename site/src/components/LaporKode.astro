@@ -1,0 +1,389 @@
+---
+// "Lapor kode baru" (fase 2 komunitas, Des 2026) — pasangan functions/api/laporan.js.
+// Dipasang di bawah daftar kode aktif halaman per-game. Seluruh bagian
+// tersembunyi sampai API menjawab (tanpa database D1 → tak ada yang berubah).
+//
+// Pengunjung hanya mengetik KODE; tak ada teks bebas. Kode laporan tampil di
+// "Dilaporkan komunitas" hanya setelah cukup banyak perangkat & jaringan
+// berbeda melaporkannya (aturan & alasannya: worker/src/laporan-core.mjs).
+interface Props {
+  lang: "id" | "en";
+  /** Path game tanpa bahasa: "game/genshin-impact" / "roblox/blox-fruits". */
+  g: string;
+  rbx?: boolean;
+}
+const { lang, g, rbx = false } = Astro.props;
+const id = lang === "id";
+const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
+---
+
+<section class:list={["lk", { "lk-rbx": rbx }]} data-lapor-g={g} data-lang={lang} hidden aria-label={id ? "Kode dari komunitas" : "Community codes"}>
+  <div class="lk-list" data-lk-list hidden>
+    <div class="lk-sh">
+      <h3>{id ? "Dilaporkan komunitas" : "Reported by the community"}</h3>
+      <span class="lk-tag">{id ? "BELUM TERVERIFIKASI" : "UNVERIFIED"}</span>
+    </div>
+    <p class="lk-note">
+      {id
+        ? "Kode di bawah dilaporkan beberapa pemain tapi belum muncul di sumber kami. Coba dulu di game. Begitu sumber kami menemukannya, kode pindah otomatis ke daftar aktif."
+        : "These codes were reported by several players but haven't appeared in our sources yet. Try them in-game first. Once our sources pick them up, they move to the active list automatically."}
+    </p>
+    <div class="lk-rows" data-lk-rows></div>
+  </div>
+
+  <form class="lk-form" data-lk-form novalidate>
+    <label for={idInput}>{id ? "Punya kode baru yang belum ada di daftar?" : "Got a new code that isn't listed?"}</label>
+    <div class="lk-in">
+      <input
+        id={idInput}
+        name="kode"
+        type="text"
+        maxlength="40"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        enterkeyhint="send"
+        placeholder={id ? "ketik kodenya persis" : "type the exact code"}
+      />
+      <button type="submit" class="lk-kirim">{id ? "LAPOR" : "REPORT"}</button>
+    </div>
+    <p class="lk-msg" data-lk-msg role="status" aria-live="polite"></p>
+    <p class="lk-fine">
+      {id
+        ? "Kode tampil setelah dikonfirmasi beberapa pemain dari jaringan berbeda. Hanya kode, tanpa link atau komentar."
+        : "Codes appear once several players on different networks confirm them. Codes only, no links or comments."}
+      {rbx && (id ? " Kode Roblox peka huruf besar/kecil." : " Roblox codes are case-sensitive.")}
+    </p>
+  </form>
+</section>
+
+<style is:global>
+  .lk {
+    --lk-acc: var(--acc);
+    margin-top: 18px;
+    border: 1px dashed var(--line3);
+    background: var(--surface);
+    padding: 16px 18px;
+  }
+  .lk.lk-rbx {
+    --lk-acc: var(--acc2);
+  }
+  .lk[hidden],
+  .lk [hidden] {
+    display: none !important;
+  }
+  .lk-list {
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line2);
+  }
+  .lk-sh {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+  }
+  .lk-sh h3 {
+    margin: 0;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--txt);
+  }
+  .lk-tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--warn);
+    border: 1px solid rgba(255, 177, 60, 0.45);
+    padding: 1px 6px;
+  }
+  .lk-note,
+  .lk-fine {
+    margin: 6px 0 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .lk-fine {
+    font-size: 11.5px;
+    color: var(--faint);
+  }
+  .lk-rows {
+    margin-top: 10px;
+  }
+  .lk-r {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 8px 14px;
+    padding: 9px 0;
+    border-top: 1px solid var(--line);
+  }
+  .lk-r:first-child {
+    border-top: 0;
+  }
+  .lk-c {
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--lk-acc);
+    overflow-wrap: anywhere;
+  }
+  .lk-r .kr-vote {
+    margin: 0;
+  }
+  .lk-form label {
+    display: block;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--txt);
+    margin-bottom: 8px;
+  }
+  .lk-in {
+    display: flex;
+    gap: 8px;
+  }
+  .lk-in input {
+    flex: 1;
+    min-width: 0;
+    background: var(--bg);
+    border: 1px solid var(--line3);
+    color: var(--txt);
+    font-family: var(--mono);
+    font-size: 14px;
+    padding: 9px 12px;
+  }
+  .lk-in input:focus {
+    outline: none;
+    border-color: var(--lk-acc);
+  }
+  .lk-kirim {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 0 16px;
+    background: transparent;
+    color: var(--lk-acc);
+    border: 1px solid var(--lk-acc);
+    cursor: pointer;
+  }
+  .lk-kirim:hover {
+    background: var(--lk-acc);
+    color: var(--ink);
+  }
+  .lk-kirim:disabled {
+    opacity: 0.5;
+    cursor: wait;
+  }
+  .lk-msg {
+    margin: 8px 0 0;
+    font-size: 12.5px;
+    min-height: 0;
+  }
+  .lk-msg:empty {
+    display: none;
+  }
+  .lk-msg.ok {
+    color: var(--ok);
+  }
+  .lk-msg.err {
+    color: var(--danger);
+  }
+  @media (max-width: 760px) {
+    .lk {
+      padding: 14px;
+    }
+    .lk-r {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    .lk-r .kr-copy {
+      grid-row: 1;
+      grid-column: 2;
+    }
+    .lk-r .kr-vote {
+      grid-row: 2;
+      grid-column: 1 / -1;
+    }
+  }
+</style>
+
+<script>
+  import { bacaLS, simpanLS, perangkat } from "../lib/komunitas";
+  import { sahKodeLapor, kodeTerlarang, rapikanKode } from "../../../worker/src/laporan-core.mjs";
+
+  type Kode = { c: string; berhasil: number; gagal: number };
+
+  const TEKS = {
+    id: {
+      kirim: "Mengirim…",
+      ok: "Terima kasih! Laporanmu tercatat. Kode tampil di sini setelah dikonfirmasi beberapa pemain lain.",
+      format: "Format kode tidak sah. Ketik kodenya saja, tanpa link.",
+      tolak: "Kode ini tidak bisa dilaporkan.",
+      ada: "Kode ini sudah ada di daftar aktif di atas.",
+      banyak: "Terlalu banyak laporan dari jaringanmu. Coba lagi nanti.",
+      gagal: "Gagal mengirim. Coba lagi sebentar lagi.",
+      salin: "SALIN",
+      jalan: "Jalan?",
+      berhasil: (c: string) => `Kode ${c} berhasil`,
+      gagalLbl: (c: string) => `Kode ${c} gagal`,
+    },
+    en: {
+      kirim: "Sending…",
+      ok: "Thanks! Your report is in. The code shows up here once a few other players confirm it.",
+      format: "That doesn't look like a code. Type just the code, no links.",
+      tolak: "This code can't be reported.",
+      ada: "This code is already in the active list above.",
+      banyak: "Too many reports from your network. Try again later.",
+      gagal: "Couldn't send. Please try again shortly.",
+      salin: "COPY",
+      jalan: "Works?",
+      berhasil: (c: string) => `Code ${c} works`,
+      gagalLbl: (c: string) => `Code ${c} failed`,
+    },
+  };
+
+  for (const el of document.querySelectorAll<HTMLElement>("[data-lapor-g]")) init(el);
+
+  async function init(root: HTMLElement) {
+    const g = root.dataset.laporG!;
+    const t = TEKS[root.dataset.lang === "en" ? "en" : "id"];
+    let daftar: Kode[] = [];
+    try {
+      const r = await fetch(`/api/laporan?g=${encodeURIComponent(g)}`);
+      if (!r.ok) return; // tanpa DB / API gagal → tetap tersembunyi
+      const j = await r.json();
+      if (!j.ok) return;
+      daftar = j.kode ?? [];
+    } catch {
+      return;
+    }
+    const saya: Record<string, number> = bacaLS("kodegg:lapor", {});
+    const list = root.querySelector<HTMLElement>("[data-lk-list]")!;
+    const rows = root.querySelector<HTMLElement>("[data-lk-rows]")!;
+
+    const baris = (k: Kode) => {
+      const v = saya[`${g}|${k.c}`] ?? 0;
+      const r = document.createElement("div");
+      r.className = "lk-r";
+      const kode = document.createElement("span");
+      kode.className = "lk-c";
+      kode.textContent = k.c; // textContent: kode tak pernah ditafsirkan sebagai HTML
+      const salin = document.createElement("button");
+      salin.type = "button";
+      salin.className = "kr-copy";
+      salin.dataset.copy = k.c;
+      salin.dataset.label = t.salin;
+      salin.dataset.done = "✓";
+      salin.textContent = t.salin;
+      const vote = document.createElement("span");
+      vote.className = "kr-vote";
+      vote.append(t.jalan, " ");
+      for (const [nilai, kelas, tanda, n, label] of [
+        [1, "kr-v-up", "✓", k.berhasil, t.berhasil(k.c)],
+        [-1, "kr-v-dn", "✕", k.gagal, t.gagalLbl(k.c)],
+      ] as const) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = `kr-v ${kelas}`;
+        b.dataset.v = String(nilai);
+        b.setAttribute("aria-pressed", String(v === nilai));
+        b.setAttribute("aria-label", label);
+        const angka = document.createElement("b");
+        angka.textContent = String(n);
+        b.append(tanda, " ", angka);
+        b.addEventListener("click", () => pilih(k, nilai));
+        vote.append(b);
+      }
+      r.append(kode, vote, salin);
+      return r;
+    };
+    const gambar = () => {
+      rows.replaceChildren(...daftar.map(baris));
+      list.hidden = daftar.length === 0;
+    };
+
+    async function kirim(c: string, v: number) {
+      try {
+        const r = await fetch("/api/laporan", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ g, c, v, d: perangkat() }),
+        });
+        return r.status;
+      } catch {
+        return 0;
+      }
+    }
+
+    // ✓ / ✕ pada kode komunitas: tekan lagi = cabut. Optimis, dikembalikan bila ditolak.
+    async function pilih(k: Kode, nilai: 1 | -1) {
+      const kunci = `${g}|${k.c}`;
+      const lama = saya[kunci] ?? 0;
+      const baru = lama === nilai ? 0 : nilai;
+      const sebelum = { ...k };
+      if (lama === 1) k.berhasil--;
+      if (lama === -1) k.gagal--;
+      if (baru === 1) k.berhasil++;
+      if (baru === -1) k.gagal++;
+      if (baru) saya[kunci] = baru;
+      else delete saya[kunci];
+      gambar();
+      const status = await kirim(k.c, baru);
+      if (status !== 200) {
+        Object.assign(k, sebelum);
+        if (lama) saya[kunci] = lama;
+        else delete saya[kunci];
+        gambar();
+      }
+      simpanLS("kodegg:lapor", saya);
+    }
+
+    const form = root.querySelector<HTMLFormElement>("[data-lk-form]")!;
+    const input = form.querySelector("input")!;
+    const tombol = form.querySelector<HTMLButtonElement>(".lk-kirim")!;
+    const msg = root.querySelector<HTMLElement>("[data-lk-msg]")!;
+    const pesan = (teks: string, ok: boolean) => {
+      msg.textContent = teks;
+      msg.className = `lk-msg ${ok ? "ok" : "err"}`;
+    };
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const c = rapikanKode(input.value) as string;
+      if (!c) return;
+      if (!sahKodeLapor(c, g)) return pesan(t.format, false);
+      if (kodeTerlarang(c)) return pesan(t.tolak, false);
+      tombol.disabled = true;
+      msg.textContent = t.kirim;
+      msg.className = "lk-msg";
+      const status = await kirim(c, 1);
+      tombol.disabled = false;
+      if (status === 200) {
+        const kunci = `${g}|${c}`;
+        const lama = saya[kunci] ?? 0;
+        saya[kunci] = 1;
+        simpanLS("kodegg:lapor", saya);
+        const ada = daftar.find((x) => x.c === c);
+        if (ada && lama !== 1) {
+          // satu perangkat = satu suara (server meng-upsert), jadi hitung ulang dari suara lama
+          if (lama === -1) ada.gagal--;
+          ada.berhasil++;
+          gambar();
+        }
+        input.value = "";
+        return pesan(t.ok, true);
+      }
+      pesan(
+        status === 409 ? t.ada : status === 422 ? t.tolak : status === 400 ? t.format : status === 429 ? t.banyak : t.gagal,
+        false,
+      );
+    });
+
+    gambar();
+    root.hidden = false;
+  }
+</script>
