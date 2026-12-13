@@ -1,0 +1,68 @@
+// Alarm sumber beku (src/alarm-beku.mjs) — logika murni, tanpa GitHub API.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { gameBeku, rencanaAlarm, gameDiIssue, isiIssue } from "../src/alarm-beku.mjs";
+
+const NOW = Date.parse("2026-12-13T12:00:00Z");
+const jamLalu = (j) => new Date(NOW - j * 36e5).toISOString();
+const kode = (game, { stale = false, jam = 1 } = {}) => ({ game, code: `${game}-${Math.random()}`, stale, fetchedAt: jamLalu(jam) });
+
+test("hanya game stale ≥48 jam yang dihitung; pensiun dilewati", () => {
+  const codes = {
+    active: [
+      kode("gov", { stale: true, jam: 650 }),
+      kode("gov", { stale: true, jam: 650 }),
+      kode("wos", { stale: true, jam: 2088 }),
+      kode("hsr", { stale: true, jam: 10 }), // gangguan sesaat — belum alarm
+      kode("gi"),
+      kode("gtales", { stale: true, jam: 900 }), // pensiun
+    ],
+  };
+  const r = gameBeku(codes, { now: NOW, pensiun: new Set(["gtales"]), nama: { gov: "NIKKE" } });
+  assert.deepEqual(r.map((g) => g.game), ["wos", "gov"]); // terlama dulu
+  assert.equal(r[1].nama, "NIKKE");
+  assert.equal(r[1].kode, 2);
+  assert.equal(r[0].jam, 2088);
+});
+
+test("tak ada yang beku & tak ada issue → diam", () => {
+  assert.equal(rencanaAlarm([], null).aksi, "diam");
+});
+
+test("beku & belum ada issue → buka, badan memuat penanda & mention", () => {
+  const beku = [{ game: "gov", nama: "NIKKE", sejak: jamLalu(650), jam: 650, kode: 55 }];
+  const r = rencanaAlarm(beku, null, { mention: "pemilik" });
+  assert.equal(r.aksi, "buka");
+  assert.match(r.body, /^@pemilik/);
+  assert.deepEqual(gameDiIssue(r.body), ["gov"]);
+});
+
+test("issue sama persis → diam (tak edit tiap jam)", () => {
+  const beku = [{ game: "gov", nama: "NIKKE", sejak: jamLalu(650), jam: 650, kode: 55 }];
+  const body = isiIssue(beku, { mention: "pemilik" });
+  // jam bertambah, tapi badan tak memuat angka jam → tetap diam
+  const lagi = [{ ...beku[0], jam: 700 }];
+  assert.equal(rencanaAlarm(lagi, { body }, { mention: "pemilik" }).aksi, "diam");
+});
+
+test("game baru ikut beku → perbarui + komentar (supaya ada email)", () => {
+  const lama = isiIssue([{ game: "gov", nama: "NIKKE", sejak: jamLalu(650), jam: 650, kode: 55 }]);
+  const kini = [
+    { game: "gov", nama: "NIKKE", sejak: jamLalu(650), jam: 650, kode: 55 },
+    { game: "wos", nama: "Whiteout Survival", sejak: jamLalu(60), jam: 60, kode: 4 },
+  ];
+  const r = rencanaAlarm(kini, { body: lama });
+  assert.equal(r.aksi, "perbarui");
+  assert.match(r.komentar, /Ikut beku: \*\*Whiteout Survival\*\*/);
+});
+
+test("sebagian pulih → perbarui + komentar pulih; semua pulih → tutup", () => {
+  const lama = isiIssue([
+    { game: "gov", nama: "NIKKE", sejak: jamLalu(650), jam: 650, kode: 55 },
+    { game: "wos", nama: "Whiteout Survival", sejak: jamLalu(60), jam: 60, kode: 4 },
+  ]);
+  const sebagian = rencanaAlarm([{ game: "gov", nama: "NIKKE", sejak: jamLalu(650), jam: 650, kode: 55 }], { body: lama });
+  assert.equal(sebagian.aksi, "perbarui");
+  assert.match(sebagian.komentar, /Sudah pulih: `wos`/);
+  assert.equal(rencanaAlarm([], { body: lama }).aksi, "tutup");
+});
