@@ -532,11 +532,20 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
     flex-basis: 100%;
     color: var(--danger);
   }
-  /* HP: area sentuh lebih besar (jari, bukan kursor). */
+  /* HP: area sentuh lebih besar (jari, bukan kursor), dan grup suara mendapat
+     baris sendiri di bawah status — di baris flex status yang tak membungkus,
+     ia terjepit ke kanan dan tombol ✕ terpisah ke baris bawah sendirian. */
   @media (max-width: 760px) {
     .kr-v {
       min-height: 30px;
       padding: 4px 10px;
+    }
+    .kr.kr-g0 .kr-st {
+      flex-wrap: wrap;
+    }
+    .kr-vote {
+      flex-basis: 100%;
+      margin-top: 2px;
     }
   }
 </style>
