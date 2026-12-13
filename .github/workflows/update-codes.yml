@@ -52,6 +52,14 @@ jobs:
         with:
           node-version: 22
 
+      # sharp untuk fetch-roblox-icons (langkah berikut). Tanpa sharp, ikon game
+      # Roblox BARU ditulis ukuran asli 512 px (~400 KB) sampai bot ikon mingguan
+      # (segarkan-ikon.yml) mengecilkannya — atau SELAMANYA bila thumbnail-nya
+      # lalu diblokir Roblox: soccer-card-draft 391 KB sejak Jul 2026 (Des 2026).
+      # Non-blocking: gagal pasang = perilaku lama, data tetap ditarik.
+      - name: Pasang deps worker (sharp)
+        run: cd worker && npm ci --no-audit --no-fund || echo "npm ci gagal — ikon Roblox baru ditulis ukuran asli"
+
       - name: Tarik data time-sensitive (kode, event, berita, Roblox)
         env:
           # Proxy Cloudflare untuk sumber yang memblokir IP GitHub Actions
