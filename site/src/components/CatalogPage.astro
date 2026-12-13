@@ -163,9 +163,13 @@ const sorts = [
     const state = { q: "", genre: "all", sort: "pop", page: 1 };
     function filteredSorted() {
       const q = state.q.trim().toLowerCase();
+      // Mesin Cari Cepat (lib/cari.mjs) bila sudah dimuat: tanda baca & bentuk
+      // jamak dimaafkan, kueri pendek tak dicari di tengah kata.
+      const K = window.kgCari;
+      const Q = K && q ? K.kueri(q) : null;
       const shown = cards.filter((c) => {
         const okG = state.genre === "all" || (c.dataset.genre || "").split(" ").includes(state.genre);
-        const okQ = !q || (c.dataset.search || "").includes(q);
+        const okQ = !q || (Q ? K.cocokTeks((c._kc ??= K.siapkanTeks(c.dataset.search || "")), Q) : (c.dataset.search || "").includes(q));
         return okG && okQ;
       });
       shown.sort((a, b) => {

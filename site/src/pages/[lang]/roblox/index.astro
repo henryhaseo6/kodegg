@@ -123,7 +123,6 @@ function fmtPlayers(n) {
               class="rb-row"
               data-game-card
               data-name={g.name}
-              data-search={g.name.toLowerCase()}
               data-genre={g.genres.join(" ")}
               data-active={g.activeCount}
               data-newest={g.newestMs}
@@ -209,14 +208,28 @@ function fmtPlayers(n) {
       const emptyEl = document.querySelector("[data-empty]");
       const pager = document.querySelector("[data-pager]");
       const state = { q: "", genre: "all", sort: sortBtns[0]?.dataset.sortBtn || "newest", page: 1 };
+      // Kata kunci dicocokkan mesin Cari Cepat (lib/cari.mjs lewat window.kgCari):
+      // tanda baca, singkatan ("gag", "bf"), salah ketik ("blox frutis"). Hasil
+      // diurut tingkat kecocokan dulu, baru urutan pilihan. Tanpa kgCari
+      // (skrip gagal dimuat): potongan teks seperti dulu.
       function filteredSorted() {
-        const q = state.q.trim().toLowerCase();
-        const shown = cards.filter((c) => {
-          const okG = state.genre === "all" || (c.dataset.genre || "").split(" ").includes(state.genre);
-          const okQ = !q || (c.dataset.search || "").includes(q);
-          return okG && okQ;
-        });
+        const qs = state.q.trim().toLowerCase();
+        const K = window.kgCari;
+        let skor = null;
+        let shown = cards.filter((c) => state.genre === "all" || (c.dataset.genre || "").split(" ").includes(state.genre));
+        if (qs && K) {
+          const hits = K.saringGame(
+            shown.map((c) => (c._kg ??= Object.assign(K.siapkanGame({ n: c.dataset.name, c: Number(c.dataset.active) || 0, p: Number(c.dataset.players) || 0 }), { el: c }))),
+            K.kueri(state.q),
+          );
+          skor = new Map(hits.map((h) => [h.g.el, h.s]));
+          shown = hits.map((h) => h.g.el);
+        } else if (qs) shown = shown.filter((c) => (c.dataset.name || "").toLowerCase().includes(qs));
         shown.sort((a, b) => {
+          if (skor) {
+            const d = skor.get(b) - skor.get(a);
+            if (d) return d;
+          }
           if (state.sort === "az") return a.dataset.name.localeCompare(b.dataset.name);
           if (state.sort === "active") return Number(b.dataset.active) - Number(a.dataset.active);
           if (state.sort === "popular") return Number(b.dataset.players) - Number(a.dataset.players);
@@ -262,6 +275,9 @@ function fmtPlayers(n) {
         b("›", state.page + 1, false, state.page === total);
       }
       searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; apply(); });
+      // Deep-link ?q= (mis. dari tautan "cari di Roblox").
+      const wantQ = new URLSearchParams(location.search).get("q");
+      if (wantQ && searchEl) { searchEl.value = wantQ; state.q = wantQ; }
       for (const btn of sortBtns) btn.addEventListener("click", () => {
         state.sort = btn.dataset.sortBtn; state.page = 1;
         for (const x of sortBtns) { x.classList.toggle("on", x === btn); x.setAttribute("aria-pressed", String(x === btn)); }
@@ -272,7 +288,9 @@ function fmtPlayers(n) {
         for (const x of chips) { x.classList.toggle("on", x === chip); x.setAttribute("aria-pressed", String(x === chip)); }
         apply();
       });
-      apply();
+      // Pencocok dipasang skrip modul (jalan setelah parse) — tunggu bila ada ?q=.
+      if (window.kgCari || !state.q.trim()) apply();
+      else document.addEventListener("DOMContentLoaded", apply, { once: true });
     })();
   </script>
 </Base>

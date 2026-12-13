@@ -1,0 +1,512 @@
+---
+// "Cari Cepat" (Des 2026) — saran langsung saat mengetik di SEMUA kolom cari
+// situs (header, beranda, 404) + layar cari penuh di HP (ikon kaca pembesar).
+// Mencari SEMUA game (mobile + Roblox) dan kode yang ditempel, dari indeks
+// statis /cari-game.json & /cari-kode.json (lib/cariIndeks.mjs).
+//
+// Sebelumnya semua kolom cari langsung melempar ke halaman Kode, yang hanya
+// berisi game mobile: "blox fruits" → "Tidak ada kode yang cocok", padahal
+// Roblox adalah sebagian besar pengunjung. Tanpa JS perilakunya tetap seperti
+// dulu: form dikirim ke halaman Kode (?q=).
+//
+// Dipasang di Header.astro, jadi ada di setiap halaman. Formulir lain ikut
+// dengan atribut data-cari pada <form> (input-nya harus name="q").
+import { route, robloxHome } from "../lib/routes.mjs";
+import { CARI_V } from "../lib/cariIndeks.mjs";
+
+const { lang } = Astro.props;
+const id = lang === "id";
+---
+
+<div class="kc-ov" data-cari-ov data-v={CARI_V} hidden role="dialog" aria-modal="true" aria-label={id ? "Cari game atau kode" : "Search games or codes"}>
+  <form class="kc-ov-bar" action={route("codes", lang)} method="get" role="search" data-cari="panel">
+    <span aria-hidden="true">›</span>
+    <input
+      name="q"
+      type="search"
+      autocomplete="off"
+      enterkeyhint="search"
+      placeholder={id ? "nama game, singkatan, atau kode…" : "game name, abbreviation, or code…"}
+      aria-label={id ? "Cari game atau kode" : "Search games or codes"}
+    />
+    <button type="button" class="kc-tutup" data-cari-tutup>{id ? "TUTUP" : "CLOSE"}</button>
+  </form>
+  <div class="kc-ov-isi" data-cari-panel></div>
+  <div class="kc-ov-awal" data-cari-awal>
+    <p>
+      {
+        id
+          ? "Ketik nama game (mobile atau Roblox), singkatan seperti mlbb atau gag, atau tempel kode untuk cek game-nya."
+          : "Type a game name (mobile or Roblox), an abbreviation like mlbb or gag, or paste a code to see its game."
+      }
+    </p>
+    <a href={route("discover", lang)}>{id ? "Jelajah semua game mobile →" : "Browse all mobile games →"}</a>
+    <a href={robloxHome(lang)} class="rb">{id ? "Semua game Roblox →" : "All Roblox games →"}</a>
+  </div>
+</div>
+
+<script>
+  import * as core from "../lib/cari.mjs";
+
+  type Game = ReturnType<typeof core.siapkanGame> & { t: string; s: string; i: string; c: number };
+  type Kode = { c: string; g: Game; on: number; _r: string };
+
+  const ov = document.querySelector<HTMLElement>("[data-cari-ov]");
+  const V = ov?.dataset.v ?? "";
+  const LANG = document.documentElement.lang === "en" ? "en" : "id";
+  const ID = LANG === "id";
+
+  const T = {
+    game: "GAME",
+    kode: ID ? "KODE" : "CODE",
+    aktif: ID ? "AKTIF" : "ACTIVE",
+    mati: ID ? "KEDALUWARSA" : "EXPIRED",
+    nKode: (n: number) => (n ? (ID ? `${n} kode aktif` : `${n} active code${n > 1 ? "s" : ""}`) : ID ? "belum ada kode aktif" : "no active codes"),
+    semua: (q: string) => (ID ? `Cari “${q}” di halaman Kode` : `Search “${q}” on the Codes page`),
+    // Bukan "tidak ketemu": kata seperti "primogem" (hadiah) tetap ketemu di
+    // halaman Kode, yang mencari nama game + hadiah + kode.
+    kosong: ID ? "Tidak ada nama game yang cocok." : "No game name matches.",
+    kodeTak: ID ? "Kode ini tidak ada di daftar kode aktif kami." : "This code isn't in our active code list.",
+    muat: ID ? "memuat…" : "loading…",
+  };
+
+  // ---------- Indeks (dimuat saat pertama dipakai) ----------
+  let pGame: Promise<Game[]> | null = null;
+  let pKode: Promise<Kode[]> | null = null;
+  const ambil = (p: string) =>
+    fetch(`/${p}?v=${V}`).then((r) => {
+      if (!r.ok) throw new Error(String(r.status));
+      return r.json();
+    });
+  function muatGame(): Promise<Game[]> {
+    return (pGame ??= ambil("cari-game.json")
+      .then((d) => d.g.map(core.siapkanGame) as Game[])
+      .catch((e) => {
+        pGame = null; // boleh dicoba lagi
+        throw e;
+      }));
+  }
+  function muatKode(): Promise<Kode[]> {
+    return (pKode ??= Promise.all([muatGame(), ambil("cari-kode.json")])
+      .then(([games, d]) =>
+        (d.k as [string, number, number][]).flatMap(([c, gi, on]) => (games[gi] ? [{ c, g: games[gi], on, _r: core.rapat(c) }] : [])),
+      )
+      .catch((e) => {
+        pKode = null;
+        throw e;
+      }));
+  }
+  const urlGame = (g: { s: string }) => `/${LANG}/${g.s}`;
+
+  // Dipakai skrip halaman (filter Kode, hub Roblox, Jelajah) — lihat cari.mjs.
+  (window as any).kgCari = { ...core, muatGame, muatKode, urlGame };
+
+  // ---------- Tampilan ----------
+  const esc = (s: unknown) =>
+    String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c] as string);
+
+  function htmlGame(g: Game) {
+    const rb = g.t === "r";
+    return (
+      `<span class="kc-ic">${g.i ? `<img src="${esc(g.i)}" alt="" width="28" height="28" loading="lazy" decoding="async">` : ""}</span>` +
+      `<span class="kc-tx"><span class="kc-nm">${esc(g.n)}</span>` +
+      `<span class="kc-n${g.c ? "" : " nol"}">${esc(T.nKode(g.c))}</span></span>` +
+      `<span class="kc-tag${rb ? " rb" : ""}">${rb ? "ROBLOX" : "MOBILE"}</span>`
+    );
+  }
+  function htmlKode(k: Kode) {
+    return (
+      `<code>${esc(k.c)}</code><span class="kc-nm">${esc(k.g.n)}</span>` +
+      `<span class="kc-st ${k.on ? "ok" : "x"}">${k.on ? T.aktif : T.mati}</span>`
+    );
+  }
+
+  let seq = 0;
+  function pasang(form: HTMLFormElement) {
+    const input = form.querySelector<HTMLInputElement>('input[name="q"]');
+    if (!input) return;
+    const panel = form.dataset.cari === "panel";
+    const box = panel ? document.querySelector<HTMLElement>("[data-cari-panel]") : document.createElement("div");
+    if (!box) return;
+    const lid = `kc-l${++seq}`;
+    box.id = lid;
+    box.classList.add(panel ? "kc-pnl" : "kc-pop");
+    box.setAttribute("role", "listbox");
+    box.hidden = true;
+    if (!panel) {
+      form.classList.add("kc-host");
+      form.appendChild(box);
+    }
+    input.setAttribute("role", "combobox");
+    input.setAttribute("aria-autocomplete", "list");
+    input.setAttribute("aria-controls", lid);
+    input.setAttribute("aria-expanded", "false");
+
+    let opts: HTMLElement[] = [];
+    let aktif = -1;
+    let giliran = 0;
+
+    function tandai(i: number) {
+      aktif = i;
+      opts.forEach((o, j) => o.classList.toggle("on", j === i));
+      if (i >= 0) {
+        input!.setAttribute("aria-activedescendant", opts[i].id);
+        opts[i].scrollIntoView({ block: "nearest" });
+      } else input!.removeAttribute("aria-activedescendant");
+    }
+    function tutup() {
+      box!.hidden = true;
+      input!.setAttribute("aria-expanded", "false");
+      tandai(-1);
+    }
+    function tampil(html: string, pilihPertama: boolean) {
+      box!.innerHTML = html;
+      box!.hidden = false;
+      input!.setAttribute("aria-expanded", "true");
+      opts = Array.from(box!.querySelectorAll<HTMLElement>(".kc-opt"));
+      opts.forEach((o, j) => (o.id = `${lid}-${j}`));
+      tandai(pilihPertama && opts.length > 1 ? 0 : -1);
+      if (panel) ov?.toggleAttribute("data-ada", true);
+    }
+
+    async function jalankan() {
+      const mentah = input!.value;
+      const q = core.kueri(mentah);
+      const ini = ++giliran;
+      if (q.r.length < 2) {
+        tutup();
+        box!.innerHTML = "";
+        if (panel) ov?.toggleAttribute("data-ada", false);
+        return;
+      }
+      if (!pGame) tampil(`<div class="kc-info">${esc(T.muat)}</div>`, false);
+      let games: Game[];
+      try {
+        games = await muatGame();
+      } catch {
+        if (ini === giliran) tutup(); // indeks gagal dimuat → form biasa
+        return;
+      }
+      const hg = core.cariGame(games, q, 6);
+      let hk: { k: Kode; s: number }[] = [];
+      const kodeQ = core.miripKode(mentah) || (!hg.length && !/\s/.test(mentah.trim()) && q.r.length >= 4);
+      if (kodeQ) {
+        try {
+          hk = core.cariKode(await muatKode(), mentah, 5) as any;
+        } catch {}
+      }
+      if (ini !== giliran) return; // sudah ada ketikan baru
+
+      let h = "";
+      if (hk.length) {
+        h += `<div class="kc-lb">${T.kode}</div>`;
+        h += hk.map(({ k }) => `<a class="kc-opt kc-kd" role="option" href="${esc(urlGame(k.g))}">${htmlKode(k)}</a>`).join("");
+      }
+      if (hg.length) {
+        h += `<div class="kc-lb">${T.game}</div>`;
+        h += hg.map(({ g }) => `<a class="kc-opt" role="option" href="${esc(urlGame(g))}">${htmlGame(g as Game)}</a>`).join("");
+      }
+      if (!hk.length && !hg.length) h += `<div class="kc-info">${esc(core.miripKode(mentah) ? T.kodeTak : T.kosong)}</div>`;
+      h += `<button type="submit" class="kc-opt kc-all" role="option">› ${esc(T.semua(mentah.trim()))}</button>`;
+      // Enter langsung ke hasil teratas hanya bila cocoknya meyakinkan; hasil
+      // salah ketik tetap butuh panah bawah (Enter → halaman Kode, seperti dulu).
+      tampil(h, (hk[0]?.s ?? 0) >= 100 || (!hk.length && (hg[0]?.s ?? 0) >= 70));
+    }
+
+    let tunda = 0;
+    input.addEventListener("input", () => {
+      clearTimeout(tunda);
+      tunda = window.setTimeout(jalankan, 60);
+    });
+    input.addEventListener("focus", () => {
+      if (input.value.trim() && box.hidden) jalankan();
+    });
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        if (box.hidden) {
+          if (input.value.trim()) jalankan();
+          return;
+        }
+        e.preventDefault();
+        const n = opts.length;
+        if (!n) return;
+        tandai(e.key === "ArrowDown" ? (aktif + 1) % n : (aktif - 1 + n) % n);
+      } else if (e.key === "Enter" && !box.hidden && aktif >= 0) {
+        e.preventDefault();
+        opts[aktif].click();
+      } else if (e.key === "Escape") {
+        if (!box.hidden && !panel) {
+          e.preventDefault();
+          tutup();
+        } else if (panel) {
+          e.preventDefault();
+          tutupOv();
+        }
+      }
+    });
+    // Klik opsi tanpa kehilangan fokus input lebih dulu.
+    box.addEventListener("mousedown", (e) => e.preventDefault());
+    if (!panel) {
+      form.addEventListener("focusout", (e) => {
+        if (!form.contains(e.relatedTarget as Node)) tutup();
+      });
+    }
+  }
+
+  document.querySelectorAll<HTMLFormElement>("form[data-cari]").forEach(pasang);
+
+  // ---------- Layar cari penuh (HP) ----------
+  let didorong = false;
+  function bukaOv() {
+    if (!ov || !ov.hidden) return;
+    ov.hidden = false;
+    document.documentElement.classList.add("kc-kunci");
+    ov.querySelector<HTMLInputElement>('input[name="q"]')?.focus();
+    // Tombol kembali di HP menutup layar cari, bukan meninggalkan halaman.
+    try {
+      history.pushState({ kgCari: 1 }, "");
+      didorong = true;
+    } catch {}
+  }
+  function tutupOv(dariRiwayat = false) {
+    if (!ov || ov.hidden) return;
+    ov.hidden = true;
+    document.documentElement.classList.remove("kc-kunci");
+    if (didorong && !dariRiwayat) history.back();
+    didorong = false;
+  }
+  window.addEventListener("popstate", () => tutupOv(true));
+  document.querySelectorAll<HTMLElement>("[data-cari-buka]").forEach((a) =>
+    a.addEventListener("click", (e) => {
+      if (!ov) return;
+      e.preventDefault();
+      bukaOv();
+    }),
+  );
+  ov?.querySelector("[data-cari-tutup]")?.addEventListener("click", () => tutupOv());
+</script>
+
+<style is:global>
+  /* Dropdown di bawah kolom cari (header / beranda / 404). */
+  .kc-host {
+    position: relative;
+  }
+  .kc-pop {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: -1px;
+    right: -1px;
+    min-width: min(440px, calc(100vw - 24px));
+    max-height: min(70vh, 520px);
+    overflow-y: auto;
+    z-index: 80;
+    background: var(--bg2);
+    border: 1px solid var(--line2);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+    font-family: var(--mono);
+    text-align: left;
+  }
+  .kc-lb {
+    padding: 10px 12px 4px;
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    color: var(--faint);
+  }
+  .kc-info {
+    padding: 12px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .kc-opt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 7px 12px;
+    color: var(--txt);
+    text-decoration: none;
+    font: inherit;
+    font-size: 13px;
+    background: transparent;
+    border: 0;
+    border-left: 2px solid transparent;
+    cursor: pointer;
+    text-align: left;
+  }
+  .kc-opt:hover,
+  .kc-opt.on {
+    background: var(--surface2);
+    border-left-color: var(--acc);
+  }
+  .kc-ic {
+    width: 28px;
+    height: 28px;
+    flex: none;
+    overflow: hidden;
+    background: var(--surface2);
+  }
+  .kc-ic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .kc-tx {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .kc-nm {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 700;
+  }
+  .kc-tag {
+    flex: none;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    color: var(--acc);
+    border: 1px solid rgba(203, 255, 70, 0.4);
+  }
+  .kc-tag.rb {
+    color: var(--rbx);
+    border-color: rgba(169, 148, 255, 0.5);
+  }
+  .kc-n {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .kc-n.nol {
+    color: var(--faint);
+  }
+  .kc-kd code {
+    flex: none;
+    max-width: 48%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 13px;
+    color: var(--acc);
+    padding: 3px 7px;
+    border: 1px dashed var(--line2);
+  }
+  .kc-kd .kc-nm {
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .kc-st {
+    flex: none;
+    font-size: 10.5px;
+    font-weight: 700;
+  }
+  .kc-st.ok {
+    color: var(--ok);
+  }
+  .kc-st.x {
+    color: var(--danger);
+  }
+  .kc-all {
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12.5px;
+  }
+
+  /* Layar cari penuh (HP). */
+  html.kc-kunci {
+    overflow: hidden;
+  }
+  .kc-ov {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    font-family: var(--mono);
+  }
+  .kc-ov[hidden] {
+    display: none;
+  }
+  .kc-ov-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line2);
+    background: var(--bg2);
+  }
+  .kc-ov-bar > span {
+    color: var(--acc);
+    font-size: 16px;
+  }
+  .kc-ov-bar input {
+    flex: 1;
+    min-width: 0;
+    height: 40px;
+    background: transparent;
+    border: 0;
+    outline: none;
+    color: var(--txt);
+    font-family: var(--mono);
+    font-size: 16px; /* ≥16px: iOS tak memperbesar halaman saat fokus */
+  }
+  .kc-ov-bar input::-webkit-search-cancel-button {
+    display: none;
+  }
+  .kc-tutup {
+    flex: none;
+    height: 34px;
+    padding: 0 10px;
+    background: transparent;
+    border: 1px solid var(--line2);
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .kc-ov-isi {
+    flex: 1;
+    overflow-y: auto;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom));
+  }
+  .kc-ov-isi[hidden] {
+    display: none;
+  }
+  .kc-ov-isi .kc-opt {
+    min-height: 52px;
+  }
+  .kc-ov-awal {
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .kc-ov[data-ada] .kc-ov-awal {
+    display: none;
+  }
+  .kc-ov-awal p {
+    margin: 0 0 4px;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .kc-ov-awal a {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--acc);
+    text-decoration: none;
+  }
+  .kc-ov-awal a.rb {
+    color: var(--rbx);
+  }
+</style>

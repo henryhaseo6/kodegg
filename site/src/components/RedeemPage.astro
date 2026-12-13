@@ -14,6 +14,7 @@ import { t } from "../lib/i18n.mjs";
 import { langPaths, robloxHome } from "../lib/routes.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { archiveDeathDate } from "../lib/codes.mjs";
+import { aliasGame } from "../lib/cari.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
@@ -57,7 +58,13 @@ const archJson = JSON.stringify({
   rows: data.archive.map((c) => ({ n: c.name, g: c.game ?? "", k: c.code ?? "", x: deathDate(c), s: c.search })),
 });
 
+// Game mobile untuk pencocok nama (singkatan "mlbb", salah ketik "genshn") —
+// lihat lib/cari.mjs. Dicocokkan di browser lewat window.kgCari (CariCepat).
+const GAMES_CARI = data.games.map((g) => ({ id: g.id, n: g.name, a: aliasGame(g.id) }));
+
 const L = {
+  saran: id ? "Mungkin maksudmu:" : "Did you mean:",
+  kodeSingkat: id ? "kode" : "codes",
   stream: id ? "Stream kode" : "Code stream",
   all: id ? "Semua" : "All",
   new: id ? "Baru" : "New",
@@ -171,6 +178,7 @@ const L = {
         {data.active.map((card) => <CodeRow card={card} lang={lang} />)}
       </div>
       <p data-empty class="kp-empty" style="display:none;">{tr("ctl.empty")}</p>
+      <div data-saran class="kp-saran" hidden></div>
       <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
       <AdSlot kind="inline" lang={lang} />
 
@@ -565,6 +573,49 @@ const L = {
     font-size: 11.5px;
     color: var(--faint);
   }
+  .kp-saran {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: -8px 0 18px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+  }
+  .kp-saran[hidden] {
+    display: none;
+  }
+  .kp-saran b {
+    color: var(--muted);
+    font-weight: 400;
+  }
+  .kp-saran a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    border: 1px solid var(--line2);
+    color: var(--txt);
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .kp-saran a:hover {
+    border-color: var(--acc);
+  }
+  .kp-saran img {
+    width: 18px;
+    height: 18px;
+  }
+  .kp-saran em {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 11px;
+    color: var(--acc);
+  }
+  .kp-saran em.rb {
+    color: var(--rbx);
+  }
   .kp-empty {
     text-align: center;
     color: var(--muted);
@@ -842,7 +893,7 @@ const L = {
   }
 </style>
 
-<script is:inline define:vars={{ PAGE, ARCH_PAGE, LANG: lang, L }}>
+<script is:inline define:vars={{ PAGE, ARCH_PAGE, LANG: lang, L, GAMES_CARI }}>
   (function () {
     const grid = document.querySelector("[data-code-grid]");
     if (!grid) return;
@@ -1008,21 +1059,95 @@ const L = {
       if (r) select(r);
     });
 
+    // ---------- Pencocokan kata kunci ----------
+    // Mesin di lib/cari.mjs (window.kgCari, dipasang CariCepat). Baris cocok bila
+    // teksnya cocok ("honkai star rail", "primogems") ATAU nama gamenya cocok kuat
+    // ("mlbb", "hsr"). Kalau tak satu pun cocok, baru dipakai cocok-salah-ketik
+    // nama game ("genshn"). Tanpa kgCari (skrip gagal dimuat): cara lama.
+    let gamesK = null;
+    const teksK = (o, s) => (o._kc ??= window.kgCari.siapkanTeks(s || ""));
+    function buatSaring(raw) {
+      const s = raw.trim().toLowerCase();
+      if (!s) return null;
+      const K = window.kgCari;
+      if (!K) return { ketat: (o, t) => (t || "").includes(s), longgar: null };
+      const Q = K.kueri(raw);
+      if (!Q.r) return null;
+      gamesK ??= GAMES_CARI.map(K.siapkanGame);
+      const kuat = new Set(), lemah = new Set();
+      for (const g of gamesK) {
+        const sk = K.skorGame(g, Q);
+        if (sk >= 70) kuat.add(g.id);
+        if (sk >= 30) lemah.add(g.id);
+      }
+      return {
+        ketat: (o, t, g) => kuat.has(g) || K.cocokTeks(teksK(o, t), Q),
+        longgar: lemah.size ? (o, t, g) => lemah.has(g) : null,
+      };
+    }
+
+    // "Mungkin maksudmu" saat kosong — dari indeks SEMUA game (termasuk Roblox,
+    // yang tak ada di halaman ini): "blox fruits" → tautan ke halaman Blox Fruits.
+    const saranEl = $("[data-saran]");
+    let saranGiliran = 0;
+    function saran(q) {
+      if (!saranEl) return;
+      const ini = ++saranGiliran;
+      const K = window.kgCari;
+      if (!q.trim() || !K) { saranEl.hidden = true; return; }
+      K.muatGame()
+        .then((games) => {
+          if (ini !== saranGiliran) return;
+          const hasil = K.cariGame(games, q, 4);
+          if (!hasil.length) { saranEl.hidden = true; return; }
+          saranEl.innerHTML =
+            `<b>${escH(L.saran)}</b>` +
+            hasil
+              .map(({ g }) =>
+                `<a href="${escH(K.urlGame(g))}">${g.i ? `<img src="${escH(g.i)}" alt="" width="18" height="18" loading="lazy">` : ""}` +
+                `<span>${escH(g.n)}</span><em class="${g.t === "r" ? "rb" : ""}">${g.t === "r" ? "ROBLOX" : "MOBILE"} · ${g.c} ${escH(L.kodeSingkat)}</em></a>`)
+              .join("");
+          saranEl.hidden = false;
+        })
+        .catch(() => { if (ini === saranGiliran) saranEl.hidden = true; });
+    }
+
+    // Kata kunci ikut di URL (?q=) supaya hasil bisa dibagikan / dibuka ulang.
+    let urlTunda = 0;
+    function syncUrl() {
+      clearTimeout(urlTunda);
+      urlTunda = setTimeout(() => {
+        try {
+          const u = new URL(location.href);
+          if (state.q.trim()) u.searchParams.set("q", state.q.trim());
+          else u.searchParams.delete("q");
+          history.replaceState(history.state, "", u);
+        } catch {}
+      }, 400);
+    }
+
     // ---------- Filter & urut ----------
     let shownRows = [];
     let visible = new Set();
+    let saringArsip = null; // dipakai juga oleh paginasi arsip
     function apply() {
-      const q = state.q.trim().toLowerCase();
-      shownRows = rows.filter((c) => {
+      const sr = buatSaring(state.q);
+      const base = rows.filter((c) => {
         const d = c.dataset;
         if (state.game !== "all" && d.game !== state.game) return false;
-        if (q && !(d.search || "").includes(q)) return false;
         if (state.mode === "new" && d.new !== "1") return false;
         if (state.mode === "soon" && d.soon !== "1") return false;
         if (state.mode === "region" && d.region !== "1") return false;
         if (state.mode === "since" && !(Number(d.seen || 0) > state.since)) return false;
         return true;
       });
+      let pakai = sr ? sr.ketat : null;
+      if (sr && sr.longgar) {
+        const archBase = (arch.rows || []).filter((c) => state.game === "all" || c.g === state.game);
+        if (!base.some((c) => sr.ketat(c, c.dataset.search, c.dataset.game)) && !archBase.some((c) => sr.ketat(c, c.s, c.g))) pakai = sr.longgar;
+      }
+      shownRows = pakai ? base.filter((c) => pakai(c, c.dataset.search, c.dataset.game)) : base;
+      saringArsip = pakai;
       shownRows.sort((a, b) => {
         if (state.sort === "az") return a.dataset.name.localeCompare(b.dataset.name);
         return Number(b.dataset.rank || 0) - Number(a.dataset.rank || 0) || Number(b.dataset.seen || 0) - Number(a.dataset.seen || 0);
@@ -1038,11 +1163,13 @@ const L = {
       }
       if (countEl) countEl.textContent = String(shownRows.length);
       if (emptyEl) emptyEl.style.display = shownRows.length ? "none" : "block";
+      if (shownRows.length || !state.q.trim()) { saranGiliran++; if (saranEl) saranEl.hidden = true; }
+      else saran(state.q);
       renderPager(pager, state.page, total, (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); });
       if (!selected || !visible.has(selected)) select(shownRows[start] || null);
       for (const b of allGameBtns()) b.classList.toggle("on", b.dataset.gameBtn === state.game);
       if (gameEl && gameEl.value !== state.game && [...gameEl.options].some((o) => o.value === state.game)) gameEl.value = state.game;
-      applyArchive(q);
+      applyArchive();
     }
     function setMode(m) {
       state.mode = m;
@@ -1065,9 +1192,10 @@ const L = {
     const archGrid = $("[data-arch-grid]"), archEmpty = $("[data-arch-empty]"), archPager = $("[data-arch-pager]");
     let arch = { icons: {}, rows: [] };
     try { arch = JSON.parse($("[data-arch-data]")?.textContent || "{}"); } catch {}
-    function applyArchive(q) {
+    function applyArchive() {
       if (!archGrid) return;
-      const shown = (arch.rows || []).filter((c) => (state.game === "all" || c.g === state.game) && (!q || (c.s || "").includes(q)));
+      const sa = saringArsip;
+      const shown = (arch.rows || []).filter((c) => (state.game === "all" || c.g === state.game) && (!sa || sa(c, c.s, c.g)));
       const total = Math.max(1, Math.ceil(shown.length / ARCH_PAGE));
       if (state.archPage > total) state.archPage = total;
       const start = (state.archPage - 1) * ARCH_PAGE;
@@ -1083,11 +1211,11 @@ const L = {
         })
         .join("");
       if (archEmpty) archEmpty.style.display = shown.length ? "none" : "block";
-      renderPager(archPager, state.archPage, total, (n) => { state.archPage = n; applyArchive(state.q.trim().toLowerCase()); archGrid.scrollIntoView({ behavior: "smooth", block: "start" }); });
+      renderPager(archPager, state.archPage, total, (n) => { state.archPage = n; applyArchive(); archGrid.scrollIntoView({ behavior: "smooth", block: "start" }); });
     }
 
     // ---------- Event ----------
-    searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; state.archPage = 1; apply(); });
+    searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; state.archPage = 1; apply(); syncUrl(); });
     gameEl?.addEventListener("change", (e) => setGame(e.target.value));
     sortEl?.addEventListener("change", (e) => { state.sort = e.target.value; state.page = 1; apply(); });
     for (const b of modeBtns) b.addEventListener("click", () => setMode(state.mode === b.dataset.mode && b.dataset.mode !== "all" ? "all" : b.dataset.mode));
@@ -1154,6 +1282,10 @@ const L = {
       }
     });
 
-    apply();
+    // Pencocok (window.kgCari) dimuat skrip modul yang jalan SETELAH halaman
+    // selesai di-parse. Deep-link ?q= menunggunya supaya tak sempat tampil
+    // "tidak ada yang cocok" dari pencocokan cara lama.
+    if (window.kgCari || !state.q.trim()) apply();
+    else document.addEventListener("DOMContentLoaded", apply, { once: true });
   })();
 </script>
