@@ -15,6 +15,7 @@ import { readFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { renderWide } from "./video/render-wide.mjs";
+import { ikonRobloxBesar, ikonMobileBesar } from "./video/ikon-besar.mjs";
 import { makeVO, muxAudio } from "./video/make-audio.mjs";
 import { susunNaskah, perkiraanDetik } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
@@ -102,7 +103,14 @@ if (process.env.TANPA_VO === "1") { console.log("VO dilewati (TANPA_VO=1)."); }
 else { await makeVO({ outPath: vo, text: teks }); console.log("VO dibuat."); }
 const adaVO = existsSync(vo) && process.env.TANPA_VO !== "1";
 
-const ikon = resolve(HERE, `../site/public/assets/${platform === "ROBLOX" ? "roblox" : "games"}/${id}.png`);
+// Ikon BESAR seperti make-videos (video/ikon-besar.mjs) — supaya pratinjau =
+// yang terbit. Cadangan: ikon situs 128 px.
+const ikonSitus = resolve(HERE, `../site/public/assets/${platform === "ROBLOX" ? "roblox" : "games"}/${id}.png`);
+const uidPratinjau = platform === "ROBLOX" ? rob.games?.[id]?.universeId : null;
+const ikon =
+  (platform === "ROBLOX"
+    ? uidPratinjau ? (await ikonRobloxBesar([uidPratinjau]))[String(uidPratinjau)] : null
+    : ikonMobileBesar(id)) ?? ikonSitus;
 // LATAR_VIDEO=<path> → klip dipakai sebagai latar (uji). Kosong = latar biasa.
 const latarVideo = process.env.LATAR_VIDEO || null;
 // Gambar promosi game — SAMA seperti yang ditarik make-videos. Harness ini dulu

@@ -87,7 +87,7 @@ function pill(ctx, x, y, text, color, bg) {
   return w;
 }
 function roundedImage(ctx, img, x, y, size, r) {
-  ctx.save(); rr(ctx, x, y, size, size, r); ctx.clip(); ctx.drawImage(img, x, y, size, size); ctx.restore();
+  ctx.save(); ctx.imageSmoothingQuality = "high"; rr(ctx, x, y, size, size, r); ctx.clip(); ctx.drawImage(img, x, y, size, size); ctx.restore();
   ctx.lineWidth = 3; ctx.strokeStyle = "rgba(255,255,255,0.18)"; rr(ctx, x, y, size, size, r); ctx.stroke();
 }
 function drawBell(ctx, cx, cy, s, color, rot = 0) {

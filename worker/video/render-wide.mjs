@@ -111,7 +111,9 @@ function potong(ctx, teks, maxW) {
   for (const ch of g) { if (ctx.measureText(out + ch + "…").width > maxW) break; out += ch; }
   return out + "…";
 }
-function ikonBulat(ctx, img, x, y, size, r) { ctx.save(); rr(ctx, x, y, size, size, r); ctx.clip(); ctx.drawImage(img, x, y, size, size); ctx.restore(); }
+// imageSmoothingQuality "high": ikonnya kini 384–512 px (video/ikon-besar.mjs)
+// dan digambar 78–151 px — "low" bawaan bergerigi saat diperkecil >2×.
+function ikonBulat(ctx, img, x, y, size, r) { ctx.save(); ctx.imageSmoothingQuality = "high"; rr(ctx, x, y, size, size, r); ctx.clip(); ctx.drawImage(img, x, y, size, size); ctx.restore(); }
 function logoGG(ctx, x, y, s = 1, a = 1) {
   ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
   rr(ctx, 0, 0, 64, 64, 16); ctx.fillStyle = C.acc; ctx.fill();

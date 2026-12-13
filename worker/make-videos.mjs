@@ -7,6 +7,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { spawn } from "node:child_process";
 import { renderShort, ffmpegBin } from "./video/render-short.mjs";
 import { renderWide, renderWideThumb, fmtWIB } from "./video/render-wide.mjs";
+import { ikonRobloxBesar, ikonMobileBesar } from "./video/ikon-besar.mjs";
 import { gambarGame, coverMobile } from "./src/game-media.mjs";
 import { seriesPemain, seriesPemainBergulir } from "./src/player-series.mjs";
 import { makeVO, muxAudio } from "./video/make-audio.mjs";
@@ -443,7 +444,22 @@ function wawasanUntuk(c) {
   };
 }
 
+// Ikon BESAR untuk video: Shorts menggambarnya 200 px, badge thumbnail ~150 px,
+// sementara ikon situs cuma 128 px. Mobile → ikon-besar 384 px; Roblox → 512 px
+// resmi (cache). Gagal → ikon situs. Lihat video/ikon-besar.mjs.
+async function ikonTajamUntuk(c) {
+  if (c.isPromo) return c.iconPath;
+  if (c.platform === "ROBLOX") {
+    const uid = uidUntuk(c.id);
+    if (!uid) return c.iconPath;
+    const m = await ikonRobloxBesar([uid]);
+    return m[String(uid)] ?? c.iconPath;
+  }
+  return ikonMobileBesar(c.id) ?? c.iconPath;
+}
+
 async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
+  const ikonTajam = await ikonTajamUntuk(c);
   // Naskah & adegan wawasan untuk SEMUA game landscape (Roblox dibuka 15 Agu
   // 2026, setelah mobile jalan sehari penuh tanpa keluhan). Shorts tetap memakai
   // voScript lama — jalur itu tak punya adegan wawasan sama sekali.
@@ -505,7 +521,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
     await renderShort({
       game: { name: c.displayName || c.name, platform: c.platform, players: c.players ? fmtPlayers(c.players) : null },
       codes: c.displayCodes, activeCount: c.activeCount, moreCount, fetchedAt: c.fetchedAt,
-      allMode, iconPath: c.iconPath, outPath: base,
+      allMode, iconPath: ikonTajam, outPath: base,
     });
     await muxAudio({ videoPath: base, voPath: vo, outPath: fin });
     await thumb(fin, th);
@@ -531,7 +547,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
   await renderWide({
     game: { name: c.displayName || c.name, slug: c.slug, players: c.players ?? 0 },
     codes: c.displayCodes, activeCount: c.activeCount, fetchedAt: c.fetchedAt,
-    iconPath: c.iconPath, outPath: fin, voPath: vo,
+    iconPath: ikonTajam, outPath: fin, voPath: vo,
     series: seri?.series ?? null, seriesWaktu: seri?.bergulir ? { mulaiMs: seri.mulaiMs, sampaiMs: seri.sampaiMs } : null, media,
     // null utk Roblox → kedua adegan wawasan dilewati, videonya persis seperti
     // sebelum perubahan ini.
@@ -554,7 +570,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
     // dua stempel kembar yang berbeda menit lebih membingungkan daripada tak
     // ada stempel sama sekali.
     timeLabel: fmtWIB(c.fetchedAt ? new Date(c.fetchedAt) : now),
-    iconPath: c.iconPath, media, outPath: th,
+    iconPath: ikonTajam, media, outPath: th,
   });
 }
 
