@@ -404,8 +404,14 @@ export const GAMES_CFG = {
   // OK, tapi pocketgamer/guardian-tales/codes terparse 0 (layoutnya beda) dan
   // pockettactics tak punya halaman kode (cuma hub game). Cross-check butuh ≥2,
   // jadi gamenya sementara tanpa sumber hidup. Aktifkan lagi bila ada sumber kedua.
-  // Blue Archive DI-HOLD: sumber melacak region berbeda (Global vs JP) →
-  // daftar kodenya disjoint, irisan = 0. Tak bisa cross-check dengan andal.
+  // GAME BARU Des 2026 — game.guide + pocketgamer, irisan aktif saat diuji:
+  // Legend of Mushroom 17, BLEACH: Soul Resonance 6, Blue Archive 2 (dulu di-hold
+  // karena sumber lama beda region; dua sumber ini sama-sama Global), CookieRun:
+  // Kingdom 1. Versi tiap game & alasannya: worker/src/games.mjs.
+  lom: { sources: { gameguide: "legend-of-mushroom-codes", pocketgamer: "legend-of-mushroom/codes" } },
+  ba: { sources: { gameguide: "blue-archive-codes", pocketgamer: "blue-archive/codes" } },
+  bsr: { sources: { gameguide: "bleach-soul-resonance-codes", pocketgamer: "bleach-soul-resonance/codes" } },
+  crk: { sources: { gameguide: "cookie-run-kingdom-codes", pocketgamer: "cookie-run-kingdom/codes" } },
   // CODM/PUBG/Free Fire DI-HOLD: CODM butuh tag region Garena/Global (sumber tak
   // melabelinya andal); PUBG kode 24-72 jam & cuma 1 sumber fresh; Free Fire kode
   // harian region-locked tanpa sumber fresh yang misahin aktif/expired.
