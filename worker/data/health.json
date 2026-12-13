@@ -1,5 +1,21 @@
 [
  {
+  "at": "2026-12-13T04:06:35.170Z",
+  "aktif": 15061,
+  "denKode": 14444,
+  "roKode": 7943,
+  "denRewardPct": 96,
+  "roRewardPct": 91.7,
+  "howToPct": 99.8,
+  "srcNewPct": 1.5,
+  "noticeGame": 154,
+  "denSlugGame": 1253,
+  "cekDuluPct": 15.5,
+  "game": 1272,
+  "mobileBekuJam": 2080,
+  "mobileBekuGame": 2
+ },
+ {
   "at": "2026-12-13T03:06:49.681Z",
   "aktif": 15060,
   "denKode": 14443,
@@ -1133,22 +1149,6 @@
   "cekDuluPct": 15.9,
   "game": 1272,
   "mobileBekuJam": 2011,
-  "mobileBekuGame": 2
- },
- {
-  "at": "2026-12-10T06:06:58.380Z",
-  "aktif": 15053,
-  "denKode": 14526,
-  "roKode": 7902,
-  "denRewardPct": 96,
-  "roRewardPct": 92.3,
-  "howToPct": 99.8,
-  "srcNewPct": 2.3,
-  "noticeGame": 154,
-  "denSlugGame": 1255,
-  "cekDuluPct": 16,
-  "game": 1272,
-  "mobileBekuJam": 2010,
   "mobileBekuGame": 2
  }
 ]
