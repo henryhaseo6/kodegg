@@ -766,7 +766,9 @@ const L = {
     color: var(--txt);
   }
 
-  @media (max-width: 1250px) {
+  /* Panel detail baru muncul kalau tabel tetap lega (kolom reward ±200px+);
+     di bawah itu (mis. laptop 1280px) tabel dapat ruang penuh. */
+  @media (max-width: 1360px) {
     .kp-body {
       grid-template-columns: 220px minmax(0, 1fr);
     }

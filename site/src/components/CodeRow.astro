@@ -161,7 +161,7 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
           {tr("card.claim")} ↗
         </a>
       ) : (
-        <button class="kr-copy" data-copy={card.code} data-label={tr("card.copy")} data-done={tr("card.copied")} type="button">
+        <button class="kr-copy" data-copy={card.code} data-label={tr("card.copy")} data-done="✓" aria-label={`${tr("card.copy")} ${card.code}`} type="button">
           {tr("card.copy")}
         </button>
       )
@@ -170,22 +170,33 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
 </article>
 
 <style is:global>
-  /* Grid tabel dipakai bersama oleh kepala tabel (.kr-head) di halaman. */
+  /* Grid tabel dipakai bersama oleh kepala tabel (.kr-head) di halaman.
+     Kolom status & tombol selebar isi terpanjangnya (JetBrains Mono, jadi
+     lebar per huruf tetap): ID "Terpantau 12 Des 2026" = 132px & "SALIN" =
+     61px; EN "ends in 123d 15h 38m" = 126px & "COPY" = 54px. Sisa ruang
+     lebih banyak ke kolom reward daripada kolom kode. */
   .kr,
   .kr-head {
+    --kr-st: 132px;
+    --kr-act: 62px;
     display: grid;
-    grid-template-columns: 190px minmax(140px, 1fr) minmax(0, 1.35fr) 150px 84px;
+    grid-template-columns: 190px minmax(140px, 0.9fr) minmax(0, 1.5fr) var(--kr-st) var(--kr-act);
     gap: 14px;
     align-items: center;
     padding: 9px 20px;
   }
+  .kr:lang(en),
+  .kr-head:lang(en) {
+    --kr-st: 126px;
+    --kr-act: 56px;
+  }
   .kr.kr-g0,
   .kr-head.kr-g0 {
-    grid-template-columns: minmax(140px, 1fr) minmax(0, 1.35fr) 150px 84px;
+    grid-template-columns: minmax(140px, 0.9fr) minmax(0, 1.5fr) var(--kr-st) var(--kr-act);
   }
   .kr.kr-g0.kr-c1,
   .kr-head.kr-g0.kr-c1 {
-    grid-template-columns: 22px minmax(140px, 1fr) minmax(0, 1.35fr) 150px 84px;
+    grid-template-columns: 22px minmax(140px, 0.9fr) minmax(0, 1.5fr) var(--kr-st) var(--kr-act);
   }
   .kr-ck {
     display: flex;
@@ -385,6 +396,13 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
   .kr-act {
     display: flex;
     justify-content: flex-end;
+  }
+  /* Lebar tombol tetap saat berubah jadi "✓" sesudah disalin, supaya tidak
+     melebar menimpa kolom status. */
+  .kr-act .kr-copy {
+    box-sizing: border-box;
+    min-width: var(--kr-act);
+    text-align: center;
   }
   .kr-copy-alt {
     padding: 2px 6px;
