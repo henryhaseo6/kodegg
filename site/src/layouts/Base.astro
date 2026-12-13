@@ -10,12 +10,15 @@ import "../styles/fonts.css"; // @font-face self-hosted (public/fonts/*.woff2)
 // path = suffix tunggal (fallback, slug sama utk kedua bahasa).
 // jsonLd = array objek Schema.org (dirender sbg <script ld+json>).
 // defaultLang: bahasa yang ditunjuk hreflang x-default — versi yang disajikan
-// kepada pengunjung yang bahasanya tak kita punya. Default "id" karena situs ini
-// memang menyasar pembaca Indonesia. Halaman yang kueri sasarannya berbahasa
-// Inggris (mis. /roblox/codes-this-week/) menimpanya jadi "en": tanpa itu,
-// pencari dari negara mana pun di luar ID/EN dikirim ke halaman Indonesia —
-// justru menjauhkan halaman itu dari audiens yang dituju.
-const { lang, title, description, path, paths, jsonLd = [], noindex = false, ogImage: ogImageProp, defaultLang = "id", noAds = false } = Astro.props;
+// kepada pencari yang bahasanya BUKAN Indonesia dan bukan Inggris (Thailand,
+// Brasil, Filipina, Vietnam, Jepang, dst.). Default "en" sejak 13 Des 2026:
+// Cloudflare Web Analytics (17 Jul–13 Des) menunjukkan mayoritas pengunjung di
+// luar Indonesia (AS, Filipina, Thailand, Brasil, Vietnam…) — bagi mereka versi
+// Inggris jauh lebih berguna. Pembaca Indonesia tak terdampak: mereka tetap
+// diarahkan ke /id/ lewat hreflang="id", dan tampilan default situs (/ → /id/)
+// tetap bahasa Indonesia. Dulu "id", sehingga pencari dari negara lain dikirim
+// ke halaman berbahasa Indonesia.
+const { lang, title, description, path, paths, jsonLd = [], noindex = false, ogImage: ogImageProp, defaultLang = "en", noAds = false } = Astro.props;
 const other = otherLang(lang);
 // Cloudflare Pages (build.format "directory") menyajikan versi BER-trailing-slash
 // sebagai 200 & me-redirect non-slash → slash (308). Maka canonical/hreflang/og

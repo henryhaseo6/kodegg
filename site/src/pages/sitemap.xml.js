@@ -86,6 +86,8 @@ export async function GET() {
             `    <lastmod>${e.lastmod}</lastmod>\n` +
             `    <xhtml:link rel="alternate" hreflang="id" href="${SITE}${ws(e.paths.id)}"/>\n` +
             `    <xhtml:link rel="alternate" hreflang="en" href="${SITE}${ws(e.paths.en)}"/>\n` +
+            // x-default = versi Inggris, sama dengan <link hreflang="x-default"> di Base.astro.
+            `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${ws(e.paths.en)}"/>\n` +
             `  </url>`,
         ),
       )
