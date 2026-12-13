@@ -1,58 +1,10 @@
 {
-  "updatedAt": "2026-12-13T18:15:21.459Z",
+  "updatedAt": "2026-12-13T19:03:36.247Z",
   "counts": {
-    "active": 56,
+    "active": 54,
     "archived": 200
   },
   "events": [
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Shadow of Illumination Limited-Time Event Preview",
-        "id": "Shadow of Illumination Limited-Time Event Preview"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "May the warm night embraces dreams, and rose fragrance fills the air. ✦ Event Period 2026/12/7 11:00 - 12/14 04:00 (UTC+9) ✦ Event Access Point Main Screen > Event > Shadow of Illumination ✦ Event Details",
-        "id": "May the warm night embraces dreams, and rose fragrance fills the air. ✦ Event Period 2026/12/7 11:00 - 12/14 04:00 (UTC+9) ✦ Event Access Point Main Screen > Event > Shadow of Illumination ✦ Event Details"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/01/11abd942d1ff370653b504abebd0a474_2632330431772563625.jpg",
-      "startsAt": "2026-12-07T02:00:00.000Z",
-      "endsAt": "2026-12-13T19:00:00.000Z",
-      "postedAt": "2026-12-06T02:00:05.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47694015"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Past Pack Rerun",
-        "id": "Past Pack Rerun"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "✦ Event Period 2026/12/07 11:00 - 2026/12/14 04:00 (UTC+9) ✦ Event Details Unusual Love Pack During the event, the Unusual Love Pack will be available for purchase on the Mall > Packs > Time-Limited page. Pack Contents: Artem SSR Unusual Lo",
-        "id": "✦ Event Period 2026/12/07 11:00 - 2026/12/14 04:00 (UTC+9) ✦ Event Details Unusual Love Pack During the event, the Unusual Love Pack will be available for purchase on the Mall > Packs > Time-Limited page. Pack Contents: Artem SSR Unusual Lo"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/27/141996a361e0ae0ba8ff8140cd91c165_5288572657158631756.jpg",
-      "startsAt": "2026-12-07T02:00:00.000Z",
-      "endsAt": "2026-12-13T19:00:00.000Z",
-      "postedAt": "2026-12-02T10:00:04.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47633513"
-    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -434,30 +386,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "The new limited-time web event \"Long Night\" is now available",
-        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
-        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
-      "startsAt": "2026-12-04T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-12-04T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47654973"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
         "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
       },
@@ -475,6 +403,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47546927"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The new limited-time web event \"Long Night\" is now available",
+        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
+        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
+      "startsAt": "2026-12-04T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-12-04T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47654973"
     },
     {
       "game": "gi",
@@ -1474,6 +1426,56 @@
     }
   ],
   "archive": [
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Shadow of Illumination Limited-Time Event Preview",
+        "id": "Shadow of Illumination Limited-Time Event Preview"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "May the warm night embraces dreams, and rose fragrance fills the air. ✦ Event Period 2026/12/7 11:00 - 12/14 04:00 (UTC+9) ✦ Event Access Point Main Screen > Event > Shadow of Illumination ✦ Event Details",
+        "id": "May the warm night embraces dreams, and rose fragrance fills the air. ✦ Event Period 2026/12/7 11:00 - 12/14 04:00 (UTC+9) ✦ Event Access Point Main Screen > Event > Shadow of Illumination ✦ Event Details"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/01/11abd942d1ff370653b504abebd0a474_2632330431772563625.jpg",
+      "startsAt": "2026-12-07T02:00:00.000Z",
+      "endsAt": "2026-12-13T19:00:00.000Z",
+      "postedAt": "2026-12-06T02:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47694015",
+      "archivedAt": "2026-12-13T19:03:36.247Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Past Pack Rerun",
+        "id": "Past Pack Rerun"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "✦ Event Period 2026/12/07 11:00 - 2026/12/14 04:00 (UTC+9) ✦ Event Details Unusual Love Pack During the event, the Unusual Love Pack will be available for purchase on the Mall > Packs > Time-Limited page. Pack Contents: Artem SSR Unusual Lo",
+        "id": "✦ Event Period 2026/12/07 11:00 - 2026/12/14 04:00 (UTC+9) ✦ Event Details Unusual Love Pack During the event, the Unusual Love Pack will be available for purchase on the Mall > Packs > Time-Limited page. Pack Contents: Artem SSR Unusual Lo"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/27/141996a361e0ae0ba8ff8140cd91c165_5288572657158631756.jpg",
+      "startsAt": "2026-12-07T02:00:00.000Z",
+      "endsAt": "2026-12-13T19:00:00.000Z",
+      "postedAt": "2026-12-02T10:00:04.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47633513",
+      "archivedAt": "2026-12-13T19:03:36.247Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -6645,59 +6647,6 @@
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/45854224",
       "archivedAt": "2026-07-26T20:02:32.711Z"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Ceremony of Promise Limited-Time Event",
-        "id": "Ceremony of Promise"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "May we stay together always, and may our promises last forever. ✦ Event Period 2026/7/19 11:00 - 7/27 03:59 (UTC+9) ✦ Event Details During the event, log in daily to randomly claim S-Chip ×60-128. Attorneys can choose to claim directly or p",
-        "id": "May we stay together always, and may our promises last forever. ✦ Ceremony of Promise Reward Event Coming Soon ✧ Event Period: 2026/7/19 11:00 - 7/27 03:59 (UTC+9) During the event, log in daily to randomly claim S-Chip ×60-128. Attorneys c"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/07/09/275f713bc0219ff4d34f774e26405a44_5854783800280343483.jpg",
-      "startsAt": "2026-07-19T02:00:00.000Z",
-      "endsAt": "2026-07-26T18:59:00.000Z",
-      "postedAt": "2026-07-17T10:00:05.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/45887549",
-      "archivedAt": "2026-07-26T19:01:09.770Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "\"Data Bounty: Combat Simulation\" Event Details",
-        "id": "\"Bounty Data: Simulasi Pertempuran\" | Penjelasan Event"
-      },
-      "subtitle": {
-        "en": "\"Data Bounty: Combat Simulation\" Event Details",
-        "id": "\"Bounty Data: Simulasi Pertempuran\" | Penjelasan Event"
-      },
-      "desc": {
-        "en": "Event Duration 2026/07/22 04:00 (server time) – 2026/07/27 03:59 (server time) Requirements Unlock Combat Simulation in Main Story Chapter 1 \"Cat's Lost & Found\" Event Details • During the \"Data Bounty: Combat Simulation\" event, Proxies can enter Combat Simulation, select any enemy card, and successfully complete challenges to obtain double rewards! • During the event, 5 enemy cards will be buffed each day. Buffs will be reset each day at 04:00 (server time).",
-        "id": "[Waktu Event] 2026/07/22 04:00 (waktu server) - 2026/07/27 03:59 (waktu server) [Syarat Partisipasi] Buka \"Ruang Simulasi Pertempuran\" di Cerita Utama Chapter 1 \"Di Balik Harta si Kucing\" [Penjelasan Event] • Selama event \"Bounty Data: Simulasi Pertempuran\" berlangsung, Proxy dapat memilih Kartu Monster mana pun melalui \"Ruang Simulasi Pertempuran\", menyelesaikan tantangan, dan mendapatkan hadiah dengan jumlah dobel ! • Selama event berlangsung, Proxy dapat memberikan buff untuk 5 Kartu Monster setiap hari. Efek buff akan direset pada jam 04:00 (waktu server) setiap hari."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/20/8b1808e30e9ee5e820e165b9605c49b5_3632793630128525274_transformed.jpg",
-      "startsAt": "2026-07-19T21:00:00.000Z",
-      "endsAt": "2026-07-26T12:59:59.000Z",
-      "postedAt": "2026-07-19T21:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news",
-      "archivedAt": "2026-07-26T13:01:35.713Z"
     }
   ]
 }
