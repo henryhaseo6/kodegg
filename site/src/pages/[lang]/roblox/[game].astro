@@ -8,6 +8,7 @@ import Footer from "../../../components/Footer.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
 import CodeRow from "../../../components/CodeRow.astro";
 import VoteScript from "../../../components/VoteScript.astro";
+import LaporKode from "../../../components/LaporKode.astro";
 import GamePageScript from "../../../components/GamePageScript.astro";
 import "../../../styles/gamepage.css";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -290,6 +291,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
           )}
           <nav data-code-pager class="kp-pager" aria-label="Pagination"></nav>
           <a class="gp-more" href={robloxHome(lang)}>{id ? "semua game Roblox →" : "all Roblox games →"}</a>
+          {!g.hilangSejak && <LaporKode lang={lang} g={`roblox/${slug}`} rbx />}
         </section>
 
         <AdSlot kind="inline" lang={lang} />

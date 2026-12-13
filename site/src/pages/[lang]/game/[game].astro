@@ -9,6 +9,7 @@ import Breadcrumb from "../../../components/Breadcrumb.astro";
 import Footer from "../../../components/Footer.astro";
 import CodeRow from "../../../components/CodeRow.astro";
 import VoteScript from "../../../components/VoteScript.astro";
+import LaporKode from "../../../components/LaporKode.astro";
 import CopyScript from "../../../components/CopyScript.astro";
 import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
@@ -311,6 +312,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
               </div>
             )
           }
+          {!pensiun && <LaporKode lang={lang} g={`game/${game}`} />}
         </section>
 
         <AdSlot kind="inline" lang={lang} />

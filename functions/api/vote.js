@@ -10,28 +10,15 @@
 //   POST /api/vote  { g, c, v: 1|-1|0, d }  → simpan / ubah / cabut suara
 
 import { pastikanSkema, hitung, simpan, kodeAktif, sahGame } from "../../worker/src/vote-core.mjs";
+import { hashIp, garamIp, muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
 
 const JSON_HDR = { "content-type": "application/json; charset=utf-8" };
 const jawab = (obj, status = 200, extra = {}) => new Response(JSON.stringify(obj), { status, headers: { ...JSON_HDR, ...extra } });
 
-async function hashIp(ip, garam) {
-  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${garam}|${ip}`));
-  return [...new Uint8Array(b)].slice(0, 16).map((x) => x.toString(16).padStart(2, "0")).join("");
-}
-
-// Daftar kode AKTIF dari indeks Cari Cepat (aset statis build yang sama) —
-// suara hanya diterima untuk kode yang benar-benar tampil. Di-memo 10 menit.
-let memo = { at: 0, set: null };
+// Kode AKTIF dari indeks Cari Cepat — suara hanya untuk kode yang tampil.
 async function aktif(env, url) {
-  if (memo.set && Date.now() - memo.at < 600e3) return memo.set;
-  const ambil = async (p) => {
-    const r = await env.ASSETS.fetch(new URL(p, url));
-    if (!r.ok) throw new Error(`${p} ${r.status}`);
-    return r.json();
-  };
-  const [g, k] = await Promise.all([ambil("/cari-game.json"), ambil("/cari-kode.json")]);
-  memo = { at: Date.now(), set: kodeAktif(g, k) };
-  return memo.set;
+  const { game, kode } = await muatIndeks(env, url);
+  return kodeAktif(game, kode);
 }
 
 // Kunci cache tepi per game — dipakai GET (isi) & POST (buang setelah suara baru).
@@ -55,12 +42,10 @@ export async function onRequestGet({ request, env }) {
 
 export async function onRequestPost({ request, env }) {
   if (!env.DB) return jawab({ ok: false, alasan: "db" }, 503);
-  // Hanya dari situs ini. Form di situs lain bisa mengirim POST text/plain
-  // tanpa preflight CORS; mewajibkan JSON + Origin yang sama menutupnya.
+  // Hanya dari situs ini (lihat cf-bersama.mjs).
   const url = new URL(request.url);
-  const asal = request.headers.get("origin");
-  if (!(request.headers.get("content-type") ?? "").includes("application/json")) return jawab({ ok: false, alasan: "tipe" }, 415);
-  if (asal && asal !== url.origin) return jawab({ ok: false, alasan: "asal" }, 403);
+  const tolak = tolakLintasSitus(request);
+  if (tolak) return jawab({ ok: false, alasan: tolak.alasan }, tolak.status);
   let b;
   try {
     b = await request.json();
@@ -74,7 +59,7 @@ export async function onRequestPost({ request, env }) {
     return jawab({ ok: false, alasan: "indeks" }, 503);
   }
   await pastikanSkema(env.DB);
-  const ip = await hashIp(request.headers.get("cf-connecting-ip") ?? "?", env.VOTE_SALT || env.PUSH_SECRET || "kodegg");
+  const ip = await hashIp(request.headers.get("cf-connecting-ip") ?? "?", garamIp(env));
   const r = await simpan(env.DB, { g: b?.g, c: b?.c, v: b?.v, dev: b?.d, ip }, { aktif: set });
   // Suara baru → buang cache hitungan game ini, supaya muat ulang halaman
   // langsung menampilkannya (bukan angka lama hingga 60 detik).
