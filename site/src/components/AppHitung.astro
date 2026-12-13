@@ -1,0 +1,45 @@
+---
+// Penghitung pemakaian aplikasi KodeGG (PWA) — pasangan functions/api/app.js.
+// Hanya bekerja bila halaman dibuka SEBAGAI APLIKASI (dipasang ke layar utama);
+// di browser biasa tak mengirim apa pun. Anonim: hanya jenis kejadian, tanpa ID
+// perangkat/halaman (lihat worker/src/app-hitung-core.mjs & halaman Privasi).
+---
+
+<script>
+  import { hariWIB } from "../../../worker/src/app-hitung-core.mjs";
+
+  const modeAplikasi = () =>
+    matchMedia("(display-mode: standalone)").matches ||
+    matchMedia("(display-mode: fullscreen)").matches ||
+    (navigator as Navigator & { standalone?: boolean }).standalone === true; // iOS
+
+  const kirim = (j: string[]) =>
+    fetch("/api/app", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ j }),
+      keepalive: true,
+    }).catch(() => {});
+
+  if (modeAplikasi()) {
+    try {
+      // Sekali per jendela aplikasi (sessionStorage hilang saat aplikasi ditutup),
+      // bukan tiap pindah halaman.
+      if (!sessionStorage.getItem("kodegg:app-sesi")) {
+        sessionStorage.setItem("kodegg:app-sesi", "1");
+        const j = ["sesi"];
+        // Penanda harian disimpan di perangkat ini saja → server hanya tahu
+        // "satu perangkat lagi hari ini", bukan perangkat yang mana.
+        const hari = hariWIB();
+        if (localStorage.getItem("kodegg:app-hari") !== hari) {
+          localStorage.setItem("kodegg:app-hari", hari);
+          j.push("pengguna");
+        }
+        kirim(j);
+      }
+    } catch {}
+  }
+
+  // Aplikasi baru dipasang dari browser (Chrome/Edge/Samsung Internet).
+  window.addEventListener("appinstalled", () => kirim(["pasang"]));
+</script>

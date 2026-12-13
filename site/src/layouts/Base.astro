@@ -3,6 +3,7 @@ import { ADS, adsOn } from "../lib/ads.mjs";
 // Layout dasar. Menggantikan <helmet> + <x-dc> dari mockup Design Component.
 // Token warna dipindah apa adanya dari wrapper .dc.html agar visual identik.
 import { otherLang } from "../lib/i18n.mjs";
+import AppHitung from "../components/AppHitung.astro";
 import "../styles/fonts.css"; // @font-face self-hosted (public/fonts/*.woff2)
 
 // paths = {id, en} bila slug beda per bahasa (mis. /id/jelajah vs /en/discover).
@@ -149,6 +150,8 @@ const locale = lang === "id" ? "id_ID" : "en_US";
         </script>
       )
     }
+    {/* Hitungan anonim pemakaian aplikasi (PWA) — hanya produksi, lihat AppHitung. */}
+    {import.meta.env.PROD && <AppHitung />}
   </body>
 </html>
 
