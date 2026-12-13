@@ -404,6 +404,15 @@ export const GAMES_CFG = {
   // OK, tapi pocketgamer/guardian-tales/codes terparse 0 (layoutnya beda) dan
   // pockettactics tak punya halaman kode (cuma hub game). Cross-check butuh ≥2,
   // jadi gamenya sementara tanpa sumber hidup. Aktifkan lagi bila ada sumber kedua.
+  // wos (Whiteout Survival) — SATU sumber, keputusan pemilik situs 13 Des 2026.
+  // Sumber lamanya (whiteoutsurvival-community, sources/whiteout.mjs) 403 ke IP
+  // GitHub Actions & proxy Cloudflare sejak 17 Sep 2026 → data beku 87 hari.
+  // Tak ada situs kedua yang segar & terjangkau (pocketgamer memajang kode lama
+  // tanpa section expired). memuplay dipakai sendirian karena: (1) diperbarui
+  // (9 Des), (2) kolom "berlaku sampai" → endsAt, kode lewat diarsip otomatis,
+  // (3) punya section Expired. Kode tanpa tanggal tetap aktif sampai memuplay
+  // memindah/menghapusnya. Tambah situs kedua → hapus minSumber.
+  wos: { minSumber: 1, sources: { memuplay: "whiteout-survival-codes" } },
   // GAME BARU Des 2026 — game.guide + pocketgamer, irisan aktif saat diuji:
   // Legend of Mushroom 17, BLEACH: Soul Resonance 6, Blue Archive 2 (dulu di-hold
   // karena sumber lama beda region; dua sumber ini sama-sama Global), CookieRun:
@@ -473,10 +482,14 @@ export async function fetchEditorial({ games, log = () => {} }) {
         // Butuh ≥2 sumber agar cross-check bermakna. <2 → jangan tegaskan aktif
         // dari satu sumber (over-list bocor). Game tak di-cover → kode lama
         // dipertahankan worker, tidak diarsipkan massal.
-        if (ok.length < 2) {
+        // `minSumber` (opsional, per game) menurunkan ambang ini — HANYA untuk
+        // game tanpa sumber kedua yang bisa dijangkau bot, dan sumbernya wajib
+        // membawa tanggal berlaku (endsAt) supaya kode lewat tetap terarsip.
+        const min = cfg.minSumber ?? 2;
+        if (ok.length < min) {
           failed += 1;
           failedGames.push(`${id}(${ok.length}/${Object.keys(cfg.sources).length})`);
-          log(`[${id}] · cross-check batal — hanya ${ok.length} sumber OK (butuh ≥2)`);
+          log(`[${id}] · cross-check batal — hanya ${ok.length} sumber OK (butuh ≥${min})`);
           return;
         }
 
@@ -513,7 +526,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
         const primaryUrl = urlOf(ok[0].site);
         let nAct = 0;
         for (const [k, v] of votes) {
-          if (v.count < 2) continue; // < mayoritas → buang (kemungkinan mati)
+          if (v.count < min) continue; // < mayoritas → buang (kemungkinan mati)
           if (expiredUnion.has(k)) continue; // ada sumber bilang expired → jangan aktif
           const { code, reward: rw } = pickCanonical(v.cands);
           const src = v.cands.find((c) => c.site === "pockettactics") ?? v.cands[0];

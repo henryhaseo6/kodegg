@@ -25,7 +25,6 @@ import { fetchTotWiki } from "./src/sources/totwiki.mjs";
 import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
 import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
-import { fetchWhiteout } from "./src/sources/whiteout.mjs";
 import { fetchEditorial } from "./src/sources/editorial.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
@@ -51,7 +50,10 @@ async function main() {
   const now = new Date().toISOString();
 
   const log = (m) => console.log(`  ${m}`);
-  const [hoyo, wiki, wuwa, hylab, totw, cw, zc, rct, wos, edi] = await Promise.all([
+  // Whiteout Survival kini lewat editorial (memuplay, satu sumber) — lihat
+  // GAMES_CFG.wos di sources/editorial.mjs. sources/whiteout.mjs dilepas dari
+  // sini (403 ke GitHub Actions & proxy sejak 17 Sep 2026), berkasnya disimpan.
+  const [hoyo, wiki, wuwa, hylab, totw, cw, zc, rct, edi] = await Promise.all([
     fetchHoyo({ userAgent: USER_AGENT, log }),
     fetchWiki({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchWuwaStatus({ games: GAMES, userAgent: USER_AGENT, log }),
@@ -60,7 +62,6 @@ async function main() {
     fetchCrimsonwitch({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchZenlessCodes({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchRedeemTracker({ games: GAMES, userAgent: USER_AGENT, log }),
-    fetchWhiteout({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchEditorial({ games: GAMES, log }),
   ]);
 
@@ -85,7 +86,6 @@ async function main() {
     ...cw.covered,
     ...zc.covered,
     ...rct.covered,
-    ...wos.covered,
     ...edi.covered,
     ...curated.covered,
   ]);
@@ -95,7 +95,7 @@ async function main() {
   // memperkaya/mengoreksi. zenlesscodes.com (khusus ZZZ) menyusul — sumber info
   // server (regions). HoYoLAB (mining) paling belakang — pelengkap saja.
   let freshItems = combineCodes(
-    [...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...wos.items, ...edi.items, ...wuwa.items, ...wiki.items, ...totw.items, ...hylab.items],
+    [...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...edi.items, ...wuwa.items, ...wiki.items, ...totw.items, ...hylab.items],
     curated.items,
   );
 
@@ -109,9 +109,9 @@ async function main() {
   // menyimpan kunci expired-nya HURUF BESAR; dibanding case-sensitive, kode
   // berhuruf campuran ("Glory321") tak pernah tersaring walau sumber bilang mati.
   const expiredKeys = new Set(
-    [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...wos.expired, ...edi.expired].map((k) => k.toLowerCase()),
+    [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...edi.expired].map((k) => k.toLowerCase()),
   );
-  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...wos.expiredItems, ...edi.expiredItems];
+  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems];
   const beforeExpiryFilter = freshItems.length;
   freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item, true)));
 
@@ -170,7 +170,7 @@ async function main() {
   // Kegagalan per-sumber HARUS terlihat: kalau senyap, data game itu beku diam-diam
   // (kasus nyata: whiteout 403 dari IP Actions selama 3 hari, tak ada yang sadar).
   // Di GitHub Actions, ::warning:: muncul di ringkasan run, bukan cuma di log.
-  const perSource = { hoyo, wiki, wuwa, totw, cw, zc, rct, wos, edi };
+  const perSource = { hoyo, wiki, wuwa, totw, cw, zc, rct, edi };
   const totalFailed = Object.values(perSource).reduce((n, r) => n + (r.failed ?? 0), 0);
   if (totalFailed) {
     // Sebut GAME-nya bila sumber bisa merinci (editorial) — "edi(4)" saja bikin

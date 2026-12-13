@@ -373,10 +373,12 @@ export const GAMES = {
     androidId: "com.devsisters.ck",
     iconFile: "crk.png",
   },
-  // --- Game via whiteoutsurvival-community (sources/whiteout.mjs) ---
+  // --- Whiteout Survival (dulu via whiteoutsurvival-community; kini memuplay) ---
   wos: {
     name: "Whiteout Survival",
-    codeSource: "whiteout",
+    // Sejak 13 Des 2026 lewat editorial: memuplay, SATU sumber (GAMES_CFG.wos di
+    // sources/editorial.mjs). whiteoutsurvival-community dilepas (403 dari bot).
+    codeSource: "editorial",
     redeemUrl: "https://wos-giftcode.centurygame.com/",
     genres: ["strategy", "survival"],
     appleId: "com.gof.global",
