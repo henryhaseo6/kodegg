@@ -1,0 +1,180 @@
+---
+// Tombol "Pasang aplikasi" KodeGG (PWA), Des 2026. Dirender sekali per halaman
+// (lewat Header). Semua tombol [data-pasang] di halaman dikendalikan dari sini:
+//  - Chrome/Edge/Samsung Internet (Android & laptop): event beforeinstallprompt
+//    ditangkap → klik tombol = dialog pasang bawaan browser.
+//  - iPhone/iPad: browser tak punya dialog pasang otomatis → klik tombol =
+//    petunjuk 2 langkah (Bagikan → Tambahkan ke Layar Utama).
+//  - Sudah dibuka sebagai aplikasi / baru dipasang / browser tak mendukung →
+//    tombol tersembunyi.
+// preventDefault() SENGAJA tidak dipanggil: bar "Tambahkan ke layar utama"
+// bawaan Chrome tetap boleh muncul — tombol ini jalur tambahan, bukan pengganti.
+// Pemasangan tercatat oleh AppHitung (jenis "pasang").
+interface Props {
+  lang: "id" | "en";
+}
+const { lang } = Astro.props;
+const id = lang === "id";
+---
+
+<dialog id="kg-pasang-dlg" class="kg-pasang-dlg" aria-labelledby="kg-pasang-h">
+  <form method="dialog">
+    <h2 id="kg-pasang-h">{id ? "Pasang KodeGG di layar utama" : "Add KodeGG to your home screen"}</h2>
+    <p class="kg-pd-lead">
+      {id
+        ? "Buka KodeGG sekali ketuk, tanpa address bar. Ringan, tanpa Play Store atau App Store."
+        : "Open KodeGG in one tap, no address bar. Lightweight, no Play Store or App Store."}
+    </p>
+    <ol class="kg-pd-ios">
+      <li>
+        {id ? "Ketuk tombol " : "Tap the "}<b>{id ? "Bagikan" : "Share"}</b>
+        <svg class="kg-pd-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"></path><path d="M5 11v9h14v-9"></path></svg>
+        {id ? " di Safari (bawah layar atau di samping alamat situs)." : " button in Safari (bottom of the screen or next to the address)."}
+      </li>
+      <li>
+        {id ? "Pilih " : "Choose "}<b>{id ? "Tambahkan ke Layar Utama" : "Add to Home Screen"}</b>{id ? ", lalu ketuk " : ", then tap "}<b>{id ? "Tambah" : "Add"}</b>.
+      </li>
+    </ol>
+    <p class="kg-pd-ios kg-pd-note">
+      {id
+        ? "Dibuka dari aplikasi lain (Instagram, TikTok, dll.)? Buka dulu halaman ini di Safari. Setelah dipasang, notifikasi kode baru juga bisa diaktifkan."
+        : "Opened from another app (Instagram, TikTok, etc.)? Open this page in Safari first. Once added, you can also turn on new-code notifications."}
+    </p>
+    <ol class="kg-pd-lain">
+      <li>{id ? "Buka menu browser (" : "Open the browser menu ("}<b>⋮</b>{id ? " di pojok kanan atas)." : " in the top-right corner)."}</li>
+      <li>
+        {id ? "Pilih " : "Choose "}<b>{id ? "Instal aplikasi" : "Install app"}</b>{id ? " atau " : " or "}<b>{id ? "Tambahkan ke layar utama" : "Add to Home screen"}</b>.
+      </li>
+    </ol>
+    <button class="kg-btn" value="tutup">{id ? "TUTUP" : "CLOSE"}</button>
+  </form>
+</dialog>
+
+<script is:inline>
+  (function () {
+    if (window.__kgPasang) return;
+    window.__kgPasang = 1;
+    var bip = null; // event beforeinstallprompt yang disimpan
+    var pernahBisa = false; // browser ini mendukung pasang (event pernah muncul)
+    var dipasang = false;
+    var app =
+      matchMedia("(display-mode: standalone)").matches ||
+      matchMedia("(display-mode: fullscreen)").matches ||
+      navigator.standalone === true;
+    var ua = navigator.userAgent;
+    var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var dlg = document.getElementById("kg-pasang-dlg");
+    if (dlg) dlg.dataset.os = ios ? "ios" : "lain";
+
+    function tampil() {
+      var on = !app && !dipasang && (!!bip || pernahBisa || ios);
+      document.querySelectorAll("[data-pasang]").forEach(function (b) {
+        b.hidden = !on;
+      });
+      document.querySelectorAll("[data-pasang-teks]").forEach(function (b) {
+        b.hidden = !on; // kalimat ajakan hanya bila masih bisa dipasang
+      });
+      document.querySelectorAll("[data-pasang-app]").forEach(function (b) {
+        b.hidden = !app;
+      });
+      document.querySelectorAll("[data-pasang-blok]").forEach(function (b) {
+        b.hidden = !(on || app);
+      });
+    }
+    function petunjuk() {
+      if (dlg && dlg.showModal) dlg.showModal();
+    }
+
+    window.addEventListener("beforeinstallprompt", function (e) {
+      bip = e;
+      pernahBisa = true;
+      tampil();
+    });
+    window.addEventListener("appinstalled", function () {
+      dipasang = true;
+      bip = null;
+      tampil();
+    });
+    document.addEventListener("click", function (e) {
+      var b = e.target && e.target.closest && e.target.closest("[data-pasang]");
+      if (!b) return;
+      if (!bip) return petunjuk(); // iPhone, atau dialog bawaan sudah dipakai
+      var ev = bip;
+      bip = null; // prompt() hanya bisa sekali per event
+      Promise.resolve()
+        .then(function () {
+          return ev.prompt();
+        })
+        .then(function () {
+          return ev.userChoice;
+        })
+        .then(function (r) {
+          if (r && r.outcome === "accepted") dipasang = true;
+          tampil();
+        })
+        .catch(petunjuk);
+    });
+    if (dlg)
+      dlg.addEventListener("click", function (e) {
+        if (e.target === dlg) dlg.close(); // klik di luar kotak = tutup
+      });
+    tampil();
+    document.addEventListener("DOMContentLoaded", tampil);
+  })();
+</script>
+
+<style is:global>
+  .kg-pasang-dlg {
+    max-width: min(380px, calc(100vw - 32px));
+    padding: 20px;
+    background: var(--surface);
+    color: var(--txt);
+    border: 1px solid var(--line3);
+  }
+  .kg-pasang-dlg::backdrop {
+    background: rgba(5, 6, 7, 0.72);
+  }
+  .kg-pasang-dlg h2 {
+    margin: 0 0 6px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 18px;
+  }
+  .kg-pd-lead,
+  .kg-pd-note {
+    margin: 0 0 12px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .kg-pd-note {
+    font-size: 12px;
+    color: var(--faint);
+  }
+  .kg-pasang-dlg ol {
+    margin: 0 0 12px;
+    padding-left: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .kg-pasang-dlg li + li {
+    margin-top: 6px;
+  }
+  .kg-pasang-dlg b {
+    color: var(--acc);
+  }
+  .kg-pd-ic {
+    vertical-align: -3px;
+    color: var(--acc);
+  }
+  .kg-pasang-dlg[data-os="ios"] .kg-pd-lain,
+  .kg-pasang-dlg[data-os="lain"] .kg-pd-ios {
+    display: none;
+  }
+  .kg-pasang-dlg .kg-btn {
+    width: 100%;
+    padding: 10px;
+    font-family: var(--mono);
+    font-weight: 700;
+    cursor: pointer;
+  }
+</style>

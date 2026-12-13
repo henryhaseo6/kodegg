@@ -12,6 +12,7 @@ import { route, langPaths, robloxHome } from "../lib/routes.mjs";
 import { loadSyncStamp } from "../lib/codes.mjs";
 import { STATIC_ZONE } from "../lib/time.mjs";
 import NotifyBell from "./NotifyBell.astro";
+import PasangApp from "./PasangApp.astro";
 import CariCepat from "./CariCepat.astro";
 
 // active = kunci halaman logis yang aktif (discover/codes/news/roblox/saved) atau
@@ -99,6 +100,17 @@ const hhmm = stamp
     }
 
     <div class="kg-right">
+      <button
+        type="button"
+        class="kg-ib kg-pasang"
+        data-pasang
+        hidden
+        aria-label={id ? "Pasang aplikasi KodeGG" : "Install the KodeGG app"}
+        title={id ? "Pasang aplikasi KodeGG" : "Install the KodeGG app"}
+      >
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M12 6.5v7M9 10.5l3 3 3-3"></path><path d="M10.5 18h3"></path></svg>
+        <span class="kg-pasang-lb">{id ? "PASANG APP" : "GET APP"}</span>
+      </button>
       <a class="kg-ib kg-find" href={route("codes", lang)} data-cari-buka aria-label={id ? "Cari game atau kode" : "Search games or codes"}>
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
       </a>
@@ -139,6 +151,7 @@ const hhmm = stamp
 <!-- Di LUAR <header>: backdrop-filter header menjadikannya containing block
      untuk elemen fixed, jadi layar cari penuh harus di luar. -->
 <CariCepat lang={lang} />
+<PasangApp lang={lang} />
 
 <style>
   .kg-head {
@@ -262,6 +275,28 @@ const hhmm = stamp
     border: 1px solid var(--line3);
     color: var(--muted);
     text-decoration: none;
+  }
+  .kg-ib[hidden] {
+    display: none;
+  }
+  /* Tombol pasang aplikasi: lime supaya terlihat sebagai ajakan, bukan ikon
+     biasa. Label teks hanya di layar lebar; di HP cukup ikon (header sempit). */
+  .kg-pasang {
+    background: transparent;
+    color: var(--acc);
+    border-color: rgba(203, 255, 70, 0.55);
+    font: 700 11px var(--mono);
+    letter-spacing: 0.04em;
+    cursor: pointer;
+  }
+  .kg-pasang:hover {
+    background: var(--acc);
+    color: var(--ink);
+  }
+  @media (max-width: 1240px) {
+    .kg-pasang-lb {
+      display: none;
+    }
   }
   .kg-ib:hover,
   .kg-ib.on {
