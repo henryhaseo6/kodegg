@@ -1,0 +1,109 @@
+---
+// Pengendali "Jalan? ✓ / ✕" (fase 1, Des 2026) — pasangan functions/api/vote.js.
+// Dipasang di halaman per-game. Tombol (CodeRow vote) tersembunyi sampai
+// hitungan berhasil dimuat: tanpa database D1 (atau API gagal) tak ada yang
+// berubah di halaman. Suara pengunjung dicatat di localStorage supaya tombol
+// pilihannya tetap menyala; ID perangkat = UUID acak (lihat halaman Privasi).
+---
+
+<script>
+  type Hitung = Record<string, [number, number]>;
+  const GAGAL_MIN = 3; // sama dengan worker/src/vote-core.mjs (labelSuara)
+
+  const kotak = Array.from(document.querySelectorAll<HTMLElement>("[data-vote-g]"));
+  if (kotak.length) init();
+
+  function bacaLS<T>(k: string, def: T): T {
+    try {
+      return JSON.parse(localStorage.getItem(k) ?? "") ?? def;
+    } catch {
+      return def;
+    }
+  }
+  function perangkat(): string {
+    let d = "";
+    try {
+      d = localStorage.getItem("kodegg:dev") ?? "";
+      if (!d) {
+        d = crypto.randomUUID();
+        localStorage.setItem("kodegg:dev", d);
+      }
+    } catch {
+      d = crypto.randomUUID();
+    }
+    return d;
+  }
+
+  async function init() {
+    const games = [...new Set(kotak.map((k) => k.dataset.voteG!))];
+    const hitung: Record<string, Hitung> = {};
+    for (const g of games) {
+      try {
+        const r = await fetch(`/api/vote?g=${encodeURIComponent(g)}`);
+        if (!r.ok) return; // tanpa DB / API gagal → biarkan tersembunyi
+        const j = await r.json();
+        if (!j.ok) return;
+        hitung[g] = j.counts ?? {};
+      } catch {
+        return;
+      }
+    }
+    const saya: Record<string, number> = bacaLS("kodegg:vote", {});
+
+    const tampil = (k: HTMLElement) => {
+      const g = k.dataset.voteG!, c = k.dataset.voteC!;
+      const [up, down] = hitung[g]?.[c] ?? [0, 0];
+      const v = saya[`${g}|${c}`] ?? 0;
+      const [bUp, bDn] = k.querySelectorAll<HTMLButtonElement>(".kr-v");
+      bUp.querySelector("[data-n]")!.textContent = String(up);
+      bDn.querySelector("[data-n]")!.textContent = String(down);
+      bUp.setAttribute("aria-pressed", String(v === 1));
+      bDn.setAttribute("aria-pressed", String(v === -1));
+      (k.querySelector(".kr-vote-note") as HTMLElement).hidden = !(down >= GAGAL_MIN && down > up * 2);
+    };
+
+    for (const k of kotak) {
+      tampil(k);
+      k.hidden = false;
+      k.addEventListener("click", async (e) => {
+        const b = (e.target as HTMLElement).closest<HTMLButtonElement>(".kr-v");
+        if (!b || b.disabled) return;
+        const g = k.dataset.voteG!, c = k.dataset.voteC!, kunci = `${g}|${c}`;
+        const lama = saya[kunci] ?? 0;
+        const pilih = Number(b.dataset.v);
+        const baru = lama === pilih ? 0 : pilih; // tekan lagi = cabut suara
+        // Optimis: ubah layar dulu, kembalikan kalau server menolak.
+        const sebelum = [...(hitung[g]?.[c] ?? [0, 0])] as [number, number];
+        const n = [...sebelum] as [number, number];
+        if (lama === 1) n[0]--;
+        if (lama === -1) n[1]--;
+        if (baru === 1) n[0]++;
+        if (baru === -1) n[1]++;
+        (hitung[g] ??= {})[c] = n;
+        if (baru) saya[kunci] = baru;
+        else delete saya[kunci];
+        tampil(k);
+        k.querySelectorAll<HTMLButtonElement>(".kr-v").forEach((x) => (x.disabled = true));
+        let ok = false;
+        try {
+          const r = await fetch("/api/vote", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ g, c, v: baru, d: perangkat() }),
+          });
+          ok = r.ok;
+        } catch {}
+        if (!ok) {
+          hitung[g][c] = sebelum;
+          if (lama) saya[kunci] = lama;
+          else delete saya[kunci];
+          tampil(k);
+        }
+        try {
+          localStorage.setItem("kodegg:vote", JSON.stringify(saya));
+        } catch {}
+        k.querySelectorAll<HTMLButtonElement>(".kr-v").forEach((x) => (x.disabled = false));
+      });
+    }
+  }
+</script>

@@ -8,6 +8,7 @@ import Header from "../../../components/Header.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
 import Footer from "../../../components/Footer.astro";
 import CodeRow from "../../../components/CodeRow.astro";
+import VoteScript from "../../../components/VoteScript.astro";
 import CopyScript from "../../../components/CopyScript.astro";
 import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
@@ -282,7 +283,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
               <>
                 <div class="kr-head kr-g0 kr-c1" aria-hidden="true"><span></span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
                 <div data-code-grid>
-                  {gameCodes.map((card) => <CodeRow card={card} lang={lang} linkGame={false} hideGame check />)}
+                  {gameCodes.map((card) => <CodeRow card={card} lang={lang} linkGame={false} hideGame check vote />)}
                 </div>
               </>
             ) : (
@@ -411,4 +412,5 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
 
 
   <GamePageScript lang={lang} archPage={ARCH_PAGE} />
+  <VoteScript />
 </Base>

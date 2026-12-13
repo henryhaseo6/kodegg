@@ -7,6 +7,7 @@ import Header from "../../../components/Header.astro";
 import Footer from "../../../components/Footer.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
 import CodeRow from "../../../components/CodeRow.astro";
+import VoteScript from "../../../components/VoteScript.astro";
 import GamePageScript from "../../../components/GamePageScript.astro";
 import "../../../styles/gamepage.css";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -281,7 +282,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             <>
               <div class="kr-head kr-g0 kr-c1" aria-hidden="true"><span></span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
               <div data-code-grid>
-                {g.active.map((c) => <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check={!g.hilangSejak} rbx />)}
+                {g.active.map((c) => <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check={!g.hilangSejak} vote={!g.hilangSejak} rbx />)}
               </div>
             </>
           ) : (
@@ -370,4 +371,5 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
   <CopyScript />
   <CountdownScript lang={lang} />
   <GamePageScript lang={lang} archPage={ARCH_PAGE} />
+  <VoteScript />
 </Base>
