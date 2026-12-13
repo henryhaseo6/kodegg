@@ -404,7 +404,9 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
     min-width: var(--kr-act);
     text-align: center;
   }
-  .kr-copy-alt {
+  /* .kr-copy.kr-copy-alt (bukan .kr-copy-alt saja): harus menang dari border
+     berwarna .kr-copy di Base.astro, apa pun urutan CSS-nya. */
+  .kr-copy.kr-copy-alt {
     padding: 2px 6px;
     font-size: 10px;
     color: var(--muted);

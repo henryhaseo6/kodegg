@@ -374,7 +374,9 @@ const locale = lang === "id" ? "id_ID" : "en_US";
     font-weight: 700;
     color: var(--txt);
     background: transparent;
-    border: 1px solid var(--line2);
+    /* Border berwarna supaya tombol SALIN menonjol (Des 2026): lime untuk kode
+       game mobile, ungu untuk kode Roblox (aturan di bawah). */
+    border: 1px solid rgba(203, 255, 70, 0.65);
     padding: 7px 12px;
     text-decoration: none;
     white-space: nowrap;
@@ -387,6 +389,21 @@ const locale = lang === "id" ? "id_ID" : "en_US";
   .kr-copy.kr-done {
     background: var(--acc);
     border-color: var(--acc);
+    color: var(--ink);
+  }
+  /* Konteks Roblox: halaman /roblox (.rb), halaman game Roblox (.gp-rbx), baris
+     kode Roblox di beranda (.kr-rbx), kotak kode promo Roblox (.hp-promo).
+     Tombol kecil "salin ejaan lain" (.kr-copy-alt) sengaja tetap kalem. */
+  :is(.rb, .gp-rbx, .kr-rbx, .hp-promo) .kr-copy:not(.kr-copy-alt) {
+    border-color: rgba(169, 148, 255, 0.7);
+  }
+  :is(.rb, .gp-rbx, .kr-rbx, .hp-promo) .kr-copy:not(.kr-copy-alt):hover {
+    border-color: var(--rbx);
+    color: var(--rbx);
+  }
+  :is(.rb, .gp-rbx, .kr-rbx, .hp-promo) .kr-copy.kr-done:not(.kr-copy-alt) {
+    background: var(--rbx);
+    border-color: var(--rbx);
     color: var(--ink);
   }
   .kp-dot { width: 7px; height: 7px; background: var(--ok); animation: glowPulse 1.8s infinite; flex: none; }
