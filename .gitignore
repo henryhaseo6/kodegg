@@ -5,8 +5,11 @@ site/dist/
 site/.astro/
 # aset icon hasil fetch (di-generate worker, jangan commit besar-besar) — opsional
 # (biarkan ter-commit kalau mau deploy tanpa jalanin fetch-icons dulu)
-# data efemeral: daftar kode baru per-run (untuk notifikasi push, tak di-commit)
-worker/data/new-codes.json
+# (worker/data/new-codes.json DULU di-ignore di sini. Sejak notifikasi push
+#  dipisah ke workflow push-notify — checkout terpisah dari main — berkas itu
+#  wajib ikut di-commit seperti new-roblox-codes.json; kalau tidak, push-notify
+#  & IndexNow tak pernah melihat kode mobile baru. Terbukti 13 Des 2026:
+#  HelloDecember tercatat 15.02 UTC, push-notify 15.07 melapor "0 kode baru".)
 # laporan pemantau sumber (1x/hari) — hasilnya dibaca dari ringkasan run, jangan bikin commit/deploy tiap hari
 worker/data/source-report.json
 # kredensial lokal (upload manual YouTube)

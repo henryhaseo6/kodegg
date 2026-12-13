@@ -82,6 +82,28 @@ jobs:
           npm install web-push@^3 --no-save --no-audit --no-fund
           node worker/push-notify.mjs
 
+      # IndexNow: kabari Bing dkk. halaman yang berubah karena kode baru, SETELAH
+      # deploy live (Bing datang saat halaman sudah memuat kodenya). Bing + Yahoo
+      # = sumber pencarian terbesar situs; lihat worker/src/indexnow.mjs. Deploy
+      # dicek ulang di sini supaya tetap benar walau langkah notifikasi di atas
+      # keluar lebih awal (mis. VAPID belum di-set). Tak pernah menggagalkan run.
+      - name: Kabari Bing (IndexNow)
+        if: ${{ inputs.test != true }}
+        run: |
+          HASNEW=0
+          for f in worker/data/new-codes.json worker/data/new-roblox-codes.json; do
+            [ -f "$f" ] && node -e "const j=JSON.parse(require('fs').readFileSync('$f','utf8'));process.exit(((j.codes||[]).length+(j.bulkGames||[]).length)>0?0:1)" 2>/dev/null && HASNEW=1
+          done
+          if [ "$HASNEW" = "0" ]; then echo "tak ada kode baru — lewati IndexNow."; exit 0; fi
+          SHA=$(git rev-parse HEAD)
+          for i in $(seq 1 48); do
+            LIVE=$(curl -s --max-time 10 https://kodegg.com/build-id.txt | tr -d '[:space:]')
+            if [ "$LIVE" = "$SHA" ]; then echo "deploy live (cek ke-$i)"; break; fi
+            if [ "$i" = "48" ]; then echo "⚠ deploy belum live setelah ~16 mnt — lewati IndexNow kali ini."; exit 0; fi
+            sleep 20
+          done
+          node worker/indexnow.mjs || true
+
       - name: Tes notifikasi push (manual)
         if: ${{ inputs.test == true }}
         env:
