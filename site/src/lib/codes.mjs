@@ -38,6 +38,23 @@ function searchIndex(item) {
 const NEW_MS = 24 * 3600 * 1000;
 const NOW_MS = Date.now();
 
+// KODE BASI (Des 2026). Worker menahan kode aktif sebuah game sebagai `stale`
+// selama sumbernya gagal ditarik — wajar untuk gangguan sesaat. Tapi sumber yang
+// mati berminggu-minggu membuat kode lama terus dipajang sebagai AKTIF: NIKKE
+// 55 kode beku sejak 16 Nov, Whiteout sejak 17 Sep. Lewat BASI_HARI hari, kode
+// semacam itu dikeluarkan dari daftar aktif (tak dihitung, tak diklaim "Masih
+// Aktif", tak muncul di stream/beranda/pencarian) dan ditampilkan terpisah di
+// halaman gamenya sebagai "belum terverifikasi". Datanya TIDAK dihapus.
+export const BASI_HARI = 14;
+const BASI_MS = BASI_HARI * 864e5;
+
+/** Kode aktif yang sumbernya tak bisa ditarik ≥ BASI_HARI hari. */
+export function kodeBasi(item, now = NOW_MS) {
+  if (!item?.stale) return false;
+  const t = Date.parse(item.fetchedAt ?? "");
+  return Number.isFinite(t) && now - t >= BASI_MS;
+}
+
 function shape(item) {
   // Dua kunci sort terpisah:
   //  - dateMs      = TANGGAL RILIS dari sumber (mis. createdAt tracker, tanggal
@@ -72,6 +89,8 @@ function shape(item) {
     gameSlug: item.game ? gameSlug(item.game) : null,
     redeemUrl: GAMES[item.game]?.redeemUrl ?? item.sourceUrl ?? null,
     search: searchIndex(item),
+    // Sejak kapan sumbernya tak bisa ditarik (null = segar).
+    staleSince: item.stale ? item.fetchedAt ?? null : null,
     rankMs,
     firstSeenMs,
     isNew: !item.perm && newMs > 0 && NOW_MS - newMs <= NEW_MS,
@@ -84,15 +103,18 @@ export async function loadCodes() {
     raw = await readJson(CACHE);
   } catch {
     // Build tidak boleh gagal hanya karena worker belum pernah jalan.
-    return { updatedAt: null, active: [], archive: [], games: [], counts: { active: 0, archived: 0 } };
+    return { updatedAt: null, active: [], unverified: [], archive: [], games: [], counts: { active: 0, archived: 0 } };
   }
 
   // "Terbaru" = tanggal RILIS sumber dulu (kode paling baru), lalu kode tanpa
   // tanggal rilis di belakang diurut dari yang terakhir ditemukan. Tidak memakai
   // firstSeen sebagai kunci utama → menambah game tak lagi membanjiri atas.
-  const active = (raw.active ?? [])
+  const semuaAktif = (raw.active ?? [])
     .map(shape)
     .sort((a, b) => b.rankMs - a.rankMs || b.firstSeenMs - a.firstSeenMs);
+  // Kode basi (lihat BASI_HARI) dipisah: badge "CEK DULU" (srcCheck) di halaman game.
+  const active = semuaAktif.filter((c) => !kodeBasi(c));
+  const unverified = semuaAktif.filter((c) => kodeBasi(c)).map((c) => ({ ...c, srcCheck: true, isNew: false }));
   // Arsip: sama — rankMs dulu, lalu firstSeen sebagai tiebreak.
   const archive = (raw.archive ?? [])
     .map(shape)
@@ -108,8 +130,11 @@ export async function loadCodes() {
 
   return {
     updatedAt: raw.updatedAt ?? null,
-    counts: raw.counts ?? { active: active.length, archived: archive.length },
+    // Hitungan aktif dari daftar yang SUDAH dibersihkan kode basi — bukan
+    // raw.counts worker, yang masih menghitungnya.
+    counts: { active: active.length, archived: raw.counts?.archived ?? archive.length },
     active,
+    unverified,
     archive,
     games,
   };

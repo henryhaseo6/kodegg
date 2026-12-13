@@ -32,6 +32,15 @@
 .gp-sisa b { font-size: 13.5px; color: var(--acc); }
 .gp-sisa-note { font-size: 11px; color: var(--faint); }
 .gp-empty { margin: 0; padding: 18px 20px; font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; color: var(--muted); }
+/* Kode basi — sumber mati ≥14 hari (lib/codes.mjs BASI_HARI). Peringatan selalu
+   terlihat, daftarnya terlipat supaya tak terbaca sebagai kode aktif. */
+.gp-basi { border-top: 1px solid var(--line); }
+.gp-basi-note { margin: 0; padding: 14px 20px; font-family: "Satoshi", system-ui, sans-serif; font-size: 13.5px; line-height: 1.6; color: var(--muted); border-left: 3px solid var(--warn); background: rgba(255, 177, 60, 0.06); }
+.gp-basi-note b { color: var(--warn); }
+.gp-basi-list > summary { cursor: pointer; padding: 12px 20px; font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--warn); list-style: none; }
+.gp-basi-list > summary::-webkit-details-marker { display: none; }
+.gp-basi-list > summary::before { content: "▸ "; }
+.gp-basi-list[open] > summary::before { content: "▾ "; }
 .gp-more { display: block; padding: 10px 20px 14px; font-size: 12px; color: var(--acc); text-decoration: none; }
 .gp-arow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) 170px; gap: 12px; align-items: center; padding: 9px 20px; border-bottom: 1px solid #10141a; }
 .gp-arow code { font-family: var(--mono); font-size: 12.5px; color: var(--muted); text-decoration: line-through; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
