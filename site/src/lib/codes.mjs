@@ -161,3 +161,22 @@ export function archiveDeathDate(c) {
   if (Number.isFinite(seen) && Math.abs(x - seen) < 2 * 3600e3) return null;
   return c.expiredAt;
 }
+
+/** Arsip kode untuk halaman Kode Redeem, dimuat TERPISAH lewat
+ *  /cari-arsip-<lang>.json — bukan diembed di HTML. Dulu diembed (±290 KB)
+ *  dan halaman nyaris tembus batas lunak HTML Bing 1 MB (0,96 MB, Des 2026),
+ *  padahal arsip terus bertambah. Bentuk baris sama seperti dulu: n nama game,
+ *  g id game, k kode, x tanggal mati (teks sesuai bahasa, "" = tak diketahui),
+ *  s teks pencarian. */
+export async function dataArsip(lang) {
+  const { archive } = await loadCodes();
+  const id = lang === "id";
+  const fmt = (iso) =>
+    new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
+  const icons = Object.fromEntries([...new Set(archive.map((c) => c.game).filter(Boolean))].map((g) => [g, iconUrl(g)]));
+  const rows = archive.map((c) => {
+    const d = archiveDeathDate(c);
+    return { n: c.name, g: c.game ?? "", k: c.code ?? "", x: d ? fmt(d) : "", s: c.search };
+  });
+  return { icons, rows };
+}

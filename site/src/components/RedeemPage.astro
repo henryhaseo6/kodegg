@@ -12,8 +12,7 @@ import CodeRow from "./CodeRow.astro";
 import CountdownScript from "./CountdownScript.astro";
 import { t } from "../lib/i18n.mjs";
 import { langPaths, robloxHome } from "../lib/routes.mjs";
-import { iconUrl } from "../../../worker/src/games.mjs";
-import { archiveDeathDate } from "../lib/codes.mjs";
+import { CARI_V } from "../lib/cariIndeks.mjs";
 import { aliasGame } from "../lib/cari.mjs";
 
 const { lang, data } = Astro.props;
@@ -21,8 +20,6 @@ const tr = t(lang);
 const id = lang === "id";
 
 const fmtNum = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
-const fmtDate = (iso) =>
-  new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
 const PAGE = 20; // baris per halaman
 const ARCH_PAGE = 20; // baris arsip per halaman
 
@@ -44,19 +41,10 @@ const nSoon = data.active.filter((c) => {
 }).length;
 const nRegion = data.active.filter((c) => c.regions?.length).length;
 
-// Arsip: tanggal mati hanya ditampilkan bila kita benar-benar menyaksikannya.
-// Kode yang SUDAH mati saat pertama kali kami lihat (mis. impor riwayat dari
-// sumber tanpa tanggal kedaluwarsa) → tanggalnya = waktu impor, bukan tanggal
-// mati → tampil "tak diketahui", jangan mengarang.
-const deathDate = (c) => {
-  const d = archiveDeathDate(c);
-  return d ? fmtDate(d) : "";
-};
-const archIcons = Object.fromEntries([...new Set(data.archive.map((c) => c.game).filter(Boolean))].map((g) => [g, iconUrl(g)]));
-const archJson = JSON.stringify({
-  icons: archIcons,
-  rows: data.archive.map((c) => ({ n: c.name, g: c.game ?? "", k: c.code ?? "", x: deathDate(c), s: c.search })),
-});
+// Arsip: datanya di /cari-arsip-<lang>.json (lib/codes.mjs dataArsip), dimuat
+// client-side saat bagian arsip mendekati layar atau saat pengunjung mencari.
+// Tidak diembed lagi: ±290 KB itu membuat HTML nyaris tembus 1 MB (batas Bing).
+const archSrc = `/cari-arsip-${lang}.json?v=${CARI_V}`;
 
 // Game mobile untuk pencocok nama (singkatan "mlbb", salah ketik "genshn") —
 // lihat lib/cari.mjs. Dicocokkan di browser lewat window.kgCari (CariCepat).
@@ -88,6 +76,9 @@ const L = {
   keys: id ? "j / k pindah baris · c salin · enter buka game · / cari" : "j / k move · c copy · enter open game · / search",
   archDead: id ? "mati" : "died",
   archUnknown: id ? "tgl mati tak diketahui" : "death date unknown",
+  archLoading: id ? "Memuat arsip…" : "Loading archive…",
+  archErr: id ? "Arsip gagal dimuat." : "Couldn't load the archive.",
+  archRetry: id ? "Coba lagi" : "Try again",
 };
 ---
 
@@ -196,10 +187,10 @@ const L = {
             </div>
           ) : (
             <>
-              {/* WINDOWING: data arsip diembed sebagai JSON; baris halaman aktif
-                  dirender client-side → DOM ringan meski arsip ribuan. */}
-              <div data-arch-grid></div>
-              <script type="application/json" data-arch-data set:html={archJson} />
+              {/* WINDOWING: data arsip dimuat dari JSON terpisah; baris halaman
+                  aktif dirender client-side → DOM & HTML ringan meski arsip ribuan. */}
+              <p data-arch-status class="kp-empty kp-arch-st">{L.archLoading}</p>
+              <div data-arch-grid data-arch-src={archSrc}></div>
               <div data-arch-empty class="kp-empty" style="display:none;">{tr("arch.noMatch")}</div>
               <nav data-arch-pager class="kp-pager" aria-label="Pagination"></nav>
             </>
@@ -621,6 +612,10 @@ const L = {
     color: var(--muted);
     font-size: 13px;
     padding: 34px 20px;
+  }
+  .kp-arch-st .kp-btn {
+    margin-left: 8px;
+    vertical-align: middle;
   }
   .kp-arch {
     border-top: 1px solid var(--line);
@@ -1190,10 +1185,47 @@ const L = {
 
     // ---------- Arsip (windowing) ----------
     const archGrid = $("[data-arch-grid]"), archEmpty = $("[data-arch-empty]"), archPager = $("[data-arch-pager]");
+    const archStatus = $("[data-arch-status]");
     let arch = { icons: {}, rows: [] };
-    try { arch = JSON.parse($("[data-arch-data]")?.textContent || "{}"); } catch {}
+    // 0 belum dimuat · 1 sedang dimuat · 2 siap · -1 gagal
+    let archMuat = 0;
+    function muatArsip() {
+      if (!archGrid || archMuat === 1 || archMuat === 2) return;
+      archMuat = 1;
+      applyArchive();
+      fetch(archGrid.dataset.archSrc)
+        .then((r) => {
+          if (!r.ok) throw new Error(String(r.status));
+          return r.json();
+        })
+        .then((d) => {
+          arch = d && Array.isArray(d.rows) ? d : { icons: {}, rows: [] };
+          archMuat = 2;
+          apply(); // pencarian longgar/ketat ikut mempertimbangkan arsip
+        })
+        .catch(() => {
+          archMuat = -1;
+          applyArchive();
+        });
+    }
+    archStatus?.addEventListener("click", (e) => {
+      if (e.target.closest("[data-arch-retry]")) { archMuat = 0; muatArsip(); }
+    });
     function applyArchive() {
       if (!archGrid) return;
+      if (archMuat !== 2) {
+        archGrid.innerHTML = "";
+        if (archEmpty) archEmpty.style.display = "none";
+        if (archPager) archPager.innerHTML = "";
+        if (archStatus) {
+          archStatus.hidden = false;
+          archStatus.innerHTML = archMuat === -1
+            ? `${escH(L.archErr)} <button type="button" class="kp-btn" data-arch-retry>${escH(L.archRetry)}</button>`
+            : escH(L.archLoading);
+        }
+        return;
+      }
+      if (archStatus) archStatus.hidden = true;
       const sa = saringArsip;
       const shown = (arch.rows || []).filter((c) => (state.game === "all" || c.g === state.game) && (!sa || sa(c, c.s, c.g)));
       const total = Math.max(1, Math.ceil(shown.length / ARCH_PAGE));
@@ -1215,7 +1247,27 @@ const L = {
     }
 
     // ---------- Event ----------
-    searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; state.archPage = 1; apply(); syncUrl(); });
+    searchEl?.addEventListener("input", (e) => {
+      state.q = e.target.value;
+      state.page = 1;
+      state.archPage = 1;
+      if (state.q.trim()) muatArsip();
+      apply();
+      syncUrl();
+    });
+
+    // Arsip dimuat saat bagiannya mendekati layar (atau langsung bila ada ?q=
+    // / #arsip). Tanpa IntersectionObserver: langsung dimuat.
+    const archSec = $("#arsip");
+    if (archGrid && archSec) {
+      if (state.q.trim() || location.hash === "#arsip" || !("IntersectionObserver" in window)) muatArsip();
+      else {
+        const io = new IntersectionObserver((es) => {
+          if (es.some((x) => x.isIntersecting)) { io.disconnect(); muatArsip(); }
+        }, { rootMargin: "800px 0px" });
+        io.observe(archSec);
+      }
+    }
     gameEl?.addEventListener("change", (e) => setGame(e.target.value));
     sortEl?.addEventListener("change", (e) => { state.sort = e.target.value; state.page = 1; apply(); });
     for (const b of modeBtns) b.addEventListener("click", () => setMode(state.mode === b.dataset.mode && b.dataset.mode !== "all" ? "all" : b.dataset.mode));
