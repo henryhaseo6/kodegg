@@ -26359,7 +26359,7 @@
   "luckybox": {
    "tulis": "LuckyBox",
    "pertama": 1785996161549,
-   "terakhir": "2026-10-12",
+   "terakhir": "2026-12-14",
    "n": 1,
    "awal": true
   },
@@ -26633,6 +26633,11 @@
   "loadsamone": {
    "tulis": "LOADSAMONE",
    "pertama": 1796900807040,
+   "terakhir": "2026-12-14"
+  },
+  "anniversary": {
+   "tulis": "Anniversary",
+   "pertama": 1797213966117,
    "terakhir": "2026-12-14"
   }
  },
