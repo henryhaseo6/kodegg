@@ -1,6 +1,10 @@
 ---
 // Hub Roblox: /{lang}/roblox — daftar semua game Roblox. Search + filter genre +
 // sort + pagination (client-side), siap skala ke ribuan game (Fase 3 auto-expand).
+// HTML hanya memuat HALAMAN PERTAMA tabel + indeks tautan A–Z semua game (supaya
+// tiap halaman game tetap bisa dirayapi). Data tabel lengkap dimuat dari
+// /cari-roblox.json — dulu 1.271 baris diembed dan hub sudah 0,87 MB (batas
+// lunak HTML Bing 1 MB), padahal game terus bertambah ±190/bulan.
 import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
@@ -9,7 +13,8 @@ import RobloxNav from "../../../components/RobloxNav.astro";
 import CopyScript from "../../../components/CopyScript.astro";
 import "../../../styles/roblox.css";
 import { LANGS } from "../../../lib/i18n.mjs";
-import { loadRobloxCatalog, loadRobloxHome, loadRobloxThisWeek, loadRobloxPromo, loadRobloxGenreHubs } from "../../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxHome, loadRobloxThisWeek, loadRobloxPromo, loadRobloxGenreHubs, robloxIconUrl } from "../../../lib/roblox.mjs";
+import { CARI_V } from "../../../lib/cariIndeks.mjs";
 import { RGENRE_LABEL as RGENRE, RGENRE_ORDER as GORDER, genreHubPath } from "../../../lib/robloxGenres.mjs";
 import { robloxHomePaths } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
@@ -32,6 +37,20 @@ const my = monthYear(lang);
 // di-cache oleh read(), jadi tak menambah I/O.
 const mingguIni = await loadRobloxThisWeek(7);
 const PAGE = 30; // baris tabel per halaman
+// Halaman pertama = urutan katalog (default "kode terbaru"); skrip memakai urutan
+// yang sama dari /cari-roblox.json, jadi tak ada lompatan saat data masuk.
+const halaman1 = games.slice(0, PAGE);
+const SRC = `/cari-roblox.json?v=${CARI_V}`;
+const ICO = robloxIconUrl("{}"); // "/assets/roblox/{}.png" — pola ikon untuk skrip
+const az = [...games].sort((a, b) => a.name.localeCompare(b.name));
+const L = {
+  playing: id ? "sedang main" : "playing now",
+  codes: id ? "kode" : "codes",
+  archive: id ? "arsip" : "archive",
+  ver: id ? "Kode dikonfirmasi situs editorial" : "Codes confirmed by an editorial site",
+  err: id ? "Daftar lengkap gagal dimuat." : "Couldn't load the full list.",
+  retry: id ? "Coba lagi" : "Try again",
+};
 const promo = await loadRobloxPromo();
 const latest = home.top.slice(0, 8); // kode Roblox terbaru (maks 2 per game)
 
@@ -117,31 +136,22 @@ function fmtPlayers(n) {
         )}
         <div class="rb-head" aria-hidden="true"><span>#</span><span>GAME</span><span title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}>{id ? "PEMAIN" : "PLAYERS"}</span><span>GENRE</span><span>{id ? "KODE" : "CODES"}</span><span>✓</span></div>
         <div data-grid>
-          {games.map((g) => (
-            <a
-              href={`/${lang}/roblox/${g.slug}/`}
-              class="rb-row"
-              data-game-card
-              data-name={g.name}
-              data-genre={g.genres.join(" ")}
-              data-active={g.activeCount}
-              data-newest={g.newestMs}
-              data-players={g.players}
-            >
-              <span class="rb-rank" data-rank></span>
+          {halaman1.map((g, i) => (
+            <a href={`/${lang}/roblox/${g.slug}/`} class="rb-row">
+              <span class="rb-rank">{String(i + 1).padStart(2, "0")}</span>
               <span class="rb-g">
                 <span class="rb-ic"><img src={g.icon} alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
                 <span class="rb-name">{g.name}</span>
               </span>
-              <span class="rb-pl"><i aria-hidden="true"></i><b>{fmtPlayers(g.players || 0)}</b> <span class="rb-pl-lb">{id ? "sedang main" : "playing now"}</span></span>
+              <span class="rb-pl"><i aria-hidden="true"></i><b>{fmtPlayers(g.players || 0)}</b> <span class="rb-pl-lb">{L.playing}</span></span>
               <span class="rb-gen">{g.genres.slice(0, 2).map((k) => RGENRE[k] ?? k).join(" · ")}</span>
-              <span class:list={["rb-n", { zero: !g.activeCount }]}>{g.activeCount > 0 ? `${g.activeCount} ${id ? "kode" : "codes"}` : (id ? "arsip" : "archive")}</span>
-              <span class="rb-ver" title={g.verified ? (id ? "Kode dikonfirmasi situs editorial" : "Codes confirmed by an editorial site") : undefined}>{g.verified ? "✓" : ""}</span>
+              <span class:list={["rb-n", { zero: !g.activeCount }]}>{g.activeCount > 0 ? `${g.activeCount} ${L.codes}` : L.archive}</span>
+              <span class="rb-ver" title={g.verified ? L.ver : undefined}>{g.verified ? "✓" : ""}</span>
             </a>
           ))}
         </div>
-        {/* Satu penanganan ikon rusak untuk semua kartu, bukan onerror di tiap
-            <img> (1.271 kali, ±45 byte masing-masing) — hub ini mepet batas 1 MB. */}
+        {/* Satu penanganan ikon rusak untuk semua baris (termasuk yang dirender
+            skrip dari /cari-roblox.json), bukan onerror di tiap <img>. */}
         <script is:inline>
           document.addEventListener("error", (e) => {
             const t = e.target;
@@ -151,6 +161,12 @@ function fmtPlayers(n) {
         <p data-empty class="rb-empty" style="display:none;">{id ? "Game tidak ditemukan." : "No games found."}</p>
         <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
         <AdSlot kind="inline" lang={lang} />
+        {/* Indeks A–Z: tautan biasa ke SEMUA halaman game (±75 byte/game, bukan
+            ±650 byte baris tabel) — jalur rayap mesin pencari tetap utuh. */}
+        <details class="rb-az">
+          <summary>{id ? "Semua game Roblox A–Z" : "All Roblox games A–Z"} · {new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(az.length)}</summary>
+          <div class="rb-az-l">{az.map((g) => <a href={`/${lang}/roblox/${g.slug}/`}>{g.name}</a>)}</div>
+        </details>
       </section>
 
       <aside class="rb-side">
@@ -204,11 +220,10 @@ function fmtPlayers(n) {
   </main>
   <Footer lang={lang} updatedAt={home.updatedAt} />
   <CopyScript />
-  <script is:inline define:vars={{ PAGE }}>
+  <script is:inline define:vars={{ PAGE, SRC, ICO, LANG: lang, L, RGENRE }}>
     (function () {
       const grid = document.querySelector("[data-grid]");
       if (!grid) return;
-      const cards = Array.from(grid.querySelectorAll("[data-game-card]"));
       const searchEl = document.querySelector("[data-search]");
       const sortBtns = Array.from(document.querySelectorAll("[data-sort-btn]"));
       const chips = Array.from(document.querySelectorAll(".gg-rchip"));
@@ -216,6 +231,32 @@ function fmtPlayers(n) {
       const emptyEl = document.querySelector("[data-empty]");
       const pager = document.querySelector("[data-pager]");
       const state = { q: "", genre: "all", sort: sortBtns[0]?.dataset.sortBtn || "newest", page: 1 };
+      const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+      // Data tabel lengkap (/cari-roblox.json). Sebelum masuk, halaman pertama
+      // hasil render server yang tampil; urutannya sama dengan default di sini.
+      let games = null;
+      let gagal = false;
+      function fmtPlayers(n) {
+        if (n >= 1e6) {
+          const m = (n / 1e6).toFixed(1);
+          return (m.endsWith(".0") ? m.slice(0, -2) : m) + "M";
+        }
+        if (n >= 1e3) return Math.round(n / 1e3) + "K";
+        return String(n);
+      }
+      // HARUS sama dengan markup baris di template Astro di atas.
+      function rowHtml(g, i) {
+        const gen = g.gen ? g.gen.split(" ").slice(0, 2).map((k) => RGENRE[k] ?? k).join(" · ") : "";
+        return (
+          `<a href="/${LANG}/roblox/${esc(g.s)}/" class="rb-row">` +
+          `<span class="rb-rank">${String(i + 1).padStart(2, "0")}</span>` +
+          `<span class="rb-g"><span class="rb-ic"><img src="${esc(g.ic)}" alt="" width="30" height="30" loading="lazy" decoding="async"></span><span class="rb-name">${esc(g.n)}</span></span>` +
+          `<span class="rb-pl"><i aria-hidden="true"></i><b>${fmtPlayers(g.p || 0)}</b> <span class="rb-pl-lb">${esc(L.playing)}</span></span>` +
+          `<span class="rb-gen">${esc(gen)}</span>` +
+          `<span class="rb-n${g.a ? "" : " zero"}">${g.a > 0 ? `${g.a} ${esc(L.codes)}` : esc(L.archive)}</span>` +
+          `<span class="rb-ver"${g.v ? ` title="${esc(L.ver)}"` : ""}>${g.v ? "✓" : ""}</span></a>`
+        );
+      }
       // Kata kunci dicocokkan mesin Cari Cepat (lib/cari.mjs lewat window.kgCari):
       // tanda baca, singkatan ("gag", "bf"), salah ketik ("blox frutis"). Hasil
       // diurut tingkat kecocokan dulu, baru urutan pilihan. Tanpa kgCari
@@ -224,24 +265,24 @@ function fmtPlayers(n) {
         const qs = state.q.trim().toLowerCase();
         const K = window.kgCari;
         let skor = null;
-        let shown = cards.filter((c) => state.genre === "all" || (c.dataset.genre || "").split(" ").includes(state.genre));
+        let shown = games.filter((g) => state.genre === "all" || g.gen.split(" ").includes(state.genre));
         if (qs && K) {
           const hits = K.saringGame(
-            shown.map((c) => (c._kg ??= Object.assign(K.siapkanGame({ n: c.dataset.name, c: Number(c.dataset.active) || 0, p: Number(c.dataset.players) || 0 }), { el: c }))),
+            shown.map((g) => (g._kg ??= Object.assign(K.siapkanGame({ n: g.n, c: g.a, p: g.p }), { el: g }))),
             K.kueri(state.q),
           );
           skor = new Map(hits.map((h) => [h.g.el, h.s]));
           shown = hits.map((h) => h.g.el);
-        } else if (qs) shown = shown.filter((c) => (c.dataset.name || "").toLowerCase().includes(qs));
+        } else if (qs) shown = shown.filter((g) => g.n.toLowerCase().includes(qs));
         shown.sort((a, b) => {
           if (skor) {
             const d = skor.get(b) - skor.get(a);
             if (d) return d;
           }
-          if (state.sort === "az") return a.dataset.name.localeCompare(b.dataset.name);
-          if (state.sort === "active") return Number(b.dataset.active) - Number(a.dataset.active);
-          if (state.sort === "popular") return Number(b.dataset.players) - Number(a.dataset.players);
-          return Number(b.dataset.newest) - Number(a.dataset.newest); // default: kode terbaru dulu
+          if (state.sort === "az") return a.n.localeCompare(b.n);
+          if (state.sort === "active") return b.a - a.a;
+          if (state.sort === "popular") return b.p - a.p;
+          return b.t - a.t; // default: kode terbaru dulu
         });
         return shown;
       }
@@ -253,18 +294,14 @@ function fmtPlayers(n) {
         return out;
       }
       function apply() {
+        if (!games) return; // belum masuk: halaman pertama dari server tetap tampil
         const shown = filteredSorted();
         const total = Math.max(1, Math.ceil(shown.length / PAGE));
         if (state.page > total) state.page = total;
         const start = (state.page - 1) * PAGE;
-        const vis = new Set(shown.slice(start, start + PAGE));
-        for (const c of cards) c.style.display = "none";
-        shown.forEach((c, i) => {
-          if (vis.has(c)) { c.style.display = ""; const r = c.querySelector("[data-rank]"); if (r) r.textContent = String(i + 1).padStart(2, "0"); }
-          grid.appendChild(c);
-        });
+        grid.innerHTML = shown.slice(start, start + PAGE).map((g, i) => rowHtml(g, start + i)).join("");
         if (countEl) countEl.textContent = String(shown.length);
-        if (emptyEl) emptyEl.style.display = shown.length ? "none" : "block";
+        if (emptyEl) { emptyEl.textContent = emptyEl.dataset.teks || emptyEl.textContent; emptyEl.style.display = shown.length ? "none" : "block"; }
         pager.innerHTML = "";
         if (total <= 1) return;
         const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
@@ -282,6 +319,34 @@ function fmtPlayers(n) {
         }
         b("›", state.page + 1, false, state.page === total);
       }
+      // Pencocok dipasang skrip modul (jalan sebelum DOMContentLoaded) — tunggu
+      // bila ada ?q= dan halaman masih di-parse.
+      function applySiap() {
+        if (window.kgCari || !state.q.trim() || document.readyState !== "loading") apply();
+        else document.addEventListener("DOMContentLoaded", apply, { once: true });
+      }
+      function muat() {
+        gagal = false;
+        fetch(SRC)
+          .then((r) => {
+            if (!r.ok) throw new Error(String(r.status));
+            return r.json();
+          })
+          .then((d) => {
+            games = (d.g || []).map(([s, id, n, gen, a, t, p, v]) => ({ s, ic: ICO.replace("{}", id || s), n, gen, a, t, p, v }));
+            applySiap();
+          })
+          .catch(() => {
+            gagal = true;
+            if (!emptyEl) return;
+            emptyEl.dataset.teks ??= emptyEl.textContent;
+            emptyEl.innerHTML = `${esc(L.err)} <button type="button" class="kp-chip" data-muat-ulang>${esc(L.retry)}</button>`;
+            emptyEl.style.display = "block";
+          });
+      }
+      emptyEl?.addEventListener("click", (e) => {
+        if (gagal && e.target.closest("[data-muat-ulang]")) { emptyEl.style.display = "none"; muat(); }
+      });
       searchEl?.addEventListener("input", (e) => { state.q = e.target.value; state.page = 1; apply(); });
       // Deep-link ?q= (mis. dari tautan "cari di Roblox").
       const wantQ = new URLSearchParams(location.search).get("q");
@@ -296,9 +361,7 @@ function fmtPlayers(n) {
         for (const x of chips) { x.classList.toggle("on", x === chip); x.setAttribute("aria-pressed", String(x === chip)); }
         apply();
       });
-      // Pencocok dipasang skrip modul (jalan setelah parse) — tunggu bila ada ?q=.
-      if (window.kgCari || !state.q.trim()) apply();
-      else document.addEventListener("DOMContentLoaded", apply, { once: true });
+      muat();
     })();
   </script>
 </Base>

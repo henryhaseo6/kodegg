@@ -45,6 +45,18 @@
 .rb-n.zero { color: var(--faint); font-weight: 400; }
 .rb-ver { font-size: 12px; color: var(--ok); text-align: center; }
 .rb-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
+.rb-empty .kp-chip { margin-left: 8px; vertical-align: middle; }
+/* Indeks A–Z semua game di hub (tautan biasa, dilipat) */
+.rb-az { border-top: 1px solid var(--line); }
+.rb-az summary { cursor: pointer; padding: 14px 20px; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); text-transform: uppercase; }
+.rb-az summary:hover, .rb-az[open] summary { color: var(--rbx); }
+.rb-az summary::-webkit-details-marker { display: none; }
+.rb-az summary { list-style: none; }
+.rb-az summary::after { content: " +"; }
+.rb-az[open] summary::after { content: " −"; }
+.rb-az-l { columns: 3 200px; column-gap: 20px; padding: 0 20px 18px; }
+.rb-az-l a { display: block; font-family: "Satoshi", system-ui, sans-serif; font-size: 12.5px; line-height: 1.9; color: var(--muted); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rb-az-l a:hover { color: var(--rbx); }
 .rb .kp-pager button.on { background: var(--rbx); border-color: var(--rbx); color: #0b0716; }
 .rb-blk { display: flex; flex-direction: column; gap: 8px; padding: 16px 20px; border-bottom: 1px solid var(--line); }
 .rb-lbl { font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); text-transform: uppercase; }
@@ -101,7 +113,7 @@
   .rb-side { position: static; max-height: none; }
 }
 @media (max-width: 760px) {
-  .rb-nav, .rb-top, .rb-ctl, .rb-sh, .rb-blk, .rb-grp-h, .rb-faq h2, .rb-faq summary, .rb-faq p { padding-left: 14px; padding-right: 14px; }
+  .rb-nav, .rb-top, .rb-ctl, .rb-sh, .rb-blk, .rb-grp-h, .rb-faq h2, .rb-faq summary, .rb-faq p, .rb-az summary, .rb-az-l { padding-left: 14px; padding-right: 14px; }
   .rb-head { display: none; }
   .rb-row { grid-template-columns: 26px minmax(0, 1fr) auto; grid-template-areas: "r g n" "r m m"; gap: 2px 10px; padding: 10px 14px; }
   .rb-rank { grid-area: r; }
