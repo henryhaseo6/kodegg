@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:03:40.457Z",
+  "updatedAt": "2026-12-14T19:03:49.901Z",
   "counts": {
     "active": 81,
     "archived": 200
@@ -22,22 +22,6 @@
       "publishedAt": "2026-12-14T04:10:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
-        "id": "Radio Pengembang | Tukar Karakter Pilihan Gratis dan Preview Pembaruan Gameplay"
-      },
-      "excerpt": {
-        "en": "A brand-new volume of the Developer Radio is here~ Come check out all the latest updates!",
-        "id": "Volume baru Radio Pengembang telah hadir~ Ayo lihat ada informasi baru apa saja!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
-      "url": "https://www.hoyolab.com/article/47788144",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-14T04:00:06.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -50,6 +34,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/4f48649c74c91ff713530e24eb73a171_6006065001460736737.jpg",
       "url": "https://www.hoyolab.com/article/47788145",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
+        "id": "Radio Pengembang | Tukar Karakter Pilihan Gratis dan Preview Pembaruan Gameplay"
+      },
+      "excerpt": {
+        "en": "A brand-new volume of the Developer Radio is here~ Come check out all the latest updates!",
+        "id": "Volume baru Radio Pengembang telah hadir~ Ayo lihat ada informasi baru apa saja!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
+      "url": "https://www.hoyolab.com/article/47788144",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-14T04:00:06.000Z"
     },
