@@ -1,7 +1,7 @@
 // Kabari Bing dkk. lewat IndexNow — lihat src/indexnow.mjs.
 //
 //   node worker/indexnow.mjs           URL yang berubah karena kode baru (run terakhir)
-//   node worker/indexnow.mjs --semua   semua URL di sitemap live (sekali, saat pemasangan)
+//   node worker/indexnow.mjs --semua   semua URL di sitemap live (indeks diikuti ke anaknya)
 //   tambah --uji                       cuma tampilkan, tidak mengirim
 //
 // Dipanggil push-notify.yml SETELAH deploy live (halaman sudah berisi kode
@@ -10,7 +10,7 @@ import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { GAME_SLUG } from "./src/games.mjs";
-import { urlBerubah, urlSitemap, kirim, SITUS } from "./src/indexnow.mjs";
+import { urlBerubah, urlSitemapSemua, kirim, SITUS } from "./src/indexnow.mjs";
 
 const DATA = resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const BASI_MS = 90 * 60e3; // push-notify jalan ±1–20 mnt setelah update-codes (menunggu deploy)
@@ -26,9 +26,12 @@ const baca = async (f, def) => {
 async function main() {
   let urls;
   if (arg.has("--semua")) {
-    const r = await fetch(`${SITUS}/sitemap.xml`);
-    if (!r.ok) throw new Error(`sitemap ${r.status}`);
-    urls = urlSitemap(await r.text());
+    // /sitemap.xml adalah indeks (sejak Des 2026) → diikuti ke sitemap anaknya.
+    urls = await urlSitemapSemua(`${SITUS}/sitemap.xml`, async (u) => {
+      const r = await fetch(u);
+      if (!r.ok) throw new Error(`sitemap ${r.status} (${u})`);
+      return r.text();
+    });
   } else {
     const m = await baca("new-codes.json", {});
     const rb = await baca("new-roblox-codes.json", {});

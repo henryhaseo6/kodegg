@@ -1,0 +1,137 @@
+// Isi sitemap, dikelompokkan per JENIS halaman. Dipakai /sitemap.xml (indeks)
+// dan /sitemap-<jenis>.xml (anak). Dipecah Des 2026 supaya laporan Sitemaps di
+// Google Search Console / Bing Webmaster menampilkan jumlah halaman terindeks
+// PER JENIS (Roblox EN vs ID, game mobile, hub genre, halaman lain) tanpa
+// membedah manual — 14 Des 2026 baru 418 dari 2.476 halaman Roblox terindeks.
+//
+// lastmod PER-HALAMAN dari data aslinya (bukan waktu build seragam) supaya
+// sinyal kesegaran "update tiap jam" jujur:
+//   - halaman GAME (mobile & Roblox): kapan kode terakhir masuk/rilis DI GAME
+//     ITU SENDIRI — bukan stempel global, lihat catatan di dalam isiSitemap();
+//   - daftar kode pakai codes.updatedAt, berita feed.updatedAt, katalog
+//     catalog.updatedAt, halaman statis tanggal build.
+import { LANGS } from "./i18n.mjs";
+import { loadCatalog } from "./catalog.mjs";
+import { loadCodes } from "./codes.mjs";
+import { loadFeed } from "./feed.mjs";
+import { loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "./roblox.mjs";
+import { HUB_PER_PAGE, genreHubPath } from "./robloxGenres.mjs";
+import { PAGE_KEYS, langPaths } from "./routes.mjs";
+
+export const SITE = "https://kodegg.com";
+// URL kanonik = ber-trailing-slash (CF Pages menyajikan versi ber-slash sbg 200).
+const ws = (p) => (p.endsWith("/") ? p : `${p}/`);
+const day = (iso) => (iso ? new Date(iso) : new Date()).toISOString().slice(0, 10);
+
+/** Jenis sitemap anak, urut tampil di indeks. `lang` = hanya <loc> bahasa itu. */
+export const JENIS = [
+  { key: "halaman", grup: "halaman" },
+  { key: "game", grup: "game" },
+  { key: "roblox-en", grup: "roblox", lang: "en" },
+  { key: "roblox-id", grup: "roblox", lang: "id" },
+  { key: "genre", grup: "genre" },
+];
+
+/** { halaman, game, roblox, genre }: tiap entri = { paths:{id,en}, lastmod }. */
+export async function isiSitemap() {
+  const [catalog, codes, feed, robloxGames, robloxHome] = await Promise.all([
+    loadCatalog(),
+    loadCodes(),
+    loadFeed("id"),
+    loadRobloxCatalog(),
+    loadRobloxHome(0),
+  ]);
+  const gameEntries = catalog.games.filter((g) => g.hasCodes); // { id, slug, ... }
+
+  const build = day();
+  const codesMod = day(codes.updatedAt);
+  // lastmod PER-GAME, bukan satu stempel global. Sebelumnya SEMUA halaman game
+  // memakai `codes.updatedAt`/`roblox.updatedAt`, jadi ratusan halaman mengaku
+  // "berubah hari ini" tiap hari padahal isinya tak berubah berminggu-minggu
+  // (terukur 2 Agu 2026: 180 dari 350 game Roblox terakhir berubah 8-30 hari
+  // lalu, tapi semuanya diklaim segar). Google memakai <lastmod> hanya SELAMA
+  // ia terbukti jujur — begitu ia merayapi halaman "segar" yang ternyata sama
+  // saja, sinyalnya diabaikan untuk seluruh situs.
+  const NOW = Date.now();
+  const hariDari = (ms, cadangan) => (ms > 0 ? day(new Date(Math.min(ms, NOW)).toISOString()) : cadangan);
+  // Mobile: kapan kode terakhir MASUK/rilis per game (item sudah ter-shape).
+  const mobileUbah = {};
+  for (const c of codes.active ?? []) {
+    const ms = Math.max(c.firstSeenMs ?? 0, c.rankMs ?? 0);
+    if (ms > (mobileUbah[c.game] ?? 0)) mobileUbah[c.game] = ms;
+  }
+  const catMod = day(catalog.updatedAt);
+  const newsMod = day(feed.updatedAt);
+  const lmFor = (key) => (key === "codes" ? codesMod : key === "discover" ? catMod : key === "news" || key === "calendar" ? newsMod : build);
+
+  // Tiap entri = { paths:{id,en}, lastmod } agar loc + hreflang alternate benar.
+  const halaman = [{ paths: langPaths("home"), lastmod: codesMod }];
+  const game = [];
+  const roblox = [];
+  const genre = [];
+  // "saved"/favorit di-noindex (isinya localStorage) → tak dimasukkan.
+  for (const key of PAGE_KEYS) if (key !== "saved") halaman.push({ paths: langPaths(key), lastmod: lmFor(key) });
+  for (const g of gameEntries) game.push({ paths: { id: `/id/game/${g.slug}`, en: `/en/game/${g.slug}` }, lastmod: hariDari(mobileUbah[g.id] ?? 0, codesMod) });
+
+  // Vertikal Roblox: hub + per-game (lastmod = kesegaran data Roblox).
+  const robloxMod = day(robloxHome.updatedAt);
+  halaman.push({ paths: { id: "/id/roblox", en: "/en/roblox" }, lastmod: robloxMod });
+  halaman.push({ paths: { id: "/id/roblox/promo-codes", en: "/en/roblox/promo-codes" }, lastmod: robloxMod });
+  // Halaman agregat "kode minggu ini". WAJIB ada di sitemap: seluruh alasan
+  // halaman itu dibuat adalah menyasar kueri generik ("roblox game codes this
+  // week", 135rb/bln), dan halaman SEO yang tak terdaftar praktis tak ada.
+  halaman.push({ paths: { id: "/id/roblox/codes-this-week", en: "/en/roblox/codes-this-week" }, lastmod: robloxMod });
+  // Halaman game ber-noindex (game hilang / kode terakhir mati > 30 hari, lihat
+  // robloxIndexable) tak dimasukkan: sitemap = daftar halaman yang MINTA diindeks.
+  for (const g of robloxGames.filter((x) => x.indexable))
+    roblox.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(g.lastChangeMs ?? 0, robloxMod) });
+  // Hub per genre (+ halaman lanjutannya): pintu masuk crawl ke halaman game.
+  for (const h of await loadRobloxGenreHubs()) {
+    const lastmod = hariDari(Math.max(...h.games.map((x) => x.lastChangeMs ?? 0)), robloxMod);
+    for (let n = 1; n <= Math.ceil(h.games.length / HUB_PER_PAGE); n++)
+      genre.push({ paths: { id: genreHubPath("id", h.slug, n), en: genreHubPath("en", h.slug, n) }, lastmod });
+  }
+
+  return { halaman, game, roblox, genre };
+}
+
+/** <url> untuk satu entri; `langs` = bahasa yang dijadikan <loc>. */
+function urlXml(e, langs) {
+  return langs.map(
+    (lang) =>
+      `  <url>\n` +
+      `    <loc>${SITE}${ws(e.paths[lang])}</loc>\n` +
+      `    <lastmod>${e.lastmod}</lastmod>\n` +
+      `    <xhtml:link rel="alternate" hreflang="id" href="${SITE}${ws(e.paths.id)}"/>\n` +
+      `    <xhtml:link rel="alternate" hreflang="en" href="${SITE}${ws(e.paths.en)}"/>\n` +
+      // x-default = versi Inggris, sama dengan <link hreflang="x-default"> di Base.astro.
+      `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${ws(e.paths.en)}"/>\n` +
+      `  </url>`,
+  );
+}
+
+/** XML sitemap anak untuk satu jenis (lihat JENIS). */
+export function sitemapAnak(jenis, isi) {
+  const entri = isi[jenis.grup] ?? [];
+  const langs = jenis.lang ? [jenis.lang] : LANGS;
+  return (
+    `<?xml version="1.0" encoding="UTF-8"?>\n` +
+    `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n` +
+    entri.flatMap((e) => urlXml(e, langs)).join("\n") +
+    `\n</urlset>\n`
+  );
+}
+
+/** XML indeks sitemap: satu <sitemap> per jenis, lastmod = terbaru di dalamnya. */
+export function sitemapIndeks(isi) {
+  const baris = JENIS.map((j) => {
+    const lm = (isi[j.grup] ?? []).reduce((m, e) => (e.lastmod > m ? e.lastmod : m), "");
+    return `  <sitemap>\n    <loc>${SITE}/sitemap-${j.key}.xml</loc>\n` + (lm ? `    <lastmod>${lm}</lastmod>\n` : "") + `  </sitemap>`;
+  });
+  return (
+    `<?xml version="1.0" encoding="UTF-8"?>\n` +
+    `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+    baris.join("\n") +
+    `\n</sitemapindex>\n`
+  );
+}
