@@ -4,25 +4,16 @@
 // Semua game / game tertentu (checkbox) / shortcut favorit. Pilihan disimpan
 // di localStorage (utk render ulang) & dikirim ke /api/subscribe (utk filter
 // pengiriman di worker push-notify).
-import { loadCatalog } from "../lib/catalog.mjs";
-import { loadRobloxGameList } from "../lib/roblox.mjs";
+// Daftar game pemilih TIDAK ditanam di halaman: dimuat dari /cari-notif.json
+// saat panel dibuka (lihat lib/notifGames.mjs untuk alasannya).
 import { route } from "../lib/routes.mjs";
+import { CARI_V } from "../lib/cariIndeks.mjs";
 
 const VAPID = import.meta.env.PUBLIC_VAPID_KEY || "";
 const { lang } = Astro.props;
 const id = lang === "id";
 
-// Picker gabungan: game mobile + game Roblox (r:1). id = kunci filter push-notify.
-let games = [];
-if (VAPID) {
-  const catalog = await loadCatalog();
-  const mobile = catalog.games.filter((g) => g.hasCodes).map((g) => ({ id: g.id, name: g.name, r: 0 }));
-  let roblox = [];
-  try {
-    roblox = (await loadRobloxGameList()).map((g) => ({ id: g.id, name: g.name, r: 1 }));
-  } catch {}
-  games = [...mobile, ...roblox];
-}
+const SRC = `/cari-notif.json?v=${CARI_V}`;
 
 const T = {
   on: id ? "Notifikasi: AKTIF" : "Notifications: ON",
@@ -44,6 +35,8 @@ const T = {
   none: id ? "Pilih minimal satu game." : "Pick at least one game.",
   search: id ? "Cari game…" : "Search game…",
   nores: id ? "Game tak ditemukan" : "No game found",
+  loading: id ? "Memuat daftar game…" : "Loading games…",
+  loadErr: id ? "Daftar game gagal dimuat. Tutup lalu buka lagi." : "Couldn't load the game list. Close and reopen.",
 };
 ---
 
@@ -127,7 +120,7 @@ const T = {
         </a>
       </div>
 
-      <script is:inline define:vars={{ VAPID, T, GAMES: games }}>
+      <script is:inline define:vars={{ VAPID, T, SRC }}>
         (function () {
           const root = document.querySelector("[data-notify-root]");
           if (!root) return;
@@ -145,13 +138,23 @@ const T = {
           const favsBtn = root.querySelector("[data-notify-favs]");
           let gameChecks = [];
 
-          // Bangun daftar game (mobile + Roblox) SEKALI, saat picker dibuka
-          // pertama kali (hemat: ~240 game tak dirender di tiap page-load).
-          let built = false;
+          // Daftar game (mobile + Roblox) diunduh & dibangun SEKALI, saat panel
+          // dibuka pertama kali — tidak ikut di HTML tiap halaman.
+          let built = null;
           function buildGameList() {
-            if (built) return;
-            built = true;
-            for (const g of GAMES) {
+            if (built) return built;
+            const status = document.createElement("div");
+            status.style.cssText = "padding:10px 6px; font-size:12px; color:var(--faint);";
+            status.textContent = T.loading;
+            gameList.appendChild(status);
+            built = fetch(SRC)
+              .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+              .then((j) => { status.remove(); isiDaftar((j.g || []).map(([id, name, r]) => ({ id, name, r }))); })
+              .catch(() => { status.textContent = T.loadErr; built = null; });
+            return built;
+          }
+          function isiDaftar(games) {
+            for (const g of games) {
               const label = document.createElement("label");
               label.dataset.row = g.name.toLowerCase();
               label.style.cssText = "display:flex; align-items:center; gap:9px; padding:6px; cursor:pointer; font-size:13px; color:var(--txt); border-radius:7px;";
@@ -222,8 +225,13 @@ const T = {
             root.querySelectorAll("[data-notify-type]").forEach((c) => (c.checked = (p.types || ["codes"]).includes(c.value)));
             const useAll = p.all !== false && (!p.games || p.games.length === 0);
             scopes.forEach((s) => (s.checked = useAll ? s.value === "all" : s.value === "pick"));
-            gameChecks.forEach((c) => (c.checked = (p.games || []).includes(c.value)));
+            pilihanTersimpan = p.games || [];
+            centangTersimpan();
             syncGamesBox();
+          }
+          let pilihanTersimpan = [];
+          function centangTersimpan() {
+            gameChecks.forEach((c) => (c.checked = pilihanTersimpan.includes(c.value)));
           }
 
           scopes.forEach((s) => s.addEventListener("change", syncGamesBox));
@@ -236,7 +244,12 @@ const T = {
           function setOpen(open) {
             menu.style.display = open ? "block" : "none";
             btn.setAttribute("aria-expanded", String(open));
-            if (open) { buildGameList(); loadPrefs(); applySearch(); msg.style.display = "none"; }
+            if (open) {
+              msg.style.display = "none";
+              loadPrefs();
+              const p = buildGameList();
+              if (p) p.then(() => { centangTersimpan(); applySearch(); });
+            }
           }
           btn.addEventListener("click", (e) => { e.stopPropagation(); setOpen(menu.style.display === "none"); });
           document.addEventListener("click", (e) => { if (!root.contains(e.target)) setOpen(false); });
