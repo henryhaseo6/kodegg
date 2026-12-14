@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T02:02:56.185Z",
+  "updatedAt": "2026-12-14T03:04:08.699Z",
   "counts": {
-    "active": 80,
+    "active": 81,
     "archived": 200
   },
   "articles": [
@@ -52,6 +52,22 @@
       "url": "https://www.hoyolab.com/article/47766117",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-12T04:00:06.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "New Resonance Mode Revealed | Tune Concord",
+        "id": "New Resonance Mode Revealed | Tune Concord"
+      },
+      "excerpt": {
+        "en": "Following the Version 4.0 update, a new Resonance Mode will become available for some Resonators: Tune Concord. Get a sneak peek now!",
+        "id": "Following the Version 4.0 update, a new Resonance Mode will become available for some Resonators: Tune Concord. Get a sneak peek now!"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/e4zrewpf6bdffy1bx6-1796998285178.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5900",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-11T13:44:55.000Z"
     },
     {
       "game": "wuwa",

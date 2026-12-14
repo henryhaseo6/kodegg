@@ -1289,12 +1289,6 @@
   "kode": 1,
   "nama": "RHL HOCKEY"
  },
- "smash-fun": {
-  "at": 1796583787349,
-  "place": 116607104580864,
-  "kode": 2,
-  "nama": "SMASH FUN"
- },
  "turboprop-flight-simulator": {
   "at": 1796583787349,
   "place": 78774504572259,
@@ -1994,5 +1988,9 @@
   "place": 73274756083320,
   "kode": 1,
   "nama": "STAY ALIVE"
+ },
+ "mahjong-with-friends": {
+  "at": 1797217459526,
+  "gagal": true
  }
 }
