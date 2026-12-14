@@ -1,37 +1,10 @@
 {
-  "updatedAt": "2026-12-14T15:03:13.985Z",
+  "updatedAt": "2026-12-14T16:03:31.663Z",
   "counts": {
-    "active": 63,
+    "active": 62,
     "archived": 200
   },
   "events": [
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "type": "event",
-      "typeName": "Notices",
-      "title": {
-        "en": "Version 4.7 \"Now, Lay Laughter to All Stars\" Satisfaction Survey",
-        "id": "Survei Kepuasan Versi 4.7 \"Kini, Sematkan Tawa pada Seluruh Bintang\""
-      },
-      "subtitle": {
-        "en": "Version 4.7 Satisfaction Survey",
-        "id": "Survei Kepuasan Versi 4.7"
-      },
-      "desc": {
-        "en": "Dear Trailblazers, To better understand the Trailblazers' experience in Version 4.7, Pom-Pom has prepared a Version Satisfaction Survey. You will be rewarded with credit ×30,000 if you complete the survey~ Pom-Pom will diligently collect and pass on all the Trailblazers' feedback and suggestions, so please help Pom-Pom. Survey Link Go to Survey Attention Survey responses cannot be changed after submission. Please be sure to fill out the survey accurately. Thank you, Trailblazers, for each and every one of your valuable suggestions and opinions.",
-        "id": "Dear Trailblazer, Untuk memahami pengalaman bermain Trailblazer di Versi 4.7, Pom-Pom telah menyiapkan sebuah survei kepuasan versi. Lengkapi survei ini dan dapatkan hadiah Credit ×30.000~ Pom-Pom akan mengumpulkan dan menanggapi saran dan masukan Trailblazer. Tolong bantu Pom-Pom ya, Trailblazer. Link Survei Tekan untuk Mengisi Survei Perhatian Survei tidak dapat diubah lagi setelah dikirim, harap Trailblazer mengisi dengan cermat. Terima kasih untuk saran dan masukan Trailblazer yang berharga!"
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/04/09/955bdcf044e8cc84719ddea8c9d4ea7d_3221052408527000401_transformed.png",
-      "startsAt": "2026-12-11T04:00:00.000Z",
-      "endsAt": "2026-12-14T15:59:00.000Z",
-      "postedAt": "2026-12-11T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://hsr.hoyoverse.com/en/news"
-    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -251,30 +224,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ Bonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Luna ",
-        "id": "Olah! Apa kabar, Traveler? Event Berbagi HoYoverse Top-Up Center Versi 7.2 hadir dengan hadiah tambahan! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/48ecd577401ef62370fc54ff5e32e147_625809123837115234.jpg",
-      "startsAt": "2026-11-24T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-11-24T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47546927"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "The new limited-time web event \"Long Night\" is now available",
         "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
       },
@@ -292,6 +241,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47654973"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ Bonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Luna ",
+        "id": "Olah! Apa kabar, Traveler? Event Berbagi HoYoverse Top-Up Center Versi 7.2 hadir dengan hadiah tambahan! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/48ecd577401ef62370fc54ff5e32e147_625809123837115234.jpg",
+      "startsAt": "2026-11-24T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-11-24T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47546927"
     },
     {
       "game": "gi",
