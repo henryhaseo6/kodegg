@@ -1,5 +1,42 @@
 {
-  "generatedAt": "2026-12-14T19:54:58.954Z",
-  "codes": [],
+  "generatedAt": "2026-12-14T20:22:34.951Z",
+  "codes": [
+    {
+      "game": "collect-cat-cards",
+      "gameName": "Collect Cat Cards",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/collect-cat-cards"
+      },
+      "code": "UPDATE11",
+      "reward": null,
+      "date": "2026-12-14T20:20:11.104Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-14T20:22:34.951Z",
+      "fetchedAt": "2026-12-14T20:22:34.951Z"
+    },
+    {
+      "game": "collect-cat-cards",
+      "gameName": "Collect Cat Cards",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/collect-cat-cards"
+      },
+      "code": "ICEAGE",
+      "reward": "100 Snowflakes",
+      "date": "2026-12-14T20:19:49.563Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-14T20:22:34.951Z",
+      "fetchedAt": "2026-12-14T20:22:34.951Z"
+    }
+  ],
   "bulkGames": []
 }

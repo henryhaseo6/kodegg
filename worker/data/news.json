@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:54:49.879Z",
+  "updatedAt": "2026-12-14T20:22:29.201Z",
   "counts": {
     "active": 81,
     "archived": 200
@@ -22,22 +22,6 @@
       "publishedAt": "2026-12-14T04:10:07.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 Event Wishes Notice - Phase I",
-        "id": "Pengumuman Event Permohonan Versi 7.3: Edisi 1"
-      },
-      "excerpt": {
-        "en": "Event Wish \"Darkest Night Turns to Dawn\" - Boosted Drop Rate for \"Frostcrown Revival\" Anastasya (Cryo)! Travelers, stock up on weapons and characters in the event wish to make your",
-        "id": "Permohonan \"Fajar Menyibak Malam Abadi\": Persentase Perolehan \"Frostcrown Revival\" Anastasya (Cryo) Meningkat Drastis! Dapatkan Senjata dan Karakter di Event Permohonan untuk membu"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/4f48649c74c91ff713530e24eb73a171_6006065001460736737.jpg",
-      "url": "https://www.hoyolab.com/article/47788145",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-14T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -50,6 +34,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
       "url": "https://www.hoyolab.com/article/47788144",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 Event Wishes Notice - Phase I",
+        "id": "Pengumuman Event Permohonan Versi 7.3: Edisi 1"
+      },
+      "excerpt": {
+        "en": "Event Wish \"Darkest Night Turns to Dawn\" - Boosted Drop Rate for \"Frostcrown Revival\" Anastasya (Cryo)! Travelers, stock up on weapons and characters in the event wish to make your",
+        "id": "Permohonan \"Fajar Menyibak Malam Abadi\": Persentase Perolehan \"Frostcrown Revival\" Anastasya (Cryo) Meningkat Drastis! Dapatkan Senjata dan Karakter di Event Permohonan untuk membu"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/4f48649c74c91ff713530e24eb73a171_6006065001460736737.jpg",
+      "url": "https://www.hoyolab.com/article/47788145",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-14T04:00:06.000Z"
     },
