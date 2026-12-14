@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-14T04:03:11.387Z",
+  "updatedAt": "2026-12-14T05:03:44.092Z",
   "counts": {
     "active": 81,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"The World She Loves\" Version 7.3 Events Preview - Phase I",
+        "id": "Preview Event Versi 7.3 - Tahap 1 \"Dunia yang Ia Cintai\""
+      },
+      "excerpt": {
+        "en": "Hello, Traveler~ Version 7.3 \"The World She Loves\" is coming! Let's take a look at what kind of benefits and events will be in this new Version update~ *Please refer to Version 7.3",
+        "id": "Halo Traveler~ Versi 7.3 \"Dunia yang Ia Cintai\" sudah mau hadir nih! Yuk kita simak bersama ada hadiah dan event apa saja di versi kali ini! * Silakan kunjungi pengumuman Versi 7.3"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/82b7eb6f62e31d068afc10346ea7df26_2072431769740666427.jpeg",
+      "url": "https://www.hoyolab.com/article/47788213",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:10:07.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -660,22 +676,6 @@
       "url": "https://www.hoyolab.com/article/47724315",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-08T07:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 - Event Ode Elite Cosmetics",
-        "id": "Version 7.3 - Event Ode Elite Cosmetics"
-      },
-      "excerpt": {
-        "en": "★Elite Cosmetics | Mushroom Trails A lively, playful woodland ensemble with a broad hat shaped like a newly sprouted mushroom cap, complete with round spots. The light, layered hem",
-        "id": "★Elite Cosmetics | Mushroom Trails A lively, playful woodland ensemble with a broad hat shaped like a newly sprouted mushroom cap, complete with round spots. The light, layered hem"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/a4ba77f7f13912b528b609b4fa34f46a_6544468651977841394.jpg",
-      "url": "https://www.hoyolab.com/article/47723873",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T06:00:02.000Z"
     },
     {
       "game": "zzz",
