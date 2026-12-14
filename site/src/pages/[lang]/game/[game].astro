@@ -146,17 +146,11 @@ const jsonLd = [
     ...(gameMeta.cover ? { image: gameMeta.cover } : {}),
     ...(gameMeta.genreLabels?.length ? { genre: gameMeta.genreLabels } : {}),
     gamePlatform: ["Android", "iOS"],
-    ...(gameMeta.rating && gameMeta.ratingCount
-      ? {
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: gameMeta.rating,
-            ratingCount: gameMeta.ratingCount,
-            bestRating: 5,
-            worstRating: 1,
-          },
-        }
-      : {}),
+    // TANPA aggregateRating (dihapus Des 2026): rating di katalog berasal dari
+    // App Store (iTunes Lookup), bukan dari pengunjung KodeGG. Google tak
+    // memberi rich result untuk rating/ulasan yang diambil dari situs lain, dan
+    // menandainya sebagai rating milik halaman ini berisiko dianggap structured
+    // data menyesatkan. Rating tetap boleh TAMPIL di halaman dengan sumbernya.
   },
   {
     "@context": "https://schema.org",
@@ -212,7 +206,9 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
             : <span><b>{gameCodes.length}</b> {id ? "kode aktif" : "active codes"}</span>}
           {gameEvents.length > 0 && <span> · {gameEvents.length} {id ? "event & banner" : "events & banners"}</span>}
           {gameMeta.genreLabels?.length ? <span> · {gameMeta.genreLabels.join(" · ")}</span> : null}
-          {gameMeta.rating ? <span> · ★ {gameMeta.rating}</span> : null}
+          {gameMeta.rating ? (
+            <span title={gameMeta.ratingCount ? (id ? `Rating App Store dari ${new Intl.NumberFormat("id-ID").format(gameMeta.ratingCount)} penilaian` : `App Store rating from ${new Intl.NumberFormat("en-GB").format(gameMeta.ratingCount)} ratings`) : undefined}> · ★ {gameMeta.rating} App Store</span>
+          ) : null}
         </span>
       </div>
       <div class="gp-acts">
