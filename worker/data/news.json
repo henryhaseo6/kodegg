@@ -1,10 +1,122 @@
 {
-  "updatedAt": "2026-12-14T03:04:08.699Z",
+  "updatedAt": "2026-12-14T04:03:11.387Z",
   "counts": {
     "active": 81,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
+        "id": "Radio Pengembang | Tukar Karakter Pilihan Gratis dan Preview Pembaruan Gameplay"
+      },
+      "excerpt": {
+        "en": "A brand-new volume of the Developer Radio is here~ Come check out all the latest updates!",
+        "id": "Volume baru Radio Pengembang telah hadir~ Ayo lihat ada informasi baru apa saja!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
+      "url": "https://www.hoyolab.com/article/47788144",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 Event Wishes Notice - Phase I",
+        "id": "Pengumuman Event Permohonan Versi 7.3: Edisi 1"
+      },
+      "excerpt": {
+        "en": "Event Wish \"Darkest Night Turns to Dawn\" - Boosted Drop Rate for \"Frostcrown Revival\" Anastasya (Cryo)! Travelers, stock up on weapons and characters in the event wish to make your",
+        "id": "Permohonan \"Fajar Menyibak Malam Abadi\": Persentase Perolehan \"Frostcrown Revival\" Anastasya (Cryo) Meningkat Drastis! Dapatkan Senjata dan Karakter di Event Permohonan untuk membu"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/4f48649c74c91ff713530e24eb73a171_6006065001460736737.jpg",
+      "url": "https://www.hoyolab.com/article/47788145",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact",
+        "id": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "O Night! After so long in sorrow and solitude, do you still remember the light of the Polestar?",
+        "id": "Wahai malam! Engkau telah terbiasa dengan kesunyian dan kepahitan yang tak berujung, tetapi masihkah kau ingat dengan cahaya bintang kutub?"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_8071766233837329532.jpeg",
+      "url": "https://www.hoyolab.com/article/47788140",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Palace Maid's Discipline\" World Quest Overview",
+        "id": "Rincian Quest Dunia \"Etika Seorang Pelayan Istana\""
+      },
+      "excerpt": {
+        "en": "Travelers who reach the required Adventure Rank and meet the prerequisites will automatically receive the World Quest \"Palace Maid's Discipline.\" Complete \"Palace Maid's Discipline",
+        "id": "Setelah Traveler mencapai Rank Adventure yang sesuai dan memenuhi kondisi prasyarat yang diperlukan, Quest Dunia \"Etika Seorang Pelayan Istana\" akan diterima secara otomatis. Seles"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/201cb9f3c97af1db36194b8e763933d8_8005853373855908653.jpg",
+      "url": "https://www.hoyolab.com/article/47788141",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Complete the Archon Quest \"The World She Loves\" within the specified duration to obtain additional Primogems, Character Ascension Materials, and other rewards",
+        "id": "Selesaikan Quest Archon \"Dunia yang Ia Cintai\" dalam Batas Waktu untuk Mendapatkan Tambahan Primogem, Material Ascension Karakter, dan Hadiah Lainnya"
+      },
+      "excerpt": {
+        "en": "After the Version update, Archon Quests Chapter VII: Act VII and Act VIII will be permanently available. Meet the unlock criteria to unlock said Archon Quests. Complete the corresp",
+        "id": "Setelah update versi, Quest Archon Chapter VII: Bag. VII dan Bag. VIII akan tersedia secara permanen, dan bisa dibuka setelah memenuhi syarat yang sesuai. Selesaikan Quest Archon t"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/e56eefd79d6dfb55a4899aac18d37c31_5401434306809350674.jpg",
+      "url": "https://www.hoyolab.com/article/47788142",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Genius Invokation TCG\" The Forge Realm's Temper: Game of Wits",
+        "id": "Penempaan dan Latihan \"Genius Invokation TCG\": Adu Siasat"
+      },
+      "excerpt": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 Available throughout the entirety of Version 7.3 〓Eligibility〓 Adventure Rank 32 or above Complete Archon Quest Prologue: Act III \"Song of the Drag",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Dibuka selama v7.3 berlangsung 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 32 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga da"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/7c1b771e1ae3a4d32e4678b313edf881_7123204736261099424.jpg",
+      "url": "https://www.hoyolab.com/article/47788143",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T04:00:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 Update Maintenance Preview",
+        "id": "Pemberitahuan Maintenance Update Versi 7.3"
+      },
+      "excerpt": {
+        "en": "Dear Traveler, The development team will begin update maintenance on 2026/12/16 06:00 (UTC+8). Once maintenance is complete, the game will be updated to the all-new Version 7.3: \"T",
+        "id": "Dear Traveler, Tim pengembang akan melakukan maintenance server untuk update versi pada 2026/12/16 06:00 (UTC+8). Setelah maintenance selesai, game akan diperbarui ke versi terbaru"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/8320fa8820ace261f98ca8e2caa97cfc_5039952185956459604.jpeg",
+      "url": "https://www.hoyolab.com/article/47787792",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-14T03:10:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -260,22 +372,6 @@
       "url": "https://www.hoyolab.com/article/47758283",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T12:10:07.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Innominate Negative Trailer — \"Final Stop: Scene 1\" | Honkai: Star Rail",
-        "id": "Trailer Negatif Tanpa Nama: \"Perhentian Terakhir: Adegan 1\" | Honkai: Star Rail"
-      },
-      "excerpt": {
-        "en": "INT. Terra Innominata — Night. Finality. Trailblaze. Attention! Attention! The Astral Express is about to arrive at— It comes from the end of time, bound for the moment the univers",
-        "id": "Interior. Terra Innominata — Malam. Finality. Trailblaze. Perhatian! Perhatian! Astral Express akan segera tiba di— Ia datang dari ujung waktu, menuju saat alam semesta hancur berk"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/54d0b2082be6317a96f027dfb86e8c96_4320055059367529750.jpeg",
-      "url": "https://www.hoyolab.com/article/47758192",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T12:05:06.000Z"
     },
     {
       "game": "hsr",
@@ -582,54 +678,6 @@
       "publishedAt": "2026-12-08T06:00:02.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 - Miliastra Shop Exceptional Cosmetics",
-        "id": "Version 7.3 - Miliastra Shop Exceptional Cosmetics"
-      },
-      "excerpt": {
-        "en": "★Exceptional Cosmetics | Valiant Guard A charming guard's uniform that may look heavy but is actually made from carefully selected, lightweight, durable fabrics. It gives the weare",
-        "id": "★Exceptional Cosmetics | Valiant Guard A charming guard's uniform that may look heavy but is actually made from carefully selected, lightweight, durable fabrics. It gives the weare"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/091b0776f6f60e51c05f0e776d25c3b7_7952738793476891240.jpg",
-      "url": "https://www.hoyolab.com/article/47723439",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T05:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The Version 7.3 Event Calendar exclusive wallpaper is now available!",
-        "id": "Wallpaper Eksklusif \"Kalender Event\" Versi 7.3 kini sudah hadir!"
-      },
-      "excerpt": {
-        "en": "Click to save the wallpaper~",
-        "id": "Traveler bisa mengunduh wallpaper-nya~"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/425174cd1adeb9c60717c62593df4d0b_5105333416521272872.jpg",
-      "url": "https://www.hoyolab.com/article/47723023",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T04:10:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 \"The World She Loves\" New Weapon Overview",
-        "id": "Penjelasan Senjata Baru Versi 7.3 \"Dunia yang Ia Cintai\""
-      },
-      "excerpt": {
-        "en": "Greetings Traveler, the \"Epitome Invocation\" Wish will become available after the Version 7.3 update on December 16. During this period, the new weapons Silverdawn (Bow) and Torren",
-        "id": "Halo, Traveler. Event Permohonan \"Epitome Invocation\" akan dimulai setelah update Versi 7.3 pada 16 Desember. Selama event berlangsung, persentase perolehan Senjata baru Silverdawn"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/7226cbdf4e19c27f53f08c32d5080bcf_1019332445674769420.jpg",
-      "url": "https://www.hoyolab.com/article/47722989",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T04:05:06.000Z"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
@@ -644,38 +692,6 @@
       "url": "https://www.hoyolab.com/article/47722952",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-08T04:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 - Miliastra Shop Elite Cosmetics",
-        "id": "Version 7.3 - Miliastra Shop Elite Cosmetics"
-      },
-      "excerpt": {
-        "en": "★Elite Cosmetics | Whispers in the Treetops A cozy everyday wear for the colder months, complete with a playful hat adorned with fluffy squirrel ears and a thick scarf that brings ",
-        "id": "★Elite Cosmetics | Whispers in the Treetops A cozy everyday wear for the colder months, complete with a playful hat adorned with fluffy squirrel ears and a thick scarf that brings "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/368454cd42e52d14bd5ede643d562690_3540950551624378945.jpg",
-      "url": "https://www.hoyolab.com/article/47722951",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T04:00:03.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics",
-        "id": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics"
-      },
-      "excerpt": {
-        "en": "★Elite Cosmetics | Gallant Maneuvers A crisp, sharply tailored uniform with neat rows of buttons and a striking crimson collar. The refined military cap and adorable bear accessori",
-        "id": "★Elite Cosmetics | Gallant Maneuvers A crisp, sharply tailored uniform with neat rows of buttons and a striking crimson collar. The refined military cap and adorable bear accessori"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/048ee1f1df7a6e8e2f3802c89b41e93a_8357665252771626774.jpg",
-      "url": "https://www.hoyolab.com/article/47711261",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-07T06:00:03.000Z"
     },
     {
       "game": "zzz",
@@ -1124,22 +1140,6 @@
       "url": "https://www.hoyolab.com/article/47607045",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-30T04:10:06.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 \"The Finality of the Day\" Pre-Download & Update Notice",
-        "id": "Pengumuman Pembukaan Pra-unduh Update V3.4 \"Senjakala Hari Itu\""
-      },
-      "excerpt": {
-        "en": "Dear Proxies, Version 3.4 is now available for pre-download. Proxies can follow the instructions below to download part of the files in advance. This will allow you to access the g",
-        "id": "Dear Proxy: Pra-unduh V3.4 telah dibuka. Proxy dapat mengunduh sebagian data lebih awal dengan mengikuti panduan berikut. Setelahnya, Proxy dapat masuk ke dalam game lebih cepat se"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/0/18ab9d87b76af0a86b4b545ea126d66e_5475528592141892858.jpeg",
-      "url": "https://www.hoyolab.com/article/47606997",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-30T04:05:05.000Z"
     },
     {
       "game": "wuwa",

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T03:04:03.899Z",
+  "updatedAt": "2026-12-14T04:03:02.972Z",
   "counts": {
-    "active": 50,
+    "active": 62,
     "archived": 200
   },
   "events": [
@@ -251,30 +251,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "The new limited-time web event \"Long Night\" is now available",
-        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
-        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
-      "startsAt": "2026-12-04T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-12-04T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47654973"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
         "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
       },
@@ -292,6 +268,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47546927"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The new limited-time web event \"Long Night\" is now available",
+        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
+        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
+      "startsAt": "2026-12-04T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-12-04T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47654973"
     },
     {
       "game": "gi",
@@ -669,30 +669,6 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 3.3 Twitch Drops Event Now Live",
-        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
-        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2026-12-23T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628510"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
       "typeName": "Announcements",
       "title": {
         "en": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
@@ -765,6 +741,33 @@
       "url": "https://www.hoyolab.com/article/47765334"
     },
     {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "\"Adventurer's Booster Bundles\" - Round 54 Available for a Limited Time",
+        "id": "\"Bundle Bertualang\" Hadir Kembali untuk Waktu Terbatas!"
+      },
+      "subtitle": {
+        "en": "Adventurer's Booster Bundles",
+        "id": "Bundle Bertualang"
+      },
+      "desc": {
+        "en": "Round 54 of Adventurer's Booster Bundles is available for a limited time in the Shop! 〓Adventurer's Instructional Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Virtuous Share Bundle ×25, Mora ×150,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to three times in total. ※ Virtuous Share Bundle: After usage, you can select any one 3-star Talent Level-Up Material from all the options available in the current Version. 〓Adventurer's Jumbo Ore Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Mystic Enhancement Ore ×100, Mora ×100,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to five times in total.",
+        "id": "Bundle Bertualang kini hadir di Toko untuk waktu terbatas! 〓 Adventurer's Instructional Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Virtuous Share Bundle ×25 dan Mora ×150.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 3 kali. ※ Virtuous Share Bundle: Kamu bisa memilih salah satu dari semua jenis Material Penguatan Talenta 3★ yang ada di versi ini. 〓 Adventurer's Jumbo Ore Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Mystic Enhancement Ore ×100 dan Mora ×100.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 5 kali."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2026-12-30T15:59:59.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -819,6 +822,33 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
+      "typeName": "Announcements",
+      "title": {
+        "en": "\"Unbelievable Heart!\" Event Details",
+        "id": "\"Semangat Luar Biasa!\" | Penjelasan Event"
+      },
+      "subtitle": {
+        "en": "\"Unbelievable Heart!\" Event Details",
+        "id": "\"Semangat Luar Biasa!\" | Penjelasan Event"
+      },
+      "desc": {
+        "en": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • During the event, Proxies can head to Aurelia Academy's Event-Planning Schoolgirl to participate. • In the event, Proxies can check up to 14 love notes with the Event-Planning Schoolgirl . Logging in each day will let you check one note immediately. Spending Battery Charge for the first time each day will give you a Heart Card. Consume 1 Heart Card to check 1 more love note. • When checking love notes and their avatar badges, obtain the corresponding Heartfelt Gifts. Different notes have different Heartfelt Gifts. The details of the gifts can be viewed in the bottom left of the event interface. • View love notes to obtain Polychromes , Boopons , and various upgrade materials as rewards.",
+        "id": "[Waktu Event] 2026/12/16 10:00 (waktu server) - 2027/01/04 03:59 (waktu server) [Hadiah Event] [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission [Penjelasan Event] • Selama event berlangsung, Proxy dapat mengunjungi \"Siswi yang Mengadakan Event\" di Aurelia Academy untuk berpartisipasi dalam event. • Selama event berlangsung, Proxy dapat membaca total 14 \"Surat Hati\" di \"Siswi yang Mengadakan Event\" . Proxy hanya perlu login ke game setiap hari dan langsung dapat membaca salah satunya. Konsumsi Battery pertama setiap hari juga akan memberikan 1 Kartu Hati. Gunakan 1 Kartu Hati untuk membaca 1 pucuk \"Surat Hati\" lainnya. • Saat membaca \"Surat Cinta\" dan lencana Avatar terkait, kamu dapat memperoleh \"Hadiah Tanda Kasih\" yang sesuai. Setiap surat memiliki \"Hadiah Tanda Kasih\" yang berbeda. Detail hadiah dapat dilihat di sudut kiri bawah antarmuka event. • Baca \"Surat Hati\" untuk mendapatkan Polychrome , Boopon , dan berbagai hadiah material pengembangan."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/14/8b5f2b59c41ba98c2a1cd59a95377922_3146958467854693497_transformed.png",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-03T19:59:59.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47788146"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
       "typeName": null,
       "title": {
         "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
@@ -838,6 +868,87 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47628511"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "banner",
+      "typeName": "Event",
+      "title": {
+        "en": "Event Wish \"Darkest Night Turns to Dawn\" - Boosted Drop Rate for \"Frostcrown Revival\" Anastasya (Cryo)!",
+        "id": "Permohonan \"Fajar Menyibak Malam Abadi\": Persentase Perolehan \"Frostcrown Revival\" Anastasya (Cryo) Meningkat Drastis!"
+      },
+      "subtitle": {
+        "en": "Event Wish \"Darkest Night Turns to Dawn\"",
+        "id": "Permohonan \"Fajar Menyibak Malam Abadi\""
+      },
+      "desc": {
+        "en": "Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Character (5-Star) Featured Characters (4-Star) After the Version 7.3 update — 2027/01/05 17:59 \"Frostcrown Revival\" Anastasya (Cryo) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● During this event wish, the event-exclusive 5-star character \"Frostcrown Revival\" Anastasya (Cryo) will receive a huge drop-rate boost ! ● During this event wish, the 4-star characters \"Swift-Striding Hound\" Alyosha (Electro), \"Fantastical Evening Star\" Layla (Cryo), and \"Harmless Sweetie\" Sucrose (Anemo) will receive a huge drop-rate boost ! ※ Of the above characters, the event-exclusive character will not be available in the standard wish \"Wanderlust Invocation.\" ※ This is for \"Character Event Wish.\" The wish guarantee count for \"Character Event Wish\" and \"Character Event Wish-2\" is shared, and is accumulated between both \"Character Event Wish\" and \"Character Event Wish-2.\" This wish guarantee count is independent of the guarantee counts of other types of wishes. ※ The \"Test Run\" trial event will be open during this event wish. Travelers may use fixed lineups containing the selected trial characters to enter specific stages and test them out. Travelers that complete the challenges will receive the corresponding rewards! ※ For more information, go to the Wish screen and select Details in the bottom-left corner.",
+        "id": "Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat party menjadi lebih kuat dalam pertarungan! 〓 Keterangan Permohonan 〓 Waktu Permohonan Karakter UP (5★) Karakter UP (4★) Setelah update Setelah update Versi 7.3 - 2027/01/05 17:59 \"Frostcrown Revival\" Anastasya (Cryo) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● Selama event berlangsung, persentase perolehan Karakter 5★ Eksklusif \"Frostcrown Revival\" Anastasya (Cryo) akan meningkat drastis ! ● Selama event berlangsung, persentase perolehan Karakter 4★ \"Swift-Striding Hound\" Alyosha (Electro), \"Fantastical Evening Star\" Layla (Cryo), dan \"Harmless Sweetie\" Sucrose (Anemo) akan meningkat drastis ! ※ Karakter Eksklusif di atas tidak akan masuk ke Permohonan Standar \"Wanderlust Invocation\". ※ Permohonan ini termasuk Event Permohonan Karakter. Hitungan jaminan Permohonan pada \"Event Permohonan Karakter\" dan \"Event Permohonan Karakter - 2\" akan dihitung bersama, diakumulasi bersama, terpisah dari hitungan jaminan untuk kategori Permohonan lain, serta tidak memengaruhi jaminan kategori Permohonan lain. ※ Selama Event Permohonan dibuka, Traveler juga dapat mencoba Karakter bersangkutan di event \"Coba Karakter\" dengan menggunakan susunan party yang telah ditentukan. Selesaikan tantangan tersebut untuk mendapatkan hadiah! ※ Untuk keterangan lebih lanjut, silakan mengacu pada halaman Permohonan dan pilih Rincian pada pojok kiri bawah."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "banner",
+      "typeName": "Event",
+      "title": {
+        "en": "Event Wish \"In the Pale Star's Service\" - Boosted Drop Rate for \"Winter Palace's Attendant Shadow\" Danica (Electro)!",
+        "id": "Permohonan \"Upacara di Bawah Gemintang\": Persentase Perolehan \"Winter Palace's Attendant Shadow\" Danica (Electro) Meningkat!"
+      },
+      "subtitle": {
+        "en": "Event Wish \"In the Pale Star's Service\"",
+        "id": "Permohonan \"Upacara di Bawah Gemintang\""
+      },
+      "desc": {
+        "en": "Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Character (5-Star) Featured Characters (4-Star) After the Version 7.3 update — 2027/01/05 17:59 \"Winter Palace's Attendant Shadow\" Danica (Electro) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● During this event wish, the event-exclusive 5-star character \"Winter Palace's Attendant Shadow\" Danica (Electro) will receive a huge drop-rate boost ! ● During this event wish, the 4-star characters \"Swift-Striding Hound\" Alyosha (Electro), \"Fantastical Evening Star\" Layla (Cryo), and \"Harmless Sweetie\" Sucrose (Anemo) will receive a huge drop-rate boost ! ※ Of the above characters, the event-exclusive character will not be available in the standard wish \"Wanderlust Invocation.\" ※ This is for \"Character Event Wish-2.\" The wish guarantee count for \"Character Event Wish\" and \"Character Event Wish-2\" is shared, and is accumulated between both \"Character Event Wish\" and \"Character Event Wish-2.\" This wish guarantee count is independent of the guarantee counts of other types of wishes. ※ The \"Test Run\" trial event will be open during this event wish. Travelers may use fixed lineups containing the selected trial characters to enter specific stages and test them out. Travelers who complete the challenges will receive the corresponding rewards! ※ For more information, go to the Wish screen and select Details in the bottom-left corner.",
+        "id": "Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat party menjadi lebih kuat dalam pertarungan! 〓 Keterangan Permohonan 〓 Waktu Permohonan Karakter UP (5★) Karakter UP (4★) Setelah update Versi 7.3 - 2027/01/05 17:59 \"Winter Palace's Attendant Shadow\" Danica (Electro) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● Selama event berlangsung, persentase perolehan Karakter 5★ Eksklusif \"Winter Palace's Attendant Shadow\" Danica (Electro) akan meningkat drastis ! ● Selama event berlangsung, persentase perolehan Karakter 4★ \"Swift-Striding Hound\" Alyosha (Electro), \"Fantastical Evening Star\" Layla (Cryo), dan \"Harmless Sweetie\" Sucrose (Anemo) akan meningkat drastis ! ※ Karakter Eksklusif di atas tidak akan masuk ke Permohonan Standar \"Wanderlust Invocation\". ※ Permohonan ini termasuk Event Permohonan Karakter - 2. Hitungan jaminan Permohonan pada \"Event Permohonan Karakter\" dan \"Event Permohonan Karakter - 2\" akan dihitung bersama, diakumulasi bersama, terpisah dari hitungan jaminan untuk kategori Permohonan lain, serta tidak memengaruhi jaminan kategori Permohonan lain. ※ Selama Event Permohonan dibuka, Traveler juga dapat mencoba Karakter bersangkutan di event \"Coba Karakter\" dengan menggunakan susunan party yang telah ditentukan. Selesaikan tantangan tersebut untuk mendapatkan hadiah! ※ Untuk keterangan lebih lanjut, silakan mengacu pada halaman Permohonan dan pilih Rincian pada pojok kiri bawah."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "banner",
+      "typeName": "Event",
+      "title": {
+        "en": "Event Wish \"Epitome Invocation\" - Boosted Drop Rate for Silverdawn (Bow) and Torrents of Spring (Claymore)!",
+        "id": "Event Permohonan \"Epitome Invocation\" — Persentase Perolehan Senjata Silverdawn (Bow) dan Torrents of Spring (Claymore) Meningkat!"
+      },
+      "subtitle": {
+        "en": "Event Wish \"Epitome Invocation\"",
+        "id": "Event Permohonan \"Epitome Invocation\""
+      },
+      "desc": {
+        "en": "Travelers, stock up on weapons and characters in \"Epitome Invocation\" to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Weapons (5-Star) Featured Weapons (4-Star) After the Version 7.3 update — 2027/01/05 17:59 Silverdawn (Bow) Torrents of Spring (Claymore) Breezeborne Refrain (Bow) Lion's Roar (Sword) Rainslasher (Claymore) Favonius Lance (Polearm) Sacrificial Fragments (Catalyst) ● During this event wish, the event-exclusive 5-star weapons Silverdawn (Bow) and Torrents of Spring (Claymore) will receive a huge drop-rate boost ! ● During the event wish, the event-exclusive 4-star weapon Breezeborne Refrain (Bow) as well as the 4-star weapons Lion's Roar (Sword), Rainslasher (Claymore), Favonius Lance (Polearm), and Sacrificial Fragments (Catalyst) will receive a huge drop-rate boost ! ● During this event wish, use Epitomized Path to chart a course towards a promotional 5-star weapon, such as Silverdawn (Bow) or Torrents of Spring (Claymore) . For more information on Epitomized Path, go to the Wish screen and select Details in the bottom-left corner. ※ Of the above weapons, the event-exclusive weapons will not be available in the standard wish \"Wanderlust Invocation.\" ※ For more information, go to the Wish screen and select Details in the bottom-left corner.",
+        "id": "Dapatkan Senjata dan Karakter di Event Permohonan \"Epitome Invocation\" untuk membuat party menjadi lebih kuat! 〓 Keterangan Permohonan 〓 Waktu Permohonan Senjata UP (5★) Senjata UP (4★) Setelah update Versi 7.3 - 2027/01/05 17:59 Silverdawn (Bow) Torrents of Spring (Claymore) Breezeborne Refrain (Bow) Lion's Roar (Sword) Rainslasher (Claymore) Favonius Lance (Polearm) Sacrificial Fragments (Catalyst) ● Selama event berlangsung, persentase perolehan Senjata 5★ Eksklusif Silverdawn (Bow) dan Torrents of Spring (Claymore) akan meningkat drastis ! ● Selama event berlangsung, persentase perolehan Senjata 4★ eksklusif Breezeborne Refrain (Bow) , Senjata 4★ Lion's Roar (Sword), Rainslasher (Claymore), Favonius Lance (Polearm), dan Sacrificial Fragments (Catalyst) akan meningkat drastis ! ● Selama event berlangsung, Traveler bisa menggunakan fitur \"Epitomized Path\" untuk memilih salah satu dari Senjata 5★ UP: Silverdawn (Bow) atau Torrents of Spring (Claymore) . Untuk keterangan lebih lanjut mengenai \"Epitomized Path\", silakan mengacu ke halaman Rincian yang dapat diakses dari pojok kiri bawah halaman Permohonan. ※ Senjata Eksklusif di atas tidak akan masuk ke Permohonan Standar \"Wanderlust Invocation\". ※ Untuk keterangan lebih lanjut, silakan mengacu pada halaman Permohonan dan pilih Rincian pada pojok kiri bawah."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
     },
     {
       "game": "tot",
@@ -1187,6 +1298,114 @@
       "type": "event",
       "typeName": "Event",
       "title": {
+        "en": "\"Bequeathed Bounty\" Event Details",
+        "id": "Penjelasan Event Battle Pass \"Limpahan Warisan\""
+      },
+      "subtitle": {
+        "en": "Bequeathed Bounty",
+        "id": "Limpahan Warisan"
+      },
+      "desc": {
+        "en": "Travelers can earn rich rewards in \"Bequeathed Bounty\" during the event duration. Unlock Gnostic Hymn or Gnostic Chorus to further earn Intertwined Fate and a designated 4-star weapon ! Purchase Gnostic Chorus directly to get the exclusive BP namecard \"Travel Notes: Bequeathed Bounty\" and Furnishing Blueprint \"A Gift for Lifting the Veil\" and Dust of Enlightenment. 〓Event Duration〓 After the Version 7.3 update – 2027/01/25 03:59 〓Eligibility〓 Adventure Rank 20 or above 〓Event Details〓 ● Sojourner's Battle Pass will be unlocked by default every BP Period. Travelers can also unlock either Gnostic Hymn or Gnostic Chorus in order to earn even more rewards, or directly purchase Gnostic Chorus at a discounted price. ※ Travelers who have already unlocked Gnostic Hymn need only exchange the remaining difference in cost through purchasing Travel Notes in order to unlock Gnostic Chorus. ※ The purchasing of Gnostic Hymn, Gnostic Chorus, and Travel Notes for this Battle Pass will end on 2027/01/25 02:59 . Travelers can still complete Battle Pass Missions and claim rewards after the purchase period ends. Travelers, please take note of the purchase period and start time of the Battle Pass. ● After unlocking Gnostic Hymn or Gnostic Chorus, you will unlock the Chronicle Boon effect, granting a discount when purchasing the corresponding Miliastra Pass in Miliastra Wonderland. Likewise, unlocking Chronicles of the Realms or Epic of the Realms will grant the Battle Pass Boon effect, offering a discount when purchasing the corresponding Battle Pass in Teyvat. You can check the Boon button on the Miliastra Pass or Battle Pass purchase screen for more details. The Boon effect can only be activated once during the current event period. ● The Battle Pass and Miliastra Pass share the same start and end dates each period. Please be sure to check the time and claim your rewards promptly.",
+        "id": "Selama periode Battle Pass, Traveler bisa mendapatkan berbagai jenis hadiah yang melimpah! Buka \"Gnostic Hymn\" atau \"Gnostic Chorus\" untuk mendapatkan Intertwined Fate dan Senjata 4★ ! Segera beli Gnostic Chorus dan dapatkan Kartu nama BP eksklusif \"Catatan Perjalanan: Hadiah yang Berkesan\", Blueprint Perabotan \"Hadiah Terangkatnya Tabir\", dan Dust of Enlightenment. 〓 Waktu Event 〓 Setelah update Versi 7.3 - 2027/01/25 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas 〓 Penjelasan Event 〓 ● Battle Pass Sojourner akan terbuka secara otomatis setiap periode Battle Pass dimulai. Traveler juga dapat membuka Gnostic Hymn atau Gnostic Chorus untuk mendapatkan lebih banyak hadiah. Ada diskon khusus juga untuk Traveler yang langsung membeli Gnostic Chorus. ※ Traveler yang telah membuka Gnostic Hymn dapat membayar selisih harga dengan membeli \"Travel Notes\" (bila diperlukan) untuk membuka Gnostic Chorus. ※ Pembelian Gnostic Hymn, Gnostic Chorus, dan Travel Notes periode ini akan berakhir pada 2027/01/25 02:59 . Traveler tetap dapat menyelesaikan misi BP dan mengambil hadiah setelah periode pembelian berakhir. Harap Traveler perhatikan waktu pembelian BP dan waktu pembukaannya dengan baik. ● Setelah membuka \"Gnostic Hymn\" atau \"Gnostic Chorus\", Traveler dapat menikmati Keuntungan Chronicle, menikmati diskon saat membeli Chronicle terkait di Miliastra Wonderland. Begitu pula, jika Traveler telah membuka \"Chronicles of the Realms\" atau \"Epic of the Realms\", Traveler juga dapat menikmati keuntungan Battle Pass saat membeli Battle Pass terkait di Teyvat. Penjelasan lebih detail dapat dilihat di tombol Keuntungan pada halaman pembelian Battle Pass atau Miliastra Pass. Keuntungan ini hanya berlaku satu kali untuk periode saat ini. ● Periode Battle Pass dan Miliastra Pass memiliki waktu mulai dan berakhir yang sama. Harap Traveler memperhatikan waktunya dan jangan lupa untuk mengambil hadiah."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/a88a99e2bf9c6aaeff0cb47ff282c963_720440476232388931_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-24T19:59:59.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Miliastra Wonderland",
+      "title": {
+        "en": "\"Wonderland Treasures: Cloudglow in the Drifting Mist\" – Manekin Cosmetics Now Available",
+        "id": "Kostum Manekin \"Harta Karun Wonderland: Kilau Awan dalam Kabut\" Telah Tersedia"
+      },
+      "subtitle": {
+        "en": "Wonderland Treasures: Cloudglow in the Drifting Mist",
+        "id": "Harta Karun Wonderland: Kilau Awan dalam Kabut"
+      },
+      "desc": {
+        "en": "〓Event Ode Details〓 Event Ode Duration Limited Legendary (5-Star) Cosmetic Elite (4-Star) Cosmetic After the Version 7.3 update — 2027/01/26 14:59 Cloud Edge's Glory Divine Providence Grand Slam Passion Drip-Drop Ribbit ● During the event, the limited Legendary (5-Star) Cosmetic \"Cloud Edge's Glory\" and Elite (4-Star) Cosmetics \"Divine Providence,\" \"Grand Slam Passion,\" and \"Drip-Drop Ribbit\" will be available in the Manekin Cosmetic Event Ode 2! ● During the event, upon obtaining the limited Legendary (5-Star) Cosmetic \"Cloud Edge's Glory\" for the same Manekin/Manekina a second time (whether obtained in an Ode, redeemed at the Shop, or received as a gift), you will unlock its Ascension \"Cloud Edge's Glory: Blazing Radiance.\" ※ Event Ode 2 follows the same rules as Event Ode. For more information on Event Odes, go to the Event Ode screen and select Details in the bottom-left corner. ※ Manekin cosmetics and actions are for reference only. Please refer to the actual in-game appearance.",
+        "id": "〓 Keterangan Event Pengharapan 〓 Waktu Pengharapan Kostum Legendary (5★) Terbatas Kostum Elite (4★) Setelah update Versi 7.3 - 2027/01/26 14:59 Cloud Edge's Glory Divine Providence Grand Slam Passion Drip-Drop Ribbit ● Selama event berlangsung, Kostum Legendary (5★) \"Cloud Edge's Glory\", dan Kostum Elite (4★) \"Divine Providence\", \"Grand Slam Passion\", dan \"Drip-Drop Ribbit\" akan tersedia di Event Pengharapan Manekin-2! ● Selama event berlangsung, ketika mendapatkan kostum Legendary (5★) \"Cloud Edge's Glory\" dengan jenis kelamin yang sama untuk kedua kalinya melalui cara apa pun (termasuk namun tidak terbatas pada Pengharapan, Penukaran di Toko, Pemberian Kostum, dll.), akan membuka efek Ascension \"Cloud Edge's Glory: Blazing Radiance\" untuk kostum 5★ tersebut. ※ Aturan Event Pengharapan-2 periode ini sama dengan aturan Event Pengharapan. Untuk keterangan lebih lanjut mengenai Event Pengharapan, silakan tekan tombol \"Penjelasan lebih lanjut\" di pojok kiri bawah halaman Event Pengharapan. ※ Riasan dan aksi Manekin hanya sebagai referensi kombinasi, harap mengacu pada tampilan dalam game."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/8b02b03a7de0c9a82bd0b63cceba25f3_4197107703978967356_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-24T19:59:59.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Miliastra Wonderland",
+      "title": {
+        "en": "\"Wonderland Treasures: A Game of Formation and Finesse\" – New Manekin Cosmetics Now Available",
+        "id": "Kostum Manekin \"Harta Karun Wonderland: Adu Formasi Cerdik\" Baru"
+      },
+      "subtitle": {
+        "en": "Wonderland Treasures: A Game of Formation and Finesse",
+        "id": "Harta Karun Wonderland: Adu Formasi Cerdik"
+      },
+      "desc": {
+        "en": "During the event, Travelers can obtain desired Manekin Cosmetics via the \"A Game of Formation and Finesse\" Event Ode, A Contest of Wits, or the Miliastra Shop! Play Popular Miliastra Wonderland stages with your new Sets or Try-On Capes equipped to obtain a Primogems ×60 reward! 〓Event Ode Details〓 Event Ode Duration Limited Legendary (5-Star) Cosmetic Elite (4-Star) Cosmetic After the Version 7.3 update — 2027/01/26 14:59 Crowned Gambit Snaring a Spark Mushroom Trails Wildvale Drifter ● During the event, the limited Legendary (5-Star) Cosmetic \"Crowned Gambit\" and Elite (4-Star) Cosmetics \"Snaring a Spark,\" \"Mushroom Trails,\" and \"Wildvale Drifter\" will be available in the Manekin Cosmetic Event Ode! ● During the event, upon obtaining the limited Legendary (5-Star) Cosmetic \"Crowned Gambit\" for the same Manekin/Manekina a second time (whether obtained in an Ode, redeemed at the shop, or received as a gift), you will unlock its Ascension \"Crowned Gambit: Purple Robe.\" ※ The current Event Ode follows the same rules as previous events. For more information on Event Odes, go to the Event Ode screen and select Details in the bottom-left corner. ※ Manekin cosmetics and actions are for reference only. Please refer to the actual in-game appearance. 〓Standard Ode Set Catalog Update〓 ● After the Version 7.3 update, a new Elite (4-Star) Set Catalog \"Orange Pop\" will be added to the Standard Ode \"Encounter Echoes.\" ● After the Version 7.3 update, the Elite (4-Star) Set Catalogs \"Offbeat District\" and \"Astral Beacon\" will be removed from the Standard Ode \"Encounter Echoes\" and made available for redemption in the Miliastra Shop. ※ For more information, go to the Standard Ode screen and select Details in the bottom-left corner. 〓Encounter Echoes: Catalog Wish〓 ● After the Version 7.3 update, \"Catalog Wish\" will be added to the Standard Ode \"Encounter Echoes.\" Travelers can select one Set Catalog from those added to Encounter Echoes in previous versions as their Wish Target. Once confirmed, the next Set Catalog you obtain from an Ode is guaranteed to be your selected Wish Target. Obtaining your selected Set Catalog completes the current Catalog Wish. You'll then need to select a new Wish Target. ● Each Catalog Wish costs 4 \"Odes of Aspiration.\" Each time you obtain a Set Catalog through an Ode, you will receive 1 \"Ode of Aspiration.\" You can hold up to 20 Odes of Aspiration at a time. After confirming your Wish Target, you can change it at no cost until you obtain the corresponding Set Catalog. ※ Upon entering the Encounter Echoes screen for the first time after the Version 7.3 update, you will receive 4 Odes of Aspiration! 〓Miliastra Shop〓 Cosmetics Release Time After the Version 7.3 update Available for 3 consecutive versions Limited-Time Discount Period After the Version 7.3 update — 2027/01/25 03:59 Elite (4-Star) Cosmetics Exceptional (3-Star) Cosmetic Manekin Cosmetic \"Whispers in the Treetops\" Manekina Cosmetic \"Whispers in the Treetops\" Manekin Cosmetic \"Frostbound Journey\" Manekina Cosmetic \"Frostbound Journey\" Manekin Cosmetic \"Tinker's Treasures\" Manekina Cosmetic \"Tinker's Treasures\" Manekin Cosmetic \"Valiant Guard\" Manekina Cosmetic \"Valiant Guard\" Manekin Cosmetic \"Galaxy Wanderer\" Manekina Cosmetic \"Galaxy Wanderer\" ● After the Version 7.3 update, a total of 6 Elite (4-Star) Cosmetics and 4 Exceptional (3-Star) Cosmetics will be available in the Miliastra Shop for a limited time . Each Cosmetic can be purchased once during its availability period. ● New sets released in Version 7.3! For the current event, the featured Elite (4-Star) Cosmetic Sets are available for Chronal Nexus ×960 during the discount period and will revert to Chronal Nexus ×1,200 once the offer ends. The featured Exceptional (3-Star) Cosmetic Set \"Frostbound Journey\" in the current event is available for Chronal Nexus ×160 during the discount period and will revert to Chronal Nexus ×200 once the offer ends. The \"Valiant Guard\" set is available for Chronal Nexus ×240 during the discount period and will revert to Chronal Nexus ×300 once the offer ends. ● New Cosmetic Sets can be purchased as bundles that include both the Manekin and Manekina versions. For the current event, the featured Elite (4-Star) Cosmetic Bundle is priced at Chronal Nexus ×1,440 while the featured Exceptional (3-Star) Cosmetic Bundle \"Frostbound Journey\" is priced at Chronal Nexus ×240 . In addition, the \"Valiant Guard\" Set Bundle is priced at Chronal Nexus ×360 . These bundles are only available during the limited-time discount period for the corresponding Cosmetic Sets. For more details about Cosmetic Bundles, please visit the Miliastra Shop. ● After the Version 7.3 update, more information on the available Facial Makeup will be provided in the Miliastra Shop. ● You can check your purchased Manekin Cosmetics via Paimon Menu > Cosmetic Plans. 〓A Contest of Wits〓 ● Event Duration: After the Version 7.3 update – 2027/01/25 03:59 ● During the event, Travelers can earn an abundance of rewards through the Miliastra Pass. By unlocking \"Chronicles of the Realms\" or \"Epic of the Realms,\" you'll obtain the limited (4-Star) Cosmetic \"Gallant Maneuvers.\" Those who purchase \"Epic of the Realms\" directly will also receive the Miliastra Pass-exclusive lobby \"Radiant Chess Parlor: A Mind at Ease.\" ※ Travelers who have already unlocked Chronicles of the Realms need only exchange the remaining difference in cost through purchasing Chronicle Recompilation in order to unlock Epic of the Realms. ※ The purchase of Chronicles of the Realms, Epic of the Realms, and Chronicle Recompilation for this Miliastra Pass period will be available until 2027/01/25 02:59. After the purchase period ends, you can still complete Chronicle Missions and claim rewards. Traveler, please take note of the purchase period and event duration of the Miliastra Pass. ● After unlocking \"Chronicles of the Realms\" or \"Epic of the Realms,\" you will unlock the Battle Pass Boon effect, granting a discount when purchasing the corresponding Battle Pass in Teyvat. Likewise, unlocking \"Gnostic Hymn\" or \"Gnostic Chorus\" will grant the Chronicle Boon effect, offering a discount when purchasing the corresponding Miliastra Pass in Miliastra Wonderland. You can check the Boon button on the Miliastra Pass or Battle Pass purchase screen for more details. The Boon effect can only be activated once during the current event period. ● The Miliastra Pass and Battle Pass share the same start and end dates each period. Please be sure to check the time and claim your rewards promptly.",
+        "id": "Selama event berlangsung, Traveler bisa mendapatkan Kostum Manekin melalui Event Pengharapan \"Adu Formasi Cerdik\", \"Perjalanan Adu Kecerdasan\", atau Toko Miliastra! Mainkan Stage Miliastra Wonderland Populer mengenakan Set atau Try-On Cape baru untuk mendapatkan hadiah 60 Primogem! 〓 Keterangan Event Pengharapan 〓 Waktu Pengharapan Kostum Legendary (5★) Terbatas Kostum Elite (4★) Setelah update Versi 7.3 - 2027/01/26 14:59 Crowned Gambit Snaring a Spark Mushroom Trails Wildvale Drifter ● Selama event berlangsung, kostum Legendary (5★) \"Crowned Gambit\" serta kostum Elite (4★) \"Snaring a Spark\", \"Mushroom Trails\", \"Wildvale Drifter\" akan tersedia di Event Pengharapan kostum Manekin! ● Selama event berlangsung, ketika mendapatkan Kostum Legendary (5★) \"Crowned Gambit\" dengan jenis kelamin yang sama untuk kedua kalinya melalui cara apa pun (termasuk namun tidak terbatas pada Pengharapan, penukaran di Toko, pemberian kostum, dll.), akan membuka efek Ascension \"Crowned Gambit: Purple Robe\" untuk Kostum 5★ tersebut. ※ Aturan Event Pengharapan periode ini sama dengan aturan pada periode sebelumnya. Untuk keterangan lebih lanjut mengenai Event Pengharapan, silakan tekan tombol Rincian di pojok kiri bawah halaman Event Pengharapan. ※ Kosmetik dan aksi Manekin hanya sebagai referensi saja, harap mengacu pada tampilan asli di dalam game. 〓 Pembaruan Katalog Set Pengharapan Standar 〓 ● Setelah update Versi 7.3, Katalog Set Elite (4★) \"Orange Pop\" akan ditambahkan ke dalam Pengharapan Standar \"Encounter Echoes\". ● Setelah update Versi 7.3, Katalog Set Elite (4★) \"Offbeat District\" dan \"Astral Beacon\" akan dihapus dari Pengharapan Standar \"Encounter Echoes\" dan dapat diperoleh melalui Penukaran di Toko Miliastra. ※ Untuk keterangan lebih lanjut, silakan mengacu ke halaman Rincian yang dapat diakses dari pojok kiri bawah halaman Pengharapan Standar. 〓 Encounter Echoes: Katalog Harapan 〓 ● Setelah update Versi 7.3, \"Katalog Harapan\" ditambahkan ke Pengharapan Standar \"Encounter Echoes\". Traveler dapat memilih satu Katalog Set dari versi sebelumnya yang telah ditambahkan ke Encounter Echoes sebagai target harapan. Setelah konfirmasi, Katalog Set yang dijadikan target harapan pasti akan diperoleh saat mendapatkan Katalog Set berikutnya dari Pengharapan. Setelah diperoleh, Katalog Harapan kali ini selesai dan target harapan perlu dipilih ulang. ● Setiap Katalog Harapan mengonsumsi 4 \"Ode of Aspiration\", dan setiap kali mendapatkan Katalog Set melalui Pengharapan akan memperoleh 1 \"Ode of Aspiration\", dengan batas kepemilikan 20 buah. Setelah konfirmasi target harapan, kamu dapat mengubah target harapan tanpa biaya sebelum berhasil mendapatkan Katalog terkait. ※ Setelah update Versi 7.3, kamu akan mendapatkan 4 \"Ode of Aspiration\" saat pertama kali membuka antarmuka \"Encounter Echoes\". 〓 Toko Miliastra 〓 Waktu Tersedia Kostum Setelah update Versi 7.3 Tersedia selama tiga versi berturut-turut Waktu Diskon Terbatas Setelah update Versi 7.3 - 2027/01/25 03:59 Kostum Elite (4★) Kostum Exceptional (3★) Kostum Laki-Laki \"Whispers in the Treetops\" Kostum Perempuan \"Whispers in the Treetops\" Kostum Laki-Laki \"Frostbound Journey\" Kostum Perempuan \"Frostbound Journey\" Kostum Laki-Laki \"Tinker's Treasures\" Kostum Perempuan \"Tinker's Treasures\" Kostum Laki-Laki \"Valiant Guard\" Kostum Perempuan \"Valiant Guard\" Kostum Laki-Laki \"Galaxy Wanderer\" Kostum Perempuan \"Galaxy Wanderer\" ● Setelah update Versi 7.3, total 6 set Kostum Elite (4★) dan 4 set Kostum Exceptional (3★) akan tersedia secara terbatas di Toko Miliastra, dengan batas pembelian 1 kali selama periode tersedia. ● Set Kostum baru Versi 7.3! Harga Set Kostum Elite (4★) pada periode diskon adalah 960 Chronal Nexus , setelah periode diskon berakhir harga akan kembali menjadi 1.200 Chronal Nexus . Harga Set Kostum Exceptional (3★) \"Frostbound Journey\" pada periode diskon adalah 160 Chronal Nexus , setelah periode diskon berakhir harga akan kembali menjadi 200 Chronal Nexus , sedangkan harga Set \"Valiant Guard\" pada periode diskon adalah 240 Chronal Nexus , setelah periode diskon berakhir harga akan kembali menjadi 300 Chronal Nexus . ● Pada periode ini, set baru dapat dibeli dalam bentuk Bundle Kostum, yang memungkinkanmu membeli Kostum Laki-Laki dan Kostum Perempuan dengan tema yang sama sekaligus. Harga Bundle Kostum Elite (4★) pada periode ini adalah 1.440 Chronal Nexus . Harga Bundle Kostum Exceptional (3★) \"Frostbound Journey\" pada periode ini adalah 240 Chronal Nexus , sedangkan harga Set \"Valiant Guard\" adalah 360 Chronal Nexus . Bundle Kostum hanya tersedia selama periode diskon set terbatas. Untuk detail penjualan Bundle Kostum lainnya, silakan kunjungi Toko Miliastra. ● Setelah update Versi 7.3, informasi penjualan Rias Wajah lainnya dapat dilihat di Toko Miliastra. ● Setelah membeli kostum Manekin, kamu dapat melihatnya di Menu Paimon > Kombinasi Kostum. 〓 Perjalanan Adu Kecerdasan 〓 ● Waktu Event: Setelah update Versi 7.3 - 2027/01/25 03:59 ● Selama event berlangsung, Traveler dapat memperoleh hadiah berlimpah dari Miliastra Pass. Buka \"Chronicles of the Realms\" atau \"Epic of the Realms\" untuk mendapatkan Kostum 4★ terbatas \"Gallant Maneuvers\" ! Membeli Epic of the Realms secara langsung juga akan memberikan Lobi eksklusif Miliastra Pass \"Singgasana Catur Berkilau: Pikiran yang Tenang\" . ※ Traveler yang telah membuka Chronicles of the Realms dapat membeli Chronicle Recompilation dengan membayar selisih harga tambahan untuk membuka Epic of the Realms jika diperlukan. ※ Pembelian Chronicles of the Realms, Epic of the Realms, dan Chronicle Recompilation untuk periode ini akan berakhir pada 2027/01/25 02:59. Traveler tetap dapat menyelesaikan Misi Chronicle dan mengambil hadiah setelah periode pembelian berakhir. Harap Traveler perhatikan waktu pembelian Miliastra Pass dan waktu pembukaannya dengan baik. ● Setelah membuka \"Chronicles of the Realms\" atau \"Epic of the Realms\", Traveler dapat menikmati Keuntungan Battle Pass, menikmati diskon saat membeli Battle Pass terkait di Teyvat. Begitu pula, jika Traveler telah membuka \"Gnostic Hymn\" atau \"Gnostic Chorus\", Traveler juga dapat menikmati Keuntungan Chronicle saat membeli Miliastra Pass terkait di Miliastra Wonderland. Penjelasan lebih detail dapat dilihat di tombol Keuntungan pada halaman pembelian Miliastra Pass atau Battle Pass. Keuntungan ini hanya berlaku satu kali untuk periode saat ini. ● Periode Miliastra Pass dan Battle Pass memiliki waktu mulai dan berakhir yang sama. Harap Traveler memperhatikan waktunya dan jangan lupa untuk mengambil hadiah."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/6277d2909db5502282f97901a2fcba95_67703659089148029_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-24T19:59:59.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "Complete the Archon Quest \"The World She Loves\" within the specified duration to obtain additional Primogems, Character Ascension Materials, and other rewards",
+        "id": "Selesaikan Quest Archon \"Dunia yang Ia Cintai\" dalam Batas Waktu untuk Mendapatkan Tambahan Primogem, Material Ascension Karakter, dan Hadiah Lainnya"
+      },
+      "subtitle": {
+        "en": "\"The World She Loves\"",
+        "id": "Dunia yang Ia Cintai"
+      },
+      "desc": {
+        "en": "After the Version update, Archon Quests Chapter VII: Act VII and Act VIII will be permanently available. Meet the unlock criteria to unlock said Archon Quests. Complete the corresponding Archon Quest within the specified duration to obtain Primogems, Character Ascension Materials, Character Level-Up Materials, Snezhnaya regional specialties, and other rewards. 〓Specified Duration〓 After the Version 7.3 update – 2027/01/26 14:59 〓Archon Quest Unlock Criteria〓 Adventure Rank 18 or above Complete Archon Quest Chapter VII: Act VI \"A Yesterday Sent From Beyond\" ※ Once you reach Adventure Rank 18 and complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom,\" you can explore the Snezhnaya region to automatically accept Archon Quest Chapter VII: Act I \"Everwinter Without Mercy\" and continue progressing up to the latest Archon Quest introduced in the current version update.",
+        "id": "Setelah update versi, Quest Archon Chapter VII: Bag. VII dan Bag. VIII akan tersedia secara permanen, dan bisa dibuka setelah memenuhi syarat yang sesuai. Selesaikan Quest Archon terkait dalam batas waktu untuk mendapatkan Primogem, Material Ascension Karakter, Material Penguatan Karakter, Produk Khas Snezhnaya, dan hadiah lainnya. 〓 Batas Waktu Mendapatkan Hadiah 〓 Setelah update Versi 7.3 - 2027/01/26 14:59 〓 Prasyarat Quest Archon 〓 Rank Adventure Lv. 18 ke atas Selesaikan Quest Archon Chapter VII·Bag. VI \"Hari Kemarin dari Seberang Sana\" ※ Traveler dengan Rank Adventure Lv. 18 ke atas dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" dapat menerima Quest Archon: Chapter VII: Bag. I \"Negeri Salju Tanpa Kasih\" secara otomatis saat menjelajahi area Snezhnaya, serta dapat terus melanjutkan Quest Archon hingga Quest Archon yang tersedia pada pembaruan versi ini."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e56eefd79d6dfb55a4899aac18d37c31_2798811161843866994_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-26T06:59:59.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
         "en": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
         "id": "Tempat Akar Kristal Tumbuh Mendalam: Selesaikan Misi Eksplorasi dalam Batas Waktu untuk Mendapatkan Tambahan Hadiah 400 Primogem"
       },
@@ -1202,6 +1421,114 @@
       "startsAt": "2026-11-02T04:00:00.000Z",
       "endsAt": "2027-01-26T06:59:59.000Z",
       "postedAt": "2026-11-02T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "\"Palace Maid's Discipline\" World Quest Overview",
+        "id": "Rincian Quest Dunia \"Etika Seorang Pelayan Istana\""
+      },
+      "subtitle": {
+        "en": "Palace Maid's Discipline",
+        "id": "Etika Seorang Pelayan Istana"
+      },
+      "desc": {
+        "en": "Travelers who reach the required Adventure Rank and meet the prerequisites will automatically receive the World Quest \"Palace Maid's Discipline.\" Complete \"Palace Maid's Discipline\" to obtain special quest rewards: \"A Small Gift for Danica\" and the Recipe \"Berry Crumble Roll.\" ※ Use \"A Small Gift for Danica\" to switch her hair accessory to a different style. 〓Quest Start Time〓 Permanently available after the Version 7.3 update ※ It will take 6 calendar days to complete all quests in \"Palace Maid's Discipline.\" Travelers, please plan your time accordingly. 〓Quest Unlock Criteria〓 Adventure Rank 18 or above Complete Archon Quest Chapter VII: Act VIII \"The World She Loves\" Unlock \"Meeting Point: Royal Railway Transport Bureau\" and upgrade the Meeting Point to Level 2",
+        "id": "Setelah Traveler mencapai Rank Adventure yang sesuai dan memenuhi kondisi prasyarat yang diperlukan, Quest Dunia \"Etika Seorang Pelayan Istana\" akan diterima secara otomatis. Selesaikan \"Etika Seorang Pelayan Istana\" untuk mendapatkan hadiah quest khusus: \"A Small Gift for Danica\" dan resep \"Berry Crumble Roll\". ※ Gunakan \"A Small Gift for Danica\" untuk mengganti hiasan rambut Danica dengan model yang berbeda. 〓 Waktu Pembukaan Quest 〓 Hadir permanen setelah update Versi 7.3 ※ Menyelesaikan semua quest \"Etika Seorang Pelayan Istana\" membutuhkan waktu 6 hari kalender, harap Traveler mengatur waktu dengan baik. 〓 Prasyarat Quest 〓 Rank Adventure Lv. 18 ke atas Selesaikan Quest Archon Chapter VII: Bag. VIII \"Dunia yang Ia Cintai\" Buka kunci \"Titik Pengumpulan: Royal Railway Transport Bureau\" dan tingkatkan level Titik Pengumpulan ke level 2"
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/201cb9f3c97af1db36194b8e763933d8_1743451726318575394_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-26T23:00:00.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "\"Genius Invokation TCG\" The Forge Realm's Temper: Game of Wits",
+        "id": "Penempaan dan Latihan \"Genius Invokation TCG\": Adu Siasat"
+      },
+      "subtitle": {
+        "en": "Genius Invokation TCG - The Forge Realm's Temper",
+        "id": "Penempaan dan Latihan \"Genius Invokation TCG\""
+      },
+      "desc": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 Available throughout the entirety of Version 7.3 〓Eligibility〓 Adventure Rank 32 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" And complete the World Quest \"Battlefield of Dice, Cats, and Cards\" 〓Event Details〓 ● After the event starts, Travelers can go to Prince at The Cat's Tail to select stages to challenge. ● This event includes 4 stages and some stages will have special victory and defeat conditions. Each stage also has specific rules related to the victory and defeat conditions. ● Fully utilize the special rules and avoid the conditions for defeat to complete these stage challenges. ● Complete stage challenges to obtain the corresponding rewards.",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Dibuka selama v7.3 berlangsung 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 32 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" Telah menyelesaikan Quest Dunia \"Perang Dadu, Kucing, dan Kartu\" 〓 Penjelasan Event 〓 ● Setelah event dimulai, Traveler dapat menuju ke tempat Prince di Cat's Tail untuk memilih stage tantangan. ● Dalam event kali ini akan ada 5 buah stage yang memiliki syarat kemenangan dan kekalahan khususnya sendiri. Beberapa stage juga memiliki aturan khusus yang berhubungan dengan syarat kemenangan atau kegagalan stage tersebut. ● Traveler harus memanfaatkan aturan khusus yang ada dengan baik dan menghindari aturan yang memicu kekalahan untuk menyelesaikan tantangan stage. ● Traveler dapat mengambil hadiah stage yang sesuai setelah menyelesaikan tantangan stage tersebut."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/233c6a90dce605704bba99efe3583062_580634854721065214.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-26T23:00:00.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Miliastra Wonderland",
+      "title": {
+        "en": "\"Contest Season\" Season Opening Announcement",
+        "id": "Pengumuman Dimulainya \"Musim Kontes\""
+      },
+      "subtitle": {
+        "en": "Contest Season",
+        "id": "Musim Kontes"
+      },
+      "desc": {
+        "en": "〓Season Duration〓 Preparation Phase: After the Version 7.3 update – 2026/12/17 09:59 Play Phase: 2026/12/17 10:00 – 2027/01/26 03:59 Showcase Phase: 2027/01/26 04:00 – End of Version 7.3 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Season Details〓 ● Each season consists of three phases: Preparation Phase, Play Phase, and Showcase Phase. ● During the Play Phase, Travelers can earn points or leaderboard scores by participating in Wonderlands that feature ranks or leaderboards. ※ In some Wonderlands, points and leaderboard scores cannot be earned through Room Mode. For specific details, please refer to the Craftsperson's configuration for each Wonderland. ● During the Preparation and Showcase Phases, Travelers can still participate in Wonderlands, though points and leaderboard scores will no longer be awarded. ● Whether a ranked Wonderland will update its leaderboard standings after the season ends depends on what the Craftsperson has planned for it! Ranks will be reset with each season.",
+        "id": "〓 Waktu Musim 〓 Periode Persiapan: Setelah update Versi 7.3 - 2026/12/17 09:59 Periode Bermain: 2026/12/17 10:00 - 2027/01/26 03:59 Periode Penampilan: 2027/01/26 04:00 - Akhir Versi 7.3 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Musim 〓 ● Satu musim terbagi menjadi tiga tahap: Periode Persiapan, Periode Bermain, dan Periode Penampilan. ● Selama periode bermain, kamu bisa mendapatkan poin kompetisi atau skor Papan Peringkat dengan berpartisipasi dalam Wonderland yang memiliki sistem Rank atau Papan Peringkat. ※ Beberapa Wonderland tidak dapat meningkatkan poin kompetisi dan skor Papan Peringkat melalui mode Ruangan. Detail spesifiknya bergantung pada rencana Pengrajin di setiap Wonderland. ● Selama periode Persiapan Musim dan periode Penampilan Musim, kamu masih dapat memainkan Wonderland tetapi tidak akan mendapatkan poin kompetisi atau skor Papan Peringkat. ● Setelah musim berganti, pembaruan daftar Wonderland yang memiliki Rank atau Papan Peringkat akan mengikuti rencana kreasi Pengrajin dari Wonderland yang bersangkutan, dan Rank akan diperbarui setiap musim."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/ab189dab91079c9f3027170b88cd13b7_654223192199728855_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-26T23:00:00.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Miliastra Wonderland",
+      "title": {
+        "en": "Participate in \"Raiment Collection: Valor Unbound\" to Obtain the \"Frostline Carver\" Manekin Cosmetics Set of Your Choice",
+        "id": "\"Apresiasi Adibusana: Keberanian Tanpa Batas\": Ikuti untuk Mendapatkan Set Kostum Manekin \"Frostline Carver\" Pilihan"
+      },
+      "subtitle": {
+        "en": "Raiment Collection: Valor Unbound",
+        "id": "Apresiasi Adibusana: Keberanian Tanpa Batas"
+      },
+      "desc": {
+        "en": "〓Event Duration〓 After the Version 7.3 update – 2027/01/27 05:59 〓Event Rewards〓 A \"Frostline Carver\" Manekin Cosmetics Set of your choice and Geodes of Replication 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Event Details〓 ● During the event, Travelers can obtain corresponding \"Treasured Insights\" and Geodes of Replication by completing Treasured Quests. Rewards from these quests are subject to a weekly limit. ● During the event, once your total accumulated \"Treasured Insights\" reach the required amount, you can claim the Manekin Cosmetics Set \"Frostline Carver.\" ● Before claiming your first component of the \"Frostline Carver\" Manekin Cosmetics Set, you may freely switch between available set rewards. Once you've claimed any component of the set, your choice will be locked and cannot be changed. ※ The Manekin Cosmetics Set \"Frostline Carver\" will be available for a limited time in the Miliastra Shop after Version 7.3 ends. Please visit the Miliastra Shop for more details.",
+        "id": "〓 Waktu Event 〓 Setelah update Versi 7.3 - 2027/01/27 05:59 〓 Hadiah Event 〓 Satu Set Kostum Manekin \"Frostline Carver\" pilihan sendiri dan Geode of Replication 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Event 〓 ● Selama event berlangsung, Traveler bisa mendapatkan \"Treasured Insight\" dan Geode of Replication dengan menyelesaikan Treasured Quest. Jumlah hadiah yang bisa didapatkan melalui Treasured Quest setiap minggunya memiliki batas maksimum. ● Selama event berlangsung, setelah total nilai \"Treasured Insight\" mencapai jumlah tertentu, kamu akan mendapatkan Set Kostum Manekin \"Frostline Carver\". ● Sebelum menerima bagian dari hadiah event Set Kostum Manekin \"Frostline Carver\" untuk pertama kalinya, Traveler bisa dengan bebas mengganti pilihan hadiah set yang dipilih. Setelah menerimanya untuk pertama kalinya, hadiah set yang sudah dipilih tidak bisa diubah lagi. ※ Set Kostum Manekin \"Frostline Carver\" akan tersedia untuk waktu terbatas di Toko Miliastra setelah Versi 7.3 berakhir. Silakan lihat detailnya di Toko Miliastra."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/4c5a61021b43650566ac999904e2ac7a_6009754779508212703_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2027-01-26T23:00:00.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
