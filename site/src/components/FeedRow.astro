@@ -30,8 +30,8 @@ const upcoming = running && it.startsAt && Date.parse(it.startsAt) > Date.now();
   <span class="fr-img kg-media">
     {it.image ? (
       <>
-        <img class="kg-media-bg" src={it.image} alt="" aria-hidden="true" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.remove()" />
-        <img class="kg-media-img" src={it.image} alt="" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.style.display='none'" />
+        <img class="kg-media-bg" src={it.image} alt={it.title} aria-hidden="true" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.remove()" />
+        <img class="kg-media-img" src={it.image} alt={it.title} referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.style.display='none'" />
       </>
     ) : (
       <span class="fr-noimg">{it.gameName}</span>

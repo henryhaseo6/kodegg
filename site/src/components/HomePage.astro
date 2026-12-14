@@ -110,7 +110,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
         <div class="hp-chips" data-quick>
           {popular.map((g) => (
             <a class:list={["hp-chip", { rbx: g.r }]} href={g.h}>
-              {g.i && <img src={g.i} alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />}
+              {g.i && <img src={g.i} alt={g.n} aria-hidden="true" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />}
               <span>{g.n}</span>
               <b>{g.c}</b>
             </a>
@@ -174,7 +174,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
         <ul class="hp-trend">
           {trending.map((g) => (
             <li>
-              <span class="hp-ic">{g.cover && <img src={g.cover} alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.style.display='none'" />}</span>
+              <span class="hp-ic">{g.cover && <img src={g.cover} alt={g.name} aria-hidden="true" width="40" height="40" loading="lazy" decoding="async" onerror="this.style.display='none'" />}</span>
               <span class="hp-tx">
                 {g.hasCodes ? <a href={L(`/game/${g.slug}`)}>{g.name}</a> : <span>{g.name}</span>}
                 <small>{(g.genreLabels ?? []).slice(0, 2).join(" · ")}{g.rating ? ` · ★ ${g.rating}` : ""}</small>
@@ -198,7 +198,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
             {ending.map((it) => (
               <li>
                 <button type="button" class="hp-row" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
-                  <span class="hp-ic sm"><img src={iconUrl(it.game)} alt="" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
+                  <span class="hp-ic sm"><img src={iconUrl(it.game)} alt={it.gameName} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
                   <span class="hp-tx">
                     <span class="hp-t">{it.title}</span>
                     <small>{it.gameName} · {it.type === "banner" ? "BANNER" : "EVENT"}</small>
@@ -231,7 +231,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
               <li>
                 <a class="hp-row" href={`${L("/roblox/")}${g.slug}/`}>
                   <span class="hp-rank">{String(i + 1).padStart(2, "0")}</span>
-                  <span class="hp-ic sm"><img src={g.icon} alt="" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
+                  <span class="hp-ic sm"><img src={g.icon} alt={g.name} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
                   <span class="hp-tx">
                     <span class="hp-t">{g.name}</span>
                     {g.players ? (

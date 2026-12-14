@@ -115,7 +115,7 @@ function fmtPlayers(n) {
             <span class="rb-count"><span data-count>{games.length}</span> {id ? "game" : "games"}</span>
           </div>
         )}
-        <div class="rb-head" aria-hidden="true"><span>#</span><span>GAME</span><span>{id ? "PEMAIN" : "PLAYERS"}</span><span>GENRE</span><span>{id ? "KODE" : "CODES"}</span><span>✓</span></div>
+        <div class="rb-head" aria-hidden="true"><span>#</span><span>GAME</span><span title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}>{id ? "PEMAIN" : "PLAYERS"}</span><span>GENRE</span><span>{id ? "KODE" : "CODES"}</span><span>✓</span></div>
         <div data-grid>
           {games.map((g) => (
             <a
@@ -130,16 +130,24 @@ function fmtPlayers(n) {
             >
               <span class="rb-rank" data-rank></span>
               <span class="rb-g">
-                <span class="rb-ic"><img src={g.icon} alt="" width="30" height="30" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'" /></span>
+                <span class="rb-ic"><img src={g.icon} alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
                 <span class="rb-name">{g.name}</span>
               </span>
-              <span class="rb-pl" title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}><i aria-hidden="true"></i><b>{fmtPlayers(g.players || 0)}</b> <span class="rb-pl-lb">{id ? "sedang main" : "playing now"}</span></span>
+              <span class="rb-pl"><i aria-hidden="true"></i><b>{fmtPlayers(g.players || 0)}</b> <span class="rb-pl-lb">{id ? "sedang main" : "playing now"}</span></span>
               <span class="rb-gen">{g.genres.slice(0, 2).map((k) => RGENRE[k] ?? k).join(" · ")}</span>
               <span class:list={["rb-n", { zero: !g.activeCount }]}>{g.activeCount > 0 ? `${g.activeCount} ${id ? "kode" : "codes"}` : (id ? "arsip" : "archive")}</span>
               <span class="rb-ver" title={g.verified ? (id ? "Kode dikonfirmasi situs editorial" : "Codes confirmed by an editorial site") : undefined}>{g.verified ? "✓" : ""}</span>
             </a>
           ))}
         </div>
+        {/* Satu penanganan ikon rusak untuk semua kartu, bukan onerror di tiap
+            <img> (1.271 kali, ±45 byte masing-masing) — hub ini mepet batas 1 MB. */}
+        <script is:inline>
+          document.addEventListener("error", (e) => {
+            const t = e.target;
+            if (t && t.tagName === "IMG" && t.closest(".rb-ic")) t.style.visibility = "hidden";
+          }, true);
+        </script>
         <p data-empty class="rb-empty" style="display:none;">{id ? "Game tidak ditemukan." : "No games found."}</p>
         <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
         <AdSlot kind="inline" lang={lang} />

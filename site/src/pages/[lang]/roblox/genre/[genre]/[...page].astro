@@ -5,6 +5,7 @@
 // berisi ≤ HUB_PER_PAGE tautan ke halaman game, semuanya HTML statis (tanpa
 // filter/paginasi JS), supaya Google bisa menelusuri ke tiap game. Sekaligus
 // jadi halaman untuk kueri generik "kode roblox {genre}".
+import { judulPas } from "../../../../../lib/judul.mjs";
 import AdSlot from "../../../../../components/AdSlot.astro";
 import Base from "../../../../../layouts/Base.astro";
 import Header from "../../../../../components/Header.astro";
@@ -49,11 +50,11 @@ const paths = { id: genreHubPath("id", slug, pageNo), en: genreHubPath("en", slu
 const contoh = hub.games.slice(0, 3).map((g) => g.name).join(", ");
 const meta = id
   ? {
-      title: `Kode Roblox ${label} ${my}${hal} — ${hub.games.length} Game | KodeGG`,
+      title: judulPas([`Kode Roblox ${label} ${my}${hal} — ${hub.games.length} Game | KodeGG`, `Kode Roblox ${label} ${my}${hal} | KodeGG`, `Kode Roblox ${label} ${my}${hal}`]),
       desc: `Kode aktif ${my} untuk ${hub.games.length} game Roblox ${label} (${contoh}, dll). ${nf.format(totalKode)} kode, diurutkan dari game paling ramai, diperbarui tiap jam.`,
     }
   : {
-      title: `Roblox ${label} Game Codes ${my}${hal} — ${hub.games.length} Games | KodeGG`,
+      title: judulPas([`Roblox ${label} Game Codes ${my}${hal} — ${hub.games.length} Games | KodeGG`, `Roblox ${label} Game Codes ${my}${hal} | KodeGG`, `Roblox ${label} Game Codes ${my}${hal}`]),
       desc: `Active ${my} codes for ${hub.games.length} Roblox ${label} games (${contoh}, and more). ${nf.format(totalKode)} codes, sorted by most played, updated hourly.`,
     };
 

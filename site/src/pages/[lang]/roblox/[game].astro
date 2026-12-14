@@ -1,5 +1,6 @@
 ---
 // Halaman kode Roblox per-game: /{lang}/roblox/{slug}. Sumber: RoCodes.gg.
+import { judulPas } from "../../../lib/judul.mjs";
 import AdSlot from "../../../components/AdSlot.astro";
 import { dateTime } from "../../../lib/time.mjs";
 import Base from "../../../layouts/Base.astro";
@@ -131,11 +132,11 @@ if (g.players > 0) {
 
 const meta = id
   ? {
-      title: `Kode Roblox ${g.name} ${my} — Terbaru & Aktif | KodeGG`,
+      title: judulPas([`Kode Roblox ${g.name} ${my} — Terbaru & Aktif | KodeGG`, `Kode Roblox ${g.name} ${my} | KodeGG`, `Kode Roblox ${g.name} ${my}`, `Kode ${g.name} ${my}`]),
       desc: `Semua kode ${g.name} (Roblox) yang aktif ${my} + arsip. ${g.active.length} kode aktif, diperbarui otomatis dari RoCodes.`,
     }
   : {
-      title: `${g.name} Codes ${my} — Latest Roblox Codes | KodeGG`,
+      title: judulPas([`${g.name} Codes ${my} — Latest Roblox Codes | KodeGG`, `${g.name} Roblox Codes ${my} | KodeGG`, `${g.name} Codes ${my} | KodeGG`, `${g.name} Codes ${my}`]),
       desc: `All active ${g.name} (Roblox) codes for ${my} + archive. ${g.active.length} active codes, auto-updated from RoCodes.`,
     };
 
