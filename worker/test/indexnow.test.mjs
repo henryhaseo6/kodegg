@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { urlBerubah, urlSitemap, badan, kirim, KUNCI, MAKS_URL } from "../src/indexnow.mjs";
+import { urlBerubah, urlSitemap, urlSitemapSemua, adalahIndeksSitemap, badan, kirim, KUNCI, MAKS_URL } from "../src/indexnow.mjs";
 
 const S = "https://kodegg.com";
 
@@ -42,4 +42,22 @@ test("kiriman dipecah per 10.000 URL", async () => {
   const hasil = await kirim(urls, { fetchFn: async (u, o) => (panggil.push(JSON.parse(o.body).urlList.length), { status: 202 }) });
   assert.deepEqual(panggil, [MAKS_URL, 5]);
   assert.deepEqual(hasil.map((h) => h.status), [202, 202]);
+});
+
+test("urlSitemapSemua: indeks sitemap diikuti ke anak-anaknya, sitemap biasa dibaca langsung", async () => {
+  const indeks = `<?xml version="1.0"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://kodegg.com/sitemap-a.xml</loc></sitemap><sitemap><loc>https://kodegg.com/sitemap-b.xml</loc></sitemap></sitemapindex>`;
+  const a = `<urlset><url><loc>https://kodegg.com/id/</loc></url><url><loc>https://kodegg.com/en/</loc></url></urlset>`;
+  const b = `<urlset><url><loc>https://kodegg.com/en/roblox/x/</loc></url></urlset>`;
+  const peta = { "https://kodegg.com/sitemap.xml": indeks, "https://kodegg.com/sitemap-a.xml": a, "https://kodegg.com/sitemap-b.xml": b };
+  const diambil = [];
+  const ambil = async (u) => (diambil.push(u), peta[u]);
+  assert.equal(adalahIndeksSitemap(indeks), true);
+  assert.equal(adalahIndeksSitemap(a), false);
+  assert.deepEqual(await urlSitemapSemua("https://kodegg.com/sitemap.xml", ambil), [
+    "https://kodegg.com/id/",
+    "https://kodegg.com/en/",
+    "https://kodegg.com/en/roblox/x/",
+  ]);
+  assert.equal(diambil.length, 3);
+  assert.deepEqual(await urlSitemapSemua("https://kodegg.com/sitemap-a.xml", ambil), ["https://kodegg.com/id/", "https://kodegg.com/en/"]);
 });

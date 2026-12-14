@@ -46,6 +46,19 @@ export function urlBerubah({ baru = [], baruRoblox = [], bulkRoblox = [], slugMo
 /** Semua <loc> dari sitemap.xml. */
 export const urlSitemap = (xml) => [...String(xml).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 
+/** Apakah XML ini indeks sitemap (<sitemapindex>) — <loc>-nya sitemap anak, bukan halaman. */
+export const adalahIndeksSitemap = (xml) => /<sitemapindex[\s>]/.test(String(xml));
+
+/** Semua URL halaman dari sitemap; indeks sitemap diikuti ke anak-anaknya.
+ *  `ambil(url)` → teks XML (disuntikkan supaya bisa diuji tanpa jaringan). */
+export async function urlSitemapSemua(akar, ambil) {
+  const xml = await ambil(akar);
+  if (!adalahIndeksSitemap(xml)) return urlSitemap(xml);
+  const out = [];
+  for (const anak of urlSitemap(xml)) out.push(...urlSitemap(await ambil(anak)));
+  return out;
+}
+
 /** Badan kiriman IndexNow; hanya URL milik situs ini (selain itu ditolak 422). */
 export function badan(urls, situs = SITUS) {
   const host = new URL(situs).host;
