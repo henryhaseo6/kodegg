@@ -21,6 +21,7 @@ const { lang, data } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const PAGE = 12; // baris per halaman
+const ARSIP_TAMPIL = 40; // kartu arsip (event/berita yang sudah lewat) yang ikut di halaman
 const fmtNum = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
 const nowMs = Date.now();
 
@@ -58,7 +59,7 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
       <span class="fp-strip-lb">{id ? "BERAKHIR SEGERA" : "ENDING SOON"}</span>
       {ending.map((it) => (
         <button type="button" class="fp-end" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
-          <img src={iconUrl(it.game)} alt="" width="28" height="28" loading="lazy" onerror="this.style.visibility='hidden'" />
+          <img src={iconUrl(it.game)} alt={it.gameName} aria-hidden="true" width="28" height="28" loading="lazy" onerror="this.style.visibility='hidden'" />
           <span><b>{it.title}</b><small>{it.gameName}</small></span>
           <i data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</i>
         </button>
@@ -84,7 +85,10 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
       </div>
       <div data-grid>
         {data.items.map((it) => <FeedRow it={it} lang={lang} />)}
-        {data.archive.map((it) => <FeedRow it={it} lang={lang} archived />)}
+        {/* Arsip dibatasi ARSIP_TAMPIL terbaru: dulu ~370 kartu arsip (masing-masing
+            membawa data panel baca ±1,6 KB) membuat halaman ini ~2 MB, lewat batas
+            lunak 1 MB Bing (Site Scan 14 Des 2026). */}
+        {data.archive.slice(0, ARSIP_TAMPIL).map((it) => <FeedRow it={it} lang={lang} archived />)}
       </div>
       <p data-empty class="fp-empty" style="display:none;">{tr("feed.empty")}</p>
       <nav data-pager class="kp-pager" aria-label="Pagination"></nav>

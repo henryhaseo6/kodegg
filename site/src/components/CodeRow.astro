@@ -80,7 +80,7 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
   }
   {!hideGame && (<div class="kr-game">
     <span class="kr-ic">
-      {card.icon && <img src={card.icon} alt="" width="22" height="22" loading="lazy" decoding="async" onerror="this.style.display='none'" />}
+      {card.icon && <img src={card.icon} alt={card.name} aria-hidden="true" width="22" height="22" loading="lazy" decoding="async" onerror="this.style.display='none'" />}
     </span>
     {
       linkGame && gameHref ? (

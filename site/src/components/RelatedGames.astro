@@ -17,7 +17,7 @@ const { lang, title, items = [], accent = "var(--acc)", side = false } = Astro.p
         {items.map((it) => (
           <li>
             <a class="rg-card" href={it.href}>
-              <span class="rg-ic">{it.icon && <img src={it.icon} alt="" width="40" height="40" loading="lazy" decoding="async" />}</span>
+              <span class="rg-ic">{it.icon && <img src={it.icon} alt={it.name} aria-hidden="true" width="40" height="40" loading="lazy" decoding="async" />}</span>
               <span class="rg-tx">
                 <span class="rg-nm">{it.name}</span>
                 {it.meta && <span class="rg-mt">{it.meta}</span>}

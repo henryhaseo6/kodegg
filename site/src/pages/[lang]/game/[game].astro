@@ -2,6 +2,7 @@
 // Halaman per-game — fokus satu game: kode aktif + event berlangsung + tautan
 // karakter. Di-generate untuk tiap game berkode × bahasa. Bagus untuk SEO
 // ("genshin impact kode redeem"). Template untuk semua game.
+import { judulPas } from "../../../lib/judul.mjs";
 import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
@@ -118,8 +119,8 @@ const my = monthYear(lang);
 const klaimAktif = gameCodes.length > 0 || gameBasi.length === 0;
 const meta = {
   title: id
-    ? `Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`
-    : `${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`,
+    ? judulPas([`Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my}`, `Kode ${gameMeta.name} ${my}`])
+    : judulPas([`${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`, `${gameMeta.name} Redeem Codes ${my} — KodeGG`, `${gameMeta.name} Redeem Codes ${my}`, `${gameMeta.name} Codes ${my}`]),
   desc: id
     ? `Kode redeem ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Diperbarui otomatis tiap jam.`
     : `Latest active ${gameMeta.name} redeem codes for ${my} plus live events. Auto-updated hourly.`,
