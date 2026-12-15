@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { catatVersi, sidik, susunTerkini, simpanDeskripsi, bacaTerkini } from "../src/deskripsi-db.mjs";
-import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode } from "../src/deskripsi-kode.mjs";
+import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode } from "../src/deskripsi-kode.mjs";
 
 const T1 = "2026-12-15T10:00:00.000Z";
 const T2 = "2026-12-15T11:00:00.000Z";
@@ -173,4 +173,17 @@ test("kunciKode: varian tanda baca/huruf besar dianggap kode yang sama (kasus ny
   assert.notEqual(kunciKode("CCU 777"), kunciKode("CCU"));
   assert.equal(kunciKode("$1.2M"), "12m");
   assert.equal(kunciKode("!!!"), "!!!", "kode tanpa huruf/angka tetap punya kunci");
+});
+
+test("golongkanKode: lima kasus nyata 15 Des + beda huruf besar/kecil", () => {
+  const j = (k, a, r) => golongkanKode(k, a, r).jenis;
+  assert.equal(j("WINTERCUP", ["WINTERCUP"], []), "aktif");
+  assert.deepEqual(golongkanKode("GRAILWAR!", ["GRAILWAR"], []), { jenis: "ejaan-aktif", cocok: "GRAILWAR" });
+  assert.equal(j("10,000LIKES", ["10000LIKES"], []), "ejaan-aktif");
+  assert.equal(j("Farm", ["FARM"], []), "ejaan-aktif", "beda huruf besar/kecil = ejaan lain, bukan dibuang");
+  assert.equal(j("Farm", [], ["FARM"]), "arsip", "kode yang sama sudah mati");
+  assert.equal(j("YBA:NU", [], ["ybanu"]), "ejaan-arsip");
+  assert.equal(j("$1.2M", ["UPDATE1"], ["1.2M?"]), "ejaan-arsip");
+  assert.equal(j("UPDATE4.5", ["UPDATE4"], []), "baru");
+  assert.equal(j("Farm", ["FARM"], ["Farm"]), "ejaan-aktif", "kode aktif menang atas arsip");
 });

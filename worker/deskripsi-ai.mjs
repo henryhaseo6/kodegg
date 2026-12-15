@@ -18,7 +18,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
-import { antrean, bagian, terapkanHasil, susunKodeAi, munculUtuh, kunciKode } from "./src/deskripsi-kode.mjs";
+import { antrean, bagian, terapkanHasil, susunKodeAi, munculUtuh, golongkanKode } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -73,10 +73,20 @@ if (perintah === "status") {
   // berkas apa pun. Juga ditambahkan ke laporan-YYYY-MM.md (riwayat temuan).
   if (r.temuan.length) {
     const rb = bacaRoblox(DATA);
-    const kunci = (g, k) => `${g}\u0000${kunciKode(k)}`;
-    const aktif = new Set((rb.active ?? []).map((c) => kunci(c.game, c.code)));
-    const arsip = new Set((rb.archive ?? []).map((c) => kunci(c.game, c.code)));
-    const status = (g, k) => (aktif.has(kunci(g, k)) ? "sudah aktif di situs" : arsip.has(kunci(g, k)) ? "ada di ARSIP (expired)" : "BELUM ADA di data kita");
+    const aktifPer = {}, arsipPer = {};
+    for (const c of rb.active ?? []) (aktifPer[c.game] ??= []).push(c.code);
+    for (const c of rb.archive ?? []) (arsipPer[c.game] ??= []).push(c.code);
+    // Golongan yang sama dengan yang dipakai situs (lihat golongkanKode).
+    const status = (g, k) => {
+      const { jenis, cocok } = golongkanKode(k, aktifPer[g], arsipPer[g]);
+      return {
+        aktif: "sudah aktif di situs",
+        "ejaan-aktif": `ejaan lain dari kode aktif ${cocok} (tampil sebagai ejaan lain)`,
+        arsip: "ada di ARSIP (expired) — tidak tampil",
+        "ejaan-arsip": `mirip kode ARSIP ${cocok}, ejaan beda — tampil sebagai kode deskripsi`,
+        baru: "BELUM ADA di data kita — tampil sebagai kode deskripsi",
+      }[jenis];
+    };
     const baris = r.temuan.map(({ game, kode }) => {
       const g = rb.games?.[game] ?? {};
       // Baris konteks: utamakan baris yang menyebut kodenya UTUH dan tampak
