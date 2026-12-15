@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { catatVersi, sidik, susunTerkini, simpanDeskripsi, bacaTerkini } from "../src/deskripsi-db.mjs";
-import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode, bedaBaris } from "../src/deskripsi-kode.mjs";
+import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode, bedaBaris, kodeMirip } from "../src/deskripsi-kode.mjs";
 
 const T1 = "2026-12-15T10:00:00.000Z";
 const T2 = "2026-12-15T11:00:00.000Z";
@@ -198,4 +198,16 @@ test("terapkanHasil: rinci membawa kode, hadiah, ragu & catatan AI", () => {
   const terkini = { a: { teks: 'Use "X" to get X Chat Title\nALPHA TESTING', sidik: "s", sejak: T2 } };
   const r = terapkanHasil({ masukan: [{ game: "a", sidik: "s", kode: [{ kode: "X", hadiah: "X Chat Title" }], ragu: ["ALPHA"], catatan: "ALPHA cuma nama mode." }], terkini, now: T2 });
   assert.deepEqual(r.rinci, [{ game: "a", sidik: "s", kode: [{ kode: "X", hadiah: "X Chat Title" }], ragu: ["ALPHA"], catatan: "ALPHA cuma nama mode." }]);
+});
+
+test("kodeMirip: singkatan ejaan (Anime Eternal 16 Des) tapi ketat soal angka", () => {
+  const aktif = ["Update60Part2", "Update60", "Update59", "Update60P4", "Update60P3", "UPDATE5", "RELEASE"];
+  assert.equal(kodeMirip("Update60Part4", aktif), "Update60P4");
+  assert.equal(kodeMirip("Update60Part3", aktif), "Update60P3");
+  assert.equal(kodeMirip("UPDATE4", aktif), null, "angka beda = kode beda");
+  assert.equal(kodeMirip("Update60Part5", aktif), null);
+  assert.equal(kodeMirip("REL", aktif), null, "tanpa angka tak pernah dicocokkan");
+  assert.equal(kodeMirip("Update60", ["Update60Part2"]), null, "jumlah potongan beda");
+  assert.equal(kodeMirip("LIKES10K", ["LIKE10K"]), "LIKE10K");
+  assert.equal(kodeMirip("Update60P4", ["update60p4"]), null, "sama persis (beda huruf besar) bukan urusan fungsi ini");
 });

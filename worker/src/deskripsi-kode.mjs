@@ -96,6 +96,42 @@ export function bedaBaris(lama, baru) {
   return { tambah: B.filter((l) => !sL.has(l)), hapus: L.filter((l) => !sB.has(l)) };
 }
 
+/**
+ * Kode aktif yang kemungkinan SAMA tapi ditulis sumber dengan singkatan — mis.
+ * deskripsi resmi Anime Eternal "Update60Part4" vs Den/RoCodes "Update60P4"
+ * (16 Des 2026). Kecocokan dipakai untuk menempelkan ejaan deskripsi sebagai
+ * "ejaan lain" di kartu kode aktifnya (keputusan pemilik situs: satu kode, dua
+ * tulisan yang bisa dicoba). Tak ada yang disembunyikan — kalaupun tebakannya
+ * salah, kedua tulisan tetap tampil dan bisa disalin. Aturannya sengaja ketat:
+ *   - keduanya dipecah jadi potongan huruf/angka (setelah kunciKode):
+ *     update|60|part|4 vs update|60|p|4 — jumlah potongan harus sama;
+ *   - semua potongan ANGKA harus sama persis, dan minimal ada satu angka
+ *     (UPDATE4 vs UPDATE5 → beda; RELEASE vs REL → tanpa angka, tak dicocokkan);
+ *   - tiap potongan HURUF sama, atau yang satu awalan yang lain (p ⊂ part);
+ *   - minimal satu potongan huruf memang berbeda (kalau tidak, itu kode yang
+ *     sama dan sudah ditangani golongkanKode).
+ * @returns {string|null} kode pembanding yang mirip, atau null
+ */
+export function kodeMirip(kode, kandidat = []) {
+  const potong = (k) => kunciKode(k).match(/[0-9]+|[^0-9]+/g) ?? [];
+  const a = potong(kode);
+  if (!a.some((x) => /^[0-9]+$/.test(x))) return null;
+  for (const c of kandidat) {
+    const b = potong(c);
+    if (b.length !== a.length) continue;
+    let beda = false, cocok = true;
+    for (let i = 0; i < a.length && cocok; i++) {
+      const x = a[i], y = b[i];
+      const angka = /^[0-9]+$/.test(x);
+      if (angka !== /^[0-9]+$/.test(y)) cocok = false;
+      else if (angka) cocok = x === y;
+      else if (x !== y) { beda = true; cocok = x.startsWith(y) || y.startsWith(x); }
+    }
+    if (cocok && beda) return c;
+  }
+  return null;
+}
+
 /** Teks hadiah ada di deskripsi apa adanya (spasi/baris baru disamakan). */
 export function adaVerbatim(teks, potongan) {
   const rapi = (s) => String(s ?? "").replace(/\s+/g, " ").trim();

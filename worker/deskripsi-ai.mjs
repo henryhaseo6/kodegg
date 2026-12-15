@@ -18,7 +18,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
-import { antrean, bagian, terapkanHasil, susunKodeAi, golongkanKode, bedaBaris } from "./src/deskripsi-kode.mjs";
+import { antrean, bagian, terapkanHasil, susunKodeAi, golongkanKode, bedaBaris, kodeMirip } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -68,6 +68,9 @@ function susunLaporan(r, { label, sisa }) {
   for (const c of rb.archive ?? []) (arsipPer[c.game] ??= []).push(c.code);
   const nasib = (g, k) => {
     const { jenis, cocok } = golongkanKode(k, aktifPer[g], arsipPer[g]);
+    // Sama dengan situs: singkatan ejaan sumber → ejaan lain di kartu aktif.
+    const mirip = jenis === "baru" ? kodeMirip(k, aktifPer[g]) : null;
+    if (mirip) return `singkatan sumber: kode aktif ${mirip} (mis. P4 vs Part4) → tampil sebagai ejaan lain di kartu itu`;
     return {
       aktif: "sudah aktif di situs",
       "ejaan-aktif": `ejaan lain dari kode aktif ${cocok} → tampil sebagai ejaan lain`,
