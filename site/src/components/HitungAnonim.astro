@@ -1,0 +1,111 @@
+---
+// Penghitung anonim pemakaian situs — pasangan functions/api/hitung.js (Des
+// 2026). Yang dihitung & alasannya: worker/src/hitung-core.mjs. Hanya jenis
+// kejadian + kunci (mis. "salin", "roblox/fisch"); tanpa ID perangkat, IP,
+// cookie, atau penyimpanan apa pun di browser. Lihat halaman Privasi.
+//
+// Kejadian dikumpulkan lalu dikirim sekaligus (maks 4 detik kemudian, atau saat
+// halaman ditinggalkan — fetch keepalive tetap terkirim walau pindah halaman).
+// Di mode dev tak ada yang dikirim; kejadian dicatat di window.__kgHitungLog
+// untuk diperiksa.
+---
+
+<script>
+  type Kejadian = [string, string];
+  const PROD = import.meta.env.PROD;
+  const antrian: Kejadian[] = [];
+  const sudah = new Set<string>(); // satu kejadian identik dihitung sekali per halaman
+  let timer = 0;
+
+  function kirim() {
+    clearTimeout(timer);
+    timer = 0;
+    while (antrian.length) {
+      const e = antrian.splice(0, 20);
+      if (!PROD) {
+        ((window as any).__kgHitungLog ??= []).push(...e);
+        continue;
+      }
+      fetch("/api/hitung", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ e }),
+        keepalive: true,
+      }).catch(() => {});
+    }
+  }
+
+  /** Catat satu kejadian. `unik` = penanda tambahan supaya klik berulang pada hal yang sama tak dihitung dobel. */
+  function hitung(jenis: string, kunci: string, unik = "") {
+    if (!kunci) return;
+    const tanda = `${jenis}|${kunci}|${unik}`;
+    if (sudah.has(tanda)) return;
+    sudah.add(tanda);
+    antrian.push([jenis, kunci]);
+    if (antrian.length >= 20) kirim();
+    else if (!timer) timer = window.setTimeout(kirim, 4000);
+  }
+  (window as any).kgHitung = hitung;
+  addEventListener("pagehide", kirim);
+  document.addEventListener("visibilitychange", () => document.visibilityState === "hidden" && kirim());
+
+  /** "/id/roblox/fisch/" → "roblox/fisch"; luar situs → "luar:host". */
+  function tujuan(href: string): string {
+    try {
+      const u = new URL(href, location.href);
+      if (u.origin !== location.origin) return `luar:${u.hostname.replace(/^www\./, "")}`;
+      const p = u.pathname.replace(/^\/(id|en)(\/|$)/, "").replace(/\/+$/, "").toLowerCase();
+      return p || "beranda";
+    } catch {
+      return "";
+    }
+  }
+
+  // ---------- Klik di BERANDA, per bagian ----------
+  const BERANDA = /^\/(id|en)\/?$/.test(location.pathname);
+  function bagian(el: Element): string {
+    if (el.closest(".kc-pop, .kc-pnl")) return "cari"; // hasil Cari Cepat (juga dihitung sbg cari-klik)
+    const sec = el.closest("section[aria-labelledby]");
+    if (sec) return (sec.getAttribute("aria-labelledby") ?? "").replace(/^hp-/, "") || "lain";
+    if (el.closest(".hp-stats")) return "stats"; // kotak angka di dalam hero
+    if (el.closest(".hp-quick")) return "chip"; // "game populer" / "game kamu" di hero
+    if (el.closest(".hp-hero")) return "hero";
+    if (el.closest(".kg-bottom")) return "navbawah";
+    if (el.closest(".kg-head")) return "header";
+    if (el.closest(".kg-foot")) return "footer";
+    return "lain";
+  }
+  if (BERANDA) {
+    document.addEventListener(
+      "click",
+      (ev) => {
+        const t = ev.target as Element;
+        const a = t.closest?.("a[href]") as HTMLAnchorElement | null;
+        if (a) return hitung("beranda", `${bagian(a)}>${tujuan(a.href)}`);
+        // Baris event "berakhir segera" membuka panel, bukan pindah halaman.
+        const f = t.closest?.("[data-feed][data-game]") as HTMLElement | null;
+        if (f) hitung("beranda", `${bagian(f)}>feed:${(f.dataset.game ?? "").toLowerCase()}`);
+      },
+      true,
+    );
+  }
+
+  // ---------- Tombol SALIN (semua halaman) ----------
+  document.addEventListener(
+    "click",
+    (ev) => {
+      const t = ev.target as Element;
+      const all = t.closest?.("[data-copy-all]") as HTMLElement | null;
+      if (all) return hitung("salin", `semua:${tujuan(location.href)}`);
+      const one = t.closest?.("[data-copy]") as HTMLElement | null;
+      if (!one) return;
+      const kode = one.getAttribute("data-copy") ?? "";
+      // Kartu kode (CodeRow) membawa alamat halaman game-nya di data-href.
+      const href = (one.closest("[data-code-card][data-href]") as HTMLElement | null)?.dataset.href;
+      if (href) return hitung("salin", tujuan(href), kode);
+      const lk = (one.closest("[data-lapor-g]") as HTMLElement | null)?.dataset.laporG;
+      if (lk) hitung("salin", `komunitas:${lk}`, kode);
+    },
+    true,
+  );
+</script>

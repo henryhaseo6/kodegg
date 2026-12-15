@@ -145,6 +145,12 @@ const id = lang === "id";
     let opts: HTMLElement[] = [];
     let aktif = -1;
     let giliran = 0;
+    // Penghitung anonim (HitungAnonim.astro): pencarian yang TAK menemukan apa
+    // pun dicatat setelah pengetik berhenti 2,5 detik (bukan tiap huruf — "blo",
+    // "blox f"… bukan yang dicari), atau seketika bila langsung ditekan Enter.
+    let kosong = "";
+    let tKosong = 0;
+    const hitung = (j: string, k: string) => (window as any).kgHitung?.(j, k);
 
     function tandai(i: number) {
       aktif = i;
@@ -174,6 +180,8 @@ const id = lang === "id";
       const q = core.kueri(mentah);
       const ini = ++giliran;
       if (q.r.length < 2) {
+        clearTimeout(tKosong);
+        kosong = "";
         tutup();
         box!.innerHTML = "";
         if (panel) ov?.toggleAttribute("data-ada", false);
@@ -207,6 +215,12 @@ const id = lang === "id";
         h += hg.map(({ g }) => `<a class="kc-opt" role="option" href="${esc(urlGame(g))}">${htmlGame(g as Game)}</a>`).join("");
       }
       if (!hk.length && !hg.length) h += `<div class="kc-info">${esc(core.miripKode(mentah) ? T.kodeTak : T.kosong)}</div>`;
+      clearTimeout(tKosong);
+      kosong = !hk.length && !hg.length ? mentah.trim() : "";
+      if (kosong) {
+        const q = kosong;
+        tKosong = window.setTimeout(() => input!.value.trim() === q && hitung("cari-kosong", q), 2500);
+      }
       h += `<button type="submit" class="kc-opt kc-all" role="option">› ${esc(T.semua(mentah.trim()))}</button>`;
       // Enter langsung ke hasil teratas hanya bila cocoknya meyakinkan; hasil
       // salah ketik tetap butuh panah bawah (Enter → halaman Kode, seperti dulu).
@@ -246,6 +260,16 @@ const id = lang === "id";
     });
     // Klik opsi tanpa kehilangan fokus input lebih dulu.
     box.addEventListener("mousedown", (e) => e.preventDefault());
+    // Hasil yang dipilih (klik, atau Enter → opts[aktif].click()).
+    box.addEventListener("click", (e) => {
+      const a = (e.target as Element).closest<HTMLAnchorElement>("a.kc-opt[href]");
+      if (!a) return;
+      const path = new URL(a.href, location.href).pathname.replace(/^\/(id|en)\//, "").replace(/\/+$/, "");
+      hitung("cari-klik", (a.classList.contains("kc-kd") ? "kode:" : "") + path);
+    });
+    form.addEventListener("submit", () => {
+      if (kosong && input.value.trim() === kosong) hitung("cari-kosong", kosong);
+    });
     if (!panel) {
       form.addEventListener("focusout", (e) => {
         if (!form.contains(e.relatedTarget as Node)) tutup();
