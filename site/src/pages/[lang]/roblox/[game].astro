@@ -279,8 +279,9 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
           {g.deskripsi.length > 0 && !g.hilangSejak && (
             <a class="gp-jump" href="#kode-deskripsi">
               {id
-                ? `+${g.deskripsi.length} kode dari deskripsi resmi game ↓`
-                : `+${g.deskripsi.length} code${g.deskripsi.length === 1 ? "" : "s"} from the official game description ↓`}
+                ? `+${g.deskripsi.length} kode dari deskripsi resmi game `
+                : `+${g.deskripsi.length} code${g.deskripsi.length === 1 ? "" : "s"} from the official game description `}
+              <span class="gp-panah" aria-hidden="true">↓</span>
             </a>
           )}
           {g.verifiedCount > 0 && (
