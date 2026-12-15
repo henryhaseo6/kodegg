@@ -1,0 +1,141 @@
+// KODE DARI DESKRIPSI — antrean baca AI & penyimpan hasilnya (15 Des 2026).
+//
+// Pasangan deskripsi-db.mjs. Alurnya:
+//   1. Bot mencatat tiap versi deskripsi (terkini.json + riwayat bulanan).
+//   2. `antrean` = game yang versi deskripsinya BELUM dibaca AI (sidik versi
+//      terkini ≠ sidik versi yang terakhir dibaca). Deskripsi yang tak berubah
+//      tak pernah dibaca ulang.
+//   3. AI (sementara: jadwal Claude Code; kelak: Claude API) membaca antrean
+//      memakai instruksi di worker/AI-DESKRIPSI.md dan menulis JSON hasil.
+//   4. `terapkanHasil` memeriksa hasil itu SEBELUM disimpan ke kode-ai.json.
+//
+// PAGAR UTAMA: kode wajib muncul PERSIS (huruf per huruf, dengan batas kata) di
+// teks versi yang dibaca. AI bisa mengarang atau "membetulkan" kode
+// (Update60Part4 → Update60P4); pagar ini mengubah kesalahan semacam itu dari
+// kode palsu jadi sekadar kode yang terlewat. Teks deskripsi ditulis pihak
+// ketiga — diperlakukan sebagai data, tak pernah sebagai perintah.
+
+const BENTUK_KODE = /^[\w!.\-' ]{2,40}$/;
+const ALNUM = /[A-Za-z0-9]/;
+
+/** true kalau `kode` muncul utuh di `teks` (tak menempel ke huruf/angka lain). */
+export function munculUtuh(teks, kode) {
+  const t = String(teks ?? "");
+  const k = String(kode ?? "");
+  if (!k) return false;
+  for (let i = t.indexOf(k); i >= 0; i = t.indexOf(k, i + 1)) {
+    const sebelum = i > 0 ? t[i - 1] : "";
+    const sesudah = t[i + k.length] ?? "";
+    // Batas kata hanya berlaku bila ujung kodenya sendiri huruf/angka: "!50K"
+    // boleh menempel ke spasi atau tanda baca apa pun.
+    const kiriOk = !ALNUM.test(k[0]) || !ALNUM.test(sebelum);
+    const kananOk = !ALNUM.test(k[k.length - 1]) || !ALNUM.test(sesudah);
+    if (kiriOk && kananOk) return true;
+  }
+  return false;
+}
+
+/**
+ * Game yang versi deskripsinya belum dibaca AI. Yang paling baru berubah
+ * didahulukan, supaya kalau satu putaran dibatasi, kode tersegar tak menunggu.
+ */
+export function antrean(terkini = {}, kodeAi = {}) {
+  const hasil = kodeAi.hasil ?? {};
+  return Object.entries(terkini)
+    .filter(([g, v]) => v && v.sidik && hasil[g]?.sidik !== v.sidik)
+    .map(([game, v]) => ({ game, sidik: v.sidik, sejak: v.sejak, teks: v.teks }))
+    .sort((a, b) => String(b.sejak).localeCompare(String(a.sejak)) || a.game.localeCompare(b.game));
+}
+
+/** Potongan ke-i (1-based) dari n bagian yang kira-kira sama besar. */
+export function bagian(list, i, n) {
+  if (!(n > 1)) return list;
+  const per = Math.ceil(list.length / n);
+  return list.slice((i - 1) * per, i * per);
+}
+
+// Kunci probe lama (desc-probe.json): huruf kecil, tanpa -_! di kedua ujung.
+const kunciProbe = (k) => String(k).toLowerCase().replace(/^[-_!]+|[-_!]+$/g, "");
+
+/**
+ * Sejak kapan sebuah kode terlihat di deskripsi.
+ *   1. hasil baca sebelumnya untuk game yang sama (dibawa terus);
+ *   2. arsip probe deskripsi (mengamati sejak 6 Agu 2026) — token yang sudah
+ *      ada saat probe mulai dicap `awal`: tanggal persisnya tak diketahui, jadi
+ *      ditandai `sebelum` ("sudah ada sejak sebelum <tanggal>");
+ *   3. waktu versi deskripsi yang sedang dibaca.
+ */
+function sejakKode({ kode, lama, probeGame, probeMulai, versiSejak }) {
+  const dulu = (lama ?? []).find((x) => x.kode === kode);
+  if (dulu) return { sejak: dulu.sejak, ...(dulu.sebelum ? { sebelum: true } : {}) };
+  const p = probeGame?.[kunciProbe(kode)];
+  if (p) {
+    if (p.awal && probeMulai) return { sejak: new Date(probeMulai).toISOString(), sebelum: true };
+    if (p.pertama) {
+      const iso = new Date(p.pertama).toISOString();
+      if (iso < versiSejak) return { sejak: iso };
+    }
+  }
+  return { sejak: versiSejak };
+}
+
+/**
+ * Periksa & terapkan hasil baca AI.
+ *
+ * @param {object} o
+ * @param {Array<{game:string,sidik:string,kode?:string[],ragu?:string[]}>} o.masukan  JSON dari AI
+ * @param {Record<string,{teks:string,sidik:string,sejak:string}>} o.terkini
+ * @param {{hasil?:object}} [o.kodeAi]  isi kode-ai.json saat ini
+ * @param {object} [o.probe]  isi desc-probe.json (opsional, untuk tanggal "sejak")
+ * @param {string} o.now
+ * @param {string} [o.oleh]  label pembaca (model/setelan)
+ */
+export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now, oleh = "ai" }) {
+  const hasil = { ...(kodeAi.hasil ?? {}) };
+  const ditolak = [];
+  const dilewati = [];
+  let diterima = 0;
+  let game = 0;
+  if (!Array.isArray(masukan)) throw new Error("masukan harus array JSON");
+  for (const m of masukan) {
+    const g = m?.game;
+    const v = g ? terkini[g] : null;
+    if (!v) { dilewati.push({ game: g ?? null, alasan: "game tak ada di terkini.json" }); continue; }
+    // Versi yang dibaca harus versi TERKINI. Kalau deskripsinya keburu berubah,
+    // hasil ini basi — dilewati, dan versi barunya tetap di antrean.
+    if (m.sidik !== v.sidik) { dilewati.push({ game: g, alasan: "deskripsi sudah berubah sejak dibaca" }); continue; }
+    const saring = (arr, jenis) => {
+      const out = [];
+      for (const k0 of Array.isArray(arr) ? arr : []) {
+        const k = typeof k0 === "string" ? k0.trim() : "";
+        if (!k || !BENTUK_KODE.test(k)) { ditolak.push({ game: g, kode: k0, jenis, alasan: "bentuk" }); continue; }
+        if (!munculUtuh(v.teks, k)) { ditolak.push({ game: g, kode: k, jenis, alasan: "tak muncul persis di deskripsi" }); continue; }
+        if (!out.includes(k)) out.push(k);
+      }
+      return out;
+    };
+    const kode = saring(m.kode, "kode");
+    const ragu = saring(m.ragu, "ragu").filter((k) => !kode.includes(k));
+    const lama = hasil[g]?.kode;
+    hasil[g] = {
+      sidik: v.sidik,
+      versi: v.sejak,
+      kode: kode.map((k) => ({ kode: k, ...sejakKode({ kode: k, lama, probeGame: probe?.[g], probeMulai: probe?._mulai, versiSejak: v.sejak }) })),
+      ...(ragu.length ? { ragu } : {}),
+      dicek: now,
+      oleh,
+    };
+    diterima += kode.length;
+    game++;
+  }
+  return { kodeAi: { v: 1, hasil }, game, diterima, ditolak, dilewati };
+}
+
+/** kode-ai.json: urut per game, satu game per baris. */
+export function susunKodeAi(kodeAi) {
+  const h = kodeAi.hasil ?? {};
+  const baris = Object.keys(h)
+    .sort()
+    .map((g) => `${JSON.stringify(g)}:${JSON.stringify(h[g])}`);
+  return `{"v":1,"hasil":{\n${baris.join(",\n")}\n}}\n`;
+}
