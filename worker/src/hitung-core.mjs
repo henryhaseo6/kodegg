@@ -16,9 +16,16 @@
 // bisa dipakai menelusuri siapa pun. Lihat halaman Privasi.
 //
 // Karena tanpa identitas tak ada batas per orang; yang dijaga adalah UKURAN
-// tabel: kunci baru per jenis per hari dibatasi (kunci lama tetap bertambah),
-// dan satu kiriman maksimal MAKS_EVENT kejadian. Spam paling banter memenuhi
-// jatah kunci satu hari, tak bisa membengkakkan database.
+// tabel, dengan dua cara:
+//   - salin & cari-klik: kuncinya path game, dicocokkan ke DAFTAR GAME ASLI
+//     (indeks Cari Cepat, seperti suara/laporan). Kunci karangan dibuang, jadi
+//     jumlah baris per hari terbatas sendiri oleh jumlah game (±1.300 × awalan)
+//     — tak perlu jatah, dan tetap lengkap berapa pun trafiknya.
+//   - cari-kosong & beranda (teks/tujuan bebas): kunci BARU per jenis per hari
+//     dibatasi MAKS_KUNCI; kunci lama tetap bertambah. Bila indeks game gagal
+//     dimuat, batas ini berlaku juga untuk salin & cari-klik.
+// Satu kiriman maksimal MAKS_EVENT kejadian. Spam paling banter memenuhi jatah
+// kunci teks-bebas satu hari, tak bisa membengkakkan database.
 //
 // Murni: dipakai functions/api/hitung.js (D1) dan dites di Node
 // (worker/test/hitung-core.test.mjs).
@@ -42,7 +49,11 @@ export const POLA = {
 };
 export const JENIS = Object.keys(POLA);
 export const MAKS_EVENT = 20; // kejadian per kiriman
-export const MAKS_KUNCI = 1000; // kunci BARU per jenis per hari
+export const MAKS_KUNCI = 1000; // kunci BARU per jenis per hari (jenis tanpa daftar sah)
+/** Jenis yang kuncinya path game → divalidasi ke daftar game, tanpa jatah kunci. */
+export const JENIS_GAME = ["salin", "cari-klik"];
+/** "semua:roblox/fisch" → "roblox/fisch" */
+const pathGame = (k) => k.replace(/^(semua|komunitas|kode):/, "");
 
 export const SKEMA = [
   `CREATE TABLE IF NOT EXISTS hitung (
@@ -57,9 +68,10 @@ export const rapikanCari = (s) =>
 /**
  * Saring kiriman [[jenis, kunci], …] → Map "jenis\u0000kunci" → jumlah.
  * Kejadian tak sah dibuang diam-diam (yang sah tetap dihitung); null bila
- * bentuk kirimannya sendiri salah.
+ * bentuk kirimannya sendiri salah. `gameSah` (Set "roblox/fisch", …): bila
+ * diberikan, kunci salin & cari-klik harus menunjuk game yang benar-benar ada.
  */
-export function saring(e) {
+export function saring(e, { gameSah = null } = {}) {
   if (!Array.isArray(e) || e.length === 0 || e.length > MAKS_EVENT) return null;
   const out = new Map();
   for (const x of e) {
@@ -68,6 +80,7 @@ export function saring(e) {
     if (!JENIS.includes(j) || typeof k0 !== "string") continue;
     const k = j === "cari-kosong" ? rapikanCari(k0) : k0;
     if (!POLA[j].test(k)) continue;
+    if (gameSah && JENIS_GAME.includes(j) && !gameSah.has(pathGame(k))) continue;
     const kunci = `${j}\u0000${k}`;
     out.set(kunci, (out.get(kunci) ?? 0) + 1);
   }
@@ -91,8 +104,14 @@ export async function pastikanSkema(db) {
 
 const berubah = (r) => Number(r?.meta?.changes ?? r?.changes ?? 0); // D1 vs node:sqlite
 
-/** Tambahkan hasil saring() ke hitungan hari ini (WIB). @returns jumlah kejadian tercatat */
-export async function catat(db, peta, now = Date.now()) {
+/**
+ * Tambahkan hasil saring() ke hitungan hari ini (WIB).
+ * `tanpaBatas`: jenis yang bebas dari MAKS_KUNCI — HANYA bila kuncinya sudah
+ * divalidasi ke daftar game (saring dengan gameSah), kalau tidak spam bisa
+ * membuat kunci tanpa batas.
+ * @returns jumlah kejadian tercatat
+ */
+export async function catat(db, peta, now = Date.now(), { tanpaBatas = [] } = {}) {
   const hari = hariWIB(now);
   let n = 0;
   for (const [kunci, tambah] of peta) {
@@ -110,7 +129,7 @@ export async function catat(db, peta, now = Date.now()) {
            SELECT ?, ?, ?, ? WHERE (SELECT COUNT(*) FROM hitung WHERE hari = ? AND jenis = ?) < ?
            ON CONFLICT (hari, jenis, kunci) DO UPDATE SET n = n + excluded.n`,
       )
-      .bind(hari, j, k, tambah, hari, j, MAKS_KUNCI)
+      .bind(hari, j, k, tambah, hari, j, tanpaBatas.includes(j) ? Number.MAX_SAFE_INTEGER : MAKS_KUNCI)
       .run();
     if (berubah(i)) n += tambah;
   }

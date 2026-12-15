@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { saring, catat, pastikanSkema, rapikanCari, MAKS_EVENT, MAKS_KUNCI } from "../src/hitung-core.mjs";
+import { saring, catat, pastikanSkema, rapikanCari, MAKS_EVENT, MAKS_KUNCI, JENIS_GAME } from "../src/hitung-core.mjs";
 import { onRequestPost } from "../../functions/api/hitung.js";
 
 function d1() {
@@ -94,3 +94,61 @@ test("endpoint: tanpa DB 503; situs lain 403; bentuk salah 400; kejadian sah ter
   assert.deepEqual((await (await kirim(env, { e: [["salin", "x"]] })).json()), { ok: true, n: 0 });
   assert.deepEqual(isi(env.DB).map((x) => `${x.jenis} ${x.kunci} ${x.n}`), ["beranda baru>game/genshin-impact 1", "salin roblox/fisch 1"]);
 });
+
+const GAME = new Set(["roblox/fisch", "game/genshin-impact"]);
+
+test("saring dengan daftar game: salin & cari-klik harus menunjuk game yang ada; teks bebas tak terpengaruh", () => {
+  const p = saring(
+    [
+      ["salin", "roblox/fisch"],
+      ["salin", "semua:roblox/fisch"],
+      ["salin", "komunitas:game/genshin-impact"],
+      ["cari-klik", "kode:roblox/fisch"],
+      ["salin", "roblox/karangan-bot-123"], // bentuknya sah, gamenya tak ada
+      ["cari-klik", "roblox/karangan-bot-456"],
+      ["cari-kosong", "game yang belum ada"],
+      ["beranda", "trend>roblox/apa-saja"], // tujuan beranda tak divalidasi (tetap berjatah)
+    ],
+    { gameSah: GAME },
+  );
+  assert.deepEqual([...p.keys()].map((k) => k.replace("\u0000", " ")), [
+    "salin roblox/fisch",
+    "salin semua:roblox/fisch",
+    "salin komunitas:game/genshin-impact",
+    "cari-klik kode:roblox/fisch",
+    "cari-kosong game yang belum ada",
+    "beranda trend>roblox/apa-saja",
+  ]);
+});
+
+test("catat tanpaBatas: jenis berdaftar-game tak kena jatah kunci; jenis teks bebas tetap", async () => {
+  const db = d1();
+  await pastikanSkema(db);
+  const ins = db.raw.prepare(`INSERT INTO hitung (hari, jenis, kunci, n) VALUES ('2026-12-15', ?, ?, 1)`);
+  for (let i = 0; i < MAKS_KUNCI; i++) {
+    ins.run("salin", `roblox/isi-${i}`);
+    ins.run("cari-kosong", `isi ${i}`);
+  }
+  const opsi = { tanpaBatas: JENIS_GAME };
+  assert.equal(await catat(db, saring([["salin", "roblox/fisch"]], { gameSah: GAME }), NOW, opsi), 1);
+  assert.equal(await catat(db, saring([["cari-kosong", "teks baru"]]), NOW, opsi), 0);
+  assert.equal(await catat(db, saring([["salin", "roblox/fisch"]]), NOW), 1); // kunci lama: tetap bertambah walau tanpa opsi
+});
+
+test("endpoint dengan indeks game: game karangan ditolak, game asli tercatat tanpa jatah", async () => {
+  const O = "https://kodegg.com";
+  const ASET = {
+    "/cari-game.json": { g: [{ s: "roblox/fisch/" }, { s: "game/genshin-impact/" }] },
+    "/cari-kode.json": { k: [] },
+  };
+  const env = { DB: d1(), ASSETS: { fetch: async (u) => new Response(JSON.stringify(ASET[new URL(u).pathname])) } };
+  const kirim = (body) =>
+    onRequestPost({ env, request: new Request(`${O}/api/hitung`, { method: "POST", headers: { "content-type": "application/json", origin: O }, body: JSON.stringify(body) }) });
+  await pastikanSkema(env.DB);
+  const ins = env.DB.raw.prepare(`INSERT INTO hitung (hari, jenis, kunci, n) VALUES (?, 'salin', ?, 1)`);
+  const hari = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+  for (let i = 0; i < MAKS_KUNCI; i++) ins.run(hari, `roblox/isi-${i}`); // jatah lama sudah habis
+  const r = await kirim({ e: [["salin", "roblox/fisch"], ["salin", "roblox/karangan"], ["cari-klik", "game/genshin-impact"]] });
+  assert.deepEqual(await r.json(), { ok: true, n: 2 });
+});
+
