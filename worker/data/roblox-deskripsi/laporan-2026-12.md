@@ -110,3 +110,33 @@ Kode:
 - BARU · **bbtd** — sudah aktif di situs
 Catatan AI: Kode diambil dari baris '🚀 RELEASE CODE:  bbtd'. Tidak ada hadiah yang disebut di deskripsi.
 
+## 2026-12-15 22:22 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Motorcycle Racing · 55 pemain · [deskripsi](https://www.roblox.com/games/106425431775947/)
+Versi 2026-12-15 21:03 UTC · berubah +15/−10 baris
+  + `🎄 THE BIG RACING UPDATE IS HERE! The whole game was rebuilt: new races, bikes, pets, worlds and a Christmas Event until January 7!`
+  + `🏍️ Welcome to Motorcycle Racing!`
+  + `💪 Train to gain Energy and go faster`
+  + `🏁 Race to earn Wins`
+  + `🔥 Unlock 30+ bikes, from a Scooter to legendary rides`
+  + `🥚 Hatch eggs and collect hundreds of pets`
+  + `🔁 Rebirth to get stronger and unlock 14 worlds`
+  + `🤝 Trade pets with your friends`
+  + `🏆 Climb the leaderboards!`
+  + `🎁 FREE: daily rewards, playtime gifts, chests and a spin wheel`
+  + `💾 Played before? Your pets, bikes and items are still here!`
+  + `❤️ Join the group for +10% Luck and a free Group Chest`
+  − `⏰ Hero Event is starts at 6 PM UTC and ends at 7 PM UTC! Don't forget to log-in!`
+  − `Welcome To Motorcycle Racing🏍️!`
+  − `🏁Race to gain Wins!`
+  − `🏍️Buy OP Bikes with Wins!`
+  − `💪Train with your 🏍️ to gain Energy to go faster!`
+  − `🥚Hatch Rare OP Pets to gain more Energy!`
+  − `🌐Collect Pets And Dominate the leaderboards!`
+  − `❤️ Join the group for group rewards!`
+  − `😎 Premium Benefits: +10% Wins!`
+  − `✨ Have fun, and Thanks for Playing! If you enjoy the game, don't forget to 👍 Like, ⭐ Favorite and 🔔 Follow!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem. Deskripsi hanya menyebut Christmas Event dan hadiah gratis harian (daily rewards, spin wheel), tanpa teks yang diketik pemain.
+
