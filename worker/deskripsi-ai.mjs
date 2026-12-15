@@ -18,7 +18,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
-import { antrean, bagian, terapkanHasil, susunKodeAi, golongkanKode, bedaBaris } from "./src/deskripsi-kode.mjs";
+import { antrean, bagian, terapkanHasil, susunKodeAi, golongkanKode, bedaBaris, kodeMirip } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -74,7 +74,7 @@ function susunLaporan(r, { label, sisa }) {
       arsip: "ada di ARSIP (expired) → tidak tampil",
       "ejaan-arsip": `mirip kode ARSIP ${cocok} → tampil sebagai kode deskripsi`,
       baru: "BELUM ADA di data kita → tampil sebagai kode deskripsi",
-    }[jenis];
+    }[jenis] + (jenis === "baru" && kodeMirip(k, aktifPer[g]) ? ` (mirip kode aktif ${kodeMirip(k, aktifPer[g])} — kemungkinan disingkat sumber)` : "");
   };
   const { teksPer, lamaPer } = petaRiwayat();
   const temuanSet = new Set(r.temuan.map((t) => `${t.game}\u0000${t.kode}`));

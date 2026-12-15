@@ -10,7 +10,7 @@
 import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
-import { munculUtuh, golongkanKode } from "../../../worker/src/deskripsi-kode.mjs";
+import { munculUtuh, golongkanKode, kodeMirip } from "../../../worker/src/deskripsi-kode.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -143,7 +143,15 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       const { jenis, cocok } = golongkanKode(k.kode, aktifPer[g], arsipPer[g]);
       if (jenis === "ejaan-aktif") (kosong.ejaan[g] ??= Object.create(null))[cocok] = k.kode;
       else if (jenis === "baru" || jenis === "ejaan-arsip")
-        (kosong.tampil[g] ??= []).push({ code: k.kode, reward: k.hadiah ?? null, sejak: k.sejak, sebelum: !!k.sebelum });
+        (kosong.tampil[g] ??= []).push({
+          code: k.kode,
+          reward: k.hadiah ?? null,
+          sejak: k.sejak,
+          sebelum: !!k.sebelum,
+          // Kode aktif yang kemungkinan sama tapi disingkat sumber (Update60P4 vs
+          // Update60Part4) — hanya keterangan di kartu, lihat kodeMirip.
+          mirip: kodeMirip(k.kode, aktifPer[g]),
+        });
     }
   }
   return kosong;
@@ -480,6 +488,7 @@ export async function loadRobloxGame(slug) {
       dariDeskripsi: true,
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,
+      miripAktif: k.mirip ?? null,
       name: g.name,
       icon: robloxIconUrl(id),
       gameSlug: g.slug ?? id,

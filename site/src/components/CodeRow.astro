@@ -134,6 +134,15 @@ const status = card.dariDeskripsi ? "deskripsi" : card.check || card.srcCheck ? 
       )
     }
     {
+      card.dariDeskripsi && card.miripAktif && (
+        <span class="kr-src kr-mirip">
+          {id ? "sumber kami menulisnya " : "our sources spell it "}
+          <code>{card.miripAktif}</code>
+          {id ? " (kemungkinan kode yang sama)" : " (likely the same code)"}
+        </span>
+      )
+    }
+    {
       card.dariDeskripsi && (
         <span class="kr-src">
           {id ? "sumber: " : "source: "}
@@ -446,6 +455,10 @@ const status = card.dariDeskripsi ? "deskripsi" : card.check || card.srcCheck ? 
   }
   /* Kode dari deskripsi resmi: ungu (aksen Roblox), sengaja bukan hijau
      VERIFIED dan bukan oranye CEK DULU — sumbernya beda, bukan tingkat yakin. */
+  .kr-mirip code {
+    color: #b9a7ff;
+    font-family: inherit;
+  }
   .kr-b-desk {
     color: #b9a7ff;
     border-color: rgba(139, 107, 255, 0.55);
