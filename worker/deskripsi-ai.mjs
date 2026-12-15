@@ -10,15 +10,15 @@
 // `ambil` menulis antrean ke berkas (bukan layar) supaya teks deskripsi yang
 // panjang tak membanjiri keluaran. `simpan` memeriksa tiap kode (wajib muncul
 // persis di deskripsi versi yang dibaca) lalu menulis data/roblox-deskripsi/
-// kode-ai.json, dan — bila ada kode baru — menambahkan laporannya ke
+// kode-ai.json, lalu mencetak LAPORAN RINCI putaran itu dan menambahkannya ke
 // laporan-YYYY-MM.md. Hanya dua berkas itu yang ditulis alat ini.
 
-import { readFileSync, writeFileSync, appendFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, appendFileSync, existsSync, readdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
-import { antrean, bagian, terapkanHasil, susunKodeAi, munculUtuh, golongkanKode } from "./src/deskripsi-kode.mjs";
+import { antrean, bagian, terapkanHasil, susunKodeAi, golongkanKode, bedaBaris } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -36,6 +36,87 @@ const bacaJson = (p, cadangan) => {
 
 const terkini = await bacaTerkini(DATA);
 const kodeAi = bacaJson(KODE_AI, { v: 1, hasil: {} });
+
+// Versi deskripsi sebelumnya (untuk "apa yang berubah"): riwayat-*.jsonl memuat
+// setiap versi beserta sidik versi sebelumnya.
+function petaRiwayat() {
+  const dir = DIR_DESKRIPSI(DATA);
+  const teksPer = new Map(); // `${game}\u0000${sidik}` → teks
+  const lamaPer = new Map(); // `${game}\u0000${sidik}` → sidikLama
+  let berkas = [];
+  try { berkas = readdirSync(dir).filter((f) => /^riwayat-\d{4}-\d{2}\.jsonl$/.test(f)).sort(); } catch { /* belum ada */ }
+  for (const f of berkas) {
+    for (const baris of readFileSync(resolve(dir, f), "utf8").split("\n")) {
+      if (!baris.trim()) continue;
+      try {
+        const v = JSON.parse(baris);
+        teksPer.set(`${v.game}\u0000${v.sidik}`, v.teks);
+        lamaPer.set(`${v.game}\u0000${v.sidik}`, v.sidikLama ?? null);
+      } catch { /* baris rusak dilewati */ }
+    }
+  }
+  return { teksPer, lamaPer };
+}
+
+const jam = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "?");
+const kutip = (t) => "`" + String(t).replace(/`/g, "'").slice(0, 140) + "`";
+
+function susunLaporan(r, { label, sisa }) {
+  const rb = bacaRoblox(DATA);
+  const aktifPer = {}, arsipPer = {};
+  for (const c of rb.active ?? []) (aktifPer[c.game] ??= []).push(c.code);
+  for (const c of rb.archive ?? []) (arsipPer[c.game] ??= []).push(c.code);
+  const nasib = (g, k) => {
+    const { jenis, cocok } = golongkanKode(k, aktifPer[g], arsipPer[g]);
+    return {
+      aktif: "sudah aktif di situs",
+      "ejaan-aktif": `ejaan lain dari kode aktif ${cocok} → tampil sebagai ejaan lain`,
+      arsip: "ada di ARSIP (expired) → tidak tampil",
+      "ejaan-arsip": `mirip kode ARSIP ${cocok} → tampil sebagai kode deskripsi`,
+      baru: "BELUM ADA di data kita → tampil sebagai kode deskripsi",
+    }[jenis];
+  };
+  const { teksPer, lamaPer } = petaRiwayat();
+  const temuanSet = new Set(r.temuan.map((t) => `${t.game}\u0000${t.kode}`));
+  const ragu = r.rinci.reduce((n, x) => n + x.ragu.length, 0);
+  const out = [
+    `## ${jam(new Date().toISOString())} — ${label}`,
+    `Dibaca ${r.game} deskripsi · ${r.diterima} kode · ${r.temuan.length} kode baru · ${ragu} ragu · ditolak pagar ${r.ditolak.length} · dilewati ${r.dilewati.length} · sisa antrean ${sisa}`,
+  ];
+  if (r.temuan.length) {
+    out.push("", "**Kode baru putaran ini:**");
+    for (const t of r.temuan) out.push(`- **${t.kode}** · ${rb.games?.[t.game]?.name ?? t.game} — ${nasib(t.game, t.kode)}`);
+  }
+  // Yang berkode / ragu / bercatatan / ditolak dulu, lalu sisanya diringkas.
+  const penting = (x) => x.kode.length || x.ragu.length || x.catatan || r.ditolak.some((t) => t.game === x.game);
+  const urut = [...r.rinci].sort((a, b) => Number(!!penting(b)) - Number(!!penting(a)));
+  const ringkas = [];
+  for (const x of urut) {
+    const g = rb.games?.[x.game] ?? {};
+    const teks = terkini[x.game]?.teks ?? "";
+    const sidikLama = lamaPer.get(`${x.game}\u0000${x.sidik}`);
+    const lama = sidikLama ? teksPer.get(`${x.game}\u0000${sidikLama}`) : null;
+    const beda = lama != null ? bedaBaris(lama, teks) : null;
+    const ubah = sidikLama === undefined ? "versi tak ada di riwayat" : !sidikLama ? "game baru dipantau / potret pertama" : `berubah +${beda.tambah.length}/−${beda.hapus.length} baris`;
+    if (!penting(x)) { ringkas.push(`${g.name ?? x.game} (${ubah})`); continue; }
+    const url = g.rootPlaceId ? `https://www.roblox.com/games/${g.rootPlaceId}/` : null;
+    out.push("", `### ${g.name ?? x.game} · ${g.players ?? 0} pemain${url ? ` · [deskripsi](${url})` : ""}`, `Versi ${jam(terkini[x.game]?.sejak)} · ${ubah}`);
+    if (beda && (beda.tambah.length || beda.hapus.length)) {
+      for (const l of beda.tambah.slice(0, 12)) out.push(`  + ${kutip(l)}`);
+      for (const l of beda.hapus.slice(0, 12)) out.push(`  − ${kutip(l)}`);
+    }
+    if (x.kode.length) {
+      out.push("Kode:");
+      for (const k of x.kode) out.push(`- ${temuanSet.has(`${x.game}\u0000${k.kode}`) ? "BARU · " : ""}**${k.kode}**${k.hadiah ? ` — hadiah: ${k.hadiah}` : ""} — ${nasib(x.game, k.kode)}`);
+    } else out.push("Kode: tidak ada");
+    if (x.ragu.length) out.push(`Ragu: ${x.ragu.join(", ")}`);
+    if (x.catatan) out.push(`Catatan AI: ${x.catatan}`);
+    for (const t of r.ditolak.filter((t) => t.game === x.game)) out.push(`Ditolak pagar: ${JSON.stringify(t.kode)} (${t.jenis}) — ${t.alasan}`);
+  }
+  if (ringkas.length) out.push("", `**Tanpa kode & tanpa catatan (${ringkas.length}):** ${ringkas.join(" · ")}`);
+  if (r.dilewati.length) out.push("", `**Dilewati:** ${r.dilewati.map((t) => `${t.game} (${t.alasan})`).join(" · ")}`);
+  return out.join("\n");
+}
 
 if (perintah === "status") {
   const q = antrean(terkini, kodeAi);
@@ -68,39 +149,15 @@ if (perintah === "status") {
   for (const t of r.ditolak.slice(0, 30)) console.log(`  ✕ ${t.game}: ${JSON.stringify(t.kode)} (${t.jenis}) — ${t.alasan}`);
   for (const t of r.dilewati.slice(0, 30)) console.log(`  ↷ ${t.game}: ${t.alasan}`);
 
-  // LAPORAN KODE BARU: kode yang baru ditemukan di deskripsi putaran ini, plus
-  // statusnya di data kita — supaya pemilik situs bisa memantau tanpa membuka
-  // berkas apa pun. Juga ditambahkan ke laporan-YYYY-MM.md (riwayat temuan).
-  if (r.temuan.length) {
-    const rb = bacaRoblox(DATA);
-    const aktifPer = {}, arsipPer = {};
-    for (const c of rb.active ?? []) (aktifPer[c.game] ??= []).push(c.code);
-    for (const c of rb.archive ?? []) (arsipPer[c.game] ??= []).push(c.code);
-    // Golongan yang sama dengan yang dipakai situs (lihat golongkanKode).
-    const status = (g, k) => {
-      const { jenis, cocok } = golongkanKode(k, aktifPer[g], arsipPer[g]);
-      return {
-        aktif: "sudah aktif di situs",
-        "ejaan-aktif": `ejaan lain dari kode aktif ${cocok} (tampil sebagai ejaan lain)`,
-        arsip: "ada di ARSIP (expired) — tidak tampil",
-        "ejaan-arsip": `mirip kode ARSIP ${cocok}, ejaan beda — tampil sebagai kode deskripsi`,
-        baru: "BELUM ADA di data kita — tampil sebagai kode deskripsi",
-      }[jenis];
-    };
-    const baris = r.temuan.map(({ game, kode }) => {
-      const g = rb.games?.[game] ?? {};
-      // Baris konteks: utamakan baris yang menyebut kodenya UTUH dan tampak
-      // seperti pengumuman kode (dikutip, atau ada kata code/use/redeem) —
-      // "X" di AURA X juga muncul di "This is AURA X.", yang bukan konteksnya.
-      const semua = (terkini[game]?.teks ?? "").split(/\r?\n/).filter((l) => munculUtuh(l, kode));
-      const kutip = (l) => /["'“”‘’*`]/.test(l.slice(Math.max(0, l.indexOf(kode) - 2), l.indexOf(kode) + kode.length + 2));
-      const konteks = (semua.find((l) => kutip(l) || /code|use|redeem|c[oó]digo|kode/i.test(l)) ?? semua[0] ?? "").trim().slice(0, 120);
-      return `- **${kode}** · ${g.name ?? game} (${g.players ?? 0} pemain) · ${status(game, kode)}\n  \`${konteks.replace(/`/g, "'")}\``;
-    });
-    const judul = `## ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC — ${r.temuan.length} kode baru dari deskripsi (${opsi("oleh") ?? "ai"})`;
-    console.log(`\nLAPORAN KODE BARU\n${judul}\n${baris.join("\n")}`);
-    appendFileSync(resolve(DIR_DESKRIPSI(DATA), `laporan-${new Date().toISOString().slice(0, 7)}.md`), `${judul}\n${baris.join("\n")}\n\n`);
-  } else console.log("\nLAPORAN KODE BARU: tidak ada kode baru di putaran ini.");
+  // LAPORAN RINCI tiap putaran (permintaan pemilik situs, 15 Des 2026: dipantau
+  // beberapa minggu pertama supaya kesalahan AI bisa dipelajari). Untuk tiap
+  // deskripsi yang dibaca: apa yang berubah dibanding versi sebelumnya, kode +
+  // hadiah yang diambil AI beserta nasibnya di situs (golongkanKode), ragu,
+  // catatan alasan dari AI, dan tolakan pagar. Dicetak ke layar (ditempel jadwal
+  // ke laporan akhirnya) dan ditambahkan ke laporan-YYYY-MM.md.
+  const laporan = susunLaporan(r, { label: opsi("oleh") ?? "ai", sisa: antrean(terkini, r.kodeAi).length });
+  console.log(`\n=== LAPORAN RINCI ===\n${laporan}\n=== SELESAI ===`);
+  if (r.game || r.ditolak.length || r.dilewati.length) appendFileSync(resolve(DIR_DESKRIPSI(DATA), `laporan-${new Date().toISOString().slice(0, 7)}.md`), `${laporan}\n\n`);
 } else {
   console.log("perintah: status | ambil --keluar <berkas> [--maks N] [--bagian i/n] | simpan <hasil.json> [--oleh label]");
   process.exitCode = 1;

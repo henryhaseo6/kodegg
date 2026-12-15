@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { catatVersi, sidik, susunTerkini, simpanDeskripsi, bacaTerkini } from "../src/deskripsi-db.mjs";
-import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode } from "../src/deskripsi-kode.mjs";
+import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode, bedaBaris } from "../src/deskripsi-kode.mjs";
 
 const T1 = "2026-12-15T10:00:00.000Z";
 const T2 = "2026-12-15T11:00:00.000Z";
@@ -186,4 +186,16 @@ test("golongkanKode: lima kasus nyata 15 Des + beda huruf besar/kecil", () => {
   assert.equal(j("$1.2M", ["UPDATE1"], ["1.2M?"]), "ejaan-arsip");
   assert.equal(j("UPDATE4.5", ["UPDATE4"], []), "baru");
   assert.equal(j("Farm", ["FARM"], ["Farm"]), "ejaan-aktif", "kode aktif menang atas arsip");
+});
+
+test("bedaBaris: baris tambah & hapus antar versi (untuk laporan rinci)", () => {
+  const r = bedaBaris("Welcome!\nCODES: OLD1\n\nLike the game", "Welcome!\nCODES: XMAS2026\nLike the game\nNew map!");
+  assert.deepEqual(r.tambah, ["CODES: XMAS2026", "New map!"]);
+  assert.deepEqual(r.hapus, ["CODES: OLD1"]);
+});
+
+test("terapkanHasil: rinci membawa kode, hadiah, ragu & catatan AI", () => {
+  const terkini = { a: { teks: 'Use "X" to get X Chat Title\nALPHA TESTING', sidik: "s", sejak: T2 } };
+  const r = terapkanHasil({ masukan: [{ game: "a", sidik: "s", kode: [{ kode: "X", hadiah: "X Chat Title" }], ragu: ["ALPHA"], catatan: "ALPHA cuma nama mode." }], terkini, now: T2 });
+  assert.deepEqual(r.rinci, [{ game: "a", sidik: "s", kode: [{ kode: "X", hadiah: "X Chat Title" }], ragu: ["ALPHA"], catatan: "ALPHA cuma nama mode." }]);
 });

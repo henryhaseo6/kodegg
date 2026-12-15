@@ -66,12 +66,14 @@ Kalau deskripsi menyebut hadiah sebuah kode, ambil juga hadiahnya.
 
 Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasuk yang tidak berisi kode (dengan `kode: []`), supaya versinya tercatat sudah dibaca. Isi `kode` berupa objek `{ "kode": ..., "hadiah": ... }`. `hadiah` boleh tidak ada. String polos (`"RELEASE"`) juga diterima untuk kode tanpa hadiah.
 
+**`catatan`** (opsional, 1–2 kalimat bahasa Indonesia) menjelaskan keputusan yang tidak jelas dengan sendirinya. Contohnya: kenapa sesuatu masuk `ragu`; kode yang sengaja tidak diambil (kedaluwarsa, target like, perintah chat); kode yang dipecah atau tanda seru yang disalin; dan hadiah yang dipotong. Catatan ini masuk ke laporan rinci untuk pemilik situs, supaya kesalahan bisa dipelajari. Kalau semuanya jelas, kosongkan saja.
+
 ```json
 [
   { "game": "camper-van", "sidik": "<salin dari antrean>", "kode": [{ "kode": "WinterUpdate26", "hadiah": "67 tokens" }] },
   { "game": "my-career-be-a-soccer-player", "sidik": "<salin dari antrean>", "kode": [{ "kode": "XMAS2026" }, { "kode": "HOHOHO" }, { "kode": "NEWUPDT" }] },
   { "game": "uma-racing", "sidik": "<salin dari antrean>", "kode": [] },
-  { "game": "contoh-game", "sidik": "<salin dari antrean>", "kode": [{ "kode": "RELEASE", "hadiah": "100 free trophies" }], "ragu": ["ALPHA"] }
+  { "game": "contoh-game", "sidik": "<salin dari antrean>", "kode": [{ "kode": "RELEASE", "hadiah": "100 free trophies" }], "ragu": ["ALPHA"], "catatan": "ALPHA hanya disebut di nama mode 'ALPHA TESTING', tidak jelas apakah kode." }
 ]
 ```
 
@@ -81,4 +83,5 @@ Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasu
 - 2026-12-15 — saringan bentuk kode dihapus. Saringan itu menolak 5 kode asli dari baca awal: `$1.2M`, `YBA:NU`, `10,000LIKES`, `15,000LIKES`, dan `X`, yang dicek langsung oleh pemilik situs. Penilaian kode atau bukan sepenuhnya tugas AI. Pagar hanya memastikan kode disalin persis dari teks.
 - 2026-12-15 — kini ikut mengambil hadiah per kode (atas permintaan pemilik situs). Hadiah wajib disalin verbatim. Kode yang dulu ditulis sebagai string polos tetap sah.
 - 2026-12-15 — tanda seru di belakang yang menempel ke kode di tempat pengumumannya ikut disalin. Baca awal memotongnya di `20KLIKES!` (Build a Tower Defense) dan `RELEASE!` (Gnomes), padahal developer dan sumber kami sama-sama memakai `!`. Akibatnya keduanya sempat tampil dobel sebagai "kode baru".
+- 2026-12-15 — kolom opsional `catatan` (alasan keputusan) untuk laporan rinci tiap putaran, atas permintaan pemilik situs yang memantau beberapa minggu pertama.
 - 2026-12-15 — contoh baru: tabel `KODE | hadiah`, baris lanjutan setelah baris kode, kode yang diketik lewat tombol kode, kata ajakan yang dikutip sebagai kode, dan pemisah `\`/`、`. Dasarnya perbandingan Haiku 5.5 dengan Opus 5.5 xhigh atas 1.239 deskripsi: keduanya sama di 823 dari 829 kode, dan 5 game yang berbeda semuanya jatuh di pola-pola ini. Contoh kode yang batas waktunya sudah lewat (`Valid until …`) juga ditambahkan, karena Haiku sekali memasukkannya ke `kode` padahal di dua run lain ke `ragu`.

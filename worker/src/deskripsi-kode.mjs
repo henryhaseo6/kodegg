@@ -84,6 +84,18 @@ export function golongkanKode(kode, aktif = [], arsip = []) {
   return { jenis: "baru" };
 }
 
+/**
+ * Beda baris dua versi deskripsi (untuk laporan): baris yang muncul di versi
+ * baru tapi tak ada di versi lama (+), dan sebaliknya (−). Urutan dipertahankan,
+ * baris kosong diabaikan.
+ */
+export function bedaBaris(lama, baru) {
+  const pecah = (t) => String(t ?? "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  const L = pecah(lama), B = pecah(baru);
+  const sL = new Set(L), sB = new Set(B);
+  return { tambah: B.filter((l) => !sL.has(l)), hapus: L.filter((l) => !sB.has(l)) };
+}
+
 /** Teks hadiah ada di deskripsi apa adanya (spasi/baris baru disamakan). */
 export function adaVerbatim(teks, potongan) {
   const rapi = (s) => String(s ?? "").replace(/\s+/g, " ").trim();
@@ -151,6 +163,9 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
   const ditolak = [];
   const dilewati = [];
   const temuan = [];
+  // RINCI = apa yang AI putuskan untuk tiap deskripsi yang dibaca (kode,
+  // hadiah, ragu, catatan alasannya) → bahan laporan rinci tiap putaran.
+  const rinci = [];
   let diterima = 0;
   let game = 0;
   if (!Array.isArray(masukan)) throw new Error("masukan harus array JSON");
@@ -200,10 +215,17 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
       dicek: now,
       oleh,
     };
+    rinci.push({
+      game: g,
+      sidik: v.sidik,
+      kode: hasil[g].kode.map((x) => ({ kode: x.kode, ...(x.hadiah ? { hadiah: x.hadiah } : {}) })),
+      ragu,
+      catatan: typeof m.catatan === "string" ? m.catatan.trim().slice(0, 400) : "",
+    });
     diterima += kode.length;
     game++;
   }
-  return { kodeAi: { v: 1, hasil }, game, diterima, ditolak, dilewati, temuan };
+  return { kodeAi: { v: 1, hasil }, game, diterima, ditolak, dilewati, temuan, rinci };
 }
 
 /** kode-ai.json: urut per game, satu game per baris. */
