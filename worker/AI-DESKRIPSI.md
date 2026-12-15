@@ -24,7 +24,11 @@ Kode = teks yang pemain **ketik** ke kotak Codes atau Redeem (di menu, toko, ata
 - Daftar setelah judul atau label: `CODES: XMAS2026, HOHOHO, NEWUPDT`, `🎁 Free Codes:` dengan kode di baris-baris berikutnya, `--- Codes ---` dengan baris `BATTLEPASS10 - 1900 Coins`.
 - Kalimat ajakan: `Use code "RELEASE" for 100 free trophies`, `USE CODE: LuckyDuck → 2X LUCK BOOST`, `Current code : MAMAMIA120K`, `LIKE GOAL CODE FOR 50K FREE POINTS : WEAREBACK`.
 - Tanpa kata "code" sama sekali, asal konteksnya jelas kode. Misalnya `Redeem "1klikes" ✅`, atau kata dalam bahasa lain seperti `código`, `kode`, `รหัส`.
-- Kode yang berupa kata biasa tetap kode bila disajikan sebagai kode, misalnya `WELCOME`, `RELEASE`, `CHRISTMAS`, `Dino`.
+- Kode yang berupa kata biasa tetap kode bila disajikan sebagai kode, misalnya `WELCOME`, `RELEASE`, `CHRISTMAS`, `Dino`. Ini juga berlaku untuk kata ajakan yang dikutip sebagai kode: `Use code "like" and LIKE the game` → kode `like`.
+- **Tabel kode–hadiah tanpa kata "code"**: baris berbentuk `KODE | hadiah`, `KODE - hadiah`, atau `KODE: hadiah`, apalagi kalau berderet atau ada di bawah judul kode. Contoh: `smallchanges | 1K Crystals, 5K Lumens` → kode `smallchanges`, hadiah `1K Crystals, 5K Lumens`.
+- **Baris lanjutan setelah baris kode**: `Code: KPOPSHOP for $150` lalu di baris berikutnya `250LIKES for 2x Cash for 30m!` → dua kode, `KPOPSHOP` dan `250LIKES`. Baris kedua berbentuk sama ("X for hadiah") dan menyambung daftar kode.
+- **Kode yang diketik lewat tombol kode di game**, walau tak disebut "code": `PRESS THE BLUE BIRD IN GAME … AND TYPE "JOIN EVENT" FOR EPIC LAVA SHOES` → kode `JOIN EVENT`. Tombol burung biru (ikon Twitter/X) adalah tombol kode di banyak game Roblox.
+- **Beberapa kode yang digabung dengan pemisah** `\`, `/`, `、`, `|`, `,`, `+`, atau `&` dipecah jadi kode terpisah. Contoh: `NEW CODE:PET\1BVISITS` → `PET` dan `1BVISITS`. Developer yang memakai keyboard Mandarin sering mengetik `\` atau `、` sebagai pemisah. Jangan gabungkan jadi satu kode `PET\1BVISITS`.
 
 ## Yang BUKAN kode
 
@@ -32,7 +36,7 @@ Kode = teks yang pemain **ketik** ke kotak Codes atau Redeem (di menu, toko, ata
 - **Nama hadiah atau item** di kalimat yang sama dengan kode: `Use code **RELEASE** for FREE GOODIES` menghasilkan `RELEASE` saja, bukan `GOODIES`.
 - **Nama grup, Discord, akun, game, update, atau event**, kecuali disebut sebagai kode yang diketik.
 - **Kode yang tidak ditulis**: `Join the Group for a MEMBER CODE`, `codes are in our Discord`. Tidak ada kode yang bisa disalin dari kalimat seperti ini.
-- **Kode yang dinyatakan sudah tidak berlaku** (`expired`, `old codes`, dicoret, dan sejenisnya).
+- **Kode yang dinyatakan sudah tidak berlaku** (`expired`, `old codes`, `Previous Codes`, ditandai ❌, dicoret, dan sejenisnya). Ini termasuk kode yang **batas waktunya sudah lewat dari tanggal hari ini**: `Code: wuwox Gold*40K Valid until 10/15/2026.` dibaca setelah 15 Okt 2026 → masukkan ke `ragu`, jangan ke `kode`.
 - **Perintah obrolan atau admin** (`/e dance`, `!help`), kecuali deskripsi menyebutnya sebagai kode redeem.
 - **Kata kerja atau ajakan**: `LIKE`, `FAVORITE`, `JOIN`, `UPVOTE`.
 
@@ -77,3 +81,4 @@ Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasu
 - 2026-12-15 — saringan bentuk kode dihapus. Saringan itu menolak 5 kode asli dari baca awal: `$1.2M`, `YBA:NU`, `10,000LIKES`, `15,000LIKES`, dan `X`, yang dicek langsung oleh pemilik situs. Penilaian kode atau bukan sepenuhnya tugas AI. Pagar hanya memastikan kode disalin persis dari teks.
 - 2026-12-15 — kini ikut mengambil hadiah per kode (atas permintaan pemilik situs). Hadiah wajib disalin verbatim. Kode yang dulu ditulis sebagai string polos tetap sah.
 - 2026-12-15 — tanda seru di belakang yang menempel ke kode di tempat pengumumannya ikut disalin. Baca awal memotongnya di `20KLIKES!` (Build a Tower Defense) dan `RELEASE!` (Gnomes), padahal developer dan sumber kami sama-sama memakai `!`. Akibatnya keduanya sempat tampil dobel sebagai "kode baru".
+- 2026-12-15 — contoh baru: tabel `KODE | hadiah`, baris lanjutan setelah baris kode, kode yang diketik lewat tombol kode, kata ajakan yang dikutip sebagai kode, dan pemisah `\`/`、`. Dasarnya perbandingan Haiku 5.5 dengan Opus 5.5 xhigh atas 1.239 deskripsi: keduanya sama di 823 dari 829 kode, dan 5 game yang berbeda semuanya jatuh di pola-pola ini. Contoh kode yang batas waktunya sudah lewat (`Valid until …`) juga ditambahkan, karena Haiku sekali memasukkannya ke `kode` padahal di dua run lain ke `ragu`.
