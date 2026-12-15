@@ -8,8 +8,9 @@
 //   POST /api/hitung { e: [["salin", "roblox/fisch"], ["beranda", "trend>roblox/fisch"], …] }
 //   → { ok, n } (n = kejadian yang tercatat; kejadian tak sah dibuang diam-diam)
 
-import { pastikanSkema, catat, saring } from "../../worker/src/hitung-core.mjs";
-import { tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
+import { pastikanSkema, catat, saring, JENIS_GAME } from "../../worker/src/hitung-core.mjs";
+import { gameSah } from "../../worker/src/laporan-core.mjs";
+import { muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
 
 const jawab = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8" } });
 
@@ -23,9 +24,18 @@ export async function onRequestPost({ request, env }) {
   } catch {
     return jawab({ ok: false, alasan: "json" }, 400);
   }
-  const peta = saring(b?.e);
+  // Daftar game asli (indeks Cari Cepat, di-memo 10 menit per isolate). Bila
+  // gagal dimuat, tetap mencatat — dengan jatah kunci untuk semua jenis.
+  let game = null;
+  try {
+    game = gameSah((await muatIndeks(env, request.url)).game);
+    if (!game.size) game = null;
+  } catch {
+    /* tanpa indeks */
+  }
+  const peta = saring(b?.e, { gameSah: game });
   if (!peta) return jawab({ ok: false, alasan: "e" }, 400);
   if (!peta.size) return jawab({ ok: true, n: 0 });
   await pastikanSkema(env.DB);
-  return jawab({ ok: true, n: await catat(env.DB, peta) });
+  return jawab({ ok: true, n: await catat(env.DB, peta, Date.now(), { tanpaBatas: game ? JENIS_GAME : [] }) });
 }
