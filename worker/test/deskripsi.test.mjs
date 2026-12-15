@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { catatVersi, sidik, susunTerkini, simpanDeskripsi, bacaTerkini } from "../src/deskripsi-db.mjs";
-import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi } from "../src/deskripsi-kode.mjs";
+import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode } from "../src/deskripsi-kode.mjs";
 
 const T1 = "2026-12-15T10:00:00.000Z";
 const T2 = "2026-12-15T11:00:00.000Z";
@@ -163,4 +163,14 @@ test("terapkanHasil: tanggal 'sejak' dibawa dari baca sebelumnya & dari arsip pr
   assert.equal(k.AWAL.sejak, "2026-08-06T06:27:27.571Z");
   assert.equal(k.AWAL.sebelum, true);
   assert.match(susunKodeAi(r.kodeAi), /^\{"v":1,"hasil":\{\n"a":/);
+});
+
+test("kunciKode: varian tanda baca/huruf besar dianggap kode yang sama (kasus nyata 15 Des)", () => {
+  assert.equal(kunciKode("GRAILWAR!"), kunciKode("GRAILWAR"));
+  assert.equal(kunciKode("10,000LIKES"), kunciKode("10000LIKES"));
+  assert.equal(kunciKode("YBA:NU"), kunciKode("ybanu"));
+  assert.notEqual(kunciKode("UPDATE4.5"), kunciKode("UPDATE4"));
+  assert.notEqual(kunciKode("CCU 777"), kunciKode("CCU"));
+  assert.equal(kunciKode("$1.2M"), "12m");
+  assert.equal(kunciKode("!!!"), "!!!", "kode tanpa huruf/angka tetap punya kunci");
 });

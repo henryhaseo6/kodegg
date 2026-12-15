@@ -84,4 +84,16 @@ const id = lang === "id";
     color: #b9a7ff;
     white-space: nowrap;
   }
+  /* Kolom status CodeRow dibuat selebar "Terpantau 12 Des 2026" (132px). Di
+     sini tanggalnya berlabel lebih panjang — "Tertulis sebelum 6 Agu 2026"
+     (27 huruf JetBrains Mono ≈ 170px) — jadi di desktop kolomnya dilebarkan;
+     tanpa ini teksnya tembus ke tombol SALIN. Kotak ini berdiri sendiri (tanpa
+     kepala tabel), jadi lebar kolomnya tak perlu sama dengan tabel di atasnya.
+     Di HP (≤760px) tata letak baris tak memakai --kr-st. */
+  .kd :global(.kr) {
+    --kr-st: 172px;
+  }
+  .kd :global(.kr:lang(en)) {
+    --kr-st: 160px;
+  }
 </style>

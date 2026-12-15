@@ -41,6 +41,20 @@ export function munculUtuh(teks, kode) {
   return false;
 }
 
+/**
+ * Kunci pembanding "kode yang sama" untuk mencocokkan kode deskripsi dengan
+ * kode aktif/arsip kita: huruf kecil, tanpa tanda baca/spasi. Pencocokan huruf
+ * per huruf saja meloloskan varian yang sebenarnya kode yang sama — terukur 15
+ * Des 2026: GRAILWAR! vs GRAILWAR (aktif), 20KLIKES vs 20KLIKES! (aktif),
+ * 10,000LIKES vs 10000LIKES (aktif), RELEASE vs RELEASE! (aktif), YBA:NU vs
+ * ybanu (ARSIP). Kunci ini hanya untuk membandingkan; kode yang ditampilkan
+ * tetap persis seperti tertulis.
+ */
+export function kunciKode(kode) {
+  const k = String(kode ?? "").toLowerCase();
+  return k.replace(/[^\p{L}\p{N}]/gu, "") || k;
+}
+
 /** Teks hadiah ada di deskripsi apa adanya (spasi/baris baru disamakan). */
 export function adaVerbatim(teks, potongan) {
   const rapi = (s) => String(s ?? "").replace(/\s+/g, " ").trim();

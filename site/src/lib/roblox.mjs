@@ -10,7 +10,7 @@
 import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
-import { munculUtuh } from "../../../worker/src/deskripsi-kode.mjs";
+import { munculUtuh, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -126,7 +126,9 @@ export const kodeDeskripsiPerGame = memoOnFiles(DESK, async () => {
     return Object.create(null); // belum ada data deskripsi → fitur diam
   }
   const raw = await read();
-  const kunci = (g, k) => `${g}\u0000${String(k).toLowerCase()}`;
+  // Dibandingkan tanpa tanda baca & huruf besar (kunciKode): "GRAILWAR!" di
+  // deskripsi = "GRAILWAR" yang sudah aktif, bukan kode baru.
+  const kunci = (g, k) => `${g}\u0000${kunciKode(k)}`;
   const dikenal = new Set((raw.active ?? []).map((c) => kunci(c.game, c.code)));
   for (const c of await readRobloxArchive()) dikenal.add(kunci(c.game, c.code));
   const per = Object.create(null);
