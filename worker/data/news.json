@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-15T22:03:49.686Z",
+  "updatedAt": "2026-12-15T23:03:16.408Z",
   "counts": {
-    "active": 84,
+    "active": 85,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 \"The World She Loves\" Update Details",
+        "id": "Penjelasan Update Versi 7.3 \"Dunia yang Ia Cintai\""
+      },
+      "excerpt": {
+        "en": "Dear Traveler, Below are the details of the Version 7.3 update \"The World She Loves\" and the update compensation. 〓Compensation Details〓 Maintenance Compensation: Primogems ×300 (6",
+        "id": "Dear Traveler, Berikut adalah konten dan kompensasi update Versi 7.3 \"Dunia yang Ia Cintai\" 〓 Isi Kompensasi 〓 Kompensasi Maintenance: Primogem ×300 (Kompensasi berupa 60 Primogem "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/9782eb1707a6df42020eee53767bd839_2409480390892209699.jpeg",
+      "url": "https://www.hoyolab.com/article/47807626",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-15T23:00:06.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
