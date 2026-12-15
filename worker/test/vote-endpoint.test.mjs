@@ -52,9 +52,10 @@ test("tanpa binding DB → 503 (tombol tetap tersembunyi di situs)", async () =>
 test("suara masuk, hitungan tampil, cache dibuang setelah suara baru", async () => {
   toko.clear();
   const e = env();
-  assert.deepEqual((await get(e, "game/genshin-impact")).body, { ok: true, counts: {} }); // kini ter-cache
+  assert.deepEqual((await get(e, "game/genshin-impact")).body, { ok: true, counts: {}, label: {} }); // kini ter-cache
   assert.equal((await post(e, { g: "game/genshin-impact", c: "GSX", v: 1, d: DEV })).status, 200);
   assert.deepEqual((await get(e, "game/genshin-impact")).body.counts, { GSX: [1, 0] }); // bukan angka cache lama
+  assert.equal((await get(e, "game/genshin-impact")).body.label.GSX.s, "jalan"); // label ikut terkirim
   assert.equal((await post(e, { g: "roblox/blox-fruits", c: "Farm!", v: -1, d: DEV })).status, 200);
   assert.deepEqual((await get(e, "roblox/blox-fruits")).body.counts, { "Farm!": [0, 1] });
 });

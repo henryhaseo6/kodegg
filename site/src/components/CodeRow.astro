@@ -164,7 +164,14 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
           <button type="button" class="kr-v kr-v-dn" data-v="-1" title={id ? "Kode ini gagal" : "This code failed"} aria-label={id ? `Kode ${card.code} gagal` : `Code ${card.code} failed`} aria-pressed="false">
             ✕ <b data-n>0</b>
           </button>
-          <span class="kr-vote-note" hidden>{id ? "banyak yang bilang gagal" : "many say it failed"}</span>
+          {/* Kalimat menyebut SUMBERNYA (pemain) & bentuknya konfirmasi, bukan
+              status: "terakhir jalan 2 jam lalu" terbaca seolah kodenya mati
+              sejak 2 jam lalu — padahal artinya ada pemain yang baru 2 jam lalu
+              memastikan kodenya jalan. */}
+          <span class="kr-vote-note" hidden data-pola={id ? "{n} dari {m} pemain terakhir bilang gagal" : "{n} of the last {m} players say it failed"}>
+            {id ? "banyak yang bilang gagal" : "many say it failed"}
+          </span>
+          <span class="kr-vote-when" hidden data-pola={id ? "dikonfirmasi jalan oleh pemain {t}" : "a player confirmed it works {t}"} />
         </span>
       )
     }
@@ -552,6 +559,15 @@ const status = card.check || card.srcCheck ? "check" : card.verified ? "verified
   .kr-vote-note {
     flex-basis: 100%;
     color: var(--danger);
+  }
+  /* "dikonfirmasi jalan oleh pemain 2 jam yang lalu" — kapan, bukan berapa banyak: bagi yang
+     mau mencoba, konfirmasi 2 jam lalu lebih berarti daripada total 200. */
+  .kr-vote-when {
+    color: var(--faint);
+  }
+  .kr-vote-note[hidden],
+  .kr-vote-when[hidden] {
+    display: none;
   }
   /* HP: area sentuh lebih besar (jari, bukan kursor), dan grup suara mendapat
      baris sendiri di bawah status — di baris flex status yang tak membungkus,
