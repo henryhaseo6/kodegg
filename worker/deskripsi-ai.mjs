@@ -10,13 +10,15 @@
 // `ambil` menulis antrean ke berkas (bukan layar) supaya teks deskripsi yang
 // panjang tak membanjiri keluaran. `simpan` memeriksa tiap kode (wajib muncul
 // persis di deskripsi versi yang dibaca) lalu menulis data/roblox-deskripsi/
-// kode-ai.json — satu-satunya berkas yang ditulis alat ini.
+// kode-ai.json, dan — bila ada kode baru — menambahkan laporannya ke
+// laporan-YYYY-MM.md. Hanya dua berkas itu yang ditulis alat ini.
 
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, appendFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
-import { antrean, bagian, terapkanHasil, susunKodeAi } from "./src/deskripsi-kode.mjs";
+import { bacaRoblox } from "./src/roblox-store.mjs";
+import { antrean, bagian, terapkanHasil, susunKodeAi, munculUtuh } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -65,6 +67,30 @@ if (perintah === "status") {
   console.log(`tersimpan: ${r.game} game dibaca · ${r.diterima} kode diterima · ${r.ditolak.length} ditolak · ${r.dilewati.length} dilewati`);
   for (const t of r.ditolak.slice(0, 30)) console.log(`  ✕ ${t.game}: ${JSON.stringify(t.kode)} (${t.jenis}) — ${t.alasan}`);
   for (const t of r.dilewati.slice(0, 30)) console.log(`  ↷ ${t.game}: ${t.alasan}`);
+
+  // LAPORAN KODE BARU: kode yang baru ditemukan di deskripsi putaran ini, plus
+  // statusnya di data kita — supaya pemilik situs bisa memantau tanpa membuka
+  // berkas apa pun. Juga ditambahkan ke laporan-YYYY-MM.md (riwayat temuan).
+  if (r.temuan.length) {
+    const rb = bacaRoblox(DATA);
+    const kunci = (g, k) => `${g}\u0000${String(k).toLowerCase()}`;
+    const aktif = new Set((rb.active ?? []).map((c) => kunci(c.game, c.code)));
+    const arsip = new Set((rb.archive ?? []).map((c) => kunci(c.game, c.code)));
+    const status = (g, k) => (aktif.has(kunci(g, k)) ? "sudah aktif di situs" : arsip.has(kunci(g, k)) ? "ada di ARSIP (expired)" : "BELUM ADA di data kita");
+    const baris = r.temuan.map(({ game, kode }) => {
+      const g = rb.games?.[game] ?? {};
+      // Baris konteks: utamakan baris yang menyebut kodenya UTUH dan tampak
+      // seperti pengumuman kode (dikutip, atau ada kata code/use/redeem) —
+      // "X" di AURA X juga muncul di "This is AURA X.", yang bukan konteksnya.
+      const semua = (terkini[game]?.teks ?? "").split(/\r?\n/).filter((l) => munculUtuh(l, kode));
+      const kutip = (l) => /["'“”‘’*`]/.test(l.slice(Math.max(0, l.indexOf(kode) - 2), l.indexOf(kode) + kode.length + 2));
+      const konteks = (semua.find((l) => kutip(l) || /code|use|redeem|c[oó]digo|kode/i.test(l)) ?? semua[0] ?? "").trim().slice(0, 120);
+      return `- **${kode}** · ${g.name ?? game} (${g.players ?? 0} pemain) · ${status(game, kode)}\n  \`${konteks.replace(/`/g, "'")}\``;
+    });
+    const judul = `## ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC — ${r.temuan.length} kode baru dari deskripsi (${opsi("oleh") ?? "ai"})`;
+    console.log(`\nLAPORAN KODE BARU\n${judul}\n${baris.join("\n")}`);
+    appendFileSync(resolve(DIR_DESKRIPSI(DATA), `laporan-${new Date().toISOString().slice(0, 7)}.md`), `${judul}\n${baris.join("\n")}\n\n`);
+  } else console.log("\nLAPORAN KODE BARU: tidak ada kode baru di putaran ini.");
 } else {
   console.log("perintah: status | ambil --keluar <berkas> [--maks N] [--bagian i/n] | simpan <hasil.json> [--oleh label]");
   process.exitCode = 1;

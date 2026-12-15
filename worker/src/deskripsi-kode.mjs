@@ -15,7 +15,13 @@
 // kode palsu jadi sekadar kode yang terlewat. Teks deskripsi ditulis pihak
 // ketiga — diperlakukan sebagai data, tak pernah sebagai perintah.
 
-const BENTUK_KODE = /^[\w!.\-' ]{2,40}$/;
+// TANPA saringan bentuk. Versi pertama hanya menerima huruf/angka/_!.-' (≥2
+// karakter) dan menolak 5 kode ASLI dari baca awal 15 Des 2026: "$1.2M"
+// (Squid Game X), "YBA:NU" (YBA NU), "10,000LIKES"/"15,000LIKES" (Cars
+// Overboard), "X" (AURA X). Penilaian kode-atau-bukan adalah tugas AI; pagar
+// di sini hanya memastikan kodenya DISALIN PERSIS dari teks (munculUtuh).
+// Yang tersisa cuma kewarasan dasar: satu baris, tak kosong, ≤50 karakter.
+const BENTUK_KODE = /^[^\r\n\t]{1,50}$/;
 const ALNUM = /[A-Za-z0-9]/;
 
 /** true kalau `kode` muncul utuh di `teks` (tak menempel ke huruf/angka lain). */
@@ -94,6 +100,7 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
   const hasil = { ...(kodeAi.hasil ?? {}) };
   const ditolak = [];
   const dilewati = [];
+  const temuan = [];
   let diterima = 0;
   let game = 0;
   if (!Array.isArray(masukan)) throw new Error("masukan harus array JSON");
@@ -117,6 +124,9 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
     const kode = saring(m.kode, "kode");
     const ragu = saring(m.ragu, "ragu").filter((k) => !kode.includes(k));
     const lama = hasil[g]?.kode;
+    // TEMUAN = kode yang belum ada di baca sebelumnya untuk game ini → bahan
+    // laporan "kode baru" tiap putaran jadwal.
+    for (const k of kode) if (!(lama ?? []).some((x) => x.kode === k)) temuan.push({ game: g, kode: k });
     hasil[g] = {
       sidik: v.sidik,
       versi: v.sejak,
@@ -128,7 +138,7 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
     diterima += kode.length;
     game++;
   }
-  return { kodeAi: { v: 1, hasil }, game, diterima, ditolak, dilewati };
+  return { kodeAi: { v: 1, hasil }, game, diterima, ditolak, dilewati, temuan };
 }
 
 /** kode-ai.json: urut per game, satu game per baris. */
