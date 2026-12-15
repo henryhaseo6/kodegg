@@ -1,118 +1,10 @@
 {
-  "updatedAt": "2026-12-15T21:03:34.015Z",
+  "updatedAt": "2026-12-15T22:03:45.925Z",
   "counts": {
-    "active": 52,
+    "active": 47,
     "archived": 200
   },
   "events": [
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"The Grand Defense: Defy the Unjust Judgment\" Event: Participate to Invite a 4-Star Character of Your Choice",
-        "id": "Event \"Pertahanan Total: Menentang Penghakiman Lalim\": Ikuti dan Undang Karakter 4★ Pilihan Sendiri"
-      },
-      "subtitle": {
-        "en": "The Grand Defense: Defy the Unjust Judgment",
-        "id": "\"Pertahanan Total: Menentang Penghakiman Lalim\""
-      },
-      "desc": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 Available throughout the entirety of Version 7.2 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Chapter VII: Act IV \"A Rekviem for the Underworld\" ※This event is closely tied to the Archon Quest and will unlock as you progress through Archon Quest Chapter VII: Act VI \"A Yesterday Sent From Beyond.\" For the best experience, we recommend completing plenty of Story Quests, Hangout Events, and World Quests, and pacing your playthrough of this event alongside your Archon Quest progress! ※Travelers who have reached Adventure Rank 20 or above and completed Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" can take part in the event via \"Quick Start\" on the event page. 〓Event Details〓 ● During the event, Travelers must provide support across multiple battlefronts by completing three types of operations: Emergency Rescue, Securing Air Supremacy, and Tactical Sweep. ● In \"Emergency Rescue\" operations, Travelers must use the overhead surveillance devices to search for and locate rescue targets, then head to their locations and help them escape. ● In \"Securing Air Supremacy\" operations, Travelers must guide a Favonian Falcon along a designated flight path, defeating as many monsters as possible along the way and delivering intelligence. ● In \"Tactical Sweep\" operations, Travelers must deploy members to complete various events, then take on a boss and reduce its HP as much as possible within the time limit. ● Complete operations to reduce the Holy Soil threat. Once it drops to a certain level, you can invite one of the following 4-star characters of your choice and obtain rewards including Primogems, Crown of Insight , and other rewards. ● Available 4-star characters: Amber, Xiangling, Thoma, Collei, Lynette, Kachina, Aino, and Alyosha. ※After the event ends, you can still experience the \"Trial of Usurpation\" as you progress through Archon Quest Chapter VII: Act VI \"A Yesterday Sent From Beyond.\" Your current progress will be retained.",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Dibuka selama Versi 7.2 berlangsung 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Selesaikan Quest Archon Chapter VII: Bag. IV \"Rekuiem bagi Alam Baka\" ※Event ini sangat berkaitan dengan Quest Archon, dan event dapat terbuka secara otomatis saat melanjutkan Quest Archon Chapter VII: Bag. VI \"Hari Kemarin dari Seberang Sana\". Traveler yang telah menyelesaikan banyak Quest Story, Event Undangan, dan Quest Dunia, serta bermain bersamaan dengan progres Quest Archon, akan mendapatkan pengalaman event yang lebih baik! ※Traveler dengan Rank Adventure ≥20 dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" dapat berpartisipasi dalam event melalui opsi \"Mulai Cepat\" di halaman event. 〓 Penjelasan Event 〓 ● Selama event berlangsung, Traveler perlu memberikan bantuan ke berbagai medan pertempuran dan menyelesaikan tiga jenis operasi bantuan: \"Penyelamatan Darurat\", \"Supremasi Udara\", dan \"Strategi Penumpasan\". ● Dalam operasi \"Penyelamatan Darurat\", Traveler perlu menggunakan perangkat pengawasan dari atas untuk mencari dan menemukan target penyelamatan, lalu segera menuju ke sisi target dan membantu mereka meloloskan diri. ● Dalam operasi \"Supremasi Udara\", Traveler perlu mengarahkan Elang Favonius untuk terbang mengikuti rute yang ditentukan, mengalahkan sebanyak mungkin monster di sepanjang jalan, dan menyampaikan pesan intelijen. ● Dalam operasi \"Strategi Penumpasan\", Traveler perlu mengerahkan anggota untuk menyelesaikan berbagai event, lalu mengalahkan Boss, dan mengurangi HP Boss sebanyak mungkin dalam waktu yang ditentukan. ● Menyelesaikan berbagai operasi dapat mengurangi nilai ancaman \"Penyucian Tanah\". Ketika nilai ancaman \"Penyucian Tanah\" turun hingga batas tertentu, kamu dapat memilih dan mengundang satu Karakter 4★ dari daftar berikut sekaligus mendapatkan hadiah berupa Primogem, Crown of Insight dan lainnya. ● Karakter 4★ yang dapat diundang: Amber, Xiangling, Thoma, Collei, Lynette, Kachina, Aino, Alyosha. ※Setelah event berakhir, \"Ujian Perebutan Kuasa\" masih dapat dimainkan dalam proses melanjutkan Quest Archon Chapter VII: Bag. VI \"Hari Kemarin dari Seberang Sana\", dan progres \"Ujian Perebutan Kuasa\" saat ini akan tetap tersimpan."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/24d48be1e7998ca6e5f43f6771aedff5_2455336246588177925_transformed.png",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2026-12-15T23:00:00.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"Genius Invokation TCG\" The Forge Realm's Temper: Endless Swarm",
-        "id": "Penempaan dan Latihan \"Genius Invokation TCG\": Duel Tak Berujung"
-      },
-      "subtitle": {
-        "en": "Genius Invokation TCG - The Forge Realm's Temper",
-        "id": "Penempaan dan Latihan \"Genius Invokation TCG\""
-      },
-      "desc": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 Available throughout the entirety of Version 7.2 〓Eligibility〓 Adventure Rank 32 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" And complete the World Quest \"Battlefield of Dice, Cats, and Cards\" 〓Event Details〓 ● After the event starts, Travelers can go to Prince at The Cat's Tail to select stages to challenge. ● This event includes 4 stages and each stage has its distinctive challenge rules. ● Defeat opponents within these stages to accrue score. Defeat as many opponents as possible within the Round limit to score more points. ● After completing the challenge, points will be obtained based on the number of opponents defeated. Achieving the required scores will allow Travelers to claim the corresponding rewards.",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Dibuka selama v7.2 berlangsung 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 32 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" Dan telah menyelesaikan Quest Dunia \"Perang Dadu, Kucing, dan Kartu\" 〓 Penjelasan Event 〓 ● Setelah event dimulai, Traveler dapat menuju ke tempat Prince di Cat's Tail untuk memilih stage tantangan. ● Ada 4 stage dalam event kali ini dan masing-masing tantangan memiliki aturan yang berbeda. ● Kalahkan musuh yang ada di dalam stage untuk meraih skor yang ditentukan. Traveler harus mengalahkan sebanyak mungkin musuh untuk mendapatkan skor yang lebih tinggi dalam jumlah ronde yang terbatas. ● Setelah menyelesaikan tantangan, skor stage akan dihitung berdasarkan jumlah musuh yang dikalahkan oleh Traveler. Hadiah dapat diambil jika skor sudah mencapai jumlah yang ditentukan."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2024/11/05/cf324597e5d687e26d86f297e59c9ebd_2179973999643752178.jpg",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2026-12-15T23:00:00.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Miliastra Wonderland",
-      "title": {
-        "en": "\"Polyphonic Season\" Season Opening Announcement",
-        "id": "Pengumuman Dimulainya \"Musim Polifonik\""
-      },
-      "subtitle": {
-        "en": "Polyphonic Season",
-        "id": "Musim Polifonik"
-      },
-      "desc": {
-        "en": "〓Season Duration〓 Preparation Phase: After the Version 7.2 update – 2026/11/05 09:59 Play Phase: 2026/11/05 10:00 – 2026/12/15 03:59 Showcase Phase: 2026/12/15 04:00 – End of Version 7.2 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Season Details〓 ● Each season consists of three phases: The Preparation Phase, Play Phase, and Showcase Phase. ● During the Play Phase, Travelers can earn points or leaderboard scores by participating in Wonderlands that feature ranks or leaderboards. ※ In some Wonderlands, points and leaderboard scores cannot be earned through Room Mode. For specific details, please refer to the Craftsperson's configuration for each Wonderland. ● During the Preparation and Showcase Phases, Travelers can still participate in Wonderlands, though points and leaderboard scores cannot be earned. ● After each season ends, ranked Wonderlands may or may not carry over their corresponding stage points to the next season, and those with leaderboards may reset their rankings. For specific details on point retention and leaderboard resets, please refer to the configuration set by each Craftsperson for their Wonderland.",
-        "id": "〓 Waktu Musim 〓 Periode Persiapan: Setelah update Versi 7.2 - 2026/11/05 09:59 Periode Bermain: 2026/11/05 10:00 - 2026/12/15 03:59 Periode Penampilan: 2026/12/15 04:00 - Akhir Versi 7.2 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Musim 〓 ● Satu musim terbagi menjadi tiga tahap: Periode Persiapan, Periode Bermain, dan Periode Penampilan. ● Selama periode bermain, kamu bisa mendapatkan poin kompetisi atau skor Papan Peringkat dengan berpartisipasi dalam Wonderland yang memiliki sistem Rank atau Papan Peringkat. ※ Beberapa Wonderland tidak dapat meningkatkan poin kompetisi dan skor Papan Peringkat melalui mode Ruangan. Detail spesifiknya bergantung pada rencana Pengrajin di setiap Wonderland. ● Selama periode Persiapan Musim dan periode Penampilan Musim, kamu masih dapat memainkan Wonderland tetapi tidak akan mendapatkan poin kompetisi atau skor Papan Peringkat. ● Setelah berganti musim, apakah Wonderland dengan Rank akan mewarisi poin kompetitif dari stage yang sesuai dan apakah Papan Peringkat Wonderland akan direset, akan ditentukan berdasarkan rencana Pengrajin untuk setiap Wonderland."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/fc8e12c95e7b2d400c80f04aaf7d749e_5129367042064515496_transformed.jpg",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2026-12-15T23:00:00.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Miliastra Wonderland",
-      "title": {
-        "en": "Take Part in \"Raiment Collection: Radiance Ablaze\" to Obtain an \"Tinker's Treasures\" Manekin Cosmetic Set of Your Choice",
-        "id": "Ikuti \"Apresiasi Adibusana: Merah Membara\" untuk Mendapatkan Set Kostum Manekin \"Tinker's Treasures\" Pilihan Sendiri"
-      },
-      "subtitle": {
-        "en": "Raiment Collection: Radiance Ablaze",
-        "id": "Apresiasi Adibusana: Merah Membara"
-      },
-      "desc": {
-        "en": "〓Event Duration〓 After Version 7.2 Update – 2026/12/16 05:59 〓Event Rewards〓 An \"Tinker's Treasures\" Manekin Cosmetic Set of your choice and Geodes of Replication 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Event Details〓 ● During the event, Travelers can obtain corresponding \"Treasured Insights\" and Geodes of Replication by completing Treasured Quests. Rewards from these quests are subject to a weekly limit. ● During the event, once your total accumulated \"Treasured Insights\" reaches the required amount, you can claim the Manekin Cosmetics Set \"Tinker's Treasures.\" ● Before claiming your first component of the \"Tinker's Treasures\" Manekin Cosmetic Set, you may freely switch between available set rewards. Once you've claimed any component of the set, your choice will be locked and cannot be changed. ※ The Manekin Cosmetic Set \"Tinker's Treasures\" will be available for a limited time in the Miliastra Shop after Version 7.2 ends. Please visit the Miliastra Shop for more details.",
-        "id": "〓 Waktu Event 〓 Setelah update v7.2 - 2026/12/16 05:59 〓 Hadiah Event 〓 Satu Set Kostum Manekin \"Tinker's Treasures\" pilihan sendiri dan Geode of Replication 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Event 〓 ● Selama event berlangsung, Traveler bisa mendapatkan \"Treasured Insight\" dan Geode of Replication dengan menyelesaikan Treasured Quest. Jumlah hadiah yang bisa didapatkan melalui Treasured Quest setiap minggunya memiliki batas maksimum. ● Selama event berlangsung, setelah total nilai \"Treasured Insight\" mencapai jumlah tertentu, kamu akan mendapatkan Set Kostum Manekin \"Tinker's Treasures\". ● Sebelum menerima bagian dari hadiah event Set Kostum Manekin \"Tinker's Treasures\" untuk pertama kalinya, Traveler bisa dengan bebas mengganti pilihan hadiah set yang dipilih. Setelah menerimanya untuk pertama kalinya, hadiah set yang sudah dipilih tidak bisa diubah lagi. ※ Set Kostum Manekin \"Tinker's Treasures\" akan tersedia untuk waktu terbatas di Toko Miliastra setelah Versi 7.1 berakhir. Silakan lihat detailnya di Toko Miliastra."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/ec56ac469ab2a28ca06108b4cf121dc8_5198805140344510161_transformed.jpg",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2026-12-15T23:00:00.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -381,30 +273,6 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 3.3 Twitch Drops Event Now Live",
-        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
-        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2026-12-23T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628510"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
       "typeName": "Announcements",
       "title": {
         "en": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
@@ -494,9 +362,9 @@
         "id": "Bundle Bertualang kini hadir di Toko untuk waktu terbatas! 〓 Adventurer's Instructional Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Virtuous Share Bundle ×25 dan Mora ×150.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 3 kali. ※ Virtuous Share Bundle: Kamu bisa memilih salah satu dari semua jenis Material Penguatan Talenta 3★ yang ada di versi ini. 〓 Adventurer's Jumbo Ore Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Mystic Enhancement Ore ×100 dan Mora ×100.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 5 kali."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2026-12-30T15:59:59.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -623,9 +491,9 @@
         "id": "Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat party menjadi lebih kuat dalam pertarungan! 〓 Keterangan Permohonan 〓 Waktu Permohonan Karakter UP (5★) Karakter UP (4★) Setelah update Setelah update Versi 7.3 - 2027/01/05 17:59 \"Frostcrown Revival\" Anastasya (Cryo) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● Selama event berlangsung, persentase perolehan Karakter 5★ Eksklusif \"Frostcrown Revival\" Anastasya (Cryo) akan meningkat drastis ! ● Selama event berlangsung, persentase perolehan Karakter 4★ \"Swift-Striding Hound\" Alyosha (Electro), \"Fantastical Evening Star\" Layla (Cryo), dan \"Harmless Sweetie\" Sucrose (Anemo) akan meningkat drastis ! ※ Karakter Eksklusif di atas tidak akan masuk ke Permohonan Standar \"Wanderlust Invocation\". ※ Permohonan ini termasuk Event Permohonan Karakter. Hitungan jaminan Permohonan pada \"Event Permohonan Karakter\" dan \"Event Permohonan Karakter - 2\" akan dihitung bersama, diakumulasi bersama, terpisah dari hitungan jaminan untuk kategori Permohonan lain, serta tidak memengaruhi jaminan kategori Permohonan lain. ※ Selama Event Permohonan dibuka, Traveler juga dapat mencoba Karakter bersangkutan di event \"Coba Karakter\" dengan menggunakan susunan party yang telah ditentukan. Selesaikan tantangan tersebut untuk mendapatkan hadiah! ※ Untuk keterangan lebih lanjut, silakan mengacu pada halaman Permohonan dan pilih Rincian pada pojok kiri bawah."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2027-01-05T09:59:00.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -650,9 +518,9 @@
         "id": "Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat party menjadi lebih kuat dalam pertarungan! 〓 Keterangan Permohonan 〓 Waktu Permohonan Karakter UP (5★) Karakter UP (4★) Setelah update Versi 7.3 - 2027/01/05 17:59 \"Winter Palace's Attendant Shadow\" Danica (Electro) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● Selama event berlangsung, persentase perolehan Karakter 5★ Eksklusif \"Winter Palace's Attendant Shadow\" Danica (Electro) akan meningkat drastis ! ● Selama event berlangsung, persentase perolehan Karakter 4★ \"Swift-Striding Hound\" Alyosha (Electro), \"Fantastical Evening Star\" Layla (Cryo), dan \"Harmless Sweetie\" Sucrose (Anemo) akan meningkat drastis ! ※ Karakter Eksklusif di atas tidak akan masuk ke Permohonan Standar \"Wanderlust Invocation\". ※ Permohonan ini termasuk Event Permohonan Karakter - 2. Hitungan jaminan Permohonan pada \"Event Permohonan Karakter\" dan \"Event Permohonan Karakter - 2\" akan dihitung bersama, diakumulasi bersama, terpisah dari hitungan jaminan untuk kategori Permohonan lain, serta tidak memengaruhi jaminan kategori Permohonan lain. ※ Selama Event Permohonan dibuka, Traveler juga dapat mencoba Karakter bersangkutan di event \"Coba Karakter\" dengan menggunakan susunan party yang telah ditentukan. Selesaikan tantangan tersebut untuk mendapatkan hadiah! ※ Untuk keterangan lebih lanjut, silakan mengacu pada halaman Permohonan dan pilih Rincian pada pojok kiri bawah."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2027-01-05T09:59:00.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -677,9 +545,9 @@
         "id": "Dapatkan Senjata dan Karakter di Event Permohonan \"Epitome Invocation\" untuk membuat party menjadi lebih kuat! 〓 Keterangan Permohonan 〓 Waktu Permohonan Senjata UP (5★) Senjata UP (4★) Setelah update Versi 7.3 - 2027/01/05 17:59 Silverdawn (Bow) Torrents of Spring (Claymore) Breezeborne Refrain (Bow) Lion's Roar (Sword) Rainslasher (Claymore) Favonius Lance (Polearm) Sacrificial Fragments (Catalyst) ● Selama event berlangsung, persentase perolehan Senjata 5★ Eksklusif Silverdawn (Bow) dan Torrents of Spring (Claymore) akan meningkat drastis ! ● Selama event berlangsung, persentase perolehan Senjata 4★ eksklusif Breezeborne Refrain (Bow) , Senjata 4★ Lion's Roar (Sword), Rainslasher (Claymore), Favonius Lance (Polearm), dan Sacrificial Fragments (Catalyst) akan meningkat drastis ! ● Selama event berlangsung, Traveler bisa menggunakan fitur \"Epitomized Path\" untuk memilih salah satu dari Senjata 5★ UP: Silverdawn (Bow) atau Torrents of Spring (Claymore) . Untuk keterangan lebih lanjut mengenai \"Epitomized Path\", silakan mengacu ke halaman Rincian yang dapat diakses dari pojok kiri bawah halaman Permohonan. ※ Senjata Eksklusif di atas tidak akan masuk ke Permohonan Standar \"Wanderlust Invocation\". ※ Untuk keterangan lebih lanjut, silakan mengacu pada halaman Permohonan dan pilih Rincian pada pojok kiri bawah."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2027-01-05T09:59:00.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1021,7 +889,7 @@
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/08/21/f77abe8a6f4104f1229db987e2c4280a_177291918664626977_transformed.png",
       "startsAt": "2026-11-01T20:00:00.000Z",
       "endsAt": "2027-01-24T19:59:00.000Z",
-      "postedAt": "2026-10-31T04:00:00.000Z",
+      "postedAt": "2026-10-30T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1046,9 +914,9 @@
         "id": "Selama periode Battle Pass, Traveler bisa mendapatkan berbagai jenis hadiah yang melimpah! Buka \"Gnostic Hymn\" atau \"Gnostic Chorus\" untuk mendapatkan Intertwined Fate dan Senjata 4★ ! Segera beli Gnostic Chorus dan dapatkan Kartu nama BP eksklusif \"Catatan Perjalanan: Hadiah yang Berkesan\", Blueprint Perabotan \"Hadiah Terangkatnya Tabir\", dan Dust of Enlightenment. 〓 Waktu Event 〓 Setelah update Versi 7.3 - 2027/01/25 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas 〓 Penjelasan Event 〓 ● Battle Pass Sojourner akan terbuka secara otomatis setiap periode Battle Pass dimulai. Traveler juga dapat membuka Gnostic Hymn atau Gnostic Chorus untuk mendapatkan lebih banyak hadiah. Ada diskon khusus juga untuk Traveler yang langsung membeli Gnostic Chorus. ※ Traveler yang telah membuka Gnostic Hymn dapat membayar selisih harga dengan membeli \"Travel Notes\" (bila diperlukan) untuk membuka Gnostic Chorus. ※ Pembelian Gnostic Hymn, Gnostic Chorus, dan Travel Notes periode ini akan berakhir pada 2027/01/25 02:59 . Traveler tetap dapat menyelesaikan misi BP dan mengambil hadiah setelah periode pembelian berakhir. Harap Traveler perhatikan waktu pembelian BP dan waktu pembukaannya dengan baik. ● Setelah membuka \"Gnostic Hymn\" atau \"Gnostic Chorus\", Traveler dapat menikmati Keuntungan Chronicle, menikmati diskon saat membeli Chronicle terkait di Miliastra Wonderland. Begitu pula, jika Traveler telah membuka \"Chronicles of the Realms\" atau \"Epic of the Realms\", Traveler juga dapat menikmati keuntungan Battle Pass saat membeli Battle Pass terkait di Teyvat. Penjelasan lebih detail dapat dilihat di tombol Keuntungan pada halaman pembelian Battle Pass atau Miliastra Pass. Keuntungan ini hanya berlaku satu kali untuk periode saat ini. ● Periode Battle Pass dan Miliastra Pass memiliki waktu mulai dan berakhir yang sama. Harap Traveler memperhatikan waktunya dan jangan lupa untuk mengambil hadiah."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/a88a99e2bf9c6aaeff0cb47ff282c963_720440476232388931_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2027-01-24T19:59:59.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1073,9 +941,9 @@
         "id": "〓 Keterangan Event Pengharapan 〓 Waktu Pengharapan Kostum Legendary (5★) Terbatas Kostum Elite (4★) Setelah update Versi 7.3 - 2027/01/26 14:59 Cloud Edge's Glory Divine Providence Grand Slam Passion Drip-Drop Ribbit ● Selama event berlangsung, Kostum Legendary (5★) \"Cloud Edge's Glory\", dan Kostum Elite (4★) \"Divine Providence\", \"Grand Slam Passion\", dan \"Drip-Drop Ribbit\" akan tersedia di Event Pengharapan Manekin-2! ● Selama event berlangsung, ketika mendapatkan kostum Legendary (5★) \"Cloud Edge's Glory\" dengan jenis kelamin yang sama untuk kedua kalinya melalui cara apa pun (termasuk namun tidak terbatas pada Pengharapan, Penukaran di Toko, Pemberian Kostum, dll.), akan membuka efek Ascension \"Cloud Edge's Glory: Blazing Radiance\" untuk kostum 5★ tersebut. ※ Aturan Event Pengharapan-2 periode ini sama dengan aturan Event Pengharapan. Untuk keterangan lebih lanjut mengenai Event Pengharapan, silakan tekan tombol \"Penjelasan lebih lanjut\" di pojok kiri bawah halaman Event Pengharapan. ※ Riasan dan aksi Manekin hanya sebagai referensi kombinasi, harap mengacu pada tampilan dalam game."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/8b02b03a7de0c9a82bd0b63cceba25f3_4197107703978967356_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2027-01-24T19:59:59.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1100,9 +968,9 @@
         "id": "Selama event berlangsung, Traveler bisa mendapatkan Kostum Manekin melalui Event Pengharapan \"Adu Formasi Cerdik\", \"Perjalanan Adu Kecerdasan\", atau Toko Miliastra! Mainkan Stage Miliastra Wonderland Populer mengenakan Set atau Try-On Cape baru untuk mendapatkan hadiah 60 Primogem! 〓 Keterangan Event Pengharapan 〓 Waktu Pengharapan Kostum Legendary (5★) Terbatas Kostum Elite (4★) Setelah update Versi 7.3 - 2027/01/26 14:59 Crowned Gambit Snaring a Spark Mushroom Trails Wildvale Drifter ● Selama event berlangsung, kostum Legendary (5★) \"Crowned Gambit\" serta kostum Elite (4★) \"Snaring a Spark\", \"Mushroom Trails\", \"Wildvale Drifter\" akan tersedia di Event Pengharapan kostum Manekin! ● Selama event berlangsung, ketika mendapatkan Kostum Legendary (5★) \"Crowned Gambit\" dengan jenis kelamin yang sama untuk kedua kalinya melalui cara apa pun (termasuk namun tidak terbatas pada Pengharapan, penukaran di Toko, pemberian kostum, dll.), akan membuka efek Ascension \"Crowned Gambit: Purple Robe\" untuk Kostum 5★ tersebut. ※ Aturan Event Pengharapan periode ini sama dengan aturan pada periode sebelumnya. Untuk keterangan lebih lanjut mengenai Event Pengharapan, silakan tekan tombol Rincian di pojok kiri bawah halaman Event Pengharapan. ※ Kosmetik dan aksi Manekin hanya sebagai referensi saja, harap mengacu pada tampilan asli di dalam game. 〓 Pembaruan Katalog Set Pengharapan Standar 〓 ● Setelah update Versi 7.3, Katalog Set Elite (4★) \"Orange Pop\" akan ditambahkan ke dalam Pengharapan Standar \"Encounter Echoes\". ● Setelah update Versi 7.3, Katalog Set Elite (4★) \"Offbeat District\" dan \"Astral Beacon\" akan dihapus dari Pengharapan Standar \"Encounter Echoes\" dan dapat diperoleh melalui Penukaran di Toko Miliastra. ※ Untuk keterangan lebih lanjut, silakan mengacu ke halaman Rincian yang dapat diakses dari pojok kiri bawah halaman Pengharapan Standar. 〓 Encounter Echoes: Katalog Harapan 〓 ● Setelah update Versi 7.3, \"Katalog Harapan\" ditambahkan ke Pengharapan Standar \"Encounter Echoes\". Traveler dapat memilih satu Katalog Set dari versi sebelumnya yang telah ditambahkan ke Encounter Echoes sebagai target harapan. Setelah konfirmasi, Katalog Set yang dijadikan target harapan pasti akan diperoleh saat mendapatkan Katalog Set berikutnya dari Pengharapan. Setelah diperoleh, Katalog Harapan kali ini selesai dan target harapan perlu dipilih ulang. ● Setiap Katalog Harapan mengonsumsi 4 \"Ode of Aspiration\", dan setiap kali mendapatkan Katalog Set melalui Pengharapan akan memperoleh 1 \"Ode of Aspiration\", dengan batas kepemilikan 20 buah. Setelah konfirmasi target harapan, kamu dapat mengubah target harapan tanpa biaya sebelum berhasil mendapatkan Katalog terkait. ※ Setelah update Versi 7.3, kamu akan mendapatkan 4 \"Ode of Aspiration\" saat pertama kali membuka antarmuka \"Encounter Echoes\". 〓 Toko Miliastra 〓 Waktu Tersedia Kostum Setelah update Versi 7.3 Tersedia selama tiga versi berturut-turut Waktu Diskon Terbatas Setelah update Versi 7.3 - 2027/01/25 03:59 Kostum Elite (4★) Kostum Exceptional (3★) Kostum Laki-Laki \"Whispers in the Treetops\" Kostum Perempuan \"Whispers in the Treetops\" Kostum Laki-Laki \"Frostbound Journey\" Kostum Perempuan \"Frostbound Journey\" Kostum Laki-Laki \"Tinker's Treasures\" Kostum Perempuan \"Tinker's Treasures\" Kostum Laki-Laki \"Valiant Guard\" Kostum Perempuan \"Valiant Guard\" Kostum Laki-Laki \"Galaxy Wanderer\" Kostum Perempuan \"Galaxy Wanderer\" ● Setelah update Versi 7.3, total 6 set Kostum Elite (4★) dan 4 set Kostum Exceptional (3★) akan tersedia secara terbatas di Toko Miliastra, dengan batas pembelian 1 kali selama periode tersedia. ● Set Kostum baru Versi 7.3! Harga Set Kostum Elite (4★) pada periode diskon adalah 960 Chronal Nexus , setelah periode diskon berakhir harga akan kembali menjadi 1.200 Chronal Nexus . Harga Set Kostum Exceptional (3★) \"Frostbound Journey\" pada periode diskon adalah 160 Chronal Nexus , setelah periode diskon berakhir harga akan kembali menjadi 200 Chronal Nexus , sedangkan harga Set \"Valiant Guard\" pada periode diskon adalah 240 Chronal Nexus , setelah periode diskon berakhir harga akan kembali menjadi 300 Chronal Nexus . ● Pada periode ini, set baru dapat dibeli dalam bentuk Bundle Kostum, yang memungkinkanmu membeli Kostum Laki-Laki dan Kostum Perempuan dengan tema yang sama sekaligus. Harga Bundle Kostum Elite (4★) pada periode ini adalah 1.440 Chronal Nexus . Harga Bundle Kostum Exceptional (3★) \"Frostbound Journey\" pada periode ini adalah 240 Chronal Nexus , sedangkan harga Set \"Valiant Guard\" adalah 360 Chronal Nexus . Bundle Kostum hanya tersedia selama periode diskon set terbatas. Untuk detail penjualan Bundle Kostum lainnya, silakan kunjungi Toko Miliastra. ● Setelah update Versi 7.3, informasi penjualan Rias Wajah lainnya dapat dilihat di Toko Miliastra. ● Setelah membeli kostum Manekin, kamu dapat melihatnya di Menu Paimon > Kombinasi Kostum. 〓 Perjalanan Adu Kecerdasan 〓 ● Waktu Event: Setelah update Versi 7.3 - 2027/01/25 03:59 ● Selama event berlangsung, Traveler dapat memperoleh hadiah berlimpah dari Miliastra Pass. Buka \"Chronicles of the Realms\" atau \"Epic of the Realms\" untuk mendapatkan Kostum 4★ terbatas \"Gallant Maneuvers\" ! Membeli Epic of the Realms secara langsung juga akan memberikan Lobi eksklusif Miliastra Pass \"Singgasana Catur Berkilau: Pikiran yang Tenang\" . ※ Traveler yang telah membuka Chronicles of the Realms dapat membeli Chronicle Recompilation dengan membayar selisih harga tambahan untuk membuka Epic of the Realms jika diperlukan. ※ Pembelian Chronicles of the Realms, Epic of the Realms, dan Chronicle Recompilation untuk periode ini akan berakhir pada 2027/01/25 02:59. Traveler tetap dapat menyelesaikan Misi Chronicle dan mengambil hadiah setelah periode pembelian berakhir. Harap Traveler perhatikan waktu pembelian Miliastra Pass dan waktu pembukaannya dengan baik. ● Setelah membuka \"Chronicles of the Realms\" atau \"Epic of the Realms\", Traveler dapat menikmati Keuntungan Battle Pass, menikmati diskon saat membeli Battle Pass terkait di Teyvat. Begitu pula, jika Traveler telah membuka \"Gnostic Hymn\" atau \"Gnostic Chorus\", Traveler juga dapat menikmati Keuntungan Chronicle saat membeli Miliastra Pass terkait di Miliastra Wonderland. Penjelasan lebih detail dapat dilihat di tombol Keuntungan pada halaman pembelian Miliastra Pass atau Battle Pass. Keuntungan ini hanya berlaku satu kali untuk periode saat ini. ● Periode Miliastra Pass dan Battle Pass memiliki waktu mulai dan berakhir yang sama. Harap Traveler memperhatikan waktunya dan jangan lupa untuk mengambil hadiah."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/6277d2909db5502282f97901a2fcba95_67703659089148029_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2027-01-24T19:59:59.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1127,9 +995,9 @@
         "id": "Setelah update versi, Quest Archon Chapter VII: Bag. VII dan Bag. VIII akan tersedia secara permanen, dan bisa dibuka setelah memenuhi syarat yang sesuai. Selesaikan Quest Archon terkait dalam batas waktu untuk mendapatkan Primogem, Material Ascension Karakter, Material Penguatan Karakter, Produk Khas Snezhnaya, dan hadiah lainnya. 〓 Batas Waktu Mendapatkan Hadiah 〓 Setelah update Versi 7.3 - 2027/01/26 14:59 〓 Prasyarat Quest Archon 〓 Rank Adventure Lv. 18 ke atas Selesaikan Quest Archon Chapter VII·Bag. VI \"Hari Kemarin dari Seberang Sana\" ※ Traveler dengan Rank Adventure Lv. 18 ke atas dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" dapat menerima Quest Archon: Chapter VII: Bag. I \"Negeri Salju Tanpa Kasih\" secara otomatis saat menjelajahi area Snezhnaya, serta dapat terus melanjutkan Quest Archon hingga Quest Archon yang tersedia pada pembaruan versi ini."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e56eefd79d6dfb55a4899aac18d37c31_2798811161843866994_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
       "endsAt": "2027-01-26T06:59:59.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1154,9 +1022,9 @@
         "id": "Setelah update versi, area baru Snezhnaya akan dibuka: Novokitezhgrad dan Wingspan Peak. Selesaikan misi eksplorasi dalam batas waktu dan dapatkan hadiah tambahan 400 Primogem. 〓 Batas Waktu Mendapatkan Hadiah 〓 Setelah update v7.2 - 2027/01/26 14:59"
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1848aa6ab1abbbfd8d5635f931dd8076_3177586817696557418_transformed.png",
-      "startsAt": "2026-11-02T04:00:00.000Z",
+      "startsAt": "2026-11-01T21:00:00.000Z",
       "endsAt": "2027-01-26T06:59:59.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
+      "postedAt": "2026-11-01T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1181,9 +1049,9 @@
         "id": "Setelah Traveler mencapai Rank Adventure yang sesuai dan memenuhi kondisi prasyarat yang diperlukan, Quest Dunia \"Etika Seorang Pelayan Istana\" akan diterima secara otomatis. Selesaikan \"Etika Seorang Pelayan Istana\" untuk mendapatkan hadiah quest khusus: \"A Small Gift for Danica\" dan resep \"Berry Crumble Roll\". ※ Gunakan \"A Small Gift for Danica\" untuk mengganti hiasan rambut Danica dengan model yang berbeda. 〓 Waktu Pembukaan Quest 〓 Hadir permanen setelah update Versi 7.3 ※ Menyelesaikan semua quest \"Etika Seorang Pelayan Istana\" membutuhkan waktu 6 hari kalender, harap Traveler mengatur waktu dengan baik. 〓 Prasyarat Quest 〓 Rank Adventure Lv. 18 ke atas Selesaikan Quest Archon Chapter VII: Bag. VIII \"Dunia yang Ia Cintai\" Buka kunci \"Titik Pengumpulan: Royal Railway Transport Bureau\" dan tingkatkan level Titik Pengumpulan ke level 2"
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/201cb9f3c97af1db36194b8e763933d8_1743451726318575394_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T23:00:00.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
+      "endsAt": "2027-01-26T16:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1208,9 +1076,9 @@
         "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Dibuka selama v7.3 berlangsung 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 32 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" Telah menyelesaikan Quest Dunia \"Perang Dadu, Kucing, dan Kartu\" 〓 Penjelasan Event 〓 ● Setelah event dimulai, Traveler dapat menuju ke tempat Prince di Cat's Tail untuk memilih stage tantangan. ● Dalam event kali ini akan ada 5 buah stage yang memiliki syarat kemenangan dan kekalahan khususnya sendiri. Beberapa stage juga memiliki aturan khusus yang berhubungan dengan syarat kemenangan atau kegagalan stage tersebut. ● Traveler harus memanfaatkan aturan khusus yang ada dengan baik dan menghindari aturan yang memicu kekalahan untuk menyelesaikan tantangan stage. ● Traveler dapat mengambil hadiah stage yang sesuai setelah menyelesaikan tantangan stage tersebut."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/233c6a90dce605704bba99efe3583062_580634854721065214.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T23:00:00.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
+      "endsAt": "2027-01-26T16:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1235,9 +1103,9 @@
         "id": "〓 Waktu Musim 〓 Periode Persiapan: Setelah update Versi 7.3 - 2026/12/17 09:59 Periode Bermain: 2026/12/17 10:00 - 2027/01/26 03:59 Periode Penampilan: 2027/01/26 04:00 - Akhir Versi 7.3 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Musim 〓 ● Satu musim terbagi menjadi tiga tahap: Periode Persiapan, Periode Bermain, dan Periode Penampilan. ● Selama periode bermain, kamu bisa mendapatkan poin kompetisi atau skor Papan Peringkat dengan berpartisipasi dalam Wonderland yang memiliki sistem Rank atau Papan Peringkat. ※ Beberapa Wonderland tidak dapat meningkatkan poin kompetisi dan skor Papan Peringkat melalui mode Ruangan. Detail spesifiknya bergantung pada rencana Pengrajin di setiap Wonderland. ● Selama periode Persiapan Musim dan periode Penampilan Musim, kamu masih dapat memainkan Wonderland tetapi tidak akan mendapatkan poin kompetisi atau skor Papan Peringkat. ● Setelah musim berganti, pembaruan daftar Wonderland yang memiliki Rank atau Papan Peringkat akan mengikuti rencana kreasi Pengrajin dari Wonderland yang bersangkutan, dan Rank akan diperbarui setiap musim."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/ab189dab91079c9f3027170b88cd13b7_654223192199728855_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T23:00:00.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
+      "endsAt": "2027-01-26T16:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1262,9 +1130,9 @@
         "id": "〓 Waktu Event 〓 Setelah update Versi 7.3 - 2027/01/27 05:59 〓 Hadiah Event 〓 Satu Set Kostum Manekin \"Frostline Carver\" pilihan sendiri dan Geode of Replication 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Event 〓 ● Selama event berlangsung, Traveler bisa mendapatkan \"Treasured Insight\" dan Geode of Replication dengan menyelesaikan Treasured Quest. Jumlah hadiah yang bisa didapatkan melalui Treasured Quest setiap minggunya memiliki batas maksimum. ● Selama event berlangsung, setelah total nilai \"Treasured Insight\" mencapai jumlah tertentu, kamu akan mendapatkan Set Kostum Manekin \"Frostline Carver\". ● Sebelum menerima bagian dari hadiah event Set Kostum Manekin \"Frostline Carver\" untuk pertama kalinya, Traveler bisa dengan bebas mengganti pilihan hadiah set yang dipilih. Setelah menerimanya untuk pertama kalinya, hadiah set yang sudah dipilih tidak bisa diubah lagi. ※ Set Kostum Manekin \"Frostline Carver\" akan tersedia untuk waktu terbatas di Toko Miliastra setelah Versi 7.3 berakhir. Silakan lihat detailnya di Toko Miliastra."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/4c5a61021b43650566ac999904e2ac7a_6009754779508212703_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T23:00:00.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
+      "startsAt": "2026-12-13T21:00:00.000Z",
+      "endsAt": "2027-01-26T16:00:00.000Z",
+      "postedAt": "2026-12-13T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1340,9 +1208,9 @@
         "id": "〓 Waktu Event 〓 Setelah update Versi 7.2 hingga sebelum Versi 7.x berakhir 〓 Syarat Mengundang 〓 Traveler yang telah menyelesaikan pendaftaran dan membuka fitur Permohonan setelah update Versi 7.2 〓 Penjelasan Event 〓 ● Traveler baru yang menyelesaikan pendaftaran setelah update Versi 7.2 dapat mengikuti event \"Melintasi Belantara Beku, Mengasah Kemampuan Diri\". Event ini akan berlangsung selama 42 hari setelah mendaftar. ● Setelah fitur Permohonan terbuka, Traveler baru bisa mengundang satu Karakter 5★ pilihan sendiri dari Permohonan Standar \"Wanderlust Invocation\" untuk bergabung dalam party melalui halaman event! Saat mengundang Karakter, kamu juga bisa mendapatkan Material Ascension Karakter tersebut. ※ Untuk Traveler yang mendaftar menjelang akhir Versi 7.x, durasi event yang tersedia mungkin kurang dari 42 hari. Durasi sebenarnya mengikuti waktu yang tertera pada halaman event. ※ Selama event berlangsung, Traveler hanya dapat mengundang 1 Karakter. Setelah event ditutup, Traveler tidak akan dapat mengundang Karakter lagi. Jadi ayo cepat undang Karakter yang kamu inginkan!"
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/509f11ffc89b5f675693d10478d563f1_8275206890847569474_transformed.png",
-      "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2027-07-13T23:00:00.000Z",
-      "postedAt": "2026-11-02T04:00:00.000Z",
+      "startsAt": "2026-11-01T21:00:00.000Z",
+      "endsAt": "2027-07-13T16:00:00.000Z",
+      "postedAt": "2026-11-01T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1367,9 +1235,9 @@
         "id": "〓 Waktu Event 〓 Hadir permanen setelah update v7.0 〓 Hadiah Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 18 ke atas Dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" 〓 Penjelasan Event 〓 Lanjutkan \"Negeri Salju Tanpa Kasih\" untuk mengundang \"Swift-Striding Hound\" Alyosha (Electro) ! ※ Dalam event \"Negeri Salju Tanpa Kasih\", Traveler hanya dapat mengundang \"Swift-Striding Hound\" Alyosha (Electro) satu kali. Setelah selesai mengundang, halaman event akan ditutup. ※ Jika kamu belum mengundangnya, halaman event akan tetap tersedia selama Versi 7.x, dan akan ditutup setelah Versi 7.x berakhir. Setelah itu, Traveler tetap dapat mengundang \"Swift-Striding Hound\" Alyosha (Electro) saat melanjutkan \"Negeri Salju Tanpa Kasih\"."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/08/04/b3796a5a4a1e25f5d4b98bbf5281adf7_3639628316288962447_transformed.jpg",
-      "startsAt": "2026-08-10T04:00:00.000Z",
-      "endsAt": "2027-07-13T23:00:00.000Z",
-      "postedAt": "2026-08-10T04:00:00.000Z",
+      "startsAt": "2026-08-09T21:00:00.000Z",
+      "endsAt": "2027-07-13T16:00:00.000Z",
+      "postedAt": "2026-08-09T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1378,6 +1246,90 @@
     }
   ],
   "archive": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "\"The Grand Defense: Defy the Unjust Judgment\" Event: Participate to Invite a 4-Star Character of Your Choice",
+        "id": "Event \"Pertahanan Total: Menentang Penghakiman Lalim\": Ikuti dan Undang Karakter 4★ Pilihan Sendiri"
+      },
+      "subtitle": {
+        "en": "The Grand Defense: Defy the Unjust Judgment",
+        "id": "\"Pertahanan Total: Menentang Penghakiman Lalim\""
+      },
+      "desc": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 Available throughout the entirety of Version 7.2 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Chapter VII: Act IV \"A Rekviem for the Underworld\" ※This event is closely tied to the Archon Quest and will unlock as you progress through Archon Quest Chapter VII: Act VI \"A Yesterday Sent From Beyond.\" For the best experience, we recommend completing plenty of Story Quests, Hangout Events, and World Quests, and pacing your playthrough of this event alongside your Archon Quest progress! ※Travelers who have reached Adventure Rank 20 or above and completed Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" can take part in the event via \"Quick Start\" on the event page. 〓Event Details〓 ● During the event, Travelers must provide support across multiple battlefronts by completing three types of operations: Emergency Rescue, Securing Air Supremacy, and Tactical Sweep. ● In \"Emergency Rescue\" operations, Travelers must use the overhead surveillance devices to search for and locate rescue targets, then head to their locations and help them escape. ● In \"Securing Air Supremacy\" operations, Travelers must guide a Favonian Falcon along a designated flight path, defeating as many monsters as possible along the way and delivering intelligence. ● In \"Tactical Sweep\" operations, Travelers must deploy members to complete various events, then take on a boss and reduce its HP as much as possible within the time limit. ● Complete operations to reduce the Holy Soil threat. Once it drops to a certain level, you can invite one of the following 4-star characters of your choice and obtain rewards including Primogems, Crown of Insight , and other rewards. ● Available 4-star characters: Amber, Xiangling, Thoma, Collei, Lynette, Kachina, Aino, and Alyosha. ※After the event ends, you can still experience the \"Trial of Usurpation\" as you progress through Archon Quest Chapter VII: Act VI \"A Yesterday Sent From Beyond.\" Your current progress will be retained.",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Dibuka selama Versi 7.2 berlangsung 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Selesaikan Quest Archon Chapter VII: Bag. IV \"Rekuiem bagi Alam Baka\" ※Event ini sangat berkaitan dengan Quest Archon, dan event dapat terbuka secara otomatis saat melanjutkan Quest Archon Chapter VII: Bag. VI \"Hari Kemarin dari Seberang Sana\". Traveler yang telah menyelesaikan banyak Quest Story, Event Undangan, dan Quest Dunia, serta bermain bersamaan dengan progres Quest Archon, akan mendapatkan pengalaman event yang lebih baik! ※Traveler dengan Rank Adventure ≥20 dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" dapat berpartisipasi dalam event melalui opsi \"Mulai Cepat\" di halaman event. 〓 Penjelasan Event 〓 ● Selama event berlangsung, Traveler perlu memberikan bantuan ke berbagai medan pertempuran dan menyelesaikan tiga jenis operasi bantuan: \"Penyelamatan Darurat\", \"Supremasi Udara\", dan \"Strategi Penumpasan\". ● Dalam operasi \"Penyelamatan Darurat\", Traveler perlu menggunakan perangkat pengawasan dari atas untuk mencari dan menemukan target penyelamatan, lalu segera menuju ke sisi target dan membantu mereka meloloskan diri. ● Dalam operasi \"Supremasi Udara\", Traveler perlu mengarahkan Elang Favonius untuk terbang mengikuti rute yang ditentukan, mengalahkan sebanyak mungkin monster di sepanjang jalan, dan menyampaikan pesan intelijen. ● Dalam operasi \"Strategi Penumpasan\", Traveler perlu mengerahkan anggota untuk menyelesaikan berbagai event, lalu mengalahkan Boss, dan mengurangi HP Boss sebanyak mungkin dalam waktu yang ditentukan. ● Menyelesaikan berbagai operasi dapat mengurangi nilai ancaman \"Penyucian Tanah\". Ketika nilai ancaman \"Penyucian Tanah\" turun hingga batas tertentu, kamu dapat memilih dan mengundang satu Karakter 4★ dari daftar berikut sekaligus mendapatkan hadiah berupa Primogem, Crown of Insight dan lainnya. ● Karakter 4★ yang dapat diundang: Amber, Xiangling, Thoma, Collei, Lynette, Kachina, Aino, Alyosha. ※Setelah event berakhir, \"Ujian Perebutan Kuasa\" masih dapat dimainkan dalam proses melanjutkan Quest Archon Chapter VII: Bag. VI \"Hari Kemarin dari Seberang Sana\", dan progres \"Ujian Perebutan Kuasa\" saat ini akan tetap tersimpan."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/24d48be1e7998ca6e5f43f6771aedff5_2455336246588177925_transformed.png",
+      "startsAt": "2026-11-01T21:00:00.000Z",
+      "endsAt": "2026-12-15T16:00:00.000Z",
+      "postedAt": "2026-11-01T21:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news",
+      "archivedAt": "2026-12-15T22:03:45.925Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Miliastra Wonderland",
+      "title": {
+        "en": "\"Polyphonic Season\" Season Opening Announcement",
+        "id": "Pengumuman Dimulainya \"Musim Polifonik\""
+      },
+      "subtitle": {
+        "en": "Polyphonic Season",
+        "id": "Musim Polifonik"
+      },
+      "desc": {
+        "en": "〓Season Duration〓 Preparation Phase: After the Version 7.2 update – 2026/11/05 09:59 Play Phase: 2026/11/05 10:00 – 2026/12/15 03:59 Showcase Phase: 2026/12/15 04:00 – End of Version 7.2 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Season Details〓 ● Each season consists of three phases: The Preparation Phase, Play Phase, and Showcase Phase. ● During the Play Phase, Travelers can earn points or leaderboard scores by participating in Wonderlands that feature ranks or leaderboards. ※ In some Wonderlands, points and leaderboard scores cannot be earned through Room Mode. For specific details, please refer to the Craftsperson's configuration for each Wonderland. ● During the Preparation and Showcase Phases, Travelers can still participate in Wonderlands, though points and leaderboard scores cannot be earned. ● After each season ends, ranked Wonderlands may or may not carry over their corresponding stage points to the next season, and those with leaderboards may reset their rankings. For specific details on point retention and leaderboard resets, please refer to the configuration set by each Craftsperson for their Wonderland.",
+        "id": "〓 Waktu Musim 〓 Periode Persiapan: Setelah update Versi 7.2 - 2026/11/05 09:59 Periode Bermain: 2026/11/05 10:00 - 2026/12/15 03:59 Periode Penampilan: 2026/12/15 04:00 - Akhir Versi 7.2 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Musim 〓 ● Satu musim terbagi menjadi tiga tahap: Periode Persiapan, Periode Bermain, dan Periode Penampilan. ● Selama periode bermain, kamu bisa mendapatkan poin kompetisi atau skor Papan Peringkat dengan berpartisipasi dalam Wonderland yang memiliki sistem Rank atau Papan Peringkat. ※ Beberapa Wonderland tidak dapat meningkatkan poin kompetisi dan skor Papan Peringkat melalui mode Ruangan. Detail spesifiknya bergantung pada rencana Pengrajin di setiap Wonderland. ● Selama periode Persiapan Musim dan periode Penampilan Musim, kamu masih dapat memainkan Wonderland tetapi tidak akan mendapatkan poin kompetisi atau skor Papan Peringkat. ● Setelah berganti musim, apakah Wonderland dengan Rank akan mewarisi poin kompetitif dari stage yang sesuai dan apakah Papan Peringkat Wonderland akan direset, akan ditentukan berdasarkan rencana Pengrajin untuk setiap Wonderland."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/fc8e12c95e7b2d400c80f04aaf7d749e_5129367042064515496_transformed.jpg",
+      "startsAt": "2026-11-01T21:00:00.000Z",
+      "endsAt": "2026-12-15T16:00:00.000Z",
+      "postedAt": "2026-11-01T21:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news",
+      "archivedAt": "2026-12-15T22:03:45.925Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Miliastra Wonderland",
+      "title": {
+        "en": "Take Part in \"Raiment Collection: Radiance Ablaze\" to Obtain an \"Tinker's Treasures\" Manekin Cosmetic Set of Your Choice",
+        "id": "Ikuti \"Apresiasi Adibusana: Merah Membara\" untuk Mendapatkan Set Kostum Manekin \"Tinker's Treasures\" Pilihan Sendiri"
+      },
+      "subtitle": {
+        "en": "Raiment Collection: Radiance Ablaze",
+        "id": "Apresiasi Adibusana: Merah Membara"
+      },
+      "desc": {
+        "en": "〓Event Duration〓 After Version 7.2 Update – 2026/12/16 05:59 〓Event Rewards〓 An \"Tinker's Treasures\" Manekin Cosmetic Set of your choice and Geodes of Replication 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Event Details〓 ● During the event, Travelers can obtain corresponding \"Treasured Insights\" and Geodes of Replication by completing Treasured Quests. Rewards from these quests are subject to a weekly limit. ● During the event, once your total accumulated \"Treasured Insights\" reaches the required amount, you can claim the Manekin Cosmetics Set \"Tinker's Treasures.\" ● Before claiming your first component of the \"Tinker's Treasures\" Manekin Cosmetic Set, you may freely switch between available set rewards. Once you've claimed any component of the set, your choice will be locked and cannot be changed. ※ The Manekin Cosmetic Set \"Tinker's Treasures\" will be available for a limited time in the Miliastra Shop after Version 7.2 ends. Please visit the Miliastra Shop for more details.",
+        "id": "〓 Waktu Event 〓 Setelah update v7.2 - 2026/12/16 05:59 〓 Hadiah Event 〓 Satu Set Kostum Manekin \"Tinker's Treasures\" pilihan sendiri dan Geode of Replication 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Event 〓 ● Selama event berlangsung, Traveler bisa mendapatkan \"Treasured Insight\" dan Geode of Replication dengan menyelesaikan Treasured Quest. Jumlah hadiah yang bisa didapatkan melalui Treasured Quest setiap minggunya memiliki batas maksimum. ● Selama event berlangsung, setelah total nilai \"Treasured Insight\" mencapai jumlah tertentu, kamu akan mendapatkan Set Kostum Manekin \"Tinker's Treasures\". ● Sebelum menerima bagian dari hadiah event Set Kostum Manekin \"Tinker's Treasures\" untuk pertama kalinya, Traveler bisa dengan bebas mengganti pilihan hadiah set yang dipilih. Setelah menerimanya untuk pertama kalinya, hadiah set yang sudah dipilih tidak bisa diubah lagi. ※ Set Kostum Manekin \"Tinker's Treasures\" akan tersedia untuk waktu terbatas di Toko Miliastra setelah Versi 7.1 berakhir. Silakan lihat detailnya di Toko Miliastra."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/ec56ac469ab2a28ca06108b4cf121dc8_5198805140344510161_transformed.jpg",
+      "startsAt": "2026-11-01T21:00:00.000Z",
+      "endsAt": "2026-12-15T16:00:00.000Z",
+      "postedAt": "2026-11-01T21:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news",
+      "archivedAt": "2026-12-15T22:03:45.925Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -6506,90 +6458,6 @@
       "startsAt": "2026-07-01T21:30:00.000Z",
       "endsAt": "2026-07-28T14:59:59.000Z",
       "postedAt": "2026-07-01T21:30:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news",
-      "archivedAt": "2026-07-28T15:01:33.549Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "Zenless Zone Zero PC Visual Experience Upgrade FAQ",
-        "id": "FAQ Fitur Peningkatan Pengalaman Visual Versi PC Zenless Zone Zero"
-      },
-      "subtitle": {
-        "en": "PC Visual Experience Upgrade FAQ",
-        "id": "FAQ Fitur Peningkatan Pengalaman Visual Versi PC"
-      },
-      "desc": {
-        "en": "Dear Proxies, with the Version 3.0 update, the PC visual experience gets a major upgrade — featuring Global Illumination upgrades, Ray Tracing, Super Resolution & Frame Generation. We've pulled together the latest updates here to help answer your most common questions about using these functions. Q1: What devices support DX12, and how do you enable it? Devices with NVIDIA 20 Series or higher graphics cards (that include RT Cores) support running the game in DX12 mode. Eligible devices will show a DX12 activation option below the Start Game button on the launcher. Select it to launch the game in DX12 mode. To switch back to the more compatible DX11 mode, simply uncheck it. Q2: Any recommended GPU driver versions? It is recommended to update your NVIDIA graphics driver to Version 591.86 (release date: 2026/01/27) or later. Using outdated drivers may cause known visual anomalies or compatibility issues. It's recommended that you update your drivers, Proxies. Download Driver Q3: What is shader compilation? What should I watch out for? When launching the game in DX12 mode for the first time, shader compilation will trigger automatically. This may cause brief stutters, which are completely normal. Just hang tight and wait for it to be completed! If the compilation process gets interrupted unexpectedly, you can use the Repair Tool on the launcher screen to launch shader compilation again. Q4: What devices support Ray Tracing? Ray Tracing requires a device equipped with an NVIDIA 20 Series or higher GPU (that includes RT Cores). ※Excludes devices with less than 8GB of VRAM. Recommended Hardware Specs: Resolution Recommended Graphics Card 1080p Devices with 8GB VRAM or above 1440p (2K) NVIDIA RTX 3080 / RTX 4070 or above 2160p (4K) NVIDIA RTX 3090 / RTX 4080 / RTX 5080 or above ※ When enabling Ray Tracing, it is recommended to also enable DLSS Super Resolution, so as to enhance the image quality while enjoying a smoother gameplay experience. ※ Ray Tracing is currently only supported in city scenes and select combat scenes. In all other scenes, it will automatically switch back to the default global illumination setting. Q5: How do I enable the Ray Tracing function? Proxies can enable this feature in-game via Options → Graphics → Advanced → Ray Tracing. ※ When Ray Tracing is enabled, the [Global Illumination] and [Anti-Aliasing] options will not be adjustable. Use [Ray Tracing Level] to select different quality presets. Default options are recommended for the best experience. ※ The team is actively working on compatibility for more devices and continuously optimizing performance for already-supported devices. Future updates will gradually roll out support for more GPU models, so stay tuned to official announcements, Proxies! Q6: What devices support the Super Resolution function, and how do you enable it? Devices equipped with NVIDIA 20 Series or higher graphics cards (that include RT Cores) support enabling DLSS or FSR Super Resolution technology. Proxies can enable this feature in-game via Options → Display → Advanced → Super Resolution, where you can choose between [DLSS] and [FSR] modes. ※ When Super Resolution is enabled, the [Anti-Aliasing] and [Rendering] options will not be adjustable. Use the [Super Resolution Quality Level] setting to balance image quality and frame rate performance. Q7: What devices can support the Frame Generation function? Modes Supported Graphics Card Range DLSS Frame Generation NVIDIA 40 Series or above FSR Frame Generation NVIDIA 20 Series or above (with RT Cores) ※ DLSS Frame Generation currently supports 2× frame generation mode. The team is working on adapting dynamic multi-frame generation. Stay tuned to official channels for updates, Proxies. Q8: How do I enable the Frame Generation function? Before enabling, Proxies should complete the following system options: Go to Windows System → Display → Graphics → Hardware-Accelerated GPU Scheduling, set it to [On], then restart your PC before launching the game. ※ If you experience frame drops, stuttering, or other performance issues after enabling frame generation, please first confirm that the system options mentioned above have been enabled. If the issue persists, please contact our official customer support. Proxies can head to Options → Graphics → Advanced → Frame Generation in-game to enable [DLSS Frame Generation] or [FSR Frame Generation]. ※ When Frame Generation is enabled, the [Super Resolution] option will not be adjustable. For the best experience, it's recommended to also disable Vertical Sync and set the FPS to [Unlimited] or [60].",
-        "id": "Dear Proxy: setelah update versi 3.0, pengalaman visual versi PC akan ditingkatkan dengan menambahkan fitur peningkatan pencahayaan menyeluruh, Ray Tracing, serta Super Resolution & Frame Generation. Di sini kami telah merangkum konten update terkait, dengan harapan dapat menjawab pertanyaan umum yang sering muncul saat menggunakan fitur-fitur ini. Q1：Perangkat apa yang mendukung DX12 dan bagaimana cara mengaktifkannya? Perangkat dengan kartu grafis NVIDIA 20 ke atas (termasuk unit Ray Tracing RT Core) dapat menjalankan game dalam mode DX12. Perangkat yang memenuhi syarat akan menampilkan opsi pengaktifan DX12 di bawah tombol \"Mulai\" pada antarmuka launcher. Pilih opsi tersebut untuk menjalankan game dalam mode DX12. Jika ingin beralih kembali ke mode DX11 yang kompatibilitasnya lebih luas, cukup batalkan pilihan. Q2: Versi driver kartu grafis apa yang direkomendasikan? Disarankan untuk memperbarui driver kartu grafis NVIDIA ke versi 591.86 (rilis pada 2026/01/27) atau lebih tinggi. Menggunakan driver versi lama secara umum dapat menyebabkan masalah tampilan atau masalah kompatibilitas. Proxy disarankan untuk segera memperbaruinya. Unduh Driver Q3: Apa itu kompilasi shader? Apa yang perlu diperhatikan? Saat menjalankan game dalam mode DX12 untuk pertama kalinya, kompilasi shader akan aktif secara otomatis. Proses ini mungkin menyebabkan lag sesaat dan merupakan hal yang normal. Mohon tunggu dengan sabar hingga prosesnya selesai ya, Proxy~ Jika program terhenti secara tidak terduga selama proses kompilasi, kamu dapat menggunakan alat perbaikan di launcher untuk memulai ulang kompilasi shader. Q4: Perangkat apa saja yang mendukung fitur Ray Tracing? Fitur Ray Tracing memerlukan perangkat dengan kartu grafis NVIDIA 20 ke atas (termasuk unit Ray Tracing RT Core). ※ Tidak termasuk perangkat dengan VRAM di bawah 8GB. Spesifikasi yang direkomendasikan: Resolusi Kartu grafis yang direkomendasikan 1080p Perangkat dengan VRAM 8GB atau lebih 1440p (2K) NVIDIA RTX 3080 / RTX 4070 ke atas 2160p (4K) NVIDIA RTX 3090 / RTX 4080 / RTX 5080 atau ke atas ※ Saat mengaktifkan Ray Tracing, disarankan untuk mengaktifkan DLSS Super Resolution secara bersamaan untuk meningkatkan kualitas visual sehingga dapat memberikan pengalaman bermain yang lebih lancar sekaligus mempertahankan kualitas visual. ※ Ray Tracing saat ini hanya mendukung area kota dan sebagian latar pertarungan. Pada latar lainnya, sistem akan otomatis beralih ke penerangan menyeluruh secara default. Q5: Bagaimana cara mengaktifkan fitur Ray Tracing? Proxy dapat mengaktifkan fitur ini di dalam game melalui \"Setelan\" → \"Grafik\" → \"Lanjutan\" → \"Ray Tracing\". ※ Setelah mengaktifkan Ray Tracing, opsi \"Penerangan Menyeluruh\" dan \"Anti-aliasing\" tidak dapat diubah. Kamu dapat memilih tingkat kualitas gambar melalui \"Tingkat Ray Tracing\". Disarankan menggunakan pengaturan default untuk pengalaman terbaik. ※ Saat ini tim pengembang terus mengupayakan kompatibilitas untuk lebih banyak perangkat serta terus mengoptimalkan performa perangkat yang sudah didukung. Pembaruan mendatang juga akan secara bertahap meluncurkan dukungan untuk lebih banyak model GPU. Pantau terus pengumuman resmi selanjutnya ya, Proxy! Q6: Perangkat apa saja yang mendukung fitur Super Resolution dan bagaimana cara mengaktifkannya? Perangkat dengan NVIDIA 20 ke atas (termasuk unit Ray Tracing RT Core) mendukung Super Resolution DLSS atau FSR. Proxy dapat mengaktifkan fitur ini di dalam game melalui \"Setelan\" → \"Grafik\" → \"Lanjutan\" → \"Super Resolution\", dan dapat memilih antara dua mode: \"DLSS\" dan \"FSR\". ※ Setelah Super Resolution diaktifkan, opsi \"Anti-aliasing\" dan \"Rendering\" tidak dapat diubah. Jika ingin menyeimbangkan kualitas gambar dan performa frame rate, kamu dapat menyesuaikannya melalui \"Tingkat Kualitas Super Resolution\". Q7: Perangkat apa saja yang mendukung fitur Frame Generation? Mode Kartu grafis yang didukung Frame Generation DLSS NVIDIA Seri 40 ke atas Frame Generation FSR NVIDIA 20 ke atas (termasuk unit Ray Tracing RT Core) ※ Saat ini fitur Frame Generation DLSS mendukung mode Frame Generation 2x. Tim pengembang sedang mengupayakan untuk mengadaptasi fitur Dynamic Multi-frame Generation. Pantau terus pengumuman resmi selanjutnya ya, Proxy! Q8: Bagaimana cara mengaktifkan fitur Frame Generation? Sebelum mengaktifkan, harap selesaikan pengaturan sistem berikut: Buka \"Pengaturan Sistem Windows\" → \"Tampilan\" → \"Pengaturan Grafis\" → \"HAGS\", lalu ubah menjadi \"Aktif\", kemudian restart komputer sebelum memulai game. ※ Jika terjadi masalah performa seperti frame drop atau lag setelah mengaktifkan Frame Generation, harap pastikan pengaturan sistem yang disebutkan di atas telah diaktifkan. Jika masalah masih belum teratasi, silakan hubungi Layanan Pelanggan resmi. Proxy dapat membuka \"Setelan\" → \"Grafik\" → \"Lanjutan\" → \"Frame Generation\" di dalam game, lalu pilih untuk mengaktifkan \"DLSS\" atau \"FSR\". ※ Setelah Frame Generation diaktifkan, opsi \"Super Resolution\" tidak dapat diubah. Disarankan untuk menonaktifkan V-Sync sekaligus mengatur batas FPS ke \"Tanpa Batas\" atau \"60\" untuk pengalaman terbaik."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/06/15/69b9fd6a7fd732e9cedb53ea0b703d17_3277548783120117065_transformed.png",
-      "startsAt": "2026-06-16T20:15:00.000Z",
-      "endsAt": "2026-07-28T14:59:00.000Z",
-      "postedAt": "2026-06-16T20:15:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news",
-      "archivedAt": "2026-07-28T15:01:33.549Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "\"Celestial Nexus Intelligence Dossier\" Event Details",
-        "id": "\"Katalog Intel Celestial Nexus\" | Penjelasan Event"
-      },
-      "subtitle": {
-        "en": "\"Celestial Nexus Intelligence Dossier\" Event Details",
-        "id": "\"Katalog Intel Celestial Nexus\" | Penjelasan Event"
-      },
-      "desc": {
-        "en": "Event Duration After the Version 3.0 update – 2026/07/29 05:59 (UTC+8) Event Rewards Requirements Unlock Main Story Season 3 Chapter 1 \"A Sleepwalker's Confession\" to participate Event Details • During the event, Proxies can press \"Go\" in the event interface to view and complete tasks. Some tasks will be unlocked as you progress through the Main Story. • Complete all tasks on a page of the \"Celestial Nexus Intelligence Dossier\" to receive additional rewards. • Complete the event missions to obtain Polychromes, Boopons, and upgrade materials as rewards.",
-        "id": "[Waktu Event] Setelah update V3.0 - 2026/07/29 05:59 (UTC+8) [Hadiah Event] [Syarat Partisipasi] Buka Cerita Utama Season 3 Chapter 1 \"Pengakuan Seorang Parasomnia\". [Penjelasan Event] • Selama event berlangsung, Proxy dapat menekan tombol \"Pergi\" di halaman event untuk melihat dan menyelesaikan misi terkait. Sebagian misi akan terbuka seiring dengan berjalannya Cerita Utama. • Setelah menyelesaikan semua misi di setiap halaman di \"Katalog Intel Celestial Nexus\", kamu akan mendapatkan hadiah tambahan. • Selesaikan Misi Event untuk mendapatkan Polychrome, Boopon, dan berbagai hadiah material pengembangan."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/06/12/c24070f9f55450263abe30a498308ac8_7675520590337195925_transformed.png",
-      "startsAt": "2026-06-15T03:30:00.000Z",
-      "endsAt": "2026-07-28T14:59:00.000Z",
-      "postedAt": "2026-06-15T03:30:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news",
-      "archivedAt": "2026-07-28T15:01:33.549Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "Version 3.1 \"The Long Goodbye\" Pre-Download & Update Notice",
-        "id": "Pengumuman Pembukaan Pra-unduh Update V3.1 \"Sunyi Panjang Sebuah Pamit\""
-      },
-      "subtitle": {
-        "en": "Pre-Download Available Now",
-        "id": "Pra-unduh Telah Dibuka"
-      },
-      "desc": {
-        "en": "Dear Proxies, Version 3.1 is now available for pre-download. Proxies can follow the instructions below to download part of the files in advance. This will allow you to access the game faster once the update maintenance ends. [Pre-Download Period] 2026/07/27 12:00 (UTC+8) – 2026/07/29 05:50 (UTC+8) [Pre-Download Details] ● PC The pre-download file is about 11 GB. ● Mobile (Android and iOS) The pre-download file is about 7 GB. ● PS5™ or PS5™ Pro The pre-download file is about 25 GB. ● Xbox Series X|S The pre-download file is about 26 GB. ※ Due to the large size of the download, please ensure that you have sufficient space on your device and that you download the files using Wi-Fi. ※ The Voice Pack(s) installed on the client will affect the space required for the pre-download. [How to Pre-Download] ● PC Open the HoYoPlay Launcher, and the \"Pre-Download\" icon will appear next to the \"Start Game\" button. Click the icon to begin the download. ※ PC users can continue playing the game during the pre-download. ● Mobile (Android and iOS) Open the game and tap the \"Pre-Download Resources\" icon in the bottom-right corner of the screen to start downloading. ※ Mobile users will not be able to play the game during the pre-download. Please plan your pre-download time accordingly. ● PS5™ or PS5™ Pro After launching Zenless Zone Zero, if the device has sufficient reserved storage space, it will automatically begin the Zenless Zone Zero pre-download after a certain period of time. ※ PS5™ or PS5™ Pro users can continue playing the game during the pre-download. ● Xbox Series X|S After launching Zenless Zone Zero, if the device has sufficient reserved storage space, it will automatically begin the Zenless Zone Zero pre-download after a certain period of time. Proxies can also pre-download Zenless Zone Zero by going to the Xbox Series X|S System's home screen > My games & apps > Manage > Updates page. ※ Xbox Series X|S users can continue playing the game during the pre-download. In addition, the dev team is scheduled to perform version update maintenance. During this time, you will be unable to log into the game . Please stay tuned for info related to the game update. [Version Update Time] 2026/07/29 06:00 (UTC+8) : We estimate this will take five hours. For details on aspects such as new gameplay, optimizations, bug fixes, and compensation, please look out for future version update info. [Version Update Compensation] Server Update Compensation: Polychrome ×300 Server Update Compensation Eligibility: Proxies who reach Inter-Knot Lv. 4 before 2026/07/29 06:00 (UTC+8) Server Update Compensation will be issued via the in-game mail after the update has been completed. The deadline to claim the compensation is before the end of Version 3.1. [How to Update] Once the update maintenance starts, Proxies can follow the in-game instructions to update their game. ● PC Exit the game, restart, then select update. ● Android After entering the game, follow the in-game pop-up instructions to complete the update. ● iOS Go to the App Store and select update. ● PS5™ or PS5™ Pro Open the PS5™ home screen > Highlight Zenless Zone Zero > Hold down the Options button on your controller > Check for updates. ● Xbox Series X|S Open your Xbox Series X|S dashboard > My games & apps > Manage > Select Zenless Zone Zero on the Updates page and confirm the update.",
-        "id": "Dear Proxy: Pra-unduh V3.1 telah dibuka. Proxy dapat mengunduh sebagian data lebih awal dengan mengikuti panduan berikut. Setelahnya, Proxy dapat masuk ke dalam game lebih cepat setelah maintenance update versi selesai. [Waktu Pra-unduh] 2026/07/27 12:00 (UTC+8) - 2026/07/29 05:50 (UTC+8) [Penjelasan Pra-unduh] ● Versi PC Ukuran data pra-unduh sekitar 11 GB. ● Versi Mobile (Android dan iOS) Ukuran data pra-unduh sekitar 7 GB. ● PS5™ & PS5™ Pro Ukuran data pra-unduh sekitar 25 GB. ● Xbox Series X|S Ukuran data pra-unduh sekitar 26 GB. ※ Karena ukuran data yang diunduh cukup besar, mohon Proxy menyisakan ruang penyimpanan yang cukup dan menggunakan Wi-Fi untuk mengunduhnya. ※ Paket suara yang diinstal di klien akan memengaruhi ukuran ruang penyimpanan yang diperlukan untuk pra-unduh. [Metode Pra-unduh] ● Versi PC Setelah membuka HoYoPlay, di bagian kiri tombol \"Mulai Game\" akan muncul ikon \"Pra-unduh\". Tekan ikon tersebut untuk mulai mengunduh. ※ Selama proses pengunduhan di versi PC, Proxy dapat terus memainkan game. ● Versi Mobile (Android dan iOS) Buka game dan tekan ikon \"Pra-unduh Data\" di pojok kanan bawah halaman login untuk mulai mengunduh. ※ Selama proses pengunduhan versi mobile, Proxy tidak dapat memainkan game. Mohon atur waktu pra-unduh dengan baik. ● PS5™ & PS5™ Pro Setelah memulai Zenless Zone Zero, jika perangkatmu memiliki ruang penyimpanan yang cukup, maka proses pra-unduh game Zenless Zone Zero akan otomatis mulai setelah beberapa saat. ※ Untuk perangkat PS5™ & PS5™ Pro, Proxy dapat terus memainkan game selama proses pra-unduh. ● Xbox Series X|S Setelah memulai Zenless Zone Zero, jika perangkatmu memiliki ruang penyimpanan yang cukup, maka proses pra-unduh game Zenless Zone Zero akan otomatis dimulai setelah beberapa saat. Proxy dapat mengunjungi antarmuka utama sistem Xbox Series X|S, \"Game dan Aplikasiku\" > \"Pengaturan\" > \"Update\", lalu mulai pra-unduh Zenless Zone Zero di halaman \"Update\". ※ Untuk perangkat Xbox Series X|S, Proxy dapat terus memainkan game selama proses pra-unduh. Selain itu, tim pengembang berencana untuk melakukan maintenance update versi dalam waktu dekat. Proxy tidak akan bisa login ke dalam game selama maintenance. Mohon Proxy memperhatikan informasi terkait update game dari pengumuman. [Waktu Update Versi] Dimulai pada 2026/07/29 06:00 (UTC+8) , dan diperkirakan berlangsung selama 5 jam. Silakan lihat penjelasan update versi yang akan diumumkan nantinya untuk mempelajari informasi lebih lanjut mengenai gameplay versi baru, optimalisasi, perbaikan masalah, dan kompensasi. [Penjelasan Kompensasi Update Versi] Kompensasi Maintenance Update Server: Polychrome ×300 Lingkup Kompensasi Maintenance: Proxy yang mencapai Inter-Knot Lv. 4 sebelum 2026/07/29 06:00 (UTC+8) . Kompensasi maintenance akan dikirimkan melalui pesan in-game setelah update versi selesai. Mohon Proxy mengambilnya sebelum V3.1 berakhir. [Cara Update] Setelah maintenance update versi dimulai, Proxy dapat melakukan update berdasarkan panduan di dalam game. ● Versi PC Setelah game ditutup, buka ulang launcher dan tekan \"Update\". ● Versi Android Setelah masuk ke dalam game, ikuti petunjuk pop-up di dalam game untuk menyelesaikan update. ● Versi iOS Masuk ke App Store dan tekan \"Update\". ● PS5™ & PS5™ Pro Buka halaman utama PS5™ > Sorot Zenless Zone Zero > Tekan tombol Options di controller > Pilih periksa update. ● Xbox Series X|S Buka antarmuka utama sistem Xbox Series X|S > \"Game dan Aplikasiku\" > \"Pengaturan\" > \"Update\", lalu tekan Zenless Zone Zero di halaman \"Update\" dan konfirmasi update."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2025/07/09/4a2a7a267b3d5a5a836afcafc1099267_7584713317581991425_transformed.gif",
-      "startsAt": "2026-07-26T21:00:00.000Z",
-      "endsAt": "2026-07-28T14:50:00.000Z",
-      "postedAt": "2026-07-26T21:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
