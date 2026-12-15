@@ -41,6 +41,49 @@ export function munculUtuh(teks, kode) {
   return false;
 }
 
+/**
+ * Kunci pembanding "kode yang sama" untuk mencocokkan kode deskripsi dengan
+ * kode aktif/arsip kita: huruf kecil, tanpa tanda baca/spasi. Pencocokan huruf
+ * per huruf saja meloloskan varian yang sebenarnya kode yang sama — terukur 15
+ * Des 2026: GRAILWAR! vs GRAILWAR (aktif), 20KLIKES vs 20KLIKES! (aktif),
+ * 10,000LIKES vs 10000LIKES (aktif), RELEASE vs RELEASE! (aktif), YBA:NU vs
+ * ybanu (ARSIP). Kunci ini hanya untuk membandingkan; kode yang ditampilkan
+ * tetap persis seperti tertulis.
+ */
+export function kunciKode(kode) {
+  const k = String(kode ?? "").toLowerCase();
+  return k.replace(/[^\p{L}\p{N}]/gu, "") || k;
+}
+
+/**
+ * Golongkan kode dari deskripsi terhadap kode AKTIF & ARSIP game yang sama.
+ * Kode Roblox ditukar persis (banyak game peka huruf besar/kecil & tanda
+ * baca), jadi beda tulisan tak boleh dibuang diam-diam — tapi juga tak boleh
+ * tampil sebagai kode baru terpisah, karena itu kode yang sama:
+ *   "aktif"        persis sama dengan kode aktif → tak ada yang berubah;
+ *   "ejaan-aktif"  beda huruf besar/kecil atau tanda baca dari kode aktif →
+ *                  ditempel sebagai EJAAN LAIN di kartu kode itu (`cocok`);
+ *   "arsip"        sama dengan kode arsip (abaikan huruf besar/kecil) → kode
+ *                  itu sudah dinyatakan mati, disembunyikan;
+ *   "ejaan-arsip"  beda tanda baca dari kode arsip (YBA:NU vs ybanu) → yang
+ *                  mati ejaan lain; tetap tampil sebagai kode deskripsi;
+ *   "baru"         tak ada di data kita → tampil sebagai kode deskripsi.
+ */
+export function golongkanKode(kode, aktif = [], arsip = []) {
+  const k = String(kode ?? "");
+  const kecil = k.toLowerCase();
+  const kunci = kunciKode(k);
+  const persis = aktif.find((a) => String(a) === k);
+  if (persis !== undefined) return { jenis: "aktif", cocok: persis };
+  const mirip = aktif.find((a) => kunciKode(a) === kunci);
+  if (mirip !== undefined) return { jenis: "ejaan-aktif", cocok: mirip };
+  const mati = arsip.find((a) => String(a).toLowerCase() === kecil);
+  if (mati !== undefined) return { jenis: "arsip", cocok: mati };
+  const matiMirip = arsip.find((a) => kunciKode(a) === kunci);
+  if (matiMirip !== undefined) return { jenis: "ejaan-arsip", cocok: matiMirip };
+  return { jenis: "baru" };
+}
+
 /** Teks hadiah ada di deskripsi apa adanya (spasi/baris baru disamakan). */
 export function adaVerbatim(teks, potongan) {
   const rapi = (s) => String(s ?? "").replace(/\s+/g, " ").trim();

@@ -39,6 +39,7 @@ Kode = teks yang pemain **ketik** ke kotak Codes atau Redeem (di menu, toko, ata
 ## Cara menyalin
 
 - Salin **persis** seperti tertulis: huruf besar dan kecil, angka, titik, garis bawah, dan tanda seru di depan bila tampak bagian dari kode (`!50KLIKESFINALLY`).
+- **Tanda seru di belakang** yang menempel langsung ke kode (tanpa spasi) di tempat kode itu diumumkan dianggap **bagian dari kode**, jadi ikut disalin. Contohnya `CODES: 20KLIKES!` → `20KLIKES!` dan `FREE CODE: RELEASE! → 125 Coins` → `RELEASE!`. Developer Roblox sering memakai `!` di kodenya, dan sumber kode kami mencatat kedua contoh tadi lengkap dengan `!`. Masukkan versi tanpa `!` ke `ragu`. Pengecualian: kalau kata itu hanya muncul di kalimat biasa dan bukan di tempat kode diumumkan (`🎄 Christmas! Smash presents…`), tanda serunya tanda baca kalimat.
 - Jangan sertakan tanda kutip, `**` markdown, emoji, atau tanda baca penutup kalimat.
 - Jangan membetulkan salah ketik dan jangan menebak kode yang terpotong.
 - Kalau ragu sebuah teks itu kode atau bukan, masukkan ke `ragu`, bukan ke `kode`. `ragu` tidak ditampilkan di situs dan hanya dipakai untuk evaluasi.
@@ -75,3 +76,4 @@ Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasu
 - 2026-12-15 — versi pertama.
 - 2026-12-15 — saringan bentuk kode dihapus. Saringan itu menolak 5 kode asli dari baca awal: `$1.2M`, `YBA:NU`, `10,000LIKES`, `15,000LIKES`, dan `X`, yang dicek langsung oleh pemilik situs. Penilaian kode atau bukan sepenuhnya tugas AI. Pagar hanya memastikan kode disalin persis dari teks.
 - 2026-12-15 — kini ikut mengambil hadiah per kode (atas permintaan pemilik situs). Hadiah wajib disalin verbatim. Kode yang dulu ditulis sebagai string polos tetap sah.
+- 2026-12-15 — tanda seru di belakang yang menempel ke kode di tempat pengumumannya ikut disalin. Baca awal memotongnya di `20KLIKES!` (Build a Tower Defense) dan `RELEASE!` (Gnomes), padahal developer dan sumber kami sama-sama memakai `!`. Akibatnya keduanya sempat tampil dobel sebagai "kode baru".
