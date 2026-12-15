@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-15T13:03:11.075Z",
+  "generatedAt": "2026-12-15T14:03:58.509Z",
   "codes": [],
   "bulkGames": [
     {
-      "game": "anime-champions-x",
-      "count": 1,
+      "game": "towers-of-fortune",
+      "count": 5,
+      "fresh": []
+    },
+    {
+      "game": "urban-reload",
+      "count": 6,
       "fresh": []
     }
   ]

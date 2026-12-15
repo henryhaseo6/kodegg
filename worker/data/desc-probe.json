@@ -108339,5 +108339,34 @@
    "pertama": 1797340173485,
    "terakhir": "2026-12-15"
   }
+ },
+ "towers-of-fortune": {
+  "pillar": {
+   "tulis": "pillar",
+   "pertama": 1797343735969,
+   "terakhir": "2026-12-15"
+  },
+  "seconds": {
+   "tulis": "seconds",
+   "pertama": 1797343735969,
+   "terakhir": "2026-12-15"
+  },
+  "pillars": {
+   "tulis": "pillars",
+   "pertama": 1797343735969,
+   "terakhir": "2026-12-15"
+  }
+ },
+ "urban-reload": {
+  "urban": {
+   "tulis": "Urban",
+   "pertama": 1797343735969,
+   "terakhir": "2026-12-15"
+  },
+  "attachments": {
+   "tulis": "attachments",
+   "pertama": 1797343735969,
+   "terakhir": "2026-12-15"
+  }
  }
 }
