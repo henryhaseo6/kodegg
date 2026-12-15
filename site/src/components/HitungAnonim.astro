@@ -64,7 +64,9 @@
   // ---------- Klik di BERANDA, per bagian ----------
   const BERANDA = /^\/(id|en)\/?$/.test(location.pathname);
   function bagian(el: Element): string {
-    if (el.closest(".kc-pop, .kc-pnl")) return "cari"; // hasil Cari Cepat (juga dihitung sbg cari-klik)
+    // hasil Cari Cepat (juga dihitung sbg cari-klik) + layar awal overlay cari
+    // ("Jelajah semua game mobile →" / "Semua game Roblox →" sebelum mengetik)
+    if (el.closest(".kc-pop, .kc-pnl, .kc-ov")) return "cari";
     const sec = el.closest("section[aria-labelledby]");
     if (sec) return (sec.getAttribute("aria-labelledby") ?? "").replace(/^hp-/, "") || "lain";
     if (el.closest(".hp-stats")) return "stats"; // kotak angka di dalam hero
@@ -81,7 +83,10 @@
       (ev) => {
         const t = ev.target as Element;
         const a = t.closest?.("a[href]") as HTMLAnchorElement | null;
-        if (a) return hitung("beranda", `${bagian(a)}>${tujuan(a.href)}`);
+        // Ikon kaca pembesar di header (HP) ber-href halaman kode hanya sebagai
+        // cadangan tanpa JS — sebenarnya membuka overlay cari. Dicatat "buka-cari"
+        // supaya tak tercampur dengan klik menu "Kode" yang benar-benar pindah.
+        if (a) return hitung("beranda", `${bagian(a)}>${a.hasAttribute("data-cari-buka") ? "buka-cari" : tujuan(a.href)}`);
         // Baris event "berakhir segera" membuka panel, bukan pindah halaman.
         const f = t.closest?.("[data-feed][data-game]") as HTMLElement | null;
         if (f) hitung("beranda", `${bagian(f)}>feed:${(f.dataset.game ?? "").toLowerCase()}`);
