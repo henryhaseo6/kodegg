@@ -5340,8 +5340,8 @@
   "players": 2627
  },
  "navy-tycoon": {
-  "at": 1793761360927,
-  "players": 145
+  "at": 1797357934477,
+  "players": 103
  },
  "combat-surf": {
   "at": 1797339960960,
@@ -19810,5 +19810,13 @@
  "eldforge": {
   "at": 1797354350120,
   "players": 1566
+ },
+ "native-southerner": {
+  "at": 1797357934477,
+  "players": 0
+ },
+ "ragdoll-restaurant": {
+  "at": 1797357934477,
+  "players": 12783
  }
 }

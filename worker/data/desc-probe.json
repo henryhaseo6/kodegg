@@ -108458,5 +108458,72 @@
    "pertama": 1797354564672,
    "terakhir": "2026-12-15"
   }
+ },
+ "ragdoll-restaurant": {
+  "fast-food": {
+   "tulis": "fast-food",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "knockback": {
+   "tulis": "knockback",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "stagger": {
+   "tulis": "stagger",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "spills": {
+   "tulis": "spills",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "tumble": {
+   "tulis": "tumble",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "trays": {
+   "tulis": "trays",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "pistols": {
+   "tulis": "pistols",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "shotgun": {
+   "tulis": "shotgun",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "flamethrower": {
+   "tulis": "flamethrower",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "taser": {
+   "tulis": "taser",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "dummies": {
+   "tulis": "DUMMIES",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "film": {
+   "tulis": "film",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  },
+  "props": {
+   "tulis": "props",
+   "pertama": 1797358186827,
+   "terakhir": "2026-12-15"
+  }
  }
 }
