@@ -64,3 +64,49 @@ Catatan AI: Deskripsi menyebut 'special codes' tapi tidak menuliskan kodenya. Ti
 
 **Tanpa kode & tanpa catatan (1):** RoChess (game baru dipantau / potret pertama)
 
+## 2026-12-15 20:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **bbtd** · Brainrot Tower Defense — sudah aktif di situs
+
+### AKAYUKI: Steel Blossoms Red · 704 pemain · [deskripsi](https://www.roblox.com/games/137434708718714/)
+Versi 2026-12-15 20:03 UTC · berubah +3/−2 baris
+  + `Enjoy skill based fighting in a snowy valley of Feudal Japan. Defeat players or enemies to level up and enhance your blades at the forge!`
+  + `Unlock new weapons and cosmetics by completing quests and defeating bosses around the map.`
+  + `Cheating of any kind, including use of macros, scripts or exploit abuse can result in a ban!`
+  − `Enjoy skill based fighting with katanas in a snowy valley of Japan. Defeat players or enemies to level up and enhance your blade at the forg`
+  − `New blade upgrade available every 5 levels, with max upgrade at level 50!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak mengumumkan kode. Kata 'Cheating ... macros, scripts' adalah peringatan aturan, bukan kode.
+
+### Brainrot Tower Defense · 166 pemain · [deskripsi](https://www.roblox.com/games/111199269199811/)
+Versi 2026-12-15 20:03 UTC · berubah +12/−14 baris
+  + `🗣️ Welcome to Brainrot Tower Defense`
+  + `👍 Like the game and join the group`
+  + `How to Play:`
+  + `🦈 Place your Brainrot!`
+  + `💰 Defeat enemies to earn money!`
+  + `🚀 Evolve your Brainrot!`
+  + `🎉 Win the battle!!!! 🎉`
+  + `🤼‍♂Invite your friends to help you defend your base!`
+  + `🚀 RELEASE CODE:  bbtd`
+  + `📝Join the Social Links to see Announcement and Updates`
+  + `🛠️ Weekly Updates`
+  + `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+  − `[Mateoo Pass]!`
+  − `🧬 3 New Units!`
+  − `🧂 Raram + Evolution (Mythic)`
+  − `🍯 Garama + Evolution (Mythic)`
+  − `📷 Shpioniro Golubiro + Evolution (Secret)`
+  − `📅 Updates Saturday @ 1 PM EST`
+  − `👍 HUGE UPDATE AT 40,000 LIKES`
+  − `💎 Premium players get 2x gems in the AFK zone!`
+  − `Welcome To Brainrot Tower Defense!`
+  − `🚀 Summon Italian Brainrot animals to fight enemies!`
+  − `🔥 Beat multiple difficulties for rewards!`
+  − `🤩 Level up and evolve animals to make them stronger!`
+Kode:
+- BARU · **bbtd** — sudah aktif di situs
+Catatan AI: Kode diambil dari baris '🚀 RELEASE CODE:  bbtd'. Tidak ada hadiah yang disebut di deskripsi.
+
