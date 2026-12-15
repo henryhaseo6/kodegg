@@ -13,6 +13,7 @@
 
 import { pastikanSkema, ringkas, simpan, kodeAktif, sahGame } from "../../worker/src/vote-core.mjs";
 import { hashIp, garamIp, muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
+import { pastikanRiwayat, catat } from "../../worker/src/riwayat-core.mjs";
 
 const JSON_HDR = { "content-type": "application/json; charset=utf-8" };
 const jawab = (obj, status = 200, extra = {}) => new Response(JSON.stringify(obj), { status, headers: { ...JSON_HDR, ...extra } });
@@ -62,8 +63,13 @@ export async function onRequestPost({ request, env }) {
     return jawab({ ok: false, alasan: "indeks" }, 503);
   }
   await pastikanSkema(env.DB);
+  // Catatan internal (riwayat-core.mjs) disiapkan SEBELUM menulis: isi awalnya
+  // menyalin keadaan lama dan harus mendahului suara ini supaya tak tercatat
+  // dobel. Gagal mencatat tak boleh menggagalkan suara pengunjung.
+  const rw = await pastikanRiwayat(env.DB).then(() => true, (e) => (console.error("riwayat:", e), false));
   const ip = await hashIp(request.headers.get("cf-connecting-ip") ?? "?", garamIp(env));
   const r = await simpan(env.DB, { g: b?.g, c: b?.c, v: b?.v, dev: b?.d, ip }, { aktif: set });
+  if (r.status === 200 && rw) await catat(env.DB, "vote", { g: b.g, c: b.c, v: b.v, dev: b.d, ip }).catch((e) => console.error("riwayat:", e));
   // Suara baru → buang cache hitungan game ini, supaya muat ulang halaman
   // langsung menampilkannya (bukan angka lama hingga 60 detik).
   if (r.status === 200) await caches.default.delete(kunciCache(url.origin, b.g)).catch(() => {});
