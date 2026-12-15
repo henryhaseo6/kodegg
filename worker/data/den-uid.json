@@ -1,12 +1,4 @@
 {
- "2": {
-  "at": 1795816953648,
-  "gagal": true
- },
- "56": {
-  "at": 1796904201628,
-  "gagal": true
- },
  "creatures-of-sonaria": {
   "at": 1796360601545,
   "place": 5233782396,
@@ -220,10 +212,6 @@
   "place": 537413528,
   "kode": 3,
   "nama": "Build a Boat for Treasure"
- },
- "genres": {
-  "at": 1796468633355,
-  "gagal": true
  },
  "chicken-farm": {
   "at": 1796828623655,
@@ -1151,12 +1139,6 @@
   "at": 1796472184718,
   "gagal": true
  },
- "signal-siege-defense": {
-  "at": 1796533392897,
-  "place": 95319990469797,
-  "kode": 1,
-  "nama": "Signal Siege Defense"
- },
  "paradise-fart-zone": {
   "at": 1796533392897,
   "place": 84548209223761,
@@ -1535,23 +1517,11 @@
   "at": 1796824990155,
   "gagal": true
  },
- "ultimate-draft": {
-  "at": 1796828623655,
-  "place": 104814069685531,
-  "kode": 2,
-  "nama": "Ultimate Draft"
- },
  "guess-flag-or-slap": {
   "at": 1796828623655,
   "place": 132984977120899,
   "kode": 1,
   "nama": "Guess Flag or SLAP"
- },
- "perfect-driveway": {
-  "at": 1796828623655,
-  "place": 127369006718953,
-  "kode": 4,
-  "nama": "Perfect Driveway"
  },
  "bike-engine": {
   "at": 1796828623655,
@@ -1703,12 +1673,6 @@
   "kode": 4,
   "nama": "An Unordinary Campaign"
  },
- "jujutsu-zombie-survival": {
-  "at": 1797188632331,
-  "place": 97853373038478,
-  "kode": 3,
-  "nama": "Jujutsu Zombie Survival"
- },
  "branded": {
   "at": 1797188632331,
   "place": 119541014664746,
@@ -1720,12 +1684,6 @@
   "place": 138502881341461,
   "kode": 11,
   "nama": "Bizarre Piece"
- },
- "illegal-chess": {
-  "at": 1797188632331,
-  "place": 87064325636890,
-  "kode": 1,
-  "nama": "Illegal Chess"
  },
  "throw-food-for-anime-powers": {
   "at": 1797188632331,
@@ -1962,5 +1920,1055 @@
  "mahjong-with-friends": {
   "at": 1797303837497,
   "gagal": true
+ },
+ "strongman-simulator": {
+  "at": 1797321827637,
+  "place": 6766156863,
+  "kode": 9,
+  "nama": "Strongman Simulator"
+ },
+ "bathtub-universe": {
+  "at": 1797321827637,
+  "place": 140199277601307,
+  "kode": 8,
+  "nama": "Bathtub Universe"
+ },
+ "jump-to-steal-anime": {
+  "at": 1797321827637,
+  "place": 78173878739818,
+  "kode": 3,
+  "nama": "Jump To Steal Anime!"
+ },
+ "evermore-high": {
+  "at": 1797321827637,
+  "place": 138636753681976,
+  "kode": 4,
+  "nama": "Evermore High"
+ },
+ "phantom-ball": {
+  "at": 1797321827637,
+  "place": 12979690461,
+  "kode": 11,
+  "nama": "Phantom Ball"
+ },
+ "high-school-football": {
+  "at": 1797321827637,
+  "place": 91090484699204,
+  "kode": 5,
+  "nama": "High School Football"
+ },
+ "dragon-ball-warriors": {
+  "at": 1797321827637,
+  "place": 3376769145,
+  "kode": 6,
+  "nama": "Dragon Ball Warriors"
+ },
+ "undead-rng": {
+  "at": 1797321827637,
+  "place": 134259072195641,
+  "kode": 5,
+  "nama": "Undead RNG"
+ },
+ "steal-a-dumpling": {
+  "at": 1797321827637,
+  "place": 106848769832476,
+  "kode": 5,
+  "nama": "Steal A Dumpling"
+ },
+ "homeless-simulator": {
+  "at": 1797321827637,
+  "place": 118697556586883,
+  "kode": 3,
+  "nama": "Homeless Simulator"
+ },
+ "dragon-blox": {
+  "at": 1797321827637,
+  "place": 3177438863,
+  "kode": 27,
+  "nama": "Dragon Blox"
+ },
+ "run-a-sari-sari-store": {
+  "at": 1797321827637,
+  "place": 104178853788462,
+  "kode": 5,
+  "nama": "Run a Sari-Sari Store!"
+ },
+ "sword-art-eternity": {
+  "at": 1797321827637,
+  "place": 13725495850,
+  "kode": 7,
+  "nama": "Sword Art: Eternity"
+ },
+ "collect-all-pets": {
+  "at": 1797321827637,
+  "place": 8884433153,
+  "kode": 63,
+  "nama": "Collect All Pets!"
+ },
+ "project-xl": {
+  "at": 1797321827637,
+  "place": 16413008256,
+  "kode": 29,
+  "nama": "Project XL"
+ },
+ "racket-rivals": {
+  "at": 1797321827637,
+  "place": 90906407195271,
+  "kode": 15,
+  "nama": "Racket Rivals"
+ },
+ "hood-modded": {
+  "at": 1797321827637,
+  "place": 5602055394,
+  "kode": 5,
+  "nama": "Hood Modded"
+ },
+ "1-haki-evolution": {
+  "at": 1797321827637,
+  "place": 115785231199655,
+  "kode": 5,
+  "nama": "+1 Haki Evolution"
+ },
+ "drive-a-kukirin": {
+  "at": 1797321827637,
+  "place": 71704434889758,
+  "kode": 10,
+  "nama": "Drive A Kukirin"
+ },
+ "rogue-piece": {
+  "at": 1797321827637,
+  "place": 84988808589910,
+  "kode": 38,
+  "nama": "Rogue Piece"
+ },
+ "deep-clean-asmr": {
+  "at": 1797321827637,
+  "place": 111827416977109,
+  "kode": 1,
+  "nama": "Deep Clean ASMR"
+ },
+ "build-a-tower-defense": {
+  "at": 1797321827637,
+  "place": 113140456364856,
+  "kode": 5,
+  "nama": "Build a Tower Defense"
+ },
+ "blind-but-dangerous": {
+  "at": 1797321827637,
+  "place": 112270456220062,
+  "kode": 5,
+  "nama": "Blind But Dangerous"
+ },
+ "pets-universe": {
+  "at": 1797321827637,
+  "place": 74629631798007,
+  "kode": 10,
+  "nama": "Pets Universe"
+ },
+ "catch-a-monster": {
+  "at": 1797321827637,
+  "place": 98664161516921,
+  "kode": 33,
+  "nama": "Catch a Monster"
+ },
+ "roll-a-stickman": {
+  "at": 1797321827637,
+  "place": 115068315659966,
+  "kode": 23,
+  "nama": "Roll A Stickman"
+ },
+ "fishing-master": {
+  "at": 1797321827637,
+  "place": 99925503388128,
+  "kode": 5,
+  "nama": "Fishing Master"
+ },
+ "jujutsu-farm": {
+  "at": 1797321827637,
+  "place": 117316454635032,
+  "kode": 6,
+  "nama": "Jujutsu Farm"
+ },
+ "cave-casualties": {
+  "at": 1797321827637,
+  "place": 112611542562333,
+  "kode": 5,
+  "nama": "Cave Casualties"
+ },
+ "elemental-magic-arena": {
+  "at": 1797321827637,
+  "place": 7243409883,
+  "kode": 6,
+  "nama": "Elemental Magic Arena"
+ },
+ "kanom-tokyo": {
+  "at": 1797321827637,
+  "place": 71793674075007,
+  "kode": 21,
+  "nama": "Kanom Tokyo"
+ },
+ "battle-for-dream-island-again": {
+  "at": 1797321827637,
+  "place": 14737542240,
+  "kode": 25,
+  "nama": "Battle for Dream Island Again"
+ },
+ "beyond-nen": {
+  "at": 1797321827637,
+  "place": 6016716328,
+  "kode": 13,
+  "nama": "Beyond Nen"
+ },
+ "raise-the-biggest-family": {
+  "at": 1797321827637,
+  "place": 89537559330901,
+  "kode": 3,
+  "nama": "Raise The Biggest Family"
+ },
+ "dream-car-collection": {
+  "at": 1797321827637,
+  "place": 76841016201110,
+  "kode": 10,
+  "nama": "Dream Car Collection"
+ },
+ "night-rider": {
+  "at": 1797321827637,
+  "place": 71335623205843,
+  "kode": 7,
+  "nama": "Night Rider"
+ },
+ "plant-incremental": {
+  "at": 1797321827637,
+  "place": 78440417139286,
+  "kode": 5,
+  "nama": "Plant Incremental"
+ },
+ "cat-infection": {
+  "at": 1797321827637,
+  "place": 6466630690,
+  "kode": 8,
+  "nama": "Cat Infection"
+ },
+ "pixel-basketball": {
+  "at": 1797321827637,
+  "place": 140510877927109,
+  "kode": 9,
+  "nama": "Pixel Basketball"
+ },
+ "blue-lock-card-battles": {
+  "at": 1797321827637,
+  "place": 111549685046284,
+  "kode": 20,
+  "nama": "Blue Lock Card Battles"
+ },
+ "roll-a-fisherman": {
+  "at": 1797321827637,
+  "place": 90920025162454,
+  "kode": 16,
+  "nama": "Roll a Fisherman"
+ },
+ "origin": {
+  "at": 1797321827637,
+  "place": 110188171384837,
+  "kode": 5,
+  "nama": "ORIGIN"
+ },
+ "project-bursting-rage": {
+  "at": 1797321827637,
+  "place": 8311081337,
+  "kode": 12,
+  "nama": "Rage Seas"
+ },
+ "the-vampire-legacies-2": {
+  "at": 1797321827637,
+  "place": 10561456271,
+  "kode": 5,
+  "nama": "The Vampire Legacies 2"
+ },
+ "komorebi-prison": {
+  "at": 1797321827637,
+  "place": 71689406215487,
+  "kode": 68,
+  "nama": "Komorebi Prison"
+ },
+ "anime-ball-duels": {
+  "at": 1797321827637,
+  "place": 124470516975332,
+  "kode": 37,
+  "nama": "Anime Ball Duels"
+ },
+ "dig-to-find-dad": {
+  "at": 1797321827637,
+  "place": 12001051622,
+  "kode": 16,
+  "nama": "Dig to find dad"
+ },
+ "elemental-grounds": {
+  "at": 1797321827637,
+  "place": 14989379535,
+  "kode": 5,
+  "nama": "Elemental Grounds"
+ },
+ "realm-of-beasts": {
+  "at": 1797321827637,
+  "place": 74071241419387,
+  "kode": 5,
+  "nama": "Realm of Beasts"
+ },
+ "martial-arts-world": {
+  "at": 1797321827637,
+  "place": 81839945715364,
+  "kode": 6,
+  "nama": "Martial Arts World"
+ },
+ "jojos-bizarre-incremental": {
+  "at": 1797321827637,
+  "place": 106022825094913,
+  "kode": 36,
+  "nama": "JoJo's Bizarre Incremental"
+ },
+ "catch-a-fade-2": {
+  "at": 1797321827637,
+  "place": 103820982596314,
+  "kode": 26,
+  "nama": "Catch A Fade 2"
+ },
+ "anime-ball-battles": {
+  "at": 1797321827637,
+  "place": 74388792780534,
+  "kode": 20,
+  "nama": "Anime Ball Battles"
+ },
+ "ragdoll-sword-battles": {
+  "at": 1797321827637,
+  "place": 98357644168592,
+  "kode": 14,
+  "nama": "Ragdoll Sword Battles"
+ },
+ "board-game-incremental": {
+  "at": 1797321827637,
+  "place": 73636068030701,
+  "kode": 5,
+  "nama": "Board Game Incremental"
+ },
+ "ultimate-tower-defense": {
+  "at": 1797321827637,
+  "place": 5902977746,
+  "kode": 28,
+  "nama": "Ultimate Tower Defense"
+ },
+ "blitz-fps": {
+  "at": 1797321827637,
+  "place": 125686182205697,
+  "kode": 17,
+  "nama": "BLITZ FPS"
+ },
+ "build-a-striker": {
+  "at": 1797321827637,
+  "place": 98256320592611,
+  "kode": 18,
+  "nama": "Build A Striker"
+ },
+ "engineered": {
+  "at": 1797321827637,
+  "place": 112465154947608,
+  "kode": 6,
+  "nama": "Engineered"
+ },
+ "mugen": {
+  "at": 1797321827637,
+  "place": 139598620873181,
+  "kode": 24,
+  "nama": "Mugen"
+ },
+ "anime-mania-remastered": {
+  "at": 1797321827637,
+  "place": 138343527090655,
+  "kode": 5,
+  "nama": "Anime Mania Remastered"
+ },
+ "everveil": {
+  "at": 1797321827637,
+  "place": 88206180860518,
+  "kode": 5,
+  "nama": "Everveil"
+ },
+ "hots-rng": {
+  "at": 1797321827637,
+  "place": 17319231123,
+  "kode": 76,
+  "nama": "Hot's RNG"
+ },
+ "inside-brainrot-head": {
+  "at": 1797321827637,
+  "place": 105633123928294,
+  "kode": 9,
+  "nama": "INSIDE BRAINROT HEAD"
+ },
+ "1-ki-evolution": {
+  "at": 1797321827637,
+  "place": 79241388682924,
+  "kode": 32,
+  "nama": "+1 Ki Evolution"
+ },
+ "anime-piece": {
+  "at": 1797321827637,
+  "place": 134039915751463,
+  "kode": 5,
+  "nama": "Anime Piece"
+ },
+ "catch-dragons-to-defend": {
+  "at": 1797321827637,
+  "place": 102392235728099,
+  "kode": 15,
+  "nama": "Catch Dragons To Defend"
+ },
+ "jujutsu-legacy": {
+  "at": 1797321827637,
+  "place": 15694107053,
+  "kode": 23,
+  "nama": "Jujutsu Legacy"
+ },
+ "hoyoverse-gacha-simulator": {
+  "at": 1797321827637,
+  "place": 131494794181170,
+  "kode": 10,
+  "nama": "Hoyoverse Gacha Simulator"
+ },
+ "project-souls": {
+  "at": 1797321827637,
+  "place": 125518655171294,
+  "kode": 10,
+  "nama": "Project Soul's"
+ },
+ "operations-siege": {
+  "at": 1797321827637,
+  "place": 13997018456,
+  "kode": 8,
+  "nama": "Operations: Siege"
+ },
+ "analog": {
+  "at": 1797321827637,
+  "place": 105916934349181,
+  "kode": 5,
+  "nama": "ANALOG"
+ },
+ "gacha-pack-rng": {
+  "at": 1797321827637,
+  "place": 73696633739671,
+  "kode": 3,
+  "nama": "Gacha Pack RNG"
+ },
+ "anime-breaker": {
+  "at": 1797321827637,
+  "place": 109928390521457,
+  "kode": 111,
+  "nama": "Anime Breaker"
+ },
+ "west-indies": {
+  "at": 1797321827637,
+  "place": 81487107838434,
+  "kode": 15,
+  "nama": "West Indies"
+ },
+ "anime-apocalypse": {
+  "at": 1797321827637,
+  "place": 140409475718339,
+  "kode": 80,
+  "nama": "Anime Apocalypse"
+ },
+ "catch-and-tame": {
+  "at": 1797321827637,
+  "place": 96645548064314,
+  "kode": 23,
+  "nama": "Catch And Tame"
+ },
+ "uma-dash": {
+  "at": 1797321827637,
+  "place": 116840648112042,
+  "kode": 13,
+  "nama": "UMA DASH"
+ },
+ "doodle-world": {
+  "at": 1797321827637,
+  "place": 5116869569,
+  "kode": 52,
+  "nama": "Doodle World"
+ },
+ "overflow": {
+  "at": 1797321827637,
+  "place": 75535615558301,
+  "kode": 6,
+  "nama": "Overflow"
+ },
+ "anime-crossover-defense": {
+  "at": 1797321827637,
+  "place": 17399149936,
+  "kode": 19,
+  "nama": "Anime Crossover Defense"
+ },
+ "bettereh": {
+  "at": 1797321827637,
+  "place": 106605940421527,
+  "kode": 2,
+  "nama": "BetterEH"
+ },
+ "my-dino-empire": {
+  "at": 1797321827637,
+  "place": 103886526817625,
+  "kode": 12,
+  "nama": "My Dino Empire"
+ },
+ "rider-blox": {
+  "at": 1797321827637,
+  "place": 9301186334,
+  "kode": 30,
+  "nama": "Rider Blox"
+ },
+ "skibidi-astro-tower-defense": {
+  "at": 1797321827637,
+  "place": 134030636172931,
+  "kode": 3,
+  "nama": "Skibidi Astro Tower Defense"
+ },
+ "clover-adventure": {
+  "at": 1797321827637,
+  "place": 92745266343715,
+  "kode": 9,
+  "nama": "Clover Adventure"
+ },
+ "collect-cat-cards": {
+  "at": 1797321827637,
+  "place": 78842730158876,
+  "kode": 9,
+  "nama": "Collect Cat Cards"
+ },
+ "school-bus-simulator-24": {
+  "at": 1797321827637,
+  "place": 4898233867,
+  "kode": 18,
+  "nama": "School Bus Sim"
+ },
+ "survive-the-night": {
+  "at": 1797321827637,
+  "place": 114125816375987,
+  "kode": 14,
+  "nama": "Survive The Night"
+ },
+ "sell-moo-ping": {
+  "at": 1797321827637,
+  "place": 131921813450863,
+  "kode": 6,
+  "nama": "Sell Moo Ping"
+ },
+ "eternal-mining-incremental": {
+  "at": 1797321827637,
+  "place": 132307073778878,
+  "kode": 5,
+  "nama": "Eternal Mining Incremental"
+ },
+ "chasing": {
+  "at": 1797321827637,
+  "place": 126331002216562,
+  "kode": 5,
+  "nama": "Chasing"
+ },
+ "case-simulator-rng": {
+  "at": 1797321827637,
+  "place": 125906853713277,
+  "kode": 18,
+  "nama": "Case Simulator RNG"
+ },
+ "pixel-blue-lock": {
+  "at": 1797321827637,
+  "place": 99094629015575,
+  "kode": 5,
+  "nama": "Pixel Blue Lock"
+ },
+ "poly-loot": {
+  "at": 1797321827637,
+  "place": 124032631078772,
+  "kode": 5,
+  "nama": "Poly Loot"
+ },
+ "anime-fighters-simulator": {
+  "at": 1797321827637,
+  "place": 6299805723,
+  "kode": 95,
+  "nama": "Anime Fighters"
+ },
+ "dead-spells": {
+  "at": 1797321827637,
+  "place": 104770044244450,
+  "kode": 33,
+  "nama": "Dead Spells"
+ },
+ "hunty-zombie": {
+  "at": 1797321827637,
+  "place": 103754275310547,
+  "kode": 107,
+  "nama": "Hunty Zombie"
+ },
+ "ninja-time": {
+  "at": 1797321827637,
+  "place": 8075399143,
+  "kode": 63,
+  "nama": "Ninja Time"
+ },
+ "gakusen": {
+  "at": 1797321827637,
+  "place": 134236830050671,
+  "kode": 4,
+  "nama": "Gakusen"
+ },
+ "project-egoist": {
+  "at": 1797321827637,
+  "place": 107040934010858,
+  "kode": 13,
+  "nama": "Project Egoist"
+ },
+ "urban-reload": {
+  "at": 1797321827637,
+  "place": 84448037861644,
+  "kode": 6,
+  "nama": "Urban Reload"
+ },
+ "steal-a-superpower": {
+  "at": 1797321827637,
+  "place": 74183246285569,
+  "kode": 10,
+  "nama": "Steal a Superpower"
+ },
+ "throw-food-for-baddies": {
+  "at": 1797321827637,
+  "place": 89727004942007,
+  "kode": 5,
+  "nama": "Throw Food For Baddies"
+ },
+ "1-avengers-evolution": {
+  "at": 1797321827637,
+  "place": 110268718861848,
+  "kode": 3,
+  "nama": "+1 Avengers Evolution"
+ },
+ "reheads-please": {
+  "at": 1797321827637,
+  "place": 113099333239841,
+  "kode": 5,
+  "nama": "RE:Heads, Please!"
+ },
+ "catch-a-pet-and-ride-it": {
+  "at": 1797321827637,
+  "place": 139317045424759,
+  "kode": 2,
+  "nama": "Catch A Pet And Ride it"
+ },
+ "harpoon-a-fish": {
+  "at": 1797321827637,
+  "place": 113384248926706,
+  "kode": 5,
+  "nama": "Harpoon a Fish"
+ },
+ "survive-a-psycho": {
+  "at": 1797321827637,
+  "place": 90249274732038,
+  "kode": 14,
+  "nama": "Survive a Psycho"
+ },
+ "airport-empire-tycoon": {
+  "at": 1797321827637,
+  "place": 89270950074606,
+  "kode": 6,
+  "nama": "Airport Empire Tycoon"
+ },
+ "the-bizarre-journey": {
+  "at": 1797321827637,
+  "place": 112453860991361,
+  "kode": 5,
+  "nama": "The Bizarre Journey"
+ },
+ "car-crushers-2": {
+  "at": 1797321827637,
+  "place": 654732683,
+  "kode": 5,
+  "nama": "Car Crushers 2"
+ },
+ "car-soccer": {
+  "at": 1797321827637,
+  "place": 135911523189225,
+  "kode": 7,
+  "nama": "Car Soccer"
+ },
+ "young-street-ontario": {
+  "at": 1797321827637,
+  "place": 139439863257440,
+  "kode": 5,
+  "nama": "Young Street, Ontario"
+ },
+ "last-stop": {
+  "at": 1797321827637,
+  "place": 85967844112283,
+  "kode": 10,
+  "nama": "Last Stop"
+ },
+ "state-connect": {
+  "at": 1797321827637,
+  "place": 116065327538433,
+  "kode": 8,
+  "nama": "State Connect"
+ },
+ "steal-kpop-eggs": {
+  "at": 1797321827637,
+  "place": 109148091959841,
+  "kode": 5,
+  "nama": "Steal KPOP Eggs"
+ },
+ "ishin": {
+  "at": 1797321827637,
+  "place": 95132192110941,
+  "kode": 5,
+  "nama": "Ishin"
+ },
+ "anime-card-collection": {
+  "at": 1797321827637,
+  "place": 76285745979410,
+  "kode": 83,
+  "nama": "Anime Card Collection"
+ },
+ "1-bow-forge": {
+  "at": 1797321827637,
+  "place": 85664262792712,
+  "kode": 5,
+  "nama": "+1 Bow Forge"
+ },
+ "cultivation-unbound": {
+  "at": 1797321827637,
+  "place": 110725234112010,
+  "kode": 5,
+  "nama": "Cultivation Unbound"
+ },
+ "1-jump-to-reach-the-sky": {
+  "at": 1797321827637,
+  "place": 80843646346809,
+  "kode": 6,
+  "nama": "+1 Jump to Reach the Sky"
+ },
+ "hike-for-eggs": {
+  "at": 1797321827637,
+  "place": 110432290690507,
+  "kode": 10,
+  "nama": "Hike For Eggs"
+ },
+ "peroxide": {
+  "at": 1797321827637,
+  "place": 9096881148,
+  "kode": 9,
+  "nama": "Peroxide"
+ },
+ "mount-rng": {
+  "at": 1797321827637,
+  "place": 133341016381877,
+  "kode": 5,
+  "nama": "MOUNT RNG"
+ },
+ "army-commander-tycoon": {
+  "at": 1797321827637,
+  "place": 119263815547952,
+  "kode": 6,
+  "nama": "Army Commander Tycoon"
+ },
+ "1-drain-water-for-treasure": {
+  "at": 1797321827637,
+  "place": 129172691103247,
+  "kode": 5,
+  "nama": "+1 Drain Water for Treasure"
+ },
+ "car-dealership-tycoon": {
+  "at": 1797321827637,
+  "place": 1554960397,
+  "kode": 37,
+  "nama": "Car Dealership Tycoon"
+ },
+ "anime-astral-simulator": {
+  "at": 1797321827637,
+  "place": 102072869879193,
+  "kode": 217,
+  "nama": "Anime Astral Simulator"
+ },
+ "bey-rivals": {
+  "at": 1797321827637,
+  "place": 79726149410614,
+  "kode": 58,
+  "nama": "Bey Rivals"
+ },
+ "weak-legacy-2": {
+  "at": 1797321827637,
+  "place": 18337464872,
+  "kode": 14,
+  "nama": "Weak Legacy 2"
+ },
+ "steal-a-balut": {
+  "at": 1797321827637,
+  "place": 90773083590844,
+  "kode": 15,
+  "nama": "Steal A Balut"
+ },
+ "deep-fishing": {
+  "at": 1797321827637,
+  "place": 132239307080610,
+  "kode": 33,
+  "nama": "Deep Fishing"
+ },
+ "kizuna": {
+  "at": 1797321827637,
+  "place": 79285429406839,
+  "kode": 5,
+  "nama": "Kizuna"
+ },
+ "bridge-builder-io": {
+  "at": 1797321827637,
+  "place": 85753240926625,
+  "kode": 3,
+  "nama": "Bridge Builder io"
+ },
+ "moto-empire": {
+  "at": 1797321827637,
+  "place": 81225487834060,
+  "kode": 5,
+  "nama": "Moto Empire"
+ },
+ "arise-crossover": {
+  "at": 1797321827637,
+  "place": 87039211657390,
+  "kode": 30,
+  "nama": "ARISE CROSSOVER"
+ },
+ "skibi-defense-3-5": {
+  "at": 1797321827637,
+  "place": 14279693118,
+  "kode": 43,
+  "nama": "Skibi Defense"
+ },
+ "arm-wrestle-simulator": {
+  "at": 1797321827637,
+  "place": 13127800756,
+  "kode": 129,
+  "nama": "Arm Wrestle Simulator"
+ },
+ "anime-nexus-rng-x": {
+  "at": 1797321827637,
+  "place": 85829558919037,
+  "kode": 54,
+  "nama": "Anime Nexus RNG X"
+ },
+ "survive-zombie-arena": {
+  "at": 1797321827637,
+  "place": 114204398207377,
+  "kode": 24,
+  "nama": "Survive Zombie Arena"
+ },
+ "sell-fries": {
+  "at": 1797321827637,
+  "place": 94891079210424,
+  "kode": 5,
+  "nama": "Sell Fries"
+ },
+ "ball-vs-ball": {
+  "at": 1797321827637,
+  "place": 96510596525082,
+  "kode": 14,
+  "nama": "Ball VS Ball"
+ },
+ "eagle-nation": {
+  "at": 1797321827637,
+  "place": 129118369937980,
+  "kode": 5,
+  "nama": "Eagle Nation"
+ },
+ "car-driving-indonesia": {
+  "at": 1797321827637,
+  "place": 6911148748,
+  "kode": 5,
+  "nama": "Car Driving Indonesia"
+ },
+ "eldforge": {
+  "at": 1797321827637,
+  "place": 102667004801396,
+  "kode": 2,
+  "nama": "Eldforge"
+ },
+ "sleep-for-ugc": {
+  "at": 1797321827637,
+  "place": 108903312165288,
+  "kode": 8,
+  "nama": "Sleep For UGC"
+ },
+ "navy-tycoon": {
+  "at": 1797321827637,
+  "place": 111063824758310,
+  "kode": 5,
+  "nama": "Navy Tycoon"
+ },
+ "toilet-verse-tower-defense": {
+  "at": 1797321827637,
+  "place": 15560168390,
+  "kode": 6,
+  "nama": "Toilet Verse Tower Defense"
+ },
+ "retrials": {
+  "at": 1797321827637,
+  "place": 90025038403492,
+  "kode": 5,
+  "nama": "Re:Trials"
+ },
+ "project-neue-klasse": {
+  "at": 1797321827637,
+  "place": 99388766769899,
+  "kode": 15,
+  "nama": "Project Neue Klasse"
+ },
+ "reign-piece": {
+  "at": 1797321827637,
+  "place": 78466992256287,
+  "kode": 44,
+  "nama": "REIGN PIECE"
+ },
+ "unboxing-simulator": {
+  "at": 1797321827637,
+  "place": 3025990139,
+  "kode": 6,
+  "nama": "Unboxing Simulator"
+ },
+ "shinobi-reborn": {
+  "at": 1797321827637,
+  "place": 134800696956771,
+  "kode": 25,
+  "nama": "Shinobi Reborn"
+ },
+ "fart-attack": {
+  "at": 1797321827637,
+  "place": 1407595487,
+  "kode": 8,
+  "nama": "Fart Attack"
+ },
+ "fortblox": {
+  "at": 1797321827637,
+  "place": 70386316385228,
+  "kode": 30,
+  "nama": "FORTBLOX"
+ },
+ "throw-lucky-block-for-animals": {
+  "at": 1797321827637,
+  "place": 113644559335415,
+  "kode": 4,
+  "nama": "Throw Lucky Block For Animals"
+ },
+ "random-tower-defense": {
+  "at": 1797321827637,
+  "place": 106624480457530,
+  "kode": 5,
+  "nama": "Random Tower Defense"
+ },
+ "tiny-skies": {
+  "at": 1797321827637,
+  "place": 111410533261470,
+  "kode": 2,
+  "nama": "Tiny Skies"
+ },
+ "rintama-high": {
+  "at": 1797321827637,
+  "place": 131031240633619,
+  "kode": 14,
+  "nama": "Rintama High"
+ },
+ "cog": {
+  "at": 1797321827637,
+  "place": 100550219954127,
+  "kode": 3,
+  "nama": "Cog"
+ },
+ "mojave-valley": {
+  "at": 1797321827637,
+  "place": 94539932414164,
+  "kode": 5,
+  "nama": "Mojave Valley"
+ },
+ "beatball": {
+  "at": 1797321827637,
+  "place": 105452889569708,
+  "kode": 5,
+  "nama": "Beatball"
+ },
+ "run-a-christmas-tree-lot": {
+  "at": 1797321827637,
+  "place": 112146301142141,
+  "kode": 12,
+  "nama": "Run a Christmas Tree Lot"
+ },
+ "ride-an-egg": {
+  "at": 1797321827637,
+  "place": 76406337917543,
+  "kode": 10,
+  "nama": "Ride An Egg"
+ },
+ "bizarre": {
+  "at": 1797321827637,
+  "place": 135621866300031,
+  "kode": 6,
+  "nama": "Bizarre"
+ },
+ "1-assassin-leveling": {
+  "at": 1797321827637,
+  "place": 120731410233153,
+  "kode": 8,
+  "nama": "+1 Assassin Leveling"
+ },
+ "steal-a-sanrio-egg": {
+  "at": 1797321827637,
+  "place": 104345297504500,
+  "kode": 5,
+  "nama": "Steal A Sanrio Egg"
+ },
+ "anime-outfits": {
+  "at": 1797321827637,
+  "place": 96891972648545,
+  "kode": 4,
+  "nama": "Anime Outfits (by Anicore Outfits)"
+ },
+ "getaway-crew": {
+  "at": 1797321827637,
+  "place": 113570827833323,
+  "kode": 3,
+  "nama": "Getaway Crew"
+ },
+ "build-your-own-idol-group": {
+  "at": 1797321827637,
+  "place": 100472910374513,
+  "kode": 4,
+  "nama": "Build Your Own Idol Group"
+ },
+ "miraculous-rp": {
+  "at": 1797321827637,
+  "place": 6377740507,
+  "kode": 6,
+  "nama": "Miraculous RP"
+ },
+ "world-tower-defense": {
+  "at": 1797321827637,
+  "place": 84172128014833,
+  "kode": 4,
+  "nama": "WORLD TOWER DEFENSE"
+ },
+ "pixel-lineage": {
+  "at": 1797321827637,
+  "place": 126256942507957,
+  "kode": 5,
+  "nama": "Pixel Lineage"
+ },
+ "twisted": {
+  "at": 1797321827637,
+  "place": 6161235818,
+  "kode": 5,
+  "nama": "Twisted"
  }
 }

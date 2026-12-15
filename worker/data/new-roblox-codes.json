@@ -1,5 +1,16 @@
 {
-  "generatedAt": "2026-12-15T07:03:18.099Z",
+  "generatedAt": "2026-12-15T08:03:46.368Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "grimwilds",
+      "count": 4,
+      "fresh": []
+    },
+    {
+      "game": "animon",
+      "count": 5,
+      "fresh": []
+    }
+  ]
 }
