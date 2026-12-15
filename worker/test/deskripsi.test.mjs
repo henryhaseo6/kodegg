@@ -102,6 +102,35 @@ test("terapkanHasil: tolak kode karangan, lewati versi basi, catat yang kosong",
   assert.equal(antrean(terkini, r.kodeAi).map((x) => x.game).join(), "c");
 });
 
+test("terapkanHasil: kode berbentuk tak biasa diterima asal persis ada di teks (kasus nyata 15 Des)", () => {
+  const terkini = {
+    "squid-game-x": { teks: '🌟NEW CODE🌟\n"$1.2M"\nNext big code at 1.4M likes! 👍', sidik: "a", sejak: T2 },
+    "yba-nu": { teks: "⭐Active Codes:\ngiftfromtourr -> Expiration Date: Never\nYBA:NU -> Expiration Date: Never", sidik: "b", sejak: T2 },
+    "cars-overboard": { teks: "CODES: \n10,000LIKES\n15,000LIKES", sidik: "c", sejak: T2 },
+    "aura-x": { teks: 'This is AURA X.\nUse "X" to get X Chat Title', sidik: "d", sejak: T2 },
+  };
+  const r = terapkanHasil({
+    masukan: [
+      { game: "squid-game-x", sidik: "a", kode: ["$1.2M"] },
+      { game: "yba-nu", sidik: "b", kode: ["giftfromtourr", "YBA:NU"] },
+      { game: "cars-overboard", sidik: "c", kode: ["10,000LIKES", "15,000LIKES"] },
+      { game: "aura-x", sidik: "d", kode: ["X", "Y"] },
+    ],
+    terkini,
+    now: T2,
+  });
+  assert.deepEqual(r.ditolak.map((t) => t.kode), ["Y"], "hanya kode yang tak ada di teks yang ditolak");
+  assert.equal(r.diterima, 6);
+  assert.equal(r.temuan.length, 6, "semua kode baru masuk laporan temuan");
+});
+
+test("terapkanHasil: temuan hanya kode yang belum ada di baca sebelumnya", () => {
+  const terkini = { a: { teks: "CODES: LAMA, BARU", sidik: "s2", sejak: T2 } };
+  const kodeAi = { hasil: { a: { sidik: "s1", kode: [{ kode: "LAMA", sejak: T1 }] } } };
+  const r = terapkanHasil({ masukan: [{ game: "a", sidik: "s2", kode: ["LAMA", "BARU"] }], terkini, kodeAi, now: T2 });
+  assert.deepEqual(r.temuan, [{ game: "a", kode: "BARU" }]);
+});
+
 test("terapkanHasil: tanggal 'sejak' dibawa dari baca sebelumnya & dari arsip probe", () => {
   const terkini = { a: { teks: "CODES: LAMA, BARU, AWAL", sidik: "s2", sejak: T2 } };
   const kodeAi = { hasil: { a: { sidik: "s1", kode: [{ kode: "LAMA", sejak: "2026-12-01T00:00:00.000Z" }] } } };

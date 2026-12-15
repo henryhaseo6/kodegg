@@ -10,7 +10,8 @@ Instruksi ini untuk **AI pembaca** deskripsi game Roblox: sementara jadwal Claud
    Hasilnya berupa daftar `{ game, nama, sidik, teks }`. Pakai `--bagian i/n` untuk membagi antrean besar.
 3. Baca **setiap** deskripsi, lalu tulis hasilnya ke satu berkas JSON (format di bawah).
 4. Simpan hasil itu: `node worker/deskripsi-ai.mjs simpan /tmp/hasil.json --oleh "<model> <effort>"`
-   Alat ini menolak kode yang tidak muncul persis di teks, jadi jangan "membetulkan" apa pun.
+   Alat ini menolak kode yang tidak muncul persis di teks, jadi jangan "membetulkan" apa pun. Bentuk kodenya sendiri tidak disaring: `$1.2M`, `YBA:NU`, `10,000LIKES`, dan `X` semuanya sah kalau memang ditulis begitu.
+   Keluarannya diakhiri **LAPORAN KODE BARU**, yaitu kode yang baru ditemukan beserta statusnya di data kita. Laporan yang sama ditambahkan ke `laporan-YYYY-MM.md`.
 
 ## Keamanan
 
@@ -57,3 +58,4 @@ Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasu
 ## Catatan perubahan aturan
 
 - 2026-12-15 — versi pertama.
+- 2026-12-15 — saringan bentuk kode dihapus. Saringan itu menolak 5 kode asli dari baca awal: `$1.2M`, `YBA:NU`, `10,000LIKES`, `15,000LIKES`, dan `X`, yang dicek langsung oleh pemilik situs. Penilaian kode atau bukan sepenuhnya tugas AI. Pagar hanya memastikan kode disalin persis dari teks.
