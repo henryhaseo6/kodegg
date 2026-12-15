@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-15T09:03:18.668Z",
+  "updatedAt": "2026-12-15T10:03:12.047Z",
   "counts": {
-    "active": 83,
+    "active": 84,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "The \"Miliastra Wonderland Creator Contest: Moments to Treasure\" Event Will Begin on December 16!",
+        "id": "The \"Miliastra Wonderland Creator Contest: Moments to Treasure\" Event Will Begin on December 16!"
+      },
+      "excerpt": {
+        "en": "Dear Craftspeople, the \"Miliastra Wonderland Creator Contest: Moments to Treasure\" event officially kicks off on December 16! This season's theme is \"Journey Together.\" With the ne",
+        "id": "Dear Craftspeople, the \"Miliastra Wonderland Creator Contest: Moments to Treasure\" event officially kicks off on December 16! This season's theme is \"Journey Together.\" With the ne"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/a725d53003289fbf349ae22a3bf41904_6224887732652727172.jpg",
+      "url": "https://www.hoyolab.com/article/47801345",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-15T10:00:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -276,6 +292,22 @@
       "url": "https://www.hoyolab.com/article/47787792",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-14T03:10:06.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "New Vehicle Revealed | Strider Mechsuit",
+        "id": "New Vehicle Revealed | Strider Mechsuit"
+      },
+      "excerpt": {
+        "en": "You'll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here's what it can do!",
+        "id": "You'll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here's what it can do!"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/35xnmsljvaer4k5p6d-1797216070455.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5903",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-14T02:46:11.000Z"
     },
     {
       "game": "hsr",
@@ -564,22 +596,6 @@
       "url": "https://www.hoyolab.com/article/47757006",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T10:00:02.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Team Cryo Archon\" In-Game Photo Taking Event 📸",
-        "id": "Event Tangkapan Layar dalam Game \"Team Cryo Archon\" 📸"
-      },
-      "excerpt": {
-        "en": "Dear Travelers, The #TeamCryoArchon Offline Event is just around the corner! ❄️ Are you ready to meet up? 🥳 Let's warm up with an online in-game photo taking event before we see y",
-        "id": "Dear Traveler, Event offline #TeamCryoArchon akan segera hadir! ❄️ Para Traveler, apa kalian sudah siap untuk saling bertemu? 🥳 Sebelum pertemuan resminya, yuk mulai dengan pemana"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/fa9bfe19f837f9eac8125b1500152100_259664577415621237.png",
-      "url": "https://www.hoyolab.com/article/47756018",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T08:00:04.000Z"
     },
     {
       "game": "hi3",
