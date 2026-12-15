@@ -120,7 +120,8 @@ const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.js
 //   tampil[g]  kode deskripsi yang tampil di bagian "Dari deskripsi resmi game"
 //              (tak ada di data kita, atau hanya mirip kode ARSIP);
 //   ejaan[g]   kode AKTIF (persis) → ejaan versi deskripsi, bila developer
-//              menulisnya beda huruf besar/kecil atau tanda baca. Ditempel ke
+//              menulisnya beda huruf besar/kecil, tanda baca, atau sumber kita
+//              menyingkatnya (Update60P4 vs Update60Part4). Ditempel ke
 //              kartu kode aktif itu sebagai "ejaan lain", bukan kode baru.
 const bacaDeskripsi = memoOnFiles(DESK, async () => {
   const kosong = { tampil: Object.create(null), ejaan: Object.create(null) };
@@ -141,16 +142,17 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
     for (const k of h.kode ?? []) {
       if (!munculUtuh(teks, k.kode)) continue; // sudah dihapus pengembang
       const { jenis, cocok } = golongkanKode(k.kode, aktifPer[g], arsipPer[g]);
-      if (jenis === "ejaan-aktif") (kosong.ejaan[g] ??= Object.create(null))[cocok] = k.kode;
+      // Singkatan ejaan sumber (Update60P4 vs Update60Part4, lihat kodeMirip)
+      // diperlakukan seperti beda tanda baca: SATU kode, dua tulisan yang bisa
+      // dicoba — ejaan deskripsi jadi "ejaan lain" di kartu kode aktifnya.
+      const mirip = jenis === "baru" ? kodeMirip(k.kode, aktifPer[g]) : null;
+      if (jenis === "ejaan-aktif" || mirip) (kosong.ejaan[g] ??= Object.create(null))[cocok ?? mirip] = k.kode;
       else if (jenis === "baru" || jenis === "ejaan-arsip")
         (kosong.tampil[g] ??= []).push({
           code: k.kode,
           reward: k.hadiah ?? null,
           sejak: k.sejak,
           sebelum: !!k.sebelum,
-          // Kode aktif yang kemungkinan sama tapi disingkat sumber (Update60P4 vs
-          // Update60Part4) — hanya keterangan di kartu, lihat kodeMirip.
-          mirip: kodeMirip(k.kode, aktifPer[g]),
         });
     }
   }
@@ -488,7 +490,6 @@ export async function loadRobloxGame(slug) {
       dariDeskripsi: true,
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,
-      miripAktif: k.mirip ?? null,
       name: g.name,
       icon: robloxIconUrl(id),
       gameSlug: g.slug ?? id,

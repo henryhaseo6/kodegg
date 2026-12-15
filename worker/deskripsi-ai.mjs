@@ -68,13 +68,16 @@ function susunLaporan(r, { label, sisa }) {
   for (const c of rb.archive ?? []) (arsipPer[c.game] ??= []).push(c.code);
   const nasib = (g, k) => {
     const { jenis, cocok } = golongkanKode(k, aktifPer[g], arsipPer[g]);
+    // Sama dengan situs: singkatan ejaan sumber → ejaan lain di kartu aktif.
+    const mirip = jenis === "baru" ? kodeMirip(k, aktifPer[g]) : null;
+    if (mirip) return `singkatan sumber: kode aktif ${mirip} (mis. P4 vs Part4) → tampil sebagai ejaan lain di kartu itu`;
     return {
       aktif: "sudah aktif di situs",
       "ejaan-aktif": `ejaan lain dari kode aktif ${cocok} → tampil sebagai ejaan lain`,
       arsip: "ada di ARSIP (expired) → tidak tampil",
       "ejaan-arsip": `mirip kode ARSIP ${cocok} → tampil sebagai kode deskripsi`,
       baru: "BELUM ADA di data kita → tampil sebagai kode deskripsi",
-    }[jenis] + (jenis === "baru" && kodeMirip(k, aktifPer[g]) ? ` (mirip kode aktif ${kodeMirip(k, aktifPer[g])} — kemungkinan disingkat sumber)` : "");
+    }[jenis];
   };
   const { teksPer, lamaPer } = petaRiwayat();
   const temuanSet = new Set(r.temuan.map((t) => `${t.game}\u0000${t.kode}`));

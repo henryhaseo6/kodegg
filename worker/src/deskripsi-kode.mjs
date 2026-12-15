@@ -99,9 +99,10 @@ export function bedaBaris(lama, baru) {
 /**
  * Kode aktif yang kemungkinan SAMA tapi ditulis sumber dengan singkatan — mis.
  * deskripsi resmi Anime Eternal "Update60Part4" vs Den/RoCodes "Update60P4"
- * (16 Des 2026). Hanya untuk KETERANGAN di kartu ("sumber kami menulisnya …"),
- * tak pernah untuk menggabung/menyembunyikan, karena tebakan "mirip" bisa
- * salah. Aturannya sengaja ketat:
+ * (16 Des 2026). Kecocokan dipakai untuk menempelkan ejaan deskripsi sebagai
+ * "ejaan lain" di kartu kode aktifnya (keputusan pemilik situs: satu kode, dua
+ * tulisan yang bisa dicoba). Tak ada yang disembunyikan — kalaupun tebakannya
+ * salah, kedua tulisan tetap tampil dan bisa disalin. Aturannya sengaja ketat:
  *   - keduanya dipecah jadi potongan huruf/angka (setelah kunciKode):
  *     update|60|part|4 vs update|60|p|4 — jumlah potongan harus sama;
  *   - semua potongan ANGKA harus sama persis, dan minimal ada satu angka
