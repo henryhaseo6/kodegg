@@ -188,6 +188,34 @@ export async function fetchRobloxDen(slug) {
   return { active, archive, meta };
 }
 
+/** Isi `peta` (slug → lastmod ms) dari blok <url> sebuah sitemap Den. Hanya
+ * halaman /game-codes/<slug>; lastmod terbaru menang bila slug muncul dobel. */
+export function isiPetaDen(xml, peta = new Map()) {
+  for (const blok of xml.match(/<url>[\s\S]*?<\/url>/g) ?? []) {
+    const slug = /robloxden\.com\/game-codes\/([a-z0-9-]+)\s*</.exec(blok)?.[1];
+    if (!slug) continue;
+    const lm = Date.parse(/<lastmod>([^<]+)<\/lastmod>/.exec(blok)?.[1] ?? "") || 0;
+    // Slug tanpa lastmod tetap dicatat (0 = "tak diketahui", sama dengan
+    // cadangan halaman daftar) — dulu dibuang diam-diam.
+    if (!peta.has(slug) || lm > peta.get(slug)) peta.set(slug, lm);
+  }
+  return peta;
+}
+
+/** URL sitemap anak berisi halaman kode game, dari sebuah <sitemapindex>.
+ * Hanya `sitemap-game-codes-N.xml` — BUKAN `sitemap-game-codes-lists-N.xml`
+ * (halaman daftar/kategori) atau anak lain (artikel, item, musik, decal) yang
+ * tak memuat satu pun slug game dan cuma menambah permintaan. Dibatasi ke host
+ * robloxden.com supaya isi sitemap tak bisa mengarahkan kita ke host lain. */
+export function anakSitemapDen(xml) {
+  if (!/<sitemapindex[\s>]/.test(xml)) return [];
+  const out = [];
+  for (const m of xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {
+    if (/^https:\/\/robloxden\.com\/sitemap-game-codes-\d+\.xml$/.test(m[1]) && !out.includes(m[1])) out.push(m[1]);
+  }
+  return out;
+}
+
 // Semua slug game di Roblox Den (dari halaman /game-codes) — untuk discovery +
 // validasi (game populer yang ada di Den walau tak ada di RoCodes).
 export async function fetchRobloxDenSlugs() {
@@ -206,22 +234,35 @@ export async function fetchRobloxDenSlugs() {
  * `lastmod` dipakai untuk menarik HALAMAN GAME hanya bila benar-benar berubah
  * (lihat fetch-roblox.mjs). Tanpa itu, memperluas cakupan berarti ~7.300
  * permintaan/hari ke situs kecil ini — tak sopan dan tak perlu.
+ *
+ * SITEMAP INDEX (sejak ±28 Nov 2026). sitemap.xml mereka kini <sitemapindex>
+ * berisi 9 sitemap anak; slug game ada di sitemap-game-codes-N.xml (5.636 slug
+ * per 15 Des 2026). Pembaca lama hanya mencari <url> di sitemap.xml, dapat NOL,
+ * lalu diam-diam jatuh ke cadangan halaman daftar (±360 slug, tanpa lastmod).
+ * Dua akibatnya tak terlihat dari luar selama 2 pekan: scout Den tak lagi
+ * menemukan game baru (katalog beku di 1.273 game sejak 1 Des, padahal Sep–Nov
+ * tumbuh 157–221 game/bulan), dan pemercepat lastmod mati untuk ±1.080 game.
+ * Karena itu cadangannya kini BERSUARA (console.warn) — kalau format berganti
+ * lagi, log run langsung memberi tahu.
  */
 export async function fetchRobloxDenIndex() {
   const peta = new Map();
+  const ambil = async (url) => {
+    const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.text();
+  };
   try {
-    const res = await fetch("https://robloxden.com/sitemap.xml", { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20000) });
-    if (res.ok) {
-      const xml = await res.text();
-      for (const blok of xml.match(/<url>[\s\S]*?<\/url>/g) ?? []) {
-        const slug = /robloxden\.com\/game-codes\/([a-z0-9-]+)\s*</.exec(blok)?.[1];
-        if (!slug) continue;
-        const lm = Date.parse(/<lastmod>([^<]+)<\/lastmod>/.exec(blok)?.[1] ?? "") || 0;
-        if (lm > (peta.get(slug) ?? 0)) peta.set(slug, lm);
-      }
+    const xml = await ambil("https://robloxden.com/sitemap.xml");
+    isiPetaDen(xml, peta); // format lama: <urlset> langsung berisi slug
+    for (const anak of anakSitemapDen(xml)) {
+      // Satu anak gagal tak membatalkan yang lain: sebagian peta tetap lebih
+      // baik daripada jatuh ke halaman daftar yang cuma ±360 slug.
+      try { isiPetaDen(await ambil(anak), peta); } catch (e) { console.warn(`[den-index] ${anak} gagal: ${e.message}`); }
     }
   } catch { /* jatuh ke cadangan di bawah */ }
   if (peta.size) return peta;
+  console.warn("[den-index] sitemap Roblox Den tak menghasilkan satu slug pun → cadangan halaman /game-codes (tanpa lastmod, cakupan jauh lebih kecil). Cek format sitemap mereka.");
   // Cadangan: halaman daftar (cara lama). Tanpa lastmod → 0 = "tak diketahui".
   try {
     const res = await fetch("https://robloxden.com/game-codes", { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(15000) });
