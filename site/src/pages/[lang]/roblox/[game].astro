@@ -56,7 +56,7 @@ const related = (await loadRobloxRelated(g.id)).map((r) => ({
 }));
 const ARCHIVE_CAP = 300; // = ARCHIVE_CAP di worker/fetch-roblox.mjs (batas arsip/game)
 const atCap = g.archive.length >= ARCHIVE_CAP; // mentok → teks "never deleted" tak akurat
-const ARCH_PAGE = 20; // arsip dipaginasi 20/halaman (klien)
+const ARCH_PAGE = 10; // arsip dipaginasi 10/halaman di desktop, 5 di HP (klien)
 
 // Cara redeem Roblox: BILINGUAL & standar. howTo dari RoCodes cuma Inggris +
 // mengandung placeholder {{game_name}} yang tak tersubstitusi, jadi tak dipakai.

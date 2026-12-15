@@ -57,7 +57,7 @@ const ytPlaylist = await ytPlaylistUrl(gid); // tautan playlist kode di YouTube 
 const gameEvents = events.events.filter((e) => e.game === gid);
 // Arsip kode kedaluwarsa (disimpan sbg database, TANPA cap → forever). Dipaginasi
 // 20/halaman di klien (mirror halaman Roblox).
-const ARCH_PAGE = 20;
+const ARCH_PAGE = 10;
 const gameArchive = codes.archive.filter((c) => c.game === gid);
 
 // Game lain (tautan internal antar halaman game — lihat lib/related.mjs).
