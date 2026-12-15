@@ -7,8 +7,8 @@
 //
 // Sengaja TANPA teks bebas: pengunjung hanya menekan ✓ (jalan) / ✕ (gagal)
 // pada kode yang SUDAH tampil di situs — tak ada yang perlu dimoderasi. Suara
-// hanya menjadi label ("terakhir jalan 2 jam lalu", "dilaporkan gagal: 3 dari 5
-// suara terakhir" — lihat statusSuara);
+// hanya menjadi label ("dikonfirmasi jalan oleh pemain 2 jam yang lalu", "3 dari 5
+// pemain terakhir bilang gagal" — lihat statusSuara);
 // tak ada kode yang diarsipkan/ditambahkan karenanya di fase ini.
 //
 // Privasi: perangkat = UUID acak dari localStorage pengunjung; IP TIDAK

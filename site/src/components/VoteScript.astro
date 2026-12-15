@@ -87,7 +87,7 @@
         if (baru === -1) n[1]++;
         (hitung[g] ??= {})[c] = n;
         // Label "gagal" tetap keputusan server (butuh suara orang lain & jaringan
-        // berbeda); yang bisa langsung tampil hanya "terakhir jalan: baru saja".
+        // berbeda); yang bisa langsung tampil hanya "dikonfirmasi jalan … 1 menit yang lalu".
         const lbSebelum = label[g]?.[c];
         if (baru === 1 && label[g] && lbSebelum?.s !== "gagal") label[g]![c] = { s: "jalan", t: Date.now() };
         if (baru) saya[kunci] = baru;
