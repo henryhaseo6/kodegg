@@ -11,7 +11,8 @@
 // Hapus manual (bila ada yang lolos): Cloudflare → D1 → database → Console:
 //   DELETE FROM laporan WHERE g = 'roblox/blox-fruits' AND c = 'KODENYA';
 
-import { pastikanSkema, lapor, daftarKomunitas, gameSah, sahGame } from "../../worker/src/laporan-core.mjs";
+import { pastikanSkema, lapor, daftarKomunitas, gameSah, sahGame, rapikanKode } from "../../worker/src/laporan-core.mjs";
+import { pastikanRiwayat, catat } from "../../worker/src/riwayat-core.mjs";
 import { kodeAktif } from "../../worker/src/vote-core.mjs";
 import { hashIp, garamIp, muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
 
@@ -59,9 +60,13 @@ export async function onRequestPost({ request, env }) {
     return jawab({ ok: false, alasan: "indeks" }, 503);
   }
   await pastikanSkema(env.DB);
+  // Catatan internal — lihat functions/api/vote.js (urutan & alasannya sama).
+  const rw = await pastikanRiwayat(env.DB).then(() => true, (e) => (console.error("riwayat:", e), false));
   const ip = await hashIp(request.headers.get("cf-connecting-ip") ?? "?", garamIp(env));
   const c = typeof b?.c === "string" ? b.c.trim() : b?.c;
   const r = await lapor(env.DB, { g: b?.g, c, v: b?.v, dev: b?.d, ip }, { aktif: kodeAktif(indeks.game, indeks.kode), game: gameSah(indeks.game) });
+  // Kode dicatat persis seperti yang disimpan lapor() (sudah dirapikan).
+  if (r.status === 200 && rw) await catat(env.DB, "lapor", { g: b.g, c: rapikanKode(c), v: b.v, dev: b.d, ip }).catch((e) => console.error("riwayat:", e));
   if (r.status === 200) await caches.default.delete(kunciCache(url.origin, b.g)).catch(() => {});
   return jawab({ ok: r.status === 200, pesan: r.pesan }, r.status);
 }

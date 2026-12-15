@@ -1,0 +1,154 @@
+---
+// "Kontribusi kamu" — statistik PRIBADI di halaman Saya (Des 2026). Angkanya
+// dihitung di browser dari suara & laporan pengunjung sendiri (lihat
+// src/lib/kontribusi.mjs); tak ada yang dikirim. Indeks Cari Cepat hanya
+// dimuat bila ada yang bisa "terbukti" (suara ✕ atau laporan).
+import { CARI_V } from "../lib/cariIndeks.mjs";
+const { lang } = Astro.props;
+const id = lang === "id";
+---
+
+<div class="kt" data-kontribusi data-v={CARI_V} hidden>
+  <span class="fv-lbl">{id ? "KONTRIBUSI KAMU" : "YOUR CONTRIBUTIONS"}</span>
+  <div class="kt-tiles" data-kt-ada hidden>
+    <div><b data-kt="dicek">0</b><span>{id ? "KODE DICEK" : "CODES CHECKED"}</span></div>
+    <div><b data-kt="lapor">0</b><span>{id ? "KODE DILAPOR" : "CODES REPORTED"}</span></div>
+    <div><b data-kt="game">0</b><span>GAME</span></div>
+  </div>
+  <ul class="kt-det" data-kt-ada hidden>
+    <li data-kt-baris="dicek">
+      <span class="kt-up">✓ <b data-kt="jalan">0</b></span> {id ? "bilang jalan" : "said it works"} ·
+      <span class="kt-dn">✕ <b data-kt="gagal">0</b></span> {id ? "bilang gagal" : "said it failed"}
+    </li>
+    <li data-kt-baris="gagalTerbukti" hidden>
+      <b data-kt="gagalTerbukti">0</b>
+      {id ? "vote ✕ kamu terbukti: kodenya udah keluar dari daftar aktif" : "of your ✕ votes proved right: those codes have left the active list"}
+    </li>
+    <li data-kt-baris="laporMasuk" hidden>
+      <b data-kt="laporMasuk">0</b>
+      {id ? "kode laporanmu udah masuk daftar resmi" : "of your reported codes made it to the official list"}
+    </li>
+  </ul>
+  <p class="kt-kosong" data-kt-kosong hidden>
+    {
+      id
+        ? "Belum ada kontribusi. Tekan ✓ / ✕ di kode yang kamu coba, biar pemain lain tahu kode mana yang masih jalan."
+        : "No contributions yet. Tap ✓ / ✕ on codes you try so other players know which codes still work."
+    }
+  </p>
+  <span class="fv-note">
+    {
+      id
+        ? "Tersimpan di browser ini (ID perangkat acak, tanpa akun). Kalau nanti ada fitur akun, rencananya kontribusi dari browser ini bisa ikut dipindah, jadi jangan hapus data situs."
+        : "Saved in this browser (random device ID, no account). If accounts arrive later, the plan is to carry this browser's contributions over, so don't clear site data."
+    }
+  </span>
+</div>
+
+<style>
+  .kt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 16px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid var(--line2);
+  }
+  .kt[hidden],
+  .kt [hidden] {
+    display: none !important;
+  }
+  .kt-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .kt-tiles div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 9px 10px;
+    border: 1px solid var(--line3);
+  }
+  .kt-tiles b {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    color: #fff;
+  }
+  .kt-tiles span {
+    font-size: 9.5px;
+    letter-spacing: 0.08em;
+    color: var(--faint);
+    overflow-wrap: anywhere;
+  }
+  .kt-det {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .kt-det b {
+    color: var(--txt);
+  }
+  .kt-up,
+  .kt-up b {
+    color: var(--ok);
+  }
+  .kt-dn,
+  .kt-dn b {
+    color: var(--danger);
+  }
+  .kt .kt-kosong {
+    font-size: 13.5px;
+  }
+</style>
+
+<script>
+  import { bacaLS } from "../lib/komunitas";
+  import { petaIndeks, hitungKontribusi } from "../lib/kontribusi.mjs";
+
+  const root = document.querySelector<HTMLElement>("[data-kontribusi]");
+  if (root) init(root);
+
+  function tampil(root: HTMLElement, r: ReturnType<typeof hitungKontribusi>) {
+    const ada = r.dicek + r.lapor > 0;
+    root.querySelectorAll<HTMLElement>("[data-kt-ada]").forEach((el) => (el.hidden = !ada));
+    root.querySelector<HTMLElement>("[data-kt-kosong]")!.hidden = ada;
+    root.querySelectorAll<HTMLElement>("[data-kt]").forEach((el) => {
+      const n = r[el.dataset.kt as keyof typeof r];
+      el.textContent = typeof n === "number" ? n.toLocaleString(document.documentElement.lang || "id") : "0";
+    });
+    // Baris rincian hanya bila bermakna (≥1), supaya kartu tak penuh angka nol.
+    const baris = (k: string, show: boolean) => {
+      const el = root.querySelector<HTMLElement>(`[data-kt-baris="${k}"]`);
+      if (el) el.hidden = !show;
+    };
+    baris("dicek", r.dicek > 0);
+    baris("gagalTerbukti", (r.gagalTerbukti ?? 0) > 0);
+    baris("laporMasuk", (r.laporMasuk ?? 0) > 0);
+    root.hidden = false;
+  }
+
+  async function init(root: HTMLElement) {
+    const vote = bacaLS<Record<string, number>>("kodegg:vote", {});
+    const lapor = bacaLS<Record<string, number>>("kodegg:lapor", {});
+    const r = hitungKontribusi(vote, lapor, null);
+    tampil(root, r);
+    if (!r.gagal && !r.lapor) return; // tak ada yang bisa "terbukti" — tak perlu indeks
+    try {
+      const v = root.dataset.v;
+      const [game, kode] = await Promise.all(
+        ["cari-game", "cari-kode"].map((f) => fetch(`/${f}.json?v=${v}`).then((x) => (x.ok ? x.json() : Promise.reject()))),
+      );
+      tampil(root, hitungKontribusi(vote, lapor, petaIndeks(game, kode)));
+    } catch {
+      /* indeks gagal dimuat: angka dasar tetap tampil */
+    }
+  }
+</script>
