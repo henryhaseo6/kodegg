@@ -273,6 +273,16 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
               </button>
             )}
           </div>
+          {/* Tautan lompat ke "Dari deskripsi resmi game" (Des 2026): bagian itu ada
+              di bawah daftar kode aktif + paginasi, jadi tanpa penanda di sini
+              pengunjung tak tahu ada kode tambahan kecuali menggulir. */}
+          {g.deskripsi.length > 0 && !g.hilangSejak && (
+            <a class="gp-jump" href="#kode-deskripsi">
+              {id
+                ? `+${g.deskripsi.length} kode dari deskripsi resmi game ↓`
+                : `+${g.deskripsi.length} code${g.deskripsi.length === 1 ? "" : "s"} from the official game description ↓`}
+            </a>
+          )}
           {g.verifiedCount > 0 && (
             <p class="gp-legend"><b>VERIFIED</b> {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check)." : "= code also confirmed active by an editorial site (cross-check)."}</p>
           )}

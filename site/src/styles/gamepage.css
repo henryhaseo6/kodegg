@@ -102,6 +102,9 @@
 .gp-gone .kr { opacity: 0.6; }
 .gp-legend { margin: 0; padding: 8px 20px; font-size: 11px; color: var(--faint); border-bottom: 1px solid var(--line); }
 .gp-legend b { color: var(--ok); margin-right: 4px; }
+/* Tautan lompat ke kode dari deskripsi resmi (lihat KodeDeskripsi.astro). */
+.gp-jump { display: block; padding: 8px 20px; font-family: "Space Mono", monospace; font-size: 12px; color: #b9a7ff; text-decoration: none; border-bottom: 1px dashed rgba(139, 107, 255, 0.45); }
+.gp-jump:hover { color: var(--txt); }
 .gp-req-blk { display: flex; flex-direction: column; gap: 4px; font-weight: 400; color: var(--txt); font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; line-height: 1.5; padding: 8px 10px; }
 .gp-req-blk b { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em; color: var(--warn); }
 .gp-req-links { display: flex; flex-wrap: wrap; gap: 8px; }

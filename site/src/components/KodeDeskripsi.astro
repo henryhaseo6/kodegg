@@ -19,7 +19,7 @@ const id = lang === "id";
 
 {
   kode.length > 0 && (
-    <section class="kd" aria-labelledby="gp-desk">
+    <section class="kd" id="kode-deskripsi" aria-labelledby="gp-desk">
       <div class="kd-sh">
         <h3 id="gp-desk">
           {id ? "Dari deskripsi resmi game" : "From the official game description"}{" "}<span class="gp-n">({kode.length})</span>
@@ -50,6 +50,8 @@ const id = lang === "id";
 
 <style>
   .kd {
+    /* Ruang untuk header lengket saat dilompati dari tautan .gp-jump. */
+    scroll-margin-top: 80px;
     margin-top: 18px;
     border: 1px dashed rgba(139, 107, 255, 0.55);
     background: var(--surface);
