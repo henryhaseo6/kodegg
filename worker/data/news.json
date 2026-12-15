@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-15T03:03:43.965Z",
+  "updatedAt": "2026-12-15T04:03:07.683Z",
   "counts": {
-    "active": 82,
+    "active": 83,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Trailblaze Memoir | Before Heading to Terra Innominata",
+        "id": "Catatan Perintisan | Sebelum Menuju Terra Innominata"
+      },
+      "excerpt": {
+        "en": "\"The conductor hereby announces the navigation meeting's voting results: Everyone voted in favor!\" \"Well, as the acting Navigator, will you do the honors and mark the next destinat",
+        "id": "\"Kondektur mengumumkan hasil pemungutan suara dalam rapat navigasi: Semua orang menyetujuinya, pom!\" \"Kalau begitu, sebagai 'navigator' sementara, bersediakah kamu menandai destina"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/9b2c73df9252d4064cbae4ef1e69a884_1335580614260300441.jpg",
+      "url": "https://www.hoyolab.com/article/47798917",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-15T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact",
+        "id": "Trailer Karakter - \"Danica: Jangkar yang Berputar\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "Anything can stand in your way. Your enemies, your surroundings, even... your allies. Raise your blade and sweep them all aside.",
+        "id": "Hambatan bisa datang dari berbagai arah. Dari musuh, lingkungan, bahkan ... rekanmu sendiri. Angkatlah pedangmu dan sapu bersih semuanya."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_8243286072002795717.jpeg",
+      "url": "https://www.hoyolab.com/article/47798916",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-15T04:00:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Miliastra Bulletin | Encounter Echoes: Catalog Wish Now Available!",
+        "id": "Miliastra Bulletin | Encounter Echoes: Catalog Wish Now Available!"
+      },
+      "excerpt": {
+        "en": "Greetings, Traveler! Here's a quick update from Miliastra Bulletin. After the Version 7.3 update, \"Catalog Wish\" will be added to the \"Encounter Echoes\" Standard Ode~ Travelers can",
+        "id": "Greetings, Traveler! Here's a quick update from Miliastra Bulletin. After the Version 7.3 update, \"Catalog Wish\" will be added to the \"Encounter Echoes\" Standard Ode~ Travelers can"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/75bd3c78ea8e9ae4d92d8032045a6b1b_2840056775664668057.jpg",
+      "url": "https://www.hoyolab.com/article/47798915",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-15T04:00:04.000Z"
+    },
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -20,6 +68,22 @@
       "url": "https://www.hoyolab.com/article/47798556",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-15T03:00:04.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac",
+        "id": "Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac"
+      },
+      "excerpt": {
+        "en": "Dear Rovers, In accordance with the latest policies regarding iOS and Mac, starting from Version 4.0, the minimum operating system versions supported for Wuthering Waves on these p",
+        "id": "Dear Rovers, In accordance with the latest policies regarding iOS and Mac, starting from Version 4.0, the minimum operating system versions supported for Wuthering Waves on these p"
+      },
+      "image": null,
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5919",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-14T09:33:31.000Z"
     },
     {
       "game": "gi",
@@ -393,22 +457,6 @@
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
-        "en": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
-        "id": "Trailer Versi 4.8 \"Pengembara dari Rol Film\" | Honkai: Star Rail"
-      },
-      "excerpt": {
-        "en": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... ※ Th",
-        "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... ※ Video in"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/d1c25cc3b0923fbb2bef755fbc2984b6_6648217409001911485.png",
-      "url": "https://www.hoyolab.com/article/47758283",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T12:10:07.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
         "en": "Version 4.8 Store Update",
         "id": "Baru di Toko Versi 4.8"
       },
@@ -660,38 +708,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5878",
       "source": "Wuthering Waves",
       "publishedAt": "2026-12-08T08:16:12.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 - \"Raiment Collection\" Event Elite Cosmetics",
-        "id": "Version 7.3 - \"Raiment Collection\" Event Elite Cosmetics"
-      },
-      "excerpt": {
-        "en": "★Elite Cosmetics | Frostline Carver A sleek, streamlined racing outfit in crisp ice blue and pure white. Its lightweight, close-fitting design and professional windproof goggles gi",
-        "id": "★Elite Cosmetics | Frostline Carver A sleek, streamlined racing outfit in crisp ice blue and pure white. Its lightweight, close-fitting design and professional windproof goggles gi"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/a0287c1981e6d0563c4ce78835c370ad_8873223438428439767.jpg",
-      "url": "https://www.hoyolab.com/article/47724744",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T08:00:02.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 - Standard Ode Elite Cosmetics",
-        "id": "Version 7.3 - Standard Ode Elite Cosmetics"
-      },
-      "excerpt": {
-        "en": "★Elite Cosmetics | Orange Pop A bright, lively ensemble full of youthful energy, pairing fresh green with sunny orange-yellow tones. Light and easy to wear, it is adorned with plum",
-        "id": "★Elite Cosmetics | Orange Pop A bright, lively ensemble full of youthful energy, pairing fresh green with sunny orange-yellow tones. Light and easy to wear, it is adorned with plum"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/a06513fb8e822203253af55ebcd4cbde_5925563952931482942.jpg",
-      "url": "https://www.hoyolab.com/article/47724315",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T07:00:05.000Z"
     },
     {
       "game": "zzz",
