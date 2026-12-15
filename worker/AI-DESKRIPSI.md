@@ -43,15 +43,30 @@ Kode = teks yang pemain **ketik** ke kotak Codes atau Redeem (di menu, toko, ata
 - Jangan membetulkan salah ketik dan jangan menebak kode yang terpotong.
 - Kalau ragu sebuah teks itu kode atau bukan, masukkan ke `ragu`, bukan ke `kode`. `ragu` tidak ditampilkan di situs dan hanya dipakai untuk evaluasi.
 
+## Hadiah
+
+Kalau deskripsi menyebut hadiah sebuah kode, ambil juga hadiahnya.
+
+- Salin **persis** potongan teks yang menyebut hadiahnya. Jangan diparafrase, diterjemahkan, atau digabung dari beberapa tempat. Istilah game (Gems, Spins, Rewinds, Chat Title) dibiarkan apa adanya.
+- Ambil hanya bagian hadiahnya. Buang kata sambung dan hiasan di ujung (`for`, `to get`, `→`, `=`, `-`, emoji, tanda seru), tapi bagian tengahnya jangan diubah. Contoh:
+  - `Use code WinterUpdate26 for 67 tokens!` → hadiah `67 tokens`
+  - `BATTLEPASS10 - 1900 Coins` → hadiah `1900 Coins`
+  - `USE CODE: LuckyDuck → 2X LUCK BOOST!` → hadiah `2X LUCK BOOST`
+  - `Use "X" to get X Chat Title` → hadiah `X Chat Title`
+  - `WINTERCUP - 3 Rewinds + 1 Extra Chance` → hadiah `3 Rewinds + 1 Extra Chance`
+- Kalau hadiahnya tidak disebut, atau hanya ditulis umum untuk sekelompok kode ("codes for free rewards"), jangan isi `hadiah`.
+- Alat `simpan` membuang hadiah yang tidak ditemukan persis di teks. Kodenya tetap diterima.
+
 ## Format hasil
 
-Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasuk yang tidak berisi kode (dengan `kode: []`), supaya versinya tercatat sudah dibaca.
+Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasuk yang tidak berisi kode (dengan `kode: []`), supaya versinya tercatat sudah dibaca. Isi `kode` berupa objek `{ "kode": ..., "hadiah": ... }`. `hadiah` boleh tidak ada. String polos (`"RELEASE"`) juga diterima untuk kode tanpa hadiah.
 
 ```json
 [
-  { "game": "my-career-be-a-soccer-player", "sidik": "<salin dari antrean>", "kode": ["XMAS2026", "HOHOHO", "NEWUPDT"] },
+  { "game": "camper-van", "sidik": "<salin dari antrean>", "kode": [{ "kode": "WinterUpdate26", "hadiah": "67 tokens" }] },
+  { "game": "my-career-be-a-soccer-player", "sidik": "<salin dari antrean>", "kode": [{ "kode": "XMAS2026" }, { "kode": "HOHOHO" }, { "kode": "NEWUPDT" }] },
   { "game": "uma-racing", "sidik": "<salin dari antrean>", "kode": [] },
-  { "game": "contoh-game", "sidik": "<salin dari antrean>", "kode": ["RELEASE"], "ragu": ["ALPHA"] }
+  { "game": "contoh-game", "sidik": "<salin dari antrean>", "kode": [{ "kode": "RELEASE", "hadiah": "100 free trophies" }], "ragu": ["ALPHA"] }
 ]
 ```
 
@@ -59,3 +74,4 @@ Satu array JSON. Setiap deskripsi di antrean **wajib** punya satu entri, termasu
 
 - 2026-12-15 — versi pertama.
 - 2026-12-15 — saringan bentuk kode dihapus. Saringan itu menolak 5 kode asli dari baca awal: `$1.2M`, `YBA:NU`, `10,000LIKES`, `15,000LIKES`, dan `X`, yang dicek langsung oleh pemilik situs. Penilaian kode atau bukan sepenuhnya tugas AI. Pagar hanya memastikan kode disalin persis dari teks.
+- 2026-12-15 — kini ikut mengambil hadiah per kode (atas permintaan pemilik situs). Hadiah wajib disalin verbatim. Kode yang dulu ditulis sebagai string polos tetap sah.

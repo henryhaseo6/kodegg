@@ -1,0 +1,87 @@
+---
+// "Dari deskripsi resmi game" (Des 2026) — kode yang ditulis pengembang di
+// deskripsi resmi game di Roblox, dibaca AI, tapi BELUM tercantum di sumber
+// kode kita (aturan tampil: lib/roblox.mjs → kodeDeskripsiPerGame). Dipasang
+// tepat di bawah daftar kode aktif halaman game Roblox. Kosong → tak dirender.
+import CodeRow from "./CodeRow.astro";
+
+interface Props {
+  lang: "id" | "en";
+  /** Kartu dari loadRobloxGame(...).deskripsi */
+  kode: any[];
+  nama: string;
+  /** Halaman game di roblox.com (tempat deskripsinya). */
+  url: string | null;
+}
+const { lang, kode, nama, url } = Astro.props;
+const id = lang === "id";
+---
+
+{
+  kode.length > 0 && (
+    <section class="kd" aria-labelledby="gp-desk">
+      <div class="kd-sh">
+        <h3 id="gp-desk">
+          {id ? "Dari deskripsi resmi game" : "From the official game description"}{" "}<span class="gp-n">({kode.length})</span>
+        </h3>
+        <span class="kd-tag">{id ? "SUMBER: DESKRIPSI RESMI ROBLOX" : "SOURCE: OFFICIAL ROBLOX DESCRIPTION"}</span>
+      </div>
+      <p class="kd-note">
+        {id
+          ? `Ditulis developer di deskripsi resmi ${nama} di Roblox, tapi belum ada di sumber kode kami. Coba dulu di game: developer kadang lupa menghapus kode lama. Begitu sumber kami mencatatnya, kode pindah ke daftar aktif.`
+          : `Written by the developer in ${nama}'s official Roblox description, but not in our code sources yet. Try them in-game first: developers sometimes forget to remove old codes. Once our sources list them, they move to the active list.`}
+        {url && (
+          <>
+            {" "}
+            <a href={url} rel="noopener nofollow" target="_blank">
+              {id ? "Lihat deskripsinya di Roblox ↗" : "See the description on Roblox ↗"}
+            </a>
+          </>
+        )}
+      </p>
+      <div class="kd-rows">
+        {kode.map((c) => (
+          <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame vote rbx />
+        ))}
+      </div>
+    </section>
+  )
+}
+
+<style>
+  .kd {
+    margin-top: 18px;
+    border: 1px dashed rgba(139, 107, 255, 0.55);
+    background: var(--surface);
+    padding: 14px 16px 6px;
+  }
+  .kd-sh {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 12px;
+  }
+  .kd-sh h3 {
+    margin: 0;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 16px;
+  }
+  .kd-tag {
+    font-family: "Space Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    color: #b9a7ff;
+    border: 1px solid rgba(139, 107, 255, 0.55);
+    padding: 1px 6px;
+  }
+  .kd-note {
+    margin: 8px 0 10px;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .kd-note a {
+    color: #b9a7ff;
+    white-space: nowrap;
+  }
+</style>

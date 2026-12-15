@@ -10,6 +10,7 @@
 import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
+import { munculUtuh } from "../../../worker/src/deskripsi-kode.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -101,6 +102,42 @@ export const readRobloxArchive = memoOnFiles(ARSIP, async () => {
 const arsipPerGame = memoOnFiles(ARSIP, async () => {
   const per = Object.create(null);
   for (const c of await readRobloxArchive()) (per[c.game] ??= []).push(c);
+  return per;
+});
+
+// --- KODE DARI DESKRIPSI RESMI (Des 2026) ------------------------------------
+//
+// Kode yang ditulis pengembang di deskripsi resmi game di Roblox, dibaca AI
+// (worker/AI-DESKRIPSI.md → data/roblox-deskripsi/kode-ai.json), TAPI belum
+// ada di data kita. Tiga syarat tampil, dihitung sekali per build:
+//   1. belum ada di kode AKTIF game itu — begitu sumber mendaftarkannya, kode
+//      pindah sendiri ke daftar aktif (tak tampil dobel);
+//   2. tak ada di ARSIP — deskripsi sering basi; kode yang sumber kita sudah
+//      nyatakan mati tak boleh hidup lagi lewat jalur ini;
+//   3. masih tertulis UTUH di deskripsi TERKINI (terkini.json) — kalau
+//      pengembang menghapusnya, kode ikut hilang walau AI belum membaca ulang.
+const DESK_DIR = resolve(DATA_DIR, "roblox-deskripsi");
+const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json")];
+export const kodeDeskripsiPerGame = memoOnFiles(DESK, async () => {
+  let ai, terkini;
+  try {
+    [ai, terkini] = await Promise.all([readJson(resolve(DESK_DIR, "kode-ai.json")), readJson(resolve(DESK_DIR, "terkini.json"))]);
+  } catch {
+    return Object.create(null); // belum ada data deskripsi → fitur diam
+  }
+  const raw = await read();
+  const kunci = (g, k) => `${g}\u0000${String(k).toLowerCase()}`;
+  const dikenal = new Set((raw.active ?? []).map((c) => kunci(c.game, c.code)));
+  for (const c of await readRobloxArchive()) dikenal.add(kunci(c.game, c.code));
+  const per = Object.create(null);
+  for (const [g, h] of Object.entries(ai?.hasil ?? {})) {
+    const teks = terkini?.game?.[g]?.teks;
+    if (!teks || !raw.games?.[g]) continue;
+    for (const k of h.kode ?? []) {
+      if (dikenal.has(kunci(g, k.kode)) || !munculUtuh(teks, k.kode)) continue;
+      (per[g] ??= []).push({ code: k.kode, reward: k.hadiah ?? null, sejak: k.sejak, sebelum: !!k.sebelum });
+    }
+  }
   return per;
 });
 
@@ -414,6 +451,21 @@ export async function loadRobloxGame(slug) {
       (raw.updatedAt ? Date.parse(raw.updatedAt) : 0),
     active,
     archive,
+    // Kode dari deskripsi resmi (lihat kodeDeskripsiPerGame) — bentuknya kartu
+    // CodeRow, ditandai `dariDeskripsi`. Sumbernya halaman game di Roblox.
+    deskripsi: ((await kodeDeskripsiPerGame())[id] ?? []).map((k) => ({
+      game: id,
+      code: k.code,
+      reward: k.reward,
+      dariDeskripsi: true,
+      deskripsiSejak: k.sejak,
+      deskripsiSebelum: k.sebelum,
+      name: g.name,
+      icon: robloxIconUrl(id),
+      gameSlug: g.slug ?? id,
+      sourceUrl: g.rootPlaceId ? `https://www.roblox.com/games/${g.rootPlaceId}/` : g.placeId ? `https://www.roblox.com/games/${g.placeId}/` : null,
+      search: `${g.name ?? ""} ${k.code} ${k.reward ?? ""}`.toLowerCase(),
+    })),
     indexable: robloxIndexable({
       activeCount: active.length,
       hilang: !!g.hilangSejak,
