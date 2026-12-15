@@ -10,7 +10,21 @@
   import { bacaLS, simpanLS, perangkat } from "../lib/komunitas";
 
   type Hitung = Record<string, [number, number]>;
-  const GAGAL_MIN = 3; // sama dengan worker/src/vote-core.mjs (labelSuara)
+  // Label dari server (worker/src/vote-core.mjs → statusSuara): dinilai dari
+  // suara TERBARU, bukan total — kode yang 200× dikonfirmasi lalu mati tetap
+  // ketahuan setelah 3 pemain berturut-turut gagal.
+  type Label = { s: "gagal"; n: number; dari: number } | { s: "jalan"; t: number };
+  const GAGAL_MIN = 3; // cadangan aturan lama, hanya bila respons tak membawa `label`
+  const LANG = document.documentElement.lang || "id";
+  const rtf = new Intl.RelativeTimeFormat(LANG, { numeric: "always" });
+  /** "2 jam yang lalu" / "2 hours ago" (bahasa mengikuti halaman). */
+  const kapan = (t: number) => {
+    const mnt = Math.max(1, Math.round((Date.now() - t) / 60000));
+    if (mnt < 60) return rtf.format(-mnt, "minute");
+    const jam = Math.round(mnt / 60);
+    if (jam < 48) return rtf.format(-jam, "hour");
+    return rtf.format(-Math.round(jam / 24), "day");
+  };
 
   const kotak = Array.from(document.querySelectorAll<HTMLElement>("[data-vote-g]"));
   if (kotak.length) init();
@@ -18,6 +32,7 @@
   async function init() {
     const games = [...new Set(kotak.map((k) => k.dataset.voteG!))];
     const hitung: Record<string, Hitung> = {};
+    const label: Record<string, Record<string, Label> | null> = {};
     for (const g of games) {
       try {
         const r = await fetch(`/api/vote?g=${encodeURIComponent(g)}`);
@@ -25,6 +40,7 @@
         const j = await r.json();
         if (!j.ok) return;
         hitung[g] = j.counts ?? {};
+        label[g] = j.label ?? null; // null = respons lama (cache tepi saat deploy)
       } catch {
         return;
       }
@@ -40,7 +56,16 @@
       bDn.querySelector("[data-n]")!.textContent = String(down);
       bUp.setAttribute("aria-pressed", String(v === 1));
       bDn.setAttribute("aria-pressed", String(v === -1));
-      (k.querySelector(".kr-vote-note") as HTMLElement).hidden = !(down >= GAGAL_MIN && down > up * 2);
+      const lb: Label | null =
+        label[g] === null
+          ? down >= GAGAL_MIN && down > up * 2 ? { s: "gagal", n: down, dari: up + down } : null
+          : label[g]?.[c] ?? null;
+      const note = k.querySelector<HTMLElement>(".kr-vote-note")!;
+      note.hidden = lb?.s !== "gagal";
+      if (lb?.s === "gagal") note.textContent = note.dataset.pola!.replace("{n}", String(lb.n)).replace("{m}", String(lb.dari));
+      const when = k.querySelector<HTMLElement>(".kr-vote-when")!;
+      when.hidden = lb?.s !== "jalan";
+      if (lb?.s === "jalan") when.textContent = when.dataset.pola!.replace("{t}", kapan(lb.t));
     };
 
     for (const k of kotak) {
@@ -61,6 +86,10 @@
         if (baru === 1) n[0]++;
         if (baru === -1) n[1]++;
         (hitung[g] ??= {})[c] = n;
+        // Label "gagal" tetap keputusan server (butuh suara orang lain & jaringan
+        // berbeda); yang bisa langsung tampil hanya "terakhir jalan: baru saja".
+        const lbSebelum = label[g]?.[c];
+        if (baru === 1 && label[g] && lbSebelum?.s !== "gagal") label[g]![c] = { s: "jalan", t: Date.now() };
         if (baru) saya[kunci] = baru;
         else delete saya[kunci];
         tampil(k);
@@ -76,6 +105,10 @@
         } catch {}
         if (!ok) {
           hitung[g][c] = sebelum;
+          if (label[g]) {
+            if (lbSebelum) label[g]![c] = lbSebelum;
+            else delete label[g]![c];
+          }
           if (lama) saya[kunci] = lama;
           else delete saya[kunci];
           tampil(k);

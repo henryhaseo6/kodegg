@@ -7,7 +7,8 @@
 //
 // Sengaja TANPA teks bebas: pengunjung hanya menekan ✓ (jalan) / ✕ (gagal)
 // pada kode yang SUDAH tampil di situs — tak ada yang perlu dimoderasi. Suara
-// hanya menjadi label ("dikonfirmasi N pemain", "banyak yang bilang gagal");
+// hanya menjadi label ("terakhir jalan 2 jam lalu", "dilaporkan gagal: 3 dari 5
+// suara terakhir" — lihat statusSuara);
 // tak ada kode yang diarsipkan/ditambahkan karenanya di fase ini.
 //
 // Privasi: perangkat = UUID acak dari localStorage pengunjung; IP TIDAK
@@ -15,8 +16,21 @@
 
 export const JENDELA_MS = 7 * 864e5; // hitungan yang ditampilkan: 7 hari terakhir
 export const BATAS_PER_JAM = 40; // suara per IP-hash per jam (cukup untuk orang, tidak untuk bot)
-// "Banyak yang bilang gagal": minimal 3 suara gagal DAN gagal > 2× jalan.
-export const GAGAL_MIN = 3;
+
+// LABEL DARI SUARA TERBARU, BUKAN TOTAL (15 Des 2026). Aturan lama: "gagal"
+// bila gagal ≥3 DAN gagal > 2× jalan, dihitung atas total 7 hari. Celahnya
+// justru di kode paling ramai: kode yang dikonfirmasi 200 pemain lalu MATI
+// baru berlabel gagal setelah >400 suara gagal — atau setelah suara jalannya
+// menua keluar jendela 7 hari. Selama itu kode mati tampil paling meyakinkan.
+// Sekarang yang dinilai hanya TERAKHIR_N suara terbaru: kode mati ketahuan
+// setelah 3 pemain berturut-turut mencobanya, berapa pun sejarahnya, dan
+// kalau ternyata masih jalan (mis. salah tekan), suara jalan berikutnya
+// menggeser suara gagal keluar dari jendela — labelnya pulih sendiri.
+export const TERAKHIR_N = 5; // jendela suara terbaru per kode
+export const GAGAL_MIN = 3; // suara gagal minimal di antara TERAKHIR_N
+// …dari minimal 2 jaringan (IP-hash) berbeda: satu orang dengan beberapa
+// browser/perangkat di wifi yang sama tak bisa sendirian mencap kode mati.
+export const JARINGAN_MIN = 2;
 
 export const SKEMA = [
   `CREATE TABLE IF NOT EXISTS vote (
@@ -60,18 +74,50 @@ export async function pastikanSkema(db) {
   return skemaSiap.get(db);
 }
 
-/** Hitungan per kode untuk satu game: { KODE: [jalan, gagal] } (7 hari). */
-export async function hitung(db, g, now = Date.now()) {
+/**
+ * Ringkasan suara satu game (7 hari): hitungan per kode + label dari suara
+ * TERBARU (lihat TERAKHIR_N). Satu kueri; satu baris per perangkat per kode
+ * (suara yang diubah ikut maju ke posisi terbaru karena `at`-nya diperbarui).
+ * @returns {{ counts: Record<string,[number,number]>, label: Record<string, object> }}
+ */
+export async function ringkas(db, g, now = Date.now()) {
   const { results } = await db
-    .prepare(
-      `SELECT c, SUM(CASE WHEN v = 1 THEN 1 ELSE 0 END) AS up, SUM(CASE WHEN v = -1 THEN 1 ELSE 0 END) AS down
-         FROM vote WHERE g = ? AND at > ? GROUP BY c`,
-    )
+    .prepare(`SELECT c, v, ip, at FROM vote WHERE g = ? AND at > ? ORDER BY at DESC`)
     .bind(g, now - JENDELA_MS)
     .all();
-  const out = {};
-  for (const r of results ?? []) out[r.c] = [Number(r.up) || 0, Number(r.down) || 0];
-  return out;
+  const per = new Map();
+  for (const r of results ?? []) {
+    if (!per.has(r.c)) per.set(r.c, []);
+    per.get(r.c).push({ v: Number(r.v), ip: r.ip, at: Number(r.at) });
+  }
+  const counts = {};
+  const label = {};
+  for (const [c, list] of per) {
+    counts[c] = [list.filter((x) => x.v === 1).length, list.filter((x) => x.v === -1).length];
+    const st = statusSuara(list);
+    if (st) label[c] = st;
+  }
+  return { counts, label };
+}
+
+/** Hitungan per kode untuk satu game: { KODE: [jalan, gagal] } (7 hari). */
+export const hitung = async (db, g, now = Date.now()) => (await ringkas(db, g, now)).counts;
+
+/**
+ * Label satu kode dari daftar suaranya, TERBARU DULU ({v, ip, at}).
+ *   { s: "gagal", n, dari } — ≥GAGAL_MIN dari TERAKHIR_N suara terakhir gagal,
+ *                             dari ≥JARINGAN_MIN jaringan berbeda
+ *   { s: "jalan", t }       — kapan terakhir dikonfirmasi jalan (ms)
+ *   null                    — belum ada yang bilang jalan & belum cukup gagal
+ */
+export function statusSuara(list) {
+  const akhir = list.slice(0, TERAKHIR_N);
+  const gagal = akhir.filter((x) => x.v === -1);
+  if (gagal.length >= GAGAL_MIN && new Set(gagal.map((x) => x.ip)).size >= JARINGAN_MIN) {
+    return { s: "gagal", n: gagal.length, dari: akhir.length };
+  }
+  const jalan = list.find((x) => x.v === 1); // terbaru dulu → yang pertama = terakhir
+  return jalan ? { s: "jalan", t: jalan.at } : null;
 }
 
 /**
@@ -96,6 +142,3 @@ export async function simpan(db, { g, c, v, dev, ip }, { aktif = null, now = Dat
   }
   return { status: 200, pesan: "ok" };
 }
-
-/** Label untuk sepasang hitungan: "gagal" bila banyak yang bilang gagal. */
-export const labelSuara = ([up, down] = [0, 0]) => (down >= GAGAL_MIN && down > up * 2 ? "gagal" : up > 0 ? "jalan" : null);

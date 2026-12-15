@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { pastikanSkema, hitung, simpan, kodeAktif, labelSuara, sahGame, sahKode, sahDev, BATAS_PER_JAM, JENDELA_MS } from "../src/vote-core.mjs";
+import { pastikanSkema, hitung, ringkas, simpan, kodeAktif, statusSuara, sahGame, sahKode, sahDev, BATAS_PER_JAM, JENDELA_MS } from "../src/vote-core.mjs";
 
 function d1() {
   const db = new DatabaseSync(":memory:");
@@ -83,10 +83,68 @@ test("hitungan hanya 7 hari terakhir", async () => {
   assert.deepEqual(await hitung(db, "game/genshin-impact", NOW), { BARU: [1, 0] });
 });
 
-test("label: gagal hanya bila ≥3 gagal & gagal > 2× jalan", () => {
-  assert.equal(labelSuara([0, 0]), null);
-  assert.equal(labelSuara([5, 1]), "jalan");
-  assert.equal(labelSuara([1, 2]), "jalan"); // 2 gagal belum cukup
-  assert.equal(labelSuara([1, 3]), "gagal");
-  assert.equal(labelSuara([2, 4]), "jalan"); // 4 tidak > 2×2
+test("statusSuara: gagal = ≥3 dari 5 suara terakhir, dari ≥2 jaringan; selain itu kapan terakhir jalan", () => {
+  const s = (...vs) => vs.map(([v, ip, at]) => ({ v, ip, at })); // TERBARU DULU
+  assert.equal(statusSuara([]), null);
+  assert.equal(statusSuara(s([-1, "a", 9], [-1, "b", 8])), null); // 2 gagal belum cukup
+  assert.deepEqual(statusSuara(s([-1, "a", 9], [-1, "b", 8], [-1, "c", 7])), { s: "gagal", n: 3, dari: 3 });
+  // satu jaringan (satu orang, beberapa browser) tak cukup sendirian
+  assert.deepEqual(statusSuara(s([-1, "a", 9], [-1, "a", 8], [-1, "a", 7], [1, "x", 6])), { s: "jalan", t: 6 });
+  assert.deepEqual(statusSuara(s([-1, "a", 9], [-1, "a", 8], [-1, "b", 7], [1, "x", 6])), { s: "gagal", n: 3, dari: 4 });
+  // gagal yang sudah tergeser keluar 5 suara terakhir tak dihitung
+  assert.deepEqual(statusSuara(s([1, "p", 9], [1, "q", 8], [1, "r", 7], [-1, "a", 6], [-1, "b", 5], [-1, "c", 4])), { s: "jalan", t: 9 });
+});
+
+// Simulasi yang diminta (15 Des 2026): 7 hari, tiap hari 30 pemain bilang
+// jalan, lalu di hari ke-7 kodenya mati dan pemain berikutnya bilang gagal.
+// Aturan lama (total 7 hari: gagal ≥3 DAN > 2× jalan) baru bereaksi setelah
+// >420 suara gagal; aturan baru setelah 3 suara gagal berturut-turut.
+test("simulasi: 7 hari × 30 suara jalan, lalu kode mati di hari ke-7", async () => {
+  const db = d1();
+  await pastikanSkema(db);
+  const g = "roblox/blox-fruits";
+  const AWAL = NOW - 7 * 864e5 + 3600e3; // masih di dalam jendela 7 hari
+  let n = 0;
+  for (let hari = 0; hari < 7; hari++) {
+    for (let i = 0; i < 30; i++) {
+      n++;
+      const at = AWAL + hari * 864e5 + i * 1800e3; // tersebar sepanjang hari
+      await simpan(db, { g, c: "KODE", v: 1, dev: DEV(n), ip: `ip${n}` }, { now: at });
+    }
+  }
+  const lihat = async (t) => (await ringkas(db, g, t));
+  const tMati = AWAL + 6 * 864e5 + 15 * 3600e3; // hari ke-7 sore: kode mati
+  let r = await lihat(tMati);
+  assert.deepEqual(r.counts.KODE, [210, 0]);
+  assert.equal(r.label.KODE.s, "jalan");
+
+  // gagal #1 dan #2: belum cukup — bisa saja salah tekan / sudah pernah redeem
+  await simpan(db, { g, c: "KODE", v: -1, dev: DEV(901), ip: "rumahA" }, { now: tMati + 60e3 });
+  await simpan(db, { g, c: "KODE", v: -1, dev: DEV(902), ip: "rumahB" }, { now: tMati + 120e3 });
+  r = await lihat(tMati + 130e3);
+  assert.equal(r.label.KODE.s, "jalan");
+
+  // gagal #3 (jaringan ketiga) → langsung berlabel gagal, walau 210 bilang jalan
+  await simpan(db, { g, c: "KODE", v: -1, dev: DEV(903), ip: "rumahC" }, { now: tMati + 180e3 });
+  r = await lihat(tMati + 190e3);
+  assert.deepEqual(r.counts.KODE, [210, 3]);
+  assert.deepEqual(r.label.KODE, { s: "gagal", n: 3, dari: 5 });
+
+  // ternyata masih jalan (mis. gangguan server game sebentar): 3 pemain
+  // berikutnya bilang jalan → gagal tergeser keluar 5 suara terakhir, pulih
+  for (const [k, t] of [[904, 240e3], [905, 300e3], [906, 360e3]]) {
+    await simpan(db, { g, c: "KODE", v: 1, dev: DEV(k), ip: `ip${k}` }, { now: tMati + t });
+  }
+  r = await lihat(tMati + 370e3);
+  assert.deepEqual(r.label.KODE, { s: "jalan", t: tMati + 360e3 });
+});
+
+test("simulasi: 3 'gagal' dari satu jaringan saja tak mencap kode mati", async () => {
+  const db = d1();
+  await pastikanSkema(db);
+  const g = "roblox/blox-fruits";
+  for (let i = 1; i <= 30; i++) await simpan(db, { g, c: "KODE", v: 1, dev: DEV(i), ip: `ip${i}` }, { now: NOW - i * 3600e3 });
+  for (let i = 1; i <= 3; i++) await simpan(db, { g, c: "KODE", v: -1, dev: DEV(100 + i), ip: "wifi-sama" }, { now: NOW + i * 1000 });
+  const r = await ringkas(db, g, NOW + 5000);
+  assert.equal(r.label.KODE.s, "jalan");
 });
