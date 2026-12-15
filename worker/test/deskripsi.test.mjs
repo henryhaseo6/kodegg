@@ -124,6 +124,27 @@ test("terapkanHasil: kode berbentuk tak biasa diterima asal persis ada di teks (
   assert.equal(r.temuan.length, 6, "semua kode baru masuk laporan temuan");
 });
 
+test("terapkanHasil: hadiah verbatim disimpan, hadiah karangan dibuang (kodenya tetap)", () => {
+  const terkini = {
+    a: { teks: 'Use "X" to get X Chat Title\nWINTERCUP - 3 Rewinds +\n1 Extra Chance\nUse code "RELEASE" for 100 free trophies!', sidik: "s", sejak: T2 },
+  };
+  const r = terapkanHasil({
+    masukan: [{ game: "a", sidik: "s", kode: [
+      { kode: "X", hadiah: "X Chat Title" },
+      { kode: "WINTERCUP", hadiah: "3 Rewinds + 1 Extra Chance" },
+      { kode: "RELEASE", hadiah: "100 trofi gratis" },
+    ] }],
+    terkini,
+    now: T2,
+  });
+  const k = Object.fromEntries(r.kodeAi.hasil.a.kode.map((x) => [x.kode, x]));
+  assert.equal(k.X.hadiah, "X Chat Title");
+  assert.equal(k.WINTERCUP.hadiah, "3 Rewinds + 1 Extra Chance", "baris baru di teks disamakan dengan spasi");
+  assert.equal(k.RELEASE.hadiah, undefined, "terjemahan bukan verbatim → dibuang");
+  assert.equal(r.diterima, 3);
+  assert.equal(r.ditolak.filter((t) => t.jenis === "hadiah").length, 1);
+});
+
 test("terapkanHasil: temuan hanya kode yang belum ada di baca sebelumnya", () => {
   const terkini = { a: { teks: "CODES: LAMA, BARU", sidik: "s2", sejak: T2 } };
   const kodeAi = { hasil: { a: { sidik: "s1", kode: [{ kode: "LAMA", sejak: T1 }] } } };

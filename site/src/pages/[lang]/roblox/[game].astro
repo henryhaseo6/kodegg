@@ -10,6 +10,7 @@ import Breadcrumb from "../../../components/Breadcrumb.astro";
 import CodeRow from "../../../components/CodeRow.astro";
 import VoteScript from "../../../components/VoteScript.astro";
 import LaporKode from "../../../components/LaporKode.astro";
+import KodeDeskripsi from "../../../components/KodeDeskripsi.astro";
 import GamePageScript from "../../../components/GamePageScript.astro";
 import "../../../styles/gamepage.css";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -291,6 +292,9 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             <p class="gp-empty">{id ? "Belum ada kode aktif saat ini. Cek arsip di bawah." : "No active codes right now. Check the archive below."}</p>
           )}
           <nav data-code-pager class="kp-pager" aria-label="Pagination"></nav>
+          {!g.hilangSejak && (
+            <KodeDeskripsi lang={lang} kode={g.deskripsi} nama={g.name} url={g.deskripsi[0]?.sourceUrl ?? null} />
+          )}
           <a class="gp-more" href={robloxHome(lang)}>{id ? "semua game Roblox →" : "all Roblox games →"}</a>
           {!g.hilangSejak && <LaporKode lang={lang} g={`roblox/${slug}`} rbx />}
         </section>

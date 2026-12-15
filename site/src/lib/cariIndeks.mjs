@@ -8,7 +8,7 @@
 
 import { loadCatalog } from "./catalog.mjs";
 import { loadCodes } from "./codes.mjs";
-import { loadRobloxCatalog, readRobloxActive } from "./roblox.mjs";
+import { loadRobloxCatalog, readRobloxActive, kodeDeskripsiPerGame } from "./roblox.mjs";
 import { aliasGame } from "./cari.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 
@@ -53,6 +53,10 @@ async function bangun() {
   };
   for (const c of codes.active) tambah(c.code, `m:${c.game}`, 1);
   for (const c of rbxActive) tambah(c.code, `r:${c.game}`, 1);
+  // Kode dari deskripsi resmi ikut sebagai kode aktif: bisa dicari dengan
+  // "tempel kode", dan suara ✓/✕-nya diterima /api/vote (yang hanya menerima
+  // kode yang ada di indeks ini).
+  for (const [g, arr] of Object.entries(await kodeDeskripsiPerGame())) for (const k of arr) tambah(k.code, `r:${g}`, 1);
   for (const c of codes.archive) tambah(c.code, `m:${c.game}`, 0);
 
   return { v: CARI_V, game, kode };

@@ -41,6 +41,13 @@ export function munculUtuh(teks, kode) {
   return false;
 }
 
+/** Teks hadiah ada di deskripsi apa adanya (spasi/baris baru disamakan). */
+export function adaVerbatim(teks, potongan) {
+  const rapi = (s) => String(s ?? "").replace(/\s+/g, " ").trim();
+  const p = rapi(potongan);
+  return p.length > 0 && rapi(teks).includes(p);
+}
+
 /**
  * Game yang versi deskripsinya belum dibaca AI. Yang paling baru berubah
  * didahulukan, supaya kalau satu putaran dibatasi, kode tersegar tak menunggu.
@@ -111,13 +118,24 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
     // Versi yang dibaca harus versi TERKINI. Kalau deskripsinya keburu berubah,
     // hasil ini basi — dilewati, dan versi barunya tetap di antrean.
     if (m.sidik !== v.sidik) { dilewati.push({ game: g, alasan: "deskripsi sudah berubah sejak dibaca" }); continue; }
+    // Entri kode boleh string ("XMAS2026") atau objek {kode, hadiah}. Hadiah
+    // juga wajib VERBATIM dari teks (aturan CLAUDE.md: data spesifik tak
+    // diparafrase/diterjemahkan). Hadiah yang tak ditemukan di teks dibuang —
+    // kodenya tetap diterima.
+    const hadiahDari = new Map();
     const saring = (arr, jenis) => {
       const out = [];
       for (const k0 of Array.isArray(arr) ? arr : []) {
-        const k = typeof k0 === "string" ? k0.trim() : "";
-        if (!k || !BENTUK_KODE.test(k)) { ditolak.push({ game: g, kode: k0, jenis, alasan: "bentuk" }); continue; }
+        const obj = k0 && typeof k0 === "object" ? k0 : null;
+        const k = typeof (obj ? obj.kode : k0) === "string" ? (obj ? obj.kode : k0).trim() : "";
+        if (!k || !BENTUK_KODE.test(k)) { ditolak.push({ game: g, kode: obj ? obj.kode : k0, jenis, alasan: "bentuk" }); continue; }
         if (!munculUtuh(v.teks, k)) { ditolak.push({ game: g, kode: k, jenis, alasan: "tak muncul persis di deskripsi" }); continue; }
         if (!out.includes(k)) out.push(k);
+        const h = typeof obj?.hadiah === "string" ? obj.hadiah.trim() : "";
+        if (jenis === "kode" && h) {
+          if (h.length <= 160 && adaVerbatim(v.teks, h)) hadiahDari.set(k, h);
+          else ditolak.push({ game: g, kode: k, jenis: "hadiah", alasan: `hadiah tak muncul persis di deskripsi: ${JSON.stringify(h).slice(0, 80)}` });
+        }
       }
       return out;
     };
@@ -130,7 +148,11 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
     hasil[g] = {
       sidik: v.sidik,
       versi: v.sejak,
-      kode: kode.map((k) => ({ kode: k, ...sejakKode({ kode: k, lama, probeGame: probe?.[g], probeMulai: probe?._mulai, versiSejak: v.sejak }) })),
+      kode: kode.map((k) => ({
+        kode: k,
+        ...sejakKode({ kode: k, lama, probeGame: probe?.[g], probeMulai: probe?._mulai, versiSejak: v.sejak }),
+        ...(hadiahDari.has(k) ? { hadiah: hadiahDari.get(k) } : {}),
+      })),
       ...(ragu.length ? { ragu } : {}),
       dicek: now,
       oleh,
