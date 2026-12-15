@@ -1,82 +1,10 @@
 {
-  "updatedAt": "2026-12-15T15:03:03.506Z",
+  "updatedAt": "2026-12-15T16:02:39.277Z",
   "counts": {
-    "active": 54,
+    "active": 52,
     "archived": 200
   },
   "events": [
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "The Version 7.2 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards!",
-        "id": "Event Kontes Kolom Bakat Versi 7.2 dimulai! Bagikan wawasanmu dan menangkan hadiah!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Hello, Traveler! Version 7.2 is now live! Share your stage insights for a chance to win Primogems and Arcane Keystones! Event Duration November 4, 2026 — December 15, 2026 23:59 (UTC+8) Results: The list of winners will be updated in this e",
-        "id": "Halo, Traveler! Versi 7.2 sudah hadir! Ayo bagikan pendapatmu tentang stage-nya untuk mendapatkan Primogem dan Arcane Keystone~ [Waktu Event] 4 November 2026 - 15 Desember 2026 23:59 (UTC+8) Pengumuman Pemenang: Daftar pemenang akan diperba"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/04/f353e17ef6de39216c47d4498fb6e7ab_629119521086352682.png",
-      "startsAt": "2026-11-04T09:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:00.000Z",
-      "postedAt": "2026-11-04T09:00:07.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47313870"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "The new limited-time web event \"Long Night\" is now available",
-        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
-        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
-      "startsAt": "2026-12-04T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-12-04T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47654973"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ Bonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Luna ",
-        "id": "Olah! Apa kabar, Traveler? Event Berbagi HoYoverse Top-Up Center Versi 7.2 hadir dengan hadiah tambahan! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/48ecd577401ef62370fc54ff5e32e147_625809123837115234.jpg",
-      "startsAt": "2026-11-24T04:00:00.000Z",
-      "endsAt": "2026-12-15T15:59:59.000Z",
-      "postedAt": "2026-11-24T04:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47546927"
-    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -448,6 +376,30 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 3.3 Twitch Drops Event Now Live",
+        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
+        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2026-12-23T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628510"
     },
     {
       "game": "zzz",
@@ -1426,6 +1378,81 @@
     }
   ],
   "archive": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The new limited-time web event \"Long Night\" is now available",
+        "id": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 4, 2026 – December 15, 2026 23:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.* 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or ",
+        "id": ">> Ikuti Event << 〓 Waktu Event 〓 4 Desember 2026 - 15 Desember 2026 23:59 (UTC+8) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya. 〓 Syarat Partisipasi 〓"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
+      "startsAt": "2026-12-04T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-12-04T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47654973",
+      "archivedAt": "2026-12-15T16:02:39.277Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.2 untuk Memenangkan Primogem — Tahap 2"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ Bonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Luna ",
+        "id": "Olah! Apa kabar, Traveler? Event Berbagi HoYoverse Top-Up Center Versi 7.2 hadir dengan hadiah tambahan! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/48ecd577401ef62370fc54ff5e32e147_625809123837115234.jpg",
+      "startsAt": "2026-11-24T04:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:59.000Z",
+      "postedAt": "2026-11-24T04:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47546927",
+      "archivedAt": "2026-12-15T16:02:39.277Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The Version 7.2 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards!",
+        "id": "Event Kontes Kolom Bakat Versi 7.2 dimulai! Bagikan wawasanmu dan menangkan hadiah!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Hello, Traveler! Version 7.2 is now live! Share your stage insights for a chance to win Primogems and Arcane Keystones! Event Duration November 4, 2026 — December 15, 2026 23:59 (UTC+8) Results: The list of winners will be updated in this e",
+        "id": "Halo, Traveler! Versi 7.2 sudah hadir! Ayo bagikan pendapatmu tentang stage-nya untuk mendapatkan Primogem dan Arcane Keystone~ [Waktu Event] 4 November 2026 - 15 Desember 2026 23:59 (UTC+8) Pengumuman Pemenang: Daftar pemenang akan diperba"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/04/f353e17ef6de39216c47d4498fb6e7ab_629119521086352682.png",
+      "startsAt": "2026-11-04T09:00:00.000Z",
+      "endsAt": "2026-12-15T15:59:00.000Z",
+      "postedAt": "2026-11-04T09:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47313870",
+      "archivedAt": "2026-12-15T16:02:39.277Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -6569,84 +6596,6 @@
       "source": "HoYoverse",
       "url": "https://zenless.hoyoverse.com/en/news",
       "archivedAt": "2026-07-28T15:01:33.549Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "\"Have a Smashing Summer With Miliastra Wonderland!\" New Limited-Time Web Event Now Available!",
-        "id": "Event Web \"Musim Panas Spektakuler di Miliastra Wonderland\" Hadir untuk Waktu Terbatas!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": ">> Press to Take Part in Event << 〓Event Duration〓 July 15, 2026 – July 28, 2026 03:59:59 (Server Time) *Rewards cannot be claimed after the event ends. Please claim them in time. 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or",
-        "id": ">> Ikuti Event << 〓 Waktu Event 〓 15 Juli 2026 - 28 Juli 2026 03:59:59 (Waktu Server) * Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya~ 〓 Syarat Partisipasi 〓"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/14/0/c1f95f942be4c7a23085e5f962abe746_7360957270610618055.jpeg",
-      "startsAt": "2026-07-15T09:00:00.000Z",
-      "endsAt": "2026-07-27T19:59:59.000Z",
-      "postedAt": "2026-07-15T09:00:09.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/45858067",
-      "archivedAt": "2026-07-27T20:01:16.303Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "\"'En-Nah' Into Your Lap\" Event Details",
-        "id": "\"Ehn-Nah\" Jatuh dari Langit\" | Penjelasan Event"
-      },
-      "subtitle": {
-        "en": "\"'En-Nah' Into Your Lap\" Event Details",
-        "id": "\"'Ehn-Nah' Jatuh dari Langit\" | Penjelasan Event"
-      },
-      "desc": {
-        "en": "Event Duration 2026/07/08 10:00 (server time) – 2026/07/28 03:59 (server time) Requirements Reach Inter-Knot Lv. 5 , and unlock the Event feature in the Main Story Prologue \"The Hare and the Proxy\" Event Details During the \"'En-Nah' Into Your Lap\" event, players can log in for a total of 7 days to obtain Boopon ×10 !",
-        "id": "[Waktu Event] 2026/07/08 10:00 (waktu server) - 2026/07/28 3:59 (waktu server) [Syarat Partisipasi] Capai Inter-Knot Lv. 5 dan selesaikan Prolog Cerita Utama \"Kelinci dan Proxy\", serta buka fitur Event [Penjelasan Event] Selama event \"Ehn-Nah\" Jatuh dari Langit berlangsung, login total 7 hari untuk mendapatkan Boopon ×10 !"
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/03/b40c2c0f4ade541034ef841af5ddbfde_9107498888279022227_transformed.jpg",
-      "startsAt": "2026-07-06T03:00:00.000Z",
-      "endsAt": "2026-07-27T12:59:59.000Z",
-      "postedAt": "2026-07-06T03:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news",
-      "archivedAt": "2026-07-27T13:43:50.497Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "\"Final Long-Range Sightlines\" Event: Shooting Strategy Challenge",
-        "id": "Event \"Garis Bidik Jarak Jauh yang Terakhir\": Tantangan Strategi Menembak"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 2026/07/17 10:00 – 2026/07/27 03:59 〓Eligibility〓 Adventure Rank 20 or above and complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Song of the Welkin Moon -",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 2026/07/17 10:00 - 2026/07/27 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest Archon Senandung Bu"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/14/db4a7ce2ccd4aa7fc565635c154f4d91_5457672499933266561.jpg",
-      "startsAt": "2026-07-17T02:00:00.000Z",
-      "endsAt": "2026-07-26T19:59:00.000Z",
-      "postedAt": "2026-07-15T04:00:05.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/45854224",
-      "archivedAt": "2026-07-26T20:02:32.711Z"
     }
   ]
 }
