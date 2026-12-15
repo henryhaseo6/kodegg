@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-15T08:03:43.294Z",
+  "updatedAt": "2026-12-15T09:03:18.668Z",
   "counts": {
     "active": 83,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Contest Season\" Season Opening Announcement",
+        "id": "Pengumuman Dimulainya \"Musim Kontes\""
+      },
+      "excerpt": {
+        "en": "〓Season Duration〓 Preparation Phase: After the Version 7.3 update – 2026/12/17 09:59 Play Phase: 2026/12/17 10:00 – 2027/01/26 03:59 Showcase Phase: 2027/01/26 04:00 – End of Versi",
+        "id": "〓 Waktu Musim 〓 Periode Persiapan: Setelah update Versi 7.3 - 2026/12/17 09:59 Periode Bermain: 2026/12/17 10:00 - 2027/01/26 03:59 Periode Penampilan: 2027/01/26 04:00 - Akhir Ver"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/ab189dab91079c9f3027170b88cd13b7_2066063736514837066.jpg",
+      "url": "https://www.hoyolab.com/article/47800870",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-15T09:00:04.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -580,22 +596,6 @@
       "url": "https://www.hoyolab.com/article/47755170",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T06:21:36.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "What Could Possibly Fluster the Ever-Composed Head Maid Danica...?",
-        "id": "Apa Yang Bisa Membuat Kepala Pelayan Danica Gelisah ...?"
-      },
-      "excerpt": {
-        "en": "For Danica, Head Maid of the Zapolyarny Palace, perfection has always been the standard. No matter who's on the guest list or what complications arise, she sees to everything with ",
-        "id": "Sebagai Kepala Pelayan di Zapolyarny Palace, Danica selalu menganggap kesempurnaan sebagai standar pekerjaannya. Tidak peduli siapa tamu yang harus dijamu, tidak peduli situasi ser"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/1eb81dbce1edfb4fc8c20e27fa0b0c96_7001852358288199534.jpeg",
-      "url": "https://www.hoyolab.com/article/47754103",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T04:10:05.000Z"
     },
     {
       "game": "tot",
