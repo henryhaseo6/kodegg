@@ -1,20 +1,36 @@
 {
-  "updatedAt": "2026-12-15T06:02:47.706Z",
+  "updatedAt": "2026-12-15T07:03:17.065Z",
   "counts": {
     "active": 83,
     "archived": 200
   },
   "articles": [
     {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Wonderland Treasures: A Game of Formation and Finesse\" – New Manekin Cosmetics Now Available",
+        "id": "Kostum Manekin \"Harta Karun Wonderland: Adu Formasi Cerdik\" Baru"
+      },
+      "excerpt": {
+        "en": "During the event, Travelers can obtain desired Manekin Cosmetics via the \"A Game of Formation and Finesse\" Event Ode, A Contest of Wits, or the Miliastra Shop! Play Popular Miliast",
+        "id": "Selama event berlangsung, Traveler bisa mendapatkan Kostum Manekin melalui Event Pengharapan \"Adu Formasi Cerdik\", \"Perjalanan Adu Kecerdasan\", atau Toko Miliastra! Mainkan Stage M"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/6277d2909db5502282f97901a2fcba95_9063355892264638347.jpg",
+      "url": "https://www.hoyolab.com/article/47800063",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-15T07:00:05.000Z"
+    },
+    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
-        "en": "Trailblaze Memoir | Before Heading to Terra Innominata",
-        "id": "Catatan Perintisan | Sebelum Menuju Terra Innominata"
+        "en": "\"They'll find me, and this... behind me.\"",
+        "id": "\"Mereka akan menemukan aku, dan ... di belakangku ini.\""
       },
       "excerpt": {
-        "en": "\"The conductor hereby announces the navigation meeting's voting results: Everyone voted in favor!\" \"Well, as the acting Navigator, will you do the honors and mark the next destinat",
-        "id": "\"Kondektur mengumumkan hasil pemungutan suara dalam rapat navigasi: Semua orang menyetujuinya, pom!\" \"Kalau begitu, sebagai 'navigator' sementara, bersediakah kamu menandai destina"
+        "en": "Let the Finality lend you THEIR vision for half a minute...",
+        "id": "Biar \"Finality\" meminjamkan pandangan-\"Nya\" kepadamu selama setengah menit ...."
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/9b2c73df9252d4064cbae4ef1e69a884_1335580614260300441.jpg",
       "url": "https://www.hoyolab.com/article/47798917",
@@ -676,22 +692,6 @@
       "url": "https://www.hoyolab.com/article/47733529",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-09T03:00:03.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 \"The World She Loves\" New Artifact Overview",
-        "id": "Penjelasan Artefak Baru Versi 7.3 \"Dunia yang Ia Cintai\""
-      },
-      "excerpt": {
-        "en": "Hello, Traveler~! Today, Paimon wants to introduce you to the brand-new artifact sets that will be appearing in Version 7.3! Come on, let's take a look~",
-        "id": "Halo Traveler semua~ Hari ini Paimon mau kenalkan set Artefak baru yang akan hadir di Versi 7.3. Ayo kita lihat bersama~"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/89f1fc6aa5b4af9b2390e34f3564408c_4566127484943687701.jpg",
-      "url": "https://www.hoyolab.com/article/47725768",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-08T10:00:03.000Z"
     },
     {
       "game": "wuwa",
