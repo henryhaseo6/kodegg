@@ -30,6 +30,7 @@ import { deteksiMiss, auditBadgeBaru } from "./src/miss-detector.mjs";
 import { vonisMati, vonisHidup } from "./src/uji-vonis.mjs";
 import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi } from "./src/seksi-sumber.mjs";
 import { catatDeskripsi, laporanDeskripsi } from "./src/desc-probe.mjs";
+import { simpanDeskripsi } from "./src/deskripsi-db.mjs";
 import { rekamProbe, ringkasProbe } from "./src/lastmod-probe.mjs";
 import { fetchRoCodesIndex, genreDariRoblox } from "./src/roblox-discover.mjs";
 import { crossCheckActive } from "./src/sources/roblox-crosscheck.mjs";
@@ -1748,6 +1749,26 @@ async function main() {
       }
       laporanDeskripsi(memoBaru, (gid) => punyaSemua.get(gid) ?? new Map());
     } catch (e) { console.log(`[desc-probe] dilewati: ${e.message}`); }
+  }
+
+  // ── DATABASE DESKRIPSI (bahan baca AI; tak menyentuh situs) ──────────────
+  // Semua deskripsi yang berhasil diambil run ini dibandingkan dengan versi
+  // terakhir; hanya yang berubah yang dicatat (terkini.json + riwayat bulanan).
+  // AI membaca antrean versi yang belum dibaca — lihat src/deskripsi-db.mjs,
+  // src/deskripsi-kode.mjs & AI-DESKRIPSI.md. Bot TAK PERNAH menulis
+  // kode-ai.json (berkas jadwal AI), jadi push keduanya tak bentrok.
+  if (process.env.DESKRIPSI_DB_OFF !== "1") {
+    try {
+      const sekarang = new Map();
+      for (const [gid, g] of Object.entries(mergedGames)) {
+        const pd = g.universeId ? players[g.universeId] : null;
+        if (pd && typeof pd.description === "string") sekarang.set(gid, pd.description);
+      }
+      const r = await simpanDeskripsi(dirname(OUT), sekarang, now);
+      if (r.awal) console.log(`[deskripsi-db] POTRET PERTAMA: ${r.total} deskripsi game dicatat sebagai database`);
+      else console.log(`[deskripsi-db] ${sekarang.size} deskripsi dibaca · ${r.berubah} berubah · ${r.baru} game baru · total ${r.total}`);
+      for (const v of r.awal ? [] : r.versiBaru.slice(0, 8)) console.log(`  ✎ ${v.game}${v.sidikLama ? "" : " (baru)"}`);
+    } catch (e) { console.log(`[deskripsi-db] dilewati: ${e.message}`); }
   }
 
   // ── AUDIT NAMA (lapis kedua, khusus game TANPA placeId) ───────────────────

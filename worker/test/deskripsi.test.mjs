@@ -1,0 +1,116 @@
+// Database deskripsi Roblox (src/deskripsi-db.mjs) + antrean & pagar hasil AI
+// (src/deskripsi-kode.mjs).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { catatVersi, sidik, susunTerkini, simpanDeskripsi, bacaTerkini } from "../src/deskripsi-db.mjs";
+import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi } from "../src/deskripsi-kode.mjs";
+
+const T1 = "2026-12-15T10:00:00.000Z";
+const T2 = "2026-12-15T11:00:00.000Z";
+
+test("catatVersi: potret pertama mencatat semua game sebagai versi baru", () => {
+  const r = catatVersi({ sekarang: new Map([["a", "halo"], ["b", ""]]), terkini: {}, now: T1 });
+  assert.equal(r.versiBaru.length, 2);
+  assert.deepEqual(r.terkini.a, { teks: "halo", sidik: sidik("halo"), sejak: T1 });
+  assert.equal(r.versiBaru[0].sidikLama, null);
+});
+
+test("catatVersi: yang tak berubah tak dicatat ulang, yang berubah dapat versi baru", () => {
+  const awal = catatVersi({ sekarang: new Map([["a", "halo"], ["b", "x"]]), terkini: {}, now: T1 }).terkini;
+  const r = catatVersi({ sekarang: new Map([["a", "halo"], ["b", "CODES: XMAS2026"]]), terkini: awal, now: T2 });
+  assert.equal(r.versiBaru.length, 1);
+  assert.equal(r.versiBaru[0].game, "b");
+  assert.equal(r.versiBaru[0].sidikLama, sidik("x"));
+  assert.equal(r.terkini.a.sejak, T1, "versi lama tetap dengan waktunya sendiri");
+  assert.equal(r.terkini.b.sejak, T2);
+});
+
+test("catatVersi: game yang tak terambil run ini dibiarkan, bukan dianggap kosong", () => {
+  const awal = catatVersi({ sekarang: new Map([["a", "halo"]]), terkini: {}, now: T1 }).terkini;
+  const r = catatVersi({ sekarang: new Map(), terkini: awal, now: T2 });
+  assert.equal(r.versiBaru.length, 0);
+  assert.equal(r.terkini.a.teks, "halo");
+});
+
+test("simpanDeskripsi: tulis terkini.json + riwayat bulanan, diam kalau tak ada perubahan", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "kg-desk-"));
+  const r1 = await simpanDeskripsi(dir, new Map([["a", "satu"], ["b", "dua"]]), T1);
+  assert.deepEqual([r1.awal, r1.baru, r1.berubah], [true, 2, 0]);
+  const r2 = await simpanDeskripsi(dir, new Map([["a", "satu"], ["b", "dua!"]]), T2);
+  assert.deepEqual([r2.awal, r2.baru, r2.berubah], [false, 0, 1]);
+  const r3 = await simpanDeskripsi(dir, new Map([["a", "satu"]]), "2026-12-15T12:00:00.000Z");
+  assert.equal(r3.versiBaru.length, 0);
+  const t = await bacaTerkini(dir);
+  assert.equal(t.b.teks, "dua!");
+  const riw = readFileSync(join(dir, "roblox-deskripsi", "riwayat-2026-12.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l));
+  assert.equal(riw.length, 3);
+  assert.deepEqual(readdirSync(join(dir, "roblox-deskripsi")).sort(), ["riwayat-2026-12.jsonl", "terkini.json"]);
+  // satu game per baris
+  assert.equal(susunTerkini(t).split("\n").length, 5);
+});
+
+test("munculUtuh: persis & dengan batas kata", () => {
+  const teks = 'Use code "ITGIRL" for 250 diamonds! NEW CODE: !50KLIKESFINALLY · WinterUpdate26';
+  assert.equal(munculUtuh(teks, "ITGIRL"), true);
+  assert.equal(munculUtuh(teks, "GIRL"), false, "potongan kata lain bukan kode");
+  assert.equal(munculUtuh(teks, "itgirl"), false, "huruf besar/kecil harus sama");
+  assert.equal(munculUtuh(teks, "!50KLIKESFINALLY"), true);
+  assert.equal(munculUtuh(teks, "50KLIKESFINALLY"), true);
+  assert.equal(munculUtuh(teks, "WinterUpdate2"), false);
+});
+
+test("antrean: hanya versi yang belum dibaca, terbaru dulu; bagian membagi rata", () => {
+  const terkini = {
+    a: { teks: "x", sidik: "s1", sejak: T1 },
+    b: { teks: "y", sidik: "s2", sejak: T2 },
+    c: { teks: "z", sidik: "s3", sejak: T1 },
+  };
+  const q = antrean(terkini, { hasil: { c: { sidik: "s3" }, a: { sidik: "lama" } } });
+  assert.deepEqual(q.map((x) => x.game), ["b", "a"]);
+  assert.deepEqual(bagian([1, 2, 3, 4, 5], 2, 2), [4, 5]);
+  assert.deepEqual(bagian([1, 2, 3], 1, 1), [1, 2, 3]);
+});
+
+test("terapkanHasil: tolak kode karangan, lewati versi basi, catat yang kosong", () => {
+  const terkini = {
+    a: { teks: '🎟️ CODES: XMAS2026, HOHOHO ⏎ NEW CODE AT 10K LIKES', sidik: "s1", sejak: T2 },
+    b: { teks: "Like the game!", sidik: "s2", sejak: T2 },
+    c: { teks: "CODES: OLD", sidik: "baru", sejak: T2 },
+  };
+  const r = terapkanHasil({
+    masukan: [
+      // Pagar tak menilai MAKNA (itu tugas AI — "10K" di sini target like):
+      // ia hanya memastikan tiap kode ada persis di teks.
+      { game: "a", sidik: "s1", kode: ["XMAS2026", "HOHOHO", "Xmas2026", "NEWUPDT"], ragu: ["10K", "XMAS2026"] },
+      { game: "b", sidik: "s2", kode: [] },
+      { game: "c", sidik: "lama", kode: ["OLD"] },
+      { game: "zz", sidik: "x", kode: ["A"] },
+    ],
+    terkini,
+    now: T2,
+    oleh: "uji",
+  });
+  assert.deepEqual(r.kodeAi.hasil.a.kode.map((x) => x.kode), ["XMAS2026", "HOHOHO"]);
+  assert.ok(r.ditolak.some((t) => t.kode === "Xmas2026"), "beda huruf besar/kecil = tak muncul persis");
+  assert.deepEqual(r.kodeAi.hasil.a.ragu, ["10K"]);
+  assert.deepEqual(r.kodeAi.hasil.b.kode, [], "deskripsi tanpa kode tetap tercatat sudah dibaca");
+  assert.equal(r.kodeAi.hasil.c, undefined, "versi basi tak disimpan");
+  assert.equal(r.dilewati.length, 2);
+  assert.equal(antrean(terkini, r.kodeAi).map((x) => x.game).join(), "c");
+});
+
+test("terapkanHasil: tanggal 'sejak' dibawa dari baca sebelumnya & dari arsip probe", () => {
+  const terkini = { a: { teks: "CODES: LAMA, BARU, AWAL", sidik: "s2", sejak: T2 } };
+  const kodeAi = { hasil: { a: { sidik: "s1", kode: [{ kode: "LAMA", sejak: "2026-12-01T00:00:00.000Z" }] } } };
+  const probe = { _mulai: Date.parse("2026-08-06T06:27:27.571Z"), a: { awal: { pertama: 1, awal: true }, baru: { pertama: Date.parse("2026-12-10T00:00:00.000Z") } } };
+  const r = terapkanHasil({ masukan: [{ game: "a", sidik: "s2", kode: ["LAMA", "BARU", "AWAL"] }], terkini, kodeAi, probe, now: T2 });
+  const k = Object.fromEntries(r.kodeAi.hasil.a.kode.map((x) => [x.kode, x]));
+  assert.equal(k.LAMA.sejak, "2026-12-01T00:00:00.000Z");
+  assert.equal(k.BARU.sejak, "2026-12-10T00:00:00.000Z");
+  assert.equal(k.AWAL.sejak, "2026-08-06T06:27:27.571Z");
+  assert.equal(k.AWAL.sebelum, true);
+  assert.match(susunKodeAi(r.kodeAi), /^\{"v":1,"hasil":\{\n"a":/);
+});
