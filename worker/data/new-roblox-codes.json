@@ -1,5 +1,20 @@
 {
-  "generatedAt": "2026-12-15T16:02:52.273Z",
+  "generatedAt": "2026-12-15T17:03:52.518Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "anime-reborn",
+      "count": 16,
+      "fresh": [
+        {
+          "code": "BeastTrials!",
+          "reward": "50 Trait Rerolls, 10 Energy Crystals, 20 Orange Stars"
+        },
+        {
+          "code": "Update 13.5!",
+          "reward": "50 Beast Packs & Rerolls"
+        }
+      ]
+    }
+  ]
 }
