@@ -28,9 +28,22 @@ async function fetchHtml(url) {
   return res.text();
 }
 
+// Titik pemisah aktif/expired. Dulu: tulisan "expired … codes" PERTAMA di mana
+// saja — termasuk <head> (meta description "…plus expired codes"), sehingga di
+// Blox Fruits Beebom pemisahnya jatuh di karakter 7.104 padahal judul Expired
+// ada di 119.711: semua kode aktif terbaca expired (16 Des 2026). Kini JUDUL
+// <h1-6> "Expired … Codes" didahulukan; kalau tak ada, tulisan pertama di <body>.
+function titikExpired(html) {
+  const judul = html.search(/<h[1-6][^>]*>[^<]{0,40}expired[^<]{0,40}?codes/i);
+  if (judul >= 0) return judul;
+  const badan = Math.max(0, html.search(/<body[\s>]/i));
+  const i = html.slice(badan).search(/expired[^<]{0,40}?codes/i); // "Expired <Game> Codes" (nama game di tengah)
+  return i < 0 ? -1 : badan + i;
+}
+
 // Kode di bagian AKTIF (sebelum heading "Expired codes"), union beberapa pola.
 function activeCodes(html) {
-  const cut = html.search(/expired[^<]{0,40}?codes/i); // "Expired <Game> Codes" (nama game di tengah, mis. THG "Expired Adopt Me Codes")
+  const cut = titikExpired(html);
   const seg = cut > 0 ? html.slice(0, cut) : html;
   return extractSeg(seg);
 }
@@ -39,7 +52,7 @@ function activeCodes(html) {
 // expiry: kode aktif kita yang dilisting kadaluarsa oleh editorial → kandidat
 // diarsipkan (dgn grace fresh di fetch-roblox, krn editorial sering telat).
 function expiredCodes(html) {
-  const cut = html.search(/expired[^<]{0,40}?codes/i); // "Expired <Game> Codes" (nama game di tengah, mis. THG "Expired Adopt Me Codes")
+  const cut = titikExpired(html);
   if (cut < 0) return new Set();
   return extractSeg(html.slice(cut));
 }
@@ -85,6 +98,16 @@ const SITES = [
   // URL-nya tak seragam: kebanyakan "roblox-<slug>-codes", sebagian "<slug>-codes"
   // (Blox Fruits), dan slug kita sendiri kadang sudah berawalan "roblox-"
   // (Rivals, Fish It). Dicoba berurutan; yang pertama 200 dipakai.
+  // Beebom (16 Des 2026): 23/25 game sampel, paling sering memuat kode lebih
+  // dulu dari primer kita (16 kali, 0,6–20 jam). Alamatnya "<slug>-codes" atau
+  // "roblox-<slug>-codes" — dicoba berurutan.
+  {
+    name: "Beebom",
+    urls: (s) => {
+      const dasar = s.replace(/^roblox-/, "");
+      return [`https://beebom.com/${dasar}-codes/`, `https://beebom.com/roblox-${dasar}-codes/`];
+    },
+  },
   {
     name: "Techwiser",
     urls: (s) => {
