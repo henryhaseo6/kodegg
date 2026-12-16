@@ -13,7 +13,7 @@ tiap situs, dan nama bukan identitas.** Satu-satunya identitas sejati adalah
   ROBLOX_GAMES      (run sebelumnya)     explore-api Roblox    sitemap Den
   slug tetap        TANPA batas          7 sort, ~366 game     ekor panjang
                                          + unggulan RoCodes    >=2000 pemain
-                    │                     dibatasi MAX_GAMES    maks 15/run
+                    │                     maks 10/run           maks 15/run
                     └──────────────────────┬──────────────────┘
                                            v
                         ┌─────── PENAMBALAN SLUG ───────┐
@@ -50,9 +50,10 @@ tiap situs, dan nama bukan identitas.** Satu-satunya identitas sejati adalah
 **(a) seed manual** — game yang wajib ada, slug-nya dikunci tangan.
 
 **(b) prevGames tanpa batas** — sekali masuk, game tak boleh terlempar keluar
-hanya karena discovery run itu tak memuatnya. Konsekuensinya: cap `MAX_GAMES`
-hanya membatasi jalur (c), dan makin penuh daftar makin sempit jatah game baru
-(lihat catatan MAX_GAMES di src/roblox-games.mjs).
+hanya karena discovery run itu tak memuatnya. Jalur (c) dibatasi per run
+(`DISCOVERY_PER_RUN`, 10 game baru), bukan per ukuran katalog — cap `MAX_GAMES`
+900 dihapus 16 Des 2026 karena katalog sudah 1.282 game dan cap itu diam-diam
+mematikan discovery (lihat src/roblox-games.mjs).
 
 **(c) discovery** — dua jalur: slug persis dari homepage RoCodes (identitas
 pasti), dan explore-api Roblox. Untuk yang kedua, nama game dicocokkan ke slug;
@@ -84,7 +85,7 @@ situlah permintaan pencarian kode paling besar.
 | 1 | Penambal `denSlug` tak mencoba slug dari NAMA game | 1 game (`chainsaw-man-devils-heart`) tak terhubung ke Den | Sengaja dibiarkan — melonggarkan pencocokan pernah bikin salah kait |
 | 2 | universeId salah yang menunjuk game LAIN yang RAMAI | Tak terdeteksi: koreksi otomatis hanya jalan bila pemain 0 | **Belum tertutup** |
 | 3 | 50 slug RoCodes 404 | Game jalan dengan satu sumber, tak ada cross-check primer | Dicatat di `slug-404.json`, perlu tinjauan manual |
-| 4 | `MAX_GAMES` membatasi hanya jalur discovery | Makin penuh daftar, makin sempit jatah game baru | Dinaikkan bertahap 400→600→800→900 (27 Agu 2026); perlu dipantau |
+| 4 | `MAX_GAMES` membatasi hanya jalur discovery | Discovery mati total begitu katalog lewat 900 | **Tertutup 16 Des 2026**: diganti batas 10 game baru per run |
 | 5 | Game Den-only tak pernah punya `rocodesSlug` | Tak ada sumber pembanding untuk kode | Diterima — Den sudah primer penuh |
 
 Celah **#2** yang paling berbahaya karena benar-benar diam: kalau uid salah
