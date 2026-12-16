@@ -418,3 +418,45 @@ Versi 2026-12-16 16:03 UTC · berubah +5/−6 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode. Daftar update dan ajakan saja.
 
+## 2026-12-16 17:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **bbtd** · Brainrot Tower Defense — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Brainrot Tower Defense · 174 pemain · [deskripsi](https://www.roblox.com/games/111199269199811/)
+Versi 2026-12-16 17:02 UTC · berubah +12/−14 baris
+  + `🗣️ Welcome to Brainrot Tower Defense`
+  + `👍 Like the game and join the group`
+  + `How to Play:`
+  + `🦈 Place your Brainrot!`
+  + `💰 Defeat enemies to earn money!`
+  + `🚀 Evolve your Brainrot!`
+  + `🎉 Win the battle!!!! 🎉`
+  + `🤼‍♂Invite your friends to help you defend your base!`
+  + `🚀 RELEASE CODE:  bbtd`
+  + `📝Join the Social Links to see Announcement and Updates`
+  + `🛠️ Weekly Updates`
+  + `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+  − `[Mateoo Pass]!`
+  − `🧬 3 New Units!`
+  − `🧂 Raram + Evolution (Mythic)`
+  − `🍯 Garama + Evolution (Mythic)`
+  − `📷 Shpioniro Golubiro + Evolution (Secret)`
+  − `📅 Updates Saturday @ 1 PM EST`
+  − `👍 HUGE UPDATE AT 40,000 LIKES`
+  − `💎 Premium players get 2x gems in the AFK zone!`
+  − `Welcome To Brainrot Tower Defense!`
+  − `🚀 Summon Italian Brainrot animals to fight enemies!`
+  − `🔥 Beat multiple difficulties for rewards!`
+  − `🤩 Level up and evolve animals to make them stronger!`
+Kode:
+- BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Baris 'RELEASE CODE:  bbtd' dibaca sebagai kode release. Tidak ada hadiah yang disebut, jadi hadiah dikosongkan.
+
+### Rivals · 248693 pemain · [deskripsi](https://www.roblox.com/games/17625359962/)
+Versi 2026-12-16 17:02 UTC · berubah +1/−0 baris
+  + `🌐 RIVALS joins ENC27!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diketik. 'Like and join the group for exclusive rewards' adalah ajakan tanpa kode; RIA25 dan RIA26 adalah label penghargaan, bukan kode.
+
