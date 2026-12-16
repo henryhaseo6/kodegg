@@ -66,3 +66,17 @@ test("sebagian pulih → perbarui + komentar pulih; semua pulih → tutup", () =
   assert.match(sebagian.komentar, /Sudah pulih: `wos`/);
   assert.equal(rencanaAlarm([], { body: lama }).aksi, "tutup");
 });
+
+test("sumber yang masih terbaca tapi berhenti menambah kode (sumberBeku) ikut membunyikan alarm", () => {
+  const now = Date.parse("2026-12-16T00:00:00Z");
+  const codes = { active: [
+    { game: "e7", code: "K7M2Q9", fetchedAt: "2026-12-16T00:00:00Z", sumberBeku: { sumber: "redeem-code-tracker", sejak: "2026-11-19T00:00:00.000Z" } },
+    { game: "e7", code: "SEGAR", fetchedAt: "2026-12-16T00:00:00Z" },
+    { game: "gi", code: "OK", fetchedAt: "2026-12-16T00:00:00Z" },
+  ] };
+  const r = gameBeku(codes, { now });
+  assert.equal(r.length, 1);
+  assert.equal(r[0].game, "e7");
+  assert.equal(r[0].kode, 1);
+  assert.equal(r[0].sejak, "2026-11-19T00:00:00.000Z");
+});

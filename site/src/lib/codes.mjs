@@ -98,6 +98,10 @@ function shape(item) {
     // aktif, tapi kartunya berbadge "1 SUMBER" dan pembaca diminta vote ✕ kalau
     // gagal. Kode permanen (perm) tak dihitung — itu kode tetap dari developer.
     satuSumber: !item.perm && (item.sources?.length || (item.source ? 1 : 0)) === 1,
+    // Satu-satunya sumbernya berhenti menambah kode ≥ BASI_HARI (worker:
+    // `sumberBeku`) → CEK DULU. Tetap di daftar aktif: sumbernya masih terbaca,
+    // cuma tak lagi diperbarui, jadi kodenya belum tentu mati.
+    ...(Date.parse(item.sumberBeku?.sejak ?? "") <= NOW_MS - BASI_MS ? { srcCheck: true } : {}),
   };
 }
 

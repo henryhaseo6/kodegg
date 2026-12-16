@@ -204,3 +204,15 @@ test("arsip eksplisit tanpa reward (editorial, HURUF BESAR) mewarisi ejaan & rew
   assert.equal(archive[0].firstSeenAt, "2026-08-01T00:00:00Z");
   assert.equal(archive[0].stale, undefined);
 });
+
+test("ejaan lain hanya disimpan kalau huruf & angkanya sama (LOE500K bukan MUSHROOM)", () => {
+  const prev = { active: [
+    { game: "loe", code: "LOE500K", altCode: "MUSHROOM", firstSeenAt: "2026-08-14T00:00:00.000Z" },
+    { game: "loe", code: "Mushroom", altCode: "MUSHROOM", firstSeenAt: "2026-09-12T00:00:00.000Z" },
+  ], archive: [] };
+  const fresh = [{ game: "loe", code: "LOE500K" }, { game: "loe", code: "Mushroom" }];
+  const { active } = mergeWithPrevious(fresh, [], prev, new Set(["loe"]), "2026-12-16T00:00:00.000Z", { ci: true });
+  const by = Object.fromEntries(active.map((c) => [c.code, c.altCode ?? null]));
+  assert.equal(by.LOE500K, null, "ejaan lain yang beda kode dibuang");
+  assert.equal(by.Mushroom, "MUSHROOM", "beda huruf besar/kecil tetap jadi ejaan lain");
+});

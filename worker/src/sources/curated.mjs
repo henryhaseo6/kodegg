@@ -76,7 +76,20 @@ export function fetchCurated({ games }) {
 
 // Skor kelengkapan reward (sama seperti di hoyo.mjs): null terendah, selain itu
 // makin panjang makin lengkap. Untuk CROSS-CHECK lintas-sumber.
-const rewardScore = (r) => (r == null ? -1 : String(r).length);
+// PEMILIHAN HADIAH (audit masalah 17, 16 Des 2026). Dulu "yang terpanjang
+// menang", dan itu memilih kalimat bebas hoyo-codes ("50 stellar jade, 10k
+// credits, two traveler’s guides, and five bottled soda") di atas nama item
+// resmi dari crimsonwitch/wiki — melanggar aturan hadiah VERBATIM. Kini sumber
+// yang menulis nama item resmi didahulukan; panjang hanya pemecah seri.
+const MUTU_HADIAH = { crimsonwitch: 3, wiki: 3, "zenlesscodes.com": 3, "tot.wiki": 3 };
+// Teks pengganti yang bukan rincian hadiah ("Redeem code for free Rewards
+// [Permanent]", "Redeemable for a Free In-game Reward") dianggap tak ada, supaya
+// kartu jujur menulis "rincian tak disediakan sumber".
+const HADIAH_GENERIK = /^(redeem(able)?[^.]*?for\s+)?(an?\s+)?(free\s+)?(in-?game\s+)?(rewards?|gifts?|goodies)(\s*\[[^\]]*\])?$/i;
+export const hadiahGenerik = (r) => r != null && HADIAH_GENERIK.test(String(r).trim());
+const nilaiHadiah = (reward, source) =>
+  reward == null || hadiahGenerik(reward) ? [-1, -1] : [MUTU_HADIAH[source] ?? 1, String(reward).length];
+const lebihBaik = (a, b) => a[0] > b[0] || (a[0] === b[0] && a[1] > b[1]);
 
 /**
  * Gabungkan kode dari SEMUA sumber (API, wiki, wuwastatus, curated), dedup per
@@ -89,6 +102,7 @@ const rewardScore = (r) => (r == null ? -1 : String(r).length);
  */
 export function combineCodes(sourceItems, curatedItems) {
   const byKey = new Map();
+  const mutuHadiah = new Map(); // kunci kode → nilai hadiah yang sedang dipakai
   for (const item of [...sourceItems, ...curatedItems]) {
     // Kunci case-INsensitive: jalur ini khusus mobile/gacha, dan sumber berbeda
     // menulis kode yang sama dg kapitalisasi berbeda (hoyo-codes HURUF BESAR vs
@@ -96,6 +110,7 @@ export function combineCodes(sourceItems, curatedItems) {
     const key = codeKey(item, true);
     const cur = byKey.get(key);
     if (!cur) {
+      mutuHadiah.set(key, nilaiHadiah(item.reward, item.source));
       // `sources` = daftar SEMUA sumber yang menyumbang kode ini (untuk atribusi
       // per-kode di kartu). `source` tetap = sumber utama/pemenang (yang pertama,
       // sesuai urutan prioritas argumen). Kode bisa datang dari >1 sumber, mis.
@@ -120,8 +135,10 @@ export function combineCodes(sourceItems, curatedItems) {
       // wiki/crimsonwitch) atas yang HURUF BESAR SEMUA (hasil normalisasi
       // hoyo-codes). Penting: kode ditampilkan & disalin visitor apa adanya.
       cur.code = preferCasing(cur.code, item.code);
-      if (rewardScore(item.reward) > rewardScore(cur.reward)) {
-        cur.reward = item.reward; // sumber lebih lengkap menang untuk reward
+      const nilai = nilaiHadiah(item.reward, item.source);
+      if (lebihBaik(nilai, mutuHadiah.get(key))) {
+        cur.reward = item.reward; // nama item resmi menang, lalu yang lebih lengkap
+        mutuHadiah.set(key, nilai);
       }
       // Tanggal SUMBER (mis. discovery dari wiki) — API HoYo tak punya tanggal,
       // jadi ambil dari sumber mana pun yang menyediakannya.
@@ -147,6 +164,7 @@ export function combineCodes(sourceItems, curatedItems) {
   }
   for (const item of byKey.values()) {
     if (CURATED_KEYS.has(codeKey(item))) item.perm = true;
+    if (hadiahGenerik(item.reward)) item.reward = null; // semua sumber cuma memberi teks pengganti
   }
   return [...byKey.values()];
 }

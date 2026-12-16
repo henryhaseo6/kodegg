@@ -41,6 +41,7 @@
 // hanya memperpanjang umur kode yang sudah pasti mati di tangan pembaca.
 
 import { codeKey } from "./normalize.mjs";
+import { kunciKode } from "./deskripsi-kode.mjs";
 
 /**
  * @param {object[]} freshActive   kode aktif run ini (sudah dedup & difilter)
@@ -149,7 +150,13 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
     // `prior` sendiri sudah ditemukan lintas-kapitalisasi lewat prevByKeyCI,
     // jadi perubahan ejaan tak lagi terbaca sebagai kode yang berbeda.
     const dariPrior = prior?.code && prior.code !== item.code ? prior.code : null;
-    const alt = item.altCode ?? prior?.altCode ?? dariPrior ?? null;
+    // "Ejaan lain" HARUS kode yang sama: huruf & angkanya identik, cuma beda
+    // huruf besar/kecil atau tanda baca (audit masalah 16, 16 Des 2026). Tanpa
+    // penjaga ini, ejaan lama yang salah tempel terbawa selamanya lewat
+    // prior.altCode — Legend of Elements LOE500K menawarkan "MUSHROOM", dan
+    // Mushroom menawarkan "HAMMER", sisa entri dobel 11 Des.
+    const sama = (k) => k && k !== item.code && kunciKode(k) === kunciKode(item.code);
+    const alt = [item.altCode, prior?.altCode, dariPrior].find(sama) ?? null;
     return {
       ...item,
       firstSeenAt: prior?.firstSeenAt ?? prior?.fetchedAt ?? now,

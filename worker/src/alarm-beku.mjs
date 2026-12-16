@@ -26,9 +26,12 @@ export function gameBeku(codes, { now = Date.now(), minJam = AMBANG_JAM, pensiun
     if (!c?.game || pensiun.has(c.game)) continue;
     const g = per.get(c.game) ?? { stale: 0, total: 0, terakhir: 0 };
     g.total += 1;
-    if (c.stale) {
+    // Dua cara sumber membeku: penarikannya GAGAL (`stale`, sejak tarikan sukses
+    // terakhir) atau masih terbaca tapi berhenti menambah kode (`sumberBeku`,
+    // sejak kode terbarunya — lihat fetch-codes, audit masalah 6).
+    if (c.stale || c.sumberBeku) {
       g.stale += 1;
-      const t = Date.parse(c.fetchedAt ?? "");
+      const t = Date.parse((c.stale ? c.fetchedAt : c.sumberBeku?.sejak) ?? "");
       if (Number.isFinite(t) && t > g.terakhir) g.terakhir = t;
     }
     per.set(c.game, g);
