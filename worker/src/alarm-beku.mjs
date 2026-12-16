@@ -33,6 +33,11 @@ export function gameBeku(codes, { now = Date.now(), minJam = AMBANG_JAM, pensiun
       g.stale += 1;
       const t = Date.parse((c.stale ? c.fetchedAt : c.sumberBeku?.sejak) ?? "");
       if (Number.isFinite(t) && t > g.terakhir) g.terakhir = t;
+      // Jenis beku menentukan isi issue: GAGAL ditarik (penyebabnya di log,
+      // biasanya 403) atau BERHENTI diperbarui (situsnya terbaca normal, cuma
+      // tak menambah kode — tak ada error untuk dicari di log).
+      if (c.stale) g.gagal = true;
+      else g.berhentiDari ??= c.sumberBeku?.sumber ?? "sumber";
     }
     per.set(c.game, g);
   }
@@ -41,7 +46,15 @@ export function gameBeku(codes, { now = Date.now(), minJam = AMBANG_JAM, pensiun
     if (!g.stale || !g.terakhir) continue;
     const jam = (now - g.terakhir) / 36e5;
     if (jam < minJam) continue;
-    out.push({ game, nama: nama[game] ?? game, sejak: new Date(g.terakhir).toISOString(), jam: Math.floor(jam), kode: g.stale });
+    out.push({
+      game,
+      nama: nama[game] ?? game,
+      sejak: new Date(g.terakhir).toISOString(),
+      jam: Math.floor(jam),
+      kode: g.stale,
+      jenis: g.gagal ? "gagal" : "berhenti",
+      ...(g.gagal ? {} : { sumber: g.berhentiDari }),
+    });
   }
   return out.sort((a, b) => b.jam - a.jam || a.game.localeCompare(b.game));
 }
@@ -59,25 +72,59 @@ const tgl = (iso) =>
 
 /** Badan issue (markdown). `mention` = login pemilik repo → dijamin dapat email. */
 export function isiIssue(beku, { mention = null, runUrl = null } = {}) {
-  const baris = beku.map((g) => `| ${g.nama} (\`${g.game}\`) | ${tgl(g.sejak)} | ${g.kode} |`);
-  return [
-    mention ? `@${mention} — ada sumber kode yang gagal ditarik lebih dari ${AMBANG_JAM} jam.` : `Ada sumber kode yang gagal ditarik lebih dari ${AMBANG_JAM} jam.`,
+  // Dua jenis beku dijelaskan terpisah (16 Des 2026). Dulu semua memakai teks
+  // "gagal ditarik … biasanya HTTP 403", padahal redeem-code-tracker terbaca
+  // normal tiap jam dan cuma berhenti menambah kode — pembaca issue dikirim
+  // mencari error yang tak ada.
+  const gagal = beku.filter((g) => g.jenis !== "berhenti");
+  const berhenti = beku.filter((g) => g.jenis === "berhenti");
+  const out = [
+    mention ? `@${mention} — ada sumber kode mobile yang beku lebih dari ${AMBANG_JAM} jam.` : `Ada sumber kode mobile yang beku lebih dari ${AMBANG_JAM} jam.`,
     "",
-    "| Game | Terakhir berhasil ditarik | Kode tertahan |",
-    "|---|---|---|",
-    ...baris,
-    "",
-    "Selama beku, kode game ini tak diperbarui: kode baru tak masuk, notifikasi & video tak jalan. " +
-      "Setelah 14 hari, situs berhenti menampilkannya sebagai aktif (bagian \"belum terverifikasi\" di halaman game).",
-    "",
-    "Penyebabnya ada di log langkah **Tarik data** (baris `[id-game]`), biasanya HTTP 403 dari situs sumber.",
+  ];
+  if (gagal.length) {
+    out.push(
+      "### Gagal ditarik",
+      "",
+      "| Game | Terakhir berhasil ditarik | Kode tertahan |",
+      "|---|---|---|",
+      ...gagal.map((g) => `| ${g.nama} (\`${g.game}\`) | ${tgl(g.sejak)} | ${g.kode} |`),
+      "",
+      "Halaman sumbernya tak bisa dibuka, jadi kode game ini tak diperbarui: kode baru tak masuk, notifikasi & video tak jalan. " +
+        "Setelah 14 hari, situs berhenti menampilkannya sebagai aktif (bagian \"belum terverifikasi\" di halaman game).",
+      "",
+      "Penyebabnya ada di log langkah **Tarik data** (baris `[id-game]`), biasanya HTTP 403 dari situs sumber.",
+      "",
+    );
+  }
+  const perSumber = new Map();
+  for (const g of berhenti) (perSumber.get(g.sumber) ?? perSumber.set(g.sumber, []).get(g.sumber)).push(g);
+  for (const [sumber, daftar] of perSumber) {
+    const total = daftar.reduce((n, g) => n + g.kode, 0);
+    out.push(
+      `### ${sumber} berhenti menambah kode`,
+      "",
+      `Halamannya masih terbaca normal tiap jam (tanpa error), tapi kode terbarunya di **seluruh** situs itu bertanggal ${tgl(daftar[0].sejak)}. ` +
+        "Kemungkinan besar situsnya berhenti diperbarui.",
+      "",
+      "| Game | Kode yang hanya dari sumber ini |",
+      "|---|---|",
+      ...daftar.map((g) => `| ${g.nama} (\`${g.game}\`) | ${g.kode} |`),
+      "",
+      `Akibatnya: kode baru game-game ini tak masuk, dan kode yang sudah mati bisa tetap terbaca aktif. ` +
+        `${total} kode di atas tetap tampil aktif dengan badge **CEK DULU** (dan **1 SUMBER**), tidak disembunyikan.`,
+      "",
+      "Tak ada error untuk dicari di log. Pulih sendiri begitu situsnya kembali menambah kode; solusi permanennya sumber pengganti untuk game-game ini.",
+      "",
+    );
+  }
+  out.push(
     runUrl ? `Run terakhir: ${runUrl}` : "",
     "",
     "_Issue ini dibuka & ditutup otomatis oleh `worker/alarm-beku.mjs`._",
     `<!-- beku: ${beku.map((g) => g.game).join(",")} -->`,
-  ]
-    .filter((x, i, a) => !(x === "" && a[i - 1] === ""))
-    .join("\n");
+  );
+  return out.filter((x, i, a) => !(x === "" && a[i - 1] === "")).join("\n");
 }
 
 /**
@@ -87,7 +134,7 @@ export function isiIssue(beku, { mention = null, runUrl = null } = {}) {
 export function rencanaAlarm(beku, issue, opsi = {}) {
   if (!beku.length) {
     if (!issue) return { aksi: "diam" };
-    return { aksi: "tutup", komentar: "Semua sumber kode mobile kembali tertarik segar — alarm ditutup otomatis." };
+    return { aksi: "tutup", komentar: "Semua sumber kode mobile kembali segar — alarm ditutup otomatis." };
   }
   const body = isiIssue(beku, opsi);
   if (!issue) return { aksi: "buka", body };

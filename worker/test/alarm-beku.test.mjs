@@ -80,3 +80,26 @@ test("sumber yang masih terbaca tapi berhenti menambah kode (sumberBeku) ikut me
   assert.equal(r[0].kode, 1);
   assert.equal(r[0].sejak, "2026-11-19T00:00:00.000Z");
 });
+
+test("issue membedakan sumber GAGAL ditarik dari sumber yang BERHENTI menambah kode", () => {
+  const body = isiIssue([
+    { game: "gov", nama: "NIKKE", sejak: "2026-11-16T00:00:00.000Z", jam: 650, kode: 55, jenis: "gagal" },
+    { game: "e7", nama: "Epic Seven", sejak: "2026-11-19T07:52:46.000Z", jam: 650, kode: 9, jenis: "berhenti", sumber: "redeem-code-tracker" },
+    { game: "loe", nama: "Legend of Elements", sejak: "2026-11-19T07:52:46.000Z", jam: 650, kode: 26, jenis: "berhenti", sumber: "redeem-code-tracker" },
+  ]);
+  assert.match(body, /### Gagal ditarik[\s\S]*NIKKE[\s\S]*HTTP 403/);
+  assert.match(body, /### redeem-code-tracker berhenti menambah kode/);
+  assert.match(body, /35 kode di atas tetap tampil aktif dengan badge \*\*CEK DULU\*\*/);
+  const bagianBerhenti = body.slice(body.indexOf("### redeem-code-tracker"));
+  assert.doesNotMatch(bagianBerhenti, /HTTP 403/, "tak menyuruh mencari error yang tak ada");
+  assert.deepEqual(gameDiIssue(body), ["gov", "e7", "loe"]);
+});
+
+test("gameBeku menandai jenis & sumber beku", () => {
+  const now = Date.parse("2026-12-16T00:00:00Z");
+  const r = gameBeku({ active: [
+    { game: "e7", code: "A", fetchedAt: "2026-12-16T00:00:00Z", sumberBeku: { sumber: "redeem-code-tracker", sejak: "2026-11-19T00:00:00.000Z" } },
+    { game: "gov", code: "B", stale: true, fetchedAt: "2026-11-16T00:00:00Z" },
+  ] }, { now });
+  assert.deepEqual(r.map((g) => [g.game, g.jenis, g.sumber ?? null]), [["gov", "gagal", null], ["e7", "berhenti", "redeem-code-tracker"]]);
+});
