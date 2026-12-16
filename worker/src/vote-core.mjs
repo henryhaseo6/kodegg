@@ -116,8 +116,12 @@ export function statusSuara(list) {
   if (gagal.length >= GAGAL_MIN && new Set(gagal.map((x) => x.ip)).size >= JARINGAN_MIN) {
     return { s: "gagal", n: gagal.length, dari: akhir.length };
   }
-  const jalan = list.find((x) => x.v === 1); // terbaru dulu → yang pertama = terakhir
-  return jalan ? { s: "jalan", t: jalan.at } : null;
+  // "Dikonfirmasi jalan" hanya kalau suara TERBARU memang ✓. Dulu cukup satu ✓
+  // di mana pun dalam riwayat, jadi kartu menulis "dikonfirmasi jalan oleh
+  // pemain …" walau dua suara terbaru ✕ (audit, 16 Des 2026). Kalau suara
+  // terbaru ✕ tapi belum cukup untuk label "gagal", kartu tak mengklaim apa pun.
+  if (list[0]?.v !== 1) return null;
+  return { s: "jalan", t: list[0].at };
 }
 
 /**

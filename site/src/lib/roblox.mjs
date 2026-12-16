@@ -543,9 +543,14 @@ export async function loadRobloxGame(slug) {
     // syaratnya — bikin syarat itu bisa DIKERJAKAN, bukan cuma dibaca.
     redeemNote: g.redeemNote && g.redeemNote.en ? g.redeemNote : null,
     updatedAt: raw.updatedAt ?? null,
-    // "Terakhir dicek" = fetchedAt TERBARU antar kode game ini (= run terakhir
-    // yg sukses menarik sumbernya; game yg fetch-nya gagal fetchedAt-nya lama).
+    // "Terakhir dicek" = kapan halaman RoCodes/Den game ini TERAKHIR BENAR-BENAR
+    // DITARIK (roAt/denAt, dicatat bot hanya saat penarikan sukses). Dulu
+    // fetchedAt kode — yang dicap ulang tiap run, termasuk run yang melewati
+    // sumbernya (carry-forward) — sehingga 520 game tampil "baru saja dicek"
+    // padahal sumbernya ditarik rata-rata 2,9 jam sebelumnya (audit, 16 Des 2026).
+    // fetchedAt tetap cadangan untuk game yang belum pernah punya stempel tarik.
     checkedAt:
+      Math.max(Number(g.roAt) || 0, Number(g.denAt) || 0) ||
       [...active, ...archive].reduce((mx, c) => Math.max(mx, Date.parse(c.fetchedAt ?? "") || 0), 0) ||
       (raw.updatedAt ? Date.parse(raw.updatedAt) : 0),
     active,

@@ -61,7 +61,15 @@ function parseRoCodes(html) {
 function parseSimple(html, denStyle) {
   const set = new Set();
   const re = denStyle ? /data-copy="([A-Za-z0-9]{4,30})"/gi : /<strong>([A-Za-z0-9]{4,30})<\/strong>/gi;
-  const cut = html.search(/expired/i);
+  // Pemisah aktif/expired = JUDUL yang memuat "expired", lalu teks "expired"
+  // pertama di <body>. Dulu teks "expired" PERTAMA di mana saja — termasuk
+  // <head>/meta — sehingga bagian aktif Fossbytes & TheSpike selalu kosong dan
+  // konfirmasi editorial promo tak pernah jalan (audit, 16 Des 2026). Sama
+  // dengan perbaikan cross-check Roblox (roblox-crosscheck.mjs, titikExpired).
+  const judul = html.search(/<h[1-6][^>]*>[^<]{0,60}expired/i);
+  const badan = Math.max(0, html.search(/<body[\s>]/i));
+  const diBadan = html.slice(badan).search(/expired/i);
+  const cut = judul >= 0 ? judul : diBadan >= 0 ? badan + diBadan : -1;
   const seg = denStyle ? html : cut > 0 ? html.slice(0, cut) : html;
   for (const m of seg.matchAll(re)) if (CODE_OK.test(m[1])) set.add(m[1].toLowerCase());
   return set;

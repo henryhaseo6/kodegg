@@ -89,7 +89,10 @@ test("statusSuara: gagal = ≥3 dari 5 suara terakhir, dari ≥2 jaringan; selai
   assert.equal(statusSuara(s([-1, "a", 9], [-1, "b", 8])), null); // 2 gagal belum cukup
   assert.deepEqual(statusSuara(s([-1, "a", 9], [-1, "b", 8], [-1, "c", 7])), { s: "gagal", n: 3, dari: 3 });
   // satu jaringan (satu orang, beberapa browser) tak cukup sendirian
-  assert.deepEqual(statusSuara(s([-1, "a", 9], [-1, "a", 8], [-1, "a", 7], [1, "x", 6])), { s: "jalan", t: 6 });
+  // …dan suara terbarunya ✕, jadi kartu juga tak boleh mengklaim "dikonfirmasi jalan"
+  assert.equal(statusSuara(s([-1, "a", 9], [-1, "a", 8], [-1, "a", 7], [1, "x", 6])), null);
+  assert.equal(statusSuara(s([-1, "a", 9], [1, "x", 6])), null, "satu ✕ terbaru menahan klaim jalan");
+  assert.deepEqual(statusSuara(s([1, "y", 10], [-1, "a", 9], [1, "x", 6])), { s: "jalan", t: 10 });
   assert.deepEqual(statusSuara(s([-1, "a", 9], [-1, "a", 8], [-1, "b", 7], [1, "x", 6])), { s: "gagal", n: 3, dari: 4 });
   // gagal yang sudah tergeser keluar 5 suara terakhir tak dihitung
   assert.deepEqual(statusSuara(s([1, "p", 9], [1, "q", 8], [1, "r", 7], [-1, "a", 6], [-1, "b", 5], [-1, "c", 4])), { s: "jalan", t: 9 });
@@ -118,11 +121,13 @@ test("simulasi: 7 hari × 30 suara jalan, lalu kode mati di hari ke-7", async ()
   assert.deepEqual(r.counts.KODE, [210, 0]);
   assert.equal(r.label.KODE.s, "jalan");
 
-  // gagal #1 dan #2: belum cukup — bisa saja salah tekan / sudah pernah redeem
+  // gagal #1 dan #2: belum cukup untuk label "gagal" — bisa saja salah tekan /
+  // sudah pernah redeem. Tapi sejak 16 Des 2026 kartu juga tak lagi mengklaim
+  // "dikonfirmasi jalan" selama suara terbarunya ✕: tak ada label sama sekali.
   await simpan(db, { g, c: "KODE", v: -1, dev: DEV(901), ip: "rumahA" }, { now: tMati + 60e3 });
   await simpan(db, { g, c: "KODE", v: -1, dev: DEV(902), ip: "rumahB" }, { now: tMati + 120e3 });
   r = await lihat(tMati + 130e3);
-  assert.equal(r.label.KODE.s, "jalan");
+  assert.equal(r.label.KODE, undefined);
 
   // gagal #3 (jaringan ketiga) → langsung berlabel gagal, walau 210 bilang jalan
   await simpan(db, { g, c: "KODE", v: -1, dev: DEV(903), ip: "rumahC" }, { now: tMati + 180e3 });
@@ -146,5 +151,6 @@ test("simulasi: 3 'gagal' dari satu jaringan saja tak mencap kode mati", async (
   for (let i = 1; i <= 30; i++) await simpan(db, { g, c: "KODE", v: 1, dev: DEV(i), ip: `ip${i}` }, { now: NOW - i * 3600e3 });
   for (let i = 1; i <= 3; i++) await simpan(db, { g, c: "KODE", v: -1, dev: DEV(100 + i), ip: "wifi-sama" }, { now: NOW + i * 1000 });
   const r = await ringkas(db, g, NOW + 5000);
-  assert.equal(r.label.KODE.s, "jalan");
+  // bukan "gagal" (satu jaringan), dan bukan "dikonfirmasi jalan" (suara terbaru ✕)
+  assert.equal(r.label.KODE, undefined);
 });
