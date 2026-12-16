@@ -27,6 +27,9 @@ export const robloxIconUrl = (id) => `${ICON_DIR}/${id}.png`;
 const NEW_MS = 24 * 3600 * 1000;
 const NOW_MS = Date.now();
 
+// Ambang "sumber basi" untuk kode Roblox yang ditahan `stale` (lihat shape).
+const BASI_HARI = 14;
+
 function shape(item, games) {
   const g = games[item.game] || {};
   const dateMs = Date.parse(item.date ?? "") || 0;
@@ -70,6 +73,11 @@ function shape(item, games) {
     firstSeenMs,
     isNew: newMs > 0 && NOW_MS - newMs <= NEW_MS,
     verified: item.verified === true,
+    // Sumbernya gagal ditarik ≥ BASI_HARI hari (`stale`, fetchedAt = tarikan
+    // sukses terakhir) → CEK DULU, sama seperti game mobile (audit masalah 14,
+    // 16 Des 2026: alone & target-practice-simulator 52 hari, mmv 43 hari, dulu
+    // tetap tampil AKTIF). Gangguan sesaat (< 14 hari) tak mengubah apa pun.
+    ...(item.stale && NOW_MS - (Date.parse(item.fetchedAt ?? "") || NOW_MS) >= BASI_HARI * 864e5 ? { srcCheck: true } : {}),
     search: `${g.name ?? ""} ${item.code ?? ""} ${item.reward ?? ""}`.toLowerCase(),
   };
 }
