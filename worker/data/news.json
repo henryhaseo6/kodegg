@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-16T18:03:01.983Z",
+  "updatedAt": "2026-12-16T19:02:53.382Z",
   "counts": {
     "active": 87,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Genshin Impact Version 7.3 Discord Quest",
+        "id": "Discord Quest untuk Genshin Impact Versi 7.3"
+      },
+      "excerpt": {
+        "en": "Dear Traveler, Genshin Impact Version 7.3 \"The World She Loves\" is now available, and the Discord Quest event is also in full swing. Complete the quest for a chance to win Primogem",
+        "id": "Dear Traveler: Genshin Impact Versi 7.3 \"Dunia yang Ia Cintai\" sudah dimulai bersamaan dengan event Discord Quest. Ayo ikuti event-nya dan selesaikan quest bermain untuk kesempatan"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/ea8a61071910844ff6262cc43f9160a9_1672335355949082411.jpeg",
+      "url": "https://www.hoyolab.com/article/47832778",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T19:00:04.000Z"
+    },
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -370,22 +386,6 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/201cb9f3c97af1db36194b8e763933d8_8005853373855908653.jpg",
       "url": "https://www.hoyolab.com/article/47788141",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-14T04:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Complete the Archon Quest \"The World She Loves\" within the specified duration to obtain additional Primogems, Character Ascension Materials, and other rewards",
-        "id": "Selesaikan Quest Archon \"Dunia yang Ia Cintai\" dalam Batas Waktu untuk Mendapatkan Tambahan Primogem, Material Ascension Karakter, dan Hadiah Lainnya"
-      },
-      "excerpt": {
-        "en": "After the Version update, Archon Quests Chapter VII: Act VII and Act VIII will be permanently available. Meet the unlock criteria to unlock said Archon Quests. Complete the corresp",
-        "id": "Setelah update versi, Quest Archon Chapter VII: Bag. VII dan Bag. VIII akan tersedia secara permanen, dan bisa dibuka setelah memenuhi syarat yang sesuai. Selesaikan Quest Archon t"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/e56eefd79d6dfb55a4899aac18d37c31_5401434306809350674.jpg",
-      "url": "https://www.hoyolab.com/article/47788142",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-14T04:00:05.000Z"
     },
