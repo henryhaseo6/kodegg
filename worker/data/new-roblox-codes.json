@@ -1,5 +1,26 @@
 {
-  "generatedAt": "2026-12-16T10:03:00.446Z",
+  "generatedAt": "2026-12-16T11:04:11.181Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "1-crush-the-floor",
+      "count": 8,
+      "fresh": []
+    },
+    {
+      "game": "1-anime-destroy-planet",
+      "count": 3,
+      "fresh": []
+    },
+    {
+      "game": "decorate-a-cake",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "grow-every-bite-2",
+      "count": 2,
+      "fresh": []
+    }
+  ]
 }
