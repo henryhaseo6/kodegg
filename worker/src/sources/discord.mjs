@@ -1,0 +1,120 @@
+// Pembaca pengumuman RESMI game dari Discord (Des 2026).
+//
+// Cara kerjanya memakai fitur resmi Discord, bukan scraping: pemilik situs
+// menekan "Follow" di channel pengumuman server resmi tiap game, dan Discord
+// meneruskan tiap pengumuman ke satu channel di server KodeGG sendiri. Bot
+// KodeGG (hanya ada di server kita sendiri, izin View Channel + Read Message
+// History) membaca channel itu lewat REST API. Tak ada akun pribadi yang
+// dipakai, dan tak ada server orang lain yang dimasuki bot.
+//
+// Tahap ini MENGUMPULKAN saja (data/discord-feed.json): kandidat kode dari
+// tiap pengumuman, ditandai sudah/belum ada di data kita. Kode dari Discord
+// BELUM ikut ke situs — cara memasukkannya diputuskan setelah format
+// pengumuman tiap developer terlihat dari data nyata.
+
+export const API = "https://discord.com/api/v10";
+// Discord mewajibkan User-Agent bot berformat "DiscordBot ($url, $versi)".
+export const UA_DISCORD = "DiscordBot (https://kodegg.com, 1.0)";
+
+/** Teks lengkap sebuah pesan: isi + embed (judul, deskripsi, field). */
+export function teksPesan(m) {
+  const bagian = [m?.content ?? ""];
+  for (const e of m?.embeds ?? []) {
+    bagian.push(e.title ?? "", e.description ?? "");
+    for (const f of e.fields ?? []) bagian.push(f.name ?? "", f.value ?? "");
+  }
+  return bagian.filter(Boolean).join("\n");
+}
+
+const BENTUK = /^[A-Za-z0-9][A-Za-z0-9_!.\-]{2,39}$/;
+// Kata yang sering tercetak tebal/di dalam backtick di pengumuman tapi bukan kode.
+const BUKAN_KODE = new Set(
+  "code codes redeem redeemed new free roblox update updates event events here now discord link gems the and for you with use this enjoy limited time reward rewards today live game games server servers patch notes announcement announcements everyone sale".split(" "),
+);
+const ADA_KATA_KODE = /\bcodes?\b|\bredeem|kode|兑换|コード/i;
+
+function rapikan(x) {
+  return String(x).trim().replace(/^[*_~`"'“”]+|[*_~`"'“”,.;:]+$/g, "");
+}
+function layak(x) {
+  if (!BENTUK.test(x) || x.length < 4) return false;
+  if (/^\d+$/.test(x) || !/[A-Za-z]/.test(x)) return false;
+  if (/^https?|discord\.gg|\.com$/i.test(x)) return false;
+  return !BUKAN_KODE.has(x.toLowerCase());
+}
+
+/**
+ * Kandidat kode dari teks pengumuman. Sengaja dua jalur saja:
+ *  1. teks di dalam `backtick` (cara paling umum developer menulis kode), dan
+ *  2. di baris yang menyebut code/redeem: token sesudah "code:" dan teks tebal.
+ * Hasilnya KANDIDAT — belum tentu kode — sampai dicocokkan dengan data.
+ */
+export function kandidatKode(teks) {
+  const hasil = [];
+  const tambah = (x) => {
+    const k = rapikan(x);
+    if (layak(k) && !hasil.some((h) => h.toLowerCase() === k.toLowerCase())) hasil.push(k);
+  };
+  const s = String(teks ?? "");
+  // Pengumuman yang sama sekali tak menyebut kode → backtick-nya nama menu,
+  // perintah, dsb. Lewati seluruhnya.
+  if (!ADA_KATA_KODE.test(s)) return hasil;
+  for (const [, x] of s.matchAll(/`{1,3}([^`\n]{3,40})`{1,3}/g)) tambah(x);
+  for (const baris of s.split("\n")) {
+    if (!ADA_KATA_KODE.test(baris)) continue;
+    // "Code: ABC123" dan daftar "Codes: ABC123, XYZ789" (dipisah koma).
+    const m = baris.match(/\bcodes?\s*[:：–-]\s*[*_`]*([A-Za-z0-9][A-Za-z0-9_!.\-]{2,39}(?:[*_`]*\s*,\s*[*_`]*[A-Za-z0-9][A-Za-z0-9_!.\-]{2,39})*)/i);
+    if (m) for (const x of m[1].split(",")) tambah(x);
+    for (const [, b] of baris.matchAll(/\*\*([^*\n]{3,40})\*\*/g)) tambah(b);
+  }
+  return hasil;
+}
+
+/** Server asal pesan yang di-Follow (message_reference), dipetakan ke game. */
+export function asalPesan(m, peta) {
+  const ref = m?.message_reference;
+  if (!ref?.guild_id) return null;
+  const s = peta.get(ref.guild_id);
+  return {
+    guildId: ref.guild_id,
+    game: s?.game ?? null,
+    platform: s?.platform ?? null,
+    server: s?.server ?? m?.author?.username ?? null,
+    url: ref.channel_id && ref.message_id ? `https://discord.com/channels/${ref.guild_id}/${ref.channel_id}/${ref.message_id}` : null,
+  };
+}
+
+/**
+ * Pesan channel feed SESUDAH `after` (id pesan, string), urut lama → baru.
+ * Paling banyak `maksHalaman` × 100 pesan per panggilan.
+ */
+export async function ambilPesan({ token, channel, after = null, maksHalaman = 5, fetchImpl = fetch }) {
+  const semua = [];
+  let kursor = after;
+  for (let i = 0; i < maksHalaman; i++) {
+    const q = new URLSearchParams({ limit: "100" });
+    if (kursor) q.set("after", kursor);
+    const res = await fetchImpl(`${API}/channels/${channel}/messages?${q}`, {
+      headers: { Authorization: `Bot ${token}`, "User-Agent": UA_DISCORD },
+    });
+    if (res.status === 429) {
+      const tunggu = Number((await res.json().catch(() => ({}))).retry_after ?? 2);
+      await new Promise((r) => setTimeout(r, Math.min(tunggu, 10) * 1000));
+      i--;
+      continue;
+    }
+    if (!res.ok) {
+      const e = new Error(`HTTP ${res.status}`);
+      e.status = res.status;
+      throw e;
+    }
+    const batch = await res.json();
+    if (!Array.isArray(batch) || batch.length === 0) break;
+    // Dengan `after`, Discord mengembalikan yang TERBARU dulu → urutkan naik.
+    batch.sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1));
+    semua.push(...batch);
+    kursor = batch.at(-1).id;
+    if (batch.length < 100) break;
+  }
+  return semua;
+}
