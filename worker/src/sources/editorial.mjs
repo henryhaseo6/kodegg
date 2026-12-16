@@ -177,8 +177,28 @@ export const SITES = {
         }
         return out;
       };
-      const re = grab(aHtml, KETAT).length ? KETAT : LONGGAR;
-      return { active: grab(aHtml, re), expired: grab(eHtml, re).map((x) => x.code) };
+      if (grab(aHtml, KETAT).length || grab(aHtml, LONGGAR).length) {
+        const re = grab(aHtml, KETAT).length ? KETAT : LONGGAR;
+        return { active: grab(aHtml, re), expired: grab(eHtml, re).map((x) => x.code) };
+      }
+      // Format ketiga: daftar POLOS tanpa huruf tebal — "<li>FROST - rewards
+      // (expires December 07th) (new!)</li>" (Legend of Elements, Des 2026: tanpa
+      // pola ini terbaca 0 kode). Dipakai HANYA bila dua pola di atas kosong.
+      // Halaman semacam ini menaruh tanggal mati di dalam teks, jadi tanggalnya
+      // dibaca (tanggalBerakhir) supaya kode yang sudah lewat tak tampil aktif,
+      // lalu dibuang dari teks hadiah bersama penanda "(new!)".
+      const POLOS = /<li>\s*([A-Za-z0-9_]{4,30})\s*(?:&ndash;|&mdash;|&#821[12];|[-–—:])\s*([^<]*)/g;
+      const polos = (h) => [...h.matchAll(POLOS)].map((m) => {
+        const teks = clean(m[2]);
+        // Tanggal angka ala Inggris "valid until 31/01/2026" = hari/bulan/tahun.
+        const angka = teks.match(/(?:expires?|valid until)\D{0,12}(\d{1,2})\/(\d{1,2})\/(\d{4})/i);
+        const mati = angka
+          ? new Date(Date.UTC(+angka[3], +angka[2] - 1, +angka[1], 23, 59)).toISOString()
+          : /expire|valid until/i.test(teks) ? tanggalBerakhir(teks.replace(/^.*?(expires?|valid until)/i, "")) : null;
+        const rw = reward(teks.replace(/\((?:expires?|valid until)[^)]*\)/gi, "").replace(/\(new!?\)/gi, ""));
+        return { code: m[1], reward: rw || null, ...(mati ? { endsAt: mati } : {}) };
+      });
+      return { active: polos(aHtml), expired: polos(eHtml).map((x) => x.code) };
     },
   },
   gameguide: {
@@ -369,7 +389,9 @@ export const GAMES_CFG = {
   nte: {
     // Neverness to Everness — pendamping redeem-code-tracker. game8 & pocketgamer
     // sama-sama menyertakan reward, jadi datanya lebih kaya dari tracker.
-    sources: { game8: "Neverness-to-Everness", pocketgamer: "neverness-to-everness/codes" },
+    // pockettactics ditambah 16 Des 2026: 5 aktif + 35 expired — daya saring
+    // kedaluwarsa yang tak dimiliki dua situs lainnya.
+    sources: { game8: "Neverness-to-Everness", pocketgamer: "neverness-to-everness/codes", pockettactics: "neverness-to-everness" },
   },
   // HoYo (gi/hsr/zzz): API resmi tetap sumber utama & paling tepercaya. Pasangan
   // editorial ini lapis tambahan supaya kode livestream/acara yang belum masuk API
@@ -399,6 +421,25 @@ export const GAMES_CFG = {
   // drr: dulu progameguides+pocketgamer+destructoid (dua 403 ke semua klien →
   // batal tiap run). Kini game.guide + pocketgamer.
   drr: { sources: { gameguide: "dragon-raja-rerise-codes", pocketgamer: "dragon-raja-rerise/codes" } },
+  // SUMBER PENGGANTI TRACKER BEKU (16 Des 2026). redeem-code-tracker berhenti
+  // menambah kode sejak 19 Nov; tujuh game ini sama sekali tak punya sumber
+  // lain (200 kode bergantung padanya). Halaman tiap situs dibuka & diparse
+  // dengan adapter yang sudah ada sebelum dipasang — angka di kurung = kode
+  // aktif yang terbaca saat itu. Situs yang membaca 0 aktif tak dipasang
+  // (Pocket Tactics AFK Arena: 61 expired, 0 aktif; Pocket Gamer Star Sailors).
+  afka: { sources: { gameguide: "afk-arena-codes" /* 3 */, pocketgamer: "afk-arena/codes" /* 20 */ } },
+  endfield: { sources: { gameguide: "arknights-endfield-codes" /* 3 */, pocketgamer: "arknights-endfield/codes" /* 1 */, pockettactics: "arknights-endfield" /* 5 */ } },
+  evernight: { sources: { gameguide: "ever-night-reawakening-codes" /* 15 */, pocketgamer: "ever-night-reawakening/codes" /* 13, daftar polos */ } },
+  isekai: { sources: { gameguide: "isekai-slow-life-codes" /* 12 */, pockettactics: "isekai-slow-life" /* 1, + 54 expired */ } },
+  starsail: { sources: { gameguide: "star-sailors-codes" /* 4 */, pockettactics: "star-sailors" /* 6 */ } },
+  tlon: { sources: { pocketgamer: "the-legend-of-neverland/codes" /* 1 */, pockettactics: "the-legend-of-neverland" /* 2 */ } },
+  // Legend of Elements: satu-satunya halaman yang ditemukan (Pocket Gamer, slug
+  // "league-of-elements" tapi judulnya "Legend of Elements codes"). Sumber
+  // kedua yang bisa dibaca bot belum ada (Theria Games, GamePretty, Treyex,
+  // BlueStacks belum punya adapter), jadi minSumber 1 — halamannya membawa
+  // tanggal mati di teks ("expires December 07th", "valid until 31/01/2026"),
+  // syarat yang sama dengan wos. Kodenya tampil dengan badge 1 SUMBER.
+  loe: { minSumber: 1, sources: { pocketgamer: "league-of-elements/codes" /* 15, daftar polos */ } },
   // Guardian Tales (gtales) DI-HOLD: dihapus dari redeem-code-tracker (404 sejak
   // ~21 Jul 2026) dan tak ada 2 sumber editorial yang bisa dipakai — progameguides
   // OK, tapi pocketgamer/guardian-tales/codes terparse 0 (layoutnya beda) dan
