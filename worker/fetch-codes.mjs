@@ -25,7 +25,7 @@ import { fetchTotWiki } from "./src/sources/totwiki.mjs";
 import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
 import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
-import { fetchEditorial } from "./src/sources/editorial.mjs";
+import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
 // GamerPower (giveaway gift-pack) sengaja TIDAK dipakai di halaman kode: item-nya
@@ -154,6 +154,26 @@ async function main() {
   }
   if (imporSumberBaru) console.log(`  ↪ ${imporSumberBaru} kode dari sumber yang baru tersambung → impor massal (bukan kode baru)`);
 
+  // KODE SATU SITUS EDITORIAL = BELUM TERKONFIRMASI. Sejak 16 Des 2026 kode
+  // yang cuma disuarakan satu situs editorial tetap aktif (badge 1 SUMBER) —
+  // padahal situs editorial sering membiarkan kode lama di daftar aktifnya.
+  // Putaran pertama aturan itu (16 Des 08:03 UTC) memasukkan 82 kode semacam itu
+  // sebagai kode BARU: badge BARU, puncak "Baru masuk", dan notifikasi push.
+  // Gelombang itu ditandai impor massal di sini, sekali (jendela waktunya tak
+  // akan terulang); notifikasi push diatur di bawah (lihat newlyAdded).
+  const situsEditorial = new Set(Object.keys(SITUS_EDITORIAL));
+  const sumberDari = (c) => (c.sources?.length ? c.sources : c.source ? [c.source] : []);
+  const editorialSaja = (c) => { const s = sumberDari(c); return s.length === 1 && situsEditorial.has(s[0]); };
+  const GELOMBANG_16DES = [Date.parse("2026-12-16T08:00:00Z"), Date.parse("2026-12-16T08:30:00Z")];
+  const aktifDulu = new Map((prev.active ?? []).map((c) => [codeKey(c, true), c]));
+  let gelombang = 0;
+  for (const it of freshItems) {
+    const p = aktifDulu.get(codeKey(it, true));
+    const t = Date.parse(p?.firstSeenAt ?? "");
+    if (p && !p.bulk && editorialSaja(p) && t >= GELOMBANG_16DES[0] && t < GELOMBANG_16DES[1]) { it.bulk = true; gelombang++; }
+  }
+  if (gelombang) console.log(`  ↪ ${gelombang} kode satu-situs dari gelombang 16 Des 08:03 → impor massal`);
+
   // SUMBER BEKU (audit masalah 6). redeem-code-tracker masih bisa dibuka tapi
   // berhenti menambah kode — terbaru 19 Nov 2026 — dan tak ada yang tahu, karena
   // alarm hanya mengenal penarikan yang GAGAL. Kalau kode terbarunya di seluruh
@@ -200,8 +220,19 @@ async function main() {
 
   // Kode BARU pada run ini (firstSeenAt === now) → dipakai worker push-notify
   // untuk kirim notifikasi. Non-permanen saja (kode evergreen bukan "berita").
+  //
+  // Kode yang cuma disuarakan SATU situs editorial belum terkonfirmasi, jadi
+  // belum dikirim. Notifikasinya menyusul saat sumber kedua mencatatnya — asal
+  // kodenya masih muda (≤48 jam sejak pertama terlihat) — supaya game yang
+  // hanya bersumber editorial (MLBB, GoV, …) tetap mendapat notifikasi kode baru.
+  const KONFIRMASI_MS = 48 * 3600 * 1000;
   const newlyAdded = active
-    .filter((c) => c.firstSeenAt === now && c.code && !c.perm && !c.bulk)
+    .filter((c) => {
+      if (!c.code || c.perm || c.bulk || editorialSaja(c)) return false;
+      if (c.firstSeenAt === now) return true;
+      const p = aktifDulu.get(codeKey(c, true));
+      return !!p && editorialSaja(p) && Date.now() - Date.parse(c.firstSeenAt) <= KONFIRMASI_MS;
+    })
     .map((c) => ({ code: c.code, game: c.game, gameName: c.gameName ?? c.game, reward: c.reward ?? "" }));
   await writeFile(resolve(dirname(OUT), "new-codes.json"), JSON.stringify({ generatedAt: now, codes: newlyAdded }, null, 2));
 
