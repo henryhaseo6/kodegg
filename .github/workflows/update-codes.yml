@@ -91,6 +91,16 @@ jobs:
           node worker/fetch-roblox.mjs || { echo "::warning::fetch-roblox GAGAL — data Roblox tidak diperbarui run ini"; echo "roblox gagal, lanjut"; }
           node worker/fetch-roblox-icons.mjs || echo "roblox icons gagal, lanjut"
 
+      # Feed Discord RESMI (Des 2026): pengumuman channel resmi tiap game yang
+      # di-Follow ke server KodeGG, dibaca bot KodeGG → worker/data/discord-feed.json.
+      # Tahap pengumpulan: belum ada yang masuk situs. Tanpa token → dilewati.
+      # Lihat worker/src/sources/discord.mjs.
+      - name: Baca feed Discord resmi
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+        run: node worker/baca-discord.mjs || true
+
       # Pemantau sumber — 1×/hari (jam 01 UTC / 08 WIB). Melapor saja: game baru
       # di sumber yang sudah dipakai, game yang dihapus sumber, dan kandidat
       # cross-check editorial. Temuannya muncul di ringkasan run + warning.
