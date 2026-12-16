@@ -10357,7 +10357,7 @@
   "books": {
    "tulis": "books",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-24",
+   "terakhir": "2026-12-16",
    "awal": true
   },
   "guessing": {
@@ -27093,7 +27093,7 @@
   "weeks": {
    "tulis": "weeks",
    "pertama": 1793995549439,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-16"
   },
   "revamped": {
    "tulis": "revamped",
@@ -27583,6 +27583,16 @@
   "vegetation": {
    "tulis": "Vegetation",
    "pertama": 1788012256445,
+   "terakhir": "2026-12-16"
+  },
+  "schedule": {
+   "tulis": "Schedule",
+   "pertama": 1797437214255,
+   "terakhir": "2026-12-16"
+  },
+  "furnitures": {
+   "tulis": "furnitures",
+   "pertama": 1797437214255,
    "terakhir": "2026-12-16"
   }
  },
@@ -48442,7 +48452,7 @@
   "books": {
    "tulis": "books",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-24",
+   "terakhir": "2026-12-16",
    "awal": true
   },
   "edition": {
@@ -65552,6 +65562,11 @@
    "tulis": "peace",
    "pertama": 1796900807040,
    "terakhir": "2026-12-16"
+  },
+  "weeks": {
+   "tulis": "weeks",
+   "pertama": 1797437214255,
+   "terakhir": "2026-12-16"
   }
  },
  "anime-card-battle-x": {
@@ -69393,7 +69408,7 @@
   "weeks": {
    "tulis": "WEEKS",
    "pertama": 1786781149467,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-16"
   },
   "lesson5": {
    "tulis": "LESSON5",
@@ -92046,7 +92061,7 @@
   "barber": {
    "tulis": "Barber",
    "pertama": 1793282755501,
-   "terakhir": "2026-12-01"
+   "terakhir": "2026-12-16"
   },
   "barbers": {
    "tulis": "barbers",
@@ -96466,7 +96481,7 @@
   "barber": {
    "tulis": "barber",
    "pertama": 1794031592174,
-   "terakhir": "2026-12-01"
+   "terakhir": "2026-12-16"
   },
   "capes": {
    "tulis": "capes",
@@ -101996,6 +102011,11 @@
    "tulis": "globe",
    "pertama": 1796148496533,
    "terakhir": "2026-12-16"
+  },
+  "barber": {
+   "tulis": "BARBER",
+   "pertama": 1797437214255,
+   "terakhir": "2026-12-16"
   }
  },
  "1-ghoul-evolution": {
@@ -107194,6 +107214,11 @@
    "tulis": "handcuffs",
    "pertama": 1797101442257,
    "terakhir": "2026-12-16"
+  },
+  "books": {
+   "tulis": "books",
+   "pertama": 1797437214255,
+   "terakhir": "2026-12-16"
   }
  },
  "defeat-ragdolls-for-powers": {
@@ -108708,6 +108733,11 @@
    "pertama": 1797419371443,
    "terakhir": "2026-12-16",
    "sudahPunya": true
+  },
+  "blackhole": {
+   "tulis": "BLACKHOLE",
+   "pertama": 1797437214255,
+   "terakhir": "2026-12-16"
   }
  },
  "decorate-a-cake": {

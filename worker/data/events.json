@@ -1,34 +1,10 @@
 {
-  "updatedAt": "2026-12-16T15:03:35.762Z",
+  "updatedAt": "2026-12-16T16:03:28.883Z",
   "counts": {
-    "active": 53,
+    "active": 52,
     "archived": 200
   },
   "events": [
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Event with Rewards — Join Our V4.8 Preview Discussion! What Are You Looking Forward to in V4.8?",
-        "id": "[Event Berhadiah] Ruang Diskusi Preview Versi 4.8! Apa yang Kamu Nantikan dari Versi 4.8?"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Greetings, Trailblazers! The Version 4.8 preview stream has concluded. What are you looking forward to in the new version? Participate in the 4.8 Version Preview live discussion, and get a guaranteed personal homepage background!",
-        "id": "Mi~ Hai, Trailblazer! Live streaming Program Khusus Versi 4.8 sudah berakhir. Apa yang kamu nantikan dari konten versi baru? Ikuti diskusi live streaming Program Khusus Versi 4.8 dan dapatkan gambar latar belakang profil~"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/3babac990d5d96c4ae98bda6f915d6e9_117565937107236553.png",
-      "startsAt": "2026-12-11T12:00:00.000Z",
-      "endsAt": "2026-12-16T15:59:59.000Z",
-      "postedAt": "2026-12-11T12:00:05.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47758139"
-    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -549,30 +525,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
-        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
-      "startsAt": "2026-12-16T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-16T02:00:11.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47808675"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -595,6 +547,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47628511"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
+        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:11.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808675"
     },
     {
       "game": "gi",
@@ -1396,6 +1372,31 @@
     }
   ],
   "archive": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Event with Rewards — Join Our V4.8 Preview Discussion! What Are You Looking Forward to in V4.8?",
+        "id": "[Event Berhadiah] Ruang Diskusi Preview Versi 4.8! Apa yang Kamu Nantikan dari Versi 4.8?"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Greetings, Trailblazers! The Version 4.8 preview stream has concluded. What are you looking forward to in the new version? Participate in the 4.8 Version Preview live discussion, and get a guaranteed personal homepage background!",
+        "id": "Mi~ Hai, Trailblazer! Live streaming Program Khusus Versi 4.8 sudah berakhir. Apa yang kamu nantikan dari konten versi baru? Ikuti diskusi live streaming Program Khusus Versi 4.8 dan dapatkan gambar latar belakang profil~"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/3babac990d5d96c4ae98bda6f915d6e9_117565937107236553.png",
+      "startsAt": "2026-12-11T12:00:00.000Z",
+      "endsAt": "2026-12-16T15:59:59.000Z",
+      "postedAt": "2026-12-11T12:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47758139",
+      "archivedAt": "2026-12-16T16:03:28.883Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -6586,34 +6587,6 @@
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/45901070",
       "archivedAt": "2026-07-28T16:01:53.089Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "Birthday Gift Update Details",
-        "id": "Hadiah Ulang Tahun | Penjelasan Update"
-      },
-      "subtitle": {
-        "en": "Birthday Gift Update Details",
-        "id": "Hadiah Ulang Tahun | Penjelasan Update"
-      },
-      "desc": {
-        "en": "Dear Proxies, Zenless Zone Zero's second anniversary is approaching , and the birthday gifts in the birthday emails will also be updated. Birthday Gift Update Details • After 2026/07/04 00:00:00 (server time) , the birthday gifts sent via mail will be updated to Custom-Made Flower Gift and birthday namecard Stargazy (Improved) . • The annual birthday gift is valid from 00:00:00 on July 4 of the current year until 23:59:59 on July 3 of the following year. The birthday gift will be updated at 00:00:00 on July 4 each year. • After setting up your birthday, Proxies who log in on their birthday will receive birthday gifts during the corresponding effective period. • If a Proxy's birthday is set to February 29, they will receive birthday gifts on February 28 in non-leap years and on February 29 in leap years.",
-        "id": "Dear Proxy: Zenless Zone Zero akan segera merayakan Anniversary ke-2 , dan hadiah ulang tahun dalam pesan ulang tahun juga akan diperbarui. [Penjelasan Update Hadiah Ulang Tahun] • Setelah 2026/07/04 00:00:00 (waktu server) , hadiah ulang tahun dalam pesan ulang tahun akan diperbarui menjadi \"Hadiah Bunga Edisi Khusus\" dan kartu nama ulang tahun \"Memandang Langit Berbintang (Ditingkatkan)\" . • Hadiah ulang tahun berlaku mulai dari 4 Juli pukul 00:00 hingga 3 Juli pukul 23:59:59 tahun berikutnya. Hadiah ulang tahun akan diperbarui setiap 4 Juli pukul 00:00. • Setelah mengatur tanggal ulang tahun, Proxy yang melakukan login di hari ulang tahun akan menerima hadiah ulang tahun selama periode tersebut. • Jika ulang tahun diatur menjadi 29 Februari, maka Proxy akan mendapatkan hadiah ulang tahun pada 28 Februari di tahun biasa dan pada 29 Februari di tahun kabisat."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/06/24/6b62337c9b93a6496552accbe24e2f57_1485946905627752439_transformed.jpg",
-      "startsAt": "2026-07-01T21:30:00.000Z",
-      "endsAt": "2026-07-28T14:59:59.000Z",
-      "postedAt": "2026-07-01T21:30:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news",
-      "archivedAt": "2026-07-28T15:01:33.549Z"
     }
   ]
 }
