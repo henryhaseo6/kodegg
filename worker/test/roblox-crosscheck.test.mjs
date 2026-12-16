@@ -14,3 +14,14 @@ test("Techwiser: kode aktif sebelum judul Expired, kode expired sesudahnya (tand
   assert.ok(!a.has("lily") && !a.has("turkey"));
   assert.ok(x.has("lily") && x.has("turkey"));
 });
+
+test("pemisah expired memakai JUDUL, bukan tulisan 'expired codes' di <head>", () => {
+  const html = `<html><head><meta name="description" content="All working codes plus expired codes list"></head><body>
+    <h2 id="h-active-blox-fruits-codes">Active Blox Fruits Codes</h2><ul><li><strong>KITT_RESET</strong>: stat reset</li></ul>
+    <p>Check the expired codes below.</p>
+    <h3 id="h-expired-blox-fruits-codes">Expired Blox Fruits Codes</h3><ul><li><strong>OLDCODE</strong></li></ul></body></html>`;
+  assert.ok(activeCodes(html).has("kitt_reset"), "kode aktif tak ikut terbaca expired");
+  assert.ok(!activeCodes(html).has("oldcode"));
+  assert.ok(expiredCodes(html).has("oldcode"));
+  assert.ok(!expiredCodes(html).has("kitt_reset"));
+});
