@@ -13,17 +13,15 @@
 //
 // Reward VERBATIM dari sumber; yang paling lengkap (bukan generik "free rewards")
 // menang. Casing kode diambil dari pockettactics (selalu salah satu sumber →
-// stabil lintas-run untuk codeKey). Situs editorial 403 ke bot-UA → pakai
-// browser-UA. Tanpa tanggal per-kode → firstSeenAt diisi worker.
+// stabil lintas-run untuk codeKey). Bot memperkenalkan diri apa adanya (UA
+// jujur, lihat http.mjs); yang dulu tampak "403 ke bot-UA" ternyata blokir IP.
+// Tanpa tanggal per-kode → firstSeenAt diisi worker.
 //
 // Menambah game: tambah entri di GAMES_CFG dengan ≥2 slug situs. Menambah situs:
 // tambah adapter di SITES (harus punya pemisah section aktif/expired yang jelas).
 
 import { fetchAsBrowser } from "../http.mjs";
 
-const UA =
-  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-  "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 // Garis bawah diizinkan (Des 2026): kode Epic Seven memakainya (OUR8TH_EPIC,
 // 8TH_ANN, E7WC_STANDTOLAST) dan dulu terbuang diam-diam di sini.
 const CODE_RE = /^[A-Za-z0-9_]{4,30}$/;

@@ -12,12 +12,10 @@
 // Menambah situs: tambah entri di SITES (name + url(slug)). Slug = slug game
 // Roblox (mis. "blox-fruits"); tiap situs menyusun path-nya sendiri.
 
-const UA =
-  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-  "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 const CODE_RE = /^[A-Za-z0-9_!.\- ]{3,40}$/;
 const EXTRACTORS = [
-  /<strong>([^<]{3,40})<\/strong>/gi, // pockettactics/gamerant/tryhardguides
+  /<strong>([^<]{3,40})<\/strong>/gi, // pockettactics/gamerant/beebom/techwiser
   /<code[^>]*>([^<]{3,40})<\/code>/gi, // sebagian situs pakai <code>
   /<td[^>]*>([^<]{3,40})<\/td>/gi, // tabel (pcgamesn)
 ];
@@ -85,10 +83,11 @@ function robloxDenActive(html) {
 // gamerant paling lengkap; pockettactics stabil; pcgamesn/progameguides parsial.
 const SITES = [
   { name: "Pocket Tactics", url: (s) => `https://www.pockettactics.com/${s}/codes` },
-  { name: "Try Hard Guides", url: (s) => `https://tryhardguides.com/${s}-codes/` },
   { name: "Game Rant", url: (s) => `https://gamerant.com/${s}-codes/` },
   { name: "PCGamesN", url: (s) => `https://www.pcgamesn.com/${s}/codes` },
-  { name: "Pro Game Guides", url: (s) => `https://progameguides.com/roblox/${s}-codes/` },
+  // Try Hard Guides & Pro Game Guides DIBUANG (16 Des 2026): keduanya 403 ke
+  // semua klien — UA jujur maupun Chrome, dari IP rumah juga — jadi tiap
+  // cross-check cuma menambah dua permintaan gagal.
   // Techwiser (16 Des 2026): ±1.234 game Roblox, halaman "roblox-<slug>-codes".
   // Riset sampel 25 game: 24 tercakup, 10 kali memuat kode 6–24 jam lebih dulu
   // dari sumber primer kita, dan punya daftar Expired (<strong> di dalam <li>).

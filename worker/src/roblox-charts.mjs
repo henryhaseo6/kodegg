@@ -14,7 +14,7 @@ const uuid = () =>
   (globalThis.crypto?.randomUUID?.() ??
     `kodegg-${Date.now()}-${Math.floor(Math.random() * 1e9)}`);
 
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
+const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 
 /**
  * Game unik lintas SEMUA sort (26 kategori, di-paginate), urut CCU menurun.

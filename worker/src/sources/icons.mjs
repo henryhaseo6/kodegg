@@ -51,8 +51,8 @@ async function appleIcon(meta, ua) {
 // --- Adapter 2: Play Store (og:image) ---
 async function playIcon(meta, ua) {
   if (!meta.androidId) throw new Error("tanpa androidId");
-  const browserUA =
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36";
+  // Dulu meniru Chrome; Play Store menjawab UA jujur sama persis (diuji 16 Des 2026).
+  const browserUA = "KodeGGBot/1.0 (+https://kodegg.com)";
   const res = await fetch(
     `https://play.google.com/store/apps/details?id=${encodeURIComponent(meta.androidId)}&hl=en`,
     { headers: { "User-Agent": browserUA } },

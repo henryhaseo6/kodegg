@@ -7,13 +7,14 @@
 // pernah masuk (kasus nyata: data Whiteout beku 3 hari, kode JULHD2026JP tak
 // pernah terdeteksi → tak ada notif & tak ada video).
 //
-// Solusinya: kirim header selayaknya browser sungguhan. Ini BUKAN penyamaran
-// untuk menembus larangan — halaman yang diambil publik, tanpa login, dan hanya
-// dibaca sesekali per jam; header bot minimalis kita saja yang jadi pemicu
-// heuristik. Kalau suatu saat tetap 403, jalan berikutnya: proksi lewat
-// Cloudflare Worker milik sendiri (IP-nya tak diblokir, lihat cron/worker.js).
-const BROWSER_UA =
-  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
+// Dulu header di sini MENIRU Chrome. Sejak 16 Des 2026 bot memperkenalkan diri
+// apa adanya (audit masalah 7, keputusan pemilik situs: bot harus jujur). Diuji
+// hari itu ke 24 situs tujuan dari IP rumah: tak satu pun membedakan UA jujur
+// dari Chrome — status & isi sama; yang menolak (Try Hard Guides, Pro Game
+// Guides) menolak keduanya. Pemblokiran yang tersisa memang soal RENTANG IP
+// (lihat proxy di bawah), bukan UA. Header Accept tetap dikirim: itu wajar,
+// bukan penyamaran.
+const BROWSER_UA = "KodeGGBot/1.0 (+https://kodegg.com)";
 
 /** URL proxy untuk sebuah target, atau null bila proxy belum dikonfigurasi. */
 export function proxyUrl(url) {

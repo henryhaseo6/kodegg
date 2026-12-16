@@ -9,9 +9,7 @@
 // Roblox sudah lama menghentikan promo code baru → aktif biasanya sangat sedikit;
 // sisanya arsip (database). Verified = dikonfirmasi ≥2 sumber.
 
-const UA =
-  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-  "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 const CODE_OK = /^[A-Za-z0-9]{4,30}$/;
 
 async function get(url) {
