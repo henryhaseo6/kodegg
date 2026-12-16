@@ -228,3 +228,80 @@ Catatan AI: Deskripsi tidak menyebut kode redeem; hanya menyebut 'Codes ... Soci
 
 **Tanpa kode & tanpa catatan (1):** คนใต้เนทีฟ - Native Southerner (game baru dipantau / potret pertama)
 
+## 2026-12-16 11:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 7 deskripsi · 9 kode · 9 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · +1 Anime Destroy Planet — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **PLANET** · +1 Anime Destroy Planet — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CHIBILOVER** · +1 Anime Destroy Planet — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **rushmode10** · +1 Crush The Floor! — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **christmasgift** · +1 Crush The Floor! — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **tysanta** · +1 Crush The Floor! — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** · Decorate a Cake — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **World6** · Grow Every Bite 2 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **Wings** · Grow Every Bite 2 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### +1 Anime Destroy Planet · 2298 pemain · [deskripsi](https://www.roblox.com/games/82536815219946/)
+Versi 2026-12-16 11:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **PLANET** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **CHIBILOVER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### +1 Crush The Floor! · 2058 pemain · [deskripsi](https://www.roblox.com/games/110792589958288/)
+Versi 2026-12-16 11:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **rushmode10** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **christmasgift** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **tysanta** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Brainrot Tower Defense · 0 pemain · [deskripsi](https://www.roblox.com/games/126676340177272/)
+Versi 2026-12-16 11:04 UTC · berubah +14/−12 baris
+  + `[Mateoo Pass]!`
+  + `🧬 3 New Units!`
+  + `🧂 Raram + Evolution (Mythic)`
+  + `🍯 Garama + Evolution (Mythic)`
+  + `📷 Shpioniro Golubiro + Evolution (Secret)`
+  + `📅 Updates Saturday @ 1 PM EST`
+  + `👍 HUGE UPDATE AT 40,000 LIKES`
+  + `💎 Premium players get 2x gems in the AFK zone!`
+  + `Welcome To Brainrot Tower Defense!`
+  + `🚀 Summon Italian Brainrot animals to fight enemies!`
+  + `🔥 Beat multiple difficulties for rewards!`
+  + `🤩 Level up and evolve animals to make them stronger!`
+  − `🗣️ Welcome to Brainrot Tower Defense`
+  − `👍 Like the game and join the group`
+  − `How to Play:`
+  − `🦈 Place your Brainrot!`
+  − `💰 Defeat enemies to earn money!`
+  − `🚀 Evolve your Brainrot!`
+  − `🎉 Win the battle!!!! 🎉`
+  − `🤼‍♂Invite your friends to help you defend your base!`
+  − `🚀 RELEASE CODE:  bbtd`
+  − `📝Join the Social Links to see Announcement and Updates`
+  − `🛠️ Weekly Updates`
+  − `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+Kode: tidak ada
+Catatan AI: Target 40,000 likes untuk update besar bukan kode.
+
+### Decorate a Cake · 3258 pemain · [deskripsi](https://www.roblox.com/games/80782665641688/)
+Versi 2026-12-16 11:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — hadiah: a free $1,000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Grow Every Bite 2 · 3890 pemain · [deskripsi](https://www.roblox.com/games/77074908221176/)
+Versi 2026-12-16 11:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **World6** — hadiah: 10 free spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **Wings** — hadiah: 30 min of 2x Size — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Steal an Anime Pack · 50095 pemain · [deskripsi](https://www.roblox.com/games/133151378618377/)
+Versi 2026-12-16 11:04 UTC · berubah +1/−1 baris
+  + `🚨 NEW CODES at 85K LIKES! 🚨`
+  − `🚨 NEW CODES at 80K LIKES! 🚨`
+Kode: tidak ada
+Catatan AI: NEW CODES hanya dijanjikan di 85K likes, belum ada kode yang ditulis.
+
+**Tanpa kode & tanpa catatan (1):** Pixel Blade (berubah +1/−1 baris)
+
