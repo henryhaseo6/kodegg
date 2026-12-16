@@ -66,17 +66,21 @@ function susunLaporan(r, { label, sisa }) {
   const aktifPer = {}, arsipPer = {};
   for (const c of rb.active ?? []) (aktifPer[c.game] ??= []).push(c.code);
   for (const c of rb.archive ?? []) (arsipPer[c.game] ??= []).push(c.code);
+  // Nasib kode di halaman game (susunan 16 Des 2026, lib/roblox.mjs → resmi):
+  // semua kode yang tertulis di deskripsi tampil di kelompok "Kode resmi" paling
+  // atas — kecuali yang sudah diarsip sumber.
   const nasib = (g, k) => {
     const { jenis, cocok } = golongkanKode(k, aktifPer[g], arsipPer[g]);
-    // Sama dengan situs: singkatan ejaan sumber → ejaan lain di kartu aktif.
     const mirip = jenis === "baru" ? kodeMirip(k, aktifPer[g]) : null;
-    if (mirip) return `singkatan sumber: kode aktif ${mirip} (mis. P4 vs Part4) → tampil sebagai ejaan lain di kartu itu`;
+    if (mirip) return `TERKONFIRMASI — sumber lain menyingkatnya ${mirip} → Kode resmi, ${mirip} jadi ejaan lain`;
     return {
-      aktif: "sudah aktif di situs",
-      "ejaan-aktif": `ejaan lain dari kode aktif ${cocok} → tampil sebagai ejaan lain`,
-      arsip: "ada di ARSIP (expired) → tidak tampil",
-      "ejaan-arsip": `mirip kode ARSIP ${cocok} → tampil sebagai kode deskripsi`,
-      baru: "BELUM ADA di data kita → tampil sebagai kode deskripsi",
+      aktif: "TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)",
+      "ejaan-aktif": `TERKONFIRMASI — sumber lain menulisnya ${cocok} → Kode resmi, ${cocok} jadi ejaan lain`,
+      arsip: "ada di ARSIP (expired) di sumber → tidak tampil",
+      // Kata kunci "BELUM ADA", "mirip kode ARSIP", "ejaan lain" dipakai
+      // instruksi jadwal untuk memutuskan commit memicu deploy (tanpa [skip ci]).
+      "ejaan-arsip": `BELUM ADA di sumber lain (mirip kode ARSIP ${cocok}) → Kode resmi, badge DESKRIPSI RESMI saja`,
+      baru: "BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja",
     }[jenis];
   };
   const { teksPer, lamaPer } = petaRiwayat();
