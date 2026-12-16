@@ -1,6 +1,13 @@
 {
- "updatedAt": "2026-12-16T20:07:42.509Z",
- "lastId": "1582843372647882824",
+ "updatedAt": "2026-12-16T21:11:39.933Z",
+ "channel": [
+  "1582806347139907654",
+  "1582830229150499087"
+ ],
+ "lastIds": {
+  "1582806347139907654": "1582843372647882824",
+  "1582830229150499087": "1582855355585531945"
+ },
  "pesan": [
   {
    "id": "1582820594087497852",
@@ -221,6 +228,111 @@
    "url": null,
    "kandidat": [],
    "cuplikan": "Toilet Tower Defense #〔🔔〕update-logs"
+  },
+  {
+   "id": "1582830319378366465",
+   "waktu": "2026-12-16T18:42:35.705000+00:00",
+   "jenis": "follow",
+   "server": "Nosniy Games #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1582830352529883259",
+   "waktu": "2026-12-16T18:42:43.609000+00:00",
+   "jenis": "follow",
+   "server": "Nosniy Games #updates",
+   "kandidat": []
+  },
+  {
+   "id": "1582843493087314095",
+   "waktu": "2026-12-16T19:34:56.562000+00:00",
+   "jenis": "follow",
+   "server": "Toilet Tower Defense #〔🎉〕announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1582844846929084510",
+   "waktu": "2026-12-16T19:40:19.343000+00:00",
+   "jenis": "follow",
+   "server": "BIG Games #📢｜game-news",
+   "kandidat": []
+  },
+  {
+   "id": "1582846154301898834",
+   "waktu": "2026-12-16T19:45:31.045000+00:00",
+   "jenis": "follow",
+   "server": "Dress To Impress ❄ #📣・announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1582846222299959423",
+   "waktu": "2026-12-16T19:45:47.257000+00:00",
+   "jenis": "follow",
+   "server": "Dress To Impress ❄ #🔍・sneak-peeks",
+   "kandidat": []
+  },
+  {
+   "id": "1582846319167545377",
+   "waktu": "2026-12-16T19:46:10.352000+00:00",
+   "jenis": "follow",
+   "server": "Dress To Impress ❄ #🖊・change-logs",
+   "kandidat": []
+  },
+  {
+   "id": "1582846940117467240",
+   "waktu": "2026-12-16T19:48:38.398000+00:00",
+   "jenis": "follow",
+   "server": "Dress To Impress ❄ #🎟・codes",
+   "kandidat": []
+  },
+  {
+   "id": "1582848903806586914",
+   "waktu": "2026-12-16T19:56:26.578000+00:00",
+   "jenis": "follow",
+   "server": "Genshin Impact Official #genshin-twitter",
+   "kandidat": []
+  },
+  {
+   "id": "1582850479636086908",
+   "waktu": "2026-12-16T20:02:42.285000+00:00",
+   "jenis": "follow",
+   "server": "Honkai: Star Rail Official #twitter-feed",
+   "kandidat": []
+  },
+  {
+   "id": "1582850546803679416",
+   "waktu": "2026-12-16T20:02:58.299000+00:00",
+   "jenis": "follow",
+   "server": "Honkai: Star Rail Official #redemption-codes",
+   "kandidat": []
+  },
+  {
+   "id": "1582851358460219515",
+   "waktu": "2026-12-16T20:06:11.813000+00:00",
+   "jenis": "follow",
+   "server": "Whiteout Survival #🎁giftcodes",
+   "kandidat": []
+  },
+  {
+   "id": "1582851973798035588",
+   "waktu": "2026-12-16T20:08:38.521000+00:00",
+   "jenis": "follow",
+   "server": "Whiteout Survival #📱social_media_feed",
+   "kandidat": []
+  },
+  {
+   "id": "1582854999698968678",
+   "waktu": "2026-12-16T20:20:39.952000+00:00",
+   "jenis": "follow",
+   "server": "Reverse: 1999 #📢announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1582855355585531945",
+   "waktu": "2026-12-16T20:22:04.802000+00:00",
+   "jenis": "follow",
+   "server": "Reverse: 1999 #twitter-feed",
+   "kandidat": []
   }
  ]
 }
