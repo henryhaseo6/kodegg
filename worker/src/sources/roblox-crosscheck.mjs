@@ -76,6 +76,22 @@ const SITES = [
   { name: "Game Rant", url: (s) => `https://gamerant.com/${s}-codes/` },
   { name: "PCGamesN", url: (s) => `https://www.pcgamesn.com/${s}/codes` },
   { name: "Pro Game Guides", url: (s) => `https://progameguides.com/roblox/${s}-codes/` },
+  // Techwiser (16 Des 2026): ±1.234 game Roblox, halaman "roblox-<slug>-codes".
+  // Riset sampel 25 game: 24 tercakup, 10 kali memuat kode 6–24 jam lebih dulu
+  // dari sumber primer kita, dan punya daftar Expired (<strong> di dalam <li>).
+  // Seperti situs editorial lain, daftar "aktif"-nya sering masih memuat kode
+  // yang sudah mati — jadi ia hanya MENGONFIRMASI (VERIFIED) & MERAGUKAN, tak
+  // pernah menambah atau membunuh kode sendirian.
+  // URL-nya tak seragam: kebanyakan "roblox-<slug>-codes", sebagian "<slug>-codes"
+  // (Blox Fruits), dan slug kita sendiri kadang sudah berawalan "roblox-"
+  // (Rivals, Fish It). Dicoba berurutan; yang pertama 200 dipakai.
+  {
+    name: "Techwiser",
+    urls: (s) => {
+      const dasar = s.replace(/^roblox-/, "");
+      return [`https://techwiser.com/roblox-${dasar}-codes/`, `https://techwiser.com/${dasar}-codes/`];
+    },
+  },
 ];
 
 /**
@@ -91,7 +107,12 @@ export async function crossCheckActive(slug) {
   await Promise.all(
     SITES.map(async (site) => {
       try {
-        const html = await fetchHtml(site.url(slug));
+        // `urls` = beberapa calon alamat (lihat Techwiser); yang pertama berhasil dipakai.
+        let html = null;
+        for (const u of site.urls ? site.urls(slug) : [site.url(slug)]) {
+          try { html = await fetchHtml(u); break; } catch { /* calon berikutnya */ }
+        }
+        if (html == null) return;
         const codes = (site.extract ?? activeCodes)(html);
         if (codes.size) {
           for (const c of codes) set.add(c);
@@ -105,3 +126,6 @@ export async function crossCheckActive(slug) {
   );
   return { set, bySite, expiredSet };
 }
+
+// Untuk uji & pengukuran (tanpa jaringan).
+export { activeCodes, expiredCodes };
