@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-16T04:03:33.282Z",
+  "updatedAt": "2026-12-16T05:02:28.032Z",
   "counts": {
     "active": 84,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "For a New World Never Forsaken by Gods",
+        "id": "Demi Dunia Baru yang Takkan Ditinggalkan Para Dewa"
+      },
+      "excerpt": {
+        "en": "\"Cast off the shackles named 'curse,' and embrace a dawn unstained.\" Archon Quests Chapter VII, \"To a Dawn Unstained\" and \"The World She Loves,\" are now available.",
+        "id": "\"Lepaskan belenggu yang disebut 'kutukan', dan sambut sebuah fajar tanpa cela.\" Quest Archon Chapter VII: \"Menuju Fajar Tanpa Cela\" & \"Dunia yang Ia Cintai\" kini telah dibuka."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/72a7f0c7755617492eb285d6d7b5e1cb_411514864294297581.jpeg",
+      "url": "https://www.hoyolab.com/article/47811503",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T04:05:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -258,22 +274,6 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
       "url": "https://www.hoyolab.com/article/47788144",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-14T04:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Version 7.3 Event Wishes Notice - Phase I",
-        "id": "Pengumuman Event Permohonan Versi 7.3: Edisi 1"
-      },
-      "excerpt": {
-        "en": "Event Wish \"Darkest Night Turns to Dawn\" - Boosted Drop Rate for \"Frostcrown Revival\" Anastasya (Cryo)! Travelers, stock up on weapons and characters in the event wish to make your",
-        "id": "Permohonan \"Fajar Menyibak Malam Abadi\": Persentase Perolehan \"Frostcrown Revival\" Anastasya (Cryo) Meningkat Drastis! Dapatkan Senjata dan Karakter di Event Permohonan untuk membu"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/4f48649c74c91ff713530e24eb73a171_6006065001460736737.jpg",
-      "url": "https://www.hoyolab.com/article/47788145",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-14T04:00:06.000Z"
     },
