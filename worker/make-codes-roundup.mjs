@@ -15,6 +15,7 @@ import { ikonRobloxBesar } from "./video/ikon-besar.mjs";
 import { localisasiID } from "./video/meta-long.mjs";
 import { simpanPending, buangPending, ambilPending } from "./video/pending-thumbs.mjs";
 import { sudahDibuat, catatDibuat } from "./src/video-harian.mjs";
+import { diragukan } from "./video/saring-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ARG = Object.fromEntries(process.argv.slice(2).map((a) => { const m = a.match(/^--([^=]+)(?:=(.*))?$/); return m ? [m[1], m[2] ?? "1"] : [a, "1"]; }));
@@ -67,7 +68,10 @@ function loadGames() {
   const winNew = (c) => { const s = Number(c.srcNewAt) || 0; return c.srcNew === true && s > 0 && s >= DATEms - 864e5 && s <= DATEms + 864e5; };
   const byGame = {};
   for (const c of (db.active || [])) { // hanya kode AKTIF (redeemable) — bukan arsip expired
-    if (!c.game || !c.code || c.check) continue; // c.check = badge "CEK DULU" → jangan masuk video
+    // Badge "CEK DULU" (check ATAU srcCheck) → jangan masuk video. Dulu cuma
+    // `c.check`, jadi kode yang Den/aturan kita ragukan (srcCheck) bocor ke
+    // roundup — kebocoran yang sama yang sudah ditambal di make-videos.mjs.
+    if (!c.game || !c.code || diragukan(c)) continue;
     if (wibDay(c.firstSeenAt) !== DATE) continue; // JANGKAR: hari pertama ke-detect (WIB) == DATE
     const big = (G[c.game]?.players || 0) >= MINP && winDate(c);
     // EST dulu cuma `!c.bulk`, dengan asumsi: kode non-bulk yang baru kita lihat
