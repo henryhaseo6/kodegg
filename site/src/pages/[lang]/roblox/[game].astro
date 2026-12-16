@@ -112,8 +112,8 @@ const faqs = [
   {
     q: id ? `Ada berapa kode ${gname} yang aktif sekarang?` : `How many ${gname} codes are active now?`,
     a: id
-      ? `Saat ini ada ${g.active.length} kode aktif${g.verifiedCount ? ` (${g.verifiedCount} terverifikasi lewat cross-check)` : ""} dan ${g.archive.length} kode di arsip. Diperbarui otomatis tiap jam.`
-      : `There are ${g.active.length} active codes${g.verifiedCount ? ` (${g.verifiedCount} cross-check verified)` : ""} and ${g.archive.length} archived right now. Updated automatically every hour.`,
+      ? `Saat ini ada ${g.active.length} kode aktif${g.verifiedCount ? ` (${g.verifiedCount} terverifikasi)` : ""} dan ${g.archive.length} kode di arsip. Diperbarui otomatis tiap jam.`
+      : `There are ${g.active.length} active codes${g.verifiedCount ? ` (${g.verifiedCount} verified)` : ""} and ${g.archive.length} archived right now. Updated automatically every hour.`,
   },
   {
     q: id ? `Kenapa kode ${gname} tidak bisa dipakai?` : `Why isn't my ${gname} code working?`,
@@ -280,7 +280,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             )}
           </div>
           {g.verifiedCount > 0 && (
-            <p class="gp-legend"><b>VERIFIED</b> {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check)." : "= code also confirmed active by an editorial site (cross-check)."}</p>
+            <p class="gp-legend"><b>VERIFIED</b> {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check) atau tertulis di deskripsi resmi game." : "= code also confirmed active by an editorial site (cross-check) or written in the game's official description."}</p>
           )}
           <div class="gp-sisa" data-sisa hidden>
             <span class="gp-lbl">{id ? "HADIAH YANG BELUM KAMU AMBIL" : "REWARDS YOU HAVEN'T CLAIMED"}</span>
