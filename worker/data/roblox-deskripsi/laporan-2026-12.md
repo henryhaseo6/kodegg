@@ -140,3 +140,14 @@ Versi 2026-12-15 21:03 UTC · berubah +15/−10 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem. Deskripsi hanya menyebut Christmas Event dan hadiah gratis harian (daily rewards, spin wheel), tanpa teks yang diketik pemain.
 
+## 2026-12-16 04:06 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 3 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Get Huge Simulator · 98 pemain · [deskripsi](https://www.roblox.com/games/4032944086/)
+Versi 2026-12-15 22:03 UTC · berubah +0/−1 baris
+  − `- 🎃 "PumpkinLift" for 300M Gems and more!`
+Kode:
+- **AFK** — hadiah: 5 hours of Auto-Lift — sudah aktif di situs
+
+**Tanpa kode & tanpa catatan (2):** Ascendia Online (game baru dipantau / potret pertama) · Noob Experiment: Warzone (berubah +1/−0 baris)
+
