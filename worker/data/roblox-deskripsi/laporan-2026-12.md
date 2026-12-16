@@ -460,3 +460,31 @@ Versi 2026-12-16 17:02 UTC · berubah +1/−0 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang diketik. 'Like and join the group for exclusive rewards' adalah ajakan tanpa kode; RIA25 dan RIA26 adalah label penghargaan, bukan kode.
 
+## 2026-12-16 18:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **220KLIKES** · CRAZY 8 Ball — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Be NPC or Die · 801 pemain · [deskripsi](https://www.roblox.com/games/11276071411/)
+Versi 2026-12-16 18:03 UTC · berubah +1/−1 baris
+  + `💣 CRIMINAL: Complete tasks and sabotage the town, while avoiding being caught by the Sheriffs. Act normal!`
+  − `💣 CRIMINAL: Complete tasks and sabotage the town, while avoiding being caught by the Sheriffs.`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem. 'Join the group for a free in-game item and 500 cash' adalah syarat gabung grup, bukan kode yang diketik.
+
+### CRAZY 8 Ball · 4739 pemain · [deskripsi](https://www.roblox.com/games/107430170196919/)
+Versi 2026-12-16 18:03 UTC · berubah +4/−4 baris
+  + `THANK YOU FOR 220K LIKES!`
+  + `🎟️ USE CODE “220KLIKES” FOR 5 FREE SPINS + A MYSTERY BLOCK!`
+  + `🔓 NEXT CODE AT 240K LIKES!`
+  + `Still working code: 200KLIKES`
+  − `THANK YOU FOR 200K LIKES!`
+  − `🎟️ USE CODE “200KLIKES” FOR 10 FREE SPINS + AN EPIC LUCKY BLOCK!`
+  − `🔓 NEXT CODE AT 220K LIKES!`
+  − `Still working code: 180KLIKES`
+Kode:
+- BARU · **220KLIKES** — hadiah: 5 FREE SPINS + A MYSTERY BLOCK — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **200KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 200KLIKES ditulis 'Still working code' tanpa hadiah, jadi hadiah tidak diisi. 'NEXT CODE AT 240K LIKES' adalah target like, bukan kode.
+
