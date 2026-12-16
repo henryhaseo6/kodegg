@@ -437,6 +437,30 @@ async function fetchHtml(url, opts = {}) {
 // Casing kanonik + reward VERBATIM. pockettactics diutamakan (tracker utama,
 // frasa reward paling konsisten/detail); baru fallback ke reward terpanjang
 // non-generik dari sumber lain. Semua kandidat sama-sama verbatim dari sumbernya.
+/**
+ * Suara "aktif" per kode dari situs-situs yang berhasil dibaca. Satu SITUS =
+ * satu suara, berapa kali pun ia menulis kode itu. Dulu tiap BARIS dihitung,
+ * jadi situs yang memuat kode yang sama di dua tabel (mis. tabel "kode baru" +
+ * daftar lengkap) lolos syarat ≥2 sumber sendirian. Diukur 16 Des 2026:
+ * 8 kode aktif hanya dari pocketgamer (Dragon Traveler CODE888, SJGIFT66, …;
+ * Lords Mobile MOUNTSGOBRR).
+ * @returns {Map<string,{count:number,cands:object[]}>} kunci = kode HURUF BESAR
+ */
+export function hitungSuara(ok) {
+  const votes = new Map();
+  for (const r of ok) {
+    for (const { code, reward: rw, endsAt } of r.active) {
+      if (!CODE_RE.test(code) || NOISE.test(code)) continue;
+      const k = code.toUpperCase();
+      const v = votes.get(k) || { count: 0, situs: new Set(), cands: [] };
+      if (!v.situs.has(r.site)) { v.situs.add(r.site); v.count += 1; }
+      v.cands.push({ code, reward: rw, site: r.site, endsAt: endsAt ?? null });
+      votes.set(k, v);
+    }
+  }
+  return votes;
+}
+
 function pickCanonical(cands) {
   const pt = cands.find((c) => c.site === "pockettactics");
   const code = (pt || cands[0]).code;
@@ -494,17 +518,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
         }
 
         // Hitung suara "aktif" per kode + kumpulkan section expired (union).
-        const votes = new Map(); // UPPER → { count, cands:[{code,reward,site}] }
-        for (const r of ok) {
-          for (const { code, reward: rw, endsAt } of r.active) {
-            if (!CODE_RE.test(code) || NOISE.test(code)) continue;
-            const k = code.toUpperCase();
-            const v = votes.get(k) || { count: 0, cands: [] };
-            v.count += 1;
-            v.cands.push({ code, reward: rw, site: r.site, endsAt: endsAt ?? null });
-            votes.set(k, v);
-          }
-        }
+        const votes = hitungSuara(ok);
         const expiredUnion = new Set();
         const ejaanMati = new Map(); // HURUF BESAR → ejaan asli dari sumber
         for (const r of ok)

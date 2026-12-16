@@ -140,5 +140,8 @@ export async function fetchPromoCodes() {
     if (it.seenActive) active.push(shaped);
     else archive.push({ code: it.code, reward: it.item, sources: it.sources, sourceUrls: it.sourceUrls, status: "expired" });
   }
-  return { active, archive };
+  // roOk = halaman RoCodes (otoritas status) terbaca dan berisi kode. Pemanggil
+  // memakainya untuk membedakan "RoCodes bilang 0 kode aktif" (sah, simpan)
+  // dari "RoCodes gagal dibaca" (pertahankan data lama).
+  return { active, archive, roOk: ro.length > 0 };
 }
