@@ -312,6 +312,32 @@ export const SITES = {
       return { active, expired };
     },
   },
+  beebom: {
+    // Beebom (WordPress), ditambah 16 Des 2026. Struktur stabil di semua halaman
+    // kodenya: section aktif dibuka <h2 id="h-all-new-…-codes">, tiap kode
+    // <li><strong>KODE</strong>: hadiah (<mark>NEW</mark>) <button data-copy-text>
+    // (sebagian halaman tanpa hadiah/tombol: Legend of Mushroom), dan daftar
+    // expired di bawah <h3 id="h-…expired…"> berisi <li>KODE</li> polos. Section
+    // tambahan di antaranya (mis. "Wuthering Waves 3.7 Livestream Codes") ikut
+    // dihitung aktif. Daftar expired-nya panjang (Whiteout 112, CookieRun 37 kode
+    // yang belum pernah kita catat) — nilai utamanya sebagai saringan kedaluwarsa.
+    url: (slug) => `https://beebom.com/${slug}/`,
+    parse(html) {
+      const iA = html.search(/<h2[^>]*id="h-[^"]*(?:new|active|working)[^"]*codes[^"]*"/i);
+      const iE = html.search(/<h[23][^>]*id="h-[^"]*expired[^"]*"/i);
+      const akhirA = iE > iA ? iE : html.indexOf('<h2 id="h-how-to', iA + 1);
+      const aHtml = iA >= 0 ? html.slice(iA, akhirA > iA ? akhirA : undefined) : "";
+      const sisaE = iE >= 0 ? html.slice(iE) : "";
+      const eHtml = sisaE ? sisaE.slice(0, (sisaE.slice(4).search(/<h2/i) + 4) || undefined) : "";
+      const active = [];
+      for (const m of aHtml.matchAll(/<li>\s*<strong>([A-Za-z0-9_]{4,30})<\/strong>([^<]*)/g)) {
+        active.push({ code: m[1], reward: reward(m[2].replace(/\(\s*$/, "")) || null });
+      }
+      const expired = [];
+      for (const m of eHtml.matchAll(/<li>\s*(?:<strong>)?([A-Za-z0-9_]{4,30})(?:<\/strong>)?\s*(?:<\/li>|[:(\-–])/g)) expired.push(m[1]);
+      return { active, expired, kosongSah: iA >= 0 };
+    },
+  },
   dexerto: {
     // Tabel: <td>…<strong>CODE</strong>…</td>. Reward di kolom terpisah
     // (diabaikan; diambil dari sumber lain berformat "CODE - reward"). Heading
@@ -384,7 +410,7 @@ export const GAMES_CFG = {
     // saat wuwastatus 403/berubah layout, kode tetap masuk lewat cross-check.
     // progameguides dibuang (Des 2026): 403 ke semua klien sejak Agu 2026, cuma
     // menambah baris gagal tiap jam. Dua sumber tersisa sudah cukup.
-    sources: { pocketgamer: "wuthering-waves/codes", game8: "Wuthering-Waves" },
+    sources: { pocketgamer: "wuthering-waves/codes", game8: "Wuthering-Waves", beebom: "wuthering-waves-redeem-codes" },
   },
   nte: {
     // Neverness to Everness — pendamping redeem-code-tracker. game8 & pocketgamer
@@ -414,7 +440,7 @@ export const GAMES_CFG = {
   // (terstruktur, ber-tanggal mati) + pocketgamer (diperbarui 5–12 Des).
   // Kode yang ada di daftar MATI salah satunya ikut mengarsipkan kode RCT.
   e7: { sources: { gameguide: "epic-seven-codes", pocketgamer: "epic-seven/codes", memuplay: "epic-seven-codes" } },
-  afkj: { sources: { gameguide: "afk-journey-codes", pocketgamer: "afk-journey/codes" } },
+  afkj: { sources: { gameguide: "afk-journey-codes", pocketgamer: "afk-journey/codes", beebom: "afk-journey-codes" } },
   dtrav: { sources: { gameguide: "dragon-traveler-codes", pocketgamer: "dragon-traveler/codes" } },
   sxs: { sources: { gameguide: "sword-x-staff-codes", pocketgamer: "sword-x-staff/codes" } },
   mongil: { sources: { gameguide: "mongil-star-dive-codes", pocketgamer: "mongil-star-dive/codes" } },
@@ -428,7 +454,7 @@ export const GAMES_CFG = {
   // aktif yang terbaca saat itu. Situs yang membaca 0 aktif tak dipasang
   // (Pocket Tactics AFK Arena: 61 expired, 0 aktif; Pocket Gamer Star Sailors).
   afka: { sources: { gameguide: "afk-arena-codes" /* 3 */, pocketgamer: "afk-arena/codes" /* 20 */, memuplay: "afk-arena-codes" /* 4 */ } },
-  endfield: { sources: { gameguide: "arknights-endfield-codes" /* 3 */, pocketgamer: "arknights-endfield/codes" /* 1 */, pockettactics: "arknights-endfield" /* 5 */ } },
+  endfield: { sources: { gameguide: "arknights-endfield-codes" /* 3 */, pocketgamer: "arknights-endfield/codes" /* 1 */, pockettactics: "arknights-endfield" /* 5 */, beebom: "arknights-endfield-codes" /* 4 */ } },
   evernight: { sources: { gameguide: "ever-night-reawakening-codes" /* 15 */, pocketgamer: "ever-night-reawakening/codes" /* 13, daftar polos */ } },
   isekai: { sources: { gameguide: "isekai-slow-life-codes" /* 12 */, pockettactics: "isekai-slow-life" /* 1, + 54 expired */, memuplay: "isekai-slow-life-codes" /* 5 */ } },
   starsail: { sources: { gameguide: "star-sailors-codes" /* 4 */, pockettactics: "star-sailors" /* 6 */, memuplay: "star-sailors-codes" /* 5 */ } },
@@ -458,15 +484,19 @@ export const GAMES_CFG = {
   // (9 Des), (2) kolom "berlaku sampai" → endsAt, kode lewat diarsip otomatis,
   // (3) punya section Expired. Kode tanpa tanggal tetap aktif sampai memuplay
   // memindah/menghapusnya. Tambah situs kedua → hapus minSumber.
-  wos: { minSumber: 1, sources: { memuplay: "whiteout-survival-codes" } },
+  wos: { minSumber: 1, sources: { memuplay: "whiteout-survival-codes", beebom: "whiteout-survival-codes" } },
   // GAME BARU Des 2026 — game.guide + pocketgamer, irisan aktif saat diuji:
   // Legend of Mushroom 17, BLEACH: Soul Resonance 6, Blue Archive 2 (dulu di-hold
   // karena sumber lama beda region; dua sumber ini sama-sama Global), CookieRun:
   // Kingdom 1. Versi tiap game & alasannya: worker/src/games.mjs.
   lom: { sources: { gameguide: "legend-of-mushroom-codes", pocketgamer: "legend-of-mushroom/codes" } },
-  ba: { sources: { gameguide: "blue-archive-codes", pocketgamer: "blue-archive/codes" } },
+  ba: { sources: { gameguide: "blue-archive-codes", pocketgamer: "blue-archive/codes", beebom: "blue-archive-codes" } },
   bsr: { sources: { gameguide: "bleach-soul-resonance-codes", pocketgamer: "bleach-soul-resonance/codes" } },
-  crk: { sources: { gameguide: "cookie-run-kingdom-codes", pocketgamer: "cookie-run-kingdom/codes" } },
+  crk: { sources: { gameguide: "cookie-run-kingdom-codes", pocketgamer: "cookie-run-kingdom/codes", beebom: "cookie-run-kingdom-codes" } },
+  // beebom (16 Des 2026) dipasang ke wuwa/afkj/endfield/wos/ba/crk — halaman
+  // yang daftar aktifnya ringkas & daftar expired-nya panjang. SENGAJA tidak ke
+  // Legend of Mushroom (74 "aktif", campur kode lama) dan Infinity Nikki (89
+  // "aktif", 31 di antaranya sudah lama kita arsipkan).
   // CODM/PUBG/Free Fire DI-HOLD: CODM butuh tag region Garena/Global (sumber tak
   // melabelinya andal); PUBG kode 24-72 jam & cuma 1 sumber fresh; Free Fire kode
   // harian region-locked tanpa sumber fresh yang misahin aktif/expired.
