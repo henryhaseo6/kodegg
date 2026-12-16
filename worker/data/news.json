@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-16T09:04:11.776Z",
+  "updatedAt": "2026-12-16T10:02:54.015Z",
   "counts": {
-    "active": 84,
+    "active": 87,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Maintenance Announcement and New Events Preview",
+        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
+      },
+      "excerpt": {
+        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
+        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "url": "https://www.hoyolab.com/article/47821414",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
+        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
+      },
+      "excerpt": {
+        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
+        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
+      "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "V7.3 Known Issues & Update",
+        "id": "V7.3 Perbaikan dan Optimalisasi Versi"
+      },
+      "excerpt": {
+        "en": "Dear Travelers: To ensure that all Travelers have the best-possible Genshin Impact experience, our developers continually make optimizations and bug fixes to the game based on Trav",
+        "id": "Dear Traveler: Untuk meningkatkan pengalaman bermain yang lebih baik dalam Genshin Impact, dengan berdasarkan masukan dari para Traveler, tim kami akan terus melakukan optimalisasi"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/87483ad422fc11179339c777cbc42c40_5514638840089918398.webp",
+      "url": "https://www.hoyolab.com/article/47820217",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T09:05:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -166,6 +214,22 @@
       "publishedAt": "2026-12-15T07:00:05.000Z"
     },
     {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!",
+        "id": "New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!"
+      },
+      "excerpt": {
+        "en": "Discover the environments and events of the new region!",
+        "id": "Discover the environments and events of the new region!"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797264000000/jkv1jt1xpu1a8k7ek6-1797308318003.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5937",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-15T04:27:33.000Z"
+    },
+    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -322,22 +386,6 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/e56eefd79d6dfb55a4899aac18d37c31_5401434306809350674.jpg",
       "url": "https://www.hoyolab.com/article/47788142",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-14T04:00:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Genius Invokation TCG\" The Forge Realm's Temper: Game of Wits",
-        "id": "Penempaan dan Latihan \"Genius Invokation TCG\": Adu Siasat"
-      },
-      "excerpt": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 Available throughout the entirety of Version 7.3 〓Eligibility〓 Adventure Rank 32 or above Complete Archon Quest Prologue: Act III \"Song of the Drag",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Dibuka selama v7.3 berlangsung 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 32 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga da"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/7c1b771e1ae3a4d32e4678b313edf881_7123204736261099424.jpg",
-      "url": "https://www.hoyolab.com/article/47788143",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-14T04:00:05.000Z"
     },
