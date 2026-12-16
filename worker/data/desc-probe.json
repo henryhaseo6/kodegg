@@ -11643,7 +11643,7 @@
   "200k": {
    "tulis": "200K",
    "pertama": 1785996161549,
-   "terakhir": "2026-12-03",
+   "terakhir": "2026-12-16",
    "n": 1,
    "awal": true
   },
@@ -59306,7 +59306,7 @@
   "200k": {
    "tulis": "200K",
    "pertama": 1795917981659,
-   "terakhir": "2026-12-03"
+   "terakhir": "2026-12-16"
   },
   "turkey": {
    "tulis": "Turkey",
@@ -63238,7 +63238,7 @@
   "200k": {
    "tulis": "200K",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-03",
+   "terakhir": "2026-12-16",
    "sudahPunya": true
   },
   "page": {
@@ -95478,6 +95478,17 @@
   "220k": {
    "tulis": "220K",
    "pertama": 1796796418804,
+   "terakhir": "2026-12-16"
+  },
+  "220klikes": {
+   "tulis": "220KLIKES",
+   "pertama": 1797444720420,
+   "terakhir": "2026-12-16",
+   "sudahPunya": true
+  },
+  "240k": {
+   "tulis": "240K",
+   "pertama": 1797444720420,
    "terakhir": "2026-12-16"
   }
  },
