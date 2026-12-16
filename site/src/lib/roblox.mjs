@@ -176,6 +176,15 @@ export const kodeDeskripsiPerGame = bacaDeskripsi;
 // dapat kode baru. Kalau langsung noindex, halamannya keluar-masuk indeks, dan
 // halaman yang pernah di-noindex butuh berminggu-minggu untuk kembali.
 const NOINDEX_SETELAH_HARI = 30;
+// ...TAPI game yang masih ramai tak pernah di-noindex (keputusan pemilik situs
+// 16 Des 2026). Orang tetap mencari "kode <game>" walau sedang tak ada kode,
+// halamannya tetap menjawab ("belum ada kode aktif, ini arsipnya, dicek tiap
+// jam"), dan begitu kode baru keluar halaman yang sudah terindeks langsung
+// siap — halaman yang pernah di-noindex butuh berminggu-minggu untuk kembali.
+// Saat diukur, aturan lama me-noindex Adopt Me (343 rb pemain) dan Murder
+// Mystery 2 (105 rb). Jatah crawl tetap dihemat dari game kecil yang mati.
+// Pemain 0/tak diketahui dihitung sepi.
+const PEMAIN_TETAP_INDEKS = 1000;
 
 // Kapan kode TERAKHIR sebuah game mati (expiredAt terbaru di arsipnya), ms.
 const kematianTerakhir = memoOnFiles(ARSIP, async () => {
@@ -187,11 +196,13 @@ const kematianTerakhir = memoOnFiles(ARSIP, async () => {
   return mati;
 });
 
-/** Layak diindeks: game masih ada di Roblox DAN (punya kode aktif ATAU kode
- * terakhirnya mati < NOINDEX_SETELAH_HARI hari lalu). */
-export function robloxIndexable({ activeCount, hilang, lastDeathMs }, now = Date.now()) {
+/** Layak diindeks: game masih ada di Roblox DAN (punya kode aktif ATAU masih
+ * ramai — ≥PEMAIN_TETAP_INDEKS pemain — ATAU kode terakhirnya mati
+ * < NOINDEX_SETELAH_HARI hari lalu). */
+export function robloxIndexable({ activeCount, hilang, lastDeathMs, players }, now = Date.now()) {
   if (hilang) return false;
   if (activeCount > 0) return true;
+  if ((players ?? 0) >= PEMAIN_TETAP_INDEKS) return true;
   return now - (lastDeathMs || 0) < NOINDEX_SETELAH_HARI * 864e5;
 }
 
@@ -370,7 +381,7 @@ const relatedIndex = memoOnFiles(ARSIP, async () => {
   for (const [id, g] of Object.entries(raw.games ?? {})) {
     // Game hilang & halaman ber-noindex tak ditawarkan: pembaca tak dapat kode
     // di sana, dan tautan internal lebih berguna ke halaman yang diindeks.
-    if (!robloxIndexable({ activeCount: aktif[id] ?? 0, hilang: !!g.hilangSejak, lastDeathMs: mati[id] ?? 0 })) continue;
+    if (!robloxIndexable({ activeCount: aktif[id] ?? 0, hilang: !!g.hilangSejak, lastDeathMs: mati[id] ?? 0, players: g.players ?? 0 })) continue;
     const it = { id, name: g.name, slug: g.slug ?? id, icon: robloxIconUrl(id), players: g.players ?? 0, activeCount: aktif[id] ?? 0, genre: g.genres?.[0] ?? "_" };
     (byGenre[it.genre] ??= []).push(it);
     semua.push(it);
@@ -538,6 +549,7 @@ export async function loadRobloxGame(slug) {
       activeCount: active.length,
       hilang: !!g.hilangSejak,
       lastDeathMs: ((await kematianTerakhir())[id] ?? 0),
+      players: g.players ?? 0,
     }),
   };
 }
