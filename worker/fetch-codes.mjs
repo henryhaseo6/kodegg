@@ -25,6 +25,7 @@ import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
 import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
+import { fetchYoutube } from "./src/sources/youtube.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
 // GamerPower (giveaway gift-pack) sengaja TIDAK dipakai di halaman kode: item-nya
@@ -57,7 +58,9 @@ async function main() {
   // permintaan gagal + peringatan; data kita tak memuat satu kode pun darinya.
   // Kode WuWa tetap dari wiki + Pocket Gamer + game8 + Beebom. Adapternya
   // (src/sources/wuwastatus.mjs) disimpan untuk dinyalakan lagi bila pulih.
-  const [hoyo, wiki, hylab, totw, cw, zc, rct, edi] = await Promise.all([
+  // YouTube resmi (16 Des 2026): baru Honkai Impact 3rd — kode ulang tahun di
+  // deskripsi videonya muncul 9–12 jam sebelum sumber lain (src/sources/youtube.mjs).
+  const [hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt] = await Promise.all([
     fetchHoyo({ userAgent: USER_AGENT, log }),
     fetchWiki({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchHoyolabCodes({ games: GAMES, userAgent: USER_AGENT, log }),
@@ -66,6 +69,7 @@ async function main() {
     fetchZenlessCodes({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchRedeemTracker({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchEditorial({ games: GAMES, log }),
+    fetchYoutube({ games: GAMES, userAgent: USER_AGENT, log }),
   ]);
 
   const curated = fetchCurated({ games: GAMES });
@@ -96,8 +100,11 @@ async function main() {
   // crimsonwitch tepat setelah API HoYo — reward terstruktur & tanggalnya
   // memperkaya/mengoreksi. zenlesscodes.com (khusus ZZZ) menyusul — sumber info
   // server (regions). HoYoLAB (mining) paling belakang — pelengkap saja.
+  // YouTube resmi PALING DEPAN: pernyataan developer sendiri, jadi tanggal
+  // (waktu video terbit) dan masa berlakunya (jam persis, UTC+8) yang dipakai.
+  // Reward-nya kosong — diisi sumber lain lewat combineCodes.
   let freshItems = combineCodes(
-    [...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...edi.items, ...wiki.items, ...totw.items, ...hylab.items],
+    [...yt.items, ...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...edi.items, ...wiki.items, ...totw.items, ...hylab.items],
     curated.items,
   );
 
@@ -111,9 +118,9 @@ async function main() {
   // menyimpan kunci expired-nya HURUF BESAR; dibanding case-sensitive, kode
   // berhuruf campuran ("Glory321") tak pernah tersaring walau sumber bilang mati.
   const expiredKeys = new Set(
-    [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...edi.expired].map((k) => k.toLowerCase()),
+    [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...edi.expired, ...yt.expired].map((k) => k.toLowerCase()),
   );
-  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems];
+  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems];
   const beforeExpiryFilter = freshItems.length;
   freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item, true)));
 
@@ -246,7 +253,7 @@ async function main() {
   // Kegagalan per-sumber HARUS terlihat: kalau senyap, data game itu beku diam-diam
   // (kasus nyata: whiteout 403 dari IP Actions selama 3 hari, tak ada yang sadar).
   // Di GitHub Actions, ::warning:: muncul di ringkasan run, bukan cuma di log.
-  const perSource = { hoyo, wiki, totw, cw, zc, rct, edi };
+  const perSource = { hoyo, wiki, totw, cw, zc, rct, edi, yt };
   const totalFailed = Object.values(perSource).reduce((n, r) => n + (r.failed ?? 0), 0);
   if (totalFailed) {
     // Sebut GAME-nya bila sumber bisa merinci (editorial) — "edi(4)" saja bikin
