@@ -11,7 +11,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ambilPesan, teksPesan, kandidatKode, asalPesan } from "./src/sources/discord.mjs";
+import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
@@ -54,6 +54,10 @@ export async function kodeKita() {
 
 /** Ubah pesan mentah jadi catatan feed. Murni, supaya mudah dites. */
 export function catatPesan(m, kita) {
+  // Pesan sistem "X has added <server> #<channel> to this channel" (type 12):
+  // tanda sebuah Follow tersambung — dicatat supaya kelihatan server mana saja
+  // yang sudah masuk feed, bukan sebagai pengumuman.
+  if (m.type === 12) return { id: m.id, waktu: m.timestamp ?? null, jenis: "follow", server: m.content ?? null, kandidat: [] };
   const asal = asalPesan(m, PETA_SERVER);
   const teks = teksPesan(m);
   const kenal = asal?.game ? kita.get(asal.game) : null;
@@ -76,28 +80,43 @@ async function main() {
     console.log("Discord belum di-set (DISCORD_BOT_TOKEN / DISCORD_FEED_CHANNEL) — lewati.");
     return;
   }
-  const lama = await baca(OUT, { updatedAt: null, lastId: null, pesan: [] });
-  let mentah;
+  const lama = await baca(OUT, { updatedAt: null, lastIds: {}, pesan: [] });
+  const sebabGagal = (e) => ({ 401: "token bot salah/kedaluwarsa", 403: "bot tak punya izin baca channel feed", 404: "ID channel feed salah" })[e.status] ?? e.message;
+  // Semua channel kode-resmi* di server KodeGG (batas 15 Follow per channel).
+  let daftar;
   try {
-    mentah = await ambilPesan({ token, channel, after: lama.lastId });
+    daftar = await channelFeed({ token, channel });
   } catch (e) {
-    const sebab = { 401: "token bot salah/kedaluwarsa", 403: "bot tak punya izin baca channel feed", 404: "ID channel feed salah" }[e.status] ?? e.message;
-    console.log(`::warning title=Feed Discord gagal::${sebab}`);
+    console.log(`::warning title=Feed Discord gagal::${sebabGagal(e)}`);
     return;
   }
+  // Format lama menyimpan satu `lastId` untuk channel utama.
+  const lastIds = { ...(lama.lastId ? { [channel]: lama.lastId } : {}), ...(lama.lastIds ?? {}) };
+  const mentah = [];
+  for (const ch of daftar) {
+    try {
+      const m = await ambilPesan({ token, channel: ch, after: lastIds[ch] ?? null });
+      if (m.length) lastIds[ch] = m.at(-1).id;
+      mentah.push(...m);
+    } catch (e) {
+      console.log(`::warning title=Feed Discord gagal::channel ${ch}: ${sebabGagal(e)}`);
+    }
+  }
+  mentah.sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1));
   const kita = await kodeKita();
   const baru = mentah.map((m) => catatPesan(m, kita));
   const batas = Date.now() - SIMPAN_HARI * 864e5;
   const pesan = [...lama.pesan, ...baru].filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
-  const lastId = mentah.at(-1)?.id ?? lama.lastId;
   if (baru.length === 0 && lama.updatedAt) {
     console.log("Feed Discord: tak ada pengumuman baru.");
     return; // jangan ubah berkas (hemat commit)
   }
-  await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), lastId, pesan }, null, 1) + "\n");
-  const tanpaGame = baru.filter((p) => !p.game).length;
+  await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), channel: daftar, lastIds, pesan }, null, 1) + "\n");
+  const follow = baru.filter((p) => p.jenis === "follow");
+  if (follow.length) console.log(`  + ${follow.length} Follow baru tersambung: ${follow.map((p) => p.server).join(", ")}`);
+  const tanpaGame = baru.filter((p) => p.jenis !== "follow" && !p.game).length;
   const kodeBaru = baru.flatMap((p) => p.kandidat.filter((k) => k.status === "baru").map((k) => `${p.game ?? "?"}:${k.kode}`));
-  console.log(`✓ Feed Discord: ${baru.length} pengumuman baru${tanpaGame ? ` (${tanpaGame} dari server di luar daftar)` : ""}, kandidat kode belum dikenal: ${kodeBaru.length ? kodeBaru.join(", ") : "-"}`);
+  console.log(`✓ Feed Discord (${daftar.length} channel): ${baru.length - follow.length} pengumuman baru${tanpaGame ? ` (${tanpaGame} dari server di luar daftar)` : ""}, kandidat kode belum dikenal: ${kodeBaru.length ? kodeBaru.join(", ") : "-"}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main();

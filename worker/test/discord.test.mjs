@@ -1,7 +1,7 @@
 // Pembaca feed Discord resmi (src/sources/discord.mjs, baca-discord.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { teksPesan, kandidatKode, asalPesan, ambilPesan } from "../src/sources/discord.mjs";
+import { teksPesan, kandidatKode, asalPesan, ambilPesan, channelFeed } from "../src/sources/discord.mjs";
 import { PETA_SERVER, SERVER_RESMI } from "../src/discord-sumber.mjs";
 import { catatPesan } from "../baca-discord.mjs";
 
@@ -63,4 +63,24 @@ test("ambil pesan: halaman diurutkan lama→baru, 429 ditunggu, error membawa st
   assert.ok(panggilan[2].includes("after=1099"));
   const gagal = async () => ({ ok: false, status: 403, json: async () => ({}) });
   await assert.rejects(ambilPesan({ token: "t", channel: "c", fetchImpl: gagal }), (e) => e.status === 403);
+});
+
+test("channel feed: semua channel kode-resmi* di server, urut posisi, channel utama selalu ikut", async () => {
+  const jawab = {
+    "/channels/111": { id: "111", guild_id: "9" },
+    "/guilds/9/channels": [
+      { id: "333", type: 0, name: "kode-resmi-2", position: 3 },
+      { id: "111", type: 0, name: "kode-resmi", position: 1 },
+      { id: "222", type: 0, name: "general", position: 0 },
+      { id: "444", type: 2, name: "kode-resmi-suara", position: 5 },
+      { id: "555", type: 4, name: "kode-resmi-kategori", position: 6 },
+    ],
+  };
+  const fake = async (url) => ({ ok: true, status: 200, json: async () => jawab[url.replace(/^https:\/\/discord\.com\/api\/v10/, "")] });
+  assert.deepEqual(await channelFeed({ token: "t", channel: "111", fetchImpl: fake }), ["111", "333"]);
+});
+
+test("pesan sistem Follow (type 12) dicatat sebagai follow, bukan pengumuman", () => {
+  const c = catatPesan({ id: "7", type: 12, timestamp: "2026-12-16T18:30:00Z", content: "Nosniy Games #updates" }, new Map());
+  assert.deepEqual(c, { id: "7", waktu: "2026-12-16T18:30:00Z", jenis: "follow", server: "Nosniy Games #updates", kandidat: [] });
 });
