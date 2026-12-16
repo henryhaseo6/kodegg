@@ -537,6 +537,10 @@ export function hitungSuara(ok) {
   return votes;
 }
 
+// Batas umur halaman editorial sebelum daftar AKTIF-nya diabaikan (lihat
+// fetchEditorial). 60 hari = sama dengan wiki (wiki.mjs).
+const HALAMAN_BASI_HARI = 60;
+
 function pickCanonical(cands) {
   const pt = cands.find((c) => c.site === "pockettactics");
   const code = (pt || cands[0]).code;
@@ -567,7 +571,22 @@ export async function fetchEditorial({ games, log = () => {} }) {
               // Situs dengan URL artikel tak-tertebak (game8: /archives/<id>)
               // menyediakan resolve() async utk mencari halaman kodenya dulu.
               const url = SITES[site].resolve ? await SITES[site].resolve(slug) : SITES[site].url(slug);
-              const parsed = SITES[site].parse(await fetchHtml(url, { forceProxy: SITES[site].alwaysProxy === true }));
+              const html = await fetchHtml(url, { forceProxy: SITES[site].alwaysProxy === true });
+              const parsed = SITES[site].parse(html);
+              // HALAMAN BASI (16 Des 2026). Daftar "aktif" halaman yang tak
+              // diperbarui > HALAMAN_BASI_HARI tak dipercaya; daftar expired-nya
+              // tetap dipakai (vonis mati tak basi). Aturan yang sama dengan wiki.
+              // Pemicunya NIKKE: Pocket Tactics terakhir diubah 5 Okt 2026 tapi
+              // masih memajang 66 kode "aktif" (termasuk kode 2024) — 33 di
+              // antaranya tampil di situs sebagai kode aktif 1 SUMBER, padahal
+              // game.guide (4 Des) 0 aktif / 73 expired dan memuplay (1 Des)
+              // hanya punya kode yang tanggal matinya sudah lewat.
+              const diubah = Date.parse(html.match(/"dateModified"\s*:\s*"([^"]+)"/)?.[1] ?? "");
+              if (diubah && Date.now() - diubah > HALAMAN_BASI_HARI * 864e5 && parsed.active.length) {
+                log(`[${id}] · ${site} basi (diubah ${new Date(diubah).toISOString().slice(0, 10)}) — ${parsed.active.length} kode "aktif"-nya diabaikan, daftar expired tetap dipakai`);
+                parsed.active = [];
+                parsed.kosongSah = true;
+              }
               // Adapter yang bisa membuktikan section aktifnya ada (kosongSah)
               // boleh 0 aktif — "sedang tak ada kode" itu data, bukan kerusakan.
               if (parsed.active.length === 0 && !parsed.kosongSah) throw new Error("0 aktif terparse — layout berubah");
