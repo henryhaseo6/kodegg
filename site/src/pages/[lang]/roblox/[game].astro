@@ -60,7 +60,7 @@ const related = (await loadRobloxRelated(g.id)).map((r) => ({
   icon: r.icon,
   meta: r.activeCount ? (id ? `${r.activeCount} kode aktif` : `${r.activeCount} active code${r.activeCount === 1 ? "" : "s"}`) : null,
 }));
-const ARCHIVE_CAP = 300; // = ARCHIVE_CAP di worker/fetch-roblox.mjs (batas arsip/game)
+const ARCHIVE_CAP = 5000; // = ARCHIVE_CAP di worker/fetch-roblox.mjs (jaring pengaman arsip/game)
 const atCap = g.archive.length >= ARCHIVE_CAP; // mentok → teks "never deleted" tak akurat
 const ARCH_PAGE = 10; // arsip dipaginasi 10/halaman di desktop, 5 di HP (klien)
 

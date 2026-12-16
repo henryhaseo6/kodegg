@@ -210,4 +210,8 @@ test("kodeMirip: singkatan ejaan (Anime Eternal 16 Des) tapi ketat soal angka", 
   assert.equal(kodeMirip("Update60", ["Update60Part2"]), null, "jumlah potongan beda");
   assert.equal(kodeMirip("LIKES10K", ["LIKE10K"]), "LIKE10K");
   assert.equal(kodeMirip("Update60P4", ["update60p4"]), null, "sama persis (beda huruf besar) bukan urusan fungsi ini");
+  // Aturan arsip sepi-den (fetch-roblox) bergantung pada dua sifat ini:
+  // beda tanda baca saja tak dianggap singkatan, ejaan Den yang mati tak ikut.
+  assert.equal(kodeMirip("!MiniLuck", ["MiniLuck"]), null, "beda tanda baca saja bukan singkatan");
+  assert.equal(kodeMirip("Update60Part4", ["Update61P4", "Update60"]), null);
 });

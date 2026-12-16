@@ -31,6 +31,7 @@ import { vonisMati, vonisHidup } from "./src/uji-vonis.mjs";
 import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi } from "./src/seksi-sumber.mjs";
 import { catatDeskripsi, laporanDeskripsi } from "./src/desc-probe.mjs";
 import { simpanDeskripsi } from "./src/deskripsi-db.mjs";
+import { kodeMirip } from "./src/deskripsi-kode.mjs";
 import { rekamProbe, ringkasProbe } from "./src/lastmod-probe.mjs";
 import { fetchRoCodesIndex, genreDariRoblox } from "./src/roblox-discover.mjs";
 import { crossCheckActive } from "./src/sources/roblox-crosscheck.mjs";
@@ -55,7 +56,13 @@ const CROSS_TIAP_JAM = Number(process.env.CROSS_INTERVAL_H || 3);
 // situs sekaligus = 1.865 permintaan meledak bersamaan ke 5 situs kecil. Dengan
 // jatah per run, cakupan hariannya sama tapi bebannya rata.
 const CROSS_HARIAN_MAX = Number(process.env.CROSS_DAILY_MAX || 25);
-const ARCHIVE_CAP = 300; // arsip kode kedaluwarsa per game — besar biar praktis "selamanya" tanpa JSON meledak liar
+// Arsip kode kedaluwarsa per game. Dulu 300 — 16 Des 2026 Den mengirim ±600
+// kode arsip lama Anime Eternal sekaligus dan mendepak kode yang lebih baru
+// (termasuk Update60Part4) dari arsip; 10 game sudah lewat 300. Arsip adalah
+// database yang tak pernah dihapus (keputusan pemilik situs), jadi batasnya
+// dilepas: 5.000 bukan target, cuma jaring pengaman kalau satu sumber rusak
+// menumpahkan ribuan kode sampah ke satu game (terbesar sekarang ±610).
+const ARCHIVE_CAP = 5000;
 
 // Sumber primer. url = untuk atribusi (dilink di kartu).
 const PRIMARIES = [
@@ -1232,6 +1239,12 @@ async function main() {
         .flatMap((p) => [...(p.active ?? []), ...(p.archive ?? [])])
         .map((c) => String(c.code).toLowerCase()),
     );
+    // Kode AKTIF Den apa adanya, untuk mengenali kode yang Den tulis SINGKAT:
+    // RoCodes "Update60Part4", Den "Update60P4" (Anime Eternal, 16 Des 2026).
+    // Tanpa ini Den dianggap diam soal "Update60Part4", aturan sepi-den di
+    // bawah mengarsipkannya tiap jam, dan kode yang developer tulis di
+    // deskripsi resminya tampil sebagai kode mati.
+    const denAktif = perSource.filter((p) => p.name === "Roblox Den").flatMap((p) => p.active ?? []).map((c) => String(c.code));
     // mk() merakit objek kode final dengan daftar field EKSPLISIT — apa pun yang
     // dihitung mergeCodes tapi tak disebut di sini akan hilang tanpa jejak.
     // Terjadi pada `altCode` 5 Agu 2026: merge-nya benar, tapi 0 dari 5.929 kode
@@ -1362,8 +1375,17 @@ async function main() {
       // Uji lapangan tetap mengalahkan aturan ini, seperti semua aturan sumber.
       const UMUR_SEPI_MS = Number(process.env.SEPI_DEN_HARI || 30) * 24 * 3600 * 1000;
       const lahirMs = Date.parse(c.date ?? "") || 0;
+      //
+      // Den yang mencatat kode ini dalam bentuk SINGKATAN di daftar aktifnya
+      // (kodeMirip: angka sama persis, kata dipendekkan: Part4 → P4) TIDAK
+      // diam — kodenya hidup, cuma dieja lain, jadi aturan ini tak menyala dan
+      // kedua ejaan tetap tampil. Singkatan di daftar EXPIRED Den sengaja tak
+      // dihitung: Den sedang memvonis ejaan itu mati, bukan membelanya. Beda
+      // tanda baca saja (MiniLuck vs !MiniLuck) juga tak dihitung: kartu ejaan
+      // Den sudah mewakilinya di halaman. Diukur 16 Des 2026: 8 kode kena
+      // (tanda baca 40, tak diubah).
       const sepiDen =
-        denBicara && !denKenal.has(key) &&
+        denBicara && !denKenal.has(key) && !kodeMirip(c.code, denAktif) &&
         (c.sources ?? []).includes("RoCodes.gg") && !(c.sources ?? []).includes("Roblox Den") &&
         lahirMs > 0 && nowMs - lahirMs >= UMUR_SEPI_MS &&
         !ujiHidup.has(`${id}:${key}`);
@@ -1624,8 +1646,7 @@ async function main() {
     if (bersih) console.log(`bentrok aktif∩arsip pasca-remap dibersihkan: ${bersih} kode`);
   }
 
-  // Cap arsip per game (simpan ARCHIVE_CAP terbaru) → roblox-codes.json tak
-  // membengkak tak terbatas seiring bertambahnya game & kode kedaluwarsa.
+  // Jaring pengaman arsip per game (ARCHIVE_CAP terbaru) — lihat ARCHIVE_CAP.
   const archByGame = new Map(), seenArch = new Set();
   for (const c of fullArchive) {
     if (!mergedGames[c.game]) continue; // arsip milik game yg udah di-purge → buang (no halaman hantu)
