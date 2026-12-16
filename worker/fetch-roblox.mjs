@@ -750,17 +750,9 @@ async function main() {
   // WAJIB: tanpa ini, kode yang hanya ada di Den lenyap dari hasil merge lalu
   // ikut diarsipkan otomatis (game-nya dianggap "covered"), padahal halamannya
   // tak berubah = kodenya masih terpampang di sana.
-  // Usia cadangan utk kode TANPA tanggal rilis. Roblox Den tak pernah memberi
-  // tanggal (0 dari 896 kode Den-saja punya `date`), sehingga kode-kode itu kebal
-  // terhadap SEMUA aturan berbasis usia: tak bisa disapu (365 hari), tak dapat
-  // badge CEK DULU otomatis (180 hari). Proksi yang jujur: sejak kapan KITA
-  // menyimpannya — "sudah setahun kami bawa dan tak satu pun sumber kedua
-  // mengonfirmasi" adalah bukti yang setara.
-  const prevSeen = new Map();
-  for (const c of [...(prev.active ?? []), ...(prev.archive ?? [])]) {
-    const t = Date.parse(c.firstSeenAt ?? "") || 0;
-    if (t) prevSeen.set(`${c.game}:${String(c.code).toLowerCase()}`, t);
-  }
+  // (Dulu di sini ada `prevSeen`: usia cadangan untuk kode TANPA tanggal rilis,
+  // dihitung sejak kita pertama menyimpannya. Dihapus 16 Des 2026 atas keputusan
+  // pemilik situs — lihat `oldUnverified`.)
 
   // KAPAN KERAGUAN SEBUAH KODE DIMULAI. Wajib disimpan sendiri karena yang
   // dinilai aturan "keraguan mandek" adalah usia KERAGUANNYA, bukan usia
@@ -774,6 +766,14 @@ async function main() {
     const t = Number(c.checkAt) || 0;
     if (t) prevCheckAt.set(`${c.game}:${String(c.code).toLowerCase()}`, t);
   }
+
+  // Kode yang sudah kita arsipkan karena KERAGUAN MANDEK (cek-mandek). Dipakai
+  // menahan kebangkitannya selama keraguannya belum dicabut — lihat `kunciMandek`.
+  const arsipMandek = new Set(
+    (prev.archive ?? [])
+      .filter((c) => c.expiredBy === "cek-mandek")
+      .map((c) => `${c.game}:${String(c.code).toLowerCase()}`),
+  );
 
   // Kode yang SUDAH kita arsipkan karena SUMBER PRIMER menyatakannya expired.
   // Dipakai menahan kebangkitan-oleh-keraguan (lihat `bangkitRagu` di bawah).
@@ -1267,9 +1267,17 @@ async function main() {
       const isFresh = dateMs > 0 && nowMs - dateMs <= GRACE_MS;
       const edConfirm = xset.has(key) ? 1 : 0;
       const verified = c.sources.length + edConfirm >= 2; // >=2 sumber sepakat
-      // umurMs: tanggal rilis bila ada, kalau tidak sejak kapan kita menyimpannya.
-      const umurMs = dateMs || prevSeen.get(`${id}:${key}`) || 0;
-      const oldUnverified = umurMs > 0 && nowMs - umurMs > AGE_CHECK_MS;
+      // Umur = TANGGAL RILIS dari sumber, dan hanya itu (keputusan pemilik situs
+      // 16 Des 2026). Dulu kode tanpa tanggal — praktis semua kode Den — memakai
+      // "sejak kita pertama menyimpannya" sebagai gantinya. Itu mengukur berapa
+      // lama PIPELINE kita membawa kodenya, bukan umur kodenya: karena pipeline
+      // baru jalan sejak Jul 2026, ±1.190 kode AKTIF akan serentak jadi CEK
+      // DULU per 1 Feb 2027 dan ±4.740 per Jun 2027, lalu diarsip 7 hari
+      // kemudian. Umur tak diketahui bukan berarti diketahui tua (prinsip yang
+      // sama dipakai sepi-den); kalau kodenya bermasalah, Den sendiri yang
+      // menandainya CHECK atau expired. Uji lapangan 7 Agu 2026 juga menemukan
+      // 20 dari 23 kode tua masih hidup.
+      const oldUnverified = dateMs > 0 && nowMs - dateMs > AGE_CHECK_MS;
       // Badge "CEK DULU": sumber menandai CHECK, atau kode tua (>6 bln) yg tak
       // terverifikasi. Dihitung SEBELUM keputusan expiry karena ikut jadi bahan
       // pertimbangannya (lihat konflikRagu).
@@ -1282,7 +1290,8 @@ async function main() {
       // aktif / 2 expired sementara Den 5 aktif / 36 expired.
       //
       //  1. Den menandai CHECK — satu-satunya primer yang punya status itu
-      //  2. cuma satu suara & umur >180 hari — "setahun kami bawa, tak satu pun
+      //  2. cuma satu suara & umur >180 hari (umur = TANGGAL RILIS sumber, sejak
+      //     16 Des 2026; kode tanpa tanggal tak kena) — "setahun kami bawa, tak satu pun
       //     sumber kedua mengonfirmasi" adalah bukti yang setara
       //  3. dibantah editorial yang menyatakannya expired — BARU. Sebelumnya
       //     ini langsung MENGARSIPKAN (451 kode, 2,4% arsip); satu suara
@@ -1404,7 +1413,27 @@ async function main() {
       // kode baru diragukan run ini, jamnya sekarang — jadi tenggang 7 harinya
       // benar-benar 7 hari sejak diragukan, bukan sejak kodenya terbit.
       const checkAt = check ? (prevCheckAt.get(`${id}:${key}`) || nowMs) : 0;
-      const mandek = check && !c.perm && checkAt > 0 && nowMs - checkAt > CHECK_STALE_MS;
+      //
+      // DUA PRIMER TAK PERNAH DIARSIP OLEH KERAGUAN (keputusan pemilik situs
+      // 16 Des 2026). Kode yang dicatat RoCodes DAN Den bisa ber-CEK DULU hanya
+      // karena satu situs sekunder (diukur: 61 dari 65, nyaris semua dari
+      // levelupplay). Prinsipnya "sekunder meraguKAN, tak membunuh" — maka kode
+      // itu tetap aktif dengan badge CEK DULU sampai salah satu primer sendiri
+      // memvonisnya. Uji lapangan "hidup" juga membebaskan kode dari jalur ini.
+      const duaPrimer = (c.sources ?? []).includes("RoCodes.gg") && (c.sources ?? []).includes("Roblox Den");
+      const bebasRagu = duaPrimer || ujiHidup.has(`${id}:${key}`);
+      const mandek = check && !c.perm && !bebasRagu && checkAt > 0 && nowMs - checkAt > CHECK_STALE_MS;
+      // KUNCI CEK-MANDEK. Dulu kode yang diarsip `cek-mandek` hidup lagi sejam
+      // kemudian: Den masih mendaftarkannya (dengan CHECK), kodenya masuk daftar
+      // aktif, entri arsipnya terhapus, dan `checkAt` mulai dari nol karena hanya
+      // diwarisi dari daftar aktif. Hasilnya putaran abadi — 7 hari aktif, satu
+      // run di arsip (Blue Lock HAPPYHALLOWEEN2: diarsip 13 Des 19:03, aktif
+      // lagi 20:03) — dan 4.297 kode CEK DULU tak pernah pensiun, padahal uji
+      // lapangan menemukan 22 dari 22 kode CEK DULU mati.
+      // Kini kode yang sudah diarsip cek-mandek TETAP di arsip selama ia kembali
+      // dengan keraguan. Begitu ada sumber yang mendaftarkannya dengan yakin
+      // (keraguan dicabut, `check` false) ia hidup lagi secara wajar.
+      const kunciMandek = arsipMandek.has(`${id}:${key}`) && check && !bebasRagu;
 
       // GRACE 48 JAM TIDAK MELINDUNGI DARI VONIS PRIMER (keputusan user).
       // Grace ada untuk melindungi kode yang baru terbit dari sumber yang BELUM
@@ -1417,7 +1446,7 @@ async function main() {
       // apa yang terjadi saat kodenya benar-benar dimasukkan ke game. Ditaruh
       // paling depan supaya tak ada syarat lain yang bisa menahannya.
       const matiUji = ujiMati.has(`${id}:${key}`);
-      if (endsPassed || olehPrimer || matiUji || sepiDen || (mandek && !isFresh)) {
+      if (endsPassed || olehPrimer || matiUji || sepiDen || (mandek && !isFresh) || kunciMandek) {
         // expiredBy = ALASAN kode ini diarsipkan. Tanpa jejak ini, kode yang
         // hilang dari daftar aktif tak bisa dipertanggungjawabkan: tak ada cara
         // membedakan kode yang memang habis waktunya dari kode yang dibunuh satu
