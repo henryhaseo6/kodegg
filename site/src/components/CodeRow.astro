@@ -55,7 +55,8 @@ const redeemHref =
 
 // Kode resmi dari deskripsi: badge DESKRIPSI RESMI SELALU tampil (lihat di
 // bawah); status sumber (CEK DULU/VERIFIED/AKTIF) ikut tampil hanya bila sumber
-// lain juga mencatatnya — deskripsi jadi salah satu sumber cross-check.
+// lain juga mencatatnya — deskripsi jadi salah satu sumber cross-check: kode
+// resmi yang juga dicatat RoCodes/Den dinaikkan jadi VERIFIED (lib/roblox.mjs).
 const status = card.dariDeskripsi && !card.terkonfirmasi ? null : card.check || card.srcCheck ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
 ---
 
@@ -172,7 +173,18 @@ const status = card.dariDeskripsi && !card.terkonfirmasi ? null : card.check || 
     <span class="kr-badges">
       {card.isNew && <b class="kr-b kr-b-new">{tr("card.new")}</b>}
       {status === "check" && <b class="kr-b kr-b-check" title={tr("card.checkHint")}>{tr("card.check")}</b>}
-      {status === "verified" && <b class="kr-b kr-b-ok">VERIFIED</b>}
+      {status === "verified" && (
+        <b
+          class="kr-b kr-b-ok"
+          title={
+            card.verifiedResmi
+              ? id ? "Ditulis developer di deskripsi resmi game dan dicatat sumber kode." : "Written by the developer in the official game description and listed by a code source."
+              : id ? "Dikonfirmasi aktif oleh situs editorial (cross-check)." : "Confirmed active by an editorial site (cross-check)."
+          }
+        >
+          VERIFIED
+        </b>
+      )}
       {status === "active" && <b class="kr-b">{tr("card.active")}</b>}
       {card.satuSumber && !card.staleSince && (
         <b

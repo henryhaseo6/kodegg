@@ -30,8 +30,18 @@ const NOW_MS = Date.now();
 // Ambang "sumber basi" untuk kode Roblox yang ditahan `stale` (lihat shape).
 const BASI_HARI = 14;
 
-function shape(item, games) {
+// VERIFIED (keputusan pemilik situs 16 Des 2026): kode yang dikonfirmasi situs
+// editorial (cross-check worker, `item.verified`) ATAU yang ditulis pengembang
+// di deskripsi resmi game sekaligus dicatat aktif oleh RoCodes/Den (`resmi`,
+// lihat kodeResmiTerkonfirmasi). Pengembang sendiri adalah konfirmasi yang lebih
+// kuat daripada situs editorial — dan game kecil (Brainrot Tower Defense, 245
+// pemain: `bbtd`) tak pernah diliput situs editorial, jadi tanpa aturan ini
+// kodenya tak akan pernah VERIFIED. Kode yang diragukan (check/srcCheck, atau
+// sumber basi) tidak dinaikkan: badge-nya tetap CEK DULU.
+function shape(item, games, resmi = null) {
   const g = games[item.game] || {};
+  const basi = !!item.stale && NOW_MS - (Date.parse(item.fetchedAt ?? "") || NOW_MS) >= BASI_HARI * 864e5;
+  const dariResmi = item.verified !== true && !item.check && !item.srcCheck && !basi && !!resmi?.has(`${item.game}|${item.code}`);
   const dateMs = Date.parse(item.date ?? "") || 0;
   const firstSeenMs = Date.parse(item.firstSeenAt ?? "") || 0;
   // rankMs = kunci sort "Terbaru": tanggal rilis dulu; kalau tak ada & bukan
@@ -72,12 +82,13 @@ function shape(item, games) {
     rankMs,
     firstSeenMs,
     isNew: newMs > 0 && NOW_MS - newMs <= NEW_MS,
-    verified: item.verified === true,
+    verified: item.verified === true || dariResmi,
+    verifiedResmi: dariResmi, // VERIFIED karena deskripsi resmi, bukan situs editorial
     // Sumbernya gagal ditarik ≥ BASI_HARI hari (`stale`, fetchedAt = tarikan
     // sukses terakhir) → CEK DULU, sama seperti game mobile (audit masalah 14,
     // 16 Des 2026: alone & target-practice-simulator 52 hari, mmv 43 hari, dulu
     // tetap tampil AKTIF). Gangguan sesaat (< 14 hari) tak mengubah apa pun.
-    ...(item.stale && NOW_MS - (Date.parse(item.fetchedAt ?? "") || NOW_MS) >= BASI_HARI * 864e5 ? { srcCheck: true } : {}),
+    ...(basi ? { srcCheck: true } : {}),
     search: `${g.name ?? ""} ${item.code ?? ""} ${item.reward ?? ""}`.toLowerCase(),
   };
 }
@@ -173,6 +184,19 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
 /** Semua kode resmi dari deskripsi per game (dipakai indeks Cari Cepat & halaman game). */
 export const kodeDeskripsiPerGame = bacaDeskripsi;
 
+/** "game|KODE" kode aktif (ejaan sumber) yang juga tertulis di deskripsi resmi
+ * game — termasuk ejaan kembarnya. Dasar VERIFIED dari deskripsi (lihat shape). */
+export const kodeResmiTerkonfirmasi = memoOnFiles(DESK, async () => {
+  const set = new Set();
+  for (const [g, arr] of Object.entries(await bacaDeskripsi())) {
+    for (const k of arr) {
+      if (k.aktif) set.add(`${g}|${k.aktif}`);
+      for (const x of k.kembar ?? []) set.add(`${g}|${x}`);
+    }
+  }
+  return set;
+});
+
 // --- HALAMAN YANG LAYAK DIINDEKS ---------------------------------------------
 //
 // Halaman game tanpa kode aktif yang kodenya sudah lama mati diberi noindex
@@ -227,6 +251,7 @@ const bySort = (a, b) =>
 export async function loadRobloxHome(limit = 8) {
   const raw = await read();
   const games = raw.games ?? {};
+  const resmiHome = await kodeResmiTerkonfirmasi();
   // Kode yang sumbernya ragukan TIDAK masuk etalase. Section ini penempatan
   // paling menonjol di seluruh situs, dan Roblox Den menerangkan status CHECK
   // sebagai "This code has likely expired" — memajangnya sebagai "kode terbaru"
@@ -242,7 +267,7 @@ export async function loadRobloxHome(limit = 8) {
     // tak bisa dipakai siapa pun. Halaman gamenya tetap ada, dengan peringatan.
     .filter((c) => !games[c.game]?.hilangSejak)
     .filter((c) => !c.check && !c.srcCheck)
-    .map((c) => shape(c, games))
+    .map((c) => shape(c, games, resmiHome))
     .sort(bySort);
   const perGame = {};
   const top = [];
@@ -457,7 +482,8 @@ export async function loadRobloxGame(slug) {
   const entry = Object.entries(games).find(([, g]) => (g.slug ?? "") === slug);
   if (!entry) return null;
   const [id, g] = entry;
-  const active = (raw.active ?? []).filter((c) => c.game === id).map((c) => shape(c, games)).sort(bySort);
+  const resmiSet = await kodeResmiTerkonfirmasi();
+  const active = (raw.active ?? []).filter((c) => c.game === id).map((c) => shape(c, games, resmiSet)).sort(bySort);
   // KELOMPOK RESMI (paling atas di halaman): kode yang sekarang tertulis di
   // deskripsi resmi. Yang juga dicatat sumber lain memakai kartu kode aktifnya
   // (badge AKTIF/VERIFIED/CEK DULU, hadiah & sumber tetap) tapi dengan EJAAN
@@ -584,6 +610,7 @@ export async function loadRobloxGame(slug) {
 export async function loadRobloxThisWeek(hari = 7) {
   const raw = await read();
   const games = raw.games ?? {};
+  const resmiMinggu = await kodeResmiTerkonfirmasi();
   const batas = NOW_MS - hari * 24 * 3600 * 1000;
   const per = new Map();
   for (const c of raw.active ?? []) {
@@ -597,7 +624,7 @@ export async function loadRobloxThisWeek(hari = 7) {
     if (!g) continue;
     if (g.hilangSejak) continue; // game sudah hilang dari Roblox — kodenya tak bisa dipakai siapa pun
     if (!per.has(c.game)) per.set(c.game, { id: c.game, name: g.name, slug: g.slug ?? c.game, icon: robloxIconUrl(c.game), players: g.players ?? 0, codes: [] });
-    per.get(c.game).codes.push({ ...c, verified: c.verified === true, tanggalMs: ms });
+    per.get(c.game).codes.push({ ...c, verified: c.verified === true || resmiMinggu.has(`${c.game}|${c.code}`), tanggalMs: ms });
   }
   const daftar = [...per.values()];
   for (const g of daftar) g.codes.sort((a, b) => b.tanggalMs - a.tanggalMs);
