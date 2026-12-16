@@ -84,6 +84,41 @@ export function asalPesan(m, peta) {
   };
 }
 
+// Satu GET ke API Discord, dengan antre ulang bila kena batas laju (429).
+async function apiGet(path, { token, fetchImpl }) {
+  for (let coba = 0; coba < 5; coba++) {
+    const res = await fetchImpl(`${API}${path}`, { headers: { Authorization: `Bot ${token}`, "User-Agent": UA_DISCORD } });
+    if (res.status === 429) {
+      const tunggu = Number((await res.json().catch(() => ({}))).retry_after ?? 2);
+      await new Promise((r) => setTimeout(r, Math.min(tunggu, 10) * 1000));
+      continue;
+    }
+    if (!res.ok) {
+      const e = new Error(`HTTP ${res.status}`);
+      e.status = res.status;
+      throw e;
+    }
+    return res.json();
+  }
+  throw Object.assign(new Error("terus kena batas laju"), { status: 429 });
+}
+
+// Satu channel Discord menampung paling banyak 15 webhook, dan tiap Follow
+// adalah satu webhook. Jadi feed dipecah ke beberapa channel bernama
+// kode-resmi, kode-resmi-2, … di server KodeGG; bot membaca semuanya.
+export const NAMA_FEED = /^kode-resmi/;
+
+/** ID semua channel feed di server tempat `channel` berada (channel itu sendiri selalu ikut). */
+export async function channelFeed({ token, channel, fetchImpl = fetch }) {
+  const c = await apiGet(`/channels/${channel}`, { token, fetchImpl });
+  const semua = await apiGet(`/guilds/${c.guild_id}/channels`, { token, fetchImpl });
+  const feed = semua
+    .filter((x) => (x.type === 0 || x.type === 5) && NAMA_FEED.test(x.name ?? ""))
+    .sort((a, b) => (a.position ?? 0) - (b.position ?? 0))
+    .map((x) => x.id);
+  return feed.includes(channel) ? feed : [channel, ...feed];
+}
+
 /**
  * Pesan channel feed SESUDAH `after` (id pesan, string), urut lama → baru.
  * Paling banyak `maksHalaman` × 100 pesan per panggilan.
@@ -94,21 +129,7 @@ export async function ambilPesan({ token, channel, after = null, maksHalaman = 5
   for (let i = 0; i < maksHalaman; i++) {
     const q = new URLSearchParams({ limit: "100" });
     if (kursor) q.set("after", kursor);
-    const res = await fetchImpl(`${API}/channels/${channel}/messages?${q}`, {
-      headers: { Authorization: `Bot ${token}`, "User-Agent": UA_DISCORD },
-    });
-    if (res.status === 429) {
-      const tunggu = Number((await res.json().catch(() => ({}))).retry_after ?? 2);
-      await new Promise((r) => setTimeout(r, Math.min(tunggu, 10) * 1000));
-      i--;
-      continue;
-    }
-    if (!res.ok) {
-      const e = new Error(`HTTP ${res.status}`);
-      e.status = res.status;
-      throw e;
-    }
-    const batch = await res.json();
+    const batch = await apiGet(`/channels/${channel}/messages?${q}`, { token, fetchImpl });
     if (!Array.isArray(batch) || batch.length === 0) break;
     // Dengan `after`, Discord mengembalikan yang TERBARU dulu → urutkan naik.
     batch.sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1));
