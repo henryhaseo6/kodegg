@@ -108,3 +108,24 @@ test("suara editorial dihitung per situs: satu situs yang menulis kode dua kali 
   assert.equal(v.get("CODE888").cands.length, 2, "semua ejaan/hadiah tetap dikumpulkan");
   assert.equal(v.get("BOTHSITES").count, 2);
 });
+
+test("pocketgamer: daftar POLOS tanpa huruf tebal terbaca, tanggal mati di teks ikut dibaca", () => {
+  const html = `<h3>ALL ACTIVE LEGEND OF ELEMENTS CODES</h3></p><ul>
+    <li>FROST - rewards (expires December 07th) (new!)</li>
+    <li>egghunt - rewards&nbsp;</li>
+    <li>LOE500K &ndash; 100 Magite, 2 Adept Skill Manuals, 50 Crafting Gems</li>
+    <li>Christmas &ndash; 200 Magite, 2 Summon Bells (valid until 31/01/2026)</li></ul>`;
+  const p = SITES.pocketgamer.parse(html);
+  const by = Object.fromEntries(p.active.map((c) => [c.code, c]));
+  assert.deepEqual(Object.keys(by), ["FROST", "egghunt", "LOE500K", "Christmas"]);
+  assert.equal(by.FROST.reward, "rewards", "teks generik dibuang belakangan oleh combineCodes");
+  assert.match(by.FROST.endsAt, /-12-07T/);
+  assert.equal(by.LOE500K.reward, "100 Magite, 2 Adept Skill Manuals, 50 Crafting Gems");
+  assert.equal(by.Christmas.endsAt.slice(0, 10), "2026-01-31");
+  assert.equal(by.Christmas.reward, "200 Magite, 2 Summon Bells");
+});
+
+test("pocketgamer: halaman ber-huruf tebal tetap memakai pola lama", () => {
+  const p = SITES.pocketgamer.parse("<ul><li><strong>STARRAILGIFT</strong> - 50 Stellar Jade</li><li>junk - not a code list</li></ul>");
+  assert.deepEqual(p.active.map((c) => c.code), ["STARRAILGIFT"]);
+});
