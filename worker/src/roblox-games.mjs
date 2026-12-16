@@ -49,7 +49,14 @@
 // dan tak dibayar di muka — satu game "biasa" = 4 permintaan/hari pada rotasi
 // sekarang, jadi 100 slot ekstra ≈ +400/hari di atas 4.808 terukur (+8%), dan
 // hanya kalau slotnya benar-benar terisi.
-export const MAX_GAMES = 900;
+//
+// CAP DIHAPUS 16 Des 2026 (audit masalah 10). Katalog sudah 1.282 game — jauh
+// lewat 900 — karena tiga pencari (panen, den-scout, rocodes-scout) tak pernah
+// tunduk pada cap ini. Akibatnya cap cuma mematikan SATU jalur: game populer
+// dari explore-api & unggulan RoCodes tak pernah masuk lagi, sementara
+// permintaannya (±10/run) tetap dibayar lalu hasilnya dibuang. Penggantinya
+// batas per RUN untuk jalur discovery, seperti pencari lain (den-scout 15/run).
+export const DISCOVERY_PER_RUN = 10;
 
 export const ROBLOX_GAMES = {
   bloxfruits: { slug: "blox-fruits", name: "Blox Fruits", genres: ["rpg", "adventure", "anime"] },

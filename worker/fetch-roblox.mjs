@@ -12,7 +12,8 @@
 // tetap dipakai sebagai lapisan tambahan.
 //
 // AUTO-EXPAND (Fase 3): seed kurasi + akumulasi + discovery game terpopuler
-// (Roblox explore-api) yang ada di RoCodes ATAU Roblox Den, sampai MAX_GAMES.
+// (Roblox explore-api) yang ada di RoCodes ATAU Roblox Den, maks DISCOVERY_PER_RUN
+// game baru per run.
 
 import { readFile, writeFile } from "node:fs/promises";
 import { readFileSync } from "node:fs";
@@ -20,7 +21,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { preferCasing, kodeInti } from "./src/normalize.mjs";
-import { ROBLOX_GAMES, MAX_GAMES, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
+import { ROBLOX_GAMES, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen, fetchRobloxDenIndex } from "./src/sources/robloxden.mjs";
 import { scoutDen } from "./src/den-scout.mjs";
@@ -55,7 +56,20 @@ const CROSS_TIAP_JAM = Number(process.env.CROSS_INTERVAL_H || 3);
 // Tingkat 2 disebar rata per run, bukan diborong dalam satu run: 373 game × 5
 // situs sekaligus = 1.865 permintaan meledak bersamaan ke 5 situs kecil. Dengan
 // jatah per run, cakupan hariannya sama tapi bebannya rata.
-const CROSS_HARIAN_MAX = Number(process.env.CROSS_DAILY_MAX || 25);
+// 25 → 55 (16 Des 2026, audit masalah 3): 25/run = 600 game/hari untuk katalog
+// 1.282 game, jadi "minimal 1× sehari" mustahil — 456 game telat >24 jam, 87
+// belum pernah dicek. 55 × 24 = 1.320 ≥ katalog. Bebannya dibayar dari
+// permintaan RoCodes yang tak lagi terbuang ke slug mati (masalah 4, ±500/run).
+const CROSS_HARIAN_MAX = Number(process.env.CROSS_DAILY_MAX || 55);
+// Hasil cross-check editorial dipakai ulang selama ini setelah ditarik. Tanpa
+// itu konfirmasi editorial cuma berlaku SATU run per hari: badge VERIFIED kode
+// satu-sumber+editorial dan chip editorial muncul-hilang tiap jam (diukur: 51
+// kode VERIFIED di jam pengecekan vs 30–36 di jam lain).
+const X_BERLAKU_MS = Number(process.env.CROSS_VALID_H || 48) * 3600 * 1000;
+// Slug RoCodes yang gagal DAN tak ada di sitemap dicoba ulang paling cepat
+// selang ini (audit masalah 4): 505 slug seperti itu dulu ditarik tiap jam,
+// ±12.000 permintaan gagal/hari.
+const RO_COBA_ULANG_MS = Number(process.env.RO_RETRY_H || 24) * 3600 * 1000;
 // Arsip kode kedaluwarsa per game. Dulu 300 — 16 Des 2026 Den mengirim ±600
 // kode arsip lama Anime Eternal sekaligus dan mendepak kode yang lebih baru
 // (termasuk Update60Part4) dari arsip; 10 game sudah lewat 300. Arsip adalah
@@ -395,7 +409,18 @@ async function buildGameSet(prevGames) {
     seen.add(k);
   };
   // Seed: coba KEDUA primer dg slug yang sama (den gagal → di-skip mulus).
-  for (const [id, m] of Object.entries(ROBLOX_GAMES)) add(id, { rocodesSlug: m.slug, denSlug: m.slug, name: m.name, genres: m.genres ?? [], seed: true });
+  //
+  // Seed MEMBAWA identitas yang sudah kita pelajari (audit masalah 9, 16 Des
+  // 2026). Dulu entri seed cuma berisi slug tetap: tanpa players ia dijadwal
+  // seperti game kecil (RoCodes tiap 6 jam, 13 dari 15 seed), dan tanpa
+  // universeId/placeId penyambung ulang tak pernah bisa memperbaiki slugnya —
+  // slug RoCodes Anime Vanguards mati 63 hari padahal peta uid sudah tahu slug
+  // barunya ("vanguards"). Slug hasil sambung ulang yang tersimpan dipakai;
+  // slug tangan hanya cadangan.
+  for (const [id, m] of Object.entries(ROBLOX_GAMES)) {
+    const p = prevGames[id] ?? {};
+    add(id, { rocodesSlug: p.rocodesSlug || m.slug, denSlug: p.denSlug || m.slug, name: m.name, genres: m.genres ?? [], seed: true, universeId: p.universeId, players: p.players, placeId: p.placeId ?? null, rootPlaceId: p.rootPlaceId ?? null });
+  }
   // placeId & rootPlaceId WAJIB ikut. Daftar field di sini eksplisit, dan apa
   // pun yang tak disebut hilang tanpa jejak — pola yang sudah menggigit dua kali
   // sebelumnya (altCode di mk(), kode Den saat sumbernya dilewati).
@@ -407,8 +432,9 @@ async function buildGameSet(prevGames) {
   // Agu 2026: 15 dari 49 game sebenarnya sudah bisa disambung saat itu juga.
   for (const [id, g] of Object.entries(prevGames)) add(id, { rocodesSlug: g.rocodesSlug ?? g.slug ?? null, denSlug: g.denSlug ?? null, name: g.name, genres: g.genres ?? [], universeId: g.universeId, players: g.players, placeId: g.placeId ?? null, rootPlaceId: g.rootPlaceId ?? null });
   const popular = await discoverPopularWithCodes();
+  const sebelumDiscovery = set.size;
   for (const g of popular) {
-    if (set.size >= MAX_GAMES) break;
+    if (set.size - sebelumDiscovery >= DISCOVERY_PER_RUN) break;
     add(canon(g), { rocodesSlug: g.rocodesSlug, denSlug: g.denSlug, name: g.name, genres: g.featured ? [] : inferGenres(g.name, canon(g)), universeId: g.universeId, players: g.players, featured: g.featured, needsVerify: g.needsVerify });
   }
   return set;
@@ -530,15 +556,22 @@ async function main() {
   // Jadwal cross-check editorial (lihat catatan di konstanta).
   const jamIni = new Date().getUTCHours();
   const putaranTingkat1 = jamIni % CROSS_TIAP_JAM === 0;
-  let harianSisa = CROSS_HARIAN_MAX;
   const HARI_MS = 24 * 3600 * 1000;
+  const tingkat1 = (e) => e.seed || e.featured || (putaranTingkat1 && (e.players ?? 0) >= CROSSCHECK_MIN);
+  // Tingkat 2: yang PALING LAMA tak di-cross-check didahulukan. Dulu jatahnya
+  // diambil urut katalog, jadi ekor katalog tak pernah kebagian (audit masalah
+  // 3: per seperenam katalog, game yang telat 1 / 2 / 2 / 77 / 197 / 177).
+  let antreanHarian = null;
   const perluCrossCheck = (id, entry) => {
-    if (entry.seed || entry.featured) return true;
-    if (putaranTingkat1 && (entry.players ?? 0) >= CROSSCHECK_MIN) return true;
-    // Tingkat 2: game yang belum di-cross-check 24 jam terakhir, dijatah per run.
-    const xAt = Number(prevGamesMap[id]?.xAt ?? 0);
-    if (Date.now() - xAt > HARI_MS && harianSisa > 0) { harianSisa -= 1; return true; }
-    return false;
+    if (tingkat1(entry)) return true;
+    antreanHarian ??= new Set(
+      [...set]
+        .filter(([gid, e]) => !tingkat1(e) && Date.now() - Number(prevGamesMap[gid]?.xAt ?? 0) > HARI_MS)
+        .sort(([a], [b]) => Number(prevGamesMap[a]?.xAt ?? 0) - Number(prevGamesMap[b]?.xAt ?? 0))
+        .slice(0, CROSS_HARIAN_MAX)
+        .map(([gid]) => gid),
+    );
+    return antreanHarian.has(id);
   };
 
   // TAMBAL slug RoCodes yang RUSAK. Slug tersimpan bisa 404 permanen (mis. kita
@@ -942,6 +975,11 @@ async function main() {
   );
   const perluRo = (id, slug) => {
     if (!slug) return false;
+    // Slug yang terakhir GAGAL dan tak ada di sitemap → coba ulang sekali per
+    // RO_COBA_ULANG_MS saja. Syarat sitemap terbaca (size > 0) menjaga run yang
+    // gagal mengambil sitemap supaya tak salah menahan semua slug.
+    const gagalTerakhir = Number(prevGamesMap[id]?.roGagalAt ?? 0);
+    if (roIndexSlug.size && !roIndexSlug.has(slug) && gagalTerakhir && Date.now() - gagalTerakhir < RO_COBA_ULANG_MS) return false;
     const terakhir = Number(prevGamesMap[id]?.roAt ?? 0);
     if (!terakhir) return true; // belum pernah ditarik → wajib
     const lm = roIndexSlug.get(slug) ?? 0;
@@ -979,6 +1017,8 @@ async function main() {
     let denMeta = null;
     let denAt = Number(prevGamesMap[id]?.denAt ?? 0);
     let roAt = Number(prevGamesMap[id]?.roAt ?? 0);
+    // Kapan tarikan RoCodes terakhir GAGAL (lihat perluRo). Dihapus begitu sukses.
+    let roGagalAt = Number(prevGamesMap[id]?.roGagalAt ?? 0);
     let denDilewati = false, roDilewati = false;
     for (const p of PRIMARIES) {
       const slug = entry[p.slugKey];
@@ -1012,7 +1052,7 @@ async function main() {
         // ReferenceError saat run, bukan saat `node --check`. Persis cara
         // diagnostik [macet] mematikan worker dua run pada 6 Agu 2026.
         catatSeksi(memoSeksi, id, p.name, r, Date.now());
-        if (p.name === "RoCodes.gg") { rocodesMeta = r.meta; roAt = Math.max(roIndexSlug.get(slug) ?? 0, Date.now()); roTarik++; }
+        if (p.name === "RoCodes.gg") { rocodesMeta = r.meta; roAt = Math.max(roIndexSlug.get(slug) ?? 0, Date.now()); roGagalAt = 0; roTarik++; }
         else {
           denMeta = r.meta;
           // Stempel "Last checked" halaman Den — terbukti identik sampai ke menit
@@ -1043,6 +1083,7 @@ async function main() {
         // karena tarikan gagal terlihat identik dengan stempel yang tak maju
         // karena gerbang, dan bedanya itu yang menghabiskan waktu paling lama.
         if (p.name === "Roblox Den") hasilPerGame.set(id, "Den GAGAL: " + String(e.message).slice(0, 40));
+        if (p.name === "RoCodes.gg") roGagalAt = Date.now();
       }
     }
     if (perSource.length === 0) { hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false }; }
@@ -1140,9 +1181,20 @@ async function main() {
     let xExpired = new Set();
     let bySite = [];
     let xJalan = false;
+    let xHasil = null; // hasil editorial yang disimpan (lihat X_BERLAKU_MS)
     if (perluCrossCheck(id, entry)) {
       ({ set: xset, bySite, expiredSet: xExpired } = await crossCheckActive(slugRo || slugDen));
       xJalan = true;
+      xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired] };
+    } else {
+      // Tak dicek run ini → pakai hasil terakhir selama masih berlaku.
+      const lama = prevGamesMap[id]?.xHasil;
+      if (lama?.at && Date.now() - lama.at < X_BERLAKU_MS) {
+        bySite = (lama.s ?? []).map(([name, kode]) => ({ name, set: new Set(kode) }));
+        xset = new Set(bySite.flatMap((b) => [...b.set]));
+        xExpired = new Set(lama.x ?? []);
+        xHasil = lama;
+      }
     }
     // Vonis expired dari levelupplay — dibaca dari memo, nol tembakan jaringan.
     // Disuntik ke jalur editorial yang SUDAH ADA, jadi aturan expiry-nya tak
@@ -1159,8 +1211,12 @@ async function main() {
       .map((x) => luExpired.get(normSlug(x)))
       .find((x) => x?.size);
     if (luSet?.size) {
-      if (!xExpired.size) xExpired = new Set(luSet); else for (const k of luSet) xExpired.add(k);
-      xJalan = true;
+      // Salinan baru, bukan menambah ke set lama: set itu bisa milik xHasil yang
+      // disimpan, dan vonis levelupplay tak boleh ikut tersimpan sebagai editorial.
+      xExpired = new Set([...xExpired, ...luSet]);
+      // TIDAK menandai xJalan (audit masalah 3): dulu kecocokan levelupplay ikut
+      // menstempel xAt, jadi 60 game kecil yang dikenal levelupplay tak pernah
+      // masuk antrean cross-check editorial harian.
     }
 
     // universeId: RoCodes → placeId Den (resolve) → discovery. Normalisasi ke
@@ -1539,6 +1595,7 @@ async function main() {
         ...(denAt ? { denAt } : {}),
         // Sama untuk RoCodes — sejak sumber ini ikut digerbangi.
         ...(roAt ? { roAt } : {}),
+        ...(roGagalAt ? { roGagalAt } : {}),
         // placeId halaman Den — identitas halaman yang kodenya kita pakai.
         // Disimpan supaya identitas bisa diperiksa ulang TANPA menarik halaman
         // Den lagi (lihat audit identitas di bawah).
@@ -1546,6 +1603,7 @@ async function main() {
         // Kapan cross-check editorial terakhir dijalankan utk game ini — dasar
         // penjadwalan tingkat 2 (jaminan minimal 1× sehari untuk SEMUA game).
         ...(xJalan ? { xAt: Date.now() } : prevGamesMap[id]?.xAt ? { xAt: prevGamesMap[id].xAt } : {}),
+        ...(xHasil ? { xHasil } : {}),
         genres: entry.genres?.length ? entry.genres : inferGenres(name, slugRo || slugDen || ""),
         universeId,
         // Dibawa-serta saat RoCodes dilewati: tanpa ini status verified game

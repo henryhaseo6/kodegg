@@ -159,7 +159,7 @@ if (mati.length) {
 // Saat sumber pulih, 3 kode masuk sekaligus → video menandai semuanya baru.
 //
 // SENGAJA hanya MOBILE. Di Roblox, `stale` adalah keadaan NORMAL: penarikan
-// dirotasi per-pemain (MAX_GAMES < jumlah game), jadi mayoritas game memang tak
+// dirotasi per-pemain (jumlah game besar), jadi mayoritas game memang tak
 // disentuh tiap run dan pemeriksaan ini akan berbunyi ratusan kali tanpa arti.
 // Sumber Roblox yang benar-benar mati sudah ditangani 8c (slug-404.json).
 //
