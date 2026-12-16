@@ -355,3 +355,66 @@ Versi 2026-12-16 14:02 UTC · berubah +1/−0 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode. Hanya ajakan join Discord untuk 'more codes', tanpa kode yang ditulis.
 
+## 2026-12-16 16:59 UTC — jadwal tiap jam (Claude Haiku 5.5)
+Dibaca 3 deskripsi · 4 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE** · +1 Anime Destroy Planet — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BLACKHOLE** · +1 Anime Destroy Planet — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Anime Destroy Planet · 3366 pemain · [deskripsi](https://www.roblox.com/games/82536815219946/)
+Versi 2026-12-16 16:03 UTC · berubah +1/−1 baris
+  + `Codes : PLANET, CHIBILOVER, UPDATE, BLACKHOLE`
+  − `Codes : RELEASE, PLANET, CHIBILOVER`
+Kode:
+- **PLANET** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CHIBILOVER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **UPDATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BLACKHOLE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Empat kode dari baris 'Codes : PLANET, CHIBILOVER, UPDATE, BLACKHOLE'. Tidak ada hadiah yang disebut di deskripsi.
+
+### Brainrot Tower Defense · 0 pemain · [deskripsi](https://www.roblox.com/games/126676340177272/)
+Versi 2026-12-16 16:03 UTC · berubah +14/−12 baris
+  + `[Mateoo Pass]!`
+  + `🧬 3 New Units!`
+  + `🧂 Raram + Evolution (Mythic)`
+  + `🍯 Garama + Evolution (Mythic)`
+  + `📷 Shpioniro Golubiro + Evolution (Secret)`
+  + `📅 Updates Saturday @ 1 PM EST`
+  + `👍 HUGE UPDATE AT 40,000 LIKES`
+  + `💎 Premium players get 2x gems in the AFK zone!`
+  + `Welcome To Brainrot Tower Defense!`
+  + `🚀 Summon Italian Brainrot animals to fight enemies!`
+  + `🔥 Beat multiple difficulties for rewards!`
+  + `🤩 Level up and evolve animals to make them stronger!`
+  − `🗣️ Welcome to Brainrot Tower Defense`
+  − `👍 Like the game and join the group`
+  − `How to Play:`
+  − `🦈 Place your Brainrot!`
+  − `💰 Defeat enemies to earn money!`
+  − `🚀 Evolve your Brainrot!`
+  − `🎉 Win the battle!!!! 🎉`
+  − `🤼‍♂Invite your friends to help you defend your base!`
+  − `🚀 RELEASE CODE:  bbtd`
+  − `📝Join the Social Links to see Announcement and Updates`
+  − `🛠️ Weekly Updates`
+  − `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. 'HUGE UPDATE AT 40,000 LIKES' adalah target like, bukan kode.
+
+### My Prison · 453 pemain · [deskripsi](https://www.roblox.com/games/10118504428/)
+Versi 2026-12-16 16:03 UTC · berubah +5/−6 baris
+  + `- 📅 Schedule update : Edit your custom daily schedule`
+  + `- 🎅 Christmas themed furnitures`
+  + `-🌳 Nature expansion: Decorate your outdoors with new Vegetation`
+  + `- 🚨 Gang system : Factions have arrived in your facility! Manage gang activity and handle new inmate dynamics.`
+  + `- 👕 Clothing updated : Customise the style & colors of your prisoners and guards!`
+  − `-🌳 Nature Expansion: Decorate your outdoors with new Vegetation`
+  − `- 🚨 Gang System: Factions have arrived in your facility! Manage gang activity and handle new inmate dynamics.`
+  − `- 👕 CLOTHING UPDATE! Customise the style & colors of your prisoners and guards!`
+  − `-✂️ Barber System: New activity during free time + Barber Chair`
+  − `- 📚 Library: Expand your prison with books and secret hidden doors`
+  − `UPDATE EVERY 2 WEEKS.`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. Daftar update dan ajakan saja.
+
