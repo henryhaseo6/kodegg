@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-16T03:03:11.222Z",
+  "updatedAt": "2026-12-16T04:03:33.282Z",
   "counts": {
-    "active": 85,
+    "active": 84,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
+        "id": "Mendekati Star Rail — \"Ellen: Sihir Jasa Kebersihan Hiu\" | Honkai: Star Rail"
+      },
+      "excerpt": {
+        "en": "After Keeping Up With Star Rail aired, viewers showed immense interest in Miss Ellen. Hence, an Interastral Peace Entertainment reporter immediately reached out to her for an exclu",
+        "id": "Setelah \"Mendekati Star Rail\" ditayangkan, para penonton sangat tertarik pada Nona Ellen, dan reporter Interastral Peace Entertainment pun segera menghubungi Nona Ellen untuk melak"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/0231cfb04d19fc32e26a4e9ce3e48338_5434377992129981646.jpeg",
+      "url": "https://www.hoyolab.com/article/47811354",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T04:00:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -569,22 +585,6 @@
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
-        "en": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page Is Now Live",
-        "id": "Halaman Preview Versi 4.8 \"Pengembara dari Rol Film\" Sudah Dirilis"
-      },
-      "excerpt": {
-        "en": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Welc",
-        "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... Trailblaze"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/5cfeec316c448606d679ff3374b65020_261831007138647788.jpg",
-      "url": "https://www.hoyolab.com/article/47758570",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T12:25:06.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
         "en": "Version 4.8 Store Update",
         "id": "Baru di Toko Versi 4.8"
       },
@@ -596,22 +596,6 @@
       "url": "https://www.hoyolab.com/article/47758004",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T11:50:05.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Fate can be divined, and fortune draws near.",
-        "id": "Takdir dapat diramalkan, dan keberuntungan datang mendekat."
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/f614e2916e4ae7a45cee935a6b66bb76_3186303645350465313.jpeg",
-      "url": "https://www.hoyolab.com/article/47757008",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T10:00:04.000Z"
     },
     {
       "game": "hi3",

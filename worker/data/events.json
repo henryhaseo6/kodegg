@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T03:03:08.594Z",
+  "updatedAt": "2026-12-16T04:03:24.930Z",
   "counts": {
-    "active": 51,
+    "active": 53,
     "archived": 200
   },
   "events": [
@@ -345,6 +345,33 @@
       "url": "https://www.hoyolab.com/article/47808674"
     },
     {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "\"A Study in Divergence\" Event: Difference Check Challenge",
+        "id": "Event \"Pencarian Kebenaran Unik\": Tantangan Mencari Perbedaan"
+      },
+      "subtitle": {
+        "en": "A Study in Divergence",
+        "id": "Pencarian Kebenaran Unik"
+      },
+      "desc": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 2026/12/18 10:00 – 2026/12/28 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapter VII: Act VIII \"The World She Loves\" and the World Quest \"The Long-Failed 'Graph Adversarial Technology'\" first to get the best experience from this event. 〓Event Details〓 ● During the event, Travelers will put their observation skills to the test using a specially designed Kamera. Rotate the view and zoom in or out to examine both the 3D Intended and Divergent Scenes from different angles and spot the differences between them. ● Find all 7 differences in each stage to complete the challenge and claim the corresponding rewards. ● There are a total of 5 stages and a new stage will be unlocked each day for the first 5 days of the event.",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 2026/12/18 10:00 - 2026/12/28 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Pengalaman bermain akan lebih baik setelah menyelesaikan Quest Archon Chapter VII: Bag. VIII \"Dunia yang Ia Cintai\" dan Quest Dunia \"Pengenalan Gambar Anti-Kriminal yang Sudah Gagal Sedari Dulu\". 〓 Penjelasan Event 〓 ● Dalam event ini, Traveler perlu menggunakan Kamera khusus untuk melihat gambar stereoskopik, dengan memutar dan memperbesar tampilan sembari mengamati Adegan A dan Adegan B secara bersamaan, untuk menemukan titik-titik perbedaan di antara keduanya. ● Temukan 7 perbedaan dalam setiap stage untuk menyelesaikan tantangannya dan mendapatkan hadiah yang sesuai. ● Dalam 5 hari pertama setelah event dimulai, satu stage baru akan terbuka setiap harinya dengan total 5 stage."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0f02ca5312abd38f05d2d0142f6dcaad_8772580555059843944_transformed.jpg",
+      "startsAt": "2026-12-18T02:00:00.000Z",
+      "endsAt": "2026-12-27T19:59:59.000Z",
+      "postedAt": "2026-12-16T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47811355"
+    },
+    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "type": "event",
@@ -391,6 +418,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47765334"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The new limited-time web event \"Winter Nears Its End\" is now available",
+        "id": "Event Web \"Musim Dingin Akan Berlalu\" telah hadir untuk waktu terbatas"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 16, 2026 – December 29, 2026 23:59:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time. 〓Eligibility〓 Travelers who have reached Adventure Rank 1 ",
+        "id": ">> Ikuti Event << 〓 Waktu Event 〓 16 Desember 2026 - 29 Desember 2026 23:59:59 (UTC+8) *Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya* 〓 Syarat Partisipasi 〓"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/affb5a7111ae89667fff949729529749_2571537284499974613.jpeg",
+      "startsAt": "2026-12-16T04:00:00.000Z",
+      "endsAt": "2026-12-29T15:59:59.000Z",
+      "postedAt": "2026-12-16T04:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47811352"
     },
     {
       "game": "gi",
