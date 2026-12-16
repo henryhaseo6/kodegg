@@ -19,7 +19,6 @@ import { fileURLToPath } from "node:url";
 import { GAMES, PENSIUN_IDS } from "./src/games.mjs";
 import { fetchHoyo } from "./src/sources/hoyo.mjs";
 import { fetchWiki } from "./src/sources/wiki.mjs";
-import { fetchWuwaStatus } from "./src/sources/wuwastatus.mjs";
 import { fetchHoyolabCodes } from "./src/sources/hoyolab.mjs";
 import { fetchTotWiki } from "./src/sources/totwiki.mjs";
 import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
@@ -53,10 +52,14 @@ async function main() {
   // Whiteout Survival kini lewat editorial (memuplay, satu sumber) — lihat
   // GAMES_CFG.wos di sources/editorial.mjs. sources/whiteout.mjs dilepas dari
   // sini (403 ke GitHub Actions & proxy sejak 17 Sep 2026), berkasnya disimpan.
-  const [hoyo, wiki, wuwa, hylab, totw, cw, zc, rct, edi] = await Promise.all([
+  // wuwastatus DIMATIKAN (16 Des 2026): situsnya menolak IP GitHub Actions
+  // maupun IP Cloudflare (proxy kita), jadi tiap jam cuma menyumbang satu
+  // permintaan gagal + peringatan; data kita tak memuat satu kode pun darinya.
+  // Kode WuWa tetap dari wiki + Pocket Gamer + game8 + Beebom. Adapternya
+  // (src/sources/wuwastatus.mjs) disimpan untuk dinyalakan lagi bila pulih.
+  const [hoyo, wiki, hylab, totw, cw, zc, rct, edi] = await Promise.all([
     fetchHoyo({ userAgent: USER_AGENT, log }),
     fetchWiki({ games: GAMES, userAgent: USER_AGENT, log }),
-    fetchWuwaStatus({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchHoyolabCodes({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchTotWiki({ games: GAMES, userAgent: USER_AGENT, log }),
     fetchCrimsonwitch({ games: GAMES, userAgent: USER_AGENT, log }),
@@ -70,7 +73,7 @@ async function main() {
   // Semua sumber gagal → jangan tulis apa pun. Menimpa cache bagus dengan
   // hasil kosong akan mengosongkan situs DAN mengarsipkan seluruh kode aktif.
   // (Kode terkurasi tidak dihitung "sumber hidup" di sini.)
-  if (hoyo.items.length === 0 && wiki.items.length === 0 && wuwa.items.length === 0) {
+  if (hoyo.items.length === 0 && wiki.items.length === 0) {
     console.error("✗ semua sumber gagal / kosong — data/codes.json dibiarkan utuh");
     process.exit(1);
   }
@@ -80,7 +83,6 @@ async function main() {
   const covered = new Set([
     ...hoyo.covered,
     ...wiki.covered,
-    ...wuwa.covered,
     ...hylab.covered,
     ...totw.covered,
     ...cw.covered,
@@ -95,7 +97,7 @@ async function main() {
   // memperkaya/mengoreksi. zenlesscodes.com (khusus ZZZ) menyusul — sumber info
   // server (regions). HoYoLAB (mining) paling belakang — pelengkap saja.
   let freshItems = combineCodes(
-    [...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...edi.items, ...wuwa.items, ...wiki.items, ...totw.items, ...hylab.items],
+    [...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...edi.items, ...wiki.items, ...totw.items, ...hylab.items],
     curated.items,
   );
 
@@ -244,7 +246,7 @@ async function main() {
   // Kegagalan per-sumber HARUS terlihat: kalau senyap, data game itu beku diam-diam
   // (kasus nyata: whiteout 403 dari IP Actions selama 3 hari, tak ada yang sadar).
   // Di GitHub Actions, ::warning:: muncul di ringkasan run, bukan cuma di log.
-  const perSource = { hoyo, wiki, wuwa, totw, cw, zc, rct, edi };
+  const perSource = { hoyo, wiki, totw, cw, zc, rct, edi };
   const totalFailed = Object.values(perSource).reduce((n, r) => n + (r.failed ?? 0), 0);
   if (totalFailed) {
     // Sebut GAME-nya bila sumber bisa merinci (editorial) — "edi(4)" saja bikin
