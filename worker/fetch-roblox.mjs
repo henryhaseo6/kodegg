@@ -1743,10 +1743,23 @@ async function main() {
   }
 
   // Jaring pengaman arsip per game (ARCHIVE_CAP terbaru) — lihat ARCHIVE_CAP.
-  const archByGame = new Map(), seenArch = new Set();
+  const archByGame = new Map(), seenArch = new Map();
   for (const c of fullArchive) {
     if (!mergedGames[c.game]) continue; // arsip milik game yg udah di-purge → buang (no halaman hantu)
-    const ak = c.game + "::" + c.code; if (seenArch.has(ak)) continue; seenArch.add(ak); // dedup arsip setelah remap
+    // Dedup TANPA membedakan huruf besar/kecil (audit masalah 12, 16 Des 2026):
+    // kode yang sama tercatat dua kali karena sumber menulisnya beda ("1MILLIKES"
+    // di Den, "1millikes" di RoCodes) — 411 kelompok di 113 game. Entri pertama
+    // (yang lebih lama) dipertahankan; ejaan lainnya jadi altCode, hadiah yang
+    // kosong diisi, dan vonis primer ikut mengunci.
+    const ak = c.game + "::" + String(c.code).toLowerCase();
+    const ada = seenArch.get(ak);
+    if (ada) {
+      if (ada.code !== c.code && !ada.altCode) ada.altCode = c.code;
+      if (!ada.reward && c.reward) ada.reward = c.reward;
+      if (c.expiredBy === "primer" && ada.expiredBy !== "primer" && ada.expiredBy !== "uji-manual") ada.expiredBy = "primer";
+      continue;
+    }
+    seenArch.set(ak, c);
     const arr = archByGame.get(c.game);
     if (arr) arr.push(c);
     else archByGame.set(c.game, [c]);

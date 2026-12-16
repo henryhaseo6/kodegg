@@ -180,6 +180,15 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
       // di versi worker lebih baru) — entri arsip lama ikut diperkaya, tak beku.
       if (!existing.date && item.date) existing.date = item.date;
       if (!existing.reward && item.reward) existing.reward = item.reward;
+      // Vonis PRIMER mengunci (audit masalah 13, 16 Des 2026). Alasan arsip dulu
+      // tak pernah diperbarui, jadi kode yang diarsip lewat jalur lemah (hilang,
+      // sepi-den, cek-mandek, editorial, atau entri lama tanpa alasan) tetap
+      // berlabel lemah walau RoCodes/Den kemudian menyatakannya expired — dan
+      // kunci "mati tetap mati" (hanya untuk expiredBy "primer") tak menjaganya.
+      // 5.104 entri seperti itu terukur. Vonis uji lapangan tak ditimpa.
+      if (item.expiredBy === "primer" && existing.expiredBy !== "primer" && existing.expiredBy !== "uji-manual") {
+        existing.expiredBy = "primer";
+      }
       return;
     }
     archiveByKey.set(key, {

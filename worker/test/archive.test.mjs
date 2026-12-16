@@ -265,3 +265,18 @@ test("tanpa opsi tenggang (jalur mobile) perilaku lama tetap: langsung diarsip",
   assert.equal(active.length, 0);
   assert.equal(archive[0].expiredBy, "hilang");
 });
+
+test("vonis primer menaikkan alasan arsip yang lemah (kunci 'mati tetap mati'), uji-manual tak ditimpa", () => {
+  const prev = { active: [], archive: [
+    { game: "g", code: "A", status: "expired", expiredBy: "hilang", expiredAt: "2026-12-01T00:00:00.000Z" },
+    { game: "g", code: "B", status: "expired", expiredAt: "2026-08-01T00:00:00.000Z" },
+    { game: "g", code: "C", status: "expired", expiredBy: "uji-manual", expiredAt: "2026-12-01T00:00:00.000Z" },
+  ] };
+  const vonis = ["A", "B", "C"].map((code) => ({ game: "g", code, status: "expired", expiredBy: "primer" }));
+  const { archive } = mergeWithPrevious([], vonis, prev, new Set(["g"]), "2026-12-16T00:00:00.000Z", {});
+  const by = Object.fromEntries(archive.map((c) => [c.code, c]));
+  assert.equal(by.A.expiredBy, "primer");
+  assert.equal(by.A.expiredAt, "2026-12-01T00:00:00.000Z", "tanggal mati asli tetap");
+  assert.equal(by.B.expiredBy, "primer");
+  assert.equal(by.C.expiredBy, "uji-manual");
+});
