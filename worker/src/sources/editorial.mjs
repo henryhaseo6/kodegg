@@ -413,7 +413,7 @@ export const GAMES_CFG = {
   // membuat game-game RCT terbesar tak lagi bergantung satu sumber: game.guide
   // (terstruktur, ber-tanggal mati) + pocketgamer (diperbarui 5–12 Des).
   // Kode yang ada di daftar MATI salah satunya ikut mengarsipkan kode RCT.
-  e7: { sources: { gameguide: "epic-seven-codes", pocketgamer: "epic-seven/codes" } },
+  e7: { sources: { gameguide: "epic-seven-codes", pocketgamer: "epic-seven/codes", memuplay: "epic-seven-codes" } },
   afkj: { sources: { gameguide: "afk-journey-codes", pocketgamer: "afk-journey/codes" } },
   dtrav: { sources: { gameguide: "dragon-traveler-codes", pocketgamer: "dragon-traveler/codes" } },
   sxs: { sources: { gameguide: "sword-x-staff-codes", pocketgamer: "sword-x-staff/codes" } },
@@ -427,11 +427,16 @@ export const GAMES_CFG = {
   // dengan adapter yang sudah ada sebelum dipasang — angka di kurung = kode
   // aktif yang terbaca saat itu. Situs yang membaca 0 aktif tak dipasang
   // (Pocket Tactics AFK Arena: 61 expired, 0 aktif; Pocket Gamer Star Sailors).
-  afka: { sources: { gameguide: "afk-arena-codes" /* 3 */, pocketgamer: "afk-arena/codes" /* 20 */ } },
+  afka: { sources: { gameguide: "afk-arena-codes" /* 3 */, pocketgamer: "afk-arena/codes" /* 20 */, memuplay: "afk-arena-codes" /* 4 */ } },
   endfield: { sources: { gameguide: "arknights-endfield-codes" /* 3 */, pocketgamer: "arknights-endfield/codes" /* 1 */, pockettactics: "arknights-endfield" /* 5 */ } },
   evernight: { sources: { gameguide: "ever-night-reawakening-codes" /* 15 */, pocketgamer: "ever-night-reawakening/codes" /* 13, daftar polos */ } },
-  isekai: { sources: { gameguide: "isekai-slow-life-codes" /* 12 */, pockettactics: "isekai-slow-life" /* 1, + 54 expired */ } },
-  starsail: { sources: { gameguide: "star-sailors-codes" /* 4 */, pockettactics: "star-sailors" /* 6 */ } },
+  isekai: { sources: { gameguide: "isekai-slow-life-codes" /* 12 */, pockettactics: "isekai-slow-life" /* 1, + 54 expired */, memuplay: "isekai-slow-life-codes" /* 5 */ } },
+  starsail: { sources: { gameguide: "star-sailors-codes" /* 4 */, pockettactics: "star-sailors" /* 6 */, memuplay: "star-sailors-codes" /* 5 */ } },
+  // memuplay ditambah 16 Des 2026 ke afka/e7/isekai/starsail: halamannya
+  // diperbarui 9–15 Des dan memuat kode yang belum dimiliki sumber lain kita
+  // (mis. AFKCREATOR26K7M9Q4, ISEKAIHARVEST, E7WC2026GG, SAILORSUPDATE1209),
+  // sebagian dengan tanggal mati. Ever Night SENGAJA tidak: halamannya tanpa
+  // daftar expired dan masih memajang kode lama (EVERNIGHT2025).
   tlon: { sources: { pocketgamer: "the-legend-of-neverland/codes" /* 1 */, pockettactics: "the-legend-of-neverland" /* 2 */ } },
   // Legend of Elements: satu-satunya halaman yang ditemukan (Pocket Gamer, slug
   // "league-of-elements" tapi judulnya "Legend of Elements codes"). Sumber
