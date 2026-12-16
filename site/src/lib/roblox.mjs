@@ -112,24 +112,25 @@ const arsipPerGame = memoOnFiles(ARSIP, async () => {
 //   1. masih tertulis UTUH di deskripsi TERKINI (terkini.json) — kalau
 //      pengembang menghapusnya, kode ikut hilang walau AI belum membaca ulang;
 //   2. digolongkan terhadap kode aktif & arsip game itu (golongkanKode): yang
-//      sudah aktif tak tampil dobel, beda tulisan jadi "ejaan lain" di kartu
-//      aktifnya, yang sudah diarsip (mati) tak hidup lagi lewat jalur ini.
+//      juga dicatat sumber lain tampil SEKALI di kelompok resmi dengan badge
+//      sumbernya (deskripsi jadi salah satu sumber cross-check), yang sudah
+//      diarsip sumber (mati) tak hidup lagi lewat jalur ini.
 const DESK_DIR = resolve(DATA_DIR, "roblox-deskripsi");
 const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json")];
-// Hasilnya dua peta per game (lihat golongkanKode di worker/src/deskripsi-kode.mjs):
-//   tampil[g]  kode deskripsi yang tampil di bagian "Dari deskripsi resmi game"
-//              (tak ada di data kita, atau hanya mirip kode ARSIP);
-//   ejaan[g]   kode AKTIF (persis) → ejaan versi deskripsi, bila developer
-//              menulisnya beda huruf besar/kecil, tanda baca, atau sumber kita
-//              menyingkatnya (Update60P4 vs Update60Part4). Ditempel ke
-//              kartu kode aktif itu sebagai "ejaan lain", bukan kode baru.
+// Hasilnya per game: daftar kode yang SEKARANG tertulis di deskripsi resmi,
+// urut seperti di deskripsi (susunan halaman 16 Des 2026: kelompok "Kode resmi
+// dari deskripsi game" di paling atas). Tiap entri membawa `aktif` = kode aktif
+// (persis, ejaan sumber) yang ia wakili bila sumber lain juga mencatatnya —
+// sama persis, beda huruf besar/kecil/tanda baca, atau disingkat sumber
+// (kodeMirip). Kode yang sudah diarsip sumber (golongan "arsip") tak masuk:
+// arsip tetap diputuskan sumber, deskripsi pengembang sering basi.
 const bacaDeskripsi = memoOnFiles(DESK, async () => {
-  const kosong = { tampil: Object.create(null), ejaan: Object.create(null) };
+  const per = Object.create(null);
   let ai, terkini;
   try {
     [ai, terkini] = await Promise.all([readJson(resolve(DESK_DIR, "kode-ai.json")), readJson(resolve(DESK_DIR, "terkini.json"))]);
   } catch {
-    return kosong; // belum ada data deskripsi → fitur diam
+    return per; // belum ada data deskripsi → fitur diam
   }
   const raw = await read();
   const aktifPer = Object.create(null);
@@ -142,24 +143,16 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
     for (const k of h.kode ?? []) {
       if (!munculUtuh(teks, k.kode)) continue; // sudah dihapus pengembang
       const { jenis, cocok } = golongkanKode(k.kode, aktifPer[g], arsipPer[g]);
-      // Singkatan ejaan sumber (Update60P4 vs Update60Part4, lihat kodeMirip)
-      // diperlakukan seperti beda tanda baca: SATU kode, dua tulisan yang bisa
-      // dicoba — ejaan deskripsi jadi "ejaan lain" di kartu kode aktifnya.
+      if (jenis === "arsip") continue;
       const mirip = jenis === "baru" ? kodeMirip(k.kode, aktifPer[g]) : null;
-      if (jenis === "ejaan-aktif" || mirip) (kosong.ejaan[g] ??= Object.create(null))[cocok ?? mirip] = k.kode;
-      else if (jenis === "baru" || jenis === "ejaan-arsip")
-        (kosong.tampil[g] ??= []).push({
-          code: k.kode,
-          reward: k.hadiah ?? null,
-          sejak: k.sejak,
-          sebelum: !!k.sebelum,
-        });
+      const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
+      (per[g] ??= []).push({ code: k.kode, reward: k.hadiah ?? null, sejak: k.sejak, sebelum: !!k.sebelum, aktif: aktif ?? null });
     }
   }
-  return kosong;
+  return per;
 });
-export const kodeDeskripsiPerGame = async () => (await bacaDeskripsi()).tampil;
-export const ejaanDeskripsiPerGame = async () => (await bacaDeskripsi()).ejaan;
+/** Semua kode resmi dari deskripsi per game (dipakai indeks Cari Cepat & halaman game). */
+export const kodeDeskripsiPerGame = bacaDeskripsi;
 
 // --- HALAMAN YANG LAYAK DIINDEKS ---------------------------------------------
 //
@@ -434,17 +427,37 @@ export async function loadRobloxGame(slug) {
   const entry = Object.entries(games).find(([, g]) => (g.slug ?? "") === slug);
   if (!entry) return null;
   const [id, g] = entry;
-  // Ejaan versi deskripsi resmi (lihat bacaDeskripsi) jadi "ejaan lain" kartu
-  // kode aktif. Tulisan pengembang sendiri paling bisa dipercaya, jadi ia
-  // menggantikan ejaan lain dari sumber bila keduanya beda.
-  const ejaan = (await ejaanDeskripsiPerGame())[id] ?? {};
-  const active = (raw.active ?? [])
-    .filter((c) => c.game === id)
-    .map((c) => {
-      const e = ejaan[c.code];
-      return shape(e && e !== c.code && e !== c.altCode ? { ...c, altCode: e, altDariDeskripsi: true } : c, games);
-    })
-    .sort(bySort);
+  const active = (raw.active ?? []).filter((c) => c.game === id).map((c) => shape(c, games)).sort(bySort);
+  // KELOMPOK RESMI (paling atas di halaman): kode yang sekarang tertulis di
+  // deskripsi resmi. Yang juga dicatat sumber lain memakai kartu kode aktifnya
+  // (badge AKTIF/VERIFIED/CEK DULU, hadiah & sumber tetap) tapi dengan EJAAN
+  // RESMI pengembang sebagai tulisan utama; ejaan sumber jadi "ejaan lain".
+  // Kode aktif yang tak (lagi) tertulis di deskripsi tinggal di kelompok
+  // "Dari sumber kode lain" (`lain`). `active` tetap daftar lengkap untuk
+  // hitungan, indeks & pemakai lain.
+  const urlDeskripsi = g.rootPlaceId ? `https://www.roblox.com/games/${g.rootPlaceId}/` : g.placeId ? `https://www.roblox.com/games/${g.placeId}/` : null;
+  const perKode = new Map(active.map((c) => [c.code, c]));
+  const terpakai = new Set();
+  const resmi = [];
+  for (const k of (await kodeDeskripsiPerGame())[id] ?? []) {
+    const a = k.aktif ? perKode.get(k.aktif) : null;
+    if (a && terpakai.has(a.code)) continue;
+    const dasar = {
+      dariDeskripsi: true,
+      deskripsiSejak: k.sejak,
+      deskripsiSebelum: k.sebelum,
+      urlDeskripsi,
+      search: `${g.name ?? ""} ${k.code} ${a?.reward ?? k.reward ?? ""}`.toLowerCase(),
+    };
+    if (a) {
+      terpakai.add(a.code);
+      const beda = k.code !== a.code;
+      resmi.push({ ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: a.reward || k.reward, terkonfirmasi: true });
+    } else {
+      resmi.push({ ...dasar, game: id, code: k.code, reward: k.reward, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
+    }
+  }
+  const lain = active.filter((c) => !terpakai.has(c.code));
   const archive = ((await arsipPerGame())[id] ?? []).map((c) => shape(c, games)).sort(bySort);
   return {
     id,
@@ -481,21 +494,9 @@ export async function loadRobloxGame(slug) {
       (raw.updatedAt ? Date.parse(raw.updatedAt) : 0),
     active,
     archive,
-    // Kode dari deskripsi resmi (lihat kodeDeskripsiPerGame) — bentuknya kartu
-    // CodeRow, ditandai `dariDeskripsi`. Sumbernya halaman game di Roblox.
-    deskripsi: ((await kodeDeskripsiPerGame())[id] ?? []).map((k) => ({
-      game: id,
-      code: k.code,
-      reward: k.reward,
-      dariDeskripsi: true,
-      deskripsiSejak: k.sejak,
-      deskripsiSebelum: k.sebelum,
-      name: g.name,
-      icon: robloxIconUrl(id),
-      gameSlug: g.slug ?? id,
-      sourceUrl: g.rootPlaceId ? `https://www.roblox.com/games/${g.rootPlaceId}/` : g.placeId ? `https://www.roblox.com/games/${g.placeId}/` : null,
-      search: `${g.name ?? ""} ${k.code} ${k.reward ?? ""}`.toLowerCase(),
-    })),
+    resmi,
+    lain,
+    urlDeskripsi,
     indexable: robloxIndexable({
       activeCount: active.length,
       hilang: !!g.hilangSejak,

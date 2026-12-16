@@ -37,7 +37,8 @@ let when;
 // = sejak kapan kode itu TERTULIS di deskripsi game, bukan tanggal rilis sumber.
 // `deskripsiSebelum` = sudah ada saat pengamatan deskripsi dimulai (6 Agu 2026),
 // tanggal persisnya tak diketahui.
-if (card.dariDeskripsi && card.deskripsiSejak)
+// Kode yang juga dicatat sumber lain (`terkonfirmasi`) memakai tanggal sumber.
+if (card.dariDeskripsi && !card.terkonfirmasi && card.deskripsiSejak)
   when = { label: card.deskripsiSebelum ? (id ? "Tertulis sebelum" : "Listed before") : id ? "Tertulis sejak" : "Listed since", value: fmtDate(card.deskripsiSejak) };
 else if (card.perm) when = { label: id ? "Tanpa batas" : "No expiry", value: null, ok: true };
 else if (card.date) when = { label: id ? "Terdaftar" : "Listed", value: fmtDate(card.date) };
@@ -52,7 +53,10 @@ const redeemHref =
     ? `${officialRedeem}?code=${encodeURIComponent(card.code)}`
     : officialRedeem;
 
-const status = card.dariDeskripsi ? "deskripsi" : card.check || card.srcCheck ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
+// Kode resmi dari deskripsi: badge DESKRIPSI RESMI SELALU tampil (lihat di
+// bawah); status sumber (CEK DULU/VERIFIED/AKTIF) ikut tampil hanya bila sumber
+// lain juga mencatatnya — deskripsi jadi salah satu sumber cross-check.
+const status = card.dariDeskripsi && !card.terkonfirmasi ? null : card.check || card.srcCheck ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
 ---
 
 <article
@@ -105,10 +109,10 @@ const status = card.dariDeskripsi ? "deskripsi" : card.check || card.srcCheck ? 
           <code
             class="kr-alt"
             title={
-              card.altDariDeskripsi
+              card.altDariSumber
                 ? id
-                  ? "Deskripsi resmi game menulisnya begini — kalau yang atas gagal, coba yang ini."
-                  : "The official game description spells it this way — if the top one fails, try this."
+                  ? "Sumber kode lain menulisnya begini — kalau yang atas gagal, coba yang ini."
+                  : "Other code sources spell it this way — if the top one fails, try this."
                 : id
                   ? "Penulisan sumber beda — kalau yang atas gagal, coba yang ini."
                   : "Sources spell it differently — if the top one fails, try this."
@@ -134,28 +138,22 @@ const status = card.dariDeskripsi ? "deskripsi" : card.check || card.srcCheck ? 
       )
     }
     {
-      card.dariDeskripsi && (
-        <span class="kr-src">
-          {id ? "sumber: " : "source: "}
-          {card.sourceUrl ? (
-            <a href={card.sourceUrl} rel="noopener nofollow" target="_blank">
-              {id ? "deskripsi resmi di Roblox" : "official Roblox description"}
-            </a>
-          ) : id ? (
-            "deskripsi resmi di Roblox"
-          ) : (
-            "official Roblox description"
-          )}
-        </span>
-      )
-    }
-    {
-      allSources.length > 0 && (
+      (card.dariDeskripsi || allSources.length > 0) && (
         <span class="kr-src">
           {"via "}
+          {card.dariDeskripsi &&
+            (card.urlDeskripsi ? (
+              <a href={card.urlDeskripsi} rel="noopener nofollow" target="_blank">
+                {id ? "deskripsi resmi" : "official description"}
+              </a>
+            ) : id ? (
+              "deskripsi resmi"
+            ) : (
+              "official description"
+            ))}
           {allSources.map((s, i) => (
             <Fragment>
-              {i > 0 ? " · " : ""}
+              {i > 0 || card.dariDeskripsi ? " · " : ""}
               {srcUrl(s) ? (
                 <a href={srcUrl(s)} rel="noopener nofollow" target="_blank">
                   {s}
@@ -176,8 +174,19 @@ const status = card.dariDeskripsi ? "deskripsi" : card.check || card.srcCheck ? 
       {status === "check" && <b class="kr-b kr-b-check" title={tr("card.checkHint")}>{tr("card.check")}</b>}
       {status === "verified" && <b class="kr-b kr-b-ok">VERIFIED</b>}
       {status === "active" && <b class="kr-b">{tr("card.active")}</b>}
-      {status === "deskripsi" && (
-        <b class="kr-b kr-b-desk" title={id ? "Ditulis developer di deskripsi resmi game di Roblox, belum tercantum di sumber kode kami." : "Written by the developer in the game's official Roblox description; not yet listed by our code sources."}>
+      {card.dariDeskripsi && (
+        <b
+          class="kr-b kr-b-desk"
+          title={
+            card.terkonfirmasi
+              ? id
+                ? "Ditulis developer di deskripsi resmi game di Roblox, dan juga dicatat sumber kode lain."
+                : "Written by the developer in the game's official Roblox description, and also listed by other code sources."
+              : id
+                ? "Ditulis developer di deskripsi resmi game di Roblox, belum tercantum di sumber kode lain."
+                : "Written by the developer in the game's official Roblox description; not yet listed by other code sources."
+          }
+        >
           {id ? "DESKRIPSI RESMI" : "OFFICIAL DESC."}
         </b>
       )}

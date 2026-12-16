@@ -37,6 +37,12 @@ const { lang, game: slug } = Astro.params;
 const id = lang === "id";
 const g = await loadRobloxGame(slug);
 if (!g) return Astro.redirect(`/${lang}/roblox/`);
+// Susunan kode aktif (16 Des 2026): kelompok "Kode resmi dari deskripsi game"
+// di paling atas (lib/roblox.mjs → resmi), lalu "Dari sumber kode lain". Game
+// yang sudah hilang dari Roblox tetap memakai satu daftar seperti dulu.
+const resmi = g.hilangSejak ? [] : g.resmi;
+const lain = g.hilangSejak ? g.active : g.lain;
+const semuaKode = [...resmi, ...lain].filter((c) => c.code);
 
 const my = monthYear(lang);
 // Genre yang punya hub (lib/robloxGenres.mjs): genre pertama jadi level
@@ -203,7 +209,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
           {g.hilangSejak
             ? <span class="gp-bad">{id ? `hilang dari Roblox sejak ${hilangTgl}` : `gone from Roblox since ${hilangTgl}`}</span>
             : <span title={id ? "Pemain konkuren (data resmi Roblox, tiap jam)" : "Concurrent players (official Roblox data, hourly)"}><b>{fmtPlayers(g.players || 0)}</b> {id ? "pemain" : "players"}</span>}
-          <span> · <b>{g.active.length}</b> {id ? "kode aktif" : "active codes"}</span>
+          <span> · <b>{resmi.length + lain.length}</b> {id ? "kode aktif" : "active codes"}</span>
           {g.verifiedCount > 0 && <span class="gp-ok"> · ✓ {g.verifiedCount} {id ? "terverifikasi" : "verified"}</span>}
           {genreHubs.length
             ? <span> · {genreHubs.slice(0, 2).map((h, i) => <>{i > 0 && " · "}<a class="gp-genre" href={genreHubPath(lang, h.slug)}>{h.label}</a></>)}</span>
@@ -254,17 +260,17 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         <!-- KODE AKTIF -->
         <section aria-labelledby="gp-codes">
           <div class="gp-sh">
-            <h2 id="gp-codes">{g.hilangSejak ? (id ? "Kode terakhir yang tercatat" : "Last recorded codes") : id ? "Kode aktif" : "Active codes"} <span class="gp-n">({g.active.length})</span></h2>
-            {g.active.some((c) => c.code) && !g.hilangSejak && (
-              <span class="gp-done" data-done-count data-total={g.active.filter((c) => c.code).length}>0/{g.active.filter((c) => c.code).length} {id ? "sudah ditukar" : "redeemed"}</span>
+            <h2 id="gp-codes">{g.hilangSejak ? (id ? "Kode terakhir yang tercatat" : "Last recorded codes") : id ? "Kode aktif" : "Active codes"} <span class="gp-n">({resmi.length + lain.length})</span></h2>
+            {semuaKode.length > 0 && !g.hilangSejak && (
+              <span class="gp-done" data-done-count data-total={semuaKode.length}>0/{semuaKode.length} {id ? "sudah ditukar" : "redeemed"}</span>
             )}
             <span class="gp-fill"></span>
-            {g.active.some((c) => c.code) && !g.hilangSejak && <span class="gp-hint">{id ? "kode Roblox case-sensitive — salin persis" : "Roblox codes are case-sensitive — copy exactly"}</span>}
-            {g.active.some((c) => c.code) && (
+            {semuaKode.length > 0 && !g.hilangSejak && <span class="gp-hint">{id ? "kode Roblox case-sensitive — salin persis" : "Roblox codes are case-sensitive — copy exactly"}</span>}
+            {semuaKode.length > 0 && (
               <button
                 class="kg-btn-acc"
                 data-copy-all
-                data-codes={g.active.map((c) => c.code).filter(Boolean).join("\n")}
+                data-codes={semuaKode.map((c) => c.code).join("\n")}
                 data-label={id ? "SALIN SEMUA" : "COPY ALL"}
                 data-done={id ? "TERSALIN ✓" : "COPIED ✓"}
                 type="button"
@@ -273,17 +279,6 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
               </button>
             )}
           </div>
-          {/* Tautan lompat ke "Dari deskripsi resmi game" (Des 2026): bagian itu ada
-              di bawah daftar kode aktif + paginasi, jadi tanpa penanda di sini
-              pengunjung tak tahu ada kode tambahan kecuali menggulir. */}
-          {g.deskripsi.length > 0 && !g.hilangSejak && (
-            <a class="gp-jump" href="#kode-deskripsi">
-              {id
-                ? `+${g.deskripsi.length} kode dari deskripsi resmi game `
-                : `+${g.deskripsi.length} code${g.deskripsi.length === 1 ? "" : "s"} from the official game description `}
-              <span class="gp-panah" aria-hidden="true">↓</span>
-            </a>
-          )}
           {g.verifiedCount > 0 && (
             <p class="gp-legend"><b>VERIFIED</b> {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check)." : "= code also confirmed active by an editorial site (cross-check)."}</p>
           )}
@@ -292,20 +287,23 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             <b data-sisa-text></b>
             <span class="gp-sisa-note" data-sisa-note></span>
           </div>
-          {g.active.length > 0 ? (
+          <KodeDeskripsi lang={lang} kode={resmi} nama={g.name} url={g.urlDeskripsi} />
+          {lain.length > 0 ? (
             <>
+              {resmi.length > 0 && (
+                <h3 class="gp-grup">
+                  {id ? "Dari sumber kode lain" : "From other code sources"} <span class="gp-n">({lain.length})</span>
+                </h3>
+              )}
               <div class="kr-head kr-g0 kr-c1" aria-hidden="true"><span></span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
               <div data-code-grid>
-                {g.active.map((c) => <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check={!g.hilangSejak} vote={!g.hilangSejak} rbx />)}
+                {lain.map((c) => <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check={!g.hilangSejak} vote={!g.hilangSejak} rbx />)}
               </div>
             </>
           ) : (
-            <p class="gp-empty">{id ? "Belum ada kode aktif saat ini. Cek arsip di bawah." : "No active codes right now. Check the archive below."}</p>
+            resmi.length === 0 && <p class="gp-empty">{id ? "Belum ada kode aktif saat ini. Cek arsip di bawah." : "No active codes right now. Check the archive below."}</p>
           )}
           <nav data-code-pager class="kp-pager" aria-label="Pagination"></nav>
-          {!g.hilangSejak && (
-            <KodeDeskripsi lang={lang} kode={g.deskripsi} nama={g.name} url={g.deskripsi[0]?.sourceUrl ?? null} />
-          )}
           <a class="gp-more" href={robloxHome(lang)}>{id ? "semua game Roblox →" : "all Roblox games →"}</a>
           {!g.hilangSejak && <LaporKode lang={lang} g={`roblox/${slug}`} rbx />}
         </section>

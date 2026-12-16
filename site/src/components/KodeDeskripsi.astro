@@ -1,13 +1,18 @@
 ---
-// "Dari deskripsi resmi game" (Des 2026) — kode yang ditulis pengembang di
-// deskripsi resmi game di Roblox, dibaca AI, tapi BELUM tercantum di sumber
-// kode kita (aturan tampil: lib/roblox.mjs → kodeDeskripsiPerGame). Dipasang
-// tepat di bawah daftar kode aktif halaman game Roblox. Kosong → tak dirender.
+// "Kode resmi dari deskripsi game" (susunan 16 Des 2026) — kelompok PALING ATAS
+// di bagian "Kode aktif" halaman game Roblox: kode yang SEKARANG tertulis di
+// deskripsi resmi game di Roblox, dibaca AI (lib/roblox.mjs → resmi).
+// Deskripsi resmi diperlakukan sebagai salah satu sumber cross-check:
+//   - kode yang juga dicatat sumber lain → badge DESKRIPSI RESMI + status sumber
+//     (AKTIF/VERIFIED/CEK DULU), "via deskripsi resmi · Roblox Den · …";
+//   - kode yang hanya ada di deskripsi → badge DESKRIPSI RESMI saja.
+// Kode yang dihapus pengembang dari deskripsi turun ke "Dari sumber kode lain";
+// yang diarsip sumber masuk arsip seperti biasa. Kosong → tak dirender.
 import CodeRow from "./CodeRow.astro";
 
 interface Props {
   lang: "id" | "en";
-  /** Kartu dari loadRobloxGame(...).deskripsi */
+  /** Kartu dari loadRobloxGame(...).resmi */
   kode: any[];
   nama: string;
   /** Halaman game di roblox.com (tempat deskripsinya). */
@@ -15,21 +20,22 @@ interface Props {
 }
 const { lang, kode, nama, url } = Astro.props;
 const id = lang === "id";
+const hanyaDeskripsi = kode.filter((c) => !c.terkonfirmasi).length;
 ---
 
 {
   kode.length > 0 && (
-    <section class="kd" id="kode-deskripsi" aria-labelledby="gp-desk">
+    <section class="kd" id="kode-resmi" aria-labelledby="gp-desk">
       <div class="kd-sh">
         <h3 id="gp-desk">
-          {id ? "Dari deskripsi resmi game" : "From the official game description"}{" "}<span class="gp-n">({kode.length})</span>
+          {id ? "Kode resmi dari deskripsi game" : "Official codes from the game description"}{" "}<span class="gp-n">({kode.length})</span>
         </h3>
         <span class="kd-tag">{id ? "SUMBER: DESKRIPSI RESMI ROBLOX" : "SOURCE: OFFICIAL ROBLOX DESCRIPTION"}</span>
       </div>
       <p class="kd-note">
         {id
-          ? `Ditulis developer di deskripsi resmi ${nama} di Roblox, tapi belum ada di sumber kode kami. Coba dulu di game: developer kadang lupa menghapus kode lama. Begitu sumber kami mencatatnya, kode pindah ke daftar aktif.`
-          : `Written by the developer in ${nama}'s official Roblox description, but not in our code sources yet. Try them in-game first: developers sometimes forget to remove old codes. Once our sources list them, they move to the active list.`}
+          ? `Kode yang saat ini ditulis langsung oleh developer di deskripsi resmi ${nama} di Roblox.${hanyaDeskripsi ? " Yang hanya bertanda DESKRIPSI RESMI belum dicatat sumber kode lain — coba dulu di game, developer kadang lupa menghapus kode lama." : ""}`
+          : `Codes the developer currently lists in ${nama}'s official Roblox description.${hanyaDeskripsi ? " Codes marked only OFFICIAL DESC. aren't listed by other code sources yet — try them in-game first, developers sometimes forget to remove old codes." : ""}`}
         {url && (
           <>
             {" "}
@@ -41,7 +47,7 @@ const id = lang === "id";
       </p>
       <div class="kd-rows">
         {kode.map((c) => (
-          <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame vote rbx />
+          <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check vote rbx />
         ))}
       </div>
     </section>
@@ -50,18 +56,17 @@ const id = lang === "id";
 
 <style>
   .kd {
-    /* Ruang untuk header lengket saat dilompati dari tautan .gp-jump. */
-    scroll-margin-top: 80px;
-    margin-top: 18px;
+    margin: 12px 20px 0;
     border: 1px dashed rgba(139, 107, 255, 0.55);
     background: var(--surface);
-    padding: 14px 16px 6px;
+    padding: 14px 0 4px;
   }
   .kd-sh {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     gap: 8px 12px;
+    padding: 0 16px;
   }
   .kd-sh h3 {
     margin: 0;
@@ -77,7 +82,8 @@ const id = lang === "id";
     padding: 1px 6px;
   }
   .kd-note {
-    margin: 8px 0 10px;
+    margin: 8px 0 6px;
+    padding: 0 16px;
     font-size: 12.5px;
     line-height: 1.55;
     color: var(--muted);
@@ -87,15 +93,19 @@ const id = lang === "id";
     white-space: nowrap;
   }
   /* Kolom status CodeRow dibuat selebar "Terpantau 12 Des 2026" (132px). Di
-     sini tanggalnya berlabel lebih panjang — "Tertulis sebelum 6 Agu 2026"
-     (27 huruf JetBrains Mono ≈ 170px) — jadi di desktop kolomnya dilebarkan;
-     tanpa ini teksnya tembus ke tombol SALIN. Kotak ini berdiri sendiri (tanpa
-     kepala tabel), jadi lebar kolomnya tak perlu sama dengan tabel di atasnya.
-     Di HP (≤760px) tata letak baris tak memakai --kr-st. */
+     sini tanggal kode yang hanya ada di deskripsi berlabel lebih panjang —
+     "Tertulis sebelum 6 Agu 2026" (27 huruf JetBrains Mono ≈ 170px) — dan
+     kartu bisa memuat dua badge; jadi di desktop kolomnya dilebarkan. Di HP
+     (≤760px) tata letak baris tak memakai --kr-st. */
   .kd :global(.kr) {
     --kr-st: 172px;
   }
   .kd :global(.kr:lang(en)) {
     --kr-st: 160px;
+  }
+  @media (max-width: 760px) {
+    .kd {
+      margin: 12px 0 0;
+    }
   }
 </style>
