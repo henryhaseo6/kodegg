@@ -29,6 +29,11 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
         : "These codes were reported by several players but haven't appeared in our sources yet. Try them in-game first. Once our sources pick them up, they move to the active list automatically."}
     </p>
     <div class="lk-rows" data-lk-rows></div>
+    <p class="lk-fine" data-lk-arsip-note hidden>
+      {id
+        ? "DI ARSIP KAMI: sumber kami mencatat kode ini mati, tapi beberapa pemain melaporkannya masih jalan. Coba dulu."
+        : "IN OUR ARCHIVE: our sources marked this code expired, but several players report it still works. Try it first."}
+    </p>
   </div>
 
   <form class="lk-form" data-lk-form novalidate>
@@ -123,6 +128,31 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
   }
   .lk-r:first-child {
     border-top: 0;
+  }
+  .lk-kc {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 8px;
+    min-width: 0;
+  }
+  /* Kode komunitas yang ternyata ada di arsip kita (ditandai, bukan disembunyikan:
+     laporan "jalan" dari banyak pemain bisa berarti arsip kitalah yang keliru). */
+  .lk-ars {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    border: 1px dashed var(--line2, rgba(255, 255, 255, 0.22));
+    padding: 1px 6px;
+    white-space: nowrap;
+  }
+  .lk-mati {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--faint);
+    white-space: nowrap;
   }
   .lk-c {
     font-family: var(--mono);
@@ -230,6 +260,7 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
       jalan: "Jalan?",
       berhasil: (c: string) => `Kode ${c} berhasil`,
       gagalLbl: (c: string) => `Kode ${c} gagal`,
+      arsip: "DI ARSIP KAMI",
     },
     en: {
       kirim: "Sending…",
@@ -243,6 +274,7 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
       jalan: "Works?",
       berhasil: (c: string) => `Code ${c} works`,
       gagalLbl: (c: string) => `Code ${c} failed`,
+      arsip: "IN OUR ARCHIVE",
     },
   };
 
@@ -262,6 +294,21 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
       return;
     }
     const saya: Record<string, number> = bacaLS("kodegg:lapor", {});
+    // Arsip game ini sudah tercetak lengkap di halaman yang sama (kartu
+    // data-arch-card, dipaginasi di klien) — termasuk arsip Roblox yang terlalu
+    // besar untuk indeks API. Kode komunitas yang cocok TIDAK disembunyikan:
+    // ditandai "di arsip kami" beserta tanggal matinya, lalu ditaruh paling bawah.
+    // Dicocokkan TANPA peduli huruf, Roblox juga: sebagian game Roblox menerima
+    // kode dengan huruf apa saja, dan labelnya cuma keterangan (kode tetap tampil),
+    // jadi lebih baik ikut menandai BOSSBUILD saat arsip mencatat BossBuild.
+    const kunciArsip = (c: string) => c.toLowerCase();
+    const arsip = new Map<string, string>();
+    for (const kartu of document.querySelectorAll<HTMLElement>("[data-arch-card]")) {
+      const c = kartu.querySelector("code")?.textContent?.trim();
+      if (c) arsip.set(kunciArsip(c), kartu.querySelector(".gp-adead:not(.unk)")?.textContent?.trim() ?? "");
+    }
+    const diArsip = (k: Kode) => arsip.get(kunciArsip(k.c));
+    const noteArsip = root.querySelector<HTMLElement>("[data-lk-arsip-note]")!;
     const list = root.querySelector<HTMLElement>("[data-lk-list]")!;
     const rows = root.querySelector<HTMLElement>("[data-lk-rows]")!;
 
@@ -272,6 +319,22 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
       const kode = document.createElement("span");
       kode.className = "lk-c";
       kode.textContent = k.c; // textContent: kode tak pernah ditafsirkan sebagai HTML
+      const kc = document.createElement("span");
+      kc.className = "lk-kc";
+      kc.append(kode);
+      const mati = diArsip(k);
+      if (mati !== undefined) {
+        const tag = document.createElement("span");
+        tag.className = "lk-ars";
+        tag.textContent = t.arsip;
+        kc.append(tag);
+        if (mati) {
+          const tgl = document.createElement("span");
+          tgl.className = "lk-mati";
+          tgl.textContent = mati;
+          kc.append(tgl);
+        }
+      }
       const salin = document.createElement("button");
       salin.type = "button";
       salin.className = "kr-copy";
@@ -298,11 +361,14 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
         b.addEventListener("click", () => pilih(k, nilai));
         vote.append(b);
       }
-      r.append(kode, vote, salin);
+      r.append(kc, vote, salin);
       return r;
     };
     const gambar = () => {
-      rows.replaceChildren(...daftar.map(baris));
+      // Kode yang tak ada di arsip dulu; urutan asli API dipertahankan di tiap kelompok.
+      const urut = [...daftar.filter((k) => diArsip(k) === undefined), ...daftar.filter((k) => diArsip(k) !== undefined)];
+      rows.replaceChildren(...urut.map(baris));
+      noteArsip.hidden = !urut.some((k) => diArsip(k) !== undefined);
       list.hidden = daftar.length === 0;
     };
 
