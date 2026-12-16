@@ -129,3 +129,16 @@ test("pocketgamer: halaman ber-huruf tebal tetap memakai pola lama", () => {
   const p = SITES.pocketgamer.parse("<ul><li><strong>STARRAILGIFT</strong> - 50 Stellar Jade</li><li>junk - not a code list</li></ul>");
   assert.deepEqual(p.active.map((c) => c.code), ["STARRAILGIFT"]);
 });
+
+test("beebom: section aktif (hadiah & tanda NEW dirapikan) dan daftar expired polos", () => {
+  const html = `<h2 id="h-all-new-blue-archive-codes" class="wp-block-heading">All New Blue Archive Codes</h2>
+    <ul class="wp-block-list is-style-copy-code-list"> <li><strong>5YEARSWITHSENSEI</strong>: 600 Pyroxenes and 5 Beautiful Bouquets (<strong><mark>NEW</mark></strong>) <button data-copy-text="5YEARSWITHSENSEI">Copy</button></li> </ul>
+    <h2 id="h-wuthering-waves-3-7-livestream-codes">Livestream</h2><ul><li><strong>LIVE37CODE</strong>: 100 Astrite</li></ul>
+    <h3 id="h-expired-blue-archive-codes" class="wp-block-heading">Expired Blue Archive Codes</h3>
+    <ul class="wp-block-list is-style-inline-divider-list"> <li>RUNEREADER</li> <li>HANAWOTADOTTE</li> </ul>
+    <h2 id="h-how-to-redeem-blue-archive-codes">How to Redeem</h2><ul><li><strong>Settings</strong></li></ul>`;
+  const p = SITES.beebom.parse(html);
+  assert.deepEqual(p.active.map((c) => [c.code, c.reward]), [["5YEARSWITHSENSEI", "600 Pyroxenes and 5 Beautiful Bouquets"], ["LIVE37CODE", "100 Astrite"]]);
+  assert.deepEqual(p.expired, ["RUNEREADER", "HANAWOTADOTTE"]);
+  assert.equal(p.kosongSah, true);
+});
