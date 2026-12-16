@@ -18,7 +18,7 @@ import { fetchWuwaNews } from "./src/sources/wuwanews.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/news.json");
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36";
+const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 const CUTOFF = 30 * 86400000; // ≤30 hari = aktif; lebih lama → arsip
 const ARCHIVE_CAP = 200; // maks item arsip disimpan (terbaru menang)
 const ARCHIVE_MAX_AGE = 180 * 86400000; // arsip disimpan hingga 180 hari

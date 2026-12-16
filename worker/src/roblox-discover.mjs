@@ -7,9 +7,7 @@
 
 import { fetchRobloxDenSlugs } from "./sources/robloxden.mjs";
 
-const UA =
-  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-  "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 
 // Slug game (mis. "Blue Lock Rivals" → "blue-lock-rivals") — pola sama dg slug
 // RoCodes, jadi dipakai untuk menebak path /codes/<slug>.
