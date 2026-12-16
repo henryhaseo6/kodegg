@@ -1696,7 +1696,12 @@ async function main() {
   }
   console.log(`RoCodes.gg: ${roTarik} halaman ditarik (berubah), ${roLewat} dilewati (pakai simpanan)`);
   if (namaBerubah.length) console.log(`NAMA GAME BERUBAH (${namaBerubah.length}): ${namaBerubah.slice(0, 12).join(" · ")}${namaBerubah.length > 12 ? ` (+${namaBerubah.length - 12})` : ""}`);
-  const { active, archive: fullArchive, newlyArchived } = mergeWithPrevious(freshDD, freshArchDD, prev, covered, now, { sumberBaru });
+  const { active, archive: fullArchive, newlyArchived } = mergeWithPrevious(freshDD, freshArchDD, prev, covered, now, {
+    sumberBaru,
+    // Kode yang lenyap dari halaman sumber tanpa vonis expired ditahan 7 hari
+    // dengan CEK DULU sebelum diarsip "hilang" — lihat archive.mjs.
+    tenggangHilangMs: Number(process.env.TENGGANG_HILANG_HARI || 7) * 864e5,
+  });
   const mergedGames = { ...(prev.games ?? {}), ...games };
   // PURGE game DUPLIKAT yg nyangkut di prev.games (universeId sama, slug beda
   // spt fish-it/roblox-fish-it): buang yg KALAH (kode aktif lebih sedikit; seri →

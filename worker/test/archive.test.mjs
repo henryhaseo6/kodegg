@@ -216,3 +216,52 @@ test("ejaan lain hanya disimpan kalau huruf & angkanya sama (LOE500K bukan MUSHR
   assert.equal(by.LOE500K, null, "ejaan lain yang beda kode dibuang");
   assert.equal(by.Mushroom, "MUSHROOM", "beda huruf besar/kecil tetap jadi ejaan lain");
 });
+
+// ── Tenggang "hilang" (jalur Roblox, 16 Des 2026) ─────────────────────────────
+const T7 = 7 * 864e5;
+const JAM = (iso) => new Date(Date.parse(iso)).toISOString();
+
+test("kode yang lenyap tanpa vonis ditahan aktif dengan CEK DULU selama tenggang", () => {
+  const prev = { active: [{ game: "gtd", code: "REINDEER", sources: ["Roblox Den"], firstSeenAt: "2026-12-10T00:00:00.000Z" }], archive: [] };
+  const now = "2026-12-14T17:00:00.000Z";
+  const { active, archive } = mergeWithPrevious([], [], prev, new Set(["gtd"]), now, { tenggangHilangMs: T7 });
+  assert.equal(archive.length, 0);
+  assert.equal(active[0].code, "REINDEER");
+  assert.equal(active[0].srcCheck, true);
+  assert.equal(active[0].hilangSejak, now);
+});
+
+test("tenggang habis → baru diarsip 'hilang', hilangSejak tercatat & tak dihidupkan lagi", () => {
+  const prev = { active: [{ game: "gtd", code: "OLD", hilangSejak: "2026-12-01T00:00:00.000Z", srcCheck: true }], archive: [] };
+  const now = "2026-12-09T00:00:00.000Z";
+  const r1 = mergeWithPrevious([], [], prev, new Set(["gtd"]), now, { tenggangHilangMs: T7 });
+  assert.equal(r1.active.length, 0);
+  assert.equal(r1.archive[0].expiredBy, "hilang");
+  assert.equal(r1.archive[0].hilangSejak, "2026-12-01T00:00:00.000Z");
+  assert.equal(r1.archive[0].srcCheck, undefined);
+  const r2 = mergeWithPrevious([], [], { active: [], archive: r1.archive }, new Set(["gtd"]), "2026-12-09T01:00:00.000Z", { tenggangHilangMs: T7 });
+  assert.equal(r2.active.length, 0, "arsip lewat tenggang tak bangkit lagi");
+});
+
+test("arsip 'hilang' yang masih dalam tenggang dikembalikan, kecuali run ini ada vonisnya", () => {
+  const prev = { active: [], archive: [
+    { game: "gtd", code: "REINDEER", status: "expired", expiredBy: "hilang", expiredAt: "2026-12-14T17:03:00.000Z" },
+    { game: "gtd", code: "DIVONIS", status: "expired", expiredBy: "hilang", expiredAt: "2026-12-14T17:03:00.000Z" },
+    { game: "gtd", code: "LAMA", status: "expired", expiredBy: "hilang", expiredAt: "2026-11-01T00:00:00.000Z" },
+    { game: "gtd", code: "PRIMER", status: "expired", expiredBy: "primer", expiredAt: "2026-12-14T17:03:00.000Z" },
+  ] };
+  const now = "2026-12-16T10:00:00.000Z";
+  const { active, archive } = mergeWithPrevious([], [{ game: "gtd", code: "DIVONIS", status: "expired", expiredBy: "primer" }], prev, new Set(["gtd"]), now, { tenggangHilangMs: T7 });
+  assert.deepEqual(active.map((c) => c.code), ["REINDEER"]);
+  assert.equal(active[0].hilangSejak, "2026-12-14T17:03:00.000Z", "tenggang dihitung dari saat hilang");
+  assert.equal(active[0].srcCheck, true);
+  assert.equal(active[0].status, undefined);
+  assert.deepEqual(archive.map((c) => c.code).sort(), ["DIVONIS", "LAMA", "PRIMER"]);
+});
+
+test("tanpa opsi tenggang (jalur mobile) perilaku lama tetap: langsung diarsip", () => {
+  const prev = { active: [{ game: "gi", code: "X1" }], archive: [] };
+  const { active, archive } = mergeWithPrevious([], [], prev, new Set(["gi"]), JAM("2026-12-16T00:00:00Z"), {});
+  assert.equal(active.length, 0);
+  assert.equal(archive[0].expiredBy, "hilang");
+});

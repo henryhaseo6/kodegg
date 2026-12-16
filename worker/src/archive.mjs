@@ -55,7 +55,7 @@ import { kunciKode } from "./deskripsi-kode.mjs";
  *   mobile/gacha: sumber menulis kode sama dg kapitalisasi beda). JANGAN untuk
  *   Roblox — di sana kapitalisasi bagian dari kode. Lihat codeKey di normalize.
  */
-export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set() } = {}) {
+export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set(), tenggangHilangMs = 0 } = {}) {
   const K = (item) => codeKey(item, ci);
   const prevActive = prev.active ?? [];
   const prevArchive = prev.archive ?? [];
@@ -214,6 +214,37 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
   // (4) Arsip lewat endsAt: sumber masih memajangnya, waktunya sudah habis.
   for (const item of freshKedaluwarsa) addToArchive(tandaiKedaluwarsa(item));
 
+  // TENGGANG "HILANG" (opsi tenggangHilangMs; dipakai jalur Roblox sejak 16 Des
+  // 2026). Kode yang lenyap dari halaman sumber TANPA vonis expired dulu langsung
+  // diarsip. Tapi Roblox Den menyajikan versi halaman yang lebih tua ke bot, dan
+  // versinya berganti-ganti: 14 Des 17:03 UTC halaman 74 game mundur sekaligus
+  // dan 204 kode diarsip "hilang" dalam satu jam — termasuk Garden Tower Defense
+  // REINDEER & SNOWBALL, yang empat situs editorial sebut satu-satunya kode yang
+  // masih jalan. 415 dari 416 arsip "hilang" sepekan itu kode Den saja.
+  // Kini kode semacam itu tetap aktif dengan CEK DULU (`srcCheck`) selama masa
+  // tenggang, dihitung dari `hilangSejak`; muncul lagi di sumber → normal lagi;
+  // tenggang habis → baru diarsip "hilang" (dengan hilangSejak tetap tercatat,
+  // supaya tak dihidupkan lagi oleh langkah di bawah).
+  const dalamTenggang = (sejak) => tenggangHilangMs > 0 && nowMs - (Date.parse(sejak ?? "") || 0) < tenggangHilangMs;
+  const tahanHilang = (item, sejak) => {
+    active.push({ ...item, fetchedAt: item.fetchedAt ?? now, hilangSejak: sejak, srcCheck: true });
+    activeKeys.add(K(item));
+  };
+  // Arsip "hilang" yang masih DALAM tenggang (termasuk yang terjadi sebelum
+  // aturan ini ada) dikembalikan ke daftar aktif — kecuali run ini sumbernya
+  // justru memvonisnya (freshArchive/endsAt) atau gamenya tak tertarik.
+  if (tenggangHilangMs > 0) {
+    const vonis = new Set([...freshArchive, ...freshKedaluwarsa].map(K));
+    for (const [key, item] of [...archiveByKey]) {
+      if (item.expiredBy !== "hilang" || activeKeys.has(key) || vonis.has(key) || !covered.has(item.game)) continue;
+      const sejak = item.hilangSejak ?? item.expiredAt;
+      if (!dalamTenggang(sejak) || kedaluwarsa(item)) continue;
+      const { status: _st, expiredAt: _ea, expiredBy: _eb, ...sisa } = item;
+      archiveByKey.delete(key);
+      tahanHilang(sisa, sejak);
+    }
+  }
+
   // (3) Arsip otomatis: kode aktif sebelumnya yang kini hilang.
   for (const item of prevActive) {
     const key = K(item);
@@ -243,7 +274,15 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
       addToArchive(tandaiKedaluwarsa(item));
       continue;
     }
-    addToArchive(kedaluwarsa(item) ? tandaiKedaluwarsa(item) : item);
+    if (kedaluwarsa(item)) { addToArchive(tandaiKedaluwarsa(item)); continue; }
+    if (tenggangHilangMs > 0) {
+      const sejak = item.hilangSejak ?? now;
+      if (dalamTenggang(sejak)) { tahanHilang(item, sejak); continue; }
+      const { srcCheck: _sc, ...sisa } = item;
+      addToArchive({ ...sisa, hilangSejak: sejak });
+      continue;
+    }
+    addToArchive(item);
   }
 
   // Kode yang HIDUP LAGI: sempat diarsipkan (hilang dari sumber), lalu muncul
