@@ -20,6 +20,7 @@ import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } f
 import { saringSusulan } from "./video/susulan.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
+import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -432,7 +433,11 @@ function wawasanUntuk(c) {
   const mc = c.platform === "ROBLOX"
     ? (() => { try { return bacaRoblox(DATA); } catch { return { active: [], archive: [] }; } })()
     : readJSON(resolve(DATA, "codes.json"), { active: [], archive: [] });
-  const aktif = (mc.active ?? []).filter((x) => x.game === c.id);
+  // Wawasan (siklus rilis, kode yang segera habis, dst.) dihitung dari kode yang
+  // MEMANG tampil di video — saringan yang sama dengan kartu (saring-kode.mjs),
+  // supaya narasi tak menyebut kode yang kartunya buang.
+  const layak = c.platform === "ROBLOX" ? (x) => !diragukan(x) : (x) => !diragukanMobile(x);
+  const aktif = (mc.active ?? []).filter((x) => x.game === c.id && layak(x));
   const arsip = (mc.archive ?? []).filter((x) => x.game === c.id);
   if (!aktif.length) return null;
   const nowMs = Date.now();
@@ -591,7 +596,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
 // masih daftarkan (1.538 kode, 24 game termasuk Grow a Garden dan Jailbreak),
 // dan sampai kini NOL yang pernah diuji lapangan. Membuangnya berarti menghapus
 // game besar dari kanal atas dasar dugaan. Buang kalau nanti ada buktinya.
-const diragukan = (c) => c.check === true || c.srcCheck === true;
+// (Definisi `diragukan` & `diragukanMobile` kini di video/saring-kode.mjs.)
 
 function buildCandidates() {
   const out = [];
@@ -689,8 +694,10 @@ function buildCandidates() {
   // saringan ini jalur kode-baru mobile akan meloloskannya diam-diam kalau suatu
   // saat sumbernya mulai menandai kode ragu.
   const mChkKey = (game, code) => `${game}:${(code || "").toLowerCase()}`;
-  const mCheckSet = new Set((mc.active || []).filter(diragukan).map((c) => mChkKey(c.game, c.code)));
-  mc.active = (mc.active || []).filter((c) => !diragukan(c));
+  // Saringan mobile lebih luas dari CEK DULU: tracker beku, sumber basi, dan
+  // kode yang baru dicatat satu situs editorial ikut dibuang (saring-kode.mjs).
+  const mCheckSet = new Set((mc.active || []).filter((c) => diragukanMobile(c)).map((c) => mChkKey(c.game, c.code)));
+  mc.active = (mc.active || []).filter((c) => !diragukanMobile(c));
   const cat = readJSON(resolve(DATA, "games.json"), { games: [] });
   const catById = Object.fromEntries((cat.games ?? []).map((g) => [g.id, g]));
   const mNewFile = readJSON(resolve(DATA, "new-codes.json"), { codes: [] });
@@ -883,7 +890,7 @@ function buildOnDemand(id) {
     };
   }
   const mc = readJSON(resolve(DATA, "codes.json"), { active: [] });
-  const active = mc.active.filter((c) => c.game === id && !diragukan(c)); // buang kode "CEK DULU"
+  const active = mc.active.filter((c) => c.game === id && !diragukanMobile(c)); // buang kode meragukan (saring-kode.mjs)
   if (active.length === 0) return null;
   const cat = readJSON(resolve(DATA, "games.json"), { games: [] });
   const meta = (cat.games ?? []).find((x) => x.id === id);
