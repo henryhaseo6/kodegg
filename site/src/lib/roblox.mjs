@@ -10,7 +10,7 @@
 import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
-import { munculUtuh, golongkanKode, kodeMirip } from "../../../worker/src/deskripsi-kode.mjs";
+import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -146,7 +146,13 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       if (jenis === "arsip") continue;
       const mirip = jenis === "baru" ? kodeMirip(k.kode, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
-      (per[g] ??= []).push({ code: k.kode, reward: k.hadiah ?? null, sejak: k.sejak, sebelum: !!k.sebelum, aktif: aktif ?? null });
+      // `kembar` = kode aktif LAIN yang ejaannya cuma beda tanda baca atau
+      // singkatan dari kode resmi ini — sumber yang berbeda mencatat kode yang
+      // sama dengan ejaan masing-masing (Anime Eternal: RoCodes "Update60Part4",
+      // Den "Update60P4"). Halaman menyatukannya ke kartu resmi sebagai ejaan
+      // lain, supaya satu kode tak tampil dua kali.
+      const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.kode) || kodeMirip(k.kode, [x]))) : [];
+      (per[g] ??= []).push({ code: k.kode, reward: k.hadiah ?? null, sejak: k.sejak, sebelum: !!k.sebelum, aktif: aktif ?? null, kembar });
     }
   }
   return per;
@@ -452,7 +458,27 @@ export async function loadRobloxGame(slug) {
     if (a) {
       terpakai.add(a.code);
       const beda = k.code !== a.code;
-      resmi.push({ ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: a.reward || k.reward, terkonfirmasi: true });
+      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: a.reward || k.reward, terkonfirmasi: true };
+      // Kartu kembar (ejaan lain dari sumber lain) dilebur ke sini: sumbernya
+      // digabung, ejaannya jadi "ejaan lain" bila slot itu masih kosong.
+      // Status: VERIFIED bila salah satu terverifikasi; CEK DULU dari sumber
+      // (srcCheck) tetap tampil bila salah satu sumber meragukannya, tapi
+      // keraguan umur (`check`) hanya bertahan bila keduanya ragu — sumber
+      // kedua yang masih mendaftarkannya adalah pembelaan.
+      for (const kode of k.kembar ?? []) {
+        const b = perKode.get(kode);
+        if (!b || terpakai.has(b.code)) continue;
+        terpakai.add(b.code);
+        kartu.sources = [...new Set([...(kartu.sources ?? [kartu.source]), ...(b.sources ?? [b.source])])];
+        kartu.sourceUrls = { ...(b.sourceUrls ?? {}), ...(kartu.sourceUrls ?? {}) };
+        if (!kartu.altCode) Object.assign(kartu, { altCode: b.code, altDariSumber: true });
+        kartu.verified = kartu.verified || b.verified;
+        kartu.check = !!(kartu.check && b.check);
+        kartu.srcCheck = !!(kartu.srcCheck || b.srcCheck);
+        kartu.reward ||= b.reward;
+        kartu.search += ` ${b.code.toLowerCase()}`;
+      }
+      resmi.push(kartu);
     } else {
       resmi.push({ ...dasar, game: id, code: k.code, reward: k.reward, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
     }

@@ -4,9 +4,11 @@
 // roblox-codes.json, ditulis dengan indent 2: 28 MB dan tumbuh ±2,7 MB/bulan.
 // GitHub memberi peringatan di atas 50 MB dan MENOLAK push di atas 100 MB —
 // artinya commit data bot tiap jam akan gagal total. Arsip adalah bagian
-// terbesar (13 MB tanpa spasi) dan bagian yang tumbuh: dibatasi ARCHIVE_CAP =
-// 300 per game, tapi 1.272 game × 300 × ±390 byte ≈ 150 MB kalau semuanya
-// penuh. Satu berkas arsip pun suatu hari akan menabrak batas yang sama.
+// terbesar (13 MB tanpa spasi) dan bagian yang tumbuh: 1.272 game × 300 ×
+// ±390 byte ≈ 150 MB kalau tiap game punya 300 kode arsip. Satu berkas arsip
+// pun suatu hari akan menabrak batas yang sama. (16 Des 2026: batas 300 per
+// game dilepas jadi jaring pengaman 5.000 — hanya 10 game di atas 300, ±650
+// kode tambahan; pecahan terbesar tetap jauh dari 50 MB.)
 //
 // Bentuk sekarang:
 //   data/roblox-codes.json          updatedAt, counts, archiveFiles, games,
