@@ -94,6 +94,10 @@ function shape(item) {
     rankMs,
     firstSeenMs,
     isNew: !item.perm && newMs > 0 && NOW_MS - newMs <= NEW_MS,
+    // Baru dicatat SATU sumber (keputusan pemilik situs 16 Des 2026): tetap
+    // aktif, tapi kartunya berbadge "1 SUMBER" dan pembaca diminta vote ✕ kalau
+    // gagal. Kode permanen (perm) tak dihitung — itu kode tetap dari developer.
+    satuSumber: !item.perm && (item.sources?.length || (item.source ? 1 : 0)) === 1,
   };
 }
 

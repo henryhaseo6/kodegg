@@ -540,7 +540,12 @@ export async function fetchEditorial({ games, log = () => {} }) {
         const primaryUrl = urlOf(ok[0].site);
         let nAct = 0;
         for (const [k, v] of votes) {
-          if (v.count < min) continue; // < mayoritas → buang (kemungkinan mati)
+          // Kode yang cuma disuarakan SATU situs tetap aktif (keputusan pemilik
+          // situs 16 Des 2026). Dulu dibuang (butuh ≥`min` situs), tapi itu
+          // menyembunyikan kode yang bisa jadi hidup; kini ia tampil dengan badge
+          // "1 SUMBER" (site/src/lib/codes.mjs) dan pembaca diminta vote ✕ kalau
+          // gagal. `min` tetap dipakai di atas: cross-check sebuah GAME baru
+          // dianggap sah kalau ≥`min` situs berhasil dibaca.
           if (expiredUnion.has(k)) continue; // ada sumber bilang expired → jangan aktif
           const { code, reward: rw } = pickCanonical(v.cands);
           const src = v.cands.find((c) => c.site === "pockettactics") ?? v.cands[0];
