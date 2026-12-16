@@ -120,7 +120,7 @@ async function fetchChartsGamesW() {
   // berikutnya = sort umum lain + 15 sort per-genre. Total 26 kategori (~5 hal).
   // sessionId sama dipakai lintas-halaman (token menyimpan session_id).
   const sid = (globalThis.crypto?.randomUUID?.() ?? `kodegg-${Date.now()}`);
-  const ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
+  const ua = "KodeGGBot/1.0 (+https://kodegg.com)";
   const ccu = {}, names = {}, sorts = {};
   let token = "", page = 0;
   do {
@@ -353,7 +353,7 @@ async function proxy(url, env) {
   const res = await fetch(target.toString(), {
     headers: {
       "User-Agent":
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "KodeGGBot/1.0 (+https://kodegg.com)",
       Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
       "Accept-Language": "en-US,en;q=0.9,id;q=0.8",
     },
