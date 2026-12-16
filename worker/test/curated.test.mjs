@@ -58,3 +58,34 @@ test("combineCodes CROSS-CHECK: reward terpotong di sumber A diperbaiki sumber B
   assert.ok(z[0].reward.length > 40, "reward yang menang harus yang UTUH (dari ennead)");
   assert.equal(z[0].source, "hoyo-codes", "identitas/atribusi tetap dari sumber pertama");
 });
+
+test("hadiah: nama item resmi (crimsonwitch/wiki) menang atas kalimat bebas yang lebih panjang", () => {
+  const out = combineCodes(
+    [
+      { game: "hsr", code: "STARRAILGIFT", reward: "50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda", source: "hoyo-codes" },
+      { game: "hsr", code: "STARRAILGIFT", reward: "Stellar Jade ×50 · Credit ×10000", source: "crimsonwitch" },
+      { game: "hsr", code: "STARRAILGIFT", reward: "Stellar Jade ×50 · Credit ×10000 · Traveler's Guide ×2 · Bottled Soda ×5", source: "wiki" },
+    ],
+    [],
+  );
+  assert.equal(out[0].reward, "Stellar Jade ×50 · Credit ×10000 · Traveler's Guide ×2 · Bottled Soda ×5");
+});
+
+test("hadiah: teks pengganti generik dibuang, rincian asli dipakai kalau ada", () => {
+  const generik = combineCodes(
+    [
+      { game: "tot", code: "6APSZ5YWKFMX", reward: "Redeem code for free Rewards [Permanent]", source: "hoyo-codes" },
+      { game: "lom", code: "WOMAN", reward: "Redeemable for a Free In-game Reward", source: "pocketgamer" },
+    ],
+    [],
+  );
+  assert.deepEqual(generik.map((c) => c.reward), [null, null]);
+  const campur = combineCodes(
+    [
+      { game: "lom", code: "X1", reward: "Redeemable for a Free In-game Reward", source: "pocketgamer" },
+      { game: "lom", code: "X1", reward: "Gems x100", source: "gameguide" },
+    ],
+    [],
+  );
+  assert.equal(campur[0].reward, "Gems x100");
+});

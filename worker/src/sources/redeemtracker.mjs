@@ -126,7 +126,9 @@ async function fetchOne(id, slug, meta, ua, now) {
       items.push({ ...base, code: r.code, reward: r.reward, date, endsAt, status: "active" });
     }
   }
-  return { items, expiredItems };
+  // Tanggal rilis TERBARU di halaman ini — bahan cek "tracker beku" (masalah 6).
+  const terbaruMs = Math.max(0, ...rows.map((r) => Date.parse(r.createdAt ?? "") || 0));
+  return { items, expiredItems, terbaruMs };
 }
 
 /** Tarik semua game yang di-cover redeem-code-tracker & ada di registry. */
@@ -139,6 +141,7 @@ export async function fetchRedeemTracker({ games, userAgent, log = () => {} }) {
   const failedGames = []; // dinamai di annotation CI - "rct(1)" saja bikin harus menebak
   let nolParse = 0;       // gagal khusus "0 kode terparse" (kandidat gejala layout)
   let dicoba = 0;
+  let terbaruMs = 0; // createdAt terbaru di SELURUH tracker (lihat fetch-codes: sumber beku)
   const now = Date.now();
 
   await Promise.all(
@@ -147,7 +150,8 @@ export async function fetchRedeemTracker({ games, userAgent, log = () => {} }) {
       .map(async ([id, slug]) => {
         dicoba += 1;
         try {
-          const { items: act, expiredItems: exp } = await fetchOne(id, slug, games[id], userAgent, now);
+          const { items: act, expiredItems: exp, terbaruMs: t } = await fetchOne(id, slug, games[id], userAgent, now);
+          if (t > terbaruMs) terbaruMs = t;
           covered.add(id);
           items.push(...act);
           for (const it of exp) {
@@ -171,5 +175,5 @@ export async function fetchRedeemTracker({ games, userAgent, log = () => {} }) {
     log(`[redeem-code-tracker] ⚠ SEMUA ${dicoba} game 0 kode - layout situs berubah, parser perlu diperbarui`);
   }
 
-  return { items, expiredItems, expired, covered, failed, failedGames };
+  return { items, expiredItems, expired, covered, failed, failedGames, terbaruMs };
 }

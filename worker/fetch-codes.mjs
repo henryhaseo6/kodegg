@@ -129,6 +129,49 @@ async function main() {
   if (removed > 0) console.log(`  ✂ ${removed} kode dipindah ke arsip / dibuang (expired atau tak terverifikasi)`);
 
   const prev = await readPrevious(OUT);
+
+  // SUMBER BARU = IMPOR MASSAL (audit masalah 18, 16 Des 2026). Saat sumber baru
+  // disambungkan ke game yang sudah ada, seluruh katalognya — kode berbulan-bulan
+  // — terbaca sebagai kode baru: badge BARU, puncak urutan "terbaru", dan masuk
+  // notifikasi push. Terjadi 13 Des 2026 saat lapisan editorial dipasang:
+  // 11 kode lama Dragon Traveler/Epic Seven dan Whiteout HelloDecember. Kode yang
+  // belum pernah kita lihat, di game yang sudah ada, dan SEMUA sumbernya baru
+  // untuk game itu, ditandai `bulk` (umur tak diketahui) seperti jalur Roblox.
+  const sumberLama = new Map();
+  const kodeLama = new Set();
+  for (const c of [...(prev.active ?? []), ...(prev.archive ?? [])]) {
+    if (!c.game) continue;
+    kodeLama.add(codeKey(c, true));
+    const s = sumberLama.get(c.game) ?? new Set();
+    for (const x of c.sources?.length ? c.sources : c.source ? [c.source] : []) s.add(x);
+    sumberLama.set(c.game, s);
+  }
+  let imporSumberBaru = 0;
+  for (const it of freshItems) {
+    if (!sumberLama.has(it.game) || kodeLama.has(codeKey(it, true))) continue;
+    const src = it.sources?.length ? it.sources : it.source ? [it.source] : [];
+    if (src.length && src.every((x) => !sumberLama.get(it.game).has(x))) { it.bulk = true; imporSumberBaru++; }
+  }
+  if (imporSumberBaru) console.log(`  ↪ ${imporSumberBaru} kode dari sumber yang baru tersambung → impor massal (bukan kode baru)`);
+
+  // SUMBER BEKU (audit masalah 6). redeem-code-tracker masih bisa dibuka tapi
+  // berhenti menambah kode — terbaru 19 Nov 2026 — dan tak ada yang tahu, karena
+  // alarm hanya mengenal penarikan yang GAGAL. Kalau kode terbarunya di seluruh
+  // tracker lebih tua dari BEKU_MS, kode yang HANYA dari tracker ditandai
+  // `sumberBeku`: situs memasang CEK DULU, alarm-beku ikut berbunyi.
+  const BEKU_MS = 14 * 864e5;
+  if (rct.terbaruMs && Date.now() - rct.terbaruMs > BEKU_MS) {
+    const sejak = new Date(rct.terbaruMs).toISOString();
+    let n = 0;
+    for (const it of freshItems) {
+      const src = it.sources?.length ? it.sources : it.source ? [it.source] : [];
+      if (src.length === 1 && src[0] === "redeem-code-tracker") { it.sumberBeku = { sumber: "redeem-code-tracker", sejak }; n++; }
+    }
+    const pesan = `redeem-code-tracker tak menambah kode sejak ${sejak.slice(0, 10)} — ${n} kode yang hanya dari sumber ini ditandai CEK DULU`;
+    console.warn(`⚠ ${pesan}`);
+    if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Sumber kode beku::${pesan}`);
+  }
+
   const { active, archive, newlyArchived } = mergeWithPrevious(
     freshItems,
     freshArchive,
