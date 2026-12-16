@@ -33,7 +33,39 @@ export async function bacaSeksi(berkas) {
 /** Catat hasil tarikan NYATA sebuah sumber untuk sebuah game. */
 export function catatSeksi(memo, gameId, sumber, hasil, nowMs) {
   const kode = (arr) => [...new Set((arr ?? []).map((c) => String(c.code)).filter(Boolean))];
-  ((memo.g[gameId] ??= {})[sumber] = { a: kode(hasil.active), x: kode(hasil.archive), at: nowMs });
+  const catatan = { a: kode(hasil.active), x: kode(hasil.archive), at: nowMs };
+  // `c` = kode aktif yang Den tandai CHECK, apa adanya dari halamannya. Tanpa
+  // ini, saat halaman Den dilewati, satu-satunya jejak keraguan Den adalah
+  // `check`/`srcCheck` di data KITA — yang juga memuat keraguan buatan kita
+  // sendiri (umur >180 hari, vonis editorial). Lihat bawaanSumber.
+  if (sumber === "Roblox Den") catatan.c = kode((hasil.active ?? []).filter((c) => c.check));
+  ((memo.g[gameId] ??= {})[sumber] = catatan);
+}
+
+/**
+ * Rapikan kode BAWAAN (sumber dilewati run ini) supaya terbaca seperti hasil
+ * tarikan sungguhan dari sumber itu. Objek bawaan adalah catatan KITA, jadi
+ * `check`-nya keraguan turunan kita (umur, editorial, pernah mati) dan
+ * `srcCheck`-nya bisa berasal dari sumber mana pun. Dibiarkan apa adanya,
+ * keraguan itu tercatat ulang sebagai keraguan sumber: 16 Des 2026, 80 kode
+ * ber-CEK DULU "dari Den" tanpa satu pun dicatat Den (53 di game tanpa halaman
+ * Den), dan jumlahnya naik-turun (81 → 25 → 78) mengikuti jadwal tarik RoCodes.
+ *
+ * Aturannya meniru apa yang sumber itu sendiri bisa katakan:
+ *   RoCodes  tak punya konsep CHECK → check selalu false.
+ *   Den      check = tanda CHECK di halamannya, dari memo (`c`). Memo lama yang
+ *            belum punya `c` memakai srcCheck tersimpan sebagai pengganti
+ *            sementara, sampai halaman itu ditarik lagi (≤6 jam).
+ * Objeknya disalin, bukan diubah: data run sebelumnya tetap utuh.
+ */
+export function bawaanSumber(items, sumber, catatanSeksi) {
+  const cek = Array.isArray(catatanSeksi?.c) ? new Set(catatanSeksi.c.map((k) => String(k).toLowerCase())) : null;
+  return (items ?? []).map((it) => {
+    const kunci = String(it.code).toLowerCase();
+    const ragu = sumber === "Roblox Den" ? (cek ? cek.has(kunci) : !!it.srcCheck) : false;
+    const { check, srcCheck, ...sisa } = it;
+    return ragu ? { ...sisa, check: true } : sisa;
+  });
 }
 
 /**

@@ -11,7 +11,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 
-import { SITES } from "../src/sources/editorial.mjs";
+import { SITES, hitungSuara } from "../src/sources/editorial.mjs";
 
 const li = (code, reward) => `<li><strong>${code}</strong>—Redeem for ${reward}</li>`;
 
@@ -96,4 +96,15 @@ test("judul 'Recently Expired' juga dikenali sebagai batas section", () => {
     ["PROTECTARKSTAR"],
   );
   assert.deepEqual(expired, ["STARRAIL2023"]);
+});
+
+test("suara editorial dihitung per situs: satu situs yang menulis kode dua kali tetap satu suara", () => {
+  const ok = [
+    { site: "pocketgamer", active: [{ code: "CODE888" }, { code: "CODE888" }, { code: "BOTHSITES" }] },
+    { site: "gameguide", active: [{ code: "bothsites" }] },
+  ];
+  const v = hitungSuara(ok);
+  assert.equal(v.get("CODE888").count, 1, "dua baris dari satu situs = 1 suara");
+  assert.equal(v.get("CODE888").cands.length, 2, "semua ejaan/hadiah tetap dikumpulkan");
+  assert.equal(v.get("BOTHSITES").count, 2);
 });

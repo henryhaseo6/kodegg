@@ -136,7 +136,12 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
   const aktifPer = Object.create(null);
   const arsipPer = Object.create(null);
   for (const c of raw.active ?? []) (aktifPer[c.game] ??= []).push(c.code);
-  for (const c of await readRobloxArchive()) (arsipPer[c.game] ??= []).push(c.code);
+  // Arsip "hilang" TIDAK ikut menyembunyikan: itu bukan vonis sumber, cuma
+  // kode yang lenyap dari halaman sumber (paling sering halaman Den) tanpa
+  // dinyatakan expired. Aturan pemilik situs: kode resmi masuk arsip kalau
+  // SUMBER yang mengarsipnya. Diukur 16 Des 2026: 83 dari 135 kode deskripsi
+  // yang tersembunyi tertahan oleh arsip "hilang" (mis. 1-bow-forge COSMIC).
+  for (const c of await readRobloxArchive()) if (c.expiredBy !== "hilang") (arsipPer[c.game] ??= []).push(c.code);
   for (const [g, h] of Object.entries(ai?.hasil ?? {})) {
     const teks = terkini?.game?.[g]?.teks;
     if (!teks || !raw.games?.[g]) continue;
@@ -484,7 +489,13 @@ export async function loadRobloxGame(slug) {
     }
   }
   const lain = active.filter((c) => !terpakai.has(c.code));
-  const archive = ((await arsipPerGame())[id] ?? []).map((c) => shape(c, games)).sort(bySort);
+  // Kode yang tampil di kelompok resmi tak ikut tampil sebagai "kedaluwarsa"
+  // di arsip yang sama. Hanya arsip "hilang" yang bisa bertabrakan begini
+  // (lihat bacaDeskripsi); arsip vonis sumber sudah menyaring kode resmi.
+  const diResmi = new Set(resmi.flatMap((c) => [c.code, c.altCode]).filter(Boolean).map((k) => String(k).toLowerCase()));
+  const archive = ((await arsipPerGame())[id] ?? [])
+    .filter((c) => !(c.expiredBy === "hilang" && diResmi.has(String(c.code).toLowerCase())))
+    .map((c) => shape(c, games)).sort(bySort);
   return {
     id,
     slug,

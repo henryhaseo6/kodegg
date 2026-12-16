@@ -28,7 +28,7 @@ import { scoutRoCodes } from "./src/rocodes-scout.mjs";
 import { sapuIdentitas, petaUid, petaPlace, sambungUlang, panenSapuan } from "./src/uid-map.mjs";
 import { deteksiMiss, auditBadgeBaru } from "./src/miss-detector.mjs";
 import { vonisMati, vonisHidup } from "./src/uji-vonis.mjs";
-import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi } from "./src/seksi-sumber.mjs";
+import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi, bawaanSumber } from "./src/seksi-sumber.mjs";
 import { catatDeskripsi, laporanDeskripsi } from "./src/desc-probe.mjs";
 import { simpanDeskripsi } from "./src/deskripsi-db.mjs";
 import { kodeMirip } from "./src/deskripsi-kode.mjs";
@@ -328,7 +328,9 @@ function mergeCodes(perSource) {
         // roPunya mendorong OBJEK TERSIMPAN YANG SAMA saat sebuah sumber
         // dilewati, jadi srcCheck yang diwariskan buta akan menempel selamanya
         // lewat sisi RoCodes — bahkan setelah Den mencabut keraguannya.
-        if (c.check || (c.srcCheck && name === "Roblox Den")) it.srcCheck = true;
+        // Sejak 16 Des 2026 kode bawaan (sumber dilewati) dirapikan dulu oleh
+        // bawaanSumber, jadi `check` di sini selalu tanda CHECK Den yang asli.
+        if (c.check && name === "Roblox Den") it.srcCheck = true;
         if (c.check) it._check = true; else it._confident = true;
         if (c.srcNew) it.srcNew = true; // ada sumber menandainya "kode baru"
         // Kapan penanda itu dipasang (= "Last checked" halaman sumber). Ambil yang
@@ -813,9 +815,11 @@ async function main() {
   let seksiPakai = 0, seksiCadangan = 0;
   const bawaan = (id, sumber, cadangan) => {
     const dari = susunUlang(memoSeksi, id, sumber, detailKode[id] ?? new Map());
-    if (dari) { seksiPakai++; return dari; }
-    seksiCadangan++;
-    return cadangan;
+    const pakai = dari ?? cadangan;
+    if (dari) seksiPakai++; else seksiCadangan++;
+    if (!pakai) return pakai;
+    // Keraguan di objek bawaan dibaca ulang sesuai sumbernya (bawaanSumber).
+    return { active: bawaanSumber(pakai.active, sumber, memoSeksi.g?.[id]?.[sumber]), archive: pakai.archive };
   };
   // Backfill awal (game yang belum pernah ditarik dari Den) dibatasi per run
   // supaya rilis ini tak meledak jadi 300 permintaan sekaligus.
@@ -1834,9 +1838,14 @@ async function main() {
     // 3 dari 4 kode yang RoCodes DAN Den sama-sama sebut aktif ternyata mati.
     // Lihat src/promo-verifikasi.mjs untuk kenapa di sini manual justru lebih
     // dipercaya daripada cross-check.
-    const p = terapkanVonis(await fetchPromoCodes());
+    const mentah = await fetchPromoCodes();
+    const p = terapkanVonis(mentah);
     if (p.dipindah.length) console.log(`  promo: ${p.dipindah.length} diarsipkan oleh vonis manual — ${p.dipindah.join(", ")}`);
-    if (p.active.length) {
+    // Data promo diganti selama halaman RoCodes terbaca, TERMASUK saat kode
+    // aktifnya nol. Dulu syaratnya "ada ≥1 kode aktif" — maksudnya menahan
+    // data lama saat RoCodes gagal, tapi akibatnya kode aktif terakhir tak
+    // pernah bisa pensiun (16 Des 2026: hanya SPIDERCOLA yang tersisa).
+    if (mentah.roOk) {
       // firstSeenAt dipertahankan lintas-run (utk deteksi kode promo baru di
       // auto-video). Yang belum pernah terlihat → firstSeenAt = now.
       const seen = new Map((prev.promo?.active ?? []).map((c) => [c.code, c.firstSeenAt]));
