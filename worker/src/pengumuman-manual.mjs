@@ -21,10 +21,14 @@
 //   teks      isi pengumuman, verbatim (emoji dibuang; stempel waktu Discord
 //             ditulis mentah <t:UNIX:f> — yang tampil di layar sudah dikonversi
 //             ke zona waktu pembaca)
-//   kode      HANYA untuk pengumuman yang kodenya cuma ada di GAMBAR: kode yang
-//             tertulis di gambar resmi + game-nya ({ code, game }). Ditulis bila
-//             terbaca jelas dan cocok dengan bacaan OCR (src/discord-ocr.mjs).
-import { kodeDariPengumuman, tanggalBerlaku } from "./discord-kode.mjs";
+//   kode      kode yang ditulis tangan ({ code, game?, reward? }): kode yang cuma
+//             ada di GAMBAR resmi (terbaca jelas, cocok dengan bacaan OCR), atau
+//             kode dari teks yang pembaca otomatis belum kenali formatnya
+//             (dariTeks: true). Hadiah verbatim dari pengumumannya.
+//   berlaku   (opsional) akhir masa berlaku ISO bila teksnya tak terbaca pembaca
+//             tanggal (mis. Thai "หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง" = 20 Des 20:30 UTC+7)
+//   segeraMati (opsional) kuota klaim kecil — aktif sendiri hanya 2 hari
+import { kodeDariPengumuman, tanggalBerlaku, cepatHabis } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
 
 export const PENGUMUMAN_MANUAL = [
@@ -77,6 +81,47 @@ export const PENGUMUMAN_MANUAL = [
     teks: "twinkling encounter with Erika! You can redeem the coupon once per account until <t:1791558000:F> (your local time).\nOfficial News: https://forum.nexon.com/bluearchive-en/board_view?board=3028&thread=3537353\nHow do I use a coupon code? >> https://forum.nexon.com/bluearchive-en/board_view?board=3221&thread=2121095 (Android & Steam PC Sensei can use in-game app to redeem. For iOS (even Android & Steam PC) Sensei, must use the website linked as instructed)",
     kode: [{ code: "KIRAKIRAERIKA", reward: "Pyroxene ×300" }],
   },
+  // คนใต้เนทีฟ (Native Southerner, Roblox) — #🎁โค้ด-codes-kod: channel BIASA,
+  // tak bisa di-Follow. Screenshot pemilik situs 17 Des 2026 (waktu lokal GMT+4).
+  // Pengumuman multibahasa (TH/EN/MY/ID): teks = bagian EN-nya; yang hanya
+  // berbahasa Thai ditulis Thai. Data kita sebelumnya hanya punya THX30M.
+  // Kode berkuota kecil ("มี 40,000 สิทธิ์") = segeraMati: hanya mengonfirmasi.
+  // NOSLEEP (5.000 klaim, habis 11 Des) tak ditulis.
+  ...[
+    { waktu: "2026-12-15T18:40:21Z", id: "1582467369769500916", dariTeks: true,
+      teks: "EN Thank you for 30 million visits! Code THX30M, no player limit, one use per player, until 30 Dec 01:37 (Thai time): auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
+      kode: [{ code: "THX30M", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
+    { waktu: "2026-12-12T20:56:04Z", id: "1581414357496111357", dariTeks: true,
+      teks: "EN Christmas is here + thank you for 20 million visits! Two codes, use both, once each per player, until 20 Dec 20:35 (Thai time). SANTA (first 100,000 players): auto-fishing ticket 12 h. THX20M (no limit): auto-fishing ticket 10 h. Both also give 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
+      kode: [{ code: "SANTA", reward: "auto-fishing ticket 12 h" }, { code: "THX20M", reward: "auto-fishing ticket 10 h" }] },
+    { waktu: "2026-12-11T13:48:16Z", id: "1580944312936697938", dariTeks: true,
+      teks: "EN Thank you for 70K! Code THX70K, one use per player, until 20 Dec 20:35 (Thai time): auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
+      kode: [{ code: "THX70K", reward: "auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon" }] },
+    { waktu: "2026-12-10T12:29:01Z", id: "1580561979603689605", dariTeks: true,
+      teks: "EN Thank you for 50K! Code THX50K, one use per player, until 20 Dec 20:35 (Thai time): auto-fishing ticket 10 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, rice & drink coupons ×2. The auto ticket keeps counting after you leave the game.",
+      kode: [{ code: "THX50K", reward: "auto-fishing ticket 10 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, rice & drink coupons ×2" }] },
+    { waktu: "2026-12-07T14:07:58Z", id: "1579499718298570843", dariTeks: true,
+      teks: "ขอบคุณ 10 ล้านครั้ง! แจกโค้ดฟรีทุกคน\nโค้ด: THX10M\nรับได้คนละ 1 ครั้ง ไม่จำกัดจำนวนคน",
+      kode: [{ code: "THX10M" }] },
+    { waktu: "2026-12-06T15:32:11Z", id: "1579158524255015035", dariTeks: true, berlaku: "2026-12-20T13:30:00Z",
+      teks: "ออนไลน์พร้อมกันทะลุ 40,000 คนแล้ว!\nโค้ด: THX40K\nมี 40,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง",
+      kode: [{ code: "THX40K" }] },
+    { waktu: "2026-12-06T15:19:12Z", id: "1579155257265487903", dariTeks: true, berlaku: "2026-12-20T13:30:00Z",
+      teks: "โค้ดฉลองอัปเดตทุเรียนทอง!\nDURIAN\n50,000 สิทธิ์ · ใช้ได้คนละ 1 ครั้ง · หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง",
+      kode: [{ code: "DURIAN" }] },
+    { waktu: "2026-12-04T12:54:24Z", id: "1578394039500279820", dariTeks: true, berlaku: "2026-12-18T12:00:00Z",
+      teks: "ออนไลน์พร้อมกันทะลุ 30,000 คนแล้ว!\nโค้ด: THX30K\nมี 30,000 สิทธิ์ เท่ากับจำนวนคนที่มาเล่นพร้อมกัน\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. 1 ทุ่ม",
+      kode: [{ code: "THX30K" }] },
+    { waktu: "2026-12-01T20:44:56Z", id: "1577425289015857185", dariTeks: true,
+      teks: "ขอบคุณล่วงหน้า 3 ล้านวิสิต!\nโค้ด: THX3M\nใช้ได้คนละ 1 ครั้ง · ไม่มีวันหมดอายุ",
+      kode: [{ code: "THX3M" }] },
+    { waktu: "2026-12-01T03:43:11Z", id: "1577168159830581411", dariTeks: true,
+      teks: "2M visits, thank you! Code THX2M: family trike rental 12 h (7 seats, don't crash or everyone flies off!), 20,000 cash and more.",
+      kode: [{ code: "THX2M", reward: "family trike rental 12 h (7 seats, don't crash or everyone flies off!), 20,000 cash and more" }] },
+    { waktu: "2026-11-30T06:59:42Z", id: "1576855225095159939", dariTeks: true,
+      teks: "2 free codes! THX1M (thanks for 1M visits) and RELEASE (game launch). Redeem in game. One use per player for each code.",
+      kode: [{ code: "THX1M" }, { code: "RELEASE" }] },
+  ].map(({ id, ...e }) => ({ game: "native-southerner", platform: "roblox", server: "คนใต้เนทีฟ #🎁โค้ด-codes-kod", url: `https://discord.com/channels/1570993525959565333/1576843229330935899/${id}`, ...e })),
   // Sword x Staff — #gift-code (screenshot pemilik situs 17 Des 2026). Kode
   // mingguan; sumber utamanya (redeem-code-tracker) beku sejak 19 Nov, jadi
   // GERALD (aktif s.d. 22 Des) dan FREYA tak pernah masuk data. SXSTENSURA
@@ -101,8 +146,8 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
     const r = kodeDariPengumuman(p.teks, { asal: p.server, waktu: p.waktu });
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
     if (p.kode) {
-      const endsAt = tanggalBerlaku(p.teks, p.waktu);
-      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, dariGambar: true, ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
+      const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu);
+      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
     }
     return {
       id: `manual-${i}`,
@@ -114,6 +159,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       manual: true,
       kode: r.kode,
       ...(r.semuaLamaMati ? { semuaLamaMati: true } : {}),
+      ...(p.segeraMati || cepatHabis(p.teks) ? { segeraMati: true } : {}),
     };
   });
 }
