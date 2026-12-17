@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:02:58.678Z",
+ "updatedAt": "2026-12-17T14:32:40.538Z",
  "channel": [
   "1582806347139907654",
   "1582830229150499087",
@@ -13,8 +13,8 @@
   "1582830229150499087": "1583115891569205291",
   "1583047144301006979": "1583120286344151211",
   "1583056298260439101": "1583120595342852138",
-  "1583072703068373043": "1583099459007549634",
-  "1583100724567609525": "1583117449874645169"
+  "1583072703068373043": "1583127284066554080",
+  "1583100724567609525": "1583125565349699649"
  },
  "pesan": [
   {
@@ -1475,6 +1475,40 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "¡Saludos, Errantes! **WW\\_ES\\_Official** acaba de publicar un nuevo Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_ES_Official/status/2133155201112527075> Festines del deseo Entrégate al placer en este codicioso festín carmesí que no conoce fin. ¡Wuthering Wave"
+  },
+  {
+   "id": "1583125565349699649",
+   "waktu": "2026-12-17T14:15:47.830000+00:00",
+   "jenis": "follow",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X #「📢」announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583127284066554080",
+   "waktu": "2026-12-17T14:22:37.604000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583118334168404171",
+   "channelAsal": "Anime Crusaders X #「📢」announcements",
+   "kode": [
+    {
+     "code": "DELAYSADERSCHRISTMAS",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1583072703068373043",
+   "kandidat": [
+    {
+     "kode": "DELAYSADERSCHRISTMAS",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@everyone Update will be at: <t:1797537600:F> - <t:1797552000:F> Use Code: `DELAYSADERSCHRISTMAS` Apologies for the delays Once we update the 5x event will stop, make full use of it now! Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders [🌟5X Event🔥 ] Anime"
   }
  ]
 }
