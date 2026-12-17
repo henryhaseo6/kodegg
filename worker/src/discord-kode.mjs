@@ -16,6 +16,8 @@
 //   Infinity Nikki #newsfeed        "Redeem Code 1:" / "Redemption Code:" lalu kode, lalu
 //                                   "Reward: Diamond 126" + "Redemption Period: … – … (UTC-7)"
 //   Infinity Nikki #redeem-codes    "Expires: <t:…>" lalu kotak kode ```KODE``` per hadiah
+//   Tears of Themis (tweet)         "Day 2: S-Chip ×80, …" lalu "RC: 0TP747VVER" + "Valid until:
+//                                   2026/10/20 23:59 (UTC+9)"; 'Redeem the "Judgment" code for …'
 //   Guardian Tales #news            'Claim "GTBF2025" to receive …', 'redeem the "GT5forever" code',
 //                                   "Here's another code for all of you:" lalu **specialxmastream**
 //   NIKKE #game-news (tweet)        "Redemption Code:" lalu "1. TOTHEFRONTLINE" / "「WAVETOYOU2026」",
@@ -30,7 +32,7 @@ const BUKAN_KODE = new Set(
 );
 // Penanda hadiah di sisi kanan "KODE - hadiah" (jalur baris tanpa kata "code").
 const HADIAH = /\b(gems?|coins?|cash|spins?|rolls?|tokens?|crystals?|diamonds?|rewards?|potions?|boosts?|chests?|keys?|tickets?|gold|exp|xp|luck|stamina)\b|×|\bx\d|\d\s*[km]\b/i;
-const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|兑换|コード/i;
+const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|兑换|コード|\bRC\s*[:：]/i;
 const MATI_SEMUA = /\b(all\s+)?(old|older|previous|current)\s+codes?\s+(are|have|has been|have been)?\s*(now\s+)?(expired|gone|removed|invalid)|\bcodes?\s+(are|have)\s+(all\s+)?expired/i;
 const BULAN = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
 
@@ -96,7 +98,8 @@ const POLA_BERLAKU = [
   { rx: /\b(?:valid(?:\s+(?:until|till|thru|through))?|expires?(?:\s+on)?|expiry|ends?|until)\b[^<\n\p{L}\p{N}]{0,12}(?:(?:on|at)\s+)?\n?\s*((?:<t:\d{9,11}(?::[tTdDfFR])?>[^<\n]{0,12}){1,2})/giu,
     iso: (m) => new Date(Number([...m[1].matchAll(/<t:(\d+)/g)].at(-1)[1]) * 1000).toISOString() },
   // Tanggal angka: "valid until 2026-12-13 08:00 (PT)" (tweet Wuthering Waves).
-  { rx: new RegExp(`${KATA}(\\d{4})-(\\d{1,2})-(\\d{1,2})(?:[ T,]+(\\d{1,2}):(\\d{2}))?\\s*\\(?\\s*((?:UTC|GMT)\\s*[+-]\\d{1,2}|PST|PDT|PT)?\\b`, "gi"),
+  // Juga bergaris miring: "Valid until: 2026/10/20 23:59 (UTC+9)" (Tears of Themis).
+  { rx: new RegExp(`${KATA}(\\d{4})[-/.](\\d{1,2})[-/.](\\d{1,2})(?:[ T,]+(\\d{1,2}):(\\d{2}))?\\s*\\(?\\s*((?:UTC|GMT)\\s*[+-]\\d{1,2}|PST|PDT|PT)?\\b`, "gi"),
     iso: (m) => {
       const [y, mo, d] = [Number(m[1]), Number(m[2]) - 1, Number(m[3])];
       const jam = m[4] != null ? Number(m[4]) : 23, menit = m[5] != null ? Number(m[5]) : 59;
@@ -183,8 +186,17 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     for (let i = 0; i < baris.length; i++) {
       const l = baris[i].trim();
       // a) "Code: X" (boleh diawali emoji/simbol), hadiah sesudah " - " bila ada.
-      const a = l.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?!?\\s*[:：]\\s*[*_\`]*(${KODE})[*_\`]*(?:\\s+[-–—]\\s+(.+))?$`, "iu"));
-      if (a) { tambah(a[1], a[2] ?? (/^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "") : null)); continue; }
+      //    "RC: 0TP747VVER" (Tears of Themis: RC = redemption code) — hadiahnya di
+      //    baris SEBELUMNYA ("Day 2: S-Chip ×80, Oracle of Justice III ×30").
+      const a = l.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`]*(${KODE})[*_\`]*(?:\\s+[-–—]\\s+(.+))?$`, "iu"));
+      if (a) {
+        const lanjut = /^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "") : null;
+        const atas = (baris[i - 1] ?? "").trim();
+        const dariAtas = /[×✕]\s?\d|\sx\d/i.test(atas) && !/\bcodes?\b/i.test(atas) && atas.length < 120
+          ? atas.replace(/^[^\p{L}\p{N}]*(?:day\s*\d+\s*[:：]\s*)?/iu, "") : null;
+        tambah(a[1], a[2] ?? lanjut ?? dariAtas);
+        continue;
+      }
       // f) baris judul yang menyebut kode dan diakhiri ":" ("The redemption codes
       //    for this special program are:"), lalu SATU KODE PER BARIS sampai baris
       //    pertama yang bukan kode. Hanya bentuk yang jelas kode (ada angka/kapital).
@@ -218,11 +230,19 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //    Hadiah = frasa sesudah claim/get/receive, verbatim, tanpa tanda seru.
       //    Juga "enter the coupon code '777INFINITE' to get 100 Super Awakening Coins" (tweet 7DS).
       //    Guardian Tales: "Claim \"GTBF2025\" to receive 10 Summon Controllers …".
-      const e = l.match(new RegExp(`\\b(?:redeem|use|enter|claim)(?:\\s+the)?(?:\\s+(?:coupon|gift|redemption|promo)?\\s*codes?)?\\s*[:：]?\\s+(?:the\\s+)?(?:code\\s+)?[*_\`"“'‘]*(${KODE})[*_\`"”'’]*\\s+(?:to|for|and)\\b\\s*(.*)$`, "i"));
-      if (e && (jelasKode(rapikan(e[1])) || /\d/.test(e[1]))) {
-        const hadiah = e[2].replace(/^(?:(?:claim|get|receive|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?/i, "").replace(/[!.\s*_]+$/, "");
+      const e = l.match(new RegExp(`\\b(?:redeem|use|enter|claim)(?:\\s+the)?(?:\\s+(?:coupon|gift|redemption|promo)?\\s*codes?)?\\s*[:：]?\\s+(?:the\\s+)?(?:code\\s+)?[*_\`"“'‘]*(${KODE})[*_\`"”'’]*(?:\\s+codes?)?\\s+(?:to|for|and)\\b\\s*(.*)$`, "i"));
+      // Kata biasa ("Judgment") diterima bila berkutip: 'Redeem the "Judgment" code for …'.
+      const berkutip = e && /["“'‘]$/.test(e[0].slice(0, e[0].indexOf(e[1])));
+      if (e && (jelasKode(rapikan(e[1])) || /\d/.test(e[1]) || berkutip)) {
+        const hadiah = e[2].replace(/^(?:(?:claim|get|receive|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?/i, "").replace(/[!.\s*_]+$/, "")
+          .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N})]+$/gu, ""); // ikon emoji di tepi ("🔹 S-Chip ×180 🔹")
         tambah(e[1], hadiah || null);
         continue;
+      }
+      // e2) "Redeem HBDVyn2026 Rewards>>" (Tears of Themis) — kode berangka/huruf campur saja.
+      {
+        const e2 = l.match(new RegExp(`\\bredeem\\s+[*_\`"“]*(${KODE})[*_\`"”]*\\s+rewards?\\b`, "i"));
+        if (e2 && (/\d/.test(e2[1]) || /[a-z][A-Z]/.test(e2[1]))) { tambah(e2[1]); continue; }
       }
       // h) kode dalam "tanda kutip" (Guardian Tales: 'you can redeem the "GT5forever"
       //    code', 'share today: "nemesis"'). Bentuk jelas kode, atau barisnya

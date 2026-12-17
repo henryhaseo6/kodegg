@@ -152,3 +152,15 @@ test("Guardian Tales: kode berkutip, kode tebal sesudah 'code for all of you:', 
   assert.deepEqual(kodeDariPengumuman("Here's another code for all of you:\nenjoy\n", { asal }).kode, []);
   assert.deepEqual(kodeDariPengumuman("New coupon code below!\nJoin the \"Snowfall\" event today", { asal }).kode, []);
 });
+
+test("tweet Tears of Themis: 'RC:' + hadiah di baris atas + 'Valid until: 2026/10/20 23:59 (UTC+9)'", () => {
+  const asal = "Tears of Themis Official Server #twitter-announcements";
+  const a = kodeDariPengumuman("Early Autumn Gifts - Day 2\n\nDay 2: S-Chip ×80, Oracle of Justice III ×30\nRC: 0TP747VVER\nValid until: 2026/10/20 23:59 (UTC+9)\nRedeem at: hoyo.link/2BpOyYSkp", { asal, waktu: "2026-10-15T00:00:00Z" });
+  assert.deepEqual(a.kode, [{ code: "0TP747VVER", reward: "S-Chip ×80, Oracle of Justice III ×30", endsAt: "2026-10-20T14:59:59.000Z" }]);
+  const b = kodeDariPengumuman("✦ S-Chip ×80, Oracle of Justice III ×30\n✦ RC: 7IIHQ1R8XP\n✦ Valid until: 2026/9/23 23:59 (UTC+9)", { asal, waktu: "2026-09-20T00:00:00Z" });
+  assert.deepEqual(b.kode, [{ code: "7IIHQ1R8XP", reward: "S-Chip ×80, Oracle of Justice III ×30", endsAt: "2026-09-23T14:59:59.000Z" }]);
+  assert.deepEqual(kodeDariPengumuman("Release Bonus\nRedeem the \"Judgment\" code for 🔹 S-Chip ×180 🔹\n>>https://hoyo.link/7HEXsaCC7", { asal }).kode, [{ code: "Judgment", reward: "S-Chip ×180", endsAt: null }]);
+  assert.deepEqual(kodeDariPengumuman("redemption code for S-Chips, & more!\n\nRedeem HBDVyn2026 Rewards>>\nhttps://hoyo.link/6mzNbCpd6", { asal }).kode.map((k) => k.code), ["HBDVyn2026"]);
+  // "Redeem Exclusive Rewards" bukan kode (tanpa angka / huruf campur)
+  assert.deepEqual(kodeDariPengumuman("Redeem Exclusive Rewards now with your code!", { asal }).kode, []);
+});
