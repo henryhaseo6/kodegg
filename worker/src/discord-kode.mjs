@@ -254,13 +254,18 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     // Daftar di bawah judul "NEW CODES" (Volleyball Legends, tiap Sabtu):
     // "UPDATE_100 = 5 Lucky Style Spins", "MVP = 5 Lucky Ability Spin". Di dalam
     // daftar ini kode HURUF BESAR pendek (MVP, JINX) diterima bila hadiahnya jelas.
-    let daftar = false, dapatDaftar = 0;
+    // Juga "`TripleSpeed` ▯ 3x Speed (1 hour 30 minutes)" (Steal an Anime Pack: kode
+    // ber-backtick, simbol pemisah, hadiah) — boleh didahului kalimat pengantar
+    // ("These codes will be available as soon as Update 5 goes live!"); baris "↳ …"
+    // melanjutkan hadiah kode di atasnya.
+    let daftar = false, dapatDaftar = 0, pengantar = 0;
     for (let i = 0; i < baris.length; i++) {
       const l = baris[i].trim();
       const bersih = tanpaFormat(l).trim();
-      if (/^[^\p{L}\p{N}]*(?:new|active|current|working|latest|all)?\s*(?:redeem\s+|redemption\s+|promo\s+)?codes?\s*[^\p{L}\p{N}]*$/iu.test(bersih)) {
+      if (/^[^\p{L}\p{N}]*(?:new|active|current|working|latest|all|exclusive|special|bonus|secret|free)?\s*(?:redeem\s+|redemption\s+|promo\s+)?codes?\s*[^\p{L}\p{N}]*$/iu.test(bersih)) {
         daftar = true;
         dapatDaftar = 0;
+        pengantar = 0;
       } else if (daftar) {
         if (!bersih) {
           if (dapatDaftar) daftar = false;
@@ -272,7 +277,20 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
           dapatDaftar++;
           continue;
         }
-        daftar = false;
+        // `KODE` + simbol pemisah apa pun (emoji khusus → ◆) + hadiah.
+        const bt = l.replace(/<a?:\w+:\d+>/g, " ◆ ").match(new RegExp(`^[•\\-*·▸►\\s]*\`(${KODE})\`\\s*(?:[^\\p{L}\\p{N}\\s\`(]{1,4}\\s*)?(\\S.*)$`, "u"));
+        if (bt && layak(rapikan(bt[1]))) {
+          tambah(bt[1], tanpaFormat(bt[2]).trim());
+          dapatDaftar++;
+          continue;
+        }
+        const lanjut = bersih.match(/^[↳└⤷]\s*(.+)$/u);
+        if (lanjut && dapatDaftar) {
+          const akhir = hasil.at(-1);
+          if (akhir) akhir.reward = akhir.reward ? `${akhir.reward}; ${rapikan(lanjut[1])}` : rapikan(lanjut[1]);
+          continue;
+        }
+        if (dapatDaftar || ++pengantar > 3) daftar = false;
       }
       // a) "Code: X" (boleh diawali emoji/simbol), hadiah sesudah " - " bila ada.
       //    "RC: 0TP747VVER" (Tears of Themis: RC = redemption code) — hadiahnya di
