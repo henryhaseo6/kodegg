@@ -15,7 +15,8 @@
 //   platform  "roblox" | "mobile"
 //   waktu     waktu terbit pengumuman (UTC, ISO)
 //   server    "<nama server> #<channel>" seperti di Discord
-//   url       tautan pesan (klik kanan → Copy Message Link) bila ada;
+//   url       tautan pesan (klik kanan → Copy Message Link) bila ada — ID pesan
+//             di ujung tautan menyimpan waktu terbitnya: (id >> 22) + 1420070400000 ms;
 //             kosong → tautan undangan server resmi dari discord-sumber.mjs
 //   teks      isi pengumuman, verbatim
 import { kodeDariPengumuman } from "./discord-kode.mjs";
@@ -25,7 +26,7 @@ export const PENGUMUMAN_MANUAL = [
   // Anime Pixel Legends — #codes (channel biasa, tak bisa di-Follow).
   // Screenshot pemilik situs 17 Des 2026 (waktu lokal GMT+4).
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
-  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
+  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   // Whiteout Survival — #giftcodes, terbit sebelum Follow tersambung.
   { game: "wos", platform: "mobile", waktu: "2026-12-16T03:45:00Z", server: "Whiteout Survival #🎁giftcodes", url: null, teks: "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/" },
 ];
