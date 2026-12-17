@@ -242,3 +242,20 @@ test("kode lebih dari 60 huruf tak ditebak: dicatat `kepanjangan` untuk alarm; 4
   assert.deepEqual(kodeDariPengumuman(`redeem code ${panjang} now`, { asal }).kepanjangan, [panjang]);
   assert.equal(kodeDariPengumuman(`look at https://example.com/${panjang}`, { asal }).kepanjangan, undefined);
 });
+
+test("Steal an Anime Pack: '`KODE` ▯ hadiah' sesudah judul + kalimat pengantar, '↳' melanjutkan hadiah, 'All codes expire <t:>'", () => {
+  const asal = "Steal an Anime Pack #codes";
+  const k = (t) => kodeDariPengumuman(t, { asal, waktu: "2026-12-07T19:04:44Z" }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  const teks = "# NEW CODES!\nThese codes will be available as soon as Update 5 goes live!\n\n`TripleSpeed` ➜ **3x Speed (1 hour 30 minutes)**\n`DivinityGift` <:panah:123456789> **2 Divinity Spins**\n`UPDATE5` ⟶ **2x Dungeon Drop Chances (2 hours 45 minutes)**\n\nAll codes expire <t:1797465600:R>. Redeem them in-game!";
+  assert.deepEqual(k(teks), [
+    ["TripleSpeed", "3x Speed (1 hour 30 minutes)", "2026-12-17T00:00:00.000Z"],
+    ["DivinityGift", "2 Divinity Spins", "2026-12-17T00:00:00.000Z"],
+    ["UPDATE5", "2x Dungeon Drop Chances (2 hours 45 minutes)", "2026-12-17T00:00:00.000Z"],
+  ]);
+  assert.deepEqual(k("# EXCLUSIVE CODE 🦃:\n`HappyThanksGiving` ➜ **2x Cash, 3x Speed, and 2x Luck** for **1 hour**\n↳ **2x Dungeon Luck and 2x Dungeon Speed** for **2 hours**"),
+    [["HappyThanksGiving", "2x Cash, 3x Speed, and 2x Luck for 1 hour; 2x Dungeon Luck and 2x Dungeon Speed for 2 hours", null]]);
+  assert.deepEqual(k("# NEW CODE!\n`BuubWasHere` ➜ **2x Speed (10 minutes)**\n> ⌛ **Expires:** <t:1797465600:R>\n\nRedeem it in-game before it expires!").map((x) => x[0] + "|" + x[1] + "|" + x[2]),
+    ["BuubWasHere|2x Speed (10 minutes)|2026-12-17T00:00:00.000Z"]);
+  // tanpa judul daftar: backtick tetap kode (aturan lama), hadiah tak ditebak
+  assert.deepEqual(k("btw `Sorry` works again"), [["Sorry", null, null]]);
+});

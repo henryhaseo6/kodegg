@@ -96,11 +96,7 @@ function shape(item, games, resmi = null) {
 }
 
 async function read() {
-  try {
-    return await readJson(CACHE);
-  } catch {
-    return { updatedAt: null, active: [], archive: [], games: {} };
-  }
+  return bacaCache();
 }
 
 /** Kode Roblox aktif mentah (tanpa shape) — untuk indeks Cari Cepat. */
@@ -147,6 +143,38 @@ const kodeDivote = async () => {
     return new Set();
   }
 };
+
+// VONIS MATI DARI DISCORD RESMI MENANG (17 Des 2026). Kode yang dinyatakan mati
+// oleh pengembang — "All codes expire <t:…>" yang sudah lewat, entri manual
+// `mati`, "old codes are expired", vote ✕ massal — keluar dari daftar AKTIF
+// walau sumber (RoCodes/Den) masih mencatatnya: Den menyajikan halaman basi
+// untuk bot (Steal an Anime Pack: 22 kode boost 15 menit–3 jam yang sudah mati
+// masih "aktif" di Den). Kode itu lalu tampil di arsip lewat arsipDiscordPerGame.
+// Server komunitas (sumber biasa) tak ikut memvonis. Pengumuman ulang yang lebih
+// baru menghidupkan lagi (kodeDiscord).
+const matiResmi = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => {
+  let feed = null;
+  try {
+    feed = await readJson(FEED_DISCORD);
+  } catch {
+    /* belum ada feed → hanya pengumuman manual */
+  }
+  const { mati } = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
+  return new Set(mati.filter((k) => !k.komunitas).map((k) => `${k.game}:${String(k.code).toLowerCase()}`));
+});
+const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA], async () => {
+  let raw;
+  try {
+    raw = await readJson(CACHE);
+  } catch {
+    return { updatedAt: null, active: [], archive: [], games: {} };
+  }
+  const mati = await matiResmi();
+  const active = (raw.active ?? []).filter((c) => !mati.has(`${c.game}:${String(c.code).toLowerCase()}`));
+  if (active.length === (raw.active ?? []).length) return raw;
+  const keluar = (raw.active ?? []).length - active.length;
+  return { ...raw, active, ...(raw.counts ? { counts: { ...raw.counts, active: Math.max(0, (raw.counts.active ?? active.length + keluar) - keluar) } } : {}) };
+});
 const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json"), FEED_DISCORD, VOTE_KUOTA];
 
 // ARSIP DARI DISCORD (Des 2026): kode yang diumumkan developer di Discord tapi
