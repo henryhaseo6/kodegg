@@ -16,6 +16,30 @@ export function tglWIB(iso, { pendek = false } = {}) {
 }
 
 const angkaID = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+const angkaEN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+const BULAN_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** Versi Inggris (video berbahasa utama Inggris): waktu UTC, penonton global.
+ *  "Dec 21, 2026, 16:03 UTC" (pendek: tanpa tahun). */
+export function tglUTC(iso, { pendek = false } = {}) {
+  const t = Date.parse(iso ?? "");
+  if (!t) return null;
+  const d = new Date(t);
+  const jam = `${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`;
+  return `${BULAN_EN[d.getUTCMonth()]} ${d.getUTCDate()}${pendek ? "" : `, ${d.getUTCFullYear()}`}, ${jam} UTC`;
+}
+
+function catatanEN(c, now, ringkas) {
+  const t = Date.parse(c.endsAt ?? "");
+  const exp = t && t > now ? tglUTC(c.endsAt) : null;
+  const kuota = c.kuota || c.kuotaJumlah || c.kuotaSegera
+    ? c.kuotaJumlah ? `Limit ${angkaEN(c.kuotaJumlah)}` : c.kuotaSegera ? "Expires soon" : "Limited"
+    : null;
+  if (ringkas) return [kuota, exp ? `Exp. ${tglUTC(c.endsAt, { pendek: true }).replace(/,.*$/, "")}` : null].filter(Boolean).join(" · ") || null;
+  if (kuota && exp) return `${kuota} · Exp. ${tglUTC(c.endsAt, { pendek: true })}`;
+  if (kuota) return c.kuotaSegera && !c.kuotaJumlah ? `${kuota} · redeem fast` : `${kuota} · first come, first served`;
+  return exp ? `Exp. ${exp}` : null;
+}
 
 /** "20 Des" — tanggal WIB tanpa jam & tahun (rekap penutup video). */
 const tglRingkas = (iso) => (tglWIB(iso, { pendek: true }) ?? "").replace(/,.*$/, "");
@@ -25,8 +49,9 @@ const tglRingkas = (iso) => (tglWIB(iso, { pendek: true }) ?? "").replace(/,.*$/
  * null bila tak ada. Dua-duanya → versi ringkas supaya muat di satu baris kartu.
  * `ringkas` (layar rekap penutup): "Kuota 100.000 · Exp. 20 Des", tanpa jam.
  */
-export function catatanKode(c, now = Date.now(), { ringkas = false } = {}) {
+export function catatanKode(c, now = Date.now(), { ringkas = false, bahasa = "id" } = {}) {
   if (!c) return null;
+  if (bahasa === "en") return catatanEN(c, now, ringkas);
   const t = Date.parse(c.endsAt ?? "");
   const exp = t && t > now ? tglWIB(c.endsAt) : null;
   const kuota = c.kuota || c.kuotaJumlah || c.kuotaSegera

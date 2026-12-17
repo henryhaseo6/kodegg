@@ -6,7 +6,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { spawn } from "node:child_process";
 import { renderShort, ffmpegBin } from "./video/render-short.mjs";
-import { renderWide, renderWideThumb, fmtWIB } from "./video/render-wide.mjs";
+import { renderWide, renderWideThumb, fmtWIB, fmtUTC7 } from "./video/render-wide.mjs";
 import { ikonRobloxBesar, ikonMobileBesar } from "./video/ikon-besar.mjs";
 import { gambarGame, coverMobile } from "./src/game-media.mjs";
 import { seriesPemain, seriesPemainBergulir } from "./src/player-series.mjs";
@@ -23,6 +23,7 @@ import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } fr
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
 import { kodeDiscordUntukVideo, infoKodeDiscord, perkayaKeterangan } from "./video/kode-discord.mjs";
 import { kodeDeskripsiUntukVideo } from "./video/kode-deskripsi.mjs";
+import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -369,6 +370,8 @@ const playlistUrlUntuk = (c) => {
 // Label tanggal thumbnail — WIB dan WAJIB memuat tahun (lihat renderWideThumb).
 const stempelTanggal = (d) =>
   new Intl.DateTimeFormat("id-ID", { timeZone: "Asia/Jakarta", day: "numeric", month: "long", year: "numeric" }).format(d);
+const stempelTanggalEN = (d) =>
+  new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jakarta", day: "numeric", month: "long", year: "numeric" }).format(d);
 
 /**
  * Render satu video + thumbnail-nya, sesuai FORMAT. Memulangkan lewat berkas:
@@ -473,7 +476,25 @@ async function ikonTajamUntuk(c) {
   return ikonMobileBesar(c.id) ?? c.iconPath;
 }
 
+// BAHASA UTAMA video (17 Des 2026). VIDEO_BAHASA: "id" (bawaan, format asal),
+// "en" (semua Inggris-utama), "uji" (separuh game Inggris — dipilih tetap per game
+// dari hash id-nya, supaya satu game tak bolak-balik bahasa antar-video). Game di
+// ROBLOX_BAHASA_ID selalu Indonesia. Bahasa lain tetap ikut sebagai terjemahan
+// judul/deskripsi (metadata.mjs) dan teks kecil di layar.
+const BAHASA_MODE = String(process.env.VIDEO_BAHASA || "id").toLowerCase();
+function bahasaVideo(c) {
+  if (c.platform === "ROBLOX" && ROBLOX_BAHASA_ID.has(c.id)) return "id";
+  if (BAHASA_MODE === "en") return "en";
+  if (BAHASA_MODE === "uji") {
+    let h = 0;
+    for (const ch of String(c.id)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return h % 2 ? "en" : "id";
+  }
+  return "id";
+}
+
 async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
+  const bahasa = bahasaVideo(c);
   const ikonTajam = await ikonTajamUntuk(c);
   // Naskah & adegan wawasan untuk SEMUA game landscape (Roblox dibuka 15 Agu
   // 2026, setelah mobile jalan sehari penuh tanpa keluhan). Shorts tetap memakai
@@ -524,12 +545,12 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
         name: c.name, activeCount: c.activeCount, codes: c.displayCodes,
         wawasan, redeem,
         pemain: c.players > 0 ? { sekarang: c.players, puncak: seri?.puncak ?? 0, rendah: seri?.rendah ?? 0, bergulir: !!seri?.bergulir } : null,
-        allMode, isPromo: c.isPromo,
+        allMode, isPromo: c.isPromo, bahasa,
       })
     : null;
   if (naskah) console.log(`  ↳ wawasan: ${wawasan ? ringkasWawasan(wawasan) : "—"}${redeem ? ` · redeem ${redeem.steps.length} langkah` : ""} · naskah ${naskah.dipakai.length} kalimat (${naskah.dipakai.join(", ")})`);
 
-  await makeVO({ name: c.name, activeCount: c.activeCount, allMode, isPromo: c.isPromo, outPath: vo, text: naskah?.teks ?? null });
+  await makeVO({ name: c.name, activeCount: c.activeCount, allMode, isPromo: c.isPromo, outPath: vo, text: naskah?.teks ?? null, bahasa });
 
   if (FORMAT === "short") {
     const moreCount = Math.max(0, c.activeCount - c.displayCodes.length); // sisa kode di situs → teaser "+N lagi"
@@ -566,7 +587,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
     series: seri?.series ?? null, seriesWaktu: seri?.bergulir ? { mulaiMs: seri.mulaiMs, sampaiMs: seri.sampaiMs } : null, media,
     // null utk Roblox → kedua adegan wawasan dilewati, videonya persis seperti
     // sebelum perubahan ini.
-    wawasan, redeem, latarVideo, kolase,
+    wawasan, redeem, latarVideo, kolase, bahasa,
   });
   await renderWideThumb({
     // `c.name` — nama KATALOG, bukan `displayName`.
@@ -580,11 +601,12 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
     game: { name: c.name || c.displayName },
     activeCount: c.activeCount,
     newCount: (c.newCodes ?? []).length,
-    dateLabel: stempelTanggal(now),
+    dateLabel: bahasa === "en" ? stempelTanggalEN(now) : stempelTanggal(now),
+    bahasa,
     // Instan yang SAMA dengan pil di video (c.fetchedAt), bukan waktu render —
     // dua stempel kembar yang berbeda menit lebih membingungkan daripada tak
     // ada stempel sama sekali.
-    timeLabel: fmtWIB(c.fetchedAt ? new Date(c.fetchedAt) : now),
+    timeLabel: (bahasa === "en" ? fmtUTC7 : fmtWIB)(c.fetchedAt ? new Date(c.fetchedAt) : now),
     iconPath: ikonTajam, media, outPath: th,
   });
 }
@@ -1226,7 +1248,7 @@ async function main() {
     console.log(`▶ [atas permintaan] ${c.name} (${c.platform}) — ${c.activeCount} kode aktif`);
     const base = resolve(TMP, "base.mp4"), vo = resolve(TMP, "vo.mp3"), fin = resolve(TMP, "final.mp4"), th = resolve(TMP, "thumb.jpg");
     await buatVideo(c, { base, vo, fin, th }, true, now);
-    const meta = buildMetadata({ name: c.name, platform: c.platform, slug: c.slug, codes: c.descCodes ?? c.displayCodes, activeCount: c.activeCount, allMode: true, redeemNote: c.redeemNote, alias: c.alias, now, shorts: FORMAT === "short", playlistUrl: playlistUrlUntuk(c) });
+    const meta = buildMetadata({ name: c.name, platform: c.platform, slug: c.slug, codes: c.descCodes ?? c.displayCodes, activeCount: c.activeCount, allMode: true, redeemNote: c.redeemNote, alias: c.alias, now, shorts: FORMAT === "short", playlistUrl: playlistUrlUntuk(c), bahasa: bahasaVideo(c) });
     const stem = `${today}-${c.id}`;
     copyFileSync(fin, resolve(OUTDIR, `${stem}.mp4`));
     copyFileSync(th, resolve(OUTDIR, `${stem}.jpg`));
@@ -1403,7 +1425,7 @@ async function main() {
       console.log(`\n▶ ${c.name} (${c.platform}) — ${c.newCodes.length} kode baru`);
       const base = resolve(TMP, "base.mp4"), vo = resolve(TMP, "vo.mp3"), fin = resolve(TMP, "final.mp4"), th = resolve(TMP, "thumb.jpg");
       await buatVideo(c, { base, vo, fin, th }, c.allMode, now);
-      const meta = buildMetadata({ name: c.name, platform: c.platform, slug: c.slug, codes: c.descCodes ?? c.displayCodes, activeCount: c.activeCount, allMode: c.allMode, isPromo: c.isPromo, redeemNote: c.redeemNote, alias: c.alias, now, shorts: FORMAT === "short", playlistUrl: playlistUrlUntuk(c) });
+      const meta = buildMetadata({ name: c.name, platform: c.platform, slug: c.slug, codes: c.descCodes ?? c.displayCodes, activeCount: c.activeCount, allMode: c.allMode, isPromo: c.isPromo, redeemNote: c.redeemNote, alias: c.alias, now, shorts: FORMAT === "short", playlistUrl: playlistUrlUntuk(c), bahasa: bahasaVideo(c) });
       if (DRY_RUN) {
         const dst = resolve(REVIEW, `${c.id}.mp4`); copyFileSync(fin, dst);
         console.log(`  ✓ [DRY] ${dst}\n    judul: ${meta.title}`);

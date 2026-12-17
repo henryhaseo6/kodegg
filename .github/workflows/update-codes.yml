@@ -216,6 +216,12 @@ jobs:
           # butuh commit maupun deploy: ubah variabelnya di GitHub, run
           # berikutnya sudah memakainya lagi.
           VIDEO_FORMAT: ${{ vars.VIDEO_FORMAT }}
+          # BAHASA UTAMA VIDEO (17 Des 2026): id = format asal (Indonesia besar),
+          # en = Inggris-utama untuk semua game, uji = separuh game Inggris (tetap per
+          # game). Bahasa lain selalu ikut sebagai terjemahan judul/deskripsi. Game di
+          # ROBLOX_BAHASA_ID (worker/src/roblox-games.mjs) selalu Indonesia.
+          VIDEO_BAHASA: ${{ vars.VIDEO_BAHASA || 'id' }}
+          VO_VOICE_EN: ${{ vars.VO_VOICE_EN }}
           # LATAR VIDEO untuk video Roblox landscape. Klipnya TIDAK di repo (27 MB
           # biner akan menempel di riwayat git selamanya) melainkan aset rilis
           # bertag `aset-latar`, diunduh di langkah terpisah di bawah.

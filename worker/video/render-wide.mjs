@@ -62,6 +62,11 @@ async function canvasLib() {
 const SEG = new Intl.Segmenter(undefined, { granularity: "grapheme" });
 
 const W = 1920, H = 1080, FPS = 30, SR = 44100;
+// BAHASA UTAMA video (17 Des 2026): "id" = Indonesia besar + Inggris kecil (format
+// asal), "en" = kebalikannya. Diset di awal renderWide/renderWideThumb; bi() dan
+// biSebaris() menukar urutannya, jadi tiap teks dwibahasa cukup ditulis sekali.
+let UTAMA = "id";
+const T = (id, en) => (UTAMA === "en" ? en : id);
 const C = { bg: "#090C12", surf: "rgba(21,27,39,0.82)", txt: "#EEF1F6", muted: "#A6AFBF", faint: "#818B9C", acc: "#CBFF46", acc2: "#8B6BFF", red: "#FF3355", ink: "#0B0E14", limeSoft: "#E7FFB0", ungu: "#8B6BFF", unguSoft: "#C3B6FF", biru: "#5EC8FF", biruSoft: "#BCE6FF", warn: "#FFB13C" };
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
@@ -146,6 +151,7 @@ function drawBell(ctx, cx, cy, s, warna, rot = 0) {
 // enColor bawaan = EN_WARNA (kebiruan), bukan abu-abu pudar: satu aturan warna
 // bahasa untuk SELURUH video, jadi penonton tak perlu belajar dua kali.
 function bi(ctx, id, en, x, y, { idFont, enFont, idColor = C.txt, enColor = EN_WARNA, gap, tebal = 0 } = {}) {
+  if (UTAMA === "en") [id, en] = [en, id];
   const px = (f) => Number(/(\d+)px/.exec(f)?.[1] || 32);
   const dy = gap ?? Math.round(0.34 * px(idFont) + 0.98 * px(enFont));
   ctx.font = idFont;
@@ -206,6 +212,7 @@ const SEP_WARNA = "rgba(255,255,255,0.22)";
  *  @param {"left"|"center"|"right"} rata  posisi x diperlakukan sesuai ini
  */
 function biSebaris(ctx, id, en, x, y, { font, warnaId, rata = "left", sep = " · " }) {
+  if (UTAMA === "en") [id, en] = [en, id];
   ctx.font = font;
   const wId = ctx.measureText(id).width, wSep = ctx.measureText(sep).width, wEn = ctx.measureText(en).width;
   const total = wId + wSep + wEn;
@@ -258,7 +265,8 @@ function wavMono(mix) {
   return b;
 }
 
-export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath, outPath, voPath = null, music = true, sfx = true, series = null, media = null, wawasan = null, redeem = null, maksDetik = null, seriesWaktu = null, latarVideo = null, kolase = null }) {
+export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath, outPath, voPath = null, music = true, sfx = true, series = null, media = null, wawasan = null, redeem = null, maksDetik = null, seriesWaktu = null, latarVideo = null, kolase = null, bahasa = "id" }) {
+  UTAMA = bahasa === "en" ? "en" : "id";
   const { createCanvas, loadImage } = await canvasLib();
   const ikon = iconPath && existsSync(iconPath) ? await loadImage(iconPath) : null;
   // media datang sebagai Buffer PNG dari src/game-media.mjs; dimuat di sini
@@ -267,7 +275,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
   for (const buf of media ?? []) { try { mediaImg.push(await loadImage(buf)); } catch {} }
   const nAktif = activeCount ?? (codes ?? []).length;
   const waktu = fetchedAt ? new Date(fetchedAt) : new Date();
-  const stamp = fmtWIB(waktu), stampEN = fmtUTC7(waktu);
+  const stamp = T(fmtWIB(waktu), fmtUTC7(waktu)), stampEN = T(fmtUTC7(waktu), fmtWIB(waktu));
   const KETIK = 11; // huruf per detik — sengaja sedang, lihat catatan kepala berkas
 
   // ADEGAN WAWASAN — dua adegan opsional yang isinya BUKAN daftar kode.
@@ -663,7 +671,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
     // Sub-judul DIKETIK — pola yang sama dengan roundup.
     const s1 = clamp((ts - 0.85) / 0.6);
     if (s1 > 0) {
-      const txt = `${nAktif} KODE AKTIF` + (game.players ? `  ·  ${fmtPemain(game.players)} PEMAIN` : "");
+      const txt = T(`${nAktif} KODE AKTIF`, `${nAktif} ACTIVE CODE${nAktif === 1 ? "" : "S"}`) + (game.players ? `  ·  ${fmtPemain(game.players)} ${T("PEMAIN", "PLAYERS")}` : "");
       // Dulu abu-abu (C.muted) dan tenggelam di latar yang kini terang. Baris ini
       // memuat dua angka yang jadi alasan orang menonton — berapa kode dan
       // seberapa ramai gamenya — jadi ia dinaikkan ke putih penuh dan diperbesar.
@@ -786,10 +794,10 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
 
       if (c.isNew) {
         ctx.font = "800 27px Grotesk";
-        const tw = ctx.measureText("BARU").width + 36;
+        const tw = ctx.measureText(T("BARU", "NEW")).width + 36;
         rr(ctx, x0 + geser + lebar - tw - 32, y + 26, tw, 44, 22);
         ctx.fillStyle = "rgba(203,255,70,0.18)"; ctx.fill();
-        ctx.fillStyle = C.acc; ctx.textBaseline = "middle"; ctx.fillText("BARU", x0 + geser + lebar - tw - 14, y + 49); ctx.textBaseline = "alphabetic";
+        ctx.fillStyle = C.acc; ctx.textBaseline = "middle"; ctx.fillText(T("BARU", "NEW"), x0 + geser + lebar - tw - 14, y + 49); ctx.textBaseline = "alphabetic";
       }
 
       // KETIK. Kode tak pernah dipotong — penonton datang untuk MENYALIN, jadi
@@ -803,7 +811,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       // KETERANGAN kuota / masa berlaku (video/catatan-kode.mjs) di baris hadiah,
       // rata kanan, warna peringatan — penonton yang datang sesudah kodenya habis
       // tahu memang ada kuota atau tanggal kedaluwarsanya.
-      const cat = catatanKode(c, waktu.getTime());
+      const cat = catatanKode(c, waktu.getTime(), { bahasa: UTAMA });
       const yk = y + (c.reward || cat ? 104 : 120);
       ctx.fillText(sub, x0 + geser + 46, yk);
       if (n < c.code.length && Math.floor(ts * 6) % 2 === 0) {
@@ -854,8 +862,8 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
     sel.forEach((c, i) => {
       const cx = X0 + cw * i + cw / 2;
       ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
-      ctx.font = "700 23px GroteskR"; ctx.fillStyle = c.s; ctx.fillText(c.l, cx, yL - 22);
-      ctx.font = "700 18px GroteskR"; ctx.fillStyle = EN_WARNA; ctx.fillText(c.e, cx, yL + 2);
+      ctx.font = "700 23px GroteskR"; ctx.fillStyle = c.s; ctx.fillText(T(c.l, c.e), cx, yL - 22);
+      ctx.font = "700 18px GroteskR"; ctx.fillStyle = EN_WARNA; ctx.fillText(T(c.e, c.l), cx, yL + 2);
       ctx.font = "700 52px Mono"; pop(ctx, nf(c.v * rev), cx, yN, c.c, 7);
       if (i < 2) { ctx.strokeStyle = "rgba(255,255,255,0.10)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(X0 + cw * (i + 1), yL - 26); ctx.lineTo(X0 + cw * (i + 1), yN - 4); ctx.stroke(); }
     });
@@ -869,7 +877,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
     // Judul pita ikut jujur: jendela bergulir memang "24 jam terakhir", berkas
     // harian TIDAK — itu hari kalender kemarin, dan menyebutnya 24 jam terakhir
     // adalah klaim yang meleset 13-37 jam untuk video yang terbit siang hari.
-    ctx.fillText(seriesWaktu ? "PEMAIN  ·  24 JAM TERAKHIR  ·  LAST 24 HOURS" : "PEMAIN  ·  KEMARIN  ·  YESTERDAY", gx, GY + 28);
+    ctx.fillText(seriesWaktu ? T("PEMAIN  ·  24 JAM TERAKHIR  ·  LAST 24 HOURS", "PLAYERS  ·  LAST 24 HOURS  ·  24 JAM TERAKHIR") : T("PEMAIN  ·  KEMARIN  ·  YESTERDAY", "PLAYERS  ·  YESTERDAY  ·  KEMARIN"), gx, GY + 28);
     // SUMBU WAKTU MENGIKUTI DATANYA.
     //
     // "00:00 … 24:00" hanya benar untuk berkas harian (hari kalender kemarin).
@@ -1017,9 +1025,9 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
         ctx.font = "800 42px Mono"; ctx.fillStyle = C.txt;
         ctx.fillText(`${fmtTgl(ar.sejakMs)} ${d.getUTCFullYear()}`, cx3, GY + 124);
         ctx.font = "700 23px GroteskR"; ctx.fillStyle = "rgba(238,241,246,0.72)";
-        ctx.fillText("DIPANTAU SEJAK", cx3, GY + 164);
+        ctx.fillText(T("DIPANTAU SEJAK", "TRACKED SINCE"), cx3, GY + 164);
         ctx.font = "600 19px GroteskR"; ctx.fillStyle = EN_WARNA;
-        ctx.fillText("TRACKED SINCE", cx3, GY + 188);
+        ctx.fillText(T("TRACKED SINCE", "DIPANTAU SEJAK"), cx3, GY + 188);
       }
       biSebaris(ctx, "KODE KEDALUWARSA TIDAK DIHAPUS, TETAP TERSIMPAN DI ARSIP",
         "EXPIRED CODES ARE NEVER DELETED", W / 2, GY + 232,
@@ -1096,7 +1104,8 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       // Syarat versi Inggris ditulis DI BAWAH pil, bukan digabung ke dalamnya:
       // digabung, pilnya jadi selebar layar untuk kalimat yang panjang di dua
       // bahasa sekaligus dan berhenti terbaca sebagai peringatan.
-      const teks = `BUTUH: ${redeem.req}`.toUpperCase();
+      const swapReq = UTAMA === "en" && !!redeem.reqEn;
+      const teks = (swapReq ? `NEEDS: ${redeem.reqEn}` : `BUTUH: ${redeem.req}`).toUpperCase();
       ctx.font = "700 22px GroteskR";
       const w = ctx.measureText(teks).width + 44;
       rr(ctx, W / 2 - w / 2, 196, w, 44, 22); ctx.fillStyle = "rgba(255,177,60,0.14)"; ctx.fill();
@@ -1104,14 +1113,17 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       ctx.fillStyle = "#FFB13C"; ctx.fillText(teks, W / 2, 225);
       if (redeem.reqEn) {
         ctx.font = "600 20px GroteskR"; ctx.fillStyle = "rgba(255,177,60,0.62)";
-        ctx.fillText(`NEEDS: ${redeem.reqEn}`.toUpperCase(), W / 2, 266);
+        ctx.fillText((swapReq ? `BUTUH: ${redeem.req}` : `NEEDS: ${redeem.reqEn}`).toUpperCase(), W / 2, 266);
       }
     }
     // Kartu langkah MENGISI tinggi yang tersedia, bukan berhenti di tengah layar
     // dengan sepertiga bawah kosong (versi pertama: batas 112px membuat empat
     // langkah selesai di y=706 dari 1080).
-    const langkah = redeem.steps;
-    const langkahEn = redeem.stepsEn ?? [];
+    // Mode Inggris: langkah Inggris jadi baris besar, Indonesia baris kecil (bila
+    // terjemahan Inggrisnya lengkap; kalau tidak, tetap urutan asal).
+    const enLengkap = UTAMA === "en" && (redeem.stepsEn ?? []).length === redeem.steps.length;
+    const langkah = enLengkap ? redeem.stepsEn : redeem.steps;
+    const langkahEn = enLengkap ? redeem.steps : (redeem.stepsEn ?? []);
     const y0 = redeem.req ? (redeem.reqEn ? 342 : 300) : 250;
     const gapY = Math.min(168, Math.max(96, (H - y0 - 120) / Math.max(1, langkah.length)));
     ctx.textAlign = "left";
@@ -1205,18 +1217,18 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       let ruang = 30;
       if (c.isNew) {
         ctx.font = "800 20px Grotesk";
-        const tw = ctx.measureText("BARU").width + 26;
+        const tw = ctx.measureText(T("BARU", "NEW")).width + 26;
         rr(ctx, x + lebarKol - tw - 18, cy - 17, tw, 34, 17);
         ctx.fillStyle = "rgba(203,255,70,0.16)"; ctx.fill();
         ctx.fillStyle = C.acc; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-        ctx.fillText("BARU", x + lebarKol - tw / 2 - 18, cy + 1);
+        ctx.fillText(T("BARU", "NEW"), x + lebarKol - tw / 2 - 18, cy + 1);
         ruang = tw + 40;
       }
       // Sama seperti di adegan utama: kode TAK PERNAH dipotong, fontnya yang
       // mengecil sampai muat. Rekap yang memotong kode jadi "ABCD…" tak ada
       // gunanya sama sekali.
       // Keterangan kuota / masa berlaku versi ringkas, di kiri tag BARU.
-      const catR = catatanKode(c, waktu.getTime(), { ringkas: true });
+      const catR = catatanKode(c, waktu.getTime(), { ringkas: true, bahasa: UTAMA });
       if (catR) {
         ctx.font = `700 ${TB >= 80 ? 22 : 18}px Grotesk`; ctx.fillStyle = C.warn;
         ctx.textAlign = "right"; ctx.textBaseline = "middle";
@@ -1485,7 +1497,8 @@ function kotakStempel(ctx, cx, cy, txt, px, rot = -0.03) {
  * @param {string}   o.outPath      .jpg (disarankan) atau .png
  * @param {number}   [o.seed]       jitter kolase; tetap → thumbnail reproducible
  */
-export async function renderWideThumb({ game, activeCount, newCount = 0, dateLabel, timeLabel = null, iconPath, media = null, outPath, seed = 3 }) {
+export async function renderWideThumb({ game, activeCount, newCount = 0, dateLabel, timeLabel = null, iconPath, media = null, outPath, seed = 3, bahasa = "id" }) {
+  UTAMA = bahasa === "en" ? "en" : "id";
   const { createCanvas, loadImage } = await canvasLib();
   const TW = 1280, TH = 720;
   const cv = createCanvas(TW, TH), ctx = cv.getContext("2d");
@@ -1572,7 +1585,7 @@ export async function renderWideThumb({ game, activeCount, newCount = 0, dateLab
   const LEBAR = 1140;
   ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
   ctx.font = `${fitR(ctx, "KODE REDEEM", LEBAR, 132, 76)}px Rank`;
-  pop(ctx, "KODE REDEEM", TW / 2, 236, C.txt, 14);
+  pop(ctx, T("KODE REDEEM", "REDEEM CODES"), TW / 2, 236, C.txt, 14);
 
   // JARING PENGAMAN, bukan mekanisme utama.
   //
@@ -1680,7 +1693,7 @@ export async function renderWideThumb({ game, activeCount, newCount = 0, dateLab
   const angka = adaBaru ? newCount : activeCount;
   ctx.font = `${fitR(ctx, String(angka), muatDi(yAngka), R * 0.9, R * 0.34)}px Rank`;
   ctx.fillText(String(angka), 185, yBaris + yAngka);
-  const labelBadge = adaBaru ? "KODE BARU" : "KODE AKTIF";
+  const labelBadge = adaBaru ? T("KODE BARU", "NEW CODES") : T("KODE AKTIF", "ACTIVE CODES");
   fontMuat(ctx, labelBadge, muatDi(yLabel), { berat: "700", min: 10, maks: Math.round(R * 0.16), keluarga: "Grotesk" });
   ctx.fillText(labelBadge, 185, yBaris + yLabel);
   ctx.restore();
@@ -1716,7 +1729,7 @@ export async function renderWideThumb({ game, activeCount, newCount = 0, dateLab
   }
 
   ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.font = "700 32px Grotesk";
-  const t1 = adaBaru ? `KODE BARU · NEW CODES · ${activeCount} KODE AKTIF · ` : "SEMUA KODE AKTIF · ALL ACTIVE CODES · ", t2 = "KODEGG.COM";
+  const t1 = adaBaru ? T(`KODE BARU · NEW CODES · ${activeCount} KODE AKTIF · `, `NEW CODES · KODE BARU · ${activeCount} ACTIVE CODES · `) : T("SEMUA KODE AKTIF · ALL ACTIVE CODES · ", "ALL ACTIVE CODES · SEMUA KODE AKTIF · "), t2 = "KODEGG.COM";
   const w1 = ctx.measureText(t1).width, w2 = ctx.measureText(t2).width, lx = TW / 2 - (w1 + w2) / 2;
   ctx.fillStyle = C.muted; ctx.fillText(t1, lx, 682);
   ctx.fillStyle = C.acc; ctx.fillText(t2, lx + w1, 682);
