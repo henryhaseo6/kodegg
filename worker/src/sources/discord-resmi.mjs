@@ -109,6 +109,9 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       // tak menghidupkan kode lama.
       const masihBerlaku = !T && item.endsAt && Date.parse(item.endsAt) > now && Date.parse(item.endsAt) - t <= 366 * 864e5;
       const ke = tujuan === lama && masihBerlaku ? aktif : tujuan;
+      // Mati tanpa tanggal (entri manual `mati`, kode tanpa masa berlaku): tanggal
+      // matinya TAK DIKETAHUI — jangan pakai tanggal pengumuman sebagai tanggal mati.
+      if (lewat && p.mati && !item.endsAt) item.matiTanpaTanggal = true;
       if (lewat) mati.push(item);
       else {
         ke.set(g, [...(ke.get(g) ?? []), item]);
@@ -174,7 +177,9 @@ export async function fetchDiscordResmi({ games, feedPath, votePath = feedPath &
     const v = vote[`${k.game}:${String(k.code).toLowerCase()}`];
     hasil.expiredItems.push(k.divote && v
       ? { ...bentuk(k, "expired"), expiredAt: v.at ?? new Date(now).toISOString(), expiredBy: "vote" }
-      : { ...bentuk(k, "expired"), expiredAt: k.endsAt ?? k.date, expiredBy: "sumber" });
+      // Tanpa tanggal mati: expiredAt = saat diarsip (= firstSeenAt kode baru) →
+      // situs menulis "tak diketahui" (archiveDeathDate), bukan tanggal pengumuman.
+      : { ...bentuk(k, "expired"), expiredAt: k.endsAt ?? (k.matiTanpaTanggal ? new Date(now).toISOString() : k.date), expiredBy: "sumber" });
     hasil.expired.add(`${k.game}:${k.code}`);
   }
   // Kode cepat habis yang sudah lewat jendelanya — fetch-codes mengarsipkannya

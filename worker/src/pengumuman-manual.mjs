@@ -372,9 +372,7 @@ export const PENGUMUMAN_MANUAL = [
   ].map(({ id, ...e }) => ({ game: "tlon", platform: "mobile", server: "The Legend of Neverland Global #random-giveaway", url: `https://discord.com/channels/961211379472293908/962952537378521109/${id}`, ...e })),
   // TLoN — kode yang SUDAH LEWAT tanggal resminya, untuk arsip lengkap (aturan pemilik
   // situs 17 Des 2026). Kutipan verbatim baris kode + masa berlaku dari screenshot
-  // 18 Des 2026. Kode tanpa tanggal (BLKWHT, DYE0709, B1W1DYE, DELPHIN, SUNRISE,
-  // NiteSong, Bloom3rd, autosurv, VelRider) TIDAK dimasukkan: matinya tak diketahui.
-  // Yang sudah ada di arsip (STARSEA, TLON4th, SOFT4TH, RiderVel, 1mDNLD, survey01/02)
+  // 18 Des 2026. Kode tanpa tanggal ada di blok berikutnya. Yang sudah ada di arsip (STARSEA, TLON4th, SOFT4TH, RiderVel, 1mDNLD, survey01/02)
   // juga tidak. Kode April Mop "1ꞀIЯ٩A (fake)" dan kalimat World Chat Carnival
   // (Jul 2025) bukan kode redeem.
   ...[
@@ -400,6 +398,24 @@ export const PENGUMUMAN_MANUAL = [
     game: "tlon", platform: "mobile", server: `The Legend of Neverland Global #${kanal}`, waktu, teks,
     url: `https://discord.com/channels/961211379472293908/${kanalId}/${id}`,
     // Baris kode yang di Discord diawali emoji (dibuang di teks) → kodenya ditulis tangan.
+    ...(kodeTangan ? { kode: [{ code: kodeTangan }], dariTeks: true } : {}),
+  })),
+  // TLoN — kode lama TANPA tanggal kedaluwarsa, ke arsip atas permintaan pemilik situs
+  // (18 Des 2026: "biar lengkap"). `mati` tanpa tanggal → tanggal mati "tak diketahui"
+  // di situs. Semuanya >30 hari, jadi tak pernah tampil aktif dari Discord saja.
+  ...[
+    ["962952537378521109", "random-giveaway", "1550128955422408765", "2026-09-17T12:59:02Z", "**BLKWHT**\n\nWhite and black dye code for you."],
+    ["962952537378521109", "random-giveaway", "1524599712798212096", "2026-07-09T02:14:57Z", "You asked, and we're delivering!\n\nHere's a little gift for everyone:\n\nCode: DYE0709\n\nClaim it in-game and give your favorite outfits a fresh new look!\n\nHappy dyeing, adventurers!"],
+    ["962952537378521109", "random-giveaway", "1490926631420821515", "2026-04-07T04:10:09Z", "**B1W1DYE**\n\nA new code for black and white dyes this Easter season."],
+    ["961501958223577178", "official-news", "1554665590373744833", "2026-09-30T01:26:01Z", "S25 Flower Fairy Season Preview: Delphinium\nA new Flower Fairy Season is on the horizon, with Delphinium taking center stage! Prepare your lineup and get ready to challenge two seasonal game modes:\nDark Collosum: October 1–4\nElemental Illusion: October 5–8\nMore details about the Delphinium Season will be revealed soon. Stay tuned!\nPreview Gift Code: **DELPHIN**"],
+    ["961501958223577178", "official-news", "1466825459953303614", "2026-01-30T16:00:41Z", "Flower Fairy S17 Preview: Scarlet Bloom!\nEvent Period: February 1 – 13\nCity of the Sun Season Begins!\nDarkness Colosseum: February 1 – 4\nElemental Illusion: February 5 – 9\nStep into the radiant City of the Sun and face intense challenges across two thrilling modes. Prove your strength, embrace the heat, and claim your rewards!\nGift Code for All Adventurers: SUNRISE\nDon't miss out—join the adventure and shine bright!"],
+    ["961501958223577178", "official-news", "1422251636444762183", "2025-09-29T16:00:14Z", "Flower Fairy S13 Preview: Melodic Marigold!\nEvent Time: October 1 – 10\nMaple Night Ballad Season Begins!\nElemental Illusion (Fire): October 1 – 4\nFlower Fairy Festival: October 5 – 9\nExperience fast-paced battles and seize glorious rewards under the autumn skies!\nGift Code for All Adventurers:\n**NiteSong**\nEnjoy your adventure to the fullest."],
+    ["962952537378521109", "random-giveaway", "1414535796589072458", "2025-09-08T09:00:14Z", "Happy 3rd Anniversary, Adventurers! @everyone\n\nWe're thrilled to celebrate 3 incredible years of adventures, battles, and camaraderie in The Legend of Neverland! To thank you for being part of this amazing journey, here's a special gift just for you:\n\n**Bloom3rd**", "Bloom3rd"],
+    ["961502853611003914", "event", "1024586883537309717", "2022-09-28T07:42:28Z", "Thanks for filling our server on auto-route and auto-combat. We've already received more than 500 answers. Please use the redeem code below:\n\n**autosurv**\n\nNow our development team is working on optimizing the function. Your suggestions are very valuable to us. May you have a great time in our game! @here"],
+    ["961502853611003914", "event", "1017382568729002034", "2022-09-08T10:35:06Z", "@everyone\nMiru decided to send 500 more riders to all our followers! Try the code below:\n\n**VelRider**\n\nWe'll release more events for the rider. If you don't get it this time, please be patient. Thanks for your support."],
+  ].map(([kanalId, kanal, id, waktu, teks, kodeTangan]) => ({
+    game: "tlon", platform: "mobile", server: `The Legend of Neverland Global #${kanal}`, waktu, teks, mati: true,
+    url: `https://discord.com/channels/961211379472293908/${kanalId}/${id}`,
     ...(kodeTangan ? { kode: [{ code: kodeTangan }], dariTeks: true } : {}),
   })),
 ];
