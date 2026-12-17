@@ -60,6 +60,18 @@ jobs:
       - name: Pasang deps worker (sharp)
         run: cd worker && npm ci --no-audit --no-fund || echo "npm ci gagal — ikon Roblox baru ditulis ukuran asli"
 
+      # Feed Discord RESMI (Des 2026): pengumuman channel resmi tiap game yang
+      # di-Follow ke server KodeGG, dibaca bot KodeGG → worker/data/discord-feed.json.
+      # SEBELUM tarik data (17 Des 2026): kode yang baru diumumkan developer ikut
+      # dipakai fetch-codes (sumber "Discord resmi") dan situs di run yang sama.
+      # Tanpa token → dilewati.
+      # Lihat worker/src/sources/discord.mjs.
+      - name: Baca feed Discord resmi
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+        run: node worker/baca-discord.mjs || true
+
       - name: Tarik data time-sensitive (kode, event, berita, Roblox)
         env:
           # Proxy Cloudflare untuk sumber yang memblokir IP GitHub Actions
@@ -90,16 +102,6 @@ jobs:
           node worker/fetch-news.mjs || echo "news gagal, lanjut"
           node worker/fetch-roblox.mjs || { echo "::warning::fetch-roblox GAGAL — data Roblox tidak diperbarui run ini"; echo "roblox gagal, lanjut"; }
           node worker/fetch-roblox-icons.mjs || echo "roblox icons gagal, lanjut"
-
-      # Feed Discord RESMI (Des 2026): pengumuman channel resmi tiap game yang
-      # di-Follow ke server KodeGG, dibaca bot KodeGG → worker/data/discord-feed.json.
-      # Tahap pengumpulan: belum ada yang masuk situs. Tanpa token → dilewati.
-      # Lihat worker/src/sources/discord.mjs.
-      - name: Baca feed Discord resmi
-        env:
-          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
-        run: node worker/baca-discord.mjs || true
 
       # Pemantau sumber — 1×/hari (jam 01 UTC / 08 WIB). Melapor saja: game baru
       # di sumber yang sudah dipakai, game yang dihapus sumber, dan kandidat

@@ -11,6 +11,7 @@ import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
+import { kodeDiscord } from "../../../worker/src/sources/discord-resmi.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -135,7 +136,8 @@ const arsipPerGame = memoOnFiles(ARSIP, async () => {
 //      sumbernya (deskripsi jadi salah satu sumber cross-check), yang sudah
 //      diarsip sumber (mati) tak hidup lagi lewat jalur ini.
 const DESK_DIR = resolve(DATA_DIR, "roblox-deskripsi");
-const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json")];
+const FEED_DISCORD = resolve(DATA_DIR, "discord-feed.json");
+const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json"), FEED_DISCORD];
 // Hasilnya per game: daftar kode yang SEKARANG tertulis di deskripsi resmi,
 // urut seperti di deskripsi (susunan halaman 16 Des 2026: kelompok "Kode resmi
 // dari deskripsi game" di paling atas). Tiap entri membawa `aktif` = kode aktif
@@ -177,6 +179,33 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       // lain, supaya satu kode tak tampil dua kali.
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.kode) || kodeMirip(k.kode, [x]))) : [];
       (per[g] ??= []).push({ code: k.kode, reward: k.hadiah ?? null, sejak: k.sejak, sebelum: !!k.sebelum, aktif: aktif ?? null, kembar });
+    }
+  }
+  // KODE DARI DISCORD RESMI (17 Des 2026): pengumuman developer yang di-Follow
+  // ke server KodeGG (worker/src/sources/discord-resmi.mjs: ≤30 hari, masa
+  // berlaku & "old codes expired" dihormati). Digolongkan sama seperti kode
+  // deskripsi: yang sudah diarsip sumber tak masuk; yang juga ada di deskripsi
+  // cuma menambah tautan pengumumannya + hadiah resminya ke entri itu.
+  let feed = null;
+  try {
+    feed = await readJson(FEED_DISCORD);
+  } catch {
+    /* belum ada feed → bagian ini diam */
+  }
+  for (const [g, daftar] of kodeDiscord(feed, { platform: "roblox" }).aktif) {
+    if (!raw.games?.[g]) continue;
+    for (const k of daftar) {
+      const sama = (per[g] ?? []).find((x) => x.code.toLowerCase() === k.code.toLowerCase());
+      if (sama) {
+        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null });
+        continue;
+      }
+      const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], arsipPer[g]);
+      if (jenis === "arsip") continue;
+      const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
+      const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
+      const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null });
     }
   }
   return per;
@@ -499,7 +528,9 @@ export async function loadRobloxGame(slug) {
     const a = k.aktif ? perKode.get(k.aktif) : null;
     if (a && terpakai.has(a.code)) continue;
     const dasar = {
-      dariDeskripsi: true,
+      dariDeskripsi: k.dari !== "discord",
+      dariDiscord: !!k.urlDiscord,
+      urlDiscord: k.urlDiscord ?? null,
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,
       urlDeskripsi,
@@ -508,7 +539,9 @@ export async function loadRobloxGame(slug) {
     if (a) {
       terpakai.add(a.code);
       const beda = k.code !== a.code;
-      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: a.reward || k.reward, terkonfirmasi: true };
+      // Hadiah: tulisan developer di pengumuman Discord resmi menang (verbatim,
+      // dan sumber sering cuma "Rewards not confirmed"); selain itu hadiah sumber.
+      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, terkonfirmasi: true };
       // Kartu kembar (ejaan lain dari sumber lain) dilebur ke sini: sumbernya
       // digabung, ejaannya jadi "ejaan lain" bila slot itu masih kosong.
       // Status: VERIFIED bila salah satu terverifikasi; CEK DULU dari sumber
@@ -530,7 +563,7 @@ export async function loadRobloxGame(slug) {
       }
       resmi.push(kartu);
     } else {
-      resmi.push({ ...dasar, game: id, code: k.code, reward: k.reward, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
+      resmi.push({ ...dasar, game: id, code: k.code, reward: k.rewardResmi || k.reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
     }
   }
   const lain = active.filter((c) => !terpakai.has(c.code));
