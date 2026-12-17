@@ -415,9 +415,9 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     color: var(--acc);
     letter-spacing: 0.03em;
     max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    /* Kode panjang (s.d. 60 huruf, Evade "TrollgeTung…") turun baris, bukan
+       dipotong "…": kode Roblox peka huruf, harus terbaca utuh. */
+    overflow-wrap: anywhere;
   }
   .kr.kr-rbx .kr-code code:not(.kr-alt) {
     color: var(--rbx);

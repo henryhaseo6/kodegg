@@ -17,7 +17,7 @@ import { decodeEntities } from "../normalize.mjs";
 const UA = "Mozilla/5.0 (compatible; KodeGGBot/1.0; +https://kodegg.com)";
 
 // key kode Roblox: huruf/angka/underscore/!/-/titik/spasi (sebagian kode berspasi).
-const CODE_OK = /^[\w!.\- ]{3,40}$/;
+const CODE_OK = /^[\w!.\- ]{3,60}$/; // maks 60 = KODE_MAKS
 
 // Resolver devalue: nilai di objek/array = INDEKS ke `data`. Kembalikan nilai nyata.
 function makeResolver(data) {

@@ -442,3 +442,17 @@ test("vote kuota: ≥10 perangkat DAN ≥10 jaringan ✕, ✕ > ✓; cari rincia
   assert.equal(kunciHalaman("roblox", "native-southerner"), "roblox/native-southerner");
   assert.equal(kunciHalaman("mobile", "seven-deadly-sins-grand-cross"), "game/seven-deadly-sins-grand-cross");
 });
+
+test("kode > 60 huruf di pengumuman resmi → ragu → alarm cek-kode (email)", async () => {
+  const { perluCek } = await import("../src/alarm-kode-discord.mjs");
+  const panjang = "ThisIsAnAbsurdlyLongJokeCodeThatGoesOnAndOnForMoreThanSixtyLetters";
+  const m = { id: "77", channel_id: "999", timestamp: "2026-12-20T10:00:00Z", content: `use the code \`${panjang}\` for 5 points`, embeds: [],
+    author: { username: "Evade #announcements" }, message_reference: { guild_id: "796246474589470761", channel_id: "1352059967896555631", message_id: "177" } };
+  const c = catatPesan(m, new Map());
+  assert.equal(c.game, "evade");
+  assert.deepEqual(c.kode, []);
+  assert.deepEqual(c.ragu.map((r) => r.code), [panjang]);
+  const cek = perluCek([c], Date.parse("2026-12-20T11:00:00Z"));
+  assert.equal(cek.length, 1);
+  assert.match(cek[0].alasan[0], /lebih dari batas 60/);
+});

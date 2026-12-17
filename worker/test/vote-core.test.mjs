@@ -29,7 +29,9 @@ test("validasi input", () => {
   assert.ok(sahGame("game/genshin-impact") && sahGame("roblox/blox-fruits"));
   assert.ok(!sahGame("../etc") && !sahGame("game/Genshin") && !sahGame("x/y"));
   assert.ok(sahKode("5YearSL2!") && sahKode("OUR8TH_EPIC"));
-  assert.ok(!sahKode("ada spasi") && !sahKode("x") && !sahKode("<script>".repeat(6)));
+  assert.ok(!sahKode("ada spasi") && !sahKode("x") && !sahKode("<script>".repeat(6)) && !sahKode("<b>"));
+  // batas 60 (KODE_MAKS): kode lelucon Evade 47 huruf lolos, 61 tidak
+  assert.ok(sahKode("TrollgeTungTungEyelessBaldiBacteriaPacmanDefect") && !sahKode("a".repeat(61)));
   assert.ok(sahDev(DEV(1)) && !sahDev("bukan-uuid"));
 });
 

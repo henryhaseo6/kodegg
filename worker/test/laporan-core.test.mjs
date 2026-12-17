@@ -30,10 +30,10 @@ test("format mobile: huruf/angka/_!- 4–30 karakter", () => {
   for (const c of ["bit.ly/x", "ada spasi", "abc", "a".repeat(31), "patch1.0"]) assert.ok(!sahKodeLapor(c, "game/x"), c);
 });
 
-test("format Roblox: menerima spasi, titik, 2–40 karakter dari kode asli", () => {
-  const asli = ["SUB2GAMERROBOT_EXP1", "TAX REFUND", "!code CHRISTMAS2026", "patch1.0", "UPDATE 2.3", "kevin jr.", "2.5M VISITS", "HI", "xp", "St.Patricks", "UPDATE.DAY", "YETANOTHERFIXSHUTDOWNOPTIMIZATIONS", "fe5a9e17-4c3f-4e3d-b86f-a63f224b1965"];
+test("format Roblox: menerima spasi, titik, 2–60 karakter dari kode asli", () => {
+  const asli = ["SUB2GAMERROBOT_EXP1", "TAX REFUND", "!code CHRISTMAS2026", "patch1.0", "UPDATE 2.3", "kevin jr.", "2.5M VISITS", "HI", "xp", "St.Patricks", "UPDATE.DAY", "YETANOTHERFIXSHUTDOWNOPTIMIZATIONS", "fe5a9e17-4c3f-4e3d-b86f-a63f224b1965", "TrollgeTungTungEyelessBaldiBacteriaPacmanDefect"];
   for (const c of asli) assert.ok(sahKodeLapor(c, "roblox/x"), c);
-  for (const c of ["bit.ly/abc", "situsku.com", "promo.xyz", "x", "a".repeat(41), " lead", "dua  spasi", "https://a"]) assert.ok(!sahKodeLapor(c, "roblox/x"), c);
+  for (const c of ["bit.ly/abc", "situsku.com", "promo.xyz", "x", "a".repeat(61), " lead", "dua  spasi", "https://a"]) assert.ok(!sahKodeLapor(c, "roblox/x"), c);
 });
 
 test("kata terlarang: judol & kasar ditolak, kode asli mirip tetap lolos", async () => {
