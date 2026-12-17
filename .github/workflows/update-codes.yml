@@ -81,6 +81,14 @@ jobs:
         id: gambar
         run: node worker/baca-gambar-discord.mjs --cek || echo "ada=0" >> "$GITHUB_OUTPUT"
 
+      # Pengumuman Discord yang kodenya tak terbaca dengan yakin (game tak jelas,
+      # bacaan OCR ragu/gagal, kandidat ditolak) → GitHub Issue berlabel cek-kode
+      # (email ke pemilik) untuk dicek manual. Satu issue per pengumuman.
+      - name: Alarm kode Discord perlu dicek manual (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-kode-discord.mjs || true
+
       - name: Tarik data time-sensitive (kode, event, berita, Roblox)
         env:
           # Proxy Cloudflare untuk sumber yang memblokir IP GitHub Actions
@@ -456,6 +464,7 @@ jobs:
     permissions:
       contents: write # commit discord-feed.json
       actions: write # gh workflow run update-codes.yml
+      issues: write # alarm cek-kode (bacaan OCR ragu)
     steps:
       - uses: actions/checkout@v5
         with:
@@ -486,6 +495,11 @@ jobs:
             git pull --rebase -X theirs origin main || { git rebase --abort 2>/dev/null || true; }
           done
           echo "::error::gagal push hasil OCR"; exit 1
+
+      - name: Alarm kode Discord perlu dicek manual (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-kode-discord.mjs || true
 
       - name: Jalankan ulang update-codes (kode baru dari gambar)
         if: steps.baca.outputs.baru == '1'
