@@ -18,6 +18,8 @@
 //   Infinity Nikki #redeem-codes    "Expires: <t:…>" lalu kotak kode ```KODE``` per hadiah
 //   Tears of Themis (tweet)         "Day 2: S-Chip ×80, …" lalu "RC: 0TP747VVER" + "Valid until:
 //                                   2026/10/20 23:59 (UTC+9)"; 'Redeem the "Judgment" code for …'
+//   Diablo Immortal #announcements  "Use code HELLSPAWN to recieve:" + daftar berpoin hadiah,
+//                                   "redeem the code HELLOBEYSME", "From Sep 17 through Oct 31"
 //   Guardian Tales #news            'Claim "GTBF2025" to receive …', 'redeem the "GT5forever" code',
 //                                   "Here's another code for all of you:" lalu **specialxmastream**
 //   NIKKE #game-news (tweet)        "Redemption Code:" lalu "1. TOTHEFRONTLINE" / "「WAVETOYOU2026」",
@@ -109,6 +111,8 @@ const POLA_BERLAKU = [
   // December 31, 2026, 08:59 (UTC-7)", "Validity: November 20, 2026, 21:00 – …".
   // Akhir rentang = masa berlaku.
   { rx: new RegExp(`\\b(?:redemption\\s+period|validity(?:\\s+period)?|valid\\s+period|event\\s+period|duration)\\s*:\\s*[^\\n]*?\\s[–—~-]\\s*(?:to\\s+)?${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
+  // "From September 17 through October 31" (Diablo Immortal) → akhir rentang.
+  { rx: new RegExp(`\\bfrom\\s+[A-Za-z]{3,9}\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?\\s+(?:through|thru|to|until|till|–|—|-)\\s+${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
   // Bulan dulu: "Valid Until: Dec. 20, 23:59 (UTC+0)".
   { rx: new RegExp(`${KATA}${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
   // Tanggal dulu (tweet NIKKE): "Redemption Period\nUntil 24 Nov, 23:59 (UTC+9)".
@@ -168,6 +172,27 @@ export function semuaBerlaku(teks, waktuPesan) {
  * teks atau nama channel) — syarat gambarnya dibaca OCR bila teks tak memuat kode.
  * @returns {{ kode: {code:string, reward:string|null, endsAt:string|null}[], semuaLamaMati: boolean, konteks: boolean }}
  */
+// Hadiah generik yang bukan rincian ("FOR REWARDS", "for loot!").
+const HADIAH_KOSONG = /^(?:rewards?|loot|gifts?|goodies|freebies|prizes?|items?)$/i;
+
+/**
+ * Daftar hadiah berpoin sesudah baris kode (Diablo Immortal: "Use code HELLSPAWN
+ * to recieve:" lalu "• 1x Legendary Crest", "• 3x Rare Crest", …). Dicari dalam
+ * 6 baris berikutnya; dipakai bila sedikitnya satu butir menyebut jumlah.
+ */
+function daftarHadiah(baris, i) {
+  const POIN = /^\s*(?:[•\-*·▸►]|\d{1,2}[.)])\s+(.+)$/;
+  let j = i + 1;
+  while (j < baris.length && j <= i + 6 && !POIN.test(baris[j])) j++;
+  const butir = [];
+  for (; j < baris.length && butir.length < 10; j++) {
+    const m = baris[j].match(POIN);
+    if (!m) break;
+    butir.push(rapikan(tanpaFormat(m[1])));
+  }
+  return butir.length && butir.some((b) => /\d/.test(b)) ? butir.join(", ") : null;
+}
+
 export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   const s = String(teks ?? "");
   const konteks = KONTEKS.test(s) || KONTEKS.test(asal) || /gift/i.test(asal);
@@ -203,7 +228,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //    Tweet Infinity Nikki: "🎂 *Redeem Code 2:*" lalu kodenya, lalu
       //    "Reward: Diamond 126" — baris hadiah tepat sesudah kode ikut diambil.
       if (/\bcodes?\b[^:]*:[*_\s]*$/i.test(l)) {
-        let j = i + 1;
+        let j = i + 1, dapat = 0;
         while (j < baris.length) {
           // "• KODE", "1. 「KODE」" (NIKKE: "Redemption Code:" lalu daftar bernomor)
           const x = rapikan(baris[j].trim().replace(/^[•\-*·▸►\s]+/, "").replace(/^\d{1,2}[.)]\s*/, ""));
@@ -214,9 +239,12 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
           if (!new RegExp(`^${KODE}$`).test(x) || !(jelasKode(x) || tegas)) break;
           const hadiah = tanpaFormat(baris[j + 1] ?? "").trim().match(/^rewards?\s*[:：]\s*(.+)$/i);
           tambah(x, hadiah?.[1] ?? null);
+          dapat++;
           j += hadiah ? 2 : 1;
         }
-        if (j > i + 1) { i = j - 1; continue; }
+        // Hanya bila sungguh ada kode: "…redeem code MADETOSUFFER to receive:" lalu
+        // daftar hadiah juga diakhiri ":" — biarkan aturan lain membacanya.
+        if (dapat) { i = j - 1; continue; }
       }
       // g) kode dalam kurung siku di kalimat yang menyebut kode (tweet Wuthering
       //    Waves: "redemption codes for …: [NEWFEDERATION], [CHAPTEROFTHEYEAR],
@@ -234,10 +262,18 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       // Kata biasa ("Judgment") diterima bila berkutip: 'Redeem the "Judgment" code for …'.
       const berkutip = e && /["“'‘]$/.test(e[0].slice(0, e[0].indexOf(e[1])));
       if (e && (jelasKode(rapikan(e[1])) || /\d/.test(e[1]) || berkutip)) {
-        const hadiah = e[2].replace(/^(?:(?:claim|get|receive|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?/i, "").replace(/[!.\s*_]+$/, "")
+        let hadiah = e[2].replace(/^(?:(?:claim|get|rec(?:ei|ie)ve|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?(?:gift\s+of\s+)?/i, "").replace(/[!.:\s*_]+$/, "")
           .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N})]+$/gu, ""); // ikon emoji di tepi ("🔹 S-Chip ×180 🔹")
-        tambah(e[1], hadiah || null);
+        if (/^(?:claim|get|rec(?:ei|ie)ve|unlock|earn)$/i.test(hadiah) || HADIAH_KOSONG.test(hadiah)) hadiah = "";
+        tambah(e[1], hadiah || daftarHadiah(baris, i));
         continue;
+      }
+      // e3) kode di AKHIR kalimat / sebelum tautan (Diablo Immortal): "to redeem the
+      //     code HELLOBEYSME @Community Updates", "Redeem the Promocode ZERGRUSH at
+      //     https://…" — hadiahnya daftar berpoin di bawahnya bila ada.
+      {
+        const e3 = l.match(new RegExp(`\\b(?:redeem|use|enter)\\s+(?:the\\s+)?(?:(?:promo|coupon|gift|redemption)\\s*)?codes?\\s*[:：]?\\s+[*_\`"“]*(${KODE})[*_\`"”]*(?=\\s*(?:<@|$|[.!,;]|at\\b))`, "i"));
+        if (e3 && jelasKode(rapikan(e3[1]))) { tambah(e3[1], daftarHadiah(baris, i)); continue; }
       }
       // e2) "Redeem HBDVyn2026 Rewards>>" (Tears of Themis) — kode berangka/huruf campur saja.
       {
@@ -311,6 +347,19 @@ export function kodeTunggal(teks) {
  * habis setelah N penukaran pertama).
  */
 export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst\s+[\d,.]+\s*(?:only|people|players|users|redemptions)\b|\bfirst[- ]come\b|先着|선착순/i;
+
+/**
+ * Kode cepat habis — tapi kuota penukaran yang besar ("limited to the first
+ * 500,000 redemptions", Diablo Immortal, berlaku 6 minggu) tidak dihitung.
+ */
+export function cepatHabis(teks) {
+  const s = String(teks ?? "");
+  if (!SEGERA_MATI.test(s)) return false;
+  const kuota = s.match(/\bfirst\s+([\d,.]+)\s*(?:only|people|players|users|redemptions)\b|先着\s*([\d,.]+)|선착순\s*([\d,.]+)/i);
+  const n = kuota ? Number(String(kuota[1] ?? kuota[2] ?? kuota[3]).replace(/[,.]/g, "")) : 0;
+  if (n > 50000 && !/\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst[- ]come\b/i.test(s)) return false;
+  return true;
+}
 
 /**
  * Wilayah server dari BAHASA pengumuman: server resmi yang membagi channel per
