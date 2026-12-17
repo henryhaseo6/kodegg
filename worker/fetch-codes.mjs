@@ -144,7 +144,11 @@ async function main() {
   const expiredKeys = new Set(
     [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...edi.expired, ...yt.expired, ...dc.expired].map((k) => k.toLowerCase()),
   );
-  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems, ...dc.expiredItems];
+  // Kode Discord cepat habis yang lewat jendelanya & tak dicatat sumber lain → arsip
+  // (database lengkap); yang masih dicatat sumber lain tetap aktif lewat sumber itu.
+  const kunciLain = new Set(itemLain.map((x) => `${x.game}:${String(x.code).toLowerCase()}`));
+  const habisArsip = (dc.habisItems ?? []).filter((x) => !kunciLain.has(`${x.game}:${String(x.code).toLowerCase()}`));
+  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems, ...dc.expiredItems, ...habisArsip];
   const beforeExpiryFilter = freshItems.length;
   freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item, true)));
 

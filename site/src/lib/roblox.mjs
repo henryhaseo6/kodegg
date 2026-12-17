@@ -11,7 +11,7 @@ import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
-import { kodeDiscord } from "../../../worker/src/sources/discord-resmi.mjs";
+import { kodeDiscord, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -138,6 +138,33 @@ const arsipPerGame = memoOnFiles(ARSIP, async () => {
 const DESK_DIR = resolve(DATA_DIR, "roblox-deskripsi");
 const FEED_DISCORD = resolve(DATA_DIR, "discord-feed.json");
 const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json"), FEED_DISCORD];
+
+// ARSIP DARI DISCORD (Des 2026): kode yang diumumkan developer di Discord tapi
+// sudah mati — lewat masa berlakunya, ditandai mati di pengumuman manual (kupon
+// kuota kecil berbulan-bulan lalu), atau kuota kecil yang lewat jendela 2 harinya
+// ("habis"). Ikut tampil di arsip halaman game supaya arsip jadi database lengkap,
+// walau sumber kode Roblox (RoCodes/Den) tak pernah mencatatnya (Native Southerner
+// NOSLEEP). Kode "habis" yang masih dicatat aktif sumber lain tak ikut.
+const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD], async () => {
+  let feed = null;
+  try {
+    feed = await readJson(FEED_DISCORD);
+  } catch {
+    /* belum ada feed → hanya pengumuman manual */
+  }
+  const { mati, habis } = kodeDiscord(feed, { platform: "roblox" });
+  const per = Object.create(null);
+  for (const [k, oleh] of [...mati.map((k) => [k, "sumber"]), ...habis.map((k) => [k, "kuota"])]) {
+    const sumber = k.komunitas ? DISCORD_KOMUNITAS : DISCORD_RESMI;
+    (per[k.game] ??= []).push({
+      game: k.game, code: k.code, reward: k.reward ?? null, status: "expired", expiredBy: oleh,
+      expiredAt: oleh === "kuota" ? k.habisSejak : k.endsAt ?? k.date, date: k.date, firstSeenAt: k.date,
+      source: sumber, sources: [sumber], sourceUrl: k.url ?? null, sourceUrls: k.url ? { [sumber]: k.url } : {},
+      ...(oleh === "kuota" ? { kuota: true } : {}),
+    });
+  }
+  return per;
+});
 // Hasilnya per game: daftar kode yang SEKARANG tertulis di deskripsi resmi,
 // urut seperti di deskripsi (susunan halaman 16 Des 2026: kelompok "Kode resmi
 // dari deskripsi game" di paling atas). Tiap entri membawa `aktif` = kode aktif
@@ -590,9 +617,12 @@ export async function loadRobloxGame(slug) {
   // di arsip yang sama. Hanya arsip "hilang" yang bisa bertabrakan begini
   // (lihat bacaDeskripsi); arsip vonis sumber sudah menyaring kode resmi.
   const diResmi = new Set(resmi.flatMap((c) => [c.code, c.altCode]).filter(Boolean).map((k) => String(k).toLowerCase()));
-  const archive = ((await arsipPerGame())[id] ?? [])
-    .filter((c) => !(c.expiredBy === "hilang" && diResmi.has(String(c.code).toLowerCase())))
-    .map((c) => shape(c, games)).sort(bySort);
+  const arsipSumber = ((await arsipPerGame())[id] ?? []).filter((c) => !(c.expiredBy === "hilang" && diResmi.has(String(c.code).toLowerCase())));
+  // Kode Discord yang sudah mati, yang belum ada di arsip / daftar aktif / kelompok resmi.
+  const sudahAda = new Set([...arsipSumber, ...active].map((c) => String(c.code).toLowerCase()));
+  for (const c of diResmi) sudahAda.add(c);
+  const arsipDc = ((await arsipDiscordPerGame())[id] ?? []).filter((c) => !sudahAda.has(String(c.code).toLowerCase()));
+  const archive = [...arsipSumber, ...arsipDc].map((c) => shape(c, games)).sort(bySort);
   return {
     id,
     slug,

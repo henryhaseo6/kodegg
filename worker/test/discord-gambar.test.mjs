@@ -390,3 +390,20 @@ test("server komunitas: kodenya bersumber 'Discord komunitas', bukan 'Discord re
   perkayaLama(items, [{ game: "diablo", code: "OLDCODE", url: "u", komunitas: true }]);
   assert.deepEqual(items[0].sources, ["pocketgamer", "Discord komunitas"]);
 });
+
+test("arsip: pengumuman 'mati' langsung ke mati; kuota kecil lewat 2 hari → habis (tetap mengonfirmasi)", () => {
+  const now = Date.parse("2026-12-17T00:00:00Z");
+  const p = (id, waktu, code, extra = {}) => ({ id, waktu, game: "sdsgc", platform: "mobile", url: id, kode: [{ code }], ...extra });
+  const r = kodeDiscord({ pesan: [
+    p("1", "2025-12-26T08:00:00Z", "7DS7THANNIV", { mati: true }),
+    p("2", "2026-12-06T15:00:00Z", "THX40K", { segeraMati: true }),
+    p("3", "2026-12-16T15:00:00Z", "FRESH5K", { segeraMati: true }),
+  ] }, { platform: "mobile", now, manual: [] });
+  assert.deepEqual(r.mati.map((k) => k.code), ["7DS7THANNIV"]);
+  assert.deepEqual(r.habis.map((k) => [k.code, k.habisSejak]), [["THX40K", "2026-12-08T15:00:00.000Z"]]);
+  assert.deepEqual(r.lama.get("sdsgc").map((k) => k.code), ["THX40K"], "masih bisa mengonfirmasi sumber lain");
+  assert.deepEqual(r.aktif.get("sdsgc").map((k) => k.code), ["FRESH5K"]);
+  // Diumumkan ulang tanpa kuota → tak lagi habis
+  const r2 = kodeDiscord({ pesan: [p("2", "2026-12-06T15:00:00Z", "THX40K", { segeraMati: true }), p("4", "2026-12-15T00:00:00Z", "THX40K")] }, { platform: "mobile", now, manual: [] });
+  assert.deepEqual(r2.habis, []);
+});
