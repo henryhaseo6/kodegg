@@ -456,3 +456,20 @@ test("kode > 60 huruf di pengumuman resmi → ragu → alarm cek-kode (email)", 
   assert.equal(cek.length, 1);
   assert.match(cek[0].alasan[0], /lebih dari batas 60/);
 });
+
+test("pesan FORWARD dibaca dari message_snapshots; promosi game Roblox lain → kodenya ditahan (alarm)", async () => {
+  const { teksPesan } = await import("../src/sources/discord.mjs");
+  assert.match(teksPesan({ content: "", message_snapshots: [{ message: { content: "<@&5> New Code:\nTHANKSFORTHESUPPORT" } }] }), /THANKSFORTHESUPPORT/);
+  const ACX = "1216386578856022066";
+  const kita = new Map();
+  kita.tempat = new Map([["anime-crusaders", new Set(["107573139811370"])]]);
+  const pesan = (id, content) => ({ id, channel_id: "999", timestamp: "2026-12-20T10:00:00Z", content, embeds: [],
+    author: { username: "Anime Crusaders X #「📯」sub-anncs" }, message_reference: { guild_id: ACX, channel_id: "1399381660977598575", message_id: "1" + id } });
+  const promo = catatPesan(pesan("81", "Its a Black Clover game, use these codes for lots of rewards:\n\n\"UPDATE1!\" | \"10KLIKES!\"\n\nGame Link: https://www.roblox.com/games/134963296781989/Clover-Origins"), kita);
+  assert.deepEqual(promo.kode, []);
+  assert.deepEqual(promo.ragu.map((r) => r.code), ["UPDATE1!", "10KLIKES!"]);
+  assert.match(promo.ragu[0].alasan, /game Roblox lain/);
+  const sendiri = catatPesan(pesan("82", "Use Code: **CHOPPAAAA** for 150 Rerolls\n\nGame Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders"), kita);
+  assert.deepEqual(sendiri.kode.map((k) => k.code), ["CHOPPAAAA"]);
+  assert.equal(sendiri.ragu, undefined);
+});

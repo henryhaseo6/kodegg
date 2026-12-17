@@ -18,10 +18,16 @@ export const UA_DISCORD = "DiscordBot (https://kodegg.com, 1.0)";
 
 /** Teks lengkap sebuah pesan: isi + embed (judul, deskripsi, field). */
 export function teksPesan(m) {
-  const bagian = [m?.content ?? ""];
-  for (const e of m?.embeds ?? []) {
-    bagian.push(e.title ?? "", e.description ?? "");
-    for (const f of e.fields ?? []) bagian.push(f.name ?? "", f.value ?? "");
+  const bagian = [];
+  // Pesan yang di-FORWARD (Anime Crusaders X: "Forwarded — @Code Campers New Code:
+  // THANKSFORTHESUPPORT") membawa isinya di message_snapshots, bukan di content.
+  for (const x of [m, ...(m?.message_snapshots ?? []).map((s) => s?.message)]) {
+    if (!x) continue;
+    bagian.push(x.content ?? "");
+    for (const e of x.embeds ?? []) {
+      bagian.push(e.title ?? "", e.description ?? "");
+      for (const f of e.fields ?? []) bagian.push(f.name ?? "", f.value ?? "");
+    }
   }
   return bagian.filter(Boolean).join("\n");
 }
