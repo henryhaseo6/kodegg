@@ -279,6 +279,13 @@ const tandaiPosted = (state, key) => { state.posted[key] = true; postedCI(state)
 const sudahDiposting = (state, id, code, platform) =>
   !!(state.posted[ck(id, code, platform)] || state.posted[`${id}:${code}`])
   || postedCI(state).has(`${id}:${code}`.toLowerCase());
+// Kode resmi (Discord) yang diumumkan SEBELUM video terakhir game itu diunggah sudah
+// ikut video tersebut — jalur Discord menggabungkan kodenya ke kandidat game-nya.
+// Pengaman 17 Des 2026: video ACX 17:06 UTC memuat 3 kode Discord tapi tak
+// menandainya (lihat allCodes) — tanpa ini run berikutnya mengunggah ulang.
+const videoTerakhir = (state, id) => Math.max(0, ...(state.log ?? []).filter((e) => e.game === id && e.mode === "upload").map((e) => Date.parse(e.at) || 0));
+const sudahTercakup = (state, c, nc) => sudahDiposting(state, c.id, nc.code, c.platform)
+  || (!!nc.sejak && (Date.parse(nc.sejak) || Infinity) < videoTerakhir(state, c.id));
 // Total kode yg diklaim di video = gabungan unik aktif + baru (kode baru kadang
 // belum ke-merge ke daftar aktif → jangan sampai angka "+N lagi" meleset).
 // `ci` = samakan kode yg cuma beda kapitalisasi (MOBILE). Jaring pengaman lapis
@@ -793,7 +800,10 @@ function buildCandidates() {
   const rbByGame = {}, mcByGame = {};
   for (const c of rb.active) (rbByGame[c.game] ??= []).push(c.code);
   for (const c of mc.active) (mcByGame[c.game] ??= []).push(c.code);
-  for (const c of deduped) c.allCodes = (c.platform === "ROBLOX" ? rbByGame[c.id] : mcByGame[c.id]) ?? c.newCodes.map((n) => n.code);
+  // + kode baru kandidat itu sendiri: kode resmi Discord belum tentu dicatat sumber
+  // (17 Des 2026: video Anime Crusaders X memuat 3 kode Discord, tapi allCodes cuma
+  // berisi kode sumber → ketiganya tak ditandai → run berikutnya mengunggah ulang).
+  for (const c of deduped) c.allCodes = [...new Set([...((c.platform === "ROBLOX" ? rbByGame[c.id] : mcByGame[c.id]) ?? []), ...c.newCodes.map((n) => n.code)])];
   return deduped.sort((a, b) => b.rank - a.rank);
 }
 
@@ -1116,7 +1126,7 @@ async function main() {
   // Dipakai CI utk melewati install deps video (canvas/ffmpeg/edge-tts) & render
   // pada run tanpa video (hemat menit Actions). Exit 0=ada kerja, 1=tidak.
   if (CHECK) {
-    const cands = buildCandidates().filter((c) => c.newCodes.some((nc) => !sudahDiposting(state, c.id, nc.code, c.platform)));
+    const cands = buildCandidates().filter((c) => c.newCodes.some((nc) => !sudahTercakup(state, c, nc)));
     const promoC = buildPromoCandidate(state, now);
     const pv = readJSON(PENDING_VID, []).length, pp = readJSON(PENDING_PL, []).length;
     // Susulan WAJIB ikut dihitung. Tanpa ini CI menyimpulkan "tak ada kerja" lalu
@@ -1222,7 +1232,7 @@ async function main() {
   let candidates = [...pending, ...fresh].filter((c) => {
     if (seen.has(c.id)) return false; // dedup: antrian menang atas fresh (lebih lama)
     seen.add(c.id);
-    return c.isPromo || c.newCodes.some((nc) => !sudahDiposting(state, c.id, nc.code, c.platform)); // buang yg semua kodenya sudah divideokan
+    return c.isPromo || c.newCodes.some((nc) => !sudahTercakup(state, c, nc)); // buang yg semua kodenya sudah divideokan
   });
   // PRIORITAS slot upload (kuota API ~45/hari): game player TERBESAR duluan → game
   // gede (mis. RIVALS 241K) tak kebuang ke manual saat hari rame. Promo tetap depan.

@@ -21,7 +21,8 @@ test("kode Discord ≤48 jam masuk video — termasuk komunitas, berkuota (denga
     { ...pesan("fisch", jamLalu(1), []), kode: [{ code: "DARIGAMBAR1", reward: null, dariGambar: true }] },
     pesan("fisch", jamLalu(1), ["DIVOTEMATI"]),
   ] };
-  const hasil = Object.fromEntries(kodeDiscordUntukVideo(feed, { now, manual: [], divote: new Set(["fisch:divotemati"]) }));
+  const tanpaSejak = (d) => d.map(({ sejak, ...k }) => k);
+  const hasil = Object.fromEntries([...kodeDiscordUntukVideo(feed, { now, manual: [], divote: new Set(["fisch:divotemati"]) })].map(([g, d]) => [g, tanpaSejak(d)]));
   assert.deepEqual(hasil, {
     "anime-crusaders": [{ code: "DELAYSADERSCHRISTMAS", reward: "50 Gems" }],
     evade: [{ code: "KOMUNITAS1", reward: "50 Gems" }, { code: "KUOTA1", reward: "50 Gems", kuota: 1, kuotaJumlah: 5000 }],
@@ -32,7 +33,7 @@ test("kode Discord ≤48 jam masuk video — termasuk komunitas, berkuota (denga
 test("entri manual ikut (pengumuman sebelum Follow) dengan masa berlakunya", () => {
   const manual = pesanManual([{ game: "attack-on-titan-revolution", platform: "roblox", waktu: jamLalu(5), server: "AoTR #announcements", url: null, teks: "New code\n\n`LIKES1M600K` for 300 Spins (Expires in 10D)" }]);
   const hasil = kodeDiscordUntukVideo({ pesan: [] }, { now, manual });
-  assert.deepEqual(hasil.get("attack-on-titan-revolution"), [{ code: "LIKES1M600K", reward: "300 Spins", endsAt: "2026-12-27T11:00:00.000Z" }]);
+  assert.deepEqual(hasil.get("attack-on-titan-revolution"), [{ code: "LIKES1M600K", reward: "300 Spins", sejak: jamLalu(5), endsAt: "2026-12-27T11:00:00.000Z" }]);
 });
 
 test("kode dari RoCodes/Den diperkaya masa berlaku & kuota dari pengumuman Discord (berapa pun umurnya)", () => {
