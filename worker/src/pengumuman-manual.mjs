@@ -212,6 +212,43 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-04-15T14:22:50Z", id: "1493979924686700605",
       teks: "HEADS UP FOR UPDATE 5.5!\n> 👑 Gilgamesh will become unobtainable! Make sure to get him by then! 👑\n\nNew code: `JUDASUPDATESOON`" },
   ].map(({ id, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X #announcements", url: `https://discord.com/channels/1216386578856022066/1399381537983823992/${id}`, ...e })),
+  // Huss Valley (Roblox) — #announcements & #game-updates, sebelum di-Follow (17 Des
+  // 2026). Semua kodenya sudah ada di data (RoCodes/Den); entri ini mencatat
+  // pengumuman resminya (bagian yang relevan). "BOSSISHERE!" sengaja tak dimasukkan
+  // (tanda seru kode/kalimat tak jelas; sumber sudah mengarsipkannya).
+  ...[
+    { waktu: "2026-12-05T18:04:56Z", id: "1578834576955015240", kanal: "a",
+      teks: "🎁 **NEW: Christmas Emote Crate**\nReplaces the Gym Emote Crate. Snow Angel, Jingle Bop, Candy Cane Twirl, Nutcracker March and more 🎄\n\n🏰 **NEW: Clan Hall + 10 New Clan Levels**\nYour clan finally has a home, and clan levels now go up to **20**.\n\n🎟️ **NEW CODE**\nRedeem **ITSCHRISTMAS** for free rewards @everyone!" },
+    { waktu: "2026-12-01T20:13:26Z", id: "1577417364796870802", kanal: "a",
+      teks: "• Rewards include new Christmas knives, emotes, coins, gems, Ability Tokens and wheel spins\n\n🕘 A new door opens every day at <t:1796238000:t>. Find the calendar at the Christmas tree in the lobby!\n\n❄️ **SNOW DAY BUNDLE: OUT NOW**\n• **Snow Shovel** (LEGENDARY knife) with its own **Snowfall** kill effect\n• 💎 **+500 Gems** and 🪙 **+100 Ability Tokens**\n\n🎁 **FREE CODE:** Redeem `ADVENT` for a **15-minute Gem & Coin Booster**!\n\nSee you in the snow @everyone 🏔️" },
+    { waktu: "2026-11-26T20:07:30Z", id: "1575603930287579157", kanal: "a",
+      teks: "💛 **Gifting for good**\n**All proceeds from gifting go to charity.**\n\n🍗 **The Turkey Bundle**\n• **Turkey Leg knife** – catch a runner and serve them up as a turkey dinner\n\n🎁 **Code**\nRedeem `THANKSGIVING` in game for a free reward." },
+    { waktu: "2026-11-24T20:14:15Z", id: "1574880855845765131", kanal: "a",
+      teks: "🏒 **Slapshot Hockey Stick Bundle**\nHit the ice and take your shot.\n• **Hockey Stick** weapon\n• **5,000 Coins!**\n• **50 Ability tokens!**\n\n🎁 **FREE CODE**\nRedeem `HUSSHUSSHUSS` in-game for a reward!\n\nBoth bundles are limited — grab them before they're gone." },
+    { waktu: "2026-11-21T18:01:41Z", id: "1573760329685672091", kanal: "a",
+      teks: "🚲 **Getaway Bundle (Limited, until Dec 5)**\n• Baseball Bat: a Legendary weapon. Get caught by it and you're WASTED.\n• Bike Hop emote, its own hero cutscene, 50 ability tokens and 5,000 coins.\n\n🛠️ **Also New**\n• The Spin Wheel now has the Spring Box ability (1%) and Lifeline x3 (12%).\n\nWatch your back out there. 🤠\n\nOh, and here's a code for free gems:\n`BOUNTYTIME`" },
+    { waktu: "2026-11-14T18:14:36Z", id: "1571226863999656177", kanal: "a",
+      teks: "⛸️ **Ice Skate Bundle (Limited)**\n• Ice Skate: a Legendary exclusive weapon\n• Triple Axel emote\n\n🗡️ **New in the Shop: Icicle**\n\nSee you on the ice! ❄️\n\nOh, and here's a code for free gems:\n`HUSSYORK`" },
+    { waktu: "2026-11-10T20:03:41Z", id: "1569804763254489129", kanal: "a",
+      teks: "🏅 **NEW: Badges**\nCollect **10 new badges** for catches, wins, level milestones, playing with friends and meeting the devs!\n\n⚖️ **Ranked Balance Adjustments**\nWe've made balance changes to Ranked based on the preseason week and your feedback.\n\n🎁 Oh, and here's a code for some **free gems and coins:** `SPIKEIT` 👀\n\n@everyone" },
+    { waktu: "2026-11-07T18:11:53Z", id: "1568689467437621469", kanal: "a",
+      teks: "📦 **New Cases**\nAll three are packed with brand new items:\n• **Basic Case**\n• **Premium Case**\n\n🏋️ **New Map: The Gym**\n\n*Use code \"ITSGYMTIME\" for a free emote crate! also Rufus leash is finally fixed!*\n\n**See you in the Valley** 🔪" },
+    { waktu: "2026-10-27T19:09:25Z", id: "1564717678579417180", kanal: "g",
+      teks: "💀 **NEW: Hallowreaper Bundle**\n🔪 **Hallowreaper** knife\n• 10 Ghost Keys\n• 2,000 candy\n\n🎁 **FREE CODE:** `GhostKey`\nRedeem it for **1 Ghost Key** and **250 candy**. Go flip your first card!" },
+    { waktu: "2026-10-24T17:11:20Z", id: "1563600798020149259", kanal: "g",
+      teks: "# NEW CODES :\n\n# TRICKORTREAT\n\n# SPOOKYSEASON" },
+    { waktu: "2026-10-20T18:57:05Z", id: "1562177859273891921", kanal: "g",
+      teks: "☣️ **THE INFECTION HAS BEGUN** ☣️\n@everyone Patient Zero is loose in Huss Valley...\n\n🗺️ **New Map**\nThe Valley - no abilities\n\n🎁 **New Code**\nRedeem **INFECTION** for free candy! 🍬\n\nWho's getting infected first? 👇" },
+    { waktu: "2026-10-17T18:22:41Z", id: "1561082037517942916", kanal: "g",
+      teks: "# NEW CODE : CANDY" },
+    { waktu: "2026-10-13T19:01:46Z", id: "1559642321857937482", kanal: "g",
+      teks: "⚔️ **MERGE KNIFE EVENT** ⚔️\n...The bundle also includes **gems** and a **knife-exclusive emote.** On sale for **1 week only** — don't miss it!\n\n🎁 **New Code**\nRedeem **tuesdaysRock** for a free reward!\n\nWho's going for the Ultimate first? 👇\n\n@Game Updates" },
+    { waktu: "2026-10-10T18:42:05Z", id: "1558550204687450143", kanal: "g",
+      teks: "# CODES\n- FIRSTCODEEVER\n- HUSS4CODE" },
+  ].map(({ id, kanal, ...e }) => ({
+    game: "escape-huss-valley", platform: "roblox", server: `Huss Valley #${kanal === "g" ? "game-updates" : "announcements"}`,
+    url: `https://discord.com/channels/1551684901907210300/${kanal === "g" ? "1551691086504923206" : "1551691084508307609"}/${id}`, ...e,
+  })),
   // Ragdoll Soccer (Roblox) — #codes channel teks biasa (tak bisa di-Follow). Admin:
   // "I will be deleting expired codes from this list now, so any code you ever see
   // here will be active" — per 17 Des 2026 hanya dua kode ini yang tertera.
