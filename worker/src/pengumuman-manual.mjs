@@ -59,6 +59,24 @@ export const PENGUMUMAN_MANUAL = [
     teks: "Happy Halloween from Esperia!\nThis spooky season, we're celebrating in Esperia with Theowyn and Dracula and we've prepared exclusive gift codes for everyone~\nRedeem now: https://cdkey.lilith.com/afk-global\nValid Until: <t:1796054340:f>\nOne redemption per UID",
     kode: [{ code: "a7gcuga2tn", game: "afkac" }],
   },
+  // Blue Archive — #game-news (screenshot pemilik situs 17 Des 2026). Kodenya
+  // HANYA di banner, di bawah label "COUPON CODE". Awal teks pesan terpotong
+  // di screenshot; bagian yang terlihat disalin. 5YEARSWITHSENSEI masih tampil
+  // aktif dari Beebom padahal berlaku sampai 24 Nov; KIRAKIRAERIKA belum ada
+  // di data sama sekali. Pesan 30 Okt ("catching up on the missed coupon
+  // codes", dua banner) tak ditulis: kodenya terpotong di screenshot.
+  {
+    game: "ba", platform: "mobile", waktu: "2026-11-08T10:29:22Z", server: "Blue Archive Official(GL) #game-news",
+    url: "https://discord.com/channels/890474004094263357/909652005612560425/1568935459021918378",
+    teks: "You can redeem the coupon once per account until <t:1795532400:F> (your local time).\nDon't miss the 2 previous coupons as it end the following day >> #game-news\nOfficial News: https://forum.nexon.com/bluearchive-en/board_view?board=3218&thread=3572533\nHow do I use a coupon code? >> https://forum.nexon.com/bluearchive-en/board_view?board=3221&thread=2121095 Android & Steam PC Sensei can use in-game app to redeem. For iOS (even Android & Steam PC) Sensei, must use the website linked as instructed",
+    kode: [{ code: "5YEARSWITHSENSEI" }],
+  },
+  {
+    game: "ba", platform: "mobile", waktu: "2026-09-11T11:34:17Z", server: "Blue Archive Official(GL) #game-news",
+    url: "https://discord.com/channels/890474004094263357/909652005612560425/1547933299719012352",
+    teks: "twinkling encounter with Erika! You can redeem the coupon once per account until <t:1791558000:F> (your local time).\nOfficial News: https://forum.nexon.com/bluearchive-en/board_view?board=3028&thread=3537353\nHow do I use a coupon code? >> https://forum.nexon.com/bluearchive-en/board_view?board=3221&thread=2121095 (Android & Steam PC Sensei can use in-game app to redeem. For iOS (even Android & Steam PC) Sensei, must use the website linked as instructed)",
+    kode: [{ code: "KIRAKIRAERIKA", reward: "Pyroxene ×300" }],
+  },
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */

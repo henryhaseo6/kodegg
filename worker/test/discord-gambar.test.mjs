@@ -283,3 +283,30 @@ test("catat pesan: satu kode tanpa hadiah + banner → gambar dibaca untuk hadia
   assert.equal(d.kode[0].reward, "300 Gems");
   assert.equal(d.gambar, undefined);
 });
+
+// Tata letak nyata banner kupon Blue Archive (Apple Vision): kode berupa KATA
+// tanpa angka, tepat di bawah label "COUPON CODE".
+const BL = (teks, kotak, kata = [[teks, kotak]]) => ({ teks, kotak, kata: kata.map(([t, k]) => ({ t, kotak: k })) });
+const BA = (kode) => [
+  BL("Blue Archive", [0.7179, 0.738, 0.0454, 0.0194], [["Blue", [0.7179, 0.738, 0.0159, 0.0188]], ["Archive", [0.7349, 0.7383, 0.0283, 0.019]]]),
+  BL("Special", [0.7267, 0.8047, 0.0597, 0.0399]),
+  BL("COUPON CODE", [0.8997, 0.879, 0.0538, 0.0123], [["COUPON", [0.8997, 0.879, 0.0322, 0.0123]], ["CODE", [0.9327, 0.879, 0.0207, 0.0123]]]),
+  BL(kode, [0.8387, 0.8988, 0.1163, 0.0247]),
+  BL("Can be used once per account", [0.8881, 0.9358, 0.0654, 0.0123]),
+];
+const tanpaLabel = (b) => b.filter((x) => x.teks !== "COUPON CODE");
+
+test("OCR: kode KATA di bawah label COUPON CODE (Blue Archive) lolos bila semua varian sepakat", () => {
+  const bentuk = bentukKode(["NEXON2022COMEBACK", "ILUVU2021SENSEI", "2021ARONACHAN", "MIRACLESBEGIN"]);
+  const r = kodeDariGambar([{ varian: [{ baris: BA("KIRAKIRAERIKA") }, { baris: BA("KIRAKIRAERIKA") }, { baris: tanpaLabel(BA("KIRAKIRAERIKA")) }] }], { bentuk, gameLain: "ba" });
+  assert.deepEqual(r, { kode: [{ code: "KIRAKIRAERIKA", game: "ba" }], ragu: [] });
+  // Satu varian membaca beda → ragu
+  const beda = kodeDariGambar([{ varian: [{ baris: BA("KIRAKIRAERIKA") }, { baris: BA("KIRAKlRAERIKA") }] }], { bentuk, gameLain: "ba" });
+  assert.equal(beda.kode.length, 0);
+  // Kata kapital TANPA label (judul banner) bukan kode
+  const judul = [BL("CELEBRATION", [0.7, 0.8, 0.1, 0.03])];
+  assert.deepEqual(kodeDariGambar([{ varian: [{ baris: judul }, { baris: judul }] }], { bentuk, gameLain: "ba" }).kode, []);
+  // Label sebaris "COUPON CODE: X"
+  const sebaris = [BL("COUPON CODE: HAPPYSENSEI", [0.5, 0.8, 0.2, 0.03], [["COUPON", [0.5, 0.8, 0.05, 0.03]], ["CODE:", [0.56, 0.8, 0.04, 0.03]], ["HAPPYSENSEI", [0.61, 0.8, 0.09, 0.03]]])];
+  assert.deepEqual(kodeDariGambar([{ varian: [{ baris: sebaris }, { baris: sebaris }] }], { bentuk: bentukKode([]), gameLain: "ba" }).kode, [{ code: "HAPPYSENSEI", game: "ba" }]);
+});
