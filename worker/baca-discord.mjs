@@ -13,7 +13,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
-import { kodeDariPengumuman, kodeTunggal, SEGERA_MATI } from "./src/discord-kode.mjs";
+import { kodeDariPengumuman, kodeTunggal, SEGERA_MATI, wilayahTeks } from "./src/discord-kode.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
@@ -114,6 +114,8 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   //    WAVETOYOU2026: "ADVANCED RECRUIT VOUCHER ×10 · …").
   // URL gambarnya tak disimpan — URL CDN Discord kedaluwarsa; job itu mengambil
   // ulang pesannya lewat `kanal` + `id`.
+  // Pesan kode tersendiri ("7THJOURNEY") ikut wilayah pengantarnya.
+  const wilayah = wilayahTeks(teks) ?? (kode.length && !resmi.kode.length && sebelumnya?.wilayah && Date.parse(m.timestamp ?? "") - (Date.parse(sebelumnya.waktu ?? "") || 0) <= JEDA_PENGANTAR_MS ? sebelumnya.wilayah : null);
   const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward));
   const gambar = resmi.konteks && perluOcr ? gambarPesan(m).length : 0;
   return {
@@ -128,6 +130,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     ...(ragu.length ? { ragu } : {}),
     ...(resmi.semuaLamaMati ? { semuaLamaMati: true } : {}),
     ...(segeraMati ? { segeraMati: true } : {}),
+    // Pengumuman berbahasa Jepang/Korea di server multi-wilayah (7DS: Global/JP/KR)
+    // → kodenya "Hanya server JP/KR" kecuali diumumkan juga untuk global.
+    ...(wilayah ? { wilayah } : {}),
     ...(gambar ? { gambar, kanal: m.channel_id ?? null } : {}),
     kandidat: kandidatKode(teks).map((kode) => ({ kode, status: kenal?.get(kode.toLowerCase()) ?? "baru" })),
     cuplikan: teks.replace(/\s+/g, " ").trim().slice(0, 280),

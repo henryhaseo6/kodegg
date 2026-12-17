@@ -207,7 +207,8 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       // e) kalimat "Redeem KODE to claim your HADIAH!" / "Use code KODE for HADIAH" /
       //    "USE CODE: KODE for HADIAH!".
       //    Hadiah = frasa sesudah claim/get/receive, verbatim, tanpa tanda seru.
-      const e = l.match(new RegExp(`\\b(?:redeem|use|enter)(?:\\s+the)?(?:\\s+codes?)?\\s*[:：]?\\s+(?:the\\s+)?(?:code\\s+)?[*_\`"“]*(${KODE})[*_\`"”]*\\s+(?:to|for|and)\\b\\s*(.*)$`, "i"));
+      //    Juga "enter the coupon code '777INFINITE' to get 100 Super Awakening Coins" (tweet 7DS).
+      const e = l.match(new RegExp(`\\b(?:redeem|use|enter)(?:\\s+the)?(?:\\s+(?:coupon|gift|redemption|promo)?\\s*codes?)?\\s*[:：]?\\s+(?:the\\s+)?(?:code\\s+)?[*_\`"“'‘]*(${KODE})[*_\`"”'’]*\\s+(?:to|for|and)\\b\\s*(.*)$`, "i"));
       if (e && (jelasKode(rapikan(e[1])) || /\d/.test(e[1]))) {
         const hadiah = e[2].replace(/^(?:(?:claim|get|receive|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?/i, "").replace(/[!.\s*_]+$/, "");
         tambah(e[1], hadiah || null);
@@ -266,6 +267,26 @@ export function kodeTunggal(teks) {
   return /\d/.test(inti) || (inti.length >= 5 && inti === inti.toUpperCase()) || /[a-z][A-Z]/.test(inti) ? k : null;
 }
 
-/** Pengumuman yang bilang kodenya cepat mati ("this code expires soon"). */
-export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b/i;
+/**
+ * Pengumuman yang bilang kodenya cepat mati: "this code expires soon" (HI3),
+ * "First 5,000 only!" / 先着5,000名様 / 선착순 1,000명 (kupon tersembunyi 7DS —
+ * habis setelah N penukaran pertama).
+ */
+export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst\s+[\d,.]+\s*(?:only|people|players|users|redemptions)\b|\bfirst[- ]come\b|先着|선착순/i;
+
+/**
+ * Wilayah server dari BAHASA pengumuman: server resmi yang membagi channel per
+ * wilayah (7DS Grand Cross: Global / JP / KR) mengumumkan kode server Jepang
+ * dalam bahasa Jepang, server Korea dalam bahasa Korea. null = global/tak tahu.
+ */
+export function wilayahTeks(teks) {
+  const s = String(teks ?? "").replace(/https?:\/\/\S+|<[^>]+>/g, " ");
+  const kana = (s.match(/[\u3040-\u30ff]/g) ?? []).length;
+  const hangul = (s.match(/[\uac00-\ud7af\u1100-\u11ff]/g) ?? []).length;
+  const latin = (s.match(/[A-Za-z]/g) ?? []).length;
+  const total = kana + hangul + latin || 1;
+  if (kana >= 10 && kana / total > 0.3) return "JP";
+  if (hangul >= 10 && hangul / total > 0.3) return "KR";
+  return null;
+}
 

@@ -32,6 +32,17 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
     .sort((a, b) => (Date.parse(a.waktu ?? "") || 0) - (Date.parse(b.waktu ?? "") || 0));
   const batasMati = new Map(); // game → waktu pengumuman "kode lama mati" terakhir
   for (const p of pesan) if (p.semuaLamaMati) batasMati.set(p.game, Math.max(batasMati.get(p.game) ?? 0, Date.parse(p.waktu) || 0));
+  // Wilayah tiap kode (7DS Global/JP/KR): diumumkan sekali saja di pengumuman
+  // global (tanpa wilayah) → berlaku umum; selain itu gabungan wilayahnya.
+  const wilayahKode = new Map();
+  for (const p of pesan) {
+    for (const k of p.kode ?? []) {
+      const key = `${k.game ?? p.game}:${String(k.code).toLowerCase()}`;
+      const w = wilayahKode.get(key) ?? { umum: false, set: new Set() };
+      if (p.wilayah) w.set.add(p.wilayah); else w.umum = true;
+      wilayahKode.set(key, w);
+    }
+  }
   const aktif = new Map(), lama = new Map(), mati = [];
   for (const p of pesan) {
     const t = Date.parse(p.waktu ?? "") || 0;
@@ -48,6 +59,8 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(k.dariGambar ? { dariGambar: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
       };
+      const w = wilayahKode.get(`${g}:${k.code.toLowerCase()}`);
+      if (w && !w.umum && w.set.size) item.regions = [...w.set].sort();
       const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0);
       // Pengumuman yang lebih baru menang: buang entri lama kode yang sama —
       // tapi hadiah & masa berlaku resminya dipakai bila yang baru tak menyebutnya
@@ -89,6 +102,7 @@ export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log
     date: k.date, endsAt: k.endsAt, claimUrl: null, perm: false, status,
     ...(k.dariGambar ? { dariGambar: true } : {}),
     ...(k.keluarga ? { keluarga: k.keluarga } : {}),
+    ...(k.regions ? { regions: k.regions } : {}),
   });
   for (const [game, daftar] of aktif) {
     if (!games[game]) continue;
@@ -158,5 +172,19 @@ export function pindahkanKunci(kunci, peta) {
     const ke = peta.get(`${x.slice(0, i)}:${x.slice(i + 1).toLowerCase()}`);
     return ke ? `${ke}:${x.slice(i + 1)}` : x;
   }));
+}
+
+/**
+ * Kode Discord berlabel wilayah (pengumuman JP/KR) yang JUGA dicatat sumber lain
+ * (situs-situs global) → anggap berlaku umum, label "Hanya server …" dilepas.
+ * Lebih baik tanpa label daripada menyuruh pemain global melewatkan kode yang bisa dipakai.
+ */
+export function lepasWilayahBilaUmum(itemDiscord, itemLain) {
+  const lain = new Set((itemLain ?? []).filter((x) => typeof x.code === "string").map((x) => `${x.game}:${x.code.toLowerCase()}`));
+  return (itemDiscord ?? []).map((it) => {
+    if (!it.regions || !lain.has(`${it.game}:${String(it.code).toLowerCase()}`)) return it;
+    const { regions: _, ...sisa } = it;
+    return sisa;
+  });
 }
 

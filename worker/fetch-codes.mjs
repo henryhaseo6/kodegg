@@ -26,7 +26,7 @@ import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
-import { fetchDiscordResmi, perkayaLama, petaPindahGame, pindahkanGame, pindahkanKunci, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
+import { fetchDiscordResmi, perkayaLama, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
 import { saringSalahBaca } from "./src/discord-ocr.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
@@ -92,7 +92,10 @@ async function main() {
   // Kode Discord yang dibaca dari GAMBAR (OCR) tapi beda huruf-mirip dengan kode
   // dari sumber teks di game yang sama → salah baca, sumber teks menang.
   const sebelumSaring = dc.items.length;
-  dc.items = saringSalahBaca(dc.items, [hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt].flatMap((s) => s.items ?? []));
+  const itemLain = [hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt].flatMap((s) => s.items ?? []);
+  dc.items = saringSalahBaca(dc.items, itemLain);
+  // Kode pengumuman JP/KR yang juga dicatat situs global → tanpa label wilayah.
+  dc.items = lepasWilayahBilaUmum(dc.items, itemLain);
   if (dc.items.length < sebelumSaring) console.log(`  ✂ ${sebelumSaring - dc.items.length} kode bacaan gambar Discord dibuang (beda huruf-mirip dengan sumber teks)`);
 
   // Semua sumber gagal → jangan tulis apa pun. Menimpa cache bagus dengan
