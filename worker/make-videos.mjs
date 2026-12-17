@@ -15,13 +15,14 @@ import { buildMetadata } from "./video/metadata.mjs";
 import { uploadVideo, ytConfigured, attachToPlaylist, ytProjectCount } from "./video/upload.mjs";
 import { UNIT_PER_VIDEO, unitSisa, sisaPlaylist, PLAYLIST_HARIAN, ringkas as ringkasKuota } from "./video/yt-kuota.mjs";
 import { gameSlug } from "./src/games.mjs";
-import { bacaRoblox } from "./src/roblox-store.mjs";
+import { bacaRoblox, bacaArsip } from "./src/roblox-store.mjs";
 import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } from "./video/pending-thumbs.mjs";
 import { saringSusulan } from "./video/susulan.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
 import { kodeDiscordUntukVideo, infoKodeDiscord, perkayaKeterangan } from "./video/kode-discord.mjs";
+import { kodeDeskripsiUntukVideo } from "./video/kode-deskripsi.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -285,6 +286,7 @@ const sudahDiposting = (state, id, code, platform) =>
 // menandainya (lihat allCodes) — tanpa ini run berikutnya mengunggah ulang.
 const videoTerakhir = (state, id) => Math.max(0, ...(state.log ?? []).filter((e) => e.game === id && e.mode === "upload").map((e) => Date.parse(e.at) || 0));
 const sudahTercakup = (state, c, nc) => sudahDiposting(state, c.id, nc.code, c.platform)
+  || (!!nc.ejaan && sudahDiposting(state, c.id, nc.ejaan, c.platform))
   || (!!nc.sejak && (Date.parse(nc.sejak) || Infinity) < videoTerakhir(state, c.id));
 // Total kode yg diklaim di video = gabungan unik aktif + baru (kode baru kadang
 // belum ke-merge ke daftar aktif → jangan sampai angka "+N lagi" meleset).
@@ -681,37 +683,52 @@ function buildCandidates() {
   // dicatat sumber dan ikut jalur di atas digabung ke kandidat game-nya; game yang
   // kodenya cuma ada di Discord mendapat kandidat sendiri, dengan gerbang puncak
   // pemain yang sama dengan jalur kode-baru.
-  const feedDc = readJSON(resolve(DATA, "discord-feed.json"), null);
-  const voteDc = readJSON(resolve(DATA, "vote-kuota.json"), {}).mati ?? {};
-  const dariDc = [];
-  for (const [id, kode0] of kodeDiscordUntukVideo(feedDc, { now: nowMs, divote: new Set(Object.keys(voteDc)) })) {
-    const g = rb.games[id]; if (!g) continue;
-    const kode = kode0.filter((c) => !checkSet.has(chkKey(id, c.code))); // sumber menandai CEK DULU
-    if (!kode.length) continue;
+  // Gabungkan kode resmi (Discord / deskripsi) ke kandidat game-nya, atau buat
+  // kandidat baru. Mengembalikan "game:KODE" yang benar-benar ditambahkan.
+  const masukkanResmi = (id, kode0) => {
+    const g = rb.games[id]; if (!g) return [];
+    const kode = kode0.filter((c) => !checkSet.has(chkKey(id, c.code)) && !(c.ejaan && checkSet.has(chkKey(id, c.ejaan)))); // sumber menandai CEK DULU
+    if (!kode.length) return [];
     const active = rb.active.filter((c) => c.game === id);
     const ada = out.find((c) => c.platform === "ROBLOX" && c.id === id);
     if (ada) {
       perkayaKeterangan(ada.newCodes, new Map(kode.map((k) => [`${id}:${k.code.toLowerCase()}`, ketKode(k)])), () => id);
       const sudah = new Set(ada.newCodes.map((n) => String(n.code).toLowerCase()));
-      const tambahan = kode.filter((c) => !sudah.has(c.code.toLowerCase()));
-      if (!tambahan.length) continue;
+      const tambahan = kode.filter((c) => !sudah.has(c.code.toLowerCase()) && !(c.ejaan && sudah.has(c.ejaan.toLowerCase())));
+      if (!tambahan.length) return [];
       ada.newCodes = [...ada.newCodes, ...tambahan];
-      dariDc.push(...tambahan.map((c) => `${id}:${c.code}`));
       ada.activeCount = countAll(active, ada.newCodes);
       ada.displayCodes = pickDisplay(ada.newCodes, active);
       ada.descCodes = pickDisplay(ada.newCodes, active, false, DESC_MAX);
-      continue;
+      return tambahan.map((c) => `${id}:${c.code}`);
     }
-    if (puncakPemain(g) < KODEBARU_MIN_PEAK) continue;
+    if (puncakPemain(g) < KODEBARU_MIN_PEAK) return [];
     out.push({
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
       newCodes: kode, activeCount: countAll(active, kode), fetchedAt: rbNewFile.generatedAt,
       displayCodes: pickDisplay(kode, active), descCodes: pickDisplay(kode, active, false, DESC_MAX),
     });
-    dariDc.push(...kode.map((c) => `${id}:${c.code}`));
-  }
+    return kode.map((c) => `${id}:${c.code}`);
+  };
+  const feedDc = readJSON(resolve(DATA, "discord-feed.json"), null);
+  const voteDc = readJSON(resolve(DATA, "vote-kuota.json"), {}).mati ?? {};
+  const dariDc = [];
+  for (const [id, kode] of kodeDiscordUntukVideo(feedDc, { now: nowMs, divote: new Set(Object.keys(voteDc)) })) dariDc.push(...masukkanResmi(id, kode));
   if (dariDc.length) console.log(`[discord] ${dariDc.length} kode resmi Discord (≤48 jam) masuk kandidat video: ${dariDc.slice(0, 8).join(", ")}${dariDc.length > 8 ? ", …" : ""}`);
+
+  // ROBLOX — KODE RESMI DARI DESKRIPSI GAME (lihat video/kode-deskripsi.mjs),
+  // dengan gerbang & saringan yang sama dengan kode Discord.
+  const dariDesk = [];
+  try {
+    const DESK = resolve(DATA, "roblox-deskripsi");
+    const aktifPer = {}, arsipPer = {};
+    for (const c of rb.active) (aktifPer[c.game] ??= []).push(c.code);
+    for (const c of bacaArsip(DATA, rb)) if (c.expiredBy !== "hilang") (arsipPer[c.game] ??= []).push(c.code);
+    const kd = kodeDeskripsiUntukVideo({ ai: readJSON(resolve(DESK, "kode-ai.json"), {}), terkini: readJSON(resolve(DESK, "terkini.json"), {}), aktifPer, arsipPer, now: nowMs });
+    for (const [id, kode] of kd) dariDesk.push(...masukkanResmi(id, kode));
+  } catch (e) { console.log(`[deskripsi] kode deskripsi tak terbaca: ${e.message}`); }
+  if (dariDesk.length) console.log(`[deskripsi] ${dariDesk.length} kode resmi deskripsi (≤48 jam) masuk kandidat video: ${dariDesk.slice(0, 8).join(", ")}${dariDesk.length > 8 ? ", …" : ""}`);
 
   // ROBLOX — game BARU masuk pantauan TANPA kode fresh (semua backfill lama) →
   // video "SEMUA KODE" hanya bila besar (≥ BULK_MIN); isinya kode lama, kurang
@@ -803,7 +820,7 @@ function buildCandidates() {
   // + kode baru kandidat itu sendiri: kode resmi Discord belum tentu dicatat sumber
   // (17 Des 2026: video Anime Crusaders X memuat 3 kode Discord, tapi allCodes cuma
   // berisi kode sumber → ketiganya tak ditandai → run berikutnya mengunggah ulang).
-  for (const c of deduped) c.allCodes = [...new Set([...((c.platform === "ROBLOX" ? rbByGame[c.id] : mcByGame[c.id]) ?? []), ...c.newCodes.map((n) => n.code)])];
+  for (const c of deduped) c.allCodes = [...new Set([...((c.platform === "ROBLOX" ? rbByGame[c.id] : mcByGame[c.id]) ?? []), ...c.newCodes.flatMap((n) => (n.ejaan ? [n.code, n.ejaan] : [n.code]))])];
   return deduped.sort((a, b) => b.rank - a.rank);
 }
 
