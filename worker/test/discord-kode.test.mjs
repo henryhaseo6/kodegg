@@ -66,3 +66,27 @@ test("tweet pratinjau karakter tanpa kode tak menghasilkan kode", () => {
   const t = "Honkai: Star Rail (@honkaistarrail)\nCharacter Preview | Astra Yao\nHello, Trailblazers~ Today, we're bringing you a preview of the character Astra Yao (Harmony: Quantum) and the Light Cone \"Shine Bright Like Her (Harmony)\"!\nLearn more:https://hoyo.link/2ktxlGa4X\n#HonkaiStarRail #StarRail";
   assert.deepEqual(kodeDariPengumuman(t, { asal: "Honkai: Star Rail Official #twitter-feed" }).kode, []);
 });
+
+test("tweet Wuthering Waves: kode dalam [kurung siku] + 'valid until 2026-12-13 08:00 (PT)'", () => {
+  const r = kodeDariPengumuman(
+    "Here are the redemption codes for Wuthering Waves Version 4.0 Preview Special Broadcast: [NEWFEDERATION], [CHAPTEROFTHEYEAR], and [MECHREADY], valid until 2026-12-13 08:00 (PT). Be sure to claim your rewards in the game before they expire!\n\n#WutheringWaves",
+    { asal: "Wuthering Waves Official #twitter-feed", waktu: "2026-12-11T16:35:00Z" },
+  );
+  assert.deepEqual(r.kode.map((k) => k.code), ["NEWFEDERATION", "CHAPTEROFTHEYEAR", "MECHREADY"]);
+  // Desember = PST (UTC−8) → 16:00 UTC; Juli = PDT (UTC−7).
+  assert.equal(r.kode[0].endsAt, "2026-12-13T16:00:00.000Z");
+  assert.equal(tanggalBerlaku("valid until 2026-07-13 08:00 (PT)"), "2026-07-13T15:00:00.000Z");
+  assert.equal(tanggalBerlaku("valid until 2026-12-13 08:00 (UTC+8)"), "2026-12-13T00:00:00.000Z");
+  // Tautan markdown [teks](url) bukan kode.
+  assert.deepEqual(kodeDariPengumuman("New codes! [CLICKME](https://x.com) [Redeem here](https://y.com)", { asal: "X #codes" }).kode, []);
+});
+
+test("game-updates Wuthering Waves: daftar kode `backtick` + stempel waktu Discord", () => {
+  const r = kodeDariPengumuman(
+    "Wuthering Waves 4.0 Special Broadcast Redeem Codes\n- `NEWFEDERATION`\n- `CHAPTEROFTHEYEAR`\n- `MECHREADY`\n\nRedeem codes are valid until <t:1797174000:F> (<t:1797174000:R>). Be sure to claim the codes before they expire!",
+    { asal: "Wuthering Waves Official #game-updates", waktu: "2026-12-11T13:10:00Z" },
+  );
+  assert.deepEqual(r.kode.map((k) => [k.code, k.endsAt]), [
+    ["NEWFEDERATION", "2026-12-13T15:00:00.000Z"], ["CHAPTEROFTHEYEAR", "2026-12-13T15:00:00.000Z"], ["MECHREADY", "2026-12-13T15:00:00.000Z"],
+  ]);
+});
