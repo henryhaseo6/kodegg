@@ -21,6 +21,7 @@ import { saringSusulan } from "./video/susulan.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
+import { kodeDiscordUntukVideo } from "./video/kode-discord.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -669,6 +670,41 @@ function buildCandidates() {
       displayCodes: pickDisplay(freshCodes, active), descCodes: pickDisplay(freshCodes, active, false, DESC_MAX),
     });
   }
+  // ROBLOX — KODE RESMI DISCORD (lihat video/kode-discord.mjs). Kode yang sudah
+  // dicatat sumber dan ikut jalur di atas digabung ke kandidat game-nya; game yang
+  // kodenya cuma ada di Discord mendapat kandidat sendiri, dengan gerbang puncak
+  // pemain yang sama dengan jalur kode-baru.
+  const feedDc = readJSON(resolve(DATA, "discord-feed.json"), null);
+  const voteDc = readJSON(resolve(DATA, "vote-kuota.json"), {}).mati ?? {};
+  const dariDc = [];
+  for (const [id, kode0] of kodeDiscordUntukVideo(feedDc, { now: nowMs, divote: new Set(Object.keys(voteDc)) })) {
+    const g = rb.games[id]; if (!g) continue;
+    const kode = kode0.filter((c) => !checkSet.has(chkKey(id, c.code))); // sumber menandai CEK DULU
+    if (!kode.length) continue;
+    const active = rb.active.filter((c) => c.game === id);
+    const ada = out.find((c) => c.platform === "ROBLOX" && c.id === id);
+    if (ada) {
+      const sudah = new Set(ada.newCodes.map((n) => String(n.code).toLowerCase()));
+      const tambahan = kode.filter((c) => !sudah.has(c.code.toLowerCase()));
+      if (!tambahan.length) continue;
+      ada.newCodes = [...ada.newCodes, ...tambahan];
+      dariDc.push(...tambahan.map((c) => `${id}:${c.code}`));
+      ada.activeCount = countAll(active, ada.newCodes);
+      ada.displayCodes = pickDisplay(ada.newCodes, active);
+      ada.descCodes = pickDisplay(ada.newCodes, active, false, DESC_MAX);
+      continue;
+    }
+    if (puncakPemain(g) < KODEBARU_MIN_PEAK) continue;
+    out.push({
+      platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
+      iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
+      newCodes: kode, activeCount: countAll(active, kode), fetchedAt: rbNewFile.generatedAt,
+      displayCodes: pickDisplay(kode, active), descCodes: pickDisplay(kode, active, false, DESC_MAX),
+    });
+    dariDc.push(...kode.map((c) => `${id}:${c.code}`));
+  }
+  if (dariDc.length) console.log(`[discord] ${dariDc.length} kode resmi Discord (≤48 jam) masuk kandidat video: ${dariDc.slice(0, 8).join(", ")}${dariDc.length > 8 ? ", …" : ""}`);
+
   // ROBLOX — game BARU masuk pantauan TANPA kode fresh (semua backfill lama) →
   // video "SEMUA KODE" hanya bila besar (≥ BULK_MIN); isinya kode lama, kurang
   // layak diumbar utk game sepi. One-shot (bulkGames); drop-nya ditangkap antrian.
