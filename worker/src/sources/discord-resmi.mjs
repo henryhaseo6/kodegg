@@ -49,11 +49,17 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(keluarga.length > 1 ? { keluarga } : {}),
       };
       const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0);
-      // Pengumuman yang lebih baru menang: buang entri lama kode yang sama.
+      // Pengumuman yang lebih baru menang: buang entri lama kode yang sama —
+      // tapi hadiah & masa berlaku resminya dipakai bila yang baru tak menyebutnya
+      // (Infinity Nikki: tweet menyebut "Reward: Diamond 126", pesan Pear-Pal
+      // sesudahnya hanya ikon permata).
       for (const m of [aktif, lama]) {
         const d = m.get(g);
         const i = d ? d.findIndex((x) => x.code.toLowerCase() === k.code.toLowerCase()) : -1;
-        if (i >= 0) d.splice(i, 1);
+        if (i < 0) continue;
+        item.reward ??= d[i].reward;
+        item.endsAt ??= d[i].endsAt;
+        d.splice(i, 1);
       }
       for (let i = mati.length - 1; i >= 0; i--) if (mati[i].game === g && mati[i].code.toLowerCase() === k.code.toLowerCase()) mati.splice(i, 1);
       if (lewat) mati.push(item);

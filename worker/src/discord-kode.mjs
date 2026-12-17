@@ -13,6 +13,11 @@
 //   HoYoverse                       tautan halaman tukar resmi "…/gift?code=XXXX"
 //   Wuthering Waves #twitter-feed   "redemption codes for …: [NEWFEDERATION], [MECHREADY],
 //                                   valid until 2026-12-13 08:00 (PT)"
+//   Infinity Nikki #newsfeed        "Redeem Code 1:" / "Redemption Code:" lalu kode, lalu
+//                                   "Reward: Diamond 126" + "Redemption Period: … – … (UTC-7)"
+//   Infinity Nikki #redeem-codes    "Expires: <t:…>" lalu kotak kode ```KODE``` per hadiah
+//   NIKKE #game-news (tweet)        "Redemption Code:" lalu "1. TOTHEFRONTLINE" / "「WAVETOYOU2026」",
+//                                   "Redemption Period" + "Until 24 Nov, 23:59 (UTC+9)" / "~ 7/22 23:59 (UTC+9)"
 // Hadiah ditulis VERBATIM dari baris yang sama (aturan proyek: data spesifik
 // tidak diparafrasa). Pengumuman "Old codes are expired" ditandai semuaLamaMati:
 // kode Discord game itu dari pengumuman sebelumnya dianggap mati.
@@ -27,7 +32,20 @@ const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|兑换|コード/i;
 const MATI_SEMUA = /\b(all\s+)?(old|older|previous|current)\s+codes?\s+(are|have|has been|have been)?\s*(now\s+)?(expired|gone|removed|invalid)|\bcodes?\s+(are|have)\s+(all\s+)?expired/i;
 const BULAN = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
 
-const rapikan = (x) => String(x ?? "").trim().replace(/^[*_~`"'“”]+|[*_~`"'“”,;:]+$/g, "").replace(/\.$/, "");
+/**
+ * Buang tanda format Discord (**tebal**, *miring*, __garis__, ~~coret~~, `kode`)
+ * dari sebaris teks. Bintang yang di-escape ("Bling \\*12,600" = ×12.600) tetap
+ * ada sebagai bintang biasa. Italic yang membungkus label ("*Reward: Diamond* 126")
+ * ikut hilang karena seluruh baris dibersihkan sekaligus.
+ */
+export const tanpaFormat = (x) =>
+  String(x ?? "")
+    .replace(/\*\*|__|~~|`/g, "")
+    .replace(/(?<!\\)\*(?=\S)([^*\n]*?\S)(?<!\\)\*/g, "$1")
+    .replace(/\\([*_~`])/g, "$1");
+
+// Kurung pojok 「KODE」 (NIKKE) ikut dibuang.
+const rapikan = (x) => String(x ?? "").trim().replace(/^[*_~`"'“”「『【]+|[*_~`"'“”,;:」』】]+$/g, "").replace(/\.$/, "");
 function layak(k) {
   if (!new RegExp(`^${KODE}$`).test(k) || k.length < 4) return false;
   if (!/[A-Za-z]/.test(k) || /^\d+$/.test(k)) return false;
@@ -58,39 +76,80 @@ function selisihZona(zona, y, m, d) {
   return 0;
 }
 
-export function tanggalBerlaku(teks, waktuPesan) {
+const UTC = "\\s*(?:\\(?\\s*UTC\\s*([+-]\\d{1,2})?\\s*\\)?)?";
+const KATA = "\\b(?:valid\\s+(?:until|till|thru|through)|expires?(?:\\s+on)?|expiry|ends?)\\b[^A-Za-z0-9]*";
+// [bulan, tgl, tahun, jam, menit] — "Dec. 20, 23:59", "December 31, 2026, 08:59", "Jan 5 at 10:00"
+const TGL = "([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?";
+// Pola pernyataan masa berlaku, URUT PRIORITAS (dipakai tanggalBerlaku).
+const POLA_BERLAKU = [
   // Stempel waktu Discord <t:UNIX:f> (tampil sesuai zona pembaca): AFK Arena
-  // "Valid: <t:mulai:f> - <t:akhir:f>" dan "Valid Until\n<t:akhir:f>". Yang
-  // terakhir di kalimat itu = akhir masa berlaku; nilainya persis dari developer.
-  const t = String(teks).match(/\b(?:valid(?:\s+(?:until|till|thru|through))?|expires?(?:\s+on)?|expiry|ends?|until)\b[^<\n]{0,30}\n?\s*((?:<t:\d{9,11}(?::[tTdDfFR])?>[^<\n]{0,12}){1,2})/i);
-  if (t) return new Date(Number([...t[1].matchAll(/<t:(\d+)/g)].at(-1)[1]) * 1000).toISOString();
-  const KATA = "\\b(?:valid\\s+(?:until|till|thru|through)|expires?(?:\\s+on)?|expiry|ends?)\\b[^A-Za-z0-9]*";
-  const UTC = "\\s*(?:\\(?\\s*UTC\\s*([+-]\\d{1,2})?\\s*\\)?)?";
+  // "Valid: <t:mulai:f> - <t:akhir:f>", Pear-Pal Infinity Nikki "Expires: <t:…>".
+  // Yang terakhir di kalimat itu = akhir masa berlaku; nilainya persis dari developer.
+  // Di antara kata kunci dan stempel hanya tanda baca/spasi/format ("Valid Until:",
+  // "**Expires:** ", baris baru) — supaya tak melompati tanggal lain di depannya.
+  { rx: /\b(?:valid(?:\s+(?:until|till|thru|through))?|expires?(?:\s+on)?|expiry|ends?|until)\b[^<\n\p{L}\p{N}]{0,12}(?:(?:on|at)\s+)?\n?\s*((?:<t:\d{9,11}(?::[tTdDfFR])?>[^<\n]{0,12}){1,2})/giu,
+    iso: (m) => new Date(Number([...m[1].matchAll(/<t:(\d+)/g)].at(-1)[1]) * 1000).toISOString() },
   // Tanggal angka: "valid until 2026-12-13 08:00 (PT)" (tweet Wuthering Waves).
-  const iso = String(teks).match(new RegExp(`${KATA}(\\d{4})-(\\d{1,2})-(\\d{1,2})(?:[ T,]+(\\d{1,2}):(\\d{2}))?\\s*\\(?\\s*((?:UTC|GMT)\\s*[+-]\\d{1,2}|PST|PDT|PT)?\\b`, "i"));
-  if (iso) {
-    const [y, mo, d] = [Number(iso[1]), Number(iso[2]) - 1, Number(iso[3])];
-    const jam = iso[4] != null ? Number(iso[4]) : 23, menit = iso[5] != null ? Number(iso[5]) : 59;
-    return new Date(Date.UTC(y, mo, d, jam - selisihZona(iso[6], y, mo, d), menit, menit === 59 ? 59 : 0)).toISOString();
-  }
-  // Bulan dulu: "Valid Until: Dec. 20, 23:59 (UTC+0)". [bulan, tgl, tahun, jam, menit, utc]
-  let m = String(teks).match(new RegExp(`${KATA}([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?${UTC}`, "i"));
-  if (!m) {
-    // Jam dulu (tweet HoYoverse): "Valid until: 23:59, DEC 23 (UTC+8)", "00:00, JAN 7, 2027 (UTC+8)".
-    const j = String(teks).match(new RegExp(`${KATA}(\\d{1,2}):(\\d{2}),?\\s*([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?${UTC}`, "i"));
-    if (j) m = [j[0], j[3], j[4], j[5], j[1], j[2], j[6]];
-  }
-  if (!m) return null;
-  const b = BULAN[m[1].slice(0, 4).toLowerCase()] ?? BULAN[m[1].slice(0, 3).toLowerCase()];
-  if (b === undefined) return null;
+  { rx: new RegExp(`${KATA}(\\d{4})-(\\d{1,2})-(\\d{1,2})(?:[ T,]+(\\d{1,2}):(\\d{2}))?\\s*\\(?\\s*((?:UTC|GMT)\\s*[+-]\\d{1,2}|PST|PDT|PT)?\\b`, "gi"),
+    iso: (m) => {
+      const [y, mo, d] = [Number(m[1]), Number(m[2]) - 1, Number(m[3])];
+      const jam = m[4] != null ? Number(m[4]) : 23, menit = m[5] != null ? Number(m[5]) : 59;
+      return new Date(Date.UTC(y, mo, d, jam - selisihZona(m[6], y, mo, d), menit, menit === 59 ? 59 : 0)).toISOString();
+    } },
+  // Rentang (tweet Infinity Nikki): "Redemption Period: December 5, 2026, 09:00 –
+  // December 31, 2026, 08:59 (UTC-7)", "Validity: November 20, 2026, 21:00 – …".
+  // Akhir rentang = masa berlaku.
+  { rx: new RegExp(`\\b(?:redemption\\s+period|validity(?:\\s+period)?|valid\\s+period|event\\s+period|duration)\\s*:\\s*[^\\n]*?\\s[–—~-]\\s*(?:to\\s+)?${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
+  // Bulan dulu: "Valid Until: Dec. 20, 23:59 (UTC+0)".
+  { rx: new RegExp(`${KATA}${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
+  // Tanggal dulu (tweet NIKKE): "Redemption Period\nUntil 24 Nov, 23:59 (UTC+9)".
+  { rx: new RegExp(`\\b(?:until|till|valid\\s+until|expires?(?:\\s+on)?|expiry)\\b[^\\S\\n]*:?[^\\S\\n]*(\\d{1,2})(?:st|nd|rd|th)?\\s+([A-Za-z]{3,9})\\.?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?${UTC}`, "gi"), bulan: (m) => [m[2], m[1], m[3], m[4], m[5], m[6]] },
+  // Bulan/tanggal angka sesudah "~" (tweet NIKKE): "Redemption Period\n📅 ~ 7/22 23:59 (UTC+9)".
+  // NIKKE global menulis bulan/tanggal (8/1 = 1 Agustus); angka pertama >12 → tanggal/bulan.
+  { rx: new RegExp(`\\b(?:redemption\\s+period|validity(?:\\s+period)?|valid(?:\\s+period)?|event\\s+period|period)\\b[^\\n~]{0,20}\\n?[^\\n~]{0,8}~\\s*(\\d{1,2})\\/(\\d{1,2})(?:\\/(\\d{4}))?(?:,?\\s*(\\d{1,2}):(\\d{2}))?${UTC}`, "giu"),
+    bulan: (m) => (Number(m[1]) > 12 ? [m[2], m[1], m[3], m[4], m[5], m[6]] : [m[1], m[2], m[3], m[4], m[5], m[6]]) },
+  // Jam dulu (tweet HoYoverse): "Valid until: 23:59, DEC 23 (UTC+8)", "00:00, JAN 7, 2027 (UTC+8)".
+  { rx: new RegExp(`${KATA}(\\d{1,2}):(\\d{2}),?\\s*([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?${UTC}`, "gi"), bulan: (m) => [m[3], m[4], m[5], m[1], m[2], m[6]] },
+];
+
+/** [bulan, tgl, tahun, jam, menit, utc] → ISO (null bila bulan tak dikenal). */
+function isoBulan([bulan, tgl, tahun, j, mn, zona], waktuPesan) {
+  const b = /^\d{1,2}$/.test(bulan) ? Number(bulan) - 1 : BULAN[bulan.slice(0, 4).toLowerCase()] ?? BULAN[bulan.slice(0, 3).toLowerCase()];
+  if (b === undefined || b < 0 || b > 11 || Number(tgl) < 1 || Number(tgl) > 31) return null;
   const pesan = Date.parse(waktuPesan ?? "") || Date.now();
-  const jam = m[4] != null ? Number(m[4]) : 23, menit = m[5] != null ? Number(m[5]) : 59;
-  const utc = m[6] != null ? Number(m[6]) : 0;
+  const jam = j != null ? Number(j) : 23, menit = mn != null ? Number(mn) : 59;
+  const utc = zona != null ? Number(zona) : 0;
   // "23:59" = sampai akhir menit itu; "00:00" = tepat pukul itu.
-  const pada = (y) => Date.UTC(y, b, Number(m[2]), jam - utc, menit, menit === 59 ? 59 : 0);
-  let y = m[3] ? Number(m[3]) : new Date(pesan).getUTCFullYear();
-  if (!m[3] && pada(y) < pesan - 864e5) y += 1; // "Jan 5" di pengumuman Desember = tahun depan
+  const pada = (y) => Date.UTC(y, b, Number(tgl), jam - utc, menit, menit === 59 ? 59 : 0);
+  let y = tahun ? Number(tahun) : new Date(pesan).getUTCFullYear();
+  if (!tahun && pada(y) < pesan - 864e5) y += 1; // "Jan 5" di pengumuman Desember = tahun depan
   return new Date(pada(y)).toISOString();
+}
+
+const isoDari = (pola, m, waktuPesan) => (pola.iso ? pola.iso(m) : isoBulan(pola.bulan(m), waktuPesan));
+
+/** Masa berlaku pengumuman: pernyataan pertama menurut urutan prioritas pola. */
+export function tanggalBerlaku(teks, waktuPesan) {
+  for (const pola of POLA_BERLAKU) {
+    pola.rx.lastIndex = 0;
+    for (const m of String(teks).matchAll(pola.rx)) {
+      const iso = isoDari(pola, m, waktuPesan);
+      if (iso) return iso;
+    }
+  }
+  return null;
+}
+
+/** SEMUA pernyataan masa berlaku dalam teks, urut posisi: [{ i, iso }]. */
+export function semuaBerlaku(teks, waktuPesan) {
+  const hasil = [];
+  for (const pola of POLA_BERLAKU) {
+    for (const m of String(teks).matchAll(pola.rx)) {
+      const iso = isoDari(pola, m, waktuPesan);
+      if (iso && !hasil.some((h) => Math.abs(h.i - m.index) < 3)) hasil.push({ i: m.index, iso });
+    }
+  }
+  return hasil.sort((a, b) => a.i - b.i);
 }
 
 /**
@@ -108,9 +167,9 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     const k = rapikan(code);
     if (!layak(k)) return;
     const ada = hasil.find((h) => h.code.toLowerCase() === k.toLowerCase());
-    if (ada) { ada.reward ??= reward; return; }
-    // Hadiah tanpa tanda format Discord (**tebal**, __garis__, `kode`); kata-katanya verbatim.
-    const h = reward ? rapikan(String(reward).replace(/\*\*|__|~~|`/g, "")) : null;
+    if (ada) { ada.reward ??= reward ? rapikan(tanpaFormat(reward)) || null : null; return; }
+    // Hadiah tanpa tanda format Discord; kata-katanya verbatim.
+    const h = reward ? rapikan(tanpaFormat(reward)) : null;
     hasil.push({ code: k, reward: h || null, endsAt: null });
   };
   if (konteks) {
@@ -123,14 +182,18 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       // f) baris judul yang menyebut kode dan diakhiri ":" ("The redemption codes
       //    for this special program are:"), lalu SATU KODE PER BARIS sampai baris
       //    pertama yang bukan kode. Hanya bentuk yang jelas kode (ada angka/kapital).
-      if (/\bcodes?\b[^:]*:\s*$/i.test(l)) {
+      //    Tweet Infinity Nikki: "🎂 *Redeem Code 2:*" lalu kodenya, lalu
+      //    "Reward: Diamond 126" — baris hadiah tepat sesudah kode ikut diambil.
+      if (/\bcodes?\b[^:]*:[*_\s]*$/i.test(l)) {
         let j = i + 1;
         while (j < baris.length) {
-          const x = rapikan(baris[j].trim().replace(/^[•\-*·▸►\s]+/, ""));
+          // "• KODE", "1. 「KODE」" (NIKKE: "Redemption Code:" lalu daftar bernomor)
+          const x = rapikan(baris[j].trim().replace(/^[•\-*·▸►\s]+/, "").replace(/^\d{1,2}[.)]\s*/, ""));
           if (!x) { j++; continue; }
           if (!new RegExp(`^${KODE}$`).test(x) || !jelasKode(x)) break;
-          tambah(x);
-          j++;
+          const hadiah = tanpaFormat(baris[j + 1] ?? "").trim().match(/^rewards?\s*[:：]\s*(.+)$/i);
+          tambah(x, hadiah?.[1] ?? null);
+          j += hadiah ? 2 : 1;
         }
         if (j > i + 1) { i = j - 1; continue; }
       }
@@ -154,13 +217,32 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       const b = l.match(new RegExp(`^[•\\-*·▸►\\s]*[*_\`]*(${KODE})[*_\`]*\\s+[-–—:]\\s+(.+)$`, "u"));
       if (b && jelasKode(rapikan(b[1])) && (HADIAH.test(b[2]) || /\d/.test(b[1]))) { tambah(b[1], b[2]); continue; }
     }
-    // c) kode di dalam `backtick`.
+    // c) kode di dalam `backtick`, termasuk kotak kode multi-baris
+    //    ("```\nABIRTHDAYSONGFORNIKKI\n```", Pear-Pal Infinity Nikki #redeem-codes).
     for (const [, x] of s.matchAll(/`{1,3}([^`\n]{3,40})`{1,3}/g)) tambah(x);
+    for (const [, x] of s.matchAll(/```(?:[A-Za-z]{0,12})?[^\S\n]*\n([^`\n]{3,40})\n[^\S\n]*```/g)) tambah(x.trim());
   }
   // d) tautan halaman tukar resmi berisi ?code= (bukan toko/top-up).
   for (const [url, x] of s.matchAll(/https?:\/\/[^\s)>\]]*?(?:gift|redemption|redeem)[^\s)>\]]*?[?&]code=([A-Za-z0-9]{4,30})/gi)) if (!/store|shop|pay/i.test(url)) tambah(x);
-  const endsAt = tanggalBerlaku(s, waktu);
-  if (endsAt) for (const h of hasil) h.endsAt = endsAt;
+  // Masa berlaku. Pesan dengan BEBERAPA tanggal berbeda (Pear-Pal Infinity Nikki:
+  // "Expires: 24 Jul … MOMOWISHESNIKKILISTENS … Expires: 9 Agu … EYESONTHEGOLDENFEAST")
+  // → tiap kode memakai pernyataan terdekat: yang DI ATASNYA bila pesan dibuka
+  // dengan tanggal, yang DI BAWAHNYA bila tanggal ditulis sesudah tiap kode.
+  const pernyataan = semuaBerlaku(s, waktu);
+  if (new Set(pernyataan.map((p) => p.iso)).size >= 2 && hasil.length) {
+    const kecil = s.toLowerCase();
+    const posisi = (c) => kecil.indexOf(c.toLowerCase());
+    const pertama = Math.min(...hasil.map((h) => posisi(h.code)).filter((x) => x >= 0));
+    const kepala = pernyataan[0].i < pertama;
+    for (const h of hasil) {
+      const p = posisi(h.code);
+      const atas = pernyataan.filter((x) => x.i < p).at(-1), bawah = pernyataan.find((x) => x.i > p);
+      h.endsAt = (kepala ? atas ?? bawah : bawah ?? atas)?.iso ?? null;
+    }
+  } else {
+    const endsAt = tanggalBerlaku(s, waktu);
+    if (endsAt) for (const h of hasil) h.endsAt = endsAt;
+  }
   return { kode: hasil, semuaLamaMati: MATI_SEMUA.test(s), konteks };
 }
 
