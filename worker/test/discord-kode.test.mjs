@@ -2,7 +2,7 @@
 // dari pengumuman asli yang terlihat 16–17 Des 2026.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDariPengumuman, tanggalBerlaku, semuaBerlaku } from "../src/discord-kode.mjs";
+import { kodeDariPengumuman, tanggalBerlaku, semuaBerlaku, cepatHabis } from "../src/discord-kode.mjs";
 
 test("Whiteout Survival #giftcodes: Code + Valid Until (UTC+0)", () => {
   const t = "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/";
@@ -163,4 +163,20 @@ test("tweet Tears of Themis: 'RC:' + hadiah di baris atas + 'Valid until: 2026/1
   assert.deepEqual(kodeDariPengumuman("redemption code for S-Chips, & more!\n\nRedeem HBDVyn2026 Rewards>>\nhttps://hoyo.link/6mzNbCpd6", { asal }).kode.map((k) => k.code), ["HBDVyn2026"]);
   // "Redeem Exclusive Rewards" bukan kode (tanpa angka / huruf campur)
   assert.deepEqual(kodeDariPengumuman("Redeem Exclusive Rewards now with your code!", { asal }).kode, []);
+});
+
+test("Diablo Immortal: hadiah daftar berpoin, 'redeem the code X', 'Promocode X at', 'From … through …'", () => {
+  const asal = "Diablo Immortal #announcements";
+  const k = (t) => kodeDariPengumuman(t, { asal, waktu: "2026-09-17T00:00:00Z" }).kode;
+  assert.deepEqual(k("REDEEM CODE \"NOCOWS\" FOR REWARDS\nRedeem at:\nhttps://diabloimmortalredeem.com/"), [{ code: "NOCOWS", reward: null, endsAt: null }]);
+  assert.deepEqual(k("Use code __HELLSPAWN__ to recieve:\n• 1x Legendary Crest\n• 3x Rare Crest\n• 6x Ruby\n\nRedeem your code at:\nhttps://diabloimmortalredeem.com/"), [{ code: "HELLSPAWN", reward: "1x Legendary Crest, 3x Rare Crest, 6x Ruby", endsAt: null }]);
+  assert.deepEqual(k("From September 17 through October 31, redeem code **MADETOSUFFER** to receive:\n\n- 1 Legendary Crest\n- 3 Rare Crests\n\nlimited to the first 500,000 redemptions"), [{ code: "MADETOSUFFER", reward: "1 Legendary Crest, 3 Rare Crests", endsAt: "2026-10-31T23:59:59.000Z" }]);
+  assert.deepEqual(k("Head to diabloimmortalredeem.com to redeem the code HELLOBEYSME <@&2>").map((x) => x.code), ["HELLOBEYSME"]);
+  assert.deepEqual(k("Redeem the Promocode **ZERGRUSH** at https://diabloimmortalredeem.com/ to get your gift of\n\n• 1x Legendary Crest\n• 3x Rare Crests"), [{ code: "ZERGRUSH", reward: "1x Legendary Crest, 3x Rare Crests", endsAt: null }]);
+  assert.deepEqual(k("Use code RIPANDTEAR for loot!\nThe DOOM collab is here!\n\n• 1 Legendary Crest\n• 3 Rare Crests\n\nCode Expires <t:1778576400:F>").map((x) => [x.code, x.reward]), [["RIPANDTEAR", "1 Legendary Crest, 3 Rare Crests"]]);
+  // Kuota besar bukan "cepat habis"; kuota kecil tetap.
+  assert.equal(cepatHabis("is limited to the first 500,000 redemptions"), false);
+  assert.equal(cepatHabis("First 5,000 only!"), true);
+  // Daftar hadiah tanpa jumlah tak dipakai sebagai hadiah
+  assert.deepEqual(k("Use code WINTERFEST to receive:\n• Exclusive frame\n• Title"), [{ code: "WINTERFEST", reward: null, endsAt: null }]);
 });

@@ -13,7 +13,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
-import { kodeDariPengumuman, kodeTunggal, SEGERA_MATI, wilayahTeks } from "./src/discord-kode.mjs";
+import { kodeDariPengumuman, kodeTunggal, cepatHabis, wilayahTeks } from "./src/discord-kode.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
@@ -84,7 +84,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // berlaku). `kandidat` di bawah tetap laporan longgar.
   const resmi = kodeDariPengumuman(teks, { asal: channelAsal, waktu: m.timestamp });
   let kode = resmi.kode;
-  let segeraMati = SEGERA_MATI.test(teks);
+  let segeraMati = cepatHabis(teks);
   // Kode dikirim TERSENDIRI sesudah pesan pengantarnya (HI3 #glb-exchange-codes:
   // "Here is the code for 350 from Hyperion Lounge…" lalu "CHIEFMEDIC").
   if (!kode.length) {
