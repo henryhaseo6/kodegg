@@ -214,3 +214,31 @@ test("hadiahSamar: hadiah tanpa angka yang samar", async () => {
   assert.ok(hadiahSamar("some points") && hadiahSamar("even more points") && hadiahSamar("some Wisps (Event Currency)"));
   assert.ok(!hadiahSamar("40 tickets") && !hadiahSamar("Primogems") && !hadiahSamar(null));
 });
+
+test("Volleyball Legends: judul 'NEW CODES' + 'KODE = hadiah', kode pendek MVP/JINX; rentang <t:> & stok bundle bukan masa berlaku/kuota", async () => {
+  const { tingkatKuota } = await import("../src/discord-kode.mjs");
+  const asal = "Volleyball Legends #「📢」announcements";
+  const kepala = "# 3 NEW BUNDLES\n**A Snowy Mess Bundle:** Snow Tsunami score effect, Panic Snowball ball and Snow Plow emote. **Only 5k in stock!**\n\n# 2X Lucky Event\nFROM <t:1797093000:F> to <t:1797265800:F>\n\nSECRET PITY IS HALVED: 200 -> **100** +  SECRET STYLE/ABILITY CHANCES ARE DOUBLED: 0.5% -> 1%\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1797089400:F>** to **<t:1797096600:t>** every 10 mins!\n13 lucky spins total... ❤️\n\n# NEW CODES\n";
+  const k = (t) => kodeDariPengumuman(kepala + t, { asal, waktu: "2026-12-12T16:31:18Z" }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  assert.deepEqual(k("UPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins\n\n... *There's a secret in the lobby*"),
+    [["UPDATE_100", "5 Lucky Style Spins", null], ["TSH_IS_BACK", "5 Lucky Style Spins", null], ["CLANS", "5 Lucky Ability Spins", null]]);
+  assert.deepEqual(k("UPDATE_91 = 5 Lucky Style Spin\nREPLAYS = 5 Lucky Style Spin\nMVP = 5 Lucky Ability Spin").map((x) => x[0]), ["UPDATE_91", "REPLAYS", "MVP"]);
+  assert.deepEqual(k("UPDATE_90 = 5 Lucky Style Spins\nSKELETON_BUNDLE = 5 Lucky Style Spins\nJINX = 5 Lucky Ability Spins\nSLOT_REWORK = 100 Gems").map((x) => x[0] + "=" + x[1]),
+    ["UPDATE_90=5 Lucky Style Spins", "SKELETON_BUNDLE=5 Lucky Style Spins", "JINX=5 Lucky Ability Spins", "SLOT_REWORK=100 Gems"]);
+  assert.equal(tingkatKuota(kepala), null, "stok bundle 5k bukan kuota kode");
+  // Kode pendek HANYA di dalam daftar berjudul: baris "XP = 2x" di catatan patch bukan kode
+  assert.deepEqual(kodeDariPengumuman("Patch notes (no codes this week)\nELO = rating fix\nMVP = 5 Lucky Ability Spin", { asal }).kode, []);
+});
+
+test("kode lebih dari 60 huruf tak ditebak: dicatat `kepanjangan` untuk alarm; 47 huruf kini lolos", () => {
+  const asal = "Evade #announcements";
+  const r = kodeDariPengumuman("use the code `TrollgeTungTungEyelessBaldiBacteriaPacmanDefect` for a pathetic 30 points", { asal });
+  assert.deepEqual(r.kode.map((x) => x.code), ["TrollgeTungTungEyelessBaldiBacteriaPacmanDefect"]);
+  assert.equal(r.kepanjangan, undefined);
+  const panjang = "ThisIsAnAbsurdlyLongJokeCodeThatGoesOnAndOnForMoreThanSixtyLetters";
+  const r2 = kodeDariPengumuman(`use the code \`${panjang}\` for 5 points`, { asal });
+  assert.deepEqual(r2.kode, []);
+  assert.deepEqual(r2.kepanjangan, [panjang]);
+  assert.deepEqual(kodeDariPengumuman(`redeem code ${panjang} now`, { asal }).kepanjangan, [panjang]);
+  assert.equal(kodeDariPengumuman(`look at https://example.com/${panjang}`, { asal }).kepanjangan, undefined);
+});

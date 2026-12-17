@@ -13,7 +13,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
-import { kodeDariPengumuman, kodeTunggal, tingkatKuota, wilayahTeks } from "./src/discord-kode.mjs";
+import { kodeDariPengumuman, kodeTunggal, tingkatKuota, wilayahTeks, KODE_MAKS } from "./src/discord-kode.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
@@ -103,6 +103,8 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Game tiap kode di server ber-mode: label "Classic:"/"Companions:" di
   // barisnya; tak jelas → `ragu` (tak tampil di situs).
   const ragu = [];
+  // Kode lebih panjang dari batas KodeGG → tak dipasang, tapi dialarmkan (email).
+  for (const x of resmi.kepanjangan ?? []) ragu.push({ code: x, alasan: `bentuknya kode tapi ${x.length} huruf — lebih dari batas ${KODE_MAKS}; cek manual` });
   if (asal?.mode) {
     kode = kode.flatMap((k) => {
       const g = gameKodeTeks(teks, k.code, { mode: asal.mode, kanalGame, bawaan: asal.game });

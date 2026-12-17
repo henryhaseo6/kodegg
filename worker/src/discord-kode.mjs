@@ -28,7 +28,12 @@
 // tidak diparafrasa). Pengumuman "Old codes are expired" ditandai semuaLamaMati:
 // kode Discord game itu dari pengumuman sebelumnya dianggap mati.
 
-const KODE = "[A-Za-z0-9][A-Za-z0-9_!.\\-]{2,39}";
+// Panjang kode maksimal (dinaikkan 40 → 60 atas permintaan pemilik situs, 17 Des
+// 2026: kode lelucon Evade "TrollgeTungTungEyelessBaldiBacteriaPacmanDefect" = 47).
+// Batas yang sama dipakai vote, laporan & scraper sumber. Kode yang lebih panjang
+// lagi tak ditebak: dicatat `kepanjangan` → alarm cek-kode (GitHub Issue → email).
+export const KODE_MAKS = 60;
+const KODE = `[A-Za-z0-9][A-Za-z0-9_!.\\-]{2,${KODE_MAKS - 1}}`;
 const BUKAN_KODE = new Set(
   "code codes redeem redeemed new free roblox update updates event events here now discord link gems the and for you with use this enjoy limited time reward rewards today live game games server servers patch notes announcement announcements everyone sale valid until redemption page center level".split(" "),
 );
@@ -56,8 +61,10 @@ export const tanpaFormat = (x) =>
 
 // Kurung pojok 「KODE」 (NIKKE) ikut dibuang.
 const rapikan = (x) => String(x ?? "").trim().replace(/^[*_~`"'“”「『【]+|[*_~`"'“”,;:」』】]+$/g, "").replace(/\.$/, "");
-function layak(k, { angka = false } = {}) {
+function layak(k, { angka = false, pendek = false } = {}) {
   if (angka && /^\d{3,10}$/.test(k)) return true;
+  // Kode 3 huruf BESAR di daftar "NEW CODES" (Volleyball Legends "MVP = 5 Lucky Ability Spin").
+  if (pendek && /^(?=.*[A-Z])[A-Z0-9_]{3}$/.test(k)) return !BUKAN_KODE.has(k.toLowerCase());
   if (!new RegExp(`^${KODE}$`).test(k) || k.length < 4) return false;
   if (!/[A-Za-z]/.test(k) || /^\d+$/.test(k)) return false;
   if (/^https?|discord\.gg|\.(com|gg|net)$/i.test(k)) return false;
@@ -233,9 +240,9 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   const s = String(teks ?? "");
   const konteks = KONTEKS.test(s) || KONTEKS.test(asal) || /gift/i.test(asal);
   const hasil = [];
-  const tambah = (code, reward = null, { angka = false } = {}) => {
+  const tambah = (code, reward = null, { angka = false, pendek = false } = {}) => {
     const k = rapikan(code);
-    if (!layak(k, { angka })) return;
+    if (!layak(k, { angka, pendek })) return;
     const ada = hasil.find((h) => h.code.toLowerCase() === k.toLowerCase());
     if (ada) { ada.reward ??= reward ? rapikan(tanpaFormat(reward)) || null : null; return; }
     // Hadiah tanpa tanda format Discord; kata-katanya verbatim.
@@ -244,8 +251,29 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   };
   if (konteks) {
     const baris = s.split("\n");
+    // Daftar di bawah judul "NEW CODES" (Volleyball Legends, tiap Sabtu):
+    // "UPDATE_100 = 5 Lucky Style Spins", "MVP = 5 Lucky Ability Spin". Di dalam
+    // daftar ini kode HURUF BESAR pendek (MVP, JINX) diterima bila hadiahnya jelas.
+    let daftar = false, dapatDaftar = 0;
     for (let i = 0; i < baris.length; i++) {
       const l = baris[i].trim();
+      const bersih = tanpaFormat(l).trim();
+      if (/^[^\p{L}\p{N}]*(?:new|active|current|working|latest|all)?\s*(?:redeem\s+|redemption\s+|promo\s+)?codes?\s*[^\p{L}\p{N}]*$/iu.test(bersih)) {
+        daftar = true;
+        dapatDaftar = 0;
+      } else if (daftar) {
+        if (!bersih) {
+          if (dapatDaftar) daftar = false;
+          continue;
+        }
+        const d = bersih.match(new RegExp(`^[•\\-*·▸►\\s]*(${KODE})\\s+[=:–—-]\\s+(.+)$`, "u"));
+        if (d && /^[A-Z0-9][A-Z0-9_!.\-]*$/.test(d[1]) && HADIAH.test(d[2])) {
+          tambah(d[1], d[2], { pendek: true });
+          dapatDaftar++;
+          continue;
+        }
+        daftar = false;
+      }
       // a) "Code: X" (boleh diawali emoji/simbol), hadiah sesudah " - " bila ada.
       //    "RC: 0TP747VVER" (Tears of Themis: RC = redemption code) — hadiahnya di
       //    baris SEBELUMNYA ("Day 2: S-Chip ×80, Oracle of Justice III ×30").
@@ -304,7 +332,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       // for some points") — hanya bila sisa kalimatnya memang menyebut hadiah.
       const kataKode = e && /\bcodes?\s*[:：]?\s*$/i.test(depan) && /^for$/i.test(e[2]) && (HADIAH.test(e[3]) || /\d/.test(e[3]));
       const angka = kataKode && /^\d{3,10}$/.test(e[1]);
-      const polos = kataKode && /^[a-z][a-z0-9_]{5,39}$/i.test(e[1]) && !KATA_BIASA.has(e[1].toLowerCase()) && !BUKAN_KODE.has(e[1].toLowerCase());
+      const polos = kataKode && new RegExp(`^[a-z][a-z0-9_]{5,${KODE_MAKS - 1}}$`, "i").test(e[1]) && !KATA_BIASA.has(e[1].toLowerCase()) && !BUKAN_KODE.has(e[1].toLowerCase());
       // Dua kode sekaligus: "use codes `indebt` and `indebt2` for 30 points and 1000
       // tokens" — hadiah dibagi berurutan bila jumlah bagiannya sama (RoCodes/Den:
       // indebt = 30 Points, indebt2 = 1000 Tokens); "… for 50 gems each" = untuk
@@ -342,18 +370,18 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //    code', 'share today: "nemesis"'). Bentuk jelas kode, atau barisnya
       //    menyebut "code" (kata biasa berkutip di kalimat lain tak diambil).
       {
-        const kutip = [...tanpaFormat(l).matchAll(/["“'‘]([^"”'’\s]{4,40})["”'’]/g)].map((x) => rapikan(x[1]))
+        const kutip = [...tanpaFormat(l).matchAll(new RegExp(`["“'‘]([^"”'’\\s]{4,${KODE_MAKS}})["”'’]`, "g"))].map((x) => rapikan(x[1]))
           .filter((x) => new RegExp(`^${KODE}$`).test(x) && (jelasKode(x) || /\bcodes?\b/i.test(l)));
         if (kutip.length) { for (const x of kutip) tambah(x); continue; }
       }
       // b) "• KODE - hadiah" / "KODE - hadiah" (daftar kode di pengumuman update).
-      const b = l.match(new RegExp(`^[•\\-*·▸►\\s]*[*_\`]*(${KODE})[*_\`]*\\s+[-–—:]\\s+(.+)$`, "u"));
+      const b = l.match(new RegExp(`^[•\\-*·▸►\\s]*[*_\`]*(${KODE})[*_\`]*\\s+[-–—:=]\\s+(.+)$`, "u"));
       if (b && jelasKode(rapikan(b[1])) && (HADIAH.test(b[2]) || /\d/.test(b[1]))) { tambah(b[1], b[2]); continue; }
     }
     // c) kode di dalam `backtick`, termasuk kotak kode multi-baris
     //    ("```\nABIRTHDAYSONGFORNIKKI\n```", Pear-Pal Infinity Nikki #redeem-codes).
-    for (const [, x] of s.matchAll(/`{1,3}([^`\n]{3,40})`{1,3}/g)) tambah(x);
-    for (const [, x] of s.matchAll(/```(?:[A-Za-z]{0,12})?[^\S\n]*\n([^`\n]{3,40})\n[^\S\n]*```/g)) tambah(x.trim());
+    for (const [, x] of s.matchAll(new RegExp(`\`{1,3}([^\`\\n]{3,${KODE_MAKS}})\`{1,3}`, "g"))) tambah(x);
+    for (const [, x] of s.matchAll(new RegExp(`\`\`\`(?:[A-Za-z]{0,12})?[^\\S\\n]*\\n([^\`\\n]{3,${KODE_MAKS}})\\n[^\\S\\n]*\`\`\``, "g"))) tambah(x.trim());
   }
   // d) tautan halaman tukar resmi berisi ?code= (bukan toko/top-up).
   for (const [url, x] of s.matchAll(/https?:\/\/[^\s)>\]]*?(?:gift|redemption|redeem)[^\s)>\]]*?[?&]code=([A-Za-z0-9]{4,30})/gi)) if (!/store|shop|pay/i.test(url)) tambah(x);
@@ -376,7 +404,16 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     const endsAt = tanggalBerlaku(s, waktu);
     if (endsAt) for (const h of hasil) h.endsAt = endsAt;
   }
-  return { kode: hasil, semuaLamaMati: MATI_SEMUA.test(s), konteks };
+  // Bentuk kode yang LEBIH PANJANG dari KODE_MAKS (dalam `backtick`/**tebal**/
+  // "kutip" atau tepat sesudah kata "code") tak ditebak — dicatat supaya
+  // baca-discord menandainya `ragu` → alarm cek-kode (GitHub Issue → email).
+  const kepanjangan = new Set();
+  if (konteks) {
+    const PANJANG = `[A-Za-z0-9][A-Za-z0-9_!.\\-]{${KODE_MAKS},199}`;
+    for (const [, x] of s.matchAll(new RegExp(`(?:\`{1,3}|\\*\\*|__|["“'‘])(${PANJANG})(?:\`{1,3}|\\*\\*|__|["”'’])`, "g"))) kepanjangan.add(x);
+    for (const [, x] of s.matchAll(new RegExp(`\\bcodes?\\s*[:：]?\\s+[*_\`"“'‘]*(${PANJANG})(?![A-Za-z0-9_!.\\-])`, "gi"))) kepanjangan.add(x);
+  }
+  return { kode: hasil, semuaLamaMati: MATI_SEMUA.test(s), konteks, ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
 }
 
 /**

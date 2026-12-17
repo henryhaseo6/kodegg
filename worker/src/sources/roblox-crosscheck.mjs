@@ -13,11 +13,11 @@
 // Roblox (mis. "blox-fruits"); tiap situs menyusun path-nya sendiri.
 
 const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
-const CODE_RE = /^[A-Za-z0-9_!.\- ]{3,40}$/;
+const CODE_RE = /^[A-Za-z0-9_!.\- ]{3,60}$/; // maks 60 = KODE_MAKS
 const EXTRACTORS = [
-  /<strong>([^<]{3,40})<\/strong>/gi, // pockettactics/gamerant/beebom/techwiser
-  /<code[^>]*>([^<]{3,40})<\/code>/gi, // sebagian situs pakai <code>
-  /<td[^>]*>([^<]{3,40})<\/td>/gi, // tabel (pcgamesn)
+  /<strong>([^<]{3,60})<\/strong>/gi, // pockettactics/gamerant/beebom/techwiser
+  /<code[^>]*>([^<]{3,60})<\/code>/gi, // sebagian situs pakai <code>
+  /<td[^>]*>([^<]{3,60})<\/td>/gi, // tabel (pcgamesn)
 ];
 
 async function fetchHtml(url) {
@@ -70,7 +70,7 @@ function extractSeg(seg) {
 // `data-expired="false|true"`. Ambil hanya yang false (aktif).
 function robloxDenActive(html) {
   const out = new Set();
-  for (const m of html.matchAll(/data-expired="(false|true)"[\s\S]{0,600}?data-copy="([^"]{2,40})"/gi)) {
+  for (const m of html.matchAll(/data-expired="(false|true)"[\s\S]{0,600}?data-copy="([^"]{2,60})"/gi)) {
     if (m[1] !== "false") continue;
     const c = m[2].trim();
     if (CODE_RE.test(c)) out.add(c.toLowerCase());

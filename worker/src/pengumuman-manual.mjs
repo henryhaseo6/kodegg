@@ -178,6 +178,13 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-06-17T15:12:53Z", id: "1516822955076747286", mati: true,
       teks: "Promo Code\nThe Warlock is here! Celebrate the arrival of our newest Class with a special Promo Code! Head to diabloimmortalredeem.com to redeem the code HELLOBEYSME" },
   ].map(({ id, ...e }) => ({ game: "diablo", platform: "mobile", server: "Diablo Immortal #announcements", url: `https://discord.com/channels/1306678804848185344/1316441201821483008/${id}`, ...e })),
+  // Evade (Roblox) — #announcements. Kode 47 huruf, dulu di atas batas 40; tak
+  // pernah dicatat sumber mana pun. Dianggap mati: semua kode Evade sesudahnya
+  // (ISURVIVEDDATAHAUL 19 Jul) sudah diarsipkan sumber, dan Evade kini tanpa kode aktif.
+  { game: "evade", platform: "roblox", server: "Evade #announcements", waktu: "2026-06-28T00:29:19Z", mati: true,
+    url: "https://discord.com/channels/796246474589470761/1352059967896555631/1520586864652845218",
+    kode: [{ code: "TrollgeTungTungEyelessBaldiBacteriaPacmanDefect", reward: "30 points" }],
+    teks: "use the code `TrollgeTungTungEyelessBaldiBacteriaPacmanDefect` for a pathetic 30 points" },
   // 7DS Grand Cross — #event_now: kupon tersembunyi "First 5,000 only!" (kode hanya di banner)
   ...[
     { waktu: "2026-05-21T05:00:27Z", id: "1506884359268077569", code: "7THJOURNEY" },

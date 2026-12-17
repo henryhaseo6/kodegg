@@ -43,7 +43,8 @@ export const SKEMA = [
 /** Kunci game = path halaman tanpa bahasa: "game/genshin-impact", "roblox/blox-fruits". */
 export const sahGame = (g) => typeof g === "string" && /^(game|roblox)\/[a-z0-9-]{1,80}$/.test(g);
 /** Kode: karakter cetak tanpa spasi (kode Roblox memakai "!"), 2–40 karakter. */
-export const sahKode = (c) => typeof c === "string" && /^[\x21-\x7e]{2,40}$/.test(c);
+// Panjang maks = KODE_MAKS (discord-kode.mjs): 60. Tanpa < > (bukan kode, bentuk HTML).
+export const sahKode = (c) => typeof c === "string" && /^[\x21-\x7e]{2,60}$/.test(c) && !/[<>]/.test(c);
 /** Perangkat: UUID dari crypto.randomUUID() di browser. */
 export const sahDev = (d) => typeof d === "string" && /^[0-9a-f-]{32,40}$/i.test(d);
 

@@ -16,7 +16,7 @@ import { decodeEntities } from "../normalize.mjs";
 // dan dalam sengketa apa pun terbaca sebagai itikad buruk. URL kontak
 // disertakan supaya mereka bisa menghubungi alih-alih langsung memutus.
 const UA = "Mozilla/5.0 (compatible; KodeGGBot/1.0; +https://kodegg.com)";
-const CODE_OK = /^[\w!.\- ]{2,40}$/;
+const CODE_OK = /^[\w!.\- ]{2,60}$/; // maks 60 = KODE_MAKS
 
 function clean(s) {
   // decodeEntities menggantikan daftar entity ad-hoc: dulu &#x27; / &#x2F; lolos
@@ -144,7 +144,7 @@ export async function fetchRobloxDen(slug) {
   // `table__tr--new` (badge "NEW CODE"). Itu satu-satunya sinyal umur yang Den
   // punya — halamannya tak pernah memberi tanggal rilis sama sekali. Dipakai
   // sebagai syarat "kode baru" untuk kode yang tak bertanggal (lihat fetch-roblox).
-  const re = /<tr[^>]*class="([^"]*)"[^>]*data-expired="(false|true)"[\s\S]{0,600}?data-copy="([^"]{2,40})"/gi;
+  const re = /<tr[^>]*class="([^"]*)"[^>]*data-expired="(false|true)"[\s\S]{0,600}?data-copy="([^"]{2,60})"/gi;
   let m;
   while ((m = re.exec(html)) !== null) {
     const code = m[3].trim();

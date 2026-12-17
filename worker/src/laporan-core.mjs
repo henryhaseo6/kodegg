@@ -37,7 +37,7 @@ export const sahGame = (g) => typeof g === "string" && /^(game|roblox)\/[a-z0-9-
 // bisa dipakai memajang alamat situs; dari 38.300 kode hanya "fidgetspinner.io"
 // yang kena.
 const POLA_MOBILE = /^[A-Za-z0-9_!-]{4,30}$/;
-const POLA_ROBLOX = /^(?=.{2,40}$)[A-Za-z0-9_!.-]+(?: [A-Za-z0-9_!.-]+)*$/;
+const POLA_ROBLOX = /^(?=.{2,60}$)[A-Za-z0-9_!.-]+(?: [A-Za-z0-9_!.-]+)*$/; // maks 60 = KODE_MAKS
 const DOMAIN =
   /\.(com|net|org|io|gg|ly|xyz|id|me|co|link|site|top|vip|club|app|bet|info|biz|tk|ml|ga|cf|ru|cn|tv|cc|pw|live|online|store|shop|fun|win|asia|to|ws|my|sg|ph|th|vn|in|us|uk|de|su|lol|pro|one|click|page|dev|bio|icu|sbs|cfd|buzz|monster|casino|games?)(?![A-Za-z])/i;
 /** Rapikan spasi (trim + spasi ganda jadi tunggal) sebelum divalidasi. */

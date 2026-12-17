@@ -26,7 +26,7 @@ export function teksPesan(m) {
   return bagian.filter(Boolean).join("\n");
 }
 
-const BENTUK = /^[A-Za-z0-9][A-Za-z0-9_!.\-]{2,39}$/;
+const BENTUK = /^[A-Za-z0-9][A-Za-z0-9_!.\-]{2,59}$/;
 // Kata yang sering tercetak tebal/di dalam backtick di pengumuman tapi bukan kode.
 const BUKAN_KODE = new Set(
   "code codes redeem redeemed new free roblox update updates event events here now discord link gems the and for you with use this enjoy limited time reward rewards today live game games server servers patch notes announcement announcements everyone sale".split(" "),
@@ -59,13 +59,13 @@ export function kandidatKode(teks) {
   // Pengumuman yang sama sekali tak menyebut kode → backtick-nya nama menu,
   // perintah, dsb. Lewati seluruhnya.
   if (!ADA_KATA_KODE.test(s)) return hasil;
-  for (const [, x] of s.matchAll(/`{1,3}([^`\n]{3,40})`{1,3}/g)) tambah(x);
+  for (const [, x] of s.matchAll(/`{1,3}([^`\n]{3,60})`{1,3}/g)) tambah(x);
   for (const baris of s.split("\n")) {
     if (!ADA_KATA_KODE.test(baris)) continue;
     // "Code: ABC123" dan daftar "Codes: ABC123, XYZ789" (dipisah koma).
-    const m = baris.match(/\bcodes?\s*[:：–-]\s*[*_`]*([A-Za-z0-9][A-Za-z0-9_!.\-]{2,39}(?:[*_`]*\s*,\s*[*_`]*[A-Za-z0-9][A-Za-z0-9_!.\-]{2,39})*)/i);
+    const m = baris.match(/\bcodes?\s*[:：–-]\s*[*_`]*([A-Za-z0-9][A-Za-z0-9_!.\-]{2,59}(?:[*_`]*\s*,\s*[*_`]*[A-Za-z0-9][A-Za-z0-9_!.\-]{2,59})*)/i);
     if (m) for (const x of m[1].split(",")) tambah(x);
-    for (const [, b] of baris.matchAll(/\*\*([^*\n]{3,40})\*\*/g)) tambah(b);
+    for (const [, b] of baris.matchAll(/\*\*([^*\n]{3,60})\*\*/g)) tambah(b);
   }
   return hasil;
 }
