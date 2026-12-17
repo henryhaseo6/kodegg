@@ -1,4 +1,5 @@
 // Metadata YouTube otomatis (judul/deskripsi/tag SEO) dari data game + kode.
+import { ROBLOX_PLAYLIST_NAMA } from "../src/roblox-games.mjs";
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const SITE = "https://kodegg.com";
 
@@ -152,7 +153,8 @@ export function buildMetadata({ name, platform, slug, codes, activeCount, allMod
     `⚠️ Kode CASE-SENSITIVE, salin PERSIS! Sebagian ada syarat/region & sekali pakai.\n` +
     `⏳ Kode cepat hangus. Kalau ada yang tak jalan, daftar terbaru (update tiap jam):\n` +
     `${url}`;
-  const playlistTitle = `${name}${cw} — Kode Redeem`;
+  // Nama playlist lama dipertahankan untuk game yang namanya diganti (ROBLOX_PLAYLIST_NAMA).
+  const playlistTitle = `${(isRoblox && ROBLOX_PLAYLIST_NAMA[slug]) || name}${cw} — Kode Redeem`;
   // Deskripsi playlist BILINGUAL: YouTube TAK auto-translate deskripsi playlist
   // (beda dari video) → tulis ID + EN langsung supaya penonton luar pun terlayani.
   const playlistDescription =

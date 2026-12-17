@@ -82,6 +82,19 @@ export const ROBLOX_GAMES = {
 // "Sound" biar visitor gak ngerasa ketipu. Keyed by game id.
 export const ROBLOX_NAME_OVERRIDE = {
   "the-strongest-battlegrounds": "The Strongest Battlegrounds Sound",
+  // Judul resmi di Roblox "Anime Crusaders X" (universe 7660436108, kreator 32x;
+  // deskripsi: "Dive into Anime Crusaders X"), RoCodes/Den masih "Anime Crusaders".
+  // Dicek 17 Des 2026. Slug/URL tetap anime-crusaders (sudah terindeks Google).
+  "anime-crusaders": "Anime Crusaders X",
+};
+
+// Judul playlist YouTube yang DIPERTAHANKAN saat nama game diganti lewat override
+// di atas. Video masuk playlist lewat judul "<nama> — Kode Redeem" (video/upload.mjs
+// → ensurePlaylist), jadi nama baru akan membuat playlist KEMBAR dan membelah
+// videonya. Kunci = slug game. Hapus entrinya setelah playlist itu diganti nama di
+// YouTube Studio (judul baru: "<nama baru> — Kode Redeem").
+export const ROBLOX_PLAYLIST_NAMA = {
+  "anime-crusaders": "Anime Crusaders",
 };
 
 // ALIAS PENCARIAN per-game — nama Indonesia & singkatan komunitas.
