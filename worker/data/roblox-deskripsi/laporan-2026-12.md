@@ -857,3 +857,60 @@ Kode:
 Ragu: LUCK CODE
 Catatan AI: Dua kode dari daftar 'ACTIVE CODES'. 'LUCK CODE' di kalimat kode komunitas Discord ditaruh di ragu: belum jelas apakah itu kode yang diketik atau nama hadiah. Tidak ada hadiah yang disebut.
 
+## 2026-12-17 18:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 4 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WOWZERS125K** · TR Legacy — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Bubble Gum Simulator INFINITY · 8149 pemain · [deskripsi](https://www.roblox.com/games/85896571713843/)
+Versi 2026-12-17 18:03 UTC · berubah +3/−12 baris
+  + `❄️ Bubble Gum Simulator INFINITY is apart of the Roblox Giftsplosion Event!`
+  + `🎁 There are too many gifts to give out this Christmas! A Certain Robot has been re-programmed to help gather more, will you help?`
+  + `⭐ Head to The Factory and speak to the Christmas Robot to begin!`
+  − `🧊 Part 2 of the Christmas Event is here!`
+  − `🧊 The Ice Palace has opened! Collect the new Ice Crystal currency!`
+  − `🔮 Perform Rebirths to get Dark Shards & get more Upgrades!`
+  − `🥚 New Northern Egg! 5+ New Secret Pets....`
+  − `🎄 The Christmas Mega Season is here! The strongest Season Pass of all time!`
+  − `🍀 4x Secret, Celestial, & Infinity Luck!`
+  − `🏆 2x Pass Points, XL Luck, & Boosted Perks!`
+  − `🎁 Ice Shrine + Repair Santa's Sleigh!`
+  − `💎 Ice Rebirth Shop + Special Egg can be obtained in the Ice Palace!`
+  − `⭐ New Icy level Up Pack, Exclusive Pets, & Bundles!`
+  − `🌈 New Infinity Pet Added to Houses + 2x House Pet Chance all week!`
+  − `😈 Something roars within the palace... the Glacier Guardian awakens next week!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. Hanya ajakan event Giftsplosion dan deskripsi game.
+
+### Dragon Adventures · 4398 pemain · [deskripsi](https://www.roblox.com/games/3475397644/)
+Versi 2026-12-17 18:03 UTC · berubah +1/−1 baris
+  + `🎁 ROBLOX "Giftsplosion 2026" Event! Play some winter minigames and earn an exclusive badge!`
+  − `🪽 New Event Dragon: Snosie!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. Hanya event Winter dan badge Giftsplosion.
+
+### Pixel Blade · 2496 pemain · [deskripsi](https://www.roblox.com/games/18172550962/)
+Versi 2026-12-17 18:03 UTC · berubah +8/−1 baris
+  + `Version: 2.6.0`
+  + `New 5-Star Vaulted Set: CELESTIAL DRAGON`
+  + `How to earn wishes:`
+  + `- Perry's Christmas Market`
+  + `- Complete Guild Daily Quests`
+  + `- Fishing`
+  + `- Daily login`
+  + `- Purchase them`
+  − `Version: 2.5.1`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. Hanya cara mendapat wish dan kontrol.
+
+### TR Legacy · 4218 pemain · [deskripsi](https://www.roblox.com/games/127089247654125/)
+Versi 2026-12-17 18:03 UTC · berubah +2/−2 baris
+  + `Current code : WOWZERS125K`
+  + `🎁 Next code at 130,000 Likes!`
+  − `Current code : MAMAMIA120K`
+  − `🎁 Next code at 125,000 Likes!`
+Kode:
+- BARU · **WOWZERS125K** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari 'Current code : WOWZERS125K'. 'Next code at 130,000 Likes' adalah target like, bukan kode. Tidak ada hadiah yang disebut untuk kode ini.
+
