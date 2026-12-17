@@ -213,6 +213,7 @@ test("hadiahSamar: hadiah tanpa angka yang samar", async () => {
   const { hadiahSamar } = await import("../src/discord-kode.mjs");
   assert.ok(hadiahSamar("some points") && hadiahSamar("even more points") && hadiahSamar("some Wisps (Event Currency)"));
   assert.ok(!hadiahSamar("40 tickets") && !hadiahSamar("Primogems") && !hadiahSamar(null));
+  assert.ok(hadiahSamar("free candy") && hadiahSamar("free gems and coins") && !hadiahSamar("free 500 gems"));
 });
 
 test("Volleyball Legends: judul 'NEW CODES' + 'KODE = hadiah', kode pendek MVP/JINX; rentang <t:> & stok bundle bukan masa berlaku/kuota", async () => {
@@ -289,7 +290,7 @@ test("ACX Des 2025–Apr 2026: masa berlaku relatif, kode bertanda + keterangan 
   const k = (t, w) => kodeDariPengumuman(t, { asal, waktu: w }).kode.map((x) => [x.code, x.reward, x.endsAt]);
   assert.deepEqual(k("In total we had 3 new codes today:\n\n\"Thanksfor12kFromAlan\" 35 rrs ( Newest code )\n\"MerryChristmas2025\" 50 rrs  + a lot of gems and GINGERBREAD\n\nThese codes will expire in 24 hours so i recommend redeeming them now", "2025-12-25T14:28:47Z"),
     [["Thanksfor12kFromAlan", "35 rrs", "2025-12-26T14:28:47.000Z"], ["MerryChristmas2025", "50 rrs + a lot of gems and GINGERBREAD", "2025-12-26T14:28:47.000Z"]]);
-  assert.deepEqual(k("here's a quick code for a free starter bundle + more rewards:\n\n“FreeBundle”  (Expires in about 24hrs)", "2025-12-24T04:10:16Z"), [["FreeBundle", null, "2025-12-25T04:10:16.000Z"]]);
+  assert.deepEqual(k("here's a quick code for a free starter bundle + more rewards:\n\n“FreeBundle”  (Expires in about 24hrs)", "2025-12-24T04:10:16Z"), [["FreeBundle", "free starter bundle + more rewards", "2025-12-25T04:10:16.000Z"]]);
   assert.deepEqual(k("Redeem code: **LAZYMYHAZ** for a custom april fools skin + **50 rrs**\n\n# ( Only available for 18 hours! )", "2026-04-03T12:00:34Z"),
     [["LAZYMYHAZ", "custom april fools skin + 50 rrs", "2026-04-04T06:00:34.000Z"]]);
   assert.deepEqual(k("Use code: **RJO** for 50 rerolls, stat cubes, 3k gems, 10k Bizarre tokens and more", "2026-04-25T07:46:16Z"), [["RJO", "50 rerolls, stat cubes, 3k gems, 10k Bizarre tokens and more", null]]);
@@ -304,4 +305,21 @@ test("ACX Des 2025–Apr 2026: masa berlaku relatif, kode bertanda + keterangan 
 test("mention berbentuk teks di ujung baris 'New Code:' ('… (only in new servers) @Code Campers')", () => {
   const k = (t) => kodeDariPengumuman(t, { asal: "Anime Crusaders X #announcements" }).kode.map((x) => x.code);
   assert.deepEqual(k("Fixed hill spots in Culling Games map. New Code: **NoHillsBugFixed** (only in new servers) @Code Campers"), ["NoHillsBugFixed"]);
+});
+
+test("Huss Valley: tanggal bundle bukan masa berlaku kode, daftar '# CODES' / '# KODE', 'FREE CODE:' + 'Redeem it for …', 'code for free gems:'", () => {
+  const asal = "Huss Valley #announcements";
+  const k = (t, w = "2026-11-21T18:01:41Z") => kodeDariPengumuman(t, { asal, waktu: w }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  // "until Dec 5" milik BUNDLE → BOUNTYTIME tak boleh ikut 'mati 5 Des'
+  assert.deepEqual(k("🚲 **Getaway Bundle (Limited, until Dec 5)**\n• Baseball Bat: a Legendary weapon.\n\nOh, and here's a code for free gems:\n`BOUNTYTIME`"), [["BOUNTYTIME", "free gems", null]]);
+  // tapi tanggal di baris yang menyebut code tetap berlaku
+  assert.deepEqual(k("Code `XMAS2026` valid until Dec 31"), [["XMAS2026", null, "2026-12-31T23:59:59.000Z"]]);
+  assert.deepEqual(k("# CODES\n- FIRSTCODEEVER\n- HUSS4CODE").map((x) => x[0]), ["FIRSTCODEEVER", "HUSS4CODE"]);
+  assert.deepEqual(k("# NEW CODES :\n\n# TRICKORTREAT\n\n# SPOOKYSEASON").map((x) => x[0]), ["TRICKORTREAT", "SPOOKYSEASON"]);
+  assert.deepEqual(k("🎁 **FREE CODE:** `GhostKey`\nRedeem it for **1 Ghost Key** and **250 candy**. Go flip your first card!"), [["GhostKey", "1 Ghost Key and 250 candy", null]]);
+  assert.deepEqual(k("🎁 Oh, and here's a code for some **free gems and coins:** `SPIKEIT` 👀"), [["SPIKEIT", "free gems and coins", null]]);
+  assert.deepEqual(k("Redeem **ITSCHRISTMAS** for free rewards @everyone!"), [["ITSCHRISTMAS", null, null]]);
+  assert.deepEqual(k("Redeem **tuesdaysRock** for a free reward!"), [["tuesdaysRock", null, null]]);
+  // judul CODES tanpa kode di bawahnya: kalimat biasa bukan kode
+  assert.deepEqual(k("# CODES\nWe will post codes here soon"), []);
 });
