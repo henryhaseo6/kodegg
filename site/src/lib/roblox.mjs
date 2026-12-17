@@ -264,8 +264,11 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
     /* belum ada feed → bagian ini diam */
   }
   const dc = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
-  const lamaDc = [...dc.lama].flatMap(([g, d]) => d.map((k) => [g, { ...k, lama: true }]));
-  const baruDc = [...dc.aktif].flatMap(([g, d]) => d.map((k) => [g, k]));
+  // Pengumuman TERBARU dulu (ACX 17 Des: DELAYSADERSCHRISTMAS sempat di urutan 3,
+  // di belakang kode 15 & 16 Des). Kode deskripsi tetap di depan, urut deskripsi.
+  const terbaru = (a, b) => (Date.parse(b[1].date) || 0) - (Date.parse(a[1].date) || 0);
+  const lamaDc = [...dc.lama].flatMap(([g, d]) => d.map((k) => [g, { ...k, lama: true }])).sort(terbaru);
+  const baruDc = [...dc.aktif].flatMap(([g, d]) => d.map((k) => [g, k])).sort(terbaru);
   for (const [g, k] of [...baruDc, ...lamaDc]) {
     // Server "komunitas" (tak terbukti resmi) tak masuk kelompok kode resmi.
     if (!raw.games?.[g] || k.komunitas) continue;
@@ -296,6 +299,29 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
 });
 /** Semua kode resmi dari deskripsi per game (dipakai indeks Cari Cepat & halaman game). */
 export const kodeDeskripsiPerGame = bacaDeskripsi;
+
+// Kode yang diumumkan di DISCORD RESMI tapi belum dicatat sumber mana pun, dalam
+// bentuk rekaman kode biasa — supaya ikut "Baru masuk" beranda & "kode minggu ini",
+// berurut menurut tanggal pengumumannya (17 Des 2026: ACX DELAYSADERSCHRISTMAS
+// sudah tayang di halaman gamenya tapi tak muncul di beranda, karena beranda hanya
+// membaca kode dari sumber). Begitu sumber mencatatnya, kartu sumber yang dipakai.
+const kodeDiscordSaja = memoOnFiles(DESK, async () => {
+  const out = [];
+  for (const [g, arr] of Object.entries(await bacaDeskripsi())) {
+    for (const k of arr) {
+      if (k.dari !== "discord" || k.aktif) continue;
+      out.push({
+        game: g, code: k.code, reward: k.rewardResmi || k.reward || null,
+        date: k.sejak, firstSeenAt: k.sejak, endsAt: k.endsAt ?? null,
+        // Sumbernya ditandai lewat dariDiscord/urlDiscord saja (CodeRow menulis
+        // "via Discord resmi" sekali) — sama dengan kartu kelompok resmi di halaman game.
+        dariDiscord: true, urlDiscord: k.urlDiscord ?? null,
+        ...(k.cekKuota ? { cekKuota: true } : {}),
+      });
+    }
+  }
+  return out;
+});
 
 /** "game|KODE" kode aktif (ejaan sumber) yang juga tertulis di deskripsi resmi
  * game — termasuk ejaan kembarnya. Dasar VERIFIED dari deskripsi (lihat shape). */
@@ -373,13 +399,13 @@ export async function loadRobloxHome(limit = 8) {
   // tertinggal, dan justru beranda yang paling banyak dilihat.
   // Kodenya tak hilang — tetap tampil di halaman gamenya, lengkap dg badge
   // CEK DULU supaya pembaca tahu harus mencoba dulu.
-  const active = (raw.active ?? [])
+  const active = [...(raw.active ?? []), ...(await kodeDiscordSaja())]
     // Game yang sudah HILANG dari Roblox ikut disaring dari etalase, dengan
     // alasan yang sama seperti kode CHECK: beranda adalah penempatan paling
     // menonjol, dan kode untuk experience yang menjawab "Content not accessible"
     // tak bisa dipakai siapa pun. Halaman gamenya tetap ada, dengan peringatan.
     .filter((c) => !games[c.game]?.hilangSejak)
-    .filter((c) => !c.check && !c.srcCheck)
+    .filter((c) => !c.check && !c.srcCheck && !c.cekKuota)
     .map((c) => shape(c, games, resmiHome))
     .sort(bySort);
   const perGame = {};
@@ -735,11 +761,11 @@ export async function loadRobloxThisWeek(hari = 7) {
   const resmiMinggu = await kodeResmiTerkonfirmasi();
   const batas = NOW_MS - hari * 24 * 3600 * 1000;
   const per = new Map();
-  for (const c of raw.active ?? []) {
+  for (const c of [...(raw.active ?? []), ...(await kodeDiscordSaja())]) {
     // srcCheck ikut disaring: halaman ini memajang kode sebagai temuan terbaik
     // minggu ini, dan kode yang salah satu sumbernya ragukan tak layak berdiri
     // di sana — walau ia lolos cross-check.
-    if (c.check || c.srcCheck) continue;
+    if (c.check || c.srcCheck || c.cekKuota) continue;
     const ms = Date.parse(c.date ?? "") || 0;
     if (!ms || ms < batas) continue;
     const g = games[c.game];
