@@ -1,0 +1,160 @@
+// Kode dari GAMBAR pengumuman resmi (Des 2026).
+//
+// Sebagian developer menaruh kode hanya di gambar banner: AFK Arena #gift-code
+// ("CLASSIC: A7F3HZIR3Q · COMPANIONS: A7NP3SGEAV" di banner Thanksgiving),
+// teks pesannya cuma "Redeem now: …". Gambar dibaca Apple Vision
+// (worker/ocr/baca-teks.swift, runner macOS) dalam BEBERAPA VARIAN (ukuran asli,
+// 2×, 3×, 2× abu-abu kontras). Modul ini memilih kode dari hasilnya. Murni.
+//
+// OCR bisa salah dengan cara yang tampak masuk akal — uji pada banner asli:
+//   - huruf hias: "wqwptk8mei" terbaca "wqwptk&mer" / "Wqwptkåmei";
+//   - kurung siku jadi huruf: "[a7g7e7huj3]" terbaca "[a7g7e7huj31", "la7gcuga2tnl";
+//   - antar-varian berbeda: "a7g7e7huj3" vs "a7g7e7hyj3".
+// Maka kode hanya LOLOS bila:
+//   1. bentuknya bentuk kode game itu: huruf+angka ASCII, panjangnya panjang
+//      yang lazim untuk kode game itu (dari kode yang sudah kita catat);
+//   2. SEMUA varian membacanya persis sama (setelah kurung dirapikan);
+//   3. gamenya jelas (label mode di gambar, channel asal, atau server satu game).
+// Selebihnya masuk `ragu` (laporan saja, tak tampil di situs). Kode lolos yang
+// hanya beda huruf-mirip (O/0, I/l/1, S/5, B/8, Z/2) dengan kode yang sudah
+// tercatat memakai ejaan yang tercatat itu.
+
+const KIRI = /^[[({|lI1]/;
+const KANAN = /[\])}|lI1]$/;
+const KURUNG_KIRI = /^[[({]/;
+const KURUNG_KANAN = /[\])}]$/;
+
+const campuran = (x) => /^[A-Za-z0-9]+$/.test(x) && /[A-Za-z]/.test(x) && /\d/.test(x);
+
+/** Panjang kode yang lazim untuk sebuah game, dari kode yang sudah tercatat. */
+export function bentukKode(kode) {
+  const unik = [...new Set((kode ?? []).filter((k) => typeof k === "string" && campuran(k)).map((k) => k.toLowerCase()))];
+  const per = new Map();
+  for (const k of unik) per.set(k.length, (per.get(k.length) ?? 0) + 1);
+  const ambang = Math.max(3, Math.ceil(unik.length * 0.15));
+  return { panjang: new Set([...per].filter(([, n]) => n >= ambang).map(([p]) => p)), n: unik.length };
+}
+
+/** Satu kata hasil OCR → kode (kurung dirapikan) atau null. */
+export function rapikanKata(kata, bentuk) {
+  let s = String(kata ?? "").replace(/^[^\w[({|]+|[^\w\])}|]+$/gu, "");
+  const cocok = (x) => campuran(x) && x.length >= 6 && x.length <= 24 && bentuk.panjang.has(x.length);
+  if (cocok(s)) return s;
+  // Kurung sungguhan dibuang dulu ("[a7g7e7huj31" → "a7g7e7huj31")…
+  const adaKurung = KURUNG_KIRI.test(s) || KURUNG_KANAN.test(s);
+  s = s.replace(KURUNG_KIRI, "").replace(KURUNG_KANAN, "");
+  if (cocok(s)) return s;
+  // …lalu huruf yang mirip kurung di ujung, hanya bila sisanya pas bentuk game.
+  const calon = new Set();
+  if (KIRI.test(s)) calon.add(s.slice(1));
+  if (KANAN.test(s)) calon.add(s.slice(0, -1));
+  if (KIRI.test(s) && KANAN.test(s)) calon.add(s.slice(1, -1));
+  const pas = [...calon].filter(cocok);
+  if (pas.length === 1 && (adaKurung || s.length - pas[0].length === 2)) return pas[0];
+  return null;
+}
+
+// Huruf yang sering tertukar OCR → kelasnya, untuk mencocokkan ke kode yang sudah dikenal.
+const KELAS = { o: "0", q: "0", 0: "0", i: "1", l: "1", 1: "1", "|": "1", s: "5", 5: "5", b: "8", 8: "8", z: "2", 2: "2" };
+const kanon = (x) => [...String(x).toLowerCase()].map((c) => KELAS[c] ?? c).join("");
+
+/** Kode yang sudah dikenal yang hanya beda huruf-mirip dengan `x` (atau null). */
+export function cocokDikenal(x, dikenal) {
+  const k = kanon(x);
+  const sama = (dikenal ?? []).filter((d) => typeof d === "string" && d.length === x.length && kanon(d) === k);
+  return sama.length === 1 ? sama[0] : null;
+}
+
+const tengah = (b) => [b[0] + b[2] / 2, b[1] + b[3] / 2];
+
+/**
+ * Kode dari SATU varian OCR, masing-masing dengan game dari label terdekat:
+ *  - label di kiri pada baris yang sama ("CLASSIC [a7g7e7huj3]"), lalu
+ *  - label tepat di atas yang tumpang-tindih mendatar ("CLASSIC:" di atas "A7F3HZIR3Q").
+ */
+export function kodeVarian(baris, { bentuk, modeLabel }) {
+  const kata = (baris ?? []).flatMap((b, i) => (b.kata ?? []).map((k) => ({ ...k, baris: i })));
+  const label = modeLabel ? kata.map((k) => ({ ...k, game: modeLabel(k.t) })).filter((k) => k.game) : [];
+  const hasil = [];
+  for (const k of kata) {
+    const code = rapikanKata(k.t, bentuk);
+    if (!code) continue;
+    const [, cy] = tengah(k.kotak);
+    const tinggi = k.kotak[3];
+    let pilih = null;
+    // 1) sebaris, di kiri
+    for (const l of label) {
+      const [, ly] = tengah(l.kotak);
+      const kiri = l.kotak[0] + l.kotak[2] <= k.kotak[0] + 0.01;
+      if ((l.baris === k.baris || Math.abs(ly - cy) < tinggi * 0.35) && kiri) {
+        const jarak = k.kotak[0] - (l.kotak[0] + l.kotak[2]);
+        if (!pilih || jarak < pilih.jarak) pilih = { game: l.game, jarak };
+      }
+    }
+    // 2) di atas, tumpang-tindih mendatar
+    if (!pilih) {
+      for (const l of label) {
+        const [, ly] = tengah(l.kotak);
+        const dy = cy - ly;
+        const tindih = Math.min(k.kotak[0] + k.kotak[2], l.kotak[0] + l.kotak[2]) - Math.max(k.kotak[0], l.kotak[0]);
+        if (dy >= tinggi * 0.35 && dy < tinggi * 4 && tindih > 0 && (!pilih || dy < pilih.jarak)) pilih = { game: l.game, jarak: dy };
+      }
+    }
+    if (!hasil.some((h) => h.code === code)) hasil.push({ code, game: pilih?.game ?? null, teks: k.t });
+  }
+  return hasil;
+}
+
+/**
+ * Kode dari hasil OCR sebuah pesan (beberapa gambar × beberapa varian).
+ * @param {{ varian: { nama: string, baris: object[] }[] }[]} gambar
+ * @param {object} o
+ *   bentuk    bentukKode() kode keluarga game ini
+ *   modeLabel (kata) → game | null, untuk server ber-mode (AFK Arena)
+ *   gameLain  game bila gambar tak berlabel: channel ber-mode, mode yang
+ *             disebut teks pesan, atau game server satu-game; null = tak jelas
+ *   dikenal   kode keluarga game ini yang sudah tercatat (untuk ejaan huruf-mirip)
+ * @returns {{ kode: {code, game}[], ragu: {teks, alasan}[] }}
+ */
+export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = null, dikenal = [] } = {}) {
+  const kode = [], ragu = [];
+  if (!bentuk?.panjang?.size) return { kode, ragu: [{ teks: null, alasan: "pola kode game belum cukup untuk memeriksa hasil OCR" }] };
+  const tambahRagu = (teks, alasan) => { if (!ragu.some((r) => r.teks === teks)) ragu.push({ teks, alasan }); };
+  for (const g of gambar ?? []) {
+    const varian = (g.varian ?? []).filter((v) => Array.isArray(v.baris));
+    if (!varian.length) continue;
+    const per = varian.map((v) => kodeVarian(v.baris, { bentuk, modeLabel }));
+    const semua = new Map();
+    for (const daftar of per) for (const h of daftar) semua.set(h.code.toLowerCase(), h);
+    for (const [kunci, h] of semua) {
+      // Tak ada jalan pintas lewat "kode ini sudah dicatat situs lain": situs
+      // editorial juga menyalin dari gambar dan bisa salah baca — game.guide
+      // mencatat Halloween Classic "a7g7e7hyj3", padahal 2 dari 4 varian kita
+      // membaca "a7g7e7huj3". Konfirmasi resmi yang salah lebih buruk daripada diam.
+      const sepakat = per.every((d) => d.some((x) => x.code === h.code));
+      if (!sepakat) { tambahRagu(h.code, "varian OCR tak sepakat"); continue; }
+      const ejaan = (dikenal ?? []).find((d) => typeof d === "string" && d.toLowerCase() === kunci) ?? cocokDikenal(h.code, dikenal) ?? h.code;
+      // Game: label pada varian pertama (ukuran asli), lalu varian lain.
+      const game = per.map((d) => d.find((x) => x.code.toLowerCase() === kunci)?.game).find(Boolean) ?? gameLain;
+      if (!game) { tambahRagu(h.code, "game (mode) kode tak jelas"); continue; }
+      if (!kode.some((k) => k.code.toLowerCase() === ejaan.toLowerCase() && k.game === game)) kode.push({ code: ejaan, game });
+    }
+  }
+  // Bacaan yang kalah bersaing dengan kode lolos (mis. "a7g7e7hyj3" di samping "a7g7e7huj3") tetap ragu.
+  return { kode, ragu: ragu.filter((r) => !kode.some((k) => k.code.toLowerCase() === String(r.teks).toLowerCase())) };
+}
+
+/**
+ * Item Discord yang terbaca dari GAMBAR tapi beda huruf-mirip dengan kode
+ * dari sumber teks di game yang sama → salah baca OCR, buang (sumber teks menang).
+ */
+export function saringSalahBaca(itemDiscord, itemLain) {
+  const per = new Map();
+  for (const it of itemLain ?? []) if (typeof it.code === "string") (per.get(it.game) ?? per.set(it.game, []).get(it.game)).push(it.code);
+  return (itemDiscord ?? []).filter((it) => {
+    if (!it.dariGambar) return true;
+    const lain = per.get(it.game) ?? [];
+    if (lain.some((c) => c.toLowerCase() === it.code.toLowerCase())) return true;
+    return !cocokDikenal(it.code, lain);
+  });
+}

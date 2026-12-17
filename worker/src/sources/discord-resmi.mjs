@@ -15,9 +15,13 @@
 // kode dari sumber lain.
 import { readFile } from "node:fs/promises";
 import { pesanManual } from "../pengumuman-manual.mjs";
+import { keluargaGame } from "../discord-sumber.mjs";
 
 export const SUMBER = "Discord resmi";
 export const UMUR_MAKS_HARI = 30;
+// Pengumuman "this code expires soon" (HI3 Hyperion Lounge: GODENTROPY mati
+// ±1 hari): aktif sendiri hanya selama ini, sesudahnya cuma mengonfirmasi.
+export const UMUR_SEGERA_MATI_HARI = 2;
 
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
@@ -32,18 +36,28 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
   for (const p of pesan) {
     const t = Date.parse(p.waktu ?? "") || 0;
     if (!t) continue;
-    const tujuan = now - t > umurMaksMs ? lama : aktif;
+    const umur = p.segeraMati ? Math.min(umurMaksMs, UMUR_SEGERA_MATI_HARI * 864e5) : umurMaksMs;
+    const tujuan = now - t > umur ? lama : aktif;
     for (const k of p.kode ?? []) {
-      const item = { game: p.game, code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null };
-      const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(p.game) ?? 0);
+      // Server ber-mode (AFK Arena): kode bisa milik game lain dari server yang
+      // sama (k.game, dari label CLASSIC/COMPANIONS atau channel asal).
+      const g = k.game ?? p.game;
+      const keluarga = keluargaGame(g);
+      const item = {
+        game: g, code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
+        ...(k.dariGambar ? { dariGambar: true } : {}),
+        ...(keluarga.length > 1 ? { keluarga } : {}),
+      };
+      const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0);
       // Pengumuman yang lebih baru menang: buang entri lama kode yang sama.
       for (const m of [aktif, lama]) {
-        const d = m.get(p.game);
+        const d = m.get(g);
         const i = d ? d.findIndex((x) => x.code.toLowerCase() === k.code.toLowerCase()) : -1;
         if (i >= 0) d.splice(i, 1);
       }
+      for (let i = mati.length - 1; i >= 0; i--) if (mati[i].game === g && mati[i].code.toLowerCase() === k.code.toLowerCase()) mati.splice(i, 1);
       if (lewat) mati.push(item);
-      else tujuan.set(p.game, [...(tujuan.get(p.game) ?? []), item]);
+      else tujuan.set(g, [...(tujuan.get(g) ?? []), item]);
     }
   }
   return { aktif, lama, mati };
@@ -67,6 +81,8 @@ export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log
   const bentuk = (k, status) => ({
     game: k.game, gameName: games[k.game]?.name ?? k.game, code: k.code, reward: k.reward, source: SUMBER, sourceUrl: k.url,
     date: k.date, endsAt: k.endsAt, claimUrl: null, perm: false, status,
+    ...(k.dariGambar ? { dariGambar: true } : {}),
+    ...(k.keluarga ? { keluarga: k.keluarga } : {}),
   });
   for (const [game, daftar] of aktif) {
     if (!games[game]) continue;
@@ -100,3 +116,41 @@ export function perkayaLama(items, lama) {
   }
   return n;
 }
+
+/**
+ * KODE DI GAME YANG SALAH (Des 2026). Situs pihak ketiga mencampur kode AFK
+ * Arena Classic dan Companions — A7NP3SGEAV (Companions, menurut banner resmi
+ * Thanksgiving) tampil di halaman AFK Arena Classic. Pengumuman resmi yang
+ * menyebut game sebuah kode di server ber-mode menang: entri kode itu di game
+ * SAUDARANYA (keluarga yang sama) dipindah ke game resmi.
+ * @param {object[]} itemDiscord  item Discord resmi (aktif, lama, dan mati)
+ * @returns {Map<string, string>}  "gameSalah:kode huruf kecil" → game resmi
+ */
+export function petaPindahGame(itemDiscord) {
+  const peta = new Map();
+  for (const k of itemDiscord ?? []) {
+    if (!k.keluarga?.length || typeof k.code !== "string") continue;
+    for (const g of k.keluarga) if (g !== k.game) peta.set(`${g}:${k.code.toLowerCase()}`, k.game);
+  }
+  return peta;
+}
+
+/** Terapkan petaPindahGame ke daftar item ({ game, code, gameName }). Salinan baru. */
+export function pindahkanGame(items, peta, games = {}) {
+  if (!peta?.size || !Array.isArray(items)) return items;
+  return items.map((it) => {
+    const ke = typeof it?.code === "string" ? peta.get(`${it.game}:${it.code.toLowerCase()}`) : null;
+    return ke ? { ...it, game: ke, gameName: games[ke]?.name ?? ke } : it;
+  });
+}
+
+/** Terapkan petaPindahGame ke himpunan kunci "game:kode". */
+export function pindahkanKunci(kunci, peta) {
+  if (!peta?.size) return kunci;
+  return new Set([...kunci].map((x) => {
+    const i = x.indexOf(":");
+    const ke = peta.get(`${x.slice(0, i)}:${x.slice(i + 1).toLowerCase()}`);
+    return ke ? `${ke}:${x.slice(i + 1)}` : x;
+  }));
+}
+

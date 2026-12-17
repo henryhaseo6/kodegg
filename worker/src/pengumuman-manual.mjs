@@ -18,8 +18,13 @@
 //   url       tautan pesan (klik kanan → Copy Message Link) bila ada — ID pesan
 //             di ujung tautan menyimpan waktu terbitnya: (id >> 22) + 1420070400000 ms;
 //             kosong → tautan undangan server resmi dari discord-sumber.mjs
-//   teks      isi pengumuman, verbatim
-import { kodeDariPengumuman } from "./discord-kode.mjs";
+//   teks      isi pengumuman, verbatim (emoji dibuang; stempel waktu Discord
+//             ditulis mentah <t:UNIX:f> — yang tampil di layar sudah dikonversi
+//             ke zona waktu pembaca)
+//   kode      HANYA untuk pengumuman yang kodenya cuma ada di GAMBAR: kode yang
+//             tertulis di gambar resmi + game-nya ({ code, game }). Ditulis bila
+//             terbaca jelas dan cocok dengan bacaan OCR (src/discord-ocr.mjs).
+import { kodeDariPengumuman, tanggalBerlaku } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
 
 export const PENGUMUMAN_MANUAL = [
@@ -35,6 +40,25 @@ export const PENGUMUMAN_MANUAL = [
   { game: "fish-it", platform: "roblox", waktu: "2026-12-13T02:03:22Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1581491693595660349", teks: "New Code\nRedeem CHRISTMAS26 to claim your FREE Candy Cane Halo!" },
   // Whiteout Survival — #giftcodes, terbit sebelum Follow tersambung.
   { game: "wos", platform: "mobile", waktu: "2026-12-16T03:45:00Z", server: "Whiteout Survival #🎁giftcodes", url: null, teks: "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/" },
+  // AFK Arena — #gift-code (di-Follow 17 Des 2026; dua pengumuman ini terbit
+  // sebelumnya). Kodenya HANYA di banner, berlabel CLASSIC / COMPANIONS — dua
+  // game KodeGG berbeda (afka / afkac). Thanksgiving: sumber pihak ketiga
+  // menaruh kode Companions A7NP3SGEAV di AFK Arena Classic; ini membetulkannya.
+  // Halloween (sudah lewat masa berlaku): kode Companions saja. Kode Classic-nya
+  // terbaca "a7g7e7huj3" di screenshot tapi "a7g7e7hyj3" di game.guide dan di
+  // sebagian varian OCR — tak ditulis selama ejaannya tak pasti.
+  {
+    game: "afka", platform: "mobile", waktu: "2026-12-01T22:45:19Z", server: "AFK Arena #gift-code",
+    url: "https://discord.com/channels/441477431501783060/442959257466568715/1577455586218606769",
+    teks: "Happy Thanksgiving from Esperia!\nTo thank you for every adventure we shared, we have prepared exclusive gift codes for everyone~\nRedeem now: https://cdkey.lilith.com/afk-global\nValid: <t:1795104000:f> - <t:1798732740:f>\nOne redemption per UID. Each code only works on its own server (Classic or Companions).",
+    kode: [{ code: "A7F3HZIR3Q", game: "afka" }, { code: "A7NP3SGEAV", game: "afkac" }],
+  },
+  {
+    game: "afka", platform: "mobile", waktu: "2026-11-10T21:30:58Z", server: "AFK Arena #gift-code",
+    url: "https://discord.com/channels/441477431501783060/442959257466568715/1569826731232206981",
+    teks: "Happy Halloween from Esperia!\nThis spooky season, we're celebrating in Esperia with Theowyn and Dracula and we've prepared exclusive gift codes for everyone~\nRedeem now: https://cdkey.lilith.com/afk-global\nValid Until: <t:1796054340:f>\nOne redemption per UID",
+    kode: [{ code: "a7gcuga2tn", game: "afkac" }],
+  },
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
@@ -42,6 +66,10 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
   return daftar.map((p, i) => {
     const r = kodeDariPengumuman(p.teks, { asal: p.server, waktu: p.waktu });
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
+    if (p.kode) {
+      const endsAt = tanggalBerlaku(p.teks, p.waktu);
+      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, dariGambar: true, ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
+    }
     return {
       id: `manual-${i}`,
       waktu: p.waktu,

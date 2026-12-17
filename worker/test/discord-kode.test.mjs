@@ -24,7 +24,7 @@ test("daftar NEW CODES di pengumuman update + 'All older codes are gone'", () =>
 });
 
 test("'Old codes are expired' tanpa kode baru", () => {
-  assert.deepEqual(kodeDariPengumuman("Old codes are expired @everyone", { asal: "X #codes" }), { kode: [], semuaLamaMati: true });
+  assert.deepEqual(kodeDariPengumuman("Old codes are expired @everyone", { asal: "X #codes" }), { kode: [], semuaLamaMati: true, konteks: true });
 });
 
 test("tautan halaman tukar resmi ?code= diambil; tautan toko tidak", () => {

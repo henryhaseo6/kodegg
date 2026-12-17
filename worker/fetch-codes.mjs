@@ -26,7 +26,8 @@ import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
-import { fetchDiscordResmi, perkayaLama, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
+import { fetchDiscordResmi, perkayaLama, petaPindahGame, pindahkanGame, pindahkanKunci, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
+import { saringSalahBaca } from "./src/discord-ocr.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
 // GamerPower (giveaway gift-pack) sengaja TIDAK dipakai di halaman kode: item-nya
@@ -76,6 +77,23 @@ async function main() {
   const curated = fetchCurated({ games: GAMES });
   // Pengumuman Discord resmi (baca-discord.mjs jalan SEBELUM langkah ini).
   const dc = await fetchDiscordResmi({ games: GAMES, feedPath: resolve(dirname(OUT), "discord-feed.json"), log });
+
+  // KODE DI GAME YANG SALAH (Des 2026): sumber pihak ketiga mencampur kode AFK
+  // Arena Classic & Companions. Pengumuman resmi yang menyebut game sebuah kode
+  // (label CLASSIC/COMPANIONS, channel asal) menang — kode itu dipindah ke game
+  // resminya di SEMUA sumber, dan di data run sebelumnya (di bawah), supaya
+  // riwayatnya (firstSeenAt) ikut pindah dan tak terbaca sebagai kode baru.
+  const pindah = petaPindahGame([...dc.items, ...dc.expiredItems, ...dc.lama]);
+  for (const s of [hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt, curated]) {
+    if (Array.isArray(s.items)) s.items = pindahkanGame(s.items, pindah, GAMES);
+    if (Array.isArray(s.expiredItems)) s.expiredItems = pindahkanGame(s.expiredItems, pindah, GAMES);
+    if (s.expired instanceof Set) s.expired = pindahkanKunci(s.expired, pindah);
+  }
+  // Kode Discord yang dibaca dari GAMBAR (OCR) tapi beda huruf-mirip dengan kode
+  // dari sumber teks di game yang sama → salah baca, sumber teks menang.
+  const sebelumSaring = dc.items.length;
+  dc.items = saringSalahBaca(dc.items, [hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt].flatMap((s) => s.items ?? []));
+  if (dc.items.length < sebelumSaring) console.log(`  ✂ ${sebelumSaring - dc.items.length} kode bacaan gambar Discord dibuang (beda huruf-mirip dengan sumber teks)`);
 
   // Semua sumber gagal → jangan tulis apa pun. Menimpa cache bagus dengan
   // hasil kosong akan mengosongkan situs DAN mengarsipkan seluruh kode aktif.
@@ -145,6 +163,28 @@ async function main() {
   if (removed > 0) console.log(`  ✂ ${removed} kode dipindah ke arsip / dibuang (expired atau tak terverifikasi)`);
 
   const prev = await readPrevious(OUT);
+  if (pindah.size) {
+    // Pindahkan juga riwayatnya. Bila kode itu sudah ada di game resmi, yang
+    // tertua (firstSeenAt paling awal) dipertahankan; entri lain tak disentuh.
+    const tujuan = new Set([...pindah].map(([k, g]) => `${g}:${k.slice(k.indexOf(":") + 1)}`));
+    let dipindah = 0;
+    const satukan = (arr) => {
+      const out = [], posisi = new Map();
+      for (const c of arr ?? []) {
+        const [b] = pindahkanGame([c], pindah, GAMES);
+        if (b !== c) dipindah++;
+        const k = codeKey(b, true);
+        if (!tujuan.has(k)) { out.push(b); continue; }
+        const i = posisi.get(k);
+        if (i === undefined) { posisi.set(k, out.length); out.push(b); continue; }
+        if ((Date.parse(b.firstSeenAt ?? "") || Infinity) < (Date.parse(out[i].firstSeenAt ?? "") || Infinity)) out[i] = b;
+      }
+      return out;
+    };
+    prev.active = satukan(prev.active);
+    prev.archive = satukan(prev.archive);
+    if (dipindah) console.log(`  ↔ ${dipindah} kode dipindah ke game resminya (pengumuman Discord): ${[...pindah].map(([k, g]) => `${k}→${g}`).join(", ")}`);
+  }
 
   // SUMBER BARU = IMPOR MASSAL (audit masalah 18, 16 Des 2026). Saat sumber baru
   // disambungkan ke game yang sudah ada, seluruh katalognya — kode berbulan-bulan

@@ -1,0 +1,228 @@
+// Kode dari gambar pengumuman Discord, server multi-game (AFK Arena Classic /
+// Companions), kode di pesan tersendiri (HI3 #glb-exchange-codes), dan format
+// masa berlaku baru (Des 2026).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman } from "../src/discord-kode.mjs";
+import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
+import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca } from "../src/discord-ocr.mjs";
+import { keluargaGame } from "../src/discord-sumber.mjs";
+import { gambarPesan } from "../src/sources/discord.mjs";
+import { kodeDiscord, petaPindahGame, pindahkanGame, pindahkanKunci } from "../src/sources/discord-resmi.mjs";
+import { pesanManual } from "../src/pengumuman-manual.mjs";
+import { catatPesan, kanalAsal } from "../baca-discord.mjs";
+import { menunggu, pilihKode } from "../baca-gambar-discord.mjs";
+
+const MODE = [{ game: "afkac", kata: "companions?" }, { game: "afka", kata: "classic" }];
+const AFK = "441477431501783060";
+const HI3 = "418652140454674432";
+// Kode AFK yang sudah tercatat: hampir semuanya 10 huruf+angka.
+const KODE_AFK = ["7BH6PUM7YN", "4HWZCS2UMH", "6ab8kqbtz4", "7BZV7M9B38", "6ARTRU2UYM", "8HFGNQ824P", "lilith13th", "wilder"];
+const BENTUK = bentukKode(KODE_AFK);
+
+test("masa berlaku: stempel waktu Discord <t:…> (AFK Arena)", () => {
+  assert.equal(tanggalBerlaku("Redeem now: x\n📅 Valid: <t:1795104000:f> - <t:1798732740:f>\n📌 One redemption per UID"), "2026-12-31T15:59:00.000Z");
+  assert.equal(tanggalBerlaku("Valid Until\n<t:1796054340:f>\n\nTo help us"), "2026-11-30T15:59:00.000Z");
+  assert.equal(tanggalBerlaku("Event starts <t:1795104000:R>"), null);
+});
+
+test("masa berlaku: jam dulu lalu tanggal (tweet HoYoverse)", () => {
+  assert.equal(tanggalBerlaku("Valid until: 23:59, DEC 23 (UTC+8)", "2026-10-31T07:04:00Z"), "2026-12-23T15:59:59.000Z");
+  assert.equal(tanggalBerlaku("Valid until: 00:00, JAN 7, 2027 (UTC+8)", "2026-12-08T04:04:00Z"), "2027-01-06T16:00:00.000Z");
+  // format lama tetap
+  assert.equal(tanggalBerlaku("⏰Valid Until: Dec. 20, 23:59 (UTC+0)", "2026-12-16T00:00:00Z"), "2026-12-20T23:59:59.000Z");
+});
+
+test("tweet HI3: 'Redemption Code:' terbaca bersama masa berlakunya", () => {
+  const r = kodeDariPengumuman("Thank you for joining us, Captains!\nRedemption Code: SEEYOU2027\nValid until: 00:00, JAN 7, 2027 (UTC+8)\n#HonkaiImpact3rd", { asal: "Honkai Impact Official #hi3-twitter-feed", waktu: "2026-12-08T04:04:00Z" });
+  assert.deepEqual(r.kode, [{ code: "SEEYOU2027", reward: null, endsAt: "2027-01-06T16:00:00.000Z" }]);
+  assert.equal(r.konteks, true);
+});
+
+test("kode tersendiri: satu token berbentuk kode, bukan kata biasa", () => {
+  assert.equal(kodeTunggal("CHIEFMEDIC"), "CHIEFMEDIC");
+  assert.equal(kodeTunggal("TimeAlbum"), "TimeAlbum");
+  assert.equal(kodeTunggal("<@&123456> GODENTROPY"), "GODENTROPY");
+  assert.equal(kodeTunggal("HAPPY2026!"), "HAPPY2026!");
+  for (const x of ["Enjoy!", "Thanks", "SOON", "GG!", "Have fun everyone", "https://x.com/a"]) assert.equal(kodeTunggal(x), null, x);
+});
+
+test("mode: channel asal, label gambar, label di teks", () => {
+  assert.equal(modeKanal("AFK Arena #companions-updates", MODE), "afkac");
+  assert.equal(modeKanal("AFK Arena #classic-updates", MODE), "afka");
+  assert.equal(modeKanal("AFK Arena #gift-code", MODE), null);
+  assert.equal(modeLabel("COMPANIONS:", MODE), "afkac");
+  assert.equal(modeLabel("[CLASSIC]", MODE), "afka");
+  assert.equal(modeLabel("[a7g7e7huj3]", MODE), null);
+  assert.equal(gameKodeTeks("Classic: AAA111 | Companions: BBB222", "BBB222", { mode: MODE, bawaan: "afka" }), "afkac");
+  assert.equal(gameKodeTeks("Classic: AAA111 | Companions: BBB222", "AAA111", { mode: MODE, bawaan: "afka" }), "afka");
+  assert.equal(gameKodeTeks("Gift Code:\nwqwptk8mei", "wqwptk8mei", { mode: MODE, bawaan: "afka" }), "afka");
+  // Menyebut kedua mode tanpa label pada baris kodenya → tak jelas
+  assert.equal(gameKodeTeks("Works on its own server (Classic or Companions)\nX1Y2Z3W4", "X1Y2Z3W4", { mode: MODE, bawaan: "afka" }), null);
+  assert.equal(gameKodeTeks("apa saja", "X1", { mode: MODE, kanalGame: "afkac", bawaan: "afka" }), "afkac");
+  assert.deepEqual(keluargaGame("afkac"), ["afka", "afkac"]);
+  assert.deepEqual(keluargaGame("hi3"), ["hi3"]);
+});
+
+test("OCR: kurung siku yang terbaca huruf dirapikan sesuai pola kode game", () => {
+  assert.deepEqual([...BENTUK.panjang], [10]);
+  assert.equal(rapikanKata("[a7g7e7huj31", BENTUK), "a7g7e7huj3");
+  assert.equal(rapikanKata("la7gcuga2tnl", BENTUK), "a7gcuga2tn");
+  assert.equal(rapikanKata("[a7g7e7huj3]", BENTUK), "a7g7e7huj3");
+  assert.equal(rapikanKata("A7F3HZIR3Q", BENTUK), "A7F3HZIR3Q");
+  for (const x of ["wqwptk&mer", "Wqwptkåmei", "CLASSIC:", "12/2/26,", "THANKSGIVING!"]) assert.equal(rapikanKata(x, BENTUK), null, x);
+  assert.equal(cocokDikenal("7BH6PUM7YN".replace("B", "8"), KODE_AFK), "7BH6PUM7YN");
+});
+
+// Tata letak nyata (Apple Vision pada banner asli, kotak ternormalisasi, y dari atas).
+const kata = (t, x, y, w, h) => ({ t, kotak: [x, y, w, h] });
+const THANKSGIVING = [
+  { teks: "CLASSIC:", kata: [kata("CLASSIC:", 0.38, 0.8, 0.06, 0.02)] },
+  { teks: "COMPANIONS:", kata: [kata("COMPANIONS:", 0.55, 0.8, 0.09, 0.02)] },
+  { teks: "A7F3HZIR3Q A7NP3SGEAV", kata: [kata("A7F3HZIR3Q", 0.33, 0.81, 0.17, 0.05), kata("A7NP3SGEAV", 0.51, 0.81, 0.17, 0.05)] },
+];
+const halloween = (classic) => [
+  { teks: `CLASSIC ${classic}`, kata: [kata("CLASSIC", 0.15, 0.82, 0.07, 0.03), kata(classic, 0.22, 0.82, 0.1, 0.03)] },
+  { teks: "COMPANIONS la7gcuga2tnl", kata: [kata("COMPANIONS", 0.15, 0.87, 0.1, 0.03), kata("la7gcuga2tnl", 0.25, 0.87, 0.09, 0.03)] },
+];
+const label = (k) => modeLabel(k, MODE);
+
+test("OCR: label di atas (Thanksgiving) dan di kiri (Halloween) menentukan game", () => {
+  assert.deepEqual(kodeVarian(THANKSGIVING, { bentuk: BENTUK, modeLabel: label }).map((k) => [k.code, k.game]), [["A7F3HZIR3Q", "afka"], ["A7NP3SGEAV", "afkac"]]);
+  assert.deepEqual(kodeVarian(halloween("[a7g7e7huj31"), { bentuk: BENTUK, modeLabel: label }).map((k) => [k.code, k.game]), [["a7g7e7huj3", "afka"], ["a7gcuga2tn", "afkac"]]);
+});
+
+test("OCR: kode lolos hanya bila SEMUA varian sepakat", () => {
+  const gambar = [{ varian: [
+    { nama: "asli", baris: halloween("[a7g7e7huj31") },
+    { nama: "2x", baris: halloween("[a7g7e7huj31") },
+    { nama: "3x", baris: halloween("la7g7e7hyj31") },
+  ] }];
+  // a7g7e7hyj3 sudah dicatat situs editorial — tetap tak boleh lolos.
+  const r = kodeDariGambar(gambar, { bentuk: BENTUK, modeLabel: label, gameLain: "afka", dikenal: [...KODE_AFK, "a7g7e7hyj3"] });
+  assert.deepEqual(r.kode, [{ code: "a7gcuga2tn", game: "afkac" }]);
+  assert.deepEqual(r.ragu.map((x) => x.teks).sort(), ["a7g7e7huj3", "a7g7e7hyj3"]);
+  const ok = kodeDariGambar([{ varian: [{ nama: "asli", baris: THANKSGIVING }, { nama: "2x", baris: THANKSGIVING }] }], { bentuk: BENTUK, modeLabel: label, gameLain: null });
+  assert.deepEqual(ok, { kode: [{ code: "A7F3HZIR3Q", game: "afka" }, { code: "A7NP3SGEAV", game: "afkac" }], ragu: [] });
+});
+
+test("OCR: tanpa label dan game tak jelas → ragu; tanpa pola game → ragu", () => {
+  const polos = [{ teks: "A7F3HZIR3Q", kata: [kata("A7F3HZIR3Q", 0.3, 0.8, 0.2, 0.05)] }];
+  assert.deepEqual(kodeDariGambar([{ varian: [{ baris: polos }] }], { bentuk: BENTUK, modeLabel: label, gameLain: null }).ragu, [{ teks: "A7F3HZIR3Q", alasan: "game (mode) kode tak jelas" }]);
+  assert.deepEqual(kodeDariGambar([{ varian: [{ baris: polos }] }], { bentuk: BENTUK, gameLain: "afka" }).kode, [{ code: "A7F3HZIR3Q", game: "afka" }]);
+  const r = kodeDariGambar([{ varian: [{ baris: polos }] }], { bentuk: bentukKode(["UPDATE", "FREE"]), gameLain: "x" });
+  assert.equal(r.kode.length, 0);
+  assert.match(r.ragu[0].alasan, /pola kode game/);
+});
+
+test("OCR: bacaan gambar yang beda huruf-mirip dengan sumber teks dibuang", () => {
+  const dc = [{ game: "afka", code: "A7F3HZlR3Q", dariGambar: true }, { game: "afka", code: "A7F3HZIR3Q", dariGambar: true }, { game: "afka", code: "TEKS0001" }];
+  const lain = [{ game: "afka", code: "A7F3HZIR3Q" }];
+  assert.deepEqual(saringSalahBaca(dc, lain).map((x) => x.code), ["A7F3HZIR3Q", "TEKS0001"]);
+});
+
+test("pilih kode: teks menyebut Classic & Companions → gambar tanpa label ragu", () => {
+  const polos = [{ teks: "A7F3HZIR3Q", kata: [kata("A7F3HZIR3Q", 0.3, 0.8, 0.2, 0.05)] }];
+  const kodeGame = new Map([["afka", KODE_AFK]]);
+  const r = pilihKode([{ varian: [{ baris: polos }] }], { game: "afka" }, { mode: MODE, teks: "Each code only works on its own server (Classic or Companions).", bawaan: "afka", kodeGame });
+  assert.equal(r.kode.length, 0);
+  const r2 = pilihKode([{ varian: [{ baris: polos }] }], { game: "afka" }, { mode: MODE, kanalGame: "afkac", teks: "", bawaan: "afka", kodeGame });
+  assert.deepEqual(r2.kode, [{ code: "A7F3HZIR3Q", game: "afkac" }]);
+});
+
+test("gambar pesan: lampiran + gambar embed, tanpa thumbnail kecil", () => {
+  const m = {
+    attachments: [{ url: "https://cdn/a.png", content_type: "image/png" }, { url: "https://cdn/b.pdf", content_type: "application/pdf" }],
+    embeds: [{ image: { url: "https://cdn/banner.jpg" }, thumbnail: { url: "https://cdn/ikon.png" } }, { type: "image", thumbnail: { url: "https://cdn/c.webp" } }],
+  };
+  assert.deepEqual(gambarPesan(m), ["https://cdn/a.png", "https://cdn/banner.jpg", "https://cdn/c.webp"]);
+});
+
+const afk = (id, kanal, embed, extra = {}) => ({
+  id, channel_id: "999", timestamp: "2026-12-20T10:00:00Z", content: "", embeds: [embed],
+  author: { username: `AFK Arena #${kanal}` }, message_reference: { guild_id: AFK, channel_id: "442959257466568715", message_id: "1" + id }, ...extra,
+});
+
+test("catat pesan AFK #gift-code: kode hanya di gambar → menunggu OCR", () => {
+  const m = afk("50", "gift-code", { title: "Happy Thanksgiving from Esperia!", description: "exclusive gift codes for everyone~\nRedeem now: https://cdkey.lilith.com/afk-global\nValid: <t:1795104000:f> - <t:1798732740:f>", image: { url: "https://cdn/banner.png" } });
+  const c = catatPesan(m, new Map());
+  assert.equal(c.game, "afka");
+  assert.deepEqual(c.kode, []);
+  assert.equal(c.gambar, 1);
+  assert.equal(c.kanal, "999");
+  assert.deepEqual(menunggu([c], Date.parse("2026-12-20T11:00:00Z")).map((p) => p.id), ["50"]);
+  assert.deepEqual(menunggu([{ ...c, ocr: { selesai: true } }, { ...c, ocr: { coba: 3 } }], Date.parse("2026-12-20T11:00:00Z")), []);
+  assert.deepEqual(menunggu([c], Date.parse("2026-12-30T11:00:00Z")), [], "lebih dari 7 hari → tak dicoba lagi");
+});
+
+test("catat pesan AFK: channel #companions-updates → AFK Arena: Companions", () => {
+  const c = catatPesan(afk("51", "companions-updates", { title: "Winter Surprise", description: "Gift Code:\nzx9k2m7q4w\n\nValid Until\n<t:1798732740:f>" }), new Map());
+  assert.equal(c.game, "afkac");
+  assert.deepEqual(c.kode, [{ code: "zx9k2m7q4w", reward: null, endsAt: "2026-12-31T15:59:00.000Z" }]);
+  assert.equal(c.gambar, undefined);
+});
+
+test("catat pesan AFK #gift-code: label per baris di teks; tanpa label → ragu", () => {
+  const c = catatPesan(afk("52", "gift-code", { description: "New gift codes!\nClassic: `AAAA1111BB`\nCompanions: `CCCC2222DD`" }), new Map());
+  assert.deepEqual(c.kode.map((k) => [k.code, k.game ?? c.game]), [["AAAA1111BB", "afka"], ["CCCC2222DD", "afkac"]]);
+  const r = catatPesan(afk("53", "gift-code", { description: "Gift code: EEEE3333FF\nEach code only works on its own server (Classic or Companions)." }), new Map());
+  assert.deepEqual(r.kode, []);
+  assert.deepEqual(r.ragu, [{ code: "EEEE3333FF", alasan: "game (mode) kode tak jelas" }]);
+});
+
+const hi3 = (id, kanal, content, waktu) => ({
+  id, channel_id: "998", timestamp: waktu, content, embeds: [],
+  author: { username: `Honkai Impact Official #${kanal}` }, message_reference: { guild_id: HI3, channel_id: "815803718427082772", message_id: "2" + id },
+});
+
+test("catat pesan HI3: kode di pesan tersendiri sesudah pengantar 'expires soon'", () => {
+  const pengantar = catatPesan(hi3("60", "glb-exchange-codes", "<@&1> <@&2> Hello, Captains! Here is the code for <:crystal:3> 350 from Hyperion Lounge. Use it quickly, this code expires soon! Otherwise, Ai-chan will take it back.", "2026-10-16T23:55:00Z"), new Map());
+  assert.deepEqual(pengantar.kode, []);
+  assert.equal(pengantar.segeraMati, true);
+  assert.equal(kanalAsal(pengantar), "815803718427082772");
+  const kode = catatPesan(hi3("61", "glb-exchange-codes", "GODENTROPY", "2026-10-16T23:55:30Z"), new Map(), { sebelumnya: pengantar });
+  assert.equal(kode.game, "hi3");
+  assert.deepEqual(kode.kode, [{ code: "GODENTROPY", reward: null, endsAt: null }]);
+  assert.equal(kode.segeraMati, true);
+  // Kode kedua beruntun ikut "expires soon"
+  const kedua = catatPesan(hi3("62", "glb-exchange-codes", "TimeAlbum", "2026-10-16T23:58:00Z"), new Map(), { sebelumnya: kode });
+  assert.deepEqual(kedua.kode.map((k) => k.code), ["TimeAlbum"]);
+  assert.equal(kedua.segeraMati, true);
+});
+
+test("catat pesan: satu kata kapital di channel biasa tanpa pengantar bukan kode", () => {
+  const c = catatPesan(hi3("63", "glb-current-events", "MAINTENANCE", "2026-10-17T00:00:00Z"), new Map());
+  assert.deepEqual(c.kode, []);
+});
+
+test("kode Discord: game per kode, umur pendek 'expires soon', pengumuman ulang menghidupkan", () => {
+  const now = Date.parse("2026-12-20T00:00:00Z");
+  const feed = { pesan: [
+    { id: "1", waktu: "2026-12-19T00:00:00Z", game: "afka", platform: "mobile", url: "u1", kode: [{ code: "A7F3HZIR3Q" }, { code: "A7NP3SGEAV", game: "afkac" }] },
+    { id: "2", waktu: "2026-12-16T00:00:00Z", game: "hi3", platform: "mobile", url: "u2", segeraMati: true, kode: [{ code: "GODENTROPY" }] },
+    { id: "3", waktu: "2026-12-18T00:00:00Z", game: "hi3", platform: "mobile", url: "u3", kode: [{ code: "LAMA1", endsAt: "2026-12-18T12:00:00Z" }] },
+    { id: "4", waktu: "2026-12-19T00:00:00Z", game: "hi3", platform: "mobile", url: "u4", kode: [{ code: "LAMA1", endsAt: "2026-12-25T00:00:00Z" }] },
+  ] };
+  const r = kodeDiscord(feed, { platform: "mobile", now, manual: [] });
+  assert.deepEqual(r.aktif.get("afka").map((k) => k.code), ["A7F3HZIR3Q"]);
+  assert.deepEqual(r.aktif.get("afkac").map((k) => [k.code, k.keluarga]), [["A7NP3SGEAV", ["afka", "afkac"]]]);
+  assert.deepEqual(r.lama.get("hi3").map((k) => k.code), ["GODENTROPY"], "4 hari > 2 hari → hanya konfirmasi");
+  assert.deepEqual(r.aktif.get("hi3").map((k) => k.code), ["LAMA1"]);
+  assert.deepEqual(r.mati, []);
+});
+
+test("pindah game: kode resmi Companions keluar dari AFK Arena Classic", () => {
+  const peta = petaPindahGame([{ game: "afkac", code: "A7NP3SGEAV", keluarga: ["afka", "afkac"] }, { game: "hi3", code: "X" }]);
+  assert.deepEqual([...peta], [["afka:a7np3sgeav", "afkac"]]);
+  const items = [{ game: "afka", gameName: "AFK Arena", code: "A7NP3SGEAV" }, { game: "afka", code: "7BH6PUM7YN" }];
+  assert.deepEqual(pindahkanGame(items, peta, { afkac: { name: "AFK Arena: Companions" } }), [{ game: "afkac", gameName: "AFK Arena: Companions", code: "A7NP3SGEAV" }, { game: "afka", code: "7BH6PUM7YN" }]);
+  assert.deepEqual([...pindahkanKunci(new Set(["afka:A7NP3SGEAV", "afka:LAIN"]), peta)], ["afkac:A7NP3SGEAV", "afka:LAIN"]);
+});
+
+test("pengumuman manual AFK: kode gambar dengan game & masa berlaku resmi", () => {
+  const p = pesanManual().find((x) => x.url?.endsWith("1577455586218606769"));
+  assert.deepEqual(p.kode, [
+    { code: "A7F3HZIR3Q", reward: null, endsAt: "2026-12-31T15:59:00.000Z", dariGambar: true },
+    { code: "A7NP3SGEAV", reward: null, endsAt: "2026-12-31T15:59:00.000Z", dariGambar: true, game: "afkac" },
+  ]);
+});

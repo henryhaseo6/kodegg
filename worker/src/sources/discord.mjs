@@ -81,7 +81,25 @@ export function asalPesan(m, peta) {
     platform: s?.platform ?? null,
     server: s?.server ?? m?.author?.username ?? null,
     url: ref.channel_id && ref.message_id ? `https://discord.com/channels/${ref.guild_id}/${ref.channel_id}/${ref.message_id}` : null,
+    ...(s?.mode ? { mode: s.mode } : {}),
   };
+}
+
+/**
+ * URL gambar sebuah pesan: lampiran bergambar + gambar embed (bukan thumbnail
+ * kecil). URL CDN Discord bertanda tangan dan kedaluwarsa ±24 jam — jangan
+ * disimpan; ambil ulang pesannya (ambilSatuPesan) tiap kali butuh.
+ */
+export function gambarPesan(m, maks = 4) {
+  const url = [];
+  for (const a of m?.attachments ?? []) {
+    if (/^image\//i.test(a.content_type ?? "") || /\.(png|jpe?g|webp|gif)(\?|$)/i.test(a.filename ?? a.url ?? "")) url.push(a.url);
+  }
+  for (const e of m?.embeds ?? []) {
+    if (e.image?.url) url.push(e.image.url);
+    else if (e.type === "image" && e.thumbnail?.url) url.push(e.thumbnail.url);
+  }
+  return [...new Set(url.filter(Boolean))].slice(0, maks);
 }
 
 // Satu GET ke API Discord, dengan antre ulang bila kena batas laju (429).
@@ -117,6 +135,11 @@ export async function channelFeed({ token, channel, fetchImpl = fetch }) {
     .sort((a, b) => (a.position ?? 0) - (b.position ?? 0))
     .map((x) => x.id);
   return feed.includes(channel) ? feed : [channel, ...feed];
+}
+
+/** Satu pesan channel feed (URL gambarnya segar). */
+export async function ambilSatuPesan({ token, channel, id, fetchImpl = fetch }) {
+  return apiGet(`/channels/${channel}/messages/${id}`, { token, fetchImpl });
 }
 
 /**
