@@ -162,7 +162,13 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
   // dinyatakan expired. Aturan pemilik situs: kode resmi masuk arsip kalau
   // SUMBER yang mengarsipnya. Diukur 16 Des 2026: 83 dari 135 kode deskripsi
   // yang tersembunyi tertahan oleh arsip "hilang" (mis. 1-bow-forge COSMIC).
-  for (const c of await readRobloxArchive()) if (c.expiredBy !== "hilang") (arsipPer[c.game] ??= []).push(c.code);
+  // Kode yang HILANG dari halaman sumber (arsip "hilang"): kapan hilangnya.
+  // Dipakai kode Discord di bawah, bukan kode deskripsi.
+  const hilangPer = Object.create(null);
+  for (const c of await readRobloxArchive()) {
+    if (c.expiredBy !== "hilang") (arsipPer[c.game] ??= []).push(c.code);
+    else (hilangPer[c.game] ??= new Map()).set(String(c.code).toLowerCase(), Date.parse(c.hilangSejak ?? c.expiredAt ?? "") || 0);
+  }
   for (const [g, h] of Object.entries(ai?.hasil ?? {})) {
     const teks = terkini?.game?.[g]?.teks;
     if (!teks || !raw.games?.[g]) continue;
@@ -205,6 +211,13 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       }
       const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], arsipPer[g]);
       if (jenis === "arsip") continue;
+      // Beda dengan deskripsi (yang menggambarkan keadaan SEKARANG), pengumuman
+      // Discord cuma keadaan SAAT DIUMUMKAN. Kode yang kemudian hilang dari
+      // sumber (arsip "hilang" yang lebih baru dari pengumumannya) dianggap mati
+      // — kasus Fish It 2NDBIRTHDAY: diumumkan 29 Nov, hilang dari Den 14 Des.
+      // Pengumuman ULANG sesudah kode itu hilang tetap menghidupkannya.
+      const hilangMs = jenis !== "aktif" && jenis !== "ejaan-aktif" ? hilangPer[g]?.get(k.code.toLowerCase()) : undefined;
+      if (hilangMs !== undefined && hilangMs >= (Date.parse(k.date) || 0)) continue;
       // Pengumuman >30 hari hanya mengonfirmasi kode yang sumber masih catat aktif.
       if (k.lama && jenis !== "aktif" && jenis !== "ejaan-aktif") continue;
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
