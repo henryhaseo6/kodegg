@@ -120,3 +120,16 @@ test("Pear-Pal Infinity Nikki: kotak kode ```…``` dan beberapa 'Expires' — t
   assert.deepEqual(t.kode.map((k) => k.endsAt.slice(0, 10)), ["2026-12-20", "2026-12-25"]);
   assert.deepEqual(semuaBerlaku("Valid until: Dec 20, 2026 lalu Expires: <t:1798732740:f>").map((x) => x.iso), ["2026-12-20T23:59:59.000Z", "2026-12-31T15:59:00.000Z"]);
 });
+
+test("tweet NIKKE: daftar bernomor, kode 「」, 'Until 24 Nov, 23:59' dan '~ 7/22 23:59' (UTC+9)", () => {
+  const asal = "GODDESS OF VICTORY: NIKKE #game-news";
+  const a = kodeDariPengumuman("【4th Anniversary Livestream CD-Keys】\nRedemption Code:\n1. TOTHEFRONTLINE\n2. RECLAIMTHESURFACE\n3. GODDESSMARCHON\n4. FORGETMENOT\n\n📅 Redemption Period\nUntil 24 Nov, 23:59 (UTC+9)\n\nHow to Redeem:", { asal, waktu: "2026-11-10T00:00:00Z" });
+  assert.deepEqual(a.kode.map((k) => k.code), ["TOTHEFRONTLINE", "RECLAIMTHESURFACE", "GODDESSMARCHON", "FORGETMENOT"]);
+  assert.equal(a.kode[0].endsAt, "2026-11-24T14:59:59.000Z");
+  const b = kodeDariPengumuman("Redemption Code:\n「WAVETOYOU2026」\n\nRedemption Period\n📅 ~ 7/22 23:59 (UTC+9)", { asal, waktu: "2026-06-27T10:52:00Z" });
+  assert.deepEqual(b.kode, [{ code: "WAVETOYOU2026", reward: null, endsAt: "2026-07-22T14:59:59.000Z" }]);
+  const c = kodeDariPengumuman("Redemption Code:\n1. 「COMMANDERLOVETRIAL」\n4. 「3ANDHALFWITHCOMMANDER」\n\nRedemption Period\n📅 ~ 5/13 23:59 (UTC+9)", { asal, waktu: "2026-04-30T00:00:00Z" });
+  assert.deepEqual(c.kode.map((k) => [k.code, k.endsAt]), [["COMMANDERLOVETRIAL", "2026-05-13T14:59:59.000Z"], ["3ANDHALFWITHCOMMANDER", "2026-05-13T14:59:59.000Z"]]);
+  // "~ 8/1" tanpa tahun di pengumuman Juli = 1 Agustus tahun itu
+  assert.equal(tanggalBerlaku("📅Redemption Period\n~ 8/1 23:59 (UTC+9)", "2026-07-10T00:00:00Z"), "2026-08-01T14:59:59.000Z");
+});

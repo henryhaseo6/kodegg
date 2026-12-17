@@ -16,6 +16,8 @@
 //   Infinity Nikki #newsfeed        "Redeem Code 1:" / "Redemption Code:" lalu kode, lalu
 //                                   "Reward: Diamond 126" + "Redemption Period: … – … (UTC-7)"
 //   Infinity Nikki #redeem-codes    "Expires: <t:…>" lalu kotak kode ```KODE``` per hadiah
+//   NIKKE #game-news (tweet)        "Redemption Code:" lalu "1. TOTHEFRONTLINE" / "「WAVETOYOU2026」",
+//                                   "Redemption Period" + "Until 24 Nov, 23:59 (UTC+9)" / "~ 7/22 23:59 (UTC+9)"
 // Hadiah ditulis VERBATIM dari baris yang sama (aturan proyek: data spesifik
 // tidak diparafrasa). Pengumuman "Old codes are expired" ditandai semuaLamaMati:
 // kode Discord game itu dari pengumuman sebelumnya dianggap mati.
@@ -42,7 +44,8 @@ export const tanpaFormat = (x) =>
     .replace(/(?<!\\)\*(?=\S)([^*\n]*?\S)(?<!\\)\*/g, "$1")
     .replace(/\\([*_~`])/g, "$1");
 
-const rapikan = (x) => String(x ?? "").trim().replace(/^[*_~`"'“”]+|[*_~`"'“”,;:]+$/g, "").replace(/\.$/, "");
+// Kurung pojok 「KODE」 (NIKKE) ikut dibuang.
+const rapikan = (x) => String(x ?? "").trim().replace(/^[*_~`"'“”「『【]+|[*_~`"'“”,;:」』】]+$/g, "").replace(/\.$/, "");
 function layak(k) {
   if (!new RegExp(`^${KODE}$`).test(k) || k.length < 4) return false;
   if (!/[A-Za-z]/.test(k) || /^\d+$/.test(k)) return false;
@@ -99,14 +102,20 @@ const POLA_BERLAKU = [
   { rx: new RegExp(`\\b(?:redemption\\s+period|validity(?:\\s+period)?|valid\\s+period|event\\s+period|duration)\\s*:\\s*[^\\n]*?\\s[–—~-]\\s*(?:to\\s+)?${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
   // Bulan dulu: "Valid Until: Dec. 20, 23:59 (UTC+0)".
   { rx: new RegExp(`${KATA}${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
+  // Tanggal dulu (tweet NIKKE): "Redemption Period\nUntil 24 Nov, 23:59 (UTC+9)".
+  { rx: new RegExp(`\\b(?:until|till|valid\\s+until|expires?(?:\\s+on)?|expiry)\\b[^\\S\\n]*:?[^\\S\\n]*(\\d{1,2})(?:st|nd|rd|th)?\\s+([A-Za-z]{3,9})\\.?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?${UTC}`, "gi"), bulan: (m) => [m[2], m[1], m[3], m[4], m[5], m[6]] },
+  // Bulan/tanggal angka sesudah "~" (tweet NIKKE): "Redemption Period\n📅 ~ 7/22 23:59 (UTC+9)".
+  // NIKKE global menulis bulan/tanggal (8/1 = 1 Agustus); angka pertama >12 → tanggal/bulan.
+  { rx: new RegExp(`\\b(?:redemption\\s+period|validity(?:\\s+period)?|valid(?:\\s+period)?|event\\s+period|period)\\b[^\\n~]{0,20}\\n?[^\\n~]{0,8}~\\s*(\\d{1,2})\\/(\\d{1,2})(?:\\/(\\d{4}))?(?:,?\\s*(\\d{1,2}):(\\d{2}))?${UTC}`, "giu"),
+    bulan: (m) => (Number(m[1]) > 12 ? [m[2], m[1], m[3], m[4], m[5], m[6]] : [m[1], m[2], m[3], m[4], m[5], m[6]]) },
   // Jam dulu (tweet HoYoverse): "Valid until: 23:59, DEC 23 (UTC+8)", "00:00, JAN 7, 2027 (UTC+8)".
   { rx: new RegExp(`${KATA}(\\d{1,2}):(\\d{2}),?\\s*([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?${UTC}`, "gi"), bulan: (m) => [m[3], m[4], m[5], m[1], m[2], m[6]] },
 ];
 
 /** [bulan, tgl, tahun, jam, menit, utc] → ISO (null bila bulan tak dikenal). */
 function isoBulan([bulan, tgl, tahun, j, mn, zona], waktuPesan) {
-  const b = BULAN[bulan.slice(0, 4).toLowerCase()] ?? BULAN[bulan.slice(0, 3).toLowerCase()];
-  if (b === undefined) return null;
+  const b = /^\d{1,2}$/.test(bulan) ? Number(bulan) - 1 : BULAN[bulan.slice(0, 4).toLowerCase()] ?? BULAN[bulan.slice(0, 3).toLowerCase()];
+  if (b === undefined || b < 0 || b > 11 || Number(tgl) < 1 || Number(tgl) > 31) return null;
   const pesan = Date.parse(waktuPesan ?? "") || Date.now();
   const jam = j != null ? Number(j) : 23, menit = mn != null ? Number(mn) : 59;
   const utc = zona != null ? Number(zona) : 0;
@@ -178,7 +187,8 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       if (/\bcodes?\b[^:]*:[*_\s]*$/i.test(l)) {
         let j = i + 1;
         while (j < baris.length) {
-          const x = rapikan(baris[j].trim().replace(/^[•\-*·▸►\s]+/, ""));
+          // "• KODE", "1. 「KODE」" (NIKKE: "Redemption Code:" lalu daftar bernomor)
+          const x = rapikan(baris[j].trim().replace(/^[•\-*·▸►\s]+/, "").replace(/^\d{1,2}[.)]\s*/, ""));
           if (!x) { j++; continue; }
           if (!new RegExp(`^${KODE}$`).test(x) || !jelasKode(x)) break;
           const hadiah = tanpaFormat(baris[j + 1] ?? "").trim().match(/^rewards?\s*[:：]\s*(.+)$/i);
