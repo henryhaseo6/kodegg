@@ -289,9 +289,14 @@ const hhmm = stamp
     letter-spacing: 0.04em;
     cursor: pointer;
   }
-  .kg-pasang:hover {
+  /* Dua kelas (.kg-ib.kg-pasang) supaya tak tertimpa `.kg-ib:hover` di bawah —
+     dulu warna ikonnya ikut jadi lime di atas latar lime, ikonnya hilang saat
+     disorot (17 Des 2026). */
+  .kg-ib.kg-pasang:hover,
+  .kg-ib.kg-pasang:focus-visible {
     background: var(--acc);
     color: var(--ink);
+    border-color: var(--acc);
   }
   @media (max-width: 1240px) {
     .kg-pasang-lb {
