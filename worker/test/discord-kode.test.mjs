@@ -372,3 +372,18 @@ test("kode PERMANEN tak ikut masa berlaku kode lain di pengumuman yang sama (AoT
   // Baris yang menyebut tanggalnya sendiri tetap memakai tanggal itu.
   assert.deepEqual(k("New codes:\n`AURA5` for 1 Permanent Aura (Expires in 3D)", "2026-12-01T00:00:00Z"), [["AURA5", "1 Permanent Aura", "2026-12-04T00:00:00.000Z", false]]);
 });
+
+test("Practical Basketball: mention channel di belakang kode, daftar hadiah berpoin, '(Valid until 11/4/26)', hadiah dalam kurung", () => {
+  const k = (t, waktu = "2026-11-03T02:35:01Z") => kodeDariPengumuman(t, { asal: "Practical's Games #announcements", waktu }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  assert.deepEqual(k("Code: **100KCCUPLS** <#1060071831622668358>"), [["100KCCUPLS", null, null]]);
+  assert.deepEqual(k("Code: **100KLIKES**\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Reputation\n- Basketballs Banner\n\nCode: **500KMEMBERS**\n- 5,000 Coins\n- Scheme Banner"),
+    [["100KLIKES", "5,000 Coins, 25 Tickets, 5 Games of 2x Reputation, Basketballs Banner", null], ["500KMEMBERS", "5,000 Coins, Scheme Banner", null]]);
+  assert.deepEqual(k("- Added code \"SORRYFORBUGS\" for **10,000 Coins** (Applied in new servers) (Valid until 11/4/26)\n- Leaving a Rec game will now result in a **Rec Ban**", "2026-11-01T14:04:08Z"),
+    [["SORRYFORBUGS", "10,000 Coins", "2026-11-04T23:59:59.000Z"]]);
+  assert.deepEqual(k("- Added **region priority** to all matchmaking modes\n- Added code **100M** (10K Coins, 50 Tickets, 3 2x Coin Tokens, and a free banner)\n\n- Fixed travel bug"),
+    [["100M", "10K Coins, 50 Tickets, 3 2x Coin Tokens, and a free banner", null]]);
+  assert.deepEqual(k("Code: **QUICKUPDATE** - 15,000 Coins"), [["QUICKUPDATE", "15,000 Coins", null]]);
+  // Daftar berpoin di bawah kode yang menyebut kode lain bukan hadiah; kurung masa berlaku bukan hadiah.
+  assert.deepEqual(k("Code: **ALPHA1**\n- Code: **BETA2**"), [["ALPHA1", null, null], ["BETA2", null, null]]);
+  assert.deepEqual(k("Use code **XMAS26** (expires in 3 days)", "2026-12-01T00:00:00Z"), [["XMAS26", null, "2026-12-04T00:00:00.000Z"]]);
+});

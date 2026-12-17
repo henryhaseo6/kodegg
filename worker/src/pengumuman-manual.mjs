@@ -350,6 +350,14 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-04-30T22:06:55Z", id: "1499532533564444864",
       teks: "Restarting servers for 2 new codes, x2 family starts in a few hours\n\n`VISITS800M` for 300 Spins + 1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H] + 10 Emperor Keys (Expires in 5 days)\n`TERRA70K` for 50 Spins (permanent code, will never expire!) subscribe to @Terra btw\n\n@here" },
   ].map(({ id, ...e }) => ({ game: "attack-on-titan-revolution", platform: "roblox", server: "Attack on Titan Revolution [AoTR] #announcements", url: `https://discord.com/channels/1035306790222561414/1156739228235993088/${id}`, ...e })),
+  // Practical Basketball (Roblox) — Practical's Games #announcements, sebelum Follow
+  // tersambung (17 Des 2026). Dari 13 kode di screenshot (#announcements + #updates,
+  // 31 Okt–6 Des) hanya dua ini yang masih dicatat aktif sumber; sisanya sudah di arsip.
+  ...[
+    { waktu: "2026-12-06T04:03:23Z", id: "1578985183086903380", teks: "@everyone\n\nCode: **QUICKUPDATE** - 15,000 Coins" },
+    { waktu: "2026-11-03T02:35:01Z", id: "1567004144055881902",
+      teks: "@everyone\n\n# Thank You for 100K Likes & 500K Group Members!\nWe've officially reached 100,000 Likes and 500,000 Group Members! To celebrate these milestones, we're releasing two new codes as a thank you for your continued support!\n\nCode: **100KLIKES**\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Reputation\n- Basketballs Banner\n\nCode: **500KMEMBERS**\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Badge EXP\n- Scheme Banner\n\nWe appreciate everyone's continued support of Practical Basketball. Thank you for helping us reach these milestones, and we look forward to bringing you more updates and content!\n\n**IMPORTANT:** To redeem these codes, make sure you've joined our Roblox group, liked the game, and entered a new server (or your Private Gym)" },
+  ].map(({ id, ...e }) => ({ game: "practical-basketball", platform: "roblox", server: "Practical's Games #announcements", url: `https://discord.com/channels/1060059704925098054/1060071649870884885/${id}`, ...e })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */

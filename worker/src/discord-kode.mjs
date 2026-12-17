@@ -119,6 +119,13 @@ const POLA_BERLAKU = [
       const jam = m[4] != null ? Number(m[4]) : 23, menit = m[5] != null ? Number(m[5]) : 59;
       return new Date(Date.UTC(y, mo, d, jam - selisihZona(m[6], y, mo, d), menit, menit === 59 ? 59 : 0)).toISOString();
     } },
+  // Tanggal angka gaya AS bulan/tanggal/tahun (Practical Basketball: "(Valid until 11/4/26)"
+  // = 4 Nov 2026, akhir hari). Angka pertama >12 → tanggal/bulan.
+  { rx: new RegExp(`${KATA}(\\d{1,2})/(\\d{1,2})/(\\d{4}|\\d{2})\\b(?!/)${UTC}`, "gi"),
+    bulan: (m) => {
+      const y = m[3].length === 2 ? `20${m[3]}` : m[3];
+      return Number(m[1]) > 12 ? [m[2], m[1], y, null, null, m[4]] : [m[1], m[2], y, null, null, m[4]];
+    } },
   // Rentang (tweet Infinity Nikki): "Redemption Period: December 5, 2026, 09:00 –
   // December 31, 2026, 08:59 (UTC-7)", "Validity: November 20, 2026, 21:00 – …".
   // Akhir rentang = masa berlaku.
@@ -245,7 +252,9 @@ export const hadiahSamar = (r) => r != null && !/\d/.test(r) && /^(?:some|even\s
 function potongHadiah(h) {
   // Kata pemanis di depan ("for a whooping 10,000 gems", "for a pathetic 30 points")
   // dan keterangan dalam kurung tanpa angka di belakang ("( This is for the milestone … )").
-  let s = String(h ?? "").replace(/^\s*(?:a\s+)?(?:who+pp?ing|massive|huge|pathetic|juicy|nice|sweet)\s+(?=\S*\d)/i, "").replace(/\s*\((?![^)]*\d)[^)]*\)?\s*$/, "");
+  // Keterangan berlaku/penerapan dalam kurung ("(Applied in new servers) (Valid until 11/4/26)",
+  // Practical Basketball) bukan hadiah — tanggalnya dibaca tanggalBerlaku.
+  let s = String(h ?? "").replace(/\s*\(\s*(?:valid|expires?|applied|available|only|ends?|until)\b[^)]*\)/gi, "").replace(/^\s*(?:a\s+)?(?:who+pp?ing|massive|huge|pathetic|juicy|nice|sweet)\s+(?=\S*\d)/i, "").replace(/\s*\((?![^)]*\d)[^)]*\)?\s*$/, "");
   s = s.replace(/\s+(?:btw|as\s+(?:an?\s+)?(?:apology|thank(?:s|\s*you))|in\s+return|for\s+(?:your|the|our)\s+(?:troubles?|patience|support|wait|inconvenience)|(?:subscribe|sub)\s+to)\b[\s\S]*$/i, "");
   s = s.replace(/[.!?]+(?=\s+\p{L}{2,})[\s\S]*$/u, "");
   s = s.replace(/\s+[-–—]\s+(?=\p{Ll})[\s\S]*$/u, ""); // "50k - congrats to FreshRambo"
@@ -272,6 +281,19 @@ function daftarHadiah(baris, i) {
     butir.push(rapikan(tanpaFormat(m[1])));
   }
   return butir.length && butir.some((b) => /\d/.test(b)) ? butir.join(", ") : null;
+}
+
+/**
+ * Daftar berpoin TEPAT di bawah baris kode (Practical Basketball: "Code: **100KLIKES**" lalu
+ * "- 5,000 Coins", "- 25 Tickets", …) — paling jauh satu baris kosong di antaranya; bukan
+ * daftar yang menyebut kode lain.
+ */
+function butirLangsung(baris, i) {
+  let j = i + 1;
+  if (j < baris.length && !baris[j].trim()) j++;
+  if (!/^\s*(?:[•\-*·▸►]|\d{1,2}[.)])\s+\S/.test(baris[j] ?? "")) return null;
+  const h = daftarHadiah(baris, j - 1);
+  return h && !/\bcodes?\b/i.test(h) ? h : null;
 }
 
 export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
@@ -346,7 +368,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       // Juga sesudah kalimat pembuka di baris yang sama ("Fixed hill spots in Culling
       // Games map. New Code: **NoHillsBugFixed** (only in new servers)").
       const la = l.replace(/^(?:\s*(?:<@[!&]?\d+>|@everyone|@here))+\s*/, "").replace(/^[^\n]*?[.!?]\s+(?=(?:new\s+|gift\s+|redeem\s+)?codes?\s*[:：])/i, "");
-      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*|free\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`"“'‘\\s]*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+)|\\s+for\\s+(.+)|\\s*\\([^)]*\\))?(?:\\s*(?:<@[!&]?\\d+>|@[\\p{L}\\p{N}][^\\n]*|<a?:\\w+:\\d+>|[\\p{Extended_Pictographic}\\uFE0F\\u200D]))*\\s*$`, "iu"));
+      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*|free\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`"“'‘\\s]*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+)|\\s+for\\s+(.+)|\\s*\\([^)]*\\))?(?:\\s*(?:<@[!&]?\\d+>|<#\\d+>|@[\\p{L}\\p{N}][^\\n]*|<a?:\\w+:\\d+>|[\\p{Extended_Pictographic}\\uFE0F\\u200D]))*\\s*$`, "iu"));
       if (a) {
         // "Reward: …" atau "Redeem it for **1 Ghost Key** and **250 candy**. Go flip…" (Huss Valley).
         const lanjut = /^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "")
@@ -356,7 +378,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
           ? atas.replace(/^[^\p{L}\p{N}]*(?:day\s*\d+\s*[:：]\s*)?/iu, "") : null;
         // "CODE: **SPOILER** FOR SECRET DEV PLANE", "CODE: RAMBO for 50k - congrats to …" (Driving Empire).
         const untukA = a[3] ? potongHadiah(a[3]).replace(/^(?:the|an?)\s+/i, "").replace(/[!.:\s*_]+$/, "").replace(/[^\p{L}\p{N})$]+$/gu, "") : null;
-        tambah(a[1], a[2] ?? (untukA || null) ?? (lanjut ? potongHadiah(lanjut).replace(/[!.:\s*_]+$/, "") : null) ?? dariAtas);
+        tambah(a[1], a[2] ?? (untukA || null) ?? (lanjut ? potongHadiah(lanjut).replace(/[!.:\s*_]+$/, "") : null) ?? dariAtas ?? butirLangsung(baris, i));
         continue;
       }
       // f) baris judul yang menyebut kode dan diakhiri ":" ("The redemption codes
@@ -454,8 +476,15 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //     https://…" — hadiahnya daftar berpoin di bawahnya bila ada.
       {
         // Emoji sesudah kode boleh ("Use Code: **NEWACPEAKTHANKYOU**🦅", ACX).
-        const e3 = l.match(new RegExp(`\\b(?:redeem|use|enter)\\s+(?:the\\s+)?(?:(?:promo|coupon|gift|redemption)\\s*)?codes?\\s*[:：]?\\s+[*_\`"“]*(${KODE})[*_\`"”]*(?=(?:\\s|<a?:\\w+:\\d+>|\\p{Extended_Pictographic}|\\uFE0F|\\u200D)*(?:<@|$|[.!,;]|at\\b))`, "iu"));
+        const e3 = l.match(new RegExp(`\\b(?:redeem|use|enter)\\s+(?:the\\s+)?(?:(?:promo|coupon|gift|redemption)\\s*)?codes?\\s*[:：]?\\s+[*_\`"“]*(${KODE})[*_\`"”]*(?=(?:\\s|<a?:\\w+:\\d+>|\\p{Extended_Pictographic}|\\uFE0F|\\u200D)*(?:<@|$|[.!,;]|at\\b|\\(\\s*(?:valid|expires?|available|only|ends?|until)\\b))`, "iu"));
         if (e3 && jelasKode(rapikan(e3[1]))) { tambah(e3[1], daftarHadiah(baris, i)); continue; }
+      }
+      // a3) hadiah DALAM KURUNG tepat sesudah kode (Practical Basketball #updates: "Added code
+      //     **100M** (10K Coins, 50 Tickets, 3 2x Coin Tokens, and a free banner)"). Kurung
+      //     keterangan berlaku ("(Valid until …)", "(expires in 3 days)") bukan hadiah.
+      {
+        const kh = tanpaFormat(l).match(new RegExp(`\\b(?:added|new|use|redeem)\\s+(?:the\\s+)?codes?\\s*[:：]?\\s*["“]?(${KODE})["”]?\\s*\\(((?!\\s*(?:valid|expires?|applied|available|only|ends?|until)\\b)[^)]*\\d[^)]*)\\)`, "i"));
+        if (kh && jelasKode(rapikan(kh[1]))) { tambah(kh[1], rapikan(kh[2])); continue; }
       }
       // a2) "CODE GOBBLEGOBBLE FOR 10 TUNING KITS", "New code UWU for 75k!", "REMEMBER
       //     **CODE** **USA250** for the ROCKET CAR!" (Driving Empire) — tanpa titik dua:
