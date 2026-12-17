@@ -133,3 +133,9 @@ test("tweet NIKKE: daftar bernomor, kode 「」, 'Until 24 Nov, 23:59' dan '~ 7/
   // "~ 8/1" tanpa tahun di pengumuman Juli = 1 Agustus tahun itu
   assert.equal(tanggalBerlaku("📅Redemption Period\n~ 8/1 23:59 (UTC+9)", "2026-07-10T00:00:00Z"), "2026-08-01T14:59:59.000Z");
 });
+
+test("Sword x Staff: 'Gift Code:  GERALD' + 'Valid Period: Until December 22, 00:00 (UTC-5)'", () => {
+  const r = kodeDariPengumuman("We have prepared a special gift code for all players!\n\nGift Code:  GERALD\nValid Period: Until December 22, 00:00 (UTC-5)\n iOS users redeem codes click here", { asal: "Sword x Staff #gift-code", waktu: "2026-12-15T11:55:00Z" });
+  assert.deepEqual(r.kode, [{ code: "GERALD", reward: null, endsAt: "2026-12-22T05:00:00.000Z" }]);
+  assert.equal(tanggalBerlaku("Redeem until supplies last", "2026-12-08T00:00:00Z"), null);
+});

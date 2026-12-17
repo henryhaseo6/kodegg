@@ -77,7 +77,9 @@ function selisihZona(zona, y, m, d) {
 }
 
 const UTC = "\\s*(?:\\(?\\s*UTC\\s*([+-]\\d{1,2})?\\s*\\)?)?";
-const KATA = "\\b(?:valid\\s+(?:until|till|thru|through)|expires?(?:\\s+on)?|expiry|ends?)\\b[^A-Za-z0-9]*";
+// "until" sendiri ikut: Sword x Staff "Valid Period: Until December 22, 00:00 (UTC-5)".
+// Aman — pola di bawah mensyaratkan nama bulan/tanggal tepat sesudahnya.
+const KATA = "\\b(?:valid\\s+(?:until|till|thru|through)|expires?(?:\\s+on)?|expiry|ends?|until)\\b[^A-Za-z0-9]*";
 // [bulan, tgl, tahun, jam, menit] — "Dec. 20, 23:59", "December 31, 2026, 08:59", "Jan 5 at 10:00"
 const TGL = "([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?";
 // Pola pernyataan masa berlaku, URUT PRIORITAS (dipakai tanggalBerlaku).

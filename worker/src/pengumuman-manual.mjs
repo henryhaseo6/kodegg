@@ -77,6 +77,22 @@ export const PENGUMUMAN_MANUAL = [
     teks: "twinkling encounter with Erika! You can redeem the coupon once per account until <t:1791558000:F> (your local time).\nOfficial News: https://forum.nexon.com/bluearchive-en/board_view?board=3028&thread=3537353\nHow do I use a coupon code? >> https://forum.nexon.com/bluearchive-en/board_view?board=3221&thread=2121095 (Android & Steam PC Sensei can use in-game app to redeem. For iOS (even Android & Steam PC) Sensei, must use the website linked as instructed)",
     kode: [{ code: "KIRAKIRAERIKA", reward: "Pyroxene ×300" }],
   },
+  // Sword x Staff — #gift-code (screenshot pemilik situs 17 Des 2026). Kode
+  // mingguan; sumber utamanya (redeem-code-tracker) beku sejak 19 Nov, jadi
+  // GERALD (aktif s.d. 22 Des) dan FREYA tak pernah masuk data. SXSTENSURA
+  // (kolaborasi Tensura, 1 Des) SENGAJA tak ditulis: tanpa masa berlaku dan
+  // sudah 16 hari — sebagai entri baru ia akan dikirim sebagai notifikasi
+  // "kode baru" padahal mungkin sudah mati.
+  {
+    game: "sxs", platform: "mobile", waktu: "2026-12-15T11:55:27Z", server: "Sword x Staff #🎁 | gift-code",
+    url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1582365471863345272",
+    teks: "Gift Code Rewards\nDear Adventurers,\n\nWe have prepared a special gift code for all players! Claim your rewards before the expiration time.\n\nGift Code:  GERALD\nValid Period: Until December 22, 00:00 (UTC-5)\n iOS users redeem codes click here",
+  },
+  {
+    game: "sxs", platform: "mobile", waktu: "2026-12-08T11:46:44Z", server: "Sword x Staff #🎁 | gift-code",
+    url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1579826563283816481",
+    teks: "Gift Code Rewards\nDear Adventurers,\n\nWe have prepared a special gift code for all players! Claim your rewards before the expiration time.\n\nGift Code:  FREYA\nValid Period: Until December 15, 00:00 (UTC-5)\n iOS users redeem codes click here",
+  },
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
