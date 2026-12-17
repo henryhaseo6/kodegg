@@ -11,6 +11,8 @@
 //   Honkai: Star Rail #twitter-feed kartu tweet: "The redemption codes for this special program are:"
 //                                   lalu satu kode per baris, + "will expire on September 21 at 23:59 (UTC+8)"
 //   HoYoverse                       tautan halaman tukar resmi "…/gift?code=XXXX"
+//   Wuthering Waves #twitter-feed   "redemption codes for …: [NEWFEDERATION], [MECHREADY],
+//                                   valid until 2026-12-13 08:00 (PT)"
 // Hadiah ditulis VERBATIM dari baris yang sama (aturan proyek: data spesifik
 // tidak diparafrasa). Pengumuman "Old codes are expired" ditandai semuaLamaMati:
 // kode Discord game itu dari pengumuman sebelumnya dianggap mati.
@@ -38,6 +40,24 @@ function layak(k) {
 const jelasKode = (k) => /\d/.test(k) || (k.length >= 5 && k === k.toUpperCase()) || /!$/.test(k) || /[a-z][A-Z]/.test(k);
 
 /** "Valid Until: Dec. 20, 23:59 (UTC+0)" / "Expires December 20, 2026" → ISO (akhir menit). */
+// Selisih jam zona waktu yang dipakai developer. PT = Pacific Time (tweet
+// Wuthering Waves "valid until 2026-12-13 08:00 (PT)"): PDT UTC−7 dari Minggu
+// ke-2 Maret sampai Minggu ke-1 November, selebihnya PST UTC−8.
+function selisihZona(zona, y, m, d) {
+  const z = String(zona ?? "").toUpperCase().replace(/\s+/g, "");
+  if (!z) return 0;
+  const n = z.match(/^(?:UTC|GMT)([+-]\d{1,2})$/);
+  if (n) return Number(n[1]);
+  if (z === "PST") return -8;
+  if (z === "PDT") return -7;
+  if (z === "PT") {
+    const minggu = (bulan, ke) => 1 + ((7 - new Date(Date.UTC(y, bulan, 1)).getUTCDay()) % 7) + 7 * (ke - 1);
+    const t = Date.UTC(y, m, d);
+    return t >= Date.UTC(y, 2, minggu(2, 2)) && t < Date.UTC(y, 10, minggu(10, 1)) ? -7 : -8;
+  }
+  return 0;
+}
+
 export function tanggalBerlaku(teks, waktuPesan) {
   // Stempel waktu Discord <t:UNIX:f> (tampil sesuai zona pembaca): AFK Arena
   // "Valid: <t:mulai:f> - <t:akhir:f>" dan "Valid Until\n<t:akhir:f>". Yang
@@ -46,6 +66,13 @@ export function tanggalBerlaku(teks, waktuPesan) {
   if (t) return new Date(Number([...t[1].matchAll(/<t:(\d+)/g)].at(-1)[1]) * 1000).toISOString();
   const KATA = "\\b(?:valid\\s+(?:until|till|thru|through)|expires?(?:\\s+on)?|expiry|ends?)\\b[^A-Za-z0-9]*";
   const UTC = "\\s*(?:\\(?\\s*UTC\\s*([+-]\\d{1,2})?\\s*\\)?)?";
+  // Tanggal angka: "valid until 2026-12-13 08:00 (PT)" (tweet Wuthering Waves).
+  const iso = String(teks).match(new RegExp(`${KATA}(\\d{4})-(\\d{1,2})-(\\d{1,2})(?:[ T,]+(\\d{1,2}):(\\d{2}))?\\s*\\(?\\s*((?:UTC|GMT)\\s*[+-]\\d{1,2}|PST|PDT|PT)?\\b`, "i"));
+  if (iso) {
+    const [y, mo, d] = [Number(iso[1]), Number(iso[2]) - 1, Number(iso[3])];
+    const jam = iso[4] != null ? Number(iso[4]) : 23, menit = iso[5] != null ? Number(iso[5]) : 59;
+    return new Date(Date.UTC(y, mo, d, jam - selisihZona(iso[6], y, mo, d), menit, menit === 59 ? 59 : 0)).toISOString();
+  }
   // Bulan dulu: "Valid Until: Dec. 20, 23:59 (UTC+0)". [bulan, tgl, tahun, jam, menit, utc]
   let m = String(teks).match(new RegExp(`${KATA}([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?${UTC}`, "i"));
   if (!m) {
@@ -106,6 +133,13 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
           j++;
         }
         if (j > i + 1) { i = j - 1; continue; }
+      }
+      // g) kode dalam kurung siku di kalimat yang menyebut kode (tweet Wuthering
+      //    Waves: "redemption codes for …: [NEWFEDERATION], [CHAPTEROFTHEYEAR],
+      //    and [MECHREADY], valid until …"). Bukan tautan markdown [teks](url).
+      if (/\bcodes?\b/i.test(l)) {
+        const kurung = [...l.matchAll(new RegExp(`\\[(${KODE})\\](?!\\()`, "g"))].map((x) => x[1]).filter((x) => jelasKode(rapikan(x)));
+        if (kurung.length) { for (const x of kurung) tambah(x); continue; }
       }
       // e) kalimat "Redeem KODE to claim your HADIAH!" / "Use code KODE for HADIAH" /
       //    "USE CODE: KODE for HADIAH!".
