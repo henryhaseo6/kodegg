@@ -39,7 +39,12 @@ let when;
 // tanggal persisnya tak diketahui.
 // Kode yang juga dicatat sumber lain (`terkonfirmasi`) memakai tanggal sumber.
 // Kode yang cuma diumumkan di Discord resmi: tanggal pengumumannya.
-if (card.dariDiscord && !card.dariDeskripsi && !card.terkonfirmasi && card.deskripsiSejak)
+// Kode deskripsi yang JUGA diumumkan di Discord: tanggal yang lebih awal dari keduanya.
+const dcMs = Date.parse(card.discordSejak ?? "") || 0;
+const deskMs = card.dariDeskripsi ? Date.parse(card.deskripsiSejak ?? "") || 0 : 0;
+if (card.dariDiscord && !card.terkonfirmasi && dcMs && (!deskMs || dcMs <= deskMs))
+  when = { label: id ? "Diumumkan" : "Announced", value: fmtDate(card.discordSejak) };
+else if (card.dariDiscord && !card.dariDeskripsi && !card.terkonfirmasi && card.deskripsiSejak)
   when = { label: id ? "Diumumkan" : "Announced", value: fmtDate(card.deskripsiSejak) };
 else if (card.dariDeskripsi && !card.terkonfirmasi && card.deskripsiSejak)
   when = { label: card.deskripsiSebelum ? (id ? "Tertulis sebelum" : "Listed before") : id ? "Tertulis sejak" : "Listed since", value: fmtDate(card.deskripsiSejak) };

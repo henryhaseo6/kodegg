@@ -6,6 +6,9 @@
 //   - kode yang juga dicatat sumber lain → badge DESKRIPSI RESMI + status sumber
 //     (AKTIF/VERIFIED/CEK DULU), "via deskripsi resmi · Roblox Den · …";
 //   - kode yang hanya ada di deskripsi → badge DESKRIPSI RESMI saja.
+// Urutan: tanggal keluar, terbaru di atas — kode deskripsi dan Discord dicampur;
+// kode yang sama di keduanya = satu kartu, badge DISCORD RESMI + DESKRIPSI RESMI
+// (lib/roblox.mjs → urutResmi, 17 Des 2026).
 // Kode yang dihapus pengembang dari deskripsi turun ke "Dari sumber kode lain";
 // yang diarsip sumber masuk arsip seperti biasa. Kosong → tak dirender.
 import CodeRow from "./CodeRow.astro";
@@ -31,7 +34,7 @@ const judul = adaDiscord
 const catatan = adaDiscord && adaDesk
   ? id ? "Dari deskripsi resmi game dan Discord resmi developer." : "From the official game description and the developer's Discord."
   : adaDiscord
-    ? id ? "Diumumkan developer di Discord resmi, 30 hari terakhir." : "Announced by the developer on their official Discord, last 30 days."
+    ? id ? "Diumumkan developer di Discord resmi." : "Announced by the developer on their official Discord."
     : id ? "Ditulis developer di deskripsi resmi game." : "Listed by the developer in the official game description.";
 // Label sumber tanpa tulisan "SUMBER:" (17 Des 2026, biar ringkas): logo Discord
 // / "DESKRIPSI ROBLOX" saja. Kata "Sumber" tetap ada untuk pembaca layar (.kd-sr)

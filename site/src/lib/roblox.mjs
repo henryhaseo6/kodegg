@@ -265,7 +265,8 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
   }
   const dc = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
   // Pengumuman TERBARU dulu (ACX 17 Des: DELAYSADERSCHRISTMAS sempat di urutan 3,
-  // di belakang kode 15 & 16 Des). Kode deskripsi tetap di depan, urut deskripsi.
+  // di belakang kode 15 & 16 Des). Urutan akhir kelompok resmi (deskripsi + Discord
+  // dicampur) = tanggal keluar, terbaru dulu: urutResmi di loadRobloxGame.
   const terbaru = (a, b) => (Date.parse(b[1].date) || 0) - (Date.parse(a[1].date) || 0);
   const lamaDc = [...dc.lama].flatMap(([g, d]) => d.map((k) => [g, { ...k, lama: true }])).sort(terbaru);
   const baruDc = [...dc.aktif].flatMap(([g, d]) => d.map((k) => [g, k])).sort(terbaru);
@@ -275,7 +276,7 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
     {
       const sama = (per[g] ?? []).find((x) => x.code.toLowerCase() === k.code.toLowerCase());
       if (sama) {
-        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null });
+        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null, sejakDiscord: sama.sejakDiscord ?? k.date });
         continue;
       }
       const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], arsipPer[g]);
@@ -381,6 +382,24 @@ export function robloxIndexable({ activeCount, hilang, lastDeathMs, players }, n
 // worker/make-videos.mjs — kalau tidak, urutan kartu di situs berbeda dari urutan
 // kartu di video, dan pembaca yang menonton lalu membuka halaman game melihat dua
 // daftar "terbaru" yang bertentangan. Alasan sinyalnya dipercaya ada di sana.
+/**
+ * Tanggal KELUAR kode resmi (ms) = kemunculan paling awal yang diketahui: pengumuman
+ * Discord resmi, pertama tertulis di deskripsi game, atau tanggal sumber (RoCodes/Den)
+ * bila kode itu juga mereka catat. 0 = tak diketahui.
+ */
+export function tanggalResmiMs(c) {
+  const t = [c.dariDeskripsi ? Date.parse(c.deskripsiSejak ?? "") : NaN, Date.parse(c.discordSejak ?? ""), c.terkonfirmasi ? c.rankMs : NaN];
+  const ada = t.filter((x) => Number.isFinite(x) && x > 0);
+  return ada.length ? Math.min(...ada) : 0;
+}
+/**
+ * Kelompok "Kode resmi" diurut murni tanggal keluar, TERBARU di atas — kode
+ * deskripsi dan kode Discord dicampur (permintaan pemilik situs 17 Des 2026: kode
+ * deskripsi baru sejam sesudah kode Discord tampil di atasnya). Kode yang sama di
+ * deskripsi DAN Discord = satu kartu berlabel keduanya, tanggalnya yang paling awal.
+ */
+export const urutResmi = (daftar) => daftar.sort((a, b) => tanggalResmiMs(b) - tanggalResmiMs(a));
+
 const bySort = (a, b) =>
   b.rankMs - a.rankMs || (b.srcNew === true ? 1 : 0) - (a.srcNew === true ? 1 : 0) || b.firstSeenMs - a.firstSeenMs;
 
@@ -645,6 +664,8 @@ export async function loadRobloxGame(slug) {
       cekKuota: !!k.cekKuota,
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,
+      // Tanggal pengumuman Discord resmi (juga untuk kode deskripsi yang diumumkan di Discord).
+      discordSejak: k.dari === "discord" ? k.sejak : k.sejakDiscord ?? null,
       urlDeskripsi,
       search: `${g.name ?? ""} ${k.code} ${a?.reward ?? k.reward ?? ""}`.toLowerCase(),
     };
@@ -678,6 +699,7 @@ export async function loadRobloxGame(slug) {
       resmi.push({ ...dasar, game: id, code: k.code, reward: k.rewardResmi || k.reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
     }
   }
+  urutResmi(resmi);
   const lain = active.filter((c) => !terpakai.has(c.code));
   // Kode yang tampil di kelompok resmi tak ikut tampil sebagai "kedaluwarsa"
   // di arsip yang sama. Hanya arsip "hilang" yang bisa bertabrakan begini
