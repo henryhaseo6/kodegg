@@ -119,7 +119,11 @@ export const SERVER_RESMI = [
   { guildId: "685074259910852633", game: "gtales", platform: "mobile", server: "Guardian Tales Official", invite: "https://discord.gg/guardiantales" },
   { guildId: "836849831413547019", game: "tot", platform: "mobile", server: "Tears of Themis Official Server", invite: "https://discord.gg/tearsofthemis" },
   { guildId: "742609990094684170", game: "icre", platform: "mobile", server: "Illusion Connect Official", invite: "https://discord.gg/illusionconnect" },
-  { guildId: "1306678804848185344", game: "diablo", platform: "mobile", server: "Diablo Immortal", invite: "https://discord.gg/diabloimmortal" },
+  // KOMUNITAS, bukan resmi (17 Des 2026): situs resmi Diablo Immortal tak menautkan
+  // Discord mana pun, berita Blizzard hanya menyebut Forums/Facebook/Instagram, dan
+  // server ini tak bercentang verified. Pemilik situs memutuskan: tetap dibaca,
+  // tapi sebagai sumber biasa "Discord komunitas" — tanpa label/badge resmi.
+  { guildId: "1306678804848185344", game: "diablo", platform: "mobile", server: "Diablo Immortal", invite: "https://discord.gg/diabloimmortal", komunitas: true },
 ];
 
 /** guildId → entri server resmi. */

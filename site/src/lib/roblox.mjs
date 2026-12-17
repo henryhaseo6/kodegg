@@ -202,7 +202,8 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
   const lamaDc = [...dc.lama].flatMap(([g, d]) => d.map((k) => [g, { ...k, lama: true }]));
   const baruDc = [...dc.aktif].flatMap(([g, d]) => d.map((k) => [g, k]));
   for (const [g, k] of [...baruDc, ...lamaDc]) {
-    if (!raw.games?.[g]) continue;
+    // Server "komunitas" (tak terbukti resmi) tak masuk kelompok kode resmi.
+    if (!raw.games?.[g] || k.komunitas) continue;
     {
       const sama = (per[g] ?? []).find((x) => x.code.toLowerCase() === k.code.toLowerCase());
       if (sama) {

@@ -133,6 +133,8 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     // Pengumuman berbahasa Jepang/Korea di server multi-wilayah (7DS: Global/JP/KR)
     // → kodenya "Hanya server JP/KR" kecuali diumumkan juga untuk global.
     ...(wilayah ? { wilayah } : {}),
+    // Server yang tak terbukti resmi: kodenya bersumber "Discord komunitas".
+    ...(asal?.komunitas ? { komunitas: true } : {}),
     ...(gambar ? { gambar, kanal: m.channel_id ?? null } : {}),
     kandidat: kandidatKode(teks).map((kode) => ({ kode, status: kenal?.get(kode.toLowerCase()) ?? "baru" })),
     cuplikan: teks.replace(/\s+/g, " ").trim().slice(0, 280),

@@ -18,6 +18,10 @@ import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame } from "../discord-sumber.mjs";
 
 export const SUMBER = "Discord resmi";
+// Server Discord yang TAK terbukti resmi (discord-sumber.mjs `komunitas`): sumber
+// biasa, setara situs kode lain — tanpa perlakuan "resmi" (badge, mutu hadiah).
+export const SUMBER_KOMUNITAS = "Discord komunitas";
+const namaSumber = (k) => (k?.komunitas ? SUMBER_KOMUNITAS : SUMBER);
 export const UMUR_MAKS_HARI = 30;
 // Pengumuman "this code expires soon" (HI3 Hyperion Lounge: GODENTROPY mati
 // ±1 hari): aktif sendiri hanya selama ini, sesudahnya cuma mengonfirmasi.
@@ -58,6 +62,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         game: g, code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
         ...(k.dariGambar ? { dariGambar: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
+        ...(p.komunitas ? { komunitas: true } : {}),
       };
       const w = wilayahKode.get(`${g}:${k.code.toLowerCase()}`);
       if (w && !w.umum && w.set.size) item.regions = [...w.set].sort();
@@ -98,7 +103,7 @@ export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log
   // catat aktif (lihat perkayaLama), tak pernah jadi item sendiri.
   for (const [, daftar] of lama) hasil.lama.push(...daftar);
   const bentuk = (k, status) => ({
-    game: k.game, gameName: games[k.game]?.name ?? k.game, code: k.code, reward: k.reward, source: SUMBER, sourceUrl: k.url,
+    game: k.game, gameName: games[k.game]?.name ?? k.game, code: k.code, reward: k.reward, source: namaSumber(k), sourceUrl: k.url,
     date: k.date, endsAt: k.endsAt, claimUrl: null, perm: false, status,
     ...(k.dariGambar ? { dariGambar: true } : {}),
     ...(k.keluarga ? { keluarga: k.keluarga } : {}),
@@ -113,7 +118,7 @@ export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log
     hasil.expiredItems.push({ ...bentuk(k, "expired"), expiredAt: k.endsAt ?? k.date, expiredBy: "sumber" });
     hasil.expired.add(`${k.game}:${k.code}`);
   }
-  if (hasil.items.length || hasil.expiredItems.length) log(`[discord] ✓ ${hasil.items.length} kode resmi aktif + ${hasil.expiredItems.length} lewat masa berlaku`);
+  if (hasil.items.length || hasil.expiredItems.length) log(`[discord] ✓ ${hasil.items.length} kode aktif (resmi/komunitas) + ${hasil.expiredItems.length} lewat masa berlaku`);
   return hasil;
 }
 
@@ -129,8 +134,8 @@ export function perkayaLama(items, lama) {
   for (const it of items) {
     const k = per.get(`${it.game}:${String(it.code).toLowerCase()}`);
     if (!k) continue;
-    it.sources = [...new Set([...(it.sources?.length ? it.sources : it.source ? [it.source] : []), SUMBER])];
-    it.sourceUrls = { ...(it.sourceUrls ?? {}), ...(k.url ? { [SUMBER]: k.url } : {}) };
+    it.sources = [...new Set([...(it.sources?.length ? it.sources : it.source ? [it.source] : []), namaSumber(k)])];
+    it.sourceUrls = { ...(it.sourceUrls ?? {}), ...(k.url ? { [namaSumber(k)]: k.url } : {}) };
     if (!it.reward && k.reward) it.reward = k.reward;
     n++;
   }
