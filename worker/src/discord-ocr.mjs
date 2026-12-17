@@ -158,3 +158,57 @@ export function saringSalahBaca(itemDiscord, itemLain) {
     return !cocokDikenal(it.code, lain);
   });
 }
+
+// ── HADIAH DARI GAMBAR ─────────────────────────────────────────────────────
+// Banner hadiah resmi (NIKKE WAVETOYOU2026): "ADVANCED RECRUIT / VOUCHER ×10",
+// "GROWTH SET: 24H x1", "DARLING FOR A DAY ×3", "ULTRA BOOST MODULE / ×50".
+// Hanya baris yang DIAKHIRI jumlah (×N / xN) yang dianggap hadiah; nama yang
+// terpotong ke baris di atasnya (tumpang-tindih mendatar, rapat) disambung.
+// Teks dipakai apa adanya (huruf besar tetap), tanda kali diseragamkan "×".
+
+const JUMLAH = /(?:^|\s)[×xX✕]\s?(\d[\d,]*)\s*$/;
+const LABEL_HURUF = /^[A-Za-z0-9 :'’&+\-./()]+$/;
+
+/** Daftar hadiah dari SATU varian OCR, urut posisi (atas→bawah, kiri→kanan). */
+export function hadiahVarian(baris) {
+  const b = (baris ?? []).map((x, i) => ({ i, teks: String(x.teks ?? "").trim(), k: x.kotak })).filter((x) => x.teks && Array.isArray(x.k));
+  const dipakai = new Set();
+  const diAtas = (z, a) => {
+    const celah = a.k[1] - (z.k[1] + z.k[3]);
+    const tindih = Math.min(z.k[0] + z.k[2], a.k[0] + a.k[2]) - Math.max(z.k[0], a.k[0]);
+    return celah > -a.k[3] * 0.3 && celah < a.k[3] * 1.2 && tindih > 0;
+  };
+  const hasil = [];
+  for (const x of b) {
+    const m = x.teks.match(JUMLAH);
+    if (!m) continue;
+    let nama = x.teks.slice(0, m.index).trim();
+    let atas = x;
+    for (let n = 0; n < 2; n++) {
+      const y = b.find((z) => z !== atas && !dipakai.has(z.i) && !JUMLAH.test(z.teks) && LABEL_HURUF.test(z.teks) && z.teks.length <= 30 && diAtas(z, atas));
+      if (!y) break;
+      nama = `${y.teks} ${nama}`.trim();
+      dipakai.add(y.i);
+      atas = y;
+    }
+    nama = nama.replace(/\s+/g, " ");
+    if (!nama || nama.length > 45 || !/[A-Za-z]{3}/.test(nama) || !LABEL_HURUF.test(nama)) continue;
+    // Urut menurut BARIS TERATAS caption (ADVANCED RECRUIT / VOUCHER ×10 sejajar butir lain).
+    hasil.push({ teks: `${nama} ×${m[1]}`, y: atas.k[1], x: Math.min(x.k[0], atas.k[0]) });
+  }
+  return hasil.sort((p, q) => (Math.abs(p.y - q.y) < 0.01 ? p.x - q.x : p.y - q.y)).map((h) => h.teks);
+}
+
+/**
+ * Hadiah dari gambar sebuah pengumuman: hanya bila SEMUA varian OCR membaca
+ * daftar yang persis sama (1–10 butir). Hasil: "A ×10 · B ×1" atau null.
+ */
+export function hadiahDariGambar(gambar) {
+  for (const g of gambar ?? []) {
+    const per = (g.varian ?? []).filter((v) => Array.isArray(v.baris)).map((v) => hadiahVarian(v.baris));
+    if (!per.length || !per[0].length || per[0].length > 10) continue;
+    const kunci = (d) => JSON.stringify(d.map((x) => x.toUpperCase()));
+    if (per.every((d) => kunci(d) === kunci(per[0]))) return per[0].join(" · ");
+  }
+  return null;
+}

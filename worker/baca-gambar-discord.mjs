@@ -9,6 +9,8 @@
 //   3. memilih kode lewat src/discord-ocr.mjs (bentuk kode game + semua varian
 //      sepakat + game jelas), lalu menulisnya ke catatan feed: `kode` (tampil di
 //      situs lewat jalur Discord resmi biasa) dan `ocr` (jejak bacaan + ragu).
+//      Pengumuman SATU kode tanpa hadiah: banner dibaca untuk hadiahnya saja
+//      ("ADVANCED RECRUIT VOUCHER ×10 · …", semua varian harus sepakat).
 //
 //   node worker/baca-gambar-discord.mjs              → proses yang menunggu (butuh DISCORD_BOT_TOKEN)
 //   node worker/baca-gambar-discord.mjs --cek        → output GitHub ada=1 bila ada yang menunggu
@@ -28,7 +30,7 @@ import { ambilSatuPesan, asalPesan, gambarPesan, teksPesan, UA_DISCORD } from ".
 import { PETA_SERVER, keluargaGame } from "./src/discord-sumber.mjs";
 import { tanggalBerlaku } from "./src/discord-kode.mjs";
 import { modeDisebut, modeKanal, modeLabel } from "./src/discord-mode.mjs";
-import { bentukKode, kodeDariGambar } from "./src/discord-ocr.mjs";
+import { bentukKode, kodeDariGambar, hadiahDariGambar } from "./src/discord-ocr.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
 const jalankan = promisify(execFile);
@@ -121,6 +123,15 @@ export function pilihKode(hasilOcr, p, { mode = null, kanalGame = null, teks = "
   });
 }
 
+/**
+ * Pasang hadiah hasil OCR ke kode pengumuman — hanya bila pengumuman itu berisi
+ * SATU kode yang belum punya hadiah (banner = hadiah kode itu). Murni.
+ */
+export function pasangHadiah(kode, hadiah) {
+  if (!hadiah || (kode ?? []).length !== 1 || kode[0].reward) return kode ?? [];
+  return [{ ...kode[0], reward: hadiah, hadiahDariGambar: true }];
+}
+
 async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
   const m = await ambilSatuPesan({ token, channel: p.kanal, id: p.id });
   const url = gambarPesan(m);
@@ -129,6 +140,13 @@ async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
   for (const [i, u] of url.entries()) files.push(await unduh(u, dir, `${p.id}-${i}`));
   const hasil = await ocr(bin, files);
   if (!hasil.length || hasil.every((h) => h.galat)) throw new Error(`OCR gagal: ${hasil.map((h) => h.galat).join("; ") || "tanpa keluaran"}`);
+  // Jejak bacaan (varian pertama) untuk diperiksa manusia bila hasilnya ragu.
+  const jejak = hasil.flatMap((h) => (h.varian?.[0]?.baris ?? []).map((b) => b.teks)).slice(0, 40);
+  const hadiah = hadiahDariGambar(hasil);
+  // Kode sudah ada di teks → gambar hanya dibaca untuk HADIAH-nya.
+  if (p.kode?.length) {
+    return { selesai: true, gambar: url.length, kode: pasangHadiah(p.kode, hadiah), ragu: [], hadiah, jejak, waktu: new Date(now).toISOString() };
+  }
   const asal = asalPesan(m, PETA_SERVER);
   const teks = teksPesan(m);
   const r = pilihKode(hasil, p, {
@@ -139,13 +157,12 @@ async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
     kodeGame,
   });
   const endsAt = tanggalBerlaku(teks, m.timestamp ?? p.waktu);
-  // Jejak bacaan (varian pertama) untuk diperiksa manusia bila hasilnya ragu.
-  const jejak = hasil.flatMap((h) => (h.varian?.[0]?.baris ?? []).map((b) => b.teks)).slice(0, 40);
   return {
     selesai: true,
     gambar: url.length,
-    kode: r.kode.map((k) => ({ code: k.code, reward: null, endsAt, dariGambar: true, ...(k.game !== p.game ? { game: k.game } : {}) })),
+    kode: pasangHadiah(r.kode.map((k) => ({ code: k.code, reward: null, endsAt, dariGambar: true, ...(k.game !== p.game ? { game: k.game } : {}) })), hadiah),
     ragu: r.ragu,
+    hadiah,
     jejak,
     waktu: new Date(now).toISOString(),
   };
@@ -176,7 +193,7 @@ async function main() {
       const hasil = await ocr(bin, files.map((f) => resolve(f)));
       const s = [...PETA_SERVER.values()].find((x) => x.game === game || x.mode?.some((m) => m.game === game));
       const r = pilihKode(hasil, { game }, { mode: s?.mode ?? null, bawaan: s?.game ?? game, kodeGame: await kodePerGame() });
-      console.log(JSON.stringify(r, null, 1));
+      console.log(JSON.stringify({ ...r, hadiah: hadiahDariGambar(hasil) }, null, 1));
       return;
     }
     const token = process.env.DISCORD_BOT_TOKEN;
@@ -201,7 +218,9 @@ async function main() {
       try {
         const h = await prosesSatu(p, { token, bin, dir, kodeGame, now: Date.now() });
         p.kode = h.kode;
-        p.ocr = { selesai: true, waktu: h.waktu ?? new Date().toISOString(), gambar: h.gambar, ...(h.ragu.length ? { ragu: h.ragu } : {}), ...(h.jejak?.length ? { jejak: h.jejak } : {}) };
+        p.ocr = { selesai: true, waktu: h.waktu ?? new Date().toISOString(), gambar: h.gambar, ...(h.hadiah ? { hadiah: h.hadiah } : {}), ...(h.ragu.length ? { ragu: h.ragu } : {}), ...(h.jejak?.length ? { jejak: h.jejak } : {}) };
+        const berhadiah = h.kode.filter((k) => k.hadiahDariGambar);
+        if (berhadiah.length) console.log(`::notice title=Hadiah dari gambar Discord::${p.server ?? p.game} ${berhadiah[0].code}: ${berhadiah[0].reward}`);
         const daftar = h.kode.map((k) => `${k.game ?? p.game}:${k.code}`);
         console.log(`✓ ${p.server ?? p.game} (${p.id}): ${daftar.length ? daftar.join(", ") : "tak ada kode lolos"}${h.ragu.length ? ` · ragu: ${h.ragu.map((r) => `${r.teks ?? "-"} (${r.alasan})`).join(", ")}` : ""}`);
         if (daftar.length) console.log(`::notice title=Kode dari gambar Discord::${p.server ?? p.game}: ${daftar.join(", ")}`);
