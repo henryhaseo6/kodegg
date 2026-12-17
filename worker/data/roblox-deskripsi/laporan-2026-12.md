@@ -831,3 +831,29 @@ Kode:
 - BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Baris 'RELEASE CODE: bbtd' — kata RELEASE adalah label, kodenya 'bbtd'. Tidak ada hadiah yang disebut.
 
+## 2026-12-17 17:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 2 deskripsi · 6 kode · 2 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **HOHOHO** · Throw An Egg Into Space — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **60KLIKES** · Throw An Egg Into Space — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### +1 Anime Destroy Planet · 3594 pemain · [deskripsi](https://www.roblox.com/games/82536815219946/)
+Versi 2026-12-17 17:03 UTC · berubah +1/−1 baris
+  + `🌌 5 worlds to conquer, more coming soon!`
+  − `🌌 4 worlds to conquer, more coming soon!`
+Kode:
+- **PLANET** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CHIBILOVER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BLACKHOLE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Empat kode dari baris 'Codes :' tanpa hadiah yang disebut. 'LIKE + FAVORITE' itu ajakan, bukan kode.
+
+### Throw An Egg Into Space · 76995 pemain · [deskripsi](https://www.roblox.com/games/128516664027669/)
+Versi 2026-12-17 17:03 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **HOHOHO** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **60KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Ragu: LUCK CODE
+Catatan AI: Dua kode dari daftar 'ACTIVE CODES'. 'LUCK CODE' di kalimat kode komunitas Discord ditaruh di ragu: belum jelas apakah itu kode yang diketik atau nama hadiah. Tidak ada hadiah yang disebut.
+
