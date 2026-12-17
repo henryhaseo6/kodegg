@@ -3,12 +3,12 @@
 // masa berlaku baru (Des 2026).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman } from "../src/discord-kode.mjs";
+import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman, wilayahTeks, SEGERA_MATI } from "../src/discord-kode.mjs";
 import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
 import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar } from "../src/discord-ocr.mjs";
 import { keluargaGame } from "../src/discord-sumber.mjs";
 import { gambarPesan } from "../src/sources/discord.mjs";
-import { kodeDiscord, petaPindahGame, pindahkanGame, pindahkanKunci } from "../src/sources/discord-resmi.mjs";
+import { kodeDiscord, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum } from "../src/sources/discord-resmi.mjs";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
 import { catatPesan, kanalAsal } from "../baca-discord.mjs";
 import { menunggu, pilihKode, pasangHadiah } from "../baca-gambar-discord.mjs";
@@ -110,7 +110,11 @@ test("OCR: tanpa label dan game tak jelas → ragu; tanpa pola game → ragu", (
   const polos = [{ teks: "A7F3HZIR3Q", kata: [kata("A7F3HZIR3Q", 0.3, 0.8, 0.2, 0.05)] }];
   assert.deepEqual(kodeDariGambar([{ varian: [{ baris: polos }] }], { bentuk: BENTUK, modeLabel: label, gameLain: null }).ragu, [{ teks: "A7F3HZIR3Q", alasan: "game (mode) kode tak jelas" }]);
   assert.deepEqual(kodeDariGambar([{ varian: [{ baris: polos }] }], { bentuk: BENTUK, gameLain: "afka" }).kode, [{ code: "A7F3HZIR3Q", game: "afka" }]);
-  const r = kodeDariGambar([{ varian: [{ baris: polos }] }], { bentuk: bentukKode(["UPDATE", "FREE"]), gameLain: "x" });
+  // Tanpa pola game: satu-satunya kata KAPITAL+angka di gambar tetap lolos (jalur kode tunggal)…
+  assert.deepEqual(kodeDariGambar([{ varian: [{ baris: polos }] }], { bentuk: bentukKode(["UPDATE", "FREE"]), gameLain: "x" }).kode, [{ code: "A7F3HZIR3Q", game: "x" }]);
+  // …tapi gambar tanpa calon kode apa pun dilaporkan ragu.
+  const kosong = [{ teks: "HAPPY HOLIDAYS", kata: [kata("HAPPY", 0.3, 0.8, 0.1, 0.05), kata("HOLIDAYS", 0.41, 0.8, 0.1, 0.05)] }];
+  const r = kodeDariGambar([{ varian: [{ baris: kosong }] }], { bentuk: bentukKode(["UPDATE", "FREE"]), gameLain: "x" });
   assert.equal(r.kode.length, 0);
   assert.match(r.ragu[0].alasan, /pola kode game/);
 });
@@ -309,4 +313,54 @@ test("OCR: kode KATA di bawah label COUPON CODE (Blue Archive) lolos bila semua 
   // Label sebaris "COUPON CODE: X"
   const sebaris = [BL("COUPON CODE: HAPPYSENSEI", [0.5, 0.8, 0.2, 0.03], [["COUPON", [0.5, 0.8, 0.05, 0.03]], ["CODE:", [0.56, 0.8, 0.04, 0.03]], ["HAPPYSENSEI", [0.61, 0.8, 0.09, 0.03]]])];
   assert.deepEqual(kodeDariGambar([{ varian: [{ baris: sebaris }, { baris: sebaris }] }], { bentuk: bentukKode([]), gameLain: "ba" }).kode, [{ code: "HAPPYSENSEI", game: "ba" }]);
+});
+
+// ── Server multi-wilayah (7DS Grand Cross: Global / JP / KR) ───────────────
+test("wilayah dari bahasa pengumuman; 'First 5,000 only' / 先着 / 선착순 = cepat habis", () => {
+  assert.equal(wilayahTeks("先着5,000名様！隠されたクーポンイベントを公開します～！\nクーポンコードを入力すると、ダイヤを獲得できる！\n[『グラクロ』公式クーポンページ](https://coupon.netmarble.com/nanatsunotaizai)"), "JP");
+  assert.equal(wilayahTeks("선착순 1,000명! 스페셜 히든 쿠폰 코드를 공개합니다~! 일찍 쿠폰 코드를 등록하는 모험가님이 다이아를 획득한다!"), "KR");
+  assert.equal(wilayahTeks("First 5,000 only! The special hidden coupon code is now revealed~!"), null);
+  assert.equal(wilayahTeks("Genshin Impact 「原神」 Version 6.2 codes: ABC123"), null);
+  for (const t of ["First 5,000 only! The special hidden coupon code", "First-come, first-served Diamond", "先着5,000名様！", "선착순 1,000명!"]) assert.ok(SEGERA_MATI.test(t), t);
+});
+
+test("tweet 7DS: \"enter the coupon code '777INFINITE' to get …\"", () => {
+  const r = kodeDariPengumuman("Simply log in to 7DS right now to receive 100 Diamonds!\nPlus, enter the coupon code '777INFINITE' to get 100 Super Awakening Coins", { asal: "x #social_feed" });
+  assert.deepEqual(r.kode, [{ code: "777INFINITE", reward: "100 Super Awakening Coins", endsAt: null }]);
+});
+
+test("OCR kode tunggal: satu kata KAPITAL+angka di banner tanpa label (7DS Hidden Coupon)", () => {
+  const banner = (kode) => [B("COUPON", [0.74, 0.7, 0.02, 0.15]), B("Official Discord", [0.79, 0.68, 0.1, 0.02]), B("Hidden Coupon", [0.8, 0.7, 0.08, 0.02]), B(kode, [0.79, 0.76, 0.07, 0.02]), B("10", [0.88, 0.76, 0.01, 0.02])];
+  const bentuk = bentukKode(["777ENDAND", "777PERFECT", "777FLAME"]);
+  assert.deepEqual(kodeDariGambar([{ varian: [{ baris: banner("7DS7THANNIV") }, { baris: banner("7DS7THANNIV") }] }], { bentuk, gameLain: "sdsgc" }), { kode: [{ code: "7DS7THANNIV", game: "sdsgc" }], ragu: [] });
+  // Varian tak sepakat → ragu
+  const r = kodeDariGambar([{ varian: [{ baris: banner("7DS7THANNIV") }, { baris: banner("7DS7THANNlV") }] }], { bentuk, gameLain: "sdsgc" });
+  assert.equal(r.kode.length, 0);
+  // Dua calon berbeda di satu gambar → bukan kode tunggal
+  const dua = [...banner("7DS7THANNIV"), B("LV100BOX", [0.5, 0.5, 0.05, 0.02])];
+  assert.equal(kodeDariGambar([{ varian: [{ baris: dua }, { baris: dua }] }], { bentuk, gameLain: "sdsgc" }).kode.length, 0);
+});
+
+const sds = (id, kanal, teks, waktu = "2026-05-21T05:00:00Z") => ({
+  id, channel_id: "996", timestamp: waktu, content: "", embeds: [{ description: teks }],
+  author: { username: `<The Seven Deadly Sins:Grand Cross> Official #${kanal}` }, message_reference: { guild_id: "1318390752849432607", channel_id: "13231187" + id, message_id: "4" + id },
+});
+
+test("catat pesan 7DS: pengumuman Jepang/Korea → wilayah JP/KR", () => {
+  const jp = catatPesan(sds("80", "イベント", "先着5,000名様！隠されたクーポンイベントを公開します～！\nクーポンコード: SPRINGJP2026\nクーポンコードを見つけたらすぐ入力しよう！"), new Map());
+  assert.equal(jp.wilayah, "JP");
+  assert.equal(jp.segeraMati, true);
+  const gl = catatPesan(sds("81", "event_now", "First 5,000 only! The special hidden coupon code is now revealed~!\nCoupon Code: SPRINGJP2026"), new Map());
+  assert.equal(gl.wilayah, undefined);
+});
+
+test("kode Discord: label wilayah hanya bila TAK pernah diumumkan untuk global", () => {
+  const now = Date.parse("2026-05-22T00:00:00Z");
+  const p = (id, wilayah, code) => ({ id, waktu: "2026-05-21T05:00:00Z", game: "sdsgc", platform: "mobile", url: id, ...(wilayah ? { wilayah } : {}), kode: [{ code }] });
+  const r = kodeDiscord({ pesan: [p("1", "JP", "7THJOURNEY"), p("2", "KR", "7THJOURNEY"), p("3", null, "7THJOURNEY"), p("4", "JP", "JPONLY2026"), p("5", "KR", "JPONLY2026")] }, { platform: "mobile", now, manual: [] });
+  const per = Object.fromEntries(r.aktif.get("sdsgc").map((k) => [k.code, k.regions ?? null]));
+  assert.deepEqual(per, { "7THJOURNEY": null, JPONLY2026: ["JP", "KR"] });
+  // Juga dicatat situs global → label dilepas
+  assert.deepEqual(lepasWilayahBilaUmum([{ game: "sdsgc", code: "JPONLY2026", regions: ["JP"] }], [{ game: "sdsgc", code: "jponly2026" }]), [{ game: "sdsgc", code: "JPONLY2026" }]);
+  assert.deepEqual(lepasWilayahBilaUmum([{ game: "sdsgc", code: "JPONLY2026", regions: ["JP"] }], []), [{ game: "sdsgc", code: "JPONLY2026", regions: ["JP"] }]);
 });

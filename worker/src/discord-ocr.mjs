@@ -189,6 +189,22 @@ export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = nu
       if (!kode.some((k) => k.code.toLowerCase() === ejaan.toLowerCase() && k.game === game)) kode.push({ code: ejaan, game });
     }
   }
+  // Jalur KODE TUNGGAL: banner tanpa label kode dan bentuk tak dikenal (7DS
+  // "Official Discord Hidden Coupon Event" → 7DS7THANNIV). Diterima hanya bila di
+  // SELURUH gambar ada tepat SATU kata KAPITAL+angka (6–20) yang sama di semua varian.
+  if (!kode.length) {
+    const calonKode = (baris) => [...new Set((baris ?? []).flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata).filter((x) => /^(?=.*\d)(?=.*[A-Z])[A-Z0-9]{6,20}$/.test(x)))];
+    for (const g of gambar ?? []) {
+      const per = (g.varian ?? []).filter((v) => Array.isArray(v.baris)).map((v) => calonKode(v.baris));
+      if (!per.length || !per[0].length) continue;
+      if (per.every((d) => d.length === 1 && d[0] === per[0][0])) {
+        const c = per[0][0];
+        const ejaan = (dikenal ?? []).find((d) => typeof d === "string" && d.toLowerCase() === c.toLowerCase()) ?? cocokDikenal(c, dikenal) ?? c;
+        if (gameLain) { kode.push({ code: ejaan, game: gameLain }); ragu.length = 0; }
+        else tambahRagu(c, "game (mode) kode tak jelas");
+      } else if (per.some((d) => d.length)) tambahRagu(per.flat().join(" / ").slice(0, 80), "beberapa calon kode di gambar / varian tak sepakat");
+    }
+  }
   if (!kode.length && !ragu.length && !bentuk?.panjang?.size) ragu.push({ teks: null, alasan: "pola kode game belum cukup untuk memeriksa hasil OCR, dan tak ada kode di bawah label COUPON CODE" });
   // Bacaan yang kalah bersaing dengan kode lolos (mis. "a7g7e7hyj3" di samping "a7g7e7huj3") tetap ragu.
   return { kode, ragu: ragu.filter((r) => !kode.some((k) => k.code.toLowerCase() === String(r.teks).toLowerCase())) };
