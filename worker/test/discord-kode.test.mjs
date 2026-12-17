@@ -338,3 +338,27 @@ test("Driving Empire: 'CODE: X FOR Y', tanpa titik dua, kode 3 huruf berhadiah a
   // bukan kode
   for (const t of ["New code for $50,911!", "- Added the 2021 Fairway Zoomer car (code car)", "Fixed all codes being case-sensitive", "the code ABC for nothing"]) assert.deepEqual(k(t), [], t);
 });
+
+test("AoTR: '`KODE` for hadiah (Expires in 10D)' sesudah 'New code' / kalimat pengantar; '[30M]' bukan kode; '2x Potion' di hadiah tak menolak masa berlaku", () => {
+  const asal = "Attack on Titan Revolution [AoTR] #announcements";
+  const k = (t, waktu) => kodeDariPengumuman(t, { asal, waktu }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  const P1 = "1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H]", P30 = "1 2x Luck Potion [30M] + 1 2x Gold Potion [30M] + 1 2x XP Potion [30M]";
+  assert.deepEqual(k(`New code\n\n\`LIKES1M500K\` for 300 Spins + ${P1} + 10 Emperor Keys (Expires in 10D)`, "2026-12-11T16:03:22Z"),
+    [["LIKES1M500K", `300 Spins + ${P1} + 10 Emperor Keys`, "2026-12-21T16:03:22.000Z"]]);
+  assert.deepEqual(k(`Sorry about the weird issue that occured no idea what caused it yet but anyone who got banned was unbanned\n\nHere's a free code to make up for it\n\`FREECODE4\` for 100 Spins + ${P30} + 5 Emperor Keys (Expires in 7 days)`, "2026-05-09T18:51:50Z"),
+    [["FREECODE4", `100 Spins + ${P30} + 5 Emperor Keys`, "2026-05-16T18:51:50.000Z"]]);
+  assert.deepEqual(k("Restarting servers quickly and here's a new code\n\n`FREECODE8` for 10 Lucky Spins (Expires in 3D)\n\n@here", "2026-10-31T21:41:45Z"),
+    [["FREECODE8", "10 Lucky Spins", "2026-11-03T21:41:45.000Z"]]);
+  assert.deepEqual(k(`Thank you to the entire community for your continued support.\n\nUse code \`WEBSITE\` for 200 Spins + 5 Emperor Keys + ${P30}`, "2026-08-12T19:30:08Z"),
+    [["WEBSITE", `200 Spins + 5 Emperor Keys + ${P30}`, null]]);
+  assert.deepEqual(k(`Use code \`VISITS900M\` for 300 Spins + ${P1} + 10 Emperor Keys\n\nExpires in 5 days (save for x2 family later today!!)\n\n@here`, "2026-05-21T15:44:03Z"),
+    [["VISITS900M", `300 Spins + ${P1} + 10 Emperor Keys`, "2026-05-26T15:44:03.000Z"]]);
+  // Satu pengumuman, masa berlaku per kode (3D vs 10D).
+  const h = k(`Use codes:\n\`HALLOWEEN2026\` for 4,000 Pumpkins (Expires in 10D)\n\`GROUP10M\` for 500 Spins + 1 2x Luck Potion [2H] + 10 Emperor Keys + 5 Memory Scrolls (Expires in 3D)\n\`UPDATE5\` for 500 Spins + 20 Emperor Keys + 10 Memory Scrolls [LEVEL LOCKED TO PRESTIGE 1] (Expires in 10D)`, "2026-10-31T20:00:35Z");
+  assert.deepEqual(h.map(([c, , e]) => [c, e]), [["HALLOWEEN2026", "2026-11-10T20:00:35.000Z"], ["GROUP10M", "2026-11-03T20:00:35.000Z"], ["UPDATE5", "2026-11-10T20:00:35.000Z"]]);
+  assert.equal(h[2][1], "500 Spins + 20 Emperor Keys + 10 Memory Scrolls [LEVEL LOCKED TO PRESTIGE 1]");
+  // Bukan kode
+  for (const t of ["likes code this weekend", "Next likes code will come when x2 family is active", "Restarting servers I'll do a code in a sec", "Milestone code will be released at x2 family this week!", "Going to restart some old servers in a few minutes but will compensate with a free code"]) assert.deepEqual(k(t, "2026-12-01T00:00:00Z"), [], t);
+  // Boost tetap bukan masa berlaku kode
+  assert.equal(tanggalBerlaku("New code `XMAS2026` for 50 Spins!\n2x Luck weekend, expires in 3 days", "2026-12-01T00:00:00Z"), null);
+});
