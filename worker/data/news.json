@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T09:02:36.326Z",
+  "updatedAt": "2026-12-17T10:03:30.846Z",
   "counts": {
-    "active": 87,
+    "active": 88,
     "archived": 200
   },
   "articles": [
@@ -180,6 +180,22 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5947",
       "source": "Wuthering Waves",
       "publishedAt": "2026-12-16T01:57:32.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "New Region Preview II | New Federation: Sierra Buffalo, Coming Soon!",
+        "id": "New Region Preview II | New Federation: Sierra Buffalo, Coming Soon!"
+      },
+      "excerpt": {
+        "en": "Discover the monsters and gameplay of the new region!",
+        "id": "Discover the monsters and gameplay of the new region!"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ijz33yf08z8vh16sjn-1797394287331.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5945",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-16T01:50:24.000Z"
     },
     {
       "game": "gi",
