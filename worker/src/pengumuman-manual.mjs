@@ -212,6 +212,13 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-04-15T14:22:50Z", id: "1493979924686700605",
       teks: "HEADS UP FOR UPDATE 5.5!\n> 👑 Gilgamesh will become unobtainable! Make sure to get him by then! 👑\n\nNew code: `JUDASUPDATESOON`" },
   ].map(({ id, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X #announcements", url: `https://discord.com/channels/1216386578856022066/1399381537983823992/${id}`, ...e })),
+  // Ragdoll Soccer (Roblox) — #codes channel teks biasa (tak bisa di-Follow). Admin:
+  // "I will be deleting expired codes from this list now, so any code you ever see
+  // here will be active" — per 17 Des 2026 hanya dua kode ini yang tertera.
+  ...[
+    { waktu: "2026-11-27T18:18:02Z", id: "1575938771294224546", teks: "**GOAT7** - 500 coins" },
+    { waktu: "2026-12-04T00:08:05Z", id: "1578201188971585559", teks: "**WELCOMEBACK** - 500 coins" },
+  ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
   // Kode boost singkat; tiap pengumuman ditutup "All codes expire <t:…:R>" — yang
