@@ -6,6 +6,10 @@
 //   Whiteout Survival #giftcodes   "📌Code: 4EmrNaz4a" + "⏰Valid Until: Dec. 20, 23:59 (UTC+0)"
 //   Anime Pixel Legends #codes      "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25"
 //   Anime Pixel Legends #update-log "🎁 NEW CODES" lalu "• JUSTICEFORCRYUX! - 100,000 gems, …"
+//   Fish It #game-updates           "Redeem CHRISTMAS26 to claim your FREE Candy Cane Halo!",
+//                                   "New Code!: ***ELEMENTAL26***"
+//   Honkai: Star Rail #twitter-feed kartu tweet: "The redemption codes for this special program are:"
+//                                   lalu satu kode per baris, + "will expire on September 21 at 23:59 (UTC+8)"
 //   HoYoverse                       tautan halaman tukar resmi "…/gift?code=XXXX"
 // Hadiah ditulis VERBATIM dari baris yang sama (aturan proyek: data spesifik
 // tidak diparafrasa). Pengumuman "Old codes are expired" ditandai semuaLamaMati:
@@ -35,7 +39,7 @@ const jelasKode = (k) => /\d/.test(k) || (k.length >= 5 && k === k.toUpperCase()
 
 /** "Valid Until: Dec. 20, 23:59 (UTC+0)" / "Expires December 20, 2026" → ISO (akhir menit). */
 export function tanggalBerlaku(teks, waktuPesan) {
-  const m = String(teks).match(/\b(?:valid\s+(?:until|till|thru|through)|expires?(?:\s+on)?|expiry|ends?)\b[^A-Za-z0-9]*([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?(?:,?\s*(\d{1,2}):(\d{2}))?\s*(?:\(?\s*UTC\s*([+-]\d{1,2})?\s*\)?)?/i);
+  const m = String(teks).match(/\b(?:valid\s+(?:until|till|thru|through)|expires?(?:\s+on)?|expiry|ends?)\b[^A-Za-z0-9]*([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?(?:,?\s*(?:at\s+)?(\d{1,2}):(\d{2}))?\s*(?:\(?\s*UTC\s*([+-]\d{1,2})?\s*\)?)?/i);
   if (!m) return null;
   const b = BULAN[m[1].slice(0, 4).toLowerCase()] ?? BULAN[m[1].slice(0, 3).toLowerCase()];
   if (b === undefined) return null;
@@ -62,15 +66,40 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     if (!layak(k)) return;
     const ada = hasil.find((h) => h.code.toLowerCase() === k.toLowerCase());
     if (ada) { ada.reward ??= reward; return; }
-    hasil.push({ code: k, reward: reward ? rapikan(reward) || null : null, endsAt: null });
+    // Hadiah tanpa tanda format Discord (**tebal**, __garis__, `kode`); kata-katanya verbatim.
+    const h = reward ? rapikan(String(reward).replace(/\*\*|__|~~|`/g, "")) : null;
+    hasil.push({ code: k, reward: h || null, endsAt: null });
   };
   if (konteks) {
     const baris = s.split("\n");
     for (let i = 0; i < baris.length; i++) {
       const l = baris[i].trim();
       // a) "Code: X" (boleh diawali emoji/simbol), hadiah sesudah " - " bila ada.
-      const a = l.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?\\s*[:：]\\s*[*_\`]*(${KODE})[*_\`]*(?:\\s+[-–—]\\s+(.+))?$`, "iu"));
+      const a = l.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?!?\\s*[:：]\\s*[*_\`]*(${KODE})[*_\`]*(?:\\s+[-–—]\\s+(.+))?$`, "iu"));
       if (a) { tambah(a[1], a[2] ?? (/^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "") : null)); continue; }
+      // f) baris judul yang menyebut kode dan diakhiri ":" ("The redemption codes
+      //    for this special program are:"), lalu SATU KODE PER BARIS sampai baris
+      //    pertama yang bukan kode. Hanya bentuk yang jelas kode (ada angka/kapital).
+      if (/\bcodes?\b[^:]*:\s*$/i.test(l)) {
+        let j = i + 1;
+        while (j < baris.length) {
+          const x = rapikan(baris[j].trim().replace(/^[•\-*·▸►\s]+/, ""));
+          if (!x) { j++; continue; }
+          if (!new RegExp(`^${KODE}$`).test(x) || !jelasKode(x)) break;
+          tambah(x);
+          j++;
+        }
+        if (j > i + 1) { i = j - 1; continue; }
+      }
+      // e) kalimat "Redeem KODE to claim your HADIAH!" / "Use code KODE for HADIAH" /
+      //    "USE CODE: KODE for HADIAH!".
+      //    Hadiah = frasa sesudah claim/get/receive, verbatim, tanpa tanda seru.
+      const e = l.match(new RegExp(`\\b(?:redeem|use|enter)(?:\\s+the)?(?:\\s+codes?)?\\s*[:：]?\\s+(?:the\\s+)?(?:code\\s+)?[*_\`"“]*(${KODE})[*_\`"”]*\\s+(?:to|for|and)\\b\\s*(.*)$`, "i"));
+      if (e && (jelasKode(rapikan(e[1])) || /\d/.test(e[1]))) {
+        const hadiah = e[2].replace(/^(?:(?:claim|get|receive|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?/i, "").replace(/[!.\s*_]+$/, "");
+        tambah(e[1], hadiah || null);
+        continue;
+      }
       // b) "• KODE - hadiah" / "KODE - hadiah" (daftar kode di pengumuman update).
       const b = l.match(new RegExp(`^[•\\-*·▸►\\s]*[*_\`]*(${KODE})[*_\`]*\\s+[-–—:]\\s+(.+)$`, "u"));
       if (b && jelasKode(rapikan(b[1])) && (HADIAH.test(b[2]) || /\d/.test(b[1]))) { tambah(b[1], b[2]); continue; }
