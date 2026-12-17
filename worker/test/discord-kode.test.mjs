@@ -139,3 +139,16 @@ test("Sword x Staff: 'Gift Code:  GERALD' + 'Valid Period: Until December 22, 00
   assert.deepEqual(r.kode, [{ code: "GERALD", reward: null, endsAt: "2026-12-22T05:00:00.000Z" }]);
   assert.equal(tanggalBerlaku("Redeem until supplies last", "2026-12-08T00:00:00Z"), null);
 });
+
+test("Guardian Tales: kode berkutip, kode tebal sesudah 'code for all of you:', 'Claim \"X\" to receive …'", () => {
+  const asal = "Guardian Tales Official #news";
+  const a = kodeDariPengumuman("<@&1> Coupon Code Sighted\n\nClaim \"**GTBF2025**\" to receive 10 Summon Controllers <:sc:1> and 10 Selectable Summon Controllers\n\nMake haste! It expires on <t:1764701940:f>", { asal });
+  assert.deepEqual(a.kode, [{ code: "GTBF2025", reward: "10 Summon Controllers and 10 Selectable Summon Controllers", endsAt: new Date(1764701940e3).toISOString() }]);
+  assert.deepEqual(kodeDariPengumuman("*Coupon code that is ready and that we wanted to share today: \"nemesis\"", { asal }).kode.map((k) => k.code), ["nemesis"]);
+  assert.deepEqual(kodeDariPengumuman("From now until <t:1755561540:f>, you can redeem the \"GT5forever\" code in-game or here https://coupon.kakaogames.com/guardiantales/en/", { asal }).kode.map((k) => k.code), ["GT5forever"]);
+  const x = kodeDariPengumuman("Here's another code for all of you:\n**specialxmastream**\nhttps://kg.games/ActiveCodes\nMobile: EU, NA, LA, OC, and SEA.\nExpires on <t:1735657140:f>", { asal });
+  assert.deepEqual(x.kode.map((k) => k.code), ["specialxmastream"]);
+  // Kata biasa huruf kecil TANPA ditebalkan sesudah judul kode bukan kode; kata berkutip di baris tanpa "code" juga bukan.
+  assert.deepEqual(kodeDariPengumuman("Here's another code for all of you:\nenjoy\n", { asal }).kode, []);
+  assert.deepEqual(kodeDariPengumuman("New coupon code below!\nJoin the \"Snowfall\" event today", { asal }).kode, []);
+});

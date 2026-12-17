@@ -178,8 +178,11 @@ export const GAMES = {
     // kode aktifnya ("nemesis", tertarik terakhir 18 Jul) hanya menetap
     // sbg `stale` — dipajang 39 hari tanpa ada yang bisa memverifikasinya.
     // codeSource dibiarkan tertulis: kalau trackernya memuat game ini lagi,
-    // cukup pasang balik slug-nya di redeemtracker.mjs & hapus field ini.
-    pensiun: { sejak: "2026-07-21", alasan: "dihapus dari redeem-code-tracker" },
+    // cukup pasang balik slug-nya di redeemtracker.mjs.
+    //
+    // AKTIF LAGI 17 Des 2026: channel #news server Discord resminya di-Follow
+    // ke feed KodeGG (src/sources/discord-resmi.mjs) — pengumuman kuponnya
+    // menyebut kode + "expires on <t:…>" sendiri, jadi ada sumber yang jujur lagi.
     codeSource: "redeemtracker",
     redeemUrl: null,
     genres: ["action", "adventure", "rpg"],
