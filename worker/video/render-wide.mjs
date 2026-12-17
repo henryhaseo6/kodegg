@@ -229,9 +229,11 @@ function biSebaris(ctx, id, en, x, y, { font, warnaId, rata = "left", sep = " ·
 /** "10 Agu" — label sumbu garis waktu siklus. Sengaja ringkas: sumbu cuma butuh
  *  penanda ujung, dan tanggal panjang menabrak batang di layar sempit. */
 function fmtTgl(ms) {
-  const B = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
+  const B = UTAMA === "en"
+    ? ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    : ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
   const d = new Date(ms);
-  return `${d.getUTCDate()} ${B[d.getUTCMonth()]}`;
+  return UTAMA === "en" ? `${B[d.getUTCMonth()]} ${d.getUTCDate()}` : `${d.getUTCDate()} ${B[d.getUTCMonth()]}`;
 }
 
 // SFX sepalet roundup.
@@ -687,7 +689,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       if (en1 > 0.01) {
         ctx.save(); ctx.globalAlpha = en1 * 0.9; ctx.textAlign = "center";
         ctx.font = "700 30px Grotesk"; ctx.fillStyle = EN_WARNA;
-        const txtEn = `${nAktif} ACTIVE CODES` + (game.players ? `  ·  ${fmtPemain(game.players)} PLAYERS` : "");
+        const txtEn = T(`${nAktif} ACTIVE CODES`, `${nAktif} KODE AKTIF`) + (game.players ? `  ·  ${fmtPemain(game.players)} ${T("PLAYERS", "PEMAIN")}` : "");
         ctx.fillText(txtEn, W / 2, H / 2 + 80); ctx.restore();
       }
     }
@@ -708,7 +710,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       else { const q = (stp - impact) / (1 - impact); const o = 0.15 * Math.exp(-q * 6) * Math.cos(q * 24); sc = 1 + o; alpha = 1; rot = -0.07 + 0.055 * Math.exp(-q * 5) * Math.sin(q * 22); const sh = Math.exp(-q * 9) * 9; shX = sh * Math.sin(q * 55); shY = sh * Math.cos(q * 48); }
       ctx.save(); ctx.globalAlpha = alpha; ctx.translate(cx + shX, cy + shY); ctx.rotate(rot); ctx.scale(sc, sc);
       ctx.font = "72px Rank"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-      const teks = "MASIH JALAN", dw = ctx.measureText(teks).width, bw = dw + 76, bh = 112;
+      const teks = T("MASIH JALAN", "STILL WORKING"), dw = ctx.measureText(teks).width, bw = dw + 76, bh = 112;
       ctx.shadowColor = "rgba(0,0,0,0.5)"; ctx.shadowBlur = 14; ctx.lineWidth = 10; ctx.strokeStyle = C.red;
       rr(ctx, -bw / 2, -bh / 2, bw, bh, 16); ctx.stroke(); ctx.shadowColor = "transparent";
       ctx.fillStyle = C.red; ctx.fillText(teks, 0, 4); ctx.restore();
@@ -718,7 +720,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
         ring(ctx, cx, cy, 26 + q * 340, 6 * clamp(1 - q), "#fff", clamp(1 - q) * 0.26);
         ctx.save(); ctx.globalAlpha = clamp(q * 2.2) * 0.85; ctx.textAlign = "center";
         ctx.font = "700 26px Grotesk"; ctx.fillStyle = EN_WARNA;
-        ctx.fillText("STILL WORKING", cx, cy + 92); ctx.restore();
+        ctx.fillText(T("STILL WORKING", "MASIH JALAN"), cx, cy + 92); ctx.restore();
       }
     }
     // FADE-IN DARI HITAM — 0,22 detik pertama. Diperpendek jadi 0,08 detik, dan
@@ -950,8 +952,8 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
     const X0 = 150, SW = W - 300, cw = SW / 3, yL = 330, yN = 410;
     sel.forEach((c, i) => {
       const cx = X0 + cw * i + cw / 2;
-      ctx.font = "700 24px GroteskR"; ctx.fillStyle = c.s; ctx.fillText(c.l, cx, yL - 22);
-      ctx.font = "700 18px GroteskR"; ctx.fillStyle = EN_WARNA; ctx.fillText(c.e, cx, yL + 2);
+      ctx.font = "700 24px GroteskR"; ctx.fillStyle = c.s; ctx.fillText(T(c.l, c.e), cx, yL - 22);
+      ctx.font = "700 18px GroteskR"; ctx.fillStyle = EN_WARNA; ctx.fillText(T(c.e, c.l), cx, yL + 2);
       ctx.font = "700 76px Mono"; pop(ctx, c.v, cx, yN, c.c, 8);
       if (i < 2) { ctx.strokeStyle = "rgba(255,255,255,0.10)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(X0 + cw * (i + 1), yL - 26); ctx.lineTo(X0 + cw * (i + 1), yN - 4); ctx.stroke(); }
     });
@@ -1012,9 +1014,9 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
         ctx.textAlign = "center";
         ctx.font = "800 62px Mono"; pop(ctx, String(Math.round(k.v * maju)), cx3, GY + 128, k.c, 8);
         ctx.font = "700 23px GroteskR"; ctx.fillStyle = k.c === C.acc ? C.limeSoft : C.biruSoft;
-        ctx.fillText(k.id, cx3, GY + 164);
+        ctx.fillText(T(k.id, k.en), cx3, GY + 164);
         ctx.font = "600 19px GroteskR"; ctx.fillStyle = EN_WARNA;
-        ctx.fillText(k.en, cx3, GY + 188);
+        ctx.fillText(T(k.en, k.id), cx3, GY + 188);
       });
       if (punyaSejak) {
         // Tanggal, bukan angka — jadi ditulis lebih kecil supaya tak beradu
@@ -1023,7 +1025,7 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
         const d = new Date(ar.sejakMs);
         ctx.textAlign = "center";
         ctx.font = "800 42px Mono"; ctx.fillStyle = C.txt;
-        ctx.fillText(`${fmtTgl(ar.sejakMs)} ${d.getUTCFullYear()}`, cx3, GY + 124);
+        ctx.fillText(`${fmtTgl(ar.sejakMs)}${UTAMA === "en" ? "," : ""} ${d.getUTCFullYear()}`, cx3, GY + 124);
         ctx.font = "700 23px GroteskR"; ctx.fillStyle = "rgba(238,241,246,0.72)";
         ctx.fillText(T("DIPANTAU SEJAK", "TRACKED SINCE"), cx3, GY + 164);
         ctx.font = "600 19px GroteskR"; ctx.fillStyle = EN_WARNA;
@@ -1584,7 +1586,7 @@ export async function renderWideThumb({ game, activeCount, newCount = 0, dateLab
   // roundup yang memakai "NEW ROBLOX" putih + "CODES" lime.
   const LEBAR = 1140;
   ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
-  ctx.font = `${fitR(ctx, "KODE REDEEM", LEBAR, 132, 76)}px Rank`;
+  ctx.font = `${fitR(ctx, T("KODE REDEEM", "REDEEM CODES"), LEBAR, 132, 76)}px Rank`;
   pop(ctx, T("KODE REDEEM", "REDEEM CODES"), TW / 2, 236, C.txt, 14);
 
   // JARING PENGAMAN, bukan mekanisme utama.
