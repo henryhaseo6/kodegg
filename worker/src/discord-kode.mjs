@@ -141,8 +141,14 @@ function isoBulan([bulan, tgl, tahun, j, mn, zona], waktuPesan) {
 
 const isoDari = (pola, m, waktuPesan) => (pola.iso ? pola.iso(m) : isoBulan(pola.bulan(m), waktuPesan));
 
+// Nama zona waktu → "(UTC±n)" SAMA PANJANG (posisi teks tak bergeser, dipakai
+// semuaBerlaku). Native Southerner: "until 30 Dec 01:37 (Thai time)".
+const ZONA_NAMA = [[/\((?:thai time|bangkok time|ict|wib)\)/gi, "(UTC+7)"], [/\((?:jst|kst)\)/gi, "(UTC+9)"]];
+const zonaBaku = (teks) => ZONA_NAMA.reduce((t, [rx, ganti]) => t.replace(rx, (m) => ganti.padEnd(m.length, " ")), String(teks ?? ""));
+
 /** Masa berlaku pengumuman: pernyataan pertama menurut urutan prioritas pola. */
 export function tanggalBerlaku(teks, waktuPesan) {
+  teks = zonaBaku(teks);
   for (const pola of POLA_BERLAKU) {
     pola.rx.lastIndex = 0;
     for (const m of String(teks).matchAll(pola.rx)) {
@@ -155,6 +161,7 @@ export function tanggalBerlaku(teks, waktuPesan) {
 
 /** SEMUA pernyataan masa berlaku dalam teks, urut posisi: [{ i, iso }]. */
 export function semuaBerlaku(teks, waktuPesan) {
+  teks = zonaBaku(teks);
   const hasil = [];
   for (const pola of POLA_BERLAKU) {
     for (const m of String(teks).matchAll(pola.rx)) {
@@ -346,7 +353,7 @@ export function kodeTunggal(teks) {
  * "First 5,000 only!" / 先着5,000名様 / 선착순 1,000명 (kupon tersembunyi 7DS —
  * habis setelah N penukaran pertama).
  */
-export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst\s+[\d,.]+\s*(?:only|people|players|users|redemptions)\b|\bfirst[- ]come\b|先着|선착순/i;
+export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst\s+[\d,.]+\s*(?:only|people|players|users|redemptions)\b|\bfirst[- ]come\b|先着|선착순|[\d,.]+\s*สิทธิ์|ใครมาก่อนได้ก่อน/i;
 
 /**
  * Kode cepat habis — tapi kuota penukaran yang besar ("limited to the first
@@ -355,9 +362,10 @@ export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|
 export function cepatHabis(teks) {
   const s = String(teks ?? "");
   if (!SEGERA_MATI.test(s)) return false;
-  const kuota = s.match(/\bfirst\s+([\d,.]+)\s*(?:only|people|players|users|redemptions)\b|先着\s*([\d,.]+)|선착순\s*([\d,.]+)/i);
-  const n = kuota ? Number(String(kuota[1] ?? kuota[2] ?? kuota[3]).replace(/[,.]/g, "")) : 0;
-  if (n > 50000 && !/\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst[- ]come\b/i.test(s)) return false;
+  // Thai (Native Southerner): "มี 40,000 สิทธิ์" = 40.000 klaim; "ใครมาก่อนได้ก่อน" = siapa cepat dia dapat.
+  const kuota = s.match(/\bfirst\s+([\d,.]+)\s*(?:only|people|players|users|redemptions)\b|先着\s*([\d,.]+)|선착순\s*([\d,.]+)|([\d,.]+)\s*สิทธิ์/i);
+  const n = kuota ? Number(String(kuota[1] ?? kuota[2] ?? kuota[3] ?? kuota[4]).replace(/[,.]/g, "")) : 0;
+  if (n > 50000 && !/\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst[- ]come\b|ใครมาก่อนได้ก่อน/i.test(s)) return false;
   return true;
 }
 

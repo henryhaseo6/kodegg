@@ -180,3 +180,11 @@ test("Diablo Immortal: hadiah daftar berpoin, 'redeem the code X', 'Promocode X 
   // Daftar hadiah tanpa jumlah tak dipakai sebagai hadiah
   assert.deepEqual(k("Use code WINTERFEST to receive:\n• Exclusive frame\n• Title"), [{ code: "WINTERFEST", reward: null, endsAt: null }]);
 });
+
+test("zona '(Thai time)' = UTC+7; kuota Thai 'สิทธิ์' kecil = cepat habis", () => {
+  assert.equal(tanggalBerlaku("Code THX30M, no player limit, one use per player, until 30 Dec 01:37 (Thai time): auto-fishing ticket 12 h", "2026-12-15T18:40:00Z"), "2026-12-29T18:37:00.000Z");
+  assert.equal(tanggalBerlaku("until 20 Dec 20:35 (Thai time). SANTA (first 100,000 players)", "2026-12-12T20:56:00Z"), "2026-12-20T13:35:00.000Z");
+  assert.equal(cepatHabis("มี 40,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง"), true);
+  assert.equal(cepatHabis("มีแค่ 5,000 สิทธิ์ ใครมาก่อนได้ก่อน"), true);
+  assert.equal(cepatHabis("SANTA (first 100,000 players): auto-fishing ticket 12 h"), false);
+});
