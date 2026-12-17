@@ -155,7 +155,10 @@ async function main() {
   // Wayback tot.wiki gagal sesaat, 24 kode seria yang mati bocor jadi "aktif".
   if (totw.covered.has("tot")) {
     const totActive = new Set(totw.items.map((i) => i.code));
-    freshItems = freshItems.filter((item) => item.game !== "tot" || totActive.has(item.code));
+    // Kecuali kode yang diumumkan Discord RESMI (Des 2026): pengumuman developer
+    // sendiri, bertanggal, dengan masa berlakunya — bukan daftar basi seria.
+    const resmi = (item) => (item.sources?.length ? item.sources : [item.source]).includes(DISCORD_RESMI);
+    freshItems = freshItems.filter((item) => item.game !== "tot" || totActive.has(item.code) || resmi(item));
   }
 
   // Pengumuman Discord resmi >30 hari: konfirmasi kode yang masih aktif.
