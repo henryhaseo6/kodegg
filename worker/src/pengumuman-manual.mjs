@@ -28,6 +28,8 @@
 //   berlaku   (opsional) akhir masa berlaku ISO bila teksnya tak terbaca pembaca
 //             tanggal (mis. Thai "หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง" = 20 Des 20:30 UTC+7)
 //   segeraMati (opsional) kuota klaim kecil — aktif sendiri hanya 2 hari
+//   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
+//             5,000 only" berbulan-bulan lalu) → langsung ke arsip
 import { kodeDariPengumuman, tanggalBerlaku, cepatHabis } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
 
@@ -86,7 +88,7 @@ export const PENGUMUMAN_MANUAL = [
   // Pengumuman multibahasa (TH/EN/MY/ID): teks = bagian EN-nya; yang hanya
   // berbahasa Thai ditulis Thai. Data kita sebelumnya hanya punya THX30M.
   // Kode berkuota kecil ("มี 40,000 สิทธิ์") = segeraMati: hanya mengonfirmasi.
-  // NOSLEEP (5.000 klaim, habis 11 Des) tak ditulis.
+  // NOSLEEP (5.000 klaim, habis 11 Des) ditulis untuk ARSIP.
   ...[
     { waktu: "2026-12-15T18:40:21Z", id: "1582467369769500916", dariTeks: true,
       teks: "EN Thank you for 30 million visits! Code THX30M, no player limit, one use per player, until 30 Dec 01:37 (Thai time): auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
@@ -121,6 +123,9 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-11-30T06:59:42Z", id: "1576855225095159939", dariTeks: true,
       teks: "2 free codes! THX1M (thanks for 1M visits) and RELEASE (game launch). Redeem in game. One use per player for each code.",
       kode: [{ code: "THX1M" }, { code: "RELEASE" }] },
+    { waktu: "2026-12-03T21:27:19Z", id: "1578160734221631700", dariTeks: true, berlaku: "2026-12-10T21:00:00Z",
+      teks: "ของขวัญสำหรับสายนอนดึก ที่ยังนั่งตกปลากันอยู่ตอนนี้\nโค้ด: NOSLEEP\nมีแค่ 5,000 สิทธิ์ ใครมาก่อนได้ก่อน\nใช้ได้คนละ 1 ครั้ง · หมดเขต 11 ธ.ค. ตี 4",
+      kode: [{ code: "NOSLEEP" }] },
   ].map(({ id, ...e }) => ({ game: "native-southerner", platform: "roblox", server: "คนใต้เนทีฟ #🎁โค้ด-codes-kod", url: `https://discord.com/channels/1570993525959565333/1576843229330935899/${id}`, ...e })),
   // Sword x Staff — #gift-code (screenshot pemilik situs 17 Des 2026). Kode
   // mingguan; sumber utamanya (redeem-code-tracker) beku sejak 19 Nov, jadi
@@ -138,6 +143,50 @@ export const PENGUMUMAN_MANUAL = [
     url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1579826563283816481",
     teks: "Gift Code Rewards\nDear Adventurers,\n\nWe have prepared a special gift code for all players! Claim your rewards before the expiration time.\n\nGift Code:  FREYA\nValid Period: Until December 15, 00:00 (UTC-5)\n iOS users redeem codes click here",
   },
+  // ── ARSIP: kode Discord resmi yang SUDAH MATI dan belum pernah masuk data kita
+  // (screenshot pemilik situs 17 Des 2026; permintaan: arsip jadi database lengkap).
+  // `mati: true` = diketahui mati walau pengumumannya tak menyebut tanggal.
+  // Tears of Themis — #twitter-announcements
+  ...[
+    { waktu: "2026-08-24T02:01:27Z", id: "1541266158735597589",
+      teks: "✦ Embracing the Heat ✦ Redemption Code 2\n\nAs night falls, a refreshing breeze blows. Don't miss out on today's redemption code!\n\n✦ S-Chip ×80, Oracle of Justice III ×30\n✦ RC: 7IIHQ1R8XP\n✦ Valid until: 2026/9/23 23:59 (UTC+9)\n✦ Redeem at: hoyo.link/AJcQ4iE3v" },
+    { waktu: "2026-09-21T02:01:49Z", id: "1551413111561527317",
+      teks: "Early Autumn Gifts - Day 2\n\nAs night falls, the refreshing autumn breeze blows. Don't miss out on today's redemption code!\n\nDay 2: S-Chip ×80, Oracle of Justice III ×30\nRC: 0TP747VVER\nValid until: 2026/10/20 23:59 (UTC+9)\nRedeem at: hoyo.link/2BpOyYSkp" },
+    { waktu: "2026-09-24T02:01:47Z", id: "1552500265050050680", mati: true,
+      teks: "Release Bonus\nRedeem the \"Judgment\" code for S-Chip ×180\n>>https://hoyo.link/7HEXsaCC7\n\nLucky Draw\nRepost to win a 50 USD Gift Card and S-Chip ×3280 !\n\nEvent Coming on 2026/9/29!" },
+    { waktu: "2026-09-27T03:01:39Z", id: "1553602496390373496", mati: true,
+      teks: "HoYoLAB Vyn's Birthday Event\n\nSend your birthday wishes to Vyn in the comment section to get a FREE Profile Page Background Image, redemption code for S-Chips, & more!\n\nJoin Now>>\nhttps://hoyo.link/wZOYqQ0BD\n\nRedeem HBDVyn2026 Rewards>>\nhttps://hoyo.link/6mzNbCpd6" },
+  ].map(({ id, ...e }) => ({ game: "tot", platform: "mobile", server: "Tears of Themis Official Server #twitter-announcements", url: `https://discord.com/channels/836849831413547019/836849832236154973/${id}`, ...e })),
+  // Guardian Tales — #news
+  ...[
+    { waktu: "2025-11-28T10:18:44Z", id: "1443908966429229138",
+      teks: "Coupon Code Sighted\n\nClaim \"GTBF2025\" to receive 10 Summon Controllers and 10 Selectable Summon Controllers\n\nMake haste! It expires on <t:1764687540:F>\n\nhttps://kg.games/GTcoupon" },
+    { waktu: "2025-07-22T10:01:19Z", id: "1397156549817798677",
+      teks: "From now until <t:1755529140:F>, you can redeem the \"GT5forever\" code in-game or here https://coupon.kakaogames.com/guardiantales/en/" },
+    { waktu: "2024-12-23T14:04:52Z", id: "1320754001767174285",
+      teks: "Thanks to everyone for tuning in to our Christmas Special Livestream\n\nHere's another code for all of you:\n**specialxmastream**\nhttps://kg.games/ActiveCodes\nMobile: EU, NA, LA, OC, and SEA.\nExpires on <t:1735657140:F>" },
+  ].map(({ id, ...e }) => ({ game: "gtales", platform: "mobile", server: "Guardian Tales Official #news", url: `https://discord.com/channels/685074259910852633/685130472224849932/${id}`, ...e })),
+  // Diablo Immortal — #announcements (server KOMUNITAS → sumber "Discord komunitas")
+  ...[
+    { waktu: "2026-11-20T22:14:24Z", id: "1573461538684145684", mati: true,
+      teks: "REDEEM CODE \"NOCOWS\" FOR REWARDS\nRedeem at:\nhttps://diabloimmortalredeem.com/" },
+    { waktu: "2026-09-29T10:00:05Z", id: "1554432571629371453", mati: true,
+      teks: "Use code HELLSPAWN to recieve:\n• 1x Legendary Crest\n• 3x Rare Crest\n• 1x Legendary Gear (random)\n• 6x Citrine\n• 6x Ruby\n\nRedeem your code at:\nhttps://diabloimmortalredeem.com/" },
+    { waktu: "2026-09-17T10:00:08Z", id: "1550083931649347594",
+      teks: "From September 17 through October 31, redeem code MADETOSUFFER to receive:\n\n• 1 Legendary Crest\n• 3 Rare Crests\n• 1 random Legendary Gear item\n• 3 Aquamarines\n• 3 Sapphires\n• 3 Rubies\n\nThe code may be redeemed once per account and is limited to the first 500,000 redemptions, so claim your rewards before they're gone. Redeem your code at: https://diabloimmortalredeem.com/" },
+    { waktu: "2026-06-17T15:12:53Z", id: "1516822955076747286", mati: true,
+      teks: "Promo Code\nThe Warlock is here! Celebrate the arrival of our newest Class with a special Promo Code! Head to diabloimmortalredeem.com to redeem the code HELLOBEYSME" },
+  ].map(({ id, ...e }) => ({ game: "diablo", platform: "mobile", server: "Diablo Immortal #announcements", url: `https://discord.com/channels/1306678804848185344/1316441201821483008/${id}`, ...e })),
+  // 7DS Grand Cross — #event_now: kupon tersembunyi "First 5,000 only!" (kode hanya di banner)
+  ...[
+    { waktu: "2026-05-21T05:00:27Z", id: "1506884359268077569", code: "7THJOURNEY" },
+    { waktu: "2025-12-26T08:00:58Z", id: "1454021157211738123", code: "7DS7THANNIV" },
+    { waktu: "2025-05-15T05:00:07Z", id: "1372438376325840897", code: "250109DISCORD7DS" },
+  ].map(({ id, code, ...e }) => ({
+    game: "sdsgc", platform: "mobile", server: "<The Seven Deadly Sins:Grand Cross> Official #event_now", mati: true, kode: [{ code }],
+    url: `https://discord.com/channels/1318390752849432607/1323118922253471864/${id}`,
+    teks: "First 5,000 only! The special hidden coupon code is now revealed~!\nThe earlier you redeem the code, the better! Knights who act fast will receive Diamonds!\nFirst 5,000 only! Don't wait, claim your reward before it's gone!", ...e,
+  })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
@@ -160,6 +209,9 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       kode: r.kode,
       ...(r.semuaLamaMati ? { semuaLamaMati: true } : {}),
       ...(p.segeraMati || cepatHabis(p.teks) ? { segeraMati: true } : {}),
+      ...(p.mati ? { mati: true } : {}),
+      // Server komunitas (discord-sumber.mjs) → sumber "Discord komunitas".
+      ...(SERVER_RESMI.find((s) => s.game === p.game)?.komunitas ? { komunitas: true } : {}),
     };
   });
 }

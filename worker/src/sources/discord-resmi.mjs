@@ -27,7 +27,7 @@ export const UMUR_MAKS_HARI = 30;
 // ±1 hari): aktif sendiri hanya selama ini, sesudahnya cuma mengonfirmasi.
 export const UMUR_SEGERA_MATI_HARI = 2;
 
-/** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[] }. */
+/** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
 // digabung dengan feed lalu diurutkan menurut waktu terbit.
 export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMUR_MAKS_HARI * 864e5, manual = pesanManual() } = {}) {
@@ -47,7 +47,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       wilayahKode.set(key, w);
     }
   }
-  const aktif = new Map(), lama = new Map(), mati = [];
+  const aktif = new Map(), lama = new Map(), mati = [], habis = [];
   for (const p of pesan) {
     const t = Date.parse(p.waktu ?? "") || 0;
     if (!t) continue;
@@ -66,7 +66,10 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       };
       const w = wilayahKode.get(`${g}:${k.code.toLowerCase()}`);
       if (w && !w.umum && w.set.size) item.regions = [...w.set].sort();
-      const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0);
+      // Mati: masa berlakunya lewat, kalah oleh "old codes are expired", atau
+      // pengumuman manual yang DIKETAHUI sudah mati walau tanpa tanggal
+      // (`mati`: kupon "first 5,000 only" yang sudah berbulan-bulan lewat).
+      const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati;
       // Pengumuman yang lebih baru menang: buang entri lama kode yang sama —
       // tapi hadiah & masa berlaku resminya dipakai bila yang baru tak menyebutnya
       // (Infinity Nikki: tweet menyebut "Reward: Diamond 126", pesan Pear-Pal
@@ -79,12 +82,21 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         item.endsAt ??= d[i].endsAt;
         d.splice(i, 1);
       }
-      for (let i = mati.length - 1; i >= 0; i--) if (mati[i].game === g && mati[i].code.toLowerCase() === k.code.toLowerCase()) mati.splice(i, 1);
+      for (const daftar of [mati, habis]) {
+        for (let i = daftar.length - 1; i >= 0; i--) if (daftar[i].game === g && daftar[i].code.toLowerCase() === k.code.toLowerCase()) daftar.splice(i, 1);
+      }
       if (lewat) mati.push(item);
-      else tujuan.set(g, [...(tujuan.get(g) ?? []), item]);
+      else {
+        tujuan.set(g, [...(tujuan.get(g) ?? []), item]);
+        // Kode cepat habis (kuota kecil / "expires soon") yang sudah lewat
+        // jendelanya: kemungkinan besar habis. Tetap mengonfirmasi bila sumber
+        // lain masih mencatatnya aktif (`lama`), dan juga dicatat di `habis`
+        // supaya masuk ARSIP bila tak ada sumber lain yang mencatatnya.
+        if (p.segeraMati && tujuan === lama) habis.push({ ...item, habisSejak: new Date(t + UMUR_SEGERA_MATI_HARI * 864e5).toISOString() });
+      }
     }
   }
-  return { aktif, lama, mati };
+  return { aktif, lama, mati, habis };
 }
 
 export async function bacaFeed(path) {
@@ -97,8 +109,8 @@ export async function bacaFeed(path) {
 
 /** Jalur mobile (fetch-codes): item & item expired berformat sumber lain. */
 export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log = () => {} }) {
-  const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0, lama: [] };
-  const { aktif, lama, mati } = kodeDiscord(await bacaFeed(feedPath), { platform: "mobile", now });
+  const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0, lama: [], habisItems: [] };
+  const { aktif, lama, mati, habis } = kodeDiscord(await bacaFeed(feedPath), { platform: "mobile", now });
   // Pengumuman >30 hari: cuma untuk diperkaya ke kode yang sumber lain masih
   // catat aktif (lihat perkayaLama), tak pernah jadi item sendiri.
   for (const [, daftar] of lama) hasil.lama.push(...daftar);
@@ -117,6 +129,12 @@ export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log
     if (!games[k.game]) continue;
     hasil.expiredItems.push({ ...bentuk(k, "expired"), expiredAt: k.endsAt ?? k.date, expiredBy: "sumber" });
     hasil.expired.add(`${k.game}:${k.code}`);
+  }
+  // Kode cepat habis yang sudah lewat jendelanya — fetch-codes mengarsipkannya
+  // HANYA bila tak ada sumber lain yang mencatatnya (bukan vonis mati).
+  for (const k of habis) {
+    if (!games[k.game]) continue;
+    hasil.habisItems.push({ ...bentuk(k, "expired"), expiredAt: k.endsAt && Date.parse(k.endsAt) < Date.parse(k.habisSejak) ? k.endsAt : k.habisSejak, expiredBy: "kuota" });
   }
   if (hasil.items.length || hasil.expiredItems.length) log(`[discord] ✓ ${hasil.items.length} kode aktif (resmi/komunitas) + ${hasil.expiredItems.length} lewat masa berlaku`);
   return hasil;
