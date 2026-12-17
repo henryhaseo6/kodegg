@@ -664,3 +664,39 @@ Kode:
 - BARU · **25KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Dua kode di baris 'CODES:' tanpa hadiah yang disebut. 'NEW CODES SOON!' bukan kode.
 
+## 2026-12-17 06:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **bbtd** · Brainrot Tower Defense — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Brainrot Tower Defense · 267 pemain · [deskripsi](https://www.roblox.com/games/111199269199811/)
+Versi 2026-12-17 05:04 UTC · berubah +12/−14 baris
+  + `🗣️ Welcome to Brainrot Tower Defense`
+  + `👍 Like the game and join the group`
+  + `How to Play:`
+  + `🦈 Place your Brainrot!`
+  + `💰 Defeat enemies to earn money!`
+  + `🚀 Evolve your Brainrot!`
+  + `🎉 Win the battle!!!! 🎉`
+  + `🤼‍♂Invite your friends to help you defend your base!`
+  + `🚀 RELEASE CODE:  bbtd`
+  + `📝Join the Social Links to see Announcement and Updates`
+  + `🛠️ Weekly Updates`
+  + `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+  − `[Mateoo Pass]!`
+  − `🧬 3 New Units!`
+  − `🧂 Raram + Evolution (Mythic)`
+  − `🍯 Garama + Evolution (Mythic)`
+  − `📷 Shpioniro Golubiro + Evolution (Secret)`
+  − `📅 Updates Saturday @ 1 PM EST`
+  − `👍 HUGE UPDATE AT 40,000 LIKES`
+  − `💎 Premium players get 2x gems in the AFK zone!`
+  − `Welcome To Brainrot Tower Defense!`
+  − `🚀 Summon Italian Brainrot animals to fight enemies!`
+  − `🔥 Beat multiple difficulties for rewards!`
+  − `🤩 Level up and evolve animals to make them stronger!`
+Kode:
+- BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Baris 'RELEASE CODE:  bbtd' jelas kode yang diketik. Hadiah tidak disebut, jadi tidak diisi.
+
