@@ -2,7 +2,7 @@
 // dari pengumuman asli yang terlihat 16–17 Des 2026.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDariPengumuman, tanggalBerlaku } from "../src/discord-kode.mjs";
+import { kodeDariPengumuman, tanggalBerlaku, semuaBerlaku } from "../src/discord-kode.mjs";
 
 test("Whiteout Survival #giftcodes: Code + Valid Until (UTC+0)", () => {
   const t = "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/";
@@ -89,4 +89,34 @@ test("game-updates Wuthering Waves: daftar kode `backtick` + stempel waktu Disco
   assert.deepEqual(r.kode.map((k) => [k.code, k.endsAt]), [
     ["NEWFEDERATION", "2026-12-13T15:00:00.000Z"], ["CHAPTEROFTHEYEAR", "2026-12-13T15:00:00.000Z"], ["MECHREADY", "2026-12-13T15:00:00.000Z"],
   ]);
+});
+
+test("tweet Infinity Nikki: 'Redeem Code 1:' + 'Reward:' + rentang 'Redemption Period … (UTC-7)'", () => {
+  const r = kodeDariPengumuman(
+    "#HappyBirthdayNikki1206 #Nikki\n🎂 Redeem Code 1:\nABIRTHDAYSONGFORNIKKI\nReward: Diamond *126*\n*Redemption Period: December 5, 2026, 09:00 – December 31, 2026, 08:59 (UTC-7)*\n\n🎂 *Redeem Code 2:*\n*BIRTHDAYCAKEFORNIKKI*\n*Reward: Diamond* 126\nRedemption Period: December 5, 2026, 09:00 – December 31, 2026, 08:59 (UTC-7)",
+    { asal: "Infinity Nikki #newsfeed", waktu: "2026-12-06T07:05:00Z" },
+  );
+  assert.deepEqual(r.kode, [
+    { code: "ABIRTHDAYSONGFORNIKKI", reward: "Diamond 126", endsAt: "2026-12-31T15:59:59.000Z" },
+    { code: "BIRTHDAYCAKEFORNIKKI", reward: "Diamond 126", endsAt: "2026-12-31T15:59:59.000Z" },
+  ]);
+  const b = kodeDariPengumuman("🎂 Redemption Code:\nBELLSRINGFORNIKKISBDAY\nRewards: Diamond *500, Energy Crystal* 2, and Bling \\*12,600\nRedemption Period: December 5, 2026, 05:00 – December 31, 2026, 08:59 (UTC-7)\nHow to Redeem: Open the game", { asal: "x" });
+  assert.deepEqual(b.kode, [{ code: "BELLSRINGFORNIKKISBDAY", reward: "Diamond 500, Energy Crystal 2, and Bling *12,600", endsAt: "2026-12-31T15:59:59.000Z" }]);
+  const v = kodeDariPengumuman("🎂 Redemption Code for This Post:\nBIRTHDAYWISHESFORNIKKI\nRewards: Diamonds*126\nValidity: November 20, 2026, 21:00 – December 31, 2026, 08:59 (UTC-7)", { asal: "x" });
+  assert.deepEqual(v.kode, [{ code: "BIRTHDAYWISHESFORNIKKI", reward: "Diamonds*126", endsAt: "2026-12-31T15:59:59.000Z" }]);
+});
+
+test("Pear-Pal Infinity Nikki: kotak kode ```…``` dan beberapa 'Expires' — tiap kode tanggalnya sendiri", () => {
+  const r = kodeDariPengumuman(
+    "REDEEM CODES\nThe following codes can be redeemed either through the [redeem code website](https://x) or directly in-game.\n—— ✨ **Expires:** <t:1816545540:f>\n200 <:d:1> | 20k <:b:2>\n```\nMOMOWISHESNIKKILISTENS\n```\n—— ✨ **Expires:** <t:1817928000:f>\nHeadwear: Flavorful Moments\n```\nEYESONTHEGOLDENFEAST\n```\nIf you're having difficulties copying the above content, view our [mobile-friendly thread](https://y).",
+    { asal: "Infinity Nikki #redeem-codes", waktu: "2026-11-22T04:15:00Z" },
+  );
+  assert.deepEqual(r.kode.map((k) => [k.code, k.endsAt]), [
+    ["MOMOWISHESNIKKILISTENS", new Date(1816545540e3).toISOString()],
+    ["EYESONTHEGOLDENFEAST", new Date(1817928000e3).toISOString()],
+  ]);
+  // Tanggal sesudah tiap kode (gaya tweet): kode memakai tanggal di bawahnya.
+  const t = kodeDariPengumuman("Redeem Code 1:\nAAAA1111\nValid until: Dec 20, 2026\n\nRedeem Code 2:\nBBBB2222\nValid until: Dec 25, 2026", { asal: "x" });
+  assert.deepEqual(t.kode.map((k) => k.endsAt.slice(0, 10)), ["2026-12-20", "2026-12-25"]);
+  assert.deepEqual(semuaBerlaku("Valid until: Dec 20, 2026 lalu Expires: <t:1798732740:f>").map((x) => x.iso), ["2026-12-20T23:59:59.000Z", "2026-12-31T15:59:00.000Z"]);
 });

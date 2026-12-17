@@ -226,3 +226,12 @@ test("pengumuman manual AFK: kode gambar dengan game & masa berlaku resmi", () =
     { code: "A7NP3SGEAV", reward: null, endsAt: "2026-12-31T15:59:00.000Z", dariGambar: true, game: "afkac" },
   ]);
 });
+
+test("kode Discord: pengumuman baru tanpa hadiah memakai hadiah resmi pengumuman lama", () => {
+  const feed = { pesan: [
+    { id: "1", waktu: "2026-12-06T07:05:00Z", game: "nikki", platform: "mobile", url: "tweet", kode: [{ code: "ABIRTHDAYSONGFORNIKKI", reward: "Diamond 126", endsAt: "2026-12-31T15:59:59.000Z" }] },
+    { id: "2", waktu: "2026-12-07T07:05:00Z", game: "nikki", platform: "mobile", url: "pearpal", kode: [{ code: "ABIRTHDAYSONGFORNIKKI", reward: null, endsAt: "2026-12-31T15:59:00.000Z" }] },
+  ] };
+  const [k] = kodeDiscord(feed, { platform: "mobile", now: Date.parse("2026-12-10T00:00:00Z"), manual: [] }).aktif.get("nikki");
+  assert.deepEqual([k.url, k.reward, k.endsAt], ["pearpal", "Diamond 126", "2026-12-31T15:59:00.000Z"]);
+});
