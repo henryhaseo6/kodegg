@@ -247,6 +247,11 @@ export const GAMES = {
   },
   tlon: {
     name: "The Legend of Neverland",
+    // PENSIUN 17 Des 2026: satu-satunya sumber kodenya (redeem-code-tracker)
+    // berhenti update sejak 19 Nov 2026 dan dicabut (lihat fetch-codes.mjs).
+    // Mencabut pensiun: hapus field ini setelah ada sumber pengganti (mis.
+    // Discord resmi di src/discord-sumber.mjs).
+    pensiun: { sejak: "2026-12-17", alasan: "redeem-code-tracker berhenti update sejak 19 Nov 2026 dan dicabut" },
     codeSource: "redeemtracker",
     redeemUrl: null,
     genres: ["mmorpg", "rpg", "adventure"],
