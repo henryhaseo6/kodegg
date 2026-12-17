@@ -26,7 +26,7 @@ import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
-import { fetchDiscordResmi, perkayaLama, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
+import { fetchDiscordResmi, perkayaLama, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "./src/sources/discord-resmi.mjs";
 import { saringSalahBaca } from "./src/discord-ocr.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
@@ -214,7 +214,7 @@ async function main() {
     const src = it.sources?.length ? it.sources : it.source ? [it.source] : [];
     // Discord resmi tak pernah membawa katalog lama (Follow hanya meneruskan
     // pengumuman BARU), jadi kode pertamanya memang kode baru — bukan impor massal.
-    if (src.includes(DISCORD_RESMI)) continue;
+    if (src.includes(DISCORD_RESMI) || src.includes(DISCORD_KOMUNITAS)) continue;
     if (src.length && src.every((x) => !sumberLama.get(it.game).has(x))) { it.bulk = true; imporSumberBaru++; }
   }
   if (imporSumberBaru) console.log(`  ↪ ${imporSumberBaru} kode dari sumber yang baru tersambung → impor massal (bukan kode baru)`);

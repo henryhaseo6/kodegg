@@ -364,3 +364,29 @@ test("kode Discord: label wilayah hanya bila TAK pernah diumumkan untuk global",
   assert.deepEqual(lepasWilayahBilaUmum([{ game: "sdsgc", code: "JPONLY2026", regions: ["JP"] }], [{ game: "sdsgc", code: "jponly2026" }]), [{ game: "sdsgc", code: "JPONLY2026" }]);
   assert.deepEqual(lepasWilayahBilaUmum([{ game: "sdsgc", code: "JPONLY2026", regions: ["JP"] }], []), [{ game: "sdsgc", code: "JPONLY2026", regions: ["JP"] }]);
 });
+
+// ── Server Discord komunitas (tak terbukti resmi: Diablo Immortal) ──────────
+test("server komunitas: kodenya bersumber 'Discord komunitas', bukan 'Discord resmi'", async () => {
+  const { fetchDiscordResmi, perkayaLama, SUMBER_KOMUNITAS } = await import("../src/sources/discord-resmi.mjs");
+  const { writeFile, mkdtemp } = await import("node:fs/promises");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const m = {
+    id: "90", channel_id: "995", timestamp: new Date(Date.now() - 864e5).toISOString(), content: "Use code __HELLSPAWN__ to recieve:\n• 1x Legendary Crest\n• 6x Ruby",
+    author: { username: "Diablo Immortal #announcements" }, message_reference: { guild_id: "1306678804848185344", channel_id: "1316441201821483008", message_id: "590" },
+  };
+  const c = catatPesan(m, new Map());
+  assert.equal(c.game, "diablo");
+  assert.equal(c.komunitas, true);
+  const dir = await mkdtemp(join(tmpdir(), "kodegg-uji-"));
+  const feedPath = join(dir, "feed.json");
+  await writeFile(feedPath, JSON.stringify({ pesan: [c] }));
+  const r = await fetchDiscordResmi({ games: { diablo: { name: "Diablo Immortal" } }, feedPath });
+  const it = r.items.find((x) => x.game === "diablo");
+  assert.equal(it.source, SUMBER_KOMUNITAS);
+  assert.equal(it.reward, "1x Legendary Crest, 6x Ruby");
+  // Pengumuman lama komunitas hanya menambah sumber "Discord komunitas"
+  const items = [{ game: "diablo", code: "OLDCODE", sources: ["pocketgamer"] }];
+  perkayaLama(items, [{ game: "diablo", code: "OLDCODE", url: "u", komunitas: true }]);
+  assert.deepEqual(items[0].sources, ["pocketgamer", "Discord komunitas"]);
+});

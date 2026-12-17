@@ -82,6 +82,7 @@ export function asalPesan(m, peta) {
     server: s?.server ?? m?.author?.username ?? null,
     url: ref.channel_id && ref.message_id ? `https://discord.com/channels/${ref.guild_id}/${ref.channel_id}/${ref.message_id}` : null,
     ...(s?.mode ? { mode: s.mode } : {}),
+    ...(s?.komunitas ? { komunitas: true } : {}),
   };
 }
 
