@@ -57,8 +57,10 @@ export function catatPesan(m, kita) {
   // Pesan sistem "X has added <server> #<channel> to this channel" (type 12):
   // tanda sebuah Follow tersambung — dicatat supaya kelihatan server mana saja
   // yang sudah masuk feed, bukan sebagai pengumuman.
-  if (m.type === 12) return { id: m.id, waktu: m.timestamp ?? null, jenis: "follow", server: m.content ?? null, kandidat: [] };
+  // message_reference pesan ini menunjuk server asal yang di-Follow → game-nya
+  // ikut dicatat (dulu kosong, jadi daftar Follow tampil tanpa nama game).
   const asal = asalPesan(m, PETA_SERVER);
+  if (m.type === 12) return { id: m.id, waktu: m.timestamp ?? null, jenis: "follow", game: asal?.game ?? null, platform: asal?.platform ?? null, server: m.content ?? null, kandidat: [] };
   const teks = teksPesan(m);
   const kenal = asal?.game ? kita.get(asal.game) : null;
   return {
