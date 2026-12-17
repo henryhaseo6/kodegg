@@ -81,6 +81,6 @@ test("channel feed: semua channel kode-resmi* di server, urut posisi, channel ut
 });
 
 test("pesan sistem Follow (type 12) dicatat sebagai follow, bukan pengumuman", () => {
-  const c = catatPesan({ id: "7", type: 12, timestamp: "2026-12-16T18:30:00Z", content: "Nosniy Games #updates" }, new Map());
-  assert.deepEqual(c, { id: "7", waktu: "2026-12-16T18:30:00Z", jenis: "follow", server: "Nosniy Games #updates", kandidat: [] });
+  const c = catatPesan({ id: "7", type: 12, timestamp: "2026-12-16T18:30:00Z", content: "Nosniy Games #updates", message_reference: { guild_id: "170261767480410112", channel_id: "5" } }, new Map());
+  assert.deepEqual(c, { id: "7", waktu: "2026-12-16T18:30:00Z", jenis: "follow", game: "rivals", platform: "roblox", server: "Nosniy Games #updates", kandidat: [] });
 });
