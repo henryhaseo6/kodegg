@@ -283,3 +283,25 @@ test("ACX 3 Mei: 'USE CODE: X 40 rerolls + gems' tanpa 'for', hadiah tanpa kata 
   assert.deepEqual(k("use code: **DUAJAM** for 2x Luck (30 minutes)").map((x) => x[1]), ["2x Luck (30 minutes)"], "kurung berangka tetap");
   assert.deepEqual(k("USE CODE: please wait 5 minutes"), [], "e4 butuh bentuk kode jelas");
 });
+
+test("ACX Des 2025–Apr 2026: masa berlaku relatif, kode bertanda + keterangan di daftar, RJO, 'New Code:' di tengah baris", () => {
+  const asal = "Anime Crusaders X #「📢」announcements";
+  const k = (t, w) => kodeDariPengumuman(t, { asal, waktu: w }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  assert.deepEqual(k("In total we had 3 new codes today:\n\n\"Thanksfor12kFromAlan\" 35 rrs ( Newest code )\n\"MerryChristmas2025\" 50 rrs  + a lot of gems and GINGERBREAD\n\nThese codes will expire in 24 hours so i recommend redeeming them now", "2025-12-25T14:28:47Z"),
+    [["Thanksfor12kFromAlan", "35 rrs", "2025-12-26T14:28:47.000Z"], ["MerryChristmas2025", "50 rrs + a lot of gems and GINGERBREAD", "2025-12-26T14:28:47.000Z"]]);
+  assert.deepEqual(k("here's a quick code for a free starter bundle + more rewards:\n\n“FreeBundle”  (Expires in about 24hrs)", "2025-12-24T04:10:16Z"), [["FreeBundle", null, "2025-12-25T04:10:16.000Z"]]);
+  assert.deepEqual(k("Redeem code: **LAZYMYHAZ** for a custom april fools skin + **50 rrs**\n\n# ( Only available for 18 hours! )", "2026-04-03T12:00:34Z"),
+    [["LAZYMYHAZ", "custom april fools skin + 50 rrs", "2026-04-04T06:00:34.000Z"]]);
+  assert.deepEqual(k("Use code: **RJO** for 50 rerolls, stat cubes, 3k gems, 10k Bizarre tokens and more", "2026-04-25T07:46:16Z"), [["RJO", "50 rerolls, stat cubes, 3k gems, 10k Bizarre tokens and more", null]]);
+  assert.deepEqual(k("Fixed hill spots in Culling Games map. New Code: **NoHillsBugFixed** (only in new servers) <@&8>", "2026-04-19T03:03:04Z"), [["NoHillsBugFixed", null, null]]);
+  assert.deepEqual(k("Don't forget to use the code:\n**WEEKENDEVENTEARLY** if you haven't already!", "2026-01-19T21:22:35Z"), [["WEEKENDEVENTEARLY", null, null]]);
+  assert.deepEqual(k("***Use code : FinalHalloweenRestock for a jump start***", "2025-12-24T14:36:53Z"), [["FinalHalloweenRestock", null, null]]);
+  // durasi event/boost bukan masa berlaku kode; 3 huruf tanpa tanda bukan kode
+  assert.deepEqual(k("The boost event will expire in 48 hours! Use code: **NEWBOOST1**", "2026-01-01T00:00:00Z"), [["NEWBOOST1", null, null]]);
+  assert.deepEqual(k("Use code: RJO for 50 rerolls", "2026-04-25T07:46:16Z"), []);
+});
+
+test("mention berbentuk teks di ujung baris 'New Code:' ('… (only in new servers) @Code Campers')", () => {
+  const k = (t) => kodeDariPengumuman(t, { asal: "Anime Crusaders X #announcements" }).kode.map((x) => x.code);
+  assert.deepEqual(k("Fixed hill spots in Culling Games map. New Code: **NoHillsBugFixed** (only in new servers) @Code Campers"), ["NoHillsBugFixed"]);
+});
