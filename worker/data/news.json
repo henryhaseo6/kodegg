@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-17T03:03:26.276Z",
+  "updatedAt": "2026-12-17T04:03:44.947Z",
   "counts": {
-    "active": 88,
+    "active": 87,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
+        "id": "Mendekati Star Rail — Astra Yao: Astra, dengan Suara Astral | Honkai: Star Rail"
+      },
+      "excerpt": {
+        "en": "Legend has it that on the final day of creating the cosmos, God declared, \"Let there be astral music!\" And so, Astra Yao was born. ※ The stats displayed in the combat demo is for r",
+        "id": "Legenda mengatakan bahwa pada hari terakhir penciptaan alam semesta, dewa berfirman, \"Jadilah musik astral!\" Maka lahirlah Astra Yao. ※ Nilai spesifik yang ditampilkan dalam demons"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/17/0/3563bfce4e8eaa579ce74ba4ddc2df1e_6529997423280846410.jpeg",
+      "url": "https://www.hoyolab.com/article/47838673",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-17T04:00:03.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -628,22 +644,6 @@
       "url": "https://www.hoyolab.com/article/47758881",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T12:45:07.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Innominate Negative | Hearthlorn",
-        "id": "Negatif Tanpa Nama | Hearthlorn"
-      },
-      "excerpt": {
-        "en": "A hearth-lorn captain will return to the place he drowned. Welcome to Terra Innominata.",
-        "id": "Kapten yang kehilangan kampung halamannya akan berlayar kembali ke tempat di mana dia tenggelam. Selamat datang di Terra Innominata."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/52b3cae105e71db26d5bbe0f79e6d91c_112406720249665432.png",
-      "url": "https://www.hoyolab.com/article/47758810",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T12:40:06.000Z"
     },
     {
       "game": "hsr",
@@ -1396,7 +1396,9 @@
       "url": "https://www.hoyolab.com/article/47536574",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-23T02:00:01.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -1411,10 +1413,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/16/4c3e6940adf3b39a614417cdfc28226c_120763908412349313.jpg",
       "url": "https://www.hoyolab.com/article/47472245",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-17T04:00:03.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-17T04:00:03.000Z",
+      "archivedAt": "2026-12-17T04:03:44.947Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -4796,23 +4797,6 @@
       "url": "https://www.hoyolab.com/article/45786210",
       "source": "HoYoLAB",
       "publishedAt": "2026-07-09T05:00:07.000Z",
-      "archivedAt": "2026-08-08T05:01:18.068Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "[Tideforge Reverbs] Reverb Weapon Convene",
-        "id": "[Tideforge Reverbs] Reverb Weapon Convene"
-      },
-      "excerpt": {
-        "en": "During the event, selectable 5-Star Weapons: Verdant Summit, Stringmaster, Ages of Harvest, Blazing Brilliance, Rime-Draped Sprouts, Verity's Handle, and 4-Star Weapons: Dauntless ",
-        "id": "During the event, selectable 5-Star Weapons: Verdant Summit, Stringmaster, Ages of Harvest, Blazing Brilliance, Rime-Draped Sprouts, Verity's Handle, and 4-Star Weapons: Dauntless "
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783526400000/lusfvsk8jii8a44bkq-1783570246928.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5076",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-09T04:11:10.000Z",
       "archivedAt": "2026-08-08T05:01:18.068Z"
     }
   ]
