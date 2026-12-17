@@ -964,3 +964,75 @@ Kode:
 - **sorryfordelay** — TERKONFIRMASI — sumber lain menulisnya Sorryfordelay → Kode resmi, Sorryfordelay jadi ejaan lain
 Catatan AI: Empat kode dari baris "Use codes:" dicatat tanpa hadiah karena deskripsi tidak menyebut hadiah per kode.
 
+## 2026-12-17 20:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 3 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **bbtd** · Brainrot Tower Defense — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Anime Dimensions · 7533 pemain · [deskripsi](https://www.roblox.com/games/6938803436/)
+Versi 2026-12-17 20:03 UTC · berubah +10/−13 baris
+  + `🎄 CHRISTMAS UPDATE PART 2`
+  + `🌸 SHRINE MAIDEN GACHA`
+  + `⚔️ WEAPON SKINS`
+  + `💎 WEEKEND BONUS`
+  + `👑 KING NYX`
+  + `🛒 SNOWFLAKE SHOP`
+  + `🎁 CHRISTMAS DIMENSION`
+  + `⚙️ NEW SETTINGS`
+  + `🎄 CHRISTMAS EVENT STARTS DECEMBER 24`
+  + `🎆 NEW YEAR 2027 · STARTS JANUARY 1`
+  − `🎄 CHRISTMAS UPDATE PART 1 (December 7, 2026)`
+  − `FREE CODE: CHRISTMASPART1 (500 Gems, 500 Raid Tokens, 1 Hour All Boosts)`
+  − `❄️ CHRISTMAS EVENT`
+  − `🎄 CHRISTMAS 2026 DIMENSION`
+  − `❄️ CHRISTMAS 2026 RAID`
+  − `🎁 CHRISTMAS GACHA`
+  − `⏰ CHRISTMAS PLAYTIME REWARDS`
+  − `🎄 CHRISTMAS RETURNS`
+  − `⚔️ COMBAT`
+  − `🃏 CARD ICONS`
+  − `📚 COLLECTION`
+  − `⚖️ BALANCE`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. Baris 'CHRISTMAS EVENT', 'NEW YEAR 2027' dan nama item/event adalah judul update, bukan kode yang diketik.
+
+### Brainrot Tower Defense · 152 pemain · [deskripsi](https://www.roblox.com/games/111199269199811/)
+Versi 2026-12-17 20:03 UTC · berubah +12/−14 baris
+  + `🗣️ Welcome to Brainrot Tower Defense`
+  + `👍 Like the game and join the group`
+  + `How to Play:`
+  + `🦈 Place your Brainrot!`
+  + `💰 Defeat enemies to earn money!`
+  + `🚀 Evolve your Brainrot!`
+  + `🎉 Win the battle!!!! 🎉`
+  + `🤼‍♂Invite your friends to help you defend your base!`
+  + `🚀 RELEASE CODE:  bbtd`
+  + `📝Join the Social Links to see Announcement and Updates`
+  + `🛠️ Weekly Updates`
+  + `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+  − `[Mateoo Pass]!`
+  − `🧬 3 New Units!`
+  − `🧂 Raram + Evolution (Mythic)`
+  − `🍯 Garama + Evolution (Mythic)`
+  − `📷 Shpioniro Golubiro + Evolution (Secret)`
+  − `📅 Updates Saturday @ 1 PM EST`
+  − `👍 HUGE UPDATE AT 40,000 LIKES`
+  − `💎 Premium players get 2x gems in the AFK zone!`
+  − `Welcome To Brainrot Tower Defense!`
+  − `🚀 Summon Italian Brainrot animals to fight enemies!`
+  − `🔥 Beat multiple difficulties for rewards!`
+  − `🤩 Level up and evolve animals to make them stronger!`
+Kode:
+- BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 'RELEASE CODE:  bbtd' ditulis dengan label RELEASE CODE, jadi bbtd diambil sebagai kode. Tidak ada hadiah yang disebut.
+
+### Cast For Fish · 1019 pemain · [deskripsi](https://www.roblox.com/games/131424283721618/)
+Versi 2026-12-17 20:03 UTC · berubah +2/−2 baris
+  + `🌊 27 ZONES to reach, from sunny Shallows to the misty Dragon Springs`
+  + `🐟 290 FISH to discover, from tiny minnows to sea gods bigger than the map`
+  − `🌊 23 ZONES to reach, from sunny Shallows to the glowing Mystic Grove`
+  − `🐟 230 FISH to discover, from tiny minnows to sea gods bigger than the map`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. Deskripsi hanya memuat fitur game dan ajakan like/favorite.
+
