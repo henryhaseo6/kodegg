@@ -73,7 +73,8 @@ async function main() {
     // di semua game), dan aksesnya memakai User-Agent browser — melanggar aturan
     // proyek "jangan menyamar UA". Kode yang HANYA dari sumber ini diarsip
     // ("hilang") di game yang masih punya sumber lain; The Legend of Neverland
-    // (satu-satunya sumbernya) dipensiunkan di src/games.mjs. Adapternya
+    // (satu-satunya sumbernya) kini dari Discord resmi saja (codeSource "discord"
+    // di src/games.mjs). Adapternya
     // (src/sources/redeemtracker.mjs) disimpan untuk dinyalakan lagi bila pulih.
     Promise.resolve({ items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0 }),
     fetchEditorial({ games: GAMES, log }),
@@ -124,6 +125,8 @@ async function main() {
     ...rct.covered,
     ...edi.covered,
     ...curated.covered,
+    // Hanya game yang satu-satunya sumbernya Discord resmi (codeSource "discord").
+    ...dc.covered,
   ]);
 
   // Urutan penting untuk dedup reward: sumber resmi/live menang atas curated.

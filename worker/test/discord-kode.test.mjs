@@ -397,3 +397,28 @@ test("kata 'code' di dalam TAUTAN (toko afiliasi WOS ?code=) bukan konteks kode 
   assert.equal(kodeDariPengumuman("New gift code below! https://example.com/x", { asal: "X #news" }).konteks, true);
   assert.deepEqual(kodeDariPengumuman("Claim now: https://wos-giftcode.centurygames.com/?code=WOSXMAS26", { asal: "X #news" }).kode.map((k) => k.code), ["WOSXMAS26"]);
 });
+
+// The Legend of Neverland Global (18 Des 2026) — format dari 42 pengumuman berkode di
+// #important, #official-news, #event, #random-giveaway (Sep 2022–Nov 2026).
+test("TLoN: format pengumuman kode The Legend of Neverland", () => {
+  const k = (t, waktu = "2026-11-26T10:00:08Z") => kodeDariPengumuman(t, { asal: "The Legend of Neverland Global #random-giveaway", waktu }).kode.map((x) => [x.code, x.endsAt]);
+  // "on" ganda di tanggal: "expire on on 31st December, 2026"
+  assert.deepEqual(k("Gift Code: **GOBBLE26**\n\nNotes:\n1. The redeem code will expire on on 31st December, 2026. Remember to use it before then!"), [["GOBBLE26", "2026-12-31T23:59:59.000Z"]]);
+  // "will be expired on 10th July" (tanpa tahun → tahun pengumuman)
+  assert.deepEqual(k("Plus, here's a code for you:\n\n**BlackDye**\n\nThe code will be expired on 10th July. Please use it on time. Have a nice dye!", "2023-07-04T03:01:15Z"), [["BlackDye", "2023-07-10T23:59:59.000Z"]]);
+  // ≤2 kata di depan "Gift Code", "for <siapa>" sebelum titik dua
+  assert.deepEqual(k("🌸 S25 Flower Fairy Season Preview: Delphinium\n🎁 Preview Gift Code: **DELPHIN**"), [["DELPHIN", null]]);
+  assert.deepEqual(k("🎁 Gift Code for All Adventurers: SUNRISE\nDon’t miss out—join the adventure and shine bright!"), [["SUNRISE", null]]);
+  // Kode tebal membuka pesan, kalimat sesudahnya menyebut kode
+  assert.deepEqual(k("**BLKWHT**\n\nWhite and black dye code for you."), [["BLKWHT", null]]);
+  // Baris kode diawali emoji di bawah judul "redeem code:"
+  assert.deepEqual(k("To celebrate this milestone, here's a special redeem code:\n🔑 SOFT4TH\n\n📌 Notes:\n1. The redeem code will expire on September 30, 2026, at 23:59."), [["SOFT4TH", "2026-09-30T23:59:59.000Z"]]);
+  // Kode bertanda tepat sesudah "code:" di ujung kalimat panjang
+  assert.deepEqual(k("🎃 Get into the Halloween spirit with our special dye code: **DYEWISP** 🕸️\n\n📌 Notes:\n1. The redeem code will expire on 30th Nov, 2025.", "2025-10-09T06:35:02Z"), [["DYEWISP", "2025-11-30T23:59:59.000Z"]]);
+  // Kalimat berkode diakhiri 👇 lalu kode; judul "**Note:**" sesudahnya BUKAN kode
+  assert.deepEqual(k("Here's a little reward in form of a redeem code for all the inconveniences caused. 👇\n\n**Peak717**\n\n**Note:**\n1. The redeem code will expire on 20th July at 23:59.", "2023-07-17T04:15:36Z"), [["Peak717", "2023-07-20T23:59:59.000Z"]]);
+  // Baris kode diawali 👉 sesudah kalimat berkode
+  assert.deepEqual(k("Also, a redeem code for this season! 🌙\n👉 **TalesBND**\nUnlock the unknown – use the code and begin your tale beyond!\n📌Notes:\n1. The redeem code will expire on August 31st, 2025.", "2025-08-19T01:50:24Z"), [["TalesBND", "2025-08-31T23:59:59.000Z"]]);
+  // Kode April Mop yang ditulis terbalik "(fake)" tidak dibaca
+  assert.deepEqual(k("🔷 Gift Code: 1ꞀIЯ٩A (fake)\n\n📌 Notes:\n1. The redeem code will expire on 30th April, 2026.", "2026-04-01T13:42:10Z"), []);
+});
