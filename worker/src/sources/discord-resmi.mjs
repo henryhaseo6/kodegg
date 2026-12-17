@@ -11,8 +11,11 @@
 //  - masa berlaku yang ditulis developer ("Valid Until") yang sudah lewat → mati;
 //  - pengumuman "Old codes are expired / All older codes are gone" mematikan
 //    kode Discord game itu dari pengumuman SEBELUMNYA.
-// Sumber ini pelengkap: tak pernah meng-cover game, jadi tak bisa mengarsipkan
-// kode dari sumber lain.
+//  - masa berlaku resmi yang MASIH berjalan menahan kode tetap aktif melewati
+//    30 hari (The Legend of Neverland GOBBLE26: diumumkan 26 Nov, berlaku s.d. 31 Des).
+// Sumber ini pelengkap: tak meng-cover game, jadi tak bisa mengarsipkan kode dari
+// sumber lain — KECUALI game yang satu-satunya sumbernya Discord resmi
+// (games.mjs codeSource "discord"), lihat fetchDiscordResmi.
 import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { pesanManual } from "../pengumuman-manual.mjs";
@@ -102,14 +105,18 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       for (const daftar of [mati, habis]) {
         for (let i = daftar.length - 1; i >= 0; i--) if (daftar[i].game === g && daftar[i].code.toLowerCase() === k.code.toLowerCase()) daftar.splice(i, 1);
       }
+      // Batas waras: tanggal ≤ 1 tahun sesudah pengumuman — tahun yang salah baca
+      // tak menghidupkan kode lama.
+      const masihBerlaku = !T && item.endsAt && Date.parse(item.endsAt) > now && Date.parse(item.endsAt) - t <= 366 * 864e5;
+      const ke = tujuan === lama && masihBerlaku ? aktif : tujuan;
       if (lewat) mati.push(item);
       else {
-        tujuan.set(g, [...(tujuan.get(g) ?? []), item]);
+        ke.set(g, [...(ke.get(g) ?? []), item]);
         // Kode cepat habis (kuota kecil / "expires soon") yang sudah lewat
         // jendelanya: kemungkinan besar habis. Tetap mengonfirmasi bila sumber
         // lain masih mencatatnya aktif (`lama`), dan juga dicatat di `habis`
         // supaya masuk ARSIP bila tak ada sumber lain yang mencatatnya.
-        if (T && tujuan === lama) habis.push({ ...item, habisSejak: new Date(t + batasCek).toISOString() });
+        if (T && ke === lama) habis.push({ ...item, habisSejak: new Date(t + batasCek).toISOString() });
       }
     }
   }
@@ -137,7 +144,13 @@ export async function bacaVoteKuota(path) {
 export async function fetchDiscordResmi({ games, feedPath, votePath = feedPath && resolve(dirname(feedPath), "vote-kuota.json"), now = Date.now(), log = () => {} }) {
   const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0, lama: [], habisItems: [] };
   const vote = votePath ? await bacaVoteKuota(votePath) : {};
-  const { aktif, lama, mati, habis } = kodeDiscord(await bacaFeed(feedPath), { platform: "mobile", now, divote: new Set(Object.keys(vote)) });
+  const feed = await bacaFeed(feedPath);
+  const { aktif, lama, mati, habis } = kodeDiscord(feed, { platform: "mobile", now, divote: new Set(Object.keys(vote)) });
+  // Game yang SATU-SATUNYA sumbernya Discord resmi (games.mjs codeSource "discord",
+  // mis. The Legend of Neverland sejak redeem-code-tracker dicabut 17 Des 2026):
+  // feed meng-cover gamenya, supaya kode yang tak lagi diumumkan bisa diarsip.
+  // Feed kosong / tak terbaca → tak meng-cover (kode dipertahankan, bukan diarsip).
+  if (feed.pesan?.length) for (const [id, g] of Object.entries(games)) if (g.codeSource === "discord") hasil.covered.add(id);
   // Pengumuman >30 hari: cuma untuk diperkaya ke kode yang sumber lain masih
   // catat aktif (lihat perkayaLama), tak pernah jadi item sendiri.
   for (const [, daftar] of lama) hasil.lama.push(...daftar);

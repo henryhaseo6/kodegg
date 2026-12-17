@@ -358,6 +358,18 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-11-03T02:35:01Z", id: "1567004144055881902",
       teks: "@everyone\n\n# Thank You for 100K Likes & 500K Group Members!\nWe've officially reached 100,000 Likes and 500,000 Group Members! To celebrate these milestones, we're releasing two new codes as a thank you for your continued support!\n\nCode: **100KLIKES**\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Reputation\n- Basketballs Banner\n\nCode: **500KMEMBERS**\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Badge EXP\n- Scheme Banner\n\nWe appreciate everyone's continued support of Practical Basketball. Thank you for helping us reach these milestones, and we look forward to bringing you more updates and content!\n\n**IMPORTANT:** To redeem these codes, make sure you've joined our Roblox group, liked the game, and entered a new server (or your Private Gym)" },
   ].map(({ id, ...e }) => ({ game: "practical-basketball", platform: "roblox", server: "Practical's Games #announcements", url: `https://discord.com/channels/1060059704925098054/1060071649870884885/${id}`, ...e })),
+  // The Legend of Neverland — #random-giveaway, sebelum Follow tersambung (screenshot
+  // pemilik situs 18 Des 2026: 42 pengumuman berkode di #important, #official-news,
+  // #event, #random-giveaway, Sep 2022–Nov 2026). Hanya GOBBLE26 yang masih berlaku;
+  // EERIE26 dicatat supaya vonis matinya resmi (s.d. 30 Nov). Sisanya sudah lewat
+  // tanggalnya, atau tanpa tanggal dan >30 hari (BLKWHT, DYE0709, B1W1DYE, TLON4th,
+  // DELPHIN) — format-formatnya jadi tes (discord-kode.test.mjs).
+  ...[
+    { waktu: "2026-11-26T10:00:08Z", id: "1575451083403165736",
+      teks: "Happy Thanksgiving 2026, Adventurers! @everyone\n\nAs the season of gratitude begins, we've prepared a little Thanksgiving gift for you! Use the gift code below to claim your present in The Legend of Neverland!\n\nGift Code: **GOBBLE26**\n\nThank you for being part of our journey through Cabala. We're grateful to have you with us!\n\nNotes:\n1. The redeem code will expire on on 31st December, 2026. Remember to use it before then!\n2. Redeem the code via Settings → Redeem Code.\n3. The code is case sensitive." },
+    { waktu: "2026-10-31T12:00:33Z", id: "1566059300911317166",
+      teks: "A spooky mist rolls over Cabala, and the shadows are coming alive, adventurers! @everyone\nUnwrap your treats and summon some hauntingly good rewards this Halloween!\n\nGift Code: EERIE26\n\nA creepy charm and hidden wonders await your discovery this Halloween season!\nNotes:\n1. The redeem code will expire on November 30th, 2026. Be sure to use it in time!\n2. You can redeem the code on the Settings page -> Redeem Code\n3. Please note that the code is case-sensitive" },
+  ].map(({ id, ...e }) => ({ game: "tlon", platform: "mobile", server: "The Legend of Neverland Global #random-giveaway", url: `https://discord.com/channels/961211379472293908/962952537378521109/${id}`, ...e })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */

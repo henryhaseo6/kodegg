@@ -99,7 +99,8 @@ function selisihZona(zona, y, m, d) {
 const UTC = "\\s*(?:\\(?\\s*UTC\\s*([+-]\\d{1,2})?\\s*\\)?)?";
 // "until" sendiri ikut: Sword x Staff "Valid Period: Until December 22, 00:00 (UTC-5)".
 // Aman — pola di bawah mensyaratkan nama bulan/tanggal tepat sesudahnya.
-const KATA = "\\b(?:valid\\s+(?:until|till|thru|through)|expires?(?:\\s+on)?|expiry|ends?|until)\\b[^A-Za-z0-9]*";
+// "expire on on 31st December" (TLoN: "on" ganda) dan "will be expired on 10th July" ikut.
+const KATA = "\\b(?:valid\\s+(?:until|till|thru|through)|(?:expires?|be\\s+expired)(?:\\s+on){0,2}|expiry|ends?|until)\\b[^A-Za-z0-9]*";
 // [bulan, tgl, tahun, jam, menit] — "Dec. 20, 23:59", "December 31, 2026, 08:59", "Jan 5 at 10:00"
 const TGL = "([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?";
 // Pola pernyataan masa berlaku, URUT PRIORITAS (dipakai tanggalBerlaku).
@@ -138,7 +139,7 @@ const POLA_BERLAKU = [
   // Bulan dulu: "Valid Until: Dec. 20, 23:59 (UTC+0)".
   { rx: new RegExp(`${KATA}${TGL}${UTC}`, "gi"), bulan: (m) => m.slice(1, 7) },
   // Tanggal dulu (tweet NIKKE): "Redemption Period\nUntil 24 Nov, 23:59 (UTC+9)".
-  { rx: new RegExp(`\\b(?:until|till|valid\\s+until|expires?(?:\\s+on)?|expiry)\\b[^\\S\\n]*:?[^\\S\\n]*(\\d{1,2})(?:st|nd|rd|th)?\\s+([A-Za-z]{3,9})\\.?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?${UTC}`, "gi"), bulan: (m) => [m[2], m[1], m[3], m[4], m[5], m[6]] },
+  { rx: new RegExp(`\\b(?:until|till|valid\\s+until|(?:expires?|be\\s+expired)(?:\\s+on){0,2}|expiry)\\b[^\\S\\n]*:?[^\\S\\n]*(\\d{1,2})(?:st|nd|rd|th)?\\s+([A-Za-z]{3,9})\\.?(?:,?\\s*(\\d{4}))?(?:,?\\s*(?:at\\s+)?(\\d{1,2}):(\\d{2}))?${UTC}`, "gi"), bulan: (m) => [m[2], m[1], m[3], m[4], m[5], m[6]] },
   // Bulan/tanggal angka sesudah "~" (tweet NIKKE): "Redemption Period\n📅 ~ 7/22 23:59 (UTC+9)".
   // NIKKE global menulis bulan/tanggal (8/1 = 1 Agustus); angka pertama >12 → tanggal/bulan.
   { rx: new RegExp(`\\b(?:redemption\\s+period|validity(?:\\s+period)?|valid(?:\\s+period)?|event\\s+period|period)\\b[^\\n~]{0,20}\\n?[^\\n~]{0,8}~\\s*(\\d{1,2})\\/(\\d{1,2})(?:\\/(\\d{4}))?(?:,?\\s*(\\d{1,2}):(\\d{2}))?${UTC}`, "giu"),
@@ -373,7 +374,9 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       // Juga sesudah kalimat pembuka di baris yang sama ("Fixed hill spots in Culling
       // Games map. New Code: **NoHillsBugFixed** (only in new servers)").
       const la = l.replace(/^(?:\s*(?:<@[!&]?\d+>|@everyone|@here))+\s*/, "").replace(/^[^\n]*?[.!?]\s+(?=(?:new\s+|gift\s+|redeem\s+)?codes?\s*[:：])/i, "");
-      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*|free\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`"“'‘\\s]*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+)|\\s+for\\s+(.+)|\\s*\\([^)]*\\))?(?:\\s*(?:<@[!&]?\\d+>|<#\\d+>|@[\\p{L}\\p{N}][^\\n]*|<a?:\\w+:\\d+>|[\\p{Extended_Pictographic}\\uFE0F\\u200D]))*\\s*$`, "iu"));
+      // TLoN: "Preview Gift Code: **DELPHIN**", "Gift Code for All Adventurers: SUNRISE" —
+      // ≤2 kata di depan "gift/redeem code" dan "for <siapa>" sebelum titik dua.
+      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:(?:[\\p{L}'’-]+\\s+){0,2}(?:gift|redeem|redemption)\\s*|new\\s*|free\\s*)?codes?!?(?:\\s+for\\s+(?:all\\s+)?(?:our\\s+)?\\p{L}+)?|rc)\\s*[:：]\\s*[*_\`"“'‘\\s]*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+)|\\s+for\\s+(.+)|\\s*\\([^)]*\\))?(?:\\s*(?:<@[!&]?\\d+>|<#\\d+>|@[\\p{L}\\p{N}][^\\n]*|<a?:\\w+:\\d+>|[\\p{Extended_Pictographic}\\uFE0F\\u200D]))*\\s*$`, "iu"));
       if (a) {
         // "Reward: …" atau "Redeem it for **1 Ghost Key** and **250 candy**. Go flip…" (Huss Valley).
         const lanjut = /^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "")
@@ -391,12 +394,20 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //    pertama yang bukan kode. Hanya bentuk yang jelas kode (ada angka/kapital).
       //    Tweet Infinity Nikki: "🎂 *Redeem Code 2:*" lalu kodenya, lalu
       //    "Reward: Diamond 126" — baris hadiah tepat sesudah kode ikut diambil.
-      if (/\bcodes?\b[^:]*:[*_\s]*$/i.test(l)) {
+      //    TLoN: kalimat yang menyebut kode diakhiri panah ke bawah ("…redeem code
+      //    for all the inconveniences caused. 👇", "Unlimited this time!👇"), atau
+      //    baris kodenya diawali panah ("Also, a redeem code for this season! 🌙" lalu
+      //    "👉 TalesBND").
+      const panahBawah = /\bcodes?\b[^\n]*(?:\u{1F447}|\u2B07|\u2935)[\uFE0F\p{Extended_Pictographic}\s]*$/iu.test(l);
+      const panahKanan = /\bcodes?\b/i.test(l) && /^\s*(?:\u{1F449}|\u27A1\uFE0F?|→)\s*\S/u.test(baris.slice(i + 1).find((b) => b.trim()) ?? "");
+      if (/\bcodes?\b[^:]*:[*_\s]*$/i.test(l) || panahBawah || panahKanan) {
         let j = i + 1, dapat = 0;
         while (j < baris.length) {
           // "• KODE", "1. 「KODE」" (NIKKE: "Redemption Code:" lalu daftar bernomor)
-          const x = rapikan(baris[j].trim().replace(/^#{1,3}\s+/, "").replace(/^[•\-*·▸►\s]+/, "").replace(/^\d{1,2}[.)]\s*/, ""));
+          const x = rapikan(baris[j].trim().replace(/^#{1,3}\s+/, "").replace(/^(?:[\p{Extended_Pictographic}\uFE0F\u200D]|→)+\s*/u, "").replace(/^[•\-*·▸►\s]+/, "").replace(/^\d{1,2}[.)]\s*/, ""));
           if (!x) { j++; continue; }
+          // Baris judul berikutnya ("**Note:**", "Notes:") = daftar kode selesai.
+          if (/[:：][*_\s]*$/.test(baris[j].trim())) break;
           // Kode huruf kecil biasa (Guardian Tales "**specialxmastream**") hanya
           // bila barisnya ditebalkan / di dalam `backtick` — tanda kode.
           const tegas = /^(\*\*|__|`)[^*_`\s]+\1$/.test(baris[j].trim());
@@ -507,6 +518,18 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       {
         const it = tanpaFormat(l).match(new RegExp(`^[^\\p{L}\\p{N}]*(.+?)\\s*\\(\\s*(?:use|redeem)\\s+(?:the\\s+)?code\\s*:?\\s*["“]?(${KODE})["”]?\\s*\\)`, "iu"));
         if (it && jelasKode(rapikan(it[2]))) { tambah(it[2], rapikan(it[1])); continue; }
+      }
+      // a4) TLoN: "Get into the Halloween spirit with our special dye code: **DYEWISP** 🕸️" —
+      //     kode BERTANDA (tebal/backtick) tepat sesudah "code:" di akhir baris.
+      {
+        const a4 = l.match(new RegExp(`\\bcodes?\\s*[:：]\\s*(\\*\\*|__|\`)(${KODE})\\1[\\s\\p{Extended_Pictographic}\\uFE0F\\u200D]*$`, "iu"));
+        if (a4 && layak(rapikan(a4[2]))) { tambah(a4[2], null); continue; }
+      }
+      // a5) TLoN: pesan DIBUKA kode tebal sendirian ("**BLKWHT**") lalu kalimat yang
+      //     menyebut kode ("White and black dye code for you.").
+      {
+        const tebal = l.match(new RegExp(`^(\\*\\*|__|\`)(${KODE})\\1$`));
+        if (tebal && baris.slice(0, i).every((b) => !b.trim()) && /\bcodes?\b/i.test(baris.slice(i + 1).find((b) => b.trim()) ?? "") && jelasKode(rapikan(tebal[2]))) { tambah(tebal[2], null); continue; }
       }
       // e5) "here's a code for some **free gems and coins:** `SPIKEIT`" (Huss Valley) —
       //     hadiah = frasa antara "code for" dan titik dua, bila menyebut item.

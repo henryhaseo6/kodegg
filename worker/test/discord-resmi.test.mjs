@@ -1,7 +1,10 @@
 // Kode aktif dari pengumuman Discord resmi (src/sources/discord-resmi.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDiscord } from "../src/sources/discord-resmi.mjs";
+import { kodeDiscord, fetchDiscordResmi } from "../src/sources/discord-resmi.mjs";
+import { mkdtemp, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
 
 const NOW = Date.parse("2026-12-17T12:00:00Z");
@@ -79,4 +82,28 @@ test("AoTR manual: kode permanen (WZINS, TERRA70K) tak divonis mati; kode berbat
   assert.deepEqual(nama(lama.get("attack-on-titan-revolution") ?? []), ["TERRA70K", "WZINS"]);
   assert.ok((lama.get("attack-on-titan-revolution") ?? []).every((k) => k.permanen && k.endsAt === null));
   assert.deepEqual(nama(aktif.get("attack-on-titan-revolution") ?? []), ["LIKES1M500K"]);
+});
+
+test("masa berlaku resmi yang masih berjalan menahan kode aktif melewati 30 hari (maks. 1 tahun)", () => {
+  const feed = { pesan: [
+    p("1", "tlon", "2026-11-10T10:00:00Z", [{ code: "GOBBLE26", reward: null, endsAt: "2026-12-31T23:59:59Z" }]),
+    p("2", "tlon", "2026-11-10T10:00:00Z", [{ code: "TANPATGL", reward: null, endsAt: null }]),
+    // Tahun salah baca (>1 tahun sesudah pengumuman) tak menghidupkan kode lama.
+    p("3", "tlon", "2025-01-10T10:00:00Z", [{ code: "TAHUNSALAH", reward: null, endsAt: "2027-01-10T23:59:59Z" }]),
+  ] };
+  const { aktif, lama } = kodeDiscord(feed, { platform: "roblox", now: NOW, manual: [] });
+  assert.deepEqual(aktif.get("tlon").map((k) => k.code), ["GOBBLE26"]);
+  assert.deepEqual(lama.get("tlon").map((k) => k.code).sort(), ["TAHUNSALAH", "TANPATGL"]);
+});
+
+test("game yang sumbernya hanya Discord resmi (codeSource discord) di-cover feed; feed kosong tidak", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "kodegg-dc-"));
+  const games = { tlon: { name: "The Legend of Neverland", codeSource: "discord" }, afkj: { name: "AFK Journey", codeSource: "editorial" } };
+  const isi = join(dir, "isi.json");
+  await writeFile(isi, JSON.stringify({ pesan: [{ ...p("1", "tlon", "2026-12-16T00:00:00Z", [{ code: "GOBBLE26", reward: null, endsAt: "2026-12-31T23:59:59Z" }]), platform: "mobile" }] }));
+  const r = await fetchDiscordResmi({ games, feedPath: isi, votePath: null, now: NOW });
+  assert.deepEqual([...r.covered], ["tlon"]);
+  assert.deepEqual(r.items.filter((i) => i.game === "tlon").map((i) => i.code), ["GOBBLE26"]);
+  const kosong = await fetchDiscordResmi({ games, feedPath: join(dir, "tak-ada.json"), votePath: null, now: NOW });
+  assert.deepEqual([...kosong.covered], []);
 });

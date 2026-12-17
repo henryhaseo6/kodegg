@@ -247,7 +247,11 @@ export const GAMES = {
   },
   tlon: {
     name: "The Legend of Neverland",
-    codeSource: "redeemtracker",
+    // Sejak 18 Des 2026 SATU-SATUNYA sumber kodenya: Discord resmi (The Legend of
+    // Neverland Global, discord-sumber.mjs) — redeem-code-tracker berhenti update
+    // 19 Nov 2026 dan dicabut. Feed Discord meng-cover game ini (discord-resmi.mjs),
+    // jadi kode yang tak diumumkan di sana masuk arsip.
+    codeSource: "discord",
     redeemUrl: null,
     genres: ["mmorpg", "rpg", "adventure"],
     appleId: "com.arkgames.tlonglobal",

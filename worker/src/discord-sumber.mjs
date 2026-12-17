@@ -124,6 +124,28 @@ export const SERVER_RESMI = [
   // server ini tak bercentang verified. Pemilik situs memutuskan: tetap dibaca,
   // tapi sebagai sumber biasa "Discord komunitas" — tanpa label/badge resmi.
   { guildId: "1306678804848185344", game: "diablo", platform: "mobile", server: "Diablo Immortal", invite: "https://discord.gg/diabloimmortal", komunitas: true },
+  // PENGGANTI redeem-code-tracker (dicabut 17 Des 2026, berhenti update sejak 19 Nov).
+  // Tiap undangan dicek lewat API undangan Discord (semua punya channel pengumuman)
+  // dan dibuktikan dari sumber resmi:
+  //   Isekai — deskripsi App Store (Mars Era); Dragon Traveler — halaman Steam
+  //   (HongKong GameTree); Star Sailors — starsailors.com2us.com; Legend of Elements
+  //   — channel YouTube resmi @LegendofElementsOfficial; Mongil — App Store &
+  //   stardive.netmarble.com; Epic Seven — channel YouTube resmi (server VERIFIED);
+  //   AFK Journey — deskripsi channel YouTube resmi (discord.gg/afkjourney di header
+  //   channel sudah mati); TLoN — tlon.arkgames.com & App Store.
+  //   Ever Night: tanpa bukti resmi (hanya Facebook & yrlongxin.com di toko) →
+  //   komunitas, sampai ada bukti.
+  { guildId: "1039113542248431696", game: "isekai", platform: "mobile", server: "Isekai: Slow Life", invite: "https://discord.com/invite/YnKp2UXahQ" },
+  { guildId: "1410463801639305289", game: "dtrav", platform: "mobile", server: "Dragon Traveler", invite: "https://discord.gg/jkpe8kETsW" },
+  { guildId: "1403131179359797349", game: "starsail", platform: "mobile", server: "Star Sailors", invite: "https://discord.com/invite/vVQcyp76xS" },
+  { guildId: "1404357737105723422", game: "loe", platform: "mobile", server: "Legend of Elements", invite: "https://discord.gg/SfCyzJ3pkr" },
+  { guildId: "1358679255344615434", game: "mongil", platform: "mobile", server: "MONGIL: STAR DIVE", invite: "https://discord.com/invite/stardive" },
+  { guildId: "595385354908073984", game: "e7", platform: "mobile", server: "Epic 7 Official Discord", invite: "https://discord.gg/8FeByWG" },
+  { guildId: "988289998438690829", game: "afkj", platform: "mobile", server: "AFK Journey", invite: "https://discord.com/invite/WQDs8kQpJf" },
+  // TLoN masih PENSIUN di src/games.mjs (tak ada sumber lain). Begitu Follow ini
+  // mengirim kode pertama, cabut pensiunnya — kalau tidak, kodenya ikut diarsip.
+  { guildId: "961211379472293908", game: "tlon", platform: "mobile", server: "The Legend of Neverland Global", invite: "https://discord.gg/tlonglobal" },
+  { guildId: "1504750596933030000", game: "evernight", platform: "mobile", server: "Ever Night", invite: "https://discord.com/invite/5cJWYEj5wE", komunitas: true },
 ];
 
 /** guildId → entri server resmi. */
