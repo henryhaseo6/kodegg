@@ -705,3 +705,56 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Restaurant Tycoon 3 (berubah +0/−1 baris)
 
+## 2026-12-17 10:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **sG1H369** · Reborn Skills Master — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Brainrot Tower Defense · 0 pemain · [deskripsi](https://www.roblox.com/games/126676340177272/)
+Versi 2026-12-17 10:03 UTC · berubah +14/−12 baris
+  + `[Mateoo Pass]!`
+  + `🧬 3 New Units!`
+  + `🧂 Raram + Evolution (Mythic)`
+  + `🍯 Garama + Evolution (Mythic)`
+  + `📷 Shpioniro Golubiro + Evolution (Secret)`
+  + `📅 Updates Saturday @ 1 PM EST`
+  + `👍 HUGE UPDATE AT 40,000 LIKES`
+  + `💎 Premium players get 2x gems in the AFK zone!`
+  + `Welcome To Brainrot Tower Defense!`
+  + `🚀 Summon Italian Brainrot animals to fight enemies!`
+  + `🔥 Beat multiple difficulties for rewards!`
+  + `🤩 Level up and evolve animals to make them stronger!`
+  − `🗣️ Welcome to Brainrot Tower Defense`
+  − `👍 Like the game and join the group`
+  − `How to Play:`
+  − `🦈 Place your Brainrot!`
+  − `💰 Defeat enemies to earn money!`
+  − `🚀 Evolve your Brainrot!`
+  − `🎉 Win the battle!!!! 🎉`
+  − `🤼‍♂Invite your friends to help you defend your base!`
+  − `🚀 RELEASE CODE:  bbtd`
+  − `📝Join the Social Links to see Announcement and Updates`
+  − `🛠️ Weekly Updates`
+  − `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. '40,000 LIKES' adalah target like, bukan kode. '[Mateoo Pass]' dan 'Premium players get 2x gems' bukan kode.
+
+### Reborn Skills Master · 9 pemain · [deskripsi](https://www.roblox.com/games/111286862556527/)
+Versi 2026-12-17 10:03 UTC · berubah +6/−5 baris
+  + `December 17, 2026 Update (CODE: sG1H369)`
+  + `1.New Season Pass & Return Pass`
+  + `2.Dragon Ball Event (find Dragon Balls on maps, upgrade stats, and earn rewards)`
+  + `3.Accessory Gacha tier and pity optimization`
+  + `Estimated for December 24 or 31:`
+  + `Dragon Ball, teleport optimization, increased reward multipliers, and other suitable player suggestions`
+  − `December 10, 2026 Update (CODE: sG1H341)`
+  − `1、New Map (New Heroes, Weapons, Accessories)`
+  − `2、Major adjustments to Hero and Weapon stats after Map 32`
+  − `Estimated for December 17 or 24:`
+  − `Dragon Ball, Christmas event, teleport optimization, increased reward multipliers, and other suitable player suggestions`
+Kode:
+- **welcome** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **sG1H369** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Dua kode, keduanya ditulis dengan label 'Code:' / 'CODE:'. Hadiah tidak disebut di teks, jadi dikosongkan. Baris 'Estimated for December 24 or 31' adalah perkiraan update, bukan kode.
+
