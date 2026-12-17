@@ -138,6 +138,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node worker/alarm-beku.mjs || true
 
+      # Alarm situs tidak ter-deploy (17 Des 2026): bot tetap commit tiap jam,
+      # tapi kalau Cloudflare Pages berhenti membangun (jatah 500 build/bulan
+      # mulai ditegakkan, atau build gagal beruntun) situs diam-diam beku.
+      # Bandingkan waktu build situs live (/cari-kode.json v) dengan commit
+      # tanpa [skip ci] di main; ≥2 terlewat & situs ≥3 jam basi → issue.
+      - name: Alarm situs tidak ter-deploy (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-deploy.mjs || true
+
       # Auto-video YouTube: kode baru run ini → Short (maks 3/hari, Unlisted).
       # Aman-dilewati bila YT belum di-set. Jalan SEBELUM commit → video-state.json
       # ikut ter-commit sekali jalan (tak nambah deploy). Lihat DEPLOY-YOUTUBE.md.
