@@ -189,6 +189,11 @@ export const PENGUMUMAN_MANUAL = [
   // Kode-kode lain di screenshot pemilik situs sudah ada di data (RoCodes/Den);
   // dua pengumuman terbaru ini belum.
   ...[
+    // 17 Des 2026 13:47 UTC — tak sampai ke feed walau #announcements sudah di-Follow
+    // (kemungkinan tak di-Publish admin ACX). Rentang waktu = jadwal update, bukan
+    // masa berlaku kode; "5x event will stop" = event, bukan kodenya.
+    { waktu: "2026-12-17T13:47:03Z", id: "1583118334168404171",
+      teks: "@everyone Update will be at: Friday, December 18, 2026 at 12:00 AM - Friday, December 18, 2026 at 4:00 AM\n\nUse Code: `DELAYSADERSCHRISTMAS` Apologies for the delays\n\nOnce we update the 5x event will stop, make full use of it now!\n\nGame Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders" },
     { waktu: "2026-12-16T13:03:32Z", id: "1582744994152980661",
       teks: "HEADS UP FOR UPDATE!\n> 🔥 Flame will become unobtainable! Make sure to get him before! 🔥\n> ⚔️ Sword Pass will be rotating! ⚔️\n> 🏆 Infinite Tournament will reset with SPECIAL REWARDS! 🏆\n> All Ghoul Uprising Bundles will be rotating!\n\nNew code: `CHRISTMASUPDATESOON`\n\n@everyone" },
     { waktu: "2026-12-15T17:40:04Z", id: "1582452199521517598",
