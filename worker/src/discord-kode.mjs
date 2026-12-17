@@ -16,6 +16,8 @@
 //   Infinity Nikki #newsfeed        "Redeem Code 1:" / "Redemption Code:" lalu kode, lalu
 //                                   "Reward: Diamond 126" + "Redemption Period: … – … (UTC-7)"
 //   Infinity Nikki #redeem-codes    "Expires: <t:…>" lalu kotak kode ```KODE``` per hadiah
+//   Guardian Tales #news            'Claim "GTBF2025" to receive …', 'redeem the "GT5forever" code',
+//                                   "Here's another code for all of you:" lalu **specialxmastream**
 //   NIKKE #game-news (tweet)        "Redemption Code:" lalu "1. TOTHEFRONTLINE" / "「WAVETOYOU2026」",
 //                                   "Redemption Period" + "Until 24 Nov, 23:59 (UTC+9)" / "~ 7/22 23:59 (UTC+9)"
 // Hadiah ditulis VERBATIM dari baris yang sama (aturan proyek: data spesifik
@@ -34,12 +36,14 @@ const BULAN = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, 
 
 /**
  * Buang tanda format Discord (**tebal**, *miring*, __garis__, ~~coret~~, `kode`)
- * dari sebaris teks. Bintang yang di-escape ("Bling \\*12,600" = ×12.600) tetap
+ * dan emoji khusus (<:nama:id>) dari sebaris teks. Bintang yang di-escape ("Bling \\*12,600" = ×12.600) tetap
  * ada sebagai bintang biasa. Italic yang membungkus label ("*Reward: Diamond* 126")
  * ikut hilang karena seluruh baris dibersihkan sekaligus.
  */
 export const tanpaFormat = (x) =>
   String(x ?? "")
+    .replace(/<a?:\w+:\d+>/g, "") // emoji khusus Discord (ikon item di sebelah hadiah)
+    .replace(/[ \t]{2,}/g, " ")
     .replace(/\*\*|__|~~|`/g, "")
     .replace(/(?<!\\)\*(?=\S)([^*\n]*?\S)(?<!\\)\*/g, "$1")
     .replace(/\\([*_~`])/g, "$1");
@@ -192,7 +196,10 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
           // "• KODE", "1. 「KODE」" (NIKKE: "Redemption Code:" lalu daftar bernomor)
           const x = rapikan(baris[j].trim().replace(/^[•\-*·▸►\s]+/, "").replace(/^\d{1,2}[.)]\s*/, ""));
           if (!x) { j++; continue; }
-          if (!new RegExp(`^${KODE}$`).test(x) || !jelasKode(x)) break;
+          // Kode huruf kecil biasa (Guardian Tales "**specialxmastream**") hanya
+          // bila barisnya ditebalkan / di dalam `backtick` — tanda kode.
+          const tegas = /^(\*\*|__|`)[^*_`\s]+\1$/.test(baris[j].trim());
+          if (!new RegExp(`^${KODE}$`).test(x) || !(jelasKode(x) || tegas)) break;
           const hadiah = tanpaFormat(baris[j + 1] ?? "").trim().match(/^rewards?\s*[:：]\s*(.+)$/i);
           tambah(x, hadiah?.[1] ?? null);
           j += hadiah ? 2 : 1;
@@ -210,11 +217,20 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //    "USE CODE: KODE for HADIAH!".
       //    Hadiah = frasa sesudah claim/get/receive, verbatim, tanpa tanda seru.
       //    Juga "enter the coupon code '777INFINITE' to get 100 Super Awakening Coins" (tweet 7DS).
-      const e = l.match(new RegExp(`\\b(?:redeem|use|enter)(?:\\s+the)?(?:\\s+(?:coupon|gift|redemption|promo)?\\s*codes?)?\\s*[:：]?\\s+(?:the\\s+)?(?:code\\s+)?[*_\`"“'‘]*(${KODE})[*_\`"”'’]*\\s+(?:to|for|and)\\b\\s*(.*)$`, "i"));
+      //    Guardian Tales: "Claim \"GTBF2025\" to receive 10 Summon Controllers …".
+      const e = l.match(new RegExp(`\\b(?:redeem|use|enter|claim)(?:\\s+the)?(?:\\s+(?:coupon|gift|redemption|promo)?\\s*codes?)?\\s*[:：]?\\s+(?:the\\s+)?(?:code\\s+)?[*_\`"“'‘]*(${KODE})[*_\`"”'’]*\\s+(?:to|for|and)\\b\\s*(.*)$`, "i"));
       if (e && (jelasKode(rapikan(e[1])) || /\d/.test(e[1]))) {
         const hadiah = e[2].replace(/^(?:(?:claim|get|receive|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?/i, "").replace(/[!.\s*_]+$/, "");
         tambah(e[1], hadiah || null);
         continue;
+      }
+      // h) kode dalam "tanda kutip" (Guardian Tales: 'you can redeem the "GT5forever"
+      //    code', 'share today: "nemesis"'). Bentuk jelas kode, atau barisnya
+      //    menyebut "code" (kata biasa berkutip di kalimat lain tak diambil).
+      {
+        const kutip = [...tanpaFormat(l).matchAll(/["“'‘]([^"”'’\s]{4,40})["”'’]/g)].map((x) => rapikan(x[1]))
+          .filter((x) => new RegExp(`^${KODE}$`).test(x) && (jelasKode(x) || /\bcodes?\b/i.test(l)));
+        if (kutip.length) { for (const x of kutip) tambah(x); continue; }
       }
       // b) "• KODE - hadiah" / "KODE - hadiah" (daftar kode di pengumuman update).
       const b = l.match(new RegExp(`^[•\\-*·▸►\\s]*[*_\`]*(${KODE})[*_\`]*\\s+[-–—:]\\s+(.+)$`, "u"));
