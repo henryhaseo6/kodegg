@@ -27,7 +27,17 @@ function wibParts(now) {
  * @param {string} [o.playlistUrl] tautan playlist game — masuk DESKRIPSI (dulu di komentar)
  * @returns {{title, description, tags:string[]}}
  */
-export function buildMetadata({ name, platform, slug, codes, activeCount, allMode = false, isPromo = false, redeemNote = null, alias = null, now, shorts = true, playlistUrl = null }) {
+export function buildMetadata(o) {
+  // Dua bahasa selalu disusun: yang utama jadi judul/deskripsi video, yang lain
+  // jadi TERJEMAHAN (localizations) — penonton dengan YouTube berbahasa itu melihat
+  // judulnya sendiri. Bahasa utama = o.bahasa (bawaan "id", format asal).
+  const bahasa = o.bahasa === "en" ? "en" : "id";
+  const id = metaID(o), en = metaEN(o);
+  const utama = bahasa === "en" ? en : id, lain = bahasa === "en" ? id : en;
+  return { ...utama, lang: bahasa, localizations: { [bahasa === "en" ? "id" : "en"]: { title: lain.title, description: lain.description } } };
+}
+
+function metaID({ name, platform, slug, codes, activeCount, allMode = false, isPromo = false, redeemNote = null, alias = null, now, shorts = true, playlistUrl = null }) {
   const w = wibParts(now);
   const my = `${w.monEn} ${w.y}`; // bulan WIB — sama dg tanggal di judul/deskripsi/video
   const isRoblox = platform === "ROBLOX";
@@ -163,4 +173,52 @@ export function buildMetadata({ name, platform, slug, codes, activeCount, allMod
     `Semua kode redeem ${name} dari KodeGG, diupdate tiap ada kode baru. Full list + cara redeem: ${url}\n\n` +
     `All ${name} redeem codes from KodeGG, updated whenever new codes drop. Full list + how to redeem: ${urlEn}`;
   return { title, description: description.slice(0, 4900), tags, playlistTitle, playlistDescription, comment };
+}
+
+// ── VERSI INGGRIS (video berbahasa utama Inggris / terjemahan video Indonesia) ──
+// Isinya sama dengan metaID — kode, keterangan kuota/expired, syarat, tautan,
+// peringatan — hanya bahasanya. Tautan utama ke halaman /en/, waktu dalam UTC+7
+// disebut "WIB (UTC+7)" supaya sama dengan stempel di video.
+function metaEN({ name, platform, slug, codes, activeCount, allMode = false, isPromo = false, redeemNote = null, alias = null, now, shorts = true, playlistUrl = null }) {
+  const w = wibParts(now);
+  const my = `${w.monEn} ${w.y}`;
+  const isRoblox = platform === "ROBLOX";
+  const seg = isPromo ? "roblox" : isRoblox ? "roblox" : "game";
+  const path = isPromo ? "roblox/promo-codes" : `${seg}/${slug}`;
+  const url = `${SITE}/id/${path}/`;
+  const urlEn = `${SITE}/en/${path}/`;
+  const tag = pascal(name);
+  const label = allMode ? "All Active Codes" : "New Codes";
+  const cw = isPromo ? "" : " Codes";
+  const title = [
+    `${name}${cw} (${my}) 🎁 ${label} — Updated ${w.monEn} ${w.d}, ${w.y} | KodeGG`,
+    `${name}${cw} (${my}) 🎁 ${label} — Updated ${w.monEn} ${w.d} | KodeGG`,
+    `${name}${cw} (${my}) 🎁 ${label} ${w.monEn} ${w.d}`,
+    `${name}${cw} (${my}) ${label} ${w.monEn} ${w.d}`,
+  ].find((t) => t.length <= 100) ?? `${name}${cw} ${w.monEn} ${w.d} ${w.y}`.slice(0, 100);
+  const dipakai = codes.slice(0, 8);
+  const nowMs = now?.getTime?.() ?? (Date.parse(now ?? "") || Date.now());
+  const codeLines = dipakai.map((c) => { const cat = catatanKode(c, nowMs, { bahasa: "en" }); return `• ${c.isNew ? "[NEW] " : ""}${c.code}${c.reward ? ` — ${c.reward}` : ""}${cat ? ` (${cat})` : ""}`; }).join("\n");
+  const sisa = Math.max(0, (activeCount || 0) - dipakai.length);
+  const description =
+    `${allMode ? `All active ${name} codes for ${my}!` : `New ${name} codes for ${my}!`} ${activeCount} active code${activeCount === 1 ? "" : "s"}${dipakai.every((c) => c.verified) ? ", all verified" : ""}.\n` +
+    `🕒 Last updated: ${w.monEn} ${w.d}, ${w.y}, ${w.hm.replace(".", ":")} WIB (UTC+7)\n\n` +
+    `🎁 CODES:\n${codeLines}\n${sisa > 0 ? `\n➕ ${sisa} more active code${sisa === 1 ? "" : "s"} on kodegg.com\n` : ""}\n` +
+    (redeemNote?.en || redeemNote?.id
+      ? `⚠️ ${redeemNote.kind === "catatan" ? "NOTE" : "REQUIREMENT"}: ${redeemNote.en ?? redeemNote.id}\n` +
+        (redeemNote.links?.length ? redeemNote.links.map((l) => `   • ${l.label}: ${l.url}`).join("\n") + "\n" : "") +
+        "\n"
+      : "") +
+    `⚠️ Codes are CASE-SENSITIVE — copy them EXACTLY. Some have requirements/regions and are one-time use.\n` +
+    `⏳ Redeem codes expire fast — the ones in this video may already be gone when you watch.\n` +
+    `✅ Latest list + how to redeem (auto-updated hourly):\n${urlEn}\n` +
+    (playlistUrl ? `🎬 All ${name} videos (newest first):\n${playlistUrl}\n` : "") +
+    `\n` +
+    (alias?.length ? `🔎 Also known as: ${alias.join(", ")}\n\n` : "") +
+    `KodeGG — redeem codes for online games & Roblox. 200+ games, cross-checked codes, auto-updated every hour.\n` +
+    `🔔 Subscribe & turn on notifications so you never miss new codes!\n\n` +
+    `— Kode redeem ${name} terbaru ${my} (update tiap jam). Daftar terbaru selalu ada di ${url}\n\n` +
+    `${shorts ? "#Shorts " : ""}#${tag} #${tag}Codes #${isRoblox ? "RobloxCodes #Roblox" : "GameCodes"} #RedeemCodes #KodeRedeem #KodeGG`;
+  const id = metaID({ name, platform, slug, codes, activeCount, allMode, isPromo, redeemNote, alias, now, shorts, playlistUrl });
+  return { ...id, title, description: description.slice(0, 4900) };
 }

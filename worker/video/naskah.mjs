@@ -75,7 +75,8 @@ const syaratUcap = (t) => String(t ?? "").replace(/\s*\(([^)]*)\)/g, ", $1").rep
  * @param {boolean} [p.isPromo]      Roblox promo codes (ditukar di web, bukan in-game)
  * @returns {{teks:string, dipakai:string[]}} dipakai = daftar kalimat yang lolos syarat
  */
-export function susunNaskah({ name, activeCount, codes = [], wawasan = null, redeem = null, pemain = null, allMode = false, isPromo = false }) {
+export function susunNaskah({ name, activeCount, codes = [], wawasan = null, redeem = null, pemain = null, allMode = false, isPromo = false, bahasa = "id" }) {
+  if (bahasa === "en") return naskahEN({ name, activeCount, codes, wawasan, redeem, pemain, allMode, isPromo });
   const n = activeCount || codes.length || 0;
   const baru = wawasan?.baru ?? [];
   const sekarat = wawasan?.sekarat ?? [];
@@ -189,3 +190,72 @@ export function susunNaskah({ name, activeCount, codes = [], wawasan = null, red
  *  sudah membayar biayanya (dan untuk mesin berbayar, itu uang beneran). */
 export const perkiraanDetik = (teks, katakataPerMenit = 165) =>
   (String(teks).trim().split(/\s+/).filter(Boolean).length / katakataPerMenit) * 60;
+
+// ── NASKAH INGGRIS (video berbahasa utama Inggris, 17 Des 2026) ─────────────────
+// Kalimatnya SAMA dengan versi Indonesia di atas — syarat data yang sama, urutan
+// yang sama — supaya dua bahasa tak pernah menceritakan hal yang berbeda.
+const kataEN = (n) => ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][n] ?? String(n);
+function jumlahUcapEN(n) {
+  if (!Number.isFinite(n) || n < 0) return null;
+  if (n >= 1e6) return `${(n / 1e6).toFixed(1)} million`;
+  if (n >= 1e4) return `${Math.round(n / 1e3)} thousand`;
+  if (n >= 1e3) return `${(n / 1e3).toFixed(1)} thousand`;
+  return String(n);
+}
+const rewardUcapEN = (teks) => (teks ? String(teks).replace(/\s(?:[×x]\s*)+(\d)/gi, " $1").replace(/\s*·\s*/g, ", ").replace(/\s{2,}/g, " ").trim() : null);
+
+function naskahEN({ name, activeCount, codes = [], wawasan = null, redeem = null, pemain = null, allMode = false, isPromo = false }) {
+  const n = activeCount || codes.length || 0;
+  const baru = wawasan?.baru ?? [];
+  const sekarat = wawasan?.sekarat ?? [];
+  const siklus = wawasan?.siklus ?? null;
+  const dipakai = [];
+  const B = [];
+  const tambah = (nama, kalimat) => { if (kalimat) { B.push(kalimat); dipakai.push(nama); } };
+
+  if (baru.length) {
+    const kapan = baru[0].umurHari === 0 ? "today" : baru[0].umurHari === 1 ? "yesterday" : `${kataEN(baru[0].umurHari)} days ago`;
+    tambah("pembuka-baru", `${baru.length === 1 ? "A new" : `${kataEN(baru.length).replace(/^./, (h) => h.toUpperCase())} new`} ${name} code${baru.length === 1 ? "" : "s"} dropped ${kapan}, and ${n} codes are active right now.`);
+  } else if (allMode) {
+    tambah("pembuka-semua", `Here are all the active ${name} codes. There are ${n} of them, all verified.`);
+  } else {
+    tambah("pembuka", `There are ${n} active ${name} codes today, all verified.`);
+  }
+
+  const terpanjang = [...codes].filter((c) => c.reward).sort((a, b) => String(b.reward).length - String(a.reward).length)[0];
+  tambah("hadiah", terpanjang ? `The biggest one gives you ${rewardUcapEN(terpanjang.reward)}.` : null);
+
+  if (sekarat.length) {
+    const s = sekarat[0];
+    const sisa = s.sisaHari <= 0 ? "less than a day" : s.sisaHari === 1 ? "one day" : `${kataEN(s.sisaHari)} days`;
+    tambah("urgensi", `Heads up: one of these codes has ${sisa} left before it expires, so redeem it now.`);
+  }
+
+  if (siklus) {
+    const inti = `Over the last ${siklus.gelombang} drops we tracked, new ${name} codes came every ${siklus.jedaMin} to ${siklus.jedaMaks} days.`;
+    const lalu = siklus.hariSejak === 0 ? "today" : siklus.hariSejak === 1 ? "yesterday" : `${siklus.hariSejak} days ago`;
+    const ekor = siklus.jatuhTempo
+      ? ` The last one was ${lalu}, so the next drop is overdue.`
+      : siklus.dalamRentang
+        ? ` The last one was ${lalu}, so a new one could land any time now.`
+        : ` The last one was ${lalu}.`;
+    tambah("siklus", inti + ekor);
+  }
+
+  if (pemain?.sekarang > 0) {
+    const rentang = pemain.bergulir && pemain.puncak > 0 && pemain.rendah >= 0
+      ? ` In the last 24 hours that moved between ${jumlahUcapEN(pemain.rendah)} and ${jumlahUcapEN(pemain.puncak)} players.`
+      : "";
+    tambah("pemain", `Right now ${jumlahUcapEN(pemain.sekarang)} people are playing ${name}.${rentang}`);
+  }
+
+  const ar = wawasan?.arsip;
+  if (ar && ar.mati > 0) tambah("arsip", `We've tracked ${ar.total} codes for this game: ${ar.aktif} still work, and ${ar.mati} have expired but stay in our archive.`);
+
+  if (isPromo) tambah("cara-promo", "These codes are redeemed at roblox dot com slash promocodes, not inside the game.");
+  else if (redeem?.reqEn) tambah("cara-syarat", `There's one requirement: ${String(redeem.reqEn).replace(/\.$/, "")}. Without it, the codes will be rejected.`);
+  else tambah("cara", "Copy the code from the screen, then redeem it in the game.");
+
+  tambah("penutup", "Every code for every game, plus the archive, is on kode gg dot com. Subscribe so you don't miss the next codes.");
+  return { teks: B.join(" "), dipakai };
+}

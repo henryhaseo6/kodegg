@@ -45,8 +45,8 @@ export function voScript({ name, activeCount, allMode = false, isPromo = false }
 // VO_MESIN, suaranya lewat VO_VOICE — jadi bisa diuji di satu run tanpa deploy.
 const MESIN = {
   /** edge-tts (gratis, suara Microsoft). Coba `python` lalu `python3`. */
-  async edge(text, outPath) {
-    const voice = process.env.VO_VOICE || "id-ID-ArdiNeural";
+  async edge(text, outPath, voiceDiminta = null) {
+    const voice = voiceDiminta || process.env.VO_VOICE || "id-ID-ArdiNeural";
     const rate = process.env.VO_RATE || "+7%";
     const args = ["-m", "edge_tts", "--voice", voice, `--rate=${rate}`, "--text", text, "--write-media", outPath];
     try {
@@ -66,14 +66,16 @@ const MESIN = {
  * jatuh ke voScript lama — jalur Shorts masih memakainya, dan mengubah keduanya
  * sekaligus berarti dua perubahan yang tak bisa dinilai terpisah.
  */
-export async function makeVO({ name, activeCount, allMode = false, isPromo = false, outPath, text = null, mesin = process.env.VO_MESIN || "edge" }) {
+// Suara video berbahasa utama Inggris (VO_VOICE_EN menimpa). Indonesia tetap VO_VOICE.
+export const SUARA_EN = process.env.VO_VOICE_EN || "en-US-AndrewNeural";
+export async function makeVO({ name, activeCount, allMode = false, isPromo = false, outPath, text = null, mesin = process.env.VO_MESIN || "edge", bahasa = "id" }) {
   const naskah = text ?? voScript({ name, activeCount, allMode, isPromo });
   const fn = MESIN[mesin];
   // Nama mesin yang salah ketik JANGAN diam-diam jatuh ke edge: kalau kita sudah
   // bayar suara yang lebih baik, video yang terbit dengan suara robot adalah
   // kegagalan yang tak terlihat sampai ada yang menontonnya.
   if (!fn) throw new Error(`VO_MESIN "${mesin}" tak dikenal (ada: ${Object.keys(MESIN).join(", ")})`);
-  return fn(naskah, outPath);
+  return fn(naskah, outPath, bahasa === "en" ? SUARA_EN : null);
 }
 
 /** Mux: video bisu + VO + ding + musik → MP4 final (audio ter-mix, voice di atas). */

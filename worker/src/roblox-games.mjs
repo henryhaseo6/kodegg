@@ -88,6 +88,11 @@ export const ROBLOX_NAME_OVERRIDE = {
   "anime-crusaders": "Anime Crusaders X",
 };
 
+// Game yang videonya TETAP berbahasa utama Indonesia walau VIDEO_BAHASA=en (17 Des
+// 2026): game buatan/bertema Indonesia yang dicari dengan kueri Indonesia ("kode
+// redeem ontel purwodadi terbaru" = kata kunci YouTube teratas 28 hari s.d. 16 Des).
+export const ROBLOX_BAHASA_ID = new Set(["onthel-purwodadi", "car-driving-indonesia"]);
+
 // Judul playlist YouTube yang DIPERTAHANKAN saat nama game diganti lewat override
 // di atas. Video masuk playlist lewat judul "<nama> — Kode Redeem" (video/upload.mjs
 // → ensurePlaylist), jadi nama baru akan membuat playlist KEMBAR dan membelah
