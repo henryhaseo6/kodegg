@@ -323,3 +323,18 @@ test("Huss Valley: tanggal bundle bukan masa berlaku kode, daftar '# CODES' / '#
   // judul CODES tanpa kode di bawahnya: kalimat biasa bukan kode
   assert.deepEqual(k("# CODES\nWe will post codes here soon"), []);
 });
+
+test("Driving Empire: 'CODE: X FOR Y', tanpa titik dua, kode 3 huruf berhadiah angka, '(use code X)', 'NEW CODE: X 💰' + 'New code for $…', sub-poin 'Use code: X to claim'", () => {
+  const asal = "Driving Empire Community #changelog";
+  const k = (t) => kodeDariPengumuman(t, { asal, waktu: "2026-12-11T19:07:46Z" }).kode.map((x) => [x.code, x.reward]);
+  assert.deepEqual(k("- CODE: **SPOILER** FOR SECRET DEV PLANE\n- FULLY INTERACTABLE AIRPORT! 👀"), [["SPOILER", "SECRET DEV PLANE"]]);
+  assert.deepEqual(k("CODE: RAMBO for 50k - congrats to FreshRambo"), [["RAMBO", "50k"]]);
+  assert.deepEqual(k("New code UWU for 75k!"), [["UWU", "75k"]]);
+  assert.deepEqual(k("- CODE GOBBLEGOBBLE FOR 10 TUNING KITS"), [["GOBBLEGOBBLE", "10 TUNING KITS"]]);
+  assert.deepEqual(k("REMEMBER **CODE** **USA250** for the ROCKET CAR! 🚀"), [["USA250", "ROCKET CAR"]]);
+  assert.deepEqual(k("🔷 2025 Driving Empire Snowball Bike (use code HAPPYXMAS)\n🔷 2025 Driving Empire Snowglobe Bike"), [["HAPPYXMAS", "2025 Driving Empire Snowball Bike"]]);
+  assert.deepEqual(k("**NEW CODE: CALL911** 💰\nNew code for $50,911!"), [["CALL911", "$50,911"]]);
+  assert.deepEqual(k("**NEW CARS**\n- 1998 Nissan R390 GT1 Road Car\n- 2017 Nissan GT-R - Bolt\n  - Use code: 2MLIKES to claim"), [["2MLIKES", "2017 Nissan GT-R - Bolt"]]);
+  // bukan kode
+  for (const t of ["New code for $50,911!", "- Added the 2021 Fairway Zoomer car (code car)", "Fixed all codes being case-sensitive", "the code ABC for nothing"]) assert.deepEqual(k(t), [], t);
+});
