@@ -5,10 +5,17 @@
 // DISCORD_FEED_CHANNEL (ID channel feed di server KodeGG). Tanpa keduanya →
 // dilewati diam-diam. Tak pernah menggagalkan run.
 //
+// JALUR CEPAT (`--cek`, 17 Des 2026): workflow discord-cepat.yml menjalankan ini
+// tiap 10 menit (dipicu Cron Worker Cloudflare). Logikanya SAMA (channel, lastIds,
+// parser, pengaman), tapi TAK menulis apa pun — hanya memutuskan apakah ada kode
+// baru / gambar untuk OCR / kode ragu. Bila ada → workflow memicu run bot lengkap
+// (update-codes) sekarang juga, yang men-deploy karena ada kode baru. Tanpa itu,
+// pengumuman yang terbit tepat sesudah run per jam menunggu hampir sejam.
+//
 // Tahap PENGUMPULAN: tiap pengumuman dicatat dengan kandidat kodenya, ditandai
 // "aktif"/"arsip" (sudah kita punya) atau "baru" (belum ada di data kita).
 // Belum ada yang dikirim ke situs.
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, appendFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan } from "./src/sources/discord.mjs";
@@ -156,7 +163,27 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   };
 }
 
+/**
+ * Alasan jalur cepat memicu run bot lengkap: kode resmi yang belum AKTIF di data
+ * kita (baru, atau diumumkan ulang sesudah diarsipkan), pengumuman yang kodenya
+ * perlu dibaca OCR, atau kode yang ditahan (alarm cek-kode). Murni.
+ */
+export function pemicuCepat(baru, kita) {
+  const alasan = [];
+  for (const p of baru ?? []) {
+    if (p.jenis === "follow") continue;
+    for (const k of p.kode ?? []) {
+      const g = k.game ?? p.game;
+      if (g && kita?.get(g)?.get(String(k.code).toLowerCase()) !== "aktif") alasan.push(`kode baru ${g}:${k.code}`);
+    }
+    if (p.gambar) alasan.push(`gambar untuk OCR (${p.game ?? p.server ?? "?"})`);
+    for (const r of p.ragu ?? []) alasan.push(`kode ragu ${p.game ?? "?"}:${r.code}`);
+  }
+  return alasan;
+}
+
 async function main() {
+  const cek = process.argv.includes("--cek");
   const token = process.env.DISCORD_BOT_TOKEN;
   const channel = process.env.DISCORD_FEED_CHANNEL;
   if (!token || !channel) {
@@ -196,6 +223,12 @@ async function main() {
     if (ref && p.jenis !== "follow") terakhir.set(ref, p);
     return p;
   });
+  if (cek) {
+    const alasan = pemicuCepat(baru, kita);
+    console.log(`Jalur cepat Discord: ${baru.length} pesan baru sejak run bot terakhir${alasan.length ? ` → PICU run bot lengkap: ${alasan.join("; ")}` : " — tak ada kode baru"}`);
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `picu=${alasan.length ? "true" : "false"}\n`);
+    return;
+  }
   const batas = Date.now() - SIMPAN_HARI * 864e5;
   const pesan = [...lama.pesan, ...baru].filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
   if (baru.length === 0 && lama.updatedAt) {
