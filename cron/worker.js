@@ -12,7 +12,7 @@
 //   ROBLOX_LOG    (KV)     : log CCU 10-menit (buffer, TTL 4 hari)
 //   ROBLOX_DB     (R2)     : database permanen — file harian padat (10-menit utuh)
 // Trigger: Cron Triggers → "0 * * * *" (dispatch update-codes)
-//                        + "*/10 * * * *" (log+compact)
+//                        + "*/10 * * * *" (log+compact + jalur cepat Discord)
 //                        + "30 0 * * *"  (dispatch laporan-harian, 07:30 WIB)
 //                        + "30 17 * * *" (dispatch top50-video, 00:30 WIB)
 //                        + "35 17 * * *" (dispatch codes-roundup, 00:35 WIB).
@@ -37,10 +37,16 @@ const JADWAL = {
   "35 17 * * *": "codes-roundup.yml", // 00:35 WIB — jeda 5 menit biar uploadnya tak bertabrakan
 };
 
+// JALUR CEPAT DISCORD (17 Des 2026): tiap tick "*/10" (kecuali menit :00 — run bot
+// per jam sudah jalan) memicu discord-cepat.yml, yang cuma membaca pengumuman
+// Discord baru dan memicu update-codes HANYA bila ada kode resmi baru. Kode baru
+// tampil di situs ±20–30 menit sesudah diumumkan, bukan menunggu jam berikutnya.
+const JALUR_CEPAT = "discord-cepat.yml";
+
 // Workflow yang boleh di-dispatch lewat URL manual. Tertutup seperti
 // HOST_DIIZINKAN: TRIGGER_KEY memang rahasia, tapi kunci yang bocor jangan
 // sampai bisa menjalankan workflow SEMBARANG di repo.
-const WF_DIIZINKAN = new Set(Object.values(JADWAL).filter(Boolean));
+const WF_DIIZINKAN = new Set([...Object.values(JADWAL).filter(Boolean), JALUR_CEPAT]);
 
 export default {
   // Dipanggil otomatis oleh Cron Trigger. LIMA jadwal:
@@ -49,6 +55,7 @@ export default {
   //   "30 17 * * *"  → dispatch top50-video (00:30 WIB)
   //   "35 17 * * *"  → dispatch codes-roundup (00:35 WIB)
   //   "*/10 * * * *" → log CCU game teratas Roblox ke KV (tiap 10 menit)
+  //                     + jalur cepat Discord (kecuali menit :00)
   // event.cron = string jadwal yang memicu invocation ini (dipisah CF per jadwal).
   async scheduled(event, env, ctx) {
     if (event.cron === "*/10 * * * *") {
@@ -57,6 +64,10 @@ export default {
         // Tiap tick sekalian cek: padetin data KEMARIN ke R2 bila belum (idempoten).
         await maybeCompact(env).catch((e) => console.log("kodegg-compact gagal:", e.message));
       })());
+      // Menit :00 → run bot per jam ("0 * * * *") sudah membaca Discord.
+      if (new Date(event.scheduledTime).getUTCMinutes() >= 5) {
+        ctx.waitUntil(trigger(env, JALUR_CEPAT).catch((e) => console.log("kodegg-cepat gagal:", e.message)));
+      }
     } else {
       // Cron tak dikenal jatuh ke default (update-codes) — sengaja: kalau jadwal
       // di dashboard CF diubah tanpa menyentuh berkas ini, lebih baik pemicu

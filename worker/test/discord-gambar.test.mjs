@@ -473,3 +473,16 @@ test("pesan FORWARD dibaca dari message_snapshots; promosi game Roblox lain → 
   assert.deepEqual(sendiri.kode.map((k) => k.code), ["CHOPPAAAA"]);
   assert.equal(sendiri.ragu, undefined);
 });
+
+test("jalur cepat: picu run bot lengkap hanya bila ada kode resmi belum aktif, gambar OCR, atau kode ragu", async () => {
+  const { pemicuCepat } = await import("../baca-discord.mjs");
+  const kita = new Map([["anime-crusaders", new Map([["choppaaaa", "aktif"], ["lama1", "arsip"]])]]);
+  assert.deepEqual(pemicuCepat([], kita), []);
+  assert.deepEqual(pemicuCepat([{ jenis: "follow", game: "anime-crusaders", kode: [{ code: "X" }] }], kita), [], "Follow baru bukan alasan");
+  assert.deepEqual(pemicuCepat([{ game: "anime-crusaders", kode: [{ code: "CHOPPAAAA" }] }], kita), [], "sudah aktif di data");
+  assert.deepEqual(pemicuCepat([{ game: "anime-crusaders", kode: [{ code: "DELAYSADERSCHRISTMAS" }] }], kita), ["kode baru anime-crusaders:DELAYSADERSCHRISTMAS"]);
+  assert.deepEqual(pemicuCepat([{ game: "anime-crusaders", kode: [{ code: "LAMA1" }] }], kita), ["kode baru anime-crusaders:LAMA1"], "diumumkan ulang sesudah diarsipkan");
+  assert.deepEqual(pemicuCepat([{ game: "afka", kode: [], gambar: 1 }], kita), ["gambar untuk OCR (afka)"]);
+  assert.deepEqual(pemicuCepat([{ game: "evade", kode: [], ragu: [{ code: "PANJANG" }] }], kita), ["kode ragu evade:PANJANG"]);
+  assert.deepEqual(pemicuCepat([{ game: null, server: "?", kode: [] }], kita), [], "pesan tanpa kode");
+});

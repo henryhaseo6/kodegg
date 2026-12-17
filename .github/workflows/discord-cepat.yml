@@ -1,0 +1,57 @@
+# JALUR CEPAT DISCORD (17 Des 2026) — dipicu Cron Worker Cloudflare (cron/worker.js,
+# tick "*/10 * * * *") tiap 10 menit, kecuali di menit :00 (run bot per jam sudah
+# jalan). Cuma MEMBACA pengumuman Discord baru (worker/baca-discord.mjs --cek, tanpa
+# commit, tanpa deploy). Ada kode resmi baru / gambar untuk OCR / kode ragu → memicu
+# run bot lengkap (update-codes) sekarang, yang men-deploy situs karena ada kode baru.
+# Kuota build Cloudflare hanya terpakai sebanyak kode baru.
+name: discord-cepat
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: discord-cepat
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  actions: write # gh workflow run update-codes.yml
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Run bot lengkap sedang antre/jalan → dia yang akan membaca Discord; lewati.
+      - name: Bot lengkap sedang jalan?
+        id: sibuk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow update-codes.yml --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length')
+          echo "run update-codes belum selesai: $n"
+          echo "sibuk=$([ "${n:-0}" -gt 0 ] && echo ya || echo tidak)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v5
+        if: steps.sibuk.outputs.sibuk == 'tidak'
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v5
+        if: steps.sibuk.outputs.sibuk == 'tidak'
+        with:
+          node-version: 22
+
+      - name: Cek pengumuman Discord baru
+        id: cek
+        if: steps.sibuk.outputs.sibuk == 'tidak'
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+        run: node worker/baca-discord.mjs --cek
+
+      - name: Ada kode baru → jalankan bot lengkap sekarang
+        if: steps.cek.outputs.picu == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-codes.yml -R "$GITHUB_REPOSITORY" --ref main
