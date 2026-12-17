@@ -71,6 +71,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       const item = {
         game: g, code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
         ...(k.dariGambar ? { dariGambar: true } : {}),
+        ...(k.permanen ? { permanen: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
         ...(p.komunitas ? { komunitas: true } : {}),
         ...(T ? { kuota: p.kuota ?? 1 } : {}),
@@ -93,7 +94,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         const i = d ? d.findIndex((x) => x.code.toLowerCase() === k.code.toLowerCase()) : -1;
         if (i < 0) continue;
         item.reward ??= d[i].reward;
-        item.endsAt ??= d[i].endsAt;
+        if (!k.permanen) item.endsAt ??= d[i].endsAt; // "permanent" di pengumuman baru menang
         d.splice(i, 1);
       }
       for (const daftar of [mati, habis]) {

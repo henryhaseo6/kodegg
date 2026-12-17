@@ -342,6 +342,14 @@ export const PENGUMUMAN_MANUAL = [
   { game: "attack-on-titan-revolution", platform: "roblox", waktu: "2026-12-11T16:03:22Z", server: "Attack on Titan Revolution [AoTR] #announcements",
     url: "https://discord.com/channels/1035306790222561414/1156739228235993088/1580978311050305567",
     teks: "New code\n\n`LIKES1M500K` for 300 Spins + 1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H] + 10 Emperor Keys (Expires in 10D)" },
+  // Dua kode PERMANEN AoTR (dicari pemilik situs 17 Des 2026: RoCodes/Den mencatatnya
+  // aktif sejak Juli) — pengumumannya juga memuat kode berbatas waktu yang sudah lewat.
+  ...[
+    { waktu: "2026-06-14T12:22:48Z", id: "1515692987223380080",
+      teks: "Hey @here,\n\nThank you all for your continued support of this amazing project that we've built together. Because of your support, we have reached milestones that I never thought would be possible when the team first started this game. We truly appreciate every single one of you who has been part of this journey 1b is just out of this world❤️\n\n🎉 On another positive note, Update 5 is fully underway and the scripting development side has officially begun 🎉\n\n\nHere are the new codes!\n`LIKES1M300K` for 300 Spins + 1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H] + 10 Emperor Keys (Expires in 7d)\n`VISITS1B` for 650 Spins + 1 2x Luck Potion [2H] + 1 2x Gold Potion [2H] + 1 2x XP Potion [2H] + 25 Emperor Keys (Expires in 3d)\n`WZINS` for 50 Spins (permanent)" },
+    { waktu: "2026-04-30T22:06:55Z", id: "1499532533564444864",
+      teks: "Restarting servers for 2 new codes, x2 family starts in a few hours\n\n`VISITS800M` for 300 Spins + 1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H] + 10 Emperor Keys (Expires in 5 days)\n`TERRA70K` for 50 Spins (permanent code, will never expire!) subscribe to @Terra btw\n\n@here" },
+  ].map(({ id, ...e }) => ({ game: "attack-on-titan-revolution", platform: "roblox", server: "Attack on Titan Revolution [AoTR] #announcements", url: `https://discord.com/channels/1035306790222561414/1156739228235993088/${id}`, ...e })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
