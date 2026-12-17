@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T20:03:04.589Z",
+ "updatedAt": "2026-12-17T21:03:33.220Z",
  "channel": [
   "1582806347139907654",
   "1582830229150499087",
@@ -14,7 +14,7 @@
   "1583047144301006979": "1583135539748536332",
   "1583056298260439101": "1583120595342852138",
   "1583072703068373043": "1583127284066554080",
-  "1583100724567609525": "1583211716244934816"
+  "1583100724567609525": "1583215034090131677"
  },
  "pesan": [
   {
@@ -1648,6 +1648,33 @@
    "game": null,
    "platform": null,
    "server": "The Legend of Neverland Global #🔔important",
+   "kandidat": []
+  },
+  {
+   "id": "1583213073022455970",
+   "waktu": "2026-12-17T20:03:31.285000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🔝▸official-news",
+   "kandidat": []
+  },
+  {
+   "id": "1583213807638151249",
+   "waktu": "2026-12-17T20:06:26.431000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🎡┇event",
+   "kandidat": []
+  },
+  {
+   "id": "1583215034090131677",
+   "waktu": "2026-12-17T20:11:18.840000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🎁┇random-giveaway",
    "kandidat": []
   }
  ]
