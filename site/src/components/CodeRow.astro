@@ -38,7 +38,10 @@ let when;
 // `deskripsiSebelum` = sudah ada saat pengamatan deskripsi dimulai (6 Agu 2026),
 // tanggal persisnya tak diketahui.
 // Kode yang juga dicatat sumber lain (`terkonfirmasi`) memakai tanggal sumber.
-if (card.dariDeskripsi && !card.terkonfirmasi && card.deskripsiSejak)
+// Kode yang cuma diumumkan di Discord resmi: tanggal pengumumannya.
+if (card.dariDiscord && !card.dariDeskripsi && !card.terkonfirmasi && card.deskripsiSejak)
+  when = { label: id ? "Diumumkan" : "Announced", value: fmtDate(card.deskripsiSejak) };
+else if (card.dariDeskripsi && !card.terkonfirmasi && card.deskripsiSejak)
   when = { label: card.deskripsiSebelum ? (id ? "Tertulis sebelum" : "Listed before") : id ? "Tertulis sejak" : "Listed since", value: fmtDate(card.deskripsiSejak) };
 else if (card.perm) when = { label: id ? "Tanpa batas" : "No expiry", value: null, ok: true };
 else if (card.date) when = { label: id ? "Terdaftar" : "Listed", value: fmtDate(card.date) };
@@ -57,7 +60,7 @@ const redeemHref =
 // bawah); status sumber (CEK DULU/VERIFIED/AKTIF) ikut tampil hanya bila sumber
 // lain juga mencatatnya — deskripsi jadi salah satu sumber cross-check: kode
 // resmi yang juga dicatat RoCodes/Den dinaikkan jadi VERIFIED (lib/roblox.mjs).
-const status = card.dariDeskripsi && !card.terkonfirmasi ? null : card.check || card.srcCheck ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
+const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi ? null : card.check || card.srcCheck ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
 ---
 
 <article
@@ -139,9 +142,17 @@ const status = card.dariDeskripsi && !card.terkonfirmasi ? null : card.check || 
       )
     }
     {
-      (card.dariDeskripsi || allSources.length > 0) && (
+      (card.dariDeskripsi || card.dariDiscord || allSources.length > 0) && (
         <span class="kr-src">
           {"via "}
+          {card.dariDiscord && card.urlDiscord && (
+            <Fragment>
+              <a href={card.urlDiscord} rel="noopener nofollow" target="_blank">
+                {id ? "Discord resmi" : "official Discord"}
+              </a>
+              {card.dariDeskripsi || allSources.length > 0 ? " · " : ""}
+            </Fragment>
+          )}
           {card.dariDeskripsi &&
             (card.urlDeskripsi ? (
               <a href={card.urlDeskripsi} rel="noopener nofollow" target="_blank">
@@ -178,7 +189,7 @@ const status = card.dariDeskripsi && !card.terkonfirmasi ? null : card.check || 
           class="kr-b kr-b-ok"
           title={
             card.verifiedResmi
-              ? id ? "Ditulis developer di deskripsi resmi game dan dicatat sumber kode." : "Written by the developer in the official game description and listed by a code source."
+              ? id ? "Ditulis developer (deskripsi game atau Discord resmi) dan dicatat sumber kode." : "Published by the developer (game description or official Discord) and listed by a code source."
               : id ? "Dikonfirmasi aktif oleh situs editorial (cross-check)." : "Confirmed active by an editorial site (cross-check)."
           }
         >
@@ -196,6 +207,22 @@ const status = card.dariDeskripsi && !card.terkonfirmasi ? null : card.check || 
           }
         >
           {id ? "1 SUMBER" : "1 SOURCE"}
+        </b>
+      )}
+      {card.dariDiscord && (
+        <b
+          class="kr-b kr-b-desk"
+          title={
+            card.terkonfirmasi
+              ? id
+                ? "Diumumkan developer di server Discord resminya, dan juga dicatat sumber kode lain."
+                : "Announced by the developer on their official Discord server, and also listed by other code sources."
+              : id
+                ? "Diumumkan developer di server Discord resminya, belum tercantum di sumber kode lain."
+                : "Announced by the developer on their official Discord server; not yet listed by other code sources."
+          }
+        >
+          {id ? "DISCORD RESMI" : "OFFICIAL DISCORD"}
         </b>
       )}
       {card.dariDeskripsi && (

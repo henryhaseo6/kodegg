@@ -21,6 +21,17 @@ interface Props {
 const { lang, kode, nama, url } = Astro.props;
 const id = lang === "id";
 const hanyaDeskripsi = kode.filter((c) => !c.terkonfirmasi).length;
+// Sejak 17 Des 2026 kelompok ini juga memuat kode dari pengumuman Discord resmi.
+const adaDesk = kode.some((c) => c.dariDeskripsi);
+const adaDiscord = kode.some((c) => c.dariDiscord);
+const judul = adaDiscord
+  ? id ? "Kode resmi dari developer" : "Official codes from the developer"
+  : id ? "Kode resmi dari deskripsi game" : "Official codes from the game description";
+const tag = adaDiscord && adaDesk
+  ? id ? "SUMBER: DESKRIPSI ROBLOX & DISCORD RESMI" : "SOURCE: ROBLOX DESCRIPTION & OFFICIAL DISCORD"
+  : adaDiscord
+    ? id ? "SUMBER: DISCORD RESMI DEVELOPER" : "SOURCE: DEVELOPER'S OFFICIAL DISCORD"
+    : id ? "SUMBER: DESKRIPSI RESMI ROBLOX" : "SOURCE: OFFICIAL ROBLOX DESCRIPTION";
 ---
 
 {
@@ -28,15 +39,15 @@ const hanyaDeskripsi = kode.filter((c) => !c.terkonfirmasi).length;
     <section class="kd" id="kode-resmi" aria-labelledby="gp-desk">
       <div class="kd-sh">
         <h3 id="gp-desk">
-          {id ? "Kode resmi dari deskripsi game" : "Official codes from the game description"}{" "}<span class="gp-n">({kode.length})</span>
+          {judul}{" "}<span class="gp-n">({kode.length})</span>
         </h3>
-        <span class="kd-tag">{id ? "SUMBER: DESKRIPSI RESMI ROBLOX" : "SOURCE: OFFICIAL ROBLOX DESCRIPTION"}</span>
+        <span class="kd-tag">{tag}</span>
       </div>
       <p class="kd-note">
         {id
-          ? `Kode yang saat ini ditulis langsung oleh developer di deskripsi resmi ${nama} di Roblox.${hanyaDeskripsi ? " Yang hanya bertanda DESKRIPSI RESMI belum dicatat sumber kode lain — coba dulu di game, developer kadang lupa menghapus kode lama." : ""}`
-          : `Codes the developer currently lists in ${nama}'s official Roblox description.${hanyaDeskripsi ? " Codes marked only OFFICIAL DESC. aren't listed by other code sources yet — try them in-game first, developers sometimes forget to remove old codes." : ""}`}
-        {url && (
+          ? `${adaDesk ? `Kode yang saat ini ditulis langsung oleh developer di deskripsi resmi ${nama} di Roblox` : `Kode yang diumumkan developer ${nama}`}${adaDiscord ? (adaDesk ? ", atau diumumkan di server Discord resminya" : " di server Discord resminya (30 hari terakhir)") : ""}.${hanyaDeskripsi ? " Yang belum dicatat sumber kode lain hanya bertanda resmi — coba dulu di game." : ""}`
+          : `${adaDesk ? `Codes the developer currently lists in ${nama}'s official Roblox description` : `Codes announced by ${nama}'s developer`}${adaDiscord ? (adaDesk ? ", or announced on their official Discord server" : " on their official Discord server (last 30 days)") : ""}.${hanyaDeskripsi ? " Codes not yet listed by other code sources carry only the official badge — try them in-game first." : ""}`}
+        {url && adaDesk && (
           <>
             {" "}
             <a href={url} rel="noopener nofollow" target="_blank">

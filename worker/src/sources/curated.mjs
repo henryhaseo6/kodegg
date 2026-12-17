@@ -81,7 +81,8 @@ export function fetchCurated({ games }) {
 // credits, two traveler’s guides, and five bottled soda") di atas nama item
 // resmi dari crimsonwitch/wiki — melanggar aturan hadiah VERBATIM. Kini sumber
 // yang menulis nama item resmi didahulukan; panjang hanya pemecah seri.
-const MUTU_HADIAH = { crimsonwitch: 3, wiki: 3, "zenlesscodes.com": 3, "tot.wiki": 3 };
+// "Discord resmi" = tulisan developer sendiri di pengumumannya → paling atas.
+const MUTU_HADIAH = { "Discord resmi": 4, crimsonwitch: 3, wiki: 3, "zenlesscodes.com": 3, "tot.wiki": 3 };
 // Teks pengganti yang bukan rincian hadiah ("Redeem code for free Rewards
 // [Permanent]", "Redeemable for a Free In-game Reward") dianggap tak ada, supaya
 // kartu jujur menulis "rincian tak disediakan sumber".

@@ -46,6 +46,7 @@ const NOW_MS = Date.now();
 // Aktif", tak muncul di stream/beranda/pencarian) dan ditampilkan terpisah di
 // halaman gamenya sebagai "belum terverifikasi". Datanya TIDAK dihapus.
 export const BASI_HARI = 14;
+const SUMBER_RESMI = new Set(["YouTube", "Discord resmi"]);
 const BASI_MS = BASI_HARI * 864e5;
 
 /** Kode aktif yang sumbernya tak bisa ditarik ≥ BASI_HARI hari. */
@@ -97,7 +98,9 @@ function shape(item) {
     // Baru dicatat SATU sumber (keputusan pemilik situs 16 Des 2026): tetap
     // aktif, tapi kartunya berbadge "1 SUMBER" dan pembaca diminta vote ✕ kalau
     // gagal. Kode permanen (perm) tak dihitung — itu kode tetap dari developer.
-    satuSumber: !item.perm && (item.sources?.length || (item.source ? 1 : 0)) === 1,
+    // Sumber resmi developer (YouTube resmi, Discord resmi) tak diberi "1 SUMBER":
+    // badge itu untuk kode yang baru dicatat satu pihak ketiga.
+    satuSumber: !item.perm && (item.sources?.length || (item.source ? 1 : 0)) === 1 && !SUMBER_RESMI.has(item.sources?.[0] ?? item.source),
     // Satu-satunya sumbernya berhenti menambah kode ≥ BASI_HARI (worker:
     // `sumberBeku`) → CEK DULU. Tetap di daftar aktif: sumbernya masih terbaca,
     // cuma tak lagi diperbarui, jadi kodenya belum tentu mati.

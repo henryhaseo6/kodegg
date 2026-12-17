@@ -13,6 +13,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
+import { kodeDariPengumuman } from "./src/discord-kode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -63,6 +64,9 @@ export function catatPesan(m, kita) {
   if (m.type === 12) return { id: m.id, waktu: m.timestamp ?? null, jenis: "follow", game: asal?.game ?? null, platform: asal?.platform ?? null, server: m.content ?? null, kandidat: [] };
   const teks = teksPesan(m);
   const kenal = asal?.game ? kita.get(asal.game) : null;
+  // Kode yang BOLEH tampil di situs (pembaca ketat, hadiah verbatim, masa
+  // berlaku). `kandidat` di bawah tetap laporan longgar.
+  const resmi = kodeDariPengumuman(teks, { asal: m.author?.username ?? "", waktu: m.timestamp });
   return {
     id: m.id,
     waktu: m.timestamp ?? null,
@@ -70,6 +74,9 @@ export function catatPesan(m, kita) {
     platform: asal?.platform ?? null,
     server: asal?.server ?? m.author?.username ?? null,
     url: asal?.url ?? null,
+    channelAsal: m.author?.username ?? null,
+    kode: resmi.kode,
+    ...(resmi.semuaLamaMati ? { semuaLamaMati: true } : {}),
     kandidat: kandidatKode(teks).map((kode) => ({ kode, status: kenal?.get(kode.toLowerCase()) ?? "baru" })),
     cuplikan: teks.replace(/\s+/g, " ").trim().slice(0, 280),
   };

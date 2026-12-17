@@ -26,6 +26,7 @@ import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
+import { fetchDiscordResmi, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
 // GamerPower (giveaway gift-pack) sengaja TIDAK dipakai di halaman kode: item-nya
@@ -73,6 +74,8 @@ async function main() {
   ]);
 
   const curated = fetchCurated({ games: GAMES });
+  // Pengumuman Discord resmi (baca-discord.mjs jalan SEBELUM langkah ini).
+  const dc = await fetchDiscordResmi({ games: GAMES, feedPath: resolve(dirname(OUT), "discord-feed.json"), log });
 
   // Semua sumber gagal → jangan tulis apa pun. Menimpa cache bagus dengan
   // hasil kosong akan mengosongkan situs DAN mengarsipkan seluruh kode aktif.
@@ -104,7 +107,7 @@ async function main() {
   // (waktu video terbit) dan masa berlakunya (jam persis, UTC+8) yang dipakai.
   // Reward-nya kosong — diisi sumber lain lewat combineCodes.
   let freshItems = combineCodes(
-    [...yt.items, ...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...edi.items, ...wiki.items, ...totw.items, ...hylab.items],
+    [...dc.items, ...yt.items, ...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...edi.items, ...wiki.items, ...totw.items, ...hylab.items],
     curated.items,
   );
 
@@ -118,9 +121,9 @@ async function main() {
   // menyimpan kunci expired-nya HURUF BESAR; dibanding case-sensitive, kode
   // berhuruf campuran ("Glory321") tak pernah tersaring walau sumber bilang mati.
   const expiredKeys = new Set(
-    [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...edi.expired, ...yt.expired].map((k) => k.toLowerCase()),
+    [...wiki.expired, ...totw.expired, ...cw.expired, ...zc.expired, ...rct.expired, ...edi.expired, ...yt.expired, ...dc.expired].map((k) => k.toLowerCase()),
   );
-  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems];
+  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems, ...dc.expiredItems];
   const beforeExpiryFilter = freshItems.length;
   freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item, true)));
 
@@ -159,6 +162,9 @@ async function main() {
   for (const it of freshItems) {
     if (!sumberLama.has(it.game) || kodeLama.has(codeKey(it, true))) continue;
     const src = it.sources?.length ? it.sources : it.source ? [it.source] : [];
+    // Discord resmi tak pernah membawa katalog lama (Follow hanya meneruskan
+    // pengumuman BARU), jadi kode pertamanya memang kode baru — bukan impor massal.
+    if (src.includes(DISCORD_RESMI)) continue;
     if (src.length && src.every((x) => !sumberLama.get(it.game).has(x))) { it.bulk = true; imporSumberBaru++; }
   }
   if (imporSumberBaru) console.log(`  ↪ ${imporSumberBaru} kode dari sumber yang baru tersambung → impor massal (bukan kode baru)`);
