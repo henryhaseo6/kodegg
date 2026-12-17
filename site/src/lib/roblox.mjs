@@ -137,7 +137,16 @@ const arsipPerGame = memoOnFiles(ARSIP, async () => {
 //      diarsip sumber (mati) tak hidup lagi lewat jalur ini.
 const DESK_DIR = resolve(DATA_DIR, "roblox-deskripsi");
 const FEED_DISCORD = resolve(DATA_DIR, "discord-feed.json");
-const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json"), FEED_DISCORD];
+// Kode berkuota yang diarsipkan vote ✕ massal (worker/baca-vote-kuota.mjs).
+const VOTE_KUOTA = resolve(DATA_DIR, "vote-kuota.json");
+const kodeDivote = async () => {
+  try {
+    return new Set(Object.keys((await readJson(VOTE_KUOTA)).mati ?? {}));
+  } catch {
+    return new Set();
+  }
+};
+const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.json"), resolve(DESK_DIR, "terkini.json"), FEED_DISCORD, VOTE_KUOTA];
 
 // ARSIP DARI DISCORD (Des 2026): kode yang diumumkan developer di Discord tapi
 // sudah mati — lewat masa berlakunya, ditandai mati di pengumuman manual (kupon
@@ -145,16 +154,16 @@ const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.js
 // ("habis"). Ikut tampil di arsip halaman game supaya arsip jadi database lengkap,
 // walau sumber kode Roblox (RoCodes/Den) tak pernah mencatatnya (Native Southerner
 // NOSLEEP). Kode "habis" yang masih dicatat aktif sumber lain tak ikut.
-const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD], async () => {
+const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => {
   let feed = null;
   try {
     feed = await readJson(FEED_DISCORD);
   } catch {
     /* belum ada feed → hanya pengumuman manual */
   }
-  const { mati, habis } = kodeDiscord(feed, { platform: "roblox" });
+  const { mati, habis } = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
   const per = Object.create(null);
-  for (const [k, oleh] of [...mati.map((k) => [k, "sumber"]), ...habis.map((k) => [k, "kuota"])]) {
+  for (const [k, oleh] of [...mati.map((k) => [k, k.divote ? "vote" : "sumber"]), ...habis.map((k) => [k, "kuota"])]) {
     const sumber = k.komunitas ? DISCORD_KOMUNITAS : DISCORD_RESMI;
     (per[k.game] ??= []).push({
       game: k.game, code: k.code, reward: k.reward ?? null, status: "expired", expiredBy: oleh,
@@ -225,7 +234,7 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
   } catch {
     /* belum ada feed → bagian ini diam */
   }
-  const dc = kodeDiscord(feed, { platform: "roblox" });
+  const dc = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
   const lamaDc = [...dc.lama].flatMap(([g, d]) => d.map((k) => [g, { ...k, lama: true }]));
   const baruDc = [...dc.aktif].flatMap(([g, d]) => d.map((k) => [g, k]));
   for (const [g, k] of [...baruDc, ...lamaDc]) {
@@ -251,7 +260,7 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null });
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota });
     }
   }
   return per;
@@ -577,6 +586,8 @@ export async function loadRobloxGame(slug) {
       dariDeskripsi: k.dari !== "discord",
       dariDiscord: k.dari === "discord" || !!k.urlDiscord,
       urlDiscord: k.urlDiscord ?? null,
+      // Kode berkuota lewat masa aktifnya (TINGKAT_KUOTA) → CEK DULU.
+      cekKuota: !!k.cekKuota,
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,
       urlDeskripsi,

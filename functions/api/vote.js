@@ -9,6 +9,7 @@
 //   GET  /api/vote?g=game/genshin-impact   → { ok, counts: { KODE: [jalan, gagal] },
 //                                              label: { KODE: {s:"gagal",n,dari} | {s:"jalan",t} } }
 //        (`label` dari suara TERBARU — lihat statusSuara; `counts` tetap total 7 hari)
+//        + rinci: { KODE: [perangkat ✕, jaringan ✕, perangkat ✓] } 14 hari (hanya kode ber-✕)
 //   POST /api/vote  { g, c, v: 1|-1|0, d }  → simpan / ubah / cabut suara
 
 import { pastikanSkema, ringkas, simpan, kodeAktif, sahGame } from "../../worker/src/vote-core.mjs";
@@ -38,8 +39,8 @@ export async function onRequestGet({ request, env }) {
   const ada = await cache.match(kunci);
   if (ada) return ada;
   await pastikanSkema(env.DB);
-  const { counts, label } = await ringkas(env.DB, g);
-  const res = jawab({ ok: true, counts, label }, 200, { "cache-control": "public, max-age=60" });
+  const { counts, label, rinci } = await ringkas(env.DB, g);
+  const res = jawab({ ok: true, counts, label, rinci }, 200, { "cache-control": "public, max-age=60" });
   await cache.put(kunci, res.clone());
   return res;
 }

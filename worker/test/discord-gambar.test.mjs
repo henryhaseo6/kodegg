@@ -3,7 +3,7 @@
 // masa berlaku baru (Des 2026).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman, wilayahTeks, SEGERA_MATI } from "../src/discord-kode.mjs";
+import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman, wilayahTeks, SEGERA_MATI, tingkatKuota } from "../src/discord-kode.mjs";
 import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
 import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar } from "../src/discord-ocr.mjs";
 import { keluargaGame } from "../src/discord-sumber.mjs";
@@ -182,16 +182,16 @@ const hi3 = (id, kanal, content, waktu) => ({
 test("catat pesan HI3: kode di pesan tersendiri sesudah pengantar 'expires soon'", () => {
   const pengantar = catatPesan(hi3("60", "glb-exchange-codes", "<@&1> <@&2> Hello, Captains! Here is the code for <:crystal:3> 350 from Hyperion Lounge. Use it quickly, this code expires soon! Otherwise, Ai-chan will take it back.", "2026-10-16T23:55:00Z"), new Map());
   assert.deepEqual(pengantar.kode, []);
-  assert.equal(pengantar.segeraMati, true);
+  assert.equal(pengantar.kuota, 1);
   assert.equal(kanalAsal(pengantar), "815803718427082772");
   const kode = catatPesan(hi3("61", "glb-exchange-codes", "GODENTROPY", "2026-10-16T23:55:30Z"), new Map(), { sebelumnya: pengantar });
   assert.equal(kode.game, "hi3");
   assert.deepEqual(kode.kode, [{ code: "GODENTROPY", reward: null, endsAt: null }]);
-  assert.equal(kode.segeraMati, true);
+  assert.equal(kode.kuota, 1);
   // Kode kedua beruntun ikut "expires soon"
   const kedua = catatPesan(hi3("62", "glb-exchange-codes", "TimeAlbum", "2026-10-16T23:58:00Z"), new Map(), { sebelumnya: kode });
   assert.deepEqual(kedua.kode.map((k) => k.code), ["TimeAlbum"]);
-  assert.equal(kedua.segeraMati, true);
+  assert.equal(kedua.kuota, 1);
 });
 
 test("catat pesan: satu kata kapital di channel biasa tanpa pengantar bukan kode", () => {
@@ -210,8 +210,9 @@ test("kode Discord: game per kode, umur pendek 'expires soon', pengumuman ulang 
   const r = kodeDiscord(feed, { platform: "mobile", now, manual: [] });
   assert.deepEqual(r.aktif.get("afka").map((k) => k.code), ["A7F3HZIR3Q"]);
   assert.deepEqual(r.aktif.get("afkac").map((k) => [k.code, k.keluarga]), [["A7NP3SGEAV", ["afka", "afkac"]]]);
-  assert.deepEqual(r.lama.get("hi3").map((k) => k.code), ["GODENTROPY"], "4 hari > 2 hari → hanya konfirmasi");
-  assert.deepEqual(r.aktif.get("hi3").map((k) => k.code), ["LAMA1"]);
+  // "expires soon" = tingkat 1: 4 hari > 2 hari aktif → CEK DULU (s.d. hari 7)
+  assert.deepEqual(r.aktif.get("hi3").map((k) => [k.code, !!k.cekKuota]), [["GODENTROPY", true], ["LAMA1", false]]);
+  assert.equal(r.lama.get("hi3"), undefined);
   assert.deepEqual(r.mati, []);
 });
 
@@ -349,7 +350,7 @@ const sds = (id, kanal, teks, waktu = "2026-05-21T05:00:00Z") => ({
 test("catat pesan 7DS: pengumuman Jepang/Korea → wilayah JP/KR", () => {
   const jp = catatPesan(sds("80", "イベント", "先着5,000名様！隠されたクーポンイベントを公開します～！\nクーポンコード: SPRINGJP2026\nクーポンコードを見つけたらすぐ入力しよう！"), new Map());
   assert.equal(jp.wilayah, "JP");
-  assert.equal(jp.segeraMati, true);
+  assert.equal(jp.kuota, 1);
   const gl = catatPesan(sds("81", "event_now", "First 5,000 only! The special hidden coupon code is now revealed~!\nCoupon Code: SPRINGJP2026"), new Map());
   assert.equal(gl.wilayah, undefined);
 });
@@ -400,10 +401,44 @@ test("arsip: pengumuman 'mati' langsung ke mati; kuota kecil lewat 2 hari → ha
     p("3", "2026-12-16T15:00:00Z", "FRESH5K", { segeraMati: true }),
   ] }, { platform: "mobile", now, manual: [] });
   assert.deepEqual(r.mati.map((k) => k.code), ["7DS7THANNIV"]);
-  assert.deepEqual(r.habis.map((k) => [k.code, k.habisSejak]), [["THX40K", "2026-12-08T15:00:00.000Z"]]);
+  // tingkat 1: CEK DULU s.d. hari 7 → habis sejak 13 Des
+  assert.deepEqual(r.habis.map((k) => [k.code, k.habisSejak]), [["THX40K", "2026-12-13T15:00:00.000Z"]]);
   assert.deepEqual(r.lama.get("sdsgc").map((k) => k.code), ["THX40K"], "masih bisa mengonfirmasi sumber lain");
   assert.deepEqual(r.aktif.get("sdsgc").map((k) => k.code), ["FRESH5K"]);
   // Diumumkan ulang tanpa kuota → tak lagi habis
   const r2 = kodeDiscord({ pesan: [p("2", "2026-12-06T15:00:00Z", "THX40K", { segeraMati: true }), p("4", "2026-12-15T00:00:00Z", "THX40K")] }, { platform: "mobile", now, manual: [] });
   assert.deepEqual(r2.habis, []);
+});
+
+// ── Kuota bertingkat + arsip lewat vote (aturan pemilik situs 17 Des 2026) ──
+test("tingkat kuota: ≤10k=1, ≤50k=2, ≤200k=3, >200k biasa; first-come / expires soon = 1", () => {
+  assert.equal(tingkatKuota("First 5,000 only!"), 1);
+  assert.equal(tingkatKuota("มี 40,000 สิทธิ์"), 2);
+  assert.equal(tingkatKuota("SANTA (first 100,000 players)"), 3);
+  assert.equal(tingkatKuota("limited to the first 500,000 redemptions"), null);
+  assert.equal(tingkatKuota("this code expires soon!"), 1);
+  assert.equal(tingkatKuota("มีแค่ 5,000 สิทธิ์ ใครมาก่อนได้ก่อน"), 1);
+  assert.equal(tingkatKuota("Gift Code: ABC123"), null);
+});
+
+test("kuota tingkat 2: aktif 4 hari → CEK DULU s.d. hari 14 → arsip; vote ✕ massal → langsung mati", () => {
+  const p = (id, waktu, code) => ({ id, waktu, game: "native-southerner", platform: "roblox", url: id, kuota: 2, kode: [{ code }] });
+  const pesan = [p("1", "2026-12-14T00:00:00Z", "BARU"), p("2", "2026-12-08T00:00:00Z", "CEK"), p("3", "2026-12-01T00:00:00Z", "TUA"), p("4", "2026-12-15T00:00:00Z", "DIVOTE")];
+  const r = kodeDiscord({ pesan }, { platform: "roblox", now: Date.parse("2026-12-17T00:00:00Z"), manual: [], divote: new Set(["native-southerner:divote"]) });
+  const aktif = Object.fromEntries(r.aktif.get("native-southerner").map((k) => [k.code, !!k.cekKuota]));
+  assert.deepEqual(aktif, { BARU: false, CEK: true });
+  assert.deepEqual(r.habis.map((k) => [k.code, k.habisSejak]), [["TUA", "2026-12-15T00:00:00.000Z"]]);
+  assert.deepEqual(r.mati.map((k) => [k.code, !!k.divote]), [["DIVOTE", true]]);
+});
+
+test("vote kuota: ≥10 perangkat DAN ≥10 jaringan ✕, ✕ > ✓; cari rincian tak peka huruf", async () => {
+  const { lolosVote, cariRinci, kunciHalaman } = await import("../src/vote-kuota.mjs");
+  assert.equal(lolosVote([12, 10, 3]), true);
+  assert.equal(lolosVote([12, 9, 0]), false, "satu Wi-Fi banyak perangkat tak cukup");
+  assert.equal(lolosVote([9, 9, 0]), false);
+  assert.equal(lolosVote([10, 10, 15]), false, "lebih banyak yang bilang jalan");
+  assert.equal(lolosVote(null), false);
+  assert.deepEqual(cariRinci({ "7thJourney": [1, 1, 0] }, "7THJOURNEY"), [1, 1, 0]);
+  assert.equal(kunciHalaman("roblox", "native-southerner"), "roblox/native-southerner");
+  assert.equal(kunciHalaman("mobile", "seven-deadly-sins-grand-cross"), "game/seven-deadly-sins-grand-cross");
 });

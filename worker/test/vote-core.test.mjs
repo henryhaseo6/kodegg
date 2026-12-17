@@ -154,3 +154,20 @@ test("simulasi: 3 'gagal' dari satu jaringan saja tak mencap kode mati", async (
   // bukan "gagal" (satu jaringan), dan bukan "dikonfirmasi jalan" (suara terbaru ✕)
   assert.equal(r.label.KODE, undefined);
 });
+
+test("rinci ✕ 14 hari untuk kode berkuota: perangkat, jaringan, ✓ (hanya kode ber-✕)", async () => {
+  const db = d1();
+  await pastikanSkema(db);
+  const g = "game/seven-deadly-sins-grand-cross";
+  const ins = (c, dev, ip, v, at) => db.prepare(`INSERT INTO vote (g, c, dev, ip, v, at) VALUES (?, ?, ?, ?, ?, ?)`).bind(g, c, dev, ip, v, at).run();
+  // 12 perangkat ✕ dari 10 jaringan (2 perangkat berbagi Wi-Fi), 3 ✓; sebagian berumur 10 hari
+  for (let i = 0; i < 12; i++) await ins("7THJOURNEY", DEV(i), `ip${Math.min(i, 9)}`, -1, NOW - (i < 6 ? 10 : 1) * 864e5);
+  for (let i = 12; i < 15; i++) await ins("7THJOURNEY", DEV(i), `ip${i}`, 1, NOW - 864e5);
+  await ins("JALAN", DEV(20), "ipx", 1, NOW - 864e5);
+  await ins("LAMA", DEV(21), "ipy", -1, NOW - 20 * 864e5); // di luar 14 hari
+  const r = await ringkas(db, g, NOW);
+  assert.deepEqual(r.rinci, { "7THJOURNEY": [12, 10, 3] });
+  // Hitungan & label tetap jendela 7 hari: 6 ✕ + 3 ✓
+  assert.deepEqual(r.counts["7THJOURNEY"], [3, 6]);
+  assert.equal(r.counts.LAMA, undefined);
+});

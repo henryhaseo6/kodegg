@@ -80,10 +80,16 @@ export async function pastikanSkema(db) {
  * (suara yang diubah ikut maju ke posisi terbaru karena `at`-nya diperbarui).
  * @returns {{ counts: Record<string,[number,number]>, label: Record<string, object> }}
  */
+// RINCIAN ✕ UNTUK KODE BERKUOTA (17 Des 2026). Bot (worker/baca-vote-kuota.mjs)
+// mengarsipkan kode berkuota yang di-✕ dari ≥10 jaringan DAN ≥10 perangkat
+// berbeda. Jendelanya lebih panjang dari label (umur kode berkuota s.d. 21 hari).
+// Hanya ANGKA yang keluar — hash IP & UUID perangkat tetap di database.
+export const JENDELA_RINCI_MS = 14 * 864e5;
+
 export async function ringkas(db, g, now = Date.now()) {
   const { results } = await db
     .prepare(`SELECT c, v, ip, at FROM vote WHERE g = ? AND at > ? ORDER BY at DESC`)
-    .bind(g, now - JENDELA_MS)
+    .bind(g, now - Math.max(JENDELA_MS, JENDELA_RINCI_MS))
     .all();
   const per = new Map();
   for (const r of results ?? []) {
@@ -92,12 +98,21 @@ export async function ringkas(db, g, now = Date.now()) {
   }
   const counts = {};
   const label = {};
-  for (const [c, list] of per) {
-    counts[c] = [list.filter((x) => x.v === 1).length, list.filter((x) => x.v === -1).length];
-    const st = statusSuara(list);
-    if (st) label[c] = st;
+  const rinci = {};
+  for (const [c, semua] of per) {
+    // Hitungan & label tetap atas jendela 7 hari, seperti sebelumnya.
+    const list = semua.filter((x) => x.at > now - JENDELA_MS);
+    if (list.length) {
+      counts[c] = [list.filter((x) => x.v === 1).length, list.filter((x) => x.v === -1).length];
+      const st = statusSuara(list);
+      if (st) label[c] = st;
+    }
+    const r14 = semua.filter((x) => x.at > now - JENDELA_RINCI_MS);
+    const gagal = r14.filter((x) => x.v === -1);
+    // Satu baris = satu perangkat (kunci tabel g, c, dev) → jumlah baris = perangkat.
+    if (gagal.length) rinci[c] = [gagal.length, new Set(gagal.map((x) => x.ip)).size, r14.filter((x) => x.v === 1).length];
   }
-  return { counts, label };
+  return { counts, label, rinci };
 }
 
 /** Hitungan per kode untuk satu game: { KODE: [jalan, gagal] } (7 hari). */

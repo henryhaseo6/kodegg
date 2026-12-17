@@ -14,8 +14,10 @@
 // Sumber ini pelengkap: tak pernah meng-cover game, jadi tak bisa mengarsipkan
 // kode dari sumber lain.
 import { readFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
 import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame } from "../discord-sumber.mjs";
+import { TINGKAT_KUOTA } from "../discord-kode.mjs";
 
 export const SUMBER = "Discord resmi";
 // Server Discord yang TAK terbukti resmi (discord-sumber.mjs `komunitas`): sumber
@@ -23,14 +25,17 @@ export const SUMBER = "Discord resmi";
 export const SUMBER_KOMUNITAS = "Discord komunitas";
 const namaSumber = (k) => (k?.komunitas ? SUMBER_KOMUNITAS : SUMBER);
 export const UMUR_MAKS_HARI = 30;
-// Pengumuman "this code expires soon" (HI3 Hyperion Lounge: GODENTROPY mati
-// ±1 hari): aktif sendiri hanya selama ini, sesudahnya cuma mengonfirmasi.
-export const UMUR_SEGERA_MATI_HARI = 2;
+// Kode berkuota / "expires soon": umurnya menurut TINGKAT_KUOTA (discord-kode.mjs)
+// — aktif, lalu CEK DULU, lalu arsip. Tingkat 1 = 2 hari aktif (dipertahankan
+// untuk pemanggil lama).
+export const UMUR_SEGERA_MATI_HARI = TINGKAT_KUOTA[1].aktif;
 
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
 // digabung dengan feed lalu diurutkan menurut waktu terbit.
-export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMUR_MAKS_HARI * 864e5, manual = pesanManual() } = {}) {
+// `divote` = kunci "game:kode huruf kecil" yang diarsipkan karena vote ✕ dari
+// banyak jaringan & perangkat (data/vote-kuota.json, baca-vote-kuota.mjs).
+export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMUR_MAKS_HARI * 864e5, manual = pesanManual(), divote = new Set() } = {}) {
   const pesan = [...(feed?.pesan ?? []), ...manual]
     .filter((p) => p.platform === platform && p.game && p.jenis !== "follow")
     .sort((a, b) => (Date.parse(a.waktu ?? "") || 0) - (Date.parse(b.waktu ?? "") || 0));
@@ -51,8 +56,13 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
   for (const p of pesan) {
     const t = Date.parse(p.waktu ?? "") || 0;
     if (!t) continue;
-    const umur = p.segeraMati ? Math.min(umurMaksMs, UMUR_SEGERA_MATI_HARI * 864e5) : umurMaksMs;
-    const tujuan = now - t > umur ? lama : aktif;
+    // Tingkat kuota: aktif → CEK DULU → (lama + arsip "habis").
+    const T = TINGKAT_KUOTA[p.kuota ?? (p.segeraMati ? 1 : 0)] ?? null;
+    const usia = now - t;
+    const umurAktif = T ? Math.min(umurMaksMs, T.aktif * 864e5) : umurMaksMs;
+    const batasCek = T ? T.cek * 864e5 : 0;
+    const tujuan = usia <= umurAktif || (T && usia <= batasCek) ? aktif : lama;
+    const cekKuota = !!T && usia > umurAktif && usia <= batasCek;
     for (const k of p.kode ?? []) {
       // Server ber-mode (AFK Arena): kode bisa milik game lain dari server yang
       // sama (k.game, dari label CLASSIC/COMPANIONS atau channel asal).
@@ -63,13 +73,17 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(k.dariGambar ? { dariGambar: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
         ...(p.komunitas ? { komunitas: true } : {}),
+        ...(T ? { kuota: p.kuota ?? 1 } : {}),
+        ...(cekKuota ? { cekKuota: true } : {}),
       };
       const w = wilayahKode.get(`${g}:${k.code.toLowerCase()}`);
       if (w && !w.umum && w.set.size) item.regions = [...w.set].sort();
       // Mati: masa berlakunya lewat, kalah oleh "old codes are expired", atau
       // pengumuman manual yang DIKETAHUI sudah mati walau tanpa tanggal
       // (`mati`: kupon "first 5,000 only" yang sudah berbulan-bulan lewat).
-      const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati;
+      const olehVote = divote.has(`${g}:${String(k.code).toLowerCase()}`);
+      if (olehVote) item.divote = true;
+      const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati || olehVote;
       // Pengumuman yang lebih baru menang: buang entri lama kode yang sama —
       // tapi hadiah & masa berlaku resminya dipakai bila yang baru tak menyebutnya
       // (Infinity Nikki: tweet menyebut "Reward: Diamond 126", pesan Pear-Pal
@@ -92,7 +106,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         // jendelanya: kemungkinan besar habis. Tetap mengonfirmasi bila sumber
         // lain masih mencatatnya aktif (`lama`), dan juga dicatat di `habis`
         // supaya masuk ARSIP bila tak ada sumber lain yang mencatatnya.
-        if (p.segeraMati && tujuan === lama) habis.push({ ...item, habisSejak: new Date(t + UMUR_SEGERA_MATI_HARI * 864e5).toISOString() });
+        if (T && tujuan === lama) habis.push({ ...item, habisSejak: new Date(t + batasCek).toISOString() });
       }
     }
   }
@@ -108,9 +122,19 @@ export async function bacaFeed(path) {
 }
 
 /** Jalur mobile (fetch-codes): item & item expired berformat sumber lain. */
-export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log = () => {} }) {
+/** Kunci kode yang diarsipkan vote (data/vote-kuota.json) → { kunci: catatan }. */
+export async function bacaVoteKuota(path) {
+  try {
+    return JSON.parse(await readFile(path, "utf8")).mati ?? {};
+  } catch {
+    return {};
+  }
+}
+
+export async function fetchDiscordResmi({ games, feedPath, votePath = feedPath && resolve(dirname(feedPath), "vote-kuota.json"), now = Date.now(), log = () => {} }) {
   const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0, lama: [], habisItems: [] };
-  const { aktif, lama, mati, habis } = kodeDiscord(await bacaFeed(feedPath), { platform: "mobile", now });
+  const vote = votePath ? await bacaVoteKuota(votePath) : {};
+  const { aktif, lama, mati, habis } = kodeDiscord(await bacaFeed(feedPath), { platform: "mobile", now, divote: new Set(Object.keys(vote)) });
   // Pengumuman >30 hari: cuma untuk diperkaya ke kode yang sumber lain masih
   // catat aktif (lihat perkayaLama), tak pernah jadi item sendiri.
   for (const [, daftar] of lama) hasil.lama.push(...daftar);
@@ -120,6 +144,10 @@ export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log
     ...(k.dariGambar ? { dariGambar: true } : {}),
     ...(k.keluarga ? { keluarga: k.keluarga } : {}),
     ...(k.regions ? { regions: k.regions } : {}),
+    // Kuota lewat masa aktif → CEK DULU di situs (badge yang sama dengan
+    // keraguan sumber), sampai masuk arsip.
+    ...(k.cekKuota ? { check: true, cekKuota: true } : {}),
+    ...(k.kuota ? { kuota: k.kuota } : {}),
   });
   for (const [game, daftar] of aktif) {
     if (!games[game]) continue;
@@ -127,7 +155,10 @@ export async function fetchDiscordResmi({ games, feedPath, now = Date.now(), log
   }
   for (const k of mati) {
     if (!games[k.game]) continue;
-    hasil.expiredItems.push({ ...bentuk(k, "expired"), expiredAt: k.endsAt ?? k.date, expiredBy: "sumber" });
+    const v = vote[`${k.game}:${String(k.code).toLowerCase()}`];
+    hasil.expiredItems.push(k.divote && v
+      ? { ...bentuk(k, "expired"), expiredAt: v.at ?? new Date(now).toISOString(), expiredBy: "vote" }
+      : { ...bentuk(k, "expired"), expiredAt: k.endsAt ?? k.date, expiredBy: "sumber" });
     hasil.expired.add(`${k.game}:${k.code}`);
   }
   // Kode cepat habis yang sudah lewat jendelanya — fetch-codes mengarsipkannya
