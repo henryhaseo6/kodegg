@@ -21,7 +21,7 @@ import { saringSusulan } from "./video/susulan.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
-import { kodeDiscordUntukVideo } from "./video/kode-discord.mjs";
+import { kodeDiscordUntukVideo, infoKodeDiscord, perkayaKeterangan } from "./video/kode-discord.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -602,14 +602,14 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
 function buildCandidates() {
   const out = [];
   // ROBLOX
-  const rb = readJSON(resolve(DATA, "roblox-codes.json"), { games: {}, active: [] });
+  const rb = bacaRbDiperkaya();
   // Kode badge "CEK DULU" TAK dimasukkan ke video mana pun — jangan umbar kode
   // meragukan (kualitas). Berlaku semua game.
   const chkKey = (game, code) => `${game}:${(code || "").toLowerCase()}`;
   const checkSet = new Set((rb.active || []).filter(diragukan).map((c) => chkKey(c.game, c.code)));
   rb.active = (rb.active || []).filter((c) => !diragukan(c));
   const rbNewFile = readJSON(resolve(DATA, "new-roblox-codes.json"), { codes: [] });
-  const rbNew = rbNewFile.codes;
+  const rbNew = perkayaKeterangan(rbNewFile.codes ?? [], infoDiscord());
   const rbNewByGame = {};
   for (const c of rbNew) (rbNewByGame[c.game] = rbNewByGame[c.game] || []).push(c);
   const kecilDilewati = [];
@@ -684,6 +684,7 @@ function buildCandidates() {
     const active = rb.active.filter((c) => c.game === id);
     const ada = out.find((c) => c.platform === "ROBLOX" && c.id === id);
     if (ada) {
+      perkayaKeterangan(ada.newCodes, new Map(kode.map((k) => [`${id}:${k.code.toLowerCase()}`, ketKode(k)])), () => id);
       const sudah = new Set(ada.newCodes.map((n) => String(n.code).toLowerCase()));
       const tambahan = kode.filter((c) => !sudah.has(c.code.toLowerCase()));
       if (!tambahan.length) continue;
@@ -814,6 +815,35 @@ const MAX_DISPLAY = String(process.env.VIDEO_FORMAT || "landscape").toLowerCase(
 // tiap kode di sana ikut terbaca mesin pencari. Kartu tetap 4 (keputusan: video
 // = 4 kode terbaru, arsip lengkap ada di situs).
 const DESC_MAX = 8;
+// Keterangan Discord resmi (masa berlaku, kuota) — dibaca sekali per proses.
+let _infoDc = null;
+function infoDiscord() {
+  if (_infoDc) return _infoDc;
+  try {
+    const feed = readJSON(resolve(DATA, "discord-feed.json"), null);
+    const vote = readJSON(resolve(DATA, "vote-kuota.json"), {}).mati ?? {};
+    _infoDc = infoKodeDiscord(feed, { divote: new Set(Object.keys(vote)) });
+  } catch (e) {
+    console.log(`[discord] keterangan kode tak terbaca: ${e.message}`);
+    _infoDc = new Map();
+  }
+  return _infoDc;
+}
+// Kode Roblox aktif + keterangan Discord resmi yang tak dicatat RoCodes/Den (AoTR
+// LIKES1M500K "(Expires in 10D)") — tampil di kartu & deskripsi (video/catatan-kode.mjs).
+function bacaRbDiperkaya() {
+  const rb = readJSON(resolve(DATA, "roblox-codes.json"), { games: {}, active: [] });
+  perkayaKeterangan(rb.active, infoDiscord());
+  return rb;
+}
+// Field keterangan yang ikut ke kartu video & deskripsi.
+const ketKode = (c) => ({
+  ...(c.endsAt ? { endsAt: c.endsAt } : {}),
+  ...(c.kuota ? { kuota: c.kuota } : {}),
+  ...(c.kuotaJumlah ? { kuotaJumlah: c.kuotaJumlah } : {}),
+  ...(c.kuotaSegera ? { kuotaSegera: true } : {}),
+});
+
 function pickDisplay(newCodes, active, ci = false, max = MAX_DISPLAY) {
   const seen = new Set();
   const disp = [];
@@ -826,7 +856,7 @@ function pickDisplay(newCodes, active, ci = false, max = MAX_DISPLAY) {
   // penonton. Ditaruh di dalam fungsi supaya tak bisa terlupa lagi.
   newCodes = terbaruDulu(newCodes);
   active = terbaruDulu(active);
-  for (const c of newCodes) { if (disp.length >= max) break; if (seen.has(norm(c.code, ci))) continue; seen.add(norm(c.code, ci)); disp.push({ code: c.code, reward: c.reward || "", isNew: true }); }
+  for (const c of newCodes) { if (disp.length >= max) break; if (seen.has(norm(c.code, ci))) continue; seen.add(norm(c.code, ci)); disp.push({ code: c.code, reward: c.reward || "", isNew: true, ...ketKode(c) }); }
   // Pad MURNI berdasarkan KEBARUAN — reward TIDAK lagi menyalip.
   //
   // Dulu kode ber-reward didahulukan supaya kartunya lebih informatif. Tapi
@@ -834,7 +864,7 @@ function pickDisplay(newCodes, active, ci = false, max = MAX_DISPLAY) {
   // kalah oleh kode lama yang kebetulan punya reward — padahal yang dicari
   // penonton adalah kode yang MASIH JALAN, dan kode terbaru paling mungkin
   // begitu. Kartu tanpa reward tetap layak: render mengisinya "Reward in-game".
-  for (const c of active) { if (disp.length >= max) break; if (seen.has(norm(c.code, ci))) continue; seen.add(norm(c.code, ci)); disp.push({ code: c.code, reward: c.reward || "", isNew: false }); }
+  for (const c of active) { if (disp.length >= max) break; if (seen.has(norm(c.code, ci))) continue; seen.add(norm(c.code, ci)); disp.push({ code: c.code, reward: c.reward || "", isNew: false, ...ketKode(c) }); }
   return disp;
 }
 
@@ -911,7 +941,7 @@ function tandaiBaru(disp, active, ci = false) {
  * _video-out/ untuk diupload manual. Tak menyentuh video-state.json.
  */
 function buildOnDemand(id) {
-  const rb = readJSON(resolve(DATA, "roblox-codes.json"), { games: {}, active: [] });
+  const rb = bacaRbDiperkaya();
   // Terima ID internal ATAU slug URL (mis. "blox-fruits" utk id "bloxfruits") —
   // biar `--game=` gampang (user liat slug di URL, bukan id).
   if (!rb.games[id]) { const f = Object.entries(rb.games).find(([, gg]) => (gg.slug ?? "") === id); if (f) id = f[0]; }
@@ -953,7 +983,7 @@ function buildOnDemand(id) {
  */
 function buildBacklog(state, batas) {
   if (batas <= 0) return [];
-  const rb = readJSON(resolve(DATA, "roblox-codes.json"), { games: {}, active: [] });
+  const rb = bacaRbDiperkaya();
   const ytpl = readJSON(resolve(DATA, "yt-playlists.json"), {});
   const out = [];
   for (const [id, g] of Object.entries(rb.games)) {

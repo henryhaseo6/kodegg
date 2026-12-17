@@ -17,7 +17,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame } from "../discord-sumber.mjs";
-import { TINGKAT_KUOTA } from "../discord-kode.mjs";
+import { TINGKAT_KUOTA, infoKuota } from "../discord-kode.mjs";
 
 export const SUMBER = "Discord resmi";
 // Server Discord yang TAK terbukti resmi (discord-sumber.mjs `komunitas`): sumber
@@ -75,6 +75,8 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(keluarga.length > 1 ? { keluarga } : {}),
         ...(p.komunitas ? { komunitas: true } : {}),
         ...(T ? { kuota: p.kuota ?? 1 } : {}),
+        ...(T && (p.kuotaJumlah ?? infoKuota(p.cuplikan)?.jumlah) ? { kuotaJumlah: p.kuotaJumlah ?? infoKuota(p.cuplikan).jumlah } : {}),
+        ...(T && (p.kuotaSegera ?? infoKuota(p.cuplikan)?.segera) ? { kuotaSegera: true } : {}),
         ...(cekKuota ? { cekKuota: true } : {}),
       };
       const w = wilayahKode.get(`${g}:${k.code.toLowerCase()}`);

@@ -1,6 +1,7 @@
 // Renderer YouTube Short KodeGG — data-driven (dari prototipe _short-gen).
 // renderShort({game, codes, iconPath, outPath}) → MP4 vertikal BISU (audio dimux
 // terpisah). 1080x1920, 30fps, ~21s. Canvas → pipe RGBA ke ffmpeg.
+import { catatanKode } from "./catatan-kode.mjs";
 import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
@@ -192,9 +193,16 @@ export async function renderShort({ game, codes, iconPath, activeCount, moreCoun
         ctx.font = "700 30px Grotesk, Emoji"; ctx.fillStyle = C.muted;
         // Sumber kadang tak menyertakan reward → label generik (jangan mengarang isi hadiah).
         const rwFull = c.reward || "Reward in-game";
-        const rwMax = w - 130 - (badgeW ? badgeW + 30 : 0);
+        // Keterangan kuota / masa berlaku (catatan-kode.mjs) menyambung sesudah
+        // hadiah, warna peringatan; hadiah yang dipotong lebih dulu.
+        const cat = catatanKode(c, fetchedAt ? new Date(fetchedAt).getTime() : Date.now());
+        ctx.font = "700 26px Grotesk"; const catW = cat ? ctx.measureText(` · ${cat}`).width : 0;
+        ctx.font = "700 30px Grotesk, Emoji"; ctx.fillStyle = C.muted;
+        const rwMax = w - 130 - (badgeW ? badgeW + 30 : 0) - catW;
         let rw = rwFull, rwg = [...SEG.segment(rwFull)].map((s) => s.segment); while (ctx.measureText(rw).width > rwMax && rwg.length > 6) { rwg.pop(); rw = rwg.join(""); }
-        ctx.fillText(rw === rwFull ? rw : rw + "…", x + 82, y + 44);
+        const rwTulis = rw === rwFull ? rw : rw + "…";
+        ctx.fillText(rwTulis, x + 82, y + 44);
+        if (cat) { const xr = x + 82 + ctx.measureText(rwTulis).width; ctx.font = "700 26px Grotesk"; ctx.fillStyle = C.warn; ctx.fillText(` · ${cat}`, xr, y + 44); }
         const by = y + (nCards >= 4 ? 68 : 74), bh = nCards >= 4 ? 84 : 92;
         rr(ctx, x + 30, by, w - 60, bh, 16); ctx.fillStyle = "#0B0E14"; ctx.fill();
         ctx.setLineDash([9, 8]); ctx.lineWidth = 2; ctx.strokeStyle = "rgba(203,255,70,0.4)"; ctx.stroke(); ctx.setLineDash([]);

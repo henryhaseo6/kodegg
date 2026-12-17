@@ -20,7 +20,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
-import { kodeDariPengumuman, kodeTunggal, tingkatKuota, wilayahTeks, KODE_MAKS } from "./src/discord-kode.mjs";
+import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, KODE_MAKS } from "./src/discord-kode.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
@@ -95,6 +95,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   let kode = resmi.kode;
   // Tingkat kuota (TINGKAT_KUOTA di discord-kode.mjs): 1–3, atau null.
   let kuota = tingkatKuota(teks);
+  let kuotaInfo = kuota ? infoKuota(teks) : null;
   // Kode dikirim TERSENDIRI sesudah pesan pengantarnya (HI3 #glb-exchange-codes:
   // "Here is the code for 350 from Hyperion Lounge…" lalu "CHIEFMEDIC").
   if (!kode.length) {
@@ -106,7 +107,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
       kode = [{ code: k, reward: null, endsAt: null }];
       // "expires soon"/kuota di pengantar berlaku juga untuk kode-kode sesudahnya.
       const kPengantar = sebelumnya?.kuota ?? (sebelumnya?.segeraMati ? 1 : null);
-      if (dekat && kPengantar && (!kuota || kPengantar < kuota)) kuota = kPengantar;
+      if (dekat && kPengantar && (!kuota || kPengantar < kuota)) { kuota = kPengantar; kuotaInfo = infoKuota(sebelumnya.cuplikan) ?? kuotaInfo; }
     }
   }
   // Game tiap kode di server ber-mode: label "Classic:"/"Companions:" di
@@ -152,6 +153,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     ...(ragu.length ? { ragu } : {}),
     ...(resmi.semuaLamaMati ? { semuaLamaMati: true } : {}),
     ...(kuota ? { kuota } : {}),
+    // Angka kuota ("first 5,000 only") untuk keterangan di video (video/catatan-kode.mjs).
+    ...(kuota && kuotaInfo?.jumlah ? { kuotaJumlah: kuotaInfo.jumlah } : {}),
+    ...(kuota && kuotaInfo?.segera ? { kuotaSegera: true } : {}),
     // Pengumuman berbahasa Jepang/Korea di server multi-wilayah (7DS: Global/JP/KR)
     // → kodenya "Hanya server JP/KR" kecuali diumumkan juga untuk global.
     ...(wilayah ? { wilayah } : {}),

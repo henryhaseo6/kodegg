@@ -31,7 +31,7 @@
 //             berangka dibaca otomatis (tingkatKuota, discord-kode.mjs)
 //   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
 //             5,000 only" berbulan-bulan lalu) → langsung ke arsip
-import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota } from "./discord-kode.mjs";
+import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota, infoKuota } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
 
 export const PENGUMUMAN_MANUAL = [
@@ -380,6 +380,8 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       kode: r.kode,
       ...(r.semuaLamaMati ? { semuaLamaMati: true } : {}),
       ...((p.kuota ?? tingkatKuota(p.teks) ?? (p.segeraMati ? 1 : null)) ? { kuota: p.kuota ?? tingkatKuota(p.teks) ?? 1 } : {}),
+      ...(infoKuota(p.teks)?.jumlah ? { kuotaJumlah: infoKuota(p.teks).jumlah } : {}),
+      ...(infoKuota(p.teks)?.segera ? { kuotaSegera: true } : {}),
       ...(p.mati ? { mati: true } : {}),
       // Server komunitas (discord-sumber.mjs) → sumber "Discord komunitas".
       ...(SERVER_RESMI.find((s) => s.game === p.game)?.komunitas ? { komunitas: true } : {}),

@@ -34,6 +34,7 @@
 // kodenya, karena TTS mengeja "DELAYXIXIORDERANDOUBLE" cuma jadi bunyi yang tak
 // bisa dipahami. Tugas VO membingkai, bukan mendiktekan.
 
+import { catatanKode } from "./catatan-kode.mjs";
 import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
@@ -61,7 +62,7 @@ async function canvasLib() {
 const SEG = new Intl.Segmenter(undefined, { granularity: "grapheme" });
 
 const W = 1920, H = 1080, FPS = 30, SR = 44100;
-const C = { bg: "#090C12", surf: "rgba(21,27,39,0.82)", txt: "#EEF1F6", muted: "#A6AFBF", faint: "#818B9C", acc: "#CBFF46", acc2: "#8B6BFF", red: "#FF3355", ink: "#0B0E14", limeSoft: "#E7FFB0", ungu: "#8B6BFF", unguSoft: "#C3B6FF", biru: "#5EC8FF", biruSoft: "#BCE6FF" };
+const C = { bg: "#090C12", surf: "rgba(21,27,39,0.82)", txt: "#EEF1F6", muted: "#A6AFBF", faint: "#818B9C", acc: "#CBFF46", acc2: "#8B6BFF", red: "#FF3355", ink: "#0B0E14", limeSoft: "#E7FFB0", ungu: "#8B6BFF", unguSoft: "#C3B6FF", biru: "#5EC8FF", biruSoft: "#BCE6FF", warn: "#FFB13C" };
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const inv = (a, b, t) => clamp((t - a) / (b - a));
@@ -799,16 +800,29 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       const tKetik = Math.max(0, ts - (mulai + 0.3));
       const n = Math.min(c.code.length, Math.floor(tKetik * KETIK));
       const sub = c.code.slice(0, n);
-      const yk = y + (c.reward ? 104 : 120);
+      // KETERANGAN kuota / masa berlaku (video/catatan-kode.mjs) di baris hadiah,
+      // rata kanan, warna peringatan — penonton yang datang sesudah kodenya habis
+      // tahu memang ada kuota atau tanggal kedaluwarsanya.
+      const cat = catatanKode(c, waktu.getTime());
+      const yk = y + (c.reward || cat ? 104 : 120);
       ctx.fillText(sub, x0 + geser + 46, yk);
       if (n < c.code.length && Math.floor(ts * 6) % 2 === 0) {
         const wsub = ctx.measureText(sub).width;
         ctx.fillStyle = C.acc; ctx.fillRect(x0 + geser + 50 + wsub, yk - 40, 6, 50);
       }
-      if (c.reward && n >= c.code.length) {
+      if ((c.reward || cat) && n >= c.code.length) {
         ctx.globalAlpha = masuk * clamp((ts - (mulai + 0.3 + c.code.length / KETIK)) / 0.3);
-        ctx.font = "400 30px GroteskR"; ctx.fillStyle = C.muted;
-        ctx.fillText(potong(ctx, c.reward, lebar - 100), x0 + geser + 46, y + 154);
+        let lebarCat = 0;
+        if (cat) {
+          ctx.font = "700 28px Grotesk"; ctx.fillStyle = C.warn; ctx.textAlign = "right";
+          const teks = potong(ctx, cat, lebar - 100);
+          lebarCat = ctx.measureText(teks).width;
+          ctx.fillText(teks, x0 + geser + lebar - 40, y + 154); ctx.textAlign = "left";
+        }
+        if (c.reward) {
+          ctx.font = "400 30px GroteskR"; ctx.fillStyle = C.muted;
+          ctx.fillText(potong(ctx, c.reward, lebar - 100 - (lebarCat ? lebarCat + 40 : 0)), x0 + geser + 46, y + 154);
+        }
       }
       ctx.globalAlpha = 1;
     });
@@ -1201,6 +1215,14 @@ export async function renderWide({ game, codes, activeCount, fetchedAt, iconPath
       // Sama seperti di adegan utama: kode TAK PERNAH dipotong, fontnya yang
       // mengecil sampai muat. Rekap yang memotong kode jadi "ABCD…" tak ada
       // gunanya sama sekali.
+      // Keterangan kuota / masa berlaku versi ringkas, di kiri tag BARU.
+      const catR = catatanKode(c, waktu.getTime(), { ringkas: true });
+      if (catR) {
+        ctx.font = `700 ${TB >= 80 ? 22 : 18}px Grotesk`; ctx.fillStyle = C.warn;
+        ctx.textAlign = "right"; ctx.textBaseline = "middle";
+        ctx.fillText(catR, x + lebarKol - ruang + 10, cy + 1);
+        ruang += ctx.measureText(catR).width + 24;
+      }
       ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillStyle = C.txt;
       fontMuat(ctx, c.code, lebarKol - 44 - ruang, { berat: "700", min: 20, maks: Math.floor(TB * 0.52), keluarga: "Mono" });
       ctx.fillText(c.code, x + 26, cy + 1);
