@@ -629,17 +629,36 @@ export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|
  */
 export const TINGKAT_KUOTA = { 1: { aktif: 2, cek: 7 }, 2: { aktif: 4, cek: 14 }, 3: { aktif: 7, cek: 21 } };
 
+// Thai (Native Southerner): "มี 40,000 สิทธิ์" = 40.000 klaim; "ใครมาก่อนได้ก่อน" = siapa cepat dia dapat.
+const KUOTA_ANGKA = /\bfirst\s+([\d,.]+)\s*(?:only|people|players|users|redemptions)\b|先着\s*([\d,.]+)|선착순\s*([\d,.]+)|([\d,.]+)\s*สิทธิ์/i;
+const jumlahKuota = (s) => {
+  const m = String(s ?? "").match(KUOTA_ANGKA);
+  return m ? Number(String(m[1] ?? m[2] ?? m[3] ?? m[4]).replace(/[,.]/g, "")) || 0 : 0;
+};
+
 export function tingkatKuota(teks) {
   const s = String(teks ?? "");
   if (!SEGERA_MATI.test(s)) return null;
-  // Thai (Native Southerner): "มี 40,000 สิทธิ์" = 40.000 klaim; "ใครมาก่อนได้ก่อน" = siapa cepat dia dapat.
-  const kuota = s.match(/\bfirst\s+([\d,.]+)\s*(?:only|people|players|users|redemptions)\b|先着\s*([\d,.]+)|선착순\s*([\d,.]+)|([\d,.]+)\s*สิทธิ์/i);
-  const n = kuota ? Number(String(kuota[1] ?? kuota[2] ?? kuota[3] ?? kuota[4]).replace(/[,.]/g, "")) : 0;
+  const n = jumlahKuota(s);
   const cepatJelas = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst[- ]come\b|ใครมาก่อนได้ก่อน/i.test(s);
   if (!n || n <= 10000 || cepatJelas) return 1;
   if (n <= 50000) return 2;
   if (n <= 200000) return 3;
   return null;
+}
+
+/**
+ * Keterangan kuota untuk penonton video (17 Des 2026): `{ jumlah }` = kuota berangka
+ * ("first 5,000 only" → 5000), `{ jumlah: null }` = kuota tanpa angka ("first-come"),
+ * `{ segera: true }` = "expires soon"/"use it quickly". null = tak ada pernyataan kuota.
+ */
+export function infoKuota(teks) {
+  const s = String(teks ?? "");
+  if (!SEGERA_MATI.test(s)) return null;
+  const jumlah = jumlahKuota(s) || null;
+  const antre = /\bfirst[- ]come\b|ใครมาก่อนได้ก่อน/i.test(s);
+  const segera = !jumlah && !antre && /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b/i.test(s);
+  return segera ? { jumlah: null, segera: true } : { jumlah };
 }
 
 /** Kode berkuota (tingkat 1–3)? */

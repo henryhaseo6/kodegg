@@ -1,5 +1,6 @@
 // Metadata YouTube otomatis (judul/deskripsi/tag SEO) dari data game + kode.
 import { ROBLOX_PLAYLIST_NAMA } from "../src/roblox-games.mjs";
+import { catatanKode } from "./catatan-kode.mjs";
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const SITE = "https://kodegg.com";
 
@@ -55,7 +56,8 @@ export function buildMetadata({ name, platform, slug, codes, activeCount, allMod
   // membaca seluruh daftar. Penandanya sama dengan badge di kartu video (isNew),
   // jadi video & deskripsi tak pernah bertentangan.
   const dipakai = codes.slice(0, 8);
-  const codeLines = dipakai.map((c) => `• ${c.isNew ? "[NEW] " : ""}${c.code}${c.reward ? ` — ${c.reward}` : ""}`).join("\n");
+  // Keterangan kuota / masa berlaku ikut di tiap baris (catatan-kode.mjs).
+  const codeLines = dipakai.map((c) => { const cat = catatanKode(c, now?.getTime?.() ?? (Date.parse(now ?? "") || Date.now())); return `• ${c.isNew ? "[NEW] " : ""}${c.code}${c.reward ? ` — ${c.reward}` : ""}${cat ? ` (${cat})` : ""}`; }).join("\n");
   // Sisa kode yang tak muat di deskripsi — disebut angkanya supaya penonton tahu
   // daftarnya jauh lebih panjang, bukan cuma segini.
   const sisa = Math.max(0, (activeCount || 0) - dipakai.length);
