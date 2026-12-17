@@ -298,7 +298,12 @@ function butirLangsung(baris, i) {
 
 export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   const s = String(teks ?? "");
-  const konteks = KONTEKS.test(s) || KONTEKS.test(asal) || /gift/i.test(asal);
+  // Isi TAUTAN tak dihitung: postingan Facebook Whiteout Survival yang dicerminkan
+  // ke #social_media_feed selalu ditutup "Official Store: …/wos?code=636b53121e"
+  // (kode afiliasi toko) — dulu membuat tiap postingan bergambar dibaca OCR lalu
+  // membuka alarm cek-kode palsu (issue #4, 17 Des 2026). Kode di tautan
+  // penukaran resmi tetap dibaca aturan d) di bawah.
+  const konteks = KONTEKS.test(s.replace(/https?:\/\/\S+/g, " ")) || KONTEKS.test(asal) || /gift/i.test(asal);
   const hasil = [];
   const tambah = (code, reward = null, { angka = false, pendek = false } = {}) => {
     const k = rapikan(code);

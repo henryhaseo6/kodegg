@@ -387,3 +387,13 @@ test("Practical Basketball: mention channel di belakang kode, daftar hadiah berp
   assert.deepEqual(k("Code: **ALPHA1**\n- Code: **BETA2**"), [["ALPHA1", null, null], ["BETA2", null, null]]);
   assert.deepEqual(k("Use code **XMAS26** (expires in 3 days)", "2026-12-01T00:00:00Z"), [["XMAS26", null, "2026-12-04T00:00:00.000Z"]]);
 });
+
+test("kata 'code' di dalam TAUTAN (toko afiliasi WOS ?code=) bukan konteks kode — gambar tak dikirim ke OCR", () => {
+  const t = "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1161987093112088 Supreme Chief Party\n\nJoin us on Discord: https://discord.gg/whiteoutsurvival\nOfficial Store: https://store.centurygames.com/wos?code=636b53121e\n#whiteoutsurvival";
+  const r = kodeDariPengumuman(t, { asal: "Whiteout Survival #📱social_media_feed" });
+  assert.equal(r.konteks, false);
+  assert.deepEqual(r.kode, []);
+  // Teks yang benar-benar menyebut kode tetap konteks; kode di tautan penukaran resmi tetap terbaca.
+  assert.equal(kodeDariPengumuman("New gift code below! https://example.com/x", { asal: "X #news" }).konteks, true);
+  assert.deepEqual(kodeDariPengumuman("Claim now: https://wos-giftcode.centurygames.com/?code=WOSXMAS26", { asal: "X #news" }).kode.map((k) => k.code), ["WOSXMAS26"]);
+});
