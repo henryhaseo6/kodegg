@@ -34,7 +34,8 @@ export function kodeDiscordUntukVideo(feed, { now = Date.now(), divote = new Set
   const out = new Map();
   for (const [game, daftar] of aktif) {
     const pilih = daftar.filter((k) => !k.cekKuota && now - (Date.parse(k.date) || 0) <= freshMs);
-    if (pilih.length) out.set(game, pilih.map((k) => ({ code: k.code, reward: k.reward ?? "", ...keterangan(k) })));
+    // `sejak` = waktu pengumuman: pengaman video dobel di make-videos (sudahTercakup).
+    if (pilih.length) out.set(game, pilih.map((k) => ({ code: k.code, reward: k.reward ?? "", sejak: k.date, ...keterangan(k) })));
   }
   return out;
 }
