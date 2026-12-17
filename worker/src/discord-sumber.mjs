@@ -44,7 +44,12 @@ export const SERVER_RESMI = [
   { guildId: "963760374543450182", game: "wuwa", platform: "mobile", server: "Wuthering Waves Official", invite: "https://discord.gg/wutheringwaves" },
   { guildId: "928141101846650890", game: "r1999", platform: "mobile", server: "Reverse: 1999", invite: "https://discord.gg/reverse1999" },
   { guildId: "1224197061889757204", game: "nte", platform: "mobile", server: "NTE Global Official", invite: "https://discord.gg/nte" },
-  { guildId: "441477431501783060", game: "afka", platform: "mobile", server: "AFK Arena", invite: "https://discord.gg/afkarena" },
+  // Satu server untuk DUA game KodeGG: AFK Arena (Classic) dan AFK Arena:
+  // Companions — kodenya berbeda ("Each code only works on its own server
+  // (Classic or Companions)"). `mode` memetakan nama channel asal
+  // (#classic-updates / #companions-updates) dan label di samping kode
+  // (CLASSIC: / COMPANIONS: di gambar #gift-code) ke game yang benar.
+  { guildId: "441477431501783060", game: "afka", platform: "mobile", server: "AFK Arena", invite: "https://discord.gg/afkarena", mode: [{ game: "afkac", kata: "companions?" }, { game: "afka", kata: "classic" }] },
   { guildId: "973157270554804264", game: "wos", platform: "mobile", server: "Whiteout Survival", invite: "https://discord.gg/whiteoutsurvival" },
   // Tambahan 17 Des 2026: 57 game Roblox berikutnya (tautan sosial resmi di
   // halaman game, dibaca lewat akun pemilik situs) dan 9 server game mobile
@@ -119,3 +124,13 @@ export const SERVER_RESMI = [
 
 /** guildId → entri server resmi. */
 export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
+
+/**
+ * Semua game KodeGG yang berbagi satu server resmi dengan `game` (server
+ * ber-`mode`, mis. AFK Arena + AFK Arena: Companions). Game tanpa mode → [game].
+ */
+export function keluargaGame(game, daftar = SERVER_RESMI) {
+  const s = daftar.find((x) => x.game === game || x.mode?.some((m) => m.game === game));
+  if (!s?.mode) return [game];
+  return [...new Set([s.game, ...s.mode.map((m) => m.game)])];
+}

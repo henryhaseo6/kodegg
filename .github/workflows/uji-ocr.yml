@@ -1,0 +1,23 @@
+# Swa-uji OCR gambar pengumuman Discord di runner macOS (Des 2026).
+# Manual saja (tab Actions → uji-ocr → Run workflow): membuktikan Apple Vision
+# tersedia & terbaca benar di runner sebelum job ocr-gambar (update-codes.yml)
+# benar-benar dibutuhkan. Tak menulis apa pun.
+name: uji-ocr
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  uji:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Swa-uji OCR
+        run: node worker/baca-gambar-discord.mjs --uji
