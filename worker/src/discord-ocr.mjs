@@ -72,35 +72,79 @@ const tengah = (b) => [b[0] + b[2] / 2, b[1] + b[3] / 2];
  *  - label di kiri pada baris yang sama ("CLASSIC [a7g7e7huj3]"), lalu
  *  - label tepat di atas yang tumpang-tindih mendatar ("CLASSIC:" di atas "A7F3HZIR3Q").
  */
+// Label kode di gambar: "COUPON CODE", "Coupon Code:", "CODE:", "CD-Key".
+const LABEL_KODE = /^[^\p{L}\p{N}]*(?:(?:coupon|gift|redeem|redemption|exchange|promo)\s+)?(?:codes?|cd-?keys?|cdk)\s*[:：]?\s*$/iu;
+const LABEL_KODE_SEBARIS = /^[^\p{L}\p{N}]*(?:(?:coupon|gift|redeem|redemption|exchange|promo)\s+)?(?:codes?|cd-?keys?|cdk)\s*[:：]\s*(\S+)\s*$/iu;
+// Kode berlabel boleh kata tanpa angka (Blue Archive "KIRAKIRAERIKA"), asal jelas
+// bentuk kode: ada angka, KAPITAL semua ≥5 huruf, atau huruf besar-kecil campur.
+const bentukBerlabel = (x) => /^[A-Za-z0-9]{4,24}$/.test(x) && (/\d/.test(x) || (x.length >= 5 && x === x.toUpperCase()) || /[a-z][A-Z]/.test(x));
+const bersihKata = (t) => String(t ?? "").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+
+/**
+ * Kode dari SATU varian OCR, masing-masing dengan game dari label mode terdekat:
+ *  - label di kiri pada baris yang sama ("CLASSIC [a7g7e7huj3]"), lalu
+ *  - label tepat di atas yang tumpang-tindih mendatar ("CLASSIC:" di atas "A7F3HZIR3Q").
+ * Dua jalur pengenal kode:
+ *  - BENTUK: huruf+angka dengan panjang lazim kode game itu (bentukKode);
+ *  - BERLABEL: kata yang tepat di bawah / di samping label "COUPON CODE" (Blue
+ *    Archive menulis kodenya sebagai kata: KIRAKIRAERIKA, 5YEARSWITHSENSEI).
+ */
 export function kodeVarian(baris, { bentuk, modeLabel }) {
   const kata = (baris ?? []).flatMap((b, i) => (b.kata ?? []).map((k) => ({ ...k, baris: i })));
   const label = modeLabel ? kata.map((k) => ({ ...k, game: modeLabel(k.t) })).filter((k) => k.game) : [];
+  // Kotak baris berlabel kode + kata kode di baris yang sama ("COUPON CODE: X").
+  const labelKode = (baris ?? []).filter((b) => LABEL_KODE.test(String(b.teks ?? "").trim()) && Array.isArray(b.kotak));
+  const berlabel = new Set();
+  for (const b of baris ?? []) {
+    const t = String(b.teks ?? "").trim();
+    const sebaris = t.match(LABEL_KODE_SEBARIS);
+    if (sebaris && bentukBerlabel(bersihKata(sebaris[1]))) { berlabel.add(bersihKata(sebaris[1])); continue; }
+    const x = bersihKata(t);
+    if (x !== t.replace(/^[[(「]|[\])」]$/g, "") || !bentukBerlabel(x) || !Array.isArray(b.kotak)) continue;
+    const [bx, by, bw, bh] = b.kotak;
+    const dekat = labelKode.some((l) => {
+      const [lx, ly, lw, lh] = l.kotak;
+      const tindih = Math.min(bx + bw, lx + lw) - Math.max(bx, lx);
+      const celah = by - (ly + lh);
+      const diAtas = tindih > 0 && celah > -bh * 0.3 && celah < Math.max(bh, lh) * 2.5;
+      const diKiri = Math.abs(by + bh / 2 - (ly + lh / 2)) < bh * 0.5 && lx + lw <= bx + 0.01 && bx - (lx + lw) < bw;
+      return diAtas || diKiri;
+    });
+    if (dekat) berlabel.add(x);
+  }
   const hasil = [];
-  for (const k of kata) {
-    const code = rapikanKata(k.t, bentuk);
-    if (!code) continue;
-    const [, cy] = tengah(k.kotak);
-    const tinggi = k.kotak[3];
+  const tambah = (code, k, dariLabel) => {
+    const ada = hasil.find((h) => h.code === code);
+    if (ada) { ada.berlabel ||= dariLabel; return; }
     let pilih = null;
-    // 1) sebaris, di kiri
-    for (const l of label) {
-      const [, ly] = tengah(l.kotak);
-      const kiri = l.kotak[0] + l.kotak[2] <= k.kotak[0] + 0.01;
-      if ((l.baris === k.baris || Math.abs(ly - cy) < tinggi * 0.35) && kiri) {
-        const jarak = k.kotak[0] - (l.kotak[0] + l.kotak[2]);
-        if (!pilih || jarak < pilih.jarak) pilih = { game: l.game, jarak };
-      }
-    }
-    // 2) di atas, tumpang-tindih mendatar
-    if (!pilih) {
+    if (k) {
+      const [, cy] = tengah(k.kotak);
+      const tinggi = k.kotak[3];
+      // 1) sebaris, di kiri
       for (const l of label) {
         const [, ly] = tengah(l.kotak);
-        const dy = cy - ly;
-        const tindih = Math.min(k.kotak[0] + k.kotak[2], l.kotak[0] + l.kotak[2]) - Math.max(k.kotak[0], l.kotak[0]);
-        if (dy >= tinggi * 0.35 && dy < tinggi * 4 && tindih > 0 && (!pilih || dy < pilih.jarak)) pilih = { game: l.game, jarak: dy };
+        const kiri = l.kotak[0] + l.kotak[2] <= k.kotak[0] + 0.01;
+        if ((l.baris === k.baris || Math.abs(ly - cy) < tinggi * 0.35) && kiri) {
+          const jarak = k.kotak[0] - (l.kotak[0] + l.kotak[2]);
+          if (!pilih || jarak < pilih.jarak) pilih = { game: l.game, jarak };
+        }
+      }
+      // 2) di atas, tumpang-tindih mendatar
+      if (!pilih) {
+        for (const l of label) {
+          const [, ly] = tengah(l.kotak);
+          const dy = cy - ly;
+          const tindih = Math.min(k.kotak[0] + k.kotak[2], l.kotak[0] + l.kotak[2]) - Math.max(k.kotak[0], l.kotak[0]);
+          if (dy >= tinggi * 0.35 && dy < tinggi * 4 && tindih > 0 && (!pilih || dy < pilih.jarak)) pilih = { game: l.game, jarak: dy };
+        }
       }
     }
-    if (!hasil.some((h) => h.code === code)) hasil.push({ code, game: pilih?.game ?? null, teks: k.t });
+    hasil.push({ code, game: pilih?.game ?? null, teks: k?.t ?? code, berlabel: dariLabel });
+  };
+  for (const k of kata) {
+    const dariLabel = berlabel.has(bersihKata(k.t));
+    const code = rapikanKata(k.t, bentuk) ?? (dariLabel ? bersihKata(k.t) : null);
+    if (code) tambah(code, k, dariLabel || berlabel.has(code));
   }
   return hasil;
 }
@@ -118,12 +162,13 @@ export function kodeVarian(baris, { bentuk, modeLabel }) {
  */
 export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = null, dikenal = [] } = {}) {
   const kode = [], ragu = [];
-  if (!bentuk?.panjang?.size) return { kode, ragu: [{ teks: null, alasan: "pola kode game belum cukup untuk memeriksa hasil OCR" }] };
   const tambahRagu = (teks, alasan) => { if (!ragu.some((r) => r.teks === teks)) ragu.push({ teks, alasan }); };
   for (const g of gambar ?? []) {
     const varian = (g.varian ?? []).filter((v) => Array.isArray(v.baris));
     if (!varian.length) continue;
     const per = varian.map((v) => kodeVarian(v.baris, { bentuk, modeLabel }));
+    // Semua kata yang terbaca tiap varian — untuk memeriksa kode berlabel.
+    const kataPer = varian.map((v) => new Set(v.baris.flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata)));
     const semua = new Map();
     for (const daftar of per) for (const h of daftar) semua.set(h.code.toLowerCase(), h);
     for (const [kunci, h] of semua) {
@@ -132,7 +177,11 @@ export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = nu
       // mencatat Halloween Classic "a7g7e7hyj3", padahal 2 dari 4 varian kita
       // membaca "a7g7e7huj3". Konfirmasi resmi yang salah lebih buruk daripada diam.
       const sepakat = per.every((d) => d.some((x) => x.code === h.code));
-      if (!sepakat) { tambahRagu(h.code, "varian OCR tak sepakat"); continue; }
+      // Kode berlabel: terbaca persis sama di SEMUA varian (labelnya sendiri boleh
+      // terlewat di satu varian), dan berlabel di sedikitnya 2 varian.
+      const nLabel = per.filter((d) => d.some((x) => x.code === h.code && x.berlabel)).length;
+      const sepakatLabel = nLabel >= Math.min(2, per.length) && kataPer.every((k) => k.has(h.code));
+      if (!sepakat && !sepakatLabel) { tambahRagu(h.code, "varian OCR tak sepakat"); continue; }
       const ejaan = (dikenal ?? []).find((d) => typeof d === "string" && d.toLowerCase() === kunci) ?? cocokDikenal(h.code, dikenal) ?? h.code;
       // Game: label pada varian pertama (ukuran asli), lalu varian lain.
       const game = per.map((d) => d.find((x) => x.code.toLowerCase() === kunci)?.game).find(Boolean) ?? gameLain;
@@ -140,6 +189,7 @@ export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = nu
       if (!kode.some((k) => k.code.toLowerCase() === ejaan.toLowerCase() && k.game === game)) kode.push({ code: ejaan, game });
     }
   }
+  if (!kode.length && !ragu.length && !bentuk?.panjang?.size) ragu.push({ teks: null, alasan: "pola kode game belum cukup untuk memeriksa hasil OCR, dan tak ada kode di bawah label COUPON CODE" });
   // Bacaan yang kalah bersaing dengan kode lolos (mis. "a7g7e7hyj3" di samping "a7g7e7huj3") tetap ragu.
   return { kode, ragu: ragu.filter((r) => !kode.some((k) => k.code.toLowerCase() === String(r.teks).toLowerCase())) };
 }
