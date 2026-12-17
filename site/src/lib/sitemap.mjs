@@ -15,7 +15,7 @@ import { loadCatalog } from "./catalog.mjs";
 import { loadCodes } from "./codes.mjs";
 import { loadFeed } from "./feed.mjs";
 import { loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "./roblox.mjs";
-import { HUB_PER_PAGE, genreHubPath } from "./robloxGenres.mjs";
+import { genreHubPath } from "./robloxGenres.mjs";
 import { PAGE_KEYS, langPaths } from "./routes.mjs";
 
 export const SITE = "https://kodegg.com";
@@ -85,11 +85,13 @@ export async function isiSitemap() {
   // robloxIndexable) tak dimasukkan: sitemap = daftar halaman yang MINTA diindeks.
   for (const g of robloxGames.filter((x) => x.indexable))
     roblox.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(g.lastChangeMs ?? 0, robloxMod) });
-  // Hub per genre (+ halaman lanjutannya): pintu masuk crawl ke halaman game.
+  // Hub per genre: HALAMAN 1 saja. Halaman lanjutannya (/2/, /3/ …) noindex
+  // sejak 17 Des 2026 (Bing: "Content quality"), jadi tak dimasukkan — sitemap =
+  // daftar halaman yang MINTA diindeks. Crawler tetap sampai ke sana lewat
+  // tautan "berikutnya", dan halaman game punya sitemap sendiri.
   for (const h of await loadRobloxGenreHubs()) {
     const lastmod = hariDari(Math.max(...h.games.map((x) => x.lastChangeMs ?? 0)), robloxMod);
-    for (let n = 1; n <= Math.ceil(h.games.length / HUB_PER_PAGE); n++)
-      genre.push({ paths: { id: genreHubPath("id", h.slug, n), en: genreHubPath("en", h.slug, n) }, lastmod });
+    genre.push({ paths: { id: genreHubPath("id", h.slug, 1), en: genreHubPath("en", h.slug, 1) }, lastmod });
   }
 
   return { halaman, game, roblox, genre };

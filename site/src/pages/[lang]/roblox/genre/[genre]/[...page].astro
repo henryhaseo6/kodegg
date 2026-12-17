@@ -93,7 +93,11 @@ function fmtPlayers(n) {
 }
 ---
 
-<Base lang={lang} title={meta.title} description={meta.desc} paths={paths} jsonLd={jsonLd} ogImage="/assets/og/roblox-hub.png">
+{/* Halaman lanjutan (/2/, /3/ …) = noindex,follow (17 Des 2026): Bing menandai
+    fighting/2/ dan fighting/3/ "Content quality" — isinya cuma daftar tautan,
+    mirip halaman 1. Tautan ke game tetap diikuti (follow), dan semua halaman
+    game sudah ada di sitemap-nya sendiri; halaman 1 tetap diindeks. */}
+<Base lang={lang} title={meta.title} description={meta.desc} paths={paths} jsonLd={jsonLd} noindex={pageNo > 1} ogImage="/assets/og/roblox-hub.png">
   <Header lang={lang} active={null} paths={paths} />
   <Breadcrumb
     items={[
