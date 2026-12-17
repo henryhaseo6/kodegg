@@ -370,6 +370,54 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-10-31T12:00:33Z", id: "1566059300911317166",
       teks: "A spooky mist rolls over Cabala, and the shadows are coming alive, adventurers! @everyone\nUnwrap your treats and summon some hauntingly good rewards this Halloween!\n\nGift Code: EERIE26\n\nA creepy charm and hidden wonders await your discovery this Halloween season!\nNotes:\n1. The redeem code will expire on November 30th, 2026. Be sure to use it in time!\n2. You can redeem the code on the Settings page -> Redeem Code\n3. Please note that the code is case-sensitive" },
   ].map(({ id, ...e }) => ({ game: "tlon", platform: "mobile", server: "The Legend of Neverland Global #random-giveaway", url: `https://discord.com/channels/961211379472293908/962952537378521109/${id}`, ...e })),
+  // TLoN — kode yang SUDAH LEWAT tanggal resminya, untuk arsip lengkap (aturan pemilik
+  // situs 17 Des 2026). Kutipan verbatim baris kode + masa berlaku dari screenshot
+  // 18 Des 2026. Kode tanpa tanggal ada di blok berikutnya. Yang sudah ada di arsip (STARSEA, TLON4th, SOFT4TH, RiderVel, 1mDNLD, survey01/02)
+  // juga tidak. Kode April Mop "1ꞀIЯ٩A (fake)" dan kalimat World Chat Carnival
+  // (Jul 2025) bukan kode redeem.
+  ...[
+    ["961485134010408980", "important", "1130352080125689876", "2023-07-17T04:15:36Z", "Here's a little reward in form of a redeem code for all the inconveniences caused.\n\n**Peak717**\n\nNote:\n1. Since this event is only available to players with Lv.125 and above, **only those whose level is at least 125 can claim it.**\n2. The redeem code will expire on 20th July at 23:59.", "Peak717"],
+    ["961485134010408980", "important", "1125622325103050863", "2023-07-04T03:01:15Z", "Plus, here's a code for you:\n\n**BlackDye**\n\nThe code will be expired on 10th July. Please use it on time. Have a nice dye!"],
+    ["961501958223577178", "official-news", "1502339464712945714", "2026-05-08T16:00:40Z", "Collaboration Commemorative Pack\nTo thank our adventurers for their ongoing support, we've prepared a redeem code for everyone!\nCode: bclover\nNotes:\n1. The redeem code will expire on May 14, 2026. remember to use it on time"],
+    ["962952537378521109", "random-giveaway", "1407179866033623130", "2025-08-19T01:50:24Z", "Also, a redeem code for this season!\n**TalesBND**\nUnlock the unknown – use the code and begin your tale beyond!\n\nNotes:\n1. The redeem code will expire on August 31st, 2025. Make sure to use it before!", "TalesBND"],
+    ["961501958223577178", "official-news", "1389274348136697866", "2025-06-30T16:00:16Z", "Also, summer Carnival is heating up — and so is the fun!\nUse code SUNNCARN to celebrate with us.\nNotes:\n1. The redeem code will expire on July 31st, 2025. Make sure to use it before!"],
+    ["961501958223577178", "official-news", "1378402716338094110", "2025-05-31T16:00:17Z", "Gift Code: CHILDFUN\nDon't forget to share the fun with your friends—and keep that playful spirit alive!\n\nNotes:\n1. This redeem code will expire on June 30th, 2025. Please remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1510946049588723805", "2026-06-01T10:00:10Z", "Here's a special gift for children of all ages:\nGift Code: KIDS0601\nNotes:\n1. The redeem code will expire on June 30, 2026. Remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1499636504631447604", "2026-05-01T05:00:04Z", "Gift Code: HARDWORK\n\nNotes:\n1. The redeem code will expire on May 31, 2026. Remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1480143114034221097", "2026-03-08T10:00:18Z", "Redeem Code: **SHE2026**\n\nNotes:\n1. The redeem code will expire on 31st March, 2026. Remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1472230921997385750", "2026-02-14T14:00:04Z", "Redeem Code: **AMORE26**\n\nNotes:\n1. The redeem code will expire on 28th February, 2026. Remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1456285887628316800", "2026-01-01T14:00:12Z", "Gift Code: **HNY2026**\n\nNotes:\n1. The redeem code will expire on 31st January, 2026. Remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1453312231008899217", "2025-12-24T09:03:57Z", "Gift Code: **Santa25**\n\nNotes:\n1.The redeem code will expire on 31st January, 2026 — don't forget to claim it in time!"],
+    ["962952537378521109", "random-giveaway", "1443530739860639858", "2025-11-27T09:15:47Z", "Gift Code: **CABALAFE**\n\nNotes:\n1. The redeem code will expire on 31st December, 2025. Remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1436851431356235838", "2025-11-08T22:54:36Z", "Code: OreRebe\n\nNotes:\n1. The redeem code will expire on Nov 14, 2025. remember to use it on time,"],
+    ["962952537378521109", "random-giveaway", "1436239690763341915", "2025-11-07T06:23:46Z", "To celebrate this incredible milestone, here's a special gift code for everyone:\n\nCode: **THANK150**\n\nThis code will expire on December 1st, 2025 — don't miss it!"],
+    ["962952537378521109", "random-giveaway", "1433742712305356882", "2025-10-31T09:01:40Z", "Gift Code: **HAUNT25**\n\nNotes:\n1. The redeem code will expire on November 30th, 2025. Be sure to use it in time!"],
+    ["962952537378521109", "random-giveaway", "1425733276886110262", "2025-10-09T06:35:02Z", "Get into the Halloween spirit with our special dye code: **DYEWISP**\n\nNotes:\n1. The redeem code will expire on 30th Nov, 2025. Remember to use it on time!"],
+    ["962952537378521109", "random-giveaway", "1397042637747388516", "2025-07-22T02:28:40Z", "**BWStyle**\n\nNotes:\n1. The redeem code will expire on Oct 1st, 2025. Make sure to use it before!", "BWStyle"],
+  ].map(([kanalId, kanal, id, waktu, teks, kodeTangan]) => ({
+    game: "tlon", platform: "mobile", server: `The Legend of Neverland Global #${kanal}`, waktu, teks,
+    url: `https://discord.com/channels/961211379472293908/${kanalId}/${id}`,
+    // Baris kode yang di Discord diawali emoji (dibuang di teks) → kodenya ditulis tangan.
+    ...(kodeTangan ? { kode: [{ code: kodeTangan }], dariTeks: true } : {}),
+  })),
+  // TLoN — kode lama TANPA tanggal kedaluwarsa, ke arsip atas permintaan pemilik situs
+  // (18 Des 2026: "biar lengkap"). `mati` tanpa tanggal → tanggal mati "tak diketahui"
+  // di situs. Semuanya >30 hari, jadi tak pernah tampil aktif dari Discord saja.
+  ...[
+    ["962952537378521109", "random-giveaway", "1550128955422408765", "2026-09-17T12:59:02Z", "**BLKWHT**\n\nWhite and black dye code for you."],
+    ["962952537378521109", "random-giveaway", "1524599712798212096", "2026-07-09T02:14:57Z", "You asked, and we're delivering!\n\nHere's a little gift for everyone:\n\nCode: DYE0709\n\nClaim it in-game and give your favorite outfits a fresh new look!\n\nHappy dyeing, adventurers!"],
+    ["962952537378521109", "random-giveaway", "1490926631420821515", "2026-04-07T04:10:09Z", "**B1W1DYE**\n\nA new code for black and white dyes this Easter season."],
+    ["961501958223577178", "official-news", "1554665590373744833", "2026-09-30T01:26:01Z", "S25 Flower Fairy Season Preview: Delphinium\nA new Flower Fairy Season is on the horizon, with Delphinium taking center stage! Prepare your lineup and get ready to challenge two seasonal game modes:\nDark Collosum: October 1–4\nElemental Illusion: October 5–8\nMore details about the Delphinium Season will be revealed soon. Stay tuned!\nPreview Gift Code: **DELPHIN**"],
+    ["961501958223577178", "official-news", "1466825459953303614", "2026-01-30T16:00:41Z", "Flower Fairy S17 Preview: Scarlet Bloom!\nEvent Period: February 1 – 13\nCity of the Sun Season Begins!\nDarkness Colosseum: February 1 – 4\nElemental Illusion: February 5 – 9\nStep into the radiant City of the Sun and face intense challenges across two thrilling modes. Prove your strength, embrace the heat, and claim your rewards!\nGift Code for All Adventurers: SUNRISE\nDon't miss out—join the adventure and shine bright!"],
+    ["961501958223577178", "official-news", "1422251636444762183", "2025-09-29T16:00:14Z", "Flower Fairy S13 Preview: Melodic Marigold!\nEvent Time: October 1 – 10\nMaple Night Ballad Season Begins!\nElemental Illusion (Fire): October 1 – 4\nFlower Fairy Festival: October 5 – 9\nExperience fast-paced battles and seize glorious rewards under the autumn skies!\nGift Code for All Adventurers:\n**NiteSong**\nEnjoy your adventure to the fullest."],
+    ["962952537378521109", "random-giveaway", "1414535796589072458", "2025-09-08T09:00:14Z", "Happy 3rd Anniversary, Adventurers! @everyone\n\nWe're thrilled to celebrate 3 incredible years of adventures, battles, and camaraderie in The Legend of Neverland! To thank you for being part of this amazing journey, here's a special gift just for you:\n\n**Bloom3rd**", "Bloom3rd"],
+    ["961502853611003914", "event", "1024586883537309717", "2022-09-28T07:42:28Z", "Thanks for filling our server on auto-route and auto-combat. We've already received more than 500 answers. Please use the redeem code below:\n\n**autosurv**\n\nNow our development team is working on optimizing the function. Your suggestions are very valuable to us. May you have a great time in our game! @here"],
+    ["961502853611003914", "event", "1017382568729002034", "2022-09-08T10:35:06Z", "@everyone\nMiru decided to send 500 more riders to all our followers! Try the code below:\n\n**VelRider**\n\nWe'll release more events for the rider. If you don't get it this time, please be patient. Thanks for your support."],
+  ].map(([kanalId, kanal, id, waktu, teks, kodeTangan]) => ({
+    game: "tlon", platform: "mobile", server: `The Legend of Neverland Global #${kanal}`, waktu, teks, mati: true,
+    url: `https://discord.com/channels/961211379472293908/${kanalId}/${id}`,
+    ...(kodeTangan ? { kode: [{ code: kodeTangan }], dariTeks: true } : {}),
+  })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */

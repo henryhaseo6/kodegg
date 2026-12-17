@@ -107,3 +107,13 @@ test("game yang sumbernya hanya Discord resmi (codeSource discord) di-cover feed
   const kosong = await fetchDiscordResmi({ games, feedPath: join(dir, "tak-ada.json"), votePath: null, now: NOW });
   assert.deepEqual([...kosong.covered], []);
 });
+
+test("kode manual mati TANPA tanggal → expiredAt = saat diarsip (situs: tak diketahui), bukan tanggal pengumuman", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "kodegg-dc-"));
+  const games = { tlon: { name: "The Legend of Neverland", codeSource: "discord" } };
+  const r = await fetchDiscordResmi({ games, feedPath: join(dir, "tak-ada.json"), votePath: null, now: NOW });
+  const ex = (c) => r.expiredItems.find((i) => i.game === "tlon" && i.code === c);
+  assert.equal(ex("BLKWHT").expiredAt, new Date(NOW).toISOString()); // diumumkan 17 Sep, tanpa tanggal
+  assert.equal(ex("Peak717").expiredAt, "2023-07-20T23:59:59.000Z"); // bertanggal → tanggal resmi
+  assert.equal(r.items.find((i) => i.code === "GOBBLE26")?.status, "active");
+});
