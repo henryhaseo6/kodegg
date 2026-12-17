@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-17T02:03:13.500Z",
+  "updatedAt": "2026-12-17T03:03:26.276Z",
   "counts": {
-    "active": 87,
+    "active": 88,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Character Preview | Astra Yao",
+        "id": "Preview Karakter | Astra Yao"
+      },
+      "excerpt": {
+        "en": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Astra Yao (Harmony: Quantum) and the Light Cone \"Shine Bright Like Her (Harmony)\"!",
+        "id": "Halo Trailblazer~ Hari ini kami membawakan preview karakter \"Astra Yao (Harmony: Quantum)\" dan Light Cone \"Shine Bright Like Her (Harmony)\"!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/cbb699896e517cbc370b54651412067e_7739095578356968642.jpg",
+      "url": "https://www.hoyolab.com/article/47838044",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-17T03:00:11.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -132,6 +148,22 @@
       "url": "https://www.hoyolab.com/article/47808673",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T02:00:04.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Post-Lament Anthropocene: Stars Intertwined | Anna",
+        "id": "Post-Lament Anthropocene: Stars Intertwined | Anna"
+      },
+      "excerpt": {
+        "en": "\"Flowers bloom and fall, but desire springs eternal. Will you take my hand and dance with me?\" Anna",
+        "id": "\"Flowers bloom and fall, but desire springs eternal. Will you take my hand and dance with me?\" Anna"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/hs2sg3ip036td9il74-1797386055256.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5947",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-16T01:57:32.000Z"
     },
     {
       "game": "gi",
@@ -612,22 +644,6 @@
       "url": "https://www.hoyolab.com/article/47758810",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T12:40:06.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Innominate Negative | Terminus",
-        "id": "Negatif Tanpa Nama | Terminus"
-      },
-      "excerpt": {
-        "en": "Welcome to my darkroom, where destiny is developed.",
-        "id": "Selamat datang di kamar gelapku, tempat untuk mencuci takdir."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
-      "url": "https://www.hoyolab.com/article/47758731",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T12:35:05.000Z"
     },
     {
       "game": "hsr",
