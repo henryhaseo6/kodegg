@@ -16,6 +16,7 @@
 //
 // Diverifikasi 2026-07-16 (lihat riwayat chat: pencarian + wuwastatus/game8).
 
+import { hadiahSamar } from "../discord-kode.mjs";
 import { codeKey, preferCasing } from "../normalize.mjs";
 
 export const CURATED = {
@@ -88,8 +89,9 @@ const MUTU_HADIAH = { "Discord resmi": 4, crimsonwitch: 3, wiki: 3, "zenlesscode
 // kartu jujur menulis "rincian tak disediakan sumber".
 const HADIAH_GENERIK = /^(redeem(able)?[^.]*?for\s+)?(an?\s+)?(free\s+)?(in-?game\s+)?(rewards?|gifts?|goodies)(\s*\[[^\]]*\])?$/i;
 export const hadiahGenerik = (r) => r != null && HADIAH_GENERIK.test(String(r).trim());
+// Hadiah samar ("some points") — tetap lebih baik dari kosong, kalah dari yang berangka.
 const nilaiHadiah = (reward, source) =>
-  reward == null || hadiahGenerik(reward) ? [-1, -1] : [MUTU_HADIAH[source] ?? 1, String(reward).length];
+  reward == null || hadiahGenerik(reward) ? [-1, -1] : hadiahSamar(reward) ? [0, String(reward).length] : [MUTU_HADIAH[source] ?? 1, String(reward).length];
 const lebihBaik = (a, b) => a[0] > b[0] || (a[0] === b[0] && a[1] > b[1]);
 
 /**
