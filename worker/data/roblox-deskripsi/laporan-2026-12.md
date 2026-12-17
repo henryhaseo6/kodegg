@@ -525,3 +525,97 @@ Versi 2026-12-16 22:03 UTC · berubah +0/−0 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode. 'Join Adaks's Developments for a FREE PUSH TOOL' adalah ajakan grup, bukan kode yang diketik.
 
+## 2026-12-17 02:50 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 6 deskripsi · 6 kode · 5 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **150KGROUP!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **5MVISITS!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **15KLIKES!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEWUPDATE!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **bbtd** · Brainrot Tower Defense — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Dream Car Collection · 911 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-17 02:03 UTC · berubah +0/−2 baris
+  − `🎁 CARSMAS EVENT TODAY!`
+  − `❄️ CODES: COOKIES + SECRETGLOW + SLEIGHBELLS`
+Kode:
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode dari kalimat 'use code "LARP" for a luck boost!'; hadiah dipotong tanpa 'for' dan tanda seru. [ALPHA] dan [BETA] adalah label status, bukan kode.
+
+### Clean Crew · 1140 pemain · [deskripsi](https://www.roblox.com/games/128637868413472/)
+Versi 2026-12-17 01:03 UTC · berubah +6/−6 baris
+  + `VERSION 0.7.5 [The Training Wheels Update]`
+  + `BUDDY can now be commanded to move to outlets.`
+  + `Automatic callouts for certain actions.`
+  + `New callouts: Sorry, Good job.`
+  + `Callouts menu changed.`
+  + `Lobby codes. Type /code to see your server code or enable to view in game settings under general.`
+  − `VERSION 0.7.0 [The CANNED Update]`
+  − `The Gatling is here!`
+  − `New pest and plant combo!`
+  − `2 new class skins!`
+  − `New badges!`
+  − `Other things probably...`
+Kode: tidak ada
+Catatan AI: 'Lobby codes' di sini berarti kode server lobi (/code), bukan kode redeem.
+
+### Anime Finals · 0 pemain · [deskripsi](https://www.roblox.com/games/123873483242204/)
+Versi 2026-12-17 00:03 UTC · berubah +16/−6 baris
+  + `Welcome to Anime Finals`
+  + `Choose your character kit, customize your loadout, and battle other players in intense, action-packed matches. Master unique abilities, shar`
+  + `⚔️ Fast-paced anime FPS combat`
+  + `🔥 Powerful weapons & unique character kits`
+  + `🏆 Competitive live matchmaking`
+  + `🎯 Training Grounds`
+  + `🎁 Cases & progression rewards`
+  + `✨ Skins, wraps, charms & finishers`
+  + `🔫 Weapon progression`
+  + `Active Codes`
+  + `🎁 150KGROUP!: 250 gems, 25 lucky spins + cases`
+  + `🎁5MVISITS!: 250 gems, 25 lucky spins + cases`
+  − `🎌 Welcome to Anime Re:Finals! 🎌`
+  − `🌍 Discover and explore iconic anime worlds!`
+  − `⚔️ Defeat powerful enemies to conquer Avatars and unlock multiple systems!`
+  − `🏰 Play Dungeons and Raids with your friends for epic rewards!`
+  − `🔥 Train, fight, and climb the leaderboards to become the best in the game!`
+  − `🎮 Available on PC, Mobile, Console, and Tablet`
+Kode:
+- BARU · **150KGROUP!** — hadiah: 250 gems, 25 lucky spins + cases — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **5MVISITS!** — hadiah: 250 gems, 25 lucky spins + cases — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **15KLIKES!** — hadiah: 150 gems, 15 lucky spins + packs — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **NEWUPDATE!** — hadiah: 300 gems, 35 lucky spins + cases — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Tanda seru menempel langsung di tempat kode diumumkan (blok 'Active Codes'), jadi ikut disalin sesuai aturan.
+
+### Brainrot Tower Defense · 209 pemain · [deskripsi](https://www.roblox.com/games/111199269199811/)
+Versi 2026-12-16 23:03 UTC · berubah +12/−14 baris
+  + `🗣️ Welcome to Brainrot Tower Defense`
+  + `👍 Like the game and join the group`
+  + `How to Play:`
+  + `🦈 Place your Brainrot!`
+  + `💰 Defeat enemies to earn money!`
+  + `🚀 Evolve your Brainrot!`
+  + `🎉 Win the battle!!!! 🎉`
+  + `🤼‍♂Invite your friends to help you defend your base!`
+  + `🚀 RELEASE CODE:  bbtd`
+  + `📝Join the Social Links to see Announcement and Updates`
+  + `🛠️ Weekly Updates`
+  + `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+  − `[Mateoo Pass]!`
+  − `🧬 3 New Units!`
+  − `🧂 Raram + Evolution (Mythic)`
+  − `🍯 Garama + Evolution (Mythic)`
+  − `📷 Shpioniro Golubiro + Evolution (Secret)`
+  − `📅 Updates Saturday @ 1 PM EST`
+  − `👍 HUGE UPDATE AT 40,000 LIKES`
+  − `💎 Premium players get 2x gems in the AFK zone!`
+  − `Welcome To Brainrot Tower Defense!`
+  − `🚀 Summon Italian Brainrot animals to fight enemies!`
+  − `🔥 Beat multiple difficulties for rewards!`
+  − `🤩 Level up and evolve animals to make them stronger!`
+Kode:
+- BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Dari 'RELEASE CODE:  bbtd'. Tidak ada hadiah yang disebut.
+
+**Tanpa kode & tanpa catatan (2):** Tower Heroes (berubah +1/−0 baris) · Banana Eats (berubah +0/−9 baris)
+
