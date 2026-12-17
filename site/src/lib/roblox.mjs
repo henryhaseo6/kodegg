@@ -529,7 +529,7 @@ export async function loadRobloxGame(slug) {
     if (a && terpakai.has(a.code)) continue;
     const dasar = {
       dariDeskripsi: k.dari !== "discord",
-      dariDiscord: !!k.urlDiscord,
+      dariDiscord: k.dari === "discord" || !!k.urlDiscord,
       urlDiscord: k.urlDiscord ?? null,
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,

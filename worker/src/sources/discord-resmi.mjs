@@ -11,13 +11,18 @@
 // Sumber ini pelengkap: tak pernah meng-cover game, jadi tak bisa mengarsipkan
 // kode dari sumber lain.
 import { readFile } from "node:fs/promises";
+import { pesanManual } from "../pengumuman-manual.mjs";
 
 export const SUMBER = "Discord resmi";
 export const UMUR_MAKS_HARI = 30;
 
 /** Kode Discord per game untuk satu platform: { aktif: Map(game → kode[]), mati: kode[] }. */
-export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMUR_MAKS_HARI * 864e5 } = {}) {
-  const pesan = (feed?.pesan ?? []).filter((p) => p.platform === platform && p.game && p.jenis !== "follow");
+// `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
+// digabung dengan feed lalu diurutkan menurut waktu terbit.
+export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMUR_MAKS_HARI * 864e5, manual = pesanManual() } = {}) {
+  const pesan = [...(feed?.pesan ?? []), ...manual]
+    .filter((p) => p.platform === platform && p.game && p.jenis !== "follow")
+    .sort((a, b) => (Date.parse(a.waktu ?? "") || 0) - (Date.parse(b.waktu ?? "") || 0));
   const batasMati = new Map(); // game → waktu pengumuman "kode lama mati" terakhir
   for (const p of pesan) if (p.semuaLamaMati) batasMati.set(p.game, Math.max(batasMati.get(p.game) ?? 0, Date.parse(p.waktu) || 0));
   const aktif = new Map(), mati = [];
