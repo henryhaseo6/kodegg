@@ -48,6 +48,8 @@ export async function kodeKita() {
     const rb = bacaRoblox(DATA);
     for (const c of rb.active ?? []) catat(c, "aktif");
     for (const c of rb.archive ?? []) catat(c, "arsip");
+    // Place ID tiap game Roblox — penanda pengumuman yang menautkan game LAIN.
+    peta.tempat = new Map(Object.entries(rb.games ?? {}).map(([id, g]) => [id, new Set([g.rootPlaceId, g.placeId].filter(Boolean).map(String))]));
   } catch {
     /* data Roblox tak terbaca → kandidat Roblox semua tampak "baru"; cuma laporan */
   }
@@ -103,6 +105,15 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Game tiap kode di server ber-mode: label "Classic:"/"Companions:" di
   // barisnya; tak jelas → `ragu` (tak tampil di situs).
   const ragu = [];
+  // Promosi game Roblox LAIN di server resmi (ACX sub-anncs 19 Apr: kode "Clover
+  // Origins" + tautan roblox.com/games/134963296781989): bila semua tautan game di
+  // pengumuman menunjuk game lain, kodenya bukan untuk game ini → ditahan (alarm).
+  const tempat = game ? kita?.tempat?.get(game) : null;
+  const tautan = [...teks.matchAll(/roblox\.com\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?games\/(\d+)/gi)].map((x) => x[1]);
+  if (tempat?.size && tautan.length && tautan.every((t) => !tempat.has(t)) && kode.length) {
+    for (const k of kode) ragu.push({ code: k.code, alasan: `pengumuman menautkan game Roblox lain (${tautan[0]}) — kode untuk game itu, bukan ${game}` });
+    kode = [];
+  }
   // Kode lebih panjang dari batas KodeGG → tak dipasang, tapi dialarmkan (email).
   for (const x of resmi.kepanjangan ?? []) ragu.push({ code: x, alasan: `bentuknya kode tapi ${x.length} huruf — lebih dari batas ${KODE_MAKS}; cek manual` });
   if (asal?.mode) {

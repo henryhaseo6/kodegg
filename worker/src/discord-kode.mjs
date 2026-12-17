@@ -38,7 +38,7 @@ const BUKAN_KODE = new Set(
   "code codes redeem redeemed new free roblox update updates event events here now discord link gems the and for you with use this enjoy limited time reward rewards today live game games server servers patch notes announcement announcements everyone sale valid until redemption page center level".split(" "),
 );
 // Penanda hadiah di sisi kanan "KODE - hadiah" (jalur baris tanpa kata "code").
-const HADIAH = /\b(gems?|coins?|cash|spins?|rolls?|tokens?|crystals?|diamonds?|rewards?|potions?|boosts?|chests?|keys?|tickets?|gold|exp|xp|luck|stamina|points?|wisps?)\b|×|\bx\d|\d\s*[km]\b/i;
+const HADIAH = /\b(gems?|coins?|cash|spins?|rolls?|rerolls?|tokens?|crystals?|diamonds?|rewards?|potions?|boosts?|chests?|keys?|tickets?|gold|exp|xp|luck|stamina|points?|wisps?|cubes?|remnants?)\b|×|\bx\d|\d\s*[km]\b/i;
 // Kata biasa yang bisa muncul sesudah "use the code …" tapi bukan kode.
 const KATA_BIASA = new Set("provided listed attached tomorrow ingame itself instead before after during within inside above below again shown given whenever anytime quickly".split(" "));
 const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|兑换|コード|\bRC\s*[:：]/i;
@@ -213,7 +213,9 @@ function potongHadiah(h) {
   let s = String(h ?? "");
   s = s.replace(/\s+(?:btw|as\s+(?:an?\s+)?(?:apology|thank(?:s|\s*you))|in\s+return|for\s+(?:your|the|our)\s+(?:troubles?|patience|support|wait|inconvenience))\b[\s\S]*$/i, "");
   s = s.replace(/[.!?]+(?=\s+\p{L}{2,})[\s\S]*$/u, "");
-  const koma = [...s.matchAll(/,\s+(\p{Ll}[\p{L}'-]*)/gu)].find((m) => !HADIAH.test(m[1]) && !/^(?:and|plus)$/i.test(m[1]));
+  // Potong di koma hanya bila klausa sesudahnya bukan item (tanpa angka & tanpa
+  // kata hadiah): ACX "150 Rerolls, 10k Anniversary stars, stat cubes and so much more" utuh.
+  const koma = [...s.matchAll(/,\s+(\p{Ll}[^,.;!?]*)/gu)].find((m) => !HADIAH.test(m[1]) && !/\d/.test(m[1]) && !/^(?:and|plus)\b/i.test(m[1]));
   if (koma) s = s.slice(0, koma.index);
   return s;
 }
@@ -295,7 +297,9 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       // a) "Code: X" (boleh diawali emoji/simbol), hadiah sesudah " - " bila ada.
       //    "RC: 0TP747VVER" (Tears of Themis: RC = redemption code) — hadiahnya di
       //    baris SEBELUMNYA ("Day 2: S-Chip ×80, Oracle of Justice III ×30").
-      const a = l.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`]*(${KODE})[*_\`]*(?:\\s+[-–—]\\s+(.+))?$`, "iu"));
+      // Mention di depan baris ("<@&peran> New Code: X", ACX @Code Campers) diabaikan.
+      const la = l.replace(/^(?:\s*(?:<@[!&]?\d+>|@everyone|@here))+\s*/, "");
+      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`"“'‘]*\\s*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+))?$`, "iu"));
       if (a) {
         const lanjut = /^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "") : null;
         const atas = (baris[i - 1] ?? "").trim();
@@ -376,7 +380,8 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //     code HELLOBEYSME @Community Updates", "Redeem the Promocode ZERGRUSH at
       //     https://…" — hadiahnya daftar berpoin di bawahnya bila ada.
       {
-        const e3 = l.match(new RegExp(`\\b(?:redeem|use|enter)\\s+(?:the\\s+)?(?:(?:promo|coupon|gift|redemption)\\s*)?codes?\\s*[:：]?\\s+[*_\`"“]*(${KODE})[*_\`"”]*(?=\\s*(?:<@|$|[.!,;]|at\\b))`, "i"));
+        // Emoji sesudah kode boleh ("Use Code: **NEWACPEAKTHANKYOU**🦅", ACX).
+        const e3 = l.match(new RegExp(`\\b(?:redeem|use|enter)\\s+(?:the\\s+)?(?:(?:promo|coupon|gift|redemption)\\s*)?codes?\\s*[:：]?\\s+[*_\`"“]*(${KODE})[*_\`"”]*(?=(?:\\s|<a?:\\w+:\\d+>|\\p{Extended_Pictographic}|\\uFE0F|\\u200D)*(?:<@|$|[.!,;]|at\\b))`, "iu"));
         if (e3 && jelasKode(rapikan(e3[1]))) { tambah(e3[1], daftarHadiah(baris, i)); continue; }
       }
       // e2) "Redeem HBDVyn2026 Rewards>>" (Tears of Themis) — kode berangka/huruf campur saja.

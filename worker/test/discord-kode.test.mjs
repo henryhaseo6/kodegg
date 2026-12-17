@@ -259,3 +259,16 @@ test("Steal an Anime Pack: '`KODE` ▯ hadiah' sesudah judul + kalimat pengantar
   // tanpa judul daftar: backtick tetap kode (aturan lama), hadiah tak ditebak
   assert.deepEqual(k("btw `Sorry` works again"), [["Sorry", null, null]]);
 });
+
+test("Anime Crusaders X: mention di depan 'New Code:', emoji sesudah kode, kutip berspasi, hadiah berkoma utuh", () => {
+  const asal = "Anime Crusaders X #「📢」announcements";
+  const k = (t) => kodeDariPengumuman(t, { asal, waktu: "2026-12-16T13:03:32Z" }).kode.map((x) => [x.code, x.reward]);
+  assert.deepEqual(k("<@&1400000000000000000>\nNew Code: ThanksForStickingWithACX\n<:hmm:1>"), [["ThanksForStickingWithACX", null]]);
+  assert.deepEqual(k("<@&5> New Code: THANKSFORTHESUPPORT"), [["THANKSFORTHESUPPORT", null]]);
+  assert.deepEqual(k("Use Code: **NEWACPEAKTHANKYOU**🦅"), [["NEWACPEAKTHANKYOU", null]]);
+  assert.deepEqual(k("Use Code: **NEWACPEAKTHANKYOU**<:eagle:12345>"), [["NEWACPEAKTHANKYOU", null]]);
+  assert.deepEqual(k("# 🛒 BOSS SHOP RESTOCKED\nNew Code: \" BossRushRestock \""), [["BossRushRestock", null]]);
+  assert.deepEqual(k("Use Code: **CHOPPAAAA** for 150 Rerolls, 10k Anniversary stars, stat cubes and so much more!"), [["CHOPPAAAA", "150 Rerolls, 10k Anniversary stars, stat cubes and so much more"]]);
+  assert.deepEqual(k("**NEW CODES:**\n\n**SUNANDMOON**\n**HASHIRAS**\n@everyone").map((x) => x[0]), ["SUNANDMOON", "HASHIRAS"]);
+  assert.deepEqual(k("<@&9> PIRATEKING codes now gives 10k Anniversary Star. If you claimed it before the fix, you will get it."), []);
+});

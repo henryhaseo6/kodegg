@@ -185,6 +185,15 @@ export const PENGUMUMAN_MANUAL = [
     url: "https://discord.com/channels/796246474589470761/1352059967896555631/1520586864652845218",
     kode: [{ code: "TrollgeTungTungEyelessBaldiBacteriaPacmanDefect", reward: "30 points" }],
     teks: "use the code `TrollgeTungTungEyelessBaldiBacteriaPacmanDefect` for a pathetic 30 points" },
+  // Anime Crusaders X (Roblox) — #announcements, sebelum di-Follow (17 Des 2026).
+  // Kode-kode lain di screenshot pemilik situs sudah ada di data (RoCodes/Den);
+  // dua pengumuman terbaru ini belum.
+  ...[
+    { waktu: "2026-12-16T13:03:32Z", id: "1582744994152980661",
+      teks: "HEADS UP FOR UPDATE!\n> 🔥 Flame will become unobtainable! Make sure to get him before! 🔥\n> ⚔️ Sword Pass will be rotating! ⚔️\n> 🏆 Infinite Tournament will reset with SPECIAL REWARDS! 🏆\n> All Ghoul Uprising Bundles will be rotating!\n\nNew code: `CHRISTMASUPDATESOON`\n\n@everyone" },
+    { waktu: "2026-12-15T17:40:04Z", id: "1582452199521517598",
+      teks: "Major Anniversary Event\nEvery constellation from here on out will be either The Crown ( 2x Currency ) or Super Nova  ( 5x Currency ). Ontop of this we've enabled the Weekend boosts and shiny boosts\n\nUse Code: **CHOPPAAAA** for 150 Rerolls, 10k Anniversary stars, stat cubes and so much more!\n\nGame Link:\nhttps://www.roblox.com/games/107573139811370/Anime-Crusaders\n\n@everyone Enjoy!" },
+  ].map(({ id, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X #announcements", url: `https://discord.com/channels/1216386578856022066/1399381537983823992/${id}`, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
   // Kode boost singkat; tiap pengumuman ditutup "All codes expire <t:…:R>" — yang
