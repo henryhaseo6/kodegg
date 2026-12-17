@@ -46,3 +46,23 @@ test("tanggal berlaku: tahun tersirat menyeberang tahun", () => {
   assert.equal(tanggalBerlaku("Expires December 31, 2026", "2026-12-20T00:00:00Z"), "2026-12-31T23:59:59.000Z");
   assert.equal(tanggalBerlaku("no date here", "2026-12-20T00:00:00Z"), null);
 });
+
+test("Fish It: 'Redeem KODE to claim …', 'Redeem code `KODE` for …', 'New Code!: KODE', 'USE CODE: KODE for …'", () => {
+  const asal = { asal: "Fish It! #📢┃game-updates" };
+  assert.deepEqual(kodeDariPengumuman("🎟 New Code\nRedeem CHRISTMAS26 to claim your FREE Candy Cane Halo!", asal).kode, [{ code: "CHRISTMAS26", reward: "FREE Candy Cane Halo", endsAt: null }]);
+  assert.deepEqual(kodeDariPengumuman("Thank you for 2 amazing years! Redeem code `2NDBIRTHDAY` for a free **Birthday Halo**!", asal).kode, [{ code: "2NDBIRTHDAY", reward: "free Birthday Halo", endsAt: null }]);
+  assert.deepEqual(kodeDariPengumuman("New Code!: ***ELEMENTAL26***\nPLAY NOW: https://www.roblox.com/games/121864768012064/Fish-It", asal).kode, [{ code: "ELEMENTAL26", reward: null, endsAt: null }]);
+  assert.deepEqual(kodeDariPengumuman("USE CODE: `CONTRA` for x2 Mutation II Potions!\n\nREJOIN FOR AN ADMIN EVENT!", asal).kode, [{ code: "CONTRA", reward: "x2 Mutation II Potions", endsAt: null }]);
+  for (const t of ["Redeem it in the shop to get rewards", "Redeem your rewards to claim prizes"]) assert.deepEqual(kodeDariPengumuman(t, asal).kode, [], t);
+});
+
+test("Honkai: Star Rail #twitter-feed: daftar kode satu per baris + 'will expire on … at 23:59 (UTC+8)'", () => {
+  const t = "https://fixupx.com/honkaistarrail/status/2101648820979331354\nHonkai: Star Rail (@honkaistarrail)\nA Brief on the Version 4.6 Special Program\nThe Honkai: Star Rail Version 4.6 \"Dance With the Beast Before Moonrise\" Special Program has concluded.\nSpecial Program Replay: youtube.com/live/drFgtruoPe8\nThe redemption codes for this special program are:\nKA5SV3FJM7WX\n7S4AD2X35NE3\nMALSV2F247FP\nThe redemption codes will expire on September 21 at 23:59 (UTC+8). Please redeem them as soon as possible~\n\nLearn more: hoyo.link/4bEANgUcP";
+  const r = kodeDariPengumuman(t, { asal: "Honkai: Star Rail Official #twitter-feed", waktu: "2026-09-20T08:28:00Z" });
+  assert.deepEqual(r.kode.map((k) => [k.code, k.endsAt]), [["KA5SV3FJM7WX", "2026-09-21T15:59:59.000Z"], ["7S4AD2X35NE3", "2026-09-21T15:59:59.000Z"], ["MALSV2F247FP", "2026-09-21T15:59:59.000Z"]]);
+});
+
+test("tweet pratinjau karakter tanpa kode tak menghasilkan kode", () => {
+  const t = "Honkai: Star Rail (@honkaistarrail)\nCharacter Preview | Astra Yao\nHello, Trailblazers~ Today, we're bringing you a preview of the character Astra Yao (Harmony: Quantum) and the Light Cone \"Shine Bright Like Her (Harmony)\"!\nLearn more:https://hoyo.link/2ktxlGa4X\n#HonkaiStarRail #StarRail";
+  assert.deepEqual(kodeDariPengumuman(t, { asal: "Honkai: Star Rail Official #twitter-feed" }).kode, []);
+});

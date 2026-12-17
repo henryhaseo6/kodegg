@@ -192,9 +192,12 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
   } catch {
     /* belum ada feed → bagian ini diam */
   }
-  for (const [g, daftar] of kodeDiscord(feed, { platform: "roblox" }).aktif) {
+  const dc = kodeDiscord(feed, { platform: "roblox" });
+  const lamaDc = [...dc.lama].flatMap(([g, d]) => d.map((k) => [g, { ...k, lama: true }]));
+  const baruDc = [...dc.aktif].flatMap(([g, d]) => d.map((k) => [g, k]));
+  for (const [g, k] of [...baruDc, ...lamaDc]) {
     if (!raw.games?.[g]) continue;
-    for (const k of daftar) {
+    {
       const sama = (per[g] ?? []).find((x) => x.code.toLowerCase() === k.code.toLowerCase());
       if (sama) {
         Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null });
@@ -202,6 +205,8 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       }
       const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], arsipPer[g]);
       if (jenis === "arsip") continue;
+      // Pengumuman >30 hari hanya mengonfirmasi kode yang sumber masih catat aktif.
+      if (k.lama && jenis !== "aktif" && jenis !== "ejaan-aktif") continue;
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];

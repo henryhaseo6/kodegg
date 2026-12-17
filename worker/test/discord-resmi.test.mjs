@@ -57,3 +57,16 @@ test("daftar manual bawaan: CONTRACTQUEEN aktif; 4EmrNaz4a mati setelah 20 Des 2
   assert.ok(!(nanti.aktif.get("wos") ?? []).some((k) => k.code === "4EmrNaz4a"));
   assert.ok(nanti.mati.some((k) => k.code === "4EmrNaz4a"));
 });
+
+test("pengumuman >30 hari masuk `lama` (hanya konfirmasi), bukan `aktif`", async () => {
+  const { perkayaLama } = await import("../src/sources/discord-resmi.mjs");
+  const feed = { pesan: [{ ...p("1", "fish", "2026-09-06T00:58:44Z", [{ code: "ELEMENTAL26", reward: null, endsAt: null }]) }, { ...p("2", "wos", "2026-09-01T00:00:00Z", [{ code: "LAMAWOS1", reward: "100 gems", endsAt: null }]), platform: "mobile" }] };
+  const r = kodeDiscord(feed, { platform: "roblox", now: NOW, manual: [] });
+  assert.equal(r.aktif.size, 0);
+  assert.deepEqual(r.lama.get("fish").map((k) => k.code), ["ELEMENTAL26"]);
+  const lamaMobile = [...kodeDiscord(feed, { platform: "mobile", now: NOW, manual: [] }).lama.values()].flat();
+  const items = [{ game: "wos", code: "lamawos1", sources: ["memuplay"], reward: null }, { game: "wos", code: "LAIN", sources: ["memuplay"] }];
+  assert.equal(perkayaLama(items, lamaMobile), 1);
+  assert.deepEqual(items[0], { game: "wos", code: "lamawos1", sources: ["memuplay", "Discord resmi"], sourceUrls: { "Discord resmi": "https://discord.com/channels/1/2/2" }, reward: "100 gems" });
+  assert.deepEqual(items[1].sources, ["memuplay"]);
+});

@@ -26,7 +26,7 @@ import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchRedeemTracker } from "./src/sources/redeemtracker.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
-import { fetchDiscordResmi, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
+import { fetchDiscordResmi, perkayaLama, SUMBER as DISCORD_RESMI } from "./src/sources/discord-resmi.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
 // GamerPower (giveaway gift-pack) sengaja TIDAK dipakai di halaman kode: item-nya
@@ -136,6 +136,10 @@ async function main() {
     const totActive = new Set(totw.items.map((i) => i.code));
     freshItems = freshItems.filter((item) => item.game !== "tot" || totActive.has(item.code));
   }
+
+  // Pengumuman Discord resmi >30 hari: konfirmasi kode yang masih aktif.
+  const diperkaya = perkayaLama(freshItems, dc.lama);
+  if (diperkaya) console.log(`  ✓ ${diperkaya} kode aktif dikonfirmasi pengumuman Discord resmi lama`);
 
   const removed = beforeExpiryFilter - freshItems.length;
   if (removed > 0) console.log(`  ✂ ${removed} kode dipindah ke arsip / dibuang (expired atau tak terverifikasi)`);
