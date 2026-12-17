@@ -700,3 +700,8 @@ Kode:
 - BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Baris 'RELEASE CODE:  bbtd' jelas kode yang diketik. Hadiah tidak disebut, jadi tidak diisi.
 
+## 2026-12-17 09:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Tanpa kode & tanpa catatan (1):** Restaurant Tycoon 3 (berubah +0/−1 baris)
+
