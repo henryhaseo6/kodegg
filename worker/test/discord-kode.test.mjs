@@ -362,3 +362,13 @@ test("AoTR: '`KODE` for hadiah (Expires in 10D)' sesudah 'New code' / kalimat pe
   // Boost tetap bukan masa berlaku kode
   assert.equal(tanggalBerlaku("New code `XMAS2026` for 50 Spins!\n2x Luck weekend, expires in 3 days", "2026-12-01T00:00:00Z"), null);
 });
+
+test("kode PERMANEN tak ikut masa berlaku kode lain di pengumuman yang sama (AoTR WZINS, TERRA70K)", () => {
+  const k = (t, waktu) => kodeDariPengumuman(t, { asal: "Attack on Titan Revolution [AoTR] #announcements", waktu }).kode.map((x) => [x.code, x.reward, x.endsAt, !!x.permanen]);
+  assert.deepEqual(k("Here are the new codes!\n`VISITS1B` for 650 Spins + 1 2x Luck Potion [2H] + 25 Emperor Keys (Expires in 3d)\n`WZINS` for 50 Spins (permanent)", "2026-06-14T12:22:48Z"),
+    [["VISITS1B", "650 Spins + 1 2x Luck Potion [2H] + 25 Emperor Keys", "2026-06-17T12:22:48.000Z", false], ["WZINS", "50 Spins", null, true]]);
+  assert.deepEqual(k("Restarting servers for 2 new codes\n\n`VISITS800M` for 300 Spins + 10 Emperor Keys (Expires in 5 days)\n`TERRA70K` for 50 Spins (permanent code, will never expire!) subscribe to <@123456789012345678> btw\n\n@here", "2026-04-30T22:06:55Z"),
+    [["VISITS800M", "300 Spins + 10 Emperor Keys", "2026-05-05T22:06:55.000Z", false], ["TERRA70K", "50 Spins", null, true]]);
+  // Baris yang menyebut tanggalnya sendiri tetap memakai tanggal itu.
+  assert.deepEqual(k("New codes:\n`AURA5` for 1 Permanent Aura (Expires in 3D)", "2026-12-01T00:00:00Z"), [["AURA5", "1 Permanent Aura", "2026-12-04T00:00:00.000Z", false]]);
+});

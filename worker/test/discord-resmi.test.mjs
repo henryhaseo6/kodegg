@@ -70,3 +70,13 @@ test("pengumuman >30 hari masuk `lama` (hanya konfirmasi), bukan `aktif`", async
   assert.deepEqual(items[0], { game: "wos", code: "lamawos1", sources: ["memuplay", "Discord resmi"], sourceUrls: { "Discord resmi": "https://discord.com/channels/1/2/2" }, reward: "100 gems" });
   assert.deepEqual(items[1].sources, ["memuplay"]);
 });
+
+test("AoTR manual: kode permanen (WZINS, TERRA70K) tak divonis mati; kode berbatas waktu di pengumuman yang sama mati", () => {
+  const aotr = pesanManual().filter((p) => p.game === "attack-on-titan-revolution");
+  const { aktif, lama, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-17T12:00:00Z"), manual: aotr });
+  const nama = (d) => d.map((k) => k.code).sort();
+  assert.deepEqual(nama(mati), ["LIKES1M300K", "VISITS1B", "VISITS800M"]);
+  assert.deepEqual(nama(lama.get("attack-on-titan-revolution") ?? []), ["TERRA70K", "WZINS"]);
+  assert.ok((lama.get("attack-on-titan-revolution") ?? []).every((k) => k.permanen && k.endsAt === null));
+  assert.deepEqual(nama(aktif.get("attack-on-titan-revolution") ?? []), ["LIKES1M500K"]);
+});

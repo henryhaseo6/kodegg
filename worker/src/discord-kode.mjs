@@ -33,6 +33,8 @@
 // Batas yang sama dipakai vote, laporan & scraper sumber. Kode yang lebih panjang
 // lagi tak ditebak: dicatat `kepanjangan` → alarm cek-kode (GitHub Issue → email).
 export const KODE_MAKS = 60;
+// Kode tanpa masa berlaku menurut developer ("(permanent)", "permanent code, will never expire!").
+const PERMANEN = /\(\s*permanent\b|\bpermanent\s+codes?\b|\bnever\s+expires?\b|\bno\s+expir(?:y|ation)\b|\b(?:does(?:n'?t|\s+not)|won'?t|will\s+not)\s+expire\b/i;
 const KODE = `[A-Za-z0-9][A-Za-z0-9_!.\\-]{2,${KODE_MAKS - 1}}`;
 const BUKAN_KODE = new Set(
   "code codes redeem redeemed new free roblox update updates event events here now discord link gems the and for you with use this enjoy limited time reward rewards today live game games server servers patch notes announcement announcements everyone sale valid until redemption page center level".split(" "),
@@ -244,7 +246,7 @@ function potongHadiah(h) {
   // Kata pemanis di depan ("for a whooping 10,000 gems", "for a pathetic 30 points")
   // dan keterangan dalam kurung tanpa angka di belakang ("( This is for the milestone … )").
   let s = String(h ?? "").replace(/^\s*(?:a\s+)?(?:who+pp?ing|massive|huge|pathetic|juicy|nice|sweet)\s+(?=\S*\d)/i, "").replace(/\s*\((?![^)]*\d)[^)]*\)?\s*$/, "");
-  s = s.replace(/\s+(?:btw|as\s+(?:an?\s+)?(?:apology|thank(?:s|\s*you))|in\s+return|for\s+(?:your|the|our)\s+(?:troubles?|patience|support|wait|inconvenience))\b[\s\S]*$/i, "");
+  s = s.replace(/\s+(?:btw|as\s+(?:an?\s+)?(?:apology|thank(?:s|\s*you))|in\s+return|for\s+(?:your|the|our)\s+(?:troubles?|patience|support|wait|inconvenience)|(?:subscribe|sub)\s+to)\b[\s\S]*$/i, "");
   s = s.replace(/[.!?]+(?=\s+\p{L}{2,})[\s\S]*$/u, "");
   s = s.replace(/\s+[-–—]\s+(?=\p{Ll})[\s\S]*$/u, ""); // "50k - congrats to FreshRambo"
   // Potong di koma hanya bila klausa sesudahnya bukan item (tanpa angka & tanpa
@@ -318,7 +320,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         if (bt && layak(rapikan(bt[1]))) {
           // AoTR "New code" lalu "`LIKES1M500K` for 300 Spins + … (Expires in 10D)": "for" dan
           // keterangan masa berlaku dalam kurung bukan bagian hadiah.
-          tambah(bt[1], tanpaFormat(bt[2]).trim().replace(/^for\s+/i, "").replace(/\s*\(\s*(?:expires?|valid|available|only)\b[^)]*\)/gi, "").trim());
+          tambah(bt[1], tanpaFormat(bt[2]).trim().replace(/^for\s+/i, "").replace(/\s*\(\s*(?:expires?|valid|available|only|permanent|never)\b[^)]*\)/gi, "").trim());
           dapatDaftar++;
           continue;
         }
@@ -381,7 +383,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
             // Keterangan masa berlaku dalam kurung ("(Expires in about 24hrs)") bukan hadiah.
             // Simbol pemisah di depan ("`HappyThanksGiving` ➜ …") dibuang.
             const sisa = awal[2].replace(/<a?:\w+:\d+>/g, " ").replace(/^\s*[^\p{L}\p{N}\s("“'‘*_]{1,4}\s*/u, "").replace(/^for\s+/i, "")
-              .replace(/\(\s*(?:expires?|valid|available|only)[^)]*\)/gi, "").trim();
+              .replace(/\(\s*(?:expires?|valid|available|only|permanent|never)[^)]*\)/gi, "").trim();
             tambah(awal[1], HADIAH.test(sisa) || /\d/.test(sisa) ? potongHadiah(sisa) : null);
             dapat++;
             if (daftar) dapatDaftar++; // baris "↳ …" sesudahnya melanjutkan hadiah (aturan daftar)
@@ -502,7 +504,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //     Luck Potion [30M] + … (Expires in 7 days)"). Hadiah harus berangka/kata hadiah.
       {
         const b2 = l.match(new RegExp(`^[•\\-*·▸►\\s]*(?:\`|\\*\\*|__)(${KODE})(?:\`|\\*\\*|__)\\s+for\\s+(.+)$`, "u"));
-        const sisa = b2?.[2].replace(/\s*\(\s*(?:expires?|valid|available|only)\b[^)]*\)/gi, "").trim();
+        const sisa = b2?.[2].replace(/\s*\(\s*(?:expires?|valid|available|only|permanent|never)\b[^)]*\)/gi, "").trim();
         if (b2 && layak(rapikan(b2[1])) && (HADIAH.test(sisa) || /\d/.test(sisa))) { tambah(b2[1], potongHadiah(sisa).replace(/[!.:\s*_]+$/, "")); continue; }
       }
       // b) "• KODE - hadiah" / "KODE - hadiah" (daftar kode di pengumuman update).
@@ -534,6 +536,16 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   } else {
     const endsAt = tanggalBerlaku(s, waktu);
     if (endsAt) for (const h of hasil) h.endsAt = endsAt;
+  }
+  // Kode PERMANEN di barisnya sendiri (AoTR: "`WZINS` for 50 Spins (permanent)",
+  // "`TERRA70K` for 50 Spins (permanent code, will never expire!)") tak ikut masa
+  // berlaku kode lain di pengumuman yang sama ("(Expires in 3d)" di baris atasnya) —
+  // vonis mati Discord resmi menimpa status aktif sumber, jadi tanggal yang salah
+  // = kode permanen hilang dari situs. Baris yang menyebut tanggalnya sendiri menang.
+  const barisSemua = s.split("\n");
+  for (const h of hasil) {
+    const l = barisSemua.find((x) => x.toLowerCase().includes(h.code.toLowerCase())) ?? "";
+    if (PERMANEN.test(l) && !/\b(?:expires?|ends?)\s+(?:in|on|at)\b|\bvalid\s+(?:until|for)\b|\buntil\b/i.test(l)) { h.endsAt = null; h.permanen = true; }
   }
   // Bentuk kode yang LEBIH PANJANG dari KODE_MAKS (dalam `backtick`/**tebal**/
   // "kutip" atau tepat sesudah kata "code") tak ditebak — dicatat supaya
