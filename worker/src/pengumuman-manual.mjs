@@ -201,6 +201,16 @@ export const PENGUMUMAN_MANUAL = [
       teks: "@everyone Hey thank you guys so so much for your support on this update\n\nI'm gonna host a code abuse at: Sunday, May 3, 2026 at 2:45 PM where i drop a shit ton of codes so look forward to that 👀\n\nIn the mean time use code: **14KLESGO** for a whooping 10,000 gems, 100 rerolls, 15 of each stat cube ( This is for the milestone the rest will be put into the code abuse )" },
     { waktu: "2026-05-02T22:38:31Z", id: "1500265260584538213",
       teks: "@everyone\n\nGUYS SORRY ABOUT THE ISSUES WE'RE AWARE AND THEY WILL BE FIXED + RETURNED\n\nUSE CODE: **APOLOGIESGUYS** 40 rerolls + gems\n\nIf hit 15k ccu ill drop another bigger code" },
+    // April 2026 — JUDASUPDATESOON masih aktif di RoCodes/Den (konfirmasi resmi);
+    // RJO & NoHillsBugFixed tak pernah tercatat sumber mana pun dan tak aktif lagi di
+    // daftar RoCodes/Den yang melacak ACX → mati (tanggal tak diketahui). Kode ACX
+    // lain dari Des 2025–Apr 2026 di screenshot sudah diarsipkan sumber.
+    { waktu: "2026-04-25T07:46:16Z", id: "1497504002156531803", mati: true,
+      teks: "As promised yesterday, we've activated a 100% (2x) Bizarre Token boost! Now's the perfect time to grind for Pucci.\n\nUse code: **RJO** for 50 rerolls, stat cubes, 3k gems, 10k Bizarre tokens and more\n\nGame Link:\nhttps://www.roblox.com/games/107573139811370/Anime-Crusaders" },
+    { waktu: "2026-04-19T03:03:04Z", id: "1495258405064015872", mati: true,
+      teks: "Fixed hill spots in Culling Games map. New Code: **NoHillsBugFixed** (only in new servers) @Code Campers" },
+    { waktu: "2026-04-15T14:22:50Z", id: "1493979924686700605",
+      teks: "HEADS UP FOR UPDATE 5.5!\n> 👑 Gilgamesh will become unobtainable! Make sure to get him by then! 👑\n\nNew code: `JUDASUPDATESOON`" },
   ].map(({ id, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X #announcements", url: `https://discord.com/channels/1216386578856022066/1399381537983823992/${id}`, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).

@@ -134,6 +134,17 @@ const POLA_BERLAKU = [
   // NIKKE global menulis bulan/tanggal (8/1 = 1 Agustus); angka pertama >12 → tanggal/bulan.
   { rx: new RegExp(`\\b(?:redemption\\s+period|validity(?:\\s+period)?|valid(?:\\s+period)?|event\\s+period|period)\\b[^\\n~]{0,20}\\n?[^\\n~]{0,8}~\\s*(\\d{1,2})\\/(\\d{1,2})(?:\\/(\\d{4}))?(?:,?\\s*(\\d{1,2}):(\\d{2}))?${UTC}`, "giu"),
     bulan: (m) => (Number(m[1]) > 12 ? [m[2], m[1], m[3], m[4], m[5], m[6]] : [m[1], m[2], m[3], m[4], m[5], m[6]]) },
+  // Durasi relatif dari waktu pesan (ACX): "These codes will expire in 24 hours",
+  // "(Expires in about 24hrs)", "( Only available for 18 hours! )", "valid for 3 days".
+  // Prioritas terendah; ditolak bila itu durasi event/boost.
+  { rx: /\b(?:(?:will\s+)?expires?\s+(?:in|within)|only\s+available\s+for|valid\s+for)\s+(?:about\s+|around\s+|roughly\s+|~\s*)?(\d{1,3})\s*(hours?|hrs?|h|days?|d|minutes?|mins?)\b/gi,
+    relatif: (m, waktu) => {
+      const t = Date.parse(waktu ?? "");
+      if (!t) return null;
+      const u = m[2].toLowerCase();
+      return new Date(t + Number(m[1]) * (u.startsWith("d") ? 864e5 : u.startsWith("m") ? 6e4 : 3600e3)).toISOString();
+    },
+    tolak: (teks, m) => /\b(?:weekend|event|sale|boost|double|discount|\d+(?:\.\d+)?x)\b[^\n]{0,40}$/i.test(teks.slice(Math.max(0, m.index - 60), m.index)) },
   // Jam dulu (tweet HoYoverse): "Valid until: 23:59, DEC 23 (UTC+8)", "00:00, JAN 7, 2027 (UTC+8)".
   { rx: new RegExp(`${KATA}(\\d{1,2}):(\\d{2}),?\\s*([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?${UTC}`, "gi"), bulan: (m) => [m[3], m[4], m[5], m[1], m[2], m[6]] },
 ];
@@ -152,7 +163,7 @@ function isoBulan([bulan, tgl, tahun, j, mn, zona], waktuPesan) {
   return new Date(pada(y)).toISOString();
 }
 
-const isoDari = (pola, m, waktuPesan) => (pola.iso ? pola.iso(m) : isoBulan(pola.bulan(m), waktuPesan));
+const isoDari = (pola, m, waktuPesan) => (pola.relatif ? pola.relatif(m, waktuPesan) : pola.iso ? pola.iso(m) : isoBulan(pola.bulan(m), waktuPesan));
 
 // Nama zona waktu → "(UTC±n)" SAMA PANJANG (posisi teks tak bergeser, dipakai
 // semuaBerlaku). Native Southerner: "until 30 Dec 01:37 (Thai time)".
@@ -195,7 +206,7 @@ export function semuaBerlaku(teks, waktuPesan) {
  * @returns {{ kode: {code:string, reward:string|null, endsAt:string|null}[], semuaLamaMati: boolean, konteks: boolean }}
  */
 // Hadiah generik yang bukan rincian ("FOR REWARDS", "for loot!").
-const HADIAH_KOSONG = /^(?:rewards?|loot|gifts?|goodies|freebies|prizes?|items?)$/i;
+const HADIAH_KOSONG = /^(?:rewards?|loot|gifts?|goodies|freebies|prizes?|items?|jump\s*start|head\s*start)$/i;
 
 /**
  * Hadiah samar tanpa angka ("some points", "even more points", "some Wisps (Event
@@ -300,8 +311,10 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //    "RC: 0TP747VVER" (Tears of Themis: RC = redemption code) — hadiahnya di
       //    baris SEBELUMNYA ("Day 2: S-Chip ×80, Oracle of Justice III ×30").
       // Mention di depan baris ("<@&peran> New Code: X", ACX @Code Campers) diabaikan.
-      const la = l.replace(/^(?:\s*(?:<@[!&]?\d+>|@everyone|@here))+\s*/, "");
-      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`"“'‘]*\\s*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+))?$`, "iu"));
+      // Juga sesudah kalimat pembuka di baris yang sama ("Fixed hill spots in Culling
+      // Games map. New Code: **NoHillsBugFixed** (only in new servers)").
+      const la = l.replace(/^(?:\s*(?:<@[!&]?\d+>|@everyone|@here))+\s*/, "").replace(/^[^\n]*?[.!?]\s+(?=(?:new\s+|gift\s+|redeem\s+)?codes?\s*[:：])/i, "");
+      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:gift\\s*|redeem\\s*|redemption\\s*|new\\s*)?codes?!?|rc)\\s*[:：]\\s*[*_\`"“'‘]*\\s*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+)|\\s*\\([^)]*\\))?(?:\\s*(?:<@[!&]?\\d+>|@[\\p{L}\\p{N}][^\\n]*))*\\s*$`, "iu"));
       if (a) {
         const lanjut = /^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "") : null;
         const atas = (baris[i - 1] ?? "").trim();
@@ -324,7 +337,23 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
           // Kode huruf kecil biasa (Guardian Tales "**specialxmastream**") hanya
           // bila barisnya ditebalkan / di dalam `backtick` — tanda kode.
           const tegas = /^(\*\*|__|`)[^*_`\s]+\1$/.test(baris[j].trim());
-          if (!new RegExp(`^${KODE}$`).test(x) || !(jelasKode(x) || tegas)) break;
+          if (!new RegExp(`^${KODE}$`).test(x) || !(jelasKode(x) || tegas)) {
+            // Kode BERTANDA di awal baris + keterangan (ACX: "\"Thanksfor12kFromAlan\" 35 rrs
+            // ( Newest code )", "**WEEKENDEVENTEARLY** if you haven't already!") — hadiah
+            // hanya bila keterangannya menyebut item/angka.
+            const awal = baris[j].trim().replace(/^[•·▸►-]\s+/, "").match(new RegExp(`^(?:\\*\\*|__|\`|["“'‘])(${KODE})(?:\\*\\*|__|\`|["”'’])\\s+(.+)$`));
+            // Beberapa kode sebaris ('"UPDATE1!" | "10KLIKES!"') → biar aturan kutip (h) yang baca.
+            if (!awal || !layak(rapikan(awal[1])) || /^[|,;/]/.test(awal[2]) || /["“][^"”\s]{3,}["”]/.test(awal[2])) break;
+            // Keterangan masa berlaku dalam kurung ("(Expires in about 24hrs)") bukan hadiah.
+            // Simbol pemisah di depan ("`HappyThanksGiving` ➜ …") dibuang.
+            const sisa = awal[2].replace(/<a?:\w+:\d+>/g, " ").replace(/^\s*[^\p{L}\p{N}\s("“'‘*_]{1,4}\s*/u, "").replace(/^for\s+/i, "")
+              .replace(/\(\s*(?:expires?|valid|available|only)[^)]*\)/gi, "").trim();
+            tambah(awal[1], HADIAH.test(sisa) || /\d/.test(sisa) ? potongHadiah(sisa) : null);
+            dapat++;
+            if (daftar) dapatDaftar++; // baris "↳ …" sesudahnya melanjutkan hadiah (aturan daftar)
+            j++;
+            continue;
+          }
           const hadiah = tanpaFormat(baris[j + 1] ?? "").trim().match(/^rewards?\s*[:：]\s*(.+)$/i);
           tambah(x, hadiah?.[1] ?? null);
           dapat++;
@@ -375,7 +404,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         let hadiah = potongHadiah(e[3]).replace(/^(?:(?:claim|get|rec(?:ei|ie)ve|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?(?:gift\s+of\s+)?/i, "").replace(/[!.:\s*_]+$/, "")
           .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N})]+$/gu, ""); // ikon emoji di tepi ("🔹 S-Chip ×180 🔹")
         if (/^(?:claim|get|rec(?:ei|ie)ve|unlock|earn)$/i.test(hadiah) || HADIAH_KOSONG.test(hadiah)) hadiah = "";
-        tambah(e[1], hadiah || daftarHadiah(baris, i), { angka });
+        tambah(e[1], hadiah || daftarHadiah(baris, i), { angka, pendek: berkutip });
         continue;
       }
       // e3) kode di AKHIR kalimat / sebelum tautan (Diablo Immortal): "to redeem the
