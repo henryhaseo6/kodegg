@@ -488,3 +488,40 @@ Kode:
 - **200KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: 200KLIKES ditulis 'Still working code' tanpa hadiah, jadi hadiah tidak diisi. 'NEXT CODE AT 240K LIKES' adalah target like, bukan kode.
 
+## 2026-12-17 00:45 UTC — jadwal tiap jam (Claude Haiku 5.5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Brainrot Tower Defense · 0 pemain · [deskripsi](https://www.roblox.com/games/126676340177272/)
+Versi 2026-12-16 22:03 UTC · berubah +14/−12 baris
+  + `[Mateoo Pass]!`
+  + `🧬 3 New Units!`
+  + `🧂 Raram + Evolution (Mythic)`
+  + `🍯 Garama + Evolution (Mythic)`
+  + `📷 Shpioniro Golubiro + Evolution (Secret)`
+  + `📅 Updates Saturday @ 1 PM EST`
+  + `👍 HUGE UPDATE AT 40,000 LIKES`
+  + `💎 Premium players get 2x gems in the AFK zone!`
+  + `Welcome To Brainrot Tower Defense!`
+  + `🚀 Summon Italian Brainrot animals to fight enemies!`
+  + `🔥 Beat multiple difficulties for rewards!`
+  + `🤩 Level up and evolve animals to make them stronger!`
+  − `🗣️ Welcome to Brainrot Tower Defense`
+  − `👍 Like the game and join the group`
+  − `How to Play:`
+  − `🦈 Place your Brainrot!`
+  − `💰 Defeat enemies to earn money!`
+  − `🚀 Evolve your Brainrot!`
+  − `🎉 Win the battle!!!! 🎉`
+  − `🤼‍♂Invite your friends to help you defend your base!`
+  − `🚀 RELEASE CODE:  bbtd`
+  − `📝Join the Social Links to see Announcement and Updates`
+  − `🛠️ Weekly Updates`
+  − `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. '40,000 LIKES' adalah target like untuk update besar, bukan kode. Nama unit dan 'Premium players get 2x gems' juga bukan kode.
+
+### Jump Off A Building · 572 pemain · [deskripsi](https://www.roblox.com/games/8416249767/)
+Versi 2026-12-16 22:03 UTC · berubah +0/−0 baris
+Kode: tidak ada
+Catatan AI: Tidak ada kode. 'Join Adaks's Developments for a FREE PUSH TOOL' adalah ajakan grup, bukan kode yang diketik.
+
