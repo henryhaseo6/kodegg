@@ -145,11 +145,13 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi ?
       (card.dariDeskripsi || card.dariDiscord || allSources.length > 0) && (
         <span class="kr-src">
           {"via "}
-          {card.dariDiscord && card.urlDiscord && (
+          {card.dariDiscord && (
             <Fragment>
-              <a href={card.urlDiscord} rel="noopener nofollow" target="_blank">
-                {id ? "Discord resmi" : "official Discord"}
-              </a>
+              {card.urlDiscord ? (
+                <a href={card.urlDiscord} rel="noopener nofollow" target="_blank">
+                  {id ? "Discord resmi" : "official Discord"}
+                </a>
+              ) : id ? "Discord resmi" : "official Discord"}
               {card.dariDeskripsi || allSources.length > 0 ? " · " : ""}
             </Fragment>
           )}
