@@ -619,3 +619,48 @@ Catatan AI: Dari 'RELEASE CODE:  bbtd'. Tidak ada hadiah yang disebut.
 
 **Tanpa kode & tanpa catatan (2):** Tower Heroes (berubah +1/−0 baris) · Banana Eats (berubah +0/−9 baris)
 
+## 2026-12-17 04:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **250KFAVS** · Volleyball Spike Evolved — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **25KLIKES** · Volleyball Spike Evolved — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Brainrot Tower Defense · 0 pemain · [deskripsi](https://www.roblox.com/games/126676340177272/)
+Versi 2026-12-17 04:03 UTC · berubah +14/−12 baris
+  + `[Mateoo Pass]!`
+  + `🧬 3 New Units!`
+  + `🧂 Raram + Evolution (Mythic)`
+  + `🍯 Garama + Evolution (Mythic)`
+  + `📷 Shpioniro Golubiro + Evolution (Secret)`
+  + `📅 Updates Saturday @ 1 PM EST`
+  + `👍 HUGE UPDATE AT 40,000 LIKES`
+  + `💎 Premium players get 2x gems in the AFK zone!`
+  + `Welcome To Brainrot Tower Defense!`
+  + `🚀 Summon Italian Brainrot animals to fight enemies!`
+  + `🔥 Beat multiple difficulties for rewards!`
+  + `🤩 Level up and evolve animals to make them stronger!`
+  − `🗣️ Welcome to Brainrot Tower Defense`
+  − `👍 Like the game and join the group`
+  − `How to Play:`
+  − `🦈 Place your Brainrot!`
+  − `💰 Defeat enemies to earn money!`
+  − `🚀 Evolve your Brainrot!`
+  − `🎉 Win the battle!!!! 🎉`
+  − `🤼‍♂Invite your friends to help you defend your base!`
+  − `🚀 RELEASE CODE:  bbtd`
+  − `📝Join the Social Links to see Announcement and Updates`
+  − `🛠️ Weekly Updates`
+  − `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diketik pemain. '40,000 LIKES' adalah target like (bukan kode), '[Mateoo Pass]!' adalah judul pengumuman, dan 'Premium players get 2x gems' adalah keuntungan premium, bukan kode.
+
+### Volleyball Spike Evolved · 3712 pemain · [deskripsi](https://www.roblox.com/games/73956715002927/)
+Versi 2026-12-17 04:03 UTC · berubah +1/−1 baris
+  + `🎁 CODES: 250KFAVS, 25KLIKES`
+  − `🎁 CODES:BUGFIX, OOPSIES`
+Kode:
+- BARU · **250KFAVS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **25KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Dua kode di baris 'CODES:' tanpa hadiah yang disebut. 'NEW CODES SOON!' bukan kode.
+
