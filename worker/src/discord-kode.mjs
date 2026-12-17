@@ -210,7 +210,9 @@ export const hadiahSamar = (r) => r != null && !/\d/.test(r) && /^(?:some|even\s
  * utuh bila sesudah komanya item/angka ("40 gems, coins and spins", "100 gems, 5 keys").
  */
 function potongHadiah(h) {
-  let s = String(h ?? "");
+  // Kata pemanis di depan ("for a whooping 10,000 gems", "for a pathetic 30 points")
+  // dan keterangan dalam kurung tanpa angka di belakang ("( This is for the milestone … )").
+  let s = String(h ?? "").replace(/^\s*(?:a\s+)?(?:who+pp?ing|massive|huge|pathetic|juicy|nice|sweet)\s+(?=\S*\d)/i, "").replace(/\s*\((?![^)]*\d)[^)]*\)?\s*$/, "");
   s = s.replace(/\s+(?:btw|as\s+(?:an?\s+)?(?:apology|thank(?:s|\s*you))|in\s+return|for\s+(?:your|the|our)\s+(?:troubles?|patience|support|wait|inconvenience))\b[\s\S]*$/i, "");
   s = s.replace(/[.!?]+(?=\s+\p{L}{2,})[\s\S]*$/u, "");
   // Potong di koma hanya bila klausa sesudahnya bukan item (tanpa angka & tanpa
@@ -383,6 +385,12 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         // Emoji sesudah kode boleh ("Use Code: **NEWACPEAKTHANKYOU**🦅", ACX).
         const e3 = l.match(new RegExp(`\\b(?:redeem|use|enter)\\s+(?:the\\s+)?(?:(?:promo|coupon|gift|redemption)\\s*)?codes?\\s*[:：]?\\s+[*_\`"“]*(${KODE})[*_\`"”]*(?=(?:\\s|<a?:\\w+:\\d+>|\\p{Extended_Pictographic}|\\uFE0F|\\u200D)*(?:<@|$|[.!,;]|at\\b))`, "iu"));
         if (e3 && jelasKode(rapikan(e3[1]))) { tambah(e3[1], daftarHadiah(baris, i)); continue; }
+      }
+      // e4) hadiah langsung sesudah kode tanpa "for" (ACX: "USE CODE: **APOLOGIESGUYS**
+      //     40 rerolls + gems") — hanya bila sesudah titik dua dan hadiahnya berangka.
+      {
+        const e4 = l.match(new RegExp(`\\b(?:redeem|use|enter)\\s+(?:the\\s+)?codes?\\s*[:：]\\s*[*_\`"“]*(${KODE})[*_\`"”]*\\s+(\\d.*)$`, "i"));
+        if (e4 && jelasKode(rapikan(e4[1])) && HADIAH.test(e4[2])) { tambah(e4[1], potongHadiah(e4[2]).replace(/[!.:\s*_]+$/, "")); continue; }
       }
       // e2) "Redeem HBDVyn2026 Rewards>>" (Tears of Themis) — kode berangka/huruf campur saja.
       {

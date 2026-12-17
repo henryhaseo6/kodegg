@@ -193,6 +193,14 @@ export const PENGUMUMAN_MANUAL = [
       teks: "HEADS UP FOR UPDATE!\n> 🔥 Flame will become unobtainable! Make sure to get him before! 🔥\n> ⚔️ Sword Pass will be rotating! ⚔️\n> 🏆 Infinite Tournament will reset with SPECIAL REWARDS! 🏆\n> All Ghoul Uprising Bundles will be rotating!\n\nNew code: `CHRISTMASUPDATESOON`\n\n@everyone" },
     { waktu: "2026-12-15T17:40:04Z", id: "1582452199521517598",
       teks: "Major Anniversary Event\nEvery constellation from here on out will be either The Crown ( 2x Currency ) or Super Nova  ( 5x Currency ). Ontop of this we've enabled the Weekend boosts and shiny boosts\n\nUse Code: **CHOPPAAAA** for 150 Rerolls, 10k Anniversary stars, stat cubes and so much more!\n\nGame Link:\nhttps://www.roblox.com/games/107573139811370/Anime-Crusaders\n\n@everyone Enjoy!" },
+    // 3 Mei 2026 (update Berserk 6.0 + "code abuse") — ketiga kodenya masih aktif di
+    // RoCodes/Den; entri ini mencatat pengumuman resminya (konfirmasi Discord).
+    { waktu: "2026-05-03T10:45:03Z", id: "1500448097027883209",
+      teks: "@everyone The code abuse is here 👀 ( Get ready for a lot of pings LOL )\n\nLet's start with a banger use code:\n**ALANABUSINGCODES**\n\ncheck #No Access I'll do the stuff there" },
+    { waktu: "2026-05-03T08:29:27Z", id: "1500413971700776991",
+      teks: "@everyone Hey thank you guys so so much for your support on this update\n\nI'm gonna host a code abuse at: Sunday, May 3, 2026 at 2:45 PM where i drop a shit ton of codes so look forward to that 👀\n\nIn the mean time use code: **14KLESGO** for a whooping 10,000 gems, 100 rerolls, 15 of each stat cube ( This is for the milestone the rest will be put into the code abuse )" },
+    { waktu: "2026-05-02T22:38:31Z", id: "1500265260584538213",
+      teks: "@everyone\n\nGUYS SORRY ABOUT THE ISSUES WE'RE AWARE AND THEY WILL BE FIXED + RETURNED\n\nUSE CODE: **APOLOGIESGUYS** 40 rerolls + gems\n\nIf hit 15k ccu ill drop another bigger code" },
   ].map(({ id, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X #announcements", url: `https://discord.com/channels/1216386578856022066/1399381537983823992/${id}`, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).

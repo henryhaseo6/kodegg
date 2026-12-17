@@ -272,3 +272,14 @@ test("Anime Crusaders X: mention di depan 'New Code:', emoji sesudah kode, kutip
   assert.deepEqual(k("**NEW CODES:**\n\n**SUNANDMOON**\n**HASHIRAS**\n@everyone").map((x) => x[0]), ["SUNANDMOON", "HASHIRAS"]);
   assert.deepEqual(k("<@&9> PIRATEKING codes now gives 10k Anniversary Star. If you claimed it before the fix, you will get it."), []);
 });
+
+test("ACX 3 Mei: 'USE CODE: X 40 rerolls + gems' tanpa 'for', hadiah tanpa kata pemanis & keterangan kurung", () => {
+  const asal = "Anime Crusaders X #「📢」announcements";
+  const k = (t) => kodeDariPengumuman(t, { asal, waktu: "2026-05-03T08:29:27Z" }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  assert.deepEqual(k("USE CODE: **APOLOGIESGUYS** 40 rerolls + gems\n\nIf hit 15k ccu ill drop another bigger code"), [["APOLOGIESGUYS", "40 rerolls + gems", null]]);
+  assert.deepEqual(k("I'm gonna host a code abuse at: <t:1777805100:F> where i drop a shit ton of codes\n\nIn the mean time use code: **14KLESGO** for a whooping 10,000 gems, 100 rerolls, 15 of each stat cube ( This is for the milestone the rest will be put into the code abuse )"),
+    [["14KLESGO", "10,000 gems, 100 rerolls, 15 of each stat cube", null]]);
+  assert.deepEqual(k("Let's start with a banger use code:\n**ALANABUSINGCODES**\n\ncheck <#1> I'll do the stuff there"), [["ALANABUSINGCODES", null, null]]);
+  assert.deepEqual(k("use code: **DUAJAM** for 2x Luck (30 minutes)").map((x) => x[1]), ["2x Luck (30 minutes)"], "kurung berangka tetap");
+  assert.deepEqual(k("USE CODE: please wait 5 minutes"), [], "e4 butuh bentuk kode jelas");
+});
