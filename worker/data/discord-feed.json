@@ -1,16 +1,18 @@
 {
- "updatedAt": "2026-12-17T10:19:26.153Z",
+ "updatedAt": "2026-12-17T11:03:23.052Z",
  "channel": [
   "1582806347139907654",
   "1582830229150499087",
   "1583047144301006979",
-  "1583056298260439101"
+  "1583056298260439101",
+  "1583072703068373043"
  ],
  "lastIds": {
   "1582806347139907654": "1582843372647882824",
-  "1582830229150499087": "1583036090766598155",
+  "1582830229150499087": "1583071821358563382",
   "1583047144301006979": "1583056339762946069",
-  "1583056298260439101": "1583064973414891617"
+  "1583056298260439101": "1583071978976186493",
+  "1583072703068373043": "1583076948618252422"
  },
  "pesan": [
   {
@@ -649,6 +651,100 @@
    "game": "ba",
    "platform": "mobile",
    "server": "Blue Archive Official(GL) #game-news",
+   "kandidat": []
+  },
+  {
+   "id": "1583070880383377416",
+   "waktu": "2026-12-17T10:38:29.918000+00:00",
+   "jenis": "follow",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official #🎁event_now",
+   "kandidat": []
+  },
+  {
+   "id": "1583071821358563382",
+   "waktu": "2026-12-17T10:42:14.264000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1583068998591975530",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "segeraMati": true,
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2133510013444296971) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2133502487932154359) Version 4.0 Merchandise"
+  },
+  {
+   "id": "1583071978976186493",
+   "waktu": "2026-12-17T10:42:51.843000+00:00",
+   "jenis": "follow",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
+   "kandidat": []
+  },
+  {
+   "id": "1583072751613378674",
+   "waktu": "2026-12-17T10:45:56.054000+00:00",
+   "jenis": "follow",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official #🎁イベント",
+   "kandidat": []
+  },
+  {
+   "id": "1583072847239184498",
+   "waktu": "2026-12-17T10:46:18.853000+00:00",
+   "jenis": "follow",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
+   "kandidat": []
+  },
+  {
+   "id": "1583072988188905504",
+   "waktu": "2026-12-17T10:46:52.458000+00:00",
+   "jenis": "follow",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official #🎁이벤트_안내",
+   "kandidat": []
+  },
+  {
+   "id": "1583073022913413165",
+   "waktu": "2026-12-17T10:47:00.737000+00:00",
+   "jenis": "follow",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
+   "kandidat": []
+  },
+  {
+   "id": "1583074417993457877",
+   "waktu": "2026-12-17T10:52:33.350000+00:00",
+   "jenis": "follow",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff #🔔｜announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583075192845115555",
+   "waktu": "2026-12-17T10:55:38.089000+00:00",
+   "jenis": "follow",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff #🎁｜gift-code",
+   "kandidat": []
+  },
+  {
+   "id": "1583076948618252422",
+   "waktu": "2026-12-17T11:02:36.698000+00:00",
+   "jenis": "follow",
+   "game": "gtales",
+   "platform": "mobile",
+   "server": "Guardian Tales Official #news",
    "kandidat": []
   }
  ]

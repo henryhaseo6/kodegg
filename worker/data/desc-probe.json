@@ -2872,7 +2872,7 @@
   "feature": {
    "tulis": "Feature",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-22",
+   "terakhir": "2026-12-17",
    "awal": true
   },
   "manual": {
@@ -17863,7 +17863,7 @@
   "charms": {
    "tulis": "Charms",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-16",
+   "terakhir": "2026-12-17",
    "awal": true
   },
   "tips": {
@@ -21905,7 +21905,7 @@
   "feature": {
    "tulis": "feature",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-30",
+   "terakhir": "2026-12-17",
    "awal": true
   },
   "designs": {
@@ -30144,7 +30144,7 @@
   "5mvisits": {
    "tulis": "5MVISITS",
    "pertama": 1789095900935,
-   "terakhir": "2026-12-16"
+   "terakhir": "2026-12-17"
   },
   "textures": {
    "tulis": "Textures",
@@ -39410,7 +39410,7 @@
   "charms": {
    "tulis": "charms",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-16",
+   "terakhir": "2026-12-17",
    "awal": true
   },
   "colored": {
@@ -48233,7 +48233,7 @@
   "loadout": {
    "tulis": "loadout",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-16",
+   "terakhir": "2026-12-17",
    "awal": true
   },
   "sandworm": {
@@ -50559,7 +50559,7 @@
   "feature": {
    "tulis": "Feature",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-30",
+   "terakhir": "2026-12-17",
    "awal": true
   },
   "fend": {
@@ -56819,7 +56819,7 @@
   "loadout": {
    "tulis": "loadout",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-16",
+   "terakhir": "2026-12-17",
    "awal": true
   },
   "game-changing": {
@@ -60224,6 +60224,26 @@
   "suitable": {
    "tulis": "suitable",
    "pertama": 1796900807040,
+   "terakhir": "2026-12-17"
+  },
+  "v51121": {
+   "tulis": "V51121",
+   "pertama": 1797505614794,
+   "terakhir": "2026-12-17"
+  },
+  "function": {
+   "tulis": "function",
+   "pertama": 1797505614794,
+   "terakhir": "2026-12-17"
+  },
+  "quick-access": {
+   "tulis": "quick-access",
+   "pertama": 1797505614794,
+   "terakhir": "2026-12-17"
+  },
+  "adjustments": {
+   "tulis": "adjustments",
+   "pertama": 1797505614794,
    "terakhir": "2026-12-17"
   }
  },
@@ -82088,7 +82108,7 @@
   "loadout": {
    "tulis": "loadout",
    "pertama": 1790111071225,
-   "terakhir": "2026-12-16"
+   "terakhir": "2026-12-17"
   },
   "improving": {
    "tulis": "improving",
@@ -83591,7 +83611,7 @@
   "charms": {
    "tulis": "Charms",
    "pertama": 1795028713651,
-   "terakhir": "2026-12-16"
+   "terakhir": "2026-12-17"
   },
   "leds": {
    "tulis": "LEDs",
@@ -92114,7 +92134,7 @@
   "5mvisits": {
    "tulis": "5MVISITS",
    "pertama": 1793610338286,
-   "terakhir": "2026-12-16"
+   "terakhir": "2026-12-17"
   }
  },
  "roll-a-barber-rng": {
@@ -95281,7 +95301,7 @@
   "5mvisits": {
    "tulis": "5MVISITS",
    "pertama": 1794614710144,
-   "terakhir": "2026-12-16",
+   "terakhir": "2026-12-17",
    "sudahPunya": true
   },
   "10mvisits": {
