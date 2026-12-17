@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:03:23.052Z",
+ "updatedAt": "2026-12-17T12:03:25.507Z",
  "channel": [
   "1582806347139907654",
   "1582830229150499087",
@@ -9,10 +9,10 @@
  ],
  "lastIds": {
   "1582806347139907654": "1582843372647882824",
-  "1582830229150499087": "1583071821358563382",
+  "1582830229150499087": "1583085533293445281",
   "1583047144301006979": "1583056339762946069",
   "1583056298260439101": "1583071978976186493",
-  "1583072703068373043": "1583076948618252422"
+  "1583072703068373043": "1583091165048340682"
  },
  "pesan": [
   {
@@ -745,6 +745,86 @@
    "game": "gtales",
    "platform": "mobile",
    "server": "Guardian Tales Official #news",
+   "kandidat": []
+  },
+  {
+   "id": "1583077367851655360",
+   "waktu": "2026-12-17T11:04:16.651000+00:00",
+   "jenis": "follow",
+   "game": "tot",
+   "platform": "mobile",
+   "server": "Tears of Themis Official Server #twitter-アナウンスメント",
+   "kandidat": []
+  },
+  {
+   "id": "1583077389393461429",
+   "waktu": "2026-12-17T11:04:21.787000+00:00",
+   "jenis": "follow",
+   "game": "tot",
+   "platform": "mobile",
+   "server": "Tears of Themis Official Server #twitter-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583078021307433163",
+   "waktu": "2026-12-17T11:06:52.447000+00:00",
+   "jenis": "follow",
+   "game": "tot",
+   "platform": "mobile",
+   "server": "Tears of Themis Official Server #twitter-공지사항",
+   "kandidat": []
+  },
+  {
+   "id": "1583078600620646514",
+   "waktu": "2026-12-17T11:09:10.566000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1583076552449466489",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "segeraMati": true,
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2133517563166650632) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2133502520500834423) Version 4.0 Merchandise"
+  },
+  {
+   "id": "1583079455772119241",
+   "waktu": "2026-12-17T11:12:34.450000+00:00",
+   "jenis": "follow",
+   "game": "diablo",
+   "platform": "mobile",
+   "server": "Diablo Immortal #📢announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583085533293445281",
+   "waktu": "2026-12-17T11:36:43.444000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1583084096840802398",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "segeraMati": true,
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2133525118634586472) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2133502550905418183) Snow's Blessing Merchan"
+  },
+  {
+   "id": "1583089910146142270",
+   "waktu": "2026-12-17T11:54:06.967000+00:00",
+   "jenis": "follow",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583091165048340682",
+   "waktu": "2026-12-17T11:59:06.159000+00:00",
+   "jenis": "follow",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade #change-log",
    "kandidat": []
   }
  ]
