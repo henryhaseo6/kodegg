@@ -373,6 +373,15 @@ jobs:
           # yang kita SUDAH TAHU mati sampai jam lantai berikutnya (7 Agu 2026:
           # 22 kode, berjam-jam). Sempit & jarang — vonis diterapkan ulang tiap
           # run, jadi ini hanya menyala pada run pertama sesudah user mencatat uji.
+          # Kode resmi BARU dari pengumuman Discord (worker/baca-discord.mjs menulis
+          # DISCORD_KODE_BARU ke GITHUB_ENV). Kode Discord Roblox tak masuk
+          # new-roblox-codes.json — situs membacanya langsung dari feed — jadi tanpa
+          # ini ia baru tayang di jam lantai berikutnya (17 Des 2026: jalur cepat
+          # menangkapnya dalam 10 menit, tapi deploy bisa tertunda s.d. ±3 jam).
+          if [ "${DISCORD_KODE_BARU:-0}" -gt 0 ] 2>/dev/null; then
+            NEWCODES=1
+            echo "kode resmi baru dari Discord: $DISCORD_KODE_BARU → deploy"
+          fi
           UJI=0
           if [ -f worker/data/deploy-alasan.json ] && node -e "process.exit((JSON.parse(require('fs').readFileSync('worker/data/deploy-alasan.json','utf8')).alasan||[]).length>0?0:1)" 2>/dev/null; then UJI=1; fi
           # Lantai deploy 10×/hari (~tiap 2-3 jam) di jam UTC berikut → ~300

@@ -168,14 +168,23 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
  * kita (baru, atau diumumkan ulang sesudah diarsipkan), pengumuman yang kodenya
  * perlu dibaca OCR, atau kode yang ditahan (alarm cek-kode). Murni.
  */
-export function pemicuCepat(baru, kita) {
-  const alasan = [];
+/** Kode resmi dari pengumuman baru yang belum AKTIF di data kita ("game:KODE"). Murni. */
+export function kodeResmiBaru(baru, kita) {
+  const out = [];
   for (const p of baru ?? []) {
     if (p.jenis === "follow") continue;
     for (const k of p.kode ?? []) {
       const g = k.game ?? p.game;
-      if (g && kita?.get(g)?.get(String(k.code).toLowerCase()) !== "aktif") alasan.push(`kode baru ${g}:${k.code}`);
+      if (g && kita?.get(g)?.get(String(k.code).toLowerCase()) !== "aktif") out.push(`${g}:${k.code}`);
     }
+  }
+  return out;
+}
+
+export function pemicuCepat(baru, kita) {
+  const alasan = kodeResmiBaru(baru, kita).map((x) => `kode baru ${x}`);
+  for (const p of baru ?? []) {
+    if (p.jenis === "follow") continue;
     if (p.gambar) alasan.push(`gambar untuk OCR (${p.game ?? p.server ?? "?"})`);
     for (const r of p.ragu ?? []) alasan.push(`kode ragu ${p.game ?? "?"}:${r.code}`);
   }
@@ -236,6 +245,12 @@ async function main() {
     return; // jangan ubah berkas (hemat commit)
   }
   await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), channel: daftar, lastIds, pesan }, null, 1) + "\n");
+  // Kode resmi baru → langkah commit men-DEPLOY situs (lihat update-codes.yml). Kode
+  // Discord ROBLOX tak masuk new-roblox-codes.json (ditampilkan situs langsung dari
+  // feed), jadi tanpa ini baru tayang di jam deploy lantai berikutnya (s.d. ±3 jam).
+  const resmiBaru = kodeResmiBaru(baru, kita);
+  if (resmiBaru.length) console.log(`  ★ ${resmiBaru.length} kode resmi baru dari Discord → situs dideploy: ${resmiBaru.join(", ")}`);
+  if (process.env.GITHUB_ENV) await appendFile(process.env.GITHUB_ENV, `DISCORD_KODE_BARU=${resmiBaru.length}\n`);
   const follow = baru.filter((p) => p.jenis === "follow");
   if (follow.length) console.log(`  + ${follow.length} Follow baru tersambung: ${follow.map((p) => p.server).join(", ")}`);
   const tanpaGame = baru.filter((p) => p.jenis !== "follow" && !p.game).length;

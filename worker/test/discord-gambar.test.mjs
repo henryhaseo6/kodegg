@@ -486,3 +486,15 @@ test("jalur cepat: picu run bot lengkap hanya bila ada kode resmi belum aktif, g
   assert.deepEqual(pemicuCepat([{ game: "evade", kode: [], ragu: [{ code: "PANJANG" }] }], kita), ["kode ragu evade:PANJANG"]);
   assert.deepEqual(pemicuCepat([{ game: null, server: "?", kode: [] }], kita), [], "pesan tanpa kode");
 });
+
+test("kode resmi baru dari Discord (penentu deploy): hanya kode yang belum aktif, bukan gambar/ragu/Follow", async () => {
+  const { kodeResmiBaru } = await import("../baca-discord.mjs");
+  const kita = new Map([["anime-crusaders", new Map([["choppaaaa", "aktif"]])]]);
+  assert.deepEqual(kodeResmiBaru([
+    { jenis: "follow", game: "anime-crusaders", kode: [{ code: "X1" }] },
+    { game: "anime-crusaders", kode: [{ code: "CHOPPAAAA" }, { code: "DELAYSADERSCHRISTMAS" }] },
+    { game: "afka", kode: [], gambar: 1 },
+    { game: "evade", kode: [], ragu: [{ code: "PANJANG" }] },
+    { game: "afka", kode: [{ code: "a7np3sgeav", game: "afkac" }] },
+  ], kita), ["anime-crusaders:DELAYSADERSCHRISTMAS", "afkac:a7np3sgeav"]);
+});
