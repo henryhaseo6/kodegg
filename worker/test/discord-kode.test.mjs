@@ -422,3 +422,13 @@ test("TLoN: format pengumuman kode The Legend of Neverland", () => {
   // Kode April Mop yang ditulis terbalik "(fake)" tidak dibaca
   assert.deepEqual(k("🔷 Gift Code: 1ꞀIЯ٩A (fake)\n\n📌 Notes:\n1. The redeem code will expire on 30th April, 2026.", "2026-04-01T13:42:10Z"), []);
 });
+
+test("TLoN Carnival Secret Code (Jul 2025): kalimat untuk World Chat, bukan kode redeem — tak dibaca", () => {
+  // "Enter the secret code directly in the in-game World Chat to claim your rewards!" —
+  // tiap hari satu kalimat ("TLON is incredibly fun!", berlaku 24 jam). Situs hanya
+  // memuat kode Settings → Redeem Code, jadi pengumuman ini tak boleh menghasilkan kode.
+  const k = (t) => kodeDariPengumuman(t, { asal: "The Legend of Neverland Global #random-giveaway", waktu: "2025-07-01T01:49:00Z" }).kode;
+  assert.deepEqual(k("**Carnival Secret Code 1**\n\n2025/7/1 5:00 - 2025/7/2 4:59 (server time)   TLON is incredibly fun!"), []);
+  assert.deepEqual(k("👇 Carnival Secret Code 6****\n\nLucky draws bring amazing surprises!\n\n👆 Secret Code valid date: 2025/7/6 5:00 - 2025/7/7 4:59 (server time)"), []);
+  assert.deepEqual(k("⌨️ Enter the secret code directly in the in-game **World Chat** to claim your rewards! @everyone\n\nThere are 7 codes in total, remember to come back and check it daily till 7th of July! 🎁"), []);
+});
