@@ -5,13 +5,13 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman } from "../src/discord-kode.mjs";
 import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
-import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca } from "../src/discord-ocr.mjs";
+import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar } from "../src/discord-ocr.mjs";
 import { keluargaGame } from "../src/discord-sumber.mjs";
 import { gambarPesan } from "../src/sources/discord.mjs";
 import { kodeDiscord, petaPindahGame, pindahkanGame, pindahkanKunci } from "../src/sources/discord-resmi.mjs";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
 import { catatPesan, kanalAsal } from "../baca-discord.mjs";
-import { menunggu, pilihKode } from "../baca-gambar-discord.mjs";
+import { menunggu, pilihKode, pasangHadiah } from "../baca-gambar-discord.mjs";
 
 const MODE = [{ game: "afkac", kata: "companions?" }, { game: "afka", kata: "classic" }];
 const AFK = "441477431501783060";
@@ -234,4 +234,52 @@ test("kode Discord: pengumuman baru tanpa hadiah memakai hadiah resmi pengumuman
   ] };
   const [k] = kodeDiscord(feed, { platform: "mobile", now: Date.parse("2026-12-10T00:00:00Z"), manual: [] }).aktif.get("nikki");
   assert.deepEqual([k.url, k.reward, k.endsAt], ["pearpal", "Diamond 126", "2026-12-31T15:59:00.000Z"]);
+});
+
+// Tata letak nyata banner hadiah NIKKE WAVETOYOU2026 (Apple Vision, varian asli).
+const B = (teks, x, y, w, h) => ({ teks, kotak: [x, y, w, h] });
+const NIKKE = [
+  B("SPECIAL REWARDS REVEALED!", 0.131, 0.216, 0.399, 0.082),
+  B("WAVETOYOU2026", 0.571, 0.259, 0.258, 0.049),
+  B("Allday Ticker", 0.573, 0.476, 0.059, 0.086),
+  B("ADVANCED RECRUIT", 0.134, 0.678, 0.144, 0.025),
+  B("VOUCHER ×10", 0.155, 0.705, 0.102, 0.022),
+  B("GROWTH SET: 24H x1", 0.323, 0.678, 0.157, 0.025),
+  B("DARLING FOR A DAY ×3", 0.514, 0.678, 0.169, 0.025),
+  B("ULTRA BOOST MODULE", 0.708, 0.678, 0.167, 0.025),
+  B("×50", 0.775, 0.705, 0.029, 0.022),
+  B("*PLEASE LOG INTO THE GAME AND REDEEM THESE REWARDS BEFORE JULY 22, 2026, 23:59:59 (UTC+9).", 0.222, 0.766, 0.554, 0.024),
+];
+const HADIAH_NIKKE = "ADVANCED RECRUIT VOUCHER ×10 · GROWTH SET: 24H ×1 · DARLING FOR A DAY ×3 · ULTRA BOOST MODULE ×50";
+
+test("hadiah dari gambar: caption dua baris disambung, urut seperti di banner", () => {
+  assert.deepEqual(hadiahVarian(NIKKE), ["ADVANCED RECRUIT VOUCHER ×10", "GROWTH SET: 24H ×1", "DARLING FOR A DAY ×3", "ULTRA BOOST MODULE ×50"]);
+  assert.equal(hadiahDariGambar([{ varian: [{ baris: NIKKE }, { baris: NIKKE }] }]), HADIAH_NIKKE);
+});
+
+test("hadiah dari gambar: varian tak sepakat atau tak ada butir ×N → tak ada hadiah", () => {
+  const lain = NIKKE.map((b) => (b.teks === "×50" ? { ...b, teks: "×5O" } : b));
+  assert.equal(hadiahDariGambar([{ varian: [{ baris: NIKKE }, { baris: lain }] }]), null);
+  assert.equal(hadiahDariGambar([{ varian: [{ baris: THANKSGIVING }] }]), null);
+});
+
+test("pasang hadiah: hanya untuk SATU kode tanpa hadiah", () => {
+  assert.deepEqual(pasangHadiah([{ code: "WAVETOYOU2026", reward: null }], HADIAH_NIKKE), [{ code: "WAVETOYOU2026", reward: HADIAH_NIKKE, hadiahDariGambar: true }]);
+  assert.deepEqual(pasangHadiah([{ code: "A", reward: "50 gems" }], HADIAH_NIKKE), [{ code: "A", reward: "50 gems" }]);
+  assert.equal(pasangHadiah([{ code: "A" }, { code: "B" }], HADIAH_NIKKE).every((k) => !k.reward), true);
+  assert.deepEqual(pasangHadiah([{ code: "A", reward: null }], null), [{ code: "A", reward: null }]);
+});
+
+test("catat pesan: satu kode tanpa hadiah + banner → gambar dibaca untuk hadiahnya", () => {
+  const nikke = (id, deskripsi) => ({
+    id, channel_id: "997", timestamp: "2026-06-27T10:52:00Z", content: "", embeds: [{ description: deskripsi, image: { url: "https://cdn/banner.jpg" } }],
+    author: { username: "GODDESS OF VICTORY: NIKKE #game-news" }, message_reference: { guild_id: "946719263866101821", channel_id: "946719766758973460", message_id: "3" + id },
+  });
+  const c = catatPesan(nikke("70", "Use the CDK to claim your reward in-game!\n\nRedemption Code:\n「WAVETOYOU2026」\n\nRedemption Period\n📅 ~ 7/22 23:59 (UTC+9)"), new Map());
+  assert.deepEqual(c.kode.map((k) => k.code), ["WAVETOYOU2026"]);
+  assert.equal(c.gambar, 1);
+  // Hadiah sudah di teks → gambar tak perlu dibaca
+  const d = catatPesan(nikke("71", "Redemption Code: GEMS2026 - 300 Gems"), new Map());
+  assert.equal(d.kode[0].reward, "300 Gems");
+  assert.equal(d.gambar, undefined);
 });

@@ -108,10 +108,14 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
       return [g === game ? k : { ...k, game: g }];
     });
   }
-  // Kode hanya di GAMBAR (AFK Arena #gift-code): dicatat untuk dibaca OCR oleh
-  // job macOS (baca-gambar-discord.mjs). URL gambarnya tak disimpan — URL CDN
-  // Discord kedaluwarsa; job itu mengambil ulang pesannya lewat `kanal` + `id`.
-  const gambar = resmi.konteks && !kode.length && !ragu.length ? gambarPesan(m).length : 0;
+  // Gambar dibaca OCR oleh job macOS (baca-gambar-discord.mjs) bila:
+  //  - kodenya hanya di GAMBAR (AFK Arena #gift-code), atau
+  //  - SATU kode di teks tanpa hadiah, padahal hadiahnya di banner (NIKKE
+  //    WAVETOYOU2026: "ADVANCED RECRUIT VOUCHER ×10 · …").
+  // URL gambarnya tak disimpan — URL CDN Discord kedaluwarsa; job itu mengambil
+  // ulang pesannya lewat `kanal` + `id`.
+  const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward));
+  const gambar = resmi.konteks && perluOcr ? gambarPesan(m).length : 0;
   return {
     id: m.id,
     waktu: m.timestamp ?? null,
