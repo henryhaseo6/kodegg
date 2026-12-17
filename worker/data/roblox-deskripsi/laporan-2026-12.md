@@ -914,3 +914,53 @@ Kode:
 - BARU · **WOWZERS125K** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode diambil dari 'Current code : WOWZERS125K'. 'Next code at 130,000 Likes' adalah target like, bukan kode. Tidak ada hadiah yang disebut untuk kode ini.
 
+## 2026-12-17 19:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 3 deskripsi · 5 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Brainrot Tower Defense · 0 pemain · [deskripsi](https://www.roblox.com/games/126676340177272/)
+Versi 2026-12-17 19:04 UTC · berubah +14/−12 baris
+  + `[Mateoo Pass]!`
+  + `🧬 3 New Units!`
+  + `🧂 Raram + Evolution (Mythic)`
+  + `🍯 Garama + Evolution (Mythic)`
+  + `📷 Shpioniro Golubiro + Evolution (Secret)`
+  + `📅 Updates Saturday @ 1 PM EST`
+  + `👍 HUGE UPDATE AT 40,000 LIKES`
+  + `💎 Premium players get 2x gems in the AFK zone!`
+  + `Welcome To Brainrot Tower Defense!`
+  + `🚀 Summon Italian Brainrot animals to fight enemies!`
+  + `🔥 Beat multiple difficulties for rewards!`
+  + `🤩 Level up and evolve animals to make them stronger!`
+  − `🗣️ Welcome to Brainrot Tower Defense`
+  − `👍 Like the game and join the group`
+  − `How to Play:`
+  − `🦈 Place your Brainrot!`
+  − `💰 Defeat enemies to earn money!`
+  − `🚀 Evolve your Brainrot!`
+  − `🎉 Win the battle!!!! 🎉`
+  − `🤼‍♂Invite your friends to help you defend your base!`
+  − `🚀 RELEASE CODE:  bbtd`
+  − `📝Join the Social Links to see Announcement and Updates`
+  − `🛠️ Weekly Updates`
+  − `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. "HUGE UPDATE AT 40,000 LIKES" adalah target like, bukan kode. [Mateoo Pass] dibaca sebagai nama pass/judul, bukan kode.
+
+### Death Order Simon Says · 1514 pemain · [deskripsi](https://www.roblox.com/games/18666738837/)
+Versi 2026-12-17 19:04 UTC · berubah +1/−1 baris
+  + `- Solos, Duos and Squads: parties of 1, 2 or 4, and your party plays together`
+  − `- Solos, Duos and Squads`
+Kode:
+- **RELEASE** — hadiah: 1,000 Cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Forgotten · 152 pemain · [deskripsi](https://www.roblox.com/games/79332922783695/)
+Versi 2026-12-17 19:04 UTC · berubah +1/−1 baris
+  + `🏃 New Survivor: Steve, Default, Dummy`
+  − `🏃 New Survivor: Steve, Default`
+Kode:
+- **steve** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1mil** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **whiplash** — TERKONFIRMASI — sumber lain menulisnya Whiplash → Kode resmi, Whiplash jadi ejaan lain
+- **sorryfordelay** — TERKONFIRMASI — sumber lain menulisnya Sorryfordelay → Kode resmi, Sorryfordelay jadi ejaan lain
+Catatan AI: Empat kode dari baris "Use codes:" dicatat tanpa hadiah karena deskripsi tidak menyebut hadiah per kode.
+
