@@ -60,7 +60,8 @@ const redeemHref =
 // bawah); status sumber (CEK DULU/VERIFIED/AKTIF) ikut tampil hanya bila sumber
 // lain juga mencatatnya — deskripsi jadi salah satu sumber cross-check: kode
 // resmi yang juga dicatat RoCodes/Den dinaikkan jadi VERIFIED (lib/roblox.mjs).
-const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi ? null : card.check || card.srcCheck ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
+// Kode berkuota (Discord) yang lewat masa aktifnya: CEK DULU, juga di kelompok resmi.
+const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi && !card.cekKuota ? null : card.check || card.srcCheck || card.cekKuota ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
 ---
 
 <article

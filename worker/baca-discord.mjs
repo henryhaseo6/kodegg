@@ -13,7 +13,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
-import { kodeDariPengumuman, kodeTunggal, cepatHabis, wilayahTeks } from "./src/discord-kode.mjs";
+import { kodeDariPengumuman, kodeTunggal, tingkatKuota, wilayahTeks } from "./src/discord-kode.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
@@ -84,7 +84,8 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // berlaku). `kandidat` di bawah tetap laporan longgar.
   const resmi = kodeDariPengumuman(teks, { asal: channelAsal, waktu: m.timestamp });
   let kode = resmi.kode;
-  let segeraMati = cepatHabis(teks);
+  // Tingkat kuota (TINGKAT_KUOTA di discord-kode.mjs): 1–3, atau null.
+  let kuota = tingkatKuota(teks);
   // Kode dikirim TERSENDIRI sesudah pesan pengantarnya (HI3 #glb-exchange-codes:
   // "Here is the code for 350 from Hyperion Lounge…" lalu "CHIEFMEDIC").
   if (!kode.length) {
@@ -94,8 +95,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     const pengantar = dekat && !sebelumnya.kode?.length && /\bcodes?\b|\bredeem/i.test(sebelumnya.cuplikan ?? "");
     if (k && (pengantar || /\bcodes?\b|redeem|gift/i.test(channelAsal.split("#").at(-1) ?? ""))) {
       kode = [{ code: k, reward: null, endsAt: null }];
-      // "expires soon" di pengantar berlaku juga untuk kode-kode sesudahnya.
-      if (dekat && sebelumnya.segeraMati) segeraMati = true;
+      // "expires soon"/kuota di pengantar berlaku juga untuk kode-kode sesudahnya.
+      const kPengantar = sebelumnya?.kuota ?? (sebelumnya?.segeraMati ? 1 : null);
+      if (dekat && kPengantar && (!kuota || kPengantar < kuota)) kuota = kPengantar;
     }
   }
   // Game tiap kode di server ber-mode: label "Classic:"/"Companions:" di
@@ -129,7 +131,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     kode,
     ...(ragu.length ? { ragu } : {}),
     ...(resmi.semuaLamaMati ? { semuaLamaMati: true } : {}),
-    ...(segeraMati ? { segeraMati: true } : {}),
+    ...(kuota ? { kuota } : {}),
     // Pengumuman berbahasa Jepang/Korea di server multi-wilayah (7DS: Global/JP/KR)
     // → kodenya "Hanya server JP/KR" kecuali diumumkan juga untuk global.
     ...(wilayah ? { wilayah } : {}),

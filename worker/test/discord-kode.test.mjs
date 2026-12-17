@@ -186,5 +186,6 @@ test("zona '(Thai time)' = UTC+7; kuota Thai 'สิทธิ์' kecil = cepat 
   assert.equal(tanggalBerlaku("until 20 Dec 20:35 (Thai time). SANTA (first 100,000 players)", "2026-12-12T20:56:00Z"), "2026-12-20T13:35:00.000Z");
   assert.equal(cepatHabis("มี 40,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง"), true);
   assert.equal(cepatHabis("มีแค่ 5,000 สิทธิ์ ใครมาก่อนได้ก่อน"), true);
-  assert.equal(cepatHabis("SANTA (first 100,000 players): auto-fishing ticket 12 h"), false);
+  // 100.000 = tingkat 3 (aktif 7 hari, CEK DULU s.d. hari 21) sejak aturan bertingkat
+  assert.equal(cepatHabis("SANTA (first 100,000 players): auto-fishing ticket 12 h"), true);
 });

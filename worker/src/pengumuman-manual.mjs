@@ -27,10 +27,11 @@
 //             (dariTeks: true). Hadiah verbatim dari pengumumannya.
 //   berlaku   (opsional) akhir masa berlaku ISO bila teksnya tak terbaca pembaca
 //             tanggal (mis. Thai "หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง" = 20 Des 20:30 UTC+7)
-//   segeraMati (opsional) kuota klaim kecil — aktif sendiri hanya 2 hari
+//   segeraMati (opsional) kuota kecil tanpa angka di teks (= tingkat 1); kuota
+//             berangka dibaca otomatis (tingkatKuota, discord-kode.mjs)
 //   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
 //             5,000 only" berbulan-bulan lalu) → langsung ke arsip
-import { kodeDariPengumuman, tanggalBerlaku, cepatHabis } from "./discord-kode.mjs";
+import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
 
 export const PENGUMUMAN_MANUAL = [
@@ -208,7 +209,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       manual: true,
       kode: r.kode,
       ...(r.semuaLamaMati ? { semuaLamaMati: true } : {}),
-      ...(p.segeraMati || cepatHabis(p.teks) ? { segeraMati: true } : {}),
+      ...((p.kuota ?? tingkatKuota(p.teks) ?? (p.segeraMati ? 1 : null)) ? { kuota: p.kuota ?? tingkatKuota(p.teks) ?? 1 } : {}),
       ...(p.mati ? { mati: true } : {}),
       // Server komunitas (discord-sumber.mjs) → sumber "Discord komunitas".
       ...(SERVER_RESMI.find((s) => s.game === p.game)?.komunitas ? { komunitas: true } : {}),

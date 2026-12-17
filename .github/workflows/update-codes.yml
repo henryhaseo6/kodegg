@@ -75,6 +75,12 @@ jobs:
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: node worker/baca-discord.mjs || true
 
+      # Kode berkuota dari Discord ("First 5,000 only") yang di-✕ pemain dari ≥10
+      # jaringan & ≥10 perangkat berbeda → data/vote-kuota.json → diarsipkan
+      # fetch-codes (mobile) & situs (Roblox). Lihat worker/src/vote-kuota.mjs.
+      - name: Baca vote kode berkuota
+        run: node worker/baca-vote-kuota.mjs || true
+
       # Pengumuman yang kodenya HANYA di gambar (AFK Arena #gift-code) dibaca
       # OCR oleh job ocr-gambar (macOS) SESUDAH job ini selesai & ter-push.
       - name: Cek gambar pengumuman yang menunggu OCR

@@ -356,18 +356,34 @@ export function kodeTunggal(teks) {
 export const SEGERA_MATI = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst\s+[\d,.]+\s*(?:only|people|players|users|redemptions)\b|\bfirst[- ]come\b|先着|선착순|[\d,.]+\s*สิทธิ์|ใครมาก่อนได้ก่อน/i;
 
 /**
- * Kode cepat habis — tapi kuota penukaran yang besar ("limited to the first
- * 500,000 redemptions", Diablo Immortal, berlaku 6 minggu) tidak dihitung.
+ * KODE BERKUOTA — TINGKAT (aturan pemilik situs, 17 Des 2026). Kode yang habis
+ * setelah N penukaran ("First 5,000 only", "มี 40,000 สิทธิ์") tak punya tanggal
+ * habis, jadi umurnya diatur menurut besar kuota:
+ *   tingkat 1 (≤10.000, first-come, "expires soon")  aktif 2 hari, CEK DULU s.d. hari 7
+ *   tingkat 2 (≤50.000)                               aktif 4 hari, CEK DULU s.d. hari 14
+ *   tingkat 3 (≤200.000)                              aktif 7 hari, CEK DULU s.d. hari 21
+ * lalu masuk ARSIP (kecuali sumber lain masih mencatatnya aktif). Kuota >200.000
+ * (Diablo "first 500,000 redemptions") = kode biasa. Tanggal habis resmi yang
+ * lebih cepat tetap berlaku; vote ✕ dari banyak jaringan & perangkat
+ * mengarsipkannya lebih cepat (baca-vote-kuota.mjs).
  */
-export function cepatHabis(teks) {
+export const TINGKAT_KUOTA = { 1: { aktif: 2, cek: 7 }, 2: { aktif: 4, cek: 14 }, 3: { aktif: 7, cek: 21 } };
+
+export function tingkatKuota(teks) {
   const s = String(teks ?? "");
-  if (!SEGERA_MATI.test(s)) return false;
+  if (!SEGERA_MATI.test(s)) return null;
   // Thai (Native Southerner): "มี 40,000 สิทธิ์" = 40.000 klaim; "ใครมาก่อนได้ก่อน" = siapa cepat dia dapat.
   const kuota = s.match(/\bfirst\s+([\d,.]+)\s*(?:only|people|players|users|redemptions)\b|先着\s*([\d,.]+)|선착순\s*([\d,.]+)|([\d,.]+)\s*สิทธิ์/i);
   const n = kuota ? Number(String(kuota[1] ?? kuota[2] ?? kuota[3] ?? kuota[4]).replace(/[,.]/g, "")) : 0;
-  if (n > 50000 && !/\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst[- ]come\b|ใครมาก่อนได้ก่อน/i.test(s)) return false;
-  return true;
+  const cepatJelas = /\b(?:expires?|expiring)\s+soon\b|\buse it quickly\b|\bfirst[- ]come\b|ใครมาก่อนได้ก่อน/i.test(s);
+  if (!n || n <= 10000 || cepatJelas) return 1;
+  if (n <= 50000) return 2;
+  if (n <= 200000) return 3;
+  return null;
 }
+
+/** Kode berkuota (tingkat 1–3)? */
+export const cepatHabis = (teks) => tingkatKuota(teks) !== null;
 
 /**
  * Wilayah server dari BAHASA pengumuman: server resmi yang membagi channel per
