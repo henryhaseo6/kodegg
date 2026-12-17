@@ -758,3 +758,76 @@ Kode:
 - BARU · **sG1H369** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Dua kode, keduanya ditulis dengan label 'Code:' / 'CODE:'. Hadiah tidak disebut di teks, jadi dikosongkan. Baris 'Estimated for December 24 or 31' adalah perkiraan update, bukan kode.
 
+## 2026-12-17 11:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 3 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **bbtd** · Brainrot Tower Defense — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### +1 Slayer Blade · 75 pemain · [deskripsi](https://www.roblox.com/games/15744137588/)
+Versi 2026-12-17 11:03 UTC · berubah +5/−4 baris
+  + `December 17, 2026 Update (CODE: V51121)`
+  + `1.New Season Pass & Return Pass`
+  + `2.Map teleport and function menu quick-access optimization`
+  + `Estimated for December 24 or 31:`
+  + `Christmas event, new tower climb adjustments, increased reward multipliers, and other suitable player suggestions`
+  − `Update – December 10, 2026 (CODE: V5V1G1)`
+  − `Map 1 Dragon Ball feature update (collect all Dragon Balls to earn mounts, weapons, hero rewards, and boost specific attributes)`
+  − `Estimated for Dec 17 or Dec 24:`
+  − `Major optimization for Halo & Accessory gachas, quick access & teleport features, Christmas event, new tower climb revisions, increased rewa`
+Kode: tidak ada
+Catatan AI: Kode 'welcome, updascension, GladGame' ditulis sebagai 'Previous game codes' (kedaluwarsa), tidak diambil. '1000 likes' dan '2000 likes' adalah target like, bukan kode. 'CODE: V51121' adalah kode versi update, bukan kode redeem.
+
+### Anime Finals · 1 pemain · [deskripsi](https://www.roblox.com/games/131767617769624/)
+Versi 2026-12-17 11:03 UTC · berubah +6/−16 baris
+  + `🎌 Welcome to Anime Re:Finals! 🎌`
+  + `🌍 Discover and explore iconic anime worlds!`
+  + `⚔️ Defeat powerful enemies to conquer Avatars and unlock multiple systems!`
+  + `🏰 Play Dungeons and Raids with your friends for epic rewards!`
+  + `🔥 Train, fight, and climb the leaderboards to become the best in the game!`
+  + `🎮 Available on PC, Mobile, Console, and Tablet`
+  − `Welcome to Anime Finals`
+  − `Choose your character kit, customize your loadout, and battle other players in intense, action-packed matches. Master unique abilities, shar`
+  − `⚔️ Fast-paced anime FPS combat`
+  − `🔥 Powerful weapons & unique character kits`
+  − `🏆 Competitive live matchmaking`
+  − `🎯 Training Grounds`
+  − `🎁 Cases & progression rewards`
+  − `✨ Skins, wraps, charms & finishers`
+  − `🔫 Weapon progression`
+  − `Active Codes`
+  − `🎁 150KGROUP!: 250 gems, 25 lucky spins + cases`
+  − `🎁5MVISITS!: 250 gems, 25 lucky spins + cases`
+Kode: tidak ada
+Catatan AI: Deskripsi promosi tanpa kode.
+
+### Brainrot Tower Defense · 372 pemain · [deskripsi](https://www.roblox.com/games/111199269199811/)
+Versi 2026-12-17 10:19 UTC · berubah +12/−14 baris
+  + `🗣️ Welcome to Brainrot Tower Defense`
+  + `👍 Like the game and join the group`
+  + `How to Play:`
+  + `🦈 Place your Brainrot!`
+  + `💰 Defeat enemies to earn money!`
+  + `🚀 Evolve your Brainrot!`
+  + `🎉 Win the battle!!!! 🎉`
+  + `🤼‍♂Invite your friends to help you defend your base!`
+  + `🚀 RELEASE CODE:  bbtd`
+  + `📝Join the Social Links to see Announcement and Updates`
+  + `🛠️ Weekly Updates`
+  + `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+  − `[Mateoo Pass]!`
+  − `🧬 3 New Units!`
+  − `🧂 Raram + Evolution (Mythic)`
+  − `🍯 Garama + Evolution (Mythic)`
+  − `📷 Shpioniro Golubiro + Evolution (Secret)`
+  − `📅 Updates Saturday @ 1 PM EST`
+  − `👍 HUGE UPDATE AT 40,000 LIKES`
+  − `💎 Premium players get 2x gems in the AFK zone!`
+  − `Welcome To Brainrot Tower Defense!`
+  − `🚀 Summon Italian Brainrot animals to fight enemies!`
+  − `🔥 Beat multiple difficulties for rewards!`
+  − `🤩 Level up and evolve animals to make them stronger!`
+Kode:
+- BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Baris 'RELEASE CODE: bbtd' — kata RELEASE adalah label, kodenya 'bbtd'. Tidak ada hadiah yang disebut.
+
