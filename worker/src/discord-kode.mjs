@@ -144,7 +144,14 @@ const POLA_BERLAKU = [
       const u = m[2].toLowerCase();
       return new Date(t + Number(m[1]) * (u.startsWith("d") ? 864e5 : u.startsWith("m") ? 6e4 : 3600e3)).toISOString();
     },
-    tolak: (teks, m) => /\b(?:weekend|event|sale|boost|double|discount|\d+(?:\.\d+)?x)\b[^\n]{0,40}$/i.test(teks.slice(Math.max(0, m.index - 60), m.index)) },
+    tolak: (teks, m) => {
+      if (!/\b(?:weekend|event|sale|boost|double|discount|\d+(?:\.\d+)?x)\b[^\n]{0,40}$/i.test(teks.slice(Math.max(0, m.index - 60), m.index))) return false;
+      // "(Expires in 7 days)" yang menutup baris berisi KODE BERTANDA + hadiahnya (AoTR:
+      // "`FREECODE6` for 100 Spins + 1 2x Luck Potion [30M] + … (Expires in 7 days)") —
+      // "2x" di situ bagian hadiah, bukan durasi boost.
+      const baris = teks.slice(teks.lastIndexOf("\n", m.index - 1) + 1, m.index);
+      return !(/\(\s*$/.test(baris) && /(?:`|\*\*)[A-Za-z0-9_!.\-]{3,}(?:`|\*\*)/.test(baris));
+    } },
   // Jam dulu (tweet HoYoverse): "Valid until: 23:59, DEC 23 (UTC+8)", "00:00, JAN 7, 2027 (UTC+8)".
   { rx: new RegExp(`${KATA}(\\d{1,2}):(\\d{2}),?\\s*([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(\\d{4}))?${UTC}`, "gi"), bulan: (m) => [m[3], m[4], m[5], m[1], m[2], m[6]] },
 ];
@@ -309,7 +316,9 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         // `KODE` + simbol pemisah apa pun (emoji khusus → ◆) + hadiah.
         const bt = l.replace(/<a?:\w+:\d+>/g, " ◆ ").match(new RegExp(`^[•\\-*·▸►\\s]*\`(${KODE})\`\\s*(?:[^\\p{L}\\p{N}\\s\`(]{1,4}\\s*)?(\\S.*)$`, "u"));
         if (bt && layak(rapikan(bt[1]))) {
-          tambah(bt[1], tanpaFormat(bt[2]).trim());
+          // AoTR "New code" lalu "`LIKES1M500K` for 300 Spins + … (Expires in 10D)": "for" dan
+          // keterangan masa berlaku dalam kurung bukan bagian hadiah.
+          tambah(bt[1], tanpaFormat(bt[2]).trim().replace(/^for\s+/i, "").replace(/\s*\(\s*(?:expires?|valid|available|only)\b[^)]*\)/gi, "").trim());
           dapatDaftar++;
           continue;
         }
@@ -395,7 +404,9 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       //    Waves: "redemption codes for …: [NEWFEDERATION], [CHAPTEROFTHEYEAR],
       //    and [MECHREADY], valid until …"). Bukan tautan markdown [teks](url).
       if (/\bcodes?\b/i.test(l)) {
-        const kurung = [...l.matchAll(new RegExp(`\\[(${KODE})\\](?!\\()`, "g"))].map((x) => x[1]).filter((x) => jelasKode(rapikan(x)));
+        // "[30M]"/"[1H]" (durasi potion AoTR) bukan kode — tanpa layak() baris "Use code
+        // `WEBSITE` for … [30M]" terlewati aturan lain.
+        const kurung = [...l.matchAll(new RegExp(`\\[(${KODE})\\](?!\\()`, "g"))].map((x) => x[1]).filter((x) => jelasKode(rapikan(x)) && layak(rapikan(x)));
         if (kurung.length) { for (const x of kurung) tambah(x); continue; }
       }
       // e) kalimat "Redeem KODE to claim your HADIAH!" / "Use code KODE for HADIAH" /
@@ -430,7 +441,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       }
       if (e && (jelasKode(rapikan(e[1])) || /\d/.test(e[1]) || berkutip || polos)) {
         let hadiah = potongHadiah(e[3].replace(/\s*(?:<@[!&]?\d+>|@everyone|@here)[\s\S]*$/i, "")).replace(/^(?:(?:claim|get|rec(?:ei|ie)ve|unlock|earn)\s+)?(?:your\s+|a\s+|an\s+|the\s+)?(?:gift\s+of\s+)?/i, "").replace(/[!.:\s*_]+$/, "")
-          .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N})]+$/gu, ""); // ikon emoji di tepi ("🔹 S-Chip ×180 🔹")
+          .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N})\]]+$/gu, ""); // ikon emoji di tepi ("🔹 S-Chip ×180 🔹"); "[30M]" utuh (AoTR)
         if (/^(?:claim|get|rec(?:ei|ie)ve|unlock|earn)$/i.test(hadiah) || HADIAH_KOSONG.test(hadiah)) hadiah = "";
         const induk = /^(?:\s{2,}|\s*◦)/.test(baris[i]) && /^\s*[-•*]\s+\S/.test(baris[i - 1] ?? "") ? rapikan(tanpaFormat(baris[i - 1]).trim().replace(/^[-•*]\s+/, "")) : null;
         tambah(e[1], hadiah || daftarHadiah(baris, i) || induk, { angka, pendek: berkutip });
@@ -485,6 +496,14 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         const kutip = [...tanpaFormat(l).matchAll(new RegExp(`["“'‘]([^"”'’\\s]{4,${KODE_MAKS}})["”'’]`, "g"))].map((x) => rapikan(x[1]))
           .filter((x) => new RegExp(`^${KODE}$`).test(x) && (jelasKode(x) || /\bcodes?\b/i.test(l)));
         if (kutip.length) { for (const x of kutip) tambah(x); continue; }
+      }
+      // b2) KODE BERTANDA di awal baris + "for <hadiah>" sesudah kalimat pengantar (AoTR:
+      //     "Here's a free code to make up for it" lalu "`FREECODE4` for 100 Spins + 1 2x
+      //     Luck Potion [30M] + … (Expires in 7 days)"). Hadiah harus berangka/kata hadiah.
+      {
+        const b2 = l.match(new RegExp(`^[•\\-*·▸►\\s]*(?:\`|\\*\\*|__)(${KODE})(?:\`|\\*\\*|__)\\s+for\\s+(.+)$`, "u"));
+        const sisa = b2?.[2].replace(/\s*\(\s*(?:expires?|valid|available|only)\b[^)]*\)/gi, "").trim();
+        if (b2 && layak(rapikan(b2[1])) && (HADIAH.test(sisa) || /\d/.test(sisa))) { tambah(b2[1], potongHadiah(sisa).replace(/[!.:\s*_]+$/, "")); continue; }
       }
       // b) "• KODE - hadiah" / "KODE - hadiah" (daftar kode di pengumuman update).
       const b = l.match(new RegExp(`^[•\\-*·▸►\\s]*[*_\`]*(${KODE})[*_\`]*\\s+[-–—:=]\\s+(.+)$`, "u"));

@@ -333,6 +333,15 @@ export const PENGUMUMAN_MANUAL = [
     url: `https://discord.com/channels/1318390752849432607/1323118922253471864/${id}`,
     teks: "First 5,000 only! The special hidden coupon code is now revealed~!\nThe earlier you redeem the code, the better! Knights who act fast will receive Diamonds!\nFirst 5,000 only! Don't wait, claim your reward before it's gone!", ...e,
   })),
+  // Attack on Titan Revolution (Roblox) — #announcements, terbit sebelum Follow tersambung
+  // (17 Des 2026). Dari 13 pengumuman berkode di screenshot (Mei–Des 2026) hanya kode ini
+  // yang masih berlaku; sisanya sudah di arsip sumber (format-formatnya jadi tes).
+  // Tiap pengumuman menulis masa berlakunya sendiri ("(Expires in 10D)", "(Expires in 7d)",
+  // "(Expires in 3D)") — aturan lama #updates 2023–2024 ("expire after 5 days", "now last
+  // 3 days") sudah tak dipakai.
+  { game: "attack-on-titan-revolution", platform: "roblox", waktu: "2026-12-11T16:03:22Z", server: "Attack on Titan Revolution [AoTR] #announcements",
+    url: "https://discord.com/channels/1035306790222561414/1156739228235993088/1580978311050305567",
+    teks: "New code\n\n`LIKES1M500K` for 300 Spins + 1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H] + 10 Emperor Keys (Expires in 10D)" },
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
