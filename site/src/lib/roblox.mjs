@@ -12,6 +12,7 @@ import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
 import { kodeDiscord, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
+import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -260,7 +261,7 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota });
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota });
     }
   }
   return per;

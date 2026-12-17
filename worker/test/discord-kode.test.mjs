@@ -189,3 +189,28 @@ test("zona '(Thai time)' = UTC+7; kuota Thai 'สิทธิ์' kecil = cepat 
   // 100.000 = tingkat 3 (aktif 7 hari, CEK DULU s.d. hari 21) sejak aturan bertingkat
   assert.equal(cepatHabis("SANTA (first 100,000 players): auto-fishing ticket 12 h"), true);
 });
+
+test("Evade (Roblox): kode huruf kecil/angka sesudah 'code', hadiah dipotong, dua kode, rentang event bukan masa berlaku", () => {
+  const asal = "Evade #announcements";
+  const k = (t) => kodeDariPengumuman(t, { asal, waktu: "2026-10-17T04:20:38Z" }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  assert.deepEqual(k("In the mean time, use the code `HALLOWEEN2026` for 40 tickets ❤️"), [["HALLOWEEN2026", "40 tickets", null]]);
+  assert.deepEqual(k("Use code **ISURVIVEDDATAHAUL** for 60 points for your troubles, very sorry on our end for the rough rollout of the update. Keep reporting bugs, otherwise good luck on the grind"), [["ISURVIVEDDATAHAUL", "60 points", null]]);
+  assert.deepEqual(k("i decided to release 2 codes as an apology so use codes `indebt` and `indebt2` for 30 points and 1000 tokens"), [["indebt", "30 points", null], ["indebt2", "1000 tokens", null]]);
+  assert.deepEqual(k("use codes `aaa111` and `bbb222` for 50 gems each"), [["aaa111", "50 gems", null], ["bbb222", "50 gems", null]]);
+  assert.deepEqual(k("…which is now resolved), use code 901 for even more points as an apology for the wait"), [["901", "even more points", null]]);
+  assert.deepEqual(k("they've been patched, use code 900 for 10 points btw in return for the shutdown (may take a bit before it loads on robloxs end)"), [["900", "10 points", null]]);
+  assert.deepEqual(k("Got some more gameplay content stuff planned. Oh and use the code evadethebirthdayboy for some points"), [["evadethebirthdayboy", "some points", null]]);
+  assert.deepEqual(k("use the code `iloveevadewinterupdate` for 20 points\n\nmake sure to spread the word"), [["iloveevadewinterupdate", "20 points", null]]);
+  assert.deepEqual(k("<:a:1> Use the code `HAPPY4THBIRTHDAYEVADE` for 40 <:points:2> **Points**!"), [["HAPPY4THBIRTHDAYEVADE", "40 Points", null]]);
+  // "1.5x weekend from Oct 23rd to Oct 25th" = jadwal bonus, bukan masa berlaku kode
+  assert.deepEqual(k("🥇 Enjoy the code `iloveevade`, and make sure to show up for the **1.5x weekend from Oct 23rd to Oct 25th!!!**"), [["iloveevade", null, null]]);
+  // bukan kode
+  for (const t of ["^^ Codes have been relocated to the shop", "Keep an eye out as well, since we may be giving out discount codes", "codes should work now, if not try a new server / vip server", "looking at an issue with the code",
+    "use the code below for 50 gems", "Use the code provided for 100 points", "use code 50 for 10% off", "use the code whenever for rewards", "use 900 for 10 points"]) assert.deepEqual(k(t), [], t);
+});
+
+test("hadiahSamar: hadiah tanpa angka yang samar", async () => {
+  const { hadiahSamar } = await import("../src/discord-kode.mjs");
+  assert.ok(hadiahSamar("some points") && hadiahSamar("even more points") && hadiahSamar("some Wisps (Event Currency)"));
+  assert.ok(!hadiahSamar("40 tickets") && !hadiahSamar("Primogems") && !hadiahSamar(null));
+});

@@ -89,3 +89,8 @@ test("hadiah: teks pengganti generik dibuang, rincian asli dipakai kalau ada", (
   );
   assert.equal(campur[0].reward, "Gems x100");
 });
+
+test("combineCodes: hadiah samar Discord ('some points') kalah dari hadiah berangka sumber lain", () => {
+  const out = combineCodes([{ game: "gi", code: "XYZ123", reward: "some points", source: "Discord resmi" }, { game: "gi", code: "XYZ123", reward: "40 Points", source: "Roblox Den" }], []);
+  assert.equal(out.find((c) => c.code === "XYZ123").reward, "40 Points");
+});
