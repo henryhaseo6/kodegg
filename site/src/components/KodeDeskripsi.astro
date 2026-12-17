@@ -33,6 +33,14 @@ const catatan = adaDiscord && adaDesk
   : adaDiscord
     ? id ? "Diumumkan developer di Discord resmi, 30 hari terakhir." : "Announced by the developer on their official Discord, last 30 days."
     : id ? "Ditulis developer di deskripsi resmi game." : "Listed by the developer in the official game description.";
+// Label sumber tanpa tulisan "SUMBER:" (17 Des 2026, biar ringkas): logo Discord
+// / "DESKRIPSI ROBLOX" saja. Kata "Sumber" tetap ada untuk pembaca layar (.kd-sr)
+// dan sebagai tooltip.
+const sumber = adaDiscord && adaDesk
+  ? id ? "Sumber: deskripsi Roblox & Discord resmi" : "Source: Roblox description & official Discord"
+  : adaDiscord
+    ? id ? "Sumber: Discord resmi developer" : "Source: the developer's official Discord"
+    : id ? "Sumber: deskripsi resmi game di Roblox" : "Source: the official game description on Roblox";
 const cobaDulu = hanyaDeskripsi ? (id ? " Yang belum dicatat sumber lain, coba dulu di game." : " Not listed by other sources yet? Try it in-game first.") : "";
 // Logo Discord (tanda "Clyde", Simple Icons, CC0) dalam warna Blurple resminya —
 // gambar merek, bukan emoji (aturan proyek: tanpa emoji sebagai ikon).
@@ -46,8 +54,8 @@ const DISCORD_PATH = "M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.074
         <h3 id="gp-desk">
           {judul}{" "}<span class="gp-n">({kode.length})</span>
         </h3>
-        <span class="kd-tag">
-          {id ? "SUMBER:" : "SOURCE:"}
+        <span class="kd-tag" title={sumber}>
+          <span class="kd-sr">{id ? "Sumber:" : "Source:"}</span>
           {adaDesk && <span>{id ? "DESKRIPSI ROBLOX" : "ROBLOX DESCRIPTION"}</span>}
           {adaDesk && adaDiscord && <span>&amp;</span>}
           {adaDiscord && (
@@ -111,6 +119,17 @@ const DISCORD_PATH = "M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.074
   .kd-discord {
     display: block;
     flex: none;
+  }
+  .kd-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
   }
   .kd-note {
     margin: 8px 0 6px;
