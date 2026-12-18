@@ -15,8 +15,8 @@ export default {
     { kode: "SlAYERUPDATESOON", id: "huruf keduanya L kecil, bukan i besar", en: "the second letter is a lowercase L, not a capital i" },
   ],
   ditolak: {
-    id: "Kalau kode yang baru ikut ditolak, cek tiga hal ini dulu: ejaannya persis sama, levelmu cukup, dan kamu sudah bergabung dengan grup 32x di Roblox. Syarat grup itu dicatat Roblox Den.",
-    en: "If a recent code is rejected too, check three things first: the spelling matches exactly, your level is high enough, and you have joined the 32x group on Roblox. Roblox Den lists that group requirement.",
+    id: "Kalau kode yang baru ikut ditolak, cek tiga hal ini dulu: ejaannya persis sama, levelmu cukup, dan kamu sudah bergabung dengan grup 32x di Roblox, karena kodenya bisa mensyaratkan itu.",
+    en: "If a recent code is rejected too, check three things first: the spelling matches exactly, your level is high enough, and you have joined the 32x group on Roblox, since codes may require it.",
   },
   update: [
     { waktu: "2026-12-18T13:27:08Z", url: kanal("1583475708087509195"), kode: ["MAJORBUGFIXESCHRISTMAS"],
