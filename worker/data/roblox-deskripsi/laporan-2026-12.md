@@ -1356,3 +1356,15 @@ Kode:
 - BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kode bbtd diambil dari baris 'RELEASE CODE:' tanpa hadiah yang disebut.
 
+## 2026-12-18 10:11 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Ultra Toilet Fight 2 · 151 pemain · [deskripsi](https://www.roblox.com/games/138306279876500/)
+Versi 2026-12-18 10:08 UTC · berubah +0/−2 baris
+  − `Tags (ignore):`
+  − `utf2, utf 2, ultra toilet fight, toilet, brainrot, Ultra, Fight, Toilet, Skibi, Defense, Tower, Wave,`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diketik; '2x Data Chips EVERY WEEKEND' adalah event dan bukan kode.
+
+**Tanpa kode & tanpa catatan (2):** Restaurant Tycoon 3 (berubah +1/−0 baris) · Underground War (berubah +1/−1 baris)
+
