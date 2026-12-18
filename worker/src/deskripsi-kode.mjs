@@ -235,6 +235,7 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
     };
     const kode = saring(m.kode, "kode");
     const ragu = saring(m.ragu, "ragu").filter((k) => !kode.includes(k));
+    const catatan = typeof m.catatan === "string" ? m.catatan.trim().slice(0, 400) : "";
     const lama = hasil[g]?.kode;
     // TEMUAN = kode yang belum ada di baca sebelumnya untuk game ini → bahan
     // laporan "kode baru" tiap putaran jadwal.
@@ -254,7 +255,8 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
         ...sejakKode({ kode: k, lama, probeGame: probe?.[g], probeMulai: probe?._mulai, versiSejak: v.sejak }),
         ...(hadiahDari.has(k) ? { hadiah: hadiahDari.get(k) } : {}),
       })),
-      ...(ragu.length ? { ragu } : {}),
+      // Alasan AI ikut disimpan hanya bila ada yang ragu: isi email "cek manual" (alarm-deskripsi.mjs).
+      ...(ragu.length ? { ragu, ...(catatan ? { catatan } : {}) } : {}),
       ...(hapus.size ? { hapus: [...hapus.values()] } : {}),
       dicek: now,
       oleh,
@@ -264,7 +266,7 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
       sidik: v.sidik,
       kode: hasil[g].kode.map((x) => ({ kode: x.kode, ...(x.hadiah ? { hadiah: x.hadiah } : {}) })),
       ragu,
-      catatan: typeof m.catatan === "string" ? m.catatan.trim().slice(0, 400) : "",
+      catatan,
     });
     diterima += kode.length;
     game++;
