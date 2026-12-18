@@ -58,3 +58,22 @@ test("tanggalBerakhir: format lengkap, tanpa tahun, hari-bulan, zona, dan teks k
   assert.equal(tanggalBerakhir("&nbsp;", NOW), null);
   assert.equal(tanggalBerakhir("Permanent", NOW), null);
 });
+
+test("tanggalBerakhir: angka tahun/bulan/tanggal dan tanggal Thai (memuplay, 18 Des 2026)", () => {
+  const now = Date.parse("2026-12-18T05:00:00Z");
+  const t = (x) => tanggalBerakhir(x, now);
+  // AFK Arena & Epic Seven
+  assert.equal(t("2027/1/13 23:59:59"), "2027-01-13T23:59:00.000Z");
+  assert.equal(t("2026/12/31 14:59 UTC"), "2026-12-31T14:59:00.000Z");
+  assert.equal(t("2027-01-13 23:59 (UTC+8)"), "2027-01-13T15:59:00.000Z");
+  assert.equal(t("2026/11/1 05:00 - 2026/11/30 23:59"), "2026-11-30T23:59:00.000Z"); // rentang → akhirnya
+  assert.equal(t("2026/13/40"), null);
+  // Star Sailors (jam Thailand = UTC+7)
+  assert.equal(t("31 ธันวาคม 2026 เวลา 21:59 น. (เวลาไทย)"), "2026-12-31T14:59:00.000Z");
+  assert.equal(t("ตั้งแต่วันที่ 11 – 30 พฤศจิกายน 2026 เวลา 21:59 น. (เวลาไทย)"), "2026-11-30T14:59:00.000Z");
+  assert.equal(t("หมดอายุ 30 พฤศจิกายน 2026 เวลา 21:59 น."), "2026-11-30T14:59:00.000Z");
+  assert.equal(t("31 ธันวาคม 2569 เวลา 21:59 น."), "2026-12-31T14:59:00.000Z"); // tahun Buddha
+  // Format lama tak berubah
+  assert.equal(t("Today until January 1, 2027 (Server Time)"), "2027-01-01T23:59:00.000Z");
+  assert.equal(t("Until 30 Nov, 23:59 (UTC+9)"), "2026-11-30T14:59:00.000Z");
+});
