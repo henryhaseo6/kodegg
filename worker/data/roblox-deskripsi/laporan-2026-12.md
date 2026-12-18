@@ -1378,3 +1378,16 @@ Versi 2026-12-18 12:04 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut 'NEW OP CODES at 100K LIKES', yang merupakan target like, bukan kode. Tidak ada kode yang ditulis, jadi tidak ada yang diambil.
 
+## 2026-12-18 13:49 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Ragdoll Restaurant · 8653 pemain · [deskripsi](https://www.roblox.com/games/124397259633893/)
+Versi 2026-12-18 13:44 UTC · berubah +2/−3 baris
+  + `🧍 RAGDOLLS: Zombie customers stagger, slip on spills, tumble over tables and get back up to fight you.`
+  + `✋ GRAB ANYTHING: drag ragdolls by the arm, throw trays and kick chairs.`
+  − `🧍 RAGDOLLS: customers stagger, slip on spills, tumble over tables and get back up to fight you.`
+  − `✋ GRAB ANYTHING: drag people by the arm, throw trays and kick chairs.`
+  − `📱 GO LIVE: film the chaos on your phone.`
+Kode:
+- **VEHICLES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
