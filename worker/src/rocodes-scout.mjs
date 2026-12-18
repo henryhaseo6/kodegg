@@ -30,6 +30,7 @@
 // penilaian dimemo (data/rocodes-scout.json), dan jeda penilaian ulang
 // bertingkat menurut kedekatan ke ambang.
 import { fetchRoCodes } from "./sources/rocodes.mjs";
+import { fetchPlayers, pemainPasti } from "./pemain-roblox.mjs";
 
 const AMBANG = Number(process.env.RO_SCOUT_MIN_PLAYERS || 2000);
 const MAX_EVAL = Number(process.env.RO_SCOUT_MAX || 15); // evaluasi per run
@@ -51,21 +52,11 @@ const SEGAR_MS = Number(process.env.RO_SCOUT_SEGAR_HARI || 30) * 24 * 3600 * 100
 // ketat, yang kecil cukup sesekali.
 const jedaUlang = (players) => {
   const H = 24 * 3600 * 1000;
+  if (players == null) return H; // tak diketahui (lihat den-scout) → besok dicoba lagi
   if (players >= AMBANG * 0.6) return 2 * H;
   if (players >= AMBANG * 0.25) return 7 * H;
   return 30 * H;
 };
-
-async function pemainDari(universeIds) {
-  const out = {};
-  for (let i = 0; i < universeIds.length; i += 50) {
-    try {
-      const r = await fetch(`https://games.roblox.com/v1/games?universeIds=${universeIds.slice(i, i + 50).join(",")}`, { signal: AbortSignal.timeout(12000) });
-      if (r.ok) for (const g of (await r.json()).data ?? []) out[g.id] = { playing: g.playing ?? 0, name: g.name || null };
-    } catch { /* biarkan */ }
-  }
-  return out;
-}
 
 /**
  * @param {Map<string, number>} roIndex     slug → lastmod(ms) dari sitemap RoCodes
@@ -79,7 +70,7 @@ export async function scoutRoCodes(roIndex, sudahDipantau, uidDipantau, memo = {
   const now = Date.now();
   const kandidat = [...roIndex]
     .filter(([slug, lm]) => lm > 0 && now - lm <= SEGAR_MS && !sudahDipantau.has(slug))
-    .filter(([slug]) => { const m = memo[slug]; return !m || now - m.at > jedaUlang(m.players ?? 0); })
+    .filter(([slug]) => { const m = memo[slug]; return !m || now - m.at > jedaUlang(m.players); })
     .sort((a, b) => b[1] - a[1]) // paling baru diperbarui dinilai duluan
     .slice(0, MAX_EVAL)
     .map(([slug]) => slug);
@@ -90,21 +81,21 @@ export async function scoutRoCodes(roIndex, sudahDipantau, uidDipantau, memo = {
     try {
       const r = await fetchRoCodes(slug);
       const uid = Number(r.meta?.universeId) || null;
-      nilai.push({ slug, universeId: uid, kode: (r.active ?? []).length, nama: r.meta?.name ?? null });
-    } catch {
+      nilai.push({ slug, universeId: uid, pasti: true, kode: (r.active ?? []).length, nama: r.meta?.name ?? null });
+    } catch (e) {
       // 404/410 itu hasil yang SAH, bukan galat: slug memang tak ada lagi.
-      // Tetap dimemo supaya tak ditembak ulang tiap jam.
-      nilai.push({ slug, universeId: null, kode: 0, nama: null });
+      // Tetap dimemo supaya tak ditembak ulang tiap jam. Galat lain = tak diketahui.
+      nilai.push({ slug, universeId: null, pasti: /HTTP 4(04|10)|0 kode terparse/.test(e.message), kode: 0, nama: null });
     }
   }
-  const pemain = await pemainDari(nilai.map((n) => n.universeId).filter(Boolean));
+  const jawab = await fetchPlayers(nilai.map((n) => n.universeId).filter(Boolean), { coba: 2 });
 
   const memoBaru = { ...memo };
   const tambah = [];
   const pindah = [];
   for (const n of nilai) {
-    const p = n.universeId ? pemain[n.universeId] : null;
-    const jml = p?.playing ?? 0;
+    const p = n.universeId ? jawab.hasil[n.universeId] : null;
+    const jml = n.universeId ? pemainPasti(n.universeId, jawab) : n.pasti ? 0 : null;
     memoBaru[n.slug] = { at: now, players: jml };
     if (!n.universeId) continue;
 

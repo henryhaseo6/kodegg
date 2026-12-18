@@ -20,6 +20,7 @@
 // di-resolve (kemungkinan delisted), hanya 7 yang >=2.000. Jadi ambang ini
 // memang menyaring hampir semuanya — itu tujuannya.
 import { fetchRobloxDen } from "./sources/robloxden.mjs";
+import { fetchPlayers, cariUniverse, pemainPasti } from "./pemain-roblox.mjs";
 
 const AMBANG = Number(process.env.DEN_SCOUT_MIN_PLAYERS || 2000);
 const MAX_EVAL = Number(process.env.DEN_SCOUT_MAX || 15); // evaluasi per run
@@ -29,30 +30,15 @@ const SEGAR_MS = 36 * 3600 * 1000; // lastmod dianggap "baru diperbarui"
 // NAIK justru yang paling berharga, dan game 1.800 pemain hari ini bisa tembus
 // 5.000 besok — kalau baru dinilai ulang sebulan lagi, kita telat persis di kasus
 // yang kita incar. Sebaliknya game 50 pemain tak perlu dicek tiap hari.
-const jedaUlang = (players) => {
+// null = pemainnya TAK DIKETAHUI (Roblox menolak atau halamannya gagal terbaca): besok
+// dicoba lagi. Sampai 18 Des 2026 kegagalan itu tercatat 0 dan ditunda 30 hari.
+export const jedaUlang = (players) => {
   const H = 24 * 3600 * 1000;
+  if (players == null) return H;
   if (players >= AMBANG * 0.6) return 2 * H;  // nyaris lolos → pantau ketat
   if (players >= AMBANG * 0.25) return 7 * H; // berpotensi → mingguan
   return 30 * H;                              // kecil → bulanan
 };
-
-async function resolveUniverse(placeId) {
-  try {
-    const r = await fetch(`https://apis.roblox.com/universes/v1/places/${placeId}/universe`, { signal: AbortSignal.timeout(10000) });
-    return r.ok ? (await r.json())?.universeId ?? null : null;
-  } catch { return null; }
-}
-
-async function pemainDari(universeIds) {
-  const out = {};
-  for (let i = 0; i < universeIds.length; i += 50) {
-    try {
-      const r = await fetch(`https://games.roblox.com/v1/games?universeIds=${universeIds.slice(i, i + 50).join(",")}`, { signal: AbortSignal.timeout(12000) });
-      if (r.ok) for (const g of (await r.json()).data ?? []) out[g.id] = { playing: g.playing ?? 0, name: g.name || null };
-    } catch { /* biarkan */ }
-  }
-  return out;
-}
 
 /**
  * @param {Map<string, number>} denIndex  slug → lastmod(ms) dari sitemap Den
@@ -64,7 +50,7 @@ export async function scoutDen(denIndex, sudahDipantau, memo = {}) {
   const now = Date.now();
   const kandidat = [...denIndex]
     .filter(([slug, lm]) => lm > 0 && now - lm <= SEGAR_MS && !sudahDipantau.has(slug))
-    .filter(([slug]) => { const m = memo[slug]; return !m || now - m.at > jedaUlang(m.players ?? 0); })
+    .filter(([slug]) => { const m = memo[slug]; return !m || now - m.at > jedaUlang(m.players); })
     .sort((a, b) => b[1] - a[1]) // yang paling baru diperbarui dinilai duluan
     .slice(0, MAX_EVAL)
     .map(([slug]) => slug);
@@ -75,19 +61,19 @@ export async function scoutDen(denIndex, sudahDipantau, memo = {}) {
     try {
       const r = await fetchRobloxDen(slug);
       const placeId = r.meta?.placeId ?? null;
-      const universeId = placeId ? await resolveUniverse(placeId) : null;
-      nilai.push({ slug, universeId, kode: (r.active ?? []).length, nama: r.meta?.name ?? null });
-    } catch {
-      nilai.push({ slug, universeId: null, kode: 0, nama: null });
+      const u = placeId ? await cariUniverse(placeId) : { uid: null, pasti: true };
+      nilai.push({ slug, universeId: u.uid, pasti: u.pasti, kode: (r.active ?? []).length, nama: r.meta?.name ?? null });
+    } catch (e) {
+      nilai.push({ slug, universeId: null, pasti: /HTTP 4(04|10)/.test(e.message), kode: 0, nama: null });
     }
   }
-  const pemain = await pemainDari(nilai.map((n) => n.universeId).filter(Boolean));
+  const jawab = await fetchPlayers(nilai.map((n) => n.universeId).filter(Boolean), { coba: 2 });
 
   const memoBaru = { ...memo };
   const tambah = [];
   for (const n of nilai) {
-    const p = n.universeId ? pemain[n.universeId] : null;
-    const jml = p?.playing ?? 0;
+    const p = n.universeId ? jawab.hasil[n.universeId] : null;
+    const jml = n.universeId ? pemainPasti(n.universeId, jawab) : n.pasti ? 0 : null;
     memoBaru[n.slug] = { at: now, players: jml };
     // Butuh universeId: tanpa itu game tak bisa dipastikan identitasnya (dan
     // pipeline memakainya untuk dedup slug ganda).

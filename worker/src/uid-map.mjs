@@ -97,7 +97,10 @@ export async function sapuIdentitas({ idx, memo = {}, baca, jatah, label, jeda =
   let ok = 0, gagal = 0;
   for (const slug of antre) {
     try {
-      const { uid, place, kode, nama } = await baca(slug);
+      const { uid: uidBaca, place, kode, nama } = await baca(slug);
+      // universeId Den ditanyakan terpisah (src/panen.mjs): selama placeId-nya sama, tetap dipakai.
+      const lama = memoBaru[slug];
+      const uid = uidBaca || (place && lama?.place === place ? lama.uid : null);
       // Halaman terbaca tapi tanpa identitas tetap DICATAT (uid null). Kalau
       // tidak, slug semacam itu akan mengantre lagi tiap run selamanya dan
       // menyumbat jatah sapuan — biaya tetap, hasil selalu nihil.
