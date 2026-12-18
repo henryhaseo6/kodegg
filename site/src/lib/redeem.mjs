@@ -812,6 +812,32 @@ export const REDEEM = {
       ],
     },
   },
+
+  // Langkah resmi dari pengumuman developer di Discord (8 & 15 Sep 2022, "How to redeem your codes");
+  // "case sensitive" ditulis di hampir semua pengumuman kodenya.
+  tlon: {
+    web: null,
+    account: null,
+    req: null,
+    note: {
+      id: "Huruf besar dan kecilnya berpengaruh. Salin kodenya persis seperti tertulis.",
+      en: "Codes are case sensitive. Copy them exactly as written.",
+    },
+    ingame: {
+      id: [
+        "Ketuk tombol Menu di pojok kanan atas layar utama",
+        "Pilih Setting di bagian bawah",
+        "Ketuk Redeem Code di bawah avatar",
+        "Masukkan kode, lalu ketuk Confirm",
+      ],
+      en: [
+        "Tap the Menu button in the top right corner of the main screen",
+        "Choose Setting at the bottom",
+        "Tap Redeem Code under your avatar",
+        "Enter the code, then tap Confirm",
+      ],
+    },
+  },
 };
 
 // Langkah umum untuk game yang belum terdaftar (worker auto-generate game baru).

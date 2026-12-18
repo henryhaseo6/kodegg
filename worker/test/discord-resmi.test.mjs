@@ -189,3 +189,20 @@ test("masihAktif: kode yang masih tercantum di daftar aktif resmi ditandai selam
   assert.equal(ambil("2026-12-19T00:00:00Z").aktif.get("rds")[0].masihAktif, true);
   assert.equal(ambil("2027-01-03T00:00:00Z").lama.get("rds")[0].masihAktif, undefined);
 });
+
+test("The Legend of Neverland: 106 kode dari riwayat Discord, hanya GOBBLE26 yang masih berlaku, tanggal mati & isi hadiah resminya ikut", async () => {
+  const { pesanManual } = await import("../src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../src/sources/discord-resmi.mjs");
+  const manual = pesanManual();
+  const kode = manual.filter((p) => p.game === "tlon").flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(kode.length, 106);
+  assert.equal(new Set(kode.map((k) => k.toLowerCase())).size, 106, "tak ada kode dobel");
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "mobile", manual, now: Date.parse("2026-12-18T20:00:00Z") });
+  assert.deepEqual(aktif.get("tlon").map((k) => k.code), ["GOBBLE26"]);
+  const m = new Map(mati.filter((k) => k.game === "tlon").map((k) => [k.code, k]));
+  assert.equal(m.get("BlackCat").endsAt.slice(0, 10), "2022-12-31");
+  assert.equal(m.get("BlackCat").reward, "Mount Trial Ticket ×3 · Halloween Street Lamp ×2");
+  assert.equal(m.get("Bloom3rd").endsAt.slice(0, 10), "2025-09-30", "dulu tanpa tanggal");
+  assert.equal(m.get("SUNNCARN").reward, null, "\"to celebrate with us\" bukan hadiah");
+  assert.equal(m.get("RiderVel").endsAt, null);
+});
