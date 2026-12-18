@@ -31,6 +31,8 @@
 //             berangka dibaca otomatis (tingkatKuota, discord-kode.mjs)
 //   cek       (opsional, per kode) kemungkinan besar sudah habis menurut sumber resmi lain →
 //             CEK DULU, tetap tampil sampai masa berlakunya lewat
+//   batas     (opsional, per kode) kuota kode itu: jumlahnya, true = "terbatas" tanpa angka,
+//             null = tanpa batas walau kode lain di pengumuman yang sama berkuota
 //   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
 //             5,000 only" berbulan-bulan lalu) → langsung ke arsip
 import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota, infoKuota } from "./discord-kode.mjs";
@@ -108,7 +110,7 @@ export const PENGUMUMAN_MANUAL = [
   // THX60K cuma disebut namanya di channel berita 12 Des; hadiah & masa berlakunya dari wiki itu
   // ("Terbatas", "Berakhir dalam 1 hr" bersama THX20M).
   { game: "native-southerner", platform: "roblox", waktu: "2026-12-12T13:10:00Z", server: "คนใต้เนทีฟ #📣ประกาศ-news-berita", url: null, dariTeks: true, berlaku: "2026-12-20T13:35:00Z",
-    teks: "โค้ด THX60K ก็ไม่ได้บิดนะ", kode: [{ code: "THX60K", reward: "฿60 + special reward" }] },
+    teks: "โค้ด THX60K ก็ไม่ได้บิดนะ", kode: [{ code: "THX60K", reward: "฿60 + special reward", batas: true }] },
   { game: "native-southerner", platform: "roblox", waktu: "2026-12-03T22:28:00Z", server: "คนใต้เนทีฟ #📣ประกาศ-news-berita", url: null, dariTeks: true, berlaku: "2026-12-17T22:00:00Z",
     teks: "โค้ด: SORRY แทนคำขอโทษ\nได้รับ\nตั๋วกระสุนฟรี 3 ใบ\nบัตรประกันตัว 10 ใบ\nมี 10,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. ตี 5",
     kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
@@ -122,7 +124,7 @@ export const PENGUMUMAN_MANUAL = [
       kode: [{ code: "THX30M", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-12T20:56:04Z", id: "1581414357496111357", dariTeks: true,
       teks: "EN Christmas is here + thank you for 20 million visits! Two codes, use both, once each per player, until 20 Dec 20:35 (Thai time). SANTA (first 100,000 players): auto-fishing ticket 12 h. THX20M (no limit): auto-fishing ticket 10 h. Both also give 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
-      kode: [{ code: "SANTA", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon", cek: true }, { code: "THX20M", reward: "auto-fishing ticket 10 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
+      kode: [{ code: "SANTA", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon", cek: true }, { code: "THX20M", reward: "auto-fishing ticket 10 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon", batas: null }] },
     { waktu: "2026-12-11T13:48:16Z", id: "1580944312936697938", dariTeks: true,
       teks: "EN Thank you for 70K! Code THX70K, one use per player, until 20 Dec 20:35 (Thai time): auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
       kode: [{ code: "THX70K", reward: "auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon", cek: true }] },
@@ -468,7 +470,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
     if (p.kode) {
       const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu, p.server, p.kode.map((k) => k.code));
-      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
+      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.batas !== undefined ? { batas: k.batas } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
     }
     return {
       id: `manual-${i}`,

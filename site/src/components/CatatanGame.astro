@@ -3,10 +3,12 @@
 // riwayat update dari pengumuman resmi. Teksnya di src/catatan/<game>.mjs; jumlah & daftar
 // kodenya dihitung dari kartu halaman ini, jadi ikut berubah saat datanya berubah.
 import { urutanKode } from "../lib/catatan.mjs";
+import { t } from "../lib/i18n.mjs";
 
 interface Props { lang: "id" | "en"; nama: string; catatan: any; kode: any[] }
 const { lang, nama, catatan: c, kode } = Astro.props;
 const id = lang === "id";
+const tr = t(lang);
 const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
 const { baru, wajar, ragu, level } = urutanKode(kode);
 const ada = new Set(kode.map((x) => x.code));
@@ -15,6 +17,9 @@ const ejaan = c.ejaan.filter((x) => ada.has(x.kode));
 const mendatang = [c.mendatang ?? []].flat().filter((m) => Date.parse(m.sampai) > Date.now()).map((m) => m[lang]);
 const UPDATE_TAMPIL = 5; // sisanya dilipat, isinya tetap ada di halaman
 const kelompokUpdate = [c.update.slice(0, UPDATE_TAMPIL), c.update.slice(UPDATE_TAMPIL)];
+
+// Label yang memang terpasang di kartunya: CEK DULU dan/atau MUNGKIN HABIS.
+const labelRagu = [ragu.some((x) => !x.cekKuota) && tr("card.check"), ragu.some((x) => x.cekKuota) && tr("card.used")].filter(Boolean).join(id ? " atau " : " or ");
 
 const langkah = [
   baru.length && {
@@ -27,8 +32,10 @@ const langkah = [
     p: id ? "Masih dicatat aktif, dan tidak ada sumber yang membantahnya." : "Still listed as active, and no source disputes them.",
   },
   ragu.length && {
-    h: id ? `${ragu.length} kode bertanda CEK DULU` : `${ragu.length} code${ragu.length === 1 ? "" : "s"} marked CHECK`,
-    p: id ? "Sumbernya berbeda pendapat, belum mengonfirmasi ulang, atau kuotanya mungkin sudah habis. Coba paling akhir." : "Sources disagree, have not reconfirmed them, or the limit may have been reached. Try these last.",
+    h: id ? `${ragu.length} kode bertanda ${labelRagu}` : `${ragu.length} code${ragu.length === 1 ? "" : "s"} marked ${labelRagu}`,
+    p: ragu.every((x) => x.cekKuota)
+      ? id ? "Kuotanya kemungkinan sudah habis walaupun tanggalnya belum lewat. Coba paling akhir." : "Their limit has most likely been reached, even though the date has not passed. Try these last."
+      : id ? "Sumbernya berbeda pendapat, belum mengonfirmasi ulang, atau kuotanya mungkin sudah habis. Coba paling akhir." : "Sources disagree, have not reconfirmed them, or the limit may have been reached. Try these last.",
   },
 ].filter(Boolean);
 ---

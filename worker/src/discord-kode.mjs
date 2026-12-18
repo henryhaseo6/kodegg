@@ -1120,7 +1120,10 @@ function bacaKuota(teks, asal = "") {
       if (!m) continue;
       const n = Math.round(Number(String(m[1]).replace(/[, ](?=\d{3})|\.(?=\d{3}(?:\D|$))/g, "")) * (/k/i.test(m[2] ?? "") ? 1e3 : /m/i.test(m[2] ?? "") ? 1e6 : 1));
       // "1 use per account" = batas per akun, bukan kuota; kuota nyata puluhan ke atas.
-      if (!(n >= 20) || (BUKAN_KUOTA.test(kal) && !soalKode) || /\b(?:per|each)\s+(?:account|player|user|uid|person)\b/i.test(kal)) continue;
+      // "50 uses per player" juga bukan — tapi hanya bila menempel di angkanya: "first 50,000 players
+      // only, one use per player" (Native Southerner HIWCODE) tetap kuota 50.000.
+      const sesudahAngka = kal.slice(m.index + m[0].length);
+      if (!(n >= 20) || (BUKAN_KUOTA.test(kal) && !soalKode) || /^\W*(?:\w+\W+){0,2}?(?:per|each)\s+(?:account|player|user|uid|person)\b/i.test(sesudahAngka)) continue;
       if (soalKode || adaKode || kal.trim().length < 60) return { jumlah: n };
     }
     if (KUOTA_TANPA_ANGKA.test(kal) && (soalKode || !BUKAN_KUOTA.test(kal))) tanpaAngka = true;
