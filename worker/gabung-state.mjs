@@ -19,6 +19,7 @@
 //   posted          → gabungan; penanda "sudah divideokan" tak pernah boleh
 //                     hilang, karena hilangnya berarti video dibuat ulang
 //   log             → gabungan, dedup videoId, urut terbaru, dipotong 300
+//   discord-feed    → hasil baca gambar dari remote ditempelkan per pesan
 //   video-harian    → gabungan per jenis+tanggal; entri yang sudah ada menang
 //                     (yang lebih dulu tercatat adalah yang benar-benar terbit)
 //
@@ -28,6 +29,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { tempelOcr } from "./src/gabung-ocr.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ref = process.argv[2] || "origin/main";
@@ -153,6 +155,17 @@ let berubah = [];
       berubah.push(`pending-thumbs: ${a.length} lokal + ${b.length} remote → ${gab.length}`);
     }
   }
+}
+
+// ── discord-feed.json ───────────────────────────────────────────────────────
+// Hasil baca gambar yang di-push workflow baca-gambar SELAMA run ini berjalan ikut dipertahankan.
+// Berkas lokal yang rusak oleh penggabungan teks git → versi remote (utuh).
+{
+  const rel = "worker/data/discord-feed.json";
+  const abs = path.join(DIR, "data", "discord-feed.json");
+  const a = bacaLokal(abs), b = bacaRemote(rel);
+  const { feed, jumlah } = a ? tempelOcr(a, b) : { feed: b, jumlah: b ? 1 : 0 };
+  if (jumlah) { fs.writeFileSync(abs, JSON.stringify(feed, null, 1) + "\n"); berubah.push(a ? `discord-feed: hasil baca gambar ${jumlah} pengumuman dari remote` : "discord-feed: berkas lokal rusak → versi remote"); }
 }
 
 if (berubah.length) { console.log("  gabung state:"); for (const b of berubah) console.log(`    ${b}`); }

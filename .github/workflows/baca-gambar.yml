@@ -1,0 +1,76 @@
+# KODE DARI GAMBAR PENGUMUMAN DISCORD (Des 2026). Sebagian developer menaruh kode hanya di
+# banner (AFK Arena #gift-code: "CLASSIC: A7F3HZIR3Q · COMPANIONS: A7NP3SGEAV"). OCR Apple
+# Vision hanya ada di macOS — runner macOS gratis untuk repo publik.
+#
+# Dipicu update-codes.yml HANYA bila ada pengumuman semacam itu. Hasilnya ditulis ke
+# discord-feed.json ([skip ci]); bila ada kode yang belum aktif di data, update-codes
+# dijalankan lagi supaya situs ter-deploy sebagai KODE BARU. Aturan penerimaan kode:
+# worker/src/discord-ocr.mjs.
+#
+# Terukur 17-18 Des 2026: membacanya 35-128 detik, tapi mesinnya kadang baru tersedia lama
+# sesudah diminta. Karena itu terpisah dari update-codes: menunggu di sini tak menahan apa pun.
+name: baca-gambar
+
+on:
+  workflow_dispatch:
+
+# Satu sekaligus; permintaan berikutnya menunggu (paling banyak satu yang mengantre).
+concurrency:
+  group: baca-gambar
+  cancel-in-progress: false
+
+permissions:
+  contents: write # commit discord-feed.json
+  actions: write # gh workflow run update-codes.yml
+  issues: write # alarm cek-kode (bacaan OCR ragu)
+
+jobs:
+  baca:
+    runs-on: macos-latest
+    timeout-minutes: 50 # termasuk waktu menunggu mesin; gagal → run jam berikutnya memicu lagi
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main # versi terbaru, bukan saat workflow ini diminta
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Baca kode dari gambar pengumuman
+        id: baca
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: node worker/baca-gambar-discord.mjs
+
+      # main bisa sudah maju selama gambar dibaca (run bot lengkap menulis berkas yang sama),
+      # jadi yang ditempelkan ke versi TERBARU hanya hasil OCR-nya (src/gabung-ocr.mjs).
+      - name: Commit hasil OCR
+        run: |
+          if git diff --quiet -- worker/data/discord-feed.json; then
+            echo "Tak ada perubahan."
+            exit 0
+          fi
+          git config user.name "kodegg-bot"
+          git config user.email "bot@kodegg.com"
+          cp worker/data/discord-feed.json "$RUNNER_TEMP/feed-ocr.json"
+          for i in 1 2 3 4 5; do
+            git fetch --quiet origin main && git reset --quiet --hard origin/main
+            node worker/baca-gambar-discord.mjs --tempel "$RUNNER_TEMP/feed-ocr.json"
+            if git diff --quiet -- worker/data/discord-feed.json; then echo "Hasilnya sudah ada di main."; exit 0; fi
+            git add worker/data/discord-feed.json
+            git commit --quiet -m "data(discord): kode dari gambar pengumuman [skip ci]"
+            if git push; then echo "push berhasil (percobaan $i)"; exit 0; fi
+          done
+          echo "::error::gagal push hasil OCR"; exit 1
+
+      - name: Alarm kode Discord perlu dicek manual (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-kode-discord.mjs || true
+
+      - name: Jalankan ulang update-codes (kode baru dari gambar)
+        if: steps.baca.outputs.baru == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-codes.yml --ref main

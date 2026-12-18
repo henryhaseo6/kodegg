@@ -14,6 +14,8 @@
 //
 //   node worker/baca-gambar-discord.mjs              → proses yang menunggu (butuh DISCORD_BOT_TOKEN)
 //   node worker/baca-gambar-discord.mjs --cek        → output GitHub ada=1 bila ada yang menunggu
+//   node worker/baca-gambar-discord.mjs --tempel <berkas>  → tempelkan hasil OCR di berkas itu
+//                                                      ke feed sekarang (main bisa sudah maju)
 //   node worker/baca-gambar-discord.mjs --uji        → swa-uji OCR (gambar sintetis)
 //   node worker/baca-gambar-discord.mjs --file a.png [b.jpg …] --game afka   → coba lokal
 //
@@ -34,6 +36,7 @@ import { modeDisebut, modeKanal, modeLabel } from "./src/discord-mode.mjs";
 import { bentukKode, kodeDariGambar, hadiahDariGambar, infoGambar, kodeDiGambar, VERSI_OCR } from "./src/discord-ocr.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { kodeKita } from "./baca-discord.mjs";
+import { tempelOcr } from "./src/gabung-ocr.mjs";
 
 const jalankan = promisify(execFile);
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -200,6 +203,12 @@ async function main() {
     const n = menunggu(feed.pesan).length;
     if (n) console.log(`${n} pengumuman Discord menunggu dibaca dari gambar`);
     await output("ada", n ? 1 : 0);
+    return;
+  }
+  if (arg[0] === "--tempel") {
+    const { feed, jumlah } = tempelOcr(await baca(FEED, { pesan: [] }), await baca(arg[1], { pesan: [] }));
+    if (jumlah) await writeFile(FEED, JSON.stringify(feed, null, 1) + "\n");
+    console.log(`hasil baca gambar ditempelkan ke ${jumlah} pengumuman`);
     return;
   }
   const dir = await mkdtemp(join(tmpdir(), "kodegg-ocr-"));
