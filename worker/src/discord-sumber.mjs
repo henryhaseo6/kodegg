@@ -81,7 +81,7 @@ export const SERVER_RESMI = [
   { guildId: "1572330333364420729", game: "100-miles-down-the-river", platform: "roblox", server: "100 Miles Down The River", invite: "https://discord.gg/mNshxsnnWh" },
   { guildId: "676851335492272131", game: "survive-the-killer", platform: "roblox", server: "Survive the Killer", invite: "https://discord.gg/aWcbHYJCxz" },
   { guildId: "1517970304780206212", game: "anime-champions-x", platform: "roblox", server: "Anime Champions X", invite: "https://discord.gg/animechampionsx" },
-  { guildId: "1572155420242485382", game: "silent-killer-simulator", platform: "roblox", server: "Silent Killer", invite: "https://discord.gg/Uf2mFTypf" },
+  { guildId: "1572155420242485382", game: "silent-killer-simulator", platform: "roblox", server: "Silent Killer", invite: "https://discord.gg/Uf2mFTypf", undanganMati: true },
   { guildId: "350626675857293312", game: "build-a-boat-for-treasure", platform: "roblox", server: "Chillz Studios", invite: "https://discord.gg/ZTQEcX7UnU" },
   { guildId: "1440096030346576085", game: "1-speed-keyboard-escape", platform: "roblox", server: "SecretVerse Studio - OFFICIAL +1 Speed Keyboard Escape Candy and Chocolate", invite: "https://discord.gg/secretverse" },
   { guildId: "1220202927277473852", game: "a-dusty-trip", platform: "roblox", server: "a dusty trip", invite: "https://discord.gg/FN6cpgmz58" },
@@ -169,6 +169,7 @@ export function modeGame(game, daftar = SERVER_RESMI) {
 /**
  * Tautan undangan server Discord RESMI sebuah game (termasuk game kedua di server yang
  * sama, mis. AFK Arena: Companions), atau null. Server komunitas tak ikut: tautannya tampil
- * di sebelah judul "Kode resmi dari developer".
+ * di sebelah judul "Kode resmi dari developer". `undanganMati` = undangannya kedaluwarsa
+ * (dicek 18 Des 2026 ke API Discord: 112 dari 113 hidup & menunjuk server yang benar).
  */
-export const undanganResmi = (game) => SERVER_RESMI.find((s) => !s.komunitas && (s.game === game || s.mode?.some((m) => m.game === game)))?.invite ?? null;
+export const undanganResmi = (game) => SERVER_RESMI.find((s) => !s.komunitas && !s.undanganMati && (s.game === game || s.mode?.some((m) => m.game === game)))?.invite ?? null;
