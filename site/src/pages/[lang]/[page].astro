@@ -8,6 +8,7 @@ import RedeemPage from "../../components/RedeemPage.astro";
 import FeedPage from "../../components/FeedPage.astro";
 import FavoritPage from "../../components/FavoritPage.astro";
 import TentangPage from "../../components/TentangPage.astro";
+import SumberPage from "../../components/SumberPage.astro";
 import KontakPage from "../../components/KontakPage.astro";
 import PrivasiPage from "../../components/PrivasiPage.astro";
 import KetentuanPage from "../../components/KetentuanPage.astro";
@@ -71,6 +72,12 @@ if (key === "discover") {
   desc = id
     ? "Siapa yang mengelola KodeGG, bagaimana kode dikumpulkan dan diperiksa, arti tiap tanda, dan cara melaporkan kesalahan."
     : "Who runs KodeGG, how codes are collected and checked, what each label means, and how to report a mistake.";
+} else if (key === "sources") {
+  Comp = SumberPage;
+  title = id ? "Sumber Data KodeGG — Dari Mana Kode Kami Berasal" : "KodeGG Data Sources — Where Our Codes Come From";
+  desc = id
+    ? "Semua sumber kode redeem, event, dan berita di KodeGG: Discord dan deskripsi resmi developer, situs pencatat kode, wiki, dan media game."
+    : "Every source behind the redeem codes, events, and news on KodeGG: official developer channels, code trackers, wikis, and gaming media.";
 } else if (key === "privacy") {
   Comp = PrivasiPage;
   title = id ? "Kebijakan Privasi — KodeGG" : "Privacy Policy — KodeGG";
@@ -106,7 +113,7 @@ if (key === "discover") {
 // (halaman terpenting) juga dapat HowTo (cara redeem) + ItemList kode aktif.
 const site = Astro.site.href.replace(/\/$/, "");
 const crumbName =
-  { discover: tr("nav.discover"), codes: tr("nav.codes"), news: tr("nav.news"), calendar: id ? "Kalender event" : "Event calendar", about: id ? "Tentang" : "About", contact: id ? "Kontak" : "Contact", privacy: id ? "Privasi" : "Privacy", terms: id ? "Ketentuan" : "Terms", saved: tr("nav.saved") }[key] ?? title;
+  { discover: tr("nav.discover"), codes: tr("nav.codes"), news: tr("nav.news"), calendar: id ? "Kalender event" : "Event calendar", about: id ? "Tentang" : "About", sources: tr("foot.sources"), contact: id ? "Kontak" : "Contact", privacy: id ? "Privasi" : "Privacy", terms: id ? "Ketentuan" : "Terms", saved: tr("nav.saved") }[key] ?? title;
 const jsonLd = [
   {
     "@context": "https://schema.org",

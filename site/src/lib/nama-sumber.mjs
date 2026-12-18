@@ -9,7 +9,7 @@ const EN = {
   "Discord komunitas": "community Discord",
 };
 
-/** Nama tampilan sumber. `awal` = huruf pertama kapital (daftar sumber di footer). */
+/** Nama tampilan sumber. `awal` = huruf pertama kapital (daftar di halaman Sumber). */
 export function namaSumber(nama, lang, { awal = false } = {}) {
   const n = lang === "id" ? nama : EN[nama] ?? nama;
   return awal && n !== nama ? n[0].toUpperCase() + n.slice(1) : n;

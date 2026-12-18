@@ -1,11 +1,10 @@
 ---
 // Footer. Memuat dua hal yang WAJIB ada dan tidak boleh dihapus:
-//  - atribusi GamerPower (syarat lisensi mereka)
+//  - tautan ke halaman Sumber: di sanalah semua sumber dikredit (sebagian lisensinya
+//    mewajibkan kredit + link: zenlesscodes.com CC BY, Fandom CC BY-SA, GamerPower)
 //  - disclaimer non-afiliasi (situs memakai nama & aset milik penerbit)
 import { t } from "../lib/i18n.mjs";
 import { route } from "../lib/routes.mjs";
-import { loadSources } from "../lib/sources.mjs";
-import { namaSumber } from "../lib/nama-sumber.mjs";
 import { dateTimeFull } from "../lib/time.mjs";
 
 const { lang, updatedAt } = Astro.props;
@@ -17,6 +16,7 @@ const footLinks = [
   { label: tr("nav.news"), href: route("news", lang) },
   { label: tr("nav.saved"), href: route("saved", lang) },
   { label: lang === "id" ? "Tentang" : "About", href: route("about", lang) },
+  { label: tr("foot.sources"), href: route("sources", lang) },
   { label: lang === "id" ? "Kontak" : "Contact", href: route("contact", lang) },
   { label: lang === "id" ? "Privasi" : "Privacy", href: route("privacy", lang) },
   { label: lang === "id" ? "Ketentuan" : "Terms", href: route("terms", lang) },
@@ -26,14 +26,6 @@ const footLinks = [
 ];
 
 const stamp = updatedAt ? dateTimeFull(updatedAt, lang) : null;
-
-// Sumber data DITURUNKAN OTOMATIS dari data yang beneran dipakai (codes/news/
-// events). Nambah sumber di worker → otomatis muncul di sini. Lihat lib/sources.
-// Nama diterjemahkan di sini (daftarnya dihitung sekali untuk semua halaman), lalu
-// diurut ulang karena abjadnya bisa berubah.
-const sources = (await loadSources())
-  .map((s) => ({ ...s, name: namaSumber(s.name, lang, { awal: true }) }))
-  .sort((a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
 ---
 
 <footer class="kg-foot">
@@ -55,23 +47,6 @@ const sources = (await loadSources())
             {tr("foot.updated")}: <time datetime={updatedAt} data-kg-t="dtfull" data-a={updatedAt}>{stamp}</time>
           </span>
         )
-      }
-    </div>
-    <div class="kg-foot-src">
-      {tr("foot.sources")}:{" "}
-      {
-        sources.map((s, i) => (
-          <>
-            {i > 0 && " · "}
-            {s.url ? (
-              <a href={s.url} rel="noopener nofollow" target="_blank">
-                {s.name}
-              </a>
-            ) : (
-              <span>{s.name}</span>
-            )}
-          </>
-        ))
       }
     </div>
     <p class="kg-foot-disc">{tr("foot.disclaimer")}</p>
@@ -122,8 +97,7 @@ const sources = (await loadSources())
     text-decoration: none;
     white-space: nowrap;
   }
-  .kg-foot-nav a:hover,
-  .kg-foot-src a:hover {
+  .kg-foot-nav a:hover {
     color: var(--acc);
   }
   .kg-foot-stamp {
@@ -131,17 +105,6 @@ const sources = (await loadSources())
     white-space: nowrap;
     font-size: 11.5px;
     color: var(--faint);
-  }
-  .kg-foot-src {
-    margin-top: 14px;
-    font-size: 11.5px;
-    line-height: 1.7;
-    color: var(--faint);
-  }
-  .kg-foot-src a,
-  .kg-foot-src span {
-    color: var(--muted);
-    text-decoration: none;
   }
   .kg-foot-disc {
     margin: 12px 0 0;
