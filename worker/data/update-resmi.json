@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:14:44.239Z",
+ "updatedAt": "2026-12-18T23:08:00.763Z",
  "v": 1,
  "versi": 3,
  "update": {
@@ -90,6 +90,22 @@
     "isi": {
      "id": "Total Assault: Perorodzilla berakhir 21 Desember 2026 pukul 19:00 UTC. Maintenance dijadwalkan 22 Desember 2026 pukul 02:00 UTC. Shinon's Battle Pass! berakhir 24 Desember 2026 pukul 02:00 UTC.",
      "en": "Total Assault: Perorodzilla ends on 21 December 2026 at 19:00 UTC. Maintenance is scheduled for 22 December 2026 at 02:00 UTC. Shinon's Battle Pass! ends on 24 December 2026 at 02:00 UTC."
+    }
+   }
+  ],
+  "driving-empire": [
+   {
+    "id": "1583612973836935190",
+    "waktu": "2026-12-18T21:44:09.252Z",
+    "url": "https://discord.com/channels/706613146156138557/706630209566146612/1583600785957191691",
+    "jenis": "update",
+    "judul": {
+     "id": "Hadiah race kembali normal, kelebihan uang tunai Winterfest ditarik",
+     "en": "Race rewards back to normal, Winterfest surplus cash removed"
+    },
+    "isi": {
+     "id": "Hadiah race Winterfest yang memberi kelebihan uang tunai kini kembali normal, dan selisih itu diambil dari dompet pemain. Kendaraan yang dibeli dengan uang tersebut umumnya tetap dimiliki, tetapi penyalahgunaan bug ditangani per kasus.",
+     "en": "Winterfest race rewards that gave surplus cash are back to normal, and that surplus is deducted from players' wallets. Vehicles bought with it are generally kept, but excessive bug abuse will be handled case by case."
     }
    }
   ],
@@ -309,6 +325,7 @@
   "1583340339849203783": "9dbe7cb1b024",
   "1583346396256403537": "e65189381005",
   "1583347090929750131": "699ebb817a67",
-  "1583585033627631845": "264b9dd883a3"
+  "1583585033627631845": "264b9dd883a3",
+  "1583612973836935190": "bcbaab5bea32"
  }
 }

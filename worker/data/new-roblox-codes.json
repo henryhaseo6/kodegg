@@ -1,5 +1,16 @@
 {
-  "generatedAt": "2026-12-18T22:03:21.336Z",
+  "generatedAt": "2026-12-18T23:03:12.878Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "avataria-life",
+      "count": 2,
+      "fresh": []
+    },
+    {
+      "game": "car-soccer",
+      "count": 7,
+      "fresh": []
+    }
+  ]
 }

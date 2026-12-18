@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T22:02:59.882Z",
+ "updatedAt": "2026-12-18T23:02:56.955Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -15,7 +15,7 @@
   "1583047144301006979": "1583461949327278215",
   "1583056298260439101": "1583460541647691779",
   "1583072703068373043": "1583598468411432981",
-  "1583100724567609525": "1583602456833826977"
+  "1583100724567609525": "1583612973836935190"
  },
  "pesan": [
   {
@@ -2598,6 +2598,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Event will release on Sunday"
+  },
+  {
+   "id": "1583612973836935190",
+   "waktu": "2026-12-18T22:32:35.069000+00:00",
+   "game": "driving-empire",
+   "platform": "roblox",
+   "server": "Driving Empire Community",
+   "url": "https://discord.com/channels/706613146156138557/706630209566146612/1583600785957191691",
+   "channelAsal": "Driving Empire Community #announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello @everyone, we have taken away the surplus cash earned from the Winterfest races and the races are back to their normal reward values. Those who earned the surplus will be greeted with a message upon joining the game with the amount being taken from their wallets. The races "
   }
  ]
 }
