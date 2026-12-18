@@ -19,9 +19,11 @@ interface Props {
   kode: any[];
   nama: string;
   /** Halaman game di roblox.com (tempat deskripsinya). */
-  url: string | null;
+  url?: string | null;
+  /** Halaman game mobile (18 Des 2026): kode Discord resmi saja, aksen lime. */
+  mobile?: boolean;
 }
-const { lang, kode, nama, url } = Astro.props;
+const { lang, kode, nama, url = null, mobile = false } = Astro.props;
 const id = lang === "id";
 const hanyaDeskripsi = kode.filter((c) => !c.terkonfirmasi).length;
 // Sejak 17 Des 2026 kelompok ini juga memuat kode dari pengumuman Discord resmi.
@@ -52,7 +54,7 @@ const DISCORD_PATH = "M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.074
 
 {
   kode.length > 0 && (
-    <section class="kd" id="kode-resmi" aria-labelledby="gp-desk">
+    <section class:list={["kd", { "kd-mob": mobile }]} id="kode-resmi" aria-labelledby="gp-desk">
       <div class="kd-sh">
         <h3 id="gp-desk">
           {judul}{" "}<span class="gp-n">({kode.length})</span>
@@ -82,7 +84,7 @@ const DISCORD_PATH = "M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.074
       </p>
       <div class="kd-rows">
         {kode.map((c) => (
-          <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check vote rbx />
+          <CodeRow card={c} lang={lang} linkGame={false} gameBase={mobile ? "game" : "roblox"} hideGame check vote rbx={!mobile} />
         ))}
       </div>
     </section>
@@ -95,6 +97,9 @@ const DISCORD_PATH = "M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.074
     border: 1px dashed rgba(139, 107, 255, 0.55);
     background: var(--surface);
     padding: 14px 0 4px;
+  }
+  .kd-mob {
+    border-color: rgba(203, 255, 70, 0.45);
   }
   .kd-sh {
     display: flex;
