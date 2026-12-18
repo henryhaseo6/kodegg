@@ -56,7 +56,7 @@ export function perluCek(pesan, now = Date.now(), dikenal = null) {
 }
 
 /** Judul & isi issue untuk satu pengumuman. */
-export function isiIssue({ p, alasan }, { mention = null, runUrl = null } = {}) {
+export function isiIssue({ p, alasan }, { mention = null, runUrl = null, teks = null } = {}) {
   const nama = p.server ?? p.channelAsal ?? p.game ?? "Discord";
   const kanal = p.channelAsal?.includes("#") ? `#${p.channelAsal.split("#").at(-1)}` : "";
   const lolos = (p.kode ?? []).map((k) => `\`${k.code}\`${k.game && k.game !== p.game ? ` (${k.game})` : ""}`);
@@ -72,7 +72,10 @@ export function isiIssue({ p, alasan }, { mention = null, runUrl = null } = {}) 
     "**Kenapa ditahan:**",
     ...alasan.map((a) => `- ${a}`),
   ];
-  if (p.cuplikan) baris.push("", "**Isi pengumuman (cuplikan):**", `> ${p.cuplikan.replace(/\n/g, " ")}`);
+  // Teks LENGKAP bila tersimpan (discord-teks.mjs). Di dalam blok kode: "@here" / "@nama" di
+  // pengumuman tak boleh jadi sebutan GitHub sungguhan.
+  const isi = teks?.[p.id] ?? p.cuplikan;
+  if (isi) baris.push("", `**Isi pengumuman${teks?.[p.id] ? "" : " (cuplikan)"}:**`, "~~~~text", isi.replace(/^~{3,}/gm, "").slice(0, 4000), "~~~~");
   if (p.ocr?.jejak?.length) baris.push("", "**Teks yang terbaca dari gambar (OCR):**", "```", ...p.ocr.jejak.slice(0, 25), "```");
   baris.push(
     "",

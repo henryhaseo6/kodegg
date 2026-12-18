@@ -218,6 +218,15 @@ export function infoGambar(gambar, { waktu = null, kode = [] } = {}) {
   return { endsAt, kuota };
 }
 
+/** Kata "X20" yang berdiri sendiri TEPAT di bawah label kode (celah ≤ 1 tinggi baris). */
+function jumlahDiBawahLabel(baris, labelLain = []) {
+  const label = [...(baris ?? []).filter((b) => LABEL_KODE.test(String(b.teks ?? "").trim()) && Array.isArray(b.kotak)), ...labelLain];
+  return (baris ?? []).filter((b) => /^X\d{2,}$/.test(String(b.teks ?? "").trim()) && Array.isArray(b.kotak) && label.some((l) => {
+    const [bx, by, bw, bh] = b.kotak, [lx, ly, lw, lh] = l.kotak, celah = by - (ly + lh);
+    return Math.min(bx + bw, lx + lw) > Math.max(bx, lx) && celah > -bh * 0.3 && celah < Math.max(bh, lh);
+  })).map((b) => String(b.teks).trim());
+}
+
 /**
  * Kode dari hasil OCR sebuah pesan (beberapa gambar × beberapa varian).
  * @param {{ varian: { nama: string, baris: object[] }[] }[]} gambar
@@ -294,6 +303,15 @@ export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = nu
         const ejaan = periksa(g, c, gameLain);
         if (ejaan) { kode.push({ code: ejaan, game: gameLain }); ragu.length = 0; }
       } else if (per.some((d) => d.length) && gambarMenyebutKode(g) !== false && !ragu.some((r) => r.calon)) tambahRagu(per.flat().join(" / ").slice(0, 80), "beberapa calon kode di gambar / varian tak sepakat");
+    }
+  }
+  // "X20" tepat di bawah label kode, sama di semua varian, dan tak ada calon lain: bisa jadi
+  // memang kodenya. Dari gambar tak pernah diterima langsung (X30000, 18 Des 2026) → email.
+  if (!kode.length && !ragu.length) {
+    for (const g of gambar ?? []) {
+      const label = labelKalimat(g);
+      const per = (g.varian ?? []).filter((v) => Array.isArray(v.baris)).map((v) => jumlahDiBawahLabel(v.baris, label));
+      for (const x of per[0] ?? []) if (per.every((d) => d.includes(x))) tambahRagu(x, "tepat di bawah label kode, tapi bentuknya seperti jumlah hadiah");
     }
   }
   // Tak satu gambar pun bicara soal kode → memang bukan gambar kode (tanpa alarm).

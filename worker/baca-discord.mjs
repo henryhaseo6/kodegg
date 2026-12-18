@@ -24,10 +24,12 @@ import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, 
 import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
+import { gabungTeks, susunTeks } from "./src/discord-teks.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
 const OUT = resolve(DATA, "discord-feed.json");
+const TEKS = resolve(DATA, "discord-teks.json"); // teks LENGKAP tiap pengumuman, untuk pemeriksaan
 const SIMPAN_HARI = 30;
 // Naikkan bila cara membaca TEKS berubah: run lengkap berikutnya membaca ulang semua
 // pengumuman BACA_ULANG_VERSI_HARI terakhir dari Discord (cuplikan di feed cuma 280 huruf).
@@ -136,6 +138,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   for (const x of resmi.kepanjangan ?? []) ragu.push({ code: x, alasan: `bentuknya kode tapi ${x.length} huruf — lebih dari batas ${KODE_MAKS}; cek manual` });
   // Kata berbentuk kode di kalimat soal kode yang tak terbaca aturan mana pun.
   for (const x of resmi.mungkin ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "berbentuk kode di kalimat soal kode, tapi polanya belum dikenal pembaca" });
+  for (const x of resmi.jumlahBerlabel ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "ditulis sebagai kode, tapi bentuknya seperti jumlah hadiah (x80) atau alamat situs" });
   for (const x of resmi.mirip ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "tersusun seperti kode + hadiah, tapi pengumumannya tak menyebut kata kode" });
   if (asal?.mode) {
     kode = kode.flatMap((k) => {
@@ -317,6 +320,10 @@ async function main() {
   for (const p of [...baru, ...berubah]) if (p.gambar && !p.ocr?.selesai) p.gambarSejak ??= new Date().toISOString();
   const batas = Date.now() - SIMPAN_HARI * 864e5;
   const pesan = [...pesanLama, ...baru].filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
+  // Teks lengkap: ditulis walau tak ada pengumuman baru (mis. teksnya baru diedit).
+  const teksLama = (await baca(TEKS, {})).teks ?? {};
+  const teksKini = gabungTeks(teksLama, mentah.filter((m) => m.type !== 12 && !asalDihapus(m)).map((m) => [m.id, teksPesan(m)]), pesan);
+  if (JSON.stringify(teksKini) !== JSON.stringify(teksLama)) await writeFile(TEKS, susunTeks(teksKini));
   for (const p of berubah) console.log(`  ↻ ${p.server ?? p.game} (${p.id}) dibaca ulang${p.dihapus ? " — DIHAPUS developer, kodenya ditarik" : ""}: ${(p.kode ?? []).map((k) => k.code).join(", ") || "tanpa kode"}${p.kodeMati ? ` · mati: ${p.kodeMati.join(", ")}` : ""}`);
   if (baru.length === 0 && !berubah.length && !versiBaru && lama.updatedAt) {
     console.log("Feed Discord: tak ada pengumuman baru.");
