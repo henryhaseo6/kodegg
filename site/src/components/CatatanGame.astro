@@ -80,6 +80,9 @@ const langkah = [
       </p>
     )}
     {c.ditolak && <p>{c.ditolak[lang]}</p>}
+    {c.cekStatus && (
+      <p>{c.cekStatus[lang][0]}{" "}<a href={c.cekStatus.url} target="_blank" rel="noopener nofollow">{c.cekStatus[lang][1]}</a>. {c.cekStatus[lang][2]}</p>
+    )}
 
     {c.gambar.length > 0 && (
       <>
@@ -98,7 +101,7 @@ const langkah = [
     {c.tier && (
       <>
         <h3>{c.tier.judul[lang]}</h3>
-        <p>{c.tier.ket[lang]}</p>
+        <p>{c.tier.ket[lang]}{c.tier.tautan && <>{" "}<a href={c.tier.tautan.url} target="_blank" rel="noopener nofollow">{c.tier.tautan[lang]}</a>.</>}</p>
         <div class="ct-tabel">
           {c.tier.daftar.map((t) => (
             <div>
@@ -109,6 +112,7 @@ const langkah = [
             </div>
           ))}
         </div>
+        {c.tier.bawah && <p class="ct-bawah">{c.tier.bawah[lang]}</p>}
       </>
     )}
 
@@ -178,6 +182,7 @@ const langkah = [
   .ct-nanti { padding: 10px 14px; border: 1px solid var(--line3); background: var(--surface); }
   .ct-tabel > div { display: grid; grid-template-columns: 170px 1fr; gap: 2px 16px; padding: 10px 0; border-top: 1px solid var(--line); }
   .ct-tabel p { margin: 0 0 4px; }
+  .ct-bawah { padding-top: 12px; border-top: 1px solid var(--line); }
   .ct-t { display: inline-block; min-width: 20px; margin-right: 8px; text-align: center; font-family: var(--mono); font-size: 12px; font-weight: 700; color: #0b0e13; }
   .ct-S { background: #ff6b6b; }
   .ct-A { background: #ffa94d; }

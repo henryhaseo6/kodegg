@@ -6,7 +6,7 @@ const kanal = (pesan) => `https://discord.com/channels/1216386578856022066/13993
 const wiki = (halaman) => `https://wiki.32x.dev/game/anime-crusaders/updates/${halaman}`;
 
 export default {
-  diperbarui: "2026-12-18T18:05:00Z",
+  diperbarui: "2026-12-18T18:20:00Z",
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
@@ -24,6 +24,56 @@ export default {
   ditolak: {
     id: "Kalau kode yang baru ikut ditolak, cek tiga hal ini dulu: ejaannya persis sama, levelmu cukup, dan kamu sudah bergabung dengan grup 32x di Roblox. Developer mewajibkannya sejak Oktober 2025. Saat server kodenya penuh, developer pernah menyarankan menukar di private server.",
     en: "If a recent code is rejected too, check three things first: the spelling matches exactly, your level is high enough, and you have joined the 32x group on Roblox. The developer has required it since October 2025. When the code servers were overloaded, the developer suggested redeeming in a private server.",
+  },
+  cekStatus: {
+    url: "https://wiki.32x.dev/status",
+    id: ["Server kodenya juga kadang mati. Cek \"Anime Crusaders codes API\" di", "halaman status resmi 32x", "Kalau tertulis Down, tunggu dulu sebelum menyimpulkan kodenya kedaluwarsa."],
+    en: ["The code servers also go down at times. Check \"Anime Crusaders codes API\" on the", "official 32x status page", "If it says Down, wait before deciding that a code has expired."],
+  },
+  // Dihitung 18 Des 2026 dari api/tier-lists wiki resmi: 100 daftar dengan dukungan terbanyak →
+  // dibuat/diedit sejak Update 11.5 (7 Des 22:04 UTC) dan ≥30 unit = 11 daftar. Angka = jumlah
+  // daftar yang menaruh unit itu di kategori "Meta"; peran = kategori yang paling sering dipilih.
+  //   Hill: Akuzo, Einz, Barusu, Goju, Dracula 11; Gilgamesh, Puci 10; Brulo 9; Tanjuru 7
+  //   Ground: Gol D., Itashi 11; Tsukishibo, Kameki, Michuro, Arriva 10; Tengin 8; Sanomi, Sun Woo 6
+  //   Buff: Mr. Champion, Useless Goddess 11; Yorychi, Goko, Falcon, Eskanoor 10; Albaddy, Sun God 9;
+  //   Zero, AI 6 · CC: Jootaru 9; Beyond Heaven 8; Jolin, Giomai 7; Lao, Ayzen 6
+  tier: {
+    judul: { id: "Unit terbaik menurut 11 tier list pemain", en: "Best units according to 11 player tier lists" },
+    ket: {
+      id: "Ini pendapat pemain, bukan tier list resmi developer. Dari 100 tier list dengan dukungan terbanyak di Wiki dalam game, kami ambil 11 yang dibuat atau diedit setelah update Demon Slayer dan berisi minimal 30 unit. Yang teratas punya lebih dari 61 ribu dukungan. S berarti unit itu masuk kategori Meta di 9 daftar atau lebih, dan A di 6 sampai 8 daftar. Unit dari CHRISTMAS P1 belum masuk hitungan. Daftar aslinya ada di",
+      en: "This is player opinion, not an official tier list from the developer. From the 100 most upvoted tier lists in the in-game Wiki, we took the 11 that were made or edited after the Demon Slayer update and contain at least 30 units. The top one has more than 61 thousand upvotes. S means the unit is in a Meta category in 9 lists or more, and A means 6 to 8 lists. Units from CHRISTMAS P1 are not counted yet. The original lists are on the",
+    },
+    tautan: { url: "https://wiki.32x.dev/game/anime-crusaders/tier-lists", id: "wiki resmi 32x", en: "official 32x wiki" },
+    daftar: [
+      { nama: { id: "Hybrid/Hill", en: "Hybrid/Hill" }, S: "Akuzo VS Renkuro, Einz (Sorcerer King), Barusu (From Zero), Goju VS Sukuno, Dracula (Vampire King), Gilgamesh (The Golden King), Puci (Made in Heaven), Brulo (Rage)", A: "Tanjuru (Sunrise)" },
+      { nama: { id: "Ground", en: "Ground" }, S: "Gol D. (Pirate King), Itashi (Mangekyo), Tsukishibo (Nightfall), Kameki (Insanity), Michuro (Mist), Arriva (White Reaper)", A: "Tengin (God of Echoes), Sanomi (Cyclone), Sun Woo (System)" },
+      { nama: { id: "Support (Buff)", en: "Support (Buff)" }, S: "Mr. Champion, Useless Goddess, Yorychi, Goko (God), Falcon (Wings of Light), Eskanoor, Albaddy (Overseer), Sun God VS Dragon", A: "Zero (True Emperor), AI (Idol)" },
+      { nama: { id: "Support (Crowd Control)", en: "Support (Crowd Control)" }, S: "Jootaru (The World)", A: "Beyond Heaven, Jolin (Stone Fate), Giomai (Stone Prayer), Lao (Heart), Ayzen (Perfect)" },
+    ],
+    bawah: {
+      id: "Untuk pemain baru, incar dulu Mr. Champion dan Useless Goddess. Keduanya ada di semua 11 daftar padahal hanya Legendary, dan menurut wiki resmi bisa didapat dari Special Banner atau Selection Banner. Sebaliknya, developer sudah mengumumkan bahwa Brulo, Gilgamesh, dan Falcon tidak bisa didapat lagi.",
+      en: "New players should aim for Mr. Champion and Useless Goddess first. Both appear in all 11 lists even though they are only Legendary, and the official wiki says they come from the Special Banner or Selection Banner. On the other hand, the developer has announced that Brulo, Gilgamesh and Falcon are no longer obtainable.",
+    },
+  },
+  angka: {
+    judul: { id: "Peluang dan efek tiap trait", en: "Chances and effects of every trait" },
+    ket: {
+      id: "Angkanya dari wiki resmi. Crusader terakhir diperbarui 9 November 2026, sedangkan trait lain Maret 2026, jadi sebagian bisa sudah berbeda di dalam game. Lihat",
+      en: "These numbers come from the official wiki. Crusader was last updated on 9 November 2026 and the other traits in March 2026, so some may already differ in the game. See the",
+    },
+    tautan: { url: { id: "https://wiki.32x.dev/game/anime-crusaders/traits", en: "https://wiki.32x.dev/game/anime-crusaders/traits" }, id: "daftar trait di wiki resmi", en: "trait list on the official wiki" },
+    baris: [
+      { nama: "Crusader (Mythic)", id: "Peluang 0.1%. Damage +300%, Cooldown -10%, Range +10%, Placement Limit 1, Takedown Buff 2x. Ada pity, tapi jumlahnya dirahasiakan.", en: "0.1% chance. Damage +300%, Cooldown -10%, Range +10%, Placement Limit 1, Takedown Buff 2x. It has pity, but the amount is kept secret." },
+      { nama: "Biohazard (Mythic)", id: "Peluang 0.15%. Range +10%, dan serangannya memberi +85% Toxic Damage selama 54 detik.", en: "0.15% chance. Range +10%, and attacks apply +85% Toxic Damage over 54 seconds." },
+      { nama: "Radiant (Mythic)", id: "Peluang 0.2%. Damage +27.5%, Cooldown -15%, Range +15%.", en: "0.2% chance. Damage +27.5%, Cooldown -15%, Range +15%." },
+      { nama: "Aurora (Mythic)", id: "Peluang 0.36%. Damage +10% (+20% True Damage), Range +25%.", en: "0.36% chance. Damage +10% (+20% True Damage), Range +25%." },
+      { nama: "Eclipse (Mythic)", id: "Peluang 0.8%. Damage +22.5%, Boss Damage +25%.", en: "0.8% chance. Damage +22.5%, Boss Damage +25%." },
+      { nama: "Overdrive (Legendary)", id: "Peluang 1.5%. Cooldown -20%.", en: "1.5% chance. Cooldown -20%." },
+      { nama: "Hawkeye (Legendary)", id: "Peluang 2.5%. Range +30%.", en: "2.5% chance. Range +30%." },
+      { nama: "Gilded (Legendary)", id: "Peluang 5%. Upgrade Cost -10%, Farm +30%.", en: "5% chance. Upgrade Cost -10%, Farm +30%." },
+      { nama: "Tactician (Legendary)", id: "XP gain +50%. Peluangnya tidak ditulis di wiki.", en: "XP gain +50%. The wiki does not list its chance." },
+      { nama: "Fierce, Agile, Focus (Rare)", id: "Masing-masing punya 3 tier. Fierce: Damage +10%, +12.5%, +15%. Agile: Attack Cooldown -7.5%, -10%, -12.5%. Focus: Range +12.5%, +15%, +17.5%.", en: "Each has 3 tiers. Fierce: Damage +10%, +12.5%, +15%. Agile: Attack Cooldown -7.5%, -10%, -12.5%. Focus: Range +12.5%, +15%, +17.5%." },
+    ],
   },
   sumberUpdate: {
     url: "https://discord.gg/animecrusaders",
@@ -82,18 +132,18 @@ export default {
     { waktu: "2026-06-03T18:26:00Z", kode: [],
       id: ["Tutup sementara", "Game ditutup untuk menyiapkan Summer Event Update."],
       en: ["Temporarily closed", "The game closed while the Summer Event Update was being built."] },
-    { waktu: "2026-05-02T22:05:00Z", log: wiki("update-6-0-0-berserk"), kode: ["APOLOGIESGUYS", "14KLESGO", "ALANABUSINGCODES"],
-      id: ["BERSERK UPDATE 6.0", "Ada season baru Infinity Castle dengan 2 unit baru. Yomomoto, Call (PERFECT), Tranks, dan Twenty One tidak bisa didapat lagi."],
-      en: ["BERSERK UPDATE 6.0", "Added a new Infinity Castle season with 2 new units. Yomomoto, Call (PERFECT), Tranks and Twenty One became unobtainable."] },
-    { waktu: "2026-04-19T01:23:00Z", log: wiki("cursed-spirit-invasion-update-5-5-0"), kode: ["JUDASUPDATESOON", "NoHillsBugFixed", "RJO", "BIG10"],
-      id: ["Cursed Spirit Invasion, update 5.5", "Goju VS Sukuno didapat lewat evolusi Goju, Goju (Supreme), lalu Goju (Limitless). Gilgamesh tidak bisa didapat lagi."],
-      en: ["Cursed Spirit Invasion, update 5.5", "Goju VS Sukuno comes from evolving Goju, Goju (Supreme), then Goju (Limitless). Gilgamesh became unobtainable."] },
-    { waktu: "2026-03-29T02:44:00Z", log: wiki("hunter-update-5-0-trading-hunter-mayhem"), kode: ["LAZYMYHAZ"],
-      id: ["Hunter mayhem + Trading 5.0.0", "Trading dibuka untuk pertama kali, bersama 2 guild event baru. Reze, Angel, dan Katakuri dirotasi."],
-      en: ["Hunter mayhem + Trading 5.0.0", "Trading opened for the first time, with 2 new guild events. Reze, Angel and Katakuri rotated."] },
-    { waktu: "2026-02-26T02:12:00Z", log: wiki("time-acceleration-update-4-5-frog-hunt"), kode: ["UNICORNMANCOMING", "THANKYOUFOR100MVISITS", "CrusadersUpdateTMRW"],
-      id: ["JoJo Time Acceleration Update + Frog Hunt 4.5", "Membawa mode permainan baru. Event Christmas Part 2 selesai, tapi questline Kaido dipertahankan."],
-      en: ["JoJo Time Acceleration Update + Frog Hunt 4.5", "Brought a new game mode. The Christmas Part 2 event ended, but Kaido's questline stayed."] },
+    { waktu: "2026-05-02T22:05:00Z", log: wiki("update-6-0-0-berserk"), kode: ["WARRIOR", "BERSERK", "ECLIPSE", "THEWAITISOVER", "UPDATE6.0", "SUMMERSOON", "APOLOGIESGUYS", "14KLESGO", "ALANABUSINGCODES"],
+      id: ["BERSERK UPDATE 6.0", "Mode baru Contingency, story dan portal baru, map Doldrey dan Eclipse, serta season baru Infinity Castle dengan 2 unit baru. Yomomoto, Call (PERFECT), Tranks, dan Twenty One tidak bisa didapat lagi."],
+      en: ["BERSERK UPDATE 6.0", "A new gamemode called Contingency, a new story and portal, the Doldrey and Eclipse maps, and a new Infinity Castle season with 2 new units. Yomomoto, Call (PERFECT), Tranks and Twenty One became unobtainable."] },
+    { waktu: "2026-04-19T01:23:00Z", log: wiki("cursed-spirit-invasion-update-5-5-0"), kode: ["JUDASUPDATESOON", "DomainExpansion", "KingOfCurses", "SixEyes", "GojoXSukunaUnit", "RecklessGambler", "OopsAprilFools", "NoHillsBugFixed", "RJO", "BIG10"],
+      id: ["Cursed Spirit Invasion, update 5.5", "Menambah 7 unit, story, dan raid baru. Goju VS Sukuno didapat lewat evolusi Goju, Goju (Supreme), lalu Goju (Limitless). Gilgamesh tidak bisa didapat lagi."],
+      en: ["Cursed Spirit Invasion, update 5.5", "Added 7 units, a story and a raid. Goju VS Sukuno comes from evolving Goju, Goju (Supreme), then Goju (Limitless). Gilgamesh became unobtainable."] },
+    { waktu: "2026-03-29T02:44:00Z", log: wiki("hunter-update-5-0-trading-hunter-mayhem"), kode: ["HUNTERMAYHEM", "TRADINGISHERE", "JUCIESTUPDATECODES", "HUNTERCODEBRIBE", "ENCHANCEYOURNEN", "LAZYMYHAZ"],
+      id: ["Hunter mayhem + Trading 5.0.0", "Trading dibuka untuk pertama kali, bersama mode Contracts, 10 unit baru, dan 2 guild event. Bentuk evolusi 8 unit diperkuat: damage Brulo (Rage) +120%, Shadow (Atomic) +100%, Sun Woo (System) +75%, Lao (Heart) +70%, Akuzo Vs Renkuro +60%, lalu Dracula, Rose, dan Tengin masing-masing +50%. Reze, Angel, dan Katakuri dirotasi."],
+      en: ["Hunter mayhem + Trading 5.0.0", "Trading opened for the first time, along with the Contracts gamemode, 10 new units and 2 guild events. The evolved forms of 8 units were buffed: Brulo (Rage) damage +120%, Shadow (Atomic) +100%, Sun Woo (System) +75%, Lao (Heart) +70%, Akuzo Vs Renkuro +60%, and Dracula, Rose and Tengin +50% each. Reze, Angel and Katakuri rotated."] },
+    { waktu: "2026-02-26T02:12:00Z", log: "https://crusaders.32x.dev/update/time-acc-update-4.5", kode: ["UNICORNMANCOMING", "THANKYOUFOR100MVISITS", "CrusadersUpdateTMRW", "JOJOUPDATE", "STONEFREE", "WEATHERREPORT", "STARPLATINUM", "MADEINHEAVEN"],
+      id: ["JoJo Time Acceleration Update + Frog Hunt 4.5", "Dua mode baru, Expeditions dan Roguelike Dungeons, ditambah event Frog Hunt, Platinum Portal, dan 7 unit baru. Event Christmas Part 2 selesai, tapi questline Kaido dipertahankan."],
+      en: ["JoJo Time Acceleration Update + Frog Hunt 4.5", "Two new gamemodes, Expeditions and Roguelike Dungeons, plus the Frog Hunt event, the Platinum Portal and 7 new units. The Christmas Part 2 event ended, but Kaido's questline stayed."] },
     { waktu: "2026-01-30T22:16:00Z", kode: ["DBZFRIDAY"],
       id: ["DBZ Update Saiyan Era 4", "Goku lama bisa dievolusi. Unit Christmas Part 1, termasuk Dio, dirotasi."],
       en: ["DBZ Update Saiyan Era 4", "Older Goku units can be evolved. Christmas Part 1 units, Dio included, rotated."] },

@@ -31,6 +31,8 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     assert.ok(c.sumberUpdate ? /^https:\/\/discord\.gg\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
     for (const l of ["id", "en"]) {
       for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
+      if (c.tier?.bawah) assert.ok(c.tier.bawah[l], `${game} tier bawah ${l}`);
+      if (c.cekStatus) assert.ok(c.cekStatus[l].length === 3 && /^https:/.test(c.cekStatus.url), `${game} cekStatus ${l}`);
       for (const a of c.angka?.baris ?? []) assert.ok(a.nama && a[l], `${game} angka ${l}`);
       for (const m of [c.mendatang ?? []].flat()) assert.ok(m[l]?.[1] && Number.isFinite(Date.parse(m.sampai)), `${game} mendatang ${l}`);
     }
@@ -42,7 +44,7 @@ test("Anime Crusaders X: semua kode di riwayat pengumuman resmi ikut tertulis di
   const c = Object.fromEntries(semuaCatatan())["anime-crusaders"];
   const ditulis = new Set(c.update.flatMap((u) => u.kode));
   const kode = RIWAYAT_ACX.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(kode.length, 78);
+  assert.equal(kode.length, 100);
   assert.deepEqual(kode.filter((k) => !ditulis.has(k)), []);
 });
 
@@ -56,6 +58,8 @@ test("Anime Crusaders X: kode sumber dari sebelum game ditutup 7 Okt 2026 pindah
   const arsip = new Map(g.archive.map((x) => [x.code, x]));
   assert.equal(arsip.size, g.archive.length, "arsip tanpa kode dobel");
   assert.equal(arsip.get("CIDISBACK").date, "2025-09-18T20:10:00.000Z");
+  assert.equal(arsip.get("HUNTERMAYHEM").date, "2026-03-29T02:44:00.000Z", "tanggal dari update log resmi");
+  assert.ok(!g.archive.some((x) => x.source === "Discord resmi" && x.sourceUrl?.includes("wiki.32x.dev")), "kode wiki tak dilabeli Discord");
   assert.equal(arsip.get("SubToDevLuckk").expiredAt, "2026-10-07T10:55:00.000Z");
   assert.deepEqual(arsip.get("SubToDevLuckk").sources, ["RoCodes.gg", "Roblox Den"]);
 });
