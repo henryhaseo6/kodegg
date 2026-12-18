@@ -226,3 +226,10 @@ test("teks lengkap pengumuman disimpan, ikut terbuang bersama catatannya, dan di
   const { body } = isiIssue({ p: { id: "10", cuplikan: panjang.slice(0, 280) }, alasan: ["x"] }, { teks: t });
   assert.ok(body.includes("Code di paling bawah") && body.includes("~~~~text\n@here Halo"));
 });
+
+test("kode berbentuk jumlah yang sudah dicek manual tampil; yang dari bot tetap tertahan", () => {
+  const p = (o) => ({ id: "1", game: "horse-race", platform: "roblox", waktu: W, kode: [{ code: "X20", reward: null, endsAt: null }], ...o });
+  const aktif = (o) => [...kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(W) + 1000, manual: [p(o)] }).aktif.values()].flat().map((k) => k.code);
+  assert.deepEqual(aktif({ manual: true }), ["X20"]);
+  assert.deepEqual(aktif({}), []);
+});

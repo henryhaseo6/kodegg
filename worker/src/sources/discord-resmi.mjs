@@ -84,7 +84,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       // Catatan feed lama yang terlanjur memuat jumlah hadiah sebagai kode gambar.
       // Pagar terakhir untuk semua jalur: tanggal, jumlah hadiah, nama berkas, zona waktu.
       if (k.dariGambar && (jumlahSaja(k.code) || bukanKode(k.code, { lepas: true }))) continue;
-      if (bukanKode(k.code)) continue;
+      if (bukanKode(k.code) && !p.manual) continue; // dicek manusia ("X20" memang kode) → lolos
       // Server ber-mode (AFK Arena): kode bisa milik game lain dari server yang
       // sama (k.game, dari label CLASSIC/COMPANIONS atau channel asal).
       const g = k.game ?? p.game;
