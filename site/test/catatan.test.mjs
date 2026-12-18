@@ -9,7 +9,7 @@ test("urutan kode: resmi ≤30 hari dulu, yang diragukan terakhir", () => {
     { code: "BARU", dariDiscord: true, discordSejak: "2026-12-18T12:00:00Z" },
     { code: "RESMI_LAMA", dariDiscord: true, discordSejak: "2026-05-03T10:00:00Z", check: true, reward: "Gems. You must be at least level 15 to claim this code" },
     { code: "BIASA", reward: "50 Gems" },
-    { code: "RAGU", srcCheck: true, reward: "You must be at least level 5 to claim this code" },
+    { code: "RAGU", srcCheck: true, reward: "50K gems. LEVEL REQ: 5" },
     { code: "KUOTA", dariDiscord: true, discordSejak: "2026-12-17T12:00:00Z", cekKuota: true },
   ], now);
   assert.deepEqual([r.baru, r.wajar, r.ragu].map((x) => x.map((c) => c.code)), [["BARU"], ["BIASA"], ["RESMI_LAMA", "RAGU", "KUOTA"]]);
@@ -26,6 +26,12 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     }
     const w = c.update.map((u) => Date.parse(u.waktu));
     assert.ok(w.every(Number.isFinite) && w.every((t, i) => !i || t <= w[i - 1]), `${game}: urutan update`);
-    assert.ok(c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
+    // Tiap update menaut pengumumannya, atau halamannya menyebut Discord resminya sekali.
+    assert.ok(c.sumberUpdate ? /^https:\/\/discord\.gg\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
+    for (const l of ["id", "en"]) {
+      for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
+      for (const a of c.angka?.baris ?? []) assert.ok(a.nama && a[l], `${game} angka ${l}`);
+      if (c.mendatang) assert.ok(c.mendatang[l]?.[1] && Number.isFinite(Date.parse(c.mendatang.sampai)));
+    }
   }
 });

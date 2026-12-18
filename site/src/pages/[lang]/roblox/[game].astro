@@ -80,6 +80,9 @@ const related = serupa.map((r) => ({
   icon: r.icon,
   meta: r.activeCount ? (id ? `${r.activeCount} kode aktif` : `${r.activeCount} active code${r.activeCount === 1 ? "" : "s"}`) : null,
 }));
+// Arsip dari pengumuman Discord memakai tanggal pengumumannya sebagai firstSeenAt; itu bukan
+// tanggal kita mulai memantau, jadi tak dipakai untuk "dipantau sejak".
+const arsipStatistik = g.archive.map((c) => (c.source === "Discord resmi" ? { ...c, firstSeenAt: null } : c));
 const ARCHIVE_CAP = 5000; // = ARCHIVE_CAP di worker/fetch-roblox.mjs (jaring pengaman arsip/game)
 const atCap = g.archive.length >= ARCHIVE_CAP; // mentok → teks "never deleted" tak akurat
 const ARCH_PAGE = 10; // arsip dipaginasi 10/halaman di desktop, 5 di HP (klien)
@@ -406,7 +409,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             )}
           </span>
         </section>
-        <CodeInsights lang={lang} name={g.name} active={kodeStatistik} archive={g.archive} accent="var(--acc2)" side />
+        <CodeInsights lang={lang} name={g.name} active={kodeStatistik} archive={arsipStatistik} accent="var(--acc2)" side />
         <AdSlot kind="side" lang={lang} />
         <RelatedGames lang={lang} title={id ? "Game Roblox serupa" : "Similar Roblox games"} items={related} accent="var(--acc2)" side />
       </aside>

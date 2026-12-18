@@ -1,13 +1,14 @@
 // CATATAN GAME: isi yang ditulis sendiri untuk halaman game tertentu (18 Des 2026), di luar
 // daftar kode yang dikumpulkan bot. Satu berkas per game di src/catatan/, kunci = ID game.
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
+import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
 
-const CATATAN = { "anime-crusaders": animeCrusaders };
+const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
 const BARU_MS = 30 * 864e5;
-const LEVEL = /at least level (\d+)/i;
+const LEVEL = /(?:at least level|level req:?)\s*(\d+)/i; // tulisan Roblox Den & developer
 
 /**
  * Kode aktif diurutkan menurut peluangnya masih jalan, dari data yang sama dengan kartunya. Murni.
