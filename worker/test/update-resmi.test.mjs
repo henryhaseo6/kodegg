@@ -54,6 +54,21 @@ test("pagar: angka & istilah harus ada di pengumuman; tautan, kode, kosong ditol
   assert.equal(periksa(h("1", { judul_id: "🎄 Maintenance Version 4.0" }), t).isi.judul.id, "Maintenance Version 4.0");
 });
 
+test("pagar: istilah game tak boleh diterjemahkan di versi Indonesia", () => {
+  const t = siapTeks("Updated Holy Flower Fairy Selection Pool. Event Time: 18/12/2026 - 24/12/2026. Scarlet Bloom and Peony are here to help!");
+  const x = { judul_en: "Holy Flower Fairy Selection Pool updated", isi_en: "Scarlet Bloom and Peony are in the pool.", isi_id: "Scarlet Bloom dan Peony tersedia.", istilah: ["Holy Flower Fairy Selection Pool", "Scarlet Bloom", "Peony"] };
+  assert.match(periksa(h("1", { ...x, judul_id: "Pool Pemilihan Holy Flower Fairy diperbarui" }), t).alasan, /diterjemahkan/);
+  assert.equal(periksa(h("1", { ...x, judul_id: "Holy Flower Fairy Selection Pool diperbarui" }), t).ok, true);
+});
+
+test("pengumuman yang dibaca ulang tak dianggap kabar yang sudah tayang", async () => {
+  const masuk = [];
+  const client = { messages: { create: async (q) => { masuk.push(JSON.parse(q.messages[0].content)); return { stop_reason: "end_turn", content: [{ type: "text", text: JSON.stringify({ hasil: [h("1")] }) }] }; } } };
+  const u = (id, judul) => ({ id, judul: { id: judul, en: judul } });
+  await ringkas(client, [{ id: "1", game: "r1999", waktu: "2026-12-18T10:00:00.000Z", url: null, teks: siapTeks(PATCH), sidik: "baru" }], { tercatat: { r1999: [u("1", "Judul lamanya sendiri"), u("9", "Kabar lain")] }, log: () => {} });
+  assert.deepEqual(masuk[0].tercatat, { r1999: ["Kabar lain"] });
+});
+
 test("tanggal berakhir: harus tertulis di pengumuman dan masuk akal", () => {
   const t = siapTeks(PATCH), w = "2026-12-16T10:00:00Z";
   assert.equal(sampaiKapan("2026-12-17", t, w), "2026-12-17");
@@ -100,6 +115,8 @@ test("ringkas: 'lain' dicatat tanpa tampil, gagal pagar dicoba sekali lagi lalu 
   assert.deepEqual(r.dibaca, { 1: "s1", 2: "s2", 3: "s3" });
   assert.equal(r.ditahan.length, 1);
   assert.deepEqual(isi.map((x) => x.pesan.length), [3, 1], "yang gagal pagar ditanya ulang sekali");
+  assert.equal(isi[0].pesan[0].perbaiki, undefined);
+  assert.match(isi[1].pesan[0].perbaiki, /angka 99/, "percobaan kedua diberi tahu alasannya");
   const rusak = await ringkas({ messages: { create: async () => { throw new Error("529"); } } }, calon, { log: () => {} });
   assert.equal(rusak.galat.message, "529");
   assert.deepEqual(rusak.dibaca, {});
