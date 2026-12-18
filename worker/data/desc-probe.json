@@ -584,6 +584,21 @@
    "tulis": "Profile",
    "pertama": 1797005214217,
    "terakhir": "2026-12-18"
+  },
+  "frosting": {
+   "tulis": "Frosting",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "frenzy": {
+   "tulis": "Frenzy",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "glider": {
+   "tulis": "Glider",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
   }
  },
  "bladeball": {
@@ -29596,7 +29611,7 @@
   "natural": {
    "tulis": "natural",
    "pertama": 1786057644726,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-18"
   },
   "disaster": {
    "tulis": "disaster",
@@ -45341,7 +45356,7 @@
   "natural": {
    "tulis": "Natural",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-11",
+   "terakhir": "2026-12-18",
    "awal": true
   },
   "flood": {
@@ -52207,7 +52222,7 @@
   "natural": {
    "tulis": "natural",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-11",
+   "terakhir": "2026-12-18",
    "awal": true
   },
   "spawns": {
@@ -82759,7 +82774,7 @@
   "photos": {
    "tulis": "photos",
    "pertama": 1790427977375,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-18"
   },
   "photo": {
    "tulis": "photo",
@@ -94412,7 +94427,7 @@
   "photos": {
    "tulis": "photos",
    "pertama": 1793462740998,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-18"
   },
   "supplements": {
    "tulis": "supplements",
@@ -102816,6 +102831,16 @@
    "tulis": "Outlines",
    "pertama": 1796403971212,
    "terakhir": "2026-12-18"
+  },
+  "present": {
+   "tulis": "Present",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "woods": {
+   "tulis": "Woods",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
   }
  },
  "ant-evolution": {
@@ -107141,7 +107166,7 @@
   "photos": {
    "tulis": "photos",
    "pertama": 1796342847972,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-18"
   }
  },
  "throw-a-friend-for-monsters": {
@@ -109127,6 +109152,11 @@
    "tulis": "Chamber",
    "pertama": 1797574275633,
    "terakhir": "2026-12-18"
+  },
+  "banner": {
+   "tulis": "banner",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
   }
  },
  "dont-brake": {
@@ -109463,6 +109493,74 @@
   "experiencing": {
    "tulis": "experiencing",
    "pertama": 1797606807161,
+   "terakhir": "2026-12-18"
+  }
+ },
+ "magic-school-rp": {
+  "prestigious": {
+   "tulis": "prestigious",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "academy": {
+   "tulis": "academy",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "students": {
+   "tulis": "students",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "wield": {
+   "tulis": "wield",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "acquire": {
+   "tulis": "acquire",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "grimoires": {
+   "tulis": "Grimoires",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "teachers": {
+   "tulis": "teachers",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "kurogane": {
+   "tulis": "Kurogane",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "gakusen": {
+   "tulis": "Gakusen",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "likes3000": {
+   "tulis": "Likes3000",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18",
+   "sudahPunya": true
+  },
+  "likes5000": {
+   "tulis": "Likes5000",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "ccu3": {
+   "tulis": "CCU3",
+   "pertama": 1797610165712,
+   "terakhir": "2026-12-18"
+  },
+  "solo-developed": {
+   "tulis": "Solo-developed",
+   "pertama": 1797610165712,
    "terakhir": "2026-12-18"
   }
  }

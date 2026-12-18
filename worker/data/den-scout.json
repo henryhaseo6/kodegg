@@ -1260,8 +1260,8 @@
   "players": 6
  },
  "wings-of-glory": {
-  "at": 1793516571183,
-  "players": 200
+  "at": 1797609977523,
+  "players": 267
  },
  "ninja-legends-2": {
   "at": 1792558963252,
@@ -19852,8 +19852,8 @@
   "players": 619
  },
  "magic-school-rp": {
-  "at": 1797419174330,
-  "players": 1964
+  "at": 1797609977523,
+  "players": 3015
  },
  "make-a-movie": {
   "at": 1797419174330,
@@ -19942,5 +19942,9 @@
  "jujutsu-zombie-survival": {
   "at": 1797601574713,
   "players": 297
+ },
+ "elemental-ragdoll-simulator": {
+  "at": 1797609977523,
+  "players": null
  }
 }
