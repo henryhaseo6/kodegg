@@ -84,7 +84,8 @@ async function main() {
 
   const curated = fetchCurated({ games: GAMES });
   // Pengumuman Discord resmi (baca-discord.mjs jalan SEBELUM langkah ini).
-  const dc = await fetchDiscordResmi({ games: GAMES, feedPath: resolve(dirname(OUT), "discord-feed.json"), log });
+  // Item sumber lain memastikan kode gambar yang ditahan karena huruf kembar O/0, I/1.
+  const dc = await fetchDiscordResmi({ games: GAMES, feedPath: resolve(dirname(OUT), "discord-feed.json"), itemLain: [hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt].flatMap((s) => s.items ?? []), log });
 
   // KODE DI GAME YANG SALAH (Des 2026): sumber pihak ketiga mencampur kode AFK
   // Arena Classic & Companions. Pengumuman resmi yang menyebut game sebuah kode

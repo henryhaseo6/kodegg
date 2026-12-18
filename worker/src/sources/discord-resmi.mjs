@@ -21,8 +21,9 @@ import { dirname, resolve } from "node:path";
 import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame, modeGame } from "../discord-sumber.mjs";
 import { modeKurung, tanpaLabelMode } from "../discord-mode.mjs";
-import { TINGKAT_KUOTA, infoKuota } from "../discord-kode.mjs";
-import { jumlahSaja } from "../discord-ocr.mjs";
+import { TINGKAT_KUOTA, infoKuota, bukanKode } from "../discord-kode.mjs";
+import { BAHASA_SITUS } from "../discord-bahasa.mjs";
+import { jumlahSaja, konfirmasiTertahan } from "../discord-ocr.mjs";
 
 export const SUMBER = "Discord resmi";
 // Server Discord yang TAK terbukti resmi (discord-sumber.mjs `komunitas`): sumber
@@ -67,10 +68,22 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
     const umurAktif = T ? Math.min(umurMaksMs, T.aktif * 864e5) : umurMaksMs;
     const batasCek = T ? T.cek * 864e5 : 0;
     const tujuan = usia <= umurAktif || (T && usia <= batasCek) ? aktif : lama;
+    // "WINTER25 has expired" / kode yang dicoret: mati sejak pengumuman ini. Hanya kode yang
+    // memang pernah kita catat dari Discord; nama asing tak masuk arsip.
+    for (const x of p.kodeMati ?? []) {
+      for (const g of keluargaGame(p.game)) for (const m of [aktif, lama]) {
+        const d = m.get(g), i = d ? d.findIndex((y) => y.code.toLowerCase() === String(x).toLowerCase()) : -1;
+        if (i < 0) continue;
+        const [y] = d.splice(i, 1);
+        mati.push({ ...y, endsAt: y.endsAt && Date.parse(y.endsAt) < t ? y.endsAt : new Date(t).toISOString() });
+      }
+    }
     const cekKuota = !!T && usia > umurAktif && usia <= batasCek;
     for (const k of p.kode ?? []) {
       // Catatan feed lama yang terlanjur memuat jumlah hadiah sebagai kode gambar.
-      if (k.dariGambar && jumlahSaja(k.code)) continue;
+      // Pagar terakhir untuk semua jalur: tanggal, jumlah hadiah, nama berkas, zona waktu.
+      if (k.dariGambar && (jumlahSaja(k.code) || bukanKode(k.code, { lepas: true }))) continue;
+      if (bukanKode(k.code)) continue;
       // Server ber-mode (AFK Arena): kode bisa milik game lain dari server yang
       // sama (k.game, dari label CLASSIC/COMPANIONS atau channel asal).
       const g = k.game ?? p.game;
@@ -81,6 +94,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(k.permanen ? { permanen: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
         ...(p.komunitas ? { komunitas: true } : {}),
+        ...(p.bahasa ? { bahasa: p.bahasa } : {}),
         ...(T ? { kuota: p.kuota ?? 1 } : {}),
         ...(T && (p.kuotaJumlah ?? infoKuota(p.cuplikan)?.jumlah) ? { kuotaJumlah: p.kuotaJumlah ?? infoKuota(p.cuplikan).jumlah } : {}),
         ...(T && (p.kuotaSegera ?? infoKuota(p.cuplikan)?.segera) ? { kuotaSegera: true } : {}),
@@ -104,6 +118,9 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         if (i < 0) continue;
         item.reward ??= d[i].reward;
         if (!k.permanen) item.endsAt ??= d[i].endsAt; // "permanent" di pengumuman baru menang
+        // Kode yang sama diumumkan lagi dalam bahasa lain (Wuthering Waves 7 bahasa, menit
+        // yang sama): tautan sumber tetap ke pengumuman Inggris/Indonesia.
+        if (item.bahasa && !BAHASA_SITUS.has(item.bahasa) && !(d[i].bahasa && !BAHASA_SITUS.has(d[i].bahasa)) && t - Date.parse(d[i].date) <= 7 * 864e5) { item.url = d[i].url; delete item.bahasa; if (d[i].bahasa) item.bahasa = d[i].bahasa; }
         d.splice(i, 1);
       }
       for (const daftar of [mati, habis]) {
@@ -148,10 +165,13 @@ export async function bacaVoteKuota(path) {
   }
 }
 
-export async function fetchDiscordResmi({ games, feedPath, votePath = feedPath && resolve(dirname(feedPath), "vote-kuota.json"), now = Date.now(), log = () => {} }) {
+// `itemLain`: item sumber teks lain — memastikan kode gambar yang ditahan karena huruf
+// kembar O/0, I/1 (konfirmasiTertahan).
+export async function fetchDiscordResmi({ games, feedPath, itemLain = [], votePath = feedPath && resolve(dirname(feedPath), "vote-kuota.json"), now = Date.now(), log = () => {} }) {
   const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0, lama: [], habisItems: [] };
   const vote = votePath ? await bacaVoteKuota(votePath) : {};
   const feed = await bacaFeed(feedPath);
+  if (itemLain.length && feed.pesan?.length) feed.pesan = konfirmasiTertahan(feed.pesan, itemLain);
   const { aktif, lama, mati, habis } = kodeDiscord(feed, { platform: "mobile", now, divote: new Set(Object.keys(vote)) });
   // Game yang SATU-SATUNYA sumbernya Discord resmi (games.mjs codeSource "discord",
   // mis. The Legend of Neverland sejak redeem-code-tracker dicabut 17 Des 2026):

@@ -430,7 +430,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
     const r = kodeDariPengumuman(p.teks, { asal: p.server, waktu: p.waktu });
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
     if (p.kode) {
-      const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu);
+      const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu, p.server, p.kode.map((k) => k.code));
       r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
     }
     return {
@@ -443,9 +443,9 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       manual: true,
       kode: r.kode,
       ...(r.semuaLamaMati ? { semuaLamaMati: true } : {}),
-      ...((p.kuota ?? tingkatKuota(p.teks) ?? (p.segeraMati ? 1 : null)) ? { kuota: p.kuota ?? tingkatKuota(p.teks) ?? 1 } : {}),
-      ...(infoKuota(p.teks)?.jumlah ? { kuotaJumlah: infoKuota(p.teks).jumlah } : {}),
-      ...(infoKuota(p.teks)?.segera ? { kuotaSegera: true } : {}),
+      ...((p.kuota ?? tingkatKuota(p.teks, p.server) ?? (p.segeraMati ? 1 : null)) ? { kuota: p.kuota ?? tingkatKuota(p.teks, p.server) ?? 1 } : {}),
+      ...(infoKuota(p.teks, p.server)?.jumlah ? { kuotaJumlah: infoKuota(p.teks, p.server).jumlah } : {}),
+      ...(infoKuota(p.teks, p.server)?.segera ? { kuotaSegera: true } : {}),
       ...(p.mati ? { mati: true } : {}),
       // Server komunitas (discord-sumber.mjs) → sumber "Discord komunitas".
       ...(SERVER_RESMI.find((s) => s.game === p.game)?.komunitas ? { komunitas: true } : {}),

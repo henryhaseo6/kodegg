@@ -16,7 +16,12 @@ export const API = "https://discord.com/api/v10";
 // Discord mewajibkan User-Agent bot berformat "DiscordBot ($url, $versi)".
 export const UA_DISCORD = "DiscordBot (https://kodegg.com, 1.0)";
 
-/** Teks lengkap sebuah pesan: isi + embed (judul, deskripsi, field). */
+/** Semua komponen pesan (bersarang di container/section), urut tampil. */
+function komponen(daftar) {
+  return (daftar ?? []).flatMap((k) => (k ? [k, ...komponen(k.components), ...(k.accessory ? komponen([k.accessory]) : [])] : []));
+}
+
+/** Teks lengkap sebuah pesan: isi + embed (judul, deskripsi, field) + komponen. */
 export function teksPesan(m) {
   const bagian = [];
   // Pesan yang di-FORWARD (Anime Crusaders X: "Forwarded — @Code Campers New Code:
@@ -27,13 +32,20 @@ export function teksPesan(m) {
     for (const e of x.embeds ?? []) {
       bagian.push(e.title ?? "", e.description ?? "");
       for (const f of e.fields ?? []) bagian.push(f.name ?? "", f.value ?? "");
+      // Kaki embed kadang memuat masa berlaku; selebihnya nama pencermin tweet.
+      if (/\b(?:valid|expir|until|code)/i.test(e.footer?.text ?? "")) bagian.push(e.footer.text);
     }
+    // Pesan gaya baru (Components V2) menaruh SELURUH isinya di komponen: `content`
+    // dan `embeds`-nya kosong, jadi tanpa ini pengumumannya terbaca hampa.
+    for (const k of komponen(x.components)) if (typeof k.content === "string") bagian.push(k.content);
   }
   // Pencermin tweet (TweetShift) meloloskan tanda baca dengan garis miring terbalik:
   // "RC\\: TQR1LHVMAJ", "Valid until\\: 2027/1/17 23\\:59 \\(UTC\\+9\\)". Di layar garis
   // miringnya tak tampak, tapi pembaca kode gagal karenanya (Tears of Themis 18 Des
   // 2026: kode aslinya terlewat, lalu jumlah hadiah di banner terbaca sebagai kode).
-  return bagian.filter(Boolean).join("\n").replace(/\\([!-/:-@[-`{-~])/g, "$1");
+  return bagian.filter(Boolean).join("\n").replace(/\\([!-/:-@[-`{-~])/g, "$1")
+    // Tautan markdown: yang dibaca labelnya ("[Redeem here](https://…)").
+    .replace(/\r\n?/g, "\n");
 }
 
 const BENTUK = /^[A-Za-z0-9][A-Za-z0-9_!.\-]{2,59}$/;
@@ -80,6 +92,11 @@ export function kandidatKode(teks) {
   return hasil;
 }
 
+/** Pengumuman aslinya sudah DIHAPUS developer (flag SOURCE_MESSAGE_DELETED, atau isinya pengganti Discord). */
+export const asalDihapus = (m) => !!((m?.flags ?? 0) & 8) || /^\[Original Message Deleted\]$/i.test(String(m?.content ?? "").trim());
+/** ID semu untuk waktu tertentu (snowflake) — `after` pada ambilPesan. */
+export const idWaktu = (ms) => String((BigInt(Math.max(0, Math.floor(ms - 1420070400000)))) << 22n);
+
 /** Server asal pesan yang di-Follow (message_reference), dipetakan ke game. */
 export function asalPesan(m, peta) {
   const ref = m?.message_reference;
@@ -92,6 +109,7 @@ export function asalPesan(m, peta) {
     server: s?.server ?? m?.author?.username ?? null,
     url: ref.channel_id && ref.message_id ? `https://discord.com/channels/${ref.guild_id}/${ref.channel_id}/${ref.message_id}` : null,
     ...(s?.mode ? { mode: s.mode } : {}),
+    ...(s?.wilayah ? { wilayah: true } : {}),
     ...(s?.komunitas ? { komunitas: true } : {}),
   };
 }
@@ -103,12 +121,17 @@ export function asalPesan(m, peta) {
  */
 export function gambarPesan(m, maks = 4) {
   const url = [];
-  for (const a of m?.attachments ?? []) {
-    if (/^image\//i.test(a.content_type ?? "") || /\.(png|jpe?g|webp|gif)(\?|$)/i.test(a.filename ?? a.url ?? "")) url.push(a.url);
-  }
-  for (const e of m?.embeds ?? []) {
-    if (e.image?.url) url.push(e.image.url);
-    else if (e.type === "image" && e.thumbnail?.url) url.push(e.thumbnail.url);
+  // Pesan yang di-forward menyimpan gambarnya di message_snapshots.
+  for (const x of [m, ...(m?.message_snapshots ?? []).map((s) => s?.message)]) {
+    for (const a of x?.attachments ?? []) {
+      if (/^image\//i.test(a.content_type ?? "") || /\.(png|jpe?g|webp|gif)(\?|$)/i.test(a.filename ?? a.url ?? "")) url.push(a.url);
+    }
+    for (const e of x?.embeds ?? []) {
+      if (e.image?.url) url.push(e.image.url);
+      else if (e.type === "image" && e.thumbnail?.url) url.push(e.thumbnail.url);
+    }
+    // Components V2: galeri media (type 12) — attachment:// merujuk lampiran di atas.
+    for (const k of komponen(x?.components)) for (const i of k.items ?? []) if (/^https?:/.test(i.media?.url ?? "")) url.push(i.media.url);
   }
   return [...new Set(url.filter(Boolean))].slice(0, maks);
 }

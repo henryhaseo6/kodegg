@@ -119,7 +119,7 @@ test("Pear-Pal Infinity Nikki: kotak kode ```…``` dan beberapa 'Expires' — t
   // Tanggal sesudah tiap kode (gaya tweet): kode memakai tanggal di bawahnya.
   const t = kodeDariPengumuman("Redeem Code 1:\nAAAA1111\nValid until: Dec 20, 2026\n\nRedeem Code 2:\nBBBB2222\nValid until: Dec 25, 2026", { asal: "x" });
   assert.deepEqual(t.kode.map((k) => k.endsAt.slice(0, 10)), ["2026-12-20", "2026-12-25"]);
-  assert.deepEqual(semuaBerlaku("Valid until: Dec 20, 2026 lalu Expires: <t:1798732740:f>").map((x) => x.iso), ["2026-12-20T23:59:59.000Z", "2026-12-31T15:59:00.000Z"]);
+  assert.deepEqual(semuaBerlaku("Valid until: Dec 20, 2026\nExpires: <t:1798732740:f>").map((x) => x.iso), ["2026-12-20T23:59:59.000Z", "2026-12-31T15:59:00.000Z"]);
 });
 
 test("tweet NIKKE: daftar bernomor, kode 「」, 'Until 24 Nov, 23:59' dan '~ 7/22 23:59' (UTC+9)", () => {
@@ -413,7 +413,7 @@ test("TLoN: format pengumuman kode The Legend of Neverland", () => {
   // Kode tebal membuka pesan, kalimat sesudahnya menyebut kode
   assert.deepEqual(k("**BLKWHT**\n\nWhite and black dye code for you."), [["BLKWHT", null]]);
   // Baris kode diawali emoji di bawah judul "redeem code:"
-  assert.deepEqual(k("To celebrate this milestone, here's a special redeem code:\n🔑 SOFT4TH\n\n📌 Notes:\n1. The redeem code will expire on September 30, 2026, at 23:59."), [["SOFT4TH", "2026-09-30T23:59:59.000Z"]]);
+  assert.deepEqual(k("To celebrate this milestone, here's a special redeem code:\n🔑 SOFT4TH\n\n📌 Notes:\n1. The redeem code will expire on September 30, 2026, at 23:59.", "2026-08-23T16:00:03Z"), [["SOFT4TH", "2026-09-30T23:59:59.000Z"]]);
   // Kode bertanda tepat sesudah "code:" di ujung kalimat panjang
   assert.deepEqual(k("🎃 Get into the Halloween spirit with our special dye code: **DYEWISP** 🕸️\n\n📌 Notes:\n1. The redeem code will expire on 30th Nov, 2025.", "2025-10-09T06:35:02Z"), [["DYEWISP", "2025-11-30T23:59:59.000Z"]]);
   // Kalimat berkode diakhiri 👇 lalu kode; judul "**Note:**" sesudahnya BUKAN kode

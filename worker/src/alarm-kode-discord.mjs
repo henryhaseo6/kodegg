@@ -11,6 +11,9 @@
 //  - dilihat pembaca longgar sebagai kandidat kode baru, tapi ditolak pembaca ketat.
 // Satu issue per pengumuman, tak pernah dibuka ulang (penanda di body).
 
+import { bukanKode, kataUmum } from "./discord-kode.mjs";
+import { cocokDikenal } from "./discord-ocr.mjs";
+
 export const LABEL = "cek-kode";
 export const MAKS_UMUR_MS = 7 * 864e5;
 const TUNGGU_OCR_MS = 3 * 3600e3;
@@ -18,23 +21,30 @@ const TUNGGU_OCR_MS = 3 * 3600e3;
 export const penanda = (id) => `<!-- kodegg-cek-kode:${id} -->`;
 
 /** Pengumuman yang perlu dicek manual, dengan alasannya. */
-export function perluCek(pesan, now = Date.now()) {
+// `dikenal` = Map(game → himpunan kode huruf kecil) yang sudah tercatat: kode yang
+// ditahan tapi sementara itu sudah masuk lewat sumber lain tak perlu dicek lagi.
+export function perluCek(pesan, now = Date.now(), dikenal = null) {
   const hasil = [];
   for (const p of pesan ?? []) {
     if (p.jenis === "follow" || p.manual) continue;
     const umur = now - (Date.parse(p.waktu ?? "") || 0);
     if (umur > MAKS_UMUR_MS) continue;
     const alasan = [];
-    for (const r of p.ragu ?? []) alasan.push(`kode \`${r.code}\` — ${r.alasan}`);
+    const tercatat = [...(dikenal?.get(p.game) ?? [])];
+    const beres = (k) => !!k && (tercatat.includes(String(k).toLowerCase()) || !!cocokDikenal(String(k), tercatat));
+    for (const r of p.ragu ?? []) if (!beres(r.code)) alasan.push(`kode \`${r.code}\` — ${r.alasan}`);
     if (p.ocr?.selesai) {
-      for (const r of p.ocr.ragu ?? []) alasan.push(r.teks ? `bacaan gambar \`${r.teks}\` — ${r.alasan}` : r.alasan);
-      if (!(p.kode ?? []).length && !(p.ocr.ragu ?? []).length) alasan.push("gambar sudah dibaca OCR tapi tak ada kode yang lolos (huruf hias / kode tak terdeteksi)");
+      for (const r of p.ocr.ragu ?? []) if (!beres(r.calon)) alasan.push(r.teks ? `bacaan gambar \`${r.teks}\` — ${r.alasan}` : r.alasan);
+      // `tanpaKode`: gambarnya sama sekali tak bicara soal kode → bukan kegagalan baca.
+      if (!(p.kode ?? []).length && !(p.ocr.ragu ?? []).length && !p.ocr.tanpaKode) alasan.push("gambar sudah dibaca OCR tapi tak ada kode yang lolos (huruf hias / kode tak terdeteksi)");
     } else if (p.gambar > 0) {
       if ((p.ocr?.coba ?? 0) >= 3) alasan.push(`gambar gagal dibaca OCR 3× — ${p.ocr?.galat ?? "galat tak diketahui"}`);
       else if (umur > TUNGGU_OCR_MS) alasan.push("gambar belum dibaca OCR lebih dari 3 jam (job ocr-gambar tak jalan?)");
     }
     const resmi = new Set((p.kode ?? []).map((k) => k.code.toLowerCase()));
-    const ditolak = (p.kandidat ?? []).filter((k) => k.status === "baru" && !resmi.has(String(k.kode).toLowerCase()));
+    // Yang oleh pengumumannya sendiri dinyatakan mati / bukan kode hadiah: memang ditolak.
+    const bukan = new Set([...(p.kodeMati ?? []), ...(p.bukanKode ?? [])].map((k) => String(k).toLowerCase()));
+    const ditolak = (p.kandidat ?? []).filter((k) => k.status === "baru" && !resmi.has(String(k.kode).toLowerCase()) && !bukan.has(String(k.kode).toLowerCase()) && !bukanKode(k.kode, { lepas: true }) && !kataUmum(k.kode));
     if (ditolak.length) alasan.push(`kandidat kode baru ${ditolak.map((k) => `\`${k.kode}\``).join(", ")} terlihat, tapi tak lolos pembaca ketat`);
     if (alasan.length) hasil.push({ p, alasan });
   }
@@ -72,10 +82,10 @@ export function isiIssue({ p, alasan }, { mention = null, runUrl = null } = {}) 
 }
 
 /** Issue yang perlu DIBUKA: yang belum pernah punya issue (penanda tak ada di issue mana pun). */
-export function rencanaCekKode(pesan, issues, { now = Date.now(), maks = 5, ...opsi } = {}) {
+export function rencanaCekKode(pesan, issues, { now = Date.now(), maks = 5, dikenal = null, ...opsi } = {}) {
   const sudah = new Set();
   for (const i of issues ?? []) for (const [, id] of String(i.body ?? "").matchAll(/<!-- kodegg-cek-kode:([^ ]+) -->/g)) sudah.add(id);
-  return perluCek(pesan, now)
+  return perluCek(pesan, now, dikenal)
     .filter((x) => !sudah.has(x.p.id))
     .slice(0, maks)
     .map((x) => ({ id: x.p.id, ...isiIssue(x, opsi) }));

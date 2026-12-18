@@ -8,6 +8,7 @@
 import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { kodeKita } from "./baca-discord.mjs";
 import { rencanaCekKode, LABEL } from "./src/alarm-kode-discord.mjs";
 
 const FEED = resolve(dirname(fileURLToPath(import.meta.url)), "data", "discord-feed.json");
@@ -39,7 +40,9 @@ async function main() {
     console.log("alarm cek-kode: feed Discord belum ada — lewati.");
     return;
   }
+  const kita = await kodeKita().catch(() => null);
   const opsi = {
+    dikenal: kita && new Map([...kita].map(([g, m]) => [g, new Set(m.keys())])),
     mention: process.env.GITHUB_REPOSITORY_OWNER || null,
     runUrl: process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL ?? "https://github.com"}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}` : null,
   };

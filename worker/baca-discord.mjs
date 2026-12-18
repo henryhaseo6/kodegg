@@ -18,7 +18,7 @@
 import { readFile, writeFile, appendFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan } from "./src/sources/discord.mjs";
+import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan, asalDihapus, idWaktu } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
 import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, KODE_MAKS } from "./src/discord-kode.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
@@ -28,6 +28,13 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
 const OUT = resolve(DATA, "discord-feed.json");
 const SIMPAN_HARI = 30;
+// Naikkan bila cara membaca TEKS berubah: run lengkap berikutnya membaca ulang semua
+// pengumuman BACA_ULANG_VERSI_HARI terakhir dari Discord (cuplikan di feed cuma 280 huruf).
+export const VERSI_BACA = 2;
+const BACA_ULANG_VERSI_HARI = 14;
+// Tiap run lengkap juga membaca ulang yang terakhir N hari: developer mengedit kode yang
+// salah ketik atau menghapus pengumuman yang keliru, dan Discord ikut mengubah salinannya.
+const BACA_ULANG_HARI = 3;
 const MAKS_PESAN = 1000;
 
 const baca = async (p, awal) => {
@@ -82,7 +89,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // ikut dicatat (dulu kosong, jadi daftar Follow tampil tanpa nama game).
   const asal = asalPesan(m, PETA_SERVER);
   if (m.type === 12) return { id: m.id, waktu: m.timestamp ?? null, jenis: "follow", game: asal?.game ?? null, platform: asal?.platform ?? null, server: m.content ?? null, kandidat: [] };
-  const teks = teksPesan(m);
+  // Pengumuman aslinya dihapus developer → kodenya ditarik (biasanya keliru/salah ketik).
+  const dihapus = asalDihapus(m);
+  const teks = dihapus ? "" : teksPesan(m);
   const channelAsal = m.author?.username ?? "";
   // Server yang menaungi beberapa game (AFK Arena Classic + Companions):
   // channel ber-mode menentukan game seluruh pesannya.
@@ -94,8 +103,8 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   const resmi = kodeDariPengumuman(teks, { asal: channelAsal, waktu: m.timestamp });
   let kode = resmi.kode;
   // Tingkat kuota (TINGKAT_KUOTA di discord-kode.mjs): 1–3, atau null.
-  let kuota = tingkatKuota(teks);
-  let kuotaInfo = kuota ? infoKuota(teks) : null;
+  let kuota = tingkatKuota(teks, channelAsal);
+  let kuotaInfo = kuota ? infoKuota(teks, channelAsal) : null;
   // Kode dikirim TERSENDIRI sesudah pesan pengantarnya (HI3 #glb-exchange-codes:
   // "Here is the code for 350 from Hyperion Lounge…" lalu "CHIEFMEDIC").
   if (!kode.length) {
@@ -124,6 +133,8 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   }
   // Kode lebih panjang dari batas KodeGG → tak dipasang, tapi dialarmkan (email).
   for (const x of resmi.kepanjangan ?? []) ragu.push({ code: x, alasan: `bentuknya kode tapi ${x.length} huruf — lebih dari batas ${KODE_MAKS}; cek manual` });
+  // Kata berbentuk kode di kalimat soal kode yang tak terbaca aturan mana pun.
+  for (const x of resmi.mungkin ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "berbentuk kode di kalimat soal kode, tapi polanya belum dikenal pembaca" });
   if (asal?.mode) {
     kode = kode.flatMap((k) => {
       const g = gameKodeTeks(teks, k.code, { mode: asal.mode, kanalGame, bawaan: asal.game });
@@ -138,8 +149,11 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // URL gambarnya tak disimpan — URL CDN Discord kedaluwarsa; job itu mengambil
   // ulang pesannya lewat `kanal` + `id`.
   // Pesan kode tersendiri ("7THJOURNEY") ikut wilayah pengantarnya.
-  const wilayah = wilayahTeks(teks) ?? (kode.length && !resmi.kode.length && sebelumnya?.wilayah && Date.parse(m.timestamp ?? "") - (Date.parse(sebelumnya.waktu ?? "") || 0) <= JEDA_PENGANTAR_MS ? sebelumnya.wilayah : null);
-  const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward));
+  // Hanya server yang memang membagi kodenya per wilayah (7DS Grand Cross): Wuthering
+  // Waves / Tears of Themis juga mengumumkan dalam bahasa Jepang/Korea, tapi kodenya global.
+  const wilayah = !asal?.wilayah ? null : wilayahTeks(teks) ?? (kode.length && !resmi.kode.length && sebelumnya?.wilayah && Date.parse(m.timestamp ?? "") - (Date.parse(sebelumnya.waktu ?? "") || 0) <= JEDA_PENGANTAR_MS ? sebelumnya.wilayah : null);
+  // Juga bila masa berlakunya tak disebut di teks (game mobile: sering hanya di banner).
+  const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward) || (asal?.platform === "mobile" && kode.every((k) => !k.endsAt && !k.permanen)));
   const gambar = resmi.konteks && perluOcr ? gambarPesan(m).length : 0;
   return {
     id: m.id,
@@ -159,12 +173,55 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     // Pengumuman berbahasa Jepang/Korea di server multi-wilayah (7DS: Global/JP/KR)
     // → kodenya "Hanya server JP/KR" kecuali diumumkan juga untuk global.
     ...(wilayah ? { wilayah } : {}),
+    ...(resmi.bahasa ? { bahasa: resmi.bahasa } : {}),
+    // Kode yang DINYATAKAN mati oleh pengumuman ini ("X has expired", dicoret), dan kode
+    // toko/kreator yang bukan kode hadiah.
+    ...(resmi.mati?.length ? { kodeMati: resmi.mati } : {}),
+    ...(resmi.bukan?.length ? { bukanKode: resmi.bukan } : {}),
+    ...(dihapus ? { dihapus: true } : {}),
     // Server yang tak terbukti resmi: kodenya bersumber "Discord komunitas".
     ...(asal?.komunitas ? { komunitas: true } : {}),
     ...(gambar ? { gambar, kanal: m.channel_id ?? null } : {}),
     kandidat: kandidatKode(teks).map((kode) => ({ kode, status: kenal?.get(kode.toLowerCase()) ?? "baru" })),
     cuplikan: teks.replace(/\s+/g, " ").trim().slice(0, 280),
   };
+}
+
+/** Isi catatan yang menentukan tampilan situs — untuk tahu apakah baca ulang mengubah sesuatu. */
+const inti = (p) => JSON.stringify([(p.kode ?? []).filter((k) => !k.dariGambar).map((k) => [k.code, k.reward ?? null, k.endsAt ?? null, k.game ?? null, !!k.permanen]), p.kodeMati ?? [], p.semuaLamaMati ?? false, p.kuota ?? null, p.kuotaJumlah ?? null, p.wilayah ?? null, (p.ragu ?? []).map((r) => r.code), p.dihapus ?? false, p.cuplikan]);
+
+/**
+ * Gabungkan hasil BACA ULANG (`ulang`, catatan segar untuk pesan yang sudah tercatat) ke
+ * feed. Hasil OCR yang sudah ada dipertahankan: kode dari gambar, hadiah & masa berlaku
+ * dari gambar. Murni. → { pesan, berubah: catatan yang isinya berubah }
+ */
+export function gabungUlang(lama, ulang) {
+  const baru = new Map((ulang ?? []).map((p) => [p.id, p]));
+  const berubah = [];
+  const pesan = (lama ?? []).map((p) => {
+    const u = baru.get(p.id);
+    if (!u || p.jenis === "follow") return p;
+    let kode = u.kode ?? [];
+    if (!u.dihapus) {
+      const dulu = p.kode ?? [];
+      if (!kode.length) kode = dulu.filter((k) => k.dariGambar);
+      else kode = kode.map((k) => {
+        const d = dulu.find((x) => x.code === k.code);
+        return { ...k, ...(d?.hadiahDariGambar && !k.reward ? { reward: d.reward, hadiahDariGambar: true } : {}), ...(d?.berlakuDariGambar && !k.endsAt && !k.permanen ? { endsAt: d.endsAt, berlakuDariGambar: true } : {}) };
+      });
+    }
+    const h = {
+      ...u, kode,
+      ...(p.ocr && !u.dihapus ? { ocr: p.ocr } : {}),
+      ...(p.ocr && !u.kuota && p.kuota && !u.dihapus ? { kuota: p.kuota, ...(p.kuotaJumlah ? { kuotaJumlah: p.kuotaJumlah } : {}), ...(p.kuotaSegera ? { kuotaSegera: true } : {}) } : {}),
+    };
+    // Teks yang kini terbaca kodenya tak perlu OCR lagi kecuali memang diminta `u`.
+    if (p.ocr && p.gambar && !h.gambar && !h.kode.length) { h.gambar = p.gambar; h.kanal = p.kanal; }
+    if (inti(p) === inti(h) && JSON.stringify(p.kandidat ?? []) === JSON.stringify(h.kandidat ?? [])) return p;
+    if (inti(p) !== inti(h)) berubah.push(h);
+    return h;
+  });
+  return { pesan, berubah };
 }
 
 /**
@@ -216,11 +273,19 @@ async function main() {
   // Format lama menyimpan satu `lastId` untuk channel utama.
   const lastIds = { ...(lama.lastId ? { [channel]: lama.lastId } : {}), ...(lama.lastIds ?? {}) };
   const mentah = [];
+  // Run lengkap: mulai dari N hari ke belakang supaya pengumuman yang diedit/dihapus
+  // ikut terbaca; jalur cepat (--cek) hanya yang baru.
+  const versiBaru = (lama.versi ?? 1) < VERSI_BACA;
+  const mundur = cek || !lama.updatedAt ? null : idWaktu(Date.now() - (versiBaru ? BACA_ULANG_VERSI_HARI : BACA_ULANG_HARI) * 864e5);
+  const idLama = new Set(lama.pesan.map((p) => p.id));
   for (const ch of daftar) {
     try {
-      const m = await ambilPesan({ token, channel: ch, after: lastIds[ch] ?? null });
-      if (m.length) lastIds[ch] = m.at(-1).id;
-      mentah.push(...m);
+      const akhir = lastIds[ch] ?? null;
+      const dari = akhir && mundur && BigInt(mundur) < BigInt(akhir) ? mundur : akhir;
+      const m = await ambilPesan({ token, channel: ch, after: dari, ...(dari === akhir ? {} : { maksHalaman: 30 }) });
+      if (m.length && (!akhir || BigInt(m.at(-1).id) > BigInt(akhir))) lastIds[ch] = m.at(-1).id;
+      // Pesan lama yang sudah tak tercatat (terbuang dari feed) tak dihidupkan lagi.
+      mentah.push(...m.filter((x) => !akhir || BigInt(x.id) > BigInt(akhir) || idLama.has(x.id)));
     } catch (e) {
       console.log(`::warning title=Feed Discord gagal::channel ${ch}: ${sebabGagal(e)}`);
     }
@@ -229,13 +294,16 @@ async function main() {
   const kita = await kodeKita();
   // Catatan terakhir per channel ASAL (untuk kode yang dikirim tersendiri).
   const terakhir = new Map();
-  for (const p of lama.pesan) if (p.jenis !== "follow" && kanalAsal(p)) terakhir.set(kanalAsal(p), p);
-  const baru = mentah.map((m) => {
+  const pertama = mentah[0]?.id ?? null;
+  for (const p of lama.pesan) if (p.jenis !== "follow" && kanalAsal(p) && (!pertama || BigInt(p.id) < BigInt(pertama))) terakhir.set(kanalAsal(p), p);
+  const semua = mentah.map((m) => {
     const ref = m.message_reference?.channel_id ?? null;
     const p = catatPesan(m, kita, { sebelumnya: ref ? terakhir.get(ref) ?? null : null });
     if (ref && p.jenis !== "follow") terakhir.set(ref, p);
     return p;
   });
+  const baru = semua.filter((p) => !idLama.has(p.id));
+  const { pesan: pesanLama, berubah } = gabungUlang(lama.pesan, semua.filter((p) => idLama.has(p.id)));
   if (cek) {
     const alasan = pemicuCepat(baru, kita);
     console.log(`Jalur cepat Discord: ${baru.length} pesan baru sejak run bot terakhir${alasan.length ? ` → PICU run bot lengkap: ${alasan.join("; ")}` : " — tak ada kode baru"}`);
@@ -243,16 +311,17 @@ async function main() {
     return;
   }
   const batas = Date.now() - SIMPAN_HARI * 864e5;
-  const pesan = [...lama.pesan, ...baru].filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
-  if (baru.length === 0 && lama.updatedAt) {
+  const pesan = [...pesanLama, ...baru].filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
+  for (const p of berubah) console.log(`  ↻ ${p.server ?? p.game} (${p.id}) dibaca ulang${p.dihapus ? " — DIHAPUS developer, kodenya ditarik" : ""}: ${(p.kode ?? []).map((k) => k.code).join(", ") || "tanpa kode"}${p.kodeMati ? ` · mati: ${p.kodeMati.join(", ")}` : ""}`);
+  if (baru.length === 0 && !berubah.length && !versiBaru && lama.updatedAt) {
     console.log("Feed Discord: tak ada pengumuman baru.");
     return; // jangan ubah berkas (hemat commit)
   }
-  await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), channel: daftar, lastIds, pesan }, null, 1) + "\n");
+  await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), versi: VERSI_BACA, channel: daftar, lastIds, pesan }, null, 1) + "\n");
   // Kode resmi baru → langkah commit men-DEPLOY situs (lihat update-codes.yml). Kode
   // Discord ROBLOX tak masuk new-roblox-codes.json (ditampilkan situs langsung dari
   // feed), jadi tanpa ini baru tayang di jam deploy lantai berikutnya (s.d. ±3 jam).
-  const resmiBaru = kodeResmiBaru(baru, kita);
+  const resmiBaru = kodeResmiBaru([...baru, ...berubah], kita);
   if (resmiBaru.length) console.log(`  ★ ${resmiBaru.length} kode resmi baru dari Discord → situs dideploy: ${resmiBaru.join(", ")}`);
   if (process.env.GITHUB_ENV) await appendFile(process.env.GITHUB_ENV, `DISCORD_KODE_BARU=${resmiBaru.length}\n`);
   const follow = baru.filter((p) => p.jenis === "follow");
@@ -260,7 +329,7 @@ async function main() {
   const tanpaGame = baru.filter((p) => p.jenis !== "follow" && !p.game).length;
   const kodeBaru = baru.flatMap((p) => p.kandidat.filter((k) => k.status === "baru").map((k) => `${p.game ?? "?"}:${k.kode}`));
   console.log(`✓ Feed Discord (${daftar.length} channel): ${baru.length - follow.length} pengumuman baru${tanpaGame ? ` (${tanpaGame} dari server di luar daftar)` : ""}, kandidat kode belum dikenal: ${kodeBaru.length ? kodeBaru.join(", ") : "-"}`);
-  const bergambar = baru.filter((p) => p.gambar);
+  const bergambar = [...baru, ...berubah].filter((p) => p.gambar && !p.ocr?.selesai);
   if (bergambar.length) console.log(`  🖼 ${bergambar.length} pengumuman kodenya hanya di gambar → dibaca OCR (job macOS): ${bergambar.map((p) => p.game ?? p.server).join(", ")}`);
   for (const p of baru) for (const r of p.ragu ?? []) console.log(`::notice title=Kode Discord ragu::${p.server ?? "?"} ${r.code} — ${r.alasan}`);
 }
