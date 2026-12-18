@@ -1,7 +1,7 @@
 // Pengumuman update game dari Discord resmi (src/update-resmi.mjs, baca-update.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { gabungUpdate, kodeNyasar, pangkasDibaca, periksa, pilihCalon, sampaiKapan, sidik, siapTeks, waktuId } from "../src/update-resmi.mjs";
+import { gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sidik, siapTeks, waktuId, waktuRelatif } from "../src/update-resmi.mjs";
 import { channelFeed, idWaktu } from "../src/sources/discord.mjs";
 import { ringkas } from "../baca-update.mjs";
 
@@ -59,6 +59,26 @@ test("pagar: istilah game tak boleh diterjemahkan di versi Indonesia", () => {
   const x = { judul_en: "Holy Flower Fairy Selection Pool updated", isi_en: "Scarlet Bloom and Peony are in the pool.", isi_id: "Scarlet Bloom dan Peony tersedia.", istilah: ["Holy Flower Fairy Selection Pool", "Scarlet Bloom", "Peony"] };
   assert.match(periksa(h("1", { ...x, judul_id: "Pool Pemilihan Holy Flower Fairy diperbarui" }), t).alasan, /diterjemahkan/);
   assert.equal(periksa(h("1", { ...x, judul_id: "Holy Flower Fairy Selection Pool diperbarui" }), t).ok, true);
+});
+
+test("pagar: waktu relatif ditolak, lama waktu & nama resmi tidak", () => {
+  for (const s of ["Chapter Embers of the Everbright dirilis dalam 5 hari", "arrives in 5 days", "Event berakhir 3 hari lagi", "Update besok", "Maintenance hari ini", "Banner minggu depan", "Ends tomorrow", "Live this weekend", "Update released today", "2 days left", "hadir dalam beberapa jam"])
+    assert.ok(waktuRelatif(s), s);
+  for (const s of ["Login 7 hari untuk hadiah", "Log in for 7 days", "Selesaikan dalam 3 hari", "Finish it within 3 days", "Maintenance 22 Desember 2026", "Sudah bisa dimainkan sekarang", "Christmas P1 sudah rilis", "Harinya Sabtu", "x2 drop setiap hari", "Minggu, 20 Desember", "berlaku 14 hari setelah login"])
+    assert.equal(waktuRelatif(s), null, s);
+  assert.equal(waktuRelatif("Event Today's Gift dibuka", ["Today's Gift"]), null);
+  const t = siapTeks("Wuthering Waves: Embers of the Everbright, 5 days to go! The Chapter of the Year arrives on December 22 (UTC+8).");
+  const x = { judul_id: "Embers of the Everbright rilis 22 Desember", judul_en: "Embers of the Everbright arrives December 22", isi_id: "Chapter of the Year hadir 22 Desember (UTC+8).", isi_en: "The Chapter of the Year arrives on December 22 (UTC+8).", istilah: ["Embers of the Everbright", "Chapter of the Year"] };
+  assert.equal(periksa(h("1", x), t).ok, true);
+  assert.match(periksa(h("1", { ...x, judul_en: "Embers of the Everbright arrives in 5 days" }), t).alasan, /waktu relatif "in 5 days"/);
+});
+
+test("versi aturan naik: versi 1 dibaca ulang semua, versi 2 hanya yang memuat waktu relatif", () => {
+  const u = (id, judul) => ({ id, judul: { id: judul, en: judul }, isi: { id: "a", en: "a" } });
+  const dibaca = { 1: "a", 2: "b", 3: "c" }, update = { wuwa: [u("1", "Rilis dalam 5 hari")], gi: [u("2", "Rilis 22 Desember")] };
+  assert.deepEqual(perluDibaca({ dibaca, update }), {});
+  assert.deepEqual(perluDibaca({ versi: 2, dibaca, update }), { 2: "b", 3: "c" });
+  assert.deepEqual(perluDibaca({ versi: 3, dibaca, update }), dibaca);
 });
 
 test("pengumuman yang dibaca ulang tak dianggap kabar yang sudah tayang", async () => {
