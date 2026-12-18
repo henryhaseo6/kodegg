@@ -2,7 +2,9 @@
 //
 // Dulu semua halaman Roblox menulis "… auto-updated from RoCodes": tak memberi alasan
 // mengeklik, malah menyebut situs lain. Kini isinya fakta halaman itu sendiri: berapa kode
-// aktif, kode terbaru + hadiah + tanggalnya, berapa yang dari developer, berapa di arsip.
+// aktif, kode terbaru + hadiah + tanggalnya, berapa yang dari developer. Jumlah kode expired
+// hanya disebut bila tak ada kode aktif (keputusan pemilik situs 18 Des 2026): pencari kode
+// mau yang masih bisa dipakai, dan "17 aktif, plus 229 expired" justru terlihat jelek.
 // Tanggalnya tanggal KODE, bukan hari ini, jadi teksnya hanya berubah bila isinya berubah.
 
 export const MAKS_DESKRIPSI = 155;
@@ -20,7 +22,7 @@ const tgl = (ms, lang) => new Date(ms).toLocaleDateString(lang === "id" ? "id-ID
  * @param {boolean} [o.redeem]  game mobile: "kode redeem X" / "X redeem codes"
  * @param {number} o.aktif      jumlah kode aktif yang TAMPIL di halaman
  * @param {number} [o.resmi]    di antaranya yang diumumkan/ditulis developer
- * @param {number} [o.arsip]
+ * @param {number} [o.arsip]    dipakai hanya bila tak ada kode aktif / gamenya hilang
  * @param {{code:string, reward?:string|null, ms?:number}|null} [o.terbaru] kode terbaru yang bertanggal
  * @param {boolean} [o.hilang]  gamenya sudah tak ada di Roblox
  */
@@ -37,12 +39,10 @@ export function deskripsiKode({ lang, nama, roblox = false, redeem = false, akti
   const segar = terbaru?.ms > 0 && now - terbaru.ms <= TERBARU_MS;
   const baru = (h) => (!segar ? "" : ` (${id ? "terbaru" : "newest"}: ${terbaru.code}${h}, ${tgl(terbaru.ms, lang)})`);
   const dev = !resmi ? "" : resmi === aktif ? (id ? ", semuanya dari developer" : aktif === 1 ? ", straight from the developer" : ", all from the developer") : id ? `, ${resmi} dari developer` : `, ${resmi} from the developer`;
-  const arsipT = !arsip ? "" : id ? `, plus ${arsip} kedaluwarsa` : `, plus ${arsip} expired`;
   return pas([
-    `${kepala(n)}${baru(hadiah)}${dev}${arsipT}. ${cek}`,
-    `${kepala(n)}${baru("")}${dev}${arsipT}. ${cek}`,
-    `${kepala(nama)}${baru("")}${arsipT}. ${cek}`,
-    `${kepala(nama)}${arsipT}. ${cek}`,
+    `${kepala(n)}${baru(hadiah)}${dev}. ${cek}`,
+    `${kepala(n)}${baru("")}${dev}. ${cek}`,
+    `${kepala(nama)}${baru("")}. ${cek}`,
     `${kepala(nama)}. ${cek}`,
   ]);
 }

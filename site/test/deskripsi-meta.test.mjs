@@ -9,15 +9,15 @@ const d = (o) => deskripsiKode({ lang: "en", nama: "Exoria", roblox: true, aktif
 
 test("isi fakta halaman, tanpa menyebut situs lain", () => {
   const o = { resmi: 4, arsip: 33, terbaru: { code: "GUILDUPDATE", ms } };
-  assert.equal(d(o), "12 active Exoria (Roblox) codes (newest: GUILDUPDATE, 18 Dec), 4 from the developer, plus 33 expired. Checked every hour.");
-  assert.equal(d({ ...o, lang: "id" }), "12 kode Exoria (Roblox) aktif (terbaru: GUILDUPDATE, 18 Des), 4 dari developer, plus 33 kedaluwarsa. Dicek tiap jam.");
+  assert.equal(d(o), "12 active Exoria (Roblox) codes (newest: GUILDUPDATE, 18 Dec), 4 from the developer. Checked every hour.");
+  assert.equal(d({ ...o, lang: "id" }), "12 kode Exoria (Roblox) aktif (terbaru: GUILDUPDATE, 18 Des), 4 dari developer. Dicek tiap jam.");
   assert.equal(d({ aktif: 1, resmi: 1, terbaru: { code: "SEASON1", reward: "Free Coins", ms } }), "1 active Exoria (Roblox) code (newest: SEASON1 for Free Coins, 18 Dec), straight from the developer. Checked every hour.");
   assert.equal(d({ roblox: false, redeem: true, lang: "id", aktif: 3 }), "3 kode redeem Exoria aktif. Dicek tiap jam.");
 });
 
 test("tanpa kode aktif, tanpa kode bertanggal, dan game yang hilang", () => {
   assert.equal(d({ aktif: 0, arsip: 1 }), "No active Exoria (Roblox) codes right now. See 1 expired code in the archive. Checked every hour.");
-  assert.equal(d({ arsip: 5 }), "12 active Exoria (Roblox) codes, plus 5 expired. Checked every hour.");
+  assert.equal(d({ arsip: 5 }), "12 active Exoria (Roblox) codes. Checked every hour."); // expired tak disebut bila ada yang aktif
   // Kode terbarunya sudah lama → tak disebut.
   assert.equal(d({ terbaru: { code: "LAMA", ms: ms - 120 * 864e5 } }), "12 active Exoria (Roblox) codes. Checked every hour.");
   assert.match(d({ hilang: true, aktif: 0, arsip: 9 }), /no longer available on Roblox/);
