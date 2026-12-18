@@ -8,7 +8,7 @@ import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
 import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar, jumlahSaja } from "../src/discord-ocr.mjs";
 import { keluargaGame } from "../src/discord-sumber.mjs";
 import { gambarPesan } from "../src/sources/discord.mjs";
-import { kodeDiscord, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum } from "../src/sources/discord-resmi.mjs";
+import { kodeDiscord, petaPindahGame, petaPindahLabel, lepasLabelMode, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum } from "../src/sources/discord-resmi.mjs";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
 import { catatPesan, kanalAsal } from "../baca-discord.mjs";
 import { menunggu, pilihKode, pasangHadiah } from "../baca-gambar-discord.mjs";
@@ -514,4 +514,26 @@ test("jumlah hadiah di banner (x30000) bukan kode — Tears of Themis Snuggy Gif
   const baca = (kode) => [...kodeDiscord({ pesan: [p(kode)] }, { platform: "mobile", now, manual: [] }).aktif.values()].flat().map((k) => k.code);
   assert.deepEqual(baca([{ code: "X30000", reward: null, endsAt: null, dariGambar: true }]), []);
   assert.deepEqual(baca([{ code: "TQR1LHVMAJ", reward: null, endsAt: null }]), ["TQR1LHVMAJ"]);
+});
+
+test("label mode dari situs editorial memindahkan kode ke game yang benar (memuplay '(Companions)', 18 Des 2026)", () => {
+  const it = (code, reward, game = "afka") => ({ game, code, reward, gameName: "AFK Arena" });
+  const items = [it("goafkxdanmachi", "rewards (Classic)"), it("afkxdanmachigo", "rewards (Companions)"), it("AFKCREATOR26R8N5X2", "rewards (Companions)"),
+    it("graveborn", "Gallant Souls"), it("A7F3HZIR3Q", "rewards (Companions)"), it("DUALABEL", "rewards (Classic)"), it("DUALABEL", "rewards (Companions)"),
+    it("LAIN", "Skin (Classic)", "wos")];
+  // A7F3HZIR3Q diumumkan resmi sebagai Classic → label situs kalah.
+  const resmi = [{ game: "afka", code: "A7F3HZIR3Q", keluarga: ["afka", "afkac"] }];
+  const peta = petaPindahLabel(items, resmi);
+  assert.equal(peta.get("afka:afkxdanmachigo"), "afkac");
+  assert.equal(peta.get("afka:afkcreator26r8n5x2"), "afkac");
+  for (const k of ["goafkxdanmachi", "graveborn", "a7f3hzir3q", "dualabel"]) assert.equal(peta.has(`afka:${k}`), false, k);
+  assert.equal([...peta.keys()].some((k) => k.startsWith("wos:")), false);
+
+  const hasil = lepasLabelMode(pindahkanGame(items, peta, { afkac: { name: "AFK Arena: Companions" } }));
+  assert.deepEqual(hasil.slice(0, 4).map((x) => [x.game, x.code, x.reward]), [
+    ["afka", "goafkxdanmachi", null], ["afkac", "afkxdanmachigo", null], ["afkac", "AFKCREATOR26R8N5X2", null], ["afka", "graveborn", "Gallant Souls"]]);
+  assert.equal(hasil[1].gameName, "AFK Arena: Companions");
+  assert.equal(hasil.at(-1).reward, "Skin (Classic)"); // game tanpa mode tak disentuh
+  // Hadiah sungguhan tetap utuh, hanya labelnya yang lepas.
+  assert.equal(lepasLabelMode([it("X1", "Diamonds ×500 (Companions)", "afkac")])[0].reward, "Diamonds ×500");
 });
