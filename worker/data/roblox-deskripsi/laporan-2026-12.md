@@ -1134,3 +1134,62 @@ Kode:
 Ragu: 150KGROUP, 5MVISITS, 15KLIKES, NEWUPDATE
 Catatan AI: Empat kode di bawah judul 'Active Codes' ditulis dengan tanda seru yang menempel di tempat pengumuman kode, jadi tanda serunya ikut disalin sesuai aturan. Versi tanpa '!' dimasukkan ke ragu sebagai pembanding. Hadiah diambil persis dari teks setelah titik dua.
 
+## 2026-12-18 04:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 3 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SEASON1** · Banana Eats — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Banana Eats · 1268 pemain · [deskripsi](https://www.roblox.com/games/4448566543/)
+Versi 2026-12-18 04:03 UTC · berubah +8/−0 baris
+  + `Banana Eats - SEASON REWARDS🎄`
+  + `🎁Use code “SEASON1” for Free Coins!`
+  + `• SEASON EVENT! - Complete 12 Tiers for Free Prizes!`
+  + `• Gift Hunt! - Find presents to unlock tiers faster!`
+  + `• Unlock 6 Exclusive Skins!`
+  + `• New Holiday Skins!`
+  + `• More Skin Upgrades!`
+  + `• MANY Fixes & Improvements!`
+Kode:
+- BARU · **SEASON1** — hadiah: Free Coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Brainrot Tower Defense · 0 pemain · [deskripsi](https://www.roblox.com/games/126676340177272/)
+Versi 2026-12-18 04:03 UTC · berubah +14/−12 baris
+  + `[Mateoo Pass]!`
+  + `🧬 3 New Units!`
+  + `🧂 Raram + Evolution (Mythic)`
+  + `🍯 Garama + Evolution (Mythic)`
+  + `📷 Shpioniro Golubiro + Evolution (Secret)`
+  + `📅 Updates Saturday @ 1 PM EST`
+  + `👍 HUGE UPDATE AT 40,000 LIKES`
+  + `💎 Premium players get 2x gems in the AFK zone!`
+  + `Welcome To Brainrot Tower Defense!`
+  + `🚀 Summon Italian Brainrot animals to fight enemies!`
+  + `🔥 Beat multiple difficulties for rewards!`
+  + `🤩 Level up and evolve animals to make them stronger!`
+  − `🗣️ Welcome to Brainrot Tower Defense`
+  − `👍 Like the game and join the group`
+  − `How to Play:`
+  − `🦈 Place your Brainrot!`
+  − `💰 Defeat enemies to earn money!`
+  − `🚀 Evolve your Brainrot!`
+  − `🎉 Win the battle!!!! 🎉`
+  − `🤼‍♂Invite your friends to help you defend your base!`
+  − `🚀 RELEASE CODE:  bbtd`
+  − `📝Join the Social Links to see Announcement and Updates`
+  − `🛠️ Weekly Updates`
+  − `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. '40,000 LIKES' adalah target like, dan '[Mateoo Pass]' adalah label konten, bukan kode.
+
+### Livetopia · 4341 pemain · [deskripsi](https://www.roblox.com/games/6737970321/)
+Versi 2026-12-18 04:03 UTC · berubah +3/−3 baris
+  + `══ 12/18 UPDATE 252 ══`
+  + `🎅 Discover a festive collection of Christmas avatars and dress up for the holiday season!`
+  + `🎁 The Christmas Pass sale is live—enjoy special holiday discounts!`
+  − `══ 12/04 UPDATE 251 ══`
+  − `❄️ Winter has arrived—Merry Christmas! Celebrate the season in a snowy wonderland!`
+  − `🎄 Celebrate on the icy stage, and welcome back the Christmas Cabin!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. 'Christmas Pass' adalah produk berbayar, bukan kode redeem.
+
