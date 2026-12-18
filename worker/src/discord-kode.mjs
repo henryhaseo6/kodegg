@@ -801,6 +801,22 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   }
   // d) tautan halaman tukar resmi berisi ?code= (bukan toko/top-up).
   for (const [url, x] of s.matchAll(/https?:\/\/[^\s)>\]]*?(?:gift|redemption|redeem)[^\s)>\]]*?[?&]code=([A-Za-z0-9]{4,30})/gi)) if (!/store|shop|pay/i.test(url)) tambah(x);
+  // e) deretan satu kode per baris tanpa label ("CHRISTMAS2026 / CYBERPUNK / iCEQUEEN /
+  // CHRISTMASPARTY", lalu "Redeem the new codes …" — Anime Crusaders X 18 Des 2026). Baris yang
+  // berangka atau di samping kalimat kodenya sudah terbaca aturan lain; sisanya dulu hilang
+  // diam-diam. Syaratnya: baris bersambung, isinya SATU kata berbentuk kode, dan salah satunya
+  // sudah pasti kode.
+  if (konteks) {
+    const satuKata = s.split("\n").map((l) => l.trim().match(new RegExp(`^(?:[•·▸►>➤+-]\\s*)?[*_~\`]*(${KODE})[*_~\`]*$`))?.[1] ?? null);
+    for (let i = 0; i < satuKata.length; i++) {
+      if (!satuKata[i]) continue;
+      let j = i;
+      while (satuKata[j + 1]) j++;
+      const deret = satuKata.slice(i, j + 1).map(rapikan);
+      if (deret.length >= 2 && deret.some((x) => hasil.some((h) => h.code === x))) for (const x of deret) if (jelasLepas(x) && !kataUmum(x)) tambah(x);
+      i = j;
+    }
+  }
   // Kode yang BENTUKNYA seperti jumlah hadiah ("Code: X20") atau alamat: memang ada yang asli
   // (Horse Race X20, BlockSpin X54042, Sakura Stand fidgetspinner.io), tapi hanya 3 dari
   // 52.000+ kode. Selalu DITAHAN → email (permintaan pemilik situs: ragu = cek manual,
