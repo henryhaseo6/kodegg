@@ -1,0 +1,47 @@
+---
+// Tautan ke game yang baru dapat kode & yang paling ramai, di bawah setiap halaman game Roblox
+// (18 Des 2026). Game yang baru dapat kode jadi tertaut dari ribuan halaman sekaligus, supaya
+// mesin pencari cepat menemukannya: 14 Des 2026 ada 2.120 halaman "Discovered – currently not
+// indexed" di Search Console. Teks saja tanpa ikon, supaya ringan. Datanya: loadRobloxTautan.
+const { lang, baru = [], populer = [] } = Astro.props;
+const id = lang === "id";
+const href = (g) => `/${lang}/roblox/${g.slug}/`;
+const tgl = (ms) => new Date(ms).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", timeZone: "Asia/Jakarta" });
+const blok = [
+  { judul: id ? "Baru dapat kode" : "Just got new codes", semua: `/${lang}/roblox/codes-this-week/`, teks: id ? "kode minggu ini" : "this week's codes", game: baru.map((g) => ({ ...g, ket: tgl(g.ms) })) },
+  { judul: id ? "Game Roblox teramai" : "Most played Roblox games", semua: `/${lang}/roblox/`, teks: id ? "semua game" : "all games", game: populer.map((g) => ({ ...g, ket: id ? `${g.aktif} kode` : `${g.aktif} code${g.aktif === 1 ? "" : "s"}` })) },
+].filter((b) => b.game.length);
+---
+
+{blok.length > 0 && (
+  <nav class="tg" aria-label={id ? "Kode game Roblox lain" : "Codes for other Roblox games"}>
+    {blok.map((b) => (
+      <section>
+        <div class="tg-h"><h2>{b.judul}</h2><a href={b.semua}>{b.teks} →</a></div>
+        <ul>
+          {b.game.map((g) => <li><a href={href(g)}>{g.nama}</a><span>{g.ket}</span></li>)}
+        </ul>
+      </section>
+    ))}
+  </nav>
+)}
+
+<style>
+  .tg { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+  .tg section { padding: 20px; min-width: 0; }
+  .tg section + section { border-left: 1px solid var(--line); }
+  .tg-h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+  .tg-h h2 { margin: 0; font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
+  .tg-h a { font-family: var(--mono); font-size: 11px; color: var(--rbx); text-decoration: none; white-space: nowrap; }
+  .tg ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); column-gap: 24px; }
+  .tg li { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 0; border-bottom: 1px solid #10141a; }
+  .tg li a { flex: 1 1 auto; min-width: 0; padding: 8px 0; font-family: var(--mono); font-size: 12.5px; color: var(--txt); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tg li a:hover, .tg-h a:hover { color: var(--rbx); text-decoration: underline; }
+  .tg li span { flex: none; font-family: var(--mono); font-size: 10.5px; color: var(--faint); }
+  @media (max-width: 900px) {
+    .tg { grid-template-columns: minmax(0, 1fr); }
+    .tg section { padding: 18px 14px; }
+    .tg section + section { border-left: 0; border-top: 1px solid var(--line); }
+    .tg li a { padding: 11px 0; }
+  }
+</style>
