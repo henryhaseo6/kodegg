@@ -41,7 +41,9 @@ async function main() {
     return;
   }
   const kita = await kodeKita().catch(() => null);
+  const teks = await readFile(resolve(dirname(FEED), "discord-teks.json"), "utf8").then((x) => JSON.parse(x).teks, () => null);
   const opsi = {
+    teks,
     dikenal: kita && new Map([...kita].map(([g, m]) => [g, new Set(m.keys())])),
     mention: process.env.GITHUB_REPOSITORY_OWNER || null,
     runUrl: process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL ?? "https://github.com"}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}` : null,

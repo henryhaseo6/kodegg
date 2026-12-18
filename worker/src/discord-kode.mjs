@@ -786,6 +786,15 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   }
   // d) tautan halaman tukar resmi berisi ?code= (bukan toko/top-up).
   for (const [url, x] of s.matchAll(/https?:\/\/[^\s)>\]]*?(?:gift|redemption|redeem)[^\s)>\]]*?[?&]code=([A-Za-z0-9]{4,30})/gi)) if (!/store|shop|pay/i.test(url)) tambah(x);
+  // Kode yang BENTUKNYA seperti jumlah hadiah ("Code: X20") atau alamat: memang ada yang asli
+  // (Horse Race X20, BlockSpin X54042, Sakura Stand fidgetspinner.io), tapi hanya 3 dari
+  // 52.000+ kode. Selalu DITAHAN → email (permintaan pemilik situs: ragu = cek manual,
+  // daripada salah sebar kode). "x80" di daftar hadiah tak ikut.
+  const jumlahBerlabel = [];
+  {
+    const rx = /\bcodes?\b[ \t]*[:：=➜→]?[ \t]*(?:is[ \t]+)?[*_`"'“‘([]*(x\d{1,9}|[a-z][a-z0-9-]{3,30}\.(?:io|gg|com|net|org|link))[*_`"'”’)\]]*(?=[ \t]*(?:$|[.!,;:)(|]|[-–—]\s|(?:for|to|and|expires?|valid|until)\b|\p{Extended_Pictographic}))/gimu;
+    for (const [, k] of s.matchAll(rx)) if (![...hasil.map((h) => h.code), ...mati, ...toko, ...jumlahBerlabel].some((x) => x.toLowerCase() === k.toLowerCase())) jumlahBerlabel.push(k);
+  }
   // Masa berlaku. Pesan dengan BEBERAPA tanggal berbeda (Pear-Pal Infinity Nikki:
   // "Expires: 24 Jul … MOMOWISHESNIKKILISTENS … Expires: 9 Agu … EYESONTHEGOLDENFEAST")
   // → tiap kode memakai pernyataan terdekat: yang DI ATASNYA bila pesan dibuka
@@ -881,7 +890,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   // Belum ada satu kode pun, tapi ada yang TATA LETAKNYA seperti kode + hadiah → ditahan
   // dan diemailkan (permintaan pemilik situs: ragu = jangan tampil, beri tahu).
   const mirip = hasil.length || mungkin.length ? [] : miripKodeBerhadiah(s, [...mati, ...toko]);
-  return { kode: hasil, semuaLamaMati, konteks, ...(bahasa !== "en" ? { bahasa } : {}), ...(mati.length ? { mati } : {}), ...(toko.length ? { bukan: toko } : {}), ...(mungkin.length ? { mungkin } : {}), ...(mirip.length ? { mirip } : {}), ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
+  return { kode: hasil, semuaLamaMati, konteks, ...(bahasa !== "en" ? { bahasa } : {}), ...(mati.length ? { mati } : {}), ...(toko.length ? { bukan: toko } : {}), ...(mungkin.length ? { mungkin } : {}), ...(mirip.length ? { mirip } : {}), ...(jumlahBerlabel.length ? { jumlahBerlabel } : {}), ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
 }
 
 /** Zona waktu yang dinyatakan untuk SELURUH pengumuman ("All times are UTC+8", "Semua jam pakai WIB"). */

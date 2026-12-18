@@ -190,3 +190,39 @@ test("job gambar: run bot diulang hanya untuk kode yang datang dari gambar dan b
   assert.equal(adaKodeBaru([{ code: "BARU26", dariGambar: true }], "acx", kita), true);
   assert.equal(adaKodeBaru([{ code: "MATI26", dariGambar: true }], "acx", kita), true);
 });
+
+test("kode berbentuk jumlah/alamat: ditulis sebagai kode → ditahan + email, di daftar hadiah → diabaikan", () => {
+  for (const [t, k] of [["🐎 New code: X20\nRewards: 1x Double Power Potion", "X20"], ["Use code `X54042` for 500 Cash!", "X54042"], ["New code: x100", "x100"], ["Code: fidgetspinner.io", "fidgetspinner.io"]]) {
+    const c = catatPesan({ id: "1", channel_id: "1", timestamp: W, content: t, author: { username: "Game #news" } }, new Map());
+    assert.deepEqual(c.kode, [], t);
+    assert.deepEqual(c.ragu.map((x) => x.code), [k], t);
+    assert.equal(perluCek([c], Date.parse(W)).length, 1, t);
+  }
+  // Jumlah hadiah tetap bukan kode, tanpa email.
+  for (const t of ["Gift Code: FROST26\nRewards: x80 Gems, X1 Pack, X30000 Gold", "Codes: x3 Spins, x80 Gems for everyone", "Redeem your code at https://kodegg.com today", "New code soon! x2 Weekend"]) {
+    const x = baca(t);
+    assert.deepEqual(x.kode.map((k) => k.code).filter((k) => /^x/i.test(k)), [], t);
+    assert.equal(x.jumlahBerlabel, undefined, t);
+  }
+});
+
+test("gambar: X20 tepat di bawah label kode → ditahan + email, jumlah hadiah lain diabaikan", () => {
+  const g = gambar(["REDEEM CODE", "X20"], [{ t: "X20", baca: ["X20", "X20", "X20"] }]);
+  const r = kodeDariGambar([g], opsi);
+  assert.deepEqual(r.kode, []);
+  assert.deepEqual(r.ragu.map((x) => x.teks), ["X20"]);
+  const h = gambar(["SNUGGY GIFTS", "X80", "X1", "X30000", "TEARS OF THEMIS"], []);
+  assert.deepEqual(kodeDariGambar([h], opsi), { kode: [], ragu: [], tanpaKode: true });
+});
+
+test("teks lengkap pengumuman disimpan, ikut terbuang bersama catatannya, dan dipakai di email", async () => {
+  const { gabungTeks, susunTeks } = await import("../src/discord-teks.mjs");
+  const { isiIssue } = await import("../src/alarm-kode-discord.mjs");
+  const panjang = `@here Halo\n${"x".repeat(400)}\nCode di paling bawah`;
+  const t = gabungTeks({ 5: "lama", 1: "terbuang" }, [["10", panjang], ["5", ""]], [{ id: "5" }, { id: "10" }]);
+  assert.deepEqual(Object.keys(t), ["5", "10"]);
+  assert.equal(t[5], "lama", "teks kosong tak menghapus jejak lama");
+  assert.deepEqual(JSON.parse(susunTeks(t)).teks, t);
+  const { body } = isiIssue({ p: { id: "10", cuplikan: panjang.slice(0, 280) }, alasan: ["x"] }, { teks: t });
+  assert.ok(body.includes("Code di paling bawah") && body.includes("~~~~text\n@here Halo"));
+});
