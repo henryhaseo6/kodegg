@@ -1480,3 +1480,60 @@ Kode:
 - BARU · **CCU3.5K** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kode diambil dari baris 'Codes:'. 'New code at 10,000 likes' adalah target like, bukan kode.
 
+## 2026-12-18 17:07 UTC — API (claude-haiku-5-5)
+Dibaca 7 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **THANKYOU** · Tiny Snipers — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Anime Crusaders X · 58316 pemain · [deskripsi](https://www.roblox.com/games/107573139811370/)
+Versi 2026-12-18 17:02 UTC · berubah +2/−2 baris
+  + `💫  NEW CODE at 500K Likes 💫`
+  + `⭐ NEW CODE at 2M Favorites ⭐`
+  − `💫  NEW CODE at 450K Likes 💫`
+  − `⭐ NEW CODE at 1.5M Favorites ⭐`
+Kode: tidak ada
+Catatan AI: NEW CODE at 500K Likes dan NEW CODE at 2M Favorites adalah target like dan favorit, bukan kode.
+
+### River Hunter · 6498 pemain · [deskripsi](https://www.roblox.com/games/92700843475315/)
+Versi 2026-12-18 17:02 UTC · berubah +8/−17 baris
+  + `🎄 Riverside Christmas Event: December 18th - January 3rd only!`
+  + `🍬 Catch Christmas fish using candy bait in any zone! Give them to Santa to exchange for home decorations + Candy Ken fishing rod skins.`
+  + `🐟 Giant thief boss Oscar! Let's all work together to defeat him!`
+  + `🎁 Gifts are hidden throughout the city. Find them to earn the title of "Explorer."`
+  + `🔫 New! Rubber guns for catching fish. Assemble your own gun, shoot from the riverbank, bridge, or boat. Help each other hunt bosses with th`
+  + `🏆 Ranked Mode: Red Team vs Blue Team Fishing Competition (5v5) - Climb 8 Ranks`
+  + `🔑 Create a play room with friends using a code · 🏠 Multiple houses, various styles · 🚓 Volunteer police, chasing fish thieves`
+  + `River Hunter - Thai-style fishing game... (the rest is exactly the same until the Discord line)`
+  − `🏆 Major Update on December 12th - Ranked Mode is now available!`
+  − `⚔️ Red Team vs Blue Team Fishing Competition (5 vs 5) - Rank Climbing (8 Levels) - Season 0`
+  − `👑 Boss spawn time is almost up! Fight for points and change the game's outcome!`
+  − `💰 Random Money Mode: Buy your own items, use bat, water guns, firecrackers, and disrupt the opposing team!`
+  − `🔑 Create a play room with friends using a code`
+  − `🏠 Multiple houses, various styles for decoration`
+  − `🚓 Volunteer Police! Chase down fish thieves with stun guns and handcuffs`
+  − `River Hunter: A Thai-style fishing game where you hunt local bosses, build your own home, and raise fish in your personal tanks.`
+  − `What's in the game`
+  − `- Various fishing rods: For striking artificial baits, targeting shallow water fish, bottom feeders, and jigging. Features a wide selection `
+  − `- Many Thai fish species have rare colors, giant sizes, and dedicated fish collection books.`
+  − `- Large local bosses in each zone. Engage in long battles and compete for the fastest records throughout the game.`
+Kode: tidak ada
+Catatan AI: Kalimat 'using a code' tidak menyebut kode yang ditulis, jadi tidak ada yang diambil.
+
+### Tiny Snipers · 6254 pemain · [deskripsi](https://www.roblox.com/games/76740361051685/)
+Versi 2026-12-18 16:04 UTC · berubah +4/−4 baris
+  + `🎄 CHRISTMAS UPDATE: Snowball Fight, Candy Canes, Present Hunt, Winter Woods map`
+  + `🎁 Codes: TINYSNIPERS (500 Coins, case), THANKYOU (250 Coins; level 5+)`
+  + `🎉 Party modes: Snowball Fight, One in the Chamber, Kill Confirmed, Infected, Moon Jump, Knife Only, No Outlines`
+  + `🗺️ 8 maps: Living Room, Dollhouse, Attic, Garden, Kitchen, Office, Arcade Hall, Winter Woods`
+  − `🆕 UPDATE: 3v3 Duels, 4 new maps, 2 new modes, Heaven & Hell skins`
+  − `🎁 Codes: 10MVISITS (50 Gems, case, banner; level 5+), TINYSNIPERS (500 Coins, case)`
+  − `🎉 Party modes: One in the Chamber, Kill Confirmed, Infected, Moon Jump, Knife Only, No Outlines`
+  − `🗺️ 7 maps: Living Room, Dollhouse, Attic, Garden, Kitchen, Office, Arcade Hall`
+Kode:
+- **TINYSNIPERS** — hadiah: 500 Coins, case — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **THANKYOU** — hadiah: 250 Coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah THANKYOU dipotong: syarat level 5+ dibuang dari hadiah.
+
+**Tanpa kode & tanpa catatan (4):** Eagle Nation (game baru dipantau / potret pertama) · Steel Crossfire (berubah +1/−0 baris) · Titan Tower Defense (berubah +6/−6 baris) · Restaurant Tycoon 2 (berubah +1/−1 baris)
+

@@ -1,11 +1,71 @@
 {
-  "generatedAt": "2026-12-18T16:04:39.277Z",
-  "codes": [],
+  "generatedAt": "2026-12-18T17:02:58.191Z",
+  "codes": [
+    {
+      "game": "corsa-legends",
+      "gameName": "Corsa Legends",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/corsa-legends"
+      },
+      "code": "WINTER2026",
+      "reward": null,
+      "date": "2026-12-18T16:45:03.062Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-18T17:02:58.191Z",
+      "fetchedAt": "2026-12-18T17:02:58.191Z"
+    },
+    {
+      "game": "anime-card-battle-x",
+      "gameName": "Anime Card Battle Rebirth",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-card-battle-rebirth"
+      },
+      "code": "Sorry4AA",
+      "reward": "5 Instants, 250K  Floor Tickets, 200 WRR",
+      "date": "2026-12-18T16:40:42.651Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-18T17:02:58.191Z",
+      "fetchedAt": "2026-12-18T17:02:58.191Z"
+    },
+    {
+      "game": "blox-cards-tcg",
+      "gameName": "Blox Cards TCG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/blox-cards-tcg"
+      },
+      "code": "HOLLYANDJOLLY",
+      "reward": "Teaism’s Gifts Packs",
+      "date": "2026-12-18T16:40:52.568Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-18T17:02:58.191Z",
+      "fetchedAt": "2026-12-18T17:02:58.191Z"
+    }
+  ],
   "bulkGames": [
     {
-      "game": "magic-school-rp",
-      "count": 5,
-      "fresh": []
+      "game": "eagle-nation",
+      "count": 7,
+      "fresh": [
+        {
+          "code": "PHOTOMODE",
+          "reward": "Cash"
+        }
+      ]
     }
   ]
 }
