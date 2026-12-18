@@ -2,7 +2,7 @@
 // masa berlaku di kartu/deskripsi (video/catatan-kode.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDiscordUntukVideo, infoKodeDiscord, perkayaKeterangan } from "../video/kode-discord.mjs";
+import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "../video/kode-discord.mjs";
 import { catatanKode } from "../video/catatan-kode.mjs";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
 import { infoKuota } from "../src/discord-kode.mjs";
@@ -68,4 +68,23 @@ test("deskripsi video menulis keterangan di baris kodenya", () => {
   const m = buildMetadata({ name: "Evade", platform: "ROBLOX", slug: "evade", codes: [{ code: "KUOTA1", reward: "50 Gems", isNew: true, kuota: 1, kuotaJumlah: 5000 }, { code: "EXP1", reward: "10 Points", isNew: true, endsAt: "2026-12-21T16:03:22Z" }], activeCount: 2, now: new Date(now) });
   assert.match(m.description, /KUOTA1 — 50 Gems \(Kuota 5\.000 · siapa cepat dia dapat\)/);
   assert.match(m.description, /EXP1 — 10 Points \(Exp\. 21 Des 2026, 23:03 WIB\)/);
+});
+
+test("kode baru MOBILE (new-codes.json tanpa endsAt) mewarisi masa berlaku & kuota dari kode aktif — ToT TQR1LHVMAJ, TLoN GOBBLE26", () => {
+  const aktif = [
+    { game: "tot", code: "TQR1LHVMAJ", endsAt: "2027-01-17T14:59:59.000Z" },
+    { game: "tlon", code: "GOBBLE26", endsAt: "2026-12-31T23:59:59.000Z" },
+    { game: "ba", code: "KUOTA26", kuota: 2 },
+    { game: "gi", code: "POLOS" },
+  ];
+  // Pesan mobile memberi angka kuota yang tak disimpan codes.json.
+  const feed = { pesan: [{ ...pesan("ba", jamLalu(5), ["KUOTA26"], { kuota: 2, kuotaJumlah: 20000 }), platform: "mobile" }] };
+  perkayaKeterangan(aktif, infoKodeDiscord(feed, { now, manual: [], platform: "mobile" }));
+  assert.equal(infoKodeDiscord(feed, { now, manual: [] }).size, 0); // bawaan tetap Roblox
+  const baru = perkayaKeterangan([
+    { game: "tot", code: "TQR1LHVMAJ", reward: "S-Chip ×80" }, { game: "tlon", code: "GOBBLE26", reward: "" }, { game: "gi", code: "POLOS", reward: "" },
+  ], infoDariAktif(aktif));
+  assert.deepEqual(baru.map((c) => catatanKode(c, now, { bahasa: "en" })), ["Exp. Jan 17, 2027, 14:59 UTC", "Exp. Dec 31, 2026, 23:59 UTC", null]);
+  assert.equal(catatanKode(baru[0], now), "Exp. 17 Jan 2027, 21:59 WIB");
+  assert.equal(infoDariAktif(aktif).get("ba:kuota26").kuota, 2);
 });

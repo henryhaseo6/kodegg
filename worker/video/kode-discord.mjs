@@ -46,14 +46,29 @@ export function kodeDiscordUntukVideo(feed, { now = Date.now(), divote = new Set
  * memperkaya kode dari RoCodes/Den yang tak mencatat tanggal kedaluwarsa (AoTR
  * LIKES1M500K "(Expires in 10D)").
  */
-export function infoKodeDiscord(feed, { now = Date.now(), divote = new Set(), manual } = {}) {
-  const { aktif, lama } = kodeDiscord(feed ?? { pesan: [] }, { platform: "roblox", now, divote, manual });
+export function infoKodeDiscord(feed, { now = Date.now(), divote = new Set(), manual, platform = "roblox" } = {}) {
+  const { aktif, lama } = kodeDiscord(feed ?? { pesan: [] }, { platform, now, divote, manual });
   const out = new Map();
   for (const m of [aktif, lama]) for (const [game, daftar] of m) {
     for (const k of daftar) {
       const info = keterangan(k);
       if (Object.keys(info).length) out.set(`${game}:${String(k.code).toLowerCase()}`, info);
     }
+  }
+  return out;
+}
+
+/**
+ * Keterangan dari kode AKTIF di data sendiri, bentuk peta yang sama. Untuk kode baru
+ * MOBILE: new-codes.json hanya memuat kode + hadiah, jadi video Tears of Themis
+ * TQR1LHVMAJ dan TLoN GOBBLE26 (18 Des 2026) tayang tanpa tanggal kedaluwarsanya,
+ * padahal codes.json mencatatnya.
+ */
+export function infoDariAktif(active) {
+  const out = new Map();
+  for (const k of active ?? []) {
+    const info = keterangan(k);
+    if (Object.keys(info).length) out.set(`${k.game}:${String(k.code).toLowerCase()}`, info);
   }
   return out;
 }

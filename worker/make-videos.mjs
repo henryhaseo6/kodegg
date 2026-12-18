@@ -21,7 +21,7 @@ import { saringSusulan } from "./video/susulan.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
-import { kodeDiscordUntukVideo, infoKodeDiscord, perkayaKeterangan } from "./video/kode-discord.mjs";
+import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "./video/kode-discord.mjs";
 import { kodeDeskripsiUntukVideo } from "./video/kode-deskripsi.mjs";
 import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
 
@@ -693,7 +693,7 @@ function buildCandidates() {
     // c.date bedain kode genuine-baru (tgl rilis baru) vs archive (tgl rilis lama).
     const fresh = active.filter((c) => { const d = Date.parse(c.date ?? "") || 0; return d > 0 && nowMs - d <= FRESH_MS && !c.perm; });
     if (fresh.length === 0) continue;
-    const freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "" }));
+    const freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "", ...ketKode(c) }));
     out.push({
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
@@ -771,6 +771,7 @@ function buildCandidates() {
 
   // MOBILE
   const mc = readJSON(resolve(DATA, "codes.json"), { active: [] });
+  perkayaKeterangan(mc.active, infoDiscord());
   // Kode "CEK DULU" mobile — disaring SEBELUM daftar aktif dipangkas, supaya
   // kunci-nya bisa dipakai menyaring kode BARU juga (cermin jalur Roblox).
   // Saat ini mobile belum pernah punya kode ber-check (0 dari 350), tapi tanpa
@@ -784,7 +785,7 @@ function buildCandidates() {
   const cat = readJSON(resolve(DATA, "games.json"), { games: [] });
   const catById = Object.fromEntries((cat.games ?? []).map((g) => [g.id, g]));
   const mNewFile = readJSON(resolve(DATA, "new-codes.json"), { codes: [] });
-  const mNew = mNewFile.codes;
+  const mNew = perkayaKeterangan(mNewFile.codes ?? [], infoDariAktif(mc.active)); // masa berlaku & kuota ikut ke kartu
   const mNewByGame = {};
   for (const c of mNew) (mNewByGame[c.game] = mNewByGame[c.game] || []).push(c);
   for (const [id, nc0] of Object.entries(mNewByGame)) {
@@ -813,7 +814,7 @@ function buildCandidates() {
     const active = mc.active.filter((c) => c.game === id);
     const fresh = active.filter((c) => { const d = Date.parse(c.date ?? "") || 0; return d > 0 && nowMsM - d <= FRESH_MS && !c.perm; });
     if (!fresh.length) continue;
-    const meta = catById[id], freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "" }));
+    const meta = catById[id], freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "", ...ketKode(c) }));
     out.push({
       platform: "MOBILE", id, name: meta?.name ?? active[0]?.gameName ?? id, slug: gameSlug(id), players: 0,
       iconPath: resolve(ASSETS_GAMES, `${id}.png`), rank: 1e9,
@@ -871,7 +872,8 @@ function infoDiscord() {
   try {
     const feed = readJSON(resolve(DATA, "discord-feed.json"), null);
     const vote = readJSON(resolve(DATA, "vote-kuota.json"), {}).mati ?? {};
-    _infoDc = infoKodeDiscord(feed, { divote: new Set(Object.keys(vote)) });
+    const divote = new Set(Object.keys(vote));
+    _infoDc = new Map([...infoKodeDiscord(feed, { divote }), ...infoKodeDiscord(feed, { divote, platform: "mobile" })]);
   } catch (e) {
     console.log(`[discord] keterangan kode tak terbaca: ${e.message}`);
     _infoDc = new Map();
@@ -1005,6 +1007,7 @@ function buildOnDemand(id) {
     };
   }
   const mc = readJSON(resolve(DATA, "codes.json"), { active: [] });
+  perkayaKeterangan(mc.active, infoDiscord());
   const active = mc.active.filter((c) => c.game === id && !diragukanMobile(c)); // buang kode meragukan (saring-kode.mjs)
   if (active.length === 0) return null;
   const cat = readJSON(resolve(DATA, "games.json"), { games: [] });
