@@ -19,6 +19,8 @@ import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
+import UpdateResmi from "../../../components/UpdateResmi.astro";
+import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
 import { namaSumber } from "../../../lib/nama-sumber.mjs";
 import RelatedGames from "../../../components/RelatedGames.astro";
@@ -51,6 +53,7 @@ const resmi = g.hilangSejak ? [] : g.resmi;
 const lain = g.hilangSejak ? g.active : g.lain;
 const semuaKode = [...resmi, ...lain].filter((c) => c.code);
 const catatan = g.hilangSejak ? null : catatanGame(g.id);
+const updateResmi = g.hilangSejak ? [] : await loadUpdateGame(g.id, catatan);
 // Statistik memakai kode yang sama dengan daftar di atas. Kode yang cuma ada di Discord/deskripsi
 // resmi tak punya tanggal sumber, jadi tanggal pengumumannya yang dipakai — tanpa ini kotak
 // statistik menulis "rilis terakhir 10 hari lalu" di hari developer merilis 5 kode (18 Des 2026).
@@ -339,6 +342,8 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         </section>
 
         <AdSlot kind="inline" lang={lang} />
+
+        <UpdateResmi lang={lang} daftar={updateResmi} />
 
         {catatan && <CatatanGame lang={lang} nama={g.name} catatan={catatan} kode={semuaKode} />}
 

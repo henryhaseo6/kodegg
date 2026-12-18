@@ -1,0 +1,106 @@
+// Pengumuman update game dari Discord resmi (src/update-resmi.mjs, baca-update.mjs).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { gabungUpdate, kodeNyasar, pangkasDibaca, periksa, pilihCalon, sampaiKapan, sidik, siapTeks, waktuId } from "../src/update-resmi.mjs";
+import { channelFeed, idWaktu } from "../src/sources/discord.mjs";
+import { ringkas } from "../baca-update.mjs";
+
+const NOW = Date.parse("2026-12-18T18:00:00Z");
+const PATCH = "# Version 4.0 server maintenance from <t:1797501600> to <t:1797519600:F>. <:tools:123> **Pa gur yv y porthaur** will be available afterwards. [Read more](https://x.com/a) @everyone Reward: Clear Drop x5,000";
+const p = (id, game, extra = {}) => ({ id, game, platform: "mobile", waktu: "2026-12-18T10:00:00.000Z", url: `https://discord.com/channels/1/2/${id}`, kode: [], ...extra });
+const h = (id, extra = {}) => ({ id, jenis: "jadwal", judul_id: "Maintenance Version 4.0", judul_en: "Version 4.0 maintenance", isi_id: "Server tutup untuk Version 4.0, Pa gur yv y porthaur.", isi_en: "Servers close for Version 4.0, Pa gur yv y porthaur.", istilah: ["Pa gur yv y porthaur"], ...extra });
+
+test("teks siap baca: stempel waktu jadi tanggal UTC, sebutan, emoji server & tautan dibuang", () => {
+  const t = siapTeks(PATCH);
+  assert.match(t, /from 17 December 2026 10:00 UTC to 17 December 2026 15:00 UTC/);
+  assert.match(t, /Pa gur yv y porthaur will be available afterwards\. Read more/);
+  assert.doesNotMatch(t, /https?:|@everyone|<|\*\*/);
+  assert.equal(siapTeks("𝗦𝘂𝗽𝗿𝗲𝗺𝗲"), "Supreme");
+});
+
+test("calon: hanya server resmi, Inggris/Indonesia, ≤7 hari, belum dibaca, salinan kembar sekali", () => {
+  const daftar = [
+    { p: p("1", "r1999"), teks: PATCH },
+    { p: p("2", "r1999", { url: "https://discord.com/channels/1/2/1" }), teks: PATCH },
+    { p: p("3", "wuwa", { bahasa: "ko" }), teks: PATCH },
+    { p: p("4", "x", { komunitas: true }), teks: PATCH },
+    { p: p("5", "gi", { waktu: "2026-12-01T00:00:00Z" }), teks: PATCH },
+    { p: p("6", "gi"), teks: "Hi!" },
+    { p: p("7", "hsr"), teks: PATCH },
+    { p: { id: "8", jenis: "follow", game: "hsr" }, teks: PATCH },
+    { p: p("9", "hsr", { dihapus: true }), teks: PATCH },
+    { p: p("10", null), teks: PATCH },
+  ];
+  assert.deepEqual(pilihCalon(daftar, {}, NOW).map((x) => x.id), ["7", "1"]);
+  assert.deepEqual(pilihCalon(daftar, { 7: sidik(siapTeks(PATCH)) }, NOW).map((x) => x.id), ["1"]);
+  assert.deepEqual(pilihCalon(daftar, { 7: "teks-lama" }, NOW).map((x) => x.id), ["7", "1"], "teks diedit → dibaca ulang");
+  // Waktu terbit asli dari ID pesan di tautan, bukan waktu diteruskan.
+  const terus = p("11", "acx", { waktu: "2026-12-18T13:40:11.000Z", url: "https://discord.com/channels/1216386578856022066/1399381537983823992/1583475708087509195" });
+  assert.match(pilihCalon([{ p: terus, teks: PATCH }], {}, NOW)[0].waktu, /^2026-12-18T13:27:08/);
+});
+
+test("pagar: angka & istilah harus ada di pengumuman; tautan, kode, kosong ditolak", () => {
+  const t = siapTeks(PATCH);
+  assert.equal(periksa(h("1"), t).ok, true);
+  assert.equal(periksa(h("1", { isi_id: "Hadiahnya Clear Drop x5.000 pada 17 Desember 2026.", istilah: ["Clear Drop"] }), t).ok, true, "5.000 = 5,000");
+  assert.match(periksa(h("1", { isi_en: "Servers close for 6 hours." }), t).alasan, /angka 6/);
+  assert.match(periksa(h("1", { isi_id: "Server tutup untuk Version 40.", istilah: [] }), t).alasan, /angka 40/);
+  assert.match(periksa(h("1", { isi_id: "Banner Vertin dibuka.", istilah: ["Vertin"] }), t).alasan, /istilah "Vertin"/);
+  assert.match(periksa(h("1", { isi_id: "Baca di https://contoh.com sekarang." }), t).alasan, /tautan/);
+  assert.match(periksa(h("1", { isi_id: "Pakai NATAL untuk hadiah." }), t, { kode: ["NATAL"] }).alasan, /kode NATAL/);
+  const kutip = siapTeks('The new AstralOp "Vita" and the [On Fate\'s Cue] banner arrive in Version 4.0.');
+  assert.equal(periksa(h("1", { isi_id: "Version 4.0 membawa AstralOp Vita dan On Fate's Cue.", isi_en: "Version 4.0 adds AstralOp Vita.", istilah: ["AstralOp Vita", "On Fate's Cue"] }), kutip).ok, true, "tanda kutip & kurung siku diabaikan");
+  assert.match(periksa(h("1", { judul_en: "" }), t).alasan, /kosong/);
+  assert.equal(periksa(h("1", { judul_id: "🎄 Maintenance Version 4.0" }), t).isi.judul.id, "Maintenance Version 4.0");
+});
+
+test("tanggal berakhir: harus tertulis di pengumuman dan masuk akal", () => {
+  const t = siapTeks(PATCH), w = "2026-12-16T10:00:00Z";
+  assert.equal(sampaiKapan("2026-12-17", t, w), "2026-12-17");
+  assert.equal(sampaiKapan("2026-12-29", t, w), null, "29 tak tertulis");
+  assert.equal(sampaiKapan("2026-11-17", t, w), null, "sebelum terbit");
+  assert.equal(sampaiKapan("2027-12-17", t, w), null, "terlalu jauh");
+  assert.equal(sampaiKapan("", t, w), null);
+});
+
+test("gabung: terbaru dulu, yang dihapus & tua keluar, edit jadi 'lain' menarik ringkasannya", () => {
+  const u = (id, waktu) => ({ id, waktu, jenis: "update", judul: { id: "a", en: "a" }, isi: { id: "a", en: "a" } });
+  const lama = { gi: [u("1", "2026-12-10T00:00:00Z"), u("2", "2026-12-09T00:00:00Z"), u("3", "2026-09-01T00:00:00Z")] };
+  const g = gabungUpdate(lama, [{ ...u("4", "2026-12-18T00:00:00Z"), game: "gi" }, { id: "2", game: "gi", waktu: "2026-12-09T00:00:00Z" }], { dihapus: new Set(["1"]), now: NOW });
+  assert.deepEqual(g.gi.map((x) => x.id), ["4"]);
+  assert.equal(g.gi[0].game, undefined);
+  assert.deepEqual(gabungUpdate({ gi: [u("3", "2026-09-01T00:00:00Z")] }, [], { now: NOW }), {}, "game tanpa update tak disimpan");
+});
+
+test("catatan sudah-dibaca dipangkas; kode di channel update jadi bahan alarm", () => {
+  const baru = idWaktu(NOW - 864e5), tua = idWaktu(NOW - 30 * 864e5);
+  assert.ok(Math.abs(waktuId(baru) - (NOW - 864e5)) < 1000);
+  assert.deepEqual(pangkasDibaca({ [baru]: "a", [tua]: "b" }, NOW), { [baru]: "a" });
+  const kita = new Map([["gi", new Map([["lama1", "aktif"]])]]);
+  const n = kodeNyasar([p("1", "gi", { kode: [{ code: "LAMA1" }, { code: "BARU1" }] }), p("2", "gi", { kode: [{ code: "LAMA1" }] })], kita);
+  assert.deepEqual(n.map((x) => [x.id, x.ragu.map((r) => r.code)]), [["1", ["BARU1"]]]);
+});
+
+test("channel update-resmi* terpisah dari kode-resmi*", async () => {
+  const fake = async (u) => ({ ok: true, status: 200, json: async () => (u.endsWith("/channels/111") ? { guild_id: "9" } : [{ id: "111", type: 0, name: "kode-resmi" }, { id: "222", type: 0, name: "update-resmi" }, { id: "333", type: 0, name: "update-resmi-2" }]) });
+  assert.deepEqual(await channelFeed({ token: "t", channel: "111", nama: /^update-resmi/, fetchImpl: fake }), ["222", "333"]);
+  assert.deepEqual(await channelFeed({ token: "t", channel: "111", fetchImpl: fake }), ["111"]);
+});
+
+test("ringkas: 'lain' dicatat tanpa tampil, gagal pagar dicoba sekali lagi lalu ditahan, galat API menyisakan antrean", async () => {
+  const calon = ["1", "2", "3"].map((id) => ({ id, game: "r1999", waktu: "2026-12-18T10:00:00.000Z", url: null, teks: siapTeks(PATCH), sidik: "s" + id }));
+  const jawab = (hasil) => ({ stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 5 }, content: [{ type: "text", text: JSON.stringify({ hasil }) }] });
+  const isi = [];
+  const client = { messages: { create: async (q) => {
+    const masuk = JSON.parse(q.messages[0].content); isi.push(masuk);
+    return jawab(masuk.pesan.map((x) => (x.id === "2" ? h("2", { jenis: "lain" }) : x.id === "3" ? h("3", { isi_id: "Diskon 99% dibuka." }) : h("1"))));
+  } } };
+  const r = await ringkas(client, calon, { log: () => {} });
+  assert.deepEqual(r.update.filter((u) => u.judul).map((u) => [u.id, u.jenis]), [["1", "jadwal"]]);
+  assert.deepEqual(r.dibaca, { 1: "s1", 2: "s2", 3: "s3" });
+  assert.equal(r.ditahan.length, 1);
+  assert.deepEqual(isi.map((x) => x.pesan.length), [3, 1], "yang gagal pagar ditanya ulang sekali");
+  const rusak = await ringkas({ messages: { create: async () => { throw new Error("529"); } } }, calon, { log: () => {} });
+  assert.equal(rusak.galat.message, "529");
+  assert.deepEqual(rusak.dibaca, {});
+});
