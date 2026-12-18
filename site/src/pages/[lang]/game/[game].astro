@@ -9,6 +9,7 @@ import Header from "../../../components/Header.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
 import Footer from "../../../components/Footer.astro";
 import CodeRow from "../../../components/CodeRow.astro";
+import KodeDeskripsi from "../../../components/KodeDeskripsi.astro";
 import VoteScript from "../../../components/VoteScript.astro";
 import LaporKode from "../../../components/LaporKode.astro";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -25,7 +26,7 @@ import { LANGS, t } from "../../../lib/i18n.mjs";
 import { route } from "../../../lib/routes.mjs";
 import { redeemInfo } from "../../../lib/redeem.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
-import { loadCodes, archiveDeathDate } from "../../../lib/codes.mjs";
+import { loadCodes, archiveDeathDate, pisahResmi } from "../../../lib/codes.mjs";
 import { ytPlaylistUrl } from "../../../lib/ytPlaylists.mjs";
 import { loadEvents } from "../../../lib/events.mjs";
 import { loadCatalog } from "../../../lib/catalog.mjs";
@@ -45,6 +46,9 @@ const id = lang === "id";
 
 const [codes, events] = await Promise.all([loadCodes(), loadEvents(lang)]);
 const gameCodes = codes.active.filter((c) => c.game === gid);
+// Kode dari Discord resmi developer = kelompok sendiri paling atas, sama seperti
+// halaman Roblox; hitungan & "salin semua" tetap dari seluruh kode aktif.
+const { resmi, lain } = pisahResmi(gameCodes);
 // Kode BASI: sumbernya tak bisa ditarik ≥ BASI_HARI hari (lib/codes.mjs). Tak
 // dihitung aktif; ditampilkan terlipat di bawah daftar aktif dengan badge CEK DULU.
 const gameBasi = codes.unverified.filter((c) => c.game === gid);
@@ -279,10 +283,20 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
           {
             gameCodes.length > 0 ? (
               <>
-                <div class="kr-head kr-g0 kr-c1" aria-hidden="true"><span></span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
-                <div data-code-grid>
-                  {gameCodes.map((card) => <CodeRow card={card} lang={lang} linkGame={false} hideGame check vote />)}
-                </div>
+                <KodeDeskripsi lang={lang} kode={resmi} nama={gameMeta.name} mobile />
+                {lain.length > 0 && (
+                  <>
+                    {resmi.length > 0 && (
+                      <h3 class="gp-grup">
+                        {id ? "Dari sumber kode lain" : "From other code sources"} <span class="gp-n">({lain.length})</span>
+                      </h3>
+                    )}
+                    <div class="kr-head kr-g0 kr-c1" aria-hidden="true"><span></span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
+                    <div data-code-grid>
+                      {lain.map((card) => <CodeRow card={card} lang={lang} linkGame={false} hideGame check vote />)}
+                    </div>
+                  </>
+                )}
               </>
             ) : (
               <p class="gp-empty">{pensiun

@@ -108,6 +108,39 @@ function shape(item) {
   };
 }
 
+const DISCORD_RESMI = "Discord resmi"; // = SUMBER di worker/src/sources/discord-resmi.mjs
+
+/**
+ * Kode aktif satu game MOBILE dipisah jadi dua kelompok, sama seperti halaman
+ * Roblox (permintaan pemilik situs 18 Des 2026): `resmi` = diumumkan developer di
+ * Discord resminya, tampil di kelompok sendiri paling atas (KodeDeskripsi.astro);
+ * `lain` = sisanya. Kode yang juga dicatat situs lain tetap satu kartu di `resmi`,
+ * situs-situs itu disebut sebagai penguat. Server "komunitas" bukan resmi.
+ */
+export function pisahResmi(kode) {
+  const resmi = [], lain = [];
+  for (const c of kode ?? []) {
+    const semua = c.sources?.length ? c.sources : c.source ? [c.source] : [];
+    if (!c.code || !semua.includes(DISCORD_RESMI)) { lain.push(c); continue; }
+    const sisa = semua.filter((s) => s !== DISCORD_RESMI);
+    const url = { ...(c.sourceUrls ?? {}) };
+    const urlDiscord = url[DISCORD_RESMI] ?? (c.source === DISCORD_RESMI ? c.sourceUrl : null) ?? null;
+    delete url[DISCORD_RESMI];
+    resmi.push({
+      ...c,
+      dariDiscord: true,
+      urlDiscord,
+      discordSejak: c.date ?? c.firstSeenAt ?? null,
+      terkonfirmasi: sisa.length > 0,
+      source: sisa[0] ?? null,
+      sources: sisa,
+      sourceUrl: sisa[0] ? url[sisa[0]] ?? null : null,
+      sourceUrls: url,
+    });
+  }
+  return { resmi, lain };
+}
+
 export async function loadCodes() {
   let raw;
   try {
