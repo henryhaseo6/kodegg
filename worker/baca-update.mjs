@@ -15,7 +15,7 @@ import { ambilPesan, channelFeed, idWaktu, teksPesan } from "./src/sources/disco
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { GAMES } from "./src/games.mjs";
 import { catatPesan, kodeKita } from "./baca-discord.mjs";
-import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
+import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const OUT = resolve(DATA, "update-resmi.json");
@@ -105,7 +105,7 @@ async function main() {
   const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate];
   const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
   const nyasar = kodeNyasar(dariUpdate.map((x) => x.p), kita);
-  if ((lama.versi ?? 1) < VERSI_RINGKAS) lama.dibaca = {};
+  lama.dibaca = perluDibaca(lama);
   const calon = pilihCalon(semua, lama.dibaca);
   let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);

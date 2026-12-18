@@ -12,8 +12,8 @@ import { BAHASA_SITUS } from "./discord-bahasa.mjs";
 /** Channel khusus update di server KodeGG (batas 15 Follow per channel: update-resmi-2, …). */
 export const NAMA_UPDATE = /^update-resmi/;
 export const JENIS = ["update", "jadwal", "event", "lain"];
-// Naikkan bila PETUNJUK atau pagarnya berubah: pengumuman ≤7 hari dibaca ulang sekali lagi.
-export const VERSI_RINGKAS = 2;
+// Naikkan bila PETUNJUK atau pagarnya berubah, lalu tulis di perluDibaca apa yang dibaca ulang.
+export const VERSI_RINGKAS = 3;
 export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
 const SIMPAN_HARI = 45; // cukup yang terbaru; tak ada arsip permanen (keputusan pemilik situs)
 const MAKS_PER_GAME = 8;
@@ -86,6 +86,7 @@ Cara menulis (selain "lain"):
 - Tulis tentang gamenya, jangan mengomentari pengumumannya ("update log di pengumuman ini kosong", "pengumuman yang sama juga"). Bagian yang kosong atau tautan yang hilang diabaikan saja.
 - Hanya fakta yang tertulis di teks pesan itu sendiri, bukan dari pesan lain. Jangan menebak, menyimpulkan, atau menambah pengetahuanmu sendiri tentang gamenya.
 - Semua angka disalin apa adanya. Tanggal ditulis dengan angka ("18 Desember 2026", "18 December 2026"), jamnya beserta zona waktu yang tertulis. Kalau zona waktunya tidak disebut, tulis tanggalnya saja. Kalau tahunnya tidak disebut, jangan ditambahkan.
+- Waktu tidak pernah ditulis relatif ("dalam 5 hari", "3 hari lagi", "besok", "hari ini", "minggu depan", "in 5 days", "tomorrow", "this week"), karena ringkasanmu dibaca beberapa hari kemudian. Tulis tanggalnya. Kalau teksnya hanya memberi waktu relatif tanpa tanggal, waktunya tidak disebut; kalau tanpa itu isinya tidak ada lagi, pilih "lain".
 - Nama karakter, unit, item, mode, event, versi, dan istilah game disalin persis dan TIDAK diterjemahkan, juga di dalam kalimat bahasa Indonesia: "Holy Flower Fairy Selection Pool", "wave", "guarantee", "pity", "Garment", bukan "Pool Pemilihan", "gelombang", "jaminan", atau "kostum".
 - Tulis dengan kalimat sendiri yang tenang dan langsung. Tanpa emoji, tanda seru, ajakan membeli atau gacha, nama pemain, tautan, atau kode redeem.
 - "sampai": tanggal terakhir info ini masih berguna, format YYYY-MM-DD, kalau tertulis di teks: hari terakhir event atau banner, atau hari maintenance/rilisnya. Kalau tidak tertulis, teks kosong.
@@ -116,9 +117,40 @@ const angka = (s) => (String(s).match(/\d+(?:[.,]\d+)*/g) ?? []).map((x) => (/^\
 const rata = (s) => String(s).toLowerCase().replace(/[’‘`"“”「」『』\[\]]|(?<!\p{L})'|'(?!\p{L})/gu, "").replace(/\s+/g, " ").trim();
 const bersih = (s) => String(s ?? "").replace(EMOJI, "").replace(/\s+/g, " ").trim();
 
+// Waktu yang dihitung dari hari pengumumannya terbit: salah begitu ringkasannya dibaca besok
+// (Wuthering Waves "dirilis dalam 5 hari", 18 Des 2026). Lama waktu ("login 7 hari", "within
+// 7 days") bukan waktu relatif.
+const JML = "(?:\\d+|satu|dua|tiga|beberapa|one|two|three|a few|several)";
+const RELATIF = [
+  `(?:rilis|hadir|mulai|dimulai|berakhir|dibuka|ditutup|tiba|datang|tayang|keluar|tersedia)\\s+dalam\\s+(?:waktu\\s+)?${JML}\\s+(?:menit|jam|hari|minggu|pekan|bulan)`,
+  `${JML}\\s+(?:menit|jam|hari|minggu|pekan|bulan)\\s+(?:lagi|(?:yang\\s+)?lalu)`,
+  "besok|lusa|kemarin|(?:hari|malam|sore|siang|pagi)\\s+ini|nanti\\s+malam|(?:minggu|pekan|bulan)\\s+(?:ini|depan|lalu)",
+  `in\\s+(?:about\\s+|less\\s+than\\s+|just\\s+)?${JML}\\s+(?:minutes?|hours?|days?|weeks?|months?)`,
+  `${JML}\\s+(?:more\\s+)?(?:minutes?|hours?|days?|weeks?)\\s+(?:left|to\\s+go|ago|remaining|from\\s+now)`,
+  "today|tonight|tomorrow|yesterday|(?:this|next|last)\\s+(?:week|weekend|month|(?:mon|tues|wednes|thurs|fri|satur|sun)day)",
+].map((x) => new RegExp(`(?<![\\p{L}\\p{N}])(?:di)?(?:${x})(?![\\p{L}\\p{N}])`, "iu"));
+/** Potongan waktu relatif pertama di teks, atau null. `istilah` (nama resmi, "Today's Gift") dilewati. */
+export function waktuRelatif(teks, istilah = []) {
+  let s = rata(teks);
+  for (const i of istilah) if (rata(i)) s = s.replaceAll(rata(i), " · ");
+  for (const r of RELATIF) { const m = r.exec(s); if (m) return m[0].trim(); }
+  return null;
+}
+
 /**
- * Pagar ringkasan: ditolak bila memuat angka atau istilah yang tak ada di teks aslinya, terlalu
- * panjang, kosong, atau menyelipkan tautan. → { ok, alasan?, isi? }
+ * Catatan "sudah dibaca" sesudah versi aturannya naik: versi 2 (istilah) membaca ulang semuanya,
+ * versi 3 (waktu relatif) hanya ringkasan yang melanggar.
+ */
+export function perluDibaca({ versi = 1, dibaca = {}, update = {} } = {}) {
+  if (versi < 2) return {};
+  if (versi >= 3) return dibaca;
+  const ulang = new Set(Object.values(update).flat().filter((u) => [u.judul?.id, u.judul?.en, u.isi?.id, u.isi?.en].some((s) => waktuRelatif(s ?? ""))).map((u) => u.id));
+  return Object.fromEntries(Object.entries(dibaca).filter(([id]) => !ulang.has(id)));
+}
+
+/**
+ * Pagar ringkasan: ditolak bila memuat angka atau istilah yang tak ada di teks aslinya, waktu
+ * relatif, terlalu panjang, kosong, atau menyelipkan tautan. → { ok, alasan?, isi? }
  */
 export function periksa(h, teks, { kode = [] } = {}) {
   const x = { judul: { id: bersih(h.judul_id), en: bersih(h.judul_en) }, isi: { id: bersih(h.isi_id), en: bersih(h.isi_en) } };
@@ -133,6 +165,7 @@ export function periksa(h, teks, { kode = [] } = {}) {
   const asli = rata(teks), keluaran = rata(semua.join(" \n "));
   for (const i of h.istilah ?? []) if (String(i).trim() && keluaran.includes(rata(i)) && !asli.includes(rata(i))) return tolak(`istilah "${i}" tak ada di pengumuman`);
   for (const k of kode) if (semua.some((s) => s.includes(k))) return tolak(`memuat kode ${k}`);
+  for (const s of semua) { const w = waktuRelatif(s, h.istilah); if (w) return tolak(`waktu relatif "${w}", tulis tanggalnya atau jangan sebut waktunya`); }
   // Istilah yang dipakai di versi Inggris harus tertulis sama di versi Indonesia (18 Des 2026:
   // "Holy Flower Fairy Selection Pool" sempat jadi "Pool Pemilihan Holy Flower Fairy").
   const en = rata(`${x.judul.en} \n ${x.isi.en}`), indo = rata(`${x.judul.id} \n ${x.isi.id}`);
