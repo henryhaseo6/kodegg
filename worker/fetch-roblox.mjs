@@ -43,6 +43,7 @@ import { discoverPopularWithCodes, inferGenres } from "./src/roblox-discover.mjs
 import { mergeWithPrevious } from "./src/archive.mjs";
 import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
 import { pilihUniverse, halamanSama } from "./src/identitas-roblox.mjs";
+import { hadiahTanpaCatatan } from "./src/hadiah-den.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/roblox-codes.json");
@@ -325,7 +326,9 @@ function mergeCodes(perSource) {
         (it._tulisan ??= new Set()).add(tulis);
         if (!it.sources.includes(name)) it.sources.push(name);
         it.sourceUrls[name] = url;
-        if ((!it.reward || isGeneric(it.reward)) && c.reward && !isGeneric(c.reward)) it.reward = c.reward;
+        // Simpanan dari halaman Den yang dilewati masih bisa memuat catatan status Den.
+        const hadiah = hadiahTanpaCatatan(c.reward);
+        if ((!it.reward || isGeneric(it.reward)) && hadiah && !isGeneric(hadiah)) it.reward = hadiah;
         if (!it.date && c.date) it.date = c.date;
         if (!it.endsAt && c.endsAt) it.endsAt = c.endsAt;
         // check (Roblox Den "CHECK"): ragu bila SEMUA sumber ragu; hilang begitu

@@ -152,7 +152,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
         {topRoblox.length > 0 && (
           <div class="hp-pane" data-pane="r" role="tabpanel" hidden>
             <div class="kr-head" aria-hidden="true"><span>GAME</span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
-            <div class="hp-rows">{topRoblox.map((c) => <CodeRow card={c} lang={lang} gameBase="roblox" rbx />)}</div>
+            <div class="hp-rows">{topRoblox.map((c) => <CodeRow card={c} lang={lang} gameBase="roblox" rbx logoSumber />)}</div>
             <a class="hp-allrow rbx" href={robloxHome(lang)}>{id ? `semua ${fmtNum(roblox?.gamesCount ?? 0)} game Roblox →` : `all ${fmtNum(roblox?.gamesCount ?? 0)} Roblox games →`}</a>
           </div>
         )}

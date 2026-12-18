@@ -9,6 +9,7 @@
 // Atribut data-* dibaca skrip halaman (filter, urut, panel detail, salin).
 import { t } from "../lib/i18n.mjs";
 import { namaSumber } from "../lib/nama-sumber.mjs";
+import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
 import { GAMES } from "../../../worker/src/games.mjs";
 
 // hideGame: kolom game disembunyikan (halaman per game). check: kolom centang
@@ -16,7 +17,9 @@ import { GAMES } from "../../../worker/src/games.mjs";
 // rbx: baris kode Roblox (aksen ungu).
 // vote: tampilkan "Jalan? ✓ / ✕" (fase 1, Des 2026) — hanya di halaman per-game;
 // tersembunyi sampai VoteScript berhasil memuat hitungan (lihat functions/api/vote.js).
-const { card, lang, linkGame = true, gameBase = "game", hideGame = false, check = false, rbx = false, vote = false } = Astro.props;
+// logoSumber: sumber ditulis sebagai logo, bukan nama (daftar sempit di beranda,
+// permintaan pemilik situs 18 Des 2026). Namanya tetap ada di tooltip & pembaca layar.
+const { card, lang, logoSumber = false, linkGame = true, gameBase = "game", hideGame = false, check = false, rbx = false, vote = false } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const gameHref = card.gameSlug ? `/${lang}/${gameBase}/${card.gameSlug}/` : null;
@@ -28,6 +31,13 @@ const fmtDate = (iso) =>
 const allSources = card.sources?.length ? card.sources : card.source ? [card.source] : [];
 const primarySource = card.source ?? allSources[0] ?? null;
 const srcUrl = (s) => card.sourceUrls?.[s] ?? (s === primarySource ? card.sourceUrl : null);
+
+// Semua sumber kartu ini, yang resmi dulu — untuk tampilan logo.
+const logo = !logoSumber ? [] : [
+  card.dariDiscord && { nama: namaSumber("Discord resmi", lang), href: card.urlDiscord, path: DISCORD_PATH, warna: DISCORD_WARNA },
+  card.dariDeskripsi && { nama: id ? "deskripsi resmi di Roblox" : "official Roblox description", href: card.urlDeskripsi, path: ROBLOX_PATH, warna: "#fff" },
+  ...allSources.map((s) => ({ nama: namaSumber(s, lang), href: srcUrl(s), gambar: LOGO_SUMBER[s] })),
+].filter((x) => !!x);
 
 const endsMs = card.endsAt ? Date.parse(card.endsAt) : NaN;
 const hasCountdown = !card.perm && Number.isFinite(endsMs) && endsMs > Date.now();
@@ -149,7 +159,29 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
       )
     }
     {
-      (card.dariDeskripsi || card.dariDiscord || allSources.length > 0) && (
+      logo.length > 0 && (
+        <span class="kr-src kr-logos">
+          <span>via</span>
+          {logo.map((x) => {
+            const Tag = x.href ? "a" : "span";
+            return (
+              <Tag class="kr-logo" title={x.nama} {...(x.href ? { href: x.href, rel: "noopener nofollow", target: "_blank", "aria-label": x.nama } : {})}>
+                {x.path ? (
+                  <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill={x.warna} d={x.path} /></svg>
+                ) : x.gambar ? (
+                  <img src={x.gambar} alt="" width="14" height="14" loading="lazy" decoding="async" />
+                ) : (
+                  x.nama
+                )}
+                {!x.href && (x.path || x.gambar) && <span class="kr-sr">{x.nama}</span>}
+              </Tag>
+            );
+          })}
+        </span>
+      )
+    }
+    {
+      !logoSumber && (card.dariDeskripsi || card.dariDiscord || allSources.length > 0) && (
         <span class="kr-src">
           {"via "}
           {card.dariDiscord && (
@@ -479,6 +511,43 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
   .kr-src a:hover {
     color: var(--acc);
   }
+  /* Sumber sebagai logo: bidang klik 22px, gambarnya 14px. */
+  .kr-logos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px;
+  }
+  .kr-src a.kr-logo,
+  .kr-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    min-height: 22px;
+    border: 0;
+    opacity: 0.85;
+  }
+  .kr-logos > span:first-child {
+    margin-right: 2px;
+  }
+  .kr-src a.kr-logo:hover {
+    opacity: 1;
+    background: var(--surface2);
+  }
+  .kr-logo svg,
+  .kr-logo img {
+    display: block;
+    border-radius: 3px;
+  }
+  .kr-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   .kr-st {
     display: flex;
     flex-direction: column;
@@ -591,6 +660,11 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     .kr-act {
       grid-area: act;
       align-self: center;
+    }
+    .kr-src a.kr-logo,
+    .kr-logo {
+      min-width: 30px;
+      min-height: 30px;
     }
     .kr-code code {
       font-size: 15px;

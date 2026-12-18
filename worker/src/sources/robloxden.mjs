@@ -9,6 +9,7 @@
 // reward di `<p class="codes-list__description">`. Nama dari <title>, placeId
 // dari link play (roblox.com/games/<placeId>) → bisa di-resolve ke universeId.
 
+import { hadiahTanpaCatatan } from "../hadiah-den.mjs";
 import { decodeEntities } from "../normalize.mjs";
 
 // Identitas JUJUR, bukan menyamar sebagai Chrome. Menyamarkan crawler
@@ -123,7 +124,7 @@ function reward(raw) {
     .replace(/^(the|a|an)\s+/i, "")
     .replace(/[.\s]+$/, "")
     .trim();
-  return r || null;
+  return hadiahTanpaCatatan(r);
 }
 
 /**

@@ -14,6 +14,7 @@ import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker
 import { petaVote, matiOlehVote } from "../../../worker/src/vote-kuota.mjs";
 import { kodeDiscord, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
+import { hadiahTanpaCatatan } from "../../../worker/src/hadiah-den.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -77,8 +78,10 @@ function shape(item, games, resmi = null) {
   const srcNewMs = Number(item.srcNewAt) || 0;
   const bukti = srcNewMs && firstSeenMs ? Math.min(srcNewMs, firstSeenMs) : srcNewMs || firstSeenMs;
   const newMs = dateMs || (item.bulk || !item.srcNew ? 0 : bukti);
+  const hadiah = hadiahTanpaCatatan(item.reward); // catatan status Den bukan hadiah
   return {
     ...item, // termasuk source/sources/sourceUrls dari worker (RoCodes &/atau Roblox Den)
+    reward: hadiah,
     name: g.name ?? item.gameName ?? "—",
     icon: robloxIconUrl(item.game),
     gameSlug: g.slug ?? item.game,
@@ -92,7 +95,7 @@ function shape(item, games, resmi = null) {
     // 16 Des 2026: alone & target-practice-simulator 52 hari, mmv 43 hari, dulu
     // tetap tampil AKTIF). Gangguan sesaat (< 14 hari) tak mengubah apa pun.
     ...(basi ? { srcCheck: true } : {}),
-    search: `${g.name ?? ""} ${item.code ?? ""} ${item.reward ?? ""}`.toLowerCase(),
+    search: `${g.name ?? ""} ${item.code ?? ""} ${hadiah ?? ""}`.toLowerCase(),
   };
 }
 
@@ -433,13 +436,107 @@ export const urutResmi = (daftar) => daftar.sort((a, b) => tanggalResmiMs(b) - t
 const bySort = (a, b) =>
   b.rankMs - a.rankMs || (b.srcNew === true ? 1 : 0) - (a.srcNew === true ? 1 : 0) || b.firstSeenMs - a.firstSeenMs;
 
+/**
+ * Kartu kelompok resmi satu game: kode yang ditulis developer (deskripsi game / Discord resmi),
+ * dilebur dengan kartu sumber lain yang mencatat kode yang sama. Dipakai halaman game DAN
+ * daftar lintas game (kartuLintasGame), supaya satu kode bersumber & berlabel sama di mana pun
+ * (18 Des 2026: Exoria GUILDUPDATE di beranda cuma "via Roblox Den").
+ * @param {object[]} active  kartu aktif game itu (sudah lewat shape)
+ * @param {object[]} [daftar] kodeDeskripsiPerGame()[id]
+ * @returns {{resmi: object[], terpakai: Set<string>, urlDeskripsi: string|null}} terpakai = kode sumber yang sudah dilebur
+ */
+function kartuResmi(id, g, active, daftar) {
+  const urlDeskripsi = g.rootPlaceId ? `https://www.roblox.com/games/${g.rootPlaceId}/` : g.placeId ? `https://www.roblox.com/games/${g.placeId}/` : null;
+  const perKode = new Map(active.map((c) => [c.code, c]));
+  const terpakai = new Set();
+  const resmi = [];
+  for (const k of daftar ?? []) {
+    const a = k.aktif ? perKode.get(k.aktif) : null;
+    if (a && terpakai.has(a.code)) continue;
+    const dasar = {
+      dariDeskripsi: k.dari !== "discord",
+      dariDiscord: k.dari === "discord" || !!k.urlDiscord,
+      urlDiscord: k.urlDiscord ?? null,
+      // Kode berkuota lewat masa aktifnya (TINGKAT_KUOTA) → CEK DULU.
+      cekKuota: !!k.cekKuota,
+      deskripsiSejak: k.sejak,
+      deskripsiSebelum: k.sebelum,
+      // Tanggal pengumuman Discord resmi (juga untuk kode deskripsi yang diumumkan di Discord).
+      discordSejak: k.dari === "discord" ? k.sejak : k.sejakDiscord ?? null,
+      urlDeskripsi,
+      search: `${g.name ?? ""} ${k.code} ${a?.reward ?? k.reward ?? ""}`.toLowerCase(),
+    };
+    if (a) {
+      terpakai.add(a.code);
+      const beda = k.code !== a.code;
+      // Hadiah: tulisan developer di pengumuman Discord resmi menang (verbatim,
+      // dan sumber sering cuma "Rewards not confirmed"); selain itu hadiah sumber.
+      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, terkonfirmasi: true };
+      // Kartu kembar (ejaan lain dari sumber lain) dilebur ke sini: sumbernya
+      // digabung, ejaannya jadi "ejaan lain" bila slot itu masih kosong.
+      // Status: VERIFIED bila salah satu terverifikasi; CEK DULU dari sumber
+      // (srcCheck) tetap tampil bila salah satu sumber meragukannya, tapi
+      // keraguan umur (`check`) hanya bertahan bila keduanya ragu — sumber
+      // kedua yang masih mendaftarkannya adalah pembelaan.
+      for (const kode of k.kembar ?? []) {
+        const b = perKode.get(kode);
+        if (!b || terpakai.has(b.code)) continue;
+        terpakai.add(b.code);
+        kartu.sources = [...new Set([...(kartu.sources ?? [kartu.source]), ...(b.sources ?? [b.source])])];
+        kartu.sourceUrls = { ...(b.sourceUrls ?? {}), ...(kartu.sourceUrls ?? {}) };
+        if (!kartu.altCode) Object.assign(kartu, { altCode: b.code, altDariSumber: true });
+        kartu.verified = kartu.verified || b.verified;
+        kartu.check = !!(kartu.check && b.check);
+        kartu.srcCheck = !!(kartu.srcCheck || b.srcCheck);
+        kartu.reward ||= b.reward;
+        kartu.search += ` ${b.code.toLowerCase()}`;
+      }
+      resmi.push(kartu);
+    } else {
+      resmi.push({ ...dasar, game: id, code: k.code, reward: k.rewardResmi || k.reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
+    }
+  }
+  return { resmi, terpakai, urlDeskripsi };
+}
+
+// Deskripsi semua game pertama kali dipotret saat ini; kode yang sudah tertulis umurnya tak diketahui.
+const POTRET_DESKRIPSI = Date.parse("2026-12-15T16:10:00Z");
+// Semua kartu aktif lintas game, terbaru dulu, tanpa yang diragukan (CEK DULU) dan tanpa game
+// yang sudah hilang dari Roblox. Di-memo: dipakai beranda, halaman Roblox, dan tiap hub genre.
+const kartuLintasGame = memoOnFiles(DESK, async () => {
+  const raw = await read();
+  const games = raw.games ?? {};
+  const terkonfirmasi = await kodeResmiTerkonfirmasi();
+  const resmiPer = await kodeDeskripsiPerGame();
+  const per = Object.create(null);
+  for (const c of raw.active ?? []) (per[c.game] ??= []).push(shape(c, games, terkonfirmasi));
+  const out = [];
+  for (const id of new Set([...Object.keys(per), ...Object.keys(resmiPer)])) {
+    const g = games[id] ?? {};
+    if (g.hilangSejak) continue;
+    const { resmi, terpakai } = kartuResmi(id, g, per[id] ?? [], resmiPer[id]);
+    const awalGame = Math.min(...(per[id] ?? []).map((c) => c.firstSeenMs || Infinity));
+    for (const k of resmi) {
+      if (k.terkonfirmasi) { out.push(k); continue; }
+      // Hanya dari developer: tanggalnya = kapan diumumkan. Umur kode deskripsi tak diketahui
+      // bila ia sudah ada saat deskripsinya PERTAMA kali kita lihat (`deskripsiSebelum`, potret
+      // pertama 15 Des 2026, atau gamenya baru masuk katalog) → di ujung daftar, tak BARU.
+      const sejakMs = Date.parse(k.deskripsiSejak ?? "") || 0;
+      const umurGelap = !k.discordSejak && (k.deskripsiSebelum || sejakMs <= POTRET_DESKRIPSI || (Number.isFinite(awalGame) && awalGame >= sejakMs - 2 * 36e5));
+      const { rankMs, firstSeenMs, isNew } = shape({ game: id, date: umurGelap ? null : k.discordSejak ?? k.deskripsiSejak, bulk: umurGelap }, games);
+      out.push({ ...k, rankMs, firstSeenMs, isNew });
+    }
+    for (const c of per[id] ?? []) if (!terpakai.has(c.code)) out.push(c);
+  }
+  return out.filter((c) => !c.check && !c.srcCheck && !c.cekKuota).sort(bySort);
+});
+
 /** Homepage: N kode Roblox terbaru lintas game + hitungan. Diversifikasi: maks
  * 2 kode per game supaya satu game yang baru drop banyak kode tak memborong
  * section (showcase lebih banyak game). */
 export async function loadRobloxHome(limit = 8) {
   const raw = await read();
   const games = raw.games ?? {};
-  const resmiHome = await kodeResmiTerkonfirmasi();
   // Kode yang sumbernya ragukan TIDAK masuk etalase. Section ini penempatan
   // paling menonjol di seluruh situs, dan Roblox Den menerangkan status CHECK
   // sebagai "This code has likely expired" — memajangnya sebagai "kode terbaru"
@@ -448,15 +545,12 @@ export async function loadRobloxHome(limit = 8) {
   // tertinggal, dan justru beranda yang paling banyak dilihat.
   // Kodenya tak hilang — tetap tampil di halaman gamenya, lengkap dg badge
   // CEK DULU supaya pembaca tahu harus mencoba dulu.
-  const active = [...(raw.active ?? []), ...(await kodeDiscordSaja())]
-    // Game yang sudah HILANG dari Roblox ikut disaring dari etalase, dengan
-    // alasan yang sama seperti kode CHECK: beranda adalah penempatan paling
-    // menonjol, dan kode untuk experience yang menjawab "Content not accessible"
-    // tak bisa dipakai siapa pun. Halaman gamenya tetap ada, dengan peringatan.
-    .filter((c) => !games[c.game]?.hilangSejak)
-    .filter((c) => !c.check && !c.srcCheck && !c.cekKuota)
-    .map((c) => shape(c, games, resmiHome))
-    .sort(bySort);
+  //
+  // Game yang sudah HILANG dari Roblox ikut disaring dari etalase, dengan alasan
+  // yang sama seperti kode CHECK: kode untuk experience yang menjawab "Content not
+  // accessible" tak bisa dipakai siapa pun. Halaman gamenya tetap ada, dengan
+  // peringatan. (Kedua saringan ada di kartuLintasGame.)
+  const active = await kartuLintasGame();
   const perGame = {};
   const top = [];
   for (const c of active) {
@@ -679,56 +773,7 @@ export async function loadRobloxGame(slug) {
   // Kode aktif yang tak (lagi) tertulis di deskripsi tinggal di kelompok
   // "Dari sumber kode lain" (`lain`). `active` tetap daftar lengkap untuk
   // hitungan, indeks & pemakai lain.
-  const urlDeskripsi = g.rootPlaceId ? `https://www.roblox.com/games/${g.rootPlaceId}/` : g.placeId ? `https://www.roblox.com/games/${g.placeId}/` : null;
-  const perKode = new Map(active.map((c) => [c.code, c]));
-  const terpakai = new Set();
-  const resmi = [];
-  for (const k of (await kodeDeskripsiPerGame())[id] ?? []) {
-    const a = k.aktif ? perKode.get(k.aktif) : null;
-    if (a && terpakai.has(a.code)) continue;
-    const dasar = {
-      dariDeskripsi: k.dari !== "discord",
-      dariDiscord: k.dari === "discord" || !!k.urlDiscord,
-      urlDiscord: k.urlDiscord ?? null,
-      // Kode berkuota lewat masa aktifnya (TINGKAT_KUOTA) → CEK DULU.
-      cekKuota: !!k.cekKuota,
-      deskripsiSejak: k.sejak,
-      deskripsiSebelum: k.sebelum,
-      // Tanggal pengumuman Discord resmi (juga untuk kode deskripsi yang diumumkan di Discord).
-      discordSejak: k.dari === "discord" ? k.sejak : k.sejakDiscord ?? null,
-      urlDeskripsi,
-      search: `${g.name ?? ""} ${k.code} ${a?.reward ?? k.reward ?? ""}`.toLowerCase(),
-    };
-    if (a) {
-      terpakai.add(a.code);
-      const beda = k.code !== a.code;
-      // Hadiah: tulisan developer di pengumuman Discord resmi menang (verbatim,
-      // dan sumber sering cuma "Rewards not confirmed"); selain itu hadiah sumber.
-      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, terkonfirmasi: true };
-      // Kartu kembar (ejaan lain dari sumber lain) dilebur ke sini: sumbernya
-      // digabung, ejaannya jadi "ejaan lain" bila slot itu masih kosong.
-      // Status: VERIFIED bila salah satu terverifikasi; CEK DULU dari sumber
-      // (srcCheck) tetap tampil bila salah satu sumber meragukannya, tapi
-      // keraguan umur (`check`) hanya bertahan bila keduanya ragu — sumber
-      // kedua yang masih mendaftarkannya adalah pembelaan.
-      for (const kode of k.kembar ?? []) {
-        const b = perKode.get(kode);
-        if (!b || terpakai.has(b.code)) continue;
-        terpakai.add(b.code);
-        kartu.sources = [...new Set([...(kartu.sources ?? [kartu.source]), ...(b.sources ?? [b.source])])];
-        kartu.sourceUrls = { ...(b.sourceUrls ?? {}), ...(kartu.sourceUrls ?? {}) };
-        if (!kartu.altCode) Object.assign(kartu, { altCode: b.code, altDariSumber: true });
-        kartu.verified = kartu.verified || b.verified;
-        kartu.check = !!(kartu.check && b.check);
-        kartu.srcCheck = !!(kartu.srcCheck || b.srcCheck);
-        kartu.reward ||= b.reward;
-        kartu.search += ` ${b.code.toLowerCase()}`;
-      }
-      resmi.push(kartu);
-    } else {
-      resmi.push({ ...dasar, game: id, code: k.code, reward: k.rewardResmi || k.reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
-    }
-  }
+  const { resmi, terpakai, urlDeskripsi } = kartuResmi(id, g, active, (await kodeDeskripsiPerGame())[id]);
   urutResmi(resmi);
   const lain = active.filter((c) => !terpakai.has(c.code));
   // Kode yang tampil di kelompok resmi tak ikut tampil sebagai "kedaluwarsa"
