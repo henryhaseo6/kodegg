@@ -215,3 +215,17 @@ test("kodeMirip: singkatan ejaan (Anime Eternal 16 Des) tapi ketat soal angka", 
   assert.equal(kodeMirip("!MiniLuck", ["MiniLuck"]), null, "beda tanda baca saja bukan singkatan");
   assert.equal(kodeMirip("Update60Part4", ["Update61P4", "Update60"]), null);
 });
+
+test("terapkanHasil: kode yang dihapus pengembang disimpan di `hapus`, yang ditulis lagi keluar dari situ", () => {
+  const T3 = "2026-12-20T00:00:00.000Z";
+  const baca = (kodeAi, teks, kode, sejak) => terapkanHasil({ masukan: [{ game: "a", sidik: sejak, kode }], terkini: { a: { teks, sidik: sejak, sejak } }, kodeAi, now: sejak }).kodeAi;
+  const a1 = baca({}, "CODES: COOKIES, UPDATE, TYPO1", ["COOKIES", "UPDATE", "TYPO1"], T1);
+  assert.equal(a1.hasil.a.hapus, undefined);
+  // COOKIES dihapus; TYPO1 masih tertulis tapi AI menganggapnya bukan kode = koreksi.
+  const a2 = baca(a1, "CODES: UPDATE (not TYPO1)", ["UPDATE"], T2);
+  assert.deepEqual(a2.hasil.a.hapus, [{ kode: "COOKIES", sejak: T1, dihapus: T2 }]);
+  // Versi berikutnya tanpa perubahan → tetap tersimpan, tanggalnya tak bergeser.
+  assert.deepEqual(baca(a2, "CODES: UPDATE", ["UPDATE"], T3).hasil.a.hapus, [{ kode: "COOKIES", sejak: T1, dihapus: T2 }]);
+  // Ditulis lagi → hidup.
+  assert.equal(baca(a2, "CODES: UPDATE, COOKIES", ["UPDATE", "COOKIES"], T3).hasil.a.hapus, undefined);
+});

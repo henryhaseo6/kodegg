@@ -223,13 +223,14 @@ const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => 
 // sama persis, beda huruf besar/kecil/tanda baca, atau disingkat sumber
 // (kodeMirip). Kode yang sudah diarsip sumber (golongan "arsip") tak masuk:
 // arsip tetap diputuskan sumber, deskripsi pengembang sering basi.
-const bacaDeskripsi = memoOnFiles(DESK, async () => {
+const olahDeskripsi = memoOnFiles(DESK, async () => {
   const per = Object.create(null);
+  const hapus = Object.create(null); // kode yang DIHAPUS pengembang dari deskripsinya → arsip
   let ai, terkini;
   try {
     [ai, terkini] = await Promise.all([readJson(resolve(DESK_DIR, "kode-ai.json")), readJson(resolve(DESK_DIR, "terkini.json"))]);
   } catch {
-    return per; // belum ada data deskripsi → fitur diam
+    return { per, hapus }; // belum ada data deskripsi → fitur diam
   }
   const raw = await read();
   const divote = await kodeDivote();
@@ -251,8 +252,19 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
   for (const [g, h] of Object.entries(ai?.hasil ?? {})) {
     const teks = terkini?.game?.[g]?.teks;
     if (!teks || !raw.games?.[g]) continue;
+    // Hanya bila tak ada sumber lain yang mencatatnya (aktif maupun arsip): yang
+    // dicatat sumber tetap diputuskan sumbernya.
+    const arsipkan = (k, dihapus) => {
+      if (golongkanKode(k.kode, aktifPer[g], arsipPer[g]).jenis !== "baru" || kodeMirip(k.kode, aktifPer[g] ?? [])) return;
+      (hapus[g] ??= []).push({
+        game: g, code: k.kode, reward: k.hadiah ?? null, status: "expired", expiredBy: "hilang",
+        expiredAt: dihapus ?? null, date: k.sejak ?? null, firstSeenAt: k.sejak ?? dihapus ?? null,
+        source: null, sources: [], sourceUrl: null, sourceUrls: {},
+      });
+    };
+    for (const k of h.hapus ?? []) arsipkan(k, k.dihapus);
     for (const k of h.kode ?? []) {
-      if (!munculUtuh(teks, k.kode)) continue; // sudah dihapus pengembang
+      if (!munculUtuh(teks, k.kode)) { arsipkan(k, terkini.game[g].sejak); continue; } // sudah dihapus pengembang, AI belum membaca ulang
       const { jenis, cocok } = golongkanKode(k.kode, aktifPer[g], arsipPer[g]);
       if (jenis === "arsip") continue;
       const mirip = jenis === "baru" ? kodeMirip(k.kode, aktifPer[g]) : null;
@@ -313,8 +325,9 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota });
     }
   }
-  return per;
+  return { per, hapus };
 });
+const bacaDeskripsi = async () => (await olahDeskripsi()).per;
 /** Semua kode resmi dari deskripsi per game (dipakai indeks Cari Cepat & halaman game). */
 export const kodeDeskripsiPerGame = bacaDeskripsi;
 
@@ -726,7 +739,12 @@ export async function loadRobloxGame(slug) {
   // Kode Discord yang sudah mati, yang belum ada di arsip / daftar aktif / kelompok resmi.
   const sudahAda = new Set([...arsipSumber, ...active].map((c) => String(c.code).toLowerCase()));
   for (const c of diResmi) sudahAda.add(c);
-  const arsipDc = ((await arsipDiscordPerGame())[id] ?? []).filter((c) => !sudahAda.has(String(c.code).toLowerCase()));
+  // …dan kode yang dihapus pengembang dari deskripsinya (18 Des 2026: dulu lenyap begitu
+  // saja — Dream Car Collection COOKIES, SECRETGLOW, SLEIGHBELLS).
+  const arsipDc = [...((await arsipDiscordPerGame())[id] ?? []), ...((await olahDeskripsi()).hapus[id] ?? [])].filter((c) => {
+    const k = String(c.code).toLowerCase();
+    return !sudahAda.has(k) && sudahAda.add(k);
+  });
   const archive = [...arsipSumber, ...arsipDc].map((c) => shape(c, games)).sort(bySort);
   return {
     id,

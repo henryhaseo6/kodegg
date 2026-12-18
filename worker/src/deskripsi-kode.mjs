@@ -239,6 +239,13 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
     // TEMUAN = kode yang belum ada di baca sebelumnya untuk game ini → bahan
     // laporan "kode baru" tiap putaran jadwal.
     for (const k of kode) if (!(lama ?? []).some((x) => x.kode === k)) temuan.push({ game: g, kode: k });
+    // DIHAPUS PENGEMBANG dari deskripsinya → disimpan di `hapus` supaya situs bisa
+    // mengarsipkannya (arsip = database, kode lama tak dihapus). Kode yang masih tertulis
+    // tapi tak lagi dianggap kode oleh AI = koreksi bacaan, bukan penghapusan.
+    const kini = new Set(kode.map((k) => k.toLowerCase()));
+    const hapus = new Map((hasil[g]?.hapus ?? []).map((x) => [x.kode.toLowerCase(), x]));
+    for (const x of lama ?? []) if (!kini.has(x.kode.toLowerCase()) && !munculUtuh(v.teks, x.kode)) hapus.set(x.kode.toLowerCase(), { ...x, dihapus: v.sejak });
+    for (const k of kini) hapus.delete(k); // ditulis lagi
     hasil[g] = {
       sidik: v.sidik,
       versi: v.sejak,
@@ -248,6 +255,7 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
         ...(hadiahDari.has(k) ? { hadiah: hadiahDari.get(k) } : {}),
       })),
       ...(ragu.length ? { ragu } : {}),
+      ...(hapus.size ? { hapus: [...hapus.values()] } : {}),
       dicek: now,
       oleh,
     };
