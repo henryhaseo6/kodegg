@@ -21,6 +21,7 @@ import { dirname, resolve } from "node:path";
 import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame } from "../discord-sumber.mjs";
 import { TINGKAT_KUOTA, infoKuota } from "../discord-kode.mjs";
+import { jumlahSaja } from "../discord-ocr.mjs";
 
 export const SUMBER = "Discord resmi";
 // Server Discord yang TAK terbukti resmi (discord-sumber.mjs `komunitas`): sumber
@@ -67,6 +68,8 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
     const tujuan = usia <= umurAktif || (T && usia <= batasCek) ? aktif : lama;
     const cekKuota = !!T && usia > umurAktif && usia <= batasCek;
     for (const k of p.kode ?? []) {
+      // Catatan feed lama yang terlanjur memuat jumlah hadiah sebagai kode gambar.
+      if (k.dariGambar && jumlahSaja(k.code)) continue;
       // Server ber-mode (AFK Arena): kode bisa milik game lain dari server yang
       // sama (k.game, dari label CLASSIC/COMPANIONS atau channel asal).
       const g = k.game ?? p.game;

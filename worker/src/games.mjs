@@ -262,7 +262,9 @@ export const GAMES = {
     // Mode "Companions" dilacak terpisah oleh redeem-code-tracker (kodenya beda
     // dari AFK Arena Classic) — aplikasinya sama, jadi id store & ikonnya ikut.
     name: "AFK Arena: Companions",
-    codeSource: "redeemtracker",
+    // Sejak redeem-code-tracker dicabut (17 Des 2026) kodenya hanya dari Discord
+    // resmi AFK Arena (label COMPANIONS); situs editorial mencampurnya dengan Classic.
+    codeSource: "discord",
     redeemUrl: null,
     genres: ["idle", "rpg", "gacha"],
     appleId: "com.lilithgame.hgames.ios",

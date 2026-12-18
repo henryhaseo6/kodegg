@@ -5,7 +5,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman, wilayahTeks, SEGERA_MATI, tingkatKuota } from "../src/discord-kode.mjs";
 import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
-import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar } from "../src/discord-ocr.mjs";
+import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar, jumlahSaja } from "../src/discord-ocr.mjs";
 import { keluargaGame } from "../src/discord-sumber.mjs";
 import { gambarPesan } from "../src/sources/discord.mjs";
 import { kodeDiscord, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum } from "../src/sources/discord-resmi.mjs";
@@ -497,4 +497,21 @@ test("kode resmi baru dari Discord (penentu deploy): hanya kode yang belum aktif
     { game: "evade", kode: [], ragu: [{ code: "PANJANG" }] },
     { game: "afka", kode: [{ code: "a7np3sgeav", game: "afkac" }] },
   ], kita), ["anime-crusaders:DELAYSADERSCHRISTMAS", "afkac:a7np3sgeav"]);
+});
+
+test("jumlah hadiah di banner (x30000) bukan kode — Tears of Themis Snuggy Gifts 18 Des 2026", () => {
+  for (const x of ["X30000", "x80", "×1", "x30,000", "X3OOOO"]) assert.equal(jumlahSaja(x), true, x);
+  for (const x of ["X1Y2Z3", "XMAS26", "7DS7THANNIV", "TQR1LHVMAJ", "X30000A"]) assert.equal(jumlahSaja(x), false, x);
+  const b = (t, y) => ({ teks: t, kotak: [0.1, y, 0.3, 0.05], kata: [{ t, kotak: [0.1, y, 0.3, 0.05] }] });
+  const banner = [b("X80", 0.2), b("X1", 0.4), b("X30000", 0.6), b("TEARS OF THEMIS", 0.8)];
+  // Persis kejadiannya: satu-satunya kata KAPITAL+angka ≥6 huruf, sama di semua varian.
+  assert.deepEqual(kodeDariGambar([{ varian: [{ baris: banner }, { baris: banner }] }], { bentuk: bentukKode([]), gameLain: "tot" }).kode, []);
+  // Panjangnya kebetulan lazim untuk game itu → tetap bukan kode.
+  assert.equal(rapikanKata("X30000", { panjang: new Set([6]), n: 5 }), null);
+  // Catatan feed yang terlanjur memuatnya tak dipakai lagi; kode TEKS tak tersentuh.
+  const p = (kode) => ({ id: "1", game: "tot", platform: "mobile", waktu: "2026-12-18T02:02:49Z", kode });
+  const now = Date.parse("2026-12-18T05:00:00Z");
+  const baca = (kode) => [...kodeDiscord({ pesan: [p(kode)] }, { platform: "mobile", now, manual: [] }).aktif.values()].flat().map((k) => k.code);
+  assert.deepEqual(baca([{ code: "X30000", reward: null, endsAt: null, dariGambar: true }]), []);
+  assert.deepEqual(baca([{ code: "TQR1LHVMAJ", reward: null, endsAt: null }]), ["TQR1LHVMAJ"]);
 });

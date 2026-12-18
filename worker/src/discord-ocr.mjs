@@ -24,7 +24,14 @@ const KANAN = /[\])}|lI1]$/;
 const KURUNG_KIRI = /^[[({]/;
 const KURUNG_KANAN = /[\])}]$/;
 
-const campuran = (x) => /^[A-Za-z0-9]+$/.test(x) && /[A-Za-z]/.test(x) && /\d/.test(x);
+/**
+ * Jumlah hadiah di banner ("x30000", "X80", "×1"), bukan kode. Tears of Themis 18 Des
+ * 2026: "Stellin ×30,000" terbaca X30000 di semua varian, lolos jalur kode tunggal,
+ * lalu tampil di situs, notifikasi, dan video sebagai kode resmi.
+ */
+export const jumlahSaja = (x) => /^[x×✕]\d[\dOo.,]*$/i.test(String(x ?? ""));
+
+const campuran = (x) => /^[A-Za-z0-9]+$/.test(x) && /[A-Za-z]/.test(x) && /\d/.test(x) && !jumlahSaja(x);
 
 /** Panjang kode yang lazim untuk sebuah game, dari kode yang sudah tercatat. */
 export function bentukKode(kode) {
@@ -77,7 +84,7 @@ const LABEL_KODE = /^[^\p{L}\p{N}]*(?:(?:coupon|gift|redeem|redemption|exchange|
 const LABEL_KODE_SEBARIS = /^[^\p{L}\p{N}]*(?:(?:coupon|gift|redeem|redemption|exchange|promo)\s+)?(?:codes?|cd-?keys?|cdk)\s*[:：]\s*(\S+)\s*$/iu;
 // Kode berlabel boleh kata tanpa angka (Blue Archive "KIRAKIRAERIKA"), asal jelas
 // bentuk kode: ada angka, KAPITAL semua ≥5 huruf, atau huruf besar-kecil campur.
-const bentukBerlabel = (x) => /^[A-Za-z0-9]{4,24}$/.test(x) && (/\d/.test(x) || (x.length >= 5 && x === x.toUpperCase()) || /[a-z][A-Z]/.test(x));
+const bentukBerlabel = (x) => /^[A-Za-z0-9]{4,24}$/.test(x) && !jumlahSaja(x) && (/\d/.test(x) || (x.length >= 5 && x === x.toUpperCase()) || /[a-z][A-Z]/.test(x));
 const bersihKata = (t) => String(t ?? "").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
 
 /**
@@ -193,7 +200,7 @@ export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = nu
   // "Official Discord Hidden Coupon Event" → 7DS7THANNIV). Diterima hanya bila di
   // SELURUH gambar ada tepat SATU kata KAPITAL+angka (6–20) yang sama di semua varian.
   if (!kode.length) {
-    const calonKode = (baris) => [...new Set((baris ?? []).flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata).filter((x) => /^(?=.*\d)(?=.*[A-Z])[A-Z0-9]{6,20}$/.test(x)))];
+    const calonKode = (baris) => [...new Set((baris ?? []).flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata).filter((x) => /^(?=.*\d)(?=.*[A-Z])[A-Z0-9]{6,20}$/.test(x) && !jumlahSaja(x)))];
     for (const g of gambar ?? []) {
       const per = (g.varian ?? []).filter((v) => Array.isArray(v.baris)).map((v) => calonKode(v.baris));
       if (!per.length || !per[0].length) continue;
