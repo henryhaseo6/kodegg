@@ -328,7 +328,7 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota });
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, batas: k.batas ?? null });
     }
   }
   return { per, hapus };
@@ -354,6 +354,7 @@ const kodeDiscordSaja = memoOnFiles(DESK, async () => {
         // "via Discord resmi" sekali) — sama dengan kartu kelompok resmi di halaman game.
         dariDiscord: true, urlDiscord: k.urlDiscord ?? null,
         ...(k.cekKuota ? { cekKuota: true } : {}),
+        ...(k.batas ? { batas: k.batas } : {}),
       });
     }
   }
@@ -434,7 +435,8 @@ export function tanggalResmiMs(c) {
  * deskripsi baru sejam sesudah kode Discord tampil di atasnya). Kode yang sama di
  * deskripsi DAN Discord = satu kartu berlabel keduanya, tanggalnya yang paling awal.
  */
-export const urutResmi = (daftar) => daftar.sort((a, b) => tanggalResmiMs(b) - tanggalResmiMs(a));
+// Kode yang kuotanya mungkin sudah habis turun ke bawah yang masih jalan (18 Des 2026).
+export const urutResmi = (daftar) => daftar.sort((a, b) => (a.cekKuota ? 1 : 0) - (b.cekKuota ? 1 : 0) || tanggalResmiMs(b) - tanggalResmiMs(a));
 
 const bySort = (a, b) =>
   b.rankMs - a.rankMs || (b.srcNew === true ? 1 : 0) - (a.srcNew === true ? 1 : 0) || b.firstSeenMs - a.firstSeenMs;
@@ -462,6 +464,7 @@ function kartuResmi(id, g, active, daftar) {
       urlDiscord: k.urlDiscord ?? null,
       // Kode berkuota lewat masa aktifnya (TINGKAT_KUOTA) → CEK DULU.
       cekKuota: !!k.cekKuota,
+      batas: k.batas ?? null, // kuota kodenya (angka) / true = terbatas tanpa angka
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,
       // Tanggal pengumuman Discord resmi (juga untuk kode deskripsi yang diumumkan di Discord).

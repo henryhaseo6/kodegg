@@ -134,3 +134,21 @@ test("pengumuman manual `cek`: kode itu saja yang CEK DULU, kode lain di pengumu
   const { aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-18T16:00:00Z"), manual: m });
   assert.deepEqual(aktif.get("ns").map((k) => [k.code, !!k.cekKuota]), [["SANTA", true], ["THX20M", false]]);
 });
+
+test("badge kuota: jumlah dari pengumuman, per kode bila manual, dan 'expires soon' bukan kuota", () => {
+  const batas = (pesan, manual = []) => {
+    const { aktif } = kodeDiscord({ pesan }, { platform: "roblox", now: Date.parse("2026-12-18T16:00:00Z"), manual });
+    return Object.fromEntries([...aktif.values()].flat().map((k) => [k.code, k.batas ?? null]));
+  };
+  const p = (x) => ({ id: "1", game: "g", platform: "roblox", waktu: "2026-12-18T10:00:00Z", ...x });
+  assert.deepEqual(batas([p({ kuota: 2, kuotaJumlah: 50000, kode: [{ code: "A" }] })]), { A: 50000 });
+  assert.deepEqual(batas([p({ kuota: 1, kode: [{ code: "B" }] })]), { B: true });
+  assert.deepEqual(batas([p({ kuota: 1, kuotaSegera: true, kode: [{ code: "C" }] })]), { C: null });
+  assert.deepEqual(batas([p({ kode: [{ code: "D" }] })]), { D: null });
+  const m = pesanManual().filter((x) => x.game === "native-southerner");
+  // THX20M ("no limit") sepengumuman dengan SANTA (100.000): tak ikut dianggap habis sesudah 7 hari.
+  const besok = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-20T10:00:00Z"), manual: m }).aktif.get("native-southerner");
+  assert.deepEqual(besok.filter((k) => ["SANTA", "THX20M"].includes(k.code)).map((k) => [k.code, !!k.cekKuota]), [["SANTA", true], ["THX20M", false]]);
+  const ns = batas([], m);
+  assert.deepEqual([ns.HIWCODE, ns.SANTA, ns.THX20M, ns.DURIAN, ns.THX60K, ns.THX30M], [50000, 100000, null, 50000, true, null]);
+});

@@ -37,6 +37,12 @@ export const UMUR_MAKS_HARI = 30;
 // untuk pemanggil lama).
 export const UMUR_SEGERA_MATI_HARI = TINGKAT_KUOTA[1].aktif;
 
+function kuotaBadge(k, p, berkuota) {
+  const info = berkuota ? infoKuota(p.cuplikan) : null;
+  const batas = k.batas !== undefined ? k.batas : berkuota && !(p.kuotaSegera ?? info?.segera) ? (p.kuotaJumlah ?? info?.jumlah ?? true) : null;
+  return batas ? { batas } : {};
+}
+
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
 // digabung dengan feed lalu diurutkan menurut waktu terbit.
@@ -101,7 +107,11 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(T ? { kuota: p.kuota ?? 1 } : {}),
         ...(T && (p.kuotaJumlah ?? infoKuota(p.cuplikan)?.jumlah) ? { kuotaJumlah: p.kuotaJumlah ?? infoKuota(p.cuplikan).jumlah } : {}),
         ...(T && (p.kuotaSegera ?? infoKuota(p.cuplikan)?.segera) ? { kuotaSegera: true } : {}),
-        ...(cekKuota || k.cek ? { cekKuota: true } : {}),
+        ...((cekKuota && k.batas !== null) || k.cek ? { cekKuota: true } : {}),
+        // Kuota untuk badge kartu: jumlahnya, atau true bila developer cuma bilang terbatas.
+        // "Expires soon" tanpa kuota (kuotaSegera) bukan kuota. `k.batas` (manual) menang: satu
+        // pengumuman bisa memuat kode berkuota dan kode tanpa batas.
+        ...kuotaBadge(k, p, !!T),
       };
       const w = wilayahKode.get(`${g}:${k.code.toLowerCase()}`);
       if (w && !w.umum && w.set.size) item.regions = [...w.set].sort();
@@ -196,6 +206,7 @@ export async function fetchDiscordResmi({ games, feedPath, itemLain = [], votePa
     // keraguan sumber), sampai masuk arsip.
     ...(k.cekKuota ? { check: true, cekKuota: true } : {}),
     ...(k.kuota ? { kuota: k.kuota } : {}),
+    ...(k.batas ? { batas: k.batas } : {}),
   });
   for (const [game, daftar] of aktif) {
     if (!games[game]) continue;

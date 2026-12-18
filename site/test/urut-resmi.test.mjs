@@ -25,3 +25,12 @@ test("kode resmi yang juga dicatat sumber: tanggal sumber dipakai bila lebih awa
   assert.equal(tanggalResmiMs({ dariDiscord: true, terkonfirmasi: true, discordSejak: jam(0), rankMs: 0 }), Date.parse(jam(0)));
   assert.equal(tanggalResmiMs({ code: "X" }), 0);
 });
+
+test("kode yang kuotanya mungkin habis turun ke bawah kode yang masih jalan, walau lebih baru", () => {
+  const daftar = [
+    { code: "HABIS", dariDiscord: true, discordSejak: jam(5), cekKuota: true },
+    { code: "JALAN", dariDiscord: true, discordSejak: jam(-20) },
+    { code: "JALAN2", dariDiscord: true, discordSejak: jam(0) },
+  ];
+  assert.deepEqual(urutResmi(daftar).map((c) => c.code), ["JALAN2", "JALAN", "HABIS"]);
+});
