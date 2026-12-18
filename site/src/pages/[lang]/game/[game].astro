@@ -10,6 +10,7 @@ import Breadcrumb from "../../../components/Breadcrumb.astro";
 import Footer from "../../../components/Footer.astro";
 import CodeRow from "../../../components/CodeRow.astro";
 import KodeDeskripsi from "../../../components/KodeDeskripsi.astro";
+import { undanganResmi } from "../../../../../worker/src/discord-sumber.mjs";
 import VoteScript from "../../../components/VoteScript.astro";
 import LaporKode from "../../../components/LaporKode.astro";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -283,7 +284,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
           {
             gameCodes.length > 0 ? (
               <>
-                <KodeDeskripsi lang={lang} kode={resmi} nama={gameMeta.name} mobile />
+                <KodeDeskripsi lang={lang} kode={resmi} nama={gameMeta.name} discord={undanganResmi(gid)} mobile />
                 {lain.length > 0 && (
                   <>
                     {resmi.length > 0 && (
