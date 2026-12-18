@@ -8,6 +8,7 @@
 //    sumber per kode (wajib — lisensi CC BY zenlesscodes, dll.).
 // Atribut data-* dibaca skrip halaman (filter, urut, panel detail, salin).
 import { t } from "../lib/i18n.mjs";
+import { namaSumber } from "../lib/nama-sumber.mjs";
 import { GAMES } from "../../../worker/src/games.mjs";
 
 // hideGame: kolom game disembunyikan (halaman per game). check: kolom centang
@@ -155,9 +156,9 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
             <Fragment>
               {card.urlDiscord ? (
                 <a href={card.urlDiscord} rel="noopener nofollow" target="_blank">
-                  {id ? "Discord resmi" : "official Discord"}
+                  {namaSumber("Discord resmi", lang)}
                 </a>
-              ) : id ? "Discord resmi" : "official Discord"}
+              ) : namaSumber("Discord resmi", lang)}
               {card.dariDeskripsi || allSources.length > 0 ? " · " : ""}
             </Fragment>
           )}
@@ -176,10 +177,10 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
               {i > 0 || card.dariDeskripsi ? " · " : ""}
               {srcUrl(s) ? (
                 <a href={srcUrl(s)} rel="noopener nofollow" target="_blank">
-                  {s}
+                  {namaSumber(s, lang)}
                 </a>
               ) : (
-                s
+                namaSumber(s, lang)
               )}
             </Fragment>
           ))}
