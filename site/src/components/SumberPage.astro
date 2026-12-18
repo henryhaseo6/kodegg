@@ -1,0 +1,111 @@
+---
+// Halaman Sumber (18 Des 2026): semua sumber data + dipakai untuk apa. Dulu berjejer di footer
+// tiap halaman. Daftar & angkanya dihitung dari data (lib/sources.mjs); yang ditulis tangan di
+// sini hanya sumber yang tak tercatat sebagai `source` kode: Roblox, App Store, levelupplay.my.
+import Header from "./Header.astro";
+import Breadcrumb from "./Breadcrumb.astro";
+import Footer from "./Footer.astro";
+import { route, langPaths } from "../lib/routes.mjs";
+import { loadSources } from "../lib/sources.mjs";
+import { namaSumber } from "../lib/nama-sumber.mjs";
+
+const { lang } = Astro.props;
+const id = lang === "id";
+const EMAIL = "support@kodegg.com";
+const n = (x) => x.toLocaleString(id ? "id-ID" : "en-US");
+const game = (x, jenis) => (id ? `${n(x)} game ${jenis}` : `${n(x)} ${jenis} game${x === 1 ? "" : "s"}`);
+
+// Sumber resmi dijelaskan dengan kalimat: yang penting siapa yang menulisnya, bukan jumlahnya.
+const RESMI = {
+  "Discord resmi": id ? "Kode yang diumumkan developer di server gamenya sendiri, untuk game mobile dan Roblox." : "Codes developers announce on their own servers, for mobile games and Roblox.",
+  YouTube: id ? "Kode di channel YouTube resmi developer." : "Codes from developers' official YouTube channels.",
+  HoYoLAB: id ? "Berita, event, dan banner game HoYoverse." : "News, events, and banners for HoYoverse games.",
+  HoYoverse: id ? "Event dan banner dari pengumuman di dalam game HoYoverse." : "Events and banners from in-game announcements in HoYoverse games.",
+  "Wuthering Waves": id ? "Berita dari situs resmi Wuthering Waves." : "News from the official Wuthering Waves site.",
+};
+const untuk = (s) => {
+  if (RESMI[s.kunci]) return RESMI[s.kunci];
+  const kode = [s.mobile && game(s.mobile, "mobile"), s.roblox && game(s.roblox, "Roblox")].filter(Boolean);
+  const bagian = [
+    kode.length && (id ? `Kode ${kode.join(" dan ")}` : `Codes for ${kode.join(" and ")}`),
+    s.cek && (id ? `cek silang kode ${game(s.cek, "Roblox")}` : `cross-checking codes for ${game(s.cek, "Roblox")}`),
+    s.berita && (id ? "berita" : "news"),
+    s.event && (id ? "event" : "events"),
+  ].filter(Boolean);
+  const t = bagian.join(id ? ", ditambah " : ", plus ");
+  return t ? `${t[0].toUpperCase()}${t.slice(1)}.` : "";
+};
+
+const semua = (await loadSources()).map((s) => ({ kelompok: s.kelompok, nama: namaSumber(s.name, lang, { awal: true }), url: s.url, p: untuk(s) }));
+semua.push(
+  { kelompok: "resmi", nama: "Roblox", url: "https://www.roblox.com", p: id ? "Kode yang ditulis developer di deskripsi game, nama game, gambar, dan jumlah pemain." : "Codes developers write in game descriptions, plus game names, images, and player counts." },
+  { kelompok: "resmi", nama: "App Store", url: "https://www.apple.com/app-store/", p: id ? "Ikon dan info game mobile." : "Icons and details for mobile games." },
+  { kelompok: "pencatat", nama: "levelupplay.my", url: "https://levelupplay.my", p: id ? "Memastikan kode Roblox yang sudah berakhir." : "Confirming Roblox codes that have ended." },
+);
+semua.sort((a, b) => a.nama.toLowerCase().localeCompare(b.nama.toLowerCase()));
+
+const kelompok = [
+  { k: "resmi", h: id ? "Langsung dari developer dan platform" : "Straight from developers and platforms", p: id ? "Kode dari Discord resmi dan deskripsi game ditampilkan paling atas di halaman game." : "Codes from official Discord servers and game descriptions appear first on each game page." },
+  { k: "pencatat", h: id ? "Situs pencatat kode dan wiki" : "Code trackers and wikis", p: id ? "Sumber utama untuk sebagian besar kode, sekaligus penanda kode yang sudah mati." : "The main source for most codes, and for telling when a code has expired." },
+  { k: "media", h: id ? "Media dan situs panduan" : "Media and guide sites", p: id ? "Dipakai untuk membandingkan: kode yang juga tercatat di sini lebih bisa dipercaya." : "Used for comparison: a code that is also listed here is more trustworthy." },
+].map((x) => ({ ...x, isi: semua.filter((s) => s.kelompok === x.k) }));
+---
+
+<Header lang={lang} active={null} paths={langPaths("sources")} />
+<Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Sumber data" : "Data sources" }]} />
+<main id="main" class="kg-doc sb">
+  <h1>{id ? "Sumber data" : "Data sources"}</h1>
+  <p class="sb-lead">
+    {id
+      ? "Semua sumber yang dipakai KodeGG, dan untuk apa. Tiap kartu kode juga menyebut dari mana kodenya berasal."
+      : "Every source KodeGG uses, and what for. Each code card also names where that code came from."}
+  </p>
+
+  {
+    kelompok.map((x) => (
+      <section>
+        <h2>{x.h}</h2>
+        <p>{x.p}</p>
+        <dl>
+          {x.isi.map((s) => (
+            <div>
+              <dt>{s.url ? <a href={s.url} rel="noopener nofollow" target="_blank">{s.nama}</a> : s.nama}</dt>
+              <dd>{s.p}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))
+  }
+
+  <section>
+    <h2>{id ? "Lisensi dan hak cipta" : "Licences and copyright"}</h2>
+    <p>
+      {id ? "Data zenlesscodes.com dipakai di bawah lisensi " : "Data from zenlesscodes.com is used under the "}
+      <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener nofollow" target="_blank">CC BY 4.0</a>{id ? ". Konten komunitas Fandom umumnya berlisensi CC BY-SA. Isinya kami gabungkan dengan sumber lain dan kami susun ulang per game." : " licence. Fandom community content is generally licensed under CC BY-SA. We combine it with other sources and rearrange it by game."}
+    </p>
+    <p>
+      {id
+        ? "Seluruh nama game, item, dan aset adalah milik pemiliknya masing-masing. KodeGG tidak berafiliasi dengan sumber mana pun di halaman ini."
+        : "All game names, items, and assets belong to their respective owners. KodeGG is not affiliated with any source on this page."}
+    </p>
+    <p>
+      {id ? "Kamu pengelola salah satu situs di atas dan ada yang perlu diubah? Tulis ke " : "Do you run one of the sites above and need something changed? Write to "}
+      <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. {id ? "Cara kami memeriksa kode ada di " : "How we check codes is explained on the "}<a href={route("about", lang)}>{id ? "halaman Tentang" : "About page"}</a>.
+    </p>
+  </section>
+</main>
+<Footer lang={lang} updatedAt={null} />
+
+<style>
+  .sb-lead { font-size: 17px; color: var(--txt); margin-bottom: 22px; }
+  .sb a { color: var(--acc); }
+  .sb dl { margin: 0 0 10px; }
+  .sb dl div { display: grid; grid-template-columns: 200px 1fr; gap: 2px 16px; padding: 9px 0; border-top: 1px solid var(--line); }
+  .sb dt, .sb dd { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.6; }
+  .sb dt { font-weight: 700; color: var(--txt); overflow-wrap: anywhere; }
+  .sb dt a { color: var(--txt); text-decoration-color: var(--faint); text-underline-offset: 3px; }
+  .sb dt a:hover { color: var(--acc); }
+  .sb dd { color: #b7c1cd; }
+  @media (max-width: 640px) { .sb dl div { grid-template-columns: 1fr; } }
+</style>

@@ -448,3 +448,14 @@ test("Tears of Themis Snuggy Gifts (18 Des 2026): tweet EN/JP/KR ber-escape '\\:
   assert.deepEqual(baca("따스한 겨울 선물·Day 1\n\nDay 1\\: 미림 칩×80, 에너지드링크 묶음×1, 미림 달러×30000\n리딤코드\\: TQR1LHVMAJ\n유효기간\\: 2027/1/17 23\\:59\\(한국시간\\)", "Tears of Themis Official Server #twitter-공지사항"),
     [{ code: "TQR1LHVMAJ", reward: null, endsAt: akhir }]);
 });
+
+test("deretan satu kode per baris tanpa label: yang tanpa angka ikut terbaca (Anime Crusaders X 18 Des 2026)", () => {
+  const kode = (t) => kodeDariPengumuman(t, { asal: "Anime Crusaders X #announcements" }).kode.map((k) => k.code).sort();
+  assert.deepEqual(
+    kode("**CHRISTMAS2026**\n**CYBERPUNK**\n**iCEQUEEN**\n**CHRISTMASPARTY**\n\nRedeem the new codes for some juicy free rewards and enjoy the update !\n\n@everyone"),
+    ["CHRISTMAS2026", "CHRISTMASPARTY", "CYBERPUNK", "iCEQUEEN"],
+  );
+  // Judul kapital & kata biasa di deretan yang terpisah baris kosong tak ikut.
+  assert.deepEqual(kode("**BALANCE**\n**CHANGES**\n\nNew code: `FROSTY2026`"), ["FROSTY2026"]);
+  assert.deepEqual(kode("**FROSTY2026**\nChristmas\nUpdate\n\nRedeem the new code!"), ["FROSTY2026"]);
+});

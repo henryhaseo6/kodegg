@@ -8,6 +8,7 @@ export const SLUGS = {
   news: { id: "berita", en: "news" },
   saved: { id: "favorit", en: "saved" },
   about: { id: "tentang", en: "about" },
+  sources: { id: "sumber", en: "sources" },
   contact: { id: "kontak", en: "contact" },
   privacy: { id: "privasi", en: "privacy" },
   terms: { id: "ketentuan", en: "terms" },

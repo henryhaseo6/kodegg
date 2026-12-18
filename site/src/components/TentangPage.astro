@@ -125,14 +125,8 @@ const badge = [
   <section>
     <h2>{id ? "Sumber dan hak cipta" : "Sources and copyright"}</h2>
     <p>
-      {id
-        ? "Seluruh nama game, item, dan aset adalah milik pemiliknya masing-masing. Berita dan event berasal dari HoYoLAB (resmi HoYoverse); data game dari App Store dan Roblox."
-        : "All game names, items, and assets belong to their respective owners. News and events come from HoYoLAB (official HoYoverse); game data comes from the App Store and Roblox."}
-    </p>
-    <p>
-      {id
-        ? "Kode game mobile berasal dari Discord dan YouTube resmi developer, hoyo-codes, ennead.cc, crimsonwitch, tot.wiki, wiki komunitas, dan situs editorial seperti Pocket Gamer, Pocket Tactics, game.guide, memuplay, dan Beebom. Kode Roblox berasal dari deskripsi game, Discord resmi developer, RoCodes.gg, dan Roblox Den, lalu dicek silang dengan situs editorial."
-        : "Mobile codes come from developers' official Discord servers and YouTube channels, hoyo-codes, ennead.cc, crimsonwitch, tot.wiki, community wikis, and editorial sites such as Pocket Gamer, Pocket Tactics, game.guide, memuplay, and Beebom. Roblox codes come from game descriptions, developers' official Discord servers, RoCodes.gg, and Roblox Den, then are cross-checked against editorial sites."}
+      {id ? "Semua sumber yang kami pakai, dan untuk apa, ada di " : "Every source we use, and what for, is listed on the "}<a href={route("sources", lang)}>{id ? "halaman Sumber data" : "Data sources page"}</a>.{" "}
+      {id ? "Seluruh nama game, item, dan aset adalah milik pemiliknya masing-masing." : "All game names, items, and assets belong to their respective owners."}
     </p>
   </section>
 </main>
