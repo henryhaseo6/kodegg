@@ -203,7 +203,7 @@ const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => 
     const sumber = k.komunitas ? DISCORD_KOMUNITAS : DISCORD_RESMI;
     (per[k.game] ??= []).push({
       game: k.game, code: k.code, reward: k.reward ?? null, status: "expired", expiredBy: oleh,
-      expiredAt: oleh === "kuota" ? k.habisSejak : k.endsAt ?? k.date, date: k.date, firstSeenAt: k.date,
+      expiredAt: oleh === "kuota" ? k.habisSejak : k.matiSejak ?? k.endsAt ?? k.date, date: k.date, firstSeenAt: k.date,
       source: sumber, sources: [sumber], sourceUrl: k.url ?? null, sourceUrls: k.url ? { [sumber]: k.url } : {},
       ...(oleh === "kuota" ? { kuota: true } : {}),
     });

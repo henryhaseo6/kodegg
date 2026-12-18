@@ -48,6 +48,8 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
     .sort((a, b) => (Date.parse(a.waktu ?? "") || 0) - (Date.parse(b.waktu ?? "") || 0));
   const batasMati = new Map(); // game → waktu pengumuman "kode lama mati" terakhir
   for (const p of pesan) if (p.semuaLamaMati) batasMati.set(p.game, Math.max(batasMati.get(p.game) ?? 0, Date.parse(p.waktu) || 0));
+  // Pengumuman "kode lama mati" PERTAMA sesudah sebuah kode terbit = tanggal matinya.
+  const matiMassal = (g, t) => Math.min(...pesan.filter((p) => p.semuaLamaMati && p.game === g).map((p) => Date.parse(p.waktu) || 0).filter((x) => x > t));
   // Wilayah tiap kode (7DS Global/JP/KR): diumumkan sekali saja di pengumuman
   // global (tanpa wilayah) → berlaku umum; selain itu gabungan wilayahnya.
   const wilayahKode = new Map();
@@ -133,7 +135,9 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       const ke = tujuan === lama && masihBerlaku ? aktif : tujuan;
       // Mati tanpa tanggal (entri manual `mati`, kode tanpa masa berlaku): tanggal
       // matinya TAK DIKETAHUI — jangan pakai tanggal pengumuman sebagai tanggal mati.
-      if (lewat && p.mati && !item.endsAt) item.matiTanpaTanggal = true;
+      const massal = matiMassal(g, t);
+      if (lewat && Number.isFinite(massal) && !(item.endsAt && Date.parse(item.endsAt) < massal)) item.matiSejak = new Date(massal).toISOString();
+      else if (lewat && p.mati && !item.endsAt) item.matiTanpaTanggal = true;
       if (lewat) mati.push(item);
       else {
         ke.set(g, [...(ke.get(g) ?? []), item]);
@@ -204,7 +208,7 @@ export async function fetchDiscordResmi({ games, feedPath, itemLain = [], votePa
       ? { ...bentuk(k, "expired"), expiredAt: v.at ?? new Date(now).toISOString(), expiredBy: "vote" }
       // Tanpa tanggal mati: expiredAt = saat diarsip (= firstSeenAt kode baru) →
       // situs menulis "tak diketahui" (archiveDeathDate), bukan tanggal pengumuman.
-      : { ...bentuk(k, "expired"), expiredAt: k.endsAt ?? (k.matiTanpaTanggal ? new Date(now).toISOString() : k.date), expiredBy: "sumber" });
+      : { ...bentuk(k, "expired"), expiredAt: k.matiSejak ?? k.endsAt ?? (k.matiTanpaTanggal ? new Date(now).toISOString() : k.date), expiredBy: "sumber" });
     hasil.expired.add(`${k.game}:${k.code}`);
   }
   // Kode cepat habis yang sudah lewat jendelanya — fetch-codes mengarsipkannya

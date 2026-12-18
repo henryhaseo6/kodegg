@@ -37,6 +37,15 @@ import { SERVER_RESMI } from "./discord-sumber.mjs";
 export const PENGUMUMAN_MANUAL = [
   // Anime Pixel Legends — #codes (channel biasa, tak bisa di-Follow).
   // Screenshot pemilik situs 17 Des 2026 (waktu lokal GMT+4).
+  // Screenshot panjang #announcements & #update-log dari pemilik situs 18 Des 2026: kode lama yang
+  // kemudian dinyatakan mati ("All older codes are gone" 2 Des, "Old codes are expired" 6 Des).
+  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-11-15T01:59:00Z", server: "Anime Pixel Legends #📢・announcements", url: null,
+    teks: "LAUNCH CODES (no expiry)\n• `RELEASE` — 5,000 gems + 30 crest tokens + 50 ore\n• `THANK YOU` — 5,000 gems\n• `PIXELLEGENDS` — 5,000 gems", dariTeks: true,
+    kode: [{ code: "RELEASE", reward: "5,000 gems + 30 crest tokens + 50 ore" }, { code: "THANK YOU", reward: "5,000 gems" }, { code: "PIXELLEGENDS", reward: "5,000 gems" }] },
+  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-11-21T20:44:00Z", server: "Anime Pixel Legends #📝・update-log", url: null,
+    teks: "Restarting servers in 10 minutes @everyone new content and banners coming thank you everyone for the support in making the game better. New code: THANKYOU1" },
+  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-02T02:42:00Z", server: "Anime Pixel Legends #📝・update-log", url: null,
+    teks: "UPDATE 3.2\nNEW CODES\n• JUSTICEFORCRYUX! - 100,000 gems, 10,000 ore, 300 crest rolls\n• THANKYOUCCU! - 150,000 gems, 15,000 ore, 400 crest rolls\n• All older codes are gone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   // Fish It! — #game-updates (sudah di-Follow sejak 16 Des 2026; tiga pengumuman

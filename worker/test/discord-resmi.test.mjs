@@ -117,3 +117,14 @@ test("kode manual mati TANPA tanggal → expiredAt = saat diarsip (situs: tak di
   assert.equal(ex("Peak717").expiredAt, "2023-07-20T23:59:59.000Z"); // bertanggal → tanggal resmi
   assert.equal(r.items.find((i) => i.code === "GOBBLE26")?.status, "active");
 });
+
+test("kode yang mati massal ('All older codes are gone') bertanggal mati pengumuman itu, bukan tanggal rilisnya", () => {
+  const pesan = [
+    { waktu: "2026-11-15T02:00:00Z", game: "apl", platform: "roblox", manual: true, kode: [{ code: "RELEASE" }] },
+    { waktu: "2026-12-02T03:00:00Z", game: "apl", platform: "roblox", manual: true, semuaLamaMati: true, kode: [{ code: "THANKYOUCCU!" }] },
+    { waktu: "2026-12-06T08:40:00Z", game: "apl", platform: "roblox", manual: true, semuaLamaMati: true, kode: [] },
+  ];
+  const { mati } = kodeDiscord({ pesan }, { platform: "roblox", now: Date.parse("2026-12-18T00:00:00Z"), manual: [] });
+  const m = Object.fromEntries(mati.filter((k) => k.game === "apl").map((k) => [k.code, k.matiSejak]));
+  assert.deepEqual(m, { RELEASE: "2026-12-02T03:00:00.000Z", "THANKYOUCCU!": "2026-12-06T08:40:00.000Z" });
+});
