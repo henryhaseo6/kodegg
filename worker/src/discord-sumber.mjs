@@ -114,7 +114,7 @@ export const SERVER_RESMI = [
   { guildId: "1245702850340978751", game: "nikki", platform: "mobile", server: "Infinity Nikki", invite: "https://discord.gg/infinitynikki" },
   { guildId: "946719263866101821", game: "gov", platform: "mobile", server: "NIKKE", invite: "https://discord.gg/nikke-en" },
   { guildId: "890474004094263357", game: "ba", platform: "mobile", server: "Blue Archive Official(GL)", invite: "https://discord.gg/bluearchiveglobal" },
-  { guildId: "1318390752849432607", game: "sdsgc", platform: "mobile", server: "<The Seven Deadly Sins:Grand Cross> Official", invite: "https://discord.gg/7dsgc" },
+  { guildId: "1318390752849432607", game: "sdsgc", wilayah: true, platform: "mobile", server: "<The Seven Deadly Sins:Grand Cross> Official", invite: "https://discord.gg/7dsgc" },
   { guildId: "1410146553573802088", game: "sxs", platform: "mobile", server: "Sword x Staff", invite: "https://discord.gg/swordxstaff" },
   { guildId: "685074259910852633", game: "gtales", platform: "mobile", server: "Guardian Tales Official", invite: "https://discord.gg/guardiantales" },
   { guildId: "836849831413547019", game: "tot", platform: "mobile", server: "Tears of Themis Official Server", invite: "https://discord.gg/tearsofthemis" },

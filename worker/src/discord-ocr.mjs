@@ -15,9 +15,21 @@
 //      yang lazim untuk kode game itu (dari kode yang sudah kita catat);
 //   2. SEMUA varian membacanya persis sama (setelah kurung dirapikan);
 //   3. gamenya jelas (label mode di gambar, channel asal, atau server satu game).
+//   4. (18 Des 2026) potongan ketat di sekitar kata itu, diperbesar & dibaca ulang
+//      4 kali, menghasilkan kode yang sama persis (sahPotong);
+//   5. tak bergantung pada huruf kembar O/0 & I/1/l (pastikanKembar).
+// Uji 240 banner acak (16 jenis huruf): syarat 1–3 saja meloloskan 27 kode salah dari
+// 166; dengan 4 dan 5 tinggal 1 dari 89.
 // Selebihnya masuk `ragu` (laporan saja, tak tampil di situs). Kode lolos yang
 // hanya beda huruf-mirip (O/0, I/l/1, S/5, B/8, Z/2) dengan kode yang sudah
 // tercatat memakai ejaan yang tercatat itu.
+
+import { bahasaTeks, BAHASA_SITUS } from "./discord-bahasa.mjs";
+import { siapkanTeks, tanggalBerlaku, infoKuota, tingkatKuota, bukanKode, kataUmum, menyebutKode } from "./discord-kode.mjs";
+import { pastikanKembar } from "./discord-kembar.mjs";
+
+// Naikkan bila cara membaca gambar berubah: gambar ≤7 hari dibaca ulang (baca-gambar-discord.mjs).
+export const VERSI_OCR = 2;
 
 const KIRI = /^[[({|lI1]/;
 const KANAN = /[\])}|lI1]$/;
@@ -84,7 +96,7 @@ const LABEL_KODE = /^[^\p{L}\p{N}]*(?:(?:coupon|gift|redeem|redemption|exchange|
 const LABEL_KODE_SEBARIS = /^[^\p{L}\p{N}]*(?:(?:coupon|gift|redeem|redemption|exchange|promo)\s+)?(?:codes?|cd-?keys?|cdk)\s*[:：]\s*(\S+)\s*$/iu;
 // Kode berlabel boleh kata tanpa angka (Blue Archive "KIRAKIRAERIKA"), asal jelas
 // bentuk kode: ada angka, KAPITAL semua ≥5 huruf, atau huruf besar-kecil campur.
-const bentukBerlabel = (x) => /^[A-Za-z0-9]{4,24}$/.test(x) && !jumlahSaja(x) && (/\d/.test(x) || (x.length >= 5 && x === x.toUpperCase()) || /[a-z][A-Z]/.test(x));
+const bentukBerlabel = (x) => /^[A-Za-z0-9]{4,24}$/.test(x) && !jumlahSaja(x) && !bukanKode(x, { lepas: true }) && !kataUmum(x) && (/\d/.test(x) || (x.length >= 5 && x === x.toUpperCase()) || /[a-z][A-Z]/.test(x));
 const bersihKata = (t) => String(t ?? "").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
 
 /**
@@ -96,11 +108,12 @@ const bersihKata = (t) => String(t ?? "").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]
  *  - BERLABEL: kata yang tepat di bawah / di samping label "COUPON CODE" (Blue
  *    Archive menulis kodenya sebagai kata: KIRAKIRAERIKA, 5YEARSWITHSENSEI).
  */
-export function kodeVarian(baris, { bentuk, modeLabel }) {
+export function kodeVarian(baris, { bentuk, modeLabel, labelLain = [] }) {
   const kata = (baris ?? []).flatMap((b, i) => (b.kata ?? []).map((k) => ({ ...k, baris: i })));
   const label = modeLabel ? kata.map((k) => ({ ...k, game: modeLabel(k.t) })).filter((k) => k.game) : [];
   // Kotak baris berlabel kode + kata kode di baris yang sama ("COUPON CODE: X").
-  const labelKode = (baris ?? []).filter((b) => LABEL_KODE.test(String(b.teks ?? "").trim()) && Array.isArray(b.kotak));
+  // `labelLain`: label kode berbahasa lain dari bacaan `kalimat` ("シリアルコード", "쿠폰 코드").
+  const labelKode = [...(baris ?? []).filter((b) => LABEL_KODE.test(String(b.teks ?? "").trim()) && Array.isArray(b.kotak)), ...labelLain];
   const berlabel = new Set();
   for (const b of baris ?? []) {
     const t = String(b.teks ?? "").trim();
@@ -156,6 +169,55 @@ export function kodeVarian(baris, { bentuk, modeLabel }) {
   return hasil;
 }
 
+// ── BACAAN KEDUA & KALIMAT (18 Des 2026) ───────────────────────────────────
+/**
+ * Potongan di sekitar kata itu membaca kode yang sama? null = mesin tak mengirim
+ * potongan (hasil OCR versi lama). Sedikitnya 3 bacaan, semuanya persis sama.
+ */
+export function sahPotong(g, code, bentuk = { panjang: new Set() }) {
+  if (!Array.isArray(g?.potong)) return null;
+  const baca = (t) => { const x = String(t ?? "").replace(/\s+/g, ""); return [bersihKata(x), rapikanKata(x, bentuk)]; };
+  const p = g.potong.filter((x) => baca(x.t).includes(code));
+  return p.some((x) => (x.baca ?? []).length >= 3 && x.baca.every((t) => baca(t).includes(code)));
+}
+const barisKalimat = (g) => (g?.kalimat ?? []).map((v) => (v.baris ?? []).map((b) => String(b.teks ?? "").trim()).filter(Boolean));
+/** Bahasa tulisan di gambar (dari bacaan `kalimat`). */
+export const bahasaGambar = (g) => bahasaTeks((barisKalimat(g)[0] ?? []).join("\n"));
+/** Baris label kode dalam bahasa apa pun, dari bacaan `kalimat`. */
+export function labelKalimat(g) {
+  const bahasa = bahasaGambar(g);
+  return (g?.kalimat ?? []).flatMap((v) => v.baris ?? []).filter((b) => Array.isArray(b.kotak) && LABEL_KODE.test(siapkanTeks(String(b.teks ?? ""), "", bahasa).s.trim()));
+}
+/** Gambarnya sendiri bicara soal kode? null = tak ada bacaan `kalimat`. */
+export const gambarMenyebutKode = (g) => (Array.isArray(g?.kalimat) ? barisKalimat(g).some((b) => menyebutKode(b.join("\n"), "", bahasaGambar(g))) : null);
+
+// Teks yang bilang kodenya ADA DI GAMBAR: "The special hidden coupon code is now
+// revealed", "code in the picture", 隠されたクーポン, 히든 쿠폰; atau channel khusus kode.
+const DI_GAMBAR = /\b(?:hidden|secret|revealed?|unveil\w*|find|spot|look\s+(?:at|closely))\b[^\n.]{0,60}\bcodes?\b|\bcodes?\b[^\n.]{0,60}\b(?:hidden|revealed?|unveil\w*|(?:in|on|from)\s+(?:the|this|our)\s+(?:image|picture|banner|poster|photo|artwork|pic|key\s+visual))\b|隠され|隱藏|隐藏|画像|圖片|图片|히든|숨겨진|이미지|ในภาพ|ในรูป/i;
+export const kodeDiGambar = (teks, asal = "") => DI_GAMBAR.test(siapkanTeks(teks, asal).s) || DI_GAMBAR.test(String(teks ?? "")) || /#.*(?:code|gift|redeem|coupon)/i.test(asal);
+
+/**
+ * Masa berlaku & kuota yang tertulis di GAMBAR ("有効期限：…まで", "선착순 10,000명",
+ * "Valid until: …"). Kedua bacaan kalimat harus sepakat; tanggal yang sudah lewat
+ * atau lebih dari setahun dianggap salah baca.
+ */
+export function infoGambar(gambar, { waktu = null, kode = [] } = {}) {
+  let endsAt = null, kuota = null;
+  for (const g of gambar ?? []) {
+    const bahasa = bahasaGambar(g);
+    const per = barisKalimat(g).map((b) => b.join("\n"));
+    if (per.length < 2) continue;
+    // Bahasa tanpa penanda kanal: dikirim lewat nama kanal semu supaya label pendek terbaca.
+    const asal = bahasa === "en" ? "" : `x #${bahasa}`;
+    const t = per.map((x) => tanggalBerlaku(x, waktu, asal, kode));
+    const beda = t[0] ? Date.parse(t[0]) - (Date.parse(waktu ?? "") || Date.now()) : 0;
+    if (!endsAt && t[0] && t.every((x) => x === t[0]) && beda > 0 && beda <= 366 * 864e5) endsAt = t[0];
+    const q = per.map((x) => JSON.stringify(infoKuota(x, asal)));
+    if (!kuota && q[0] !== "null" && q.every((x) => x === q[0])) kuota = { tingkat: tingkatKuota(per[0], asal), ...JSON.parse(q[0]) };
+  }
+  return { endsAt, kuota };
+}
+
 /**
  * Kode dari hasil OCR sebuah pesan (beberapa gambar × beberapa varian).
  * @param {{ varian: { nama: string, baris: object[] }[] }[]} gambar
@@ -165,15 +227,30 @@ export function kodeVarian(baris, { bentuk, modeLabel }) {
  *   gameLain  game bila gambar tak berlabel: channel ber-mode, mode yang
  *             disebut teks pesan, atau game server satu-game; null = tak jelas
  *   dikenal   kode keluarga game ini yang sudah tercatat (untuk ejaan huruf-mirip)
- * @returns {{ kode: {code, game}[], ragu: {teks, alasan}[] }}
+ *   diTeks    teks pengumumannya bilang kodenya ada di gambar / baru dibuka ("hidden
+ *             coupon code is now revealed") — syarat jalur kode tunggal tanpa label
+ * @returns {{ kode: {code, game}[], ragu: {teks, alasan, calon?, game?}[], tanpaKode?: true }}
  */
-export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = null, dikenal = [] } = {}) {
+export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = null, dikenal = [], diTeks = false } = {}) {
   const kode = [], ragu = [];
-  const tambahRagu = (teks, alasan) => { if (!ragu.some((r) => r.teks === teks)) ragu.push({ teks, alasan }); };
+  const tambahRagu = (teks, alasan, o = {}) => { if (!ragu.some((r) => r.teks === teks)) ragu.push({ teks, alasan, ...o }); };
+  /** Pemeriksaan terakhir: potongan sepakat & huruf kembar pasti. → ejaan, atau null (sudah dicatat ragu). */
+  const periksa = (g, code, game) => {
+    const tercatat = (dikenal ?? []).find((d) => typeof d === "string" && d.toLowerCase() === code.toLowerCase()) ?? cocokDikenal(code, dikenal);
+    if (sahPotong(g, code, bentuk) === false) { tambahRagu(code, "bacaan ulang potongan gambarnya berbeda"); return null; }
+    // Persis tercatat / beda huruf-mirip dengan kode yang sudah dicatat → ejaan yang tercatat.
+    if (tercatat) return tercatat;
+    if (!Array.isArray(g?.potong)) return code;
+    const k = pastikanKembar(code, dikenal);
+    // `calon` → dipastikan sendiri begitu ada sumber teks yang mencatatnya (konfirmasiTertahan).
+    if (k.ragu) { tambahRagu(code, k.ragu, { calon: code, ...(game ? { game } : {}) }); return null; }
+    return k.code;
+  };
   for (const g of gambar ?? []) {
     const varian = (g.varian ?? []).filter((v) => Array.isArray(v.baris));
     if (!varian.length) continue;
-    const per = varian.map((v) => kodeVarian(v.baris, { bentuk, modeLabel }));
+    const labelLain = labelKalimat(g);
+    const per = varian.map((v) => kodeVarian(v.baris, { bentuk, modeLabel, labelLain }));
     // Semua kata yang terbaca tiap varian — untuk memeriksa kode berlabel.
     const kataPer = varian.map((v) => new Set(v.baris.flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata)));
     const semua = new Map();
@@ -189,10 +266,13 @@ export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = nu
       const nLabel = per.filter((d) => d.some((x) => x.code === h.code && x.berlabel)).length;
       const sepakatLabel = nLabel >= Math.min(2, per.length) && kataPer.every((k) => k.has(h.code));
       if (!sepakat && !sepakatLabel) { tambahRagu(h.code, "varian OCR tak sepakat"); continue; }
-      const ejaan = (dikenal ?? []).find((d) => typeof d === "string" && d.toLowerCase() === kunci) ?? cocokDikenal(h.code, dikenal) ?? h.code;
       // Game: label pada varian pertama (ukuran asli), lalu varian lain.
       const game = per.map((d) => d.find((x) => x.code.toLowerCase() === kunci)?.game).find(Boolean) ?? gameLain;
       if (!game) { tambahRagu(h.code, "game (mode) kode tak jelas"); continue; }
+      // Bentuknya cocok tapi tak berlabel, dan baik gambar maupun teksnya tak menyebut kode.
+      if (!nLabel && gambarMenyebutKode(g) === false && !diTeks) continue;
+      const ejaan = periksa(g, h.code, game);
+      if (!ejaan) continue;
       if (!kode.some((k) => k.code.toLowerCase() === ejaan.toLowerCase() && k.game === game)) kode.push({ code: ejaan, game });
     }
   }
@@ -200,21 +280,50 @@ export function kodeDariGambar(gambar, { bentuk, modeLabel = null, gameLain = nu
   // "Official Discord Hidden Coupon Event" → 7DS7THANNIV). Diterima hanya bila di
   // SELURUH gambar ada tepat SATU kata KAPITAL+angka (6–20) yang sama di semua varian.
   if (!kode.length) {
-    const calonKode = (baris) => [...new Set((baris ?? []).flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata).filter((x) => /^(?=.*\d)(?=.*[A-Z])[A-Z0-9]{6,20}$/.test(x) && !jumlahSaja(x)))];
+    const calonKode = (baris) => [...new Set((baris ?? []).flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata).filter((x) => /^(?=.*\d)(?=.*[A-Z])[A-Z0-9]{6,20}$/.test(x) && !jumlahSaja(x) && !bukanKode(x, { lepas: true })))];
     for (const g of gambar ?? []) {
       const per = (g.varian ?? []).filter((v) => Array.isArray(v.baris)).map((v) => calonKode(v.baris));
       if (!per.length || !per[0].length) continue;
       if (per.every((d) => d.length === 1 && d[0] === per[0][0])) {
         const c = per[0][0];
-        const ejaan = (dikenal ?? []).find((d) => typeof d === "string" && d.toLowerCase() === c.toLowerCase()) ?? cocokDikenal(c, dikenal) ?? c;
-        if (gameLain) { kode.push({ code: ejaan, game: gameLain }); ragu.length = 0; }
-        else tambahRagu(c, "game (mode) kode tak jelas");
-      } else if (per.some((d) => d.length)) tambahRagu(per.flat().join(" / ").slice(0, 80), "beberapa calon kode di gambar / varian tak sepakat");
+        // Tanpa label, gambar atau teksnya harus bicara soal kode ("WINTER UPDATE VERSION35"
+        // di pengumuman yang cuma menyebut "new codes soon" bukan kode).
+        if (gambarMenyebutKode(g) === false && !diTeks) continue;
+        if (ragu.some((r) => r.teks === c)) continue;
+        if (!gameLain) { tambahRagu(c, "game (mode) kode tak jelas"); continue; }
+        const ejaan = periksa(g, c, gameLain);
+        if (ejaan) { kode.push({ code: ejaan, game: gameLain }); ragu.length = 0; }
+      } else if (per.some((d) => d.length) && gambarMenyebutKode(g) !== false && !ragu.some((r) => r.calon)) tambahRagu(per.flat().join(" / ").slice(0, 80), "beberapa calon kode di gambar / varian tak sepakat");
     }
   }
+  // Tak satu gambar pun bicara soal kode → memang bukan gambar kode (tanpa alarm).
+  if (!kode.length && !ragu.length && !diTeks && (gambar ?? []).length && gambar.every((g) => gambarMenyebutKode(g) === false)) return { kode, ragu, tanpaKode: true };
   if (!kode.length && !ragu.length && !bentuk?.panjang?.size) ragu.push({ teks: null, alasan: "pola kode game belum cukup untuk memeriksa hasil OCR, dan tak ada kode di bawah label COUPON CODE" });
   // Bacaan yang kalah bersaing dengan kode lolos (mis. "a7g7e7hyj3" di samping "a7g7e7huj3") tetap ragu.
   return { kode, ragu: ragu.filter((r) => !kode.some((k) => k.code.toLowerCase() === String(r.teks).toLowerCase())) };
+}
+
+/**
+ * Kode gambar yang DITAHAN karena huruf kembar (`ocr.ragu[].calon`) dipastikan begitu
+ * sumber teks mencatat ejaan yang hanya beda huruf-mirip. Murni.
+ * @param {object[]} pesan     catatan feed
+ * @param {object[]} itemLain  item sumber lain ({ game, code })
+ * @returns {object[]} salinan `pesan`; yang dipastikan berisi kodenya di `kode`
+ */
+export function konfirmasiTertahan(pesan, itemLain) {
+  const per = new Map();
+  for (const it of itemLain ?? []) if (typeof it?.code === "string") (per.get(it.game) ?? per.set(it.game, new Set()).get(it.game)).add(it.code);
+  return (pesan ?? []).map((p) => {
+    const dapat = [];
+    for (const r of p.ocr?.ragu ?? []) {
+      if (!r.calon) continue;
+      const g = r.game ?? p.game, sama = cocokDikenal(r.calon, [...(per.get(g) ?? [])]);
+      if (sama && !(p.kode ?? []).some((k) => k.code === sama)) dapat.push({ code: sama, reward: null, endsAt: p.ocr.endsAt ?? null, dariGambar: true, ...(g !== p.game ? { game: g } : {}), calon: r.calon });
+    }
+    if (!dapat.length) return p;
+    const sudah = new Set(dapat.map((k) => k.calon));
+    return { ...p, kode: [...(p.kode ?? []), ...dapat.map(({ calon: _, ...k }) => k)], ocr: { ...p.ocr, ragu: p.ocr.ragu.filter((r) => !sudah.has(r.calon)) } };
+  });
 }
 
 /**
@@ -265,9 +374,15 @@ export function hadiahVarian(baris) {
       atas = y;
     }
     nama = nama.replace(/\s+/g, " ");
+    if (/\bcodes?\b|\bvalid\b|\buntil\b|\bexpir/i.test(nama)) continue;
     if (!nama || nama.length > 45 || !/[A-Za-z]{3}/.test(nama) || !LABEL_HURUF.test(nama)) continue;
     // Urut menurut BARIS TERATAS caption (ADVANCED RECRUIT / VOUCHER ×10 sejajar butir lain).
     hasil.push({ teks: `${nama} ×${m[1]}`, y: atas.k[1], x: Math.min(x.k[0], atas.k[0]) });
+  }
+  // Jumlah di depan: "500 GEMS", "30,000 STELLIN COINS" — hanya bila berakhir kata benda hadiah.
+  for (const x of b) {
+    const m = x.teks.match(/^(\d[\d,.]*[KM]?)\s+((?:[A-Za-z'’&-]+\s+){0,3}(?:gems?|coins?|diamonds?|crystals?|gold|tickets?|tokens?|keys?|spins?|points?|pulls?|summons?|shards?|chests?))$/i);
+    if (m && !dipakai.has(x.i)) hasil.push({ teks: `${m[1]} ${m[2]}`.replace(/\s+/g, " "), y: x.k[1], x: x.k[0] });
   }
   return hasil.sort((p, q) => (Math.abs(p.y - q.y) < 0.01 ? p.x - q.x : p.y - q.y)).map((h) => h.teks);
 }
@@ -278,7 +393,11 @@ export function hadiahVarian(baris) {
  */
 export function hadiahDariGambar(gambar) {
   for (const g of gambar ?? []) {
-    const per = (g.varian ?? []).filter((v) => Array.isArray(v.baris)).map((v) => hadiahVarian(v.baris));
+    // Gambar berbahasa lain: nama hadiahnya tak dipakai (situs ID/EN), dan bacaan
+    // huruf Latinnya atas aksara Jepang/Korea memang ngawur ("TAENIS ×80").
+    if (Array.isArray(g.kalimat) && !BAHASA_SITUS.has(bahasaGambar(g))) continue;
+    // Dua bacaan `kalimat` (berkoreksi bahasa) ikut harus sepakat.
+    const per = [...(g.varian ?? []), ...(g.kalimat ?? [])].filter((v) => Array.isArray(v.baris)).map((v) => hadiahVarian(v.baris));
     if (!per.length || !per[0].length || per[0].length > 10) continue;
     const kunci = (d) => JSON.stringify(d.map((x) => x.toUpperCase()));
     if (per.every((d) => kunci(d) === kunci(per[0]))) return per[0].join(" · ");

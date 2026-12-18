@@ -5,7 +5,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman, wilayahTeks, SEGERA_MATI, tingkatKuota } from "../src/discord-kode.mjs";
 import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
-import { bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar, jumlahSaja } from "../src/discord-ocr.mjs";
+import { VERSI_OCR, bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar, jumlahSaja } from "../src/discord-ocr.mjs";
 import { keluargaGame } from "../src/discord-sumber.mjs";
 import { gambarPesan } from "../src/sources/discord.mjs";
 import { kodeDiscord, petaPindahGame, petaPindahLabel, lepasLabelMode, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum } from "../src/sources/discord-resmi.mjs";
@@ -155,7 +155,9 @@ test("catat pesan AFK #gift-code: kode hanya di gambar → menunggu OCR", () => 
   assert.equal(c.gambar, 1);
   assert.equal(c.kanal, "999");
   assert.deepEqual(menunggu([c], Date.parse("2026-12-20T11:00:00Z")).map((p) => p.id), ["50"]);
-  assert.deepEqual(menunggu([{ ...c, ocr: { selesai: true } }, { ...c, ocr: { coba: 3 } }], Date.parse("2026-12-20T11:00:00Z")), []);
+  assert.deepEqual(menunggu([{ ...c, ocr: { selesai: true, versi: VERSI_OCR } }, { ...c, ocr: { coba: 3 } }], Date.parse("2026-12-20T11:00:00Z")), []);
+  // Sudah dibaca, tapi dengan cara baca yang LAMA → dibaca ulang sekali.
+  assert.equal(menunggu([{ ...c, ocr: { selesai: true } }], Date.parse("2026-12-20T11:00:00Z")).length, 1);
   assert.deepEqual(menunggu([c], Date.parse("2026-12-30T11:00:00Z")), [], "lebih dari 7 hari → tak dicoba lagi");
 });
 
@@ -284,9 +286,11 @@ test("catat pesan: satu kode tanpa hadiah + banner → gambar dibaca untuk hadia
   assert.deepEqual(c.kode.map((k) => k.code), ["WAVETOYOU2026"]);
   assert.equal(c.gambar, 1);
   // Hadiah sudah di teks → gambar tak perlu dibaca
-  const d = catatPesan(nikke("71", "Redemption Code: GEMS2026 - 300 Gems"), new Map());
+  const d = catatPesan(nikke("71", "Redemption Code: GEMS2026 - 300 Gems\nValid until 2026/7/22 23:59 (UTC+9)"), new Map());
   assert.equal(d.kode[0].reward, "300 Gems");
   assert.equal(d.gambar, undefined);
+  // Hadiahnya ada tapi masa berlakunya tidak → mungkin tertulis di banner.
+  assert.equal(catatPesan(nikke("72", "Redemption Code: GEMS2026 - 300 Gems"), new Map()).gambar, 1);
 });
 
 // Tata letak nyata banner kupon Blue Archive (Apple Vision): kode berupa KATA

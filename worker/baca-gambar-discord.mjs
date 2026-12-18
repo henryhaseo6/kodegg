@@ -29,8 +29,9 @@ import { promisify } from "node:util";
 import { ambilSatuPesan, asalPesan, gambarPesan, teksPesan, UA_DISCORD } from "./src/sources/discord.mjs";
 import { PETA_SERVER, keluargaGame } from "./src/discord-sumber.mjs";
 import { tanggalBerlaku } from "./src/discord-kode.mjs";
+import { bahasaTeks, BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeDisebut, modeKanal, modeLabel } from "./src/discord-mode.mjs";
-import { bentukKode, kodeDariGambar, hadiahDariGambar } from "./src/discord-ocr.mjs";
+import { bentukKode, kodeDariGambar, hadiahDariGambar, infoGambar, kodeDiGambar, VERSI_OCR } from "./src/discord-ocr.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
 const jalankan = promisify(execFile);
@@ -58,7 +59,8 @@ const baca = async (p, awal) => {
 /** Catatan feed yang gambarnya menunggu dibaca. Murni. */
 export function menunggu(pesan, now = Date.now()) {
   return (pesan ?? []).filter(
-    (p) => p.gambar > 0 && p.kanal && !p.ocr?.selesai && (p.ocr?.coba ?? 0) < MAKS_COBA && now - (Date.parse(p.waktu ?? "") || 0) <= MAKS_UMUR_MS,
+    // Juga yang sudah dibaca dengan cara LAMA (VERSI_OCR naik) → dibaca ulang.
+    (p) => p.gambar > 0 && p.kanal && (!p.ocr?.selesai || (p.ocr.versi ?? 1) < VERSI_OCR) && (p.ocr?.coba ?? 0) < MAKS_COBA && now - (Date.parse(p.waktu ?? "") || 0) <= MAKS_UMUR_MS,
   );
 }
 
@@ -108,7 +110,7 @@ async function unduh(url, dir, i) {
  * @param {object} p      catatan feed (game)
  * @param {object} info   { mode, kanalGame, teks, bawaan }
  */
-export function pilihKode(hasilOcr, p, { mode = null, kanalGame = null, teks = "", bawaan = null, kodeGame = new Map() } = {}) {
+export function pilihKode(hasilOcr, p, { mode = null, kanalGame = null, teks = "", asal = "", bawaan = null, kodeGame = new Map() } = {}) {
   const keluarga = keluargaGame(p.game);
   const dikenal = keluarga.flatMap((g) => kodeGame.get(g) ?? []);
   const disebut = mode ? modeDisebut(teks, mode) : [];
@@ -120,6 +122,7 @@ export function pilihKode(hasilOcr, p, { mode = null, kanalGame = null, teks = "
     modeLabel: mode ? (k) => modeLabel(k, mode) : null,
     gameLain,
     dikenal,
+    diTeks: kodeDiGambar(teks, asal),
   });
 }
 
@@ -132,6 +135,12 @@ export function pasangHadiah(kode, hadiah) {
   return [{ ...kode[0], reward: hadiah, hadiahDariGambar: true }];
 }
 
+/** Masa berlaku dari gambar → kode yang belum punya (bukan kode permanen). Murni. */
+export function pasangBerlaku(kode, endsAt) {
+  if (!endsAt || !(kode ?? []).length || kode.some((k) => k.endsAt)) return kode ?? [];
+  return kode.map((k) => (k.permanen ? k : { ...k, endsAt, berlakuDariGambar: true }));
+}
+
 async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
   const m = await ambilSatuPesan({ token, channel: p.kanal, id: p.id });
   const url = gambarPesan(m);
@@ -142,26 +151,35 @@ async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
   if (!hasil.length || hasil.every((h) => h.galat)) throw new Error(`OCR gagal: ${hasil.map((h) => h.galat).join("; ") || "tanpa keluaran"}`);
   // Jejak bacaan (varian pertama) untuk diperiksa manusia bila hasilnya ragu.
   const jejak = hasil.flatMap((h) => (h.varian?.[0]?.baris ?? []).map((b) => b.teks)).slice(0, 40);
-  const hadiah = hadiahDariGambar(hasil);
-  // Kode sudah ada di teks → gambar hanya dibaca untuk HADIAH-nya.
-  if (p.kode?.length) {
-    return { selesai: true, gambar: url.length, kode: pasangHadiah(p.kode, hadiah), ragu: [], hadiah, jejak, waktu: new Date(now).toISOString() };
-  }
   const asal = asalPesan(m, PETA_SERVER);
-  const teks = teksPesan(m);
+  const teks = teksPesan(m), kanal = m.author?.username ?? "";
+  // Hadiah di gambar hanya dari pengumuman berbahasa situs (ID/EN).
+  const hadiah = BAHASA_SITUS.has(bahasaTeks(teks, kanal)) ? hadiahDariGambar(hasil) : null;
+  const waktuPesan = m.timestamp ?? p.waktu;
+  // Kode sudah ada di teks → gambar dibaca untuk HADIAH, masa berlaku & kuotanya.
+  const dariTeks = (p.kode ?? []).filter((k) => !k.dariGambar);
+  if (dariTeks.length) {
+    const info = infoGambar(hasil, { waktu: waktuPesan, kode: dariTeks.map((k) => k.code) });
+    return { selesai: true, gambar: url.length, kode: pasangBerlaku(pasangHadiah(dariTeks, hadiah), info.endsAt), kuota: p.kuota ? null : info.kuota, ragu: [], hadiah, jejak, waktu: new Date(now).toISOString() };
+  }
   const r = pilihKode(hasil, p, {
     mode: asal?.mode ?? null,
-    kanalGame: asal?.mode ? modeKanal(m.author?.username ?? "", asal.mode) : null,
+    kanalGame: asal?.mode ? modeKanal(kanal, asal.mode) : null,
     teks,
+    asal: kanal,
     bawaan: asal?.game ?? null,
     kodeGame,
   });
-  const endsAt = tanggalBerlaku(teks, m.timestamp ?? p.waktu);
+  const info = infoGambar(hasil, { waktu: waktuPesan, kode: r.kode.map((k) => k.code) });
+  const endsAt = tanggalBerlaku(teks, waktuPesan, kanal) ?? info.endsAt;
   return {
     selesai: true,
     gambar: url.length,
     kode: pasangHadiah(r.kode.map((k) => ({ code: k.code, reward: null, endsAt, dariGambar: true, ...(k.game !== p.game ? { game: k.game } : {}) })), hadiah),
     ragu: r.ragu,
+    endsAt,
+    kuota: p.kuota ? null : info.kuota,
+    ...(r.tanpaKode ? { tanpaKode: true } : {}),
     hadiah,
     jejak,
     waktu: new Date(now).toISOString(),
@@ -193,7 +211,7 @@ async function main() {
       const hasil = await ocr(bin, files.map((f) => resolve(f)));
       const s = [...PETA_SERVER.values()].find((x) => x.game === game || x.mode?.some((m) => m.game === game));
       const r = pilihKode(hasil, { game }, { mode: s?.mode ?? null, bawaan: s?.game ?? game, kodeGame: await kodePerGame() });
-      console.log(JSON.stringify({ ...r, hadiah: hadiahDariGambar(hasil) }, null, 1));
+      console.log(JSON.stringify({ ...r, hadiah: hadiahDariGambar(hasil), ...infoGambar(hasil, { waktu: new Date().toISOString(), kode: r.kode.map((k) => k.code) }) }, null, 1));
       return;
     }
     const token = process.env.DISCORD_BOT_TOKEN;
@@ -218,7 +236,9 @@ async function main() {
       try {
         const h = await prosesSatu(p, { token, bin, dir, kodeGame, now: Date.now() });
         p.kode = h.kode;
-        p.ocr = { selesai: true, waktu: h.waktu ?? new Date().toISOString(), gambar: h.gambar, ...(h.hadiah ? { hadiah: h.hadiah } : {}), ...(h.ragu.length ? { ragu: h.ragu } : {}), ...(h.jejak?.length ? { jejak: h.jejak } : {}) };
+        // Kuota yang hanya tertulis di gambar ("先着5,000名様").
+        if (h.kuota?.tingkat) { p.kuota = h.kuota.tingkat; if (h.kuota.jumlah) p.kuotaJumlah = h.kuota.jumlah; if (h.kuota.segera) p.kuotaSegera = true; }
+        p.ocr = { selesai: true, versi: VERSI_OCR, ...(h.endsAt ? { endsAt: h.endsAt } : {}), ...(h.tanpaKode ? { tanpaKode: true } : {}), waktu: h.waktu ?? new Date().toISOString(), gambar: h.gambar, ...(h.hadiah ? { hadiah: h.hadiah } : {}), ...(h.ragu.length ? { ragu: h.ragu } : {}), ...(h.jejak?.length ? { jejak: h.jejak } : {}) };
         const berhadiah = h.kode.filter((k) => k.hadiahDariGambar);
         if (berhadiah.length) console.log(`::notice title=Hadiah dari gambar Discord::${p.server ?? p.game} ${berhadiah[0].code}: ${berhadiah[0].reward}`);
         const daftar = h.kode.map((k) => `${k.game ?? p.game}:${k.code}`);
@@ -227,6 +247,8 @@ async function main() {
         for (const r of h.ragu) console.log(`::notice title=Kode gambar Discord ragu::${p.server ?? p.game}: ${r.teks ?? "-"} — ${r.alasan}`);
         if (h.kode.some((k) => !aktifSekarang.has(`${k.game ?? p.game}:${k.code.toLowerCase()}`))) baru = 1;
       } catch (e) {
+        // Baca ULANG yang gagal (gambar dihapus): hasil lama dipertahankan.
+        if (p.ocr?.selesai) { p.ocr.versi = VERSI_OCR; console.log(`baca ulang gagal, hasil lama dipakai: ${p.server ?? p.game} (${p.id}) ${e.message ?? e}`); continue; }
         const coba = (p.ocr?.coba ?? 0) + 1;
         p.ocr = { selesai: false, coba, galat: String(e.message ?? e).slice(0, 200) };
         console.log(`::warning title=OCR gambar Discord gagal::${p.server ?? p.game} (${p.id}) percobaan ${coba}/${MAKS_COBA}: ${p.ocr.galat}`);
