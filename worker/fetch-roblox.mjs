@@ -1885,8 +1885,8 @@ async function main() {
   // Semua deskripsi yang berhasil diambil run ini dibandingkan dengan versi
   // terakhir; hanya yang berubah yang dicatat (terkini.json + riwayat bulanan).
   // AI membaca antrean versi yang belum dibaca — lihat src/deskripsi-db.mjs,
-  // src/deskripsi-kode.mjs & AI-DESKRIPSI.md. Bot TAK PERNAH menulis
-  // kode-ai.json (berkas jadwal AI), jadi push keduanya tak bentrok.
+  // src/deskripsi-kode.mjs & AI-DESKRIPSI.md. Langkah ini TAK menulis
+  // kode-ai.json; itu ditulis baca-deskripsi-api.mjs, langkah berikutnya di run yang sama.
   if (process.env.DESKRIPSI_DB_OFF !== "1") {
     try {
       const sekarang = new Map();

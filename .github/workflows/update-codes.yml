@@ -60,7 +60,8 @@ jobs:
       # (segarkan-ikon.yml) mengecilkannya — atau SELAMANYA bila thumbnail-nya
       # lalu diblokir Roblox: soccer-card-draft 391 KB sejak Jul 2026 (Des 2026).
       # Non-blocking: gagal pasang = perilaku lama, data tetap ditarik.
-      - name: Pasang deps worker (sharp)
+      # Juga SDK Claude (@anthropic-ai/sdk) untuk langkah "Baca deskripsi Roblox".
+      - name: Pasang deps worker (sharp, SDK Claude)
         run: cd worker && npm ci --no-audit --no-fund || echo "npm ci gagal — ikon Roblox baru ditulis ukuran asli"
 
       # Feed Discord RESMI (Des 2026): pengumuman channel resmi tiap game yang
@@ -125,6 +126,33 @@ jobs:
           node worker/fetch-news.mjs || echo "news gagal, lanjut"
           node worker/fetch-roblox.mjs || { echo "::warning::fetch-roblox GAGAL — data Roblox tidak diperbarui run ini"; echo "roblox gagal, lanjut"; }
           node worker/fetch-roblox-icons.mjs || echo "roblox icons gagal, lanjut"
+
+      # KODE DARI DESKRIPSI GAME ROBLOX lewat Claude API (18 Des 2026), menggantikan jadwal
+      # Claude Code di Mac pemilik situs. Hanya deskripsi yang BERUBAH sejak dibaca terakhir;
+      # tak ada yang berubah = API tak dipanggil. Tanpa secret ANTHROPIC_API_KEY → dilewati.
+      # Non-blocking. Lihat worker/baca-deskripsi-api.mjs.
+      - name: Baca deskripsi Roblox yang berubah (Claude API)
+        id: deskripsi
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node worker/baca-deskripsi-api.mjs --jalan
+
+      - name: Baca deskripsi gagal → issue (sekali, email ke pemilik)
+        if: steps.deskripsi.outcome == 'failure'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create deskripsi-api --color B60205 --description "Baca deskripsi Roblox lewat Claude API gagal" 2>/dev/null || true
+          n=$(gh issue list --label deskripsi-api --state open --json number --jq length)
+          [ "${n:-0}" -gt 0 ] && { echo "issue sudah ada"; exit 0; }
+          printf '%s\n' \
+            "Deskripsi game Roblox yang berubah tak bisa dibaca lewat Claude API, jadi kode baru dari deskripsi tertunda. Bot tetap mencoba lagi tiap jam dan antreannya tidak hilang." \
+            "" "Kemungkinan: API key salah/terhapus, kredit API habis, atau API gangguan lama. Rinciannya di run ini, langkah 'Baca deskripsi Roblox yang berubah':" \
+            "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" "" "@$GITHUB_REPOSITORY_OWNER" > "$RUNNER_TEMP/isi.md"
+          gh issue create --title "[BACA DESKRIPSI] Claude API gagal" --label deskripsi-api --body-file "$RUNNER_TEMP/isi.md"
 
       # Pemantau sumber — 1×/hari (jam 01 UTC / 08 WIB). Melapor saja: game baru
       # di sumber yang sudah dipakai, game yang dihapus sumber, dan kandidat
@@ -389,6 +417,11 @@ jobs:
           if [ "${DISCORD_KODE_BARU:-0}" -gt 0 ] 2>/dev/null; then
             NEWCODES=1
             echo "kode resmi baru dari Discord: $DISCORD_KODE_BARU → deploy"
+          fi
+          # Kode baru dari DESKRIPSI game yang mengubah tampilan situs (baca-deskripsi-api.mjs).
+          if [ "${DESKRIPSI_BARU:-0}" -gt 0 ] 2>/dev/null; then
+            NEWCODES=1
+            echo "kode baru dari deskripsi Roblox → deploy"
           fi
           UJI=0
           if [ -f worker/data/deploy-alasan.json ] && node -e "process.exit((JSON.parse(require('fs').readFileSync('worker/data/deploy-alasan.json','utf8')).alasan||[]).length>0?0:1)" 2>/dev/null; then UJI=1; fi

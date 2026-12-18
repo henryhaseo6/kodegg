@@ -1,6 +1,6 @@
 # Membaca kode redeem dari deskripsi game Roblox
 
-Instruksi ini untuk **AI pembaca** deskripsi game Roblox: sementara jadwal Claude Code, nanti Claude API. Instruksi yang sama dipakai untuk uji pembanding antar-model, jadi jangan diubah diam-diam. Kalau aturannya berubah, catat tanggal dan alasannya di bagian paling bawah.
+Instruksi ini untuk **AI pembaca** deskripsi game Roblox, yaitu Claude API di run bot per jam (`baca-deskripsi-api.mjs`, yang mengirim bagian Keamanan s.d. Format hasil sebagai petunjuk). Sampai 18 Des 2026 pembacanya jadwal Claude Code; alur manual di bawah masih bisa dipakai. Instruksi yang sama dipakai untuk uji pembanding antar-model, jadi jangan diubah diam-diam. Kalau aturannya berubah, catat tanggal dan alasannya di bagian paling bawah.
 
 ## Alur
 

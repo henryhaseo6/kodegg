@@ -1,0 +1,32 @@
+# UJI baca deskripsi Roblox lewat Claude API: baca ULANG N deskripsi yang sudah pernah dibaca,
+# bandingkan kodenya, cetak biaya. TAK menyimpan apa pun. Pembacaan sungguhan ada di
+# update-codes.yml. Butuh secret ANTHROPIC_API_KEY.
+name: uji-deskripsi-api
+
+on:
+  workflow_dispatch:
+    inputs:
+      jumlah:
+        description: "Berapa deskripsi yang dibaca ulang (maks 100)"
+        default: "30"
+
+permissions:
+  contents: read
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: cd worker && npm ci --no-audit --no-fund
+      - name: Uji
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          JUMLAH: ${{ inputs.jumlah }}
+        run: node worker/baca-deskripsi-api.mjs --uji "$JUMLAH"
