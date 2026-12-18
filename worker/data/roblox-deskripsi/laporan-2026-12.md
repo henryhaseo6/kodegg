@@ -1193,3 +1193,80 @@ Versi 2026-12-18 04:03 UTC · berubah +3/−3 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode. 'Christmas Pass' adalah produk berbayar, bukan kode redeem.
 
+## 2026-12-18 05:21 UTC — jadwal tiap jam (claude-haiku-5-5)
+Dibaca 3 deskripsi · 5 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **10MVISITS** · Trench Decay — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **bbtd** · Brainrot Tower Defense — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Trench Decay · 285 pemain · [deskripsi](https://www.roblox.com/games/127608823846098/)
+Versi 2026-12-18 05:03 UTC · berubah +2/−2 baris
+  + `10,000,000 visits in 3 months!?: Use code 10MVISITS for 1000 Medals!`
+  + `Developed Solo by TemmieTerra for a Game Jam: Art, Models, Textures, Gameplay, World Design! BETA release, progress saves`
+  − `5,000,000 visits in 2 months!?: Use code 5MVISITS for 800 Medals!`
+  − `Developed Solo by TemmieTerra for a Game Jam: Art, Models, Textures, Gameplay, World Design! BETA release, progress saves!`
+Kode:
+- BARU · **10MVISITS** — hadiah: 1000 Medals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Brainrot Tower Defense · 300 pemain · [deskripsi](https://www.roblox.com/games/111199269199811/)
+Versi 2026-12-18 04:35 UTC · berubah +12/−14 baris
+  + `🗣️ Welcome to Brainrot Tower Defense`
+  + `👍 Like the game and join the group`
+  + `How to Play:`
+  + `🦈 Place your Brainrot!`
+  + `💰 Defeat enemies to earn money!`
+  + `🚀 Evolve your Brainrot!`
+  + `🎉 Win the battle!!!! 🎉`
+  + `🤼‍♂Invite your friends to help you defend your base!`
+  + `🚀 RELEASE CODE:  bbtd`
+  + `📝Join the Social Links to see Announcement and Updates`
+  + `🛠️ Weekly Updates`
+  + `🔗 Tags: Brainrot, Italian Brainrot, Tower Defense, Strategy, TD, Survival, Defense`
+  − `[Mateoo Pass]!`
+  − `🧬 3 New Units!`
+  − `🧂 Raram + Evolution (Mythic)`
+  − `🍯 Garama + Evolution (Mythic)`
+  − `📷 Shpioniro Golubiro + Evolution (Secret)`
+  − `📅 Updates Saturday @ 1 PM EST`
+  − `👍 HUGE UPDATE AT 40,000 LIKES`
+  − `💎 Premium players get 2x gems in the AFK zone!`
+  − `Welcome To Brainrot Tower Defense!`
+  − `🚀 Summon Italian Brainrot animals to fight enemies!`
+  − `🔥 Beat multiple difficulties for rewards!`
+  − `🤩 Level up and evolve animals to make them stronger!`
+Kode:
+- BARU · **bbtd** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode diumumkan sebagai 'RELEASE CODE: bbtd' tanpa hadiah yang disebut.
+
+### Steal a Wild Horse · 2252 pemain · [deskripsi](https://www.roblox.com/games/108882317917336/)
+Versi 2026-12-18 04:35 UTC · berubah +14/−16 baris
+  + `🐴 Steal wild horses and build the BEST ranch!`
+  + `🪢 Lasso wild foals and outrun the angry Alpha!`
+  + `🏡 Upgrade and customize your dream ranch!`
+  + `💰 Raise horses that earn you cash even while offline!`
+  + `🏃 Train your speed and unlock 30 unique zones!`
+  + `🌈 Collect rare mutations, Giant horses and secret breeds!`
+  + `😈 Steal horses from other players and protect your own!`
+  + `💎 Complete your Horse Index and earn Gems!`
+  + `🔄 Rebirth to become even stronger!`
+  + `🏆 Can you build the richest ranch on the server?`
+  + `👍 Like and favorite for updates!`
+  + `Use code GOLDEN for a free Golden Carrot skin`
+  − `🐎 Lasso wild foals, raise them into amazing horses, and build the richest ranch!`
+  − `✨ REBIRTH UPDATE`
+  − `🗺️ 29 zones`
+  − `🦄 42 new horses and 12 Secret horses to find`
+  − `🔄 Rebirth to multiply all the Speed and Cash you earn.`
+  − `🌈 20 trails that multiply your treadmill Speed`
+  − `🎮 HOW TO PLAY`
+  − `🤠 Lasso a foal and lead it home before its alpha catches you`
+  − `🏃 Train on your treadmill to get faster and reach new zones`
+  − `🦹 Sneak into other ranches and steal their foals`
+  − `🔒 Lock your gate and prevent thieves`
+  − `👍 Like and favorite for updates`
+Kode:
+- **GOLDEN** — hadiah: a free Golden Carrot skin — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HARVEST** — hadiah: a free Horse — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEONRUN** — hadiah: a gift in the minigame — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
