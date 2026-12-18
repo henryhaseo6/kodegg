@@ -29,6 +29,7 @@ import { redeemInfo } from "../../../lib/redeem.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 import { loadCodes, archiveDeathDate, pisahResmi } from "../../../lib/codes.mjs";
 import { deskripsiKode } from "../../../lib/deskripsi-meta.mjs";
+import BuktiCek from "../../../components/BuktiCek.astro";
 import { ytPlaylistUrl } from "../../../lib/ytPlaylists.mjs";
 import { loadEvents } from "../../../lib/events.mjs";
 import { loadCatalog } from "../../../lib/catalog.mjs";
@@ -248,6 +249,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
         )}
       </div>
     </section>
+    {!pensiun && <BuktiCek lang={lang} cekMs={Math.max(0, ...gameCodes.map((c) => Date.parse(c.fetchedAt ?? "") || 0))} resmi={resmi.length} aktif={gameCodes.length} sumber={gameCodes.flatMap((c) => c.sources?.length ? c.sources : [c.source])} />}
 
     {pensiun && (
       <div class="gp-notice">

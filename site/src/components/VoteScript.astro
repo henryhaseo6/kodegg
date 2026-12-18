@@ -47,6 +47,16 @@
     }
     const saya: Record<string, number> = bacaLS("kodegg:vote", {});
 
+    // Baris bukti di kepala halaman (BuktiCek): jumlah suara "jalan" 7 hari terakhir.
+    const bukti = document.querySelector<HTMLElement>("[data-bukti-jalan]");
+    const tampilBukti = () => {
+      if (!bukti) return;
+      const n = Object.values(hitung).flatMap((h) => Object.values(h)).reduce((a, [up]) => a + up, 0);
+      bukti.hidden = n < 1;
+      bukti.querySelector("b")!.textContent = String(n);
+      bukti.querySelector("span")!.textContent = (n === 1 ? bukti.dataset.satu : bukti.dataset.banyak)!;
+    };
+
     const tampil = (k: HTMLElement) => {
       const g = k.dataset.voteG!, c = k.dataset.voteC!;
       const [up, down] = hitung[g]?.[c] ?? [0, 0];
@@ -66,6 +76,7 @@
       const when = k.querySelector<HTMLElement>(".kr-vote-when")!;
       when.hidden = lb?.s !== "jalan";
       if (lb?.s === "jalan") when.textContent = when.dataset.pola!.replace("{t}", kapan(lb.t));
+      tampilBukti();
     };
 
     for (const k of kotak) {

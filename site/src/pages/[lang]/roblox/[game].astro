@@ -24,6 +24,7 @@ import { LANGS } from "../../../lib/i18n.mjs";
 import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated, loadRobloxGenreHubs, loadRobloxTautan, kodeTerbaruPerGame } from "../../../lib/roblox.mjs";
 import { deskripsiKode } from "../../../lib/deskripsi-meta.mjs";
 import TautanGame from "../../../components/TautanGame.astro";
+import BuktiCek from "../../../components/BuktiCek.astro";
 import { RGENRE_LABEL, genreHubPath } from "../../../lib/robloxGenres.mjs";
 import { archiveDeathDate } from "../../../lib/codes.mjs";
 import { robloxGamePaths, robloxHome } from "../../../lib/routes.mjs";
@@ -250,6 +251,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         )}
       </div>
     </section>
+    {!g.hilangSejak && <BuktiCek lang={lang} cekMs={g.checkedAt} resmi={resmi.length} aktif={semuaKode.length} sumber={[...semuaKode.flatMap((c) => c.sources ?? []), ...g.crossCheck]} />}
 
     {/* Halaman TIDAK dihapus walau gamenya hilang: URL-nya sudah terindeks, dan
         menghilangkannya menukar satu masalah (info usang) dengan yang lain
