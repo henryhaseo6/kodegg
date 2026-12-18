@@ -1,34 +1,10 @@
 {
-  "updatedAt": "2026-12-18T12:04:04.348Z",
+  "updatedAt": "2026-12-18T12:43:49.326Z",
   "counts": {
     "active": 52,
     "archived": 200
   },
   "events": [
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Genshin Impact · Memories of Teyvat is now live!",
-        "id": "Genshin Impact · Kenangan di Teyvat kini telah hadir!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": ">> Click to Take Part in Event << Teyvat in a Nutshell is a commemorative album filled with the stories and experiences the development team has gathered along the way. We also hope to keep preserving the moments that make up Teyvat togethe",
-        "id": ">> Ikuti Event << \"Segenggam Kisah Teyvat\" adalah sebuah buku kenangan yang merekam berbagai pengalaman dan kisah tim pengembang selama perjalanan mereka. Kami juga berharap dapat mengabadikan setiap momen yang mendefinisikan Teyvat bersama"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/0b70af5e056c99dd84f723ef0af8e514_5262318608122846545.jpeg",
-      "startsAt": "2026-12-04T12:30:00.000Z",
-      "endsAt": "2026-12-18T12:30:00.000Z",
-      "postedAt": "2026-12-04T12:30:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47663312"
-    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -244,6 +220,30 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 3.3 Twitch Drops Event Now Live",
+        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
+        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2026-12-23T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628510"
     },
     {
       "game": "zzz",
@@ -1372,6 +1372,31 @@
     }
   ],
   "archive": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Genshin Impact · Memories of Teyvat is now live!",
+        "id": "Genshin Impact · Kenangan di Teyvat kini telah hadir!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << Teyvat in a Nutshell is a commemorative album filled with the stories and experiences the development team has gathered along the way. We also hope to keep preserving the moments that make up Teyvat togethe",
+        "id": ">> Ikuti Event << \"Segenggam Kisah Teyvat\" adalah sebuah buku kenangan yang merekam berbagai pengalaman dan kisah tim pengembang selama perjalanan mereka. Kami juga berharap dapat mengabadikan setiap momen yang mendefinisikan Teyvat bersama"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/0b70af5e056c99dd84f723ef0af8e514_5262318608122846545.jpeg",
+      "startsAt": "2026-12-04T12:30:00.000Z",
+      "endsAt": "2026-12-18T12:30:00.000Z",
+      "postedAt": "2026-12-04T12:30:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47663312",
+      "archivedAt": "2026-12-18T12:43:49.326Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -6562,31 +6587,6 @@
       "source": "HoYoverse",
       "url": "https://zenless.hoyoverse.com/en/news",
       "archivedAt": "2026-07-28T17:02:12.561Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "[Prize Event] Light-Gathering Compendium Painting the Remaining Pages Together",
-        "id": "[Event Berhadiah] Album Koleksi Melukis Sisa Halaman Bersama"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "\"Hm? Did you finally notice the blank pages I left for you in the Light-Gathering Compendium?\" \"Come on, grab a brush and try it out with me!\" \"Don't worry. More than technique, what I'm really looking for is — 'spirit'! And in that departm",
-        "id": "\"Eh? Apa kamu sudah menemukan... halaman kosong yang kusisakan untukmu di Album Koleksi?\" \"Ayo ambil kuasmu dan melukis bersamaku~\" \"Tenang saja, aku lebih memperhatikan 'pesona' dibanding teknik melukis! Dalam hal ini, tentu saja aku ahlin"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/17/62421384e0d49ef3f338dd189266ff85_3595843638982861333.jpg",
-      "startsAt": "2026-07-18T03:00:00.000Z",
-      "endsAt": "2026-07-28T15:59:59.000Z",
-      "postedAt": "2026-07-18T03:00:05.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/45901070",
-      "archivedAt": "2026-07-28T16:01:53.089Z"
     }
   ]
 }
