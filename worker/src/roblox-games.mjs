@@ -81,6 +81,9 @@ export const ROBLOX_GAMES = {
 // Battlegrounds Music" padahal kode-nya Kill Sound Effect (bukan lagu) → pakai
 // "Sound" biar visitor gak ngerasa ketipu. Keyed by game id.
 export const ROBLOX_NAME_OVERRIDE = {
+  // Halaman RoCodes yang benar (universeId sama) menamainya "Just Brainrot Tower Defense", karena
+  // nama polosnya di sana dipakai game lain yang sudah mati. Nama resmi di Roblox tanpa "Just".
+  "brainrot-tower-defense": "Brainrot Tower Defense",
   "the-strongest-battlegrounds": "The Strongest Battlegrounds Sound",
   // Judul resmi di Roblox "Anime Crusaders X" (universe 7660436108, kreator 32x;
   // deskripsi: "Dive into Anime Crusaders X"), RoCodes/Den masih "Anime Crusaders".

@@ -42,6 +42,7 @@ import { terapkanVonis } from "./src/promo-verifikasi.mjs";
 import { discoverPopularWithCodes, inferGenres } from "./src/roblox-discover.mjs";
 import { mergeWithPrevious } from "./src/archive.mjs";
 import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
+import { pilihUniverse } from "./src/identitas-roblox.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/roblox-codes.json");
@@ -419,7 +420,7 @@ async function buildGameSet(prevGames) {
   // slug tangan hanya cadangan.
   for (const [id, m] of Object.entries(ROBLOX_GAMES)) {
     const p = prevGames[id] ?? {};
-    add(id, { rocodesSlug: p.rocodesSlug || m.slug, denSlug: p.denSlug || m.slug, name: m.name, genres: m.genres ?? [], seed: true, universeId: p.universeId, players: p.players, placeId: p.placeId ?? null, rootPlaceId: p.rootPlaceId ?? null });
+    add(id, { rocodesSlug: p.rocodesSlug || m.slug, denSlug: p.denSlug || m.slug, name: m.name, genres: m.genres ?? [], seed: true, universeId: p.universeId, players: p.players, placeId: p.placeId ?? null, rootPlaceId: p.rootPlaceId ?? null, roLain: p.roLain ?? null });
   }
   // placeId & rootPlaceId WAJIB ikut. Daftar field di sini eksplisit, dan apa
   // pun yang tak disebut hilang tanpa jejak — pola yang sudah menggigit dua kali
@@ -430,7 +431,7 @@ async function buildGameSet(prevGames) {
   // nilainya SELALU undefined. Akibatnya [sambung] Den melaporkan 0/51 terus —
   // bukan karena petanya kurang, tapi karena kuncinya tak pernah ada. Diukur 7
   // Agu 2026: 15 dari 49 game sebenarnya sudah bisa disambung saat itu juga.
-  for (const [id, g] of Object.entries(prevGames)) add(id, { rocodesSlug: g.rocodesSlug ?? g.slug ?? null, denSlug: g.denSlug ?? null, name: g.name, genres: g.genres ?? [], universeId: g.universeId, players: g.players, placeId: g.placeId ?? null, rootPlaceId: g.rootPlaceId ?? null });
+  for (const [id, g] of Object.entries(prevGames)) add(id, { rocodesSlug: g.rocodesSlug ?? g.slug ?? null, denSlug: g.denSlug ?? null, name: g.name, genres: g.genres ?? [], universeId: g.universeId, players: g.players, placeId: g.placeId ?? null, rootPlaceId: g.rootPlaceId ?? null, roLain: g.roLain ?? null });
   const popular = await discoverPopularWithCodes();
   const sebelumDiscovery = set.size;
   for (const g of popular) {
@@ -716,7 +717,7 @@ async function main() {
   // dan tak memborong urutan "terbaru". Lihat alasan lengkapnya di archive.mjs.
   const sumberBaru = new Set();
   {
-    const ro = sambungUlang(set, roIndexSlug, petaUid(uidRo), "rocodesSlug", (e) => e.universeId);
+    const ro = sambungUlang(set, roIndexSlug, petaUid(uidRo), "rocodesSlug", (e) => e.universeId, (e) => !!e.roLain);
     // KUNCI DEN: placeId dulu, lalu rootPlaceId. Urutan ini penting dan bukan
     // sekadar kehati-hatian — memakai placeId saja membuat penyambung Den
     // MUSTAHIL bekerja untuk kasus yang paling membutuhkannya.
@@ -1086,6 +1087,15 @@ async function main() {
         if (p.name === "RoCodes.gg") roGagalAt = Date.now();
       }
     }
+    // RoCodes & Den menunjuk game berbeda? Yang tersimpan dan dibenarkan placeId Den bertahan, dan
+    // halaman RoCodes-nya (milik game lain) tak dipakai: kode, nama, maupun metanya.
+    const { uid: uidTerpilih, roLain } = await pilihUniverse({ uidRo: rocodesMeta?.universeId, uidEntri: entry.universeId, lama: prevGamesMap[id], placeDen: denMeta?.placeId, resolveUniverse });
+    if (roLain) {
+      if (rocodesMeta) console.log(`  [${id}] universeId ${uidTerpilih} dipertahankan (cocok dg placeId Den); RoCodes menunjuk game lain ${roLain} → diabaikan`);
+      rocodesMeta = null;
+      const i = perSource.findIndex((p) => p.name === "RoCodes.gg");
+      if (i >= 0) perSource.splice(i, 1);
+    }
     if (perSource.length === 0) { hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false }; }
 
     const { active, archive } = mergeCodes(perSource);
@@ -1221,9 +1231,8 @@ async function main() {
 
     // universeId: RoCodes → placeId Den (resolve) → discovery. Normalisasi ke
     // Number (sumber kadang string) → dedup & fetchPlayers konsisten.
-    let universeId = rocodesMeta?.universeId ?? entry.universeId ?? null;
-    if (!universeId && denMeta?.placeId) universeId = await resolveUniverse(denMeta.placeId);
-    universeId = universeId != null ? Number(universeId) || null : null;
+    // Sudah dipilih tepat sesudah penarikan (pilihUniverse, di atas).
+    let universeId = uidTerpilih;
 
     // PERBAIKAN IDENTITAS: universeId yang ADA pun bisa SALAH, dan gejalanya
     // diam — jumlah pemain 0 selamanya. Kejadian 4 Agu 2026: Anime Astral
@@ -1596,6 +1605,8 @@ async function main() {
         // Sama untuk RoCodes — sejak sumber ini ikut digerbangi.
         ...(roAt ? { roAt } : {}),
         ...(roGagalAt ? { roGagalAt } : {}),
+        // Halaman RoCodes-nya milik game LAIN (universeId ini) — lihat src/identitas-roblox.mjs.
+        ...(roLain ? { roLain } : {}),
         // placeId halaman Den — identitas halaman yang kodenya kita pakai.
         // Disimpan supaya identitas bisa diperiksa ulang TANPA menarik halaman
         // Den lagi (lihat audit identitas di bawah).

@@ -191,24 +191,27 @@ export function petaPlace(memo = {}) {
 /**
  * Sambung ulang ikatan yang putus, memakai identitas — bukan nama.
  *
- * Dua kasus ditangani sekaligus dan sengaja tak dibedakan, karena akibatnya
+ * Kasus yang ditangani sekaligus dan sengaja tak dibedakan, karena akibatnya
  * sama (game bersumber tunggal):
  *   - slug ada tapi sudah tak ada di sitemap sumber  → halaman pindah
  *   - slug tak pernah ada                            → belum pernah dikawinkan
+ *   - slug hidup tapi halamannya milik game LAIN (`salah`) → nama sama, game beda
+ *     (brainrot-tower-defense → just-brainrot-tower-defense, 18 Des 2026)
  *
  * @param {Map<string, object>} set   katalog game (id → entri)
  * @param {Map<string, number>} idx   sitemap sumber (slug → lastmod)
  * @param {Map<number, string>} peta  identitas → slug
  * @param {string} field              "rocodesSlug" | "denSlug"
  * @param {(e:object)=>number} kunci  ambil identitas dari entri game kita
+ * @param {(e:object)=>boolean} [salah]  slug yang ada terbukti menunjuk game lain
  * @returns {{sambung: object[], putus: number}}
  */
-export function sambungUlang(set, idx, peta, field, kunci) {
+export function sambungUlang(set, idx, peta, field, kunci, salah = () => false) {
   const sambung = [];
   let putus = 0;
   for (const [gid, e] of set) {
     const punya = e[field];
-    if (punya && idx.has(punya)) continue; // ikatan sehat
+    if (punya && idx.has(punya) && !salah(e)) continue; // ikatan sehat
     putus++;
     const k = Number(kunci(e)) || 0;
     if (!k) continue;
