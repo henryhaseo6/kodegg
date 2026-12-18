@@ -5,6 +5,7 @@
 import { t } from "../lib/i18n.mjs";
 import { route } from "../lib/routes.mjs";
 import { loadSources } from "../lib/sources.mjs";
+import { namaSumber } from "../lib/nama-sumber.mjs";
 import { dateTimeFull } from "../lib/time.mjs";
 
 const { lang, updatedAt } = Astro.props;
@@ -28,7 +29,11 @@ const stamp = updatedAt ? dateTimeFull(updatedAt, lang) : null;
 
 // Sumber data DITURUNKAN OTOMATIS dari data yang beneran dipakai (codes/news/
 // events). Nambah sumber di worker → otomatis muncul di sini. Lihat lib/sources.
-const sources = await loadSources();
+// Nama diterjemahkan di sini (daftarnya dihitung sekali untuk semua halaman), lalu
+// diurut ulang karena abjadnya bisa berubah.
+const sources = (await loadSources())
+  .map((s) => ({ ...s, name: namaSumber(s.name, lang, { awal: true }) }))
+  .sort((a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
 ---
 
 <footer class="kg-foot">
