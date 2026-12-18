@@ -88,14 +88,6 @@ jobs:
         id: gambar
         run: node worker/baca-gambar-discord.mjs --cek || echo "ada=0" >> "$GITHUB_OUTPUT"
 
-      # Pengumuman Discord yang kodenya tak terbaca dengan yakin (game tak jelas,
-      # bacaan OCR ragu/gagal, kandidat ditolak) → GitHub Issue berlabel cek-kode
-      # (email ke pemilik) untuk dicek manual. Satu issue per pengumuman.
-      - name: Alarm kode Discord perlu dicek manual (GitHub Issue)
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: node worker/alarm-kode-discord.mjs || true
-
       - name: Tarik data time-sensitive (kode, event, berita, Roblox)
         env:
           # Proxy Cloudflare untuk sumber yang memblokir IP GitHub Actions
@@ -153,6 +145,15 @@ jobs:
             "" "Kemungkinan: API key salah/terhapus, kredit API habis, atau API gangguan lama. Rinciannya di run ini, langkah 'Baca deskripsi Roblox yang berubah':" \
             "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" "" "@$GITHUB_REPOSITORY_OWNER" > "$RUNNER_TEMP/isi.md"
           gh issue create --title "[BACA DESKRIPSI] Claude API gagal" --label deskripsi-api --body-file "$RUNNER_TEMP/isi.md"
+
+      # Kode yang tak terbaca dengan yakin → GitHub Issue berlabel cek-kode (email ke pemilik)
+      # untuk dicek manual: pengumuman Discord (game tak jelas, bacaan OCR ragu/gagal, kandidat
+      # ditolak) dan deskripsi Roblox (`ragu` dari AI). Sesudah kedua pembacanya jalan, supaya
+      # yang sementara itu sudah tercatat sumber lain tak ikut dikirim.
+      - name: Alarm kode perlu dicek manual (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-kode-discord.mjs || true
 
       # Pemantau sumber — 1×/hari (jam 01 UTC / 08 WIB). Melapor saja: game baru
       # di sumber yang sudah dipakai, game yang dihapus sumber, dan kandidat

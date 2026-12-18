@@ -46,7 +46,7 @@ Kode = teks yang pemain **ketik** ke kotak Codes atau Redeem (di menu, toko, ata
 - **Tanda seru di belakang** yang menempel langsung ke kode (tanpa spasi) di tempat kode itu diumumkan dianggap **bagian dari kode**, jadi ikut disalin. Contohnya `CODES: 20KLIKES!` → `20KLIKES!` dan `FREE CODE: RELEASE! → 125 Coins` → `RELEASE!`. Developer Roblox sering memakai `!` di kodenya, dan sumber kode kami mencatat kedua contoh tadi lengkap dengan `!`. Masukkan versi tanpa `!` ke `ragu`. Pengecualian: kalau kata itu hanya muncul di kalimat biasa dan bukan di tempat kode diumumkan (`🎄 Christmas! Smash presents…`), tanda serunya tanda baca kalimat.
 - Jangan sertakan tanda kutip, `**` markdown, emoji, atau tanda baca penutup kalimat.
 - Jangan membetulkan salah ketik dan jangan menebak kode yang terpotong.
-- Kalau ragu sebuah teks itu kode atau bukan, masukkan ke `ragu`, bukan ke `kode`. `ragu` tidak ditampilkan di situs dan hanya dipakai untuk evaluasi.
+- Kalau ragu sebuah teks itu kode atau bukan, masukkan ke `ragu`, bukan ke `kode`. `ragu` tidak ditampilkan di situs; yang belum kami kenal dikirim ke pemilik situs untuk dicek manual, jadi tulis alasannya di `catatan`.
 
 ## Hadiah
 

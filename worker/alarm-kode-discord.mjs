@@ -1,5 +1,5 @@
-// Buka GitHub Issue (label cek-kode) untuk pengumuman Discord resmi yang
-// kodenya tak terbaca dengan yakin — lihat src/alarm-kode-discord.mjs.
+// Buka GitHub Issue (label cek-kode) untuk kode yang tak terbaca dengan yakin: pengumuman
+// Discord resmi (src/alarm-kode-discord.mjs) dan deskripsi game Roblox (src/alarm-deskripsi.mjs).
 //
 //   node worker/alarm-kode-discord.mjs           (GitHub Actions: GH_TOKEN + GITHUB_REPOSITORY)
 //   node worker/alarm-kode-discord.mjs --kering  (cetak rencana saja)
@@ -10,8 +10,12 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { kodeKita } from "./baca-discord.mjs";
 import { rencanaCekKode, LABEL } from "./src/alarm-kode-discord.mjs";
+import { rencanaCekDeskripsi } from "./src/alarm-deskripsi.mjs";
+import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
+import { bacaRoblox } from "./src/roblox-store.mjs";
 
-const FEED = resolve(dirname(fileURLToPath(import.meta.url)), "data", "discord-feed.json");
+const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
+const FEED = resolve(DATA, "discord-feed.json");
 const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 const repo = process.env.GITHUB_REPOSITORY;
 const kering = process.argv.includes("--kering") || !token || !repo;
@@ -33,13 +37,7 @@ async function gh(method, path, body) {
 }
 
 async function main() {
-  let feed;
-  try {
-    feed = JSON.parse(await readFile(FEED, "utf8"));
-  } catch {
-    console.log("alarm cek-kode: feed Discord belum ada — lewati.");
-    return;
-  }
+  const feed = await readFile(FEED, "utf8").then(JSON.parse).catch(() => ({ pesan: [] }));
   const kita = await kodeKita().catch(() => null);
   const teks = await readFile(resolve(dirname(FEED), "discord-teks.json"), "utf8").then((x) => JSON.parse(x).teks, () => null);
   const opsi = {
@@ -48,9 +46,15 @@ async function main() {
     mention: process.env.GITHUB_REPOSITORY_OWNER || null,
     runUrl: process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL ?? "https://github.com"}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}` : null,
   };
+  // Deskripsi Roblox: datanya gagal terbaca → alarm Discord tetap jalan.
+  let desk = null;
+  try {
+    desk = { kodeAi: JSON.parse(await readFile(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), "utf8")), terkini: await bacaTerkini(DATA), roblox: bacaRoblox(DATA) };
+  } catch (e) { console.log(`alarm cek-kode: deskripsi Roblox dilewati — ${String(e.message ?? e).slice(0, 120)}`); }
+  const rencana = (issues) => [...rencanaCekKode(feed.pesan, issues, opsi), ...(desk ? rencanaCekDeskripsi({ ...desk, issues, mention: opsi.mention, runUrl: opsi.runUrl }) : [])];
   if (kering) {
-    const r = rencanaCekKode(feed.pesan, [], opsi);
-    console.log(`alarm cek-kode (kering — GitHub tak disentuh): ${r.length} pengumuman perlu dicek`);
+    const r = rencana([]);
+    console.log(`alarm cek-kode (kering — GitHub tak disentuh): ${r.length} perlu dicek`);
     for (const x of r) console.log(`\n## ${x.title}\n${x.body}`);
     return;
   }
@@ -60,13 +64,13 @@ async function main() {
     issues.push(...d.filter((i) => !i.pull_request));
     if (d.length < 100) break;
   }
-  const r = rencanaCekKode(feed.pesan, issues, opsi);
+  const r = rencana(issues);
   for (const x of r) {
     const baru = await gh("POST", `/repos/${repo}/issues`, { title: x.title, body: x.body, labels: [LABEL] });
     console.log(`alarm cek-kode: issue #${baru.number} dibuka — ${x.title}`);
-    console.log(`::warning title=Kode Discord perlu dicek manual::${x.title} — issue #${baru.number}`);
+    console.log(`::warning title=Kode perlu dicek manual::${x.title} — issue #${baru.number}`);
   }
-  if (!r.length) console.log("alarm cek-kode: tak ada pengumuman baru yang perlu dicek manual.");
+  if (!r.length) console.log("alarm cek-kode: tak ada kode baru yang perlu dicek manual.");
 }
 
 main().catch((e) => console.log(`::warning title=Alarm cek-kode gagal::${String(e.message ?? e).slice(0, 200)}`));
