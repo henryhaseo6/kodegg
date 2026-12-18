@@ -25294,6 +25294,11 @@
    "tulis": "180KLIKES",
    "pertama": 1797019759400,
    "terakhir": "2026-12-18"
+  },
+  "190klikes": {
+   "tulis": "190KLIKES",
+   "pertama": 1797626898247,
+   "terakhir": "2026-12-18"
   }
  },
  "doodle-world": {
@@ -36044,6 +36049,21 @@
   "recipe": {
    "tulis": "Recipe",
    "pertama": 1796864811105,
+   "terakhir": "2026-12-18"
+  },
+  "bake": {
+   "tulis": "Bake",
+   "pertama": 1797626898247,
+   "terakhir": "2026-12-18"
+  },
+  "cakes": {
+   "tulis": "cakes",
+   "pertama": 1797626898247,
+   "terakhir": "2026-12-18"
+  },
+  "pastries": {
+   "tulis": "pastries",
+   "pertama": 1797626898247,
    "terakhir": "2026-12-18"
   }
  },
@@ -56493,7 +56513,7 @@
   "subspecies": {
    "tulis": "Subspecies",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-11",
+   "terakhir": "2026-12-18",
    "awal": true
   },
   "sonaria": {
@@ -56580,7 +56600,7 @@
   "redesign": {
    "tulis": "Redesign",
    "pertama": 1787346511949,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-18"
   },
   "lush": {
    "tulis": "Lush",
@@ -56820,6 +56840,26 @@
   "boreal": {
    "tulis": "Boreal",
    "pertama": 1797023192472,
+   "terakhir": "2026-12-18"
+  },
+  "golgy": {
+   "tulis": "Golgy",
+   "pertama": 1797626898247,
+   "terakhir": "2026-12-18"
+  },
+  "salmon": {
+   "tulis": "Salmon",
+   "pertama": 1797626898247,
+   "terakhir": "2026-12-18"
+  },
+  "jotunhel": {
+   "tulis": "Jotunhel",
+   "pertama": 1797626898247,
+   "terakhir": "2026-12-18"
+  },
+  "varskela": {
+   "tulis": "Varskela",
+   "pertama": 1797626898247,
    "terakhir": "2026-12-18"
   }
  },

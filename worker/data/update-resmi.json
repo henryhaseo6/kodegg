@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-18T20:10:59.597Z",
+ "updatedAt": "2026-12-18T20:48:52.777Z",
  "v": 1,
- "versi": 2,
+ "versi": 3,
  "update": {
   "anime-crusaders": [
+   {
+    "id": "1583584815297339548",
+    "waktu": "2026-12-18T20:23:12.089Z",
+    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583580413538996387",
+    "jenis": "event",
+    "judul": {
+     "id": "Boost +50% mata uang snowflake selama akhir pekan",
+     "en": "+50% snowflake currency boost for the weekend"
+    },
+    "isi": {
+     "id": "Mata uang snowflake mendapat boost +50% yang hanya berlaku selama akhir pekan.",
+     "en": "The snowflake currency receives a +50% boost that only applies during the weekend."
+    }
+   },
    {
     "id": "1583520735870189671",
     "waktu": "2026-12-18T16:19:37.386Z",
@@ -196,18 +210,38 @@
     "waktu": "2026-12-17T05:54:03.897Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1582999300303228980",
     "jenis": "jadwal",
+    "sampai": "2026-12-22",
     "judul": {
-     "id": "Chapter Embers of the Everbright dirilis dalam 5 hari",
-     "en": "Embers of the Everbright chapter arrives in 5 days"
+     "id": "Chapter of the Year Embers of the Everbright dirilis 22 Desember",
+     "en": "Chapter of the Year Embers of the Everbright releases December 22"
     },
     "isi": {
-     "id": "Chapter of the Year Wuthering Waves: Embers of the Everbright hadir pada 22 Desember (UTC+8).",
-     "en": "Wuthering Waves: Embers of the Everbright, the Chapter of the Year, arrives on December 22 (UTC+8)."
+     "id": "Wuthering Waves: Embers of the Everbright akan tayang pada 22 Desember (UTC+8).",
+     "en": "Wuthering Waves: Embers of the Everbright arrives on December 22 (UTC+8)."
     }
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1583585033627631845",
+   "waktu": "2026-12-18T20:41:33.604000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583580413538996387",
+   "channelAsal": "Anime Crusaders X #「📢」announcements",
+   "cuplikan": "# Major Weekend Event We've activated a **+50%** boost on the snowflake currency ( Only for the weekend so make full use of it NOW! ) Use Code: ``MAJORSNOWFLAKEBOOST`` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders ||@everyone||",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "MAJORSNOWFLAKEBOOST",
+     "alasan": "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -252,7 +286,6 @@
   "1583306739531645043": "5d29cd18bb29",
   "1583140774910894271": "7d5762ac2205",
   "1583490668553314336": "1424c9def3e4",
-  "1583135537596858572": "610919a47c67",
   "1583135538771398709": "a6026ac43b9c",
   "1583135537311785021": "9ac7f6eb2f23",
   "1583135539748536332": "967e301bcae8",
@@ -268,6 +301,13 @@
   "1583340356416569486": "3881885ddba0",
   "1583340509173260482": "a0e4d80388ce",
   "1583340448280346705": "214df357c4ea",
-  "1583340458464256002": "bff34060964b"
+  "1583340458464256002": "bff34060964b",
+  "1583584815297339548": "264b9dd883a3",
+  "1583135537596858572": "610919a47c67",
+  "1583340345847189688": "01969407ad27",
+  "1583340352058822670": "700715f76592",
+  "1583340339849203783": "9dbe7cb1b024",
+  "1583346396256403537": "e65189381005",
+  "1583347090929750131": "699ebb817a67"
  }
 }

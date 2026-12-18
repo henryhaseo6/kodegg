@@ -1621,3 +1621,50 @@ Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (2):** Dandy's World (berubah +4/−4 baris) · Prior Extinction Dinosaur Survival (berubah +0/−1 baris)
 
+## 2026-12-18 20:48 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **190KLIKES** · Young Street Ontario — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Cook & Sell · 111 pemain · [deskripsi](https://www.roblox.com/games/106131416903029/)
+Versi 2026-12-18 20:44 UTC · berubah +1/−0 baris
+  + `🍓 Run your own bakery! Bake cakes and pastries, stock your shelves, serve customers, hire staff, and grow your shop.`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut fitur dan Crafting Demo, tidak ada kode yang diketik.
+
+### Creatures of Sonaria · 26461 pemain · [deskripsi](https://www.roblox.com/games/5233782396/)
+Versi 2026-12-18 20:44 UTC · berubah +4/−3 baris
+  + `Winter Event🎄Week 2!`
+  + `Golgy🎁Subspecies!`
+  + `Salmon Jotunhel🐟 Subspecies!`
+  + `Varskela❄️Redesign!`
+  − `Winter Event🎄Week 1!`
+  − `Zakrath 🎁Winter Event!`
+  − `Boreal Warden ❄️Remodel!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang disebut dalam deskripsi.
+
+### Dragon Ball Legendary Forces · 0 pemain · [deskripsi](https://www.roblox.com/games/7446466648/)
+Versi 2026-12-18 20:44 UTC · berubah +2/−0 baris
+  + `L - Ki Blade`
+  + `R - Lock On`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut bahwa kode ada di social links dan lewat like, tanpa menuliskan kode apa pun.
+
+### Inkhead · 517 pemain · [deskripsi](https://www.roblox.com/games/74272604027777/)
+Versi 2026-12-18 20:44 UTC · berubah +1/−1 baris
+  + `👍 LIKE GOAL: at 35,000 likes, every player gets 1 free boss skip and a cosmetic!`
+  − `👍 LIKE GOAL: at 20,000 likes, every player gets 2 free revives!`
+Kode: tidak ada
+Catatan AI: Kode disebut ada di Discord, tidak ditulis di deskripsi. Target 35.000 likes bukan kode.
+
+### Young Street Ontario · 8037 pemain · [deskripsi](https://www.roblox.com/games/139439863257440/)
+Versi 2026-12-18 20:44 UTC · berubah +1/−1 baris
+  + `✨ Current Active Codes: "180KLIKES" & "190KLIKES"`
+  − `✨ Current Active Codes: "170KLIKES" & "180KLIKES"`
+Kode:
+- **180KLIKES** — TERKONFIRMASI — sumber lain menulisnya 180klikes → Kode resmi, 180klikes jadi ejaan lain
+- BARU · **190KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Dua kode diambil dari baris Current Active Codes. Next code at 200000 Likes adalah target like, bukan kode, dan tidak diambil. Hadiah tidak disebut.
+
