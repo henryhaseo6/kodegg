@@ -18,8 +18,8 @@ test("nama sumber Discord diterjemahkan di EN, apa adanya di ID; nama diri tak b
   }
 });
 
-test("baris kode & footer memakai namaSumber, bukan nama mentah", () => {
+test("baris kode & halaman Sumber memakai namaSumber, bukan nama mentah", () => {
   const baca = (f) => readFileSync(new URL(`../src/components/${f}`, import.meta.url), "utf8");
   assert.match(baca("CodeRow.astro"), /namaSumber\(s, lang\)/);
-  assert.match(baca("Footer.astro"), /namaSumber\(s\.name, lang/);
+  assert.match(baca("SumberPage.astro"), /namaSumber\(s\.name, lang/);
 });
