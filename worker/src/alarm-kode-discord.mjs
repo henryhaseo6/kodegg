@@ -7,7 +7,7 @@
 //  - punya `ragu` — kode dari teks yang gamenya tak jelas (AFK Classic/Companions);
 //  - sudah dibaca OCR tapi ada bacaan `ragu`, atau tak satu kode pun lolos;
 //  - gagal dibaca OCR 3× (gambar tak terunduh / OCR error);
-//  - gambarnya masih menunggu OCR lebih dari 3 jam (job ocr-gambar tak jalan);
+//  - gambarnya masih menunggu OCR lebih dari 3 jam (workflow baca-gambar tak jalan);
 //  - dilihat pembaca longgar sebagai kandidat kode baru, tapi ditolak pembaca ketat.
 // Satu issue per pengumuman, tak pernah dibuka ulang (penanda di body).
 
@@ -43,7 +43,7 @@ export function perluCek(pesan, now = Date.now(), dikenal = null) {
       // pengumuman lama yang dibaca ulang langsung dikira menunggak (issue #6, 18 Des 2026).
       const tunggu = now - (Date.parse(p.gambarSejak ?? p.waktu ?? "") || 0);
       if ((p.ocr?.coba ?? 0) >= 3) alasan.push(`gambar gagal dibaca OCR 3× — ${p.ocr?.galat ?? "galat tak diketahui"}`);
-      else if (tunggu > TUNGGU_OCR_MS) alasan.push("gambar belum dibaca OCR lebih dari 3 jam (job ocr-gambar tak jalan?)");
+      else if (tunggu > TUNGGU_OCR_MS) alasan.push("gambar belum dibaca OCR lebih dari 3 jam (workflow baca-gambar tak jalan?)");
     }
     const resmi = new Set((p.kode ?? []).map((k) => k.code.toLowerCase()));
     // Yang oleh pengumumannya sendiri dinyatakan mati / bukan kode hadiah: memang ditolak.

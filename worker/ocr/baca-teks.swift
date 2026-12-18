@@ -1,5 +1,5 @@
 // OCR teks pada gambar pengumuman resmi (Des 2026) — Apple Vision, hanya jalan
-// di macOS (job `ocr-gambar` di runner macOS GitHub, lihat update-codes.yml).
+// di macOS (workflow baca-gambar.yml di runner macOS GitHub).
 //
 //   baca-teks gambar1.png gambar2.jpg …   → satu baris JSON per gambar
 //   baca-teks --uji                        → swa-uji: gambar sintetis
