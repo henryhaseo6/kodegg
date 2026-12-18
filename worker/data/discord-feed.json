@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T21:03:33.220Z",
+ "updatedAt": "2026-12-18T01:03:07.963Z",
  "channel": [
   "1582806347139907654",
   "1582830229150499087",
@@ -13,7 +13,7 @@
   "1582830229150499087": "1583140774910894271",
   "1583047144301006979": "1583135539748536332",
   "1583056298260439101": "1583120595342852138",
-  "1583072703068373043": "1583127284066554080",
+  "1583072703068373043": "1583280373390119004",
   "1583100724567609525": "1583215034090131677"
  },
  "pesan": [
@@ -1676,6 +1676,30 @@
    "platform": "mobile",
    "server": "The Legend of Neverland Global #🎁┇random-giveaway",
    "kandidat": []
+  },
+  {
+   "id": "1583278864787046412",
+   "waktu": "2026-12-18T00:24:57.264000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583275410052092086",
+   "channelAsal": "Anime Crusaders X #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "-# We have seen a lot of people asking for maintenance and this time to make sure the update is really polished we will do one! This will allow the update to be dropped in a much smoother state!"
+  },
+  {
+   "id": "1583280373390119004",
+   "waktu": "2026-12-18T00:30:56.943000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583274885860303059",
+   "channelAsal": "Anime Crusaders X #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Maintenance will start in <t:1797553200:R> ❄️ @everyone"
   }
  ]
 }
