@@ -1036,3 +1036,64 @@ Versi 2026-12-17 20:03 UTC · berubah +2/−2 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode. Deskripsi hanya memuat fitur game dan ajakan like/favorite.
 
+## 2026-12-18 02:58 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 4 deskripsi · 6 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **GUILDUPDATE** · Exoria — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **5.6KLIKES** · Exoria — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE11** · Exoria — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Urban Reload · 2124 pemain · [deskripsi](https://www.roblox.com/games/84448037861644/)
+Versi 2026-12-18 02:04 UTC · berubah +7/−9 baris
+  + `🏙️ A competitive action game set in a huge open city.`
+  + `🎯 Challenge other players`
+  + `💰 Complete activities to earn in-game money quickly`
+  + `🛠️ Unlock equipment, attachments and rare cosmetic skins`
+  + `🚗 Unlock and customize your own cars`
+  + `👥 Team up with your friends and play together`
+  + `🏆 Climb the global leaderboards`
+  − `🏙️ Tactical PvP in a city where every street is a battlefield.`
+  − `⚔️ Face off against other players in intense combat.`
+  − `💀 Lose your weapons when you die, so play smart.`
+  − `🎒 Eliminate enemies and loot their weapons.`
+  − `🧟 Farm to earn cash quickly.`
+  − `💥 Realistic weapons, attachments, and rare skins.`
+  − `🚗 Unlock and customize your own cars.`
+  − `👥 Create a crew and dominate together.`
+  − `🏆 Climb the global leaderboards.`
+Kode: tidak ada
+Catatan AI: Deskripsi promosi biasa tanpa kode apa pun.
+
+### Young Street Ontario · 1735 pemain · [deskripsi](https://www.roblox.com/games/139439863257440/)
+Versi 2026-12-18 01:03 UTC · berubah +1/−1 baris
+  + `✨ Next code at 200000 Likes! (New codes will be added in content updates)`
+  − `✨ Next code at 190000 Likes! (New codes will be added in content updates)`
+Kode:
+- **170KLIKES** — TERKONFIRMASI — sumber lain menulisnya 170klikes → Kode resmi, 170klikes jadi ejaan lain
+- **180KLIKES** — TERKONFIRMASI — sumber lain menulisnya 180klikes → Kode resmi, 180klikes jadi ejaan lain
+Catatan AI: Dua kode aktif disebut di baris 'Current Active Codes'. Tidak ada hadiah yang disebut. 'Next code at 200000 Likes' adalah target like, bukan kode.
+
+### Exoria · 8 pemain · [deskripsi](https://www.roblox.com/games/118854798381382/)
+Versi 2026-12-18 00:04 UTC · berubah +2/−2 baris
+  + `🎁 Codes: WINTEREVENT     · GUILDUPDATE · 5.6KLIKES · UPDATE11`
+  + `👍 Next code at 5,700 likes!`
+  − `🎁 Codes: WINTEREVENT · UPDATE10 · NEWWORLDUPDATE · 5.5KLIKES`
+  − `👍 Next code at 5,600 likes!`
+Kode:
+- **WINTEREVENT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **GUILDUPDATE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **5.6KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **UPDATE11** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Empat kode di baris 'Codes:' yang dipisah '·'. Tidak ada hadiah yang disebut. 'Next code at 5,700 likes' adalah target like, bukan kode.
+
+### Super League Soccer · 4416 pemain · [deskripsi](https://www.roblox.com/games/12177325772/)
+Versi 2026-12-18 00:04 UTC · berubah +2/−3 baris
+  + `The game is played as 4v4 in a packed stadium. Be the best goalkeeper, the midfield master, or the star striker. Show off the best saves, de`
+  + `🇩🇪 GERMAN FOOTBALL EVENT LIVE DEC 11! Celebrate 70+ years of German football history in FIFA Super Soccer—complete the Legacy Quest, unloc`
+  − `​`
+  − `🇧🇷 ROAD TO BRAZIL 2027 DRAW EVENT (DEC 11–24)! Join new official mascot Zanara in FIFA Super Soccer to track live Final Draw results, crus`
+  − `The game is played as 4v4 in a packed stadium. Be the best goalkeeper, the midfield master or the star striker. Show off the best saves, del`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. Daftar CONTROLS (LMB, RMB, E, Q, TAB, C, R) adalah tombol permainan, bukan kode.
+
