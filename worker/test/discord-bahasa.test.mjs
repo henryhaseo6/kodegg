@@ -233,3 +233,11 @@ test("kode berbentuk jumlah yang sudah dicek manual tampil; yang dari bot tetap 
   assert.deepEqual(aktif({ manual: true }), ["X20"]);
   assert.deepEqual(aktif({}), []);
 });
+
+test("hadiah 'x80 Gems': berlabel maupun polos di bawah kode; baris lain tak ikut", () => {
+  const h = (t) => baca(t).kode.map((k) => [k.code, k.reward]);
+  assert.deepEqual(h("Gift Code: FROST26\nRewards: x80 Gems, X30000 Gold"), [["FROST26", "x80 Gems, X30000 Gold"]]);
+  assert.deepEqual(h("Code: FROST26\nx80 Gems\nx3 Keys\n\nHave fun!"), [["FROST26", "x80 Gems, x3 Keys"]]);
+  assert.deepEqual(h("Code: FROST26\n💎 500 Gems\n🔑 Golden Key ×3"), [["FROST26", "500 Gems, Golden Key ×3"]]);
+  for (const t of ["Code: FROST26\nx2 Weekend is live", "Code: FROST26\n10k likes for the next code", "Code: FROST26\n2x Luck event until Sunday", "Code: FROST26\n3 new maps"]) assert.deepEqual(h(t), [["FROST26", null]], t);
+});

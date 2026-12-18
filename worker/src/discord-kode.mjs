@@ -310,6 +310,11 @@ function pisahMati(s) {
   return { s: keluar.join("\n"), mati: [...mati], toko: [...toko] };
 }
 
+/** Sebaris hadiah tanpa label: jumlah + nama barang ("x80 Gems", "500 Coins", "Astrite ×100"). */
+const butirPolos = (l) => l.length <= 60 && HADIAH.test(l)
+  && (/^[^\p{L}\p{N}]*(?:[x×]\s?\d[\d.,]*[KM]?|\d[\d.,]*[KM]?\s*[x×]?)\s+\p{L}/iu.test(l) || /\p{L}[^\n]*\s[x×]\s?\d[\d.,]*[KM]?$/iu.test(l))
+  && !/\b(?:codes?|likes?|visits?|members?|followers?|players?|days?|hours?|minutes?|until|valid|expires?|events?|weekends?|updates?|new|maps?|when|if|chance|rates?|off|damage|buff\w*|nerf\w*|increased?|fix\w*)\b/i.test(l);
+
 /**
  * Hadiah berlabel di bawah kode: "Rewards: 500 Gems, 3 Keys", "Rewards:" + daftar
  * berpoin/baris polos, "You'll get: …". Berhenti di baris yang menyebut kode lain.
@@ -321,6 +326,16 @@ function hadiahBlok(baris, i, kodeLain = []) {
     if (!l) continue;
     isi++;
     if (/\bcodes?\b/i.test(l) && !/^[^\p{L}]*(?:code\s+)?rewards?\b/iu.test(l)) return null;
+    // Hadiah TEPAT di bawah kode tanpa label: "Code: FROST26" / "x80 Gems" / "x3 Keys".
+    if (j === i + 1 && butirPolos(l)) {
+      const daftar = [];
+      for (let k = j; k < baris.length && daftar.length < 10; k++) {
+        const b = tanpaFormat(baris[k]).replace(/<a?:\w+:\d+>/g, "").trim();
+        if (!butirPolos(b) || kodeLain.some((x) => b.includes(x))) break;
+        daftar.push(rapikan(b.replace(/^(?:[\p{Extended_Pictographic}\uFE0F\u200D]|[•·▸►>*+-])+\s*/u, "")));
+      }
+      return daftar.join(", ");
+    }
     // "Coupon 1: KODE" lalu "┗ Rare Hammer Box x5".
     if (/^[┗└↳]/.test(l) && isi === 1 && (/[×x]\s?\d/i.test(l) || (/\d/.test(l) && HADIAH.test(l))) && !/\b(?:until|valid|expires?)\b/i.test(l)) return rapikan(l.replace(/^[┗└↳]\s*/, ""));
     const m = l.match(/^[^\p{L}\p{N}]*(?:(?:it|they|this(?:\s+code)?|code|your|the)\s+)?(?:rewards?|contents?|includes?|contains?|grants?|loot|prizes?|you(?:['’]ll|\s+will|\s+can)?\s+(?:get|receive)|gives?(?:\s+you)?)\s*(?:list|include|are|is)?\s*[\]】)]?\s*[:：]?\s*(.*)$/iu);
