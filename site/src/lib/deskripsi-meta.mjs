@@ -1,0 +1,51 @@
+// Deskripsi halaman kode untuk hasil pencarian (18 Des 2026). Murni.
+//
+// Dulu semua halaman Roblox menulis "… auto-updated from RoCodes": tak memberi alasan
+// mengeklik, malah menyebut situs lain. Kini isinya fakta halaman itu sendiri: berapa kode
+// aktif, kode terbaru + hadiah + tanggalnya, berapa yang dari developer, berapa di arsip.
+// Tanggalnya tanggal KODE, bukan hari ini, jadi teksnya hanya berubah bila isinya berubah.
+
+export const MAKS_DESKRIPSI = 155;
+// Kode terbaru hanya disebut bila memang masih baru: "newest: …, 13 Aug" di bulan Desember
+// justru membuat halamannya terlihat usang, dan tanggal tanpa tahun jadi menyesatkan.
+const TERBARU_MS = 90 * 864e5;
+
+const tgl = (ms, lang) => new Date(ms).toLocaleDateString(lang === "id" ? "id-ID" : "en-GB", { day: "numeric", month: "short", timeZone: "Asia/Jakarta" });
+
+/**
+ * @param {object} o
+ * @param {"id"|"en"} o.lang
+ * @param {string} o.nama
+ * @param {boolean} [o.roblox]  tulis "(Roblox)" sesudah nama
+ * @param {boolean} [o.redeem]  game mobile: "kode redeem X" / "X redeem codes"
+ * @param {number} o.aktif      jumlah kode aktif yang TAMPIL di halaman
+ * @param {number} [o.resmi]    di antaranya yang diumumkan/ditulis developer
+ * @param {number} [o.arsip]
+ * @param {{code:string, reward?:string|null, ms?:number}|null} [o.terbaru] kode terbaru yang bertanggal
+ * @param {boolean} [o.hilang]  gamenya sudah tak ada di Roblox
+ */
+export function deskripsiKode({ lang, nama, roblox = false, redeem = false, aktif, resmi = 0, arsip = 0, terbaru = null, hilang = false, now = Date.now() }) {
+  const id = lang === "id", n = roblox ? `${nama} (Roblox)` : nama;
+  const cek = id ? "Dicek tiap jam." : "Checked every hour.";
+  if (hilang) return id ? `${nama} sudah tidak tersedia di Roblox. Arsip ${arsip} kode yang pernah dirilis tetap bisa dilihat di sini.` : `${nama} is no longer available on Roblox. The archive of ${arsip} released codes is still here.`;
+  if (!aktif) {
+    const a = !arsip ? "" : id ? ` Lihat ${arsip} kode kedaluwarsa di arsip.` : ` See ${arsip} expired code${arsip === 1 ? "" : "s"} in the archive.`;
+    return pas([id ? `Belum ada kode ${n} yang aktif sekarang.${a} ${cek}` : `No active ${n} codes right now.${a} ${cek}`, id ? `Belum ada kode ${nama} yang aktif sekarang. ${cek}` : `No active ${nama} codes right now. ${cek}`]);
+  }
+  const kepala = (x) => (id ? `${aktif} kode ${redeem ? "redeem " : ""}${x} aktif` : `${aktif} active ${x} ${redeem ? "redeem " : ""}code${aktif === 1 ? "" : "s"}`);
+  const hadiah = terbaru?.reward && terbaru.reward.length <= 40 ? (id ? ` berhadiah ${terbaru.reward}` : ` for ${terbaru.reward}`) : "";
+  const segar = terbaru?.ms > 0 && now - terbaru.ms <= TERBARU_MS;
+  const baru = (h) => (!segar ? "" : ` (${id ? "terbaru" : "newest"}: ${terbaru.code}${h}, ${tgl(terbaru.ms, lang)})`);
+  const dev = !resmi ? "" : resmi === aktif ? (id ? ", semuanya dari developer" : aktif === 1 ? ", straight from the developer" : ", all from the developer") : id ? `, ${resmi} dari developer` : `, ${resmi} from the developer`;
+  const arsipT = !arsip ? "" : id ? `, plus ${arsip} kedaluwarsa` : `, plus ${arsip} expired`;
+  return pas([
+    `${kepala(n)}${baru(hadiah)}${dev}${arsipT}. ${cek}`,
+    `${kepala(n)}${baru("")}${dev}${arsipT}. ${cek}`,
+    `${kepala(nama)}${baru("")}${arsipT}. ${cek}`,
+    `${kepala(nama)}${arsipT}. ${cek}`,
+    `${kepala(nama)}. ${cek}`,
+  ]);
+}
+
+// Kandidat pertama yang muat; kalau tak satu pun, yang terpendek apa adanya.
+const pas = (list) => list.find((t) => [...t].length <= MAKS_DESKRIPSI) ?? list[list.length - 1];

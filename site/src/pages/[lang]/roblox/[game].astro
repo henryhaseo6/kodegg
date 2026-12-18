@@ -21,7 +21,9 @@ import CodeInsights from "../../../components/CodeInsights.astro";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import { existsSync } from "node:fs";
 import { LANGS } from "../../../lib/i18n.mjs";
-import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated, loadRobloxGenreHubs } from "../../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated, loadRobloxGenreHubs, loadRobloxTautan, kodeTerbaruPerGame } from "../../../lib/roblox.mjs";
+import { deskripsiKode } from "../../../lib/deskripsi-meta.mjs";
+import TautanGame from "../../../components/TautanGame.astro";
 import { RGENRE_LABEL, genreHubPath } from "../../../lib/robloxGenres.mjs";
 import { archiveDeathDate } from "../../../lib/codes.mjs";
 import { robloxGamePaths, robloxHome } from "../../../lib/routes.mjs";
@@ -55,7 +57,9 @@ const genreUtama = genreHubs[0] ?? null;
 const ytPlaylist = await ytPlaylistUrl(g.id); // tautan playlist kode di YouTube (opsional)
 
 // Game serupa (tautan internal antar halaman game — lihat loadRobloxRelated).
-const related = (await loadRobloxRelated(g.id)).map((r) => ({
+const serupa = await loadRobloxRelated(g.id);
+const tautan = await loadRobloxTautan(g.id, serupa.map((r) => r.id));
+const related = serupa.map((r) => ({
   name: r.name,
   href: `/${lang}/roblox/${r.slug}/`,
   icon: r.icon,
@@ -113,8 +117,8 @@ const faqs = [
   {
     q: id ? `Ada berapa kode ${gname} yang aktif sekarang?` : `How many ${gname} codes are active now?`,
     a: id
-      ? `Saat ini ada ${g.active.length} kode aktif${g.verifiedCount ? ` (${g.verifiedCount} terverifikasi)` : ""} dan ${g.archive.length} kode di arsip. Diperbarui otomatis tiap jam.`
-      : `There are ${g.active.length} active codes${g.verifiedCount ? ` (${g.verifiedCount} verified)` : ""} and ${g.archive.length} archived right now. Updated automatically every hour.`,
+      ? `Saat ini ada ${semuaKode.length} kode aktif${g.verifiedCount ? ` (${g.verifiedCount} terverifikasi)` : ""} dan ${g.archive.length} kode di arsip. Diperbarui otomatis tiap jam.`
+      : `There are ${semuaKode.length} active codes${g.verifiedCount ? ` (${g.verifiedCount} verified)` : ""} and ${g.archive.length} archived right now. Updated automatically every hour.`,
   },
   {
     q: id ? `Kenapa kode ${gname} tidak bisa dipakai?` : `Why isn't my ${gname} code working?`,
@@ -125,8 +129,8 @@ const faqs = [
   {
     q: id ? `Seberapa sering kode ${gname} diperbarui di KodeGG?` : `How often are ${gname} codes updated on KodeGG?`,
     a: id
-      ? "Otomatis tiap jam dari RoCodes.gg, lalu di-cross-check dengan situs editorial besar (Pocket Tactics, Beebom, Techwiser, dll). Kode kedaluwarsa diarsipkan, tidak dihapus."
-      : "Automatically every hour from RoCodes.gg, then cross-checked with major editorial sites (Pocket Tactics, Beebom, Techwiser, etc.). Expired codes are archived, not deleted.",
+      ? "Otomatis tiap jam dari RoCodes.gg, Roblox Den, deskripsi resmi game, dan Discord resmi developer, lalu di-cross-check dengan situs editorial besar (Pocket Tactics, Beebom, Techwiser, dll). Kode kedaluwarsa diarsipkan, tidak dihapus."
+      : "Automatically every hour from RoCodes.gg, Roblox Den, the official game description and the developer's Discord, then cross-checked with major editorial sites (Pocket Tactics, Beebom, Techwiser, etc.). Expired codes are archived, not deleted.",
   },
 ];
 if (g.players > 0) {
@@ -138,14 +142,20 @@ if (g.players > 0) {
   });
 }
 
+// Kode terbaru = yang tampil paling baru di daftar lintas game (tak diragukan & bertanggal).
+const kt = g.hilangSejak ? null : (await kodeTerbaruPerGame()).get(g.id);
+const desc = deskripsiKode({
+  lang, nama: g.name, roblox: true, aktif: semuaKode.length, resmi: resmi.length, arsip: g.archive.length, hilang: !!g.hilangSejak,
+  terbaru: kt ? { code: kt.code, reward: kt.reward, ms: kt.rankMs } : null,
+});
 const meta = id
   ? {
       title: judulPas([`Kode Roblox ${g.name} ${my} — Terbaru & Aktif | KodeGG`, `Kode Roblox ${g.name} ${my} | KodeGG`, `Kode Roblox ${g.name} ${my}`, `Kode ${g.name} ${my}`]),
-      desc: `Semua kode ${g.name} (Roblox) yang aktif ${my} + arsip. ${g.active.length} kode aktif, diperbarui otomatis dari RoCodes.`,
+      desc,
     }
   : {
       title: judulPas([`${g.name} Codes ${my} — Latest Roblox Codes | KodeGG`, `${g.name} Roblox Codes ${my} | KodeGG`, `${g.name} Codes ${my} | KodeGG`, `${g.name} Codes ${my}`]),
-      desc: `All active ${g.name} (Roblox) codes for ${my} + archive. ${g.active.length} active codes, auto-updated from RoCodes.`,
+      desc,
     };
 
 const site = Astro.site.href.replace(/\/$/, "");
@@ -383,6 +393,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         <RelatedGames lang={lang} title={id ? "Game Roblox serupa" : "Similar Roblox games"} items={related} accent="var(--acc2)" side />
       </aside>
     </div>
+    <TautanGame lang={lang} baru={tautan.baru} populer={tautan.populer} />
   </main>
   <Footer lang={lang} updatedAt={g.updatedAt} />
   <CopyScript />

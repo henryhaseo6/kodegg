@@ -534,6 +534,32 @@ const kartuLintasGame = memoOnFiles(DESK, async () => {
   return out.filter((c) => !c.check && !c.srcCheck && !c.cekKuota).sort(bySort);
 });
 
+/** Kode terbaru tiap game (bertanggal, tak diragukan): Map id → kartu. Dipakai deskripsi halaman. */
+export const kodeTerbaruPerGame = memoOnFiles(DESK, async () => {
+  const m = new Map();
+  for (const c of await kartuLintasGame()) if (c.rankMs > 0 && !m.has(c.game)) m.set(c.game, c); // sudah terurut
+  return m;
+});
+
+const tautanGame = memoOnFiles(DESK, async () => {
+  const { games = {} } = await read();
+  const terbaru = await kodeTerbaruPerGame();
+  const katalog = new Map((await loadRobloxCatalog()).filter((g) => g.indexable && !g.hilang && g.activeCount > 0).map((g) => [g.id, g]));
+  const ringkas = (id) => ({ id, nama: games[id].name, slug: games[id].slug ?? id, aktif: katalog.get(id).activeCount, ms: terbaru.get(id)?.rankMs ?? 0 });
+  return {
+    baru: [...terbaru.keys()].filter((id) => katalog.has(id)).slice(0, 40).map(ringkas),
+    populer: [...katalog.values()].sort((a, b) => b.players - a.players).slice(0, 40).map((g) => ringkas(g.id)),
+  };
+});
+/** Tautan bawah halaman game: baru dapat kode & teramai, tanpa game itu sendiri, yang sudah
+ * ditaut di halaman (`kecuali`), maupun yang dobel di antara keduanya. */
+export async function loadRobloxTautan(id, kecuali = [], n = 12) {
+  const { baru, populer } = await tautanGame();
+  const sudah = new Set([id, ...kecuali]);
+  const ambil = (list) => list.filter((g) => !sudah.has(g.id)).slice(0, n).map((g) => (sudah.add(g.id), g));
+  return { baru: ambil(baru), populer: ambil(populer) };
+}
+
 /** Homepage: N kode Roblox terbaru lintas game + hitungan. Diversifikasi: maks
  * 2 kode per game supaya satu game yang baru drop banyak kode tak memborong
  * section (showcase lebih banyak game). */
@@ -631,12 +657,13 @@ export async function loadRobloxCatalog() {
   const lastChangeByGame = {};
   for (const c of raw.active ?? []) {
     activeByGame[c.game] = (activeByGame[c.game] ?? 0) + 1;
-    const ubah = Math.max(Date.parse(c.firstSeenAt ?? "") || 0, Date.parse(c.date ?? "") || 0);
+    const rilis = Date.parse(c.date ?? c.denSejak ?? "") || 0; // sama dengan shape()
+    const ubah = Math.max(Date.parse(c.firstSeenAt ?? "") || 0, rilis);
     if (ubah > (lastChangeByGame[c.game] ?? 0)) lastChangeByGame[c.game] = ubah;
     // SAMA dg rankMs homepage: tanggal rilis dulu; kalau tak ada & BUKAN impor
     // massal pertama, baru firstSeen. Tanpa ini, game yg baru di-discover (kode
     // lama tapi `bulk`) salah naik ke puncak "kode terbaru" krn firstSeen=hari ini.
-    const ms = Date.parse(c.date ?? "") || (c.bulk ? 0 : Date.parse(c.firstSeenAt ?? "")) || 0;
+    const ms = rilis || (c.bulk ? 0 : Date.parse(c.firstSeenAt ?? "")) || 0;
     if (ms > (newestByGame[c.game] ?? 0)) newestByGame[c.game] = ms;
   }
   return Object.entries(games)

@@ -28,6 +28,7 @@ import { route } from "../../../lib/routes.mjs";
 import { redeemInfo } from "../../../lib/redeem.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 import { loadCodes, archiveDeathDate, pisahResmi } from "../../../lib/codes.mjs";
+import { deskripsiKode } from "../../../lib/deskripsi-meta.mjs";
 import { ytPlaylistUrl } from "../../../lib/ytPlaylists.mjs";
 import { loadEvents } from "../../../lib/events.mjs";
 import { loadCatalog } from "../../../lib/catalog.mjs";
@@ -122,13 +123,20 @@ const my = monthYear(lang);
 // Jangan klaim "(Masih Aktif)" bila yang ada cuma kode basi — daftarnya justru
 // belum bisa dipastikan masih berlaku.
 const klaimAktif = gameCodes.length > 0 || gameBasi.length === 0;
+// Ada kode aktif → deskripsi berisi faktanya (lib/deskripsi-meta.mjs); selain itu teks umum.
+const kodeTampil = gameCodes.filter((c) => c.code);
+const terbaru = kodeTampil.filter((c) => c.rankMs > 0 && !c.check && !c.srcCheck && !c.cekKuota).sort((a, b) => b.rankMs - a.rankMs)[0];
+const descKode = kodeTampil.length === 0 ? null : deskripsiKode({
+  lang, nama: gameMeta.name, redeem: true, aktif: kodeTampil.length, resmi: resmi.length, arsip: gameArchive.length,
+  terbaru: terbaru ? { code: terbaru.code, reward: terbaru.reward, ms: terbaru.rankMs } : null,
+});
 const meta = {
   title: id
     ? judulPas([`Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my}`, `Kode ${gameMeta.name} ${my}`])
     : judulPas([`${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`, `${gameMeta.name} Redeem Codes ${my} — KodeGG`, `${gameMeta.name} Redeem Codes ${my}`, `${gameMeta.name} Codes ${my}`]),
-  desc: id
+  desc: descKode ?? (id
     ? `Kode redeem ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Diperbarui otomatis tiap jam.`
-    : `Latest active ${gameMeta.name} redeem codes for ${my} plus live events. Auto-updated hourly.`,
+    : `Latest active ${gameMeta.name} redeem codes for ${my} plus live events. Auto-updated hourly.`),
 };
 
 const site = Astro.site.href.replace(/\/$/, "");
