@@ -165,3 +165,10 @@ export function keluargaGame(game, daftar = SERVER_RESMI) {
 export function modeGame(game, daftar = SERVER_RESMI) {
   return daftar.find((x) => x.mode?.length && (x.game === game || x.mode.some((m) => m.game === game)))?.mode ?? null;
 }
+
+/**
+ * Tautan undangan server Discord RESMI sebuah game (termasuk game kedua di server yang
+ * sama, mis. AFK Arena: Companions), atau null. Server komunitas tak ikut: tautannya tampil
+ * di sebelah judul "Kode resmi dari developer".
+ */
+export const undanganResmi = (game) => SERVER_RESMI.find((s) => !s.komunitas && (s.game === game || s.mode?.some((m) => m.game === game)))?.invite ?? null;

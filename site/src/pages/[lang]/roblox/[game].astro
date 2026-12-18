@@ -11,6 +11,7 @@ import CodeRow from "../../../components/CodeRow.astro";
 import VoteScript from "../../../components/VoteScript.astro";
 import LaporKode from "../../../components/LaporKode.astro";
 import KodeDeskripsi from "../../../components/KodeDeskripsi.astro";
+import { undanganResmi } from "../../../../../worker/src/discord-sumber.mjs";
 import GamePageScript from "../../../components/GamePageScript.astro";
 import "../../../styles/gamepage.css";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -287,7 +288,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             <b data-sisa-text></b>
             <span class="gp-sisa-note" data-sisa-note></span>
           </div>
-          <KodeDeskripsi lang={lang} kode={resmi} nama={g.name} url={g.urlDeskripsi} />
+          <KodeDeskripsi lang={lang} kode={resmi} nama={g.name} url={g.urlDeskripsi} discord={undanganResmi(g.id)} />
           {lain.length > 0 ? (
             <>
               {resmi.length > 0 && (
