@@ -15,7 +15,7 @@ import { ambilPesan, channelFeed, idWaktu, teksPesan } from "./src/sources/disco
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { GAMES } from "./src/games.mjs";
 import { catatPesan, kodeKita } from "./baca-discord.mjs";
-import { NAMA_UPDATE, PETUNJUK, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
+import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const OUT = resolve(DATA, "update-resmi.json");
@@ -52,14 +52,17 @@ async function bacaChannelUpdate(kita) {
  */
 export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = {}, log = console.log } = {}) {
   const r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
-  const judul = Object.fromEntries(Object.entries(tercatat).map(([g, d]) => [g, d.map((u) => u.judul.id)]));
-  const tanya = async (kelompok, ulang = false) => {
+  // Judul pengumuman yang sedang dibaca ULANG (diedit developer, atau versi petunjuk baru) tak ikut
+  // dihitung "sudah tayang": model akan menganggapnya kabar lama dan ringkasannya hilang.
+  const dibacaUlang = new Set(calon.map((x) => x.id));
+  const judul = Object.fromEntries(Object.entries(tercatat).map(([g, d]) => [g, d.filter((u) => !dibacaUlang.has(u.id)).map((u) => u.judul.id)]));
+  const tanya = async (kelompok, perbaiki = null) => {
     const games = [...new Set(kelompok.map((x) => x.game))];
     const res = await client.messages.create({
       model: MODEL,
       max_tokens: 16000, // memuat waktu berpikir (adaptif, bawaan Haiku 5.5)
       system: PETUNJUK,
-      messages: [{ role: "user", content: JSON.stringify({ tercatat: Object.fromEntries(games.filter((g) => judul[g]?.length).map((g) => [g, judul[g]])), pesan: kelompok.map(({ id, game, waktu, teks }) => ({ id, game, nama: nama[game] ?? game, waktu, teks })) }) }],
+      messages: [{ role: "user", content: JSON.stringify({ tercatat: Object.fromEntries(games.filter((g) => judul[g]?.length).map((g) => [g, judul[g]])), pesan: kelompok.map(({ id, game, waktu, teks }) => ({ id, game, nama: nama[game] ?? game, waktu, teks, ...(perbaiki ? { perbaiki } : {}) })) }) }],
       output_config: { effort: "medium", format: { type: "json_schema", schema: SKEMA } },
     });
     r.masuk += res.usage?.input_tokens ?? 0;
@@ -67,7 +70,7 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
     let hasil = null;
     if (res.stop_reason === "end_turn") { try { hasil = JSON.parse(res.content.find((b) => b.type === "text").text).hasil; } catch { /* dianggap gagal */ } }
     if (!Array.isArray(hasil)) {
-      if (kelompok.length > 1) { for (const x of kelompok) await tanya([x], ulang); return; }
+      if (kelompok.length > 1) { for (const x of kelompok) await tanya([x], perbaiki); return; }
       r.dibaca[kelompok[0].id] = kelompok[0].sidik;
       r.ditahan.push(`${kelompok[0].game} ${kelompok[0].id}: tak terjawab (${res.stop_reason})`);
       return;
@@ -78,7 +81,7 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
       if (!h) continue; // tak dijawab → tetap di antrean
       if (h.jenis === "lain") { r.dibaca[x.id] = x.sidik; r.update.push({ id: x.id, game: x.game, waktu: x.waktu }); continue; }
       const c = periksa(h, x.teks, { kode: kode[x.id] });
-      if (!c.ok && !ulang) { await tanya([x], true); continue; }
+      if (!c.ok && !perbaiki) { await tanya([x], c.alasan); continue; }
       r.dibaca[x.id] = x.sidik;
       if (!c.ok) { r.ditahan.push(`${x.game} ${x.id}: ${c.alasan}`); r.update.push({ id: x.id, game: x.game, waktu: x.waktu }); continue; }
       const sampai = sampaiKapan(h.sampai, x.teks, x.waktu);
@@ -102,6 +105,7 @@ async function main() {
   const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate];
   const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
   const nyasar = kodeNyasar(dariUpdate.map((x) => x.p), kita);
+  if ((lama.versi ?? 1) < VERSI_RINGKAS) lama.dibaca = {};
   const calon = pilihCalon(semua, lama.dibaca);
   let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);
@@ -114,7 +118,7 @@ async function main() {
     r = await ringkas(new Anthropic({ maxRetries: 2, timeout: 90_000 }), calon.slice(0, MAKS), { tercatat: lama.update, nama, kode });
     if (r.galat) console.log(`::warning title=Update resmi::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
   }
-  const isi = { v: 1, update: gabungUpdate(lama.update, r.update, { dihapus }), kodeNyasar: nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
+  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus }), kodeNyasar: nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const tayang = r.update.filter((u) => u.judul);
   console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${((r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6).toFixed(4)}`);
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}] ${u.judul.id}`);
