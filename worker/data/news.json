@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-18T08:03:44.358Z",
+  "updatedAt": "2026-12-18T09:03:26.988Z",
   "counts": {
-    "active": 89,
+    "active": 90,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "✨Ai-chan's 10th Anniversary Special Survey✨",
+        "id": "✨Survei Spesial Anniversary ke-10 Ai-chan✨"
+      },
+      "excerpt": {
+        "en": "It's hard to believe we've been by your side for almost ten years, Captain! Before the big day arrives, Ai-chan wants to hear what's on your mind, Captain... Log in and complete th",
+        "id": "Tak terasa, hampir sepuluh tahun sudah kita lalui bersama, Kapten! Sebelum hari spesial ini tiba, Ai-chan ingin tahu apa isi hati Kapten~ Login ke dalam game dan isi survei untuk m"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/53dfe2f276cb819d845f7a195e0c0f3a_3738711484002241907.png",
+      "url": "https://www.hoyolab.com/article/47856773",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-18T08:09:57.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
