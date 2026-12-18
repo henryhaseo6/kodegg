@@ -1,0 +1,130 @@
+// PERTANYAAN KE API ROBLOX yang dipakai bersama: jumlah pemain + metadata game, dan
+// placeId → universeId. Dipisah dari fetch-roblox.mjs 18 Des 2026 supaya pencari game
+// (den-scout, rocodes-scout, panen) memakai jeda & coba-ulang yang sama. Sebelumnya kedua
+// scout punya salinan sendiri TANPA jeda, dan permintaan yang ditolak (429) mereka catat
+// sebagai "0 pemain" — game itu baru dinilai lagi 30 hari kemudian.
+
+const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
+const JEDA = Number(process.env.ROBLOX_JEDA_MS || 5000);
+let terakhir = 0;
+async function giliran() {
+  const sisa = terakhir + JEDA - Date.now();
+  if (sisa > 0) await tidur(sisa);
+  terakhir = Date.now();
+}
+
+/**
+ * Jumlah pemain + metadata game dari API Roblox, 50 universeId per permintaan.
+ *
+ * BATAS LAJU ITU NYATA DAN DIAM. games.roblox.com menolak permintaan ke-12 dst
+ * yang datang beruntun dengan HTTP 429. Versi lama menembak 13 permintaan tanpa
+ * jeda dan menulis `if (!res.ok) continue` — jadi 50 game per batch gagal LENYAP
+ * tanpa satu baris log pun.
+ *
+ * Akibatnya bukan acak, dan itu yang membuatnya berbahaya: urutan permintaan
+ * mengikuti urutan katalog, dan game BARU selalu ditambahkan di EKOR. Jadi yang
+ * jatuh di batch terakhir persis game-game yang paling baru — yang justru paling
+ * sering dilihat orang karena nangkring di "Kode Roblox terbaru". Mereka tak
+ * pernah dapat jumlah pemain maupun rootPlaceId, sehingga halamannya memajang
+ * "0 players" dan kehilangan tombol "Buka di Roblox" SELAMANYA: sekali gagal,
+ * tak ada yang mencoba lagi karena run berikutnya gagal di titik yang sama.
+ *
+ * Terukur 14 Agu 2026 dari data produksi: 80 game tanpa data, sebarannya batch
+ * 11 (50 game, seluruhnya) dan batch 12 (28, seluruhnya) — dua batch terakhir
+ * dari 13. Direproduksi persis dengan menembak 13 permintaan beruntun: 0-10
+ * HTTP 200, 11 & 12 HTTP 429.
+ *
+ * Batch tak bisa diperbesar untuk mengurangi jumlah permintaan: 100 universeId
+ * dijawab HTTP 400 (diuji), jadi 50 memang plafonnya.
+ */
+export async function fetchPlayers(universeIds, { coba: COBA = 4 } = {}) {
+  const out = {};
+  // 5 DETIK, DIUKUR BUKAN DITEBAK. 13 permintaan beruntun tanpa jeda: batch 11
+  // & 12 kena 429. Dengan jeda 5 detik: 13/13 lolos. Batasnya per MENIT (~11
+  // permintaan), bukan lonjakan sesaat — itu sebabnya coba-ulang bermundur
+  // pendek (0,8-3,2 dtk) sempat dicoba dan tetap gagal empat kali berturut.
+  //
+  // Ongkosnya ~60 detik per run untuk 628 game. Job ini jalan tiap jam dan sudah
+  // memakan beberapa menit, jadi itu terbayar oleh 80 game yang selama ini
+  // permanen tanpa data.
+  //
+  // Jedanya dihitung dari permintaan TERAKHIR siapa pun pemanggilnya (giliran()):
+  // panen, den-scout, dan rocodes-scout menanyakan API yang sama beruntun.
+  let batchGagal = 0, uidGagal = 0;
+  // Uid yang batch-nya SUKSES. Absen dari respons batch yang sukses = bukti
+  // gamenya hilang (dihapus/di-private). Absen karena batch GAGAL bukan bukti
+  // apa-apa — dan membedakan keduanya itu wajib, karena kalau tidak, satu batch
+  // 429 akan memvonis 50 game sekaligus "mati".
+  const diperiksa = new Set();
+  for (let i = 0; i < universeIds.length; i += 50) {
+    const potong = universeIds.slice(i, i + 50);
+    const batch = potong.join(",");
+    await giliran(); // jeda antar-batch: menahan 429 sebelum terjadi
+    let sukses = false;
+    for (let coba = 1; coba <= COBA && !sukses; coba++) {
+    try {
+      const res = await fetch(`https://games.roblox.com/v1/games?universeIds=${batch}`);
+      if (!res.ok) {
+        // 429/5xx = layak dicoba lagi. Hormati Retry-After bila ada; kalau tidak,
+        // mundur eksponensial (0,8 → 1,6 → 3,2 detik).
+        if ((res.status === 429 || res.status >= 500) && coba < COBA) {
+          const ra = Number(res.headers.get("retry-after")) || 0;
+          await tidur(ra ? ra * 1000 : 20000 * coba); // 20/40/60 dtk — jendela batasnya per menit
+          continue;
+        }
+        // Menyerah: DICATAT, tidak lagi lenyap diam-diam.
+        batchGagal += 1; uidGagal += potong.length;
+        console.log(`[players] batch ${i / 50} gagal HTTP ${res.status} setelah ${coba} percobaan — ${potong.length} game tak dapat data`);
+        break;
+      }
+      sukses = true;
+      for (const u of potong) diperiksa.add(String(u));
+      // rootPlaceId ikut disimpan: API ini SUDAH dipanggil untuk jumlah pemain,
+      // jadi tautan "buka di Roblox" tak menambah satu pun permintaan. Cakupannya
+      // juga lebih luas daripada placeId Den (478 vs 424 game).
+      // `description` ikut dipungut untuk probe hulu (src/desc-probe.mjs). Sama
+      // seperti rootPlaceId: datanya sudah ada di respons ini, jadi mencatatnya
+      // tak menambah satu pun permintaan.
+      for (const g of (await res.json()).data ?? []) out[g.id] = { playing: g.playing ?? 0, name: g.name || null, rootPlaceId: g.rootPlaceId ?? null, description: g.description || "", l1: g.genre_l1 || null, l2: g.genre_l2 || null, visits: g.visits ?? null, favorit: g.favoritedCount ?? null, dibuat: g.created || null, diperbarui: g.updated || null };
+    } catch (e) {
+      // Jaringan putus: setara 5xx — layak dicoba lagi, dan bila habis
+      // percobaannya tetap DICATAT, bukan didiamkan seperti dulu.
+      if (coba < COBA) { await tidur(20000 * coba); continue; }
+      batchGagal += 1; uidGagal += potong.length;
+      console.log(`[players] batch ${i / 50} gagal (${e.message}) setelah ${coba} percobaan — ${potong.length} game tak dapat data`);
+    }
+    }
+  }
+  if (batchGagal) console.log(`[players] ${batchGagal} batch gagal → ${uidGagal} game tak dapat jumlah pemain/rootPlaceId run ini`);
+  // Dua nilai, bukan satu peta yang diam-diam membawa metadata: `hasil` peta
+  // uid→data, `diperiksa` daftar uid yang batch-nya sukses.
+  return { hasil: out, diperiksa };
+}
+
+/**
+ * placeId → universeId, dengan kepastiannya.
+ * @returns {Promise<{uid:number|null, pasti:boolean, batas:boolean}>}
+ *   pasti = Roblox benar-benar menjawab (uid null = tempatnya memang tak ada);
+ *   batas = ditolak karena terlalu sering (429), pemanggil sebaiknya berhenti dulu.
+ */
+export async function cariUniverse(placeId) {
+  try {
+    const res = await fetch(`https://apis.roblox.com/universes/v1/places/${placeId}/universe`, { signal: AbortSignal.timeout(10000) });
+    if (res.ok) return { uid: Number((await res.json())?.universeId) || null, pasti: true, batas: false };
+    return { uid: null, pasti: res.status === 404, batas: res.status === 429 };
+  } catch {
+    return { uid: null, pasti: false, batas: false };
+  }
+}
+
+/** placeId (dari Roblox Den) → universeId (untuk thumbnail & player count), atau null. */
+export const resolveUniverse = async (placeId) => (await cariUniverse(placeId)).uid;
+
+/**
+ * Jumlah pemain untuk catatan pencari game: angka bila Roblox menjawab, 0 bila gamenya
+ * terbukti tak ada, null bila TIDAK DIKETAHUI (permintaannya gagal). Murni.
+ */
+export function pemainPasti(uid, { hasil, diperiksa }) {
+  if (hasil[uid]) return hasil[uid].playing ?? 0;
+  return diperiksa.has(String(uid)) ? 0 : null;
+}

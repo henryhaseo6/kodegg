@@ -24,9 +24,11 @@ import { preferCasing, kodeInti } from "./src/normalize.mjs";
 import { ROBLOX_GAMES, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen, fetchRobloxDenIndex } from "./src/sources/robloxden.mjs";
+import { fetchPlayers, resolveUniverse } from "./src/pemain-roblox.mjs";
+import { lengkapiUid, kandidatPanen, giliranPanen } from "./src/panen.mjs";
 import { scoutDen } from "./src/den-scout.mjs";
 import { scoutRoCodes } from "./src/rocodes-scout.mjs";
-import { sapuIdentitas, petaUid, petaPlace, sambungUlang, panenSapuan } from "./src/uid-map.mjs";
+import { sapuIdentitas, petaUid, petaPlace, sambungUlang } from "./src/uid-map.mjs";
 import { deteksiMiss, auditBadgeBaru } from "./src/miss-detector.mjs";
 import { vonisMati, vonisHidup } from "./src/uji-vonis.mjs";
 import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi, bawaanSumber } from "./src/seksi-sumber.mjs";
@@ -157,104 +159,6 @@ function catatPuncak(g, playing, riwayatLama = null) {
   g.peakHari = Object.fromEntries(
     Object.entries(per).filter(([h]) => h >= batas).sort((a, b) => b[0].localeCompare(a[0])).slice(0, 7));
   g.peak7 = Math.max(...Object.values(g.peakHari));
-}
-
-/**
- * Jumlah pemain + metadata game dari API Roblox, 50 universeId per permintaan.
- *
- * BATAS LAJU ITU NYATA DAN DIAM. games.roblox.com menolak permintaan ke-12 dst
- * yang datang beruntun dengan HTTP 429. Versi lama menembak 13 permintaan tanpa
- * jeda dan menulis `if (!res.ok) continue` — jadi 50 game per batch gagal LENYAP
- * tanpa satu baris log pun.
- *
- * Akibatnya bukan acak, dan itu yang membuatnya berbahaya: urutan permintaan
- * mengikuti urutan katalog, dan game BARU selalu ditambahkan di EKOR. Jadi yang
- * jatuh di batch terakhir persis game-game yang paling baru — yang justru paling
- * sering dilihat orang karena nangkring di "Kode Roblox terbaru". Mereka tak
- * pernah dapat jumlah pemain maupun rootPlaceId, sehingga halamannya memajang
- * "0 players" dan kehilangan tombol "Buka di Roblox" SELAMANYA: sekali gagal,
- * tak ada yang mencoba lagi karena run berikutnya gagal di titik yang sama.
- *
- * Terukur 14 Agu 2026 dari data produksi: 80 game tanpa data, sebarannya batch
- * 11 (50 game, seluruhnya) dan batch 12 (28, seluruhnya) — dua batch terakhir
- * dari 13. Direproduksi persis dengan menembak 13 permintaan beruntun: 0-10
- * HTTP 200, 11 & 12 HTTP 429.
- *
- * Batch tak bisa diperbesar untuk mengurangi jumlah permintaan: 100 universeId
- * dijawab HTTP 400 (diuji), jadi 50 memang plafonnya.
- */
-async function fetchPlayers(universeIds) {
-  const out = {};
-  // 5 DETIK, DIUKUR BUKAN DITEBAK. 13 permintaan beruntun tanpa jeda: batch 11
-  // & 12 kena 429. Dengan jeda 5 detik: 13/13 lolos. Batasnya per MENIT (~11
-  // permintaan), bukan lonjakan sesaat — itu sebabnya coba-ulang bermundur
-  // pendek (0,8-3,2 dtk) sempat dicoba dan tetap gagal empat kali berturut.
-  //
-  // Ongkosnya ~60 detik per run untuk 628 game. Job ini jalan tiap jam dan sudah
-  // memakan beberapa menit, jadi itu terbayar oleh 80 game yang selama ini
-  // permanen tanpa data.
-  const JEDA = Number(process.env.ROBLOX_JEDA_MS || 5000);
-  const COBA = 4;
-  let batchGagal = 0, uidGagal = 0;
-  // Uid yang batch-nya SUKSES. Absen dari respons batch yang sukses = bukti
-  // gamenya hilang (dihapus/di-private). Absen karena batch GAGAL bukan bukti
-  // apa-apa — dan membedakan keduanya itu wajib, karena kalau tidak, satu batch
-  // 429 akan memvonis 50 game sekaligus "mati".
-  const diperiksa = new Set();
-  for (let i = 0; i < universeIds.length; i += 50) {
-    const potong = universeIds.slice(i, i + 50);
-    const batch = potong.join(",");
-    if (i) await tidur(JEDA); // jeda antar-batch: menahan 429 sebelum terjadi
-    let sukses = false;
-    for (let coba = 1; coba <= COBA && !sukses; coba++) {
-    try {
-      const res = await fetch(`https://games.roblox.com/v1/games?universeIds=${batch}`);
-      if (!res.ok) {
-        // 429/5xx = layak dicoba lagi. Hormati Retry-After bila ada; kalau tidak,
-        // mundur eksponensial (0,8 → 1,6 → 3,2 detik).
-        if ((res.status === 429 || res.status >= 500) && coba < COBA) {
-          const ra = Number(res.headers.get("retry-after")) || 0;
-          await tidur(ra ? ra * 1000 : 20000 * coba); // 20/40/60 dtk — jendela batasnya per menit
-          continue;
-        }
-        // Menyerah: DICATAT, tidak lagi lenyap diam-diam.
-        batchGagal += 1; uidGagal += potong.length;
-        console.log(`[players] batch ${i / 50} gagal HTTP ${res.status} setelah ${coba} percobaan — ${potong.length} game tak dapat data`);
-        break;
-      }
-      sukses = true;
-      for (const u of potong) diperiksa.add(String(u));
-      // rootPlaceId ikut disimpan: API ini SUDAH dipanggil untuk jumlah pemain,
-      // jadi tautan "buka di Roblox" tak menambah satu pun permintaan. Cakupannya
-      // juga lebih luas daripada placeId Den (478 vs 424 game).
-      // `description` ikut dipungut untuk probe hulu (src/desc-probe.mjs). Sama
-      // seperti rootPlaceId: datanya sudah ada di respons ini, jadi mencatatnya
-      // tak menambah satu pun permintaan.
-      for (const g of (await res.json()).data ?? []) out[g.id] = { playing: g.playing ?? 0, name: g.name || null, rootPlaceId: g.rootPlaceId ?? null, description: g.description || "", l1: g.genre_l1 || null, l2: g.genre_l2 || null, visits: g.visits ?? null, favorit: g.favoritedCount ?? null, dibuat: g.created || null, diperbarui: g.updated || null };
-    } catch (e) {
-      // Jaringan putus: setara 5xx — layak dicoba lagi, dan bila habis
-      // percobaannya tetap DICATAT, bukan didiamkan seperti dulu.
-      if (coba < COBA) { await tidur(20000 * coba); continue; }
-      batchGagal += 1; uidGagal += potong.length;
-      console.log(`[players] batch ${i / 50} gagal (${e.message}) setelah ${coba} percobaan — ${potong.length} game tak dapat data`);
-    }
-    }
-  }
-  if (batchGagal) console.log(`[players] ${batchGagal} batch gagal → ${uidGagal} game tak dapat jumlah pemain/rootPlaceId run ini`);
-  // Dua nilai, bukan satu peta yang diam-diam membawa metadata: `hasil` peta
-  // uid→data, `diperiksa` daftar uid yang batch-nya sukses.
-  return { hasil: out, diperiksa };
-}
-
-// placeId (dari Roblox Den) → universeId (untuk thumbnail & player count).
-async function resolveUniverse(placeId) {
-  try {
-    const res = await fetch(`https://apis.roblox.com/universes/v1/places/${placeId}/universe`, { signal: AbortSignal.timeout(10000) });
-    if (!res.ok) return null;
-    return (await res.json()).universeId ?? null;
-  } catch {
-    return null;
-  }
 }
 
 const isGeneric = (r) => !r || /^(free\s+)?(in-?game\s+)?(rewards?|gifts?|goodies|codes?)$/i.test(r.trim());
@@ -692,28 +596,41 @@ async function main() {
   // RoCodes tersapu: 18 game ≥2.000 pemain terlewat, termasuk IT GIRL (11.042
   // pemain) dan Toilet Tower Defense (6.117).
   //
-  // Jumlah pemainnya tak ada di halaman sumber, tapi menanyakannya murah: 50
-  // universeId per permintaan Roblox — 421 kandidat cuma 9 permintaan.
+  // Sejak 18 Des 2026 calonnya BERGILIRAN dan mencakup Roblox Den; dulu selalu 60
+  // calon yang sama, hanya RoCodes. Aturan & angkanya di src/panen.mjs.
   if (process.env.PANEN_OFF !== "1") {
     try {
       const uidAda = new Set([...set.values()].map((e) => Number(e.universeId)).filter(Boolean));
-      const kandidat = panenSapuan(uidRo, uidAda).slice(0, Number(process.env.PANEN_MAX || 60));
+      const slugDen = new Set([...set.values()].map((e) => e.denSlug).filter(Boolean));
+      const l = await lengkapiUid({ memoDen: uidDen, memoRo: uidRo, pemain: memo, lewati: slugDen, jatah: Number(process.env.PANEN_UID_PER_RUN || 80) });
+      uidDen = l.memoBaru;
+      if (l.ditanya || l.gratis) await writeFile(UIDDEN, JSON.stringify(uidDen, null, 1));
+      console.log(`[panen] universeId Den: +${l.dapat} ditanyakan${l.gratis ? `, +${l.gratis} dari RoCodes` : ""}${l.batas ? " (kena batas laju, lanjut run depan)" : ""} · sisa ${l.sisa}`);
+
+      const semua = kandidatPanen(uidRo, uidDen, uidAda);
+      const kandidat = giliranPanen(semua, Number(process.env.PANEN_MAX || 400));
       if (kandidat.length) {
-        const { hasil: pemain } = await fetchPlayers(kandidat.map((k) => k.uid));
+        const { hasil: pemain, diperiksa } = await fetchPlayers(kandidat.map((k) => k.uid), { coba: 2 });
         const AMBANG = Number(process.env.PANEN_MIN_PLAYERS || 2000);
         const lolos = kandidat
           .map((k) => ({ ...k, players: pemain[k.uid]?.playing ?? 0, name: pemain[k.uid]?.name || k.nama || k.slug }))
           .filter((k) => k.players >= AMBANG)
           .sort((a, b) => b.players - a.players);
+        let masuk = 0;
         for (const g of lolos) {
-          if (set.has(g.slug)) continue;
-          // denSlug diisi slug yang sama: kalau kebetulan ada di Den, dua primer
-          // langsung aktif; kalau tidak, tarikannya gagal mulus dan penyambung
-          // identitas yang akan mencarikan alamat Den-nya.
-          set.set(g.slug, { rocodesSlug: g.slug, denSlug: g.slug, name: g.name, genres: [], universeId: g.uid, players: g.players, needsVerify: false });
+          const id = [g.slug, g.denSlug, g.rocodesSlug].find((x) => x && !set.has(x));
+          if (g.bentrok || !id) {
+            console.log(`  ! ${g.name} (${g.players} pemain, ${g.slug}) dilewati: ${g.bentrok ? "slug yang sama di sumber lain menunjuk game lain" : "slug-nya sudah dipakai game lain di katalog"}`);
+            continue;
+          }
+          // Slug sumber yang belum diketahui diisi slug yang sama: kalau kebetulan ada, dua
+          // primer langsung aktif; kalau tidak, tarikannya gagal mulus dan penyambung
+          // identitas yang akan mencarikan alamatnya.
+          set.set(id, { rocodesSlug: g.rocodesSlug ?? g.slug, denSlug: g.denSlug ?? g.slug, name: g.name, genres: [], universeId: g.uid, players: g.players, needsVerify: false });
+          masuk++;
+          console.log(`  + ${g.name} (${g.players} pemain, ${g.kode} kode, ${id})`);
         }
-        console.log(`[panen] ${kandidat.length} kandidat dari sapuan → ${lolos.length} lolos ambang ${AMBANG} pemain`);
-        for (const g of lolos.slice(0, 8)) console.log(`  + ${g.name} (${g.players} pemain, ${g.kode} kode, ${g.slug})`);
+        console.log(`[panen] ${kandidat.length} dari ${semua.length} calon giliran ini (${diperiksa.size} terjawab) → ${masuk} game baru ≥${AMBANG} pemain`);
       }
     } catch (e) { console.log(`[panen] dilewati: ${e.message}`); }
   }
