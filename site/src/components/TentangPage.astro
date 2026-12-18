@@ -1,43 +1,158 @@
 ---
+// Halaman Tentang (ditulis ulang 18 Des 2026; tanpa nama orang, permintaan pemilik situs): bagaimana kode dikumpulkan
+// dan diperiksa, arti badge, dan cara melapor. SEMUA pernyataan di sini harus cocok dengan cara
+// kerja bot yang sebenarnya — kalau aturannya berubah, teks ini ikut diubah. Kita TIDAK mengetes
+// tiap kode di dalam game; jangan pernah menulis seolah-olah begitu.
 import Header from "./Header.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import Footer from "./Footer.astro";
 import { route, langPaths } from "../lib/routes.mjs";
+import { t } from "../lib/i18n.mjs";
 
 const { lang } = Astro.props;
 const id = lang === "id";
+const tr = t(lang);
+const EMAIL = "support@kodegg.com";
 
-const sections = id
+const langkah = id
   ? [
-      { h: "Apa itu KodeGG?", p: "KodeGG adalah portal informasi game online dan live-service — kode redeem, event & banner, dan berita — untuk game mobile (Android/iOS) maupun Roblox. Fokus kami hanya game yang punya siklus konten berkelanjutan: event berkala, banner gacha, patch, dan kode redeem." },
-      { h: "Dari mana datanya?", p: "Kode dan data ditarik otomatis dari sumber tepercaya lalu diperbarui berkala. Kami memakai lebih dari satu sumber untuk tiap data bila memungkinkan, dan saling cek-silang agar informasi yang tampil selengkap dan seakurat mungkin. Kode kedaluwarsa tidak dihapus — diarsipkan jadi database." },
-      // Ditulis sebagai pernyataan POSITIF, tanpa menyebut kata-kata pemicu:
-      // menyebutkannya (walau untuk menolak) memancing filter otomatis dan
-      // menempelkan asosiasi yang justru ingin kami jauhi.
-      { h: "Konten bersih", p: "KodeGG hanya memuat informasi game: kode redeem, event, dan berita. Tidak ada promosi transaksi uang asli maupun tautan afiliasi di luar itu. Info gacha kami sajikan sebagai informasi, bukan ajakan belanja berlebihan." },
-      { h: "Atribusi", p: "KodeGG bukan situs resmi dan tidak berafiliasi dengan penerbit game mana pun. Seluruh nama game, item, dan aset adalah milik pemiliknya masing-masing. Berita & event bersumber dari HoYoLAB (resmi HoYoverse); data game dari App Store; kode game mobile dari hoyo-codes, ennead.cc, crimsonwitch, tot.wiki, wiki komunitas, channel YouTube resmi developer, dan situs editorial (Pocket Gamer, Pocket Tactics, game.guide, memuplay, Beebom, dll.); kode Roblox dari RoCodes.gg dan Roblox Den, dicek silang dengan situs editorial dan deskripsi resmi game." },
+      { h: "Dikumpulkan", p: "Bot KodeGG jalan tiap jam. Ia membaca sumber langsung dari developer (deskripsi game di Roblox, pengumuman Discord resmi, channel YouTube resmi) dan situs pencatat kode. Pengumuman Discord dibaca lebih sering, sekitar tiap 10 menit." },
+      { h: "Dibandingkan", p: "Kode yang sama dari beberapa sumber digabung jadi satu kartu, lengkap dengan nama sumbernya. Kalau sumbernya tidak sepakat, kodenya diberi tanda, bukan dipilih asal." },
+      { h: "Ditahan kalau ragu", p: "Sebagian pengumuman berbentuk kalimat bebas atau gambar, jadi pembacaannya dibantu AI dan pembaca teks otomatis. Kalau bot tidak yakin sebuah teks memang kode, kodenya tidak langsung tampil, tapi kami periksa dulu secara manual." },
+      { h: "Diarsipkan", p: "Kode yang sudah mati dipindah ke arsip, tidak dihapus. Jadi kamu bisa mengecek apakah sebuah kode pernah ada dan memang sudah berakhir." },
     ]
   : [
-      { h: "What is KodeGG?", p: "KodeGG is an information portal for online and live-service games — redeem codes, events & banners, and news — for mobile games (Android/iOS) and Roblox. We focus only on games with an ongoing content cycle: recurring events, gacha banners, patches, and redeem codes." },
-      { h: "Where does the data come from?", p: "Codes and data are pulled automatically from trusted sources and refreshed regularly. Where possible we use more than one source per data point and cross-check them, so what you see is as complete and accurate as possible. Expired codes aren't deleted — they're archived into a database." },
-      { h: "Clean content", p: "KodeGG carries game information only: redeem codes, events, and news. There are no real-money promotions or affiliate links beyond that. We present gacha info as information, not as encouragement to overspend." },
-      { h: "Attribution", p: "KodeGG is unofficial and not affiliated with any game publisher. All game names, items, and assets belong to their respective owners. News & events are sourced from HoYoLAB (official HoYoverse); game data from the App Store; mobile codes from hoyo-codes, ennead.cc, crimsonwitch, tot.wiki, community wikis, official developer YouTube channels, and editorial sites (Pocket Gamer, Pocket Tactics, game.guide, memuplay, Beebom, etc.); Roblox codes from RoCodes.gg and Roblox Den, cross-checked against editorial sites and the official game descriptions." },
+      { h: "Collected", p: "The KodeGG bot runs every hour. It reads sources straight from the developers (Roblox game descriptions, official Discord announcements, official YouTube channels) as well as code-tracking sites. Discord announcements are read more often, about every 10 minutes." },
+      { h: "Compared", p: "The same code from several sources becomes one card that names those sources. When sources disagree, the code gets a warning label instead of a guess." },
+      { h: "Held when in doubt", p: "Some announcements are free-form sentences or images, so AI and automatic text recognition help read them. If the bot isn't sure a piece of text really is a code, it isn't shown right away; we check it by hand first." },
+      { h: "Archived", p: "Expired codes move to an archive instead of being deleted, so you can check whether a code ever existed and has really ended." },
     ];
+
+const badge = [
+  { b: "VERIFIED", p: id ? "Dicatat sumber kode, dan juga dikonfirmasi situs editorial atau ditulis developer." : "Listed by a code source, and also confirmed by an editorial site or published by the developer." },
+  { b: id ? "DESKRIPSI RESMI" : "OFFICIAL DESC.", p: id ? "Ditulis developer di deskripsi gamenya di Roblox." : "Written by the developer in the game's Roblox description." },
+  { b: id ? "DISCORD RESMI" : "OFFICIAL DISCORD", p: id ? "Diumumkan developer di server Discord resminya." : "Announced by the developer on their official Discord server." },
+  { b: tr("card.active"), p: id ? "Masih dicatat aktif oleh sumbernya, belum ada konfirmasi tambahan." : "Still listed as active by its source, with no extra confirmation yet." },
+  { b: id ? "1 SUMBER" : "1 SOURCE", p: id ? "Baru dicatat satu sumber." : "Only one source lists it so far." },
+  { b: tr("card.check"), p: id ? "Ada alasan untuk ragu, misalnya sumbernya berbeda pendapat. Coba dulu sebelum berharap." : "There is a reason for doubt, such as sources disagreeing. Try it before counting on it." },
+];
 ---
 
 <Header lang={lang} active={null} paths={langPaths("about")} />
 <Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Tentang" : "About" }]} />
-<main id="main" class="kg-doc">
-  <h1>
-    {id ? "Tentang KodeGG" : "About KodeGG"}
-  </h1>
-  {
-    sections.map((s) => (
-      <section>
-        <h2>{s.h}</h2>
-        <p>{s.p}</p>
-      </section>
-    ))
-  }
+<main id="main" class="kg-doc tt">
+  <h1>{id ? "Tentang KodeGG" : "About KodeGG"}</h1>
+  <p class="tt-lead">
+    {id
+      ? "KodeGG mengumpulkan kode redeem, event, banner, dan berita untuk game online di HP dan Roblox, lalu menunjukkan dari mana tiap kode berasal."
+      : "KodeGG collects redeem codes, events, banners, and news for online mobile games and Roblox, and shows where each code comes from."}
+  </p>
+
+  <section>
+    <h2>{id ? "Siapa yang mengelola" : "Who runs it"}</h2>
+    <p>
+      {id
+        ? "KodeGG adalah proyek independen. Situs ini bukan milik penerbit game dan tidak mewakili developer mana pun."
+        : "KodeGG is an independent project. It is not owned by a game publisher and does not speak for any developer."}
+    </p>
+    <p>
+      {id
+        ? "Pengumpulan datanya dikerjakan bot buatan kami sendiri. Aturannya kami yang tentukan, kode yang meragukan kami periksa manual, dan kesalahan yang dilaporkan pengunjung kami perbaiki."
+        : "A bot we built ourselves does the collecting. We set its rules, check doubtful codes by hand, and fix mistakes that visitors report."}
+    </p>
+  </section>
+
+  <section>
+    <h2>{id ? "Bagaimana sebuah kode sampai ke sini" : "How a code gets here"}</h2>
+    <ol class="tt-langkah">
+      {langkah.map((l) => (
+        <li>
+          <h3>{l.h}</h3>
+          <p>{l.p}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section>
+    <h2>{id ? "Yang tidak kami lakukan" : "What we don't do"}</h2>
+    <p>
+      {id
+        ? "Kami tidak mencoba setiap kode di dalam game. Status di situs ini berasal dari sumber dan dari suara pemain, jadi sebuah kode bisa saja sudah mati beberapa saat sebelum tandanya berubah. Sebagian kode juga hanya berlaku di server tertentu, untuk akun baru, atau sampai kuotanya habis."
+        : "We don't try every code in-game. Statuses on this site come from sources and from player votes, so a code may have died shortly before its label changes. Some codes also work only on certain servers, for new accounts, or until a limit is reached."}
+    </p>
+    <p>
+      {id
+        ? "Kami juga tidak menjual kode, akun, atau item, dan tidak pernah meminta password game kamu. Kode ditukar di dalam game atau di situs resmi penerbitnya."
+        : "We also don't sell codes, accounts, or items, and we never ask for your game password. Codes are redeemed in the game itself or on the publisher's official site."}
+    </p>
+  </section>
+
+  <section>
+    <h2>{id ? "Arti tanda di kartu kode" : "What the labels mean"}</h2>
+    <dl class="tt-badge">
+      {badge.map((x) => (
+        <div>
+          <dt>{x.b}</dt>
+          <dd>{x.p}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section>
+    <h2>{id ? "Menemukan yang salah?" : "Found a mistake?"}</h2>
+    <p>
+      {id
+        ? "Di halaman tiap game, tekan ✓ atau ✕ untuk memberi tahu pemain lain apakah kodenya jalan. Di bawah daftar kode juga ada kolom untuk melaporkan kode yang belum kami punya. Laporan baru tampil setelah dikirim dari beberapa perangkat dan jaringan berbeda, dan selalu diberi tanda belum terverifikasi."
+        : "On each game page, tap ✓ or ✕ to tell other players whether a code works. Below the code list there is also a field for reporting a code we don't have yet. A report only appears after it has come from several different devices and networks, and it is always marked as unverified."}
+    </p>
+    <p>
+      {id ? "Untuk hal lain, termasuk koreksi dan permintaan dari pemilik game, tulis ke " : "For anything else, including corrections and requests from game owners, write to "}
+      <a href={`mailto:${EMAIL}`}>{EMAIL}</a>{id ? " atau lihat " : " or see the "}<a href={route("contact", lang)}>{id ? "halaman kontak" : "contact page"}</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>{id ? "Game yang dibahas" : "Games we cover"}</h2>
+    <p>
+      {id
+        ? "Hanya game online yang isinya terus berjalan: ada event, banner, patch, atau kode redeem. Info gacha kami sajikan sebagai informasi, bukan ajakan belanja."
+        : "Only online games that keep running: ones with events, banners, patches, or redeem codes. Gacha details are presented as information, not as encouragement to spend."}
+    </p>
+  </section>
+
+  <section>
+    <h2>{id ? "Sumber dan hak cipta" : "Sources and copyright"}</h2>
+    <p>
+      {id
+        ? "Seluruh nama game, item, dan aset adalah milik pemiliknya masing-masing. Berita dan event berasal dari HoYoLAB (resmi HoYoverse); data game dari App Store dan Roblox."
+        : "All game names, items, and assets belong to their respective owners. News and events come from HoYoLAB (official HoYoverse); game data comes from the App Store and Roblox."}
+    </p>
+    <p>
+      {id
+        ? "Kode game mobile berasal dari Discord dan YouTube resmi developer, hoyo-codes, ennead.cc, crimsonwitch, tot.wiki, wiki komunitas, dan situs editorial seperti Pocket Gamer, Pocket Tactics, game.guide, memuplay, dan Beebom. Kode Roblox berasal dari deskripsi game, Discord resmi developer, RoCodes.gg, dan Roblox Den, lalu dicek silang dengan situs editorial."
+        : "Mobile codes come from developers' official Discord servers and YouTube channels, hoyo-codes, ennead.cc, crimsonwitch, tot.wiki, community wikis, and editorial sites such as Pocket Gamer, Pocket Tactics, game.guide, memuplay, and Beebom. Roblox codes come from game descriptions, developers' official Discord servers, RoCodes.gg, and Roblox Den, then are cross-checked against editorial sites."}
+    </p>
+  </section>
 </main>
 <Footer lang={lang} updatedAt={null} />
+
+<style>
+  .tt-lead { font-size: 17px; color: var(--txt); margin-bottom: 22px; }
+  .tt a { color: var(--acc); }
+  .tt-langkah { list-style: none; counter-reset: l; margin: 0 0 8px; padding: 5px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 28px; }
+  .tt-langkah li { counter-increment: l; }
+  .tt-langkah h3 { font-family: "Space Grotesk", sans-serif; font-size: 16px; font-weight: 700; color: #fff; margin: 0 0 4px; }
+  .tt-langkah h3::before { content: counter(l) ". "; color: var(--muted); }
+  .tt-langkah p { margin: 0; }
+  .tt-badge { margin: 4px 0 10px; }
+  .tt-badge div { display: grid; grid-template-columns: 170px 1fr; gap: 4px 16px; padding: 9px 0; }
+  .tt-badge div + div { border-top: 1px solid var(--line); }
+  .tt-badge dt { font-family: var(--mono); font-size: 12px; font-weight: 700; line-height: 1.9; color: var(--txt); }
+  .tt-badge dd { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.6; color: #b7c1cd; }
+  @media (max-width: 640px) {
+    .tt-langkah { grid-template-columns: 1fr; }
+    .tt-badge div { grid-template-columns: 1fr; }
+  }
+</style>
