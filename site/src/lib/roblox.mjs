@@ -12,7 +12,7 @@ import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
 import { petaVote, matiOlehVote } from "../../../worker/src/vote-kuota.mjs";
-import { kodeDiscord, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
+import { kodeDiscord, pengumumanPertama, batasSemuaMati, matiBersama, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { hadiahTanpaCatatan } from "../../../worker/src/hadiah-den.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
@@ -166,9 +166,36 @@ const matiResmi = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => {
   } catch {
     /* belum ada feed → hanya pengumuman manual */
   }
-  const { mati } = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
-  return new Set(mati.filter((k) => !k.komunitas).map((k) => `${k.game}:${String(k.code).toLowerCase()}`));
+  const { mati, aktif, lama } = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
+  const kunci = (k) => `${k.game}:${String(k.code).toLowerCase()}`;
+  const kode = new Set(mati.filter((k) => !k.komunitas).map(kunci));
+  // Developer mematikan SEMUA kode gamenya (Anime Crusaders X, 7 Okt 2026): kode sumber yang
+  // lebih tua ikut mati, kecuali yang diumumkan lagi sesudahnya.
+  const batas = batasSemuaMati({ platform: "roblox" });
+  const hidup = new Set([...aktif, ...lama].flatMap(([g, d]) => (batas.has(g) ? d.map(kunci) : [])));
+  const bersama = (c) => matiBersama(c, batas) && !hidup.has(kunci(c));
+  return { mati: (c) => kode.has(kunci(c)) || bersama(c), bersama, batas, pertama: pengumumanPertama(feed, { platform: "roblox" }) };
 });
+// Kode sumber yang mati bersama semua kode gamenya, sebagai entri arsip (sumber & hadiahnya tetap).
+const arsipBersama = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA], async () => {
+  const { bersama, batas } = await matiResmi();
+  const per = Object.create(null);
+  if (!batas.size) return per;
+  for (const c of (await readJson(CACHE).catch(() => ({}))).active ?? []) {
+    if (!bersama(c)) continue;
+    const { check: _c, srcCheck: _s, checkAt: _a, tuaRagu: _t, ...isi } = c;
+    (per[c.game] ??= []).push({ ...isi, status: "expired", expiredBy: "sumber", expiredAt: new Date(batas.get(c.game)).toISOString() });
+  }
+  return per;
+});
+/** Tanggal & hadiah dari pengumuman resmi pertama, untuk entri yang sumbernya kosong atau telat
+ * mencatat. Beda lebih dari 30 hari = kemungkinan kode lama yang namanya dipakai lagi: dibiarkan. */
+const lengkapiResmi = (c, pertama) => {
+  const r = pertama.get(`${c.game}:${String(c.code).toLowerCase()}`);
+  if (!r) return c;
+  const telat = c.date ? Date.parse(c.date) - Date.parse(r.date) : 1;
+  return { ...c, ...(telat > 0 && telat <= 30 * 864e5 ? { date: r.date } : {}), ...(c.reward || !r.reward ? {} : { reward: r.reward }) };
+};
 const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA], async () => {
   let raw;
   try {
@@ -176,8 +203,8 @@ const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA], async () => {
   } catch {
     return { updatedAt: null, active: [], archive: [], games: {} };
   }
-  const mati = await matiResmi();
-  const active = (raw.active ?? []).filter((c) => !mati.has(`${c.game}:${String(c.code).toLowerCase()}`));
+  const { mati } = await matiResmi();
+  const active = (raw.active ?? []).filter((c) => !mati(c));
   if (active.length === (raw.active ?? []).length) return raw;
   const keluar = (raw.active ?? []).length - active.length;
   return { ...raw, active, ...(raw.counts ? { counts: { ...raw.counts, active: Math.max(0, (raw.counts.active ?? active.length + keluar) - keluar) } } : {}) };
@@ -798,7 +825,8 @@ export async function loadRobloxGame(slug) {
   if (!entry) return null;
   const [id, g] = entry;
   const resmiSet = await kodeResmiTerkonfirmasi();
-  const active = (raw.active ?? []).filter((c) => c.game === id).map((c) => shape(c, games, resmiSet)).sort(bySort);
+  const { pertama } = await matiResmi();
+  const active = (raw.active ?? []).filter((c) => c.game === id).map((c) => shape(lengkapiResmi(c, pertama), games, resmiSet)).sort(bySort);
   // KELOMPOK RESMI (paling atas di halaman): kode yang sekarang tertulis di
   // deskripsi resmi. Yang juga dicatat sumber lain memakai kartu kode aktifnya
   // (badge AKTIF/VERIFIED/CEK DULU, hadiah & sumber tetap) tapi dengan EJAAN
@@ -819,11 +847,11 @@ export async function loadRobloxGame(slug) {
   for (const c of diResmi) sudahAda.add(c);
   // …dan kode yang dihapus pengembang dari deskripsinya (18 Des 2026: dulu lenyap begitu
   // saja — Dream Car Collection COOKIES, SECRETGLOW, SLEIGHBELLS).
-  const arsipDc = [...((await arsipDiscordPerGame())[id] ?? []), ...((await olahDeskripsi()).hapus[id] ?? [])].filter((c) => {
+  const arsipDc = [...((await arsipBersama())[id] ?? []), ...((await arsipDiscordPerGame())[id] ?? []), ...((await olahDeskripsi()).hapus[id] ?? [])].filter((c) => {
     const k = String(c.code).toLowerCase();
     return !sudahAda.has(k) && sudahAda.add(k);
   });
-  const archive = [...arsipSumber, ...arsipDc].map((c) => shape(c, games)).sort(bySort);
+  const archive = [...arsipSumber, ...arsipDc].map((c) => shape(lengkapiResmi(c, pertama), games)).sort(bySort);
   return {
     id,
     slug,

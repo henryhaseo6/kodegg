@@ -162,6 +162,35 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
   return { aktif, lama, mati, habis };
 }
 
+/**
+ * Kapan tiap kode PERTAMA diumumkan developer: Map("game:kode huruf kecil" → { date, reward }).
+ * Mengisi tanggal/hadiah kode yang sumbernya tak mencatatnya. Server komunitas tak ikut.
+ */
+export function pengumumanPertama(feed, { platform, manual = pesanManual() } = {}) {
+  const out = new Map();
+  const pesan = [...(feed?.pesan ?? []), ...manual].filter((p) => p.platform === platform && p.game && p.jenis !== "follow" && !p.komunitas && Date.parse(p.waktu ?? ""));
+  for (const p of pesan.sort((a, b) => Date.parse(a.waktu) - Date.parse(b.waktu))) {
+    for (const k of p.kode ?? []) {
+      const key = `${k.game ?? p.game}:${String(k.code).toLowerCase()}`, lama = out.get(key);
+      if (!lama) out.set(key, { date: new Date(p.waktu).toISOString(), reward: k.reward ?? null });
+      else lama.reward ??= k.reward ?? null;
+    }
+  }
+  return out;
+}
+
+/**
+ * Game yang SEMUA kodenya dimatikan developer pada satu waktu (`matikanSumber`, hanya pengumuman
+ * manual yang dibaca manusia): Map(game → ms terakhir). Kode sumber yang lebih tua ikut mati.
+ */
+export function batasSemuaMati({ platform, manual = pesanManual() } = {}) {
+  const out = new Map();
+  for (const p of manual) if (p.matikanSumber && p.platform === platform) out.set(p.game, Math.max(out.get(p.game) ?? 0, Date.parse(p.waktu) || 0));
+  return out;
+}
+/** Umur kode sumber: tanggal rilis, atau kapan pertama kali terlihat bila tak bertanggal. */
+export const matiBersama = (c, batas) => batas.has(c.game) && (Date.parse(c.date ?? c.denSejak ?? c.firstSeenAt ?? "") || Infinity) < batas.get(c.game);
+
 export async function bacaFeed(path) {
   try {
     return JSON.parse(await readFile(path, "utf8"));
