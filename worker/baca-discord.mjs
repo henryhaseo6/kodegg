@@ -135,6 +135,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   for (const x of resmi.kepanjangan ?? []) ragu.push({ code: x, alasan: `bentuknya kode tapi ${x.length} huruf — lebih dari batas ${KODE_MAKS}; cek manual` });
   // Kata berbentuk kode di kalimat soal kode yang tak terbaca aturan mana pun.
   for (const x of resmi.mungkin ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "berbentuk kode di kalimat soal kode, tapi polanya belum dikenal pembaca" });
+  for (const x of resmi.mirip ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "tersusun seperti kode + hadiah, tapi pengumumannya tak menyebut kata kode" });
   if (asal?.mode) {
     kode = kode.flatMap((k) => {
       const g = gameKodeTeks(teks, k.code, { mode: asal.mode, kanalGame, bawaan: asal.game });

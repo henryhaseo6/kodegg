@@ -155,3 +155,18 @@ test("kode Discord: 'X has expired' mematikan kode yang pernah diumumkan; pengum
   const b = kodeDiscord({ pesan: [p("1", "2026-12-07T00:00:00Z", { kode: [k("SAMA2026")] }), p("2", "2026-12-07T00:01:00Z", { kode: [k("SAMA2026")], bahasa: "th" })] }, { platform: "mobile", now, manual: [] });
   assert.deepEqual(b.aktif.get("ww").map((x) => x.url), ["u1"]);
 });
+
+test("ragu → ditahan + email: tata letak kode + hadiah tanpa kata 'code'", () => {
+  const catat = (content) => catatPesan({ id: "1", channel_id: "1", timestamp: W, content, author: { username: "Game #news" } }, new Map());
+  for (const [t, k] of [
+    ["🎁 PAIMONNAORAK\nPrimogem ×60 และ Adventurer's Experience ×5", "PAIMONNAORAK"],
+    ["sorry for the delay\n\n`srry4delay` - 10 Race Rerolls", "srry4delay"],
+    ["Petit rappel : LUNEDARGENT (200 diamants) et bonne soirée", "LUNEDARGENT"],
+  ]) {
+    const p = catat(t);
+    assert.deepEqual(p.kode, [], t);
+    assert.deepEqual(p.ragu.map((r) => r.code), [k], t);
+    assert.equal(perluCek([p], Date.parse(W)).length, 1, t);
+  }
+  for (const t of ["🔥 MODERNIA\nATK buffs for everyone", "🏆 Winners\n🎁 DRAGONSLAYER\n500 Gems", "`Fireball` - 10s cooldown", "⚔️ CHRISTMAS UPDATE\n3 new maps"]) assert.equal(catat(t).ragu, undefined, t);
+});
