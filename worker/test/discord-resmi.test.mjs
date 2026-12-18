@@ -178,5 +178,7 @@ test("pengumuman pertama: tanggal paling awal, hadiah dari pengumuman mana pun, 
     p("1", "acx", "2026-12-08T00:00:00Z", [{ code: "ABC1", reward: null }]),
     p("3", "acx", "2026-12-01T00:00:00Z", [{ code: "ABC1", reward: null }], { komunitas: true }),
   ] };
-  assert.deepEqual(pengumumanPertama(feed, { platform: "roblox", manual: [] }).get("acx:abc1"), { date: "2026-12-08T00:00:00.000Z", reward: "50 gems" });
+  assert.deepEqual(pengumumanPertama(feed, { platform: "roblox", manual: [] }).get("acx:abc1"), { date: "2026-12-08T00:00:00.000Z", reward: "50 gems", endsAt: null });
+  const dua = { pesan: [p("1", "acx", "2026-12-08T00:00:00Z", [{ code: "X1", endsAt: "2026-12-10T00:00:00Z" }]), p("2", "acx", "2026-12-09T00:00:00Z", [{ code: "X1", endsAt: "2026-12-15T00:00:00Z" }])] };
+  assert.equal(pengumumanPertama(dua, { platform: "roblox", manual: [] }).get("acx:x1").endsAt, "2026-12-15T00:00:00Z", "diperpanjang → yang paling akhir");
 });

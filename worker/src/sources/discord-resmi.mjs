@@ -163,8 +163,9 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
 }
 
 /**
- * Kapan tiap kode PERTAMA diumumkan developer: Map("game:kode huruf kecil" → { date, reward }).
- * Mengisi tanggal/hadiah kode yang sumbernya tak mencatatnya. Server komunitas tak ikut.
+ * Kapan tiap kode PERTAMA diumumkan developer: Map("game:kode huruf kecil" → { date, reward, endsAt }).
+ * Mengisi tanggal/hadiah kode yang sumbernya tak mencatatnya; `endsAt` = masa berlaku resmi paling
+ * akhir di antara pengumumannya. Server komunitas tak ikut.
  */
 export function pengumumanPertama(feed, { platform, manual = pesanManual() } = {}) {
   const out = new Map();
@@ -172,8 +173,11 @@ export function pengumumanPertama(feed, { platform, manual = pesanManual() } = {
   for (const p of pesan.sort((a, b) => Date.parse(a.waktu) - Date.parse(b.waktu))) {
     for (const k of p.kode ?? []) {
       const key = `${k.game ?? p.game}:${String(k.code).toLowerCase()}`, lama = out.get(key);
-      if (!lama) out.set(key, { date: new Date(p.waktu).toISOString(), reward: k.reward ?? null });
-      else lama.reward ??= k.reward ?? null;
+      if (!lama) out.set(key, { date: new Date(p.waktu).toISOString(), reward: k.reward ?? null, endsAt: k.endsAt ?? null });
+      else {
+        lama.reward ??= k.reward ?? null;
+        if ((Date.parse(k.endsAt ?? "") || 0) > (Date.parse(lama.endsAt ?? "") || 0)) lama.endsAt = k.endsAt;
+      }
     }
   }
   return out;

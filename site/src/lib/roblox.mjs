@@ -194,7 +194,9 @@ const lengkapiResmi = (c, pertama) => {
   const r = pertama.get(`${c.game}:${String(c.code).toLowerCase()}`);
   if (!r) return c;
   const telat = c.date ? Date.parse(c.date) - Date.parse(r.date) : 1;
-  return { ...c, ...(telat > 0 && telat <= 30 * 864e5 ? { date: r.date } : {}), ...(c.reward || !r.reward ? {} : { reward: r.reward }) };
+  // Arsip: masa berlaku resmi yang lebih awal menang atas tanggal sumber mengarsipkannya.
+  const akhir = Date.parse(r.endsAt ?? ""), dicatat = Date.parse(c.expiredAt ?? "");
+  return { ...c, ...(c.status === "expired" && dicatat - akhir > 0 && dicatat - akhir <= 30 * 864e5 ? { expiredAt: r.endsAt } : {}), ...(telat > 0 && telat <= 30 * 864e5 ? { date: r.date } : {}), ...(c.reward || !r.reward ? {} : { reward: r.reward }) };
 };
 const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA], async () => {
   let raw;

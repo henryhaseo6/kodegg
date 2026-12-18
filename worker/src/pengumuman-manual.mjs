@@ -321,31 +321,34 @@ export const PENGUMUMAN_MANUAL = [
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
   // Kode boost singkat; tiap pengumuman ditutup "All codes expire <t:…:R>" — yang
   // tampil "… ago" = sudah mati (tanggal pastinya tak terbaca dari screenshot).
+  // `berlaku` enam pengumuman 18 Nov–7 Des dihitung dari dua salinan ("5 days ago" 17 Des &
+  // "6 days ago" 18 Des): hanya satu jumlah hari bulat sejak terbit yang cocok dengan keduanya
+  // (7 hari; 25 Nov 14 hari, 7 Des 3 hari). Yang "a month ago" tetap tanpa tanggal.
   // Pengumuman 7 Nov tak menampilkan baris Expires, tapi semua kode sesudahnya
   // sudah mati dalam ±1–2 minggu → dianggap mati juga.
   ...[
     { waktu: "2026-12-12T10:46:34Z", id: "1581260972566253720",
       teks: "NEW CODES!\nThese codes will be available as soon as Update 5 goes live!\n\nRedeem them in-game!",
       kode: [["TripleSpeed", "3x Speed (1 hour 30 minutes)"], ["GoodGrades", "2x Grade Luck (30 minutes)"], ["CraftTime", "2x Craft Luck (30 minutes)"], ["SantaLuck", "2x Gift Luck (1 hour)"], ["GoodTraits", "2x Trait Luck (30 minutes)"], ["DivinityGift", "2 Divinity Spins"], ["UPDATE5", "2x Dungeon Drop Chances (2 hours 45 minutes)"], ["DugeonSummon", "2x Dungeon Speed (2 hours)"], ["GemsPlease", "2x Gems (1 hour)"], ["RichAgain", "2x Cash (1 hour 30 minutes)"]] },
-    { waktu: "2026-12-07T19:04:44Z", id: "1579574403942060166", mati: true,
+    { waktu: "2026-12-07T19:04:44Z", id: "1579574403942060166", berlaku: "2026-12-10T19:04:00Z",
       teks: "NEW CODES!\n\nAll codes expire <t:…:R> (Discord: \"7 days ago\" per 17 Des 2026). Redeem them in-game!",
       kode: [["GuildsWaves", "2x Dungeon Drop Chances (2 hours)"], ["SAAP80K", "2x Gems (1 hour)"], ["GuildsGrinder", "2x Dungeon Speed (1 hour)"], ["ChristmasSoon", "2x Gift Luck (3 hours)"]] },
-    { waktu: "2026-12-05T12:51:57Z", id: "1578755811965018113", mati: true,
+    { waktu: "2026-12-05T12:51:57Z", id: "1578755811965018113", berlaku: "2026-12-12T12:51:00Z",
       teks: "NEW CODES!\nThese codes will be available as soon as Update 4 goes live!\n\nAll codes expire <t:…:R> (Discord: \"5 days ago\" per 17 Des 2026). Redeem them in-game!",
       kode: [["20KMembers", "3x Speed (1 hour 30 minutes)"], ["AnimeClips", "2x Cash (1 hour 30 minutes)"], ["Enyu", "3x Luck (1 hour)"], ["UPDATE4", "2x Dungeon Drop Chances (2 hours 45 minutes)"], ["EndValley", "2x Dungeon Speed (2 hours 45 minutes)"], ["GemsRepeat", "2x Gems (45 minutes)"], ["GoodGradeForMe", "2x Grade Chances (30 minutes)"]] },
-    { waktu: "2026-11-28T15:33:46Z", id: "1576259818199584880", mati: true,
+    { waktu: "2026-11-28T15:33:46Z", id: "1576259818199584880", berlaku: "2026-12-05T15:33:00Z",
       teks: "NEW CODES!\nThese codes will be available after the shutdown!\n\nAll codes expire <t:…:R> (Discord: \"12 days ago\" per 17 Des 2026). Redeem them in-game!",
       kode: [["AdminAbuse8", "2x Dungeon Drops Potion & 2x Dungeon Speed Potion (4 hours each)"], ["CraftMachine", "3x Gem Drops Potion (3 hours)"], ["SunGod", "2x Grades Luck Potion (15 minutes)"], ["WereFixingBugs", "4x Speed Potion (1 hour), 3x Cash Potion (1 hour) & 4x Luck Potion (15 minutes)"]] },
     { waktu: "2026-11-27T06:36:20Z", id: "1575762181272895579", mati: true,
       teks: "EXCLUSIVE CODE 🦃:\n\n(tanpa baris expires; Roblox Den mengarsipkannya 3 Des 2026)",
       kode: [["HappyThanksGiving", "2x Cash, 3x Speed, and 2x Luck for 1 hour; 2x Dungeon Luck and 2x Dungeon Speed for 2 hours"]] },
-    { waktu: "2026-11-25T11:33:02Z", id: "1575112074554642494", mati: true,
+    { waktu: "2026-11-25T11:33:02Z", id: "1575112074554642494", berlaku: "2026-12-09T11:33:00Z",
       teks: "NEW CODES!\nThese codes will be available as soon as Update 3 goes live!\n\nAll codes expire <t:…:R> (Discord: \"8 days ago\" per 17 Des 2026). Redeem them in-game!",
       kode: [["3mMembers", "3x Cash (15 minutes)"], ["ByeBuubles", "4x Luck (10 minutes)"], ["SAAPForever", "3x Speed (30 minutes)"], ["DugeonsGrinders", "2x Dungeon Drop Chances (3hours)"], ["OneMoreGame", "2x Dungeon Speed (3hours)"], ["WeLoveGems", "2x Gems (3hours)"], ["PlsGoodGrades", "2x Grade Chances (15 minutes)"]] },
-    { waktu: "2026-11-21T15:45:02Z", id: "1573725938749931691", mati: true,
+    { waktu: "2026-11-21T15:45:02Z", id: "1573725938749931691", berlaku: "2026-11-28T15:45:00Z",
       teks: "NEW CODES!\nThese codes will be available after the shutdown!\n\nAll codes expire <t:…:R> (Discord: \"19 days ago\" per 17 Des 2026). Redeem them in-game!",
       kode: [["ThanksFor60K", "2x Dungeon Speed Potion (3 hours)"], ["GemsHard", "3x Gem Drops Potion (2 hours 30 minutes)"], ["DugeonLuck", "2x Dungeon Drop Chances Potion (3 hours)"]] },
-    { waktu: "2026-11-18T13:16:18Z", id: "1572601345138237451", mati: true,
+    { waktu: "2026-11-18T13:16:18Z", id: "1572601345138237451", berlaku: "2026-11-25T13:16:00Z",
       teks: "NEW CODES!\nThese codes will be available after the Mini AA!\n\nAll codes expire <t:…:R> (Discord: \"22 days ago\" per 17 Des 2026). Redeem them in-game!",
       kode: [["BuublesGift", "2x Dungeon Drop Chances (2 hours 45 minutes)"], ["DoubleDugeon", "2x Dungeon Speed (1 hour 30 minutes)"], ["EzGems", "2x Gem Drops (1 hour 30 minutes)"]] },
     { waktu: "2026-11-14T07:40:53Z", id: "1571067385585336463", mati: true,
