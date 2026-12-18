@@ -62,3 +62,20 @@ export function gameKodeTeks(teks, code, { mode, kanalGame = null, bawaan = null
   if (semua.length === 1) return semua[0];
   return semua.length === 0 ? bawaan : null;
 }
+
+/** Label mode dalam kurung di teks hadiah sumber lain ("rewards (Companions)") → game. */
+export function modeKurung(teks, mode) {
+  const g = new Set();
+  for (const [, isi] of String(teks ?? "").matchAll(/\(\s*([^()]+?)\s*\)/g)) {
+    const m = (mode ?? []).find((x) => rx(x.kata, true).test(isi));
+    if (m) g.add(m.game);
+  }
+  return g.size === 1 ? [...g][0] : null; // dua label berbeda = tak jelas
+}
+
+/** Hadiah tanpa label modenya; "rewards (Classic)" tak menyisakan hadiah apa pun → null. */
+export function tanpaLabelMode(teks, mode) {
+  if (!modeKurung(teks, mode)) return teks ?? null;
+  const sisa = String(teks).replace(/\(\s*([^()]+?)\s*\)/g, (utuh, isi) => (mode.some((m) => rx(m.kata, true).test(isi)) ? "" : utuh)).replace(/\s+/g, " ").trim();
+  return !sisa || /^(?:free\s+)?rewards?$/i.test(sisa) ? null : sisa;
+}

@@ -19,7 +19,8 @@
 import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { pesanManual } from "../pengumuman-manual.mjs";
-import { keluargaGame } from "../discord-sumber.mjs";
+import { keluargaGame, modeGame } from "../discord-sumber.mjs";
+import { modeKurung, tanpaLabelMode } from "../discord-mode.mjs";
 import { TINGKAT_KUOTA, infoKuota } from "../discord-kode.mjs";
 import { jumlahSaja } from "../discord-ocr.mjs";
 
@@ -231,6 +232,42 @@ export function petaPindahGame(itemDiscord) {
     for (const g of k.keluarga) if (g !== k.game) peta.set(`${g}:${k.code.toLowerCase()}`, k.game);
   }
   return peta;
+}
+
+/**
+ * Pelengkap petaPindahGame untuk kode yang TAK diumumkan di Discord: label mode yang
+ * ditulis situsnya sendiri. MEmu Blog menaruh semua kode AFK Arena di satu halaman dan
+ * menandainya "rewards (Classic)" / "rewards (Companions)" — afkxdanmachigo dan
+ * AFKCREATOR26R8N5X2 (Companions) tampil di halaman AFK Arena Classic (18 Des 2026).
+ * Pengumuman resmi menang: kode yang ada di `itemDiscord` tak disentuh, begitu juga
+ * kode yang labelnya bertentangan antar situs.
+ */
+export function petaPindahLabel(items, itemDiscord = []) {
+  const kunci = (game, code) => `${keluargaGame(game).join("+")}:${String(code).toLowerCase()}`;
+  const resmi = new Set((itemDiscord ?? []).map((k) => kunci(k.game, k.code)));
+  const label = new Map(); // kode keluarga → game menurut label (null = bertentangan)
+  for (const it of items ?? []) {
+    if (typeof it?.code !== "string") continue;
+    const g = modeKurung(it.reward, modeGame(it.game));
+    if (!g || resmi.has(kunci(it.game, it.code))) continue;
+    const k = kunci(it.game, it.code);
+    label.set(k, label.has(k) && label.get(k) !== g ? null : g);
+  }
+  const peta = new Map();
+  for (const [k, g] of label) {
+    if (!g) continue;
+    const kode = k.slice(k.indexOf(":") + 1);
+    for (const s of keluargaGame(g)) if (s !== g) peta.set(`${s}:${kode}`, g);
+  }
+  return peta;
+}
+
+/** Lepas label mode dari hadiah: di halaman game yang benar label itu tak berguna. */
+export function lepasLabelMode(items) {
+  return (items ?? []).map((it) => {
+    const mode = modeGame(it?.game);
+    return mode && modeKurung(it.reward, mode) ? { ...it, reward: tanpaLabelMode(it.reward, mode) } : it;
+  });
 }
 
 /** Terapkan petaPindahGame ke daftar item ({ game, code, gameName }). Salinan baru. */

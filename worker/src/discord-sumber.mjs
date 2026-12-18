@@ -160,3 +160,8 @@ export function keluargaGame(game, daftar = SERVER_RESMI) {
   if (!s?.mode) return [game];
   return [...new Set([s.game, ...s.mode.map((m) => m.game)])];
 }
+
+/** Daftar mode server resmi tempat `game` bernaung (lihat discord-mode.mjs); tanpa mode → null. */
+export function modeGame(game, daftar = SERVER_RESMI) {
+  return daftar.find((x) => x.mode?.length && (x.game === game || x.mode.some((m) => m.game === game)))?.mode ?? null;
+}

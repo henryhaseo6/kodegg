@@ -17,6 +17,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { GAMES, PENSIUN_IDS } from "./src/games.mjs";
+import { keluargaGame } from "./src/discord-sumber.mjs";
 import { fetchHoyo } from "./src/sources/hoyo.mjs";
 import { fetchWiki } from "./src/sources/wiki.mjs";
 import { fetchHoyolabCodes } from "./src/sources/hoyolab.mjs";
@@ -25,7 +26,7 @@ import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
 import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
-import { fetchDiscordResmi, perkayaLama, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "./src/sources/discord-resmi.mjs";
+import { fetchDiscordResmi, perkayaLama, petaPindahGame, petaPindahLabel, lepasLabelMode, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "./src/sources/discord-resmi.mjs";
 import { saringSalahBaca, jumlahSaja } from "./src/discord-ocr.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
@@ -90,10 +91,12 @@ async function main() {
   // (label CLASSIC/COMPANIONS, channel asal) menang — kode itu dipindah ke game
   // resminya di SEMUA sumber, dan di data run sebelumnya (di bawah), supaya
   // riwayatnya (firstSeenAt) ikut pindah dan tak terbaca sebagai kode baru.
-  const pindah = petaPindahGame([...dc.items, ...dc.expiredItems, ...dc.lama]);
+  // Kode yang tak diumumkan di Discord: ikuti label "(Companions)" dari situsnya.
+  const itemResmi = [...dc.items, ...dc.expiredItems, ...dc.lama];
+  const pindah = new Map([...petaPindahLabel([...edi.items, ...edi.expiredItems], itemResmi), ...petaPindahGame(itemResmi)]);
   for (const s of [hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt, curated]) {
-    if (Array.isArray(s.items)) s.items = pindahkanGame(s.items, pindah, GAMES);
-    if (Array.isArray(s.expiredItems)) s.expiredItems = pindahkanGame(s.expiredItems, pindah, GAMES);
+    if (Array.isArray(s.items)) s.items = lepasLabelMode(pindahkanGame(s.items, pindah, GAMES));
+    if (Array.isArray(s.expiredItems)) s.expiredItems = lepasLabelMode(pindahkanGame(s.expiredItems, pindah, GAMES));
     if (s.expired instanceof Set) s.expired = pindahkanKunci(s.expired, pindah);
   }
   // Kode Discord yang dibaca dari GAMBAR (OCR) tapi beda huruf-mirip dengan kode
@@ -128,6 +131,10 @@ async function main() {
     // Hanya game yang satu-satunya sumbernya Discord resmi (codeSource "discord").
     ...dc.covered,
   ]);
+  // …kecuali saudara satu servernya sedang gagal ditarik: kode AFK Arena: Companions
+  // juga datang dari halaman editorial AFK Arena (petaPindahLabel), jadi selama halaman
+  // itu tak terbaca, hilangnya kode Companions tak berarti apa-apa.
+  for (const g of dc.covered) if (keluargaGame(g).some((s) => s !== g && !covered.has(s))) covered.delete(g);
 
   // Urutan penting untuk dedup reward: sumber resmi/live menang atas curated.
   // crimsonwitch tepat setelah API HoYo — reward terstruktur & tanggalnya
