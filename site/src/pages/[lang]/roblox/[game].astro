@@ -18,6 +18,9 @@ import CopyScript from "../../../components/CopyScript.astro";
 import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
+import CatatanGame from "../../../components/CatatanGame.astro";
+import { catatanGame } from "../../../lib/catatan.mjs";
+import { namaSumber } from "../../../lib/nama-sumber.mjs";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import { existsSync } from "node:fs";
 import { LANGS } from "../../../lib/i18n.mjs";
@@ -27,7 +30,7 @@ import TautanGame from "../../../components/TautanGame.astro";
 import BuktiCek from "../../../components/BuktiCek.astro";
 import { RGENRE_LABEL, genreHubPath } from "../../../lib/robloxGenres.mjs";
 import { archiveDeathDate } from "../../../lib/codes.mjs";
-import { robloxGamePaths, robloxHome } from "../../../lib/routes.mjs";
+import { robloxGamePaths, robloxHome, route } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 import { langkahRedeem, LANGKAH_STANDAR } from "../../../lib/robloxSteps.mjs";
 import { ytPlaylistUrl } from "../../../lib/ytPlaylists.mjs";
@@ -47,6 +50,17 @@ if (!g) return Astro.redirect(`/${lang}/roblox/`);
 const resmi = g.hilangSejak ? [] : g.resmi;
 const lain = g.hilangSejak ? g.active : g.lain;
 const semuaKode = [...resmi, ...lain].filter((c) => c.code);
+const catatan = g.hilangSejak ? null : catatanGame(g.id);
+// Statistik memakai kode yang sama dengan daftar di atas. Kode yang cuma ada di Discord/deskripsi
+// resmi tak punya tanggal sumber, jadi tanggal pengumumannya yang dipakai — tanpa ini kotak
+// statistik menulis "rilis terakhir 10 hari lalu" di hari developer merilis 5 kode (18 Des 2026).
+const kodeStatistik = semuaKode.map((c) => (c.date ? c : { ...c, date: c.discordSejak ?? (c.deskripsiSebelum ? null : c.deskripsiSejak) ?? null }));
+// Sumber yang benar-benar dipakai halaman ini, yang dari developer dulu.
+const sumberHalaman = [...new Set([
+  ...(resmi.some((c) => c.dariDeskripsi) ? [id ? "deskripsi resmi game" : "the official game description"] : []),
+  ...(resmi.some((c) => c.dariDiscord) ? [namaSumber("Discord resmi", lang)] : []),
+  ...[...semuaKode.flatMap((c) => c.sources ?? []), ...g.crossCheck].filter((s) => s && s !== "curated").map((s) => namaSumber(s, lang)),
+])];
 
 const my = monthYear(lang);
 // Genre yang punya hub (lib/robloxGenres.mjs): genre pertama jadi level
@@ -323,6 +337,8 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
 
         <AdSlot kind="inline" lang={lang} />
 
+        {catatan && <CatatanGame lang={lang} nama={g.name} catatan={catatan} kode={semuaKode} />}
+
         <!-- ARSIP -->
         {archRows.length > 0 && (
           <section aria-labelledby="gp-arch">
@@ -383,14 +399,14 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         <section class="gp-blk">
           <span class="gp-lbl">{id ? "SUMBER DATA" : "DATA SOURCES"}</span>
           <span class="gp-srcline">
-            {id ? "Ditarik otomatis dari RoCodes.gg" : "Auto-pulled from RoCodes.gg"}
-            {g.crossCheck.length > 0 && <>{" · "}{id ? "cross-check: " : "cross-checked with "}{g.crossCheck.join(", ")}</>}
+            {sumberHalaman.length > 0 && <>{id ? "Dibandingkan dari " : "Compared across "}{sumberHalaman.join(", ")}{" · "}</>}
+            <a href={route("about", lang)}>{id ? "cara kami memeriksa kode" : "how we check codes"}</a>
             {g.checkedAt > 0 && (
               <>{" · "}{id ? "dicek " : "checked "}<span data-kg-t="dt" data-a={new Date(g.checkedAt).toISOString()}>{dateTime(new Date(g.checkedAt).toISOString(), lang)}</span></>
             )}
           </span>
         </section>
-        <CodeInsights lang={lang} name={g.name} active={g.active} archive={g.archive} accent="var(--acc2)" side />
+        <CodeInsights lang={lang} name={g.name} active={kodeStatistik} archive={g.archive} accent="var(--acc2)" side />
         <AdSlot kind="side" lang={lang} />
         <RelatedGames lang={lang} title={id ? "Game Roblox serupa" : "Similar Roblox games"} items={related} accent="var(--acc2)" side />
       </aside>
