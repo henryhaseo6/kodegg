@@ -1,0 +1,62 @@
+---
+// Baris bukti pengecekan di bawah judul halaman game (18 Des 2026): kapan sumbernya terakhir
+// dibaca bot, berapa kode yang dari developer, berapa sumber yang dibandingkan, dan berapa
+// suara "jalan" dari pemain (suara, bukan orang: satu pemain bisa menilai beberapa kode). Semua angka dari data nyata halaman itu: kita TIDAK
+// mengetes kode di dalam game, jadi jangan pernah menulis seolah-olah begitu.
+// Bagian pemain diisi VoteScript (suara 7 hari terakhir); tersembunyi selama belum ada suara.
+import { dateTime } from "../lib/time.mjs";
+import { namaSumber } from "../lib/nama-sumber.mjs";
+
+interface Props {
+  lang: "id" | "en";
+  /** Kapan bot terakhir berhasil membaca sumber kode game ini (ms). */
+  cekMs?: number;
+  /** Jumlah kode di kelompok "Kode resmi" (#kode-resmi). */
+  resmi?: number;
+  /** Nama sumber selain developer. */
+  sumber?: string[];
+  /** Kode aktif yang tampil; 0 → sumber tak disebut. */
+  aktif?: number;
+}
+const { lang, cekMs = 0, resmi = 0, sumber = [], aktif = 0 } = Astro.props;
+const id = lang === "id";
+const iso = cekMs > 0 ? new Date(cekMs).toISOString() : null;
+// "curated" = catatan tangan kita sendiri, bukan sumber luar.
+const nama = [...new Set(sumber.filter((s) => s && s !== "curated" && s !== "Discord resmi"))].map((s) => namaSumber(s, lang));
+---
+
+{(iso || resmi > 0 || nama.length > 0) && (
+  <p class="bc">
+    {iso && (
+      <span title={id ? "Terakhir kali bot kami membaca sumber kode game ini." : "The last time our bot read this game's code sources."}>
+        {id ? "Dicek " : "Checked "}<b data-kg-t="dt" data-a={iso}>{dateTime(iso, lang)}</b>
+      </span>
+    )}
+    {resmi > 0 && (
+      <a href="#kode-resmi" title={id ? "Ditulis developer di deskripsi game atau Discord resminya." : "Published by the developer in the game description or on their official Discord."}>
+        <b>{resmi}</b>{" "}{id ? "kode dari developer" : `code${resmi === 1 ? "" : "s"} from the developer`}
+      </a>
+    )}
+    {aktif > 0 && nama.length > 0 && (
+      <span title={nama.join(", ")}>
+        {nama.length === 1 ? (id ? "Sumber: " : "Source: ") : <>{id ? "Dibandingkan dari " : "Compared across "}<b>{nama.length}</b>{id ? " sumber" : " sources"}</>}
+        {nama.length === 1 && nama[0]}
+      </span>
+    )}
+    <span data-bukti-jalan title={id ? "Suara ✓ dari pemain untuk kode di halaman ini, 7 hari terakhir." : "✓ votes from players for the codes on this page, last 7 days."} data-satu={id ? "suara jalan dari pemain" : "“works” vote from players"} data-banyak={id ? "suara jalan dari pemain" : "“works” votes from players"} hidden><b></b>{" "}<span></span></span>
+  </p>
+)}
+
+<style>
+  .bc { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 4px 0; padding: 9px 20px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+  .bc > *:not([hidden]) + *:not([hidden])::before { content: "·"; margin: 0 8px; color: var(--faint); }
+  .bc b { font-weight: 700; color: var(--txt); }
+  .bc a { color: inherit; text-decoration: none; }
+  .bc a b { color: #b9a7ff; }
+  .bc a:hover { color: var(--txt); text-decoration: underline; }
+  @media (max-width: 760px) {
+    .bc { padding: 9px 14px; font-size: 11px; gap: 2px 16px; }
+    /* Barisnya membungkus di HP: titik pemisah akan nyasar ke awal baris, jadi jarak saja. */
+    .bc > *:not([hidden]) + *:not([hidden])::before { content: none; }
+  }
+</style>
