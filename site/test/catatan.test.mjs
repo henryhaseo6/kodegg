@@ -33,7 +33,8 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
       for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
       if (c.tier?.bawah) assert.ok(c.tier.bawah[l], `${game} tier bawah ${l}`);
       if (c.cekStatus) assert.ok(c.cekStatus[l].length === 3 && /^https:/.test(c.cekStatus.url), `${game} cekStatus ${l}`);
-      for (const a of c.angka?.baris ?? []) assert.ok(a.nama && a[l], `${game} angka ${l}`);
+      for (const t of [c.angka ?? []].flat()) assert.ok(t.judul[l] && t.ket[l] && t.baris.length, `${game} tabel ${l}`);
+      for (const a of [c.angka ?? []].flat().flatMap((t) => t.baris)) assert.ok(a.nama && a[l], `${game} angka ${l}`);
       for (const m of [c.mendatang ?? []].flat()) assert.ok(m[l]?.[1] && Number.isFinite(Date.parse(m.sampai)), `${game} mendatang ${l}`);
     }
   }
@@ -62,4 +63,23 @@ test("Anime Crusaders X: kode sumber dari sebelum game ditutup 7 Okt 2026 pindah
   assert.ok(!g.archive.some((x) => x.source === "Discord resmi" && x.sourceUrl?.includes("wiki.32x.dev")), "kode wiki tak dilabeli Discord");
   assert.equal(arsip.get("SubToDevLuckk").expiredAt, "2026-10-07T10:55:00.000Z");
   assert.deepEqual(arsip.get("SubToDevLuckk").sources, ["RoCodes.gg", "Roblox Den"]);
+});
+
+test("Steal an Anime Pack: semua kode Discord ada di riwayat update, yang mati punya tanggal dari \"N days ago\"", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const manual = pesanManual(), id = "steal-an-anime-pack";
+  const kode = manual.filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code));
+  const ditulis = new Set(Object.fromEntries(semuaCatatan())[id].update.flatMap((u) => u.kode));
+  assert.equal(kode.length, 52);
+  assert.deepEqual(kode.filter((k) => !ditulis.has(k)), []);
+  assert.equal(ditulis.size, 52, "tak ada kode karangan di catatan");
+  const { mati, aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", manual, now: Date.parse("2026-12-18T19:00:00Z") });
+  const tgl = Object.fromEntries(mati.filter((k) => k.game === id).map((k) => [k.code, k.endsAt?.slice(0, 10) ?? null]));
+  assert.deepEqual([tgl.UPDATE4, tgl.GuildsWaves, tgl["3mMembers"], tgl.BuublesGift, tgl.Update3], ["2026-12-12", "2026-12-10", "2026-12-09", "2026-11-25", null]);
+  assert.equal(aktif.get(id).length, 10, "kode 12 Desember tetap aktif");
+  process.env.KODEGG_ROBLOX ??= new URL("../../worker/data/roblox-codes.json", import.meta.url).pathname;
+  const { loadRobloxGame } = await import("../src/lib/roblox.mjs");
+  const arsip = new Map((await loadRobloxGame(id)).archive.map((x) => [x.code, x.expiredAt?.slice(0, 10) ?? null]));
+  assert.equal(arsip.get("BuublesGift"), "2026-11-25", "tanggal resmi menang atas tanggal sumber mengarsipkan");
 });

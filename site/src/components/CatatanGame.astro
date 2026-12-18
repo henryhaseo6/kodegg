@@ -116,15 +116,15 @@ const langkah = [
       </>
     )}
 
-    {c.angka && (
+    {[c.angka ?? []].flat().map((t) => (
       <>
-        <h3>{c.angka.judul[lang]}</h3>
-        <p>{c.angka.ket[lang]}{c.angka.tautan && <>{" "}<a href={c.angka.tautan.url[lang]} target="_blank" rel="noopener nofollow">{c.angka.tautan[lang]}</a>. {id ? "Bisa berubah di update berikutnya." : "Details may change in the next update."}</>}</p>
+        <h3>{t.judul[lang]}</h3>
+        <p>{t.ket[lang]}{t.tautan && <>{" "}<a href={t.tautan.url[lang]} target="_blank" rel="noopener nofollow">{t.tautan[lang]}</a>. {id ? "Bisa berubah di update berikutnya." : "Details may change in the next update."}</>}</p>
         <div class="ct-tabel">
-          {c.angka.baris.map((a) => <div><b>{a.nama[lang] ?? a.nama}</b><div><p>{a[lang]}</p></div></div>)}
+          {t.baris.map((a) => <div><b>{a.nama[lang] ?? a.nama}</b><div><p>{a[lang]}</p></div></div>)}
         </div>
       </>
-    )}
+    ))}
 
     <h3>{id ? "Riwayat update" : "Update history"}</h3>
     {c.sumberUpdate && (
