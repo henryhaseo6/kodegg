@@ -1,71 +1,46 @@
 {
-  "generatedAt": "2026-12-18T17:02:58.191Z",
+  "generatedAt": "2026-12-18T18:03:23.675Z",
   "codes": [
     {
-      "game": "corsa-legends",
-      "gameName": "Corsa Legends",
+      "game": "untitled-boxing-game",
+      "gameName": "Untitled Boxing Game",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/corsa-legends"
+        "RoCodes.gg": "https://rocodes.gg/codes/untitled-boxing-game"
       },
-      "code": "WINTER2026",
+      "code": "jollysome",
       "reward": null,
-      "date": "2026-12-18T16:45:03.062Z",
+      "date": "2026-12-18T17:46:52.478Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-18T17:02:58.191Z",
-      "fetchedAt": "2026-12-18T17:02:58.191Z"
+      "check": true,
+      "checkAt": 1797617135797,
+      "firstSeenAt": "2026-12-18T18:03:23.675Z",
+      "fetchedAt": "2026-12-18T18:03:23.675Z"
     },
     {
-      "game": "anime-card-battle-x",
-      "gameName": "Anime Card Battle Rebirth",
+      "game": "untitled-boxing-game",
+      "gameName": "Untitled Boxing Game",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-card-battle-rebirth"
+        "RoCodes.gg": "https://rocodes.gg/codes/untitled-boxing-game"
       },
-      "code": "Sorry4AA",
-      "reward": "5 Instants, 250K  Floor Tickets, 200 WRR",
-      "date": "2026-12-18T16:40:42.651Z",
+      "code": "ubgmas",
+      "reward": null,
+      "date": "2026-12-18T17:46:52.337Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-18T17:02:58.191Z",
-      "fetchedAt": "2026-12-18T17:02:58.191Z"
-    },
-    {
-      "game": "blox-cards-tcg",
-      "gameName": "Blox Cards TCG",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/blox-cards-tcg"
-      },
-      "code": "HOLLYANDJOLLY",
-      "reward": "Teaism’s Gifts Packs",
-      "date": "2026-12-18T16:40:52.568Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-18T17:02:58.191Z",
-      "fetchedAt": "2026-12-18T17:02:58.191Z"
+      "check": true,
+      "checkAt": 1797617135797,
+      "firstSeenAt": "2026-12-18T18:03:23.675Z",
+      "fetchedAt": "2026-12-18T18:03:23.675Z"
     }
   ],
-  "bulkGames": [
-    {
-      "game": "eagle-nation",
-      "count": 7,
-      "fresh": [
-        {
-          "code": "PHOTOMODE",
-          "reward": "Cash"
-        }
-      ]
-    }
-  ]
+  "bulkGames": []
 }
