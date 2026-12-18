@@ -474,7 +474,7 @@ function kartuResmi(id, g, active, daftar) {
       const beda = k.code !== a.code;
       // Hadiah: tulisan developer di pengumuman Discord resmi menang (verbatim,
       // dan sumber sering cuma "Rewards not confirmed"); selain itu hadiah sumber.
-      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, terkonfirmasi: true };
+      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, endsAt: k.endsAt ?? a.endsAt ?? null, terkonfirmasi: true };
       // Kartu kembar (ejaan lain dari sumber lain) dilebur ke sini: sumbernya
       // digabung, ejaannya jadi "ejaan lain" bila slot itu masih kosong.
       // Status: VERIFIED bila salah satu terverifikasi; CEK DULU dari sumber

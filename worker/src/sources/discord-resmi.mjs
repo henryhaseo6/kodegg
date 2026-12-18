@@ -101,7 +101,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(T ? { kuota: p.kuota ?? 1 } : {}),
         ...(T && (p.kuotaJumlah ?? infoKuota(p.cuplikan)?.jumlah) ? { kuotaJumlah: p.kuotaJumlah ?? infoKuota(p.cuplikan).jumlah } : {}),
         ...(T && (p.kuotaSegera ?? infoKuota(p.cuplikan)?.segera) ? { kuotaSegera: true } : {}),
-        ...(cekKuota ? { cekKuota: true } : {}),
+        ...(cekKuota || k.cek ? { cekKuota: true } : {}),
       };
       const w = wilayahKode.get(`${g}:${k.code.toLowerCase()}`);
       if (w && !w.umum && w.set.size) item.regions = [...w.set].sort();
