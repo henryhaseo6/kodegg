@@ -1432,3 +1432,22 @@ Kode:
 
 **Tanpa kode & tanpa catatan (1):** +1 Stand Evolution (game baru dipantau / potret pertama)
 
+## 2026-12-18 15:13 UTC — API (claude-haiku-5-5)
+Dibaca 6 deskripsi · 4 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **update10** · Car DUELS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **xmas2026** · Car DUELS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Car DUELS · 1992 pemain · [deskripsi](https://www.roblox.com/games/128589112094372/)
+Versi 2026-12-18 15:03 UTC · berubah +1/−1 baris
+  + `Codes: welcome, 1milmembers, update10, xmas2026`
+  − `Codes: welcome, halloween, 1milmembers`
+Kode:
+- **welcome** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1milmembers** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **update10** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **xmas2026** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (5):** Backpacking (game baru dipantau / potret pertama) · Bubble Gum Simulator (berubah +0/−8 baris) · Club Roblox (berubah +1/−0 baris) · Prior Extinction Dinosaur Survival (berubah +1/−0 baris) · Southwest Florida (game baru dipantau / potret pertama)
+
