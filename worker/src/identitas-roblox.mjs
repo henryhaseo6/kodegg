@@ -9,8 +9,23 @@
 // Aturannya: universeId TERSIMPAN yang dibenarkan placeId halaman Den tak boleh ditimpa RoCodes.
 // Selain itu perilaku lama: RoCodes → tersimpan/penemuan. Halaman RoCodes yang terbukti milik
 // game lain (`roLain` = universeId-nya) juga tak dipakai sama sekali: kodenya kode game lain.
+// Kecuali kodenya ternyata sama dengan Den (`halamanSama`): gamenya pindah ID, halamannya benar.
 
 const angka = (x) => Number(x) || null;
+
+/**
+ * Halaman RoCodes & Den memuat game yang SAMA walau universeId-nya beda? Pengembang kadang
+ * mengunggah ulang gamenya; RoCodes masih mencatat ID lama yang sudah dihapus Roblox, tapi
+ * kodenya tetap kode game itu. Penentunya kode yang sama di kedua halaman (aktif maupun arsip).
+ * Diukur 18 Des 2026 di semua 5 game yang ID-nya beda: Doom By Fate 7 & RoChess 6 (game sama),
+ * Brainrot Tower Defense, Anime Finals & Phonk Clicker 0 (game lain). Minimal 2, supaya satu
+ * kode umum seperti RELEASE tak cukup. Murni.
+ */
+export function halamanSama(ro, den) {
+  const inti = (h) => new Set([...(h?.active ?? []), ...(h?.archive ?? [])].map((c) => String(c.code ?? "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")).filter(Boolean));
+  const a = inti(ro), b = inti(den);
+  return [...a].filter((k) => b.has(k)).length >= 2;
+}
 
 /**
  * @param {object} o
