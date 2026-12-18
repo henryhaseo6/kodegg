@@ -128,3 +128,9 @@ test("kode yang mati massal ('All older codes are gone') bertanggal mati pengumu
   const m = Object.fromEntries(mati.filter((k) => k.game === "apl").map((k) => [k.code, k.matiSejak]));
   assert.deepEqual(m, { RELEASE: "2026-12-02T03:00:00.000Z", "THANKYOUCCU!": "2026-12-06T08:40:00.000Z" });
 });
+
+test("pengumuman manual `cek`: kode itu saja yang CEK DULU, kode lain di pengumuman yang sama tetap aktif", () => {
+  const m = pesanManual([{ game: "ns", platform: "roblox", waktu: "2026-12-12T20:00:00Z", server: "NS #kode", teks: "Two codes", dariTeks: true, berlaku: "2026-12-20T13:35:00Z", kode: [{ code: "SANTA", reward: "a", cek: true }, { code: "THX20M", reward: "b" }] }]);
+  const { aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-18T16:00:00Z"), manual: m });
+  assert.deepEqual(aktif.get("ns").map((k) => [k.code, !!k.cekKuota]), [["SANTA", true], ["THX20M", false]]);
+});

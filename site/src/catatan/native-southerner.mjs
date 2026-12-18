@@ -13,8 +13,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-20T13:30:00Z",
-      id: ["Enam kode berakhir 20 Desember", "SANTA, THX20M, THX50K, dan THX70K berlaku sampai 20:35 WIB. THX40K dan DURIAN sampai 20:30 WIB."],
-      en: ["Six codes end on 20 December", "SANTA, THX20M, THX50K, and THX70K last until 20:35 Thai time (UTC+7). THX40K and DURIAN last until 20:30."],
+      id: ["THX20M dan THX60K segera berakhir", "THX20M berlaku sampai 20 Desember 20:35 WIB. Wiki resminya menulis THX60K juga berakhir sekitar waktu itu."],
+      en: ["THX20M and THX60K end soon", "THX20M lasts until 20 December 20:35 Thai time (UTC+7). The official wiki says THX60K ends around then too."],
     },
     {
       sampai: "2026-12-31T13:00:00Z",
@@ -24,8 +24,8 @@ export default {
   ],
   ejaan: [],
   ditolak: {
-    id: "Ketik kodenya dengan huruf besar semua, atau salin dari halaman ini. Tiap kode hanya bisa dipakai sekali per pemain. Beberapa kode juga punya kuota, jadi bisa habis sebelum tanggalnya: SANTA untuk 100.000 pemain pertama, HIWCODE dan DURIAN 50.000, dan THX40K 40.000. Menurut wiki resminya, ada juga kode yang khusus pemain baru atau butuh level rakit tertentu.",
-    en: "Type the code in capital letters, or copy it from this page. Each code works once per player. Some also have a limit and can run out before their date: SANTA is for the first 100,000 players, HIWCODE and DURIAN for 50,000, and THX40K for 40,000. The official wiki adds that some codes are for new players or need a certain raft level.",
+    id: "Ketik kodenya dengan huruf besar semua, atau salin dari halaman ini. Tiap kode hanya bisa dipakai sekali per pemain. Banyak kode juga punya kuota. Pada 18 Desember, HIWCODE, SANTA, THX70K, THX50K, THX40K, dan DURIAN sudah tidak ada di daftar kode aktif wiki resminya, jadi kemungkinan besar sudah habis walaupun tanggalnya belum lewat. Ada juga kode yang khusus pemain baru atau butuh level rakit tertentu.",
+    en: "Type the code in capital letters, or copy it from this page. Each code works once per player. Many also have a limit. On 18 December, HIWCODE, SANTA, THX70K, THX50K, THX40K, and DURIAN were no longer on the official wiki's list of active codes, so they have most likely run out even though their date has not passed. Some codes are also for new players only or need a certain raft level.",
   },
   angka: {
     judul: { id: "Panduan singkat", en: "Quick guide" },
@@ -48,8 +48,8 @@ export default {
   },
   update: [
     { waktu: hari("2026-12-18"), kode: ["HIWCODE"],
-      id: ["Kode untuk yang lapar kode", "Khusus 50.000 pemain pertama, berlaku sampai 25 Desember 16:15 WIB."],
-      en: ["A code for the code-hungry", "For the first 50,000 players only, valid until 25 December 16:15 Thai time."] },
+      id: ["Kode untuk yang lapar kode", "HIWCODE khusus 50.000 pemain pertama, dan hari itu juga hilang dari daftar kode aktif wiki resminya."],
+      en: ["A code for the code-hungry", "HIWCODE was for the first 50,000 players only, and left the official wiki's list of active codes the same day."] },
     { waktu: hari("2026-12-16"), kode: ["THX30M"],
       id: ["Tas dan ikan cupang baru", "Isi tas dibagi per kategori, layar ikan cupang dibuat ulang dengan minigame baru, speaker bisa dipasang di perahu, dan buku panduan dibagi per bagian."],
       en: ["New bag and betta screens", "The bag is sorted into categories, the betta fish screens are rebuilt with a new scooping mini-game, speakers can sit on boats, and the game guide is split into sections."] },

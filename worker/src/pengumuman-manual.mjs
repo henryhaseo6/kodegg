@@ -29,6 +29,8 @@
 //             tanggal (mis. Thai "หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง" = 20 Des 20:30 UTC+7)
 //   segeraMati (opsional) kuota kecil tanpa angka di teks (= tingkat 1); kuota
 //             berangka dibaca otomatis (tingkatKuota, discord-kode.mjs)
+//   cek       (opsional, per kode) kemungkinan besar sudah habis menurut sumber resmi lain →
+//             CEK DULU, tetap tampil sampai masa berlakunya lewat
 //   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
 //             5,000 only" berbulan-bulan lalu) → langsung ke arsip
 import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota, infoKuota } from "./discord-kode.mjs";
@@ -101,6 +103,12 @@ export const PENGUMUMAN_MANUAL = [
   // NOSLEEP (5.000 klaim, habis 11 Des) ditulis untuk ARSIP.
   // Hadiah pengumuman yang hanya berbahasa Thai (THX1M–THX40K) diterjemahkan 18 Des 2026 dengan
   // istilah Inggris resmi dari pengumuman game ini sendiri (THX50K dst.).
+  // `cek: true` (HIWCODE, SANTA, THX70K, THX50K, THX40K, DURIAN): 18 Des 2026 sudah tak ada di
+  // daftar kode aktif wiki resminya (ns.hagame.gg/id/codes: "hanya menampilkan yang masih bisa").
+  // THX60K cuma disebut namanya di channel berita 12 Des; hadiah & masa berlakunya dari wiki itu
+  // ("Terbatas", "Berakhir dalam 1 hr" bersama THX20M).
+  { game: "native-southerner", platform: "roblox", waktu: "2026-12-12T13:10:00Z", server: "คนใต้เนทีฟ #📣ประกาศ-news-berita", url: null, dariTeks: true, berlaku: "2026-12-20T13:35:00Z",
+    teks: "โค้ด THX60K ก็ไม่ได้บิดนะ", kode: [{ code: "THX60K", reward: "฿60 + special reward" }] },
   { game: "native-southerner", platform: "roblox", waktu: "2026-12-03T22:28:00Z", server: "คนใต้เนทีฟ #📣ประกาศ-news-berita", url: null, dariTeks: true, berlaku: "2026-12-17T22:00:00Z",
     teks: "โค้ด: SORRY แทนคำขอโทษ\nได้รับ\nตั๋วกระสุนฟรี 3 ใบ\nบัตรประกันตัว 10 ใบ\nมี 10,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. ตี 5",
     kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
@@ -108,28 +116,28 @@ export const PENGUMUMAN_MANUAL = [
     // Screenshot & tautan pemilik situs 18 Des 2026.
     { waktu: "2026-12-18T09:20:02Z", id: "1583413525252939827", dariTeks: true,
       teks: "EN Hungry for codes? Here you go! Code HIWCODE, first 50,000 players only, one use per player, until 25 Dec 16:15 (Thai time): 4 auto-fishing tickets (2 h each), Land ×2 card 1 h, Sea ×2 card 1 h, 10 bail cards. The auto tickets and ×2 cards keep counting after you leave the game.",
-      kode: [{ code: "HIWCODE", reward: "4 auto-fishing tickets (2 h each), Land ×2 card 1 h, Sea ×2 card 1 h, 10 bail cards" }] },
+      kode: [{ code: "HIWCODE", reward: "4 auto-fishing tickets (2 h each), Land ×2 card 1 h, Sea ×2 card 1 h, 10 bail cards", cek: true }] },
     { waktu: "2026-12-15T18:40:21Z", id: "1582467369769500916", dariTeks: true,
       teks: "EN Thank you for 30 million visits! Code THX30M, no player limit, one use per player, until 30 Dec 01:37 (Thai time): auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
       kode: [{ code: "THX30M", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-12T20:56:04Z", id: "1581414357496111357", dariTeks: true,
       teks: "EN Christmas is here + thank you for 20 million visits! Two codes, use both, once each per player, until 20 Dec 20:35 (Thai time). SANTA (first 100,000 players): auto-fishing ticket 12 h. THX20M (no limit): auto-fishing ticket 10 h. Both also give 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
-      kode: [{ code: "SANTA", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }, { code: "THX20M", reward: "auto-fishing ticket 10 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
+      kode: [{ code: "SANTA", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon", cek: true }, { code: "THX20M", reward: "auto-fishing ticket 10 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-11T13:48:16Z", id: "1580944312936697938", dariTeks: true,
       teks: "EN Thank you for 70K! Code THX70K, one use per player, until 20 Dec 20:35 (Thai time): auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
-      kode: [{ code: "THX70K", reward: "auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon" }] },
+      kode: [{ code: "THX70K", reward: "auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon", cek: true }] },
     { waktu: "2026-12-10T12:29:01Z", id: "1580561979603689605", dariTeks: true,
       teks: "EN Thank you for 50K! Code THX50K, one use per player, until 20 Dec 20:35 (Thai time): auto-fishing ticket 10 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, rice & drink coupons ×2. The auto ticket keeps counting after you leave the game.",
-      kode: [{ code: "THX50K", reward: "auto-fishing ticket 10 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, rice & drink coupons ×2" }] },
+      kode: [{ code: "THX50K", reward: "auto-fishing ticket 10 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, rice & drink coupons ×2", cek: true }] },
     { waktu: "2026-12-07T14:07:58Z", id: "1579499718298570843", dariTeks: true,
       teks: "ขอบคุณ 10 ล้านครั้ง! แจกโค้ดฟรีทุกคน\nโค้ด: THX10M\nรับได้คนละ 1 ครั้ง ไม่จำกัดจำนวนคน",
       kode: [{ code: "THX10M", reward: "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-06T15:32:11Z", id: "1579158524255015035", dariTeks: true, berlaku: "2026-12-20T13:30:00Z",
       teks: "ออนไลน์พร้อมกันทะลุ 40,000 คนแล้ว!\nโค้ด: THX40K\nมี 40,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง",
-      kode: [{ code: "THX40K", reward: "auto-fishing ticket 2 h, Land ×2 card 4 h, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
+      kode: [{ code: "THX40K", reward: "auto-fishing ticket 2 h, Land ×2 card 4 h, 10 bail cards, 1 rice coupon & 1 drink coupon", cek: true }] },
     { waktu: "2026-12-06T15:19:12Z", id: "1579155257265487903", dariTeks: true, berlaku: "2026-12-20T13:30:00Z",
       teks: "โค้ดฉลองอัปเดตทุเรียนทอง!\nDURIAN\n50,000 สิทธิ์ · ใช้ได้คนละ 1 ครั้ง · หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง",
-      kode: [{ code: "DURIAN", reward: "auto-fishing ticket 8 h, Sea ×2 card 2 h, Land ×2 card 4 h, boombox speaker 1 day, family trike 1 day, rice & drink coupons ×2" }] },
+      kode: [{ code: "DURIAN", reward: "auto-fishing ticket 8 h, Sea ×2 card 2 h, Land ×2 card 4 h, boombox speaker 1 day, family trike 1 day, rice & drink coupons ×2", cek: true }] },
     { waktu: "2026-12-04T12:54:24Z", id: "1578394039500279820", dariTeks: true, berlaku: "2026-12-18T12:00:00Z",
       teks: "ออนไลน์พร้อมกันทะลุ 30,000 คนแล้ว!\nโค้ด: THX30K\nมี 30,000 สิทธิ์ เท่ากับจำนวนคนที่มาเล่นพร้อมกัน\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. 1 ทุ่ม",
       kode: [{ code: "THX30K", reward: "auto-fishing ticket 2 h, Sea ×2 card 1 h, Land ×2 card 1 h, boombox speaker 1 day, family trike 1 day, 10 beta seed packs" }] },
@@ -460,7 +468,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
     if (p.kode) {
       const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu, p.server, p.kode.map((k) => k.code));
-      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
+      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
     }
     return {
       id: `manual-${i}`,
