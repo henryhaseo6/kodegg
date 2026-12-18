@@ -33,6 +33,9 @@
 //             CEK DULU, tetap tampil sampai masa berlakunya lewat
 //   batas     (opsional, per kode) kuota kode itu: jumlahnya, true = "terbatas" tanpa angka,
 //             null = tanpa batas walau kode lain di pengumuman yang sama berkuota
+//   masihAktif (opsional) kapan kodenya terakhir TERLIHAT masih tercantum di daftar kode aktif
+//             resmi (channel yang adminnya menghapus kode mati) → selama 14 hari badge CEK DULU
+//             dari situs lain tak dipakai
 //   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
 //             5,000 only" berbulan-bulan lalu) → langsung ke arsip
 //   matikanSumber (opsional) developer mematikan SEMUA kode gamenya saat itu (game ditutup /
@@ -312,11 +315,14 @@ export const PENGUMUMAN_MANUAL = [
   ].map(({ id, ...e }) => ({ game: "driving-empire", platform: "roblox", server: "Driving Empire Community #changelog", url: `https://discord.com/channels/706613146156138557/1060755561701965834/${id}`, ...e })),
   // Ragdoll Soccer (Roblox) — #codes channel teks biasa (tak bisa di-Follow). Admin:
   // "I will be deleting expired codes from this list now, so any code you ever see
-  // here will be active" — per 17 Des 2026 hanya dua kode ini yang tertera.
+  // here will be active". Per 18 Des 2026 19:05 UTC yang tertera hanya tiga kode ini, jadi
+  // ketiganya `masihAktif` walau Den menandai dua yang lama CHECK. KIT & WELCOME (masih aktif di
+  // RoCodes/Den, berbadge CEK DULU) sudah tak ada di sana.
   ...[
     { waktu: "2026-11-27T18:18:02Z", id: "1575938771294224546", teks: "**GOAT7** - 500 coins" },
     { waktu: "2026-12-04T00:08:05Z", id: "1578201188971585559", teks: "**WELCOMEBACK** - 500 coins" },
-  ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
+    { waktu: "2026-12-18T19:03:00Z", id: null, teks: "**LEAGUESOON** - 500 coins" }, // tautan pesannya belum ada
+  ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", masihAktif: "2026-12-18T19:05:00Z", url: id ? `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}` : null, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
   // Kode boost singkat; tiap pengumuman ditutup "All codes expire <t:…:R>" — yang
@@ -492,6 +498,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       ...(infoKuota(p.teks, p.server)?.jumlah ? { kuotaJumlah: infoKuota(p.teks, p.server).jumlah } : {}),
       ...(infoKuota(p.teks, p.server)?.segera ? { kuotaSegera: true } : {}),
       ...(p.mati ? { mati: true } : {}),
+      ...(p.masihAktif ? { masihAktif: p.masihAktif } : {}),
       // Server komunitas (discord-sumber.mjs) → sumber "Discord komunitas".
       ...(SERVER_RESMI.find((s) => s.game === p.game)?.komunitas ? { komunitas: true } : {}),
     };

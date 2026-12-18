@@ -32,6 +32,7 @@ export const SUMBER = "Discord resmi";
 export const SUMBER_KOMUNITAS = "Discord komunitas";
 const namaSumber = (k) => (k?.komunitas ? SUMBER_KOMUNITAS : SUMBER);
 export const UMUR_MAKS_HARI = 30;
+const YAKIN_AKTIF_MS = 14 * 864e5; // `masihAktif` pengumuman manual: lihat pengumuman-manual.mjs
 // Kode berkuota / "expires soon": umurnya menurut TINGKAT_KUOTA (discord-kode.mjs)
 // — aktif, lalu CEK DULU, lalu arsip. Tingkat 1 = 2 hari aktif (dipertahankan
 // untuk pemanggil lama).
@@ -108,6 +109,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(T && (p.kuotaJumlah ?? infoKuota(p.cuplikan)?.jumlah) ? { kuotaJumlah: p.kuotaJumlah ?? infoKuota(p.cuplikan).jumlah } : {}),
         ...(T && (p.kuotaSegera ?? infoKuota(p.cuplikan)?.segera) ? { kuotaSegera: true } : {}),
         ...((cekKuota && k.batas !== null) || k.cek ? { cekKuota: true } : {}),
+        ...(p.masihAktif && now - Date.parse(p.masihAktif) <= YAKIN_AKTIF_MS ? { masihAktif: true } : {}),
         // Kuota untuk badge kartu: jumlahnya, atau true bila developer cuma bilang terbatas.
         // "Expires soon" tanpa kuota (kuotaSegera) bukan kuota. `k.batas` (manual) menang: satu
         // pengumuman bisa memuat kode berkuota dan kode tanpa batas.

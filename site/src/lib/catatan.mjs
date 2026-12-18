@@ -3,9 +3,10 @@
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
 import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
 import nativeSoutherner from "../catatan/native-southerner.mjs";
+import ragdollSoccer from "../catatan/ragdoll-soccer.mjs";
 import stealAnAnimePack from "../catatan/steal-an-anime-pack.mjs";
 
-const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "native-southerner": nativeSoutherner, "steal-an-anime-pack": stealAnAnimePack };
+const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "native-southerner": nativeSoutherner, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
