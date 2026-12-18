@@ -11,6 +11,7 @@ import { readJson, memoOnFiles } from "./jsonCache.mjs";
 import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
+import { petaVote, matiOlehVote } from "../../../worker/src/vote-kuota.mjs";
 import { kodeDiscord, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
@@ -138,9 +139,9 @@ const FEED_DISCORD = resolve(DATA_DIR, "discord-feed.json");
 const VOTE_KUOTA = resolve(DATA_DIR, "vote-kuota.json");
 const kodeDivote = async () => {
   try {
-    return new Set(Object.keys((await readJson(VOTE_KUOTA)).mati ?? {}));
+    return petaVote((await readJson(VOTE_KUOTA)).mati);
   } catch {
-    return new Set();
+    return new Map();
   }
 };
 
@@ -201,6 +202,18 @@ const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => 
       ...(oleh === "kuota" ? { kuota: true } : {}),
     });
   }
+  // Kode DESKRIPSI yang diarsipkan vote pemain (tak tercatat di sumber mana pun).
+  try {
+    for (const v of Object.values((await readJson(VOTE_KUOTA)).mati ?? {})) {
+      if (v.dari !== "deskripsi") continue;
+      (per[v.game] ??= []).push({
+        game: v.game, code: v.code, reward: v.hadiah ?? null, status: "expired", expiredBy: "vote",
+        expiredAt: v.at, date: v.sejak ?? null, firstSeenAt: v.sejak ?? v.at, source: null, sources: [], sourceUrl: null, sourceUrls: {},
+      });
+    }
+  } catch {
+    /* belum ada vote yang mengarsipkan apa pun */
+  }
   return per;
 });
 // Hasilnya per game: daftar kode yang SEKARANG tertulis di deskripsi resmi,
@@ -219,6 +232,7 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
     return per; // belum ada data deskripsi → fitur diam
   }
   const raw = await read();
+  const divote = await kodeDivote();
   const aktifPer = Object.create(null);
   const arsipPer = Object.create(null);
   for (const c of raw.active ?? []) (aktifPer[c.game] ??= []).push(c.code);
@@ -243,6 +257,9 @@ const bacaDeskripsi = memoOnFiles(DESK, async () => {
       if (jenis === "arsip") continue;
       const mirip = jenis === "baru" ? kodeMirip(k.kode, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
+      // Di-✕ ramai-ramai oleh pemain dan tak ada sumber lain yang mencatatnya aktif →
+      // arsip (arsipDiscordPerGame); ditulis lagi sesudahnya → tampil lagi.
+      if (!aktif && matiOlehVote(divote, g, k.kode, k.sejak)) continue;
       // `kembar` = kode aktif LAIN yang ejaannya cuma beda tanda baca atau
       // singkatan dari kode resmi ini — sumber yang berbeda mencatat kode yang
       // sama dengan ejaan masing-masing (Anime Eternal: RoCodes "Update60Part4",

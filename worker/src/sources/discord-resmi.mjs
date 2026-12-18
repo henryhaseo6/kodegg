@@ -22,6 +22,7 @@ import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame, modeGame } from "../discord-sumber.mjs";
 import { modeKurung, tanpaLabelMode } from "../discord-mode.mjs";
 import { TINGKAT_KUOTA, infoKuota, bukanKode } from "../discord-kode.mjs";
+import { petaVote, matiOlehVote } from "../vote-kuota.mjs";
 import { BAHASA_SITUS } from "../discord-bahasa.mjs";
 import { jumlahSaja, konfirmasiTertahan } from "../discord-ocr.mjs";
 
@@ -105,7 +106,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       // Mati: masa berlakunya lewat, kalah oleh "old codes are expired", atau
       // pengumuman manual yang DIKETAHUI sudah mati walau tanpa tanggal
       // (`mati`: kupon "first 5,000 only" yang sudah berbulan-bulan lewat).
-      const olehVote = divote.has(`${g}:${String(k.code).toLowerCase()}`);
+      const olehVote = matiOlehVote(divote, g, k.code, p.waktu); // diumumkan ulang sesudah itu → hidup lagi
       if (olehVote) item.divote = true;
       const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati || olehVote;
       // Pengumuman yang lebih baru menang: buang entri lama kode yang sama —
@@ -172,7 +173,7 @@ export async function fetchDiscordResmi({ games, feedPath, itemLain = [], votePa
   const vote = votePath ? await bacaVoteKuota(votePath) : {};
   const feed = await bacaFeed(feedPath);
   if (itemLain.length && feed.pesan?.length) feed.pesan = konfirmasiTertahan(feed.pesan, itemLain);
-  const { aktif, lama, mati, habis } = kodeDiscord(feed, { platform: "mobile", now, divote: new Set(Object.keys(vote)) });
+  const { aktif, lama, mati, habis } = kodeDiscord(feed, { platform: "mobile", now, divote: petaVote(vote) });
   // Game yang SATU-SATUNYA sumbernya Discord resmi (games.mjs codeSource "discord",
   // mis. The Legend of Neverland sejak redeem-code-tracker dicabut 17 Des 2026):
   // feed meng-cover gamenya, supaya kode yang tak lagi diumumkan bisa diarsip.

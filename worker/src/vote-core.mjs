@@ -116,6 +116,22 @@ export async function ringkas(db, g, now = Date.now()) {
   return { counts, label, rinci };
 }
 
+/**
+ * Kode yang di-✕ banyak pemain di SELURUH situs (14 hari): [[g, kode, perangkat ✕,
+ * jaringan ✕, perangkat ✓]]. Satu kueri untuk bot, pengganti ratusan permintaan per
+ * halaman. Hanya angka; hash IP & UUID tetap di database.
+ */
+export async function gagalMassal(db, { perangkat = 10, jaringan = 10 } = {}, now = Date.now()) {
+  const { results } = await db
+    .prepare(
+      `SELECT g, c, SUM(v = -1) AS x, COUNT(DISTINCT CASE WHEN v = -1 THEN ip END) AS j, SUM(v = 1) AS ok
+         FROM vote WHERE at > ? GROUP BY g, c HAVING x >= ? AND j >= ? ORDER BY x DESC LIMIT 500`,
+    )
+    .bind(now - JENDELA_RINCI_MS, perangkat, jaringan)
+    .all();
+  return (results ?? []).map((r) => [r.g, r.c, Number(r.x), Number(r.j), Number(r.ok)]);
+}
+
 /** Hitungan per kode untuk satu game: { KODE: [jalan, gagal] } (7 hari). */
 export const hitung = async (db, g, now = Date.now()) => (await ringkas(db, g, now)).counts;
 

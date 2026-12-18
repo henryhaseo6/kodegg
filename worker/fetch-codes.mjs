@@ -326,6 +326,10 @@ async function main() {
       if (!c.code || c.perm || c.bulk || editorialSaja(c)) return false;
       if (c.firstSeenAt === now) return true;
       const p = aktifDulu.get(codeKey(c, true));
+      // Sumber keduanya pengumuman Discord LAMA (SXSTENSURA: diumumkan 1 Des, dikonfirmasi
+      // 18 Des) → kodenya bukan baru, jangan dikabarkan.
+      const diumumkan = [...dc.items, ...dc.lama].find((d) => d.game === c.game && String(d.code).toLowerCase() === c.code.toLowerCase())?.date;
+      if (diumumkan && Date.now() - Date.parse(diumumkan) > 7 * 864e5) return false;
       return !!p && editorialSaja(p) && Date.now() - Date.parse(c.firstSeenAt) <= KONFIRMASI_MS;
     })
     .map((c) => ({ code: c.code, game: c.game, gameName: c.gameName ?? c.game, reward: c.reward ?? "" }));

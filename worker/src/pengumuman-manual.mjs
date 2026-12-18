@@ -131,9 +131,9 @@ export const PENGUMUMAN_MANUAL = [
   // Sword x Staff — #gift-code (screenshot pemilik situs 17 Des 2026). Kode
   // mingguan; sumber utamanya (redeem-code-tracker) beku sejak 19 Nov, jadi
   // GERALD (aktif s.d. 22 Des) dan FREYA tak pernah masuk data. SXSTENSURA
-  // (kolaborasi Tensura, 1 Des) SENGAJA tak ditulis: tanpa masa berlaku dan
-  // sudah 16 hari — sebagai entri baru ia akan dikirim sebagai notifikasi
-  // "kode baru" padahal mungkin sudah mati.
+  // (kolaborasi Tensura, 1 Des, tanpa masa berlaku) baru ditulis 18 Des atas
+  // permintaan pemilik situs, setelah game.guide mencatatnya aktif; tak dikabarkan
+  // sebagai kode baru (fetch-codes: pengumuman >7 hari).
   {
     game: "sxs", platform: "mobile", waktu: "2026-12-15T11:55:27Z", server: "Sword x Staff #🎁 | gift-code",
     url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1582365471863345272",
@@ -143,6 +143,11 @@ export const PENGUMUMAN_MANUAL = [
     game: "sxs", platform: "mobile", waktu: "2026-12-08T11:46:44Z", server: "Sword x Staff #🎁 | gift-code",
     url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1579826563283816481",
     teks: "Gift Code Rewards\nDear Adventurers,\n\nWe have prepared a special gift code for all players! Claim your rewards before the expiration time.\n\nGift Code:  FREYA\nValid Period: Until December 15, 00:00 (UTC-5)\n iOS users redeem codes click here",
+  },
+  {
+    game: "sxs", platform: "mobile", waktu: "2026-12-01T10:26:52Z", server: "Sword x Staff #🎁 | gift-code",
+    url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1577269749593669672",
+    teks: "To celebrate the launch of the Sword × Staff x That Time I Got Reincarnated as a Slime Collab, we're dropping a sweet Gift Code for all our Adventurers!\n\n■ Gift Code: SXSTENSURA\n\n■ How to Redeem:\niOS: Redeem your Gift Code on our website: https://webcp01.boltray.com/zjcs/act/202607/exch/\nOther platforms: Log into the game and go to Home > Main Menu (bottom-right corner) > User Center > Gift Code.",
   },
   // ── ARSIP: kode Discord resmi yang SUDAH MATI dan belum pernah masuk data kita
   // (screenshot pemilik situs 17 Des 2026; permintaan: arsip jadi database lengkap).
