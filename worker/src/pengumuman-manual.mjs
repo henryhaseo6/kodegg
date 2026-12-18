@@ -91,6 +91,10 @@ export const PENGUMUMAN_MANUAL = [
   // Kode berkuota kecil ("มี 40,000 สิทธิ์") = segeraMati: hanya mengonfirmasi.
   // NOSLEEP (5.000 klaim, habis 11 Des) ditulis untuk ARSIP.
   ...[
+    // Screenshot & tautan pemilik situs 18 Des 2026.
+    { waktu: "2026-12-18T09:20:02Z", id: "1583413525252939827", dariTeks: true,
+      teks: "EN Hungry for codes? Here you go! Code HIWCODE, first 50,000 players only, one use per player, until 25 Dec 16:15 (Thai time): 4 auto-fishing tickets (2 h each), Land ×2 card 1 h, Sea ×2 card 1 h, 10 bail cards. The auto tickets and ×2 cards keep counting after you leave the game.",
+      kode: [{ code: "HIWCODE", reward: "4 auto-fishing tickets (2 h each), Land ×2 card 1 h, Sea ×2 card 1 h, 10 bail cards" }] },
     { waktu: "2026-12-15T18:40:21Z", id: "1582467369769500916", dariTeks: true,
       teks: "EN Thank you for 30 million visits! Code THX30M, no player limit, one use per player, until 30 Dec 01:37 (Thai time): auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
       kode: [{ code: "THX30M", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
