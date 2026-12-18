@@ -35,6 +35,7 @@ import { codeKey } from "./src/normalize.mjs";
 // konsep "Kode Redeem". src/sources/gamerpower.mjs disimpan untuk kemungkinan
 // halaman "Giveaway" terpisah nanti.
 import { mergeWithPrevious } from "./src/archive.mjs";
+import { buangSalahCatat } from "./src/salah-catat.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/codes.json");
@@ -166,6 +167,7 @@ async function main() {
   const kunciLain = new Set(itemLain.map((x) => `${x.game}:${String(x.code).toLowerCase()}`));
   const habisArsip = (dc.habisItems ?? []).filter((x) => !kunciLain.has(`${x.game}:${String(x.code).toLowerCase()}`));
   const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems, ...dc.expiredItems, ...habisArsip];
+  for (const daftar of [freshItems, freshArchive]) daftar.splice(0, daftar.length, ...buangSalahCatat(daftar));
   const beforeExpiryFilter = freshItems.length;
   freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item, true)));
 
@@ -199,6 +201,8 @@ async function main() {
       prev[bagian] = sah;
     }
   }
+  // Yang jelas BUKAN kode game itu (salah-catat.mjs) juga dibuang, tak diarsip.
+  for (const bagian of ["active", "archive"]) if (prev[bagian]) prev[bagian] = buangSalahCatat(prev[bagian]);
   if (pindah.size) {
     // Pindahkan juga riwayatnya. Bila kode itu sudah ada di game resmi, yang
     // tertua (firstSeenAt paling awal) dipertahankan; entri lain tak disentuh.

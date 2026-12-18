@@ -187,6 +187,14 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
       // di versi worker lebih baru) — entri arsip lama ikut diperkaya, tak beku.
       if (!existing.date && item.date) existing.date = item.date;
       if (!existing.reward && item.reward) existing.reward = item.reward;
+      // Tanggal mati yang dulu tak diketahui (diarsip ≤2 jam sejak pertama terlihat, lihat
+      // archiveDeathDate di situs), lalu pengumuman developer menyebut masa berlakunya
+      // (The Legend of Neverland BlackCat & Bloom3rd, 18 Des 2026).
+      const diarsip = Date.parse(existing.expiredAt ?? ""), terlihat = Date.parse(existing.firstSeenAt ?? "");
+      if (item.expiredBy === "sumber" && kedaluwarsa(item) && !existing.endsAt && Math.abs(diarsip - terlihat) < 2 * 36e5) {
+        existing.endsAt = item.endsAt;
+        existing.expiredAt = item.endsAt;
+      }
       // Vonis PRIMER mengunci (audit masalah 13, 16 Des 2026). Alasan arsip dulu
       // tak pernah diperbarui, jadi kode yang diarsip lewat jalur lemah (hilang,
       // sepi-den, cek-mandek, editorial, atau entri lama tanpa alasan) tetap

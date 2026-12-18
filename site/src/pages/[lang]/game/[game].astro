@@ -22,7 +22,9 @@ import "../../../styles/gamepage.css";
 import EventModal from "../../../components/EventModal.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import RelatedGames from "../../../components/RelatedGames.astro";
+import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
+import { catatanGame } from "../../../lib/catatan.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { relatedMobile } from "../../../lib/related.mjs";
 import { LANGS, t } from "../../../lib/i18n.mjs";
@@ -82,7 +84,8 @@ const related = relatedMobile(await loadCatalog(), gid).map((g) => ({
 // berguna — tapi "0 kode aktif" tanpa penjelasan terbaca sebagai "kebetulan
 // lagi kosong, cek lagi besok". Padahal besok pun tak akan ada.
 const pensiun = gameMeta.pensiun ?? null;
-const updateResmi = pensiun ? [] : await loadUpdateGame(gid);
+const catatan = pensiun ? null : catatanGame(gid);
+const updateResmi = pensiun ? [] : await loadUpdateGame(gid, catatan);
 const pensiunSejak = pensiun?.sejak
   ? new Date(pensiun.sejak).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" })
   : null;
@@ -367,6 +370,8 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
         )}
 
         <UpdateResmi lang={lang} daftar={updateResmi} />
+
+        {catatan && <CatatanGame lang={lang} nama={gameMeta.name} catatan={catatan} kode={[...resmi, ...lain]} />}
 
         <!-- ARSIP — disimpan sebagai database, tidak dihapus -->
         {archRows.length > 0 && (

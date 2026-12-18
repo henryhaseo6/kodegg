@@ -95,3 +95,21 @@ test("Ragdoll Soccer: kode di channel resmi tampil tanpa CEK DULU; semua kode di
   const ditulis = Object.fromEntries(semuaCatatan())["ragdoll-soccer"].update.flatMap((u) => u.kode);
   assert.deepEqual(ditulis.filter((k) => !ada.has(k)), []);
 });
+
+test("The Legend of Neverland: kode dan angka di catatan cocok dengan riwayat pengumuman resmi", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const kode = pesanManual().filter((p) => p.game === "tlon").map((p) => ({ ...p.kode[0], hari: p.kode[0].endsAt ? (Date.parse(p.kode[0].endsAt) - Date.parse(p.waktu)) / 864e5 : null, waktu: p.waktu }));
+  const c = Object.fromEntries(semuaCatatan()).tlon;
+  const ada = new Set(kode.map((k) => k.code));
+  for (const l of ["id", "en"]) {
+    assert.match(c.ringkas[l], new RegExp(`\\b${kode.length}\\b`));
+    for (const b of c.angka[0].baris) for (const k of b[l].split(": ")[1].replace(/\.$/, "").split(", ")) assert.ok(ada.has(k), `${k} tak tercatat`);
+  }
+  // "Berapa lama kodenya berlaku"
+  const tgl = kode.filter((k) => k.hari != null);
+  const akhirBulan = tgl.filter((k) => new Date(Date.parse(k.endsAt) + 1000).getUTCDate() === 1);
+  assert.deepEqual([tgl.length, akhirBulan.length], [90, 78]);
+  assert.ok(tgl.filter((k) => k.hari > 30).length >= tgl.length / 2, "separuh >30 hari");
+  for (const k of ["OVERLORD", "OreRebe", "bclover"]) assert.equal(Math.round(tgl.find((x) => x.code === k).hari) <= 7, true, k);
+  for (const p of c.panduan.daftar) assert.ok(/^https:\/\/docs\.google\.com\//.test(p.url) && p.id && p.en && p.oleh);
+});
