@@ -692,7 +692,8 @@ function buildCandidates() {
     // ke-discover sekaligus → firstSeenAt semua baru walau kodenya lama; kalau
     // pakai max(date,firstSeenAt) SEMUA keitung "fresh" → spam video 100+ kode.
     // c.date bedain kode genuine-baru (tgl rilis baru) vs archive (tgl rilis lama).
-    const fresh = active.filter((c) => { const d = Date.parse(c.date ?? "") || 0; return d > 0 && nowMs - d <= FRESH_MS && !c.perm; });
+    // Kode Den tak bertanggal rilis, tapi yang baru keluar membawa jam ditemukannya (denSejak).
+    const fresh = active.filter((c) => { const d = Date.parse(c.date ?? c.denSejak ?? "") || 0; return d > 0 && nowMs - d <= FRESH_MS && !c.perm; });
     if (fresh.length === 0) continue;
     const freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "", ...ketKode(c) }));
     out.push({

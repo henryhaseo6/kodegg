@@ -330,6 +330,10 @@ function mergeCodes(perSource) {
         const hadiah = hadiahTanpaCatatan(c.reward);
         if ((!it.reward || isGeneric(it.reward)) && hadiah && !isGeneric(hadiah)) it.reward = hadiah;
         if (!it.date && c.date) it.date = c.date;
+        // Jam kode ditemukan Den — SENGAJA field sendiri, bukan `date`: ia memberi badge BARU,
+        // urutan, dan video, tapi tak ikut "kode baru" (`newly`) yang mengirim notif & memicu
+        // deploy (jatah Cloudflare 500/bulan, keputusan pemilik situs 18 Des 2026).
+        if (!it.denSejak && c.denSejak) it.denSejak = c.denSejak;
         if (!it.endsAt && c.endsAt) it.endsAt = c.endsAt;
         // check (Roblox Den "CHECK"): ragu bila SEMUA sumber ragu; hilang begitu
         // ADA sumber yg daftarin TANPA check (confident) → confident/verified menang.
@@ -1324,7 +1328,7 @@ async function main() {
     // Terjadi pada `altCode` 5 Agu 2026: merge-nya benar, tapi 0 dari 5.929 kode
     // membawanya sampai ke data. Kalau menambah field baru di mergeCodes,
     // TAMBAHKAN JUGA DI SINI.
-    const mk = (c, extra) => ({ game: id, gameName: name, source: c.sources[0], sources: c.sources, sourceUrls: c.sourceUrls, code: c.code, ...(c.altCode ? { altCode: c.altCode } : {}), reward: c.reward, date: c.date, ...(c.srcNew ? { srcNew: true } : {}), ...(c.srcNewAt > 0 ? { srcNewAt: c.srcNewAt } : {}), ...extra });
+    const mk = (c, extra) => ({ game: id, gameName: name, source: c.sources[0], sources: c.sources, sourceUrls: c.sourceUrls, code: c.code, ...(c.altCode ? { altCode: c.altCode } : {}), reward: c.reward, date: c.date, ...(c.denSejak ? { denSejak: c.denSejak } : {}), ...(c.srcNew ? { srcNew: true } : {}), ...(c.srcNewAt > 0 ? { srcNewAt: c.srcNewAt } : {}), ...extra });
 
     const fActive = [];
     const archFromActive = [];

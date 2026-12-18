@@ -177,7 +177,13 @@ export async function fetchRobloxDen(slug) {
     // srcNew = Den menandainya "NEW CODE". Den tak memberi tanggal rilis, jadi
     // penanda ini satu-satunya cara membedakan kode yang baru ia tambahkan dari
     // ratusan kode lama di halaman yang sama.
-    const item = { code, reward: reward(rw), date: null, endsAt: null, ...(check ? { check: true } : {}), ...(srcNew ? { srcNew: true } : {}) };
+    // "Just released" (Des 2026): kode yang belum diuji Den membawa jam ditemukannya,
+    // data-found-at="2026-12-17T23:09:02.075Z". Hilang begitu statusnya berubah, jadi
+    // archive.mjs yang mengingatnya. Dari 76 kode yang punya pembanding, 75 cocok (≤3 hari)
+    // dengan tanggal RoCodes / deskripsi game (diukur 18 Des 2026).
+    const temu = m[2] === "false" ? Date.parse(after.match(/data-found-at="([^"]+)"/i)?.[1] ?? "") : NaN;
+    const denSejak = temu > 0 && temu <= Date.now() ? new Date(temu).toISOString() : null;
+    const item = { code, reward: reward(rw), date: null, endsAt: null, ...(check ? { check: true } : {}), ...(srcNew ? { srcNew: true } : {}), ...(denSejak ? { denSejak } : {}) };
     if (m[2] === "false") active.push(item);
     else archive.push(item);
   }
