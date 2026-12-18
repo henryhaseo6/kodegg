@@ -9038,7 +9038,7 @@
   "collectible": {
    "tulis": "Collectible",
    "pertama": 1795280772791,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-18"
   },
   "smallchanges": {
    "tulis": "smallchanges",
@@ -37925,7 +37925,7 @@
   "collectible": {
    "tulis": "collectible",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-11",
+   "terakhir": "2026-12-18",
    "awal": true
   },
   "refine": {
@@ -55974,6 +55974,27 @@
    "tulis": "burp",
    "pertama": 1797023192472,
    "terakhir": "2026-12-18"
+  },
+  "photo": {
+   "tulis": "photo",
+   "pertama": 1797631683362,
+   "terakhir": "2026-12-18"
+  },
+  "meow": {
+   "tulis": "Meow",
+   "pertama": 1797631683362,
+   "terakhir": "2026-12-18"
+  },
+  "coffee": {
+   "tulis": "coffee",
+   "pertama": 1797631683362,
+   "terakhir": "2026-12-18",
+   "sudahPunya": true
+  },
+  "laugh": {
+   "tulis": "laugh",
+   "pertama": 1797631683362,
+   "terakhir": "2026-12-18"
   }
  },
  "snipers-vs-runners": {
@@ -69162,7 +69183,7 @@
   "collectible": {
    "tulis": "collectible",
    "pertama": 1786755979972,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-18"
   },
   "dumplings": {
    "tulis": "Dumplings",

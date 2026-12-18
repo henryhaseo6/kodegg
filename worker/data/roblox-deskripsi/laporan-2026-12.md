@@ -1673,3 +1673,19 @@ Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (2):** Momo City (game baru dipantau / potret pertama) · Slayers 2 (berubah +2/−2 baris)
 
+## 2026-12-18 22:08 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 4 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### +1 Sukuna Evolution · 202 pemain · [deskripsi](https://www.roblox.com/games/76658223549414/)
+Versi 2026-12-18 22:03 UTC · berubah +1/−1 baris
+  + `🗿 WORLD 7 (SOLO LEVELING) IS OUT NOW!`
+  − `🐉 WORLD 6 (DRAGON BALL) IS OUT NOW!`
+Kode:
+- **KAMEHAMEHA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **DRAGONBALLZ** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **SUKUNA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KINGOFCURSES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Empat kode diambil dari baris 'CODES:' tanpa keterangan hadiah.
+
+**Tanpa kode & tanpa catatan (4):** Anime Card Clash (berubah +1/−1 baris) · Dandy's World (berubah +1/−1 baris) · Slayers 2 (berubah +2/−2 baris) · The Presentation Experience (berubah +9/−4 baris)
+
