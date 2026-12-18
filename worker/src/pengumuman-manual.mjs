@@ -202,6 +202,8 @@ export const PENGUMUMAN_MANUAL = [
   // Kode-kode lain di screenshot pemilik situs sudah ada di data (RoCodes/Den);
   // dua pengumuman terbaru ini belum.
   ...[
+    { waktu: "2026-12-18T13:27:08Z", id: "1583475708087509195",
+      teks: "Our Trading api is coming back online you should be able to use bundles, we also fixed some other bugs\nUse Code: `MAJORBUGFIXESCHRISTMAS`\n\nGame Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders" },
     // 18 Des 2026 12:32 UTC — kode update CHRISTMAS P1. Tak sampai ke feed, sedangkan
     // pengumuman updatenya sendiri (1583458521884925952) sampai: pesan ini tak di-Publish.
     { waktu: "2026-12-18T12:32:03Z", id: "1583461846449524954",
