@@ -38,6 +38,8 @@ async function gh(method, path, body) {
 
 async function main() {
   const feed = await readFile(FEED, "utf8").then(JSON.parse).catch(() => ({ pesan: [] }));
+  // Kode yang muncul di channel update-resmi* (baca-update.mjs): channel itu bukan sumber kode.
+  const nyasar = await readFile(resolve(dirname(FEED), "update-resmi.json"), "utf8").then((x) => JSON.parse(x).kodeNyasar ?? [], () => []);
   const kita = await kodeKita().catch(() => null);
   const teks = await readFile(resolve(dirname(FEED), "discord-teks.json"), "utf8").then((x) => JSON.parse(x).teks, () => null);
   const opsi = {
@@ -51,7 +53,7 @@ async function main() {
   try {
     desk = { kodeAi: JSON.parse(await readFile(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), "utf8")), terkini: await bacaTerkini(DATA), roblox: bacaRoblox(DATA) };
   } catch (e) { console.log(`alarm cek-kode: deskripsi Roblox dilewati — ${String(e.message ?? e).slice(0, 120)}`); }
-  const rencana = (issues) => [...rencanaCekKode(feed.pesan, issues, opsi), ...(desk ? rencanaCekDeskripsi({ ...desk, issues, mention: opsi.mention, runUrl: opsi.runUrl }) : [])];
+  const rencana = (issues) => [...rencanaCekKode([...feed.pesan, ...nyasar], issues, opsi), ...(desk ? rencanaCekDeskripsi({ ...desk, issues, mention: opsi.mention, runUrl: opsi.runUrl }) : [])];
   if (kering) {
     const r = rencana([]);
     console.log(`alarm cek-kode (kering — GitHub tak disentuh): ${r.length} perlu dicek`);

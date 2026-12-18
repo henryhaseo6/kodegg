@@ -1,0 +1,44 @@
+---
+// "Update terbaru" di halaman game: ringkasan pengumuman Discord resmi (lib/update-resmi.mjs).
+interface Props { lang: "id" | "en"; daftar: any[] }
+const { lang, daftar } = Astro.props;
+const id = lang === "id";
+const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
+const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EVENT" };
+---
+
+{daftar.length > 0 && (
+  <section aria-labelledby="gp-upd">
+    <div class="gp-sh">
+      <h2 id="gp-upd">{id ? "Update terbaru" : "Latest updates"}</h2>
+      <span class="gp-fill"></span>
+      <span class="gp-hint">{id ? "diringkas otomatis dari Discord resmi developer" : "summarised automatically from the developer's Discord"}</span>
+    </div>
+    <div class="ur">
+      {daftar.map((u) => (
+        <article>
+          <div class="ur-k"><time datetime={u.waktu}>{tgl(u.waktu)}</time><span>{JENIS[u.jenis]}</span></div>
+          <div>
+            <h3>{u.judul[lang]}</h3>
+            <p>{u.isi[lang]}{u.url && <>{" "}<a href={u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a></>}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .ur { padding: 2px 20px 8px; max-width: 820px; font-family: "Satoshi", system-ui, sans-serif; }
+  .ur article { display: grid; grid-template-columns: 110px 1fr; gap: 2px 16px; padding: 14px 0; }
+  .ur article + article { border-top: 1px solid var(--line); }
+  .ur-k { display: flex; flex-direction: column; gap: 4px; font-family: var(--mono); font-size: 12px; line-height: 1.7; color: var(--muted); }
+  .ur-k span { font-size: 11px; letter-spacing: 0.06em; color: var(--faint); }
+  .ur h3 { margin: 0 0 4px; font-family: "Space Grotesk", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.4; color: #fff; }
+  .ur p { margin: 0; font-size: 15px; line-height: 1.65; color: #b7c1cd; }
+  .ur a { color: var(--acc2); }
+  @media (max-width: 640px) {
+    .ur article { grid-template-columns: 1fr; }
+    .ur-k { flex-direction: row; align-items: baseline; gap: 12px; }
+  }
+</style>

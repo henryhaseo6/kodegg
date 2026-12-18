@@ -144,6 +144,16 @@ jobs:
             "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" "" "@$GITHUB_REPOSITORY_OWNER" > "$RUNNER_TEMP/isi.md"
           gh issue create --title "[BACA DESKRIPSI] Claude API gagal" --label deskripsi-api --body-file "$RUNNER_TEMP/isi.md"
 
+      # Pengumuman update/event dari Discord resmi → ringkasan di halaman game (src/update-resmi.mjs).
+      - name: Ringkas update game dari Discord resmi (Claude API)
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node worker/baca-update.mjs
+
       # Kode yang tak terbaca dengan yakin → GitHub Issue berlabel cek-kode (email ke pemilik)
       # untuk dicek manual: pengumuman Discord (game tak jelas, bacaan OCR ragu/gagal, kandidat
       # ditolak) dan deskripsi Roblox (`ragu` dari AI). Sesudah kedua pembacanya jalan, supaya

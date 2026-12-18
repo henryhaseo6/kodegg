@@ -160,15 +160,18 @@ async function apiGet(path, { token, fetchImpl }) {
 // kode-resmi, kode-resmi-2, … di server KodeGG; bot membaca semuanya.
 export const NAMA_FEED = /^kode-resmi/;
 
-/** ID semua channel feed di server tempat `channel` berada (channel itu sendiri selalu ikut). */
-export async function channelFeed({ token, channel, fetchImpl = fetch }) {
+/**
+ * ID semua channel feed di server tempat `channel` berada (channel itu sendiri selalu ikut).
+ * `nama` lain (update-resmi*, lihat update-resmi.mjs) → hanya channel yang namanya cocok.
+ */
+export async function channelFeed({ token, channel, nama = NAMA_FEED, fetchImpl = fetch }) {
   const c = await apiGet(`/channels/${channel}`, { token, fetchImpl });
   const semua = await apiGet(`/guilds/${c.guild_id}/channels`, { token, fetchImpl });
   const feed = semua
-    .filter((x) => (x.type === 0 || x.type === 5) && NAMA_FEED.test(x.name ?? ""))
+    .filter((x) => (x.type === 0 || x.type === 5) && nama.test(x.name ?? ""))
     .sort((a, b) => (a.position ?? 0) - (b.position ?? 0))
     .map((x) => x.id);
-  return feed.includes(channel) ? feed : [channel, ...feed];
+  return nama !== NAMA_FEED || feed.includes(channel) ? feed : [channel, ...feed];
 }
 
 /** Satu pesan channel feed (URL gambarnya segar). */
