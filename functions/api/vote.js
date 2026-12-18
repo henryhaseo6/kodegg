@@ -10,9 +10,12 @@
 //                                              label: { KODE: {s:"gagal",n,dari} | {s:"jalan",t} } }
 //        (`label` dari suara TERBARU — lihat statusSuara; `counts` tetap total 7 hari)
 //        + rinci: { KODE: [perangkat ✕, jaringan ✕, perangkat ✓] } 14 hari (hanya kode ber-✕)
+//   GET  /api/vote?gagal=1  → { ok, gagal: [[halaman, KODE, perangkat ✕, jaringan ✕, perangkat ✓]] }
+//        (kode ber-✕ massal di seluruh situs, untuk bot: worker/baca-vote-kuota.mjs)
 //   POST /api/vote  { g, c, v: 1|-1|0, d }  → simpan / ubah / cabut suara
 
-import { pastikanSkema, ringkas, simpan, kodeAktif, sahGame } from "../../worker/src/vote-core.mjs";
+import { pastikanSkema, ringkas, gagalMassal, simpan, kodeAktif, sahGame } from "../../worker/src/vote-core.mjs";
+import { AMBANG_PERANGKAT, AMBANG_JARINGAN } from "../../worker/src/vote-kuota.mjs";
 import { hashIp, garamIp, muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
 import { pastikanRiwayat, catat } from "../../worker/src/riwayat-core.mjs";
 
@@ -31,6 +34,15 @@ const kunciCache = (origin, g) => new Request(`${origin}/api/vote?g=${encodeURIC
 export async function onRequestGet({ request, env }) {
   if (!env.DB) return jawab({ ok: false, alasan: "db" }, 503);
   const url = new URL(request.url);
+  if (url.searchParams.get("gagal") === "1") {
+    const kunciG = new Request(`${url.origin}/api/vote?gagal=1`, { method: "GET" });
+    const adaG = await caches.default.match(kunciG);
+    if (adaG) return adaG;
+    await pastikanSkema(env.DB);
+    const resG = jawab({ ok: true, gagal: await gagalMassal(env.DB, { perangkat: AMBANG_PERANGKAT, jaringan: AMBANG_JARINGAN }) }, 200, { "cache-control": "public, max-age=600" });
+    await caches.default.put(kunciG, resG.clone());
+    return resG;
+  }
   const g = url.searchParams.get("g") ?? "";
   if (!sahGame(g)) return jawab({ ok: false, alasan: "g" }, 400);
   // Cache tepi 60 detik per game: satu kueri D1 per menit per halaman ramai.

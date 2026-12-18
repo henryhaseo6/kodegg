@@ -541,3 +541,22 @@ test("label mode dari situs editorial memindahkan kode ke game yang benar (memup
   // Hadiah sungguhan tetap utuh, hanya labelnya yang lepas.
   assert.equal(lepasLabelMode([it("X1", "Diamonds ×500 (Companions)", "afkac")])[0].reward, "Diamonds ×500");
 });
+
+test("vote: kode resmi tanpa tanggal diarsipkan, diumumkan ulang → hidup lagi", async () => {
+  const { pilihMati, petaVote, matiOlehVote } = await import("../src/vote-kuota.mjs");
+  const now = Date.parse("2026-12-18T00:00:00Z");
+  const calon = [{ game: "sxs", code: "SXSTENSURA", kunci: "game/sword-x-staff", dari: "discord" }, { game: "x", code: "Desk1", kunci: "roblox/x", dari: "deskripsi", sejak: "2026-12-01T00:00:00Z" }, { game: "x", code: "AMAN", kunci: "roblox/x", dari: "deskripsi" }];
+  const suara = { SXSTENSURA: [12, 11, 2], Desk1: [10, 10, 0], AMAN: [12, 11, 40] };
+  const baru = pilihMati(calon, (c) => suara[c.code], {}, now);
+  assert.deepEqual(Object.keys(baru), ["sxs:sxstensura", "x:desk1"]);
+  assert.equal(baru["x:desk1"].dari, "deskripsi");
+  const peta = petaVote(baru);
+  assert.equal(matiOlehVote(peta, "x", "DESK1", "2026-12-01T00:00:00Z"), true);
+  assert.equal(matiOlehVote(peta, "x", "Desk1", "2026-12-20T00:00:00Z"), false, "ditulis lagi sesudah vote");
+  const p = (id, waktu) => ({ id, game: "sxs", platform: "mobile", waktu, kode: [{ code: "SXSTENSURA", reward: null, endsAt: null }] });
+  const aktif = (pesan) => [...kodeDiscord({ pesan }, { platform: "mobile", now: Date.parse("2026-12-21T00:00:00Z"), manual: [], divote: peta }).aktif.values()].flat().map((k) => k.code);
+  assert.deepEqual(aktif([p("1", "2026-12-01T10:00:00Z")]), []);
+  assert.deepEqual(aktif([p("1", "2026-12-01T10:00:00Z"), p("2", "2026-12-20T10:00:00Z")]), ["SXSTENSURA"]);
+  // Suara lama tak langsung mematikannya lagi.
+  assert.deepEqual(pilihMati(calon, (c) => suara[c.code], baru, now + 864e5), {});
+});

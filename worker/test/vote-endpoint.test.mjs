@@ -71,3 +71,18 @@ test("ditolak: situs lain, bukan JSON, kode tak aktif/palsu, game tak sah", asyn
   assert.equal((await get(e, "game/../x")).status, 400);
   assert.deepEqual((await get(e, "game/genshin-impact")).body.counts, {});
 });
+
+test("GET ?gagal=1: kode ber-✕ massal di seluruh situs, hanya yang lolos ambang perangkat & jaringan", async () => {
+  toko.clear();
+  const e = env();
+  await onRequestGet({ request: new Request(`${O}/api/vote?g=game/genshin-impact`), env: e }); // buat tabel
+  const isi = async (g, c, n, jaringan, v = -1, awal = 0) => {
+    for (let i = 0; i < n; i++) await e.DB.prepare("INSERT INTO vote (g, c, dev, ip, v, at) VALUES (?, ?, ?, ?, ?, ?)").bind(g, c, `d${awal + i}-${c}`, `ip${i % jaringan}`, v, Date.now() - 3600e3).run();
+  };
+  await isi("roblox/blox-fruits", "Mati!", 12, 11);
+  await isi("roblox/blox-fruits", "Mati!", 3, 3, 1, 100);
+  await isi("game/genshin-impact", "SATUWIFI", 30, 2);
+  await isi("game/genshin-impact", "SEDIKIT", 5, 5);
+  const r = await (await onRequestGet({ request: new Request(`${O}/api/vote?gagal=1`), env: e })).json();
+  assert.deepEqual(r, { ok: true, gagal: [["roblox/blox-fruits", "Mati!", 12, 11, 3]] });
+});

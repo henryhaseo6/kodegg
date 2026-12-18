@@ -21,6 +21,7 @@ import { saringSusulan } from "./video/susulan.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
+import { petaVote } from "./src/vote-kuota.mjs";
 import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "./video/kode-discord.mjs";
 import { kodeDeskripsiUntukVideo } from "./video/kode-deskripsi.mjs";
 import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
@@ -736,7 +737,7 @@ function buildCandidates() {
   const feedDc = readJSON(resolve(DATA, "discord-feed.json"), null);
   const voteDc = readJSON(resolve(DATA, "vote-kuota.json"), {}).mati ?? {};
   const dariDc = [];
-  for (const [id, kode] of kodeDiscordUntukVideo(feedDc, { now: nowMs, divote: new Set(Object.keys(voteDc)) })) dariDc.push(...masukkanResmi(id, kode));
+  for (const [id, kode] of kodeDiscordUntukVideo(feedDc, { now: nowMs, divote: petaVote(voteDc) })) dariDc.push(...masukkanResmi(id, kode));
   if (dariDc.length) console.log(`[discord] ${dariDc.length} kode resmi Discord (≤48 jam) masuk kandidat video: ${dariDc.slice(0, 8).join(", ")}${dariDc.length > 8 ? ", …" : ""}`);
 
   // ROBLOX — KODE RESMI DARI DESKRIPSI GAME (lihat video/kode-deskripsi.mjs),
@@ -872,7 +873,7 @@ function infoDiscord() {
   try {
     const feed = readJSON(resolve(DATA, "discord-feed.json"), null);
     const vote = readJSON(resolve(DATA, "vote-kuota.json"), {}).mati ?? {};
-    const divote = new Set(Object.keys(vote));
+    const divote = petaVote(vote);
     _infoDc = new Map([...infoKodeDiscord(feed, { divote }), ...infoKodeDiscord(feed, { divote, platform: "mobile" })]);
   } catch (e) {
     console.log(`[discord] keterangan kode tak terbaca: ${e.message}`);
