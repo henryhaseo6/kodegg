@@ -109088,5 +109088,238 @@
    "pertama": 1797574275633,
    "terakhir": "2026-12-18"
   }
+ },
+ "dont-brake": {
+  "trio": {
+   "tulis": "trio",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "4-player": {
+   "tulis": "4-player",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "teammate": {
+   "tulis": "teammate",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  }
+ },
+ "build-a-ball": {
+  "knight": {
+   "tulis": "KNIGHT",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "archer": {
+   "tulis": "ARCHER",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "gambler": {
+   "tulis": "GAMBLER",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "existing": {
+   "tulis": "EXISTING",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "shields": {
+   "tulis": "shields",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "cannons": {
+   "tulis": "cannons",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "axes": {
+   "tulis": "axes",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "daggers": {
+   "tulis": "daggers",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "togi": {
+   "tulis": "Togi",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "miner": {
+   "tulis": "Miner",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "berserker": {
+   "tulis": "Berserker",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "pedestals": {
+   "tulis": "pedestals",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  }
+ },
+ "1-stand-evolution": {
+  "dropped": {
+   "tulis": "dropped",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "user": {
+   "tulis": "user",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  }
+ },
+ "pogo-over-tsunami": {
+  "pogo": {
+   "tulis": "Pogo",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "sticks": {
+   "tulis": "Sticks",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "instant": {
+   "tulis": "Instant",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "interbyte": {
+   "tulis": "Interbyte",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  }
+ },
+ "village-incremental": {
+  "mushrooms": {
+   "tulis": "Mushrooms",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "mushroom": {
+   "tulis": "Mushroom",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "coconuts": {
+   "tulis": "Coconuts",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "fountains": {
+   "tulis": "Fountains",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "gorilla": {
+   "tulis": "Gorilla",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "temple": {
+   "tulis": "Temple",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "traveling": {
+   "tulis": "Traveling",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  }
+ },
+ "deceive": {
+  "video": {
+   "tulis": "video",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "bug-reports": {
+   "tulis": "bug-reports",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "deceive": {
+   "tulis": "Deceive",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18",
+   "sudahPunya": true
+  },
+  "deduction": {
+   "tulis": "deduction",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "innocent": {
+   "tulis": "INNOCENT",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "remembers": {
+   "tulis": "remembers",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "breaker": {
+   "tulis": "breaker",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "levers": {
+   "tulis": "levers",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "defib": {
+   "tulis": "defib",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "downed": {
+   "tulis": "downed",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "picked": {
+   "tulis": "picked",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "tear": {
+   "tulis": "tear",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "knows": {
+   "tulis": "knows",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "talking": {
+   "tulis": "talking",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "hawthorn": {
+   "tulis": "Hawthorn",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  },
+  "asylum": {
+   "tulis": "Asylum",
+   "pertama": 1797602815477,
+   "terakhir": "2026-12-18"
+  }
  }
 }

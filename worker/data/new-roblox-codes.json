@@ -1,5 +1,36 @@
 {
-  "generatedAt": "2026-12-18T13:44:35.147Z",
+  "generatedAt": "2026-12-18T14:02:57.220Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "dont-brake",
+      "count": 2,
+      "fresh": []
+    },
+    {
+      "game": "build-a-ball",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "1-stand-evolution",
+      "count": 2,
+      "fresh": []
+    },
+    {
+      "game": "pogo-over-tsunami",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "village-incremental",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "deceive",
+      "count": 2,
+      "fresh": []
+    }
+  ]
 }
