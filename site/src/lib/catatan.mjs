@@ -2,8 +2,9 @@
 // daftar kode yang dikumpulkan bot. Satu berkas per game di src/catatan/, kunci = ID game.
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
 import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
+import nativeSoutherner from "../catatan/native-southerner.mjs";
 
-const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends };
+const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "native-southerner": nativeSoutherner };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 

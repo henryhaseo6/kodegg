@@ -99,6 +99,11 @@ export const PENGUMUMAN_MANUAL = [
   // berbahasa Thai ditulis Thai. Data kita sebelumnya hanya punya THX30M.
   // Kode berkuota kecil ("มี 40,000 สิทธิ์") = segeraMati: hanya mengonfirmasi.
   // NOSLEEP (5.000 klaim, habis 11 Des) ditulis untuk ARSIP.
+  // Hadiah pengumuman yang hanya berbahasa Thai (THX1M–THX40K) diterjemahkan 18 Des 2026 dengan
+  // istilah Inggris resmi dari pengumuman game ini sendiri (THX50K dst.).
+  { game: "native-southerner", platform: "roblox", waktu: "2026-12-03T22:28:00Z", server: "คนใต้เนทีฟ #📣ประกาศ-news-berita", url: null, dariTeks: true, berlaku: "2026-12-17T22:00:00Z",
+    teks: "โค้ด: SORRY แทนคำขอโทษ\nได้รับ\nตั๋วกระสุนฟรี 3 ใบ\nบัตรประกันตัว 10 ใบ\nมี 10,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. ตี 5",
+    kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
   ...[
     // Screenshot & tautan pemilik situs 18 Des 2026.
     { waktu: "2026-12-18T09:20:02Z", id: "1583413525252939827", dariTeks: true,
@@ -109,7 +114,7 @@ export const PENGUMUMAN_MANUAL = [
       kode: [{ code: "THX30M", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-12T20:56:04Z", id: "1581414357496111357", dariTeks: true,
       teks: "EN Christmas is here + thank you for 20 million visits! Two codes, use both, once each per player, until 20 Dec 20:35 (Thai time). SANTA (first 100,000 players): auto-fishing ticket 12 h. THX20M (no limit): auto-fishing ticket 10 h. Both also give 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
-      kode: [{ code: "SANTA", reward: "auto-fishing ticket 12 h" }, { code: "THX20M", reward: "auto-fishing ticket 10 h" }] },
+      kode: [{ code: "SANTA", reward: "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }, { code: "THX20M", reward: "auto-fishing ticket 10 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), boombox speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-11T13:48:16Z", id: "1580944312936697938", dariTeks: true,
       teks: "EN Thank you for 70K! Code THX70K, one use per player, until 20 Dec 20:35 (Thai time): auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon. The auto ticket and ×2 cards keep counting after you leave the game.",
       kode: [{ code: "THX70K", reward: "auto-fishing ticket 12 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, 1 rice coupon & 1 drink coupon" }] },
@@ -118,28 +123,28 @@ export const PENGUMUMAN_MANUAL = [
       kode: [{ code: "THX50K", reward: "auto-fishing ticket 10 h, Land ×2 & Sea ×2 cards 3 h, Huatong boat Lv2 6 h, party speaker 1 day, 15 bail cards, rice & drink coupons ×2" }] },
     { waktu: "2026-12-07T14:07:58Z", id: "1579499718298570843", dariTeks: true,
       teks: "ขอบคุณ 10 ล้านครั้ง! แจกโค้ดฟรีทุกคน\nโค้ด: THX10M\nรับได้คนละ 1 ครั้ง ไม่จำกัดจำนวนคน",
-      kode: [{ code: "THX10M" }] },
+      kode: [{ code: "THX10M", reward: "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-06T15:32:11Z", id: "1579158524255015035", dariTeks: true, berlaku: "2026-12-20T13:30:00Z",
       teks: "ออนไลน์พร้อมกันทะลุ 40,000 คนแล้ว!\nโค้ด: THX40K\nมี 40,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง",
-      kode: [{ code: "THX40K" }] },
+      kode: [{ code: "THX40K", reward: "auto-fishing ticket 2 h, Land ×2 card 4 h, 10 bail cards, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-06T15:19:12Z", id: "1579155257265487903", dariTeks: true, berlaku: "2026-12-20T13:30:00Z",
       teks: "โค้ดฉลองอัปเดตทุเรียนทอง!\nDURIAN\n50,000 สิทธิ์ · ใช้ได้คนละ 1 ครั้ง · หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง",
-      kode: [{ code: "DURIAN" }] },
+      kode: [{ code: "DURIAN", reward: "auto-fishing ticket 8 h, Sea ×2 card 2 h, Land ×2 card 4 h, boombox speaker 1 day, family trike 1 day, rice & drink coupons ×2" }] },
     { waktu: "2026-12-04T12:54:24Z", id: "1578394039500279820", dariTeks: true, berlaku: "2026-12-18T12:00:00Z",
       teks: "ออนไลน์พร้อมกันทะลุ 30,000 คนแล้ว!\nโค้ด: THX30K\nมี 30,000 สิทธิ์ เท่ากับจำนวนคนที่มาเล่นพร้อมกัน\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. 1 ทุ่ม",
-      kode: [{ code: "THX30K" }] },
+      kode: [{ code: "THX30K", reward: "auto-fishing ticket 2 h, Sea ×2 card 1 h, Land ×2 card 1 h, boombox speaker 1 day, family trike 1 day, 10 beta seed packs" }] },
     { waktu: "2026-12-01T20:44:56Z", id: "1577425289015857185", dariTeks: true,
       teks: "ขอบคุณล่วงหน้า 3 ล้านวิสิต!\nโค้ด: THX3M\nใช้ได้คนละ 1 ครั้ง · ไม่มีวันหมดอายุ",
-      kode: [{ code: "THX3M" }] },
+      kode: [{ code: "THX3M", reward: "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon" }] },
     { waktu: "2026-12-01T03:43:11Z", id: "1577168159830581411", dariTeks: true,
       teks: "2M visits, thank you! Code THX2M: family trike rental 12 h (7 seats, don't crash or everyone flies off!), 20,000 cash and more.",
-      kode: [{ code: "THX2M", reward: "family trike rental 12 h (7 seats, don't crash or everyone flies off!), 20,000 cash and more" }] },
+      kode: [{ code: "THX2M", reward: "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2" }] },
     { waktu: "2026-11-30T06:59:42Z", id: "1576855225095159939", dariTeks: true,
       teks: "2 free codes! THX1M (thanks for 1M visits) and RELEASE (game launch). Redeem in game. One use per player for each code.",
-      kode: [{ code: "THX1M" }, { code: "RELEASE" }] },
+      kode: [{ code: "THX1M", reward: "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs" }, { code: "RELEASE", reward: "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs" }] },
     { waktu: "2026-12-03T21:27:19Z", id: "1578160734221631700", dariTeks: true, berlaku: "2026-12-10T21:00:00Z",
       teks: "ของขวัญสำหรับสายนอนดึก ที่ยังนั่งตกปลากันอยู่ตอนนี้\nโค้ด: NOSLEEP\nมีแค่ 5,000 สิทธิ์ ใครมาก่อนได้ก่อน\nใช้ได้คนละ 1 ครั้ง · หมดเขต 11 ธ.ค. ตี 4",
-      kode: [{ code: "NOSLEEP" }] },
+      kode: [{ code: "NOSLEEP", reward: "auto-fishing ticket 2 h, Sea ×2 card 1 h, Land ×2 card 1 h" }] },
   ].map(({ id, ...e }) => ({ game: "native-southerner", platform: "roblox", server: "คนใต้เนทีฟ #🎁โค้ด-codes-kod", url: `https://discord.com/channels/1570993525959565333/1576843229330935899/${id}`, ...e })),
   // Sword x Staff — #gift-code (screenshot pemilik situs 17 Des 2026). Kode
   // mingguan; sumber utamanya (redeem-code-tracker) beku sejak 19 Nov, jadi

@@ -31,7 +31,7 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     for (const l of ["id", "en"]) {
       for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
       for (const a of c.angka?.baris ?? []) assert.ok(a.nama && a[l], `${game} angka ${l}`);
-      if (c.mendatang) assert.ok(c.mendatang[l]?.[1] && Number.isFinite(Date.parse(c.mendatang.sampai)));
+      for (const m of [c.mendatang ?? []].flat()) assert.ok(m[l]?.[1] && Number.isFinite(Date.parse(m.sampai)), `${game} mendatang ${l}`);
     }
   }
 });

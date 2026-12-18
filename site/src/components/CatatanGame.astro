@@ -12,7 +12,7 @@ const { baru, wajar, ragu, level } = urutanKode(kode);
 const ada = new Set(kode.map((x) => x.code));
 const ejaan = c.ejaan.filter((x) => ada.has(x.kode));
 
-const mendatang = c.mendatang && Date.parse(c.mendatang.sampai) > Date.now() ? c.mendatang[lang] : null;
+const mendatang = [c.mendatang ?? []].flat().filter((m) => Date.parse(m.sampai) > Date.now()).map((m) => m[lang]);
 const UPDATE_TAMPIL = 5; // sisanya dilipat, isinya tetap ada di halaman
 const kelompokUpdate = [c.update.slice(0, UPDATE_TAMPIL), c.update.slice(UPDATE_TAMPIL)];
 
@@ -28,7 +28,7 @@ const langkah = [
   },
   ragu.length && {
     h: id ? `${ragu.length} kode bertanda CEK DULU` : `${ragu.length} code${ragu.length === 1 ? "" : "s"} marked CHECK`,
-    p: id ? "Sumbernya berbeda pendapat atau belum mengonfirmasi ulang. Coba paling akhir." : "Sources disagree or have not reconfirmed them. Try these last.",
+    p: id ? "Sumbernya berbeda pendapat, belum mengonfirmasi ulang, atau kuotanya mungkin sudah habis. Coba paling akhir." : "Sources disagree, have not reconfirmed them, or the limit may have been reached. Try these last.",
   },
 ].filter(Boolean);
 ---
@@ -41,7 +41,7 @@ const langkah = [
   </div>
   <div class="ct-isi">
     <p>{c.ringkas[lang]}</p>
-    {mendatang && <p class="ct-nanti"><b>{mendatang[0]}.</b> {mendatang[1]}</p>}
+    {mendatang.map((m) => <p class="ct-nanti"><b>{m[0]}.</b> {m[1]}</p>)}
 
     {langkah.length > 1 && (
       <>
@@ -105,9 +105,9 @@ const langkah = [
     {c.angka && (
       <>
         <h3>{c.angka.judul[lang]}</h3>
-        <p>{c.angka.ket[lang]}</p>
+        <p>{c.angka.ket[lang]}{c.angka.tautan && <>{" "}<a href={c.angka.tautan.url[lang]} target="_blank" rel="noopener nofollow">{c.angka.tautan[lang]}</a>. {id ? "Bisa berubah di update berikutnya." : "Details may change in the next update."}</>}</p>
         <div class="ct-tabel">
-          {c.angka.baris.map((a) => <div><b>{a.nama}</b><div><p>{a[lang]}</p></div></div>)}
+          {c.angka.baris.map((a) => <div><b>{a.nama[lang] ?? a.nama}</b><div><p>{a[lang]}</p></div></div>)}
         </div>
       </>
     )}
