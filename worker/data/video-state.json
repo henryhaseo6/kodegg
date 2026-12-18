@@ -1,11 +1,7 @@
 {
  "date": "2026-12-18",
- "todayCount": 15,
+ "todayCount": 16,
  "posted": {
-  "steal-a-balut:HALIMAW": true,
-  "steal-a-balut:mangkanor": true,
-  "steal-a-balut:QUESTS": true,
-  "bey-rivals:DELAYEDNOTDENIED": true,
   "bey-rivals:BIGDELAYBIGUPDATE": true,
   "bey-rivals:BCSOLCAMPUS": true,
   "bey-rivals:TOURNAMENTARC": true,
@@ -4001,17 +3997,13 @@
   "ride-storm:115KLIKES": true,
   "corsa-legends:WINTER2026": true,
   "anime-card-battle-x:Sorry4AA": true,
-  "r1999:legendofthegrail": true
+  "r1999:legendofthegrail": true,
+  "saber-simulator:TURKEYTURKEY": true,
+  "saber-simulator:BALLOON": true,
+  "saber-simulator:HALLOWEEN26": true,
+  "saber-simulator:WEEKUNTILXMAS": true
  },
  "log": [
-  {
-   "at": "2026-11-01T04:05:48.151Z",
-   "game": "undertale-fight",
-   "name": "UNDERTALE Fight!",
-   "videoId": "FqjwZC8ltFg",
-   "title": "UNDERTALE Fight! Codes (November 2026) 🎁 Kode Terbaru Update 1 November 2026 — KodeGG",
-   "mode": "upload"
-  },
   {
    "at": "2026-11-01T04:05:48.151Z",
    "game": "military-army-tycoon",
@@ -6402,6 +6394,14 @@
    "name": "Reverse: 1999",
    "videoId": "45wZVmPmIv4",
    "title": "Reverse: 1999 Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-18T19:10:19.121Z",
+   "game": "saber-simulator",
+   "name": "Saber Simulator",
+   "videoId": "-1GyN9gkOgk",
+   "title": "Saber Simulator Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
