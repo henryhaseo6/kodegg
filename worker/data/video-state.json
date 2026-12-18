@@ -1,10 +1,7 @@
 {
  "date": "2026-12-18",
- "todayCount": 16,
+ "todayCount": 17,
  "posted": {
-  "bey-rivals:BIGDELAYBIGUPDATE": true,
-  "bey-rivals:BCSOLCAMPUS": true,
-  "bey-rivals:TOURNAMENTARC": true,
   "bey-rivals:GUSTGARUDA": true,
   "bey-rivals:SORRYFORTHEDELAY": true,
   "bey-rivals:SrryForDelay": true,
@@ -4001,17 +3998,12 @@
   "saber-simulator:TURKEYTURKEY": true,
   "saber-simulator:BALLOON": true,
   "saber-simulator:HALLOWEEN26": true,
-  "saber-simulator:WEEKUNTILXMAS": true
+  "saber-simulator:WEEKUNTILXMAS": true,
+  "grimwilds:16KLIKES": true,
+  "grimwilds:12KLIKES": true,
+  "grimwilds:1MVISITS": true
  },
  "log": [
-  {
-   "at": "2026-11-01T04:05:48.151Z",
-   "game": "military-army-tycoon",
-   "name": "Military Army Tycoon",
-   "videoId": "o5XGXuXZ9oM",
-   "title": "Military Army Tycoon Codes (November 2026) 🎁 Kode Terbaru Update 1 November 2026 — KodeGG",
-   "mode": "upload"
-  },
   {
    "at": "2026-11-01T04:05:48.151Z",
    "game": "knife-duels",
@@ -6402,6 +6394,14 @@
    "name": "Saber Simulator",
    "videoId": "-1GyN9gkOgk",
    "title": "Saber Simulator Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-18T20:11:11.985Z",
+   "game": "grimwilds",
+   "name": "Grimwilds",
+   "videoId": "-O0VpINfXyY",
+   "title": "Grimwilds Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
