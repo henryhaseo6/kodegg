@@ -35,8 +35,11 @@
 //             null = tanpa batas walau kode lain di pengumuman yang sama berkuota
 //   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
 //             5,000 only" berbulan-bulan lalu) → langsung ke arsip
+//   matikanSumber (opsional) developer mematikan SEMUA kode gamenya saat itu (game ditutup /
+//             direset): kode lebih tua yang masih dicatat aktif RoCodes/Den ikut diarsipkan
 import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota, infoKuota } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
+import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
 
 export const PENGUMUMAN_MANUAL = [
   // Anime Pixel Legends — #codes (channel biasa, tak bisa di-Follow).
@@ -241,18 +244,16 @@ export const PENGUMUMAN_MANUAL = [
       teks: "HEADS UP FOR UPDATE!\n> 🔥 Flame will become unobtainable! Make sure to get him before! 🔥\n> ⚔️ Sword Pass will be rotating! ⚔️\n> 🏆 Infinite Tournament will reset with SPECIAL REWARDS! 🏆\n> All Ghoul Uprising Bundles will be rotating!\n\nNew code: `CHRISTMASUPDATESOON`\n\n@everyone" },
     { waktu: "2026-12-15T17:40:04Z", id: "1582452199521517598",
       teks: "Major Anniversary Event\nEvery constellation from here on out will be either The Crown ( 2x Currency ) or Super Nova  ( 5x Currency ). Ontop of this we've enabled the Weekend boosts and shiny boosts\n\nUse Code: **CHOPPAAAA** for 150 Rerolls, 10k Anniversary stars, stat cubes and so much more!\n\nGame Link:\nhttps://www.roblox.com/games/107573139811370/Anime-Crusaders\n\n@everyone Enjoy!" },
-    // 3 Mei 2026 (update Berserk 6.0 + "code abuse") — ketiga kodenya masih aktif di
-    // RoCodes/Den; entri ini mencatat pengumuman resminya (konfirmasi Discord).
+    // 3 Mei 2026 (update Berserk 6.0 + "code abuse"). RoCodes/Den masih mencatatnya
+    // aktif, padahal mati bersama semua kode lama 7 Okt 2026 (riwayat-acx.mjs).
     { waktu: "2026-05-03T10:45:03Z", id: "1500448097027883209",
       teks: "@everyone The code abuse is here 👀 ( Get ready for a lot of pings LOL )\n\nLet's start with a banger use code:\n**ALANABUSINGCODES**\n\ncheck #No Access I'll do the stuff there" },
     { waktu: "2026-05-03T08:29:27Z", id: "1500413971700776991",
       teks: "@everyone Hey thank you guys so so much for your support on this update\n\nI'm gonna host a code abuse at: Sunday, May 3, 2026 at 2:45 PM where i drop a shit ton of codes so look forward to that 👀\n\nIn the mean time use code: **14KLESGO** for a whooping 10,000 gems, 100 rerolls, 15 of each stat cube ( This is for the milestone the rest will be put into the code abuse )" },
     { waktu: "2026-05-02T22:38:31Z", id: "1500265260584538213",
       teks: "@everyone\n\nGUYS SORRY ABOUT THE ISSUES WE'RE AWARE AND THEY WILL BE FIXED + RETURNED\n\nUSE CODE: **APOLOGIESGUYS** 40 rerolls + gems\n\nIf hit 15k ccu ill drop another bigger code" },
-    // April 2026 — JUDASUPDATESOON masih aktif di RoCodes/Den (konfirmasi resmi);
-    // RJO & NoHillsBugFixed tak pernah tercatat sumber mana pun dan tak aktif lagi di
-    // daftar RoCodes/Den yang melacak ACX → mati (tanggal tak diketahui). Kode ACX
-    // lain dari Des 2025–Apr 2026 di screenshot sudah diarsipkan sumber.
+    // April 2026 — RJO & NoHillsBugFixed tak pernah tercatat sumber mana pun; mati paling
+    // lambat 7 Okt 2026 (riwayat-acx.mjs).
     { waktu: "2026-04-25T07:46:16Z", id: "1497504002156531803", mati: true,
       teks: "As promised yesterday, we've activated a 100% (2x) Bizarre Token boost! Now's the perfect time to grind for Pucci.\n\nUse code: **RJO** for 50 rerolls, stat cubes, 3k gems, 10k Bizarre tokens and more\n\nGame Link:\nhttps://www.roblox.com/games/107573139811370/Anime-Crusaders" },
     { waktu: "2026-04-19T03:03:04Z", id: "1495258405064015872", mati: true,
@@ -260,6 +261,7 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-04-15T14:22:50Z", id: "1493979924686700605",
       teks: "HEADS UP FOR UPDATE 5.5!\n> 👑 Gilgamesh will become unobtainable! Make sure to get him by then! 👑\n\nNew code: `JUDASUPDATESOON`" },
   ].map(({ id, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X #announcements", url: `https://discord.com/channels/1216386578856022066/1399381537983823992/${id}`, ...e })),
+  ...RIWAYAT_ACX,
   // Huss Valley (Roblox) — #announcements & #game-updates, sebelum di-Follow (17 Des
   // 2026). Semua kodenya sudah ada di data (RoCodes/Den); entri ini mencatat
   // pengumuman resminya (bagian yang relevan). "BOSSISHERE!" sengaja tak dimasukkan
@@ -481,7 +483,8 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       url: p.url ?? undangan,
       manual: true,
       kode: r.kode,
-      ...(r.semuaLamaMati ? { semuaLamaMati: true } : {}),
+      ...(r.semuaLamaMati || p.matikanSumber ? { semuaLamaMati: true } : {}),
+      ...(p.matikanSumber ? { matikanSumber: true } : {}),
       ...((p.kuota ?? tingkatKuota(p.teks, p.server) ?? (p.segeraMati ? 1 : null)) ? { kuota: p.kuota ?? tingkatKuota(p.teks, p.server) ?? 1 } : {}),
       ...(infoKuota(p.teks, p.server)?.jumlah ? { kuotaJumlah: infoKuota(p.teks, p.server).jumlah } : {}),
       ...(infoKuota(p.teks, p.server)?.segera ? { kuotaSegera: true } : {}),

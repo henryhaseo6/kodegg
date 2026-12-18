@@ -1,7 +1,7 @@
 // Kode aktif dari pengumuman Discord resmi (src/sources/discord-resmi.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDiscord, fetchDiscordResmi } from "../src/sources/discord-resmi.mjs";
+import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, matiBersama } from "../src/sources/discord-resmi.mjs";
 import { mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -151,4 +151,32 @@ test("badge kuota: jumlah dari pengumuman, per kode bila manual, dan 'expires so
   assert.deepEqual(besok.filter((k) => ["SANTA", "THX20M"].includes(k.code)).map((k) => [k.code, !!k.cekKuota]), [["SANTA", true], ["THX20M", false]]);
   const ns = batas([], m);
   assert.deepEqual([ns.HIWCODE, ns.SANTA, ns.THX20M, ns.DURIAN, ns.THX60K, ns.THX30M], [50000, 100000, null, 50000, true, null]);
+});
+
+test("matikanSumber: semua kode lama gamenya mati, termasuk kode sumber; kode sesudahnya tetap hidup", () => {
+  const m = pesanManual([
+    { game: "acx", platform: "roblox", waktu: "2026-04-01T00:00:00Z", server: "ACX #a", teks: "New code: LAMA1", dariTeks: true, kode: [{ code: "LAMA1" }] },
+    { game: "acx", platform: "roblox", waktu: "2026-10-07T10:55:00Z", server: "ACX #a", teks: "we close the game", dariTeks: true, matikanSumber: true, kode: [] },
+    { game: "acx", platform: "roblox", waktu: "2026-12-15T00:00:00Z", server: "ACX #a", teks: "New code: BARU1", dariTeks: true, kode: [{ code: "BARU1" }] },
+  ]);
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: NOW, manual: m });
+  assert.deepEqual(aktif.get("acx").map((k) => k.code), ["BARU1"]);
+  assert.deepEqual(mati.map((k) => [k.code, k.matiSejak]), [["LAMA1", "2026-10-07T10:55:00.000Z"]]);
+  const batas = batasSemuaMati({ platform: "roblox", manual: m });
+  assert.equal(matiBersama({ game: "acx", date: "2026-08-20T00:00:00Z" }, batas), true);
+  assert.equal(matiBersama({ game: "acx", date: null, firstSeenAt: "2026-08-20T00:00:00Z" }, batas), true);
+  assert.equal(matiBersama({ game: "acx", date: "2026-11-18T00:00:00Z" }, batas), false);
+  assert.equal(matiBersama({ game: "acx", date: null }, batas), false, "umur tak diketahui → jangan dimatikan");
+  assert.equal(matiBersama({ game: "lain", date: "2020-01-01T00:00:00Z" }, batas), false);
+  // "Old codes are expired" yang dibaca bot tidak ikut mematikan kode sumber lain.
+  assert.equal(batasSemuaMati({ platform: "roblox", manual: pesanManual([{ game: "x", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "X", teks: "Old codes are expired @everyone" }]) }).size, 0);
+});
+
+test("pengumuman pertama: tanggal paling awal, hadiah dari pengumuman mana pun, server komunitas diabaikan", () => {
+  const feed = { pesan: [
+    p("2", "acx", "2026-12-10T00:00:00Z", [{ code: "Abc1", reward: "50 gems" }]),
+    p("1", "acx", "2026-12-08T00:00:00Z", [{ code: "ABC1", reward: null }]),
+    p("3", "acx", "2026-12-01T00:00:00Z", [{ code: "ABC1", reward: null }], { komunitas: true }),
+  ] };
+  assert.deepEqual(pengumumanPertama(feed, { platform: "roblox", manual: [] }).get("acx:abc1"), { date: "2026-12-08T00:00:00.000Z", reward: "50 gems" });
 });

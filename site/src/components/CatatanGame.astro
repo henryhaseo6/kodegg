@@ -13,6 +13,9 @@ const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { 
 const { baru, wajar, ragu, level } = urutanKode(kode);
 const ada = new Set(kode.map((x) => x.code));
 const ejaan = c.ejaan.filter((x) => ada.has(x.kode));
+// Kode di riwayat update yang sudah tak ada di daftar aktif: dicoret, biar tak dicoba.
+const hidup = new Set(kode.flatMap((x) => [x.code, x.altCode]).filter(Boolean).map((k) => String(k).toLowerCase()));
+const mati = (k) => !hidup.has(k.toLowerCase());
 
 const mendatang = [c.mendatang ?? []].flat().filter((m) => Date.parse(m.sampai) > Date.now()).map((m) => m[lang]);
 const UPDATE_TAMPIL = 5; // sisanya dilipat, isinya tetap ada di halaman
@@ -123,6 +126,7 @@ const langkah = [
     {c.sumberUpdate && (
       <p>{c.sumberUpdate[lang][0]}{" "}<a href={c.sumberUpdate.url} target="_blank" rel="noopener nofollow">{c.sumberUpdate[lang][1]}</a>.</p>
     )}
+    {c.update.some((u) => u.kode.some(mati)) && <p>{id ? "Kode yang dicoret sudah kedaluwarsa." : "Codes with a line through them have expired."}</p>}
     {kelompokUpdate.map((isi, i) => {
       if (!isi.length) return null;
       const daftar = (
@@ -132,8 +136,8 @@ const langkah = [
               <time datetime={u.waktu}>{tgl(u.waktu)}</time>
               <div>
                 <b>{u[lang][0]}</b>
-                <p>{u[lang][1]}{u.url && <>{" "}<a href={u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a></>}</p>
-                {u.kode.length > 0 && <span class="ct-kode">{u.kode.map((k) => <code>{k}</code>)}</span>}
+                <p>{u[lang][1]}{u.url && <>{" "}<a href={u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a></>}{u.log && <>{" "}<a href={u.log} target="_blank" rel="noopener nofollow">{id ? "Update log resmi" : "Official update log"}</a></>}</p>
+                {u.kode.length > 0 && <span class="ct-kode">{u.kode.map((k) => (mati(k) ? <s title={id ? "Sudah kedaluwarsa" : "Expired"}><code>{k}</code></s> : <code>{k}</code>))}</span>}
               </div>
             </article>
           ))}
@@ -166,6 +170,8 @@ const langkah = [
   .ct-isi a { color: var(--rbx); }
   .ct-isi code { font-family: var(--mono); font-size: 12.5px; color: var(--txt); overflow-wrap: anywhere; }
   .ct-kode { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 4px; }
+  .ct-kode s { color: var(--muted); }
+  .ct-kode s code { color: inherit; }
   .ct-upd article { display: grid; grid-template-columns: 110px 1fr; gap: 2px 16px; padding: 12px 0; border-top: 1px solid var(--line); }
   .ct-upd time { font-family: var(--mono); font-size: 12px; line-height: 2.05; color: var(--muted); }
   .ct-upd p { margin: 2px 0 0; }
