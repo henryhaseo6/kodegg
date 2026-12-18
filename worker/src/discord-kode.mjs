@@ -878,7 +878,10 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   // Kata berbentuk kode di dekat kata "code" yang tak terbaca aturan mana pun →
   // dilaporkan (baca-discord → `ragu` → alarm cek-kode), bukan ditebak.
   const mungkin = konteks ? kodeTerlewat(s, hasil, [...mati, ...toko]) : [];
-  return { kode: hasil, semuaLamaMati, konteks, ...(bahasa !== "en" ? { bahasa } : {}), ...(mati.length ? { mati } : {}), ...(toko.length ? { bukan: toko } : {}), ...(mungkin.length ? { mungkin } : {}), ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
+  // Belum ada satu kode pun, tapi ada yang TATA LETAKNYA seperti kode + hadiah → ditahan
+  // dan diemailkan (permintaan pemilik situs: ragu = jangan tampil, beri tahu).
+  const mirip = hasil.length || mungkin.length ? [] : miripKodeBerhadiah(s, [...mati, ...toko]);
+  return { kode: hasil, semuaLamaMati, konteks, ...(bahasa !== "en" ? { bahasa } : {}), ...(mati.length ? { mati } : {}), ...(toko.length ? { bukan: toko } : {}), ...(mungkin.length ? { mungkin } : {}), ...(mirip.length ? { mirip } : {}), ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
 }
 
 /** Zona waktu yang dinyatakan untuk SELURUH pengumuman ("All times are UTC+8", "Semua jam pakai WIB"). */
@@ -966,6 +969,29 @@ function hadiahSebaris(depan, sesudah) {
   const kiri = tanpaFormat(depan).replace(/<a?:\w+:\d+>/g, "").match(/^[^\p{L}\p{N}]*(.+?)\s*[:：=➜→]\s*$/u)?.[1];
   if (kiri && /\d/.test(kiri) && HADIAH.test(kiri) && !/\bcodes?\b/i.test(kiri)) return rapikan(kiri);
   return null;
+}
+
+/**
+ * Pengumuman yang tak menyebut kata "code" tapi menyusun sesuatu seperti kode dan
+ * hadiahnya: "🎁 PAIMONNAORAK" lalu "Primogem ×60 …", "`srry4delay` - 10 Race Rerolls",
+ * "LUNEDARGENT (200 diamants)". Hanya untuk laporan; nama hero, judul event, dan daftar
+ * pemenang disingkirkan.
+ */
+function miripKodeBerhadiah(s, mati) {
+  if (/\b(?:winners?|leaderboard|ranking)\b|當選|当选|中獎|中奖|당첨|ganador|vencedor|gewinner|gagnant|pemenang|ผู้โชคดี/iu.test(s)) return [];
+  const bukan = new Set(mati.map((x) => x.toLowerCase()));
+  const baris = s.split("\n"), out = new Set();
+  const jumlah = /[×x✕]\s?\d|^[^\p{L}\d]*\d[\d.,]*\s*\p{L}{3,}/iu;
+  const sah = (k) => jelasLepas(k) && !KATA_HADIAH.test(k) && !kataUmum(k) && !bukan.has(k.toLowerCase());
+  baris.forEach((l, i) => {
+    const polos = tanpaFormat(l).trim(), bawah = tanpaFormat(baris.slice(i + 1).find((x) => x.trim()) ?? "");
+    const sendiri = polos.match(/^[^\p{L}\p{N}]+([A-Z0-9]{8,24})$/u)?.[1];
+    if (sendiri && /\p{Extended_Pictographic}/u.test(l) && jumlah.test(bawah) && sah(sendiri)) out.add(sendiri);
+    const bt = l.match(new RegExp(`^\\W*\`(${KODE})\`\\s*(?:[-–—:=]|for\\b)\\s*(.+)$`));
+    if (bt && /\d/.test(bt[2]) && HADIAH.test(bt[2]) && sah(rapikan(bt[1]))) out.add(rapikan(bt[1]));
+    for (const m of polos.matchAll(/(?<![\p{L}\p{N}])([A-Z][A-Z0-9]{7,23})\s*\(\s*(\d[\d.,]*\s+\p{L}{3,}[^)]*)\)/gu)) if (sah(m[1])) out.add(m[1]);
+  });
+  return [...out].slice(0, 5);
 }
 
 /**
