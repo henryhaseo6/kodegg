@@ -37,9 +37,13 @@ export function perluCek(pesan, now = Date.now(), dikenal = null) {
       for (const r of p.ocr.ragu ?? []) if (!beres(r.calon)) alasan.push(r.teks ? `bacaan gambar \`${r.teks}\` — ${r.alasan}` : r.alasan);
       // `tanpaKode`: gambarnya sama sekali tak bicara soal kode → bukan kegagalan baca.
       if (!(p.kode ?? []).length && !(p.ocr.ragu ?? []).length && !p.ocr.tanpaKode) alasan.push("gambar sudah dibaca OCR tapi tak ada kode yang lolos (huruf hias / kode tak terdeteksi)");
-    } else if (p.gambar > 0) {
+    } else if (p.gambar > 0 && !(p.kode ?? []).length) {
+      // Kodenya sudah terbaca dari teks → gambar hanya untuk hadiah/masa berlaku, bukan urusan
+      // manual. Umur tunggu dihitung sejak OCR DIMINTA (`gambarSejak`), bukan sejak terbit:
+      // pengumuman lama yang dibaca ulang langsung dikira menunggak (issue #6, 18 Des 2026).
+      const tunggu = now - (Date.parse(p.gambarSejak ?? p.waktu ?? "") || 0);
       if ((p.ocr?.coba ?? 0) >= 3) alasan.push(`gambar gagal dibaca OCR 3× — ${p.ocr?.galat ?? "galat tak diketahui"}`);
-      else if (umur > TUNGGU_OCR_MS) alasan.push("gambar belum dibaca OCR lebih dari 3 jam (job ocr-gambar tak jalan?)");
+      else if (tunggu > TUNGGU_OCR_MS) alasan.push("gambar belum dibaca OCR lebih dari 3 jam (job ocr-gambar tak jalan?)");
     }
     const resmi = new Set((p.kode ?? []).map((k) => k.code.toLowerCase()));
     // Yang oleh pengumumannya sendiri dinyatakan mati / bukan kode hadiah: memang ditolak.

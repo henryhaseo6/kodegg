@@ -33,6 +33,7 @@ import { bahasaTeks, BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeDisebut, modeKanal, modeLabel } from "./src/discord-mode.mjs";
 import { bentukKode, kodeDariGambar, hadiahDariGambar, infoGambar, kodeDiGambar, VERSI_OCR } from "./src/discord-ocr.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
+import { kodeKita } from "./baca-discord.mjs";
 
 const jalankan = promisify(execFile);
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -141,6 +142,12 @@ export function pasangBerlaku(kode, endsAt) {
   return kode.map((k) => (k.permanen ? k : { ...k, endsAt, berlakuDariGambar: true }));
 }
 
+/**
+ * Perlu menjalankan ulang bot? Hanya bila ada kode yang datang DARI GAMBAR dan belum aktif
+ * di data kita (mobile maupun Roblox); kode dari teks sudah diurus run yang membacanya. Murni.
+ */
+export const adaKodeBaru = (kode, game, kita) => (kode ?? []).some((k) => k.dariGambar && kita?.get(k.game ?? game)?.get(String(k.code).toLowerCase()) !== "aktif");
+
 async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
   const m = await ambilSatuPesan({ token, channel: p.kanal, id: p.id });
   const url = gambarPesan(m);
@@ -229,8 +236,7 @@ async function main() {
     }
     const bin = await siapkanOcr(dir);
     const kodeGame = await kodePerGame();
-    const mobile = await baca(resolve(DATA, "codes.json"), {});
-    const aktifSekarang = new Set((mobile.active ?? []).map((c) => `${c.game}:${String(c.code).toLowerCase()}`));
+    const kita = await kodeKita();
     let baru = 0;
     for (const p of antre) {
       try {
@@ -245,7 +251,7 @@ async function main() {
         console.log(`✓ ${p.server ?? p.game} (${p.id}): ${daftar.length ? daftar.join(", ") : "tak ada kode lolos"}${h.ragu.length ? ` · ragu: ${h.ragu.map((r) => `${r.teks ?? "-"} (${r.alasan})`).join(", ")}` : ""}`);
         if (daftar.length) console.log(`::notice title=Kode dari gambar Discord::${p.server ?? p.game}: ${daftar.join(", ")}`);
         for (const r of h.ragu) console.log(`::notice title=Kode gambar Discord ragu::${p.server ?? p.game}: ${r.teks ?? "-"} — ${r.alasan}`);
-        if (h.kode.some((k) => !aktifSekarang.has(`${k.game ?? p.game}:${k.code.toLowerCase()}`))) baru = 1;
+        if (adaKodeBaru(h.kode, p.game, kita)) baru = 1;
       } catch (e) {
         // Baca ULANG yang gagal (gambar dihapus): hasil lama dipertahankan.
         if (p.ocr?.selesai) { p.ocr.versi = VERSI_OCR; console.log(`baca ulang gagal, hasil lama dipakai: ${p.server ?? p.game} (${p.id}) ${e.message ?? e}`); continue; }

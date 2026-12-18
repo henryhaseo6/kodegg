@@ -21,6 +21,7 @@ import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, teksPesan, kandidatKode, asalPesan, gambarPesan, asalDihapus, idWaktu } from "./src/sources/discord.mjs";
 import { PETA_SERVER } from "./src/discord-sumber.mjs";
 import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, KODE_MAKS } from "./src/discord-kode.mjs";
+import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 
@@ -154,7 +155,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Waves / Tears of Themis juga mengumumkan dalam bahasa Jepang/Korea, tapi kodenya global.
   const wilayah = !asal?.wilayah ? null : wilayahTeks(teks) ?? (kode.length && !resmi.kode.length && sebelumnya?.wilayah && Date.parse(m.timestamp ?? "") - (Date.parse(sebelumnya.waktu ?? "") || 0) <= JEDA_PENGANTAR_MS ? sebelumnya.wilayah : null);
   // Juga bila masa berlakunya tak disebut di teks (game mobile: sering hanya di banner).
-  const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward) || (asal?.platform === "mobile" && kode.every((k) => !k.endsAt && !k.permanen)));
+  const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward && BAHASA_SITUS.has(resmi.bahasa ?? "en")) || (asal?.platform === "mobile" && kode.every((k) => !k.endsAt && !k.permanen)));
   const gambar = resmi.konteks && perluOcr ? gambarPesan(m).length : 0;
   return {
     id: m.id,
@@ -213,6 +214,7 @@ export function gabungUlang(lama, ulang) {
     }
     const h = {
       ...u, kode,
+      ...(p.gambarSejak && u.gambar ? { gambarSejak: p.gambarSejak } : {}),
       ...(p.ocr && !u.dihapus ? { ocr: p.ocr } : {}),
       ...(p.ocr && !u.kuota && p.kuota && !u.dihapus ? { kuota: p.kuota, ...(p.kuotaJumlah ? { kuotaJumlah: p.kuotaJumlah } : {}), ...(p.kuotaSegera ? { kuotaSegera: true } : {}) } : {}),
     };
@@ -311,6 +313,8 @@ async function main() {
     if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `picu=${alasan.length ? "true" : "false"}\n`);
     return;
   }
+  // Kapan OCR-nya diminta — alarm "belum dibaca OCR" menghitung dari sini.
+  for (const p of [...baru, ...berubah]) if (p.gambar && !p.ocr?.selesai) p.gambarSejak ??= new Date().toISOString();
   const batas = Date.now() - SIMPAN_HARI * 864e5;
   const pesan = [...pesanLama, ...baru].filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
   for (const p of berubah) console.log(`  ↻ ${p.server ?? p.game} (${p.id}) dibaca ulang${p.dihapus ? " — DIHAPUS developer, kodenya ditarik" : ""}: ${(p.kode ?? []).map((k) => k.code).join(", ") || "tanpa kode"}${p.kodeMati ? ` · mati: ${p.kodeMati.join(", ")}` : ""}`);

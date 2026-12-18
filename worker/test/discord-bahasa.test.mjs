@@ -170,3 +170,23 @@ test("ragu → ditahan + email: tata letak kode + hadiah tanpa kata 'code'", () 
   }
   for (const t of ["🔥 MODERNIA\nATK buffs for everyone", "🏆 Winners\n🎁 DRAGONSLAYER\n500 Gems", "`Fireball` - 10s cooldown", "⚔️ CHRISTMAS UPDATE\n3 new maps"]) assert.equal(catat(t).ragu, undefined, t);
 });
+
+test("alarm OCR: kode sudah ada di teks, atau OCR baru saja diminta → tanpa email (issue #6)", async () => {
+  const now = Date.parse("2026-12-18T07:03:00Z"), p = (o) => ({ id: "1", game: "tot", waktu: "2026-12-18T02:03:11Z", gambar: 1, kode: [], ...o });
+  assert.equal(perluCek([p({ kode: [{ code: "TQR1LHVMAJ" }] })], now).length, 0);
+  assert.equal(perluCek([p({ gambarSejak: "2026-12-18T07:02:00Z" })], now).length, 0);
+  assert.equal(perluCek([p({ gambarSejak: "2026-12-18T03:00:00Z" })], now).length, 1, "OCR sungguh menunggak 4 jam");
+  // Pengumuman Korea yang lengkap tak perlu dibaca gambarnya: hadiahnya tak dipakai.
+  const ko = catatPesan({ id: "9", channel_id: "1", timestamp: "2026-12-18T02:03:11Z", content: "따스한 겨울 선물을 준비했어요. 어서 받아 가세요~\n리딤코드: TQR1LHVMAJ\n유효기간: 2027/1/17 23:59(한국시간)", embeds: [{ image: { url: "https://cdn/a.png" } }], author: { username: "Tears of Themis Official Server #twitter" }, message_reference: { guild_id: "836849831413547019", channel_id: "1", message_id: "2" } }, new Map());
+  assert.deepEqual(ko.kode.map((k) => k.code), ["TQR1LHVMAJ"]);
+  assert.equal(ko.gambar, undefined);
+});
+
+test("job gambar: run bot diulang hanya untuk kode yang datang dari gambar dan belum aktif", async () => {
+  const { adaKodeBaru } = await import("../baca-gambar-discord.mjs");
+  const kita = new Map([["acx", new Map([["lama26", "aktif"], ["mati26", "arsip"]])]]);
+  assert.equal(adaKodeBaru([{ code: "DARITEKS" }], "acx", kita), false);
+  assert.equal(adaKodeBaru([{ code: "LAMA26", dariGambar: true }], "acx", kita), false);
+  assert.equal(adaKodeBaru([{ code: "BARU26", dariGambar: true }], "acx", kita), true);
+  assert.equal(adaKodeBaru([{ code: "MATI26", dariGambar: true }], "acx", kita), true);
+});
