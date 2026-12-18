@@ -3,6 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { kodeDariPengumuman, tanggalBerlaku, semuaBerlaku, cepatHabis } from "../src/discord-kode.mjs";
+import { teksPesan } from "../src/sources/discord.mjs";
 
 test("Whiteout Survival #giftcodes: Code + Valid Until (UTC+0)", () => {
   const t = "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/";
@@ -431,4 +432,19 @@ test("TLoN Carnival Secret Code (Jul 2025): kalimat untuk World Chat, bukan kode
   assert.deepEqual(k("**Carnival Secret Code 1**\n\n2025/7/1 5:00 - 2025/7/2 4:59 (server time)   TLON is incredibly fun!"), []);
   assert.deepEqual(k("👇 Carnival Secret Code 6****\n\nLucky draws bring amazing surprises!\n\n👆 Secret Code valid date: 2025/7/6 5:00 - 2025/7/7 4:59 (server time)"), []);
   assert.deepEqual(k("⌨️ Enter the secret code directly in the in-game **World Chat** to claim your rewards! @everyone\n\nThere are 7 codes in total, remember to come back and check it daily till 7th of July! 🎁"), []);
+});
+
+test("Tears of Themis Snuggy Gifts (18 Des 2026): tweet EN/JP/KR ber-escape '\\:' terbaca kode, hadiah, masa berlaku", () => {
+  const baca = (teks, asal) => {
+    const t = teksPesan({ content: "", embeds: [{ description: teks }] });
+    return kodeDariPengumuman(t, { asal, waktu: "2026-12-18T02:02:49Z" }).kode;
+  };
+  const akhir = "2027-01-17T14:59:59.000Z"; // 23:59 UTC+9
+  assert.deepEqual(baca("Snuggy Gifts \\- Day 1\n\nDay 1\\: S\\-Chip ×80, Energy Drink Family Pack ×1, Stellin ×30,000\nRC\\: TQR1LHVMAJ\nValid until\\: 2027/1/17 23\\:59 \\(UTC\\+9\\)\nRedeem at\\: https\\://hoyo\\.link/QmWhE4cVY", "Tears of Themis Official Server #twitter-announcements"),
+    [{ code: "TQR1LHVMAJ", reward: "S-Chip ×80, Energy Drink Family Pack ×1, Stellin ×30,000", endsAt: akhir }]);
+  // JP/KR: kode & tanggal terbaca, hadiah beraksara Jepang/Korea tidak dipakai.
+  assert.deepEqual(baca("暖冬のギフト・Day1\n\nDay1\\: ステラウェハ×80、体力剤・中×1、ステラコイン×30000\n交換コード\\: TQR1LHVMAJ\n期限\\: 2027年1月17日23\\:59\n交換へ\\: https\\://hoyo\\.link/QmWhE4cVY", "Tears of Themis Official Server #twitter-アナウンスメント"),
+    [{ code: "TQR1LHVMAJ", reward: null, endsAt: akhir }]);
+  assert.deepEqual(baca("따스한 겨울 선물·Day 1\n\nDay 1\\: 미림 칩×80, 에너지드링크 묶음×1, 미림 달러×30000\n리딤코드\\: TQR1LHVMAJ\n유효기간\\: 2027/1/17 23\\:59\\(한국시간\\)", "Tears of Themis Official Server #twitter-공지사항"),
+    [{ code: "TQR1LHVMAJ", reward: null, endsAt: akhir }]);
 });

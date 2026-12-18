@@ -26,7 +26,7 @@ import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
 import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
 import { fetchDiscordResmi, perkayaLama, petaPindahGame, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "./src/sources/discord-resmi.mjs";
-import { saringSalahBaca } from "./src/discord-ocr.mjs";
+import { saringSalahBaca, jumlahSaja } from "./src/discord-ocr.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
 import { codeKey } from "./src/normalize.mjs";
 // GamerPower (giveaway gift-pack) sengaja TIDAK dipakai di halaman kode: item-nya
@@ -182,6 +182,15 @@ async function main() {
   if (removed > 0) console.log(`  ✂ ${removed} kode dipindah ke arsip / dibuang (expired atau tak terverifikasi)`);
 
   const prev = await readPrevious(OUT);
+  // Jumlah hadiah yang pernah salah terbaca dari gambar (ToT X30000, 18 Des 2026)
+  // DIBUANG, bukan diarsip: tak pernah ada kode itu.
+  for (const bagian of ["active", "archive"]) {
+    const sah = (prev[bagian] ?? []).filter((c) => !(c.dariGambar && jumlahSaja(c.code)));
+    if (prev[bagian] && sah.length < prev[bagian].length) {
+      console.log(`  ✂ ${prev[bagian].length - sah.length} salah baca gambar (jumlah hadiah, bukan kode) dibuang dari ${bagian}`);
+      prev[bagian] = sah;
+    }
+  }
   if (pindah.size) {
     // Pindahkan juga riwayatnya. Bila kode itu sudah ada di game resmi, yang
     // tertua (firstSeenAt paling awal) dipertahankan; entri lain tak disentuh.

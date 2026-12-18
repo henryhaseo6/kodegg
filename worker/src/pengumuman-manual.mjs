@@ -149,6 +149,10 @@ export const PENGUMUMAN_MANUAL = [
   // `mati: true` = diketahui mati walau pengumumannya tak menyebut tanggal.
   // Tears of Themis — #twitter-announcements
   ...[
+    // Feed sudah menerimanya (18 Des 2026) tapi pembaca gagal karena "RC\\:" — pesan
+    // lama tak dibaca ulang, jadi dimasukkan di sini (teks dari pemilik situs).
+    { waktu: "2026-12-18T02:01:39Z", id: "1583303201577369840",
+      teks: "Snuggy Gifts - Day 1\n\nWhen the first snow falls on the windowsill, winter wishes are folded into this gift.\n\nDay 1: S-Chip ×80, Energy Drink Family Pack ×1, Stellin ×30,000\nRC: TQR1LHVMAJ\nValid until: 2027/1/17 23:59 (UTC+9)\nRedeem at: https://hoyo.link/QmWhE4cVY\n\n#TearsOfThemis" },
     { waktu: "2026-08-24T02:01:27Z", id: "1541266158735597589",
       teks: "✦ Embracing the Heat ✦ Redemption Code 2\n\nAs night falls, a refreshing breeze blows. Don't miss out on today's redemption code!\n\n✦ S-Chip ×80, Oracle of Justice III ×30\n✦ RC: 7IIHQ1R8XP\n✦ Valid until: 2026/9/23 23:59 (UTC+9)\n✦ Redeem at: hoyo.link/AJcQ4iE3v" },
     { waktu: "2026-09-21T02:01:49Z", id: "1551413111561527317",

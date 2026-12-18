@@ -43,7 +43,7 @@ const BUKAN_KODE = new Set(
 const HADIAH = /\b(gems?|coins?|cash|spins?|rolls?|rerolls?|tokens?|crystals?|diamonds?|rewards?|potions?|boosts?|chests?|keys?|tickets?|gold|exp|xp|luck|stamina|points?|wisps?|cubes?|remnants?)\b|×|\bx\d|\d\s*[km]\b/i;
 // Kata biasa yang bisa muncul sesudah "use the code …" tapi bukan kode.
 const KATA_BIASA = new Set("provided listed attached tomorrow ingame itself instead before after during within inside above below again shown given whenever anytime quickly".split(" "));
-const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|兑换|コード|\bRC\s*[:：]/i;
+const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|兑换|コード|리딤코드|\bRC\s*[:：]/i;
 const MATI_SEMUA = /\b(all\s+)?(old|older|previous|current)\s+codes?\s+(are|have|has been|have been)?\s*(now\s+)?(expired|gone|removed|invalid)|\bcodes?\s+(are|have)\s+(all\s+)?expired/i;
 const BULAN = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
 
@@ -119,6 +119,13 @@ const POLA_BERLAKU = [
       const [y, mo, d] = [Number(m[1]), Number(m[2]) - 1, Number(m[3])];
       const jam = m[4] != null ? Number(m[4]) : 23, menit = m[5] != null ? Number(m[5]) : 59;
       return new Date(Date.UTC(y, mo, d, jam - selisihZona(m[6], y, mo, d), menit, menit === 59 ? 59 : 0)).toISOString();
+    } },
+  // Tears of Themis JP "期限: 2027年1月17日23:59", KR "유효기간: 2027/1/17 23:59(한국시간)":
+  // waktu Jepang/Korea = UTC+9 (pengumuman globalnya menulis "23:59 (UTC+9)").
+  { rx: /(?:期限\s*[:：]\s*(\d{4})年(\d{1,2})月(\d{1,2})日|유효\s?기간\s*[:：]\s*(\d{4})[/.-](\d{1,2})[/.-](\d{1,2}))\s*(?:(\d{1,2})[:：](\d{2}))?/g,
+    iso: (m) => {
+      const menit = m[8] != null ? Number(m[8]) : 59;
+      return new Date(Date.UTC(Number(m[1] ?? m[4]), Number(m[2] ?? m[5]) - 1, Number(m[3] ?? m[6]), (m[7] != null ? Number(m[7]) : 23) - 9, menit, menit === 59 ? 59 : 0)).toISOString();
     } },
   // Tanggal angka gaya AS bulan/tanggal/tahun (Practical Basketball: "(Valid until 11/4/26)"
   // = 4 Nov 2026, akhir hari). Angka pertama >12 → tanggal/bulan.
@@ -376,13 +383,16 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
       const la = l.replace(/^(?:\s*(?:<@[!&]?\d+>|@everyone|@here))+\s*/, "").replace(/^[^\n]*?[.!?]\s+(?=(?:new\s+|gift\s+|redeem\s+)?codes?\s*[:：])/i, "");
       // TLoN: "Preview Gift Code: **DELPHIN**", "Gift Code for All Adventurers: SUNRISE" —
       // ≤2 kata di depan "gift/redeem code" dan "for <siapa>" sebelum titik dua.
-      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:(?:[\\p{L}'’-]+\\s+){0,2}(?:gift|redeem|redemption)\\s*|new\\s*|free\\s*)?codes?!?(?:\\s+for\\s+(?:all\\s+)?(?:our\\s+)?\\p{L}+)?|rc)\\s*[:：]\\s*[*_\`"“'‘\\s]*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+)|\\s+for\\s+(.+)|\\s*\\([^)]*\\))?(?:\\s*(?:<@[!&]?\\d+>|<#\\d+>|@[\\p{L}\\p{N}][^\\n]*|<a?:\\w+:\\d+>|[\\p{Extended_Pictographic}\\uFE0F\\u200D]))*\\s*$`, "iu"));
+      // Tears of Themis JP/KR: "交換コード: TQR1LHVMAJ", "리딤코드: TQR1LHVMAJ".
+      const a = la.match(new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:(?:[\\p{L}'’-]+\\s+){0,2}(?:gift|redeem|redemption)\\s*|new\\s*|free\\s*)?codes?!?(?:\\s+for\\s+(?:all\\s+)?(?:our\\s+)?\\p{L}+)?|rc|交換コード|리딤코드)\\s*[:：]\\s*[*_\`"“'‘\\s]*(${KODE})\\s*[*_\`"”'’]*(?:\\s+[-–—]\\s+(.+)|\\s+for\\s+(.+)|\\s*\\([^)]*\\))?(?:\\s*(?:<@[!&]?\\d+>|<#\\d+>|@[\\p{L}\\p{N}][^\\n]*|<a?:\\w+:\\d+>|[\\p{Extended_Pictographic}\\uFE0F\\u200D]))*\\s*$`, "iu"));
       if (a) {
         // "Reward: …" atau "Redeem it for **1 Ghost Key** and **250 candy**. Go flip…" (Huss Valley).
         const lanjut = /^rewards?\s*[:：]/i.test(baris[i + 1] ?? "") ? baris[i + 1].replace(/^rewards?\s*[:：]\s*/i, "")
           : (tanpaFormat(baris[i + 1] ?? "").match(/^\s*(?:(?:redeem|use)\s+(?:it|this(?:\s+code)?)|(?:new\s+)?code)\s+for\s+(.+)$/i)?.[1] ?? null);
         const atas = (baris[i - 1] ?? "").trim();
-        const dariAtas = /[×✕]\s?\d|\sx\d/i.test(atas) && !/\bcodes?\b/i.test(atas) && atas.length < 120
+        // Hadiah beraksara Jepang/Korea tak dipakai: situs dwibahasa ID/EN, dan
+        // pengumuman globalnya menyusul dengan nama item resmi bahasa Inggris.
+        const dariAtas = /[×✕]\s?\d|\sx\d/i.test(atas) && !/\bcodes?\b/i.test(atas) && !/[\u3040-\u30ff\uac00-\ud7af]/.test(atas) && atas.length < 120
           ? atas.replace(/^[^\p{L}\p{N}]*(?:day\s*\d+\s*[:：]\s*)?/iu, "") : null;
         // "CODE: **SPOILER** FOR SECRET DEV PLANE", "CODE: RAMBO for 50k - congrats to …" (Driving Empire).
         const untukA = a[3] ? potongHadiah(a[3]).replace(/^(?:the|an?)\s+/i, "").replace(/[!.:\s*_]+$/, "").replace(/[^\p{L}\p{N})$]+$/gu, "") : null;

@@ -29,7 +29,11 @@ export function teksPesan(m) {
       for (const f of e.fields ?? []) bagian.push(f.name ?? "", f.value ?? "");
     }
   }
-  return bagian.filter(Boolean).join("\n");
+  // Pencermin tweet (TweetShift) meloloskan tanda baca dengan garis miring terbalik:
+  // "RC\\: TQR1LHVMAJ", "Valid until\\: 2027/1/17 23\\:59 \\(UTC\\+9\\)". Di layar garis
+  // miringnya tak tampak, tapi pembaca kode gagal karenanya (Tears of Themis 18 Des
+  // 2026: kode aslinya terlewat, lalu jumlah hadiah di banner terbaca sebagai kode).
+  return bagian.filter(Boolean).join("\n").replace(/\\([!-/:-@[-`{-~])/g, "$1");
 }
 
 const BENTUK = /^[A-Za-z0-9][A-Za-z0-9_!.\-]{2,59}$/;
