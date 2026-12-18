@@ -326,8 +326,11 @@ function hadiahBlok(baris, i, kodeLain = []) {
     if (!l) continue;
     isi++;
     if (/\bcodes?\b/i.test(l) && !/^[^\p{L}]*(?:code\s+)?rewards?\b/iu.test(l)) return null;
+    // "Coupon 1: KODE" lalu "┗ Rare Hammer Box x5".
+    if (/^[┗└↳]/.test(l) && isi === 1 && (/[×x]\s?\d/i.test(l) || (/\d/.test(l) && HADIAH.test(l))) && !/\b(?:until|valid|expires?)\b/i.test(l)) return rapikan(l.replace(/^[┗└↳]\s*/, ""));
+    const m = l.match(/^[^\p{L}\p{N}]*(?:(?:it|they|this(?:\s+code)?|code|your|the)\s+)?(?:rewards?|contents?|includes?|contains?|grants?|loot|prizes?|you(?:['’]ll|\s+will|\s+can)?\s+(?:get|receive)|gives?(?:\s+you)?)\s*(?:list|include|are|is)?\s*[\]】)]?\s*[:：]?\s*(.*)$/iu);
     // Hadiah TEPAT di bawah kode tanpa label: "Code: FROST26" / "x80 Gems" / "x3 Keys".
-    if (j === i + 1 && butirPolos(l)) {
+    if (!m && j === i + 1 && butirPolos(l)) {
       const daftar = [];
       for (let k = j; k < baris.length && daftar.length < 10; k++) {
         const b = tanpaFormat(baris[k]).replace(/<a?:\w+:\d+>/g, "").trim();
@@ -336,9 +339,6 @@ function hadiahBlok(baris, i, kodeLain = []) {
       }
       return daftar.join(", ");
     }
-    // "Coupon 1: KODE" lalu "┗ Rare Hammer Box x5".
-    if (/^[┗└↳]/.test(l) && isi === 1 && (/[×x]\s?\d/i.test(l) || (/\d/.test(l) && HADIAH.test(l))) && !/\b(?:until|valid|expires?)\b/i.test(l)) return rapikan(l.replace(/^[┗└↳]\s*/, ""));
-    const m = l.match(/^[^\p{L}\p{N}]*(?:(?:it|they|this(?:\s+code)?|code|your|the)\s+)?(?:rewards?|contents?|includes?|contains?|grants?|loot|prizes?|you(?:['’]ll|\s+will|\s+can)?\s+(?:get|receive)|gives?(?:\s+you)?)\s*(?:list|include|are|is)?\s*[\]】)]?\s*[:：]?\s*(.*)$/iu);
     if (!m) continue;
     const sebaris = rapikan(m[1]).replace(/[!.\s]+$/, "");
     if (sebaris && (/\d/.test(sebaris) || HADIAH.test(sebaris)) && !HADIAH_KOSONG.test(sebaris)) return potongHadiah(sebaris);

@@ -239,5 +239,8 @@ test("hadiah 'x80 Gems': berlabel maupun polos di bawah kode; baris lain tak iku
   assert.deepEqual(h("Gift Code: FROST26\nRewards: x80 Gems, X30000 Gold"), [["FROST26", "x80 Gems, X30000 Gold"]]);
   assert.deepEqual(h("Code: FROST26\nx80 Gems\nx3 Keys\n\nHave fun!"), [["FROST26", "x80 Gems, x3 Keys"]]);
   assert.deepEqual(h("Code: FROST26\n💎 500 Gems\n🔑 Golden Key ×3"), [["FROST26", "500 Gems, Golden Key ×3"]]);
+  // Baris berlabel: labelnya tak ikut jadi hadiah.
+  assert.deepEqual(h("Redemption Code: FROST26\nContents: Polychrome ×60, Denny ×6,666"), [["FROST26", "Polychrome ×60, Denny ×6,666"]]);
+  assert.deepEqual(h("Coupon 1: FROST26\n┗ Rare Hammer Box x5"), [["FROST26", "Rare Hammer Box x5"]]);
   for (const t of ["Code: FROST26\nx2 Weekend is live", "Code: FROST26\n10k likes for the next code", "Code: FROST26\n2x Luck event until Sunday", "Code: FROST26\n3 new maps"]) assert.deepEqual(h(t), [["FROST26", null]], t);
 });
