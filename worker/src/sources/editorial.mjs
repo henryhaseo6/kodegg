@@ -52,22 +52,36 @@ function reward(raw) {
 // (memuplay, Des 2026): "November 24, 2026 23:59 (UTC+9)", "December 9, 23:59
 // (UTC+0)", "Until 30 Nov, 23:59 (UTC+9)". Tahun yang tak disebut = tahun yang
 // membuat tanggalnya paling dekat ke sekarang (±6 bulan). Zona tak disebut = UTC.
+// Sejak 18 Des 2026 juga: "2027/1/13 23:59:59" (AFK Arena), "2026/12/31 14:59 UTC"
+// (Epic Seven), dan tanggal Thai "30 พฤศจิกายน 2026 เวลา 21:59 น. (เวลาไทย)" = UTC+7
+// (Star Sailors: tiga kode yang mati 30 Nov terus tampil aktif karena tak terbaca).
+const BULAN_THAI = ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"];
+const RX_THAI = new RegExp(`(\\d{1,2})\\s*(${BULAN_THAI.join("|")})(?:\\s*(\\d{4}))?`, "g");
 const BULAN = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
 export function tanggalBerakhir(teks, now = Date.now()) {
   const t = clean(teks);
   const bln = (s) => BULAN[String(s).slice(0, 3).toLowerCase()];
-  let mon, day, yr;
+  let mon, day, yr, zona = 0;
+  // Rentang ("11 – 30 พฤศจิกายน 2026", "2026/11/1 - 2026/11/30") → tanggal TERAKHIR.
+  const thai = [...t.matchAll(RX_THAI)].at(-1);
+  const angka = [...t.matchAll(/(?<!\d)(20\d{2})[/-](\d{1,2})[/-](\d{1,2})(?!\d)/g)].at(-1);
   const a = t.match(/([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s*(\d{4})?/);
-  if (a && bln(a[1]) !== undefined) [mon, day, yr] = [bln(a[1]), +a[2], a[3]];
+  if (thai) {
+    [mon, day, yr, zona] = [BULAN_THAI.indexOf(thai[2]), +thai[1], thai[3], 7];
+    if (+yr > 2400) yr = +yr - 543; // tahun Buddha (2569 = 2026)
+  } else if (angka) {
+    if (+angka[2] < 1 || +angka[2] > 12) return null;
+    [mon, day, yr] = [+angka[2] - 1, +angka[3], angka[1]];
+  } else if (a && bln(a[1]) !== undefined) [mon, day, yr] = [bln(a[1]), +a[2], a[3]];
   else {
     const b = t.match(/(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s*(\d{4})?/);
     if (!b || bln(b[2]) === undefined) return null;
     [mon, day, yr] = [bln(b[2]), +b[1], b[3]];
   }
   if (!(day >= 1 && day <= 31)) return null;
-  const jm = t.match(/(\d{1,2}):(\d{2})/);
+  const jm = (angka && !thai ? t.slice(angka.index) : t).match(/(\d{1,2}):(\d{2})/);
   const [hh, mm] = jm ? [+jm[1], +jm[2]] : [23, 59];
-  const off = +(t.match(/UTC\s*([+-]\d{1,2})/i)?.[1] ?? 0);
+  const off = +(t.match(/UTC\s*([+-]\d{1,2})/i)?.[1] ?? zona);
   const pada = (y) => Date.UTC(y, mon, day, hh - off, mm);
   let ms = pada(yr ? +yr : new Date(now).getUTCFullYear());
   if (!yr) {
