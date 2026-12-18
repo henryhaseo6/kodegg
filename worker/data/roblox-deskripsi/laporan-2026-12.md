@@ -1097,3 +1097,40 @@ Versi 2026-12-18 00:04 UTC · berubah +2/−3 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode. Daftar CONTROLS (LMB, RMB, E, Q, TAB, C, R) adalah tombol permainan, bukan kode.
 
+## 2026-12-18 03:21 UTC — jadwal tiap jam (Haiku 5.5)
+Dibaca 1 deskripsi · 4 kode · 4 kode baru · 4 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **150KGROUP!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **5MVISITS!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **15KLIKES!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEWUPDATE!** · Anime Finals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Anime Finals · 0 pemain · [deskripsi](https://www.roblox.com/games/123873483242204/)
+Versi 2026-12-18 03:03 UTC · berubah +16/−6 baris
+  + `Welcome to Anime Finals`
+  + `Choose your character kit, customize your loadout, and battle other players in intense, action-packed matches. Master unique abilities, shar`
+  + `⚔️ Fast-paced anime FPS combat`
+  + `🔥 Powerful weapons & unique character kits`
+  + `🏆 Competitive live matchmaking`
+  + `🎯 Training Grounds`
+  + `🎁 Cases & progression rewards`
+  + `✨ Skins, wraps, charms & finishers`
+  + `🔫 Weapon progression`
+  + `Active Codes`
+  + `🎁 150KGROUP!: 250 gems, 25 lucky spins + cases`
+  + `🎁5MVISITS!: 250 gems, 25 lucky spins + cases`
+  − `🎌 Welcome to Anime Re:Finals! 🎌`
+  − `🌍 Discover and explore iconic anime worlds!`
+  − `⚔️ Defeat powerful enemies to conquer Avatars and unlock multiple systems!`
+  − `🏰 Play Dungeons and Raids with your friends for epic rewards!`
+  − `🔥 Train, fight, and climb the leaderboards to become the best in the game!`
+  − `🎮 Available on PC, Mobile, Console, and Tablet`
+Kode:
+- BARU · **150KGROUP!** — hadiah: 250 gems, 25 lucky spins + cases — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **5MVISITS!** — hadiah: 250 gems, 25 lucky spins + cases — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **15KLIKES!** — hadiah: 150 gems, 15 lucky spins + packs — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **NEWUPDATE!** — hadiah: 300 gems, 35 lucky spins + cases — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Ragu: 150KGROUP, 5MVISITS, 15KLIKES, NEWUPDATE
+Catatan AI: Empat kode di bawah judul 'Active Codes' ditulis dengan tanda seru yang menempel di tempat pengumuman kode, jadi tanda serunya ikut disalin sesuai aturan. Versi tanpa '!' dimasukkan ke ragu sebagai pembanding. Hadiah diambil persis dari teks setelah titik dua.
+
