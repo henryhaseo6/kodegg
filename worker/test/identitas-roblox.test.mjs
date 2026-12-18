@@ -1,7 +1,7 @@
 // Identitas game yang diperdebatkan RoCodes & Roblox Den (src/identitas-roblox.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { pilihUniverse } from "../src/identitas-roblox.mjs";
+import { pilihUniverse, halamanSama } from "../src/identitas-roblox.mjs";
 import { sambungUlang, petaUid } from "../src/uid-map.mjs";
 
 // Data nyata 18 Des 2026: Brainrot Tower Defense.
@@ -62,4 +62,16 @@ test("halaman RoCodes milik game lain → pindah ke halaman yang universeId-nya 
   const r = sambungUlang(set, idx, peta, "rocodesSlug", (e) => e.universeId, (e) => !!e.roLain);
   assert.deepEqual(r.sambung.map((x) => [x.lama, x.baru]), [["brainrot-tower-defense", "just-brainrot-tower-defense"]]);
   assert.deepEqual([...set.values()].map((e) => e.rocodesSlug), ["just-brainrot-tower-defense", "anime-finals", "sehat"]);
+});
+
+test("pindah ID vs game lain: ditentukan kode yang sama di RoCodes & Den (data nyata 18 Des)", () => {
+  const h = (active, archive = []) => ({ active: active.map((code) => ({ code })), archive: archive.map((code) => ({ code })) });
+  // Doom By Fate & RoChess: RoCodes masih mencatat ID lama yang sudah dihapus, kodenya sama.
+  assert.equal(halamanSama(h(["WELCOMEBACK", "SPOOKY", "sorryforissues", "THEOLDMAN"]), h(["WELCOMEBACK", "JEFF GRAB", "sorryforissues"], ["SPOOKY"])), true);
+  assert.equal(halamanSama(h(["SOYSLOPGAMES", "CORDCODE"]), h(["SoySlopGames!", "CORDCODE", "15000LIKES"])), true);
+  // Brainrot Tower Defense: nama sama, game lain.
+  assert.equal(halamanSama(h(["ORANGE", "BACK", "MATEO", "RAID"]), h(["wave", "shock", "bbtd"], ["coffin", "bike"])), false);
+  // Satu kode umum yang kebetulan sama tak cukup; sumber yang tak ada = tak terbukti.
+  assert.equal(halamanSama(h(["RELEASE", "INVASION"]), h(["RELEASE", "CHARITY!"])), false);
+  assert.equal(halamanSama(undefined, h(["A", "B"])), false);
 });

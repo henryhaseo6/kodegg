@@ -42,7 +42,7 @@ import { terapkanVonis } from "./src/promo-verifikasi.mjs";
 import { discoverPopularWithCodes, inferGenres } from "./src/roblox-discover.mjs";
 import { mergeWithPrevious } from "./src/archive.mjs";
 import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
-import { pilihUniverse } from "./src/identitas-roblox.mjs";
+import { pilihUniverse, halamanSama } from "./src/identitas-roblox.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/roblox-codes.json");
@@ -1089,7 +1089,9 @@ async function main() {
     }
     // RoCodes & Den menunjuk game berbeda? Yang tersimpan dan dibenarkan placeId Den bertahan, dan
     // halaman RoCodes-nya (milik game lain) tak dipakai: kode, nama, maupun metanya.
-    const { uid: uidTerpilih, roLain } = await pilihUniverse({ uidRo: rocodesMeta?.universeId, uidEntri: entry.universeId, lama: prevGamesMap[id], placeDen: denMeta?.placeId, resolveUniverse });
+    let { uid: uidTerpilih, roLain } = await pilihUniverse({ uidRo: rocodesMeta?.universeId, uidEntri: entry.universeId, lama: prevGamesMap[id], placeDen: denMeta?.placeId, resolveUniverse });
+    // Kodenya sama dengan Den = game yang sama, hanya pindah ID → halamannya tetap dipakai.
+    if (roLain && halamanSama(perSource.find((p) => p.name === "RoCodes.gg"), perSource.find((p) => p.name === "Roblox Den"))) roLain = null;
     if (roLain) {
       if (rocodesMeta) console.log(`  [${id}] universeId ${uidTerpilih} dipertahankan (cocok dg placeId Den); RoCodes menunjuk game lain ${roLain} → diabaikan`);
       rocodesMeta = null;
