@@ -191,7 +191,11 @@ export async function fetchRobloxDen(slug) {
   const tm = html.match(/<title>(?:Roblox\s+)?([^<]+?)\s+Codes\b/i);
   const pm = html.match(/roblox\.com\/games\/(\d+)/);
   const meta = { name: tm ? clean(tm[1]) : null, placeId: pm ? Number(pm[1]) : null, howTo: parseDenHowTo(html), notice: parseDenNotice(html), lastChecked: parseDenLastChecked(html) };
-  if (active.length === 0 && archive.length === 0) throw new Error("0 kode terparse");
+  if (active.length === 0 && archive.length === 0) {
+    // `kosong` = Den sendiri bilang tak ada kode (halamannya terbaca), beda dari markup yang
+    // berubah sampai tak satu pun terparse.
+    throw Object.assign(new Error("0 kode terparse"), { kosong: /No Active Game Codes Available|name="description" content="No working /i.test(html) });
+  }
   return { active, archive, meta };
 }
 

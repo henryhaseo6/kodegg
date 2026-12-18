@@ -1027,7 +1027,7 @@ async function main() {
     let roAt = Number(prevGamesMap[id]?.roAt ?? 0);
     // Kapan tarikan RoCodes terakhir GAGAL (lihat perluRo). Dihapus begitu sukses.
     let roGagalAt = Number(prevGamesMap[id]?.roGagalAt ?? 0);
-    let denDilewati = false, roDilewati = false;
+    let denDilewati = false, roDilewati = false, denKosong = false;
     for (const p of PRIMARIES) {
       const slug = entry[p.slugKey];
       if (!slug) continue;
@@ -1092,6 +1092,10 @@ async function main() {
         // karena gerbang, dan bedanya itu yang menghabiskan waktu paling lama.
         if (p.name === "Roblox Den") hasilPerGame.set(id, "Den GAGAL: " + String(e.message).slice(0, 40));
         if (p.name === "RoCodes.gg") roGagalAt = Date.now();
+        // Halaman Den terbaca dan menyatakan "tak ada kode": itu tetap sebuah pengecekan. Dulu
+        // dihitung gagal, jadi jam cek Anime Pixel Legends (1 juta pemain) & Native Southerner
+        // macet di 16 Des. Hanya stempelnya yang maju; nasib kodenya tetap aturan lama.
+        if (p.name === "Roblox Den" && e.kosong) { denAt = Date.now(); denKosong = true; hasilPerGame.set(id, "Den ditarik OK (tak ada kode)"); }
       }
     }
     // RoCodes & Den menunjuk game berbeda? Yang tersimpan dan dibenarkan placeId Den bertahan, dan
@@ -1105,10 +1109,10 @@ async function main() {
       const i = perSource.findIndex((p) => p.name === "RoCodes.gg");
       if (i >= 0) perSource.splice(i, 1);
     }
-    if (perSource.length === 0) { hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false }; }
+    if (perSource.length === 0) { if (!denKosong) hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
 
     const { active, archive } = mergeCodes(perSource);
-    if (active.length === 0 && archive.length === 0) { hasilPerGame.set(id, "keluar dini: nol kode"); return { id, ok: false }; }
+    if (active.length === 0 && archive.length === 0) { if (!denKosong) hasilPerGame.set(id, "keluar dini: nol kode"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
 
     // Verifikasi identitas untuk token-match longgar (needsVerify): universeId yg
     // DILAPORKAN sumber harus == universeId API Roblox. Buang false-positive game
@@ -1666,6 +1670,7 @@ async function main() {
   for (const r of results) {
     if (!r || !r.ok) {
       failed += 1;
+      if (r?.denAt && prevGamesMap[r.id]) prevGamesMap[r.id].denAt = r.denAt; // terbaca, tapi Den tak punya kode
       continue;
     }
     freshActive.push(...r.fActive);

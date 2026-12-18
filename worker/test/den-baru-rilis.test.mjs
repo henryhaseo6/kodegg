@@ -32,3 +32,14 @@ test("diingat sesudah Den menghapusnya; ditolak bila kodenya sudah kita kenal ja
   // UNFAMILIAR AGONYUPDATE: Den "menemukannya" 17 Des, padahal sudah dikenal sejak 5 Des.
   assert.ok(!("denSejak" in jalan({ code: "TUA", denSejak: T }, { code: "TUA", firstSeenAt: "2026-12-05T00:00:00.000Z" }, "2026-12-18T02:00:00.000Z")));
 });
+
+test("halaman yang menyatakan tak ada kode dibedakan dari halaman yang gagal terparse", async () => {
+  const asli = globalThis.fetch, tarik = (html) => { globalThis.fetch = async () => ({ ok: true, text: async () => html }); return fetchRobloxDen("x").then(() => null, (e) => e); };
+  try {
+    const kosong = await tarik(`<title>Anime Pixel Legends Codes</title><meta name="description" content="No working Anime Pixel Legends codes right now. New codes are added as soon as they're found."><h2>No Active Game Codes Available</h2>`);
+    assert.equal(kosong.kosong, true);
+    assert.equal((await tarik("<title>Exoria Codes</title><div>markup baru</div>")).kosong, false);
+  } finally {
+    globalThis.fetch = asli;
+  }
+});
