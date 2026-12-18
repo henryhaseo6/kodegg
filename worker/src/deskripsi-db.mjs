@@ -23,9 +23,9 @@
 //                         Potret pertama tiap game ikut masuk (sidikLama null),
 //                         jadi riwayatnya utuh sejak hari pertama.
 //
-// BOT HANYA MENULIS DUA BERKAS ITU. Hasil AI ada di berkas terpisah
-// (kode-ai.json) yang hanya ditulis jadwal AI — jadi push keduanya tak pernah
-// bentrok (alur push bot memakai rebase -X theirs yang memenangkan versi bot).
+// Hasil AI ada di berkas terpisah (kode-ai.json), ditulis baca-deskripsi-api.mjs di run bot
+// yang sama (sebelum 18 Des 2026: jadwal Claude Code). Cukup SATU penulis: alur push bot
+// memakai rebase -X theirs yang memenangkan versi bot.
 
 import { createHash } from "node:crypto";
 import { readFile, writeFile, appendFile, mkdir } from "node:fs/promises";
