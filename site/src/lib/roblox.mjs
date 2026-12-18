@@ -46,7 +46,9 @@ function shape(item, games, resmi = null) {
   const g = games[item.game] || {};
   const basi = !!item.stale && NOW_MS - (Date.parse(item.fetchedAt ?? "") || NOW_MS) >= BASI_HARI * 864e5;
   const dariResmi = item.verified !== true && !item.check && !item.srcCheck && !basi && !!resmi?.has(`${item.game}|${item.code}`);
-  const dateMs = Date.parse(item.date ?? "") || 0;
+  // Tanggal sumber; kode Den yang baru keluar memakai jam ditemukannya (denSejak).
+  const date = item.date ?? item.denSejak ?? null;
+  const dateMs = Date.parse(date ?? "") || 0;
   const firstSeenMs = Date.parse(item.firstSeenAt ?? "") || 0;
   // rankMs = kunci sort "Terbaru": tanggal rilis dulu; kalau tak ada & bukan
   // impor massal pertama, pakai firstSeen. (Lihat codes.mjs untuk alasan `bulk`.)
@@ -82,6 +84,7 @@ function shape(item, games, resmi = null) {
   return {
     ...item, // termasuk source/sources/sourceUrls dari worker (RoCodes &/atau Roblox Den)
     reward: hadiah,
+    date,
     name: g.name ?? item.gameName ?? "—",
     icon: robloxIconUrl(item.game),
     gameSlug: g.slug ?? item.game,
@@ -868,7 +871,7 @@ export async function loadRobloxThisWeek(hari = 7) {
     // minggu ini, dan kode yang salah satu sumbernya ragukan tak layak berdiri
     // di sana — walau ia lolos cross-check.
     if (c.check || c.srcCheck || c.cekKuota) continue;
-    const ms = Date.parse(c.date ?? "") || 0;
+    const ms = Date.parse(c.date ?? c.denSejak ?? "") || 0;
     if (!ms || ms < batas) continue;
     const g = games[c.game];
     if (!g) continue;

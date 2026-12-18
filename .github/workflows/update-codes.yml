@@ -442,6 +442,13 @@ jobs:
           BUILD_BULAN=$(git log --first-parent HEAD --since="$AWAL_BULAN" --format=%s | grep -viE '\[(skip ci|ci skip)\]' | wc -l | tr -d ' ')
           echo "build Cloudflare Pages bulan ini: $BUILD_BULAN / 500"
           H=$(date -u +%H)
+          # Playlist baru cuma menambah tombol video, jadi tak layak satu build sendiri saat
+          # bulan ini sudah di atas jatah hariannya (500/31 per hari): tombolnya ikut build
+          # berikutnya, ≤3 jam (18 Des 2026).
+          if [ "$YTPL" = "1" ] && [ "$BUILD_BULAN" -gt $((500 * $(date -u +%-d) / 31)) ]; then
+            YTPL=0
+            echo "playlist baru menunggu deploy berikutnya ($BUILD_BULAN build, di atas jatah harian)"
+          fi
           if [ "$BUILD_BULAN" -ge 480 ]; then
             FLOOR=0; YTPL=0
             echo "::notice title=Rem build Cloudflare::$BUILD_BULAN/500 build bulan ini — hanya kode baru & uji lapangan yang deploy"

@@ -157,9 +157,16 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
     // Mushroom menawarkan "HAMMER", sisa entri dobel 11 Des.
     const sama = (k) => k && k !== item.code && kunciKode(k) === kunciKode(item.code);
     const alt = [item.altCode, prior?.altCode, dariPrior].find(sama) ?? null;
+    const firstSeenAt = prior?.firstSeenAt ?? prior?.fetchedAt ?? now;
+    // denSejak (jam kode ditemukan Roblox Den) hanya ada selama Den belum mengujinya →
+    // diingat dari run lalu. Dibuang bila kita sudah mengenal kodenya jauh sebelum itu:
+    // berarti Den baru mencatat kode lama, bukan kode baru.
+    const { denSejak: denIni, ...isi } = item;
+    const denSejak = [denIni, prior?.denSejak].find((x) => x && Date.parse(x) <= Date.parse(firstSeenAt) + 36e5) ?? null;
     return {
-      ...item,
-      firstSeenAt: prior?.firstSeenAt ?? prior?.fetchedAt ?? now,
+      ...isi,
+      ...(denSejak ? { denSejak } : {}),
+      firstSeenAt,
       fetchedAt: now,
       ...(alt && alt !== item.code ? { altCode: alt } : {}),
       ...(bulk ? { bulk: true } : {}),
