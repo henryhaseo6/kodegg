@@ -83,3 +83,15 @@ test("Steal an Anime Pack: semua kode Discord ada di riwayat update, yang mati p
   const arsip = new Map((await loadRobloxGame(id)).archive.map((x) => [x.code, x.expiredAt?.slice(0, 10) ?? null]));
   assert.equal(arsip.get("BuublesGift"), "2026-11-25", "tanggal resmi menang atas tanggal sumber mengarsipkan");
 });
+
+test("Ragdoll Soccer: kode di channel resmi tampil tanpa CEK DULU; semua kode di catatan memang tercatat", async () => {
+  process.env.KODEGG_ROBLOX ??= new URL("../../worker/data/roblox-codes.json", import.meta.url).pathname;
+  const { loadRobloxGame } = await import("../src/lib/roblox.mjs");
+  const g = await loadRobloxGame("ragdoll-soccer");
+  const resmi = new Map(g.resmi.map((c) => [c.code, c]));
+  for (const k of ["LEAGUESOON", "GOAT7", "WELCOMEBACK"]) assert.ok(resmi.has(k), k);
+  if (Date.now() < Date.parse("2027-01-01T00:00:00Z")) for (const k of ["GOAT7", "WELCOMEBACK"]) assert.ok(!resmi.get(k).check && !resmi.get(k).srcCheck, `${k} masih CEK DULU`);
+  const ada = new Set([...g.resmi, ...g.lain, ...g.archive].map((c) => c.code));
+  const ditulis = Object.fromEntries(semuaCatatan())["ragdoll-soccer"].update.flatMap((u) => u.kode);
+  assert.deepEqual(ditulis.filter((k) => !ada.has(k)), []);
+});

@@ -182,3 +182,10 @@ test("pengumuman pertama: tanggal paling awal, hadiah dari pengumuman mana pun, 
   const dua = { pesan: [p("1", "acx", "2026-12-08T00:00:00Z", [{ code: "X1", endsAt: "2026-12-10T00:00:00Z" }]), p("2", "acx", "2026-12-09T00:00:00Z", [{ code: "X1", endsAt: "2026-12-15T00:00:00Z" }])] };
   assert.equal(pengumumanPertama(dua, { platform: "roblox", manual: [] }).get("acx:x1").endsAt, "2026-12-15T00:00:00Z", "diperpanjang → yang paling akhir");
 });
+
+test("masihAktif: kode yang masih tercantum di daftar aktif resmi ditandai selama 14 hari", () => {
+  const m = pesanManual([{ game: "rds", platform: "roblox", waktu: "2026-11-27T18:18:02Z", server: "RDS #codes", url: null, teks: "**GOAT7** - 500 coins", masihAktif: "2026-12-18T19:05:00Z" }]);
+  const ambil = (now) => kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual: m });
+  assert.equal(ambil("2026-12-19T00:00:00Z").aktif.get("rds")[0].masihAktif, true);
+  assert.equal(ambil("2027-01-03T00:00:00Z").lama.get("rds")[0].masihAktif, undefined);
+});
