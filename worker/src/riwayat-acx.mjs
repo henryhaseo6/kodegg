@@ -6,8 +6,16 @@
 // Banyak pengumuman update cuma menulis "New Codes: #No Access": kodenya ada di channel lain yang
 // tak terlihat, jadi tak tercatat di sini.
 //
-// [waktu UTC, "a" = #announcements | "s" = #sub-anncs, baris yang memuat kodenya (verbatim), kode]
+// "w" = update log di situs resmi 32x (wiki.32x.dev & crusaders.32x.dev, dibaca 18 Des 2026), yang
+// menulis kode update 4.5–6.0. Log sebelum 4.5 halamannya kosong.
+//
+// [waktu UTC, "a" = #announcements | "s" = #sub-anncs | "w", baris yang memuat kodenya (verbatim), kode]
 const RIWAYAT = [
+  ["2026-02-26T02:12:00Z", "w", "JOJOUPDATE — Level 5\nSTONEFREE — Level 5\nWEATHERREPORT — Level 5\nSTARPLATINUM — Level 10\nMADEINHEAVEN — Level 40", ["JOJOUPDATE","STONEFREE","WEATHERREPORT","STARPLATINUM","MADEINHEAVEN"]],
+  ["2026-03-29T02:44:00Z", "w", "HUNTERMAYHEM | 50 RR + New currency | No level Req\nTRADINGISHERE | 50 RR + New currency | 5 level Req\nJUCIESTUPDATECODES | 50 RR + New currency | 10 level Req\nHUNTERCODEBRIBE | 70 RR + New currency + Gems | 15 level Req\nENCHANCEYOURNEN | 115 RR + New currency + Gems + Stat cubes and other goodies | 25 level Req", ["HUNTERMAYHEM","TRADINGISHERE","JUCIESTUPDATECODES","HUNTERCODEBRIBE","ENCHANCEYOURNEN"]],
+  ["2026-04-19T01:23:00Z", "w", "DomainExpansion\nKingOfCurses\nSixEyes\nGojoXSukunaUnit\nRecklessGambler", ["DomainExpansion","KingOfCurses","SixEyes","GojoXSukunaUnit","RecklessGambler"]],
+  ["2026-04-19T01:23:00Z", "w", "OopsAprilFools ( Code expires in exactly 12 hours! )", ["OopsAprilFools"]],
+  ["2026-05-02T22:05:00Z", "w", "WARRIOR\nBERSERK\nECLIPSE\nTHEWAITISOVER\nUPDATE6.0\nSUMMERSOON", ["WARRIOR","BERSERK","ECLIPSE","THEWAITISOVER","UPDATE6.0","SUMMERSOON"]],
   ["2025-09-06T00:25:00Z", "a", "\"EARLYACCESS\"\n\"SORRYFORDELAY\"\n\"MONARCHEVENT\"", ["EARLYACCESS","SORRYFORDELAY","MONARCHEVENT"]],
   ["2025-09-07T17:56:00Z", "a", "\"RELEASE\"\n\"RELEASEDELAY\"\n\"THESYSTEM\"", ["RELEASE","RELEASEDELAY","THESYSTEM"]],
   ["2025-09-14T21:23:00Z", "a", "UPDATE0.5\nTHANKSFOR100KLIKES", ["UPDATE0.5","THANKSFOR100KLIKES"]],
@@ -60,8 +68,8 @@ const RIWAYAT = [
   ["2026-12-07T03:06:00Z", "a", "New code: SlAYERUPDATESOON", ["SlAYERUPDATESOON"]],
   ["2026-12-07T22:18:00Z", "a", "SUNANDMOON\nHASHIRAS\nFIRSTLIGHT\nNIGHTFALL", ["SUNANDMOON","HASHIRAS","FIRSTLIGHT","NIGHTFALL"]],
 ];
-// "Expires in about 24hrs" dan "Only available for 18 hours!" di pengumumannya.
-const BERLAKU = { FreeBundle: "2025-12-25T04:10:00Z", LAZYMYHAZ: "2026-04-04T06:00:00Z" };
+// "Expires in about 24hrs", "Only available for 18 hours!", "expires in exactly 12 hours!" di pengumumannya.
+const BERLAKU = { FreeBundle: "2025-12-25T04:10:00Z", LAZYMYHAZ: "2026-04-04T06:00:00Z", OopsAprilFools: "2026-04-19T13:23:00Z" };
 const HADIAH = { LAZYMYHAZ: "custom april fools skin + 50 rrs" };
 
 export const RIWAYAT_ACX = [
@@ -77,4 +85,9 @@ export const RIWAYAT_ACX = [
     ...(BERLAKU[kode[0]] ? { berlaku: BERLAKU[kode[0]] } : {}),
     kode: kode.map((code) => ({ code, ...(HADIAH[code] ? { reward: HADIAH[code] } : {}) })),
   })),
-].map(({ kanal, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: `Anime Crusaders X #${kanal === "s" ? "sub-anncs" : "announcements"}`, url: null, ...e }));
+].map(({ kanal, ...e }) => ({
+  game: "anime-crusaders", platform: "roblox",
+  server: kanal === "w" ? "32x Wiki (update log)" : `Anime Crusaders X #${kanal === "s" ? "sub-anncs" : "announcements"}`,
+  url: kanal === "w" ? "https://wiki.32x.dev/game/anime-crusaders/updates" : null,
+  ...e,
+}));
