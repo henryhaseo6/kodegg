@@ -334,6 +334,18 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-08-21T18:51:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "codes for free deltabux:\n\nFREE\nplsfix", kode: [{ code: "FREE", reward: "200 Delta Bux" }, { code: "plsfix", reward: "200 Delta Bux" }] },
     { waktu: "2026-07-04T18:02:00Z", teks: "Promo code for 200 delta bux is: Summer2026", kode: [{ code: "Summer2026", reward: "200 delta bux" }] },
   ].map((e) => ({ game: "project-delta", platform: "roblox", server: "Vikings Community #announcements", url: null, dariTeks: true, ...e })),
+  // Throw An Egg Into Space — #codes & #update-log, disalin pemilik situs 19 Des 2026. TOSSCREW masih
+  // ACTIVE di halaman Den yang dibuka di browser hari itu, HOHOHO masih di deskripsi resminya
+  // (hadiahnya dari halaman Den itu, pengumumannya tak menyebutnya); kode
+  // LIKES diganti di deskripsi tiap target baru (30K → 60K → 70K), jadi 30KLIKES sudah mati.
+  ...[
+    // Masih tertulis di daftar #codes (pesan 6 Des yang terus diedit; pertama terlihat di deskripsi 17 Des),
+    // tapi deskripsinya sudah memakai 70KLIKES sejak 19 Des dan pemain di chat servernya menyebutnya "outdated".
+    { waktu: "2026-12-17T17:03:00Z", kanal: "codes", teks: "OTHER ACTIVE CODES\n・HOHOHO\n・60KLIKES", kode: [{ code: "60KLIKES", cek: true }] },
+    { waktu: "2026-12-12T16:32:00Z", kanal: "update-log", masihAktif: "2026-12-19T12:45:00Z", teks: "UPDATE 3: THE CHRISTMAS UPDATE\nCODES\n`HOHOHO` `30KLIKES`", kode: [{ code: "HOHOHO", reward: "5 Minutes of Earnings" }] },
+    { waktu: "2026-12-12T16:32:00Z", kanal: "update-log", mati: true, teks: "UPDATE 3: THE CHRISTMAS UPDATE\nCODES\n`HOHOHO` `30KLIKES`", kode: [{ code: "30KLIKES" }] },
+    { waktu: "2026-12-01T17:24:00Z", kanal: "codes", masihAktif: "2026-12-19T12:45:00Z", teks: "CODE: TOSSCREW\n\n+10% LUCK, COMMUNITY EXCLUSIVE", kode: [{ code: "TOSSCREW", reward: "+10% LUCK" }] },
+  ].map(({ kanal, ...e }) => ({ game: "throw-an-egg-into-space", platform: "roblox", server: `Throw An Egg Into Space #${kanal}`, url: null, dariTeks: true, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
   // Kode boost singkat; tiap pengumuman ditutup "All codes expire <t:…:R>" — yang
