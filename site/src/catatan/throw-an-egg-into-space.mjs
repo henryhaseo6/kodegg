@@ -16,7 +16,7 @@ export default {
       en: "Arena order, how many players have made it, the rarest pet tiers, and the settings that save you time.",
     },
   },
-  diperbarui: "2026-12-19T16:10:00Z",
+  diperbarui: "2026-12-19T19:28:00Z",
   ringkas: {
     id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 19 Desember rekornya sudah 480 ribu pemain sekaligus.",
     en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 19 December its record was 480 thousand players at once.",
@@ -24,8 +24,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-26T18:00:00Z",
-      id: ["Update berikutnya Sabtu, 26 Desember", "Event-nya dijadwalkan pukul 21.00 WIB, dan isinya masih dirahasiakan developer."],
-      en: ["The next update is on Saturday, 26 December", "The event is set for 14:00 UTC, and the developer is keeping its contents secret."],
+      id: ["Update berikutnya Kamis, 24 Desember", "Tanggal itu tertulis di Discord resminya, tanpa jam. Event di Roblox masih mencantumkan 26 Desember, pukul 21.00 WIB."],
+      en: ["The next update is on Thursday, 24 December", "That date comes from the official Discord, with no time given. The Roblox event still says 26 December at 14:00 UTC."],
     },
     {
       sampai: "2027-01-07T23:59:00Z",
@@ -62,8 +62,8 @@ export default {
         { nama: "The Motherboard", id: "216 ribu pemain. Ditambahkan 12 Desember.", en: "216 thousand players. Added on 12 December." },
         { nama: "The Desktop", id: "149 ribu pemain. Ditambahkan 12 Desember.", en: "149 thousand players. Added on 12 December." },
         { nama: "The PC", id: "91 ribu pemain. Ditambahkan 12 Desember.", en: "91 thousand players. Added on 12 December." },
-        { nama: "???", id: "53 ribu pemain. Arena terakhir, ditambahkan 12 Desember.", en: "53 thousand players. The last arena, added on 12 December." },
-        { nama: { id: "Area Infinity", en: "Infinity areas" }, id: "Ada di ??? sejak 19 Desember: Earth Incursion, Twin Suns, Galaxy Collision, dan Black Hole, yang muncul dengan peluang 1 banding 200.", en: "Found at ??? since 19 December: Earth Incursion, Twin Suns, Galaxy Collision and the 1 in 200 Black Hole." },
+        { nama: "???", id: "53 ribu pemain. Ditambahkan 12 Desember, dan jadi pintu ke area Infinity.", en: "53 thousand players. Added on 12 December, and the way into the Infinity areas." },
+        { nama: { id: "Area Infinity", en: "Infinity areas" }, id: "Ada di ??? sejak 19 Desember: Earth Incursion, Twin Suns (peluang 1 banding 4), Galaxy Collision (1 banding 10), dan Black Hole (1 banding 75). Peluang Black Hole awalnya 1 banding 200.", en: "Found at ??? since 19 December: Earth Incursion, Twin Suns (1 in 4), Galaxy Collision (1 in 10) and Black Hole (1 in 75). The Black Hole started out at 1 in 200." },
       ],
     },
     {
@@ -89,8 +89,8 @@ export default {
         en: "Most of these arrived with the 8 December update and are free to use.",
       },
       baris: [
-        { nama: "AUTO SELL", id: "Menjual hasil lemparan sampai tingkat kelangkaan pilihanmu. Pet baru, varian, pet besar, dan yang lebih bagus dari isi kandangmu selalu disimpan.", en: "Sells your catch up to a rarity you pick. New pets, variants, big pets and anything better than your pen are always kept." },
-        { nama: "SKIP HATCHES", id: "Melewati animasi menetas menurut kelangkaan atau peluang, dari 1 in 1K sampai 1 in 1B. Berlaku juga untuk Super Lucky Tosses.", en: "Skips hatches by rarity or by odds, from 1 in 1K up to 1 in 1B. It works on Super Lucky Tosses too." },
+        { nama: "AUTO SELL", id: "Menjual hasil lemparan sampai tingkat kelangkaan pilihanmu. Pet baru, varian, pet besar, dan yang lebih bagus dari isi kandangmu selalu disimpan. Bisa juga diatur menurut cash per detik.", en: "Sells your catch up to a rarity you pick. New pets, variants, big pets and anything better than your pen are always kept. You can also set it by cash per second." },
+        { nama: "SKIP HATCHES", id: "Melewati animasi menetas menurut kelangkaan atau peluang, dari 1 in 1K sampai 1 in 1B. Berlaku juga untuk Super Lucky Tosses. Pilihan ALL melewati semuanya.", en: "Skips hatches by rarity or by odds, from 1 in 1K up to 1 in 1B. It works on Super Lucky Tosses too. ALL skips every one of them." },
         { nama: "AUTO TOSS", id: "Gamepass berbayar yang melempar sendiri walaupun kamu AFK, mengambil hadiah x2 LUCK, dan memberi tas isi 500 pet.", en: "A paid gamepass that tosses for you even while you are AFK, pops the x2 LUCK presents, and comes with a 500-pet backpack." },
         { nama: { id: "PLACE ALL dan HATCH ALL", en: "PLACE ALL and HATCH ALL" }, id: "Menaruh dan menetaskan semuanya sekaligus.", en: "Place and hatch everything at once." },
         { nama: { id: "Tanda hati", en: "The heart" }, id: "Mengunci pet favorit supaya aman saat memakai Sell mode di tas.", en: "Keeps your favorite pets safe when you use Sell mode in your backpack." },
@@ -146,6 +146,13 @@ export default {
     en: ["Summarised from its official Roblox events and the update log on the", "official Throw An Egg Into Space Discord"],
   },
   update: [
+    { waktu: "2026-12-19T19:22:00Z", kode: [],
+      rincian: {
+        id: ["Area Infinity: lebih sering muncul, yaitu Twin Suns 1 banding 4, Galaxy Collision 1 banding 10, dan Black Hole 1 banding 75", "Auto Sell: bisa diatur menurut cash per detik", "Skip Hatches: pilihan ALL melewati semua animasi menetas", "Leaderboard: kini bisa digulir sampai 100 besar", "Oni King yang hilang: masuk ke server baru dan tunggu semenit, nanti kembali sendiri, ditambah satu Super Lucky Throw gratis"],
+        en: ["Infinity areas: more common now, with Twin Suns at 1 in 4, Galaxy Collision at 1 in 10 and Black Hole at 1 in 75", "Auto Sell: can be set by cash per second", "Skip Hatches: ALL skips every hatch cutscene", "Leaderboards: now scroll to the top 100", "Missing Oni King: join a new server and stay for a minute and it comes back by itself, plus a free Super Lucky Throw"],
+      },
+      id: ["Quick patch", "Beberapa jam sesudah INFINITY UPDATE, area barunya dibuat lebih mudah ditemukan."],
+      en: ["Quick patch", "A few hours after the INFINITY UPDATE, its new areas became easier to find."] },
     { waktu: "2026-12-19T16:06:00Z", kode: [],
       id: ["Rekor 480 ribu pemain", "Dicapai sekitar setengah jam sesudah INFINITY UPDATE keluar. Seminggu sebelumnya rekornya 296 ribu."],
       en: ["A record 480 thousand players", "Reached about half an hour after the INFINITY UPDATE came out. A week earlier the record was 296 thousand."] },
@@ -215,8 +222,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember, dan yang berikutnya Sabtu 26 Desember."],
-      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December, and the next one is set for Saturday 26 December."],
+      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember. Yang berikutnya pengecualian, dijadwalkan Kamis 24 Desember."],
+      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December. The next one is an exception, set for Thursday 24 December."],
     },
     {
       id: ["Isi AUTO SELL dengan hati-hati", "Pilih tingkat yang sudah tidak kamu butuhkan, karena pet di bawahnya langsung terjual. Beri tanda hati pada pet yang ingin disimpan sebelum menjual dari tas."],
