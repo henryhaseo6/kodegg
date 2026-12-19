@@ -221,10 +221,11 @@ export function kodeNyasar(catatan, kita, { feed = [], now = Date.now() } = {}) 
     if (p.jenis === "follow" || !p.game) return [];
     if (p.url && pesanFeed.has(p.url)) return []; // pembacaan & alarmnya urusan kode-resmi
     // kode-resmi dibaca beberapa menit lebih awal di run yang sama; salinannya mungkin belum masuk.
-    if (now - (Date.parse(p.waktu ?? "") || 0) < TUNGGU_NYASAR_MS) return [];
+    // Artikel situs resmi hanya dibuka sekali, jadi tak bisa menunggu.
+    if (!p.situs && now - (Date.parse(p.waktu ?? "") || 0) < TUNGGU_NYASAR_MS) return [];
     const baru = (p.kode ?? []).filter((k) => !dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase()));
     if (!baru.length) return [];
-    return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, cuplikan: p.cuplikan, kode: [], kandidat: [],
-      ragu: baru.map((k) => ({ code: k.code, alasan: "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
+    return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, ...(p.situs ? { situs: true } : {}), cuplikan: p.cuplikan, kode: [], kandidat: [],
+      ragu: baru.map((k) => ({ code: k.code, alasan: p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
   });
 }

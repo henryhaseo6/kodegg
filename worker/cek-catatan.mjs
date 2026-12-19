@@ -55,7 +55,8 @@ export async function bandingkan(client, calon, catatan, { now = Date.now() } = 
   return r;
 }
 
-export async function cekCatatan(semua, { data, client = null, now = Date.now() }) {
+/** @param {object[]} o.temuan  perubahan angka di wiki resmi (src/situs-resmi.mjs), sudah jadi temuan */
+export async function cekCatatan(semua, { data, client = null, temuan = [], now = Date.now() }) {
   const berkas = resolve(data, "catatan-basi.json");
   const lama = await readFile(berkas, "utf8").then(JSON.parse).catch(() => ({ dibaca: {}, temuan: [] }));
   const catatan = Object.fromEntries(semuaCatatan());
@@ -68,10 +69,11 @@ export async function cekCatatan(semua, { data, client = null, now = Date.now() 
   }
   if (calon.length && client) r = await bandingkan(client, calon, catatan, { now });
   if (r.galat) console.log(`::warning title=Cek catatan game::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
-  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? VERSI_BASI : VERSI_BASI, temuan: gabungTemuan(lama.temuan, r.temuan, catatan, now), dibaca: pangkasBasi({ ...dibaca, ...r.dibaca }, now) };
+  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? VERSI_BASI : VERSI_BASI, temuan: gabungTemuan(lama.temuan, [...r.temuan, ...temuan], catatan, now), dibaca: pangkasBasi({ ...dibaca, ...r.dibaca }, now) };
   const ada = r.temuan.filter((t) => t.poin.length);
   console.log(`Cek catatan game: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman dibandingkan, ${ada.length} bikin catatan nggak cocok · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${((r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6).toFixed(4)}`);
   for (const t of ada) for (const p of t.poin) console.log(`  ! ${t.game} [${p.jenis}] ${p.bagian}: ${p.alasan}`);
+  for (const t of temuan) for (const p of t.poin) console.log(`  ! ${t.game} wiki ${t.situs} [${p.jenis}] ${p.bagian}: ${p.rincian.length} beda, mis. ${p.rincian[0]}`);
   for (const d of r.ditolak) console.log(`  ditolak — ${d}`);
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(berkas, JSON.stringify({ updatedAt: new Date(now).toISOString(), ...isi }, null, 1) + "\n");

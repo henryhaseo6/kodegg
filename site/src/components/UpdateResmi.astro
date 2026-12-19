@@ -1,5 +1,6 @@
 ---
-// "Update terbaru" di halaman game: ringkasan pengumuman Discord resmi (lib/update-resmi.mjs).
+// "Update terbaru" di halaman game: ringkasan pengumuman resmi dari Discord atau situs developer
+// (lib/update-resmi.mjs).
 interface Props { lang: "id" | "en"; daftar: any[] }
 const { lang, daftar } = Astro.props;
 const id = lang === "id";
@@ -12,7 +13,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
     <div class="gp-sh">
       <h2 id="gp-upd">{id ? "Update terbaru" : "Latest updates"}</h2>
       <span class="gp-fill"></span>
-      <span class="gp-hint">{id ? "diringkas otomatis dari Discord resmi developer" : "summarised automatically from the developer's Discord"}</span>
+      <span class="gp-hint">{id ? "diringkas otomatis dari pengumuman resmi developer" : "summarised automatically from the developer's announcements"}</span>
     </div>
     <div class="ur">
       {daftar.map((u) => (

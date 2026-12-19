@@ -59,6 +59,16 @@ export function gameBeku(codes, { now = Date.now(), minJam = AMBANG_JAM, pensiun
   return out.sort((a, b) => b.jam - a.jam || a.game.localeCompare(b.game));
 }
 
+/**
+ * Situs resmi game (src/situs-resmi.mjs) yang tak terbaca ≥ minJam: kena blokir atau bentuk
+ * halamannya berubah. Tanpa ini update & angka panduannya diam-diam berhenti dipantau.
+ */
+export function situsGagal(keadaan, { now = Date.now(), minJam = AMBANG_JAM, nama = {} } = {}) {
+  return Object.entries(keadaan ?? {})
+    .filter(([, s]) => s.gagalSejak && (now - Date.parse(s.gagalSejak)) / 36e5 >= minJam)
+    .map(([game, s]) => ({ game: `situs-${game}`, nama: nama[game] ?? game, sejak: s.gagalSejak, jam: Math.floor((now - Date.parse(s.gagalSejak)) / 36e5), kode: 0, jenis: "situs", galat: s.galat ?? "" }));
+}
+
 // Penanda daftar game di badan issue → run berikutnya tahu mana yang SUDAH
 // dilaporkan (game baru = komentar = email baru; game lama = diam).
 const PENANDA = /<!--\s*beku:\s*([^>]*?)\s*-->/;
@@ -76,10 +86,12 @@ export function isiIssue(beku, { mention = null, runUrl = null } = {}) {
   // "gagal ditarik … biasanya HTTP 403", padahal redeem-code-tracker terbaca
   // normal tiap jam dan cuma berhenti menambah kode — pembaca issue dikirim
   // mencari error yang tak ada.
-  const gagal = beku.filter((g) => g.jenis !== "berhenti");
+  const gagal = beku.filter((g) => g.jenis !== "berhenti" && g.jenis !== "situs");
   const berhenti = beku.filter((g) => g.jenis === "berhenti");
+  const situs = beku.filter((g) => g.jenis === "situs");
+  const apa = situs.length === beku.length ? "situs resmi game yang tak terbaca bot" : "sumber kode mobile yang beku";
   const out = [
-    mention ? `@${mention} — ada sumber kode mobile yang beku lebih dari ${AMBANG_JAM} jam.` : `Ada sumber kode mobile yang beku lebih dari ${AMBANG_JAM} jam.`,
+    mention ? `@${mention} — ada ${apa} lebih dari ${AMBANG_JAM} jam.` : `Ada ${apa} lebih dari ${AMBANG_JAM} jam.`,
     "",
   ];
   if (gagal.length) {
@@ -115,6 +127,19 @@ export function isiIssue(beku, { mention = null, runUrl = null } = {}) {
         `${total} kode di atas tetap tampil aktif dengan badge **CEK DULU** (dan **1 SUMBER**), tidak disembunyikan.`,
       "",
       "Tak ada error untuk dicari di log. Pulih sendiri begitu situsnya kembali menambah kode; solusi permanennya sumber pengganti untuk game-game ini.",
+      "",
+    );
+  }
+  if (situs.length) {
+    out.push(
+      "### Situs resmi game tak terbaca",
+      "",
+      "| Game | Sejak | Galat |",
+      "|---|---|---|",
+      ...situs.map((g) => `| ${g.nama} | ${tgl(g.sejak)} | ${g.galat.replace(/[|\n]/g, " ")} |`),
+      "",
+      "Update dan perubahan angka dari situs ini tak masuk selama belum terbaca. Kode redeem tak terpengaruh. " +
+        "Kalau galatnya \"bentuk halamannya mungkin berubah\", pembacanya di `worker/src/situs-resmi.mjs` perlu disesuaikan.",
       "",
     );
   }
