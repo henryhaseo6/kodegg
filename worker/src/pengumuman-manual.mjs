@@ -548,6 +548,22 @@ export const PENGUMUMAN_MANUAL = [
   // Kode OVERKILL sempat diarsip karena halaman Den kita milik OVERKILL lain (identitas-roblox.mjs).
   { game: "overkill", platform: "roblox", server: "Repotted #overkill-update-log", waktu: "2026-01-31T18:37:00Z", url: "https://discord.gg/repotted", dariTeks: true, masihAktif: "2026-12-19T13:45:00Z", teks: "New reward available for 1000 free tokens (use server code \"Repotted\")", kode: [{ code: "Repotted", reward: "1000 free tokens" }] },
   { game: "illegal-soccer", platform: "roblox", server: "Repotted #update-log", waktu: "2026-11-07T15:02:00Z", dariTeks: true, masihAktif: "2026-12-19T13:48:00Z", teks: "Use code \"Discord\" for an exclusive player card", kode: [{ code: "Discord" }] },
+  // Ascendia Online (Roblox): #codes & pengumuman Discord resminya, disalin pemilik situs 19 Des 2026
+  // (waktu lokal GMT+4). `masihAktif` 19 Des: tercatat ACTIVE di halaman Roblox Den yang dibuka manual
+  // di browser; Subaru: di daftar "Active Codes" developer 17 Des. KELIKRBX (3 hari), SORRYFORRESTART &
+  // FINALRESTART (1 hari) sudah lewat batasnya. Floor3Soon langsung diganti FLOOR3HYPE.
+  ...[
+    { waktu: "2026-12-17T13:27:00Z", kanal: "announcements", berlaku: "2026-12-20T13:27:00Z", masihAktif: "2026-12-19T14:58:00Z", teks: "1 New Code: GoatedCommunity (25 Lineage Spins)\nCode Limit: 3 Days", kode: [{ code: "GoatedCommunity", reward: "25 Lineage Spins" }] },
+    { waktu: "2026-12-17T03:20:00Z", kanal: "updates", teks: "replaced the code with 'FLOOR3HYPE'\n10 race spins 10 lineage spins", kode: [{ code: "FLOOR3HYPE", reward: "10 Race and Lineage Spins" }] },
+    { waktu: "2026-12-17T15:58:00Z", kanal: "codes", teks: "MOVIENIGHT - 3x Drop Rate (1 Hour) 500 Uses", kode: [{ code: "MOVIENIGHT", reward: "3x Drop Rate (1 Hour)", batas: 500, cek: true }] },
+    { waktu: "2026-12-16T06:39:00Z", kanal: "codes", masihAktif: "2026-12-19T14:58:00Z", teks: "Active Codes\nRework — 1 Hour 3x Drop Rate\nWrath — 3 Blessing Spins\n400CCU — 5 Race Spins\n500CCU — 10 Race, 10 Lineage & 3 Blessing Spins", kode: [{ code: "Rework", reward: "1 Hour 3x Drop Rate" }, { code: "Wrath", reward: "3 Blessing Spins" }, { code: "400CCU", reward: "5 Race Spins" }, { code: "500CCU", reward: "10 Race, 10 Lineage & 3 Blessing Spins" }] },
+    { waktu: "2026-12-16T06:39:00Z", kanal: "codes", masihAktif: "2026-12-17T15:58:00Z", teks: "Active Codes\nSubaru — 2 Blessing Spins", kode: [{ code: "Subaru", reward: "2 Blessing Spins" }] },
+    { waktu: "2026-12-09T12:01:00Z", kanal: "updates", masihAktif: "2026-12-19T14:58:00Z", teks: "Sunshine - 5 race + 5 lineage spins\nWhoDecidedThat - 2 blessing spins\nFADE - 1 hour of 3x drop rates", kode: [{ code: "Sunshine", reward: "5 race + 5 lineage spins" }, { code: "WhoDecidedThat", reward: "2 blessing spins" }, { code: "FADE", reward: "1 hour of 3x drop rates" }] },
+    { waktu: "2026-12-17T03:20:00Z", kanal: "updates", mati: true, teks: "Code: Floor3Soon (3x Drops 60min)", kode: [{ code: "Floor3Soon", reward: "3x Drops 60min" }] },
+    { waktu: "2026-12-16T06:39:00Z", kanal: "codes", mati: true, teks: "Limited-Time Codes\nKELIKRBX — 3 Blessing Spins (3 Day Limit)\nSORRYFORRESTART — 2 Hours 3x Drop Rate (1 Day Limit)\nFINALRESTART — 3x Drop Rate (15 Minutes) (1 Day Limit)", kode: [{ code: "KELIKRBX", reward: "3 Blessing Spins" }, { code: "SORRYFORRESTART", reward: "2 Hours 3x Drop Rate" }, { code: "FINALRESTART", reward: "3x Drop Rate (15 Minutes)" }] },
+    { waktu: "2026-12-09T12:01:00Z", kanal: "updates", mati: true, teks: "100CCU - 5 race + 5 lineage spins", kode: [{ code: "100CCU", reward: "5 race + 5 lineage spins" }] },
+    { waktu: "2026-12-16T06:39:00Z", kanal: "codes", mati: true, teks: "Expired Codes\nGLOOMWEAVER\nRELEASE\nTACO\nFloor2\nIceDragon\n1000CCU\n3000MEMBERS", kode: ["GLOOMWEAVER", "RELEASE", "TACO", "Floor2", "IceDragon", "1000CCU", "3000MEMBERS"].map((code) => ({ code })) },
+  ].map(({ kanal, ...e }) => ({ game: "ascendia-online", platform: "roblox", server: `Ascendia Online #${kanal}`, url: null, dariTeks: true, ...e })),
   // Kode dari EVENT RESMI gamenya di Roblox (baca-update.mjs → src/event-roblox.mjs), ditahan bot lalu
   // dicocokkan kata per kata dengan teks event-nya 19 Des 2026. Situs melabelinya "Event resmi"
   // dari tautannya (site/src/lib/nama-sumber.mjs). `waktu` = event itu mulai.
