@@ -475,6 +475,25 @@ export const PENGUMUMAN_MANUAL = [
   })),
   // Sisanya (2022–2026) tanpa tautan pesan: riwayat-tlon.mjs.
   ...RIWAYAT_TLON,
+
+  // Infinity Nikki #redeem-codes (disalin pemilik situs 19 Des 2026, Follow baru tersambung hari itu).
+  // Nama barang di hadiahnya berupa emoji yang hilang saat disalin, jadi cuma ditulis bila angkanya
+  // cocok dengan sumber lain. EVERYFRAMEHAPPYNIKKI: resminya 100, crimsonwitch menulis 126.
+  // MOMOWISHESNIKKILISTENS dan EYESONTHEGOLDENFEAST ada di postingan pertama channel (Okt 2024) yang
+  // diedit tiap ada kode baru, jadi waktunya = saat kodenya pertama tercatat.
+  // BELLSRINGFORNIKKISBDAY: resminya "500 | 12k | 2", rinciannya (12.600) dibiarkan dari sumber lain.
+  ...[
+    ["2026-07-25T10:15:00Z", 1816444799, [["MOMOWISHESNIKKILISTENS", "Diamond ×200 · Bling ×20000"]]],
+    ["2026-08-10T09:49:00Z", 1817827199, [["EYESONTHEGOLDENFEAST", "Headwear: Flavorful Moments"]]],
+    ["2026-11-22T04:15:00Z", 1798732799, [["BIRTHDAYWISHESFORNIKKI", "Diamond ×126"]]],
+    ["2026-12-04T12:31:00Z", 1798732799, [["HAPPINESSISAWARMCIRCLE", "Diamond ×100"], ["ONEANDONLYNIKKI", "Diamond ×100"]]],
+    ["2026-12-06T09:48:00Z", 1798732799, [["ABIRTHDAYSONGFORNIKKI", "Diamond ×126"], ["BIRTHDAYCAKEFORNIKKI", "Diamond ×126"], ["BELLSRINGFORNIKKISBDAY"], ["EVERYFRAMEHAPPYNIKKI", "Diamond ×100"], ["AWINTERWITHNIKKI", "Diamond ×520"]]],
+  ].map(([waktu, sampai, kode]) => ({
+    game: "nikki", platform: "mobile", server: "Infinity Nikki #redeem-codes", waktu,
+    teks: `NEW REDEEM CODE\nRedeem the code either through the redeem code website or directly in-game.\n\nExpires: <t:${sampai}:f>\n\n${kode.map(([k]) => k).join("\n\n")}`,
+    berlaku: new Date(sampai * 1000).toISOString(), dariTeks: true,
+    kode: kode.map(([code, reward]) => ({ code, ...(reward ? { reward } : {}) })),
+  })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */

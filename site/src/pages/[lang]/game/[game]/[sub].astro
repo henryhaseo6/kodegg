@@ -16,4 +16,4 @@ const { key, g } = Astro.props;
 const kode = (await loadCodes()).active.filter((c) => c.game === g.id && c.code).sort((a, b) => (b.rankMs ?? 0) - (a.rankMs ?? 0));
 ---
 
-<HalamanGame lang={lang} sub={key} kode={kode} game={{ id: g.id, nama: g.name, ikon: g.icon, dasar: `game/${slug}`, tag: "MOBILE", og: `/assets/og/games/${g.id}.png`, jejak: [{ label: t(lang)("nav.discover"), href: route("discover", lang) }] }} />
+<HalamanGame lang={lang} sub={key} kode={kode} game={{ id: g.id, nama: g.name, ikon: g.cover, dasar: `game/${slug}`, tag: "MOBILE", og: `/assets/og/games/${g.id}.png`, jejak: [{ label: t(lang)("nav.discover"), href: route("discover", lang) }] }} />
