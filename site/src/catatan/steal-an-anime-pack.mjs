@@ -1,19 +1,144 @@
 // Catatan KodeGG untuk Steal an Anime Pack. Bahan: channel codes, update-log, announcement,
 // sub-announcement & faq di Discord resminya (disalin pemilik situs 18 Des 2026, channel biasa yang
-// tak bisa di-Follow), deskripsi resmi di Roblox, dan data kode kita. FAQ ditulis tim servernya.
-// Nama unit, item, dan angka verbatim; developer menulis "Dugeon" untuk dungeon. Tak ada yang diuji
-// di dalam game. Gambar #dungeon-index (kemampuan unit banner ECLIPSE) terpotong di salinannya, jadi
-// tak dipakai. Harga Robux dan jual beli lewat perantara sengaja tak dimuat.
+// tak bisa di-Follow), gambar channel dungeon-index (13 Des) & tier-list (27 Nov) yang dikirim 19 Des
+// 2026, deskripsi resmi di Roblox, dan data kode kita. FAQ, kartu unit, dan daftar gear dibuat tim
+// servernya; gambarnya ditulis ulang sebagai teks, tak diunggah. Nama unit, item, dan angka verbatim;
+// developer menulis "Dugeon" untuk dungeon. Tak ada yang diuji di dalam game. Harga Robux dan jual
+// beli lewat perantara sengaja tak dimuat.
+
+// Kartu unit banner Update 5. Kolom: nama, banner, peluang (%), uang per detik, damage, HP, nama ult,
+// lama efeknya (detik), lalu efeknya: d = team DMG, a = attack speed, h = HP, s = [speed, detik],
+// sembuh (%), wave yang dilewati, dan daftar efek lain. null = di kartunya tertulis ???%.
+const UNIT = {
+  "ABOVE ALL": [
+    ["Narato & Sasoke", "ECLIPSE", 0.00014, "100.9Sx", "911.2k", "8.5M", "FINAL VALLEY", 160, { d: 3.4, a: 1.8, h: 1.8, wave: 7, lain: ["lemah", "bakar", "shield", "ult"] }],
+    ["Rimuro Awakened", "STARFALL", 0.00015, "45.8Sx", "876.9k", "8.2M", "DISINTEGRATION", 150, { d: 3.2, wave: 6, lain: ["lemah", "bakar", "shield"] }],
+    ["Yuja & Todu", "ECLIPSE", 0.00034, "64.2Sx", "754.4k", "7M", "BLACK FLASH BOOGIE", 140, { d: 2.6, a: 1.8, s: [2, 60], wave: 5, lain: ["ult"] }],
+    ["Ulquiarra Awakened", "STARFALL", 0.00035, "41.3Sx", "847.5k", "7.9M", "LANZA DEL RELAMPAGO", 150, { d: 3, wave: 6, lain: ["lemah", "bakar", "shield"] }],
+    ["Ichiga & Hollow Ichiga", "ECLIPSE", 0.00048, "59.6Sx", "774k", "7.2M", "MUGETSU", 145, { d: 2.7, h: 1.55, wave: 6, lain: ["lemah", "bakar", "shield"] }],
+    ["Gorren Loggan", "STARFALL", 0.0005, "37.8Sx", "823k", "7.7M", "GIGA DRILL BREAKER", 150, { d: 2.8, a: 1.6, h: 1.6, wave: 6, lain: ["shield"] }],
+  ],
+  DIVINITY: [
+    ["Brazilian Mikoo", "ECLIPSE", 0.0029, "6Sx", "387.9k", "3.6M", "FUNK FINALE", 125, { d: 2.35, a: 1.8, s: [2, 80], sembuh: 40, wave: 5 }],
+    ["Borus Awakened", "STARFALL", 0.005, "4Sx", "427.3k", "4M", "COLLAPSING STAR ROARING CANNON", 130, { d: 2.6, s: [2, 75], wave: 5 }],
+    ["Gan & Killoa", "ECLIPSE", 0.0058, "5.8Sx", "378k", "3.5M", "JAJANKEN X GODSPEED", 120, { d: 2.3, a: 1.8, s: [2, 70], wave: 5 }],
+    ["Saul & Moka", "ECLIPSE", 0.0087, "5.6Sx", "368.1k", "3.4M", "KISHIN HUNTER", 120, { d: 2.25, h: 1.45, wave: 4, lain: ["lemah", "bakar"] }],
+    ["Yoroichi Awakened", "STARFALL", 0.01, "3.8Sx", "417.4k", "3.9M", "RAIJIN SENKEI", 130, { d: 2.4, a: 1.9, s: [2.2, 90], wave: 5 }],
+    ["Meliodus Demon King", "ECLIPSE", 0.012, "5.4Sx", "361.6k", "3.3M", "HELLBLAZE ANNIHILATION", 120, { d: 2.2, h: 1.4, wave: 4, lain: ["shield", "bakar"] }],
+    ["Demon King Tonjiro", "STARFALL", 0.015, "3.6Sx", "407.6k", "3.8M", "DEMON SUN DANCE", 130, { d: 2.6, sembuh: 50, wave: 5, lain: ["bakar"] }],
+    ["Xeno Goko", "ECLIPSE", 0.019, "5.3Sx", "358.3k", "3.3M", "10X KAMEHAMEHA", 115, { d: 2.2, a: 1.5, h: 1.4, wave: 4 }],
+    ["Kishen", "STARFALL", 0.02, "3.4Sx", "397.7k", "3.7M", "MADNESS MOON", 130, { d: 2.6, wave: 5, lain: ["beku", "lemah"] }],
+  ],
+  SUPREME: [
+    ["Rim & Rom", "ECLIPSE", null, "413Qi", "211.4k", "1.9M", "TWIN ONI", 105, { d: 2.05, h: 1.4, sembuh: 35, lain: ["beku"] }],
+    ["Tetsua", "ECLIPSE", null, "395.8Qi", "211.4k", "1.9M", "SINGULARITY", 105, { d: 2, h: 1.35, lain: ["lemah", "beku"] }],
+    ["Ryoko Kisarogi", "ECLIPSE", null, "378.6Qi", "211.4k", "1.9M", "SENKETSU KISARAGI", 100, { d: 2, a: 1.6 }],
+    ["Rudeos Greyrot", "ECLIPSE", null, "370Qi", "211.4k", "1.9M", "MAGIC STORM", 100, { d: 1.95, a: 1.5, s: [1.6, 45], lain: ["beku"] }],
+    ["Battle Boast", "ECLIPSE", null, "361.4Qi", "211.4k", "1.9M", "THRAXAN FURY", 100, { d: 1.95, h: 1.45, lain: ["lemah"] }],
+    ["Funny Volentine", "ECLIPSE", null, "249.5Qi", "225k", "2.1M", "D4C LOVE TRAIN", 110, { d: 2.2, lain: ["lemah", "shield"] }],
+    ["Koshimo Awakened", "ECLIPSE", null, "236.6Qi", "222.3k", "2M", "MYTHICAL BEAST AMBER", 110, { d: 2.3, a: 1.7, s: [1.8, 70] }],
+    ["Eta", "ECLIPSE", null, "228Qi", "219.6k", "2M", "KAKUJA: ONE-EYED OWL", 110, { d: 2.2, lain: ["bakar", "lemah"] }],
+    ["Higoruma", "ECLIPSE", null, "219.4Qi", "216.9k", "2M", "DEADLY SENTENCING", 110, { d: 2.1, lain: ["beku", "lemah"] }],
+  ],
+  IMMORTAL: [
+    ["Neferpitoo", "ECLIPSE", null, "61.6Qi", "132.6k", "1.2M", "TERPSICHORA", 95, { d: 1.85, a: 1.5, sembuh: 40 }],
+    ["Obita Uchiho", "ECLIPSE", null, "60.2Qi", "132.6k", "1.2M", "KAMUI", 95, { d: 1.8, h: 1.3, lain: ["shield", "lemah"] }],
+    ["Kei Uzoki", "ECLIPSE", null, "58.8Qi", "132.6k", "1.2M", "SATELLITE STRIKE", 90, { d: 1.8, a: 1.4, lain: ["lemah"] }],
+    ["Onya Forgor", "ECLIPSE", null, "57.3Qi", "132.6k", "1.2M", "WAKU WAKU", 90, { d: 1.75, a: 1.4, lain: ["ult"] }],
+    ["Rim Oni", "ECLIPSE", null, "35.8Qi", "175k", "1.3M", "ONI AWAKENING", 100, { d: 1.9, a: 1.4, wave: 3, lain: ["beku"] }],
+    ["Ohmo", "ECLIPSE", null, "34.4Qi", "172.7k", "1.2M", "KIRYU KAKU: ASURA", 100, { d: 2, sembuh: 30, wave: 3 }],
+    ["Polnoref", "ECLIPSE", null, "32.9Qi", "170.4k", "1.2M", "CHARIOT REQUIEM", 100, { d: 1.9, a: 1.6, wave: 3 }],
+    ["Rin Amamio (Jokor)", "ECLIPSE", null, "23.6Qi", "156.6k", "1.1M", "ALL-OUT HEIST", 75, { d: 1.6, a: 1.32, wave: 1, lain: ["ult"] }],
+    ["Osarogy", "ECLIPSE", null, "21.5Qi", "152k", "1.1M", "FINAL CUT", 70, { d: 1.55, a: 1.3, wave: 1, lain: ["ult"] }],
+  ],
+};
+// Gear dari dua dungeon, terkuat dulu: nama, slot, peluang (%), speed, luck, damage (%), dungeon.
+const GEAR = [
+  ["Saitama's Hero Suit", "Cloak", 0.0003, 21, 7, 110, "Infinity Castle"],
+  ["Immortal Demon Halo", "Hat", 0.0013, 16, 6, 90, "Double Dungeons"],
+  ["Gojo's White Robe", "Cloak", 0.008, 13, 5.5, 75, "Double Dungeons"],
+  ["Golden Angel Halo", "Hat", 0.015, 11, 5, 60, "Double Dungeons"],
+  ["Yoriichi's Outfit", "Cloak", 0.01, 10.5, 4.8, 55, "Infinity Castle"],
+  ["Sasuke's Susanoo", "Backpack", 0.015, 10, 4.8, 55, "Double Dungeons"],
+  ["Eternal Mangekyou", "Face", 0.016, 9.5, 4.5, 45, "Double Dungeons"],
+  ["Madara's Gunbai", "Cloak", 0.023, 8.5, 4, 40, "Infinity Castle"],
+  ["Sukuna's Haori", "Cloak", 0.024, 8.5, 4, 40, "Infinity Castle"],
+  ["Rika", "Backpack", 0.028, 8.5, 4, 40, "Double Dungeons"],
+  ["Igris's Helmet", "Hat", 0.04, 7, 3.5, 35, "Double Dungeons"],
+  ["Toji's Inventory Curse", "Cloak", 0.05, 6, 3.2, 35, "Infinity Castle"],
+  ["Itachi's Akatsuki Cloak", "Cloak", 0.05, 6, 3.2, 35, "Double Dungeons"],
+  ["Ichigo's Hollow Mask", "Face", 0.06, 5, 2.8, 25, "Infinity Castle"],
+  ["Akatsuki Hat", "Hat", 0.065, 5, 2.8, 25, "Double Dungeons"],
+  ["Painted Oni Mask", "Face", 0.08, 4, 2.5, 20, "Double Dungeons"],
+  ["Inosuke's Boar Mask", "Face", 0.085, 4, 2.5, 20, "Infinity Castle"],
+  ["Zoro's Three Swords", "Waist", 0.1, 3, 2.2, 15, "Infinity Castle"],
+  ["Luffy's Gear 5 Cloud", "Cloak", 0.1, 3, 2.2, 15, "Double Dungeons"],
+  ["Rengoku's Haori", "Cloak", 0.13, 2.5, 2, 15, "Infinity Castle"],
+  ["Rengoku's Sword", "Waist", 0.16, 2.5, 2, 15, "Double Dungeons"],
+  ["Luffy's Straw Hat", "Hat", 0.25, 2, 1.7, 8, "Infinity Castle"],
+  ["Red Eye Glare", "Face", 0.32, 2, 1.7, 8, "Double Dungeons"],
+  ["Tanjiro's Earrings", "Face", 0.6, 1.8, 1.5, 5, "Infinity Castle"],
+  ["Kakashi's Mask", "Face", 0.7, 1.8, 1.5, 5, "Infinity Castle"],
+  ["Ace's Hat", "Hat", 0.8, 1.8, 1.5, 5, "Infinity Castle"],
+  ["Gojo's Blindfold", "Hat", 0.9, 1.8, 1.5, 5, "Double Dungeons"],
+];
+
+const koma = (x) => String(x).replace(".", ",");
+const persen = (x) => x.toLocaleString("en-US", { maximumFractionDigits: 6 });
+const rangkai = (d, dan) => (d.length < 3 ? d.join(` ${dan} `) : `${d.slice(0, -1).join(", ")}, ${dan} ${d.at(-1)}`);
+const EFEK = {
+  lemah: ["melemahkan semua musuh", "weakens every enemy"],
+  bakar: ["membakar arena", "burns the ground"],
+  beku: ["membekukan arena", "freezes the field"],
+  shield: ["memberi tim shield", "shields the team"],
+  ult: ["mengisi ult tim", "fills the team's ults"],
+};
+function kalimatUnit([, banner, peluang, , dmg, hp, ult, lama, e], l) {
+  const id = l === "id", i = id ? 0 : 1;
+  const tambah = [`x${e.d} team DMG`, e.a && `x${e.a} attack speed`, e.h && `x${e.h} HP`].filter(Boolean);
+  const efek = [
+    `${rangkai(tambah, id ? "dan" : "and")} ${id ? `selama ${lama} detik` : `for ${lama} seconds`}`,
+    e.s && `x${e.s[0]} speed ${id ? `selama ${e.s[1]} detik` : `for ${e.s[1]} seconds`}`,
+    e.sembuh && (id ? `menyembuhkan tim ${e.sembuh}%` : `heals the team ${e.sembuh}%`),
+    ...(e.lain ?? []).map((x) => EFEK[x][i]),
+    e.wave && (id ? `melewati ${e.wave} wave` : `skips ${e.wave} wave${e.wave > 1 ? "s" : ""}`),
+  ].filter(Boolean);
+  const kepala = peluang === null ? "" : `${banner} ${id ? koma(persen(peluang)) : persen(peluang)}%. `;
+  return `${kepala}${id ? koma(dmg) : dmg} DMG, ${id ? koma(hp) : hp} HP. ${ult}: ${efek.join(", ")}.`;
+}
+const tabelUnit = (r) => UNIT[r].map((u) => ({ nama: u[0], id: kalimatUnit(u, "id"), en: kalimatUnit(u, "en") }));
+const semuaUnit = Object.values(UNIT).flat();
+/** "Narato & Sasoke 7; Rimuro Awakened dan Gorren Loggan 6": unit dikelompokkan menurut nilainya. */
+function menurut(nilai, tulis, { maks = Infinity } = {}) {
+  const per = new Map();
+  for (const u of semuaUnit) { const v = nilai(u[8]); if (v) per.set(v, [...(per.get(v) ?? []), u[0]]); }
+  const urut = [...per].sort(([a], [b]) => b - a).slice(0, maks);
+  return Object.fromEntries(["id", "en"].map((l) => [l, `${urut.map(([v, n]) => `${rangkai(n, l === "id" ? "dan" : "and")} ${tulis(v, l)}`).join("; ")}.`]));
+}
+const punya = (efek) => { const n = semuaUnit.filter((u) => u[8].lain?.includes(efek)).map((u) => u[0]); return { id: `${rangkai(n, "dan")}.`, en: `${rangkai(n, "and")}.` }; };
+
 export default {
-  diperbarui: "2026-12-18T18:59:00Z",
+  // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
+  halaman: {
+    topik: { id: "Unit, Gear & Dungeon", en: "Units, Gear & Dungeons" },
+    update: {
+      id: "Update Steal an Anime Pack dari UPDATE 1 sampai patch terbaru: banner summon, dungeon, event Natal, dan kodenya. Diringkas dari Discord resminya.",
+      en: "Steal an Anime Pack updates from UPDATE 1 to the latest patch: summon banners, dungeons, the festive event and codes. Summarised from the official Discord.",
+    },
+    panduan: {
+      id: "Kemampuan 33 unit banner, buff 27 gear, isi pack, dan prioritas drop dungeon di Steal an Anime Pack.",
+      en: "Abilities of 33 banner units, buffs of 27 gear items, pack contents and dungeon drop priorities.",
+    },
+  },
+  diperbarui: "2026-12-19T09:23:00Z",
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
   },
   mendatang: {
     sampai: "2026-12-26T17:00:00Z",
-    id: ["Update 5.5", "Developer menjanjikan zone baru dan dungeon baru dengan RAID MODE. Rencana awalnya 13 atau 16 Desember, tapi sampai 18 Desember belum ada pengumuman rilisnya."],
-    en: ["Update 5.5", "The developer promised new zones and a new dungeon with a RAID MODE. It was first planned for 13 or 16 December, but no release had been announced by 18 December."],
+    id: ["Update 5.5", "Developer menjanjikan zone baru dan dungeon baru dengan RAID MODE. Rencana awalnya 13 atau 16 Desember, tapi sampai 19 Desember belum ada pengumuman rilisnya. Pada 16 Desember timnya masih menanyakan ide zone, dungeon, dan raid ke pemain."],
+    en: ["Update 5.5", "The developer promised new zones and a new dungeon with a RAID MODE. It was first planned for 13 or 16 December, but no release had been announced by 19 December. On 16 December the team was still asking players for zone, dungeon and raid ideas."],
   },
   ejaan: [
     { kode: "DugeonSummon", id: "tertulis Dugeon, tanpa huruf n sebelum g", en: "written as Dugeon, without an n before the g" },
@@ -24,6 +149,70 @@ export default {
     en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The 12 December codes came without an end date, so redeem them as soon as you can. The CODES button is available inside dungeons too.",
   },
   angka: [
+    {
+      judul: { id: "Unit banner menurut kegunaannya", en: "Banner units by what they do" },
+      ket: {
+        id: "Kami susun dari kartu ke-33 unit STARFALL dan ECLIPSE di channel dungeon-index, 13 Desember 2026. Angkanya efek Ultimate tiap unit.",
+        en: "Sorted from the cards of all 33 STARFALL and ECLIPSE units in the dungeon-index channel, 13 December 2026. The numbers are each unit's Ultimate.",
+      },
+      baris: [
+        { nama: { id: "Melewati wave", en: "Wave skips" }, ...menurut((e) => e.wave, (v) => `${v}`, { maks: 4 }) },
+        { nama: { id: "Team DMG tertinggi", en: "Highest team DMG" }, ...menurut((e) => e.d, (v) => `x${v}`, { maks: 6 }) },
+        { nama: { id: "Attack speed", en: "Attack speed" }, ...menurut((e) => e.a, (v) => `x${v}`, { maks: 4 }) },
+        { nama: { id: "Menyembuhkan tim", en: "Team healing" }, ...menurut((e) => e.sembuh, (v) => `${v}%`) },
+        { nama: { id: "Mengisi ult tim", en: "Fills the team's ults" }, ...punya("ult") },
+        { nama: { id: "Membekukan arena", en: "Freezes the field" }, ...punya("beku") },
+        { nama: { id: "Memberi tim shield", en: "Shields the team" }, ...punya("shield") },
+      ],
+    },
+    {
+      judul: { id: "Unit ABOVE ALL", en: "ABOVE ALL units" },
+      ket: { id: "Dari yang paling langka. DMG dan HP adalah angka minimal di kartunya. Selama di tim, tiap unit ini menyembuhkan semua unit 1,5% HP per detik.", en: "Rarest first. DMG and HP are the minimum shown on the card. While on your team, each of them heals every unit by 1.5% HP per second." },
+      baris: tabelUnit("ABOVE ALL"),
+    },
+    {
+      judul: { id: "Unit DIVINITY", en: "DIVINITY units" },
+      ket: { id: "Dari yang paling langka. Selama di tim, tiap unit ini menyembuhkan semua unit 1% HP per detik.", en: "Rarest first. While on your team, each of them heals every unit by 1% HP per second." },
+      baris: tabelUnit("DIVINITY"),
+    },
+    {
+      judul: { id: "Unit SUPREME dari ECLIPSE", en: "SUPREME units from ECLIPSE" },
+      ket: { id: "Peluangnya tertulis ???% di kartunya. Diurutkan dari penghasil uang terbesar.", en: "Their chance is shown as ???% on the card. Sorted by the money they earn." },
+      baris: tabelUnit("SUPREME"),
+    },
+    {
+      judul: { id: "Unit IMMORTAL dari ECLIPSE", en: "IMMORTAL units from ECLIPSE" },
+      ket: { id: "Peluangnya juga tertulis ???%. Empat yang pertama menghasilkan uang lebih banyak, lima sisanya punya DMG lebih tinggi dan bisa melewati wave.", en: "Their chance is ???% as well. The first four earn more money, while the other five have higher DMG and can skip waves." },
+      baris: tabelUnit("IMMORTAL"),
+    },
+    {
+      judul: { id: "Semua gear dungeon dan bonusnya", en: "Every dungeon gear and its buffs" },
+      ket: { id: "Dari yang terkuat, menurut channel tier-list 27 November 2026. Dalam kurung: slot dan peluang drop-nya.", en: "Strongest first, from the tier-list channel on 27 November 2026. In brackets: the slot and the drop chance." },
+      baris: GEAR.map(([nama, slot, p, sp, lk, dmg, dari]) => ({ nama, id: `x${sp} Speed, x${lk} Luck, +${dmg}% Damage (${slot}, ${koma(persen(p))}% di ${dari}).`, en: `x${sp} Speed, x${lk} Luck, +${dmg}% Damage (${slot}, ${persen(p)}% in ${dari}).` })),
+    },
+    {
+      judul: { id: "Infinity Castle: drop yang layak dikejar", en: "Infinity Castle: drops worth chasing" },
+      ket: { id: "Urutan prioritas dari channel tier-list Discord resminya, 27 November 2026, dengan peluang drop-nya.", en: "Priorities from the tier-list channel on the official Discord, 27 November 2026, with their drop chances." },
+      baris: [
+        ["Unit: MUST GET", "Units: MUST GET", [["Muzon Kibutsuji", 0.0001], ["Ubuyashoki", 0.0002], ["Kurimi Tokisaki", 0.0015], ["Diavola", 0.002]]],
+        ["Unit: USEFUL", "Units: USEFUL", [["Donte", 0.045], ["Jetstream Som", 0.08]]],
+        ["Unit: MID", "Units: MID", [["Dako", 0.12], ["Gyutoro", 0.2]]],
+        ["Unit: GOOD START", "Units: GOOD START", [["Kaogaku", 0.5]]],
+        ["Gear: MUST GET", "Gear: MUST GET", [["Saitama's Hero Suit", 0.0003], ["Yoriichi's Outfit", 0.01]]],
+        ["Gear: USEFUL", "Gear: USEFUL", [["Madara's Gunbai", 0.023], ["Sukuna's Haori", 0.024], ["Toji's Inventory Curse", 0.05], ["Ichigo's Hollow Mask", 0.06]]],
+        ["Gear: MID", "Gear: MID", [["Inosuke's Boar Mask", 0.085], ["Zoro's Three Swords", 0.1]]],
+        ["Gear: GOOD START", "Gear: GOOD START", [["Rengoku's Haori", 0.13], ["Luffy's Straw Hat", 0.25]]],
+        ["Gear: EASY", "Gear: EASY", [["Tanjiro's Earrings", 0.6], ["Kakashi's Mask", 0.7], ["Ace's Hat", 0.8]]],
+      ].map(([a, b, d]) => ({ nama: { id: a, en: b }, id: `${d.map(([n, p]) => `${n} ${koma(persen(p))}%`).join("; ")}.`, en: `${d.map(([n, p]) => `${n} ${persen(p)}%`).join("; ")}.` })),
+    },
+    {
+      judul: { id: "Isi pack dari dungeon", en: "What dungeon packs contain" },
+      ket: { id: "Tiap pack berisi satu dari lima unit. Peluang pack-nya dihitung per floor.", en: "Each pack gives one of five units. The pack's own chance is per floor." },
+      baris: [
+        { nama: "SHOJI PACK", id: "ABSOLUTE, 0,02% per floor. Akome 44%, Koshimo 33%, Shunsoi 16%, Grommjow 6%, Chrallo 1%.", en: "ABSOLUTE, 0.02% per floor. Akome 44%, Koshimo 33%, Shunsoi 16%, Grommjow 6%, Chrallo 1%." },
+        { nama: "INFINITE CASTLE PACK", id: "IMMORTAL, 0,004% per floor. Gon Ichimaru 38%, Dozai 30%, Storrk 18%, Ulquiarra 12%, Doumo 2%.", en: "IMMORTAL, 0.004% per floor. Gon Ichimaru 38%, Dozai 30%, Storrk 18%, Ulquiarra 12%, Doumo 2%." },
+      ],
+    },
     {
       judul: { id: "Angka yang perlu diingat", en: "Numbers worth knowing" },
       ket: { id: "Dari update log developer dan FAQ di Discord resminya sampai 16 Desember 2026. Bisa berubah di update berikutnya.", en: "From the developer's update logs and the FAQ on the official Discord, up to 16 December 2026. They may change in the next update." },
@@ -38,8 +227,8 @@ export default {
       ],
     },
     {
-      judul: { id: "Unit dungeon menurut kegunaannya", en: "Dungeon units by what they do" },
-      ket: { id: "Kami susun ulang dari FAQ di Discord resminya (5 dan 9 Desember 2026). Unit banner baru dari Update 5 belum termasuk.", en: "We regrouped these from the FAQ on the official Discord (5 and 9 December 2026). The new banner units from Update 5 are not included." },
+      judul: { id: "Unit lain menurut kegunaannya", en: "Other units by what they do" },
+      ket: { id: "Kami susun ulang dari FAQ di Discord resminya (5 dan 9 Desember 2026). Unit STARFALL dan ECLIPSE ada di tabel paling atas.", en: "We regrouped these from the FAQ on the official Discord (5 and 9 December 2026). STARFALL and ECLIPSE units are in the first table." },
       baris: [
         { nama: { id: "Penyembuh", en: "Healers" }, id: "Urutan terbaik menurut FAQ: Luffy, Marco, Olbeda, Madoka, Puccy, Whis. Dari event Natal: Krampus Sukuno dan Whitebeard (Santa) 3% HP per detik, Emilia 2% HP per detik, Rukio (Bankai) 3% HP.", en: "Best to worst according to the FAQ: Luffy, Marco, Olbeda, Madoka, Puccy, Whis. From the Christmas event: Krampus Sukuno and Whitebeard (Santa) 3% HP per second, Emilia 2% HP per second, Rukio (Bankai) 3% HP." },
         { nama: { id: "Melewati wave", en: "Wave skips" }, id: "Krampus Sukuno 5–8 wave, Monster Aizen (Final Form) 3, Harribell 2–3, Obito 2, dan Iren Mon (Divinity) 1–2 secara acak.", en: "Krampus Sukuno 5–8 waves, Monster Aizen (Final Form) 3, Harribell 2–3, Obito 2, and Iren Mon (Divinity) 1–2 at random." },
@@ -79,15 +268,27 @@ export default {
     { waktu: "2026-12-12T17:12:00Z", kode: [],
       id: ["PATCH: ECLIPSE lebih murah", "Harga x10 turun dari 7 ke 5 Essences dan x50 dari 30 ke 20. Pity-nya turun dari 1000 ke 250 spin."],
       en: ["PATCH: cheaper ECLIPSE", "The price of x10 went from 7 to 5 Essences and x50 from 30 to 20. Its pity dropped from 1000 to 250 spins."] },
-    { waktu: "2026-12-12T14:44:00Z", kode: ["TripleSpeed", "GoodGrades", "CraftTime", "SantaLuck", "GoodTraits", "DivinityGift", "UPDATE5", "DugeonSummon", "GemsPlease", "RichAgain"],
-      id: ["Update 5", "Dua banner summon baru, STARFALL dan ECLIPSE, plus rarity ABOVE ALL, Traits, dan DIVINITY SPINS. Ada juga coach baru Court King (+7000%) dan Gorren Loggan (+8888%)."],
-      en: ["Update 5", "Two new summon banners, STARFALL and ECLIPSE, plus the ABOVE ALL rarity, Traits, and DIVINITY SPINS. It also added the coaches Court King (+7000%) and Gorren Loggan (+8888%)."] },
-    { waktu: "2026-12-08T12:01:00Z", kode: ["GuildsWaves", "SAAP80K", "GuildsGrinder", "ChristmasSoon"],
-      id: ["UPDATE LOG: DOUBLE MUTATIONS dan trade GEMS", "DOUBLE MUTATIONS kembali ke x500 dan ikut menambah damage dan health di dungeon. Batas KG dihapus, GEMS bisa di-trade, dan kode bisa ditukar dari dalam dungeon."],
-      en: ["UPDATE LOG: DOUBLE MUTATIONS and GEMS trading", "DOUBLE MUTATIONS went back to x500 and now also raise damage and health in dungeons. The KG cap was removed, GEMS became tradeable, and codes can be redeemed inside dungeons."] },
-    { waktu: "2026-12-05T14:15:00Z", kode: ["20KMembers", "AnimeClips", "Enyu", "UPDATE4", "EndValley", "GemsRepeat", "GoodGradeForMe"],
-      id: ["Update 4: FESTIVE UPDATE", "Event Natal dengan hadiah dari gift, Guild System, zone Planet Namek City, dungeon baru, dan Mutate Machine yang menggabungkan 2 mutasi. Developer mencatat lebih dari 85 ribu pemain hari itu."],
-      en: ["Update 4: FESTIVE UPDATE", "A festive event with rewards from gifts, the Guild System, the Planet Namek City zone, a new dungeon, and the Mutate Machine that fuses 2 mutations. The developer counted more than 85 thousand players that day."] },
+    { waktu: "2026-12-12T14:44:00Z", kode: ["TripleSpeed", "GoodGrades", "CraftTime", "SantaLuck", "GoodTraits", "DivinityGift", "UPDATE5", "DugeonSummon", "GemsPlease", "RichAgain"], besar: true,
+      rincian: {
+        id: ["Summon: banner STARFALL memakai Star Shards, banner ECLIPSE memakai Essences", "Rarity baru: ABOVE ALL", "Traits: dipasang ke unit dengan Trait Gems, yang jatuh di semua dungeon", "DIVINITY SPINS: menambah luck untuk Summon, Grade, dan Trait", "Coach: Court King (+7000%) dan Gorren Loggan (+8888%)", "Aura: SUN GOD dan ZEUS, masing-masing dengan treadmill dan base upgrade", "Dungeon: Summon dan Craft Machine bisa dibuka dari dalam, dan 22 unit limited bisa dimainkan"],
+        en: ["Summons: the STARFALL banner uses Star Shards, the ECLIPSE banner uses Essences", "New rarity: ABOVE ALL", "Traits: rolled on your units with Trait Gems, which drop in every dungeon", "DIVINITY SPINS: extra luck on Summons, Grades and Traits", "Coaches: Court King (+7000%) and Gorren Loggan (+8888%)", "Auras: SUN GOD and ZEUS, each with a treadmill and a base upgrade", "Dungeons: Summon and the Craft Machine open from inside, and 22 limited units became playable"],
+      },
+      id: ["Update 5 (STARFALL & ECLIPSE)", "Dua banner summon dengan 33 unit baru, dan rarity ABOVE ALL di atas semua yang sudah ada."],
+      en: ["Update 5 (STARFALL & ECLIPSE)", "Two summon banners with 33 new units, and the ABOVE ALL rarity on top of everything before it."] },
+    { waktu: "2026-12-08T12:01:00Z", kode: ["GuildsWaves", "SAAP80K", "GuildsGrinder", "ChristmasSoon"], besar: true,
+      rincian: {
+        id: ["DOUBLE MUTATIONS: kembali ke x500, dan ikut menambah damage dan health di dungeon", "KG: batasnya dihapus, jadi uang terus naik di atas 100K Kg", "GEMS: bisa di-trade dalam jumlah berapa pun", "Grade: S ke atas lebih sering keluar", "Dungeon: unit dari gift Natal bisa dimainkan, AFK Mode menyala otomatis, dan REBIRTH serta kode bisa dari dalam", "Dungeon: wave-mu tetap ada setelah update"],
+        en: ["DOUBLE MUTATIONS: back to x500, and they now raise damage and health in dungeons", "KG: the cap is gone, so income keeps growing past 100K Kg", "GEMS: tradeable in any amount", "Grades: S and up drop more often", "Dungeons: Christmas gift units are playable, AFK Mode is on by default, and REBIRTH and codes work from inside", "Dungeons: you keep your wave after an update"],
+      },
+      id: ["DOUBLE MUTATIONS dan trade GEMS", "Perbaikan besar tiga hari setelah event Natal dimulai, kebanyakan untuk dungeon."],
+      en: ["DOUBLE MUTATIONS and GEMS trading", "A large round of changes three days after the festive event began, mostly for dungeons."] },
+    { waktu: "2026-12-05T14:15:00Z", kode: ["20KMembers", "AnimeClips", "Enyu", "UPDATE4", "EndValley", "GemsRepeat", "GoodGradeForMe"], besar: true,
+      rincian: {
+        id: ["Event Natal: kumpulkan gift untuk unit, gear, dan item dungeon terbatas", "Guild System: buat guild atau bergabung", "Zone: Planet Namek City", "Dungeon: satu dungeon baru", "Mutate Machine: menggabungkan 2 mutasi jadi satu unit"],
+        en: ["Festive event: collect gifts for limited units, gear and dungeon items", "Guild System: create a guild or join one", "Zone: Planet Namek City", "Dungeon: one new dungeon", "Mutate Machine: fuses 2 mutations into one unit"],
+      },
+      id: ["Update 4 (FESTIVE UPDATE)", "Event Natal dimulai. Developer mencatat lebih dari 85 ribu pemain hari itu."],
+      en: ["Update 4 (FESTIVE UPDATE)", "The festive event began. The developer counted more than 85 thousand players that day."] },
     { waktu: "2026-12-02T14:01:00Z", kode: [],
       id: ["MINI UPDATE", "Tombol AUTO SELL di dungeon, Lucky Spins bisa dipakai banyak sekaligus, dan pity Infinity Castle memberi drop Godlike ke atas."],
       en: ["MINI UPDATE", "An AUTO SELL button in dungeons, Lucky Spins that can be used many at once, and Infinity Castle pity that gives any drop from Godlike up."] },
@@ -103,13 +304,13 @@ export default {
     { waktu: "2026-11-18T13:16:00Z", kode: ["BuublesGift", "DoubleDugeon", "EzGems"],
       id: ["Mini AA 18 November", "Kode pertama yang memberi boost khusus dungeon."],
       en: ["18 November Mini AA", "The first codes with boosts made for dungeons."] },
-    { waktu: "2026-11-15T15:25:00Z", kode: ["Update3", "ThanksGuys", "FreeAcy", "PortalsOnTop"],
-      id: ["Update 3: sistem dungeon", "Tampilan game diperbarui dan dungeon hadir untuk pertama kali. Rilisnya mundur sehari karena Roblox Studio crash."],
-      en: ["Update 3: the dungeon system", "The game got a new look and its first dungeon. The release slipped by a day because Roblox Studio crashed."] },
+    { waktu: "2026-11-15T15:25:00Z", kode: ["Update3", "ThanksGuys", "FreeAcy", "PortalsOnTop"], besar: true,
+      id: ["Update 3 (sistem dungeon)", "Tampilan game diperbarui dan dungeon hadir untuk pertama kali. Rilisnya mundur sehari karena Roblox Studio crash."],
+      en: ["Update 3 (the dungeon system)", "The game got a new look and its first dungeon. The release slipped by a day because Roblox Studio crashed."] },
     { waktu: "2026-11-07T15:49:00Z", kode: ["KaidoBossBug", "Buubles", "AdminAbuse2", "Sorry"],
       id: ["Empat kode 15 menit", "Beberapa hari sebelumnya komunitas gamenya menembus 1 juta anggota dalam waktu kurang dari 14 hari."],
       en: ["Four 15-minute codes", "A few days earlier the game's community passed 1 million members in less than 14 days."] },
-    { waktu: "2026-10-31T13:40:00Z", kode: ["ThanksFor500K", "BestCommunity", "AdminAbuse"],
+    { waktu: "2026-10-31T13:40:00Z", kode: ["ThanksFor500K", "BestCommunity", "AdminAbuse"], besar: true,
       id: ["UPDATE 1 dan Admin Abuse pertama", "Shadows Event, zone baru, lebih dari 17 karakter baru, rarity Primordial dan Exclusive, serta mutasi Cursed dan Transcendent."],
       en: ["UPDATE 1 and the first Admin Abuse", "The Shadows Event, a new zone, more than 17 new characters, the Primordial and Exclusive rarities, and the Cursed and Transcendent mutations."] },
     { waktu: "2026-10-25T10:22:00Z", kode: ["StealAnAnimePack", "BuubWasHere"],
@@ -117,6 +318,10 @@ export default {
       en: ["The first codes", "Two 10-minute boost codes on 25 and 26 October."] },
   ],
   lain: [
+    {
+      id: ["STARFALL atau ECLIPSE", "Peluang DIVINITY di kedua banner hampir sama: 0,05% di STARFALL dan 0,048% di ECLIPSE, dijumlah dari kartu unitnya. Bedanya di isi. Unit DIVINITY STARFALL punya DMG lebih tinggi untuk dungeon, sedangkan yang dari ECLIPSE menghasilkan uang lebih banyak."],
+      en: ["STARFALL or ECLIPSE", "The DIVINITY chance is nearly the same on both banners: 0.05% on STARFALL and 0.048% on ECLIPSE, added up from the unit cards. The units differ. STARFALL's DIVINITY units have higher DMG for dungeons, while those from ECLIPSE earn more money."],
+    },
     {
       id: ["Dungeon untuk pemula", "Unit paling rendah yang bisa dibawa adalah rarity Cosmic. Wave yang lebih tinggi tidak langsung memberi hadiah lebih bagus, yang naik adalah pity-nya. Kalau dua unit digabung, taruh yang KG-nya paling besar di urutan pertama, karena grade unit itulah yang dipertahankan. Gamepass Luck juga tidak bisa ditumpuk."],
       en: ["Dungeons for beginners", "Cosmic is the lowest rarity you can bring. Higher waves do not directly give better rewards; what rises is your pity. When you merge two units, put the one with the highest KG first, because its grade is the one that stays. Luck gamepasses do not stack either."],
