@@ -35,3 +35,8 @@ export async function loadUpdateGame(id, catatan = null) {
     return []; // belum ada data
   }
 }
+
+/** Semua ringkasan yang tersimpan untuk satu game (halaman Update; lib/halaman-game.mjs). */
+export async function semuaUpdateGame(id) {
+  try { return (await readJson(CACHE)).update?.[id] ?? []; } catch { return []; }
+}

@@ -1,0 +1,45 @@
+// HALAMAN TAMBAHAN PER GAME (19 Des 2026): /update/ dan /panduan/ di bawah halaman kodenya.
+//
+// Hanya untuk game yang catatannya punya `halaman` (src/catatan/<game>.mjs), jadi tak ada halaman
+// tipis yang lahir sendiri dari data. Satu halaman update per game, bukan satu per pengumuman:
+// riwayat yang ditulis tangan disambung ringkasan otomatis dari Discord resmi (lib/update-resmi.mjs).
+import { catatanGame, semuaCatatan } from "./catatan.mjs";
+import { semuaUpdateGame } from "./update-resmi.mjs";
+
+export const SUB = { update: { id: "update", en: "updates" }, panduan: { id: "panduan", en: "guide" } };
+export const SUB_KEYS = Object.keys(SUB);
+/** Syarat minimal supaya halaman Update layak berdiri sendiri (dijaga test/halaman-game.test.mjs). */
+export const MIN_UPDATE = 10;
+
+export const punyaHalaman = (id) => !!catatanGame(id)?.halaman;
+/** ID semua game yang punya halaman tambahan. */
+export const gameBerhalaman = () => semuaCatatan().filter(([, c]) => c.halaman).map(([id]) => id);
+
+/** @param {string} dasar  bagian URL sesudah bahasa: "roblox/anime-crusaders" atau "game/<slug>" */
+export const subPaths = (dasar, kunci) => ({ id: `/id/${dasar}/${SUB[kunci].id}/`, en: `/en/${dasar}/${SUB[kunci].en}/` });
+export const subDariSlug = (slug, lang) => SUB_KEYS.find((k) => SUB[k][lang] === slug) ?? null;
+
+/**
+ * Riwayat lengkap, terbaru dulu: tulisan tangan + yang diringkas otomatis SESUDAH tulisan terakhir
+ * (yang sebelum itu sudah tercakup). Jadwal maintenance yang sudah lewat dibuang. Murni.
+ */
+export function gabungRiwayat(catatan, otomatis, now = Date.now()) {
+  const tulis = (catatan.update ?? []).map((u) => ({ ...u, otomatis: false }));
+  const batas = Date.parse(tulis[0]?.waktu ?? "") + 60_000 || 0; // detiknya dibulatkan di catatan
+  const auto = (otomatis ?? [])
+    .filter((u) => u.judul?.id && u.judul?.en && Date.parse(u.waktu) > batas)
+    .filter((u) => u.jenis !== "jadwal" || (u.sampai ? Date.parse(`${u.sampai}T23:59:59Z`) : Date.parse(u.waktu) + 3 * 864e5) > now)
+    .map((u) => ({ waktu: u.waktu, url: u.url, kode: [], jenis: u.jenis, id: [u.judul.id, u.isi.id], en: [u.judul.en, u.isi.en], otomatis: true }));
+  return [...auto, ...tulis].sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu));
+}
+
+export const riwayatGame = async (id, now = Date.now()) => gabungRiwayat(catatanGame(id), await semuaUpdateGame(id), now);
+
+/** Penanda #tautan dari judul update: "UPDATE 11.5 SUN & MOON" → "update-11-5-sun-moon". */
+export const jangkar = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/**
+ * Bagian catatan menurut halamannya: `soal: "kode"` tetap di halaman kode, `soal: "update"` di
+ * halaman Update, sisanya di Panduan.
+ */
+export const menurutSoal = (daftar, soal) => [daftar ?? []].flat().filter((x) => (x.soal ?? "panduan") === soal);

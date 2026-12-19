@@ -16,7 +16,7 @@ export const JENIS = ["update", "jadwal", "event", "lain"];
 export const VERSI_RINGKAS = 3;
 export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
 const TUNGGU_NYASAR_MS = 60 * 60e3; // kode di channel update baru dilaporkan sesudah sejam
-const SIMPAN_HARI = 45; // cukup yang terbaru; tak ada arsip permanen (keputusan pemilik situs)
+const SIMPAN_HARI = 45; // cukup yang terbaru, kecuali game yang punya halaman Update sendiri
 const MAKS_PER_GAME = 8;
 const TEKS_MAKS = 4000;
 
@@ -186,15 +186,19 @@ export function sampaiKapan(sampai, teks, waktu) {
   return angka(teks).includes(String(Number(m[3]))) ? m[0] : null;
 }
 
-/** Masukkan ringkasan yang lolos & buang yang dihapus developer atau sudah tua. Urut terbaru dulu. */
-export function gabungUpdate(lama, baru, { dihapus = new Set(), now = Date.now() } = {}) {
+/**
+ * Masukkan ringkasan yang lolos & buang yang dihapus developer atau sudah tua. Urut terbaru dulu.
+ * `permanen` = ID game yang punya halaman Update sendiri (site/src/lib/halaman-game.mjs): riwayatnya
+ * disimpan seterusnya, kecuali jadwal maintenance yang tak berguna lagi sesudah lewat.
+ */
+export function gabungUpdate(lama, baru, { dihapus = new Set(), permanen = new Set(), now = Date.now() } = {}) {
   const per = Object.create(null);
   const ganti = new Set(baru.map((u) => u.id));
   for (const [g, d] of Object.entries(lama ?? {})) per[g] = d.filter((u) => !ganti.has(u.id));
   for (const { game, ...u } of baru) if (u.judul) (per[game] ??= []).push(u);
   return Object.fromEntries(
     Object.entries(per)
-      .map(([g, d]) => [g, d.filter((u) => !dihapus.has(u.id) && now - Date.parse(u.waktu) <= SIMPAN_HARI * 864e5).sort((a, b) => b.waktu.localeCompare(a.waktu)).slice(0, MAKS_PER_GAME)])
+      .map(([g, d]) => [g, d.filter((u) => !dihapus.has(u.id) && ((permanen.has(g) && u.jenis !== "jadwal") || now - Date.parse(u.waktu) <= SIMPAN_HARI * 864e5)).sort((a, b) => b.waktu.localeCompare(a.waktu)).slice(0, permanen.has(g) ? undefined : MAKS_PER_GAME)])
       .filter(([, d]) => d.length)
       .sort(([a], [b]) => a.localeCompare(b)),
   );

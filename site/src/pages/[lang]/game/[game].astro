@@ -24,6 +24,8 @@ import CodeInsights from "../../../components/CodeInsights.astro";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
+import TabGame from "../../../components/TabGame.astro";
+import { punyaHalaman, riwayatGame } from "../../../lib/halaman-game.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { relatedMobile } from "../../../lib/related.mjs";
@@ -86,6 +88,8 @@ const related = relatedMobile(await loadCatalog(), gid).map((g) => ({
 const pensiun = gameMeta.pensiun ?? null;
 const catatan = pensiun ? null : catatanGame(gid);
 const updateResmi = pensiun ? [] : await loadUpdateGame(gid, catatan);
+// Halaman /update/ dan /panduan/ game ini (lib/halaman-game.mjs), null = tak punya.
+const riwayat = catatan && punyaHalaman(gid) ? await riwayatGame(gid) : null;
 const pensiunSejak = pensiun?.sejak
   ? new Date(pensiun.sejak).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" })
   : null;
@@ -255,6 +259,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
         )}
       </div>
     </section>
+    {riwayat && <TabGame lang={lang} dasar={`game/${game}`} aktif="kode" kode={[...resmi, ...lain].length} update={riwayat.length} />}
     {!pensiun && <BuktiCek lang={lang} cekMs={Math.max(0, ...gameCodes.map((c) => Date.parse(c.fetchedAt ?? "") || 0))} resmi={resmi.length} aktif={gameCodes.length} sumber={gameCodes.flatMap((c) => c.sources?.length ? c.sources : [c.source])} />}
 
     {pensiun && (
@@ -369,9 +374,9 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
           </section>
         )}
 
-        <UpdateResmi lang={lang} daftar={updateResmi} />
+        {!riwayat && <UpdateResmi lang={lang} daftar={updateResmi} />}
 
-        {catatan && <CatatanGame lang={lang} nama={gameMeta.name} catatan={catatan} kode={[...resmi, ...lain]} />}
+        {catatan && <CatatanGame lang={lang} nama={gameMeta.name} catatan={catatan} kode={[...resmi, ...lain]} riwayat={riwayat} dasar={`game/${game}`} />}
 
         <!-- ARSIP — disimpan sebagai database, tidak dihapus -->
         {archRows.length > 0 && (

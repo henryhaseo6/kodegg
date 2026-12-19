@@ -5,8 +5,14 @@
 import { urutanKode } from "../lib/catatan.mjs";
 import { t } from "../lib/i18n.mjs";
 
-interface Props { lang: "id" | "en"; nama: string; catatan: any; kode: any[] }
-const { lang, nama, catatan: c, kode } = Astro.props;
+import { jangkar, menurutSoal, subPaths } from "../lib/halaman-game.mjs";
+
+/** `riwayat` terisi = game ini punya halaman /update/ dan /panduan/: di sini cukup yang soal kode. */
+interface Props { lang: "id" | "en"; nama: string; catatan: any; kode: any[]; riwayat?: any[] | null; dasar?: string }
+const { lang, nama, catatan: c, kode, riwayat = null, dasar = "" } = Astro.props;
+const angka = riwayat ? menurutSoal(c.angka, "kode") : [c.angka ?? []].flat();
+const lain = riwayat ? menurutSoal(c.lain, "kode") : c.lain;
+const isiPanduan = riwayat ? [c.tier && { j: jangkar(c.tier.judul.en), h: c.tier.judul[lang] }, ...menurutSoal(c.angka, "panduan").map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang] })), ...menurutSoal(c.lain, "panduan").map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0] }))].filter(Boolean).slice(0, 6) : [];
 const id = lang === "id";
 const tr = t(lang);
 const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
@@ -98,7 +104,7 @@ const langkah = [
       </>
     )}
 
-    {c.tier && (
+    {!riwayat && c.tier && (
       <>
         <h3>{c.tier.judul[lang]}</h3>
         <p>{c.tier.ket[lang]}{c.tier.tautan && <>{" "}<a href={c.tier.tautan.url} target="_blank" rel="noopener nofollow">{c.tier.tautan[lang]}</a>.</>}</p>
@@ -116,7 +122,7 @@ const langkah = [
       </>
     )}
 
-    {[c.angka ?? []].flat().map((t) => (
+    {angka.map((t) => (
       <>
         <h3>{t.judul[lang]}</h3>
         <p>{t.ket[lang]}{t.tautan && <>{" "}<a href={t.tautan.url[lang]} target="_blank" rel="noopener nofollow">{t.tautan[lang]}</a>. {id ? "Bisa berubah di update berikutnya." : "Details may change in the next update."}</>}</p>
@@ -126,6 +132,24 @@ const langkah = [
       </>
     ))}
 
+    {riwayat ? (
+      <>
+        <h3>{id ? "Update terbaru" : "Latest updates"}</h3>
+        <div class="ct-upd">
+          {riwayat.slice(0, 3).map((u) => (
+            <article>
+              <time datetime={u.waktu}>{tgl(u.waktu)}</time>
+              <div><b>{u[lang][0]}</b><p>{u[lang][1]}</p></div>
+            </article>
+          ))}
+        </div>
+        <p><a class="ct-lanjut" href={subPaths(dasar, "update")[lang]}>{id ? `Lihat semua ${riwayat.length} update ${nama}` : `See all ${riwayat.length} ${nama} updates`}</a></p>
+        <h3>{id ? `Panduan ${nama}` : `${nama} guide`}</h3>
+        <p>{c.halaman.panduan[lang]}</p>
+        <ul>{isiPanduan.map((x) => <li><a href={`${subPaths(dasar, "panduan")[lang]}#${x.j}`}>{x.h}</a></li>)}</ul>
+      </>
+    ) : (
+      <>
     <h3>{id ? "Riwayat update" : "Update history"}</h3>
     {c.sumberUpdate && (
       <p>{c.sumberUpdate[lang][0]}{" "}<a href={c.sumberUpdate.url} target="_blank" rel="noopener nofollow">{c.sumberUpdate[lang][1]}</a>.</p>
@@ -154,8 +178,10 @@ const langkah = [
         </details>
       );
     })}
+      </>
+    )}
 
-    {c.panduan && (
+    {!riwayat && c.panduan && (
       <>
         <h3>{id ? "Panduan dari pemain" : "Guides by players"}</h3>
         <p>{c.panduan.ket[lang]}</p>
@@ -170,7 +196,7 @@ const langkah = [
       </>
     )}
 
-    {c.lain.map((x) => (
+    {lain.map((x) => (
       <>
         <h3>{x[lang][0]}</h3>
         <p>{x[lang][1]}</p>
@@ -194,6 +220,7 @@ const langkah = [
   .ct-upd article { display: grid; grid-template-columns: 110px 1fr; gap: 2px 16px; padding: 12px 0; border-top: 1px solid var(--line); }
   .ct-upd time { font-family: var(--mono); font-size: 12px; line-height: 2.05; color: var(--muted); }
   .ct-upd p { margin: 2px 0 0; }
+  .ct-lanjut { font-weight: 700; }
   .ct-nanti { padding: 10px 14px; border: 1px solid var(--line3); background: var(--surface); }
   .ct-tabel > div { display: grid; grid-template-columns: 170px 1fr; gap: 2px 16px; padding: 10px 0; border-top: 1px solid var(--line); }
   .ct-tabel p { margin: 0 0 4px; }
