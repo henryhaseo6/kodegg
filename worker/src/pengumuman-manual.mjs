@@ -46,6 +46,7 @@ import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
 import { RIWAYAT_FISH_IT } from "./riwayat-fish-it.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
+import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
 
 export const PENGUMUMAN_MANUAL = [
   // Anime Pixel Legends — #codes (channel biasa, tak bisa di-Follow).
@@ -76,6 +77,8 @@ export const PENGUMUMAN_MANUAL = [
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-12T16:31:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 100 IS NOW!\nNEW CODES\nUPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins" },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-05T16:30:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 99 IS NOW!\nNEW CODES\nUPDATE_99 = 5 Lucky Style Spins\nSEASON_21 = 5 Lucky Style Spins\nLET_IT_SNOW = 5 Lucky Ability Spins" },
   ...RIWAYAT_VOLI,
+  // Restaurant Tycoon 3 & 2: riwayat-ultraw.mjs.
+  ...RIWAYAT_ULTRAW,
   // Fish It! — #game-updates (sudah di-Follow sejak 16 Des 2026; tiga pengumuman
   // ini terbit sebelumnya). Tautan & screenshot dari pemilik situs 17 Des 2026.
   // ELEMENTAL26 >30 hari → hanya mengonfirmasi selama sumber masih catat aktif.
@@ -638,6 +641,7 @@ export const PENGUMUMAN_MANUAL = [
     { game: "my-prison", nama: "My Prison", event: "7140476394900947507", waktu: "2026-12-16T14:00:39Z", teks: "Use code NEWSCHEDULE for free cash!", kode: [{ code: "NEWSCHEDULE", reward: "free cash" }] },
     { game: "mukbang-students", nama: "Mukbang Students", event: "5331129620091765297", waktu: "2026-12-14T09:12:10Z", teks: "Code: SNITCH", kode: [{ code: "SNITCH" }] },
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "7954013297062314558", waktu: "2026-12-12T20:00:55Z", teks: "Use code UPDATE4 for 1,000 free coins!", kode: [{ code: "UPDATE4", reward: "1,000 free coins" }] },
+    { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "2576792011761910338", waktu: "2026-12-19T20:00:25Z", teks: "Use code UPDATE5 for 1,000 coins.", kode: [{ code: "UPDATE5", reward: "1,000 coins" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 

@@ -2,6 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { buangSalahCatat } from "../src/salah-catat.mjs";
 import { mergeWithPrevious } from "../src/archive.mjs";
+import { RIWAYAT_ULTRAW } from "../src/riwayat-ultraw.mjs";
+import { pesanManual } from "../src/pengumuman-manual.mjs";
 
 test("kata langkah redeem & kode game lain dibuang hanya di gamenya sendiri", () => {
   const d = [
@@ -26,4 +28,18 @@ test("arsip tanpa tanggal mati mendapat masa berlaku dari pengumuman developer; 
   assert.equal(t.BlackCat.expiredAt, "2022-12-31T23:59:59Z");
   assert.equal(t.BlackCat.reward, "X ×1");
   assert.equal(t.Lama.expiredAt, "2026-09-01T00:00:00Z");
+});
+
+test("kode game lain dari studio yang sama dibuang apa pun hurufnya, dan tak pernah menabrak kode resminya sendiri", () => {
+  const d = [
+    { game: "restaurant-tycoon-3", code: "builder26" }, { game: "restaurant-tycoon-3", code: "BIKERIDE" }, { game: "restaurant-tycoon-3", code: "strikeapose" },
+    { game: "restaurant-tycoon-2", code: "HORSE2026" }, { game: "restaurant-tycoon-2", code: "christmasmiracle" }, { game: "restaurant-tycoon-3", code: "ChristmasMiracle" },
+  ];
+  assert.deepEqual(buangSalahCatat(d).map((c) => `${c.game}:${c.code}`), ["restaurant-tycoon-3:strikeapose", "restaurant-tycoon-2:christmasmiracle"]);
+  const resmi = RIWAYAT_ULTRAW.flatMap((p) => p.kode.map((k) => ({ game: p.game, code: k.code })));
+  assert.equal(buangSalahCatat(resmi).length, resmi.length);
+});
+
+test("durasi boost di hadiah tidak terbaca sebagai masa berlaku kode", () => {
+  assert.deepEqual(pesanManual(RIWAYAT_ULTRAW).filter((p) => p.kode.some((k) => k.endsAt) || p.kuota || p.semuaLamaMati), []);
 });
