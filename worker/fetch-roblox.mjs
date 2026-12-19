@@ -44,7 +44,7 @@ import { terapkanVonis } from "./src/promo-verifikasi.mjs";
 import { discoverPopularWithCodes, inferGenres } from "./src/roblox-discover.mjs";
 import { mergeWithPrevious } from "./src/archive.mjs";
 import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
-import { pilihUniverse, halamanSama } from "./src/identitas-roblox.mjs";
+import { pilihUniverse, halamanSama, periksaDen, kodeSumberLain } from "./src/identitas-roblox.mjs";
 import { hadiahTanpaCatatan } from "./src/hadiah-den.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -931,6 +931,8 @@ async function main() {
   let denTarik = 0, denLewat = 0, roTarik = 0, roLewat = 0;
   // Jejak keputusan per game — dipakai diagnostik stempel macet di bawah.
   const hasilPerGame = new Map();
+  // game → sumber yang baru run ini terbukti halaman game LAIN; kode tersimpannya dibuang.
+  const kodeNyasar = new Map();
   const namaBerubah = []; // jejak perubahan nama game (lihat pemakaian di bawah)
 
   console.log(`memproses ${entries.length} game (2 primer: RoCodes + Roblox Den; indeks Den ${denIndex.size} slug)…`);
@@ -948,6 +950,8 @@ async function main() {
     for (const p of PRIMARIES) {
       const slug = entry[p.slugKey];
       if (!slug) continue;
+      // Halaman Den yang sudah terbukti milik game lain: simpanannya pun tak dipakai.
+      if (p.name === "Roblox Den" && prevGamesMap[id]?.denLain && slug === prevGamesMap[id].denSlug && !perluDen(id, slug, entry.players)) { denLewat++; denDilewati = true; continue; }
       // Dilewati = halaman tak berubah → pakai kode yang sudah kita simpan dari
       // penarikan sebelumnya (halaman sama = isi sama). Carry-forward ini WAJIB:
       // tanpa itu, tiap run yang melewati sebuah sumber akan menghapus seluruh
@@ -1025,6 +1029,36 @@ async function main() {
       rocodesMeta = null;
       const i = perSource.findIndex((p) => p.name === "RoCodes.gg");
       if (i >= 0) perSource.splice(i, 1);
+    }
+    // Kebalikannya: halaman DEN yang milik game lain (lihat periksaDen).
+    let denLain = denMeta ? null : prevGamesMap[id]?.denLain ?? null;
+    if (denMeta && uidTerpilih) {
+      const cabut = (nama) => { const i = perSource.findIndex((p) => p.name === nama); return i >= 0 ? perSource.splice(i, 1)[0] : null; };
+      const cari = (nama) => perSource.find((p) => p.name === nama);
+      const d = await periksaDen({
+        uid: uidTerpilih, uidRo: rocodesMeta?.universeId ?? uidRo[entry.rocodesSlug]?.uid, lama: prevGamesMap[id], placeDen: denMeta.placeId, resolveUniverse,
+        sama: () => halamanSama(cari("RoCodes.gg"), cari("Roblox Den")), pemain: async (u) => (await fetchPlayers(u, { coba: 2 })).hasil,
+      });
+      if (d.uid !== Number(uidTerpilih)) {
+        console.log(`  [${id}] kodenya milik ${d.uid} (halaman Den), bukan ${uidTerpilih} → identitas diganti`);
+        uidTerpilih = d.uid;
+        if (d.roLain) { roLain = d.roLain; rocodesMeta = null; cabut("RoCodes.gg"); kodeNyasar.set(id, "RoCodes.gg"); }
+      } else if (d.denLain) {
+        denLain = d.denLain;
+        if (prevGamesMap[id]?.denLain !== denLain) kodeNyasar.set(id, "Roblox Den");
+        // Den menautkan halaman game yang bernama sama → yang placeId-nya milik game ini dipakai.
+        const saudara = denMeta.saudara ?? [];
+        cabut("Roblox Den"); denMeta = null;
+        for (const slug of saudara) {
+          const r = await fetchRobloxDen(slug).catch(() => null);
+          if (!r?.meta?.placeId || Number(await resolveUniverse(r.meta.placeId)) !== Number(uidTerpilih)) continue;
+          perSource.push({ name: "Roblox Den", url: `https://robloxden.com/game-codes/${slug}`, active: r.active, archive: r.archive });
+          catatSeksi(memoSeksi, id, "Roblox Den", r, Date.now());
+          entry.denSlug = slug; denMeta = r.meta; denLain = null;
+          break;
+        }
+        console.log(`  [${id}] halaman Den milik game lain ${d.denLain} → ${denLain ? "diabaikan" : `pindah ke ${entry.denSlug}`}`);
+      }
     }
     if (perSource.length === 0) { if (!denKosong) hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
 
@@ -1528,7 +1562,7 @@ async function main() {
         // denDilewati: halaman tak berubah & sengaja tak ditarik — slug-nya TETAP
         // disimpan, kalau tidak game ini terlihat "belum pernah kena Den" lagi dan
         // antrean backfill tak pernah maju.
-        denSlug: denDilewati || perSource.some((p) => p.name === "Roblox Den") ? slugDen : null,
+        denSlug: denDilewati || denLain || perSource.some((p) => p.name === "Roblox Den") ? slugDen : null,
         // Kapan halaman Den game ini terakhir DITARIK — dibandingkan dg <lastmod>
         // sitemap Den di run berikutnya supaya halaman yang tak berubah dilewati.
         ...(denAt ? { denAt } : {}),
@@ -1537,10 +1571,12 @@ async function main() {
         ...(roGagalAt ? { roGagalAt } : {}),
         // Halaman RoCodes-nya milik game LAIN (universeId ini) — lihat src/identitas-roblox.mjs.
         ...(roLain ? { roLain } : {}),
+        // Sama untuk halaman Den-nya.
+        ...(denLain ? { denLain } : {}),
         // placeId halaman Den — identitas halaman yang kodenya kita pakai.
         // Disimpan supaya identitas bisa diperiksa ulang TANPA menarik halaman
         // Den lagi (lihat audit identitas di bawah).
-        ...((denMeta?.placeId ?? prevGamesMap[id]?.placeId) ? { placeId: denMeta?.placeId ?? prevGamesMap[id].placeId } : {}),
+        ...(!denLain && (denMeta?.placeId ?? prevGamesMap[id]?.placeId) ? { placeId: denMeta?.placeId ?? prevGamesMap[id].placeId } : {}),
         // Kapan cross-check editorial terakhir dijalankan utk game ini — dasar
         // penjadwalan tingkat 2 (jaminan minimal 1× sehari untuk SEMUA game).
         ...(xJalan ? { xAt: Date.now() } : prevGamesMap[id]?.xAt ? { xAt: prevGamesMap[id].xAt } : {}),
@@ -1559,7 +1595,8 @@ async function main() {
         // howToSrc ikut disimpan supaya run berikutnya tahu sumber mana yang
         // sedang dipakai — tanpa itu, carry-forward tak bisa membedakan langkah
         // hasil pin dari langkah fallback.
-        ...pilihHowTo(id, rocodesMeta?.howTo, denMeta?.howTo, prevGamesMap[id]?.howTo, prevGamesMap[id]?.howToSrc),
+        // Sesudah identitasnya diganti, langkah & syarat lama milik game lain: tak dibawa.
+        ...pilihHowTo(id, rocodesMeta?.howTo, denMeta?.howTo, ...(kodeNyasar.has(id) ? [] : [prevGamesMap[id]?.howTo, prevGamesMap[id]?.howToSrc])),
         // Syarat/catatan redeem. Sumbernya berlapis:
         //   1. ROBLOX_REDEEM_NOTE — kurasi manual, satu-satunya yang punya
         //      terjemahan ID. Menang supaya terjemahan tak tertimpa.
@@ -1569,7 +1606,8 @@ async function main() {
         //      <lastmod>: tanpa ini syaratnya berkedip hilang-muncul tiap jam
         //      pada run yang Den-nya tak ditarik (bug yang sama dengan howTo).
         ...(() => {
-          const n = ROBLOX_REDEEM_NOTE[id] ?? denMeta?.notice ?? prevGamesMap[id]?.redeemNote;
+          // Kotaknya cuma penunjuk ke halaman game bernama sama → bukan syarat, catatan lama dilepas.
+          const n = ROBLOX_REDEEM_NOTE[id] ?? denMeta?.notice ?? (kodeNyasar.has(id) || denMeta?.saudara?.length ? null : prevGamesMap[id]?.redeemNote);
           return n ? { redeemNote: n } : {};
         })(),
         // Nama Indonesia / singkatan komunitas — dipakai sbg TAG video supaya
@@ -1638,6 +1676,12 @@ async function main() {
   }
   console.log(`RoCodes.gg: ${roTarik} halaman ditarik (berubah), ${roLewat} dilewati (pakai simpanan)`);
   if (namaBerubah.length) console.log(`NAMA GAME BERUBAH (${namaBerubah.length}): ${namaBerubah.slice(0, 12).join(" · ")}${namaBerubah.length > 12 ? ` (+${namaBerubah.length - 12})` : ""}`);
+  // Kode tersimpan dari halaman game lain dibuang, bukan diarsip: di game ini ia tak pernah ada.
+  if (kodeNyasar.size) for (const k of ["active", "archive"]) {
+    const n = prev[k]?.length ?? 0;
+    prev[k] = (prev[k] ?? []).filter((c) => !kodeNyasar.has(c.game) || !kodeSumberLain(c, kodeNyasar.get(c.game)));
+    console.log(`[identitas] ${n - prev[k].length} kode ${k} milik game lain dibuang (${[...kodeNyasar.keys()].join(", ")})`);
+  }
   const { active, archive: fullArchive, newlyArchived } = mergeWithPrevious(freshDD, freshArchDD, prev, covered, now, {
     sumberBaru,
     // Kode yang lenyap dari halaman sumber tanpa vonis expired ditahan 7 hari

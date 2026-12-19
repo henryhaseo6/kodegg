@@ -39,11 +39,22 @@ function clean(s) {
 // ("setelah 500 Spins, kode tak menambah Spins lagi"). Pembedanya kata "must":
 // 6 spanduk syarat memuatnya, catatan Shindo tidak. Salah label di sini bukan
 // sekadar kosmetik — memajang "SYARAT" untuk hal yang bukan syarat menyesatkan.
-function parseDenNotice(html) {
-  const m = /<div class="notice[^"]*notice--important"[^>]*>\s*<p>([\s\S]*?)<\/p>/i.exec(html);
-  if (!m) return null;
-  const inner = m[1];
-  const en = clean(inner);
+//
+// Markup-nya berganti (terlihat 19 Des 2026): isinya kini di <p class="game-codes__notice-body">, dan
+// pembaca lama diam-diam tak menemukan apa pun. Dua-duanya dikenali.
+const isiNotice = (html) =>
+  (/<p class="game-codes__notice-body">([\s\S]*?)<\/p>/i.exec(html) ?? /<div class="notice[^"]*notice--important"[^>]*>\s*<p>([\s\S]*?)<\/p>/i.exec(html))?.[1] ?? "";
+
+// "Click here for codes for OVERKILL by Repotted. This page is for OVERKILL by One-Shot." = penunjuk
+// antarhalaman Den untuk dua game bernama sama. Bukan syarat kode, jadi tak ikut tampil di situs;
+// slug-nya dipakai mencari halaman yang benar (identitas-roblox.mjs).
+const TAUT_SAUDARA = /<a[^>]+href="(?:https:\/\/robloxden\.com)?\/game-codes\/([a-z0-9-]+)\/?"[^>]*>\s*Click here for codes[\s\S]*?<\/a>\s*\.?/gi;
+export const saudaraDen = (html) => [...new Set([...isiNotice(html).matchAll(TAUT_SAUDARA)].map((m) => m[1]))];
+
+export function parseDenNotice(html) {
+  const inner = isiNotice(html).replace(TAUT_SAUDARA, " ").replace(/<br\s*\/?>/gi, " ");
+  // Sesudah tag dibuang: nama pembuatnya bisa berupa tautan.
+  const en = clean(clean(inner).replace(/This page is for .+? by .+?\.(?=\s|$)/i, " "));
   if (en.length < 20) return null;
   const links = [...inner.matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)]
     .map((a) => ({ label: clean(a[2]), url: a[1] }))
@@ -190,7 +201,7 @@ export async function fetchRobloxDen(slug) {
 
   const tm = html.match(/<title>(?:Roblox\s+)?([^<]+?)\s+Codes\b/i);
   const pm = html.match(/roblox\.com\/games\/(\d+)/);
-  const meta = { name: tm ? clean(tm[1]) : null, placeId: pm ? Number(pm[1]) : null, howTo: parseDenHowTo(html), notice: parseDenNotice(html), lastChecked: parseDenLastChecked(html) };
+  const meta = { name: tm ? clean(tm[1]) : null, placeId: pm ? Number(pm[1]) : null, howTo: parseDenHowTo(html), notice: parseDenNotice(html), saudara: saudaraDen(html), lastChecked: parseDenLastChecked(html) };
   if (active.length === 0 && archive.length === 0) {
     // `kosong` = Den sendiri bilang tak ada kode (halamannya terbaca), beda dari markup yang
     // berubah sampai tak satu pun terparse.

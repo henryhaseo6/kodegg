@@ -1,7 +1,8 @@
 // Identitas game yang diperdebatkan RoCodes & Roblox Den (src/identitas-roblox.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { pilihUniverse, halamanSama } from "../src/identitas-roblox.mjs";
+import { pilihUniverse, halamanSama, periksaDen, kodeSumberLain } from "../src/identitas-roblox.mjs";
+import { parseDenNotice, saudaraDen } from "../src/sources/robloxden.mjs";
 import { sambungUlang, petaUid } from "../src/uid-map.mjs";
 
 // Data nyata 18 Des 2026: Brainrot Tower Defense.
@@ -74,4 +75,67 @@ test("pindah ID vs game lain: ditentukan kode yang sama di RoCodes & Den (data n
   // Satu kode umum yang kebetulan sama tak cukup; sumber yang tak ada = tak terbukti.
   assert.equal(halamanSama(h(["RELEASE", "INVASION"]), h(["RELEASE", "CHARITY!"])), false);
   assert.equal(halamanSama(undefined, h(["A", "B"])), false);
+});
+
+// Halaman DEN yang memuat game lain bernama sama. Data nyata 19 Des 2026.
+const pemainDari = (peta) => { const f = async (uids) => { f.n++; return Object.fromEntries(uids.filter((u) => u in peta).map((u) => [u, { playing: peta[u] }])); }; f.n = 0; return f; };
+const beda = () => false;
+const OVERKILL = { universeId: 7872343282, rootPlaceId: 74996816424339, placeId: 124842176624983 };
+
+test("OVERKILL: RoCodes membenarkan Repotted yang lebih ramai → halaman Den One-Shot diabaikan, dan putusannya awet", async () => {
+  const o = { uid: "7872343282", uidRo: 7872343282, lama: OVERKILL, placeDen: 124842176624983, sama: beda, resolveUniverse: resolver({ 124842176624983: 8420998291 }) };
+  const p = pemainDari({ 7872343282: 174, 8420998291: 29 });
+  assert.deepEqual(await periksaDen({ ...o, pemain: p }), { uid: 7872343282, denLain: 8420998291, roLain: null });
+  // Run berikutnya One-Shot kebetulan lebih ramai: tak bolak-balik, tak bertanya lagi.
+  const q = pemainDari({ 7872343282: 20, 8420998291: 29 });
+  assert.deepEqual(await periksaDen({ ...o, lama: { ...OVERKILL, denLain: 8420998291 }, pemain: q }), { uid: 7872343282, denLain: 8420998291, roLain: null });
+  assert.equal(q.n, 0);
+});
+
+test("KILLSTREAK: tanpa halaman RoCodes semua kodenya dari Den → identitas Den yang dipakai", async () => {
+  assert.deepEqual(
+    await periksaDen({ uid: 9705384247, uidRo: undefined, lama: { universeId: 9705384247, rootPlaceId: 104856666707760 }, placeDen: 90184287580174, sama: beda, resolveUniverse: resolver({ 90184287580174: 10112019404 }), pemain: pemainDari({ 9705384247: 451, 10112019404: 9155 }) }),
+    { uid: 10112019404, denLain: null, roLain: null },
+  );
+});
+
+test("World Tower Defense: dua-duanya dibenarkan sumber → yang lebih ramai, halaman RoCodes jadi milik game lain", async () => {
+  const r = await periksaDen({ uid: 1990050272, uidRo: 1990050272, lama: { universeId: 1990050272, rootPlaceId: 5656754541 }, placeDen: 84172128014833, sama: beda, resolveUniverse: resolver({ 84172128014833: 10034989804 }), pemain: pemainDari({ 1990050272: 14, 10034989804: 350 }) });
+  assert.deepEqual(r, { uid: 10034989804, denLain: null, roLain: 1990050272 });
+  // Run berikutnya pilihUniverse yang menjaganya: RoCodes tak bisa menariknya kembali.
+  const lama = { universeId: r.uid, placeId: 84172128014833, rootPlaceId: 84172128014833, roLain: r.roLain };
+  assert.deepEqual(await pilihUniverse({ uidRo: 1990050272, lama, resolveUniverse: resolver({}) }), { uid: 10034989804, roLain: 1990050272 });
+});
+
+test("bukan masalah: placeId sama, tempat anak, kode sama (pindah ID), atau game Den tak terbaca di Roblox", async () => {
+  const diam = { uid: 7, denLain: null, roLain: null }, p = pemainDari({ 7: 5 }), r = resolver({ 71: 7, 90: 9 });
+  const o = { uid: 7, uidRo: 7, lama: { universeId: 7, rootPlaceId: 70 }, sama: beda, resolveUniverse: r, pemain: p };
+  assert.deepEqual(await periksaDen({ ...o, placeDen: 70 }), diam);
+  assert.equal(r.n, 0);
+  assert.deepEqual(await periksaDen({ ...o, placeDen: 71 }), diam);
+  assert.deepEqual(await periksaDen({ ...o, placeDen: 90, sama: () => true }), diam);
+  assert.equal(p.n, 0);
+  assert.deepEqual(await periksaDen({ ...o, placeDen: 90 }), diam);
+  assert.deepEqual(await periksaDen({ ...o, placeDen: 90, uidRo: null }), diam);
+  assert.deepEqual(await periksaDen({ ...o, placeDen: null }), diam);
+});
+
+test("kotak catatan Den: penunjuk game bernama sama dipisah dari syaratnya, di markup lama maupun baru", () => {
+  const syarat = 'To redeem codes in OVERKILL, you must:<br />- Join the <a href="https://www.roblox.com/communities/95076810/One-Shot#!/about" target="_blank">One-Shot</a> community.<br />- Like the game.';
+  const taut = '<a href="https://robloxden.com/game-codes/overkill-repotted">Click here for codes for OVERKILL by Repotted</a>. This page is for OVERKILL by One-Shot.';
+  for (const bungkus of [(x) => `<div class="game-codes__notice game-codes__notice--important u-margin-bottom-gutter"><span></span><div class="game-codes__notice-text"><p class="game-codes__notice-body">${x}</p></div></div>`, (x) => `<div class="notice u-m notice--important"><p>${x}</p></div>`]) {
+    const h = bungkus(`${syarat}<br /><br />${taut}`);
+    assert.deepEqual(saudaraDen(h), ["overkill-repotted"]);
+    assert.deepEqual(parseDenNotice(h), { en: "To redeem codes in OVERKILL, you must: - Join the One-Shot community. - Like the game.", links: [{ label: "One-Shot", url: "https://www.roblox.com/communities/95076810/One-Shot#!/about" }], kind: "syarat" });
+    assert.equal(parseDenNotice(bungkus(taut)), null);
+    assert.equal(parseDenNotice(bungkus('This page is for Clothing Store Simulator by <a href="https://www.roblox.com/communities/1/x">MagicMarket</a>. <a href="https://robloxden.com/game-codes/clothing-store-simulator-2">Click here for codes for Clothing Store Simulator by BlueCoreStudio</a>.')), null);
+  }
+  assert.equal(parseDenNotice("<p>tanpa kotak</p>"), null);
+  assert.deepEqual(saudaraDen("<p>tanpa kotak</p>"), []);
+});
+
+test("kode game lain dikenali dari sumbernya", () => {
+  assert.ok(kodeSumberLain({ source: "Roblox Den", sources: ["Roblox Den"] }, "Roblox Den"));
+  assert.ok(!kodeSumberLain({ sources: ["RoCodes.gg", "Roblox Den"] }, "Roblox Den"));
+  assert.ok(!kodeSumberLain({ source: "RoCodes.gg" }, "Roblox Den"));
 });

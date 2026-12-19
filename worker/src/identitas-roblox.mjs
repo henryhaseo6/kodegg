@@ -47,3 +47,42 @@ export async function pilihUniverse({ uidRo, uidEntri, lama, placeDen, resolveUn
   }
   return { uid: ro ?? angka(uidEntri) ?? angka(placeDen && (await resolveUniverse(placeDen))), roLain: ro ? null : angka(lama?.roLain) };
 }
+
+/**
+ * KEBALIKANNYA: halaman DEN yang memuat game lain bernama sama (19 Des 2026). Tak pernah diperiksa
+ * selama game tersimpannya hidup, jadi kode game lain tampil di halaman kita. Diukur di 1.312 game:
+ *   OVERKILL             Repotted (174 pemain) memajang kode OVERKILL One-Shot (29 pemain);
+ *   KILLSTREAK           tercatat Killstreak Battle Royale (451), kodenya milik Legionary Studio (9.155);
+ *   World Tower Defense  versi lama (14), kodenya milik 2.0 DEMO (350);
+ *   Brainrot             tercatat Brainrot Royale, kodenya milik Brainrot +1 Power;
+ *   Pet Capture Adventure  bukan masalah: ID di Den sudah dihapus Roblox, kodenya sama dengan RoCodes.
+ *
+ * Putusannya: RoCodes tak membenarkan ID tersimpan → semua kodenya dari Den, jadi identitas Den yang
+ * dipakai. RoCodes membenarkannya → dua game sungguhan: yang lebih ramai yang dipakai, halaman sumber
+ * satunya diabaikan. Game Den yang tak terbaca di Roblox tak pernah mengubah apa pun.
+ *
+ * @param {object} o
+ * @param {number|null} o.uid              universeId pilihan pilihUniverse
+ * @param {number|string|null} [o.uidRo]   universeId halaman RoCodes (run ini atau peta rocodes-uid)
+ * @param {object|null} [o.lama]           game tersimpan run lalu
+ * @param {number|null} [o.placeDen]       placeId halaman Den run ini
+ * @param {()=>boolean} o.sama             halamanSama untuk kedua halaman run ini
+ * @param {(placeId:number)=>Promise<number|null>} o.resolveUniverse
+ * @param {(uids:number[])=>Promise<Record<string,{playing:number}>>} o.pemain
+ * @returns {Promise<{uid:number|null, denLain:number|null, roLain:number|null}>}
+ */
+export async function periksaDen({ uid, uidRo, lama, placeDen, sama, resolveUniverse, pemain }) {
+  const kini = angka(uid), place = angka(placeDen), tetap = { uid: kini, denLain: null, roLain: null };
+  if (!kini || !place || (angka(lama?.universeId) === kini && angka(lama?.rootPlaceId) === place)) return tetap;
+  const den = angka(await resolveUniverse(place));
+  if (!den || den === kini || sama()) return tetap;
+  if (angka(lama?.denLain) === den) return { ...tetap, denLain: den }; // sudah diputus, jangan bolak-balik
+  const p = await pemain([kini, den]);
+  if (!p[den]) return tetap;
+  if (angka(uidRo) !== kini) return { ...tetap, uid: den };
+  if (!p[kini]) return tetap;
+  return p[den].playing > p[kini].playing ? { uid: den, denLain: null, roLain: kini } : { ...tetap, denLain: den };
+}
+
+/** Kode tersimpan yang cuma berasal dari halaman sumber milik game lain. Murni. */
+export const kodeSumberLain = (c, sumber) => { const s = c.sources?.length ? c.sources : [c.source]; return s.length > 0 && s.every((x) => x === sumber); };
