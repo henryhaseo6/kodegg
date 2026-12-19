@@ -1,7 +1,6 @@
 // Catatan KodeGG untuk Project Delta (Roblox, Vikings Studio). Bahan: channel project-delta-updates
 // (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026) dan project-delta-rules di
-// Discord resmi Vikings Community, ditambah channel announcements (Januari 2024 sampai Desember 2026, dengan
-// beberapa bulan yang tidak ikut tersalin), semuanya disalin pemilik situs 19 Des 2026, serta deskripsi resmi
+// Discord resmi Vikings Community, ditambah channel announcements (Januari 2024 sampai Desember 2026), semuanya disalin pemilik situs 19 Des 2026, serta deskripsi resmi
 // di Roblox.
 // Angka = yang TERAKHIR ditulis di patch log; developer mengakui tidak semua perubahan dicatat (0.28:
 // "forgot to note them down"), jadi halamannya menyarankan mencocokkan lewat inspect. Nama senjata,
@@ -19,7 +18,7 @@ export default {
       en: "Maps, bosses, keys, ammo damage, revive rules, and the things that can get your account banned.",
     },
   },
-  diperbarui: "2026-12-19T10:54:00Z",
+  diperbarui: "2026-12-19T11:06:00Z",
   ringkas: {
     id: "Project Delta adalah game tembak-menembak dan bertahan hidup di Roblox dari Vikings Studio, dengan latar dunia sesudah bencana pembangkit nuklir. Kamu mencari loot, melawan pemain lain dan boss, lalu keluar lewat titik exit. Kodenya memberi Delta Bux, mata uang untuk skin.",
     en: "Project Delta is a survival shooter on Roblox by Vikings Studio, set after a nuclear power plant disaster. You scavenge for loot, fight other players and bosses, then leave through an exit. Its codes give Delta Bux, the currency for skins.",
@@ -55,7 +54,7 @@ export default {
       baris: [
         { nama: "Estonian Border", id: "Paling banyak 30 pemain, dan kamu bisa memilih lokasi spawn. Spawn di sisi timur baru terbuka sesudah quest TunnelToEast dari Tarmo selesai.", en: "Up to 30 players, with a choice of spawn locations. The east spawn only opens after you finish Tarmo's TunnelToEast quest." },
         { nama: "City-13", id: "Map kota sejak Maret 2025, dijaga paling banyak 12 occupant soldiers dan 8 scavs. Jangan pakai EDF flare di sini, karena pesawatnya tidak akan datang.", en: "The city map, added in March 2025, with up to 12 occupant soldiers and 8 scavs. Don't use an EDF flare here, because the plane won't come." },
-        { nama: "Metro Tunnels", id: "Map bawah tanah sejak Mei 2026. Ada penyergapan dan jebakan yang muncul acak, serta transport teleporters untuk berpindah tempat.", en: "The underground map, added in May 2026. Ambushes and traps appear at random, and transport teleporters move you around." },
+        { nama: "Metro Tunnels", id: "Map bawah tanah sejak Mei 2026, untuk bermain sendiri atau bersama party. Nyawamu cuma satu dan loot tidak terisi lagi, tapi pemain lain tidak bisa melukaimu.", en: "The underground map, added in May 2026, played alone or with your party. You only have one life and loot doesn't restock, but other players can't hurt you." },
         { nama: "Metro PVP", id: "Versi Metro untuk melawan pemain, sejak Agustus 2026. Terbuka sesudah quest Red Bunker dari Tarmo selesai.", en: "The player-versus-player Metro, added in August 2026. It unlocks after Tarmo's Red Bunker quest." },
         { nama: "Gun Game", id: "Mode ronde cepat dengan papan peringkat sendiri, sejak Januari 2026.", en: "A quick round-based mode with its own leaderboard, added in January 2026." },
         { nama: "Veteran servers", id: "Khusus pemain dengan waktu main 75 jam ke atas.", en: "Only for players with 75 or more hours played." },
@@ -164,6 +163,20 @@ export default {
       ],
     },
     {
+      judul: { id: "Kapan wipe terjadi", en: "When wipes happen" },
+      ket: {
+        id: "Semua wipe yang diumumkan di Discord resminya sejak 2024.",
+        en: "Every wipe announced on the official Discord since 2024.",
+      },
+      baris: [
+        { nama: "2026", id: "27 Februari, 29 Mei, 21 Agustus, dan 11 Desember.", en: "27 February, 29 May, 21 August and 11 December." },
+        { nama: "2025", id: "14 Maret, 6 Juni, 22 Agustus, 10 Oktober, dan 5 Desember.", en: "14 March, 6 June, 22 August, 10 October and 5 December." },
+        { nama: "2024", id: "3 Februari, 2 Maret, 17 Mei, 27 Juli, 4 Oktober, dan 29 November.", en: "3 February, 2 March, 17 May, 27 July, 4 October and 29 November." },
+        { nama: { id: "Yang kembali ke nol", en: "What is reset" }, id: "Inventory dan item yang tidak permanen.", en: "Inventories and non-permanent items." },
+        { nama: { id: "Yang tetap ada", en: "What is kept" }, id: "Skin, Delta Bux, dan statistik kill.", en: "Skins, Delta Bux and kill statistics." },
+      ],
+    },
+    {
       judul: { id: "Setelan HP, konsol, dan PC", en: "Mobile, console and PC settings" },
       ket: {
         id: "Project Delta ada di Xbox dan PlayStation sejak November 2024, dan di HP sejak Oktober 2025.",
@@ -202,7 +215,7 @@ export default {
         en: "How reports and appeals work, according to the official announcements.",
       },
       baris: [
-        { nama: { id: "Melaporkan cheater", en: "Reporting a cheater" }, id: "Tombolnya ada di layar kematian, sesudah kamu bermain 24 jam. Kirim rekaman videonya lewat channel support-ingame di Discord resminya.", en: "The button is on the death screen once you have 24 hours of playtime. Send your recording through the support-ingame channel on the official Discord." },
+        { nama: { id: "Melaporkan cheater", en: "Reporting a cheater" }, id: "Tekan Alt + I di PC, atau tombol Report di layar kematian kalau di HP dan konsol. Akunmu harus sudah bermain 24 jam. Rekaman videonya menyusul lewat channel support-ingame di Discord resminya.", en: "Press Alt + I on PC, or use the Report button on the death screen on mobile and console. You need 24 hours of playtime. Then send your recording through the support-ingame channel on the official Discord." },
         { nama: { id: "Mengajukan banding", en: "Appealing a ban" }, id: "Lewat server Discord Vikings Appeals & Disputes. Untuk ban dari anti-cheat kamu harus punya klip kejadiannya, kalau tidak tiketnya ditolak.", en: "Through the Vikings Appeals & Disputes Discord server. For an anti-cheat ban you need a clip of the incident, or the ticket will be denied." },
         { nama: { id: "Loot hilang karena bug", en: "Loot lost to a bug" }, id: "Bisa diganti kalau kamu punya rekaman videonya. Aturan lengkapnya ada di channel inventory-refunds.", en: "It can be refunded if you have it on video. The full policy is in the inventory-refunds channel." },
         { nama: { id: "Berbagi akun", en: "Sharing accounts" }, id: "Kalau akun yang kamu pinjamkan kena ban, Roblox bisa ikut memblokir akun utamamu. Developer tidak bisa membatalkannya.", en: "If an account you shared gets banned, Roblox may ban your main account too. The developers can't undo that." },
@@ -259,7 +272,7 @@ export default {
       },
       id: ["Metro part 2", "Patch 0.6 membawa map khusus PVP, boss baru, dan banyak barang barter."],
       en: ["Metro part 2", "Patch 0.6 brought a dedicated PVP map, a new boss and many barter items."] },
-    { waktu: "2026-07-04T18:02:00Z", kode: [],
+    { waktu: "2026-07-04T18:02:00Z", kode: ["Summer2026"],
       id: ["Sistem kode promo", "Patch 0.592 menambah sistem kode, pengganti pendaftaran event yang rusak. Titik exit juga muncul di kompas dari jarak 350 meter."],
       en: ["Promo code system", "Patch 0.592 added codes to replace the broken event sign-up system. Exits also show up on the compass from 350 meters away."] },
     { waktu: "2026-06-18T15:24:00Z", kode: [],
@@ -270,12 +283,12 @@ export default {
       en: ["A better defib", "Patches 0.59a and 0.59C made reviving without a defib slower, from 7 to 9 seconds. The defib now gives 30 extra health."] },
     { waktu: "2026-05-29T20:14:00Z", kode: [], besar: true,
       rincian: {
-        id: ["Map: Metro Tunnels", "Perlengkapan: Defib, PEQ-15, dan T12W mini thermal sight", "HP: bidik dengan gyroscope dan tombol untuk mengganti sight", "Skin: semua case seharga 200 Delta Bux, dan peluang tiap item ditampilkan"],
-        en: ["Map: Metro Tunnels", "Gear: Defib, PEQ-15 and the T12W mini thermal sight", "Mobile: gyroscope aiming and a button to cycle sights", "Skins: every case costs 200 Delta Bux, and item drop chances are shown"],
+        id: ["Wipe: inventory semua pemain dimulai dari nol", "Map: Metro Tunnels, untuk sendiri atau co-op", "Perlengkapan: Defib, PEQ-15, dan T12W mini thermal sight", "HP: bidik dengan gyroscope dan tombol untuk mengganti sight", "Skin: semua case seharga 200 Delta Bux, dan peluang tiap item ditampilkan"],
+        en: ["Wipe: every inventory started from zero", "Map: Metro Tunnels, solo or co-op", "Gear: Defib, PEQ-15 and the T12W mini thermal sight", "Mobile: gyroscope aiming and a button to cycle sights", "Skins: every case costs 200 Delta Bux, and item drop chances are shown"],
       },
       id: ["Metro Tunnels 0.59", "Map baru yang seluruhnya di bawah tanah."],
       en: ["Metro Tunnels 0.59", "A new map set entirely underground."] },
-    { waktu: "2026-04-09T19:47:00Z", kode: [],
+    { waktu: "2026-04-10T22:44:00Z", kode: [],
       id: ["Senjata terlihat di badan", "Patch 0.555 menampilkan senjata yang sedang tidak dipegang di badan karakter, serta menambah Romanian AKM Grip dan elcan Specter."],
       en: ["Visible holsters", "Patch 0.555 shows the weapons you aren't holding on your character, and added the Romanian AKM Grip and elcan Specter."] },
     { waktu: "2026-02-27T20:02:00Z", kode: [], besar: true,
@@ -298,8 +311,8 @@ export default {
       id: ["Natal 2025", "Patch 0.525 membawa perang bola salju, tiga tingkat kotak hadiah, dan Christmas truce dengan bandit dan scav."],
       en: ["Christmas 2025", "Patch 0.525 brought snowball fights, three tiers of gift boxes, and a Christmas truce with bandits and scavs."] },
     { waktu: "2025-12-05T20:38:00Z", kode: [],
-      id: ["Musim dingin di dua map", "Patch 0.52 menutup Estonian Border dan City-13 dengan salju, menambah 4 quest, dan menaikkan damage Mosin menjadi 1,2 kali."],
-      en: ["Winter on two maps", "Patch 0.52 covered Estonian Border and City-13 in snow, added 4 quests, and raised Mosin damage to 1.2x."] },
+      id: ["Musim dingin di dua map", "Patch 0.52 datang bersama wipe. Estonian Border dan City-13 tertutup salju, ada 4 quest baru, dan damage Mosin naik menjadi 1,2 kali."],
+      en: ["Winter on two maps", "Patch 0.52 came with a wipe. It covered Estonian Border and City-13 in snow, added 4 quests, and raised Mosin damage to 1.2x."] },
     { waktu: "2025-11-28T14:15:00Z", kode: [],
       id: ["Jeda sebelum muncul lagi", "Patch 0.51 menambah jeda respawn dan pengaturan letak tombol di HP. Sniper bolt action juga tetap membidik saat mengisi peluru berikutnya."],
       en: ["Respawn cooldown", "Patch 0.51 added a respawn cooldown and a mobile button layout setting. Bolt action rifles also stay aimed while chambering the next round."] },
@@ -314,15 +327,15 @@ export default {
       id: ["Mobile Support 0.5", "Salah satu patch terbesar, dengan lebih dari 50 script yang dikerjakan ulang."],
       en: ["Mobile Support 0.5", "One of the biggest patches, with more than 50 scripts reworked."] },
     { waktu: "2025-08-22T14:34:00Z", kode: [],
-      id: ["Lapor pemain dari dalam game", "Patch 0.467 menambah sistem laporan, yang bisa dipakai sesudah bermain 24 jam. Beberapa cara menggandakan item juga ditutup."],
-      en: ["In-game reports", "Patch 0.467 added a report system, available after 24 hours of playtime. Several dupe methods were closed too."] },
+      id: ["Lapor pemain dari dalam game", "Patch 0.467 datang bersama wipe dan menambah sistem laporan, yang bisa dipakai sesudah bermain 24 jam. Beberapa cara menggandakan item juga ditutup."],
+      en: ["In-game reports", "Patch 0.467 came with a wipe and added a report system, available after 24 hours of playtime. Several dupe methods were closed too."] },
     { waktu: "2025-07-04T16:42:00Z", kode: [],
       id: ["Helikopter MI-24V", "Patch 0.46 menambah MI-24V sebagai musuh dan suppressor untuk R700. Health BTR-80 naik menjadi 1.200."],
       en: ["MI-24V helicopter", "Patch 0.46 added the MI-24V as an enemy and a suppressor for the R700. BTR-80 health went up to 1,200."] },
     { waktu: "2025-06-06T21:10:00Z", kode: [], besar: true,
       rincian: {
-        id: ["Lokasi: Hydropower plant, Dormitory, Village 2, Gas Station 2, dan Bridge 2", "Musuh: BTR-80", "Kunci: empat kunci ruangan baru, Orange Keycard, dan EVAC key", "Server: Estonian Border naik dari 25 menjadi 30 pemain", "Spawn: lokasi awal bisa dipilih"],
-        en: ["Locations: Hydropower plant, Dormitory, Village 2, Gas Station 2 and Bridge 2", "Enemy: BTR-80", "Keys: four new room keys, the Orange Keycard and the EVAC key", "Servers: Estonian Border went from 25 to 30 players", "Spawns: you can choose where to start"],
+        id: ["Wipe: inventory semua pemain dimulai dari nol", "Lokasi: Hydropower plant, Dormitory, Village 2, Gas Station 2, dan Bridge 2", "Musuh: BTR-80", "Kunci: empat kunci ruangan baru, Orange Keycard, dan EVAC key", "Server: Estonian Border naik dari 25 menjadi 30 pemain", "Spawn: lokasi awal bisa dipilih"],
+        en: ["Wipe: every inventory started from zero", "Locations: Hydropower plant, Dormitory, Village 2, Gas Station 2 and Bridge 2", "Enemy: BTR-80", "Keys: four new room keys, the Orange Keycard and the EVAC key", "Servers: Estonian Border went from 25 to 30 players", "Spawns: you can choose where to start"],
       },
       id: ["Estonian Border Expansion", "Patch 0.45 memperluas map lama dengan lima lokasi."],
       en: ["Estonian Border Expansion", "Patch 0.45 expanded the original map with five locations."] },
@@ -400,12 +413,16 @@ export default {
     },
     {
       soal: "update",
-      id: ["Wipe jatuh di hari Jumat", "Wipe terakhir pada 11 Desember 2026, dan tanggal berikutnya belum diumumkan. Sebelumnya ada wipe pada 21 Agustus dan 27 Februari 2026, 10 Oktober dan 14 Maret 2025, serta 29 November dan 4 Oktober 2024. Semuanya hari Jumat, dan di Indonesia jatuhnya Jumat malam sampai Sabtu dini hari."],
-      en: ["Wipes land on a Friday", "The latest wipe was on 11 December 2026, and the next date has not been announced. Earlier ones came on 21 August and 27 February 2026, 10 October and 14 March 2025, and 29 November and 4 October 2024, all of them Fridays."],
+      id: ["Wipe jatuh di hari Jumat", "Sejak Oktober 2024 sudah ada 11 wipe, semuanya hari Jumat dengan jarak 7 sampai 16 minggu. Yang terakhir pada 11 Desember 2026, dan tanggal berikutnya belum diumumkan. Di Indonesia jatuhnya Jumat malam sampai Sabtu dini hari."],
+      en: ["Wipes land on a Friday", "There have been 11 wipes since October 2024, all on a Friday and 7 to 16 weeks apart. The latest was on 11 December 2026, and the next date has not been announced."],
     },
     {
-      id: ["Bermain bersama teman", "Pasang party sebelum masuk server supaya kalian berangkat bersama. Teman satu tim muncul di kompas kalau kamu membawa GPS, dan teman yang tumbang bisa dibangunkan dalam 9 detik. Untuk chat khusus tim, awali pesanmu dengan /t atau /team."],
-      en: ["Playing with friends", "Form a party before you join a server so you travel together. Teammates show up on the compass if you carry a GPS, and a downed friend can be revived in 9 seconds. Start a message with /t or /team to use team chat."],
+      id: ["Bermain bersama teman", "Pasang party sebelum masuk server supaya kalian berangkat bersama. Teman satu tim muncul di kompas kalau kamu membawa GPS, dan teman yang tumbang bisa dibangunkan dalam 9 detik. Untuk chat khusus tim, awali pesanmu dengan /t atau /team. Kalau belum punya teman, ambil role Asia di channel roles di Discord resminya untuk mencari pemain satu wilayah."],
+      en: ["Playing with friends", "Form a party before you join a server so you travel together. Teammates show up on the compass if you carry a GPS, and a downed friend can be revived in 9 seconds. Start a message with /t or /team to use team chat. If you need teammates, pick your region in the roles channel on the official Discord."],
+    },
+    {
+      id: ["Hafalkan map lewat PDGuessr", "Discord resminya punya permainan sendiri bernama PDGuessr. Kamu melihat satu screenshot dari dalam game, lalu menebak lokasinya di map. Isinya 36 lokasi, dan City-13 menyusul."],
+      en: ["Learn the map with PDGuessr", "The official Discord has its own game called PDGuessr. You see an in-game screenshot and pinpoint where it is on the map. It has 36 locations, with City-13 planned."],
     },
     {
       id: ["Hati-hati dengan tawaran jual beli item", "Menukar item game dengan Robux atau uang dihukum ban 14 hari. Saat trade di dalam game, item cuma bisa dimasukkan satu per satu. Beberapa item yang muncul sekaligus adalah tanda penipuan, jadi batalkan."],

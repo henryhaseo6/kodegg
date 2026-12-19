@@ -332,6 +332,7 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-11T21:25:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "wipe is now out and a bit of extra content is coming in a few days\nnew code: xmas2026", kode: [{ code: "xmas2026", reward: "200 Delta Bux" }] },
     { waktu: "2026-10-09T11:34:00Z", teks: "0.62 (Free delta bux: halloween2026)\ncode: halloween2026", kode: [{ code: "halloween2026", reward: "Free delta bux" }] },
     { waktu: "2026-08-21T18:51:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "codes for free deltabux:\n\nFREE\nplsfix", kode: [{ code: "FREE", reward: "200 Delta Bux" }, { code: "plsfix", reward: "200 Delta Bux" }] },
+    { waktu: "2026-07-04T18:02:00Z", teks: "Promo code for 200 delta bux is: Summer2026", kode: [{ code: "Summer2026", reward: "200 delta bux" }] },
   ].map((e) => ({ game: "project-delta", platform: "roblox", server: "Vikings Community #announcements", url: null, dariTeks: true, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
