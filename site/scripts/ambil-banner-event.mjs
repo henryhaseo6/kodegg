@@ -14,7 +14,7 @@ import { semuaCatatan } from "../src/lib/catatan.mjs";
 import { eventTerdekat } from "../src/lib/banner-event.mjs";
 
 // Gambar teaser yang isinya cuma tanda tanya (Fish It! Natal, Throw An Egg Into Space): tak ada gunanya.
-const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003"]);
+const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973"]);
 
 const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/banner-event.json");
 const games = JSON.parse(readFileSync(join(SITUS, "../worker/data/roblox-codes.json"), "utf8")).games;

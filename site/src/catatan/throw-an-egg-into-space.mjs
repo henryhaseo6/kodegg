@@ -16,24 +16,25 @@ export default {
       en: "Arena order, how many players have made it, the rarest pet tiers, and the settings that save you time.",
     },
   },
-  diperbarui: "2026-12-19T13:10:00Z",
+  diperbarui: "2026-12-19T16:10:00Z",
   ringkas: {
     id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 12 Desember rekornya sudah 296 ribu pemain sekaligus.",
     en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 12 December its record was 296 thousand players at once.",
   },
   mendatang: [
     {
-      sampai: "2026-12-26T13:00:00Z",
-      id: ["UPDATE + ADMIN ABUSE mulai 19 Desember", "Dijadwalkan mulai pukul 21.00 WIB, dan event-nya tercatat sampai 26 Desember."],
-      en: ["UPDATE + ADMIN ABUSE from 19 December", "Scheduled to start at 14:00 UTC, with the event listed until 26 December."],
+      sampai: "2026-12-26T18:00:00Z",
+      id: ["Update berikutnya Sabtu, 26 Desember", "Event-nya dijadwalkan pukul 21.00 WIB, dan isinya masih dirahasiakan developer."],
+      en: ["The next update is on Saturday, 26 December", "The event is set for 14:00 UTC, and the developer is keeping its contents secret."],
     },
     {
-      sampai: "2026-12-26T18:00:00Z",
-      id: ["Event berikutnya 26 Desember", "Sudah dijadwalkan pukul 21.00 WIB, tapi isinya masih dirahasiakan developer."],
-      en: ["The next event is on 26 December", "It is already scheduled for 14:00 UTC, but the developer is keeping its contents secret."],
+      sampai: "2027-01-07T23:59:00Z",
+      id: ["Event Natal sampai 7 Januari", "Kumpulkan 500 hadiah untuk Gingerbread Titan. Versi GOLD-nya di 5.000, RAINBOW di 10.000, dan DARK MATTER di 20.000. Hadiah yang sudah kamu kumpulkan tidak direset."],
+      en: ["Christmas stays until 7 January", "Collect 500 presents for the Gingerbread Titan. GOLD comes at 5,000, RAINBOW at 10,000 and DARK MATTER at 20,000. Your presents were not reset."],
     },
   ],
   ejaan: [
+    { kode: "METEOR", id: "huruf besar semua", en: "all capitals" },
     { kode: "TOSSCREW", id: "TOSS dan CREW disambung tanpa spasi", en: "TOSS and CREW joined together, no space" },
     { kode: "HOHOHO", id: "HO ditulis tiga kali, tanpa spasi", en: "HO written three times, no space" },
     { kode: "70KLIKES", id: "angka 70, huruf K, lalu LIKES, semuanya disambung", en: "the number 70, the letter K, then LIKES, all joined together" },
@@ -62,6 +63,7 @@ export default {
         { nama: "The Desktop", id: "149 ribu pemain. Ditambahkan 12 Desember.", en: "149 thousand players. Added on 12 December." },
         { nama: "The PC", id: "91 ribu pemain. Ditambahkan 12 Desember.", en: "91 thousand players. Added on 12 December." },
         { nama: "???", id: "53 ribu pemain. Arena terakhir, ditambahkan 12 Desember.", en: "53 thousand players. The last arena, added on 12 December." },
+        { nama: { id: "Area Infinity", en: "Infinity areas" }, id: "Ada di ??? sejak 19 Desember: Earth Incursion, Twin Suns, Galaxy Collision, dan Black Hole, yang muncul dengan peluang 1 banding 200.", en: "Found at ??? since 19 December: Earth Incursion, Twin Suns, Galaxy Collision and the 1 in 200 Black Hole." },
       ],
     },
     {
@@ -73,9 +75,10 @@ export default {
       baris: [
         { nama: "Secret", id: "Pernah didapat 5,8 juta pemain.", en: "Hatched by 5.8 million players." },
         { nama: "Eternal", id: "Lebih langka daripada Secret. Pernah didapat 3,3 juta pemain.", en: "Rarer than Secret. Hatched by 3.3 million players." },
-        { nama: "Divine", id: "Tingkat paling langka. Pernah didapat 1,1 juta pemain.", en: "The rarest tier there is. Hatched by 1.1 million players." },
+        { nama: "Divine", id: "Tingkat paling langka yang punya badge. Pernah didapat 1,1 juta pemain.", en: "The rarest tier with its own badge. Hatched by 1.1 million players." },
         { nama: "Rainbow", id: "Varian warna yang punya badge sendiri. Rainbow Egg juga dijual di Present Shop.", en: "A variant with its own badge. The Present Shop also sells a Rainbow Egg." },
         { nama: "FROZEN", id: "Varian dari Blizzard, dengan hasil cash dan harga jual dua kali lipat.", en: "A variant from Blizzards that earns and sells for 2x." },
+        { nama: "Meteor", id: "Pet dari hujan meteor, dengan hasil cash 1,5 kali lipat.", en: "Pets from meteor showers, which earn 1.5x." },
         { nama: { id: "Ukuran raksasa", en: "Giant sizes" }, id: "COLOSSAL, TITANIC, dan BEHEMOTH. Salah satunya cukup untuk badge Big Game.", en: "COLOSSAL, TITANIC and BEHEMOTH. Any of them unlocks the Big Game badge." },
       ],
     },
@@ -104,8 +107,11 @@ export default {
         { nama: "Strength", id: "Didapat dengan mengangkat curl bar, supaya telurmu sampai ke arena yang lebih jauh. Update 6 dan 12 Desember menambah 43 bar baru.", en: "Comes from lifting curl bars, so your egg reaches further arenas. The 6 and 12 December updates added 43 new bars." },
         { nama: "Pet Index", id: "Melengkapinya memberi bonus cash permanen sampai +100%.", en: "Completing it gives a permanent cash boost of up to +100%." },
         { nama: "Daily Quests", id: "Tiga quest baru setiap hari, dengan hadiah cash, XP, dan BIG pet.", en: "Three new quests every day for cash, XP and a BIG pet." },
-        { nama: "Present Shop", id: "Tangkap hadiah selama melempar, lalu tukar dengan Rainbow Egg, Super Lucky Throws, pet FROZEN, atau cash.", en: "Catch presents while you throw, then spend them on a Rainbow Egg, Super Lucky Throws, a FROZEN pet or cash." },
-        { nama: "Blizzard", id: "Badai di seluruh server setiap 30 menit selama event-nya berjalan. Dua dari lima lemparan menghasilkan pet FROZEN.", en: "A server-wide storm every 30 minutes while the event runs. Two in five tosses come out FROZEN." },
+        { nama: "Present Shop", id: "Tangkap hadiah selama melempar, lalu tukar dengan Rainbow Egg, Super Lucky Throws, pet FROZEN, atau cash. Gingerbread Pen harganya 4.000 hadiah, dan satu pet besar yang berganti tiap minggu 3.000 hadiah.", en: "Catch presents while you throw, then spend them on a Rainbow Egg, Super Lucky Throws, a FROZEN pet or cash. The Gingerbread Pen costs 4,000 presents, and a big pet that changes every week costs 3,000." },
+        { nama: "Blizzard", id: "Badai di seluruh server sejam sekali, tepat di awal jam. Sebelum 19 Desember masih setiap 30 menit. Dua dari lima lemparan menghasilkan pet FROZEN.", en: "A server-wide storm once an hour, on the hour. It was every 30 minutes before 19 December. Two in five tosses come out FROZEN." },
+        { nama: { id: "Hujan meteor", en: "Meteor showers" }, id: "Setiap jam di menit 15, 30, dan 45.", en: "Every hour at :15, :30 and :45." },
+        { nama: "Stardust Egg", id: "Gratis di kandangmu setiap 12 jam. Isinya selalu HUGE, dan GOLD atau lebih bagus.", en: "Free at your pen every 12 hours, always HUGE and GOLD or better." },
+        { nama: { id: "Hadiah harian", en: "Daily prizes" }, id: "Tiga hadiah tiap hari, di 20, 60, dan 120 hadiah Natal.", en: "Three prizes a day, at 20, 60 and 120 presents." },
       ],
     },
     {
@@ -140,6 +146,13 @@ export default {
     en: ["Summarised from its official Roblox events and the update log on the", "official Throw An Egg Into Space Discord"],
   },
   update: [
+    { waktu: "2026-12-19T15:30:00Z", kode: ["METEOR", "70KLIKES"], besar: true,
+      rincian: {
+        id: ["Area Infinity: Earth Incursion, Twin Suns, Galaxy Collision, dan Black Hole di ???", "Isi: 15 pet baru, tab Infinity di Index, dan 2 bar baru bernama Zenith dan Ascendant", "Hujan meteor: tiap jam di menit 15, 30, dan 45, dengan pet yang menghasilkan 1,5 kali lipat", "Stardust Egg: gratis setiap 12 jam", "Natal: Gingerbread Titan menjadi hadiah Prize Track yang baru", "Blizzard: sekarang sejam sekali", "Low Graphics: untuk perangkat yang lemah"],
+        en: ["Infinity areas: Earth Incursion, Twin Suns, Galaxy Collision and the Black Hole at ???", "Contents: 15 new pets, an Infinity tab in the Index, and 2 new bars called Zenith and Ascendant", "Meteor showers: every hour at :15, :30 and :45, with pets that earn 1.5x", "Stardust Egg: free every 12 hours", "Christmas: the Gingerbread Titan is the new Prize Track pet", "Blizzards: now once an hour", "Low Graphics: smoother play on weaker devices"],
+      },
+      id: ["INFINITY UPDATE", "Update keempat, dengan empat area di ujung permainan dan hujan meteor."],
+      en: ["INFINITY UPDATE", "The fourth update, with four areas at the far end of the game and meteor showers."] },
     { waktu: "2026-12-19T04:03:00Z", kode: ["70KLIKES"],
       id: ["Kode 70 ribu like", "Deskripsi gamenya mengganti 60KLIKES dengan 70KLIKES."],
       en: ["The 70K likes code", "The game's description swapped 60KLIKES for 70KLIKES."] },
@@ -199,8 +212,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. Event 19 dan 26 Desember juga dijadwalkan hari Sabtu, pukul 21.00 WIB."],
-      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The 19 and 26 December events are both set for a Saturday at 14:00 UTC."],
+      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember, dan yang berikutnya Sabtu 26 Desember."],
+      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December, and the next one is set for Saturday 26 December."],
     },
     {
       id: ["Isi AUTO SELL dengan hati-hati", "Pilih tingkat yang sudah tidak kamu butuhkan, karena pet di bawahnya langsung terjual. Beri tanda hati pada pet yang ingin disimpan sebelum menjual dari tas."],
