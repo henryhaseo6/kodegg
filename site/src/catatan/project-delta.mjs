@@ -1,6 +1,8 @@
 // Catatan KodeGG untuk Project Delta (Roblox, Vikings Studio). Bahan: channel project-delta-updates
 // (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026) dan project-delta-rules di
-// Discord resmi Vikings Community (disalin pemilik situs 19 Des 2026), serta deskripsi resmi di Roblox.
+// Discord resmi Vikings Community, ditambah channel announcements (Januari 2024 sampai Desember 2026, dengan
+// beberapa bulan yang tidak ikut tersalin), semuanya disalin pemilik situs 19 Des 2026, serta deskripsi resmi
+// di Roblox.
 // Angka = yang TERAKHIR ditulis di patch log; developer mengakui tidak semua perubahan dicatat (0.28:
 // "forgot to note them down"), jadi halamannya menyarankan mencocokkan lewat inspect. Nama senjata,
 // item, boss, dan map verbatim. Tak ada yang diuji di dalam game.
@@ -17,22 +19,31 @@ export default {
       en: "Maps, bosses, keys, ammo damage, revive rules, and the things that can get your account banned.",
     },
   },
-  diperbarui: "2026-12-19T10:45:00Z",
+  diperbarui: "2026-12-19T10:54:00Z",
   ringkas: {
     id: "Project Delta adalah game tembak-menembak dan bertahan hidup di Roblox dari Vikings Studio, dengan latar dunia sesudah bencana pembangkit nuklir. Kamu mencari loot, melawan pemain lain dan boss, lalu keluar lewat titik exit. Kodenya memberi Delta Bux, mata uang untuk skin.",
     en: "Project Delta is a survival shooter on Roblox by Vikings Studio, set after a nuclear power plant disaster. You scavenge for loot, fight other players and bosses, then leave through an exit. Its codes give Delta Bux, the currency for skins.",
   },
-  mendatang: {
-    sampai: "2027-01-01T00:00:00Z",
-    id: ["Christmas truce sampai tahun baru", "Bandit bersikap ramah selama event Natal. Airdrop juga bertema XMAS, dengan peluang EDF gkit dua kali lipat."],
-    en: ["Christmas truce until new year", "Bandits are friendly during the Christmas event. Airdrops have an XMAS theme too, with double the chance of an EDF gkit."],
-  },
+  mendatang: [
+    {
+      sampai: "2027-01-01T00:00:00Z",
+      id: ["Christmas truce sampai tahun baru", "Bandit bersikap ramah selama event Natal. Airdrop juga bertema XMAS, dengan peluang EDF gkit dua kali lipat."],
+      en: ["Christmas truce until new year", "Bandits are friendly during the Christmas event. Airdrops have an XMAS theme too, with double the chance of an EDF gkit."],
+    },
+    {
+      sampai: "2027-01-03T00:00:00Z",
+      id: ["Winter Art Contest sebelum 3 Januari", "Kirim gambar buatanmu sendiri bertema musim dingin ke channel winter-art-contest di Discord resminya. Hadiahnya 170.000 Delta Bux untuk 10 pemenang, dan karya AI tidak diterima."],
+      en: ["Winter Art Contest before 3 January", "Post your own winter-themed art in the winter-art-contest channel on the official Discord. The prize pool is 170,000 Delta Bux for 10 winners, and AI art is not allowed."],
+    },
+  ],
   ejaan: [
-    { kode: "HALLOWEEN2026", id: "di patch log resminya ditulis dengan huruf kecil, halloween2026", en: "the official patch log writes it in lower case, halloween2026" },
+    { kode: "xmas2026", id: "huruf kecil semua, tanpa spasi", en: "all lower case, no space" },
+    { kode: "plsfix", id: "huruf kecil semua, satu kata", en: "all lower case, one word" },
+    { kode: "halloween2026", id: "developer menulisnya dengan huruf kecil semua, dan ejaan HALLOWEEN2026 bisa dicoba kalau ditolak", en: "the developer writes it in lower case, but try HALLOWEEN2026 if it is rejected" },
   ],
   ditolak: {
-    id: "Coba persis seperti tertulis, termasuk huruf besar dan kecilnya. Kode yang namanya dari event, seperti HALLOWEEN2026, bisa berhenti berlaku sesudah eventnya selesai.",
-    en: "Type the code exactly as written, including upper and lower case. Codes named after an event, such as HALLOWEEN2026, may stop working once the event is over.",
+    id: "Coba persis seperti tertulis, termasuk huruf besar dan kecilnya. Kode yang namanya dari event, seperti halloween2026, bisa berhenti berlaku sesudah eventnya selesai.",
+    en: "Type the code exactly as written, including upper and lower case. Codes named after an event, such as halloween2026, may stop working once the event is over.",
   },
   angka: [
     {
@@ -43,9 +54,9 @@ export default {
       },
       baris: [
         { nama: "Estonian Border", id: "Paling banyak 30 pemain, dan kamu bisa memilih lokasi spawn. Spawn di sisi timur baru terbuka sesudah quest TunnelToEast dari Tarmo selesai.", en: "Up to 30 players, with a choice of spawn locations. The east spawn only opens after you finish Tarmo's TunnelToEast quest." },
-        { nama: "City-13", id: "Map kota sejak Maret 2025, dijaga paling banyak 12 occupant soldiers dan 8 scavs. BTR yang tiba di sini menurunkan 4 occupant soldiers lagi.", en: "The city map, added in March 2025, with up to 12 occupant soldiers and 8 scavs. A BTR that arrives here drops off 4 more occupant soldiers." },
+        { nama: "City-13", id: "Map kota sejak Maret 2025, dijaga paling banyak 12 occupant soldiers dan 8 scavs. Jangan pakai EDF flare di sini, karena pesawatnya tidak akan datang.", en: "The city map, added in March 2025, with up to 12 occupant soldiers and 8 scavs. Don't use an EDF flare here, because the plane won't come." },
         { nama: "Metro Tunnels", id: "Map bawah tanah sejak Mei 2026. Ada penyergapan dan jebakan yang muncul acak, serta transport teleporters untuk berpindah tempat.", en: "The underground map, added in May 2026. Ambushes and traps appear at random, and transport teleporters move you around." },
-        { nama: "Metro PVP", id: "Versi Metro untuk melawan pemain, sejak Agustus 2026. Leaderboard PVP dan PVE dihitung terpisah.", en: "The player-versus-player Metro, added in August 2026. PVP and PVE leaderboards are counted separately." },
+        { nama: "Metro PVP", id: "Versi Metro untuk melawan pemain, sejak Agustus 2026. Terbuka sesudah quest Red Bunker dari Tarmo selesai.", en: "The player-versus-player Metro, added in August 2026. It unlocks after Tarmo's Red Bunker quest." },
         { nama: "Gun Game", id: "Mode ronde cepat dengan papan peringkat sendiri, sejak Januari 2026.", en: "A quick round-based mode with its own leaderboard, added in January 2026." },
         { nama: "Veteran servers", id: "Khusus pemain dengan waktu main 75 jam ke atas.", en: "Only for players with 75 or more hours played." },
       ],
@@ -63,7 +74,7 @@ export default {
         { nama: "Scav King", id: "Datang bersama City-13, lengkap dengan Scav King's Crown dan Scav King's Chestplate. Patch 0.5 mengembalikan pool key ke boss ini.", en: "Arrived with City-13, along with the Scav King's Crown and Scav King's Chestplate. Patch 0.5 put the pool key back on him." },
         { nama: "Grif", id: "Boss Gallery Mall sejak patch 0.6.", en: "The Gallery Mall boss, added in patch 0.6." },
         { nama: "Death", id: "Boss yang muncul di update musim gugur 2025 dan 2026.", en: "A boss from the autumn updates of 2025 and 2026." },
-        { nama: "BTR-80", id: "Kendaraan lapis baja dengan 1.200 health.", en: "An armored vehicle with 1,200 health." },
+        { nama: "BTR-80", id: "Kendaraan lapis baja dengan 1.200 health. Saat tiba di City-13, BTR menurunkan 4 occupant soldiers.", en: "An armored vehicle with 1,200 health. When it arrives at City-13 it drops off 4 occupant soldiers." },
         { nama: "MI-24V", id: "Helikopter dengan 750 health, pilotnya 90. Rotornya baru bisa dirusak dengan armor pen 30 ke atas.", en: "A helicopter with 750 health and a pilot with 90. You need at least 30 armor pen to damage its rotors." },
       ],
     },
@@ -148,14 +159,15 @@ export default {
         { nama: { id: "Musuh di Airfield", en: "Airfield enemies" }, id: "Muncul lagi sesudah 20 menit.", en: "They respawn after 20 minutes." },
         { nama: { id: "Harga jual", en: "Selling price" }, id: "Mengikuti durability, dan trader menolak item yang rusak berat. Nilainya terlihat di menu inspect.", en: "Based on durability, and traders refuse heavily damaged items. The value shows up in the inspect menu." },
         { nama: { id: "Barang barter", en: "Barter items" }, id: "NPC Boss membelinya dengan harga 0,71 kali, sedangkan NPC lain 0,6 kali.", en: "The NPC called Boss buys them at 0.71x, while every other NPC pays 0.6x." },
+        { nama: { id: "Memberi item ke teman", en: "Giving items to friends" }, id: "Pakai trade. Sejak Agustus 2026 item tidak bisa dijatuhkan di lobby.", en: "Use a trade. Items can't be dropped in the lobby since August 2026." },
         { nama: "Vault", id: "Rubles di vault bisa langsung dipakai belanja di lobby. Patch 0.6 menambah 10 tingkat upgrade.", en: "Rubles can be spent straight from the vault in the lobby. Patch 0.6 added 10 more upgrade tiers." },
       ],
     },
     {
-      judul: { id: "Setelan HP, controller, dan PC", en: "Mobile, controller and PC settings" },
+      judul: { id: "Setelan HP, konsol, dan PC", en: "Mobile, console and PC settings" },
       ket: {
-        id: "Project Delta bisa dimainkan dengan controller sejak November 2024 dan di HP sejak Oktober 2025.",
-        en: "Project Delta has supported controllers since November 2024 and mobile since October 2025.",
+        id: "Project Delta ada di Xbox dan PlayStation sejak November 2024, dan di HP sejak Oktober 2025.",
+        en: "Project Delta has been on Xbox and PlayStation since November 2024, and on mobile since October 2025.",
       },
       baris: [
         { nama: { id: "Tombol di HP", en: "Mobile buttons" }, id: "Letak tombol dasar bisa diubah di settings. Ada juga tombol khusus untuk quick loot, membagi item, dan mengganti sight.", en: "The basic button layout can be changed in settings. There are also buttons for quick loot, splitting items and cycling sights." },
@@ -163,17 +175,19 @@ export default {
         { nama: "Controller", id: "Ada aim assist.", en: "Aim assist is included." },
         { nama: { id: "Aim dan lean", en: "Aim and lean" }, id: "Keduanya bisa dijadikan toggle, jadi tombolnya tidak perlu ditahan.", en: "Both can be set to toggle, so you don't have to hold the button." },
         { nama: { id: "Tahan napas", en: "Holding your breath" }, id: "Berjalan otomatis sejak patch 0.65.", en: "Automatic since patch 0.65." },
+        { nama: { id: "Kalau game terasa berat", en: "If the game feels slow" }, id: "Matikan body rendering di settings untuk menaikkan FPS.", en: "Turn off body rendering in settings for more FPS." },
+        { nama: "Cassette Player", id: "Suara dari pemain lain bisa dimatikan semuanya di settings.", en: "You can mute every other player's cassette in settings." },
         { nama: "FOV", id: "Bisa diatur dari 60 sampai 90.", en: "Adjustable from 60 to 90." },
       ],
     },
     {
       judul: { id: "Yang bisa membuat akun kena ban", en: "What can get you banned" },
       ket: {
-        id: "Dari channel aturan di Discord resminya, yang diposting Februari 2024. Ban sementara tidak bisa diajukan banding, dan empat kali dalam 6 bulan menjadi ban permanen.",
-        en: "From the rules channel on the official Discord, posted in February 2024. Temporary bans can't be appealed, and four within 6 months lead to a permanent ban.",
+        id: "Dari channel aturan di Discord resminya, dengan perubahan terakhir November 2026. Ban sementara tidak bisa diajukan banding, dan empat kali dalam 6 bulan menjadi ban permanen.",
+        en: "From the rules channel on the official Discord, last changed in November 2026. Temporary bans can't be appealed, and four within 6 months lead to a permanent ban.",
       },
       baris: [
-        { nama: { id: "1 hari", en: "1 day" }, id: "Satu tim dengan cheater tanpa sadar, atau memutar audio yang terlalu keras di Cassette Player.", en: "Unknowingly teaming with a cheater, or playing overly loud audio on the Cassette Player." },
+        { nama: { id: "1 hari", en: "1 day" }, id: "Satu tim dengan cheater tanpa sadar (tidak masuk hitungan empat kali itu), atau memutar audio yang terlalu keras di Cassette Player.", en: "Unknowingly teaming with a cheater (not counted towards those four), or playing overly loud audio on the Cassette Player." },
         { nama: { id: "7 hari", en: "7 days" }, id: "Stream sniping, menyebut nama cheat atau bercanda soal memakai cheat, dan bersembunyi di celah map di bawah air.", en: "Stream sniping, naming cheats or joking about using them, and abusing the voids under the water." },
         { nama: { id: "14 hari", en: "14 days" }, id: "Menukar item dengan Robux atau uang, sengaja bermain dengan cheater, dan mengubah client, termasuk menghilangkan rumput.", en: "Trading items for Robux or money, knowingly playing with cheaters, and client modifications, including removing the grass." },
         { nama: { id: "30 hari", en: "30 days" }, id: "Menggandakan item atau memakai hasilnya, menipu lewat bug trade, memakai bug revive, dan menyebarkan bug.", en: "Duping or knowingly using duped items, scamming with trade glitches, using the revive glitch, and sharing bugs." },
@@ -181,11 +195,25 @@ export default {
         { nama: { id: "Yang diperbolehkan", en: "What is allowed" }, id: "Crosshair tambahan dan mengubah gamma.", en: "Crosshairs and changing your gamma." },
       ],
     },
+    {
+      judul: { id: "Laporan, banding, dan keamanan akun", en: "Reports, appeals and account safety" },
+      ket: {
+        id: "Cara kerja laporan dan banding menurut pengumuman resminya.",
+        en: "How reports and appeals work, according to the official announcements.",
+      },
+      baris: [
+        { nama: { id: "Melaporkan cheater", en: "Reporting a cheater" }, id: "Tombolnya ada di layar kematian, sesudah kamu bermain 24 jam. Kirim rekaman videonya lewat channel support-ingame di Discord resminya.", en: "The button is on the death screen once you have 24 hours of playtime. Send your recording through the support-ingame channel on the official Discord." },
+        { nama: { id: "Mengajukan banding", en: "Appealing a ban" }, id: "Lewat server Discord Vikings Appeals & Disputes. Untuk ban dari anti-cheat kamu harus punya klip kejadiannya, kalau tidak tiketnya ditolak.", en: "Through the Vikings Appeals & Disputes Discord server. For an anti-cheat ban you need a clip of the incident, or the ticket will be denied." },
+        { nama: { id: "Loot hilang karena bug", en: "Loot lost to a bug" }, id: "Bisa diganti kalau kamu punya rekaman videonya. Aturan lengkapnya ada di channel inventory-refunds.", en: "It can be refunded if you have it on video. The full policy is in the inventory-refunds channel." },
+        { nama: { id: "Berbagi akun", en: "Sharing accounts" }, id: "Kalau akun yang kamu pinjamkan kena ban, Roblox bisa ikut memblokir akun utamamu. Developer tidak bisa membatalkannya.", en: "If an account you shared gets banned, Roblox may ban your main account too. The developers can't undo that." },
+        { nama: "PC check", id: "Tolak kalau ada pemain yang meminta melihat isi komputermu. Menolak tidak pernah membuatmu kena ban.", en: "Refuse if another player asks to look through your computer. You are never in danger of a ban for saying no." },
+      ],
+    },
   ],
   sumberUpdate: {
     url: "https://discord.gg/projectdelta",
-    id: ["Diringkas dari patch log di", "Discord resmi Vikings Community"],
-    en: ["Summarised from the patch log on the", "official Vikings Community Discord"],
+    id: ["Diringkas dari patch log dan pengumuman di", "Discord resmi Vikings Community"],
+    en: ["Summarised from the patch log and announcements on the", "official Vikings Community Discord"],
   },
   update: [
     { waktu: "2026-12-16T21:35:00Z", kode: [],
@@ -198,14 +226,14 @@ export default {
       },
       id: ["Natal 0.66", "Event Natal dimulai, empat hari sesudah patch musim dinginnya."],
       en: ["Christmas 0.66", "The Christmas event began, four days after the winter patch."] },
-    { waktu: "2026-12-11T20:54:00Z", kode: [], besar: true,
+    { waktu: "2026-12-11T20:54:00Z", kode: ["xmas2026"], besar: true,
       rincian: {
-        id: ["Map: tema musim dingin", "Konten baru: SCAR-H, UH-1, Frosted Tarts, dan dudukan SRO rendah dan tinggi", "Scope: rendering diperbarui, dan tahan napas berjalan otomatis", "RPG-7: damage disetel ulang, dan bidikan 350 meter dihapus", "Quest: hadiah dan tugas harian serta mingguan disesuaikan", "Perbaikan: progress quest survive tidak lagi hilang sesudah mati"],
-        en: ["Map: a winter theme", "New content: SCAR-H, UH-1, Frosted Tarts, and low and tall SRO mounts", "Scopes: updated rendering, and holding your breath is automatic", "RPG-7: damage was rebalanced and the 350 meter sight zero removed", "Quests: daily and weekly rewards and tasks were adjusted", "Fix: survive quest progress is no longer lost after dying"],
+        id: ["Wipe: inventory semua pemain dimulai dari nol", "Map: tema musim dingin", "Konten baru: SCAR-H, UH-1, Frosted Tarts, dan dudukan SRO rendah dan tinggi", "Scope: rendering diperbarui, dan tahan napas berjalan otomatis", "RPG-7: damage disetel ulang, dan bidikan 350 meter dihapus", "Quest: hadiah dan tugas harian serta mingguan disesuaikan", "Perbaikan: progress quest survive tidak lagi hilang sesudah mati"],
+        en: ["Wipe: every inventory started from zero", "Map: a winter theme", "New content: SCAR-H, UH-1, Frosted Tarts, and low and tall SRO mounts", "Scopes: updated rendering, and holding your breath is automatic", "RPG-7: damage was rebalanced and the 350 meter sight zero removed", "Quests: daily and weekly rewards and tasks were adjusted", "Fix: survive quest progress is no longer lost after dying"],
       },
       id: ["Patch musim dingin 0.65", "Patch besar pertama sesudah dua bulan, dengan senjata baru dan map bersalju."],
       en: ["Winter patch 0.65", "The first big patch in two months, with new weapons and snowy maps."] },
-    { waktu: "2026-10-09T10:53:00Z", kode: ["HALLOWEEN2026"],
+    { waktu: "2026-10-09T10:53:00Z", kode: ["halloween2026"],
       id: ["Halloween skin crate 0.62", "Patch kecil dengan crate skin Halloween dan kode Delta Bux gratis."],
       en: ["Halloween skin crate 0.62", "A small patch with a Halloween skin crate and a code for free Delta Bux."] },
     { waktu: "2026-10-02T18:58:00Z", kode: [], besar: true,
@@ -224,10 +252,10 @@ export default {
     { waktu: "2026-08-24T02:03:00Z", kode: [],
       id: ["Groza dan trading dibenahi", "Patch 0.6a dan 0.6b mengurangi recoil Groza, menambah slot trade, dan mulai memasang sistem anti-dupe. Semua grip sedikit dilemahkan."],
       en: ["Groza and trading changes", "Patches 0.6a and 0.6b lowered the Groza's recoil, added more trade slots, and started an anti dupe system. All grips were nerfed slightly."] },
-    { waktu: "2026-08-21T17:26:00Z", kode: [], besar: true,
+    { waktu: "2026-08-21T17:26:00Z", kode: ["FREE", "plsfix"], besar: true, video: { id: "IB49RpVdPvY", judul: "Project Delta: Metro Pt. II" },
       rincian: {
-        id: ["Map: Metro PVP", "Boss: Grif di Gallery Mall", "Musuh: VOLK operators dan Rogue wastelanders", "Senjata: Nagant Revolver dan Groza, ditambah lima grip dan stock baru", "Pelindung: Pantsir-3 Vest dan GP-7 Gas Mask", "Vault: 10 tingkat upgrade baru", "Anti-cheat: cheater sekarang bisa diblokir per perangkat"],
-        en: ["Map: Metro PVP", "Boss: Grif in the Gallery Mall", "Enemies: VOLK operators and Rogue wastelanders", "Weapons: Nagant Revolver and Groza, plus five new grips and stocks", "Protection: Pantsir-3 Vest and GP-7 Gas Mask", "Vault: 10 more upgrade tiers", "Anti-cheat: cheaters can now be banned by hardware id"],
+        id: ["Wipe: inventory semua pemain dimulai dari nol", "Map: Metro PVP", "Boss: Grif di Gallery Mall", "Musuh: VOLK operators dan Rogue wastelanders", "Senjata: Nagant Revolver dan Groza, ditambah lima grip dan stock baru", "Pelindung: Pantsir-3 Vest dan GP-7 Gas Mask", "Vault: 10 tingkat upgrade baru", "Anti-cheat: cheater sekarang bisa diblokir per perangkat"],
+        en: ["Wipe: every inventory started from zero", "Map: Metro PVP", "Boss: Grif in the Gallery Mall", "Enemies: VOLK operators and Rogue wastelanders", "Weapons: Nagant Revolver and Groza, plus five new grips and stocks", "Protection: Pantsir-3 Vest and GP-7 Gas Mask", "Vault: 10 more upgrade tiers", "Anti-cheat: cheaters can now be banned by hardware id"],
       },
       id: ["Metro part 2", "Patch 0.6 membawa map khusus PVP, boss baru, dan banyak barang barter."],
       en: ["Metro part 2", "Patch 0.6 brought a dedicated PVP map, a new boss and many barter items."] },
@@ -250,10 +278,10 @@ export default {
     { waktu: "2026-04-09T19:47:00Z", kode: [],
       id: ["Senjata terlihat di badan", "Patch 0.555 menampilkan senjata yang sedang tidak dipegang di badan karakter, serta menambah Romanian AKM Grip dan elcan Specter."],
       en: ["Visible holsters", "Patch 0.555 shows the weapons you aren't holding on your character, and added the Romanian AKM Grip and elcan Specter."] },
-    { waktu: "2026-02-25T14:25:00Z", kode: [], besar: true,
+    { waktu: "2026-02-27T20:02:00Z", kode: [], besar: true,
       rincian: {
-        id: ["Loot: seluruh tabel loot disetel ulang, kunci lebih langka", "Spawn timur: baru terbuka lewat quest TunnelToEast", "Boss: waktu munculnya dihitung sejak boss terakhir mati", "Senjata: TOZ-106, bagian baru untuk FAL, dan magazine FAL isi 30", "Purple serum: menghapus jejak panas dari REAP-IR", "Delta Bux: gratis untuk yang bergabung dengan grup Vikings"],
-        en: ["Loot: every loot table was rebalanced and keys became rarer", "East spawn: opens through the TunnelToEast quest", "Bosses: the spawn timer starts when the last one dies", "Weapons: TOZ-106, new FAL parts and a 30-round FAL mag", "Purple serum: removes your heat signature from the REAP-IR", "Delta Bux: free for joining the Vikings group"],
+        id: ["Wipe: inventory semua pemain dimulai dari nol", "Loot: seluruh tabel loot disetel ulang, kunci lebih langka", "Spawn timur: baru terbuka lewat quest TunnelToEast", "Boss: waktu munculnya dihitung sejak boss terakhir mati", "Senjata: TOZ-106, bagian baru untuk FAL, dan magazine FAL isi 30", "Purple serum: menghapus jejak panas dari REAP-IR", "Delta Bux: gratis untuk yang bergabung dengan grup Vikings"],
+        en: ["Wipe: every inventory started from zero", "Loot: every loot table was rebalanced and keys became rarer", "East spawn: opens through the TunnelToEast quest", "Bosses: the spawn timer starts when the last one dies", "Weapons: TOZ-106, new FAL parts and a 30-round FAL mag", "Purple serum: removes your heat signature from the REAP-IR", "Delta Bux: free for joining the Vikings group"],
       },
       id: ["Penyeimbangan besar 0.55", "Loot, spawn, dan urutan quest awal diatur ulang."],
       en: ["Big rebalance 0.55", "Loot, spawns and the order of early quests were changed."] },
@@ -280,8 +308,8 @@ export default {
       en: ["Dragon Slayer sword", "Patch 0.505 added this sword through a quest, plus a new skin crate. The helicopter's weak spots also became easier to penetrate."] },
     { waktu: "2025-10-10T15:05:00Z", kode: [], besar: true,
       rincian: {
-        id: ["HP: Project Delta bisa dimainkan di HP", "Inventory: sistemnya ditulis ulang", "Tim: posisi teman muncul di kompas kalau kamu punya GPS", "Boss: Death kembali", "City-13: jumlah occupant soldiers dan scavs dikurangi", "Tema: musim gugur"],
-        en: ["Mobile: Project Delta became playable on phones", "Inventory: the system was rewritten", "Team: teammates show on the compass if you have a GPS", "Boss: Death returned", "City-13: fewer occupant soldiers and scavs", "Theme: autumn"],
+        id: ["Wipe: inventory semua pemain dimulai dari nol", "HP: Project Delta bisa dimainkan di HP", "Inventory: sistemnya ditulis ulang", "Tim: posisi teman muncul di kompas kalau kamu punya GPS", "Boss: Death kembali", "City-13: jumlah occupant soldiers dan scavs dikurangi", "Tema: musim gugur"],
+        en: ["Wipe: every inventory started from zero", "Mobile: Project Delta became playable on phones", "Inventory: the system was rewritten", "Team: teammates show on the compass if you have a GPS", "Boss: Death returned", "City-13: fewer occupant soldiers and scavs", "Theme: autumn"],
       },
       id: ["Mobile Support 0.5", "Salah satu patch terbesar, dengan lebih dari 50 script yang dikerjakan ulang."],
       en: ["Mobile Support 0.5", "One of the biggest patches, with more than 50 scripts reworked."] },
@@ -298,16 +326,16 @@ export default {
       },
       id: ["Estonian Border Expansion", "Patch 0.45 memperluas map lama dengan lima lokasi."],
       en: ["Estonian Border Expansion", "Patch 0.45 expanded the original map with five locations."] },
-    { waktu: "2025-03-14T18:36:00Z", kode: [], besar: true,
+    { waktu: "2025-03-14T18:36:00Z", kode: [], besar: true, video: { id: "M727zkl0sDw", judul: "Project Delta City-13 Trailer" },
       rincian: {
-        id: ["Map: City-13", "Boss: Scav King", "Senjata: FN FAL dan ADAR 2-15", "Serum: kuning, hijau, dan merah", "Akses: kartu Level 3 dan Level 6, serta Keychain", "Loot: barang bisa muncul di luar kotak"],
-        en: ["Map: City-13", "Boss: Scav King", "Weapons: FN FAL and ADAR 2-15", "Serums: yellow, green and red", "Access: Level 3 and Level 6 cards, plus the Keychain", "Loot: items can spawn outside containers"],
+        id: ["Wipe: inventory semua pemain dimulai dari nol", "Map: City-13", "Boss: Scav King", "Senjata: FN FAL dan ADAR 2-15", "Serum: kuning, hijau, dan merah", "Akses: kartu Level 3 dan Level 6, serta Keychain", "Loot: barang bisa muncul di luar kotak"],
+        en: ["Wipe: every inventory started from zero", "Map: City-13", "Boss: Scav King", "Weapons: FN FAL and ADAR 2-15", "Serums: yellow, green and red", "Access: Level 3 and Level 6 cards, plus the Keychain", "Loot: items can spawn outside containers"],
       },
       id: ["City-13", "Patch 0.4 menambah map baru, dua NPC, dan quest baru."],
       en: ["City-13", "Patch 0.4 added a new map, two NPCs and new quests."] },
     { waktu: "2024-11-29T15:02:00Z", kode: [],
-      id: ["Dukungan controller", "Patch 0.34 membuat Project Delta bisa dimainkan dengan controller, lengkap dengan aim assist."],
-      en: ["Controller support", "Patch 0.34 made Project Delta playable with a controller, aim assist included."] },
+      id: ["Hadir di Xbox dan PlayStation", "Patch 0.34 membawa Project Delta ke konsol, dengan dukungan controller dan aim assist."],
+      en: ["Xbox and PlayStation release", "Patch 0.34 brought Project Delta to consoles, with controller support and aim assist."] },
     { waktu: "2024-10-04T14:24:00Z", kode: [],
       id: ["Event Blood moon", "Patch 0.33 membawa event Blood moon, scope yang bisa diatur zoomnya, dan penunjuk arah ke NPC serta titik exit."],
       en: ["Blood moon event", "Patch 0.33 brought the Blood moon event, variable zoom scopes, and waypoint hints to NPCs and exits."] },
@@ -317,7 +345,7 @@ export default {
     { waktu: "2024-05-17T14:46:00Z", kode: [],
       id: ["Quest harian dan mingguan", "Patch 0.31 menambah quest harian dan mingguan, sniper R700, MK12, MK23, dan REAP-IR thermal sight."],
       en: ["Daily and weekly quests", "Patch 0.31 added daily and weekly quests, the R700 sniper, MK12, MK23 and the REAP-IR thermal sight."] },
-    { waktu: "2024-03-01T17:38:00Z", kode: [],
+    { waktu: "2024-03-02T17:09:00Z", kode: [],
       id: ["Boss Bulldozer dan PKM", "Patch 0.3 menambah boss yang kemudian disebut Dozer, senjata PKM, dan kaki patah karena jatuh."],
       en: ["Bulldozer boss and PKM", "Patch 0.3 added the boss later called Dozer, the PKM, and leg fractures from falling."] },
     { waktu: "2023-12-06T19:37:00Z", kode: [],
@@ -357,26 +385,31 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Delta Bux dan skin tidak ikut terhapus", "Developer menulis bahwa skin dan Delta Bux tetap disimpan saat ada reset. Yang bisa kembali ke nol adalah inventory dan item yang tidak permanen, jadi hadiah kode tidak perlu buru-buru dihabiskan."],
-      en: ["Delta Bux and skins survive a wipe", "The developer says skins and delta currency are kept when the game resets. Inventories and non-permanent items may be reset, so there is no rush to spend what a code gave you."],
+      id: ["Delta Bux dan skin aman saat wipe", "Wipe mengembalikan inventory dan item yang tidak permanen ke nol, tapi skin dan Delta Bux tetap disimpan. Jadi hadiah kode tidak perlu buru-buru dihabiskan."],
+      en: ["Delta Bux and skins survive a wipe", "A wipe resets inventories and non-permanent items, but skins and Delta Bux are kept. There is no rush to spend what a code gave you."],
     },
     {
       soal: "kode",
-      id: ["Delta Bux gratis selain dari kode", "Sejak patch 0.55 pada Februari 2026, pemain yang bergabung dengan grup Vikings di Roblox juga mendapat Delta Bux gratis."],
-      en: ["Free Delta Bux without a code", "Since patch 0.55 in February 2026, players who join the Vikings group on Roblox also get free in-game currency."],
+      id: ["Delta Bux gratis selain dari kode", "Sejak patch 0.55 pada Februari 2026, pemain yang bergabung dengan grup Vikings di Roblox juga mendapat Delta Bux gratis. Ide skin yang diterima di channel skin-ideas di Discord resminya dihargai 5.000 sampai 10.000 Delta Bux, asalkan digambar sendiri tanpa AI."],
+      en: ["Free Delta Bux without a code", "Since patch 0.55 in February 2026, players who join the Vikings group on Roblox also get free in-game currency. Skin ideas accepted through the skin-ideas channel on the official Discord earn 5,000 to 10,000 Delta Bux, as long as you draw them yourself without AI."],
     },
     {
       soal: "update",
-      id: ["Patch besar datang tiap 6 sampai 13 minggu", "Enam patch besar keluar sepanjang 2026, pada 17 Januari, 25 Februari, 29 Mei, 21 Agustus, 2 Oktober, dan 11 Desember. Perbaikan kecil biasanya menyusul dalam beberapa hari, dan update event seperti Natal bisa datang di antaranya."],
-      en: ["A big patch every 6 to 13 weeks", "Six big patches came out in 2026, on 17 January, 25 February, 29 May, 21 August, 2 October and 11 December. Small fixes usually follow within days, and event updates such as Christmas can land in between."],
+      id: ["Patch besar datang tiap 6 sampai 13 minggu", "Enam patch besar keluar sepanjang 2026, pada 17 Januari, 27 Februari, 29 Mei, 21 Agustus, 2 Oktober, dan 11 Desember. Perbaikan kecil biasanya menyusul dalam beberapa hari, dan update event seperti Natal bisa datang di antaranya."],
+      en: ["A big patch every 6 to 13 weeks", "Six big patches came out in 2026, on 17 January, 27 February, 29 May, 21 August, 2 October and 11 December. Small fixes usually follow within days, and event updates such as Christmas can land in between."],
     },
     {
-      id: ["Bermain bersama teman", "Pasang party sebelum masuk server supaya kalian berangkat bersama. Teman satu tim muncul di kompas kalau kamu membawa GPS, dan teman yang tumbang bisa dibangunkan dalam 9 detik."],
-      en: ["Playing with friends", "Form a party before you join a server so you travel together. Teammates show up on the compass if you carry a GPS, and a downed friend can be revived in 9 seconds."],
+      soal: "update",
+      id: ["Wipe jatuh di hari Jumat", "Wipe terakhir pada 11 Desember 2026, dan tanggal berikutnya belum diumumkan. Sebelumnya ada wipe pada 21 Agustus dan 27 Februari 2026, 10 Oktober dan 14 Maret 2025, serta 29 November dan 4 Oktober 2024. Semuanya hari Jumat, dan di Indonesia jatuhnya Jumat malam sampai Sabtu dini hari."],
+      en: ["Wipes land on a Friday", "The latest wipe was on 11 December 2026, and the next date has not been announced. Earlier ones came on 21 August and 27 February 2026, 10 October and 14 March 2025, and 29 November and 4 October 2024, all of them Fridays."],
     },
     {
-      id: ["Hati-hati dengan tawaran jual beli item", "Menukar item game dengan Robux atau uang dihukum ban 14 hari. Pakai sistem trade di dalam game, dan periksa lagi isinya sebelum menekan setuju."],
-      en: ["Be careful with item sale offers", "Trading in-game items for Robux or money means a 14-day ban. Use the in-game trade system, and check the contents again before you accept."],
+      id: ["Bermain bersama teman", "Pasang party sebelum masuk server supaya kalian berangkat bersama. Teman satu tim muncul di kompas kalau kamu membawa GPS, dan teman yang tumbang bisa dibangunkan dalam 9 detik. Untuk chat khusus tim, awali pesanmu dengan /t atau /team."],
+      en: ["Playing with friends", "Form a party before you join a server so you travel together. Teammates show up on the compass if you carry a GPS, and a downed friend can be revived in 9 seconds. Start a message with /t or /team to use team chat."],
+    },
+    {
+      id: ["Hati-hati dengan tawaran jual beli item", "Menukar item game dengan Robux atau uang dihukum ban 14 hari. Saat trade di dalam game, item cuma bisa dimasukkan satu per satu. Beberapa item yang muncul sekaligus adalah tanda penipuan, jadi batalkan."],
+      en: ["Be careful with item sale offers", "Trading in-game items for Robux or money means a 14-day ban. In an in-game trade, items can only be added one at a time. Several items appearing at once is a sign of a scam, so cancel it."],
     },
   ],
   gambar: [],
