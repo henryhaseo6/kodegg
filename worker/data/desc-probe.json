@@ -18230,7 +18230,7 @@
   "appreciated": {
    "tulis": "appreciated",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-21",
+   "terakhir": "2026-12-19",
    "awal": true
   },
   "110k": {
@@ -37519,7 +37519,7 @@
   "playstyles": {
    "tulis": "playstyles",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-21",
+   "terakhir": "2026-12-19",
    "awal": true
   },
   "ultimates": {
@@ -38994,7 +38994,7 @@
   "nonstop": {
    "tulis": "nonstop",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-23",
+   "terakhir": "2026-12-19",
    "awal": true
   },
   "transform": {
@@ -40088,7 +40088,7 @@
   "playstyles": {
    "tulis": "playstyles",
    "pertama": 1791158723779,
-   "terakhir": "2026-10-21"
+   "terakhir": "2026-12-19"
   },
   "costume": {
    "tulis": "Costume",
@@ -47196,7 +47196,7 @@
   "nonstop": {
    "tulis": "nonstop",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-23",
+   "terakhir": "2026-12-19",
    "awal": true
   },
   "multiverse": {
@@ -48616,6 +48616,16 @@
    "tulis": "themed",
    "pertama": 1797023192472,
    "terakhir": "2026-12-16"
+  },
+  "elves": {
+   "tulis": "elves",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "fireworks": {
+   "tulis": "fireworks",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
   }
  },
  "final-swarm": {
@@ -59945,7 +59955,7 @@
   "appreciated": {
    "tulis": "appreciated",
    "pertama": 1786071856434,
-   "terakhir": "2026-10-21"
+   "terakhir": "2026-12-19"
   },
   "favorites": {
    "tulis": "favorites",
@@ -64120,7 +64130,7 @@
   "newborn": {
    "tulis": "NEWBORN",
    "pertama": 1793448427527,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-12-19"
   },
   "babies": {
    "tulis": "Babies",
@@ -64165,7 +64175,7 @@
   "bathe": {
    "tulis": "Bathe",
    "pertama": 1795194359234,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-19"
   },
   "interactions": {
    "tulis": "Interactions",
@@ -64230,6 +64240,56 @@
   "remove": {
    "tulis": "remove",
    "pertama": 1796403971212,
+   "terakhir": "2026-12-19"
+  },
+  "teen": {
+   "tulis": "teen",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "personalities": {
+   "tulis": "personalities",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "emotions": {
+   "tulis": "emotions",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "crawl": {
+   "tulis": "crawl",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "milestones": {
+   "tulis": "milestones",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "resort": {
+   "tulis": "RESORT",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "sleds": {
+   "tulis": "sleds",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "gondolas": {
+   "tulis": "gondolas",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "aboard": {
+   "tulis": "aboard",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "express": {
+   "tulis": "Express",
+   "pertama": 1797707300495,
    "terakhir": "2026-12-19"
   }
  },
@@ -81425,7 +81485,7 @@
   "playstyles": {
    "tulis": "playstyles",
    "pertama": 1789653892484,
-   "terakhir": "2026-10-21"
+   "terakhir": "2026-12-19"
   },
   "moonlight": {
    "tulis": "Moonlight",
@@ -88091,7 +88151,7 @@
   "appreciated": {
    "tulis": "appreciated",
    "pertama": 1791908001693,
-   "terakhir": "2026-10-21"
+   "terakhir": "2026-12-19"
   }
  },
  "roll-your-height": {
@@ -89145,6 +89205,32 @@
   "decides": {
    "tulis": "decides",
    "pertama": 1792555527753,
+   "terakhir": "2026-12-19"
+  },
+  "wemby": {
+   "tulis": "Wemby",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  },
+  "booker": {
+   "tulis": "Booker",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "luka": {
+   "tulis": "Luka",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "signature": {
+   "tulis": "signature",
+   "pertama": 1797707300495,
+   "terakhir": "2026-12-19"
+  },
+  "unranked": {
+   "tulis": "Unranked",
+   "pertama": 1797707300495,
    "terakhir": "2026-12-19"
   }
  },
@@ -90573,6 +90659,11 @@
   "algebraic": {
    "tulis": "Algebraic",
    "pertama": 1792724723338,
+   "terakhir": "2026-12-19"
+  },
+  "nonstop": {
+   "tulis": "nonstop",
+   "pertama": 1797707300495,
    "terakhir": "2026-12-19"
   }
  },
@@ -106668,7 +106759,7 @@
   "extraordinary": {
    "tulis": "extraordinary",
    "pertama": 1795802794762,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-19"
   },
   "fellow": {
    "tulis": "fellow",
@@ -106678,12 +106769,12 @@
   "adventurers": {
    "tulis": "adventurers",
    "pertama": 1795802794762,
-   "terakhir": "2026-11-29"
+   "terakhir": "2026-12-19"
   },
   "given": {
    "tulis": "given",
    "pertama": 1795802794762,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-19"
   }
  },
  "aura-x": {

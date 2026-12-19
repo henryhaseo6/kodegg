@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T18:18:48.694Z",
+ "updatedAt": "2026-12-19T19:10:54.851Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -32,6 +32,38 @@
     "isi": {
      "id": "Santa Claws mengambil teman-temanmu. Selamatkan mereka dari Santa dan para elf jahat untuk mendapat hadiah terbatas yang unik.",
      "en": "Santa Claws is taking your friends. Rescue them from Santa and his evil elves to earn unique limited rewards."
+    }
+   }
+  ],
+  "a-dusty-trip": [
+   {
+    "id": "1581472116401488747",
+    "waktu": "2026-12-13T00:45:34.881Z",
+    "url": "https://www.roblox.com/events/3207364506818839122",
+    "jenis": "update",
+    "judul": {
+     "id": "Mode Whiteout dan class baru untuk musim dingin di Dusty Trip",
+     "en": "Whiteout mode and new class for winter in Dusty Trip"
+    },
+    "isi": {
+     "id": "Mode baru Whiteout menantang pemain untuk bertahan hidup di musim dingin. Update ini juga menambahkan class, item, dan perbaikan kualitas hidup baru.",
+     "en": "The new Whiteout mode challenges players to survive the winter. The update also adds a new class, items, and quality-of-life improvements."
+    }
+   }
+  ],
+  "adoptme": [
+   {
+    "id": "1582547844311687433",
+    "waktu": "2026-12-16T00:00:08.401Z",
+    "url": "https://www.roblox.com/events/7282924164214817326",
+    "jenis": "event",
+    "judul": {
+     "id": "Event 2D Tuesday dengan 2X Bucks dan XP",
+     "en": "2D Tuesday event with 2X Bucks and XP"
+    },
+    "isi": {
+     "id": "Event kalender ini memberi 2X Bucks dan XP di tiga waktu: 12:00am Pacific, 8:00am Pacific, dan 4:00pm Pacific. Semua pemain mendapat 2D Kitty sementara; 20 Needs pada 2D Kitty memberi 2D Box.",
+     "en": "This calendar event gives 2X Bucks and XP at three times: 12:00am Pacific, 8:00am Pacific, and 4:00pm Pacific. All players get a temporary 2D Kitty; completing 20 Needs on it earns a 2D Box."
     }
    }
   ],
@@ -252,6 +284,70 @@
     }
    }
   ],
+  "ball-vs-ball": [
+   {
+    "id": "1581823033344542426",
+    "waktu": "2026-12-14T00:00:00.000Z",
+    "url": "https://www.roblox.com/events/9172103731131581200",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal dengan bola Legendary gratis di Ball vs Ball",
+     "en": "Christmas event with a free Legendary Ball in Ball vs Ball"
+    },
+    "isi": {
+     "id": "Pemain bisa check in untuk mendapat Legendary Ball eksklusif Natal. Snowflakes bisa dikumpulkan lewat pertandingan untuk membuka bola baru.",
+     "en": "Players can check in to get an exclusive Christmas Legendary Ball. Snowflakes can be collected by playing matches to unlock new balls."
+    }
+   }
+  ],
+  "banana-eats": [
+   {
+    "id": "1583544438385420159",
+    "waktu": "2026-12-18T18:00:14.944Z",
+    "url": "https://www.roblox.com/events/7892305499392180843",
+    "jenis": "update",
+    "judul": {
+     "id": "Season Rewards baru di update berikutnya",
+     "en": "New Season Rewards in the next update"
+    },
+    "isi": {
+     "id": "Pemain dapat membuka hingga 12 hadiah dengan bermain, termasuk 6 hadiah eksklusif. Menemukan kado dapat membuka tingkatan Season Rewards lebih cepat.",
+     "en": "Players can unlock up to 12 prizes by playing, including 6 exclusives. Finding presents helps unlock Season Rewards tiers faster."
+    }
+   }
+  ],
+  "basketballzero": [
+   {
+    "id": "1583899313174741622",
+    "waktu": "2026-12-19T17:30:23.687Z",
+    "url": "https://www.roblox.com/events/5161113913191957176",
+    "jenis": "update",
+    "judul": {
+     "id": "New Mythic Style dan tutorial baru untuk Basketball Zero",
+     "en": "New Mythic Style, new tutorial, and better Daily Quest rewards"
+    },
+    "isi": {
+     "id": "Update ini menambahkan Style baru dan Mythic Style baru, tutorial baru, hadiah Daily Quest yang lebih baik, serta Limited Shop.",
+     "en": "This update adds a new Style and a new Mythic Style, a new tutorial, better Daily Quest rewards, and a Limited Shop."
+    }
+   }
+  ],
+  "blair": [
+   {
+    "id": "1581732569497174819",
+    "waktu": "2026-12-13T18:00:31.738Z",
+    "url": "https://www.roblox.com/events/2466295776513491572",
+    "jenis": "event",
+    "judul": {
+     "id": "Advent Calendar XMAS: 12 hari kotak hadiah bertema Natal",
+     "en": "XMAS Advent Calendar: 12 days of Christmas gift boxes"
+    },
+    "isi": {
+     "id": "Advent Calendar hadir selama 12 hari dengan kotak hadiah bertema Natal, skin van, Krampus, dan event spesial.",
+     "en": "The Advent Calendar runs for 12 days with XMAS themed gift boxes, van skins, Krampus, and a special event."
+    }
+   }
+  ],
   "blockspin": [
    {
     "id": "1583219777848897004",
@@ -281,6 +377,22 @@
     "isi": {
      "id": "Update 5 menghadirkan jalan tol beku yang bisa dikendarai serta MAP QUESTS baru. Daftar perubahan lengkap tersedia di dalam game.",
      "en": "Update 5 adds a frozen motorway to drive on and new MAP QUESTS. The full update log is available in game."
+    }
+   }
+  ],
+  "bluelock": [
+   {
+    "id": "1583906887802982771",
+    "waktu": "2026-12-19T18:00:29.619Z",
+    "url": "https://www.roblox.com/events/8081589922737291863",
+    "jenis": "update",
+    "judul": {
+     "id": "Update baru Blue Lock Rivals dengan gerakan dan cutscene baru",
+     "en": "New Blue Lock Rivals update adds new moves and cutscenes"
+    },
+    "isi": {
+     "id": "Update baru ini menghadirkan gerakan baru, cutscene baru, dan lainnya, dengan perubahan QOL.",
+     "en": "This new update brings new moves, cutscenes, and more, with QOL changes."
     }
    }
   ],
@@ -361,6 +473,22 @@
     "isi": {
      "id": "Pembaruan ini membuka dunia Buccaneer Bay dengan tiga zona baru, 45 ikan baru, rod dan bait baru, serta mata uang Doubloons. Dunia ini terbuka setelah mencapai Rebirth 2.",
      "en": "This update opens Buccaneer Bay with three new zones, 45 new fish, new rods and baits, and the new currency Doubloons. It is unlocked by reaching Rebirth 2."
+    }
+   }
+  ],
+  "clover-retribution": [
+   {
+    "id": "1581785454293439810",
+    "waktu": "2026-12-13T21:30:40.456Z",
+    "url": "https://www.roblox.com/events/6397308704749912851",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Grimoire: VFX baru, level kekuatan, dan 7 trait baru",
+     "en": "Grimoire Expansion: refreshed VFX, new power levels, and 7 new traits"
+    },
+    "isi": {
+     "id": "Grimoire mendapat VFX yang diperbarui dan level kekuatan baru untuk tiap grimoire. Ada 7 rollable traits baru, perbaikan, optimasi, serta sinergi devil magic dan spirit magic.",
+     "en": "Each grimoire gets refreshed VFX and a new power level. There are 7 new rollable traits, fixes, optimization, devil magic synergies and buffs, and spirit magic synergies."
     }
    }
   ],
@@ -599,6 +727,22 @@
     }
    }
   ],
+  "dubai-rp": [
+   {
+    "id": "1583918154718390449",
+    "waktu": "2026-12-19T18:45:15.861Z",
+    "url": "https://www.roblox.com/events/4666850091135533666",
+    "jenis": "update",
+    "judul": {
+     "id": "Travel & Family Update: bayi, keluarga, dan destinasi musim dingin",
+     "en": "Travel & Family Update: babies, families, and a winter destination"
+    },
+    "isi": {
+     "id": "Pembaruan ini menambahkan sistem bayi yang bisa diadopsi dan dibesarkan dari baru lahir hingga remaja, sistem keluarga dengan Family XP dan peningkatan, serta destinasi musim dingin dengan ski, sled, gondola, dan Winter Express.",
+     "en": "This update adds a realistic baby system where players adopt and raise children from newborn to teen, a family system with Family XP and upgrades, and a winter destination with skiing, sleds, gondolas, and the Winter Express."
+    }
+   }
+  ],
   "elemental-magic-arena": [
    {
     "id": "1583483977728209837",
@@ -760,6 +904,22 @@
     }
    }
   ],
+  "growagarden": [
+   {
+    "id": "1581423104507673246",
+    "waktu": "2026-12-12T21:30:49.535Z",
+    "url": "https://www.roblox.com/events/4206968263883752073",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Part 2: event Natal, tanaman dan pet baru",
+     "en": "Christmas Part 2: Christmas event, new plants and pets"
+    },
+    "isi": {
+     "id": "Update ini memperkenalkan Christmas Event baru, berbagai aktivitas, cara menggunakan pet di kebun Natal, serta tanaman, pet, pagar, dan hadiah baru.",
+     "en": "This update adds the new Christmas Event, various activities, a way to use pets in your Christmas garden, plus new plants, pets, fence and rewards."
+    }
+   }
+  ],
   "hi3": [
    {
     "id": "1583448072577486909",
@@ -809,6 +969,22 @@
     }
    }
   ],
+  "idle-mafia-game": [
+   {
+    "id": "1583725604238121634",
+    "waktu": "2026-12-19T06:00:08.249Z",
+    "url": "https://www.roblox.com/events/7419589888802161252",
+    "jenis": "event",
+    "judul": {
+     "id": "Global Boss Teddy Flamma: kalahkan bersama pemain lain",
+     "en": "Global Boss Teddy Flamma: defeat together with other players"
+    },
+    "isi": {
+     "id": "Pemain bekerja sama mengalahkan global boss Teddy Flamma untuk peluang mendapatkan hadiah ultra-langka.",
+     "en": "Players work together to defeat the global boss Teddy Flamma for a chance at ultra-rare prizes."
+    }
+   }
+  ],
   "illegal-soccer": [
    {
     "id": "1583184754227331890",
@@ -852,6 +1028,22 @@
     "isi": {
      "id": "Update ini menambah varian Hired Hunter dan Register move baru, serta perubahan balance.",
      "en": "This update adds new Hired Hunter variants and new Register moves, along with balance changes."
+    }
+   }
+  ],
+  "launch-things-and-people": [
+   {
+    "id": "1583922018695631193",
+    "waktu": "2026-12-19T19:00:37.105Z",
+    "url": "https://www.roblox.com/events/4285505451256316465",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Natal: desain ulang map, mainan dan alat baru",
+     "en": "Christmas update: redesigned map, new toys and tools"
+    },
+    "isi": {
+     "id": "Update ini mendesain ulang map, menambahkan mainan dan alat baru, memperbaiki bug, serta konten baru.",
+     "en": "This update redesigns the map, adds new toys and tools, fixes bugs, and adds new content."
     }
    }
   ],
@@ -902,6 +1094,22 @@
     }
    }
   ],
+  "military-tycoon": [
+   {
+    "id": "1583876775753706081",
+    "waktu": "2026-12-19T16:00:50.347Z",
+    "url": "https://www.roblox.com/events/6600226097137320715",
+    "jenis": "event",
+    "judul": {
+     "id": "Toko Gunmas festive: kendaraan dan skin bertema Natal",
+     "en": "Gunmas Shop: festive vehicles and skins"
+    },
+    "isi": {
+     "id": "Kumpulkan Candy Canes lalu tukarkan dengan kendaraan festive, skin jet, dan senjata. Hanya tersedia dalam waktu terbatas.",
+     "en": "Earn Candy Canes and spend them on festive vehicles, jet skins, and weapons. Available for a limited time only."
+    }
+   }
+  ],
   "mini-war": [
    {
     "id": "1581385196127965300",
@@ -935,6 +1143,20 @@
    }
   ],
   "murder-mystery-duels": [
+   {
+    "id": "1583922008076106443",
+    "waktu": "2026-12-19T19:00:34.573Z",
+    "url": "https://www.roblox.com/events/6993506995770884880",
+    "jenis": "update",
+    "judul": {
+     "id": "Part 2 Natal, Fuse Machine, dan lengan orang pertama",
+     "en": "Christmas Part 2, Fuse Machine, and first-person arms"
+    },
+    "isi": {
+     "id": "Fuse Machine memungkinkan penggabungan senjata dengan peluang mendapat senjata Natal. Lengan kini tampil saat tool dipasang di sudut pandang orang pertama.",
+     "en": "The Fuse Machine lets players fuse weapons for a chance at Christmas weapons. Arms now show when a tool is equipped in first person."
+    }
+   },
    {
     "id": "1581747630466841677",
     "waktu": "2026-12-13T19:00:22.553Z",
@@ -1042,6 +1264,38 @@
     "isi": {
      "id": "Versi V1.6 Crimson Vows and Final Bows dijadwalkan rilis pada 23 Desember dengan karakter S-Class terbatas Nitsa dan Ellie. Profil karakter Nitsa juga diperkenalkan.",
      "en": "Version V1.6 Crimson Vows and Final Bows launches on December 23 with the new Limited S-Class characters Nitsa and Ellie. The character profile of Nitsa is also introduced."
+    }
+   }
+  ],
+  "petsim99": [
+   {
+    "id": "1583891664077360641",
+    "waktu": "2026-12-19T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/3751005519043756604",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal: hadiah SANTA dan pet Titanic ARCANE MIRACLE CAT baru",
+     "en": "Christmas event: SANTA gifts and NEW Titanic ARCANE MIRACLE CAT"
+    },
+    "isi": {
+     "id": "Event Natal memberi hadiah gratis dari SANTA, akses ke SANTA'S WORKSHOP, luck RAINBOW, MEGA PRESENT untuk seluruh server, dan dekorasi pohon. Login pada CHRISTMAS DAY juga memberi hadiah gratis.",
+     "en": "The Christmas event offers free gifts from SANTA, access to SANTA'S WORKSHOP, RAINBOW luck, a MEGA PRESENT for the whole server, and tree decorating. Logging in on CHRISTMAS DAY also gives a free gift."
+    }
+   }
+  ],
+  "power-lifters": [
+   {
+    "id": "1581460672397730268",
+    "waktu": "2026-12-13T00:00:06.418Z",
+    "url": "https://www.roblox.com/events/4365484574661280305",
+    "jenis": "update",
+    "judul": {
+     "id": "Beban 600KG dan bar baru di Power Lifters",
+     "en": "600KG weight and new bar in Power Lifters"
+    },
+    "isi": {
+     "id": "Beban 600KG dan bar baru hadir di game ini. Bagian kedua Arm Wrestling juga ikut dirilis dengan hadiah baru.",
+     "en": "A 600KG weight and a new bar are added to the game. Section 2 of Arm Wrestling is also released with new rewards."
     }
    }
   ],
@@ -1235,6 +1489,23 @@
     }
    }
   ],
+  "restaurant-tycoon-3": [
+   {
+    "id": "1583514187564038758",
+    "waktu": "2026-12-18T16:00:02.586Z",
+    "url": "https://www.roblox.com/events/2844121390337098309",
+    "jenis": "update",
+    "sampai": "2026-12-18",
+    "judul": {
+     "id": "Lima statue avatar, GamePass Custom Statues, dan perbaikan bug",
+     "en": "Five avatar statues, Custom Statues game pass, and bug fixes"
+    },
+    "isi": {
+     "id": "Update yang dirilis 18 Desember 2026 pukul 16:00 UTC menambahkan lima statue avatar di bagian Art, GamePass Custom Statues, UI upgrade staf baru, ikon Delivery Drivers di menu Staff, serta perbaikan bug Security Guard dan tutorial.",
+     "en": "The update released 18 December 2026 at 16:00 UTC adds five avatar statues in the Art section, the Custom Statues game pass, a new staff upgrade UI, a Delivery Drivers icon in the Staff menu, and fixes for Security Guard and tutorial arrow bugs."
+    }
+   }
+  ],
   "ride-storm": [
    {
     "id": "1583906882412847102",
@@ -1344,6 +1615,22 @@
     "isi": {
      "id": "Senjata kini bisa disesuaikan dengan skin, stiker, dan attachment.",
      "en": "Weapons can now be customised with skins, stickers and attachments."
+    }
+   }
+  ],
+  "slap-battles": [
+   {
+    "id": "1583529400380312268",
+    "waktu": "2026-12-18T17:00:29.604Z",
+    "url": "https://www.roblox.com/events/4399705717253210808",
+    "jenis": "update",
+    "judul": {
+     "id": "Sarung tangan Peppermint dan rework Command glove",
+     "en": "Peppermint glove and Command glove rework"
+    },
+    "isi": {
+     "id": "Sarung tangan non-musiman Peppermint bisa didapat dan dipakai sepanjang tahun. Update ini juga menghadirkan rework untuk Command glove.",
+     "en": "The non-seasonal Peppermint glove can be obtained and used all year round. This update also brings a rework of the Command glove."
     }
    }
   ],
@@ -1588,6 +1875,22 @@
     }
    }
   ],
+  "tower-defense-simulator": [
+   {
+    "id": "1583529355241250742",
+    "waktu": "2026-12-18T17:00:18.842Z",
+    "url": "https://www.roblox.com/events/8966165720809472673",
+    "jenis": "event",
+    "judul": {
+     "id": "Krampus Revenge’s Revenge bagian 1 dimulai",
+     "en": "Krampus Revenge’s Revenge Part 1 of 2 begins"
+    },
+    "isi": {
+     "id": "Event Winter 2023 kembali dengan musuh yang dimodernisasi, penyeimbangan baru, advent calendar, dan skin edisi terbatas bagi yang ikut.",
+     "en": "The 2023 Winter event returns with modernized enemies, fresh balancing, an advent calendar, and a limited time skin for participants."
+    }
+   }
+  ],
   "tower-defense-x": [
    {
     "id": "1581385194324863848",
@@ -1652,6 +1955,22 @@
     }
    }
   ],
+  "volleyballlegends": [
+   {
+    "id": "1583884195770833190",
+    "waktu": "2026-12-19T16:30:19.417Z",
+    "url": "https://www.roblox.com/events/2831134670052262666",
+    "jenis": "event",
+    "judul": {
+     "id": "TIMESKIP KYAMO dan TIMESKIP HINTO kembali sebelum Natal",
+     "en": "TIMESKIP KYAMO and TIMESKIP HINTO return before Christmas"
+    },
+    "isi": {
+     "id": "TIMESKIP KYAMO dan TIMESKIP HINTO kembali dan bisa didapat sebelum 23 Desember. Luck diperpanjang selama Natal.",
+     "en": "TIMESKIP KYAMO and TIMESKIP HINTO are back and can be obtained before December 23rd. Luck is extended all Christmas long."
+    }
+   }
+  ],
   "wake-up-an-animal": [
    {
     "id": "1582804691107911798",
@@ -1665,6 +1984,54 @@
     "isi": {
      "id": "Empat dunia baru, yaitu Coral Kingdom, Sakura Shrine, Inferno Forge, dan Storm Citadel, masing-masing berisi empat pet baru. Echo Rain menaikkan latihan Breath, Echo Sandstorm menaikkan income pen, dan Echo Aurora memberi keduanya di base.",
      "en": "Four new worlds, Coral Kingdom, Sakura Shrine, Inferno Forge, and Storm Citadel, each hide four new pets. Echo Rain boosts Breath training, Echo Sandstorm boosts pen income, and Echo Aurora gives both bonuses at the base."
+    }
+   }
+  ],
+  "wanted": [
+   {
+    "id": "1583907014361417745",
+    "waktu": "2026-12-19T18:00:59.793Z",
+    "url": "https://www.roblox.com/events/7804819026405884567",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Liburan 2026 dengan mobil dan senjata baru",
+     "en": "2026 Holiday Update with new cars and weapons"
+    },
+    "isi": {
+     "id": "Ada 3 mobil dan 2 senjata baru yang terbatas, serta 31 hadiah eksklusif yang bisa dibeli dengan Snowflakes. Christmas Bag bisa dibuka dengan mencari elf, dan Santa's Airdrop bisa diambil sekali per jam.",
+     "en": "There are 3 new limited cars and 2 new weapons, plus 31 exclusive rewards that can be bought with Snowflakes. The Christmas Bag unlocks by finding the elves, and Santa's Airdrop can be collected once per hour."
+    }
+   }
+  ],
+  "war-tycoon": [
+   {
+    "id": "1583891826379728787",
+    "waktu": "2026-12-19T17:00:38.696Z",
+    "url": "https://www.roblox.com/events/8519855195023344252",
+    "jenis": "event",
+    "judul": {
+     "id": "Winter Map tersedia untuk waktu terbatas",
+     "en": "Winter Map available for a limited time"
+    },
+    "isi": {
+     "id": "Map Winter di War Tycoons hadir untuk waktu terbatas.",
+     "en": "The Winter Map arrives in War Tycoons for a limited time."
+    }
+   }
+  ],
+  "wheelie-life": [
+   {
+    "id": "1581400327625522905",
+    "waktu": "2026-12-12T20:00:19.103Z",
+    "url": "https://www.roblox.com/events/5148320452516643376",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Natal: map bersalju, motor baru, dan season pass",
+     "en": "Christmas update: snowy map, new bikes, and season pass"
+    },
+    "isi": {
+     "id": "Update ini menambahkan map bersalju, motor baru, season pass, dan admin abuse.",
+     "en": "This update adds a snowy map, new bikes, a season pass, and admin abuse."
     }
    }
   ],
@@ -2001,10 +2368,10 @@
   "1583423579751248588": "a8151fd2149d",
   "1583892769787740334": "538d91bb5f5a",
   "1583906768932093324": "a7e7e2fe9295",
-  "1583906905146112403": "94f2dd87cab4",
+  "1583906905146112403": "2bd87944cd83",
   "1583906769611855489": "75f1d1c76789",
   "1583906763571721888": "bb1928aa881c",
-  "1583907014361417745": "a6b97d606be1",
+  "1583907014361417745": "d307a433d7b2",
   "1583906882412847102": "5cfdf76e1660",
   "1583905365782237764": "cd03e714d92a",
   "1583604965237306562": "4d50a18d91f9",
@@ -2020,6 +2387,40 @@
   "1583903211503478064": "001c85ac65d5",
   "1582789496897257111": "26171945a9ce",
   "1583574822897526680": "cb948cfe5997",
-  "1582517624363993516": "852d9c221770"
+  "1582517624363993516": "852d9c221770",
+  "1583891904553193175": "ba77abcac098",
+  "1582547844311687433": "befa7e349a23",
+  "1583884195770833190": "9c765ca2ff10",
+  "1583891664077360641": "0490b6b0d739",
+  "1583891664077029194": "dd6377716e3a",
+  "1583529355241250742": "dd86a5f086ac",
+  "1583906887802982771": "ef3d9584882a",
+  "1583918154718390449": "7e7cb4e33d99",
+  "1582880194409873362": "fb3345529672",
+  "1581423104507673246": "04b8582107d2",
+  "1583921996406904071": "cadee3ede1b3",
+  "1581472116401488747": "efd0bcdd28e4",
+  "1583529400380312268": "d6eee5642f80",
+  "1583899313174741622": "fec38427d76d",
+  "1583891826379728787": "3711e2fb271b",
+  "1581430630674157542": "e34bc3bf3b08",
+  "1583922008076106443": "1e3fa44f2d4e",
+  "1583514187564038758": "c59755feda6c",
+  "1581823033344542426": "aee5c70d3122",
+  "1581460672397730268": "92ed489283ad",
+  "1581762857639652346": "d5e16dd87333",
+  "1581431748125322400": "260153f9c048",
+  "1581400327625522905": "e86fa583d807",
+  "1583891687813346830": "0f36cdf7393b",
+  "1581785454293439810": "537dbc50bc47",
+  "1583878537360758810": "7771b7fac507",
+  "1583876775753706081": "cf4e4f89dafe",
+  "1583725604238121634": "87170521300e",
+  "1583544438385420159": "328f4777eb87",
+  "1583518017999797359": "09a8c8e7dd89",
+  "1582291361196093351": "27e4d0890aa6",
+  "1581732569497174819": "478ac4ba1f40",
+  "1583922018695631193": "400ca6b92f41",
+  "1583921940413548251": "9df99394d932"
  }
 }

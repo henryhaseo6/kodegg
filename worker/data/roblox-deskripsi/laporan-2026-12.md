@@ -2278,3 +2278,100 @@ Kode:
 
 **Tanpa kode & tanpa catatan (2):** KILLSTREAK (berubah +14/−10 baris) · Toilet Tower Defense (berubah +4/−4 baris)
 
+## 2026-12-19 19:08 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Dubai RP · 25745 pemain · [deskripsi](https://www.roblox.com/games/122485613019196/)
+Versi 2026-12-19 19:03 UTC · berubah +20/−13 baris
+  + `🏡 Build your dream home, raise a family, adopt adorable pets, drive luxury supercars & explore the world with friends! ✨ Live your story!`
+  + `👶 RAISE A BABY & WINTER UPDATE! ❄️`
+  + `🍼 Adopt a baby & watch them grow from newborn to teen!`
+  + `💕 Discover unique personalities, emotions & realistic needs`
+  + `🛁 Feed, bathe, dress & care for your little ones`
+  + `👣 Experience their first crawl & special milestones`
+  + `👕 NEW custom clothing for companions!`
+  + `⏸️ Control or pause their growth!`
+  + `👨‍👩‍👧‍👦 CREATE YOUR OWN FAMILY!`
+  + `❤️ Share & raise children together with friends`
+  + `⭐ Level up your family & unlock exclusive upgrades!`
+  + `✈️ TRAVEL TO THE WINTER RESORT! ❄️`
+  − `🏡 Build your dream home, 👨‍👩‍👧 raise a family, 🐾 adopt adorable pets, 🚗 drive supercars, 🛍️ shop with friends, 🎡 visit attractions, `
+  − `❄️ WINTER HAS ARRIVED! ❄️`
+  − `☃️ Realistic snow & snowfall`
+  − `🛷 Sledding with friends & companions`
+  − `❄️ Snowballs, snowmen & snow butterflies`
+  − `🚜 Drive snowplows & clear the roads`
+  − `🏡 New houses & luxury mansions`
+  − `🚗 New vehicles & adorable pets`
+  − `🎨 New winter props, tools & furniture`
+  − `📞 Fixed phone calling & doorbells`
+  − `☀️ Prefer sunshine? Select the sun in Weather to remove all snow!`
+  − `Enjoy a magical winter with your friends and family! ❤️`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem yang bisa diketik, hanya ajakan dan daftar fitur.
+
+### Grimoires Era · 4528 pemain · [deskripsi](https://www.roblox.com/games/120299741604934/)
+Versi 2026-12-19 19:03 UTC · berubah +13/−13 baris
+  + `✨ Grimoire Era 🪄`
+  + `🌌 Your Power. Your Journey. Your Legacy.`
+  + `🔮 Enter a magical universe filled with mysteries, extraordinary powers, and endless adventures. Forge your own path and become a legendary `
+  + `🪄 UNLEASH YOUR TRUE POTENTIAL!`
+  + `⚡ Unique Magic - Discover and master Common, Ancient, and Primordial Magic.`
+  + `⚔️ Epic Battles - Fight dangerous enemies and challenge powerful bosses.`
+  + `🌍 Open World - Explore unique regions, uncover secrets, and collect rare rewards.`
+  + `🤝 Party System - Team up with friends and grow stronger together!`
+  + `👥 30 Players Per Server - Explore a world filled with other adventurers.`
+  + `📈 Your Own Journey - Discover different ways to progress and develop your character.`
+  + `🔥 Power is not given. It is earned.`
+  + `⭐ Like and favorite the game to support future updates!`
+  − `✨ Era dos Grimórios 🪄`
+  − `🌌 Seu Poder. Sua Jornada. Seu Legado.`
+  − `🔮 Entre em um universo mágico repleto de mistérios, poderes extraordinários e aventuras sem fim. Forje seu próprio caminho e torne-se um ma`
+  − `🪄 LIBERE SEU VERDADEIRO POTENCIAL!`
+  − `⚡ Magia Única - Descubra e domine a Magia Comum, Antiga e Primordial.`
+  − `⚔️ Batalhas Épicas - Lute contra inimigos perigosos e desafie chefes poderosos.`
+  − `🌍 Mundo Aberto - Explore regiões únicas, descubra segredos e colete recompensas raras.`
+  − `🤝 Sistema de Grupo - Junte-se a amigos e fortaleça-se juntos!`
+  − `👥 30 jogadores por servidor - Explore um mundo cheio de outros aventureiros.`
+  − `📈 Sua Própria Jornada - Descubra diferentes maneiras de progredir e desenvolver seu personagem.`
+  − `🔥 O poder não é dado. É conquistado.`
+  − `⭐ Curta e adicione o jogo aos favoritos para apoiar futuras atualizações!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem, hanya ajakan like, favorite, dan join komunitas.
+
+### NBA Heroes · 1375 pemain · [deskripsi](https://www.roblox.com/games/126424052816775/)
+Versi 2026-12-19 19:03 UTC · berubah +7/−9 baris
+  + `!!! BEST PLAYED WITH FRIENDS !!!`
+  + `⚡ 3v3, 2v2, and 1v1.`
+  + `👍 Like and ⭐ favorite for CODES new PLAYERS every update!`
+  + `🏀 Play as REAL NBA players. Wemby. KD. Booker. Ant. Luka.`
+  + `🔥 Every NBA Hero comes with signature moves and abilities`
+  + `🏆 Ranked, Unranked, Park. TONS of ways to play.`
+  + `🎁 Free rewards EVERY SINGLE DAY`
+  − `LIKE FOR MORE CODES!`
+  − `⚠️THIS GAME IS A NEW RELEASE, ALL IMPROVEMENT FEEDBACK APPRECIATED!`
+  − `🎮 The Official NBA and NBA Players Experience on Roblox! Play as your favorite NBA Players!`
+  − `🏀 Fast-paced 3v3 basketball games built for speed, skill, and nonstop action.`
+  − `Quick matches, tight courts, and constant pressure — every possession matters, and every move can break ankles.`
+  − `🔥 Play as and level up your own official NBA PLAYER styles!`
+  − `Unlock unique abilities and discover different playstyles to dominate the court with confidence and flair.`
+  − `🏆 Play your way.`
+  − `Team up with friends or go head-to-head against tough opponents — no luck, no shortcuts. Only skill decides who runs the court.`
+Kode: tidak ada
+Catatan AI: Kalimat 'Like and favorite for CODES new PLAYERS every update' tidak menuliskan kode yang bisa disalin, jadi tidak diambil.
+
+### Wanted · 14143 pemain · [deskripsi](https://www.roblox.com/games/14438406081/)
+Versi 2026-12-19 19:03 UTC · berubah +5/−5 baris
+  + `🎄2026 Holiday event is live!`
+  + `🎁 Collect presents for holiday loot!`
+  + `🏎️ 3 new limited cars and 2 new weapons!`
+  + `💰 Find the elves to unlock the Christmas Bag!`
+  + `🧨 Join us on New Year's Eve for special fireworks!`
+  − `☢️ New bunker robbery!`
+  − `🎖️ New military career!`
+  − `🚓 Two new military cars + new heli!`
+  − `🔫 4 new weapons!`
+  − `❄️ Winter themed map!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem; 'Christmas Bag' dan 'presents' adalah item event, bukan kode.
+
