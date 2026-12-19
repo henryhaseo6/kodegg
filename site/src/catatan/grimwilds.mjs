@@ -15,10 +15,10 @@ export default {
       en: "Stats, races, gear and skill order for each class, drawn from 22 player builds on the official Discord.",
     },
   },
-  diperbarui: "2026-12-19T08:26:00Z",
+  diperbarui: "2026-12-19T18:30:00Z",
   ringkas: {
-    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer membagikan delapan kode di minggu pertamanya. Yang berbatas waktu cuma bertahan 2 jam sampai 4 hari, jadi tukar kode baru secepatnya.",
-    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer shared eight codes in the first week. The time-limited ones only lasted between 2 hours and 4 days, so redeem new codes quickly.",
+    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer membagikan sembilan kode di minggu pertamanya. Yang berbatas waktu cuma bertahan 2 jam sampai 4 hari, jadi tukar kode baru secepatnya.",
+    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer shared nine codes in the first week. The time-limited ones only lasted between 2 hours and 4 days, so redeem new codes quickly.",
   },
   mendatang: [
     {
@@ -28,11 +28,12 @@ export default {
     },
     {
       sampai: "2026-12-26T00:00:00Z",
-      id: ["Kode berikutnya di 20 ribu like", "Sejak rilis, kode baru keluar setiap target like tercapai: 5K, 8K, 12K, lalu 16K pada 18 Desember."],
-      en: ["Next code at 20K likes", "Since launch, a new code has come out at every like goal: 5K, 8K, 12K, then 16K on 18 December."],
+      id: ["Kode berikutnya di 25 ribu like", "Sejak rilis, kode baru keluar setiap target like tercapai: 5K, 8K, 12K, 16K, lalu 20K pada 20 Desember dini hari WIB."],
+      en: ["Next code at 25K likes", "Since launch, a new code has come out at every like goal: 5K, 8K, 12K, 16K, then 20K on 19 December."],
     },
   ],
   ejaan: [
+    { kode: "20KLIKES", id: "angka 20, huruf K, lalu LIKES", en: "the number 20, the letter K, then LIKES" },
     { kode: "16KLIKES", id: "angka 16, huruf K, lalu LIKES", en: "the number 16, the letter K, then LIKES" },
     { kode: "1MVISITS", id: "diawali angka 1, bukan huruf I. Versi lamanya, 1MLIKES, salah ketik dan sudah diganti", en: "starts with the number 1, not the letter I. The earlier 1MLIKES was a typo and has been replaced" },
   ],
@@ -125,8 +126,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES dan 1MVISITS 4 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, dan 5KLIKES diumumkan tanpa batas waktu."],
-      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES and 1MVISITS 4 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1 and 5KLIKES were announced without an end date."],
+      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, dan 1MVISITS 4 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, dan 5KLIKES diumumkan tanpa batas waktu."],
+      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES and 1MVISITS 4 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1 and 5KLIKES were announced without an end date."],
     },
     {
       soal: "kode",
@@ -181,6 +182,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Grimwilds Discord"],
   },
   update: [
+    { waktu: "2026-12-19T18:04:00Z", kode: ["20KLIKES"],
+      id: ["Kode 20K like", "Kode 20KLIKES berlaku 4 hari, sampai 24 Desember pukul 01.04 WIB. Berikutnya keluar di 25 ribu like."],
+      en: ["20K likes code", "The code 20KLIKES lasts 4 days, until 23 December at 18:04 UTC. The next one comes at 25K likes."] },
     { waktu: "2026-12-18T05:22:00Z", kode: ["16KLIKES"],
       id: ["Kode 16K like", "Kode 16KLIKES berlaku 4 hari. Pada hari yang sama developer bilang perbaikan untuk pemain HP segera datang."],
       en: ["16K likes code", "The code 16KLIKES lasts 4 days. The same day the developer said improvements for mobile players are coming soon."] },

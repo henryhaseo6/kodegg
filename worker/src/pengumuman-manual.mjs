@@ -45,6 +45,7 @@ import { SERVER_RESMI } from "./discord-sumber.mjs";
 import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
 import { RIWAYAT_FISH_IT } from "./riwayat-fish-it.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
+import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 
 export const PENGUMUMAN_MANUAL = [
   // Anime Pixel Legends — #codes (channel biasa, tak bisa di-Follow).
@@ -61,9 +62,16 @@ export const PENGUMUMAN_MANUAL = [
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-19T16:02:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "PIXELMAS - 50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25" },
+  // Toilet Tower Defense — #update-logs (sudah di-Follow, tapi postingannya belum diteruskan waktu dicek
+  // 18:31Z). Copasan, screenshot, dan tautan dari pemilik situs 19 Des 2026.
+  { game: "toilet-tower-defense", platform: "roblox", waktu: "2026-12-19T18:05:19Z", server: "Toilet Tower Defense #〔🔔〕update-logs", url: "https://discord.com/channels/1130182472924147854/1130183204666626128/1583908103764574399", teks: "EPISODE 83 UPDATE @everyone\nNew Code\nRedeem code \"TVMenAura\" for a 2x luck boost!" },
   // Volleyball Legends — #codes (channel biasa, tak bisa di-Follow; yang di-Follow cuma announcements).
   // Copasan & screenshot pemilik situs 19 Des 2026, dilihat masih aktif di browser hari itu.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-19T16:41:00Z", server: "Volleyball Legends #「⚡」codes", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins" },
+  // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-12T16:31:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 100 IS NOW!\nNEW CODES\nUPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins" },
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-05T16:30:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 99 IS NOW!\nNEW CODES\nUPDATE_99 = 5 Lucky Style Spins\nSEASON_21 = 5 Lucky Style Spins\nLET_IT_SNOW = 5 Lucky Ability Spins" },
+  ...RIWAYAT_VOLI,
   // Fish It! — #game-updates (sudah di-Follow sejak 16 Des 2026; tiga pengumuman
   // ini terbit sebelumnya). Tautan & screenshot dari pemilik situs 17 Des 2026.
   // ELEMENTAL26 >30 hari → hanya mengonfirmasi selama sumber masih catat aktif.
@@ -538,6 +546,7 @@ export const PENGUMUMAN_MANUAL = [
   // salah ketik yang langsung diganti 1MVISITS → keduanya untuk arsip. HOTFIX1 tanpa tanggal; sejak
   // 17 Des tak lagi ada di Roblox Den, jadi badge CEK DULU datang dari sana.
   ...[
+    { waktu: "2026-12-19T18:04:00Z", kanal: "announcement", berlaku: "2026-12-23T18:04:00Z", teks: "Code: 20KLIKES (lasts 4 days)\nNext code at 25K likes!", kode: ["20KLIKES"] },
     { waktu: "2026-12-18T05:22:00Z", kanal: "announcement", berlaku: "2026-12-22T05:22:00Z", teks: "Code: 16KLIKES (lasts 4 days)\nNext code at 20K likes!", kode: ["16KLIKES"] },
     { waktu: "2026-12-16T15:22:00Z", kanal: "announcement", berlaku: "2026-12-19T15:22:00Z", teks: "Code: 12KLIKES (lasts 3 days)\nNext code at 16K likes!", kode: ["12KLIKES"] },
     { waktu: "2026-12-16T02:59:00Z", kanal: "updates", berlaku: "2026-12-20T02:59:00Z", teks: "Code: 1MVISITS (lasts 4 days)", kode: ["1MVISITS"] },
@@ -611,6 +620,7 @@ export const PENGUMUMAN_MANUAL = [
   // browser; nama hadiah JollyMan dari sana, di event-nya cuma "a FREE item".
   ...[
     { game: "fish-it", nama: "Fish It!", event: "6498156054218277410", waktu: "2025-09-14T22:00:00Z", masihAktif: "2026-12-19T15:55:00Z", teks: "Level 100+ players who own a Worm Fish, can redeem code: WORMHYPE for an exclusive F2P Rod Skin!", kode: [{ code: "WORMHYPE", reward: "exclusive F2P Rod Skin. Level 100+ players who own a Worm Fish" }] },
+    { game: "arise-crossover", nama: "ARISE CROSSOVER", event: "3965874490417742475", waktu: "2026-12-19T15:00:00Z", masihAktif: "2026-12-19T17:40:00Z", teks: "Christmas: Krampus Night\nCode: KRAMPUSNIGHT", kode: [{ code: "KRAMPUSNIGHT" }] },
     { game: "typical-colors-2", nama: "Typical Colors 2", event: "8429758208249299731", waktu: "2026-12-15T23:00:06Z", masihAktif: "2026-12-19T14:24:00Z", teks: "Use CODE **JollyMan** to claim a FREE item!", kode: [{ code: "JollyMan", reward: "One Man Jolly" }] },
     { game: "runaways", nama: "RUNAWAYS", event: "6651658796169036561", waktu: "2026-12-18T22:10:04Z", masihAktif: "2026-12-19T14:25:00Z", teks: "SPECIAL CODE: HOHOHO for 3,500 Credz", kode: [{ code: "HOHOHO", reward: "3,500 Credz" }] },
     { game: "grow-every-bite-2", nama: "Grow Every Bite 2", event: "6545326858322444984", waktu: "2026-12-18T16:30:47Z", teks: "NEW CODES:\nMerryChristmas: 20 Spins + 1 hour of 2x Size & 2x Wins\n4000Likes: 15 Spins", kode: [{ code: "MerryChristmas", reward: "20 Spins + 1 hour of 2x Size & 2x Wins" }, { code: "4000Likes", reward: "15 Spins" }] },

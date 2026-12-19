@@ -14,7 +14,7 @@ import { semuaCatatan } from "../src/lib/catatan.mjs";
 import { eventTerdekat } from "../src/lib/banner-event.mjs";
 
 // Gambar teaser yang isinya cuma tanda tanya (Fish It! Natal, Throw An Egg Into Space): tak ada gunanya.
-const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973"]);
+const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973", "6336393941524546147", "1478826497006109228"]);
 
 const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/banner-event.json");
 const games = JSON.parse(readFileSync(join(SITUS, "../worker/data/roblox-codes.json"), "utf8")).games;
@@ -30,7 +30,12 @@ async function ambil(url, jenis = "json") {
 }
 for (const [id, c] of semuaCatatan()) {
   if (!games[id]?.universeId || (pilih.length && !pilih.includes(id))) continue;
-  const event = (await ambil(`https://apis.roblox.com/virtual-events/v1/universes/${games[id].universeId}/virtual-events?limit=50`)).data ?? [];
+  const event = []; // urut dari yang terlama, jadi semua halamannya perlu dibaca
+  for (let kursor = ""; ; ) {
+    const hal = await ambil(`https://apis.roblox.com/virtual-events/v1/universes/${games[id].universeId}/virtual-events?limit=100${kursor && `&cursor=${encodeURIComponent(kursor)}`}`);
+    event.push(...(hal.data ?? []));
+    if (!(kursor = hal.nextPageCursor)) break;
+  }
   const cocok = c.update.filter((u) => u.besar).map((u) => [u, eventTerdekat(event, u.waktu)]).filter(([, e]) => e?.thumbnails?.length && !LEWATI.has(String(e.id)));
   rmSync(join(SITUS, "public/assets/event", id), { recursive: true, force: true }); delete peta[id];
   if (!cocok.length) { console.log(`${id}: tak ada banner`); continue; }
