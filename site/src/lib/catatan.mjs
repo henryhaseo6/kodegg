@@ -8,10 +8,11 @@ import nikki from "../catatan/nikki.mjs";
 import projectDelta from "../catatan/project-delta.mjs";
 import ragdollSoccer from "../catatan/ragdoll-soccer.mjs";
 import stealAnAnimePack from "../catatan/steal-an-anime-pack.mjs";
+import throwAnEgg from "../catatan/throw-an-egg-into-space.mjs";
 import tlon from "../catatan/tlon.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
 
-const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, grimwilds, "native-southerner": nativeSoutherner, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, nikki, tlon, "voxel-wars": voxelWars };
+const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, grimwilds, "native-southerner": nativeSoutherner, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, "voxel-wars": voxelWars };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
