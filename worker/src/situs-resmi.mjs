@@ -13,6 +13,7 @@
 // JavaScript, dan masih diisi. UA apa adanya (src/http.mjs). Dicek 19 Des 2026; yang TIDAK cocok
 // waktu itu: TLoN (berita terakhir 2023), Guardian Tales (Maret 2026), wiki.32x.dev, MLBB, AFK
 // Journey, dan situs HoYoverse (isinya dirender JavaScript; event HoYo sudah dari sumber lain).
+// Diablo Immortal (news.blizzard.com) terbaca, tapi halaman gamenya di situs kita sudah pensiun.
 // Daftar kode di ns.hagame.gg juga tidak: dimuat dari /api/, yang dilarang robots.txt-nya.
 import { createHash } from "node:crypto";
 import { fetchAsBrowser } from "./http.mjs";
@@ -240,15 +241,6 @@ export const SITUS = {
     berita: ["/en/article/news/gamenews/index.html", "/en/article/news/gamebroad/index.html", "/en/article/news/gameevent/index.html"],
     daftar: (html) => [...html.matchAll(/href="(\/en\/article\/news\/\w+\/(\d{4})(\d{2})(\d{2})\/(\d+)\.html)"/g)].map((m) => ({ kunci: m[5], path: m[1], tanggal: `${m[2]}-${m[3]}-${m[4]}` })),
     isi: (html) => artikel(isiElemen(html, /<h1\b[^>]*articleTitle[^>]*>/), isiElemen(html, /<div\b[^>]*class="articleContent"[^>]*>/)),
-  },
-  diablo: {
-    platform: "mobile",
-    nama: "news.blizzard.com",
-    asal: "https://news.blizzard.com",
-    tiapJam: 12, // halaman daftarnya 3 MB
-    berita: ["/en-us/feed/diablo-immortal"],
-    daftar: (html) => [...html.matchAll(/\\"lastUpdated\\":\\"([^"\\]+)\\"[\s\S]{0,1500}?\\"newsId\\":\\"(\d+)/g)].map((m) => ({ kunci: m[2], path: new RegExp(`/en-us/article/${m[2]}/[a-z0-9-]*`).exec(html)?.[0], waktu: m[1] })).filter((x) => x.path),
-    isi: (html) => artikel(/<h1\b[^>]*>([\s\S]*?)<\/h1>/.exec(html)?.[1], isiElemen(html, /<section\b[^>]*class="blog"[^>]*>/)),
   },
 };
 
