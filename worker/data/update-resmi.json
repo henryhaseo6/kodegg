@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-19T08:08:47.530Z",
+ "updatedAt": "2026-12-19T09:45:33.802Z",
  "v": 1,
- "versi": 3,
+ "versi": 4,
  "update": {
   "anime-crusaders": [
    {
@@ -125,6 +125,23 @@
     }
    }
   ],
+  "endfield": [
+   {
+    "id": "1582343965901652666",
+    "waktu": "2026-12-15T10:30:00.000Z",
+    "url": "https://endfield.gryphline.com/en-us/news/0733",
+    "jenis": "event",
+    "sampai": "2026-12-16",
+    "judul": {
+     "id": "Banner RE-Factor Precious Scarlet dan Scarlet Claws Issue #1",
+     "en": "RE-Factor Precious Scarlet and Scarlet Claws Issue #1 Banners"
+    },
+    "isi": {
+     "id": "Operator 6★ [Rossi] tampil sebagai Rate-UP di [Precious Scarlet] RE-Factor Headhunting #1, dan senjata 6★ [Lupine Scarlet (Sword)] memiliki peluang lebih tinggi di [Scarlet Claws Issue] RE-Factor Issue #1. Tersedia sampai 16 Desember 2026 pukul 12:00 waktu server.",
+     "en": "6★ operator [Rossi] is Rate-UP in [Precious Scarlet] RE-Factor Headhunting #1, and the 6★ weapon [Lupine Scarlet (Sword)] has an increased chance in [Scarlet Claws Issue] RE-Factor Issue #1. Available until Dec. 16, 2026 at 12:00 (server time)."
+    }
+   }
+  ],
   "hi3": [
    {
     "id": "1583448072577486909",
@@ -155,6 +172,53 @@
     "isi": {
      "id": "Trailblazer dapat menaikkan level Nameless Honor untuk mendapatkan hadiah seperti Star Rail Pass dan Self-Modeling Resin. Event berlangsung dari 23 Desember 2026 hingga 1 Februari 2027 pukul 03:59 (UTC+8).",
      "en": "Trailblazers can raise their Nameless Honor level to earn rewards such as Star Rail Passes and Self-Modeling Resins. The event runs from 23 December 2026 to 1 February 2027 at 03:59 (UTC+8)."
+    }
+   }
+  ],
+  "nikki": [
+   {
+    "id": "1581898769892271479",
+    "waktu": "2026-12-14T05:00:57.000Z",
+    "url": "https://infinitynikki.infoldgames.com/en/news/678",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Event versi 3.0 \"Of Yesterday and Tomorrow\" beserta jadwalnya",
+     "en": "Version 3.0 \"Of Yesterday and Tomorrow\" Event Schedule"
+    },
+    "isi": {
+     "id": "Event versi 3.0 meliputi Midnight Fantasia, Alison's Travel Shop, Starlight Contest, Super Escalation (19–26 Desember 2026, waktu server), dan Dreamwoven New Year (27 Desember 2026 – 5 Januari 2027, 12:49 (UTC-7)).",
+     "en": "Version 3.0 events include Midnight Fantasia, Alison's Travel Shop, Starlight Contest, Super Escalation (December 19–26, 2026, server time), and Dreamwoven New Year (December 27, 2026 – January 5, 2027, 12:49 (UTC-7))."
+    }
+   },
+   {
+    "id": "1581896098120018965",
+    "waktu": "2026-12-14T04:50:20.000Z",
+    "url": "https://infinitynikki.infoldgames.com/en/news/677",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Resonansi ulang Finale of Dreams: Echoed Dreams dan Golden Buds",
+     "en": "Rerun Resonance Finale of Dreams: Echoed Dreams and Golden Buds"
+    },
+    "isi": {
+     "id": "Resonansi di Finale of Dreams memberi outfit bintang 5 Echoed Dreams dan bintang 4 Golden Buds. Setiap 10 resonansi menjamin satu bagian bintang 4 atau lebih; setiap 20 resonansi menjamin satu bagian bintang 5. Berlaku sampai 5 Januari 2027, 12:49 (UTC-7).",
+     "en": "Resonating in Finale of Dreams gives the 5-star outfit Echoed Dreams and the 4-star outfit Golden Buds. Every 10 Resonances guarantees one 4-star or higher piece; every 20 guarantees one 5-star piece. Runs until January 5, 2027, 12:49 (UTC-7)."
+    }
+   },
+   {
+    "id": "1581888665813731956",
+    "waktu": "2026-12-14T04:20:48.000Z",
+    "url": "https://infinitynikki.infoldgames.com/en/news/676",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Event resonansi Dollmaker's Secrets di Night Hidden in the Coffer",
+     "en": "Dollmaker's Secrets Resonance Event in Night Hidden in the Coffer"
+    },
+    "isi": {
+     "id": "Outfit Dollmaker's Secrets (Elegant) bisa didapat dengan resonansi di Night Hidden in the Coffer. Setiap 5 resonansi menjamin satu bagian Dollmaker's Secrets. Berlaku setelah update versi 15 Desember 2026 sampai 5 Januari 2027, 12:49 (UTC-7).",
+     "en": "The outfit Dollmaker's Secrets (Elegant) can be obtained by resonating in Night Hidden in the Coffer. Every 5 Resonances guarantees one piece of Dollmaker's Secrets. Runs from the version update on December 15, 2026 to January 5, 2027, 12:49 (UTC-7)."
     }
    }
   ],
@@ -376,6 +440,14 @@
   "1583727126555791423": "d00911884d88",
   "1583727126652391455": "616ac465fc5c",
   "1583746316293644341": "57ec7fe1f079",
-  "1583746314326507631": "bbf3a6ecbe67"
+  "1583746314326507631": "bbf3a6ecbe67",
+  "1582343965901652666": "17053975b0ea",
+  "1581888665813731956": "3d680c0f16c5",
+  "1581893745115653228": "3e42af0f3d4f",
+  "1581896098120018965": "b22688bedaed",
+  "1581898769892271479": "30fd7c0f42a0",
+  "1582004227277736881": "8710703f0963",
+  "1582729003008343534": "4c574b4b1047",
+  "1583773989707186310": "d4ae042d4afb"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:03:15.559Z",
+ "updatedAt": "2026-12-19T09:33:29.594Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -19,7 +19,7 @@
   "1583072703068373043": "1583670696561873058",
   "1583100724567609525": "1583612973836935190",
   "1583708059933614231": "1583710304754335759",
-  "1583710403215630387": "1583754955398053922"
+  "1583710403215630387": "1583773989707186310"
  },
  "pesan": [
   {
@@ -3275,6 +3275,19 @@
    "platform": "roblox",
    "server": "Grimwilds #announcement",
    "kandidat": []
+  },
+  {
+   "id": "1583773989707186310",
+   "waktu": "2026-12-19T09:12:24.244000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1583770988968157362",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kuota": 1,
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2134212158032642083) The Camelot Caramel Fair Special Pop-Up The Camelot Caramel Fair is set to welcome a special New Year edi"
   }
  ]
 }

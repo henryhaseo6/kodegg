@@ -1,0 +1,1139 @@
+{
+ "updatedAt": "2026-12-19T09:45:33.804Z",
+ "v": 1,
+ "situs": {
+  "voxel-wars": {
+   "terbit": {
+    "0.5": "2026-12-13T12:00:00.000Z",
+    "0.4": "2026-12-06T12:00:00.000Z",
+    "0.3": "2026-11-28T12:00:00.000Z",
+    "0.2": "2026-11-23T12:00:00.000Z",
+    "0.1": "2026-11-21T12:00:00.000Z"
+   },
+   "fakta": {
+    "Score dan Scrap": {
+     "Top level": {
+      "nilai": "100"
+     },
+     "Scrap": {
+      "nilai": "1 for every 10 score"
+     },
+     "Winning a round": {
+      "nilai": "+50 Scrap"
+     },
+     "Playing in a squad": {
+      "nilai": "x1.1 XP"
+     },
+     "Headshots": {
+      "nilai": "x1.4 damage"
+     },
+     "Limb hits": {
+      "nilai": "x0.84 damage"
+     },
+     "B52 wrecked": {
+      "score": "650"
+     },
+     "Stealth Bomber wrecked": {
+      "score": "650"
+     },
+     "Fighter Jet wrecked": {
+      "score": "550"
+     },
+     "Stealth Chopper wrecked": {
+      "score": "550"
+     },
+     "Round won": {
+      "score": "500"
+     },
+     "Helicopter wrecked": {
+      "score": "450"
+     },
+     "Tank wrecked": {
+      "score": "350"
+     },
+     "Flag captured": {
+      "score": "300"
+     },
+     "Anti-Air wrecked": {
+      "score": "300"
+     },
+     "Vehicle wrecked": {
+      "score": "250"
+     },
+     "IFV wrecked": {
+      "score": "250"
+     },
+     "Point captured": {
+      "score": "200"
+     },
+     "Round played": {
+      "score": "200"
+     },
+     "GunBoat wrecked": {
+      "score": "200"
+     },
+     "Turret destroyed": {
+      "score": "150"
+     },
+     "Kill": {
+      "score": "100"
+     },
+     "Revive": {
+      "score": "100"
+     },
+     "Point neutralized": {
+      "score": "100"
+     },
+     "Wreck support": {
+      "score": "100"
+     },
+     "Boat wrecked": {
+      "score": "100"
+     },
+     "Humvee wrecked": {
+      "score": "100"
+     },
+     "Support": {
+      "score": "50"
+     },
+     "Squad revive": {
+      "score": "50"
+     },
+     "Claymore destroyed": {
+      "score": "50"
+     },
+     "C4 destroyed": {
+      "score": "50"
+     },
+     "Landmine destroyed": {
+      "score": "50"
+     },
+     "Squad assist": {
+      "score": "25"
+     }
+    },
+    "Gear": {
+     "Rocket Launcher": {
+      "Level": "Start",
+      "Scrap": "Free"
+     },
+     "Builder's Hammer": {
+      "Level": "Start",
+      "Scrap": "Free"
+     },
+     "Sledgehammer": {
+      "Level": "Start",
+      "Scrap": "Free"
+     },
+     "Shovel": {
+      "Level": "Start",
+      "Scrap": "Free"
+     },
+     "Frag Grenade": {
+      "Level": "Start",
+      "Scrap": "Free"
+     },
+     "Smoke Grenade": {
+      "Level": "2",
+      "Scrap": "250"
+     },
+     "Molotov": {
+      "Level": "4",
+      "Scrap": "300"
+     },
+     "Repair Torch": {
+      "Level": "5",
+      "Scrap": "350"
+     },
+     "Claymore": {
+      "Level": "6",
+      "Scrap": "350"
+     },
+     "Anti-Air Launcher": {
+      "Level": "7",
+      "Scrap": "Free"
+     },
+     "Landmine": {
+      "Level": "9",
+      "Scrap": "400"
+     },
+     "Javelin": {
+      "Level": "10",
+      "Scrap": "Free"
+     },
+     "C4": {
+      "Level": "12",
+      "Scrap": "450"
+     },
+     "Flamethrower": {
+      "Level": "13",
+      "Scrap": "500"
+     }
+    },
+    "Scorestreak": {
+     "Airstrike": {
+      "Level": "Start",
+      "Scrap": "Free",
+      "kill": "4 kills"
+     },
+     "Radar": {
+      "Level": "2",
+      "Scrap": "600",
+      "kill": "6 kills"
+     },
+     "Minigun": {
+      "Level": "3",
+      "Scrap": "900",
+      "kill": "5 kills"
+     },
+     "Airdrop": {
+      "Level": "5",
+      "Scrap": "1,200",
+      "kill": "5 kills"
+     },
+     "Hellfire Missile": {
+      "Level": "6",
+      "Scrap": "1,500",
+      "kill": "5 kills"
+     },
+     "Trident": {
+      "Level": "10",
+      "Scrap": "2,000",
+      "kill": "7 kills"
+     },
+     "Gunship": {
+      "Level": "15",
+      "Scrap": "2,500",
+      "kill": "12 kills"
+     }
+    },
+    "Senjata": {
+     "VR-30": {
+      "Time to kill": "0.37 s",
+      "Level": "1",
+      "Scrap": "Free"
+     },
+     "K-433": {
+      "Time to kill": "0.32 s",
+      "Level": "2",
+      "Scrap": "100"
+     },
+     "GX-36": {
+      "Time to kill": "0.33 s",
+      "Level": "7",
+      "Scrap": "600"
+     },
+     "SK-556": {
+      "Time to kill": "0.42 s",
+      "Level": "10",
+      "Scrap": "850"
+     },
+     "RN-545": {
+      "Time to kill": "0.32 s",
+      "Level": "12",
+      "Scrap": "1,000"
+     },
+     "MX-65": {
+      "Time to kill": "0.31 s",
+      "Level": "17",
+      "Scrap": "1,200"
+     },
+     "BT-762": {
+      "Time to kill": "0.27 s",
+      "Level": "20",
+      "Scrap": "1,400"
+     },
+     "KA-4": {
+      "Time to kill": "0.32 s",
+      "Level": "30",
+      "Scrap": "1,900"
+     },
+     "PX-9": {
+      "Time to kill": "0.29 s",
+      "Level": "1",
+      "Scrap": "Free"
+     },
+     "KP-50": {
+      "Time to kill": "0.38 s",
+      "Level": "4",
+      "Scrap": "450"
+     },
+     "HM-45": {
+      "Time to kill": "0.28 s",
+      "Level": "6",
+      "Scrap": "550"
+     },
+     "PD-46": {
+      "Time to kill": "0.28 s",
+      "Level": "18",
+      "Scrap": "1,250"
+     },
+     "SP-44": {
+      "Time to kill": "0.33 s",
+      "Level": "19",
+      "Scrap": "1,300"
+     },
+     "TK-17": {
+      "Time to kill": "0.25 s",
+      "Level": "21",
+      "Scrap": "1,425"
+     },
+     "CQ-10": {
+      "Time to kill": "0.23 s",
+      "Level": "29",
+      "Scrap": "1,800"
+     },
+     "HB-100": {
+      "Time to kill": "0.37 s",
+      "Level": "1",
+      "Scrap": "Free"
+     },
+     "BX-110": {
+      "Time to kill": "0.40 s",
+      "Level": "11",
+      "Scrap": "950"
+     },
+     "HX-83": {
+      "Time to kill": "0.38 s",
+      "Level": "13",
+      "Scrap": "1,000"
+     },
+     "MG-60": {
+      "Time to kill": "0.35 s",
+      "Level": "16",
+      "Scrap": "1,150"
+     },
+     "KT-8": {
+      "Time to kill": "0.35 s",
+      "Level": "26",
+      "Scrap": "1,650"
+     },
+     "NX-68": {
+      "Time to kill": "0.36 s",
+      "Level": "27",
+      "Scrap": "1,700"
+     },
+     "GR-240": {
+      "Time to kill": "0.30 s",
+      "Level": "28",
+      "Scrap": "1,750"
+     },
+     "MR-14": {
+      "Time to kill": "0.40 s",
+      "Level": "1",
+      "Scrap": "Free"
+     },
+     "FS-16": {
+      "Time to kill": "0.33 s",
+      "Level": "9",
+      "Scrap": "650"
+     },
+     "GV-12": {
+      "Time to kill": "0.40 s",
+      "Level": "14",
+      "Scrap": "1,050"
+     },
+     "QS-9": {
+      "Time to kill": "0.27 s",
+      "Level": "23",
+      "Scrap": "1,475"
+     },
+     "KR-54": {
+      "Time to kill": "0.35 s",
+      "Level": "24",
+      "Scrap": "1,525"
+     },
+     "HR-20": {
+      "Time to kill": "0.33 s",
+      "Level": "31",
+      "Scrap": "2,000"
+     },
+     "LR-7": {
+      "Time to kill": "1.50 s",
+      "Level": "1",
+      "Scrap": "Free"
+     },
+     "SC-11": {
+      "Time to kill": "1.20 s",
+      "Level": "15",
+      "Scrap": "1,100"
+     },
+     "VX-50": {
+      "Time to kill": "1.58 s",
+      "Level": "22",
+      "Scrap": "1,450"
+     },
+     "RX-10": {
+      "Time to kill": "1.30 s",
+      "Level": "25",
+      "Scrap": "1,600"
+     },
+     "PA-12": {
+      "Time to kill": "0.00 s",
+      "Level": "1",
+      "Scrap": "Free"
+     },
+     "TX-14": {
+      "Time to kill": "0.00 s",
+      "Level": "10",
+      "Scrap": "850"
+     },
+     "RK-18": {
+      "Time to kill": "0.20 s",
+      "Level": "15",
+      "Scrap": "1,100"
+     },
+     "SO-2": {
+      "Time to kill": "0.00 s",
+      "Level": "16",
+      "Scrap": "900"
+     },
+     "SP-17": {
+      "Time to kill": "0.49 s",
+      "Level": "1",
+      "Scrap": "Free"
+     },
+     "HC-7": {
+      "Time to kill": "0.42 s",
+      "Level": "2",
+      "Scrap": "350"
+     },
+     "SV-20": {
+      "Time to kill": "0.59 s",
+      "Level": "4",
+      "Scrap": "450"
+     },
+     "ZK-10": {
+      "Time to kill": "0.51 s",
+      "Level": "8",
+      "Scrap": "600"
+     },
+     "DR-27": {
+      "Time to kill": "0.00 s",
+      "Level": "12",
+      "Scrap": "750"
+     }
+    },
+    "Kendaraan": {
+     "Humvee": {
+      "Type": "Ground vehicle",
+      "Cost": "Free",
+      "Top speed": "58",
+      "Reverse speed": "20"
+     },
+     "Humvee / Heavy MG": {
+      "syarat": "Standard",
+      "Fire Rate": "500"
+     },
+     "Humvee / Minigun": {
+      "syarat": "Humvee level 5 · 2,500 Scrap",
+      "Fire Rate": "1800"
+     },
+     "Humvee / Rocket Launcher": {
+      "syarat": "Humvee level 12 · 4,500 Scrap",
+      "Fire Rate": "67"
+     },
+     "IFV": {
+      "Type": "Ground vehicle",
+      "Cost": "Free",
+      "Top speed": "33",
+      "Reverse speed": "14",
+      "Autocannon damage": "100",
+      "Autocannon rounds": "12",
+      "Autocannon reload": "2.4 s",
+      "Blast radius": "24",
+      "Rockets": "2",
+      "Rocket reload": "8 s each",
+      "Respawn": "35 s"
+     },
+     "IFV / Airburst": {
+      "syarat": "Standard",
+      "Blast": "24",
+      "Vs Vehicles": "100%",
+      "Round Speed": "900",
+      "Fire Rate": "200"
+     },
+     "IFV / Heavy HE": {
+      "syarat": "IFV level 3 · 2,500 Scrap",
+      "Blast": "32",
+      "Vs Vehicles": "120%",
+      "Round Speed": "790",
+      "Fire Rate": "100"
+     },
+     "IFV / AP Rounds": {
+      "syarat": "IFV level 7 · 3,000 Scrap",
+      "Blast": "5",
+      "Vs Vehicles": "160%",
+      "Round Speed": "1350",
+      "Fire Rate": "200"
+     },
+     "IFV / Twin Rockets": {
+      "syarat": "Standard",
+      "Rockets": "2",
+      "Reload": "8 S"
+     },
+     "IFV / Rocket Salvo": {
+      "syarat": "IFV level 11 · 3,500 Scrap",
+      "Rockets": "4",
+      "Reload": "12 S"
+     },
+     "IFV / Smoke Burst": {
+      "syarat": "IFV level 5 · 2,000 Scrap",
+      "Cooldown": "25 S"
+     },
+     "IFV / Smoke Wall": {
+      "syarat": "IFV level 9 · 3,000 Scrap",
+      "Cooldown": "24 S"
+     },
+     "IFV / Reactive Plating": {
+      "syarat": "IFV level 15 · 4,000 Scrap",
+      "Armor": "110%",
+      "Reload": "2.4 S"
+     },
+     "IFV / Fast Loader": {
+      "syarat": "IFV level 20 · 5,000 Scrap",
+      "Armor": "100%",
+      "Reload": "2.0 S"
+     },
+     "Tank": {
+      "Type": "Ground vehicle",
+      "Cost": "Free",
+      "Top speed": "21",
+      "Reverse speed": "11",
+      "Cannon damage": "240",
+      "Cannon reload": "3.5 s",
+      "Blast radius": "25",
+      "Shell speed": "1400",
+      "Respawn": "45 s"
+     },
+     "Tank / HE Shell": {
+      "syarat": "Standard",
+      "Blast": "25",
+      "Vs Vehicles": "100%",
+      "Shell Speed": "1400"
+     },
+     "Tank / Multi-Purpose": {
+      "syarat": "Tank level 3 · 2,500 Scrap",
+      "Blast": "16",
+      "Vs Vehicles": "130%",
+      "Shell Speed": "1700"
+     },
+     "Tank / AP Sabot": {
+      "syarat": "Tank level 11 · 4,000 Scrap",
+      "Blast": "7",
+      "Vs Vehicles": "150%",
+      "Shell Speed": "2100"
+     },
+     "Tank / Machine Gun": {
+      "syarat": "Standard",
+      "Fire Rate": "600"
+     },
+     "Tank / Heavy MG": {
+      "syarat": "Tank level 7 · 3,000 Scrap",
+      "Fire Rate": "210"
+     },
+     "Tank / Smoke Burst": {
+      "syarat": "Tank level 5 · 2,000 Scrap",
+      "Cooldown": "25 S"
+     },
+     "Tank / Smoke Wall": {
+      "syarat": "Tank level 9 · 3,000 Scrap",
+      "Cooldown": "24 S"
+     },
+     "Tank / Interceptor": {
+      "syarat": "Tank level 17 · 5,500 Scrap",
+      "Cooldown": "26 S"
+     },
+     "Tank / Reactive Plating": {
+      "syarat": "Tank level 15 · 5,000 Scrap",
+      "Armor": "110%",
+      "Reload": "3.5 S"
+     },
+     "Tank / Fast Loader": {
+      "syarat": "Tank level 20 · 6,000 Scrap",
+      "Armor": "100%",
+      "Reload": "3.0 S"
+     },
+     "Anti-Air": {
+      "Type": "Ground vehicle",
+      "Cost": "Free",
+      "Flak damage": "25",
+      "Flak rounds": "40",
+      "Flak reload": "3 s",
+      "Round speed": "2400",
+      "Missile lock": "1.5 s",
+      "Missile reload": "14 s"
+     },
+     "Anti-Air / High Velocity": {
+      "syarat": "Anti-Air level 4 · 2,500 Scrap",
+      "Round Speed": "3200",
+      "Fire Rate": "600"
+     },
+     "Anti-Air / Armor Piercing": {
+      "syarat": "Anti-Air level 12 · 4,000 Scrap",
+      "Round Speed": "2000",
+      "Fire Rate": "460"
+     },
+     "Anti-Air / Smoke Screen": {
+      "syarat": "Anti-Air level 2 · 1,500 Scrap",
+      "Cooldown": "30 S"
+     },
+     "Anti-Air / Emergency Repair": {
+      "syarat": "Anti-Air level 9 · 3,500 Scrap",
+      "Cooldown": "45 S"
+     },
+     "Anti-Air / Tuned Engine": {
+      "syarat": "Anti-Air level 6 · 2,500 Scrap",
+      "Speed": "112%",
+      "Reload": "3.0 S",
+      "Missile Reload": "14 S"
+     },
+     "Anti-Air / Fast Loader": {
+      "syarat": "Anti-Air level 14 · 4,500 Scrap",
+      "Speed": "100%",
+      "Reload": "2.5 S",
+      "Missile Reload": "14 S"
+     },
+     "Anti-Air / Targeting Jammer": {
+      "syarat": "Anti-Air level 17 · 5,000 Scrap",
+      "Speed": "100%",
+      "Reload": "3.0 S",
+      "Missile Reload": "14 S"
+     },
+     "Anti-Air / Systems Upgrade": {
+      "syarat": "Anti-Air level 20 · 6,000 Scrap",
+      "Speed": "100%",
+      "Reload": "3.0 S",
+      "Missile Reload": "11 S"
+     },
+     "Helicopter": {
+      "Type": "Aircraft",
+      "Cost": "Free",
+      "Top speed": "105",
+      "Ceiling": "240",
+      "Rockets": "8",
+      "Rocket reload": "1.2 s each",
+      "Nose gun fire rate": "720 RPM",
+      "Door gun fire rate": "1800 RPM",
+      "Wait after it is lost": "75 s"
+     },
+     "Helicopter / Chin Minigun": {
+      "syarat": "Standard",
+      "Damage": "192/S",
+      "Fire Rate": "12/S",
+      "Blast": "NONE"
+     },
+     "Helicopter / Autocannon": {
+      "syarat": "Helicopter level 11 · 3,000 Scrap",
+      "Damage": "240/S",
+      "Fire Rate": "3.5/S",
+      "Blast": "SMALL"
+     },
+     "Helicopter / Rocket Pods": {
+      "syarat": "Standard",
+      "Blast": "MEDIUM",
+      "Rockets": "8",
+      "Reload": "1.2 S EACH"
+     },
+     "Helicopter / Salvo Pods": {
+      "syarat": "Helicopter level 5 · 2,500 Scrap",
+      "Blast": "SMALL",
+      "Rockets": "12",
+      "Reload": "1.1 S EACH"
+     },
+     "Helicopter / Heavy Rockets": {
+      "syarat": "Helicopter level 14 · 3,500 Scrap",
+      "Blast": "LARGE",
+      "Rockets": "4",
+      "Reload": "2.4 S EACH"
+     },
+     "Helicopter / Door Minigun": {
+      "syarat": "Standard",
+      "Damage": "210/S",
+      "Fire Rate": "30/S",
+      "Range": "SHORT"
+     },
+     "Helicopter / Belt Gun": {
+      "syarat": "Helicopter level 2 · 1,500 Scrap",
+      "Damage": "180/S",
+      "Fire Rate": "9/S",
+      "Range": "LONG"
+     },
+     "Helicopter / Grenade Gun": {
+      "syarat": "Helicopter level 17 · 4,000 Scrap",
+      "Damage": "250/S",
+      "Fire Rate": "3.5/S",
+      "Range": "MEDIUM"
+     },
+     "Helicopter / Quick Flares": {
+      "syarat": "Helicopter level 8 · 2,500 Scrap",
+      "Armor": "100%",
+      "Flares": "13 S"
+     },
+     "Helicopter / Armor Plating": {
+      "syarat": "Helicopter level 20 · 4,000 Scrap",
+      "Armor": "133%",
+      "Flares": "20 S"
+     },
+     "Stealth Chopper": {
+      "Type": "Aircraft",
+      "Cost": "10,000 Scrap",
+      "Top speed": "125",
+      "Ceiling": "240",
+      "Rockets": "8",
+      "Rocket reload": "1.3 s each",
+      "Gun fire rate": "1800 RPM"
+     },
+     "Stealth Chopper / Rotary Guns": {
+      "syarat": "Standard",
+      "Damage": "186/S",
+      "Fire Rate": "30/S",
+      "Blast": "NONE"
+     },
+     "Stealth Chopper / Twin Cannons": {
+      "syarat": "Stealth Chopper level 12 · 4,500 Scrap",
+      "Damage": "231/S",
+      "Fire Rate": "3.4/S",
+      "Blast": "SMALL"
+     },
+     "Stealth Chopper / Rocket Boxes": {
+      "syarat": "Standard",
+      "Blast": "MEDIUM",
+      "Rockets": "8",
+      "Reload": "1.3 S EACH"
+     },
+     "Stealth Chopper / Swarm Racks": {
+      "syarat": "Stealth Chopper level 3 · 3,500 Scrap",
+      "Blast": "SMALL",
+      "Rockets": "12",
+      "Reload": "1.2 S EACH"
+     },
+     "Stealth Chopper / Bunker Busters": {
+      "syarat": "Stealth Chopper level 16 · 5,000 Scrap",
+      "Blast": "LARGE",
+      "Rockets": "3",
+      "Reload": "3.0 S EACH"
+     },
+     "Stealth Chopper / Quick Flares": {
+      "syarat": "Stealth Chopper level 8 · 3,000 Scrap",
+      "Armor": "100%",
+      "Flares": "13 S"
+     },
+     "Stealth Chopper / Armor Plating": {
+      "syarat": "Stealth Chopper level 20 · 5,000 Scrap",
+      "Armor": "133%",
+      "Flares": "20 S"
+     },
+     "Fighter Jet": {
+      "Type": "Aircraft",
+      "Cost": "20,000 Scrap",
+      "Top speed": "340",
+      "Cruise speed": "200",
+      "Afterburner speed": "310",
+      "Ceiling": "600",
+      "Cannon fire rate": "1200 RPM",
+      "Bombs": "4",
+      "Bomb reload": "8 s each",
+      "Bomb damage": "260",
+      "Flares": "Every 15 s",
+      "Wait after it is lost": "140 s"
+     },
+     "Fighter Jet / Rotary Cannon": {
+      "syarat": "Standard",
+      "Fire Rate": "20/S",
+      "Range": "LONG"
+     },
+     "Fighter Jet / Burst Cannon": {
+      "syarat": "Fighter Jet level 4 · 3,500 Scrap",
+      "Fire Rate": "28/S",
+      "Range": "MEDIUM"
+     },
+     "Fighter Jet / Iron Bombs": {
+      "syarat": "Standard",
+      "Blast": "HUGE",
+      "Bombs": "4",
+      "Reload": "8 S EACH"
+     },
+     "Fighter Jet / Quick Racks": {
+      "syarat": "Fighter Jet level 9 · 3,000 Scrap",
+      "Blast": "LARGE",
+      "Bombs": "4",
+      "Reload": "4.5 S EACH"
+     },
+     "Fighter Jet / Bunker Bombs": {
+      "syarat": "Fighter Jet level 14 · 5,000 Scrap",
+      "Blast": "HUGE",
+      "Bombs": "2",
+      "Reload": "9 S EACH"
+     },
+     "Fighter Jet / Armor Plating": {
+      "syarat": "Fighter Jet level 20 · 5,000 Scrap",
+      "Armor": "133%"
+     },
+     "Stealth Bomber": {
+      "Type": "Aircraft",
+      "Cost": "35,000 Scrap",
+      "Top speed": "214",
+      "Cruise speed": "150",
+      "Full power speed": "182",
+      "Ceiling": "700",
+      "Bombs": "10",
+      "Bomb reload": "3.8 s each",
+      "Bomb damage": "170",
+      "Flares": "Every 15 s",
+      "Wait after it is lost": "140 s"
+     },
+     "Stealth Bomber / Bomb Stick": {
+      "syarat": "Standard",
+      "Bombs": "10",
+      "Reload": "3.8 S EACH",
+      "Range": "MEDIUM"
+     },
+     "Stealth Bomber / Long Stick": {
+      "syarat": "Stealth Bomber level 5 · 4,000 Scrap",
+      "Bombs": "10",
+      "Reload": "3.8 S EACH",
+      "Range": "LONG"
+     },
+     "Stealth Bomber / Quick Bays": {
+      "syarat": "Stealth Bomber level 12 · 5,000 Scrap",
+      "Bombs": "8",
+      "Reload": "2.8 S EACH",
+      "Range": "SHORT"
+     },
+     "Stealth Bomber / Stealth Coating": {
+      "syarat": "Stealth Bomber level 20 · 6,000 Scrap",
+      "Lock-On": "4.7 S"
+     }
+    },
+    "Map": {
+     "Saltpan": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the pumping plant",
+      "Hardpoint": "The hill moves",
+      "Team Deathmatch": "First to 150 kills",
+      "Capture the Flag": "First to 10 flags"
+     },
+     "Ironfield": {
+      "King of the Hill": "Hold the command post",
+      "Gun Game": "A new gun every kill"
+     },
+     "Frostmill": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the dam",
+      "Hardpoint": "The hill moves",
+      "Team Deathmatch": "First to 150 kills"
+     },
+     "Pinewold": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the depot",
+      "Hardpoint": "The hill moves",
+      "Team Deathmatch": "First to 150 kills",
+      "Capture the Flag": "First to 10 flags"
+     },
+     "Drywell": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the pump hall",
+      "Hardpoint": "The hill moves",
+      "Team Deathmatch": "First to 150 kills",
+      "Capture the Flag": "First to 10 flags"
+     },
+     "Highcrag": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the crown",
+      "Hardpoint": "The hill moves",
+      "Team Deathmatch": "First to 150 kills"
+     },
+     "Jadestep": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the hill",
+      "Hardpoint": "The hill moves"
+     },
+     "Pinewold Open": {
+      "Domination": "Hold A, B and C",
+      "Hardpoint": "The hill moves",
+      "Team Deathmatch": "First to 150 kills"
+     },
+     "Kestrel Gorge": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the church",
+      "Team Deathmatch": "First to 150 kills"
+     },
+     "Cinder Wash": {
+      "Domination": "Hold A, B and C",
+      "King of the Hill": "Hold the depot",
+      "Team Deathmatch": "First to 150 kills"
+     },
+     "Icelock": {
+      "Domination": "Hold A, B and C",
+      "Team Deathmatch": "First to 150 kills"
+     },
+     "Sickle Cay": {
+      "Domination": "Hold A, B and C",
+      "Hardpoint": "The hill moves",
+      "Team Deathmatch": "First to 150 kills"
+     }
+    },
+    "Mode": {
+     "Domination": {
+      "Round time": "15 min"
+     },
+     "King of the Hill": {
+      "Round time": "15 min"
+     },
+     "Hardpoint": {
+      "The hill moves": "Every 3 min",
+      "Round time": "15 min"
+     },
+     "Team Deathmatch": {
+      "Kills to win": "150",
+      "Round time": "15 min"
+     },
+     "Capture the Flag": {
+      "Flags to win": "10",
+      "A dropped flag returns after": "20 s"
+     },
+     "Gun Game": {
+      "Guns": "25"
+     }
+    }
+   },
+   "faktaPada": "2026-12-19T09:44:52.593Z",
+   "dibaca": "2026-12-19T09:44:52.593Z"
+  },
+  "native-southerner": {
+   "terbit": {
+    "2026-11-26-update": "2026-11-26T12:00:00.000Z",
+    "2026-11-23-ns277": "2026-11-23T12:00:00.000Z"
+   },
+   "fakta": {
+    "Rakit": {
+     "Lv1": {
+      "Harga": "Rakit awal, gratis",
+      "Keramba": "1",
+      "Petak kebun": "2"
+     },
+     "Lv2": {
+      "Harga": "฿25,000",
+      "Keramba": "2",
+      "Petak kebun": "4"
+     },
+     "Lv3": {
+      "Harga": "฿80,000",
+      "Keramba": "3",
+      "Petak kebun": "6"
+     },
+     "Lv4": {
+      "Harga": "฿500,000",
+      "Keramba": "4",
+      "Petak kebun": "8"
+     },
+     "Lv5": {
+      "Harga": "฿2,000,000",
+      "Keramba": "6",
+      "Petak kebun": "10"
+     }
+    },
+    "Benih": {
+     "Spring onion": {
+      "Tingkat": "Biasa",
+      "Peluang di toko": "100%",
+      "Harga benih": "฿50",
+      "Panen pertama": "12 mnt",
+      "Panen": "Sekali panen",
+      "Hasil per panen": "1.5 kg",
+      "Harga jual": "฿95"
+     },
+     "Morning glory": {
+      "Tingkat": "Biasa",
+      "Peluang di toko": "100%",
+      "Harga benih": "฿45",
+      "Panen pertama": "10 mnt",
+      "Panen": "Sekali panen",
+      "Hasil per panen": "3.8 kg",
+      "Harga jual": "฿35"
+     },
+     "Bird's eye chili": {
+      "Tingkat": "Biasa",
+      "Peluang di toko": "100%",
+      "Harga benih": "฿150",
+      "Panen pertama": "15 mnt",
+      "Panen": "8 kali panen · 10 mnt",
+      "Hasil per panen": "0.8 kg",
+      "Harga jual": "฿120"
+     },
+     "Holy basil": {
+      "Tingkat": "Biasa",
+      "Peluang di toko": "100%",
+      "Harga benih": "฿90",
+      "Panen pertama": "12 mnt",
+      "Panen": "6 kali panen · 8 mnt",
+      "Hasil per panen": "1 kg",
+      "Harga jual": "฿70"
+     },
+     "Galangal": {
+      "Tingkat": "Tidak biasa",
+      "Peluang di toko": "60%",
+      "Harga benih": "฿180",
+      "Panen pertama": "25 mnt",
+      "Panen": "Sekali panen",
+      "Hasil per panen": "7 kg",
+      "Harga jual": "฿70"
+     },
+     "Lemongrass": {
+      "Tingkat": "Tidak biasa",
+      "Peluang di toko": "60%",
+      "Harga benih": "฿1,500",
+      "Panen pertama": "20 mnt",
+      "Panen": "Tanaman permanen · 12 mnt",
+      "Hasil per panen": "2.4 kg",
+      "Harga jual": "฿60"
+     },
+     "Thai eggplant": {
+      "Tingkat": "Tidak biasa",
+      "Peluang di toko": "60%",
+      "Harga benih": "฿300",
+      "Panen pertama": "18 mnt",
+      "Panen": "6 kali panen · 10 mnt",
+      "Hasil per panen": "3 kg",
+      "Harga jual": "฿55"
+     },
+     "Pennywort": {
+      "Tingkat": "Tidak biasa",
+      "Peluang di toko": "60%",
+      "Harga benih": "฿1,000",
+      "Panen pertama": "10 mnt",
+      "Panen": "Tanaman permanen · 8 mnt",
+      "Hasil per panen": "0.96 kg",
+      "Harga jual": "฿100"
+     },
+     "Turmeric": {
+      "Tingkat": "Langka",
+      "Peluang di toko": "25%",
+      "Harga benih": "฿320",
+      "Panen pertama": "30 mnt",
+      "Panen": "Sekali panen",
+      "Hasil per panen": "7.5 kg",
+      "Harga jual": "฿130"
+     },
+     "Pea eggplant": {
+      "Tingkat": "Langka",
+      "Peluang di toko": "25%",
+      "Harga benih": "฿600",
+      "Panen pertama": "20 mnt",
+      "Panen": "10 kali panen · 10 mnt",
+      "Hasil per panen": "3 kg",
+      "Harga jual": "฿85"
+     },
+     "Wild betel leaf": {
+      "Tingkat": "Langka",
+      "Peluang di toko": "25%",
+      "Harga benih": "฿3,000",
+      "Panen pertama": "15 mnt",
+      "Panen": "Tanaman permanen · 8 mnt",
+      "Hasil per panen": "1.2 kg",
+      "Harga jual": "฿130"
+     },
+     "Vegetable fern": {
+      "Tingkat": "Langka",
+      "Peluang di toko": "25%",
+      "Harga benih": "฿3,000",
+      "Panen pertama": "15 mnt",
+      "Panen": "Tanaman permanen · 8 mnt",
+      "Hasil per panen": "1.6 kg",
+      "Harga jual": "฿110"
+     },
+     "Liang leaves": {
+      "Tingkat": "Epik",
+      "Peluang di toko": "8%",
+      "Harga benih": "฿9,000",
+      "Panen pertama": "30 mnt",
+      "Panen": "Tanaman permanen · 12 mnt",
+      "Hasil per panen": "1.6 kg",
+      "Harga jual": "฿250"
+     },
+     "Kaffir lime": {
+      "Tingkat": "Epik",
+      "Peluang di toko": "8%",
+      "Harga benih": "฿9,500",
+      "Panen pertama": "35 mnt",
+      "Panen": "Tanaman permanen · 15 mnt",
+      "Hasil per panen": "2 kg",
+      "Harga jual": "฿240"
+     },
+     "Pahom leaves": {
+      "Tingkat": "Epik",
+      "Peluang di toko": "8%",
+      "Harga benih": "฿8,000",
+      "Panen pertama": "25 mnt",
+      "Panen": "Tanaman permanen · 10 mnt",
+      "Hasil per panen": "0.96 kg",
+      "Harga jual": "฿350"
+     },
+     "Torch ginger": {
+      "Tingkat": "Legendaris",
+      "Peluang di toko": "2%",
+      "Harga benih": "฿25,000",
+      "Panen pertama": "45 mnt",
+      "Panen": "Tanaman permanen · 15 mnt",
+      "Hasil per panen": "18 bunga",
+      "Harga jual": "฿40"
+     },
+     "Fresh peppercorn": {
+      "Tingkat": "Legendaris",
+      "Peluang di toko": "2%",
+      "Harga benih": "฿26,000",
+      "Panen pertama": "50 mnt",
+      "Panen": "Tanaman permanen · 15 mnt",
+      "Hasil per panen": "2.4 kg",
+      "Harga jual": "฿300"
+     }
+    }
+   },
+   "faktaPada": "2026-12-19T09:44:52.593Z",
+   "dibaca": "2026-12-19T09:44:52.593Z"
+  },
+  "nikki": {
+   "terbit": {
+    "675": "2026-12-14T04:40:59.000Z",
+    "676": "2026-12-14T04:20:48.000Z",
+    "677": "2026-12-14T04:50:20.000Z",
+    "678": "2026-12-14T05:00:57.000Z"
+   },
+   "nomor": {
+    "maks": 678,
+    "kosong": []
+   },
+   "dibaca": "2026-12-19T09:44:52.593Z"
+  },
+  "endfield": {
+   "terbit": {
+    "2659": "2026-11-24T04:30:00.000Z",
+    "3835": "2026-11-23T04:00:00.000Z",
+    "4485": "2026-12-04T03:00:00.000Z",
+    "5204": "2026-11-24T04:00:00.000Z",
+    "5290": "2026-12-11T03:09:00.000Z",
+    "6177": "2026-11-23T10:30:00.000Z",
+    "7011": "2026-11-22T02:30:00.000Z",
+    "8992": "2026-11-24T05:00:00.000Z",
+    "0740": "2026-11-25T01:00:00.000Z",
+    "0733": "2026-12-15T10:30:00.000Z"
+   },
+   "dibaca": "2026-12-19T09:44:52.593Z"
+  },
+  "nte": {
+   "terbit": {
+    "264365": "2026-09-24T12:00:00.000Z",
+    "264427": "2026-09-29T12:00:00.000Z",
+    "264885": "2026-11-04T12:00:00.000Z",
+    "264948": "2026-11-09T12:00:00.000Z",
+    "265298": "2026-11-30T12:00:00.000Z",
+    "265321": "2026-12-01T12:00:00.000Z",
+    "265402": "2026-12-07T12:00:00.000Z",
+    "265497": "2026-12-14T12:00:00.000Z",
+    "265622": "2026-12-16T12:00:00.000Z"
+   },
+   "dibaca": "2026-12-19T09:44:52.593Z"
+  }
+ }
+}
