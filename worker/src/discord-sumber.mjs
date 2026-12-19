@@ -172,6 +172,8 @@ export const SERVER_RESMI = [
   // TLoN masih PENSIUN di src/games.mjs (tak ada sumber lain). Begitu Follow ini
   // mengirim kode pertama, cabut pensiunnya — kalau tidak, kodenya ikut diarsip.
   { guildId: "961211379472293908", game: "tlon", platform: "mobile", server: "The Legend of Neverland Global", invite: "https://discord.gg/tlonglobal" },
+  // Ascendia Online (19 Des 2026): ID server dari tautan channel-nya, undangan dari pemilik situs.
+  { guildId: "1571014994550849537", game: "ascendia-online", platform: "roblox", server: "Ascendia Online", invite: "https://discord.gg/v3MgWRKXB" },
   // 19 Des 2026. MLBB: server VERIFIED; Legend of Mushroom: deskripsi Google Play; Endfield &
   // CookieRun Kingdom: direktori server Discord (discord.com/servers, "official"). BLEACH: Soul
   // Resonance (discord.gg/EPCk8WC5D5, App Store) & Dragon Raja: ReRise (discord.gg/WWC8HCEmrz, App
