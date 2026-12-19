@@ -5,7 +5,8 @@
 //
 // Bahan: channel kode-resmi* (feed yang sudah dibaca) + channel update-resmi* (dibaca di sini,
 // perlu DISCORD_BOT_TOKEN & DISCORD_FEED_CHANNEL; belum ada channelnya → cukup dari feed) +
-// situs resmi game (src/situs-resmi.mjs, keadaannya di data/situs-resmi.json).
+// situs resmi game (src/situs-resmi.mjs, keadaannya di data/situs-resmi.json) + event resmi game
+// Roblox (src/event-roblox.mjs; jadwal yang akan datang di data/event-roblox.json).
 // Meringkas lewat Claude API (ANTHROPIC_API_KEY). Tanpa kunci atau API gagal → pengumumannya
 // tetap di antrean dan dicoba lagi jam berikutnya selama umurnya ≤7 hari.
 import { existsSync } from "node:fs";
@@ -22,6 +23,8 @@ import { gameBerhalaman } from "../site/src/lib/halaman-game.mjs";
 import { semuaCatatan } from "../site/src/lib/catatan.mjs";
 import { poinCatatan } from "./src/catatan-basi.mjs";
 import { bacaSitus } from "./src/situs-resmi.mjs";
+import { bacaEvent } from "./src/event-roblox.mjs";
+import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
@@ -29,6 +32,7 @@ const OUT = resolve(DATA, "update-resmi.json");
 export const MODEL = "claude-haiku-5-5";
 const HARGA = { masuk: 0.1, keluar: 0.5 }; // USD per 1 juta token (platform.claude.com, 18 Des 2026)
 const MAKS = 60; // pengumuman per run; sisanya jam berikutnya
+const MAKS_EVENT = 36; // di antaranya dari event Roblox, supaya Discord & situs resmi tak tersisih
 const PER_PANGGILAN = 12;
 
 const bacaJson = async (f, awal) => { try { return JSON.parse(await readFile(resolve(DATA, f), "utf8")); } catch { return awal; } };
@@ -112,27 +116,34 @@ async function main() {
   const catatan = Object.fromEntries(semuaCatatan());
   const situsLama = await bacaJson("situs-resmi.json", { v: 1, situs: {} });
   const basi = (await bacaJson("catatan-basi.json", {})).dibaca ?? {};
-  const [dariUpdate, dariSitus] = await Promise.all([
+  let roblox = {};
+  try { roblox = bacaRoblox(DATA).games ?? {}; } catch { /* tanpa data Roblox: event dilewati, nama game cuma konteks */ }
+  const eventLama = await bacaJson("event-roblox.json", { v: 1, jadwal: {} });
+  const [dariUpdate, dariSitus, dariEvent] = await Promise.all([
     bacaChannelUpdate(kita),
     bacaSitus(situsLama.situs, {
       catatan, poinCatatan,
       // Sudah diringkas, dan (bila gamenya punya catatan yang lebih tua) sudah dibandingkan.
       sudah: (id, game, waktu) => !!lama.dibaca[id] && (!catatan[game] || Date.parse(waktu) <= Date.parse(catatan[game].diperbarui) || !!basi[id]),
     }),
+    bacaEvent(roblox, eventLama.jadwal, { catatan }),
   ]);
-  for (const l of dariSitus.log) console.log(l);
-  const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan];
+  for (const l of [...dariSitus.log, ...dariEvent.log]) console.log(l);
+  const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan];
   const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
   // Artikel situs dibuka sekali saja, jadi kode yang ditemukan di sana diingat sampai kita punya kodenya.
-  const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && !dariSitus.pesan.some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
-  const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual()] });
-  const calon = pilihCalon(semua, lama.dibaca);
+  const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && ![...dariSitus.pesan, ...dariEvent.pesan].some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
+  // Kode yang sudah tayang dari deskripsi gamenya (kode-ai.json) tak tercatat di `kita`.
+  const deskripsi = Object.entries((await bacaJson(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), {})).hasil ?? {}).map(([game, h]) => ({ game, kode: [...(h.kode ?? []), ...(h.hapus ?? [])].map((k) => ({ code: k.kode })) }));
+  const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual(), ...deskripsi] });
+  // Event Roblox sesudah yang lain, dari game yang paling ramai (urutan bacaEvent).
+  const urutan = new Map(dariEvent.pesan.map(({ p }, i) => [p.id, i]));
+  const semuaCalon = pilihCalon(semua, lama.dibaca), calonEvent = semuaCalon.filter((x) => urutan.has(x.id)).sort((a, b) => urutan.get(a.id) - urutan.get(b.id));
+  const calon = [...semuaCalon.filter((x) => !urutan.has(x.id)), ...calonEvent.slice(0, MAKS_EVENT)];
   let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);
   else if (calon.length) {
     const { default: Anthropic } = await import("@anthropic-ai/sdk");
-    let roblox = {};
-    try { roblox = bacaRoblox(DATA).games ?? {}; } catch { /* nama game cuma konteks */ }
     const nama = Object.fromEntries(calon.map((x) => [x.game, roblox[x.game]?.name ?? GAMES[x.game]?.name ?? x.game]));
     const kode = Object.fromEntries(semua.filter(({ p }) => p.kode?.length).map(({ p }) => [p.id, p.kode.map((k) => k.code)]));
     r = await ringkas(new Anthropic({ maxRetries: 2, timeout: 90_000 }), calon.slice(0, MAKS), { tercatat: lama.update, nama, kode });
@@ -140,10 +151,11 @@ async function main() {
   }
   const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen: new Set(gameBerhalaman()) }), kodeNyasar: nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const tayang = r.update.filter((u) => u.judul);
-  console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${((r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6).toFixed(4)}`);
+  console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${((r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6).toFixed(4)}`);
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}] ${u.judul.id}`);
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...isi }, null, 1) + "\n");
+  if (JSON.stringify(dariEvent.jadwal) !== JSON.stringify(eventLama.jadwal)) await writeFile(resolve(DATA, "event-roblox.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, jadwal: dariEvent.jadwal }, null, 1) + "\n");
   // Bahan yang sama dipakai untuk menjaga catatan game tetap benar (src/catatan-basi.mjs).
   // Keadaan situs disimpan terakhir: perubahan wiki yang belum tercatat dibaca lagi jam berikutnya.
   try {

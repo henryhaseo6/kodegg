@@ -20,9 +20,11 @@ import ShareButton from "../../../components/ShareButton.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
+import JadwalEvent from "../../../components/JadwalEvent.astro";
 import TabGame from "../../../components/TabGame.astro";
 import { punyaHalaman, riwayatGame } from "../../../lib/halaman-game.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
+import { loadJadwal } from "../../../lib/event-roblox.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
 import { namaSumber } from "../../../lib/nama-sumber.mjs";
 import RelatedGames from "../../../components/RelatedGames.astro";
@@ -56,6 +58,7 @@ const lain = g.hilangSejak ? g.active : g.lain;
 const semuaKode = [...resmi, ...lain].filter((c) => c.code);
 const catatan = g.hilangSejak ? null : catatanGame(g.id);
 const updateResmi = g.hilangSejak ? [] : await loadUpdateGame(g.id, catatan);
+const jadwalEvent = g.hilangSejak ? [] : await loadJadwal(g.id);
 // Halaman /update/ dan /panduan/ game ini (lib/halaman-game.mjs), null = tak punya.
 const riwayat = catatan && punyaHalaman(g.id) ? await riwayatGame(g.id) : null;
 // Statistik memakai kode yang sama dengan daftar di atas. Kode yang cuma ada di Discord/deskripsi
@@ -347,6 +350,8 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         </section>
 
         <AdSlot kind="inline" lang={lang} />
+
+        <JadwalEvent lang={lang} daftar={jadwalEvent} />
 
         {!riwayat && <UpdateResmi lang={lang} daftar={updateResmi} />}
 
