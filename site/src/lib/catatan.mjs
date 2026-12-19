@@ -1,5 +1,6 @@
 // CATATAN GAME: isi yang ditulis sendiri untuk halaman game tertentu (18 Des 2026), di luar
 // daftar kode yang dikumpulkan bot. Satu berkas per game di src/catatan/, kunci = ID game.
+import seratusHari from "../catatan/100-days-at-sea.mjs";
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
 import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
 import grimwilds from "../catatan/grimwilds.mjs";
@@ -14,7 +15,7 @@ import throwAnEgg from "../catatan/throw-an-egg-into-space.mjs";
 import tlon from "../catatan/tlon.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
 
-const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, grimwilds, "illegal-soccer": illegalSoccer, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, "voxel-wars": voxelWars };
+const CATATAN = { "100-days-at-sea": seratusHari, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, grimwilds, "illegal-soccer": illegalSoccer, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, "voxel-wars": voxelWars };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
