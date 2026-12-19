@@ -2,13 +2,14 @@
 // daftar kode yang dikumpulkan bot. Satu berkas per game di src/catatan/, kunci = ID game.
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
 import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
+import grimwilds from "../catatan/grimwilds.mjs";
 import nativeSoutherner from "../catatan/native-southerner.mjs";
 import nikki from "../catatan/nikki.mjs";
 import ragdollSoccer from "../catatan/ragdoll-soccer.mjs";
 import stealAnAnimePack from "../catatan/steal-an-anime-pack.mjs";
 import tlon from "../catatan/tlon.mjs";
 
-const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "native-southerner": nativeSoutherner, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, nikki, tlon };
+const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, grimwilds, "native-southerner": nativeSoutherner, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, nikki, tlon };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
