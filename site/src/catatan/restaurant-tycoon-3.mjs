@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk Restaurant Tycoon 3 (Roblox, Ultraw). Bahan: 77 event resmi gamenya di Roblox (20 Agu 2025
 // sampai 18 Des 2026), 38 badge resminya beserta jumlah pemain yang mendapatkannya, deskripsi resminya (API
-// publik Roblox, 19 Des 2026), dan #faq di Discord resminya Ultraw Games (disalin pemilik situs 19 Des 2026).
+// publik Roblox, 19 Des 2026), dan #faq serta #updates di Discord resminya Ultraw Games (disalin pemilik situs 19 Des 2026).
+// #updates memuat semua game Ultraw sejak 2019; yang dipakai di sini cuma bagian Restaurant Tycoon 3 (Mei 2025 ke atas).
 // Syarat bintang 5 dirangkum dari panduan pemain yang ditautkan FAQ itu (tqfuz, 13 Sep 2026). Wiki resminya
 // cuma ditautkan, isinya tidak disalin. Jumlah rincian hidangan di FAQ tak genap 332, jadi cuma totalnya yang ditulis.
 // Nama hidangan, badge, title, dan upgrade verbatim. Dua signature dish diganti
@@ -50,69 +51,73 @@ const BADGE = [
 ];
 // [waktu UTC, kode, judul & isi ID, judul & isi EN, rincian?]. Yang punya rincian tampil sebagai update besar.
 const UPDATE = [
-  ["2026-12-18T16:00:00Z", [], ["Statue Update", "Lima patung baru yang menampilkan avatarmu sendiri, lengkap dengan plakat nama."], ["Statue Update", "Five new statues that show your own avatar, complete with a name plaque."], {
-    id: ["Patung: Statue, Rock Statue, Gold Statue, Large Statue, dan Large Gold Statue, di bagian Art", "Warna: Rock dan Gold bisa dicat warna apa saja", "Staff: tampilan menu upgrade yang baru"],
-    en: ["Statues: Statue, Rock Statue, Gold Statue, Large Statue and Large Gold Statue, in the Art section", "Colours: Rock and Gold can be painted any colour", "Staff: a new upgrade menu"] }],
-  ["2026-12-11T16:00:00Z", [], ["Security Guard Update", "Penjaga yang mengejar pelanggan kabur dan menenangkan yang marah."], ["Security Guard Update", "A guard who chases dine-and-dashers and calms rude customers."], {
+  ["2026-12-18T16:00:00Z", ["strikeapose"], ["Statue Update", "Lima patung baru yang menampilkan avatarmu sendiri, lengkap dengan plakat nama."], ["Statue Update", "Five new statues that show your own avatar, complete with a name plaque."], {
+    id: ["Patung: Statue, Rock Statue, Gold Statue, Large Statue, dan Large Gold Statue, di bagian Art", "Warna: Rock dan Gold bisa dicat warna apa saja", "Pose: gamepass Custom Statues bisa menampilkan avatar pemain mana pun dalam 6 pose"],
+    en: ["Statues: Statue, Rock Statue, Gold Statue, Large Statue and Large Gold Statue, in the Art section", "Colours: Rock and Gold can be painted any colour", "Poses: the Custom Statues gamepass shows any player's avatar in 6 poses"] }],
+  ["2026-12-11T16:00:00Z", ["finally5"], ["Security Guard Update", "Penjaga yang mengejar pelanggan kabur dan menenangkan yang marah."], ["Security Guard Update", "A guard who chases dine-and-dashers and calms rude customers."], {
     id: ["Cara merekrut: beli upgrade Security, lalu rekrut dari menu Staff seharga $2.000", "Tugas: menangkap pelanggan kabur, menenangkan yang marah, dan mengantar VIP ke mejanya", "Level 5: menangkap semua pelanggan kabur dan menenangkan semua yang marah"],
     en: ["How to hire: buy the Security upgrade, then hire him from the Staff menu for $2,000", "Duties: catching dine-and-dashers, calming rude customers and escorting VIPs to their table", "Level 5: catches every dine-and-dasher and calms every rude customer"] }],
   ["2026-12-05T16:00:00Z", [], ["Winter Update, Part II", "Mata uang Candy Canes dan tantangan Natal baru."], ["Winter Update, Part II", "The Candy Canes currency and new Christmas challenges."], {
     id: ["Candy Canes: didapat dari tantangan Natal", "Furnitur: 8 barang Natal baru yang bisa dibuka", "Pelanggan dan pakaian: ikut bertema Natal"],
     en: ["Candy Canes: the new event currency", "Furniture: 8 new Christmas items to unlock", "Customers and outfits: dressed for Christmas"] }],
-  ["2026-11-27T16:00:00Z", [], ["Winter Update", "Map bersalju, 15 barang Natal kembali, dan 6 cake combo baru."], ["Winter Update", "A snowy map, 15 returning Christmas items, and 6 new cake combos."]],
-  ["2026-11-20T16:00:00Z", [], ["Mythical customer baru", "Satu lagi pelanggan mythical ditambahkan."], ["New mythical customer", "Another mythical customer joined the game."]],
-  ["2026-11-13T16:00:00Z", [], ["Thanksgiving Update 2026", "Tanam labu raksasa, lalu tukar dengan hidangan dan dekorasi."], ["Thanksgiving Update 2026", "Grow giant pumpkins and trade them for dishes and decorations."], {
+  ["2026-11-27T16:00:00Z", ["winter2026"], ["Winter Update", "Map bersalju, 15 barang Natal kembali, dan 6 cake combo baru."], ["Winter Update", "A snowy map, 15 returning Christmas items, and 6 new cake combos."]],
+  ["2026-11-20T16:00:00Z", ["mythical2"], ["Mythical customer baru", "Ultraw, pembuat gamenya, kini bisa datang ke restoranmu."], ["New mythical customer", "Ultraw, the game's creator, can now visit your restaurant."], {
+    id: ["Ultraw: peluang 1 banding 30 ribu pelanggan", "Saat dia datang: semua pemain di server mendapat cash 2 kali lipat selama 5 menit", "Catatan yang dia tinggalkan: senilai 15 diamonds", "Server: kini bisa merekrut sampai 10 orang"],
+    en: ["Ultraw: a 1 in 30,000 chance per customer", "When he walks in: everyone in the server gets 2x cash for 5 minutes", "The note he leaves: worth 15 diamonds", "Servers: you can now hire up to 10"] }],
+  ["2026-11-13T16:00:00Z", ["thx ultraw"], ["Thanksgiving Update 2026", "Tanam labu raksasa, lalu tukar dengan hidangan dan dekorasi."], ["Thanksgiving Update 2026", "Grow giant pumpkins and trade them for dishes and decorations."], {
     id: ["Pumpkin Patch: ditaruh seharga $50, tumbuh terus walaupun kamu offline", "Hasil langka: Giant dengan berat 2 kali lipat, dan Colossal 4 kali lipat", "Harvest Trader: menukar labu dengan 4 hidangan dan 9 dekorasi, dengan stok baru tiap 30 menit", "Golden Acorns: muncul di map tiap 15 sampai 25 menit"],
     en: ["Pumpkin Patch: costs $50 to place and keeps growing while you are offline", "Lucky rolls: Giant with 2x weight, and Colossal with 4x", "Harvest Trader: swapped pumpkins for 4 dishes and 9 decorations, with new stock every 30 minutes", "Golden Acorns: appeared around the map every 15 to 25 minutes"] }],
-  ["2026-11-06T16:00:00Z", [], ["TV Update", "TV bisa diganti salurannya, dan ada Fuse Box untuk mematikan listrik seluruh restoran."], ["TV Update", "TVs now have channels, and a Fuse Box can cut the power to the whole restaurant."]],
-  ["2026-10-30T16:00:00Z", [], ["Halloween Update, Pt. III", "Jelly Monster kembali dan harus diberi makan 75 juta jelly oleh semua pemain. Daily reward juga diperbaiki jadi 7 hari."], ["Halloween Update, Pt. III", "The Jelly Monster returned and all players had to feed him 75 million jellies. Daily rewards were also upgraded to 7 days."]],
+  ["2026-11-06T16:00:00Z", ["carrotnews"], ["TV Update", "TV bisa diganti salurannya, dan ada Fuse Box untuk mematikan listrik seluruh restoran."], ["TV Update", "TVs now have channels, and a Fuse Box can cut the power to the whole restaurant."]],
+  ["2026-10-30T16:00:00Z", ["trickortreat", "moneymoneymoney"], ["Halloween Update, Pt. III", "Jelly Monster kembali dan harus diberi makan 75 juta jelly oleh semua pemain. Daily reward juga diperbaiki jadi 7 hari."], ["Halloween Update, Pt. III", "The Jelly Monster returned and all players had to feed him 75 million jellies. Daily rewards were also upgraded to 7 days."]],
   ["2026-10-23T15:00:00Z", ["beast123"], ["Halloween Update, Pt. II", "Semua server memberi makan satu monster yang sama."], ["Halloween Update, Pt. II", "Every server fed the same monster."], {
     id: ["Feed the Beast: layani Jelly Monster Minions dengan hidangan Halloween", "Hadiah bersama: Cauldron, Skeleton, dan Cemetery Arch gratis untuk semua", "Music pack: 8 lagu seram seharga 20 diamonds"],
     en: ["Feed the Beast: serve Halloween dishes to Jelly Monster Minions", "Shared rewards: a free Cauldron, Skeleton and Cemetery Arch for everyone", "Music pack: 8 spooky tracks for 20 diamonds"] }],
-  ["2026-10-16T15:00:00Z", [], ["Halloween Update, Pt. I", "Tantangan harian yang memberi Bat Bucks, dan 10 furnitur seram baru di EKEA."], ["Halloween Update, Pt. I", "Daily challenges that pay Bat Bucks, and 10 new spooky items in EKEA."]],
-  ["2026-10-09T15:00:00Z", [], ["Fun Update, Pt. II", "Meriam, pintu jebakan, dan sakelar lampu. Ayunan dan perosotan kini benar-benar bisa dipakai."], ["Fun Update, Pt. II", "Cannons, trap doors and light switches. Swings and slides can now actually be used."]],
-  ["2026-10-02T15:00:00Z", [], ["Delivery Update", "Terima pesanan lewat telepon dan antar naik moped."], ["Delivery Update", "Take orders over the phone and deliver them by moped."], {
+  ["2026-10-16T15:00:00Z", ["2spooky"], ["Halloween Update, Pt. I", "Tantangan harian yang memberi Bat Bucks, dan 10 furnitur seram baru di EKEA."], ["Halloween Update, Pt. I", "Daily challenges that pay Bat Bucks, and 10 new spooky items in EKEA."]],
+  ["2026-10-09T15:00:00Z", ["cannon1"], ["Fun Update, Pt. II", "Meriam, pintu jebakan, dan sakelar lampu. Ayunan dan perosotan kini benar-benar bisa dipakai."], ["Fun Update, Pt. II", "Cannons, trap doors and light switches. Swings and slides can now actually be used."]],
+  ["2026-10-02T15:00:00Z", ["borntodeliver"], ["Delivery Update", "Terima pesanan lewat telepon dan antar naik moped."], ["Delivery Update", "Take orders over the phone and deliver them by moped."], {
     id: ["Delivery Counter: terbuka dengan upgrade Delivery", "Kapasitas: sampai 3 pesanan sekali jalan", "Driver: staf baru yang bisa menjawab telepon dan mengantar sendiri"],
     en: ["Delivery Counter: unlocked with the Delivery upgrade", "Capacity: up to 3 orders at a time", "Drivers: new staff who can answer the phone and deliver on their own"] }],
-  ["2026-09-26T16:00:00Z", [], ["Band Update", "Kolaborasi dengan band Glass Animals."], ["Band Update", "A collaboration with the band Glass Animals."], {
+  ["2026-09-26T16:00:00Z", ["wavey"], ["Band Update", "Kolaborasi dengan band Glass Animals."], ["Band Update", "A collaboration with the band Glass Animals."], {
     id: ["Quest: 4 quest Glass Animals, dengan 3 pertunjukan dan title Wavey sebagai hadiahnya", "Panggung: Dream Stage dan Pixel Stage", "Pelanggan: WaveyDave dari Glass Animals"],
     en: ["Quests: 4 Glass Animals quests, with 3 performances and the Wavey title to unlock", "Stages: Dream Stage and Pixel Stage", "Customer: WaveyDave from Glass Animals"] }],
-  ["2026-09-18T16:00:00Z", [], ["Player Titles Update", "Title yang tampil di chat dan di atas kepala pemain, plus voice chat."], ["Player Titles Update", "Titles that show in chat and above your head, plus voice chat."]],
-  ["2026-09-11T15:00:00Z", [], ["South America Update", "Enam hidangan Amerika Selatan, empat di antaranya dibuka lewat badge."], ["South America Update", "Six South American dishes, four of them unlocked through badges."], {
+  ["2026-09-18T16:00:00Z", ["visionary"], ["Player Titles Update", "Title yang tampil di chat dan di atas kepala pemain, plus voice chat."], ["Player Titles Update", "Titles that show in chat and above your head, plus voice chat."]],
+  ["2026-09-11T15:00:00Z", ["brazil44"], ["South America Update", "Enam hidangan Amerika Selatan, empat di antaranya dibuka lewat badge."], ["South America Update", "Six South American dishes, four of them unlocked through badges."], {
     id: ["Lewat badge: Provoleta, Pastel de Choclo, Suspiro a la Limeña, dan Pique Macho", "Lewat objectives: Lomo Saltado dan Chivito"],
     en: ["Through badges: Provoleta, Pastel de Choclo, Suspiro a la Limeña and Pique Macho", "Through objectives: Lomo Saltado and Chivito"] }],
-  ["2026-09-04T15:00:00Z", [], ["Objectives Update", "Sistem objectives dirombak supaya lebih bervariasi, dan ada aksesori pekerja baru."], ["Objectives Update", "A reworked objectives system with more variety, and new worker accessories."]],
-  ["2026-08-28T15:00:00Z", [], ["Earn Offline Update", "Pelanggan kini makan dan membayar walaupun kamu offline."], ["Earn Offline Update", "Customers now eat and pay while you are offline."], {
+  ["2026-09-04T15:00:00Z", ["fall2026"], ["Objectives Update", "Sistem objectives dirombak supaya lebih bervariasi, dan ada aksesori pekerja baru."], ["Objectives Update", "A reworked objectives system with more variety, and new worker accessories."]],
+  ["2026-08-28T15:00:00Z", ["offline1"], ["Earn Offline Update", "Pelanggan kini makan dan membayar walaupun kamu offline."], ["Earn Offline Update", "Customers now eat and pay while you are offline."], {
     id: ["Offline: semua pelanggan yang ada di restoranmu sudah membayar saat kamu kembali", "Cash Register: upgrade untuk mengambil semuanya sekaligus dari manager desk", "Franchise: sistem lamanya dihapus"],
     en: ["Offline: everyone in your restaurant will have paid by the time you return", "Cash Register: an upgrade that lets you collect it all from the manager desk", "Franchises: the old system was removed"] }],
   ["2026-08-21T15:00:00Z", [], ["Ice Cream Update", "Rancang es krim sendiri, bertepatan dengan ulang tahun pertama gamenya."], ["Ice Cream Update", "Design your own ice creams, timed with the game's first birthday."], {
     id: ["Ice Cream Stand: terbuka di Serving level 6, atau datangi toko es krim dekat pelabuhan", "Pilihan: Tub, Bowl, atau Cone, dengan 14 rasa dan 8 topping untuk dibuka", "Ulang tahun: 3 target bersama di EKEA untuk poster dan trofi"],
     en: ["Ice Cream Stand: unlocks at Serving level 6, or visit the ice cream shop near the port", "Choices: Tub, Bowl or Cone, with 14 flavors and 8 toppings to unlock", "Birthday: 3 global goals in EKEA for posters and a trophy"] }],
-  ["2026-08-14T15:00:00Z", [], ["Fun Update, Pt. 1", "Trampolin, conveyor, tangga, dan rak buku rahasia yang bisa dibuka seperti pintu."], ["Fun Update, Pt. 1", "Trampolines, conveyors, ladders, and a hidden bookshelf that opens like a door."]],
-  ["2026-08-07T15:00:00Z", [], ["Starter Restaurant Update", "Pembaruan untuk restoran awal pemain baru."], ["Starter Restaurant Update", "An update to the starter restaurant for new players."]],
+  ["2026-08-14T15:00:00Z", ["bounce99"], ["Fun Update, Pt. 1", "Trampolin, conveyor, tangga, dan rak buku rahasia yang bisa dibuka seperti pintu."], ["Fun Update, Pt. 1", "Trampolines, conveyors, ladders, and a hidden bookshelf that opens like a door."]],
+  ["2026-08-07T15:00:00Z", ["banana26"], ["Starter Restaurant Update", "Lima restoran awal baru: Banana Leaf Bistro, Classy Bistro, Classy French Café, Lumiere, dan Satsuki."], ["Starter Restaurant Update", "Five new starter restaurants: Banana Leaf Bistro, Classy Bistro, Classy French Café, Lumiere and Satsuki."]],
   ["2026-07-31T15:00:00Z", [], ["Europe Update", "Delapan signature dish Eropa dan empat badge baru."], ["Europe Update", "Eight European signature dishes and four new badges."]],
-  ["2026-07-24T15:00:00Z", [], ["Summer Templates", "Template Alora Grove dan Summer Terrace, plus kode mingguan untuk anggota grup."], ["Summer Templates", "The Alora Grove and Summer Terrace templates, plus weekly codes for group members."]],
-  ["2026-07-17T15:00:00Z", [], ["Classical Music Update", "Ansambel klasik bisa tampil di panggungmu, dan anggota grup mendapat daily reward 2 kali lipat."], ["Classical Music Update", "A classical ensemble can play on your stage, and group members get 2x daily rewards."]],
-  ["2026-07-10T15:00:00Z", [], ["Mid-July Update", "Enam burger combo baru, dan pekerja bisa disuruh istirahat."], ["Mid-July Update", "Six new burger combos, and workers can be sent on a break."]],
-  ["2026-07-03T15:00:00Z", [], ["Signature Dishes", "Hidangan khas tiap negara yang dibuka lewat badge."], ["Signature Dishes", "A special dish for each country, unlocked through badges."], {
+  ["2026-07-24T15:00:00Z", ["alora"], ["Summer Templates", "Template Alora Grove dan Summer Terrace, plus kode mingguan untuk anggota grup."], ["Summer Templates", "The Alora Grove and Summer Terrace templates, plus weekly codes for group members."]],
+  ["2026-07-17T15:00:00Z", ["vivaldi"], ["Classical Music Update", "Ansambel klasik bisa tampil di panggungmu, dan anggota grup mendapat daily reward 2 kali lipat."], ["Classical Music Update", "A classical ensemble can play on your stage, and group members get 2x daily rewards."]],
+  ["2026-07-10T15:00:00Z", ["relaxing9"], ["Mid-July Update", "Enam burger combo baru, dan pekerja bisa disuruh istirahat."], ["Mid-July Update", "Six new burger combos, and workers can be sent on a break."]],
+  ["2026-07-03T15:00:00Z", ["ube1"], ["Signature Dishes", "Hidangan khas tiap negara yang dibuka lewat badge."], ["Signature Dishes", "A special dish for each country, unlocked through badges."], {
     id: ["Isi: 8 signature dish dengan harga tinggi, yang juga menaikkan rating restoran", "Cara membuka: lihat kemajuanmu di menu milestones"],
     en: ["Contents: 8 high-priced signature dishes that also boost your restaurant rating", "How to unlock: check your progress in the milestones menu"] }],
-  ["2026-06-26T15:00:00Z", [], ["Mythical customer pertama", "Pelanggan dengan peluang 1 banding 20 ribu, dan tombol undo/redo di build mode."], ["The first mythical customer", "A customer with a 1 in 20k chance, and undo/redo in build mode."]],
-  ["2026-06-19T15:00:00Z", [], ["Summer Event", "Makanan, furnitur, dan obby musim panas."], ["Summer Event", "Summer food, furniture and an obby."], {
+  ["2026-06-26T15:00:00Z", ["rig2"], ["Mythical customer pertama", "Pelanggan dengan peluang 1 banding 20 ribu, dan tombol undo/redo di build mode."], ["The first mythical customer", "A customer with a 1 in 20k chance, and undo/redo in build mode."]],
+  ["2026-06-19T15:00:00Z", ["tiki7"], ["Summer Event", "Makanan, furnitur, dan obby musim panas."], ["Summer Event", "Summer food, furniture and an obby."], {
     id: ["Isi: 8 makanan, 8 furnitur, dan target bersama di EKEA", "Multi-Tasking: kamu bisa menerima pesanan dan mengambil uang sambil menyajikan makanan", "Tombol: semua tugas restoran bisa dilakukan dengan E atau F"],
     en: ["Contents: 8 foods, 8 furniture items and global goals in EKEA", "Multi-Tasking: you can take orders and collect money while serving food", "Keys: every restaurant task can be done with E or F"] }],
-  ["2026-06-12T15:00:00Z", [], ["Restaurant Templates", "Sembilan template restoran jadi dari Construction Craig, seperti French Bistro dan Modern Coffee House."], ["Restaurant Templates", "Nine ready-made restaurant templates from Construction Craig, such as a French Bistro and a Modern Coffee House."]],
+  ["2026-06-12T15:00:00Z", ["craig"], ["Restaurant Templates", "Sembilan template restoran jadi dari Construction Craig, seperti French Bistro dan Modern Coffee House."], ["Restaurant Templates", "Nine ready-made restaurant templates from Construction Craig, such as a French Bistro and a Modern Coffee House."]],
   ["2026-06-05T15:00:00Z", ["pizza123"], ["Pizza Stand Update", "Racik pizza sendiri dan cari combo rahasianya."], ["Pizza Stand Update", "Craft your own pizzas and look for the secret combos."], {
     id: ["Pizza Stand: terbuka di Food Mastery level 5, lewat build mode atau supermarket", "Combo rahasia: memberi diamonds, dan petunjuk developernya adalah pizza Hawaii"],
     en: ["Pizza Stand: unlocks at Food Mastery level 5, in build mode or at the supermarket", "Secret combos: pay diamonds, and the developer's hint is a Hawaiian pizza"] }],
-  ["2026-05-29T14:00:00Z", [], ["Menu and Cutlery Update", "Menu dan peralatan makan bisa diganti, dan menu makanan bisa dicari menurut negara."], ["Menu and Cutlery Update", "Customizable menus and cutlery, and you can search the food menu by country."]],
-  ["2026-05-22T15:00:00Z", [], ["Africa Event", "Event bertema Afrika. Makanan dan furniturnya kini ada di event history machine."], ["Africa Event", "An Africa-themed event. Its food and furniture are now in the event history machine."]],
+  ["2026-05-29T14:00:00Z", ["spoon3"], ["Menu and Cutlery Update", "Menu dan peralatan makan bisa diganti, dan menu makanan bisa dicari menurut negara."], ["Menu and Cutlery Update", "Customizable menus and cutlery, and you can search the food menu by country."]],
+  ["2026-05-22T15:00:00Z", ["africa"], ["Africa Event", "Event bertema Afrika. Makanan dan furniturnya kini ada di event history machine."], ["Africa Event", "An Africa-themed event. Its food and furniture are now in the event history machine."]],
   ["2026-05-15T15:00:00Z", ["auto123", "fishyfriday"], ["Summer Drinks Update", "Slushy, Horchata, dan minuman panas baru, plus dua kode uji coba gratis."], ["Summer Drinks Update", "Slushies, Horchata and new hot drinks, plus two free trial codes."]],
   ["2026-05-08T15:00:00Z", ["cookin"], ["Cooking Update", "Dapur level 4 dengan peralatan yang memasak jauh lebih cepat."], ["Cooking Update", "Level 4 kitchens with much faster equipment."], {
     id: ["Peralatan: Barbecue, Pizza Oven, Teppanyaki, Grill, Rotisserie Grill, dan Tandoor", "Chef's Tablet: menyimpan pesanan pelanggan secara digital"],
     en: ["Equipment: Barbecue, Pizza Oven, Teppanyaki, Grill, Rotisserie Grill and Tandoors", "Chef's Tablet: stores customer orders digitally"] }],
-  ["2026-05-01T15:00:00Z", ["dineanddash"], ["Dine-And-Dash Update", "Pelanggan yang kabur tanpa membayar, dan upgrade Security dengan kamera CCTV."], ["Dine-And-Dash Update", "Customers who run off without paying, and a Security upgrade with CCTV cameras."]],
-  ["2026-04-24T15:00:00Z", [], ["Restaurant Board Update", "Tema papan menu di depan restoran, dan dua penawaran mingguan di event history machine."], ["Restaurant Board Update", "Themes for the menu board outside, and two weekly offers in the event history machine."]],
+  ["2026-05-01T15:00:00Z", ["dineanddash"], ["Dine-And-Dash Update", "Pelanggan yang kabur tanpa membayar, dan upgrade Security dengan kamera CCTV."], ["Dine-And-Dash Update", "Customers who run off without paying, and a Security upgrade with CCTV cameras."], {
+    id: ["Peluang: 2% tanpa kamera", "Restoran kecil: 2 kamera menurunkannya jadi 0,6%", "Restoran besar 3 lantai: butuh 10 kamera"],
+    en: ["Chance: 2% without cameras", "Small restaurants: 2 cameras bring it down to 0.6%", "Large 3-story restaurants: you need 10 cameras"] }],
+  ["2026-04-24T15:00:00Z", ["star2"], ["Restaurant Board Update", "Tema papan menu di depan restoran, dan dua penawaran mingguan di event history machine."], ["Restaurant Board Update", "Themes for the menu board outside, and two weekly offers in the event history machine."]],
   ["2026-04-18T14:30:00Z", [], ["Plates & Bowls Update", "Piring dan mangkuk bisa diganti sesudah membeli upgrade Restaurant Storage."], ["Plates & Bowls Update", "Plates and bowls can be changed after buying the Restaurant Storage upgrade."]],
   ["2026-04-10T15:00:00Z", ["light26"], ["Lighting & Ambience Update", "Gaya cahaya, suasana, dan waktu di restoranmu bisa diatur sendiri."], ["Lighting & Ambience Update", "Set the lighting style, atmosphere and time of day in your restaurant."]],
   ["2026-04-03T15:00:00Z", ["diva"], ["RT3 x Chip Shop Diva", "Pelanggan selebriti yang memberi tip $100 kalau disajikan kentang goreng."], ["RT3 x Chip Shop Diva", "A celebrity customer who tips $100 when you serve her chips or fries."]],
@@ -122,38 +127,49 @@ const UPDATE = [
     id: ["Cake Stand: terbuka di Baking level 5, lewat build mode atau toko roti", "Badge: Creative Cooking untuk custom dish pertamamu"],
     en: ["Cake Stand: unlocks at Baking level 5, in build mode or at the bakery", "Badge: Creative Cooking for your first custom dish"] }],
   ["2026-03-06T16:00:00Z", ["moon1"], ["Ramadan Festival Event", "Delapan hidangan dan delapan dekorasi untuk menyambut Idulfitri."], ["Ramadan Festival Event", "Eight dishes and eight decorations to get ready for Eid."]],
-  ["2026-02-27T16:00:00Z", ["grass99", "ultraweats"], ["Modern Furniture Set", "Furnitur modern, dan 8 pack rahasia yang dibuka dengan kode kreator."], ["Modern Furniture Set", "Modern furniture, and 8 secret packs unlocked with content creator codes."]],
+  ["2026-02-27T16:00:00Z", ["grass99", "UltrawEats"], ["Modern Furniture Set", "Furnitur modern, dan 8 pack rahasia yang dibuka dengan kode kreator."], ["Modern Furniture Set", "Modern furniture, and 8 secret packs unlocked with content creator codes."]],
   ["2026-02-20T16:00:00Z", ["vip123"], ["VIP Tables", "Upgrade Restaurant Controls untuk meja VIP, pintu, dan lift khusus staf."], ["VIP Tables", "The Restaurant Controls upgrade, with VIP tables and staff-only doors and elevators."]],
   ["2026-02-13T16:00:00Z", ["horse2026"], ["Lunar New Year", "Dua belas tantangan obby untuk 12 furnitur Imlek."], ["Lunar New Year", "Twelve obby challenges for 12 Lunar New Year furniture items."]],
   ["2026-02-06T16:00:00Z", ["heart5"], ["Valentine's Day Items", "Furnitur Valentine di EKEA. Pemain kini bisa membawa 4 hidangan sekaligus."], ["Valentine's Day Items", "Valentine's furniture in EKEA. Players can now carry 4 dishes at once."]],
   ["2026-01-30T16:00:00Z", ["toytime"], ["Kids Menu", "Pelanggan anak dengan menu dan mainannya sendiri."], ["Kids Menu", "Kid customers with their own menu and toys."], {
     id: ["Kids Upgrade: membuat anak-anak bisa datang dan memesan dari menu khusus", "Storage Upgrade: untuk membuka mainan, dengan tantangan harian untuk koleksi lainnya"],
     en: ["Kids Upgrade: lets kids visit and order from a dedicated menu", "Storage Upgrade: unlocks toys, with daily challenges for more"] }],
-  ["2026-01-23T16:00:00Z", [], ["Bathroom Items", "Pelanggan benar-benar memakai wastafel dan pengering tangan, dan ada tiga badge baru."], ["Bathroom Items", "Customers now really use the sinks and dryers, and three new badges arrived."]],
-  ["2026-01-16T16:00:00Z", [], ["Event History Machine", "Mesin di plaza untuk barang event lama, plus furnitur klasik dari Restaurant Tycoon pertama."], ["Event History Machine", "A machine in the plaza for old event items, plus classic furniture from the original Restaurant Tycoon."]],
-  ["2026-01-09T16:00:00Z", [], ["Sushi Update", "Sushi Stand terbuka di Frying level 5, lewat Fishmonger atau build mode."], ["Sushi Update", "The Sushi Stand unlocks at Frying level 5, at the Fishmonger or in build mode."]],
-  ["2026-01-02T16:00:00Z", [], ["Demolition Update", "Restoran bisa dirobohkan."], ["Demolition Update", "Restaurants can be demolished."]],
+  ["2026-01-23T16:00:00Z", ["soap123"], ["Bathroom Items", "Pelanggan benar-benar memakai wastafel dan pengering tangan, dan ada tiga badge baru."], ["Bathroom Items", "Customers now really use the sinks and dryers, and three new badges arrived."]],
+  ["2026-01-16T16:00:00Z", ["classic16"], ["Event History Machine", "Mesin di plaza untuk barang event lama, plus furnitur klasik dari Restaurant Tycoon pertama."], ["Event History Machine", "A machine in the plaza for old event items, plus classic furniture from the original Restaurant Tycoon."]],
+  ["2026-01-09T16:00:00Z", ["tuna5"], ["Sushi Update", "Sushi Stand terbuka di Frying level 5, lewat Fishmonger atau build mode."], ["Sushi Update", "The Sushi Stand unlocks at Frying level 5, at the Fishmonger or in build mode."]],
+  ["2026-01-02T16:00:00Z", ["gift123"], ["Demolition Update", "Restoran bisa dirobohkan."], ["Demolition Update", "Restaurants can be demolished."]],
   ["2025-12-26T16:00:00Z", [], ["Fireworks", "Berbagai kembang api, dan admin event Boxing Day."], ["Fireworks", "A range of fireworks, and a Boxing Day admin event."]],
   ["2025-12-19T16:00:00Z", [], ["Winter Wonderland, Pt. III", "Arena es dan fitur kirim gamepass ke teman."], ["Winter Wonderland, Pt. III", "Ice rinks and gamepass gifting."]],
   ["2025-12-12T16:00:00Z", [], ["Winter Wonderland, Pt. II", "Menu makanan musim dingin dan pelanggan Natal."], ["Winter Wonderland, Pt. II", "A festive winter food menu and Christmas customers."]],
-  ["2025-12-05T16:00:00Z", [], ["Winter Wonderland, Pt. I", "Awal event musim dingin 2025."], ["Winter Wonderland, Pt. I", "The start of the 2025 winter event."]],
-  ["2025-11-28T16:00:00Z", [], ["Burger Update", "Burger Stand terbuka di Chopping level 5, lewat tukang daging atau build mode."], ["Burger Update", "The Burger Stand unlocks at Chopping level 5, at the butcher or in build mode."], {
+  ["2025-12-05T16:00:00Z", ["snowball"], ["Winter Wonderland, Pt. I", "Awal event musim dingin 2025."], ["Winter Wonderland, Pt. I", "The start of the 2025 winter event."]],
+  ["2025-11-28T16:00:00Z", ["bacon"], ["Burger Update", "Burger Stand terbuka di Chopping level 5, lewat tukang daging atau build mode."], ["Burger Update", "The Burger Stand unlocks at Chopping level 5, at the butcher or in build mode."], {
     id: ["Custom burger: hasil racikanmu masuk ke menu specials", "Tempat: beli standnya di build mode, atau pakai yang ada di tukang daging"],
     en: ["Custom burgers: your creations go on the specials menu", "Where: buy the stand in build mode, or use the one at the butcher"] }],
-  ["2025-11-21T16:00:00Z", [], ["Thanksgiving Update 2025", "Makanan dan furnitur Thanksgiving, dibuka dengan kupon dari tantangan."], ["Thanksgiving Update 2025", "Thanksgiving food and furniture, unlocked with coupons from challenges."]],
-  ["2025-11-15T16:00:00Z", [], ["Rude Customers", "Pelanggan yang marah dan harus ditenangkan."], ["Rude Customers", "Angry customers you have to calm down."]],
+  ["2025-11-21T16:00:00Z", ["thanks5"], ["Thanksgiving Update 2025", "Makanan dan furnitur Thanksgiving, dibuka dengan kupon dari tantangan."], ["Thanksgiving Update 2025", "Thanksgiving food and furniture, unlocked with coupons from challenges."]],
+  ["2025-11-15T16:00:00Z", ["outrage"], ["Rude Customers", "Pelanggan yang marah dan harus ditenangkan."], ["Rude Customers", "Angry customers you have to calm down."]],
   ["2025-11-07T16:00:00Z", [], ["Early November Update", "Friendship boost, dan pekerja bisa ditugaskan ke lantai tertentu."], ["Early November Update", "A friendship boost, and workers can be assigned to floors."]],
   ["2025-11-01T19:00:00Z", [], ["Drive Thru", "Rancang drive thru sendiri untuk pelanggan bermobil."], ["Drive Thru", "Design your own drive thru for customers in cars."]],
-  ["2025-10-17T14:00:00Z", [], ["Farm Update", "Empat bahan baru, jamur liar di hutan, dan stok toko kebun yang diisi ulang tiap 20 menit."], ["Farm Update", "Four new ingredients, mushroom foraging in the forest, and farm shop restocks every 20 minutes."]],
+  ["2025-10-23T14:11:00Z", ["spotlight"], ["Halloween Update Pt. III (2025)", "Aksesori Halloween untuk pekerja, plus Rune dan Key untuk event Halloween Spotlight di Roblox."], ["Halloween Update Pt. III (2025)", "Halloween worker accessories, plus a Rune and a Key for the Roblox Halloween Spotlight event."]],
+  ["2025-10-17T14:00:00Z", ["birthday"], ["Farm Update", "Empat bahan baru, jamur liar di hutan, dan stok toko kebun yang diisi ulang tiap 20 menit."], ["Farm Update", "Four new ingredients, mushroom foraging in the forest, and farm shop restocks every 20 minutes."]],
   ["2025-10-10T14:00:00Z", [], ["Halloween Update Pt. II (2025)", "Cuaca hujan dan hadiah Trick or Treat."], ["Halloween Update Pt. II (2025)", "Rainy weather and Trick or Treat gifts."]],
   ["2025-10-03T17:00:00Z", ["spook1"], ["Halloween Update (2025)", "Event Halloween pertama, dengan kupon untuk furnitur dan makanan."], ["Halloween Update (2025)", "The first Halloween event, with coupons for furniture and food."]],
   ["2025-09-26T17:00:00Z", [], ["Franchising Update", "Cara pertama mendapat uang saat offline, yang dihapus Agustus 2026."], ["Franchising Update", "The first way to earn money offline, removed in August 2026."]],
-  ["2025-09-19T17:00:00Z", [], ["Drinks Update", "Mesin minuman, milkshake bar, coffee bar, dan barista."], ["Drinks Update", "A drinks machine, milkshake bar, coffee bar and barista."]],
+  ["2025-09-19T17:00:00Z", ["milkshake"], ["Drinks Update", "Mesin minuman, milkshake bar, coffee bar, dan barista."], ["Drinks Update", "A drinks machine, milkshake bar, coffee bar and barista."]],
   ["2025-09-12T17:00:00Z", [], ["Celebrity Customer Update", "Pelanggan selebriti dengan peluang 1 banding 800, terbuka di bintang 3."], ["Celebrity Customer Update", "Celebrity customers with a 1 in 800 chance, unlocked at 3 stars."]],
-  ["2025-09-05T14:00:00Z", [], ["Retro Furniture Pack", "Toko EKEA dibuka bersama pack furnitur retro."], ["Retro Furniture Pack", "The EKEA store opened with a retro furniture pack."]],
+  ["2025-09-05T14:00:00Z", ["jukebox"], ["Retro Furniture Pack", "Toko EKEA dibuka bersama pack furnitur retro."], ["Retro Furniture Pack", "The EKEA store opened with a retro furniture pack."]],
   ["2025-08-29T17:00:00Z", [], ["Manager Desk Update", "Meja manajer untuk mengatur restoran."], ["Manager Desk Update", "A manager desk for running your restaurant."]],
   ["2025-08-23T19:00:00Z", [], ["Third Floor Update", "Restoran bisa dibangun sampai lantai tiga."], ["Third Floor Update", "Restaurants can be built up to a third floor."]],
   ["2025-08-20T14:00:00Z", [], ["Grand Release", "Restaurant Tycoon 3 resmi dirilis."], ["Grand Release", "Restaurant Tycoon 3 was officially released."]],
+  ["2025-08-18T13:34:00Z", [], ["Daily Rush Hour", "Jam sibuk harian dengan bonus cash, dan langkah membumbui masakan dengan garam, lada, atau herba."], ["Daily Rush Hour", "A daily rush hour with cash perks, and a seasoning step with salt, pepper or herbs."]],
+  ["2025-07-15T12:29:00Z", [], ["Daily Friendship Meter", "Sumber diamonds harian, sehari sesudah perluasan plot diperbarui."], ["Daily Friendship Meter", "A daily source of diamonds, one day after the plot expansions were improved."]],
+  ["2025-07-07T07:22:00Z", ["10million"], ["10 juta kunjungan", "Kode perayaan, dan sistem pemuatan restoran yang mengurangi lag."], ["10 million visits", "A celebration code, and a loading system that cuts down lag."]],
+  ["2025-07-02T12:26:00Z", [], ["Farming Update", "Kebun untuk menanam bahan sendiri."], ["Farming Update", "A farm for growing your own ingredients."], {
+    id: ["Kebun: tanam sendiri bahan untuk menaikkan harga hidangan", "Boost: sebagian makanan mulai butuh lebih dari satu bahan yang sama", "Menu teleport: ditambahkan di update yang sama"],
+    en: ["Farm: grow the ingredients that boost your dishes yourself", "Boosts: some foods started to need more than one of each ingredient", "Teleports menu: added in the same update"] }],
+  ["2025-06-24T13:51:00Z", [], ["Beta: map baru", "Gamenya masuk masa beta dengan map baru. Siklus siang dan malam menyusul sehari kemudian."], ["Beta: new map", "The game entered beta with a new map. A day and night cycle followed one day later."]],
+  ["2025-06-13T14:18:00Z", [], ["Makan di restoran pemain lain", "Kamu bisa memesan makanan di restoran milik pemain lain."], ["Eating at other restaurants", "You can order food at restaurants owned by other players."]],
+  ["2025-06-11T13:16:00Z", ["Alpha"], ["Alpha: tampilan toko baru", "Menu toko yang baru, sehari sesudah menu rating ditambahkan."], ["Alpha: new shop menu", "A new shop menu, one day after the ratings menu was added."]],
+  ["2025-05-04T12:35:00Z", ["RT3", "EarlyBird"], ["Alpha: changelog pertama", "Perbaikan pertama yang diumumkan untuk versi alpha, bersama dua kode pertamanya."], ["Alpha: first changelog", "The first announced fixes for the alpha version, along with its first two codes."]],
 ];
 
 export default {
@@ -161,15 +177,15 @@ export default {
   halaman: {
     topik: { id: "Bintang 5, Resep & Badge", en: "5 Stars, Recipes & Badges" },
     update: {
-      id: "Semua update Restaurant Tycoon 3 sejak rilis Agustus 2025: stand baru, event, staf, dan kodenya. Diringkas dari event resminya di Roblox.",
-      en: "Every Restaurant Tycoon 3 update since its August 2025 release: new stands, events, staff and codes. Summarised from its official Roblox events.",
+      id: "Semua update Restaurant Tycoon 3 sejak masa alpha Mei 2025: stand baru, event, staf, dan kodenya. Diringkas dari pengumuman resminya.",
+      en: "Every Restaurant Tycoon 3 update since the May 2025 alpha: new stands, events, staff and codes. Summarised from its official posts.",
     },
     panduan: {
       id: "Syarat bintang 5, racikan termahal, hidangan lewat badge, semua stand, 35 badge, title, dan pelanggan langka.",
       en: "5 star requirements, the most expensive recipes, badge dishes, food stands, 35 badges, titles and rare customers.",
     },
   },
-  diperbarui: "2026-12-19T19:50:00Z",
+  diperbarui: "2026-12-19T20:25:00Z",
   ringkas: {
     id: "Restaurant Tycoon 3 adalah game membangun restoran di Roblox dari Ultraw. Kamu merancang bangunannya, memasak, melayani pelanggan, lalu merekrut staf sampai restoranmu bintang 5. Gamenya rilis 20 Agustus 2025 dan sudah dikunjungi 405 juta kali. Kodenya memberi cash, diamonds, atau satu set hiasan dari kreator.",
     en: "Restaurant Tycoon 3 is a restaurant building game on Roblox by Ultraw. You design the building, cook, serve customers and hire staff until you reach 5 stars. It was released on 20 August 2025 and has passed 405 million visits. Its codes give cash, diamonds, or a set of decorations from a content creator.",
@@ -309,12 +325,24 @@ export default {
       judul: t("Pelanggan khusus", "Special customers"),
       ket: t("Masing-masing datang dengan risiko atau hadiahnya sendiri.", "Each one brings its own risk or reward."),
       baris: [
-        { nama: "Mythical", id: "Yang pertama punya peluang 1 banding 20 ribu. Yang kedua ditambahkan November 2026.", en: "The first has a 1 in 20k chance. A second one was added in November 2026." },
+        { nama: "Mythical", id: "Yang pertama, sejak Juni 2026, punya peluang 1 banding 20 ribu.", en: "The first one, added in June 2026, has a 1 in 20k chance." },
+        { nama: "Ultraw", id: "Mythical kedua, 1 banding 30 ribu. Semua pemain di server mendapat cash 2 kali lipat selama 5 menit, dan catatannya senilai 15 diamonds.", en: "The second mythical, 1 in 30,000. Everyone in the server gets 2x cash for 5 minutes, and his note is worth 15 diamonds." },
         { nama: "Celebrity", id: "Peluang 1 banding 800, terbuka di bintang 3. Membuat pelanggan datang lebih cepat dan menjatuhkan cash saat pergi.", en: "A 1 in 800 chance, unlocked at 3 stars. They bring customers in faster and drop cash when they leave." },
         { nama: "Chip Shop Diva", id: "Sajikan chips atau fries untuk tip $100.", en: "Serve her chips or fries for a $100 tip." },
-        { nama: "Dine-and-dash", id: "Tangkap sebelum keluar, atau uangnya hilang semua.", en: "Catch them before they exit, or you lose all the money." },
+        { nama: "Dine-and-dash", id: "Tangkap sebelum keluar, atau uangnya hilang semua. Peluangnya 2%, dan 2 kamera menurunkannya jadi 0,6% di restoran kecil. Restoran 3 lantai butuh 10 kamera.", en: "Catch them before they exit, or you lose all the money. The chance is 2%, and 2 cameras bring it down to 0.6% in a small restaurant. A 3-story one needs 10 cameras." },
         { nama: t("Pelanggan marah", "Rude customers"), id: "Menenangkannya memberi hadiah $75.", en: "Calming one down pays $75." },
         { nama: t("Anak-anak", "Kids"), id: "Datang sesudah kamu membeli Kids Upgrade. Mainan menambah tagihan mejanya.", en: "They visit once you buy the Kids Upgrade. Toys add to the table's bill." },
+      ],
+    },
+    {
+      judul: t("Staf yang bisa direkrut", "Staff you can hire"),
+      ket: t("Dari catatan update resminya. Naikkan levelnya di menu Staff.", "From the official update notes. Level them up in the Staff menu."),
+      baris: [
+        { nama: "Chef", id: "Level 4 berjalan 30% lebih cepat. Level 5 berjalan 60% lebih cepat dan mengaduk lebih cepat.", en: "Level 4 walks 30% faster. Level 5 walks 60% faster and mixes faster." },
+        { nama: "Server", id: "Sampai 10 orang. Yang kesembilan seharga $28.000 dan yang kesepuluh $40.000.", en: "Up to 10 of them. The ninth costs $28,000 and the tenth $40,000." },
+        { nama: "Barista", id: "Menyiapkan minuman, ada sejak Drinks Update.", en: "Prepares drinks, added in the Drinks Update." },
+        { nama: "Driver", id: "Menjawab telepon dan mengantar pesanan. Levelnya membuat mereka membawa lebih banyak tas dan menyetir lebih cepat.", en: "Answers the phone and delivers orders. Levels let them carry more bags and drive faster." },
+        { nama: "Security Guard", id: "$2.000 sesudah upgrade Security. Level 5 menangkap semua pelanggan kabur dan menenangkan semua yang marah.", en: "$2,000 after the Security upgrade. At level 5 he catches every dine-and-dasher and calms every rude customer." },
       ],
     },
     {
@@ -350,6 +378,10 @@ export default {
         { nama: t("Tugas restoran", "Restaurant tasks"), id: "E atau F di PC, X atau Y di gamepad.", en: "E or F on PC, X or Y on a gamepad." },
         { nama: t("Batalkan dan ulangi", "Undo and redo"), id: "Ctrl+Z dan Ctrl+Y, di build mode dan saat meracik custom dish.", en: "Ctrl+Z and Ctrl+Y, in build mode and while making custom dishes." },
         { nama: t("Pintu dan kursi", "Doors and seats"), id: "F di PC, Y di gamepad.", en: "F on PC, Y on a gamepad." },
+        { nama: t("Lari", "Sprint"), id: "Q untuk menyalakan dan mematikannya, di luar build mode.", en: "Q turns it on and off, outside build mode." },
+        { nama: t("Klakson moped", "Moped horn"), id: "H di keyboard, R3 di gamepad.", en: "H on keyboard, R3 on a gamepad." },
+        { nama: t("Masukkan atau keluarkan dari menu", "Add or remove from the menu"), id: "Tahan Shift atau Ctrl sambil mengeklik makanan.", en: "Hold Shift or Ctrl while clicking a food." },
+        { nama: t("Foto restoran", "Restaurant photos"), id: "/freecam untuk kamera bebas, /toggleui untuk menyembunyikan tampilan.", en: "/freecam for a free camera, /toggleui to hide the interface." },
         { nama: t("Cari menu menurut negara", "Search dishes by country"), id: "Ketik usa atau Chinese di menu makanan.", en: "Type usa or Chinese in the food menu." },
       ],
     },
@@ -364,9 +396,9 @@ export default {
     ],
   },
   sumberUpdate: {
-    url: "https://www.roblox.com/games/119048529960596/Restaurant-Tycoon-3",
-    id: ["Diringkas dari event resmi Restaurant Tycoon 3 di", "halaman gamenya di Roblox"],
-    en: ["Summarised from Restaurant Tycoon 3's official events on its", "Roblox game page"],
+    url: "https://discord.gg/kqPwm9RmJm",
+    id: ["Diringkas dari event resminya di Roblox dan channel #updates di", "Discord Ultraw Games"],
+    en: ["Summarised from its official Roblox events and the #updates channel on the", "Ultraw Games Discord"],
   },
   update: UPDATE.map(([waktu, kode, id, en, rincian]) => ({ waktu, kode, ...(rincian ? { besar: true, rincian } : {}), id, en })),
   lain: [
@@ -388,6 +420,15 @@ export default {
     {
       id: ["Masakan awal yang paling menguntungkan", "FAQ resminya menyarankan masakan Jepang atau Inggris untuk restoran pertama. Sampai Desember 2026 ada 332 makanan dan 24 minuman, dan 200 di antaranya perlu dibuka untuk bintang 5."],
       en: ["The best starting cuisine", "The official FAQ recommends Japanese or UK cuisine for your first restaurant. As of December 2026 there are 332 foods and 24 drinks, and you need 200 foods unlocked for 5 stars."],
+    },
+    {
+      soal: "kode",
+      id: ["Kode yang sering salah tempat", "builder26 dan BikeRide diumumkan untuk Gym Tycoon 2, sedangkan Bugs2026 dan christmasmiracle untuk Restaurant Tycoon 2. Developernya memakai satu channel untuk semua gamenya, jadi kode itu sering ikut tercatat di sini."],
+      en: ["Codes that often get mixed up", "builder26 and BikeRide were announced for Gym Tycoon 2, while Bugs2026 and christmasmiracle were for Restaurant Tycoon 2. The developer uses one channel for all of its games, so these codes are often listed here by mistake."],
+    },
+    {
+      id: ["Beli bahan di toko kebun dan toko roti dulu", "Harga bahan di supermarket 30% lebih mahal. Toko kebun dan toko roti mengisi ulang stoknya tiap 20 menit."],
+      en: ["Buy ingredients at the farm shop and bakery first", "The same ingredients cost 30% more at the supermarket. The farm shop and bakery restock every 20 minutes."],
     },
     {
       id: ["Barang event lama masih bisa didapat", "Event history machine di plaza menjual makanan dan furnitur dari event yang sudah lewat, seperti Lunar New Year, Ramadan, dan Summer. Ada 2 penawaran yang berganti tiap Senin pukul 07.00 WIB."],
