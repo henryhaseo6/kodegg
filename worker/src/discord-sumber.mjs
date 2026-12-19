@@ -31,7 +31,7 @@ export const SERVER_RESMI = [
   { guildId: "1563463451089571970", game: "steal-an-anime-pack", platform: "roblox", server: "Steal an Anime Pack", invite: "https://discord.gg/animepack" },
   { guildId: "1216386578856022066", game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X", invite: "https://discord.gg/animecrusaders" },
   { guildId: "1186570213077041233", game: "sols-rng", platform: "roblox", server: "Sol's RNG", invite: "https://discord.gg/solsrng" },
-  { guildId: "1567118206815051927", game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer", invite: "https://discord.gg/j5Sxqky5CW" },
+  { guildId: "1567118206815051927", game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer", invite: "https://discord.gg/ragdollsoccer" },
   { guildId: "1568452897853677630", game: "voxel-wars", platform: "roblox", server: "Voxel Wars", invite: "https://discord.gg/VoxelWars" },
   { guildId: "1551684901907210300", game: "escape-huss-valley", platform: "roblox", server: "Huss Valley", invite: "https://discord.gg/hussvalleyhq" },
   { guildId: "706613146156138557", game: "driving-empire", platform: "roblox", server: "Driving Empire Community", invite: "https://discord.gg/driving" },
