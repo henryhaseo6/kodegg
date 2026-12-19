@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T17:10:16.352Z",
+ "updatedAt": "2026-12-19T18:18:48.694Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -218,6 +218,23 @@
     }
    }
   ],
+  "army-commander-tycoon": [
+   {
+    "id": "1583860423865028171",
+    "waktu": "2026-12-19T14:55:51.753Z",
+    "url": "https://www.roblox.com/events/3415572619169235616",
+    "jenis": "event",
+    "sampai": "2026-12-20",
+    "judul": {
+     "id": "Event pertempuran IMPERIUM di Army Commander Tycoon",
+     "en": "IMPERIUM battle event in Army Commander Tycoon"
+    },
+    "isi": {
+     "id": "Semua pemain yang ikut bertarung mendapat Gold dan seragam tentara Roman khusus event. Jika menang, seluruh server mendapat hadiah ekstra khusus event. Pertempuran berlangsung pada 19 Desember pukul 15:00 dan 23:00 UTC, serta 20 Desember pukul 11:00 UTC.",
+     "en": "Everyone who fights earns Gold and an event-only Roman army uniform. If the battle is won, the whole server earns an extra event-only reward. Battles run on 19 December at 15:00 and 23:00 UTC, and 20 December at 11:00 UTC."
+    }
+   }
+  ],
   "ba": [
    {
     "id": "1583426612471398422",
@@ -264,6 +281,38 @@
     "isi": {
      "id": "Update 5 menghadirkan jalan tol beku yang bisa dikendarai serta MAP QUESTS baru. Daftar perubahan lengkap tersedia di dalam game.",
      "en": "Update 5 adds a frozen motorway to drive on and new MAP QUESTS. The full update log is available in game."
+    }
+   }
+  ],
+  "build-a-steal-an-egg": [
+   {
+    "id": "1582517624363993516",
+    "waktu": "2026-12-15T22:00:03.404Z",
+    "url": "https://www.roblox.com/events/2427526685720183382",
+    "jenis": "update",
+    "judul": {
+     "id": "Fitur fusion baru untuk menemukan kombinasi baru",
+     "en": "New fusion feature to discover new combinations"
+    },
+    "isi": {
+     "id": "Fitur fusion baru memungkinkan pemain menggabungkan sesuatu untuk menemukan kombinasi baru dan mendapat hadiah terbatas.",
+     "en": "The new fusion feature lets you fuse to discover new combinations, and fusing earns limited rewards."
+    }
+   }
+  ],
+  "build-a-striker": [
+   {
+    "id": "1583846604942593386",
+    "waktu": "2026-12-19T14:00:57.065Z",
+    "url": "https://www.roblox.com/events/3873853433255690876",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 10 menghadirkan gamemode baru dan perubahan kualitas hidup",
+     "en": "Update 10 brings a new gamemode and quality of life changes"
+    },
+    "isi": {
+     "id": "Update 10 menambahkan gamemode baru, fitur quality of life, dan beberapa rework.",
+     "en": "Update 10 adds a brand new gamemode, quality of life features, and some reworks."
     }
    }
   ],
@@ -837,6 +886,22 @@
     }
    }
   ],
+  "mafia": [
+   {
+    "id": "1583574764428094903",
+    "waktu": "2026-12-18T20:00:45.236Z",
+    "url": "https://www.roblox.com/events/3761740264690025020",
+    "jenis": "update",
+    "judul": {
+     "id": "Chapter 5 SILENT NIGHT dan event musim dingin Mafia hadir",
+     "en": "Chapter 5 SILENT NIGHT and Mafia winter event arrive"
+    },
+    "isi": {
+     "id": "Chapter 5 mengajak pemain mencari Christmas Angel dan gaun emasnya yang hilang di Alpine Hotel baru. Event musim dingin menambahkan mata uang musiman, toko musiman, dan Christmas Calendar 8 hari.",
+     "en": "Chapter 5 has players search the new Alpine Hotel for the missing Christmas Angel and her gold gown. The winter event adds a seasonal currency, a seasonal shop, and an 8-day Christmas Calendar."
+    }
+   }
+  ],
   "mini-war": [
    {
     "id": "1581385196127965300",
@@ -1106,6 +1171,22 @@
     }
    }
   ],
+  "ragdoll-craft-sandbox": [
+   {
+    "id": "1581400479006080965",
+    "waktu": "2026-12-12T20:00:55.195Z",
+    "url": "https://www.roblox.com/events/7954013297062314558",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 4 menghadirkan boss Herobrine dan Infinity Gauntlet baru",
+     "en": "Update 4 adds Herobrine boss fight and redesigned Infinity Gauntlet"
+    },
+    "isi": {
+     "id": "Herobrine bisa muncul saat kamu memunculkan Blocky atau Villager, dan dapat dibuka di SPAWN setelah dikalahkan dalam boss fight. Infinity Gauntlet kembali dengan enam batu yang didesain ulang dan kekuatan baru.",
+     "en": "Herobrine may appear when you spawn a Blocky or Villager, and he can be unlocked in SPAWN after you beat him in a boss fight. The Infinity Gauntlet returns with six redesigned stones and new powers."
+    }
+   }
+  ],
   "ragdoll-soccer": [
    {
     "id": "1583559709741460716",
@@ -1154,6 +1235,22 @@
     }
    }
   ],
+  "ride-storm": [
+   {
+    "id": "1583906882412847102",
+    "waktu": "2026-12-19T18:00:28.334Z",
+    "url": "https://www.roblox.com/events/2354207614371496609",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal baru di Ride Storm",
+     "en": "New Christmas event in Ride Storm"
+    },
+    "isi": {
+     "id": "Event Natal baru di Ride Storm akan hadir dengan motor edisi terbatas, hadiah Natal eksklusif, dan item serta kosmetik terbatas. Sebagian hadiah hanya tersedia selama event.",
+     "en": "A new Christmas event in Ride Storm will bring limited edition motorcycles, exclusive Christmas rewards, and limited-time items and cosmetics. Some rewards will only be available during the event."
+    }
+   }
+  ],
   "rivals": [
    {
     "id": "1583182159807457494",
@@ -1167,6 +1264,38 @@
     "isi": {
      "id": "RIVALS ikut Giftsplosion Roblox. Selesaikan tugas event khusus untuk membuka hadiah gratis dan mendapatkan badge event.",
      "en": "RIVALS is joining Roblox's Giftsplosion. Complete special event tasks to unlock free rewards and earn the event badge."
+    }
+   }
+  ],
+  "rocitizens": [
+   {
+    "id": "1583903211503478064",
+    "waktu": "2026-12-19T17:45:53.121Z",
+    "url": "https://www.roblox.com/events/8906998790827934329",
+    "jenis": "event",
+    "judul": {
+     "id": "Winter Festival dan furnitur baru di RoCitizens",
+     "en": "Winter Festival and new furniture in RoCitizens"
+    },
+    "isi": {
+     "id": "Klaim Daily Gift di Winter Festival untuk peluang mendapatkan Sleigher atau item eksklusif musiman.",
+     "en": "Claim your Daily Gift at the Winter Festival for a chance to win the Sleigher or the seasonal exclusive item."
+    }
+   }
+  ],
+  "roll-your-heroes": [
+   {
+    "id": "1581709797194147710",
+    "waktu": "2026-12-13T16:30:02.398Z",
+    "url": "https://www.roblox.com/events/4330106494044471954",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Soul Storm di Roll Your Heroes",
+     "en": "Soul Storm event in Roll Your Heroes"
+    },
+    "isi": {
+     "id": "Badai jiwa berlangsung 15 menit setiap jam di semua server. Musuh yang dikalahkan langsung menjatuhkan Souls tanpa perlu prestige, dengan Souls 10x dan drop makin besar di stage yang lebih dalam. Musuh yang dibersihkan lewat Fast Clear juga dihitung.",
+     "en": "A Soul Storm hits every server every hour for 15 minutes. Every enemy you defeat drops Souls on the spot without needing prestige, with 10x Souls and bigger drops on deeper stages. Enemies cleared by Fast Clear count too."
     }
    }
   ],
@@ -1215,6 +1344,23 @@
     "isi": {
      "id": "Senjata kini bisa disesuaikan dengan skin, stiker, dan attachment.",
      "en": "Weapons can now be customised with skins, stickers and attachments."
+    }
+   }
+  ],
+  "slap-volleyball": [
+   {
+    "id": "1583906763571721888",
+    "waktu": "2026-12-19T18:00:00.000Z",
+    "url": "https://www.roblox.com/events/5110376024770741003",
+    "jenis": "event",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Event CHRISTMAS RESCUE: kumpulkan stempel untuk menyelamatkan Pip",
+     "en": "CHRISTMAS RESCUE event: collect stamps to save Pip"
+    },
+    "isi": {
+     "id": "Stempel baru terbuka setiap hari dari 20 sampai 24 Desember, dan stempel yang terlewat bisa dikejar. Lima stempel membuka Drumline Mitts, api Offbeat, dan Encore Cape.",
+     "en": "A new stamp opens each day from December 20 to 24, and missed stamps can be caught up. Five stamps unlock Drumline Mitts, the Offbeat flame, and the Encore Cape."
     }
    }
   ],
@@ -1295,6 +1441,38 @@
     "isi": {
      "id": "Map baru Arctic (Christmas version) hadir bersama boss Yeti dan Dr. Bananov. Class baru Cryomancer dan Valkyrie juga ditambahkan dengan senjata barunya.",
      "en": "The new Arctic map (Christmas version) comes with the bosses Yeti and Dr. Bananov. New classes Cryomancer and Valkyrie are added along with new weapons."
+    }
+   }
+  ],
+  "survive-the-night": [
+   {
+    "id": "1583865301111286882",
+    "waktu": "2026-12-19T15:15:14.579Z",
+    "url": "https://www.roblox.com/events/6142574640161227535",
+    "jenis": "update",
+    "judul": {
+     "id": "Mode Abyss baru dan bagian ketiga event Winter",
+     "en": "New Abyss gamemode and Winter event part 3"
+    },
+    "isi": {
+     "id": "Mode Abyss baru menghadirkan tower, pet, dan isi eksklusif lainnya. Ini adalah bagian terakhir dari event Winter, jadi kumpulkan snowflake yang kamu punya.",
+     "en": "The new Abyss gamemode comes with exclusive towers, pets and more. This is the final part of the Winter event, so save up your snowflakes."
+    }
+   }
+  ],
+  "survive-your-ideas": [
+   {
+    "id": "1583905365782237764",
+    "waktu": "2026-12-19T17:54:26.741Z",
+    "url": "https://www.roblox.com/events/4328817467991392843",
+    "jenis": "update",
+    "judul": {
+     "id": "Mode Battle Royale hadir di Survive Your Ideas",
+     "en": "Battle Royale mode arrives in Survive Your Ideas"
+    },
+    "isi": {
+     "id": "Pemain melompat dari bus sekolah yang terbang dan mendarat di Bloxy Bay untuk bertahan hingga tersisa satu. Teleporter Battle Royale ada di lobi.",
+     "en": "Players jump from the flying school bus, land on Bloxy Bay, and fight to be the last player alive. The Battle Royale teleporter is in the lobby."
     }
    }
   ],
@@ -1458,6 +1636,22 @@
     }
    }
   ],
+  "untitled-attack-on-titan": [
+   {
+    "id": "1583574822897526680",
+    "waktu": "2026-12-18T20:00:59.176Z",
+    "url": "https://www.roblox.com/events/3904840872757428889",
+    "jenis": "update",
+    "judul": {
+     "id": "Freeroam dikerjakan ulang dengan map besar dan quest baru",
+     "en": "Freeroam reworked with a huge new map and new quests"
+    },
+    "isi": {
+     "id": "Freeroam dikerjakan ulang dengan map baru yang besar, quest baru, mekanik yang direvisi, dan TITANS yang lebih pintar.",
+     "en": "Freeroam has been reworked with a new huge map, new quests, reworked mechanics, and smarter TITANS."
+    }
+   }
+  ],
   "wake-up-an-animal": [
    {
     "id": "1582804691107911798",
@@ -1503,6 +1697,20 @@
     "isi": {
      "id": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" dijadwalkan rilis pada 22 Desember (UTC+8). Kalender event untuk Version 4.0 juga sudah dibagikan.",
      "en": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" is planned for release on December 22 (UTC+8). An event calendar for Version 4.0 has also been shared."
+    }
+   },
+   {
+    "id": "1583892769787740334",
+    "waktu": "2026-12-19T05:39:56.372Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583720521256673341",
+    "jenis": "event",
+    "judul": {
+     "id": "Challenge Cycle ketiga Endstate Matrix: Nightmare's End",
+     "en": "Third Challenge Cycle for Endstate Matrix: Nightmare's End"
+    },
+    "isi": {
+     "id": "Setelah update Version 4.0, Endstate Matrix akan masuk ke Challenge Cycle ketiga, Nightmare's End, dengan aturan dan hadiah tantangan yang diperbarui.",
+     "en": "After the Version 4.0 update, Endstate Matrix will enter its third Challenge Cycle, Nightmare's End, with updated challenge rules and rewards."
     }
    },
    {
@@ -1790,6 +1998,28 @@
   "1583846513438756379": "cb0341e01622",
   "1581400340661494014": "4c42ba2e9f3e",
   "1581687244522027007": "9e57ec0d0342",
-  "1583423579751248588": "a8151fd2149d"
+  "1583423579751248588": "a8151fd2149d",
+  "1583892769787740334": "538d91bb5f5a",
+  "1583906768932093324": "a7e7e2fe9295",
+  "1583906905146112403": "94f2dd87cab4",
+  "1583906769611855489": "75f1d1c76789",
+  "1583906763571721888": "bb1928aa881c",
+  "1583907014361417745": "a6b97d606be1",
+  "1583906882412847102": "5cfdf76e1660",
+  "1583905365782237764": "cd03e714d92a",
+  "1583604965237306562": "4d50a18d91f9",
+  "1582872455482379235": "11b8c390864c",
+  "1583906769871158613": "b36b339a2c34",
+  "1583574764428094903": "c0ca5e69e770",
+  "1583860423865028171": "1a28d12174aa",
+  "1583831362023484578": "f54473193e96",
+  "1581709797194147710": "05cdcfce8ec2",
+  "1583865301111286882": "781bd48ac97b",
+  "1583846604942593386": "df89a50cc5d7",
+  "1581400479006080965": "c9e219b71cfb",
+  "1583903211503478064": "001c85ac65d5",
+  "1582789496897257111": "26171945a9ce",
+  "1583574822897526680": "cb948cfe5997",
+  "1582517624363993516": "852d9c221770"
  }
 }
