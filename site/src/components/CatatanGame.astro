@@ -43,7 +43,7 @@ const langkah = [
   ragu.length && {
     h: id ? `${ragu.length} kode bertanda ${labelRagu}` : `${ragu.length} code${ragu.length === 1 ? "" : "s"} marked ${labelRagu}`,
     p: ragu.every((x) => x.cekKuota)
-      ? id ? "Kuotanya kemungkinan sudah habis walaupun tanggalnya belum lewat. Coba paling akhir." : "Their limit has most likely been reached, even though the date has not passed. Try these last."
+      ? id ? "Kuotanya kemungkinan sudah habis, atau developer sudah menggantinya dengan kode baru. Coba paling akhir." : "Their limit has most likely been reached, or the developer has replaced them with a newer code. Try these last."
       : id ? "Sumbernya berbeda pendapat, belum mengonfirmasi ulang, atau kuotanya mungkin sudah habis. Coba paling akhir." : "Sources disagree, have not reconfirmed them, or the limit may have been reached. Try these last.",
   },
 ].filter(Boolean);
