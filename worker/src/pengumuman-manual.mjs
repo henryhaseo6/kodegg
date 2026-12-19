@@ -339,6 +339,9 @@ export const PENGUMUMAN_MANUAL = [
   // (hadiahnya dari halaman Den itu, pengumumannya tak menyebutnya); kode
   // LIKES diganti di deskripsi tiap target baru (30K → 60K → 70K), jadi 30KLIKES sudah mati.
   ...[
+    // Masih tertulis di daftar #codes (pesan 6 Des yang terus diedit; pertama terlihat di deskripsi 17 Des),
+    // tapi deskripsinya sudah memakai 70KLIKES sejak 19 Des dan pemain di chat servernya menyebutnya "outdated".
+    { waktu: "2026-12-17T17:03:00Z", kanal: "codes", teks: "OTHER ACTIVE CODES\n・HOHOHO\n・60KLIKES", kode: [{ code: "60KLIKES", cek: true }] },
     { waktu: "2026-12-12T16:32:00Z", kanal: "update-log", masihAktif: "2026-12-19T12:45:00Z", teks: "UPDATE 3: THE CHRISTMAS UPDATE\nCODES\n`HOHOHO` `30KLIKES`", kode: [{ code: "HOHOHO", reward: "5 Minutes of Earnings" }] },
     { waktu: "2026-12-12T16:32:00Z", kanal: "update-log", mati: true, teks: "UPDATE 3: THE CHRISTMAS UPDATE\nCODES\n`HOHOHO` `30KLIKES`", kode: [{ code: "30KLIKES" }] },
     { waktu: "2026-12-01T17:24:00Z", kanal: "codes", masihAktif: "2026-12-19T12:45:00Z", teks: "CODE: TOSSCREW\n\n+10% LUCK, COMMUNITY EXCLUSIVE", kode: [{ code: "TOSSCREW", reward: "+10% LUCK" }] },
