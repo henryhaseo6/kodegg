@@ -63,7 +63,7 @@ export const PENGUMUMAN_MANUAL = [
   // ini terbit sebelumnya). Tautan & screenshot dari pemilik situs 17 Des 2026.
   // ELEMENTAL26 >30 hari → hanya mengonfirmasi selama sumber masih catat aktif.
   { game: "fish-it", platform: "roblox", waktu: "2026-09-06T00:58:44Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1545961416094392350", teks: "New Code!: ELEMENTAL26\nPLAY NOW: https://www.roblox.com/games/121864768012064/Fish-It" },
-  { game: "fish-it", platform: "roblox", waktu: "2026-11-29T02:09:54Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1576419909817077922", teks: "2ND ANNIVERSARY + ANOMALY UPDATE @everyone\nHappy 2nd Birthday, Fish It!\nThank you for 2 amazing years! Redeem code 2NDBIRTHDAY for a free Birthday Halo!" },
+  { game: "fish-it", platform: "roblox", waktu: "2026-11-29T02:09:54Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1576419909817077922", masihAktif: "2026-12-19T15:25:00Z", teks: "2ND ANNIVERSARY + ANOMALY UPDATE @everyone\nHappy 2nd Birthday, Fish It!\nThank you for 2 amazing years! Redeem code 2NDBIRTHDAY for a free Birthday Halo!" },
   { game: "fish-it", platform: "roblox", waktu: "2026-12-13T02:03:22Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1581491693595660349", teks: "New Code\nRedeem CHRISTMAS26 to claim your FREE Candy Cane Halo!" },
   // Whiteout Survival — #giftcodes, terbit sebelum Follow tersambung.
   { game: "wos", platform: "mobile", waktu: "2026-12-16T03:45:00Z", server: "Whiteout Survival #🎁giftcodes", url: null, teks: "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/" },
@@ -594,6 +594,7 @@ export const PENGUMUMAN_MANUAL = [
   // JollyMan & HOHOHO: hari itu juga tercatat ACTIVE di halaman Roblox Den yang dibuka manual di
   // browser; nama hadiah JollyMan dari sana, di event-nya cuma "a FREE item".
   ...[
+    { game: "fish-it", nama: "Fish It!", event: "6498156054218277410", waktu: "2025-09-14T22:00:00Z", masihAktif: "2026-12-19T15:25:00Z", teks: "Level 100+ players who own a Worm Fish, can redeem code: WORMHYPE for an exclusive F2P Rod Skin!", kode: [{ code: "WORMHYPE", reward: "exclusive F2P Rod Skin. Level 100+ players who own a Worm Fish" }] },
     { game: "typical-colors-2", nama: "Typical Colors 2", event: "8429758208249299731", waktu: "2026-12-15T23:00:06Z", masihAktif: "2026-12-19T14:24:00Z", teks: "Use CODE **JollyMan** to claim a FREE item!", kode: [{ code: "JollyMan", reward: "One Man Jolly" }] },
     { game: "runaways", nama: "RUNAWAYS", event: "6651658796169036561", waktu: "2026-12-18T22:10:04Z", masihAktif: "2026-12-19T14:25:00Z", teks: "SPECIAL CODE: HOHOHO for 3,500 Credz", kode: [{ code: "HOHOHO", reward: "3,500 Credz" }] },
     { game: "grow-every-bite-2", nama: "Grow Every Bite 2", event: "6545326858322444984", waktu: "2026-12-18T16:30:47Z", teks: "NEW CODES:\nMerryChristmas: 20 Spins + 1 hour of 2x Size & 2x Wins\n4000Likes: 15 Spins", kode: [{ code: "MerryChristmas", reward: "20 Spins + 1 hour of 2x Size & 2x Wins" }, { code: "4000Likes", reward: "15 Spins" }] },

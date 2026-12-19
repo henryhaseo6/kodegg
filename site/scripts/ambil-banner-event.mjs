@@ -1,0 +1,54 @@
+#!/usr/bin/env node
+// Banner event resmi untuk update besar di halaman /update/ (19 Des 2026).
+//   node site/scripts/ambil-banner-event.mjs            → semua game Roblox yang punya halaman
+//   node site/scripts/ambil-banner-event.mjs fish-it    → satu game
+// Gambarnya = thumbnail event yang dipasang developer di Roblox, lewat API publik Roblox. Disimpan di
+// server sendiri (CLAUDE.md: jangan bergantung pihak ketiga) dan menaut ke event aslinya. Infografik,
+// peta, dan tier list dari Discord developer TIDAK diambil. Dijalankan tangan, bukan saat build.
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import sharp from "sharp";
+import { semuaCatatan } from "../src/lib/catatan.mjs";
+import { eventTerdekat } from "../src/lib/banner-event.mjs";
+
+// Gambar teaser yang isinya cuma tanda tanya (Fish It! Natal, Throw An Egg Into Space): tak ada gunanya.
+const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003"]);
+
+const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/banner-event.json");
+const games = JSON.parse(readFileSync(join(SITUS, "../worker/data/roblox-codes.json"), "utf8")).games;
+const peta = existsSync(PETA) ? JSON.parse(readFileSync(PETA, "utf8")) : {};
+const pilih = process.argv.slice(2);
+async function ambil(url, jenis = "json") {
+  for (let coba = 1; ; coba++) {
+    const r = await fetch(url, { signal: AbortSignal.timeout(20_000) }).catch(() => null);
+    if (r?.ok) return jenis === "json" ? r.json() : Buffer.from(await r.arrayBuffer());
+    if (coba >= 4) throw new Error(`${r?.status ?? "jaringan"} ${url.slice(0, 90)}`);
+    await new Promise((ok) => setTimeout(ok, coba * 2500));
+  }
+}
+for (const [id, c] of semuaCatatan()) {
+  if (!games[id]?.universeId || (pilih.length && !pilih.includes(id))) continue;
+  const event = (await ambil(`https://apis.roblox.com/virtual-events/v1/universes/${games[id].universeId}/virtual-events?limit=50`)).data ?? [];
+  const cocok = c.update.filter((u) => u.besar).map((u) => [u, eventTerdekat(event, u.waktu)]).filter(([, e]) => e?.thumbnails?.length && !LEWATI.has(String(e.id)));
+  rmSync(join(SITUS, "public/assets/event", id), { recursive: true, force: true }); delete peta[id];
+  if (!cocok.length) { console.log(`${id}: tak ada banner`); continue; }
+  const media = cocok.map(([, e]) => [...e.thumbnails].sort((a, b) => a.rank - b.rank)[0].mediaId);
+  const url = new Map((await ambil(`https://thumbnails.roblox.com/v1/assets?assetIds=${[...new Set(media)].join(",")}&size=768x432&format=Png`)).data.filter((x) => x.state === "Completed").map((x) => [x.targetId, x.imageUrl]));
+  const dir = join(SITUS, "public/assets/event", id), hasil = {}, sudah = new Set(); let byte = 0;
+  mkdirSync(dir, { recursive: true });
+  for (const [i, [u, e]] of cocok.entries()) {
+    const asal = url.get(media[i]);
+    if (!asal) continue;
+    const webp = await sharp(await ambil(asal, "biner")).resize(768, 432, { fit: "cover" }).webp({ quality: 74 }).toBuffer();
+    const sidik = createHash("sha1").update(webp).digest("hex");
+    if (sudah.has(sidik)) continue; // developer kadang memakai gambar yang sama untuk beberapa event
+    sudah.add(sidik);
+    writeFileSync(join(dir, `${e.id}.webp`), webp); byte += webp.length;
+    hasil[u.waktu] = { event: String(e.id), judul: e.title.trim() };
+  }
+  peta[id] = hasil;
+  console.log(`${id}: ${Object.keys(hasil).length} banner, ${Math.round(byte / 1024)} KB`);
+}
+writeFileSync(PETA, JSON.stringify(Object.fromEntries(Object.entries(peta).sort(([a], [b]) => a.localeCompare(b))), null, 1) + "\n");
