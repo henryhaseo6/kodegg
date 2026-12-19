@@ -144,8 +144,9 @@ jobs:
             "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" "" "@$GITHUB_REPOSITORY_OWNER" > "$RUNNER_TEMP/isi.md"
           gh issue create --title "[BACA DESKRIPSI] Claude API gagal" --label deskripsi-api --body-file "$RUNNER_TEMP/isi.md"
 
-      # Pengumuman update/event dari Discord resmi → ringkasan di halaman game (src/update-resmi.mjs).
-      - name: Ringkas update game dari Discord resmi (Claude API)
+      # Pengumuman update/event dari Discord & situs resmi game → ringkasan di halaman game
+      # (src/update-resmi.mjs, src/situs-resmi.mjs).
+      - name: Ringkas update game dari Discord & situs resmi (Claude API)
         continue-on-error: true
         timeout-minutes: 5
         env:

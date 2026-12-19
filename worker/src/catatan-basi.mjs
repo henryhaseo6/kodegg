@@ -132,12 +132,23 @@ const aman = (t) => satu(t).replace(/@/g, "@\u200b").replace(/<!--|-->/g, "").re
 const potong = (s, n) => (s.length > n ? `${s.slice(0, n).replace(/\s+\S*$/, "")}…` : s);
 const jam = (t) => `${new Date(t).toISOString().slice(0, 16).replace("T", " ")} UTC`;
 
+const MAKS_RINCIAN = 25;
+/** Angka wiki resmi yang berubah (src/situs-resmi.mjs): satu bagian wiki = satu poin berisi daftar. */
+const bagianWiki = (t, p) => [
+  `### ${aman(p.bagian)}`,
+  `- **${p.jenis === "tambahan" ? "Yang baru" : "Yang berubah"} di situs resmi** ([${aman(t.situs)}](${t.url}), ${jam(t.waktu)}):`,
+  ...p.rincian.slice(0, MAKS_RINCIAN).map((r) => `  - ${aman(r)}`),
+  ...(p.rincian.length > MAKS_RINCIAN ? [`  - dan ${p.rincian.length - MAKS_RINCIAN} lagi`] : []),
+  ...(p.catatan?.length ? [`- **Bagian catatan yang kena:** ${p.catatan.map(aman).join(", ")}`] : []),
+  "",
+];
+
 const bagianTemuan = (t) => [
   penanda(t.id),
-  ...t.poin.flatMap((p) => [
+  ...t.poin.flatMap((p) => p.rincian ? bagianWiki(t, p) : [
     `### ${aman(p.bagian)}`,
     `- **${p.jenis === "tambahan" ? "Yang kurang" : "Yang berubah"}:** ${aman(p.alasan)}`,
-    `- **Kata developer:** "${aman(p.kutipan)}" (${t.url ? `[lihat di Discord](${t.url}), ` : ""}${jam(t.waktu)})`,
+    `- **Kata developer:** "${aman(p.kutipan)}" (${t.url ? `[lihat di ${/^https:\/\/discord\.com\//.test(t.url) ? "Discord" : "situs resmi"}](${t.url}), ` : ""}${jam(t.waktu)})`,
     `- **Tertulis di catatan:** ${aman(potong(p.teks, 320))}`,
     "",
   ]),

@@ -11,7 +11,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { GAMES, PENSIUN_IDS } from "./src/games.mjs";
-import { gameBeku, rencanaAlarm, LABEL, JUDUL } from "./src/alarm-beku.mjs";
+import { gameBeku, rencanaAlarm, situsGagal, LABEL, JUDUL } from "./src/alarm-beku.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -39,7 +39,8 @@ async function gh(method, path, body) {
 async function main() {
   const codes = JSON.parse(await readFile(resolve(DATA, "codes.json"), "utf8"));
   const nama = Object.fromEntries(Object.entries(GAMES).map(([id, g]) => [id, g.name]));
-  const beku = gameBeku(codes, { pensiun: PENSIUN_IDS, nama });
+  const situs = await readFile(resolve(DATA, "situs-resmi.json"), "utf8").then((x) => JSON.parse(x).situs, () => ({}));
+  const beku = [...gameBeku(codes, { pensiun: PENSIUN_IDS, nama }), ...situsGagal(situs, { nama: { ...nama, "voxel-wars": "Voxel Wars" } })];
   console.log(`alarm-beku: ${beku.length} game beku ≥48 jam${beku.length ? ` — ${beku.map((g) => `${g.game} ${g.jam}j`).join(", ")}` : ""}`);
 
   const opsi = {

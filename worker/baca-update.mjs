@@ -4,7 +4,8 @@
 // baca-discord.mjs, dan tak pernah menggagalkan run.
 //
 // Bahan: channel kode-resmi* (feed yang sudah dibaca) + channel update-resmi* (dibaca di sini,
-// perlu DISCORD_BOT_TOKEN & DISCORD_FEED_CHANNEL; belum ada channelnya → cukup dari feed).
+// perlu DISCORD_BOT_TOKEN & DISCORD_FEED_CHANNEL; belum ada channelnya → cukup dari feed) +
+// situs resmi game (src/situs-resmi.mjs, keadaannya di data/situs-resmi.json).
 // Meringkas lewat Claude API (ANTHROPIC_API_KEY). Tanpa kunci atau API gagal → pengumumannya
 // tetap di antrean dan dicoba lagi jam berikutnya selama umurnya ≤7 hari.
 import { existsSync } from "node:fs";
@@ -18,6 +19,9 @@ import { catatPesan, kodeKita } from "./baca-discord.mjs";
 import { pesanManual } from "./src/pengumuman-manual.mjs";
 import { cekCatatan } from "./cek-catatan.mjs";
 import { gameBerhalaman } from "../site/src/lib/halaman-game.mjs";
+import { semuaCatatan } from "../site/src/lib/catatan.mjs";
+import { poinCatatan } from "./src/catatan-basi.mjs";
+import { bacaSitus } from "./src/situs-resmi.mjs";
 import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
@@ -104,11 +108,24 @@ async function main() {
   const feed = await bacaJson("discord-feed.json", { pesan: [] });
   const teks = (await bacaJson("discord-teks.json", { teks: {} })).teks ?? {};
   const kita = await kodeKita().catch(() => new Map());
-  const dariUpdate = await bacaChannelUpdate(kita);
-  const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate];
-  const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
-  const nyasar = kodeNyasar(dariUpdate.map((x) => x.p), kita, { feed: [...feed.pesan, ...pesanManual()] });
   lama.dibaca = perluDibaca(lama);
+  const catatan = Object.fromEntries(semuaCatatan());
+  const situsLama = await bacaJson("situs-resmi.json", { v: 1, situs: {} });
+  const basi = (await bacaJson("catatan-basi.json", {})).dibaca ?? {};
+  const [dariUpdate, dariSitus] = await Promise.all([
+    bacaChannelUpdate(kita),
+    bacaSitus(situsLama.situs, {
+      catatan, poinCatatan,
+      // Sudah diringkas, dan (bila gamenya punya catatan yang lebih tua) sudah dibandingkan.
+      sudah: (id, game, waktu) => !!lama.dibaca[id] && (!catatan[game] || Date.parse(waktu) <= Date.parse(catatan[game].diperbarui) || !!basi[id]),
+    }),
+  ]);
+  for (const l of dariSitus.log) console.log(l);
+  const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan];
+  const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
+  // Artikel situs dibuka sekali saja, jadi kode yang ditemukan di sana diingat sampai kita punya kodenya.
+  const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && !dariSitus.pesan.some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
+  const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual()] });
   const calon = pilihCalon(semua, lama.dibaca);
   let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);
@@ -128,7 +145,11 @@ async function main() {
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...isi }, null, 1) + "\n");
   // Bahan yang sama dipakai untuk menjaga catatan game tetap benar (src/catatan-basi.mjs).
-  await cekCatatan(semua, { data: DATA }).catch((e) => console.log(`::warning title=Cek catatan game gagal::${String(e.message ?? e).slice(0, 200)}`));
+  // Keadaan situs disimpan terakhir: perubahan wiki yang belum tercatat dibaca lagi jam berikutnya.
+  try {
+    await cekCatatan(semua, { data: DATA, temuan: dariSitus.temuan });
+    if (JSON.stringify(dariSitus.keadaan) !== JSON.stringify(situsLama.situs)) await writeFile(resolve(DATA, "situs-resmi.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, situs: dariSitus.keadaan }, null, 1) + "\n");
+  } catch (e) { console.log(`::warning title=Cek catatan game gagal::${String(e.message ?? e).slice(0, 200)}`); }
 }
 
 if (process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
