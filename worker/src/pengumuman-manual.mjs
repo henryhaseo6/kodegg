@@ -380,6 +380,11 @@ export const PENGUMUMAN_MANUAL = [
   // Pengumuman 7 Nov tak menampilkan baris Expires, tapi semua kode sesudahnya
   // sudah mati dalam ±1–2 minggu → dianggap mati juga.
   ...[
+    // Copasan & screenshot pemilik situs 19 Des 2026, tanpa tautan pesan. "(Expires in 3 days)" di akhir
+    // berlaku untuk keduanya, seperti "All codes expire" di pengumuman lain; jamnya dihitung dari waktu terbit.
+    { waktu: "2026-12-19T18:51:00Z", url: null, berlaku: "2026-12-22T18:51:00Z",
+      teks: "NEW CODES!\nThese codes will be available after the server restart!\n\n(Expires in 3 days)\nRedeem them in-game!",
+      kode: [["NemesisWasHere", "5 Divinity Spins"], ["BUUBACY", "7 Divinity Spins"]] },
     { waktu: "2026-12-12T10:46:34Z", id: "1581260972566253720",
       teks: "NEW CODES!\nThese codes will be available as soon as Update 5 goes live!\n\nRedeem them in-game!",
       kode: [["TripleSpeed", "3x Speed (1 hour 30 minutes)"], ["GoodGrades", "2x Grade Luck (30 minutes)"], ["CraftTime", "2x Craft Luck (30 minutes)"], ["SantaLuck", "2x Gift Luck (1 hour)"], ["GoodTraits", "2x Trait Luck (30 minutes)"], ["DivinityGift", "2 Divinity Spins"], ["UPDATE5", "2x Dungeon Drop Chances (2 hours 45 minutes)"], ["DugeonSummon", "2x Dungeon Speed (2 hours)"], ["GemsPlease", "2x Gems (1 hour)"], ["RichAgain", "2x Cash (1 hour 30 minutes)"]] },
