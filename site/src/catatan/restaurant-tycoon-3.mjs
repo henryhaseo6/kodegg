@@ -1,6 +1,9 @@
 // Catatan KodeGG untuk Restaurant Tycoon 3 (Roblox, Ultraw). Bahan: 77 event resmi gamenya di Roblox (20 Agu 2025
-// sampai 18 Des 2026), 38 badge resminya beserta jumlah pemain yang mendapatkannya, dan deskripsi resminya (API
-// publik Roblox, 19 Des 2026). Nama hidangan, badge, title, dan upgrade verbatim. Dua signature dish diganti
+// sampai 18 Des 2026), 38 badge resminya beserta jumlah pemain yang mendapatkannya, deskripsi resminya (API
+// publik Roblox, 19 Des 2026), dan #faq di Discord resminya Ultraw Games (disalin pemilik situs 19 Des 2026).
+// Syarat bintang 5 dirangkum dari panduan pemain yang ditautkan FAQ itu (tqfuz, 13 Sep 2026). Wiki resminya
+// cuma ditautkan, isinya tidak disalin. Jumlah rincian hidangan di FAQ tak genap 332, jadi cuma totalnya yang ditulis.
+// Nama hidangan, badge, title, dan upgrade verbatim. Dua signature dish diganti
 // developer pada 24 Juli 2026 (Aloo Gobi, Dragon Sushi Roll); yang ditulis di sini penggantinya. Harga Robux tak
 // ditulis. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
@@ -156,17 +159,17 @@ const UPDATE = [
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: { id: "Resep, Badge & Title", en: "Dishes, Badges & Titles" },
+    topik: { id: "Bintang 5, Resep & Badge", en: "5 Stars, Recipes & Badges" },
     update: {
       id: "Semua update Restaurant Tycoon 3 sejak rilis Agustus 2025: stand baru, event, staf, dan kodenya. Diringkas dari event resminya di Roblox.",
       en: "Every Restaurant Tycoon 3 update since its August 2025 release: new stands, events, staff and codes. Summarised from its official Roblox events.",
     },
     panduan: {
-      id: "Cara membuka resep rahasia, semua stand, 35 badge, dan title, plus pelanggan langka dan cara dapat diamonds.",
-      en: "How to unlock special dishes, every food stand, 35 badges and all titles, plus rare customers and diamonds.",
+      id: "Syarat bintang 5, racikan termahal, hidangan lewat badge, semua stand, 35 badge, title, dan pelanggan langka.",
+      en: "5 star requirements, the most expensive recipes, badge dishes, food stands, 35 badges, titles and rare customers.",
     },
   },
-  diperbarui: "2026-12-19T19:45:00Z",
+  diperbarui: "2026-12-19T19:50:00Z",
   ringkas: {
     id: "Restaurant Tycoon 3 adalah game membangun restoran di Roblox dari Ultraw. Kamu merancang bangunannya, memasak, melayani pelanggan, lalu merekrut staf sampai restoranmu bintang 5. Gamenya rilis 20 Agustus 2025 dan sudah dikunjungi 405 juta kali. Kodenya memberi cash, diamonds, atau satu set hiasan dari kreator.",
     en: "Restaurant Tycoon 3 is a restaurant building game on Roblox by Ultraw. You design the building, cook, serve customers and hire staff until you reach 5 stars. It was released on 20 August 2025 and has passed 405 million visits. Its codes give cash, diamonds, or a set of decorations from a content creator.",
@@ -188,6 +191,40 @@ export default {
     en: "Click the shopping basket icon at the bottom of the screen, scroll all the way down, type the code in the Enter code here box and press Submit. Update codes usually last only a few weeks, while creator codes such as UltrawEats last much longer.",
   },
   angka: [
+    {
+      judul: t("Syarat restoran bintang 5", "What a 5 star restaurant needs"),
+      ket: t("Dirangkum dari panduan tqfuz yang ditautkan FAQ resminya, versi 13 September 2026. Ada 5 kategori yang masing-masing memberi maksimal 1 bintang, dan tiap kategori punya sedikit kelebihan poin, jadi satu syarat kecil boleh dilewati.", "Summarised from tqfuz's guide, which the official FAQ links to, as of 13 September 2026. There are 5 categories worth up to 1 star each, and each has a few points to spare, so you can skip one small requirement."),
+      baris: [
+        { nama: "Service", id: "8 chef dan 8 server dengan rata-rata level 5, upgrade Waiter Tray, Waiter Cart, dan Card Payments, serta pelayanan yang cepat.", en: "8 chefs and 8 servers with an average level of 5, the Waiter Tray, Waiter Cart and Card Payments upgrades, and quick service." },
+        { nama: "Food", id: "Dapur level 2 dan 3, 2 order counter, 6 kitchen, 6 oven, dan 200 makanan terbuka. Menunya minimal 10 minuman, 10 starter, 20 main, dan 10 dessert.", en: "Level 2 and 3 kitchens, 2 order counters, 6 kitchens, 6 ovens and 200 unlocked foods. The menu needs at least 10 drinks, 10 starters, 20 mains and 10 desserts." },
+        { nama: "Atmosphere", id: "Musik yang menyala, 5 lagu yang dibeli dengan diamonds, 5 atap, 20 barang Art, 15 Electronic, 15 Fun, 15 Outdoor, dan 20 Nature.", en: "Music playing, 5 songs bought with diamonds, 5 roofs, 20 Art items, 15 Electronic, 15 Fun, 15 Outdoor and 20 Nature." },
+        { nama: "Expansions", id: "4 upgrade Advertising, Manager Desk, lantai dua dan tiga, 8 perluasan, kursi untuk 100 orang, dan nilai restoran minimal 200 ribu.", en: "4 Advertising upgrades, the Manager Desk, a second and third floor, 8 expansions, seating for 100, and a restaurant value of at least 200k." },
+        { nama: "Hygiene", id: "3 wastafel, 3 toilet, dan 12 barang kamar mandi lainnya.", en: "3 sinks, 3 toilets and 12 other bathroom items." },
+      ],
+    },
+    {
+      judul: t("Racikan dengan harga tertinggi", "The most expensive custom recipes"),
+      ket: t("Dari FAQ di Discord resminya, disalin 19 Desember 2026.", "From the FAQ on the official Discord, copied on 19 December 2026."),
+      baris: [
+        { nama: "Burger", id: "2 Egg, 2 Bacon, dan 2 Patty.", en: "2 Egg, 2 Bacon and 2 Patty." },
+        { nama: "Pizza", id: "Sourdough, cream sauce, 2 tuna, 2 spinach, dan 2 shrimp.", en: "Sourdough, cream sauce, 2 tuna, 2 spinach and 2 shrimp." },
+        { nama: "Sushi", id: "1 Nori, 1 Rice, 2 Yellowtail, 1 Crab Stick, dan 2 Tempura Shrimp.", en: "1 Nori, 1 Rice, 2 Yellowtail, 1 Crab Stick and 2 Tempura Shrimp." },
+        { nama: t("Kue", "Cake"), id: "Bentuk 3-tier, jenis Strawberry, isian Raspberry atau Lemon curd, frosting yang punya syarat buka, lalu masing-masing 1 gold flakes, marshmallow, chocolate shards, macarons, dan edible flowers. Harganya $16.", en: "3-tier shape, Strawberry type, Raspberry or Lemon curd filling, any frosting with an unlock requirement, then 1 each of gold flakes, marshmallow, chocolate shards, macarons and edible flowers. It sells for $16." },
+        { nama: t("Es krim", "Ice cream"), id: "3 es krim selain Chocolate, Strawberry, dan Vanilla, 1 saus Caramel atau Strawberry, lalu Chocolate Flake, Wafer, dan Mini Marshmallows.", en: "3 ice creams other than Chocolate, Strawberry and Vanilla, 1 Caramel or Strawberry sauce, then Chocolate Flake, Wafer and Mini Marshmallows." },
+      ],
+    },
+    {
+      judul: t("Hidangan dengan harga terbaik", "The best selling dishes"),
+      ket: t("Harga biasa, lalu harga sesudah di-boost dengan bahan. Juga dari FAQ resminya.", "The regular price, then the price once boosted with ingredients. Also from the official FAQ."),
+      baris: [
+        { nama: t("Starter tanpa event", "Non-event starters"), id: "Rainbow sushi dan smoked salmon, $16 lalu $21.", en: "Rainbow sushi and smoked salmon, $16 then $21." },
+        { nama: t("Main tanpa bundle", "Non-bundle mains"), id: "Lobster Stew, Paella, dan Katsu Curry, $21 lalu $27.", en: "Lobster Stew, Paella and Katsu Curry, $21 then $27." },
+        { nama: t("Dessert tanpa event", "Non-event desserts"), id: "Trifle, $16 lalu $21.", en: "Trifle, $16 then $21." },
+        { nama: t("Minuman", "Drinks"), id: "Banana Milkshake, Red dan Green Slushy, serta Matcha, Chai, dan Pumpkin Spice Latte, $9 lalu $13.", en: "Banana Milkshake, Red and Green Slushy, and the Matcha, Chai and Pumpkin Spice Lattes, $9 then $13." },
+        { nama: t("Dari event", "From events"), id: "Charcuterie (Natal) sampai $26, dan Qatayef (Ramadan) sampai $24.", en: "Charcuterie (Christmas) up to $26, and Qatayef (Ramadan) up to $24." },
+        { nama: t("Dari bundle berbayar", "From paid bundles"), id: "Haddock and Chips sampai $28, dan pizza Glass Animals sampai $31.", en: "Haddock and Chips up to $28, and the Glass Animals pizzas up to $31." },
+      ],
+    },
     {
       judul: t("Hidangan yang dibuka lewat badge", "Dishes you unlock with badges"),
       ket: t("Hidangan Amerika Selatan dari update 11 September 2026. Dapatkan badge-nya, dan hidangannya terbuka.", "South American dishes from the 11 September 2026 update. Earn the badge and the dish unlocks."),
@@ -222,6 +259,19 @@ export default {
         { nama: "Cake Stand", id: "Baking level 5. Ada juga di toko roti.", en: "Baking level 5. There is one at the bakery too." },
         { nama: "Pizza Stand", id: "Food Mastery level 5. Ada juga di supermarket.", en: "Food Mastery level 5. There is one at the supermarket too." },
         { nama: "Ice Cream Stand", id: "Serving level 6. Ada juga di toko es krim dekat pelabuhan.", en: "Serving level 6. There is one at the ice cream shop near the port too." },
+      ],
+    },
+    {
+      judul: t("Cara menaikkan tiap milestone", "How to level up each milestone"),
+      ket: t("Level milestone membuka stand, hidangan, dan title. Dari FAQ resminya.", "Milestone levels unlock stands, dishes and titles. From the official FAQ."),
+      baris: [
+        { nama: "Serving", id: "Layani pelanggan: antar ke meja, terima pesanan, sajikan makanan, dan ambil piring.", en: "Serve customers: seat them, take orders, bring food and collect dishes." },
+        { nama: "Chopping, Frying & Baking", id: "Masak hidangan yang memakai cara itu.", en: "Cook dishes that use that method." },
+        { nama: "Food Mastery", id: "Buka hidangan baru dan beli bahan.", en: "Unlock dishes and buy ingredients." },
+        { nama: "Gardening", id: "Tanam di kebun dan taruh barang Nature di restoranmu.", en: "Plant crops at the farm and place nature items on your plot." },
+        { nama: "Leadership", id: "Rekrut staf dan naikkan levelnya.", en: "Hire staff and level them up." },
+        { nama: "Management", id: "Beli upgrade restoran dan jaga rating tetap tinggi.", en: "Buy restaurant upgrades and keep a high rating." },
+        { nama: "Building", id: "Taruh berbagai macam barang di build mode.", en: "Place a wide range of build items." },
       ],
     },
     {
@@ -280,6 +330,20 @@ export default {
       ],
     },
     {
+      judul: t("Fungsi tiap gamepass", "What each gamepass does"),
+      ket: t("Supaya kamu tahu bedanya sebelum membeli. Semua isi utama gamenya bisa dimainkan tanpa gamepass.", "So you know the difference before buying. The main game can be played without any of them."),
+      baris: [
+        { nama: "Auto Money Collection", id: "Semua uang diambil otomatis. Tanpa ini, upgrade kartu memberi peluang 50% per meja untuk terambil sendiri.", en: "Collects all cash automatically. Without it, the card upgrade gives each table a 50% chance to pay by itself." },
+        { nama: "3x Customer Luck", id: "Peluang lebih besar untuk pelanggan ulang tahun, food critic, celebrity, dan VIP.", en: "Better odds of birthday customers, food critics, celebrities and VIPs." },
+        { nama: "2x Milestone Boost", id: "Semua milestone naik 2 kali lebih cepat.", en: "All milestones progress 2 times faster." },
+        { nama: "Sandbox Mode", id: "Semua barang build mode jadi gratis, tapi tidak termasuk upgrade dan pekerja.", en: "Every build mode item becomes free, but not upgrades or workers." },
+        { nama: "Precision Build", id: "Memindahkan dan memutar barang dengan bebas, sampai grid 0,1.", en: "Move and rotate items freely, down to a 0.1 grid." },
+        { nama: "2x Item Limits", id: "Batas jumlah barang build mode jadi 2 kali lipat.", en: "Doubles the limits on build mode items." },
+        { nama: "Allow Build Collisions", id: "Barang bisa saling menembus di build mode.", en: "Items can overlap each other in build mode." },
+        { nama: "Faster Cooking", id: "Kamu memasak 50% lebih cepat dan chef 25% lebih cepat. Ada sejak November 2026.", en: "You cook 50% faster and your chefs 25% faster. Added in November 2026." },
+      ],
+    },
+    {
       judul: t("Tombol pintas", "Shortcuts"),
       ket: t("Dari catatan update resminya.", "From the official update notes."),
       baris: [
@@ -290,6 +354,15 @@ export default {
       ],
     },
   ],
+  panduan: {
+    ket: t("Ditulis pemain dan ditautkan di FAQ Discord resminya. Semuanya berbahasa Inggris.", "Written by players and linked in the official Discord's FAQ."),
+    daftar: [
+      { nama: "5 Star Rating Guide", oleh: "tqfuz", waktu: "2026-09", url: "https://docs.google.com/document/d/1Nx1J4vRpycDiQNJ2f0OTrWrBrOMTjg1_0DJTlZ7wRHk", id: "semua syarat bintang 5 beserta poinnya", en: "every 5 star requirement with its points" },
+      { nama: "ECO TRUCTION", oleh: "Moon (Shine9436)", url: "https://docs.google.com/presentation/d/1d7AEBQsITQ6Vzr8QdYi4dzjpsI-7aDe-HzVkkMtOL0E", id: "cara mengumpulkan uang untuk pemula tanpa gamepass", en: "a beginner money farm without gamepasses" },
+      { nama: "Starting a restaurant", oleh: "Moon (Shine9436)", url: "https://docs.google.com/presentation/d/1snFT_iHJWavsWVj5rPIpLsbhm6D17bYC08WQcFSo5iE", id: "langkah awal membangun restoran", en: "first steps for a new restaurant" },
+      { nama: "RT3 Wiki", oleh: t("komunitas, diakui resmi", "the community, officially endorsed"), url: "https://wiki.rt3.ug/", id: "data lengkap hidangan dan barang", en: "full data on dishes and items" },
+    ],
+  },
   sumberUpdate: {
     url: "https://www.roblox.com/games/119048529960596/Restaurant-Tycoon-3",
     id: ["Diringkas dari event resmi Restaurant Tycoon 3 di", "halaman gamenya di Roblox"],
@@ -311,6 +384,10 @@ export default {
       soal: "update",
       id: ["Update keluar setiap Jumat malam", "Biasanya pukul 23.00 WIB, atau 22.00 WIB saat Inggris memakai jam musim panas. Sepanjang 2026 tidak pernah absen seminggu pun."],
       en: ["Updates arrive every Friday", "Usually at 16:00 UTC, or 15:00 UTC during British Summer Time. They have not missed a single week in 2026."],
+    },
+    {
+      id: ["Masakan awal yang paling menguntungkan", "FAQ resminya menyarankan masakan Jepang atau Inggris untuk restoran pertama. Sampai Desember 2026 ada 332 makanan dan 24 minuman, dan 200 di antaranya perlu dibuka untuk bintang 5."],
+      en: ["The best starting cuisine", "The official FAQ recommends Japanese or UK cuisine for your first restaurant. As of December 2026 there are 332 foods and 24 drinks, and you need 200 foods unlocked for 5 stars."],
     },
     {
       id: ["Barang event lama masih bisa didapat", "Event history machine di plaza menjual makanan dan furnitur dari event yang sudah lewat, seperti Lunar New Year, Ramadan, dan Summer. Ada 2 penawaran yang berganti tiap Senin pukul 07.00 WIB."],

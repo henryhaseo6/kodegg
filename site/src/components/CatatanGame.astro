@@ -189,7 +189,7 @@ const langkah = [
           {c.panduan.daftar.map((p) => (
             <li>
               <a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a>{" "}
-              {id ? "oleh" : "by"} {p.oleh}, <time datetime={p.waktu}>{new Date(`${p.waktu}-15T00:00:00Z`).toLocaleDateString(id ? "id-ID" : "en-GB", { month: "short", year: "numeric" })}</time>: {p[lang]}.
+              {id ? "oleh" : "by"} {p.oleh[lang] ?? p.oleh}{p.waktu && <>, <time datetime={p.waktu}>{new Date(`${p.waktu}-15T00:00:00Z`).toLocaleDateString(id ? "id-ID" : "en-GB", { month: "short", year: "numeric" })}</time></>}: {p[lang]}.
             </li>
           ))}
         </ul>
