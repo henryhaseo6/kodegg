@@ -163,6 +163,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node worker/alarm-kode-discord.mjs || true
 
+      # Pengumuman resmi yang bikin catatan game (site/src/catatan/, ditulis tangan) tak cocok lagi
+      # → GitHub Issue berlabel catatan-basi (email). Catatannya sendiri tak diubah bot.
+      - name: Alarm catatan game mulai basi (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-catatan.mjs || true
+
       # Pemantau sumber — 1×/hari (jam 01 UTC / 08 WIB). Melapor saja: game baru
       # di sumber yang sudah dipakai, game yang dihapus sumber, dan kandidat
       # cross-check editorial. Temuannya muncul di ringkasan run + warning.

@@ -16,6 +16,7 @@ import { bacaRoblox } from "./src/roblox-store.mjs";
 import { GAMES } from "./src/games.mjs";
 import { catatPesan, kodeKita } from "./baca-discord.mjs";
 import { pesanManual } from "./src/pengumuman-manual.mjs";
+import { cekCatatan } from "./cek-catatan.mjs";
 import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
@@ -125,6 +126,8 @@ async function main() {
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}] ${u.judul.id}`);
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...isi }, null, 1) + "\n");
+  // Bahan yang sama dipakai untuk menjaga catatan game tetap benar (src/catatan-basi.mjs).
+  await cekCatatan(semua, { data: DATA }).catch((e) => console.log(`::warning title=Cek catatan game gagal::${String(e.message ?? e).slice(0, 200)}`));
 }
 
 if (process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
