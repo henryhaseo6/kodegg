@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T07:03:33.300Z",
+ "updatedAt": "2026-12-19T08:03:15.559Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -12,14 +12,14 @@
   "1583710403215630387"
  ],
  "lastIds": {
-  "1582806347139907654": "1583622586754142313",
+  "1582806347139907654": "1583746316293644341",
   "1582830229150499087": "1583725948933771264",
   "1583047144301006979": "1583727126652391455",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1583670696561873058",
   "1583100724567609525": "1583612973836935190",
   "1583708059933614231": "1583710304754335759",
-  "1583710403215630387": "1583737911273193476"
+  "1583710403215630387": "1583754955398053922"
  },
  "pesan": [
   {
@@ -3241,6 +3241,39 @@
    "game": "nikki",
    "platform": "mobile",
    "server": "Infinity Nikki #top-up-center",
+   "kandidat": []
+  },
+  {
+   "id": "1583746314326507631",
+   "waktu": "2026-12-19T07:22:25.919000+00:00",
+   "game": "dandy-s-world",
+   "platform": "roblox",
+   "server": "BlushCrunch Studio",
+   "url": "https://discord.com/channels/969934252844138496/969959236085899284/1583577683219054692",
+   "channelAsal": "BlushCrunch Studio #📢-announcement",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# Christmas Week 2 has arrived in Gardenview! @everyone 🎄 Coal's and Bobette's golden skin quests unlock today! 🛷 The new **Sleigh-Time Bundle** is available for the duration of the Christmas event! Sleigh-Time features skins for Pebble, Rudie, Ginger, Coal & Bobette, plus a sp"
+  },
+  {
+   "id": "1583746316293644341",
+   "waktu": "2026-12-19T07:22:26.388000+00:00",
+   "game": "dandy-s-world",
+   "platform": "roblox",
+   "server": "BlushCrunch Studio",
+   "url": "https://discord.com/channels/969934252844138496/969959236085899284/1583529846821093396",
+   "channelAsal": "BlushCrunch Studio #📢-announcement",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello @everyone! __**IT’S CHRISTMAS!**__ Er…it’s almost Christmas…but to our new Deluxe Rudie Plush from CultureFly, every day is Christmas!! We’re excited to share that our Deluxe Rudie Plush is now available to order! We also have a new shirt style by Punch so you can remind *e"
+  },
+  {
+   "id": "1583754955398053922",
+   "waktu": "2026-12-19T07:56:46.111000+00:00",
+   "jenis": "follow",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds #announcement",
    "kandidat": []
   }
  ]
