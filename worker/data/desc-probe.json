@@ -90451,6 +90451,16 @@
    "tulis": "excellent",
    "pertama": 1794593124742,
    "terakhir": "2026-12-19"
+  },
+  "anticheat": {
+   "tulis": "anticheat",
+   "pertama": 1797674916140,
+   "terakhir": "2026-12-19"
+  },
+  "moderators": {
+   "tulis": "moderators",
+   "pertama": 1797674916140,
+   "terakhir": "2026-12-19"
   }
  },
  "cameraman-tower-defense": {
@@ -110211,6 +110221,39 @@
   "evolves": {
    "tulis": "evolves",
    "pertama": 1797656881946,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "caser": {
+  "caser": {
+   "tulis": "Caser",
+   "pertama": 1797674916140,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  },
+  "promo": {
+   "tulis": "Promo",
+   "pertama": 1797674916140,
+   "terakhir": "2026-12-19"
+  },
+  "caster": {
+   "tulis": "Caster",
+   "pertama": 1797674916140,
+   "terakhir": "2026-12-19"
+  },
+  "upgrader": {
+   "tulis": "Upgrader",
+   "pertama": 1797674916140,
+   "terakhir": "2026-12-19"
+  },
+  "virtual": {
+   "tulis": "virtual",
+   "pertama": 1797674916140,
+   "terakhir": "2026-12-19"
+  },
+  "remain": {
+   "tulis": "remain",
+   "pertama": 1797674916140,
    "terakhir": "2026-12-19"
   }
  }

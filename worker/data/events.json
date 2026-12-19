@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T09:33:34.738Z",
+  "updatedAt": "2026-12-19T10:03:55.226Z",
   "counts": {
-    "active": 52,
+    "active": 53,
     "archived": 200
   },
   "events": [
@@ -246,6 +246,30 @@
       "url": "https://zenless.hoyoverse.com/en/news"
     },
     {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Zenless Zone Zero × Honkai: Star Rail Freeze Frame Fun",
+        "id": "Jepretan Momen Seru Zenless Zone Zero × Honkai: Star Rail"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "When the trailblazing expedition swings through New Eridu, what kind of sparks will fly when folks from different worlds collide? Jump into the event and snap some fun moments for the memory reel! How to Participate",
+        "id": "Saat ekspedisi perintisan melewati New Eridu, kira-kira keseruan apa yang akan terjadi saat semua orang dari dunia berbeda bertemu? Ayo ikuti event ini dan abadikan momen-momen seru mereka! Cara Partisipasi"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/57bf4ef99334105faa96f049ed7a144f_7966294581084521117.gif",
+      "startsAt": "2026-12-19T10:00:00.000Z",
+      "endsAt": "2026-12-26T15:59:59.000Z",
+      "postedAt": "2026-12-19T10:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47871431"
+    },
+    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "type": "event",
@@ -474,30 +498,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
-        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
-      "startsAt": "2026-12-16T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-16T02:00:11.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47808675"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -520,6 +520,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47628511"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
+        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:11.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808675"
     },
     {
       "game": "gi",

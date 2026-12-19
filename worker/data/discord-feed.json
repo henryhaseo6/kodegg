@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:33:29.594Z",
+ "updatedAt": "2026-12-19T10:03:51.785Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -19,7 +19,7 @@
   "1583072703068373043": "1583670696561873058",
   "1583100724567609525": "1583612973836935190",
   "1583708059933614231": "1583710304754335759",
-  "1583710403215630387": "1583773989707186310"
+  "1583710403215630387": "1583786790748291094"
  },
  "pesan": [
   {
@@ -3288,6 +3288,15 @@
    "kuota": 1,
    "kandidat": [],
    "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2134212158032642083) The Camelot Caramel Fair Special Pop-Up The Camelot Caramel Fair is set to welcome a special New Year edi"
+  },
+  {
+   "id": "1583786790748291094",
+   "waktu": "2026-12-19T10:03:16.250000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Vikings Community #📢╎announcements",
+   "kandidat": []
   }
  ]
 }
