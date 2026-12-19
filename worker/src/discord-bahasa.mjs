@@ -92,6 +92,21 @@ export function bahasaTeks(teks, asal = "") {
   // Menang tipis dari Inggris = belum tentu ("Use code … la la la").
   return juara !== "en" && nilai >= 2 && nilai > en ? juara : "en";
 }
+
+const AKSARA_LAIN = /[\u0e01-\u0e5b\u3041-\u30ff\u4e00-\u9fff\uac00-\ud7af\u0400-\u04ff]/;
+/**
+ * Bagian Inggris/Indonesia dari pengumuman yang ditulis dalam beberapa bahasa sekaligus, atau "".
+ * Native Southerner (19 Des 2026): Thai dulu, lalu versi Inggris, Melayu, Indonesia, Vietnam, dan
+ * Filipina di pesan yang sama, jadi `bahasaTeks` menilai seluruhnya Thai. Hanya untuk pesan yang
+ * bahasa utamanya bukan huruf Latin, dan sisanya harus betul-betul kalimat: tweet Korea/Thai yang
+ * cuma memuat nama game, nama karakter, dan tagar dalam huruf Latin tetap dianggap bahasa asing.
+ */
+export function bagianSitus(teks) {
+  const baris = hurufBiasa(teks).split("\n").filter((b) => !b.trim() || (!AKSARA_LAIN.test(b) && BAHASA_SITUS.has(bahasaTeks(b))));
+  const s = baris.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+  const kata = s.toLowerCase().replace(/https?:\/\/\S+|[@#][\p{L}\p{N}_]+/gu, " ").match(/\p{L}+/gu) ?? [];
+  return PETA_UMUM.some(([b, set]) => BAHASA_SITUS.has(b) && kata.filter((k) => set.has(k)).length >= 8) ? s : "";
+}
 const BAHASA_LATIN = new Set(["de", "fr", "es", "pt", "it", "id", "vi", "tr"]);
 
 // ── TANGGAL ────────────────────────────────────────────────────────────────

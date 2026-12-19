@@ -18,6 +18,21 @@ test("teks siap baca: stempel waktu jadi tanggal UTC, sebutan, emoji server & ta
   assert.equal(siapTeks("𝗦𝘂𝗽𝗿𝗲𝗺𝗲"), "Supreme");
 });
 
+test("calon: pengumuman campur bahasa dibaca dari bagian Inggris/Indonesianya, tweet asing tetap dilewati", () => {
+  const campur = `⛽ ใครทำเควสเติมน้ำมันแล้วไม่ขึ้น ต้องเติมที่ปั๊มให้ได้ 1 ลิตรขึ้นไปนะครับ ถ้าถังยังเกือบเต็มจะเติมได้ไม่ถึง เควสเลยไม่นับ
+${"เรือหางยาวขับแป๊บเดียวก็พอ มอไซต้องขี่สัก 2-3 นาที ".repeat(90)}
+
+🇬🇧 If the fuel quest isn't counting, you need to put at least 1 liter in at a pump. If your tank is almost full you can't fit 1 liter, so it won't count.
+
+🇮🇩 Kalau quest isi bensin tidak terhitung, kamu harus isi minimal 1 liter di pom bensin.`;
+  const korea = "명조:워더링 웨이브 2.8 버전 업데이트 안내입니다. 새로운 공명자를 만나보세요!\nWuthering Waves Version 2.8 Resonator Phrolova\n#WutheringWaves #WuwaCreators";
+  const r = pilihCalon([{ p: p("1", "native-southerner", { bahasa: "th" }), teks: campur }, { p: p("2", "wuwa", { bahasa: "ko" }), teks: korea }], {}, NOW);
+  assert.deepEqual(r.map((x) => x.game), ["native-southerner"]);
+  assert.match(r[0].teks, /^🇬🇧 If the fuel quest isn't counting, you need to put at least 1 liter/);
+  assert.match(r[0].teks, /kamu harus isi minimal 1 liter di pom bensin\.$/);
+  assert.doesNotMatch(r[0].teks, /[\u0e01-\u0e5b]/);
+});
+
 test("calon: hanya server resmi, Inggris/Indonesia, ≤7 hari, belum dibaca, salinan kembar sekali", () => {
   const daftar = [
     { p: p("1", "r1999"), teks: PATCH },

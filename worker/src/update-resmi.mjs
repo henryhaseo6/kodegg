@@ -7,7 +7,7 @@
 // sekitar seperempatnya update), jadi dipilih & diringkas Claude Haiku. Ringkasannya baru
 // dipakai bila lolos pagar `periksa`: semua angka dan istilahnya ada di teks aslinya.
 import { createHash } from "node:crypto";
-import { BAHASA_SITUS } from "./discord-bahasa.mjs";
+import { BAHASA_SITUS, bagianSitus } from "./discord-bahasa.mjs";
 
 /** Channel khusus update di server KodeGG (batas 15 Follow per channel: update-resmi-2, …). */
 export const NAMA_UPDATE = /^update-resmi/;
@@ -43,7 +43,7 @@ export function siapTeks(teks) {
 }
 
 /**
- * Pengumuman yang perlu dibaca AI: punya game, dari server resmi, berbahasa Inggris/Indonesia
+ * Pengumuman yang perlu dibaca AI: punya game, dari server resmi, memuat teks Inggris/Indonesia
  * (tweet yang sama sering terbit dalam 7 bahasa), cukup panjang, masih baru, belum pernah dibaca.
  * @param {{p:object, teks:string}[]} daftar  catatan feed (catatPesan) + teks lengkapnya
  * @param {Record<string,string>} dibaca      id → sidik teks yang terakhir dibaca
@@ -52,10 +52,11 @@ export function pilihCalon(daftar, dibaca, now = Date.now()) {
   const out = new Map();
   for (const { p, teks } of daftar ?? []) {
     if (p.jenis === "follow" || !p.game || p.komunitas || p.dihapus) continue;
-    if (p.bahasa && !BAHASA_SITUS.has(p.bahasa)) continue;
     const t = Date.parse(p.waktu ?? "") || 0;
     if (!t || now - t > UMUR_BACA_HARI * 864e5) continue;
-    const isi = siapTeks(teks);
+    // Satu pesan berisi beberapa bahasa (Native Southerner: Thai, lalu Inggris & Indonesia): pakai
+    // bagian Inggris/Indonesianya. Dipilih sebelum siapTeks, yang memotong teks panjang.
+    const isi = siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks);
     if (isi.length < 60) continue;
     const s = sidik(isi);
     // Salinan yang sama di dua channel (kode-resmi & update-resmi) cukup sekali.
