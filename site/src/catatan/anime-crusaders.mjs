@@ -18,7 +18,7 @@ export default {
       en: "How to get the best units, which relics and traits fit, free Trait Remnants, and tips from the developer.",
     },
   },
-  diperbarui: "2026-12-19T09:43:00Z",
+  diperbarui: "2026-12-19T17:26:00Z",
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
@@ -183,6 +183,9 @@ export default {
     en: ["Summarised from the developer's announcements since August 2025 on the", "official Anime Crusaders X Discord"],
   },
   update: [
+    { waktu: "2026-12-19T16:09:00Z", kode: ["SORRYFORRANDOMRESTART"],
+      id: ["Kode maaf karena server restart", "Dibagikan di channel codes Discord resminya sesudah server game restart mendadak."],
+      en: ["An apology code for a server restart", "Shared in the official Discord's codes channel after the game servers restarted unexpectedly."] },
     { waktu: "2026-12-19T08:54:00Z", kode: [],
       id: ["Purgatory lebih ringan di awal", "Modal awal Purgatory naik dari 600 ke 4,350 yen. Malam sebelumnya, Blood Pact di Devil City juga dilemahkan: HP musuh yang mati hanya pindah ke boss terdekat, dan HP boss paling banyak jadi dua kali lipat."],
       en: ["An easier start in Purgatory", "Purgatory's starting yen went up from 600 to 4,350. The night before, Blood Pact in Devil City was weakened too: a dead enemy's health only goes to the nearest boss, and a boss can gain at most double its health."] },
