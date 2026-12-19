@@ -26,7 +26,7 @@ import { punyaHalaman, riwayatGame } from "../../../lib/halaman-game.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { loadJadwal } from "../../../lib/event-roblox.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
-import { namaSumber } from "../../../lib/nama-sumber.mjs";
+import { namaSumber, namaPengumuman } from "../../../lib/nama-sumber.mjs";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import { existsSync } from "node:fs";
 import { LANGS } from "../../../lib/i18n.mjs";
@@ -68,7 +68,7 @@ const kodeStatistik = semuaKode.map((c) => (c.date ? c : { ...c, date: c.discord
 // Sumber yang benar-benar dipakai halaman ini, yang dari developer dulu.
 const sumberHalaman = [...new Set([
   ...(resmi.some((c) => c.dariDeskripsi) ? [id ? "deskripsi resmi game" : "the official game description"] : []),
-  ...(resmi.some((c) => c.dariDiscord) ? [namaSumber("Discord resmi", lang)] : []),
+  ...new Set(resmi.filter((c) => c.dariDiscord).map((c) => namaPengumuman(c.urlDiscord, lang))),
   ...[...semuaKode.flatMap((c) => c.sources ?? []), ...g.crossCheck].filter((s) => s && s !== "curated").map((s) => namaSumber(s, lang)),
 ])];
 

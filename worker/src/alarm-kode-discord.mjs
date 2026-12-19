@@ -79,7 +79,7 @@ export function isiIssue({ p, alasan }, { mention = null, runUrl = null, teks = 
   if (p.ocr?.jejak?.length) baris.push("", "**Teks yang terbaca dari gambar (OCR):**", "```", ...p.ocr.jejak.slice(0, 25), "```");
   baris.push(
     "",
-    "**Kalau kodenya ketemu:** kirim kode + gamenya ke Claude (atau tulis di komentar issue ini), nanti dimasukkan ke `worker/src/pengumuman-manual.mjs` supaya tampil di situs dengan badge Discord resmi.",
+    `**Kalau kodenya ketemu:** kirim kode + gamenya ke Claude (atau tulis di komentar issue ini), nanti dimasukkan ke \`worker/src/pengumuman-manual.mjs\` supaya tampil di situs dengan badge ${p.event ? "Event" : "Discord"} resmi.`,
     "**Kalau ternyata bukan kode:** tutup saja issue ini.",
   );
   if (runUrl) baris.push("", `Run: ${runUrl}`);

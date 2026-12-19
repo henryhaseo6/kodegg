@@ -9,6 +9,12 @@ const EN = {
   "Discord komunitas": "community Discord",
 };
 
+const EVENT = /^https:\/\/www\.roblox\.com\/events\/\d+/;
+/** Pengumuman developer yang tautannya event Roblox (19 Des 2026): jalurnya sama dengan pengumuman
+ * Discord, tapi sumbernya harus disebut apa adanya. */
+export const dariEvent = (url) => EVENT.test(url ?? "");
+export const namaPengumuman = (url, lang) => (dariEvent(url) ? (lang === "id" ? "event resmi di Roblox" : "official Roblox event") : namaSumber("Discord resmi", lang));
+
 /** Nama tampilan sumber. `awal` = huruf pertama kapital (daftar di halaman Sumber). */
 export function namaSumber(nama, lang, { awal = false } = {}) {
   const n = lang === "id" ? nama : EN[nama] ?? nama;

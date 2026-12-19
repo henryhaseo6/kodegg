@@ -548,6 +548,21 @@ export const PENGUMUMAN_MANUAL = [
   // Kode OVERKILL sempat diarsip karena halaman Den kita milik OVERKILL lain (identitas-roblox.mjs).
   { game: "overkill", platform: "roblox", server: "Repotted #overkill-update-log", waktu: "2026-01-31T18:37:00Z", url: "https://discord.gg/repotted", dariTeks: true, masihAktif: "2026-12-19T13:45:00Z", teks: "New reward available for 1000 free tokens (use server code \"Repotted\")", kode: [{ code: "Repotted", reward: "1000 free tokens" }] },
   { game: "illegal-soccer", platform: "roblox", server: "Repotted #update-log", waktu: "2026-11-07T15:02:00Z", dariTeks: true, masihAktif: "2026-12-19T13:48:00Z", teks: "Use code \"Discord\" for an exclusive player card", kode: [{ code: "Discord" }] },
+  // Kode dari EVENT RESMI gamenya di Roblox (baca-update.mjs → src/event-roblox.mjs), ditahan bot lalu
+  // dicocokkan kata per kata dengan teks event-nya 19 Des 2026. Situs melabelinya "Event resmi"
+  // dari tautannya (site/src/lib/nama-sumber.mjs). `waktu` = event itu mulai.
+  // JollyMan & HOHOHO: hari itu juga tercatat ACTIVE di halaman Roblox Den yang dibuka manual di
+  // browser; nama hadiah JollyMan dari sana, di event-nya cuma "a FREE item".
+  ...[
+    { game: "typical-colors-2", nama: "Typical Colors 2", event: "8429758208249299731", waktu: "2026-12-15T23:00:06Z", masihAktif: "2026-12-19T14:24:00Z", teks: "Use CODE **JollyMan** to claim a FREE item!", kode: [{ code: "JollyMan", reward: "One Man Jolly" }] },
+    { game: "runaways", nama: "RUNAWAYS", event: "6651658796169036561", waktu: "2026-12-18T22:10:04Z", masihAktif: "2026-12-19T14:25:00Z", teks: "SPECIAL CODE: HOHOHO for 3,500 Credz", kode: [{ code: "HOHOHO", reward: "3,500 Credz" }] },
+    { game: "grow-every-bite-2", nama: "Grow Every Bite 2", event: "6545326858322444984", waktu: "2026-12-18T16:30:47Z", teks: "NEW CODES:\nMerryChristmas: 20 Spins + 1 hour of 2x Size & 2x Wins\n4000Likes: 15 Spins", kode: [{ code: "MerryChristmas", reward: "20 Spins + 1 hour of 2x Size & 2x Wins" }, { code: "4000Likes", reward: "15 Spins" }] },
+    { game: "build-your-own-idol-group", nama: "Build Your Own Idol Group", event: "7224035368581071462", waktu: "2026-12-05T18:30:36Z", teks: "Use Codes 'IDOLWOOD' & 'LYRICS' for Coins & Gems!", kode: [{ code: "IDOLWOOD", reward: "Coins & Gems" }, { code: "LYRICS", reward: "Coins & Gems" }] },
+    { game: "my-prison", nama: "My Prison", event: "7395853913370526289", waktu: "2026-12-16T14:00:39Z", teks: "Use code CHRISTMAS26 for free cash! (until January 1st)", kode: [{ code: "CHRISTMAS26", reward: "free cash" }] },
+    { game: "my-prison", nama: "My Prison", event: "7140476394900947507", waktu: "2026-12-16T14:00:39Z", teks: "Use code NEWSCHEDULE for free cash!", kode: [{ code: "NEWSCHEDULE", reward: "free cash" }] },
+    { game: "mukbang-students", nama: "Mukbang Students", event: "5331129620091765297", waktu: "2026-12-14T09:12:10Z", teks: "Code: SNITCH", kode: [{ code: "SNITCH" }] },
+    { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "7954013297062314558", waktu: "2026-12-12T20:00:55Z", teks: "Use code UPDATE4 for 1,000 free coins!", kode: [{ code: "UPDATE4", reward: "1,000 free coins" }] },
+  ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
