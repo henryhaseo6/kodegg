@@ -41,7 +41,7 @@ export const SERVER_RESMI = [
   { guildId: "1568452897853677630", game: "voxel-wars", platform: "roblox", server: "Voxel Wars", invite: "https://discord.gg/VoxelWars" },
   { guildId: "1551684901907210300", game: "escape-huss-valley", platform: "roblox", server: "Huss Valley", invite: "https://discord.gg/hussvalleyhq" },
   { guildId: "706613146156138557", game: "driving-empire", platform: "roblox", server: "Driving Empire Community", invite: "https://discord.gg/driving" },
-  { guildId: "1416561349387096237", game: "illegal-soccer", platform: "roblox", server: "Repotted", invite: "https://discord.gg/repotted" },
+  { guildId: "1416561349387096237", game: "illegal-soccer", platform: "roblox", server: "Repotted", invite: "https://discord.gg/repotted", mode: [{ game: "overkill", kata: "overkill" }, { game: "illegal-soccer", kata: "illegal\\s*soccer" }] },
   { guildId: "1035306790222561414", game: "attack-on-titan-revolution", platform: "roblox", server: "Attack on Titan Revolution [AoTR]", invite: "https://discord.gg/aotrevolution" },
   { guildId: "522681957373575168", game: "gi", platform: "mobile", server: "Genshin Impact Official", invite: "https://discord.gg/genshinimpact" },
   { guildId: "884849473329692723", game: "hsr", platform: "mobile", server: "Honkai: Star Rail Official", invite: "https://discord.gg/honkaistarrail" },

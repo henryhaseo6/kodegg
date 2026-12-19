@@ -1,21 +1,21 @@
-// Catatan KodeGG untuk Illegal Soccer (Roblox, Repotted). Bahan: 14 event resmi gamenya di Roblox (2 Sep
-// sampai 17 Des 2026), 70 badge resminya beserta jumlah pemain yang mendapatkannya, dan deskripsi resminya,
-// semuanya diambil dari API publik Roblox 19 Des 2026 (17.30 UTC+4). Nama item, mode, rank, dan badge
-// verbatim. Tak ada yang diuji di dalam game.
+// Catatan KodeGG untuk Illegal Soccer (Roblox, Repotted). Bahan: #update-log dan #announcements Discord
+// resminya (22 Agu sampai 12 Des 2026, disalin pemilik situs 19 Des 2026), 14 event resmi gamenya di Roblox
+// (2 Sep sampai 17 Des 2026), serta 70 badge resminya beserta jumlah pemain yang mendapatkannya (API publik
+// Roblox, 19 Des 2026). Nama item, mode, rank, dan badge verbatim. Tak ada yang diuji di dalam game.
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
     topik: { id: "Ranked, Curve Shot & Badge", en: "Ranked, Curve Shots & Badges" },
     update: {
-      id: "Update Illegal Soccer dari ILLEGAL UPDATE 1 sampai Winter Pass: Ranked, Curve Shots, Go-Kart, player cards, dan kodenya. Diringkas dari event resminya di Roblox.",
-      en: "Illegal Soccer updates from ILLEGAL UPDATE 1 to the Winter Pass: Ranked, Curve Shots, the Go-Kart, player cards and codes. Summarised from the official Roblox events.",
+      id: "Update Illegal Soccer dari Bicycle Kicks sampai Winter Pass: Ranked, Curve Shots, Clubs, Go-Kart, player cards, dan kodenya. Diringkas dari Discord resmi dan event Roblox-nya.",
+      en: "Illegal Soccer updates from Bicycle Kicks to the Winter Pass: Ranked, Curve Shots, Clubs, the Go-Kart, player cards and codes. Summarised from the official Discord and Roblox events.",
     },
     panduan: {
       id: "Cara kerja Ranked, menendang melengkung di PC dan HP, item, player cards, dan badge yang paling sulit.",
       en: "How Ranked works, curving shots on PC and mobile, items, player cards, and the hardest badges to get.",
     },
   },
-  diperbarui: "2026-12-19T13:40:00Z",
+  diperbarui: "2026-12-19T14:10:00Z",
   ringkas: {
     id: "Illegal Soccer adalah game sepak bola di Roblox dari Repotted, tapi pemainnya membawa pistol, grappling hook, dan jetpack, dan tidak ada wasit. Gamenya dibuat 12 Mei 2026 dan sudah dikunjungi lebih dari 444 juta kali. Kodenya memberi item dan coins.",
     en: "Illegal Soccer is a soccer game on Roblox by Repotted where players carry guns, grappling hooks and jetpacks, and there are no referees. It was created on 12 May 2026 and has passed 444 million visits. Its codes give items and coins.",
@@ -50,6 +50,7 @@ export default {
         { nama: "Placement", id: "Rank baru terlihat sesudah 10 pertandingan.", en: "Your rank is revealed after 10 matches." },
         { nama: { id: "Larangan item", en: "Item bans" }, id: "Di antrean Illegal, tiap tim memilih satu item lawan yang dilarang.", en: "In the Illegal queue, each team votes to ban an item from the other team." },
         { nama: { id: "Keluar di tengah laga", en: "Leaving early" }, id: "Kalau berulang, kamu tidak bisa bermain untuk sementara. Koneksi terputus tidak dihukum, dan kamu kembali ke posisi semula.", en: "Doing it repeatedly locks you out for a while. A disconnect has no penalty, and you return to your own position." },
+        { nama: { id: "Pencarian lawan", en: "Matchmaking" }, id: "Memakai Elo dan wilayahmu. Kalau pemain di wilayahmu sedikit, lawannya bisa kurang seimbang.", en: "It uses your Elo and your region. If few players are around in your region, the match may be less even." },
         { nama: { id: "Win streak", en: "Win streak" }, id: "Tampil sebagai api di ikon rank. Kalau tidak bermain lebih dari seminggu, streak-nya disembunyikan sampai kamu bermain lagi.", en: "It shows as a flame on your rank icon. After more than a week without playing it is hidden until your next game." },
         { nama: { id: "Akhir season", en: "End of a season" }, id: "Rank direset. Kamu mendapat kartu eksklusif menurut rank tertinggi yang pernah dicapai.", en: "Ranks are reset. You receive an exclusive card for the highest rank you reached." },
       ],
@@ -64,7 +65,7 @@ export default {
         { nama: "All-Star", id: "240 ribu pemain.", en: "240 thousand players." },
         { nama: "Legend", id: "54 ribu pemain.", en: "54 thousand players." },
         { nama: "World Class", id: "11 ribu pemain.", en: "11 thousand players." },
-        { nama: "Hall of Fame", id: "Cuma 803 pemain. Kartu season mereka diberi nomor seri menurut posisi terakhir di leaderboard.", en: "Only 803 players. Their season card carries a serial number for their final leaderboard placement." },
+        { nama: "Hall of Fame", id: "Cuma 803 pemain. Rank ini dibatasi untuk 150 pemain teratas di dunia, dan kartu season-nya bernomor seri.", en: "Only 803 players. The rank is capped at the top 150 in the world, and its season card has a serial number." },
       ],
     },
     {
@@ -75,6 +76,7 @@ export default {
         { nama: { id: "Laptop dengan trackpad", en: "Laptop trackpad" }, id: "Pakai T sebagai pengganti klik kanan.", en: "Use T instead of right click." },
         { nama: { id: "HP", en: "Mobile" }, id: "Geser thumbstick gerak jauh ke kiri atau kanan.", en: "Drag your movement thumbstick far to the left or right." },
         { nama: "Controller", id: "Tahan tombol pass dan gerakkan thumbstick kanan.", en: "Hold the pass button and move your right thumbstick." },
+        { nama: { id: "Kalau masih sulit", en: "If it won't work" }, id: "Tekan tombol tendang dan pass bersamaan, lalu gerakkan kamera.", en: "Press kick and pass at the same time, then move your camera." },
       ],
     },
     {
@@ -82,12 +84,35 @@ export default {
       ket: { id: "Yang dijelaskan developer di catatan updatenya.", en: "The ones the developer described in the update notes." },
       baris: [
         { nama: "Go-Kart", id: "Taruh di bawahmu lalu kendarai. Drift mengisi turbo, dan kart yang sedang turbo menjatuhkan pemain lain. Tendangan penuh atau serangan item bisa meledakkannya.", en: "Drop it under you and drive. Drifting charges a turbo boost, and a boosted kart knocks players over. Full-power kicks and item hits blow it up." },
+        { nama: "Boomerang", id: "Menjatuhkan semua lawan di jalurnya. Lemparan pertama kembali untuk kamu tangkap.", en: "Knocks down every opponent in its path. The first throw comes back for you to catch." },
         { nama: "Grenade", id: "Rare. Dua lemparan tiap kali diambil, memantul dulu lalu meledak.", en: "Rare. Two throws per pickup. It bounces, then explodes." },
         { nama: "Sledgehammer", id: "Epic. Melompat dan menghantam tanah, menjatuhkan semua yang di dekatmu dan mendorong yang di sekitarnya.", en: "Epic. Leap up and slam the ground, ragdolling anyone close and shoving everyone around it." },
         { nama: "Magnet", id: "Menarik bola. Tarikannya melemah dari jarak jauh.", en: "Pulls the ball. It has less pull at far distances." },
         { nama: "Freeze Gun", id: "Membekukan lawan. Satu tembakan bisa mengenai tiga orang sekaligus.", en: "Freezes opponents. One shot can hit three of them." },
         { nama: "Rocket Punch", id: "Pukulannya sekuat tendangan penuh.", en: "Its hit is as strong as a fully charged kick." },
         { nama: "Rocket launcher", id: "Mengenai diri sendiri masih mendorongmu ke atas, tapi dorongan ke samping jauh berkurang.", en: "Hitting yourself still pushes you up, but pushes you out much less." },
+        { nama: "Forcefield", id: "Bertahan 10 detik, tapi pecah sesudah satu serangan.", en: "Lasts 10 seconds, but breaks after one hit." },
+        { nama: "Supercharge", id: "Berlaku 7 detik.", en: "Lasts 7 seconds." },
+      ],
+    },
+    {
+      judul: { id: "Skin dan pilihan item", en: "Item skins and choices" },
+      ket: { id: "Semuanya diatur dengan mengeklik item di shop.", en: "All of it is set by clicking the item in the shop." },
+      baris: [
+        { nama: "Mastery", id: "Item dobel menambah mastery, dan mastery membuka skin. Tiap item punya 5 skin tambahan.", en: "Duplicate items earn mastery, and mastery unlocks skins. Each item has 5 extra skins." },
+        { nama: { id: "Mematikan item", en: "Disabling items" }, id: "Item yang tidak kamu suka bisa dikeluarkan dari item box. Minimal 5 item harus tetap terpasang.", en: "You can stop an item from coming out of item boxes. At least 5 items must stay equipped." },
+        { nama: "Automatic Item Use", id: "Kalau dinyalakan di Settings, tahan slot untuk memegang item dan lepas untuk memakainya.", en: "With this setting on, hold a slot to equip the item and release to use it." },
+      ],
+    },
+    {
+      judul: { id: "Clubs", en: "Clubs" },
+      ket: { id: "Dibuat atau dicari lewat menu Friends, yang dibuka dengan C di PC.", en: "Make or join one in the Friends menu, which opens with C on PC." },
+      baris: [
+        { nama: { id: "Biaya", en: "Cost" }, id: "2.500 coins, atau gratis untuk pemilik VIP.", en: "2,500 coins, or free with VIP." },
+        { nama: { id: "Anggota", en: "Members" }, id: "Jumlahnya tidak dibatasi, tapi yang dihitung untuk leaderboard club hanya 4 pemain.", en: "There is no limit, but only a 4-player roster counts for the club leaderboards." },
+        { nama: { id: "Siapa yang bisa masuk", en: "Who can join" }, id: "Club bisa dibuat public atau private. Club public bisa meminta level atau rank tertentu.", en: "A club can be public or private. Public clubs can ask for a level or rank." },
+        { nama: { id: "Main satu tim", en: "Playing as a team" }, id: "Kalau semua anggota tim dari club yang sama, jersey dan nama timnya mengikuti club itu.", en: "When the whole team is from one club, the jerseys and the team name become the club's." },
+        { nama: { id: "Nama dan logo", en: "Names and logos" }, id: "Selalu diperiksa. Yang tidak pantas langsung kena ban permanen.", en: "They are actively moderated. Anything inappropriate leads to an immediate permanent ban." },
       ],
     },
     {
@@ -99,20 +124,21 @@ export default {
         { nama: "Double Up", id: "8 lawan 8 di lapangan yang lebih besar, untuk waktu terbatas.", en: "8v8 matches on a bigger field, for a limited time." },
         { nama: "Hosting Mode", id: "Private server bisa menampung sampai 100 pemain per tim.", en: "A private server can hold up to 100 players per team." },
         { nama: { id: "Aturan sendiri", en: "Custom rules" }, id: "Pemilik private server bisa mengatur bot, lama laga, fisika bola, kecepatan pemain, item, sampai ukuran map dan gawang.", en: "Private server owners can set bots, match length, ball physics, player movement, items, and the size of the map and goals." },
+        { nama: { id: "Mengeluarkan pemain", en: "Removing players" }, id: "Pemilik server cukup mengetik /kick atau /ban di chat. Untuk membatalkannya, pakai /unban.", en: "The owner types /kick or /ban in the chat. Use /unban to undo it." },
       ],
     },
     {
       judul: { id: "Player Cards", en: "Player Cards" },
       ket: { id: "Kartumu muncul untuk semua orang setiap kali kamu mencetak gol.", en: "Your card pops up for everyone whenever you score." },
       baris: [
-        { nama: { id: "Jumlah kartu", en: "Number of cards" }, id: "21 kartu pada 11 Oktober, ditambah 21 kartu baru pada 7 November.", en: "21 cards on 11 October, plus 21 new ones on 7 November." },
+        { nama: { id: "Jumlah kartu", en: "Number of cards" }, id: "21 kartu pada 11 Oktober, 21 lagi pada 7 November, dan 15 pada 28 November.", en: "21 cards on 11 October, 21 more on 7 November and 15 on 28 November." },
         { nama: { id: "Kartu Illegal", en: "Illegal cards" }, id: "Dua kartu pertama cuma ada 50 lembar bernomor dan tidak dijual lagi. Hyperspace dan Prismatic menyusul pada November.", en: "The first two have only 50 numbered copies each and are never sold again. Hyperspace and Prismatic followed in November." },
         { nama: "Dust", id: "Kartu dobel berubah menjadi Dust, yang bisa dipakai membeli kartu pilihanmu.", en: "Duplicates turn into Dust, which buys the exact card you want." },
       ],
     },
     {
       judul: { id: "Cara mendapat coins dan item gratis", en: "How to get free coins and items" },
-      ket: { id: "Semuanya dari catatan update resminya.", en: "All from the official update notes." },
+      ket: { id: "Semuanya tertulis di catatan update resminya.", en: "All from the official update notes." },
       baris: [
         { nama: "Daily Rewards", id: "Coins gratis setiap hari dan 2 item roll gratis setiap minggu.", en: "Free coins each day and 2 free item rolls each week." },
         { nama: "Achievements", id: "Setiap badge memberi coins saat pertama kali didapat. Progresnya bisa dilihat di TV di lobby.", en: "Every badge pays coins the first time you unlock it. Check your progress on the TV in the lobby." },
@@ -149,9 +175,9 @@ export default {
     },
   ],
   sumberUpdate: {
-    url: "https://www.roblox.com/games/126987974021910/Illegal-Soccer",
-    id: ["Diringkas dari event resmi Illegal Soccer di", "halaman gamenya di Roblox"],
-    en: ["Summarised from Illegal Soccer's official events on its", "Roblox game page"],
+    url: "https://discord.gg/repotted",
+    id: ["Diringkas dari event resminya di Roblox dan pengumuman di", "Discord resmi Repotted"],
+    en: ["Summarised from its official Roblox events and the announcements in", "Repotted's official Discord"],
   },
   update: [
     { waktu: "2026-12-17T18:10:00Z", kode: [],
@@ -167,6 +193,13 @@ export default {
     { waktu: "2026-12-03T08:00:00Z", kode: [],
       id: ["Exclusive Item Drop", "Satu item dijual di shop selama beberapa hari, dan tidak akan dijual lagi."],
       en: ["Exclusive Item Drop", "An item went on sale in the shop for a few days and will never be sold again."] },
+    { waktu: "2026-11-28T15:02:00Z", kode: [], besar: true,
+      rincian: {
+        id: ["Tundra: map baru, lebih sering muncul di minggu pertama", "Profil: klik dua kali pemain di lobby untuk melihat statistik dan club-nya", "Riwayat: laga Ranked terakhir bisa dibuka dari profil", "Shop: 4 bola, 10 efek gol, dan 15 kartu baru", "Koleksi: Balls dan Goal Effects, masing-masing 21", "Illegal: peluangnya naik sedikit, dan kosmetik barunya dibuat 100 lembar"],
+        en: ["Tundra: a new map that showed up more often in its first week", "Profiles: double-click a player in the lobby to see their stats and club", "History: recent ranked matches can be opened from a profile", "Shop: 4 balls, 10 goal effects and 15 new cards", "Collections: Balls and Goal Effects, 21 each", "Illegal tier: slightly higher odds, and new cosmetics get 100 copies"],
+      },
+      id: ["Winter Update", "Map Tundra, profil pemain, dan dua koleksi kosmetik baru."],
+      en: ["Winter Update", "The Tundra map, player profiles and two new cosmetic collections."] },
     { waktu: "2026-11-14T15:00:00Z", kode: [], besar: true,
       rincian: {
         id: ["Reset: semua rank dimulai dari awal", "Kartu: hadiah menurut rank tertinggi yang pernah dicapai", "Hall of Fame: kartunya bernomor seri", "Season berikutnya: tiap season punya hadiah eksklusif sendiri"],
@@ -174,7 +207,7 @@ export default {
       },
       id: ["Ranked Season 1", "Season resmi pertama, dengan kartu eksklusif untuk pemain Ranked sebelumnya."],
       en: ["Ranked Season 1", "The first official season, with exclusive cards for everyone who had played Ranked."] },
-    { waktu: "2026-11-07T15:00:00Z", kode: [], besar: true,
+    { waktu: "2026-11-07T15:00:00Z", kode: ["Discord"], besar: true,
       rincian: {
         id: ["Modes: Legal tanpa item dan Double Up 8 lawan 8", "Kode: bagian Codes baru di paling atas Settings", "Player cards: 21 kartu baru, termasuk Hyperspace dan Prismatic", "Private server: Hosting Mode, sampai 100 pemain per tim", "Bot: menyesuaikan kemampuan pemain, dan bisa menendang melengkung"],
         en: ["Modes: Legal with no items, and Double Up at 8v8", "Codes: a new Codes section at the top of Settings", "Player cards: 21 new cards, including Hyperspace and Prismatic", "Private servers: Hosting Mode with up to 100 players per team", "Bots: adapt to your skill and can curve their shots"],
@@ -188,9 +221,13 @@ export default {
       },
       id: ["Stadium dan Go-Kart", "Satu map baru dan item kendaraan."],
       en: ["Stadium and the Go-Kart", "One new map and a drivable item."] },
-    { waktu: "2026-10-17T19:00:00Z", kode: [],
-      id: ["Boomerang dan skin item", "Item Boomerang hadir bersama skin untuk item. Developer tidak menulis rinciannya."],
-      en: ["Boomerang and item skins", "The Boomerang arrived together with skins for items. The developer gave no further details."] },
+    { waktu: "2026-10-17T19:00:00Z", kode: [], besar: true,
+      rincian: {
+        id: ["Boomerang: menjatuhkan semua lawan di jalurnya, lalu kembali", "Skin item: 5 untuk tiap item, dibuka dengan mastery", "Jersey: koleksi 21 jersey dari Uncommon sampai Illegal", "Emote: sekarang punya musik dan efek suara", "Elo: batas atasnya naik dari 3000 ke 5000"],
+        en: ["Boomerang: knocks down everyone in its path, then comes back", "Item skins: 5 per item, unlocked through mastery", "Jerseys: a collection of 21, from Uncommon to Illegal", "Emotes: now have music and sound effects", "Elo: the cap went from 3000 to 5000"],
+      },
+      id: ["Boomerang dan skin item", "Satu item baru, dan item dobel akhirnya berguna untuk membuka skin."],
+      en: ["Boomerang and item skins", "One new item, and duplicates became useful for unlocking skins."] },
     { waktu: "2026-10-11T19:05:00Z", kode: [], besar: true,
       rincian: {
         id: ["Grenade: item Rare dengan dua lemparan", "Sledgehammer: item Epic yang menghantam tanah", "Player Cards: 21 kartu yang tampil saat kamu mencetak gol", "Dust: hasil dari kartu dobel, untuk membeli kartu pilihan", "Roll: membuka 10 roll sekarang langsung sekaligus"],
@@ -205,9 +242,13 @@ export default {
       },
       id: ["Achievements", "Semua pencapaian menjadi badge Roblox sungguhan dan memberi coins."],
       en: ["Achievements", "Every achievement became a real Roblox badge that pays coins."] },
-    { waktu: "2026-09-26T19:05:00Z", kode: [],
-      id: ["Clubs", "Pemain bisa membuat club dari tab teman."],
-      en: ["Clubs", "Players can make a club from the friends tab."] },
+    { waktu: "2026-09-26T19:05:00Z", kode: [], besar: true,
+      rincian: {
+        id: ["Club: 2.500 coins, atau gratis dengan VIP", "Leaderboard: tiap club memakai 4 pemain", "VIP: pass baru dengan daily deal kedua dan 3 halaman emote", "Jersey Customization: pass untuk memilih warna dan nomor 0 sampai 99", "Private server: pemiliknya bisa memakai /kick dan /ban"],
+        en: ["Clubs: 2,500 coins, or free with VIP", "Leaderboards: each club has a 4-player roster", "VIP: a new pass with a second daily deal and 3 emote pages", "Jersey Customization: a pass for your own colours and a number from 0 to 99", "Private servers: owners can use /kick and /ban"],
+      },
+      id: ["Clubs", "Pemain bisa membuat club sendiri, lengkap dengan leaderboard-nya."],
+      en: ["Clubs", "Players can run their own club, with leaderboards to match."] },
     { waktu: "2026-09-19T19:00:00Z", kode: [], besar: true,
       rincian: {
         id: ["Antrean: Illegal dengan item dan Legal tanpa item", "Syarat: 5 item dan 10 pertandingan placement", "Larangan item: tiap tim memilih satu item lawan", "Tim: ajak teman dan antre bersama"],
@@ -224,6 +265,18 @@ export default {
     { waktu: "2026-09-02T19:00:00Z", kode: [],
       id: ["ILLEGAL UPDATE 1", "Pemilik private server bisa mengatur hampir semua aturan. Ada juga performance mode dan tepi arena baru di semua map."],
       en: ["ILLEGAL UPDATE 1", "Private server owners can change almost every rule. It also added a performance mode and new arena borders on every map."] },
+    { waktu: "2026-08-29T04:00:00Z", kode: [],
+      id: ["Peluncuran resmi", "Repotted mengumumkan gamenya ke semua anggota Discord, beberapa minggu sesudah dibuka diam-diam."],
+      en: ["Official launch", "Repotted announced the game to its whole Discord, a couple of weeks after a soft launch."] },
+    { waktu: "2026-08-28T10:52:00Z", kode: [],
+      id: ["Last Chance", "Tim yang kalah satu gol bisa terus menyerang sesudah waktu habis, sampai bolanya hilang. Kalau mencetak gol, laga masuk overtime."],
+      en: ["Last Chance", "A team trailing by one goal can keep attacking after time runs out until it loses the ball. If it scores, the match goes to overtime."] },
+    { waktu: "2026-08-26T13:47:00Z", kode: [],
+      id: ["Kontrol dan accolade baru", "Tombol bisa diatur sendiri, kontrol di HP dirapikan, dan gamenya diterjemahkan ke 36 bahasa. Ada juga accolade baru seperti Triple Threat dan Clean Sheet."],
+      en: ["Controls and new accolades", "Keys can be rebound, mobile controls were improved, and the game was translated into 36 languages. New accolades include Triple Threat and Clean Sheet."] },
+    { waktu: "2026-08-22T11:29:00Z", kode: [],
+      id: ["Bicycle Kicks", "Mulai tendangan, pass, atau lob di udara sebelum bola sampai, lalu karaktermu otomatis menyambutnya."],
+      en: ["Bicycle Kicks", "Start a kick, pass or lob in the air before the ball reaches you, and you lock on for the hit."] },
     { waktu: "2026-05-12T00:12:00Z", kode: [],
       id: ["Muncul di Roblox", "Repotted membuat gamenya pada 12 Mei 2026."],
       en: ["First seen on Roblox", "Repotted created the game on 12 May 2026."] },
@@ -236,16 +289,24 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update besar keluar di akhir pekan", "Sejak 19 September 2026, sembilan update besar semuanya terbit hari Sabtu atau Minggu menurut UTC. Di Indonesia jatuhnya Sabtu malam sampai Senin dini hari."],
-      en: ["Big updates arrive on weekends", "Since 19 September 2026, nine big updates have all come out on a Saturday or Sunday in UTC."],
+      id: ["Update besar keluar di akhir pekan", "Sejak 19 September 2026, sepuluh update besar semuanya terbit hari Sabtu atau Minggu menurut UTC. Di Indonesia jatuhnya Sabtu malam sampai Senin dini hari. Kalau ada pekan tanpa update, developer biasanya memberi tahu di Discord."],
+      en: ["Big updates arrive on weekends", "Since 19 September 2026, ten big updates have all come out on a Saturday or Sunday in UTC. When a weekend is skipped, the developer usually says so on Discord."],
     },
     {
       id: ["Latihan melawan bot", "Bot menyesuaikan diri dengan kemampuanmu. Pemain baru mendapat bot yang mudah, sedangkan pemain mahir menghadapi bot yang bisa voli, bicycle kick, dan menendang melengkung."],
       en: ["Practising against bots", "Bots adapt to your skill. New players get easy ones, while skilled players face bots that can volley, bicycle kick and curve their shots."],
     },
     {
-      id: ["Kalau HP atau laptopmu lambat", "Nyalakan performance mode di Settings. Ada juga pilihan untuk menyembunyikan tampilan tambahan dan tips permainan."],
-      en: ["If your phone or laptop is slow", "Turn on performance mode in Settings. You can also hide optional UI and gameplay tips there."],
+      id: ["Kalau HP atau laptopmu lambat", "Nyalakan performance mode di Settings. Detail map berkurang, tapi gamenya lebih lancar. Mode ini menyala sendiri kalau grafikmu di level 7 ke bawah."],
+      en: ["If your phone or laptop is slow", "Turn on performance mode in Settings. Maps lose some detail, but the game runs smoother. It switches on by itself at graphics level 7 and below."],
+    },
+    {
+      id: ["Poin dari membantu tim", "Assist kedua memberi 50 poin. Menyingkirkan bek dari jalur pencetak gol tepat sebelum gol memberi 25 poin, dan umpan yang berujung tembakan ke gawang memberi 10 poin."],
+      en: ["Points for helping your team", "A second assist gives 50 points. Clearing a defender out of the scorer's path right before a goal gives 25, and setting up a shot on goal gives 10."],
+    },
+    {
+      id: ["Ikut turnamen resminya", "Repotted rutin mengadakan turnamen Illegal Soccer di Discord-nya sejak September 2026. Daftarnya per tim, dan tim yang ikut dipilih saat pendaftaran ditutup. Yang terakhir berlangsung 12 Desember, dengan tim berisi 4 pemain."],
+      en: ["Joining the official tournaments", "Repotted has been hosting Illegal Soccer tournaments on its Discord since September 2026. You sign up as a team, and the teams are picked once sign-ups close. The latest one was on 12 December, with teams of 4."],
     },
   ],
   gambar: [],

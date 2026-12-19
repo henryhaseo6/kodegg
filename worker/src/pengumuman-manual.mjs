@@ -543,6 +543,11 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-11-19T11:05:00Z", teks: "new code\nFREESCRAP", code: "FREESCRAP" },
     { waktu: "2026-11-18T10:06:00Z", teks: "Use code \"WARFRONT\" for a surprise", code: "WARFRONT" },
   ].map(({ code, ...e }) => ({ game: "voxel-wars", platform: "roblox", server: "Voxel Wars #codes", url: null, dariTeks: true, masihAktif: "2026-12-19T08:38:00Z", ...e, kode: [{ code: code ?? e.teks }] })),
+  // Repotted (Roblox): satu server untuk Illegal Soccer dan OVERKILL, disalin pemilik situs 19 Des 2026.
+  // Dua-duanya masih tercatat ACTIVE di halaman Roblox Den yang dibuka manual di browser hari itu.
+  // Kode OVERKILL sempat diarsip karena halaman Den kita milik OVERKILL lain (identitas-roblox.mjs).
+  { game: "overkill", platform: "roblox", server: "Repotted #overkill-update-log", waktu: "2026-01-31T18:37:00Z", url: "https://discord.gg/repotted", dariTeks: true, masihAktif: "2026-12-19T13:45:00Z", teks: "New reward available for 1000 free tokens (use server code \"Repotted\")", kode: [{ code: "Repotted", reward: "1000 free tokens" }] },
+  { game: "illegal-soccer", platform: "roblox", server: "Repotted #update-log", waktu: "2026-11-07T15:02:00Z", dariTeks: true, masihAktif: "2026-12-19T13:48:00Z", teks: "Use code \"Discord\" for an exclusive player card", kode: [{ code: "Discord" }] },
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
