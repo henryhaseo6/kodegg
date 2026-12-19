@@ -32,6 +32,10 @@ export const SERVER_RESMI = [
   { guildId: "1216386578856022066", game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X", invite: "https://discord.gg/animecrusaders" },
   { guildId: "1186570213077041233", game: "sols-rng", platform: "roblox", server: "Sol's RNG", invite: "https://discord.gg/solsrng" },
   { guildId: "1567118206815051927", game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer", invite: "https://discord.gg/ragdollsoccer" },
+  // Vikings Studio: satu server untuk Project Delta & Frontier 2086 (undangannya dicek 19 Des 2026;
+  // deskripsi servernya menyebut keduanya, dan studionya = pembuat Project Delta di Roblox).
+  // Frontier 2086 tak ada di data kita: ber-`mode` supaya kodenya tak tampil di Project Delta.
+  { guildId: "445330765891371040", game: "project-delta", platform: "roblox", server: "Vikings Community", invite: "https://discord.gg/projectdelta", mode: [{ game: "frontier-2086", kata: "frontier(?:\\s*2086)?" }, { game: "project-delta", kata: "project\\s*delta" }] },
   { guildId: "1568452897853677630", game: "voxel-wars", platform: "roblox", server: "Voxel Wars", invite: "https://discord.gg/VoxelWars" },
   { guildId: "1551684901907210300", game: "escape-huss-valley", platform: "roblox", server: "Huss Valley", invite: "https://discord.gg/hussvalleyhq" },
   { guildId: "706613146156138557", game: "driving-empire", platform: "roblox", server: "Driving Empire Community", invite: "https://discord.gg/driving" },
@@ -111,6 +115,27 @@ export const SERVER_RESMI = [
   { guildId: "1487106852025270385", game: "grimwilds", platform: "roblox", server: "Grimwilds", invite: "https://discord.gg/EVBxUR8bPx" },
   { guildId: "458441314023899159", game: "doors", platform: "roblox", server: "LSplash Official Discord", invite: "https://discord.gg/8TWD9V9" },
   { guildId: "1565189594473824457", game: "backseat-offroad", platform: "roblox", server: "Backseat Driving", invite: "https://discord.gg/9kkkfE5ECD" },
+  // Ditambahkan 18 Des 2026: tautan Discord developer di halaman RoCodes tiap game, dicek lewat
+  // API undangan (aktif, punya fitur channel pengumuman). Pemain ≥4.000, belum di-Follow semua.
+  { guildId: "1501335717584834704", game: "knife-duels", platform: "roblox", server: "Knife DUELS", invite: "https://discord.gg/mqzhTC9KwV" },
+  { guildId: "897153084478865438", game: "emergency-hamburg", platform: "roblox", server: "Emergency Hamburg", invite: "https://discord.gg/j9yptNPJGC" },
+  { guildId: "1434421694440800369", game: "wanted", platform: "roblox", server: "Wanted", invite: "https://discord.gg/wanted" },
+  { guildId: "1506675640999350312", game: "ghost-driver", platform: "roblox", server: "Ghost Driver", invite: "https://discord.gg/ghostdriver" },
+  { guildId: "1261174603837997126", game: "pixel-blade", platform: "roblox", server: "Frost Blade Games", invite: "https://discord.gg/fbg" },
+  { guildId: "1479065233711697951", game: "murder-duels", platform: "roblox", server: "Murder Duels", invite: "https://discord.gg/murderduels" },
+  { guildId: "630170834647908373", game: "your-bizarre-adventure", platform: "roblox", server: "Your Bizarre Adventure!", invite: "https://discord.gg/yba" },
+  { guildId: "1538597411440820296", game: "ball-vs-ball", platform: "roblox", server: "Ball vs Ball", invite: "https://discord.gg/9J9dQHXuVv" },
+  { guildId: "346515443869286410", game: "dragon-adventures", platform: "roblox", server: "Dragon Adventures", invite: "https://discord.gg/ZARyQbvcUY" },
+  { guildId: "1258054463198068857", game: "garden-tower-defense", platform: "roblox", server: "Garden Tower Defense", invite: "https://discord.gg/gtdrbx" },
+  { guildId: "1298843253461876796", game: "anime-card-clash", platform: "roblox", server: "Anime Card Clash (BETA)", invite: "https://discord.gg/M3jGqKBSZu" },
+  { guildId: "864477596866576394", game: "sakura-stand", platform: "roblox", server: "Sakura Stands Community", invite: "https://discord.gg/sakurastand" },
+  { guildId: "285276870159630338", game: "restaurant-tycoon-3", platform: "roblox", server: "Ultraw Games", invite: "https://discord.gg/kqPwm9RmJm" },
+  { guildId: "1371508633224871947", game: "climb-and-jump-tower", platform: "roblox", server: "Climb and Jump Tower", invite: "https://discord.gg/qUAuMNB3qw" },
+  { guildId: "575471397665767434", game: "war-tycoon", platform: "roblox", server: "KizmoTek", invite: "https://discord.gg/kizmotek" },
+  { guildId: "1237314603428483073", game: "heavyweight-fishing", platform: "roblox", server: "Unknown Journey VN", invite: "https://discord.gg/ukjvn" },
+  { guildId: "1458213138758500469", game: "survive-zombie-arena", platform: "roblox", server: "Survive Zombie Arena", invite: "https://discord.gg/fPQDZ2Svtv" },
+  { guildId: "1467180508604661985", game: "survive-the-apocalypse", platform: "roblox", server: "Survive the Apocalypse", invite: "https://discord.gg/aRXc8GS78F" },
+  { guildId: "1393860442539032596", game: "racket-rivals", platform: "roblox", server: "Racket Rivals", invite: "https://discord.gg/racketrivals" },
   { guildId: "1245702850340978751", game: "nikki", platform: "mobile", server: "Infinity Nikki", invite: "https://discord.gg/infinitynikki" },
   { guildId: "946719263866101821", game: "gov", platform: "mobile", server: "NIKKE", invite: "https://discord.gg/nikke-en" },
   { guildId: "890474004094263357", game: "ba", platform: "mobile", server: "Blue Archive Official(GL)", invite: "https://discord.gg/bluearchiveglobal" },
@@ -145,6 +170,14 @@ export const SERVER_RESMI = [
   // TLoN masih PENSIUN di src/games.mjs (tak ada sumber lain). Begitu Follow ini
   // mengirim kode pertama, cabut pensiunnya — kalau tidak, kodenya ikut diarsip.
   { guildId: "961211379472293908", game: "tlon", platform: "mobile", server: "The Legend of Neverland Global", invite: "https://discord.gg/tlonglobal" },
+  // 19 Des 2026. MLBB: server VERIFIED; Legend of Mushroom: deskripsi Google Play; Endfield &
+  // CookieRun Kingdom: direktori server Discord (discord.com/servers, "official"). BLEACH: Soul
+  // Resonance (discord.gg/EPCk8WC5D5, App Store) & Dragon Raja: ReRise (discord.gg/WWC8HCEmrz, App
+  // Store) menyusul: ID servernya terbaca dari pesan Follow pertamanya.
+  { guildId: "342452785658331137", game: "mlbb", platform: "mobile", server: "Mobile Legends: Bang Bang", invite: "https://discord.gg/mobilelegendsbangbang" },
+  { guildId: "1196745368793264128", game: "lom", platform: "mobile", server: "Legend of Mushroom", invite: "https://discord.gg/lom" },
+  { guildId: "950244160684834837", game: "endfield", platform: "mobile", server: "Arknights: Endfield Official", invite: "https://discord.gg/akendfield" },
+  { guildId: "1123003699644596285", game: "crk", platform: "mobile", server: "CookieRun: Kingdom", invite: "https://discord.gg/crkingdomen" },
   { guildId: "1504750596933030000", game: "evernight", platform: "mobile", server: "Ever Night", invite: "https://discord.com/invite/5cJWYEj5wE", komunitas: true },
 ];
 

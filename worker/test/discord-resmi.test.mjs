@@ -206,3 +206,12 @@ test("The Legend of Neverland: 106 kode dari riwayat Discord, hanya GOBBLE26 yan
   assert.equal(m.get("SUNNCARN").reward, null, "\"to celebrate with us\" bukan hadiah");
   assert.equal(m.get("RiderVel").endsAt, null);
 });
+
+test("Vikings Community: pengumuman Frontier 2086 tak masuk Project Delta", async () => {
+  const { catatPesan } = await import("../baca-discord.mjs");
+  const pesan = (teks, kanal = "Vikings Community #📢╎announcements") => catatPesan({ id: "1583786790748291094", timestamp: "2026-12-19T12:00:00Z", content: teks, author: { username: kanal }, message_reference: { guild_id: "445330765891371040", channel_id: "1", message_id: "2" } }, new Map());
+  const kode = (p) => (p.kode ?? []).map((k) => [k.game ?? p.game, k.code]);
+  assert.deepEqual(kode(pesan("New Project Delta code: DELTAXMAS26")), [["project-delta", "DELTAXMAS26"]]);
+  assert.deepEqual(kode(pesan("New code: WINTERLOOT26")), [["project-delta", "WINTERLOOT26"]], "tanpa nama game → game utama server");
+  assert.deepEqual(kode(pesan("Frontier 2086 is live! Use code: FRONTIER26GO")).filter(([g]) => g === "project-delta"), []);
+});
