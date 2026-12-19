@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-19T03:02:55.581Z",
+  "updatedAt": "2026-12-19T04:03:17.691Z",
   "counts": {
-    "active": 93,
+    "active": 94,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Planarcadia \"Beauty\" Accumulation (99/100)",
+        "id": "Akumulasi \"Keindahan\" Planarcadia (99/100)"
+      },
+      "excerpt": {
+        "en": "There's no shortage of beauty in Planarcadia, so it's another day of being the \"eyes\" that discover beauty! — A wispae insisting on building its aesthetic sense daily Today's aesth",
+        "id": "Di Planarcadia tidak kekurangan keindahan, Hari ini pun, kita membuka mata lebar-lebar untuk menemukan \"keindahan\"! — Satu wispae yang bersikeras mengumpulkan estetikanya setiap ha"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/7c474701716faf4a45f340ca739f24d8_3220324135550708207.jpg",
+      "url": "https://www.hoyolab.com/article/47867689",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-19T04:00:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero",
+        "id": "EP Astra Yao - \"Detak Jantung\" | Zenless Zone Zero"
+      },
+      "excerpt": {
+        "en": "The sound of a hundred thousand heartbeats will remember it all for me My dearest love A hundred thousand times I deliberately avoided my gaze Why are we drifting away again, in th",
+        "id": "Suara ribuan detak jantung selalu mengingatkanku akan segalanya Betapa dalam cintaku padamu Ratusan ribu kali sengaja kuhindari Mengapa dalam sekejap mata kita berpisah lagi? ▼YouT"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/19/c0c70ad6f248fa1741d2837acbdbc66a_719963560991617736.jpg",
+      "url": "https://www.hoyolab.com/article/47867688",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-19T04:00:05.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond | New Version Preview",
+        "id": "v9.2 Jelajah Cakrawala dalam Kesendirian | Preview Konten Versi Baru"
+      },
+      "excerpt": {
+        "en": "v9.2 Alone in the Vast Beyond is coming soon! New AstralOp \"Vita\" and new Divine Key \"Feather-Decked Terminal\" debut. Pull Vita's AstralOp Supply to get up to Equipment Supply Card",
+        "id": "v9.2 \"Jelajah Cakrawala dalam Kesendirian\" akan segera dirilis. AstralOp baru \"Vita\" dan Divine Key \"Feather-Decked Terminal\" debut. Berpartisipasilah dalam AstralOp Crate \"Vita\" u"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/16/17f05fba7d29cab5f48a6fb1149910d3_6451037659747870931.png",
+      "url": "https://www.hoyolab.com/article/47867687",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-19T04:00:04.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -134,22 +182,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Maintenance Announcement and New Events Preview",
-        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
-      },
-      "excerpt": {
-        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
-        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
-      "url": "https://www.hoyolab.com/article/47821414",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -162,6 +194,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
       "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Maintenance Announcement and New Events Preview",
+        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
+      },
+      "excerpt": {
+        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
+        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "url": "https://www.hoyolab.com/article/47821414",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -729,22 +777,6 @@
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
-        "en": "Innominate Negative | Obsidian",
-        "id": "Negatif Tanpa Nama | Obsidian"
-      },
-      "excerpt": {
-        "en": "A haughty sanguivore shall sip upon the greed of all living beings. Welcome to Terra Innominata.",
-        "id": "Iblis darah yang angkuh akan menyesap keserakahan semua makhluk. Selamat datang di Terra Innominata."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
-      "url": "https://www.hoyolab.com/article/47758947",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T12:50:06.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
         "en": "Version 4.8 Store Update",
         "id": "Baru di Toko Versi 4.8"
       },
@@ -1124,22 +1156,6 @@
       "url": "https://www.hoyolab.com/article/47629507",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-02T04:00:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!",
-        "id": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-02/transcoded/142127702263135981568_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47629217",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T03:30:02.000Z"
     },
     {
       "game": "tot",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T03:14:23.622Z",
+ "updatedAt": "2026-12-19T04:08:29.735Z",
  "v": 1,
  "versi": 3,
  "update": {
@@ -238,6 +238,20 @@
   ],
   "wuwa": [
    {
+    "id": "1583682958185865219",
+    "waktu": "2026-12-18T14:39:17.773Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583493866944995399",
+    "jenis": "event",
+    "judul": {
+     "id": "Drop rate Nightmare's Desire naik setelah Version 4.0",
+     "en": "Nightmare's Desire drop rate boost after Version 4.0"
+    },
+    "isi": {
+     "id": "Senjata bintang 5 Nightmare's Desire mendapat peningkatan drop rate mulai 14 Januari 2027 pukul 09:59 waktu server, setelah Version 4.0 Update.",
+     "en": "The 5-star weapon Nightmare's Desire receives a boosted drop rate starting 14 January 2027 at 09:59 server time, after the Version 4.0 Update."
+    }
+   },
+   {
     "id": "1583135537596858572",
     "waktu": "2026-12-17T05:54:03.897Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1582999300303228980",
@@ -254,26 +268,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1583585033627631845",
-   "waktu": "2026-12-18T20:41:33.604000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583580413538996387",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "cuplikan": "# Major Weekend Event We've activated a **+50%** boost on the snowflake currency ( Only for the weekend so make full use of it NOW! ) Use Code: ``MAJORSNOWFLAKEBOOST`` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders ||@everyone||",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "MAJORSNOWFLAKEBOOST",
-     "alasan": "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -348,6 +343,10 @@
   "1583622542361370772": "f7cd236cda44",
   "1583638562392514705": "073279048a38",
   "1583648597096931459": "7b23a3020c3f",
-  "1583670696561873058": "41e144c85873"
+  "1583670696561873058": "41e144c85873",
+  "1583687590056431627": "104704997823",
+  "1583683080936226891": "a3e90b728225",
+  "1583682958601232414": "6e99a481233d",
+  "1583682958185865219": "1b6fa884f994"
  }
 }

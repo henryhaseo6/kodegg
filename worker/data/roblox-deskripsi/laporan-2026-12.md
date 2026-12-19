@@ -1779,3 +1779,49 @@ Versi 2026-12-19 03:03 UTC · berubah +1/−1 baris
 Kode:
 - BARU · **HIMO** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-19 04:08 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 8 kode · 7 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **statreset** · GO FISHING — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HOLIDAYS** · Tank Game — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BALANCING** · Tank Game — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MORESTATS** · Tank Game — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWCHESTS** · Tank Game — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWTANKS** · Tank Game — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **70KLIKES** · Throw An Egg Into Space — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### GO FISHING · 2056 pemain · [deskripsi](https://www.roblox.com/games/116605585218149/)
+Versi 2026-12-19 04:03 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **statreset** — hadiah: one free reset of all your stat points (your level and EXP stay!) — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode diambil dari baris 'Codes:'. 'New code at 250K likes' adalah target like, bukan kode, sehingga tidak diambil.
+
+### Tank Game · 4959 pemain · [deskripsi](https://www.roblox.com/games/119789365111500/)
+Versi 2026-12-19 04:03 UTC · berubah +5/−5 baris
+  + `⭐ "HOLIDAYS" +500,000 XP`
+  + `⭐ "BALANCING" +250,000 XP`
+  + `⭐ "MORESTATS" +150,000 XP`
+  + `💎 "NEWCHESTS" +75,000 GEMS`
+  + `💎 "NEWTANKS" +50,000 GEMS`
+  − `⭐ "4TEAMS" +250,000 XP`
+  − `⭐ "DRONETANKS" +250,000 XP`
+  − `⭐ "ANTICHEAT" +150,000 XP`
+  − `💎 "EXCHANGE" +50,000 GEMS`
+  − `💎 "TRADEMARKET" +25,000 GEMS`
+Kode:
+- BARU · **HOLIDAYS** — hadiah: +500,000 XP — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BALANCING** — hadiah: +250,000 XP — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MORESTATS** — hadiah: +150,000 XP — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWCHESTS** — hadiah: +75,000 GEMS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWTANKS** — hadiah: +50,000 GEMS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Throw An Egg Into Space · 100334 pemain · [deskripsi](https://www.roblox.com/games/128516664027669/)
+Versi 2026-12-19 04:03 UTC · berubah +1/−1 baris
+  + `・70KLIKES`
+  − `・60KLIKES`
+Kode:
+- **HOHOHO** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **70KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari daftar 'ACTIVE CODES'. 'LUCK CODE' di kalimat ajakan komunitas tidak diambil karena bukan kode yang bisa diketik, dan hadiah tidak disebut spesifik per kode.
+

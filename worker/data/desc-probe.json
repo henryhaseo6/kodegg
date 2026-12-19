@@ -7332,6 +7332,26 @@
    "tulis": "TRADEMARKET",
    "pertama": 1795820738479,
    "terakhir": "2026-12-19"
+  },
+  "holidays": {
+   "tulis": "HOLIDAYS",
+   "pertama": 1797653281175,
+   "terakhir": "2026-12-19"
+  },
+  "morestats": {
+   "tulis": "MORESTATS",
+   "pertama": 1797653281175,
+   "terakhir": "2026-12-19"
+  },
+  "newchests": {
+   "tulis": "NEWCHESTS",
+   "pertama": 1797653281175,
+   "terakhir": "2026-12-19"
+  },
+  "newtanks": {
+   "tulis": "NEWTANKS",
+   "pertama": 1797653281175,
+   "terakhir": "2026-12-19"
   }
  },
  "asylum-life": {
@@ -109415,6 +109435,11 @@
    "pertama": 1797527188425,
    "terakhir": "2026-12-19",
    "sudahPunya": true
+  },
+  "70klikes": {
+   "tulis": "70KLIKES",
+   "pertama": 1797653281175,
+   "terakhir": "2026-12-19"
   }
  },
  "anime-pixel-defense": {
@@ -110123,6 +110148,14 @@
   "lily": {
    "tulis": "LILY",
    "pertama": 1797639162978,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  }
+ },
+ "roblox-go-fishing": {
+  "statreset": {
+   "tulis": "statreset",
+   "pertama": 1797653281175,
    "terakhir": "2026-12-19",
    "sudahPunya": true
   }
