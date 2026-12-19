@@ -13,7 +13,7 @@ import { BAHASA_SITUS, bagianSitus } from "./discord-bahasa.mjs";
 export const NAMA_UPDATE = /^update-resmi/;
 export const JENIS = ["update", "jadwal", "event", "lain"];
 // Naikkan bila PETUNJUK atau pagarnya berubah, lalu tulis di perluDibaca apa yang dibaca ulang.
-export const VERSI_RINGKAS = 3;
+export const VERSI_RINGKAS = 4;
 export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
 const TUNGGU_NYASAR_MS = 60 * 60e3; // kode di channel update baru dilaporkan sesudah sejam
 const SIMPAN_HARI = 45; // cukup yang terbaru, kecuali game yang punya halaman Update sendiri
@@ -90,6 +90,7 @@ Cara menulis (selain "lain"):
 - Semua angka disalin apa adanya. Tanggal ditulis dengan angka ("18 Desember 2026", "18 December 2026"), jamnya beserta zona waktu yang tertulis. Kalau zona waktunya tidak disebut, tulis tanggalnya saja. Kalau tahunnya tidak disebut, jangan ditambahkan.
 - Waktu tidak pernah ditulis relatif ("dalam 5 hari", "3 hari lagi", "besok", "hari ini", "minggu depan", "in 5 days", "tomorrow", "this week"), karena ringkasanmu dibaca beberapa hari kemudian. Tulis tanggalnya. Kalau teksnya hanya memberi waktu relatif tanpa tanggal, waktunya tidak disebut; kalau tanpa itu isinya tidak ada lagi, pilih "lain".
 - Nama karakter, unit, item, mode, event, versi, dan istilah game disalin persis dan TIDAK diterjemahkan, juga di dalam kalimat bahasa Indonesia: "Holy Flower Fairy Selection Pool", "wave", "guarantee", "pity", "Garment", bukan "Pool Pemilihan", "gelombang", "jaminan", atau "kostum".
+- "leaves", "is gone", atau "ends" ditulis "hilang" atau "berakhir", bukan "keluar", yang dibaca pemain sebagai "dirilis". "map" tetap "map", bukan "peta".
 - Tulis dengan kalimat sendiri yang tenang dan langsung. Tanpa emoji, tanda seru, ajakan membeli atau gacha, nama pemain, tautan, atau kode redeem.
 - "sampai": tanggal terakhir info ini masih berguna, format YYYY-MM-DD, kalau tertulis di teks: hari terakhir event atau banner, atau hari maintenance/rilisnya. Kalau tidak tertulis, teks kosong.
 - "istilah": semua nama dan istilah game yang kamu pakai, disalin persis dari teks.
@@ -141,7 +142,7 @@ export function waktuRelatif(teks, istilah = []) {
 
 /**
  * Catatan "sudah dibaca" sesudah versi aturannya naik: versi 2 (istilah) membaca ulang semuanya,
- * versi 3 (waktu relatif) hanya ringkasan yang melanggar.
+ * versi 3 (waktu relatif) hanya ringkasan yang melanggar, versi 4 (pilihan kata) tak satu pun.
  */
 export function perluDibaca({ versi = 1, dibaca = {}, update = {} } = {}) {
   if (versi < 2) return {};
