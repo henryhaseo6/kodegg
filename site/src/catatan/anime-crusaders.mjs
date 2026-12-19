@@ -18,7 +18,7 @@ export default {
       en: "How to get the best units, which relics and traits fit, free Trait Remnants, and tips from the developer.",
     },
   },
-  diperbarui: "2026-12-19T17:26:00Z",
+  diperbarui: "2026-12-19T19:05:00Z",
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
@@ -183,6 +183,9 @@ export default {
     en: ["Summarised from the developer's announcements since August 2025 on the", "official Anime Crusaders X Discord"],
   },
   update: [
+    { waktu: "2026-12-19T19:01:00Z", kode: [],
+      id: ["Perbaikan unit dan Infinite", "Bonus damage Chopa tiap 5 wave dan jurus gratis Rainheart kini direset saat pertandingan diulang. Party tak lagi terpisah saat macro memindahkan kalian ke server baru, dan pemain yang terputus dari Infinite Tournament tetap dihitung sampai wave terakhir run itu."],
+      en: ["Unit and Infinite fixes", "Chopa's damage boost every 5 waves and Rainheart's free moves now reset when a match is restarted or replayed. Parties no longer get split up when the macro moves to a new server, and players who disconnect from an Infinite Tournament run still get credit for its final wave."] },
     { waktu: "2026-12-19T16:09:00Z", kode: ["SORRYFORRANDOMRESTART"],
       id: ["Kode maaf karena server restart", "Dibagikan di channel codes Discord resminya sesudah server game restart mendadak."],
       en: ["An apology code for a server restart", "Shared in the official Discord's codes channel after the game servers restarted unexpectedly."] },
