@@ -2123,3 +2123,66 @@ Kode:
 - BARU · **KRAMPUSNIGHT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - **WINTERFALLS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-19 16:09 UTC — API (claude-haiku-5-5)
+Dibaca 9 deskripsi · 6 kode · 5 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **NEWYEAR** · SCP Roleplay — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **WELCOME26** · Build A Wrestling Show — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **PVP!** · Catch and Ride a Sandworm — TERKONFIRMASI — sumber lain menulisnya PVP → Kode resmi, PVP jadi ejaan lain
+- **BUGFIXES** · Pixel Smash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **METEOR** · Throw An Egg Into Space — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### SCP Roleplay · 1019 pemain · [deskripsi](https://www.roblox.com/games/103506116893376/)
+Versi 2026-12-19 16:03 UTC · berubah +9/−11 baris
+  + `🛠️ CHANGELOG (19/12/2026):`
+  + `— winter map & event: find personal gifts for cash or a rare chance to pick a free gamepass!`
+  + `— new control hints for cameras & drones`
+  + `— drones can now detonate`
+  + `— new baton animations & weapon balance changes`
+  + `— shots now pass through teammates`
+  + `— you now keep only your highest-level keycard`
+  + `— reduced camera sway while walking with a scope u`
+  + `USE CODE "NEWYEAR" for MONEY! 💸`
+  − `🛠️ CHANGELOG (06/12/2026):`
+  − `— specialization tree (aka skill tree)`
+  − `— new morphs (for every role)`
+  − `— new mechanics (mostly for specialization tree)`
+  − `— new weapons (desert eagle, kriss vector)`
+  − `— new utilities (spy drone, medkit, adrenalin, etc)`
+  − `— rewrite of some scps (008, 049, 409, 009)`
+  − `— updated main menu`
+  − `— some qol changes & fixes`
+  − `⚠️ update can be really buggy, will be fixed in next few patches`
+  − `USE CODE "BUGGED" for MONEY! 💸`
+Kode:
+- BARU · **NEWYEAR** — hadiah: MONEY — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build A Wrestling Show · 2369 pemain · [deskripsi](https://www.roblox.com/games/120713677161779/)
+Versi 2026-12-19 15:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **WELCOME26** — hadiah: $500 IN GAME MONEY — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Catch and Ride a Sandworm · 2266 pemain · [deskripsi](https://www.roblox.com/games/81335546821845/)
+Versi 2026-12-19 15:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **PVP!** — hadiah: 20 power shards — TERKONFIRMASI — sumber lain menulisnya PVP → Kode resmi, PVP jadi ejaan lain
+Ragu: PVP
+Catatan AI: Tanda seru di belakang kode PVP ikut disalin sebagai PVP!, versi tanpa tanda seru masuk ke ragu.
+
+### Pixel Smash · 2337 pemain · [deskripsi](https://www.roblox.com/games/136156773542124/)
+Versi 2026-12-19 15:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **BUGFIXES** — hadiah: 500 coins + 1 free packs — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Throw An Egg Into Space · 122067 pemain · [deskripsi](https://www.roblox.com/games/128516664027669/)
+Versi 2026-12-19 15:02 UTC · berubah +1/−1 baris
+  + `・METEOR`
+  − `・HOHOHO`
+Kode:
+- BARU · **METEOR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **70KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah kode tidak disebutkan dalam deskripsi.
+
+**Tanpa kode & tanpa catatan (4):** Anime Pixel Legends (berubah +1/−1 baris) · Be NPC or Die (berubah +1/−1 baris) · Block Tower (berubah +1/−0 baris) · Raise The Biggest Family (berubah +1/−1 baris)
+

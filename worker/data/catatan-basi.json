@@ -1,10 +1,29 @@
 {
- "updatedAt": "2026-12-19T14:40:30.338Z",
+ "updatedAt": "2026-12-19T16:10:34.975Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1583846569898285851",
+   "game": "throw-an-egg-into-space",
+   "waktu": "2026-12-19T14:00:48.710Z",
+   "url": "https://www.roblox.com/events/4051775484665659973",
+   "poin": [
+    {
+     "no": "angka1.12",
+     "bagian": "Urutan arena dan jumlah pemain yang sampai",
+     "teks": "???: 53 ribu pemain. Arena terakhir, ditambahkan 12 Desember.",
+     "jenis": "berubah",
+     "kutipan": "Reach ??? and get smashed into Earth Incursion, Twin Suns, Galaxy Collision or the 1 in 200 BLACK HOLE!",
+     "alasan": "Catatan menyebut ??? sebagai arena terakhir, tapi update ini menambah area baru setelah ??? seperti Earth Incursion dan Black Hole."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
-  "1583847899563823249": "1f264a751b0c"
+  "1583847899563823249": "1f264a751b0c",
+  "1583876796012126640": "f59d00b3ba7e",
+  "1583846569898285851": "125ca76cb8e9"
  }
 }

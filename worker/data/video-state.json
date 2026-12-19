@@ -1,24 +1,7 @@
 {
  "date": "2026-12-19",
- "todayCount": 24,
+ "todayCount": 29,
  "posted": {
-  "climb-and-jump-tower:TAIWAN": true,
-  "climb-and-jump-tower:SPOOKY": true,
-  "climb-and-jump-tower:SHANGHAI": true,
-  "climb-and-jump-tower:ATLANTIS": true,
-  "climb-and-jump-tower:BRAZIL": true,
-  "climb-and-jump-tower:ALIEN": true,
-  "climb-and-jump-tower:500MVISITS": true,
-  "climb-and-jump-tower:SPACE": true,
-  "climb-and-jump-tower:TORONTO": true,
-  "climb-and-jump-tower:DEMON": true,
-  "climb-and-jump-tower:ANGEL": true,
-  "climb-and-jump-tower:EVEREST": true,
-  "climb-and-jump-tower:TITAN": true,
-  "climb-and-jump-tower:GIANT": true,
-  "climb-and-jump-tower:PIXEL": true,
-  "climb-and-jump-tower:70MVISIT": true,
-  "climb-and-jump-tower:GOBBLE": true,
   "climb-and-jump-tower:STPATRICKS": true,
   "climb-and-jump-tower:FALLENSTAR": true,
   "climb-and-jump-tower:BALI": true,
@@ -4001,49 +3984,26 @@
   "build-a-wrestling-show:WELCOME26": true,
   "catch-and-ride-a-sandworm:PVP": true,
   "grow-every-bite-2:MerryChristmas": true,
-  "grow-every-bite-2:4000Likes": true
+  "grow-every-bite-2:4000Likes": true,
+  "gi:qizsptzezgvg": true,
+  "gi:ivyy6f3fi6zm": true,
+  "throw-an-egg-into-space:METEOR": true,
+  "100-days-at-sea:TURKEY": true,
+  "100-days-at-sea:MERRYXMAS": true,
+  "pixel-smash:BUGFIXES": true,
+  "scp-roleplay:WATCHER": true,
+  "scp-roleplay:SNIPER": true,
+  "scp-roleplay:SCP035": true,
+  "scp-roleplay:LAZYPATCH": true,
+  "scp-roleplay:TEST": true,
+  "scp-roleplay:REDACTED": true,
+  "scp-roleplay:PEWPEW": true,
+  "scp-roleplay:SPAWNKILL": true,
+  "scp-roleplay:PART_ONE": true,
+  "scp-roleplay:SMALLFIX": true,
+  "scp-roleplay:NEWYEAR": true
  },
  "log": [
-  {
-   "at": "2026-11-01T08:05:52.243Z",
-   "game": "mojave-valley",
-   "name": "Mojave Valley",
-   "videoId": "_euf0mRFC9o",
-   "title": "Mojave Valley Codes (November 2026) 🎁 Kode Terbaru Update 1 November 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-11-01T08:05:52.243Z",
-   "game": "trench-decay",
-   "name": "Trench Decay",
-   "videoId": "hcu5mmp73Co",
-   "title": "Trench Decay Codes (November 2026) 🎁 Kode Terbaru Update 1 November 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-11-01T08:05:52.243Z",
-   "game": "car-crushers-2",
-   "name": "Car Crushers 2",
-   "videoId": "9gIgsbD42m8",
-   "title": "Car Crushers 2 Codes (November 2026) 🎁 Kode Terbaru Update 1 November 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-11-01T08:05:52.243Z",
-   "game": "something-evil-will-happen",
-   "name": "Something Evil Will Happen",
-   "videoId": "WUbso3IacLg",
-   "title": "Something Evil Will Happen Codes (November 2026) 🎁 Kode Terbaru Update 1 November 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-11-01T08:05:52.243Z",
-   "game": "arise-crossover",
-   "name": "Arise Crossover",
-   "videoId": "Gf1bGmiaXRw",
-   "title": "Arise Crossover Codes (November 2026) 🎁 Kode Terbaru Update 1 November 2026 — KodeGG",
-   "mode": "upload"
-  },
   {
    "at": "2026-11-01T10:05:05.759Z",
    "game": "mugen",
@@ -6402,6 +6362,46 @@
    "name": "Untitled Boxing Game",
    "videoId": "7UX3-pYRjpU",
    "title": "Untitled Boxing Game Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-19T16:11:03.739Z",
+   "game": "scp-roleplay",
+   "name": "SCP Roleplay",
+   "videoId": "ksIiFF2LJXI",
+   "title": "SCP Roleplay Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-19T16:11:03.739Z",
+   "game": "pixel-smash",
+   "name": "Pixel Smash",
+   "videoId": "s0Paclvp9iU",
+   "title": "Pixel Smash Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-19T16:11:03.739Z",
+   "game": "100-days-at-sea",
+   "name": "100 Days At Sea",
+   "videoId": "SgB410t6Ves",
+   "title": "100 Days At Sea Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-19T16:11:03.739Z",
+   "game": "throw-an-egg-into-space",
+   "name": "Throw An Egg Into Space",
+   "videoId": "FwmgMk-tJPw",
+   "title": "Throw An Egg Into Space Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-19T16:11:03.739Z",
+   "game": "gi",
+   "name": "Genshin Impact",
+   "videoId": "rebOvlBhznc",
+   "title": "Genshin Impact Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
