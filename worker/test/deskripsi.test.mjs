@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { catatVersi, sidik, susunTerkini, simpanDeskripsi, bacaTerkini } from "../src/deskripsi-db.mjs";
-import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode, bedaBaris, kodeMirip, kodeSepola, perbaikiRagu } from "../src/deskripsi-kode.mjs";
+import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode, bedaBaris, kodeMirip, kodeSepola, kodeTarget, perbaikiRagu } from "../src/deskripsi-kode.mjs";
 
 const T1 = "2026-12-15T10:00:00.000Z";
 const T2 = "2026-12-15T11:00:00.000Z";
@@ -254,4 +254,15 @@ test("kodeSepola tak menerima kode lama, contoh, atau yang di luar deret", () =>
   assert.deepEqual(kodeSepola(`${t}\nUse "CODE" to get rewards`, k, ["CODE"]), []);
   assert.deepEqual(kodeSepola(`${t}\nJoin "VIP" to get perks`, k, ["VIP"]), [], "polanya beda");
   assert.deepEqual(kodeSepola('Use "A1" to get 1 Gem\nUse "X" to get X', ["A1"], ["X"]), [], "kurang dari tiga kode");
+});
+
+test("SUPES: kode target terakhir yang diragukan AI diterima, kode lama tidak", () => {
+  const teks = "New Code @ 7000 LIKES\nLast like goal code: 2500LIKES";
+  assert.deepEqual(kodeTarget(teks, ["2500LIKES"]), [{ kode: "2500LIKES", hadiah: "" }]);
+  assert.deepEqual(kodeTarget(teks, []), [], "hanya yang memang diragukan AI");
+  const terkini = { supes: { teks, sidik: "s", sejak: T2 } };
+  const p = perbaikiRagu({ hasil: { supes: { sidik: "s", versi: T2, kode: [], ragu: ["2500LIKES"], catatan: "kode lama" } } }, terkini);
+  assert.deepEqual([p.naik, p.kodeAi.hasil.supes.kode, p.kodeAi.hasil.supes.ragu], [[{ game: "supes", kode: "2500LIKES" }], [{ kode: "2500LIKES", sejak: T2 }], undefined]);
+  assert.deepEqual(terapkanHasil({ masukan: [{ game: "supes", sidik: "s", kode: [], ragu: ["2500LIKES"] }], terkini, now: T2 }).kodeAi.hasil.supes.kode.map((k) => k.kode), ["2500LIKES"]);
+  for (const t of ["Previous like goal code: 2500LIKES", "Last like goal code: 2500LIKES (expired)", "Next like goal: 2500LIKES", "Previous Codes: 2500LIKES"]) assert.deepEqual(kodeTarget(t, ["2500LIKES"]), [], t);
 });

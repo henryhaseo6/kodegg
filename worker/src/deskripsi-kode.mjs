@@ -216,15 +216,28 @@ export function kodeSepola(teks, diterima = [], ragu = []) {
   return hasil;
 }
 
+// "Last like goal code: 2500LIKES" (SUPES, 19 Des 2026, dipastikan pemilik situs): kode dari target
+// terakhir yang tercapai, jadi justru yang terbaru. "Previous …" & "old …" tetap kode lama.
+const TARGET_TERAKHIR = /\b(?:last|latest|newest|current)\s+(?:(?:likes?|visits?|favou?rites?|members?)\s+)?(?:goal|milestone)\s+codes?\s*[:：]\s*["“'‘`]?(\S+?)["”'’`]?(?=$|\s|[,;])(.*)$/iu;
+/** Kode target terakhir yang diragukan AI. Murni. @returns {Array<{kode:string, hadiah:string}>} */
+export function kodeTarget(teks, ragu = []) {
+  return String(teks ?? "").split(/\r?\n/).map((l) => TARGET_TERAKHIR.exec(l)).filter((m) => m && ragu.includes(m[1]) && !TAK_BERLAKU.test(m[2])).map((m) => ({ kode: m[1], hadiah: "" }));
+}
+/** Yang diragukan AI tapi polanya jelas kode: sepola dengan kode lain, atau kode target terakhir. */
+const naikkan = (teks, diterima, ragu) => {
+  const a = kodeSepola(teks, diterima, ragu);
+  return [...a, ...kodeTarget(teks, ragu).filter((b) => !a.some((x) => x.kode === b.kode))];
+};
+
 /**
- * Terapkan kodeSepola ke hasil yang SUDAH tersimpan (deskripsinya tak berubah, jadi tak akan
+ * Terapkan kodeSepola & kodeTarget ke hasil yang SUDAH tersimpan (deskripsinya tak berubah, jadi tak akan
  * dibaca ulang AI). `sejakDari(game, kode)` = kapan kode itu pertama tertulis. Murni.
  */
 export function perbaikiRagu(kodeAi, terkini, sejakDari = () => null) {
   const hasil = { ...(kodeAi?.hasil ?? {}) }, naik = [];
   for (const [game, h] of Object.entries(hasil)) {
     if (!h.ragu?.length || terkini[game]?.sidik !== h.sidik) continue;
-    const baru = kodeSepola(terkini[game].teks, (h.kode ?? []).map((k) => k.kode), h.ragu);
+    const baru = naikkan(terkini[game].teks, (h.kode ?? []).map((k) => k.kode), h.ragu);
     if (!baru.length) continue;
     const { ragu, catatan, ...sisa } = h;
     const tinggal = ragu.filter((k) => !baru.some((b) => b.kode === k));
@@ -286,7 +299,7 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
     };
     const kode = saring(m.kode, "kode");
     let ragu = saring(m.ragu, "ragu").filter((k) => !kode.includes(k));
-    for (const x of kodeSepola(v.teks, kode, ragu)) {
+    for (const x of naikkan(v.teks, kode, ragu)) {
       kode.push(x.kode);
       if (x.hadiah) hadiahDari.set(x.kode, x.hadiah);
       ragu = ragu.filter((k) => k !== x.kode);

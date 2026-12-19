@@ -8,7 +8,7 @@
 //    sumber per kode (wajib — lisensi CC BY zenlesscodes, dll.).
 // Atribut data-* dibaca skrip halaman (filter, urut, panel detail, salin).
 import { t } from "../lib/i18n.mjs";
-import { namaSumber } from "../lib/nama-sumber.mjs";
+import { dariEvent, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
 import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
 import { GAMES } from "../../../worker/src/games.mjs";
 
@@ -32,9 +32,13 @@ const allSources = card.sources?.length ? card.sources : card.source ? [card.sou
 const primarySource = card.source ?? allSources[0] ?? null;
 const srcUrl = (s) => card.sourceUrls?.[s] ?? (s === primarySource ? card.sourceUrl : null);
 
+// Diumumkan lewat event Roblox gamenya, bukan Discord (lib/nama-sumber.mjs).
+const event = card.dariDiscord && dariEvent(card.urlDiscord);
+const namaSumberKartu = (s) => (s === "Discord resmi" ? namaPengumuman(srcUrl(s), lang) : namaSumber(s, lang));
+
 // Semua sumber kartu ini, yang resmi dulu — untuk tampilan logo.
 const logo = !logoSumber ? [] : [
-  card.dariDiscord && { nama: namaSumber("Discord resmi", lang), href: card.urlDiscord, path: DISCORD_PATH, warna: DISCORD_WARNA },
+  card.dariDiscord && { nama: namaPengumuman(card.urlDiscord, lang), href: card.urlDiscord, ...(event ? { path: ROBLOX_PATH, warna: "#fff" } : { path: DISCORD_PATH, warna: DISCORD_WARNA }) },
   card.dariDeskripsi && { nama: id ? "deskripsi resmi di Roblox" : "official Roblox description", href: card.urlDeskripsi, path: ROBLOX_PATH, warna: "#fff" },
   ...allSources.map((s) => ({ nama: namaSumber(s, lang), href: srcUrl(s), gambar: LOGO_SUMBER[s] })),
 ].filter((x) => !!x);
@@ -188,7 +192,7 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
             <Fragment>
               {card.urlDiscord ? (
                 <a href={card.urlDiscord} rel="noopener nofollow" target="_blank">
-                  {namaSumber("Discord resmi", lang)}
+                  {namaPengumuman(card.urlDiscord, lang)}
                 </a>
               ) : namaSumber("Discord resmi", lang)}
               {card.dariDeskripsi || allSources.length > 0 ? " · " : ""}
@@ -209,10 +213,10 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
               {i > 0 || card.dariDeskripsi ? " · " : ""}
               {srcUrl(s) ? (
                 <a href={srcUrl(s)} rel="noopener nofollow" target="_blank">
-                  {namaSumber(s, lang)}
+                  {namaSumberKartu(s)}
                 </a>
               ) : (
-                namaSumber(s, lang)
+                namaSumberKartu(s)
               )}
             </Fragment>
           ))}
@@ -237,7 +241,7 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
           class="kr-b kr-b-ok"
           title={
             card.verifiedResmi
-              ? id ? "Ditulis developer (deskripsi game atau Discord resmi) dan dicatat sumber kode." : "Published by the developer (game description or official Discord) and listed by a code source."
+              ? id ? "Ditulis developer sendiri dan dicatat sumber kode." : "Published by the developer and listed by a code source."
               : id ? "Dikonfirmasi aktif oleh situs editorial (cross-check)." : "Confirmed active by an editorial site (cross-check)."
           }
         >
@@ -263,14 +267,14 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
           title={
             card.terkonfirmasi
               ? id
-                ? "Diumumkan developer di server Discord resminya, dan juga dicatat sumber kode lain."
-                : "Announced by the developer on their official Discord server, and also listed by other code sources."
+                ? `Diumumkan developer di ${event ? "event resmi gamenya di Roblox" : "server Discord resminya"}, dan juga dicatat sumber kode lain.`
+                : `Announced by the developer ${event ? "in the game's official Roblox event" : "on their official Discord server"}, and also listed by other code sources.`
               : id
-                ? "Diumumkan developer di server Discord resminya, belum tercantum di sumber kode lain."
-                : "Announced by the developer on their official Discord server; not yet listed by other code sources."
+                ? `Diumumkan developer di ${event ? "event resmi gamenya di Roblox" : "server Discord resminya"}, belum tercantum di sumber kode lain.`
+                : `Announced by the developer ${event ? "in the game's official Roblox event" : "on their official Discord server"}; not yet listed by other code sources.`
           }
         >
-          {id ? "DISCORD RESMI" : "OFFICIAL DISCORD"}
+          {event ? (id ? "EVENT RESMI" : "OFFICIAL EVENT") : id ? "DISCORD RESMI" : "OFFICIAL DISCORD"}
         </b>
       )}
       {card.dariDeskripsi && (
