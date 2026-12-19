@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Ascendia Online (Roblox, Joycade Studios). Bahan: #updates, #announcements,
-// #sub-announcements, dan #codes Discord resminya, serta empat panduan buatan pemain di forum Discord yang
+// #sub-announcements, dan #codes Discord resminya, PDF Update 1.3 dan gambar log Update 0.1 dari developer, serta empat panduan buatan pemain di forum Discord yang
 // sama (27 Nov sampai 19 Des 2026, disalin pemilik situs 19 Des 2026), dan deskripsi resminya di Roblox.
 // Nama item, race, lineage, blessing, dan angkanya verbatim. Tier list & build = pendapat pemain, dan
 // halamannya menyebut begitu. Tak ada yang diuji di dalam game.
@@ -16,7 +16,7 @@ export default {
       en: "The best races, lineages and blessings according to players, where both secret bosses are, and the route to Floor 2.",
     },
   },
-  diperbarui: "2026-12-19T15:10:00Z",
+  diperbarui: "2026-12-19T15:15:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
@@ -76,13 +76,14 @@ export default {
     },
     {
       judul: { id: "Yang dilakukan tiap Blessing", en: "What each Blessing does" },
-      ket: { id: "Angkanya ditulis pemain dari keterangan di dalam game, dan bisa berubah di update berikutnya.", en: "The numbers were copied by players from the in-game descriptions and may change in the next update." },
+      ket: { id: "Angkanya ditulis pemain dari keterangan di dalam game, kecuali Star Platinum yang dari catatan developer. Bisa berubah di update berikutnya.", en: "The numbers were copied by players from the in-game descriptions, except Star Platinum, which is from the developer's notes. They may change in the next update." },
       baris: [
         { nama: "Sin of Wrath", id: "Skill aktifnya bertahan 30 detik dan memberi damage 2x senjatamu.", en: "Its active ability lasts 30 seconds and deals 2x your current weapon." },
         { nama: "Godspeed", id: "Bentuk khusus dengan 2x sprint speed dan 2x attack speed.", en: "A form with 2x sprint speed and 2x attack speed." },
         { nama: "Heavenly Restriction", id: "1.7x sprint speed, 1.6x damage, dan attack speed sampai 2x lewat skill tree. Skill aktif dari race dan lineage tidak bisa dipakai selama bentuk ini.", en: "1.7x sprint speed, 1.6x damage, and up to 2x attack speed through the skill tree. Active race and lineage skills are disabled in this form." },
         { nama: "Phoenix", id: "Saat mati, kamu bangkit lagi. Kalau sudah maksimal, health dan stamina kembali penuh. Ada juga mount Phoenix yang bisa terbang.", en: "You rise again when you die, with full health and stamina once maxed. It also comes with a flying Phoenix mount." },
         { nama: "Sunshine", id: "Sampai 20% damage resistance dan 1.8x damage boost.", en: "Up to 20% damage resistance and a 1.8x damage boost." },
+        { nama: "Star Platinum", id: "Tidak memakai stamina. Stand bertahan 30 detik, dan butuh 10 detik tersimpan sebelum bisa dipanggil lagi.", en: "Uses no stamina. The stand lasts 30 seconds and needs 10 seconds stored before it can be summoned again." },
       ],
     },
     {
@@ -105,19 +106,22 @@ export default {
         { nama: { id: "Langkah 1", en: "Step 1" }, id: "Pergi ke High Plateau.", en: "Go to the High Plateau." },
         { nama: { id: "Langkah 2", en: "Step 2" }, id: "Cari kuburan di sana.", en: "Find the graveyard there." },
         { nama: { id: "Langkah 3", en: "Step 3" }, id: "Ke belakang patung di tengah, lalu berdiri di atas makam yang nisannya patah.", en: "Go behind the statue in the middle and stand on the grave with the broken tombstone." },
-        { nama: { id: "Hadiah", en: "Drops" }, id: "Gloomweaver Scythe (Legendary) dengan skill Silkbind, Gloomweaver Regalia (Divine), Vespera's Cape (Divine), dan Gloom Silk.", en: "Gloomweaver Scythe (Legendary) with the Silkbind skill, Gloomweaver Regalia (Divine), Vespera's Cape (Divine) and Gloom Silk." },
+        { nama: { id: "Hadiah", en: "Drops" }, id: "Gloomweaver Scythe dengan skill Silkbind, Gloomweaver Regalia (Divine), Vespera's Cape (Divine), dan Gloom Silk.", en: "Gloomweaver Scythe with the Silkbind skill, Gloomweaver Regalia (Divine), Vespera's Cape (Divine) and Gloom Silk." },
+        { nama: { id: "Saat bertarung", en: "During the fight" }, id: "Ia menunggu di jaringnya dan turun begitu kamu mendekat. Jauhi lingkaran kuning tempat ia mendarat.", en: "She waits on her web and drops down when you come near. Watch for the yellow ring where she lands." },
+        { nama: { id: "Cara keluar", en: "Getting out" }, id: "Pilih LEAVE CAVE di tab Travel, atau tahan CLIMB OUT di ujung atas.", en: "Choose LEAVE CAVE in the Travel tab, or hold CLIMB OUT at the top of the climb." },
         { nama: { id: "Waktu muncul", en: "Respawn" }, id: "3 menit, sejak 5 Desember 2026.", en: "3 minutes, since 5 December 2026." },
       ],
     },
     {
-      judul: { id: "Boss rahasia Floor 2: Igris", en: "Floor 2 secret boss: Igris" },
-      ket: { id: "Syaratnya level 64 dan sudah mengalahkan Rimefang Alpha.", en: "You need level 64 and a win over Rimefang Alpha." },
+      judul: { id: "Boss rahasia Floor 2: The Crimson Knight", en: "Floor 2 secret boss: The Crimson Knight" },
+      ket: { id: "Dulu bernama Igris, jadi panduan lama masih memakai nama itu. Syaratnya level 64 dan sudah mengalahkan Rimefang Alpha.", en: "It used to be called Igris, so older guides still use that name. You need level 64 and a win over Rimefang Alpha." },
       baris: [
         { nama: { id: "Langkah 1", en: "Step 1" }, id: "Dari Emberhold, pergi ke ujung danau di bawah jembatan.", en: "From Emberhold, go to the start of the lake under the bridge." },
         { nama: { id: "Langkah 2", en: "Step 2" }, id: "Ikuti bayangan menara yang terlihat di langit.", en: "Head for the tower, whose outline you can see in the sky." },
         { nama: { id: "Langkah 3", en: "Step 3" }, id: "Masuk dan aktifkan beacon kalau belum.", en: "Go inside and activate the beacon if you have not yet." },
         { nama: { id: "Langkah 4", en: "Step 4" }, id: "Naik tangga sampai ke kepala patung.", en: "Climb the stairs to the head of the statue." },
         { nama: { id: "Langkah 5", en: "Step 5" }, id: "Berdiri di depannya dan ketik \"Honor me\" di chat, atau diam beberapa detik.", en: "Stand in front of it and say \"Honor me\" in the chat, or stand still for a few seconds." },
+        { nama: { id: "Hadiah", en: "Drops" }, id: "Crimson Broadsword dan Crimson Armor. Shadow Armor dengan 1180 health juga bisa keluar, tapi peluangnya cuma 0.01%.", en: "The Crimson Broadsword and Crimson Armor. Shadow Armor with 1180 health can drop too, but only at 0.01%." },
       ],
     },
     {
@@ -138,6 +142,16 @@ export default {
         { nama: "Auto Skills", id: "Pilih skill mana yang dipakai otomatis, urutannya, dan berapa stamina yang dibutuhkan.", en: "Choose which skills to use, their order, and how much stamina they need." },
         { nama: "No Player Collision", id: "Pemain lain tidak bisa mendorongmu, termasuk saat kamu AFK.", en: "Other players can't push you around, even when you're AFK." },
         { nama: "Auto-Open Chests", id: "Peti terbuka sendiri.", en: "Chests open by themselves." },
+      ],
+    },
+    {
+      judul: { id: "Stamina, parry, dan berenang", en: "Stamina, parrying and swimming" },
+      ket: { id: "Dari catatan Update 1.3 developer.", en: "From the developer's Update 1.3 notes." },
+      baris: [
+        { nama: "Stamina", id: "Pulih dua kali lebih cepat kalau kamu tidak memukul musuh selama 15 detik, jadi mundur sebentar lebih hemat daripada menunggu di tengah pertarungan.", en: "It regenerates twice as fast once you haven't hit a mob for 15 seconds, so stepping back beats waiting in the middle of a fight." },
+        { nama: "Parry", id: "Jendelanya 0.52 detik.", en: "The window is 0.52 seconds." },
+        { nama: { id: "Berenang", en: "Swimming" }, id: "Tahan lompat untuk naik. Di PC, Q untuk menyelam. Di HP, tombol Down muncul saat kamu di air.", en: "Hold jump to rise. On PC, Q dives. On phones, a Down button shows up in water." },
+        { nama: { id: "Turun dari mount", en: "Getting off a mount" }, id: "Tekan lagi tombol Mount Conjuration.", en: "Press your Mount Conjuration key again." },
       ],
     },
   ],
@@ -170,9 +184,13 @@ export default {
       },
       id: ["Sin of Wrath, Viltrumite, dan Hanma", "Tiga tambahan yang sekarang ada di puncak tier list pemain."],
       en: ["Sin of Wrath, Viltrumite and Hanma", "Three additions that now sit at the top of the player tier list."] },
-    { waktu: "2026-12-11T11:03:00Z", kode: [],
-      id: ["Update 1.3", "Rinciannya dibagikan developer sebagai berkas PDF di Discord."],
-      en: ["Update 1.3", "The developer shared the details as a PDF on Discord."] },
+    { waktu: "2026-12-11T11:03:00Z", kode: ["Rework"], besar: true,
+      rincian: {
+        id: ["Nama baru: Igris menjadi The Crimson Knight, dan Escanor menjadi Sin of Pride", "Stamina: pulih 10% lebih cepat, dan dua kali lebih cepat sesudah 15 detik tanpa memukul musuh", "Dash: sekitar 22% lebih jauh, dan jeda parry lebih longgar", "Spin: sisa spin sampai Legendary terjamin sekarang terlihat", "Weekly quest: target dan hadiahnya mengikuti levelmu", "Shadow Armor: hadiah baru dari The Crimson Knight, peluangnya 0.01%", "Hermes' Wings: flight speed naik dari 25% ke 35%"],
+        en: ["New names: Igris is now The Crimson Knight, and Escanor is now Sin of Pride", "Stamina: regenerates 10% faster, and twice as fast after 15 seconds without hitting a mob", "Dash: about 22% further, with a longer parry window", "Spins: show how many are left until a guaranteed Legendary", "Weekly quests: goals and rewards now scale with your level", "Shadow Armor: a new 0.01% drop from The Crimson Knight", "Hermes' Wings: flight speed boost raised from 25% to 35%"],
+      },
+      id: ["Update 1.3", "Pertarungan dan gerakan dirombak, banyak boss mendapat model baru, dan dua boss berganti nama."],
+      en: ["Update 1.3", "Combat and movement were reworked, many bosses got new models, and two of them were renamed."] },
     { waktu: "2026-12-09T12:01:00Z", kode: ["100CCU", "Sunshine", "WhoDecidedThat", "FADE"], besar: true,
       rincian: {
         id: ["Sunshine: blessing baru", "Rhitta: kapak Sacred Treasure", "Batas level: naik ke 125", "The One: bentuk Escanor bertahan dua kali lebih lama", "Icicle Barrage: damage tiga kali lipat dengan stamina 25%", "Rimebrand: tidak bisa ditempa lagi, hanya dari boss", "Hermes' Wings: +25% flight speed"],
@@ -181,14 +199,14 @@ export default {
       id: ["The Sunshine Update", "Blessing dan senjata baru, batas level lebih tinggi, dan empat kode sekaligus."],
       en: ["The Sunshine Update", "A new Blessing and weapon, a higher level cap, and four codes at once."] },
     { waktu: "2026-12-06T08:44:00Z", kode: [],
-      id: ["Helm Igris", "Igris sekarang bisa menjatuhkan helm."],
-      en: ["Igris helmet", "Igris can now drop a helmet."] },
+      id: ["Helm Igris", "Igris, yang sekarang bernama The Crimson Knight, bisa menjatuhkan helm."],
+      en: ["Igris helmet", "Igris, now called The Crimson Knight, can drop a helmet."] },
     { waktu: "2026-12-06T03:40:00Z", kode: [],
       id: ["Market lebih lega", "Market menampung sekitar 180.000 barang, 6 untuk tiap pemain. Kamu juga langsung muncul di floor terakhirmu lewat slot."],
       en: ["A bigger Market", "The Market now holds around 180,000 listings, 6 per player. Loading a slot also takes you straight to your floor."] },
     { waktu: "2026-12-05T10:39:00Z", kode: [],
-      id: ["Dungeon party diperbaiki", "Satu party kini masuk ke dungeon Root Ruins yang sama. Vespera muncul lagi tiap 3 menit, dan senjata Divine butuh Divine Crystal."],
-      en: ["Party dungeon fix", "A party now shares the same Root Ruins dungeon. Vespera respawns every 3 minutes, and Divine weapons need Divine Crystals."] },
+      id: ["Dungeon party diperbaiki", "Satu party kini masuk ke dungeon yang sama. Vespera muncul lagi tiap 3 menit, dan senjata Divine butuh Divine Crystal."],
+      en: ["Party dungeon fix", "A party now shares the same dungeon. Vespera respawns every 3 minutes, and Divine weapons need Divine Crystals."] },
     { waktu: "2026-12-05T04:43:00Z", kode: [], besar: true,
       rincian: {
         id: ["Floor 2: The Tundra, dengan musuh dan boss baru", "Batas level: naik ke 100", "Store: Marks pack, 3x Boost, dan hadiah untuk teman", "Skill tree: direset, dan poinnya dikembalikan"],
@@ -199,13 +217,13 @@ export default {
     { waktu: "2026-11-29T03:46:00Z", kode: [],
       id: ["Perbaikan controller", "Pemain controller bisa memilih jawaban di dialog."],
       en: ["Controller fix", "Controller players can use dialogue options."] },
-    { waktu: "2026-11-28T23:59:00Z", kode: [], besar: true,
+    { waktu: "2026-11-28T23:59:00Z", kode: ["GLOOMWEAVER"], besar: true,
       rincian: {
-        id: ["Gloomweaver: boss rahasia di Floor 1, mulai level 30", "Hadiah: Gloomweaver Scythe, Gloomweaver Regalia, dan Vespera's Cape", "Armor: pertahanan dikurangi, health ditambah", "Papan boss: menampilkan waktu muncul dan hadiahnya", "Lord of Cinder: hadiahnya lebih mudah didapat"],
-        en: ["Gloomweaver: a secret boss on Floor 1, from level 30", "Loot: Gloomweaver Scythe, Gloomweaver Regalia and Vespera's Cape", "Armor: less defense but more health", "Boss boards: show respawn times and drops", "Lord of Cinder: drops are less rare"],
+        id: ["Vespera: boss laba-laba rahasia di Floor 1, mulai level 30", "Rapier: Duskwatch Rapier untuk level 8 dan Gallant Rapier untuk level 16", "Jual sekaligus: pedagang punya Sell all, dan barang yang dikunci, difavoritkan, atau dipakai tidak ikut terjual", "Armor: pertahanan dikurangi, health ditambah", "Boss: pulih perlahan kalau tidak dipukul selama 8 detik", "Trading: Resurrection Crystal bisa ditukar, dan permintaan trade bisa dimatikan", "Controller: semua skill bisa dipakai dari gamepad"],
+        en: ["Vespera: a secret spider boss on Floor 1, from level 30", "Rapiers: the Duskwatch Rapier for level 8 and the Gallant Rapier for level 16", "Bulk selling: merchants can Sell all, and locked, favourited or equipped items are never sold", "Armor: less defense but more health", "Bosses: heal slowly if nobody hits them for 8 seconds", "Trading: Resurrection Crystals can be traded, and trade requests can be switched off", "Controller: every skill can be used from a gamepad"],
       },
-      id: ["Update 0.1, The Gloomweaver", "Boss rahasia pertama, tersembunyi di bawah salah satu nisan."],
-      en: ["Update 0.1, The Gloomweaver", "The first secret boss, hidden beneath one of the tombstones."] },
+      id: ["Update 0.1, The Gloomweaver", "Boss rahasia pertama, tersembunyi di bawah salah satu nisan, dan rapier yang bisa dipakai jauh lebih awal."],
+      en: ["Update 0.1, The Gloomweaver", "The first secret boss, hidden beneath one of the tombstones, and rapiers you can use much earlier."] },
     { waktu: "2026-11-27T04:09:00Z", kode: [],
       id: ["Dibuka untuk umum", "Masa uji coba selesai dan semua orang bisa bermain."],
       en: ["Open to everyone", "Testing ended and the game went public."] },
@@ -224,6 +242,22 @@ export default {
     {
       id: ["Divine Axe Rhitta punya stok", "Jumlahnya terbatas untuk semua pemain. Developer menulis akan menambah 10 setiap Sabtu kalau stoknya habis, bersama 5 tusk pet."],
       en: ["The Divine Axe Rhitta has limited stock", "Only so many exist across all players. The developer said 10 more are added every Saturday if none are left, along with 5 tusk pets."],
+    },
+    {
+      id: ["Jangan grinding di satu tempat terus", "Hadiahnya pelan-pelan turun kalau kamu terlalu lama di tempat yang sama. Berpindah tempat membuatnya penuh lagi."],
+      en: ["Don't farm in one spot for too long", "Rewards slowly drop if you stay in the same place. Moving around keeps them full."],
+    },
+    {
+      id: ["Main pakai controller", "Tahan LT untuk 8 skill tambahan, D-pad Up untuk naik mount, D-pad Down untuk chat, dan tahan View untuk memunculkan kursor."],
+      en: ["Playing with a controller", "Hold LT for 8 more skills, press D-pad Up to mount, D-pad Down for chat, and hold View for a cursor."],
+    },
+    {
+      id: ["Weekly quest makin bagus di level tinggi", "Di level 100, tiap weekly quest memberi 2 peti S, dan menyelesaikan ketiganya memberi sebuah crystal. Resetnya hari Senin."],
+      en: ["Weekly quests get better at high levels", "At level 100 each weekly gives 2 S chests, and finishing all three gives a crystal. They reset on Monday."],
+    },
+    {
+      id: ["Lihat sisa spin sebelum memakai kode", "Race dan Lineage spins menampilkan berapa spin lagi sampai Legendary terjamin, jadi kamu tahu seberapa dekat spin dari kode membawamu ke sana."],
+      en: ["Check the spin counter before using a code", "Race and Lineage spins show how many are left until a guaranteed Legendary, so you can see how close the spins from a code will get you."],
     },
     {
       id: ["Kalau melihat orang curang", "Ketik /calladmin di dalam game untuk memanggil admin."],
