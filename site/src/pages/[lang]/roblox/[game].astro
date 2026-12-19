@@ -20,6 +20,8 @@ import ShareButton from "../../../components/ShareButton.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
+import TabGame from "../../../components/TabGame.astro";
+import { punyaHalaman, riwayatGame } from "../../../lib/halaman-game.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
 import { namaSumber } from "../../../lib/nama-sumber.mjs";
@@ -54,6 +56,8 @@ const lain = g.hilangSejak ? g.active : g.lain;
 const semuaKode = [...resmi, ...lain].filter((c) => c.code);
 const catatan = g.hilangSejak ? null : catatanGame(g.id);
 const updateResmi = g.hilangSejak ? [] : await loadUpdateGame(g.id, catatan);
+// Halaman /update/ dan /panduan/ game ini (lib/halaman-game.mjs), null = tak punya.
+const riwayat = catatan && punyaHalaman(g.id) ? await riwayatGame(g.id) : null;
 // Statistik memakai kode yang sama dengan daftar di atas. Kode yang cuma ada di Discord/deskripsi
 // resmi tak punya tanggal sumber, jadi tanggal pengumumannya yang dipakai — tanpa ini kotak
 // statistik menulis "rilis terakhir 10 hari lalu" di hari developer merilis 5 kode (18 Des 2026).
@@ -271,6 +275,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         )}
       </div>
     </section>
+    {riwayat && <TabGame lang={lang} dasar={`roblox/${slug}`} aktif="kode" kode={semuaKode.length} update={riwayat.length} />}
     {!g.hilangSejak && <BuktiCek lang={lang} cekMs={g.checkedAt} resmi={resmi.length} aktif={semuaKode.length} sumber={[...semuaKode.flatMap((c) => c.sources ?? []), ...g.crossCheck]} />}
 
     {/* Halaman TIDAK dihapus walau gamenya hilang: URL-nya sudah terindeks, dan
@@ -343,9 +348,9 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
 
         <AdSlot kind="inline" lang={lang} />
 
-        <UpdateResmi lang={lang} daftar={updateResmi} />
+        {!riwayat && <UpdateResmi lang={lang} daftar={updateResmi} />}
 
-        {catatan && <CatatanGame lang={lang} nama={g.name} catatan={catatan} kode={semuaKode} />}
+        {catatan && <CatatanGame lang={lang} nama={g.name} catatan={catatan} kode={semuaKode} riwayat={riwayat} dasar={`roblox/${slug}`} />}
 
         <!-- ARSIP -->
         {archRows.length > 0 && (

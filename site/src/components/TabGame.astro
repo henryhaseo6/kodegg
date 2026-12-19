@@ -1,0 +1,35 @@
+---
+// Tab Kode · Update · Panduan untuk game yang punya halaman tambahan (lib/halaman-game.mjs).
+import { SUB_KEYS, subPaths } from "../lib/halaman-game.mjs";
+interface Props { lang: "id" | "en"; dasar: string; aktif: "kode" | "update" | "panduan"; kode: number; update: number }
+const { lang, dasar, aktif, kode, update } = Astro.props;
+const LABEL = { kode: lang === "id" ? "Kode" : "Codes", update: lang === "id" ? "Update" : "Updates", panduan: lang === "id" ? "Panduan" : "Guide" };
+const tab = [
+  { key: "kode", href: `/${lang}/${dasar}/`, n: kode },
+  ...SUB_KEYS.map((key) => ({ key, href: subPaths(dasar, key)[lang], n: key === "update" ? update : null })),
+];
+---
+
+<nav class="tg" aria-label={lang === "id" ? "Bagian halaman game" : "Game sections"}>
+  <div>
+    {tab.map((x) => (
+      <a href={x.href} aria-current={x.key === aktif ? "page" : undefined}>{LABEL[x.key]}{x.n != null && <span>{x.n}</span>}</a>
+    ))}
+  </div>
+</nav>
+
+<style>
+  .tg { border-bottom: 1px solid var(--line); background: var(--bg2); }
+  .tg > div { display: flex; max-width: 1440px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; overflow-x: auto; }
+  .tg a { display: flex; align-items: baseline; gap: 8px; padding: 13px 18px 11px; border-bottom: 2px solid transparent; font-family: "Space Grotesk", sans-serif; font-size: 15px; font-weight: 700; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .tg a:first-child { margin-left: -18px; }
+  .tg a:hover { color: #fff; }
+  .tg a[aria-current] { color: #fff; border-color: var(--acc); }
+  .tg span { font-family: var(--mono); font-size: 11.5px; font-weight: 400; color: var(--faint); }
+  .tg a[aria-current] span { color: var(--acc); }
+  @media (max-width: 760px) {
+    .tg > div { padding: 0; }
+    .tg a { flex: 1; justify-content: center; padding: 13px 8px 11px; }
+    .tg a:first-child { margin-left: 0; }
+  }
+</style>

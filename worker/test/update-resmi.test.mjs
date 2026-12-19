@@ -168,3 +168,12 @@ test("ringkas: 'lain' dicatat tanpa tampil, gagal pagar dicoba sekali lagi lalu 
   assert.equal(rusak.galat.message, "529");
   assert.deepEqual(rusak.dibaca, {});
 });
+
+test("game yang punya halaman Update: riwayat disimpan permanen, jadwal lama tetap dibuang", () => {
+  const u = (id, hari, jenis = "update") => ({ id, waktu: new Date(NOW - hari * 864e5).toISOString(), jenis, judul: { id: "a", en: "a" }, isi: { id: "b", en: "b" } });
+  const daftar = [...Array(12)].map((_, i) => u(`${i}`, i * 30)).concat(u("jadwal", 60, "jadwal"));
+  const r = gabungUpdate({ acx: daftar, lain: daftar }, [], { permanen: new Set(["acx"]), now: NOW });
+  assert.equal(r.acx.length, 12);
+  assert.ok(!r.acx.some((x) => x.id === "jadwal"));
+  assert.deepEqual(r.lain.map((x) => x.id), ["0", "1"]);
+});

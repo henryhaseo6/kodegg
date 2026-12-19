@@ -1,0 +1,20 @@
+---
+// /{lang}/roblox/{slug}/{update|panduan} untuk game yang catatannya punya `halaman` (lib/halaman-game.mjs).
+import { existsSync } from "node:fs";
+import HalamanGame from "../../../../components/HalamanGame.astro";
+import { LANGS } from "../../../../lib/i18n.mjs";
+import { punyaHalaman, SUB, SUB_KEYS } from "../../../../lib/halaman-game.mjs";
+import { loadRobloxCatalog, loadRobloxGame } from "../../../../lib/roblox.mjs";
+import { robloxHome } from "../../../../lib/routes.mjs";
+
+export async function getStaticPaths() {
+  const games = (await loadRobloxCatalog()).filter((g) => punyaHalaman(g.id));
+  return LANGS.flatMap((lang) => games.flatMap((g) => SUB_KEYS.map((key) => ({ params: { lang, game: g.slug, sub: SUB[key][lang] }, props: { key } }))));
+}
+const { lang, game: slug } = Astro.params;
+const g = await loadRobloxGame(slug);
+const kode = [...(g.resmi ?? []), ...(g.lain ?? [])].filter((c) => c.code);
+const og = existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png";
+---
+
+<HalamanGame lang={lang} sub={Astro.props.key} kode={kode} game={{ id: g.id, nama: g.name, ikon: g.icon, dasar: `roblox/${slug}`, tag: "ROBLOX", roblox: true, og, jejak: [{ label: "Roblox", href: robloxHome(lang) }] }} />

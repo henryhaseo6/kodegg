@@ -17,6 +17,7 @@ import { GAMES } from "./src/games.mjs";
 import { catatPesan, kodeKita } from "./baca-discord.mjs";
 import { pesanManual } from "./src/pengumuman-manual.mjs";
 import { cekCatatan } from "./cek-catatan.mjs";
+import { gameBerhalaman } from "../site/src/lib/halaman-game.mjs";
 import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
@@ -120,7 +121,7 @@ async function main() {
     r = await ringkas(new Anthropic({ maxRetries: 2, timeout: 90_000 }), calon.slice(0, MAKS), { tercatat: lama.update, nama, kode });
     if (r.galat) console.log(`::warning title=Update resmi::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
   }
-  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus }), kodeNyasar: nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
+  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen: new Set(gameBerhalaman()) }), kodeNyasar: nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const tayang = r.update.filter((u) => u.judul);
   console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${((r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6).toFixed(4)}`);
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}] ${u.judul.id}`);

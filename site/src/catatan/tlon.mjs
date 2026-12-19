@@ -4,6 +4,18 @@
 // dan angka verbatim. Tak ada yang diuji di dalam game. Ketersediaan di App Store Indonesia dicek 18 Des
 // 2026 lewat iTunes Lookup: yang ada com.gameark.lonsea, sedangkan com.arkgames.tlonglobal tidak ada.
 export default {
+  // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
+  halaman: {
+    topik: { id: "Class, Fitur per Level & Flower Fairy", en: "Classes, Level Unlocks & Flower Fairies" },
+    update: {
+      id: "Versi-versi penting The Legend of Neverland sejak rilis Global, diringkas dari catatan update resminya. Setelah versi besar, developer biasanya menambah perbaikan kecil tiap Selasa.",
+      en: "The key versions of The Legend of Neverland since the Global release, summarised from the official update notes. After a major version, the developer usually ships small fixes every Tuesday.",
+    },
+    panduan: {
+      id: "Fitur apa yang terbuka di level berapa, beda tiap class, dan Flower Fairy mana yang ada di Link Pool.",
+      en: "Which features open at which level, how the classes differ, and which Flower Fairies are in the Link Pools.",
+    },
+  },
   diperbarui: "2026-12-18T20:00:00Z",
   ringkas: {
     id: "The Legend of Neverland adalah MMORPG bergaya anime dari ArkGames, dengan Flower Fairy sebagai teman bertarung. Kodenya dibagikan developer di Discord resmi versi Global, paling sering saat hari raya, dan isinya biasanya dye, Sapphires, atau kartu link. Sejak September 2022 tercatat 106 kode resmi di halaman ini.",
@@ -35,6 +47,7 @@ export default {
   },
   angka: [
     {
+      soal: "kode",
       judul: { id: "Kapan kode baru biasanya keluar", en: "When new codes usually come out" },
       ket: { id: "Dari 106 pengumuman kode sejak September 2022. Ini pola tahun-tahun sebelumnya, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa, kecuali yang ada di daftar aktif di atas.", en: "Based on 106 code announcements since September 2022. This is the pattern of past years, not a promise from the developer. The codes named here have expired, unless they are in the active list above." },
       baris: [
@@ -104,61 +117,73 @@ export default {
     en: ["Summarised from the update notes on the", "official The Legend of Neverland Discord"],
   },
   update: [
-    { waktu: "2026-12-01T08:00:00Z", kode: [],
+    { waktu: "2026-12-01T08:00:00Z", kode: [], besar: true, rincian: {
+        id: ["Remodel Stats Only di Inscription & Order mengacak ulang angka atribut memakai protection materials dan Cabala Tree Essence", "Will yang tersimpan di Will Preset tidak lagi muncul saat memilih bahan Attribute Reroll", "Cross-server Honor Ranking aktif di Elemental Realm selama Flower Fairy Season, dan quest season memakai ranking ini", "Flower Fairy Fragments di Bag bisa dikunci", "Batas level Thunder Soul Awakening naik ke Lv. 400", "Dragon Scale Research, Dragon Resonance, dan Dragon Scale Enchantment naik sampai Tier 16", "Dragon Territory bertambah sampai Floor 36, dan Dragon Soul Awakening sampai +16"],
+        en: ["Remodel Stats Only in Inscription & Order rerolls attribute values using protection materials and Cabala Tree Essence", "Wills saved in a Will Preset no longer show up when you pick materials for Attribute Reroll", "Cross-server Honor Ranking opens in the Elemental Realm during a Flower Fairy Season, and season quests are based on it", "Flower Fairy Fragments in the Bag can be locked", "The Thunder Soul Awakening level cap rose to Lv. 400", "Dragon Scale Research, Dragon Resonance and Dragon Scale Enchantment now go up to Tier 16", "Dragon Territory goes up to Floor 36, and Dragon Soul Awakening up to +16"] },
       id: ["v1.60", "Inscription & Order mendapat Remodel Stats Only, yang mengacak ulang angka atributnya saja. Flower Fairy Fragments bisa dikunci supaya tidak terpakai, dan Dragon Territory bertambah sampai Floor 36."],
       en: ["v1.60", "Inscription & Order gained Remodel Stats Only, which rerolls just the values of the attributes. Flower Fairy Fragments can be locked so you do not use them by accident, and Dragon Territory now goes up to Floor 36."] },
-    { waktu: "2026-10-27T08:00:00Z", kode: [],
+    { waktu: "2026-10-27T08:00:00Z", kode: [], besar: true, rincian: {
+        id: ["Wilds Sweep: mode terbatas waktu berisi 7 lantai, satu lantai terbuka tiap hari", "Hadiah boss tiap lantai dihitung dari total damage dalam batas waktunya", "Device Equipment yang dikumpulkan terbawa ke lantai berikutnya dan bisa digabung ke tier lebih tinggi", "Treasure Reconstruction: beberapa Treasure dengan kualitas sama menjadi satu Treasure pilihan", "Crystal Battlefield dibatasi 4 kali masuk per hari", "Gloomy Realm berkurang dari 10 lantai menjadi 3", "Guild Clown bisa dipanggil sampai 4 kali tambahan per minggu dengan Crusade Coins", "Hadiah Fashion Contest tidak lagi dibagikan menurut peringkat"],
+        en: ["Wilds Sweep: a time-limited mode with 7 floors, one opening each day", "Each floor's boss reward depends on the total damage you deal within the time limit", "The Device Equipment you collect carries over to the next floor and can be combined into higher tiers", "Treasure Reconstruction: several Treasures of the same quality become one Treasure of your choice", "Crystal Battlefield is limited to 4 entries a day", "Gloomy Realm went from 10 floors down to 3", "The Guild Clown can be summoned up to 4 more times a week with Crusade Coins", "Fashion Contest rewards are no longer based on ranking"] },
       id: ["v1.59", "Beberapa Treasure bisa ditukar menjadi satu Treasure pilihan dengan kualitas yang sama. Crystal Battlefield dibatasi 4 kali masuk per hari, dan Gloomy Realm dipangkas dari 10 lantai menjadi 3."],
       en: ["v1.59", "Several Treasures can be turned into one Treasure of your choice with the same quality. Crystal Battlefield is limited to 4 entries a day, and Gloomy Realm went from 10 floors down to 3."] },
-    { waktu: "2026-09-15T08:00:00Z", kode: [],
+    { waktu: "2026-09-15T08:00:00Z", kode: [], besar: true, rincian: {
+        id: ["Flower Fairy Season T berjalan dengan siklus tiga bulan, dan season pertamanya dimulai Oktober", "Mengumpulkan Flower Fairy memberi bahan gratis harian dan menaikkan Elemental Energy Bonus", "Anomaly Crisis: pakai Elemental Energy untuk mendapat T-tier Radiance Equipment dan Anima", "Flower Fairy Will ungu dan biru bisa diubah menjadi Enhancement Materials", "Auto Dismantle untuk Fate Card ungu ke bawah", "Disaster Crusade bisa dimulai dengan minimal 2 pemain", "Pemilik Crusade Ticket - Giant Boss bisa mengambil hadiahnya beberapa kali"],
+        en: ["Flower Fairy Season T runs on a three-month cycle, with the first season starting in October", "Collecting Flower Fairies gives free daily materials and raises your Elemental Energy Bonus", "Anomaly Crisis: spend Elemental Energy to earn T-tier Radiance Equipment and Anima", "Purple and blue Flower Fairy Will can be turned into Enhancement Materials", "Auto Dismantle for Fate Cards of purple quality and below", "Disaster Crusade can be started with at least 2 players", "With a Crusade Ticket - Giant Boss you can claim the rewards several times"] },
       id: ["v1.58", "Flower Fairy Season T berjalan dengan siklus tiga bulan, bersama mode Anomaly Crisis yang memberi Radiance Equipment dan Anima. Fate Card ungu ke bawah bisa dibongkar otomatis, dan Disaster Crusade bisa dimulai berdua."],
       en: ["v1.58", "Flower Fairy Season T runs on a three-month cycle, together with the Anomaly Crisis mode that gives Radiance Equipment and Animas. Fate Cards of purple quality and below can be dismantled automatically, and two players are enough to start Disaster Crusade."] },
-    { waktu: "2026-07-21T08:00:00Z", kode: [],
+    { waktu: "2026-07-21T08:00:00Z", kode: [], besar: true, rincian: {
+        id: ["Altar of Glory diadakan dua minggu sekali, dan pesertanya guild teratas dari tiap divisi Guild League lintas server", "Semua pemain Lv.140 ke atas di server yang diwakili mendapat Glory Rewards menurut peringkat akhirnya", "One-Tap Build Switching menyimpan Flower Fairy Formation, Flower Fairy Will, I&O, Skills, Crystals, dan Treasures", "Batas level Treasure naik ke Lv. 360", "Pindah otomatis ke Auto Battle kalau diam lebih dari 2 menit di Crystal Battlefield", "Flower Fairy Expedition hanya menerima satu Flower Fairy dengan nama yang sama", "Fitur terjemahan di Mail, dan Skip Animation untuk I&O Enhancement serta Fantasy Beast Breeding"],
+        en: ["Altar of Glory is held every two weeks between the top guild of each cross-server Guild League division", "Every player at Lv.140 or above on a represented server gets Glory Rewards based on the final ranking", "One-Tap Build Switching stores Flower Fairy Formation, Flower Fairy Will, I&O, Skills, Crystals and Treasures", "The Treasure level cap rose to Lv. 360", "You switch to Auto Battle after being inactive for more than 2 minutes in Crystal Battlefield", "Flower Fairy Expedition accepts only one Flower Fairy of the same name", "A translation feature in Mail, and Skip Animation for I&O Enhancement and Fantasy Beast Breeding"] },
       id: ["v1.57", "Altar of Glory mempertemukan guild terkuat dari tiap grup server. Susunan build bisa disimpan dan diganti dengan sekali ketuk, dan batas level Treasure naik ke 360."],
       en: ["v1.57", "Altar of Glory pits the top guilds of each server group against each other. Builds can be saved and switched with one tap, and the Treasure level cap rose to 360."] },
-    { waktu: "2026-06-16T08:00:00Z", kode: [],
+    { waktu: "2026-06-16T08:00:00Z", kode: [], besar: true, rincian: {
+        id: ["Blossom Manor terbuka di Lv.154: bangun kamar dan undang Flower Fairy untuk mendapat bonus atribut", "Kamar bisa dibongkar kapan saja dan semua bahannya kembali penuh", "Equipment dan God Bless Equipment Lv.260 dan Lv.270, beserta dungeon Ancient Ruins-nya", "Boss baru: Lv.260 Crimson Sakura Ronin dan Lv.270 Skeletal Dragon", "Batas Spirit Infusion naik ke 20", "Quick Battle di Elemental Illusion untuk pemain yang Combat Power-nya cukup", "Flower Fairy di mode PvP kebal selama 0.5 detik"],
+        en: ["Blossom Manor opens at Lv.154: build rooms and invite Flower Fairies for attribute bonuses", "Rooms can be demolished at any time and every material is returned", "Lv.260 and Lv.270 Equipment and God Bless Equipment, with their Ancient Ruins dungeons", "New bosses: Lv.260 Crimson Sakura Ronin and Lv.270 Skeletal Dragon", "The Spirit Infusion cap rose to 20", "Quick Battle in Elemental Illusion for players with enough Combat Power", "Flower Fairy invincibility in PvP modes is now 0.5 seconds"] },
       id: ["v1.56", "Level maksimal naik ke 280 dan Blossom Manor dibuka. Ada 3 Red Treasure baru: Furcas' Silver Quill, Bifrons' Bone Quill, dan Foras' Quill."],
       en: ["v1.56", "The level cap rose to 280 and Blossom Manor opened. 3 new Red Treasures arrived: Furcas' Silver Quill, Bifrons' Bone Quill and Foras' Quill."] },
-    { waktu: "2026-04-28T08:00:00Z", kode: [],
+    { waktu: "2026-04-28T08:00:00Z", kode: [], besar: true,
       id: ["v1.55", "Quest City of the Sun dibuka. Fantasy Beast Magic Book bisa ditukar menjadi buku pilihan dengan kualitas yang sama, dan Inscription & Order oranye mendapat Blessing saat gagal di atas Lv.9."],
       en: ["v1.55", "The City of the Sun quest opened. Fantasy Beast Magic Books can be rebuilt into a book of your choice with the same quality, and orange Inscription & Order pieces gain Blessing when they fail above Lv.9."] },
-    { waktu: "2026-03-24T08:00:00Z", kode: [],
+    { waktu: "2026-03-24T08:00:00Z", kode: [], besar: true,
       id: ["v1.54", "Fantastic Fashion diperkenalkan, dan Dragon Realm Clash mendapat mode Six Nations Clash. Path of the Fire Sword bertambah sampai Floor 2200."],
       en: ["v1.54", "Fantastic Fashion was introduced, and Dragon Realm Clash gained the Six Nations Clash mode. Path of the Fire Sword now goes up to Floor 2200."] },
-    { waktu: "2026-01-27T08:00:00Z", kode: [],
+    { waktu: "2026-01-27T08:00:00Z", kode: [], besar: true,
       id: ["v1.53", "Realm Trial, mode PvE yang membuat semua karakter mulai dengan atribut dasar yang sama. Class-nya bebas dipilih."],
       en: ["v1.53", "Realm Trial, a PvE mode where every character starts with the same base attributes. You can pick any class."] },
-    { waktu: "2025-12-16T08:00:00Z", kode: [],
+    { waktu: "2025-12-16T08:00:00Z", kode: [], besar: true,
       id: ["v1.52", "Lewat Dual Radiance Bloom, Chestnut Rose, Camellia, Candock, dan Primrose bisa menjadi Flower Fairy dua elemen. Crystal Vein terbuka saat total level Crystal mencapai 250."],
       en: ["v1.52", "Through Dual Radiance Bloom, Chestnut Rose, Camellia, Candock and Primrose can become dual-element Flower Fairies. Crystal Vein unlocks once your Crystals reach a total of Lv.250."] },
-    { waktu: "2025-11-20T08:00:00Z", kode: [],
+    { waktu: "2025-11-20T08:00:00Z", kode: [], besar: true,
       id: ["v1.51", "Radiance Equipment dan Anima ditambahkan, bersama season lintas server Holy Realm Glory. Holy Realm Glory dihapus lagi pada Maret 2026."],
       en: ["v1.51", "Radiance Equipment and Animas were added along with the cross-server season Holy Realm Glory. Holy Realm Glory was removed again in March 2026."] },
-    { waktu: "2025-09-25T08:00:00Z", kode: [],
+    { waktu: "2025-09-25T08:00:00Z", kode: [], besar: true,
       id: ["v1.50", "Dragon Realm Clash, perebutan wilayah antar aliansi guild, dan Crystal Battlefield - Ranked Match."],
       en: ["v1.50", "Dragon Realm Clash, a fight for territory between guild alliances, and Crystal Battlefield - Ranked Match."] },
-    { waktu: "2025-08-28T08:00:00Z", kode: [],
+    { waktu: "2025-08-28T08:00:00Z", kode: [], besar: true,
       id: ["v1.49", "Mount mulai bisa terbang, bersamaan dengan dibukanya Giant Dragon Isles."],
       en: ["v1.49", "Mounts can fly, and the Giant Dragon Isles opened."] },
-    { waktu: "2024-12-10T08:00:00Z", kode: [],
+    { waktu: "2024-12-10T08:00:00Z", kode: [], besar: true,
       id: ["v1.42", "Fantasy Beast diperkenalkan. Sampai 6 Fantasy Beast bisa dibawa sekaligus."],
       en: ["v1.42", "Fantasy Beasts were introduced. You can deploy up to 6 of them at once."] },
-    { waktu: "2024-09-03T10:00:00Z", kode: [],
+    { waktu: "2024-09-03T10:00:00Z", kode: [], besar: true,
       id: ["v1.39", "Ninja menjadi class keenam, dan Flower Fairy Season dimulai."],
       en: ["v1.39", "Ninja became the sixth class, and Flower Fairy Season began."] },
     { waktu: "2023-11-21T03:56:00Z", kode: [],
       id: ["Versi PC", "Versi PC resmi dirilis, seminggu setelah v1.30 membawa class Lancer."],
       en: ["PC version", "The official PC version was released, a week after v1.30 added the Lancer class."] },
-    { waktu: "2022-09-08T10:00:00Z", kode: [],
+    { waktu: "2022-09-08T10:00:00Z", kode: [], besar: true,
       id: ["Rilis Global", "Game dibuka untuk semua negara di Android dan iOS."],
       en: ["Global release", "The game opened to all countries on Android and iOS."] },
   ],
   lain: [
     {
+      soal: "kode",
       id: ["Berapa lama kodenya berlaku", "Dari 90 kode yang masa berlakunya ditulis developer, 78 berakhir di akhir bulan, dan separuhnya bertahan lebih dari 30 hari. Kode kolaborasi lebih singkat: OVERLORD, OreRebe, dan bclover habis dalam 6 sampai 7 hari."],
       en: ["How long codes last", "Of the 90 codes with an official end date, 78 ended at the end of a month, and half lasted more than 30 days. Collaboration codes are shorter: OVERLORD, OreRebe and bclover ran out within 6 to 7 days."],
     },
     {
+      soal: "kode",
       id: ["RiderVel pernah diisi ulang berkali-kali", "RiderVel memberi mount Velociraptor dan tidak punya masa berlaku, tapi jumlahnya terbatas. Developer mengumumkannya 20 kali antara September 2022 dan Maret 2025, dengan 500 sampai 5.000 mount setiap kali. Sekarang tercatat habis, tapi layak dicoba lagi kalau ada pengumuman baru."],
       en: ["RiderVel was refilled many times", "RiderVel gives the Velociraptor mount. It has no end date, but the number is limited. The developer announced it 20 times between September 2022 and March 2025, with 500 to 5,000 mounts each time. It is listed as used up now, but worth another try if a new announcement appears."],
     },
@@ -167,6 +192,7 @@ export default {
       en: ["Old characters can be deleted", "When servers merge, characters below Lv.100 that have not logged in for a month and never made a purchase are deleted. If you cannot find your character after a merge, tap Tap to change on the title screen, then My Characters."],
     },
     {
+      soal: "update",
       id: ["Jadwal maintenance", "Maintenance rutin berlangsung setiap Selasa jam 05:00 sampai 05:15 waktu server. Kalau ada versi baru, semua server tutup dari jam 12 siang sampai 3 sore WIB."],
       en: ["Maintenance schedule", "Regular maintenance takes place every Tuesday from 05:00 to 05:15 server time. When a new version comes out, all servers close from 05:00 to 08:00 UTC."],
     },

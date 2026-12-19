@@ -17,6 +17,8 @@ import { loadFeed } from "./feed.mjs";
 import { loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "./roblox.mjs";
 import { genreHubPath } from "./robloxGenres.mjs";
 import { PAGE_KEYS, langPaths } from "./routes.mjs";
+import { SUB_KEYS, punyaHalaman, riwayatGame, subPaths } from "./halaman-game.mjs";
+import { catatanGame } from "./catatan.mjs";
 
 export const SITE = "https://kodegg.com";
 // URL kanonik = ber-trailing-slash (CF Pages menyajikan versi ber-slash sbg 200).
@@ -30,9 +32,10 @@ export const JENIS = [
   { key: "roblox-en", grup: "roblox", lang: "en" },
   { key: "roblox-id", grup: "roblox", lang: "id" },
   { key: "genre", grup: "genre" },
+  { key: "panduan", grup: "panduan" },
 ];
 
-/** { halaman, game, roblox, genre }: tiap entri = { paths:{id,en}, lastmod }. */
+/** { halaman, game, roblox, genre, panduan }: tiap entri = { paths:{id,en}, lastmod }. */
 export async function isiSitemap() {
   const [catalog, codes, feed, robloxGames, robloxHome] = await Promise.all([
     loadCatalog(),
@@ -94,7 +97,15 @@ export async function isiSitemap() {
     genre.push({ paths: { id: genreHubPath("id", h.slug, 1), en: genreHubPath("en", h.slug, 1) }, lastmod });
   }
 
-  return { halaman, game, roblox, genre };
+  // Halaman Update & Panduan per game (lib/halaman-game.mjs).
+  const panduan = [];
+  const berhalaman = [...gameEntries.map((g) => [g.id, `game/${g.slug}`]), ...robloxGames.filter((g) => g.indexable).map((g) => [g.id, `roblox/${g.slug}`])].filter(([id]) => punyaHalaman(id));
+  for (const [id, dasar] of berhalaman) {
+    const tulis = Date.parse(catatanGame(id).diperbarui), update = Date.parse((await riwayatGame(id))[0]?.waktu ?? "") || 0;
+    for (const key of SUB_KEYS) panduan.push({ paths: subPaths(dasar, key), lastmod: hariDari(key === "update" ? Math.max(tulis, update) : tulis, build) });
+  }
+
+  return { halaman, game, roblox, genre, panduan };
 }
 
 /** <url> untuk satu entri; `langs` = bahasa yang dijadikan <loc>. */
