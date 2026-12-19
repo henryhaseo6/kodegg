@@ -929,7 +929,10 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   // Belum ada satu kode pun, tapi ada yang TATA LETAKNYA seperti kode + hadiah → ditahan
   // dan diemailkan (permintaan pemilik situs: ragu = jangan tampil, beri tahu).
   const mirip = hasil.length || mungkin.length ? [] : miripKodeBerhadiah(s, [...mati, ...toko]);
-  const polos = konteks ? kataBerlabelKode(s, [...hasil.map((h) => h.code), ...mati, ...toko, ...mungkin, ...jumlahBerlabel, ...kepanjangan]) : [];
+  const terbaca = [...hasil.map((h) => h.code), ...mati, ...toko, ...mungkin, ...jumlahBerlabel, ...kepanjangan];
+  const berlabel = konteks ? kataBerlabelKode(s, terbaca) : [];
+  // Dari teks ASLI: siapkanTeks menyamarkan "server code" dan sejenisnya.
+  const polos = [...berlabel, ...kodeDiKalimat(teks, [...terbaca, ...berlabel])];
   return { kode: hasil, semuaLamaMati, konteks, ...(bahasa !== "en" ? { bahasa } : {}), ...(mati.length ? { mati } : {}), ...(toko.length ? { bukan: toko } : {}), ...(mungkin.length ? { mungkin } : {}), ...(mirip.length ? { mirip } : {}), ...(polos.length ? { polos } : {}), ...(jumlahBerlabel.length ? { jumlahBerlabel } : {}), ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
 }
 
@@ -1102,6 +1105,28 @@ function kataBerlabelKode(s, sudah) {
       catat(m[1]);
     }
   });
+  return [...out.values()].slice(0, 12);
+}
+
+// "Use code "Discord" for an exclusive player card", "use server code "Repotted"", "The code in the
+// shop is Repotted" (Repotted, 2026): kodenya jelas ditulis, tapi katanya ada di daftar BUKAN_KODE,
+// "server code" disamarkan, atau bentuk kalimatnya belum dikenal, jadi lewat tanpa jejak.
+const BUKAN_KODE_GAME = /\b(?:creator|star|referr?al|invite|invitation|friend|error|status|(?:private|vip|reserved|game)\s+server|lobby|room|party|join|verification|login|discount|affiliate|support(?:er)?)\s+codes?\b/i;
+const KUTIP_SESUDAH_KODE = /\b(?:use|enter|redeem|type|claim|try)\s+(?:the\s+|our\s+|this\s+)?(?:\p{L}+\s+){0,2}code\s*[:：]?\s*(?:["“‘`]|(?<=\s)')([\p{L}\p{N}_!.-]{3,30})["”’'`]/giu;
+const KODENYA_ADALAH = /\bcode(?:\s+(?:in|at|on|inside|from|for)\s+(?:the\s+|our\s+)?(?:\p{L}+\s+){0,2}?\p{L}+)?\s+is\s*[:：]?\s*["“'‘`]?([A-Z0-9][\p{L}\p{N}_-]{2,29})["”'’`]?\s*(?:[.!)]|$)/gu;
+const KEADAAN = new Set("live out active expired working available valid invalid ready coming gone back broken fixed still currently only case released correct wrong required limited free yours real fake done over dead".split(" "));
+/** Kode yang tertulis di dalam kalimat tapi tak terbaca aturan lain → hanya dilaporkan. Murni. */
+export function kodeDiKalimat(teks, sudah = []) {
+  const ada = new Set(sudah.map((x) => String(x).toLowerCase())), out = new Map();
+  for (const l of String(teks ?? "").replace(/https?:\/\/\S+|<[^>\n]+>|:[\w+-]+:/g, " ").split("\n")) {
+    const b = tanpaFormat(l).trim();
+    if (!/\bcode\b/i.test(b) || KEPALA_MATI.test(b) || BUKAN_KODE_GAME.test(b)) continue;
+    for (const [, x] of [...b.matchAll(KUTIP_SESUDAH_KODE), ...b.matchAll(KODENYA_ADALAH)]) {
+      const k = x.replace(/[.!-]+$/, ""), kecil = k.toLowerCase();
+      if (k.length < 3 || ada.has(kecil) || ada.has(x.toLowerCase()) || BUKAN_ISI.has(kecil) || KEADAAN.has(kecil) || out.has(kecil)) continue;
+      out.set(kecil, k);
+    }
+  }
   return [...out.values()].slice(0, 12);
 }
 
