@@ -65,6 +65,10 @@ export const PENGUMUMAN_MANUAL = [
   // Toilet Tower Defense — #update-logs (sudah di-Follow, tapi postingannya belum diteruskan waktu dicek
   // 18:31Z). Copasan, screenshot, dan tautan dari pemilik situs 19 Des 2026.
   { game: "toilet-tower-defense", platform: "roblox", waktu: "2026-12-19T18:05:19Z", server: "Toilet Tower Defense #〔🔔〕update-logs", url: "https://discord.com/channels/1130182472924147854/1130183204666626128/1583908103764574399", teks: "EPISODE 83 UPDATE @everyone\nNew Code\nRedeem code \"TVMenAura\" for a 2x luck boost!" },
+  // Murderers VS Sheriffs — #game-news (copasan pemilik situs 19 Des 2026, tanpa tautan pesan). Ketiganya sudah
+  // kedaluwarsa di situs sumber; gunanya tanggal pengumumannya.
+  ...[["2026-04-01T17:58:00Z", "EGGHUNT", "Code: EGGHUNT for free coins!"], ["2026-05-02T16:13:00Z", "MAYFIFTH", "Code: MAYFIFTH for free coins"], ["2026-06-14T20:18:00Z", "1BVISITS", 'Use the code "1BVISITS" for a free knife. Thanks for playing and supporting our game']]
+    .map(([waktu, code, teks]) => ({ game: "murderers-vs-sheriffs", platform: "roblox", waktu, server: "Murderers vs Sheriffs #📢｜game-news", url: null, mati: true, teks, dariTeks: true, kode: [{ code }] })),
   // Volleyball Legends — #codes (channel biasa, tak bisa di-Follow; yang di-Follow cuma announcements).
   // Copasan & screenshot pemilik situs 19 Des 2026, dilihat masih aktif di browser hari itu.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-19T16:41:00Z", server: "Volleyball Legends #「⚡」codes", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins" },

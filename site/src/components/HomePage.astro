@@ -80,7 +80,7 @@ for (const g of await Promise.all(trendingRoblox.map((x) => loadRobloxGame(x.slu
     if (ms) (seen[g.id] ??= []).push(ms);
   }
 }
-const nMobileMore = Math.max(0, codes.counts.active - 5);
+const nMobileMore = Math.max(0, codes.counts.active - 8);
 ---
 
 <Header lang={lang} active={null} paths={langPaths("home")} />
@@ -130,7 +130,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
 
   <div class="hp-grid">
     <div class="hp-col">
-      <!-- BARU MASUK — satu panel, tab MOBILE | ROBLOX. HP: 5 baris per tab. -->
+      <!-- BARU MASUK — satu panel, tab MOBILE | ROBLOX. HP: 8 baris per tab. -->
       <section class="hp-p o1" aria-labelledby="hp-baru">
         <div class="hp-ph">
           <h2 id="hp-baru">{id ? "Baru masuk" : "Just in"}</h2>
@@ -448,7 +448,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 5);
     .hp-stats b { font-size: 16px; }
     .hp-stats span { font-size: 8.5px; letter-spacing: 0.04em; }
     .hp-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 0 14px; }
-    .hp-rows > .kr:nth-child(n + 6) { display: none; }
+    .hp-rows > .kr:nth-child(n + 9) { display: none; }
     .hp-allrow { padding-left: 14px; padding-right: 14px; }
     /* Berakhir segera → strip geser horizontal (satu baris, bukan 6). */
     .o2 .hp-list { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 0 14px 12px; }
