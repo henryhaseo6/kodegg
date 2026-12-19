@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:18:13.323Z",
+ "updatedAt": "2026-12-19T22:09:58.049Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -96,6 +96,22 @@
     "isi": {
      "id": "Event kalender ini memberi 2X Bucks dan XP di tiga waktu: 12:00am Pacific, 8:00am Pacific, dan 4:00pm Pacific. Semua pemain mendapat 2D Kitty sementara; 20 Needs pada 2D Kitty memberi 2D Box.",
      "en": "This calendar event gives 2X Bucks and XP at three times: 12:00am Pacific, 8:00am Pacific, and 4:00pm Pacific. All players get a temporary 2D Kitty; completing 20 Needs on it earns a 2D Box."
+    }
+   }
+  ],
+  "animatronic-nights": [
+   {
+    "id": "1583891818008216799",
+    "waktu": "2026-12-19T17:00:36.700Z",
+    "url": "https://www.roblox.com/events/3731041573876662932",
+    "jenis": "event",
+    "judul": {
+     "id": "Holiday Event Part 4: animatronik Phantom dengan kemampuan merasuki",
+     "en": "Holiday Event Part 4: Phantom animatronics with possessive abilities"
+    },
+    "isi": {
+     "id": "Update event ini memperkenalkan animatronik Phantom beserta kemampuan merasuki barunya. Pemain bisa mengikuti event untuk mendapat notifikasi saat update baru rilis.",
+     "en": "This event update introduces Phantom animatronics and their new possessive abilities. Players can follow the event to get a notification when the new update drops."
     }
    }
   ],
@@ -620,6 +636,22 @@
     }
    }
   ],
+  "cook-and-sell": [
+   {
+    "id": "1583964644967005418",
+    "waktu": "2026-12-19T21:50:00.000Z",
+    "url": "https://www.roblox.com/events/8242030445267649155",
+    "jenis": "update",
+    "judul": {
+     "id": "Rilis Beta dengan Map Baru dan build mode",
+     "en": "Beta Release Adds New Map and build mode"
+    },
+    "isi": {
+     "id": "Versi beta Cook & Sell dirilis dengan map baru dan build mode. Pengumuman ini juga menyebut banyak tambahan lain tanpa rincian.",
+     "en": "The Cook & Sell beta release adds a new map and build mode. The announcement also mentions many other additions without details."
+    }
+   }
+  ],
   "cookie-playground": [
    {
     "id": "1583891677876248314",
@@ -933,6 +965,22 @@
     }
    }
   ],
+  "dummy-counter-your-friends": [
+   {
+    "id": "1583958493294633673",
+    "waktu": "2026-12-19T21:25:33.327Z",
+    "url": "https://www.roblox.com/events/6141660786545394292",
+    "jenis": "update",
+    "judul": {
+     "id": "Rework lengkap DCYF: rework counter, map dan Chainsaw 2 Counter baru",
+     "en": "DCYF complete rework: counter reworks, new map and Chainsaw 2 Counter"
+    },
+    "isi": {
+     "id": "Rework lengkap DCYF akan datang dengan rework untuk banyak counter, termasuk Jotaro, Base, Chainsaw, dan Chop, serta map baru, Chainsaw 2 Counter baru, transformasi Beast Mode baru, dan quest.",
+     "en": "The complete DCYF rework will include reworks for many counters, including Jotaro, Base, Chainsaw, and Chop, plus a new map, a new Chainsaw 2 Counter, a new Beast Mode transformation, and quests."
+    }
+   }
+  ],
   "elemental-magic-arena": [
    {
     "id": "1583483977728209837",
@@ -1123,6 +1171,22 @@
     "isi": {
      "id": "Update Festive Frenzy Part 2 sudah rilis dengan Freeze Mode, Santa's Showdown Survival Mode, Endless Mode, Elf Gnomestoker, dan Peppermintnado.",
      "en": "The Festive Frenzy Part 2 update is out now, adding Freeze Mode, Santa's Showdown Survival Mode, Endless Mode, Elf Gnomestoker, and Peppermintnado."
+    }
+   }
+  ],
+  "get-a-grip": [
+   {
+    "id": "1583536843629175274",
+    "waktu": "2026-12-18T17:30:04.213Z",
+    "url": "https://www.roblox.com/events/8258065785644253777",
+    "jenis": "update",
+    "judul": {
+     "id": "Kereta di platform 1 dan 2 kini bisa berbelok",
+     "en": "Trains on platforms 1 and 2 can now turn"
+    },
+    "isi": {
+     "id": "Update sistem kereta: kereta yang melewati platform 1 dan 2 kini bisa berbelok. Update ini juga mencakup perubahan terrain, perluasan map, dan perbaikan bug.",
+     "en": "Train system upgrade: trains going through platforms 1 and 2 can now turn. The update also includes terrain changes, map expansion, and bug fixes."
     }
    }
   ],
@@ -1821,6 +1885,22 @@
     }
    }
   ],
+  "raise-the-biggest-family": [
+   {
+    "id": "1583861701777598678",
+    "waktu": "2026-12-19T15:00:56.431Z",
+    "url": "https://www.roblox.com/events/3636835300101194328",
+    "jenis": "update",
+    "judul": {
+     "id": "Customize Update hadir dengan pakaian dan furnitur musim dingin baru",
+     "en": "Customize Update is here with new clothes and winter furniture"
+    },
+    "isi": {
+     "id": "Menu Customize baru memungkinkan pemain mencoba atasan, bawahan, dan gaya rambut sebelum membeli. Ada 10 furnitur musim dingin baru, dan pemain mendapat koin 2x dari 24 sampai 26 Desember.",
+     "en": "The new Customize menu lets players try on tops, bottoms, and new hairstyles before buying. There are 10 new winter furniture pieces, and players earn 2x coins from Dec 24 to 26."
+    }
+   }
+  ],
   "realm-of-beasts": [
    {
     "id": "1583272637563019483",
@@ -1979,6 +2059,22 @@
     "isi": {
      "id": "RMS Lusitania sudah hadir dengan bangkai dan artefaknya yang bisa dijelajahi, interior yang lebih detail, mobil baru, dan TV.",
      "en": "The RMS Lusitania has arrived with her wreck and artifacts to discover, more detailed interiors, new cars, and TV."
+    }
+   }
+  ],
+  "sailor-piece": [
+   {
+    "id": "1583689268558048589",
+    "waktu": "2026-12-19T03:35:45.148Z",
+    "url": "https://www.roblox.com/events/6888991583583208076",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Naruto dan Sasuke di Sailor Piece",
+     "en": "Naruto and Sasuke update in Sailor Piece"
+    },
+    "isi": {
+     "id": "Naruto dan Sasuke hadir di Sailor Piece dengan kemampuan baru, serangan dahsyat, serta hadiah dan tantangan baru.",
+     "en": "Naruto and Sasuke arrive in Sailor Piece with new abilities, devastating attacks, and new rewards and challenges."
     }
    }
   ],
@@ -2159,6 +2255,22 @@
     }
    }
   ],
+  "steal-a-wild-horse": [
+   {
+    "id": "1583891707601537169",
+    "waktu": "2026-12-19T17:00:10.377Z",
+    "url": "https://www.roblox.com/events/5472048666109936396",
+    "jenis": "event",
+    "judul": {
+     "id": "Event portal baru: Toy Workshop di hub",
+     "en": "New portal event: Toy Workshop in the hub"
+    },
+    "isi": {
+     "id": "Portal baru terbuka di hub. Kecilkan diri di Toy Workshop untuk mendapat hadiah.",
+     "en": "A new portal opens in the hub. Shrink down in the Toy Workshop to get rewards."
+    }
+   }
+  ],
   "strike-warfare": [
    {
     "id": "1583559655752856643",
@@ -2172,6 +2284,38 @@
     "isi": {
      "id": "Selesaikan tiga tujuan untuk membuka kendaraan tempur Arctic Lynx: 500 kill untuk AK-74M, hancurkan 15 kendaraan darat untuk $25,000, dan menangkan 5 match untuk $25,000 lagi.",
      "en": "Complete three objectives to unlock the Arctic Lynx fighting vehicle: 500 kills for the AK-74M, destroy 15 ground vehicles for $25,000, and win 5 matches for another $25,000."
+    }
+   }
+  ],
+  "super-tag": [
+   {
+    "id": "1583438908149701834",
+    "waktu": "2026-12-18T11:00:54.575Z",
+    "url": "https://www.roblox.com/events/8077791262457070180",
+    "jenis": "update",
+    "judul": {
+     "id": "Clan Wars, serta map Obby Tower dan Space",
+     "en": "Clan Wars, plus Obby Tower and Space maps"
+    },
+    "isi": {
+     "id": "Clan Wars mingguan mempertemukan klan dengan klan berkekuatan setara, dengan War Points dari ronde biasa. Map baru Obby Tower dan Space juga hadir.",
+     "en": "Weekly Clan Wars match clans of similar strength, with War Points earned from normal rounds. New maps Obby Tower and Space are also added."
+    }
+   }
+  ],
+  "superstar-baseball": [
+   {
+    "id": "1581868535461544071",
+    "waktu": "2026-12-14T03:00:48.550Z",
+    "url": "https://www.roblox.com/events/8973220014607958614",
+    "jenis": "update",
+    "judul": {
+     "id": "Ballpark baru, perlengkapan bertema musim dingin, dan perayaan home run",
+     "en": "New Ballpark, winter-themed gear, and home run celebrations"
+    },
+    "isi": {
+     "id": "Ballpark baru ditambahkan ke game, bersama perlengkapan dan item bertema musim dingin serta perayaan home run baru. Mystery Style baru juga akan hadir, dengan rincian yang menyusul.",
+     "en": "Another Ballpark is added to the game, along with exclusive winter-themed gear and items and new home run celebrations. A new Mystery Style is also coming, with more details to follow."
     }
    }
   ],
@@ -2993,6 +3137,26 @@
   "1582912922605769707": "64b42b2e7729",
   "1581517289936275318": "ef7e3e096c94",
   "1583242385817985388": "9fb737f0cac2",
-  "1583616321453999685": "4ff12e4c11a7"
+  "1583616321453999685": "4ff12e4c11a7",
+  "1583959808258775577": "36fe83cdfbee",
+  "1583958493294633673": "51c51019342c",
+  "1583967321897862145": "b9ab1b3f8c62",
+  "1583536843629175274": "4b48884435d3",
+  "1583891707601537169": "bbf875105fe1",
+  "1582698850924901282": "fe703a1cfadf",
+  "1583967335965498880": "6c266c1c4e0e",
+  "1583689268558048589": "9011bd9a7fb6",
+  "1583499202129599754": "57021e880af7",
+  "1582110030567178786": "1f61db34f4e6",
+  "1583438908149701834": "8480211035c9",
+  "1583967321218318229": "5dc9858c8bfc",
+  "1583861701777598678": "8a40af75ea25",
+  "1583635086069629100": "5bb6f6600ead",
+  "1581855751964913658": "e9a55e4fed48",
+  "1583861701647238532": "b5ca4adb05c6",
+  "1581868535461544071": "14531925debc",
+  "1583891818008216799": "35619b26cc02",
+  "1583574785294835594": "e9326e3f3145",
+  "1583964644967005418": "793e6146782e"
  }
 }
