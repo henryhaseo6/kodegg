@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T00:02:57.123Z",
+ "updatedAt": "2026-12-19T01:03:09.539Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -14,7 +14,7 @@
   "1582830229150499087": "1583504576567320719",
   "1583047144301006979": "1583461949327278215",
   "1583056298260439101": "1583460541647691779",
-  "1583072703068373043": "1583598468411432981",
+  "1583072703068373043": "1583648597096931459",
   "1583100724567609525": "1583612973836935190"
  },
  "pesan": [
@@ -2646,6 +2646,30 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "**__Game (Both game modes)__** - Fixed an issue that caused Twisted Rodger's capsule to float above the ground - Fixed an issue that could cause Winter Rescue Rudie to have a delay in loading - Fixed an issue with Winter Rescue Rudie's nose light during blackouts - Fixed an issue"
+  },
+  {
+   "id": "1583638562392514705",
+   "waktu": "2026-12-19T00:14:15.856000+00:00",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade",
+   "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1583628944027164693",
+   "channelAsal": "Evade #change-log",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# 🎄 WINTER EVENT 🎅 # The festive season has come to Evade, enjoy dozens of new skins, emotes, maps! Challenge yourself with new quests for exotic items, experience revamped UI, receive rewards for gifting, and explore so much more! • 60+ exclusive themed cosmetics, emotes, and "
+  },
+  {
+   "id": "1583648597096931459",
+   "waktu": "2026-12-19T00:54:08.316000+00:00",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade",
+   "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1583644509001089105",
+   "channelAsal": "Evade #change-log",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "- Fixed boombox not being playable on console - Fixed projectiles not working in water - Fixed some carry animations not looping in the menu - Fixed missing item spawns on several maps - Reduced price of Impulse Launcher from 49 Robux > 39 Robux (Balancing TBD) - Nerfed run at 55"
   }
  ]
 }
