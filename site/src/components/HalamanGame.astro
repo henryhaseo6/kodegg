@@ -54,7 +54,7 @@ const title = sub === "update"
   ? judulPas(id ? [`Update ${N} Terbaru: ${baru} | KodeGG`, `Update ${N} Terbaru & Riwayat Patch | KodeGG`, `Update ${N} Terbaru | KodeGG`, `Update ${N}`] : [`${N} Updates: ${baru} & Patch History | KodeGG`, `${N} Updates & Patch History | KodeGG`, `${N} Updates | KodeGG`, `${N} Updates`])
   : judulPas(id ? [`Panduan ${N}: ${T} | KodeGG`, `Panduan ${N}: ${T}`, `Panduan ${N} | KodeGG`, `Panduan ${N}`] : [`${N} Guide: ${T} | KodeGG`, `${N} Guide: ${T}`, `${N} Guide | KodeGG`, `${N} Guide`]);
 const desc = sub === "update"
-  ? id ? `Update terakhir ${N} adalah ${baru}, ${tglPanjang(terakhir.waktu)}. Lihat ${riwayat.length} update yang tercatat beserta isinya, jadwal berikutnya, dan kodenya.` : `The latest ${N} update is ${baru}, ${tglPanjang(terakhir.waktu)}. See ${riwayat.length} recorded updates with what changed, what comes next, and the codes.`
+  ? id ? `Update terakhir ${N} adalah ${baru}, ${tglPanjang(terakhir.waktu)}. Lihat isi, kode, dan jadwal dari ${riwayat.length} update yang tercatat.` : `The latest ${N} update is ${baru}, ${tglPanjang(terakhir.waktu)}. See what changed, the codes and the schedule across ${riwayat.length} updates.`
   : id ? `${c.halaman.panduan.id} Diperbarui ${tglPanjang(c.diperbarui)}.` : `${c.halaman.panduan.en} Updated ${tglPanjang(c.diperbarui)}.`;
 const ubah = sub === "update" ? [riwayat[0].waktu, c.diperbarui].sort().at(-1) : c.diperbarui;
 
@@ -62,6 +62,8 @@ const jsonLd = [
   { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ label: "KodeGG", href: `/${lang}/` }, ...game.jejak, { label: N, href: kodePath }, { label: h1, href: paths[lang] }].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.label, item: `${site}${x.href}` })) },
   { "@context": "https://schema.org", "@type": "Article", headline: h1, description: desc, inLanguage: lang, dateModified: ubah, mainEntityOfPage: `${site}${paths[lang]}`, image: `${site}${game.og}`, about: { "@type": "VideoGame", name: N }, author: { "@type": "Organization", name: "KodeGG", url: `${site}/` }, publisher: { "@type": "Organization", name: "KodeGG", url: `${site}/` } },
 ];
+// "Snowfall Siege: bertahan 60 wave…" → labelnya ditebalkan supaya gampang dipindai.
+const pisahLabel = (r) => { const m = /^([^:]{2,40}): (.+)$/s.exec(r); return m ? [m[1], m[2]] : [null, r]; };
 const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EVENT" };
 ---
 
@@ -110,7 +112,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                       <div>
                         <h3>{u[lang][0]}</h3>
                         <p>{u[lang][1]}</p>
-                        {u.rincian && <ul>{u.rincian[lang].map((r) => <li>{r}</li>)}</ul>}
+                        {u.rincian && <ul>{u.rincian[lang].map(pisahLabel).map(([l, r]) => <li>{l && <b>{l}:</b>}{l && " "}{r}</li>)}</ul>}
                         {u.video && <VideoResmi lang={lang} id={u.video.id} judul={u.video.judul} />}
                         {u.kode.length > 0 && (
                           <p class="hg-kode"><span>{id ? "Kode:" : "Codes:"}</span>{u.kode.map((k) => (mati(k) ? <s title={id ? "Sudah kedaluwarsa" : "Expired"}><code>{k}</code></s> : <code>{k}</code>))}</p>
@@ -234,6 +236,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   .hg-u:target h3 { text-decoration: underline; text-decoration-color: var(--acc); text-underline-offset: 5px; }
   .hg-u ul { margin: 6px 0 10px; padding-left: 20px; }
   .hg-u li { margin: 0 0 5px; }
+  .hg-u li b { color: var(--txt); }
   .hg-isi .hg-kode { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 8px; font-size: 14px; color: var(--muted); }
   .hg-isi code { font-family: var(--mono); font-size: 13px; color: var(--txt); overflow-wrap: anywhere; }
   .hg-kode s, .hg-kode s code { color: var(--faint); }
