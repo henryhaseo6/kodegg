@@ -18,8 +18,8 @@ export default {
   },
   diperbarui: "2026-12-19T16:10:00Z",
   ringkas: {
-    id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 12 Desember rekornya sudah 296 ribu pemain sekaligus.",
-    en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 12 December its record was 296 thousand players at once.",
+    id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 19 Desember rekornya sudah 480 ribu pemain sekaligus.",
+    en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 19 December its record was 480 thousand players at once.",
   },
   mendatang: [
     {
@@ -146,6 +146,9 @@ export default {
     en: ["Summarised from its official Roblox events and the update log on the", "official Throw An Egg Into Space Discord"],
   },
   update: [
+    { waktu: "2026-12-19T16:06:00Z", kode: [],
+      id: ["Rekor 480 ribu pemain", "Dicapai sekitar setengah jam sesudah INFINITY UPDATE keluar. Seminggu sebelumnya rekornya 296 ribu."],
+      en: ["A record 480 thousand players", "Reached about half an hour after the INFINITY UPDATE came out. A week earlier the record was 296 thousand."] },
     { waktu: "2026-12-19T15:30:00Z", kode: ["METEOR", "70KLIKES"], besar: true,
       rincian: {
         id: ["Area Infinity: Earth Incursion, Twin Suns, Galaxy Collision, dan Black Hole di ???", "Isi: 15 pet baru, tab Infinity di Index, dan 2 bar baru bernama Zenith dan Ascendant", "Hujan meteor: tiap jam di menit 15, 30, dan 45, dengan pet yang menghasilkan 1,5 kali lipat", "Stardust Egg: gratis setiap 12 jam", "Natal: Gingerbread Titan menjadi hadiah Prize Track yang baru", "Blizzard: sekarang sejam sekali", "Low Graphics: untuk perangkat yang lemah"],

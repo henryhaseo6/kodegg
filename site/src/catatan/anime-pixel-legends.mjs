@@ -16,16 +16,16 @@ export default {
       en: "The official tier list, summon prices, pity, raid drop rates and auction rules for Anime Pixel Legends.",
     },
   },
-  diperbarui: "2026-12-19T12:42:00Z",
+  diperbarui: "2026-12-19T16:10:00Z",
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
   },
   mendatang: [
     {
-      sampai: "2026-12-20T12:00:00Z",
-      id: ["PIXELMAS & RANKED ARENA! keluar Sabtu malam", "Update Natal dijadwalkan 19 Desember pukul 23.00 WIB. Isinya skin Natal, Krampus Raid, Daily Quests, Frost Crystals, Ranked Arena, Winter Pets, Pet Charms baru, dan Auction House yang dirombak."],
-      en: ["PIXELMAS & RANKED ARENA! arrives on 19 December", "The Christmas update is scheduled for 16:00 UTC. It brings Christmas skins, the Krampus Raid, Daily Quests, Frost Crystals, a Ranked Arena, Winter Pets, new Pet Charms and the reworked Auction House."],
+      sampai: "2027-01-02T23:59:00Z",
+      id: ["Event Pixelmas sampai 2 Januari", "Kerjakan quest harian untuk mengumpulkan Frost Shards, lalu tukar di Pixelmas Event Shop atau pakai untuk membuka Frost Crystals."],
+      en: ["The Pixelmas event runs until 2 January", "Complete daily quests to earn Frost Shards, then spend them in the Pixelmas Event Shop or use them to open Frost Crystals."],
     },
     {
       sampai: "2026-12-30T00:00:00Z",
@@ -34,17 +34,18 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "PIXELMAS", id: "PIXEL dan MAS disambung, huruf besar semua", en: "PIXEL and MAS joined together, all capitals" },
     { kode: "CONTRACTQUEEN", id: "CONTRACT dan QUEEN disambung tanpa spasi", en: "CONTRACT and QUEEN joined together, no space" },
   ],
   ditolak: {
-    id: "Cek levelmu dulu: CONTRACTQUEEN butuh level 25, dan sejak 7 Desember kode lain juga bisa punya syarat level. Semua kode yang keluar sebelum 6 Desember 2026 sudah dinyatakan mati oleh developer, termasuk RELEASE, THANK YOU, dan PIXELLEGENDS yang waktu peluncuran disebut tanpa batas waktu.",
-    en: "Check your level first: CONTRACTQUEEN needs level 25, and since 7 December other codes can have a level requirement too. The developer has declared every code released before 6 December 2026 expired, including RELEASE, THANK YOU, and PIXELLEGENDS, which were announced with no expiry at launch.",
+    id: "Cek levelmu dulu: PIXELMAS dan CONTRACTQUEEN butuh level 25, dan sejak 7 Desember kode lain juga bisa punya syarat level. Semua kode yang keluar sebelum 6 Desember 2026 sudah dinyatakan mati oleh developer, termasuk RELEASE, THANK YOU, dan PIXELLEGENDS yang waktu peluncuran disebut tanpa batas waktu.",
+    en: "Check your level first: PIXELMAS and CONTRACTQUEEN need level 25, and since 7 December other codes can have a level requirement too. The developer has declared every code released before 6 December 2026 expired, including RELEASE, THANK YOU, and PIXELLEGENDS, which were announced with no expiry at launch.",
   },
   tier: {
     judul: { id: "Tier list resmi dari developer", en: "Official tier list from the developer" },
     ket: {
-      id: "Dibagikan di Discord resminya. Daftar unit dan item bertanggal 2 Desember 2026, jadi belum memuat Contract Queen, Sawtooth Hound, dan Crimson Hound. Di sini hanya tier S dan A.",
-      en: "Shared on the official Discord. The unit and item lists date from 2 December 2026, so they don't include Contract Queen, Sawtooth Hound, or Crimson Hound yet. Only tiers S and A are shown here.",
+      id: "Dibagikan di Discord resminya. Daftar unit dan item bertanggal 2 Desember 2026, jadi belum memuat unit yang keluar sesudahnya, seperti Contract Queen. Di sini hanya tier S dan A.",
+      en: "Shared on the official Discord. The unit and item lists date from 2 December 2026, so they don't include units released after that, such as Contract Queen. Only tiers S and A are shown here.",
     },
     daftar: [
       { nama: { id: "Unit DPS", en: "DPS units" }, S: "Soul King, Number One Hero, Final Moon Fang", A: "Crimson Lioness, Spirit Saint" },
@@ -84,6 +85,26 @@ export default {
       ],
     },
     {
+      judul: { id: "Event Pixelmas dan hadiahnya", en: "The Pixelmas event and its rewards" },
+      ket: { id: "Dari 19 Desember sampai 2 Januari. Semuanya berputar di sekitar Frost Shards.", en: "From 19 December to 2 January. Everything revolves around Frost Shards." },
+      baris: [
+        { nama: "Krampus Raid", id: "Raid terbatas dengan tingkat Normal, Nightmare, dan Blizzard. Memberi Ore, XP Scrolls, dan Frost Shards, dengan peluang Secret Weapon Glacier Leash.", en: "A limited raid on Normal, Nightmare and Blizzard. It gives Ore, XP Scrolls and Frost Shards, with a chance at the Secret Weapon Glacier Leash." },
+        { nama: "Pixelmas Event Shop", id: "Tukar Frost Shards dengan skin Divine Yule King, skin pet Santa Saw Pup, Mythic Tokens, dan lainnya.", en: "Spend Frost Shards on the Divine Yule King skin, the Santa Saw Pup pet skin, Mythic Tokens and more." },
+        { nama: "Frost Crystals", id: "Dibuka dengan Frost Shards. Salah satu isinya Winter Egg.", en: "Opened with Frost Shards. One of the possible rewards is the Winter Egg." },
+        { nama: "Winter Egg", id: "Berisi 8 pet musim dingin, termasuk Secret Aurora Wolf. Isinya dijamin Mythic atau lebih tinggi.", en: "Holds 8 winter pets, including the Secret Aurora Wolf. Every hatch is guaranteed Mythic or higher." },
+        { nama: "Pixelmas Pet Charms Capsule", id: "Berisi 12 Pet Charm bertema Natal.", en: "Holds 12 Christmas-themed pet charms." },
+      ],
+    },
+    {
+      judul: { id: "PvP Ranked Arena", en: "PvP Ranked Arena" },
+      ket: { id: "Arena kembali pada 19 Desember sebagai mode berperingkat.", en: "The arena returned on 19 December as a ranked mode." },
+      baris: [
+        { nama: { id: "Syarat", en: "Requirement" }, id: "Terbuka di level 25. Kamu melawan tim milik pemain lain.", en: "Unlocks at level 25. You battle other players' teams." },
+        { nama: { id: "Season", en: "Seasons" }, id: "Berlangsung 28 hari, dari peringkat Rookie sampai Master.", en: "Last 28 days, from Rookie up to Master." },
+        { nama: { id: "Hadiah", en: "Rewards" }, id: "Arena Tokens untuk Arena Shop, hadiah tiap naik peringkat, peti season, dan title.", en: "Arena Tokens for the Arena Shop, rank milestone rewards, seasonal chests and titles." },
+      ],
+    },
+    {
       judul: { id: "Boss dan jadwalnya", en: "Bosses and their timers" },
       ket: { id: "Jumlah dan waktu dari update log resmi.", en: "Counts and timers from the official update log." },
       baris: [
@@ -107,14 +128,13 @@ export default {
     },
     {
       judul: { id: "Trading dan Auction House", en: "Trading and the Auction House" },
-      ket: { id: "Aturan sebelum Auction House dirombak di update Natal. Sebagian batasannya dijanjikan akan dicabut.", en: "The rules before the Auction House rework in the Christmas update. The developer promised to remove some of these limits." },
+      ket: { id: "Auction House dirombak total pada 19 Desember. Lelang dengan hitungan waktu diganti penawaran jual dan beli.", en: "The Auction House was fully reworked on 19 December. Timed auctions gave way to buy and sell offers." },
       baris: [
         { nama: "Trading", id: "Mulai level 25.", en: "From level 25." },
-        { nama: { id: "Syarat lelang", en: "Auction access" }, id: "Dibuka di level 100 lewat menu MORE. Yang bisa dilelang: gear, pet, dan item.", en: "Opens at level 100 in the MORE menu. You can auction gear, pets and items." },
-        { nama: { id: "Jumlah lelang", en: "Number of auctions" }, id: "Satu sekaligus. Jeda 15 menit baru dihitung setelah barangnya laku atau kembali.", en: "One at a time. The 15-minute cooldown only starts once the item sells or comes back unsold." },
-        { nama: { id: "Lama lelang", en: "Auction length" }, id: "Ada pilihan 15 dan 30 menit. Pilihan 3 jam dihapus.", en: "15 and 30 minutes are available. The 3 hour option is gone." },
-        { nama: { id: "Biaya", en: "Fees" }, id: "Pajak penjualan 10%. Biaya pasang tergantung rarity, dan tawaran naik +10%, +20%, atau +30%.", en: "A 10% tax on sales. The listing fee depends on rarity, and bids go up by +10%, +20% or +30%." },
-        { nama: { id: "Detik terakhir", en: "Last seconds" }, id: "Tawaran di 15 detik terakhir mengulang hitungan waktunya.", en: "A bid in the last 15 seconds resets the timer." },
+        { nama: { id: "Cara kerja", en: "How it works" }, id: "Pasang penawaran jual atau beli. Penawaranmu terus diproses walaupun kamu sedang offline.", en: "Place buy or sell offers. They keep filling even while you're offline." },
+        { nama: { id: "Jumlah penawaran", en: "Offer slots" }, id: "3 untuk pemain biasa, 8 untuk VIP.", en: "3 for regular players, 8 for VIP players." },
+        { nama: { id: "Harga", en: "Prices" }, id: "Ada harga panduan untuk tiap barang, dan batas pembelian yang berbeda menurut barangnya.", en: "Guide prices are shown, and purchase limits differ per item." },
+        { nama: "Filter", id: "Gear dan pet bisa disaring menurut atributnya.", en: "Gear and pets can be filtered by attribute." },
       ],
     },
     {
@@ -134,6 +154,13 @@ export default {
     en: ["Summarised from the update-log and announcements channels on the", "official Anime Pixel Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-19T16:00:00Z", kode: ["PIXELMAS"], besar: true,
+      rincian: {
+        id: ["Krampus Raid: tingkat Normal, Nightmare, dan Blizzard, dengan Secret Weapon Glacier Leash", "Pixelmas: quest harian dan toko event sampai 2 Januari", "Frost Crystals: salah satu isinya Winter Egg, yang berisi 8 pet", "PvP Ranked Arena: terbuka di level 25, season 28 hari", "Auction House: penawaran jual dan beli yang tetap jalan saat kamu offline", "Skin: 5 skin Natal dalam Snowfall Skin Set"],
+        en: ["Krampus Raid: Normal, Nightmare and Blizzard, with the Secret Weapon Glacier Leash", "Pixelmas: daily quests and an event shop until 2 January", "Frost Crystals: can hold a Winter Egg with one of 8 pets", "PvP Ranked Arena: unlocks at level 25, with 28-day seasons", "Auction House: buy and sell offers that keep filling while you're offline", "Skins: 5 Christmas skins in the Snowfall Skin Set"],
+      },
+      id: ["PIXELMAS UPDATE", "Event Natal pertama gamenya, bersama arena berperingkat dan Auction House yang baru."],
+      en: ["PIXELMAS UPDATE", "The game's first Christmas event, along with a ranked arena and a new Auction House."] },
     { waktu: "2026-12-17T06:29:00Z", kode: [],
       id: ["Jadwal update Natal", "Auction House yang dirombak dijadwalkan tayang Sabtu, 19 Desember, bersama update Natal."],
       en: ["Christmas update scheduled", "The reworked Auction House is set to go live on Saturday, 19 December, together with the Christmas update."] },
@@ -224,8 +251,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode baru keluar", "Kode biasanya diumumkan bersama update, seperti 22 November, 2 Desember, dan 16 Desember. CONTRACTQUEEN keluar beberapa menit setelah banner THE QUEEN'S HOUNDS diumumkan."],
-      en: ["When new codes come out", "New codes usually arrive with an update, as on 22 November, 2 December, and 16 December. CONTRACTQUEEN came out minutes after THE QUEEN'S HOUNDS banner was announced."],
+      id: ["Kapan kode baru keluar", "Kode biasanya diumumkan bersama update, seperti 22 November, 2 Desember, dan 16 Desember. PIXELMAS keluar dua menit setelah PIXELMAS UPDATE diumumkan pada 19 Desember."],
+      en: ["When new codes come out", "New codes usually arrive with an update, as on 22 November, 2 December, and 16 December. PIXELMAS came out two minutes after the PIXELMAS UPDATE was announced on 19 December."],
     },
     {
       id: ["Main manual", "Ketuk AUTO untuk pindah ke mode manual. Ketuk kartu fighter untuk ultimate, dan ikon di atasnya untuk item. Beberapa ultimate bisa ditembakkan bersamaan."],
