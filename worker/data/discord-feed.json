@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T04:03:02.531Z",
+ "updatedAt": "2026-12-19T05:02:59.659Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -7,7 +7,9 @@
   "1583047144301006979",
   "1583056298260439101",
   "1583072703068373043",
-  "1583100724567609525"
+  "1583100724567609525",
+  "1583708059933614231",
+  "1583710403215630387"
  ],
  "lastIds": {
   "1582806347139907654": "1583622586754142313",
@@ -15,7 +17,9 @@
   "1583047144301006979": "1583682958601232414",
   "1583056298260439101": "1583687590056431627",
   "1583072703068373043": "1583670696561873058",
-  "1583100724567609525": "1583612973836935190"
+  "1583100724567609525": "1583612973836935190",
+  "1583708059933614231": "1583710304754335759",
+  "1583710403215630387": "1583710550096093235"
  },
  "pesan": [
   {
@@ -2956,6 +2960,159 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "### [Event Preview] Sensei, 'Summer Sky's Promise' event is coming back soon! @Schale news If you missed it before, this is your chance to see it!"
+  },
+  {
+   "id": "1583708359394066625",
+   "waktu": "2026-12-19T04:51:36.758000+00:00",
+   "jenis": "follow",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X #「📢」announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583708390130196645",
+   "waktu": "2026-12-19T04:51:44.086000+00:00",
+   "jenis": "follow",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X #「📣」sub-anncs",
+   "kandidat": []
+  },
+  {
+   "id": "1583708831240818754",
+   "waktu": "2026-12-19T04:53:29.255000+00:00",
+   "jenis": "follow",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ #📢ประกาศ-news-berita",
+   "kandidat": []
+  },
+  {
+   "id": "1583709374302523415",
+   "waktu": "2026-12-19T04:55:38.731000+00:00",
+   "jenis": "follow",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer #📢〡announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583709399304642653",
+   "waktu": "2026-12-19T04:55:44.692000+00:00",
+   "jenis": "follow",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer #📣〡sub-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583709429185126522",
+   "waktu": "2026-12-19T04:55:51.816000+00:00",
+   "jenis": "follow",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer #🛠〡update-log",
+   "kandidat": []
+  },
+  {
+   "id": "1583709535585968222",
+   "waktu": "2026-12-19T04:56:17.184000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🔔important",
+   "kandidat": []
+  },
+  {
+   "id": "1583709541890269187",
+   "waktu": "2026-12-19T04:56:18.687000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🔝▸official-news",
+   "kandidat": []
+  },
+  {
+   "id": "1583709564791034020",
+   "waktu": "2026-12-19T04:56:24.147000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🆕▸update-patch-note",
+   "kandidat": []
+  },
+  {
+   "id": "1583709604641116245",
+   "waktu": "2026-12-19T04:56:33.648000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #💻▸developer-feedback",
+   "kandidat": []
+  },
+  {
+   "id": "1583709687831072780",
+   "waktu": "2026-12-19T04:56:53.482000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #❓▸faq",
+   "kandidat": []
+  },
+  {
+   "id": "1583709688078274753",
+   "waktu": "2026-12-19T04:56:53.541000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🎡┇event",
+   "kandidat": []
+  },
+  {
+   "id": "1583709717862023292",
+   "waktu": "2026-12-19T04:57:00.642000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #🎁┇random-giveaway",
+   "kandidat": []
+  },
+  {
+   "id": "1583709740096290878",
+   "waktu": "2026-12-19T04:57:05.943000+00:00",
+   "jenis": "follow",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global #⛺▸social-media-links",
+   "kandidat": []
+  },
+  {
+   "id": "1583710304754335759",
+   "waktu": "2026-12-19T04:59:20.568000+00:00",
+   "jenis": "follow",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999 #📢announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583710444965732353",
+   "waktu": "2026-12-19T04:59:53.997000+00:00",
+   "jenis": "follow",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999 #📢community-news",
+   "kandidat": []
+  },
+  {
+   "id": "1583710550096093235",
+   "waktu": "2026-12-19T05:00:19.062000+00:00",
+   "jenis": "follow",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999 #twitter-feed",
+   "kandidat": []
   }
  ]
 }

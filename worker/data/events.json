@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T04:03:09.516Z",
+  "updatedAt": "2026-12-19T05:03:06.312Z",
   "counts": {
-    "active": 50,
+    "active": 52,
     "archived": 200
   },
   "events": [
@@ -193,6 +193,30 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 3.3 Twitch Drops Event Now Live",
+        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
+        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2026-12-23T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628510"
     },
     {
       "game": "zzz",
@@ -450,30 +474,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
-        "id": "[Hadiah Polychrome] Kolaborasi Zenless Zone Zero × Honkai: Star Rail Dimulai Ikuti Diskusi dan Menangkan Dekorasi Komentar"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "The Zenless Zone Zero × Honkai: Star Rail crossover is officially live! Log in to claim the limited S-Rank Agent Robin! The collab event \"Lost in a Theatrical Dream\" is now underway. Join Kafka and Robin to finish shooting the series \"Ere P",
-        "id": "Kolaborasi Zenless Zone Zero × Honkai: Star Rail resmi dimulai! Login untuk mendapatkan Agen Tier-S terbatas \"Robin\"! Event kolaborasi \"Tidak Ada Tempat untuk Mimpi\" telah dimulai. Proxy akan bekerja sama dengan Kafka dan Robin untuk menyel"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/f1819d879292170c666565a83f52856a_57460301821510716.png",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:08.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628511"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "type": "event",
@@ -496,6 +496,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47808675"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
+        "id": "[Hadiah Polychrome] Kolaborasi Zenless Zone Zero × Honkai: Star Rail Dimulai Ikuti Diskusi dan Menangkan Dekorasi Komentar"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "The Zenless Zone Zero × Honkai: Star Rail crossover is officially live! Log in to claim the limited S-Rank Agent Robin! The collab event \"Lost in a Theatrical Dream\" is now underway. Join Kafka and Robin to finish shooting the series \"Ere P",
+        "id": "Kolaborasi Zenless Zone Zero × Honkai: Star Rail resmi dimulai! Login untuk mendapatkan Agen Tier-S terbatas \"Robin\"! Event kolaborasi \"Tidak Ada Tempat untuk Mimpi\" telah dimulai. Proxy akan bekerja sama dengan Kafka dan Robin untuk menyel"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/f1819d879292170c666565a83f52856a_57460301821510716.png",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:08.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628511"
     },
     {
       "game": "gi",
@@ -1237,6 +1261,33 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47580005"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": "Notices",
+      "title": {
+        "en": "Version 4.8 \"Nameless Honor\" Update",
+        "id": "Update \"Kehormatan Tanpa Nama\" Versi 4.8"
+      },
+      "subtitle": {
+        "en": "Nameless Honor Update",
+        "id": "Penjelasan Update \"Kehormatan Tanpa Nama\""
+      },
+      "desc": {
+        "en": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny. After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680. In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams, and more! If the Trailblazer unlocks the Nameless Medal, in addition to the previous rewards, they will immediately increase their Honor level by 10, and obtain the avatar \"Ellen: Game On,\" the avatar \"Astra Yao: Game On,\" Light Cone Memory Shard ×1, Stellar Jade ×200, and Fuel rewards! Start Date After the Version 4.8 update — 2027/02/01 03:59:00 Participation Requirements Trailblaze Level ≥ 12 and have completed the Trailblaze Mission \"Jarilo-VI — Long Wait for the Blade's Edge\" About Nameless Honor After Nameless Honor is unlocked, the Nameless Gift will automatically be unlocked. Trailblazers can obtain EXP and increase their Nameless Honor level via This Week's Missions and This Period's Missions. The maximum Nameless Honor level is capped at Level 70. Attaining specific levels will allow the Trailblazer to obtain Star Rail Passes, Self-Modeling Resin, Tracks of Destiny, and more. This Week's Missions will reset every Monday at 04:00 (server time). Trailblazers who have unlocked the Nameless Glory can purchase Honor Badge to upgrade to Nameless Medal. Attention After reaching level cap, EXP will no longer be awarded through missions during this period. In the event of special circumstances leading to the repeated purchase of Nameless Glory or Nameless Medal, The Nameless EXP will not be accumulated, and Oneiric Shards ×750 (or Oneiric Shards ×1,410) will be refunded depending on the price of the purchase. In the event of special circumstances leading to the repeated purchase of the Honor Badge, Oneiric Shards ×860 will be refunded. The purchase of Nameless Glory, Nameless Medal, and Honor Badge will be closed for this period at 2027/02/01 02:59:00 . After the purchase is closed, Trailblazers can still complete the Nameless Honor missions and receive rewards. Please note the available purchase time and event period. In the webpage top-up center, the purchase deadline for Nameless Glory, Nameless Medal, and Honor Badge will be 2027/01/31 03:59:00 . Trailblazers who top up on the webpage should pay attention to the purchase availability time.",
+        "id": "Dear Trailblazer, Selama event berlangsung, Trailblazer dapat meningkatkan level \"Kehormatan Tanpa Nama\" untuk memperoleh Star Rail Pass, Self-Modeling Resin, Tracks of Destiny dan hadiah lainnya. Setelah membuka \"Nameless Glory\", kamu akan langsung mendapatkan Stellar Jade ×680. Tingkatkan level \"Kehormatan Tanpa Nama\" untuk memperoleh tambahan Light Cone Memory Shard ×1, Star Rail Special Pass ×4, Light Cone 4★ yang diinginkan, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, Material Path Umum \"Tears of Dreams\", dan hadiah lainnya! Jika Trailblazer membuka \"Nameless Medal\", maka selain hadiah yang di atas, Trailblazer dapat langsung menaikkan 10 level Kehormatan Tanpa Nama, juga memperoleh hadiah avatar \"Ellen: Jelajah Seru\", avatar \"Astra Yao: Jelajah Seru\", Light Cone Memory Shard ×1, Stellar Jade ×200, dan Fuel! Waktu Dibuka Setelah update Versi 4.8 - 2027/02/01 03:59:00 Syarat Partisipasi Level Trailblaze ≥ Lv. 12 dan telah menyelesaikan Misi Trailblaze \"Jarilo-Ⅵ\" - \"Penantian Lama Menunggu Ujung Pisau\" Penjelasan \"Kehormatan Tanpa Nama\" Setelah membuka \"Kehormatan Tanpa Nama\", \"Nameless Gift\" akan terbuka secara otomatis. Trailblazer dapat memperoleh EXP untuk meningkatkan Level Kehormatan Tanpa Nama dengan cara menyelesaikan Misi Minggu Ini dan Misi Periode Ini. Maksimum level Kehormatan Tanpa Nama adalah Lv. 70. Setelah mencapai Level Kehormatan Tanpa Nama yang ditentukan, Trailblazer akan mendapatkan Star Rail Pass, Self-Modeling Resin, Tracks of Destiny, dan hadiah lainnya. Misi Minggu Ini akan reset setiap hari Senin pukul 04:00 (waktu server). Jika perlu, Trailblazer yang telah membuka \"Nameless Glory\" dapat meng-upgrade ke \"Nameless Medal\" dengan membeli \"Honor Badge\". Perhatian Selama event ini berlangsung, Trailblazer tidak akan bisa mendapatkan EXP melalui misi jika sudah mencapai level maksimum. Jika kondisi khusus menyebabkan Trailblazer melakukan pembelian \"Nameless Glory\" atau \"Nameless Medal\" secara berulang, \"The Nameless EXP\" tidak akan bertambah dan Trailblazer akan mendapatkan pengembalian Oneiric Shard sebesar nilai pembelian Oneiric Shard ×750 atau nilai pembelian Oneiric Shard ×1.410. Jika kondisi khusus menyebabkan Trailblazer melakukan pembelian \"Honor Badge\" secara berulang, Trailblazer akan mendapatkan pengembalian Oneiric Shard sebesar nilai pembelian Oneiric Shard ×860. Pada 2027/02/01 02:59:00 , pembelian \"Nameless Glory\", \"Nameless Medal\", dan \"Honor Badge\" untuk periode event kali ini akan ditutup. Setelah pembelian ditutup, Trailblazer masih bisa menyelesaikan misi Kehormatan Tanpa Nama dan mengambil hadiah. Harap Trailblazer perhatikan waktu pembelian dan durasi event. Waktu pembelian item \"Nameless Glory\", \"Nameless Medal\" dan \"Honor Badge\" di pusat top-up web akan berakhir pada 2027/01/31 03:59:00 . Harap Trailblazer yang menggunakan top-up web perhatikan waktu pembelian."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/74a32fd10ead777afbd3727ef0925874_3008578633211389964_transformed.png",
+      "startsAt": "2026-12-19T05:00:00.000Z",
+      "endsAt": "2027-01-31T19:59:00.000Z",
+      "postedAt": "2026-12-19T05:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://hsr.hoyoverse.com/en/news"
     },
     {
       "game": "zzz",
