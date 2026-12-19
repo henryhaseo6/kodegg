@@ -7,6 +7,7 @@ import ascendia from "../catatan/ascendia-online.mjs";
 import fishIt from "../catatan/fish-it.mjs";
 import grimwilds from "../catatan/grimwilds.mjs";
 import illegalSoccer from "../catatan/illegal-soccer.mjs";
+import murderersVsSheriffs from "../catatan/murderers-vs-sheriffs.mjs";
 import nativeSoutherner from "../catatan/native-southerner.mjs";
 import nikki from "../catatan/nikki.mjs";
 import overkill from "../catatan/overkill.mjs";
@@ -18,7 +19,7 @@ import tlon from "../catatan/tlon.mjs";
 import volleyballLegends from "../catatan/volleyball-legends.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
 
-const CATATAN = { "100-days-at-sea": seratusHari, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
+const CATATAN = { "100-days-at-sea": seratusHari, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
