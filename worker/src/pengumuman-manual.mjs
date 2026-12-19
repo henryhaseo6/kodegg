@@ -324,6 +324,10 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-04T00:08:05Z", id: "1578201188971585559", teks: "**WELCOMEBACK** - 500 coins" },
     { waktu: "2026-12-18T19:03:17Z", id: "1583560305647165634", teks: "**LEAGUESOON** - 500 coins" },
   ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", masihAktif: "2026-12-18T19:05:00Z", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
+  // Project Delta — kode yang ditulis di judul patch 0.62 (#project-delta-updates, disalin pemilik
+  // situs 19 Des 2026). Developer menulisnya huruf kecil; situs lain mencatat HALLOWEEN2026.
+  { game: "project-delta", platform: "roblox", waktu: "2026-10-09T10:53:00Z", server: "Vikings Community #project-delta-updates", url: null, dariTeks: true,
+    teks: "0.62 (Free delta bux: halloween2026)\n**New Content**\n* Halloween skin crate", kode: [{ code: "halloween2026", reward: "Free delta bux" }] },
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
   // Kode boost singkat; tiap pengumuman ditutup "All codes expire <t:…:R>" — yang
