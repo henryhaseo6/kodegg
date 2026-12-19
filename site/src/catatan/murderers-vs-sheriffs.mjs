@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Murderers VS Sheriffs (Roblox, MVS Duels Community). Bahan: 43 event resmi gamenya di
-// Roblox (1 Des 2025 sampai 19 Des 2026), deskripsi resminya (API publik Roblox, 19 Des 2026), dan #game-rules
-// (4 Des 2026) serta #server-news di Discord resminya (disalin pemilik situs 19 Des 2026). Nama senjata,
+// Roblox (1 Des 2025 sampai 19 Des 2026), deskripsi resminya (API publik Roblox, 19 Des 2026), serta
+// #game-rules (4 Des 2026), #server-news, dan #game-news di Discord resminya (disalin pemilik situs 19 Des 2026). Nama senjata,
 // bundle, mode, dan rank verbatim, termasuk "Nightfange" dan "Shadowcrest Piecer Knife". Jam "EST" di event
 // dibaca sebagai jam New York. Halaman situs memakai tanggal WIB, sedangkan update keluar Sabtu 20:00/21:00 UTC,
 // jadi tabel menyebut bulan atau nama update, bukan tanggal. Harga Robux tak ditulis. Tak ada yang diuji di game.
@@ -44,15 +44,15 @@ export default {
   halaman: {
     topik: { id: "Senjata Ancient, Ranked & Event", en: "Ancient Weapons, Ranked & Events" },
     update: {
-      id: "Update Murderers VS Sheriffs dari Natal 2025 sampai Advent 2026: event, Ranked, Infection, Clan Battle, crafting, dan bundle terbatas. Diringkas dari event resminya di Roblox.",
-      en: "Murderers VS Sheriffs updates from Christmas 2025 to Advent 2026: events, Ranked, Infection, the Clan Battle, crafting and limited bundles. Summarised from its official Roblox events.",
+      id: "Update Murderers VS Sheriffs dari 2025 sampai Advent 2026: event, Ranked, Infection, Clan Battle, crafting, dan bundle terbatas. Diringkas dari event Roblox dan Discord resminya.",
+      en: "Murderers VS Sheriffs updates from 2025 to Advent 2026: events, Ranked, Infection, the Clan Battle, crafting and limited bundles. Summarised from its official Roblox events and Discord.",
     },
     panduan: {
       id: "Hadiah ELFECTION, asal semua senjata Ancient, cara kerja Ranked, isi crate, jam limited stock, dan aturan ban.",
       en: "ELFECTION rewards, where every Ancient weapon came from, how Ranked works, crate contents, stock times and ban rules.",
     },
   },
-  diperbarui: "2026-12-19T19:31:00Z",
+  diperbarui: "2026-12-19T19:35:00Z",
   ringkas: {
     id: "Murderers VS Sheriffs adalah game duel di Roblox dari MVS Duels Community. Kamu bertarung dengan pisau dan pistol, dari 1v1 sampai pertandingan tim. Gamenya dibuat Februari 2025 dan sudah dikunjungi 2,2 miliar kali. Kodenya jarang keluar dan biasanya memberi coins, jadi kebanyakan senjata didapat dari event, crate, dan Ranked.",
     en: "Murderers VS Sheriffs is a duelling game on Roblox by MVS Duels Community. You fight with knives and guns, from 1v1s up to team matches. It was created in February 2025 and has passed 2.2 billion visits. Codes are rare and usually give coins, so most weapons come from events, crates and Ranked.",
@@ -68,8 +68,8 @@ export default {
     { kode: "BACK", id: "semuanya huruf besar", en: "all in capital letters" },
   ],
   ditolak: {
-    id: "Klik ikon settings di kiri atas, gulir sampai paling bawah, ketik kodenya di kotak ENTER CODE HERE, lalu tekan CLAIM!. Kode dari event lama, seperti MAYFIFTH dan EGGHUNT, sudah tidak berlaku.",
-    en: "Click the settings icon in the top left, scroll to the very bottom, type the code in the ENTER CODE HERE box and press CLAIM!. Codes from past events, such as MAYFIFTH and EGGHUNT, no longer work.",
+    id: "Klik ikon settings di kiri atas, gulir sampai paling bawah, ketik kodenya di kotak ENTER CODE HERE, lalu tekan CLAIM!. Kode lama, seperti 1BVISITS dan MAYFIFTH, sudah tidak berlaku.",
+    en: "Click the settings icon in the top left, scroll to the very bottom, type the code in the ENTER CODE HERE box and press CLAIM!. Older codes, such as 1BVISITS and MAYFIFTH, no longer work.",
   },
   angka: [
     {
@@ -120,7 +120,7 @@ export default {
     },
     {
       judul: t("Isi crate terbatas", "What was in the limited crates"),
-      ket: t("Isinya diumumkan lengkap dengan tingkatnya. Peluang tiap item bisa dilihat di dalam game sejak Agustus 2026.", "Announced with their rarities. Item odds have been shown in the game since August 2026."),
+      ket: t("Urutan tingkatnya Common, Rare, Legendary, Mythic, lalu Ancient. Peluang tiap item bisa dilihat di dalam game sejak Agustus 2026.", "Rarities go Common, Rare, Legendary, Mythic and then Ancient. Item odds have been shown in the game since August 2026."),
       baris: [
         { nama: t("Crate update Darkheart", "Darkheart update crate"), id: "Legendary: Rebel’s Edge, Lunar Charm, Skysplitter. Mythic: Abyssal Crown, Blossom Tempest, Sugar Racer. Ancient: Nightshade’s Echo, Nightshade’s Thorn, Astral Ascendent. Twin Nova Dual Wield punya peluang 1% dan stoknya terbatas.", en: "Legendary: Rebel’s Edge, Lunar Charm, Skysplitter. Mythic: Abyssal Crown, Blossom Tempest, Sugar Racer. Ancient: Nightshade’s Echo, Nightshade’s Thorn, Astral Ascendent. The Twin Nova Dual Wield had a 1% chance and limited stock." },
         { nama: "Infection Crate", id: "Common: Deadseam, Graveburst. Rare: Plaguecleaver. Legendary: Biohazard Blaster. Mythic: Necrocore. Ancient: Venommaul.", en: "Common: Deadseam, Graveburst. Rare: Plaguecleaver. Legendary: Biohazard Blaster. Mythic: Necrocore. Ancient: Venommaul." },
@@ -303,14 +303,20 @@ export default {
       en: ["Free-For-All", "A mode where everyone is your enemy."] },
     { waktu: "2026-07-04T20:00:00Z", kode: [], besar: true,
       rincian: {
-        id: ["Atlantis Crate: berisi Tidebreaker dan Tidecleaver (Ancient)", "Hadiah harian: jalur gratis dan premium", "Clan: hadiah baru dan Premium Clan Crate", "Hari Kemerdekaan AS: pisau gratis untuk yang menonton kembang api"],
-        en: ["Atlantis Crate: held the Ancient Tidebreaker and Tidecleaver", "Daily rewards: a free and a premium track", "Clans: new rewards and a Premium Clan Crate", "Independence Day: a free knife for watching the fireworks"],
+        id: ["Atlantis Crate: berisi Tidebreaker dan Tidecleaver (Ancient)", "Hadiah harian: jalur gratis dan premium", "Clan: hadiah baru dan Premium Clan Crate", "Hari Kemerdekaan AS: Patriot Knife gratis untuk yang menonton kembang api, cuma sampai 11 Juli"],
+        en: ["Atlantis Crate: held the Ancient Tidebreaker and Tidecleaver", "Daily rewards: a free and a premium track", "Clans: new rewards and a Premium Clan Crate", "Independence Day: a free Patriot Knife for watching the fireworks, only until 11 July"],
       },
       id: ["Atlantis Event", "Event bawah laut dengan toko, quest, dan crate sendiri."],
       en: ["Atlantis Event", "An underwater event with its own shop, quests and crate."] },
     { waktu: "2026-06-27T20:30:00Z", kode: [],
       id: ["Rainbow Bundle", "Crate clan dan crate terbatas kini masuk inventory, jadi bisa dibuka kapan saja atau ditukar."],
       en: ["Rainbow Bundle", "Clan and limited crates now go to your inventory, so you can open them later or trade them."] },
+    { waktu: "2026-06-20T21:00:00Z", kode: [],
+      id: ["Perbaikan clan", "Update-nya mundur hampir sejam, lalu disusul banyak perbaikan untuk clan dan coconuts di hari yang sama."],
+      en: ["Clan fixes", "The update came out almost an hour late, followed by many fixes for clans and coconuts the same day."] },
+    { waktu: "2026-06-14T20:18:00Z", kode: ["1BVISITS"],
+      id: ["Satu miliar kunjungan", "Dirayakan dengan kode untuk satu pisau gratis. Kotak kodenya juga dipindah ke Settings."],
+      en: ["One billion visits", "Celebrated with a code for a free knife. The code box also moved to Settings."] },
     { waktu: "2026-06-13T20:15:00Z", kode: [],
       id: ["5v5 dan Lightning", "Mode 5v5 pertama, matchmaking 4v4, 4 emote baru, dan Shift Lock untuk konsol."],
       en: ["5v5s and Lightning", "The first 5v5 mode, 4v4 matchmaking, 4 new emotes, and Shift Lock on console."] },
@@ -337,21 +343,52 @@ export default {
       },
       id: ["Crafting", "Sistem menggabungkan senjata, dengan enam senjata Ancient yang cuma bisa dibuat."],
       en: ["Crafting", "A system for merging weapons, with six Ancient weapons you can only craft."] },
-    { waktu: "2026-05-02T13:35:00Z", kode: ["MAYFIFTH"],
-      id: ["Cinco de Mayo", "Cari sombrero di sekitar map untuk item terbatas. Ada satu kode coins."],
-      en: ["Cinco de Mayo", "Find sombreros around the game for limited items. There was one coins code."] },
-    { waktu: "2026-04-01T14:26:00Z", kode: ["EGGHUNT"],
-      id: ["The Egg Hunt", "200 telur tersembunyi selama sebulan, dengan item Paskah terbatas."],
-      en: ["The Egg Hunt", "200 hidden eggs over a month, with limited Easter items."] },
-    { waktu: "2026-03-07T13:00:00Z", kode: ["LUCKYDAY"],
-      id: ["St. Patrick's Event", "Kumpulkan Clovers dari bermain dan dari map untuk membuka Battlepass."],
-      en: ["St. Patrick's Event", "Collect Clovers by playing and around the maps to unlock the Battlepass."] },
-    { waktu: "2026-02-07T13:00:00Z", kode: [],
-      id: ["Valentine Event", "Kumpulkan Hearts untuk hadiah khusus, dengan Town Lobby dan beberapa map baru."],
-      en: ["Valentine Event", "Collect Hearts for exclusive rewards, with a Town Lobby and new maps."] },
+    { waktu: "2026-05-02T13:35:00Z", kode: ["MAYFIFTH"], besar: true,
+      rincian: {
+        id: ["Sombrero: tersebar di sekitar map, untuk membuka item terbatas", "Bundle: Hexa", "Kode: MAYFIFTH, yang memberi coins"],
+        en: ["Sombreros: hidden around the game to unlock limited items", "Bundle: Hexa", "Code: MAYFIFTH, which gave coins"],
+      },
+      id: ["Cinco de Mayo", "Event mencari sombrero."],
+      en: ["Cinco de Mayo", "A sombrero hunt."] },
+    { waktu: "2026-04-01T14:26:00Z", kode: ["EGGHUNT"], besar: true,
+      rincian: {
+        id: ["Telur: 200 buah untuk dicari", "Bundle: Divine", "Kode: EGGHUNT, yang memberi coins"],
+        en: ["Eggs: 200 to find", "Bundle: Divine", "Code: EGGHUNT, which gave coins"],
+      },
+      id: ["The Egg Hunt", "Event Paskah selama sebulan."],
+      en: ["The Egg Hunt", "A month-long Easter event."] },
+    { waktu: "2026-03-07T13:00:00Z", kode: ["LUCKYDAY"], besar: true,
+      rincian: {
+        id: ["Clovers: didapat dari bermain dan dari map", "Battlepass: dibuka dengan Clovers", "Bundle: Spirit Omen", "Kode: LUCKYDAY, yang memberi coins"],
+        en: ["Clovers: earned by playing and found around the maps", "Battlepass: unlocked with Clovers", "Bundle: Spirit Omen", "Code: LUCKYDAY, which gave coins"],
+      },
+      id: ["St. Patrick's Event", "Event mengumpulkan Clovers dengan Battlepass-nya sendiri."],
+      en: ["St. Patrick's Event", "A Clover hunt with its own Battlepass."] },
+    { waktu: "2026-02-07T13:00:00Z", kode: [], besar: true,
+      rincian: {
+        id: ["Hearts: dikumpulkan untuk hadiah khusus", "Lobby: Town Lobby yang baru", "Map: beberapa map baru", "Bundle: Cupid"],
+        en: ["Hearts: collected for exclusive rewards", "Lobby: the new Town Lobby", "Maps: several new ones", "Bundle: Cupid"],
+      },
+      id: ["Valentine Event", "Event pertama di 2026."],
+      en: ["Valentine Event", "The first event of 2026."] },
+    { waktu: "2025-12-16T16:23:00Z", kode: [],
+      id: ["Ban massal karena dupe", "Banyak pemain kena ban permanen. Developer berjanji mencabutnya setelah masalahnya beres dan semua skin hasil dupe dihapus."],
+      en: ["Mass bans over duping", "Many players were permanently banned. The developer promised to lift the bans once the problem was fixed and every duplicated skin removed."] },
     { waktu: "2025-12-01T19:01:00Z", kode: [],
       id: ["Christmas Event 2025", "Advent Calendar 25 hari dengan satu item gratis untuk tiap quest harian."],
       en: ["Christmas Event 2025", "A 25-day Advent Calendar with a free item for each daily quest."] },
+    { waktu: "2025-10-27T11:41:00Z", kode: [],
+      id: ["Halloween Update 2025", "Update bertema Halloween. Pengumumannya tidak merinci isinya."],
+      en: ["Halloween Update 2025", "A Halloween-themed update. The announcement did not list its contents."] },
+    { waktu: "2025-08-16T14:05:00Z", kode: [],
+      id: ["Update Agustus 2025", "Keluar dua minggu sesudah developer meminta pendapat pemain soal tampilan baru."],
+      en: ["August 2025 update", "Released two weeks after the developer asked players what they thought of a new interface."] },
+    { waktu: "2025-06-12T22:01:00Z", kode: [],
+      id: ["Pindah data dari game lama", "Pemain bisa membawa datanya dari game yang lama ke yang sekarang lewat tombol teleport."],
+      en: ["Moving data from the old game", "Players could bring their data from the old game to the current one with a teleport button."] },
+    { waktu: "2025-05-15T19:51:00Z", kode: [],
+      id: ["Dibuka sebagai versi sementara", "Game yang sekarang awalnya cuma pengganti selama game lamanya dipulihkan."],
+      en: ["Opened as a temporary version", "The current game began as a stand-in while the old one was being restored."] },
   ],
   lain: [
     {
@@ -361,8 +398,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kenapa kodenya sedikit", "Dari 43 event resmi sejak Desember 2025, cuma tiga yang menyebut kode: LUCKYDAY, EGGHUNT, dan MAYFIFTH. Sesudah Mei 2026 hadiah gratisnya lebih banyak datang dari event pass dan quest."],
-      en: ["Why there are so few codes", "Of 43 official events since December 2025, only three mentioned a code: LUCKYDAY, EGGHUNT and MAYFIFTH. Since May 2026 the free rewards have mostly come from event passes and quests."],
+      id: ["Kenapa kodenya sedikit", "Sejak Maret 2026 cuma ada empat kode di pengumuman resminya: LUCKYDAY, EGGHUNT, MAYFIFTH, dan 1BVISITS untuk satu miliar kunjungan. Sesudah itu hadiah gratisnya lebih banyak datang dari event pass dan quest."],
+      en: ["Why there are so few codes", "Since March 2026 the official announcements have only mentioned four codes: LUCKYDAY, EGGHUNT, MAYFIFTH, and 1BVISITS for one billion visits. Since then the free rewards have mostly come from event passes and quests."],
     },
     {
       id: ["Cara dapat senjata tanpa membeli", "Selesaikan event pass sebelum eventnya berakhir, ikut Ranked Pass, dan main bersama clan. Ketiganya berisi senjata Ancient yang bisa didapat dengan bermain."],
@@ -383,6 +420,10 @@ export default {
     {
       id: ["Kalau kamu kena ban", "Pakai perintah /whyamibanned di Discord resminya untuk melihat alasan, lama, dan bukti ban-mu secara pribadi. Banding juga diajukan di sana. Unban tidak pernah dijual, jadi laporkan siapa pun yang meminta bayaran."],
       en: ["If you get banned", "Use the /whyamibanned command on the official Discord to privately see the reason, length and evidence for your ban. Appeals are filed there too. Unbans are never for sale, so report anyone who asks for payment."],
+    },
+    {
+      id: ["Jangan jalankan script apa pun", "Pada Oktober 2026 developer memperingatkan soal script yang diiklankan sebagai cheat. Isinya diam-diam menukar item-mu ke akun penipu, dan developer tidak bertanggung jawab atas item yang hilang dengan cara itu."],
+      en: ["Never run a script", "In October 2026 the developer warned about scripts advertised as cheats. They secretly trade your items to scammers, and the developer takes no responsibility for items lost that way."],
     },
     {
       id: ["Cek barangnya sebelum trade", "Developer pernah mengingatkan soal screenshot palsu senjata langka hasil editan AI. Pastikan pemain itu benar-benar punya itemnya sebelum kamu menyelesaikan trade."],

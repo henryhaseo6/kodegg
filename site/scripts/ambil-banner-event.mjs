@@ -17,6 +17,9 @@ import { eventTerdekat } from "../src/lib/banner-event.mjs";
 const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973", "6336393941524546147", "1478826497006109228", "8612731981660291670"]);
 
 const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/banner-event.json");
+// Dua event dibuka di jam yang sama, dan yang ini cuma iklan bundle-nya: pakai banner event utamanya
+// (Murderers VS Sheriffs: Silkbloom di Thanksgiving, Dusekkar di Día de los Muertos).
+const KALAH = new Set(["6186885916857074295", "1429349611675452077"]);
 const games = JSON.parse(readFileSync(join(SITUS, "../worker/data/roblox-codes.json"), "utf8")).games;
 const peta = existsSync(PETA) ? JSON.parse(readFileSync(PETA, "utf8")) : {};
 const pilih = process.argv.slice(2);
@@ -36,7 +39,7 @@ for (const [id, c] of semuaCatatan()) {
     event.push(...(hal.data ?? []));
     if (!(kursor = hal.nextPageCursor)) break;
   }
-  const cocok = c.update.filter((u) => u.besar).map((u) => [u, eventTerdekat(event, u.waktu)]).filter(([, e]) => e?.thumbnails?.length && !LEWATI.has(String(e.id)));
+  const cocok = c.update.filter((u) => u.besar).map((u) => [u, eventTerdekat(event.filter((e) => !KALAH.has(String(e.id))), u.waktu)]).filter(([, e]) => e?.thumbnails?.length && !LEWATI.has(String(e.id)));
   rmSync(join(SITUS, "public/assets/event", id), { recursive: true, force: true }); delete peta[id];
   if (!cocok.length) { console.log(`${id}: tak ada banner`); continue; }
   const media = cocok.map(([, e]) => [...e.thumbnails].sort((a, b) => a.rank - b.rank)[0].mediaId);
