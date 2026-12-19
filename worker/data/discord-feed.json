@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T11:05:58.750Z",
+ "updatedAt": "2026-12-19T13:03:36.083Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -19,7 +19,7 @@
   "1583072703068373043": "1583670696561873058",
   "1583100724567609525": "1583612973836935190",
   "1583708059933614231": "1583710304754335759",
-  "1583710403215630387": "1583786966129057928"
+  "1583710403215630387": "1583828769867563083"
  },
  "pesan": [
   {
@@ -3339,6 +3339,42 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2134227238207856917 🎁Zenless Zone Zero × Honkai: Star Rail Freeze Frame Fun When the trailblazing expedition swings through New Eridu, what kind of sparks will fly when folks from different worlds collide? Jump into the event and snap some fun"
+  },
+  {
+   "id": "1583828653828083816",
+   "waktu": "2026-12-19T12:49:37.186000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Throw An Egg Into Space #「📢」announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583828694453977163",
+   "waktu": "2026-12-19T12:49:46.872000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Throw An Egg Into Space #「📣」sub-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1583828740457369707",
+   "waktu": "2026-12-19T12:49:57.840000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Throw An Egg Into Space #「🏷」codes",
+   "kandidat": []
+  },
+  {
+   "id": "1583828769867563083",
+   "waktu": "2026-12-19T12:50:04.852000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Throw An Egg Into Space #「🆕」update-log",
+   "kandidat": []
   }
  ]
 }
