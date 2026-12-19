@@ -8,7 +8,7 @@
 // ID server yang dirujuk undangan itu. Pesan yang di-Follow membawa
 // message_reference.guild_id = ID server asal → dipetakan ke game di sini.
 export const SERVER_RESMI = [
-  { guildId: "1571332677007704127", game: "anime-pixel-legends", platform: "roblox", server: "Anime Pixel Legends", invite: "https://discord.gg/zdR76HZvra" },
+  { guildId: "1571332677007704127", game: "anime-pixel-legends", platform: "roblox", server: "Anime Pixel Legends", invite: "https://discord.gg/animepixelegend" },
   { guildId: "602275027802652673", game: "adoptme", platform: "roblox", server: "Adopt Me!", invite: "https://discord.gg/adoptme" },
   { guildId: "586704051148816385", game: "bloxfruits", platform: "roblox", server: "Blox Fruits", invite: "https://discord.gg/bloxfruits" },
   { guildId: "1376308559536455721", game: "nights99", platform: "roblox", server: "99 Nights in the Forest", invite: "https://discord.gg/nightsintheforest" },
