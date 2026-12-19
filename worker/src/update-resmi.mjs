@@ -115,7 +115,7 @@ export const SKEMA = {
 // "5,000" = "5.000" = 5000; "04" = 4; "4.0" tetap 4.0 supaya versi tak tertukar dengan 40.
 const angka = (s) => (String(s).match(/\d+(?:[.,]\d+)*/g) ?? []).map((x) => (/^\d{1,3}(?:[.,]\d{3})+$/.test(x) ? x.replace(/[.,]/g, "") : x.replace(",", ".")).replace(/^0+(?=\d)/, ""));
 // Tanda kutip & kurung siku di sekitar nama tak dihitung: `AstralOp "Vita"` = "AstralOp Vita".
-const rata = (s) => String(s).toLowerCase().replace(/[’‘`"“”「」『』\[\]]|(?<!\p{L})'|'(?!\p{L})/gu, "").replace(/\s+/g, " ").trim();
+export const rata = (s) => String(s).toLowerCase().replace(/[’‘`"“”「」『』\[\]]|(?<!\p{L})'|'(?!\p{L})/gu, "").replace(/\s+/g, " ").trim();
 const bersih = (s) => String(s ?? "").replace(EMOJI, "").replace(/\s+/g, " ").trim();
 
 // Waktu yang dihitung dari hari pengumumannya terbit: salah begitu ringkasannya dibaca besok
