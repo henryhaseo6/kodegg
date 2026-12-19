@@ -1,0 +1,41 @@
+---
+// Jadwal update berikutnya di halaman game Roblox, dari event resmi gamenya (lib/event-roblox.mjs).
+// Hitungan mundurnya dijalankan CountdownScript halaman ([data-deadline]).
+import { waktuJadwal } from "../lib/event-roblox.mjs";
+interface Props { lang: "id" | "en"; daftar: any[] }
+const { lang, daftar } = Astro.props;
+const id = lang === "id";
+---
+
+{daftar.length > 0 && (
+  <section aria-labelledby="gp-jdw">
+    <div class="gp-sh">
+      <h2 id="gp-jdw">{id ? "Jadwal berikutnya" : "Coming up next"}</h2>
+      <span class="gp-fill"></span>
+      <span class="gp-hint">{id ? "dari event yang dijadwalkan developer di Roblox" : "from events the developer scheduled on Roblox"}</span>
+    </div>
+    <ul class="je">
+      {daftar.map((e) => (
+        <li>
+          <div>
+            <h3>{e.judul ?? (id ? "Event yang isinya belum diumumkan" : "An event with no details yet")}</h3>
+            <p><time datetime={e.mulai}>{waktuJadwal(e.mulai, lang)}</time>{" "}<a href={`https://www.roblox.com/events/${e.id}`} target="_blank" rel="noopener nofollow">{id ? "Lihat di Roblox" : "View on Roblox"}</a></p>
+          </div>
+          <b data-deadline={e.mulai} data-ended={id ? "sudah mulai" : "started"}></b>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .je { margin: 0; padding: 2px 20px 8px; list-style: none; max-width: 820px; font-family: "Satoshi", system-ui, sans-serif; }
+  .je li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 20px; padding: 14px 0; }
+  .je li + li { border-top: 1px solid var(--line); }
+  .je li > div { flex: 1 1 260px; min-width: 0; }
+  .je h3 { margin: 0 0 4px; font-family: "Space Grotesk", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.4; color: #fff; overflow-wrap: anywhere; }
+  .je p { margin: 0; font-size: 15px; line-height: 1.65; color: #b7c1cd; }
+  .je a { color: var(--acc2); }
+  .je b { font-family: var(--mono); font-size: 14px; font-weight: 700; color: var(--acc); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  @media (max-width: 640px) { .je { padding-left: 14px; padding-right: 14px; } }
+</style>

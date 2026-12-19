@@ -226,7 +226,7 @@ export function kodeNyasar(catatan, kita, { feed = [], now = Date.now() } = {}) 
     if (!p.situs && now - (Date.parse(p.waktu ?? "") || 0) < TUNGGU_NYASAR_MS) return [];
     const baru = (p.kode ?? []).filter((k) => !dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase()));
     if (!baru.length) return [];
-    return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, ...(p.situs ? { situs: true } : {}), cuplikan: p.cuplikan, kode: [], kandidat: [],
-      ragu: baru.map((k) => ({ code: k.code, alasan: p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
+    return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, ...(p.situs ? { situs: true } : {}), ...(p.event ? { event: true } : {}), cuplikan: p.cuplikan, kode: [], kandidat: [],
+      ragu: baru.map((k) => ({ code: k.code, alasan: p.event ? "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita" : p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
   });
 }
