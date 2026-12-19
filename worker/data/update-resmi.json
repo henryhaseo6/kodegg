@@ -1,8 +1,24 @@
 {
- "updatedAt": "2026-12-19T20:10:42.257Z",
+ "updatedAt": "2026-12-19T21:18:13.323Z",
  "v": 1,
  "versi": 4,
  "update": {
+  "1-gun-forge": [
+   {
+    "id": "1583891664077264145",
+    "waktu": "2026-12-19T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/3350062880662880887",
+    "jenis": "update",
+    "judul": {
+     "id": "World 6 Candy Kingdom dan Gun Awakening",
+     "en": "World 6 Candy Kingdom and Gun Awakening"
+    },
+    "isi": {
+     "id": "Update Winter Part 2 menambahkan WORLD 6: CANDY KINGDOM dengan CANDY COASTER TOWER, AVALANCHE RUN, dan SNOWMAN LAUNCHER LIMITED, serta 2 telur baru berisi 13 pet dan boss YETI KING.",
+     "en": "The Winter Part 2 update adds WORLD 6: CANDY KINGDOM with CANDY COASTER TOWER, AVALANCHE RUN, and the limited SNOWMAN LAUNCHER, plus 2 new eggs with 13 pets and the YETI KING boss."
+    }
+   }
+  ],
   "1-jutsu-evolution": [
    {
     "id": "1581324810913694650",
@@ -364,6 +380,22 @@
     }
    }
   ],
+  "battle-for-dream-island-again": [
+   {
+    "id": "1582912922605769707",
+    "waktu": "2026-12-17T00:10:49.849Z",
+    "url": "https://www.roblox.com/events/1882482497864991367",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Natal BFDI dengan 18 skin baru",
+     "en": "Battle for Dream Island Christmas update with 18 new skins"
+    },
+    "isi": {
+     "id": "Update Natal menambahkan 18 skin baru, pembaruan map, dan event untuk merayakan musim Natal.",
+     "en": "The Christmas update adds 18 new skins, map updates, and events to celebrate the holiday season."
+    }
+   }
+  ],
   "blair": [
    {
     "id": "1581732569497174819",
@@ -425,6 +457,38 @@
     "isi": {
      "id": "Update baru ini menghadirkan gerakan baru, cutscene baru, dan lainnya, dengan perubahan QOL.",
      "en": "This new update brings new moves, cutscenes, and more, with QOL changes."
+    }
+   }
+  ],
+  "bubu-and-dudu-obby": [
+   {
+    "id": "1582565592304177259",
+    "waktu": "2026-12-16T01:10:39.852Z",
+    "url": "https://www.roblox.com/events/8963307077063803561",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal di Bubu & Dudu Obby",
+     "en": "Christmas event in Bubu & Dudu Obby"
+    },
+    "isi": {
+     "id": "Lobby Natal yang baru, Christmas Pass dengan hadiah eksklusif, pet Natal edisi terbatas, dan skin bertema liburan. Event ini berlangsung terbatas waktu.",
+     "en": "The Christmas event adds a festive lobby, a Christmas Pass with exclusive rewards, limited-edition Christmas pets, and holiday skins. The event is limited-time."
+    }
+   }
+  ],
+  "build-a-dungeon": [
+   {
+    "id": "1583242385817985388",
+    "waktu": "2026-12-17T22:00:00.000Z",
+    "url": "https://www.roblox.com/events/5463737234578604604",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Echo dan The Fracture",
+     "en": "Echo update and The Fracture"
+    },
+    "isi": {
+     "id": "Update Echo menghadirkan mutasi baru yang bisa di-roll dan Guild Hall yang didesain ulang. The Fracture memuat kilatan terang, tetapi efeknya bisa disembunyikan dengan boost tetap aktif.",
+     "en": "The Echo update adds a new mutation to roll and a redesigned Guild Hall. The Fracture contains bright flashes, but the effects can be hidden while keeping the boosts."
     }
    }
   ],
@@ -505,6 +569,22 @@
     "isi": {
      "id": "Tiga map baru (Snowy Castle, Kraken Strait, Riff Clash), tiga bumper baru (Kraken, Reindeer, Snowman), mobil Santa's Sleigh, hadiah login harian naik menjadi 10.000, dan sistem gifting baru.",
      "en": "Three new maps (Snowy Castle, Kraken Strait, Riff Clash), three new bumpers (Kraken, Reindeer, Snowman), the Santa's Sleigh car, a daily login reward increased to 10,000, and a new gifting system."
+    }
+   }
+  ],
+  "case-simulator-rng": [
+   {
+    "id": "1583906853216548486",
+    "waktu": "2026-12-19T18:00:21.373Z",
+    "url": "https://www.roblox.com/events/7681668598336717585",
+    "jenis": "update",
+    "judul": {
+     "id": "7 kasus baru, loadout, dan inspeksi orang pertama",
+     "en": "7 new cases, loadout, and first-person inspect"
+    },
+    "isi": {
+     "id": "Update menambahkan 7 kasus baru dengan harga hingga $220,000, loadout untuk pisau, sarung tangan, dan senjata tertentu, serta animasi inspeksi baru untuk Karambit, Butterfly Knife, dan M9 Bayonet.",
+     "en": "The update adds 7 new cases priced up to $220,000, loadout for select knives, gloves, and guns, and new inspect animations for Karambit, Butterfly Knife, and M9 Bayonet."
     }
    }
   ],
@@ -695,6 +775,22 @@
     }
    }
   ],
+  "deep-fishing": [
+   {
+    "id": "1581702255080601154",
+    "waktu": "2026-12-13T16:00:04.218Z",
+    "url": "https://www.roblox.com/events/3078016723318866571",
+    "jenis": "event",
+    "judul": {
+     "id": "Event CHRISTMAS WORLD dengan banyak Fish Rods baru",
+     "en": "CHRISTMAS WORLD event with many new Fish Rods"
+    },
+    "isi": {
+     "id": "Event CHRISTMAS WORLD menghadirkan banyak Fish Rods baru dan hal lainnya.",
+     "en": "The CHRISTMAS WORLD event brings many new Fish Rods and more."
+    }
+   }
+  ],
   "depth-incremental": [
    {
     "id": "1581732495438275946",
@@ -870,6 +966,22 @@
     }
    }
   ],
+  "escape-huss-valley": [
+   {
+    "id": "1583946392064762164",
+    "waktu": "2026-12-19T20:37:28.169Z",
+    "url": "https://www.roblox.com/events/8893392042118480490",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Anime vs Superheroes",
+     "en": "Anime vs Superheroes event"
+    },
+    "isi": {
+     "id": "Pemain memilih sisi Team Anime atau Team Superheroes untuk mempertahankan Huss Valley dalam Doomsday Event. Hadiahnya berupa knife, ability, dan emote yang terinspirasi dari Heroes.",
+     "en": "Players pick Team Anime or Team Superheroes to defend Huss Valley in the Doomsday Event. Rewards include knives, abilities, and emotes inspired by Heroes."
+    }
+   }
+  ],
   "evade": [
    {
     "id": "1583619969559537362",
@@ -899,6 +1011,22 @@
     "isi": {
      "id": "Jumat–Minggu (UTC) hadiah Equipment Dungeon 2× (3 kali per hari) dan EXP Dungeon 2× (2 kali per hari), serta Prismatic Pity Progress 2× hingga 30 penangkapan Prismatic.",
      "en": "Friday–Sunday (UTC) Equipment Dungeon rewards 2× (3 runs per day) and EXP Dungeon rewards 2× (2 runs per day), plus Prismatic Pity Progress 2× until 30 Prismatic catches."
+    }
+   }
+  ],
+  "facecard-makeup-showdown": [
+   {
+    "id": "1583514353666526441",
+    "waktu": "2026-12-18T16:00:42.188Z",
+    "url": "https://www.roblox.com/events/5732803748311466563",
+    "jenis": "event",
+    "judul": {
+     "id": "Bonus Weekend 2x untuk reward Limited di Facecard",
+     "en": "2x Bonus Weekend for Limited rewards in Facecard"
+    },
+    "isi": {
+     "id": "Event Bonus Weekend memberikan bonus 2x untuk reward Limited. Pengumuman ini tidak mencantumkan tanggal berlakunya.",
+     "en": "The 2x Bonus Weekend event applies to Limited rewards. No dates for the event are given."
     }
    }
   ],
@@ -1157,6 +1285,22 @@
     }
    }
   ],
+  "kizuna": [
+   {
+    "id": "1581445545984201354",
+    "waktu": "2026-12-12T23:00:00.000Z",
+    "url": "https://www.roblox.com/events/2679011971229155938",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "Jadwal rilis Kizuna Update 4",
+     "en": "Kizuna Update 4 release schedule"
+    },
+    "isi": {
+     "id": "Kizuna Update 4, yang disebut sebagai update terbesar sejauh ini, akan dirilis pada Sabtu, 12 Desember, pukul 6 PM EST.",
+     "en": "Kizuna Update 4, described as the biggest update so far, will be released on Saturday, 12 December, at 6 PM EST."
+    }
+   }
+  ],
   "launch-things-and-people": [
    {
     "id": "1583922018695631193",
@@ -1311,6 +1455,22 @@
     "isi": {
      "id": "Sector hadir sebagai map baru, Research Facility dirombak, dan Hotel serta Biolab dihapus. Ada Christmas Pass dengan 19 level hadiah dan Advent Calendar.",
      "en": "The new Sector map is added, Research Facility is revamped, and Hotel and Biolab are removed. Includes the Christmas Pass with 19 reward levels and an Advent Calendar."
+    }
+   }
+  ],
+  "murderers-vs-sheriffs": [
+   {
+    "id": "1583952133240181003",
+    "waktu": "2026-12-19T21:00:16.972Z",
+    "url": "https://www.roblox.com/events/4651179781203821157",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Elfection dan paket Squishies",
+     "en": "Elfection event and Squishies bundle"
+    },
+    "isi": {
+     "id": "Mode Elfection, versi Natal dari Infection, berjalan selama 3 minggu dengan 10 tingkat hadiah quest. Paket Squishies terbatas berisi Squishot Gun, Squishsplitter Axe, dan Squishy Death Effect.",
+     "en": "Elfection, a festive twist on Infection, runs for 3 weeks with 10 tiers of quest rewards. The limited Squishy bundle includes the Squishot Gun, Squishsplitter Axe, and Squishy Death Effect."
     }
    }
   ],
@@ -1742,6 +1902,22 @@
     }
    }
   ],
+  "roblox-elementalism": [
+   {
+    "id": "1583616321453999685",
+    "waktu": "2026-12-18T22:45:53.203Z",
+    "url": "https://www.roblox.com/events/7958347276066357808",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 17.5.0 dengan Festive Event",
+     "en": "Update 17.5.0 with Festive Event"
+    },
+    "isi": {
+     "id": "Festive Event dengan 4 presen tersembunyi, 2 boss baru, dan subkelas Water Elementalist Snow. Update ini juga menambah perbaikan dan penyeimbangan.",
+     "en": "The Festive Event features 4 hidden presents, 2 new bosses, and the new Water Elementalist subclass Snow. The update also adds improvements and balance changes."
+    }
+   }
+  ],
   "rocitizens": [
    {
     "id": "1583903211503478064",
@@ -1854,6 +2030,22 @@
     }
    }
   ],
+  "shoot-to-steal-an-egg": [
+   {
+    "id": "1581672288607593274",
+    "waktu": "2026-12-13T14:00:59.654Z",
+    "url": "https://www.roblox.com/events/6325659520175571640",
+    "jenis": "update",
+    "judul": {
+     "id": "Update baru: Enchantments, Pen Skins, dan Admin Abuse",
+     "en": "New update: Enchantments, Pen Skins, and Admin Abuse"
+    },
+    "isi": {
+     "id": "Update ini menambahkan Enchantments, New Pen Skins, dan Admin Abuse. Pengumuman juga menyebut fitur tambahan lainnya tanpa rincian.",
+     "en": "This update adds Enchantments, New Pen Skins, and Admin Abuse. The announcement also mentions additional features without details."
+    }
+   }
+  ],
   "slap-battles": [
    {
     "id": "1583529400380312268",
@@ -1916,6 +2108,38 @@
     "isi": {
      "id": "Pack baru Toybox dan Viking tersedia di Crystal Binder. Dua Slime Boss baru, Toymaker dan Jarl, ada di Slime Boss Tower.",
      "en": "New Toybox and Viking packs are available in the Crystal Binder. Two new Slime Bosses, Toymaker and Jarl, are in the Slime Boss Tower."
+    }
+   }
+  ],
+  "sonic-speed-simulator": [
+   {
+    "id": "1583635165988383476",
+    "waktu": "2026-12-19T00:00:46.090Z",
+    "url": "https://www.roblox.com/events/8014559314115166817",
+    "jenis": "event",
+    "judul": {
+     "id": "HOLIDAY COLLECTOR EGGS hadirkan FT Nutcracker Metal Sonic",
+     "en": "HOLIDAY COLLECTOR EGGS bring FT Nutcracker Metal Sonic"
+    },
+    "isi": {
+     "id": "HOLIDAY COLLECTOR EGGS berisi FT Nutcracker Metal Sonic, Winter Amy, Holiday Cheer Jet, dan Holiday Cheer Espio. SUPER RUBY EGG diperpanjang untuk waktu terbatas, dan tombol Swap Eggs yang baru memungkinkan pemain beralih antara Ruby Eggs dan Collector Eggs.",
+     "en": "HOLIDAY COLLECTOR EGGS include FT Nutcracker Metal Sonic, Winter Amy, Holiday Cheer Jet, and Holiday Cheer Espio. SUPER RUBY EGG is extended for a limited time, and the new Swap Eggs button lets players switch between Ruby Eggs and Collector Eggs."
+    }
+   }
+  ],
+  "steal-a-dumpling": [
+   {
+    "id": "1583823914533562250",
+    "waktu": "2026-12-19T12:30:47.250Z",
+    "url": "https://www.roblox.com/events/4657998261903295114",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Huge Rush dengan HUGE Steamers",
+     "en": "Huge Rush event with HUGE Steamers"
+    },
+    "isi": {
+     "id": "Selama event Huge Rush, HUGE Steamers muncul setiap 5 menit dengan jumlah yang sudah ditentukan. Curi HUGE Steamer dan bawa kembali ke base kamu.",
+     "en": "During the Huge Rush event, a guaranteed number of HUGE Steamers spawn every 5 minutes. Steal a HUGE Steamer and bring it back to your base."
     }
    }
   ],
@@ -2381,20 +2605,24 @@
  },
  "kodeNyasar": [
   {
-   "id": "1583937067606446485",
-   "waktu": "2026-12-19T20:00:25.045Z",
-   "game": "ragdoll-craft-sandbox",
+   "id": "1583906853216548486",
+   "waktu": "2026-12-19T18:00:21.373Z",
+   "game": "case-simulator-rng",
    "platform": "roblox",
-   "server": "Ragdoll Craft Sandbox (event Roblox)",
-   "url": "https://www.roblox.com/events/2576792011761910338",
+   "server": "Case Simulator RNG (event Roblox)",
+   "url": "https://www.roblox.com/events/7681668598336717585",
    "situs": true,
    "event": true,
-   "cuplikan": "Update 5 Santa's sleigh + gifts Christmas comes to the sandbox. Santa's sleigh flies over the map and drops presents. Shoot it down to share 3,000 coins and unlock Santa. New item: the Present Bomb. Throw a gift and see what jumps out. New mobs: Kong, Skar King, Ceratosaurus, Compsognathus, the Take",
+   "cuplikan": "Admin Abuse + Updates Huge updates coming! 7 New Cases, Loadout and First-Person Knives New Cases - 7 new cases priced up to $220,000, high risk and high reward - Most expensive gold item: Butterfly Knife | Porcelain Dynasty, worth $745K - All 7 cases playable in Case Battles Loadout and Auras - Equ",
    "kode": [],
    "kandidat": [],
    "ragu": [
     {
-     "code": "UPDATE5",
+     "code": "FirstPerson",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    },
+    {
+     "code": "Holiday2026",
      "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
     }
    ]
@@ -2743,6 +2971,28 @@
   "1583937002691657132": "7f5207396613",
   "1583937095901467291": "2bfef549723d",
   "1583937203627818407": "7b22897e5045",
-  "1583876564583396816": "aa592af86bf0"
+  "1583876564583396816": "aa592af86bf0",
+  "1583952133240181003": "c20cfefe8e51",
+  "1583946392064762164": "8735851c69ea",
+  "1583635165988383476": "edf280010002",
+  "1582565592304177259": "3f82bd722118",
+  "1581702255080601154": "b57f9a39fb62",
+  "1583514353666526441": "48e8ddbc7062",
+  "1583612348617245163": "6fec22641815",
+  "1583605011815480536": "f851a5dcb07b",
+  "1583952171690163335": "583608f770e6",
+  "1583823914533562250": "12c818936374",
+  "1581445545984201354": "075062ce7fca",
+  "1581422949380981320": "0cdcb6e99495",
+  "1583891664077264145": "765e584b46eb",
+  "1582804500480315470": "40fbd191d478",
+  "1583650316812100626": "2617cebb5284",
+  "1581672288607593274": "c40b7fe6a351",
+  "1583906853216548486": "9f5fbf82bdd4",
+  "1583882998897244833": "02a1714f694f",
+  "1582912922605769707": "64b42b2e7729",
+  "1581517289936275318": "ef7e3e096c94",
+  "1583242385817985388": "9fb737f0cac2",
+  "1583616321453999685": "4ff12e4c11a7"
  }
 }

@@ -1,12 +1,30 @@
 {
- "updatedAt": "2026-12-19T17:10:16.354Z",
+ "updatedAt": "2026-12-19T21:18:13.326Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1583952133240181003",
+   "game": "murderers-vs-sheriffs",
+   "waktu": "2026-12-19T21:00:16.972Z",
+   "url": "https://www.roblox.com/events/4651179781203821157",
+   "poin": [
+    {
+     "no": "angka7.1",
+     "bagian": "Bundle dan set menurut bulan",
+     "teks": "Desember 2026: Squishy (Squishot Gun, Squishsplitter Axe); Gingersnap (Sugarshot Gun, Candycut Knife); Yuletide (Ribbon Knife, Dasher Gun, Stag Sniper); Permafrost (Piercer Bow, Reaver Axe).",
+     "jenis": "tambahan",
+     "kutipan": "Squishy Death Effect",
+     "alasan": "Catatan cuma mencatat Squishy isinya Squishot Gun dan Squishsplitter Axe, sedangkan pengumuman ini menambah Squishy Death Effect."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
   "1583876796012126640": "f59d00b3ba7e",
-  "1583846569898285851": "125ca76cb8e9"
+  "1583846569898285851": "125ca76cb8e9",
+  "1583952133240181003": "c20cfefe8e51"
  }
 }

@@ -45622,6 +45622,11 @@
    "pertama": 1785997647571,
    "terakhir": "2026-12-18",
    "awal": true
+  },
+  "100klikes": {
+   "tulis": "100KLIKES",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
   }
  },
  "_mulai": 1785997647571,
@@ -111566,6 +111571,11 @@
    "tulis": "causing",
    "pertama": 1797693286858,
    "terakhir": "2026-12-19"
+  },
+  "1000ccu": {
+   "tulis": "1000CCU",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
   }
  },
  "pixel-smash": {
@@ -111608,6 +111618,68 @@
   "taunt": {
    "tulis": "taunt",
    "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "state-connect": {
+  "mars": {
+   "tulis": "MARS",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "viking": {
+   "tulis": "Viking",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "valles": {
+   "tulis": "Valles",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "marineris": {
+   "tulis": "Marineris",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "rust": {
+   "tulis": "Rust",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "state": {
+   "tulis": "state",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "fireworks": {
+   "tulis": "fireworks",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "arriving": {
+   "tulis": "arriving",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "metropolises": {
+   "tulis": "metropolises",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "modern": {
+   "tulis": "Modern",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "western": {
+   "tulis": "Western",
+   "pertama": 1797714976064,
+   "terakhir": "2026-12-19"
+  },
+  "blossom": {
+   "tulis": "Blossom",
+   "pertama": 1797714976064,
    "terakhir": "2026-12-19"
   }
  }
