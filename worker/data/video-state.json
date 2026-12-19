@@ -1,9 +1,7 @@
 {
   "date": "2026-12-18",
-  "todayCount": 21,
+  "todayCount": 22,
   "posted": {
-    "bey-rivals:EVOLUTION": true,
-    "bey-rivals:PRELAUNCH": true,
     "bey-rivals:SPINSTEALNERF": true,
     "bey-rivals:BUGSWEEP": true,
     "bey-rivals:SOULCOINS": true,
@@ -4001,9 +3999,19 @@
     "anime-crusaders:MAJORSNOWFLAKEBOOST": true,
     "young-street-ontario:190KLIKES": true,
     "avataria-life:SECRET-COMMUNITY": true,
-    "avataria-life:UPD2": true
+    "avataria-life:UPD2": true,
+    "unread:UPDATE": true,
+    "unread:LILY": true
   },
   "log": [
+    {
+      "at": "2026-12-19T00:13:22.753Z",
+      "game": "unread",
+      "name": "Unread",
+      "videoId": "X8-Evg5CbbE",
+      "title": "Unread Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-18T23:08:12.593Z",
       "game": "avataria-life",
@@ -6394,14 +6402,6 @@
       "name": "Anime Card Battle Rebirth",
       "videoId": "Irtzxz3NMyA",
       "title": "Anime Card Battle Rebirth Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-12-18T17:08:10.033Z",
-      "game": "corsa-legends",
-      "name": "Corsa Legends",
-      "videoId": "CC2KjjGQQkU",
-      "title": "Corsa Legends Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
       "mode": "upload"
     }
   ],

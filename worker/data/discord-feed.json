@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:02:56.955Z",
+ "updatedAt": "2026-12-19T00:02:57.123Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -10,7 +10,7 @@
   "1583100724567609525"
  ],
  "lastIds": {
-  "1582806347139907654": "1582843372647882824",
+  "1582806347139907654": "1583622586754142313",
   "1582830229150499087": "1583504576567320719",
   "1583047144301006979": "1583461949327278215",
   "1583056298260439101": "1583460541647691779",
@@ -2610,6 +2610,42 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello @everyone, we have taken away the surplus cash earned from the Winterfest races and the races are back to their normal reward values. Those who earned the surplus will be greeted with a message upon joining the game with the amount being taken from their wallets. The races "
+  },
+  {
+   "id": "1583622542361370772",
+   "waktu": "2026-12-18T23:10:36.383000+00:00",
+   "game": "dandy-s-world",
+   "platform": "roblox",
+   "server": "BlushCrunch Studio",
+   "url": "https://discord.com/channels/969934252844138496/969959279626960926/1583574378090729598",
+   "channelAsal": "BlushCrunch Studio #📄-changelogs",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**__Roleplay__** - New **Skate Rink Double Decker** in the Teleport menu, a two-level rink to skate on with more festive decoration! The original rink is now called Skate Rink Classic - Fixed an issue with the Default Sprout skin's ability sound effects missing in Roleplay - Fixe"
+  },
+  {
+   "id": "1583622542638456974",
+   "waktu": "2026-12-18T23:10:36.449000+00:00",
+   "game": "dandy-s-world",
+   "platform": "roblox",
+   "server": "BlushCrunch Studio",
+   "url": "https://discord.com/channels/969934252844138496/969959279626960926/1583574300793770026",
+   "channelAsal": "BlushCrunch Studio #📄-changelogs",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**__CHANGELOG - 1.1.9 -- Christmas Week 2!!__** 🎄 Christmas Week 2 is here! Skate for a high score in a new Dessa Experiment, encounter a more unstable Experimental Twisted Bobette, and Coal's and Bobette's golden skin quests are unlocked! 🛷 The new premium **Sleigh-Time Bundle"
+  },
+  {
+   "id": "1583622586754142313",
+   "waktu": "2026-12-18T23:10:46.967000+00:00",
+   "game": "dandy-s-world",
+   "platform": "roblox",
+   "server": "BlushCrunch Studio",
+   "url": "https://discord.com/channels/969934252844138496/969959279626960926/1583574314941292807",
+   "channelAsal": "BlushCrunch Studio #📄-changelogs",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**__Game (Both game modes)__** - Fixed an issue that caused Twisted Rodger's capsule to float above the ground - Fixed an issue that could cause Winter Rescue Rudie to have a delay in loading - Fixed an issue with Winter Rescue Rudie's nose light during blackouts - Fixed an issue"
   }
  ]
 }

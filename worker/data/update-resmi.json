@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:08:00.763Z",
+ "updatedAt": "2026-12-19T00:13:08.298Z",
  "v": 1,
  "versi": 3,
  "update": {
@@ -90,6 +90,22 @@
     "isi": {
      "id": "Total Assault: Perorodzilla berakhir 21 Desember 2026 pukul 19:00 UTC. Maintenance dijadwalkan 22 Desember 2026 pukul 02:00 UTC. Shinon's Battle Pass! berakhir 24 Desember 2026 pukul 02:00 UTC.",
      "en": "Total Assault: Perorodzilla ends on 21 December 2026 at 19:00 UTC. Maintenance is scheduled for 22 December 2026 at 02:00 UTC. Shinon's Battle Pass! ends on 24 December 2026 at 02:00 UTC."
+    }
+   }
+  ],
+  "dandy-s-world": [
+   {
+    "id": "1583622542638456974",
+    "waktu": "2026-12-18T19:58:54.697Z",
+    "url": "https://discord.com/channels/969934252844138496/969959279626960926/1583574300793770026",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 1.1.9: Christmas Week 2 dan Skating Score Attack",
+     "en": "Update 1.1.9: Christmas Week 2 and Skating Score Attack"
+    },
+    "isi": {
+     "id": "Christmas Week 2 menghadirkan golden skin quest untuk Coal dan Bobette, Sleigh-Time Bundle premium seharga 700 Robux, serta Experiment baru Skating Score Attack di Floor 5 The Labs.",
+     "en": "Christmas Week 2 brings golden skin quests for Coal and Bobette, the premium Sleigh-Time Bundle for 700 Robux, and the new Skating Score Attack experiment on Floor 5 of The Labs."
     }
    }
   ],
@@ -326,6 +342,9 @@
   "1583346396256403537": "e65189381005",
   "1583347090929750131": "699ebb817a67",
   "1583585033627631845": "264b9dd883a3",
-  "1583612973836935190": "bcbaab5bea32"
+  "1583612973836935190": "bcbaab5bea32",
+  "1583622542638456974": "192fdc1445ef",
+  "1583622586754142313": "f6a99b02e283",
+  "1583622542361370772": "f7cd236cda44"
  }
 }
