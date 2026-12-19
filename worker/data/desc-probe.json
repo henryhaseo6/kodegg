@@ -17849,7 +17849,7 @@
   "rating": {
    "tulis": "rating",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-17",
+   "terakhir": "2026-12-19",
    "awal": true
   },
   "cheers": {
@@ -32134,7 +32134,7 @@
   "demo": {
    "tulis": "DEMO",
    "pertama": 1785996161549,
-   "terakhir": "2026-12-10",
+   "terakhir": "2026-12-19",
    "n": 1,
    "awal": true
   },
@@ -34525,6 +34525,11 @@
    "tulis": "announce",
    "pertama": 1789686256712,
    "terakhir": "2026-12-19"
+  },
+  "outdated": {
+   "tulis": "outdated",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
   }
  },
  "typical-colors-2": {
@@ -36199,6 +36204,51 @@
   "pastries": {
    "tulis": "pastries",
    "pertama": 1797626898247,
+   "terakhir": "2026-12-19"
+  },
+  "customise": {
+   "tulis": "customise",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "displays": {
+   "tulis": "displays",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "scoop": {
+   "tulis": "scoop",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "toppings": {
+   "tulis": "toppings",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "cupcakes": {
+   "tulis": "cupcakes",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "smoothies": {
+   "tulis": "smoothies",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "milkshakes": {
+   "tulis": "milkshakes",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "starter": {
+   "tulis": "Starter",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19"
+  },
+  "homes": {
+   "tulis": "homes",
+   "pertama": 1797721694382,
    "terakhir": "2026-12-19"
   }
  },
@@ -42354,7 +42404,7 @@
   "demo": {
    "tulis": "DEMO",
    "pertama": 1785996161549,
-   "terakhir": "2026-12-10",
+   "terakhir": "2026-12-19",
    "n": 1,
    "awal": true
   },
@@ -67313,7 +67363,7 @@
   "rating": {
    "tulis": "rating",
    "pertama": 1786695454025,
-   "terakhir": "2026-09-17"
+   "terakhir": "2026-12-19"
   },
   "kits": {
    "tulis": "kits",
@@ -77996,7 +78046,7 @@
   "demo": {
    "tulis": "demo",
    "pertama": 1788678317163,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-19"
   },
   "stress": {
    "tulis": "Stress",
@@ -83375,6 +83425,11 @@
   "following": {
    "tulis": "following",
    "pertama": 1792685110726,
+   "terakhir": "2026-12-19"
+  },
+  "rating": {
+   "tulis": "rating",
+   "pertama": 1797721694382,
    "terakhir": "2026-12-19"
   }
  },
@@ -111739,6 +111794,14 @@
    "tulis": "ruled",
    "pertama": 1797718095563,
    "terakhir": "2026-12-19"
+  }
+ },
+ "color-block": {
+  "like1000k": {
+   "tulis": "like1000k",
+   "pertama": 1797721694382,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
   }
  }
 }

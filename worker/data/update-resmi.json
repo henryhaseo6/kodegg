@@ -1,8 +1,24 @@
 {
- "updatedAt": "2026-12-19T22:09:58.049Z",
+ "updatedAt": "2026-12-19T23:10:17.895Z",
  "v": 1,
  "versi": 4,
  "update": {
+  "1-anime-destroy-planet": [
+   {
+    "id": "1583906912658172730",
+    "waktu": "2026-12-19T18:00:35.545Z",
+    "url": "https://www.roblox.com/events/7837123874312553039",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Admin Abuse dengan boss baru Void Hydra",
+     "en": "Admin Abuse event with the new Void Hydra boss"
+    },
+    "isi": {
+     "id": "Selama 1 jam, semua pemain mendapat x2 Wins dan x2 Power, sementara Admin memunculkan lubang hitam raksasa. Boss baru VOID HYDRA juga hadir.",
+     "en": "During the 1-hour event everyone gets x2 Wins and x2 Power, and the Admin summons a giant black hole. The new VOID HYDRA boss also appears."
+    }
+   }
+  ],
   "1-gun-forge": [
    {
     "id": "1583891664077264145",
@@ -32,6 +48,22 @@
     "isi": {
      "id": "Update 5 bertajuk Return to Naruto menghadirkan World 6 dan PVP, tempat pemain menantang pemain lain dan menguji jutsu favorit mereka dalam pertarungan.",
      "en": "Update 5, titled Return to Naruto, brings World 6 and PVP, where players challenge other players and test their favorite jutsu in battle."
+    }
+   }
+  ],
+  "1-slayer-blade": [
+   {
+    "id": "1583070626338311229",
+    "waktu": "2026-12-17T10:37:29.349Z",
+    "url": "https://www.roblox.com/events/2308994069048722044",
+    "jenis": "update",
+    "judul": {
+     "id": "Update pengalaman baru dengan map baru dan event Natal",
+     "en": "New experience update with new map and Christmas event"
+    },
+    "isi": {
+     "id": "Update ini menambahkan map baru, event Natal, gameplay memanjat menara, dan tingkat welfare yang ditingkatkan. Gold shop baru menjual item yang lebih berguna sesuai level map, dengan nilai gold yang naik.",
+     "en": "The update adds a new map, a Christmas event, tower-climbing gameplay, and boosted welfare rates. The new gold shop sells more useful items based on map level, with increasing gold value."
     }
    }
   ],
@@ -412,6 +444,22 @@
     }
    }
   ],
+  "beyond-nen": [
+   {
+    "id": "1581828138622042313",
+    "waktu": "2026-12-14T00:20:17.193Z",
+    "url": "https://www.roblox.com/events/5433453557630239373",
+    "jenis": "update",
+    "judul": {
+     "id": "Skill Specialist Nen dan konten Chimera Ant",
+     "en": "Specialist Nen skills and Chimera Ant content"
+    },
+    "isi": {
+     "id": "Update ini menambah skill Nen Specialist, konten Chimera Ant, dan upgrade map besar, disertai perbaikan combat, balance skill Nen, perubahan lineage, dan peningkatan EXP gamepass.",
+     "en": "This update adds Specialist Nen skills, Chimera Ant content, and a major map upgrade, along with combat fixes, Nen ability balance changes, lineage changes, and EXP gamepass improvements."
+    }
+   }
+  ],
   "blair": [
    {
     "id": "1581732569497174819",
@@ -441,6 +489,22 @@
     "isi": {
      "id": "Pemain bisa membentuk crew bersama 3 teman untuk merampok toko Iced Out dengan batas waktu. Brankas dibuka dengan C4 baru, lalu pemain kabur lewat perluasan Sewer.",
      "en": "Players can form a crew with 3 friends to rob the Iced Out store under a time limit. The vault door is blown open with new C4, then players escape through the Sewer expansion."
+    }
+   }
+  ],
+  "blox-cards-tcg": [
+   {
+    "id": "1582135100148303177",
+    "waktu": "2026-12-14T20:40:02.524Z",
+    "url": "https://www.roblox.com/events/2876624956448440956",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal di Duelshire dengan raid Krampus dan hadiah Teaism",
+     "en": "Christmas Event in Duelshire with Krampus raid and Teaism's gifts"
+    },
+    "isi": {
+     "id": "Event Natal di Duelshire menghadirkan kembali hadiah Teaism dan raid musiman Krampus, serta penawaran toko dengan 20 alt-art bertema Natal. Custom Card Gamepasses dijual hingga 14 Januari.",
+     "en": "The Christmas Event in Duelshire brings back Teaism's gifts and the Krampus seasonal raid, along with a shop offer of 20 new festive alt-arts. Custom Card Gamepasses are on sale until January 14th."
     }
    }
   ],
@@ -636,6 +700,36 @@
     }
    }
   ],
+  "club-roblox": [
+   {
+    "id": "1583861465088991031",
+    "waktu": "2026-12-19T15:00:00.000Z",
+    "url": "https://www.roblox.com/events/3893325245366534764",
+    "jenis": "event",
+    "judul": {
+     "id": "Winter Vault di Pet Shop dibuka Sabtu 19 Desember",
+     "en": "Winter Vault opens at the Pet Shop on Saturday 19 December"
+    },
+    "isi": {
+     "id": "Pet yang sudah hilang dari game akan kembali untuk waktu terbatas saat Winter Vault dibuka di Pet Shop. Pet apa saja masih dirahasiakan.",
+     "en": "Pets that have been removed from the game return for a limited time when the Winter Vault opens at the Pet Shop. Which pets is still a secret."
+    }
+   },
+   {
+    "id": "1583514176717015001",
+    "waktu": "2026-12-18T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/5973402986743988815",
+    "jenis": "event",
+    "judul": {
+     "id": "Teddy Bears' Picnic di Town plaza kumpulkan teddy",
+     "en": "Teddy Bears' Picnic in the Town plaza collects teddies"
+    },
+    "isi": {
+     "id": "Ada 5 picnic teddy untuk dikumpulkan, satu berbeda tiap jam. Picnic berlangsung 15 menit setiap jam dan bisa dicek di papan WHAT'S ON.",
+     "en": "There are 5 picnic teddies to collect, one different each hour. The picnic runs for 15 minutes every hour and can be checked on the WHAT'S ON board."
+    }
+   }
+  ],
   "cook-and-sell": [
    {
     "id": "1583964644967005418",
@@ -695,6 +789,22 @@
     "isi": {
      "id": "Update ini menambahkan Limited Case baru, drop Advent Calendar, dan Themed Trading Hub Map bertema musim dingin.",
      "en": "This update adds a new Limited Case, Advent Calendar drops, and a themed Trading Hub map for winter."
+    }
+   }
+  ],
+  "criminal-simulator": [
+   {
+    "id": "1583982382762648123",
+    "waktu": "2026-12-19T23:00:29.020Z",
+    "url": "https://www.roblox.com/events/6344492273012703830",
+    "jenis": "update",
+    "judul": {
+     "id": "Map baru Christmas Map ditambahkan",
+     "en": "New Christmas Map added"
+    },
+    "isi": {
+     "id": "Map baru bernama Christmas Map kini hadir di game. Pengembang berharap pemain sudah mengumpulkan relics.",
+     "en": "A new map named Christmas Map is now available in the game. The developers hope players have been collecting relics."
     }
    }
   ],
@@ -1155,6 +1265,23 @@
     "isi": {
      "id": "Selama akhir pekan, pemain mendapat 2x Time saat melintasi jembatan kaca. Item baru TV Head, Dragon Helmet, dan Frog Hat tampil di showcase.",
      "en": "Over the weekend, players earn 2x Time while crossing the glass bridge. New items TV Head, Dragon Helmet, and Frog Hat are shown in the showcase."
+    }
+   }
+  ],
+  "fust-survival": [
+   {
+    "id": "1583544399702251557",
+    "waktu": "2026-12-18T18:00:05.721Z",
+    "url": "https://www.roblox.com/events/5905109871210136148",
+    "jenis": "update",
+    "sampai": "2026-12-18",
+    "judul": {
+     "id": "Update Natal FUST Survival dengan skin dan Krampus",
+     "en": "FUST Survival Christmas update with skins and Krampus"
+    },
+    "isi": {
+     "id": "Update Natal menambah 4 skin armour (Candy Cane, Ugly Sweater, Gingerbread, Nutcracker), Christmas Crate, dekorasi base, snowball fight di map, dan Krampus di wilayah selatan. Fresh wipe dimulai Jumat 18 Desember.",
+     "en": "The Christmas update adds 4 armour skins (Candy Cane, Ugly Sweater, Gingerbread, Nutcracker), a Christmas Crate, base decor, snowball fights on the map, and Krampus in the south. Fresh wipe starts Friday 18 December."
     }
    }
   ],
@@ -1665,6 +1792,22 @@
     }
    }
   ],
+  "plants-vs-brainrots": [
+   {
+    "id": "1583982418502448805",
+    "waktu": "2026-12-19T23:00:37.541Z",
+    "url": "https://www.roblox.com/events/8758203728321970960",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Santa's Arrival hadir di Plants Vs Brainrots",
+     "en": "Santa's Arrival event comes to Plants Vs Brainrots"
+    },
+    "isi": {
+     "id": "Event Santa's Arrival membawa kembali beberapa hadiah OG, plants, brainrots, dan konten lainnya.",
+     "en": "The Santa's Arrival event brings back some OG rewards, plants, brainrots, and more."
+    }
+   }
+  ],
   "power-a-city": [
    {
     "id": "1583876564583396816",
@@ -1761,6 +1904,36 @@
     }
    }
   ],
+  "pull-a-lucky-fish": [
+   {
+    "id": "1583891747979845981",
+    "waktu": "2026-12-19T17:00:20.004Z",
+    "url": "https://www.roblox.com/events/2448406528233964111",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Blizzard Admin Abuse",
+     "en": "Admin Abuse Blizzard event"
+    },
+    "isi": {
+     "id": "Event Blizzard memberi hadiah eksklusif, mutasi ikan, dan kemajuan di event pass.",
+     "en": "The Blizzard event offers exclusive rewards, fish mutations, and progress through the event pass."
+    }
+   },
+   {
+    "id": "1583529446168998605",
+    "waktu": "2026-12-18T17:00:40.521Z",
+    "url": "https://www.roblox.com/events/8138896320617382551",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas: boss baru, sistem boss, item, dan ikan baru",
+     "en": "Christmas update: new boss, boss systems, items, and fish"
+    },
+    "isi": {
+     "id": "Update Christmas menghadirkan boss baru, sistem boss baru, item baru, dan ikan baru, serta event Christmas terbatas dan sistem game unik baru.",
+     "en": "The Christmas update brings a new boss, new boss systems, new items, and new fish, along with limited Christmas events and new unique game systems."
+    }
+   }
+  ],
   "r1999": [
    {
     "id": "1583334679535423673",
@@ -1820,6 +1993,23 @@
     "isi": {
      "id": "Server akan maintenance pada 17 Desember 2026 pukul 10:00 sampai 15:00 UTC dan tidak bisa diakses selama itu. Version 4.0 Pa gur yv y porthaur tersedia setelah maintenance selesai.",
      "en": "Server will undergo maintenance on 17 December 2026 from 10:00 to 15:00 UTC and will be unavailable during that time. Version 4.0 Pa gur yv y porthaur will be available after maintenance ends."
+    }
+   }
+  ],
+  "race-clicker": [
+   {
+    "id": "1583589866728780656",
+    "waktu": "2026-12-18T21:00:45.905Z",
+    "url": "https://www.roblox.com/events/4222936741752996490",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Event Christmas dengan kereta North Star Express dan Crews",
+     "en": "Christmas event with North Star Express train and Crews"
+    },
+    "isi": {
+     "id": "Event Christmas berlangsung 18 Desember hingga 4 Januari. Kereta terbatas North Star Express memuat 4 penumpang, mata uang Gingerbread dikumpulkan lewat balapan, dan sistem Crews baru tersedia.",
+     "en": "The Christmas event runs from 18 December to 4 January. The limited North Star Express train seats 4 passengers, Gingerbread is collected by racing, and the new Crews system is available."
     }
    }
   ],
@@ -2415,6 +2605,22 @@
     }
    }
   ],
+  "the-portal": [
+   {
+    "id": "1582487617201524622",
+    "waktu": "2026-12-15T20:00:49.139Z",
+    "url": "https://www.roblox.com/events/1867162124235702859",
+    "jenis": "event",
+    "judul": {
+     "id": "Hearthfire Feast: memasak bersama guild setiap Rabu",
+     "en": "Hearthfire Feast: cooking together with your guild every Wednesday"
+    },
+    "isi": {
+     "id": "Setiap Rabu, pemimpin guild bisa membuka Hearthfire Feast di Guildstead dengan waktu 20 menit untuk memasak dan melayani pesanan. Membantu 15 tugas atau lebih memberi Guild Coins.",
+     "en": "Every Wednesday, a guild leader can open the Hearthfire Feast in Guildstead, giving the guild 20 minutes to cook and serve orders. Helping with 15 tasks or more earns Guild Coins."
+    }
+   }
+  ],
   "the-vampire-legacies-2": [
    {
     "id": "1583937050896977271",
@@ -2444,6 +2650,22 @@
     "isi": {
      "id": "Arena baru The Motherboard, The Desktop, The PC dan ??? menambah 24 pet dan 31 bar baru. Present Shop baru memungkinkan pemain menukar present dengan Rainbow Egg dan Super Lucky Throws. Ada juga 9 badge baru.",
      "en": "New arenas The Motherboard, The Desktop, The PC and ??? add 24 pets and 31 new bars. The new Present Shop lets players spend presents on a Rainbow Egg and Super Lucky Throws. There are also 9 new badges."
+    }
+   }
+  ],
+  "tiny-snipers": [
+   {
+    "id": "1583514401544784802",
+    "waktu": "2026-12-18T16:00:53.603Z",
+    "url": "https://www.roblox.com/events/7304827009805451907",
+    "jenis": "update",
+    "judul": {
+     "id": "Mode Snowball Fight dan Cane Shop hadir di Tiny Snipers",
+     "en": "Snowball Fight mode and Cane Shop arrive in Tiny Snipers"
+    },
+    "isi": {
+     "id": "Mode Snowball Fight masuk voting: dua kali terkena lemparan berarti tersingkir. Candy Canes bisa dikumpulkan di match dan dipakai di CANE SHOP untuk Peppermint, skin sniper candy, dan tiga tampilan baru.",
+     "en": "Snowball Fight is a new mode on the vote, where two hits eliminate you. Candy Canes can be collected in matches and spent at the CANE SHOP on Peppermint, a candy sniper skin, and three new looks."
     }
    }
   ],
@@ -3157,6 +3379,34 @@
   "1581868535461544071": "14531925debc",
   "1583891818008216799": "35619b26cc02",
   "1583574785294835594": "e9326e3f3145",
-  "1583964644967005418": "793e6146782e"
+  "1583964644967005418": "793e6146782e",
+  "1583976901087592539": "28e1ea07bb55",
+  "1583976808464916595": "e1d60d5f2ab3",
+  "1583982382762648123": "70cb189ef2a2",
+  "1583982418502448805": "950002a22c54",
+  "1583974739825801270": "ae076ff7fcf4",
+  "1583574589132177309": "ae747d9397e9",
+  "1583514401544784802": "6eb0501ba172",
+  "1583861465088991031": "99183f9bc33f",
+  "1583514176717015001": "60ebc10b5cac",
+  "1582823567497585916": "950ebe54e268",
+  "1583906912658172730": "e7f8b7cddc89",
+  "1582774383859958814": "98a32ffb72ca",
+  "1583982261043472828": "2c14af534099",
+  "1583967343556758441": "645c3d726c3e",
+  "1581828138622042313": "1463cbf07bdc",
+  "1583544399702251557": "81ced2b01551",
+  "1583589866728780656": "b5e14a0ff4ae",
+  "1583891678450870218": "ddd78f54bd4f",
+  "1582487617201524622": "bd0961a92af8",
+  "1583937187236634046": "8b070aa2ae79",
+  "1583891747979845981": "5cbd41ea8f56",
+  "1583529446168998605": "16e66406e924",
+  "1583891835956063921": "365d2e6696ff",
+  "1583982305394497721": "1a99d0d5adad",
+  "1583604905552612230": "d94af2439871",
+  "1583891774907591276": "f768b51c8337",
+  "1582135100148303177": "a0c67ba450a8",
+  "1583070626338311229": "1bdbfa528176"
  }
 }
