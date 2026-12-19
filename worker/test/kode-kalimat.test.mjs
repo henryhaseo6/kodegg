@@ -32,3 +32,14 @@ test("bukan kode game: keadaan kode, kode kreator, undangan, private server, dan
     'The old code "WINTER" is gone, use code "WINTER" no more', "Read the code of conduct", "The code in the game was rewritten",
   ]) assert.deepEqual(kodeDiKalimat(t), [], t);
 });
+
+test("butir daftar promosi bukan judul daftar kode (event Jump to Animals, issue #14)", () => {
+  const jump = "ADMIN ABUSE🤯\nEXCLUSIVE ANIMALS\n-NEW CODES\n-EXCLUSIVE ANIMALS\n-EGG DROPS\n-FREE PRESENTS\n-BOOSTS";
+  for (const t of [jump, jump.replace(/^-/gm, "- "), jump.replace(/^-/gm, "• ")]) {
+    const r = kodeDariPengumuman(t, { asal: "Roblox #event" });
+    assert.deepEqual([r.kode, r.polos, r.mungkin, r.mirip], [[], undefined, undefined, undefined], t);
+  }
+  // Judul sungguhan tetap terbaca, juga yang bertanda butir tapi kodenya menjorok.
+  for (const t of ["NEW CODES\n- SNOWFALL26\n- WINTERGIFT", "**NEW CODES**\nSNOWFALL26\nWINTERGIFT", "• New Codes\n   - SNOWFALL26\n   - WINTERGIFT", "--- NEW CODES ---\nSNOWFALL26\nWINTERGIFT"])
+    assert.deepEqual(kodeDariPengumuman(t).kode.map((k) => k.code), ["SNOWFALL26", "WINTERGIFT"], t);
+});

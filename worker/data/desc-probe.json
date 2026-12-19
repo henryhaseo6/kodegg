@@ -45008,7 +45008,7 @@
   "came": {
    "tulis": "came",
    "pertama": 1787360712457,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-19"
   },
   "stopped": {
    "tulis": "stopped",
@@ -68310,7 +68310,7 @@
   "falls": {
    "tulis": "falls",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-19"
   },
   "apart": {
    "tulis": "apart",
@@ -87945,7 +87945,7 @@
   "came": {
    "tulis": "came",
    "pertama": 1791908001693,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-19"
   },
   "collapsed": {
    "tulis": "collapsed",
@@ -88997,7 +88997,7 @@
   "falls": {
    "tulis": "falls",
    "pertama": 1792515927744,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-19"
   },
   "peel": {
    "tulis": "Peel",
@@ -90507,7 +90507,7 @@
   "came": {
    "tulis": "came",
    "pertama": 1792753517276,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-19"
   },
   "invading": {
    "tulis": "invading",
@@ -94594,6 +94594,41 @@
    "tulis": "WINTERFALLS",
    "pertama": 1797088045947,
    "terakhir": "2026-12-19"
+  },
+  "targets": {
+   "tulis": "targets",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "himself": {
+   "tulis": "himself",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "helper": {
+   "tulis": "Helper",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "newer": {
+   "tulis": "newer",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "northern": {
+   "tulis": "Northern",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "wear": {
+   "tulis": "WEAR",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "krampusnight": {
+   "tulis": "KRAMPUSNIGHT",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
   }
  },
  "wheelie-a-kukirin-escooter-simulator": {
@@ -95245,7 +95280,7 @@
   "falls": {
    "tulis": "falls",
    "pertama": 1794665093740,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-19"
   }
  },
  "hoop-jam": {
@@ -103599,6 +103634,11 @@
    "tulis": "birthday",
    "pertama": 1797088045947,
    "terakhir": "2026-12-19"
+  },
+  "haircuts": {
+   "tulis": "Haircuts",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
   }
  },
  "hitblox": {
@@ -111119,6 +111159,149 @@
   "tidy": {
    "tulis": "tidy",
    "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "build-a-wrestling-show": {
+  "promotion": {
+   "tulis": "promotion",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "backyard": {
+   "tulis": "backyard",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "unpack": {
+   "tulis": "unpack",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "familiar": {
+   "tulis": "familiar",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "wrestlers": {
+   "tulis": "wrestlers",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "customisation": {
+   "tulis": "customisation",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "trons": {
+   "tulis": "trons",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "entrances": {
+   "tulis": "entrances",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "promo": {
+   "tulis": "promo",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "attire": {
+   "tulis": "attire",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "moveset": {
+   "tulis": "moveset",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "discussions": {
+   "tulis": "DISCUSSIONS",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "welcome26": {
+   "tulis": "WELCOME26",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  }
+ },
+ "catch-and-ride-a-sandworm": {
+  "shards": {
+   "tulis": "shards",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "sandworm": {
+   "tulis": "Sandworm",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "lure": {
+   "tulis": "Lure",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "sandworms": {
+   "tulis": "sandworms",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "thumpers": {
+   "tulis": "thumpers",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "causing": {
+   "tulis": "causing",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "pixel-smash": {
+  "bugfixes": {
+   "tulis": "BUGFIXES",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  },
+  "pixel-art": {
+   "tulis": "pixel-art",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "rack": {
+   "tulis": "Rack",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "booster": {
+   "tulis": "booster",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "all-star": {
+   "tulis": "All-Star",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "recover": {
+   "tulis": "recover",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "shield": {
+   "tulis": "shield",
+   "pertama": 1797693286858,
+   "terakhir": "2026-12-19"
+  },
+  "taunt": {
+   "tulis": "taunt",
+   "pertama": 1797693286858,
    "terakhir": "2026-12-19"
   }
  }

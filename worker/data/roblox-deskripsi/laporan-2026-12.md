@@ -2097,3 +2097,29 @@ Versi 2026-12-19 14:33 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Teks adalah narasi cerita tanpa kode redeem yang bisa diketik.
 
+## 2026-12-19 15:15 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 5
+
+**Kode baru putaran ini:**
+- **KRAMPUSNIGHT** · Arise Crossover — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Arise Crossover · 3509 pemain · [deskripsi](https://www.roblox.com/games/87039211657390/)
+Versi 2026-12-19 15:02 UTC · berubah +7/−7 baris
+  + `ARISE CROSSOVER | KRAMPUS NIGHT 😈 + PIXEL GATE 🎮`
+  + `😈 KRAMPUS NIGHT (Part 2): new mode Krampus Hunt! Pick your targets and face the Krampus himself`
+  + `👑 Craft the YULE MONARCH with Snowflakes`
+  + `🎅 Santa's Helper: help newer players for the Northern Lights aura`
+  + `🎮 NEW: PIXEL GATE: Solo Leveling battles in pixel art, the endless Gate Tower and 8 Pixel shadows to WEAR`
+  + `❄️ Still live: 3 Christmas islands, Gift Rush, Blizzard Trial, WINTER PASS`
+  + `🎁 CODES: KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOO`
+  − `ARISE CROSSOVER | CHRISTMAS UPDATE: WINTER FALLS 🎄`
+  − `❄️ LIVE EVENT at the update hour: The Night Krampus Came. Be online for the First Snow title and hat!`
+  − `🏝️ 3 Christmas islands with new shadows, elites and bosses`
+  − `🎁 2 new modes: Gift Rush and Blizzard Trial (AFK Mode too)`
+  − `❄️ Snowflakes: Frost Road, Yule Tree, Yule Shop and the 120-level WINTER PASS`
+  − `👊 Island 36: Ogre's Arena + higher caps: Rank USR/USR+, Accessories Lv 200, Dungeons up to MSR+`
+  − `🎁 CODES: WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTF`
+Kode:
+- BARU · **KRAMPUSNIGHT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **WINTERFALLS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
