@@ -32,6 +32,10 @@ export const SERVER_RESMI = [
   { guildId: "1216386578856022066", game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X", invite: "https://discord.gg/animecrusaders" },
   { guildId: "1186570213077041233", game: "sols-rng", platform: "roblox", server: "Sol's RNG", invite: "https://discord.gg/solsrng" },
   { guildId: "1567118206815051927", game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer", invite: "https://discord.gg/ragdollsoccer" },
+  // Vikings Studio: satu server untuk Project Delta & Frontier 2086 (undangannya dicek 19 Des 2026;
+  // deskripsi servernya menyebut keduanya, dan studionya = pembuat Project Delta di Roblox).
+  // Frontier 2086 tak ada di data kita: ber-`mode` supaya kodenya tak tampil di Project Delta.
+  { guildId: "445330765891371040", game: "project-delta", platform: "roblox", server: "Vikings Community", invite: "https://discord.gg/projectdelta", mode: [{ game: "frontier-2086", kata: "frontier(?:\\s*2086)?" }, { game: "project-delta", kata: "project\\s*delta" }] },
   { guildId: "1568452897853677630", game: "voxel-wars", platform: "roblox", server: "Voxel Wars", invite: "https://discord.gg/VoxelWars" },
   { guildId: "1551684901907210300", game: "escape-huss-valley", platform: "roblox", server: "Huss Valley", invite: "https://discord.gg/hussvalleyhq" },
   { guildId: "706613146156138557", game: "driving-empire", platform: "roblox", server: "Driving Empire Community", invite: "https://discord.gg/driving" },
@@ -166,6 +170,14 @@ export const SERVER_RESMI = [
   // TLoN masih PENSIUN di src/games.mjs (tak ada sumber lain). Begitu Follow ini
   // mengirim kode pertama, cabut pensiunnya — kalau tidak, kodenya ikut diarsip.
   { guildId: "961211379472293908", game: "tlon", platform: "mobile", server: "The Legend of Neverland Global", invite: "https://discord.gg/tlonglobal" },
+  // 19 Des 2026. MLBB: server VERIFIED; Legend of Mushroom: deskripsi Google Play; Endfield &
+  // CookieRun Kingdom: direktori server Discord (discord.com/servers, "official"). BLEACH: Soul
+  // Resonance (discord.gg/EPCk8WC5D5, App Store) & Dragon Raja: ReRise (discord.gg/WWC8HCEmrz, App
+  // Store) menyusul: ID servernya terbaca dari pesan Follow pertamanya.
+  { guildId: "342452785658331137", game: "mlbb", platform: "mobile", server: "Mobile Legends: Bang Bang", invite: "https://discord.gg/mobilelegendsbangbang" },
+  { guildId: "1196745368793264128", game: "lom", platform: "mobile", server: "Legend of Mushroom", invite: "https://discord.gg/lom" },
+  { guildId: "950244160684834837", game: "endfield", platform: "mobile", server: "Arknights: Endfield Official", invite: "https://discord.gg/akendfield" },
+  { guildId: "1123003699644596285", game: "crk", platform: "mobile", server: "CookieRun: Kingdom", invite: "https://discord.gg/crkingdomen" },
   { guildId: "1504750596933030000", game: "evernight", platform: "mobile", server: "Ever Night", invite: "https://discord.com/invite/5cJWYEj5wE", komunitas: true },
 ];
 
