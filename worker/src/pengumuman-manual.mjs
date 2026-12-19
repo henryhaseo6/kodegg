@@ -324,6 +324,15 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-04T00:08:05Z", id: "1578201188971585559", teks: "**WELCOMEBACK** - 500 coins" },
     { waktu: "2026-12-18T19:03:17Z", id: "1583560305647165634", teks: "**LEAGUESOON** - 500 coins" },
   ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", masihAktif: "2026-12-18T19:05:00Z", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
+  // Project Delta — kode di #announcements (terbit sebelum Follow tersambung) dan di judul patch 0.62,
+  // disalin pemilik situs 19 Des 2026. Developer menulis halloween2026 dengan huruf kecil; situs lain
+  // mencatat HALLOWEEN2026. `masihAktif`: halaman Den yang dibuka di browser hari itu masih mencatat
+  // FREE, plsfix, dan xmas2026 ACTIVE; jumlah hadiah ketiganya juga dari sana, pengumumannya tak menyebutnya.
+  ...[
+    { waktu: "2026-12-11T21:25:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "wipe is now out and a bit of extra content is coming in a few days\nnew code: xmas2026", kode: [{ code: "xmas2026", reward: "200 Delta Bux" }] },
+    { waktu: "2026-10-09T11:34:00Z", teks: "0.62 (Free delta bux: halloween2026)\ncode: halloween2026", kode: [{ code: "halloween2026", reward: "Free delta bux" }] },
+    { waktu: "2026-08-21T18:51:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "codes for free deltabux:\n\nFREE\nplsfix", kode: [{ code: "FREE", reward: "200 Delta Bux" }, { code: "plsfix", reward: "200 Delta Bux" }] },
+  ].map((e) => ({ game: "project-delta", platform: "roblox", server: "Vikings Community #announcements", url: null, dariTeks: true, ...e })),
   // Steal an Anime Pack (Roblox) — #codes adalah channel teks biasa (tak bisa di-Follow),
   // jadi semua kodenya lewat entri manual dari screenshot pemilik situs (17 Des 2026).
   // Kode boost singkat; tiap pengumuman ditutup "All codes expire <t:…:R>" — yang
