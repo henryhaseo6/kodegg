@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-19T02:03:05.161Z",
+  "updatedAt": "2026-12-19T03:02:55.581Z",
   "counts": {
-    "active": 92,
+    "active": 93,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Traveler from the Film Reel\" Version 4.8 Preview",
+        "id": "Preview Versi 4.8 \"Pengembara dari Rol Film\""
+      },
+      "excerpt": {
+        "en": "Greetings, Trailblazer! Let's take a look at the new events coming in Version 4.8!",
+        "id": "Halo, Trailblazer! Ayo kita lihat event baru yang akan segera hadir di Versi 4.8!"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/42ae7ff764a8f20c20c6e9b4fd77a331_8866129410288619794.jpg",
+      "url": "https://www.hoyolab.com/article/47867192",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-19T03:00:07.000Z"
+    },
     {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
@@ -164,6 +180,22 @@
       "url": "https://www.hoyolab.com/article/47820217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T09:05:03.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!",
+        "id": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!"
+      },
+      "excerpt": {
+        "en": "After the Version 4.0 update, Endstate Matrix will enter its third Challenge Cycle, Nightmare's End. The challenge rules and rewards will also be updated. Check out the details on ",
+        "id": "After the Version 4.0 update, Endstate Matrix will enter its third Challenge Cycle, Nightmare's End. The challenge rules and rewards will also be updated. Check out the details on "
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ax3ab2w5b1e63q825g-1797406306402.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5956",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-16T07:33:34.000Z"
     },
     {
       "game": "gi",
@@ -708,22 +740,6 @@
       "url": "https://www.hoyolab.com/article/47758947",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T12:50:06.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Innominate Negative | Berta III",
-        "id": "Negatif Tanpa Nama | Berta III"
-      },
-      "excerpt": {
-        "en": "A genius-in-waiting shall offer a generous treat of sweets. Welcome to Terra Innominata.",
-        "id": "Kandidat jenius akan menjamumu dengan permen. Selamat datang di Terra Innominata."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
-      "url": "https://www.hoyolab.com/article/47758881",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T12:45:07.000Z"
     },
     {
       "game": "hsr",
