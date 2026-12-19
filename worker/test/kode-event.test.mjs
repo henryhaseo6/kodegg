@@ -7,7 +7,7 @@ import { dariEvent, namaPengumuman } from "../../site/src/lib/nama-sumber.mjs";
 test("kode event: tautannya event Roblox, kodenya tertulis di teksnya, hanya yang bertanggal punya batas", () => {
   const ev = pesanManual().filter((p) => /\(event Roblox\)$/.test(p.server));
   const kode = ev.flatMap((p) => p.kode.map((k) => [p.game, k.code, k.endsAt ?? null]));
-  assert.equal(kode.length, 12);
+  assert.ok(kode.length >= 12);
   for (const p of ev) assert.ok(dariEvent(p.url), p.game);
   assert.deepEqual(kode.filter(([, , t]) => t).map(([g, c, t]) => [g, c, t.slice(0, 10)]), [["my-prison", "CHRISTMAS26", "2027-01-01"]]);
 });

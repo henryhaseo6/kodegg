@@ -46,6 +46,7 @@ import { mergeWithPrevious } from "./src/archive.mjs";
 import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
 import { pilihUniverse, halamanSama, periksaDen, kodeSumberLain } from "./src/identitas-roblox.mjs";
 import { hadiahTanpaCatatan } from "./src/hadiah-den.mjs";
+import { buangSalahCatat } from "./src/salah-catat.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/roblox-codes.json");
@@ -1640,7 +1641,7 @@ async function main() {
   // codeKey `roblox-fish-it:X` yg tak pernah ada di data lama (`fish-it:X`) →
   // firstSeenAt reset ke `now` tiap run → kirim "kode baru" palsu tiap jam (bug
   // notif spam). Dedup dulu → codeKey konsisten → firstSeenAt awet.
-  const { active: freshDD, archive: freshArchDD } = dedupByUniverse(games, freshActive, freshArchive);
+  const { active: freshDD, archive: freshArchDD } = dedupByUniverse(games, buangSalahCatat(freshActive), buangSalahCatat(freshArchive));
   console.log(`Roblox Den: ${denTarik} halaman ditarik (berubah / game ramai), ${denLewat} dilewati (pakai simpanan)`);
   // ── DIAGNOSTIK STEMPEL MACET ──────────────────────────────────────────────
   // Dipasang 7 Agu 2026 karena 18 game bertahan di 12-13 jam sementara 307
@@ -1682,6 +1683,8 @@ async function main() {
     prev[k] = (prev[k] ?? []).filter((c) => !kodeNyasar.has(c.game) || !kodeSumberLain(c, kodeNyasar.get(c.game)));
     console.log(`[identitas] ${n - prev[k].length} kode ${k} milik game lain dibuang (${[...kodeNyasar.keys()].join(", ")})`);
   }
+  // Yang sudah dicek manusia bukan kode game itu (salah-catat.mjs) ikut dibuang dari simpanan.
+  for (const k of ["active", "archive"]) if (prev[k]) prev[k] = buangSalahCatat(prev[k]);
   const { active, archive: fullArchive, newlyArchived } = mergeWithPrevious(freshDD, freshArchDD, prev, covered, now, {
     sumberBaru,
     // Kode yang lenyap dari halaman sumber tanpa vonis expired ditahan 7 hari

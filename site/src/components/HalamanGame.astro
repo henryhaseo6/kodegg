@@ -186,7 +186,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                   <p>{c.panduan.ket[lang]}</p>
                   <table><tbody>
                     {c.panduan.daftar.map((p) => (
-                      <tr><th scope="row"><a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a></th><td>{p[lang][0].toUpperCase() + p[lang].slice(1)}. {id ? "Oleh" : "By"} {p.oleh}, {new Date(`${p.waktu}-15T00:00:00Z`).toLocaleDateString(id ? "id-ID" : "en-GB", { month: "short", year: "numeric" })}.</td></tr>
+                      <tr><th scope="row"><a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a></th><td>{p[lang][0].toUpperCase() + p[lang].slice(1)}. {id ? "Oleh" : "By"} {p.oleh[lang] ?? p.oleh}{p.waktu && `, ${new Date(`${p.waktu}-15T00:00:00Z`).toLocaleDateString(id ? "id-ID" : "en-GB", { month: "short", year: "numeric" })}`}.</td></tr>
                     ))}
                   </tbody></table>
                 </section>
