@@ -130,7 +130,7 @@ export default {
       en: "Abilities of 33 banner units, buffs of 27 gear items, pack contents and dungeon drop priorities.",
     },
   },
-  diperbarui: "2026-12-19T09:23:00Z",
+  diperbarui: "2026-12-19T19:02:00Z",
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
@@ -141,12 +141,14 @@ export default {
     en: ["Update 5.5", "The developer promised new zones and a new dungeon with a RAID MODE. It was first planned for 13 or 16 December, but no release had been announced by 19 December. On 16 December the team was still asking players for zone, dungeon and raid ideas."],
   },
   ejaan: [
+    { kode: "NemesisWasHere", id: "satu kata, dengan N, W, dan H besar", en: "one word, with a capital N, W and H" },
+    { kode: "BUUBACY", id: "semuanya huruf besar, dengan dua huruf U di awal", en: "all in capital letters, with a double U near the start" },
     { kode: "DugeonSummon", id: "tertulis Dugeon, tanpa huruf n sebelum g", en: "written as Dugeon, without an n before the g" },
     { kode: "UPDATE5", id: "semuanya huruf besar", en: "all in capital letters" },
   ],
   ditolak: {
-    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Tombol CODES juga ada di dalam dungeon.",
-    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The 12 December codes came without an end date, so redeem them as soon as you can. The CODES button is available inside dungeons too.",
+    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Dua kode 19 Desember cuma berlaku 3 hari, dan kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Kalau kode barunya ditolak, pindah ke server lain, karena kode itu baru aktif sesudah server di-restart. Tombol CODES juga ada di dalam dungeon.",
+    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The two 19 December codes last only 3 days, and the 12 December codes came without an end date, so redeem them as soon as you can. If a new code is rejected, switch servers, because it only works after the server restart. The CODES button is available inside dungeons too.",
   },
   angka: [
     {
@@ -259,6 +261,9 @@ export default {
     en: ["Summarised from the update logs and announcements on the", "official Steal an Anime Pack Discord"],
   },
   update: [
+    { waktu: "2026-12-19T18:51:00Z", kode: ["NemesisWasHere", "BUUBACY"],
+      id: ["Dua kode Divinity Spins", "Totalnya 12 Divinity Spins. Keduanya aktif sesudah server di-restart dan cuma berlaku 3 hari."],
+      en: ["Two Divinity Spins codes", "12 Divinity Spins in total. Both work after the server restart and last only 3 days."] },
     { waktu: "2026-12-16T09:32:00Z", kode: [],
       id: ["UPDATE PATCH: boost tiap Rabu", "Setiap Rabu sekarang ada boost sepanjang hari, sementara Mini AA ditiadakan. Limited Shop bisa dibuka dari dalam dungeon, dan UNIVERSAL SHARDS lebih sering jatuh."],
       en: ["UPDATE PATCH: Wednesday boosts", "Every Wednesday now has boosts for the whole day, while the Mini AA is on hold. The Limited Shop can be opened inside dungeons, and UNIVERSAL SHARDS drop more often."] },
