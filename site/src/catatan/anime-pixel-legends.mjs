@@ -16,7 +16,7 @@ export default {
       en: "The official tier list, summon prices, pity, raid drop rates and auction rules for Anime Pixel Legends.",
     },
   },
-  diperbarui: "2026-12-19T09:05:00Z",
+  diperbarui: "2026-12-19T12:42:00Z",
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
@@ -24,8 +24,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-20T12:00:00Z",
-      id: ["Update besar Sabtu, 19 Desember", "Update Natal keluar bersama Auction House yang dirombak. Cara lelang ditangani berubah, dan beberapa batasan yang dikeluhkan pemain dicabut."],
-      en: ["Big update on Saturday, 19 December", "The Christmas update arrives together with a reworked Auction House. Auctions will be handled differently, and some limits players complained about will go."],
+      id: ["PIXELMAS & RANKED ARENA! keluar Sabtu malam", "Update Natal dijadwalkan 19 Desember pukul 23.00 WIB. Isinya skin Natal, Krampus Raid, Daily Quests, Frost Crystals, Ranked Arena, Winter Pets, Pet Charms baru, dan Auction House yang dirombak."],
+      en: ["PIXELMAS & RANKED ARENA! arrives on 19 December", "The Christmas update is scheduled for 16:00 UTC. It brings Christmas skins, the Krampus Raid, Daily Quests, Frost Crystals, a Ranked Arena, Winter Pets, new Pet Charms and the reworked Auction House."],
     },
     {
       sampai: "2026-12-30T00:00:00Z",
