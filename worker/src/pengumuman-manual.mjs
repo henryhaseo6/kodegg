@@ -34,8 +34,8 @@
 //   batas     (opsional, per kode) kuota kode itu: jumlahnya, true = "terbatas" tanpa angka,
 //             null = tanpa batas walau kode lain di pengumuman yang sama berkuota
 //   masihAktif (opsional) kapan kodenya terakhir TERLIHAT masih tercantum di daftar kode aktif
-//             resmi (channel yang adminnya menghapus kode mati) → selama 14 hari badge CEK DULU
-//             dari situs lain tak dipakai
+//             resmi (channel yang adminnya menghapus kode mati), atau dicek manual di browser →
+//             selama 14 hari badge CEK DULU dari situs lain tak dipakai
 //   mati      (opsional) DIKETAHUI sudah mati walau tanpa tanggal (kupon "first
 //             5,000 only" berbulan-bulan lalu) → langsung ke arsip
 //   matikanSumber (opsional) developer mematikan SEMUA kode gamenya saat itu (game ditutup /
@@ -510,6 +510,17 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-13T04:38:00Z", kanal: "updates", teks: "Code: HOTFIX1 bigger code around 5K likes.", kode: ["HOTFIX1"] },
     { waktu: "2026-12-12T16:58:00Z", kanal: "updates", teks: "Use code: RELEASE(this code doesn't require a level, but future ones will)", kode: ["RELEASE"] },
   ].map(({ kanal, kode, ...e }) => ({ game: "grimwilds", platform: "roblox", server: `Grimwilds #${kanal}`, dariTeks: true, ...e, kode: kode.map((code) => ({ code })) })),
+  // Voxel Wars — #🎁┃codes, disalin pemilik situs 19 Des 2026 (waktu lokal GMT+4). Kelimanya tanpa
+  // batas waktu dan tanpa hadiah. `masihAktif`: hari itu juga halaman Roblox Den yang dibuka manual
+  // di browser masih mencatat kelimanya ACTIVE; CEK DULU di HOLIDAY & CLANS cuma datang dari salinan
+  // basi yang disajikan Den ke bot (kodenya "hilang" sejam setelah tercatat).
+  ...[
+    { waktu: "2026-12-14T12:01:00Z", teks: "HOLIDAY" },
+    { waktu: "2026-12-10T12:29:00Z", teks: "CLANS" },
+    { waktu: "2026-11-28T15:58:00Z", teks: "HIGHTIDE" },
+    { waktu: "2026-11-19T11:05:00Z", teks: "new code\nFREESCRAP", code: "FREESCRAP" },
+    { waktu: "2026-11-18T10:06:00Z", teks: "Use code \"WARFRONT\" for a surprise", code: "WARFRONT" },
+  ].map(({ code, ...e }) => ({ game: "voxel-wars", platform: "roblox", server: "Voxel Wars #codes", url: null, dariTeks: true, masihAktif: "2026-12-19T08:38:00Z", ...e, kode: [{ code: code ?? e.teks }] })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
