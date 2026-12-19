@@ -160,6 +160,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Juga bila masa berlakunya tak disebut di teks (game mobile: sering hanya di banner).
   const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward && BAHASA_SITUS.has(resmi.bahasa ?? "en")) || (asal?.platform === "mobile" && kode.every((k) => !k.endsAt && !k.permanen)));
   const gambar = resmi.konteks && perluOcr ? gambarPesan(m).length : 0;
+  // Kata biasa yang dilabeli kode ("codes for free deltabux:" + "FREE", "plsfix") → email, tak
+  // dipasang. Dicatat sesudah `perluOcr` supaya salah duga di sini tak menghentikan OCR gambarnya.
+  for (const x of resmi.polos ?? []) if (!kenal?.has(x.toLowerCase()) && !kode.some((k) => k.code.toLowerCase() === x.toLowerCase())) ragu.push({ code: x, alasan: "kata biasa yang ditulis sebagai kode, jadi tidak dipasang otomatis" });
   return {
     id: m.id,
     waktu: m.timestamp ?? null,

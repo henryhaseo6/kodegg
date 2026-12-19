@@ -215,3 +215,20 @@ test("Vikings Community: pengumuman Frontier 2086 tak masuk Project Delta", asyn
   assert.deepEqual(kode(pesan("New code: WINTERLOOT26")), [["project-delta", "WINTERLOOT26"]], "tanpa nama game → game utama server");
   assert.deepEqual(kode(pesan("Frontier 2086 is live! Use code: FRONTIER26GO")).filter(([g]) => g === "project-delta"), []);
 });
+
+test("kata biasa yang dilabeli kode ditahan dan diemailkan, tak dipasang (Project Delta FREE & plsfix)", async () => {
+  const { catatPesan } = await import("../baca-discord.mjs");
+  const { perluCek } = await import("../src/alarm-kode-discord.mjs");
+  const now = Date.parse("2026-12-19T13:00:00Z");
+  const pesan = (teks, kenal = []) => catatPesan({ id: "1583786790748291094", timestamp: "2026-12-19T12:00:00Z", content: teks, author: { username: "Vikings Community #📢╎announcements" }, message_reference: { guild_id: "445330765891371040", channel_id: "1", message_id: "2" } }, new Map([["project-delta", new Map(kenal.map((k) => [k, "aktif"]))]]));
+  const baca = (teks, kenal) => { const p = pesan(teks, kenal); return [p.kode.map((k) => k.code), (p.ragu ?? []).map((r) => r.code)]; };
+  const daftar = "update in around 10 minutes\nwiping now\ncodes for free deltabux:\n\nFREE\nplsfix";
+  assert.deepEqual(baca(daftar), [[], ["FREE", "plsfix"]]);
+  assert.equal(perluCek([pesan(daftar)], now)[0].alasan.length, 2, "jadi email");
+  assert.deepEqual(baca(daftar, ["free", "plsfix"]), [[], []], "yang sudah tercatat tak diemailkan lagi");
+  assert.deepEqual(baca("codes for free gems:\nWINTER26\nplsfix"), [["WINTER26"], ["plsfix"]]);
+  assert.deepEqual(baca("new codes: plsfix, freebie"), [[], ["plsfix", "freebie"]]);
+  assert.deepEqual(baca("Use code FREE"), [[], ["FREE"]]);
+  // Yang bukan kode tak boleh jadi email.
+  for (const x of ["@everyone Try the code below:\n:point_down:", "Expired codes:\nFREE\nplsfix", "* Codes\n* Index\n* Tourney Of Power", "Error code: server", "New codes:\nsoon", "codes will be posted here", "Use code below to claim"]) assert.deepEqual(baca(x), [[], []], x);
+});
