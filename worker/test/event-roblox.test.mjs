@@ -70,3 +70,11 @@ test("jadwal di situs: yang lewat tak tampil, jam WIB & UTC", () => {
   assert.equal(waktuJadwal("2026-12-26T14:00:57Z", "id"), "Sabtu, 26 Desember 2026 pukul 21.00 WIB");
   assert.equal(waktuJadwal("2026-12-26T14:00:57Z", "en"), "Saturday, 26 December 2026 at 14:00 UTC");
 });
+
+test("API event: dimulai dari UMUR_BACA_HARI hari lalu, bukan dari event terlama", async () => {
+  const { API } = await import("../src/event-roblox.mjs");
+  const { UMUR_BACA_HARI } = await import("../src/update-resmi.mjs");
+  const now = Date.parse("2026-12-19T17:00:00Z"), u = new URL(API(6931042565, now));
+  assert.equal(u.searchParams.get("fromUtc"), new Date(now - UMUR_BACA_HARI * 864e5).toISOString());
+  assert.match(u.pathname, /\/6931042565\//);
+});

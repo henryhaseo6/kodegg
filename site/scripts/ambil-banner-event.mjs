@@ -30,7 +30,12 @@ async function ambil(url, jenis = "json") {
 }
 for (const [id, c] of semuaCatatan()) {
   if (!games[id]?.universeId || (pilih.length && !pilih.includes(id))) continue;
-  const event = (await ambil(`https://apis.roblox.com/virtual-events/v1/universes/${games[id].universeId}/virtual-events?limit=50`)).data ?? [];
+  const event = []; // urut dari yang terlama, jadi semua halamannya perlu dibaca
+  for (let kursor = ""; ; ) {
+    const hal = await ambil(`https://apis.roblox.com/virtual-events/v1/universes/${games[id].universeId}/virtual-events?limit=100${kursor && `&cursor=${encodeURIComponent(kursor)}`}`);
+    event.push(...(hal.data ?? []));
+    if (!(kursor = hal.nextPageCursor)) break;
+  }
   const cocok = c.update.filter((u) => u.besar).map((u) => [u, eventTerdekat(event, u.waktu)]).filter(([, e]) => e?.thumbnails?.length && !LEWATI.has(String(e.id)));
   rmSync(join(SITUS, "public/assets/event", id), { recursive: true, force: true }); delete peta[id];
   if (!cocok.length) { console.log(`${id}: tak ada banner`); continue; }

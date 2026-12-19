@@ -12,7 +12,10 @@ import { idSitus } from "./situs-resmi.mjs";
 import { UMUR_BACA_HARI, sidik } from "./update-resmi.mjs";
 
 const JAM = 36e5, HARI = 24 * JAM;
-const API = (universeId) => `https://apis.roblox.com/virtual-events/v1/universes/${universeId}/virtual-events?limit=50`;
+// API-nya mengurutkan dari event TERLAMA, 50 per halaman: game dengan lebih dari 50 event (Volleyball
+// Legends punya 98) cuma terbaca event lamanya. `fromUtc` membuang event yang sudah selesai sebelum
+// tanggal itu, jadi yang baru & yang dijadwalkan selalu muat di halaman pertama.
+export const API = (universeId, now = Date.now()) => `https://apis.roblox.com/virtual-events/v1/universes/${universeId}/virtual-events?limit=50&fromUtc=${new Date(now - UMUR_BACA_HARI * HARI).toISOString()}`;
 const UA = { headers: { "user-agent": "KodeGGBot/1.0 (+https://kodegg.com)" } };
 export const UTAMA = 150; // game teramai: dibaca tiap jam
 export const PUTARAN = 12; // sisanya bergiliran, jadi semuanya terbaca dua kali sehari
@@ -70,7 +73,7 @@ export async function bacaEvent(games, lama, { catatan = {}, now = Date.now(), a
     while (!henti && i < antre.length) {
       const g = antre[i++];
       try {
-        const r = await ambil(API(g.universeId), { ...UA, signal: AbortSignal.timeout(15_000) });
+        const r = await ambil(API(g.universeId, now), { ...UA, signal: AbortSignal.timeout(15_000) });
         if (r.status === 429) { henti = true; gagal++; continue; }
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         const x = uraiEvent(g.id, (await r.json()).data, { now, nama: games[g.id].name });
