@@ -74,7 +74,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...game.jejak, { label: N, href: kodePath }, { label: sub === "update" ? (id ? "Update" : "Updates") : id ? "Panduan" : "Guide" }]} />
   <main id="main" class:list={["gp", "hg", { "gp-rbx": game.roblox }]}>
     <section class="gp-hero">
-      <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />
+      {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
       <div class="gp-ttl">
         <h1>{h1}</h1>
         <span class="gp-sub"><span class="gp-tag">{game.tag}</span>{" "}{id ? "diperbarui " : "updated "}<time datetime={ubah}>{tgl(ubah)}</time></span>
