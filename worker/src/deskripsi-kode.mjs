@@ -183,6 +183,57 @@ function sejakKode({ kode, lama, probeGame, probeMulai, versiSejak }) {
   return { sejak: versiSejak };
 }
 
+const KUTIP = /^(.{0,40}?)["“'‘`]([^"“”'‘’`]{1,50})["”'’`](.*)$/u;
+const TAK_BERLAKU = /\b(?:expired?|no longer|invalid|ended|previous|old)\b/i;
+const CONTOH = new Set("code codes yourcode here kode name username".split(" "));
+/**
+ * Kode yang diragukan AI padahal SEPOLA dengan kode lain: satu deret baris berturut-turut yang
+ * berbentuk sama (`Use "…" to …`) dan minimal 3 di antaranya sudah diterima. Kasus nyata 19 Des
+ * 2026: `Use "X" to get X Chat Title` (AURA X) dianggap placeholder walau petunjuknya memuat
+ * contoh persis itu, sehingga kode yang sudah tampil sejak 15 Des hilang dari situs. Deretnya
+ * harus bersambung: judul seperti "Expired codes:" memutusnya. Murni.
+ * @returns {Array<{kode:string, hadiah:string}>}
+ */
+export function kodeSepola(teks, diterima = [], ragu = []) {
+  if (diterima.length < 3 || !ragu.length) return [];
+  const baris = String(teks ?? "").split(/\r?\n/).filter((l) => l.trim()).map((l) => {
+    const m = KUTIP.exec(l.trim());
+    return m ? { pola: m[1].trim().toLowerCase().replace(/\s+/g, " "), kode: m[2].trim(), sisa: m[3] } : null;
+  });
+  const hasil = [];
+  for (let i = 0; i < baris.length; ) {
+    let j = i + 1;
+    if (baris[i]) while (baris[j] && baris[j].pola === baris[i].pola) j++;
+    const deret = baris.slice(i, j);
+    if (baris[i] && deret.filter((b) => diterima.includes(b.kode)).length >= 3) {
+      for (const b of deret) {
+        if (!ragu.includes(b.kode) || TAK_BERLAKU.test(b.sisa) || CONTOH.has(b.kode.toLowerCase()) || hasil.some((x) => x.kode === b.kode)) continue;
+        hasil.push({ kode: b.kode, hadiah: b.sisa.replace(/^\s*(?:to\s+get|to|for|→|=|:|-|–|—)\s+/i, "").replace(/[\s!.]+$/, "").slice(0, 160).trim() });
+      }
+    }
+    i = j;
+  }
+  return hasil;
+}
+
+/**
+ * Terapkan kodeSepola ke hasil yang SUDAH tersimpan (deskripsinya tak berubah, jadi tak akan
+ * dibaca ulang AI). `sejakDari(game, kode)` = kapan kode itu pertama tertulis. Murni.
+ */
+export function perbaikiRagu(kodeAi, terkini, sejakDari = () => null) {
+  const hasil = { ...(kodeAi?.hasil ?? {}) }, naik = [];
+  for (const [game, h] of Object.entries(hasil)) {
+    if (!h.ragu?.length || terkini[game]?.sidik !== h.sidik) continue;
+    const baru = kodeSepola(terkini[game].teks, (h.kode ?? []).map((k) => k.kode), h.ragu);
+    if (!baru.length) continue;
+    const { ragu, catatan, ...sisa } = h;
+    const tinggal = ragu.filter((k) => !baru.some((b) => b.kode === k));
+    hasil[game] = { ...sisa, kode: [...h.kode, ...baru.map((b) => ({ kode: b.kode, sejak: sejakDari(game, b.kode) ?? h.versi, ...(b.hadiah ? { hadiah: b.hadiah } : {}) }))], ...(tinggal.length ? { ragu: tinggal, ...(catatan ? { catatan } : {}) } : {}) };
+    naik.push(...baru.map((b) => ({ game, kode: b.kode })));
+  }
+  return { kodeAi: { v: 1, hasil }, naik };
+}
+
 /**
  * Periksa & terapkan hasil baca AI.
  *
@@ -234,7 +285,12 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
       return out;
     };
     const kode = saring(m.kode, "kode");
-    const ragu = saring(m.ragu, "ragu").filter((k) => !kode.includes(k));
+    let ragu = saring(m.ragu, "ragu").filter((k) => !kode.includes(k));
+    for (const x of kodeSepola(v.teks, kode, ragu)) {
+      kode.push(x.kode);
+      if (x.hadiah) hadiahDari.set(x.kode, x.hadiah);
+      ragu = ragu.filter((k) => k !== x.kode);
+    }
     const catatan = typeof m.catatan === "string" ? m.catatan.trim().slice(0, 400) : "";
     const lama = hasil[g]?.kode;
     // TEMUAN = kode yang belum ada di baca sebelumnya untuk game ini → bahan
