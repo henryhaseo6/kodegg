@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T04:08:29.735Z",
+ "updatedAt": "2026-12-19T06:15:32.658Z",
  "v": 1,
  "versi": 3,
  "update": {
@@ -138,6 +138,23 @@
     "isi": {
      "id": "Versi v9.2 akan hadir dengan AstralOp Vita dan Divine Key Feather-Decked Terminal. Event bonus A Delightful Visit From Feathers memberi kesempatan mendapat battlesuit Lone Planetfarer.",
      "en": "Version v9.2 is coming with the AstralOp Vita and the Divine Key Feather-Decked Terminal. The bonus event A Delightful Visit From Feathers offers a chance to get the battlesuit Lone Planetfarer."
+    }
+   }
+  ],
+  "hsr": [
+   {
+    "id": "1583725948933771264",
+    "waktu": "2026-12-19T05:03:18.967Z",
+    "url": "https://discord.com/channels/884849473329692723/894451265323552808/1583711304672088105",
+    "jenis": "event",
+    "sampai": "2027-02-01",
+    "judul": {
+     "id": "Event Nameless Honor di Version 4.8",
+     "en": "Version 4.8 Nameless Honor event"
+    },
+    "isi": {
+     "id": "Trailblazer dapat menaikkan level Nameless Honor untuk mendapatkan hadiah seperti Star Rail Pass dan Self-Modeling Resin. Event berlangsung dari 23 Desember 2026 hingga 1 Februari 2027 pukul 03:59 (UTC+8).",
+     "en": "Trailblazers can raise their Nameless Honor level to earn rewards such as Star Rail Passes and Self-Modeling Resins. The event runs from 23 December 2026 to 1 February 2027 at 03:59 (UTC+8)."
     }
    }
   ],
@@ -347,6 +364,14 @@
   "1583687590056431627": "104704997823",
   "1583683080936226891": "a3e90b728225",
   "1583682958601232414": "6e99a481233d",
-  "1583682958185865219": "1b6fa884f994"
+  "1583682958185865219": "1b6fa884f994",
+  "1583725935407140874": "a7ddb1378d2a",
+  "1583725935910330382": "91c1da1e7ea2",
+  "1583725948933771264": "3121bfedca05",
+  "1583715114912321580": "8062a4e22136",
+  "1583071821358563382": "d7785cd1297c",
+  "1583078600620646514": "13b18e2f3a6f",
+  "1583085533293445281": "5a60c5700bf3",
+  "1583721819867979801": "c64ebc44a043"
  }
 }
