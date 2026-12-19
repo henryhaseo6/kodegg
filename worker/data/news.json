@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T10:03:56.817Z",
+  "updatedAt": "2026-12-19T11:06:11.369Z",
   "counts": {
-    "active": 96,
+    "active": 98,
     "archived": 200
   },
   "articles": [
@@ -214,22 +214,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
-        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
-      },
-      "excerpt": {
-        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
-        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
-      "url": "https://www.hoyolab.com/article/47821413",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -249,6 +233,22 @@
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
+        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
+        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
+      },
+      "excerpt": {
+        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
+        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
+      "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
         "en": "V7.3 Known Issues & Update",
         "id": "V7.3 Perbaikan dan Optimalisasi Versi"
       },
@@ -260,6 +260,38 @@
       "url": "https://www.hoyolab.com/article/47820217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T09:05:03.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Resonator Review | Fury-Type Arsenal—Rebecca",
+        "id": "Resonator Review | Fury-Type Arsenal—Rebecca"
+      },
+      "excerpt": {
+        "en": "An Edgerunner like Lucy, though completely different in her M.O. A whimsical fireball who's always ready to raze out your troubles with her shotgun.",
+        "id": "An Edgerunner like Lucy, though completely different in her M.O. A whimsical fireball who's always ready to raze out your troubles with her shotgun."
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/yqk8vyfl64wpgixl2f-1797408556366.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5958",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-16T08:11:56.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Resonator Review | Xeno-Domain Hacking—Lucy",
+        "id": "Resonator Review | Xeno-Domain Hacking—Lucy"
+      },
+      "excerpt": {
+        "en": "An Edgerunner from the Night City. The Netrunner of her crew. With a heavy debt in her heart, she deliberately keeps a distance from people. Even those who are closest to her know ",
+        "id": "An Edgerunner from the Night City. The Netrunner of her crew. With a heavy debt in her heart, she deliberately keeps a distance from people. Even those who are closest to her know "
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/vxb9jtezmzpms1x8xz-1797406925638.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5957",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-16T07:51:49.000Z"
     },
     {
       "game": "wuwa",

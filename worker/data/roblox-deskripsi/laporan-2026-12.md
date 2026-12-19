@@ -1889,3 +1889,31 @@ Kode:
 
 **Tanpa kode & tanpa catatan (1):** RoChess (berubah +1/−0 baris)
 
+## 2026-12-19 11:11 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 9 kode · 3 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **DRAGONSCAN** · AURA X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CAPSULEDROP** · AURA X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **EXOTICPOWER** · AURA X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### AURA X · 1923 pemain · [deskripsi](https://www.roblox.com/games/140409667345323/)
+Versi 2026-12-19 11:06 UTC · berubah +3/−0 baris
+  + `Use "DRAGONSCAN" to get 3 single-use Dragon Radars`
+  + `Use "CAPSULEDROP" to get One 2X Aura Capsule`
+  + `Use "EXOTICPOWER" to 2.5X Aura For 20 Minutes`
+Kode:
+- BARU · **DRAGONSCAN** — hadiah: 3 single-use Dragon Radars — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CAPSULEDROP** — hadiah: One 2X Aura Capsule — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **EXOTICPOWER** — hadiah: 2.5X Aura For 20 Minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYXMAS** — hadiah: 3 Wrapped Gifts — ada di ARSIP (expired) di sumber → tidak tampil
+- **TRAININGDAY** — hadiah: 2 Training Wraps — ada di ARSIP (expired) di sumber → tidak tampil
+- **FRIEZAISHERE** — hadiah: 2X Aura For 10 Minutes — ada di ARSIP (expired) di sumber → tidak tampil
+- **SSJ2ISHERE** — hadiah: 2X Aura For 12 Minutes — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KAMIISHERE** — hadiah: 2X Aura For 10 Minutes — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FIRSTTALISMAN** — hadiah: Unlock Ki Talisman — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Ragu: X
+Catatan AI: "X" pada baris Chat Title adalah placeholder, bukan kode yang bisa diketik, sehingga masuk ke ragu.
+
+**Tanpa kode & tanpa catatan (2):** Mukbang Students (game baru dipantau / potret pertama) · Ragdoll City (game baru dipantau / potret pertama)
+

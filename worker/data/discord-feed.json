@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:03:51.785Z",
+ "updatedAt": "2026-12-19T11:05:58.750Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -13,13 +13,13 @@
  ],
  "lastIds": {
   "1582806347139907654": "1583746316293644341",
-  "1582830229150499087": "1583725948933771264",
-  "1583047144301006979": "1583727126652391455",
+  "1582830229150499087": "1583795766970032209",
+  "1583047144301006979": "1583799720500003009",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1583670696561873058",
   "1583100724567609525": "1583612973836935190",
   "1583708059933614231": "1583710304754335759",
-  "1583710403215630387": "1583786790748291094"
+  "1583710403215630387": "1583786966129057928"
  },
  "pesan": [
   {
@@ -3297,6 +3297,48 @@
    "platform": null,
    "server": "Vikings Community #📢╎announcements",
    "kandidat": []
+  },
+  {
+   "id": "1583786955131322390",
+   "waktu": "2026-12-19T10:03:55.442000+00:00",
+   "jenis": "follow",
+   "game": "project-delta",
+   "platform": "roblox",
+   "server": "Vikings Community #📷╎project-delta-leaks",
+   "kandidat": []
+  },
+  {
+   "id": "1583786966129057928",
+   "waktu": "2026-12-19T10:03:58.064000+00:00",
+   "jenis": "follow",
+   "game": "project-delta",
+   "platform": "roblox",
+   "server": "Vikings Community #📝╎project-delta-updates",
+   "kandidat": []
+  },
+  {
+   "id": "1583795766970032209",
+   "waktu": "2026-12-19T10:38:56.348000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1583695806907555860",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2134136644013822236 Happy Birthday, Layla! #GenshinImpact #Layla Mm... Huh? It's that late already? Did I just doze off again...? That's weird... I even had some coffee. How come it didn't do a thing...? Wait, did you say you've been wor"
+  },
+  {
+   "id": "1583799720500003009",
+   "waktu": "2026-12-19T10:54:38.943000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1583786780715651160",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2134227238207856917 🎁Zenless Zone Zero × Honkai: Star Rail Freeze Frame Fun When the trailblazing expedition swings through New Eridu, what kind of sparks will fly when folks from different worlds collide? Jump into the event and snap some fun"
   }
  ]
 }
