@@ -548,6 +548,28 @@ export const PENGUMUMAN_MANUAL = [
   // Kode OVERKILL sempat diarsip karena halaman Den kita milik OVERKILL lain (identitas-roblox.mjs).
   { game: "overkill", platform: "roblox", server: "Repotted #overkill-update-log", waktu: "2026-01-31T18:37:00Z", url: "https://discord.gg/repotted", dariTeks: true, masihAktif: "2026-12-19T13:45:00Z", teks: "New reward available for 1000 free tokens (use server code \"Repotted\")", kode: [{ code: "Repotted", reward: "1000 free tokens" }] },
   { game: "illegal-soccer", platform: "roblox", server: "Repotted #update-log", waktu: "2026-11-07T15:02:00Z", dariTeks: true, masihAktif: "2026-12-19T13:48:00Z", teks: "Use code \"Discord\" for an exclusive player card", kode: [{ code: "Discord" }] },
+  // 100 Days At Sea (Roblox): #updates Discord resminya, disalin pemilik situs 19 Des 2026 (waktu lokal GMT+4).
+  // "free Pearls" tanpa jumlah → hadiah dari sumber lain yang dipakai. TURKEY & RIVAL tercatat ACTIVE di
+  // halaman Roblox Den yang dibuka manual di browser 19 Des. Yang "expires …" sudah lewat → arsip.
+  ...[
+    ["2026-12-18T19:47:00Z", "MERRYXMAS", "Redeem `MERRYXMAS` in the Codes menu for a free Dragon Egg!", { reward: "Dragon Egg" }],
+    ["2026-12-04T19:59:00Z", "CHARMS", "Redeem CHARMS for free Pearls!"],
+    ["2026-11-20T19:58:00Z", "TURKEY", "Redeem `TURKEY` for free Pearls!", {}, { masihAktif: "2026-12-19T14:43:00Z" }],
+    ["2026-11-13T22:21:00Z", "AQUARIUM", "Redeem AQUARIUM for free Pearls!"],
+    ["2026-11-06T21:03:00Z", "CORAL", "Redeem `CORAL` in the Codes menu for free Pearls!"],
+    ["2026-10-23T18:15:00Z", "SPOOKY", "Redeem `SPOOKY` in the Codes menu for free Pearls!"],
+    ["2026-10-02T23:00:00Z", "RIVAL", "NEW CODE - RIVAL", {}, { masihAktif: "2026-12-19T14:43:00Z" }],
+    ["2026-09-11T23:00:00Z", "SKELLY", "CODE - SKELLY\nLIMITED TIME!", {}, { mati: true }],
+    ["2026-08-21T23:01:00Z", "CLASSES", "CODE - CLASSES", {}, { mati: true }],
+    ["2026-08-14T23:01:00Z", "SURVIVOR", "CODE - SURVIVOR", {}, { mati: true }],
+    ["2026-08-07T23:00:00Z", "DECORATE", "CODE - DECORATE", {}, { mati: true }],
+    ["2026-07-31T23:00:00Z", "POTION", "CODE - POTION", {}, { mati: true }],
+    ["2026-07-24T23:00:00Z", "CHAOS", "CODE - CHAOS\nLIMITED TIME!", {}, { mati: true }],
+    ["2026-07-17T23:02:00Z", "CORRUPT", "CODE - CORRUPT\nLIMITED TIME!", {}, { mati: true }],
+    ["2026-07-10T23:00:00Z", "HERO", "CODE - HERO\nLIMITED TIME!", {}, { mati: true }],
+    ["2026-07-03T23:00:00Z", "ALIENS", "CODE - ALIENS", {}, { mati: true }],
+    ["2026-06-26T23:05:00Z", "20Pearls", "CODE - 20Pearls\nLIMITED TIME!", {}, { mati: true }],
+  ].map(([waktu, code, teks, k = {}, lain = {}]) => ({ game: "100-days-at-sea", platform: "roblox", server: "100 Days at Sea #updates", url: null, dariTeks: true, waktu, teks, kode: [{ code, ...k }], ...lain })),
   // Kode dari EVENT RESMI gamenya di Roblox (baca-update.mjs → src/event-roblox.mjs), ditahan bot lalu
   // dicocokkan kata per kata dengan teks event-nya 19 Des 2026. Situs melabelinya "Event resmi"
   // dari tautannya (site/src/lib/nama-sumber.mjs). `waktu` = event itu mulai.
