@@ -10801,7 +10801,7 @@
   "infinity": {
    "tulis": "INFINITY",
    "pertama": 1785996161549,
-   "terakhir": "2026-12-05",
+   "terakhir": "2026-12-19",
    "n": 1,
    "awal": true
   },
@@ -22869,6 +22869,11 @@
   "cups": {
    "tulis": "cups",
    "pertama": 1796879209332,
+   "terakhir": "2026-12-19"
+  },
+  "squads": {
+   "tulis": "Squads",
+   "pertama": 1797689356313,
    "terakhir": "2026-12-19"
   }
  },
@@ -47502,6 +47507,21 @@
    "tulis": "Paris",
    "pertama": 1797084361352,
    "terakhir": "2026-12-19"
+  },
+  "seattle": {
+   "tulis": "Seattle",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "reindeer": {
+   "tulis": "Reindeer",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "griffin": {
+   "tulis": "Griffin",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
   }
  },
  "steal-a-brainrot": {
@@ -64493,7 +64513,7 @@
   "infinity": {
    "tulis": "infinity",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-19"
   },
   "appear": {
    "tulis": "appear",
@@ -68018,7 +68038,7 @@
   "infinity": {
    "tulis": "Infinity",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-05"
+   "terakhir": "2026-12-19"
   },
   "references": {
    "tulis": "references",
@@ -76812,7 +76832,7 @@
   "squads": {
    "tulis": "squads",
    "pertama": 1788311097607,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-19"
   },
   "composition": {
    "tulis": "composition",
@@ -97519,7 +97539,7 @@
   "squads": {
    "tulis": "SQUADS",
    "pertama": 1794103507828,
-   "terakhir": "2026-12-10"
+   "terakhir": "2026-12-19"
   },
   "update1": {
    "tulis": "UPDATE1",
@@ -98541,6 +98561,46 @@
   "umbra": {
    "tulis": "Umbra",
    "pertama": 1796472386888,
+   "terakhir": "2026-12-19"
+  },
+  "sanctum": {
+   "tulis": "SANCTUM",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "argus": {
+   "tulis": "Argus",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "twin": {
+   "tulis": "twin",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "griffins": {
+   "tulis": "griffins",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "medusa": {
+   "tulis": "Medusa",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "arcanist": {
+   "tulis": "ARCANIST",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "crowned": {
+   "tulis": "CROWNED",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "trio": {
+   "tulis": "Trio",
+   "pertama": 1797689356313,
    "terakhir": "2026-12-19"
   }
  },
@@ -100082,6 +100142,11 @@
    "tulis": "SUNKEN",
    "pertama": 1796483200779,
    "terakhir": "2026-12-12"
+  },
+  "jingle": {
+   "tulis": "JINGLE",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
   }
  },
  "clover-adventure": {
@@ -110267,6 +110332,11 @@
    "tulis": "evolves",
    "pertama": 1797656881946,
    "terakhir": "2026-12-19"
+  },
+  "crystal": {
+   "tulis": "crystal",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
   }
  },
  "caser": {
@@ -110571,6 +110641,436 @@
    "tulis": "experiences",
    "pertama": 1797685770773,
    "terakhir": "2026-12-19"
+  }
+ },
+ "motorcycle-mayhem": {
+  "insane320k": {
+   "tulis": "INSANE320K",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  },
+  "traffic-swerving": {
+   "tulis": "traffic-swerving",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "hesitate": {
+   "tulis": "hesitate",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "breakneck": {
+   "tulis": "Breakneck",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "pbrake": {
+   "tulis": "pbrake",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "siren": {
+   "tulis": "siren",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "hesi": {
+   "tulis": "Hesi",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "biking": {
+   "tulis": "Biking",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "moto": {
+   "tulis": "Moto",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "skibidi-tower-defense": {
+  "speaker": {
+   "tulis": "Speaker",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "jump-to-animals": {
+  "presses": {
+   "tulis": "presses",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "canyon": {
+   "tulis": "canyon",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "pixel-odyssey": {
+  "odyssey": {
+   "tulis": "Odyssey",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "reflexes": {
+   "tulis": "reflexes",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "unforgiving": {
+   "tulis": "unforgiving",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "gods": {
+   "tulis": "gods",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "themselves": {
+   "tulis": "themselves",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "mistake": {
+   "tulis": "mistake",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "cost": {
+   "tulis": "cost",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "distinct": {
+   "tulis": "distinct",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "discovered": {
+   "tulis": "discovered",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "acts": {
+   "tulis": "Acts",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "constellation": {
+   "tulis": "Constellation",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "umbra": {
+   "tulis": "Umbra",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "ranging": {
+   "tulis": "ranging",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "godspire": {
+   "tulis": "Godspire",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "escalating": {
+   "tulis": "escalating",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "tysmfor5klikes": {
+   "tulis": "TYSMFOR5KLIKES",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "chaos-tanks": {
+  "12-player": {
+   "tulis": "12-player",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "leader": {
+   "tulis": "leader",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "100likes": {
+   "tulis": "100LIKES",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  }
+ },
+ "supes": {
+  "2500likes": {
+   "tulis": "2500LIKES",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "serum": {
+   "tulis": "Serum",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "supes": {
+   "tulis": "SUPES",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "helicopter": {
+   "tulis": "helicopter",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "dying": {
+   "tulis": "dying",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "losing": {
+   "tulis": "losing",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "aren": {
+   "tulis": "aren",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "insured": {
+   "tulis": "insured",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "cost": {
+   "tulis": "cost",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "realistic-ragdoll-soccer": {
+  "effect": {
+   "tulis": "Effect",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "anthems": {
+   "tulis": "Anthems",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "clips": {
+   "tulis": "clips",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "ocean-life": {
+  "harbor": {
+   "tulis": "Harbor",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "seal": {
+   "tulis": "Seal",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "seagull": {
+   "tulis": "Seagull",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "shark": {
+   "tulis": "Shark",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "apex": {
+   "tulis": "apex",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "predator": {
+   "tulis": "predator",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "cachalot": {
+   "tulis": "Cachalot",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "whale": {
+   "tulis": "Whale",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "dolphin": {
+   "tulis": "Dolphin",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "noyo": {
+   "tulis": "NOYO",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "build-your-waterpark": {
+  "waterpark": {
+   "tulis": "waterpark",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "slides": {
+   "tulis": "slides",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "loops": {
+   "tulis": "loops",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "bowls": {
+   "tulis": "bowls",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "funnels": {
+   "tulis": "funnels",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "pools": {
+   "tulis": "pools",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "restaurants": {
+   "tulis": "restaurants",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "turbo": {
+   "tulis": "turbo",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "lazy": {
+   "tulis": "lazy",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "guests": {
+   "tulis": "Guests",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "ambulance": {
+   "tulis": "ambulance",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "visitors": {
+   "tulis": "visitors",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "cookie-playground": {
+  "squish": {
+   "tulis": "Squish",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "stretch": {
+   "tulis": "stretch",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "soft": {
+   "tulis": "soft",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "cookies": {
+   "tulis": "cookies",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "bake": {
+   "tulis": "Bake",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "hammers": {
+   "tulis": "hammers",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "magnets": {
+   "tulis": "magnets",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "trampolines": {
+   "tulis": "trampolines",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "cookie": {
+   "tulis": "Cookie",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  },
+  "discoveries": {
+   "tulis": "discoveries",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "surprise": {
+   "tulis": "Surprise",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "milk": {
+   "tulis": "Milk",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "hail": {
+   "tulis": "Hail",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "royal": {
+   "tulis": "Royal",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19"
+  },
+  "freespin": {
+   "tulis": "FREESPIN",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
+  },
+  "merry2026": {
+   "tulis": "MERRY2026",
+   "pertama": 1797689356313,
+   "terakhir": "2026-12-19",
+   "sudahPunya": true
   }
  }
 }

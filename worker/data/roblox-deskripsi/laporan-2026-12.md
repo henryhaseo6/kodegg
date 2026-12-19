@@ -1951,3 +1951,136 @@ Catatan AI: UPDATE AT 1.5M LIKES adalah target like, bukan kode.
 
 **Tanpa kode & tanpa catatan (2):** Ohio (game baru dipantau / potret pertama) · WRONG WAY! (berubah +10/−7 baris)
 
+## 2026-12-19 14:09 UTC — API (claude-haiku-5-5)
+Dibaca 13 deskripsi · 14 kode · 14 kode baru · 2 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **JINGLE** · +1 Bow Forge — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** · Build Your WaterPark — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **100LIKES** · CHAOS TANKS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CHAOS** · CHAOS TANKS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **XMAS** · CHAOS TANKS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **COOKIE** · Cookie Playground — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FREESPIN** · Cookie Playground — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MERRY2026** · Cookie Playground — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WELCOME** · Jump to Animals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **OG** · Jump to Animals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **INSANE320K** · Motorcycle Mayhem — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** · Ocean Life — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **TYSMFOR5KLIKES!** · Pixel Odyssey — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RRS** · Realistic Ragdoll Soccer — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### +1 Bow Forge · 2318 pemain · [deskripsi](https://www.roblox.com/games/85664262792712/)
+Versi 2026-12-19 14:04 UTC · berubah +1/−1 baris
+  + `🎁 CODE: JINGLE`
+  − `🎁 CODE: COSMIC`
+Kode:
+- BARU · **JINGLE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build Your WaterPark · 17586 pemain · [deskripsi](https://www.roblox.com/games/121405506891190/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### CHAOS TANKS · 5369 pemain · [deskripsi](https://www.roblox.com/games/103402983218206/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **100LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **CHAOS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **XMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 'Next one at 250 likes' adalah target like, bukan kode.
+
+### Climb and Jump Tower · 5916 pemain · [deskripsi](https://www.roblox.com/games/123921593837160/)
+Versi 2026-12-19 14:04 UTC · berubah +5/−6 baris
+  + `🌍 NEW: World 37, the Seattle Space Needle!`
+  + `🎄 CHRISTMAS PART 2! Until Jan 2 🎄`
+  + `🎁 24 reward steps, a Christmas Pass and 14 Daily Gifts`
+  + `👑 Limited: Reindeer King, the strongest pet ever, plus Aurora Griffin, Silver Bell Wings and more`
+  + `🌍 Explore 37 worlds`
+  − `🎄 CHRISTMAS IS HERE! Dec 12 to Jan 2 🎄`
+  − `🐉 Limited Solstice Dragon pet and Royal Santa Jump Pal`
+  − `🎁 12 free reward steps, a Christmas Pass and 14 Daily Gifts`
+  − `🗼 Paris is lit up for Christmas`
+  − `🗽 World 36: Liberty Island, 34 wings and the Torchbearer title`
+  − `🌍 Explore 36 worlds`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis, hanya ajakan join group untuk kode.
+
+### Cookie Playground · 10439 pemain · [deskripsi](https://www.roblox.com/games/83383222025255/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **COOKIE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **FREESPIN** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **MERRY2026** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### GloryBound · 2470 pemain · [deskripsi](https://www.roblox.com/games/137629355240872/)
+Versi 2026-12-19 14:04 UTC · berubah +12/−12 baris
+  + `🏛️ NEW: SEASON 2, INTO THE SANCTUM!`
+  + `DUNGEON: The Sanctum from level 15, solo or up to 4. Face Argus, the twin griffins and Medusa.`
+  + `ARCANIST: A new staff mage, at level 150 or with Robux.`
+  + `SEASON 2 PASS: Free and Premium rewards until January 15.`
+  + `CROWNED: Evolve your Cursed sets a third time.`
+  + `CHRISTMAS: Snowflakes and a free Christmas pass until January 2.`
+  + `WORLD BOSS: The Winter King, hourly for 12 players.`
+  + `ENDLESS TOWER: A solo climb, a boss every floor.`
+  + `CLASSES: Sword and shield, spear, bow, greatsword or staff.`
+  + `SURVIVAL: Solo, Duo, Trio or Squad, through 100 rounds.`
+  + `RAIDS: Ignis, Glaucus, the Hydra, Janus and a weekly Extreme raid.`
+  + `PVP: Deathmatch, Capture the flag, Free for all, custom 6v6.`
+  − `🎄 NEW: THE CHRISTMAS UPDATE!`
+  − `CHRISTMAS: Earn Snowflakes until January 2 for a free Christmas pass, quests and an Advent calendar.`
+  − `WINTER KING: An hourly boss hunt for 12 players.`
+  − `INFINITY TOWER: An endless solo climb, a boss on every floor.`
+  − `CURSED: Evolve your Cursed sets at Umbra.`
+  − `CLASSES: Sword and shield, spear, bow or greatsword.`
+  − `SURVIVAL: Solo, Duo or squads of 4, through 100 rounds.`
+  − `RAIDS: Ignis, Glaucus, the Hydra and Janus, plus a weekly Extreme raid.`
+  − `PVP: 4v4 Deathmatch, Capture the flag, Free for all, custom 6v6.`
+  − `CLANS: Join a clan and unlock Clan Upgrades.`
+  − `LOOT: Common to Divine gear, with set bonuses.`
+  − `BLESSINGS: Roll powers at the Crystal of Fortuna.`
+Kode: tidak ada
+Catatan AI: Kode hanya disebut ada di Social Links, tidak ada kode yang ditulis.
+
+### Jump to Animals · 5157 pemain · [deskripsi](https://www.roblox.com/games/72019867952763/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **WELCOME** — hadiah: FREE Lucky Jump — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **OG** — hadiah: LIMITED BADGE — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah WELCOME dipotong tanpa kata 'a' di depan.
+
+### Motorcycle Mayhem · 2490 pemain · [deskripsi](https://www.roblox.com/games/12533625712/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **INSANE320K** — hadiah: in-game perks — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 'new code at 330,000 Likes' adalah target like, bukan kode.
+
+### Ocean Life · 4690 pemain · [deskripsi](https://www.roblox.com/games/125459472777832/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — hadiah: 350 coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah 500 coins dari grup NOYO bukan kode, jadi tidak diambil.
+
+### Pixel Odyssey · 2509 pemain · [deskripsi](https://www.roblox.com/games/85497205535559/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **TYSMFOR5KLIKES!** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Ragu: TYSMFOR5KLIKES
+Catatan AI: Tanda seru menempel di kode saat diumumkan, jadi disalin sebagai bagian kode. 'Next code at 10,000 likes' adalah target like.
+
+### Realistic Ragdoll Soccer · 4215 pemain · [deskripsi](https://www.roblox.com/games/115517052195788/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RRS** — hadiah: 1,000 FREE Cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Skibidi Tower Defense · 2051 pemain · [deskripsi](https://www.roblox.com/games/15444929588/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diumumkan; yang disebut hanya target like (500,000 LIKES).
+
+### SUPES · 4655 pemain · [deskripsi](https://www.roblox.com/games/83200528182906/)
+Versi 2026-12-19 14:04 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Ragu: 2500LIKES
+Catatan AI: 2500LIKES disebut sebagai 'Last like goal code', yang menandakan kode lama dan kemungkinan sudah tidak berlaku. 7000 LIKES adalah target like, bukan kode.
+
