@@ -2186,3 +2186,78 @@ Catatan AI: Hadiah kode tidak disebutkan dalam deskripsi.
 
 **Tanpa kode & tanpa catatan (4):** Anime Pixel Legends (berubah +1/−1 baris) · Be NPC or Die (berubah +1/−1 baris) · Block Tower (berubah +1/−0 baris) · Raise The Biggest Family (berubah +1/−1 baris)
 
+## 2026-12-19 17:08 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 3 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE12** · Collect Cat Cards — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NURSERY** · Collect Cat Cards — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Animatronic Nights · 589 pemain · [deskripsi](https://www.roblox.com/games/17559596992/)
+Versi 2026-12-19 17:03 UTC · berubah +1/−1 baris
+  + `🥳 Update 48 - Winter event Part 4 is now here!`
+  − `🥳 Update 47 - Winter event Part 3 is now here!`
+Kode:
+- **WINTER2026** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Collect Cat Cards · 803 pemain · [deskripsi](https://www.roblox.com/games/78842730158876/)
+Versi 2026-12-19 17:03 UTC · berubah +4/−10 baris
+  + `📖 Fill your Binder and become the ultimate cat collector`
+  + `UPDATE12`
+  + `NURSERY`
+  + `👍 Like and ⭐ Favorite so you don’t miss an update!`
+  − `🧊 Open packs during Ice Age events for a chance at bonus Ice Age cats`
+  − `🏝️ Explore Winter Island, help Santa and hunt for hidden ornaments`
+  − `❄️ Spend Snowflakes on Elixirs to give your cards a Frosty look`
+  − `🎄 Open a new Advent Calendar door every day from Dec 5–25`
+  − `⭐ Complete Fuser and Pack Opener quests to earn exclusive cats`
+  − `🎁 Gift missing cards straight from a friend’s binder`
+  − `📖 Fill your Index and become the ultimate cat collector`
+  − `UPDATE11`
+  − `ICEAGE`
+  − `👍 Like and ⭐ Favorite so you don’t miss an upd`
+Kode:
+- BARU · **UPDATE12** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NURSERY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Kawaii Anime RNG · 1 pemain · [deskripsi](https://www.roblox.com/games/104263864475588/)
+Versi 2026-12-19 17:03 UTC · berubah +17/−14 baris
+  + `🌙 Welcome to ANIME://RNG!`
+  + `✨ THE RE-RELEASE IS HERE!`
+  + `Experience a completely reimagined world filled with new characters, unique islands, exciting gameplay mechanics, and countless secrets wait`
+  + `🎲 Discover and collect 100+ unique anime characters!`
+  + `💰 Build your collection and earn Yen, even while offline!`
+  + `🍀 Rebirth to unlock powerful upgrades and better dice!`
+  + `🐾 Hatch rare pets and discover secret rarities!`
+  + `🎣 Catch rare fish and sail across the ocean!`
+  + `⛏️ Mine ores, chop trees, and craft powerful equipment!`
+  + `🗺️ Explore mysterious islands, hidden locations, and rifts!`
+  + `📜 Uncover storylines and complete unique quests!`
+  + `🌱 Grow your own farm and strengthen your pets!`
+  − `🎲 Welcome to Kawaii Anime RNG! 🎲`
+  − `💸 Remember your characters earn even while you're offline! 💸`
+  − `How to Play:`
+  − `💰 Earn cash by placing characters on your plots or selling them!`
+  − `🎲 Roll dice to discover new and rare characters!`
+  − `🔄 Rebirth to unlock powerful permanent benefits!`
+  − `🐾 Hatch pets to increase your luck and cash multipliers!`
+  − `🧪 Use potions to gain powerful boosts!`
+  − `⬆️ Purchase upgrades to unlock new mechanics and bonuses!`
+  − `Boosts:`
+  − `👍 Like, favorite, and join the group for 1.25x luck!`
+  − `Codes:`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode ada di sosial media, tidak ada kode yang ditulis.
+
+### War Tycoon · 9799 pemain · [deskripsi](https://www.roblox.com/games/4639625707/)
+Versi 2026-12-19 17:03 UTC · berubah +3/−4 baris
+  + `Several items are on SALE for the weekend!`
+  + `- New Winter Themed Map & UI`
+  + `- New MH-60L DAP: Pale Phantom Skin (Code Unlock)`
+  − `- New Map & Tycoon!`
+  − `- New Ziplines!`
+  − `- New J-20 Mighty Dragon (Unlocks at Rebirth 7)`
+  − `- New F-14D Super Tomcat (Limited Time Challenge)`
+Kode: tidak ada
+Catatan AI: 'New Code at 1.1M Likes' adalah target like, bukan kode. 'Code Unlock' merujuk pada item, bukan kode yang diketik.
+

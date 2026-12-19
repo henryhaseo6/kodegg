@@ -518,33 +518,33 @@
   "nama": "Dragon Adventures"
  },
  "king-legacy": {
-  "at": 1795107755038,
+  "at": 1797699839603,
   "place": 4520749081,
   "kode": 15,
   "nama": "King Legacy"
  },
  "grand-piece-online": {
-  "at": 1795107755038,
+  "at": 1797699839603,
   "place": 1730877806,
   "kode": 13,
   "nama": "Grand Piece Online"
  },
  "warrior-cats-ultimate-edition": {
-  "at": 1795107755038,
+  "at": 1797699839603,
   "place": 3663340706,
   "kode": 5,
   "nama": "Warrior Cats: Ultimate Edition"
  },
  "your-bizarre-adventure": {
-  "at": 1795107755038,
+  "at": 1797699839603,
   "place": 2809202155,
   "kode": 5,
   "nama": "Your Bizarre Adventure"
  },
  "jailbreak": {
-  "at": 1795107755038,
+  "at": 1797699839603,
   "place": 606849621,
-  "kode": 6,
+  "kode": 5,
   "nama": "Jailbreak"
  },
  "runaways": {
@@ -29673,7 +29673,8 @@
   "at": 1797400991729,
   "place": 2124720684,
   "kode": 5,
-  "nama": "Dragon Ball: Xeno Multiverse"
+  "nama": "Dragon Ball: Xeno Multiverse",
+  "uid": 743941252
  },
  "troll-iq-tower": {
   "at": 1797400991729,
@@ -29756,7 +29757,8 @@
   "at": 1797400991729,
   "place": 77986741157747,
   "kode": 5,
-  "nama": "Labubu Trading"
+  "nama": "Labubu Trading",
+  "uid": 8692546506
  },
  "mixue-tower": {
   "at": 1797400991729,
@@ -29790,7 +29792,8 @@
   "at": 1797400991729,
   "place": 6542731310,
   "kode": 20,
-  "nama": "Dogecoin Mining Tycoon"
+  "nama": "Dogecoin Mining Tycoon",
+  "uid": 2455060497
  },
  "backpacking": {
   "at": 1797400991729,
@@ -29817,7 +29820,8 @@
   "at": 1797400991729,
   "place": 18884455817,
   "kode": 2,
-  "nama": "Super Hero Training Simulator"
+  "nama": "Super Hero Training Simulator",
+  "uid": 6396035583
  },
  "super-animal-race-simulator": {
   "at": 1797400991729,
@@ -29868,7 +29872,8 @@
   "at": 1797400991729,
   "place": 113329856803788,
   "kode": 1,
-  "nama": "Throw Things Into Space"
+  "nama": "Throw Things Into Space",
+  "uid": 9271820795
  },
  "pets-league-race": {
   "at": 1797400991729,
@@ -29888,7 +29893,8 @@
   "at": 1797400991729,
   "place": 107328242763982,
   "kode": 5,
-  "nama": "Dig Brainrots"
+  "nama": "Dig Brainrots",
+  "uid": 9199750523
  },
  "speed-run-4": {
   "at": 1797400991729,
@@ -29921,7 +29927,8 @@
   "at": 1797400991729,
   "place": 17015287443,
   "kode": 3,
-  "nama": "Gensokyo Battlegrounds"
+  "nama": "Gensokyo Battlegrounds",
+  "uid": 5836088991
  },
  "boba-shop-tycoon": {
   "at": 1797400991729,
@@ -29934,7 +29941,8 @@
   "at": 1797400991729,
   "place": 7081641016,
   "kode": 9,
-  "nama": "Bank Robbery Simulator"
+  "nama": "Bank Robbery Simulator",
+  "uid": 2733784062
  },
  "the-maze-runner": {
   "at": 1797400991729,
@@ -29996,13 +30004,15 @@
   "at": 1797400991729,
   "place": 76524226735298,
   "kode": 3,
-  "nama": "Popmart Store Simulator"
+  "nama": "Popmart Store Simulator",
+  "uid": 8279695912
  },
  "fat-race": {
   "at": 1797400991729,
   "place": 18130504174,
   "kode": 5,
-  "nama": "Fat Race"
+  "nama": "Fat Race",
+  "uid": 6146301100
  },
  "island-tycoon": {
   "at": 1797400991729,
@@ -30099,25 +30109,29 @@
   "at": 1797404606433,
   "place": 12085346692,
   "kode": 2,
-  "nama": "Firecracker Simulator"
+  "nama": "Firecracker Simulator",
+  "uid": 4265937350
  },
  "row-and-aura-farm": {
   "at": 1797404606433,
   "place": 79520866689534,
   "kode": 6,
-  "nama": "Row and Aura Farm"
+  "nama": "Row and Aura Farm",
+  "uid": 8165419096
  },
  "fractured-realms": {
   "at": 1797404606433,
   "place": 129908797666697,
   "kode": 89,
-  "nama": "Fractured Realms"
+  "nama": "Fractured Realms",
+  "uid": 7997096776
  },
  "anime-chefs": {
   "at": 1797404606433,
   "place": 125719459715611,
   "kode": 12,
-  "nama": "Anime Chefs"
+  "nama": "Anime Chefs",
+  "uid": 7589583722
  },
  "reborn-cultivation": {
   "at": 1797404606433,
@@ -30137,31 +30151,36 @@
   "at": 1797404606433,
   "place": 11634325399,
   "kode": 18,
-  "nama": "Cultivation of Realm"
+  "nama": "Cultivation of Realm",
+  "uid": 4125361466
  },
  "dreaming-simulator": {
   "at": 1797404606433,
   "place": 8372375635,
   "kode": 9,
-  "nama": "Dreaming Simulator"
+  "nama": "Dreaming Simulator",
+  "uid": 3205164739
  },
  "blob-eating-simulator": {
   "at": 1797404606433,
   "place": 14430668093,
   "kode": 5,
-  "nama": "Blob Eating Simulator"
+  "nama": "Blob Eating Simulator",
+  "uid": 4985598398
  },
  "anime-ninja-simulator": {
   "at": 1797404606433,
   "place": 16631753877,
   "kode": 5,
-  "nama": "Anime Ninja Simulator"
+  "nama": "Anime Ninja Simulator",
+  "uid": 5722153734
  },
  "makeup-rush": {
   "at": 1797404606433,
   "place": 16072247556,
   "kode": 4,
-  "nama": "Makeup Rush"
+  "nama": "Makeup Rush",
+  "uid": 5555216282
  },
  "pet-race": {
   "at": 1797404606433,
@@ -30181,7 +30200,8 @@
   "at": 1797404606433,
   "place": 14144088482,
   "kode": 5,
-  "nama": "Moderator Life"
+  "nama": "Moderator Life",
+  "uid": 4895951876
  },
  "bank-tycoon-2": {
   "at": 1797404606433,
@@ -30201,37 +30221,43 @@
   "at": 1797404606433,
   "place": 9195713767,
   "kode": 5,
-  "nama": "Sword Haven"
+  "nama": "Sword Haven",
+  "uid": 3449180880
  },
  "clicking-universe": {
   "at": 1797404606433,
   "place": 17295102749,
   "kode": 7,
-  "nama": "Clicking Universe"
+  "nama": "Clicking Universe",
+  "uid": 5917153267
  },
  "against-toilets-simulator": {
   "at": 1797404606433,
   "place": 15856631169,
   "kode": 11,
-  "nama": "Against Toilets Simulator"
+  "nama": "Against Toilets Simulator",
+  "uid": 5483195578
  },
  "bubble-champions": {
   "at": 1797404606433,
   "place": 17645141868,
   "kode": 8,
-  "nama": "Bubble Champions"
+  "nama": "Bubble Champions",
+  "uid": 6042946763
  },
  "frisbee-simulator": {
   "at": 1797404606433,
   "place": 18474809260,
   "kode": 3,
-  "nama": "Frisbee Simulator"
+  "nama": "Frisbee Simulator",
+  "uid": 6260801986
  },
  "samurai-tycoon": {
   "at": 1797404606433,
   "place": 10720785158,
   "kode": 7,
-  "nama": "Samurai Tycoon"
+  "nama": "Samurai Tycoon",
+  "uid": 3880547237
  },
  "anime-idle-simulator": {
   "at": 1797404606433,
@@ -30244,7 +30270,8 @@
   "at": 1797404606433,
   "place": 15966268633,
   "kode": 14,
-  "nama": "Mythical Lifting Simulator"
+  "nama": "Mythical Lifting Simulator",
+  "uid": 5520545762
  },
  "style-stars": {
   "at": 1797404606433,
@@ -30257,7 +30284,8 @@
   "at": 1797404606433,
   "place": 15479868981,
   "kode": 5,
-  "nama": "Ultimate Football Simulator"
+  "nama": "Ultimate Football Simulator",
+  "uid": 5341611177
  },
  "skengines-racing": {
   "at": 1797404606433,
@@ -30277,7 +30305,8 @@
   "at": 1797404606433,
   "place": 10360781460,
   "kode": 12,
-  "nama": "Noob Factory Simulator"
+  "nama": "Noob Factory Simulator",
+  "uid": 3783479200
  },
  "venture-tale": {
   "at": 1797404606433,
@@ -30304,7 +30333,8 @@
   "at": 1797404606433,
   "place": 2928055432,
   "kode": 7,
-  "nama": "RPG World"
+  "nama": "RPG World",
+  "uid": 1058175943
  },
  "texting-simulator": {
   "at": 1797404606433,
@@ -30338,19 +30368,22 @@
   "at": 1797404606433,
   "place": 102210628959261,
   "kode": 1,
-  "nama": "Republic Army Roleplay"
+  "nama": "Republic Army Roleplay",
+  "uid": 7253587471
  },
  "anime-card-realms": {
   "at": 1797404606433,
   "place": 76150647486293,
   "kode": 26,
-  "nama": "Anime Card Realms"
+  "nama": "Anime Card Realms",
+  "uid": 7764608038
  },
  "one-punch-fighters-x": {
   "at": 1797404606433,
   "place": 18463280776,
   "kode": 18,
-  "nama": "One Punch Fighters X"
+  "nama": "One Punch Fighters X",
+  "uid": 6256925440
  },
  "gold-rush": {
   "at": 1797404606433,
@@ -30370,13 +30403,15 @@
   "at": 1797404606433,
   "place": 16568963921,
   "kode": 6,
-  "nama": "Make Katanas and Prove Sensei Wrong"
+  "nama": "Make Katanas and Prove Sensei Wrong",
+  "uid": 5703097486
  },
  "toilet-defense-rng": {
   "at": 1797404606433,
   "place": 18662027332,
   "kode": 11,
-  "nama": "Toilet Defense RNG"
+  "nama": "Toilet Defense RNG",
+  "uid": 6323024027
  },
  "pacsun-los-angeles-tycoon": {
   "at": 1797404606433,
@@ -30389,13 +30424,15 @@
   "at": 1797404606433,
   "place": 12144032722,
   "kode": 4,
-  "nama": "Every Second You Get +1 Power Level"
+  "nama": "Every Second You Get +1 Power Level",
+  "uid": 4283321243
  },
  "slap-a-friend": {
   "at": 1797404606433,
   "place": 13456028040,
   "kode": 5,
-  "nama": "Slap A Friend"
+  "nama": "Slap A Friend",
+  "uid": 4681631051
  },
  "boxing-clicker-simulator": {
   "at": 1797404606433,
@@ -30415,13 +30452,15 @@
   "at": 1797404606433,
   "place": 14195873109,
   "kode": 56,
-  "nama": "Slayer Corps"
+  "nama": "Slayer Corps",
+  "uid": 4912354124
  },
  "billionaire-simulator-2": {
   "at": 1797404606433,
   "place": 12578778816,
   "kode": 10,
-  "nama": "Billionaire Simulator 2"
+  "nama": "Billionaire Simulator 2",
+  "uid": 4416316939
  },
  "anime-punching-simulator": {
   "at": 1797404606433,
@@ -30455,31 +30494,36 @@
   "at": 1797404606433,
   "place": 107917028772636,
   "kode": 5,
-  "nama": "Clash of Brainrots"
+  "nama": "Clash of Brainrots",
+  "uid": 8846605712
  },
  "save-brainrot": {
   "at": 1797404606433,
   "place": 125705763267652,
   "kode": 11,
-  "nama": "Save Brainrot"
+  "nama": "Save Brainrot",
+  "uid": 7131101858
  },
  "evolve-your-spaceship": {
   "at": 1797404606433,
   "place": 84715617574103,
   "kode": 3,
-  "nama": "Evolve Your Spaceship"
+  "nama": "Evolve Your Spaceship",
+  "uid": 7628749017
  },
  "anime-shadow-2": {
   "at": 1797404606433,
   "place": 136755111277466,
   "kode": 10,
-  "nama": "Anime Shadow 2"
+  "nama": "Anime Shadow 2",
+  "uid": 7483057113
  },
  "rng-hero-squad": {
   "at": 1797404606433,
   "place": 103379803879564,
   "kode": 9,
-  "nama": "RNG Hero Squad"
+  "nama": "RNG Hero Squad",
+  "uid": 6604433373
  },
  "dig-to-hell": {
   "at": 1797404606433,
@@ -30506,13 +30550,15 @@
   "at": 1797404606433,
   "place": 15107361788,
   "kode": 6,
-  "nama": "Toilet Fighting Simulator"
+  "nama": "Toilet Fighting Simulator",
+  "uid": 5205882651
  },
  "slay-the-runway": {
   "at": 1797404606433,
   "place": 15621316834,
   "kode": 9,
-  "nama": "Slay the Runway"
+  "nama": "Slay the Runway",
+  "uid": 5394164289
  },
  "shoe-simulator": {
   "at": 1797404606433,
@@ -30539,7 +30585,8 @@
   "at": 1797404606433,
   "place": 8504215216,
   "kode": 12,
-  "nama": "My Bee Tycoon"
+  "nama": "My Bee Tycoon",
+  "uid": 3246895541
  },
  "energy-incremental": {
   "at": 1797404606433,
@@ -30566,13 +30613,15 @@
   "at": 1797404606433,
   "place": 122217629456767,
   "kode": 41,
-  "nama": "Anime Fate Echoes"
+  "nama": "Anime Fate Echoes",
+  "uid": 6535767672
  },
  "firework-simulator-2": {
   "at": 1797404606433,
   "place": 11572272177,
   "kode": 5,
-  "nama": "Firework Simulator 2"
+  "nama": "Firework Simulator 2",
+  "uid": 4107586750
  },
  "tapping-legends-final": {
   "at": 1797404606433,
@@ -30585,7 +30634,8 @@
   "at": 1797404606433,
   "place": 18389943779,
   "kode": 5,
-  "nama": "Toilet Fighter Simulator"
+  "nama": "Toilet Fighter Simulator",
+  "uid": 6234149400
  },
  "demon-slayer-legacy": {
   "at": 1797404606433,
@@ -30598,7 +30648,8 @@
   "at": 1797404606433,
   "place": 15915420488,
   "kode": 5,
-  "nama": "Popcorn Please"
+  "nama": "Popcorn Please",
+  "uid": 5503165679
  },
  "push-a-car": {
   "at": 1797404606433,
@@ -30646,13 +30697,15 @@
   "at": 1797404606433,
   "place": 5293755937,
   "kode": 5,
-  "nama": "Speed Run Simulator"
+  "nama": "Speed Run Simulator",
+  "uid": 1853824356
  },
  "escape-room": {
   "at": 1797404606433,
   "place": 2767559000,
   "kode": 5,
-  "nama": "Escape Room"
+  "nama": "Escape Room",
+  "uid": 999883366
  },
  "shards-of-power": {
   "at": 1797404606433,
@@ -30665,7 +30718,8 @@
   "at": 1797404606433,
   "place": 128406897642094,
   "kode": 24,
-  "nama": "Mugen Slayers"
+  "nama": "Mugen Slayers",
+  "uid": 8621180677
  },
  "anime-hunters-simulator": {
   "at": 1797404606433,
@@ -30678,13 +30732,15 @@
   "at": 1797404606433,
   "place": 92642070442254,
   "kode": 11,
-  "nama": "Steal a Blue Lock Character"
+  "nama": "Steal a Blue Lock Character",
+  "uid": 7959930674
  },
  "steal-a-meme": {
   "at": 1797404606433,
   "place": 113909146512320,
   "kode": 5,
-  "nama": "Steal a Meme"
+  "nama": "Steal a Meme",
+  "uid": 7851663243
  },
  "fishs-rng": {
   "at": 1797404606433,
@@ -30697,7 +30753,8 @@
   "at": 1797404606433,
   "place": 17732499902,
   "kode": 16,
-  "nama": "Car Race Clicker"
+  "nama": "Car Race Clicker",
+  "uid": 6073950963
  },
  "us-open-champions-of-the-court": {
   "at": 1797404606433,
@@ -30710,13 +30767,15 @@
   "at": 1797404606433,
   "place": 13681795330,
   "kode": 35,
-  "nama": "PUSH SIMULATOR"
+  "nama": "PUSH SIMULATOR",
+  "uid": 4748690835
  },
  "roller-race-simulator": {
   "at": 1797404606433,
   "place": 14480508720,
   "kode": 12,
-  "nama": "Roller Race Simulator"
+  "nama": "Roller Race Simulator",
+  "uid": 5000122605
  },
  "wealdland-foods": {
   "at": 1797404606433,
@@ -30729,7 +30788,8 @@
   "at": 1797404606433,
   "place": 7331953588,
   "kode": 31,
-  "nama": "Tower Defense: Mythic"
+  "nama": "Tower Defense: Mythic",
+  "uid": 2860579309
  },
  "case-clicker": {
   "at": 1797404606433,

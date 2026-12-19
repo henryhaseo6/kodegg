@@ -6154,7 +6154,7 @@
   "mh-60l": {
    "tulis": "MH-60L",
    "pertama": 1793459147042,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-19"
   },
   "hawk": {
    "tulis": "Hawk",
@@ -6214,6 +6214,16 @@
   "tomcat": {
    "tulis": "Tomcat",
    "pertama": 1796494056416,
+   "terakhir": "2026-12-19"
+  },
+  "pale": {
+   "tulis": "Pale",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
+  },
+  "phantom": {
+   "tulis": "Phantom",
+   "pertama": 1797700113601,
    "terakhir": "2026-12-19"
   }
  },
@@ -26460,7 +26470,7 @@
   "plots": {
    "tulis": "plots",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-19",
    "awal": true
   },
   "grown": {
@@ -46111,7 +46121,7 @@
   "plots": {
    "tulis": "plots",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-20",
+   "terakhir": "2026-12-19",
    "awal": true
   },
   "grown": {
@@ -65676,6 +65686,36 @@
    "tulis": "dice",
    "pertama": 1786695454025,
    "terakhir": "2026-08-21"
+  },
+  "re-release": {
+   "tulis": "RE-RELEASE",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
+  },
+  "completely": {
+   "tulis": "completely",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
+  },
+  "reimagined": {
+   "tulis": "reimagined",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
+  },
+  "discovered": {
+   "tulis": "discovered",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
+  },
+  "rifts": {
+   "tulis": "rifts",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
+  },
+  "storylines": {
+   "tulis": "storylines",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
   }
  },
  "the-floor-is-lava": {
@@ -68041,7 +68081,7 @@
   "mighty": {
    "tulis": "mighty",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-09"
+   "terakhir": "2026-12-19"
   },
   "titanosaurus": {
    "tulis": "Titanosaurus",
@@ -68635,7 +68675,7 @@
   "mighty": {
    "tulis": "mighty",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-09"
+   "terakhir": "2026-12-19"
   },
   "really": {
    "tulis": "really",
@@ -71684,7 +71724,7 @@
   "mighty": {
    "tulis": "mighty",
    "pertama": 1787231045366,
-   "terakhir": "2026-10-09"
+   "terakhir": "2026-12-19"
   },
   "beasts": {
    "tulis": "beasts",
@@ -91037,6 +91077,16 @@
    "tulis": "straight",
    "pertama": 1797639162978,
    "terakhir": "2026-12-19"
+  },
+  "update12": {
+   "tulis": "UPDATE12",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
+  },
+  "nursery": {
+   "tulis": "NURSERY",
+   "pertama": 1797700113601,
+   "terakhir": "2026-12-19"
   }
  },
  "secure-the-hospital": {
@@ -104362,7 +104412,7 @@
   "plots": {
    "tulis": "plots",
    "pertama": 1795363609225,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-19"
   },
   "minesite": {
    "tulis": "mineSite",

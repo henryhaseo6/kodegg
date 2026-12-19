@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:10:34.972Z",
+ "updatedAt": "2026-12-19T17:10:16.352Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -317,6 +317,20 @@
   ],
   "cookie-playground": [
    {
+    "id": "1583891677876248314",
+    "waktu": "2026-12-19T17:00:03.290Z",
+    "url": "https://www.roblox.com/events/6684419459767206516",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Christmas Countdown: hadiah gratis setiap hari",
+     "en": "Christmas Countdown event: free present every day"
+    },
+    "isi": {
+     "id": "Setiap hari dari 19 Desember sampai 1 Januari, pemain bisa membuka hadiah Natal gratis. Hadiah berisi mainan baru, topi kue, dan gaya yang hanya bisa didapat selama event. Membuka semua hadiah memberi Golden Star.",
+     "en": "From 19 December to 1 January, players can open a free Christmas present every day. Presents include new toys, cookie hats, and styles only available during the event. Opening every present rewards the Golden Star."
+    }
+   },
+   {
     "id": "1582487503259613952",
     "waktu": "2026-12-15T20:00:21.973Z",
     "url": "https://www.roblox.com/events/8487302905259491980",
@@ -328,6 +342,22 @@
     "isi": {
      "id": "Cookie Shop kini dibuka. Setiap snowman meminta kue khusus yang ditampilkan di gelembung pesanan, dan pemain harus menjatuhkan atau melempar kue yang tepat ke sarung tangan mereka. Santa datang jarang dengan pesanan khusus dan imbalan gumdrops emas.",
      "en": "The Cookie Shop is now open. Each snowman asks for a special cookie shown in their order bubble, and players must drop or throw the right cookie into their mitten. Santa visits rarely with a special order and rewards a large pile of golden gumdrops."
+    }
+   }
+  ],
+  "counter-blox": [
+   {
+    "id": "1583891702203659096",
+    "waktu": "2026-12-19T17:00:09.090Z",
+    "url": "https://www.roblox.com/events/5066319148433408787",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Winter: case baru, kalender Advent, dan map bertema musim dingin",
+     "en": "Winter update: new case, Advent Calendar drops and themed map"
+    },
+    "isi": {
+     "id": "Update ini menambahkan Limited Case baru, drop Advent Calendar, dan Themed Trading Hub Map bertema musim dingin.",
+     "en": "This update adds a new Limited Case, Advent Calendar drops, and a themed Trading Hub map for winter."
     }
    }
   ],
@@ -375,6 +405,22 @@
     "isi": {
      "id": "Ranked kini hanya FFA, Cobra dan Robot hilang dari Premium Crate pada 26 Desember, dan bundle Maelstrom Dragon terbatas 100 salinan di seluruh game.",
      "en": "Ranked is now FFA only, Cobra and Robot leave the Premium Crate on 26 December, and the Maelstrom Dragon bundle is limited to 100 copies in the whole game."
+    }
+   }
+  ],
+  "debt-hunt": [
+   {
+    "id": "1581687244522027007",
+    "waktu": "2026-12-13T15:00:25.422Z",
+    "url": "https://www.roblox.com/events/9105482833666900563",
+    "jenis": "update",
+    "judul": {
+     "id": "Winter Forest Map baru, SFX baru, dan perbaikan bug",
+     "en": "New Winter Forest Map, new SFX, and bug fixes"
+    },
+    "isi": {
+     "id": "Winter Forest Map baru ditambahkan bersama SFX baru untuk banyak objek dan item, serta berbagai perubahan QoL dan perbaikan bug.",
+     "en": "A new Winter Forest Map has been added, along with new SFX for many objects and items, a lot of QoL changes, and bug fixes."
     }
    }
   ],
@@ -472,6 +518,22 @@
     }
    }
   ],
+  "drive-a-kukirin": [
+   {
+    "id": "1581400313436276618",
+    "waktu": "2026-12-12T20:00:15.720Z",
+    "url": "https://www.roblox.com/events/7056974683268317765",
+    "jenis": "update",
+    "judul": {
+     "id": "Update T4 dan tuning: Kukirin T4, Dualtron, dan fitur baru",
+     "en": "T4 and tuning update: Kukirin T4, Dualtron and new features"
+    },
+    "isi": {
+     "id": "Kukirin T4 dengan stock RGB dan Dualtron kini ada di dealership. Ada tahap tuning baru, velg dan cat ban baru, wrap OG AZURE, penjualan skuter seharga seperempat harga beli, serta fender yang bisa tergores, memercik, dan bengkok, ditambah kaki penyeimbang.",
+     "en": "The Kukirin T4 with stock RGB and the Dualtron are now in the dealership. New tuning stage, new rims, tyre paint, OG AZURE wrap, selling scooters for a quarter of their price, and fenders that scrape, spark and bend, plus a balancing leg."
+    }
+   }
+  ],
   "driving-empire": [
    {
     "id": "1583612973836935190",
@@ -550,6 +612,22 @@
     "isi": {
      "id": "Jumat–Minggu (UTC) hadiah Equipment Dungeon 2× (3 kali per hari) dan EXP Dungeon 2× (2 kali per hari), serta Prismatic Pity Progress 2× hingga 30 penangkapan Prismatic.",
      "en": "Friday–Sunday (UTC) Equipment Dungeon rewards 2× (3 runs per day) and EXP Dungeon rewards 2× (2 runs per day), plus Prismatic Pity Progress 2× until 30 Prismatic catches."
+    }
+   }
+  ],
+  "fight-in-a-streamer-university": [
+   {
+    "id": "1581400340661494014",
+    "waktu": "2026-12-12T20:00:22.211Z",
+    "url": "https://www.roblox.com/events/4885589450461151917",
+    "jenis": "update",
+    "judul": {
+     "id": "Update: hadiah level dan minigame Bounty",
+     "en": "Update: level rewards and Bounty minigame"
+    },
+    "isi": {
+     "id": "Update ini menambahkan Level Rewards yang bisa dibuka saat naik level, dan Bounty Minigame tempat pemain menjadi tuan rumah Bounty Events atau ikut serta dalam event yang muncul secara acak.",
+     "en": "This update adds Level Rewards unlocked by leveling up, and a Bounty Minigame where players can host Bounty Events or join randomly occurring ones."
     }
    }
   ],
@@ -934,6 +1012,22 @@
     }
    }
   ],
+  "project-egoist": [
+   {
+    "id": "1581385237345730049",
+    "waktu": "2026-12-12T19:00:21.300Z",
+    "url": "https://www.roblox.com/events/8779625558328869477",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Project Egoist: Selfish Captain, gaya baru, dan map baru",
+     "en": "Project Egoist update: Selfish Captain, new styles and new map"
+    },
+    "isi": {
+     "id": "Update ini menambahkan Selfish Captain, New Styles, New Emotes, New Map, dan Free Skill Builder.",
+     "en": "This update adds Selfish Captain, New Styles, New Emotes, New Map, and a Free Skill Builder."
+    }
+   }
+  ],
   "project-mirror-labyrinth": [
    {
     "id": "1582532843341917282",
@@ -1025,6 +1119,22 @@
     "isi": {
      "id": "Cuaca dan waktu harian kini bisa dipilih: cerah, hujan, atau salju, siang atau malam. Winter Pack harian berisi topi, wajah, dan kartu khusus event, sedangkan quest musim dingin berakhir dengan kartu NORTH POLE. Ragdoll Weekend League hadir 26 December.",
      "en": "Weather and time of day can now be set to clear, rain, or snow, day or night. Open a Winter Pack every day for event-only hats, faces and cards, and finish winter quests to earn the NORTH POLE card. The Ragdoll Weekend League is coming December 26."
+    }
+   }
+  ],
+  "raise-an-ant-colony": [
+   {
+    "id": "1583816280517961261",
+    "waktu": "2026-12-19T12:00:27.159Z",
+    "url": "https://www.roblox.com/events/4760095256976950015",
+    "jenis": "update",
+    "judul": {
+     "id": "Update kosmetik: menu Cosmetics dan lebih dari 150 item",
+     "en": "Cosmetics update: new menu with over 150 cosmetics"
+    },
+    "isi": {
+     "id": "Menu Cosmetics baru berisi lebih dari 150 kosmetik seperti Hats dan Titles, ditambah item Limited Editions dan rare, Special Quests dengan Quest Rewards, serta 3 Mystery Quests. Ada juga penambahan kualitas hidup dan perbaikan bug.",
+     "en": "The new Cosmetics menu adds over 150 cosmetics such as Hats and Titles, plus Limited Editions and rare items, Special Quests with Quest Rewards, and 3 Mystery Quests. Quality of life additions and bug fixes are also included."
     }
    }
   ],
@@ -1254,6 +1364,21 @@
   ],
   "tlon": [
    {
+    "id": "1583881401873203476",
+    "waktu": "2026-12-19T16:00:21.518Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1583876654835572846",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Event Mount: Orient Express kembali",
+     "en": "Mount: Orient Express event returns"
+    },
+    "isi": {
+     "id": "Event berlangsung dari 20 Desember 2026 pukul 00:00 sampai 26 Desember 2026 pukul 23:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "The event runs from 20 December 2026 00:00 to 26 December 2026 23:59 (server time). It is not applied to all servers."
+    }
+   },
+   {
     "id": "1583447431809470475",
     "waktu": "2026-12-18T11:16:29.385Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1583442829026267190",
@@ -1298,6 +1423,22 @@
     "isi": {
      "id": "Hangar Tower menurunkan jet dan pasukan dari atas, termasuk Iron Clad MK 3, Rail Troopers eksklusif, dan GDA orbital gunship. Ada 9 jenis unit jet yang bisa dikirim.",
      "en": "Hangar Tower deploys jets and troops from above, including the Iron Clad MK 3, exclusive Rail Troopers, and a GDA orbital gunship. Nine types of jet units can be sent in."
+    }
+   }
+  ],
+  "tr-legacy": [
+   {
+    "id": "1582598281148873880",
+    "waktu": "2026-12-16T03:20:33.480Z",
+    "url": "https://www.roblox.com/events/5502562266565968484",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal dengan avalanche race mode dan hadiah",
+     "en": "Christmas Event with Avalanche Race Mode and Rewards"
+    },
+    "isi": {
+     "id": "Event Natal ini menghadirkan avalanche race mode, drift ice skating, dan mode lainnya di dalam game. Hadiah di sepanjang event mencakup helmet skins terbatas, delivery bag skins, dan kendaraan Snowmobile terbatas sebagai hadiah utama.",
+     "en": "The Christmas event brings avalanche race mode, drift ice skating, and more in game. Rewards along the way include limited helmet skins, delivery bag skins, and a grand prize limited Snowmobile vehicle."
     }
    }
   ],
@@ -1350,6 +1491,20 @@
    }
   ],
   "wuwa": [
+   {
+    "id": "1583891528802246677",
+    "waktu": "2026-12-19T15:00:54.140Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583861692167626832",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "Version 4.0 Wuthering Waves dijadwalkan rilis 22 Desember",
+     "en": "Version 4.0 of Wuthering Waves is scheduled for release on December 22"
+    },
+    "isi": {
+     "id": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" dijadwalkan rilis pada 22 Desember (UTC+8). Kalender event untuk Version 4.0 juga sudah dibagikan.",
+     "en": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" is planned for release on December 22 (UTC+8). An event calendar for Version 4.0 has also been shared."
+    }
+   },
    {
     "id": "1583682958185865219",
     "waktu": "2026-12-18T14:39:17.773Z",
@@ -1610,6 +1765,31 @@
   "1583876794485367894": "906a48d6ca10",
   "1583876646787012633": "acbc8523cfc9",
   "1582094966405817399": "814abb343258",
-  "1581657079901720188": "a014f7b6b057"
+  "1581657079901720188": "a014f7b6b057",
+  "1583881401873203476": "15952f087835",
+  "1583890660774248570": "439ac8c09850",
+  "1583890915498532958": "2cebe712c6b6",
+  "1583891528802246677": "9e562f0ab9c6",
+  "1583891790992249025": "86f93607c43c",
+  "1583890751467687968": "6b82f66cbcdf",
+  "1583891747653382210": "ae3f4549fbb2",
+  "1583891677876248314": "22d7698a2100",
+  "1583891744398488968": "e29cf31b5cf4",
+  "1583816280517961261": "1aec3db0091f",
+  "1583182222977270796": "0682bbdbfdc5",
+  "1583182098121167349": "b90a08b0e117",
+  "1583816305780491115": "9257332993e3",
+  "1582598281148873880": "310fb85bd14a",
+  "1583891874371483531": "7db43cf8bd03",
+  "1581385237345730049": "141b721982c0",
+  "1581430576765331884": "b0b7dfa8b537",
+  "1583514185101288838": "82c367bfb11d",
+  "1583891702203659096": "c6f583d71974",
+  "1581400313436276618": "59f3c8984d24",
+  "1583635172522237056": "b8953641e3dd",
+  "1583846513438756379": "cb0341e01622",
+  "1581400340661494014": "4c42ba2e9f3e",
+  "1581687244522027007": "9e57ec0d0342",
+  "1583423579751248588": "a8151fd2149d"
  }
 }
