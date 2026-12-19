@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T18:02:59.844Z",
+ "updatedAt": "2026-12-19T20:03:37.844Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -14,14 +14,14 @@
  ],
  "lastIds": {
   "1582806347139907654": "1583746316293644341",
-  "1582830229150499087": "1583865575984333051",
+  "1582830229150499087": "1583936217597214841",
   "1583047144301006979": "1583892769787740334",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1583670696561873058",
   "1583100724567609525": "1583612973836935190",
   "1583708059933614231": "1583881401873203476",
   "1583710403215630387": "1583847899563823249",
-  "1583839939781599292": "1583900808142127228"
+  "1583839939781599292": "1583933636829384795"
  },
  "pesan": [
   {
@@ -3588,6 +3588,54 @@
    "platform": "roblox",
    "server": "Volleyball Legends #「📣」sub-announcements",
    "kandidat": []
+  },
+  {
+   "id": "1583927547081785365",
+   "waktu": "2026-12-19T19:22:35.175000+00:00",
+   "jenis": "follow",
+   "game": "murderers-vs-sheriffs",
+   "platform": "roblox",
+   "server": "[DUELS] Murderers vs Sheriffs Community #📢｜game-news",
+   "kandidat": []
+  },
+  {
+   "id": "1583927597920686163",
+   "waktu": "2026-12-19T19:22:47.296000+00:00",
+   "jenis": "follow",
+   "game": "murderers-vs-sheriffs",
+   "platform": "roblox",
+   "server": "[DUELS] Murderers vs Sheriffs Community #📢｜server-news",
+   "kandidat": []
+  },
+  {
+   "id": "1583933631305486452",
+   "waktu": "2026-12-19T19:46:45.767000+00:00",
+   "jenis": "follow",
+   "game": "restaurant-tycoon-3",
+   "platform": "roblox",
+   "server": "Ultraw Games #news",
+   "kandidat": []
+  },
+  {
+   "id": "1583933636829384795",
+   "waktu": "2026-12-19T19:46:47.084000+00:00",
+   "jenis": "follow",
+   "game": "restaurant-tycoon-3",
+   "platform": "roblox",
+   "server": "Ultraw Games #updates",
+   "kandidat": []
+  },
+  {
+   "id": "1583936217597214841",
+   "waktu": "2026-12-19T19:57:02.387000+00:00",
+   "game": "petsim99",
+   "platform": "roblox",
+   "server": "BIG Games",
+   "url": "https://discord.com/channels/349051257702580224/371150675393904640/1583674969936892087",
+   "channelAsal": "BIG Games #📢｜game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "✨ **TITANIC ARCANE MIRACLE CAT!** 🎄 1 in ??,???,???,??? 🎁 🎅 Your luckiest Christmas yet? 🎲"
   }
  ]
 }
