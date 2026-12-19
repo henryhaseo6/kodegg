@@ -3,6 +3,7 @@
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
 import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
 import grimwilds from "../catatan/grimwilds.mjs";
+import illegalSoccer from "../catatan/illegal-soccer.mjs";
 import nativeSoutherner from "../catatan/native-southerner.mjs";
 import nikki from "../catatan/nikki.mjs";
 import projectDelta from "../catatan/project-delta.mjs";
@@ -12,7 +13,7 @@ import throwAnEgg from "../catatan/throw-an-egg-into-space.mjs";
 import tlon from "../catatan/tlon.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
 
-const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, grimwilds, "native-southerner": nativeSoutherner, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, "voxel-wars": voxelWars };
+const CATATAN = { "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, grimwilds, "illegal-soccer": illegalSoccer, "native-southerner": nativeSoutherner, "project-delta": projectDelta, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, "voxel-wars": voxelWars };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
