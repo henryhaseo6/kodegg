@@ -43,6 +43,7 @@
 import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota, infoKuota } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
 import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
+import { RIWAYAT_FISH_IT } from "./riwayat-fish-it.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
 
 export const PENGUMUMAN_MANUAL = [
@@ -59,12 +60,21 @@ export const PENGUMUMAN_MANUAL = [
     teks: "UPDATE 3.2\nNEW CODES\n• JUSTICEFORCRYUX! - 100,000 gems, 10,000 ore, 300 crest rolls\n• THANKYOUCCU! - 150,000 gems, 15,000 ore, 400 crest rolls\n• All older codes are gone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
+  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-19T16:02:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "PIXELMAS - 50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25" },
   // Fish It! — #game-updates (sudah di-Follow sejak 16 Des 2026; tiga pengumuman
   // ini terbit sebelumnya). Tautan & screenshot dari pemilik situs 17 Des 2026.
   // ELEMENTAL26 >30 hari → hanya mengonfirmasi selama sumber masih catat aktif.
-  { game: "fish-it", platform: "roblox", waktu: "2026-09-06T00:58:44Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1545961416094392350", teks: "New Code!: ELEMENTAL26\nPLAY NOW: https://www.roblox.com/games/121864768012064/Fish-It" },
-  { game: "fish-it", platform: "roblox", waktu: "2026-11-29T02:09:54Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1576419909817077922", teks: "2ND ANNIVERSARY + ANOMALY UPDATE @everyone\nHappy 2nd Birthday, Fish It!\nThank you for 2 amazing years! Redeem code 2NDBIRTHDAY for a free Birthday Halo!" },
+  { game: "fish-it", platform: "roblox", waktu: "2026-09-06T00:58:44Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1545961416094392350", masihAktif: "2026-12-19T15:55:00Z", teks: "New Code!: ELEMENTAL26\nPLAY NOW: https://www.roblox.com/games/121864768012064/Fish-It" },
+  { game: "fish-it", platform: "roblox", waktu: "2026-11-29T02:09:54Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1576419909817077922", masihAktif: "2026-12-19T15:55:00Z", teks: "2ND ANNIVERSARY + ANOMALY UPDATE @everyone\nHappy 2nd Birthday, Fish It!\nThank you for 2 amazing years! Redeem code 2NDBIRTHDAY for a free Birthday Halo!" },
   { game: "fish-it", platform: "roblox", waktu: "2026-12-13T02:03:22Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1581491693595660349", teks: "New Code\nRedeem CHRISTMAS26 to claim your FREE Candy Cane Halo!" },
+  // Tanpa tautan pesan: copasan pemilik situs 19 Des 2026. Keduanya dilihat masih aktif di browser hari itu.
+  // Kode lamanya yang sudah mati: riwayat-fish-it.mjs.
+  { game: "fish-it", platform: "roblox", waktu: "2026-08-17T01:50:00Z", server: "Fish It! #🔥┃announcements", url: null, masihAktif: "2026-12-19T15:55:00Z", teks: "To help celebrate, we are running MEGA Luck for the next 4 hours and you can redeem the following code for a special lantern\n\nCode: `MERDEKA`", dariTeks: true, kode: [{ code: "MERDEKA", reward: "Kerupuk Lantern" }] },
+  { game: "fish-it", platform: "roblox", waktu: "2026-11-29T02:17:00Z", server: "Fish It! #📢┃game-updates", url: null, masihAktif: "2026-12-19T15:55:00Z", teks: "@everyone For limited time you can use: `BDAYSPINYAY` for a free birthday spin", dariTeks: true, kode: [{ code: "BDAYSPINYAY", reward: "free birthday spin" }] },
+  ...RIWAYAT_FISH_IT,
+  // Throw An Egg Into Space — INFINITY UPDATE. Channel-nya di-Follow, tapi postingan ini belum diteruskan
+  // (di channel pengumuman, postingan baru sampai ke pengikut sesudah adminnya menekan Publish).
+  { game: "throw-an-egg-into-space", platform: "roblox", waktu: "2026-12-19T15:30:00Z", server: "Throw An Egg Into Space #「🆕」update-log", url: null, masihAktif: "2026-12-19T15:56:00Z", teks: "INFINITY UPDATE OUT NOW!\nCodes\n`METEOR` `70KLIKES`", dariTeks: true, kode: [{ code: "METEOR" }, { code: "70KLIKES" }] },
   // Whiteout Survival — #giftcodes, terbit sebelum Follow tersambung.
   { game: "wos", platform: "mobile", waktu: "2026-12-16T03:45:00Z", server: "Whiteout Survival #🎁giftcodes", url: null, teks: "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/" },
   // AFK Arena — #gift-code (di-Follow 17 Des 2026; dua pengumuman ini terbit
@@ -594,6 +604,7 @@ export const PENGUMUMAN_MANUAL = [
   // JollyMan & HOHOHO: hari itu juga tercatat ACTIVE di halaman Roblox Den yang dibuka manual di
   // browser; nama hadiah JollyMan dari sana, di event-nya cuma "a FREE item".
   ...[
+    { game: "fish-it", nama: "Fish It!", event: "6498156054218277410", waktu: "2025-09-14T22:00:00Z", masihAktif: "2026-12-19T15:55:00Z", teks: "Level 100+ players who own a Worm Fish, can redeem code: WORMHYPE for an exclusive F2P Rod Skin!", kode: [{ code: "WORMHYPE", reward: "exclusive F2P Rod Skin. Level 100+ players who own a Worm Fish" }] },
     { game: "typical-colors-2", nama: "Typical Colors 2", event: "8429758208249299731", waktu: "2026-12-15T23:00:06Z", masihAktif: "2026-12-19T14:24:00Z", teks: "Use CODE **JollyMan** to claim a FREE item!", kode: [{ code: "JollyMan", reward: "One Man Jolly" }] },
     { game: "runaways", nama: "RUNAWAYS", event: "6651658796169036561", waktu: "2026-12-18T22:10:04Z", masihAktif: "2026-12-19T14:25:00Z", teks: "SPECIAL CODE: HOHOHO for 3,500 Credz", kode: [{ code: "HOHOHO", reward: "3,500 Credz" }] },
     { game: "grow-every-bite-2", nama: "Grow Every Bite 2", event: "6545326858322444984", waktu: "2026-12-18T16:30:47Z", teks: "NEW CODES:\nMerryChristmas: 20 Spins + 1 hour of 2x Size & 2x Wins\n4000Likes: 15 Spins", kode: [{ code: "MerryChristmas", reward: "20 Spins + 1 hour of 2x Size & 2x Wins" }, { code: "4000Likes", reward: "15 Spins" }] },

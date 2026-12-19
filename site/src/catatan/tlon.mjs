@@ -16,12 +16,19 @@ export default {
       en: "Which features open at which level, how the classes differ, and which Flower Fairies are in the Link Pools.",
     },
   },
-  diperbarui: "2026-12-18T20:00:00Z",
+  diperbarui: "2026-12-19T16:10:00Z",
   ringkas: {
     id: "The Legend of Neverland adalah MMORPG bergaya anime dari ArkGames, dengan Flower Fairy sebagai teman bertarung. Kodenya dibagikan developer di Discord resmi versi Global, paling sering saat hari raya, dan isinya biasanya dye, Sapphires, atau kartu link. Sejak September 2022 tercatat 106 kode resmi di halaman ini.",
     en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 106 official codes on record since September 2022.",
   },
   mendatang: [
+    {
+      // "server time" berbeda tiap region; batasnya dilonggarkan sampai region paling barat selesai.
+      sampai: "2026-12-27T08:00:00Z",
+      gambar: { src: "/assets/catatan/tlon-orient-express.webp", lebar: 768, tinggi: 459, milik: "ArkGames", id: "Banner resmi mount Orient Express di The Legend of Neverland", en: "Official banner for the Orient Express mount in The Legend of Neverland" },
+      id: ["Mount Orient Express kembali, 20 sampai 26 Desember", "Kereta uap yang bisa ditunggangi ini tersedia lagi sampai 26 Desember pukul 23.59 waktu server. Event-nya tidak ada di semua server, jadi cek halaman event di dalam game."],
+      en: ["The Orient Express mount is back, 20 to 26 December", "This rideable steam train is available again until 26 December, 23:59 server time. The event is not on every server, so check the event page in the game."],
+    },
     {
       sampai: "2026-12-25T12:00:00Z",
       id: ["Kode Natal", "Empat tahun berturut-turut developer membagikan kode Natal pada 24 Desember waktu UTC. Tiga yang terakhir keluar antara jam 4 dan 6 sore WIB."],

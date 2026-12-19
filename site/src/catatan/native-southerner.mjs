@@ -16,17 +16,12 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-19T06:55:00Z",
+  diperbarui: "2026-12-19T16:10:00Z",
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
   },
   mendatang: [
-    {
-      sampai: "2026-12-19T13:00:00Z",
-      id: ["Santa Box berakhir 19 Desember, 20:00 WIB", "Santa Box berakhir lebih dulu dari event Natal lainnya. Isi meterannya dan buka kotaknya di pohon Natal kota sebelum itu."],
-      en: ["Santa Boxes end on 19 December, 20:00 Thai time", "Santa Boxes end earlier than the rest of the Christmas event. Fill the meter and open your box at the town Christmas tree before then."],
-    },
     {
       sampai: "2026-12-20T13:30:00Z",
       id: ["THX20M dan THX60K segera berakhir", "THX20M berlaku sampai 20 Desember 20:35 WIB. Wiki resminya menulis THX60K juga berakhir sekitar waktu itu."],
@@ -39,8 +34,8 @@ export default {
     },
     {
       sampai: "2026-12-31T13:00:00Z",
-      id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Ada 3 misi per hari, dan menyelesaikan ketiganya memberi 2 Christmas Boxes."],
-      en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "There are 3 quests a day, and finishing all three gives 2 Christmas Boxes."],
+      id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Sejak 19 Desember, tiap misi Natal memberi 35 kepingan salju, bukan kotak lagi. Tukar 100 kepingan dengan satu kotak di tab Tukar sebelum event-nya berakhir."],
+      en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Since 19 December each Christmas quest gives 35 snowflakes instead of boxes. Trade 100 snowflakes for one box in the Exchange tab before the event ends."],
     },
   ],
   ejaan: [],
@@ -109,6 +104,9 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-19T15:18:00Z", kode: [],
+      id: ["Misi Natal memberi kepingan salju", "Mulai 19 Desember 20:00 WIB, tiap misi memberi 35 kepingan salju sebagai pengganti kotak, dan 100 kepingan bisa ditukar dengan satu kotak. Hadiah yang sudah diterima tetap milikmu."],
+      en: ["Christmas quests give snowflakes", "From 19 December, 20:00 Thai time, each quest gives 35 snowflakes instead of boxes, and 100 snowflakes trade for one box. Rewards you already received stay yours."] },
     { waktu: "2026-12-18T09:20:02Z", kode: ["HIWCODE"],
       id: ["Kode untuk yang lapar kode", "HIWCODE khusus 50.000 pemain pertama, dan hari itu juga hilang dari daftar kode aktif wiki resminya."],
       en: ["A code for the code-hungry", "HIWCODE was for the first 50,000 players only, and left the official wiki's list of active codes the same day."] },
