@@ -113,6 +113,8 @@ function layak(k, { angka = false, pendek = false } = {}) {
 // huruf besar-kecil di tengah kata seperti gogoWOS), bukan kata biasa.
 const jelasKode = (k) => /\d/.test(k) || (k.length >= 5 && k === k.toUpperCase()) || /!$/.test(k) || /[a-z][A-Z]/.test(k);
 
+const LAMA_KODE = /^(.*?)((?=[^\s(]*[A-Z0-9])[A-Za-z0-9][A-Za-z0-9_!.-]{2,}[`*_"”'’]*)[ \t]*[-–—]?[ \t]*\([ \t]*(?:it[ \t]+|this[ \t]+code[ \t]+)?(?:only[ \t]+|will[ \t]+)*lasts?[ \t]+(?:for[ \t]+|only[ \t]+)*(\d{1,3}[ \t]*(?:minutes?|mins?|hours?|hrs?|days?|weeks?))[^()\n]{0,20}\)/;
+
 /**
  * Teks siap baca: huruf hias → biasa, label/tanggal/kuota bahasa lain → Inggris
  * (discord-bahasa.mjs), jam 12 → 24, dan frasa yang memuat kata "code" tapi bukan
@@ -141,6 +143,10 @@ export function siapkanTeks(teks, asal = "", bahasa = bahasaTeks(teks, asal)) {
     .replace(/\bcode[ -]codes?\b/gi, "code")
     .replace(/\b(codes?)\s*(?:[①-⑳❶-❿]|#\d{1,2}\b)\s*[:：]?\s*/gi, "$1: ")
     .replace(/\uE010(\d+)\uE011/g, (_, i) => tautan[i]);
+  // "Code: 12KLIKES (lasts 3 days)", "SMALLFIX (only lasts 2 hours)" (Grimwilds) = masa berlaku KODENYA.
+  // Hanya tepat sesudah kode, di baris yang menyebut "code" atau yang isinya cuma itu: "the maintenance
+  // will last 1 hour" dan "2x Luck (lasts 2 hours)" bukan masa berlaku kode.
+  s = s.split("\n").map((l) => l.replace(LAMA_KODE, (u, depan, kode, lama) => (/(?:^|\bcodes?\s*[:：]?\s*)[^\p{L}\p{N}]*$/iu.test(depan) ? `${depan}${kode} (expires in ${lama})` : u))).join("\n");
   return { s, bahasa };
 }
 const KREATOR = /(?<![\p{L}])(?:streamers?|creators?|criador\p{L}*|créateur\p{L}*|creador\p{L}*|influencer\p{L}*|parceir\p{L}*|kreator\p{L}*|youtubers?|크리에이터|スト리머|クリエイター|ストリーマー|創作者|创作者|主播)/iu;
@@ -883,6 +889,8 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     for (const [, x] of s.matchAll(new RegExp(`(?:\`{1,3}|\\*\\*|__|["“'‘])(${PANJANG})(?:\`{1,3}|\\*\\*|__|["”'’])`, "g"))) kepanjangan.add(x);
     for (const [, x] of s.matchAll(new RegExp(`\\bcodes?\\s*[:：]?\\s+[*_\`"“'‘]*(${PANJANG})(?![A-Za-z0-9_!.\\-])`, "gi"))) kepanjangan.add(x);
   }
+  // Keterangan masa berlaku / syarat bukan hadiah, dari bentuk mana pun ia terbaca ("`X` (expires in 5 days)").
+  for (const h of hasil) if (h.reward && /^[(\s]*(?:(?:only\s+)?(?:lasts?|expires?|valid|ends?)\b|this\s+(?:one|code)\b)[^,;]*$/i.test(h.reward)) h.reward = null;
   // Kode tanpa hadiah: cari di kalimatnya sendiri, lalu di blok "Rewards: …" di bawahnya.
   if (BAHASA_SITUS.has(bahasa)) {
     const semuaBaris = s.split("\n");
@@ -979,7 +987,7 @@ function verbatim(h, asli, jadi) {
 }
 
 /** Isi kurung sesudah kode: hadiah, bukan keterangan ("valid until …", "permanent", "case-sensitive"). */
-const bukanKeterangan = (x) => (/\d/.test(x) || HADIAH.test(x)) && !/^\s*(?:valid|expir|until|till|before|only|permanent|no\s+expir|never|limited|first|new|updated?|case|available|works?|one[- ]time|\d+\s*(?:chars?|characters?|uses?|redemptions?)\b)/i.test(x);
+const bukanKeterangan = (x) => (/\d/.test(x) || HADIAH.test(x)) && !/^\s*(?:valid|expir|until|till|before|only|lasts?|lasting|will\s+last|this|these|permanent|no\s+expir|never|limited|first|new|updated?|case|available|works?|one[- ]time|\d+\s*(?:chars?|characters?|uses?|redemptions?)\b)/i.test(x);
 /** Hadiah dibersihkan dari ajakan & keterangan masa berlaku. */
 function bersihHadiah(x) {
   const h = tanpaFormat(String(x ?? "")).replace(/<a?:\w+:\d+>/g, "").replace(/\s+[:;]-?[)(DPp3](?=\s|$)[\s\S]*$/, "")
@@ -1002,7 +1010,7 @@ function hadiahKalimat(l, k) {
 /** Hadiah di baris yang sama dengan kode ber-backtick: "`KODE` - 500 Gems", "500 Gems: `KODE`". */
 function hadiahSebaris(depan, sesudah) {
   const kanan = tanpaFormat(sesudah).match(/^\s*(?:[-–—:=➜→|]+|for|gives?|\()\s*(.+?)\)?\s*$/i)?.[1];
-  if (kanan && HADIAH.test(kanan) && !/\bcodes?\b/i.test(kanan)) return potongHadiah(kanan).replace(/[!.:\s*_]+$/, "") || null;
+  if (kanan && HADIAH.test(kanan) && bukanKeterangan(kanan) && !/\bcodes?\b/i.test(kanan)) return potongHadiah(kanan).replace(/[!.:\s*_]+$/, "") || null;
   // "`KODE` <:astrite:1> Astrite ×100, Premium Resonance Potion ×2"
   const polos = tanpaFormat(sesudah).replace(/<a?:\w+:\d+>/g, " ").trim();
   if (/^[\p{L}][^.!?]*[×x]\s?\d/u.test(polos) && !/\bcodes?\b/i.test(polos)) return bersihHadiah(polos);

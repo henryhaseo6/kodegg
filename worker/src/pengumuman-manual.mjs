@@ -494,6 +494,22 @@ export const PENGUMUMAN_MANUAL = [
     berlaku: new Date(sampai * 1000).toISOString(), dariTeks: true,
     kode: kode.map(([code, reward]) => ({ code, ...(reward ? { reward } : {}) })),
   })),
+
+  // Grimwilds (Roblox): disalin pemilik situs 19 Des 2026, Follow #announcement tersambung hari itu.
+  // "lasts 3 days" dihitung sejak pengumumannya terbit. SMALLFIX cuma berlaku 2 jam, dan 1MLIKES
+  // salah ketik yang langsung diganti 1MVISITS → keduanya untuk arsip. HOTFIX1 tanpa tanggal; sejak
+  // 17 Des tak lagi ada di Roblox Den, jadi badge CEK DULU datang dari sana.
+  ...[
+    { waktu: "2026-12-18T05:22:00Z", kanal: "announcement", berlaku: "2026-12-22T05:22:00Z", teks: "Code: 16KLIKES (lasts 4 days)\nNext code at 20K likes!", kode: ["16KLIKES"] },
+    { waktu: "2026-12-16T15:22:00Z", kanal: "announcement", berlaku: "2026-12-19T15:22:00Z", teks: "Code: 12KLIKES (lasts 3 days)\nNext code at 16K likes!", kode: ["12KLIKES"] },
+    { waktu: "2026-12-16T02:59:00Z", kanal: "updates", berlaku: "2026-12-20T02:59:00Z", teks: "Code: 1MVISITS (lasts 4 days)", kode: ["1MVISITS"] },
+    { waktu: "2026-12-16T02:58:00Z", kanal: "updates", mati: true, teks: "haha oops the code was changed to 1MVISITS. anyone who claimed 1MLIKES in the small amount of time gets 2 codes.", kode: ["1MLIKES"] },
+    { waktu: "2026-12-14T17:13:00Z", kanal: "announcement", berlaku: "2026-12-17T17:13:00Z", teks: "Code: 8KLIKES (lasts 3 days)\nNext code at 12K likes!", kode: ["8KLIKES"] },
+    { waktu: "2026-12-13T19:19:00Z", kanal: "updates", berlaku: "2026-12-13T21:19:00Z", teks: "SMALLFIX (only lasts 2 hours)", kode: ["SMALLFIX"] },
+    { waktu: "2026-12-13T15:25:00Z", kanal: "announcement", teks: "Code: 5KLIKES\n(codes will start requiring a base level reached from now on)", kode: ["5KLIKES"] },
+    { waktu: "2026-12-13T04:38:00Z", kanal: "updates", teks: "Code: HOTFIX1 bigger code around 5K likes.", kode: ["HOTFIX1"] },
+    { waktu: "2026-12-12T16:58:00Z", kanal: "updates", teks: "Use code: RELEASE(this code doesn't require a level, but future ones will)", kode: ["RELEASE"] },
+  ].map(({ kanal, kode, ...e }) => ({ game: "grimwilds", platform: "roblox", server: `Grimwilds #${kanal}`, dariTeks: true, ...e, kode: kode.map((code) => ({ code })) })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */

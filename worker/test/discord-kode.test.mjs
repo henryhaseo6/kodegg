@@ -459,3 +459,13 @@ test("deretan satu kode per baris tanpa label: yang tanpa angka ikut terbaca (An
   assert.deepEqual(kode("**BALANCE**\n**CHANGES**\n\nNew code: `FROSTY2026`"), ["FROSTY2026"]);
   assert.deepEqual(kode("**FROSTY2026**\nChristmas\nUpdate\n\nRedeem the new code!"), ["FROSTY2026"]);
 });
+
+test("Grimwilds: 'lasts 3 days' tepat sesudah kode = masa berlakunya, bukan hadiah; durasi barang lain diabaikan", () => {
+  const k = (t, waktu = "2026-12-16T15:22:00Z") => kodeDariPengumuman(t, { asal: "Grimwilds #announcement", waktu }).kode.map((x) => [x.code, x.reward, x.endsAt]);
+  assert.deepEqual(k("Code: 12KLIKES (lasts 3 days)\nNext code at 16K likes!"), [["12KLIKES", null, "2026-12-19T15:22:00.000Z"]]);
+  assert.deepEqual(k("* Console fixes\nCode: 1MVISITS (lasts 4 days)\nHolding off some content", "2026-12-16T02:59:00Z"), [["1MVISITS", null, "2026-12-20T02:59:00.000Z"]]);
+  assert.deepEqual(k("`20KLIKES` (only lasts 2 hours)\nuse the code above"), [["20KLIKES", null, "2026-12-16T17:22:00.000Z"]]);
+  assert.deepEqual(k("Code: 5KLIKES\n(codes will start requiring a base level reached from now on)"), [["5KLIKES", null, null]]);
+  assert.deepEqual(k("The maintenance will last 1 hour.\nCode: SUMMER24"), [["SUMMER24", null, null]]);
+  assert.deepEqual(k("Code: SUMMER24 for 2x Luck (lasts 2 hours)"), [["SUMMER24", "2x Luck (lasts 2 hours)", null]]);
+});
