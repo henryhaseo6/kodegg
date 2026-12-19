@@ -48,7 +48,7 @@ test("pengumuman manual: dibaca pembaca yang sama, tautan jatuh ke undangan serv
     { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:00Z", server: "Anime Pixel Legends #codes", url: null, teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   ]);
   assert.equal(m[0].semuaLamaMati, true);
-  assert.equal(m[1].url, "https://discord.gg/zdR76HZvra");
+  assert.equal(m[1].url, "https://discord.gg/animepixelegend");
   const { aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: NOW, manual: m });
   assert.deepEqual(aktif.get("anime-pixel-legends").map((k) => [k.code, k.reward]), [["CONTRACTQUEEN", "50K gems, 500 crest tokens. LEVEL REQ: 25"]]);
 });
