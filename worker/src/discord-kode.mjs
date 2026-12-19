@@ -322,6 +322,18 @@ const butirPolos = (l) => l.length <= 60 && HADIAH.test(l)
   && !/\b(?:codes?|likes?|visits?|members?|followers?|players?|days?|hours?|minutes?|until|valid|expires?|events?|weekends?|updates?|new|maps?|when|if|chance|rates?|off|damage|buff\w*|nerf\w*|increased?|fix\w*)\b/i.test(l);
 
 /**
+ * Baris ini butir daftar, dan baris berikutnya butir sejajar bertanda sama? "-NEW CODES" di antara
+ * "-EGG DROPS" dan "-BOOSTS" (event Jump to Animals, 19 Des 2026) adalah isi promosi, bukan judul
+ * daftar kode; BOOSTS sempat terbaca sebagai kode. Judul yang kodenya menjorok atau bertanda lain
+ * ("• Codes" lalu "  - ABC123") tetap judul. Murni.
+ */
+const TANDA_BUTIR = /^(\s*)([*•▸►–—-])\s*(?=[\p{L}\p{N}\p{Extended_Pictographic}])/u;
+export function butirSejajar(baris, i) {
+  const a = TANDA_BUTIR.exec(baris[i] ?? ""), b = a && TANDA_BUTIR.exec(baris.slice(i + 1).find((l) => l.trim()) ?? "");
+  return !!b && a[1].length === b[1].length && a[2] === b[2];
+}
+
+/**
  * Hadiah berlabel di bawah kode: "Rewards: 500 Gems, 3 Keys", "Rewards:" + daftar
  * berpoin/baris polos, "You'll get: …". Berhenti di baris yang menyebut kode lain.
  */
@@ -420,7 +432,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         }
         if (n) { i = j - 1; continue; }
       }
-      if (/^[^\p{L}\p{N}]*(?:new|active|current|working|latest|all|exclusive|special|bonus|secret|free)?\s*(?:redeem\s+|redemption\s+|promo\s+)?codes?\s*[^\p{L}\p{N}]*$/iu.test(bersih)) {
+      if (/^[^\p{L}\p{N}]*(?:new|active|current|working|latest|all|exclusive|special|bonus|secret|free)?\s*(?:redeem\s+|redemption\s+|promo\s+)?codes?\s*[^\p{L}\p{N}]*$/iu.test(bersih) && !butirSejajar(baris, i)) {
         daftar = true;
         dapatDaftar = 0;
         pengantar = 0;
