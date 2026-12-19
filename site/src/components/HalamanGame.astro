@@ -53,9 +53,11 @@ const baru = terakhir[lang][0];
 const title = sub === "update"
   ? judulPas(id ? [`Update ${N} Terbaru: ${baru} | KodeGG`, `Update ${N} Terbaru & Riwayat Patch | KodeGG`, `Update ${N} Terbaru | KodeGG`, `Update ${N}`] : [`${N} Updates: ${baru} & Patch History | KodeGG`, `${N} Updates & Patch History | KodeGG`, `${N} Updates | KodeGG`, `${N} Updates`])
   : judulPas(id ? [`Panduan ${N}: ${T} | KodeGG`, `Panduan ${N}: ${T}`, `Panduan ${N} | KodeGG`, `Panduan ${N}`] : [`${N} Guide: ${T} | KodeGG`, `${N} Guide: ${T}`, `${N} Guide | KodeGG`, `${N} Guide`]);
-const desc = sub === "update"
-  ? id ? `Update terakhir ${N} adalah ${baru}, ${tglPanjang(terakhir.waktu)}. Lihat isi, kode, dan jadwal dari ${riwayat.length} update yang tercatat.` : `The latest ${N} update is ${baru}, ${tglPanjang(terakhir.waktu)}. See what changed, the codes and the schedule across ${riwayat.length} updates.`
-  : id ? `${c.halaman.panduan.id} Diperbarui ${tglPanjang(c.diperbarui)}.` : `${c.halaman.panduan.en} Updated ${tglPanjang(c.diperbarui)}.`;
+// Deskripsi ≤160 huruf: yang lengkap dulu, lalu yang lebih pendek (nama game dan judul update bisa panjang).
+const desc = judulPas(sub === "update"
+  ? id ? [`Update terakhir ${N} adalah ${baru}, ${tglPanjang(terakhir.waktu)}. Lihat isi, kode, dan jadwal dari ${riwayat.length} update yang tercatat.`, `Isi, kode, dan jadwal dari ${riwayat.length} update ${N}. Yang terbaru: ${baru}.`, `Isi, kode, dan jadwal dari ${riwayat.length} update ${N}.`]
+    : [`The latest ${N} update is ${baru}, ${tglPanjang(terakhir.waktu)}. See what changed, the codes and the schedule across ${riwayat.length} updates.`, `What changed, the codes and the schedule across ${riwayat.length} ${N} updates. Latest: ${baru}.`, `What changed, the codes and the schedule across ${riwayat.length} ${N} updates.`]
+  : [`${c.halaman.panduan[lang]} ${id ? "Diperbarui" : "Updated"} ${tglPanjang(c.diperbarui)}.`, c.halaman.panduan[lang]], 160);
 const ubah = sub === "update" ? [riwayat[0].waktu, c.diperbarui].sort().at(-1) : c.diperbarui;
 
 const jsonLd = [
