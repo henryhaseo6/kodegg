@@ -61,6 +61,9 @@ export const PENGUMUMAN_MANUAL = [
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-19T16:02:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "PIXELMAS - 50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25" },
+  // Volleyball Legends — #codes (channel biasa, tak bisa di-Follow; yang di-Follow cuma announcements).
+  // Copasan & screenshot pemilik situs 19 Des 2026, dilihat masih aktif di browser hari itu.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-19T16:41:00Z", server: "Volleyball Legends #「⚡」codes", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins" },
   // Fish It! — #game-updates (sudah di-Follow sejak 16 Des 2026; tiga pengumuman
   // ini terbit sebelumnya). Tautan & screenshot dari pemilik situs 17 Des 2026.
   // ELEMENTAL26 >30 hari → hanya mengonfirmasi selama sumber masih catat aktif.
@@ -276,6 +279,9 @@ export const PENGUMUMAN_MANUAL = [
       teks: "HEADS UP FOR UPDATE 5.5!\n> 👑 Gilgamesh will become unobtainable! Make sure to get him by then! 👑\n\nNew code: `JUDASUPDATESOON`" },
   ].map(({ id, ...e }) => ({ game: "anime-crusaders", platform: "roblox", server: "Anime Crusaders X #announcements", url: `https://discord.com/channels/1216386578856022066/1399381537983823992/${id}`, ...e })),
   ...RIWAYAT_ACX,
+  // #codes terkunci (bukan channel pengumuman), jadi tak bisa di-Follow. Screenshot pemilik situs 19 Des 2026.
+  // Pengumumannya cuma berisi kodenya; hadiahnya dari Roblox Den, dilihat masih aktif di browser hari itu.
+  { game: "anime-crusaders", platform: "roblox", waktu: "2026-12-19T16:09:00Z", server: "Anime Crusaders X #「😀」codes", url: null, masihAktif: "2026-12-19T17:24:00Z", teks: "SORRYFORRANDOMRESTART\n\n@Code Campers", dariTeks: true, kode: [{ code: "SORRYFORRANDOMRESTART", reward: "1,500 Snowflakes and 35 Trait Remnant" }] },
   // Huss Valley (Roblox) — #announcements & #game-updates, sebelum di-Follow (17 Des
   // 2026). Semua kodenya sudah ada di data (RoCodes/Den); entri ini mencatat
   // pengumuman resminya (bagian yang relevan). "BOSSISHERE!" sengaja tak dimasukkan
