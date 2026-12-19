@@ -611,6 +611,7 @@ export const PENGUMUMAN_MANUAL = [
   // browser; nama hadiah JollyMan dari sana, di event-nya cuma "a FREE item".
   ...[
     { game: "fish-it", nama: "Fish It!", event: "6498156054218277410", waktu: "2025-09-14T22:00:00Z", masihAktif: "2026-12-19T15:55:00Z", teks: "Level 100+ players who own a Worm Fish, can redeem code: WORMHYPE for an exclusive F2P Rod Skin!", kode: [{ code: "WORMHYPE", reward: "exclusive F2P Rod Skin. Level 100+ players who own a Worm Fish" }] },
+    { game: "arise-crossover", nama: "ARISE CROSSOVER", event: "3965874490417742475", waktu: "2026-12-19T15:00:00Z", masihAktif: "2026-12-19T17:40:00Z", teks: "Christmas: Krampus Night\nCode: KRAMPUSNIGHT", kode: [{ code: "KRAMPUSNIGHT" }] },
     { game: "typical-colors-2", nama: "Typical Colors 2", event: "8429758208249299731", waktu: "2026-12-15T23:00:06Z", masihAktif: "2026-12-19T14:24:00Z", teks: "Use CODE **JollyMan** to claim a FREE item!", kode: [{ code: "JollyMan", reward: "One Man Jolly" }] },
     { game: "runaways", nama: "RUNAWAYS", event: "6651658796169036561", waktu: "2026-12-18T22:10:04Z", masihAktif: "2026-12-19T14:25:00Z", teks: "SPECIAL CODE: HOHOHO for 3,500 Credz", kode: [{ code: "HOHOHO", reward: "3,500 Credz" }] },
     { game: "grow-every-bite-2", nama: "Grow Every Bite 2", event: "6545326858322444984", waktu: "2026-12-18T16:30:47Z", teks: "NEW CODES:\nMerryChristmas: 20 Spins + 1 hour of 2x Size & 2x Wins\n4000Likes: 15 Spins", kode: [{ code: "MerryChristmas", reward: "20 Spins + 1 hour of 2x Size & 2x Wins" }, { code: "4000Likes", reward: "15 Spins" }] },
