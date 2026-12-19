@@ -11,13 +11,13 @@
 //
 // Butuh ANTHROPIC_API_KEY (secret GitHub); tanpa itu dilewati diam-diam. Gagal sesaat → dicoba
 // lagi jam berikutnya; keluar kode 1 (→ issue/email) hanya bila perlu ditangani orang.
-import { appendFileSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
-import { antrean } from "./src/deskripsi-kode.mjs";
+import { antrean, munculUtuh, perbaikiRagu, susunKodeAi } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -135,11 +135,29 @@ async function klien() {
 }
 const ringkas = (r) => `${r.masuk} token masuk, ${r.keluar} keluar ≈ $${biaya(r).toFixed(4)}`;
 
+/** Kapan sebuah kode pertama tertulis, dari riwayat versi deskripsi (riwayat-YYYY-MM.jsonl). */
+export function sejakRiwayat(dir) {
+  const versi = readdirSync(dir).filter((f) => /^riwayat-.*\.jsonl$/.test(f)).sort()
+    .flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l)));
+  return (game, kode) => versi.find((v) => v.game === game && munculUtuh(v.teks, kode))?.at ?? null;
+}
+
 async function main() {
   const [perintah, nilai] = process.argv.slice(2);
   if (!["--jalan", "--uji"].includes(perintah)) { console.log("perintah: --jalan | --uji N"); process.exitCode = 1; return; }
   const terkini = await bacaTerkini(DATA);
-  const kodeAi = bacaJson(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), { v: 1, hasil: {} });
+  const berkasAi = resolve(DIR_DESKRIPSI(DATA), "kode-ai.json");
+  let kodeAi = bacaJson(berkasAi, { v: 1, hasil: {} });
+  // Yang terlanjur tersimpan sebagai ragu padahal sepola dengan kode lain (kodeSepola).
+  if (perintah === "--jalan" && Object.values(kodeAi.hasil ?? {}).some((h) => h.ragu?.length)) {
+    const p = perbaikiRagu(kodeAi, terkini, sejakRiwayat(DIR_DESKRIPSI(DATA)));
+    if (p.naik.length) {
+      kodeAi = p.kodeAi;
+      writeFileSync(berkasAi, susunKodeAi(kodeAi));
+      console.log(`Kode ragu yang sepola dengan kode lain diterima: ${p.naik.map((x) => `${x.game}:${x.kode}`).join(", ")}`);
+      if (process.env.GITHUB_ENV) appendFileSync(process.env.GITHUB_ENV, "DESKRIPSI_BARU=1\n"); // → commit memicu deploy
+    }
+  }
   const nama = bacaJson(resolve(DATA, "roblox-codes.json"), { games: {} }).games ?? {};
   const bernama = (x) => ({ ...x, nama: nama[x.game]?.name ?? null });
   const aturan = readFileSync(resolve(HERE, "AI-DESKRIPSI.md"), "utf8");

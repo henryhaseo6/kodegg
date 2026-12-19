@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { catatVersi, sidik, susunTerkini, simpanDeskripsi, bacaTerkini } from "../src/deskripsi-db.mjs";
-import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode, bedaBaris, kodeMirip } from "../src/deskripsi-kode.mjs";
+import { munculUtuh, antrean, bagian, terapkanHasil, susunKodeAi, kunciKode, golongkanKode, bedaBaris, kodeMirip, kodeSepola, perbaikiRagu } from "../src/deskripsi-kode.mjs";
 
 const T1 = "2026-12-15T10:00:00.000Z";
 const T2 = "2026-12-15T11:00:00.000Z";
@@ -228,4 +228,30 @@ test("terapkanHasil: kode yang dihapus pengembang disimpan di `hapus`, yang ditu
   assert.deepEqual(baca(a2, "CODES: UPDATE", ["UPDATE"], T3).hasil.a.hapus, [{ kode: "COOKIES", sejak: T1, dihapus: T2 }]);
   // Ditulis lagi → hidup.
   assert.equal(baca(a2, "CODES: UPDATE, COOKIES", ["UPDATE", "COOKIES"], T3).hasil.a.hapus, undefined);
+});
+
+test("kode ragu yang sepola dengan ≥3 kode di deret yang sama diterima (AURA X, 19 Des 2026)", () => {
+  const teks = 'This is AURA X.\nUnlock your Aura.\n\nUse "DRAGONSCAN" to get 3 single-use Dragon Radars\nUse "MERRYXMAS" to get 3 Wrapped Gifts!\nUse "X" to get X Chat Title\nUse "TRAININGDAY" to get 2 Training Wraps';
+  const tiga = ["DRAGONSCAN", "MERRYXMAS", "TRAININGDAY"];
+  assert.deepEqual(kodeSepola(teks, tiga, ["X"]), [{ kode: "X", hadiah: "X Chat Title" }]);
+  const terkini = { "aura-x": { teks, sidik: "s", sejak: T2 } };
+  const r = terapkanHasil({ masukan: [{ game: "aura-x", sidik: "s", kode: tiga, ragu: ["X"], catatan: "placeholder" }], terkini, now: T2 }).kodeAi.hasil["aura-x"];
+  assert.deepEqual([r.kode.map((k) => k.kode), r.kode.at(-1).hadiah, r.ragu, r.catatan], [[...tiga, "X"], "X Chat Title", undefined, undefined]);
+  // Yang sudah tersimpan ikut dibetulkan, dengan tanggal pertama kali tertulis.
+  const simpan = { hasil: { "aura-x": { sidik: "s", versi: T2, kode: tiga.map((kode) => ({ kode, sejak: T2 })), ragu: ["X"], catatan: "placeholder" } } };
+  const p = perbaikiRagu(simpan, terkini, () => "2026-12-15T16:02:52.273Z");
+  assert.deepEqual(p.naik, [{ game: "aura-x", kode: "X" }]);
+  assert.deepEqual(p.kodeAi.hasil["aura-x"].kode.at(-1), { kode: "X", sejak: "2026-12-15T16:02:52.273Z", hadiah: "X Chat Title" });
+  assert.equal(p.kodeAi.hasil["aura-x"].ragu, undefined);
+  assert.deepEqual(perbaikiRagu(p.kodeAi, terkini).naik, [], "aman diulang");
+});
+
+test("kodeSepola tak menerima kode lama, contoh, atau yang di luar deret", () => {
+  const t = 'Use "A1" to get 1 Gem\nUse "B2" to get 2 Gems\nUse "C3" to get 3 Gems';
+  const k = ["A1", "B2", "C3"];
+  assert.deepEqual(kodeSepola(`${t}\nExpired codes:\nUse "OLD9" to get 9 Gems`, k, ["OLD9"]), [], "judul memutus deret");
+  assert.deepEqual(kodeSepola(`${t}\nUse "OLD9" (expired)`, k, ["OLD9"]), []);
+  assert.deepEqual(kodeSepola(`${t}\nUse "CODE" to get rewards`, k, ["CODE"]), []);
+  assert.deepEqual(kodeSepola(`${t}\nJoin "VIP" to get perks`, k, ["VIP"]), [], "polanya beda");
+  assert.deepEqual(kodeSepola('Use "A1" to get 1 Gem\nUse "X" to get X', ["A1"], ["X"]), [], "kurang dari tiga kode");
 });
