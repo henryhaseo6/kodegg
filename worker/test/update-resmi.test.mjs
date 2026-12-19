@@ -112,8 +112,20 @@ test("catatan sudah-dibaca dipangkas; kode di channel update jadi bahan alarm", 
   assert.ok(Math.abs(waktuId(baru) - (NOW - 864e5)) < 1000);
   assert.deepEqual(pangkasDibaca({ [baru]: "a", [tua]: "b" }, NOW), { [baru]: "a" });
   const kita = new Map([["gi", new Map([["lama1", "aktif"]])]]);
-  const n = kodeNyasar([p("1", "gi", { kode: [{ code: "LAMA1" }, { code: "BARU1" }] }), p("2", "gi", { kode: [{ code: "LAMA1" }] })], kita);
+  const n = kodeNyasar([p("1", "gi", { kode: [{ code: "LAMA1" }, { code: "BARU1" }] }), p("2", "gi", { kode: [{ code: "LAMA1" }] })], kita, { now: NOW });
   assert.deepEqual(n.map((x) => [x.id, x.ragu.map((r) => r.code)]), [["1", ["BARU1"]]]);
+});
+
+test("kode yang sudah dibaca dari kode-resmi atau manual tak memicu alarm lewat update-resmi", () => {
+  // Anime Crusaders X, 18 Des 2026: pengumuman yang sama diteruskan ke dua channel.
+  const url = "https://discord.com/channels/1216386578856022066/1399381537983823992/1583580413538996387";
+  const salinan = p("20", "anime-crusaders", { platform: "roblox", url, kode: [{ code: "MAJORSNOWFLAKEBOOST" }] });
+  const feed = [p("19", "anime-crusaders", { platform: "roblox", url, kode: [{ code: "MAJORSNOWFLAKEBOOST" }] })];
+  const codes = (daftar, o) => kodeNyasar(daftar, new Map(), { now: NOW, ...o }).flatMap((x) => x.ragu.map((r) => r.code));
+  assert.deepEqual(codes([salinan], { feed }), []);
+  assert.deepEqual(codes([salinan]), ["MAJORSNOWFLAKEBOOST"], "hanya ada di update-resmi → tetap dilaporkan");
+  assert.deepEqual(codes([{ ...salinan, url: null }], { feed }), [], "kodenya sudah tercatat di pengumuman lain");
+  assert.deepEqual(codes([{ ...salinan, waktu: "2026-12-18T17:30:00.000Z" }]), [], "belum sejam: salinan di kode-resmi mungkin menyusul");
 });
 
 test("channel update-resmi* terpisah dari kode-resmi*", async () => {

@@ -15,6 +15,7 @@ export const JENIS = ["update", "jadwal", "event", "lain"];
 // Naikkan bila PETUNJUK atau pagarnya berubah, lalu tulis di perluDibaca apa yang dibaca ulang.
 export const VERSI_RINGKAS = 3;
 export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
+const TUNGGU_NYASAR_MS = 60 * 60e3; // kode di channel update baru dilaporkan sesudah sejam
 const SIMPAN_HARI = 45; // cukup yang terbaru; tak ada arsip permanen (keputusan pemilik situs)
 const MAKS_PER_GAME = 8;
 const TEKS_MAKS = 4000;
@@ -201,11 +202,22 @@ export function gabungUpdate(lama, baru, { dihapus = new Set(), now = Date.now()
 /** Catatan "sudah dibaca" cukup untuk pengumuman yang masih mungkin dibaca ulang. */
 export const pangkasDibaca = (dibaca, now = Date.now()) => Object.fromEntries(Object.entries(dibaca ?? {}).filter(([id]) => now - waktuId(id) <= (UMUR_BACA_HARI + 2) * 864e5));
 
-/** Kode di channel update yang belum kita punya → bahan alarm cek-kode (email). */
-export function kodeNyasar(catatan, kita) {
+/**
+ * Kode di channel update yang belum kita punya → bahan alarm cek-kode (email).
+ * @param {object[]} feed  pengumuman yang sudah dibaca sebagai sumber kode (kode-resmi* & manual).
+ *   Channel yang di-Follow di kode-resmi DAN update-resmi mengirim pengumuman yang sama dua kali
+ *   (Anime Crusaders X MAJORSNOWFLAKEBOOST, 19 Des 2026: kodenya sudah tayang, alarmnya tetap
+ *   terkirim karena `kita` hanya memuat kode dari situs sumber).
+ */
+export function kodeNyasar(catatan, kita, { feed = [], now = Date.now() } = {}) {
+  const dikenal = new Set(feed.flatMap((f) => (f.kode ?? []).map((k) => `${k.game ?? f.game}:${String(k.code).toLowerCase()}`)));
+  const pesanFeed = new Set(feed.map((f) => f.url).filter(Boolean));
   return (catatan ?? []).flatMap((p) => {
     if (p.jenis === "follow" || !p.game) return [];
-    const baru = (p.kode ?? []).filter((k) => !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase()));
+    if (p.url && pesanFeed.has(p.url)) return []; // pembacaan & alarmnya urusan kode-resmi
+    // kode-resmi dibaca beberapa menit lebih awal di run yang sama; salinannya mungkin belum masuk.
+    if (now - (Date.parse(p.waktu ?? "") || 0) < TUNGGU_NYASAR_MS) return [];
+    const baru = (p.kode ?? []).filter((k) => !dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase()));
     if (!baru.length) return [];
     return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, cuplikan: p.cuplikan, kode: [], kandidat: [],
       ragu: baru.map((k) => ({ code: k.code, alasan: "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
