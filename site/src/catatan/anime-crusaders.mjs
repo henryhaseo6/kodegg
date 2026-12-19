@@ -18,7 +18,7 @@ export default {
       en: "How to get the best units, which relics and traits fit, free Trait Remnants, and tips from the developer.",
     },
   },
-  diperbarui: "2026-12-19T06:40:00Z",
+  diperbarui: "2026-12-19T09:43:00Z",
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
@@ -183,6 +183,19 @@ export default {
     en: ["Summarised from the developer's announcements since August 2025 on the", "official Anime Crusaders X Discord"],
   },
   update: [
+    { waktu: "2026-12-19T08:54:00Z", kode: [],
+      id: ["Purgatory lebih ringan di awal", "Modal awal Purgatory naik dari 600 ke 4,350 yen. Malam sebelumnya, Blood Pact di Devil City juga dilemahkan: HP musuh yang mati hanya pindah ke boss terdekat, dan HP boss paling banyak jadi dua kali lipat."],
+      en: ["An easier start in Purgatory", "Purgatory's starting yen went up from 600 to 4,350. The night before, Blood Pact in Devil City was weakened too: a dead enemy's health only goes to the nearest boss, and a boss can gain at most double its health."] },
+    { waktu: "2026-12-18T20:23:12Z", url: kanal("1583580413538996387"), kode: ["MAJORSNOWFLAKEBOOST"],
+      id: ["Major Weekend Event", "Snowflakes bertambah 50% selama akhir pekan ini, dan bonusnya ditumpuk dengan event akhir pekan biasa."],
+      en: ["Major Weekend Event", "Snowflakes get a +50% boost for this weekend only, on top of the regular weekend event."] },
+    { waktu: "2026-12-18T17:34:00Z", kode: [],
+      rincian: {
+        id: ["Sigils: tier tidak lagi kembali ke 1 saat Replay, dan Auto Retry tetap di tier yang sedang kamu farm", "Snowfall Siege: unit baru memberi damage tambahan, dan ada tombol info untuk tiap cuaca", "The Rift: hadiah dan pity yang tidak terhitung sudah dibetulkan, dan restart tidak lagi menghabiskan kesempatanmu", "World Boss Hunt: modifier High Cost dihapus", "Abyss Tower: unit farm bisa dipakai di ketiga stage", "Skill Tree: tombol Buffs merangkum semua buff yang aktif"],
+        en: ["Sigils: tiers no longer reset to 1 on Replay, and Auto Retry stays on the tier you are farming", "Snowfall Siege: the new units deal extra damage, and an info button explains every weather", "The Rift: rewards and pity that did not count were fixed, and restarting no longer uses your attempt", "World Boss Hunt: the High Cost modifier was removed", "Abyss Tower: farm units work on all 3 stages", "Skill Tree: a Buffs button sums up every active buff"],
+      },
+      id: ["Perbaikan setelah Update 12.0", "Empat patch kecil dalam beberapa jam setelah rilis, kebanyakan untuk mode Natal."],
+      en: ["Fixes after Update 12.0", "Four small patches within hours of the release, mostly for the Christmas modes."] },
     { waktu: "2026-12-18T13:27:08Z", url: kanal("1583475708087509195"), kode: ["MAJORBUGFIXESCHRISTMAS"],
       id: ["Perbaikan bug", "Trade API sempat mati dan bundle gagal ditukar, lalu pulih. Kata developer, pemindaian bundle di lobby butuh paling lama satu menit."],
       en: ["Bug fixes", "The Trade API went down and bundles could not be redeemed, then it came back. The developer says scanning bundles in the lobby takes a minute at most."] },
@@ -364,8 +377,8 @@ export default {
       en: ["Crusader Token", "Every enemy has a 1 in 5,000,000 chance to spawn gold and carry a Crusader Token. It is worth 5,000 Trait Remnants and 250,000 Gems, and each player can only get it once. There is no pity. It does not appear in Eskanoor's Trial, and since 18 December 2026 not in Sigils either."],
     },
     {
-      id: ["Skill Points dari Purgatory", "Purgatory adalah act Hard di tiap story world yang sudah kamu tamatkan. Selesaikan dengan 3 modifier untuk 1 Skill Point, dan dengan kelima modifier untuk 1 lagi: Onslaught (wave tanpa jeda), 2x HP, 0.5x Yen, Unbreakable (base hanya 1 nyawa), dan Crusader (satu musuh lolos berarti kalah). Salah memilih pohon? Reset-nya 25,000 Gold."],
-      en: ["Skill Points from Purgatory", "Purgatory is a Hard act in every story world you have already cleared. Clear it with 3 modifiers for 1 Skill Point, and with all five for 1 more: Onslaught (waves without a break), 2x HP, 0.5x Yen, Unbreakable (your base has 1 life) and Crusader (a single leak loses). Picked the wrong tree? A reset costs 25,000 Gold."],
+      id: ["Skill Points dari Purgatory", "Purgatory adalah act Hard di tiap story world yang sudah kamu tamatkan. Modal awalnya 4,350 yen sejak 19 Desember 2026, sebelumnya cuma 600. Selesaikan dengan 3 modifier untuk 1 Skill Point, dan dengan kelima modifier untuk 1 lagi: Onslaught (wave tanpa jeda), 2x HP, 0.5x Yen, Unbreakable (base hanya 1 nyawa), dan Crusader (satu musuh lolos berarti kalah). Salah memilih pohon? Reset-nya 25,000 Gold."],
+      en: ["Skill Points from Purgatory", "Purgatory is a Hard act in every story world you have already cleared. You start with 4,350 yen since 19 December 2026, up from 600. Clear it with 3 modifiers for 1 Skill Point, and with all five for 1 more: Onslaught (waves without a break), 2x HP, 0.5x Yen, Unbreakable (your base has 1 life) and Crusader (a single leak loses). Picked the wrong tree? A reset costs 25,000 Gold."],
     },
     {
       id: ["Limit Break: perk yang dipilih", "Unit level 100 bisa di-Limit Break dengan mengorbankan 10 unit Mythic, Secret, atau Exclusive yang belum dievolusi, atau 5 yang sudah. Tim bantuan mereka menyarankan Limitless atau Boss Slayer untuk unit DPS, dan SPA atau Range untuk unit support. Limit Break hilang kalau unitnya di-trade."],
