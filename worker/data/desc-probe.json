@@ -111072,5 +111072,54 @@
    "terakhir": "2026-12-19",
    "sudahPunya": true
   }
+ },
+ "build-an-internet-cafe": {
+  "desks": {
+   "tulis": "desks",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  },
+  "gamers": {
+   "tulis": "gamers",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  },
+  "payment": {
+   "tulis": "payment",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  },
+  "snacks": {
+   "tulis": "snacks",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  },
+  "reviews": {
+   "tulis": "reviews",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  }
+ },
+ "it-helps-you-clean": {
+  "stayed": {
+   "tulis": "stayed",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  },
+  "didn": {
+   "tulis": "didn",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  },
+  "alright": {
+   "tulis": "alright",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  },
+  "tidy": {
+   "tulis": "tidy",
+   "pertama": 1797691101607,
+   "terakhir": "2026-12-19"
+  }
  }
 }

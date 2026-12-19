@@ -1,8 +1,24 @@
 {
- "updatedAt": "2026-12-19T14:11:59.822Z",
+ "updatedAt": "2026-12-19T14:40:30.334Z",
  "v": 1,
  "versi": 4,
  "update": {
+  "1-jutsu-evolution": [
+   {
+    "id": "1581324810913694650",
+    "waktu": "2026-12-12T15:00:14.516Z",
+    "url": "https://www.roblox.com/events/4183215541703541354",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 5 Return to Naruto: World 6 dan mode PVP",
+     "en": "Update 5 Return to Naruto: World 6 and PVP mode"
+    },
+    "isi": {
+     "id": "Update 5 bertajuk Return to Naruto menghadirkan World 6 dan PVP, tempat pemain menantang pemain lain dan menguji jutsu favorit mereka dalam pertarungan.",
+     "en": "Update 5, titled Return to Naruto, brings World 6 and PVP, where players challenge other players and test their favorite jutsu in battle."
+    }
+   }
+  ],
   "100-days-at-sea": [
    {
     "id": "1583574749534492025",
@@ -16,6 +32,22 @@
     "isi": {
      "id": "Santa Claws mengambil teman-temanmu. Selamatkan mereka dari Santa dan para elf jahat untuk mendapat hadiah terbatas yang unik.",
      "en": "Santa Claws is taking your friends. Rescue them from Santa and his evil elves to earn unique limited rewards."
+    }
+   }
+  ],
+  "anime-brawlers-simulator": [
+   {
+    "id": "1583574577807447827",
+    "waktu": "2026-12-18T20:00:00.742Z",
+    "url": "https://www.roblox.com/events/9125664641050083909",
+    "jenis": "update",
+    "judul": {
+     "id": "Update One Piece: 8 unit baru, pulau baru, dan raid",
+     "en": "One Piece update: 8 new units, new island, and raid"
+    },
+    "isi": {
+     "id": "Update ini menambahkan 8 unit baru (beserta versi shinies), pulau baru, raid baru, dan stat yang diseimbangkan ulang untuk konten sulit.",
+     "en": "This update adds 8 new units (with shinies), a new island, a new raid, and fully rebalanced stats for hard content."
     }
    }
   ],
@@ -138,6 +170,22 @@
     }
    }
   ],
+  "armless-detective": [
+   {
+    "id": "1583589860223480969",
+    "waktu": "2026-12-18T21:00:44.354Z",
+    "url": "https://www.roblox.com/events/7480539103442895498",
+    "jenis": "event",
+    "judul": {
+     "id": "Christmas 2026 Event dengan Advent Calendar harian dan Santa's Workshop",
+     "en": "Christmas 2026 Event with a daily Advent Calendar and Santa's Workshop"
+    },
+    "isi": {
+     "id": "Santa's Workshop kembali dengan modifier tertentu, Christmas Crate berisi kosmetik lama dan baru, serta Snowflakes bisa dibelanjakan di event shop. Advent Calendar memberi hadiah baru setiap hari dari 18 Desember hingga 1 Januari.",
+     "en": "Santa's Workshop returns with certain modifiers, Christmas Crate holds old and new cosmetics, and Snowflakes can be spent in the event shop. Advent Calendar gives new daily rewards from December 18th to January 1st."
+    }
+   }
+  ],
   "ba": [
    {
     "id": "1583426612471398422",
@@ -203,6 +251,22 @@
     }
    }
   ],
+  "cookie-playground": [
+   {
+    "id": "1582487503259613952",
+    "waktu": "2026-12-15T20:00:21.973Z",
+    "url": "https://www.roblox.com/events/8487302905259491980",
+    "jenis": "event",
+    "judul": {
+     "id": "Cookie Shop dibuka dengan pelanggan salju dan Santa",
+     "en": "Cookie Shop opens with snowman customers and Santa"
+    },
+    "isi": {
+     "id": "Cookie Shop kini dibuka. Setiap snowman meminta kue khusus yang ditampilkan di gelembung pesanan, dan pemain harus menjatuhkan atau melempar kue yang tepat ke sarung tangan mereka. Santa datang jarang dengan pesanan khusus dan imbalan gumdrops emas.",
+     "en": "The Cookie Shop is now open. Each snowman asks for a special cookie shown in their order bubble, and players must drop or throw the right cookie into their mitten. Santa visits rarely with a special order and rewards a large pile of golden gumdrops."
+    }
+   }
+  ],
   "dandy-s-world": [
    {
     "id": "1583574639694171951",
@@ -230,6 +294,85 @@
     "isi": {
      "id": "Christmas Week 2 menghadirkan golden skin quest untuk Coal dan Bobette, Sleigh-Time Bundle premium seharga 700 Robux, serta Experiment baru Skating Score Attack di Floor 5 The Labs.",
      "en": "Christmas Week 2 brings golden skin quests for Coal and Bobette, the premium Sleigh-Time Bundle for 700 Robux, and the new Skating Score Attack experiment on Floor 5 of The Labs."
+    }
+   }
+  ],
+  "deagle-arena": [
+   {
+    "id": "1583846482644553325",
+    "waktu": "2026-12-19T14:00:27.907Z",
+    "url": "https://www.roblox.com/events/2524870947226387065",
+    "jenis": "update",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Winter Update #3: bundle Maelstrom Dragon dan perubahan Ranked",
+     "en": "Winter Update #3: Maelstrom Dragon bundle and Ranked changes"
+    },
+    "isi": {
+     "id": "Ranked kini hanya FFA, Cobra dan Robot hilang dari Premium Crate pada 26 Desember, dan bundle Maelstrom Dragon terbatas 100 salinan di seluruh game.",
+     "en": "Ranked is now FFA only, Cobra and Robot leave the Premium Crate on 26 December, and the Maelstrom Dragon bundle is limited to 100 copies in the whole game."
+    }
+   }
+  ],
+  "decorate-a-cake": [
+   {
+    "id": "1583514208904562194",
+    "waktu": "2026-12-18T16:00:07.674Z",
+    "url": "https://www.roblox.com/events/7966922856609219170",
+    "jenis": "update",
+    "judul": {
+     "id": "Dekorasi dan kue baru: frosting, topping, dan dua bentuk kue",
+     "en": "New decorations and cakes: frosting, toppings, and two new cake shapes"
+    },
+    "isi": {
+     "id": "Ada frosting, topping, dan crumbles baru, serta dua bentuk kue unik tambahan.",
+     "en": "New frosting, toppings, and crumbles are added, along with two more unique cake shapes."
+    }
+   },
+   {
+    "id": "1581762635366597077",
+    "waktu": "2026-12-13T20:00:00.000Z",
+    "url": "https://www.roblox.com/events/4395372685272679187",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Decorating Mode dengan dunia bertema Natal",
+     "en": "Christmas Decorating Mode with a Christmas-themed world"
+    },
+    "isi": {
+     "id": "Mode dekorasi Christmas menghadirkan dunia baru bertema Natal, salju, dan dekorasi kue bertema Christmas.",
+     "en": "Christmas Decorating Mode adds a new Christmas-inspired world, snowfall, and new cake decorations."
+    }
+   }
+  ],
+  "dont-brake": [
+   {
+    "id": "1581339963302394538",
+    "waktu": "2026-12-12T16:00:27.127Z",
+    "url": "https://www.roblox.com/events/3707214216372028041",
+    "jenis": "update",
+    "judul": {
+     "id": "DON'T BRAKE: mode 4 pemain dan map City",
+     "en": "DON'T BRAKE: 4-player mode and City map"
+    },
+    "isi": {
+     "id": "Map baru City hadir dengan empat tingkat kesulitan, mode 4 pemain lewat DUO atau QUAD, tiga kendaraan baru, dan mode ENDLESS yang kini juga melewati City.",
+     "en": "The new City map has four difficulties, with 4-player mode through DUO or QUAD, three new vehicles, and ENDLESS mode that now also runs through City."
+    }
+   }
+  ],
+  "dream-car-collection": [
+   {
+    "id": "1581747779464855251",
+    "waktu": "2026-12-13T19:00:58.077Z",
+    "url": "https://www.roblox.com/events/2287102918972801586",
+    "jenis": "event",
+    "judul": {
+     "id": "Cars-mas Event Part 1 dengan mobil terbatas dan Event Shop",
+     "en": "Cars-mas Event Part 1 with limited cars and an Event Shop"
+    },
+    "isi": {
+     "id": "Part pertama event Natal ini menghadirkan mobil terbatas, Event Shop, banyak hadiah presents, dan CARSMAS Admin Abuse.",
+     "en": "Part 1 of the Christmas event adds limited cars, an Event Shop, many presents, and CARSMAS Admin Abuse."
     }
    }
   ],
@@ -298,6 +441,22 @@
     }
    }
   ],
+  "evomon": [
+   {
+    "id": "1583272768526275405",
+    "waktu": "2026-12-18T00:00:43.802Z",
+    "url": "https://www.roblox.com/events/3006618492240790136",
+    "jenis": "event",
+    "judul": {
+     "id": "Weekend Event: hadiah dungeon dan Prismatic Pity 2×",
+     "en": "Weekend Event: dungeon rewards and Prismatic Pity 2×"
+    },
+    "isi": {
+     "id": "Jumat–Minggu (UTC) hadiah Equipment Dungeon 2× (3 kali per hari) dan EXP Dungeon 2× (2 kali per hari), serta Prismatic Pity Progress 2× hingga 30 penangkapan Prismatic.",
+     "en": "Friday–Sunday (UTC) Equipment Dungeon rewards 2× (3 runs per day) and EXP Dungeon rewards 2× (2 runs per day), plus Prismatic Pity Progress 2× until 30 Prismatic catches."
+    }
+   }
+  ],
   "fish-it": [
    {
     "id": "1581493507850492044",
@@ -314,6 +473,22 @@
     }
    }
   ],
+  "freeze-for-ugc": [
+   {
+    "id": "1583521891187498534",
+    "waktu": "2026-12-18T16:30:39.273Z",
+    "url": "https://www.roblox.com/events/8764056398249198149",
+    "jenis": "update",
+    "judul": {
+     "id": "Pekan 2x Time dan item baru",
+     "en": "Weekend 2x Time and new items"
+    },
+    "isi": {
+     "id": "Selama akhir pekan, pemain mendapat 2x Time saat melintasi jembatan kaca. Item baru TV Head, Dragon Helmet, dan Frog Hat tampil di showcase.",
+     "en": "Over the weekend, players earn 2x Time while crossing the glass bridge. New items TV Head, Dragon Helmet, and Frog Hat are shown in the showcase."
+    }
+   }
+  ],
   "garden-tower-defense": [
    {
     "id": "1583831363478985429",
@@ -327,6 +502,22 @@
     "isi": {
      "id": "Update Festive Frenzy Part 2 sudah rilis dengan Freeze Mode, Santa's Showdown Survival Mode, Endless Mode, Elf Gnomestoker, dan Peppermintnado.",
      "en": "The Festive Frenzy Part 2 update is out now, adding Freeze Mode, Santa's Showdown Survival Mode, Endless Mode, Elf Gnomestoker, and Peppermintnado."
+    }
+   }
+  ],
+  "grow-every-bite-2": [
+   {
+    "id": "1583521924179750888",
+    "waktu": "2026-12-18T16:30:47.139Z",
+    "url": "https://www.roblox.com/events/6545326858322444984",
+    "jenis": "update",
+    "judul": {
+     "id": "Winter World baru dengan boss Giant Snowman",
+     "en": "New Winter World with the Giant Snowman boss"
+    },
+    "isi": {
+     "id": "Winter World baru dibuka setelah 20 Rebirths, dengan Candy Canes, trail dan aura baru, serta boss Giant Snowman yang muncul setiap 20 menit.",
+     "en": "The new Winter World opens at 20 Rebirths, with Candy Canes, new trails and auras, and the Giant Snowman boss, which spawns every 20 minutes."
     }
    }
   ],
@@ -425,6 +616,22 @@
     }
    }
   ],
+  "murder-mystery-duels": [
+   {
+    "id": "1581747630466841677",
+    "waktu": "2026-12-13T19:00:22.553Z",
+    "url": "https://www.roblox.com/events/2261965815284892434",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas dan Season 1: map Sector baru dan perubahan map",
+     "en": "Christmas and Season 1: new Sector map and map changes"
+    },
+    "isi": {
+     "id": "Sector hadir sebagai map baru, Research Facility dirombak, dan Hotel serta Biolab dihapus. Ada Christmas Pass dengan 19 level hadiah dan Advent Calendar.",
+     "en": "The new Sector map is added, Research Facility is revamped, and Hotel and Biolab are removed. Includes the Christmas Pass with 19 reward levels and an Advent Calendar."
+    }
+   }
+  ],
   "nfl-universe-football": [
    {
     "id": "1583623831245895112",
@@ -520,6 +727,22 @@
     }
    }
   ],
+  "project-mirror-labyrinth": [
+   {
+    "id": "1582532843341917282",
+    "waktu": "2026-12-15T23:00:31.891Z",
+    "url": "https://www.roblox.com/events/6458694684228321878",
+    "jenis": "event",
+    "judul": {
+     "id": "Detour II dan banner Musicians of Bremen",
+     "en": "Detour II and Musicians of Bremen Banner"
+    },
+    "isi": {
+     "id": "Detour II menambah misi baru dengan hadiah lebih banyak dan dua Abnormalities baru. Pemilik Detour Reward Bag tidak perlu membeli lagi, sedangkan banner Musicians of Bremen memberi rate up +500% untuk Musicians.",
+     "en": "Detour II adds new missions with more rewards and two new Abnormalities. Owners of the Detour Reward Bag do not need to buy it again, and the Musicians of Bremen banner gives +500% rate up on Musicians."
+    }
+   }
+  ],
   "r1999": [
    {
     "id": "1583334679535423673",
@@ -598,6 +821,22 @@
     }
    }
   ],
+  "realm-of-beasts": [
+   {
+    "id": "1583272637563019483",
+    "waktu": "2026-12-18T00:00:12.578Z",
+    "url": "https://www.roblox.com/events/2791789431246422652",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "Moonprancer bisa dibuka lebih awal",
+     "en": "Moonprancer can be unlocked earlier"
+    },
+    "isi": {
+     "id": "Moonprancer dapat dibuka mulai tanggal 18, bukan tanggal 25 seperti sebelumnya.",
+     "en": "Moonprancer will be unlockable on the 18th instead of the 25th."
+    }
+   }
+  ],
   "rivals": [
    {
     "id": "1583182159807457494",
@@ -630,6 +869,22 @@
     }
    }
   ],
+  "san-diego-border-roleplay": [
+   {
+    "id": "1581355096514947143",
+    "waktu": "2026-12-12T17:00:35.166Z",
+    "url": "https://www.roblox.com/events/5917771838341120780",
+    "jenis": "update",
+    "judul": {
+     "id": "Weapon Customisation hadir di update terbaru",
+     "en": "Weapon Customisation arrives in the new update"
+    },
+    "isi": {
+     "id": "Senjata kini bisa disesuaikan dengan skin, stiker, dan attachment.",
+     "en": "Weapons can now be customised with skins, stickers and attachments."
+    }
+   }
+  ],
   "slayers-2": [
    {
     "id": "1583605022003504837",
@@ -643,6 +898,38 @@
     "isi": {
      "id": "Update ini menambahkan Mist Breathing, Map 2, Bewitchment Demon Art, Flying Santa Event, senjata baru Bow, Random Camp Encounters, mode PvP Draft Mode, Christmas Bundle Part 1, dan kenaikan level cap kecil.",
      "en": "This update adds Mist Breathing, Map 2, Bewitchment Demon Art, Flying Santa Event, the new Bow weapon, Random Camp Encounters, PvP Draft Mode, Christmas Bundle Part 1, and a small level cap increase."
+    }
+   }
+  ],
+  "slime-card-collection": [
+   {
+    "id": "1583499196471096919",
+    "waktu": "2026-12-18T15:00:28.431Z",
+    "url": "https://www.roblox.com/events/6578143388365881909",
+    "jenis": "update",
+    "judul": {
+     "id": "Pack Toybox dan Viking serta dua Slime Boss baru",
+     "en": "Toybox and Viking packs and two new Slime Bosses"
+    },
+    "isi": {
+     "id": "Pack baru Toybox dan Viking tersedia di Crystal Binder. Dua Slime Boss baru, Toymaker dan Jarl, ada di Slime Boss Tower.",
+     "en": "New Toybox and Viking packs are available in the Crystal Binder. Two new Slime Bosses, Toymaker and Jarl, are in the Slime Boss Tower."
+    }
+   }
+  ],
+  "tank-game": [
+   {
+    "id": "1583559714183667174",
+    "waktu": "2026-12-18T19:00:56.978Z",
+    "url": "https://www.roblox.com/events/4805384287088149133",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 3.2: New Chests Knight & Royal dan 8 New Exclusives",
+     "en": "Update 3.2: New Chests Knight & Royal and 8 New Exclusives"
+    },
+    "isi": {
+     "id": "Versi 3.2 menambahkan 2 New Chests (Knight & Royal), 8 New Exclusives, 4 New Secrets, 3 New Quest Tanks, 3 Extra Stat Points, dan perubahan balancing besar.",
+     "en": "Version 3.2 adds 2 New Chests (Knight & Royal), 8 New Exclusives, 4 New Secrets, 3 New Quest Tanks, 3 Extra Stat Points, and huge balancing changes."
     }
    }
   ],
@@ -708,6 +995,54 @@
     "isi": {
      "id": "Hangar Tower menurunkan jet dan pasukan dari atas, termasuk Iron Clad MK 3, Rail Troopers eksklusif, dan GDA orbital gunship. Ada 9 jenis unit jet yang bisa dikirim.",
      "en": "Hangar Tower deploys jets and troops from above, including the Iron Clad MK 3, exclusive Rail Troopers, and a GDA orbital gunship. Nine types of jet units can be sent in."
+    }
+   }
+  ],
+  "typical-colors-2": [
+   {
+    "id": "1582532737792276077",
+    "waktu": "2026-12-15T23:00:06.726Z",
+    "url": "https://www.roblox.com/events/8429758208249299731",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: balance senjata dan kosmetik baru",
+     "en": "Christmas Update: weapon balance and new cosmetics"
+    },
+    "isi": {
+     "id": "Update Natal ini menambahkan opsi kustomisasi HUD, 8 kosmetik baru, 2 taunt baru, serta perubahan balance senjata dan autobalance.",
+     "en": "This Christmas update adds HUD customization options, 8 new cosmetics, 2 new taunts, and weapon balance changes along with autobalance adjustments."
+    }
+   }
+  ],
+  "wake-up-an-animal": [
+   {
+    "id": "1582804691107911798",
+    "waktu": "2026-12-16T17:00:45.449Z",
+    "url": "https://www.roblox.com/events/3424121199249195580",
+    "jenis": "update",
+    "judul": {
+     "id": "Echo Rift: empat dunia baru dan 16 pet",
+     "en": "Echo Rift: four new worlds and 16 pets"
+    },
+    "isi": {
+     "id": "Empat dunia baru, yaitu Coral Kingdom, Sakura Shrine, Inferno Forge, dan Storm Citadel, masing-masing berisi empat pet baru. Echo Rain menaikkan latihan Breath, Echo Sandstorm menaikkan income pen, dan Echo Aurora memberi keduanya di base.",
+     "en": "Four new worlds, Coral Kingdom, Sakura Shrine, Inferno Forge, and Storm Citadel, each hide four new pets. Echo Rain boosts Breath training, Echo Sandstorm boosts pen income, and Echo Aurora gives both bonuses at the base."
+    }
+   }
+  ],
+  "world-zero": [
+   {
+    "id": "1583604773684144877",
+    "waktu": "2026-12-18T22:00:00.000Z",
+    "url": "https://www.roblox.com/events/2103672361199599763",
+    "jenis": "event",
+    "judul": {
+     "id": "Christmas Event Week 2: Santa Boss, Coin Shop, quest baru",
+     "en": "Christmas Event Week 2: Santa Boss, Coin Shop, new quests"
+    },
+    "isi": {
+     "id": "Minggu kedua Christmas Event menghadirkan Santa Boss Fight, Christmas Coin Shop, dan Christmas Quests baru.",
+     "en": "Week 2 of the Christmas Event adds the Santa Boss Fight, the Christmas Coin Shop, and new Christmas Quests."
     }
    }
   ],
@@ -942,6 +1277,35 @@
   "1583574574694938276": "9f6536eef2c0",
   "1583559475200782088": "3a4570c3914c",
   "1583605022003504837": "887b13f86899",
-  "1583607309220458627": "8b73e659922c"
+  "1583607309220458627": "8b73e659922c",
+  "1583847899563823249": "1f264a751b0c",
+  "1581339963302394538": "b3f2d1d579a1",
+  "1581355096514947143": "c076e3f633d4",
+  "1583846482644553325": "6a8f9f8732e4",
+  "1581747630466841677": "388997ff339c",
+  "1582804691107911798": "e46ed7d958aa",
+  "1581702300920419762": "af1fd4037be9",
+  "1583514208904562194": "98eddcef311e",
+  "1581762635366597077": "2844b28c8d32",
+  "1582366834198819699": "4142a88a0e58",
+  "1582366765722492265": "b625fbb2c6ee",
+  "1581747779464855251": "c99acbd146d2",
+  "1582487503259613952": "ba44242a1b79",
+  "1583559714183667174": "28c5777e8ed2",
+  "1581324810913694650": "2cff9b4565ce",
+  "1583574577807447827": "34dfe3979c52",
+  "1582569932729190861": "f47e1b3d76e9",
+  "1583521924179750888": "f8a8041c6103",
+  "1581901170165950956": "26816bd4d162",
+  "1582563154461670160": "19e5507b555c",
+  "1583272768526275405": "5419598da7ec",
+  "1583604773684144877": "0c6f63ea1316",
+  "1582910442626968590": "c5520a1e66c3",
+  "1582532737792276077": "a3541c79add3",
+  "1583521891187498534": "b7e398a7cbb3",
+  "1582532843341917282": "079b5db552bb",
+  "1583272637563019483": "31179ce9aa98",
+  "1583499196471096919": "7bdb3b4991e4",
+  "1583589860223480969": "d5cdb4e3c8e5"
  }
 }
