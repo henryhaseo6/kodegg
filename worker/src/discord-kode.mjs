@@ -929,7 +929,8 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   // Belum ada satu kode pun, tapi ada yang TATA LETAKNYA seperti kode + hadiah → ditahan
   // dan diemailkan (permintaan pemilik situs: ragu = jangan tampil, beri tahu).
   const mirip = hasil.length || mungkin.length ? [] : miripKodeBerhadiah(s, [...mati, ...toko]);
-  return { kode: hasil, semuaLamaMati, konteks, ...(bahasa !== "en" ? { bahasa } : {}), ...(mati.length ? { mati } : {}), ...(toko.length ? { bukan: toko } : {}), ...(mungkin.length ? { mungkin } : {}), ...(mirip.length ? { mirip } : {}), ...(jumlahBerlabel.length ? { jumlahBerlabel } : {}), ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
+  const polos = konteks ? kataBerlabelKode(s, [...hasil.map((h) => h.code), ...mati, ...toko, ...mungkin, ...jumlahBerlabel, ...kepanjangan]) : [];
+  return { kode: hasil, semuaLamaMati, konteks, ...(bahasa !== "en" ? { bahasa } : {}), ...(mati.length ? { mati } : {}), ...(toko.length ? { bukan: toko } : {}), ...(mungkin.length ? { mungkin } : {}), ...(mirip.length ? { mirip } : {}), ...(polos.length ? { polos } : {}), ...(jumlahBerlabel.length ? { jumlahBerlabel } : {}), ...(kepanjangan.size ? { kepanjangan: [...kepanjangan] } : {}) };
 }
 
 /** Zona waktu yang dinyatakan untuk SELURUH pengumuman ("All times are UTC+8", "Semua jam pakai WIB"). */
@@ -1059,6 +1060,49 @@ function kodeTerlewat(s, hasil, mati) {
     }
   });
   return [...out].slice(0, 5);
+}
+
+const KATA_SENDIRI = /^[^\p{L}\p{N}]*([A-Za-z0-9][A-Za-z0-9_!.-]{2,29})[^\p{L}\p{N}]*$/u;
+const KEPALA_MATI = /\b(?:expired?|old|older|previous|past|inactive|invalid|dead|ended|removed)\b/i;
+const BUKAN_ISI = new Set("here below above soon tomorrow today now none tba tbd tbc enjoy thanks thank you yes not nothing expired active working new old code codes redeem link links everyone and the all first last next more only also see check how where when what why who steps step rewards reward note notes rules faq".split(" "));
+/**
+ * KATA POLOS yang pengumumannya sendiri sebut kode, tapi tak terbaca aturan mana pun (19 Des 2026).
+ * Pembaca di atas sengaja menolak kata biasa, jadi "codes for free deltabux:" + baris "FREE" dan
+ * "plsfix" (Project Delta, 21 Agu 2026) hilang tanpa jejak. Terlalu mudah salah untuk langsung
+ * dipasang → hanya dilaporkan (baca-discord → `ragu` → email cek-kode).
+ *  1. daftar satu kata per baris di bawah judul "… codes …:" / "NEW CODES";
+ *  2. "code(s) …: A, B & C" sampai akhir baris;
+ *  3. "use/enter/redeem code FREE" (huruf besar/angka saja).
+ */
+function kataBerlabelKode(s, sudah) {
+  const ada = new Set(sudah.map((x) => String(x).toLowerCase())), out = new Map();
+  const catat = (x) => {
+    const k = x.replace(/[.!-]+$/, ""), kecil = k.toLowerCase();
+    if (k.length < 3 || ada.has(kecil) || ada.has(x.toLowerCase()) || BUKAN_ISI.has(kecil) || KATA_HADIAH.test(k) || (/\d/.test(k) && bukanKode(k, { lepas: true }))) return;
+    if (!out.has(kecil)) out.set(kecil, k);
+  };
+  // Nama emoji (":point_down:") dan sebutan channel/orang bukan kode.
+  const mentah = s.replace(/https?:\/\/\S+|<[^>\n]+>|:[\w+-]+:|[@#][\p{L}\p{N}_-]+/gu, " ").split("\n");
+  const baris = mentah.map((l) => tanpaFormat(l).trim());
+  baris.forEach((b, i) => {
+    if (!/\bcodes?\b/i.test(b) || KEPALA_MATI.test(b)) return;
+    const isi = /\bcodes?\b[^:：.!?]{0,60}[:：]\s*(\S.*)$/i.exec(b)?.[1];
+    if (isi && /[\p{L}\p{N}]/u.test(isi)) {
+      const kata = isi.split(/\s*(?:,|\/|&|\||\band\b|\bor\b)\s*/i).filter(Boolean);
+      if (kata.length <= 12 && kata.every((k) => KATA_SENDIRI.test(k))) kata.forEach((k) => catat(KATA_SENDIRI.exec(k)[1]));
+      return;
+    }
+    for (const [, k] of b.matchAll(/\b(?:use|enter|redeem|try)\s+(?:the\s+|our\s+|this\s+)?(?:new\s+|promo\s+|gift\s+)?code\s+["“'‘]?([\p{L}\p{N}_]{3,30})/giu)) if (/^[A-Z0-9][A-Z0-9_]+$/.test(k)) catat(k);
+    // Judul tanpa titik dua ("NEW CODES") harus berdiri sendiri, bukan butir daftar ("* Codes", "* Index").
+    if (!/[:：][^\p{L}\p{N}]*$/u.test(b) && (/^\s*(?:[*•-]|\d+\.)\s/.test(mentah[i]) || !/^[^\p{L}\p{N}]*(?:new|active|working|latest|current|all)?\s*codes?[^\p{L}\p{N}]*$/iu.test(b))) return;
+    for (const x of baris.slice(i + 1, i + 31)) {
+      if (!x) continue;
+      const m = KATA_SENDIRI.exec(x);
+      if (!m) break;
+      catat(m[1]);
+    }
+  });
+  return [...out.values()].slice(0, 12);
 }
 
 /**
