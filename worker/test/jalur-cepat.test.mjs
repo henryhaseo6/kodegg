@@ -139,6 +139,18 @@ function siapRingkasan(t) {
   return { ...r, F, lain, cepat };
 }
 
+test("pengumuman yang dibaca jalur cepat selagi bot lengkap menarik data tak dibaca & dibayar lagi", (t) => {
+  const r = siapRingkasan(t), lokal = (f) => JSON.parse(readFileSync(join(r.kerja, "worker/data", f), "utf8"));
+  tulisIndah(join(r.lain, r.F), resmi({ a: [R("3", "2026-12-20T03:00:00Z"), R("1", "2026-12-19T01:00:00Z")] }, { 1: "s1", 3: "s3" })); tulisIndah(join(r.lain, "worker/data/biaya-ai.json"), { v: 1, hari: { "2026-12-20": { "discord-cepat:entri": 0.02 } } });
+  assert.equal(r.cepat(r.lain).keluar, "tersimpan=1");
+  // Bot lengkap: datanya sudah berubah tapi belum di-commit, lalu hasil jalur cepat disegarkan.
+  r.tulis("codes.json", { v: 7 }); r.git(r.kerja, "fetch", "-q", "origin", "main");
+  execFileSync(process.execPath, ["worker/gabung-state.mjs", "origin/main"], { cwd: r.kerja, env: bersih });
+  assert.deepEqual([Object.keys(lokal("update-resmi.json").dibaca), lokal("biaya-ai.json").hari["2026-12-20"], lokal("codes.json")], [["1", "3"], { "discord-cepat:entri": 0.02 }, { v: 7 }]);
+  const y = readFileSync(join(AKAR, ".github/workflows/update-codes.yml"), "utf8"), di = (s) => { const i = y.indexOf(s); assert.ok(i > 0, s); return i; };
+  assert.ok(di("- name: Tarik data time-sensitive") < di("- name: Segarkan hasil AI") && di("- name: Segarkan hasil AI") < di("run: node worker/baca-update.mjs"));
+});
+
 test("bot lengkap menyusul jalur cepat: ringkasan keduanya selamat", (t) => {
   const r = siapRingkasan(t);
   tulisIndah(join(r.lain, r.F), resmi({ a: [R("3", "2026-12-20T03:00:00Z"), R("1", "2026-12-19T01:00:00Z")], b: [R("4", "2026-12-20T04:00:00Z")] }, { 1: "s1", 3: "s3", 4: "s4" }));
