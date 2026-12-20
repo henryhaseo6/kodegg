@@ -13,6 +13,7 @@
 
 import { bukanKode, kataUmum } from "./discord-kode.mjs";
 import { cocokDikenal } from "./discord-ocr.mjs";
+import { tanpaIsi } from "./kotak-masuk.mjs";
 
 export const LABEL = "cek-kode";
 export const MAKS_UMUR_MS = 7 * 864e5;
@@ -34,7 +35,7 @@ export function perluCek(pesan, now = Date.now(), dikenal = null) {
     const beres = (k) => !!k && (tercatat.includes(String(k).toLowerCase()) || !!cocokDikenal(String(k), tercatat));
     if (p.masuk && p.dihapus) continue; // ditarik pemilik situs, atau digantikan forward yang lebih baru
     if (p.masuk && !p.game) alasan.push(`gamenya belum jelas: ${p.sebab ?? "tak dikenali"}. Balas pesan itu di #kotak-masuk dengan nama gamenya saja (mis. "Trench Decay") paling lambat 3 hari sesudah dikirim, nanti terbaca sendiri`);
-    if (p.masuk && p.ocr?.selesai && p.ocr.tanpaKode && !(p.kode ?? []).length && String(p.cuplikan ?? "").length < 60) alasan.push("isinya cuma gambar dan gambarnya tak memuat kode, jadi belum bisa diringkas otomatis. Kirim teksnya kalau ada");
+    if (p.masuk && p.ocr?.selesai && p.ocr.tanpaKode && !(p.kode ?? []).length && tanpaIsi(p.cuplikan)) alasan.push("isinya cuma gambar dan gambarnya tak memuat kode, jadi belum bisa diringkas otomatis. Kirim teksnya kalau ada");
     for (const r of p.ragu ?? []) if (!beres(r.code)) alasan.push(`kode \`${r.code}\` — ${r.alasan}`);
     if (p.ocr?.selesai) {
       for (const r of p.ocr.ragu ?? []) if (!beres(r.calon)) alasan.push(r.teks ? `bacaan gambar \`${r.teks}\` — ${r.alasan}` : r.alasan);

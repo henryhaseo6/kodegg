@@ -40,6 +40,8 @@ test("cuma jelas sebagai kode dari nama channelnya → ditahan; balasan \"kode\"
       assert.deepEqual([q.kode.map((k) => k.code), q.ragu, q.channelAsal], [[kode], undefined, "TRENCH: DECAY #codes"], t);
     }
   }
+  const [d] = baca([forward(0, TRENCH, "## OTHER ACTIVE CODES\n\n・METEOR \n・70KLIKES")]);
+  assert.deepEqual([d.kode.map((k) => k.code), d.ragu.map((r) => r.code)], [["70KLIKES"], ["METEOR"]], "yang terlewat dari daftar dikabarkan");
   const f = forward(0, "999", "MERRYXMAS26");
   for (const L of [[f, kirim(1, { content: "Trench Decay" }), kirim(2, { content: "kode" })], [f, kirim(1, { content: "kode" }), kirim(2, { content: "Trench Decay" })]]) assert.deepEqual(baca(L).map((p) => [p.game, p.kode[0]?.code]), [["trench-decay", "MERRYXMAS26"]]);
   assert.equal(baca([forward(0, TRENCH, "MERRYXMAS26")], new Map([["trench-decay", new Map([["merryxmas26", "aktif"]])]]))[0].ragu, undefined, "kode yang sudah kita punya tak dialarmkan");
@@ -113,6 +115,8 @@ test("screenshot tanpa teks → dibaca OCR; gambar pengumuman bertanggal biasa t
   assert.equal(baca([kirim(0, { content: "Trench Decay", attachments: png })])[0]?.gambar, 1);
   const [p] = baca([forward(0, TRENCH, "The winter update is live with a new map, three weapons and a lot of fixes for everyone.", { lampiran: png })]);
   assert.equal(p.gambar, undefined);
+  const [q] = baca([forward(0, TRENCH, "@everyone\n\nAdded Monarch Race; Rebalanced Floor 3", { lampiran: png })]);
+  assert.deepEqual([q.gambar, pilihCalon([{ p: q, teks: q.cuplikan }], {}, DASAR).length, pilihCalon([{ p: { ...q, masuk: undefined }, teks: q.cuplikan }], {}, DASAR).length], [undefined, 1, 0], "update pendek tetap diringkas");
   assert.equal(pilihCalon([{ p, teks: p.cuplikan }], {}, DASAR).length, 1, "masuk antrean ringkasan");
 });
 

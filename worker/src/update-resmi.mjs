@@ -57,7 +57,7 @@ export function pilihCalon(daftar, dibaca, now = Date.now()) {
     // Satu pesan berisi beberapa bahasa (Native Southerner: Thai, lalu Inggris & Indonesia): pakai
     // bagian Inggris/Indonesianya. Dipilih sebelum siapTeks, yang memotong teks panjang.
     const isi = siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks);
-    if (isi.length < 60) continue;
+    if (isi.length < (p.masuk ? 20 : 60)) continue; // kotak-masuk dipilih sendiri oleh pemilik situs: pendek pun dibaca
     const s = sidik(isi);
     // Salinan yang sama di dua channel (kode-resmi & update-resmi) cukup sekali.
     const kembar = [...out.values()].some((x) => x.game === p.game && (x.sidik === s || (x.url && x.url === p.url)));

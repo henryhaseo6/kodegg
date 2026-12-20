@@ -25,7 +25,7 @@ import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { gabungTeks, susunTeks } from "./src/discord-teks.mjs";
-import { dariFollow, ditarik, lengkapiBerkas, petaNama, rapikanKotak } from "./src/kotak-masuk.mjs";
+import { dariFollow, ditarik, lengkapiBerkas, petaNama, rapikanKotak, tanpaIsi } from "./src/kotak-masuk.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -155,10 +155,13 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Forward tak membawa nama channel asalnya, padahal sebagian kode cuma jelas dari sana ("PIXELMAS -
   // 50K gems" di #codes; tapi "RAGHHHH!!!!" di #announcements bukan kode). Ditahan → email, dan
   // balasan "kode" dari pemilik situs membuatnya dibaca sebagai channel kode (kotak-masuk.mjs).
-  if (m.masuk && !channelAsal && !dihapus && !kode.length && !ragu.length) {
-    const satu = kodeTunggal(teks);
-    for (const x of satu ? [satu] : kodeDariPengumuman(teks, { asal: `${asal?.server ?? "Discord"} #codes`, waktu: m.timestamp }).kode.map((k) => k.code)) {
-      if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: 'bentuknya kode, tapi pesannya tak menyebut kata kode. Kalau memang kode, balas pesan itu di #kotak-masuk dengan kata "kode"' });
+  // Juga kode yang terlewat dari sebuah daftar ("OTHER ACTIVE CODES ・METEOR ・70KLIKES").
+  if (m.masuk && !channelAsal && !dihapus && !ragu.length) {
+    const satu = kode.length ? null : kodeTunggal(teks), sudah = new Set([...resmi.kode.map((k) => k.code), ...(resmi.mati ?? []), ...(resmi.bukan ?? [])].map((x) => String(x).toLowerCase()));
+    // Baris daftar yang isinya cuma satu kata berbentuk kode, di pesan yang memang memuat kode.
+    const daftar = resmi.kode.length ? teks.split("\n").map((b) => kodeTunggal(b.replace(/^[\s・•●▪·*>–—-]+/, ""))).filter(Boolean) : [];
+    for (const x of satu ? [satu] : new Set([...kodeDariPengumuman(teks, { asal: `${asal?.server ?? "Discord"} #codes`, waktu: m.timestamp }).kode.map((k) => k.code), ...daftar])) {
+      if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase())) ragu.push({ code: x, alasan: 'bentuknya kode, tapi tak jelas dari kalimatnya. Kalau memang kode, balas pesan itu di #kotak-masuk dengan kata "kode"' });
     }
   }
   // Gambar dibaca OCR oleh job macOS (baca-gambar-discord.mjs) bila:
@@ -174,7 +177,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Juga bila masa berlakunya tak disebut di teks (game mobile: sering hanya di banner).
   const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward && BAHASA_SITUS.has(resmi.bahasa ?? "en")) || (asal?.platform === "mobile" && kode.every((k) => !k.endsAt && !k.permanen)));
   // Screenshot di kotak-masuk tanpa teks: selalu dibaca, tak ada kalimat yang bisa jadi petunjuk.
-  const gambar = (resmi.konteks || (m.masuk && !dihapus && teks.trim().length < 60)) && perluOcr ? gambarPesan(m).length : 0;
+  const gambar = (resmi.konteks || (m.masuk && !dihapus && tanpaIsi(teks))) && perluOcr ? gambarPesan(m).length : 0;
   // Kata biasa yang dilabeli kode ("codes for free deltabux:" + "FREE", "plsfix") → email, tak
   // dipasang. Dicatat sesudah `perluOcr` supaya salah duga di sini tak menghentikan OCR gambarnya.
   for (const x of resmi.polos ?? []) if (!kenal?.has(x.toLowerCase()) && !kode.some((k) => k.code.toLowerCase() === x.toLowerCase())) ragu.push({ code: x, alasan: "kata biasa yang ditulis sebagai kode, jadi tidak dipasang otomatis" });

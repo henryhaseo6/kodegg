@@ -59,6 +59,9 @@ const TAUTAN = /^<?https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/channels\/
 const KEPALA = /^.{1,60}\s—\s*(?:(?:today|yesterday)\b.*|\d{1,2}\/\d{1,2}\/\d{2,4},?\s+\d{1,2}:\d{2}(?:\s?[AP]M)?)$/i;
 const KEPALA_JAM = /^.{1,60}\s—\s*\d{1,2}:\d{2}(?:\s?[AP]M)?$/i;
 
+/** Pesan tanpa kalimat berarti (cuma sebutan, emoji, tautan): isinya pasti di gambarnya. */
+export const tanpaIsi = (teks) => String(teks ?? "").replace(/<a?:\w+:\d+>|<[@#][&!]?\d+>|@everyone|@here|https?:\/\/\S+|\s+/g, "").length < 15;
+
 /** Teks tempelan → { teks, label: {game, platform}|null, ref: {guild_id, channel_id, message_id}|null }. Murni. */
 export function bacaTempelan(isi, nama) {
   let baris = String(isi ?? "").replace(/\r\n?/g, "\n").split("\n");

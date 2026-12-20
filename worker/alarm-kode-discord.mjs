@@ -13,6 +13,7 @@ import { rencanaCekKode, LABEL } from "./src/alarm-kode-discord.mjs";
 import { rencanaCekDeskripsi } from "./src/alarm-deskripsi.mjs";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
+import { pesanManual } from "./src/pengumuman-manual.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const FEED = resolve(DATA, "discord-feed.json");
@@ -42,6 +43,8 @@ async function main() {
   const nyasar = await readFile(resolve(dirname(FEED), "update-resmi.json"), "utf8").then((x) => JSON.parse(x).kodeNyasar ?? [], () => []);
   const kita = await kodeKita().catch(() => null);
   const teks = await readFile(resolve(dirname(FEED), "discord-teks.json"), "utf8").then((x) => JSON.parse(x).teks, () => null);
+  // Kode yang sudah dimasukkan tangan (pengumuman-manual.mjs) tak perlu dialarmkan lagi.
+  if (kita) for (const p of pesanManual()) for (const k of p.kode ?? []) { const g = k.game ?? p.game; if (!kita.has(g)) kita.set(g, new Map()); kita.get(g).set(String(k.code).toLowerCase(), "manual"); }
   const opsi = {
     teks,
     dikenal: kita && new Map([...kita].map(([g, m]) => [g, new Set(m.keys())])),
