@@ -3,6 +3,7 @@
 // sama (27 Nov sampai 20 Des 2026, disalin pemilik situs 19 dan 20 Des 2026), dan deskripsi resminya di Roblox.
 // Level monster, lokasi boss, dan beacon Floor 3 dibaca dari gambar peta developer di #announcements, 20 Des
 // 2026 03.32 UTC. Nama dua NPC pemberi quest di peta itu buram, jadi tidak ditulis.
+// Race Monarch dan peluang tiap race dibaca dari gambar panel Destiny di #announcements, 20 Des 2026 05.21 UTC.
 // Nama item, race, lineage, blessing, dan angkanya verbatim. Tier list & build = pendapat pemain, dan
 // halamannya menyebut begitu. Tak ada yang diuji di dalam game.
 export default {
@@ -10,15 +11,15 @@ export default {
   halaman: {
     topik: { id: "Tier List, Boss & Build", en: "Tier List, Bosses & Builds" },
     update: {
-      id: "Riwayat update Ascendia Online dari Discord resminya sejak dibuka untuk umum 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, beserta kodenya.",
-      en: "The update history of Ascendia Online from its official Discord since it went public on 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, and the codes.",
+      id: "Riwayat update Ascendia Online dari Discord resminya sejak dibuka untuk umum 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, dan race Monarch, beserta kodenya.",
+      en: "The update history of Ascendia Online from its official Discord since it went public on 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, the Monarch race, and the codes.",
     },
     panduan: {
-      id: "Race, lineage, dan blessing terbaik menurut pemain, peta level Floor 3, dan lokasi dua boss rahasia.",
-      en: "The best races, lineages and blessings according to players, Floor 3 monster levels, and where both secret bosses are.",
+      id: "Race, lineage, dan blessing terbaik menurut pemain, peluang tiap race, level monster Floor 3, dan lokasi dua boss rahasia.",
+      en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-20T03:40:00Z",
+  diperbarui: "2026-12-20T05:35:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
@@ -60,8 +61,8 @@ export default {
   tier: {
     judul: { id: "Race, Lineage, dan Blessing terbaik", en: "Best Races, Lineages and Blessings" },
     ket: {
-      id: "Ini pendapat pemain, bukan tier list resmi. Daftarnya disusun pemain di forum panduan Discord resmi Ascendia dan terakhir diubah 15 Desember 2026, sebelum Floor 3 keluar.",
-      en: "This is player opinion, not an official tier list. It was put together by players in the guide forum of Ascendia's official Discord and last changed on 15 December 2026, before Floor 3 came out.",
+      id: "Ini pendapat pemain, bukan tier list resmi. Daftarnya disusun pemain di forum panduan Discord resmi Ascendia dan terakhir diubah 15 Desember 2026, sebelum Floor 3 dan race Monarch keluar.",
+      en: "This is player opinion, not an official tier list. It was put together by players in the guide forum of Ascendia's official Discord and last changed on 15 December 2026, before Floor 3 and the Monarch race came out.",
     },
     daftar: [
       { nama: { id: "Race", en: "Race" }, S: "Cyborg, Viltrumite", A: "Angel, Demon" },
@@ -74,6 +75,29 @@ export default {
     },
   },
   angka: [
+    {
+      judul: { id: "Peluang mendapat tiap Race", en: "The odds of every Race" },
+      ket: { id: "Dari panel Race odds di dalam game, 20 Desember 2026. Angkanya dibulatkan oleh gamenya, jadi jumlahnya tidak persis 100%.", en: "From the in-game Race odds panel, 20 December 2026. The game rounds these numbers, so they do not add up to exactly 100%." },
+      baris: [
+        { nama: "Common, 65.2%", id: "Human 32.6%, Dwarf 16.3%, Skeletonkin 16.3%.", en: "Human 32.6%, Dwarf 16.3%, Skeletonkin 16.3%." },
+        { nama: "Uncommon, 27.2%", id: "Elf 10.9%, Beastkin 8.2%, Peak Human 8.2%.", en: "Elf 10.9%, Beastkin 8.2%, Peak Human 8.2%." },
+        { nama: "Rare, 5.4%", id: "High Elf 2.7%, Zombie 2.7%.", en: "High Elf 2.7%, Zombie 2.7%." },
+        { nama: "Legendary, 1.6%", id: "Dragonkin, Cyborg, dan Kitsune, masing-masing 0.54%.", en: "Dragonkin, Cyborg and Kitsune, 0.54% each." },
+        { nama: "Divine, 0.49%", id: "Demon, Viltrumite, dan Angel, masing-masing 0.16%.", en: "Demon, Viltrumite and Angel, 0.16% each." },
+        { nama: "Secret, 0.05%", id: "Monarch. Kira-kira 1 dari 2.000 spin.", en: "Monarch. Roughly 1 in 2,000 spins." },
+      ],
+    },
+    {
+      judul: { id: "Race Monarch", en: "The Monarch Race" },
+      ket: { id: "Race Secret pertama. Dibaca dari gambar yang dibagikan developer 20 Desember 2026, dan mungkin masih ada skill lain yang tidak terlihat di situ.", en: "The first Secret race. Read from an image the developer shared on 20 December 2026, which may not show every skill." },
+      baris: [
+        { nama: { id: "Bonus stat", en: "Stat bonuses" }, id: "Damage +30%, Stamina regen +25%, Move speed +15%, serta Defense, Stamina, dan Experience +10%.", en: "Damage +30%, Stamina regen +25%, Move speed +15%, plus Defense, Stamina and Experience at +10%." },
+        { nama: "Arise", id: "Peluang 1% tiap kill yang dihitung milikmu untuk membangkitkan monster itu. Tidak berlaku untuk world boss dan boss Floor 3.", en: "A 1% chance per credited kill to raise that monster. World bosses and Floor 3 bosses do not count." },
+        { nama: { id: "Pasukan", en: "Army" }, id: "Memimpin sampai 5 warrior, dari skill tree Race.", en: "Command up to 5 warriors, from the Race tree." },
+        { nama: "Monarch's Domain", id: "Selama 15 detik, damage naik 25% dan gerakmu 30% lebih cepat. Pasukanmu menyerang 50% lebih cepat, dan tiap warrior mendapat shadow copy dengan 40% power.", en: "For 15 seconds, deal 25% more damage and move 30% faster. Your army attacks 50% faster and each warrior gains a shadow copy at 40% power." },
+        { nama: "Command of the Monarch", id: "Menyuruh warrior yang aktif memakai signature attack ke monster dalam jarak 60 studs. Serangan Captain 50% lebih sakit.", en: "Orders your active warriors to use their signature attacks on a monster within 60 studs. The Captain's attack deals 50% more damage." },
+      ],
+    },
     {
       judul: { id: "Build yang disarankan pemain", en: "Builds players recommend" },
       ket: { id: "Susunannya race, lineage, lalu blessing. Dari panduan pemain yang sama.", en: "Listed as race, lineage, then blessing. From the same player guide." },
@@ -215,6 +239,13 @@ export default {
     en: ["Summarised from the developer's announcements on the official Discord. The game is on", "Roblox"],
   },
   update: [
+    { waktu: "2026-12-20T05:21:00Z", kode: [],
+      rincian: {
+        id: ["Monarch: race Secret dengan peluang 0.05%, yang membangkitkan monster yang kamu kalahkan", "Floor 3: diseimbangkan ulang, tanpa rincian dari developer"],
+        en: ["Monarch: a Secret race at 0.05% odds that raises the monsters you defeat", "Floor 3: rebalanced, with no details from the developer"],
+      },
+      id: ["Race Monarch", "Race Secret pertama di Ascendia, keluar tiga jam sesudah Floor 3."],
+      en: ["The Monarch race", "Ascendia's first Secret race, three hours after Floor 3."] },
     { waktu: "2026-12-20T02:07:00Z", kode: ["LOVEYAGUYS", "AURAFIXMONDAY", "FLOOR3NEW", "TUSKDUNGEON", "ANUBIS"], besar: true,
       rincian: {
         id: ["Cara masuk: kalahkan Vaelrime, lalu attune World Gate di Floor 2", "Batas level: naik dari 135 ke 175", "The Last Sun Dungeon: labirin dengan Minotaur Warlord dan Anubis, boss terakhir floor ini", "Dune Worm: world boss level 150 yang bisa muncul tiap 30 menit", "Tusk: dungeon baru dengan drop rate 2 kali lipat dari Floor 2", "Divine baru: Staff of Anubis, Ra's Judgement, dan Riddle of the Sun", "Perlengkapan: 30 senjata, 20 armor, 33 resep Forge, dan 13 material", "Quest: lebih dari 50, termasuk buruan miniboss dan quest board dungeon"],
