@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T00:15:57.833Z",
+ "updatedAt": "2026-12-20T01:08:43.307Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -346,6 +346,22 @@
     }
    }
   ],
+  "arise-crossover": [
+   {
+    "id": "1583861465088399725",
+    "waktu": "2026-12-19T15:00:00.000Z",
+    "url": "https://www.roblox.com/events/3965874490417742475",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Krampus Night dengan mode baru Krampus Hunt",
+     "en": "Krampus Night event with new Krampus Hunt mode"
+    },
+    "isi": {
+     "id": "Krampus Hunt terdiri dari 6 perburuan sebelum Krampus sendiri, dimulai pukul 15:00 UTC. Yule Monarch bisa dibuat dengan 4,200 Snowflakes di sebelah Yule Shop.",
+     "en": "Krampus Hunt has 6 hunts before the Krampus himself, starting at 15:00 UTC. Yule Monarch can be crafted with 4,200 Snowflakes next to the Yule Shop."
+    }
+   }
+  ],
   "armless-detective": [
    {
     "id": "1583589860223480969",
@@ -376,6 +392,39 @@
     "isi": {
      "id": "Semua pemain yang ikut bertarung mendapat Gold dan seragam tentara Roman khusus event. Jika menang, seluruh server mendapat hadiah ekstra khusus event. Pertempuran berlangsung pada 19 Desember pukul 15:00 dan 23:00 UTC, serta 20 Desember pukul 11:00 UTC.",
      "en": "Everyone who fights earns Gold and an event-only Roman army uniform. If the battle is won, the whole server earns an extra event-only reward. Battles run on 19 December at 15:00 and 23:00 UTC, and 20 December at 11:00 UTC."
+    }
+   }
+  ],
+  "asylum-life": [
+   {
+    "id": "1583627422925788850",
+    "waktu": "2026-12-18T23:30:00.000Z",
+    "url": "https://www.roblox.com/events/5345996242931155612",
+    "jenis": "event",
+    "judul": {
+     "id": "Booster 2x 15 menit tiap minggu dari event",
+     "en": "Weekly 15-minute 2x booster from the event"
+    },
+    "isi": {
+     "id": "Saat event aktif, pemain bisa mengambil satu booster 2x 15 menit per minggu lewat Join Event, lalu menukarkannya di Shop bagian Boosts.",
+     "en": "While the event is active, players can claim one 15-minute 2x booster per week via Join Event, then redeem it in the Shop under Boosts."
+    }
+   }
+  ],
+  "attack-on-titan-revolution": [
+   {
+    "id": "1584006218790338633",
+    "waktu": "2026-12-19T19:45:06.721Z",
+    "url": "https://discord.com/channels/1035306790222561414/1156739228235993088/1583933215876317335",
+    "jenis": "event",
+    "sampai": "2026-12-20",
+    "judul": {
+     "id": "Winter Event Dirilis pada 20 Desember 2026",
+     "en": "Winter Event Released on 20 December 2026"
+    },
+    "isi": {
+     "id": "Winter Event akan dirilis pada 20 Desember 2026 pukul 17:00 UTC, berisi Winter Crate dan 2 Titan Skins.",
+     "en": "The Winter Event will be released on 20 December 2026 at 17:00 UTC, featuring a Winter Crate and 2 Titan Skins."
     }
    }
   ],
@@ -697,6 +746,22 @@
     "isi": {
      "id": "Update menambahkan 7 kasus baru dengan harga hingga $220,000, loadout untuk pisau, sarung tangan, dan senjata tertentu, serta animasi inspeksi baru untuk Karambit, Butterfly Knife, dan M9 Bayonet.",
      "en": "The update adds 7 new cases priced up to $220,000, loadout for select knives, gloves, and guns, and new inspect animations for Karambit, Butterfly Knife, and M9 Bayonet."
+    }
+   }
+  ],
+  "cast-a-magnet": [
+   {
+    "id": "1581706049566999300",
+    "waktu": "2026-12-13T16:15:08.894Z",
+    "url": "https://www.roblox.com/events/4206205354530439823",
+    "jenis": "update",
+    "judul": {
+     "id": "Update: 4 item baru, 12 item fuse, dan revamp map",
+     "en": "Update: 4 new items, 12 fuseable items, and map revamp"
+    },
+    "isi": {
+     "id": "Update ini menambahkan 4 item baru dan 12 item yang bisa di-fuse, serta perbaikan bug dan revamp map.",
+     "en": "This update adds 4 new items and 12 fuse-able items, along with bug fixes and a map revamp."
     }
    }
   ],
@@ -1139,6 +1204,22 @@
     }
    }
   ],
+  "elevator-of-fun": [
+   {
+    "id": "1581748728208038472",
+    "waktu": "2026-12-13T19:04:44.275Z",
+    "url": "https://www.roblox.com/events/2011697242269942417",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 19: lantai baru dan item baru",
+     "en": "Update 19: new floor and new items"
+    },
+    "isi": {
+     "id": "Update 19 menambahkan lantai baru dan item baru, serta perubahan lainnya.",
+     "en": "Update 19 adds a new floor and new items, plus more changes."
+    }
+   }
+  ],
   "endfield": [
    {
     "id": "1582343965901652666",
@@ -1429,6 +1510,36 @@
     }
    }
   ],
+  "horse-life": [
+   {
+    "id": "1583952166912908373",
+    "waktu": "2026-12-19T21:00:25.000Z",
+    "url": "https://www.roblox.com/events/7344284439023452333",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Santa terbang melintasi langit",
+     "en": "Santa Event where Santa flies across the sky"
+    },
+    "isi": {
+     "id": "Santa terbang melintasi langit dan menjatuhkan hadiah untuk semua pemain saat Santa Event berlangsung.",
+     "en": "Santa flies across the sky and drops presents for everyone during the Santa Event."
+    }
+   },
+   {
+    "id": "1582555438514334844",
+    "waktu": "2026-12-16T00:30:19.000Z",
+    "url": "https://www.roblox.com/events/8373612186265452826",
+    "jenis": "event",
+    "judul": {
+     "id": "Hadiah Pemain Kembali: Free Breeding License",
+     "en": "Welcome Back Gift: Free Breeding License"
+    },
+    "isi": {
+     "id": "Pemain yang kembali bermain dan bergabung selama event ini berlangsung mendapat Free Breeding License untuk spesies base game mana pun. Pemain yang sudah memiliki semua license mendapat hadiah lain.",
+     "en": "Returning players who join during this event receive a Free Breeding License for any base game species. Players who already own all licenses get a different gift instead."
+    }
+   }
+  ],
   "hsr": [
    {
     "id": "1583725948933771264",
@@ -1537,6 +1648,22 @@
     "isi": {
      "id": "Update ini menambah varian Hired Hunter dan Register move baru, serta perubahan balance.",
      "en": "This update adds new Hired Hunter variants and new Register moves, along with balance changes."
+    }
+   }
+  ],
+  "kawaii-anime-rng": [
+   {
+    "id": "1583891678862653492",
+    "waktu": "2026-12-19T17:00:03.525Z",
+    "url": "https://www.roblox.com/events/5257701346833990245",
+    "jenis": "update",
+    "judul": {
+     "id": "Re-Release: dunia baru dengan karakter dan pulau baru",
+     "en": "Re-Release: a whole new world with new characters and islands"
+    },
+    "isi": {
+     "id": "Kawaii Anime RNG dirancang ulang dengan 50+ karakter anime pria baru, pulau dan lokasi tersembunyi, memancing, menambang, bertani, telur dan pet baru, serta progres inti yang tetap terbawa dari versi sebelumnya.",
+     "en": "Kawaii Anime RNG has been redesigned with 50+ new male anime characters, new islands and hidden locations, fishing, mining, farming, new eggs and pets, and core progress carried over from the previous version."
     }
    }
   ],
@@ -1680,6 +1807,22 @@
     "isi": {
      "id": "Boss muncul di salju. Event ini menambahkan bangunan dan riset event baru serta item eksklusif.",
      "en": "A boss appears in the snow. This event adds new event buildings, more event researches, and exclusive items."
+    }
+   }
+  ],
+  "mugen": [
+   {
+    "id": "1583958388985911101",
+    "waktu": "2026-12-19T21:25:08.458Z",
+    "url": "https://www.roblox.com/events/4755880442830389829",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Musim Dingin: Snow Map dan Mythic Drum Style lengkap",
+     "en": "Winter Update: Snow Map and complete Mythic Drum Style"
+    },
+    "isi": {
+     "id": "Update ini menambahkan Snow Map baru, Mythic Drum Style yang lengkap, Dragon Grasp dan Dragon Strike, End-of-Year Event Pass: Part One, kosmetik musiman baru, serta perbaikan performa dan bug.",
+     "en": "This update adds a new Snow Map, the complete Mythic Drum Style, Dragon Grasp and Dragon Strike, End-of-Year Event Pass: Part One, new seasonal cosmetics, and performance improvements and bug fixes."
     }
    }
   ],
@@ -3035,6 +3178,22 @@
     }
    }
   ],
+  "wild-horse-islands": [
+   {
+    "id": "1583529408126691268",
+    "waktu": "2026-12-18T17:00:31.451Z",
+    "url": "https://www.roblox.com/events/4469895257930203801",
+    "jenis": "event",
+    "judul": {
+     "id": "Holiday Event di Holiday Village",
+     "en": "Holiday Event at the Holiday Village"
+    },
+    "isi": {
+     "id": "Pemain bisa mengumpulkan item, aksesori, dan kuda bertema liburan yang terbatas waktu di Holiday Village.",
+     "en": "Players can collect limited-time holiday-themed items, accessories, and horses at the Holiday Village."
+    }
+   }
+  ],
   "world-zero": [
    {
     "id": "1583604773684144877",
@@ -3567,6 +3726,27 @@
   "1583559686777640653": "0012c919c9d5",
   "1583861615500181614": "212cc714a8a7",
   "1583272747613008062": "3f2baa85310f",
-  "1583982291821900642": "83d0cfb18247"
+  "1583982291821900642": "83d0cfb18247",
+  "1584006218790338633": "128ae670cf3c",
+  "1583529408126691268": "002434c0a75d",
+  "1583627422925788850": "cd94f88a12b8",
+  "1583997394130225306": "fd9f986ff2a0",
+  "1583861465088399725": "6516a19b1bdb",
+  "1583952166912908373": "f2eee4f91efc",
+  "1583594946429964582": "dafaee2d2168",
+  "1582555438514334844": "3eee54e0689d",
+  "1583574636196240681": "049a0adc9cd5",
+  "1583574632975265280": "8818c2cf4d42",
+  "1583876747852526783": "6ec35bb42247",
+  "1581626851322016950": "3396c05a2833",
+  "1581748728208038472": "544190e8054d",
+  "1582849864835747035": "f4deefe7fb50",
+  "1582759344024725311": "af79db74957b",
+  "1583997445065574632": "244ed767f4a2",
+  "1583958388985911101": "69d55a4fb3f5",
+  "1581800589938266099": "6486f0c940d6",
+  "1582819599974938641": "ea5cafb1e9b5",
+  "1581706049566999300": "1b6bd90cedad",
+  "1583891678862653492": "2c7c1ba189c8"
  }
 }
