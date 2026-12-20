@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Throw An Egg Into Space (Roblox, Port Studioz). Bahan: channel announcements,
-// sub-announcements, update-log, dan codes di Discord resminya (disalin pemilik situs 19 Des 2026),
+// sub-announcements, update-log, dan codes di Discord resminya (disalin pemilik situs 19 dan 20 Des 2026),
 // event resmi gamenya di Roblox, badge resminya beserta jumlah pemain yang mendapatkannya (API Roblox,
 // 19 Des 2026 16.45 UTC+4), dan deskripsi resminya. Tanggal arena = tanggal badge atau event-nya dibuat.
 // Nama arena, pet, dan tombol verbatim. Tak ada yang diuji di dalam game.
@@ -16,12 +16,17 @@ export default {
       en: "Arena order, how many players have made it, the rarest pet tiers, and the settings that save you time.",
     },
   },
-  diperbarui: "2026-12-19T19:28:00Z",
+  diperbarui: "2026-12-20T03:11:00Z",
   ringkas: {
     id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 19 Desember rekornya sudah 480 ribu pemain sekaligus.",
     en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 19 December its record was 480 thousand players at once.",
   },
   mendatang: [
+    {
+      sampai: "2026-12-21T00:00:00Z",
+      id: ["Title mingguan pertama, 21 Desember, 07.00 WIB", "Selesaikan minggu ini di 10 besar leaderboard mana pun untuk mendapat title seperti #1 WORLD, atau title untuk negaramu."],
+      en: ["The first weekly titles, 21 December, 00:00 UTC", "Finish the week in the top 10 of any leaderboard to win a title like #1 WORLD, or one for your country."],
+    },
     {
       sampai: "2026-12-26T18:00:00Z",
       id: ["Update berikutnya Kamis, 24 Desember", "Tanggal itu tertulis di Discord resminya, tanpa jam. Event di Roblox masih mencantumkan 26 Desember, pukul 21.00 WIB."],
@@ -29,8 +34,8 @@ export default {
     },
     {
       sampai: "2027-01-07T23:59:00Z",
-      id: ["Event Natal sampai 7 Januari", "Kumpulkan 500 hadiah untuk Gingerbread Titan. Versi GOLD-nya di 5.000, RAINBOW di 10.000, dan DARK MATTER di 20.000. Hadiah yang sudah kamu kumpulkan tidak direset."],
-      en: ["Christmas stays until 7 January", "Collect 500 presents for the Gingerbread Titan. GOLD comes at 5,000, RAINBOW at 10,000 and DARK MATTER at 20,000. Your presents were not reset."],
+      id: ["Event Natal sampai 7 Januari", "Kumpulkan 500 hadiah untuk Gingerbread Titan. Versi GOLD-nya di 5.000, RAINBOW di 10.000, dan DARK MATTER di 20.000. Yang sudah melewati Prize Track lama tetap bisa mendapat keempatnya."],
+      en: ["Christmas stays until 7 January", "Collect 500 presents for the Gingerbread Titan. GOLD comes at 5,000, RAINBOW at 10,000 and DARK MATTER at 20,000. If you were already past the old Prize Track, you can still earn all four."],
     },
   ],
   ejaan: [
@@ -146,6 +151,13 @@ export default {
     en: ["Summarised from its official Roblox events and the update log on the", "official Throw An Egg Into Space Discord"],
   },
   update: [
+    { waktu: "2026-12-20T02:27:00Z", kode: [],
+      rincian: {
+        id: ["Map: dihias pohon Natal, lampu, candy cane, dan salju", "Title mingguan: untuk 10 besar leaderboard mana pun, termasuk title per negara", "Champion Pen: dipakai pemain nomor 1 dunia", "Gingerbread Titan: keempatnya tetap bisa didapat walaupun kamu sudah melewati Prize Track lama", "Celestial Hunter: kini berlaku juga di Super Lucky Throws", "Fat King Rabbit: kini muncul di My Pets"],
+        en: ["Map: decorated with trees, lights, candy canes and snow", "Weekly titles: for the top 10 of any leaderboard, including titles for each country", "Champion Pen: worn by the number 1 in the world", "Gingerbread Titans: all 4 can still be earned even if you were past the old Prize Track", "Celestial Hunter: now works on Super Lucky Throws too", "Fat King Rabbit: now shows in My Pets"],
+      },
+      id: ["Quick patch 2", "Map bertema Natal, dan title mingguan untuk papan peringkat."],
+      en: ["Quick patch 2", "A Christmas map, and weekly titles for the leaderboards."] },
     { waktu: "2026-12-19T19:22:00Z", kode: [],
       rincian: {
         id: ["Area Infinity: lebih sering muncul, yaitu Twin Suns 1 banding 4, Galaxy Collision 1 banding 10, dan Black Hole 1 banding 75", "Auto Sell: bisa diatur menurut cash per detik", "Skip Hatches: pilihan ALL melewati semua animasi menetas", "Leaderboard: kini bisa digulir sampai 100 besar", "Oni King yang hilang: masuk ke server baru dan tunggu semenit, nanti kembali sendiri, ditambah satu Super Lucky Throw gratis"],
@@ -224,6 +236,10 @@ export default {
       soal: "update",
       id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember. Yang berikutnya pengecualian, dijadwalkan Kamis 24 Desember."],
       en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December. The next one is an exception, set for Thursday 24 December."],
+    },
+    {
+      id: ["Title dari leaderboard", "Setiap minggu, 10 besar di leaderboard mana pun mendapat title. Ada juga title per negara, jadi kamu tidak harus bersaing dengan seluruh dunia. Minggu pertamanya berakhir Senin, 21 Desember, pukul 07.00 WIB."],
+      en: ["Titles from the leaderboards", "Every week, the top 10 of any leaderboard win a title. There are titles for each country too, so you don't have to beat the whole world. The first week ends on Monday 21 December at 00:00 UTC."],
     },
     {
       id: ["Isi AUTO SELL dengan hati-hati", "Pilih tingkat yang sudah tidak kamu butuhkan, karena pet di bawahnya langsung terjual. Beri tanda hati pada pet yang ingin disimpan sebelum menjual dari tas."],
