@@ -1,7 +1,8 @@
 // Catatan KodeGG untuk Ascendia Online (Roblox, Joycade Studios). Bahan: #updates, #announcements,
 // #sub-announcements, dan #codes Discord resminya, PDF Update 1.3 dan gambar log Update 0.1 dari developer, serta empat panduan buatan pemain di forum Discord yang
 // sama (27 Nov sampai 20 Des 2026, disalin pemilik situs 19 dan 20 Des 2026), dan deskripsi resminya di Roblox.
-// Level Gilded Sandworm dan Dunelance dibaca dari screenshot developer di #announcements, 20 Des 2026.
+// Level monster, lokasi boss, dan beacon Floor 3 dibaca dari gambar peta developer di #announcements, 20 Des
+// 2026 03.32 UTC. Nama dua NPC pemberi quest di peta itu buram, jadi tidak ditulis.
 // Nama item, race, lineage, blessing, dan angkanya verbatim. Tier list & build = pendapat pemain, dan
 // halamannya menyebut begitu. Tak ada yang diuji di dalam game.
 export default {
@@ -13,11 +14,11 @@ export default {
       en: "The update history of Ascendia Online from its official Discord since it went public on 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, and the codes.",
     },
     panduan: {
-      id: "Race, lineage, dan blessing terbaik menurut pemain, semua boss Floor 3, dan lokasi dua boss rahasia.",
-      en: "The best races, lineages and blessings according to players, every Floor 3 boss, and where both secret bosses are.",
+      id: "Race, lineage, dan blessing terbaik menurut pemain, peta level Floor 3, dan lokasi dua boss rahasia.",
+      en: "The best races, lineages and blessings according to players, Floor 3 monster levels, and where both secret bosses are.",
     },
   },
-  diperbarui: "2026-12-20T03:07:00Z",
+  diperbarui: "2026-12-20T03:36:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
@@ -27,6 +28,11 @@ export default {
       sampai: "2026-12-20T13:27:00Z",
       id: ["GoatedCommunity berakhir 20 Desember, 20.27 WIB", "Kode ini memberi 25 Lineage Spins dan hanya berlaku 3 hari."],
       en: ["GoatedCommunity ends on 20 December, 13:27 UTC", "The code gives 25 Lineage Spins and only lasts 3 days."],
+    },
+    {
+      sampai: "2026-12-23T03:33:00Z",
+      id: ["AURAFIXMONDAY berakhir 23 Desember, 10.33 WIB", "Kode ini memberi 3x drops selama 25 menit, dan jumlah pemakainya tidak dibatasi."],
+      en: ["AURAFIXMONDAY ends on 23 December, 03:33 UTC", "The code gives 3x drops for 25 minutes, with no limit on how many players can use it."],
     },
     {
       sampai: "2026-12-22T08:00:00Z",
@@ -40,6 +46,8 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "AURAFIXMONDAY", id: "AURA, FIX, dan MONDAY disambung, huruf besar semua", en: "AURA, FIX and MONDAY joined together, all capitals" },
+    { kode: "FLOOR3NEW", id: "FLOOR, angka 3, lalu NEW, tanpa spasi", en: "FLOOR, the number 3, then NEW, no spaces" },
     { kode: "WhoDecidedThat", id: "tiga kata disambung, tiap kata diawali huruf besar", en: "three words joined together, each with a capital letter" },
     { kode: "GoatedCommunity", id: "huruf G dan C besar, sisanya kecil", en: "a capital G and C, the rest in lower case" },
     { kode: "FADE", id: "semuanya huruf besar", en: "all capitals" },
@@ -102,12 +110,12 @@ export default {
     },
     {
       judul: { id: "Semua boss Floor 3", en: "Every Floor 3 boss" },
-      ket: { id: "Dari catatan update developer, 20 Desember 2026.", en: "From the developer's update notes, 20 December 2026." },
+      ket: { id: "Dari catatan update dan peta yang dibagikan developer, 20 Desember 2026.", en: "From the developer's update notes and map, 20 December 2026." },
       baris: [
-        { nama: "Varkesh", id: "Level 120.", en: "Level 120." },
-        { nama: "Centaur", id: "Level 140.", en: "Level 140." },
-        { nama: "Sun Sphinx", id: "Level 146.", en: "Level 146." },
-        { nama: "Dune Worm", id: "Level 150, world boss yang bisa muncul tiap 30 menit atau dipanggil lewat Store. Ikut mengalahkannya memberi title Desert Hero.", en: "Level 150, a world boss that can rise every 30 minutes or be summoned from the Store. Helping to slay it gives the Desert Hero title." },
+        { nama: "Varkesh", id: "Level 120, di Sunken Observatory. Quest-nya diambil di kota, di sisi yang menghadap gurun.", en: "Level 120, at the Sunken Observatory. His quest starts in town, on the side facing the desert." },
+        { nama: "Centaur", id: "Level 140, di Dragon Ruins.", en: "Level 140, at the Dragon Ruins." },
+        { nama: "Sun Sphinx", id: "Level 146, di Dry Aqueduct. Quest-nya juga diambil di kota.", en: "Level 146, at the Dry Aqueduct. This quest starts in town too." },
+        { nama: "Dune Worm", id: "Level 150, di Cliff Dunes. World boss ini bisa muncul tiap 30 menit atau dipanggil lewat Store. Ikut mengalahkannya memberi title Desert Hero.", en: "Level 150, at the Cliff Dunes. This world boss can rise every 30 minutes or be summoned from the Store. Helping to slay it gives the Desert Hero title." },
         { nama: "Anubis", id: "Level 160, boss terakhir floor ini di The Last Sun Dungeon. Mengalahkannya memberi title Desert Conqueror.", en: "Level 160, the floor's final boss in The Last Sun Dungeon. Defeating him gives the Desert Conqueror title." },
         { nama: "Minotaur Warlord", id: "Level 168, menunggu di Court of Apis di dalam dungeon yang sama.", en: "Level 168, waiting in the Court of Apis inside the same dungeon." },
         { nama: "Tusk", id: "Punya dungeon baru dengan drop rate 2 kali lipat dari Floor 2. Bicara dengan anggota Hunter Association di kota.", en: "Has a new dungeon with double his Floor 2 drop rates. Talk to the Hunter Association member in town." },
@@ -119,11 +127,28 @@ export default {
       baris: [
         { nama: "The Oasis", id: "Kota gurun dengan blacksmith, merchant, dan lebih dari 20 warga yang memberi quest.", en: "A desert town with a blacksmith, a merchant and 20+ townsfolk with quests." },
         { nama: "The Hollow Sands", id: "Gurunnya, dengan Dragon Ruins, Sunken Observatory, dan Dry Aqueduct.", en: "The desert itself, with the Dragon Ruins, the Sunken Observatory and the Dry Aqueduct." },
-        { nama: "The Underworld", id: "Tanah gelap berisi lava di bawah gurun, dengan jalan menuju Cinderfall.", en: "A dark land of lava beneath the desert, with the road to Cinderfall." },
+        { nama: "The Underworld", id: "Tanah gelap berisi lava di bawah gurun, dengan jalan menuju Cinderfall. Pintu turunnya di tepi gurun yang paling jauh dari kota.", en: "A dark land of lava beneath the desert, with the road to Cinderfall. The way down is at the edge of the desert farthest from town." },
         { nama: "The Last Sun Dungeon", id: "Labirin berisi Golden Beetle dan Minotaur, lalu Minotaur Warlord dan Anubis.", en: "A maze of Golden Beetles and Minotaurs, then the Minotaur Warlord and Anubis." },
-        { nama: { id: "Monster", en: "Monsters" }, id: "Gilded Sandworm (level 102), Dunelance (level 130), Sandworm, Scorpion, Sand Viper, Wasp, Sand Golem, Rocknose, Armored Armadillo, Golden Beetle, Axe Minotaur, dan Hammer Minotaur. Monarch bisa membangkitkan monster biasa di gurun sebagai shadow.", en: "Gilded Sandworm (level 102), Dunelance (level 130), Sandworm, Scorpion, Sand Viper, Wasp, Sand Golem, Rocknose, Armored Armadillo, Golden Beetle, Axe Minotaur and Hammer Minotaur. Monarchs can raise the desert's regular monsters as shadows." },
+        { nama: "Beacon", id: "Oasis (tempat mulai), Dragon Ruins, Southern Dunes, dan Last Sun Gate, yang paling dekat dengan pintu The Last Sun Dungeon.", en: "Oasis (where you start), Dragon Ruins, Southern Dunes, and Last Sun Gate, the closest one to The Last Sun Dungeon door." },
+        { nama: { id: "Monster dungeon", en: "Dungeon monsters" }, id: "Golden Beetle, Axe Minotaur, dan Hammer Minotaur.", en: "Golden Beetle, Axe Minotaur and Hammer Minotaur." },
         { nama: "Divine", id: "Staff of Anubis, Ra's Judgement, dan Riddle of the Sun.", en: "Staff of Anubis, Ra's Judgement and Riddle of the Sun." },
         { nama: { id: "Perlengkapan lain", en: "Other gear" }, id: "30 senjata dan 20 armor untuk level 102 sampai 174, 33 resep Forge, dan 13 material baru.", en: "30 weapons and 20 armors from level 102 to 174, 33 Forge recipes and 13 new materials." },
+      ],
+    },
+    {
+      judul: { id: "Level monster di gurun Floor 3", en: "Monster levels in the Floor 3 desert" },
+      ket: { id: "Dari peta developer, 20 Desember 2026. Makin jauh dari kota, makin tinggi levelnya, jadi naiklah berurutan dari atas ke bawah.", en: "From the developer's map, 20 December 2026. The farther from town, the higher the level, so work your way down this list." },
+      baris: [
+        { nama: "Gilded Sandworm", id: "Level 102, yang paling dekat dengan kota.", en: "Level 102, the closest to town." },
+        { nama: "Sandworm", id: "Level 106, banyak di sekitar Mirage Spring.", en: "Level 106, mostly around Mirage Spring." },
+        { nama: "Scorpion", id: "Level 112.", en: "Level 112." },
+        { nama: "Sand Viper", id: "Level 118.", en: "Level 118." },
+        { nama: "Wasp", id: "Level 124.", en: "Level 124." },
+        { nama: "Dunelance", id: "Level 130, di sekitar Dragon Ruins dan sesudahnya.", en: "Level 130, around the Dragon Ruins and beyond." },
+        { nama: "Sand Golem", id: "Level 137, banyak di sekitar Dry Aqueduct.", en: "Level 137, mostly around the Dry Aqueduct." },
+        { nama: "Rocknose", id: "Level 144.", en: "Level 144." },
+        { nama: "Armored Armadillo", id: "Level 156, di ujung gurun dan di depan pintu The Last Sun Dungeon.", en: "Level 156, at the far end of the desert and in front of The Last Sun Dungeon door." },
+        { nama: "Shadow", id: "Monarch bisa membangkitkan monster biasa di gurun ini sebagai shadow.", en: "Monarchs can raise the regular monsters of this desert as shadows." },
       ],
     },
     {
@@ -159,7 +184,7 @@ export default {
         { nama: { id: "Sesudah itu", en: "Next" }, id: "Kerjakan quest dari quest board sampai bertemu Lazy Dave, lalu ambil quest di area pantai.", en: "Do quests from the quest board until you meet Lazy Dave, then take the beach quests." },
         { nama: { id: "Level 15 sampai 20", en: "Level 15 to 20" }, id: "Pindah ke High Plateau. Ikuti jalan dari desa awal, belok kiri sesudah serigala, lalu panjat lewat parkour.", en: "Move to the High Plateau. Follow the trail from the starter village, go left past the wolves, then do the parkour up." },
         { nama: { id: "Level 30 sampai 40", en: "Level 30 to 40" }, id: "Masuk ke menara, kalahkan boss-nya kalau sanggup, lalu cari pintu menuju Floor 2.", en: "Enter the tower, fight the boss if you can, then look for the door to Floor 2." },
-        { nama: { id: "Ke Floor 3", en: "To Floor 3" }, id: "Kalahkan Vaelrime, lalu attune World Gate di Floor 2. Musuh di sana mulai sekitar level 100.", en: "Beat Vaelrime, then attune Floor 2's World Gate. Enemies there start at around level 100." },
+        { nama: { id: "Ke Floor 3", en: "To Floor 3" }, id: "Kalahkan Vaelrime, lalu attune World Gate di Floor 2. Musuh di sana mulai dari level 102.", en: "Beat Vaelrime, then attune Floor 2's World Gate. Enemies there start at level 102." },
         { nama: { id: "Batas level", en: "Level cap" }, id: "175 sejak Floor 3 keluar pada 20 Desember 2026. Sebelumnya 135.", en: "175 since Floor 3 came out on 20 December 2026. It was 135 before that." },
       ],
     },
@@ -189,7 +214,7 @@ export default {
     en: ["Summarised from the developer's announcements on the official Discord. The game is on", "Roblox"],
   },
   update: [
-    { waktu: "2026-12-20T02:07:00Z", kode: [], besar: true,
+    { waktu: "2026-12-20T02:07:00Z", kode: ["AURAFIXMONDAY", "FLOOR3NEW", "TUSKDUNGEON", "ANUBIS"], besar: true,
       rincian: {
         id: ["Cara masuk: kalahkan Vaelrime, lalu attune World Gate di Floor 2", "Batas level: naik dari 135 ke 175", "The Last Sun Dungeon: labirin dengan Minotaur Warlord dan Anubis, boss terakhir floor ini", "Dune Worm: world boss level 150 yang bisa muncul tiap 30 menit", "Tusk: dungeon baru dengan drop rate 2 kali lipat dari Floor 2", "Divine baru: Staff of Anubis, Ra's Judgement, dan Riddle of the Sun", "Perlengkapan: 30 senjata, 20 armor, 33 resep Forge, dan 13 material", "Quest: lebih dari 50, termasuk buruan miniboss dan quest board dungeon"],
         en: ["How to get in: beat Vaelrime, then attune Floor 2's World Gate", "Level cap: raised from 135 to 175", "The Last Sun Dungeon: a maze with the Minotaur Warlord and Anubis, the floor's final boss", "Dune Worm: a level 150 world boss that can rise every 30 minutes", "Tusk: a new dungeon with double his Floor 2 drop rates", "New Divines: Staff of Anubis, Ra's Judgement and Riddle of the Sun", "Gear: 30 weapons, 20 armors, 33 Forge recipes and 13 materials", "Quests: 50+, including miniboss hunts and a dungeon quest board"],
@@ -266,8 +291,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Simpan kode drop rate untuk saat grinding", "FADE dan Rework memberi drop rate 3x selama 1 jam. Akhir pekan juga ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu."],
-      en: ["Save drop rate codes for a grind", "FADE and Rework give a 3x drop rate for 1 hour. Weekends also have 2x luck for everyone, so Saturday or Sunday is the best time to use them."],
+      id: ["Simpan kode drop rate untuk saat grinding", "FADE dan Rework memberi drop rate 3x selama 1 jam, AURAFIXMONDAY 25 menit, dan FLOOR3NEW 20 menit. Akhir pekan juga ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu."],
+      en: ["Save drop rate codes for a grind", "FADE and Rework give a 3x drop rate for 1 hour, AURAFIXMONDAY for 25 minutes and FLOOR3NEW for 20. Weekends also have 2x luck for everyone, so Saturday or Sunday is the best time to use them."],
     },
     {
       soal: "update",
