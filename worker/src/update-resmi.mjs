@@ -50,18 +50,22 @@ export function siapTeks(teks) {
  */
 export function pilihCalon(daftar, dibaca, now = Date.now()) {
   const out = new Map();
+  const isiSiap = (p, teks) => siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks);
+  // Pesan asli yang salinannya sudah dibaca (di-Follow di dua channel, atau di-Follow lalu di-forward):
+  // ID salinannya berbeda, tautan aslinya sama. Tanpa ini salinan kedua dibaca & dibayar lagi.
+  const sudah = new Set((daftar ?? []).filter(({ p }) => p.url && dibaca?.[p.id]).map(({ p, teks }) => [p, sidik(isiSiap(p, teks))]).filter(([p, s]) => dibaca[p.id] === s).map(([p, s]) => `${p.url}|${s}`));
   for (const { p, teks } of daftar ?? []) {
     if (p.jenis === "follow" || !p.game || p.komunitas || p.dihapus) continue;
     const t = Date.parse(p.waktu ?? "") || 0;
     if (!t || now - t > UMUR_BACA_HARI * 864e5) continue;
     // Satu pesan berisi beberapa bahasa (Native Southerner: Thai, lalu Inggris & Indonesia): pakai
     // bagian Inggris/Indonesianya. Dipilih sebelum siapTeks, yang memotong teks panjang.
-    const isi = siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks);
+    const isi = isiSiap(p, teks);
     if (isi.length < (p.masuk ? 20 : 60)) continue; // kotak-masuk dipilih sendiri oleh pemilik situs: pendek pun dibaca
     const s = sidik(isi);
     // Salinan yang sama di dua channel (kode-resmi & update-resmi) cukup sekali.
     const kembar = [...out.values()].some((x) => x.game === p.game && (x.sidik === s || (x.url && x.url === p.url)));
-    if (dibaca?.[p.id] === s || kembar) continue;
+    if (dibaca?.[p.id] === s || kembar || (p.url && sudah.has(`${p.url}|${s}`))) continue;
     // Pesan yang di-Follow tiba saat DITERUSKAN (Anime Crusaders X 13 menit sesudah aslinya); waktu
     // terbit aslinya ada di ID pesan pada tautannya.
     const asli = /\/(\d{17,20})$/.exec(p.url ?? "")?.[1];

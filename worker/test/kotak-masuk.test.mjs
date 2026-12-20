@@ -5,7 +5,8 @@ import { catatPesan, gabungUlang, kodeResmiBaru, pemicuCepat } from "../baca-dis
 import { bacaTempelan, dariFollow, ditarik, gantikanForward, lengkapiBerkas, petaNama, rapikanKotak } from "../src/kotak-masuk.mjs";
 import { perluCek, isiIssue } from "../src/alarm-kode-discord.mjs";
 import { NAMA_FEED, channelFeed, pemilikServer } from "../src/sources/discord.mjs";
-import { pilihCalon } from "../src/update-resmi.mjs";
+import { pilihCalon, sidik, siapTeks } from "../src/update-resmi.mjs";
+import { calonKodeAi } from "../src/kode-ai.mjs";
 
 const SAYA = "111111111111111111", NAMA = "nama_akun_pemilik";
 const roblox = Object.fromEntries([["trench-decay", "Trench Decay"], ["fish-it", "Fish It!"], ["restaurant-tycoon-2", "Restaurant Tycoon 2"], ["restaurant-tycoon-3", "Restaurant Tycoon 3"], ["overkill", "OVERKILL"], ["illegal-soccer", "Illegal Soccer"], ["k1", "Kembar"], ["k2", "Kembar"]].map(([id, name]) => [id, { name }]));
@@ -143,6 +144,22 @@ test("di-forward ulang sesudah lebih dari 3 hari: yang lama tetap digantikan, pe
   const r = gantikanForward([...L, ...lain, ...B]);
   assert.deepEqual(r.map((p) => [p.dihapus ?? false, p.kode.map((k) => k.code).join()]), [[true, ""], [false, "LAIN11"], [false, "TEMPEL1"], [false, "BENAR11"]]);
   assert.equal(gantikanForward(r)[0], r[0], "diulang tak mengubah apa pun");
+});
+
+test("pesan yang sama lewat Follow dan Forward: ID aslinya sama, jadi cukup dibaca sekali", () => {
+  const isi = "Update 12 is live with a new island and five bosses for everyone! Use code `PULAU12` for a reward", ref = { guild_id: "1298127149919637525", channel_id: "7", message_id: id(-60) };
+  const follow = catatPesan({ id: id(-59), type: 0, webhook_id: "1", flags: 2, timestamp: waktu(-59), author: { username: "Fish It! #game-updates" }, content: isi, message_reference: ref }, new Map());
+  const [fwd] = baca([kirim(-5, { message_reference: { ...ref, type: 1 }, message_snapshots: [{ message: { content: isi } }] })]);
+  assert.equal(follow.url, fwd.url); assert.notEqual(follow.id, fwd.id);
+  for (const L of [[follow, fwd], [fwd, follow]]) {
+    const r = gantikanForward(L), per = Object.fromEntries(r.map((p) => [p.masuk ?? "follow", p]));
+    assert.deepEqual([per.follow.kode.length, per.follow.dihapus, per.forward.kode.length, per.forward.dihapus], [1, undefined, 0, true], "salinan Follow yang dipakai, urutan mana pun");
+    assert.equal(calonKodeAi(r, { [follow.id]: isi, [fwd.id]: isi }, {}, DASAR).length, 1);
+  }
+  // Juga yang Follow-nya di channel update-resmi (tak ada di feed), atau di-Follow di dua channel.
+  const D = [follow, fwd].map((p) => ({ p, teks: isi })), s = sidik(siapTeks(isi));
+  assert.deepEqual([pilihCalon(D, {}, DASAR).length, pilihCalon(D, { [follow.id]: s }, DASAR).length, pilihCalon(D, { [fwd.id]: s }, DASAR).length], [1, 0, 0]);
+  assert.equal(pilihCalon([D[0], { p: fwd, teks: `${isi} and a new boss rush mode` }], { [follow.id]: s }, DASAR).length, 1, "isinya berubah → tetap dibaca");
 });
 
 test("channel kotak-masuk ikut dibaca bersama kode-resmi, dan pemilik server diambil dari API", async () => {

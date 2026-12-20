@@ -180,13 +180,15 @@ export async function lengkapiBerkas(pesan, { fetchImpl = fetch, log = console.l
 
 /**
  * Pengumuman yang sama di-forward lagi (developer mengeditnya; isi forward lama tak ikut berubah) → yang
- * lama ditarik, berapa pun jaraknya. rapikanKotak cuma melihat jendela baca ulang 3 hari. Murni.
+ * lama ditarik, berapa pun jaraknya. rapikanKotak cuma melihat jendela baca ulang 3 hari.
+ * Yang JUGA masuk lewat Follow: salinan Follow yang dipakai (ikut berubah saat diedit atau dihapus
+ * developer), forward-nya disisihkan supaya tak dibaca AI dan tak diusulkan dua kali. Murni.
  */
 export function gantikanForward(pesan) {
-  const terbaru = new Map();
+  const terbaru = new Map(), follow = new Set((pesan ?? []).filter((p) => !p.masuk && p.jenis !== "follow" && p.url).map((p) => p.url));
   for (const p of pesan ?? []) if (p.masuk === "forward" && p.url && (!terbaru.has(p.url) || BigInt(p.id) > BigInt(terbaru.get(p.url)))) terbaru.set(p.url, p.id);
   return (pesan ?? []).map((p) => {
-    if (p.masuk !== "forward" || !p.url || p.dihapus || terbaru.get(p.url) === p.id) return p;
+    if (p.masuk !== "forward" || !p.url || p.dihapus || (terbaru.get(p.url) === p.id && !follow.has(p.url))) return p;
     const { ragu: _, gambar: __, gambarSejak: ___, ocr: ____, sebab: _____, ...sisa } = p;
     return { ...sisa, kode: [], kandidat: [], dihapus: true };
   });
