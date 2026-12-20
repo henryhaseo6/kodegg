@@ -1,7 +1,7 @@
 // Entri halaman Update yang ditulis API: pagar fakta, melengkapi entri lama, dan tak pernah menyentuh tulisan tangan.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { bahanEntri, BUTIR_MAKS, hanyaKode, namaAsing, periksaEntri, PETUNJUK_ENTRI, SKEMA_ENTRI, tulisEntri } from "../src/entri-update.mjs";
+import { bahanEntri, BUTIR_MAKS, hanyaKode, namaAsing, periksaEntri, PETUNJUK_ENTRI, selamatkan, SKEMA_ENTRI, tulisEntri } from "../src/entri-update.mjs";
 
 const TEKS = "WINTER UPDATE is out! New map: Frozen Harbor. Yeti Boss spawns every 30 minutes and drops the Ice Rod. Event runs until 8 January 2027. Fixed trading bugs.";
 const E = (x = {}) => ({
@@ -38,6 +38,28 @@ test("fakta yang tak ada di pengumuman ditolak, juga di dalam poin", () => {
   tolak({ rincian: Array.from({ length: BUTIR_MAKS + 1 }, () => ({ id: "Map: Frozen Harbor", en: "Map: Frozen Harbor" })) }, /lebih dari/);
   tolak({ isi_id: "Pelabuhan Beku jadi map baru.", isi_en: "Frozen Harbor is the new map." }, /diterjemahkan/);
   tolak({ judul_id: "A".repeat(61) }, /judul/);
+});
+
+test("angka dari kata: five bosses = 5, a new SECRET = 1; yang benar-benar tak ada tetap ditolak", () => {
+  const T = `${TEKS} 8 new Christmas fish and a new SECRET have arrived! Five bosses join the Frozen Harbor.`, satu = (id, en) => periksaEntri(E({ rincian: [{ id, en }] }), T);
+  assert.ok(satu("Ikan: 8 ikan dan 1 SECRET baru", "Fish: 8 fish and 1 new SECRET").ok);
+  assert.ok(satu("Boss: 5 boss baru", "Bosses: 5 new bosses").ok);
+  assert.match(satu("Boss: 6 boss baru", "Bosses: 6 new bosses").alasan, /angka 6/);
+  assert.match(satu("Peluang: 1 dari 100 untuk Ice Rod", "Odds: 1 in 100 for the Ice Rod").alasan, /angka 1/);
+  assert.match(satu("Boss: 1 Yeti Boss setiap 30 menit", "Boss: 1 Yeti Boss every 30 minutes").alasan, /angka 1/, "tak ada \"a Yeti Boss\" di teksnya");
+});
+
+test("satu poin yang salah tak lagi menghilangkan seluruh update", async () => {
+  const salah = E({ rincian: [...E().rincian, { id: "Drop: Frost Crown 3%", en: "Drops: Frost Crown 3%" }] });
+  const r = await jalan(palsu([salah], [salah]));
+  assert.equal(r.update.length, 1); assert.equal(r.update[0].rincian.id.length, 2); assert.equal(r.update[0].rincian.en.length, 2);
+  assert.deepEqual([r.gagal.length, r.dibaca["1"]], [0, "s1"]);
+  assert.match(r.ditahan[0], /1 poin dibuang/);
+  // Percobaan keduanya tak terjawab → hasil pertamanya yang diselamatkan.
+  const t = await jalan(palsu([salah], null));
+  assert.deepEqual([t.update.length, t.gagal.length], [1, 0]);
+  // Judul atau kalimat intinya yang salah → tetap diserahkan ke ringkasan singkat.
+  assert.equal(selamatkan(E({ isi_id: "Frozen Harbor punya 99 boss.", isi_en: "Frozen Harbor has 99 bosses." }), TEKS).ok, false);
 });
 
 test("judul dirapikan; susunan istilah boleh ikut bahasa Indonesia; pesan yang cuma kode dilewati", () => {
