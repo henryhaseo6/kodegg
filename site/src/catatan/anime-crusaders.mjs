@@ -459,6 +459,14 @@ export default {
       en: ["Limit Break: which perk to pick", "A level 100 unit can be Limit Broken by feeding it 10 unevolved Mythic, Secret or Exclusive units, or 5 evolved ones. Their support team suggests Limitless or Boss Slayer for DPS units, and SPA or Range for support units. The Limit Break is lost when the unit is traded."],
     },
     {
+      id: ["Masuk ke server teman pakai kode", "Tekan ikon rumah di kiri atas lobby untuk membuka Custom Servers, pilih Join, lalu ketik kode dari pemilik server. Setiap pemain juga punya server sendiri. Di My Server kamu bisa menyalin atau mengganti kodenya, dan memilih siapa yang boleh masuk: Everyone, Friends, atau Invite Only. Kode server bukan kode redeem, jadi tidak memberi hadiah."],
+      en: ["Joining a friend's server with a code", "Press the house icon at the top left of the lobby to open Custom Servers, pick Join, then type the code from the server's owner. Every player has their own server too. Under My Server you can copy or change its code and choose who gets in: Everyone, Friends or Invite Only. A server code is not a redeem code, so it gives no rewards."],
+    },
+    {
+      id: ["Cara mengevolusi unit", "Evolusi menaikkan stat dasar dan membuka passive baru. Tempatnya di Enhancements Area di lobby. Stones paling banyak didapat dari Challenges, dan sebagian dari capsule. Banyak unit juga butuh satu item khusus dari Raid, Boss Lair, atau Portal, misalnya Six Eyes untuk Goju dan Playful Cloud untuk Toju."],
+      en: ["How to evolve a unit", "Evolving raises base stats and unlocks new passives. You do it at the Enhancements Area in the lobby. Stones mostly come from Challenges, and some from capsules. Many units also need one special item from a Raid, Boss Lair or Portal, such as Six Eyes for Goju and Playful Cloud for Toju."],
+    },
+    {
       id: ["Mencari Gems, Gold, Stones, dan XP", "Gems: Story mode untuk pemain baru, lalu Infinity Castle dan Eclipse Portal. Gold: summon lalu jual unitnya. Stones: Challenges, Legend Stages, dan shop Boss Rush atau event. XP pemain: Story mode di awal, lalu stage Einz. Dari tim bantuan mereka, 26 November 2026."],
       en: ["Finding Gems, Gold, Stones and XP", "Gems: Story mode for new players, then Infinity Castle and Eclipse Portals. Gold: summon and sell the units. Stones: Challenges, Legend Stages, and the Boss Rush or event shops. Player XP: Story mode early on, then the Einz stages. From their support team, 26 November 2026."],
     },
