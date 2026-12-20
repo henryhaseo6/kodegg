@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:36:24.720Z",
+ "updatedAt": "2026-12-20T19:46:09.622Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,30 @@
      "jenis": "berubah",
      "kutipan": "It will bring back Verfall Cathedral, with a new *Telltale* spin",
      "alasan": "Catatan bilang misi Cathedral ditutup tanpa jadwal buka lagi, sekarang pengumuman menyebut Cathedral akan kembali di update."
+    }
+   ]
+  },
+  {
+   "id": "1584293245838426224",
+   "game": "grimwilds",
+   "waktu": "2026-12-20T19:35:09.293Z",
+   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1584293097947406358",
+   "poin": [
+    {
+     "no": "mendatang2",
+     "bagian": "Yang akan datang",
+     "teks": "Kode berikutnya di 25 ribu like — Sejak rilis, kode baru keluar setiap target like tercapai: 5K, 8K, 12K, 16K, lalu 20K pada 20 Desember dini hari WIB.",
+     "jenis": "berubah",
+     "kutipan": "Next code at 35K likes!",
+     "alasan": "Catatan bilang kode berikutnya di 25 ribu like, tapi kode 25K sudah rilis dan kode berikutnya di 35K like."
+    },
+    {
+     "no": "lain1",
+     "bagian": "Berapa lama kodenya berlaku",
+     "teks": "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, dan 1MVISITS 4 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, dan 5KLIKES diumumkan tanpa batas waktu.",
+     "jenis": "tambahan",
+     "kutipan": "Code: 25KLIKES (lasts 4 days)",
+     "alasan": "Catatan punya daftar 9 kode dan belum memuat 25KLIKES. Kode ini sekarang berlaku 4 hari."
     }
    ]
   }
@@ -70,6 +94,7 @@
   "1584262798064750603": "2a0204772c94",
   "1584255172887191846": "c70e1bcb2014",
   "1584279355423592488": "2aea91f0b054",
-  "1584290353215709215": "d2794cd77b5f"
+  "1584290353215709215": "d2794cd77b5f",
+  "1584293245838426224": "07c3a801074f"
  }
 }
