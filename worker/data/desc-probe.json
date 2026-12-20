@@ -8533,7 +8533,7 @@
   "overworld": {
    "tulis": "overworld",
    "pertama": 1786204966995,
-   "terakhir": "2026-10-31"
+   "terakhir": "2026-12-20"
   },
   "technique": {
    "tulis": "Technique",
@@ -8648,7 +8648,7 @@
   "awakened": {
    "tulis": "AWAKENED",
    "pertama": 1788019451970,
-   "terakhir": "2026-10-10"
+   "terakhir": "2026-12-20"
   },
   "output": {
    "tulis": "Output",
@@ -8958,7 +8958,7 @@
   "questline": {
    "tulis": "Questline",
    "pertama": 1792865237645,
-   "terakhir": "2026-10-31"
+   "terakhir": "2026-12-20"
   },
   "curtain": {
    "tulis": "Curtain",
@@ -9088,6 +9088,36 @@
   "smallchanges": {
    "tulis": "smallchanges",
    "pertama": 1795280772791,
+   "terakhir": "2026-12-20"
+  },
+  "techique": {
+   "tulis": "TECHIQUE",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "heian": {
+   "tulis": "Heian",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "engravings": {
+   "tulis": "Engravings",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "resonance": {
+   "tulis": "Resonance",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "investigation": {
+   "tulis": "Investigation",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "shrinev2": {
+   "tulis": "SHRINEV2",
+   "pertama": 1797790384218,
    "terakhir": "2026-12-20"
   }
  },
@@ -74248,7 +74278,7 @@
   "godzilla": {
    "tulis": "Godzilla",
    "pertama": 1787749436290,
-   "terakhir": "2026-10-31"
+   "terakhir": "2026-12-20"
   },
   "beam": {
    "tulis": "beam",
@@ -87925,7 +87955,7 @@
   "count": {
    "tulis": "count",
    "pertama": 1797340173485,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-20"
   },
   "firework": {
    "tulis": "firework",
@@ -103878,6 +103908,11 @@
    "tulis": "sets",
    "pertama": 1795280772791,
    "terakhir": "2026-12-05"
+  },
+  "freespins": {
+   "tulis": "FREESPINS",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
   }
  },
  "voxel-wars": {
@@ -108871,7 +108906,7 @@
   "count": {
    "tulis": "count",
    "pertama": 1795612122630,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-20"
   },
   "reactions": {
    "tulis": "reactions",
@@ -109523,6 +109558,16 @@
    "tulis": "formidable",
    "pertama": 1797322101322,
    "terakhir": "2026-12-20"
+  },
+  "soundtrack": {
+   "tulis": "Soundtrack",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "lazarus": {
+   "tulis": "Lazarus",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
   }
  },
  "animon": {
@@ -110100,6 +110145,11 @@
   "teammate": {
    "tulis": "teammate",
    "pertama": 1797602815477,
+   "terakhir": "2026-12-20"
+  },
+  "count": {
+   "tulis": "count",
+   "pertama": 1797790384218,
    "terakhir": "2026-12-20"
   }
  },
@@ -112109,6 +112159,66 @@
   "poses": {
    "tulis": "poses",
    "pertama": 1797779532688,
+   "terakhir": "2026-12-20"
+  }
+ },
+ "skyfront-military-flight-sim": {
+  "skyfront": {
+   "tulis": "Skyfront",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20",
+   "sudahPunya": true
+  },
+  "siberian": {
+   "tulis": "Siberian",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "dogfights": {
+   "tulis": "dogfights",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "squadron": {
+   "tulis": "squadron",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  }
+ },
+ "winch-log-simulator": {
+  "winch": {
+   "tulis": "winch",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "exped": {
+   "tulis": "exped",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "fell": {
+   "tulis": "Fell",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "chainsaw": {
+   "tulis": "chainsaw",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "strap": {
+   "tulis": "strap",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "tractors": {
+   "tulis": "tractors",
+   "pertama": 1797790384218,
+   "terakhir": "2026-12-20"
+  },
+  "sendicado": {
+   "tulis": "Sendicado",
+   "pertama": 1797790384218,
    "terakhir": "2026-12-20"
   }
  }

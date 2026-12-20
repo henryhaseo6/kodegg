@@ -1,5 +1,125 @@
 {
-  "generatedAt": "2026-12-20T17:01:56.460Z",
-  "codes": [],
-  "bulkGames": []
+  "generatedAt": "2026-12-20T18:01:40.996Z",
+  "codes": [
+    {
+      "game": "turbo-soccer",
+      "gameName": "Turbo Soccer",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/turbo-soccer"
+      },
+      "code": "FENIX",
+      "reward": null,
+      "date": "2026-12-20T17:37:58.066Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-20T18:01:40.996Z",
+      "fetchedAt": "2026-12-20T18:01:40.996Z"
+    },
+    {
+      "game": "steal-an-anime-pack",
+      "gameName": "Steal an Anime Pack",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/steal-an-anime-pack"
+      },
+      "code": "SorrySaap",
+      "reward": "20 Divinity Spins",
+      "date": "2026-12-20T17:36:39.321Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-20T18:01:40.996Z",
+      "fetchedAt": "2026-12-20T18:01:40.996Z"
+    },
+    {
+      "game": "fish-for-secret-animals",
+      "gameName": "Fish for Secret Animals",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fish-for-secret-animals"
+      },
+      "code": "SANTA",
+      "reward": "10 AA Tokens",
+      "date": "2026-12-20T17:11:44.137Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-20T18:01:40.996Z",
+      "fetchedAt": "2026-12-20T18:01:40.996Z"
+    },
+    {
+      "game": "fish-for-secret-animals",
+      "gameName": "Fish for Secret Animals",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fish-for-secret-animals"
+      },
+      "code": "CHRISTMAS",
+      "reward": "3 Presents Baits",
+      "date": "2026-12-20T17:11:43.972Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-20T18:01:40.996Z",
+      "fetchedAt": "2026-12-20T18:01:40.996Z"
+    },
+    {
+      "game": "fish-for-secret-animals",
+      "gameName": "Fish for Secret Animals",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fish-for-secret-animals"
+      },
+      "code": "SNOWDAY",
+      "reward": "1 Jackpot Bait",
+      "date": "2026-12-20T17:11:43.811Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-20T18:01:40.996Z",
+      "fetchedAt": "2026-12-20T18:01:40.996Z"
+    },
+    {
+      "game": "ascendia-online",
+      "gameName": "Ascendia Online",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/ascendia-online"
+      },
+      "code": "Subaru",
+      "reward": "2 Blessing Spins",
+      "date": "2026-12-20T17:18:57.844Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-20T18:01:40.996Z",
+      "fetchedAt": "2026-12-20T18:01:40.996Z"
+    }
+  ],
+  "bulkGames": [
+    {
+      "game": "skyfront-military-flight-sim",
+      "count": 3,
+      "fresh": []
+    },
+    {
+      "game": "winch-log-simulator",
+      "count": 1,
+      "fresh": []
+    }
+  ]
 }

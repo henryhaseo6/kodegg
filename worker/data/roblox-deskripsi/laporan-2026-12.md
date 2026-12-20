@@ -2814,3 +2814,74 @@ Catatan AI: Teks menyebut 'two new codes', tetapi hanya WORLD16 yang tertulis, s
 
 **Tanpa kode & tanpa catatan (1):** Restaurant Tycoon 3 (berubah +1/−1 baris)
 
+## 2026-12-20 18:13 UTC — API (claude-haiku-5-5)
+Dibaca 7 deskripsi · 7 kode · 5 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SHRINEV2** · Jujutsu Zero — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMAS** · Skyfront: Military Flight Sim — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NUKE** · Skyfront: Military Flight Sim — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FREESPINS** · Technical Ragdoll MMA — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **exped** · Winch Log Simulator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Grimwilds · 13586 pemain · [deskripsi](https://www.roblox.com/games/131265944306448/)
+Versi 2026-12-20 18:01 UTC · berubah +1/−0 baris
+  + `Original Soundtrack by Lazarus Music`
+Kode:
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Jujutsu Zero · 10840 pemain · [deskripsi](https://www.roblox.com/games/128451689942376/)
+Versi 2026-12-20 18:01 UTC · berubah +7/−8 baris
+  + `⛩️ [BETA UPDATE - AWAKENED SHRINE]`
+  + `- NEW Awakened Shrine TECHIQUE + Questline`
+  + `- NEW Overworld Raid: Awakened Sukuna`
+  + `- NEW DISASTER Heian Clan`
+  + `- NEW FEATURES: Gear Tier Up, Engravings, Resonance`
+  + `- REVAMP Investigation Gamemode, HUGE Reward BUFFS`
+  + `SHRINEV2 | 1.5K Crystals, 5K Lumens`
+  − `🔧 [BETA UPDATE - QOL]`
+  − `- NEW Item Collection Nodes 11 + 12 (XP% + Luck Mult)`
+  − `- Gear Limit increased to 1,000`
+  − `- Item Collection Score (Weapons buffed, Accessories now count)`
+  − `- Blossom Crest + Radiant Collectible stat rolls improved`
+  − `- Emblem of Ranked drop chance buffed`
+  − `- Daily Login Rewards updated`
+  − `smallchanges | 1K Crystals, 5K Lumens`
+Kode:
+- BARU · **SHRINEV2** — hadiah: 1.5K Crystals, 5K Lumens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode dari baris tabel 'KODE | hadiah'.
+
+### Kaiju Alpha · 2 pemain · [deskripsi](https://www.roblox.com/games/127403135954624/)
+Versi 2026-12-20 18:01 UTC · berubah +3/−2 baris
+  + `💎Update 58`
+  + `- Added Godzilla 2024`
+  + `- Revamp map`
+  − `💎Update 57`
+  − `- Added Muto Prime`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem. Angka '8' di akhir teks diabaikan sebagai bukan kode.
+
+### Skyfront: Military Flight Sim · 2885 pemain · [deskripsi](https://www.roblox.com/games/127124970157336/)
+Versi 2026-12-20 18:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **XMAS** — hadiah: $20,000 + 500 XP — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **NUKE** — hadiah: $20,000 + 500 XP — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: XMAS + NUKE dipecah jadi dua kode. Hadiah ditulis untuk keduanya sekaligus, jadi disalin ke masing-masing.
+
+### Technical Ragdoll MMA · 6152 pemain · [deskripsi](https://www.roblox.com/games/100580661895757/)
+Versi 2026-12-20 18:01 UTC · berubah +1/−1 baris
+  + `❄️ NEW CODE: "WINTER" and "FREESPINS" ❄️`
+  − `❄️ NEW CODE: "WINTER" ❄️`
+Kode:
+- **WINTER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **FREESPINS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah tidak disebut dalam deskripsi.
+
+### Winch Log Simulator · 2434 pemain · [deskripsi](https://www.roblox.com/games/98572303171584/)
+Versi 2026-12-20 18:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **exped** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 'Every 1,000 likes a new code' adalah target like, bukan kode, sehingga tidak diambil. Hadiah tidak disebut.
+
+**Tanpa kode & tanpa catatan (1):** Mafia (berubah +1/−1 baris)
+
