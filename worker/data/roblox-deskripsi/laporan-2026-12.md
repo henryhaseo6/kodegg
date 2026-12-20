@@ -2991,3 +2991,14 @@ Versi 2026-12-20 21:01 UTC · berubah +8/−8 baris
 Kode:
 - BARU · **MERRY** — hadiah: 500 Candy Canes + 3 spins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-20 22:05 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Redfield Elementary School · 436 pemain · [deskripsi](https://www.roblox.com/games/133968315607063/)
+Versi 2026-12-20 22:01 UTC · berubah +1/−2 baris
+  + `This is an outdated version of Redfield that is no longer supported. Game will be officially closed in 2027. Please play the new game: https`
+  − `This is an outdated version of Redfield that is no longer supported. Please play the new game: https://www.roblox.com/games/88344535982272`
+  − `Choose your role, explore campus, and make your mark at Redfield! 🎒🏫 Relax at the beach, visit neighborhoods, decorate your home, and ride`
+Kode: tidak ada
+Catatan AI: Deskripsi outdated, tanpa daftar kode redeem; hanya ajakan join group dan like yang bukan kode.
+
