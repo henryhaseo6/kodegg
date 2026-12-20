@@ -215,6 +215,15 @@ jobs:
       # DATA DISIMPAN DI SINI, sebelum alarm dan video (20 Des 2026). Dulu satu commit di akhir run:
       # kode baru ikut menunggu ±5 menit pekerjaan YouTube yang tak ada hubungannya dengan situs.
       # Catatan unggahan video tetap di-commit di akhir (langkah "Simpan catatan video & playlist").
+      # Balasan email pemilik situs ("ya"/"tidak") untuk usulan perubahan Panduan diterapkan sebelum data
+      # disimpan, jadi tayang di deploy run ini juga. Lihat worker/panduan.mjs.
+      - name: Balasan persetujuan Panduan
+        timeout-minutes: 2
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/panduan.mjs setujui
+
       - name: Simpan data
         id: simpan_data
         run: bash .github/skrip/commit-data.sh data
@@ -246,6 +255,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node worker/alarm-catatan.mjs || true
+      - name: Usulan perubahan Panduan (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/panduan.mjs kirim || true
 
       # Pemantau sumber — 1×/hari (jam 01 UTC / 08 WIB). Melapor saja: game baru
       # di sumber yang sudah dipakai, game yang dihapus sumber, dan kandidat

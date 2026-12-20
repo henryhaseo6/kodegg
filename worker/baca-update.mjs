@@ -24,6 +24,7 @@ import { GAMES } from "./src/games.mjs";
 import { catatPesan, kodeKita } from "./baca-discord.mjs";
 import { pesanManual } from "./src/pengumuman-manual.mjs";
 import { cekCatatan } from "./cek-catatan.mjs";
+import { usulPanduan } from "./panduan.mjs";
 import { gameBerhalaman } from "../site/src/lib/halaman-game.mjs";
 import { semuaCatatan } from "../site/src/lib/catatan.mjs";
 import { poinCatatan } from "./src/catatan-basi.mjs";
@@ -225,6 +226,8 @@ async function main() {
   // Keadaan situs disimpan terakhir: perubahan wiki yang belum tercatat dibaca lagi jam berikutnya.
   try {
     await cekCatatan(semua, { data: DATA, temuan: dariSitus.temuan });
+    // Yang bisa langsung diusulkan isi barunya tak perlu jadi alarm (panduan.mjs).
+    await usulPanduan(semua, { data: DATA, nama: Object.fromEntries(Object.keys(catatan).map((g) => [g, roblox[g]?.name ?? GAMES[g]?.name ?? g])) });
     if (JSON.stringify(dariSitus.keadaan) !== JSON.stringify(situsLama.situs)) await writeFile(resolve(DATA, "situs-resmi.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, situs: dariSitus.keadaan }, null, 1) + "\n");
   } catch (e) { console.log(`::warning title=Cek catatan game gagal::${String(e.message ?? e).slice(0, 200)}`); }
 }

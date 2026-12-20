@@ -21,10 +21,17 @@ import trenchDecay from "../catatan/trench-decay.mjs";
 import tlon from "../catatan/tlon.mjs";
 import volleyballLegends from "../catatan/volleyball-legends.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
+import { semuaUbah, terapkanUbah } from "./panduan-ubah.mjs";
 
 const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
-export const catatanGame = (id) => CATATAN[id] ?? null;
-export const semuaCatatan = () => Object.entries(CATATAN);
+// Tulisan tangan + perubahan dari pengumuman developer yang ditempelkan bot (lib/panduan-ubah.mjs).
+const jadi = new Map();
+export const catatanGame = (id) => {
+  if (!CATATAN[id]) return null;
+  if (!jadi.has(id)) jadi.set(id, terapkanUbah(CATATAN[id], semuaUbah()[id]));
+  return jadi.get(id);
+};
+export const semuaCatatan = () => Object.keys(CATATAN).map((id) => [id, catatanGame(id)]);
 
 const BARU_MS = 30 * 864e5;
 const LEVEL = /(?:at least level|level req:?)\s*(\d+)/i; // tulisan Roblox Den & developer
