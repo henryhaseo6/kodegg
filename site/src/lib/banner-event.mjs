@@ -10,6 +10,16 @@ export function eventTerdekat(event, waktu) {
   return (event ?? []).filter((e) => jarak(e) <= DEKAT_MS).sort((a, b) => jarak(a) - jarak(b))[0] ?? null;
 }
 
+/**
+ * Pasangan [update, event]: tiap event cuma untuk update yang waktunya paling dekat. Tanpa ini dua update
+ * besar yang berdekatan (Trench Decay: The Deep, lalu rombakan class 5 jam kemudian) memakai banner sama. Murni.
+ */
+export function pasanganBanner(event, update) {
+  const pas = update.map((u) => [u, eventTerdekat(event, u.waktu)]).filter(([, e]) => e);
+  const jarak = ([u, e]) => Math.abs(Date.parse(e.eventTime.startUtc) - Date.parse(u.waktu));
+  return pas.filter((p) => !pas.some((q) => q !== p && q[1].id === p[1].id && jarak(q) < jarak(p)));
+}
+
 /** Nama berkas sebuah banner (tanpa .webp). */
 export const berkasBanner = (b) => b.berkas ?? b.event;
 

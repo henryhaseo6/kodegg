@@ -11,10 +11,10 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import { semuaCatatan } from "../src/lib/catatan.mjs";
-import { berkasBanner, berkasBaru, eventTerdekat, gabungBanner } from "../src/lib/banner-event.mjs";
+import { berkasBanner, berkasBaru, pasanganBanner, gabungBanner } from "../src/lib/banner-event.mjs";
 
 // Gambar teaser yang isinya cuma tanda tanya (Fish It! Natal, Throw An Egg Into Space): tak ada gunanya.
-const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973", "6336393941524546147", "1478826497006109228", "8612731981660291670"]);
+const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973", "6336393941524546147", "1478826497006109228", "8612731981660291670", "2463927979181474366"]);
 
 const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/banner-event.json");
 // Dua event dibuka di jam yang sama, dan yang ini cuma iklan bundle-nya: pakai banner event utamanya
@@ -39,7 +39,7 @@ for (const [id, c] of semuaCatatan()) {
     event.push(...(hal.data ?? []));
     if (!(kursor = hal.nextPageCursor)) break;
   }
-  const cocok = c.update.filter((u) => u.besar).map((u) => [u, eventTerdekat(event.filter((e) => !KALAH.has(String(e.id))), u.waktu)]).filter(([, e]) => e?.thumbnails?.length && !LEWATI.has(String(e.id)));
+  const cocok = pasanganBanner(event.filter((e) => !KALAH.has(String(e.id))), c.update.filter((u) => u.besar)).filter(([, e]) => e.thumbnails?.length && !LEWATI.has(String(e.id)));
   const lama = peta[id] ?? {}, besar = new Set(c.update.filter((u) => u.besar).map((u) => u.waktu));
   if (!cocok.length && !Object.keys(lama).length) { console.log(`${id}: tak ada banner`); continue; }
   const media = cocok.map(([, e]) => [...e.thumbnails].sort((a, b) => a.rank - b.rank)[0].mediaId);

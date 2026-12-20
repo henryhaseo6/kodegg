@@ -45,6 +45,7 @@ import { SERVER_RESMI } from "./discord-sumber.mjs";
 import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
 import { RIWAYAT_FISH_IT } from "./riwayat-fish-it.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
+import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
 
@@ -79,6 +80,8 @@ export const PENGUMUMAN_MANUAL = [
   ...RIWAYAT_VOLI,
   // Restaurant Tycoon 3 & 2: riwayat-ultraw.mjs.
   ...RIWAYAT_ULTRAW,
+  // TRENCH: DECAY — #codes: riwayat-trench.mjs.
+  ...RIWAYAT_TRENCH,
   // Fish It! — #game-updates (sudah di-Follow sejak 16 Des 2026; tiga pengumuman
   // ini terbit sebelumnya). Tautan & screenshot dari pemilik situs 17 Des 2026.
   // ELEMENTAL26 >30 hari → hanya mengonfirmasi selama sumber masih catat aktif.

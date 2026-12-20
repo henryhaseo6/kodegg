@@ -15,6 +15,7 @@ import { petaVote, matiOlehVote } from "../../../worker/src/vote-kuota.mjs";
 import { kodeDiscord, pengumumanPertama, batasSemuaMati, matiBersama, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { hadiahTanpaCatatan } from "../../../worker/src/hadiah-den.mjs";
+import { ROBLOX_REDEEM_NOTE } from "../../../worker/src/roblox-games.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
@@ -880,7 +881,8 @@ export async function loadRobloxGame(slug) {
     // {en,id} dari registry manual worker/src/roblox-games.mjs.
     // `links` (opsional) = akun/halaman yang harus dibuka pembaca utk memenuhi
     // syaratnya — bikin syarat itu bisa DIKERJAKAN, bukan cuma dibaca.
-    redeemNote: g.redeemNote && g.redeemNote.en ? g.redeemNote : null,
+    // Registry-nya dibaca langsung, jadi catatan baru tampil di deploy pertama tanpa menunggu run bot.
+    redeemNote: ROBLOX_REDEEM_NOTE[id] ?? (g.redeemNote && g.redeemNote.en ? g.redeemNote : null),
     updatedAt: raw.updatedAt ?? null,
     // "Terakhir dicek" = kapan halaman RoCodes/Den game ini TERAKHIR BENAR-BENAR
     // DITARIK (roAt/denAt, dicatat bot hanya saat penarikan sukses). Dulu

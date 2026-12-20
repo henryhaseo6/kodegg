@@ -1,0 +1,21 @@
+---
+// Kotak SYARAT redeem (RIVALS: follow developernya; Trench Decay: react di Discord). Kalau tak dipenuhi,
+// kode yang benar & masih aktif pun ditolak. Label ikut jenisnya (SYARAT/CATATAN).
+//
+// Dipasang di dua tempat dan CSS menampilkan satu saja (gamepage.css): di samping daftar kode saat dua
+// kolom, di ATAS daftar kode saat satu kolom. Dulu di HP kotaknya baru muncul di bawah semua kode:
+// 13.700 px ke bawah di Trench Decay (20 Des 2026). "tetap" = tanpa daftar kode, jadi cuma satu kotak.
+interface Props { lang: "id" | "en"; catatan: { en: string; id?: string; kind?: string; links?: { label: string; url: string }[] }; tempat: "atas" | "samping" | "tetap" }
+const { lang, catatan: n, tempat } = Astro.props;
+const id = lang === "id";
+---
+
+<div class={`gp-req gp-req-blk gp-req-${tempat}`}>
+  <b>{n.kind === "catatan" ? (id ? "CATATAN" : "NOTE") : (id ? "SYARAT" : "REQUIREMENT")}</b>
+  <span>{n[lang] ?? n.en}</span>
+  {Array.isArray(n.links) && n.links.length > 0 && (
+    <span class="gp-req-links">
+      {n.links.map((l) => <a href={l.url} target="_blank" rel="noopener nofollow">{l.label} ↗</a>)}
+    </span>
+  )}
+</div>
