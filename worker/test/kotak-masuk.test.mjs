@@ -42,6 +42,8 @@ test("cuma jelas sebagai kode dari nama channelnya → ditahan; balasan \"kode\"
   }
   const [d] = baca([forward(0, TRENCH, "## OTHER ACTIVE CODES\n\n・METEOR \n・70KLIKES")]);
   assert.deepEqual([d.kode.map((k) => k.code), d.ragu.map((r) => r.code)], [["70KLIKES"], ["METEOR"]], "yang terlewat dari daftar dikabarkan");
+  const [e] = baca([forward(0, TRENCH, "## OTHER ACTIVE CODES\n\n・METEOR \n・70KLIKES"), kirim(1, { content: "kode" })]);
+  assert.deepEqual([e.kode.map((k) => k.code).sort(), e.ragu], [["70KLIKES", "METEOR"], undefined]);
   const f = forward(0, "999", "MERRYXMAS26");
   for (const L of [[f, kirim(1, { content: "Trench Decay" }), kirim(2, { content: "kode" })], [f, kirim(1, { content: "kode" }), kirim(2, { content: "Trench Decay" })]]) assert.deepEqual(baca(L).map((p) => [p.game, p.kode[0]?.code]), [["trench-decay", "MERRYXMAS26"]]);
   assert.equal(baca([forward(0, TRENCH, "MERRYXMAS26")], new Map([["trench-decay", new Map([["merryxmas26", "aktif"]])]]))[0].ragu, undefined, "kode yang sudah kita punya tak dialarmkan");

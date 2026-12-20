@@ -153,7 +153,7 @@ export function rapikanKotak(pesan, { nama, pemilik = null, peta = PETA_SERVER, 
       ...(k?.nama || x.kanalKode ? { author: { username: `${asal.server ?? "Discord"} #${x.kanalKode ? "codes" : k.nama}` } } : {}),
       timestamp: asli ?? m.timestamp,
       message_reference: x.b.ref?.channel_id ? { ...x.b.ref, guild_id: asal.guildId } : undefined,
-      masuk: { cara: x.f ? "forward" : "tempel", asal, sebab },
+      masuk: { cara: x.f ? "forward" : "tempel", asal, sebab, ...(x.kanalKode ? { yakin: true } : {}) },
     });
   }
   for (const m of jadi.values()) if (m.masuk.cara === "forward" && m.masuk.asal.url && terakhir.get(m.masuk.asal.url) !== m.id) m.flags = (m.flags ?? 0) | DIHAPUS;

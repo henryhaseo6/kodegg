@@ -156,12 +156,13 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // 50K gems" di #codes; tapi "RAGHHHH!!!!" di #announcements bukan kode). Ditahan → email, dan
   // balasan "kode" dari pemilik situs membuatnya dibaca sebagai channel kode (kotak-masuk.mjs).
   // Juga kode yang terlewat dari sebuah daftar ("OTHER ACTIVE CODES ・METEOR ・70KLIKES").
-  if (m.masuk && !channelAsal && !dihapus && !ragu.length) {
-    const satu = kode.length ? null : kodeTunggal(teks), sudah = new Set([...resmi.kode.map((k) => k.code), ...(resmi.mati ?? []), ...(resmi.bukan ?? [])].map((x) => String(x).toLowerCase()));
+  if (m.masuk && (!channelAsal || m.masuk.yakin) && !dihapus && !ragu.length) {
+    const satu = kode.length ? null : kodeTunggal(teks), sudah = new Set([...resmi.kode.map((k) => k.code), ...kode.map((k) => k.code), ...(resmi.mati ?? []), ...(resmi.bukan ?? [])].map((x) => String(x).toLowerCase()));
     // Baris daftar yang isinya cuma satu kata berbentuk kode, di pesan yang memang memuat kode.
     const daftar = resmi.kode.length ? teks.split("\n").map((b) => kodeTunggal(b.replace(/^[\s・•●▪·*>–—-]+/, ""))).filter(Boolean) : [];
     for (const x of satu ? [satu] : new Set([...kodeDariPengumuman(teks, { asal: `${asal?.server ?? "Discord"} #codes`, waktu: m.timestamp }).kode.map((k) => k.code), ...daftar])) {
-      if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase())) ragu.push({ code: x, alasan: 'bentuknya kode, tapi tak jelas dari kalimatnya. Kalau memang kode, balas pesan itu di #kotak-masuk dengan kata "kode"' });
+      if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase()) && m.masuk.yakin) kode.push({ code: x, reward: null, endsAt: null });
+      else if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase())) ragu.push({ code: x, alasan: 'bentuknya kode, tapi tak jelas dari kalimatnya. Kalau memang kode, balas pesan itu di #kotak-masuk dengan kata "kode"' });
     }
   }
   // Gambar dibaca OCR oleh job macOS (baca-gambar-discord.mjs) bila:
