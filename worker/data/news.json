@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-20T06:01:31.777Z",
+  "updatedAt": "2026-12-20T07:01:20.860Z",
   "counts": {
     "active": 98,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Winter Nears Its End\" Web Event-Exclusive Wallpapers Now Available",
+        "id": "Wallpaper Eksklusif Event Web \"Musim Dingin Akan Berlalu\" Sudah Hadir!"
+      },
+      "excerpt": {
+        "en": "Click to save the wallpaper~ Take part in the event to obtain Primogems >>",
+        "id": "Traveler bisa mengunduh wallpaper-nya~ Ikuti event-nya dan dapatkan Primogem >>"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/6351361b5d47b78c6a2d944843fa54d8_5682304869103933689.webp",
+      "url": "https://www.hoyolab.com/article/47882741",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T07:00:03.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -660,22 +676,6 @@
       "url": "https://www.hoyolab.com/article/47788144",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-14T04:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact",
-        "id": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "O Night! After so long in sorrow and solitude, do you still remember the light of the Polestar?",
-        "id": "Wahai malam! Engkau telah terbiasa dengan kesunyian dan kepahitan yang tak berujung, tetapi masihkah kau ingat dengan cahaya bintang kutub?"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_8071766233837329532.jpeg",
-      "url": "https://www.hoyolab.com/article/47788140",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-14T04:00:05.000Z"
     },
     {
       "game": "gi",

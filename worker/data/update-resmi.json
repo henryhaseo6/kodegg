@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:13:09.353Z",
+ "updatedAt": "2026-12-20T07:07:01.559Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -97,6 +97,22 @@
     "isi": {
      "id": "Admin akan bergabung di setiap server pada Sabtu 19 Desember pukul 4 PM CET untuk acara Natal besar, berisi boost, kekacauan, dan kejutan bagi semua pemain yang hadir.",
      "en": "The admin will join every server on Saturday December 19 at 4 PM CET for a big Christmas show with boosts, chaos and surprises for everyone who is there."
+    }
+   }
+  ],
+  "1-skill-point-legends": [
+   {
+    "id": "1583529276211506803",
+    "waktu": "2026-12-18T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/8956891130362987088",
+    "jenis": "event",
+    "judul": {
+     "id": "Winterlight Festival dengan Mouse King mulai 26 Desember",
+     "en": "Winterlight Festival with the Mouse King starting December 26"
+    },
+    "isi": {
+     "id": "Festival bersalju menawarkan armor Nutcracker, Snowflakes dari setiap musuh, dan SP boost untuk seluruh server. Mouse King dihadapi mulai 26 Desember.",
+     "en": "The snowy festival offers Nutcracker armor, Snowflakes from every enemy, and a server-wide SP boost. The Mouse King can be faced from December 26."
     }
    }
   ],
@@ -1857,6 +1873,22 @@
     }
    }
   ],
+  "make-soaps": [
+   {
+    "id": "1584048099289004771",
+    "waktu": "2026-12-20T03:21:37.061Z",
+    "url": "https://www.roblox.com/events/6923657079683154575",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2.1 menghadirkan Bath Bomb",
+     "en": "Update 2.1 brings Bath Bombs"
+    },
+    "isi": {
+     "id": "Bath Bomb dibuat dengan tangan dalam hingga 3 warna, topping, dan lima bentuk: Round, Heart, Star, Donut, dan Flower. Bath Bomb Station dapat dibeli di Workbench seharga 10.000 coins.",
+     "en": "Bath bombs are hand-made with up to 3 colors, a topping and five shapes: Round, Heart, Star, Donut and Flower. The Bath Bomb Station costs 10,000 coins at the Workbench."
+    }
+   }
+  ],
   "military-tycoon": [
    {
     "id": "1583876775753706081",
@@ -1980,6 +2012,22 @@
     "isi": {
      "id": "Mode Elfection, versi Natal dari Infection, berjalan selama 3 minggu dengan 10 tingkat hadiah quest. Paket Squishies terbatas berisi Squishot Gun, Squishsplitter Axe, dan Squishy Death Effect.",
      "en": "Elfection, a festive twist on Infection, runs for 3 weeks with 10 tiers of quest rewards. The limited Squishy bundle includes the Squishot Gun, Squishsplitter Axe, and Squishy Death Effect."
+    }
+   }
+  ],
+  "my-prison": [
+   {
+    "id": "1582759368914186944",
+    "waktu": "2026-12-16T14:00:39.796Z",
+    "url": "https://www.roblox.com/events/7140476394900947507",
+    "jenis": "update",
+    "judul": {
+     "id": "Schedule Update: jadwal kustom per kelas keamanan dan build baru",
+     "en": "Schedule Update: custom schedules and new builds"
+    },
+    "isi": {
+     "id": "Custom Schedules memungkinkan jadwal harian tahanan berbeda untuk tiap kelas keamanan, dan Schedule Board menampilkan jadwal di dinding. Build baru meliputi pohon oak dan palem, kotak bunga jendela, pintu geser, serta detektor asap. Dispenser air kini bisa digunakan.",
+     "en": "Custom Schedules let you set a different daily schedule for each security class, and the Schedule Board shows it on the walls. New builds include oak and palm trees, window flower boxes, sliding doors, and a smoke detector. The water dispenser is now usable."
     }
    }
   ],
@@ -3897,6 +3945,19 @@
   "1584086046633893933": "fc7f05334cb3",
   "1584083402863280240": "e8ea5f34e54b",
   "1584083404268240906": "4fea6d9eee95",
-  "1584083403861397577": "a6515b955eff"
+  "1584083403861397577": "a6515b955eff",
+  "1584093692879183914": "d7d685633a49",
+  "1584101302240026647": "6537cce99a4e",
+  "1584092955977978012": "e4ffa7d4cef6",
+  "1584092957857030194": "c0fe865db2bf",
+  "1583952220817410949": "a0d43ac4b285",
+  "1584103277430198656": "ccc3a6329743",
+  "1583921996726482205": "306e7abcb893",
+  "1583529276211506803": "16bdd0f8d29b",
+  "1582759368913497059": "6f567f160a0a",
+  "1582759368914186944": "8206cc74ad44",
+  "1581580378802710027": "2c81bca17926",
+  "1584048099289004771": "280a5c19c796",
+  "1583574805943983131": "255843c1352b"
  }
 }

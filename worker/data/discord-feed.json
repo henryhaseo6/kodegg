@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:01:16.890Z",
+ "updatedAt": "2026-12-20T07:01:12.018Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -15,14 +15,15 @@
  ],
  "lastIds": {
   "1582806347139907654": "1583976901087592539",
-  "1582830229150499087": "1584026267811053589",
-  "1583047144301006979": "1584086046633893933",
+  "1582830229150499087": "1584101302240026647",
+  "1583047144301006979": "1584092957857030194",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1584042694320328705",
   "1583100724567609525": "1584006218790338633",
   "1583708059933614231": "1583881401873203476",
   "1583710403215630387": "1584060033551958087",
-  "1583839939781599292": "1584087855578480641"
+  "1583839939781599292": "1584098445260628013",
+  "1584088213268594859": "1584088425961754699"
  },
  "pesan": [
   {
@@ -3834,6 +3835,72 @@
    "platform": null,
    "server": "TRENCH: DECAY #📜・developer-responses",
    "kandidat": []
+  },
+  {
+   "id": "1584088425961754699",
+   "waktu": "2026-12-20T06:01:51.689000+00:00",
+   "jenis": "follow",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY #📝・update-log",
+   "kandidat": []
+  },
+  {
+   "id": "1584092955977978012",
+   "waktu": "2026-12-20T06:19:51.729000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584089250062667789",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134483936751284589> NTE Nitsa Character PV | Doing My Best Finish the arrest. Write up the work reports. And do my very best to help out my senpais in ETD-6! I've still got a lot to learn, but I'm ready to take on every challeng"
+  },
+  {
+   "id": "1584092957857030194",
+   "waktu": "2026-12-20T06:19:52.177000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584089251258310687",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134483937472766174> ▼ HD Version https://t.co/C9ZZiH4UPZ NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters Nitsa &amp; Ellie. Download today &gt;&gt; https://t.co/vTlT0Z6330 #NTE #Ne"
+  },
+  {
+   "id": "1584093692879183914",
+   "waktu": "2026-12-20T06:22:47.420000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584058155980169267",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2134499037495591372 \"This love... all along, it was mine.\" | The Tsaritsa's Recollection #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon When love is only spoken of, it's easy to wonder if it's nothing more than a fantasy we in"
+  },
+  {
+   "id": "1584098445260628013",
+   "waktu": "2026-12-20T06:41:40.476000+00:00",
+   "jenis": "follow",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY #📝・update-log",
+   "kandidat": []
+  },
+  {
+   "id": "1584101302240026647",
+   "waktu": "2026-12-20T06:53:01.633000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1584058523778547813",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2134499037617266725 \"🎁Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\" 📺:https://t.co/ygJYE4BCVw \"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, prof"
   }
  ]
 }
