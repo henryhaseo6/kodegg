@@ -37711,7 +37711,7 @@
   "heaven": {
    "tulis": "Heaven",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-12",
+   "terakhir": "2026-12-20",
    "awal": true
   },
   "megabonk": {
@@ -83165,7 +83165,7 @@
   "heaven": {
    "tulis": "HEAVEN",
    "pertama": 1790301862995,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-20"
   },
   "skateboarding": {
    "tulis": "skateboarding",
@@ -100749,6 +100749,12 @@
    "tulis": "DEVILBREACH",
    "pertama": 1797095157871,
    "terakhir": "2026-12-20"
+  },
+  "familiar": {
+   "tulis": "FAMILIAR",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20",
+   "sudahPunya": true
   }
  },
  "cultivation-unbound": {
@@ -102431,7 +102437,7 @@
   "assault": {
    "tulis": "ASSAULT",
    "pertama": 1794888365555,
-   "terakhir": "2026-11-17"
+   "terakhir": "2026-12-20"
   },
   "march": {
    "tulis": "march",
@@ -102811,7 +102817,7 @@
   "wish": {
    "tulis": "WISH",
    "pertama": 1796501195534,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-20"
   },
   "token": {
    "tulis": "TOKEN",
@@ -102931,6 +102937,86 @@
   "madeinheaven": {
    "tulis": "MADEINHEAVEN",
    "pertama": 1797106020395,
+   "terakhir": "2026-12-20"
+  },
+  "roku": {
+   "tulis": "Roku",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "instinct": {
+   "tulis": "Instinct",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "vegetable": {
+   "tulis": "Vegetable",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "gorhan": {
+   "tulis": "Gorhan",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "acorn": {
+   "tulis": "Acorn",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "girl": {
+   "tulis": "Girl",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "fills": {
+   "tulis": "fills",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "gambler": {
+   "tulis": "Gambler",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "blessed": {
+   "tulis": "Blessed",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "weathers": {
+   "tulis": "WEATHERS",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "snowstorm": {
+   "tulis": "Snowstorm",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "north": {
+   "tulis": "North",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "xmasupdate": {
+   "tulis": "XMASUPDATE",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "ultrainstinct": {
+   "tulis": "ULTRAINSTINCT",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "ringout": {
+   "tulis": "RINGOUT",
+   "pertama": 1797794208639,
+   "terakhir": "2026-12-20"
+  },
+  "spiritbomb": {
+   "tulis": "SPIRITBOMB",
+   "pertama": 1797794208639,
    "terakhir": "2026-12-20"
   }
  },
@@ -110047,6 +110133,11 @@
   "omniverse": {
    "tulis": "OMNIVERSE",
    "pertama": 1797419371443,
+   "terakhir": "2026-12-20"
+  },
+  "heaven": {
+   "tulis": "Heaven",
+   "pertama": 1797794208639,
    "terakhir": "2026-12-20"
   }
  },

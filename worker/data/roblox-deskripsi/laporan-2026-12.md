@@ -2885,3 +2885,44 @@ Catatan AI: 'Every 1,000 likes a new code' adalah target like, bukan kode, sehin
 
 **Tanpa kode & tanpa catatan (1):** Mafia (berubah +1/−1 baris)
 
+## 2026-12-20 19:17 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **XMASUPDATE** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ULTRAINSTINCT** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RINGOUT** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SPIRITBOMB** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Anime Nexus RNG X · 2333 pemain · [deskripsi](https://www.roblox.com/games/85829558919037/)
+Versi 2026-12-20 19:12 UTC · berubah +12/−12 baris
+  + `🎄 UPDATE 7: XMAS UPDATE 🎄`
+  + `🥊 RING OUT: knock 50 fighters off the ring, Roku (Blue) is the last one standing`
+  + `🐉 ROKU: evolve him up to Roku (Ultra Instinct), the new Nexus`
+  + `✨ NEW UNITS: Vegetable (Ego), Gorhan (Ultimate), Acorn and Magical Girl`
+  + `❄️ CHRISTMAS ASSAULT: a new mode, 3 stages on a snowy island`
+  + `🔮 WISH BALLS: find all 7 and make a wish to the dragon`
+  + `⚔️ TRIALS: Ultra Instinct, Ultra Ego and Beast`
+  + `💥 SPIRIT BOMB: every server fills it together, every hour`
+  + `🎅 CHRISTMAS GACHA: new Christmas skins`
+  + `🍀 NEW TRAITS: Lucky, Gambler and Blessed`
+  + `🌨️ CHRISTMAS WEATHERS: Snowstorm, Frost Moon and North Star`
+  + `🎁 CODES: XMASUPDATE, ULTRAINSTINCT, RINGOUT, SPIRITBOMB`
+  − `⭐ UPDATE 6: JOJO UPDATE ⭐`
+  − `🧛 DIO BRONDO: get him from JoJo's Capsule, then follow Dio's Diary to evolve him up to Dio Brondo (Over Heaven)`
+  − `✨ 4 NEW UNITS: Dio Brondo, Giorno Giovonna, Tooru and Josuke Higashikoto`
+  − `✝️ PUCCHI: 5 evolutions up to Pucchi (Made in Heaven)`
+  − `🏜️ JOJO SURVIVAL: Normal and Extreme, beat Dio on the last wave`
+  − `🌍 JOJO WORLD: a new Story in 6 acts and JoJo Infinite`
+  − `💎 ELEMENTAL CAVERNS: farm the Essence of every element`
+  − `🛒 SURVIVAL SHOP: JoJo's Capsules, evolution items and familiars`
+  − `🧢 FAMILIAR EVENTS: Kujo Cap (Star Platinum) and President's Flag (D4C)`
+  − `🩸 DIO'S HUNT: every Saturday in JoJo Infinite`
+  − `🎰 GACHA BANNER: summon skins with Skin Tokens, earned at the end of every stage`
+  − `🎁 CODES: JOJOUPDATE, ZAWARUDO, ORAORA, MADEINHEAVEN`
+Kode:
+- BARU · **XMASUPDATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **ULTRAINSTINCT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **RINGOUT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SPIRITBOMB** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

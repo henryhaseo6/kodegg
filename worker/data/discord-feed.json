@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:02:54.006Z",
+ "updatedAt": "2026-12-20T19:11:54.703Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -20,7 +20,7 @@
   "1583047144301006979": "1584181493113028704",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1584042694320328705",
-  "1583100724567609525": "1584280713161867464",
+  "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1583881401873203476",
   "1583710403215630387": "1584176097312907336",
   "1583839939781599292": "1584279355423592488",
@@ -5036,6 +5036,30 @@
    "kandidat": [],
    "cuplikan": "Hey <@&1511906922201350186> ! I am finally finished my exams!!! Yay!!!!! To celebrate, I am giving away a free warbond for everyone! Expires <t:1797877800:R> ! ***REACT WITH 🎄 AND SIGN UP FOR THE NEXT EVENT BE VERIFIED WITH <@853327905357561948> AND BE ELIGIBLE TO CLAIM*** Use C",
    "dihapus": true
+  },
+  {
+   "id": "1584285119391338707",
+   "waktu": "2026-12-20T19:03:27.057000+00:00",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156739228235993088/1584254181576024272",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #📣︱announcements",
+   "kode": [
+    {
+     "code": "CHRISTMAS2026",
+     "reward": "500 Spins + 1 2x Luck Potion [2H] + 1 2x Gold Potion [2H] + 1 2x XP Potion [2H] + 20 Emperor Keys + 3,000 Canes + 5x Winter Crate [2]",
+     "endsAt": "2026-12-30T19:03:27.057Z"
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "CHRISTMAS2026",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "The Winter Event is out now @everyone! Added a small update document in <#1156739290374619157> to show what's in this event Here's a code to celebrate the holidays: `CHRISTMAS2026` for 500 Spins + 1 2x Luck Potion [2H] + 1 2x Gold Potion [2H] + 1 2x XP Potion [2H] + 20 Emperor Ke",
+   "ai": true
   }
  ]
 }
