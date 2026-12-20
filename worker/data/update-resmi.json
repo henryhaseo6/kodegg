@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:21:27.328Z",
+ "updatedAt": "2026-12-20T16:06:02.277Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -48,6 +48,22 @@
     "isi": {
      "id": "Update Winter Part 2 menambahkan WORLD 6: CANDY KINGDOM dengan CANDY COASTER TOWER, AVALANCHE RUN, dan SNOWMAN LAUNCHER LIMITED, serta 2 telur baru berisi 13 pet dan boss YETI KING.",
      "en": "The Winter Part 2 update adds WORLD 6: CANDY KINGDOM with CANDY COASTER TOWER, AVALANCHE RUN, and the limited SNOWMAN LAUNCHER, plus 2 new eggs with 13 pets and the YETI KING boss."
+    }
+   }
+  ],
+  "1-huss-training": [
+   {
+    "id": "1584239060636789089",
+    "waktu": "2026-12-20T16:00:25.794Z",
+    "url": "https://www.roblox.com/events/2146061492408156809",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 4: dunia baru dengan bola baru dan rework model bola Legendary+",
+     "en": "Update 4: new world with new balls and Legendary+ ball model rework"
+    },
+    "isi": {
+     "id": "Update 4 menghadirkan NEW WORLD dengan bola baru, rework model LEGENDARY+ BALLS untuk semua world, banyak perbaikan bug, dan perubahan balance. Waktu update sudah dikonfirmasi.",
+     "en": "UPDATE 4 brings a NEW WORLD with new balls, a LEGENDARY+ BALLS model rework for all worlds, many bug fixes, and balance changes. The update timing has been confirmed."
     }
    }
   ],
@@ -1758,6 +1774,22 @@
     }
    }
   ],
+  "jujutsu-ragdoll": [
+   {
+    "id": "1583820097674894391",
+    "waktu": "2026-12-19T12:15:37.240Z",
+    "url": "https://www.roblox.com/events/7089205085969973917",
+    "jenis": "update",
+    "judul": {
+     "id": "Karakter baru Attorney dan Lightning God, serta rework Vessel",
+     "en": "New Attorney and Lightning God characters, plus Vessel rework"
+    },
+    "isi": {
+     "id": "Update ini menambahkan karakter Attorney, Defense Attorney, dan Lightning God, merombak Vessel, dan menghadirkan VFX baru serta perbaikan QOL.",
+     "en": "This update adds the Attorney, Defense Attorney, and Lightning God characters, reworks Vessel, and brings new VFX and QOL improvements."
+    }
+   }
+  ],
   "jujutsu-shenanigans": [
    {
     "id": "1581430630389505887",
@@ -1946,6 +1978,22 @@
     "isi": {
      "id": "Bath Bomb dibuat dengan tangan dalam hingga 3 warna, topping, dan lima bentuk: Round, Heart, Star, Donut, dan Flower. Bath Bomb Station dapat dibeli di Workbench seharga 10.000 coins.",
      "en": "Bath bombs are hand-made with up to 3 colors, a topping and five shapes: Round, Heart, Star, Donut and Flower. The Bath Bomb Station costs 10,000 coins at the Workbench."
+    }
+   }
+  ],
+  "malam-sama-kembar": [
+   {
+    "id": "1584193789336161006",
+    "waktu": "2026-12-20T13:00:32.275Z",
+    "url": "https://www.roblox.com/events/4057390952384430865",
+    "jenis": "update",
+    "judul": {
+     "id": "Ending baru dan perubahan perilaku Upin/Ipin di New Chapter",
+     "en": "New ending and reworked Upin/Ipin behavior in New Chapter"
+    },
+    "isi": {
+     "id": "Ending baru ditambahkan di New Chapter. Perilaku Upin/Ipin dikerjakan ulang, dan beberapa objektif dibuat tidak terlalu merepotkan.",
+     "en": "A new ending has been added in the New Chapter. Upin/Ipin's behavior has been reworked, and some objectives were reworked to be less tedious."
     }
    }
   ],
@@ -4166,6 +4214,12 @@
   "1584215207050223818": "20551cae138c",
   "1584223852954329752": "29fc5d5152df",
   "1583774787213018759": "b16a3e92e21d",
-  "1584228754648203367": "7401cb730aad"
+  "1584228754648203367": "7401cb730aad",
+  "1583820097674894391": "c4b70871b863",
+  "1584238956760214485": "5bb86a721438",
+  "1583982318040634059": "b620a7cef85d",
+  "1584239060636789089": "a19d09985034",
+  "1584193789336161006": "4b6f9ea3e45c",
+  "1584239037014291498": "4ed5e665ab22"
  }
 }

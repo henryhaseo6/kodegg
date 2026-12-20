@@ -2771,3 +2771,46 @@ Versi 2026-12-20 15:01 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang ditulis di deskripsi, hanya diarahkan ke Social Links.
 
+## 2026-12-20 16:05 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 6 kode · 5 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE4** · +1 Huss Training — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1MVISITS** · +1 Huss Training — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CUTSCENES** · +1 Huss Training — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WORLD3** · +1 Huss Training — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WORLD16** · Throw a Coin — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Huss Training · 3036 pemain · [deskripsi](https://www.roblox.com/games/140112576570538/)
+Versi 2026-12-20 16:01 UTC · berubah +6/−5 baris
+  + `⭐ UPDATE4`
+  + `⭐ 1MVISITS`
+  + `⭐ CUTSCENES`
+  + `⭐ WORLD3`
+  + `🌍 Reach Rank 20 to unlock World 2!`
+  + `🪐 Reach Rank 35 to unlock World 3!`
+  − `⭐ UPDATE3`
+  − `⭐ 100KVISITS`
+  − `⭐ REWORK`
+  − `⭐ HUSSSSSSSSS`
+  − `🌍 Reach Rank 20 to unlock World 2: Beach Party!`
+Kode:
+- BARU · **UPDATE4** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **1MVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **CUTSCENES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **WORLD3** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **GETHUSSING** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Lima kode tercantum di bawah judul CODES, tetapi tidak ada hadiah yang disebutkan untuk kode-kode tersebut.
+
+### Throw a Coin · 2971 pemain · [deskripsi](https://www.roblox.com/games/115681808123944/)
+Versi 2026-12-20 16:01 UTC · berubah +2/−2 baris
+  + `NEW: World 16 (Christmas World), Santa and two new codes!`
+  + `USE CODE: WORLD16`
+  − `NEW: World 14!`
+  − `USE CODE: WORLD14`
+Kode:
+- BARU · **WORLD16** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Teks menyebut 'two new codes', tetapi hanya WORLD16 yang tertulis, sehingga hanya itu yang dicatat.
+
+**Tanpa kode & tanpa catatan (1):** Restaurant Tycoon 3 (berubah +1/−1 baris)
+

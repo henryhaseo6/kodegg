@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:01:13.141Z",
+ "updatedAt": "2026-12-20T16:01:26.422Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,7 +25,7 @@
   "1583710403215630387": "1584176097312907336",
   "1583839939781599292": "1584146693778051112",
   "1584088213268594859": "1584088425961754699",
-  "1584114733475438642": "1584215207050223818"
+  "1584114733475438642": "1584238416269148277"
  },
  "pesan": [
   {
@@ -4751,6 +4751,66 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "- Fixed the lag spikes and error spam in matches, and the crash from opening the inventory many times.",
+   "ai": true
+  },
+  {
+   "id": "1584228717188874422",
+   "waktu": "2026-12-20T15:05:35.124Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584225258565795922",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "exams are done",
+   "ai": true
+  },
+  {
+   "id": "1584228754648203367",
+   "waktu": "2026-12-20T15:05:52.469Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584225331315736688",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://klipy.com/gifs/sunrise-sun Stunning Sunrise Over City & Mountains",
+   "ai": true
+  },
+  {
+   "id": "1584238385550327912",
+   "waktu": "2026-12-20T15:56:51.658Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1584238162484396165",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Members 14000",
+   "ai": true
+  },
+  {
+   "id": "1584238416269148277",
+   "waktu": "2026-12-20T15:57:07.138Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1584238227412221953",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "YO 6K until 20K❤️🫡",
    "ai": true
   }
  ]

@@ -28134,6 +28134,11 @@
    "tulis": "WORLD14",
    "pertama": 1796573167425,
    "terakhir": "2026-12-20"
+  },
+  "world16": {
+   "tulis": "WORLD16",
+   "pertama": 1797782723862,
+   "terakhir": "2026-12-20"
   }
  },
  "one-fruit-simulator": {
@@ -81757,7 +81762,7 @@
   "update3": {
    "tulis": "UPDATE3",
    "pertama": 1790521550416,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-20"
   }
  },
  "uma-racing": {
@@ -98001,7 +98006,7 @@
   "update3": {
    "tulis": "UPDATE3",
    "pertama": 1794661507881,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-20",
    "sudahPunya": true
   },
   "update4": {
@@ -106152,7 +106157,7 @@
   "update3": {
    "tulis": "UPDATE3",
    "pertama": 1797005214217,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-20",
    "sudahPunya": true
   }
  },
@@ -111117,6 +111122,18 @@
    "tulis": "experiences",
    "pertama": 1797685770773,
    "terakhir": "2026-12-20"
+  },
+  "update4": {
+   "tulis": "UPDATE4",
+   "pertama": 1797782723862,
+   "terakhir": "2026-12-20",
+   "sudahPunya": true
+  },
+  "world3": {
+   "tulis": "WORLD3",
+   "pertama": 1797782723862,
+   "terakhir": "2026-12-20",
+   "sudahPunya": true
   }
  },
  "motorcycle-mayhem": {
