@@ -590,11 +590,12 @@ export const PENGUMUMAN_MANUAL = [
   // di browser; Subaru: di daftar "Active Codes" developer 17 Des. KELIKRBX (3 hari), SORRYFORRESTART &
   // FINALRESTART (1 hari) sudah lewat batasnya. Floor3Soon langsung diganti FLOOR3HYPE.
   // Daftar #codes 20 Des 03.33 UTC: kesepuluh kode lama masih di "Active Codes", MOVIENIGHT pindah ke "Expired".
-  // ANUBIS tercantum di "Expired" DAN di "NEW CODE" → tampil dengan CEK DULU.
-  // 03.35 UTC developer menulis "Code is not in game yet, just wait", jadi keempatnya baru boleh tayang sesudah bisa dipakai.
+  // ANUBIS tercantum di "Expired" DAN di "NEW CODE", tapi 03.37 UTC developer mengumumkannya lagi ke semua orang.
+  // 03.35 UTC "Code is not in game yet, just wait"; dua menit kemudian kelima kodenya diumumkan dengan @everyone.
+  // Hadiah AURAFIXMONDAY: 3x di dua pengumuman developer, 2x di daftar #codes → yang dipakai pengumumannya.
   ...[
-    { waktu: "2026-12-20T03:33:00Z", kanal: "announcements", berlaku: "2026-12-23T03:33:00Z", teks: "AURAFIXMONDAY 3x drops 25 mins 3 days no limit new code", kode: [{ code: "AURAFIXMONDAY", reward: "3x drops 25 mins", batas: null }] },
-    { waktu: "2026-12-20T03:33:00Z", kanal: "codes", teks: "NEW CODE\nFLOOR3NEW - 3x Drop Rate (20 Minutes)\nANUBIS - 3 Blessing Spins\nTUSKDUNGEON - 10 Race and 10 Lineage Spins", kode: [{ code: "FLOOR3NEW", reward: "3x Drop Rate (20 Minutes)" }, { code: "TUSKDUNGEON", reward: "10 Race and 10 Lineage Spins" }, { code: "ANUBIS", reward: "3 Blessing Spins", cek: true }] },
+    { waktu: "2026-12-20T03:37:00Z", kanal: "announcements", berlaku: "2026-12-23T03:37:00Z", teks: "LOVEYAGUYS 15 RACE SPINS 15 LINEAGE SPINS NO LIMIT 3 DAYS\nAURAFIXMONDAY 3x drops 25 mins 3 days no limit new code", kode: [{ code: "LOVEYAGUYS", reward: "15 Race Spins 15 Lineage Spins", batas: null }, { code: "AURAFIXMONDAY", reward: "3x drops 25 mins", batas: null }] },
+    { waktu: "2026-12-20T03:33:00Z", kanal: "codes", teks: "NEW CODE\nFLOOR3NEW - 3x Drop Rate (20 Minutes)\nANUBIS - 3 Blessing Spins\nTUSKDUNGEON - 10 Race and 10 Lineage Spins", kode: [{ code: "FLOOR3NEW", reward: "3x Drop Rate (20 Minutes)" }, { code: "TUSKDUNGEON", reward: "10 Race and 10 Lineage Spins" }, { code: "ANUBIS", reward: "3 Blessing Spins" }] },
     { waktu: "2026-12-20T03:33:00Z", kanal: "codes", mati: true, teks: "Expired Codes\nPLAT\nMEGABOOST", kode: [{ code: "PLAT" }, { code: "MEGABOOST" }] },
     { waktu: "2026-12-17T13:27:00Z", kanal: "announcements", berlaku: "2026-12-20T13:27:00Z", masihAktif: "2026-12-20T03:33:00Z", teks: "1 New Code: GoatedCommunity (25 Lineage Spins)\nCode Limit: 3 Days", kode: [{ code: "GoatedCommunity", reward: "25 Lineage Spins" }] },
     { waktu: "2026-12-17T03:20:00Z", kanal: "updates", masihAktif: "2026-12-20T03:33:00Z", teks: "replaced the code with 'FLOOR3HYPE'\n10 race spins 10 lineage spins", kode: [{ code: "FLOOR3HYPE", reward: "10 Race and Lineage Spins" }] },

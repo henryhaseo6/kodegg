@@ -18,7 +18,7 @@ export default {
       en: "The best races, lineages and blessings according to players, Floor 3 monster levels, and where both secret bosses are.",
     },
   },
-  diperbarui: "2026-12-20T03:36:00Z",
+  diperbarui: "2026-12-20T03:40:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
@@ -30,9 +30,9 @@ export default {
       en: ["GoatedCommunity ends on 20 December, 13:27 UTC", "The code gives 25 Lineage Spins and only lasts 3 days."],
     },
     {
-      sampai: "2026-12-23T03:33:00Z",
-      id: ["AURAFIXMONDAY berakhir 23 Desember, 10.33 WIB", "Kode ini memberi 3x drops selama 25 menit, dan jumlah pemakainya tidak dibatasi."],
-      en: ["AURAFIXMONDAY ends on 23 December, 03:33 UTC", "The code gives 3x drops for 25 minutes, with no limit on how many players can use it."],
+      sampai: "2026-12-23T03:37:00Z",
+      id: ["LOVEYAGUYS dan AURAFIXMONDAY berakhir 23 Desember, 10.37 WIB", "LOVEYAGUYS memberi 15 Race Spins dan 15 Lineage Spins, AURAFIXMONDAY memberi 3x drops selama 25 menit. Jumlah pemakainya tidak dibatasi."],
+      en: ["LOVEYAGUYS and AURAFIXMONDAY end on 23 December, 03:37 UTC", "LOVEYAGUYS gives 15 Race Spins and 15 Lineage Spins, and AURAFIXMONDAY gives 3x drops for 25 minutes. Neither has a limit on how many players can use it."],
     },
     {
       sampai: "2026-12-22T08:00:00Z",
@@ -46,6 +46,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "LOVEYAGUYS", id: "LOVE, YA, dan GUYS disambung, huruf besar semua", en: "LOVE, YA and GUYS joined together, all capitals" },
     { kode: "AURAFIXMONDAY", id: "AURA, FIX, dan MONDAY disambung, huruf besar semua", en: "AURA, FIX and MONDAY joined together, all capitals" },
     { kode: "FLOOR3NEW", id: "FLOOR, angka 3, lalu NEW, tanpa spasi", en: "FLOOR, the number 3, then NEW, no spaces" },
     { kode: "WhoDecidedThat", id: "tiga kata disambung, tiap kata diawali huruf besar", en: "three words joined together, each with a capital letter" },
@@ -214,7 +215,7 @@ export default {
     en: ["Summarised from the developer's announcements on the official Discord. The game is on", "Roblox"],
   },
   update: [
-    { waktu: "2026-12-20T02:07:00Z", kode: ["AURAFIXMONDAY", "FLOOR3NEW", "TUSKDUNGEON", "ANUBIS"], besar: true,
+    { waktu: "2026-12-20T02:07:00Z", kode: ["LOVEYAGUYS", "AURAFIXMONDAY", "FLOOR3NEW", "TUSKDUNGEON", "ANUBIS"], besar: true,
       rincian: {
         id: ["Cara masuk: kalahkan Vaelrime, lalu attune World Gate di Floor 2", "Batas level: naik dari 135 ke 175", "The Last Sun Dungeon: labirin dengan Minotaur Warlord dan Anubis, boss terakhir floor ini", "Dune Worm: world boss level 150 yang bisa muncul tiap 30 menit", "Tusk: dungeon baru dengan drop rate 2 kali lipat dari Floor 2", "Divine baru: Staff of Anubis, Ra's Judgement, dan Riddle of the Sun", "Perlengkapan: 30 senjata, 20 armor, 33 resep Forge, dan 13 material", "Quest: lebih dari 50, termasuk buruan miniboss dan quest board dungeon"],
         en: ["How to get in: beat Vaelrime, then attune Floor 2's World Gate", "Level cap: raised from 135 to 175", "The Last Sun Dungeon: a maze with the Minotaur Warlord and Anubis, the floor's final boss", "Dune Worm: a level 150 world boss that can rise every 30 minutes", "Tusk: a new dungeon with double his Floor 2 drop rates", "New Divines: Staff of Anubis, Ra's Judgement and Riddle of the Sun", "Gear: 30 weapons, 20 armors, 33 Forge recipes and 13 materials", "Quests: 50+, including miniboss hunts and a dungeon quest board"],
