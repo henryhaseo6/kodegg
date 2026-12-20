@@ -50,6 +50,14 @@ import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
 
 export const PENGUMUMAN_MANUAL = [
+  // Adopt Me! — #announcements, semua kode yang pernah diumumkan di sana (ekspor pemilik situs 20 Des 2026).
+  // Batas waktunya ditulis "8PDT/11EDT/16BST" = 15:00 UTC. PROUDFROG: "until the Summer Event starts".
+  { game: "adoptme", platform: "roblox", waktu: "2024-05-24T15:00:42Z", server: "Adopt Me! #announcements", url: "https://discord.com/channels/602275027802652673/602277125105385475/1243579437539393636", dariTeks: true,
+    teks: "GARDEN EGG UPDATE! Use code: 2xGARDEN for 4hrs of 2x Bucks & Aging in Adopt Me! Until 8PDT/11EDT/16BST Mon 27th May", kode: [{ code: "2xGARDEN", reward: "4hrs of 2x Bucks & Aging", endsAt: "2024-05-27T15:00:00Z" }] },
+  { game: "adoptme", platform: "roblox", waktu: "2024-05-31T15:19:38Z", server: "Adopt Me! #announcements", url: "https://discord.com/channels/602275027802652673/602277125105385475/1246120915826380830", dariTeks: true,
+    teks: "Use code: 2xROSS for 4hrs of 2x Bucks & Aging in Adopt Me! until 8PDT/11EDT/16BST Mon 3rd June", kode: [{ code: "2xROSS", reward: "4hrs of 2x Bucks & Aging", endsAt: "2024-06-03T15:00:00Z" }] },
+  { game: "adoptme", platform: "roblox", waktu: "2026-06-06T16:22:39Z", server: "Adopt Me! #announcements", url: "https://discord.com/channels/602275027802652673/602277125105385475/1512854245018435724", mati: true, dariTeks: true,
+    teks: "Use code \"PROUDFROG\" at the Code Redemption Kiosk to receive an exclusive sticker! Code redemption remains open until the Summer Event starts!", kode: [{ code: "PROUDFROG", reward: "Pride Frog Sticker" }] },
   // Anime Pixel Legends — #codes (channel biasa, tak bisa di-Follow).
   // Screenshot pemilik situs 17 Des 2026 (waktu lokal GMT+4).
   // Screenshot panjang #announcements & #update-log dari pemilik situs 18 Des 2026: kode lama yang

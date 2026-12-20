@@ -1,6 +1,7 @@
 // CATATAN GAME: isi yang ditulis sendiri untuk halaman game tertentu (18 Des 2026), di luar
 // daftar kode yang dikumpulkan bot. Satu berkas per game di src/catatan/, kunci = ID game.
 import seratusHari from "../catatan/100-days-at-sea.mjs";
+import adoptMe from "../catatan/adopt-me.mjs";
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
 import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
 import ascendia from "../catatan/ascendia-online.mjs";
@@ -23,7 +24,7 @@ import volleyballLegends from "../catatan/volleyball-legends.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
 import { semuaUbah, terapkanUbah } from "./panduan-ubah.mjs";
 
-const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
+const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
 // Tulisan tangan + perubahan dari pengumuman developer yang ditempelkan bot (lib/panduan-ubah.mjs).
 const jadi = new Map();
 export const catatanGame = (id) => {
