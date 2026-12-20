@@ -40,6 +40,16 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
   }
 });
 
+test("Adopt Me!: jumlah Needs per umur cocok dengan totalnya, dan angkanya sama di dua bahasa", () => {
+  const c = Object.fromEntries(semuaCatatan()).adoptme, needs = c.angka[0].baris;
+  assert.deepEqual(needs.map((b) => [b.nama, Number(/^\d+/.exec(b.en)[0])]), [["Common", 25], ["Uncommon", 36], ["Rare", 54], ["Ultra-Rare", 107], ["Legendary", 183]]);
+  for (const b of needs) for (const l of ["id", "en"]) assert.equal([...b[l].matchAll(/(?:born|Junior|Teen) (\d+)/g)].reduce((a, m) => a + Number(m[1]), 0), Number(/^\d+/.exec(b[l])[0]), `${b.nama} ${l}`);
+  // Angka di tiap baris tabel sama di dua bahasa (pemisah ribuan & desimalnya saja yang beda).
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka.filter((t) => t.judul.en !== "The weekly schedule")) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
+
 test("Anime Crusaders X: semua kode di riwayat pengumuman resmi ikut tertulis di riwayat update", async () => {
   const { RIWAYAT_ACX } = await import("../../worker/src/riwayat-acx.mjs");
   const c = Object.fromEntries(semuaCatatan())["anime-crusaders"];

@@ -20,8 +20,25 @@ const KUNCI = new Set(Object.entries(SALAH_CATAT).flatMap(([g, d]) => d.map((k) 
 // Potongan kalimat yang terbaca sebagai hadiah: "Use code SUNNCARN to celebrate with us".
 const BUKAN_HADIAH = /^celebrate\b/i;
 
-/** Murni: daftar tanpa entri salah catat; hadiah yang bukan hadiah dikosongkan. */
-export const buangSalahCatat = (daftar) =>
-  (daftar ?? [])
+// Pengunjung Roblox Den mengirim kode hasil salin-tempel bersama tulisan tombolnya: "PROUDFROG" + "Copy"
+// (20 Des 2026: 60 dari 49.709 entri, semuanya salah). Yang aslinya sudah dikenal dibuang, sisanya dirapikan.
+const TOMBOL = /^(.*[^\s])Copy$/;
+const kunci = (c) => `${c.game}:${String(c.code).toLowerCase()}`;
+function tanpaTombol(daftar, dikenal) {
+  if (!daftar.some((c) => TOMBOL.test(c.code))) return daftar;
+  const ada = new Set([...daftar, ...dikenal].map(kunci));
+  return daftar.flatMap((c) => {
+    const code = TOMBOL.exec(c.code)?.[1];
+    if (!code) return [c];
+    const k = kunci({ game: c.game, code });
+    if (ada.has(k)) return [];
+    ada.add(k);
+    return [{ ...c, code }];
+  });
+}
+
+/** Murni: daftar tanpa entri salah catat; hadiah yang bukan hadiah dikosongkan. `dikenal` = entri lain (mis. arsip) pembanding "…Copy". */
+export const buangSalahCatat = (daftar, dikenal = []) =>
+  tanpaTombol(daftar ?? [], dikenal ?? [])
     .filter((c) => !KUNCI.has(`${c.game}:${c.code}`) && !KUNCI_LAIN.has(`${c.game}:${String(c.code).toLowerCase()}`))
     .map((c) => (BUKAN_HADIAH.test(c.reward ?? "") ? { ...c, reward: null } : c));
