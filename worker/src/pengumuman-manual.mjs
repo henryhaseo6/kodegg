@@ -161,6 +161,16 @@ export const PENGUMUMAN_MANUAL = [
     teks: "โค้ด: SORRY แทนคำขอโทษ\nได้รับ\nตั๋วกระสุนฟรี 3 ใบ\nบัตรประกันตัว 10 ใบ\nมี 10,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. ตี 5",
     kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
   ...[
+    // Ekspor channel pemilik situs 20 Des 2026; bot sudah menangkap kodenya, hadiahnya dari bagian EN.
+    { waktu: "2026-12-20T16:02:36Z", id: "1584239610941153432", dariTeks: true,
+      teks: "EN Happy Birthday, FishDude! Redeem HBDFISH in-game for a 3h auto-fishing ticket, 2-day Angkot rental, 1-day Family Trike rental and 10 bail cards. First 100,000 players, once each. Ends 3 Jan 2027 at 22:48 ICT. Auto-fishing time continues offline.",
+      kode: [{ code: "HBDFISH", reward: "3h auto-fishing ticket, 2-day Angkot rental, 1-day Family Trike rental and 10 bail cards", endsAt: "2027-01-03T15:48:00Z" }] },
+    { waktu: "2026-12-20T14:04:00Z", id: "1584210004758499462", dariTeks: true,
+      teks: "EN Celebrating 80K & 40M! THX80K: 8 auto-fishing tickets (2h each), 1-day party speaker rental, 10 bail cards. THX40M: 6 auto-fishing tickets (1h each), 1-day Lv.2 boat rental, 5 Golden Sator packs, 5 bail cards. Both codes also give 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each). 100,000 uses per code, once per player. Expires 3 Jan 2027 (Thai time).",
+      kode: [
+        { code: "THX80K", reward: "8 auto-fishing tickets (2h each), 1-day party speaker rental, 10 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)", endsAt: "2027-01-03T16:59:59Z" },
+        { code: "THX40M", reward: "6 auto-fishing tickets (1h each), 1-day Lv.2 boat rental, 5 Golden Sator packs, 5 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)", endsAt: "2027-01-03T16:59:59Z" },
+      ] },
     // Screenshot & tautan pemilik situs 18 Des 2026.
     { waktu: "2026-12-18T09:20:02Z", id: "1583413525252939827", dariTeks: true,
       teks: "EN Hungry for codes? Here you go! Code HIWCODE, first 50,000 players only, one use per player, until 25 Dec 16:15 (Thai time): 4 auto-fishing tickets (2 h each), Land ×2 card 1 h, Sea ×2 card 1 h, 10 bail cards. The auto tickets and ×2 cards keep counting after you leave the game.",

@@ -33,6 +33,11 @@ export default {
       en: ["TikTok contest until 24 December, 18:00 Thai time", "Post two image slides with the hashtag #คนใต้เนทีฟ and your Roblox username. From 50 likes you get pickup truck boxes, sent by in-game mail on 25 December."],
     },
     {
+      sampai: "2026-12-26T13:00:00Z",
+      id: ["Buka Kotak Santa sebelum 26 Desember, 20:00 WIB", "Kotak Santa sudah tidak dibagikan lagi. Kalau masih punya, buka di area pohon Natal sebelum waktunya habis."],
+      en: ["Open your Santa Boxes before 26 December, 20:00 Thai time", "Santa Boxes are no longer being given out. Open any you still have at the Christmas tree plaza before the time runs out."],
+    },
+    {
       sampai: "2026-12-31T13:00:00Z",
       id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Sejak 19 Desember, tiap misi Natal memberi 35 kepingan salju, bukan kotak lagi. Tukar 100 kepingan dengan satu kotak di tab Tukar sebelum event-nya berakhir."],
       en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Since 19 December each Christmas quest gives 35 snowflakes instead of boxes. Trade 100 snowflakes for one box in the Exchange tab before the event ends."],
@@ -67,6 +72,20 @@ export default {
         { nama: "Lv3", id: "฿80,000. 3 keramba dan 6 petak kebun.", en: "฿80,000. 3 cages and 6 garden plots." },
         { nama: "Lv4", id: "฿500,000. 4 keramba dan 8 petak kebun.", en: "฿500,000. 4 cages and 8 garden plots." },
         { nama: "Lv5", id: "฿2,000,000. 6 keramba dan 10 petak kebun.", en: "฿2,000,000. 6 cages and 10 garden plots." },
+      ],
+    },
+    {
+      judul: { id: "Harga jual hasil kebun dan perangkap", en: "What orchard goods and traps sell for" },
+      ket: { id: "Hasil kebun dijual ke Pengepul di pulau kecil sebelah barat, lewat jembatan. Ini harga normalnya per 20 Desember 2026, dan harga aslinya naik turun di tiap server. Warna emas dibayar 2 kali lipat, pelangi 4 kali lipat. Dari", en: "Orchard goods go to the buyer on the small island to the west, across the bridge. These are the normal prices as of 20 December 2026, and the real ones move with each server's market. Gold pays double and rainbow pays four times as much. From the" },
+      tautan: { url: { id: "https://ns.hagame.gg/id/wiki/shops/", en: "https://ns.hagame.gg/en/wiki/shops/" }, id: "halaman toko di wiki resminya", en: "shop page on the official wiki" },
+      baris: [
+        { nama: "Durian", id: "฿85 per kg. Satu buah beratnya 1,48 sampai 7,69 kg.", en: "฿85 per kg. One fruit weighs 1.48 to 7.69 kg." },
+        { nama: { id: "Getah beku", en: "Cup lump" }, id: "฿104 per gumpal, atau ฿80 per kg.", en: "฿104 per lump, or ฿80 per kg." },
+        { nama: "Stink beans", id: "฿70 per kg. Satu buah beratnya 1,04 sampai 1,98 kg.", en: "฿70 per kg. One weighs 1.04 to 1.98 kg." },
+        { nama: "Coconut", id: "฿25 per kg. Satu buah beratnya 1,14 sampai 1,85 kg.", en: "฿25 per kg. One weighs 1.14 to 1.85 kg." },
+        { nama: "Oil palm bunch", id: "฿9 per kg. Satu tandan beratnya 11,98 sampai 27,44 kg.", en: "฿9 per kg. One bunch weighs 11.98 to 27.44 kg." },
+        { nama: { id: "Isi perangkap", en: "Trap catches" }, id: "Mantis shrimp ฿360, Mud crab ฿144, dan Blue swimming crab ฿60 per ekor. Dijual di pasar ikan.", en: "Mantis shrimp ฿360, Mud crab ฿144 and Blue swimming crab ฿60 each. Sold at the fish market." },
+        { nama: { id: "Kebunnya dijaga", en: "The orchards are guarded" }, id: "Penjaga mengejar pencuri, lalu polisi ikut. Untuk karet ada cara yang aman: ambil pekerjaan menyadap di papan dekat rumah pemiliknya.", en: "The owners chase thieves, and the police follow. Rubber has a safe way: take the tapping job from the board near the owner's house." },
       ],
     },
     {
@@ -105,6 +124,9 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-20T16:02:00Z", kode: ["HBDFISH"], url: "https://discord.com/channels/1570993525959565333/1576843229330935899/1584239610941153432",
+      id: ["Kode HBDFISH dan Angkot", "Memberi sewa Angkot 2 hari, untuk 100.000 pemain pertama. Kalau Angkotmu tidak ada sesudah server restart, panggil lagi dari tempat parkir motor di rakitmu."],
+      en: ["The HBDFISH code and the Angkot", "It gives a 2-day Angkot rental to the first 100,000 players. If your Angkot was missing after the server restart, call it again from the motorbike parking spot on your raft."] },
     { waktu: "2026-12-20T14:04:00Z", kode: ["THX80K", "THX40M"],
       id: ["Dua kode perayaan 80K dan 40M", "Keduanya bisa dipakai, masing-masing untuk 100.000 pemain pertama, sampai 3 Januari 2027 waktu Thailand. Tiket mancing otomatis dan kartu ×2 tetap berjalan saat kamu offline."],
       en: ["Two codes for 80K and 40M", "You can redeem both, each limited to the first 100,000 players, until 3 January 2027 Thai time. Auto-fishing tickets and ×2 cards keep counting while you're offline."] },
@@ -114,8 +136,8 @@ export default {
       id: ["Update 20 Desember: Golden Durian dan perahu cumi", "Event durian kembali sampai 26 Desember, bersama perahu Lv4 dan satu pulau baru."],
       en: ["20 December update: Golden Durian and squid boat", "The durian event is back until 26 December, along with a Lv4 boat and a new islet."] },
     { waktu: "2026-12-19T15:18:00Z", kode: [],
-      id: ["Misi Natal memberi kepingan salju", "Mulai 19 Desember 20:00 WIB, tiap misi memberi 35 kepingan salju sebagai pengganti kotak, dan 100 kepingan bisa ditukar dengan satu kotak. Hadiah yang sudah diterima tetap milikmu."],
-      en: ["Christmas quests give snowflakes", "From 19 December, 20:00 Thai time, each quest gives 35 snowflakes instead of boxes, and 100 snowflakes trade for one box. Rewards you already received stay yours."] },
+      id: ["Misi Natal memberi kepingan salju", "Mulai 19 Desember 20:00 WIB, tiap misi memberi 35 kepingan salju sebagai pengganti kotak, dan 100 kepingan bisa ditukar dengan satu kotak. Kotak Santa berhenti dibagikan, dan sisanya harus dibuka sebelum 26 Desember 20:00 WIB."],
+      en: ["Christmas quests give snowflakes", "From 19 December, 20:00 Thai time, each quest gives 35 snowflakes instead of boxes, and 100 snowflakes trade for one box. Santa Boxes stopped dropping, and any left must be opened before 26 December, 20:00 Thai time."] },
     { waktu: "2026-12-18T09:20:02Z", kode: ["HIWCODE"],
       id: ["Kode untuk yang lapar kode", "HIWCODE khusus 50.000 pemain pertama, dan hari itu juga hilang dari daftar kode aktif wiki resminya."],
       en: ["A code for the code-hungry", "HIWCODE was for the first 50,000 players only, and left the official wiki's list of active codes the same day."] },
