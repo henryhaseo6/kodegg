@@ -55,7 +55,7 @@ test("Anime Crusaders X: semua kode di riwayat pengumuman resmi ikut tertulis di
   const c = Object.fromEntries(semuaCatatan())["anime-crusaders"];
   const ditulis = new Set(c.update.flatMap((u) => u.kode));
   const kode = RIWAYAT_ACX.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(kode.length, 100);
+  assert.equal(kode.length, 139); // 100 + 39 dari #update-logs
   assert.deepEqual(kode.filter((k) => !ditulis.has(k)), []);
 });
 
