@@ -432,7 +432,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         }
         if (n) { i = j - 1; continue; }
       }
-      if (/^[^\p{L}\p{N}]*(?:new|active|current|working|latest|all|exclusive|special|bonus|secret|free)?\s*(?:redeem\s+|redemption\s+|promo\s+)?codes?\s*[^\p{L}\p{N}]*$/iu.test(bersih) && !butirSejajar(baris, i)) {
+      if (/^[^\p{L}\p{N}]*(?:new|active|current|working|latest|all|exclusive|special|bonus|secret|free)?\s*(?:redeem\s+|redemption\s+|promo\s+)?codes?\s*[^\p{L}\p{N}]*$/iu.test(bersih.replace(/\s*[(（][^()（）]{1,30}[)）]\s*[:：]?\s*$/, "")) && !butirSejajar(baris, i)) { // "Active Codes (level 10+)"
         daftar = true;
         dapatDaftar = 0;
         pengantar = 0;
@@ -444,7 +444,11 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
         const d = bersih.match(new RegExp(`^[•\\-*·▸►➤▹\\s]*(${KODE})\\s*(?:\\s[=:–—-]+>?|[→➜➡⇒»:])\\s+(.+)$`, "u"));
         // Berpanah atau bergaris bawah/berangka boleh huruf kecil ("titan_xmas → Santa Titan Skin").
         const tegasD = d && (HADIAH.test(d[2]) || (/[→➜➡⇒»]/.test(bersih) && (/[\d_]/.test(d[1]) || /^[A-Z0-9_!]{5,}$/.test(d[1]))));
-        if (d && tegasD && (/^[A-Z0-9][A-Z0-9_!.\-]*$/.test(d[1]) || /[\d_]/.test(d[1])) && !/^\d+(?:[.,]\d+)?[a-z]{0,3}$/i.test(d[1]) && !MENU.has(d[1].toLowerCase()) && !(KAPITAL_UMUM.has(d[1].toLowerCase()) && !HADIAH.test(d[2]))) {
+        // Huruf campur ("NewAura: 10 trait rerolls", Case Simulator RNG 19 Des 2026) juga jelas kode di
+        // dalam daftar. Kata biasa ("Thanksgiving: 5 Spins") hanya bila daftarnya sudah memuat kode yang
+        // jelas dan hadiahnya diawali jumlah.
+        const kataD = d && dapatDaftar > 0 && /^[A-Z][a-z]{4,}$/.test(d[1]) && /^\d/.test(d[2]) && !KATA_BIASA.has(d[1].toLowerCase());
+        if (d && tegasD && (/^[A-Z0-9][A-Z0-9_!.\-]*$/.test(d[1]) || /[\d_]/.test(d[1]) || /[a-z][A-Z]/.test(d[1]) || kataD) && !/^\d+(?:[.,]\d+)?[a-z]{0,3}$/i.test(d[1]) && !MENU.has(d[1].toLowerCase()) && !(KAPITAL_UMUM.has(d[1].toLowerCase()) && !HADIAH.test(d[2]))) {
           tambah(d[1], d[2], { pendek: true });
           dapatDaftar++;
           continue;

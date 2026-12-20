@@ -224,9 +224,15 @@ export function kodeNyasar(catatan, kita, { feed = [], now = Date.now() } = {}) 
     // kode-resmi dibaca beberapa menit lebih awal di run yang sama; salinannya mungkin belum masuk.
     // Artikel situs resmi hanya dibuka sekali, jadi tak bisa menunggu.
     if (!p.situs && now - (Date.parse(p.waktu ?? "") || 0) < TUNGGU_NYASAR_MS) return [];
-    const baru = (p.kode ?? []).filter((k) => !dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase()));
+    // Event yang mencantumkan kode yang SUDAH kita arsipkan sebelum event itu mulai: developernya menyatakan
+    // kode itu masih aktif (Case Simulator RNG 130kLikes: hilang dari Den 16 Des, ditulis aktif 19 Des 2026).
+    const hidupLagi = (k) => {
+      const g = k.game ?? p.game, c = String(k.code).toLowerCase(), pada = kita?.arsipPada?.get(`${g}:${c}`);
+      return !!p.event && kita?.get(g)?.get?.(c) === "arsip" && pada > 0 && pada < Date.parse(p.waktu ?? "");
+    };
+    const baru = (p.kode ?? []).filter((k) => !dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && (hidupLagi(k) || !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase())));
     if (!baru.length) return [];
     return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, ...(p.situs ? { situs: true } : {}), ...(p.event ? { event: true } : {}), cuplikan: p.cuplikan, kode: [], kandidat: [],
-      ragu: baru.map((k) => ({ code: k.code, alasan: p.event ? "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita" : p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
+      ragu: baru.map((k) => ({ code: k.code, alasan: hidupLagi(k) ? "tercatat MATI di arsip kita, tapi developernya menulisnya lagi di event resmi yang lebih baru" : p.event ? "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita" : p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
   });
 }

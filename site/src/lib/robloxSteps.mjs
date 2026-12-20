@@ -17,15 +17,21 @@
 // kehilangan panduan.
 
 /** Nama tombol/menu yang disebut sumber, urut kemunculan, tanpa duplikat. */
-export function sasaranUI(howTo = []) {
+export function sasaranUI(howTo = [], nama = "") {
   const out = [];
   for (const langkah of howTo) {
-    const s = String(langkah ?? "");
+    // "Tap the Settings button (gear icon) on the left" — keterangan dalam kurung memutus nama tombolnya.
+    const s = String(langkah ?? "").replace(/\s*\([^()]*\)/g, "");
+    // "Open A Dusty Trip on Roblox." = menjalankan gamenya, bukan menu. Langkah itu sudah kita tulis sendiri.
+    if (/^\s*(?:first,?\s+)?(?:open|launch|start|join|run|load|boot up|play)\b[^"“]*\b(?:on|in|through|via)\s+(?:the\s+)?roblox\b/i.test(s)) continue;
     // Teks dalam kutip hampir selalu label tombol persis ("Enter Code...").
     const kutip = [...s.matchAll(/["“']([^"”']{2,28})["”']/g)].map((m) => m[1].trim());
     if (kutip.length) { out.push(...kutip); continue; }
+    // Tombol keyboard: "Press M to open the in-game Menu."
+    const tuts = s.match(/\b(?:press|hit|tap)\s+(?:the\s+)?["“']?([A-Z])["”']?(?:\s+key)?\s+to\s+open\b/i);
+    if (tuts && tuts[1] === tuts[1].toUpperCase()) { out.push(`[${tuts[1]}]`); continue; }
     // Kalau tak ada kutip, ambil frasa setelah verba aksi.
-    const m = s.match(/\b(?:click|press|tap|open|select|hit)\s+(?:on\s+)?(?:the\s+)?([A-Za-z0-9 '/-]{2,34}?)(?:\s+(?:button|icon|tab|menu|box))?(?:\s+(?:at|on|in|located)\b|[,.]|$)/i);
+    const m = s.match(/\b(?:click|press|tap|open|select|hit)\s+(?:on\s+)?(?:the\s+)?([A-Za-z0-9 '/-]{2,34}?)(?:\s+(?:button|icon|tab|menu|box))?(?:\s+(?:at|on|in|inside|within|from|located)\b|[,.]|$)/i);
     if (m) out.push(m[1].trim());
   }
   // Bersihkan sisa kalimat yang ikut terbawa. Ekstraksi mentah menghasilkan
@@ -46,8 +52,26 @@ export function sasaranUI(howTo = []) {
     // Roblox — 161 game menyebutnya. Sebelumnya ikut daftar buangan bersama kata
     // sambung, sehingga langkah terpentingnya hilang tanpa jejak.
     .filter((x) => x.length >= 2 && x.length <= 30 && !/^(it|the|then|and|your|here|this|that)$/i.test(x));
-  return [...new Set(bersih)];
+  // Nama gamenya sendiri bukan menu ("Open Roblox Fisch.").
+  const polos = (x) => x.toLowerCase().replace(/^roblox\s+/, "").trim();
+  return [...new Set(bersih)].filter((x) => !nama || polos(x) !== polos(nama));
 }
+
+// Kode yang ditukar di sebuah TEMPAT di dalam map, bukan lewat menu: ATM (Jailbreak), telepon CODES (The Phone).
+const TEMPAT = /\b(?:head|go|walk)\s+(?:over\s+)?to\s+(?:one\s+of\s+)?the\s+([A-Za-z0-9 '/-]{2,32}?)(?:\s+(?:which|that|in|at|on|near|next|located|found|inside|and|then)\b|[,.]|$)|\bapproach\s+the\s+([A-Za-z0-9 '/-]{2,32}?)(?:\s+(?:in|at|on|near|and)\b|[,.]|$)/gi;
+export function tempatTukar(howTo = []) {
+  for (const l of howTo) {
+    // "main spawn area" & "lobby" terlalu umum: tunggu tempat yang lebih jelas di kalimat berikutnya.
+    for (const m of String(l ?? "").replace(/\s*\([^()]*\)/g, "").matchAll(TEMPAT)) {
+      const x = (m[1] ?? m[2] ?? "").trim();
+      if (/\b(?:atms?|codes?|promocodes?|rewards?|gift|npc|chest|phone|machine|board|shop|stand|computer)\b/i.test(x)) return x.replace(/^ATMs$/, "ATM");
+    }
+  }
+  return null;
+}
+
+// Tombol yang menutup proses penukaran, bukan menu yang dibuka lebih dulu.
+const TOMBOL_AKHIR = /^(?:redeem(?:\s+code)?|submit|ok|confirm|enter|claim(?:\s+rewards?)?|verify)$/i;
 
 /**
  * Susun langkah redeem versi kita sendiri.
@@ -119,18 +143,21 @@ export function langkahRedeem(nama, howTo, standar, gameId = null) {
   // sedangkan sisanya menebak dari kalimat sumber.
   const manual = gameId && LANGKAH_MANUAL[gameId];
   if (manual) return { ...manual, sendiri: true, manual: true };
-  const t = sasaranUI(howTo);
+  const t = sasaranUI(howTo, nama).filter((x, i) => i === 0 || !/^\[[A-Z]\]$/.test(x));
   if (!t.length) return { ...standar, sendiri: false };
 
+  // Sumber cuma menyebut tombol akhirnya ("Press Submit"): cara membuka kolom kodenya memakai langkah baku.
+  const tanpaMenu = t.length === 1 && TOMBOL_AKHIR.test(t[0]);
   const buka = t[0];
-  const akhir = t.length > 1 ? t[t.length - 1] : null;
+  const akhir = tanpaMenu || t.length > 1 ? t[t.length - 1] : null;
   const tengah = t.slice(1, -1);
 
   const id = [`Jalankan ${nama} di Roblox dan tunggu sampai masuk sepenuhnya`];
   const en = [`Launch ${nama} on Roblox and wait until you are fully in-game`];
 
-  id.push(`Buka menu lewat ${buka}`);
-  en.push(`Open the menu via ${buka}`);
+  const tempat = tanpaMenu ? tempatTukar(howTo) : null, tuts = buka.match(/^\[([A-Z])\]$/)?.[1];
+  id.push(tempat ? `Pergi ke ${tempat} di dalam game` : tanpaMenu ? LANGKAH_STANDAR.id[1] : tuts ? `Tekan ${tuts} untuk membuka menu` : `Buka menu lewat ${buka}`);
+  en.push(tempat ? `Go to the ${tempat} in the game` : tanpaMenu ? LANGKAH_STANDAR.en[1] : tuts ? `Press ${tuts} to open the menu` : `Open the menu via ${buka}`);
   for (const m of tengah) {
     id.push(`Pilih ${m}`);
     en.push(`Select ${m}`);
