@@ -111,6 +111,23 @@ export default {
       ],
     },
     {
+      judul: { id: "Lokasi NPC di lobby", en: "Where the NPCs are in the lobby" },
+      ket: { id: "Kiri dan kanan dihitung dari spawn, menghadap jalan utama. Rutenya kami tulis dari video pemain, 19 dan 27 November 2026, dan dicocokkan dengan update log resmi. Sejak 18 Desember lobby memakai tema Natal, jadi tampilannya bisa berbeda. Videonya", en: "Left and right are as seen from spawn, facing the main road. We wrote the routes from player videos, 19 and 27 November 2026, and checked them against the official update log. The lobby has had a Christmas theme since 18 December, so it may look different. The videos are" },
+      tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1572881042115788882", en: "https://discord.com/channels/1216386578856022066/1572881042115788882" }, id: "di forum panduan", en: "in the guide forum" },
+      baris: [
+        { nama: "Zero, Ries", id: "Tepat di depan spawn. Zero untuk Unit Voting di kiri, Ries untuk Level Rewards di kanan.", en: "Right in front of spawn. Zero for Unit Voting on the left, Ries for Level Rewards on the right." },
+        { nama: "Renkuro, Shadow", id: "Turun ke jalan utama, lalu langsung ke kanan. Keduanya berdiri di lantai bergambar bintang emas, di dekat semak ungu dan merah muda.", en: "Go down to the main road, then straight to the right. Both stand by the floor with the gold star, near the purple and pink bushes." },
+        { nama: "Goko, Hesia", id: "Di ujung jalan utama, sebelum panggung bundar. Goko untuk hadiah verifikasi di kiri, Hesia di kanan.", en: "At the end of the main road, before the round platform. Goko for verification rewards on the left, Hesia on the right." },
+        { nama: "Gol D., God Goko", id: "Di panggung bundar di tengah lobby. Gol D. di tengahnya, God Goko di sisi kiri. NPC Thanksgiving Event ada di sebelah Gol D.", en: "On the round platform in the middle of the lobby. Gol D. is in the centre, God Goko on the left side. The Thanksgiving Event NPC is next to Gol D." },
+        { nama: "Eskanoor, Einz, Mely", id: "Dari panggung, ke kiri ke arah tanda Codes sampai plaza berlantai batu. Eskanoor di pintu masuknya, Einz dan Mely di ujung. Flame juga di sini, tapi shop-nya tutup sejak Update 12.0.", en: "From the platform, go left toward the Codes sign until you reach a stone plaza. Eskanoor is at the entrance, Einz and Mely at the far end. Flame is here too, but his shop closed in Update 12.0." },
+        { nama: "Navi", id: "Di dalam gedung Guilds yang hijau, di kiri panggung. Setelah masuk, Navi ada di sebelah kiri, di depan papan bounty.", en: "Inside the green Guilds building, to the left of the platform. Once inside, Navi is on the left, in front of the bounty board." },
+        { nama: "Dragon", id: "Dari panggung ke arah Summon, lalu segera ke kiri ke jalan berlantai batu. Dragon di sisi kanannya, menempel ke tembok.", en: "From the platform head toward Summon, then take the stone path on the left right away. Dragon is on its right side, against the wall." },
+        { nama: "Puci", id: "Tepat di sebelah kiri Gold Shop, yang lurus di belakang panggung.", en: "Just to the left of the Gold Shop, which is straight behind the platform." },
+        { nama: "Limit Break", id: "Tandanya di sebelah kanan Gold Shop. NPC-nya Goko (Instinct).", en: "The sign is to the right of the Gold Shop. The NPC is Goko (Instinct)." },
+        { nama: "Codes", id: "Di kiri belakang panggung, antara Guilds dan AFK Chamber. Penandanya hijau sejak 7 Desember.", en: "Behind the platform on the left, between Guilds and the AFK Chamber. Its marker has been green since 7 December." },
+      ],
+    },
+    {
       judul: { id: "Relic menurut jenis damage", en: "Relics by damage type" },
       ket: { id: "Pilihan umum dari forum panduan, 19 November 2026. Pilih yang pertama untuk serangan lebih cepat (SPA) dan yang kedua untuk damage. Lihat juga", en: "General picks from the guide forum, 19 November 2026. The first option favours attack speed (SPA), the second favours damage. See also" },
       tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1576229390420021361", en: "https://discord.com/channels/1216386578856022066/1576229390420021361" }, id: "build per unit meta", en: "the builds for each meta unit" },
@@ -231,7 +248,7 @@ export default {
       { nama: "Anniversary Units Obtainment and Evolution Guide", oleh: "boolaga", waktu: "2026-12", url: "https://discord.com/channels/1216386578856022066/1577491174128885830", id: "cara mendapat dan mengevolusi unit dari Update 10 dan 10.5", en: "how to get and evolve the units from Updates 10 and 10.5" },
       { nama: "Pucci Evolution", oleh: "skeptic", waktu: "2026-11", url: "https://discord.com/channels/1216386578856022066/1572401700457816186", id: "evolusi Puci sampai Made in Heaven", en: "evolving Puci all the way to Made in Heaven" },
       { nama: "How to choose relics?", oleh: "HashyTheBhThatDontPostBanner & StriiMeax", waktu: "2026-11", url: "https://discord.com/channels/1216386578856022066/1572830336386211851", id: "relic yang cocok untuk tiap jenis damage", en: "which relics fit each damage type" },
-      { nama: "NPC LOCATIONS", oleh: "Jollihosk", waktu: "2026-11", url: "https://discord.com/channels/1216386578856022066/1572881042115788882", id: "video letak semua NPC penting di lobby", en: "a video of where every important NPC stands in the lobby" },
+      { nama: "NPC LOCATIONS", oleh: "Jollihosk", waktu: "2026-11", url: "https://discord.com/channels/1216386578856022066/1572881042115788882", id: "video rute ke tiap NPC penting di lobby", en: "videos of the route to each important NPC in the lobby" },
     ],
   },
   sumberUpdate: {
