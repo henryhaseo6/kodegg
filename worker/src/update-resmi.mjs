@@ -18,7 +18,7 @@ export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
 const TUNGGU_NYASAR_MS = 60 * 60e3; // kode di channel update baru dilaporkan sesudah sejam
 const SIMPAN_HARI = 45; // cukup yang terbaru, kecuali game yang punya halaman Update sendiri
 const MAKS_PER_GAME = 8;
-const TEKS_MAKS = 4000;
+const TEKS_MAKS = 9000; // update log terpanjang yang pernah dipasang: Ascendia Online, 7.067 huruf
 
 export const sidik = (teks) => createHash("sha1").update(String(teks)).digest("hex").slice(0, 12);
 export const waktuId = (id) => Number(BigInt(id) >> 22n) + 1420070400000;

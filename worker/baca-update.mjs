@@ -37,7 +37,9 @@ const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.met
 const OUT = resolve(DATA, "update-resmi.json");
 export const MODEL = "claude-haiku-5-5";
 const HARGA = { masuk: 0.1, keluar: 0.5 }; // USD per 1 juta token (platform.claude.com, 18 Des 2026)
-// Entri halaman Update (src/entri-update.mjs). Harga per 1 juta token ikut modelnya.
+// Entri halaman Update (src/entri-update.mjs). Diadu 20 Des 2026 pada 17 update yang teks resminya
+// publik: Sonnet paling tepat dan lengkap (±$0.026 per game per run), Haiku 11× lebih murah tapi
+// masih salah menerjemahkan istilah ("goal" kosmetik jadi "gol"). Harga per 1 juta token ikut modelnya.
 export const MODEL_ENTRI = "claude-sonnet-5-5";
 const HARGA_ENTRI = { masuk: 2, keluar: 10 };
 const MAKS = 60; // pengumuman per run; sisanya jam berikutnya
