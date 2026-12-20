@@ -38,3 +38,10 @@ Untuk verifikasi awal, cukup `PUBLIC_ADSENSE_CLIENT` dulu. Kedua ID unit bisa di
 Slot tak pernah diletakkan di atas daftar kode atau dempet tombol SALIN, karena klik tak sengaja melanggar kebijakan AdSense.
 
 Cek tata letak tanpa iklan sungguhan: build dengan `PUBLIC_ADS_PREVIEW=1` untuk menampilkan kotak penanda posisi. Jangan pakai variabel ini di produksi.
+
+## Deploy langsung dari GitHub (20 Des 2026)
+
+Saat `DEPLOY_LANGSUNG` = 1 situs dibangun di GitHub, yang tak membaca setelan Cloudflare. Isi juga
+nilai yang sama di GitHub: Settings → Secrets and variables → Actions → tab **Variables**
+(`PUBLIC_ADSENSE_SLOT_INLINE`, `PUBLIC_ADSENSE_SLOT_SIDE`). ID publisher sudah tertulis di
+`.github/workflows/deploy-situs.yml`.
