@@ -153,6 +153,12 @@ export const adaKodeBaru = (kode, game, kita) => (kode ?? []).some((k) => k.dari
 
 async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
   const m = await ambilSatuPesan({ token, channel: p.kanal, id: p.id });
+  // kotak-masuk: gamenya sudah ditentukan saat dibaca, dan nama pengirimnya bukan nama channel.
+  if (p.masuk) {
+    delete m.author;
+    m.timestamp = p.waktu;
+    m.masuk = { asal: { game: p.game, mode: p.game ? null : PETA_SERVER.get(p.url?.match(/channels\/(\d+)\//)?.[1])?.mode ?? null } };
+  }
   const url = gambarPesan(m);
   if (!url.length) return { selesai: true, gambar: 0, kode: [], ragu: [] };
   const files = [];

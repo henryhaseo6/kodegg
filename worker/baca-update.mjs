@@ -18,6 +18,7 @@ import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, idWaktu, teksPesan } from "./src/sources/discord.mjs";
+import { dariFollow } from "./src/kotak-masuk.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { GAMES } from "./src/games.mjs";
 import { catatPesan, kodeKita } from "./baca-discord.mjs";
@@ -51,7 +52,7 @@ async function bacaChannelUpdate(kita) {
     const daftar = await channelFeed({ token, channel, nama: NAMA_UPDATE });
     if (!daftar.length) { console.log("Channel update-resmi belum ada — memakai channel kode-resmi saja."); return []; }
     for (const ch of daftar) {
-      for (const m of await ambilPesan({ token, channel: ch, after: idWaktu(Date.now() - UMUR_BACA_HARI * 864e5), maksHalaman: 10 })) out.push({ p: catatPesan(m, kita), teks: teksPesan(m) });
+      for (const m of await ambilPesan({ token, channel: ch, after: idWaktu(Date.now() - UMUR_BACA_HARI * 864e5), maksHalaman: 10 })) if (dariFollow(m)) out.push({ p: catatPesan(m, kita), teks: teksPesan(m) });
     }
     const asing = [...new Set(out.filter(({ p }) => !p.game).map(({ p }) => p.server))];
     if (asing.length) console.log(`::notice title=Channel update-resmi::server belum terdaftar di discord-sumber.mjs: ${asing.join(", ")}`);

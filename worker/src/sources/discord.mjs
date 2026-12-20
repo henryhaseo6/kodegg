@@ -99,6 +99,7 @@ export const idWaktu = (ms) => String((BigInt(Math.max(0, Math.floor(ms - 142007
 
 /** Server asal pesan yang di-Follow (message_reference), dipetakan ke game. */
 export function asalPesan(m, peta) {
+  if (m?.masuk) return m.masuk.asal; // kotak-masuk: sudah ditentukan rapikanKotak
   const ref = m?.message_reference;
   if (!ref?.guild_id) return null;
   const s = peta.get(ref.guild_id);
@@ -158,7 +159,8 @@ async function apiGet(path, { token, fetchImpl }) {
 // Satu channel Discord menampung paling banyak 15 webhook, dan tiap Follow
 // adalah satu webhook. Jadi feed dipecah ke beberapa channel bernama
 // kode-resmi, kode-resmi-2, … di server KodeGG; bot membaca semuanya.
-export const NAMA_FEED = /^kode-resmi/;
+// kotak-masuk: pesan yang di-forward/ditempel pemilik situs (src/kotak-masuk.mjs).
+export const NAMA_FEED = /^(?:kode-resmi|kotak-masuk)/;
 
 /**
  * ID semua channel feed di server tempat `channel` berada (channel itu sendiri selalu ikut).
@@ -172,6 +174,12 @@ export async function channelFeed({ token, channel, nama = NAMA_FEED, fetchImpl 
     .sort((a, b) => (a.position ?? 0) - (b.position ?? 0))
     .map((x) => x.id);
   return nama !== NAMA_FEED || feed.includes(channel) ? feed : [channel, ...feed];
+}
+
+/** ID pemilik server KodeGG: hanya pesannya yang dibaca di kotak-masuk. */
+export async function pemilikServer({ token, channel, fetchImpl = fetch }) {
+  const c = await apiGet(`/channels/${channel}`, { token, fetchImpl });
+  return (await apiGet(`/guilds/${c.guild_id}`, { token, fetchImpl })).owner_id ?? null;
 }
 
 /** Satu pesan channel feed (URL gambarnya segar). */
