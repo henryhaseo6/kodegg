@@ -43,3 +43,11 @@ test("kode game lain dari studio yang sama dibuang apa pun hurufnya, dan tak per
 test("durasi boost di hadiah tidak terbaca sebagai masa berlaku kode", () => {
   assert.deepEqual(pesanManual(RIWAYAT_ULTRAW).filter((p) => p.kode.some((k) => k.endsAt) || p.kuota || p.semuaLamaMati), []);
 });
+
+test("tulisan tombol \"Copy\" yang ikut tersalin: dibuang kalau kode aslinya dikenal, dirapikan kalau belum", () => {
+  const aktif = [{ game: "adoptme", code: "PROUDFROGCopy" }, { game: "x", code: "BARUCopy", reward: "10 Gems" }, { game: "x", code: "COPY" }, { game: "x", code: "Copy" }, { game: "x", code: "SNEAKYCOPY" }];
+  const arsip = [{ game: "adoptme", code: "proudfrog" }, { game: "lain", code: "BARU" }];
+  assert.deepEqual(buangSalahCatat(aktif, arsip).map((c) => c.code), ["BARU", "COPY", "Copy", "SNEAKYCOPY"]);
+  assert.equal(buangSalahCatat(aktif, arsip)[0].reward, "10 Gems");
+  assert.deepEqual(buangSalahCatat([{ game: "x", code: "ACopy" }, { game: "x", code: "A" }]).map((c) => c.code), ["A"]);
+});
