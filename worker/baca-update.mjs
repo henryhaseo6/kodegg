@@ -54,7 +54,7 @@ const MAKS_CEPAT = 12; // jalur cepat: satu panggilan saja, sisanya 10 menit lag
 const bacaJson = async (f, awal) => { try { return JSON.parse(await readFile(resolve(DATA, f), "utf8")); } catch { return awal; } };
 
 /** Pesan channel update-resmi* N hari terakhir (dibaca ulang tiap run: editan & hapusan ikut). */
-async function bacaChannelUpdate(kita) {
+export async function bacaChannelUpdate(kita) {
   const token = process.env.DISCORD_BOT_TOKEN, channel = process.env.DISCORD_FEED_CHANNEL;
   if (!token || !channel) return [];
   const out = [];

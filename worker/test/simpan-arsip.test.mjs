@@ -40,6 +40,9 @@ test("tanpa folder arsip dilewati; foldernya tak bisa masuk repo publik", () => 
   const r = spawnSync("bash", [join(AKAR, ".github/skrip/simpan-arsip.sh"), "/tak/ada"], { cwd: AKAR, env, encoding: "utf8" });
   assert.deepEqual([r.status, /dilewati/.test(r.stdout)], [0, true]);
   assert.match(readFileSync(join(AKAR, ".gitignore"), "utf8"), /^\/arsip\/$/m);
+  // Urutan jalur cepat: baca → catat ke arsip → AI membaca → deploy.
+  const c = readFileSync(join(AKAR, ".github/workflows/discord-cepat.yml"), "utf8"), urut = ["- name: Cek pengumuman", "- name: Baca yang baru", "- name: Ambil arsip", "- name: Catat ke arsip", "- name: AI pembaca kode", "- name: Ada kode baru", "- name: Ringkas & simpan", "- name: Ringkasan baru", "- name: Kode baru / gambar"].map((s) => c.indexOf(s));
+  assert.ok(urut.every((x, i) => x > 0 && (i === 0 || x > urut[i - 1])), JSON.stringify(urut));
   for (const f of ["update-codes.yml", "discord-cepat.yml"]) {
     const y = readFileSync(join(AKAR, ".github/workflows", f), "utf8");
     assert.match(y, /path: arsip\n/); assert.match(y, /ADA_ARSIP: \$\{\{ secrets\.ARSIP_KUNCI != '' \}\}/);

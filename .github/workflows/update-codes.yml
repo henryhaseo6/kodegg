@@ -101,6 +101,9 @@ jobs:
       - name: Sambung arsip chat
         if: env.ADA_ARSIP == 'true'
         continue-on-error: true
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: bash .github/skrip/simpan-arsip.sh arsip
 
       # AI (Claude Sonnet) membaca pengumuman yang sama sebagai PEMBACA KODE KEDUA: yang sama tayang,
