@@ -66,6 +66,14 @@ test("diedit developer → teksnya ikut; dihapus, Follow baru, dan channel bahas
   assert.equal(r.baru, 0);
 });
 
+test("di-forward ulang sesudah diedit → teks terbaru menggantikan; salinan lama tak mengembalikannya", () => {
+  const A = arsip("rt3", { updates: [] }), p1 = pesan(-60, { channelAsal: "Ultraw Games #updates" }), p2 = { ...p1, id: id(2000) };
+  jalan(A, [p1], ["Boss has 500 health"]);
+  assert.equal(jalan(A, [p1, p2], ["Boss has 500 health", "Boss has 700 health"]).diedit, 1);
+  assert.equal(jalan(A, [p2, p1], ["Boss has 700 health", "Boss has 500 health"]).diedit, 0);
+  assert.deepEqual(A.rt3.channel.updates.post.map((x) => x.teks), ["Boss has 700 health"]);
+});
+
 test("peta channel: ID → nama; game hanya kalau nama channelnya menyebutnya", () => {
   const A = { ...arsip("delta", { "delta-updates": [], announcements: [] }), ...arsip("lain", { codes: [] }) };
   A.delta.channel["delta-updates"].kanal = ["1"]; A.delta.channel.announcements.kanal = ["2"]; A.lain.channel.codes.kanal = ["3"]; A.lain.channel["id-4"] = { nama: "x", kanal: ["4"], post: [] };
@@ -121,4 +129,7 @@ test("penjalan: menulis yang berubah saja, dan peta channel tanpa isi chat", asy
   assert.match(peta, new RegExp(KANAL));
   assert.ok(![...log, peta].join("\n").match(/rahasia|New rod/), "log & peta tak memuat isi chat");
   assert.equal(jalankan(rumah, { log: () => {} }).ubah.size, 0);
+  // Channel update-resmi* tak tercatat di feed, tapi tetap masuk arsip.
+  assert.equal(jalankan(rumah, { tambahan: [{ p: { ...p, id: id(-3), url: p.url.replace(/\d+$/, id(-4)) }, teks: "Only in the update channel" }], log: () => {} }).baru, 1);
+  assert.equal(bacaArsip(rumah)["fish-it"].channel["game-updates"].post.length, 3);
 });

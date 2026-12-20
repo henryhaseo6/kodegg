@@ -55,9 +55,26 @@ jobs:
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: node worker/baca-discord.mjs --cek
 
-      # Konteks untuk AI dari arsip chat (repo privat); hanya dibaca, menulisnya tugas bot lengkap.
+      # 1) BACA. Feed ditulis ulang di mesin ini saja (tak di-commit): mencatat kodenya ke repo ini tetap
+      # tugas bot lengkap. Sekalian menghitung pengumuman yang belum diringkas AI.
+      - name: Baca yang baru
+        id: hitung
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_LANGSUNG: ${{ vars.DEPLOY_LANGSUNG }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+        run: |
+          node worker/baca-discord.mjs > /dev/null
+          [ "$(bash .github/skrip/mode-deploy.sh)" = "1" ] || { echo "deploy langsung mati — ringkasan menunggu run tiap jam"; exit 0; }
+          node worker/baca-update.mjs --cepat --hitung
+
+      # 2) CATAT (20 Des 2026, usul pemilik situs): chat baru masuk arsip per channel di repo privat SEBELUM
+      # AI membaca, jadi AI melihatnya bersama percakapan sebelumnya. Tak ada chat baru → dilewati, dan
+      # AI tak dipanggil. Daftar "sudah dibaca AI" terpisah: API yang gagal dicoba lagi nanti.
       - name: Ambil arsip chat
-        if: env.ADA_ARSIP == 'true' && steps.cek.outputs.pesan != '' && steps.cek.outputs.pesan != '0'
+        if: env.ADA_ARSIP == 'true' && (steps.cek.outputs.pesan > 0 || steps.hitung.outputs.calon > 0)
         continue-on-error: true
         uses: actions/checkout@v5
         with:
@@ -66,15 +83,23 @@ jobs:
           ref: main
           fetch-depth: 1
           path: arsip
-          persist-credentials: false
+      - name: Catat ke arsip chat
+        if: env.ADA_ARSIP == 'true' && (steps.cek.outputs.pesan > 0 || steps.hitung.outputs.calon > 0)
+        timeout-minutes: 2
+        continue-on-error: true
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+        run: bash .github/skrip/simpan-arsip.sh arsip
 
+      # 3) AI MEMBACA.
       # AI (Claude Sonnet) membaca pengumuman baru yang menyebut kode, sebelum kodenya tayang: yang sama
       # dengan pembaca aturan langsung tayang, yang beda ditahan & masuk email (worker/src/kode-ai.mjs).
       # Hasilnya disimpan ke main dulu, karena deploy-situs & bot lengkap membacanya dari sana.
       # Gagal / tanpa kunci / biaya di batas → angka dari langkah di atas yang dipakai.
       - name: AI pembaca kode kedua
         id: ai
-        if: steps.cek.outputs.pesan != '' && steps.cek.outputs.pesan != '0'
+        if: steps.cek.outputs.pesan > 0
         timeout-minutes: 2
         continue-on-error: true
         env:
@@ -83,7 +108,6 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: |
-          node worker/baca-discord.mjs > /dev/null
           if node worker/baca-kode-ai.mjs --hitung | grep -q "kode: 0 pengumuman"; then exit 0; fi
           (cd worker && npm ci --omit=optional --no-audit --no-fund --silent)
           node worker/baca-kode-ai.mjs
@@ -103,21 +127,6 @@ jobs:
           fi
           echo "deploy langsung diminta: $DIDEPLOY"
           echo "dideploy=$DIDEPLOY" >> "$GITHUB_OUTPUT"
-
-      # RINGKASAN CEPAT. Feed ditulis ulang di mesin ini saja (tak di-commit): mencatat kodenya tetap
-      # tugas bot lengkap. Tak pernah menggagalkan jalur kodenya.
-      - name: Pengumuman yang belum diringkas?
-        id: hitung
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-          DEPLOY_LANGSUNG: ${{ vars.DEPLOY_LANGSUNG }}
-          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
-        run: |
-          [ "$(bash .github/skrip/mode-deploy.sh)" = "1" ] || { echo "deploy langsung mati — ringkasan menunggu run tiap jam"; exit 0; }
-          node worker/baca-discord.mjs > /dev/null
-          node worker/baca-update.mjs --cepat --hitung
 
       - name: Ringkas & simpan
         id: ringkas

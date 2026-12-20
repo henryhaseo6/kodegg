@@ -50,18 +50,22 @@ export function siapTeks(teks) {
  */
 export function pilihCalon(daftar, dibaca, now = Date.now()) {
   const out = new Map();
+  const isiSiap = (p, teks) => siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks);
+  // Pesan asli yang salinannya sudah dibaca (di-Follow di dua channel, atau di-Follow lalu di-forward):
+  // ID salinannya berbeda, tautan aslinya sama. Tanpa ini salinan kedua dibaca & dibayar lagi.
+  const sudah = new Set((daftar ?? []).filter(({ p }) => p.url && dibaca?.[p.id]).map(({ p, teks }) => [p, sidik(isiSiap(p, teks))]).filter(([p, s]) => dibaca[p.id] === s).map(([p, s]) => `${p.url}|${s}`));
   for (const { p, teks } of daftar ?? []) {
     if (p.jenis === "follow" || !p.game || p.komunitas || p.dihapus) continue;
     const t = Date.parse(p.waktu ?? "") || 0;
     if (!t || now - t > UMUR_BACA_HARI * 864e5) continue;
     // Satu pesan berisi beberapa bahasa (Native Southerner: Thai, lalu Inggris & Indonesia): pakai
     // bagian Inggris/Indonesianya. Dipilih sebelum siapTeks, yang memotong teks panjang.
-    const isi = siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks);
+    const isi = isiSiap(p, teks);
     if (isi.length < (p.masuk ? 20 : 60)) continue; // kotak-masuk dipilih sendiri oleh pemilik situs: pendek pun dibaca
     const s = sidik(isi);
     // Salinan yang sama di dua channel (kode-resmi & update-resmi) cukup sekali.
     const kembar = [...out.values()].some((x) => x.game === p.game && (x.sidik === s || (x.url && x.url === p.url)));
-    if (dibaca?.[p.id] === s || kembar) continue;
+    if (dibaca?.[p.id] === s || kembar || (p.url && sudah.has(`${p.url}|${s}`))) continue;
     // Pesan yang di-Follow tiba saat DITERUSKAN (Anime Crusaders X 13 menit sesudah aslinya); waktu
     // terbit aslinya ada di ID pesan pada tautannya.
     const asli = /\/(\d{17,20})$/.exec(p.url ?? "")?.[1];
@@ -116,6 +120,21 @@ export const SKEMA = {
 
 // "5,000" = "5.000" = 5000; "04" = 4; "4.0" tetap 4.0 supaya versi tak tertukar dengan 40.
 const angka = (s) => (String(s).match(/\d+(?:[.,]\d+)*/g) ?? []).map((x) => (/^\d{1,3}(?:[.,]\d{3})+$/.test(x) ? x.replace(/[.,]/g, "") : x.replace(",", ".")).replace(/^0+(?=\d)/, ""));
+const KATA_ANGKA = { one: "1", two: "2", three: "3", four: "4", five: "5", six: "6", seven: "7", eight: "8", nine: "9", ten: "10", eleven: "11", twelve: "12" };
+const aman = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/**
+ * Angka yang sah ditulis dari teks ini: yang tertulis sebagai angka, sebagai kata ("five bosses" → 5),
+ * dan 1 untuk benda tunggal yang disebut dengan "a"/"an" ("a new SECRET" → "1 SECRET"; 20 Des 2026:
+ * satu poin begitu membuat seluruh update Winter Cavern ditolak). `keluaran` = kalimat Inggrisnya. Murni.
+ */
+export function angkaSah(teks, keluaran = []) {
+  const s = String(teks).toLowerCase(), sah = new Set(angka(teks));
+  for (const m of s.matchAll(/(?<![\p{L}\p{N}])(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(?![\p{L}\p{N}])/gu)) sah.add(KATA_ANGKA[m[0]]);
+  if (!sah.has("1")) for (const k of keluaran) for (const m of String(k).toLowerCase().matchAll(/(?<![\p{L}\p{N}.,:/-])1\s+(?:(?:new|more|extra|limited)\s+)*([\p{L}][\p{L}\p{N}'’-]*)/gu)) {
+    if (new RegExp(`(?<![\\p{L}\\p{N}])(?:a|an|another)\\s+(?:[^\\s.!?]+\\s+){0,3}${aman(m[1])}(?![\\p{L}\\p{N}])`, "u").test(s)) sah.add("1");
+  }
+  return sah;
+}
 // Tanda kutip & kurung siku di sekitar nama tak dihitung: `AstralOp "Vita"` = "AstralOp Vita".
 export const rata = (s) => String(s).toLowerCase().replace(/[’‘`"“”「」『』\[\]]|(?<!\p{L})'|'(?!\p{L})/gu, "").replace(/\s+/g, " ").trim();
 const bersih = (s) => String(s ?? "").replace(EMOJI, "").replace(/\s+/g, " ").trim();
@@ -169,7 +188,7 @@ export function periksa(h, teks, { kode = [], konteks = "" } = {}) {
   if (semua.some((s) => s.length < 4)) return tolak("judul atau isi kosong");
   if (x.judul.id.length > 90 || x.judul.en.length > 90 || x.isi.id.length > 360 || x.isi.en.length > 360) return tolak("terlalu panjang");
   if (semua.some((s) => /https?:|www\.|discord\.gg|[<>@]/i.test(s))) return tolak("memuat tautan atau sebutan");
-  const sumber = new Set(angka(teks));
+  const sumber = angkaSah(teks, [x.judul.en, x.isi.en, ...poin.map((r) => r.en)]);
   // "v9.2" dan "9.2" sama; "2026-12-17" terurai jadi 2026, 12, 17 oleh tanda hubungnya.
   for (const s of semua) for (const a of angka(s)) if (!sumber.has(a)) return tolak(`angka ${a} tak ada di pengumuman`);
   const asli = rata(`${teks}\n${konteks}`), keluaran = rata(semua.join(" \n "));

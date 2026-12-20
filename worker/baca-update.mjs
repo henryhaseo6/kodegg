@@ -54,7 +54,7 @@ const MAKS_CEPAT = 12; // jalur cepat: satu panggilan saja, sisanya 10 menit lag
 const bacaJson = async (f, awal) => { try { return JSON.parse(await readFile(resolve(DATA, f), "utf8")); } catch { return awal; } };
 
 /** Pesan channel update-resmi* N hari terakhir (dibaca ulang tiap run: editan & hapusan ikut). */
-async function bacaChannelUpdate(kita) {
+export async function bacaChannelUpdate(kita) {
   const token = process.env.DISCORD_BOT_TOKEN, channel = process.env.DISCORD_FEED_CHANNEL;
   if (!token || !channel) return [];
   const out = [];
@@ -187,6 +187,9 @@ async function main() {
     if (!calon.length) return; // umur & hapusan dibereskan run tiap jam
   }
   const permanen = new Set(gameBerhalaman());
+  // Yang ditarik (dihapus developer, atau digantikan forward yang lebih baru) dikeluarkan SEBELUM AI
+  // membaca: kalau masih terlihat "sudah tercatat", gantinya tak ditulis dan entrinya hilang.
+  lama.update = gabungUpdate(lama.update, [], { dihapus, permanen });
   let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);
   else if (calon.length && !modelBoleh(MODEL, bacaBiaya(DATA))) console.log(`::notice title=Update resmi::biaya API sudah di batas siklus ini — ${calon.length} pengumuman tetap di antrean`);

@@ -99,9 +99,23 @@ jobs:
           fetch-depth: 1
           path: arsip
       - name: Sambung arsip chat
+        id: arsip
         if: env.ADA_ARSIP == 'true'
         continue-on-error: true
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: bash .github/skrip/simpan-arsip.sh arsip
+      # Gagal di sini tak menghentikan apa pun, jadi tanpa email tak ada yang tahu arsipnya berhenti.
+      - name: Arsip chat gagal → issue (sekali, email ke pemilik)
+        if: steps.arsip.outcome == 'failure'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ "$(gh issue list --label arsip-chat --state open --json number -q length)" = "0" ] || exit 0
+          gh label create arsip-chat --force >/dev/null
+          gh issue create --title "[ARSIP CHAT] Gagal mencatat chat baru" --label arsip-chat --body "Arsip chat Discord di repo privat tidak bisa disambung, jadi AI bekerja tanpa percakapan terbaru. Kode dan update tetap jalan. Rinciannya di langkah 'Sambung arsip chat': $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID. Tutup issue ini sesudah beres. @$GITHUB_REPOSITORY_OWNER"
 
       # AI (Claude Sonnet) membaca pengumuman yang sama sebagai PEMBACA KODE KEDUA: yang sama tayang,
       # yang beda ditahan & masuk email. Biasanya sudah dikerjakan discord-cepat.yml, jadi di sini

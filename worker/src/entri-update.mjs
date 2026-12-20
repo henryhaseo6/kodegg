@@ -27,7 +27,7 @@ Keluaran: { "entri": [...] }. Setiap update atau event menjadi SATU entri, walau
 Yang layak: update, patch, atau hotfix yang sudah rilis beserta isinya, event atau banner di dalam game yang jelas isinya, dan jadwal rilis atau maintenance dengan waktu yang jelas. Pesan pendek pun layak kalau menyebut apa yang baru atau berubah di dalam game ("Added Frost Race; Rebalanced Floor 2"), begitu juga daftar isi update tanpa kalimat ("NEW MAP, +5 PETS, NEW QUESTS"). Kabar bahwa sebuah update bernama sudah rilis layak walau isinya belum dirinci. Melewatkan update yang nyata sama buruknya dengan menulis yang tidak perlu.
 Yang tidak layak: pratinjau, teaser, polling, undian, pemenang, rekrutmen, event di luar game, promosi toko atau game lain, ucapan terima kasih, pengumuman yang isinya hanya kode, pesan yang tak jelas tanpa pesan lain, dan kabar yang sudah tercatat tanpa tambahan fakta.
 
-Melengkapi: kalau pesan baru membahas update yang sudah punya entri ber-"id" dan membawa fakta baru, isi "lanjutan" dengan id entri itu dan tulis ulang entrinya secara utuh: fakta lama yang masih benar dipertahankan, fakta baru ditambahkan, dan judul serta isi diperbaiki memakai pengumuman yang paling lengkap (nama resmi updatenya, bukan kalimat promosinya). Kalau updatenya sudah ditulis redaksi, jangan dibuat lagi. Selain itu "lanjutan" kosong.
+Melengkapi: kalau pesan baru membahas update yang sudah punya entri ber-"id" dan membawa fakta baru, isi "lanjutan" dengan id entri itu dan tulis ulang entrinya secara utuh: fakta lama yang masih benar dipertahankan, fakta baru ditambahkan, dan judul serta isi diperbaiki memakai pengumuman yang paling lengkap (nama resmi updatenya, bukan kalimat promosinya). Entri bertanda "diedit" berarti pengumuman aslinya baru diubah developer: isi "lanjutan" dengan id-nya dan tulis ulang menurut teks terbaru, dan buang fakta lama yang bertentangan dengannya. Kalau updatenya sudah ditulis redaksi, jangan dibuat lagi. Selain itu "lanjutan" kosong.
 
 Cara menulis tiap entri:
 - judul: nama updatenya persis seperti tertulis ("WINTER UPDATE", "Update 12.0"), atau kalau tidak bernama, isi pokoknya. Pendek, paling panjang 45 huruf, tanpa tanda seru dan tanpa "IS LIVE" atau "OUT NOW". Nama resmi ditulis sama di kedua bahasa.
@@ -112,6 +112,18 @@ export function periksaEntri(e, teks, { kode = [], nama = "", konteks = "" } = {
   return { ok: true, isi: { ...c.isi, ...(rincian.length ? { rincian: { id: rincian.map((r) => r.id), en: rincian.map((r) => r.en) } } : {}), ...(e.besar && e.jenis !== "jadwal" ? { besar: true } : {}) } };
 }
 
+/**
+ * Entri yang sesudah diulang pun masih ditolak: poin yang bermasalah saja yang dibuang, sisanya tetap
+ * tayang. Judul dan kalimat intinya sendiri harus lolos. → { ok, isi, dibuang } atau { ok: false } Murni.
+ */
+export function selamatkan(e, teks, opsi = {}) {
+  const inti = periksaEntri({ ...e, rincian: [] }, teks, opsi);
+  if (!inti.ok) return inti;
+  const baik = (e.rincian ?? []).filter((r) => periksaEntri({ ...e, rincian: [r] }, teks, opsi).ok).slice(0, BUTIR_MAKS);
+  const c = periksaEntri({ ...e, rincian: baik }, teks, opsi);
+  return c.ok ? { ...c, dibuang: (e.rincian ?? []).length - baik.length } : c;
+}
+
 const teksEntri = (u) => [u.judul?.id, u.judul?.en, u.isi?.id, u.isi?.en, ...(u.rincian?.id ?? []), ...(u.rincian?.en ?? [])].join("\n");
 
 /**
@@ -120,9 +132,9 @@ const teksEntri = (u) => [u.judul?.id, u.judul?.en, u.isi?.id, u.isi?.en, ...(u.
  *   game itu; tangan = catatan.update; pesan = calon dari pilihCalon
  */
 export function bahanEntri({ bot = [], tangan = [], pesan, nama, perbaiki = null }) {
-  const batas = Date.parse(tangan[0]?.waktu ?? "") + 60_000 || 0;
+  const batas = Date.parse(tangan[0]?.waktu ?? "") + 60_000 || 0, ini = new Set(pesan.map((p) => p.id));
   const tercatat = [
-    ...bot.filter((u) => Date.parse(u.waktu) > batas).map((u) => ({ id: u.id, waktu: u.waktu, judul: u.judul.id, isi: u.isi.id, ...(u.rincian ? { rincian: u.rincian.id } : {}) })),
+    ...bot.filter((u) => Date.parse(u.waktu) > batas).map((u) => ({ id: u.id, waktu: u.waktu, judul: u.judul.id, isi: u.isi.id, ...(u.rincian ? { rincian: u.rincian.id } : {}), ...(ini.has(u.id) ? { diedit: true } : {}) })),
     ...tangan.slice(0, TERCATAT).map((u) => ({ waktu: u.waktu, judul: u.id[0], isi: u.id[1], ...(u.rincian ? { rincian: u.rincian.id } : {}) })),
   ].sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu)).slice(0, TERCATAT);
   const contoh = tangan.filter((u) => u.rincian).slice(0, CONTOH).map((u) => ({ judul_id: u.id[0], judul_en: u.en[0], isi_id: u.id[1], isi_en: u.en[1], rincian: u.rincian.id.map((r, i) => ({ id: r, en: u.rincian.en[i] })), besar: !!u.besar }));
@@ -131,7 +143,8 @@ export function bahanEntri({ bot = [], tangan = [], pesan, nama, perbaiki = null
 
 /**
  * Tulis entri satu game dari semua pengumuman barunya. Yang tak lolos pagar diulang sekali dengan
- * alasannya; tetap gagal → `gagal`, dan pemanggil memakai ringkasan singkat untuk pesan itu.
+ * alasannya; masih ada poin yang salah → poin itu dibuang (selamatkan); judul atau intinya yang salah →
+ * `gagal`, dan pemanggil memakai ringkasan singkat untuk pesan itu.
  * @returns {{ update: object[], dibaca: object, gagal: object[], ditahan: string[], masuk: number, keluar: number }}
  */
 export async function tulisEntri(client, { model, effort = "medium", game, nama, bot = [], tangan = [], pesan, kode = {} }) {
@@ -148,8 +161,9 @@ export async function tulisEntri(client, { model, effort = "medium", game, nama,
     if (res.stop_reason !== "end_turn") return null;
     try { const d = JSON.parse(res.content.find((b) => b.type === "text").text).entri; return Array.isArray(d) ? d : null; } catch { return null; }
   };
-  const pasang = async (daftar, perbaiki = null) => {
-    const hasil = await tanya(daftar, perbaiki);
+  const pasang = async (daftar, perbaiki = null, dulu = null) => {
+    // Percobaan ulang yang tak terjawab → hasil pertamanya yang diselamatkan.
+    const hasil = (await tanya(daftar, perbaiki)) ?? (dulu ? [dulu] : null);
     if (!hasil) { if (perbaiki) return daftar; r.ditahan.push(`${game}: tak terjawab`); r.gagal.push(...daftar); return []; }
     const dipakai = new Set(), sisa = [];
     for (const e of hasil) {
@@ -158,8 +172,14 @@ export async function tulisEntri(client, { model, effort = "medium", game, nama,
       for (const p of dari) dipakai.add(p.id);
       const target = lama.get(e.lanjutan) ?? r.update.find((u) => u.id === e.lanjutan && u.judul) ?? null;
       const teks = [...dari.map((p) => p.teks), target ? teksEntri(target) : ""].join("\n"), konteks = dari.flatMap((p) => (p.sebelumnya ?? []).map((x) => x.teks)).join("\n");
-      const c = periksaEntri(e, teks, { kode: dari.flatMap((p) => kode[p.id] ?? []), nama, konteks });
-      if (!c.ok) { sisa.push({ dari, alasan: c.alasan }); continue; }
+      const opsi = { kode: dari.flatMap((p) => kode[p.id] ?? []), nama, konteks };
+      let c = periksaEntri(e, teks, opsi);
+      if (!c.ok && perbaiki) {
+        const { alasan } = c;
+        c = selamatkan(e, teks, opsi);
+        if (c.ok) r.ditahan.push(`${game} ${dari.map((p) => p.id).join("+")}: ${c.dibuang} poin dibuang, entrinya tetap tayang (${alasan})`);
+      }
+      if (!c.ok) { sisa.push({ dari, alasan: c.alasan, e }); continue; }
       const utama = [...dari].sort((a, b) => b.teks.length - a.teks.length)[0];
       const sampai = sampaiKapan(e.sampai, teks, target?.waktu ?? dari[0].waktu) ?? target?.sampai ?? null;
       const k = [...new Set([...(target?.kode ?? []), ...dari.flatMap((p) => kode[p.id] ?? [])])];
@@ -173,7 +193,7 @@ export async function tulisEntri(client, { model, effort = "medium", game, nama,
   };
   for (const x of await pasang(pesan)) {
     if (!x.dari) continue;
-    const ulang = await pasang(x.dari, x.alasan);
+    const ulang = await pasang(x.dari, x.alasan, x.e);
     for (const y of ulang) { const d = y.dari ?? [y]; r.ditahan.push(`${game} ${d.map((p) => p.id).join("+")}: ${y.alasan ?? x.alasan}`); r.gagal.push(...d); }
   }
   for (const p of r.gagal) delete r.dibaca[p.id];

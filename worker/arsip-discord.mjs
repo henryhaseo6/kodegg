@@ -22,9 +22,11 @@ export function bacaArsip(dir) {
   return Object.fromEntries(readdirSync(d).filter((f) => f.endsWith(".json")).map((f) => baca(join(d, f))).filter((g) => g.slug && g.channel).map((g) => [g.slug, g]));
 }
 
-export function jalankan(dir, { tulisSemua = false, log = console.log } = {}) {
+/** @param {{p:object, teks:string}[]} o.tambahan  pesan channel update-resmi*, yang tak tercatat di feed */
+export function jalankan(dir, { tulisSemua = false, tambahan = [], log = console.log } = {}) {
   const semua = bacaArsip(dir), roblox = baca(join(DATA, "roblox-codes.json"), {}).games ?? (() => { try { return bacaRoblox(DATA).games; } catch { return {}; } })();
-  const r = sambung(semua, baca(join(DATA, "discord-feed.json"), { pesan: [] }).pesan, baca(join(DATA, "discord-teks.json"), { teks: {} }).teks, { nama: (pl, id) => (pl === "roblox" ? roblox?.[id]?.name : GAMES[id]?.name), server: SERVER_RESMI });
+  const teks = { ...baca(join(DATA, "discord-teks.json"), { teks: {} }).teks, ...Object.fromEntries(tambahan.map((x) => [x.p.id, x.teks])) };
+  const r = sambung(semua, [...baca(join(DATA, "discord-feed.json"), { pesan: [] }).pesan, ...tambahan.map((x) => x.p)], teks, { nama: (pl, id) => (pl === "roblox" ? roblox?.[id]?.name : GAMES[id]?.name), server: SERVER_RESMI });
   for (const g of Object.values(semua)) {
     if (!tulisSemua && !r.ubah.has(g.slug)) continue;
     mkdirSync(join(dir, g.slug), { recursive: true });
@@ -39,7 +41,16 @@ export function jalankan(dir, { tulisSemua = false, log = console.log } = {}) {
   return r;
 }
 
-if (process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+async function main() {
   const dir = process.argv[2];
-  if (!dir || !existsSync(join(dir, ".data"))) { console.log("::warning title=Arsip chat::folder arsipnya tak ada — dilewati"); } else jalankan(resolve(dir), { tulisSemua: process.argv.includes("--semua") });
+  if (!dir || !existsSync(join(dir, ".data"))) { console.log("::warning title=Arsip chat::folder arsipnya tak ada — dilewati"); return; }
+  // Channel update-resmi* dibaca langsung dari Discord. Impor dinamis, dan main() TANPA await di tingkat
+  // atas: baca-update.mjs juga mengimpor berkas ini, jadi keduanya akan saling menunggu selamanya
+  // (20 Des 2026: node berhenti dengan kode 13 tanpa mencatat apa pun).
+  const tambahan = process.env.DISCORD_BOT_TOKEN ? await import("./baca-update.mjs").then((m) => m.bacaChannelUpdate(new Map())).catch((e) => { console.log(`Channel update-resmi tak terbaca: ${String(e.message ?? e).slice(0, 100)}`); return []; }) : [];
+  jalankan(resolve(dir), { tulisSemua: process.argv.includes("--semua"), tambahan });
+}
+
+if (process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+  main().catch((e) => { console.log(`::error title=Arsip chat gagal::${String(e.message ?? e).slice(0, 200)}`); process.exitCode = 1; });
 }

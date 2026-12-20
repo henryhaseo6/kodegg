@@ -89,7 +89,9 @@ export function sambung(semua, pesan, teks, { nama = () => null, server = [] } =
     const sama = ch.post.find((p) => p.id === m.id || p.ikut?.includes(m.id) || (p.url && p.url === m.url) || (p.url && p.teks === isi && Math.abs(Date.parse(p.w) - w) < 36e5));
     if (sama) {
       // Developer mengedit pengumumannya → ikut diperbarui. Tempelan yang menampung beberapa pesan tak disentuh.
-      if (sama.id === m.id && (sama.dari === "feed" || sama.dari === "forward") && sama.teks !== isi) { sama.teks = isi; r.diedit++; r.ubah.add(g.slug); }
+      // Di-forward ulang sesudah diedit: ID salinannya baru, tautan aslinya sama → yang terbaru dipakai.
+      const baru = sama.id === m.id || (m.url && sama.url === m.url && BigInt(m.id) > BigInt(sama.id ?? 0));
+      if (baru && (sama.dari === "feed" || sama.dari === "forward") && sama.teks !== isi) { sama.teks = isi; sama.id = m.id; r.diedit++; r.ubah.add(g.slug); }
       continue;
     }
     kembar ??= kembaran(ch.post, kt, w);
