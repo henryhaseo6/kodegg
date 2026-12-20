@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:16:51.764Z",
+ "updatedAt": "2026-12-20T13:06:25.168Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1792,6 +1792,22 @@
     }
    }
   ],
+  "killstreak": [
+   {
+    "id": "1584186120240187788",
+    "waktu": "2026-12-20T12:30:03.820Z",
+    "url": "https://www.roblox.com/events/2294642665660220179",
+    "jenis": "update",
+    "judul": {
+     "id": "Mode Ranked Pro dengan 5 divisi dan mode Hardpoint baru",
+     "en": "Ranked Pro Mode with 5 divisions and new Hardpoint mode"
+    },
+    "isi": {
+     "id": "Mode ranked Pro yang akan datang memiliki 5 divisi untuk dinaiki hingga status Champion, dengan pertandingan 10 pemain dalam FFA atau tim 5v5. Mode Hardpoint baru juga hadir, dengan tim menguasai titik di map untuk meraih kemenangan.",
+     "en": "The upcoming ranked Pro Mode has 5 divisions to climb toward Champion status, with 10-player matches in FFA or 5v5 team play. A new Hardpoint mode, where teams control points on the map, is also included."
+    }
+   }
+  ],
   "kizuna": [
    {
     "id": "1581445545984201354",
@@ -2074,6 +2090,22 @@
     "isi": {
      "id": "Update ini menghadirkan raid Hostile Raid yang diubah, sistem Titles baru, menu dan UI baru, ACR Equipment baru, serta kendaraan dan kosmetik bertema musim dingin.",
      "en": "This update adds a reworked Hostile Raid with balance fixes, a new Titles system, new menu and UI, new ACR Equipment, and winterized vehicles and cosmetics."
+    }
+   }
+  ],
+  "native-southerner": [
+   {
+    "id": "1584193767857713298",
+    "waktu": "2026-12-20T13:00:27.154Z",
+    "url": "https://www.roblox.com/events/5024427732531020426",
+    "jenis": "update",
+    "judul": {
+     "id": "Durian Cutting Is Back",
+     "en": "Durian Cutting Is Back"
+    },
+    "isi": {
+     "id": "Durian Cutting kembali: petik durian, seberang jembatan, lalu parkir di sand circle. Pilih satu durian dan ikuti glowing seam untuk membelahnya, siapa tahu ada special seed di dalamnya.",
+     "en": "Durian Cutting is back: harvest your durians, cross the bridge and park in the sand circle. Pick one and follow the glowing seam to crack it open, as there may be a special seed inside."
     }
    }
   ],
@@ -4053,6 +4085,8 @@
   "1584178782145836284": "da96f8e3e715",
   "1584180486383730762": "4a195f39f744",
   "1584181485714284684": "428ba0647e76",
-  "1584181493113028704": "3fb682c7dc53"
+  "1584181493113028704": "3fb682c7dc53",
+  "1584186120240187788": "af1eb993a603",
+  "1584193767857713298": "7626eea7974b"
  }
 }

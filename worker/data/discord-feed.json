@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:01:12.114Z",
+ "updatedAt": "2026-12-20T13:01:12.846Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -17,7 +17,7 @@
  "lastIds": {
   "1582806347139907654": "1583976901087592539",
   "1582830229150499087": "1584101302240026647",
-  "1583047144301006979": "1584124185762988169",
+  "1583047144301006979": "1584181493113028704",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1584042694320328705",
   "1583100724567609525": "1584006218790338633",
@@ -4520,7 +4520,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "♾️ Whimsical Moments | Cicia's Top City Navigator 🚗 When it comes to top service, no one can beat the legendary Nikki! Hear that engine roar? It's time to chase the wind and embrace the freedom of the open road! Sightseeing mode: ON! Your very own ride is ready to be booked. Buc",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1584150736605028427",
@@ -4560,6 +4561,42 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "♾️ Whimsical Moments | Cicia's Top City Navigator 🚗 When it comes to top service, no one can beat the legendary Nikki! Hear that engine roar? It's time to chase the wind and embrace the freedom of the open road! Sightseeing mode: ON! Your very own ride is ready to be booked. Buc"
+  },
+  {
+   "id": "1584180486383730762",
+   "waktu": "2026-12-20T12:07:40.604000+00:00",
+   "game": "hi3",
+   "platform": "mobile",
+   "server": "Honkai Impact Official",
+   "url": "https://discord.com/channels/418652140454674432/438184521603743745/1584164532840955924",
+   "channelAsal": "Honkai Impact Official #hi3-twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/HonkaiImpact3rd/status/2134604727291674758 Ai-chan's Inside Scoop Ta-da! Ai-chan just got a top-secret tip! Can you guess who's behind this mysterious silhouette? Stay tuned to future reports from Ai-chan and wait for the big reveal! (*╹▽╹*) #HonkaiImpact3rd"
+  },
+  {
+   "id": "1584181485714284684",
+   "waktu": "2026-12-20T12:11:38.863000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584172223634079815",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134559432688484760> Tactical Hologram Update Coming Soon! [Tactical Hologram: Shadow Reel] is a prime testing ground for combat prowess, wher"
+  },
+  {
+   "id": "1584181493113028704",
+   "waktu": "2026-12-20T12:11:40.627000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584172225429512214",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134589635279946028> Resonator Review | Guiding Starlance—Aemeath Once an Exostrider Synchronist of Rabelle College, she is now a digital ghos"
   }
  ]
 }

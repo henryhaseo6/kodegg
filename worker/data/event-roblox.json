@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:09:13.081Z",
+ "updatedAt": "2026-12-20T13:06:25.170Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -862,6 +862,14 @@
     "akhir": "2027-01-03T08:00:27.220Z"
    }
   ],
+  "cast-a-magnet": [
+   {
+    "id": "8258234146617426546",
+    "judul": "Admin abuse + update",
+    "mulai": "2026-12-20T16:00:20.162Z",
+    "akhir": "2026-12-20T16:35:20.162Z"
+   }
+  ],
   "cast-for-fish": [
    {
     "id": "8418634831698723412",
@@ -1080,6 +1088,14 @@
     "judul": "NEW UPDATE!",
     "mulai": "2026-12-26T20:00:14.590Z",
     "akhir": "2027-01-01T20:00:14.590Z"
+   }
+  ],
+  "dodge-or-die": [
+   {
+    "id": "3220237008045736569",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-20T17:00:10.865Z",
+    "akhir": "2026-12-27T20:00:10.865Z"
    }
   ],
   "dont-steal-my-eggs": [
@@ -1459,7 +1475,7 @@
   "hike-for-eggs": [
    {
     "id": "3085852331043062427",
-    "judul": "Mystery Update!",
+    "judul": "TRAIL 12",
     "mulai": "2026-12-20T14:00:58.528Z",
     "akhir": "2026-12-21T18:00:58.528Z"
    }
@@ -1478,6 +1494,14 @@
     "judul": "WINTER EVENT W3!",
     "mulai": "2026-12-25T22:00:00.000Z",
     "akhir": "2027-01-01T22:00:53.000Z"
+   }
+  ],
+  "hots-rng": [
+   {
+    "id": "8988804561793843760",
+    "judul": "weekly update",
+    "mulai": "2026-12-21T14:30:34.697Z",
+    "akhir": "2026-12-22T14:15:34.697Z"
    }
   ],
   "how-to-train-your-dragon": [
@@ -1662,14 +1686,6 @@
     "akhir": "2027-01-02T18:00:41.094Z"
    }
   ],
-  "killstreak": [
-   {
-    "id": "2294642665660220179",
-    "judul": "Pro Mode / Ranked",
-    "mulai": "2026-12-20T12:30:03.820Z",
-    "akhir": "2027-03-20T12:30:03.820Z"
-   }
-  ],
   "knife-duels": [
    {
     "id": "7285596037046207248",
@@ -1684,14 +1700,6 @@
     "judul": "A Sparkly Surprise",
     "mulai": "2026-12-25T20:00:55.134Z",
     "akhir": "2026-12-31T19:59:55.134Z"
-   }
-  ],
-  "malam-sama-kembar": [
-   {
-    "id": "4057390952384430865",
-    "judul": "Chapter 2",
-    "mulai": "2026-12-20T13:00:32.275Z",
-    "akhir": "2026-12-26T15:45:32.275Z"
    }
   ],
   "mermaid-isle": [
@@ -1830,14 +1838,6 @@
     "judul": "CHRISTMAS UPDATE !",
     "mulai": "2026-12-25T12:00:33.203Z",
     "akhir": "2026-12-25T17:00:33.203Z"
-   }
-  ],
-  "native-southerner": [
-   {
-    "id": "5024427732531020426",
-    "judul": "Durian Cutting Is Back!",
-    "mulai": "2026-12-20T13:00:27.154Z",
-    "akhir": "2026-12-25T17:00:27.154Z"
    }
   ],
   "navy-war": [
