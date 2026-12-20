@@ -1,7 +1,7 @@
 // Entri halaman Update yang ditulis API: pagar fakta, melengkapi entri lama, dan tak pernah menyentuh tulisan tangan.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { bahanEntri, BUTIR_MAKS, namaAsing, periksaEntri, PETUNJUK_ENTRI, SKEMA_ENTRI, tulisEntri } from "../src/entri-update.mjs";
+import { bahanEntri, BUTIR_MAKS, hanyaKode, namaAsing, periksaEntri, PETUNJUK_ENTRI, SKEMA_ENTRI, tulisEntri } from "../src/entri-update.mjs";
 
 const TEKS = "WINTER UPDATE is out! New map: Frozen Harbor. Yeti Boss spawns every 30 minutes and drops the Ice Rod. Event runs until 8 January 2027. Fixed trading bugs.";
 const E = (x = {}) => ({
@@ -38,6 +38,15 @@ test("fakta yang tak ada di pengumuman ditolak, juga di dalam poin", () => {
   tolak({ rincian: Array.from({ length: BUTIR_MAKS + 1 }, () => ({ id: "Map: Frozen Harbor", en: "Map: Frozen Harbor" })) }, /lebih dari/);
   tolak({ isi_id: "Pelabuhan Beku jadi map baru.", isi_en: "Frozen Harbor is the new map." }, /diterjemahkan/);
   tolak({ judul_id: "A".repeat(61) }, /judul/);
+});
+
+test("judul dirapikan; susunan istilah boleh ikut bahasa Indonesia; pesan yang cuma kode dilewati", () => {
+  assert.equal(periksaEntri(E({ judul_id: "WINTER UPDATE IS LIVE!", judul_en: "WINTER UPDATE!" }), TEKS).isi.judul.id, "WINTER UPDATE");
+  const x = { isi_id: "Event 5x berhenti sesudah update.", isi_en: "The 5x event stops after the update.", rincian: [], istilah: ["5x event"] };
+  assert.ok(periksaEntri(E(x), `${TEKS} The 5x event will stop after the update.`).ok);
+  const k = new Map([["pixelmas", "aktif"], ["rush", "arsip"]]);
+  assert.ok(hanyaKode("PIXELMAS - 50K gems, 15,000 ORE. LEVEL REQ: 25", k) && hanyaKode("New Code: RUSH!", k));
+  assert.ok(!hanyaKode("Added Monarch Race; Rebalanced Floor 3", k) && !hanyaKode(`PIXELMAS UPDATE ${"x".repeat(220)}`, k) && !hanyaKode("PIXELMAS", undefined));
 });
 
 test("nama: awal kalimat, bentuk jamak, dan bulan bukan nama asing", () => {

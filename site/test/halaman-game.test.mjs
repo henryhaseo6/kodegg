@@ -28,6 +28,18 @@ test("riwayat: otomatis disambung sesudah tulisan terakhir, tanpa dobel dan tanp
   assert.deepEqual(r[1].id, ["J", "I"]);
 });
 
+test("riwayat: entri lengkap dari API tampil utuh, dan penanda tautannya unik serta tetap", () => {
+  const u = (waktu, en, x = {}) => ({ waktu, kode: [], id: [en, "i"], en: [en, "i"], ...x });
+  const catatan = { update: [u("2026-12-18T00:00:00Z", "WINTER UPDATE", { besar: true }), u("2025-12-18T00:00:00Z", "WINTER UPDATE", { besar: true })] };
+  const bot = { waktu: "2026-12-20T00:00:00Z", url: null, jenis: "update", judul: { id: "WINTER UPDATE", en: "WINTER UPDATE" }, isi: { id: "a", en: "b" }, besar: true, kode: ["K1"], rincian: { id: ["Map: X"], en: ["Map: X"] } };
+  const r = gabungRiwayat(catatan, [bot], Date.parse("2026-12-21T00:00:00Z"));
+  assert.deepEqual([r[0].besar, r[0].kode, r[0].rincian.id, r[0].otomatis], [true, ["K1"], ["Map: X"], true]);
+  assert.deepEqual(r.map((x) => x.jangkar), ["winter-update-3", "winter-update-2", "winter-update"]);
+  assert.equal(gabungRiwayat({ update: [u("2026-12-18T00:00:00Z", "冬")] }, [])[0].jangkar, "update-2026-12-18");
+  // Tautan yang sudah beredar dari tulisan tangan tak berubah.
+  for (const [id, c] of semuaCatatan()) if (c.halaman) for (const x of gabungRiwayat(c, [])) if (x.besar) assert.equal(x.jangkar, jangkar(x.en[0]), id);
+});
+
 test("pembagian catatan: tiap bagian tepat di satu halaman", () => {
   const x = [{ a: 1 }, { a: 2, soal: "kode" }, { a: 3, soal: "update" }];
   assert.deepEqual(["panduan", "kode", "update"].map((s) => menurutSoal(x, s).map((y) => y.a)), [[1], [2], [3]]);

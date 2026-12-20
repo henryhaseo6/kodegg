@@ -91,7 +91,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
           {sub === "update" && (
             <>
               <dl class="hg-fakta">
-                <div><dt>{id ? "Update besar terakhir" : "Latest major update"}</dt><dd><a href={`#${jangkar(terakhir.en[0])}`}>{baru}</a><span>{tglPanjang(terakhir.waktu)}</span></dd></div>
+                <div><dt>{id ? "Update besar terakhir" : "Latest major update"}</dt><dd><a href={`#${terakhir.jangkar}`}>{baru}</a><span>{tglPanjang(terakhir.waktu)}</span></dd></div>
                 {mendatang.map((m) => <div><dt>{id ? "Jangan terlewat" : "Worth noting"}</dt><dd>
                   {m[lang][0]}<span>{m[lang][1]}</span>
                   {m.gambar && <figure class="hg-fg"><img src={m.gambar.src} width={m.gambar.lebar} height={m.gambar.tinggi} decoding="async" alt={m.gambar[lang]} /><figcaption>{id ? "Gambar" : "Image"}: {m.gambar.milik}</figcaption></figure>}
@@ -101,7 +101,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
               {besar.length > 3 && (
                 <nav class="hg-lompat" aria-label={id ? "Lompat ke update" : "Jump to an update"}>
                   <span>{id ? "Lompat ke" : "Jump to"}</span>
-                  {besar.slice(0, 8).map((u) => <a href={`#${jangkar(u.en[0])}`}>{u[lang][0]}</a>)}
+                  {besar.slice(0, 8).map((u) => <a href={`#${u.jangkar}`}>{u[lang][0]}</a>)}
                 </nav>
               )}
               <p class="hg-sumber">
@@ -114,7 +114,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 <section aria-labelledby={`y${t}`}>
                   <h2 id={`y${t}`}>{t}</h2>
                   {isi.map((u) => (
-                    <article class:list={["hg-u", { besar: u.besar }]} id={u.besar ? jangkar(u.en[0]) : undefined}>
+                    <article class:list={["hg-u", { besar: u.besar }]} id={u.besar || u === terakhir ? u.jangkar : undefined}>
                       <time datetime={u.waktu}>{tgl(u.waktu)}</time>
                       <div>
                         <h3>{u[lang][0]}</h3>

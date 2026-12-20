@@ -151,6 +151,10 @@ export function perluDibaca({ versi = 1, dibaca = {}, update = {} } = {}) {
   return Object.fromEntries(Object.entries(dibaca).filter(([id]) => !ulang.has(id)));
 }
 
+// "5x event" → "event 5x", "jersey rolls" → "jersey roll": susunannya ikut bahasa Indonesia, tapi
+// semua katanya masih ada, jadi tak ada yang diterjemahkan.
+const semuaKata = (istilah, teks) => { const ada = new Set(teks.match(/[\p{L}\p{N}]+/gu) ?? []); return (istilah.match(/[\p{L}\p{N}]+/gu) ?? []).every((k) => ada.has(k) || ada.has(k.replace(/s$/, "")) || ada.has(`${k}s`)); };
+
 /**
  * Pagar ringkasan: ditolak bila memuat angka atau istilah yang tak ada di teks aslinya, waktu
  * relatif, terlalu panjang, kosong, atau menyelipkan tautan. → { ok, alasan?, isi? }
@@ -174,7 +178,7 @@ export function periksa(h, teks, { kode = [] } = {}) {
   // Istilah yang dipakai di versi Inggris harus tertulis sama di versi Indonesia (18 Des 2026:
   // "Holy Flower Fairy Selection Pool" sempat jadi "Pool Pemilihan Holy Flower Fairy").
   const en = rata([x.judul.en, x.isi.en, ...poin.map((r) => r.en)].join(" \n ")), indo = rata([x.judul.id, x.isi.id, ...poin.map((r) => r.id)].join(" \n "));
-  for (const i of h.istilah ?? []) if (/\s/.test(rata(i)) && en.includes(rata(i)) && !indo.includes(rata(i))) return tolak(`istilah "${i}" diterjemahkan di versi Indonesia`);
+  for (const i of h.istilah ?? []) if (/\s/.test(rata(i)) && en.includes(rata(i)) && !indo.includes(rata(i)) && !semuaKata(rata(i), indo)) return tolak(`istilah "${i}" diterjemahkan di versi Indonesia`);
   return { ok: true, isi: x };
 }
 

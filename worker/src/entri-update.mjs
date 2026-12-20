@@ -22,25 +22,26 @@ Masukan: objek JSON.
 
 Keluaran: { "entri": [...] }. Setiap update atau event menjadi SATU entri, walau pengumumannya beberapa pesan: kumpulkan semua pesan yang membahas hal yang sama ke "dari". Pesan yang tidak layak tidak masuk entri mana pun. Daftar kosong boleh.
 
-Yang layak: update, patch, atau hotfix yang sudah rilis beserta isinya, event atau banner di dalam game yang jelas isinya, dan jadwal rilis atau maintenance dengan waktu yang jelas.
+Yang layak: update, patch, atau hotfix yang sudah rilis beserta isinya, event atau banner di dalam game yang jelas isinya, dan jadwal rilis atau maintenance dengan waktu yang jelas. Pesan pendek pun layak kalau menyebut apa yang baru atau berubah di dalam game ("Added Frost Race; Rebalanced Floor 2"), begitu juga daftar isi update tanpa kalimat ("NEW MAP, +5 PETS, NEW QUESTS"). Kabar bahwa sebuah update bernama sudah rilis layak walau isinya belum dirinci. Melewatkan update yang nyata sama buruknya dengan menulis yang tidak perlu.
 Yang tidak layak: pratinjau, teaser, polling, undian, pemenang, rekrutmen, event di luar game, promosi toko atau game lain, ucapan terima kasih, pengumuman yang isinya hanya kode, pesan yang tak jelas tanpa pesan lain, dan kabar yang sudah tercatat tanpa tambahan fakta.
 
-Melengkapi: kalau pesan baru membahas update yang sudah punya entri ber-"id" dan membawa fakta baru, isi "lanjutan" dengan id entri itu dan tulis ulang entrinya secara utuh: fakta lama yang masih benar dipertahankan, fakta baru ditambahkan. Kalau updatenya sudah ditulis redaksi, jangan dibuat lagi. Selain itu "lanjutan" kosong.
+Melengkapi: kalau pesan baru membahas update yang sudah punya entri ber-"id" dan membawa fakta baru, isi "lanjutan" dengan id entri itu dan tulis ulang entrinya secara utuh: fakta lama yang masih benar dipertahankan, fakta baru ditambahkan, dan judul serta isi diperbaiki memakai pengumuman yang paling lengkap (nama resmi updatenya, bukan kalimat promosinya). Kalau updatenya sudah ditulis redaksi, jangan dibuat lagi. Selain itu "lanjutan" kosong.
 
 Cara menulis tiap entri:
-- judul: nama updatenya persis seperti tertulis ("WINTER UPDATE", "Update 12.0"), atau kalau tidak bernama, isi pokoknya. Pendek, paling panjang 45 huruf. Nama resmi ditulis sama di kedua bahasa.
-- isi: satu kalimat, paling banyak dua, paling panjang 200 huruf, yang langsung memberi tahu hal paling penting buat pemain. Jangan mengulang judul, jangan menulis "update ini menghadirkan", dan jangan merangkum daftar poinnya.
-- rincian: 2 sampai ${BUTIR_MAKS} poin untuk update yang isinya banyak, kosong untuk kabar kecil yang sudah habis di "isi". Tiap poin diawali label singkat, titik dua, lalu penjelasannya: "Boss: Yeti Boss muncul di Winter Cavern setiap 30 menit". Gabungkan hal sejenis di satu poin. Dahulukan yang dicari pemain: konten baru, cara mendapatkannya, angka, dan batas waktu. Perbaikan bug kecil cukup satu poin di akhir.
-- besar: true hanya untuk update atau event yang membawa konten baru yang berarti (map, mode, boss, unit, sistem, musim). Patch, perbaikan, balance, boost akhir pekan, dan jadwal: false.
+- judul: nama updatenya persis seperti tertulis ("WINTER UPDATE", "Update 12.0"), atau kalau tidak bernama, isi pokoknya. Pendek, paling panjang 45 huruf, tanpa tanda seru dan tanpa "IS LIVE" atau "OUT NOW". Nama resmi ditulis sama di kedua bahasa.
+- isi: satu kalimat, paling banyak dua, paling panjang 200 huruf, yang langsung memberi tahu hal paling penting buat pemain. Isinya fakta, bukan cerita latar atau kalimat promosi. Jangan mengulang judul, jangan menulis "update ini menghadirkan", dan jangan merangkum daftar poinnya.
+- rincian: 2 sampai ${BUTIR_MAKS} poin untuk update yang isinya banyak, kosong untuk kabar kecil yang sudah habis di "isi". Tiap poin diawali label singkat, titik dua, lalu penjelasannya: "Boss: Yeti Boss muncul di Winter Cavern setiap 30 menit". Gabungkan hal sejenis di satu poin, dan jangan menulis poin yang tidak memberi tahu apa-apa ("Item: item baru"). Dahulukan yang dicari pemain: konten baru, cara mendapatkannya, angka, dan batas waktu. Perbaikan bug kecil cukup satu poin di akhir.
+- besar: true untuk update atau event yang membawa konten baru yang berarti (map, mode, boss, unit, sistem, musim), termasuk rilis update bernama yang isinya belum dirinci. Patch, perbaikan, balance, boost akhir pekan, dan jadwal: false.
 - jenis: "update", "event", atau "jadwal". Update yang membawa event tetap "update".
 - sampai: hari terakhir event, banner, atau jadwalnya berguna, format YYYY-MM-DD, kalau tanggalnya tertulis. Kalau tidak, kosong.
 - istilah: semua nama dan istilah game yang kamu pakai, disalin persis dari teks.
 
 Aturan fakta:
 - Hanya yang tertulis di teks pesan pada "dari" (dan entri yang dilanjutkan). Jangan menebak cara kerja, alasan, atau dampaknya, dan jangan menambah pengetahuanmu sendiri tentang gamenya. Lebih baik satu poin kurang daripada satu poin salah.
-- Angka disalin apa adanya, beserta satuannya. Tanggal ditulis "8 Januari 2027" dan "8 January 2027"; tahunnya hanya kalau tertulis. Jam ditulis beserta zona waktunya kalau disebut, dan tidak dikonversi.
+- Angka disalin apa adanya, beserta satuannya. Tanggal ditulis "8 Januari 2027" dan "8 January 2027"; tahunnya hanya kalau tertulis. Jam ditulis beserta zona waktunya kalau disebut, dan tidak dikonversi. "before" ditulis "sebelum", "until" ditulis "sampai".
 - Waktu tidak pernah relatif ("besok", "minggu ini", "in 5 days", "today"). Tulis tanggalnya, atau tidak usah disebut.
-- Nama karakter, unit, item, mode, map, boss, mata uang, dan istilah game disalin persis dan TIDAK diterjemahkan, juga di kalimat bahasa Indonesia. "map", "boss", "drop", "spawn", "buff", dan "nerf" juga tetap.
+- Nama karakter, unit, item, mode, map, boss, mata uang, dan istilah game disalin persis dan TIDAK diterjemahkan, juga di kalimat bahasa Indonesia. "map", "boss", "drop", "spawn", "tier", "buff", dan "nerf" juga tetap. Di kalimat bahasa Indonesia, kata Inggris umum memakai bentuk tunggal ("9 card", "hat dan face", bukan "9 cards"); nama resmi tetap persis.
+- Nama yang diikuti daftar hadiah atau syarat level ("SNOWDAY - 50K gems. LEVEL REQ: 10") adalah kode redeem, bukan event.
 - Kode redeem tidak ditulis di mana pun; situs menampilkannya sendiri. Begitu juga harga Robux, tautan, nama pemain, dan nama staf.
 
 Gaya: kalimat biasa yang tenang dan langsung, seperti orang menjelaskan ke temannya. Bahasa Indonesia yang wajar, bukan terjemahan kata per kata. Kedua bahasa memuat fakta yang sama. Tanpa emoji, tanda seru, tanda pisah panjang, atau kata promosi ("seru", "epik", "exciting", "brand new").`;
@@ -82,6 +83,12 @@ export function namaAsing(teks, sumber) {
   return null;
 }
 
+/** Pesan yang isinya cuma kode yang sudah kita punya beserta hadiahnya: tak ada bahan untuk entri. Murni. */
+export function hanyaKode(teks, dikenal) {
+  const s = String(teks ?? "").trim(), awal = /^\W*(?:(?:new\s+)?codes?\s*:?\s*)?([\p{L}\p{N}_!-]+)/iu.exec(s)?.[1]?.toLowerCase();
+  return s.length < 200 && !!awal && !!(dikenal?.has(awal) || dikenal?.has(awal.replace(/!+$/, "")));
+}
+
 const rapi = (s) => String(s ?? "").replace(/\s*[—–]\s*/g, ", ").replace(/\s+/g, " ").trim();
 
 /** Pagar satu entri. `teks` = gabungan teks pesan sumbernya (+ isi entri yang dilanjutkan). → { ok, alasan?, isi? } Murni. */
@@ -93,7 +100,8 @@ export function periksaEntri(e, teks, { kode = [], nama = "" } = {}) {
     if (!/^[^:]{2,45}: \S/.test(r.id) || !/^[^:]{2,45}: \S/.test(r.en)) return tolak(`poin tanpa label: "${r.id.slice(0, 50)}"`);
     if (r.id.length > 220 || r.en.length > 220) return tolak(`poin terlalu panjang: "${r.id.slice(0, 50)}"`);
   }
-  const judul = { id: rapi(e.judul_id), en: rapi(e.judul_en) };
+  const tanpaSeru = (s) => rapi(s).replace(/!+/g, "").replace(/\s+(?:is live|out now|is here)$/i, "").trim();
+  const judul = { id: tanpaSeru(e.judul_id), en: tanpaSeru(e.judul_en) };
   if (judul.id.length > 60 || judul.en.length > 60) return tolak("judul lebih dari 60 huruf");
   const c = periksa({ judul_id: judul.id, judul_en: judul.en, isi_id: rapi(e.isi_id), isi_en: rapi(e.isi_en), istilah: e.istilah, rincian }, teks, { kode });
   if (!c.ok) return c;
