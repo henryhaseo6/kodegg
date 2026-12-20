@@ -2578,3 +2578,18 @@ Kode:
 - BARU · **2KLIKES** — hadiah: 1500 coins + 3 free packs — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - BARU · **ADVENT** — hadiah: 550 coins + 2 free packs — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-20 08:05 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Punch Out Of Prison · 237 pemain · [deskripsi](https://www.roblox.com/games/87263150662976/)
+Versi 2026-12-20 08:01 UTC · berubah +3/−2 baris
+  + `You're locked in a cell and the only way out is through the wall 👊`
+  + `Punch it apart block by block, sell the rubble, get stronger and keep going until you're free. Every escape takes you somewhere new, and get`
+  + `Join our community for free gems.`
+  − `Locked in a cell with your friends? Punch your way out 👊`
+  − `Break the walls block by block, sell the rubble, get stronger and keep going until you're out. Each escape takes you somewhere new, and the `
+Kode: tidak ada
+Catatan AI: Hanya ajakan join komunitas untuk gems gratis tanpa kode yang bisa disalin.
+
+**Tanpa kode & tanpa catatan (1):** Element Arena (game baru dipantau / potret pertama)
+

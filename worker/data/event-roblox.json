@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T07:07:01.561Z",
+ "updatedAt": "2026-12-20T08:05:29.557Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -1012,6 +1012,12 @@
     "judul": "SOLO CASH CUP",
     "mulai": "2026-12-20T12:00:54.282Z",
     "akhir": "2026-12-20T15:00:54.282Z"
+   },
+   {
+    "id": "822885551368700467",
+    "judul": "GRAND CASH CUP",
+    "mulai": "2026-12-26T20:00:09.674Z",
+    "akhir": "2026-12-26T23:30:09.674Z"
    }
   ],
   "deep-fishing": [
@@ -1101,9 +1107,17 @@
   "dream-car-collection": [
    {
     "id": "3705799762308629058",
-    "judul": "Cars-mas PART 2",
-    "mulai": "2026-12-20T16:00:26.218Z",
-    "akhir": "2026-12-24T17:00:26.218Z"
+    "judul": "Christmas Eve Update",
+    "mulai": "2026-12-24T16:00:26.218Z",
+    "akhir": "2026-12-28T00:00:26.218Z"
+   }
+  ],
+  "drink-the-ocean": [
+   {
+    "id": "7644859898137805463",
+    "judul": "FLOODED CITY",
+    "mulai": "2026-12-27T00:00:41.584Z",
+    "akhir": "2026-12-31T23:00:41.584Z"
    }
   ],
   "driving-empire": [
@@ -1596,6 +1610,14 @@
     "akhir": "2027-01-02T18:00:41.094Z"
    }
   ],
+  "killstreak": [
+   {
+    "id": "2294642665660220179",
+    "judul": "Pro Mode / Ranked",
+    "mulai": "2026-12-20T12:30:03.820Z",
+    "akhir": "2027-03-20T12:30:03.820Z"
+   }
+  ],
   "knife-duels": [
    {
     "id": "7285596037046207248",
@@ -1716,14 +1738,6 @@
     "judul": "NEW MYTHIC STYLE + XMAS",
     "mulai": "2026-12-25T20:00:24.976Z",
     "akhir": "2026-12-31T21:10:24.976Z"
-   }
-  ],
-  "mukbang-students": [
-   {
-    "id": "2803063055752233625",
-    "judul": "Christmas Update",
-    "mulai": "2026-12-20T08:00:34.678Z",
-    "akhir": "2027-01-01T20:00:34.678Z"
    }
   ],
   "murder-duels": [
@@ -2238,6 +2252,14 @@
     "akhir": "2027-01-01T23:26:01.506Z"
    }
   ],
+  "roll-a-stickman": [
+   {
+    "id": "5771909992007467664",
+    "judul": "Christmas Part 3",
+    "mulai": "2026-12-26T20:00:43.744Z",
+    "akhir": "2027-01-02T20:00:43.744Z"
+   }
+  ],
   "run-a-farm": [
    {
     "id": "737314613697315599",
@@ -2724,6 +2746,14 @@
     "judul": "XMAS 3.0 NEW GEAR?",
     "mulai": "2026-12-26T11:00:39.335Z",
     "akhir": "2026-12-26T12:00:39.335Z"
+   }
+  ],
+  "venture-aot": [
+   {
+    "id": "4208347590869254772",
+    "judul": "HARDCORE MODE",
+    "mulai": "2026-12-25T16:00:56.254Z",
+    "akhir": "2026-12-31T05:01:56.254Z"
    }
   ],
   "volleyballlegends": [
