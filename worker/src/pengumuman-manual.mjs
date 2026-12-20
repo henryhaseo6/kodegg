@@ -43,6 +43,7 @@
 import { kodeDariPengumuman, tanggalBerlaku, tingkatKuota, infoKuota } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
 import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
+import { RIWAYAT_AOTR } from "./riwayat-aotr.mjs";
 import { RIWAYAT_FISH_IT } from "./riwayat-fish-it.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
 import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
@@ -488,6 +489,8 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-04-30T22:06:55Z", id: "1499532533564444864",
       teks: "Restarting servers for 2 new codes, x2 family starts in a few hours\n\n`VISITS800M` for 300 Spins + 1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H] + 10 Emperor Keys (Expires in 5 days)\n`TERRA70K` for 50 Spins (permanent code, will never expire!) subscribe to @Terra btw\n\n@here" },
   ].map(({ id, ...e }) => ({ game: "attack-on-titan-revolution", platform: "roblox", server: "Attack on Titan Revolution [AoTR] #announcements", url: `https://discord.com/channels/1035306790222561414/1156739228235993088/${id}`, ...e })),
+  // Kode lamanya yang sudah mati: riwayat-aotr.mjs.
+  ...RIWAYAT_AOTR,
   // Practical Basketball (Roblox) — Practical's Games #announcements, sebelum Follow
   // tersambung (17 Des 2026). Dari 13 kode di screenshot (#announcements + #updates,
   // 31 Okt–6 Des) hanya dua ini yang masih dicatat aktif sumber; sisanya sudah di arsip.

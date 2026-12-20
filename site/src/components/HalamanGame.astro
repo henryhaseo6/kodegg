@@ -45,7 +45,7 @@ const isiPanduan = [
   c.tier && { j: jangkar(c.tier.judul.en), h: c.tier.judul[lang] },
   ...angka.map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang] })),
   ...kiat.map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0] })),
-  c.panduan && { j: "player-guides", h: id ? "Panduan dari pemain" : "Guides by players" },
+  c.panduan && { j: "player-guides", h: c.panduan.judul?.[lang] ?? (id ? "Panduan dari pemain" : "Guides by players") },
 ].filter(Boolean);
 
 // Terakhir diperbarui: tulisan tangan, atau perubahan dari pengumuman developer (lib/panduan-ubah.mjs).
@@ -186,7 +186,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
               ))}
               {c.panduan && (
                 <section id="player-guides">
-                  <h2>{id ? "Panduan dari pemain" : "Guides by players"}</h2>
+                  <h2>{c.panduan.judul?.[lang] ?? (id ? "Panduan dari pemain" : "Guides by players")}</h2>
                   <p>{c.panduan.ket[lang]}</p>
                   <table><tbody>
                     {c.panduan.daftar.map((p) => (

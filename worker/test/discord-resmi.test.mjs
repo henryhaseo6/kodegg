@@ -75,7 +75,7 @@ test("pengumuman >30 hari masuk `lama` (hanya konfirmasi), bukan `aktif`", async
 });
 
 test("AoTR manual: kode permanen (WZINS, TERRA70K) tak divonis mati; kode berbatas waktu di pengumuman yang sama mati", () => {
-  const semua = pesanManual().filter((p) => p.game === "attack-on-titan-revolution"), aotr = semua.filter((p) => p.waktu < "2026-12-17T12:00:00Z");
+  const semua = pesanManual().filter((p) => p.game === "attack-on-titan-revolution" && !p.mati), aotr = semua.filter((p) => p.waktu < "2026-12-17T12:00:00Z");
   const { aktif, lama, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-17T12:00:00Z"), manual: aotr });
   const nama = (d) => d.map((k) => k.code).sort();
   assert.deepEqual(nama(mati), ["LIKES1M300K", "VISITS1B", "VISITS800M"]);
