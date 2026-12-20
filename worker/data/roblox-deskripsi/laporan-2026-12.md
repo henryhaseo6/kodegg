@@ -2484,3 +2484,29 @@ Catatan AI: Target 2M LIKES untuk kode baru bukan kode, jadi tidak diambil.
 
 **Tanpa kode & tanpa catatan (3):** Cook & Sell (berubah +9/−13 baris) · Destroy Grandma (berubah +2/−0 baris) · Redfield Elementary School (berubah +1/−2 baris)
 
+## 2026-12-20 00:14 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 4 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CITY** · Drink the Ocean — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **500KLIKES** · Last Letter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Drink the Ocean · 1992 pemain · [deskripsi](https://www.roblox.com/games/78209250473851/)
+Versi 2026-12-20 00:03 UTC · berubah +1/−1 baris
+  + `🎁 Use code CITY for +150 Pearls!`
+  − `🎁 Use code PETS for +150 Pearls!`
+Kode:
+- BARU · **CITY** — hadiah: +150 Pearls — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Last Letter · 189 pemain · [deskripsi](https://www.roblox.com/games/129866685202296/)
+Versi 2026-12-20 00:03 UTC · berubah +1/−1 baris
+  + `500KLIKES`
+  − `400KLIKES`
+Kode:
+- **500KMEMBERS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **500KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **450KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Daftar Codes tidak menyebut hadiah untuk tiap kode, sehingga kolom hadiah dikosongkan.
+
+**Tanpa kode & tanpa catatan (1):** Road to Area 51 (game baru dipantau / potret pertama)
+

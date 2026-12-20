@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T23:10:17.895Z",
+ "updatedAt": "2026-12-20T00:15:57.833Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -16,6 +16,22 @@
     "isi": {
      "id": "Selama 1 jam, semua pemain mendapat x2 Wins dan x2 Power, sementara Admin memunculkan lubang hitam raksasa. Boss baru VOID HYDRA juga hadir.",
      "en": "During the 1-hour event everyone gets x2 Wins and x2 Power, and the Admin summons a giant black hole. The new VOID HYDRA boss also appears."
+    }
+   }
+  ],
+  "1-anime-speed": [
+   {
+    "id": "1583514272628040219",
+    "waktu": "2026-12-18T16:00:22.867Z",
+    "url": "https://www.roblox.com/events/6650296818827657880",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Time Stop, 3 Revives gratis, dan NINJA Pack baru",
+     "en": "Time Stop update, 3 free Revives, and new NINJA Pack"
+    },
+    "isi": {
+     "id": "Time Stop kini ditingkatkan dan pemain mendapat 3 Revives gratis. NINJA Pack baru bisa ditemukan di dalam game, bersama perbaikan bug dan peningkatan lainnya.",
+     "en": "Time Stop has been improved and players get 3 free Revives. The new NINJA Pack can be discovered in-game, along with bug fixes and other improvements."
     }
    }
   ],
@@ -48,6 +64,22 @@
     "isi": {
      "id": "Update 5 bertajuk Return to Naruto menghadirkan World 6 dan PVP, tempat pemain menantang pemain lain dan menguji jutsu favorit mereka dalam pertarungan.",
      "en": "Update 5, titled Return to Naruto, brings World 6 and PVP, where players challenge other players and test their favorite jutsu in battle."
+    }
+   }
+  ],
+  "1-power-per-click": [
+   {
+    "id": "1583861615500181614",
+    "waktu": "2026-12-19T15:00:35.861Z",
+    "url": "https://www.roblox.com/events/6182735468986237561",
+    "jenis": "event",
+    "judul": {
+     "id": "ADMIN ABUSE Natal pada Sabtu 19 Desember",
+     "en": "ADMIN ABUSE Christmas event on Saturday December 19"
+    },
+    "isi": {
+     "id": "Admin akan bergabung di setiap server pada Sabtu 19 Desember pukul 4 PM CET untuk acara Natal besar, berisi boost, kekacauan, dan kejutan bagi semua pemain yang hadir.",
+     "en": "The admin will join every server on Saturday December 19 at 4 PM CET for a big Christmas show with boosts, chaos and surprises for everyone who is there."
     }
    }
   ],
@@ -1365,6 +1397,22 @@
     }
    }
   ],
+  "heroes-battlegrounds": [
+   {
+    "id": "1583989968928932975",
+    "waktu": "2026-12-19T23:30:37.703Z",
+    "url": "https://www.roblox.com/events/1746538244820042511",
+    "jenis": "update",
+    "judul": {
+     "id": "Gerakan baru One Man Army dan perubahan mode permainan",
+     "en": "New One Man Army move and gamemode changes"
+    },
+    "isi": {
+     "id": "One Man Army mendapat gerakan baru Ankle Breaker dan passive baru. Balance Split Ice Mastery diubah, mode permainan diperbarui, dan mode unranked baru ditambahkan.",
+     "en": "One Man Army gets the new Ankle Breaker move and a new passive. Split Ice Mastery balance is changed, gamemodes are overhauled, and a new unranked gamemode is added."
+    }
+   }
+  ],
   "hi3": [
    {
     "id": "1583448072577486909",
@@ -1411,6 +1459,22 @@
     "isi": {
      "id": "Story map kembali menjadi fokus utama, dengan item eksklusif di setiap map, mode arena baru, trader arena dengan rotasi mingguan, dan lobi OG Stillwater. Pembangunan base tidak diperlukan.",
      "en": "Story maps return as the main focus, with exclusive items on every map, a new arena mode, an arena trader with a weekly rotation, and the OG Stillwater lobby. Base building is not required."
+    }
+   }
+  ],
+  "ice-fishing-simulator": [
+   {
+    "id": "1582189243466362094",
+    "waktu": "2026-12-15T00:15:11.297Z",
+    "url": "https://www.roblox.com/events/2175913220754244163",
+    "jenis": "update",
+    "judul": {
+     "id": "Pembaruan Natal Ice Fishing Simulator dengan ikan dan toko baru",
+     "en": "Ice Fishing Simulator Christmas Update adds new catches and shop items"
+    },
+    "isi": {
+     "id": "Peta dihias untuk Natal dengan pertunjukan cahaya di tepi danau dan ikan Natal baru. Pemain bisa menghias pohon Natal, Christmas Shop memiliki perabot baru, dan Access serta Boombox diperbarui.",
+     "en": "The map is decorated for Christmas with a light show on the shore and a new Christmas fish. Players can decorate a Christmas tree, the Christmas Shop has new furnishings, and Access and Boombox were revamped."
     }
    }
   ],
@@ -1489,6 +1553,22 @@
     "isi": {
      "id": "Kizuna Update 4, yang disebut sebagai update terbesar sejauh ini, akan dirilis pada Sabtu, 12 Desember, pukul 6 PM EST.",
      "en": "Kizuna Update 4, described as the biggest update so far, will be released on Saturday, 12 December, at 6 PM EST."
+    }
+   }
+  ],
+  "last-letter": [
+   {
+    "id": "1583982291821900642",
+    "waktu": "2026-12-19T23:00:07.338Z",
+    "url": "https://www.roblox.com/events/8016674335393710681",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 18: item eksklusif, Advent Calendar, dan map Christmas",
+     "en": "Update 18: exclusive items, Advent Calendar, and Christmas map"
+    },
+    "isi": {
+     "id": "Update 18 menambahkan item eksklusif, Advent Calendar, dan map Christmas. Info lebih lanjut akan diumumkan kemudian.",
+     "en": "Update 18 adds new exclusive items, an Advent Calendar, and a Christmas map. More info is coming soon."
     }
    }
   ],
@@ -1826,6 +1906,20 @@
   ],
   "power-lifters": [
    {
+    "id": "1583990015909544343",
+    "waktu": "2026-12-19T23:30:48.904Z",
+    "url": "https://www.roblox.com/events/3394731575561290392",
+    "jenis": "event",
+    "judul": {
+     "id": "Christmas Event: buka presents dan belanja dengan candy canes di Event Shop",
+     "en": "Christmas Event: open presents and spend candy canes in the Event Shop"
+    },
+    "isi": {
+     "id": "Buka presents untuk mendapatkan hadiah spesial. Candy canes bisa dipakai untuk membeli barang di Event Shop.",
+     "en": "Open presents to earn special rewards. Use candy canes to buy items in the Event Shop."
+    }
+   },
+   {
     "id": "1581460672397730268",
     "waktu": "2026-12-13T00:00:06.418Z",
     "url": "https://www.roblox.com/events/4365484574661280305",
@@ -2140,6 +2234,22 @@
     }
    }
   ],
+  "ride-an-egg": [
+   {
+    "id": "1583272747613008062",
+    "waktu": "2026-12-18T00:00:38.816Z",
+    "url": "https://www.roblox.com/events/6580786420978418229",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Santa's Gift Run berakhir 4 Januari",
+     "en": "Santa's Gift Run event ends 4 January"
+    },
+    "isi": {
+     "id": "Pemain mengumpulkan kotak hadiah di lobby dan mengantarkannya ke Santa's Tree. Tersedia 6 telur Christmas terbatas, 24 hewan peliharaan bertema Natal, Candy Canes untuk toko, dan kalender 12 hari.",
+     "en": "Players collect gift boxes in the lobby and deliver them to Santa's Tree. Rewards include 6 limited Christmas eggs, 24 festive pets, Candy Canes for the shop, and a 12-day calendar."
+    }
+   }
+  ],
   "ride-storm": [
    {
     "id": "1583906882412847102",
@@ -2169,6 +2279,22 @@
     "isi": {
      "id": "RIVALS ikut Giftsplosion Roblox. Selesaikan tugas event khusus untuk membuka hadiah gratis dan mendapatkan badge event.",
      "en": "RIVALS is joining Roblox's Giftsplosion. Complete special event tasks to unlock free rewards and earn the event badge."
+    }
+   }
+  ],
+  "road-to-area-51": [
+   {
+    "id": "1583967317292630378",
+    "waktu": "2026-12-19T22:00:37.132Z",
+    "url": "https://www.roblox.com/events/6160650757082317473",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal Road to Area 51 dengan misi harian dan kelas baru",
+     "en": "Road to Area 51 Christmas event with daily quests and new classes"
+    },
+    "isi": {
+     "id": "Event Natal menghadirkan misi harian untuk hadiah stempel, Advent Calendar, dan SNOWFLAKE TOKENS dari musuh Natal untuk memutar roda hadiah terbatas. Ada 3 kelas baru: foreman, hotshot, dan astronaut.",
+     "en": "The Christmas event adds daily quests for stamp rewards, an Advent Calendar, and limited-time SNOWFLAKE TOKENS from Christmas enemies for the reward wheel. The three new classes are foreman, hotshot, and astronaut."
     }
    }
   ],
@@ -2762,6 +2888,22 @@
     "isi": {
      "id": "Hangar Tower menurunkan jet dan pasukan dari atas, termasuk Iron Clad MK 3, Rail Troopers eksklusif, dan GDA orbital gunship. Ada 9 jenis unit jet yang bisa dikirim.",
      "en": "Hangar Tower deploys jets and troops from above, including the Iron Clad MK 3, exclusive Rail Troopers, and a GDA orbital gunship. Nine types of jet units can be sent in."
+    }
+   }
+  ],
+  "towers-of-fortune": [
+   {
+    "id": "1583967379711923874",
+    "waktu": "2026-12-19T22:00:52.014Z",
+    "url": "https://www.roblox.com/events/8641710948771562141",
+    "jenis": "update",
+    "judul": {
+     "id": "Kelas Spear dan Axe dirilis di Towers of Fortune",
+     "en": "Spear and Axe classes released in Towers of Fortune"
+    },
+    "isi": {
+     "id": "Kelas Spear dan Axe sudah dirilis. Pemain bisa mendapatkan kesempatan memutar kelas baru melalui spins.",
+     "en": "The Spear and Axe classes have been released. Players can get a chance to roll the new classes through spins."
     }
    }
   ],
@@ -3407,6 +3549,24 @@
   "1583604905552612230": "d94af2439871",
   "1583891774907591276": "f768b51c8337",
   "1582135100148303177": "a0c67ba450a8",
-  "1583070626338311229": "1bdbfa528176"
+  "1583070626338311229": "1bdbfa528176",
+  "1583967317292630378": "795c68d9a7cc",
+  "1583990015909544343": "79d6d02f6be5",
+  "1583967379711923874": "0ad7427b3c61",
+  "1583650262739408635": "b256135948bf",
+  "1583989968928932975": "40a39454f7ff",
+  "1583877846421007257": "46c59ac4a357",
+  "1581779048274146948": "a15d4fa020e4",
+  "1583650140504352570": "4afa1c7d828f",
+  "1582902847060709906": "003fe7786fae",
+  "1582668605030692806": "34357600e763",
+  "1582189243466362094": "7fee2e8954d5",
+  "1583455143742913410": "92e3663e11ac",
+  "1583680492602128641": "3fa12e828932",
+  "1583514272628040219": "5f3153369dfd",
+  "1583559686777640653": "0012c919c9d5",
+  "1583861615500181614": "212cc714a8a7",
+  "1583272747613008062": "3f2baa85310f",
+  "1583982291821900642": "83d0cfb18247"
  }
 }
