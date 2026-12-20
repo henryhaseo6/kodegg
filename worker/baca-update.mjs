@@ -30,12 +30,18 @@ import { poinCatatan } from "./src/catatan-basi.mjs";
 import { bacaSitus } from "./src/situs-resmi.mjs";
 import { bacaEvent } from "./src/event-roblox.mjs";
 import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
+import { hanyaKode, tulisEntri } from "./src/entri-update.mjs";
 import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const OUT = resolve(DATA, "update-resmi.json");
 export const MODEL = "claude-haiku-5-5";
 const HARGA = { masuk: 0.1, keluar: 0.5 }; // USD per 1 juta token (platform.claude.com, 18 Des 2026)
+// Entri halaman Update (src/entri-update.mjs). Diadu 20 Des 2026 pada 17 update yang teks resminya
+// publik: Sonnet paling tepat dan lengkap (±$0.026 per game per run), Haiku 11× lebih murah tapi
+// masih salah menerjemahkan istilah ("goal" kosmetik jadi "gol"). Harga per 1 juta token ikut modelnya.
+export const MODEL_ENTRI = "claude-sonnet-5-5";
+const HARGA_ENTRI = { masuk: 2, keluar: 10 };
 const MAKS = 60; // pengumuman per run; sisanya jam berikutnya
 const MAKS_EVENT = 36; // di antaranya dari event Roblox, supaya Discord & situs resmi tak tersisih
 const PER_PANGGILAN = 12;
@@ -113,6 +119,26 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
   return r;
 }
 
+/** Entri halaman Update untuk semua game berhalaman yang punya pengumuman baru, tiga game sekaligus. */
+export async function tulisSemua(client, calon, { lama = {}, catatan = {}, nama = {}, kode = {}, log = console.log } = {}) {
+  const total = { update: [], dibaca: {}, gagal: [], masuk: 0, keluar: 0 };
+  const antre = [...Map.groupBy(calon, (x) => x.game)];
+  await Promise.all([1, 2, 3].map(async () => {
+    for (let g; (g = antre.shift());) {
+      const [game, pesan] = g;
+      try {
+        const r = await tulisEntri(client, { model: MODEL_ENTRI, game, nama: nama[game] ?? game, bot: lama[game] ?? [], tangan: catatan[game]?.update ?? [], pesan, kode });
+        total.update.push(...r.update); total.gagal.push(...r.gagal); Object.assign(total.dibaca, r.dibaca);
+        total.masuk += r.masuk; total.keluar += r.keluar;
+        for (const t of r.ditahan) log(`  entri ditahan — ${t}`);
+      } catch (e) {
+        log(`::warning title=Entri update gagal::${game}: ${String(e.message ?? e).slice(0, 160)} — dicoba lagi run berikutnya`);
+      }
+    }
+  }));
+  return total;
+}
+
 const keluar = async (o) => { if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${v}\n`).join("")); };
 
 async function main() {
@@ -156,20 +182,29 @@ async function main() {
     if (hitung) return keluar({ calon: calon.length });
     if (!calon.length) return; // umur & hapusan dibereskan run tiap jam
   }
+  const permanen = new Set(gameBerhalaman());
   let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);
   else if (calon.length) {
     const { default: Anthropic } = await import("@anthropic-ai/sdk");
     const nama = Object.fromEntries(calon.map((x) => [x.game, roblox[x.game]?.name ?? GAMES[x.game]?.name ?? x.game]));
     const kode = Object.fromEntries(semua.filter(({ p }) => p.kode?.length).map(({ p }) => [p.id, p.kode.map((k) => k.code)]));
-    r = await ringkas(new Anthropic({ maxRetries: 2, timeout: 90_000 }), calon.slice(0, cepat ? MAKS_CEPAT : MAKS), { tercatat: lama.update, nama, kode });
+    const client = new Anthropic({ maxRetries: 2, timeout: 180_000 }), jatah = calon.slice(0, cepat ? MAKS_CEPAT : MAKS);
+    // Game dengan halaman Update sendiri: entri lengkap. Yang tak lolos pagar ikut ringkasan singkat.
+    const cumaKode = jatah.filter((x) => permanen.has(x.game) && hanyaKode(x.teks, kita.get(x.game)));
+    const lengkap = await tulisSemua(client, jatah.filter((x) => permanen.has(x.game) && !cumaKode.includes(x)), { lama: lama.update, catatan, nama, kode });
+    r = await ringkas(client, [...jatah.filter((x) => !permanen.has(x.game)), ...lengkap.gagal], { tercatat: lama.update, nama, kode });
+    r.update.push(...lengkap.update);
+    Object.assign(r.dibaca, lengkap.dibaca, Object.fromEntries(cumaKode.map((x) => [x.id, x.sidik])));
+    r.lengkap = lengkap;
     if (r.galat) console.log(`::warning title=Update resmi::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
   }
   if (cepat && !Object.keys(r.dibaca).length) return keluar({ tayang: 0 }); // API tak menjawab: jangan menyimpan apa pun
-  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen: new Set(gameBerhalaman()) }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
+  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const tayang = r.update.filter((u) => u.judul);
   console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${((r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6).toFixed(4)}`);
-  for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}] ${u.judul.id}`);
+  if (r.lengkap?.masuk) console.log(`Entri halaman Update: ${r.lengkap.update.length} entri, ${r.lengkap.gagal.length} pesan diserahkan ke ringkasan singkat · ${r.lengkap.masuk} token masuk, ${r.lengkap.keluar} keluar ≈ $${((r.lengkap.masuk * HARGA_ENTRI.masuk + r.lengkap.keluar * HARGA_ENTRI.keluar) / 1e6).toFixed(4)}`);
+  for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}]${u.rincian ? ` ${u.rincian.id.length} poin` : ""} ${u.judul.id}`);
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...isi }, null, 1) + "\n");
   if (cepat) return keluar({ tayang: tayang.length });

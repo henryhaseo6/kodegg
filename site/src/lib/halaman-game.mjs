@@ -29,8 +29,21 @@ export function gabungRiwayat(catatan, otomatis, now = Date.now()) {
   const auto = (otomatis ?? [])
     .filter((u) => u.judul?.id && u.judul?.en && Date.parse(u.waktu) > batas)
     .filter((u) => u.jenis !== "jadwal" || (u.sampai ? Date.parse(`${u.sampai}T23:59:59Z`) : Date.parse(u.waktu) + 3 * 864e5) > now)
-    .map((u) => ({ waktu: u.waktu, url: u.url, kode: [], jenis: u.jenis, id: [u.judul.id, u.isi.id], en: [u.judul.en, u.isi.en], otomatis: true }));
-  return [...auto, ...tulis].sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu));
+    .map((u) => ({
+      waktu: u.waktu, url: u.url, kode: u.kode ?? [], jenis: u.jenis, id: [u.judul.id, u.isi.id], en: [u.judul.en, u.isi.en], otomatis: true,
+      ...(u.besar ? { besar: true } : {}), ...(u.rincian ? { rincian: u.rincian } : {}), // worker/src/entri-update.mjs
+    }));
+  const semua = [...auto, ...tulis].sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu));
+  // Penanda #tautan: nama update bisa berulang ("WINTER UPDATE" tiap tahun). Yang tertua memakai
+  // penanda polos, jadi tautan yang sudah beredar tak pernah berpindah.
+  const pakai = new Set();
+  return semua.reverse().map((u) => {
+    const dasar = jangkar(u.en[0]) || `update-${u.waktu.slice(0, 10)}`;
+    let j = dasar;
+    for (let n = 2; pakai.has(j); n++) j = `${dasar}-${n}`;
+    if (u.besar) pakai.add(j);
+    return { ...u, jangkar: j };
+  }).reverse();
 }
 
 export const riwayatGame = async (id, now = Date.now()) => gabungRiwayat(catatanGame(id), await semuaUpdateGame(id), now);

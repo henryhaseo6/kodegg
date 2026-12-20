@@ -18,7 +18,7 @@ export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
 const TUNGGU_NYASAR_MS = 60 * 60e3; // kode di channel update baru dilaporkan sesudah sejam
 const SIMPAN_HARI = 45; // cukup yang terbaru, kecuali game yang punya halaman Update sendiri
 const MAKS_PER_GAME = 8;
-const TEKS_MAKS = 4000;
+const TEKS_MAKS = 9000; // update log terpanjang yang pernah dipasang: Ascendia Online, 7.067 huruf
 
 export const sidik = (teks) => createHash("sha1").update(String(teks)).digest("hex").slice(0, 12);
 export const waktuId = (id) => Number(BigInt(id) >> 22n) + 1420070400000;
@@ -151,13 +151,19 @@ export function perluDibaca({ versi = 1, dibaca = {}, update = {} } = {}) {
   return Object.fromEntries(Object.entries(dibaca).filter(([id]) => !ulang.has(id)));
 }
 
+// "5x event" → "event 5x", "jersey rolls" → "jersey roll": susunannya ikut bahasa Indonesia, tapi
+// semua katanya masih ada, jadi tak ada yang diterjemahkan.
+const semuaKata = (istilah, teks) => { const ada = new Set(teks.match(/[\p{L}\p{N}]+/gu) ?? []); return (istilah.match(/[\p{L}\p{N}]+/gu) ?? []).every((k) => ada.has(k) || ada.has(k.replace(/s$/, "")) || ada.has(`${k}s`)); };
+
 /**
  * Pagar ringkasan: ditolak bila memuat angka atau istilah yang tak ada di teks aslinya, waktu
  * relatif, terlalu panjang, kosong, atau menyelipkan tautan. → { ok, alasan?, isi? }
  */
 export function periksa(h, teks, { kode = [] } = {}) {
   const x = { judul: { id: bersih(h.judul_id), en: bersih(h.judul_en) }, isi: { id: bersih(h.isi_id), en: bersih(h.isi_en) } };
-  const semua = [x.judul.id, x.judul.en, x.isi.id, x.isi.en];
+  // Poin rincian (halaman Update, entri-update.mjs) diperiksa dengan pagar yang sama.
+  const poin = (h.rincian ?? []).map((r) => ({ id: bersih(r.id), en: bersih(r.en) }));
+  const semua = [x.judul.id, x.judul.en, x.isi.id, x.isi.en, ...poin.flatMap((r) => [r.id, r.en])];
   const tolak = (alasan) => ({ ok: false, alasan });
   if (semua.some((s) => s.length < 4)) return tolak("judul atau isi kosong");
   if (x.judul.id.length > 90 || x.judul.en.length > 90 || x.isi.id.length > 360 || x.isi.en.length > 360) return tolak("terlalu panjang");
@@ -171,8 +177,8 @@ export function periksa(h, teks, { kode = [] } = {}) {
   for (const s of semua) { const w = waktuRelatif(s, h.istilah); if (w) return tolak(`waktu relatif "${w}", tulis tanggalnya atau jangan sebut waktunya`); }
   // Istilah yang dipakai di versi Inggris harus tertulis sama di versi Indonesia (18 Des 2026:
   // "Holy Flower Fairy Selection Pool" sempat jadi "Pool Pemilihan Holy Flower Fairy").
-  const en = rata(`${x.judul.en} \n ${x.isi.en}`), indo = rata(`${x.judul.id} \n ${x.isi.id}`);
-  for (const i of h.istilah ?? []) if (/\s/.test(rata(i)) && en.includes(rata(i)) && !indo.includes(rata(i))) return tolak(`istilah "${i}" diterjemahkan di versi Indonesia`);
+  const en = rata([x.judul.en, x.isi.en, ...poin.map((r) => r.en)].join(" \n ")), indo = rata([x.judul.id, x.isi.id, ...poin.map((r) => r.id)].join(" \n "));
+  for (const i of h.istilah ?? []) if (/\s/.test(rata(i)) && en.includes(rata(i)) && !indo.includes(rata(i)) && !semuaKata(rata(i), indo)) return tolak(`istilah "${i}" diterjemahkan di versi Indonesia`);
   return { ok: true, isi: x };
 }
 

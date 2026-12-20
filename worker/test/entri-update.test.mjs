@@ -1,0 +1,100 @@
+// Entri halaman Update yang ditulis API: pagar fakta, melengkapi entri lama, dan tak pernah menyentuh tulisan tangan.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { bahanEntri, BUTIR_MAKS, hanyaKode, namaAsing, periksaEntri, PETUNJUK_ENTRI, SKEMA_ENTRI, tulisEntri } from "../src/entri-update.mjs";
+
+const TEKS = "WINTER UPDATE is out! New map: Frozen Harbor. Yeti Boss spawns every 30 minutes and drops the Ice Rod. Event runs until 8 January 2027. Fixed trading bugs.";
+const E = (x = {}) => ({
+  dari: ["1"], lanjutan: "", jenis: "update", besar: true, judul_id: "WINTER UPDATE", judul_en: "WINTER UPDATE",
+  isi_id: "Frozen Harbor jadi map baru, dan Yeti Boss muncul di sana.", isi_en: "Frozen Harbor is the new map, and the Yeti Boss spawns there.",
+  rincian: [{ id: "Yeti Boss: muncul setiap 30 menit dan bisa drop Ice Rod", en: "Yeti Boss: spawns every 30 minutes and can drop the Ice Rod" }, { id: "Event: sampai 8 Januari 2027", en: "Event: until 8 January 2027" }],
+  sampai: "2027-01-08", istilah: ["Frozen Harbor", "Yeti Boss", "Ice Rod"], ...x,
+});
+const P = (id, teks = TEKS, menit = 0) => ({ id, game: "x", waktu: new Date(Date.parse("2026-12-20T10:00:00Z") + menit * 6e4).toISOString(), url: `https://discord.com/channels/1/2/${id}`, teks, sidik: `s${id}` });
+/** Claude palsu: tiap panggilan mengambil jawaban berikutnya; permintaannya dicatat. */
+const palsu = (...jawaban) => {
+  const minta = [];
+  return { minta, messages: { create: async (o) => { minta.push(JSON.parse(o.messages[0].content)); const j = jawaban.shift(); return j === null ? { stop_reason: "refusal", content: [], usage: {} } : { stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 5 }, content: [{ type: "text", text: JSON.stringify({ entri: j }) }] }; } } };
+};
+const jalan = (client, x = {}) => tulisEntri(client, { model: "m", game: "x", nama: "Game X", pesan: [P("1")], ...x });
+
+test("entri yang benar lolos, rinciannya sama panjang di dua bahasa", () => {
+  const c = periksaEntri(E(), TEKS);
+  assert.ok(c.ok, c.alasan);
+  assert.equal(c.isi.rincian.id.length, c.isi.rincian.en.length);
+  assert.equal(c.isi.besar, true);
+  assert.equal(periksaEntri(E({ jenis: "jadwal" }), TEKS).isi.besar, undefined, "jadwal tak pernah besar");
+  assert.equal(periksaEntri(E({ isi_id: "Frozen Harbor — map baru dengan Yeti Boss." }), TEKS).isi.isi.id, "Frozen Harbor, map baru dengan Yeti Boss.");
+});
+
+test("fakta yang tak ada di pengumuman ditolak, juga di dalam poin", () => {
+  const tolak = (x, pola, opsi) => { const c = periksaEntri(E(x), TEKS, opsi); assert.equal(c.ok, false, JSON.stringify(x)); assert.match(c.alasan, pola); };
+  const satu = (id, en) => ({ rincian: [{ id, en }] });
+  tolak(satu("Yeti Boss: muncul setiap 45 menit", "Yeti Boss: spawns every 45 minutes"), /angka 45/);
+  tolak(satu("Drop: Ice Rod dan Frost Crown", "Drops: the Ice Rod and Frost Crown"), /nama "Frost"/);
+  tolak(satu("Yeti Boss: muncul besok", "Yeti Boss: spawns tomorrow"), /waktu relatif/);
+  tolak(satu("Boss baru tanpa label", "A new boss with no label"), /tanpa label/);
+  tolak(satu("Kode: pakai YETI30", "Code: use YETI30"), /YETI30|angka 30|nama/, { kode: ["YETI30"] });
+  tolak({ rincian: Array.from({ length: BUTIR_MAKS + 1 }, () => ({ id: "Map: Frozen Harbor", en: "Map: Frozen Harbor" })) }, /lebih dari/);
+  tolak({ isi_id: "Pelabuhan Beku jadi map baru.", isi_en: "Frozen Harbor is the new map." }, /diterjemahkan/);
+  tolak({ judul_id: "A".repeat(61) }, /judul/);
+});
+
+test("judul dirapikan; susunan istilah boleh ikut bahasa Indonesia; pesan yang cuma kode dilewati", () => {
+  assert.equal(periksaEntri(E({ judul_id: "WINTER UPDATE IS LIVE!", judul_en: "WINTER UPDATE!" }), TEKS).isi.judul.id, "WINTER UPDATE");
+  const x = { isi_id: "Event 5x berhenti sesudah update.", isi_en: "The 5x event stops after the update.", rincian: [], istilah: ["5x event"] };
+  assert.ok(periksaEntri(E(x), `${TEKS} The 5x event will stop after the update.`).ok);
+  const k = new Map([["pixelmas", "aktif"], ["rush", "arsip"]]);
+  assert.ok(hanyaKode("PIXELMAS - 50K gems, 15,000 ORE. LEVEL REQ: 25", k) && hanyaKode("New Code: RUSH!", k));
+  assert.ok(!hanyaKode("Added Monarch Race; Rebalanced Floor 3", k) && !hanyaKode(`PIXELMAS UPDATE ${"x".repeat(220)}`, k) && !hanyaKode("PIXELMAS", undefined));
+});
+
+test("nama: awal kalimat, bentuk jamak, dan bulan bukan nama asing", () => {
+  assert.equal(namaAsing("Defeat the Yeti Boss. Ice Rods drop in January", "yeti boss ice rod"), null);
+  assert.equal(namaAsing("Beat Krampus near the Grotto", "krampus"), "Grotto");
+});
+
+test("ditolak pagar → dicoba sekali lagi dengan alasannya; tetap gagal → diserahkan ke ringkasan singkat", async () => {
+  const salah = E({ isi_en: "Frozen Harbor is the new map for 99 players." });
+  const a = palsu([salah], [E()]), r = await jalan(a);
+  assert.match(a.minta[1].perbaiki, /angka 99/);
+  assert.deepEqual([r.update.length, r.gagal.length, r.dibaca], [1, 0, { 1: "s1" }]);
+  const b = await jalan(palsu([salah], [salah]));
+  assert.deepEqual([b.update.length, b.gagal.map((p) => p.id), b.dibaca], [0, ["1"], {}]);
+  const c = await jalan(palsu(null));
+  assert.deepEqual([c.update.length, c.gagal.length, c.dibaca], [0, 1, {}], "tak terjawab → tak dianggap sudah dibaca");
+});
+
+test("beberapa pesan jadi satu entri; yang tak layak dianggap sudah dibaca; kode dari pembaca kode", async () => {
+  const pesan = [P("1"), P("2", "Hotfix: the Yeti Boss no longer despawns.", 20), P("3", "Vote for the next map!", 30)];
+  const r = await jalan(palsu([E({ dari: ["1", "2"] })]), { pesan, kode: { 2: ["SORRY1"] } });
+  assert.deepEqual([r.update.length, r.update[0].id, r.update[0].waktu, r.update[0].kode, r.update[0].url], [1, "1", pesan[0].waktu, ["SORRY1"], pesan[0].url]);
+  assert.deepEqual(Object.keys(r.dibaca), ["1", "2", "3"]);
+  const d = await jalan(palsu([E({ dari: ["1", "1", "99"] }), E({ dari: ["1"] })]));
+  assert.equal(d.update.length, 1, "satu pesan tak dipakai dua entri, dan ID karangan diabaikan");
+});
+
+test("pesan susulan melengkapi entri bot: ID, tanggal, dan fakta lamanya tetap", async () => {
+  const lama = { id: "9", waktu: "2026-12-19T00:00:00.000Z", url: "https://www.roblox.com/events/9", jenis: "event", besar: true, sampai: "2027-01-08", kode: ["AWAL1"], judul: { id: "WINTER UPDATE", en: "WINTER UPDATE" }, isi: { id: "Hadiah 250 Coins.", en: "A gift of 250 Coins." } };
+  const r = await jalan(palsu([E({ lanjutan: "9", besar: false, sampai: "", rincian: [{ id: "Hadiah: 250 Coins", en: "Gift: 250 Coins" }] })]), { bot: [lama] });
+  const [u] = r.update;
+  assert.deepEqual([u.id, u.waktu, u.besar, u.sampai, u.kode, u.url], ["9", lama.waktu, true, "2027-01-08", ["AWAL1"], "https://discord.com/channels/1/2/1"]);
+  const x = await jalan(palsu([E({ lanjutan: "id-karangan" })]));
+  assert.equal(x.update[0].id, "1", "lanjutan ke entri yang tak ada → entri baru");
+});
+
+test("tulisan tangan ikut sebagai pembanding tanpa ID, jadi tak bisa dijadikan sasaran", () => {
+  const tangan = [{ waktu: "2026-12-19T12:00:00Z", id: ["A", "a"], en: ["A", "a"], rincian: { id: ["X: y"], en: ["X: y"] }, besar: true }];
+  const bot = [{ id: "5", waktu: "2026-12-20T01:00:00Z", judul: { id: "B" }, isi: { id: "b" } }, { id: "4", waktu: "2026-12-18T01:00:00Z", judul: { id: "C" }, isi: { id: "c" } }];
+  const b = bahanEntri({ bot, tangan, pesan: [P("1")], nama: "Game X" });
+  assert.deepEqual(b.tercatat.map((t) => [t.id, t.judul]), [["5", "B"], [undefined, "A"]], "entri bot yang sudah tercakup tulisan tangan tak ikut");
+  assert.equal(b.contoh.length, 1);
+  assert.deepEqual(Object.keys(b.pesan[0]), ["id", "waktu", "teks"]);
+});
+
+test("petunjuk & skema sejalan", () => {
+  const k = SKEMA_ENTRI.properties.entri.items;
+  assert.deepEqual(Object.keys(k.properties).sort(), [...k.required].sort());
+  assert.ok(!k.properties.jenis.enum.includes("lain"));
+  assert.ok(PETUNJUK_ENTRI.includes(`sampai ${BUTIR_MAKS} poin`));
+});
