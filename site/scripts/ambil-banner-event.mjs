@@ -6,12 +6,12 @@
 // server sendiri (CLAUDE.md: jangan bergantung pihak ketiga) dan menaut ke event aslinya. Infografik,
 // peta, dan tier list dari Discord developer TIDAK diambil. Dijalankan tangan, bukan saat build.
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import { semuaCatatan } from "../src/lib/catatan.mjs";
-import { eventTerdekat } from "../src/lib/banner-event.mjs";
+import { berkasBanner, berkasBaru, eventTerdekat, gabungBanner } from "../src/lib/banner-event.mjs";
 
 // Gambar teaser yang isinya cuma tanda tanya (Fish It! Natal, Throw An Egg Into Space): tak ada gunanya.
 const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973", "6336393941524546147", "1478826497006109228", "8612731981660291670"]);
@@ -40,10 +40,10 @@ for (const [id, c] of semuaCatatan()) {
     if (!(kursor = hal.nextPageCursor)) break;
   }
   const cocok = c.update.filter((u) => u.besar).map((u) => [u, eventTerdekat(event.filter((e) => !KALAH.has(String(e.id))), u.waktu)]).filter(([, e]) => e?.thumbnails?.length && !LEWATI.has(String(e.id)));
-  rmSync(join(SITUS, "public/assets/event", id), { recursive: true, force: true }); delete peta[id];
-  if (!cocok.length) { console.log(`${id}: tak ada banner`); continue; }
+  const lama = peta[id] ?? {}, besar = new Set(c.update.filter((u) => u.besar).map((u) => u.waktu));
+  if (!cocok.length && !Object.keys(lama).length) { console.log(`${id}: tak ada banner`); continue; }
   const media = cocok.map(([, e]) => [...e.thumbnails].sort((a, b) => a.rank - b.rank)[0].mediaId);
-  const url = new Map((await ambil(`https://thumbnails.roblox.com/v1/assets?assetIds=${[...new Set(media)].join(",")}&size=768x432&format=Png`)).data.filter((x) => x.state === "Completed").map((x) => [x.targetId, x.imageUrl]));
+  const url = new Map(!media.length ? [] : (await ambil(`https://thumbnails.roblox.com/v1/assets?assetIds=${[...new Set(media)].join(",")}&size=768x432&format=Png`)).data.filter((x) => x.state === "Completed").map((x) => [x.targetId, x.imageUrl]));
   const dir = join(SITUS, "public/assets/event", id), hasil = {}, sudah = new Set(); let byte = 0;
   mkdirSync(dir, { recursive: true });
   for (const [i, [u, e]] of cocok.entries()) {
@@ -53,10 +53,14 @@ for (const [id, c] of semuaCatatan()) {
     const sidik = createHash("sha1").update(webp).digest("hex");
     if (sudah.has(sidik)) continue; // developer kadang memakai gambar yang sama untuk beberapa event
     sudah.add(sidik);
-    writeFileSync(join(dir, `${e.id}.webp`), webp); byte += webp.length;
-    hasil[u.waktu] = { event: String(e.id), judul: e.title.trim() };
+    const berkas = berkasBaru(lama, String(e.id), u.waktu);
+    writeFileSync(join(dir, `${berkas ?? e.id}.webp`), webp); byte += webp.length;
+    hasil[u.waktu] = { event: String(e.id), ...(berkas ? { berkas } : {}), judul: e.title.trim() };
   }
-  peta[id] = hasil;
-  console.log(`${id}: ${Object.keys(hasil).length} banner, ${Math.round(byte / 1024)} KB`);
+  const semua = gabungBanner(lama, hasil, besar, new Set([...LEWATI, ...KALAH]));
+  const terpakai = new Set(Object.values(semua).map((b) => `${berkasBanner(b)}.webp`));
+  for (const f of readdirSync(dir)) if (!terpakai.has(f)) rmSync(join(dir, f));
+  if (terpakai.size) peta[id] = semua; else { delete peta[id]; rmSync(dir, { recursive: true, force: true }); }
+  console.log(`${id}: ${terpakai.size} banner (${Object.keys(hasil).length} diambil, ${Math.round(byte / 1024)} KB)`);
 }
 writeFileSync(PETA, JSON.stringify(Object.fromEntries(Object.entries(peta).sort(([a], [b]) => a.localeCompare(b))), null, 1) + "\n");

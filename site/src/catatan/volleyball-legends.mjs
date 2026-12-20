@@ -18,7 +18,7 @@ export default {
       en: "Win rates for every style, the Christmas schedule, when each style was last back, pity, Masteries and controls.",
     },
   },
-  diperbarui: "2026-12-19T18:34:00Z",
+  diperbarui: "2026-12-20T03:11:00Z",
   ringkas: {
     id: "Volleyball Legends adalah game voli di Roblox dari Volleyball Game Group. Kamu memutar spin untuk mendapat style dan ability, lalu bertanding biasa atau di Ranked. Gamenya rilis Januari 2025 dengan nama Haikyuu Legends, dan sudah dikunjungi 4,3 miliar kali. Kodenya memberi lucky spin, dan baru bisa dipakai mulai level 15.",
     en: "Volleyball Legends is a volleyball game on Roblox by Volleyball Game Group. You use spins to get styles and abilities, then play casual matches or Ranked. It launched in January 2025 as Haikyuu Legends and has passed 4.3 billion visits. Its codes give lucky spins, and you need level 15 to use them.",
@@ -315,6 +315,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Volleyball Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-19T21:00:00Z", kode: [],
+      id: ["Hotfix 101.1.0", "Mag Pull yang terlanjur didapat sesudah ability itu keluar dari pool diganti menjadi LEAD FEET. Cek lagi di server baru."],
+      en: ["Hotfix 101.1.0", "Mag Pull rolls made after it left the pool are granted as LEAD FEET instead. Check again in a new server."] },
     { waktu: "2026-12-19T16:30:00Z", kode: ["UPDATE_101", "MERRY_CHRISTMAS", "LEAD_FEET_IS_BACK"], besar: true,
       rincian: {
         id: ["Style: TIMESKIP KYAMO dan TIMESKIP HINTO kembali sampai 23 Desember, dengan nametag Natal", "STYLOTRON: layar di lobby yang menunjukkan siapa yang kembali dan hitung mundur style berikutnya", "LEAD FEET: kembali menggantikan Mag Pull sampai 9 Januari", "2X Lucky: tanpa henti sampai 1 Januari, dengan pity SECRET turun dari 200 ke 100", "Bundle: Candy Cane, Christmas Delivery, dan Krampus, sampai 26 Desember"],

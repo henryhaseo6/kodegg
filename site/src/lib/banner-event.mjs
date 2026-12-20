@@ -10,10 +10,34 @@ export function eventTerdekat(event, waktu) {
   return (event ?? []).filter((e) => jarak(e) <= DEKAT_MS).sort((a, b) => jarak(a) - jarak(b))[0] ?? null;
 }
 
+/** Nama berkas sebuah banner (tanpa .webp). */
+export const berkasBanner = (b) => b.berkas ?? b.event;
+
+/**
+ * Developer bisa memakai ULANG satu event: Fish It! mengganti "NEW ENDGAME ROD" (6 Des 2026) jadi
+ * "CHRISTMAS - WEEK 2" (20 Des) dengan ID yang sama. Banner barunya butuh nama berkas sendiri, supaya
+ * yang lama tak tertimpa dan simpanan browser pengunjung tak menampilkan gambar lama. Murni.
+ */
+export function berkasBaru(lama, event, waktu) {
+  if (lama?.[waktu]?.event === event) return lama[waktu].berkas ?? null;
+  return Object.values(lama ?? {}).some((b) => b.event === event) ? `${event}-${waktu.slice(0, 10)}` : null;
+}
+
+/**
+ * Banner lama yang tak lagi diberikan API tetap disimpan selama update-nya masih update besar.
+ * `usang` = event-nya kini dipakai update lain, jadi tautannya tak dipasang lagi. Murni.
+ */
+export function gabungBanner(lama, baru, besar, buang = new Set()) {
+  const dipakai = new Set(Object.values(baru).map((b) => b.event));
+  const sisa = Object.entries(lama ?? {}).filter(([w, b]) => !baru[w] && besar.has(w) && !buang.has(b.event));
+  const semua = [...Object.entries(baru), ...sisa.map(([w, b]) => [w, dipakai.has(b.event) ? { ...b, usang: true } : b])];
+  return Object.fromEntries(semua.sort(([a], [b]) => b.localeCompare(a)));
+}
+
 let peta;
-/** @returns {{src:string, url:string, judul:string}|null} */
+/** @returns {{src:string, url:string|null, judul:string}|null} */
 export function bannerUpdate(game, waktu) {
   peta ??= (() => { try { return JSON.parse(readFileSync(resolve(process.cwd(), "src/data/banner-event.json"), "utf8")); } catch { return {}; } })();
   const b = peta[game]?.[waktu];
-  return b ? { src: `/assets/event/${game}/${b.event}.webp`, url: `https://www.roblox.com/events/${b.event}`, judul: b.judul } : null;
+  return b ? { src: `/assets/event/${game}/${berkasBanner(b)}.webp`, url: b.usang ? null : `https://www.roblox.com/events/${b.event}`, judul: b.judul } : null;
 }
