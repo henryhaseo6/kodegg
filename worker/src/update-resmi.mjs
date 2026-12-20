@@ -157,9 +157,10 @@ const semuaKata = (istilah, teks) => { const ada = new Set(teks.match(/[\p{L}\p{
 
 /**
  * Pagar ringkasan: ditolak bila memuat angka atau istilah yang tak ada di teks aslinya, waktu
- * relatif, terlalu panjang, kosong, atau menyelipkan tautan. → { ok, alasan?, isi? }
+ * relatif, terlalu panjang, kosong, atau menyelipkan tautan. `konteks` (chat sebelumnya) boleh jadi
+ * sumber nama, tapi tidak angka: angka lama bisa sudah basi. → { ok, alasan?, isi? }
  */
-export function periksa(h, teks, { kode = [] } = {}) {
+export function periksa(h, teks, { kode = [], konteks = "" } = {}) {
   const x = { judul: { id: bersih(h.judul_id), en: bersih(h.judul_en) }, isi: { id: bersih(h.isi_id), en: bersih(h.isi_en) } };
   // Poin rincian (halaman Update, entri-update.mjs) diperiksa dengan pagar yang sama.
   const poin = (h.rincian ?? []).map((r) => ({ id: bersih(r.id), en: bersih(r.en) }));
@@ -171,7 +172,7 @@ export function periksa(h, teks, { kode = [] } = {}) {
   const sumber = new Set(angka(teks));
   // "v9.2" dan "9.2" sama; "2026-12-17" terurai jadi 2026, 12, 17 oleh tanda hubungnya.
   for (const s of semua) for (const a of angka(s)) if (!sumber.has(a)) return tolak(`angka ${a} tak ada di pengumuman`);
-  const asli = rata(teks), keluaran = rata(semua.join(" \n "));
+  const asli = rata(`${teks}\n${konteks}`), keluaran = rata(semua.join(" \n "));
   for (const i of h.istilah ?? []) if (String(i).trim() && keluaran.includes(rata(i)) && !asli.includes(rata(i))) return tolak(`istilah "${i}" tak ada di pengumuman`);
   for (const k of kode) if (semua.some((s) => s.includes(k))) return tolak(`memuat kode ${k}`);
   for (const s of semua) { const w = waktuRelatif(s, h.istilah); if (w) return tolak(`waktu relatif "${w}", tulis tanggalnya atau jangan sebut waktunya`); }

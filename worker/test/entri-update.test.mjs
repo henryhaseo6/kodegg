@@ -83,6 +83,18 @@ test("pesan susulan melengkapi entri bot: ID, tanggal, dan fakta lamanya tetap",
   assert.equal(x.update[0].id, "1", "lanjutan ke entri yang tak ada → entri baru");
 });
 
+test("konteks channel: boleh jadi sumber nama, tidak boleh jadi sumber angka", async () => {
+  const p = { ...P("1", "It's back! Sorry for the wait."), sebelumnya: [{ waktu: "w", teks: "Ironworks is closed for repairs. Boss has 5000 health." }], terkait: [{ waktu: "w", teks: "Ironworks is a map" }] };
+  const e = (en, id) => E({ judul_id: "Ironworks dibuka lagi", judul_en: "Ironworks is open again", isi_id: id, isi_en: en, rincian: [], sampai: "", istilah: ["Ironworks"] });
+  const a = palsu([e("Ironworks can be played again.", "Ironworks bisa dimainkan lagi.")]), r = await jalan(a, { pesan: [p] });
+  assert.equal(r.update[0].judul.en, "Ironworks is open again");
+  assert.deepEqual(Object.keys(a.minta[0].pesan[0]), ["id", "waktu", "teks", "sebelumnya", "terkait"]);
+  const basi = e("Ironworks is back, and its boss has 5000 health.", "Ironworks kembali, dan boss-nya punya 5000 health.");
+  const b = palsu([basi], [basi]), s = await jalan(b, { pesan: [p] });
+  assert.match(b.minta[1].perbaiki, /angka 5000 tak ada di pengumuman/);
+  assert.equal(s.update.length, 0);
+});
+
 test("tulisan tangan ikut sebagai pembanding tanpa ID, jadi tak bisa dijadikan sasaran", () => {
   const tangan = [{ waktu: "2026-12-19T12:00:00Z", id: ["A", "a"], en: ["A", "a"], rincian: { id: ["X: y"], en: ["X: y"] }, besar: true }];
   const bot = [{ id: "5", waktu: "2026-12-20T01:00:00Z", judul: { id: "B" }, isi: { id: "b" } }, { id: "4", waktu: "2026-12-18T01:00:00Z", judul: { id: "C" }, isi: { id: "c" } }];
