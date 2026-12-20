@@ -17,6 +17,7 @@ import "../../../styles/gamepage.css";
 import CopyScript from "../../../components/CopyScript.astro";
 import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
+import SyaratRedeem from "../../../components/SyaratRedeem.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
@@ -320,6 +321,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
               </button>
             )}
           </div>
+          {g.redeemNote && semuaKode.length > 0 && <SyaratRedeem lang={lang} catatan={g.redeemNote} tempat="atas" />}
           {g.verifiedCount > 0 && (
             <p class="gp-legend"><b>VERIFIED</b> {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check) atau tertulis di deskripsi resmi game." : "= code also confirmed active by an editorial site (cross-check) or written in the game's official description."}</p>
           )}
@@ -396,21 +398,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
       <aside class="gp-side">
         <section class="gp-blk">
           <h2 class="gp-lbl">{id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`}</h2>
-          {g.redeemNote && (
-            /* SYARAT redeem — sebelum langkah: kalau tak dipenuhi, kode yang benar
-               & masih aktif pun ditolak. Label ikut jenisnya (SYARAT/CATATAN). */
-            <div class="gp-req gp-req-blk">
-              <b>{g.redeemNote.kind === "catatan" ? (id ? "CATATAN" : "NOTE") : (id ? "SYARAT" : "REQUIREMENT")}</b>
-              <span>{g.redeemNote[lang] ?? g.redeemNote.en}</span>
-              {Array.isArray(g.redeemNote.links) && g.redeemNote.links.length > 0 && (
-                <span class="gp-req-links">
-                  {g.redeemNote.links.map((l) => (
-                    <a href={l.url} target="_blank" rel="noopener nofollow">{l.label} ↗</a>
-                  ))}
-                </span>
-              )}
-            </div>
-          )}
+          {g.redeemNote && <SyaratRedeem lang={lang} catatan={g.redeemNote} tempat={semuaKode.length > 0 ? "samping" : "tetap"} />}
           <ol>{redeemSteps[lang].map((x) => <li>{x}</li>)}</ol>
           <p class="gp-note">{id ? "Kode Roblox umumnya case-sensitive — salin persis." : "Roblox codes are usually case-sensitive — copy exactly."}</p>
         </section>
