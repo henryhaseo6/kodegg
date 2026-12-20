@@ -3,6 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { bacaEvent, judulEvent, pilihGame, uraiEvent } from "../src/event-roblox.mjs";
 import { kodeNyasar, pilihCalon, waktuId } from "../src/update-resmi.mjs";
+import { kodeDariPengumuman } from "../src/discord-kode.mjs";
 import { jadwalTampil, waktuJadwal } from "../../site/src/lib/event-roblox.mjs";
 
 const NOW = Date.parse("2026-12-19T13:00:00Z"), JAM = 36e5;
@@ -77,4 +78,23 @@ test("API event: dimulai dari UMUR_BACA_HARI hari lalu, bukan dari event terlama
   const now = Date.parse("2026-12-19T17:00:00Z"), u = new URL(API(6931042565, now));
   assert.equal(u.searchParams.get("fromUtc"), new Date(now - UMUR_BACA_HARI * 864e5).toISOString());
   assert.match(u.pathname, /\/6931042565\//);
+});
+
+test("daftar 'Active Codes (level 10+)' terbaca utuh, dan kode arsip yang ditulis aktif lagi ikut dilaporkan", () => {
+  const teks = "7 New Cases\n\nActive Codes (level 10+)\n- FirstPerson: 5 spins\n- NewAura: 10 trait rerolls\n- Holiday2026: 10 trait rerolls\n- 130kLikes: 15 trait rerolls + 20 min 25% luck boost\n- 120kLikes: 15 trait rerolls + 20 min 25% luck boost";
+  const { kode } = kodeDariPengumuman(teks, { asal: "Roblox #event", waktu: "2026-12-19T18:00:21Z" });
+  assert.deepEqual(kode.map((k) => k.code), ["FirstPerson", "NewAura", "Holiday2026", "130kLikes", "120kLikes"]);
+  assert.equal(kode[1].reward, "10 trait rerolls");
+  const p = { id: "1", waktu: "2026-12-19T18:00:21Z", game: "csr", event: true, situs: true, kode };
+  const kita = new Map([["csr", new Map([["120klikes", "aktif"], ["130klikes", "arsip"], ["holiday2026", "arsip"]])]]);
+  kita.arsipPada = new Map([["csr:130klikes", Date.parse("2026-12-16T14:02:59Z")], ["csr:holiday2026", Date.parse("2026-12-20T09:00:00Z")]]);
+  const [n] = kodeNyasar([p], kita, { now: NOW });
+  assert.deepEqual(n.ragu.map((r) => r.code), ["FirstPerson", "NewAura", "130kLikes"], "yang diarsip SESUDAH event-nya mulai memang sudah mati");
+  assert.match(n.ragu[2].alasan, /MATI di arsip/);
+});
+
+test("kata biasa di daftar kode: hanya sesudah kode yang jelas dan dengan jumlah hadiah", () => {
+  const baca = (t) => kodeDariPengumuman(t, { asal: "Roblox #event", waktu: "2026-12-19T18:00:21Z" }).kode.map((k) => k.code);
+  assert.deepEqual(baca("Active Codes\n- Autumn26: 5 spins\n- Crownwood: 5 spins"), ["Autumn26", "Crownwood"]);
+  assert.deepEqual(baca("New Codes\n- Bosses: more coins from every fight\n- Autumn26: 5 spins"), ["Autumn26"]);
 });

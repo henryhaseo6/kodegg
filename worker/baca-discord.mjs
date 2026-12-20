@@ -51,11 +51,13 @@ const baca = async (p, awal) => {
 /** game → Map(kode huruf kecil → "aktif" | "arsip") dari data mobile & Roblox. */
 export async function kodeKita() {
   const peta = new Map();
+  peta.arsipPada = new Map(); // "game:kode" → ms masuk arsip (kode yang diumumkan lagi sesudahnya, lihat kodeNyasar)
   const catat = (c, status) => {
     if (!c?.game || typeof c.code !== "string") return;
     const m = peta.get(c.game) ?? new Map();
     const k = c.code.toLowerCase();
     if (m.get(k) !== "aktif") m.set(k, status);
+    if (status === "arsip") peta.arsipPada.set(`${c.game}:${k}`, Date.parse(c.expiredAt ?? "") || 0);
     peta.set(c.game, m);
   };
   const mobile = await baca(resolve(DATA, "codes.json"), { active: [], archive: [] });
