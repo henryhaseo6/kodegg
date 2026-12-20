@@ -1,0 +1,67 @@
+// AI membaca pengumuman Discord sebagai PEMBACA KODE KEDUA, lalu hasilnya dibandingkan dengan pembaca
+// aturan (src/kode-ai.mjs). Dijalankan sesudah baca-discord.mjs, di update-codes.yml dan
+// discord-cepat.yml. Hasil bacanya disimpan per pengumuman (data/kode-ai-discord.json), jadi tiap
+// pengumuman cukup dibayar sekali dan baca ulang tiap jam memakai hasil yang sama.
+//
+//   node worker/baca-kode-ai.mjs           → baca yang belum, terapkan ke data/discord-feed.json
+//   node worker/baca-kode-ai.mjs --hitung  → cuma menghitung (keluaran calon=N), tanpa API
+//
+// Tanpa ANTHROPIC_API_KEY, API gagal, atau biaya sudah di batas (src/biaya-ai.mjs) → hasil aturan
+// dipakai apa adanya. Tak pernah menggagalkan run.
+import { existsSync } from "node:fs";
+import { appendFile, readFile, writeFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { kenalSemua, kodeKita, kodeResmiBaru, pemicuCepat } from "./baca-discord.mjs";
+import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
+import { gabungKodeAi, susun } from "./src/gabung-berkas.mjs";
+import { bacaKodeAi, bandingkan, calonKodeAi } from "./src/kode-ai.mjs";
+
+const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
+// Diuji 20 Des 2026 atas 204 pengumuman yang jawabannya sudah pasti: Sonnet membaca 171 dari 175
+// kode, Haiku 150, keduanya tanpa kode karangan. ±$0.001 per pengumuman, dan cuma 3–6 sehari.
+export const MODEL = "claude-sonnet-5-5";
+const MAKS = 40;
+
+const baca = (f, awal) => readFile(resolve(DATA, f), "utf8").then(JSON.parse).catch(() => awal);
+const keluar = async (o) => { if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${v}\n`).join("")); };
+
+export async function jalankan({ client = null, hitung = false, log = console.log } = {}) {
+  const feed = await baca("discord-feed.json", null), teks = (await baca("discord-teks.json", {})).teks ?? {}, sudah = await baca("kode-ai-discord.json", { v: 1, hasil: {} });
+  if (!feed?.pesan) return keluar({ calon: 0 });
+  const calon = calonKodeAi(feed.pesan, teks, sudah.hasil).slice(0, MAKS);
+  if (hitung) { log(`AI pembaca kode: ${calon.length} pengumuman belum dibaca`); return keluar({ calon: calon.length }); }
+  if (!calon.length) { log("AI pembaca kode: tak ada pengumuman baru."); return; }
+  if (!client && !process.env.ANTHROPIC_API_KEY) { log(`::notice title=AI pembaca kode::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman memakai hasil aturan`); return; }
+  const model = modelBoleh(MODEL, bacaBiaya(DATA));
+  if (!model) { log("::notice title=AI pembaca kode::biaya API sudah di batas siklus ini — memakai hasil aturan"); return; }
+  if (!client) { const { default: Anthropic } = await import("@anthropic-ai/sdk"); client = new Anthropic({ maxRetries: 2, timeout: 60_000 }); }
+  const r = await bacaKodeAi(client, calon, { model, effort: "low" }), biaya = usd(model, r.masuk, r.keluar);
+  catatBiaya(DATA, "kode", biaya);
+  if (r.galat) log(`::warning title=AI pembaca kode::${String(r.galat.message ?? r.galat).slice(0, 200)} — memakai hasil aturan, dicoba lagi nanti`);
+  const kita = await kodeKita().catch(() => new Map()), kenal = kenalSemua(kita), kena = [];
+  const pesan = feed.pesan.map((p) => {
+    if (!r.hasil[p.id]) return p;
+    const q = bandingkan({ ...p, ai: undefined }, r.hasil[p.id], kenal.get(p.game), teks[p.id] ?? "");
+    kena.push(q);
+    const a = (p.kode ?? []).map((k) => k.code).join(), b = (q.kode ?? []).map((k) => k.code).join(), ra = (p.ragu ?? []).map((k) => k.code).join(), rb = (q.ragu ?? []).map((k) => k.code).join();
+    if (a !== b || ra !== rb) log(`  ≠ ${q.server ?? q.game} (${q.id}): kode ${a || "-"} → ${b || "-"} · ditahan ${ra || "-"} → ${rb || "-"}`);
+    return q;
+  });
+  if (kena.length) {
+    await writeFile(resolve(DATA, "kode-ai-discord.json"), susun(gabungKodeAi({ v: 1, hasil: { ...sudah.hasil, ...r.hasil } }, null)));
+    await writeFile(resolve(DATA, "discord-feed.json"), JSON.stringify({ ...feed, pesan }, null, 1) + "\n");
+  }
+  // Ada kode yang baru saja ditahan: deploy seketika di update-codes dilewati, karena deploy-situs
+  // membaca main yang belum memuat hasil ini. Kode lainnya tayang sesudah data run ini tersimpan.
+  const tertahan = kena.some((q) => (feed.pesan.find((p) => p.id === q.id).kode ?? []).some((k) => !q.kode.some((x) => x.code === k.code)));
+  if (tertahan && process.env.GITHUB_ENV) await appendFile(process.env.GITHUB_ENV, "DISCORD_KODE_BARU=0\n");
+  const kode = kodeResmiBaru(kena, kita).length, alasan = pemicuCepat(kena, kita);
+  log(`AI pembaca kode (${model}): ${kena.length} dari ${calon.length} pengumuman dibaca, ${kode} kode baru siap tayang, ${kena.reduce((n, p) => n + (p.ragu?.length ?? 0), 0)} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${biaya.toFixed(4)}`);
+  if (kena.length === calon.length) await keluar({ kode, picu: alasan.length ? "true" : "false" }); // ada yang tak terjawab → angka dari pembaca aturan tetap dipakai
+  return { kena, kode };
+}
+
+if (process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+  jalankan({ hitung: process.argv.includes("--hitung") }).catch((e) => console.log(`::warning title=AI pembaca kode gagal::${String(e.message ?? e).slice(0, 200)} — memakai hasil aturan`));
+}

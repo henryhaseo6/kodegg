@@ -25,6 +25,9 @@ import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { gabungTeks, susunTeks } from "./src/discord-teks.mjs";
+import { bandingkan } from "./src/kode-ai.mjs";
+import { pesanManual } from "./src/pengumuman-manual.mjs";
+import { sidik } from "./src/update-resmi.mjs";
 import { dariFollow, ditarik, lengkapiBerkas, petaNama, rapikanKotak, tanpaIsi } from "./src/kotak-masuk.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -76,6 +79,17 @@ export async function kodeKita() {
     /* data Roblox tak terbaca → kandidat Roblox semua tampak "baru"; cuma laporan */
   }
   return peta;
+}
+
+/** Kode yang sudah kita punya per game, termasuk yang dimasukkan tangan (pembanding AI: src/kode-ai.mjs). */
+export function kenalSemua(kita, manual = pesanManual()) {
+  const m = new Map([...kita].map(([g, k]) => [g, new Map(k)]));
+  for (const p of manual) for (const k of p.kode ?? []) {
+    const g = k.game ?? p.game, x = String(k.code).toLowerCase();
+    if (!m.has(g)) m.set(g, new Map());
+    if (!m.get(g).has(x)) m.get(g).set(x, "manual");
+  }
+  return m;
 }
 
 /** ID channel ASAL (server developer) dari tautan pesan feed. */
@@ -142,9 +156,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Kode lebih panjang dari batas KodeGG → tak dipasang, tapi dialarmkan (email).
   for (const x of resmi.kepanjangan ?? []) ragu.push({ code: x, alasan: `bentuknya kode tapi ${x.length} huruf — lebih dari batas ${KODE_MAKS}; cek manual` });
   // Kata berbentuk kode di kalimat soal kode yang tak terbaca aturan mana pun.
-  for (const x of resmi.mungkin ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "berbentuk kode di kalimat soal kode, tapi polanya belum dikenal pembaca" });
-  for (const x of resmi.jumlahBerlabel ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "ditulis sebagai kode, tapi bentuknya seperti jumlah hadiah (x80) atau alamat situs" });
-  for (const x of resmi.mirip ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "tersusun seperti kode + hadiah, tapi pengumumannya tak menyebut kata kode" });
+  for (const x of resmi.mungkin ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "berbentuk kode di kalimat soal kode, tapi polanya belum dikenal pembaca", bentuk: true });
+  for (const x of resmi.jumlahBerlabel ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "ditulis sebagai kode, tapi bentuknya seperti jumlah hadiah (x80) atau alamat situs", bentuk: true });
+  for (const x of resmi.mirip ?? []) if (!kenal?.has(x.toLowerCase())) ragu.push({ code: x, alasan: "tersusun seperti kode + hadiah, tapi pengumumannya tak menyebut kata kode", bentuk: true });
   if (asal?.mode) {
     kode = kode.flatMap((k) => {
       const g = gameKodeTeks(teks, k.code, { mode: asal.mode, kanalGame, bawaan: asal.game });
@@ -162,7 +176,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     const daftar = resmi.kode.length ? teks.split("\n").map((b) => kodeTunggal(b.replace(/^[\s・•●▪·*>–—-]+/, ""))).filter(Boolean) : [];
     for (const x of satu ? [satu] : new Set([...kodeDariPengumuman(teks, { asal: `${asal?.server ?? "Discord"} #codes`, waktu: m.timestamp }).kode.map((k) => k.code), ...daftar])) {
       if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase()) && m.masuk.yakin) kode.push({ code: x, reward: null, endsAt: null });
-      else if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase())) ragu.push({ code: x, alasan: 'bentuknya kode, tapi tak jelas dari kalimatnya. Kalau memang kode, balas pesan itu di #kotak-masuk dengan kata "kode"' });
+      else if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase())) ragu.push({ code: x, alasan: 'bentuknya kode, tapi tak jelas dari kalimatnya. Kalau memang kode, balas pesan itu di #kotak-masuk dengan kata "kode"', bentuk: true });
     }
   }
   // Gambar dibaca OCR oleh job macOS (baca-gambar-discord.mjs) bila:
@@ -181,7 +195,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   const gambar = (resmi.konteks || (m.masuk && !dihapus && tanpaIsi(teks))) && perluOcr ? gambarPesan(m).length : 0;
   // Kata biasa yang dilabeli kode ("codes for free deltabux:" + "FREE", "plsfix") → email, tak
   // dipasang. Dicatat sesudah `perluOcr` supaya salah duga di sini tak menghentikan OCR gambarnya.
-  for (const x of resmi.polos ?? []) if (!kenal?.has(x.toLowerCase()) && !kode.some((k) => k.code.toLowerCase() === x.toLowerCase())) ragu.push({ code: x, alasan: "kata biasa yang ditulis sebagai kode, jadi tidak dipasang otomatis" });
+  for (const x of resmi.polos ?? []) if (!kenal?.has(x.toLowerCase()) && !kode.some((k) => k.code.toLowerCase() === x.toLowerCase())) ragu.push({ code: x, alasan: "kata biasa yang ditulis sebagai kode, jadi tidak dipasang otomatis", bentuk: true });
   return {
     id: m.id,
     waktu: m.timestamp ?? null,
@@ -210,14 +224,14 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     ...(asal?.komunitas ? { komunitas: true } : {}),
     ...(gambar || m.masuk ? { ...(gambar ? { gambar } : {}), kanal: m.channel_id ?? null } : {}),
     // kotak-masuk: "forward" | "tempel", dan kenapa gamenya belum jelas (→ email).
-    ...(m.masuk ? { masuk: m.masuk.cara, ...(m.masuk.sebab && !dihapus ? { sebab: m.masuk.sebab } : {}) } : {}),
+    ...(m.masuk ? { masuk: m.masuk.cara, ...(m.masuk.yakin ? { yakin: true } : {}), ...(m.masuk.sebab && !dihapus ? { sebab: m.masuk.sebab } : {}) } : {}),
     kandidat: kandidatKode(teks).map((kode) => ({ kode, status: kenal?.get(kode.toLowerCase()) ?? "baru" })),
     cuplikan: teks.replace(/\s+/g, " ").trim().slice(0, 280),
   };
 }
 
 /** Isi catatan yang menentukan tampilan situs — untuk tahu apakah baca ulang mengubah sesuatu. */
-const inti = (p) => JSON.stringify([p.game ?? null, (p.kode ?? []).filter((k) => !k.dariGambar).map((k) => [k.code, k.reward ?? null, k.endsAt ?? null, k.game ?? null, !!k.permanen]), p.kodeMati ?? [], p.semuaLamaMati ?? false, p.kuota ?? null, p.kuotaJumlah ?? null, p.wilayah ?? null, (p.ragu ?? []).map((r) => r.code), p.dihapus ?? false, p.cuplikan]);
+const inti = (p) => JSON.stringify([p.game ?? null, (p.kode ?? []).filter((k) => !k.dariGambar).map((k) => [k.code, k.reward ?? null, k.endsAt ?? null, k.game ?? null, !!k.permanen]), p.kodeMati ?? [], p.semuaLamaMati ?? false, p.kuota ?? null, p.kuotaJumlah ?? null, p.wilayah ?? null, (p.ragu ?? []).map((r) => r.code), p.dihapus ?? false, !!p.ai, p.cuplikan]);
 
 /**
  * Gabungkan hasil BACA ULANG (`ulang`, catatan segar untuk pesan yang sudah tercatat) ke
@@ -335,9 +349,12 @@ async function main() {
   const terakhir = new Map();
   const pertama = mentah[0]?.id ?? null;
   for (const p of lama.pesan) if (p.jenis !== "follow" && kanalAsal(p) && (!pertama || BigInt(p.id) < BigInt(pertama))) terakhir.set(kanalAsal(p), p);
+  // Hasil AI sebagai pembaca kedua (baca-kode-ai.mjs), bila pengumuman itu sudah dibacanya.
+  const ai = (await baca(resolve(DATA, "kode-ai-discord.json"), {})).hasil ?? {}, kenal = kenalSemua(kita);
   const semua = mentah.map((m) => {
     const ref = m.message_reference?.channel_id ?? null;
-    const p = catatPesan(m, kita, { sebelumnya: ref ? terakhir.get(ref) ?? null : null });
+    let p = catatPesan(m, kita, { sebelumnya: ref ? terakhir.get(ref) ?? null : null });
+    if (ai[m.id]) { const t = teksPesan(m); if (ai[m.id].sidik === sidik(t)) p = bandingkan(p, ai[m.id], kenal.get(p.game), t); }
     if (ref && p.jenis !== "follow") terakhir.set(ref, p);
     return p;
   });
@@ -346,7 +363,7 @@ async function main() {
   if (cek) {
     const alasan = [...pemicuCepat(baru, kita), ...(balasan ? [`${balasan} balasan di kotak-masuk`] : [])];
     console.log(`Jalur cepat Discord: ${baru.length} pesan baru sejak run bot terakhir${alasan.length ? ` → PICU run bot lengkap: ${alasan.join("; ")}` : " — tak ada kode baru"}`);
-    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `picu=${alasan.length ? "true" : "false"}\nkode=${kodeResmiBaru(baru, kita).length}\n`);
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `pesan=${baru.length}\npicu=${alasan.length ? "true" : "false"}\nkode=${kodeResmiBaru(baru, kita).length}\n`);
     return;
   }
   // Kapan OCR-nya diminta — alarm "belum dibaca OCR" menghitung dari sini.

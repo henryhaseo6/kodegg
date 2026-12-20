@@ -17,13 +17,13 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
+import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
 import { antrean, munculUtuh, perbaikiRagu, susunKodeAi } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
 // Model yang sama dengan jadwal Mac: diuji 15 Des atas 1.239 deskripsi, 823 dari 829 kode sama dengan Opus.
 export const MODEL = "claude-haiku-5-5";
-const HARGA = { masuk: 0.1, keluar: 0.5 }; // USD per 1 juta token (platform.claude.com, 18 Des 2026)
 const MAKS = 60; // deskripsi per run; sisanya jam berikutnya
 const PER_PANGGILAN = 10;
 
@@ -112,7 +112,7 @@ export async function bacaLewatApi(client, daftar, { aturan, tanggal = new Date(
   } catch (e) { r.galat = e; }
   return r;
 }
-export const biaya = (r) => (r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6;
+export const biaya = (r) => usd(MODEL, r.masuk, r.keluar);
 
 /** Laporan deskripsi-ai.mjs memuat kode baru yang mengubah tampilan situs (→ deploy)? Murni. */
 export function ubahSitus(laporan) {
@@ -164,6 +164,7 @@ async function main() {
   const antre = antrean(terkini, kodeAi);
   if (perintah === "--jalan" && !antre.length) { console.log("Tak ada deskripsi yang berubah."); return; }
   if (!process.env.ANTHROPIC_API_KEY) { console.log(`::notice title=Baca deskripsi API::ANTHROPIC_API_KEY belum dipasang — ${antre.length} deskripsi tetap di antrean`); return; }
+  if (!modelBoleh(MODEL, bacaBiaya(DATA))) { console.log(`::notice title=Baca deskripsi API::biaya API sudah di batas siklus ini — ${antre.length} deskripsi tetap di antrean`); return; }
   if (perintah === "--uji") {
     const n = Math.min(Number(nilai) || 20, 100);
     const dibaca = Object.entries(kodeAi.hasil ?? {}).filter(([g, h]) => terkini[g]?.sidik === h.sidik);
@@ -181,6 +182,7 @@ async function main() {
     return;
   }
   const r = await bacaLewatApi(await klien(), antre.slice(0, MAKS).map(bernama), { aturan });
+  catatBiaya(DATA, "deskripsi", biaya(r));
   if (r.hasil.length) {
     const f = join(mkdtempSync(join(tmpdir(), "kodegg-desk-")), "hasil.json");
     writeFileSync(f, JSON.stringify(r.hasil));

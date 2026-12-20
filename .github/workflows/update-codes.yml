@@ -79,6 +79,17 @@ jobs:
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: node worker/baca-discord.mjs || true
 
+      # AI (Claude Sonnet) membaca pengumuman yang sama sebagai PEMBACA KODE KEDUA: yang sama tayang,
+      # yang beda ditahan & masuk email. Biasanya sudah dikerjakan discord-cepat.yml, jadi di sini
+      # cuma sisanya. Gagal / tanpa kunci / biaya di batas → hasil pembaca aturan dipakai.
+      - name: AI pembaca kode kedua (Claude API)
+        timeout-minutes: 3
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATAS_AI_USD: ${{ vars.BATAS_AI_USD }}
+        run: node worker/baca-kode-ai.mjs
+
       # LANGSUNG=1 → situs dibangun & diunggah deploy-situs.yml (20 Des 2026), tanpa jatah build
       # Cloudflare. 0 → cara lama: Cloudflare membangun dari commit tanpa [skip ci].
       # Kode resmi baru dari Discord dideploy SEKARANG: deploy-situs membaca Discord sendiri, jadi
@@ -149,6 +160,7 @@ jobs:
         timeout-minutes: 6
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATAS_AI_USD: ${{ vars.BATAS_AI_USD }}
         run: node worker/baca-deskripsi-api.mjs --jalan
 
       - name: Baca deskripsi gagal → issue (sekali, email ke pemilik)
@@ -176,6 +188,7 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATAS_AI_USD: ${{ vars.BATAS_AI_USD }}
         run: node worker/baca-update.mjs
 
       # DATA DISIMPAN DI SINI, sebelum alarm dan video (20 Des 2026). Dulu satu commit di akhir run:
@@ -247,6 +260,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node worker/alarm-beku.mjs || true
+
+      # Biaya Claude API mendekati batas ($100 per siklus kredit) → email sekali per siklus. Remnya
+      # sendiri bekerja di worker/src/biaya-ai.mjs, sebelum tiap panggilan API.
+      - name: Alarm biaya Claude API (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BATAS_AI_USD: ${{ vars.BATAS_AI_USD }}
+        run: node worker/alarm-biaya.mjs || true
 
       # Alarm situs tidak ter-deploy (17 Des 2026): bot tetap commit tiap jam,
       # tapi kalau Cloudflare Pages berhenti membangun (jatah 500 build/bulan

@@ -52,8 +52,9 @@ export function perluCek(pesan, now = Date.now(), dikenal = null) {
     const resmi = new Set((p.kode ?? []).map((k) => k.code.toLowerCase()));
     // Yang oleh pengumumannya sendiri dinyatakan mati / bukan kode hadiah: memang ditolak.
     const bukan = new Set([...(p.kodeMati ?? []), ...(p.bukanKode ?? [])].map((k) => String(k).toLowerCase()));
+    // Sudah dibaca AI → kandidat longgar tak perlu dialarmkan: penilaiannya sudah di `ragu`.
     const ditolak = (p.kandidat ?? []).filter((k) => k.status === "baru" && !resmi.has(String(k.kode).toLowerCase()) && !bukan.has(String(k.kode).toLowerCase()) && !bukanKode(k.kode, { lepas: true }) && !kataUmum(k.kode));
-    if (ditolak.length) alasan.push(`kandidat kode baru ${ditolak.map((k) => `\`${k.kode}\``).join(", ")} terlihat, tapi tak lolos pembaca ketat`);
+    if (ditolak.length && !p.ai) alasan.push(`kandidat kode baru ${ditolak.map((k) => `\`${k.kode}\``).join(", ")} terlihat, tapi tak lolos pembaca ketat`);
     if (alasan.length) hasil.push({ p, alasan });
   }
   return hasil;

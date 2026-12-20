@@ -13,6 +13,8 @@ import { cekDeploy } from "../src/alarm-deploy.mjs";
 const AKAR = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const SKRIP = join(AKAR, ".github/skrip");
 const bersih = { PATH: process.env.PATH, HOME: process.env.HOME, GIT_AUTHOR_NAME: "t", GIT_AUTHOR_EMAIL: "t@t", GIT_COMMITTER_NAME: "t", GIT_COMMITTER_EMAIL: "t@t", GIT_CONFIG_GLOBAL: "/dev/null" };
+// Tanpa perawatan otomatis git di latar: ia masih menulis saat folder ujinya ditutup, dan tesnya gagal acak.
+Object.assign(bersih, { GIT_CONFIG_COUNT: "2", GIT_CONFIG_KEY_0: "gc.auto", GIT_CONFIG_VALUE_0: "0", GIT_CONFIG_KEY_1: "maintenance.auto", GIT_CONFIG_VALUE_1: "false" });
 
 function repo(t) {
   const dir = mkdtempSync(join(tmpdir(), "kodegg-cepat-"));
@@ -27,10 +29,10 @@ function repo(t) {
   mkdirSync(join(kerja, "site/public/assets/roblox"), { recursive: true });
   writeFileSync(join(kerja, "site/public/assets/roblox/.gitkeep"), "");
   copyFileSync(join(AKAR, "worker/gabung-state.mjs"), join(kerja, "worker/gabung-state.mjs"));
-  for (const f of ["gabung-ocr.mjs", "gabung-update.mjs"]) copyFileSync(join(AKAR, "worker/src", f), join(kerja, "worker/src", f));
+  for (const f of ["gabung-ocr.mjs", "gabung-update.mjs", "gabung-berkas.mjs", "biaya-ai.mjs"]) copyFileSync(join(AKAR, "worker/src", f), join(kerja, "worker/src", f));
   const tulis = (nama, isi) => writeFileSync(join(kerja, "worker/data", nama), JSON.stringify(isi));
   tulis("codes.json", { v: 1 }); tulis("new-codes.json", { codes: [] }); tulis("new-roblox-codes.json", { codes: [] }); tulis("yt-playlists.json", {}); tulis("video-state.json", { date: "2026-12-20", todayCount: 1, posted: {}, log: [] });
-  tulis("video-harian.json", {}); tulis("kuota-yt.json", {}); tulis("discord-feed.json", { pesan: [] }); tulis("update-resmi.json", { v: 1, versi: 4, update: {}, kodeNyasar: [], dibaca: {} });
+  tulis("video-harian.json", {}); tulis("kuota-yt.json", {}); tulis("discord-feed.json", { pesan: [] }); tulis("update-resmi.json", { v: 1, versi: 4, update: {}, kodeNyasar: [], dibaca: {} }); tulis("kode-ai-discord.json", { v: 1, hasil: {} }); tulis("biaya-ai.json", { v: 1, hari: {} });
   git(kerja, "add", "-A"); git(kerja, "commit", "-q", "-m", "awal [skip ci]"); git(kerja, "push", "-q", "-u", "origin", "main");
   const simpan = (tahap, env = {}) => {
     const keluaran = join(dir, `keluaran-${Math.round(performance.now() * 1000)}`);
@@ -161,7 +163,21 @@ test("jalur cepat menyusul bot lengkap: ditempelkan ke versi terbaru, berkas lai
   assert.equal(r.git(r.jauh, "show", "main:worker/data/codes.json"), '{"v":9}');
   assert.equal(r.git(r.jauh, "show", "main:worker/data/discord-feed.json"), '{"pesan":[]}', "feed tetap dicatat bot lengkap");
   assert.match(r.git(r.jauh, "log", "-1", "--format=%s", "main"), /\[skip ci\]$/);
-  assert.match(r.cepat(r.lain).log, /Tak ada ringkasan baru/);
+  assert.match(r.cepat(r.lain).log, /Tak ada hasil AI yang baru/);
+  // Berkas kerja tak disentuh: langkah sesudahnya masih butuh feed yang baru dibaca di mesin ini.
+  assert.match(readFileSync(join(r.lain, "worker/data/discord-feed.json"), "utf8"), /cuma di mesin jalur cepat/);
+});
+
+test("hasil baca kode & biaya dari dua proses digabung, bukan ditimpa", (t) => {
+  const r = siapRingkasan(t), D = "worker/data/", baca = (f) => JSON.parse(r.git(r.jauh, "show", `main:${D}${f}`)), i = (n) => String((BigInt(Date.now() - n * 6e4 - 1420070400000) << 22n));
+  const A = i(5), B = i(6), h = (k) => ({ sidik: "s", versi: 1, waktu: "2026-12-20T00:00:00Z", kode: [k], mati: [], ragu: [] });
+  tulisIndah(join(r.lain, D, "kode-ai-discord.json"), { v: 1, hasil: { [A]: h("CEPAT") } }); tulisIndah(join(r.lain, D, "biaya-ai.json"), { v: 1, hari: { "2026-12-20": { "discord-cepat:kode": 0.01 } } });
+  assert.equal(r.cepat(r.lain).keluar, "tersimpan=1");
+  assert.equal(r.git(r.jauh, "show", "--stat", "--format=", "main").split("\n").filter((l) => l.includes("|")).length, 2, "update-resmi yang sama tak ikut di-commit");
+  tulisIndah(join(r.kerja, D, "kode-ai-discord.json"), { v: 1, hasil: { [B]: h("LENGKAP") } }); tulisIndah(join(r.kerja, D, "biaya-ai.json"), { v: 1, hari: { "2026-12-20": { "update-codes:entri": 0.5 } } });
+  assert.deepEqual(r.simpan("data", { LANGSUNG: "1" }).keluar, ["terkirim=1", "minta_deploy=1"]);
+  assert.deepEqual(Object.values(baca("kode-ai-discord.json").hasil).map((x) => x.kode[0]), ["LENGKAP", "CEPAT"]);
+  assert.deepEqual(baca("biaya-ai.json").hari["2026-12-20"], { "discord-cepat:kode": 0.01, "update-codes:entri": 0.5 });
 });
 
 // gh & curl palsu: skrip aslinya dijalankan apa adanya.

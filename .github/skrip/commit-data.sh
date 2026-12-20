@@ -122,8 +122,8 @@ for i in 1 2 3 4 5; do
   node worker/gabung-state.mjs origin/main || echo "  (gabung state dilewati)"
   # kuota-yt.json ikut: sama-sama catatan kumulatif, jadi hasil penggabungannya harus masuk commit.
   # discord-feed.json: hasil baca gambar yang di-push baca-gambar.yml selama run ini.
-  # update-resmi.json: ringkasan yang di-push discord-cepat.yml selama run ini.
-  KUMULATIF="worker/data/video-state.json worker/data/video-harian.json worker/data/kuota-yt.json worker/data/discord-feed.json worker/data/update-resmi.json"
+  # update-resmi, kode-ai-discord, biaya-ai: hasil AI yang di-push discord-cepat.yml selama run ini.
+  KUMULATIF="worker/data/video-state.json worker/data/video-harian.json worker/data/kuota-yt.json worker/data/discord-feed.json worker/data/update-resmi.json worker/data/kode-ai-discord.json worker/data/biaya-ai.json"
   if ! git diff --quiet -- $KUMULATIF; then
     git add $KUMULATIF
     git commit --amend --no-edit --quiet
