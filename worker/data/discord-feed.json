@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:01:29.399Z",
+ "updatedAt": "2026-12-20T18:42:14.053Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -15,7 +15,7 @@
   "1584114733475438642"
  ],
  "lastIds": {
-  "1582806347139907654": "1583976901087592539",
+  "1582806347139907654": "1584277850964631615",
   "1582830229150499087": "1584212798324346902",
   "1583047144301006979": "1584181493113028704",
   "1583056298260439101": "1583715114912321580",
@@ -23,7 +23,7 @@
   "1583100724567609525": "1584006218790338633",
   "1583708059933614231": "1583881401873203476",
   "1583710403215630387": "1584176097312907336",
-  "1583839939781599292": "1584146693778051112",
+  "1583839939781599292": "1584279355423592488",
   "1584088213268594859": "1584256826914897941",
   "1584114733475438642": "1584262798064750603"
  },
@@ -4660,7 +4660,7 @@
    "kandidat": [
     {
      "kode": "SorrySaap",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "## EXCLUSIVE CODE ❤️ -# This code will be available after the server restart! `SorrySaap` 🠺 **20 Divinity Spins** -# Redeem it in-game! ||@everyone||",
@@ -4972,6 +4972,42 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here It's not bugged chat, we got 40,000+ players spamming on the button buy to buy it some people got it and others no there 777 stock for 50K players bro 😭 When it said error that mean stock is already sold , just rejoin",
+   "ai": true
+  },
+  {
+   "id": "1584277850964631615",
+   "waktu": "2026-12-20T18:34:34.129000+00:00",
+   "game": "bee-swarm-simulator",
+   "platform": "roblox",
+   "server": "Bee Swarm Simulator",
+   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1584118233936568423",
+   "channelAsal": "Bee Swarm Simulator #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "When the update comes to the main game, I'll give an Offline Voucher to the top 100 players in both the Public Test Realm All-Time Rosebud Brambles and Sunflower Beams leaderboards"
+  },
+  {
+   "id": "1584279355423592488",
+   "waktu": "2026-12-20T18:40:32.820000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584279144248639539",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [
+    {
+     "code": "FINALLYFREEFROMEXAMS",
+     "reward": null,
+     "endsAt": "2026-12-21T18:30:00.000Z"
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "FINALLYFREEFROMEXAMS",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "Hey @Enlisted ! I am finally finished my exams!!! Yay!!!!! To celebrate, I am giving away a free warbond for everyone! Expires <t:1797877800:R> ! ***REACT WITH 🎄 AND SIGN UP FOR THE NEXT EVENT BE VERIFIED WITH @Appy AND BE ELIGIBLE TO CLAIM*** Use Code: FINALLYFREEFROMEXAMS *Not",
    "ai": true
   }
  ]

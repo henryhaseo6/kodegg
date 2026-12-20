@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:41:38.177Z",
+ "updatedAt": "2026-12-20T18:54:39.097Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -907,6 +907,20 @@
    }
   ],
   "cook-and-sell": [
+   {
+    "id": "1584271746390563082",
+    "waktu": "2026-12-20T18:10:18.685Z",
+    "url": "https://www.roblox.com/events/7557131272680768100",
+    "jenis": "update",
+    "judul": {
+     "id": "Update minuman baru: 7 resep minuman dan blender gratis",
+     "en": "New Drinks Update: 7 new drink recipes and a free blender"
+    },
+    "isi": {
+     "id": "Pemain bisa melayani pelanggan dengan 7 resep minuman baru, termasuk jus dan susu berperisa, serta mengklaim blender gratis.",
+     "en": "Players can serve customers 7 new drink recipes, including juices and flavoured milks, and claim a free blender."
+    }
+   },
    {
     "id": "1583964644967005418",
     "waktu": "2026-12-19T21:50:00.000Z",
@@ -1883,6 +1897,22 @@
     "isi": {
      "id": "Kizuna Update 4, yang disebut sebagai update terbesar sejauh ini, akan dirilis pada Sabtu, 12 Desember, pukul 6 PM EST.",
      "en": "Kizuna Update 4, described as the biggest update so far, will be released on Saturday, 12 December, at 6 PM EST."
+    }
+   }
+  ],
+  "knife-duels": [
+   {
+    "id": "1584276831824581930",
+    "waktu": "2026-12-20T18:30:31.147Z",
+    "url": "https://www.roblox.com/events/7285596037046207248",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Natal Knife Duels: case, gloves, map, dan season ranked baru",
+     "en": "Knife Duels Christmas Update: new case, gloves, map, and ranked season"
+    },
+    "isi": {
+     "id": "Update Natal menambahkan Christmas Case baru, GLOVES, map baru, Ranked Season baru, Battlepass baru, dan 2 Winter Exclusives baru.",
+     "en": "The Christmas update adds a new Christmas Case, GLOVES, a new map, a new Ranked Season, a new Battlepass, and 2 new Winter Exclusives."
     }
    }
   ],
@@ -4247,8 +4277,9 @@
   "1584255172887191846": "c70e1bcb2014",
   "1584262798064750603": "2a0204772c94",
   "1584257935230550992": "8659f5e2b1da",
-  "1584271746390563082": "c2d2cf57c722",
+  "1584271746390563082": "049ecc492e92",
   "1584277850964631615": "d69326303ab7",
-  "1584279355423592488": "2aea91f0b054"
+  "1584279355423592488": "2aea91f0b054",
+  "1584276831824581930": "8745bee9823a"
  }
 }
