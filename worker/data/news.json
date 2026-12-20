@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-20T10:56:40.073Z",
+  "updatedAt": "2026-12-20T11:02:06.752Z",
   "counts": {
-    "active": 99,
+    "active": 100,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "Ai-chan's Inside Scoop",
+        "id": "Bocoran Ai-chan"
+      },
+      "excerpt": {
+        "en": "Ta-da! Ai-chan just got a top-secret tip! Can you guess who's behind this mysterious silhouette? Stay tuned to future reports from Ai-chan and wait for the big reveal! (*╹▽╹*)",
+        "id": "Tadaa~ Ai-chan baru terima laporan rahasia! Coba tebak, siapa sebenarnya siapa siluet misterius ini? Pantau terus siaran selanjutnya bersama Ai-chan, dan tunggu kebenarannya terung"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/583629509ec09b73a680626f5cbe2ca6_4850018801408779457.png",
+      "url": "https://www.hoyolab.com/article/47884935",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T11:00:01.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
