@@ -19,6 +19,7 @@ import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
 import { pilihBasi } from "./src/catatan-basi.mjs";
 import { GAMES } from "./src/games.mjs";
 import { usulkan } from "./src/panduan-usul.mjs";
+import { saringPanduan } from "./src/saring-ai.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { waktuId } from "./src/update-resmi.mjs";
 
@@ -42,9 +43,12 @@ const noBasi = (catatan, u) => {
 
 /**
  * Bandingkan pengumuman baru dengan panduan gamenya dan simpan usulannya.
+ * Penulisnya (Sonnet, membaca seluruh panduan) cuma dipanggil untuk pengumuman yang dicurigai cek catatan
+ * (`curiga`) atau dijawab "ya" oleh penyaring Haiku. "mungkin" tak ikut: di ujian tak satu pun berisi perubahan.
  * @param {{p:object, teks:string}[]} semua  bahan yang sama dengan ringkasan update
+ * @param {Set<string>} o.curiga  id pengumuman yang membuat catatan gamenya tak cocok (cek-catatan.mjs)
  */
-export async function usulPanduan(semua, { data = DATA, client = null, nama = {}, now = Date.now(), log = console.log } = {}) {
+export async function usulPanduan(semua, { data = DATA, client = null, curiga = new Set(), nama = {}, now = Date.now(), log = console.log } = {}) {
   const d = await bacaUbah(data), catatan = Object.fromEntries(semuaCatatan().filter(([, c]) => c.angka || c.lain));
   const dibaca = d.versi === VERSI ? d.dibaca ?? {} : {}, calon = pilihBasi(semua, dibaca, catatan, now).slice(0, MAKS);
   const model = modelBoleh(MODEL, bacaBiaya(data), { now });
@@ -52,10 +56,16 @@ export async function usulPanduan(semua, { data = DATA, client = null, nama = {}
   // Panduan cuma dikerjakan model yang lulus ujiannya: di atas rem biaya, pengumumannya menunggu.
   if (model !== MODEL || (!client && !process.env.ANTHROPIC_API_KEY)) { log(`Panduan: ${calon.length} pengumuman menunggu (${model ? "API belum tersedia atau rem biaya" : "biaya API di batas"}).`); return d; }
   if (!client) { const { default: Anthropic } = await import("@anthropic-ai/sdk"); client = new Anthropic({ maxRetries: 2, timeout: 180_000 }); }
-  const baru = [], baca = {}, ditolak = []; let biaya = 0;
+  const baru = [], baca = {}, ditolak = []; let biaya = 0, murah = 0, ditulis = 0;
   for (const game of new Set(calon.map((x) => x.game))) {
-    const milik = calon.filter((x) => x.game === game).slice(0, PER_PANGGILAN);
+    const semuaMilik = calon.filter((x) => x.game === game).slice(0, PER_PANGGILAN);
     try {
+      const s = await saringPanduan(client, semuaMilik, { game: nama[game] ?? game, poin: poinPanduan(catatan[game]), log });
+      murah += s.biaya;
+      const milik = semuaMilik.filter((x) => curiga.has(x.id) || !s.jawab[x.id] || s.jawab[x.id] === "ya");
+      for (const x of semuaMilik) if (!milik.includes(x)) baca[x.id] = x.sidik;
+      if (!milik.length) continue;
+      ditulis += milik.length;
       const r = await usulkan(client, { model, game, nama: nama[game] ?? game, catatan: catatan[game], pesan: milik });
       biaya += usd(model, r.masuk, r.keluar);
       ditolak.push(...r.ditolak);
@@ -73,6 +83,7 @@ export async function usulPanduan(semua, { data = DATA, client = null, nama = {}
     } catch (e) { log(`::warning title=Panduan::${game}: ${String(e.message ?? e).slice(0, 160)} — dicoba lagi jam berikutnya`); }
   }
   catatBiaya(data, "panduan", biaya, { now });
+  catatBiaya(data, "saring", murah, { now });
   const ada = new Set(d.ubah.map((u) => u.id)), masuk = baru.filter((u) => !ada.has(u.id));
   // Usulan lama dari pengumuman yang sama, untuk bagian yang sama, belum dijawab → digantikan yang baru.
   const ganti = new Set(masuk.map((u) => `${u.pesan}|${u.kunci.join("|")}`)), lama = d.ubah.map((u) => (u.status === "menunggu" && ganti.has(`${u.pesan}|${u.kunci.join("|")}`) ? { ...u, status: "basi", diputus: new Date(now).toISOString() } : u));
@@ -82,7 +93,7 @@ export async function usulPanduan(semua, { data = DATA, client = null, nama = {}
     const f = resolve(data, "catatan-basi.json"), b = await readFile(f, "utf8").then(JSON.parse).catch(() => null), sudah = new Set(masuk.map((u) => `${u.pesan}|${noBasi(catatan[u.game], u)}`));
     if (b?.temuan?.length) { b.temuan = b.temuan.map((t) => ({ ...t, poin: t.poin.filter((p) => !sudah.has(`${t.id}|${p.no}`)) })).filter((t) => t.poin.length); await writeFile(f, JSON.stringify(b, null, 1) + "\n"); }
   }
-  log(`Panduan: ${Object.keys(baca).length} dari ${calon.length} pengumuman dibandingkan, ${masuk.filter((u) => u.status === "tayang").length} perubahan langsung tayang, ${masuk.filter((u) => u.status === "menunggu").length} menunggu persetujuan, ${ditolak.length} ditolak pagar ≈ $${biaya.toFixed(4)}`);
+  log(`Panduan: ${Object.keys(baca).length} dari ${calon.length} pengumuman dibandingkan (${ditulis} di antaranya oleh Sonnet), ${masuk.filter((u) => u.status === "tayang").length} perubahan langsung tayang, ${masuk.filter((u) => u.status === "menunggu").length} menunggu persetujuan, ${ditolak.length} ditolak pagar ≈ $${(biaya + murah).toFixed(4)}`);
   for (const t of ditolak) log(`  ditolak — ${t}`);
   return isi;
 }

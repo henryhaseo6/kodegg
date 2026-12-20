@@ -125,7 +125,7 @@ test("usulPanduan: tersimpan sekali, biaya tercatat, dan tak memakai model lain 
   const lama = angka(p0.en)[0], baru = String(Number(lama) + 1), teks = `${p0.nama}: ${lama} -> ${baru} for everyone in the game from this patch on`, ganti = (s) => s.replace(/\d+(?:[.,]\d+)*/, baru);
   const id = String((BigInt(now - 6e4 - 1420070400000) << 22n) + 1n), semua = [{ p: { id, game, platform: "roblox", waktu: new Date(now - 6e4).toISOString(), url: null }, teks }];
   let n = 0;
-  const client = { messages: { create: async () => { n++; return { stop_reason: "end_turn", usage: { input_tokens: 1000, output_tokens: 100 }, content: [{ type: "text", text: JSON.stringify({ hasil: [{ id, usul: [{ no: p0.no, jenis: "berubah", nama_baru: "", baru_id: ganti(p0.id), baru_en: ganti(p0.en), kutipan: teks, alasan: "naik" }] }] }) }] }; } } };
+  const client = { messages: { create: async (o) => { if (o.model.includes("sonnet")) n++; return { stop_reason: "end_turn", usage: { input_tokens: 1000, output_tokens: 100 }, content: [{ type: "text", text: JSON.stringify({ hasil: [{ id, usul: [{ no: p0.no, jenis: "berubah", nama_baru: "", baru_id: ganti(p0.id), baru_en: ganti(p0.en), kutipan: teks, alasan: "naik" }] }] }) }] }; } } };
   const a = await usulPanduan(semua, { data, client, now, log: () => {} });
   assert.deepEqual([a.ubah.length, a.ubah[0].lama.en, Object.keys(a.dibaca)], [1, p0.en, [id]]);
   await usulPanduan(semua, { data, client, now, log: () => {} });

@@ -64,7 +64,9 @@ export function calonKodeAi(pesan, teks, sudah = {}, now = Date.now()) {
     const s = sudah[p.id];
     return !s || s.sidik !== sidik(t) || s.versi !== VERSI_KODE_AI;
   });
-  return baru.map((p) => ({ id: p.id, game: p.game ?? null, channel: p.channelAsal?.split("#").at(-1) ?? null, waktu: p.waktu, teks: teks[p.id].slice(0, TEKS_MAKS), sidik: sidik(teks[p.id]), sebelumnya: sebelumnya(pesan, teks, p) }));
+  // `samar`: dibaca cuma karena datang dari kotak-masuk, tanpa tanda kode apa pun → lewat penyaring dulu (saring-ai.mjs).
+  const samar = (p) => !(p.kode?.length || p.ragu?.length || KANAL_KODE.test(p.channelAsal ?? "") || menyebutKode(teks[p.id] ?? "", p.channelAsal ?? ""));
+  return baru.map((p) => ({ id: p.id, ...(samar(p) ? { samar: true } : {}), game: p.game ?? null, channel: p.channelAsal?.split("#").at(-1) ?? null, waktu: p.waktu, teks: teks[p.id].slice(0, TEKS_MAKS), sidik: sidik(teks[p.id]), sebelumnya: sebelumnya(pesan, teks, p) }));
 }
 
 /**

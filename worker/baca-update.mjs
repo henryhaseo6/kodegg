@@ -30,7 +30,8 @@ import { semuaCatatan } from "../site/src/lib/catatan.mjs";
 import { poinCatatan } from "./src/catatan-basi.mjs";
 import { bacaSitus } from "./src/situs-resmi.mjs";
 import { bacaEvent } from "./src/event-roblox.mjs";
-import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
+import { MURAH, bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
+import { saringUpdate } from "./src/saring-ai.mjs";
 import { gabungKonteks, sebelumnya } from "./src/riwayat-kanal.mjs";
 import { arsipAda } from "./baca-kode-ai.mjs";
 import { konteksArsip } from "./src/arsip.mjs";
@@ -143,6 +144,19 @@ export async function tulisSemua(client, calon, { lama = {}, catatan = {}, nama 
   return total;
 }
 
+/**
+ * Obrolan yang tak perlu dibaca penulis entri, menurut penyaring murah (src/saring-ai.mjs).
+ * @param {Set<string>} o.dariDiscord  cuma pesan Discord yang disaring
+ * @param {Set<string>} o.berentri     id yang sudah punya entri: pesannya diedit, jadi selalu ditulis ulang
+ */
+export async function sisihkan(client, bahan, { dariDiscord, berentri, nama = {}, log = console.log }) {
+  const disaring = bahan.filter((x) => dariDiscord.has(x.id) && !berentri.has(x.id));
+  if (!disaring.length) return { sisih: [], biaya: 0 };
+  const s = await saringUpdate(client, disaring.map((x) => ({ ...x, game: nama[x.game] ?? x.game })), { log }), sisih = disaring.filter((x) => !s.lolos.has(x.id));
+  log(`Penyaring update: ${sisih.length} dari ${disaring.length} pengumuman bukan kabar isi game ≈ $${s.biaya.toFixed(4)}`);
+  return { sisih, biaya: s.biaya };
+}
+
 const keluar = async (o) => { if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${v}\n`).join("")); };
 
 async function main() {
@@ -205,12 +219,17 @@ async function main() {
       const k = konteksArsip(arsip, { ...feed.pesan.find((p) => p.id === x.id), ...x }, { server: SERVER_RESMI }), tulisan = new Set(jatah.filter((y) => y.game === x.game).map((y) => y.teks.slice(0, 80)));
       return { ...x, sebelumnya: gabungKonteks(k.sebelumnya, sebelumnya(feed.pesan, teks, x, { kecuali: diProses })).filter((y) => !tulisan.has(y.teks.slice(0, 80))), terkait: k.terkait };
     });
-    const lengkap = await tulisSemua(client, bahan, { lama: lama.update, catatan, nama, kode, model: modelEntri });
+    // Obrolan di channel pengumuman disisihkan Haiku dulu. Yang sudah punya entri (pesannya diedit), event Roblox,
+    // dan artikel situs resmi selalu ke penulisnya.
+    const dariDiscord = new Set([...feed.pesan.map((p) => p.id), ...dariUpdate.map(({ p }) => p.id)]), berentri = new Set(Object.values(lama.update).flat().filter((u) => u.judul).map((u) => u.id));
+    const { sisih, biaya: biayaSaring } = modelEntri === MURAH ? { sisih: [], biaya: 0 } : await sisihkan(client, bahan, { dariDiscord, berentri, nama });
+    catatBiaya(DATA, "saring", biayaSaring);
+    const lengkap = await tulisSemua(client, bahan.filter((x) => !sisih.includes(x)), { lama: lama.update, catatan, nama, kode, model: modelEntri });
     lengkap.biaya = usd(modelEntri, lengkap.masuk, lengkap.keluar);
     catatBiaya(DATA, "entri", lengkap.biaya);
     r = await ringkas(client, [...jatah.filter((x) => !permanen.has(x.game)), ...lengkap.gagal], { tercatat: lama.update, nama, kode });
     r.update.push(...lengkap.update);
-    Object.assign(r.dibaca, lengkap.dibaca, Object.fromEntries(cumaKode.map((x) => [x.id, x.sidik])));
+    Object.assign(r.dibaca, lengkap.dibaca, Object.fromEntries([...cumaKode, ...sisih].map((x) => [x.id, x.sidik])));
     r.lengkap = lengkap;
     catatBiaya(DATA, "ringkasan", usd(MODEL, r.masuk, r.keluar));
     if (r.galat) console.log(`::warning title=Update resmi::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
@@ -228,9 +247,9 @@ async function main() {
   // Bahan yang sama dipakai untuk menjaga catatan game tetap benar (src/catatan-basi.mjs).
   // Keadaan situs disimpan terakhir: perubahan wiki yang belum tercatat dibaca lagi jam berikutnya.
   try {
-    await cekCatatan(semua, { data: DATA, temuan: dariSitus.temuan });
+    const { temuan } = await cekCatatan(semua, { data: DATA, temuan: dariSitus.temuan });
     // Yang bisa langsung diusulkan isi barunya tak perlu jadi alarm (panduan.mjs).
-    await usulPanduan(semua, { data: DATA, nama: Object.fromEntries(Object.keys(catatan).map((g) => [g, roblox[g]?.name ?? GAMES[g]?.name ?? g])) });
+    await usulPanduan(semua, { data: DATA, curiga: new Set(temuan.map((t) => t.id)), nama: Object.fromEntries(Object.keys(catatan).map((g) => [g, roblox[g]?.name ?? GAMES[g]?.name ?? g])) });
     if (JSON.stringify(dariSitus.keadaan) !== JSON.stringify(situsLama.situs)) await writeFile(resolve(DATA, "situs-resmi.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, situs: dariSitus.keadaan }, null, 1) + "\n");
   } catch (e) { console.log(`::warning title=Cek catatan game gagal::${String(e.message ?? e).slice(0, 200)}`); }
 }
