@@ -5,6 +5,8 @@
 //   saringPanduan  → bisa mengubah isi halaman Panduan?         (panduan.mjs, sebelum panduan-usul.mjs)
 //   saringKode     → mungkin memuat kode redeem?                (baca-kode-ai.mjs; cuma yang tak menyebut kata "code")
 // Salahnya harus ke arah aman: "mungkin", tak terjawab, atau API gagal → diteruskan ke Sonnet.
+// Diuji 20 Des 2026 pada pengumuman nyata dari arsip: kode tanpa kata "code" 24 dari 24 diteruskan (dan 12%
+// pengumuman biasa); perubahan panduan 21 dari 21 bersama cek catatan (dan 14% pengumuman biasa).
 // Pengumuman yang menyebut kode redeem, atau terbaca berisi kode oleh aturan, langsung ke Sonnet tanpa
 // disaring. Sisanya tetap perlu dilihat: 35 dari 656 pengumuman kode di arsip sama sekali tak menulis
 // kata "code" ("FREECODE9 for 150 Spins").
@@ -20,7 +22,7 @@ export const PETUNJUK_SARING_UPDATE = `Kamu penyaring pertama untuk halaman "Upd
 Masukan: objek JSON. ${MASUKAN}
 Keluaran: { "hasil": [...] } dengan tepat satu entri untuk setiap pesan, "id" disalin persis, dan "jawab".
 
-"ya": pesannya menyebut apa saja yang berubah, baru, kembali, atau berakhir di dalam game. Contoh: update, patch, hotfix, perbaikan bug, balance, buff atau nerf, unit, map, mode, item, atau fitur baru, event atau banner di dalam game, boost, dan jadwal rilis atau maintenance. Pesan sependek "Added Monarch Race; Rebalanced Floor 3" atau "Did another patch for the trade API" tetap "ya".
+"ya": pesannya menyebut apa saja yang berubah, baru, kembali, atau berakhir di dalam game. Contoh: update, patch, hotfix, perbaikan bug, balance, buff atau nerf, unit, map, mode, item, atau fitur baru, event atau banner di dalam game, boost, jadwal rilis atau maintenance, keikutsertaan game di event resmi Roblox, dan keadaan gamenya sendiri (baru rilis, ditutup, diturunkan Roblox, rating usia berubah). Pesan yang cuma bilang sebuah update atau event bernama sedang berjalan juga "ya". Pesan sependek "Added Monarch Race; Rebalanced Floor 3" atau "Did another patch for the trade API" tetap "ya".
 "tidak": jelas bukan tentang isi game. Contoh: obrolan, candaan, sapaan, ucapan terima kasih, polling waktu, giveaway dan pemenangnya, rekrutmen staf, aturan atau channel server Discord, streaming, film bareng, promosi, "servers restarting", jumlah anggota, gambar atau tautan tanpa keterangan, dan pengumuman yang isinya hanya kode redeem.
 "mungkin": kamu tidak yakin, termasuk kalau pesannya dalam bahasa yang sulit kamu pahami.
 

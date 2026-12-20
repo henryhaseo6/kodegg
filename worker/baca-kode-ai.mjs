@@ -13,13 +13,14 @@ import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { kenalSemua, kodeKita, kodeResmiBaru, pemicuCepat } from "./baca-discord.mjs";
-import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
+import { MURAH, bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
 import { bacaArsip } from "./arsip-discord.mjs";
 import { konteksArsip } from "./src/arsip.mjs";
 import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { gabungKonteks } from "./src/riwayat-kanal.mjs";
 import { gabungKodeAi, susun } from "./src/gabung-berkas.mjs";
-import { bacaKodeAi, bandingkan, calonKodeAi } from "./src/kode-ai.mjs";
+import { VERSI_KODE_AI, bacaKodeAi, bandingkan, calonKodeAi } from "./src/kode-ai.mjs";
+import { saringKode } from "./src/saring-ai.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 // Diuji 20 Des 2026 atas 204 pengumuman yang jawabannya sudah pasti: Sonnet membaca 171 dari 175
@@ -49,7 +50,15 @@ export async function jalankan({ client = null, hitung = false, log = console.lo
   const arsip = arsipAda();
   if (arsip) for (const x of calon) x.sebelumnya = gabungKonteks(konteksArsip(arsip, { ...feed.pesan.find((p) => p.id === x.id), teks: x.teks }, { server: SERVER_RESMI, terkait: 0 }).sebelumnya, x.sebelumnya);
   if (!client) { const { default: Anthropic } = await import("@anthropic-ai/sdk"); client = new Anthropic({ maxRetries: 2, timeout: 60_000 }); }
-  const r = await bacaKodeAi(client, calon, { model, effort: "low" }), biaya = usd(model, r.masuk, r.keluar);
+  // Forward tanpa tanda kode dilihat Haiku dulu; yang jelas bukan kode tak perlu Sonnet.
+  const samar = model === MURAH ? [] : calon.filter((x) => x.samar), s = samar.length ? await saringKode(client, samar, { log }) : null;
+  const perlu = calon.filter((x) => !s || !x.samar || s.lolos.has(x.id));
+  const r = perlu.length ? await bacaKodeAi(client, perlu, { model, effort: "low" }) : { hasil: {}, masuk: 0, keluar: 0, galat: null }, biaya = usd(model, r.masuk, r.keluar);
+  if (s) {
+    catatBiaya(DATA, "saring", s.biaya);
+    for (const x of samar) if (!s.lolos.has(x.id)) r.hasil[x.id] = { sidik: x.sidik, versi: VERSI_KODE_AI, waktu: new Date().toISOString(), kode: [], mati: [], ragu: [] };
+    log(`Penyaring kode: ${samar.length - s.lolos.size} dari ${samar.length} Forward tanpa tanda kode tak perlu dibaca Sonnet ≈ $${s.biaya.toFixed(4)}`);
+  }
   catatBiaya(DATA, "kode", biaya);
   if (r.galat) log(`::warning title=AI pembaca kode::${String(r.galat.message ?? r.galat).slice(0, 200)} — memakai hasil aturan, dicoba lagi nanti`);
   const kita = await kodeKita().catch(() => new Map()), kenal = kenalSemua(kita), kena = [];
