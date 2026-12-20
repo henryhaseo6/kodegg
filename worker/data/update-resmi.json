@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T01:08:43.307Z",
+ "updatedAt": "2026-12-20T02:09:30.583Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1140,6 +1140,22 @@
     }
    }
   ],
+  "driven-football": [
+   {
+    "id": "1583922042028734594",
+    "waktu": "2026-12-19T19:00:42.668Z",
+    "url": "https://www.roblox.com/events/7226677716481868394",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "Driven Football kembali dengan Kickoff Weekend",
+     "en": "Driven Football is back with Kickoff Weekend"
+    },
+    "isi": {
+     "id": "Kickoff Weekend Driven Football dimulai pada Sabtu, 19 Desember, pukul 2 PM Eastern.",
+     "en": "Driven Football's Kickoff Weekend starts Saturday, 19 December, at 2 PM Eastern."
+    }
+   }
+  ],
   "driving-empire": [
    {
     "id": "1583612973836935190",
@@ -1999,7 +2015,38 @@
     }
    }
   ],
+  "off-roading-epic": [
+   {
+    "id": "1583574700750072848",
+    "waktu": "2026-12-18T20:00:30.054Z",
+    "url": "https://www.roblox.com/events/5546741248974520970",
+    "jenis": "update",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "2 kendaraan terbatas baru sudah tersedia",
+     "en": "2 new limited vehicles are now out"
+    },
+    "isi": {
+     "id": "Dua kendaraan terbatas baru kini tersedia. Kendaraan ini akan dihentikan penjualannya pada 1 Januari 2027.",
+     "en": "Two new limited vehicles are now available. These vehicles will be taken off sale on January 1, 2027."
+    }
+   }
+  ],
   "petsim99": [
+   {
+    "id": "1584026267811053589",
+    "waktu": "2026-12-19T17:33:43.591Z",
+    "url": "https://discord.com/channels/349051257702580224/371150675393904640/1583900151632760905",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal dengan SANTA'S WORKSHOP dan ELF HOUSES",
+     "en": "Christmas event with SANTA'S WORKSHOP and ELF HOUSES"
+    },
+    "isi": {
+     "id": "Event Natal ini memberi SERVER LUCK, membuka SANTA'S WORKSHOP, dan membuka 3 ELF HOUSES. Deck a TREE memberi MORE LUCK, dan SLEIGH menjatuhkan FREE HUGES, serta ada PSX Classic CHRISTMAS.",
+     "en": "The Christmas event gives SERVER LUCK, opens SANTA'S WORKSHOP, and unlocks 3 ELF HOUSES. Deck a TREE gives MORE LUCK, the SLEIGH drops FREE HUGES, and a PSX Classic CHRISTMAS is included."
+    }
+   },
    {
     "id": "1583891664077360641",
     "waktu": "2026-12-19T17:00:00.000Z",
@@ -3747,6 +3794,9 @@
   "1581800589938266099": "6486f0c940d6",
   "1582819599974938641": "ea5cafb1e9b5",
   "1581706049566999300": "1b6bd90cedad",
-  "1583891678862653492": "2c7c1ba189c8"
+  "1583891678862653492": "2c7c1ba189c8",
+  "1584026267811053589": "83a23ce93733",
+  "1583574700750072848": "c8126f82de74",
+  "1583922042028734594": "fa67c180f372"
  }
 }

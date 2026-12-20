@@ -2510,3 +2510,34 @@ Catatan AI: Daftar Codes tidak menyebut hadiah untuk tiap kode, sehingga kolom h
 
 **Tanpa kode & tanpa catatan (1):** Road to Area 51 (game baru dipantau / potret pertama)
 
+## 2026-12-20 02:09 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 11 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### CRAZY 8 Ball · 4848 pemain · [deskripsi](https://www.roblox.com/games/107430170196919/)
+Versi 2026-12-20 02:03 UTC · berubah +4/−2 baris
+  + `❄️ SEASON 2: WINTER IS HERE! 17 LIMITED CUES until JANUARY 12!`
+  + `🎄 CHRISTMAS CALENDAR: a door every day! Open all 14 for the Christmas Tree Cue!`
+  + `📋 NEW DAILY + WEEKLY QUESTS!`
+  + `🤝 NEW TRADING HUB: find its portal in the lobby!`
+  − `🔥 SEASON 1: CURSED ENERGY IS HERE! 12 NEW LIMITED CUES! Open Cursed Lucky Blocks before the season ends DECEMBER 12!`
+  − `🆕 NEW GAME MODE: 9 BALL! Find the 9 BALL portal in the lobby!`
+Kode:
+- **220KLIKES** — hadiah: 5 FREE SPINS + A MYSTERY BLOCK — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **200KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 240K LIKES pada 'NEXT CODE AT 240K LIKES' adalah target like, bukan kode. 200KLIKES diambil dari 'Still working code'.
+
+### Dummy Counter Your Friends · 6936 pemain · [deskripsi](https://www.roblox.com/games/128662368175518/)
+Versi 2026-12-20 02:03 UTC · berubah +0/−1 baris
+  − `FULL GAME REWORK COMING SOON!!`
+Kode:
+- **NOBLOOD** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BESTDEV** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HATCH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MELON** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FRAMES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MEH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **GOAT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **DEATH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KAGE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Daftar kode tidak menyebut hadiah, sehingga hadiah dikosongkan.
+
