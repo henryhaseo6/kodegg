@@ -2593,3 +2593,23 @@ Catatan AI: Hanya ajakan join komunitas untuk gems gratis tanpa kode yang bisa d
 
 **Tanpa kode & tanpa catatan (1):** Element Arena (game baru dipantau / potret pertama)
 
+## 2026-12-20 09:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 5 kode · 5 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **DELAY** · Jujutsu Ragdoll — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **DEFENSEATTORNEY** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LIGHTNINGGOD** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SHRINE** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHRISTMAS** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Jujutsu Ragdoll · 5898 pemain · [deskripsi](https://www.roblox.com/games/73856467901047/)
+Versi 2026-12-20 09:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **DELAY** — hadiah: $500 + 2x XP & cash, 15 min — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **DEFENSEATTORNEY** — hadiah: $600 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **LIGHTNINGGOD** — hadiah: $500 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SHRINE** — hadiah: $400 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CHRISTMAS** — hadiah: $400 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Lima kode diambil dari daftar CODES (Rewards → CODES). Teks '(sorry for the wait!)' bukan bagian hadiah sehingga tidak disalin. 'New fighter DEFENSE ATTORNEY' dan 'New fighter LIGHTNING GOD' adalah nama karakter, bukan kode, dan tidak diambil.
+
