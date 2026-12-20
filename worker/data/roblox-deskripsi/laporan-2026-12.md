@@ -2627,3 +2627,15 @@ Versi 2026-12-20 10:07 UTC · berubah +0/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak memuat kode redeem; hanya ajakan bermain dan nama pembuat.
 
+## 2026-12-20 10:35 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Slayers 2 · 6809 pemain · [deskripsi](https://www.roblox.com/games/16205713724/)
+Versi 2026-12-20 10:32 UTC · berubah +2/−2 baris
+  + `Level Cap: 415`
+  + `Can be raised to 475+ with in-game content like the Hinokami Ember.`
+  − `Level Cap: 400`
+  − `Can be raised to 450+ with in-game content like the Hinokami Ember.`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; hanya berisi info level cap, kontrol mobile, dan cerita game.
+
