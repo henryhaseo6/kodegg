@@ -154,11 +154,13 @@ test("hasil build yang tak lengkap ditolak", () => {
   const wajib = ["index.html", "404.html", "id/index.html", "en/index.html", "id/kode-redeem/index.html", "en/codes/index.html", "_redirects", "robots.txt", "sitemap.xml", "sw.js", "cari-kode.json"];
   const game = (n) => ["id", "en"].flatMap((b) => Array.from({ length: n }, (_, i) => `${b}/roblox/g${i}/index.html`));
   const berkas = (nama) => nama.map((x) => ({ nama: x, ukuran: 10 }));
-  const dasar = { berkas: berkas([...wajib, ...game(100)]), buildId: "abc\n", sha: "abc", jumlahGameRoblox: 100, berandaId: `x="B${"a".repeat(86)}"` };
+  const dasar = { berkas: berkas([...wajib, ...game(100)]), buildId: "abc\n", sha: "abc", jumlahGameRoblox: 100, berandaId: `<meta name="google-adsense-account" content="ca-pub-1"> x="B${"a".repeat(86)}"`, adsTxt: "google.com, pub-1, DIRECT, f08c47fec0942fa0\n" };
   assert.deepEqual(periksa(dasar), []);
   assert.match(periksa({ ...dasar, buildId: "dev" })[0], /build-id/);
   assert.equal(periksa({ ...dasar, berkas: berkas([...wajib, ...game(50)]) }).length, 2);
-  assert.match(periksa({ ...dasar, berandaId: "" })[0], /notifikasi/);
+  assert.match(periksa({ ...dasar, berandaId: dasar.berandaId.replace("aaa", "!") })[0], /notifikasi/);
+  assert.match(periksa({ ...dasar, adsTxt: "# iklan belum aktif\n" })[0], /AdSense/);
+  assert.match(periksa({ ...dasar, berandaId: dasar.berandaId.replace(/<meta[^>]*>/, "") })[0], /AdSense/);
   assert.match(periksa({ ...dasar, berkas: berkas([...wajib.filter((x) => x !== "_redirects"), ...game(100)]) })[0], /_redirects/);
   assert.match(periksa({ ...dasar, berkas: [...dasar.berkas, { nama: "besar.mp4", ukuran: 26 * 1048576 }] })[0], /besar\.mp4/);
 });
@@ -173,6 +175,15 @@ test("alarm situs beku tetap bekerja saat semua commit bot bertanda [skip ci]", 
   assert.equal(cekDeploy({ commits, liveMs: jam(6), now: NOW, langsung: true }).buildBulanIni, 0, "jatah build tak terpakai");
   assert.equal(cekDeploy({ commits, liveMs: jam(1), now: NOW, langsung: true }).basi, false);
   assert.equal(cekDeploy({ commits, liveMs: jam(6), now: NOW }).basi, false, "cara lama: [skip ci] memang tak dideploy");
+});
+
+// Nilai PUBLIC_* yang dibaca situs tapi tak diteruskan workflow = fitur yang hilang diam-diam.
+test("workflow: semua env PUBLIC_* yang dibaca situs diteruskan ke build", () => {
+  const wf = readFileSync(join(AKAR, ".github/workflows/deploy-situs.yml"), "utf8");
+  const dipakai = new Set(execFileSync("grep", ["-rhoE", "PUBLIC_[A-Z_]+", join(AKAR, "site/src")], { encoding: "utf8" }).trim().split("\n"));
+  assert.ok(dipakai.has("PUBLIC_VAPID_KEY") && dipakai.has("PUBLIC_ADSENSE_CLIENT"));
+  dipakai.delete("PUBLIC_ADS_PREVIEW"); // kotak contoh iklan untuk dilihat di lokal, tak pernah dipakai situs asli
+  for (const v of dipakai) assert.match(wf, new RegExp(`^ +${v}: `, "m"), `${v} tak diteruskan ke build`);
 });
 
 test("workflow: rahasia Cloudflare hanya ada di langkah unggah", () => {

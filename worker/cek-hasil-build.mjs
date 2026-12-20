@@ -22,7 +22,7 @@ export async function daftarBerkas(dir, akar = dir) {
 }
 
 /** → daftar masalah (kosong = layak diunggah). */
-export function periksa({ berkas, buildId, sha, jumlahGameRoblox = 0, berandaId = "" }) {
+export function periksa({ berkas, buildId, sha, jumlahGameRoblox = 0, berandaId = "", adsTxt = "" }) {
   const masalah = [];
   const ada = new Set(berkas.map((b) => b.nama));
   for (const wajib of ["index.html", "404.html", "id/index.html", "en/index.html", "id/kode-redeem/index.html", "en/codes/index.html", "_redirects", "robots.txt", "sitemap.xml", "sw.js", "cari-kode.json"])
@@ -36,6 +36,9 @@ export function periksa({ berkas, buildId, sha, jumlahGameRoblox = 0, berandaId 
   for (const b of berkas) if (b.ukuran > MAKS_UKURAN) masalah.push(`${b.nama} ${(b.ukuran / 1048576).toFixed(1)} MB, batas Cloudflare 25 MB`);
   // Kunci publik notifikasi: tanpa PUBLIC_VAPID_KEY saat build, lonceng notifikasi hilang diam-diam.
   if (!/\bB[A-Za-z0-9_-]{86}\b/.test(berandaId)) masalah.push("kunci notifikasi tak ada di beranda (PUBLIC_VAPID_KEY kosong saat build)");
+  // ID AdSense dari PUBLIC_ADSENSE_CLIENT. Build pertama di GitHub (20 Des 2026) kehilangan ini di
+  // semua halaman tanpa galat apa pun. Iklan sengaja dimatikan? Hapus pemeriksaan ini juga.
+  if (!/^google\.com, pub-\d+/m.test(adsTxt) || !/name="google-adsense-account"/.test(berandaId)) masalah.push("kode AdSense tak ada di ads.txt atau beranda (PUBLIC_ADSENSE_CLIENT kosong saat build)");
   return masalah;
 }
 
@@ -44,7 +47,7 @@ async function main() {
   const teks = (p) => readFile(join(dir, p), "utf8").catch(() => "");
   const berkas = await daftarBerkas(dir);
   const rb = JSON.parse(await readFile(new URL("./data/roblox-codes.json", import.meta.url), "utf8"));
-  const masalah = periksa({ berkas, buildId: await teks("build-id.txt"), sha, jumlahGameRoblox: Object.keys(rb.games ?? {}).length, berandaId: await teks("id/index.html") });
+  const masalah = periksa({ berkas, buildId: await teks("build-id.txt"), sha, jumlahGameRoblox: Object.keys(rb.games ?? {}).length, berandaId: await teks("id/index.html"), adsTxt: await teks("ads.txt") });
   const mb = berkas.reduce((n, b) => n + b.ukuran, 0) / 1048576;
   console.log(`hasil build: ${berkas.length} berkas, ${mb.toFixed(0)} MB, ${berkas.filter((b) => b.nama.endsWith(".html")).length} halaman, ${Object.keys(rb.games ?? {}).length} game Roblox`);
   if (!masalah.length) return console.log("✓ layak diunggah");
