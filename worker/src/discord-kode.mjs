@@ -441,7 +441,14 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
           if (dapatDaftar) daftar = false;
           continue;
         }
-        const d = bersih.match(new RegExp(`^[•\\-*·▸►➤▹\\s]*(${KODE})\\s*(?:\\s[=:–—-]+>?|[→➜➡⇒»:])\\s+(.+)$`, "u"));
+        // "SUNGODVSDRAGON | Level 10", "\"SOULSOCIETY\" | Level 40" (Anime Crusaders X #update-logs, Jan 2026):
+        // di kanan garis cuma syarat level, jadi tak ada hadiah yang dicatat. Tanda kutipnya boleh hilang satu.
+        const lv = bersih.match(new RegExp(`^[•\\-*·▸►➤▹\\s]*["“”'‘’]?(${KODE})["“”'‘’]?\\s*[|｜]\\s*(?:level|lvl|lv)\\.?\\s*\\d+\\+?\\s*$`, "iu"));
+        if (lv && !MENU.has(lv[1].toLowerCase())) { tambah(lv[1], null, { pendek: true }); dapatDaftar++; continue; }
+        // "* CODE - HERO" di bawah judul "NEW CODE" (100 Days At Sea, Jul 2026).
+        const kd = bersih.match(new RegExp(`^[•\\-*·▸►➤▹\\s]*codes?\\s*[-–—]\\s*["“”]?(${KODE})["“”]?$`, "iu"));
+        if (kd && /^[A-Z0-9_!]{4,}$/.test(kd[1]) && !MENU.has(kd[1].toLowerCase())) { tambah(kd[1]); dapatDaftar++; continue; }
+        const d = bersih.replace(/((?:[=:–—-]+>?|[→➜➡⇒»:])\s+)rewards?\s*:\s*/iu, "$1").match(new RegExp(`^[•\\-*·▸►➤▹\\s]*(${KODE})\\s*(?:\\s[=:–—-]+>?|[→➜➡⇒»:])\\s+(.+)$`, "u"));
         // Berpanah atau bergaris bawah/berangka boleh huruf kecil ("titan_xmas → Santa Titan Skin").
         const tegasD = d && (HADIAH.test(d[2]) || (/[→➜➡⇒»]/.test(bersih) && (/[\d_]/.test(d[1]) || /^[A-Z0-9_!]{5,}$/.test(d[1]))));
         // Huruf campur ("NewAura: 10 trait rerolls", Case Simulator RNG 19 Des 2026) juga jelas kode di

@@ -469,3 +469,13 @@ test("Grimwilds: 'lasts 3 days' tepat sesudah kode = masa berlakunya, bukan hadi
   assert.deepEqual(k("The maintenance will last 1 hour.\nCode: SUMMER24"), [["SUMMER24", null, null]]);
   assert.deepEqual(k("Code: SUMMER24 for 2x Luck (lasts 2 hours)"), [["SUMMER24", "2x Luck (lasts 2 hours)", null]]);
 });
+
+test("daftar kode dengan syarat level, hadiah berlabel, dan \"CODE - X\" (ketemu 20 Des 2026 di arsip pengumuman)", () => {
+  const baca = (t, asal = "Anime Crusaders X #update-logs") => kodeDariPengumuman(t, { asal }).kode.map((k) => [k.code, k.reward]);
+  assert.deepEqual(baca("   * General Bug Fixes\nCODES:\nSUNGODVSDRAGON | Level 10\nUPDATEISHERE | Level 5\nFREERRS | Level 5\n\nGame Link: https://www.roblox.com/games/1/X"), [["SUNGODVSDRAGON", null], ["UPDATEISHERE", null], ["FREERRS", null]]);
+  assert.deepEqual(baca("CODES:\n\"SOULSOCIETY\" | Level 40\n\"HEDOAFUNNY\" | Level 15\n\"TPNE\" | Level 5").map(([k]) => k), ["SOULSOCIETY", "HEDOAFUNNY", "TPNE"]);
+  assert.deepEqual(baca("CODES:\nLastBreath -> Rewards: 5 Rrs, 3 Perfect Stat Cubes\nDestruction -> Rewards: 5 Rrs, +750 Gems"), [["LastBreath", "5 Rrs, 3 Perfect Stat Cubes"], ["Destruction", "5 Rrs, +750 Gems"]]);
+  assert.deepEqual(baca("UPDATE #19\n💰 NEW CODE\n   * CODE - HERO\n⚠️ LIMITED TIME!", "100 Days at Sea #updates").map(([k]) => k), ["HERO"]);
+  // Baris fitur yang kebetulan memakai garis tegak bukan kode.
+  assert.deepEqual(baca("NEW UPDATE\nSTARFALL | Level 10 unit\nUse the codes menu to redeem.").map(([k]) => k), []);
+});
