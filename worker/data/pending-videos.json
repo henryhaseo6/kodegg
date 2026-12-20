@@ -157,6 +157,102 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "build-an-internet-cafe",
+    "name": "Build an Internet Cafe",
+    "displayName": "Build an Internet Cafe",
+    "slug": "build-an-internet-cafe",
+    "players": 2170,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2170,
+    "newCodes": [
+      {
+        "code": "PCBUILD",
+        "reward": ""
+      },
+      {
+        "code": "2KCCU",
+        "reward": "Likely rewards: 20 Income Boost"
+      },
+      {
+        "code": "350K",
+        "reward": "Likely rewards: 20 Gems"
+      },
+      {
+        "code": "WELCM",
+        "reward": ""
+      },
+      {
+        "code": "WNTR",
+        "reward": ""
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-20T07:01:25.466Z",
+    "displayCodes": [
+      {
+        "code": "PCBUILD",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "2KCCU",
+        "reward": "Likely rewards: 20 Income Boost",
+        "isNew": true
+      },
+      {
+        "code": "350K",
+        "reward": "Likely rewards: 20 Gems",
+        "isNew": true
+      },
+      {
+        "code": "WELCM",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WNTR",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "PCBUILD",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "2KCCU",
+        "reward": "Likely rewards: 20 Income Boost",
+        "isNew": true
+      },
+      {
+        "code": "350K",
+        "reward": "Likely rewards: 20 Gems",
+        "isNew": true
+      },
+      {
+        "code": "WELCM",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WNTR",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "allCodes": [
+      "PCBUILD",
+      "2KCCU",
+      "350K",
+      "WELCM",
+      "WNTR"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "pixel-smash",
     "name": "Pixel Smash",
     "displayName": "Pixel Smash [CHRISTMAS]",
@@ -215,6 +311,193 @@
       "BUGFIXES",
       "2KLIKES",
       "ADVENT"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "trench-decay",
+    "name": "Trench Decay",
+    "displayName": "[🎄CHRISTMAS] TRENCH: DECAY",
+    "slug": "trench-decay",
+    "players": 1441,
+    "redeemNote": {
+      "en": "To use codes in TRENCH: DECAY, you must join the studio rook. Roblox Community. Most codes also need you to react to their post in #codes on the official Discord, so the Appy bot can verify you.",
+      "id": "Kamu harus bergabung dengan komunitas Roblox studio rook. Kebanyakan kode juga baru bisa dipakai sesudah kamu react di pengumumannya di #codes Discord resmi, supaya bot Appy bisa memverifikasi kamu.",
+      "links": [
+        {
+          "label": "studio rook. Roblox Community",
+          "url": "https://www.roblox.com/communities/680573053"
+        },
+        {
+          "label": "Discord TRENCH: DECAY",
+          "url": "https://discord.gg/trenchdecay"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 1441,
+    "newCodes": [
+      {
+        "code": "SANTASNICELIST",
+        "reward": "+1 gift open",
+        "sejak": "2026-12-19T00:04:00.000Z"
+      },
+      {
+        "code": "DONTOPENTOOSOON",
+        "reward": "+1 gift open",
+        "sejak": "2026-12-19T00:04:00.000Z"
+      },
+      {
+        "code": "MEDALSFORCHRISTMAS",
+        "reward": "2,000 medals",
+        "sejak": "2026-12-19T00:04:00.000Z"
+      },
+      {
+        "code": "NOTREALLYAWRAPPEDGIFT",
+        "reward": "one Cosmetics, one Charms and one Regalia crate",
+        "sejak": "2026-12-19T00:04:00.000Z"
+      }
+    ],
+    "activeCount": 43,
+    "fetchedAt": "2026-12-20T07:01:25.466Z",
+    "displayCodes": [
+      {
+        "code": "SANTASNICELIST",
+        "reward": "+1 gift open",
+        "isNew": true
+      },
+      {
+        "code": "DONTOPENTOOSOON",
+        "reward": "+1 gift open",
+        "isNew": true
+      },
+      {
+        "code": "MEDALSFORCHRISTMAS",
+        "reward": "2,000 medals",
+        "isNew": true
+      },
+      {
+        "code": "NOTREALLYAWRAPPEDGIFT",
+        "reward": "one Cosmetics, one Charms and one Regalia crate",
+        "isNew": true
+      },
+      {
+        "code": "ROADTOMEDALS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "OPERANDUSRELEASE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "DEADWESTISINTRENCHDECAYSUNIVERSE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "COSMETICALKINGDOM",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "BUGFIXER",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "THANKFULRUSSIANTURKEY",
+        "reward": "1,000 Medals.This code requires you to sign up for 2 events first",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SANTASNICELIST",
+        "reward": "+1 gift open",
+        "isNew": true
+      },
+      {
+        "code": "DONTOPENTOOSOON",
+        "reward": "+1 gift open",
+        "isNew": true
+      },
+      {
+        "code": "MEDALSFORCHRISTMAS",
+        "reward": "2,000 medals",
+        "isNew": true
+      },
+      {
+        "code": "NOTREALLYAWRAPPEDGIFT",
+        "reward": "one Cosmetics, one Charms and one Regalia crate",
+        "isNew": true
+      },
+      {
+        "code": "ROADTOMEDALS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "OPERANDUSRELEASE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "DEADWESTISINTRENCHDECAYSUNIVERSE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "COSMETICALKINGDOM",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "ROADTOMEDALS",
+      "OPERANDUSRELEASE",
+      "DEADWESTISINTRENCHDECAYSUNIVERSE",
+      "COSMETICALKINGDOM",
+      "BUGFIXER",
+      "THANKFULRUSSIANTURKEY",
+      "CODEWORKYPRIVATEPROPERTEH",
+      "THANKSGIVINGBOUNTY",
+      "THANKSGIVINGDANCE",
+      "THANKSGIVINGFEAST",
+      "THANKSGIVINGMANIFEST",
+      "THANKSGIVINGRAFFLE",
+      "QOLFINALLYUPDATE",
+      "LIVEANDLETLIVE",
+      "10MVISITS",
+      "BOSSTOKENHEADSTART",
+      "20KENLISTEES",
+      "TARTARUSTARTARSAUCE",
+      "REGARDINGREGALIA",
+      "PUMPKINPLEASE",
+      "HEAVYMEDAL",
+      "OKAYONEMORECODE",
+      "WHATISMYFUTURE",
+      "LETSGETTHISPARTYSTARTED",
+      "GIVEMEMYHAND",
+      "FINALMEDALCODE",
+      "COSMETICSNEW",
+      "THECODEXBADGE",
+      "LIVESTREAMBADGEHUNT",
+      "ITSALLOURBIRTHDAYS",
+      "SOMEHOWSTANDOUT",
+      "FIXESAREDONE",
+      "PROTOTYPECLAIMCODE",
+      "SUPERCODE1000",
+      "BRAZILINDEP",
+      "STEELBOUNDSET",
+      "JMTDECAYERS",
+      "DEFENSEWEEKENDBASH",
+      "HERETICHAT",
+      "SANTASNICELIST",
+      "DONTOPENTOOSOON",
+      "MEDALSFORCHRISTMAS",
+      "NOTREALLYAWRAPPEDGIFT"
     ]
   },
   {
