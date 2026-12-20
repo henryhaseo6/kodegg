@@ -28,7 +28,7 @@ const asal = (x, l) => (typeof x === "string" ? x : x[l]);
 const besarAwal = (s) => s[0].toUpperCase() + s.slice(1);
 // [bulan, isi ID, isi EN]: bundle dan set menurut bulan rilisnya.
 const BUNDLE = [
-  ["Desember 2026", "December 2026", "Squishy (Squishot Gun, Squishsplitter Axe); Gingersnap (Sugarshot Gun, Candycut Knife); Yuletide (Ribbon Knife, Dasher Gun, Stag Sniper); Permafrost (Piercer Bow, Reaver Axe)."],
+  ["Desember 2026", "December 2026", "Squishy (Squishot Gun, Squishsplitter Axe, Death Effect); Gingersnap (Sugarshot Gun, Candycut Knife, Death Effect); Yuletide (Ribbon Knife, Dasher Gun, Stag Sniper, Death Effect); Permafrost (Piercer Bow, Reaver Axe, Death Effect)."],
   ["November 2026", "November 2026", "Sparkletime (Prism Gun, Shard Knife); Silkbloom (Blush Gun, Edge Knife); Nightnova (Nightnova’s Fang, Nightnova’s Flight Bow); Darkheart (Darkheart’s Vow Gun, Darkheart’s Promise Knife)."],
   ["Oktober 2026", "October 2026", "Dusekkar (Dusekkar’s Cast, Dusekkar’s Malice); Prismbloom (Wrath, Gaze, Thorn); Widow (Widow’s Wrath Scythe, Widow’s Curse Sniper); Duskwing (Fang Knife, Shot Gun)."],
   ["September 2026", "September 2026", "Raven; Phoenix (Ascension Bow, Firewing Knife); Starwing (Starwing Monarch, Starwing Pulse)."],
@@ -52,7 +52,7 @@ export default {
       en: "ELFECTION rewards, where every Ancient weapon came from, how Ranked works, crate contents, stock times and ban rules.",
     },
   },
-  diperbarui: "2026-12-19T19:35:00Z",
+  diperbarui: "2026-12-20T02:43:00Z",
   ringkas: {
     id: "Murderers VS Sheriffs adalah game duel di Roblox dari MVS Duels Community. Kamu bertarung dengan pisau dan pistol, dari 1v1 sampai pertandingan tim. Gamenya dibuat Februari 2025 dan sudah dikunjungi 2,2 miliar kali. Kodenya jarang keluar dan biasanya memberi coins, jadi kebanyakan senjata didapat dari event, crate, dan Ranked.",
     en: "Murderers VS Sheriffs is a duelling game on Roblox by MVS Duels Community. You fight with knives and guns, from 1v1s up to team matches. It was created in February 2025 and has passed 2.2 billion visits. Codes are rare and usually give coins, so most weapons come from events, crates and Ranked.",
@@ -60,8 +60,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-09T21:00:00Z",
-      id: ["ELFECTION, 20 Desember sampai 10 Januari", "Mode Infection versi Natal dengan 10 tier hadiah. Mulainya pukul 04.00 WIB dan cuma 3 minggu."],
-      en: ["ELFECTION, 19 December to 9 January", "A festive version of Infection with 10 tiers of rewards. It starts at 21:00 UTC and lasts only 3 weeks."],
+      id: ["ELFECTION, 20 Desember sampai 10 Januari", "Mode Infection versi Natal dengan 10 tier hadiah. Sudah dimulai, dan berakhir 10 Januari sekitar pukul 04.00 WIB."],
+      en: ["ELFECTION, 19 December to 9 January", "A festive version of Infection with 10 tiers of rewards. It is live now and ends around 21:00 UTC on 9 January."],
     },
   ],
   ejaan: [
@@ -183,6 +183,13 @@ export default {
     en: ["Summarised from Murderers VS Sheriffs' official events on its", "Roblox game page"],
   },
   update: [
+    { waktu: "2026-12-19T21:00:00Z", kode: [], besar: true,
+      rincian: {
+        id: ["Mode Elfection: bertahan dari kawanan elf, atau ikut mengubah pemain lain jadi elf sebelum waktunya habis", "Hadiah: 10 tier quest, dengan Merry Majesty Gun (Ancient) di tier terakhir", "Squishy Bundle: Squishot Gun, Squishsplitter Axe, dan Squishy Death Effect, waktunya terbatas", "Durasi: 3 minggu"],
+        en: ["Elfection mode: survive the growing army of elves, or help turn everyone into one before time runs out", "Rewards: 10 quest tiers, with the Ancient Merry Majesty Gun at the end", "Squishy Bundle: the Squishot Gun, Squishsplitter Axe and Squishy Death Effect, for a limited time", "Duration: 3 weeks"],
+      },
+      id: ["ELFECTION dan Squishies", "Infection versi Natal, dengan hadiahnya sendiri."],
+      en: ["ELFECTION and Squishies", "A Christmas take on Infection, with its own rewards."] },
     { waktu: "2026-12-12T21:00:00Z", kode: [], besar: true,
       rincian: {
         id: ["Advent Calendar: 14 hari hadiah, dengan Polaris Wish (Ancient) sebagai salah satu isinya", "Gingersnap Bundle: pistol, pisau, dan death effect bertema kue jahe", "Lobby: kini bisa perang bola salju"],
