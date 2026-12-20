@@ -1,9 +1,10 @@
 # JALUR CEPAT DISCORD (17 Des 2026) — dipicu Cron Worker Cloudflare (cron/worker.js,
 # tick "*/10 * * * *") tiap 10 menit, kecuali di menit :00 (run bot per jam sudah
-# jalan). Cuma MEMBACA pengumuman Discord baru (worker/baca-discord.mjs --cek, tanpa
-# commit, tanpa deploy). Ada kode resmi baru / gambar untuk OCR / kode ragu → memicu
-# run bot lengkap (update-codes) sekarang, yang men-deploy situs karena ada kode baru.
-# Kuota build Cloudflare hanya terpakai sebanyak kode baru.
+# jalan). Cuma MEMBACA pengumuman Discord baru (worker/baca-discord.mjs --cek, tanpa commit).
+#   - ada kode resmi baru → deploy-situs.yml sekarang juga (20 Des 2026): tampil ±4 menit lagi
+#   - kode baru / gambar untuk OCR / kode ragu → run bot lengkap (update-codes), yang mencatatnya,
+#     mengirim notifikasi, dan membuat videonya
+# Saat deploy langsung mati (mode-deploy.sh = 0), hanya run bot lengkap yang dipicu, seperti dulu.
 name: discord-cepat
 
 on:
@@ -22,7 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      # Run bot lengkap sedang antre/jalan → dia yang akan membaca Discord; lewati.
+      # Run bot lengkap yang sedang jalan akan mencatat kodenya, jadi jangan diantrekan satu lagi.
+      # Ceknya sendiri tetap jalan: pengumuman bisa datang SESUDAH run itu membaca Discord.
       - name: Bot lengkap sedang jalan?
         id: sibuk
         env:
@@ -33,25 +35,31 @@ jobs:
           echo "sibuk=$([ "${n:-0}" -gt 0 ] && echo ya || echo tidak)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v5
-        if: steps.sibuk.outputs.sibuk == 'tidak'
         with:
           fetch-depth: 1
 
       - uses: actions/setup-node@v5
-        if: steps.sibuk.outputs.sibuk == 'tidak'
         with:
           node-version: 22
 
       - name: Cek pengumuman Discord baru
         id: cek
-        if: steps.sibuk.outputs.sibuk == 'tidak'
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: node worker/baca-discord.mjs --cek
 
-      - name: Ada kode baru → jalankan bot lengkap sekarang
+      - name: Ada kode baru → deploy sekarang, lalu bot lengkap
         if: steps.cek.outputs.picu == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run update-codes.yml -R "$GITHUB_REPOSITORY" --ref main
+          DEPLOY_LANGSUNG: ${{ vars.DEPLOY_LANGSUNG }}
+          SIBUK: ${{ steps.sibuk.outputs.sibuk }}
+          KODE: ${{ steps.cek.outputs.kode }}
+        run: |
+          DIDEPLOY=0
+          if [ "${KODE:-0}" -gt 0 ] && [ "$(bash .github/skrip/mode-deploy.sh)" = "1" ]; then
+            gh workflow run deploy-situs.yml -R "$GITHUB_REPOSITORY" --ref main && DIDEPLOY=1
+          fi
+          echo "deploy langsung diminta: $DIDEPLOY · bot lengkap sedang jalan: $SIBUK"
+          [ "$SIBUK" = "ya" ] || gh workflow run update-codes.yml -R "$GITHUB_REPOSITORY" --ref main -f kode_sudah_dideploy=$DIDEPLOY

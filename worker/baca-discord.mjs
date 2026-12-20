@@ -318,7 +318,7 @@ async function main() {
   if (cek) {
     const alasan = pemicuCepat(baru, kita);
     console.log(`Jalur cepat Discord: ${baru.length} pesan baru sejak run bot terakhir${alasan.length ? ` → PICU run bot lengkap: ${alasan.join("; ")}` : " — tak ada kode baru"}`);
-    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `picu=${alasan.length ? "true" : "false"}\n`);
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `picu=${alasan.length ? "true" : "false"}\nkode=${kodeResmiBaru(baru, kita).length}\n`);
     return;
   }
   // Kapan OCR-nya diminta — alarm "belum dibaca OCR" menghitung dari sini.

@@ -17,7 +17,11 @@ export const JUDUL = "[ALARM] Situs kodegg.com tidak ter-deploy";
 export const TUNGGU_MS = 90 * 60e3; // antre + build + deploy wajarnya < 30 menit
 export const BATAS_BASI_MS = 3 * 3600e3;
 export const MIN_TERLEWAT = 2;
-const SKIP = /\[(skip ci|ci skip)\]/i;
+const SKIP = /\[(skip[ -]ci|ci[ -]skip|cf-pages-skip)\]/i;
+// Deploy langsung (deploy-situs.yml, 20 Des 2026): semua commit bot bertanda [skip ci] supaya
+// Cloudflare tak ikut membangun, jadi yang seharusnya tayang dikenali dari isinya: data tiap jam
+// dan push manual. Catatan video dan [skip ci] lain memang tak dideploy sendiri.
+const LANGSUNG = /^chore: update data \(kode\/event\/berita\)|\[cf-pages-skip\]/i;
 
 /** v di /cari-kode.json (Date.now().toString(36) saat build) → ms. */
 export const waktuBuild = (v) => {
@@ -28,16 +32,19 @@ export const waktuBuild = (v) => {
 /**
  * @param commits [{ waktuMs, sha, pesan }] first-parent main
  * @param liveMs  waktu build situs yang sedang live
+ * @param langsung deploy lewat GitHub Actions (Variable DEPLOY_LANGSUNG = 1)
  */
-export function cekDeploy({ commits, liveMs, now = Date.now() }) {
-  const deploy = commits.filter((c) => !SKIP.test(c.pesan)).sort((a, b) => b.waktuMs - a.waktuMs);
+export function cekDeploy({ commits, liveMs, now = Date.now(), langsung = false }) {
+  const urut = [...commits].sort((a, b) => b.waktuMs - a.waktuMs);
+  const build = urut.filter((c) => !SKIP.test(c.pesan)); // yang memakai jatah build Cloudflare
+  const deploy = langsung ? urut.filter((c) => !SKIP.test(c.pesan) || LANGSUNG.test(c.pesan)) : build;
   const awalBulan = Date.UTC(new Date(now).getUTCFullYear(), new Date(now).getUTCMonth(), 1);
-  const buildBulanIni = deploy.filter((c) => c.waktuMs >= awalBulan).length;
+  const buildBulanIni = build.filter((c) => c.waktuMs >= awalBulan).length;
   if (!liveMs) return { basi: false, alasan: "waktu build live tak terbaca", buildBulanIni };
   // Commit deploy yang sudah cukup lama untuk selesai, tapi lebih baru dari build live.
   const terlewat = deploy.filter((c) => c.waktuMs > liveMs && now - c.waktuMs >= TUNGGU_MS);
   const basi = terlewat.length >= MIN_TERLEWAT && now - liveMs >= BATAS_BASI_MS;
-  return { basi, liveMs, terlewat, buildBulanIni, jamBasi: Math.round((now - liveMs) / 36e5) };
+  return { basi, liveMs, terlewat, buildBulanIni, langsung, jamBasi: Math.round((now - liveMs) / 36e5) };
 }
 
 const fmt = (ms) => new Date(ms).toISOString().replace("T", " ").slice(0, 16) + " UTC";
@@ -53,6 +60,7 @@ export function isiIssue(s, opsi = {}) {
     `1. Jatah build paket gratis (500/bulan) mulai ditegakkan${s.buildBulanIni >= 500 ? " — **bulan ini sudah lewat 500**" : ""}.`,
     "2. Build gagal beruntun — buka Cloudflare → Workers & Pages → kodegg → Deployments, lihat log build yang merah.",
     "3. Cloudflare sedang gangguan (https://www.cloudflarestatus.com).",
+    ...(s.langsung ? ["4. Deploy langsung dari GitHub gagal — buka tab Actions → deploy-situs. Mengosongkan Variable DEPLOY_LANGSUNG mengembalikan situs ke build Cloudflare."] : []),
     "",
     "Bot tetap menarik dan menyimpan data tiap jam; begitu satu deploy berhasil, semuanya langsung tampil. Issue ini ditutup otomatis saat situs kembali ter-update.",
     opsi.runUrl ? `\nDicek oleh run: ${opsi.runUrl}` : "",
