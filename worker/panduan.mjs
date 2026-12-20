@@ -137,7 +137,7 @@ export function isiIssue(usul, { nama, halaman = null, mention = null }) {
       menunggu ? `Developer **${nama}** mengumumkan sesuatu yang mengubah isi Panduan. **Belum tayang.**` : `Panduan **${nama}** baru saja diperbarui otomatis, karena angka lama dan barunya tertulis jelas di pengumuman developer.`,
       ...(halaman ? ["", `Halaman: ${halaman}`] : []), "",
       ...usul.flatMap((u, i) => [
-        `### ${i + 1}. ${aman(u.bagian)}${u.nama ? ` → ${aman(u.nama)}` : ""}${u.jenis === "tambahan" ? " (baris baru)" : u.jenis === "hapus" ? " (dihapus)" : ""}`,
+        `### ${i + 1}. ${aman(u.bagian)}${u.nama ? ` → ${aman(u.jenis === "tambahan" ? u.baru.nama : u.nama)}` : ""}${u.jenis === "tambahan" ? " (baris baru)" : u.jenis === "hapus" ? " (dihapus)" : ""}`,
         `- **Kenapa:** ${aman(u.alasan)}`,
         `- **Kata developer, ${tgl(u.waktu)}:** "${aman(u.kutipan)}"${u.url ? ` ([lihat](${u.url}))` : ""}`,
         ...(u.jenis === "tambahan" ? [`- **Baris baru:** ${aman(u.baru.nama)}`] : [`- **Sebelum:** ${aman(u.lama.id)}`]),
