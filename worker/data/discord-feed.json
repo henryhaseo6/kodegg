@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:21:55.160Z",
+ "updatedAt": "2026-12-20T11:16:32.942Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,7 +25,7 @@
   "1583710403215630387": "1584150736605028427",
   "1583839939781599292": "1584146693778051112",
   "1584088213268594859": "1584088425961754699",
-  "1584114733475438642": "1584149430842433579"
+  "1584114733475438642": "1584167042926379230"
  },
  "pesan": [
   {
@@ -4533,6 +4533,21 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2134589634390761710) Discord Event [Ripening Apple - Review Sharing Event] has now begun! Participate in the event to receive "
+  },
+  {
+   "id": "1584167042926379230",
+   "waktu": "2026-12-20T11:01:58.430Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381660977598575/1584163951707558010",
+   "channelAsal": "Anime Crusaders X #sub-anncs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "I am aware of the massive lag spike issues occurring during matches for various reasons and it has been reported to the devs.",
+   "ai": true
   }
  ]
 }
