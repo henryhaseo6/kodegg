@@ -19,7 +19,20 @@ export function gabungKodeAi(a, b, now = Date.now()) {
   return { v: 1, hasil: Object.fromEntries(Object.entries(h).filter(([id]) => now - waktuId(id) < SIMPAN_HARI * 864e5).sort(([x], [y]) => (BigInt(x) < BigInt(y) ? -1 : 1))) };
 }
 
-export const GABUNG = { "update-resmi.json": gabungUpdateResmi, "kode-ai-discord.json": gabungKodeAi, "biaya-ai.json": gabungBiaya };
+// Keputusan pemilik situs tak pernah kalah oleh versi yang belum mengetahuinya.
+const TINGKAT = { menunggu: 0, tayang: 1, basi: 2, ditolak: 2, batal: 3 };
+/** Usulan Panduan (panduan.mjs): gabungan semua usulan; status yang lebih jauh menang. Murni. */
+export function gabungPanduan(a, b) {
+  if (!b?.ubah) return a;
+  if (!a?.ubah) return b;
+  const per = new Map(b.ubah.map((u) => [u.id, u]));
+  for (const u of a.ubah) { const l = per.get(u.id); if (!l || (TINGKAT[u.status] ?? 0) >= (TINGKAT[l.status] ?? 0)) per.set(u.id, u); }
+  // Versi petunjuk berbeda → daftar bacaannya tak bisa dicampur; yang lebih baru dipakai.
+  const dibaca = a.versi === b.versi ? { ...b.dibaca, ...a.dibaca } : (a.versi ?? 0) > (b.versi ?? 0) ? a.dibaca : b.dibaca;
+  return { ...a, versi: Math.max(a.versi ?? 1, b.versi ?? 1), ubah: [...per.values()].sort((x, y) => String(x.pada).localeCompare(String(y.pada))), dibaca };
+}
+
+export const GABUNG = { "panduan-ubah.json": gabungPanduan, "update-resmi.json": gabungUpdateResmi, "kode-ai-discord.json": gabungKodeAi, "biaya-ai.json": gabungBiaya };
 export const susun = (isi) => JSON.stringify(isi, null, 1) + "\n";
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {

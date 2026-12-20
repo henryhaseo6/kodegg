@@ -55,6 +55,9 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0 # history penuh → rebase saat push tahan-balapan andal (bukan shallow)
+          # Run yang mengantre di belakang run lain mulai dari main TERBARU, bukan dari commit saat ia diminta
+          # (20 Des 2026): data yang disimpan run sebelumnya dulu dibaca & dibayar AI lagi, lalu ditimpa.
+          ref: ${{ github.ref_name }}
           filter: blob:none # tanpa isi berkas lama (diambil bila perlu): 1,9 menit → 6 detik, 20 Des 2026
 
       - uses: actions/setup-node@v5

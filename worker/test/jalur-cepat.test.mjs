@@ -32,7 +32,7 @@ function repo(t) {
   for (const f of ["gabung-ocr.mjs", "gabung-update.mjs", "gabung-berkas.mjs", "biaya-ai.mjs"]) copyFileSync(join(AKAR, "worker/src", f), join(kerja, "worker/src", f));
   const tulis = (nama, isi) => writeFileSync(join(kerja, "worker/data", nama), JSON.stringify(isi));
   tulis("codes.json", { v: 1 }); tulis("new-codes.json", { codes: [] }); tulis("new-roblox-codes.json", { codes: [] }); tulis("yt-playlists.json", {}); tulis("video-state.json", { date: "2026-12-20", todayCount: 1, posted: {}, log: [] });
-  tulis("video-harian.json", {}); tulis("kuota-yt.json", {}); tulis("discord-feed.json", { pesan: [] }); tulis("update-resmi.json", { v: 1, versi: 4, update: {}, kodeNyasar: [], dibaca: {} }); tulis("kode-ai-discord.json", { v: 1, hasil: {} }); tulis("biaya-ai.json", { v: 1, hari: {} });
+  tulis("video-harian.json", {}); tulis("kuota-yt.json", {}); tulis("discord-feed.json", { pesan: [] }); tulis("update-resmi.json", { v: 1, versi: 4, update: {}, kodeNyasar: [], dibaca: {} }); tulis("kode-ai-discord.json", { v: 1, hasil: {} }); tulis("biaya-ai.json", { v: 1, hari: {} }); tulis("panduan-ubah.json", { v: 1, versi: 1, ubah: [], dibaca: {} });
   git(kerja, "add", "-A"); git(kerja, "commit", "-q", "-m", "awal [skip ci]"); git(kerja, "push", "-q", "-u", "origin", "main");
   const simpan = (tahap, env = {}) => {
     const keluaran = join(dir, `keluaran-${Math.round(performance.now() * 1000)}`);
@@ -149,6 +149,18 @@ test("pengumuman yang dibaca jalur cepat selagi bot lengkap menarik data tak dib
   assert.deepEqual([Object.keys(lokal("update-resmi.json").dibaca), lokal("biaya-ai.json").hari["2026-12-20"], lokal("codes.json")], [["1", "3"], { "discord-cepat:entri": 0.02 }, { v: 7 }]);
   const y = readFileSync(join(AKAR, ".github/workflows/update-codes.yml"), "utf8"), di = (s) => { const i = y.indexOf(s); assert.ok(i > 0, s); return i; };
   assert.ok(di("- name: Tarik data time-sensitive") < di("- name: Segarkan hasil AI") && di("- name: Segarkan hasil AI") < di("run: node worker/baca-update.mjs"));
+});
+
+test("usulan Panduan dari run sebelumnya selamat, dan balasan pemilik tak kembali jadi menunggu", (t) => {
+  const r = repo(t), f = "worker/data/panduan-ubah.json", u = (id, status, pada) => ({ id, status, pada }), isi = (ubah, dibaca) => ({ v: 1, versi: 1, ubah, dibaca }), lain = join(r.dir, "lain");
+  tulisIndah(join(r.kerja, f), isi([u("a", "menunggu", "1")], { 1: "s" })); r.git(r.kerja, "commit", "-qam", "dasar [skip ci]"); r.git(r.kerja, "push", "-q", "origin", "main");
+  r.git(r.dir, "clone", "-q", r.jauh, lain);
+  tulisIndah(join(lain, f), isi([u("a", "tayang", "1"), u("b", "menunggu", "2")], { 1: "s", 2: "s" })); r.git(lain, "commit", "-qam", "run sebelumnya [skip ci]"); r.git(lain, "push", "-q", "origin", "main");
+  tulisIndah(join(r.kerja, f), isi([u("a", "menunggu", "1"), u("c", "tayang", "3")], { 1: "s", 3: "s" }));
+  assert.deepEqual(r.simpan("data", { LANGSUNG: "1" }).keluar, ["terkirim=1", "minta_deploy=1"]);
+  const d = JSON.parse(r.git(r.jauh, "show", `main:${f}`));
+  assert.deepEqual([d.ubah.map((x) => [x.id, x.status]), Object.keys(d.dibaca)], [[["a", "tayang"], ["b", "menunggu"], ["c", "tayang"]], ["1", "2", "3"]]);
+  assert.match(readFileSync(join(AKAR, ".github/workflows/update-codes.yml"), "utf8"), /ref: \$\{\{ github\.ref_name \}\}/);
 });
 
 test("bot lengkap menyusul jalur cepat: ringkasan keduanya selamat", (t) => {
