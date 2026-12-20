@@ -1,6 +1,162 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "bey-rivals",
+    "name": "Bey Rivals",
+    "displayName": "[🔥] Bey Rivals",
+    "slug": "bey-rivals",
+    "players": 2583,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2583,
+    "newCodes": [
+      {
+        "code": "LEGACYSPRIGGAN",
+        "reward": ""
+      },
+      {
+        "code": "HALBERDDROP",
+        "reward": ""
+      },
+      {
+        "code": "CRIMSONEDGE",
+        "reward": ""
+      }
+    ],
+    "activeCount": 33,
+    "fetchedAt": "2026-12-20T06:01:35.576Z",
+    "displayCodes": [
+      {
+        "code": "LEGACYSPRIGGAN",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HALBERDDROP",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CRIMSONEDGE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "RIPANDROLL",
+        "reward": "50,000 Bey Points, 20 Spin Tickets, and 6 Lucky Spins",
+        "isNew": false
+      },
+      {
+        "code": "SPINTOWIN",
+        "reward": "25 Spin Tickets, 10 Lucky Spins, and 20 Trait Tokens",
+        "isNew": false
+      },
+      {
+        "code": "GRINDTIME",
+        "reward": "70,000 Bey Points, 10 Lucky Spins, and 30 Trait Tokens.For level 10+ only",
+        "isNew": false
+      },
+      {
+        "code": "CLASSICISBACK",
+        "reward": "50,000 Bey Points, 20 Tickets, 8 Lucky Spins, and 15 Trait Tokens",
+        "isNew": false
+      },
+      {
+        "code": "DELAYEDNOTDENIED",
+        "reward": "30 Spin Tickets, 10 Lucky Spins, and 20 Tokens",
+        "isNew": false
+      },
+      {
+        "code": "BIGDELAYBIGUPDATE",
+        "reward": "75,000 Bey Points, 30 Tokens, and 6 Lucky Spins",
+        "isNew": false
+      },
+      {
+        "code": "BCSOLCAMPUS",
+        "reward": "50,000 BP, 20 Spin Tickets, and 6 Lucky Spins.For level 10+ only",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "LEGACYSPRIGGAN",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HALBERDDROP",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CRIMSONEDGE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "RIPANDROLL",
+        "reward": "50,000 Bey Points, 20 Spin Tickets, and 6 Lucky Spins",
+        "isNew": false
+      },
+      {
+        "code": "SPINTOWIN",
+        "reward": "25 Spin Tickets, 10 Lucky Spins, and 20 Trait Tokens",
+        "isNew": false
+      },
+      {
+        "code": "GRINDTIME",
+        "reward": "70,000 Bey Points, 10 Lucky Spins, and 30 Trait Tokens.For level 10+ only",
+        "isNew": false
+      },
+      {
+        "code": "CLASSICISBACK",
+        "reward": "50,000 Bey Points, 20 Tickets, 8 Lucky Spins, and 15 Trait Tokens",
+        "isNew": false
+      },
+      {
+        "code": "DELAYEDNOTDENIED",
+        "reward": "30 Spin Tickets, 10 Lucky Spins, and 20 Tokens",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "LEGACYSPRIGGAN",
+      "HALBERDDROP",
+      "CRIMSONEDGE",
+      "RIPANDROLL",
+      "SPINTOWIN",
+      "GRINDTIME",
+      "CLASSICISBACK",
+      "DELAYEDNOTDENIED",
+      "BIGDELAYBIGUPDATE",
+      "BCSOLCAMPUS",
+      "TOURNAMENTARC",
+      "GUSTGARUDA",
+      "SORRYFORTHEDELAY",
+      "DIVINESWAP",
+      "BOSSEVENT",
+      "WORTHTHEDELAY",
+      "DELAYISOVER",
+      "KREISRETURNS",
+      "RANKEDISBACK",
+      "GIFTING",
+      "PARRYFIX",
+      "LESSLAG",
+      "BOSSBALANCE",
+      "HARDMODEFIX",
+      "SrryForDelay",
+      "RankedRehaul",
+      "EVOLUTION",
+      "PRELAUNCH",
+      "SPINSTEALNERF",
+      "BUGSWEEP",
+      "HORSEMANRAGE",
+      "TRAITGRIND",
+      "CONTROLLERFIX"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "pixel-smash",
     "name": "Pixel Smash",
     "displayName": "Pixel Smash [CHRISTMAS]",
