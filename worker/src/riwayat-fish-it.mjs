@@ -32,8 +32,11 @@ const RIWAYAT = [
   ["2025-11-24T01:55:00Z", "a", "LUCKYTOTEM", "1 free Luck Totem"],
   ["2025-11-25T07:46:00Z", "g", "COUNTTRANSCENDEDSTONES", "automatically update your Element Rod quest progress"],
   ["2025-12-15T08:40:00Z", "g", "SORRYQUEST", "a free Luck Totem"],
+  // CELEBRATE & GIFTGIVING: 16–28 Des 2025 terlewat di tempelan, dilengkapi dari ekspor channel 20 Des 2026.
+  ["2025-12-21T05:40:00Z", "g", "CELEBRATE", "x1 Rare Present"],
   ["2025-12-23T05:00:00Z", "s", "2BILLION", null],
   ["2025-12-23T05:42:00Z", "a", "FREEPRESENTS", null],
+  ["2025-12-25T14:15:00Z", "g", "GIFTGIVING", "1 Epic Present"],
   ["2025-12-31T17:51:00Z", "a", "HAPPY2026", "a free luck totem"],
   ["2025-12-31T18:17:00Z", "a", "GO2026", "a new rod skin"],
   ["2026-01-04T00:09:00Z", "g", "3BILLION", "x2 Luck II Potions"],
