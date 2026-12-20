@@ -6,6 +6,9 @@ const SALAH_CATAT = {
   // Hamsters), dicatat redeem-code-tracker juga di game ini. Arsip AFK Journey tetap memuatnya.
   tlon: ["Launch", "Open", "Type", "Enjoy", "CourageAndFriendship", "HALLOWEEN2026"],
   isekai: ["Open", "Select", "Paste", "Enjoy"],
+  // "Crates" & "REVERT2 achievements" = potongan kalimat; LAYERS100K = salah ketik PLAYERS100K (hadiah dan tanggalnya
+  // sama persis). Dicocokkan dengan 190 kode di #announcements resminya, 20 Des 2026.
+  "attack-on-titan-revolution": ["Crates", "REVERT2 achievements", "LAYERS100K"],
 };
 // Kode yang diumumkan developer untuk game LAIN, jadi ejaan huruf besar/kecilnya tak penting (19 Des 2026).
 // Ultraw Games mengumumkan semua gamenya di satu channel #updates, dan situs lain salah menaruhnya:

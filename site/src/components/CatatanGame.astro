@@ -183,7 +183,7 @@ const langkah = [
 
     {!riwayat && c.panduan && (
       <>
-        <h3>{id ? "Panduan dari pemain" : "Guides by players"}</h3>
+        <h3>{c.panduan.judul?.[lang] ?? (id ? "Panduan dari pemain" : "Guides by players")}</h3>
         <p>{c.panduan.ket[lang]}</p>
         <ul>
           {c.panduan.daftar.map((p) => (

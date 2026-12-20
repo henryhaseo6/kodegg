@@ -50,6 +50,20 @@ test("Adopt Me!: jumlah Needs per umur cocok dengan totalnya, dan angkanya sama 
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
+test("Attack on Titan Revolution: 190 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "attack-on-titan-revolution", c = Object.fromEntries(semuaCatatan())[id];
+  const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code)), ditulis = c.update.flatMap((u) => u.kode);
+  assert.equal(new Set(resmi).size, 190);
+  assert.deepEqual(resmi.filter((k) => !ditulis.includes(k)), []);
+  assert.deepEqual(ditulis.filter((k) => !resmi.includes(k)), []);
+  assert.equal(new Set(ditulis).size, ditulis.length, "tiap kode sekali saja");
+  for (const l of ["id", "en"]) assert.match(c.ringkas[l], /\b190\b/);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
+
 test("Anime Crusaders X: semua kode di riwayat pengumuman resmi ikut tertulis di riwayat update", async () => {
   const { RIWAYAT_ACX } = await import("../../worker/src/riwayat-acx.mjs");
   const c = Object.fromEntries(semuaCatatan())["anime-crusaders"];

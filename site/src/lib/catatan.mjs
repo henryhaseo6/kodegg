@@ -5,6 +5,7 @@ import adoptMe from "../catatan/adopt-me.mjs";
 import animeCrusaders from "../catatan/anime-crusaders.mjs";
 import animePixelLegends from "../catatan/anime-pixel-legends.mjs";
 import ascendia from "../catatan/ascendia-online.mjs";
+import attackOnTitan from "../catatan/attack-on-titan-revolution.mjs";
 import fishIt from "../catatan/fish-it.mjs";
 import grimwilds from "../catatan/grimwilds.mjs";
 import illegalSoccer from "../catatan/illegal-soccer.mjs";
@@ -24,7 +25,7 @@ import volleyballLegends from "../catatan/volleyball-legends.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
 import { semuaUbah, terapkanUbah } from "./panduan-ubah.mjs";
 
-const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
+const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
 // Tulisan tangan + perubahan dari pengumuman developer yang ditempelkan bot (lib/panduan-ubah.mjs).
 const jadi = new Map();
 export const catatanGame = (id) => {
