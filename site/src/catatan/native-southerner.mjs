@@ -16,7 +16,7 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-20T16:30:00Z",
+  diperbarui: "2026-12-20T19:30:00Z",
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
@@ -39,8 +39,8 @@ export default {
     },
     {
       sampai: "2026-12-31T13:00:00Z",
-      id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Sejak 19 Desember, tiap misi Natal memberi 35 kepingan salju, bukan kotak lagi. Tukar 100 kepingan dengan satu kotak di tab Tukar sebelum event-nya berakhir."],
-      en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Since 19 December each Christmas quest gives 35 snowflakes instead of boxes. Trade 100 snowflakes for one box in the Exchange tab before the event ends."],
+      id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Selesaikan 3 misi harian, lalu tukar kepingan saljunya dengan 2 Kotak Natal gratis di tab Tukar. Kotak lama bisa ditukar dengan kotak baru pada 25 Desember, dan tetap bisa dibuka setelah event-nya selesai."],
+      en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Finish 3 daily quests, then trade the snowflakes for 2 free Christmas Boxes in the Exchange tab. Old boxes can be swapped for new ones on 25 December, and you can still open them after the event ends."],
     },
   ],
   ejaan: [],
