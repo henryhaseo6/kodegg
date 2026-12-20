@@ -1,32 +1,37 @@
 #!/usr/bin/env bash
-# Menyimpan ringkasan pengumuman dari jalur cepat (discord-cepat.yml) ke main. Hanya
-# worker/data/update-resmi.json yang ikut: feed Discord & kodenya dicatat bot lengkap.
-# Main bisa maju kapan saja (bot lengkap menulis berkas yang sama) → hasilnya ditempelkan ke versi
-# TERBARU lewat src/gabung-update.mjs, bukan menimpanya.
+# Menyimpan hasil baca AI dari jalur cepat (discord-cepat.yml) ke main: ringkasan update, hasil baca
+# kode, dan catatan biaya. Feed Discord-nya sendiri tetap dicatat bot lengkap.
+# Main bisa maju kapan saja (bot lengkap menulis berkas yang sama) → tiap berkas DIGABUNG dengan versi
+# terbaru lewat worker/src/gabung-berkas.mjs, bukan menimpanya. Commit-nya disusun tanpa menyentuh
+# berkas di folder kerja, jadi langkah sesudahnya tetap melihat data yang sama.
 # Keluaran (GITHUB_OUTPUT): tersimpan=1
 set -e
-F=worker/data/update-resmi.json
-if git diff --quiet -- "$F"; then echo "Tak ada ringkasan baru."; exit 0; fi
-git config user.name "kodegg-bot"
-git config user.email "bot@kodegg.com"
-SENDIRI=$(mktemp)
-cp "$F" "$SENDIRI"
+BERKAS="update-resmi.json kode-ai-discord.json biaya-ai.json"
+TMP=$(mktemp -d)
+CABANG=${CABANG:-main} # lain hanya untuk uji
+export GIT_AUTHOR_NAME="kodegg-bot" GIT_AUTHOR_EMAIL="bot@kodegg.com" GIT_COMMITTER_NAME="kodegg-bot" GIT_COMMITTER_EMAIL="bot@kodegg.com"
+DANGKAL=""
+if [ "$(git rev-parse --is-shallow-repository)" = "true" ]; then DANGKAL="--depth=1"; fi
 for i in 1 2 3 4 5; do
-  git fetch --quiet --depth 1 origin main
-  git reset --quiet --hard FETCH_HEAD
-  node --input-type=module -e '
-    import { readFileSync, writeFileSync } from "node:fs"; import { pathToFileURL } from "node:url";
-    const [f, sendiri] = process.argv.slice(1), baca = (p) => JSON.parse(readFileSync(p, "utf8"));
-    const { gabungUpdateResmi } = await import(pathToFileURL(process.cwd() + "/worker/src/gabung-update.mjs"));
-    writeFileSync(f, JSON.stringify(gabungUpdateResmi(baca(sendiri), baca(f)), null, 1) + "\n");' "$F" "$SENDIRI"
-  if git diff --quiet -- "$F"; then echo "Ringkasannya sudah ada di main."; exit 0; fi
-  git add "$F"
-  git commit --quiet -m "data(update): ringkasan pengumuman Discord [skip ci]"
-  if git push --quiet origin HEAD:main; then
+  git fetch --quiet $DANGKAL origin "$CABANG"
+  export GIT_INDEX_FILE="$TMP/index-$i"
+  git read-tree FETCH_HEAD
+  UBAH=0
+  for f in $BERKAS; do
+    [ -f "worker/data/$f" ] || continue
+    git show "FETCH_HEAD:worker/data/$f" > "$TMP/remote.json" 2>/dev/null || echo "null" > "$TMP/remote.json"
+    node worker/src/gabung-berkas.mjs "$f" "worker/data/$f" "$TMP/remote.json" > "$TMP/hasil.json"
+    if cmp -s "$TMP/remote.json" "$TMP/hasil.json"; then continue; fi
+    git update-index --add --cacheinfo "100644,$(git hash-object -w "$TMP/hasil.json"),worker/data/$f"
+    UBAH=1
+  done
+  if [ "$UBAH" = "0" ]; then echo "Tak ada hasil AI yang baru."; exit 0; fi
+  COMMIT=$(git commit-tree "$(git write-tree --missing-ok)" -p FETCH_HEAD -m "data(ai): ringkasan & hasil baca kode Discord [skip ci]")
+  if git push --quiet origin "$COMMIT:refs/heads/$CABANG"; then
     echo "push berhasil (percobaan $i)"
     [ -z "${GITHUB_OUTPUT:-}" ] || echo "tersimpan=1" >> "$GITHUB_OUTPUT"
     exit 0
   fi
   echo "main maju lagi — ulang ($i)"
 done
-echo "::warning title=Ringkasan cepat::gagal disimpan, dibaca lagi oleh run tiap jam"
+echo "::warning title=Hasil AI jalur cepat::gagal disimpan, dibaca lagi oleh run tiap jam"

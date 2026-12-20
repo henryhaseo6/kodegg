@@ -52,13 +52,34 @@ jobs:
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: node worker/baca-discord.mjs --cek
 
+      # AI (Claude Sonnet) membaca pengumuman baru yang menyebut kode, sebelum kodenya tayang: yang sama
+      # dengan pembaca aturan langsung tayang, yang beda ditahan & masuk email (worker/src/kode-ai.mjs).
+      # Hasilnya disimpan ke main dulu, karena deploy-situs & bot lengkap membacanya dari sana.
+      # Gagal / tanpa kunci / biaya di batas → angka dari langkah di atas yang dipakai.
+      - name: AI pembaca kode kedua
+        id: ai
+        if: steps.cek.outputs.pesan != '' && steps.cek.outputs.pesan != '0'
+        timeout-minutes: 2
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATAS_AI_USD: ${{ vars.BATAS_AI_USD }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+        run: |
+          node worker/baca-discord.mjs > /dev/null
+          if node worker/baca-kode-ai.mjs --hitung | grep -q "kode: 0 pengumuman"; then exit 0; fi
+          (cd worker && npm ci --omit=optional --no-audit --no-fund --silent)
+          node worker/baca-kode-ai.mjs
+          bash .github/skrip/commit-ringkasan.sh
+
       - name: Ada kode baru → deploy sekarang
         id: kode
-        if: steps.cek.outputs.picu == 'true'
+        if: steps.cek.outputs.picu == 'true' || steps.ai.outputs.picu == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           DEPLOY_LANGSUNG: ${{ vars.DEPLOY_LANGSUNG }}
-          KODE: ${{ steps.cek.outputs.kode }}
+          KODE: ${{ steps.ai.outputs.kode || steps.cek.outputs.kode }}
         run: |
           DIDEPLOY=0
           if [ "${KODE:-0}" -gt 0 ] && [ "$(bash .github/skrip/mode-deploy.sh)" = "1" ]; then
@@ -88,10 +109,11 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATAS_AI_USD: ${{ vars.BATAS_AI_USD }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: |
-          (cd worker && npm ci --omit=optional --no-audit --no-fund --silent)
+          [ -d worker/node_modules/@anthropic-ai ] || (cd worker && npm ci --omit=optional --no-audit --no-fund --silent)
           node worker/baca-update.mjs --cepat
           bash .github/skrip/commit-ringkasan.sh
 
@@ -103,7 +125,7 @@ jobs:
 
       # Terakhir, supaya bot lengkap memulai dari main yang sudah memuat ringkasannya.
       - name: Kode baru / gambar / ragu → bot lengkap
-        if: steps.cek.outputs.picu == 'true' && steps.sibuk.outputs.sibuk != 'ya'
+        if: (steps.cek.outputs.picu == 'true' || steps.ai.outputs.picu == 'true') && steps.sibuk.outputs.sibuk != 'ya'
         env:
           GH_TOKEN: ${{ github.token }}
           DIDEPLOY: ${{ steps.kode.outputs.dideploy || '0' }}

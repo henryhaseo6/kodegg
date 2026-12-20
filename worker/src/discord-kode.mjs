@@ -50,7 +50,7 @@ const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|\bcoupons?\b|\bcdk(?:ey)?\b
 // Nama menu & kata antarmuka yang sering ditebalkan/di-backtick di petunjuk tukar
 // ("go to `Settings` > `Account` > `Redeem Code`") — tak pernah kode.
 // Channel yang isinya memang kode: "#🎁giftcodes", "#redeem-codes", "#redemption-code".
-const KANAL_KODE = /#.*(?:code|gift|redeem|coupon|cdk|โค้ด|コード|クーポン|코드|쿠폰|兑换|兌換|礼包|禮包|序號)/i;
+export const KANAL_KODE = /#.*(?:code|gift|redeem|coupon|cdk|โค้ด|コード|クーポン|코드|쿠폰|兑换|兌換|礼包|禮包|序號)/i;
 const MENU = new Set("settings setting account accounts profile redeem exchange confirm submit enter claim copy paste menu mailbox mail inbox store shop more options option promo coupon coupons avatar home notice support twitter youtube facebook instagram tiktok website lobby character system others other basic general button okay cancel next play start login logout gift gifts giftcode benefits benefit activity activities codes redemption user information info preferences security privacy language version social community official quests mission missions inventory backpack bag friends guild chat world".split(" "));
 // Kata umum yang ditulis KAPITAL di pengumuman; hanya diterima sebagai kode bila
 // berlabel/bertanda, bukan sebagai tebakan ("CHRISTMAS UPDATE IS HERE").
