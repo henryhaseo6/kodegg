@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:06:02.280Z",
+ "updatedAt": "2026-12-20T17:06:20.299Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -508,14 +508,6 @@
     "akhir": "2026-12-21T02:00:03.401Z"
    }
   ],
-  "attack-on-titan-revolution": [
-   {
-    "id": "5668349216580305528",
-    "judul": "Winter Event",
-    "mulai": "2026-12-20T17:00:41.504Z",
-    "akhir": "2027-01-03T17:00:41.504Z"
-   }
-  ],
   "avataria-life": [
    {
     "id": "3071099226627899971",
@@ -690,14 +682,6 @@
     "judul": "Christmas Eve Update!",
     "mulai": "2026-12-24T19:00:24.837Z",
     "akhir": "2027-01-01T07:00:24.837Z"
-   }
-  ],
-  "bubu-and-dudu-obby": [
-   {
-    "id": "989118794957980333",
-    "judul": "WORLD 7 IS COMING!",
-    "mulai": "2026-12-20T17:00:50.549Z",
-    "akhir": "2026-12-26T17:00:50.549Z"
    }
   ],
   "build-a-ball": [
@@ -1088,7 +1072,7 @@
    {
     "id": "3220237008045736569",
     "judul": "Christmas Event",
-    "mulai": "2026-12-20T17:00:10.865Z",
+    "mulai": "2026-12-20T17:30:10.865Z",
     "akhir": "2026-12-27T20:00:10.865Z"
    }
   ],
@@ -1158,6 +1142,14 @@
     "judul": "FLOODED CITY",
     "mulai": "2026-12-27T00:00:41.584Z",
     "akhir": "2026-12-31T23:00:41.584Z"
+   }
+  ],
+  "drive-a-kukirin": [
+   {
+    "id": "5465354567730463298",
+    "judul": "Christmass Small Update",
+    "mulai": "2026-12-25T20:30:56.600Z",
+    "akhir": "2026-12-26T20:30:56.600Z"
    }
   ],
   "drive-world": [
@@ -1298,14 +1290,6 @@
     "judul": "Bikini Horrors - Part 2",
     "mulai": "2026-12-24T22:00:52.353Z",
     "akhir": "2026-12-31T17:00:52.353Z"
-   }
-  ],
-  "furry-infection-game": [
-   {
-    "id": "8895074898861490789",
-    "judul": "Christmas Update",
-    "mulai": "2026-12-20T17:00:22.423Z",
-    "akhir": "2027-01-03T17:00:22.423Z"
    }
   ],
   "gakuran": [
@@ -1856,7 +1840,7 @@
    {
     "id": "5479596419908239953",
     "judul": "WINTER EVENT WEEK 4",
-    "mulai": "2026-12-20T17:00:27.787Z",
+    "mulai": "2026-12-20T18:00:27.787Z",
     "akhir": "2026-12-25T07:04:27.787Z"
    },
    {

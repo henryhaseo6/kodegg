@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:06:02.277Z",
+ "updatedAt": "2026-12-20T17:06:20.297Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1771,6 +1771,22 @@
     "isi": {
      "id": "Winter Pass berisi 30 tier dengan 27 kosmetik musim dingin, termasuk jersey, kartu, bola, dan gol. Peringkat kini bisa difilter per wilayah, dan win streak tampil sebagai api di ikon peringkat.",
      "en": "The Winter Pass has 30 tiers with 27 winter cosmetics, including jerseys, cards, balls, and goals. Ranked leaderboards can now be filtered by region, and win streaks show as a flame on rank icons."
+    }
+   }
+  ],
+  "imposters-and-roles": [
+   {
+    "id": "1584129656964375370",
+    "waktu": "2026-12-20T08:45:41.926Z",
+    "url": "https://www.roblox.com/events/5459270171281719907",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal dengan peran dan kosmetik baru",
+     "en": "Christmas event with new roles and cosmetics"
+    },
+    "isi": {
+     "id": "Peran baru Elf dan Blizzard Imposter hadir bersama animasi kematian Nutcracker Soldier, Hot Cocoa, dan Christmas Reindeer, serta kosmetik Winter Jackets, Ushankas, dan Yeti Costume.",
+     "en": "New Christmas roles Elf and Blizzard Imposter arrive, along with killing animations Nutcracker Soldier, Hot Cocoa, and Christmas Reindeer, and cosmetics Winter Jackets, Ushankas, and Yeti Costume."
     }
    }
   ],
@@ -4220,6 +4236,12 @@
   "1583982318040634059": "b620a7cef85d",
   "1584239060636789089": "a19d09985034",
   "1584193789336161006": "4b6f9ea3e45c",
-  "1584239037014291498": "4ed5e665ab22"
+  "1584239037014291498": "4ed5e665ab22",
+  "1584254263960430004": "62c1c233220a",
+  "1584129656964375370": "4bcded5cccde",
+  "1584254145991903301": "f0f7f2e878e3",
+  "1584253350193405953": "43006383d81f",
+  "1584253399514357792": "7eabfcf438b4",
+  "1584253841459781642": "69942f13a1e9"
  }
 }

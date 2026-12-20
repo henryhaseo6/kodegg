@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T16:10:32.738Z",
+  "updatedAt": "2026-12-20T17:01:47.530Z",
   "counts": {
-    "active": 53,
+    "active": 52,
     "archived": 200
   },
   "events": [
@@ -198,30 +198,6 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 3.3 Twitch Drops Event Now Live",
-        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
-        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2026-12-23T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628510"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
       "typeName": "Announcements",
       "title": {
         "en": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
@@ -411,7 +387,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2026-12-30T15:59:59.000Z",
+      "endsAt": "2026-12-31T04:59:59.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -498,30 +474,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
-        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
-      "startsAt": "2026-12-16T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-16T02:00:11.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47808675"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -548,6 +500,30 @@
     {
       "game": "gi",
       "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
+        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:11.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808675"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
       "type": "banner",
       "typeName": "Event",
       "title": {
@@ -564,7 +540,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T09:59:00.000Z",
+      "endsAt": "2027-01-05T22:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -591,7 +567,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T09:59:00.000Z",
+      "endsAt": "2027-01-05T22:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -618,7 +594,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T09:59:00.000Z",
+      "endsAt": "2027-01-05T22:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -1080,6 +1056,30 @@
       "game": "gi",
       "gameName": "Genshin Impact",
       "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The Version 7.3 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards!",
+        "id": "Event Kontes Kolom Bakat Versi 7.3 dimulai! Bagikan wawasanmu dan menangkan hadiah!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Hello, Traveler! Version 7.3 is now live! Share your stage insights for a chance to win Primogems and Arcane Keystones! Event Duration December 18, 2026 – January 26, 2027 23:59 (UTC+8) Results: The list of winners will be updated in this e",
+        "id": "Halo, Traveler! Versi 7.3 sudah hadir! Ayo bagikan pendapatmu tentang stage-nya untuk mendapatkan Primogem dan Arcane Keystone~ [Waktu Event] 18 Desember 2026 - 26 Januari 2027 23:59 (UTC+8) Pengumuman Pemenang: Daftar pemenang akan diperba"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/f353e17ef6de39216c47d4498fb6e7ab_3579895875495724753.png",
+      "startsAt": "2026-12-18T09:00:00.000Z",
+      "endsAt": "2027-01-26T15:59:00.000Z",
+      "postedAt": "2026-12-18T09:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47857299"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
       "typeName": "Event",
       "title": {
         "en": "Complete the Archon Quest \"The World She Loves\" within the specified duration to obtain additional Primogems, Character Ascension Materials, and other rewards",
@@ -1095,7 +1095,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e56eefd79d6dfb55a4899aac18d37c31_2798811161843866994_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T06:59:59.000Z",
+      "endsAt": "2027-01-26T19:59:59.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -1122,37 +1122,13 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1848aa6ab1abbbfd8d5635f931dd8076_3177586817696557418_transformed.png",
       "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2027-01-26T06:59:59.000Z",
+      "endsAt": "2027-01-26T19:59:59.000Z",
       "postedAt": "2026-11-02T04:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "The Version 7.3 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards!",
-        "id": "Event Kontes Kolom Bakat Versi 7.3 dimulai! Bagikan wawasanmu dan menangkan hadiah!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Hello, Traveler! Version 7.3 is now live! Share your stage insights for a chance to win Primogems and Arcane Keystones! Event Duration December 18, 2026 – January 26, 2027 23:59 (UTC+8) Results: The list of winners will be updated in this e",
-        "id": "Halo, Traveler! Versi 7.3 sudah hadir! Ayo bagikan pendapatmu tentang stage-nya untuk mendapatkan Primogem dan Arcane Keystone~ [Waktu Event] 18 Desember 2026 - 26 Januari 2027 23:59 (UTC+8) Pengumuman Pemenang: Daftar pemenang akan diperba"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/f353e17ef6de39216c47d4498fb6e7ab_3579895875495724753.png",
-      "startsAt": "2026-12-18T09:00:00.000Z",
-      "endsAt": "2027-01-26T15:59:00.000Z",
-      "postedAt": "2026-12-18T09:00:07.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47857299"
     },
     {
       "game": "gi",
