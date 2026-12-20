@@ -207,7 +207,7 @@ export default {
       en: "Road to Vostokoslavia tips, class stats, armor and Pierce, every boss, Tartarus rewards and campaign areas.",
     },
   },
-  diperbarui: "2026-12-20T06:35:00Z",
+  diperbarui: "2026-12-20T18:45:00Z",
   ringkas: {
     id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,6 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
     en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.6 million visits. Most of its codes give Medals and crates.",
@@ -220,8 +220,8 @@ export default {
     },
     {
       sampai: "2026-12-26T02:00:00Z",
-      id: ["Maps and Mayhem, 26 Desember 07.00 WIB", "Update berikutnya merombak map dan membuat ulang area."],
-      en: ["Maps and Mayhem, 26 December 00:00 UTC", "The next update brings a map overhaul and remade areas."],
+      id: ["Maps and Mayhem, 26 Desember 07.00 WIB", "Update berikutnya merombak map dan membuat ulang area. Verfall Cathedral juga kembali, dengan map yang dibangun ulang supaya tidak lag."],
+      en: ["Maps and Mayhem, 26 December 00:00 UTC", "The next update brings a map overhaul and remade areas. Verfall Cathedral returns too, rebuilt so it no longer lags."],
     },
     {
       sampai: "2027-01-01T21:43:00Z",
@@ -361,7 +361,7 @@ export default {
     },
     {
       judul: t("Misi cerita: Railway, Battery, Cathedral", "Story missions: Railway, Battery, Cathedral"),
-      ket: t("Developer menutup misi ini untuk perbaikan pada 3 Desember 2026, dan belum mengumumkan kapan dibuka lagi. Angkanya jumlah pemain yang punya badge-nya.", "The developer closed these missions for repairs on 3 December 2026 and has not said when they reopen. The numbers are players who own each badge."),
+      ket: t("Developer menutup misi ini untuk perbaikan pada 3 Desember 2026. Verfall Cathedral dibuka lagi di update 26 Desember, sedangkan dua lainnya belum diumumkan. Angkanya jumlah pemain yang punya badge-nya.", "The developer closed these missions for repairs on 3 December 2026. Verfall Cathedral reopens with the 26 December update, while the other two have not been announced. The numbers are players who own each badge."),
       baris: baris([
         [t("Menang di Cathedral", "Win the Cathedral"), 12896],
         [t("Menang di Railway", "Win the Railway"), 10805],
