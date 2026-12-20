@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:06:58.950Z",
+ "updatedAt": "2026-12-20T10:21:55.160Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,7 +22,7 @@
   "1583072703068373043": "1584042694320328705",
   "1583100724567609525": "1584006218790338633",
   "1583708059933614231": "1583881401873203476",
-  "1583710403215630387": "1584060033551958087",
+  "1583710403215630387": "1584150736605028427",
   "1583839939781599292": "1584146693778051112",
   "1584088213268594859": "1584088425961754699",
   "1584114733475438642": "1584149430842433579"
@@ -4126,15 +4126,10 @@
    "platform": "roblox",
    "server": "Throw An Egg Into Space",
    "url": "https://discord.com/channels/1576959632059138091/1577330197944991804/1579206602437697757",
-   "channelAsal": null,
+   "channelAsal": "Throw An Egg Into Space #codes",
    "kode": [
     {
      "code": "70KLIKES",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "METEOR",
      "reward": null,
      "endsAt": null
     }
@@ -4178,8 +4173,14 @@
    "platform": "roblox",
    "server": "Anime Pixel Legends",
    "url": "https://discord.com/channels/1571332677007704127/1571333509480587365/1583877220290797752",
-   "channelAsal": null,
-   "kode": [],
+   "channelAsal": "Anime Pixel Legends #codes",
+   "kode": [
+    {
+     "code": "PIXELMAS",
+     "reward": "50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25",
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -4520,6 +4521,18 @@
    "kandidat": [],
    "cuplikan": "♾️ Whimsical Moments | Cicia's Top City Navigator 🚗 When it comes to top service, no one can beat the legendary Nikki! Hear that engine roar? It's time to chase the wind and embrace the freedom of the open road! Sightseeing mode: ON! Your very own ride is ready to be booked. Buc",
    "ai": true
+  },
+  {
+   "id": "1584150736605028427",
+   "waktu": "2026-12-20T10:09:27.704000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1584148513867038721",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2134589634390761710) Discord Event [Ripening Apple - Review Sharing Event] has now begun! Participate in the event to receive "
   }
  ]
 }
