@@ -41,12 +41,16 @@ export function jalankan(dir, { tulisSemua = false, tambahan = [], log = console
   return r;
 }
 
-if (process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+async function main() {
   const dir = process.argv[2];
-  if (!dir || !existsSync(join(dir, ".data"))) { console.log("::warning title=Arsip chat::folder arsipnya tak ada — dilewati"); } else {
-    // Channel update-resmi* dibaca langsung dari Discord (baca-update.mjs). Impor dinamis: berkas itu juga
-    // memakai berkas ini.
-    const tambahan = process.env.DISCORD_BOT_TOKEN ? await import("./baca-update.mjs").then((m) => m.bacaChannelUpdate(new Map())).catch((e) => { console.log(`Channel update-resmi tak terbaca: ${String(e.message ?? e).slice(0, 100)}`); return []; }) : [];
-    jalankan(resolve(dir), { tulisSemua: process.argv.includes("--semua"), tambahan });
-  }
+  if (!dir || !existsSync(join(dir, ".data"))) { console.log("::warning title=Arsip chat::folder arsipnya tak ada — dilewati"); return; }
+  // Channel update-resmi* dibaca langsung dari Discord. Impor dinamis, dan main() TANPA await di tingkat
+  // atas: baca-update.mjs juga mengimpor berkas ini, jadi keduanya akan saling menunggu selamanya
+  // (20 Des 2026: node berhenti dengan kode 13 tanpa mencatat apa pun).
+  const tambahan = process.env.DISCORD_BOT_TOKEN ? await import("./baca-update.mjs").then((m) => m.bacaChannelUpdate(new Map())).catch((e) => { console.log(`Channel update-resmi tak terbaca: ${String(e.message ?? e).slice(0, 100)}`); return []; }) : [];
+  jalankan(resolve(dir), { tulisSemua: process.argv.includes("--semua"), tambahan });
+}
+
+if (process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+  main().catch((e) => { console.log(`::error title=Arsip chat gagal::${String(e.message ?? e).slice(0, 200)}`); process.exitCode = 1; });
 }
