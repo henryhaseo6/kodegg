@@ -466,6 +466,10 @@ export const PENGUMUMAN_MANUAL = [
   { game: "attack-on-titan-revolution", platform: "roblox", waktu: "2026-12-11T16:03:22Z", server: "Attack on Titan Revolution [AoTR] #announcements",
     url: "https://discord.com/channels/1035306790222561414/1156739228235993088/1580978311050305567",
     teks: "New code\n\n`LIKES1M500K` for 300 Spins + 1 2x Luck Potion [1H] + 1 2x Gold Potion [1H] + 1 2x XP Potion [1H] + 10 Emperor Keys (Expires in 10D)" },
+  // Winter Event — disalin pemilik situs 20 Des 2026; setengah jam sesudah terbit belum sampai lewat Follow.
+  { game: "attack-on-titan-revolution", platform: "roblox", waktu: "2026-12-20T17:00:30Z", server: "Attack on Titan Revolution [AoTR] #announcements",
+    url: "https://discord.com/channels/1035306790222561414/1156739228235993088/1584254181576024272",
+    teks: "The Winter Event is out now @everyone!\n\nAdded a small update document in #updates to show what's in this event\n\nHere's a code to celebrate the holidays:\n`CHRISTMAS2026` for 500 Spins + 1 2x Luck Potion [2H] + 1 2x Gold Potion [2H] + 1 2x XP Potion [2H] + 20 Emperor Keys + 3,000 Canes + 5x Winter Crate [2] (Expires in 10D)\n\nThe event will last TWO weeks" },
   // Dua kode PERMANEN AoTR (dicari pemilik situs 17 Des 2026: RoCodes/Den mencatatnya
   // aktif sejak Juli) — pengumumannya juga memuat kode berbatas waktu yang sudah lewat.
   ...[

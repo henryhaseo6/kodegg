@@ -75,13 +75,17 @@ test("pengumuman >30 hari masuk `lama` (hanya konfirmasi), bukan `aktif`", async
 });
 
 test("AoTR manual: kode permanen (WZINS, TERRA70K) tak divonis mati; kode berbatas waktu di pengumuman yang sama mati", () => {
-  const aotr = pesanManual().filter((p) => p.game === "attack-on-titan-revolution");
+  const semua = pesanManual().filter((p) => p.game === "attack-on-titan-revolution"), aotr = semua.filter((p) => p.waktu < "2026-12-17T12:00:00Z");
   const { aktif, lama, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-17T12:00:00Z"), manual: aotr });
   const nama = (d) => d.map((k) => k.code).sort();
   assert.deepEqual(nama(mati), ["LIKES1M300K", "VISITS1B", "VISITS800M"]);
   assert.deepEqual(nama(lama.get("attack-on-titan-revolution") ?? []), ["TERRA70K", "WZINS"]);
   assert.ok((lama.get("attack-on-titan-revolution") ?? []).every((k) => k.permanen && k.endsAt === null));
   assert.deepEqual(nama(aktif.get("attack-on-titan-revolution") ?? []), ["LIKES1M500K"]);
+  // Winter Event: hadiahnya terbaca utuh, "Expires in 10D" dihitung dari jam terbitnya.
+  const natal = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-21T12:00:00Z"), manual: semua }).aktif.get("attack-on-titan-revolution").find((k) => k.code === "CHRISTMAS2026");
+  assert.match(natal.reward, /^500 Spins \+ .*20 Emperor Keys \+ 3,000 Canes \+ 5x Winter Crate/);
+  assert.equal(natal.endsAt, "2026-12-30T17:00:30.000Z");
 });
 
 test("masa berlaku resmi yang masih berjalan menahan kode aktif melewati 30 hari (maks. 1 tahun)", () => {
