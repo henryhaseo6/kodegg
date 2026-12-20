@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T07:07:01.559Z",
+ "updatedAt": "2026-12-20T08:05:25.575Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -425,6 +425,22 @@
     "isi": {
      "id": "Semua pemain yang ikut bertarung mendapat Gold dan seragam tentara Roman khusus event. Jika menang, seluruh server mendapat hadiah ekstra khusus event. Pertempuran berlangsung pada 19 Desember pukul 15:00 dan 23:00 UTC, serta 20 Desember pukul 11:00 UTC.",
      "en": "Everyone who fights earns Gold and an event-only Roman army uniform. If the battle is won, the whole server earns an extra event-only reward. Battles run on 19 December at 15:00 and 23:00 UTC, and 20 December at 11:00 UTC."
+    }
+   }
+  ],
+  "ascendia-online": [
+   {
+    "id": "1584115360360038531",
+    "waktu": "2026-12-20T05:21:12.059Z",
+    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584078193411760139",
+    "jenis": "update",
+    "judul": {
+     "id": "Monarch Race ditambahkan dan Floor 3 diseimbangkan ulang",
+     "en": "Monarch Race added and Floor 3 rebalanced"
+    },
+    "isi": {
+     "id": "Mode Monarch Race kini ditambahkan, dan Floor 3 telah diseimbangkan ulang.",
+     "en": "The Monarch Race mode has been added, and Floor 3 has been rebalanced."
     }
    }
   ],
@@ -2550,6 +2566,22 @@
     }
    }
   ],
+  "restaurant-tycoon-2": [
+   {
+    "id": "1584116145521295473",
+    "waktu": "2026-12-18T16:00:32.679Z",
+    "url": "https://discord.com/channels/285276870159630338/574234262405120007/1583514313782464574",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas Drop: dekorasi Winter Shop baru dan perbaikan bug",
+     "en": "Christmas Drop update: new Winter Shop decorations and bug fixes"
+    },
+    "isi": {
+     "id": "Ada 11 dekorasi Natal baru di Winter Shop, target Community Santa Goal naik menjadi 200.000 Santa, serta perbaikan save, pelayan, dan menu pet.",
+     "en": "11 new Christmas decorations are now in the Winter Shop, the Community Santa Goal is raised to 200,000 Santas, and there are fixes for saves, waiters, and the pet menu."
+    }
+   }
+  ],
   "restaurant-tycoon-3": [
    {
     "id": "1583514187564038758",
@@ -3203,6 +3235,20 @@
     "isi": {
      "id": "Event Holy Flower Fairy Selection Pool berlangsung dari 18 Desember 2026 00:00 sampai 24 Desember 2026 23:59 (waktu server). Scarlet Bloom, Nightshade, Peony, dan Poinsettia hadir di event ini. Event tidak berlaku di semua server.",
      "en": "The Holy Flower Fairy Selection Pool runs from December 18, 2026 00:00 to December 24, 2026 23:59 (server time). Scarlet Bloom, Nightshade, Peony, and Poinsettia are featured in this event. The event does not apply to all servers."
+    }
+   },
+   {
+    "id": "1584115812271263887",
+    "waktu": "2026-12-18T02:19:00.612Z",
+    "url": "https://discord.com/channels/961211379472293908/961502735050629120/1583307567868940339",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch mingguan 22/12: perbaikan skill Flower Fairy Peony",
+     "en": "Weekly patch 22/12: Flower Fairy Peony skill fix"
+    },
+    "isi": {
+     "id": "Skill Lv. 5 Flower Fairy Peony yang tampil terkunci setelah 13 Stars sudah diperbaiki, dan beberapa bug serta masalah lokalisasi kecil juga diperbaiki.",
+     "en": "The Lv. 5 skill of Flower Fairy Peony, which showed as locked after reaching 13 Stars, is fixed, along with some minor bugs and localization issues."
     }
    }
   ],
@@ -3958,6 +4004,16 @@
   "1582759368914186944": "8206cc74ad44",
   "1581580378802710027": "2c81bca17926",
   "1584048099289004771": "280a5c19c796",
-  "1583574805943983131": "255843c1352b"
+  "1583574805943983131": "255843c1352b",
+  "1584115472972910622": "8147aa82f63f",
+  "1584116247854055445": "fa54da1e9b22",
+  "1584115360360038531": "7ceac4fa523c",
+  "1584117226368143402": "d16d5b981bb5",
+  "1584117264016343085": "a2a51f2345d7",
+  "1584117087704584193": "ab23eebd37d0",
+  "1584115915480367167": "4cdc85b46bbd",
+  "1584116008631926805": "af1aa762fa03",
+  "1584116145521295473": "fae873ff47a7",
+  "1584115812271263887": "19b1e2b056b8"
  }
 }
