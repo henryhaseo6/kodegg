@@ -22,6 +22,8 @@ function repo(t) {
   const git = (cwd, ...a) => execFileSync("git", a, { cwd, env: bersih, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
   const jauh = join(dir, "jauh.git"), kerja = join(dir, "kerja");
   git(dir, "init", "-q", "--bare", "-b", "main", jauh);
+  // Sisi penerima push tak mewarisi GIT_CONFIG_* di atas, jadi dimatikan di reponya sendiri.
+  git(jauh, "config", "receive.autogc", "false");
   git(dir, "clone", "-q", jauh, kerja);
   git(kerja, "checkout", "-q", "-b", "main");
   mkdirSync(join(kerja, "worker/data"), { recursive: true });
