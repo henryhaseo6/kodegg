@@ -157,7 +157,9 @@ export function perluDibaca({ versi = 1, dibaca = {}, update = {} } = {}) {
  */
 export function periksa(h, teks, { kode = [] } = {}) {
   const x = { judul: { id: bersih(h.judul_id), en: bersih(h.judul_en) }, isi: { id: bersih(h.isi_id), en: bersih(h.isi_en) } };
-  const semua = [x.judul.id, x.judul.en, x.isi.id, x.isi.en];
+  // Poin rincian (halaman Update, entri-update.mjs) diperiksa dengan pagar yang sama.
+  const poin = (h.rincian ?? []).map((r) => ({ id: bersih(r.id), en: bersih(r.en) }));
+  const semua = [x.judul.id, x.judul.en, x.isi.id, x.isi.en, ...poin.flatMap((r) => [r.id, r.en])];
   const tolak = (alasan) => ({ ok: false, alasan });
   if (semua.some((s) => s.length < 4)) return tolak("judul atau isi kosong");
   if (x.judul.id.length > 90 || x.judul.en.length > 90 || x.isi.id.length > 360 || x.isi.en.length > 360) return tolak("terlalu panjang");
@@ -171,7 +173,7 @@ export function periksa(h, teks, { kode = [] } = {}) {
   for (const s of semua) { const w = waktuRelatif(s, h.istilah); if (w) return tolak(`waktu relatif "${w}", tulis tanggalnya atau jangan sebut waktunya`); }
   // Istilah yang dipakai di versi Inggris harus tertulis sama di versi Indonesia (18 Des 2026:
   // "Holy Flower Fairy Selection Pool" sempat jadi "Pool Pemilihan Holy Flower Fairy").
-  const en = rata(`${x.judul.en} \n ${x.isi.en}`), indo = rata(`${x.judul.id} \n ${x.isi.id}`);
+  const en = rata([x.judul.en, x.isi.en, ...poin.map((r) => r.en)].join(" \n ")), indo = rata([x.judul.id, x.isi.id, ...poin.map((r) => r.id)].join(" \n "));
   for (const i of h.istilah ?? []) if (/\s/.test(rata(i)) && en.includes(rata(i)) && !indo.includes(rata(i))) return tolak(`istilah "${i}" diterjemahkan di versi Indonesia`);
   return { ok: true, isi: x };
 }
