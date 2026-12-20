@@ -20,6 +20,7 @@
 //                     hilang, karena hilangnya berarti video dibuat ulang
 //   log             → gabungan, dedup videoId, urut terbaru, dipotong 300
 //   discord-feed    → hasil baca gambar dari remote ditempelkan per pesan
+//   update-resmi    → ringkasan dari jalur cepat (discord-cepat.yml) ikut dipertahankan
 //   video-harian    → gabungan per jenis+tanggal; entri yang sudah ada menang
 //                     (yang lebih dulu tercatat adalah yang benar-benar terbit)
 //
@@ -30,6 +31,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { tempelOcr } from "./src/gabung-ocr.mjs";
+import { gabungUpdateResmi } from "./src/gabung-update.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ref = process.argv[2] || "origin/main";
@@ -166,6 +168,20 @@ let berubah = [];
   const a = bacaLokal(abs), b = bacaRemote(rel);
   const { feed, jumlah } = a ? tempelOcr(a, b) : { feed: b, jumlah: b ? 1 : 0 };
   if (jumlah) { fs.writeFileSync(abs, JSON.stringify(feed, null, 1) + "\n"); berubah.push(a ? `discord-feed: hasil baca gambar ${jumlah} pengumuman dari remote` : "discord-feed: berkas lokal rusak → versi remote"); }
+}
+
+// ── update-resmi.json ───────────────────────────────────────────────────────
+// Rusak oleh penggabungan teks git → versi remote: yang baru diringkas di sini dibaca lagi jam berikutnya.
+{
+  const rel = "worker/data/update-resmi.json";
+  const abs = path.join(DIR, "data", "update-resmi.json");
+  if (fs.existsSync(abs)) {
+    const a = bacaLokal(abs), b = bacaRemote(rel), hasil = gabungUpdateResmi(a, b);
+    if (hasil && JSON.stringify(hasil) !== JSON.stringify(a)) {
+      fs.writeFileSync(abs, JSON.stringify(hasil, null, 1) + "\n");
+      berubah.push(a ? `update-resmi: +${Object.keys(hasil.dibaca ?? {}).length - Object.keys(a.dibaca ?? {}).length} pengumuman dari remote` : "update-resmi: berkas lokal rusak → versi remote");
+    }
+  }
 }
 
 if (berubah.length) { console.log("  gabung state:"); for (const b of berubah) console.log(`    ${b}`); }

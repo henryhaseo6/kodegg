@@ -7,10 +7,14 @@
 // perlu DISCORD_BOT_TOKEN & DISCORD_FEED_CHANNEL; belum ada channelnya → cukup dari feed) +
 // situs resmi game (src/situs-resmi.mjs, keadaannya di data/situs-resmi.json) + event resmi game
 // Roblox (src/event-roblox.mjs; jadwal yang akan datang di data/event-roblox.json).
+// JALUR CEPAT (`--cepat`, 20 Des 2026): dijalankan discord-cepat.yml tiap 10 menit. Cuma pengumuman
+// Discord; situs resmi, event Roblox, kode nyasar, dan cek catatan tetap urusan run tiap jam.
+//   --cepat --hitung   cuma menghitung pengumuman yang belum diringkas (tanpa API, tanpa menulis)
+//
 // Meringkas lewat Claude API (ANTHROPIC_API_KEY). Tanpa kunci atau API gagal → pengumumannya
 // tetap di antrean dan dicoba lagi jam berikutnya selama umurnya ≤7 hari.
 import { existsSync } from "node:fs";
-import { readFile, writeFile } from "node:fs/promises";
+import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, idWaktu, teksPesan } from "./src/sources/discord.mjs";
@@ -34,6 +38,7 @@ const HARGA = { masuk: 0.1, keluar: 0.5 }; // USD per 1 juta token (platform.cla
 const MAKS = 60; // pengumuman per run; sisanya jam berikutnya
 const MAKS_EVENT = 36; // di antaranya dari event Roblox, supaya Discord & situs resmi tak tersisih
 const PER_PANGGILAN = 12;
+const MAKS_CEPAT = 12; // jalur cepat: satu panggilan saja, sisanya 10 menit lagi
 
 const bacaJson = async (f, awal) => { try { return JSON.parse(await readFile(resolve(DATA, f), "utf8")); } catch { return awal; } };
 
@@ -107,11 +112,16 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
   return r;
 }
 
+const keluar = async (o) => { if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${v}\n`).join("")); };
+
 async function main() {
+  const cepat = process.argv.includes("--cepat"), hitung = process.argv.includes("--hitung");
   const lama = await bacaJson("update-resmi.json", { v: 1, dibaca: {}, update: {}, kodeNyasar: [] });
   const feed = await bacaJson("discord-feed.json", { pesan: [] });
   const teks = (await bacaJson("discord-teks.json", { teks: {} })).teks ?? {};
   const kita = await kodeKita().catch(() => new Map());
+  // Petunjuk baru = semua pengumuman 7 hari dibaca ulang: terlalu banyak untuk jalur cepat.
+  if (cepat && (lama.versi ?? 1) !== VERSI_RINGKAS) { console.log("Jalur cepat: versi petunjuk berubah — menunggu run tiap jam."); return keluar({ calon: 0 }); }
   lama.dibaca = perluDibaca(lama);
   const catatan = Object.fromEntries(semuaCatatan());
   const situsLama = await bacaJson("situs-resmi.json", { v: 1, situs: {} });
@@ -121,12 +131,12 @@ async function main() {
   const eventLama = await bacaJson("event-roblox.json", { v: 1, jadwal: {} });
   const [dariUpdate, dariSitus, dariEvent] = await Promise.all([
     bacaChannelUpdate(kita),
-    bacaSitus(situsLama.situs, {
+    cepat ? { log: [], pesan: [], temuan: [], keadaan: situsLama.situs } : bacaSitus(situsLama.situs, {
       catatan, poinCatatan,
       // Sudah diringkas, dan (bila gamenya punya catatan yang lebih tua) sudah dibandingkan.
       sudah: (id, game, waktu) => !!lama.dibaca[id] && (!catatan[game] || Date.parse(waktu) <= Date.parse(catatan[game].diperbarui) || !!basi[id]),
     }),
-    bacaEvent(roblox, eventLama.jadwal, { catatan }),
+    cepat ? { log: [], pesan: [], jadwal: eventLama.jadwal } : bacaEvent(roblox, eventLama.jadwal, { catatan }),
   ]);
   for (const l of [...dariSitus.log, ...dariEvent.log]) console.log(l);
   const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan];
@@ -140,21 +150,28 @@ async function main() {
   const urutan = new Map(dariEvent.pesan.map(({ p }, i) => [p.id, i]));
   const semuaCalon = pilihCalon(semua, lama.dibaca), calonEvent = semuaCalon.filter((x) => urutan.has(x.id)).sort((a, b) => urutan.get(a.id) - urutan.get(b.id));
   const calon = [...semuaCalon.filter((x) => !urutan.has(x.id)), ...calonEvent.slice(0, MAKS_EVENT)];
+  if (cepat) {
+    console.log(`Jalur cepat update: ${calon.length} pengumuman belum diringkas${calon.length ? `: ${calon.map((x) => x.game).join(", ")}` : ""}`);
+    if (hitung) return keluar({ calon: calon.length });
+    if (!calon.length) return; // umur & hapusan dibereskan run tiap jam
+  }
   let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);
   else if (calon.length) {
     const { default: Anthropic } = await import("@anthropic-ai/sdk");
     const nama = Object.fromEntries(calon.map((x) => [x.game, roblox[x.game]?.name ?? GAMES[x.game]?.name ?? x.game]));
     const kode = Object.fromEntries(semua.filter(({ p }) => p.kode?.length).map(({ p }) => [p.id, p.kode.map((k) => k.code)]));
-    r = await ringkas(new Anthropic({ maxRetries: 2, timeout: 90_000 }), calon.slice(0, MAKS), { tercatat: lama.update, nama, kode });
+    r = await ringkas(new Anthropic({ maxRetries: 2, timeout: 90_000 }), calon.slice(0, cepat ? MAKS_CEPAT : MAKS), { tercatat: lama.update, nama, kode });
     if (r.galat) console.log(`::warning title=Update resmi::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
   }
-  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen: new Set(gameBerhalaman()) }), kodeNyasar: nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
+  if (cepat && !Object.keys(r.dibaca).length) return keluar({ tayang: 0 }); // API tak menjawab: jangan menyimpan apa pun
+  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen: new Set(gameBerhalaman()) }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const tayang = r.update.filter((u) => u.judul);
   console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${((r.masuk * HARGA.masuk + r.keluar * HARGA.keluar) / 1e6).toFixed(4)}`);
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}] ${u.judul.id}`);
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...isi }, null, 1) + "\n");
+  if (cepat) return keluar({ tayang: tayang.length });
   if (JSON.stringify(dariEvent.jadwal) !== JSON.stringify(eventLama.jadwal)) await writeFile(resolve(DATA, "event-roblox.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, jadwal: dariEvent.jadwal }, null, 1) + "\n");
   // Bahan yang sama dipakai untuk menjaga catatan game tetap benar (src/catatan-basi.mjs).
   // Keadaan situs disimpan terakhir: perubahan wiki yang belum tercatat dibaca lagi jam berikutnya.
