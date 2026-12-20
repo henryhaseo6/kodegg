@@ -120,7 +120,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                         <h3>{u[lang][0]}</h3>
                         <p>{u[lang][1]}</p>
                         {u.banner && (
-                          <a class="hg-bn" href={u.banner.url} target="_blank" rel="noopener nofollow">
+                          <a class="hg-bn" href={u.banner.url ?? undefined} target="_blank" rel="noopener nofollow">
                             <img src={u.banner.src} width="768" height="432" loading="lazy" decoding="async" alt={id ? `Banner event resmi ${u.id[0]} di ${N}` : `Official event banner for ${u.en[0]} in ${N}`} />
                           </a>
                         )}

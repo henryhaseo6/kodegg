@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Fish It! (Roblox, Fish Atelier). Bahan: #game-updates, #announcements, #sub-announcements,
-// #enchants, #mutations, dan #guide di Discord resminya (disalin pemilik situs 19 Des 2026, lengkap sejak
-// 11 Des 2024), 33 event resminya di Roblox, 19 badge resminya, dan deskripsi resminya (API publik Roblox,
+// #enchants, #mutations, dan #guide di Discord resminya (disalin pemilik situs 19 dan 20 Des 2026, lengkap sejak
+// 11 Des 2024), 34 event resminya di Roblox, 19 badge resminya, dan deskripsi resminya (API publik Roblox,
 // 19 Des 2026). Nama ikan, rod, pulau, dan peluangnya verbatim. Tak ada yang kami uji di dalam game.
 // Tak ditulis: harga Robux, nama staf dan pemenang, serta drama komunitasnya.
 export default {
@@ -8,15 +8,15 @@ export default {
   halaman: {
     topik: { id: "Jadwal Boss, Rod & Ikan SECRET", en: "Boss Times, Rods & SECRET Fish" },
     update: {
-      id: "Riwayat lengkap update Fish It! sejak Desember 2024: event Natal, Voidspire Rod, Highwind Isles, boss Charybdis, sampai Shark Hunt pertama, beserta kodenya.",
-      en: "The full Fish It! update history since December 2024: the Christmas event, the Voidspire Rod, Highwind Isles, the Charybdis boss and the first Shark Hunt, with the codes.",
+      id: "Riwayat lengkap update Fish It! sejak Desember 2024: Winter Cavern, event Natal, Voidspire Rod, Highwind Isles, boss Charybdis, sampai Shark Hunt pertama, beserta kodenya.",
+      en: "The full Fish It! update history since December 2024: the Winter Cavern, the Christmas event, the Voidspire Rod, Highwind Isles, the Charybdis boss and the first Shark Hunt, with the codes.",
     },
     panduan: {
       id: "Jam muncul boss Charybdis, cara membuat Withering dan Voidspire Rod, lokasi ikan SECRET, charm, dan warna halo.",
       en: "Charybdis boss times, how to craft the Withering and Voidspire Rods, SECRET fish locations, charms and halo colors.",
     },
   },
-  diperbarui: "2026-12-19T16:10:00Z",
+  diperbarui: "2026-12-20T03:11:00Z",
   ringkas: {
     id: "Fish It! adalah game memancing di Roblox dari Fish Atelier. Kamu menjelajahi pulau, mengumpulkan rod, dan memburu ikan dengan lebih dari 1 juta variasi. Gamenya ada sejak Oktober 2024 dan sudah dikunjungi 4,8 miliar kali. Kebanyakan kodenya memberi kosmetik, dan baru bisa ditukar mulai level 10.",
     en: "Fish It! is a Roblox fishing game by Fish Atelier. You explore islands, collect rods and hunt fish with more than 1 million variations. It has been around since October 2024 and has passed 4.8 billion visits. Most of its codes give cosmetics, and you need level 10 to redeem them.",
@@ -24,8 +24,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-10T02:00:00Z",
-      id: ["Event Natal sampai 10 Januari, 09.00 WIB", "Pulau Natal cuma ada selama 4 minggu. Kumpulkan Ornaments untuk membuka Gingerbread Boat gratis di Battle Pass."],
-      en: ["The Christmas event runs until 10 January, 02:00 UTC", "The Christmas island is only here for 4 weeks. Collect Ornaments to unlock a free Gingerbread Boat in the Battle Pass."],
+      id: ["Event Natal sampai 10 Januari, 09.00 WIB", "Pulau Natal cuma ada selama 4 minggu, dan sejak 20 Desember bertambah Winter Cavern dengan boss Yeti. Kumpulkan Ornaments untuk membuka Gingerbread Boat gratis di Battle Pass."],
+      en: ["The Christmas event runs until 10 January, 02:00 UTC", "The Christmas island is only here for 4 weeks, and since 20 December it includes the Winter Cavern and its Yeti boss. Collect Ornaments to unlock a free Gingerbread Boat in the Battle Pass."],
     },
   ],
   ejaan: [
@@ -57,6 +57,19 @@ export default {
         { nama: { id: "Cara melawan", en: "How to fight" }, id: "Hindari serangannya dan naikkan meriam bersama pemain lain.", en: "Dodge its attacks and work together to raise the cannons." },
         { nama: "Heart of Charybdis", id: "Relic dengan +60% Luck selama dipakai. Bisa jatuh langsung, atau dibuat dari Heart Fragment.", en: "A Relic with +60% Luck while equipped. It can drop directly or be crafted from Heart Fragments." },
         { nama: "Mawbound Rod Skin", id: "Kalahkan Charybdis 10 kali. Quest-nya dari Charybdis Hunter di Ancient Jungle.", en: "Defeat Charybdis 10 times. The quest comes from the Charybdis Hunter at Ancient Jungle." },
+      ],
+    },
+    {
+      judul: { id: "Winter Cavern dan boss Yeti", en: "The Winter Cavern and the Yeti boss" },
+      ket: { id: "Tambahan pulau Natal dari update 20 Desember 2026.", en: "The Christmas island expansion from the 20 December 2026 update." },
+      baris: [
+        { nama: { id: "Cara masuk", en: "How to get in" }, id: "Bicara dengan Conductor di stasiun, lalu kejar Golden Ticket yang tertiup angin keliling desa. Sesudah itu Christmas Train terbuka, dan kamu bisa kembali kapan saja.", en: "Talk to the Conductor at the station, then chase the Golden Ticket the wind blows around the village. That unlocks the Christmas Train, and you can ride back any time." },
+        { nama: "Yeti", id: "Lawan bersama di atas iceberg dan hindari serangannya. Pancing Frozen Fish untuk menamparnya sampai es jatuh ke kepalanya. Tiga kali kena, dia tumbang.", en: "Team up on the iceberg and dodge his attacks. Fish up the Frozen Fish to slap him and drop an icicle on his head. Three hits knock him out." },
+        { nama: "Snow Globe", id: "Pecah di kolam begitu Yeti tumbang. Selama 8 jam, siapa pun yang memancing di kolam itu bisa mendapat ikan FORGOTTEN yang baru.", en: "It shatters in the pool when the Yeti goes down. For 8 hours, anyone fishing the pool can catch the new FORGOTTEN fish." },
+        { nama: { id: "Ikan Natal", en: "Christmas fish" }, id: "8 ikan baru dan 1 SECRET baru.", en: "8 new fish and 1 new SECRET." },
+        { nama: "Snowflakes", id: "Didapat dengan memancing di Winter Cavern. Tukar ke Snowman Salesman dengan topi, syal, dan hiasan lain untuk boneka saljumu.", en: "Earned by fishing in the Winter Cavern. Spend them at the Snowman Salesman on hats, scarves and more for your snowman." },
+        { nama: "Snowfall Class", id: "Masuk ke class spins biasa, cuma untuk waktu terbatas.", en: "Added to the normal class spins for a limited time." },
+        { nama: "Christmas Pet Egg", id: "Menggantikan telur Steampunk dengan pet Natal.", en: "Replaces the Steampunk eggs with Christmas ones." },
       ],
     },
     {
@@ -106,13 +119,14 @@ export default {
         { nama: "Mariana Trench", id: "Trench Warden (FORGOTTEN), di bagian terdalamnya.", en: "Trench Warden (FORGOTTEN), in its deepest depths." },
         { nama: { id: "Perairan Kohana", en: "Waters around Kohana" }, id: "Everbloom (FORGOTTEN).", en: "Everbloom (FORGOTTEN)." },
         { nama: { id: "Tempat lain", en: "Other places" }, id: "Coral Reaper di Stingray Shores, Panther Eel di Sisyphus Statue, Viridis Lurker di Sacred Temple, dan Elpirate Gran Maja di Crystal Depths.", en: "Coral Reaper at Stingray Shores, Panther Eel at Sisyphus Statue, Viridis Lurker in the Sacred Temple, and Elpirate Gran Maja in the Crystal Depths." },
-        { nama: { id: "Khusus saat event", en: "Only during events" }, id: "Glacial Serpent saat Glacial Serpent Hunt, satu ekor per event. Thunderzilla (FORGOTTEN) saat Thunderzilla Hunt.", en: "Glacial Serpent during the Glacial Serpent Hunt, one per event. Thunderzilla (FORGOTTEN) during the Thunderzilla Hunt." },
+        { nama: { id: "Khusus saat event", en: "Only during events" }, id: "Glacial Serpent saat Glacial Serpent Hunt, satu ekor per event. Thunderzilla (FORGOTTEN) saat Thunderzilla Hunt. Satu ikan FORGOTTEN lagi di kolam Winter Cavern, 8 jam sesudah Yeti tumbang.", en: "Glacial Serpent during the Glacial Serpent Hunt, one per event. Thunderzilla (FORGOTTEN) during the Thunderzilla Hunt. One more FORGOTTEN fish in the Winter Cavern pool, for 8 hours after the Yeti goes down." },
       ],
     },
     {
       judul: { id: "Pulau dan cara masuknya", en: "Islands and how to get in" },
       ket: { id: "Tempat yang butuh langkah khusus, dari yang terbaru.", en: "Places that need a special step, newest first." },
       baris: [
+        { nama: "Winter Cavern", id: "Naik Christmas Train dari pulau Natal, sesudah mengejar Golden Ticket milik Conductor.", en: "Ride the Christmas Train from the Christmas island, after chasing down the Conductor's Golden Ticket." },
         { nama: "Cloudstone Temple", id: "Kuil melayang di atas Highwind Isles. Bantu Inventor menyelesaikan Mine Radar. Science Laundromat di sana mencuci mutation dari ikanmu menjadi Mutation Essence.", en: "A floating temple above Highwind Isles. Help the Inventor finish his Mine Radar. The Science Laundromat there washes mutations off your fish into Mutation Essence." },
         { nama: "Highwind Isles", id: "Pecahkan teka-teki Lighthouse di dekat Elemental Island.", en: "Solve the Lighthouse puzzle off the coast of Elemental Island." },
         { nama: "Elemental Island", id: "Putar kristal kuno untuk mengarahkan cahaya dan membuka zona Fire, Ice, dan Storm.", en: "Rotate ancient crystals to redirect beams of light and unlock the Fire, Ice and Storm zones." },
@@ -185,6 +199,13 @@ export default {
     en: ["Summarised from #game-updates in the", "official Fish It! Discord"],
   },
   update: [
+    { waktu: "2026-12-20T02:10:00Z", kode: [], besar: true,
+      rincian: {
+        id: ["Winter Cavern: area baru yang dicapai dengan Christmas Train, sesudah Golden Ticket Quest", "Yeti: boss yang dilawan bersama di atas iceberg", "Snow Globe: membuka ikan FORGOTTEN baru selama 8 jam sesudah Yeti tumbang", "Ikan Natal: 8 ikan dan 1 SECRET baru", "Snowman: rakit dan hias boneka salju dengan Snowflakes", "Battle Pass: tier Natal tambahan dengan Christmas Spin gratis", "Perbaikan: minigame ritme di HP, pet Combo King, dan peluang hadiah Gift House yang tertukar"],
+        en: ["Winter Cavern: a new area reached by Christmas Train, after the Golden Ticket Quest", "Yeti: a boss you fight together on an iceberg", "Snow Globe: opens up a new FORGOTTEN fish for 8 hours after the Yeti goes down", "Christmas fish: 8 new fish and 1 new SECRET", "Snowmen: build and decorate one with Snowflakes", "Battle Pass: extra Christmas tiers with a free Christmas Spin", "Fixes: the rhythm minigame on mobile, the Combo King pet, and swapped reward chances when knocking on doors"],
+      },
+      id: ["Winter Cavern dan Yeti Boss", "Minggu kedua event Natal, dengan gua es dan boss pertamanya."],
+      en: ["Winter Cavern and Yeti Boss", "Week two of the Christmas event, with an ice cavern and its first boss."] },
     { waktu: "2026-12-13T02:10:00Z", kode: ["CHRISTMAS26"], besar: true,
       rincian: {
         id: ["Pulau Natal: 3 SECRET dan 20 ikan baru", "Battle Pass: Gingerbread Boat gratis, dibuka dengan Ornaments", "Christmas Spins: Rudolph, pet yang membuka slot pet ketiga, dan Festive Class", "Mutation: Gingerbread, Festive, dan Wrapping Paper", "Kegiatan: Ice Skating, Sled Racing, dan Gift Houses"],
@@ -607,8 +628,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update keluar setiap hari Minggu pagi", "Sejak 18 Januari 2026 tidak pernah bolong, 48 minggu berturut-turut. Biasanya antara jam 08.00 dan 10.30 WIB, kadang mundur sedikit."],
-      en: ["An update every Sunday", "There has not been a gap since 18 January 2026, 48 weeks in a row. They usually arrive between 01:00 and 03:30 UTC."],
+      id: ["Update keluar setiap hari Minggu pagi", "Sejak 18 Januari 2026 tidak pernah bolong, 49 minggu berturut-turut. Biasanya antara jam 08.00 dan 10.30 WIB, kadang mundur sedikit."],
+      en: ["An update every Sunday", "There has not been a gap since 18 January 2026, 49 weeks in a row. They usually arrive between 01:00 and 03:30 UTC."],
     },
     {
       id: ["Cara mendapat mutation tertentu", "Lempar Mutation Orb ke air. Selama zonanya aktif, peluang mendapat mutation itu naik untuk yang memancing di dalamnya."],
