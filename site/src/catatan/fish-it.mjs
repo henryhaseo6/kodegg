@@ -16,7 +16,7 @@ export default {
       en: "Charybdis boss times, how to craft the Withering and Voidspire Rods, SECRET fish locations, charms and halo colors.",
     },
   },
-  diperbarui: "2026-12-20T03:11:00Z",
+  diperbarui: "2026-12-20T04:49:00Z",
   ringkas: {
     id: "Fish It! adalah game memancing di Roblox dari Fish Atelier. Kamu menjelajahi pulau, mengumpulkan rod, dan memburu ikan dengan lebih dari 1 juta variasi. Gamenya ada sejak Oktober 2024 dan sudah dikunjungi 4,8 miliar kali. Kebanyakan kodenya memberi kosmetik, dan baru bisa ditukar mulai level 10.",
     en: "Fish It! is a Roblox fishing game by Fish Atelier. You explore islands, collect rods and hunt fish with more than 1 million variations. It has been around since October 2024 and has passed 4.8 billion visits. Most of its codes give cosmetics, and you need level 10 to redeem them.",
@@ -79,7 +79,7 @@ export default {
         { nama: "Ghostfinn Rod", id: "Dari quest panjang yang meminta ikan SECRET. Algae Charm mempercepatnya.", en: "From a lengthy quest that asks for SECRET fish. The Algae Charm speeds it up." },
         { nama: "Element Rod", id: "Quest-nya meminta Transcended Stone dan ikan SECRET. Bone Charm dan Jelly Charm mempercepatnya.", en: "Its quest asks for Transcended Stones and SECRET fish. The Bone Charm and Jelly Charm speed it up." },
         { nama: "Diamond Rod", id: "Khusus pemilik Element Rod. Bicara dengan Diamond Researcher. Ruby yang diminta sekarang lebih sering muncul, 1 banding 12.500.", en: "For Element Rod owners. Talk to the Diamond Researcher. The Ruby it asks for is now more common, at 1 in 12,500." },
-        { nama: { id: "Withering Rod, bagian 1", en: "Withering Rod, part 1" }, id: "Quest dari Blacksmith di The Mines, di bawah Copper Canyon. Kamu harus menangkap ikan Common sampai Mythic di area lama. SECRET, FORGOTTEN, ikan cuaca, dan ikan dari pulau baru tidak dihitung.", en: "A quest from the Blacksmith in The Mines, beneath Copper Canyon. You need the Common to Mythic fish of the older areas. SECRET, FORGOTTEN, weather fish and fish from newer islands do not count." },
+        { nama: { id: "Withering Rod, bagian 1", en: "Withering Rod, part 1" }, id: "Quest dari Blacksmith di The Mines, di bawah Copper Canyon. Kamu harus menangkap ikan Common sampai Mythic di area lama. SECRET, FORGOTTEN, ikan cuaca, dan ikan dari pulau baru tidak dihitung. Pulau Natal dan Winter Cavern juga tidak, sejak perbaikan 20 Desember 2026.", en: "A quest from the Blacksmith in The Mines, beneath Copper Canyon. You need the Common to Mythic fish of the older areas. SECRET, FORGOTTEN, weather fish and fish from newer islands do not count. Neither do the Christmas island and the Winter Cavern, since a fix on 20 December 2026." },
         { nama: { id: "Withering Rod, bagian 2", en: "Withering Rod, part 2" }, id: "Cari Withering Reel di Sunken Treasure Chest. Cuma butuh satu.", en: "Find a Withering Reel in Sunken Treasure Chests. You only need one." },
         { nama: { id: "Withering Rod, bagian 3", en: "Withering Rod, part 3" }, id: "Pancing Withering Core di Copper Canyon atau The Mines, lalu pegang core itu di tangan saat crafting. Core yang Mutated, Shiny, atau Big memberi stat lebih tinggi.", en: "Fish up a Withering Core in Copper Canyon or The Mines, then hold that core in your hand while crafting. Mutated, Shiny or Big cores give higher stats." },
         { nama: { id: "Withering Rod kedua", en: "A second Withering Rod" }, id: "Butuh Tribunal Withering Core, yang dipancing di Hydra's Throne Room dengan peluang 1 banding 5.000.000.", en: "Needs a Tribunal Withering Core, caught inside Hydra's Throne Room at 1 in 5,000,000." },
@@ -199,6 +199,13 @@ export default {
     en: ["Summarised from #game-updates in the", "official Fish It! Discord"],
   },
   update: [
+    { waktu: "2026-12-20T04:22:00Z", kode: [],
+      rincian: {
+        id: ["Withering Rod: pulau Natal dan Yeti's Cavern tidak lagi salah dihitung sebagai pulau progres", "Trade Plaza: 2 tempat trade booth baru di atas tangga"],
+        en: ["Withering Rod: the Christmas island and Yeti's Cavern no longer wrongly count as progression islands", "Trade Plaza: 2 new trade booth spots at the top of the stairs"],
+      },
+      id: ["Perbaikan quest Withering Rod", "Perbaikan kecil dua jam sesudah update Winter Cavern."],
+      en: ["Withering Rod quest fix", "A small fix two hours after the Winter Cavern update."] },
     { waktu: "2026-12-20T02:10:00Z", kode: [], besar: true,
       rincian: {
         id: ["Winter Cavern: area baru yang dicapai dengan Christmas Train, sesudah Golden Ticket Quest", "Yeti: boss yang dilawan bersama di atas iceberg", "Snow Globe: membuka ikan FORGOTTEN baru selama 8 jam sesudah Yeti tumbang", "Ikan Natal: 8 ikan dan 1 SECRET baru", "Snowman: rakit dan hias boneka salju dengan Snowflakes", "Battle Pass: tier Natal tambahan dengan Christmas Spin gratis", "Perbaikan: minigame ritme di HP, pet Combo King, dan peluang hadiah Gift House yang tertukar"],
