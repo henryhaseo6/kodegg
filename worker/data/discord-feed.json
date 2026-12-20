@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:03:27.963Z",
+ "updatedAt": "2026-12-20T06:01:16.890Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -10,18 +10,19 @@
   "1583100724567609525",
   "1583708059933614231",
   "1583710403215630387",
-  "1583839939781599292"
+  "1583839939781599292",
+  "1584088213268594859"
  ],
  "lastIds": {
   "1582806347139907654": "1583976901087592539",
   "1582830229150499087": "1584026267811053589",
-  "1583047144301006979": "1584045444063952907",
+  "1583047144301006979": "1584086046633893933",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1584042694320328705",
   "1583100724567609525": "1584006218790338633",
   "1583708059933614231": "1583881401873203476",
   "1583710403215630387": "1584060033551958087",
-  "1583839939781599292": "1583933636829384795"
+  "1583839939781599292": "1584087855578480641"
  },
  "pesan": [
   {
@@ -3758,6 +3759,81 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2134499030491078760) The First Chiming | New Year Fan Creation Special Program Final Trailer Meet the creators from around the"
+  },
+  {
+   "id": "1584083402863280240",
+   "waktu": "2026-12-20T05:41:54.089000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584065755320688671",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134468834430001400> The New Federation Beckons II \"The night is long, and your desires are like wine.\" Wuthering Waves: Embers of the Everbri"
+  },
+  {
+   "id": "1584083403861397577",
+   "waktu": "2026-12-20T05:41:54.327000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584067624843874495",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134507170461106580> Follow @Wuthering_Waves and repost the Resonator Showcase for a chance to win a $50 Amazon Gift Card! 10 lucky winners wi"
+  },
+  {
+   "id": "1584083404268240906",
+   "waktu": "2026-12-20T05:41:54.424000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584067623489114215",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134483929486733519> Wuthering Waves | Resonator Showcase | Anna—CHIP \"Greed makes the finest aperitif. My thanks, everyone, for your hospital"
+  },
+  {
+   "id": "1584086046633893933",
+   "waktu": "2026-12-20T05:52:24.413000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584058736140619818",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **WW_devteam** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_devteam/status/2134491481079460206> Early Sketches | Anna Is desire the chip you've got? Alright, I'll play along. #WutheringWaves4ꓸ0 #Anna https://t.co/GJy83Ax2k5"
+  },
+  {
+   "id": "1584087810397438074",
+   "waktu": "2026-12-20T05:59:24.927000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "TRENCH: DECAY #📢・rook-engine-upcoming-releases",
+   "kandidat": []
+  },
+  {
+   "id": "1584087834141392960",
+   "waktu": "2026-12-20T05:59:30.588000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "TRENCH: DECAY #📢・announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584087855578480641",
+   "waktu": "2026-12-20T05:59:35.699000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "TRENCH: DECAY #📜・developer-responses",
+   "kandidat": []
   }
  ]
 }

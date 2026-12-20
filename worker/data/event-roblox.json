@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:07:53.506Z",
+ "updatedAt": "2026-12-20T06:13:09.356Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -708,6 +708,14 @@
     "judul": "Live Event",
     "mulai": "2026-12-26T16:00:01.906Z",
     "akhir": "2026-12-27T22:55:01.906Z"
+   }
+  ],
+  "build-a-zoo": [
+   {
+    "id": "4069699325282877998",
+    "judul": "Wavebound",
+    "mulai": "2026-12-24T10:00:16.085Z",
+    "akhir": "2027-01-21T10:00:16.085Z"
    }
   ],
   "build-and-hide-to-survive": [
@@ -1548,6 +1556,14 @@
     "judul": "Sky Manipulation Innate",
     "mulai": "2027-01-01T19:30:06.691Z",
     "akhir": "2027-01-07T19:30:06.691Z"
+   }
+  ],
+  "jujutsu-randomizer": [
+   {
+    "id": "5197784778186818098",
+    "judul": null,
+    "mulai": "2026-12-25T23:08:26.964Z",
+    "akhir": "2026-12-26T23:23:26.964Z"
    }
   ],
   "jujutsu-zero": [
