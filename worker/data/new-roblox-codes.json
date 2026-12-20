@@ -1,5 +1,21 @@
 {
-  "generatedAt": "2026-12-20T19:42:27.168Z",
+  "generatedAt": "2026-12-20T20:01:43.592Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "drag-an-egg",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "do-not-swerve",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "ragdoll-fight-club",
+      "count": 2,
+      "fresh": []
+    }
+  ]
 }
