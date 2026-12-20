@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:01:12.846Z",
+ "updatedAt": "2026-12-20T14:01:19.737Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -16,7 +16,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1583976901087592539",
-  "1582830229150499087": "1584101302240026647",
+  "1582830229150499087": "1584200493545299994",
   "1583047144301006979": "1584181493113028704",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1584042694320328705",
@@ -25,7 +25,7 @@
   "1583710403215630387": "1584176097312907336",
   "1583839939781599292": "1584146693778051112",
   "1584088213268594859": "1584088425961754699",
-  "1584114733475438642": "1584167042926379230"
+  "1584114733475438642": "1584207207451463821"
  },
  "pesan": [
   {
@@ -4514,7 +4514,7 @@
    "platform": "mobile",
    "server": "Infinity Nikki",
    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1584148622826545287",
-   "channelAsal": null,
+   "channelAsal": "Infinity Nikki #newsfeed",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -4597,6 +4597,90 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134589635279946028> Resonator Review | Guiding Starlance—Aemeath Once an Exostrider Synchronist of Rabelle College, she is now a digital ghos"
+  },
+  {
+   "id": "1584200493545299994",
+   "waktu": "2026-12-20T13:27:10.683000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584103482422468609",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2134544327896432715 \"Winter Nears Its End\" Web Event-Exclusive Wallpapers Now Available #GenshinImpact #WinterNearsItsEnd #TeyvatVSPhanes Click to save the wallpaper~ ``💖55 🔁6``"
+  },
+  {
+   "id": "1584207020855136335",
+   "waktu": "2026-12-20T13:22:17.517Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584199263917965394",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "⚠️ Make sure to leave the Dungeons and return to the Main World to ensure the Admin Restock works properly and without any delays!",
+   "ai": true
+  },
+  {
+   "id": "1584207061296742505",
+   "waktu": "2026-12-20T13:22:25.303Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584199296574820353",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone",
+   "ai": true
+  },
+  {
+   "id": "1584207107081638103",
+   "waktu": "2026-12-20T13:32:47.120Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1584201904664350793",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "SorrySaap",
+     "reward": "20 Divinity Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "SorrySaap",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "## EXCLUSIVE CODE ❤️ -# This code will be available after the server restart! `SorrySaap` 🠺 **20 Divinity Spins** -# Redeem it in-game! ||@everyone||",
+   "ai": true
+  },
+  {
+   "id": "1584207207451463821",
+   "waktu": "2026-12-20T13:51:19.455Z",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ",
+   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1584206570135490644",
+   "channelAsal": null,
+   "kode": [],
+   "bahasa": "th",
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🇹🇭 **อัปเดตคนใต้เนทีฟ 20 ธันวาคม 2026** @everyone **กิจกรรมทุเรียนทองรอบใหม่ ถึงสิ้นวันเสาร์ที่ 26 ธันวาคม** - สอยเองจากต้น ขนไปผ่าที่โรงไม้สัก ลุ้นทองทะลุฟ้า (เล่นสะสมครบ 30 นาที) **ของใหม่** - เรือไดหมึก เลเวล 4 จับหมึกตอนกลางคืน ลังจุ 65 ตัว ผูกปลาใหญ่ 12 ตัว มีดาดฟ้าและสไลเ",
+   "ai": true
   }
  ]
 }

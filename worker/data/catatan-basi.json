@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-20T13:06:25.171Z",
+ "updatedAt": "2026-12-20T14:05:59.647Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1584207207451463821",
+   "game": "native-southerner",
+   "waktu": "2026-12-20T13:51:19.455Z",
+   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1584206570135490644",
+   "poin": [
+    {
+     "no": "lain2",
+     "bagian": "Durian: yang besar tidak lebih beruntung",
+     "teks": "Untuk event Golden Durian, ukuran, warna emas, dan warna pelangi tidak mengubah peluang biji khusus. Durian besar hanya dijual lebih mahal. Durian harus kamu petik sendiri, dan dibelah di lingkaran Golden Durian di pulau pembeli.",
+     "jenis": "berubah",
+     "kutipan": "Petik durian, belah di Aula Jati, coba dapatkan Sky Gold (main 30 menit dulu)",
+     "alasan": "Catatan bilang durian dibelah di lingkaran Golden Durian di pulau pembeli, tapi pengumuman ini bilang dibelah di Aula Jati."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -24,6 +41,9 @@
   "1584148654439014421": "39e3e7ca1bf1",
   "1584167042926379230": "a89a374f6ffc",
   "1584176097312907336": "8655e7f48804",
-  "1584193767857713298": "7626eea7974b"
+  "1584193767857713298": "7626eea7974b",
+  "1584207207451463821": "63c6434afe98",
+  "1584207020855136335": "d8e762763a80",
+  "1584207107081638103": "d790ef9c66b4"
  }
 }

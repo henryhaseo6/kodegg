@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:31:39.150Z",
+ "updatedAt": "2026-12-20T14:05:59.643Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2095,6 +2095,44 @@
   ],
   "native-southerner": [
    {
+    "id": "1584207207451463821",
+    "waktu": "2026-12-20T13:51:19.455Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1584206570135490644",
+    "jenis": "update",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Update 20 Desember: Golden Durian",
+     "en": "20 December update: Golden Durian"
+    },
+    "isi": {
+     "id": "Event Golden Durian berjalan sampai 26 Desember (WIB): petik durian, belah di Teak Hall, dan coba dapatkan Sky Gold setelah main 30 menit. Ada juga Koh Lung Sin, pulau baru dengan 10 ikan baru.",
+     "en": "The Golden Durian event runs until 26 December (Thai time): pick durians, cut them at the Teak Hall, and aim for Sky Gold after 30 minutes of play time. There is also Koh Lung Sin, a new islet with 10 new fish."
+    },
+    "rincian": {
+     "id": [
+      "Event: petik durian, belah di Teak Hall, dan coba dapatkan Sky Gold (main 30 menit)",
+      "Perahu: squid boat Level 4 dengan slide, dan squid muncul di malam hari (1 rebirth, level 5 raft)",
+      "Memancing: sashimi table untuk party, 11 tangkapan baru dari perahu, dan Koh Lung Sin dengan 10 ikan baru",
+      "Sea otter: kadang meminta ikan murah saat di laut",
+      "Login rewards: hitungan tetap lanjut walau ada hari yang terlewat",
+      "Peningkatan: halaman settings dan betta baru, HP punya sampai 6 tombol di samping jump, dan semua tombol gamepad berfungsi",
+      "Diperbaiki: suara dan animasi memancing hilang, kendaraan tidak bisa jalan, laut berkedip, uang jual durian salah, dipenjara tanpa ditangkap, loading VR, dan lainnya",
+      "Update berikutnya: slot squid boat di fish book yang tidak bisa terbuka akan dihapus, ikan yang sudah terbuka tetap ada"
+     ],
+     "en": [
+      "Event: pick durians, cut them at the Teak Hall, and aim for Sky Gold (30 minutes of play time)",
+      "Boats: a Level 4 squid boat with a slide, and squid at night (1 rebirth, level 5 raft)",
+      "Fishing: a sashimi table for your party, 11 new boat catches, and Koh Lung Sin with 10 new fish",
+      "Sea otters: may ask for a cheap fish at sea",
+      "Login rewards: keep counting after a missed day",
+      "Improved: new settings and betta pages, phones get up to 6 buttons beside jump, and every gamepad button works",
+      "Fixed: missing sounds and fishing animations, vehicles that would not drive, flickering sea, wrong durian sale amount, jailed with no arrest, VR loading and more",
+      "Next update: squid boat slots in the fish book that never unlock will be removed, and unlocked fish stay"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1584193767857713298",
     "waktu": "2026-12-20T13:00:27.154Z",
     "url": "https://www.roblox.com/events/5024427732531020426",
@@ -4088,6 +4126,9 @@
   "1584181493113028704": "3fb682c7dc53",
   "1584186120240187788": "af1eb993a603",
   "1584193767857713298": "7626eea7974b",
-  "1584200493545299994": "81853c9942a2"
+  "1584200493545299994": "81853c9942a2",
+  "1584207020855136335": "d8e762763a80",
+  "1584207107081638103": "d790ef9c66b4",
+  "1584207207451463821": "63c6434afe98"
  }
 }
