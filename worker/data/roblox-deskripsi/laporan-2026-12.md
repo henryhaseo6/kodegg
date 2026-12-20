@@ -2938,3 +2938,29 @@ Catatan AI: Target like '525,000 LIKES' bukan kode, jadi tidak diambil.
 
 **Tanpa kode & tanpa catatan (2):** MM2 Aim Trainer 2 (berubah +1/−0 baris) · State Connect (berubah +8/−9 baris)
 
+## 2026-12-20 20:05 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 3 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **JINGLEJAW** · Drag An Egg — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BETA** · Ragdoll Fight Club — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RAGDOLL** · Ragdoll Fight Club — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Do Not Swerve! · 2990 pemain · [deskripsi](https://www.roblox.com/games/135369384333679/)
+Versi 2026-12-20 20:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang diumumkan; deskripsi hanya memuat ajakan like dan favorite.
+
+### Drag An Egg · 6784 pemain · [deskripsi](https://www.roblox.com/games/129522611302751/)
+Versi 2026-12-20 20:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **JINGLEJAW** — hadiah: 3 FREE Instant Hatches and 2x Luck for 15 minutes — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah dipotong dari kalimat ajakan; bagian 'to claim' dan 'for' dibuang.
+
+### Ragdoll Fight Club · 2178 pemain · [deskripsi](https://www.roblox.com/games/136097043034947/)
+Versi 2026-12-20 20:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **BETA** — hadiah: $200 cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **RAGDOLL** — hadiah: $1000 cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Dua kode berada di bawah judul CODES (STORE > FREE) dengan format KODE: hadiah. Kalimat 'Join our group for a $250 bonus' tidak diambil karena tidak ada kode yang bisa diketik.
+
