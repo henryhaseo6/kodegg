@@ -1,12 +1,7 @@
 {
   "date": "2026-12-20",
-  "todayCount": 7,
+  "todayCount": 8,
   "posted": {
-    "jailbird:JAILBIRD": true,
-    "jailbird:JAILBIRDSTARTER": true,
-    "jailbird:MADDERS": true,
-    "gi:mijiq23v2437": true,
-    "gi:cdof4x83h7x2": true,
     "gi:qyjw21zvv5z8": true,
     "gi:keepupwithmitya": true,
     "gi:oktcv81f9h8d": true,
@@ -4001,9 +3996,22 @@
     "trench-decay:NOTREALLYAWRAPPEDGIFT": true,
     "case-simulator-rng:FirstPerson": true,
     "case-simulator-rng:NewAura": true,
-    "case-simulator-rng:Holiday2026": true
+    "case-simulator-rng:Holiday2026": true,
+    "jujutsu-ragdoll:DELAY": true,
+    "jujutsu-ragdoll:DEFENSEATTORNEY": true,
+    "jujutsu-ragdoll:LIGHTNINGGOD": true,
+    "jujutsu-ragdoll:SHRINE": true,
+    "jujutsu-ragdoll:CHRISTMAS": true
   },
   "log": [
+    {
+      "at": "2026-12-20T09:12:42.239Z",
+      "game": "jujutsu-ragdoll",
+      "name": "Jujutsu Ragdoll",
+      "videoId": "C7FXwZ0_IIY",
+      "title": "Jujutsu Ragdoll Codes (December 2026) 🎁 Kode Terbaru Update 20 Desember 2026 — KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-20T08:05:51.737Z",
       "game": "case-simulator-rng",
@@ -6394,14 +6402,6 @@
       "name": "Anímon",
       "videoId": "ylTcT1mvCI0",
       "title": "Anímon Codes (December 2026) 🎁 Kode Terbaru Update 20 Desember 2026 — KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-12-19T21:18:33.500Z",
-      "game": "ghost-driver",
-      "name": "Ghost Driver",
-      "videoId": "kGx-6AFcOCI",
-      "title": "Ghost Driver Codes (December 2026) 🎁 Kode Terbaru Update 20 Desember 2026 — KodeGG",
       "mode": "upload"
     }
   ],
