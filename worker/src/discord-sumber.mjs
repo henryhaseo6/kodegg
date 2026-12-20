@@ -10,6 +10,8 @@
 export const SERVER_RESMI = [
   { guildId: "1571332677007704127", game: "anime-pixel-legends", platform: "roblox", server: "Anime Pixel Legends", invite: "https://discord.gg/animepixelegend" },
   { guildId: "602275027802652673", game: "adoptme", platform: "roblox", server: "Adopt Me!", invite: "https://discord.gg/adoptme" },
+  // studio rook.: undangan dari channel resminya, server menyebut "studio rook. is my Roblox Studio!" (20 Des 2026).
+  { guildId: "1435354354533273663", game: "trench-decay", platform: "roblox", server: "TRENCH: DECAY", invite: "https://discord.gg/trenchdecay" },
   { guildId: "586704051148816385", game: "bloxfruits", platform: "roblox", server: "Blox Fruits", invite: "https://discord.gg/bloxfruits" },
   { guildId: "1376308559536455721", game: "nights99", platform: "roblox", server: "99 Nights in the Forest", invite: "https://discord.gg/nightsintheforest" },
   { guildId: "482699890741477376", game: "murder-mystery-2", platform: "roblox", server: "Murder Mystery 2", invite: "https://discord.gg/pnpbbtZ" },

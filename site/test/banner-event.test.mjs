@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { bannerUpdate, berkasBanner, berkasBaru, eventTerdekat, gabungBanner } from "../src/lib/banner-event.mjs";
+import { bannerUpdate, berkasBanner, berkasBaru, eventTerdekat, gabungBanner, pasanganBanner } from "../src/lib/banner-event.mjs";
 import { catatanGame } from "../src/lib/catatan.mjs";
 
 const peta = JSON.parse(readFileSync(new URL("../src/data/banner-event.json", import.meta.url), "utf8"));
@@ -49,4 +49,11 @@ test("Fish It!: update 6 dan 20 Desember masing-masing memakai bannernya sendiri
   assert.notEqual(a.src, b.src);
   assert.equal(a.url, null);
   assert.match(b.url, /^https:\/\/www\.roblox\.com\/events\/\d+$/);
+});
+
+test("satu event hanya dipakai update yang waktunya paling dekat", () => {
+  const ev = (id, w) => ({ id, eventTime: { startUtc: w } });
+  const u = (waktu) => ({ waktu });
+  const pas = pasanganBanner([ev("deep", "2026-09-25T23:00:11Z"), ev("lain", "2026-08-01T15:00:05Z")], [u("2026-09-26T04:31:00Z"), u("2026-09-25T23:00:00Z"), u("2026-08-01T15:00:00Z"), u("2026-07-07T20:09:00Z")]);
+  assert.deepEqual(pas.map(([x, e]) => [x.waktu, e.id]), [["2026-09-25T23:00:00Z", "deep"], ["2026-08-01T15:00:00Z", "lain"]]);
 });

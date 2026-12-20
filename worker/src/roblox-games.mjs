@@ -175,6 +175,16 @@ export const ROBLOX_REDEEM_NOTE = {
       { label: "Nosniy", url: "https://www.roblox.com/users/20349956/profile" },
     ],
   },
+  // Dua syarat. Grup: Roblox Den (en verbatim). React: #codes Discord resminya, hampir di tiap pengumuman sejak
+  // 5 Sep 2026 ("You must react so @Appy can verify you!", "NEEDS USERNAME"), disalin 20 Des 2026 (riwayat-trench.mjs).
+  "trench-decay": {
+    en: "To use codes in TRENCH: DECAY, you must join the studio rook. Roblox Community. Most codes also need you to react to their post in #codes on the official Discord, so the Appy bot can verify you.",
+    id: "Kamu harus bergabung dengan komunitas Roblox studio rook. Kebanyakan kode juga baru bisa dipakai sesudah kamu react di pengumumannya di #codes Discord resmi, supaya bot Appy bisa memverifikasi kamu.",
+    links: [
+      { label: "studio rook. Roblox Community", url: "https://www.roblox.com/communities/680573053" },
+      { label: "Discord TRENCH: DECAY", url: "https://discord.gg/trenchdecay" },
+    ],
+  },
 };
 
 // Slug URL keyword dari NAMA (mis. "Blox Fruits" -> "blox-fruits") untuk /roblox/<slug>.
