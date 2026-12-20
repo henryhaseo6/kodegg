@@ -18,7 +18,7 @@ export default {
       en: "How to get the best units, which relics and traits fit, free Trait Remnants, and tips from the developer.",
     },
   },
-  diperbarui: "2026-12-19T19:05:00Z",
+  diperbarui: "2026-12-20T18:20:00Z",
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
@@ -70,8 +70,8 @@ export default {
       { nama: { id: "Support (Crowd Control)", en: "Support (Crowd Control)" }, S: "Jootaru (The World)", A: "Beyond Heaven, Jolin (Stone Fate), Giomai (Stone Prayer), Lao (Heart), Ayzen (Perfect)" },
     ],
     bawah: {
-      id: "Untuk pemain baru, incar dulu Mr. Champion dan Useless Goddess. Keduanya ada di semua 11 daftar padahal hanya Legendary, dan menurut wiki resmi bisa didapat dari Special Banner atau Selection Banner. Sebaliknya, developer sudah mengumumkan bahwa Brulo, Gilgamesh, dan Falcon tidak bisa didapat lagi.",
-      en: "New players should aim for Mr. Champion and Useless Goddess first. Both appear in all 11 lists even though they are only Legendary, and the official wiki says they come from the Special Banner or Selection Banner. On the other hand, the developer has announced that Brulo, Gilgamesh and Falcon are no longer obtainable.",
+      id: "Untuk pemain baru, incar dulu Mr. Champion dan Useless Goddess. Keduanya ada di semua 11 daftar padahal hanya Legendary, dan menurut wiki resmi bisa didapat dari Special Banner atau Selection Banner. Sebaliknya, developer sudah mengumumkan bahwa Brulo, Gilgamesh, dan Falcon tidak bisa didapat lagi. Dari unit Update 12.0, satu tier list pemain yang baru langsung menaruh Ruki (Ice Queen), Ferun, Ulqio, Rainheart, Davido, dan Chopa di kategori Meta.",
+      en: "New players should aim for Mr. Champion and Useless Goddess first. Both appear in all 11 lists even though they are only Legendary, and the official wiki says they come from the Special Banner or Selection Banner. On the other hand, the developer has announced that Brulo, Gilgamesh and Falcon are no longer obtainable. As for the Update 12.0 units, one new player tier list already puts Ruki (Ice Queen), Ferun, Ulqio, Rainheart, Davido and Chopa in its Meta categories.",
     },
   },
   angka: [
@@ -104,6 +104,8 @@ export default {
         { nama: { id: "Mely dan Bun", en: "Mely and Bun" }, id: "Kitchen Madness. Pilih pihaknya di awal, lalu ada peluang 10% mendapat unit itu, dengan pity 15.", en: "Kitchen Madness. Pick a side at the start for a 10% chance at that unit, with a pity of 15." },
         { nama: "Yoota", id: "Boss Lair melawan King of Curses, peluang 20% dengan pity 15.", en: "Boss Lair against the King of Curses, 20% chance with a pity of 15." },
         { nama: "Flame", id: "Tidak drop lagi sejak Update 12.0. Flame Tokens yang sudah kamu punya masih bisa ditukar dengan Burning Fist Portal.", en: "No longer drops since Update 12.0. Flame Tokens you already have still count toward a Burning Fist Portal." },
+        { nama: "Undead Knight", id: "Sejak 7 Desember Eclipse Portal tidak lagi memberi King's Portal dan Undead Tokens. King's Portal yang sudah kamu punya masih bisa dipakai, dan 75 Undead Tokens masih bisa ditukar dengan satu King's Portal.", en: "Eclipse Portals stopped giving King's Portals and Undead Tokens on 7 December. King's Portals you already have still work, and 75 Undead Tokens still get you one." },
+        { nama: "Eggs of Sacrifice", id: "Tamatkan story Doldrey, lalu main Infinite di sana untuk mendapat Eclipse Portal. Telurnya didapat di dalam portal itu, yang cukup berat untuk pemain baru.", en: "Finish the Doldrey story, then run its Infinite Mode to get an Eclipse Portal. The eggs come from inside that portal, which is hard for beginners." },
       ],
     },
     {
@@ -118,6 +120,45 @@ export default {
         { nama: "True", id: "Sacred Chalice of Fate dengan Dagger.", en: "Sacred Chalice of Fate with Dagger." },
         { nama: "Farm", id: "Check.", en: "Check." },
         { nama: { id: "Di mana mendapatkannya", en: "Where to get them" }, id: "Arcane Staff dan Inverted Spear dibuat di Relic Forge dengan 75,000 Gold dan 50 Air Stones. Demon Sickle dari Kitchen Madness (5%, pity 20), Great Axe Rhitta dari Trial Eskanoor (25%, pity 4), dan Sacred Chalice of Fate dari Boss Lair Golden King (10%, pity 15).", en: "Arcane Staff and Inverted Spear are crafted at the Relic Forge for 75,000 Gold and 50 Air Stones. Demon Sickle comes from Kitchen Madness (5%, pity 20), Great Axe Rhitta from Eskanoor's Trial (25%, pity 4), and Sacred Chalice of Fate from the Golden King Boss Lair (10%, pity 15)." },
+      ],
+    },
+    {
+      judul: { id: "Build unit meta sejak Update 12.0", en: "Meta unit builds since Update 12.0" },
+      ket: { id: "Saran pemain di forum Discord resminya, diperbarui 20 Desember 2026, bukan dari developer. Relic pertama dan kedua ditulis berurutan. Curse SPA / damage berarti serangannya lebih cepat tapi damage turun. Sebagian besar build ini memakai trait Crusader. Tanpa Crusader, pilih curse SPA / range. Sumbernya", en: "Suggestions from a player on the official Discord forum, updated on 20 December 2026, not from the developer. The two relics are listed in order. A SPA / damage curse means faster attacks but less damage. Most of these builds use the Crusader trait. Without it, go for a SPA / range curse. Source:" },
+      tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1576229390420021361", en: "https://discord.com/channels/1216386578856022066/1576229390420021361" }, id: "panduan build-nya", en: "the build guide" },
+      baris: [
+        { nama: "Ruki (Ice Queen)", id: "Arcane Staff + Staff. Perk Limitless. Curse SPA / damage.", en: "Arcane Staff + Staff. Perk Limitless. Curse SPA / damage." },
+        { nama: "Rainheart", id: "Inverted Spear + Greatsword. Perk Limitless. Curse SPA / range.", en: "Inverted Spear + Greatsword. Perk Limitless. Curse SPA / range." },
+        { nama: "Ferun", id: "Arcane Staff + Staff. Perk Limitless. Curse SPA / range. Trait Radiant cocok untuk mode panjang dengan boss, seperti Infinite.", en: "Arcane Staff + Staff. Perk Limitless. Curse SPA / range. The Radiant trait suits long modes with bosses, such as Infinite." },
+        { nama: "Akuzo VS Renkuro", id: "Great Axe Rhitta + Rapier. Perk Limitless. Curse SPA / damage.", en: "Great Axe Rhitta + Rapier. Perk Limitless. Curse SPA / damage." },
+        { nama: "Einz", id: "Arcane Staff + Staff. Perk Limitless, lalu Keen Edge. Curse SPA / damage.", en: "Arcane Staff + Staff. Perk Limitless, then Keen Edge. Curse SPA / damage." },
+        { nama: "Kurimi", id: "Sacred Chalice of Fate + Slingshot. Perk Limitless, lalu Range. Curse SPA / damage.", en: "Sacred Chalice of Fate + Slingshot. Perk Limitless, then Range. Curse SPA / damage." },
+        { nama: "Gol D.", id: "Demon Sickle + Greatsword. Perk Limitless, lalu Quick Hands. Curse SPA / damage. Untuk build stun, curse-nya damage / range.", en: "Demon Sickle + Greatsword. Perk Limitless, then Quick Hands. Curse SPA / damage. For a stun build, use a damage / range curse." },
+        { nama: "Tsukishibo", id: "Inverted Spear + Rapier. Perk Limitless, lalu Swift. Curse SPA / damage.", en: "Inverted Spear + Rapier. Perk Limitless, then Swift. Curse SPA / damage." },
+        { nama: "Itashi", id: "Great Axe Rhitta atau Arcane Staff, dengan Staff. Perk Limitless, lalu Quick Hands. Curse SPA / damage.", en: "Great Axe Rhitta or Arcane Staff, with Staff. Perk Limitless, then Quick Hands. Curse SPA / damage." },
+        { nama: "Kameki", id: "Demon Sickle + Rapier. Perk Limitless, lalu Quick Hands. Curse SPA / damage.", en: "Demon Sickle + Rapier. Perk Limitless, then Quick Hands. Curse SPA / damage." },
+        { nama: "Gilgamesh", id: "Arcane Staff + Staff. Perk Limitless. Curse SPA / damage.", en: "Arcane Staff + Staff. Perk Limitless. Curse SPA / damage." },
+        { nama: "Yorychi", id: "Sacred Chalice of Fate + Pistol. Perk Limitless. Curse SPA / range.", en: "Sacred Chalice of Fate + Pistol. Perk Limitless. Curse SPA / range." },
+        { nama: "Goko (God)", id: "Arcane Staff + Staff. Perk Limitless. Curse SPA / range.", en: "Arcane Staff + Staff. Perk Limitless. Curse SPA / range." },
+        { nama: "Eskanoor", id: "Great Axe Rhitta + Greatsword. Perk Limitless. Curse SPA / range.", en: "Great Axe Rhitta + Greatsword. Perk Limitless. Curse SPA / range." },
+      ],
+    },
+    {
+      judul: { id: "Build unit lapis kedua", en: "Second-tier unit builds" },
+      ket: { id: "Dari panduan yang sama, dikelompokkan menurut relic-nya. Perk-nya Limitless untuk semua unit. Takemikazuchi dijual di Harvest Shop seharga 20,000 Harvest Tokens, sampai event Thanksgiving berakhir di Update 12.5. Lihat", en: "From the same guide, grouped by relics. The perk is Limitless for every unit. Takemikazuchi is sold in the Harvest Shop for 20,000 Harvest Tokens, until the Thanksgiving event ends at Update 12.5. See" },
+      tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1576229390420021361", en: "https://discord.com/channels/1216386578856022066/1576229390420021361" }, id: "daftar aslinya", en: "the original list" },
+      baris: [
+        { nama: "Arcane Staff + Staff", id: "Ulqio dan Dracula dengan curse SPA / range, Barusu dengan curse SPA / damage.", en: "Ulqio and Dracula with a SPA / range curse, Barusu with a SPA / damage curse." },
+        { nama: "Arcane Staff + Sacred Seal", id: "Puci, curse SPA / range.", en: "Puci, SPA / range curse." },
+        { nama: "Inverted Spear + Greatsword", id: "Michuro, curse SPA / damage.", en: "Michuro, SPA / damage curse." },
+        { nama: "Inverted Spear + Rapier", id: "Tanjuru, curse SPA / range.", en: "Tanjuru, SPA / range curse." },
+        { nama: "Inverted Spear + Sword", id: "Mely dan Higuru, curse SPA / range.", en: "Mely and Higuru, SPA / range curse." },
+        { nama: "Inverted Spear + Staff", id: "Goju VS Sukuno, curse SPA / damage. Arcane Staff + Staff juga bisa.", en: "Goju VS Sukuno, SPA / damage curse. Arcane Staff + Staff works too." },
+        { nama: "Great Axe Rhitta + Sword", id: "Flame, curse SPA / damage.", en: "Flame, SPA / damage curse." },
+        { nama: "Great Axe Rhitta + Greatsword", id: "Berserk, curse SPA / damage.", en: "Berserk, SPA / damage curse." },
+        { nama: "Demon Sickle + Greatsword", id: "Juzo, curse SPA / damage.", en: "Juzo, SPA / damage curse." },
+        { nama: "Takemikazuchi + Greatsword", id: "Arriva, curse SPA / range.", en: "Arriva, SPA / range curse." },
+        { nama: "Takemikazuchi + Sword", id: "Beyond Heaven, curse SPA / range.", en: "Beyond Heaven, SPA / range curse." },
       ],
     },
     {
@@ -167,7 +208,7 @@ export default {
   panduan: {
     ket: { id: "Ditulis pemain dan tim bantuan di forum Discord resminya, dalam bahasa Inggris. Tautannya terbuka kalau kamu sudah bergabung dan terverifikasi di server itu.", en: "Written by players and the support team on the official Discord forum. The links open once you have joined and verified on that server." },
     daftar: [
-      { nama: "Meta Units Full Build", oleh: "DEFAULT KING & Orbit", waktu: "2026-12", url: "https://discord.com/channels/1216386578856022066/1576229390420021361", id: "relic, perk, dan curse untuk unit meta sejak Update 11", en: "relics, perks and curses for the meta units since Update 11" },
+      { nama: "Meta Units Full Build", oleh: "DEFAULT KING & Orbit", waktu: "2026-12", url: "https://discord.com/channels/1216386578856022066/1576229390420021361", id: "relic, perk, dan curse untuk unit meta sejak Update 12.0", en: "relics, perks and curses for the meta units since Update 12.0" },
       { nama: "Best F2P Trait Reroll/Remnant Farm", oleh: "DEFAULT KING", waktu: "2026-12", url: "https://discord.com/channels/1216386578856022066/1575823038824321175", id: "semua sumber Trait Remnants gratis beserta jumlahnya", en: "every free source of Trait Remnants and how much it gives" },
       { nama: "Yorychi Obtainment & All DS units", oleh: "skeptic", waktu: "2026-12", url: "https://discord.com/channels/1216386578856022066/1579973644371624018", id: "langkah lengkap untuk Yorychi, Tsukishibo, dan unit Demon Slayer lain", en: "all the steps for Yorychi, Tsukishibo and the other Demon Slayer units" },
       { nama: "Skill Points/Purgatory", oleh: "skeptic", waktu: "2026-12", url: "https://discord.com/channels/1216386578856022066/1583498924575162379", id: "modifier Purgatory dan cara melewatinya", en: "the Purgatory modifiers and how to beat them" },
@@ -262,6 +303,9 @@ export default {
     { waktu: "2026-10-07T10:55:00Z", kode: [],
       id: ["Game ditutup untuk update", "Developer menutup game sampai update berikutnya siap. Semua bundle, kode aktif, dan event yang berjalan ikut berakhir."],
       en: ["Closed until the update", "The developer closed the game until the next update was ready. All bundles, active codes and ongoing events expired with it."] },
+    { waktu: "2026-08-24T21:57:00Z", kode: ["TY7KAL"], url: "https://discord.com/channels/1216386578856022066/1399383585244582028/1541567179843969084",
+      id: ["Patch kedua dan kode TY7KAL", "Patch sebelumnya ternyata tidak berhasil, jadi developer merilis yang kedua dan membagikan satu kode."],
+      en: ["A second patch and the code TY7KAL", "The previous patch turned out not to work, so the developer released a second one and shared a code."] },
     { waktu: "2026-08-19T21:33:00Z", kode: [],
       id: ["Buka lagi, update musim panas batal", "Summer Event Update tidak dilanjutkan. Game dibuka lagi dengan beberapa kode baru sambil tim mengerjakan Anime Legends Simulator."],
       en: ["Reopened, summer update cancelled", "The Summer Event Update was dropped. The game reopened with a few codes while the team worked on Anime Legends Simulator."] },
@@ -285,40 +329,40 @@ export default {
     { waktu: "2026-01-30T22:16:00Z", kode: ["DBZFRIDAY"], besar: true,
       id: ["DBZ Update Saiyan Era 4", "Goku lama bisa dievolusi. Unit Christmas Part 1, termasuk Dio, dirotasi."],
       en: ["DBZ Update Saiyan Era 4", "Older Goku units can be evolved. Christmas Part 1 units, Dio included, rotated."] },
-    { waktu: "2026-01-21T22:02:00Z", kode: ["WEEKENDEVENTEARLY", "BOSSRUSHBIWEEKLYRESTOCK"], rincian: {
+    { waktu: "2026-01-21T22:02:00Z", kode: ["WEEKENDEVENTEARLY", "BOSSRUSHBIWEEKLYRESTOCK", "BLEACHPART2", "FALSEKARAKURA", "ACCORDINGTOPLAN", "AIZEN", "FLOWERS", "SIXTHDIVISION"], rincian: {
         id: ["Unit baru: Ayzen dengan evolusi Fusion dan Perfect, serta Byaku, Soi Fun, dan Yorinchi dari Gems Banner (Mythic)", "Boss Rush: Ayzen", "Legend Stage dan map baru: False Karakura"],
         en: ["New units: Ayzen with his Fusion and Perfect evolutions, plus Byaku, Soi Fun and Yorinchi from the Gems Banner (Mythic)", "Boss Rush: Ayzen", "New Legend Stage and map: False Karakura"] },
       id: ["Bleach Update Soul Society Invasion Part 2", "Update 3.5 membawa Ayzen, baik sebagai boss maupun unit. Dua hari kemudian toko Christmas Part 1 diisi ulang."],
       en: ["Bleach Update Soul Society Invasion Part 2", "Update 3.5 brought Ayzen, both as a boss and as a unit. Two days later the Christmas Part 1 shop was restocked."] },
-    { waktu: "2026-01-13T16:46:00Z", kode: [], besar: true, rincian: {
+    { waktu: "2026-01-13T16:46:00Z", kode: ["SOULSOCIETY", "HEDOAFUNNY", "INFERNOCOMMANDER", "TWINGUNSLINGER", "RISINGCHAINBLADE", "TPNE"], besar: true, rincian: {
         id: ["Unit baru: Starrk (Raid Secret), Yamamoto (Portal Secret), Ichi Masked, Kanpechi, Kisoka, dan Ranje (Mythic), serta Vegetable Ape dan Monkey God dari Tournament", "Soul Society: story, raid, dan portal baru", "Batas level unit naik dari 80 ke 90, dan Level Rewards dari 175 ke 200"],
         en: ["New units: Starrk (Raid Secret), Yamamoto (Portal Secret), Ichi Masked, Kanpechi, Kisoka and Ranje (Mythic), plus Vegetable Ape and Monkey God from Tournaments", "Soul Society: a new story, raid and portal", "The unit level cap went from 80 to 90, and Level Rewards from 175 to 200"] },
       id: ["Bleach Update Soul Society Invasion", "Update 3. Raid barunya terbuka setelah menamatkan story baru, dan Ichigo lama bisa dievolusi ke versi baru."],
       en: ["Bleach Update Soul Society Invasion", "Update 3. The new raid unlocks after finishing the new story, and an old Ichigo can be evolved to the new version."] },
-    { waktu: "2026-01-04T02:32:00Z", besar: true, kode: ["300KLIKESWOWTHANKU"], rincian: {
+    { waktu: "2026-01-04T02:32:00Z", besar: true, kode: ["300KLIKESWOWTHANKU", "BOSSRUSHHEADSTART"], rincian: {
         id: ["Unit baru: Sun God vs Dragon (Crusader), Dragon dan Sin (Secret), Sun God, Chaos Mage, Freeran, dan Milia (Mythic), serta Rookie dan Hestia dari battlepass", "Holiday Tokens: mata uang event, ditambah 10 skin baru"],
         en: ["New units: Sun God vs Dragon (Crusader), Dragon and Sin (Secret), Sun God, Chaos Mage, Freeran and Milia (Mythic), plus Rookie and Hestia from the battlepass", "Holiday Tokens: the event currency, plus 10 new skins"] },
       id: ["Christmas Update Part 2: Samurai Hunt", "Event Samurai Hunt dengan map Samurai Island dan battlepass baru. Event Halloween dan Present Hunt selesai."],
       en: ["Christmas Update Part 2: Samurai Hunt", "The Samurai Hunt event with the Samurai Island map and a new battlepass. The Halloween and Present Hunt events ended."] },
-    { waktu: "2025-12-23T23:28:00Z", besar: true, kode: ["HUGEUPDTOMORROW", "SORRY4DELAYS", "FreeBundle", "FinalHalloweenRestock", "Christmas2025Code", "MerryChristmas2025", "Thanksfor12kFromAlan"], rincian: {
+    { waktu: "2025-12-23T23:28:00Z", besar: true, kode: ["HUGEUPDTOMORROW", "SORRY4DELAYS", "FreeBundle", "FinalHalloweenRestock", "Christmas2025Code", "MerryChristmas2025", "Thanksfor12kFromAlan", "ChristmasPart1Upd", "UpdateDelay", "PortalsUpdate", "GingerBread", "NewCrusaderUnit"], rincian: {
         id: ["Unit baru: Beyond Heaven (Crusader), Esdead (Portal Secret), Toshiru, Kuzen, dan Kurim dari Event Banner, serta Morell dari Infinity Castle (Mythic)", "Gingerbread: mata uang event untuk banner dan toko terbatas"],
         en: ["New units: Beyond Heaven (Crusader), Esdead (Portal Secret), Toshiru, Kuzen and Kurim from the Event Banner, plus Morell from the Infinity Castle (Mythic)", "Gingerbread: the event currency for the limited banner and shop"] },
       id: ["Christmas Update Part 1", "Map Frozen Ruins punya dua jalur. Di hari Natal keluar tiga kode sekaligus."],
       en: ["Christmas Update Part 1", "The Frozen Ruins map has two paths. Three codes came out at once on Christmas Day."] },
-    { waktu: "2025-12-15T07:56:00Z", kode: ["PRESENTHUNTWILLBETMRW", "UPDATETOMMORROW", "ANOTHERCODE"],
+    { waktu: "2025-12-15T07:56:00Z", kode: ["PRESENTHUNTWILLBETMRW", "UPDATETOMMORROW", "ANOTHERCODE", "THEWORLDSOON", "PRECHRISTMAS", "SPECIALPRESENT"],
       id: ["EVENT PRESENT HUNT", "Event kecil sebelum update Natal, dengan Haku dan Gray dari Christmas Capsule serta kalender hadiah baru."],
       en: ["EVENT PRESENT HUNT", "A small event before the Christmas update, with Haku and Gray from the Christmas Capsule and a new reward calendar."] },
-    { waktu: "2025-12-09T09:00:00Z", kode: ["HeadStart", "BLACKFRIDAY", "SpiritInvasionGrind", "StockUpForUpd2.5", "BossRushRestock"], besar: true, rincian: {
+    { waktu: "2025-12-09T09:00:00Z", kode: ["HeadStart", "BLACKFRIDAY", "SpiritInvasionGrind", "StockUpForUpd2.5", "BossRushRestock", "FATEISHERE", "ENUMAELISH", "GILGAMESHARRIVED", "GODDESSISHTAR", "CHRISTMASSOON", "GUILDS", "SORRYFORTHEWAIT"], besar: true, rincian: {
         id: ["Unit baru: Gilgamesh (Raid Secret), Excalibur, Spear, dan Ishtall dari banner, serta Space Hand dan Heavenly Author dari Infinity Castle", "Babylon: raid baru, bersama Infinity Castle Season 2", "Batas level unit naik ke 80, dan Level Milestone ke 150"],
         en: ["New units: Gilgamesh (Raid Secret), Excalibur, Spear and Ishtall from the banner, plus Space Hand and Heavenly Author from the Infinity Castle", "Babylon: a new raid, together with Infinity Castle Season 2", "The unit level cap went up to 80, and the Level Milestone cap to 150"] },
       id: ["UPDATE 2.5: Fate Raid ( + Guilds )", "Guild hadir dengan biaya 5,000 gems, dan tiap nama guild hanya bisa dipakai satu kali. Nagumo dan Spirit Invasion Event dihapus."],
       en: ["UPDATE 2.5: Fate Raid ( + Guilds )", "Guilds arrived at a cost of 5,000 gems, and every guild name is unique. Nagumo and the Spirit Invasion Event left."] },
-    { waktu: "2025-11-15T18:19:00Z", kode: ["CSMSOON", "FateSoon"], besar: true, rincian: {
+    { waktu: "2025-11-15T18:19:00Z", kode: ["CSMSOON", "FateSoon", "DevilHeart", "SorryForTheDelay", "CHAINSAWSPECIAL"], besar: true, rincian: {
         id: ["Unit baru: Maki (Boss Rush Secret), Rose (Banner Secret), Powaa, Denshi, Ake, dan Seraph (Mythic), serta Psyki dari leaderboard", "Demon City: story baru. Devil's Invasion memakai mata uang Token of Chains", "Batas level unit naik dari 60 ke 70"],
         en: ["New units: Maki (Boss Rush Secret), Rose (Banner Secret), Powaa, Denshi, Ake and Seraph (Mythic), plus Psyki from the leaderboard", "Demon City: a new story. Devil's Invasion uses Token of Chains as its currency", "The unit level cap went from 60 to 70"] },
       id: ["UPDATE 2.0.0: Devil's Invasion", "Boss Rush hadir dengan Traitless Option yang memberi hadiah lebih banyak. Brulo dan Getu tidak bisa didapat lagi."],
       en: ["UPDATE 2.0.0: Devil's Invasion", "Boss Rush arrived with a Traitless Option that gives more rewards. Brulo and Getu became unobtainable."] },
-    { waktu: "2025-10-30T23:46:00Z", besar: true, kode: ["BUGSPATCH"], rincian: {
+    { waktu: "2025-10-30T23:46:00Z", besar: true, kode: ["BUGSPATCH", "HALLOWEENPART2", "HALLOWEENSPECIAL", "PART2DELAY"], rincian: {
         id: ["Unit baru: Karakuri dan Zero (Raid Secret), Hidoh, Ghost-san, dan Blur (Mythic), serta Mr. Champion dan Useless Goddess (Legendary)", "Stage baru: raid Tokyo Empire dan Legend Stage Mirror Dimension", "Shiny Transfer: fitur baru lewat NPC Alluka, bersama 9 skin baru"],
         en: ["New units: Karakuri and Zero (Raid Secret), Hidoh, Ghost-san and Blur (Mythic), plus Mr. Champion and Useless Goddess (Legendary)", "New stages: the Tokyo Empire raid and the Mirror Dimension Legend Stage", "Shiny Transfer: a new feature at the Alluka NPC, along with 9 new skins"] },
       id: ["HALLOWEEN UPDATE PART 2", "Emperor Raid yang sulit dan tanpa Traits. Pumpkin Tokens ditukar ke Candy Tokens dengan rasio 2:1."],
@@ -346,11 +390,19 @@ export default {
         en: ["New units: Nagumo (Raid Secret), plus Sakamoto, Shaotang and Heisuke from the banner", "Raids: a new system that started with the Amusement Park map"] },
       id: ["UPDATE 0.5: Sakamoto Days", "Sakamoto Days Raids dan 4 unit baru. Cid kembali ke banner selama 2 hari mulai 19 September."],
       en: ["UPDATE 0.5: Sakamoto Days", "Sakamoto Days Raids and 4 new units. Cid returned to the banner for 2 days from 19 September."] },
-    { waktu: "2025-09-07T17:56:00Z", kode: ["EARLYACCESS", "SORRYFORDELAY", "MONARCHEVENT", "RELEASE", "RELEASEDELAY", "THESYSTEM"], besar: true,
+    { waktu: "2025-09-07T17:56:00Z", kode: ["EARLYACCESS", "SORRYFORDELAY", "MONARCHEVENT", "RELEASE", "RELEASEDELAY", "THESYSTEM", "SORRYFORSHUTDOWN", "SORRYFORCHALLENGES", "TYFORTHESUPPORT"], besar: true,
       id: ["Rilis", "Early Access dibuka 6 September, dan rilis umumnya mundur sehari dari jadwal."],
       en: ["Release", "Early Access opened on 6 September, and the public release came a day later than planned."] },
   ],
   lain: [
+    {
+      id: ["Trait dan item khusus Eskanoor", "Eskanoor punya kumpulan trait sendiri. Tim bantuan mereka menyarankan The One untuk damage, atau Shining untuk support. Di Trial-nya, Ale menguatkan Eskanoor pada malam hari dan Holy Water memulihkan HP base."],
+      en: ["Eskanoor's own traits and items", "Eskanoor has his own trait pool. Their support team suggests The One for damage, or Shining for support. In his Trial, Ale buffs Eskanoor at night and Holy Water heals your base."],
+    },
+    {
+      id: ["Kalau skor di leaderboard seri", "Infinite dilihat dari wave tertinggi, lalu damage. Infinity Castle dari lantai tertinggi, lalu waktu tercepat. Tournament Damage dari damage, dan Tournament Kills dari kill, lalu damage. Kalau masih seri, yang lebih dulu mencapainya menang. Aturan ini ditulis developer di dev blog, 3 Oktober 2026."],
+      en: ["When leaderboard scores are tied", "Infinite goes by highest wave, then damage. Infinity Castle goes by highest floor, then fastest clear. Damage Tournaments go by damage, and Kills Tournaments by kills, then damage. If it is still a tie, whoever got there first wins. The developer wrote this in the dev blog on 3 October 2026."],
+    },
     {
       soal: "kode",
       id: ["Kode sebelum Oktober 2026 sudah mati", "Saat game ditutup 7 Oktober 2026, developer menyatakan semua kode aktif ikut berakhir. Karena itu kode yang lebih lama kami pindahkan ke arsip, walaupun masih tercatat aktif di tempat lain."],

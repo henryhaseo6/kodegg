@@ -3,13 +3,13 @@
 // tautan pesan). Gunanya tanggal rilis resmi untuk kode yang sumbernya tak bertanggal, dan
 // konfirmasi Discord untuk kode yang masih aktif. Pengumuman yang tautannya ada (15 Des 2026 ke
 // atas, Mei & April 2026) ditulis di pengumuman-manual.mjs, jangan didobel di sini.
-// Banyak pengumuman update cuma menulis "New Codes: #No Access": kodenya ada di channel lain yang
-// tak terlihat, jadi tak tercatat di sini.
+// Banyak pengumuman update cuma menulis "New Codes: #No Access": kodenya ada di #update-logs, yang baru
+// dilengkapi dari ekspor channel 20 Des 2026 ("u", dengan ID pesannya; 39 kode).
 //
 // "w" = update log di situs resmi 32x (wiki.32x.dev & crusaders.32x.dev, dibaca 18 Des 2026), yang
 // menulis kode update 4.5–6.0. Log sebelum 4.5 halamannya kosong.
 //
-// [waktu UTC, "a" = #announcements | "s" = #sub-anncs | "w", baris yang memuat kodenya (verbatim), kode]
+// [waktu UTC, "a" = #announcements | "s" = #sub-anncs | "u" = #update-logs | "w", baris yang memuat kodenya (verbatim), kode, ID pesan?]
 const RIWAYAT = [
   ["2026-02-26T02:12:00Z", "w", "JOJOUPDATE — Level 5\nSTONEFREE — Level 5\nWEATHERREPORT — Level 5\nSTARPLATINUM — Level 10\nMADEINHEAVEN — Level 40", ["JOJOUPDATE","STONEFREE","WEATHERREPORT","STARPLATINUM","MADEINHEAVEN"]],
   ["2026-03-29T02:44:00Z", "w", "HUNTERMAYHEM | 50 RR + New currency | No level Req\nTRADINGISHERE | 50 RR + New currency | 5 level Req\nJUCIESTUPDATECODES | 50 RR + New currency | 10 level Req\nHUNTERCODEBRIBE | 70 RR + New currency + Gems | 15 level Req\nENCHANCEYOURNEN | 115 RR + New currency + Gems + Stat cubes and other goodies | 25 level Req", ["HUNTERMAYHEM","TRADINGISHERE","JUCIESTUPDATECODES","HUNTERCODEBRIBE","ENCHANCEYOURNEN"]],
@@ -67,10 +67,27 @@ const RIWAYAT = [
   ["2026-12-04T10:02:00Z", "a", "Use Code: LETSGOWEEKEND", ["LETSGOWEEKEND"]],
   ["2026-12-07T03:06:00Z", "a", "New code: SlAYERUPDATESOON", ["SlAYERUPDATESOON"]],
   ["2026-12-07T22:18:00Z", "a", "SUNANDMOON\nHASHIRAS\nFIRSTLIGHT\nNIGHTFALL", ["SUNANDMOON","HASHIRAS","FIRSTLIGHT","NIGHTFALL"]],
+  ["2025-09-07T19:19:58Z", "a", "new code:\" SORRYFORSHUTDOWN\"", ["SORRYFORSHUTDOWN"], "1414329370708807780"],
+  ["2025-09-07T20:13:13Z", "a", "\"SORRYFORCHALLENGES\"", ["SORRYFORCHALLENGES"], "1414342770629410987"],
+  ["2025-09-10T21:55:22Z", "u", "Use code: TYFORTHESUPPORT  for 5 rrs and 500 gems ( in new servers )", ["TYFORTHESUPPORT"], "1415455640276701184"],
+  ["2025-10-30T23:46:09Z", "u", "\"HALLOWEENPART2\"\n\"HALLOWEENSPECIAL\" -  75 Rrs - Level 50 - Special Code\n\"PART2DELAY\" -  50 Rrs - Level 10 - Special Code", ["HALLOWEENPART2","HALLOWEENSPECIAL","PART2DELAY"], "1433602911836835891"],
+  ["2025-11-15T18:19:24Z", "u", "\"DevilHeart\" - 25 Rrs - Level 10\n\"SorryForTheDelay\" -  50 Rrs - Level 50 - Special Code\n\"CHAINSAWSPECIAL\" -  50 Rrs - Level 50 - Special Code", ["DevilHeart","SorryForTheDelay","CHAINSAWSPECIAL"], "1439318889900151006"],
+  ["2025-12-09T09:00:20Z", "u", "\"FATEISHERE\"\n\"ENUMAELISH\"\n\"GILGAMESHARRIVED\"\n\"GODDESSISHTAR\"\n\"CHRISTMASSOON\"\n\"GUILDS\"\n\"SORRYFORTHEWAIT\"", ["FATEISHERE","ENUMAELISH","GILGAMESHARRIVED","GODDESSISHTAR","CHRISTMASSOON","GUILDS","SORRYFORTHEWAIT"], "1447875503846457415"],
+  ["2025-12-15T09:44:00Z", "u", "\"THEWORLDSOON\" - 25 Rrs - Level 10\n\"PRECHRISTMAS\" -  25 Rrs - Level 10\n\"SPECIALPRESENT\" -  75 Rrs - Level 15 - Special Code", ["THEWORLDSOON","PRECHRISTMAS","SPECIALPRESENT"], "1450060822658420748"],
+  ["2025-12-23T23:27:56Z", "u", "\"ChristmasPart1Upd\" | Level 15\n\"UpdateDelay\" | Level 25\n\"PortalsUpdate\" | Level 15\n\"GingerBread\" | Level 1\n\"NewCrusaderUnit\" | Level 5", ["ChristmasPart1Upd","UpdateDelay","PortalsUpdate","GingerBread","NewCrusaderUnit"], "1453167274545385642"],
+  ["2026-01-04T14:04:27Z", "u", "Use code: BOSSRUSHHEADSTART @Code Campers", ["BOSSRUSHHEADSTART"], "1457374121813086364"],
+  ["2026-01-13T16:46:00Z", "u", "\"SOULSOCIETY\" | Level 40\n\"HEDOAFUNNY\" | Level 15\n\"INFERNOCOMMANDER\" | Level 10\n\"TWINGUNSLINGER\" | Level 5\n\"RISINGCHAINBLADE\" | Level 5\n\"TPNE\" | Level 5", ["SOULSOCIETY","HEDOAFUNNY","INFERNOCOMMANDER","TWINGUNSLINGER","RISINGCHAINBLADE","TPNE"], "1460676269099188628"],
+  ["2026-01-21T22:02:22Z", "u", "\"BLEACHPART2\" | Level 5\n\"FALSEKARAKURA\" | Level 40\n\"ACCORDINGTOPLAN\" | Level 10\n\"AIZEN\" | Level 5\n\"FLOWERS\" | Level 5\n\"SIXTHDIVISION\" | Level 15", ["BLEACHPART2","FALSEKARAKURA","ACCORDINGTOPLAN","AIZEN","FLOWERS","SIXTHDIVISION"], "1463654986696097894"],
+  ["2026-08-24T21:57:36Z", "u", "Use code: TY7KAL if its not fixed within 30 minutes please send a message in general that its not been fixed*", ["TY7KAL"], "1541567179843969084"],
+  ["2026-12-01T04:30:03Z", "u", "Use code: COMPENSATIONSORRY", ["COMPENSATIONSORRY"], "1577179953122775104"],
 ];
 // "Expires in about 24hrs", "Only available for 18 hours!", "expires in exactly 12 hours!" di pengumumannya.
 const BERLAKU = { FreeBundle: "2025-12-25T04:10:00Z", LAZYMYHAZ: "2026-04-04T06:00:00Z", OopsAprilFools: "2026-04-19T13:23:00Z" };
-const HADIAH = { LAZYMYHAZ: "custom april fools skin + 50 rrs" };
+const HADIAH = {
+  LAZYMYHAZ: "custom april fools skin + 50 rrs", TYFORTHESUPPORT: "5 rrs and 500 gems", HALLOWEENSPECIAL: "75 Rrs", PART2DELAY: "50 Rrs", DevilHeart: "25 Rrs",
+  SorryForTheDelay: "50 Rrs", CHAINSAWSPECIAL: "50 Rrs", THEWORLDSOON: "25 Rrs", PRECHRISTMAS: "25 Rrs", SPECIALPRESENT: "75 Rrs",
+};
+const ID_KANAL = { a: "1399381537983823992", u: "1399383585244582028" }, NAMA = { a: "announcements", s: "sub-anncs", u: "update-logs" };
 
 export const RIWAYAT_ACX = [
   // 4 Okt 2026 (03:20 GMT+4): "we're gonna put the game under maintenance at Thursday, October 8 …
@@ -80,14 +97,14 @@ export const RIWAYAT_ACX = [
   // dan masih dicatat aktif oleh RoCodes/Den → matikanSumber.
   { waktu: "2026-10-07T10:55:00Z", kanal: "a", matikanSumber: true, kode: [], dariTeks: true,
     teks: "Hi actually we’ve decided to just close the game til update\n\nDeadline from tomorrow switched to today" },
-  ...RIWAYAT.map(([waktu, kanal, teks, kode]) => ({
-    waktu, kanal, teks, dariTeks: true,
+  ...RIWAYAT.map(([waktu, kanal, teks, kode, id]) => ({
+    waktu, kanal, teks, dariTeks: true, ...(id ? { url: `https://discord.com/channels/1216386578856022066/${ID_KANAL[kanal]}/${id}` } : {}),
     ...(BERLAKU[kode[0]] ? { berlaku: BERLAKU[kode[0]] } : {}),
     kode: kode.map((code) => ({ code, ...(HADIAH[code] ? { reward: HADIAH[code] } : {}) })),
   })),
 ].map(({ kanal, ...e }) => ({
   game: "anime-crusaders", platform: "roblox",
-  server: kanal === "w" ? "32x Wiki (update log)" : `Anime Crusaders X #${kanal === "s" ? "sub-anncs" : "announcements"}`,
+  server: kanal === "w" ? "32x Wiki (update log)" : `Anime Crusaders X #${NAMA[kanal]}`,
   url: kanal === "w" ? "https://wiki.32x.dev/game/anime-crusaders/updates" : null,
   ...e,
 }));
