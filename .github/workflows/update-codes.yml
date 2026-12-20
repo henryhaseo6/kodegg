@@ -48,6 +48,9 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    env:
+      ADA_ARSIP: ${{ secrets.ARSIP_KUNCI != '' }} # arsip chat di repo privat (worker/src/arsip.mjs)
+      ARSIP_DIR: arsip
     steps:
       - uses: actions/checkout@v5
         with:
@@ -78,6 +81,24 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: node worker/baca-discord.mjs || true
+
+      # ARSIP CHAT per channel (repo PRIVAT kodegg-arsip, worker/src/arsip.mjs): disambung dengan feed
+      # yang baru dibaca, lalu dipakai AI sebagai konteks. Tanpa secret ARSIP_KUNCI → dilewati, AI
+      # memakai konteks dari feed 30 hari saja.
+      - name: Ambil arsip chat
+        if: env.ADA_ARSIP == 'true'
+        continue-on-error: true
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ github.repository_owner }}/kodegg-arsip
+          ssh-key: ${{ secrets.ARSIP_KUNCI }}
+          ref: main
+          fetch-depth: 1
+          path: arsip
+      - name: Sambung arsip chat
+        if: env.ADA_ARSIP == 'true'
+        continue-on-error: true
+        run: bash .github/skrip/simpan-arsip.sh arsip
 
       # AI (Claude Sonnet) membaca pengumuman yang sama sebagai PEMBACA KODE KEDUA: yang sama tayang,
       # yang beda ditahan & masuk email. Biasanya sudah dikerjakan discord-cepat.yml, jadi di sini

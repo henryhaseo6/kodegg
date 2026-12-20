@@ -116,3 +116,13 @@ Header browser saja tidak cukup, jadi worker bisa mengulang lewat proxy sendiri:
 
 Cek berhasil: log run memuat `· <host> 403 langsung → OK via proxy`, dan warning
 "Sumber kode gagal" untuk wos/wuwa hilang.
+
+## AI dan arsip chat (20 Des 2026)
+
+| Nama | Jenis | Gunanya |
+|---|---|---|
+| `ANTHROPIC_API_KEY` | Secret | Claude API: pembaca kode kedua, entri halaman Update, ringkasan, deskripsi Roblox |
+| `BATAS_AI_USD` | Variable | Batas biaya API per siklus kredit (tanggal 26 ke 25). Kosong = 100. Lihat `worker/src/biaya-ai.mjs` |
+| `ARSIP_KUNCI` | Secret | Deploy key (boleh menulis) untuk repo **privat** `kodegg-arsip`: chat Discord per channel, konteks untuk AI. Kosong = arsip dilewati |
+
+Arsip chat memuat percakapan orang. Ia di-checkout ke `arsip/` (di `.gitignore`) dan tidak boleh masuk repo ini, log Actions, atau artefak.

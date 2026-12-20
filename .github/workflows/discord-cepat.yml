@@ -25,6 +25,9 @@ jobs:
   cek:
     runs-on: ubuntu-latest
     timeout-minutes: 9
+    env:
+      ADA_ARSIP: ${{ secrets.ARSIP_KUNCI != '' }} # arsip chat di repo privat (worker/src/arsip.mjs)
+      ARSIP_DIR: arsip
     steps:
       # Run bot lengkap yang sedang jalan akan mencatat kodenya, jadi jangan diantrekan satu lagi.
       # Ceknya sendiri tetap jalan: pengumuman bisa datang SESUDAH run itu membaca Discord.
@@ -51,6 +54,19 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
         run: node worker/baca-discord.mjs --cek
+
+      # Konteks untuk AI dari arsip chat (repo privat); hanya dibaca, menulisnya tugas bot lengkap.
+      - name: Ambil arsip chat
+        if: env.ADA_ARSIP == 'true' && steps.cek.outputs.pesan != '' && steps.cek.outputs.pesan != '0'
+        continue-on-error: true
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ github.repository_owner }}/kodegg-arsip
+          ssh-key: ${{ secrets.ARSIP_KUNCI }}
+          ref: main
+          fetch-depth: 1
+          path: arsip
+          persist-credentials: false
 
       # AI (Claude Sonnet) membaca pengumuman baru yang menyebut kode, sebelum kodenya tayang: yang sama
       # dengan pembaca aturan langsung tayang, yang beda ditahan & masuk email (worker/src/kode-ai.mjs).

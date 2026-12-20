@@ -19,7 +19,7 @@ import { readFile, writeFile, appendFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, pemilikServer, teksPesan, kandidatKode, asalPesan, gambarPesan, asalDihapus, idWaktu } from "./src/sources/discord.mjs";
-import { PETA_SERVER } from "./src/discord-sumber.mjs";
+import { KANAL_ASAL, PETA_SERVER } from "./src/discord-sumber.mjs";
 import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, KODE_MAKS } from "./src/discord-kode.mjs";
 import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
@@ -319,6 +319,7 @@ async function main() {
   const lastIds = { ...(lama.lastId ? { [channel]: lama.lastId } : {}), ...(lama.lastIds ?? {}) };
   const mentah = [], tarik = [];
   const kita = await kodeKita();
+  const kanal = { ...KANAL_ASAL, ...(await baca(resolve(DATA, "kanal-asal.json"), {})) }; // ID channel → nama, dari arsip chat
   let balasan = 0; // "Trench Decay" / "kode" di kotak-masuk: melengkapi pesan yang sudah tercatat
   let pemilik; // ID pemilik server; dicari hanya bila ada pesan yang bukan dari Follow
   // Run lengkap: mulai dari N hari ke belakang supaya pengumuman yang diedit/dihapus
@@ -333,7 +334,7 @@ async function main() {
       const asli = await ambilPesan({ token, channel: ch, after: dari, ...(dari === akhir ? {} : { maksHalaman: 30 }) });
       // Pesan manusia (kotak-masuk). Gagal mencari pemiliknya → channel ini dicoba lagi run berikutnya.
       if (asli.some((x) => !dariFollow(x))) pemilik ??= await pemilikServer({ token, channel });
-      const { pesan: m, diabaikan, balasan: n } = rapikanKotak(await lengkapiBerkas(asli), { nama: kita.nama, pemilik });
+      const { pesan: m, diabaikan, balasan: n } = rapikanKotak(await lengkapiBerkas(asli), { nama: kita.nama, pemilik, kanal });
       if (diabaikan) console.log(`Kotak masuk: ${diabaikan} pesan dari selain pemilik server diabaikan.`);
       balasan += n;
       tarik.push(...ditarik(lama.pesan, asli, { kanal: ch, dari }));

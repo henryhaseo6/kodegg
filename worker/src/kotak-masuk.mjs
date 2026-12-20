@@ -11,7 +11,8 @@
 //    dari nama game yang ditulis di pesannya atau di pesan tepat sebelum/sesudahnya. Tetap tak jelas
 //    → game kosong, tak tampil di situs, dan alarm cek-kode mengirim email. Tak pernah ditebak.
 //  - Nama channel asal tak ikut ter-forward. Kode yang cuma jelas dari nama channelnya ditahan (email);
-//    balasan "kode" (atau pesan "kode" tepat sesudahnya) = channel kode. KANAL_ASAL = dikenal permanen.
+//    balasan "kode" (atau pesan "kode" tepat sesudahnya) = channel kode. Balasan "#update-log" = nama
+//    channelnya, diingat seterusnya lewat arsip chat (data/kanal-asal.json, ditulis arsip-discord.mjs).
 //  - Dihapus dari kotak masuk (≤3 hari) = ditarik dari situs. Pesan yang sama di-forward lagi
 //    (developer mengedit) menggantikan yang lama: isi forward tak ikut berubah.
 import { modeDisebut } from "./discord-mode.mjs";
@@ -24,6 +25,7 @@ const FORWARD = 1; // message_reference.type
 const DIHAPUS = 8; // flag SOURCE_MESSAGE_DELETED (asalDihapus)
 const JEDA_LABEL_MS = 10 * 60e3; // nama game sebagai pesan tersendiri berlaku untuk tetangganya
 const TXT_MAKS = 200_000;
+const KATA_KANAL = /^#([\p{L}\p{N}][\p{L}\p{N}_-]{1,39})$/u; // balasan "#update-log"
 const KATA_KODE = /^\W*(?:ini\s+)?(?:kode|codes?)\W*$/i;
 
 /** Pesan yang datang lewat Follow (webhook Discord yang merujuk pesan asalnya), atau tanda Follow baru. */
@@ -118,8 +120,8 @@ export function rapikanKotak(pesan, { nama, pemilik = null, peta = PETA_SERVER, 
     const f = m.message_reference?.type === FORWARD || m.message_snapshots?.length ? m.message_reference ?? {} : null;
     const b = f ? { teks: teksPesan(m), label: null, ref: f } : bacaTempelan([m.content, m.teksBerkas].filter(Boolean).join("\n"), nama);
     const kosong = !f && !b.ref && !(m.attachments ?? []).length && !(m.embeds ?? []).length;
-    const kode = kosong && !b.label && KATA_KODE.test(b.teks), polos = kode || (kosong && !!b.label && !b.teks);
-    isi.push({ m, f, b, polos, kode, t: Date.parse(m.timestamp ?? "") || 0, ...(f ? {} : b.label ? { label: b.label } : {}) });
+    const kode = kosong && !b.label && KATA_KODE.test(b.teks), namai = kosong && !b.label ? KATA_KANAL.exec(b.teks)?.[1] ?? null : null, polos = kode || !!namai || (kosong && !!b.label && !b.teks);
+    isi.push({ m, f, b, polos, kode: kode || !!namai, namai, t: Date.parse(m.timestamp ?? "") || 0, ...(f ? {} : b.label ? { label: b.label } : {}) });
   }
   // Nama game sebagai pesan tersendiri: balasan → pesan yang dibalas; selain itu pesan tepat
   // sebelumnya yang gamenya belum jelas (kotak "tambahkan pesan" saat mem-forward), kalau tak ada →
@@ -132,7 +134,7 @@ export function rapikanKotak(pesan, { nama, pemilik = null, peta = PETA_SERVER, 
       let j = i - 1;
       while (j >= 0 && isi[j].polos) j--; // "Trench Decay" lalu "kode": keduanya untuk pesan yang sama
       const y = dibalas ?? (x.t - isi[j]?.t <= JEDA_LABEL_MS ? isi[j] : null);
-      if (y) y.kanalKode = true;
+      if (y && x.namai) y.namaKanal = x.namai; else if (y) y.kanalKode = true;
       continue;
     }
     if (dibalas) { dibalas.label = x.b.label; continue; }
@@ -150,7 +152,7 @@ export function rapikanKotak(pesan, { nama, pemilik = null, peta = PETA_SERVER, 
     if (asal.url && x.f) terakhir.set(asal.url, m.id);
     jadi.set(m.id, {
       ...m, ...(x.f ? {} : { content: x.b.teks }),
-      ...(k?.nama || x.kanalKode ? { author: { username: `${asal.server ?? "Discord"} #${x.kanalKode ? "codes" : k.nama}` } } : {}),
+      ...(x.namaKanal || k?.nama || x.kanalKode ? { author: { username: `${asal.server ?? "Discord"} #${x.namaKanal ?? (x.kanalKode ? "codes" : k.nama)}` } } : {}),
       timestamp: asli ?? m.timestamp,
       message_reference: x.b.ref?.channel_id ? { ...x.b.ref, guild_id: asal.guildId } : undefined,
       masuk: { cara: x.f ? "forward" : "tempel", asal, sebab, ...(x.kanalKode ? { yakin: true } : {}) },

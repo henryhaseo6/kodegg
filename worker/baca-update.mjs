@@ -30,7 +30,10 @@ import { poinCatatan } from "./src/catatan-basi.mjs";
 import { bacaSitus } from "./src/situs-resmi.mjs";
 import { bacaEvent } from "./src/event-roblox.mjs";
 import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
-import { sebelumnya } from "./src/riwayat-kanal.mjs";
+import { gabungKonteks, sebelumnya } from "./src/riwayat-kanal.mjs";
+import { arsipAda } from "./baca-kode-ai.mjs";
+import { konteksArsip } from "./src/arsip.mjs";
+import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { hanyaKode, tulisEntri } from "./src/entri-update.mjs";
 import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
@@ -193,8 +196,11 @@ async function main() {
     const client = new Anthropic({ maxRetries: 2, timeout: 180_000 }), jatah = calon.slice(0, cepat ? MAKS_CEPAT : MAKS);
     // Game dengan halaman Update sendiri: entri lengkap. Yang tak lolos pagar ikut ringkasan singkat.
     const cumaKode = jatah.filter((x) => permanen.has(x.game) && hanyaKode(x.teks, kita.get(x.game)));
-    const diProses = new Set(jatah.map((x) => x.id)), modelEntri = modelBoleh(MODEL_ENTRI, bacaBiaya(DATA)) ?? MODEL;
-    const bahan = jatah.filter((x) => permanen.has(x.game) && !cumaKode.includes(x)).map((x) => ({ ...x, sebelumnya: sebelumnya(feed.pesan, teks, x, { kecuali: diProses }) }));
+    const diProses = new Set(jatah.map((x) => x.id)), modelEntri = modelBoleh(MODEL_ENTRI, bacaBiaya(DATA)) ?? MODEL, arsip = arsipAda();
+    const bahan = jatah.filter((x) => permanen.has(x.game) && !cumaKode.includes(x)).map((x) => {
+      const k = konteksArsip(arsip, { ...feed.pesan.find((p) => p.id === x.id), ...x }, { server: SERVER_RESMI }), tulisan = new Set(jatah.filter((y) => y.game === x.game).map((y) => y.teks.slice(0, 80)));
+      return { ...x, sebelumnya: gabungKonteks(k.sebelumnya, sebelumnya(feed.pesan, teks, x, { kecuali: diProses })).filter((y) => !tulisan.has(y.teks.slice(0, 80))), terkait: k.terkait };
+    });
     const lengkap = await tulisSemua(client, bahan, { lama: lama.update, catatan, nama, kode, model: modelEntri });
     lengkap.biaya = usd(modelEntri, lengkap.masuk, lengkap.keluar);
     catatBiaya(DATA, "entri", lengkap.biaya);

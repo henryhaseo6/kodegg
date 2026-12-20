@@ -10,6 +10,13 @@ export const waktuAsli = (p) => { const id = /\/(\d{17,20})$/.exec(p?.url ?? "")
 /** Channel asal: ID-nya dari tautan; tanpa tautan → game + nama channelnya. */
 export const kunciKanal = (p) => /channels\/\d+\/(\d+)\//.exec(p?.url ?? "")?.[1] ?? (p?.game ? `${p.game}|${p.channelAsal ?? ""}` : null);
 
+/** Dua daftar konteks (arsip & feed) jadi satu, tanpa kembar, lama → baru. */
+export function gabungKonteks(a = [], b = [], maks = 8) {
+  const ada = new Map();
+  for (const x of [...a, ...b]) { const k = x.teks.replace(/\s+/g, " ").slice(0, 120); if (!ada.has(k)) ada.set(k, x); }
+  return [...ada.values()].sort((x, y) => x.waktu.localeCompare(y.waktu)).slice(-maks);
+}
+
 /** @returns {{ waktu: string, teks: string }[]} pesan sebelum `p` di channel yang sama, lama → baru */
 export function sebelumnya(pesan, teks, p, { maks = MAKS, hari = HARI, huruf = HURUF, kecuali = new Set() } = {}) {
   const k = kunciKanal(p), t = waktuAsli(p);

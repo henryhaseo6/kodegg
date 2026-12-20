@@ -14,6 +14,10 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { kenalSemua, kodeKita, kodeResmiBaru, pemicuCepat } from "./baca-discord.mjs";
 import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
+import { bacaArsip } from "./arsip-discord.mjs";
+import { konteksArsip } from "./src/arsip.mjs";
+import { SERVER_RESMI } from "./src/discord-sumber.mjs";
+import { gabungKonteks } from "./src/riwayat-kanal.mjs";
 import { gabungKodeAi, susun } from "./src/gabung-berkas.mjs";
 import { bacaKodeAi, bandingkan, calonKodeAi } from "./src/kode-ai.mjs";
 
@@ -26,6 +30,12 @@ const MAKS = 40;
 const baca = (f, awal) => readFile(resolve(DATA, f), "utf8").then(JSON.parse).catch(() => awal);
 const keluar = async (o) => { if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${v}\n`).join("")); };
 
+/** Arsip chat kalau repo privatnya ikut di-checkout, atau null. Arsip yang rusak tak menghentikan pembacaan. */
+export function arsipAda(dir = process.env.ARSIP_DIR) {
+  if (!dir) return null;
+  try { return bacaArsip(dir); } catch (e) { console.log(`Arsip chat tak terbaca (${String(e.code ?? e.message).slice(0, 60)}) — konteks dari feed saja.`); return null; }
+}
+
 export async function jalankan({ client = null, hitung = false, log = console.log } = {}) {
   const feed = await baca("discord-feed.json", null), teks = (await baca("discord-teks.json", {})).teks ?? {}, sudah = await baca("kode-ai-discord.json", { v: 1, hasil: {} });
   if (!feed?.pesan) return keluar({ calon: 0 });
@@ -35,6 +45,9 @@ export async function jalankan({ client = null, hitung = false, log = console.lo
   if (!client && !process.env.ANTHROPIC_API_KEY) { log(`::notice title=AI pembaca kode::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman memakai hasil aturan`); return; }
   const model = modelBoleh(MODEL, bacaBiaya(DATA));
   if (!model) { log("::notice title=AI pembaca kode::biaya API sudah di batas siklus ini — memakai hasil aturan"); return; }
+  // Arsip chat per channel dari repo privat (ARSIP_DIR): konteksnya sampai 60 hari ke belakang.
+  const arsip = arsipAda();
+  if (arsip) for (const x of calon) x.sebelumnya = gabungKonteks(konteksArsip(arsip, { ...feed.pesan.find((p) => p.id === x.id), teks: x.teks }, { server: SERVER_RESMI, terkait: 0 }).sebelumnya, x.sebelumnya);
   if (!client) { const { default: Anthropic } = await import("@anthropic-ai/sdk"); client = new Anthropic({ maxRetries: 2, timeout: 60_000 }); }
   const r = await bacaKodeAi(client, calon, { model, effort: "low" }), biaya = usd(model, r.masuk, r.keluar);
   catatBiaya(DATA, "kode", biaya);
