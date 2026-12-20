@@ -1,13 +1,13 @@
 {
- "hari": "2026-12-19",
+ "hari": "2026-12-20",
  "panggilan": {
-  "videos.insert": 67,
-  "videos.list": 67,
-  "thumbnails.set": 70,
-  "playlists.list": 1405,
-  "playlistItems.list": 49,
-  "playlistItems.insert": 60,
-  "playlists.insert": 13,
-  "playlists.update": 18
+  "playlists.list": 218,
+  "playlists.insert": 8,
+  "playlistItems.insert": 19,
+  "playlistItems.list": 11,
+  "videos.insert": 7,
+  "videos.list": 7,
+  "thumbnails.set": 7,
+  "playlists.update": 4
  }
 }
