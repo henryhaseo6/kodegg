@@ -1,6 +1,36 @@
 {
  "v": 1,
  "versi": 1,
- "ubah": [],
+ "ubah": [
+  {
+   "id": "afef8586d9",
+   "game": "restaurant-tycoon-3",
+   "kunci": [
+    "baris",
+    "What each gamepass does",
+    "Faster Cooking"
+   ],
+   "bagian": "What each gamepass does",
+   "nama": "Faster Cooking",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Kamu memasak 50% lebih cepat dan chef 25% lebih cepat. Ada sejak November 2026.",
+    "en": "You cook 50% faster and your chefs 25% faster. Added in November 2026."
+   },
+   "baru": {
+    "id": "Membuat patung dari pemain Roblox mana pun, dengan pose Standing, Wave, Point, Cheer, Dance, atau Laugh.",
+    "en": "Makes a statue of any Roblox player, in a Standing, Wave, Point, Cheer, Dance or Laugh pose.",
+    "nama": "Custom Statues"
+   },
+   "kutipan": "New Custom Statues game pass: make a statue of any Roblox player!",
+   "alasan": "Ada gamepass baru, Custom Statues, yang belum ada di tabel gamepass.",
+   "waktu": "2026-12-18T09:31:00.000Z",
+   "pesan": "1583416000000000000",
+   "url": null,
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-20T11:00:00.000Z"
+  }
+ ],
  "dibaca": {}
 }

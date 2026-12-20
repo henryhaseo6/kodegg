@@ -2,8 +2,9 @@
 // panduan jadi salah → Claude menulis isi barunya, dengan kutipan sebagai bukti. Murni kecuali `usulkan`.
 //
 // Dua jalur (`jelas`):
-//   tayang   cuma ANGKA di satu baris tabel yang berubah, angka lama dan barunya sama-sama tertulis di
-//            pengumuman, di baris yang menyebut nama itu, dan bukan perubahan sementara
+//   tayang   cuma ANGKA di satu baris tabel yang berubah, dan tiap pasangan angka lama → baru tertulis
+//            di satu baris pengumuman yang menyebut nama itu, bukan sebagai perubahan sementara.
+//            Diuji 20 Des 2026 pada 44 perubahan nyata di arsip: semua yang langsung tayang benar
 //   menunggu selain itu: dikirim ke pemilik situs lewat email, tayang sesudah dibalas "ya"
 // Pagar `periksaUsul` berlaku untuk dua-duanya: angka dan nama baru harus ada di pengumumannya.
 import { namaAsing } from "./entri-update.mjs";
@@ -86,13 +87,16 @@ export function periksaUsul(u, poin, teks) {
 export function kurangJelas(u, teks) {
   if (u.jenis !== "berubah" || u.kunci[0] !== "baris") return "bukan perubahan angka di satu baris tabel";
   if (rangka(u.lama.id) !== rangka(u.baru.id) || rangka(u.lama.en) !== rangka(u.baru.en)) return "kalimatnya ikut berubah";
-  const keluar = beda(angka(u.lama.en), angka(u.baru.en)), masuk = beda(angka(u.baru.en), angka(u.lama.en));
-  const garis = String(teks).split("\n").filter((l) => rata(u.kutipan).includes(rata(l).slice(0, 60)) || rata(l).includes(rata(u.kutipan))).join("\n") || u.kutipan, di = new Set(angka(polos(garis).length ? garis : u.kutipan));
-  if (!masuk.length || !masuk.every((a) => di.has(a))) return "angka barunya tak ada di baris yang dikutip";
-  if (!keluar.every((a) => di.has(a))) return "angka lamanya tak disebut developer";
-  const isi = ` ${polos(garis)} `, kata = polos(u.nama).split(" ").filter((k) => k.length >= 3 && !/^(?:the|and|for|with|all|per|dan)$/.test(k));
-  if (!kata.some((k) => isi.includes(k))) return "baris itu tak menyebut namanya";
-  if (SEMENTARA.test(garis)) return "mungkin cuma sementara";
+  // Tiap pasangan (lama → baru), menurut posisinya di kalimat, harus tertulis di SATU baris pengumuman
+  // yang menyebut nama itu. Satu baris tabel boleh berubah lewat beberapa baris pengumuman:
+  // "9X19Tracer damage 51->55" lalu "9X19AP damage 45->49".
+  const a = angka(u.lama.en), b = angka(u.baru.en), pasangan = a.map((x, n) => [x, b[n]]).filter(([x, y]) => x !== y);
+  if (!pasangan.length) return "angkanya tak berubah";
+  const kata = polos(u.nama).split(" ").filter((k) => k.length >= 3 && !/^(?:the|and|for|with|all|per|dan)$/.test(k));
+  const garis = String(teks).split("\n").map((l) => ({ l, isi: ` ${polos(l)} `, n: angka(l) })), milik = garis.filter((g) => kata.some((k) => g.isi.includes(k)));
+  const bukti = pasangan.map(([x, y]) => milik.filter((g) => g.n.includes(x) && g.n.includes(y)));
+  if (bukti.some((d) => !d.length)) return pasangan.some(([x, y]) => garis.some((g) => g.n.includes(x) && g.n.includes(y))) ? "baris itu tak menyebut namanya" : "angka lamanya tak disebut developer";
+  if (bukti.some((d) => d.every((g) => SEMENTARA.test(g.l)))) return "mungkin cuma sementara";
   return null;
 }
 

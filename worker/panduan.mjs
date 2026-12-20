@@ -162,7 +162,7 @@ async function gh(method, path, body) {
 }
 const ambilIssue = () => gh("GET", `/issues?state=all&labels=${LABEL}&per_page=100&since=${new Date(Date.now() - SIMPAN_HARI * 864e5).toISOString()}`);
 
-async function setujui() {
+export async function setujui() {
   const d = await bacaUbah(DATA);
   if (!d.ubah.some((u) => u.status === "menunggu" || u.status === "tayang")) { console.log("Panduan: tak ada yang menunggu balasan."); return; }
   const issues = (await ambilIssue()).filter((i) => i.comments > 0 && idDiIssue(i.body).length);
@@ -175,7 +175,7 @@ async function setujui() {
   console.log(`Panduan: ${beda.length} balasan diterapkan${beda.length ? `: ${beda.map((u) => `${u.game} ${u.status}`).join(", ")}` : ""}`);
 }
 
-async function kirim() {
+export async function kirim() {
   const d = await bacaUbah(DATA), issues = await ambilIssue(), sudah = new Set(issues.flatMap((i) => idDiIssue(i.body)));
   let roblox = {}; try { roblox = bacaRoblox(DATA).games ?? {}; } catch { /* nama game jatuh ke ID */ }
   const baru = d.ubah.filter((u) => !sudah.has(u.id) && (u.status === "menunggu" || u.status === "tayang") && Date.now() - Date.parse(u.pada) < SIMPAN_HARI * 864e5);

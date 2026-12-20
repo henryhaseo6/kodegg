@@ -43,6 +43,16 @@ test("selain itu menunggu persetujuan, dengan alasan yang bisa dibaca", () => {
   assert.match(kurangJelas(c.usul, orang), /tak menyebut namanya/, "angka milik boss lain");
 });
 
+test("satu baris tabel, beberapa baris pengumuman; pasangan yang tertukar tak lolos", () => {
+  const poin = [{ no: "t1.1", kunci: ["baris", "Ammo", "9x19"], bagian: "Ammo", nama: "9x19", id: "Tracer 51 damage. AP 45 damage.", en: "Tracer 51 damage. AP 45 damage." }], teks = "* 9X19Tracer damage 51->55\n* 9X19AP damage 45->49\n* 9X18AP damage 36->42";
+  const n = (id, en, t = teks) => { const c = periksaUsul({ no: "t1.1", jenis: "berubah", nama_baru: "", baru_id: id, baru_en: en, kutipan: t.split("\n")[0], alasan: "x" }, poin, t); return c.ok ? kurangJelas(c.usul, t) : c.alasan; };
+  assert.equal(n("Tracer 55 damage. AP 49 damage.", "Tracer 55 damage. AP 49 damage."), null);
+  assert.match(n("Tracer 49 damage. AP 55 damage.", "Tracer 49 damage. AP 55 damage."), /angka lamanya/, "angkanya ada, tapi tertukar");
+  assert.ok(n("Tracer 55 damage. AP 42 damage.", "Tracer 55 damage. AP 42 damage."), "angka milik peluru lain tak langsung tayang");
+  const akhirPekan = "* 9X19Tracer damage 51->55 this weekend only";
+  assert.match(n("Tracer 55 damage. AP 45 damage.", "Tracer 55 damage. AP 45 damage.", akhirPekan), /sementara/);
+});
+
 test("pagar: angka karangan, kutipan palsu, dua bahasa berbeda, dan nama asing ditolak", () => {
   assert.match(nilai({ baru_id: "Punya 1.450 health. Guard-nya 160.", baru_en: "Has 1,450 health. His guards have 160." }), /angka 1450 tak ada/);
   assert.match(nilai({ kutipan: "Anton is much weaker now" }), /kutipan/);
