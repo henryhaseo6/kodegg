@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:12:14.722Z",
+ "updatedAt": "2026-12-20T23:05:35.100Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3110,6 +3110,22 @@
     }
    }
   ],
+  "southwest-florida": [
+   {
+    "id": "1584337228032205948",
+    "waktu": "2026-12-20T22:30:30.725Z",
+    "url": "https://www.roblox.com/events/5574218918310052458",
+    "jenis": "update",
+    "judul": {
+     "id": "Konten baru CHRISTMAS 2026 hadir di musim liburan ini",
+     "en": "CHRISTMAS 2026 new content arrives this holiday season"
+    },
+    "isi": {
+     "id": "Konten baru untuk musim liburan ini mencakup kendaraan baru, body kit, wheels, dan lainnya.",
+     "en": "New vehicles, body kits, wheels, and more are added for the holiday season."
+    }
+   }
+  ],
   "steal-a-dumpling": [
    {
     "id": "1583823914533562250",
@@ -4300,6 +4316,7 @@
   "1584290353215709215": "d2794cd77b5f",
   "1584293245838426224": "07c3a801074f",
   "1583302938133511859": "8c08fdd73e30",
-  "1583881672410214645": "10cabc0ca2f6"
+  "1583881672410214645": "10cabc0ca2f6",
+  "1584337228032205948": "f28edf482b34"
  }
 }
