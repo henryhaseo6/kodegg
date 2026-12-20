@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T11:51:39.955Z",
+ "updatedAt": "2026-12-20T12:09:13.079Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1018,6 +1018,20 @@
    }
   ],
   "death-order-simon-says": [
+   {
+    "id": "1584178782145836284",
+    "waktu": "2026-12-20T12:00:54.282Z",
+    "url": "https://www.roblox.com/events/2807742070886892083",
+    "jenis": "event",
+    "judul": {
+     "id": "Solo Cash Cup: poin dari ranked solo selama 3 jam",
+     "en": "Solo Cash Cup: earn points from solo ranked matches for 3 hours"
+    },
+    "isi": {
+     "id": "Selama Solo Cash Cup, ranked solo memberi poin: +1 per inmate yang bertahan, +10 menang, +5 posisi 2, +3 posisi 3. Lima pertandingan solo ranked pertama dihitung, dan teratas di papan peringkat mendapat hadiah. Ikut gratis, perlu rank dan akun Roblox berumur 30 hari.",
+     "en": "During the Solo Cash Cup, solo ranked matches award points: +1 per inmate outlasted, +10 for a win, +5 for 2nd, +3 for 3rd. The first 5 solo ranked matches count, and the top of the board wins prizes. Free to enter, requires a rank and a Roblox account 30 days old."
+    }
+   },
    {
     "id": "1583876586443625964",
     "waktu": "2026-12-19T16:00:05.212Z",
@@ -4035,6 +4049,7 @@
   "1584148654439014421": "39e3e7ca1bf1",
   "1584167379641142184": "003b76d38af9",
   "1584167042926379230": "a89a374f6ffc",
-  "1584176097312907336": "8655e7f48804"
+  "1584176097312907336": "8655e7f48804",
+  "1584178782145836284": "da96f8e3e715"
  }
 }
