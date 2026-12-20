@@ -16,16 +16,16 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-19T16:10:00Z",
+  diperbarui: "2026-12-20T16:30:00Z",
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
   },
   mendatang: [
     {
-      sampai: "2026-12-20T13:30:00Z",
-      id: ["THX20M dan THX60K segera berakhir", "THX20M berlaku sampai 20 Desember 20:35 WIB. Wiki resminya menulis THX60K juga berakhir sekitar waktu itu."],
-      en: ["THX20M and THX60K end soon", "THX20M lasts until 20 December 20:35 Thai time (UTC+7). The official wiki says THX60K ends around then too."],
+      sampai: "2026-12-26T16:59:00Z",
+      id: ["Golden Durian putaran baru sampai 26 Desember", "Petik durian sendiri, belah di Aula Jati, dan coba dapatkan Sky Gold. Kamu harus sudah main total 30 menit dulu."],
+      en: ["A new Golden Durian round until 26 December", "Pick your own durians, cut them at the Teak Hall, and aim for Sky Gold. You need 30 minutes of total play time first."],
     },
     {
       sampai: "2026-12-24T11:00:00Z",
@@ -54,6 +54,7 @@ export default {
         { nama: { id: "Tiket & kartu ×2", en: "Tickets & ×2 cards" }, id: "Hadiahnya tersimpan di tas, dan waktunya baru jalan saat dipakai. Setelah itu waktunya terus jalan walaupun kamu keluar dari game. Jadi tukar kodenya sekarang, lalu pakai saat siap main lama.", en: "They stay in your bag, and the timer starts when you use them. After that it keeps running even if you leave the game. So redeem the code now and use the items when you can play for a while." },
         { nama: { id: "Kartu Darat & Laut", en: "Land & Sea cards" }, id: "Kartu Darat ×2 menggandakan harga jual durian, buah, getah karet, dan sayur. Kartu Laut ×2 untuk semua ikan dan kepiting.", en: "The Land ×2 card doubles what you earn from durians, fruit, rubber, and vegetables. The Sea ×2 card does the same for all fish and crabs." },
         { nama: { id: "Misi isi bensin", en: "Fuel quest" }, id: "Isi minimal 1 liter di pom bensin. Kalau tangki hampir penuh, jalan dulu sebentar. Botol bensin belum terhitung.", en: "Put in at least 1 liter at a pump. If your tank is almost full, drive around first. Fuel bottles don't count yet." },
+        { nama: { id: "Perahu cumi", en: "Squid boat" }, id: "Perahu Lv4 untuk menangkap cumi pada malam hari. Petinya muat 65 ekor, dan bisa mengikat 12 ikan besar. Syaratnya Lahir Kembali 1 kali dan rakit Lv5.", en: "A Lv4 boat for catching squid at night. Its crate holds 65, and it can tie up 12 big fish. You need 1 rebirth and a Lv5 raft." },
       ],
     },
     {
@@ -104,6 +105,14 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-20T14:04:00Z", kode: ["THX80K", "THX40M"],
+      id: ["Dua kode perayaan 80K dan 40M", "Keduanya bisa dipakai, masing-masing untuk 100.000 pemain pertama, sampai 3 Januari 2027 waktu Thailand. Tiket mancing otomatis dan kartu ×2 tetap berjalan saat kamu offline."],
+      en: ["Two codes for 80K and 40M", "You can redeem both, each limited to the first 100,000 players, until 3 January 2027 Thai time. Auto-fishing tickets and ×2 cards keep counting while you're offline."] },
+    { waktu: "2026-12-20T13:51:00Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1584206570135490644", rincian: {
+        id: ["Golden Durian: petik sendiri, belah di Aula Jati, dan incar Sky Gold, sampai 26 Desember. Main total 30 menit dulu", "Perahu cumi Lv4: menangkap cumi pada malam hari, dengan dek dan perosotan. Butuh Lahir Kembali 1 kali dan rakit Lv5", "Tangkapan baru: 11 jenis dari perahu cumi, dan meja sashimi untuk grupmu", "Pulau Lung Sin: pulau baru di tengah laut dengan 10 ikan baru", "Berang-berang laut: bisa minta ikan saat perahumu berhenti di laut, dan cuma mau yang murah", "Hadiah login: tetap lanjut walaupun ada hari yang terlewat", "HP dan gamepad: sampai 6 tombol di samping tombol lompat, dan semua tombol gamepad berfungsi", "Yang diperbaiki: suara dan gerakan memancing yang hilang, kendaraan yang tidak bisa jalan, dan uang jual durian yang salah"],
+        en: ["Golden Durian: pick your own, cut them at the Teak Hall, and aim for Sky Gold until 26 December. Needs 30 minutes of total play time", "Lv4 squid boat: catches squid at night, with a deck and a slide. Needs 1 rebirth and a Lv5 raft", "New catches: 11 kinds from the squid boat, and a sashimi table for your party", "Koh Lung Sin: a new islet out at sea with 10 new fish", "Sea otters: may ask for a fish when your boat stops at sea, and only want cheap ones", "Login rewards: keep counting even after a missed day", "Phone and gamepad: up to 6 buttons beside jump, and every gamepad button works", "Fixed: missing fishing sounds and animations, vehicles that would not drive, and the wrong durian sale amount"] },
+      id: ["Update 20 Desember: Golden Durian dan perahu cumi", "Event durian kembali sampai 26 Desember, bersama perahu Lv4 dan satu pulau baru."],
+      en: ["20 December update: Golden Durian and squid boat", "The durian event is back until 26 December, along with a Lv4 boat and a new islet."] },
     { waktu: "2026-12-19T15:18:00Z", kode: [],
       id: ["Misi Natal memberi kepingan salju", "Mulai 19 Desember 20:00 WIB, tiap misi memberi 35 kepingan salju sebagai pengganti kotak, dan 100 kepingan bisa ditukar dengan satu kotak. Hadiah yang sudah diterima tetap milikmu."],
       en: ["Christmas quests give snowflakes", "From 19 December, 20:00 Thai time, each quest gives 35 snowflakes instead of boxes, and 100 snowflakes trade for one box. Rewards you already received stay yours."] },
@@ -184,8 +193,8 @@ export default {
       en: ["Playing with friends", "Create a party in the players window to get a 6-character code. Your friend enters it from any server, and the game brings them to yours. Party members cannot shoot each other, can carry each other when downed, and can always board a locked boat."],
     },
     {
-      id: ["Durian: yang besar tidak lebih beruntung", "Untuk event Golden Durian, ukuran, warna emas, dan warna pelangi tidak mengubah peluang biji khusus. Durian besar hanya dijual lebih mahal. Durian harus kamu petik sendiri, dan dibelah di lingkaran Golden Durian di pulau pembeli."],
-      en: ["Durians: bigger is not luckier", "In the Golden Durian event, size, gold and rainbow do not change your chance of a special seed. Big durians just sell for more. You have to pick the durian yourself and split it in the Golden Durian circle on the buyer's island."],
+      id: ["Durian: yang besar tidak lebih beruntung", "Untuk event Golden Durian, ukuran, warna emas, dan warna pelangi tidak mengubah peluang biji khusus. Durian besar hanya dijual lebih mahal. Durian harus kamu petik sendiri. Untuk putaran baru sejak 20 Desember: seberangi jembatan, parkir di lingkaran pasir, lalu belah di Aula Jati."],
+      en: ["Durians: bigger is not luckier", "In the Golden Durian event, size, gold and rainbow do not change your chance of a special seed. Big durians just sell for more. You have to pick the durian yourself. For the new round since 20 December: cross the bridge, park in the sand circle, then cut it at the Teak Hall."],
     },
     {
       id: ["Pass jual ikan ×2 memang sudah terhitung", "Banyak yang mengira pass ini tidak jalan karena uangnya tidak berlipat saat menjual. Menurut developer, harga di kartu ikan dan di ember sudah dikali 2 sejak ikannya ditangkap."],
