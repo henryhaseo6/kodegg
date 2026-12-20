@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T03:14:55.648Z",
+ "updatedAt": "2026-12-20T04:08:04.039Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1999,6 +1999,22 @@
     }
    }
   ],
+  "nebulous": [
+   {
+    "id": "1583997370222893949",
+    "waktu": "2026-12-20T00:00:02.309Z",
+    "url": "https://www.roblox.com/events/2138803611656913560",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Winter FROSTFALL dengan enam boss musim dingin",
+     "en": "FROSTFALL Winter Event with six new winter bosses"
+    },
+    "isi": {
+     "id": "Enam boss musim dingin baru dilawan dalam satu run, dari manusia salju hingga King Winter. Kumpulkan embers agar tidak membeku, lalu gunakan Snow Catch. Event berakhir 3 Januari.",
+     "en": "Six new winter bosses are fought in one run, from a snowman to King Winter. Collect embers to avoid freezing and use Snow Catch. The event ends January 3."
+    }
+   }
+  ],
   "nfl-universe-football": [
    {
     "id": "1583623831245895112",
@@ -2872,6 +2888,22 @@
     }
    }
   ],
+  "strongman-simulator": [
+   {
+    "id": "1581969482644079868",
+    "waktu": "2026-12-14T09:41:56.234Z",
+    "url": "https://www.roblox.com/events/7753185042517590668",
+    "jenis": "event",
+    "judul": {
+     "id": "Christmas 2026 Phase 2 dengan Krampus",
+     "en": "Christmas 2026 Phase 2 with Krampus"
+    },
+    "isi": {
+     "id": "Fase 2 Christmas 2026 menambahkan Krampus Wheel baru, 7 pet Christmas baru, dan peningkatan Santa menjadi Gold, Shadow, dan RAINBOW.",
+     "en": "Christmas 2026 Phase 2 adds the new Krampus Wheel, 7 new Christmas pets, and Santa upgrades to Gold, Shadow, and RAINBOW."
+    }
+   }
+  ],
   "super-tag": [
    {
     "id": "1583438908149701834",
@@ -2905,6 +2937,20 @@
    }
   ],
   "supes": [
+   {
+    "id": "1583901730407055122",
+    "waktu": "2026-12-19T17:40:00.000Z",
+    "url": "https://www.roblox.com/events/8518232522556048143",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update dengan senjata dan cybernetics baru",
+     "en": "Christmas Update with new weapons and cybernetics"
+    },
+    "isi": {
+     "id": "Christmas Update menghadirkan senjata baru, cybernetics baru, dan event Christmas. Tanggal rilisnya belum ditentukan.",
+     "en": "The Christmas Update adds new weapons, cybernetics, and a Christmas event. The exact release date has yet to be decided."
+    }
+   },
    {
     "id": "1581846952516057352",
     "waktu": "2026-12-14T01:35:02.775Z",
@@ -3396,31 +3442,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1583906853216548486",
-   "waktu": "2026-12-19T18:00:21.373Z",
-   "game": "case-simulator-rng",
-   "platform": "roblox",
-   "server": "Case Simulator RNG (event Roblox)",
-   "url": "https://www.roblox.com/events/7681668598336717585",
-   "situs": true,
-   "event": true,
-   "cuplikan": "Admin Abuse + Updates Huge updates coming! 7 New Cases, Loadout and First-Person Knives New Cases - 7 new cases priced up to $220,000, high risk and high reward - Most expensive gold item: Butterfly Knife | Porcelain Dynasty, worth $745K - All 7 cases playable in Case Battles Loadout and Auras - Equ",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "FirstPerson",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    },
-    {
-     "code": "Holiday2026",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -3864,6 +3886,12 @@
   "1582072288080525130": "4bd826abd603",
   "1583899259588269133": "4838a4ebe892",
   "1583982494192828312": "7e3e305fccf0",
-  "1583957135350857132": "7f5207396613"
+  "1583957135350857132": "7f5207396613",
+  "1584045444063952907": "656a60f80813",
+  "1584044436520702083": "2c778dbe258f",
+  "1583589770657985557": "0b1f58d55f5c",
+  "1583901730407055122": "683d0cb9b9d5",
+  "1581969482644079868": "e70433a66f64",
+  "1583997370222893949": "1f873c514ecc"
  }
 }

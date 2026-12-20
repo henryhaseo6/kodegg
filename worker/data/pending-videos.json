@@ -1,1 +1,129 @@
-[]
+[
+  {
+    "platform": "ROBLOX",
+    "id": "case-simulator-rng",
+    "name": "Case Simulator RNG",
+    "displayName": "[❄️UPD] Case Simulator RNG",
+    "slug": "case-simulator-rng",
+    "players": 659,
+    "redeemNote": {
+      "en": "To use codes in Case Simulator RNG, you must first reach Level 10.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 659,
+    "newCodes": [
+      {
+        "code": "FirstPerson",
+        "reward": "5 spins",
+        "sejak": "2026-12-19T18:00:21.000Z"
+      },
+      {
+        "code": "NewAura",
+        "reward": "10 trait rerolls",
+        "sejak": "2026-12-19T18:00:21.000Z"
+      },
+      {
+        "code": "Holiday2026",
+        "reward": "10 trait rerolls",
+        "sejak": "2026-12-19T18:00:21.000Z"
+      },
+      {
+        "code": "130kLikes",
+        "reward": "15 trait rerolls + 20 min 25% luck boost",
+        "sejak": "2026-12-19T18:00:21.000Z"
+      },
+      {
+        "code": "120kLikes",
+        "reward": "15 trait rerolls + 20 min 25% luck boost",
+        "sejak": "2026-12-19T18:00:21.000Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-20T04:03:46.685Z",
+    "displayCodes": [
+      {
+        "code": "FirstPerson",
+        "reward": "5 spins",
+        "isNew": true
+      },
+      {
+        "code": "NewAura",
+        "reward": "10 trait rerolls",
+        "isNew": true
+      },
+      {
+        "code": "Holiday2026",
+        "reward": "10 trait rerolls",
+        "isNew": true
+      },
+      {
+        "code": "130kLikes",
+        "reward": "15 trait rerolls + 20 min 25% luck boost",
+        "isNew": true
+      },
+      {
+        "code": "120kLikes",
+        "reward": "15 trait rerolls + 20 min 25% luck boost",
+        "isNew": true
+      },
+      {
+        "code": "skilltree",
+        "reward": "10 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "Crownwood",
+        "reward": "15 Trait Rerolls",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "FirstPerson",
+        "reward": "5 spins",
+        "isNew": true
+      },
+      {
+        "code": "NewAura",
+        "reward": "10 trait rerolls",
+        "isNew": true
+      },
+      {
+        "code": "Holiday2026",
+        "reward": "10 trait rerolls",
+        "isNew": true
+      },
+      {
+        "code": "130kLikes",
+        "reward": "15 trait rerolls + 20 min 25% luck boost",
+        "isNew": true
+      },
+      {
+        "code": "120kLikes",
+        "reward": "15 trait rerolls + 20 min 25% luck boost",
+        "isNew": true
+      },
+      {
+        "code": "skilltree",
+        "reward": "10 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "Crownwood",
+        "reward": "15 Trait Rerolls",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "skilltree",
+      "Crownwood",
+      "120kLikes",
+      "FirstPerson",
+      "NewAura",
+      "Holiday2026",
+      "130kLikes"
+    ]
+  }
+]
