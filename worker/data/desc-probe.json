@@ -32185,7 +32185,7 @@
   "remake": {
    "tulis": "Remake",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-11",
+   "terakhir": "2026-12-20",
    "awal": true
   },
   "communication": {
@@ -69184,7 +69184,7 @@
   "remake": {
    "tulis": "remake",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   },
   "continuation": {
    "tulis": "continuation",
@@ -76956,7 +76956,7 @@
   "remake": {
    "tulis": "remake",
    "pertama": 1788311097607,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   },
   "jack": {
    "tulis": "jack",
@@ -82085,32 +82085,32 @@
   "genre": {
    "tulis": "genre",
    "pertama": 1791068690579,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   },
   "files": {
    "tulis": "Files",
    "pertama": 1791068690579,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   },
   "file": {
    "tulis": "File",
    "pertama": 1791068690579,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   },
   "presenting": {
    "tulis": "presenting",
    "pertama": 1791068690579,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   },
   "worked": {
    "tulis": "worked",
    "pertama": 1791068690579,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   },
   "shouldn": {
    "tulis": "shouldn",
    "pertama": 1791068690579,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-20"
   }
  },
  "fruit-zombie-survival": {
@@ -111958,6 +111958,18 @@
   "beds": {
    "tulis": "beds",
    "pertama": 1797761018856,
+   "terakhir": "2026-12-20"
+  }
+ },
+ "build-an-army": {
+  "march": {
+   "tulis": "March",
+   "pertama": 1797766053692,
+   "terakhir": "2026-12-20"
+  },
+  "territory": {
+   "tulis": "territory",
+   "pertama": 1797766053692,
    "terakhir": "2026-12-20"
   }
  }

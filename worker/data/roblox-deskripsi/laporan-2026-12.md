@@ -2639,3 +2639,42 @@ Versi 2026-12-20 10:32 UTC · berubah +2/−2 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; hanya berisi info level cap, kontrol mobile, dan cerita game.
 
+## 2026-12-20 11:27 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · Build an Army — TERKONFIRMASI — sumber lain menulisnya Release → Kode resmi, Release jadi ejaan lain
+
+### Build an Army · 14777 pemain · [deskripsi](https://www.roblox.com/games/85665362410523/)
+Versi 2026-12-20 11:23 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — hadiah: x2 luck for 15 minutes — TERKONFIRMASI — sumber lain menulisnya Release → Kode resmi, Release jadi ejaan lain
+Catatan AI: Hadiah dipotong dari kalimat 'Use code RELEASE for x2 luck for 15 minutes'. 'LIKE and JOIN THE GROUP' bukan kode.
+
+### World Tower Defense · 272 pemain · [deskripsi](https://www.roblox.com/games/84172128014833/)
+Versi 2026-12-20 11:23 UTC · berubah +12/−10 baris
+  + `Welcome to WORLD TOWER DEFENSE!`
+  + `🌟 A unique take on the "Tower Defense" genre!`
+  + `🏝️ Defend many lands across the world!`
+  + `🪓 Explore several unique gamemodes!`
+  + `🧨 More difficult than most other games, but with more unique features!`
+  + `This is the updated version of the original World Tower Defense.`
+  + `Features multiple Save Files. To receive your Data from the old game, select File 4 when you join!`
+  + `❗ Currently presenting the DEMO version of the 2.0.0 Update!`
+  + `The full version is currently being worked on, and shouldn't take too long to release!`
+  + `Check the in-game update log for update information!`
+  + `Credits for any Music used can be found in the game!`
+  + `Inspired by Tower Battles, and Battle Cats`
+  − `A different type of "Tower Defense" experience. Defend your base against the onslaught of enemies, but be careful with your money... they ca`
+  − `1.18.2 adds the Toxic Sewers remake, with a new mode and accessory! There are many other changes, too!`
+  − `Designs inspired by Tower Battles.`
+  − `Some mechanics loosely inspired by Battle Cats.`
+  − `Check the update log for information.`
+  − `More information on recent updates can be found in our server.`
+  − `None of the music in this game is created by me.`
+  − `Credit goes to where credit is due! Credits menu can be found in the game!`
+  − `If you find cheaters, please report them in our server!`
+  − `Tags: Tower Defense, Tower, Defense, World, TD, War, Battle, Guns, Fighting`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diumumkan; hanya deskripsi fitur dan info update.
+
