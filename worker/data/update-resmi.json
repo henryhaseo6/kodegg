@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:11:29.054Z",
+ "updatedAt": "2026-12-20T19:31:43.865Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2203,6 +2203,20 @@
   ],
   "native-southerner": [
    {
+    "id": "1584290353215709215",
+    "waktu": "2026-12-20T19:20:57.862Z",
+    "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1584289526786949170",
+    "jenis": "event",
+    "judul": {
+     "id": "Christmas Boxes dari misi harian",
+     "en": "Christmas Boxes from daily quests"
+    },
+    "isi": {
+     "id": "Selesaikan 3 misi harian untuk menebus 2 Christmas Boxes gratis. Kotak lama bisa ditukar dengan yang baru pada 25 Desember, atau dibuka setelah event berakhir.",
+     "en": "Complete 3 daily quests to redeem 2 free Christmas Boxes. Old boxes can be swapped for new ones on 25 December, or opened after the event ends."
+    }
+   },
+   {
     "id": "1584207207451463821",
     "waktu": "2026-12-20T13:51:19.455Z",
     "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1584206570135490644",
@@ -4282,6 +4296,7 @@
   "1584279355423592488": "2aea91f0b054",
   "1584276831824581930": "8745bee9823a",
   "1584284284486421730": "18ac3ec03541",
-  "1584285119391338707": "c905879738ac"
+  "1584285119391338707": "c905879738ac",
+  "1584290353215709215": "d2794cd77b5f"
  }
 }
