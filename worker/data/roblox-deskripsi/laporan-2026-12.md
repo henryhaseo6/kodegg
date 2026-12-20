@@ -2739,3 +2739,35 @@ Kode:
 - BARU · **1130KMEMBERS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Tiga kode diambil dari daftar '🎁 Free Codes:' tanpa keterangan hadiah. 28MVISITS dan 1130KMEMBERS disalin apa adanya dan tidak dianggap target kunjungan atau anggota.
 
+## 2026-12-20 15:12 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 4 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **COPY** · Clover Adventure — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **FAMILIAR** · Clover Adventure — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Clover Adventure · 487 pemain · [deskripsi](https://www.roblox.com/games/92745266343715/)
+Versi 2026-12-20 15:01 UTC · berubah +6/−6 baris
+  + `📖 40+ Grimoires to roll, from Common to Mythical`
+  + `🧬 60+ Clans with unique clan abilities`
+  + `GRIMOIRE1`
+  + `SPINS1`
+  + `COPY`
+  + `FAMILIAR`
+  − `📖 40 Grimoires to roll, from Common to Mythical`
+  − `🧬 66 Clans with unique clan abilities`
+  − `GRIMOIRE1 (20 Grimoire Spins)`
+  − `SPINS1 (15 Grimoire, 15 Clan, 15 Bloodline Spins)`
+  − `RAREBOSSES`
+  − `DEVILBREACH`
+Kode:
+- **GRIMOIRE1** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **SPINS1** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **COPY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **FAMILIAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Isles of Ravos · 2276 pemain · [deskripsi](https://www.roblox.com/games/108439047160668/)
+Versi 2026-12-20 15:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis di deskripsi, hanya diarahkan ke Social Links.
+

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:11:59.178Z",
+ "updatedAt": "2026-12-20T15:01:13.141Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -16,7 +16,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1583976901087592539",
-  "1582830229150499087": "1584200493545299994",
+  "1582830229150499087": "1584212798324346902",
   "1583047144301006979": "1584181493113028704",
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1584042694320328705",
@@ -25,7 +25,7 @@
   "1583710403215630387": "1584176097312907336",
   "1583839939781599292": "1584146693778051112",
   "1584088213268594859": "1584088425961754699",
-  "1584114733475438642": "1584210968249110549"
+  "1584114733475438642": "1584215207050223818"
  },
  "pesan": [
   {
@@ -4724,6 +4724,33 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# 🎉 ฉลอง 80K & 40M ขอบคุณพี่น้องทุกคนที่ร่วมเดินทางมากับ **คนใต้เนทีฟ** จนถึงวันนี้ 🫶 สองโค้ด รับได้ทั้งคู่เลย! 🔥 จำกัดโค้ดละ 100,000 สิทธิ์ ใครไวได้ก่อน! 🎁 **ฉลอง 80K** ``` THX80K ``` 🍚 คูปองข้าว 1 ใบ · 🥤 คูปองน้ำ 1 ใบ 🌴 บัตรบก ×2 นาน 1 ชม. 2 ใบ 🌊 บัตรทะเล ×2 นาน 1 ชม. 2",
+   "ai": true
+  },
+  {
+   "id": "1584212798324346902",
+   "waktu": "2026-12-20T14:16:04.371000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584203201375371438",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1165042366139894&set=a.244977714813035&type=3 We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief We will perform a server restart on UTC 12/21/2026, fro"
+  },
+  {
+   "id": "1584215207050223818",
+   "waktu": "2026-12-20T14:22:32.435Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399383585244582028/1584214425982996481",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- Fixed the lag spikes and error spam in matches, and the crash from opening the inventory many times.",
    "ai": true
   }
  ]
