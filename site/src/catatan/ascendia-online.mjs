@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk Ascendia Online (Roblox, Joycade Studios). Bahan: #updates, #announcements,
 // #sub-announcements, dan #codes Discord resminya, PDF Update 1.3 dan gambar log Update 0.1 dari developer, serta empat panduan buatan pemain di forum Discord yang
-// sama (27 Nov sampai 19 Des 2026, disalin pemilik situs 19 Des 2026), dan deskripsi resminya di Roblox.
+// sama (27 Nov sampai 20 Des 2026, disalin pemilik situs 19 dan 20 Des 2026), dan deskripsi resminya di Roblox.
+// Level Gilded Sandworm dan Dunelance dibaca dari screenshot developer di #announcements, 20 Des 2026.
 // Nama item, race, lineage, blessing, dan angkanya verbatim. Tier list & build = pendapat pemain, dan
 // halamannya menyebut begitu. Tak ada yang diuji di dalam game.
 export default {
@@ -8,18 +9,18 @@ export default {
   halaman: {
     topik: { id: "Tier List, Boss & Build", en: "Tier List, Bosses & Builds" },
     update: {
-      id: "Riwayat update Ascendia Online dari Discord resminya sejak dibuka untuk umum 27 November 2026: Gloomweaver, Floor 2, Sunshine, Sin of Wrath, beserta kodenya.",
-      en: "The update history of Ascendia Online from its official Discord since it went public on 27 November 2026: Gloomweaver, Floor 2, Sunshine, Sin of Wrath, and the codes.",
+      id: "Riwayat update Ascendia Online dari Discord resminya sejak dibuka untuk umum 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, beserta kodenya.",
+      en: "The update history of Ascendia Online from its official Discord since it went public on 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, and the codes.",
     },
     panduan: {
-      id: "Race, lineage, dan blessing terbaik menurut pemain, lokasi dua boss rahasia, dan cara cepat sampai Floor 2.",
-      en: "The best races, lineages and blessings according to players, where both secret bosses are, and the route to Floor 2.",
+      id: "Race, lineage, dan blessing terbaik menurut pemain, semua boss Floor 3, dan lokasi dua boss rahasia.",
+      en: "The best races, lineages and blessings according to players, every Floor 3 boss, and where both secret bosses are.",
     },
   },
-  diperbarui: "2026-12-19T15:15:00Z",
+  diperbarui: "2026-12-20T03:07:00Z",
   ringkas: {
-    id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
-    en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
+    id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
+    en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
@@ -28,9 +29,9 @@ export default {
       en: ["GoatedCommunity ends on 20 December, 13:27 UTC", "The code gives 25 Lineage Spins and only lasts 3 days."],
     },
     {
-      sampai: "2026-12-20T18:00:00Z",
-      id: ["Floor 3 ditargetkan Sabtu, 19 Desember", "Developer menulis berharap Floor 3 selesai hari Sabtu, dan sudah memamerkannya di acara tanya jawab."],
-      en: ["Floor 3 is aimed at Saturday, 19 December", "The developer wrote that they hoped to have Floor 3 out by Saturday, and previewed it at a Q&A event."],
+      sampai: "2026-12-22T08:00:00Z",
+      id: ["Isi Floor 3 masih ditambah", "Developer menulis konten baru untuk Floor 3 keluar tiap 2 hari, dan Hades extension kemungkinan besar hari Senin, 21 Desember."],
+      en: ["Floor 3 is still growing", "The developer said more Floor 3 content arrives every 2 days, and that the Hades extension will most probably be on Monday, 21 December."],
     },
     {
       sampai: "2026-12-22T23:38:00Z",
@@ -50,8 +51,8 @@ export default {
   tier: {
     judul: { id: "Race, Lineage, dan Blessing terbaik", en: "Best Races, Lineages and Blessings" },
     ket: {
-      id: "Ini pendapat pemain, bukan tier list resmi. Daftarnya disusun pemain di forum panduan Discord resmi Ascendia dan terakhir diubah 15 Desember 2026, jadi Floor 3 belum masuk hitungan.",
-      en: "This is player opinion, not an official tier list. It was put together by players in the guide forum of Ascendia's official Discord and last changed on 15 December 2026, so Floor 3 is not counted yet.",
+      id: "Ini pendapat pemain, bukan tier list resmi. Daftarnya disusun pemain di forum panduan Discord resmi Ascendia dan terakhir diubah 15 Desember 2026, sebelum Floor 3 keluar.",
+      en: "This is player opinion, not an official tier list. It was put together by players in the guide forum of Ascendia's official Discord and last changed on 15 December 2026, before Floor 3 came out.",
     },
     daftar: [
       { nama: { id: "Race", en: "Race" }, S: "Cyborg, Viltrumite", A: "Angel, Demon" },
@@ -100,6 +101,32 @@ export default {
       ],
     },
     {
+      judul: { id: "Semua boss Floor 3", en: "Every Floor 3 boss" },
+      ket: { id: "Dari catatan update developer, 20 Desember 2026.", en: "From the developer's update notes, 20 December 2026." },
+      baris: [
+        { nama: "Varkesh", id: "Level 120.", en: "Level 120." },
+        { nama: "Centaur", id: "Level 140.", en: "Level 140." },
+        { nama: "Sun Sphinx", id: "Level 146.", en: "Level 146." },
+        { nama: "Dune Worm", id: "Level 150, world boss yang bisa muncul tiap 30 menit atau dipanggil lewat Store. Ikut mengalahkannya memberi title Desert Hero.", en: "Level 150, a world boss that can rise every 30 minutes or be summoned from the Store. Helping to slay it gives the Desert Hero title." },
+        { nama: "Anubis", id: "Level 160, boss terakhir floor ini di The Last Sun Dungeon. Mengalahkannya memberi title Desert Conqueror.", en: "Level 160, the floor's final boss in The Last Sun Dungeon. Defeating him gives the Desert Conqueror title." },
+        { nama: "Minotaur Warlord", id: "Level 168, menunggu di Court of Apis di dalam dungeon yang sama.", en: "Level 168, waiting in the Court of Apis inside the same dungeon." },
+        { nama: "Tusk", id: "Punya dungeon baru dengan drop rate 2 kali lipat dari Floor 2. Bicara dengan anggota Hunter Association di kota.", en: "Has a new dungeon with double his Floor 2 drop rates. Talk to the Hunter Association member in town." },
+      ],
+    },
+    {
+      judul: { id: "Yang ada di Floor 3: The Hollow Sands", en: "What is in Floor 3: The Hollow Sands" },
+      ket: { id: "Cara masuknya: kalahkan Vaelrime, lalu attune World Gate di Floor 2.", en: "To get in, beat Vaelrime and attune Floor 2's World Gate." },
+      baris: [
+        { nama: "The Oasis", id: "Kota gurun dengan blacksmith, merchant, dan lebih dari 20 warga yang memberi quest.", en: "A desert town with a blacksmith, a merchant and 20+ townsfolk with quests." },
+        { nama: "The Hollow Sands", id: "Gurunnya, dengan Dragon Ruins, Sunken Observatory, dan Dry Aqueduct.", en: "The desert itself, with the Dragon Ruins, the Sunken Observatory and the Dry Aqueduct." },
+        { nama: "The Underworld", id: "Tanah gelap berisi lava di bawah gurun, dengan jalan menuju Cinderfall.", en: "A dark land of lava beneath the desert, with the road to Cinderfall." },
+        { nama: "The Last Sun Dungeon", id: "Labirin berisi Golden Beetle dan Minotaur, lalu Minotaur Warlord dan Anubis.", en: "A maze of Golden Beetles and Minotaurs, then the Minotaur Warlord and Anubis." },
+        { nama: { id: "Monster", en: "Monsters" }, id: "Gilded Sandworm (level 102), Dunelance (level 130), Sandworm, Scorpion, Sand Viper, Wasp, Sand Golem, Rocknose, Armored Armadillo, Golden Beetle, Axe Minotaur, dan Hammer Minotaur. Monarch bisa membangkitkan monster biasa di gurun sebagai shadow.", en: "Gilded Sandworm (level 102), Dunelance (level 130), Sandworm, Scorpion, Sand Viper, Wasp, Sand Golem, Rocknose, Armored Armadillo, Golden Beetle, Axe Minotaur and Hammer Minotaur. Monarchs can raise the desert's regular monsters as shadows." },
+        { nama: "Divine", id: "Staff of Anubis, Ra's Judgement, dan Riddle of the Sun.", en: "Staff of Anubis, Ra's Judgement and Riddle of the Sun." },
+        { nama: { id: "Perlengkapan lain", en: "Other gear" }, id: "30 senjata dan 20 armor untuk level 102 sampai 174, 33 resep Forge, dan 13 material baru.", en: "30 weapons and 20 armors from level 102 to 174, 33 Forge recipes and 13 new materials." },
+      ],
+    },
+    {
       judul: { id: "Boss rahasia Floor 1: Vespera", en: "Floor 1 secret boss: Vespera" },
       ket: { id: "Disebut juga The Gloomweaver. Kamu harus level 30 ke atas.", en: "Also known as The Gloomweaver. You need to be level 30 or higher." },
       baris: [
@@ -125,14 +152,15 @@ export default {
       ],
     },
     {
-      judul: { id: "Dari level 1 sampai Floor 2", en: "From level 1 to Floor 2" },
-      ket: { id: "Rute dari panduan pemain di Discord resminya.", en: "The route from a player guide on the official Discord." },
+      judul: { id: "Dari level 1 sampai Floor 3", en: "From level 1 to Floor 3" },
+      ket: { id: "Rute dari panduan pemain di Discord resminya, sedangkan syarat Floor 3 dari developer.", en: "The route from a player guide on the official Discord, with the Floor 3 requirement from the developer." },
       baris: [
         { nama: { id: "Awal", en: "Start" }, id: "Selesaikan tutorial, karena di situ kamu belajar cara naik level dan menempa senjata.", en: "Finish the tutorial. It teaches you how leveling and forging work." },
         { nama: { id: "Sesudah itu", en: "Next" }, id: "Kerjakan quest dari quest board sampai bertemu Lazy Dave, lalu ambil quest di area pantai.", en: "Do quests from the quest board until you meet Lazy Dave, then take the beach quests." },
         { nama: { id: "Level 15 sampai 20", en: "Level 15 to 20" }, id: "Pindah ke High Plateau. Ikuti jalan dari desa awal, belok kiri sesudah serigala, lalu panjat lewat parkour.", en: "Move to the High Plateau. Follow the trail from the starter village, go left past the wolves, then do the parkour up." },
         { nama: { id: "Level 30 sampai 40", en: "Level 30 to 40" }, id: "Masuk ke menara, kalahkan boss-nya kalau sanggup, lalu cari pintu menuju Floor 2.", en: "Enter the tower, fight the boss if you can, then look for the door to Floor 2." },
-        { nama: { id: "Batas level", en: "Level cap" }, id: "Naik ke 100 bersama Floor 2, lalu ke 125 sejak 9 Desember 2026.", en: "It went up to 100 with Floor 2, then to 125 on 9 December 2026." },
+        { nama: { id: "Ke Floor 3", en: "To Floor 3" }, id: "Kalahkan Vaelrime, lalu attune World Gate di Floor 2. Musuh di sana mulai sekitar level 100.", en: "Beat Vaelrime, then attune Floor 2's World Gate. Enemies there start at around level 100." },
+        { nama: { id: "Batas level", en: "Level cap" }, id: "175 sejak Floor 3 keluar pada 20 Desember 2026. Sebelumnya 135.", en: "175 since Floor 3 came out on 20 December 2026. It was 135 before that." },
       ],
     },
     {
@@ -161,6 +189,13 @@ export default {
     en: ["Summarised from the developer's announcements on the official Discord. The game is on", "Roblox"],
   },
   update: [
+    { waktu: "2026-12-20T02:07:00Z", kode: [], besar: true,
+      rincian: {
+        id: ["Cara masuk: kalahkan Vaelrime, lalu attune World Gate di Floor 2", "Batas level: naik dari 135 ke 175", "The Last Sun Dungeon: labirin dengan Minotaur Warlord dan Anubis, boss terakhir floor ini", "Dune Worm: world boss level 150 yang bisa muncul tiap 30 menit", "Tusk: dungeon baru dengan drop rate 2 kali lipat dari Floor 2", "Divine baru: Staff of Anubis, Ra's Judgement, dan Riddle of the Sun", "Perlengkapan: 30 senjata, 20 armor, 33 resep Forge, dan 13 material", "Quest: lebih dari 50, termasuk buruan miniboss dan quest board dungeon"],
+        en: ["How to get in: beat Vaelrime, then attune Floor 2's World Gate", "Level cap: raised from 135 to 175", "The Last Sun Dungeon: a maze with the Minotaur Warlord and Anubis, the floor's final boss", "Dune Worm: a level 150 world boss that can rise every 30 minutes", "Tusk: a new dungeon with double his Floor 2 drop rates", "New Divines: Staff of Anubis, Ra's Judgement and Riddle of the Sun", "Gear: 30 weapons, 20 armors, 33 Forge recipes and 13 materials", "Quests: 50+, including miniboss hunts and a dungeon quest board"],
+      },
+      id: ["Floor 3, The Hollow Sands", "Gurun luas dengan kota, dungeon, dan dunia bawah tanah berisi lava."],
+      en: ["Floor 3, The Hollow Sands", "A vast desert with a town, a dungeon and a lava-filled underworld."] },
     { waktu: "2026-12-17T13:27:00Z", kode: ["GoatedCommunity"],
       id: ["Anti-cheat dan restart yang lebih halus", "Sesudah ini, restart server membawamu kembali ke tempat semula dengan senjata yang sama, jadi grinding bisa lanjut."],
       en: ["Anti-cheat and smoother restarts", "From here on, a server restart puts you back where you were with the same weapon out, so you can keep grinding."] },
@@ -236,8 +271,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Server hanya direstart hari Sabtu", "Developer menulis restart mendadak tidak akan terjadi lagi sesudah 17 Desember 2026. Update mingguan tetap keluar hari Sabtu."],
-      en: ["Servers only restart on Saturdays", "The developer wrote that sudden restarts are over after 17 December 2026. Weekly updates still land on Saturday."],
+      id: ["Server direstart saat update besar", "Developer menulis restart mendadak tidak akan terjadi lagi sesudah 17 Desember 2026. Update mingguan dijadwalkan hari Sabtu, tapi bisa molor: Floor 3 baru keluar Minggu pagi WIB."],
+      en: ["Servers restart for big updates", "The developer wrote that sudden restarts are over after 17 December 2026. Weekly updates are planned for Saturday but can slip: Floor 3 arrived early on Sunday, UTC."],
     },
     {
       id: ["Divine Axe Rhitta punya stok", "Jumlahnya terbatas untuk semua pemain. Developer menulis akan menambah 10 setiap Sabtu kalau stoknya habis, bersama 5 tusk pet."],
