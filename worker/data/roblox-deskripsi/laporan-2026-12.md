@@ -2541,3 +2541,18 @@ Kode:
 - **KAGE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Daftar kode tidak menyebut hadiah, sehingga hadiah dikosongkan.
 
+## 2026-12-20 03:14 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Throw An Egg Into Space · 109464 pemain · [deskripsi](https://www.roblox.com/games/128516664027669/)
+Versi 2026-12-20 03:03 UTC · berubah +2/−5 baris
+  + `🎁 Join our community server for exclusive codes!`
+  + `👍 LIke the game for more codes!`
+  − `🎁 ACTIVE CODES`
+  − `・METEOR`
+  − `・70KLIKES`
+  − `LIKE THE GAME FOR THE MORE CODES`
+  − `JOIN OUR COMMUNITY SERVER FOR +10% LUCK CODE`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode akan diumumkan di server komunitas dan ajakan like, tidak ada kode yang tertulis.
+
