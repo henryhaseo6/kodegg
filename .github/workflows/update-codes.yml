@@ -52,6 +52,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0 # history penuh → rebase saat push tahan-balapan andal (bukan shallow)
+          filter: blob:none # tanpa isi berkas lama (diambil bila perlu): 1,9 menit → 6 detik, 20 Des 2026
 
       - uses: actions/setup-node@v5
         with:

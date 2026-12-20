@@ -68,6 +68,20 @@ manual: tab **Actions** → *update-codes* → *Run workflow*.
 Cadence lain (event 3 jam, berita 30 mnt) menyusul saat fitur itu dibangun —
 lihat `Cetak Biru Pipeline.dc.html`.
 
+### Deploy langsung dari GitHub (20 Des 2026)
+
+`.github/workflows/deploy-situs.yml` membangun situs di GitHub Actions lalu mengunggahnya dengan
+wrangler. Tak memakai jatah 500 build/bulan, dan kode Discord baru tampil ±4 menit sesudah terbaca.
+
+- **Nyalakan**: secret `CLOUDFLARE_API_TOKEN` (izin *Account → Cloudflare Pages → Edit*), lalu
+  Variable `DEPLOY_LANGSUNG` = `1`.
+- **Matikan**: kosongkan Variable itu. Run bot berikutnya kembali memakai build Cloudflare.
+- **Pratinjau**: Actions → *deploy-situs* → Run workflow, isi `cabang` selain `main` → tampil di
+  `<cabang>.kodegg.pages.dev`, situs asli tak tersentuh.
+- **Push manual**: awali pesan commit dengan `[CF-Pages-Skip]` → GitHub mendeploy, Cloudflare tidak
+  ikut membangun. `[skip ci]` melewati keduanya (perubahannya ikut deploy berikutnya).
+- Deploy langsung gagal → bot otomatis kembali ke build Cloudflare; dua kali beruntun → issue.
+
 ---
 
 ## 4. Cek sebelum deploy
