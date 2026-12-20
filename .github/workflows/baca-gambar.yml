@@ -73,4 +73,8 @@ jobs:
         if: steps.baca.outputs.baru == '1'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run update-codes.yml --ref main
+          DEPLOY_LANGSUNG: ${{ vars.DEPLOY_LANGSUNG }}
+        run: |
+          D=0
+          if [ "$(bash .github/skrip/mode-deploy.sh)" = "1" ]; then gh workflow run deploy-situs.yml --ref main && D=1; fi
+          gh workflow run update-codes.yml --ref main -f kode_sudah_dideploy=$D

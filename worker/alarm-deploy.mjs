@@ -43,7 +43,7 @@ async function commitMain() {
 async function main() {
   const res = await fetch(`${SITUS}/cari-kode.json?cek=${Date.now()}`, { headers: { "User-Agent": UA } });
   const liveMs = res.ok ? waktuBuild((await res.json()).v) : null;
-  const s = cekDeploy({ commits: await commitMain(), liveMs });
+  const s = cekDeploy({ commits: await commitMain(), liveMs, langsung: process.env.DEPLOY_LANGSUNG === "1" });
   console.log(`alarm-deploy: build live ${liveMs ? new Date(liveMs).toISOString() : "tak terbaca"} · commit deploy belum live ≥90 mnt: ${s.terlewat?.length ?? 0} · build bulan ini ${s.buildBulanIni}/500 → ${s.basi ? "BASI" : "ok"}`);
   const opsi = {
     mention: process.env.GITHUB_REPOSITORY_OWNER || null,
