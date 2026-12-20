@@ -133,7 +133,9 @@ export const SERVER_RESMI = [
   { guildId: "1258054463198068857", game: "garden-tower-defense", platform: "roblox", server: "Garden Tower Defense", invite: "https://discord.gg/gtdrbx" },
   { guildId: "1298843253461876796", game: "anime-card-clash", platform: "roblox", server: "Anime Card Clash (BETA)", invite: "https://discord.gg/M3jGqKBSZu" },
   { guildId: "864477596866576394", game: "sakura-stand", platform: "roblox", server: "Sakura Stands Community", invite: "https://discord.gg/sakurastand" },
-  { guildId: "285276870159630338", game: "restaurant-tycoon-3", platform: "roblox", server: "Ultraw Games", invite: "https://discord.gg/kqPwm9RmJm" },
+  // Satu channel #updates untuk semua game studionya. `modeKotak` = seperti `mode`, tapi hanya untuk
+  // pesan di kotak-masuk: yang di-Follow dari server ini channel khusus RT3.
+  { guildId: "285276870159630338", game: "restaurant-tycoon-3", platform: "roblox", server: "Ultraw Games", invite: "https://discord.gg/kqPwm9RmJm", modeKotak: [{ game: "restaurant-tycoon-3", kata: "restaurant tycoon 3|rt3" }, { game: "restaurant-tycoon-2", kata: "restaurant tycoon 2|rt2" }, { game: "gym-tycoon-2", kata: "gym tycoon(?: 2)?" }] },
   { guildId: "1371508633224871947", game: "climb-and-jump-tower", platform: "roblox", server: "Climb and Jump Tower", invite: "https://discord.gg/qUAuMNB3qw" },
   { guildId: "575471397665767434", game: "war-tycoon", platform: "roblox", server: "KizmoTek", invite: "https://discord.gg/kizmotek" },
   { guildId: "1237314603428483073", game: "heavyweight-fishing", platform: "roblox", server: "Unknown Journey VN", invite: "https://discord.gg/ukjvn" },
@@ -189,6 +191,13 @@ export const SERVER_RESMI = [
 
 /** guildId → entri server resmi. */
 export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
+
+/**
+ * Channel developer yang tak bisa di-Follow, dikenal dari ID-nya (pesan yang di-forward ke kotak-masuk
+ * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
+ * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
+ */
+export const KANAL_ASAL = {};
 
 /**
  * Semua game KodeGG yang berbagi satu server resmi dengan `game` (server
