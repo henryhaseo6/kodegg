@@ -15,16 +15,16 @@ export default {
       en: "Stats, races, gear and skill order for each class, drawn from 22 player builds on the official Discord.",
     },
   },
-  diperbarui: "2026-12-19T18:30:00Z",
+  diperbarui: "2026-12-20T18:50:00Z",
   ringkas: {
     id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer membagikan sembilan kode di minggu pertamanya. Yang berbatas waktu cuma bertahan 2 jam sampai 4 hari, jadi tukar kode baru secepatnya.",
     en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer shared nine codes in the first week. The time-limited ones only lasted between 2 hours and 4 days, so redeem new codes quickly.",
   },
   mendatang: [
     {
-      sampai: "2026-12-22T12:00:00Z",
-      id: ["Update Natal 21 Desember", "Developer menjadwalkan update dan event bertema Natal untuk 21 Desember. Jamnya belum diumumkan."],
-      en: ["Christmas update on 21 December", "The developer plans a Christmas-themed update and event for 21 December. No time has been announced."],
+      sampai: "2027-01-04T23:00:00Z",
+      id: ["Event Natal, 22 Desember sampai 5 Januari", "Menurut jadwal resminya di Roblox, event ini mulai 22 Desember pukul 06.00 WIB dan berakhir 5 Januari pukul 06.00 WIB, dengan konten khusus musim liburan. Developer juga bilang subclass Devourer akan dirombak sebagian di update 21 Desember."],
+      en: ["Christmas event, 21 December to 4 January", "The official Roblox schedule has it starting on 21 December at 23:00 UTC and ending on 4 January at 23:00 UTC, with content exclusive to the holiday season. The developer also said the Devourer subclass is getting a partial rework in the 21 December update."],
     },
     {
       sampai: "2026-12-26T00:00:00Z",

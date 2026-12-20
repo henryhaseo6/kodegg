@@ -130,15 +130,15 @@ export default {
       en: "Abilities of 33 banner units, buffs of 27 gear items, pack contents and dungeon drop priorities.",
     },
   },
-  diperbarui: "2026-12-19T19:02:00Z",
+  diperbarui: "2026-12-20T18:55:00Z",
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
   },
   mendatang: {
     sampai: "2026-12-26T17:00:00Z",
-    id: ["Update 5.5", "Developer menjanjikan zone baru dan dungeon baru dengan RAID MODE. Rencana awalnya 13 atau 16 Desember, tapi sampai 19 Desember belum ada pengumuman rilisnya. Pada 16 Desember timnya masih menanyakan ide zone, dungeon, dan raid ke pemain."],
-    en: ["Update 5.5", "The developer promised new zones and a new dungeon with a RAID MODE. It was first planned for 13 or 16 December, but no release had been announced by 19 December. On 16 December the team was still asking players for zone, dungeon and raid ideas."],
+    id: ["Update 5.5, 23 Desember pukul 22.00 WIB", "Jadwal resminya di Roblox menyebut raid, dungeon baru, dan mungkin zone baru. Rencana awalnya 13 atau 16 Desember, jadi waktunya masih bisa berubah lagi."],
+    en: ["Update 5.5, 23 December at 15:00 UTC", "The official Roblox schedule lists raids, a new dungeon and possibly a new zone. It was first planned for 13 or 16 December, so the time may still change."],
   },
   ejaan: [
     { kode: "NemesisWasHere", id: "satu kata, dengan N, W, dan H besar", en: "one word, with a capital N, W and H" },
