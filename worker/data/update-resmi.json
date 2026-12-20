@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:11:34.615Z",
+ "updatedAt": "2026-12-20T14:29:52.477Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -259,6 +259,20 @@
    }
   ],
   "anime-crusaders": [
+   {
+    "id": "1584215207050223818",
+    "waktu": "2026-12-20T14:22:32.435Z",
+    "url": "https://discord.com/channels/1216386578856022066/1399383585244582028/1584214425982996481",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan lag dan crash",
+     "en": "Lag and crash fixes"
+    },
+    "isi": {
+     "id": "Lag spike dan error spam di match sudah diperbaiki, begitu juga crash saat membuka inventory berkali-kali.",
+     "en": "Lag spikes and error spam in matches were fixed, along with the crash from opening the inventory many times."
+    }
+   },
    {
     "id": "1583584815297339548",
     "waktu": "2026-12-18T20:23:12.089Z",
@@ -3560,6 +3574,23 @@
     }
    }
   ],
+  "wos": [
+   {
+    "id": "1584212798324346902",
+    "waktu": "2026-12-20T13:37:56.280Z",
+    "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584203201375371438",
+    "jenis": "update",
+    "sampai": "2026-12-21",
+    "judul": {
+     "id": "Ekspansi \"Fire Crystal Age\" Fase 2 dan Total Login Rewards",
+     "en": "\"Fire Crystal Age\" Expansion Phase 2 and Total Login Rewards"
+    },
+    "isi": {
+     "id": "Fase 2 menambah Ski Resort, Gaming Parlor, Bathhouse, Bungee Tower, Beauty Salon, dan Sauna, serta Wish baru di Wish Station setelah Furnace mencapai Fire Crystal Lv. 6. Total Login Rewards hadir tiap 365 hari login.",
+     "en": "Phase 2 adds Ski Resort, Gaming Parlor, Bathhouse, Bungee Tower, Beauty Salon, and Sauna, plus new Wishes at the Wish Station once the Furnace reaches Fire Crystal Lv. 6. Total Login Rewards arrive every 365 days of login."
+    }
+   }
+  ],
   "wuwa": [
    {
     "id": "1583891528802246677",
@@ -4130,6 +4161,8 @@
   "1584207020855136335": "d8e762763a80",
   "1584207107081638103": "d790ef9c66b4",
   "1584207207451463821": "63c6434afe98",
-  "1584210895431663768": "1f0b42108ab5"
+  "1584210895431663768": "1f0b42108ab5",
+  "1584212798324346902": "31ce911a28c3",
+  "1584215207050223818": "20551cae138c"
  }
 }
