@@ -17,11 +17,12 @@ import restaurantTycoon3 from "../catatan/restaurant-tycoon-3.mjs";
 import aDustyTrip from "../catatan/a-dusty-trip.mjs";
 import stealAnAnimePack from "../catatan/steal-an-anime-pack.mjs";
 import throwAnEgg from "../catatan/throw-an-egg-into-space.mjs";
+import trenchDecay from "../catatan/trench-decay.mjs";
 import tlon from "../catatan/tlon.mjs";
 import volleyballLegends from "../catatan/volleyball-legends.mjs";
 import voxelWars from "../catatan/voxel-wars.mjs";
 
-const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
+const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars };
 export const catatanGame = (id) => CATATAN[id] ?? null;
 export const semuaCatatan = () => Object.entries(CATATAN);
 
