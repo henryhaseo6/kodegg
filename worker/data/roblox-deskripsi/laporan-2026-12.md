@@ -2964,3 +2964,30 @@ Kode:
 - BARU · **RAGDOLL** — hadiah: $1000 cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Dua kode berada di bawah judul CODES (STORE > FREE) dengan format KODE: hadiah. Kalimat 'Join our group for a $250 bonus' tidak diambil karena tidak ada kode yang bisa diketik.
 
+## 2026-12-20 21:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MERRY** · Roll a Fisherman — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Roll a Fisherman · 79 pemain · [deskripsi](https://www.roblox.com/games/90920025162454/)
+Versi 2026-12-20 21:01 UTC · berubah +8/−8 baris
+  + `🎄 WINTER FESTIVAL UPDATE • DEC 20 – JAN 3`
+  + `🚂 Take the North Pole Express from Main Island to Santa’s Workshop! No rebirths needed.`
+  + `🎅 Only 10 Golden Santas will be sold across all servers!`
+  + `🍬 Hunt for presents, complete Santa’s Requests and swap spare Festive Fish for Candy Canes.`
+  + `🐟 Catch 7 Festive Fish now and 6 more on Dec 25, including the Snowglobe Turtle!`
+  + `💂 Catch 12 different Festive Fish to unlock the Nutcracker. Place him on your dock to fill the bell 25% faster!`
+  + `🌌 Watch for Northern Lights and Candy Cane Rush!`
+  + `🎁 Use code MERRY for 500 Candy Canes + 3 spins!`
+  − `🧊 ALL HANDS: FROZEN RESCUE UPDATE!`
+  − `🔔 Ring the Dock Bell and team up with 3 fishermen to crack open the ice!`
+  − `🧊 Rescue Frostbeard, then place him on your dock to choose between 2 ice blocks!`
+  − `🐟 Haul in Frostfin Cod, the rare Glacier Ray, or a Treasure Cache!`
+  − `🦀 Set Crab Pots at 4 new spots across Forest Island and Sakura Island!`
+  − `✨ Mutate your Achievement Fishermen!`
+  − `🗺️ Check out the new World Map and use your Conches to teleport!`
+  − `🎁 Use code ALLHANDS for 3 spins!`
+Kode:
+- BARU · **MERRY** — hadiah: 500 Candy Canes + 3 spins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

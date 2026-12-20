@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T20:05:48.101Z",
+ "updatedAt": "2026-12-20T21:12:14.728Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -194,6 +194,14 @@
     "judul": "BOSS RAIDS + UPDATE",
     "mulai": "2026-12-26T20:00:32.301Z",
     "akhir": "2026-12-30T20:00:32.301Z"
+   }
+  ],
+  "1-stickman-evolution": [
+   {
+    "id": "326953984585761401",
+    "judul": "Christmas UPD + World 6",
+    "mulai": "2026-12-23T23:00:11.039Z",
+    "akhir": "2027-01-01T23:00:11.039Z"
    }
   ],
   "1-sword-loot-monarch": [
@@ -1022,6 +1030,12 @@
   ],
   "deep-fishing": [
    {
+    "id": "3764858325433451095",
+    "judul": "Christmas Admin Abuses",
+    "mulai": "2026-12-25T13:00:41.817Z",
+    "akhir": "2026-12-25T22:00:41.817Z"
+   },
+   {
     "id": "2720719370247602957",
     "judul": "CRYSTAL and FISH",
     "mulai": "2026-12-27T16:00:58.105Z",
@@ -1406,10 +1420,16 @@
   ],
   "growagarden": [
    {
-    "id": "5692560364242338423",
-    "judul": "WATERING WEDNESDAY",
-    "mulai": "2026-12-23T22:00:30.049Z",
-    "akhir": "2026-12-23T22:30:30.049Z"
+    "id": "2928293922040054527",
+    "judul": "XMAS ADMIN ABUSE",
+    "mulai": "2026-12-24T18:00:06.581Z",
+    "akhir": "2026-12-24T18:30:06.581Z"
+   },
+   {
+    "id": "3628266526343299681",
+    "judul": "XMAS ADMIN ABUSE",
+    "mulai": "2026-12-25T18:00:06.581Z",
+    "akhir": "2026-12-25T18:30:06.581Z"
    },
    {
     "id": "8407652871308444431",
@@ -1526,6 +1546,14 @@
     "judul": "BIG UPDATE",
     "mulai": "2026-12-26T23:00:08.297Z",
     "akhir": "2027-01-02T23:00:00.000Z"
+   }
+  ],
+  "isles-of-ravos": [
+   {
+    "id": "6984739897334694535",
+    "judul": null,
+    "mulai": "2026-12-27T04:20:49.141Z",
+    "akhir": "2026-12-28T17:20:49.141Z"
    }
   ],
   "it-girl": [
@@ -1646,6 +1674,14 @@
     "judul": null,
     "mulai": "2026-12-26T19:00:41.094Z",
     "akhir": "2027-01-02T18:00:41.094Z"
+   }
+  ],
+  "kizuna": [
+   {
+    "id": "8209369334638838360",
+    "judul": "Class of '26",
+    "mulai": "2026-12-26T21:30:00.000Z",
+    "akhir": "2026-12-31T21:30:00.000Z"
    }
   ],
   "make-soaps": [
@@ -2382,6 +2418,14 @@
     "akhir": "2027-01-24T00:00:15.971Z"
    }
   ],
+  "skyfront-military-flight-sim": [
+   {
+    "id": "927723946304996113",
+    "judul": "WINTER UPDATE PART 2",
+    "mulai": "2026-12-25T14:00:35.495Z",
+    "akhir": "2027-01-09T01:01:35.495Z"
+   }
+  ],
   "slap-battles": [
    {
     "id": "4109616899625714264",
@@ -2494,6 +2538,14 @@
     "judul": "CHRISTMAS DAY",
     "mulai": "2026-12-25T20:00:43.355Z",
     "akhir": "2026-12-25T23:00:43.355Z"
+   }
+  ],
+  "steal-a-sanrio-egg": [
+   {
+    "id": "3010398163990348429",
+    "judul": "NEW AREA",
+    "mulai": "2026-12-27T00:00:00.000Z",
+    "akhir": "2026-12-28T00:00:00.000Z"
    }
   ],
   "steal-a-wild-horse": [
@@ -2628,14 +2680,6 @@
     "judul": "CHRISTMAS DAY!",
     "mulai": "2026-12-25T14:00:57.116Z",
     "akhir": "2027-01-01T10:00:57.116Z"
-   }
-  ],
-  "throw-food-for-baddies": [
-   {
-    "id": "6574124139112694544",
-    "judul": "UPD + Admin Abuse",
-    "mulai": "2026-12-20T21:00:33.831Z",
-    "akhir": "2026-12-20T22:00:33.831Z"
    }
   ],
   "titan-tower-defense": [
