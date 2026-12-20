@@ -1,6 +1,68 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "pixel-smash",
+    "name": "Pixel Smash",
+    "displayName": "Pixel Smash [CHRISTMAS]",
+    "slug": "pixel-smash",
+    "players": 1920,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1920,
+    "newCodes": [
+      {
+        "code": "2KLIKES",
+        "reward": "1500 coins + 3 free packs"
+      },
+      {
+        "code": "ADVENT",
+        "reward": "550 coins + 2 free packs"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-20T05:03:48.770Z",
+    "displayCodes": [
+      {
+        "code": "2KLIKES",
+        "reward": "1500 coins + 3 free packs",
+        "isNew": true
+      },
+      {
+        "code": "ADVENT",
+        "reward": "550 coins + 2 free packs",
+        "isNew": true
+      },
+      {
+        "code": "BUGFIXES",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "2KLIKES",
+        "reward": "1500 coins + 3 free packs",
+        "isNew": true
+      },
+      {
+        "code": "ADVENT",
+        "reward": "550 coins + 2 free packs",
+        "isNew": true
+      },
+      {
+        "code": "BUGFIXES",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "allCodes": [
+      "BUGFIXES",
+      "2KLIKES",
+      "ADVENT"
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "case-simulator-rng",
     "name": "Case Simulator RNG",
     "displayName": "[❄️UPD] Case Simulator RNG",

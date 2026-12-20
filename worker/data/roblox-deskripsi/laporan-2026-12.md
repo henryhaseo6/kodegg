@@ -2556,3 +2556,25 @@ Versi 2026-12-20 03:03 UTC · berubah +2/−5 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut kode akan diumumkan di server komunitas dan ajakan like, tidak ada kode yang tertulis.
 
+## 2026-12-20 05:07 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **2KLIKES** · Pixel Smash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ADVENT** · Pixel Smash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Fish It · 98666 pemain · [deskripsi](https://www.roblox.com/games/121864768012064/)
+Versi 2026-12-20 05:03 UTC · berubah +1/−0 baris
+  + `🍬 CHRISTMAS PART 2 - NEW FORGOTTEN, ISLAND EXPANSION, +10 FISH, CHRISTMAS BUNDLES / SKINS, SNOWMAN BUILDING`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang diumumkan dalam deskripsi.
+
+### Pixel Smash · 1920 pemain · [deskripsi](https://www.roblox.com/games/136156773542124/)
+Versi 2026-12-20 05:03 UTC · berubah +2/−1 baris
+  + `🎉CODE: 2KLIKES for 1500 coins + 3 free packs!`
+  + `🎉CODE: ADVENT for 550 coins + 2 free packs!`
+  − `🎉 CODE: BUGFIXES for 500 coins + 1 free packs!`
+Kode:
+- BARU · **2KLIKES** — hadiah: 1500 coins + 3 free packs — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **ADVENT** — hadiah: 550 coins + 2 free packs — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
