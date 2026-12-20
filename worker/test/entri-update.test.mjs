@@ -104,6 +104,14 @@ test("tulisan tangan ikut sebagai pembanding tanpa ID, jadi tak bisa dijadikan s
   assert.deepEqual(Object.keys(b.pesan[0]), ["id", "waktu", "teks"]);
 });
 
+test("pengumuman diedit: entrinya sendiri ditandai, ditulis ulang di tempat yang sama", async () => {
+  const lama = { id: "1", waktu: P("1").waktu, url: "https://discord.com/x", jenis: "update", judul: { id: "Boss", en: "Boss" }, isi: { id: "Punya 500 health.", en: "Has 500 health." } }, lain = { ...lama, id: "7" };
+  const a = palsu([E({ lanjutan: "1", judul_id: "Boss", judul_en: "Boss", isi_id: "Punya 700 health.", isi_en: "Has 700 health.", rincian: [], sampai: "", istilah: [] })]);
+  const r = await jalan(a, { bot: [lama, lain], pesan: [P("1", "The boss now has 700 health after the edit")] });
+  assert.deepEqual(a.minta[0].tercatat.map((t) => [t.id, t.diedit ?? false]).sort(), [["1", true], ["7", false]]);
+  assert.deepEqual([r.update.length, r.update[0].id, r.update[0].isi.en], [1, "1", "Has 700 health."]);
+});
+
 test("petunjuk & skema sejalan", () => {
   const k = SKEMA_ENTRI.properties.entri.items;
   assert.deepEqual(Object.keys(k.properties).sort(), [...k.required].sort());

@@ -31,7 +31,8 @@ const PER_PANGGILAN = 8, MAKS = 40, SIMPAN_HARI = 21;
 const berkas = (dir) => resolve(dir, "panduan-ubah.json");
 export const bacaUbah = (dir) => readFile(berkas(dir), "utf8").then(JSON.parse).catch(() => ({ v: 1, versi: VERSI, ubah: [], dibaca: {} }));
 const simpan = (dir, d) => writeFile(berkas(dir), JSON.stringify(d, null, 1) + "\n");
-export const idUsul = (u) => createHash("sha1").update(`${u.game}|${u.pesan}|${u.kunci.join("|")}|${u.jenis}`).digest("hex").slice(0, 10);
+// Isi barunya ikut dihitung: pengumuman yang diedit ("4000" → "400") menjadi usulan baru, bukan dianggap sudah ada.
+export const idUsul = (u) => createHash("sha1").update(`${u.game}|${u.pesan}|${u.kunci.join("|")}|${u.jenis}|${u.baru?.en ?? ""}`).digest("hex").slice(0, 10);
 
 /** Nomor poin di catatan-basi.mjs untuk kunci yang sama: temuan yang sudah jadi usulan tak dikirim dua kali. */
 const noBasi = (catatan, u) => {
@@ -73,7 +74,9 @@ export async function usulPanduan(semua, { data = DATA, client = null, nama = {}
   }
   catatBiaya(data, "panduan", biaya, { now });
   const ada = new Set(d.ubah.map((u) => u.id)), masuk = baru.filter((u) => !ada.has(u.id));
-  const isi = { v: 1, versi: VERSI, ubah: [...d.ubah, ...masuk], dibaca: Object.fromEntries(Object.entries({ ...dibaca, ...baca }).filter(([id]) => now - waktuId(id) <= 9 * 864e5)) };
+  // Usulan lama dari pengumuman yang sama, untuk bagian yang sama, belum dijawab → digantikan yang baru.
+  const ganti = new Set(masuk.map((u) => `${u.pesan}|${u.kunci.join("|")}`)), lama = d.ubah.map((u) => (u.status === "menunggu" && ganti.has(`${u.pesan}|${u.kunci.join("|")}`) ? { ...u, status: "basi", diputus: new Date(now).toISOString() } : u));
+  const isi = { v: 1, versi: VERSI, ubah: [...lama, ...masuk], dibaca: Object.fromEntries(Object.entries({ ...dibaca, ...baca }).filter(([id]) => now - waktuId(id) <= 9 * 864e5)) };
   await simpan(data, isi);
   if (masuk.length) {
     const f = resolve(data, "catatan-basi.json"), b = await readFile(f, "utf8").then(JSON.parse).catch(() => null), sudah = new Set(masuk.map((u) => `${u.pesan}|${noBasi(catatan[u.game], u)}`));
@@ -186,7 +189,7 @@ export async function kirim() {
     console.log(`::notice title=Panduan::${nama}: ${usul.length} ${usul[0].status} — issue #${i.number}`);
   }
   // Yang sudah diputuskan → dikabarkan, lalu ditutup.
-  const per = new Map(d.ubah.map((u) => [u.id, u])), KATA = { tayang: "tayang", ditolak: "ditolak", batal: "dibatalkan", basi: "dilewati, karena isi panduannya sudah berubah lebih dulu" };
+  const per = new Map(d.ubah.map((u) => [u.id, u])), KATA = { tayang: "tayang", ditolak: "ditolak", batal: "dibatalkan", basi: "dilewati, karena isi panduannya sudah berubah lebih dulu atau pengumumannya diedit developer" };
   for (const i of issues.filter((x) => x.state === "open")) {
     const U = idDiIssue(i.body).map((id) => per.get(id));
     if (!U.length || U.some((u) => u?.status === "menunggu")) continue;

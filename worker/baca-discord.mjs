@@ -28,7 +28,7 @@ import { gabungTeks, susunTeks } from "./src/discord-teks.mjs";
 import { bandingkan } from "./src/kode-ai.mjs";
 import { pesanManual } from "./src/pengumuman-manual.mjs";
 import { sidik } from "./src/update-resmi.mjs";
-import { dariFollow, ditarik, lengkapiBerkas, petaNama, rapikanKotak, tanpaIsi } from "./src/kotak-masuk.mjs";
+import { dariFollow, ditarik, gantikanForward, lengkapiBerkas, petaNama, rapikanKotak, tanpaIsi } from "./src/kotak-masuk.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
@@ -370,7 +370,7 @@ async function main() {
   // Kapan OCR-nya diminta — alarm "belum dibaca OCR" menghitung dari sini.
   for (const p of [...baru, ...berubah]) if (p.gambar && !p.ocr?.selesai) p.gambarSejak ??= new Date().toISOString();
   const batas = Date.now() - SIMPAN_HARI * 864e5;
-  const pesan = [...pesanLama, ...baru].filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
+  const pesan = gantikanForward([...pesanLama, ...baru]).filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
   // Teks lengkap: ditulis walau tak ada pengumuman baru (mis. teksnya baru diedit).
   const teksLama = (await baca(TEKS, {})).teks ?? {};
   const teksKini = gabungTeks(teksLama, mentah.filter((m) => m.type !== 12 && !asalDihapus(m)).map((m) => [m.id, teksPesan(m)]), pesan);

@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { catatPesan, gabungUlang, kodeResmiBaru, pemicuCepat } from "../baca-discord.mjs";
-import { bacaTempelan, dariFollow, ditarik, lengkapiBerkas, petaNama, rapikanKotak } from "../src/kotak-masuk.mjs";
+import { bacaTempelan, dariFollow, ditarik, gantikanForward, lengkapiBerkas, petaNama, rapikanKotak } from "../src/kotak-masuk.mjs";
 import { perluCek, isiIssue } from "../src/alarm-kode-discord.mjs";
 import { NAMA_FEED, channelFeed, pemilikServer } from "../src/sources/discord.mjs";
 import { pilihCalon } from "../src/update-resmi.mjs";
@@ -136,6 +136,13 @@ test("di-forward ulang → yang lama digantikan; dihapus dari kotak masuk → di
   assert.deepEqual(ditarik(lama, [], { kanal: "900", dari: id(60) }), [], "di luar jendela baca ulang");
   const tanpa = baca([forward(0, "999", "Code: `ABC123`")]), dengan = baca([forward(0, "999", "Code: `ABC123`"), kirim(1, { content: "Trench Decay" })]);
   assert.equal(gabungUlang(tanpa, dengan).berubah.length, 1, "nama game yang menyusul dianggap perubahan");
+});
+
+test("di-forward ulang sesudah lebih dari 3 hari: yang lama tetap digantikan, pesan lain tak disentuh", () => {
+  const L = baca([forward(0, TRENCH, "Code: `SALAH11`", { asli: -50 })]), B = baca([forward(6000, TRENCH, "Code: `BENAR11`", { asli: -50 })]), lain = baca([forward(1, TRENCH, "Code: `LAIN11`", { asli: -40 }), kirim(2, { content: "Trench Decay\nCode: `TEMPEL1`" })]);
+  const r = gantikanForward([...L, ...lain, ...B]);
+  assert.deepEqual(r.map((p) => [p.dihapus ?? false, p.kode.map((k) => k.code).join()]), [[true, ""], [false, "LAIN11"], [false, "TEMPEL1"], [false, "BENAR11"]]);
+  assert.equal(gantikanForward(r)[0], r[0], "diulang tak mengubah apa pun");
 });
 
 test("channel kotak-masuk ikut dibaca bersama kode-resmi, dan pemilik server diambil dari API", async () => {

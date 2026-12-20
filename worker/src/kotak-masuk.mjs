@@ -179,6 +179,20 @@ export async function lengkapiBerkas(pesan, { fetchImpl = fetch, log = console.l
 }
 
 /**
+ * Pengumuman yang sama di-forward lagi (developer mengeditnya; isi forward lama tak ikut berubah) → yang
+ * lama ditarik, berapa pun jaraknya. rapikanKotak cuma melihat jendela baca ulang 3 hari. Murni.
+ */
+export function gantikanForward(pesan) {
+  const terbaru = new Map();
+  for (const p of pesan ?? []) if (p.masuk === "forward" && p.url && (!terbaru.has(p.url) || BigInt(p.id) > BigInt(terbaru.get(p.url)))) terbaru.set(p.url, p.id);
+  return (pesan ?? []).map((p) => {
+    if (p.masuk !== "forward" || !p.url || p.dihapus || terbaru.get(p.url) === p.id) return p;
+    const { ragu: _, gambar: __, gambarSejak: ___, ocr: ____, sebab: _____, ...sisa } = p;
+    return { ...sisa, kode: [], kandidat: [], dihapus: true };
+  });
+}
+
+/**
  * Catatan kotak masuk yang pesannya sudah dihapus pemilik situs → ditandai dihapus (ditarik dari situs). Murni.
  * @param {object[]} lama   catatan feed · @param {object[]} mentah  pesan channel itu SESUDAH `dari`
  */

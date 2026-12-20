@@ -108,6 +108,7 @@ test("email: sebelum dan sesudah terbaca, teks developer tak bisa menyebut orang
   assert.ok(!/@semua|<!-- x/.test(i.body));
   assert.match(isiIssue([{ ...a, status: "tayang" }], { nama: "X" }).body, /`batal`/);
   assert.equal(idUsul(a), idUsul({ ...a, alasan: "lain" }));
+  assert.notEqual(idUsul(a), idUsul({ ...a, baru: { ...a.baru, en: "Has 400 health." } }), "angka yang diedit developer = usulan baru");
 });
 
 test("usulkan: hasil model disaring per pengumuman; yang tak terjawab tetap di antrean", async () => {
@@ -129,6 +130,11 @@ test("usulPanduan: tersimpan sekali, biaya tercatat, dan tak memakai model lain 
   assert.deepEqual([a.ubah.length, a.ubah[0].lama.en, Object.keys(a.dibaca)], [1, p0.en, [id]]);
   await usulPanduan(semua, { data, client, now, log: () => {} });
   assert.deepEqual([n, (await bacaUbah(data)).ubah.length], [1, 1]);
+  // Developer mengedit angkanya: usulan yang belum dijawab digantikan, yang baru diajukan.
+  const teks2 = teks.replace(`-> ${baru}`, `-> ${baru}0`), ganti2 = (s) => s.replace(/\d+(?:[.,]\d+)*/, `${baru}0`);
+  writeFileSync(join(data, "panduan-ubah.json"), JSON.stringify({ ...(await bacaUbah(data)), ubah: a.ubah.map((u) => ({ ...u, status: "menunggu" })) }));
+  const edit = { messages: { create: async () => ({ stop_reason: "end_turn", usage: {}, content: [{ type: "text", text: JSON.stringify({ hasil: [{ id, usul: [{ no: p0.no, jenis: "berubah", nama_baru: "", baru_id: ganti2(p0.id), baru_en: ganti2(p0.en), kutipan: teks2, alasan: "naik" }] }] }) }] }) } };
+  assert.deepEqual((await usulPanduan([{ ...semua[0], teks: teks2 }], { data, client: edit, now, log: () => {} })).ubah.map((u) => [u.status, u.baru.en]), [["basi", ganti(p0.en)], ["tayang", ganti2(p0.en)]]);
   assert.match(readFileSync(join(data, "biaya-ai.json"), "utf8"), /:panduan/);
   writeFileSync(join(data, "biaya-ai.json"), JSON.stringify({ v: 1, hari: { [new Date(now).toISOString().slice(0, 10)]: { x: 90 } } })); writeFileSync(join(data, "panduan-ubah.json"), JSON.stringify({ v: 1, versi: 1, ubah: [], dibaca: {} }));
   await usulPanduan(semua, { data, client, now, log: () => {} });
