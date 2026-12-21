@@ -84,8 +84,9 @@ const redeemHref =
 // bawah); status sumber (CEK DULU/VERIFIED/AKTIF) ikut tampil hanya bila sumber
 // lain juga mencatatnya — deskripsi jadi salah satu sumber cross-check: kode
 // resmi yang juga dicatat RoCodes/Den dinaikkan jadi VERIFIED (lib/roblox.mjs).
-// Kode berkuota (Discord) yang lewat masa aktifnya: CEK DULU, juga di kelompok resmi.
-const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi && !card.cekKuota ? null : card.check || card.srcCheck || card.cekKuota ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
+// Kode berkuota (Discord) yang lewat masa aktifnya, dan kode resmi yang ikut lenyap saat halaman sumber
+// mundur ke versi lama (srcCheck, lib/hilang.mjs): CEK DULU, juga di kelompok resmi.
+const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi && !card.cekKuota && !card.srcCheck ? null : card.check || card.srcCheck || card.cekKuota ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
 
 // Arti lencana bergambar (Lencana.astro), tampil saat disentuh / di bawah kursor.
 const juga = card.terkonfirmasi

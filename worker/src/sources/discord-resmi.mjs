@@ -109,7 +109,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(T && (p.kuotaJumlah ?? infoKuota(p.cuplikan)?.jumlah) ? { kuotaJumlah: p.kuotaJumlah ?? infoKuota(p.cuplikan).jumlah } : {}),
         ...(T && (p.kuotaSegera ?? infoKuota(p.cuplikan)?.segera) ? { kuotaSegera: true } : {}),
         ...((cekKuota && k.batas !== null) || k.cek ? { cekKuota: true } : {}),
-        ...(p.masihAktif && now - Date.parse(p.masihAktif) <= YAKIN_AKTIF_MS ? { masihAktif: true } : {}),
+        ...(p.masihAktif && now - Date.parse(p.masihAktif) <= YAKIN_AKTIF_MS ? { masihAktif: true, masihAktifPada: p.masihAktif } : {}),
         // Kuota untuk badge kartu: jumlahnya, atau true bila developer cuma bilang terbatas.
         // "Expires soon" tanpa kuota (kuotaSegera) bukan kuota. `k.batas` (manual) menang: satu
         // pengumuman bisa memuat kode berkuota dan kode tanpa batas.

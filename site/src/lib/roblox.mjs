@@ -17,6 +17,7 @@ import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { hadiahTanpaCatatan } from "../../../worker/src/hadiah-den.mjs";
 import { ROBLOX_REDEEM_NOTE } from "../../../worker/src/roblox-games.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
+import { hilangMassal, nasibHilang } from "./hilang.mjs";
 
 const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/data/roblox-codes.json");
 const DATA_DIR = dirname(CACHE);
@@ -285,10 +286,12 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
   // Kode yang HILANG dari halaman sumber (arsip "hilang"): kapan hilangnya.
   // Dipakai kode Discord di bawah, bukan kode deskripsi.
   const hilangPer = Object.create(null);
+  const lenyap = (raw.active ?? []).filter((c) => c.hilangSejak); // masih dalam masa tenggang
   for (const c of await readRobloxArchive()) {
     if (!bukanVonis(c)) (arsipPer[c.game] ??= []).push(c.code);
-    else if (c.expiredBy === "hilang") (hilangPer[c.game] ??= new Map()).set(String(c.code).toLowerCase(), Date.parse(c.hilangSejak ?? c.expiredAt ?? "") || 0);
+    else if (c.expiredBy === "hilang") { (hilangPer[c.game] ??= new Map()).set(String(c.code).toLowerCase(), c); lenyap.push(c); }
   }
+  const massal = hilangMassal(lenyap);
   for (const [g, h] of Object.entries(ai?.hasil ?? {})) {
     const teks = terkini?.game?.[g]?.teks;
     if (!teks || !raw.games?.[g]) continue;
@@ -354,15 +357,18 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       // Discord cuma keadaan SAAT DIUMUMKAN. Kode yang kemudian hilang dari
       // sumber (arsip "hilang" yang lebih baru dari pengumumannya) dianggap mati
       // — kasus Fish It 2NDBIRTHDAY: diumumkan 29 Nov, hilang dari Den 14 Des.
-      // Pengumuman ULANG sesudah kode itu hilang tetap menghidupkannya.
-      const hilangMs = jenis !== "aktif" && jenis !== "ejaan-aktif" ? hilangPer[g]?.get(k.code.toLowerCase()) : undefined;
-      if (hilangMs !== undefined && hilangMs >= (Date.parse(k.date) || 0)) continue;
-      // Pengumuman >30 hari hanya mengonfirmasi kode yang sumber masih catat aktif.
-      if (k.lama && jenis !== "aktif" && jenis !== "ejaan-aktif") continue;
+      // Pengumuman ULANG sesudah kode itu hilang tetap menghidupkannya. Hilang massal dan kode yang
+      // terlihat masih aktif sesudahnya: lib/hilang.mjs.
+      const dicatatAktif = jenis === "aktif" || jenis === "ejaan-aktif";
+      const nasib = dicatatAktif ? "tampil" : nasibHilang(k, hilangPer[g]?.get(k.code.toLowerCase()), massal);
+      if (nasib === "mati") continue;
+      // Pengumuman >30 hari hanya mengonfirmasi kode yang sumber masih catat aktif, atau yang belum
+      // lama ini terlihat di daftar aktif resmi.
+      if (k.lama && !dicatatAktif && !k.masihAktif) continue;
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(k.masihAktif ? { masihAktif: true } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, batas: k.batas ?? null });
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(k.masihAktif ? { masihAktif: true } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
     }
   }
   return { per, hapus };
@@ -416,6 +422,7 @@ const kodeDiscordSaja = memoOnFiles(DESK, async () => {
         // "via Discord resmi" sekali) — sama dengan kartu kelompok resmi di halaman game.
         dariDiscord: true, urlDiscord: k.urlDiscord ?? null,
         ...(k.cekKuota ? { cekKuota: true } : {}),
+        ...(k.ragu ? { srcCheck: true } : {}),
         ...(k.batas ? { batas: k.batas } : {}),
       });
     }
@@ -561,7 +568,7 @@ function kartuResmi(id, g, active, daftar) {
       }
       resmi.push(kartu);
     } else {
-      resmi.push({ ...dasar, game: id, code: k.code, reward: k.rewardResmi || k.reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
+      resmi.push({ ...dasar, game: id, code: k.code, reward: k.rewardResmi || k.reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, ...(k.ragu ? { srcCheck: true } : {}), name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
     }
   }
   return { resmi, terpakai, urlDeskripsi };

@@ -191,6 +191,7 @@ test("masihAktif: kode yang masih tercantum di daftar aktif resmi ditandai selam
   const m = pesanManual([{ game: "rds", platform: "roblox", waktu: "2026-11-27T18:18:02Z", server: "RDS #codes", url: null, teks: "**GOAT7** - 500 coins", masihAktif: "2026-12-18T19:05:00Z" }]);
   const ambil = (now) => kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual: m });
   assert.equal(ambil("2026-12-19T00:00:00Z").aktif.get("rds")[0].masihAktif, true);
+  assert.equal(ambil("2026-12-19T00:00:00Z").aktif.get("rds")[0].masihAktifPada, "2026-12-18T19:05:00Z");
   assert.equal(ambil("2027-01-03T00:00:00Z").lama.get("rds")[0].masihAktif, undefined);
 });
 
