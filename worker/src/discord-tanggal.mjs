@@ -42,7 +42,8 @@ const DI_ZONA = `(?:[ \\t]*[,(|]?[ \\t]*(?:(?<=\\()[^()\\n\\d]{2,30}?[ ,])?(?<zo
 const EKOR = `(?:[ \\t]*\\((?:sun|mon|tue|wed|thu|fri|sat)[a-z]*\\.?\\))?${JAM}${DI_ZONA}`;
 const P = [
   // Stempel Discord: nilainya persis dari developer.
-  { rx: /<t:(\d{9,11})(?::[tTdDfFR])?>/g, iso: (m) => Number(m[1]) * 1000 },
+  // Gaya stempel Discord: t T d D f F R, ditambah s S yang lebih baru (Roll for Cars, 21 Des 2026: "expires at: <t:…:s>").
+  { rx: /<t:(\d{9,11})(?::[a-zA-Z])?>/g, iso: (m) => Number(m[1]) * 1000 },
   // Jam dulu: "23:59, DEC 23 (UTC+8)", "23:59 PST on December 20, 2026".
   { rx: new RegExp(`(?<![\\d:])(?<jam>\\d{1,2}):(?<mnt>\\d{2})(?::\\d{2})?[ \\t]*\\(?(?<zona2>${ZONA})?\\)?[ \\t]*(?:,|on)?[ \\t]*(?:on[ \\t]+)?(?<bln>${NAMA_BULAN})\\.?[ \\t]+(?<tgl>\\d{1,2})(?:st|nd|rd|th)?(?![\\d:])(?:,?[ \\t]*(?<thn>20\\d{2}))?${DI_ZONA}`, "gi") },
   { rx: new RegExp(`(?<![\\d:])(?<jam>\\d{1,2}):(?<mnt>\\d{2})[ \\t]*(?:,|on)?[ \\t]*(?<thn>20\\d{2})[-/.](?<bln>\\d{1,2})[-/.](?<tgl>\\d{1,2})(?![\\d/]|[ \\t]*\\d{1,2}:\\d{2})${DI_ZONA}`, "gi") },

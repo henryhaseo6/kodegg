@@ -479,3 +479,9 @@ test("daftar kode dengan syarat level, hadiah berlabel, dan \"CODE - X\" (ketemu
   // Baris fitur yang kebetulan memakai garis tegak bukan kode.
   assert.deepEqual(baca("NEW UPDATE\nSTARFALL | Level 10 unit\nUse the codes menu to redeem.").map(([k]) => k), []);
 });
+
+test("stempel Discord gaya baru <t:…:s> dibaca sebagai masa berlaku (Roll for Cars, 21 Des 2026)", () => {
+  const teks = "1) **10KMEMBERS** - 5x Money Boost for 20 minutes  |  expires at: <t:1798482600:s>\n\n2) **ADVENT22** - 20 Minutes of Cash  |  expires at: <t:1798482600:S>";
+  const { kode } = kodeDariPengumuman(teks, { asal: "Roll for Cars #codes", waktu: "2026-12-21T19:52:08Z" });
+  assert.deepEqual(kode.map((k) => [k.code, k.endsAt]), [["10KMEMBERS", "2026-12-28T18:30:00.000Z"], ["ADVENT22", "2026-12-28T18:30:00.000Z"]]);
+});

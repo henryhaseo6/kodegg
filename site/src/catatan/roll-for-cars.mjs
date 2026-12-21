@@ -26,7 +26,7 @@ export default {
       "Merge odds, how to set your Truck Luck, Drag Race rules, free Cash every 10 minutes, and every car family.",
     ),
   },
-  diperbarui: "2026-12-21T08:30:00Z",
+  diperbarui: "2026-12-21T20:19:00Z",
   ringkas: t(
     "Roll for Cars adalah simulator di Roblox dari Triple Fox Games. Kamu roll untuk mendapat container, membuka mobil dari dalamnya, lalu menaruhnya di track supaya menghasilkan Cash. Gamenya dibuat 9 Oktober 2026 dan sudah dikunjungi 16 juta kali. Banyak kodenya keluar saat Admin Abuse dan hanya berlaku 24 jam.",
     "Roll for Cars is a Roblox simulator by Triple Fox Games. You roll for containers, unbox the cars inside, then put them on your track to earn Cash. The game was created on 9 October 2026 and has passed 16 million visits. Many of its codes come out during Admin Abuse and last only 24 hours.",
@@ -159,6 +159,9 @@ export default {
     en: ["Summarised from the announcements on the studio's Discord and the official events on the", "Roll for Cars page on Roblox"],
   },
   update: [
+    { waktu: "2026-12-21T18:15:00Z", kode: ["10KMEMBERS", "BESTCOMMUNITY", "ADVENT22"],
+      id: ["Kode 10 ribu anggota Discord", "Tiga kode berlaku sampai 29 Desember, 01.30 WIB. Sesudahnya developer menulis ulang daftar kodenya, dan empat kode lama tidak tercantum lagi."],
+      en: ["Codes for 10,000 Discord members", "Three codes, valid until 28 December, 18:30 UTC. The developer then rewrote the code list, and the four older codes are no longer on it."] },
     { waktu: "2026-12-20T17:23:00Z", besar: true, kode: [],
       id: ["Update 2.5: Christmas Update", "Suasana musim dingin, mobil event 88 FORCE, dan mobil di Parking kini bisa dicuri."],
       en: ["Update 2.5: Christmas Update", "A winter look, the 88 FORCE event car, and cars in Parking can now be stolen."],
