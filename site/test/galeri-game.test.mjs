@@ -23,3 +23,9 @@ test("tiap game mobile yang punya halaman Panduan punya gambar atas atau gambar 
     for (const s of [g.src, g.besar].filter(Boolean)) assert.ok(existsSync(new URL(`../public${s}`, import.meta.url)), s);
   }
 });
+
+test("Infinity Nikki: tiap versi punya gambar dan tautan artikel resminya, dan tak ada berkas yatim", () => {
+  const u = Object.fromEntries(semuaCatatan()).nikki.update.filter((x) => /^Version \d+\.\d+$/.test(x.en[0]));
+  assert.ok(u.length >= 24 && u.every((x) => x.gambar && x.url));
+  assert.deepEqual(u.flatMap((x) => [x.gambar.src, x.gambar.besar].filter(Boolean)).map((x) => x.split("/").at(-1)).sort(), readdirSync(new URL("../public/assets/catatan/nikki/", import.meta.url)).sort());
+});

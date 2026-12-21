@@ -5,6 +5,18 @@
 // Waktu di pengumuman memakai UTC-7; di sini WIB (id) dan UTC (en).
 const B = "https://infinitynikki.infoldgames.com/en/news/";
 
+/**
+ * Gambar tiap versi: sampul artikel trailer atau event-nya di situs resmi (karya Infold, 21 Des 2026), dikecilkan ke 768 px, dan
+ * 1200 px kalau sumbernya cukup besar: public/assets/catatan/nikki/. Versi baru: cari artikel "Version X Trailer" (pageData.cover).
+ */
+const BESAR = new Set(["3.0", "2.11", "2.9", "2.8", "2.6", "2.0", "1.10", "1.9", "1.8", "1.7", "1.6", "1.4", "1.2", "1.1"]);
+const bergambar = (u) => {
+  const v = /^Version (\d+\.\d+)$/.exec(u.en[0])?.[1];
+  if (!v) return u;
+  const src = `/assets/catatan/nikki/${v}`;
+  return { ...u, gambar: { src: `${src}.webp`, ...(BESAR.has(v) ? { besar: `${src}-1200.webp` } : {}), lebar: 768, tinggi: 432, id: `Gambar resmi Infinity Nikki versi ${v}`, en: `Official Infinity Nikki version ${v} artwork` } };
+};
+
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -353,7 +365,7 @@ export default {
       },
       id: ["Versi 1.11", "Encore Season dengan Super Styling Contest, lomba antar tiga kelompok gaya."],
       en: ["Version 1.11", "Encore Season with the Super Styling Contest between three style groups."] },
-    { waktu: "2025-09-29T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-09-29T03:00:00Z", kode: [], besar: true, url: B + "333",
       id: ["Versi 1.10", "Golden Season membawa quest detektif Nikki's Case File: The Golden Secret dan Choo-Choo Train Conductor, dua-duanya permanen. Outfit 5-star-nya Rainfall & Blossoms."],
       en: ["Version 1.10", "Golden Season brought the detective quest Nikki's Case File: The Golden Secret and Choo-Choo Train Conductor, both permanent. Its 5-star outfit is Rainfall & Blossoms."] },
     { waktu: "2025-09-02T03:00:00Z", kode: [], besar: true, url: B + "308",
@@ -363,32 +375,32 @@ export default {
       },
       id: ["Versi 1.9", "Music Season membuka fitur Home. Semua paket furnitur berbayar ditarik sementara sebelum rilis setelah pemain memprotes harganya."],
       en: ["Version 1.9", "Music Season opened the Home feature. All paid furniture packs were pulled for a while before launch after players objected to the prices."] },
-    { waktu: "2025-07-30T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-07-30T03:00:00Z", kode: [], besar: true, url: B + "270",
       id: ["Versi 1.8", "Danqing Season menambah Danqing Island yang bergaya lukisan tinta. Dua outfit 5-star: Clouded Loong, yang memanggil White Loong untuk ditunggangi, dan Forever Bond."],
       en: ["Version 1.8", "Danqing Season added the ink-painting styled Danqing Island. It brought two 5-star outfits: Clouded Loong, which summons the White Loong to ride, and Forever Bond."] },
-    { waktu: "2025-07-08T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-07-08T03:00:00Z", kode: [], besar: true, url: B + "239",
       id: ["Versi 1.7", "Blue Tears Season menambah dungeon permanen Serpentine Ruins di Breezy Meadow. Outfit 5-star barunya Tide of Tears, dan Blooming Dreams rerun di paruh kedua."],
       en: ["Version 1.7", "Blue Tears Season added the permanent dungeon Serpentine Ruins to Breezy Meadow. Its new 5-star outfit is Tide of Tears, and Blooming Dreams returned in the second half."] },
-    { waktu: "2025-06-13T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-06-13T03:00:00Z", kode: [], besar: true, url: B + "211",
       id: ["Versi 1.6", "Playful Season di Stoneville, plus tugas mingguan Starlit Pursuit. Outfit 5-star barunya Enchanted Encounter, dan rerun pertama dalam sejarah gamenya, Flutter Storm, datang di paruh kedua."],
       en: ["Version 1.6", "Playful Season in Stoneville, plus the weekly Starlit Pursuit tasks. Its new 5-star outfit is Enchanted Encounter, and the game's first 5-star rerun, Flutter Storm, came in the second half."] },
-    { waktu: "2025-05-18T06:30:00Z", kode: [],
+    { waktu: "2025-05-18T06:30:00Z", kode: [], url: B + "190",
       id: ["Versi 1.6 ditunda", "Developer meminta maaf atas masalah di versi 1.5 dan memundurkan 1.6 ke 13 Juni. Gantinya 960 Diamonds dan 8 Energy Crystals yang dibagi selama delapan hari."],
       en: ["Version 1.6 delayed", "The developer apologised for the problems in version 1.5 and moved 1.6 to 13 June. Players got 960 Diamonds and 8 Energy Crystals spread over eight days."] },
-    { waktu: "2025-04-29T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-04-29T03:00:00Z", kode: [], besar: true, url: B + "164",
       rincian: {
         id: ["Co-op: main bersama teman untuk pertama kalinya, lewat Sea of Stars", "Pewarnaan: DIY Workshop dan Color Lookbook", "Ability: bisa dipakai tanpa mengenakan outfit aslinya setelah set-nya lengkap", "Wilayah baru: Serenity Island", "Outfit 5-star: Crimson Feather dan Snowy Ballad", "Platform: tersedia di Steam"],
         en: ["Co-op: play with friends for the first time, through the Sea of Stars", "Dyeing: DIY Workshop and Color Lookbook", "Abilities: usable without wearing the original outfit once you own the full set", "New region: Serenity Island", "5-star outfits: Crimson Feather and Snowy Ballad", "Platform: available on Steam"],
       },
       id: ["Versi 1.5", "Bubble Season, versi terpanjang sejauh ini dengan 45 hari. Rilisnya penuh bug, dan developer membagikan 10 Revelation Crystals, 10 Resonite Crystals, dan 1.200 Diamonds sebagai permintaan maaf."],
       en: ["Version 1.5", "Bubble Season, the longest version so far at 45 days. The launch was full of bugs, and the developer gave out 10 Revelation Crystals, 10 Resonite Crystals and 1,200 Diamonds as an apology."] },
-    { waktu: "2025-03-26T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-03-26T03:00:00Z", kode: [], besar: true, url: B + "145",
       id: ["Versi 1.4", "Revelry Season dengan Illusion Zone dan mini-game Wishing Dance Moment. Outfit 5-star-nya Crimson Rhapsody, yang mengubah Nikki jadi boneka lompat. Creature Compendium ditambahkan."],
       en: ["Version 1.4", "Revelry Season with the Illusion Zone and the minigame Wishing Dance Moment. Its 5-star outfit is Crimson Rhapsody, which turns Nikki into a hopping doll. The Creature Compendium was added."] },
-    { waktu: "2025-02-26T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-02-26T03:00:00Z", kode: [], besar: true, url: B + "120",
       id: ["Versi 1.3", "Eerie Season membuka dungeon Queen's Palace Ruins. Outfit 5-star-nya Timeless Melody. Wardrobe mendapat tiga slot Custom Look tambahan."],
       en: ["Version 1.3", "Eerie Season opened the dungeon Queen's Palace Ruins. Its 5-star outfit is Timeless Melody. The Wardrobe gained three more Custom Look slots."] },
-    { waktu: "2025-01-24T03:00:00Z", kode: [], besar: true,
+    { waktu: "2025-01-24T03:00:00Z", kode: [], besar: true, url: B + "90",
       id: ["Versi 1.2", "Firework Season menambah wilayah permanen Firework Isles. Dua outfit 5-star: Stardust Flare dan Dance Till Dawn. Whimcycle bisa dipakai di luar Breezy Meadow."],
       en: ["Version 1.2", "Firework Season added the permanent region Firework Isles. It brought two 5-star outfits: Stardust Flare and Dance Till Dawn. The Whimcycle can be used outside Breezy Meadow."] },
     { waktu: "2024-12-30T03:00:00Z", kode: [], besar: true, url: B + "59",
@@ -397,6 +409,6 @@ export default {
     { waktu: "2024-12-05T02:00:00Z", kode: ["infinitynikki1205"], besar: true, video: { id: "ja4dbzntYMY", judul: "Official Release Date Announcement Trailer" },
       id: ["Rilis global", "Infinity Nikki dibuka untuk PC, Android, iOS, dan PS5 dengan wilayah Wishfield. Banner pertamanya Blooming Dreams dan Flutter Storm."],
       en: ["Global release", "Infinity Nikki launched on PC, Android, iOS and PS5 with the region Wishfield. Its first banners were Blooming Dreams and Flutter Storm."] },
-  ],
+  ].map(bergambar),
   gambar: [],
 };
