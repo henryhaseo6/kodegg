@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T07:52:33.376Z",
+ "updatedAt": "2026-12-21T08:01:09.078Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,7 +27,7 @@
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584455889086324751",
   "1584114733475438642": "1584476299785670760",
-  "1584467313623699549": "1584476713226870850"
+  "1584467313623699549": "1584479245969920113"
  },
  "pesan": [
   {
@@ -6048,6 +6048,33 @@
    "game": null,
    "platform": null,
    "server": "Triple Fox Games #📢sub-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584479191234117717",
+   "waktu": "2026-12-21T07:54:37.390000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Grow Wings! #📢︱announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584479216458670193",
+   "waktu": "2026-12-21T07:54:43.404000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Grow Wings! #🛠︱patch-notes",
+   "kandidat": []
+  },
+  {
+   "id": "1584479245969920113",
+   "waktu": "2026-12-21T07:54:50.440000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Grow Wings! #❓︱codes",
    "kandidat": []
   }
  ]

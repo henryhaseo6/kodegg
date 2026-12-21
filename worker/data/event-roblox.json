@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T07:57:22.998Z",
+ "updatedAt": "2026-12-21T08:05:55.818Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -760,14 +760,6 @@
     "akhir": "2026-12-28T08:00:31.668Z"
    }
   ],
-  "build-an-army": [
-   {
-    "id": "9153098596074259215",
-    "judul": "UPDATE",
-    "mulai": "2026-12-26T13:00:48.247Z",
-    "akhir": "2026-12-26T14:00:48.247Z"
-   }
-  ],
   "build-and-hide-to-survive": [
    {
     "id": "6036520363488314123",
@@ -1272,6 +1264,14 @@
     "judul": "New Collab Szsd",
     "mulai": "2026-12-26T11:00:01.401Z",
     "akhir": "2026-12-26T12:00:01.401Z"
+   }
+  ],
+  "eat-1-million-cookies": [
+   {
+    "id": "1237325409656373841",
+    "judul": "SANTA'S COMING",
+    "mulai": "2026-12-25T16:00:23.122Z",
+    "akhir": "2027-01-02T16:55:23.122Z"
    }
   ],
   "escape-huss-valley": [
@@ -1872,6 +1872,14 @@
     "judul": "Admin Takeover - Roleplay",
     "mulai": "2026-12-26T21:15:34.384Z",
     "akhir": "2026-12-26T22:00:34.384Z"
+   }
+  ],
+  "mm2-of-the-locust": [
+   {
+    "id": "4641227772761604696",
+    "judul": null,
+    "mulai": "2027-01-02T17:30:33.815Z",
+    "akhir": "2027-01-09T17:30:33.815Z"
    }
   ],
   "momo-city": [

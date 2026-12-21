@@ -3280,3 +3280,25 @@ Kode:
 - **ALPHARELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: 'next code at 40000 likes' adalah target like, bukan kode, sehingga tidak diambil.
 
+## 2026-12-21 08:05 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Build an Army · 2 pemain · [deskripsi](https://www.roblox.com/games/124537469746086/)
+Versi 2026-12-21 08:01 UTC · berubah +6/−8 baris
+  + `Survive. Build. Conquer. 🏆`
+  + `🪓 Farm resources.`
+  + `🏝️ Upgrade your island.`
+  + `🎯 Command powerful troops.`
+  + `⚔️ Destroy the competition!`
+  + `💙 LIKE + JOIN GROUP = +10 Max Units! 💙`
+  − `Welcome to Build an Army!🪖`
+  − `LIKE and JOIN THE GROUP for a permanent cash boost!`
+  − `🍀Roll for rare troops and vehicles!`
+  − `🔨Build an insane army!`
+  − `💥March as far as you can into enemy territory!`
+  − `💰Earn cash and upgrade your army!`
+  − `🤔How far can YOUR army get?`
+  − `Use code RELEASE for x2 luck for 15 minutes!`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi ajakan LIKE dan JOIN GROUP untuk hadiah, tanpa kode yang diketik, sehingga tidak ada kode yang diambil.
+
