@@ -207,7 +207,7 @@ export default {
       en: "Road to Vostokoslavia tips, class stats, armor and Pierce, every boss, Tartarus rewards and campaign areas.",
     },
   },
-  diperbarui: "2026-12-20T18:45:00Z",
+  diperbarui: "2026-12-20T20:08:00Z",
   ringkas: {
     id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,6 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
     en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.6 million visits. Most of its codes give Medals and crates.",
