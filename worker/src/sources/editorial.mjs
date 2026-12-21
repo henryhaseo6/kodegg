@@ -575,6 +575,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
   const expired = new Set();
   const covered = new Set();
   const tarikan = new Map(); // per situs, lihat mergeWithPrevious (archive.mjs)
+  const tarikanVonis = new Map(); // sama, khusus daftar Expired-nya
   let failed = 0;
   const failedGames = []; // id game yang batal cross-check → dinamai di annotation CI
 
@@ -618,11 +619,13 @@ export async function fetchEditorial({ games, log = () => {} }) {
         const ok = results.filter(Boolean);
         // Kumpulkan section expired (union).
         const expiredUnion = new Set();
+        const pemvonis = new Map(); // HURUF BESAR → situs yang mencatatnya Expired
         const ejaanMati = new Map(); // HURUF BESAR → ejaan asli dari sumber
         for (const r of ok)
           for (const c of r.expired)
             if (CODE_RE.test(c)) {
               expiredUnion.add(c.toUpperCase());
+              pemvonis.set(c.toUpperCase(), [...new Set([...(pemvonis.get(c.toUpperCase()) ?? []), r.site])]);
               if (!ejaanMati.has(c.toUpperCase())) ejaanMati.set(c.toUpperCase(), c);
             }
         // Tanggal mati dari sumber yang menyebutnya (game.guide) — tanggal TERAWAL
@@ -639,7 +642,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
 
         // Kode di section Expired sumber mana pun → arsip (database kode mati).
         for (const k of expiredUnion) {
-          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
+          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, vonis: pemvonis.get(k), ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
           expired.add(`${id}:${k}`);
         }
 
@@ -655,7 +658,11 @@ export async function fetchEditorial({ games, log = () => {} }) {
         // situsnya dihitung gagal; vonis matinya (di atas) tetap berlaku. Halaman AFK Arena
         // juga memuat kode Companions (petaPindahLabel), jadi saudaranya ikut dicatat.
         for (const site of Object.keys(cfg.sources))
-          for (const g of keluargaGame(id)) tarikan.set(`${g}:${site}`, !batal && ok.some((r) => r.site === site));
+          for (const g of keluargaGame(id)) {
+            const terbaca = ok.some((r) => r.site === site);
+            tarikan.set(`${g}:${site}`, !batal && terbaca);
+            tarikanVonis.set(`${g}:${site}`, terbaca);
+          }
         if (batal) {
           failed += 1;
           failedGames.push(`${id}(${ok.length}/${Object.keys(cfg.sources).length})`);
@@ -700,5 +707,5 @@ export async function fetchEditorial({ games, log = () => {} }) {
       }),
   );
 
-  return { items, expiredItems, expired, covered, tarikan, failed, failedGames };
+  return { items, expiredItems, expired, covered, tarikan, tarikanVonis, failed, failedGames };
 }

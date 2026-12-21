@@ -21,6 +21,17 @@
 // "hilang" padahal berlaku sampai 5 Jan. Karena itu ada lapis kedua per SUMBER,
 // opsi `tarikan`: kode yang semua sumbernya gagal ditarik run ini ikut ditahan.
 //
+// ARAH SEBALIKNYA: VONIS MATI DIINGAT (21 Des 2026). Vonis ("wiki mencatat
+// COETTFFR36 di Legacy") dulu hanya dihitung dari tarikan run itu. Begitu wiki
+// gagal satu run, vonisnya lenyap, "aktif menang", dan 22 kode Honkai Impact 3rd
+// yang mati bertahun-tahun tampil aktif lagi karena hoyo-codes masih memajangnya
+// (game.guide gagal → 11 kode AFK Arena, Epic Seven, Endfield). Kini tiap entri
+// arsip menyimpan `vonis`: nama semua sumber yang menyatakannya mati. Selama salah
+// satunya gagal ditarik, kodenya tetap di arsip; sumber itu terbaca dan tak lagi
+// memvonisnya → namanya dicoret dan kodenya boleh hidup lagi. Yang disimpan nama
+// SITUSNYA, bukan `source` entrinya: arsip editorial semuanya ber-source
+// "editorial", dan `source` cuma mencatat siapa yang pertama mengarsipkan.
+//
 // TANGGUNG JAWAB (4) DULU TIDAK ADA, dan itu membuat kode mati bertahan di
 // etalase selama sumbernya belum merapikan tabelnya sendiri. Terlihat 13 Agu
 // 2026 di Wuthering Waves: situs memajang 4 kode aktif padahal cuma
@@ -60,12 +71,18 @@ import { kunciKode } from "./deskripsi-kode.mjs";
  * @param {Map<string,boolean>} [opts.tarikan] "game:sumber" → true (terbaca,
  *   jadi hilangnya kode dari sana bermakna) / false (gagal ditarik). Sumber
  *   tanpa entri tak ikut menentukan: pelengkap (Discord, YouTube), wiki basi,
- *   dan sumber yang sudah dicabut. Jalur Roblox tak memakainya.
+ *   dan sumber yang sudah dicabut. Jalur Roblox tak memakainya, jadi `vonis` pun
+ *   tak dicatat di sana (Roblox punya kunci sendiri: expiredBy "primer").
+ * @param {Map<string,boolean>} [opts.tarikanVonis] sama, khusus daftar MATI-nya,
+ *   untuk sumber yang nasib kedua daftarnya berbeda (halaman riwayat wiki gagal
+ *   sendiri; cross-check editorial batal). Tanpa entri → ikut `tarikan`.
+ * @param {Map<string,string>} [opts.diumumkan] kunci kode → waktu pengumuman resmi
+ *   terbarunya. Diumumkan ulang SESUDAH diarsip → hidup lagi walau vonisnya diingat.
  * @param {{ci?: boolean}} opt       ci=true → kunci kode case-INsensitive (jalur
  *   mobile/gacha: sumber menulis kode sama dg kapitalisasi beda). JANGAN untuk
  *   Roblox — di sana kapitalisasi bagian dari kode. Lihat codeKey di normalize.
  */
-export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set(), tenggangHilangMs = 0, tarikan = new Map() } = {}) {
+export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set(), tenggangHilangMs = 0, tarikan = new Map(), tarikanVonis = new Map(), diumumkan = new Map() } = {}) {
   const K = (item) => codeKey(item, ci);
   const prevActive = prev.active ?? [];
   const prevArchive = prev.archive ?? [];
@@ -125,8 +142,26 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
 
   // Kode yang sumber pulangkan sebagai aktif tapi endsAt-nya sudah lewat
   // dibelokkan ke jalur arsip eksplisit sebelum apa pun yang lain.
-  const freshHidup = [], freshKedaluwarsa = [];
-  for (const item of freshActive) (kedaluwarsa(item) ? freshKedaluwarsa : freshHidup).push(item);
+  const freshHidup = [], freshKedaluwarsa = [], tetapMati = [];
+
+  // Kode yang ada di arsip dan sumber pemvonisnya gagal ditarik run ini: daftar
+  // aktif sumber lain tak cukup untuk menghidupkannya (lihat catatan di atas).
+  const sumberDari = (it) => (it.sources?.length ? it.sources : [it.source]);
+  const vonisGagal = (game, s) => (tarikanVonis.get(`${game}:${s}`) ?? tarikan.get(`${game}:${s}`)) === false;
+  const arsipLama = new Map(prevArchive.map((it) => [K(it), it]));
+  const masihMati = (item) => {
+    const dulu = arsipLama.get(K(item));
+    if (!dulu) return false;
+    // Masa berlaku yang lewat juga vonis, dari sumber yang menyebut tanggalnya. Selama
+    // sumbernya gagal, kartu TANPA tanggal dari sumber lain tak membantahnya; tanggal
+    // baru yang belum lewat membantahnya.
+    const lewat = kedaluwarsa(dulu) && !item.endsAt && sumberDari(dulu).some((s) => tarikan.get(`${item.game}:${s}`) === false);
+    // Pemvonis yang kini memajang kodenya sendiri (halaman utama wiki terbaca, riwayatnya
+    // tidak) sudah mencabut vonisnya.
+    if (!lewat && !(dulu.vonis ?? []).some((s) => vonisGagal(item.game, s) && !sumberDari(item).includes(s))) return false;
+    return !(Date.parse(diumumkan.get(K(item)) ?? "") > (Date.parse(dulu.expiredAt ?? "") || 0));
+  };
+  for (const item of freshActive) (kedaluwarsa(item) ? freshKedaluwarsa : masihMati(item) ? tetapMati : freshHidup).push(item);
 
   const active = freshHidup.map((item) => {
     const tercatat = prevByKey.get(K(item)) ?? prevByKeyCI.get(K(item).toLowerCase());
@@ -285,7 +320,7 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
 
   /** Ada sumber kode ini yang gagal ditarik, dan tak satu pun sumbernya terbaca. */
   const sumberGagal = (item) => {
-    const hasil = (item.sources?.length ? item.sources : [item.source]).map((s) => tarikan.get(`${item.game}:${s}`));
+    const hasil = sumberDari(item).map((s) => tarikan.get(`${item.game}:${s}`));
     return hasil.includes(false) && !hasil.includes(true);
   };
 
@@ -333,6 +368,24 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
     addToArchive(item);
   }
 
+  // Catat siapa saja yang memvonis tiap entri arsip: vonis run ini + vonis lama dari
+  // sumber yang gagal ditarik. Vonis lama dari sumber yang terbaca (atau yang sudah
+  // dicabut dari bot) tak diteruskan. "kuota" cuma perkiraan habis, bukan vonis.
+  if (tarikan.size) {
+    const vonisIni = new Map();
+    for (const item of freshArchive) {
+      if (item.expiredBy === "kuota") continue;
+      const v = vonisIni.get(K(item)) ?? new Set();
+      for (const s of item.vonis ?? [item.source]) if (s) v.add(s);
+      vonisIni.set(K(item), v);
+    }
+    for (const [key, item] of archiveByKey) {
+      const v = [...new Set([...(vonisIni.get(key) ?? []), ...(item.vonis ?? []).filter((s) => vonisGagal(item.game, s))])].sort();
+      if (v.length) item.vonis = v;
+      else delete item.vonis;
+    }
+  }
+
   // Kode yang HIDUP LAGI: sempat diarsipkan (hilang dari sumber), lalu muncul
   // kembali di run berikutnya. Entrinya tetap tertinggal di arsip karena arsip
   // di-seed dari prevArchive dan addToArchive cuma menolak MENAMBAH yg aktif —
@@ -350,5 +403,5 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
   // berfungsi; melabelinya expired menyesatkan visitor.
   const aktifCI = new Set(active.map((it) => `${it.game ?? "-"}:${String(it.code ?? "").toLowerCase()}`));
   const arsip = [...archiveByKey.values()].filter((it) => !aktifCI.has(`${it.game ?? "-"}:${String(it.code ?? "").toLowerCase()}`));
-  return { active, archive: arsip, newlyArchived };
+  return { active, archive: arsip, newlyArchived, tetapMati };
 }

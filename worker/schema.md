@@ -27,7 +27,8 @@ Jargon teknis tanpa terjemahan resmi → biarkan satu string (bahasa asli).
       "sourceUrl": "https://hsr.hoyoverse.com/gift"
     }
   ],
-  "archive": [ /* bentuk sama, status:"expired", ada expiredAt. JANGAN dihapus */ ]
+  "archive": [ /* bentuk sama, status:"expired", ada expiredAt. JANGAN dihapus.
+                  vonis: nama sumber yang menyatakannya mati (lihat src/archive.mjs) */ ]
 }
 ```
 Kartu: `data-code-card data-game data-name data-search data-added data-expiry`.
