@@ -3012,3 +3012,32 @@ Catatan AI: Tidak ada kode. Tautan grup untuk push tool dan tombol [R] adalah gr
 
 **Tanpa kode & tanpa catatan (1):** Southwest Florida (berubah +1/−1 baris)
 
+## 2026-12-21 02:05 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Unread · 2856 pemain · [deskripsi](https://www.roblox.com/games/101359896195601/)
+Versi 2026-12-21 02:01 UTC · berubah +16/−9 baris
+  + `New`
+  + `Detective Crew: a monthly membership that includes:`
+  + `2 free hints every day`
+  + `1 free reopen a day for a sealed case`
+  + `and more!`
+  + `Roblox Plus perks:`
+  + `Free video hints: once you've used your daily free hint, you can watch a short video for up to 2 more hints a day.`
+  + `Fixes`
+  + `Fixed progress in the newest cases not saving.`
+  + `Fixed the leaderboard.`
+  + `Fixed Delia's badge number.`
+  + `Fixed Blackwood's accusation screen.`
+  − `Update: Bug Fixes`
+  − `**Message jaseing, if any other bugs are found!**`
+  − `Group Chat: improved syncing so groups stay together on the same case.`
+  − `Pattern locks now work on mobile and tablet.`
+  − `All popups can be closed on every device.`
+  − `Smaller, cleaner app notification badges.`
+  − `Faster loading for photos and characters.`
+  − `Cold Cases available until December 24`
+  − `CODE: UPDATE & LILY | Next Cases: TBA`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang diumumkan; deskripsi hanya memuat membership, perk, perbaikan, dan rencana update.
+
