@@ -3257,3 +3257,26 @@ Versi 2026-12-21 07:16 UTC · berubah +3/−2 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak memuat kode redeem; 'HUGE UPDATE AT 525,000 LIKES' adalah target like, bukan kode.
 
+## 2026-12-21 07:57 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **5JhKp69** · Arise-Shadow Hunt — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Arise-Shadow Hunt · 146 pemain · [deskripsi](https://www.roblox.com/games/115317601829407/)
+Versi 2026-12-21 07:52 UTC · berubah +3/−1 baris
+  + `Update Preview – December 21, 2026 (Code: 5JhKp69)`
+  + `Christmas Event: 2 new fruits, 3 new heroes, 2 new mounts, 2 new weapons`
+  + `Holiday Multiplier: ATK, Gold, and Accessory Luck +50%`
+  − `December 10, 2026 Update （Code: K2D90a）`
+Kode:
+- BARU · **5JhKp69** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### RENPŌ · 5183 pemain · [deskripsi](https://www.roblox.com/games/128197406771552/)
+Versi 2026-12-21 07:52 UTC · berubah +1/−1 baris
+  + `next code at 40000 likes!`
+  − `next code at 20000 likes!`
+Kode:
+- **ALPHARELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 'next code at 40000 likes' adalah target like, bukan kode, sehingga tidak diambil.
+
