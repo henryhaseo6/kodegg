@@ -16,15 +16,16 @@ export const LABEL = "alarm-sumber";
 export const JUDUL = "[ALARM] Sumber kode mobile beku";
 
 /**
- * Game mobile yang semua kode aktifnya ditahan `stale` ≥ minJam.
- * Umur dihitung dari fetchedAt TERBARU (= terakhir kali sumbernya berhasil).
- * @returns {{game:string, nama:string, sejak:string, jam:number, kode:number}[]}
+ * Game mobile yang punya kode aktif tertahan `stale` ≥ minJam: seluruh gamenya
+ * gagal ditarik, atau hanya sumber kode-kode itu (`tarikan`, src/archive.mjs).
+ * Umur dihitung dari fetchedAt TERBARU di antara kode yang tertahan.
+ * @returns {{game:string, nama:string, sejak:string, jam:number, kode:number, asal?:string[]}[]}
  */
 export function gameBeku(codes, { now = Date.now(), minJam = AMBANG_JAM, pensiun = new Set(), nama = {} } = {}) {
   const per = new Map();
   for (const c of codes?.active ?? []) {
     if (!c?.game || pensiun.has(c.game)) continue;
-    const g = per.get(c.game) ?? { stale: 0, total: 0, terakhir: 0 };
+    const g = per.get(c.game) ?? { stale: 0, total: 0, terakhir: 0, asal: new Set() };
     g.total += 1;
     // Dua cara sumber membeku: penarikannya GAGAL (`stale`, sejak tarikan sukses
     // terakhir) atau masih terbaca tapi berhenti menambah kode (`sumberBeku`,
@@ -36,7 +37,10 @@ export function gameBeku(codes, { now = Date.now(), minJam = AMBANG_JAM, pensiun
       // Jenis beku menentukan isi issue: GAGAL ditarik (penyebabnya di log,
       // biasanya 403) atau BERHENTI diperbarui (situsnya terbaca normal, cuma
       // tak menambah kode — tak ada error untuk dicari di log).
-      if (c.stale) g.gagal = true;
+      if (c.stale) {
+        g.gagal = true;
+        for (const s of c.sources?.length ? c.sources : [c.source]) if (s) g.asal.add(s);
+      }
       else g.berhentiDari ??= c.sumberBeku?.sumber ?? "sumber";
     }
     per.set(c.game, g);
@@ -53,7 +57,7 @@ export function gameBeku(codes, { now = Date.now(), minJam = AMBANG_JAM, pensiun
       jam: Math.floor(jam),
       kode: g.stale,
       jenis: g.gagal ? "gagal" : "berhenti",
-      ...(g.gagal ? {} : { sumber: g.berhentiDari }),
+      ...(g.gagal ? { asal: [...g.asal].sort() } : { sumber: g.berhentiDari }),
     });
   }
   return out.sort((a, b) => b.jam - a.jam || a.game.localeCompare(b.game));
@@ -98,11 +102,11 @@ export function isiIssue(beku, { mention = null, runUrl = null } = {}) {
     out.push(
       "### Gagal ditarik",
       "",
-      "| Game | Terakhir berhasil ditarik | Kode tertahan |",
-      "|---|---|---|",
-      ...gagal.map((g) => `| ${g.nama} (\`${g.game}\`) | ${tgl(g.sejak)} | ${g.kode} |`),
+      "| Game | Sumber | Terakhir berhasil ditarik | Kode tertahan |",
+      "|---|---|---|---|",
+      ...gagal.map((g) => `| ${g.nama} (\`${g.game}\`) | ${g.asal?.join(", ") || "?"} | ${tgl(g.sejak)} | ${g.kode} |`),
       "",
-      "Halaman sumbernya tak bisa dibuka, jadi kode game ini tak diperbarui: kode baru tak masuk, notifikasi & video tak jalan. " +
+      "Halaman sumber di atas tak bisa dibuka: kode baru dari sana tak masuk, dan kode yang hanya dicatat di sana ditahan. " +
         "Setelah 14 hari, situs berhenti menampilkannya sebagai aktif (bagian \"belum terverifikasi\" di halaman game).",
       "",
       "Penyebabnya ada di log langkah **Tarik data** (baris `[id-game]`), biasanya HTTP 403 dari situs sumber.",

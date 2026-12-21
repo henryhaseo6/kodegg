@@ -82,6 +82,7 @@ export async function fetchCrimsonwitch({ games, userAgent, log = () => {} }) {
   const expiredItems = [];
   const expired = new Set();
   const covered = new Set();
+  const tarikan = new Map(); // lihat mergeWithPrevious (archive.mjs)
   let failed = 0;
   const now = Date.now();
 
@@ -92,6 +93,7 @@ export async function fetchCrimsonwitch({ games, userAgent, log = () => {} }) {
         try {
           const { items: act, expiredItems: exp } = await fetchOne(id, slug, games[id], userAgent, now);
           covered.add(id);
+          tarikan.set(`${id}:crimsonwitch`, true);
           items.push(...act);
           for (const it of exp) {
             expiredItems.push(it);
@@ -100,10 +102,11 @@ export async function fetchCrimsonwitch({ games, userAgent, log = () => {} }) {
           log(`[${id}] ✓ ${act.length} aktif + ${exp.length} expired dari crimsonwitch`);
         } catch (err) {
           failed += 1;
+          tarikan.set(`${id}:crimsonwitch`, false);
           log(`[${id}] · crimsonwitch gagal: ${err.message}`);
         }
       }),
   );
 
-  return { items, expiredItems, expired, covered, failed };
+  return { items, expiredItems, expired, covered, tarikan, failed };
 }

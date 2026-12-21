@@ -138,6 +138,14 @@ async function main() {
   // itu tak terbaca, hilangnya kode Companions tak berarti apa-apa.
   for (const g of dc.covered) if (keluargaGame(g).some((s) => s !== g && !covered.has(s))) covered.delete(g);
 
+  // …dan per SUMBER: kode yang semua sumbernya gagal ditarik run ini ditahan walau
+  // gamenya ter-cover sumber lain (lihat mergeWithPrevious). `rct` sudah dicabut,
+  // jadi sengaja tanpa `tarikan`: kodenya diarsip, bukan ditahan.
+  const tarikan = new Map([hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt, dc].flatMap((s) => [...(s.tarikan ?? [])]));
+  // Hanya tot.wiki yang menentukan kode aktif ToT (lihat di bawah). Selama ia gagal,
+  // kode yang masih disajikan hoyo-codes pun tersaring, jadi terbacanya hoyo-codes tak berarti.
+  if (tarikan.get("tot:tot.wiki") === false) for (const s of ["hoyo-codes", "HoYoLAB"]) tarikan.delete(`tot:${s}`);
+
   // Urutan penting untuk dedup reward: sumber resmi/live menang atas curated.
   // crimsonwitch tepat setelah API HoYo — reward terstruktur & tanggalnya
   // memperkaya/mengoreksi. zenlesscodes.com (khusus ZZZ) menyusul — sumber info
@@ -324,8 +332,18 @@ async function main() {
     // kode aktif terakhirnya ditahan sbg `stale` selamanya karena gamenya tak
     // pernah masuk `covered` — persis yang menahan 1 kode Guardian Tales tayang
     // 39 hari setelah sumbernya menghapus gamenya.
-    { ci: true, pensiun: PENSIUN_IDS },
+    { ci: true, pensiun: PENSIUN_IDS, tarikan },
   );
+
+  const ditahan = active.filter((c) => c.stale);
+  if (ditahan.length) {
+    const per = new Map();
+    for (const c of ditahan) {
+      const k = `${c.game} (${sumberDari(c).join("+")})`;
+      per.set(k, (per.get(k) ?? 0) + 1);
+    }
+    console.log(`  ⏸ ${ditahan.length} kode ditahan aktif karena sumbernya gagal ditarik: ${[...per].map(([k, n]) => `${k} ${n}`).join(", ")}`);
+  }
 
   const payload = {
     updatedAt: now,

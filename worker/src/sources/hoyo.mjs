@@ -89,6 +89,7 @@ function decorate(id, merged) {
 
 export async function fetchHoyo({ userAgent, log = () => {} }) {
   const covered = new Set(); // game yang SUKSES ditarik (aman untuk diarsipkan)
+  const tarikan = new Map(); // per penyedia, lihat mergeWithPrevious (archive.mjs)
   const items = [];
   let failed = 0;
 
@@ -100,6 +101,7 @@ export async function fetchHoyo({ userAgent, log = () => {} }) {
         providers.map((p) => ({ name: p.name, run: () => p.fetch(p.keys[id], userAgent) })),
       );
 
+      for (const p of providers) tarikan.set(`${id}:${p.label}`, ok.some((r) => r.name === p.name));
       for (const f of down) log(`[${id}] · ${f.name}: ${f.error}, dilewati`);
 
       if (ok.length === 0) {
@@ -141,5 +143,5 @@ export async function fetchHoyo({ userAgent, log = () => {} }) {
     }),
   );
 
-  return { items, covered, failed };
+  return { items, covered, tarikan, failed };
 }

@@ -130,9 +130,9 @@ export async function fetchZenlessCodes({ games, userAgent, log = () => {} }) {
     if (items.length === 0) throw new Error("0 kode aktif — format API berubah?");
     const expired = new Set(expiredItems.map((it) => `${GAME}:${it.code}`));
     log(`[${GAME}] ✓ ${items.length} aktif + ${expiredItems.length} expired dari zenlesscodes.com`);
-    return { items, expiredItems, expired, covered: new Set([GAME]), failed: 0 };
+    return { items, expiredItems, expired, covered: new Set([GAME]), tarikan: new Map([[`${GAME}:${SOURCE}`, true]]), failed: 0 };
   } catch (err) {
     log(`[${GAME}] · zenlesscodes.com gagal: ${err.message}`);
-    return { ...empty, failed: 1 };
+    return { ...empty, tarikan: new Map([[`${GAME}:${SOURCE}`, false]]), failed: 1 }; // tarikan: lihat archive.mjs
   }
 }

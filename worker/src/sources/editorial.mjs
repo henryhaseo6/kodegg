@@ -22,6 +22,7 @@
 
 import { fetchAsBrowser } from "../http.mjs";
 import { decodeEntities } from "../normalize.mjs";
+import { keluargaGame } from "../discord-sumber.mjs";
 
 // Garis bawah diizinkan (Des 2026): kode Epic Seven memakainya (OUR8TH_EPIC,
 // 8TH_ANN, E7WC_STANDTOLAST) dan dulu terbuang diam-diam di sini.
@@ -573,6 +574,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
   const expiredItems = [];
   const expired = new Set();
   const covered = new Set();
+  const tarikan = new Map(); // per situs, lihat mergeWithPrevious (archive.mjs)
   let failed = 0;
   const failedGames = []; // id game yang batal cross-check → dinamai di annotation CI
 
@@ -614,22 +616,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
           }),
         );
         const ok = results.filter(Boolean);
-        // Butuh ≥2 sumber agar cross-check bermakna. <2 → jangan tegaskan aktif
-        // dari satu sumber (over-list bocor). Game tak di-cover → kode lama
-        // dipertahankan worker, tidak diarsipkan massal.
-        // `minSumber` (opsional, per game) menurunkan ambang ini — HANYA untuk
-        // game tanpa sumber kedua yang bisa dijangkau bot, dan sumbernya wajib
-        // membawa tanggal berlaku (endsAt) supaya kode lewat tetap terarsip.
-        const min = cfg.minSumber ?? 2;
-        if (ok.length < min) {
-          failed += 1;
-          failedGames.push(`${id}(${ok.length}/${Object.keys(cfg.sources).length})`);
-          log(`[${id}] · cross-check batal — hanya ${ok.length} sumber OK (butuh ≥${min})`);
-          return;
-        }
-
-        // Hitung suara "aktif" per kode + kumpulkan section expired (union).
-        const votes = hitungSuara(ok);
+        // Kumpulkan section expired (union).
         const expiredUnion = new Set();
         const ejaanMati = new Map(); // HURUF BESAR → ejaan asli dari sumber
         for (const r of ok)
@@ -648,7 +635,35 @@ export async function fetchEditorial({ games, log = () => {} }) {
         const base = { game: id, gameName: meta.name, claimUrl: meta.redeemUrl ?? null, perm: false };
         // URL dipakai dari hasil fetch (game8 URL-nya di-resolve, tak bisa dihitung ulang).
         const urlOf = (site) => ok.find((r) => r.site === site)?.url ?? SITES[site].url?.(cfg.sources[site]) ?? null;
-        const primaryUrl = urlOf(ok[0].site);
+        const primaryUrl = ok.length ? urlOf(ok[0].site) : null;
+
+        // Kode di section Expired sumber mana pun → arsip (database kode mati).
+        for (const k of expiredUnion) {
+          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
+          expired.add(`${id}:${k}`);
+        }
+
+        // Butuh ≥2 sumber agar cross-check bermakna. <2 → jangan tegaskan aktif
+        // dari satu sumber (over-list bocor). Game tak di-cover → kode lama
+        // dipertahankan worker, tidak diarsipkan massal.
+        // `minSumber` (opsional, per game) menurunkan ambang ini — HANYA untuk
+        // game tanpa sumber kedua yang bisa dijangkau bot, dan sumbernya wajib
+        // membawa tanggal berlaku (endsAt) supaya kode lewat tetap terarsip.
+        const min = cfg.minSumber ?? 2;
+        const batal = ok.length < min;
+        // Cross-check batal → daftar aktif situs yang terbaca pun tak dipakai, jadi semua
+        // situsnya dihitung gagal; vonis matinya (di atas) tetap berlaku. Halaman AFK Arena
+        // juga memuat kode Companions (petaPindahLabel), jadi saudaranya ikut dicatat.
+        for (const site of Object.keys(cfg.sources))
+          for (const g of keluargaGame(id)) tarikan.set(`${g}:${site}`, !batal && ok.some((r) => r.site === site));
+        if (batal) {
+          failed += 1;
+          failedGames.push(`${id}(${ok.length}/${Object.keys(cfg.sources).length})`);
+          log(`[${id}] · cross-check batal — hanya ${ok.length} sumber OK (butuh ≥${min})`);
+          return;
+        }
+
+        const votes = hitungSuara(ok); // suara "aktif" per kode
         let nAct = 0;
         for (const [k, v] of votes) {
           // Kode yang cuma disuarakan SATU situs tetap aktif (keputusan pemilik
@@ -679,16 +694,11 @@ export async function fetchEditorial({ games, log = () => {} }) {
           });
           nAct += 1;
         }
-        // Kode di section Expired sumber mana pun → arsip (database kode mati).
-        for (const k of expiredUnion) {
-          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
-          expired.add(`${id}:${k}`);
-        }
 
         covered.add(id);
         log(`[${id}] ✓ ${nAct} aktif (cross-check ${ok.length} sumber: ${ok.map((r) => r.site).join("+")}), ${expiredUnion.size} arsip`);
       }),
   );
 
-  return { items, expiredItems, expired, covered, failed, failedGames };
+  return { items, expiredItems, expired, covered, tarikan, failed, failedGames };
 }

@@ -15,6 +15,12 @@
 // otomatis (biar sumber down tak mengarsipkan massal). Arsip eksplisit tidak
 // kena pengaman ini karena memang ditandai kadaluarsa oleh sumber.
 //
+// "Sukses" dihitung per GAME, dan itu tak cukup untuk game bersumber banyak
+// (21 Des 2026): crimsonwitch gagal dibuka satu run, wiki Infinity Nikki sukses,
+// gamenya terhitung aman, lalu ±20 kode yang HANYA dicatat crimsonwitch diarsip
+// "hilang" padahal berlaku sampai 5 Jan. Karena itu ada lapis kedua per SUMBER,
+// opsi `tarikan`: kode yang semua sumbernya gagal ditarik run ini ikut ditahan.
+//
 // TANGGUNG JAWAB (4) DULU TIDAK ADA, dan itu membuat kode mati bertahan di
 // etalase selama sumbernya belum merapikan tabelnya sendiri. Terlihat 13 Agu
 // 2026 di Wuthering Waves: situs memajang 4 kode aktif padahal cuma
@@ -51,11 +57,15 @@ import { kunciKode } from "./deskripsi-kode.mjs";
  * @param {Set<string>} [opts.pensiun] id game PENSIUN — sumbernya sudah tak ada
  *   sama sekali, jadi "gagal ditarik" bukan lagi keadaan sementara.
  * @param {string}   now           ISO timestamp run ini
+ * @param {Map<string,boolean>} [opts.tarikan] "game:sumber" → true (terbaca,
+ *   jadi hilangnya kode dari sana bermakna) / false (gagal ditarik). Sumber
+ *   tanpa entri tak ikut menentukan: pelengkap (Discord, YouTube), wiki basi,
+ *   dan sumber yang sudah dicabut. Jalur Roblox tak memakainya.
  * @param {{ci?: boolean}} opt       ci=true → kunci kode case-INsensitive (jalur
  *   mobile/gacha: sumber menulis kode sama dg kapitalisasi beda). JANGAN untuk
  *   Roblox — di sana kapitalisasi bagian dari kode. Lihat codeKey di normalize.
  */
-export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set(), tenggangHilangMs = 0 } = {}) {
+export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set(), tenggangHilangMs = 0, tarikan = new Map() } = {}) {
   const K = (item) => codeKey(item, ci);
   const prevActive = prev.active ?? [];
   const prevArchive = prev.archive ?? [];
@@ -273,6 +283,12 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
     }
   }
 
+  /** Ada sumber kode ini yang gagal ditarik, dan tak satu pun sumbernya terbaca. */
+  const sumberGagal = (item) => {
+    const hasil = (item.sources?.length ? item.sources : [item.source]).map((s) => tarikan.get(`${item.game}:${s}`));
+    return hasil.includes(false) && !hasil.includes(true);
+  };
+
   // (3) Arsip otomatis: kode aktif sebelumnya yang kini hilang.
   for (const item of prevActive) {
     const key = K(item);
@@ -289,8 +305,9 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
       addToArchive({ ...item, expiredBy: "pensiun" });
       continue;
     }
-    if (!covered.has(item.game)) {
-      // Sumber game ini gagal ditarik → hilangnya tak bermakna. Pertahankan.
+    if (!covered.has(item.game) || sumberGagal(item)) {
+      // Sumber game ini (atau semua sumber kode ini) gagal ditarik → hilangnya
+      // tak bermakna. Pertahankan.
       //
       // KECUALI endsAt-nya sudah lewat. Pengaman ini melindungi kode yang
       // nasibnya TAK DIKETAHUI karena sumber down; kode yang waktu berakhirnya
