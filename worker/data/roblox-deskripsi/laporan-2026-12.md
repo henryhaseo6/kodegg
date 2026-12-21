@@ -3228,3 +3228,19 @@ Kode:
 
 **Tanpa kode & tanpa catatan (1):** Pixel Zombie Arena (game baru dipantau / potret pertama)
 
+## 2026-12-21 06:59 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SecretCode** · Kamehameha Simulator — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **LikeForUpdates** · Kamehameha Simulator — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **Play30MinsForPet** · Kamehameha Simulator — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Kamehameha Simulator · 6 pemain · [deskripsi](https://www.roblox.com/games/15154513235/)
+Versi 2026-12-21 06:52 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **SecretCode** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **LikeForUpdates** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **Play30MinsForPet** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Ketiga kode diambil dari baris 'Use codes:'. Hadiah tidak disebut untuk kode-kode ini, jadi kolom hadiah dikosongkan. Daftar Ignore Tags bukan kode.
+

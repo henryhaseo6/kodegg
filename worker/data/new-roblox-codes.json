@@ -1,20 +1,35 @@
 {
-  "generatedAt": "2026-12-21T06:38:14.580Z",
+  "generatedAt": "2026-12-21T06:52:17.220Z",
   "codes": [],
   "bulkGames": [
     {
-      "game": "pixel-zombie-arena",
-      "count": 7,
+      "game": "kamehameha-simulator",
+      "count": 14,
       "fresh": []
     },
     {
-      "game": "the-pran",
-      "count": 15,
+      "game": "knife-for-animals",
+      "count": 0,
       "fresh": []
     },
     {
-      "game": "toilet-masters-tower-defense",
-      "count": 4,
+      "game": "tukang-parkir-simulator",
+      "count": 0,
+      "fresh": []
+    },
+    {
+      "game": "blast-through-buildings",
+      "count": 0,
+      "fresh": []
+    },
+    {
+      "game": "drop-an-egg-to-the-core",
+      "count": 0,
+      "fresh": []
+    },
+    {
+      "game": "build-a-mosque",
+      "count": 0,
       "fresh": []
     }
   ]
