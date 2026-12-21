@@ -3346,3 +3346,15 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Cook & Sell (berubah +1/−0 baris)
 
+## 2026-12-21 12:22 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Pa Deliber · 642 pemain · [deskripsi](https://www.roblox.com/games/115305706413475/)
+Versi 2026-12-21 12:14 UTC · berubah +2/−2 baris
+  + `Be the best Delivery Rider in the city! Go On Duty, accept orders on your phone, pick up food or parcels then deliver fast for Cash and 5-st`
+  + `🏍️ Ride a Bicycle to Motorcycle`
+  − `Be the best rider in the city! Go On Duty, accept orders on your phone, pick up food from JOLLIMKEH, CHOWKYUT, BURGERDRIN & MCDLODS or parce`
+  − `🏍️ Ride a Bicycle to`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem; hanya fitur game dan ajakan like serta favorite.
+
