@@ -177,7 +177,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
     "https://rocodes.gg/codes/contoh": rocodes("Contoh", 77, 7, [["LAMA1", null], ["LAMA2", null]]),
     "https://beebom.com/contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["SATUSITUS", "x"], ["RAGU1", "x"]]),
     "https://techwiser.com/roblox-contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"]], ["RAGU1"]),
-    "https://gamerant.com/contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["RAGU1", "x"]]),
+    "https://www.pockettactics.com/contoh/codes": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["RAGU1", "x"]]),
   };
   // Discord resmi: masa berlaku yang sudah lewat menang atas Beebom; yang masih berlaku menguatkannya.
   const dc = (code, jamLalu, endsAt = null) => ({ id: code, waktu: new Date(T0 - jamLalu * JAM).toISOString(), game: ID, platform: "roblox", server: "Ninja Tiruan #codes", cuplikan: code, kode: [{ code, reward: null, ...(endsAt ? { endsAt } : {}) }] });

@@ -28,7 +28,7 @@ const SAMA = { Beebom: "beebom", "Pocket Tactics": "pockettactics" };
 
 // Kelompok di halaman Sumber. Yang tak terdaftar = "pencatat" (tetap ter-kredit).
 const RESMI = new Set(["Discord resmi", "YouTube", "HoYoLAB", "HoYoverse", "Wuthering Waves"]);
-const MEDIA = new Set(["beebom", "destructoid", "dexerto", "game8", "gameguide", "memuplay", "pocketgamer", "pockettactics", "progameguides", "Techwiser", "PCGamesN", "Game Rant"]);
+const MEDIA = new Set(["beebom", "destructoid", "dexerto", "game8", "gameguide", "memuplay", "pocketgamer", "pockettactics", "progameguides", "Techwiser"]);
 const kelompok = (k) => (RESMI.has(k) ? "resmi" : MEDIA.has(k) ? "media" : "pencatat");
 
 // Nama tampilan yang lebih rapi untuk sumber yang dikenal (opsional).
@@ -56,8 +56,6 @@ const URL_OVERRIDE = {
   wiki: "https://www.fandom.com",
   "ennead.cc": "https://ennead.cc",
   Techwiser: "https://techwiser.com",
-  PCGamesN: "https://www.pcgamesn.com",
-  "Game Rant": "https://gamerant.com",
 };
 
 function homepage(url) {
