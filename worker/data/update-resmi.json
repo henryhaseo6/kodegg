@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T23:05:35.100Z",
+ "updatedAt": "2026-12-21T00:11:28.265Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3430,6 +3430,21 @@
   ],
   "tlon": [
    {
+    "id": "1584360662883238051",
+    "waktu": "2026-12-20T23:46:37.566Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1584356382751203468",
+    "jenis": "event",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Event Borage kembali",
+     "en": "Borage is back event"
+    },
+    "isi": {
+     "id": "Event Borage berlangsung dari 21 Desember 2026 pukul 05:00 sampai 24 Desember 2026 pukul 23:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "The Borage event runs from 21 December 2026 at 05:00 until 24 December 2026 at 23:59 (server time). The event does not apply to all servers."
+    }
+   },
+   {
     "id": "1583881401873203476",
     "waktu": "2026-12-19T16:00:21.518Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1583876654835572846",
@@ -3457,20 +3472,6 @@
     "isi": {
      "id": "Event Holy Flower Fairy Selection Pool berlangsung dari 18 Desember 2026 00:00 sampai 24 Desember 2026 23:59 (waktu server). Scarlet Bloom, Nightshade, Peony, dan Poinsettia hadir di event ini. Event tidak berlaku di semua server.",
      "en": "The Holy Flower Fairy Selection Pool runs from December 18, 2026 00:00 to December 24, 2026 23:59 (server time). Scarlet Bloom, Nightshade, Peony, and Poinsettia are featured in this event. The event does not apply to all servers."
-    }
-   },
-   {
-    "id": "1584115812271263887",
-    "waktu": "2026-12-18T02:19:00.612Z",
-    "url": "https://discord.com/channels/961211379472293908/961502735050629120/1583307567868940339",
-    "jenis": "update",
-    "judul": {
-     "id": "Patch mingguan 22/12: perbaikan skill Flower Fairy Peony",
-     "en": "Weekly patch 22/12: Flower Fairy Peony skill fix"
-    },
-    "isi": {
-     "id": "Skill Lv. 5 Flower Fairy Peony yang tampil terkunci setelah 13 Stars sudah diperbaiki, dan beberapa bug serta masalah lokalisasi kecil juga diperbaiki.",
-     "en": "The Lv. 5 skill of Flower Fairy Peony, which showed as locked after reaching 13 Stars, is fixed, along with some minor bugs and localization issues."
     }
    }
   ],
@@ -4317,6 +4318,7 @@
   "1584293245838426224": "07c3a801074f",
   "1583302938133511859": "8c08fdd73e30",
   "1583881672410214645": "10cabc0ca2f6",
-  "1584337228032205948": "f28edf482b34"
+  "1584337228032205948": "f28edf482b34",
+  "1584360662883238051": "3b8d54ceac60"
  }
 }
