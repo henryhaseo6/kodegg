@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:45:09.295Z",
+ "updatedAt": "2026-12-21T07:11:52.161Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1596,6 +1596,36 @@
     "isi": {
      "id": "Season 2 menambahkan kelas Arcanist, dungeon baru, Relic Weapons, serta sistem Parry dan Stamina untuk PvP.",
      "en": "Season 2 adds the Arcanist class, a new Dungeon, Relic Weapons, and Parry and Stamina systems for PvP."
+    }
+   }
+  ],
+  "gov": [
+   {
+    "id": "1584467161018269746",
+    "waktu": "2026-12-21T06:49:55.721Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462910334173185",
+    "jenis": "event",
+    "judul": {
+     "id": "Co-Op Battle melawan Kraken dimulai",
+     "en": "Co-Op Battle against Kraken has started"
+    },
+    "isi": {
+     "id": "Co-Op Battle melawan Kraken sudah dimulai dan berlangsung sampai 20 Dec, 23:59 (UTC+9). Ikuti lewat Lobby, Event, Coordinated Operation.",
+     "en": "The Co-Op Battle against Kraken has started and runs until 20 Dec, 23:59 (UTC+9). Join via Lobby, Event, Coordinated Operation."
+    }
+   },
+   {
+    "id": "1584467160372084809",
+    "waktu": "2026-12-21T06:49:52.756Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462897898070016",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 16 Desember: perbaikan Champion Arena dan dekorasi profil",
+     "en": "December 16 Update: Champion Arena and profile decoration fixes"
+    },
+    "isi": {
+     "id": "Perbaikan sementara Champion Arena: setiap Squad harus berisi lima Nikkes sebelum formasi bisa disimpan, dan slot kosong diisi berurutan dari slot pertama saat battle dimulai. Masalah dekorasi profil saat TRACING THE STARS Special Sticker VI dipakai dengan Texture Quality Basic Quality juga sudah diperbaiki.",
+     "en": "Temporary Champion Arena fix: each Squad must have five Nikkes before its formation can be saved, and empty slots are filled in order from the first slot when battle starts. The profile decoration issue with TRACING THE STARS Special Sticker VI under Basic Quality texture setting is also fixed."
     }
    }
   ],
@@ -4560,6 +4590,14 @@
   "1584457190289313854": "e7a2140b97b0",
   "1584460415277203630": "2fa000d85d0f",
   "1584460491797958758": "869664327bcc",
-  "1584461668677863337": "0798fd985fd6"
+  "1584461668677863337": "0798fd985fd6",
+  "1584467160040870040": "077a1f87048d",
+  "1584467163811418122": "b35a54c35be5",
+  "1584467160372084809": "0f917d8e7413",
+  "1584467161466933510": "40bffab7589f",
+  "1584467165543923725": "56d6e690bf98",
+  "1584467161018269746": "824816c2396a",
+  "1584465980950843503": "9329560fcfc0",
+  "1584465377901940899": "71b51f302f48"
  }
 }
