@@ -472,7 +472,9 @@ const WIKI_CONFIGS = {
 
 export const WIKI_IDS = Object.keys(WIKI_CONFIGS);
 /** Alamat wiki satu game, untuk site/scripts/ambil-ikon-hadiah.mjs. */
-export const hostWiki = (game) => WIKI_CONFIGS[game]?.host ?? null;
+// Wiki yang tak punya halaman kode, jadi cuma dipakai untuk ikonnya.
+const WIKI_IKON = { nte: "neverness-to-everness.fandom.com" };
+export const hostWiki = (game) => WIKI_CONFIGS[game]?.host ?? WIKI_IKON[game] ?? null;
 
 /**
  * Baris halaman riwayat → kode yang sudah pasti mati: punya tanggal habis yang lewat (+1 hari), dan tak sedang aktif di

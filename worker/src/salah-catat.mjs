@@ -6,6 +6,8 @@ const SALAH_CATAT = {
   // Hamsters), dicatat redeem-code-tracker juga di game ini. Arsip AFK Journey tetap memuatnya.
   tlon: ["Launch", "Open", "Type", "Enjoy", "CourageAndFriendship", "HALLOWEEN2026"],
   isekai: ["Open", "Select", "Paste", "Enjoy"],
+  // Salinan 504980102FKGOVNS yang angka depannya hilang (hadiahnya sama; kode aslinya habis 13 Mei 2026). Dicatat satu situs.
+  nte: ["04980102FKGOVNS"],
   // "Crates" & "REVERT2 achievements" = potongan kalimat; LAYERS100K = salah ketik PLAYERS100K (hadiah dan tanggalnya
   // sama persis). Dicocokkan dengan 190 kode di #announcements resminya, 20 Des 2026.
   "attack-on-titan-revolution": ["Crates", "REVERT2 achievements", "LAYERS100K"],
