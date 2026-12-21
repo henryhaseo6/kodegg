@@ -3075,3 +3075,77 @@ Versi 2026-12-21 06:01 UTC · berubah +0/−2 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya berisi ajakan bergabung ke komunitas tanpa kode redeem yang ditulis.
 
+## 2026-12-21 06:24 UTC — API (claude-haiku-5-5)
+Dibaca 23 deskripsi · 12 kode · 12 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **PRESENT** · Bike Engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE3** · chessbox — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHESSPASS** · chessbox — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SPECTATE** · chessbox — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NOCLIP** · chessbox — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYXMAS** · eat-1-million-cookies — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **Launch** · Flood a House — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **LITTLEGIFT** · Operation Z-Day — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HAPPYHOLIDAYS** · Operation Z-Day — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ILIKEZOMBIES** · Operation Z-Day — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **70KEVENT** · Operation Z-Day — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ALPHARELEASE** · RENPŌ — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Bike Engine · 10783 pemain · [deskripsi](https://www.roblox.com/games/127201779012941/)
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **PRESENT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah hanya disebut 'a free reward' secara umum, jadi kolom hadiah dikosongkan.
+
+### chessbox · 0 pemain
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **UPDATE3** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CHESSPASS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SPECTATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NOCLIP** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Daftar kode di bawah judul CODES tanpa hadiah yang disebutkan.
+
+### cross-country · 0 pemain
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Kode hanya disebut akan ada di komunitas, tidak ditulis di deskripsi.
+
+### eat-1-million-cookies · 0 pemain
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **MERRYXMAS** — hadiah: a GIFT — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Flood a House · 8330 pemain · [deskripsi](https://www.roblox.com/games/137903283126131/)
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **Launch** — hadiah: 25 Gems — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Operation Z-Day · 10061 pemain · [deskripsi](https://www.roblox.com/games/137591092988284/)
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **LITTLEGIFT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **HAPPYHOLIDAYS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **ILIKEZOMBIES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **70KEVENT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Tanda [NEW!] dibuang karena merupakan penanda, bukan bagian kode. Hadiah per kode tidak disebutkan.
+
+### RENPŌ · 5918 pemain · [deskripsi](https://www.roblox.com/games/128197406771552/)
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **ALPHARELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 'next code at 20000 likes' adalah target like, bukan kode.
+
+### roll-a-username · 0 pemain
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Teks hanya menyebut adanya codes tanpa menuliskan kodenya.
+
+### tale-of-cultivation · 0 pemain
+Versi 2026-12-21 06:12 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut 'codes' di server komunitas tanpa menuliskan kode apa pun, jadi tidak ada kode yang diambil.
+
+**Tanpa kode & tanpa catatan (14):** Bed Brawl (game baru dipantau / potret pertama) · Build an AI (game baru dipantau / potret pertama) · Burn Every Pixel (game baru dipantau / potret pertama) · Chop a Tree and Grow an Egg (game baru dipantau / potret pertama) · Dig the Desert! (game baru dipantau / potret pertama) · Find The Anomaly (game baru dipantau / potret pertama) · For Glory (game baru dipantau / potret pertama) · Grow Wings! (game baru dipantau / potret pertama) · Half Punch (game baru dipantau / potret pertama) · Link Start (game baru dipantau / potret pertama) · My Pho Restaurant (game baru dipantau / potret pertama) · Roll for Cars (game baru dipantau / potret pertama) · Shinobi Origins (game baru dipantau / potret pertama) · Snipe For Animals (game baru dipantau / potret pertama)
+

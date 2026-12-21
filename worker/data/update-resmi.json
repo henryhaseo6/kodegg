@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:21:27.030Z",
+ "updatedAt": "2026-12-21T06:24:37.311Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2945,6 +2945,22 @@
     }
    }
   ],
+  "roll-for-cars": [
+   {
+    "id": "1582753251877574152",
+    "waktu": "2026-12-16T13:36:21.381Z",
+    "url": "https://www.roblox.com/events/4780084100203676259",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2.1: Auto-Merge dan peningkatan kualitas hidup",
+     "en": "Update 2.1: Auto-Merge and quality-of-life improvements"
+    },
+    "isi": {
+     "id": "Auto-Merge menggabungkan mobil secara berkelompok saat bermain dan terbuka di Rebirth 1. Parkir bertambah 9 lantai gratis dengan 572 ruang, dan 2x Faster Garage Game Pass kini terlihat.",
+     "en": "Auto-Merge combines cars in batches while you play, unlocking at Rebirth 1. Parking adds 9 free floors with 572 spaces, and the 2x Faster Garage Game Pass is now visible."
+    }
+   }
+  ],
   "roll-your-heroes": [
    {
     "id": "1581709797194147710",
@@ -4518,6 +4534,11 @@
   "1584443263794810943": "8b0ed217df9c",
   "1584448118873653426": "a3b98d634be6",
   "1584455254496518177": "82e7f02dba8a",
-  "1584455028398227558": "9a2390409ff5"
+  "1584455028398227558": "9a2390409ff5",
+  "1583891686134890568": "f108e8c73c49",
+  "1582753251877574152": "9554e78811ac",
+  "1583861704725370765": "c98df7805f02",
+  "1583891879777928029": "887d8c150fe3",
+  "1583967198161403073": "6684d8770332"
  }
 }
