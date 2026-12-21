@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:06:34.733Z",
+ "updatedAt": "2026-12-21T18:12:47.011Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -40,6 +40,22 @@
      "jenis": "berubah",
      "kutipan": "NEW CODE at 500K Likes 💫 ⭐ NEW CODE at 2M Favorites ⭐",
      "alasan": "Catatan menyebut target kode di 450K Likes dan 1.5M Favorites, tapi deskripsi game sekarang menyebut 500K Likes dan 2M Favorites."
+    }
+   ]
+  },
+  {
+   "id": "1584628658633445537",
+   "game": "attack-on-titan-revolution",
+   "waktu": "2026-12-21T17:44:18.981Z",
+   "url": "https://discord.com/channels/1035306790222561414/1156739290374619157/1584627592382775418",
+   "poin": [
+    {
+     "no": "angka10.6",
+     "bagian": "Cara kerja Waves",
+     "teks": "Shards: 25.000 Gold menjadi 1 Shard. Bonusnya 50 di wave 11, 75 di wave 21, 125 di wave 31, 250 di wave 41, dan 500 di wave 51.",
+     "jenis": "berubah",
+     "kutipan": "Shard milestones are now given every 5 waves up to wave 100 (after clearing the wave)",
+     "alasan": "Catatan bilang bonus Shard cuma di wave 11, 21, 31, 41, dan 51, sekarang tiap 5 wave sampai wave 100."
     }
    ]
   }
@@ -106,6 +122,9 @@
   "1584580188858097715": "61be2c653cb7",
   "1584579910259970152": "7e246f166726",
   "1584597441825611857": "10512b2ea39a",
-  "1584602048756981862": "f6a2d74e47e0"
+  "1584602048756981862": "f6a2d74e47e0",
+  "1584628658633445537": "6ce39a00715f",
+  "1584617384763727905": "5fb57624fab3",
+  "1584617558810566791": "3f5c4696f5fb"
  }
 }

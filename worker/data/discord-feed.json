@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:01:14.235Z",
+ "updatedAt": "2026-12-21T18:01:16.220Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,9 +27,9 @@
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584500751160447097",
-  "1584114733475438642": "1584603011953590294",
+  "1584114733475438642": "1584628658633445537",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584590047242494065"
+  "1584487925129805874": "1584629532915273860"
  },
  "pesan": [
   {
@@ -6743,6 +6743,93 @@
    "kandidat": [],
    "cuplikan": "Fixed now btw!",
    "ai": true
+  },
+  {
+   "id": "1584617384763727905",
+   "waktu": "2026-12-21T16:53:10.079Z",
+   "game": "shinobi-origins",
+   "platform": "roblox",
+   "server": "Shinobi Origins",
+   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1584614720474980393",
+   "channelAsal": "Shinobi Origins #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone # 🎉 **60,000 MEMBERS! THANK YOU ALL!** 🇺🇸 We want to take a moment to thank everyone who has been with us since the very beginning, supporting us and helping us make both the server and the game better every single day. ❤️ We're incredibly happy with everything we've",
+   "ai": true
+  },
+  {
+   "id": "1584617519509930075",
+   "waktu": "2026-12-21T16:17:46.178Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1584605812188516373",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Members 15001",
+   "ai": true
+  },
+  {
+   "id": "1584617558810566791",
+   "waktu": "2026-12-21T16:18:05.048Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1584605891335032935",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "THANk YOU ALL FOR THE SUPPORT ❤️🫡",
+   "ai": true
+  },
+  {
+   "id": "1584628658633445537",
+   "waktu": "2026-12-21T17:44:18.981Z",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156739290374619157/1584627592382775418",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "## Wave Changes: - Increased the chances of any Epic+ cosmetic showing up in the \"Waves\" Market - Shard milestones are now given every 5 waves up to wave 100 (after clearing the wave) - Lowered the rate at which Gold turns into Shards at the end of a run - (Gem rewards are unchan",
+   "ai": true
+  },
+  {
+   "id": "1584629306532040736",
+   "waktu": "2026-12-21T17:51:07.666000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Zynapse Studio #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584629451831119873",
+   "waktu": "2026-12-21T17:51:42.308000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Zynapse Studio #codes",
+   "kandidat": []
+  },
+  {
+   "id": "1584629532915273860",
+   "waktu": "2026-12-21T17:52:01.640000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Zynapse Studio #updates",
+   "kandidat": []
   }
  ]
 }

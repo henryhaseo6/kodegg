@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:06:34.732Z",
+ "updatedAt": "2026-12-21T18:12:47.009Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -646,14 +646,6 @@
     "judul": "CHRISTMAS",
     "mulai": "2026-12-25T05:00:14.099Z",
     "akhir": "2026-12-25T07:00:14.099Z"
-   }
-  ],
-  "blair": [
-   {
-    "id": "4512995129067438667",
-    "judul": "Season 1's Results",
-    "mulai": "2026-12-21T18:00:19.523Z",
-    "akhir": "2026-12-25T18:00:19.523Z"
    }
   ],
   "blast-through-buildings": [
@@ -1499,19 +1491,19 @@
   "ghost-driver": [
    {
     "id": "1048771746173420098",
-    "judul": "Holiday Drop 2 of 3",
+    "judul": "Holiday Drop 1 of 3",
     "mulai": "2026-12-24T16:00:05.967Z",
     "akhir": "2026-12-24T17:00:05.967Z"
    },
    {
     "id": "2966422829351961248",
-    "judul": "Holiday Drop 3 of 3",
+    "judul": "Holiday Drop 2 of 3",
     "mulai": "2026-12-25T16:00:10.719Z",
     "akhir": "2026-12-25T17:00:10.719Z"
    },
    {
     "id": "7387296370079695426",
-    "judul": "Holiday Drop 1 of 3",
+    "judul": "Holiday Drop 3 of 3",
     "mulai": "2026-12-26T16:00:05.967Z",
     "akhir": "2026-12-26T17:00:05.967Z"
    }
@@ -1596,8 +1588,8 @@
    {
     "id": "236168109015302743",
     "judul": "World 7",
-    "mulai": "2026-12-21T18:05:51.804Z",
-    "akhir": "2026-12-28T21:40:51.804Z"
+    "mulai": "2026-12-31T19:05:51.804Z",
+    "akhir": "2027-01-12T21:40:51.804Z"
    }
   ],
   "growagarden": [
@@ -1864,6 +1856,14 @@
     "judul": "CHRISTMAS DAY",
     "mulai": "2026-12-26T16:30:05.938Z",
     "akhir": "2026-12-26T17:00:05.938Z"
+   }
+  ],
+  "knife-vs-gun-duels": [
+   {
+    "id": "5407840639859688016",
+    "judul": "CRAFTING!",
+    "mulai": "2026-12-24T19:00:54.571Z",
+    "akhir": "2026-12-31T19:00:54.571Z"
    }
   ],
   "last-stop": [
@@ -2709,8 +2709,8 @@
   "simple-drift": [
    {
     "id": "5420410209952727725",
-    "judul": null,
-    "mulai": "2026-12-25T12:00:50.908Z",
+    "judul": "CHRISTMAS WEEK UPDATE",
+    "mulai": "2026-12-22T12:00:50.908Z",
     "akhir": "2027-01-02T04:59:50.908Z"
    },
    {
@@ -2718,14 +2718,12 @@
     "judul": "CHRISTMAS LIMITED DROP",
     "mulai": "2026-12-26T00:00:01.144Z",
     "akhir": "2026-12-29T00:00:01.144Z"
-   }
-  ],
-  "skibi-defense": [
+   },
    {
-    "id": "8891638420500251256",
-    "judul": "Day 1",
-    "mulai": "2026-12-21T18:00:26.972Z",
-    "akhir": "2026-12-22T17:59:26.972Z"
+    "id": "4905521658101629584",
+    "judul": "NEW YEAR'S DROP",
+    "mulai": "2026-12-31T23:00:30.202Z",
+    "akhir": "2027-01-04T04:59:30.202Z"
    }
   ],
   "sky-fighters": [
