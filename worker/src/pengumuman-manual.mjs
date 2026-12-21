@@ -107,6 +107,23 @@ export const PENGUMUMAN_MANUAL = [
     teks: "NEW CODE: BOB (x5 Strength + x2 Cash for 20 min)", kode: [{ code: "BOB", reward: "x5 Strength + x2 Cash for 20 minutes" }] },
   { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-19T15:11:24Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1583864334776279042", dariTeks: true,
     teks: "CODE: `CHRISTMAS` → x3 Strength + x3 Cash for 10 min!", kode: [{ code: "CHRISTMAS", reward: "x3 Strength + x3 Cash for 10 minutes" }] },
+  // Snipe For Animals — semua kode di #codes (ekspor pemilik situs 21 Des 2026). Developer mengedit pesannya jadi "(EXPIRED)"
+  // begitu kodenya mati. `berlaku`: 24 jam dan 1 jam dari teksnya, selain itu jam pesannya diedit. LUCKYY111, LUCKYY123,
+  // BOTH123, dan RAINBOWEGG123 di situs lain tak pernah ada di channel ini.
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-11-28T15:01:16Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1576251639164047421", dariTeks: true, berlaku: "2026-11-29T15:01:16Z",
+    teks: "(EXPIRED) 24 HRS CODE\n`CRIMSON` → 1 Lucky Snipe!", kode: [{ code: "CRIMSON", reward: "1 Lucky Snipe" }] },
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-11-29T15:11:41Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1576616651212849225", dariTeks: true,
+    teks: "FREE 2X TRAINING\n`R4NG3` → 2x Training for 5 min!", kode: [{ code: "R4NG3", reward: "2x Training for 5 minutes" }] },
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-11-29T15:14:39Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1576617394703437856", dariTeks: true, berlaku: "2026-12-08T13:22:00Z",
+    teks: "(EXPIRED) FREE 2X MONEY\n`WINTERISCOMING` → 2x Money for 5 min!", kode: [{ code: "WINTERISCOMING", reward: "2x Money for 5 minutes" }] },
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-02T13:19:51Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1577675669545029673", dariTeks: true, berlaku: "2026-12-02T14:19:51Z",
+    teks: "(EXPIRED) 1HR FREE LUCKY SNIPE\n`100KCCU` → One Lucky Snipe!", kode: [{ code: "100KCCU", reward: "1 Lucky Snipe" }] },
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-08T13:21:51Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1579850502383075470", dariTeks: true, berlaku: "2026-12-15T11:29:00Z",
+    teks: "(EXPIRED) FREE 2X MONEY\n`GOBLINS12` → 2x Money for 5 min!", kode: [{ code: "GOBLINS12", reward: "2x Money for 5 minutes" }] },
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-15T11:29:48Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1582359017408168039", dariTeks: true, berlaku: "2026-12-19T16:20:00Z",
+    teks: "(EXPIRED) FREE 2X MONEY\n`NEWZONE` → 2x Money for 5 min!", kode: [{ code: "NEWZONE", reward: "2x Money for 5 minutes" }] },
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-19T10:10:00Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1583788485838512245", dariTeks: true,
+    teks: "FREE 2X TRAINING\n`KING` → 2x Training for 5 min!", kode: [{ code: "KING", reward: "2x Training for 5 minutes" }] },
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.
