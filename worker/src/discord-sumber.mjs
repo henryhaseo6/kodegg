@@ -187,9 +187,9 @@ export const SERVER_RESMI = [
   { guildId: "950244160684834837", game: "endfield", platform: "mobile", server: "Arknights: Endfield Official", invite: "https://discord.gg/akendfield" },
   { guildId: "1123003699644596285", game: "crk", platform: "mobile", server: "CookieRun: Kingdom", invite: "https://discord.gg/crkingdomen" },
   { guildId: "1504750596933030000", game: "evernight", platform: "mobile", server: "Ever Night", invite: "https://discord.com/invite/5cJWYEj5wE", komunitas: true },
-  // Shinobi Origins (21 Des 2026): undangan dari artikel Beebom, nama server sama dan 58 ribu anggota, tapi belum
-  // ada bukti dari sisi Roblox (tautan sosial game butuh login). Cabut `komunitas` begitu tautannya dicocokkan.
-  { guildId: "1572328438461890660", game: "shinobi-origins", platform: "roblox", server: "Shinobi Origins", invite: "https://discord.com/invite/tYw7p7a5P7", komunitas: true },
+  // Shinobi Origins (21 Des 2026): pesan di #official-links server ini menautkan place 134359460940511 dan grup Roblox
+  // 175661976, sama persis dengan game & pembuatnya di API Roblox. #codes bukan channel pengumuman (tak bisa di-Follow).
+  { guildId: "1572328438461890660", game: "shinobi-origins", platform: "roblox", server: "Shinobi Origins", invite: "https://discord.com/invite/tYw7p7a5P7" },
 ];
 
 /** guildId → entri server resmi. */
@@ -200,7 +200,14 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-export const KANAL_ASAL = {};
+const SHINOBI = "1572328438461890660"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+export const KANAL_ASAL = {
+  "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
+  "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
+  "1572407869205385388": { guildId: SHINOBI, nama: "announcements" },
+  "1572434300400304138": { guildId: SHINOBI, nama: "change-logs" },
+  "1572414035448561786": { guildId: SHINOBI, nama: "official-links" },
+};
 
 /**
  * Semua game KodeGG yang berbagi satu server resmi dengan `game` (server
