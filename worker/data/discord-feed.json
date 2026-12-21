@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T12:13:39.506Z",
+ "updatedAt": "2026-12-21T12:42:07.879Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,7 +27,7 @@
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584500751160447097",
-  "1584114733475438642": "1584506969291759721",
+  "1584114733475438642": "1584549175335329813",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584536616905482353"
  },
@@ -5125,7 +5125,7 @@
    "kandidat": [
     {
      "kode": "25KLIKES",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "Code: **25KLIKES** (lasts 4 days) Next code at 35K likes!",
@@ -6251,35 +6251,14 @@
    "server": "Anime Crusaders X",
    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
    "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [
-    {
-     "code": "CHRISTMASSPIRITRUKIA",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
-   "gambar": 1,
+   "kode": [],
+   "dihapus": true,
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "CHRISTMASSPIRITRUKIA",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "# Snowflake Currency boost To help out with the grind we've activated a **70%** currency boost that's only available for the next 4 days Use Code: `CHRISTMASSPIRITRUKIA` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders ||@everyone || [❄️CHRISTMAS🎁] Anime C",
-   "gambarSejak": "2026-12-21T09:01:24.830Z",
-   "ai": true,
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-21T09:17:26.603Z",
-    "gambar": 1,
-    "jejak": [
-     "AUNUUMEO",
-     "CRUSADERS"
-    ]
-   }
+   "kandidat": [],
+   "cuplikan": "",
+   "gambar": 1,
+   "gambarSejak": "2026-12-21T12:42:07.855Z"
   },
   {
    "id": "1584495442719146086",
@@ -6290,12 +6269,11 @@
    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490767651705044",
    "channelAsal": "Anime Crusaders X #announcements",
    "kode": [],
+   "dihapus": true,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!",
-   "ai": true,
-   "dihapus": true
+   "cuplikan": ""
   },
   {
    "id": "1584498021595615296",
@@ -6481,6 +6459,94 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/HonkaiImpact3rd/status/2134967115174027669 Happy birthday, Griseo! Griseo's Gift: JQSMMXE5TO ※ Griseo's Gift Validity: Today ~ 23:59, JAN 20, 2027 (UTC+8) #GriseoBirthdayParty #Griseo #HonkaiImpact3rd ``💖50 🔁16``"
+  },
+  {
+   "id": "1584548785785147487",
+   "waktu": "2026-12-21T12:04:53.276Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584542172424831029",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The restocked items already got sold, due to ppl using autoclicker and all. And for the visuals you see like the units remaining, it's cuz the counters don't update every second",
+   "ai": true
+  },
+  {
+   "id": "1584548821029883919",
+   "waktu": "2026-12-21T12:05:07.145Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584542230595768362",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "It's just common sense not everyone will get it 😂",
+   "ai": true
+  },
+  {
+   "id": "1584548864080347187",
+   "waktu": "2026-12-21T12:08:55.732Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584543189359141067",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "please ** DO NOT ** continue to spam in <#1563856515784245328> and just take the loss, maybe you’ll get the next one",
+   "ai": true
+  },
+  {
+   "id": "1584549086948892764",
+   "waktu": "2026-12-21T08:37:48.814Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [
+    {
+     "code": "CHRISTMASSPIRITRUKIA",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "CHRISTMASSPIRITRUKIA",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "# Snowflake Currency boost To help out with the grind we've activated a **70%** currency boost that's only available for the next 4 days Use Code: `CHRISTMASSPIRITRUKIA` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders ||@everyone || [❄️CHRISTMAS🎁] Anime C",
+   "ai": true,
+   "gambarSejak": "2026-12-21T12:42:07.855Z"
+  },
+  {
+   "id": "1584549175335329813",
+   "waktu": "2026-12-21T08:40:37.423Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490767651705044",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!",
+   "dihapus": true
   }
  ]
 }
