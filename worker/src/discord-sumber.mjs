@@ -202,6 +202,10 @@ export const SERVER_RESMI = [
   // Half Punch (21 Des 2026): jam rilis yang diumumkan (13 Des 19.00 dan 19 Des 21.00 UTC) sama dengan dua event resmi
   // gamenya di Roblox, dan pesannya menyebut grup pembuatnya, The Big G Studio.
   { guildId: "1579919080624754788", game: "half-punch", platform: "roblox", server: "Half Punch", invite: "https://discord.gg/halfpunchofficial" },
+  // Roll for Cars (21 Des 2026): server studionya, Triple Fox Games. #announcements menaut event Roblox 7918362368179045037,
+  // yang memang milik game ini, dan namanya sama dengan grup pembuatnya. Undangannya tidak tetap: yang dari artikel Beebom
+  // habis 29 Des 2026, jadi tidak ditaut di situs (`undanganMati`).
+  { guildId: "1561382357146144938", game: "roll-for-cars", platform: "roblox", server: "Roll for Cars", invite: "https://discord.gg/cmSe4TMNM", undanganMati: true },
 ];
 
 /** guildId → entri server resmi. */
@@ -212,7 +216,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -232,6 +236,9 @@ export const KANAL_ASAL = {
   "1580907452281397258": { guildId: HALF, nama: "codes" },
   "1579948113358098512": { guildId: HALF, nama: "announcement" },
   "1579946549029634180": { guildId: HALF, nama: "update" },
+  "1578862621753479369": { guildId: ROLL, nama: "codes" },
+  "1561382360916688908": { guildId: ROLL, nama: "announcements" },
+  "1579176385665179851": { guildId: ROLL, nama: "sub-announcements" },
   "1578532241943036014": { guildId: CHOP, nama: "tips-and-guides" },
 };
 
