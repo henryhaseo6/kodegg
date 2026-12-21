@@ -27,6 +27,9 @@ export default {
     },
   },
   diperbarui: "2026-12-21T05:16:00Z",
+  // Gambar utama dari App Store (21 Des 2026).
+  gambarAtas: { src: "/assets/catatan/wos-atas.webp", lebar: 768, tinggi: 432 },
+  gambarMilik: "Century Games",
   ringkas: {
     id: "Whiteout Survival adalah game strategi online dari Century Games tentang membangun kota di dunia yang membeku. Kodenya dibagikan developer di Discord dan Facebook resmi, paling sering saat hari raya, dan umurnya pendek: dalam setahun terakhir biasanya hanya berlaku sekitar 4 hari. Sejak Juni 2022 tercatat 224 kode resmi di halaman ini.",
     en: "Whiteout Survival is an online strategy game by Century Games about building a city in a frozen world. The developer shares codes on the official Discord and Facebook page, mostly around holidays, and they are short-lived: over the past year they usually lasted only about 4 days. This page has 224 official codes on record since June 2022.",

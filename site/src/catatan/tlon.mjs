@@ -17,6 +17,9 @@ export default {
     },
   },
   diperbarui: "2026-12-19T16:10:00Z",
+  // Gambar utama dari App Store (21 Des 2026).
+  gambarAtas: { src: "/assets/catatan/tlon-atas.webp", besar: "/assets/catatan/tlon-atas-1200.webp", lebar: 768, tinggi: 355 },
+  gambarMilik: "ArkGames",
   ringkas: {
     id: "The Legend of Neverland adalah MMORPG bergaya anime dari ArkGames, dengan Flower Fairy sebagai teman bertarung. Kodenya dibagikan developer di Discord resmi versi Global, paling sering saat hari raya, dan isinya biasanya dye, Sapphires, atau kartu link. Sejak September 2022 tercatat 106 kode resmi di halaman ini.",
     en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 106 official codes on record since September 2022.",

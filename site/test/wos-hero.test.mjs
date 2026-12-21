@@ -1,6 +1,8 @@
 // Data hero Whiteout Survival (src/catatan/wos-hero.mjs) dan kalimat skill-nya.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readdirSync } from "node:fs";
+import { jangkar } from "../src/lib/halaman-game.mjs";
 import { EPIC, GENERASI, KELAS, RARE, tulisSenjata, tulisSkill } from "../src/catatan/wos-hero.mjs";
 
 const semua = [...GENERASI.flatMap((g) => g.hero), ...EPIC, ...RARE];
@@ -33,4 +35,8 @@ test("kalimat skill: angkanya sama di dua bahasa dan tak ada istilah yang bocor"
   }
   assert.equal(tulisSkill(["X", [["e", "Attack", "-25%"], ["L", "Damage Dealt", "+60%", 1]], { p: 40, k: 2 }], "id"), "Attack musuh -25%, Damage Dealt Lancer +60% selama 1 giliran (peluang 40%, tiap 2 giliran).");
   assert.equal(tulisSenjata(["Y", "R", "Attack"], "en"), "Y: Rally Troops Attack +15%.");
+});
+
+test("tiap hero punya potretnya, dan tak ada berkas yatim", () => {
+  assert.deepEqual(readdirSync(new URL("../public/assets/catatan/wos-hero/", import.meta.url)).sort(), semua.map((h) => `${jangkar(h.nama)}.webp`).sort());
 });

@@ -19,6 +19,9 @@ export default {
     },
   },
   diperbarui: "2026-12-19T07:45:00Z",
+  // Gambar utama dari App Store (21 Des 2026).
+  gambarAtas: { src: "/assets/catatan/nikki-atas.webp", besar: "/assets/catatan/nikki-atas-1200.webp", lebar: 768, tinggi: 353 },
+  gambarMilik: "Infold",
   ringkas: {
     id: "Infinity Nikki adalah game open-world berdandan dari Infold Games untuk Android, iOS, PC, Mac, dan PS5. Delapan kode dari pengumuman ulang tahun Nikki dan versi 3.0 berakhir bersamaan pada 31 Desember jam 22.59 WIB. Kalau ditukar semuanya, totalnya 1.698 Diamonds.",
     en: "Infinity Nikki is an open-world dress-up game by Infold Games for Android, iOS, PC, Mac and PS5. Eight codes announced around Nikki's birthday and version 3.0 all end on 31 December at 15:59 UTC. Redeeming all of them gives 1,698 Diamonds in total.",
