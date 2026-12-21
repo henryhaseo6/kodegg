@@ -1,0 +1,43 @@
+---
+// Kode like HASIL HITUNGAN (lib/kode-like.mjs), terpisah dari kode aktif: tak ikut jumlah kode,
+// SALIN SEMUA, atau pencarian, karena belum pernah diumumkan atau dicoba.
+import { dateTime } from "../lib/time.mjs";
+import { t } from "../lib/i18n.mjs";
+
+interface Props { lang: "id" | "en"; data: any }
+const { lang, data: d } = Astro.props;
+const id = lang === "id";
+const tr = t(lang);
+const angka = (n) => n.toLocaleString(id ? "id-ID" : "en-US");
+---
+
+<section class="kl" aria-labelledby="gp-like">
+  <div class="kl-atas">
+    <h3 id="gp-like">{id ? "Kode like saat ini" : "Current like code"}</h3>
+    <span class="kl-tanda">{id ? "BELUM DICOBA DI GAME" : "NOT TRIED IN GAME"}</span>
+  </div>
+  <div class="kl-kode">
+    <code>{d.kode}</code>
+    <button class="kr-copy" data-copy={d.kode} data-label={tr("card.copy")} data-done="✓" aria-label={`${tr("card.copy")} ${d.kode}`} type="button">{tr("card.copy")}</button>
+  </div>
+  <p>
+    {id ? "Kami menghitungnya dari jumlah like gamenya: " : "We work this out from the game's like count: "}<b>{angka(d.like)}</b>{id ? " pada " : " on "}<span data-kg-t="dt" data-a={d.waktu}>{dateTime(d.waktu, lang)}</span>.
+    {id ? ` Developer membuat kode baru tiap ${angka(d.langkah)} like, dan yang lama langsung mati.` : ` The developer releases a new code every ${angka(d.langkah)} likes, and the old one expires.`}
+  </p>
+  <p>
+    {id ? `Begitu like-nya mencapai ${angka(d.berikut.batas)}, kodenya menjadi ` : `At ${angka(d.berikut.batas)} likes, the code becomes `}<code>{d.berikut.kode}</code>.
+  </p>
+</section>
+
+<style>
+  .kl { margin: 12px 20px 0; padding: 14px 16px 4px; border: 1px dashed rgba(255, 177, 60, 0.45); background: var(--surface); }
+  .kl-atas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+  .kl h3 { margin: 0; font-family: "Space Grotesk", sans-serif; font-size: 16px; }
+  .kl-tanda { padding: 1px 6px; border: 1px solid rgba(255, 177, 60, 0.45); color: var(--warn); font-family: var(--mono); font-size: 10.5px; font-weight: 700; }
+  .kl-kode { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 10px 0; }
+  .kl code { color: var(--rbx); font-family: var(--mono); font-weight: 700; overflow-wrap: anywhere; }
+  .kl-kode code { font-size: 15px; letter-spacing: 0.03em; }
+  .kl p { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
+  .kl p b { color: var(--txt); }
+  @media (max-width: 760px) { .kl { margin: 12px 0 0; padding-left: 14px; padding-right: 14px; } }
+</style>
