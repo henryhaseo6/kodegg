@@ -15,6 +15,8 @@ const SALAH_CATAT = {
 //   builder26, BikeRide = Gym Tycoon 2; Bugs2026, christmasmiracle = Restaurant Tycoon 2;
 //   daftar di Restaurant Tycoon 2 = kode Restaurant Tycoon 3 (tanggal & kutipannya: riwayat-ultraw.mjs).
 const MILIK_GAME_LAIN = {
+  // Kode Infinity Nikki (hadiahnya Diamond & Bling), dicatat crimsonwitch juga di Honkai: Star Rail (21 Des 2026).
+  hsr: ["TOGETHERUNDERMOON", "MOMOWISHESNIKKILISTENS"],
   "restaurant-tycoon-3": ["builder26", "BikeRide", "Bugs2026", "christmasmiracle"],
   "restaurant-tycoon-2": ["UltrawEats", "grass99", "horse2026", "vip123", "heart5", "gift123", "snowball", "bacon", "thanks5", "outrage", "spotlight", "birthday", "spook1", "10million", "RT3", "EarlyBird"],
 };

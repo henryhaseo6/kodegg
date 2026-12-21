@@ -19,6 +19,15 @@ export function ikonGame(game, isi = muat()) {
   return p ? Object.fromEntries(Object.entries(p).map(([nama, berkas]) => [nama, `/assets/item/${game}/${berkas}.webp`])) : null;
 }
 
+/** Bagian peta yang benar-benar dipakai sekumpulan hadiah (Genshin punya 81 ikon, kode aktifnya cuma memakai belasan), atau null. */
+export function ikonDipakai(game, hadiah, isi = muat()) {
+  const p = ikonGame(game, isi);
+  if (!p) return null;
+  const nama = new Set(hadiah.flatMap((r) => pecahHadiah(r).filter((x) => !x.pemisah).map((x) => namaItem(x.teks))));
+  const ada = Object.entries(p).filter(([n]) => nama.has(n));
+  return ada.length ? Object.fromEntries(ada) : null;
+}
+
 /** [{teks, pemisah, ikon}] untuk satu baris kode, atau null kalau tak satu pun itemnya punya ikon. */
 export function hadiahBerikon(game, reward, isi = muat()) {
   const p = reward && ikonGame(game, isi);
