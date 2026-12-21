@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:58:27.359Z",
+ "updatedAt": "2026-12-21T10:10:21.787Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -20,7 +20,7 @@
   "1582806347139907654": "1584448118873653426",
   "1582830229150499087": "1584498052159246456",
   "1583047144301006979": "1584507918202441791",
-  "1583056298260439101": "1584505841569239082",
+  "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584394255844114507",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1584499952187478098",
@@ -6378,7 +6378,7 @@
    "platform": "mobile",
    "server": "Reverse: 1999",
    "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1584503273224798291",
-   "channelAsal": null,
+   "channelAsal": "Reverse: 1999 #📢community-news",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -6409,6 +6409,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134906715518980489> Version 1.6 PC Pre-Download Available PC pre-download for Version 1.6, \"Crimson Vows and Final Bows\", is now available! Appraisers can download part of the update ahead of time and get into the game faster on"
+  },
+  {
+   "id": "1584510973534797845",
+   "waktu": "2026-12-21T10:00:54.881000+00:00",
+   "game": "ba",
+   "platform": "mobile",
+   "server": "Blue Archive Official(GL)",
+   "url": "https://discord.com/channels/890474004094263357/909652005612560425/1584496523335569428",
+   "channelAsal": "Blue Archive Official(GL) #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Schale news Sensei, there will be scheduled maintenance and the service will be unavailable during <t:1797904800:F> through <t:1797919200:F> (your local time) Please check out the notices below for more information! ➡️ Official Maintenance Notice: <https://forum.nexon.com/bluear"
   }
  ]
 }

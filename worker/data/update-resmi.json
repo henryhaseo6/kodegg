@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:11:32.084Z",
+ "updatedAt": "2026-12-21T10:15:15.322Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3345,6 +3345,20 @@
   ],
   "steal-a-wild-horse": [
    {
+    "id": "1584513488540940768",
+    "waktu": "2026-12-21T10:10:54.505Z",
+    "url": "https://www.roblox.com/events/3924289417352708697",
+    "jenis": "update",
+    "judul": {
+     "id": "Tiga zona baru dan 11 kuda baru kini dibuka",
+     "en": "Three new zones and 11 new horses are now open"
+    },
+    "isi": {
+     "id": "Zona Treasure Cove, The Underworld, dan Starwreck Station kini dapat dikunjungi. Pemain dapat menangkap 11 kuda baru, termasuk 2 kuda langka.",
+     "en": "Treasure Cove, The Underworld, and Starwreck Station are now open. Players can catch 11 new horses, including 2 rare ones."
+    }
+   },
+   {
     "id": "1583891707601537169",
     "waktu": "2026-12-19T17:00:10.377Z",
     "url": "https://www.roblox.com/events/5472048666109936396",
@@ -4695,6 +4709,7 @@
   "1584507918202441791": "9022eb503979",
   "1584507612198731943": "e1e05a00feb5",
   "1582729153126960843": "75a71b1b948e",
-  "1584510973534797845": "c3eaccba40fc"
+  "1584510973534797845": "c3eaccba40fc",
+  "1584513488540940768": "5bfd2d8cd738"
  }
 }
