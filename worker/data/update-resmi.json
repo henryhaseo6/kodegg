@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:11:54.441Z",
+ "updatedAt": "2026-12-21T01:06:14.802Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3126,6 +3126,22 @@
     }
    }
   ],
+  "star-catchers-rng": [
+   {
+    "id": "1584246710967516491",
+    "waktu": "2026-12-20T16:30:49.775Z",
+    "url": "https://www.roblox.com/events/4991182099015926456",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Natal dengan Santa's sleigh dan Yuletide Night",
+     "en": "Christmas event with Santa's sleigh and Yuletide Night"
+    },
+    "isi": {
+     "id": "Saat Santa's sleigh melintas, pemain dapat membuka hadiah yang dijatuhkannya. Bintang Natal baru bisa ditemukan saat Yuletide Night, Starflakes dapat dipakai untuk dekorasi di Christmas Stall, dan Star Tree dapat dinyalakan dengan berseluncur di laut beku bersama pemain lain.",
+     "en": "Watch for Santa's sleigh and unwrap the presents it drops. New Christmas stars can be found on Yuletide Night, Starflakes can be spent on decor at the Christmas Stall, and players can skate the frozen sea to light up the Star Tree together."
+    }
+   }
+  ],
   "steal-a-dumpling": [
    {
     "id": "1583823914533562250",
@@ -4320,6 +4336,8 @@
   "1583881672410214645": "10cabc0ca2f6",
   "1584337228032205948": "f28edf482b34",
   "1584360662883238051": "3b8d54ceac60",
-  "1584193802716400682": "7fb8d97ecb33"
+  "1584193802716400682": "7fb8d97ecb33",
+  "1584369828998129004": "922848cb797c",
+  "1584246710967516491": "d358adbcd8ef"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:01:20.381Z",
+ "updatedAt": "2026-12-21T01:01:36.144Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -21,7 +21,7 @@
   "1583056298260439101": "1583715114912321580",
   "1583072703068373043": "1584042694320328705",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1584359099846369320",
+  "1583708059933614231": "1584360662883238051",
   "1583710403215630387": "1584176097312907336",
   "1583839939781599292": "1584279355423592488",
   "1584088213268594859": "1584297631352492195",
@@ -4072,7 +4072,7 @@
    "platform": "mobile",
    "server": "The Legend of Neverland Global",
    "url": "https://discord.com/channels/961211379472293908/961502735050629120/1583307567868940339",
-   "channelAsal": null,
+   "channelAsal": "The Legend of Neverland Global #update-patch-note",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -5199,6 +5199,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "**[Weekly Patch Note 22/12]** - Fixed the issue where Flower Fairy Peony's Lv. 5 skill incorrectly displayed as locked after reaching 13 Stars (the skill was actually unlocked and functioned normally). - Fixed some minor bugs and localization issues."
+  },
+  {
+   "id": "1584360662883238051",
+   "waktu": "2026-12-21T00:03:38.029000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1584356382751203468",
+   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "✨ Borage is back! ✨ Event Time: 21/12/2026 05:00 - 24/12/2026 23:59 (server time) Hello, I'm Borage, the starflower. The night sky is beautiful… would you like to join me for stargazing? #borage #water #tlon 📌Notes: 1. The event does not apply to all servers 2. Please check the "
   }
  ]
 }
