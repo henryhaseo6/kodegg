@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T22:06:12.142Z",
+ "updatedAt": "2026-12-21T23:06:32.312Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1769,6 +1769,23 @@
      "id": "Perbaikan sementara Champion Arena: setiap Squad harus berisi lima Nikkes sebelum formasi bisa disimpan, dan slot kosong diisi berurutan dari slot pertama saat battle dimulai. Masalah dekorasi profil saat TRACING THE STARS Special Sticker VI dipakai dengan Texture Quality Basic Quality juga sudah diperbaiki.",
      "en": "Temporary Champion Arena fix: each Squad must have five Nikkes before its formation can be saved, and empty slots are filled in order from the first slot when battle starts. The profile decoration issue with TRACING THE STARS Special Sticker VI under Basic Quality texture setting is also fixed."
     }
+   }
+  ],
+  "grimwilds": [
+   {
+    "id": "1584707145315550000",
+    "waktu": "2026-12-21T23:00:25.878Z",
+    "url": "https://www.roblox.com/events/3990839791924150850",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update",
+     "en": "Christmas Update"
+    },
+    "isi": {
+     "id": "Christmas Update dengan event Grimsmas sudah rilis, berisi konten baru yang hanya ada selama musim liburan.",
+     "en": "The Christmas Update with the Grimsmas event is out, bringing new content exclusive to the holiday season."
+    },
+    "besar": true
    }
   ],
   "grow-every-bite-2": [
@@ -4437,7 +4454,6 @@
   "1581961991609142824": "54b1ec8c7e19",
   "1583182175468299485": "e747609a1460",
   "1583619873177638232": "c6b5d04de1e7",
-  "1581445647436417935": "0ed1c6a93964",
   "1583861703916630508": "a322ea974342",
   "1583865575984333051": "de5db4d1b30d",
   "1583876796012126640": "f59d00b3ba7e",
@@ -4577,7 +4593,6 @@
   "1583605011815480536": "f851a5dcb07b",
   "1583952171690163335": "583608f770e6",
   "1583823914533562250": "12c818936374",
-  "1581445545984201354": "075062ce7fca",
   "1583891664077264145": "765e584b46eb",
   "1582804500480315470": "40fbd191d478",
   "1583650316812100626": "2617cebb5284",
@@ -4885,6 +4900,7 @@
   "1584661931066098415": "b867309170c4",
   "1584661880042027773": "988e334b3006",
   "1584660892195229811": "6dd0f7311c57",
-  "1584640526479674112": "d229bdd4de98"
+  "1584640526479674112": "d229bdd4de98",
+  "1584707145315550000": "950fc8bd6bdb"
  }
 }

@@ -3445,3 +3445,26 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** PINKIE PROMISE (berubah +6/−7 baris)
 
+## 2026-12-21 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **7000LIKES** · SUPES — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### SUPES · 4723 pemain · [deskripsi](https://www.roblox.com/games/83200528182906/)
+Versi 2026-12-21 23:01 UTC · berubah +2/−2 baris
+  + `New Code @ 15000 LIKES`
+  + `Last like goal code: 7000LIKES`
+  − `New Code @ 7000 LIKES`
+  − `Last like goal code: 2500LIKES`
+Kode:
+- BARU · **7000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode 'Last like goal code' dianggap kode yang terakhir tercapai dan masih berlaku; 'New Code @ 15000 LIKES' adalah target like sehingga tidak diambil.
+
+### Ultra Toilet Fight 2 · 0 pemain · [deskripsi](https://www.roblox.com/games/138306279876500/)
+Versi 2026-12-21 23:01 UTC · berubah +1/−1 baris
+  + `🔥Welcome to Alliance Uprising! 🚽`
+  − `🔥Welcome to Ultra Toilet Fight 2! 🚽`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang bisa diketik; '2x Data Chips EVERY WEEKEND' adalah pengumuman hadiah tanpa kode, dan ajakan bergabung ke grup serta Discord bukan kode.
+
