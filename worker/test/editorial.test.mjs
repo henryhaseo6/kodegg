@@ -11,7 +11,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 
-import { SITES, hitungSuara } from "../src/sources/editorial.mjs";
+import { SITES, hitungSuara, pisahTanggal } from "../src/sources/editorial.mjs";
 
 const li = (code, reward) => `<li><strong>${code}</strong>—Redeem for ${reward}</li>`;
 
@@ -141,4 +141,18 @@ test("beebom: section aktif (hadiah & tanda NEW dirapikan) dan daftar expired po
   assert.deepEqual(p.active.map((c) => [c.code, c.reward]), [["5YEARSWITHSENSEI", "600 Pyroxenes and 5 Beautiful Bouquets"], ["LIVE37CODE", "100 Astrite"]]);
   assert.deepEqual(p.expired, ["RUNEREADER", "HANAWOTADOTTE"]);
   assert.equal(p.kosongSah, true);
+});
+
+test("teks hadiah: entity HTML dibuka, tanggal habis jadi endsAt, penanda (new!) dibuang", () => {
+  const kini = Date.parse("2026-12-21T12:00:00Z");
+  assert.deepEqual(pisahTanggal(" - Mora &times;10,000, Hero&#8217;s Wit &times;5 (new!)", kini), { reward: "Mora ×10,000, Hero's Wit ×5" });
+  const r = pisahTanggal(" - 1,500 Crystals, 500 Rainbow Cubes (expires January 15th) (new!)", kini);
+  assert.equal(r.reward, "1,500 Crystals, 500 Rainbow Cubes");
+  assert.equal(r.endsAt.slice(0, 10), "2027-01-15");
+  assert.equal(pisahTanggal("10 Badge (expires December 7th)", kini).endsAt.slice(0, 10), "2026-12-07");
+  // Tanpa tahun dan jauh ke depan: hampir pasti tanggal tahun ini yang lupa dihapus (TempleofSpace, mati 30 Maret 2026).
+  assert.equal(pisahTanggal("Primogem &times;100 (expires March 30th)", kini).endsAt, undefined);
+  assert.equal(pisahTanggal("Primogem (expires March 30, 2027)", kini).endsAt.slice(0, 10), "2027-03-30");
+  const p = SITES.pocketgamer.parse("<ul><li><strong>TESKODE1</strong> - Primogem &times;60 (new!)</li></ul>");
+  assert.equal(p.active[0].reward, "Primogem ×60");
 });

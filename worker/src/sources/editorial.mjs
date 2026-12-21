@@ -21,6 +21,7 @@
 // tambah adapter di SITES (harus punya pemisah section aktif/expired yang jelas).
 
 import { fetchAsBrowser } from "../http.mjs";
+import { decodeEntities } from "../normalize.mjs";
 
 // Garis bawah diizinkan (Des 2026): kode Epic Seven memakainya (OUR8TH_EPIC,
 // 8TH_ANN, E7WC_STANDTOLAST) dan dulu terbuang diam-diam di sini.
@@ -32,20 +33,19 @@ const CODE_RE = /^[A-Za-z0-9_]{4,30}$/;
 const NOISE = /^(redeem|redeemed|redeeming|send|copy|active|expired|code|codes|new|note|settings|reward|rewards|click|here|open|enter|update|updated|free|gift|gifts|latest|working|valid|invalid|error|step|steps|tap|press|select|confirm|claim|login|account|server|region|global|garena)$/i;
 
 function clean(s) {
-  return (s || "")
-    .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&")
-    .replace(/&#8217;|&#8216;|&#039;|&rsquo;|&lsquo;/g, "'")
-    .replace(/&quot;/g, '"')
-    .replace(/&#8211;|&#8212;|&ndash;|&mdash;/g, "-")
-    .replace(/<[^>]*>/g, "")
+  // Tag dibuang DULU, baru entity dibuka: "&lt;b&gt;" itu teks, bukan tag. Sampai 21 Des 2026 daftarnya ditulis tangan
+  // dan &times; lolos, jadi pembaca Genshin melihat "Mora &times;10,000".
+  return decodeEntities((s || "").replace(/<[^>]*>/g, ""))
+    .replace(/[‘’]/g, "'")
+    .replace(/[–—]/g, "-")
+    .replace(/\u00a0/g, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
 
 // Buang penanda pembuka & tag "(New)" lalu rapikan → reward siap-banding.
 function reward(raw) {
-  return clean(raw).replace(/\(new\)/gi, "").replace(/^[\s\-–—:]+/, "").trim();
+  return clean(raw).replace(/\(new!?\)/gi, "").replace(/^[\s\-–—:]+/, "").trim();
 }
 
 // Teks "berlaku sampai" → ISO, atau null bila tak yakin. Format yang terlihat
@@ -89,6 +89,21 @@ export function tanggalBerakhir(teks, now = Date.now()) {
     else if (now - ms > 183 * 864e5) ms = pada(new Date(now).getUTCFullYear() + 1);
   }
   return Number.isFinite(ms) ? new Date(ms).toISOString() : null;
+}
+
+/**
+ * "Primogem ×100, Hero's Wit ×5 (expires March 30th) (new!)" → { reward, endsAt? }. Tanggal tanpa tahun yang jatuhnya lebih
+ * dari 75 hari ke depan diabaikan: hampir selalu itu tanggal TAHUN INI yang sudah lewat dan lupa dihapus. Murni.
+ */
+export function pisahTanggal(mentah, now = Date.now()) {
+  const teks = clean(mentah);
+  // Tanggal angka ala Inggris "valid until 31/01/2026" = hari/bulan/tahun.
+  const angka = teks.match(/(?:expires?|valid until)\D{0,12}(\d{1,2})\/(\d{1,2})\/(\d{4})/i);
+  const potong = /\b(?:expires?|valid until)\b/i.test(teks) ? teks.replace(/^.*?\b(expires?|valid until)\b/i, "") : null;
+  let mati = angka ? new Date(Date.UTC(+angka[3], +angka[2] - 1, +angka[1], 23, 59)).toISOString() : potong ? tanggalBerakhir(potong, now) : null;
+  if (mati && !angka && !/\b20\d\d\b/.test(potong) && Date.parse(mati) - now > 75 * 864e5) mati = null;
+  const rw = reward(teks.replace(/\((?:expires?|valid until)[^)]*\)/gi, "").replace(/\s+/g, " "));
+  return { reward: rw || null, ...(mati ? { endsAt: mati } : {}) };
 }
 
 // Reward "kosong makna" (tak menyebut item spesifik) → jangan dipakai kalau ada
@@ -184,9 +199,7 @@ export const SITES = {
       const LONGGAR = /<li>\s*<strong>\s*([A-Za-z0-9_]{4,30})(?:\s|&nbsp;|[-–—:])*<\/strong>([^<]*)/g;
       const grab = (h, re) => {
         const out = [];
-        for (const m of h.matchAll(re)) {
-          out.push({ code: m[1], reward: reward(m[2]) });
-        }
+        for (const m of h.matchAll(re)) out.push({ code: m[1], ...pisahTanggal(m[2]) });
         return out;
       };
       if (grab(aHtml, KETAT).length || grab(aHtml, LONGGAR).length) {
@@ -200,16 +213,7 @@ export const SITES = {
       // dibaca (tanggalBerakhir) supaya kode yang sudah lewat tak tampil aktif,
       // lalu dibuang dari teks hadiah bersama penanda "(new!)".
       const POLOS = /<li>\s*([A-Za-z0-9_]{4,30})\s*(?:&ndash;|&mdash;|&#821[12];|[-–—:])\s*([^<]*)/g;
-      const polos = (h) => [...h.matchAll(POLOS)].map((m) => {
-        const teks = clean(m[2]);
-        // Tanggal angka ala Inggris "valid until 31/01/2026" = hari/bulan/tahun.
-        const angka = teks.match(/(?:expires?|valid until)\D{0,12}(\d{1,2})\/(\d{1,2})\/(\d{4})/i);
-        const mati = angka
-          ? new Date(Date.UTC(+angka[3], +angka[2] - 1, +angka[1], 23, 59)).toISOString()
-          : /expire|valid until/i.test(teks) ? tanggalBerakhir(teks.replace(/^.*?(expires?|valid until)/i, "")) : null;
-        const rw = reward(teks.replace(/\((?:expires?|valid until)[^)]*\)/gi, "").replace(/\(new!?\)/gi, ""));
-        return { code: m[1], reward: rw || null, ...(mati ? { endsAt: mati } : {}) };
-      });
+      const polos = (h) => [...h.matchAll(POLOS)].map((m) => ({ code: m[1], ...pisahTanggal(m[2]) }));
       return { active: polos(aHtml), expired: polos(eHtml).map((x) => x.code) };
     },
   },
