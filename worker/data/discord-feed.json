@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:01:31.311Z",
+ "updatedAt": "2026-12-21T15:17:38.694Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,7 +29,7 @@
   "1584088213268594859": "1584500751160447097",
   "1584114733475438642": "1584580188858097715",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584536616905482353"
+  "1584487925129805874": "1584590047242494065"
  },
  "pesan": [
   {
@@ -6643,6 +6643,60 @@
    "kandidat": [],
    "cuplikan": "# Mod Application Results The following members have been accepted to join our Moderation Team: <@966703723189526578> <@667560016332455957> <@987083291016462446> <@649617482746691624> <@1424534107345522762> <@329997260626853888> <@304086405775097857> <@1532759046996889611> <@1345",
    "ai": true
+  },
+  {
+   "id": "1584587365635194982",
+   "waktu": "2026-12-21T15:04:28.177000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Towers of Fortune #📢│announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584587392176885762",
+   "waktu": "2026-12-21T15:04:34.505000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Towers of Fortune #📍│sub-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584587442688753760",
+   "waktu": "2026-12-21T15:04:46.548000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Towers of Fortune #🗒│update-log",
+   "kandidat": []
+  },
+  {
+   "id": "1584587446144733309",
+   "waktu": "2026-12-21T15:04:47.372000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Towers of Fortune #⭐│codes",
+   "kandidat": []
+  },
+  {
+   "id": "1584589997997297799",
+   "waktu": "2026-12-21T15:14:55.781000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "+1 Power Fruit Evolution #📢┊announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584590047242494065",
+   "waktu": "2026-12-21T15:15:07.522000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "+1 Power Fruit Evolution #📢┊updates",
+   "kandidat": []
   }
  ]
 }
