@@ -75,6 +75,10 @@ export async function periksaDen({ uid, uidRo, lama, placeDen, sama, resolveUniv
   const kini = angka(uid), place = angka(placeDen), tetap = { uid: kini, denLain: null, roLain: null };
   if (!kini || !place || (angka(lama?.universeId) === kini && angka(lama?.rootPlaceId) === place)) return tetap;
   const den = angka(await resolveUniverse(place));
+  // Roblox tak menjawab = tak tahu, bukan "tak ada masalah": putusan run lalu dipertahankan. Tanpa ini, satu
+  // kegagalan membuat halaman Den milik game lain diterima lagi (Build an Army!, 21 Des 2026: dua run kemudian
+  // halamannya kembali ke game yang 2 pemain).
+  if (!den && angka(lama?.universeId) === kini && angka(lama?.denLain)) return { ...tetap, denLain: angka(lama.denLain) };
   if (!den || den === kini || sama()) return tetap;
   if (angka(lama?.denLain) === den) return { ...tetap, denLain: den }; // sudah diputus, jangan bolak-balik
   const p = await pemain([kini, den]);
