@@ -23,7 +23,7 @@ import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
 import JadwalEvent from "../../../components/JadwalEvent.astro";
 import TabGame from "../../../components/TabGame.astro";
-import { punyaHalaman, riwayatGame } from "../../../lib/halaman-game.mjs";
+import { punyaHalaman, riwayatGame, subGame } from "../../../lib/halaman-game.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { loadJadwal } from "../../../lib/event-roblox.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
@@ -281,7 +281,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         )}
       </div>
     </section>
-    {riwayat && <TabGame lang={lang} dasar={`roblox/${slug}`} aktif="kode" kode={semuaKode.length} update={riwayat.length} />}
+    {riwayat && <TabGame lang={lang} dasar={`roblox/${slug}`} aktif="kode" kode={semuaKode.length} update={riwayat.length} sub={subGame(g.id)} />}
     {!g.hilangSejak && <BuktiCek lang={lang} cekMs={g.checkedAt} resmi={resmi.length} aktif={semuaKode.length} sumber={[...semuaKode.flatMap((c) => c.sources ?? []), ...g.crossCheck]} />}
 
     {/* Halaman TIDAK dihapus walau gamenya hilang: URL-nya sudah terindeks, dan

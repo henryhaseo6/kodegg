@@ -17,7 +17,7 @@ import { loadFeed } from "./feed.mjs";
 import { loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "./roblox.mjs";
 import { genreHubPath } from "./robloxGenres.mjs";
 import { PAGE_KEYS, langPaths } from "./routes.mjs";
-import { SUB_KEYS, punyaHalaman, riwayatGame, subPaths } from "./halaman-game.mjs";
+import { subGame, punyaHalaman, riwayatGame, subPaths } from "./halaman-game.mjs";
 import { catatanGame } from "./catatan.mjs";
 
 export const SITE = "https://kodegg.com";
@@ -102,7 +102,7 @@ export async function isiSitemap() {
   const berhalaman = [...gameEntries.map((g) => [g.id, `game/${g.slug}`]), ...robloxGames.filter((g) => g.indexable).map((g) => [g.id, `roblox/${g.slug}`])].filter(([id]) => punyaHalaman(id));
   for (const [id, dasar] of berhalaman) {
     const tulis = Math.max(Date.parse(catatanGame(id).diperbarui), Date.parse(catatanGame(id).diperbaruiBot ?? "") || 0), update = Date.parse((await riwayatGame(id))[0]?.waktu ?? "") || 0;
-    for (const key of SUB_KEYS) panduan.push({ paths: subPaths(dasar, key), lastmod: hariDari(key === "update" ? Math.max(tulis, update) : tulis, build) });
+    for (const key of subGame(id)) panduan.push({ paths: subPaths(dasar, key), lastmod: hariDari(key === "update" ? Math.max(tulis, update) : tulis, build) });
   }
 
   return { halaman, game, roblox, genre, panduan };

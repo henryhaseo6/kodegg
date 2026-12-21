@@ -1,15 +1,15 @@
 ---
-// /{lang}/roblox/{slug}/{update|panduan} untuk game yang catatannya punya `halaman` (lib/halaman-game.mjs).
+// /{lang}/roblox/{slug}/{update|panduan|hero} untuk game yang catatannya punya `halaman` (lib/halaman-game.mjs).
 import { existsSync } from "node:fs";
 import HalamanGame from "../../../../components/HalamanGame.astro";
 import { LANGS } from "../../../../lib/i18n.mjs";
-import { punyaHalaman, SUB, SUB_KEYS } from "../../../../lib/halaman-game.mjs";
+import { punyaHalaman, SUB, subGame } from "../../../../lib/halaman-game.mjs";
 import { loadRobloxCatalog, loadRobloxGame } from "../../../../lib/roblox.mjs";
 import { robloxHome } from "../../../../lib/routes.mjs";
 
 export async function getStaticPaths() {
   const games = (await loadRobloxCatalog()).filter((g) => punyaHalaman(g.id));
-  return LANGS.flatMap((lang) => games.flatMap((g) => SUB_KEYS.map((key) => ({ params: { lang, game: g.slug, sub: SUB[key][lang] }, props: { key } }))));
+  return LANGS.flatMap((lang) => games.flatMap((g) => subGame(g.id).map((key) => ({ params: { lang, game: g.slug, sub: SUB[key][lang] }, props: { key } }))));
 }
 const { lang, game: slug } = Astro.params;
 const g = await loadRobloxGame(slug);

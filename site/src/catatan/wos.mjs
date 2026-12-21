@@ -2,26 +2,31 @@
 // #state_transfer_preview & #social_media_feed (isi postingan Facebook resminya) dari Discord resmi, plus FAQ di
 // forum Discord itu: Building, Item, Combat, Troops, Resource, Survivors, Alliance, Facility/Fortress/Sunfire Castle, Foundry Battle,
 // Mercenary Prestige, State, State Transfer, State Merger, Frostdragon Tyrant, Auto-Hunting, Top Up, Troubleshooting, dan Other (disalin pemilik situs 21 Des 2026),
-// serta panduan hero Gen 17 & 18 buatan pemain di forum yang sama. Data kode: worker/src/riwayat-wos.mjs. Nama mode, item,
+// serta panduan pemain di forum yang sama (hero, XP, bintang, widget, gear).
+// Wiki resminya (whiteoutsurvival.wiki, dibaca 21 Des 2026) jadi sumber utama hero, pet, expert, umur state, dan tabel biaya. Data kode: worker/src/riwayat-wos.mjs. Nama mode, item,
 // dan angka verbatim. Tak ada yang diuji di dalam game.
 // FAQ-nya berumur (2023–2024). Yang sudah dibantah pengumuman lebih baru tak dipakai: "state merge belum ada"
 // (2023, kini ada), "tak ada surat alliance" (2023, Alliance Mail ada sejak 20 Okt 2026), bonus march Facility 5/10/15%
 // (Mar 2023; peta Facility Sep 2023 cuma punya Expedition Facility Lv.3, 15%), dan Sunfire Castle jam 10:00 UTC
 // (Feb 2023, digeser ke 12:00 UTC pada April 2023). Harga pack tak ditulis.
+import hero from "./wos-hero.mjs";
+import { CHIEF_CHARM, CHIEF_GEAR, FIRE_CRYSTAL, FURNACE } from "./wos-tabel.mjs";
+
 export default {
+  hero,
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: { id: "Syarat Furnace, Alliance & State Transfer", en: "Furnace Levels, Alliances & State Transfer" },
+    topik: { id: "Biaya Furnace, Chief Gear & State Transfer", en: "Furnace Costs, Chief Gear & State Transfer" },
     update: {
       id: "Update besar Whiteout Survival dan perubahan yang paling terasa, diringkas dari catatan update resminya sejak Desember 2025.",
       en: "The big Whiteout Survival updates and the changes you will notice most, summarised from the official update notes since December 2025.",
     },
     panduan: {
-      id: "Syarat upgrade Furnace, cara kerja pertempuran, alliance, sampai State Transfer, menurut FAQ resminya.",
-      en: "Furnace upgrade requirements, plus how combat, alliances and State Transfer work, based on the official FAQs.",
+      id: "Biaya Furnace dan Chief Gear, umur state, cara kerja pertempuran, sampai State Transfer.",
+      en: "Furnace and Chief Gear costs, the server timeline, and how combat, alliances and State Transfer work.",
     },
   },
-  diperbarui: "2026-12-21T06:30:00Z",
+  diperbarui: "2026-12-21T05:16:00Z",
   ringkas: {
     id: "Whiteout Survival adalah game strategi online dari Century Games tentang membangun kota di dunia yang membeku. Kodenya dibagikan developer di Discord dan Facebook resmi, paling sering saat hari raya, dan umurnya pendek: dalam setahun terakhir biasanya hanya berlaku sekitar 4 hari. Sejak Juni 2022 tercatat 224 kode resmi di halaman ini.",
     en: "Whiteout Survival is an online strategy game by Century Games about building a city in a frozen world. The developer shares codes on the official Discord and Facebook page, mostly around holidays, and they are short-lived: over the past year they usually lasted only about 4 days. This page has 224 official codes on record since June 2022.",
@@ -56,6 +61,17 @@ export default {
     id: "Cek dulu tanggalnya. Kebanyakan kode Whiteout Survival mati beberapa hari setelah dibagikan, dan batasnya hampir selalu 23:59 UTC, yaitu 06.59 WIB keesokan harinya. Kodenya juga peka huruf besar dan kecil. Pemain iPhone dan iPad perlu menukarnya lewat halaman gift code resmi, bukan dari dalam game.",
     en: "Check the date first. Most Whiteout Survival codes die a few days after they are shared, and the cut-off is almost always 23:59 UTC. Codes are also case-sensitive. iPhone and iPad players need to redeem on the official gift code page instead of inside the game.",
   },
+  // Tabel angka yang sama di dua bahasa (catatan/wos-tabel.mjs), tampil paling atas di Panduan.
+  tabel: [
+    { ...FURNACE, judul: { id: "Biaya dan syarat upgrade Furnace Lv. 2 sampai 30", en: "Furnace upgrade costs and requirements, Lv. 2 to 30" },
+      ket: { id: "Dari wiki resminya. Waktunya waktu dasar, jadi punyamu lebih singkat kalau ada bonus Construction Speed. K = ribu, M = juta, d = hari, h = jam, m = menit.", en: "From the official wiki. Times are base times, so yours will be shorter with Construction Speed bonuses. K = thousand, M = million." } },
+    { ...FIRE_CRYSTAL, judul: { id: "Biaya Fire Crystal Furnace, FC 1 sampai FC 10", en: "Fire Crystal Furnace costs, FC 1 to FC 10" },
+      ket: { id: "Setelah Lv. 30, tiap level terdiri dari 5 tahap. Angka di sini sudah total untuk kelima tahapnya.", en: "After Lv. 30, every level has 5 steps. The numbers here are the total for all five." } },
+    { ...CHIEF_GEAR, judul: { id: "Bahan Chief Gear per tier", en: "Chief Gear materials per tier" },
+      ket: { id: "Total untuk menyelesaikan satu tier dengan semua bintangnya, per satu potong gear. Terbuka di Furnace Lv. 22, dan T6 baru ada setelah state-mu punya hero Gen 6.", en: "The total to finish one tier with all its stars, for a single piece. It unlocks at Furnace Lv. 22, and T6 only appears once your state has Gen 6 heroes." } },
+    { ...CHIEF_CHARM, judul: { id: "Bahan Chief Charm per level", en: "Chief Charm materials per level" },
+      ket: { id: "Dihitung dari level sebelumnya, per satu charm. Terbuka di Furnace Lv. 25.", en: "Counted from the previous level, for a single charm. It unlocks at Furnace Lv. 25." } },
+  ],
   angka: [
     {
       soal: "kode",
@@ -78,24 +94,29 @@ export default {
       ],
     },
     {
-      judul: { id: "Syarat upgrade Furnace Lv. 1 sampai 30", en: "Furnace upgrade requirements, Lv. 1 to 30" },
-      ket: { id: "Dari tabel di FAQ bangunan Discord resminya (2023). Mulai Lv. 11 polanya tetap: Embassy harus satu level di bawah target, ditambah satu bangunan lain yang bergiliran, juga satu level di bawahnya.", en: "From the table in the buildings FAQ on the official Discord (2023). From Lv. 11 the pattern is fixed: the Embassy must be one level below the target, plus one other building in turn, also one level below." },
+      judul: { id: "Umur state: kapan fitur dan hero baru terbuka", en: "Server timeline: when features and heroes unlock" },
+      ket: { id: "Dihitung dari hari state dibuka, menurut Server Timeline di wiki resminya (Mei 2026). Ini perkiraan kasar, jadi state-mu bisa meleset beberapa hari.", en: "Counted from the day the state opened, based on the Server Timeline on the official wiki (May 2026). It is a rough outline, so your state can be a few days off." },
       baris: [
-        { nama: "Lv. 2 & 3", id: "Sawmill Lv. 1 untuk Furnace 2, lalu Shelter 1 Lv. 2 untuk Furnace 3.", en: "Sawmill Lv. 1 for Furnace 2, then Shelter 1 Lv. 2 for Furnace 3." },
-        { nama: "Lv. 4 & 5", id: "Coal Mine Lv. 3 untuk Furnace 4, lalu Hero Hall dan Shelter 3 Lv. 3 untuk Furnace 5.", en: "Coal Mine Lv. 3 for Furnace 4, then Hero Hall and Shelter 3 Lv. 3 for Furnace 5." },
-        { nama: "Lv. 6 & 7", id: "Iron Mine Lv. 5 untuk Furnace 6, lalu Hunter's Hut Lv. 6 untuk Furnace 7.", en: "Iron Mine Lv. 5 for Furnace 6, then Hunter's Hut Lv. 6 for Furnace 7." },
-        { nama: "Lv. 8 & 9", id: "Infantry Camp Lv. 7 untuk Furnace 8, lalu Embassy Lv. 8 dan Infirmary Lv. 1 untuk Furnace 9.", en: "Infantry Camp Lv. 7 for Furnace 8, then Embassy Lv. 8 and Infirmary Lv. 1 for Furnace 9." },
-        { nama: "Lv. 10", id: "Marksman Camp Lv. 9 dan Research Center.", en: "Marksman Camp Lv. 9 and the Research Center." },
-        { nama: "Lv. 11, 15, 19, 23, 27", id: "Embassy dan Lancer Camp, satu level di bawah target.", en: "Embassy and Lancer Camp, one level below the target." },
-        { nama: "Lv. 12", id: "Embassy Lv. 11 dan Command Center Lv. 1.", en: "Embassy Lv. 11 and Command Center Lv. 1." },
-        { nama: "Lv. 13, 17, 21, 25, 29", id: "Embassy dan Infantry Camp, satu level di bawah target.", en: "Embassy and Infantry Camp, one level below the target." },
-        { nama: "Lv. 14, 18, 22, 26, 30", id: "Embassy dan Marksman Camp, satu level di bawah target.", en: "Embassy and Marksman Camp, one level below the target." },
-        { nama: "Lv. 16, 20, 24, 28", id: "Embassy dan Research Center, satu level di bawah target.", en: "Embassy and Research Center, one level below the target." },
+        { nama: { id: "Hari 40", en: "Day 40" }, id: "Hero Gen 2 dan Legendary Hero Gear.", en: "Gen 2 heroes and Legendary Hero Gear." },
+        { nama: { id: "Hari 53 sampai 60", en: "Days 53 to 60" }, id: "Sunfire Castle, pet pertama (Cave Hyena, Arctic Wolf, Musk Ox), lalu Fire Crystal Age.", en: "Sunfire Castle, the first pets (Cave Hyena, Arctic Wolf, Musk Ox), then the Fire Crystal Age." },
+        { nama: { id: "Hari 80", en: "Day 80" }, id: "State of Power dan King of Icefield. Jadwalnya sendiri, jadi bisa lebih lambat.", en: "State of Power and King of Icefield. They run on their own schedule, so they can come later." },
+        { nama: { id: "Hari 90", en: "Day 90" }, id: "Pet Titan Roc dan Giant Tapir.", en: "The Titan Roc and Giant Tapir pets." },
+        { nama: { id: "Hari 120", en: "Day 120" }, id: "Hero Gen 3, VIP Prestige Shop, serta Expert Holger, Agnes, dan Cyrille.", en: "Gen 3 heroes, the VIP Prestige Shop, and the Experts Holger, Agnes and Cyrille." },
+        { nama: { id: "Hari 140 sampai 160", en: "Days 140 to 160" }, id: "Pet Snow Leopard dan Giant Elk, Fire Crystal 5 dengan Laboratory, lalu Expert Romulus.", en: "The Snow Leopard and Giant Elk pets, Fire Crystal 5 with the Laboratory, then the Expert Romulus." },
+        { nama: { id: "Hari 180", en: "Day 180" }, id: "Legendary Chief Gear.", en: "Legendary Chief Gear." },
+        { nama: { id: "Hari 195 sampai 200", en: "Days 195 to 200" }, id: "Hero Gen 4, Hero's Mission menggantikan Gina's Revenge, pet Cave Lion dan Snow Ape, serta Expert Valeria, Baldur, dan Fabian.", en: "Gen 4 heroes, Hero's Mission replacing Gina's Revenge, the Cave Lion and Snow Ape pets, and the Experts Valeria, Baldur and Fabian." },
+        { nama: { id: "Hari 220 sampai 230", en: "Days 220 to 230" }, id: "War Academy, lalu Expert Kathy dan Ronne.", en: "The War Academy, then the Experts Kathy and Ronne." },
+        { nama: { id: "Hari 270 sampai 280", en: "Days 270 to 280" }, id: "Hero Gen 5, lalu pet Iron Rhino dan Saber-tooth Tiger.", en: "Gen 5 heroes, then the Iron Rhino and Saber-tooth Tiger pets." },
+        { nama: { id: "Hari 315", en: "Day 315" }, id: "Fire Crystal 8.", en: "Fire Crystal 8." },
+        { nama: { id: "Hari 360 sampai 370", en: "Days 360 to 370" }, id: "Hero Gen 6, lalu pet Frost Gorilla dan Mammoth.", en: "Gen 6 heroes, then the Frost Gorilla and Mammoth pets." },
+        { nama: { id: "Hari 440 sampai 450", en: "Days 440 to 450" }, id: "Hero Gen 7, lalu pet Frostscale Chameleon.", en: "Gen 7 heroes, then the Frostscale Chameleon pet." },
+        { nama: { id: "Hari 500", en: "Day 500" }, id: "Fire Crystal 10.", en: "Fire Crystal 10." },
+        { nama: { id: "Hari 520 dan seterusnya", en: "Day 520 onwards" }, id: "Hero Gen 8, lalu generasi baru setiap 80 hari. Flame Tech terbuka bersama Gen 10 di hari 680.", en: "Gen 8 heroes, then a new generation every 80 days. Flame Tech unlocks with Gen 10 on day 680." },
       ],
     },
     {
       judul: { id: "Yang terbuka di tiap level Furnace", en: "What each Furnace level unlocks" },
-      ket: { id: "Dari tabel yang sama. Setelah Lv. 30, Furnace naik lewat Fire Crystal.", en: "From the same table. After Lv. 30 the Furnace continues with Fire Crystal levels." },
+      ket: { id: "Dari tabel di FAQ bangunan Discord resminya (2023).", en: "From the table in the buildings FAQ on the official Discord (2023)." },
       baris: [
         { nama: "Lv. 4 & 5", id: "Hero Hall, Clinic, dan Explorer's Cabin di Lv. 4, lalu Iron Mine di Lv. 5.", en: "Hero Hall, Clinic and Explorer's Cabin at Lv. 4, then Iron Mine at Lv. 5." },
         { nama: "Lv. 6 & 7", id: "Chief's House di Lv. 6, lalu Lighthouse, Infantry Camp, dan Barricade di Lv. 7.", en: "Chief's House at Lv. 6, then Lighthouse, Infantry Camp and Barricade at Lv. 7." },
@@ -111,6 +132,7 @@ export default {
       ket: { id: "Dari FAQ pertempuran di Discord resminya, ditulis sepanjang 2023.", en: "From the combat FAQ on the official Discord, written during 2023." },
       baris: [
         { nama: { id: "Formasi", en: "Formation" }, id: "Infantry di depan menahan serangan, Lancer di tengah, dan Marksman di belakang dengan damage tertinggi ke satu target.", en: "Infantry stand in front and soak up damage, Lancers in the middle, and Marksmen at the back with the highest single-target damage." },
+        { nama: { id: "Keunggulan tipe", en: "Type advantage" }, id: "Infantry memberi 10% damage lebih besar ke Lancer, Lancer ke Marksman, dan Marksman ke Infantry.", en: "Infantry deal 10% more damage to Lancers, Lancers to Marksmen, and Marksmen to Infantry." },
         { nama: { id: "Urutan sasaran", en: "Target order" }, id: "Pasukan menyerang baris terdepan musuh dulu, lalu baris berikutnya. Skill Lancer kadang langsung mengenai Marksman di belakang.", en: "Troops hit the enemy's front row first, then the next one. A Lancer skill sometimes strikes the Marksmen at the back directly." },
         { nama: "Attack & Lethality", id: "Attack lebih untuk menurunkan pertahanan musuh, sedangkan Lethality lebih untuk mengurangi HP. Keduanya masuk rumus damage.", en: "Attack is more about lowering the enemy's defense, while Lethality is more about HP damage. Both are part of the damage formula." },
         { nama: { id: "Skill Expedition atau Exploration", en: "Expedition or Exploration skills" }, id: "Kalau hanya bisa membawa 3 hero, yang dipakai skill Expedition. Kalau bisa sampai 5 hero, yang dipakai skill Exploration.", en: "When you can only bring 3 heroes, Expedition skills apply. When you can bring up to 5 heroes, Exploration skills apply." },
@@ -121,26 +143,6 @@ export default {
         { nama: "Garrison", id: "Bonus pertahanan diambil dari pemain dengan stat tertinggi, ditambah 4 skill pertama dari anggota lain.", en: "Defense bonuses come from the player with the highest stats, plus 4 first skills from the other members." },
         { nama: { id: "Pasukan yang hilang", en: "Troop losses" }, id: "Saat menyerang kota pemain lain, 35% korban di pihak penyerang mati. Di Sunfire Castle semua korban masuk Infirmary dulu, dan baru mati setelah Infirmary penuh.", en: "When you attack another player's city, 35% of the attacker's casualties die. At Sunfire Castle all casualties go to the Infirmary first and only die once it is full." },
         { nama: { id: "Mempercepat march", en: "Marching faster" }, id: "Lewat skill pasif Gina, skin march (5% per skin dan bisa ditumpuk), Expedition Facility milik alliance (15%), atau Gems untuk satu march (25% atau 50%).", en: "Through Gina's passive skill, march skins (5% each, and they stack), an Expedition Facility held by your alliance (15%), or Gems for a single march (25% or 50%)." },
-      ],
-    },
-    {
-      judul: { id: "Hero Generation 18: Jordan, Nikola, dan Aisha", en: "Generation 18 heroes: Jordan, Nikola and Aisha" },
-      ket: { id: "Dari panduan pemain di forum Discord resminya, 24 September 2026. Hero SSR ini terbuka sekitar hari ke-1.260 sebuah state. Angkanya skill Expedition di Lv. 5.", en: "From a player guide on the official Discord forum, 24 September 2026. These SSR heroes arrive around day 1,260 of a state. The numbers are Expedition skills at Lv. 5." },
-      baris: [
-        { nama: "Jordan (Infantry)", id: "Didapat di Hall of Heroes. Blessings of the Deep: Troops Health +25%. Tsunami Strike: tiap 2 giliran, Lethality Lancer dan Marksman +30% dan Defense musuh -30% selama 1 giliran. Unbreakable Dam: Infantry menerima 25% lebih sedikit damage dari serangan biasa dan 30% dari skill.", en: "From the Hall of Heroes. Blessings of the Deep: Troops Health +25%. Tsunami Strike: every 2 turns, Lancer and Marksman Lethality +30% and enemy Defense -30% for 1 turn. Unbreakable Dam: Infantry take 25% less damage from normal attacks and 30% less from skills." },
-        { nama: "Nikola (Lancer)", id: "Didapat di Lucky Wheel. Static Frailty: Attack pasukan musuh -25%. Static Tips: damage Lancer +60% per serangan dan Defense target -25% selama 1 giliran. Resonance Upgrade: Marksman dan Infantry menerima damage 15% lebih sedikit dan memberi 15% lebih banyak.", en: "From the Lucky Wheel. Static Frailty: enemy Troops Attack -25%. Static Tips: Lancer damage +60% per attack and target Defense -25% for 1 turn. Resonance Upgrade: Marksmen and Infantry take 15% less damage and deal 15% more." },
-        { nama: "Aisha (Marksman)", id: "Didapat dari State of Power, King of Icefield, Daily Deals, dan Hero Rally. Fire Armor: damage yang diterima pasukan -25%. Scorching Tides: tiap 3 giliran, Defense Infantry dan Lancer musuh -60% dan Attack Marksman +60% selama 1 giliran. Light Blast: 20% peluang memberi 100% damage tambahan ke semua musuh.", en: "From State of Power, King of Icefield, Daily Deals and Hero Rally. Fire Armor: Troops Damage Taken -25%. Scorching Tides: every 3 turns, enemy Infantry and Lancer Defense -60% and Marksman Attack +60% for 1 turn. Light Blast: a 20% chance to deal 100% extra damage to all enemies." },
-        { nama: { id: "Senjata eksklusif", en: "Exclusive weapons" }, id: "Wavebreaker (Jordan) menambah Defense pasukan bertahan 15%, Stormbolt (Nikola) menambah Defense pasukan rally 15%, dan Glitterflame Staff (Aisha) menambah Lethality pasukan bertahan 15%.", en: "Wavebreaker (Jordan) adds 15% Defense to defending troops, Stormbolt (Nikola) adds 15% Defense to rally troops, and Glitterflame Staff (Aisha) adds 15% Lethality to defending troops." },
-      ],
-    },
-    {
-      judul: { id: "Hero Generation 17: Aiden, Bertha, dan Eleanor", en: "Generation 17 heroes: Aiden, Bertha and Eleanor" },
-      ket: { id: "Dari panduan pemain di forum Discord resminya, 4 Juli 2026. Hero SSR ini terbuka sekitar hari ke-1.176 sebuah state. Angkanya skill Expedition di Lv. 5.", en: "From a player guide on the official Discord forum, 4 July 2026. These SSR heroes arrive around day 1,176 of a state. The numbers are Expedition skills at Lv. 5." },
-      baris: [
-        { nama: "Aiden (Infantry)", id: "Didapat di Lucky Wheel. Starfire Wall: Infantry punya 40% peluang menaikkan Defense pasukan 50% selama 1 giliran. Scarlet Brigade: Attack pasukan +15% dan Defense +10%. Rush: tiap 2 giliran, Attack semua pasukan +50% selama 1 giliran.", en: "From the Lucky Wheel. Starfire Wall: Infantry have a 40% chance to raise troops' Defense by 50% for 1 turn. Scarlet Brigade: troops' Attack +15% and Defense +10%. Rush: every 2 turns, all troops' Attack +50% for 1 turn." },
-        { nama: "Bertha (Lancer)", id: "Didapat dari State of Power, King of Icefield, Daily Deals, dan Hero Rally. Dissection: Squad Lethality +25%. Vengeance: tiap serangan Lancer ke-2 memberi damage +125%, dan Attack Marksman +30% selama 1 giliran. Lethal Precision: damage Lancer +60% per serangan, dan targetnya menerima damage 25% lebih besar selama 1 giliran.", en: "From State of Power, King of Icefield, Daily Deals and Hero Rally. Dissection: Squad Lethality +25%. Vengeance: every 2nd Lancer attack deals +125% damage and gives Marksmen +30% Attack for 1 turn. Lethal Precision: Lancer damage +60% per attack, and the target takes 25% more damage for 1 turn." },
-        { nama: "Eleanor (Marksman)", id: "Didapat di Hall of Heroes. Theoretical Advantage: Defense musuh -25%. Pierce Caliber: Marksman punya 50% peluang memberi 100% damage tambahan, dan damage Marksman +40% selama 1 giliran. Trajectoids: tiap 2 serangan, damage ke Marksman musuh +60%.", en: "From the Hall of Heroes. Theoretical Advantage: enemy Defense -25%. Pierce Caliber: Marksmen have a 50% chance to deal 100% extra damage, and Marksman damage is +40% for 1 turn. Trajectoids: per 2 attacks, +60% damage to enemy Marksmen." },
-        { nama: { id: "Senjata eksklusif", en: "Exclusive weapons" }, id: "Burning Fist (Aiden) menambah Attack pasukan bertahan 15%, Adjudicator (Bertha) menambah Lethality pasukan bertahan 15%, dan The Warden (Eleanor) menambah Lethality pasukan rally 15%.", en: "Burning Fist (Aiden) adds 15% Attack to defending troops, Adjudicator (Bertha) adds 15% Lethality to defending troops, and The Warden (Eleanor) adds 15% Lethality to rally troops." },
       ],
     },
     {
@@ -279,6 +281,91 @@ export default {
         { nama: { id: "Hapus karakter atau akun", en: "Delete a character or account" }, id: "Ada di Settings, lalu Other. Delete Character menghapus satu karakter dan tidak bisa untuk karakter terakhir. Delete Account menghapus semuanya. Dua-duanya permanen.", en: "Go to Settings, then Other. Delete Character removes one character and does not work on your last one. Delete Account removes everything. Both are permanent." },
       ],
     },
+    // Halaman /hero/: dasar hero, biaya, gear, pet, dan expert.
+    {
+      soal: "hero",
+      judul: { id: "Biaya menaikkan level hero", en: "Hero level costs" },
+      ket: { id: "Total Hero XP dari Lv. 1, dari tabel pemain di forum Discord resminya. Level maksimal hero dibatasi level Furnace.", en: "Total Hero XP from Lv. 1, from a player table on the official Discord forum. The hero level cap depends on your Furnace." },
+      baris: [
+        { nama: "Lv. 20", id: "91.798 XP.", en: "91,798 XP." },
+        { nama: "Lv. 30", id: "277.798 XP. Butuh Furnace Lv. 14.", en: "277,798 XP. Needs Furnace Lv. 14." },
+        { nama: "Lv. 40", id: "671.798 XP. Butuh Furnace Lv. 17.", en: "671,798 XP. Needs Furnace Lv. 17." },
+        { nama: "Lv. 50", id: "1.611.798 XP. Butuh Furnace Lv. 20.", en: "1,611,798 XP. Needs Furnace Lv. 20." },
+        { nama: "Lv. 60", id: "3.681.798 XP. Butuh Furnace Lv. 22.", en: "3,681,798 XP. Needs Furnace Lv. 22." },
+        { nama: "Lv. 70", id: "8.801.798 XP. Butuh Furnace Lv. 24.", en: "8,801,798 XP. Needs Furnace Lv. 24." },
+        { nama: "Lv. 80 (max)", id: "23.641.798 XP. Butuh Furnace Lv. 26.", en: "23,641,798 XP. Needs Furnace Lv. 26." },
+        { nama: "Drill Camp", id: "Terbuka di Furnace Lv. 13. Hero yang ditaruh di slotnya ikut naik ke level terendah dari 5 hero tertinggimu, tanpa XP. Slotnya mulai dari 5 dan sampai 15 di Furnace Lv. 30.", en: "Unlocks at Furnace Lv. 13. Heroes in its slots are raised to the lowest level among your 5 highest heroes, with no XP. It starts with 5 slots and goes up to 15 at Furnace Lv. 30." },
+        { nama: { id: "Reset level", en: "Level reset" }, id: "Ada di Drill Camp dan mengembalikan XP. Jedanya 24 jam per hero, atau 500 Gems untuk langsung.", en: "It is in the Drill Camp and gives the XP back. There is a 24-hour cooldown per hero, or pay 500 Gems to skip it." },
+      ],
+    },
+    {
+      soal: "hero",
+      judul: { id: "Bintang hero: shard dan skill yang terbuka", en: "Hero stars: shards and skill unlocks" },
+      ket: { id: "Dari panduan pemain di forum Discord resminya. Total dari nol sampai bintang 5 adalah 1.075 shard.", en: "From a player guide on the official Discord forum. Going from zero to 5 stars takes 1,075 shards in total." },
+      baris: [
+        { nama: { id: "Membuka hero", en: "Unlocking a hero" }, id: "10 shard milik hero itu sendiri. General Shard tidak bisa dipakai untuk membuka hero.", en: "10 of that hero's own shards. General Shards cannot unlock a hero." },
+        { nama: { id: "Bintang 1", en: "1 star" }, id: "10 shard lagi. Membuka skill Exploration dan Expedition kedua.", en: "10 more shards. Unlocks the second Exploration and Expedition skill." },
+        { nama: { id: "Bintang 2", en: "2 stars" }, id: "40 shard. Membuka skill ketiga.", en: "40 shards. Unlocks the third skill." },
+        { nama: { id: "Bintang 3", en: "3 stars" }, id: "115 shard.", en: "115 shards." },
+        { nama: { id: "Bintang 4", en: "4 stars" }, id: "300 shard.", en: "300 shards." },
+        { nama: { id: "Bintang 5", en: "5 stars" }, id: "600 shard.", en: "600 shards." },
+        { nama: "General Shard", id: "Bisa dipakai untuk hero mana pun dengan warna yang sama, kecuali Jeronimo dan Natalia.", en: "Works on any hero of the same colour, except Jeronimo and Natalia." },
+        { nama: { id: "Senjata eksklusif", en: "Exclusive weapon" }, id: "Lv. 1 butuh 5 widget, dan tiap level sesudahnya 5 lebih banyak. Sampai Lv. 10 totalnya 275 widget.", en: "Lv. 1 takes 5 widgets, and each level after that takes 5 more. Reaching Lv. 10 takes 275 widgets in total." },
+      ],
+    },
+    {
+      soal: "hero",
+      judul: { id: "Hero Gear dan Mastery Forging", en: "Hero Gear and Mastery Forging" },
+      ket: { id: "Dari panduan dan spreadsheet pemain di forum Discord resminya. Hero Gear terbuka di Furnace Lv. 15.", en: "From player guides and a spreadsheet on the official Discord forum. Hero Gear unlocks at Furnace Lv. 15." },
+      baris: [
+        { nama: { id: "Goggles & Boots", en: "Goggles & Boots" }, id: "Menambah Attack dan Health hero, serta Lethality pasukannya.", en: "Add hero Attack and Health, plus troop Lethality." },
+        { nama: { id: "Gloves & Belt", en: "Gloves & Belt" }, id: "Menambah Defense dan Health hero, serta Health pasukannya.", en: "Add hero Defense and Health, plus troop Health." },
+        { nama: { id: "Level maksimal", en: "Maximum level" }, id: "Abu-abu Lv. 20 (1.150 poin), hijau Lv. 40 (4.640), biru Lv. 60 (14.250), ungu Lv. 80 (34.820), dan emas Lv. 100 (73.330).", en: "Grey Lv. 20 (1,150 points), green Lv. 40 (4,640), blue Lv. 60 (14,250), purple Lv. 80 (34,820) and gold Lv. 100 (73,330)." },
+        { nama: { id: "Poin dari gear bekas", en: "Points from spare gear" }, id: "Abu-abu 10, hijau 30, biru 60, dan ungu 150. Tipe pasukannya bebas.", en: "Grey 10, green 30, blue 60 and purple 150. Any troop type works." },
+        { nama: "Mastery Forging", id: "Khusus gear emas Lv. 20 ke atas dan Furnace Lv. 20. Tiap level menambah 10% stat gear, sampai Lv. 20.", en: "Only for gold gear at Lv. 20 or higher, with Furnace Lv. 20. Each level adds 10% to the gear's stats, up to Lv. 20." },
+        { nama: "Essence Stone", id: "Level 1 butuh 10, level 2 butuh 20, dan seterusnya. Totalnya 550 sampai Lv. 10 dan 2.100 sampai Lv. 20. Mulai Lv. 11 perlu juga gear emas.", en: "Level 1 takes 10, level 2 takes 20, and so on. That is 550 up to Lv. 10 and 2,100 up to Lv. 20. From Lv. 11 you also need gold gear pieces." },
+        { nama: { id: "Yang didahulukan (saran pemain)", en: "What to upgrade first (player advice)" }, id: "Gloves dan Belt Infantry serta Goggles dan Boots Marksman, lalu Goggles dan Boots Infantry, kemudian semua gear Lancer. Gloves dan Belt Marksman paling akhir.", en: "Infantry Gloves and Belt plus Marksman Goggles and Boots, then Infantry Goggles and Boots, then all Lancer gear. Marksman Gloves and Belt come last." },
+      ],
+    },
+    {
+      soal: "hero",
+      judul: { id: "Semua pet dan skill-nya", en: "All pets and their skills" },
+      ket: { id: "Skill di level maksimal, dari wiki resminya. Kecuali disebut lain, skill bertahan 2 jam dan bisa dipakai lagi setelah 20 jam.", en: "Skills at maximum level, from the official wiki. Unless noted, a skill lasts 2 hours and can be used again after 20 hours." },
+      baris: [
+        { nama: "Cave Hyena", id: "Construction Speed +15% selama 5 menit. Jeda 23 jam.", en: "Construction Speed +15% for 5 minutes. 23-hour cooldown." },
+        { nama: "Arctic Wolf", id: "Langsung memberi 60 Stamina. Jeda 23 jam.", en: "Gives 60 Stamina at once. 23-hour cooldown." },
+        { nama: "Musk Ox", id: "Menyelesaikan gathering berikutnya seketika. Jeda 15 jam.", en: "Finishes your next gathering instantly. 15-hour cooldown." },
+        { nama: "Giant Tapir", id: "Menemukan 1.500 Pet Food. Jeda 23 jam.", en: "Finds 1,500 Pet Food. 23-hour cooldown." },
+        { nama: "Titan Roc", id: "Health musuh -5%.", en: "Enemy Health -5%." },
+        { nama: "Giant Elk", id: "Menemukan satu item di Tundra. Jeda 23 jam.", en: "Finds one item on the Tundra. 23-hour cooldown." },
+        { nama: "Snow Leopard", id: "Kecepatan march +30% dan Lethality musuh -5%.", en: "March Speed +30% and enemy Lethality -5%." },
+        { nama: "Cave Lion", id: "Attack semua pasukan +10%.", en: "All troops' Attack +10%." },
+        { nama: "Snow Ape", id: "Squad Capacity +15.000.", en: "Squad Capacity +15,000." },
+        { nama: "Iron Rhino", id: "Rally Capacity +150.000.", en: "Rally Capacity +150,000." },
+        { nama: "Saber-tooth Tiger", id: "Lethality pasukan +10%.", en: "Troops' Lethality +10%." },
+        { nama: "Mammoth", id: "Defense pasukan +10%.", en: "Troops' Defense +10%." },
+        { nama: "Frost Gorilla", id: "Health pasukan +10%.", en: "Troops' Health +10%." },
+        { nama: "Frostscale Chameleon", id: "Defense musuh -10%.", en: "Enemy Defense -10%." },
+      ],
+    },
+    {
+      soal: "hero",
+      judul: { id: "Semua Expert dan keahliannya", en: "All Experts and what they do" },
+      ket: { id: "Bonus di level maksimal, dari wiki resminya. Expert dilatih di Dawn Academy.", en: "Bonuses at maximum level, from the official wiki. Experts are trained at the Dawn Academy." },
+      baris: [
+        { nama: "Cyrille", id: "Bear Hunt: Rally Capacity +300.000, kapasitas march +30.000, dan 5 Essence Stone tambahan tiap perburuan.", en: "Bear Hunt: Rally Capacity +300,000, deployment capacity +30,000, and 5 extra Essence Stones per hunt." },
+        { nama: "Agnes", id: "8 misi Intel tambahan per hari, 40 Stamina tambahan dari Storehouse, waktu tiap bangunan berkurang 8 jam, dan Research Speed +5%.", en: "8 extra Intel missions a day, 40 more Stamina from the Storehouse, 8 hours off every building, and Research Speed +5%." },
+        { nama: "Holger", id: "Arena: Attack dan Health +20% di Exploration Arena, Attack dan Defense +20% di Expedition Arena, serta Arena Token +50%.", en: "Arena: Attack and Health +20% in Exploration Arena, Attack and Defense +20% in Expedition Arena, and Arena Tokens +50%." },
+        { nama: "Romulus", id: "600 pasukan gratis per hari, Attack, Defense, Lethality, dan Health +10%, serta Rally Capacity +100.000.", en: "600 free troops a day, Attack, Defense, Lethality and Health +10%, and Rally Capacity +100,000." },
+        { nama: "Valeria", id: "State of Power: poin persiapan +20%, Attack, Defense, Lethality, dan Health +30%, serta Rally Capacity +150.000.", en: "State of Power: preparation points +20%, Attack, Defense, Lethality and Health +30%, and Rally Capacity +150,000." },
+        { nama: "Baldur", id: "Poin Alliance Mobilization +20%, Alliance Championship Badge +50%, poin Crazy Joe +50%, dan harga Alliance Shop turun 15%.", en: "Alliance Mobilization points +20%, Alliance Championship Badges +50%, Crazy Joe points +50%, and Alliance Shop prices down 15%." },
+        { nama: "Fabian", id: "Foundry Battle: Arsenal Token +100%, 1.000.000 penyembuhan gratis, serta Lethality dan Health +30%.", en: "Foundry Battle: Arsenal Tokens +100%, 1,000,000 free heals, and Lethality and Health +30%." },
+        { nama: "Kathy", id: "Frostfire Mine: XP dari Mine Patrol +50%, kapasitas march +50.000, dan 60 Charm Design tambahan setelah 200.000 Orichalcum.", en: "Frostfire Mine: Mine Patrol XP +50%, deployment capacity +50,000, and 60 extra Charm Designs after 200,000 Orichalcum." },
+        { nama: "Ronne", id: "Tundra Trade Route: 3 refresh gratis tambahan per truk, truk 20% lebih cepat, dan selalu merampas 1 kargo tambahan.", en: "Tundra Trade Route: 3 more free refreshes per truck, trucks 20% faster, and always 1 extra cargo when raiding." },
+        { nama: "Gareth", id: "Defense dan Health pasukan +50%, Lethality musuh -5%, dan sampai 30 Ironwrought Chest per hari dari melatih pasukan.", en: "Troops' Defense and Health +50%, enemy Lethality -5%, and up to 30 Ironwrought Chests a day from training troops." },
+        { nama: "Justus", id: "2 Pet Adventure tambahan per hari dengan 35% peluang hadiah ganda, Glowstone dari Labyrinth +20%, dan sampai 10 Dynasty Honor Chest per hari dari rally Beast.", en: "2 extra Pet Adventures a day with a 35% chance of double rewards, Labyrinth Glowstones +20%, and up to 10 Dynasty Honor Chests a day from beast rallies." },
+      ],
+    },
   ],
   panduan: {
     judul: { id: "Wiki resminya", en: "The official wiki" },
@@ -354,6 +441,10 @@ export default {
       soal: "kode",
       id: ["Ada kode yang harus dicari sendiri", "Developer suka menyembunyikan kode: di Easter Egg Hunt Discord pada April 2023, di video kembang api akhir 2024, di balik kuis 1 April 2025, dan di wiki resminya pada Juni 2025. Dari yang disembunyikan itu, di arsip kami baru ada satu: nwk12EVRc, yang terselip di FAQ Fortress dan dibatasi untuk 1.000 pemain pertama."],
       en: ["Some codes have to be found", "The developer likes to hide codes: in a Discord Easter Egg Hunt in April 2023, in a fireworks video at the end of 2024, behind a quiz on 1 April 2025, and on the official wiki in June 2025. Only one of those is in our archive so far: nwk12EVRc, tucked into the Fortress FAQ and limited to the first 1,000 players."],
+    },
+    {
+      id: ["Menghitung umur state", "Cara termudah menurut wiki resminya adalah melihat jumlah hari login VIP, asalkan kamu masuk tidak lama setelah state dibuka dan login setiap hari. Angkanya kurang lebih sama dengan umur state."],
+      en: ["Working out your state's age", "The easiest way, according to the official wiki, is your number of VIP login days, provided you joined soon after the state opened and logged in every day. That number is close to the state's age."],
     },
     {
       id: ["Auto-Join Rally", "Buka Alliance, War, lalu Auto-Join. Simpan formasi lewat ikon gerigi, centang Use the Formation, dan pilih rally yang mau diikuti. Hadiah anggota dibatasi 50 kali sehari untuk Polar Terror dan 50 kali untuk Gina's Revenge. Setelah itu kamu tetap bisa membantu, tapi tanpa hadiah."],

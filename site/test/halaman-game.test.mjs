@@ -1,7 +1,7 @@
 // Halaman Update & Panduan per game (src/lib/halaman-game.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { MIN_UPDATE, SUB, SUB_KEYS, gabungRiwayat, gameBerhalaman, jangkar, menurutSoal, subDariSlug, subPaths } from "../src/lib/halaman-game.mjs";
+import { MIN_UPDATE, SUB, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiPanduan, jangkar, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
 import { catatanGame, semuaCatatan } from "../src/lib/catatan.mjs";
 
 const NOW = Date.parse("2026-12-19T12:00:00Z");
@@ -44,7 +44,7 @@ test("pembagian catatan: tiap bagian tepat di satu halaman", () => {
   const x = [{ a: 1 }, { a: 2, soal: "kode" }, { a: 3, soal: "update" }];
   assert.deepEqual(["panduan", "kode", "update"].map((s) => menurutSoal(x, s).map((y) => y.a)), [[1], [2], [3]]);
   assert.deepEqual(menurutSoal(undefined, "kode"), []);
-  for (const [id, c] of semuaCatatan()) for (const b of [c.angka ?? [], c.lain].flat()) assert.ok(["panduan", "kode", "update"].includes(b.soal ?? "panduan"), id);
+  for (const [id, c] of semuaCatatan()) for (const b of [c.angka ?? [], c.lain].flat()) assert.ok(["panduan", "kode", "update", ...(c.hero ? ["hero"] : [])].includes(b.soal ?? "panduan"), id);
 });
 
 test("halaman hanya untuk game yang bahannya cukup, dan isinya lengkap dua bahasa", () => {
@@ -65,5 +65,26 @@ test("halaman hanya untuk game yang bahannya cukup, dan isinya lengkap dua bahas
       if (u.rincian) assert.equal(u.rincian.id.length, u.rincian.en.length, `${id} ${u.en[0]}`);
       if (u.video) assert.match(u.video.id, /^[\w-]{11}$/);
     }
+  }
+});
+
+test("halaman Hero hanya untuk game yang punya datanya, dan penanda tautannya tak kembar", () => {
+  assert.deepEqual(subGame("wos"), ["update", "panduan", "hero"]);
+  assert.deepEqual(subGame("adopt-me"), ["update", "panduan"]);
+  assert.deepEqual(subPaths("game/w", "hero"), { id: "/id/game/w/hero/", en: "/en/game/w/heroes/" });
+  for (const id of gameBerhalaman()) {
+    const c = catatanGame(id), j = isiPanduan(c, "id").map((x) => x.j);
+    assert.equal(new Set(j).size, j.length, `${id}: penanda Panduan kembar`);
+    if (!c.hero) continue;
+    const h = [...c.hero.generasi.flatMap((g) => [`gen-${g.gen}`, ...g.hero.map((x) => jangkar(x.nama))]), ...[...c.hero.epic, ...c.hero.rare].map((x) => jangkar(x.nama)), "epic", "rare", "overview", ...menurutSoal(c.angka, "hero").map((a) => jangkar(a.judul.en))];
+    assert.equal(new Set(h).size, h.length, `${id}: penanda Hero kembar`);
+    for (const l of ["id", "en"]) assert.ok(c.hero.ket[l].length <= 160, `${id} ${l}: ${c.hero.ket[l].length} huruf`);
+  }
+});
+
+test("tabel angka: lebarnya sama dengan judul kolomnya di dua bahasa", () => {
+  for (const [id, c] of semuaCatatan()) for (const t of c.tabel ?? []) {
+    assert.equal(t.kolom.id.length, t.kolom.en.length, `${id} ${t.judul.en}`);
+    for (const r of t.data) assert.ok(r.length === t.kolom.id.length && r.every(Boolean), `${id} ${t.judul.en}: ${r[0]}`);
   }
 });
