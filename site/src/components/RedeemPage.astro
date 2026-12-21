@@ -675,7 +675,27 @@ const L = {
     overflow: hidden;
     text-overflow: ellipsis;
   }
+  .ka-k {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 12px;
+    min-width: 0;
+  }
+  .ka-v {
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .ka-v a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--line3);
+  }
+  .ka-v a:hover {
+    color: var(--acc);
+  }
   .ka code {
+    max-width: 100%;
     font-family: var(--mono);
     color: var(--muted);
     text-decoration: line-through;
@@ -845,7 +865,7 @@ const L = {
     .ka-g {
       grid-area: g;
     }
-    .ka code {
+    .ka-k {
       grid-area: c;
     }
     .ka-x {
@@ -1237,7 +1257,7 @@ const L = {
           const ic = arch.icons?.[c.g];
           return (
             `<div class="ka"><span class="ka-g">${ic ? `<img src="${escH(ic)}" alt="" loading="lazy">` : ""}<span>${escH(c.n)}</span></span>` +
-            `<code>${escH(c.k || "—")}</code>` +
+            `<span class="ka-k"><code>${escH(c.k || "—")}</code>${c.v ? `<span class="ka-v">via <a href="${escH(c.v[1])}" rel="noopener nofollow" target="_blank">${escH(c.v[0])}</a></span>` : ""}</span>` +
             `<span class="ka-x${c.x ? "" : " unk"}">${c.x ? `${escH(L.archDead)} ${escH(c.x)}` : escH(L.archUnknown)}</span></div>`
           );
         })

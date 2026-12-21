@@ -5,6 +5,7 @@
 // supaya daftar game hanya hidup di satu tempat.
 
 import { readJson } from "./jsonCache.mjs";
+import { kreditWajib } from "./kredit.mjs";
 import { resolve } from "node:path";
 
 import { GAMES, iconUrl, gameSlug } from "../../../worker/src/games.mjs";
@@ -213,7 +214,7 @@ export function archiveDeathDate(c) {
  *  dan halaman nyaris tembus batas lunak HTML Bing 1 MB (0,96 MB, Des 2026),
  *  padahal arsip terus bertambah. Bentuk baris sama seperti dulu: n nama game,
  *  g id game, k kode, x tanggal mati (teks sesuai bahasa, "" = tak diketahui),
- *  s teks pencarian. */
+ *  s teks pencarian, v kredit wajib [nama, url] (lib/kredit.mjs), hanya bila ada. */
 export async function dataArsip(lang) {
   const { archive } = await loadCodes();
   const id = lang === "id";
@@ -222,7 +223,8 @@ export async function dataArsip(lang) {
   const icons = Object.fromEntries([...new Set(archive.map((c) => c.game).filter(Boolean))].map((g) => [g, iconUrl(g)]));
   const rows = archive.map((c) => {
     const d = archiveDeathDate(c);
-    return { n: c.name, g: c.game ?? "", k: c.code ?? "", x: d ? fmt(d) : "", s: c.search };
+    const v = kreditWajib(c);
+    return { n: c.name, g: c.game ?? "", k: c.code ?? "", x: d ? fmt(d) : "", s: c.search, ...(v ? { v: [v.nama, v.url] } : {}) };
   });
   return { icons, rows };
 }
