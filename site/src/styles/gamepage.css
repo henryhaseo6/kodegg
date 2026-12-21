@@ -105,7 +105,7 @@
 .gp-danger strong { color: var(--danger); }
 .gp-gone .kr { opacity: 0.6; }
 .gp-legend { margin: 0; padding: 8px 20px; font-size: 11px; color: var(--faint); border-bottom: 1px solid var(--line); }
-.gp-legend b { color: var(--ok); margin-right: 4px; }
+.gp-legend .lc { margin-right: 4px; }
 /* Subjudul kelompok "Dari sumber kode lain" (di bawah kelompok kode resmi). */
 .gp-grup { margin: 18px 0 0; padding: 10px 20px 6px; font-family: "Space Grotesk", sans-serif; font-size: 15px; border-top: 1px solid var(--line); }
 .gp-req-blk { display: flex; flex-direction: column; gap: 4px; font-weight: 400; color: var(--txt); font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; line-height: 1.5; padding: 8px 10px; }

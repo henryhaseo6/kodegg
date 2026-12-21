@@ -11,6 +11,7 @@ import { t } from "../lib/i18n.mjs";
 import { dariEvent, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
 import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
 import { hadiahBerikon } from "../lib/ikon-hadiah.mjs";
+import Lencana from "./Lencana.astro";
 import { GAMES } from "../../../worker/src/games.mjs";
 
 // hideGame: kolom game disembunyikan (halaman per game). check: kolom centang
@@ -79,12 +80,23 @@ const redeemHref =
     ? `${officialRedeem}?code=${encodeURIComponent(card.code)}`
     : officialRedeem;
 
-// Kode resmi dari deskripsi: badge DESKRIPSI RESMI SELALU tampil (lihat di
+// Kode resmi dari deskripsi: lencana Roblox SELALU tampil (lihat di
 // bawah); status sumber (CEK DULU/VERIFIED/AKTIF) ikut tampil hanya bila sumber
 // lain juga mencatatnya — deskripsi jadi salah satu sumber cross-check: kode
 // resmi yang juga dicatat RoCodes/Den dinaikkan jadi VERIFIED (lib/roblox.mjs).
 // Kode berkuota (Discord) yang lewat masa aktifnya: CEK DULU, juga di kelompok resmi.
 const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi && !card.cekKuota ? null : card.check || card.srcCheck || card.cekKuota ? "check" : card.verified ? "verified" : card.isNew ? null : "active";
+
+// Arti lencana bergambar (Lencana.astro), tampil saat disentuh / di bawah kursor.
+const juga = card.terkonfirmasi
+  ? id ? ", dan juga dicatat sumber kode lain." : ", and also listed by other code sources."
+  : id ? ", belum tercantum di sumber kode lain." : "; not yet listed by other code sources.";
+const artiVerified = card.verifiedResmi
+  ? id ? "Verified: ditulis developer sendiri dan dicatat sumber kode." : "Verified: published by the developer and listed by a code source."
+  : id ? "Verified: dikonfirmasi aktif oleh situs editorial (cross-check)." : "Verified: confirmed active by an editorial site (cross-check).";
+const artiDiscord = (id ? "Discord resmi: diumumkan developer di server Discord resminya" : "Official Discord: announced by the developer on their official server") + juga;
+const artiEvent = (id ? "Event resmi: diumumkan developer di event resmi gamenya di Roblox" : "Official event: announced by the developer in the game's official Roblox event") + juga;
+const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi resmi game di Roblox" : "Official description: written by the developer in the game's official Roblox description") + juga;
 ---
 
 <article
@@ -234,24 +246,10 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
       {status === "check" && (card.cekKuota
         ? <b class="kr-b kr-b-check" title={tr("card.usedHint")}>{tr("card.used")}</b>
         : <b class="kr-b kr-b-check" title={tr("card.checkHint")}>{tr("card.check")}</b>)}
-      {card.batas && (
-        <b class="kr-b kr-b-kuota" title={tr("card.limitHint")}>
-          {typeof card.batas === "number" ? `${tr("card.limit")} ${card.batas.toLocaleString(id ? "id-ID" : "en-US")}` : tr("card.limited")}
-        </b>
-      )}
-      {status === "verified" && (
-        <b
-          class="kr-b kr-b-ok"
-          title={
-            card.verifiedResmi
-              ? id ? "Ditulis developer sendiri dan dicatat sumber kode." : "Published by the developer and listed by a code source."
-              : id ? "Dikonfirmasi aktif oleh situs editorial (cross-check)." : "Confirmed active by an editorial site (cross-check)."
-          }
-        >
-          VERIFIED
-        </b>
-      )}
       {status === "active" && <b class="kr-b">{tr("card.active")}</b>}
+      {status === "verified" && <Lencana jenis="verified" arti={artiVerified} />}
+      {card.dariDiscord && !event && <Lencana jenis="discord" arti={artiDiscord} />}
+      {(card.dariDeskripsi || event) && <Lencana jenis="roblox" arti={[event && artiEvent, card.dariDeskripsi && artiDeskripsi].filter(Boolean).join(" ")} />}
       {card.satuSumber && !card.staleSince && (
         <b
           class="kr-b kr-b-satu"
@@ -264,36 +262,10 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
           {id ? "1 SUMBER" : "1 SOURCE"}
         </b>
       )}
-      {card.dariDiscord && (
-        <b
-          class="kr-b kr-b-desk"
-          title={
-            card.terkonfirmasi
-              ? id
-                ? `Diumumkan developer di ${event ? "event resmi gamenya di Roblox" : "server Discord resminya"}, dan juga dicatat sumber kode lain.`
-                : `Announced by the developer ${event ? "in the game's official Roblox event" : "on their official Discord server"}, and also listed by other code sources.`
-              : id
-                ? `Diumumkan developer di ${event ? "event resmi gamenya di Roblox" : "server Discord resminya"}, belum tercantum di sumber kode lain.`
-                : `Announced by the developer ${event ? "in the game's official Roblox event" : "on their official Discord server"}; not yet listed by other code sources.`
-          }
-        >
-          {event ? (id ? "EVENT RESMI" : "OFFICIAL EVENT") : id ? "DISCORD RESMI" : "OFFICIAL DISCORD"}
-        </b>
-      )}
-      {card.dariDeskripsi && (
-        <b
-          class="kr-b kr-b-desk"
-          title={
-            card.terkonfirmasi
-              ? id
-                ? "Ditulis developer di deskripsi resmi game di Roblox, dan juga dicatat sumber kode lain."
-                : "Written by the developer in the game's official Roblox description, and also listed by other code sources."
-              : id
-                ? "Ditulis developer di deskripsi resmi game di Roblox, belum tercantum di sumber kode lain."
-                : "Written by the developer in the game's official Roblox description; not yet listed by other code sources."
-          }
-        >
-          {id ? "DESKRIPSI RESMI" : "OFFICIAL DESC."}
+      {/* Kuota paling belakang: labelnya terpanjang, jadi di kolom sempit (desktop) lencana di depannya tetap sebaris. */}
+      {card.batas && (
+        <b class="kr-b kr-b-kuota" title={tr("card.limitHint")}>
+          {typeof card.batas === "number" ? `${tr("card.limit")} ${card.batas.toLocaleString(id ? "id-ID" : "en-US")}` : tr("card.limited")}
         </b>
       )}
     </span>
@@ -304,7 +276,7 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
           <span data-deadline={card.endsAt} data-ended={id ? "Berakhir" : "Ended"}>—</span>
         </span>
       ) : (
-        <span class:list={["kr-when", { "kr-perm": when.ok }]}>{when.value ? `${when.label} ${when.value}` : when.label}</span>
+        <span class:list={["kr-when", { "kr-perm": when.ok }]}>{when.value ? `${when.label} ${when.value.replaceAll(" ", "\u00a0")}` : when.label}</span>
       )
     }
     {
@@ -574,7 +546,9 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     min-width: 0;
   }
   .kr-badges {
+    position: relative; /* jangkar keterangan lencana (Lencana.astro) */
     display: flex;
+    align-items: center;
     gap: 5px;
     flex-wrap: wrap;
   }
@@ -593,10 +567,6 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     border-color: var(--acc);
     color: var(--ink);
   }
-  .kr-b-ok {
-    color: var(--ok);
-    border-color: rgba(55, 227, 139, 0.45);
-  }
   .kr-b-check {
     color: var(--warn);
     border-color: rgba(255, 177, 60, 0.45);
@@ -609,21 +579,19 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     border-style: dashed;
     cursor: help;
   }
-  /* Kode dari deskripsi resmi: ungu (aksen Roblox), sengaja bukan hijau
-     VERIFIED dan bukan oranye CEK DULU — sumbernya beda, bukan tingkat yakin. */
   /* Kuota kode (angka dari pengumuman developer): keterangan netral, bukan peringatan. */
   .kr-b-kuota {
     color: var(--txt);
     border-color: var(--muted);
   }
-  .kr-b-desk {
-    color: #b9a7ff;
-    border-color: rgba(139, 107, 255, 0.55);
-    cursor: help;
-  }
+  /* "Tertulis sejak 21 Des 2026" lebih panjang dari kolomnya di daftar campuran:
+     turun baris sebelum tanggalnya (tanggalnya sendiri tak terbelah), dulu
+     menabrak tombol SALIN. */
   .kr-when {
     font-size: 10.5px;
     color: var(--faint);
+  }
+  .kr-when.kr-soon {
     white-space: nowrap;
   }
   .kr-when.kr-soon,
@@ -660,7 +628,7 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
       display: none;
     }
     /* Badge punya baris sendiri: di samping nama game, empat badge (BARU + KUOTA
-       + VERIFIED + DISCORD RESMI) menghabiskan kolom kiri, nama gamenya hilang
+       + VERIFIED + Discord resmi) menghabiskan kolom kiri, nama gamenya hilang
        dan kodenya patah per dua huruf. Kolom ketiga: tanggal boleh melebar ke
        kiri tanpa mempersempit kolom kode. */
     .kr {
@@ -682,6 +650,7 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     .kr:not(.kr-g0) .kr-when {
       grid-area: when;
       text-align: right;
+      white-space: nowrap;
     }
     .kr-game {
       grid-area: game;
