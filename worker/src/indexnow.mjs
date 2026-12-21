@@ -43,6 +43,22 @@ export function urlBerubah({ baru = [], baruRoblox = [], bulkRoblox = [], slugMo
   return [...out];
 }
 
+export const MAKS_SIDIK = 600; // lebih dari ini berarti cara hitungnya yang berubah, bukan isinya
+/**
+ * URL yang isinya berubah di antara dua /sidik.json (site/src/lib/sitemap.mjs): catatan, halaman Update & Panduan,
+ * dan kode resmi yang dimasukkan dari Discord atau deskripsi game. Halaman baru ikut; halaman yang hilang tidak.
+ * Tanpa pembanding (deploy pertama, atau yang tayang tak terbaca): yang isinya berubah hari ini saja.
+ * @returns {{urls:string[], alasan:string|null}}  alasan = kenapa tak ada yang dikirim
+ */
+export function urlSidik(lama, baru, { hariIni = new Date().toISOString().slice(0, 10), situs = SITUS } = {}) {
+  if (!baru?.halaman) return { urls: [], alasan: "sidik hasil build tak terbaca" };
+  const banding = lama?.halaman && lama.v === baru.v ? lama.halaman : null;
+  const beda = Object.entries(baru.halaman).filter(([id, [, sidik, lastmod]]) => (banding ? banding[id]?.[1] !== sidik : lastmod === hariIni));
+  const urls = beda.flatMap(([id, [en]]) => [`${situs}${id}`, `${situs}${en}`]);
+  if (urls.length > MAKS_SIDIK) return { urls: [], alasan: `${urls.length} URL berubah sekaligus, batasnya ${MAKS_SIDIK}` };
+  return { urls, alasan: urls.length ? null : "tak ada catatan atau kode resmi yang berubah" };
+}
+
 /** Semua <loc> dari sitemap.xml. */
 export const urlSitemap = (xml) => [...String(xml).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 

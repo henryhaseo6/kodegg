@@ -2,6 +2,9 @@
 //
 //   node worker/indexnow.mjs           URL yang berubah karena kode baru (run terakhir)
 //   node worker/indexnow.mjs --semua   semua URL di sitemap live (indeks diikuti ke anaknya)
+//   node worker/indexnow.mjs --sidik=<lama.json>,<baru.json>
+//                                      halaman yang catatan, update, atau kode resminya berubah di antara dua
+//                                      /sidik.json. Dipanggil deploy-situs.yml sesudah hasilnya tayang.
 //   tambah --uji                       cuma tampilkan, tidak mengirim
 //
 // Dipanggil push-notify.yml SETELAH deploy live (halaman sudah berisi kode
@@ -10,7 +13,7 @@ import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { GAME_SLUG } from "./src/games.mjs";
-import { urlBerubah, urlSitemapSemua, kirim, SITUS } from "./src/indexnow.mjs";
+import { urlBerubah, urlSidik, urlSitemapSemua, kirim, SITUS } from "./src/indexnow.mjs";
 
 const DATA = resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const BASI_MS = 90 * 60e3; // push-notify jalan ±1–20 mnt setelah update-codes (menunggu deploy)
@@ -25,7 +28,14 @@ const baca = async (f, def) => {
 
 async function main() {
   let urls;
-  if (arg.has("--semua")) {
+  const sidik = [...arg].find((a) => a.startsWith("--sidik="));
+  if (sidik) {
+    const [lama, baru] = await Promise.all(sidik.slice(8).split(",").map((f) => readFile(resolve(f), "utf8").then(JSON.parse).catch(() => null)));
+    const h = urlSidik(lama, baru);
+    if (h.alasan) return console.log(`IndexNow (sidik): ${h.alasan}, lewati.`);
+    if (!lama) console.log("IndexNow (sidik): belum ada pembanding, yang dikirim halaman yang berubah hari ini.");
+    urls = h.urls;
+  } else if (arg.has("--semua")) {
     // /sitemap.xml adalah indeks (sejak Des 2026) → diikuti ke sitemap anaknya.
     urls = await urlSitemapSemua(`${SITUS}/sitemap.xml`, async (u) => {
       const r = await fetch(u);

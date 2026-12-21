@@ -7,18 +7,21 @@
 // lastmod PER-HALAMAN dari data aslinya (bukan waktu build seragam) supaya
 // sinyal kesegaran "update tiap jam" jujur:
 //   - halaman GAME (mobile & Roblox): kapan kode terakhir masuk/rilis DI GAME
-//     ITU SENDIRI — bukan stempel global, lihat catatan di dalam isiSitemap();
+//     ITU SENDIRI, atau catatannya diperbarui, mana yang lebih baru — bukan
+//     stempel global, lihat catatan di dalam isiSitemap();
 //   - daftar kode pakai codes.updatedAt, berita feed.updatedAt, katalog
 //     catalog.updatedAt, halaman statis tanggal build.
+import { createHash } from "node:crypto";
 import { LANGS } from "./i18n.mjs";
 import { loadCatalog } from "./catalog.mjs";
 import { loadCodes } from "./codes.mjs";
 import { loadFeed } from "./feed.mjs";
-import { loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "./roblox.mjs";
+import { kodeDeskripsiPerGame, loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "./roblox.mjs";
 import { genreHubPath } from "./robloxGenres.mjs";
 import { PAGE_KEYS, langPaths } from "./routes.mjs";
 import { subGame, punyaHalaman, riwayatGame, subPaths } from "./halaman-game.mjs";
 import { catatanGame } from "./catatan.mjs";
+import { semuaUpdateGame } from "./update-resmi.mjs";
 
 export const SITE = "https://kodegg.com";
 // URL kanonik = ber-trailing-slash (CF Pages menyajikan versi ber-slash sbg 200).
@@ -35,7 +38,24 @@ export const JENIS = [
   { key: "panduan", grup: "panduan" },
 ];
 
-/** { halaman, game, roblox, genre, panduan }: tiap entri = { paths:{id,en}, lastmod }. */
+/** Kapan catatan tangan game ini terakhir diperbarui, oleh kita atau oleh bot (ms; 0 = tak punya catatan). */
+export function catatanUbahMs(c) {
+  return c ? Math.max(Date.parse(c.diperbarui ?? "") || 0, Date.parse(c.diperbaruiBot ?? "") || 0) : 0;
+}
+
+/**
+ * Sidik isi yang TIDAK dilaporkan jalur "kode baru" (worker/indexnow.mjs): catatan, ringkasan update, dan kode resmi
+ * dari Discord/deskripsi. Dipakai deploy-situs.yml untuk tahu halaman mana yang berubah lalu mengabari Bing.
+ * `undefined` = halaman ini tak punya isi semacam itu. Tanggal pembaruan tak ikut: yang dibandingkan isinya. Murni.
+ */
+export function sidikIsi(bagian) {
+  const isi = bagian.filter((x) => x && (!Array.isArray(x) || x.length));
+  if (!isi.length) return undefined;
+  const tanpaTanggal = (k, v) => (k === "diperbarui" || k === "diperbaruiBot" ? undefined : v);
+  return createHash("sha256").update(JSON.stringify(bagian, tanpaTanggal)).digest("hex").slice(0, 12);
+}
+
+/** { halaman, game, roblox, genre, panduan }: tiap entri = { paths:{id,en}, lastmod, sidik? }. */
 export async function isiSitemap() {
   const [catalog, codes, feed, robloxGames, robloxHome] = await Promise.all([
     loadCatalog(),
@@ -63,6 +83,11 @@ export async function isiSitemap() {
     const ms = Math.max(c.firstSeenMs ?? 0, c.rankMs ?? 0);
     if (ms > (mobileUbah[c.game] ?? 0)) mobileUbah[c.game] = ms;
   }
+  // Kode resmi per game untuk sidik. Kode dari situs lain sudah dilaporkan jalur "kode baru".
+  const resmiMobile = {};
+  for (const c of codes.active ?? []) if (c.dariDiscord) (resmiMobile[c.game] ??= []).push(c.code);
+  const resmiRoblox = await kodeDeskripsiPerGame();
+  const sidikGame = async (id, kode) => sidikIsi([catatanGame(id), await semuaUpdateGame(id), [...new Set(kode ?? [])].sort()]);
   const catMod = day(catalog.updatedAt);
   const newsMod = day(feed.updatedAt);
   const lmFor = (key) => (key === "codes" ? codesMod : key === "discover" ? catMod : key === "news" || key === "calendar" ? newsMod : build);
@@ -74,7 +99,7 @@ export async function isiSitemap() {
   const genre = [];
   // "saved"/favorit di-noindex (isinya localStorage) → tak dimasukkan.
   for (const key of PAGE_KEYS) if (key !== "saved") halaman.push({ paths: langPaths(key), lastmod: lmFor(key) });
-  for (const g of gameEntries) game.push({ paths: { id: `/id/game/${g.slug}`, en: `/en/game/${g.slug}` }, lastmod: hariDari(mobileUbah[g.id] ?? 0, codesMod) });
+  for (const g of gameEntries) game.push({ paths: { id: `/id/game/${g.slug}`, en: `/en/game/${g.slug}` }, lastmod: hariDari(Math.max(mobileUbah[g.id] ?? 0, catatanUbahMs(catatanGame(g.id))), codesMod), sidik: await sidikGame(g.id, resmiMobile[g.id]) });
 
   // Vertikal Roblox: hub + per-game (lastmod = kesegaran data Roblox).
   const robloxMod = day(robloxHome.updatedAt);
@@ -87,7 +112,7 @@ export async function isiSitemap() {
   // Halaman game ber-noindex (game hilang / kode terakhir mati > 30 hari, lihat
   // robloxIndexable) tak dimasukkan: sitemap = daftar halaman yang MINTA diindeks.
   for (const g of robloxGames.filter((x) => x.indexable))
-    roblox.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(g.lastChangeMs ?? 0, robloxMod) });
+    roblox.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(Math.max(g.lastChangeMs ?? 0, catatanUbahMs(catatanGame(g.id))), robloxMod), sidik: await sidikGame(g.id, (resmiRoblox[g.id] ?? []).map((k) => k.code)) });
   // Hub per genre: HALAMAN 1 saja. Halaman lanjutannya (/2/, /3/ …) noindex
   // sejak 17 Des 2026 (Bing: "Content quality"), jadi tak dimasukkan — sitemap =
   // daftar halaman yang MINTA diindeks. Crawler tetap sampai ke sana lewat
@@ -101,8 +126,10 @@ export async function isiSitemap() {
   const panduan = [];
   const berhalaman = [...gameEntries.map((g) => [g.id, `game/${g.slug}`]), ...robloxGames.filter((g) => g.indexable).map((g) => [g.id, `roblox/${g.slug}`])].filter(([id]) => punyaHalaman(id));
   for (const [id, dasar] of berhalaman) {
-    const tulis = Math.max(Date.parse(catatanGame(id).diperbarui), Date.parse(catatanGame(id).diperbaruiBot ?? "") || 0), update = Date.parse((await riwayatGame(id))[0]?.waktu ?? "") || 0;
-    for (const key of subGame(id)) panduan.push({ paths: subPaths(dasar, key), lastmod: hariDari(key === "update" ? Math.max(tulis, update) : tulis, build) });
+    const c = catatanGame(id), tulis = catatanUbahMs(c), update = Date.parse((await riwayatGame(id))[0]?.waktu ?? "") || 0;
+    const { update: riwayat, hero, ...isi } = c;
+    const sidik = { update: sidikIsi([riwayat, await semuaUpdateGame(id), c.mendatang]), panduan: sidikIsi([isi]), hero: sidikIsi([hero]) };
+    for (const key of subGame(id)) panduan.push({ paths: subPaths(dasar, key), lastmod: hariDari(key === "update" ? Math.max(tulis, update) : tulis, build), sidik: sidik[key] });
   }
 
   return { halaman, game, roblox, genre, panduan };
@@ -147,4 +174,12 @@ export function sitemapIndeks(isi) {
     baris.join("\n") +
     `\n</sitemapindex>\n`
   );
+}
+
+/** Isi /sidik.json: { v, halaman: { "/id/…/": ["/en/…/", sidik, lastmod] } }. Naikkan `v` bila cara menghitung sidiknya diubah. */
+export const V_SIDIK = 1;
+export function daftarSidik(isi) {
+  const halaman = {};
+  for (const e of [...isi.game, ...isi.roblox, ...isi.panduan]) if (e.sidik) halaman[ws(e.paths.id)] = [ws(e.paths.en), e.sidik, e.lastmod];
+  return { v: V_SIDIK, halaman };
 }
