@@ -176,6 +176,21 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-06T14:47:00Z", id: "1579147399505645669", teks: "NEWCODE: “8KLIKES”", kode: [{ code: "8KLIKES" }] },
   ].map(({ id, kanal = "codes", ...e }) => ({ game: "the-phone", platform: "roblox", server: `Zynapse Studio #${kanal}`, dariTeks: true,
     url: `https://discord.com/channels/1531160030081191958/${kanal === "codes" ? "1572631291332001882" : "1569614313881341963"}/${id}`, ...e })),
+  // Mechanic Legends — #announcements, #sub-announcements, dan #game-codes (ekspor pemilik situs 21 Des 2026). #game-codes berisi satu pesan yang
+  // terus diedit. Versi 21 Des 10:51 UTC: "There are currently no active in game codes", dan ketujuh kode yang pernah ada ditulis "(inactive)",
+  // padahal Den dan situs lain masih mencatat beberapa di antaranya aktif → matikanSumber. delaylegends dan newupdatewhodis hanya
+  // tercantum di daftar itu, tak pernah diumumkan. Developer menjanjikan kode Candy Cane saat Winter Event rilis (belum rilis saat diekspor).
+  { game: "mechanic-legends-wffi", platform: "roblox", waktu: "2026-12-21T10:51:35Z", server: "Mechanic Legends #game-codes", url: "https://discord.com/channels/1491314257126756352/1570145014929948843/1583556112039288853", dariTeks: true, matikanSumber: true,
+    teks: "There are currently no active in game codes", kode: [] },
+  ...[
+    { waktu: "2026-11-14T22:04:30Z", kanal: "sub-announcements", id: "1571284720325500991", teks: "For the meantime go ahead and use code nextupdatehype for some free cash!", kode: [{ code: "nextupdatehype", reward: "free cash" }] },
+    { waktu: "2026-11-21T23:18:56Z", kanal: "announcements", id: "1573840169017020559", teks: "Also... go ahead and use the code paintshopupdate for 15000 cash in-game!", kode: [{ code: "paintshopupdate", reward: "15,000 Cash" }] },
+    { waktu: "2026-11-29T03:05:07Z", kanal: "announcements", id: "1576433802186850355", teks: "Use code: preauctionhype for $20,000 free!", kode: [{ code: "preauctionhype", reward: "$20,000" }] },
+    { waktu: "2026-12-07T18:04:38Z", kanal: "announcements", id: "1579559278186856579", teks: "Till then, use the code `sorryforthewait` for 14,000 Cash!", kode: [{ code: "sorryforthewait", reward: "14,000 Cash" }] },
+    { waktu: "2026-12-13T03:10:17Z", kanal: "announcements", id: "1581508535651668093", teks: "Also! Don't forget to use the code \"ROLLRACE\" for $14,999 in-game cash!", kode: [{ code: "ROLLRACE", reward: "$14,999 in-game cash" }] },
+    { waktu: "2026-12-18T18:46:38Z", kanal: "game-codes", id: "1583556112039288853", teks: "delaylegends (inactive)\nnewupdatewhodis (inactive)", kode: [{ code: "delaylegends" }, { code: "newupdatewhodis" }] },
+  ].map(({ id, kanal, ...e }) => ({ game: "mechanic-legends-wffi", platform: "roblox", server: `Mechanic Legends #${kanal}`, dariTeks: true, mati: true,
+    url: `https://discord.com/channels/1491314257126756352/${{ announcements: "1502177517770117251", "sub-announcements": "1555382928861696113", "game-codes": "1570145014929948843" }[kanal]}/${id}`, ...e })),
   // Project Bikelife — #update-log, #announcement, dan #codes (ekspor pemilik situs 21 Des 2026). #codes berisi satu pesan bot game yang
   // terus diedit ("Active Codes"): pada 21 Des hanya tercantum 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion, jadi semua kode lain `mati` (OBLOXKZ dan
   // NEWYORK di situs lain masih tercatat aktif). Mr2MuchMotion tak pernah diumumkan dan hadiahnya

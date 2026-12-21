@@ -1,0 +1,257 @@
+// Catatan KodeGG untuk Mechanic Legends (Roblox, grup Wrench Work 229375011). Bahan: #announcements, #sub-announcements, dan
+// #game-codes Discord resminya (22 Okt sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
+// dan API publik Roblox (hari yang sama).
+//
+// Tabel engine swap = tabel resmi 29 Okt + kecocokan 1.3L Twin-Rotor dari update 7 Des. Tabel "Mobil pertama" BUKAN dari developer:
+// faktanya dari tiga panduan pemain di web yang isinya cocok, ditulis ulang. Batas $250,000 untuk High-End Buyer cuma dari satu panduan
+// (developer menyebut pembelinya, bukan batasnya). Sengaja TIDAK ditulis: harga Robux, nama staf dan tester, lowongan, aturan server.
+// Tak ada yang diuji di dalam game.
+const t = (id, en) => ({ id, en });
+const gbr = (nama, tinggi, id, en) => ({ src: `/assets/catatan/mechanic-legends/${nama}.webp`, lebar: 768, tinggi, id, en });
+const atau = (a, kata) => (a.length > 1 ? `${a.slice(0, -1).join(", ")}${a.length > 2 ? "," : ""} ${kata} ${a.at(-1)}` : a[0]);
+const I4 = "1.6L Inline-4", I6 = "2.6L Inline-6", V8 = "5.7L V8", ROT = "1.3L Twin-Rotor";
+const swap = (nama, asli, ...ganti) => ({ nama, id: `Bawaan ${asli}. Bisa diganti ${atau(ganti, "atau")}.`, en: `Comes with a ${asli}. Takes a ${atau(ganti, "or")}.` });
+
+export default {
+  // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
+  halaman: {
+    topik: t("Engine Swap, Mobil & Body Kit", "Engine Swaps, Cars & Body Kits"),
+    update: t(
+      "Semua update Mechanic Legends: Winter Event, Car Wash, Racing Update, Live Auctions, Paint Booth, body kit, dan kodenya.",
+      "Every Mechanic Legends update: the Winter Event, Car Wash, Racing Update, Live Auctions, Paint Booth, body kits and codes.",
+    ),
+    panduan: t(
+      "Mesin yang cocok untuk tiap mobil, mobil langka dan body kit, cara menjual mobil pertama, dan semua tempat di Los Archilis.",
+      "Which engines fit each car, rare cars and body kits, how to flip your first car, and every spot in Los Archilis.",
+    ),
+  },
+  gambarMilik: "Wrench Work",
+  gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
+  diperbarui: "2026-12-21T18:49:00Z",
+  ringkas: t(
+    "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya memberi uang game, dan biasanya muncul saat ada update baru.",
+    "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes give in-game cash and usually arrive with a new update.",
+  ),
+  mendatang: [
+    {
+      sampai: "2026-12-24T00:00:00Z",
+      id: ["Winter Event tertunda, kode Candy Cane menyusul", "Seharusnya rilis 20 Desember. Developer menjanjikan kode berisi Candy Cane, mata uang event-nya, begitu update-nya keluar."],
+      en: ["The Winter Event is late, with a Candy Cane code to follow", "It was due on 20 December. The developer promised a code for Candy Canes, the event currency, as soon as the update is out."],
+    },
+  ],
+  ejaan: [],
+  ditolak: t(
+    "Pada 21 Desember developer menulis bahwa tidak ada kode yang aktif. Ketujuh kode di daftar resminya sudah ditandai mati, termasuk ROLLRACE dan sorryforthewait dari Desember.",
+    "On 21 December the developer wrote that no codes are active. All seven codes on the official list are marked as inactive, including ROLLRACE and sorryforthewait from December.",
+  ),
+  angka: [
+    {
+      judul: t("Mesin yang cocok untuk tiap mobil", "Which engines fit each car"),
+      ket: t("Tabel resmi developer, 29 Oktober, ditambah mesin rotary dari update 7 Desember. Mobil yang rilis sesudahnya belum ada di tabel itu.", "The developer's own table from 29 October, plus the rotary engine from the 7 December update. Cars released later are not in it yet."),
+      baris: [
+        swap("Akiro XNR", I6, I4, V8),
+        swap("Avelin B10", "5.2L V10", I4, I6, V8),
+        swap("Avelin C190", I4, I6, V8),
+        swap("Avelin C4", I4, I6),
+        swap("Avelin C4 Wagon", I4, I6, V8),
+        swap("Bauer R3", V8, I4, I6, ROT),
+        swap("Fujiro RXT", I4, I6, V8),
+        swap("Hoshin Metro", I4, I6, V8),
+        swap("Mizora Miora", I4, I6, V8, ROT),
+        swap("Mizora MT8", I6, I4, V8, ROT),
+        swap("Nisho Zenith R", I6, I4, V8, ROT),
+        swap("Nisho Zenith Apex-R", "3.8L twin-turbo V6", ROT),
+        swap("Tahara Strata", I6, I4, V8, ROT),
+        swap("Vendetta XR", V8, I4, I6),
+        { nama: t("Hanya mesin bawaan", "Stock engine only"), id: "Falken Crest, Falken R64 Turbo, Ferrucna Taurino, Hudson LM, dan Nisho Z630.", en: "Falken Crest, Falken R64 Turbo, Ferrucna Taurino, Hudson LM and Nisho Z630." },
+        { nama: "V10 & V12", id: "Belum bisa dipasang di mobil lain. Developer bilang ukurannya yang membuat sulit.", en: "They cannot go into other cars yet. The developer says their size is what makes it hard." },
+      ],
+    },
+    {
+      judul: t("Mobil langka dan tempat mencarinya", "Rare cars and where to find them"),
+      ket: t("Mobil yang ditambahkan sejak November, dari pengumuman update.", "Cars added since November, from the update announcements."),
+      baris: [
+        { nama: "Tahara Tracer", id: "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.", en: "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors." },
+        { nama: "Nisho Zenith Apex-R", id: "Junkyard dan Auction Garage. Versi Apex-R NSM SUPER RARE.", en: "Junkyard and Auction Garages. The Apex-R NSM version is SUPER RARE." },
+        { nama: "Hoshin Pei", id: "Junkyard dan Auction Garage. Truk kei mungil berlabel RARE.", en: "Junkyard and Auction Garage. A tiny kei truck labelled RARE." },
+        { nama: "Varenza Prisma Evoluzione", id: "Junkyard dan Auction Garage, SUPER RARE. Versi GT-S hanya dijual di Store sampai 12 Desember.", en: "Junkyard and Auction Garages, SUPER RARE. The GT-S version was only in the Store until 12 December." },
+        { nama: "Nisho Revela S", id: "Junkyard dan auction. Coupe turbo yang gampang drift.", en: "Junkyard and auctions. A turbo coupe that loves to slide." },
+        { nama: "Venom & Venom ATK", id: "Junkyard dan auction. Keduanya memakai 8.4L V10, dan ATK lebih langka.", en: "Junkyard and auctions. Both run an 8.4L V10, and the ATK is rarer." },
+        { nama: "Serpent", id: "Special Drop: Venom ATK rakitan penuh yang sangat langka, hanya 2 warna.", en: "A Special Drop: a very rare, fully built Venom ATK in only 2 colors." },
+        { nama: "Stripe Delete LM", id: "Special Drop pertama. Harganya lebih tinggi dari versi biasa. Cari di junkyard dan auction.", en: "The first Special Drop. It is worth more than the normal version. Watch the junkyard and auctions." },
+        { nama: "Falken Strada GT", id: "Junkyard. Disebut mobil paling langka di sana saat ditambahkan 1 November.", en: "Junkyard. Called the rarest car on the lot when it was added on 1 November." },
+        { nama: "Falken Veloce GT", id: "Tidak muncul di junkyard. Hanya dari Store atau hasil membuka auction.", en: "Never spawns in the junkyard. It only comes from the Store or from opening auctions." },
+        { nama: "Hudson Reaper", id: "Truk derek yang parkir di junkyard. Menurut panduan pemain, butuh gamepass. Tidak memakan slot garasi.", en: "The tow truck parked in the junkyard. Player guides say it needs a game pass. It does not use a garage spot." },
+      ],
+    },
+    {
+      judul: t("Body kit dan mobilnya", "Body kits and their cars"),
+      ket: t("Kit sudah terpasang di mobil junkyard berlabel BODYKIT, dan sangat langka. Semua bagiannya bisa dilepas dan dipindah ke mobil biasa dengan model yang sama.", "Kits come pre-installed on junkyard cars tagged BODYKIT, and they are very rare. Every piece can be taken off and moved to a regular car of the same model."),
+      baris: [
+        { nama: "Tachikoma", id: "Untuk Falken R64 Turbo, lengkap dengan velg sendiri.", en: "For the Falken R64 Turbo, with its own wheels." },
+        { nama: "Top Speed", id: "Untuk Tahara Strata, lengkap dengan velg sendiri.", en: "For the Tahara Strata, with its own wheels." },
+        { nama: "Marga Hills", id: "Untuk Akiro XNR.", en: "For the Akiro XNR." },
+        { nama: "Super Seven", id: "Untuk MT7.", en: "For the MT7." },
+        { nama: "Clubsport", id: "Untuk Bauer R3.", en: "For the Bauer R3." },
+        { nama: "Source Lab", id: "Untuk Nisho Revela S, dengan velg Feeling 56CR.", en: "For the Nisho Revela S, with Feeling 56CR wheels." },
+        { nama: t("Beli langsung", "Buying one"), id: "Body kit kadang muncul di rak Featured di Performance Shop. Isinya berganti tiap 24 jam.", en: "The Featured stands at the Performance Shop sometimes stock a body kit. They change every 24 hours." },
+      ],
+    },
+    {
+      judul: t("Memperbaiki dan menjual mobil pertama", "Fixing and selling your first car"),
+      ket: t("Dari panduan pemain, Oktober sampai Desember. Developer belum menulis panduan resmi.", "From player guides, October to December. The developer has not written an official guide."),
+      baris: [
+        { nama: t("1. Pilih mobil", "1. Pick a car"), id: "Tahan E di mobil junkyard untuk melihat kondisi, Est. Repairs, dan Market Value. Pilih yang harga beli dan perbaikannya masih di bawah Market Value.", en: "Hold E on a junkyard car to see its condition, Est. Repairs and Market Value. Pick one whose price plus repairs stays below the Market Value." },
+        { nama: t("2. Naikkan di lift", "2. Put it on the lift"), id: "Masuk ke lift di garasi, tekan F untuk keluar, lalu E untuk naik dan Q untuk turun.", en: "Drive onto the lift in your garage, press F to get out, then E to raise and Q to lower." },
+        { nama: t("3. Cari kerusakan", "3. Find the damage"), id: "Buka kap mesin dan pegang Wrench. Bagian yang rusak akan ditandai.", en: "Open the hood and hold the Wrench. Damaged parts are highlighted." },
+        { nama: t("4. Perbaiki", "4. Repair"), id: "Aki masuk ke Battery Charger. Bagian yang aus dibersihkan di Ultrasonic Cleaner, lalu dipoles di Part Polisher sampai 100%. Yang sudah hancur harus dibeli baru di Parts Direct.", en: "Batteries go in the Battery Charger. Worn parts go through the Ultrasonic Cleaner, then the Part Polisher up to 100%. Scrapped ones have to be bought new at Parts Direct." },
+        { nama: t("5. Cat ulang", "5. Repaint"), id: "Pilih Strip Paint di Prep Booth untuk membuang cat lama dan karat, lalu pindah ke Paint Booth.", en: "Choose Strip Paint in the Prep Booth to remove old paint and rust, then move to the Paint Booth." },
+        { nama: t("6. Jual", "6. Sell"), id: "Bawa ke Sell Used Cars di seberang junkyard. Menurut satu panduan, mobil di atas $250,000 dijual ke High-End Buyer.", en: "Take it to Sell Used Cars across from the junkyard. One guide says cars above $250,000 go to the High-End Buyer." },
+        { nama: t("Mobil tidak menyala?", "Car won't start?"), id: "Mobil awal di tutorial butuh Wiring Harness baru. Pesan di Parts Direct, kategori Engine.", en: "The tutorial car needs a new Wiring Harness. Order it from Parts Direct, under Engine." },
+      ],
+    },
+    {
+      judul: t("Uang tambahan dan mobil murah", "Extra cash and cheap cars"),
+      ket: t("Dari pengumuman resmi, 29 Oktober sampai 7 Desember.", "From the official announcements, 29 October to 7 December."),
+      baris: [
+        { nama: t("Hadiah grup", "Group reward"), id: "$5,000 sekali saja. Gabung grup Roblox Wrench Work lewat papan update di junkyard.", en: "$5,000, one time. Join the Wrench Work Roblox group at the updates board in the junkyard." },
+        { nama: t("Mobil pelanggan", "Customer cars"), id: "Bagian mesin yang hilang atau hancur gratis dipesan. Bagian itu hanya cocok di mobil tersebut.", en: "Missing or scrapped engine parts are free to order. They only fit that car." },
+        { nama: t("Jual bagian mobil", "Selling parts"), id: "Jual ke Parts Clerk di toko suku cadang. Makin bagus kondisinya, makin mahal.", en: "Sell to the Parts Clerk at the parts store. Better condition pays more." },
+        { nama: "Junkyard", id: "Isinya berganti tiap 10 menit, sebelumnya 12 menit. Mobil langka diumumkan di chat.", en: "It refreshes every 10 minutes, down from 12. Rare cars are announced in chat." },
+        { nama: "Tow Deals", id: "Mobil berlabel Needs a Tow lebih murah, tapi hanya untuk pemilik truk derek. Mobilnya tidak bisa menyala dan perlu lebih banyak perbaikan.", en: "Cars marked Needs a Tow are cheaper, but only for tow truck owners. They do not start and need more fixing." },
+        { nama: "Premium Auction Garage", id: "$125,000 untuk satu mobil acak. Peluangnya ditampilkan saat mobilnya dibuka.", en: "$125,000 for a random car. The odds are shown when the car is revealed." },
+      ],
+    },
+    {
+      judul: t("Tempat di Los Archilis", "Places in Los Archilis"),
+      ket: t("Tekan Y untuk membuka map penuh, memasang rute GPS, atau teleport ke toko.", "Press Y to open the full map, set a GPS route or teleport to the shops."),
+      baris: [
+        { nama: "Performance Shop", id: "Turbo, supercharger, dan mesin billet. Ada Tuning Bay, Suspension Bay, Dyno untuk mengukur tenaga, dan rak Featured yang berganti tiap 24 jam.", en: "Turbos, superchargers and billet engine parts. It has a Tuning Bay, a Suspension Bay, a Dyno to measure power, and Featured stands that change every 24 hours." },
+        { nama: "Wheel Store", id: "Velg, warna velg, dan ukuran ban. Rak Limited berganti tiap 24 jam.", en: "Rims, rim colors and tire sizes. The Limited shelf changes every 24 hours." },
+        { nama: "Paint Booth", id: "Cat bodi, velg, dan interior dengan preview. Warna pabrik yang langka akan hilang kalau ditimpa, dan gamenya memberi peringatan dulu.", en: "Paint the body, rims and interior with a live preview. Rare factory colors are lost if you paint over them, and the game warns you first." },
+        { nama: "Car Wash", id: "$25 untuk 1 menit. Pakai Foam dulu, lalu semprot. Sisa waktunya dikembalikan.", en: "$25 for 1 minute. Cover the car in Foam, then spray it off. Unused time is refunded." },
+        { nama: "Drag Strip", id: "Di loading dock, sendirian atau lawan teman. Hasilnya reaction time, ET, dan trap speed.", en: "At the loading dock, solo or against a friend. You get your reaction time, ET and trap speed." },
+        { nama: "Roll Race", id: "Balapan setengah mil di jembatan pelabuhan, mulai dari 30 atau 60 mph. Bisa lawan bot.", en: "A half-mile race down the harbor bridge from a 30 or 60 mph roll. You can race a bot." },
+        { nama: "Legend Auctions", id: "Hanya buka saat event. Tawaran tertinggi langsung membawa pulang mobilnya.", en: "Only open during the event. The highest bid takes the car home." },
+        { nama: "Warehouse Garage", id: "$250,000. Bengkel lebih besar dengan tempat memajang mobil.", en: "$250,000. A bigger shop with spots to display your cars." },
+        { nama: "DMV", id: "Di dekat toko suku cadang. Tiap nomor pelat hanya bisa dipakai satu pemain.", en: "Near the parts store. Every plate number belongs to one player only." },
+        { nama: "Stunt Mountain County Park", id: "Tempat dengan pemandangan bagus untuk car show. Sejak Desember ada jembatan baru dengan air terjun dan terowongan di sisi kanannya.", en: "A scenic spot for car shows. Since December there is a new bridge with a waterfall and tunnel on its right side." },
+      ],
+    },
+    {
+      judul: t("Tombol yang jarang diketahui", "Controls worth knowing"),
+      ket: t("Dari update log, November dan Desember.", "From the update logs, November and December."),
+      baris: [
+        { nama: t("Klakson", "Horn"), id: "H", en: "H" },
+        { nama: "Drag Parachute", id: "V, di atas 40 mph. Parasutnya $1,450 di Performance Shop.", en: "V, above 40 mph. The parachute is $1,450 at the Performance Shop." },
+        { nama: "Burnout", id: "Matikan TCS, lalu tahan rem tangan dan gas. Bisa di mobil RWD dan FWD.", en: "Turn TCS off, then hold the handbrake and gas. Works on RWD and FWD cars." },
+        { nama: "Sequential", id: "Tekan tombol naik atau turun gigi saat mode Auto.", en: "Tap shift up or down while in Auto." },
+        { nama: "Controller", id: "A untuk rem tangan, B dan X untuk pindah gigi, tahan RB untuk melihat ke belakang.", en: "A is the handbrake, B and X shift, and holding RB looks back." },
+        { nama: t("Setir di HP", "Steering on mobile"), id: "Tombol kiri dan kanan. Bisa diganti ke slider di Settings.", en: "Left and right buttons. You can switch to a slider in Settings." },
+        { nama: "Freecam", id: "Ada di bar atas, untuk screenshot dan video.", en: "In the top bar, for screenshots and videos." },
+      ],
+    },
+  ],
+  lain: [
+    {
+      soal: "kode",
+      id: ["Kapan kode Mechanic Legends berikutnya?", "Developer menjanjikan kode Candy Cane saat Winter Event rilis. Kode sebelumnya biasanya muncul bersama update atau saat update terlambat, jadi cek lagi setelah ada update baru."],
+      en: ["When is the next Mechanic Legends code?", "The developer promised a Candy Cane code when the Winter Event is out. Earlier codes usually came with an update, or when one ran late, so check back after each new update."],
+    },
+    {
+      soal: "kode",
+      id: ["Kenapa kode seperti LAUNCH atau 30KLIKES ditolak?", "Kode itu tidak ada di daftar resmi developer. Daftarnya hanya memuat 7 kode, semuanya sudah mati: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis, dan delaylegends."],
+      en: ["Why are codes like LAUNCH or 30KLIKES rejected?", "They are not on the developer's official list. It only has 7 codes, all inactive now: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis and delaylegends."],
+    },
+    {
+      id: ["Apakah junkyard di VIP server lebih jelek?", "Hanya untuk mobil gelombang pertama. Developer menurunkan peluangnya 15% di VIP server supaya pemain tidak keluar masuk server demi mobil baru. Gelombang pertama itu berganti lebih cepat, yaitu 6 menit, dan sesudahnya peluangnya sama dengan server biasa."],
+      en: ["Is the junkyard worse on VIP servers?", "Only for the first batch of cars. The developer cut its odds by 15% on VIP servers so players would not keep rejoining for a new lot. That first lot refreshes faster, after 6 minutes, and the odds after it are the same as on normal servers."],
+    },
+    {
+      id: ["Bisakah dimainkan dengan controller atau di konsol?", "Controller Xbox dan PlayStation sudah didukung, lengkap dengan ikon tombol dan getaran sejak 21 November. Untuk konsol, developer menulis pada 8 November bahwa dukungan penuhnya segera datang, dan belum ada kabar lanjutannya."],
+      en: ["Can I play with a controller or on console?", "Xbox and PlayStation controllers are supported, with matching button icons and rumble since 21 November. For consoles, the developer wrote on 8 November that full support was coming soon, and there has been no news since."],
+    },
+  ],
+  gambar: [],
+  sumberUpdate: {
+    url: "https://discord.gg/mechanic",
+    id: ["Dirangkum dari pengumuman di", "Discord resmi Mechanic Legends"],
+    en: ["Summarised from the announcements on the", "official Mechanic Legends Discord"],
+  },
+  update: [
+    { waktu: "2026-12-20T00:06:00Z", kode: [],
+      gambar: gbr("winter", 432, "Gambar resmi Winter Event Mechanic Legends", "Official artwork for the Mechanic Legends Winter Event"),
+      id: ["Winter Event diumumkan, lalu tertunda", "Update terbesar mereka sejauh ini. Pada 21 Desember developer masih mengerjakannya."],
+      en: ["Winter Event announced, then delayed", "Their biggest update so far. On 21 December the developer was still working on it."],
+      rincian: {
+        id: ["Salju: menutupi seluruh map", "Kendaraan: 6 yang baru, dengan cara mendapatkan yang baru juga", "Index: salah satu fitur yang paling banyak diminta", "Candy Cane: mata uang event, dan akan ada kodenya"],
+        en: ["Snow: covers the whole map", "Vehicles: 6 new ones, with new ways to get them", "Index: one of the most requested features", "Candy Canes: the event currency, with a code to come"],
+      } },
+    { waktu: "2026-12-13T03:10:00Z", besar: true, kode: ["ROLLRACE"],
+      gambar: gbr("car-wash", 432, "Mencuci mobil di Car Wash, gambar dari developer", "Washing a car at the Car Wash, picture from the developer"),
+      id: ["Car Wash Update", "Mobil kini bisa kotor, dan ada balapan baru di jembatan pelabuhan."],
+      en: ["Car Wash Update", "Cars now get dirty, and there is a new race on the harbor bridge."],
+      rincian: {
+        id: ["Kotor: rumput, tanah, pasir, dan lumpur menempel di mobil", "Car Wash: $25 untuk 1 menit, sisa waktu dikembalikan", "Roll Race: mulai dari 30 atau 60 mph, lawan pemain atau bot", "Tahara Tracer: sedan turbo 1996 di junkyard", "Map: jembatan baru dengan air terjun dan terowongan"],
+        en: ["Dirt: grass, dirt, sand and mud stick to your car", "Car Wash: $25 for 1 minute, unused time is refunded", "Roll Race: start from 30 or 60 mph against a player or a bot", "Tahara Tracer: a 1996 turbo sedan in the junkyard", "Map: a new bridge with a waterfall and tunnel"],
+      } },
+    { waktu: "2026-12-07T19:09:00Z", besar: true, kode: ["sorryforthewait"],
+      gambar: gbr("prisma-evoluzione", 432, "Varenza Prisma Evoluzione versi GT-S, gambar dari developer", "The GT-S version of the Varenza Prisma Evoluzione, picture from the developer"),
+      id: ["Racing Update, Part 1", "Tiga mobil baru, lobby pemain, dan parasut yang akhirnya berfungsi."],
+      en: ["Racing Update, Part 1", "Three new cars, player lobbies, and a parachute that finally works."],
+      rincian: {
+        id: ["Mobil: Nisho Zenith Apex-R, Hoshin Pei, dan Varenza Prisma Evoluzione", "Lobby: publik atau privat, sampai 20 pemain, masih uji coba", "Rotary swap: 1.3L Twin-Rotor muat di 6 mobil lain", "Knalpot: lubangnya benar-benar memotong kap atau bodi", "Ban: tinggi dan lebarnya bisa diatur di Wheel Store", "Junkyard: berganti tiap 10 menit, sebelumnya 12"],
+        en: ["Cars: Nisho Zenith Apex-R, Hoshin Pei and Varenza Prisma Evoluzione", "Lobbies: public or private, up to 20 players, still in testing", "Rotary swaps: the 1.3L Twin-Rotor fits 6 more cars", "Exhausts: they cut a real hole in the hood or body", "Tires: set the height and width at the Wheel Store", "Junkyard: refreshes every 10 minutes, was 12"],
+      } },
+    { waktu: "2026-11-29T23:55:00Z", kode: [],
+      id: ["Live auction kedua", "Tanpa harga minimum, 10 mobil, dan peluang mobil modifikasi yang lebih besar setelah protes pemain di auction pertama."],
+      en: ["Second live auction", "No reserve price, 10 lots and better odds for modified cars, after complaints about the first auction."] },
+    { waktu: "2026-11-29T03:05:00Z", besar: true, kode: ["preauctionhype"],
+      gambar: gbr("legend-auctions", 432, "Gambar resmi event Legend Auctions", "Official artwork for the Legend Auctions event"),
+      id: ["Live Auctions Update", "Lelang langsung dengan uang game, truk derek, dan satu mobil baru."],
+      en: ["Live Auctions Update", "Live bidding with in-game cash, a tow truck and one new car."],
+      rincian: {
+        id: ["Legend Auctions: tawaran tertinggi membawa pulang mobilnya", "Hudson Reaper: truk derek yang membuka Tow Deals", "Nisho Revela S: coupe turbo, dengan body kit Source Lab", "Serpent: Special Drop dari Venom ATK, hanya 2 warna", "Transmisi Sequential: hanya di rak Featured"],
+        en: ["Legend Auctions: the highest bid takes the car home", "Hudson Reaper: a tow truck that unlocks Tow Deals", "Nisho Revela S: a turbo coupe, with the Source Lab body kit", "Serpent: a Special Drop of the Venom ATK in only 2 colors", "Sequential transmissions: only on the Featured stands"],
+      } },
+    { waktu: "2026-11-21T23:19:00Z", besar: true, kode: ["paintshopupdate"],
+      gambar: gbr("venom", 432, "Gambar resmi Customization Update dengan mobil Venom", "Official Customization Update artwork with the Venom"),
+      id: ["Paint Booth Update", "Paint Booth dirombak, dan Venom datang dengan mesin 8.4L V10."],
+      en: ["Paint Booth Update", "The Paint Booth was rebuilt, and the Venom arrived with an 8.4L V10."],
+      rincian: {
+        id: ["Paint Booth: preview langsung, cat interior, dan cat velg", "Bahan cat: Satin, Alcantara, Plaid, Houndstooth, dan Carbon Fiber dibeli sekali untuk semua mobil", "Mobil: Venom dan Venom ATK yang lebih langka", "Body kit: Marga Hills, Super Seven, dan Clubsport", "Stunt Mountain County Park: lokasi baru untuk car show", "Freecam: di bar atas"],
+        en: ["Paint Booth: live preview, interior paint and rim paint", "Materials: Satin, Alcantara, Plaid, Houndstooth and Carbon Fiber, bought once for every car", "Cars: the Venom and the rarer Venom ATK", "Body kits: Marga Hills, Super Seven and Clubsport", "Stunt Mountain County Park: a new spot for car shows", "Freecam: in the top bar"],
+      } },
+    { waktu: "2026-11-15T00:29:00Z", besar: true, kode: ["nextupdatehype"],
+      gambar: gbr("body-kit", 432, "Gambar resmi Body Kit Update", "Official Body Kit Update artwork"),
+      id: ["Body Kit Update", "Dua body kit pertama, mesin rotary untuk MT7, dan rak Featured yang berganti tiap hari."],
+      en: ["Body Kit Update", "The first two body kits, a rotary engine for the MT7, and Featured stands that change daily."],
+      rincian: {
+        id: ["Body kit: Tachikoma untuk R64 Turbo dan Top Speed untuk Strata", "MT7: mesin 1.3L Twin-Rotor sendiri", "Warna velg: pilih sendiri atau ketik kode hex", "Kursi: Carbon Bucket, Carbon Sport, dan Fabric Sport", "DMV: nomor pelat yang tidak bisa dipakai pemain lain"],
+        en: ["Body kits: Tachikoma for the R64 Turbo and Top Speed for the Strata", "MT7: its own 1.3L Twin-Rotor engine", "Rim colors: pick your own or type a hex code", "Seats: Carbon Bucket, Carbon Sport and Fabric Sport", "DMV: plate numbers nobody else can claim"],
+      } },
+    { waktu: "2026-11-08T08:50:00Z", besar: true, kode: [],
+      gambar: gbr("dyno", 432, "Gambar resmi Dyno Update", "Official Dyno Update artwork"),
+      id: ["Performance Update Pt. 2", "Ukur tenaga di Dyno, buat tune sendiri, dan beli Warehouse Garage."],
+      en: ["Performance Update Pt. 2", "Measure power on the Dyno, build your own tunes, and buy the Warehouse Garage."],
+      rincian: {
+        id: ["Dyno: rekor tenaga barumu diumumkan ke seluruh server", "Custom Tunes: buat di Tuning Pad", "Warehouse Garage: $250,000, dengan tempat memajang mobil", "Klakson: tekan H", "Burnout: TCS mati, tahan rem tangan dan gas", "Parts Clerk: beli bagian mobil dari pemain"],
+        en: ["Dyno: a new power record is announced to the whole server", "Custom Tunes: build them on the Tuning Pads", "Warehouse Garage: $250,000, with spots to display cars", "Horn: press H", "Burnouts: TCS off, hold the handbrake and gas", "Parts Clerk: buys car parts from players"],
+      } },
+    { waktu: "2026-11-01T05:28:00Z", besar: true, kode: [],
+      gambar: gbr("performance-shop", 432, "Performance Shop, gambar dari developer", "The Performance Shop, picture from the developer"),
+      id: ["Performance Shop dibuka", "Tempat baru untuk tune, suspensi, dan suku cadang performa, plus map penuh."],
+      en: ["The Performance Shop opens", "A new place for tunes, suspension and performance parts, plus a full map."],
+      rincian: {
+        id: ["Tuning Bay: pasang tune Stage 1 lewat komputernya", "Suspension Bay: atur camber, offset, ketinggian, dan kekerasan", "Map penuh: tekan Y untuk GPS dan teleport", "Falken Strada GT: kini muncul di junkyard", "Peringatan: mobil memberi tahu kerusakan yang membuatnya bermasalah"],
+        en: ["Tuning Bay: flash a Stage 1 tune from its computer", "Suspension Bay: set camber, offset, ride height and stiffness", "Full map: press Y for GPS and teleport", "Falken Strada GT: now turns up in the junkyard", "Warnings: your car tells you which fault is causing trouble"],
+      } },
+    { waktu: "2026-10-29T11:08:00Z", besar: true, kode: [],
+      id: ["Engine swap", "Mesin dari mobil lain bisa dipasang di 13 mobil, dan Drag Strip dibuka."],
+      en: ["Engine swaps", "13 cars can take an engine from another car, and the Drag Strip opened."],
+      rincian: {
+        id: ["Engine swap: kosongkan ruang mesin, lalu pasang blok mesin lain", "Drag Strip: di loading dock, sendirian atau lawan teman", "Premium Auction Garage: $125,000", "Hadiah grup: $5,000 sekali saja", "Mobil pelanggan: bagian mesin yang hilang gratis dipesan"],
+        en: ["Engine swaps: strip the engine bay, then drop in another block", "Drag Strip: at the loading dock, solo or against a friend", "Premium Auction Garage: $125,000", "Group reward: $5,000, one time", "Customer cars: missing engine parts are free to order"],
+      } },
+  ],
+};

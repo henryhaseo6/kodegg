@@ -236,6 +236,9 @@ export const SERVER_RESMI = [
   // THE PHONE (21 Des 2026): server "Zynapse Studio", "The official community for THE PHONE on Roblox", sama dengan grup Roblox 79003607
   // yang memiliki gamenya. Masa berlaku undangannya belum dicek.
   { guildId: "1531160030081191958", game: "the-phone", platform: "roblox", server: "Zynapse Studio", invite: "https://discord.gg/P4vur4zja4" },
+  // Mechanic Legends (21 Des 2026): channel #information-nya menaut place 82854191372599 dan grup Roblox Wrench Work 229375011, pemilik gamenya
+  // yang terverifikasi. Undangannya alamat khusus server (vanity).
+  { guildId: "1491314257126756352", game: "mechanic-legends-wffi", platform: "roblox", server: "Mechanic Legends", invite: "https://discord.gg/mechanic" },
 ];
 
 /** guildId → entri server resmi. */
@@ -246,7 +249,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -289,6 +292,9 @@ export const KANAL_ASAL = {
   "1572631291332001882": { guildId: ZYNAPSE, nama: "codes" },
   "1569614313881341963": { guildId: ZYNAPSE, nama: "updates" },
   "1569594057108226089": { guildId: ZYNAPSE, nama: "announcements" },
+  "1570145014929948843": { guildId: MEKANIK, nama: "game-codes" },
+  "1502177517770117251": { guildId: MEKANIK, nama: "announcements" },
+  "1555382928861696113": { guildId: MEKANIK, nama: "sub-announcements" },
 };
 
 /**
