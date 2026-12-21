@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:11:58.362Z",
+ "updatedAt": "2026-12-21T17:06:34.729Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2503,6 +2503,22 @@
     }
    }
   ],
+  "notoriety": [
+   {
+    "id": "1584616682034143055",
+    "waktu": "2026-12-21T17:00:57.751Z",
+    "url": "https://www.roblox.com/events/3557359263194153627",
+    "jenis": "event",
+    "judul": {
+     "id": "Event Heistmas dengan kalender adven dan Krampus Safes",
+     "en": "Heistmas event with advent calendar and Krampus Safes"
+    },
+    "isi": {
+     "id": "Setiap hari satu pintu kalender adven terbuka dan memperlihatkan hadiah. Krampus Safes edisi terbatas juga tersedia di toko selama waktu terbatas, dan kosmetik bertema musim dingin ikut hadir.",
+     "en": "Each day a new door on the advent calendar opens to reveal loot. Limited-edition Krampus Safes are also available in the shop for a limited time, and winter-themed cosmetics are included."
+    }
+   }
+  ],
   "nte": [
    {
     "id": "1584503700721057395",
@@ -3735,6 +3751,22 @@
     }
    }
   ],
+  "toilet-masters-tower-defense": [
+   {
+    "id": "1583484013359138724",
+    "waktu": "2026-12-18T14:00:08.495Z",
+    "url": "https://www.roblox.com/events/3981917485516587640",
+    "jenis": "update",
+    "judul": {
+     "id": "Raid Juggernaut's Assault dan arc Astro Toilet",
+     "en": "Juggernaut's Assault raid and the Astro Toilet arc"
+    },
+    "isi": {
+     "id": "Raid baru Juggernaut's Assault berisi 5 babak melawan armada Astro. Unit Godly baru G-Toilet 5.0 dan 13 musuh Astro ditambahkan, dan Astro Toilet hanya bisa dilukai oleh kerusakan Soundwave dan Explosive.",
+     "en": "The new Juggernaut's Assault raid has 5 acts against the Astro fleet. The new Godly unit G-Toilet 5.0 and 13 new Astro enemies are added, and only Soundwave and Explosive damage can hurt Astro Toilets."
+    }
+   }
+  ],
   "toilet-tower-defense": [
    {
     "id": "1581370091923156125",
@@ -4278,7 +4310,6 @@
   "1581415441082755795": "e010a7ce0f28",
   "1583559709741460716": "1ff006040f95",
   "1583184754227331890": "00ca8d027422",
-  "1581355029019772620": "686e18c13579",
   "1583594933846383008": "7e2e6d7d426d",
   "1583574749534492025": "81e7ddc45b5a",
   "1583287684301301742": "dc08a937314b",
@@ -4288,7 +4319,6 @@
   "1583623831245895112": "aa3890686af7",
   "1583831363478985429": "604b1ccc58b6",
   "1583514347869948038": "1ada568edd3f",
-  "1581355089187179547": "9020e2088a18",
   "1581385194324863848": "23de31a8dbdd",
   "1581415426326567529": "18659b612e53",
   "1583219777848897004": "9fa4897b966c",
@@ -4299,7 +4329,6 @@
   "1583605022003504837": "887b13f86899",
   "1583607309220458627": "8b73e659922c",
   "1583847899563823249": "1f264a751b0c",
-  "1581355096514947143": "c076e3f633d4",
   "1583846482644553325": "6a8f9f8732e4",
   "1581747630466841677": "388997ff339c",
   "1582804691107911798": "e46ed7d958aa",
@@ -4328,7 +4357,6 @@
   "1581732495438275946": "a32f1cc48cc3",
   "1583831510996941053": "760d76aa3539",
   "1583559577339831738": "e56be11c7e28",
-  "1581355044119617202": "b286fe23db15",
   "1583838850836242409": "71b8e19f4c13",
   "1583476633821455961": "f8d22a33af48",
   "1581415486083387904": "13f655e07798",
@@ -4348,7 +4376,6 @@
   "1583876564582476816": "55cb6f44202a",
   "1583876713262985075": "b8271bb16bb1",
   "1582887580684071271": "0d5bf34e7a33",
-  "1581355051736566520": "6b2e8b63de1d",
   "1581846952516057352": "f39894fa7617",
   "1583483977728209837": "5aacaf95e2ff",
   "1583846599896299405": "7af2e48bf2ef",
@@ -4783,6 +4810,9 @@
   "1584014015196618789": "b1d433b7fdea",
   "1583906926645756254": "d6ad3cd9ce95",
   "1584601506089506178": "f1e09da4c518",
-  "1584602048756981862": "f6a2d74e47e0"
+  "1584602048756981862": "f6a2d74e47e0",
+  "1583620008285133746": "b10f08aa6fcd",
+  "1583484013359138724": "32c093d31e7a",
+  "1584616682034143055": "1a9d0f8517a4"
  }
 }
