@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:21:40.009Z",
+ "updatedAt": "2026-12-21T18:31:58.622Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2387,6 +2387,30 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1584639007093170329",
+    "waktu": "2026-12-21T18:29:17.946Z",
+    "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1584638912662478942",
+    "jenis": "update",
+    "judul": {
+     "id": "Keringanan syarat Lahir Kembali 6, 10",
+     "en": "Easier Rebirth 6, 10 requirements"
+    },
+    "isi": {
+     "id": "Pembaruan berikutnya meringankan syarat Lahir Kembali 6, 10, jadi sebaiknya jangan buru-buru mengerjakannya dulu.",
+     "en": "The next update makes Rebirth 6, 10 easier, so it is better not to rush it yet."
+    },
+    "rincian": {
+     "id": [
+      "Tiket memancing auto: 2.000 ikan pancingan tangan juga dihitung dari tiket memancing auto",
+      "Sifat perubahan: berlaku satu kali saja"
+     ],
+     "en": [
+      "Auto-fishing ticket: the 2,000 hand-caught fish will also count with the auto-fishing ticket",
+      "One-time change: this applies only once"
+     ]
+    }
+   },
    {
     "id": "1584290353215709215",
     "waktu": "2026-12-20T19:20:57.862Z",
@@ -4849,6 +4873,7 @@
   "1584628658633445537": "6ce39a00715f",
   "1584633641718517891": "d2ccd0f8ee37",
   "1584631621187868596": "45729f3d082d",
-  "1584636374240206951": "aa1f0709b3a7"
+  "1584636374240206951": "aa1f0709b3a7",
+  "1584639007093170329": "abdc2f6addb7"
  }
 }
