@@ -50,6 +50,12 @@ test("cuma jelas sebagai kode dari nama channelnya → ditahan; balasan \"kode\"
   assert.equal(baca([forward(0, TRENCH, "MERRYXMAS26")], new Map([["trench-decay", new Map([["merryxmas26", "aktif"]])]]))[0].ragu, undefined, "kode yang sudah kita punya tak dialarmkan");
 });
 
+test("channel yang ID-nya dikenal: kode polos dari #codes langsung diterima, game dari servernya", () => {
+  const f = forward(0, "1572328438461890660", "UPDATE1"); f.message_reference.channel_id = "1572445218983383040";
+  const [p] = baca([f]);
+  assert.deepEqual([p.game, p.platform, p.komunitas, p.channelAsal, p.kode.map((k) => k.code)], ["shinobi-origins", "roblox", undefined, "Shinobi Origins #codes", ["UPDATE1"]]);
+});
+
 test("nama pengirim tak pernah tersimpan, di channel dan cara kirim apa pun", () => {
   const semua = rapikanKotak([kirim(0, { content: "Trench Decay\nNew code: `ABC123`" }), forward(1, "999", "Code: `XYZ789`"), kirim(2, { content: "halo" }), forward(3, TRENCH, "x", { lampiran: [{ content_type: "image/png", url: "https://cdn/x.png" }] })], opsi).pesan;
   assert.equal(semua.length, 4);

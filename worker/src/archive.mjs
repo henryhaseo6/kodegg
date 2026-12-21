@@ -119,7 +119,11 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
   for (const item of freshActive) (kedaluwarsa(item) ? freshKedaluwarsa : freshHidup).push(item);
 
   const active = freshHidup.map((item) => {
-    const prior = prevByKey.get(K(item)) ?? prevByKeyCI.get(K(item).toLowerCase());
+    const tercatat = prevByKey.get(K(item)) ?? prevByKeyCI.get(K(item).toLowerCase());
+    // Kode yang tadinya hanya ada di situs editorial (kode-editorial.mjs) lalu dicatat RoCodes/Den dinilai
+    // seperti kode yang baru ditemukan. Kalau tidak, jam ditemukannya milik situs editorial dan kode yang
+    // memang baru rilis tak pernah dapat notifikasi.
+    const prior = tercatat?.editorial && !item.editorial ? null : tercatat;
     // `bulk` = umur TAK DIKETAHUI, jadi kode tak boleh diperlakukan sebagai baru.
     //
     // Dua keadaan menghasilkan itu, dan yang kedua baru ketahuan 7 Agu 2026:
@@ -273,6 +277,9 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
   for (const item of prevActive) {
     const key = K(item);
     if (activeKeys.has(key) || archiveByKey.has(key)) continue;
+    // Nasib kode editorial sudah diputus fetch-roblox. Yang tak dikembalikannya berarti kini dicatat
+    // RoCodes/Den dengan ejaan lain; menahannya sebagai "hilang" menampilkan satu kode dua kali.
+    if (item.editorial && covered.has(item.game)) continue;
     // Game PENSIUN: sumbernya sudah dicabut, bukan sedang ngadat. Menahannya
     // sbg `stale` berarti memajang kode yang tak akan pernah diverifikasi lagi
     // (Guardian Tales: 39 hari). Arsipkan — kodenya TIDAK hilang, statusnya

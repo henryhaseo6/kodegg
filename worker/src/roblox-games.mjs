@@ -185,6 +185,12 @@ export const ROBLOX_REDEEM_NOTE = {
       { label: "Discord TRENCH: DECAY", url: "https://discord.gg/trenchdecay" },
     ],
   },
+  // #change-logs Discord resminya, UPDATE 1 (19 Des 2026): "Codes now require you to be in the game's Roblox group."
+  "shinobi-origins": {
+    en: "You must join the Anime Core Studio group on Roblox. Since Update 1, codes only work for its members.",
+    id: "Kamu harus bergabung dengan grup Roblox Anime Core Studio. Sejak Update 1, kode hanya bisa dipakai anggotanya.",
+    links: [{ label: "Anime Core Studio", url: "https://www.roblox.com/communities/175661976" }],
+  },
 };
 
 // Slug URL keyword dari NAMA (mis. "Blox Fruits" -> "blox-fruits") untuk /roblox/<slug>.

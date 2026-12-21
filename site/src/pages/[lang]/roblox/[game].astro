@@ -136,6 +136,10 @@ function fmtPlayers(n) {
   return String(n);
 }
 
+// Game yang belum dicatat RoCodes/Den: sebut sumbernya apa adanya.
+const daftar = (x) => new Intl.ListFormat(id ? "id-ID" : "en-GB").format(x);
+const situsRagu = [...new Set(g.active.filter((c) => c.editorial && c.check).flatMap((c) => c.sources ?? []))];
+
 // FAQ per game — jawaban BERSUMBER dari fakta nyata (data kode, cara redeem
 // standar Roblox, cara kerja KodeGG), bukan trivia game yang dikarang.
 const faqs = [
@@ -159,7 +163,11 @@ const faqs = [
   },
   {
     q: id ? `Seberapa sering kode ${gname} diperbarui di KodeGG?` : `How often are ${gname} codes updated on KodeGG?`,
-    a: id
+    a: g.tanpaPrimer && sumberHalaman.length
+      ? (id
+        ? `Dicek otomatis tiap jam dari ${daftar(sumberHalaman)}. RoCodes.gg dan Roblox Den belum mencatat kode game ini. ${situsRagu.length ? `Kode yang baru dicatat ${daftar(situsRagu)} saja ditandai CEK DULU karena belum dikonfirmasi. ` : ""}Kode kedaluwarsa diarsipkan, tidak dihapus.`
+        : `Checked automatically every hour from ${daftar(sumberHalaman)}. RoCodes.gg and Roblox Den don't list codes for this game yet. ${situsRagu.length ? `Codes listed only by ${daftar(situsRagu)} are marked CHECK FIRST because they are not confirmed yet. ` : ""}Expired codes are archived, not deleted.`)
+      : id
       ? (discordCepat ? "Kode dari Discord resmi developer dibaca tiap 10 menit dan biasanya tampil dalam 15 menit. " : "") + "Otomatis tiap jam dari RoCodes.gg, Roblox Den, deskripsi resmi game, dan Discord resmi developer, lalu di-cross-check dengan situs editorial besar (Pocket Tactics, Beebom, Techwiser, dll). Kode kedaluwarsa diarsipkan, tidak dihapus."
       : (discordCepat ? "Codes from the developer's official Discord are read every 10 minutes and usually show up within 15 minutes. " : "") + "Automatically every hour from RoCodes.gg, Roblox Den, the official game description and the developer's Discord, then cross-checked with major editorial sites (Pocket Tactics, Beebom, Techwiser, etc.). Expired codes are archived, not deleted.",
   },
