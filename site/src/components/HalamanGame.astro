@@ -140,7 +140,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 {riwayat.some((u) => u.otomatis) && (id ? " Yang bertanda “ringkasan otomatis” disusun bot kami dari pengumuman resmi." : " Entries marked “automatic summary” are written by our bot from the official announcement.")}
                 {riwayat.some((u) => u.kode.some(mati)) && (id ? " Kode yang dicoret sudah kedaluwarsa." : " Codes with a line through them have expired.")}
                 {riwayat.some((u) => u.banner) && (id ? " Banner event milik developer gamenya, diambil dari halaman event resminya di Roblox." : " Event banners belong to the game's developer and come from the official Roblox event pages.")}
-                {c.gambarMilik && riwayat.some((u) => u.gambar) && (id ? ` Gambar rilisnya milik ${c.gambarMilik}, dari pengumuman yang sama.` : ` The release art belongs to ${c.gambarMilik} and comes from the same announcements.`)}
+                {c.gambarMilik && riwayat.some((u) => u.gambar) && (id ? ` Gambar tiap versi milik ${c.gambarMilik}, dari pengumuman resminya.` : ` The version artwork belongs to ${c.gambarMilik} and comes from its official announcements.`)}
               </p>
               {perTahun.map(([t, isi]) => (
                 <section aria-labelledby={`y${t}`}>
