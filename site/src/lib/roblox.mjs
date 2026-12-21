@@ -372,6 +372,21 @@ export const kodeDeskripsiPerGame = bacaDeskripsi;
 // berurut menurut tanggal pengumumannya (17 Des 2026: ACX DELAYSADERSCHRISTMAS
 // sudah tayang di halaman gamenya tapi tak muncul di beranda, karena beranda hanya
 // membaca kode dari sumber). Begitu sumber mencatatnya, kartu sumber yang dipakai.
+// Game Roblox yang pengumuman Discord resminya masuk ke feed kita (≤30 hari): kode barunya
+// dibaca jalur cepat tiap 10 menit dan langsung dideploy, jadi halamannya boleh menulis
+// "biasanya tampil dalam 15 menit" (lib/deskripsi-meta.mjs). Pesan yang dihapus, pesan Follow,
+// dan server komunitas (belum terbukti resmi) tak dihitung.
+export const gameDiscordCepat = memoOnFiles([FEED_DISCORD], async () => {
+  let feed = null;
+  try {
+    feed = await readJson(FEED_DISCORD);
+  } catch {
+    return new Set();
+  }
+  const batas = Date.now() - 30 * 864e5;
+  return new Set((feed?.pesan ?? []).filter((p) => p.platform === "roblox" && p.game && !p.dihapus && !p.komunitas && p.jenis !== "follow" && Date.parse(p.waktu) >= batas).map((p) => p.game));
+});
+
 const kodeDiscordSaja = memoOnFiles(DESK, async () => {
   const out = [];
   for (const [g, arr] of Object.entries(await bacaDeskripsi())) {

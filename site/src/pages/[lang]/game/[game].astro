@@ -146,8 +146,8 @@ const meta = {
     ? judulPas([`Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my}`, `Kode ${gameMeta.name} ${my}`])
     : judulPas([`${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`, `${gameMeta.name} Redeem Codes ${my} — KodeGG`, `${gameMeta.name} Redeem Codes ${my}`, `${gameMeta.name} Codes ${my}`]),
   desc: descKode ?? (id
-    ? `Kode redeem ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Diperbarui otomatis tiap jam.`
-    : `Latest active ${gameMeta.name} redeem codes for ${my} plus live events. Auto-updated hourly.`),
+    ? `Kode redeem ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Dicek tiap jam, kode mati diarsipkan.`
+    : `Latest active ${gameMeta.name} redeem codes for ${my} plus live events. Checked hourly; expired codes are archived.`),
 };
 
 const site = Astro.site.href.replace(/\/$/, "");
