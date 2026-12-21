@@ -121,7 +121,7 @@ test("kode editorial yang akhirnya dicatat RoCodes/Den dinilai sebagai temuan ba
 
 // ── Bot sungguhan ────────────────────────────────────────────────────────────
 const WORKER = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const ID = "shinobi-origins", UID = 101, PLACE = 1010;
+const ID = "ninja-tiruan", UID = 101, PLACE = 1010; // game fiktif: Shinobi Origins sendiri sudah punya kode resmi (riwayat-shinobi.mjs)
 const JAM = 36e5, HARI = 24 * JAM;
 const TIRUAN = `
 import { readFileSync } from "node:fs";
@@ -155,10 +155,10 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   const biasa = (code) => ({ game: "contoh", gameName: "Contoh", source: "RoCodes.gg", sources: ["RoCodes.gg"], code, firstSeenAt: now, fetchedAt: now });
   writeFileSync(join(data, "roblox-codes.json"), JSON.stringify({ games: { contoh: { name: "Contoh", slug: "contoh", rocodesSlug: "contoh", universeId: 77, players: 9000, roAt: 1 } }, active: [biasa("LAMA1"), biasa("LAMA2")], archive: [] }));
 
-  const B = "https://beebom.com/shinobi-origins-codes/", RO = `https://rocodes.gg/codes/${ID}`;
+  const B = "https://beebom.com/ninja-tiruan-codes/", RO = `https://rocodes.gg/codes/${ID}`;
   const game = {
     77: { name: "Contoh", playing: 9000 },
-    [UID]: { name: "Shinobi Origins [UPDATE 1]", playing: 27000 },
+    [UID]: { name: "Ninja Tiruan [UPDATE 1]", playing: 27000 },
     102: { name: "Build an Army", playing: 11000, desk: "Use code RELEASE for x2 luck! NEW CODE: PRESENT" }, // kodenya di deskripsi & Beebom
     103: { name: "Kosong Melulu", playing: 8000 }, // artikelnya ada, kodenya tidak
     104: { name: "Salah Orang", playing: 7000 }, // artikelnya membahas game lain
@@ -166,10 +166,10 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   };
   const tulis = (ms) => new Date(ms).toISOString().slice(0, 19);
   const art = (slug, judul, ubah = T0 - HARI) => ({ slug, link: `https://beebom.com/${slug}/`, title: { rendered: judul }, date_gmt: "2026-12-01T00:00:00", modified_gmt: tulis(ubah) });
-  let artikel = [art("shinobi-origins-codes", "Shinobi Origins Codes (December 2026)"), art("build-an-army-codes", "Build an Army Codes"), art("kosong-melulu-codes", "Kosong Melulu Codes"), art("salah-orang-codes", "Salah Orang 2 Codes")];
+  let artikel = [art("ninja-tiruan-codes", "Ninja Tiruan Codes (December 2026)"), art("build-an-army-codes", "Build an Army Codes"), art("kosong-melulu-codes", "Kosong Melulu Codes"), art("salah-orang-codes", "Salah Orang 2 Codes")];
   const halaman = {
     [B]: beebom([["UPDATE1", "100 Spins"], ["SHINOBI", "2x Luck"], ["TUTUP", "5 Spins"], ["DIBANTAH", "x"], ["10KDC", "40 Spins"]]),
-    "https://techwiser.com/roblox-shinobi-origins-codes/": beebom([["SHINOBI", "x"], ["CUMATECHWISER", "x"]], ["DIBANTAH"]),
+    "https://techwiser.com/roblox-ninja-tiruan-codes/": beebom([["SHINOBI", "x"], ["CUMATECHWISER", "x"]], ["DIBANTAH"]),
     "https://beebom.com/build-an-army-codes/": beebom([["PRESENT", "1 Gift"], ["ARMY1", "x"]]),
     "https://beebom.com/kosong-melulu-codes/": beebom([]),
     "https://beebom.com/salah-orang-codes/": beebom([["SALAH1", "x"]]),
@@ -180,7 +180,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
     "https://gamerant.com/contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["RAGU1", "x"]]),
   };
   // Discord resmi: masa berlaku yang sudah lewat menang atas Beebom; yang masih berlaku menguatkannya.
-  const dc = (code, jamLalu, endsAt = null) => ({ id: code, waktu: new Date(T0 - jamLalu * JAM).toISOString(), game: ID, platform: "roblox", server: "Shinobi Origins #codes", cuplikan: code, kode: [{ code, reward: null, ...(endsAt ? { endsAt } : {}) }] });
+  const dc = (code, jamLalu, endsAt = null) => ({ id: code, waktu: new Date(T0 - jamLalu * JAM).toISOString(), game: ID, platform: "roblox", server: "Ninja Tiruan #codes", cuplikan: code, kode: [{ code, reward: null, ...(endsAt ? { endsAt } : {}) }] });
   let pesan = [dc("10KDC", 72, new Date(T0 - 24 * JAM).toISOString())];
   const jalan = async (geser) => {
     writeFileSync(join(data, "discord-feed.json"), JSON.stringify({ pesan }));
@@ -198,7 +198,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   assert.deepEqual(Object.keys(r.aktif), ["UPDATE1", "SHINOBI", "TUTUP"], "yang dibantah Techwiser, tak ada di Beebom, atau sudah mati menurut Discord resmi tak tampil");
   for (const c of Object.values(r.aktif)) assert.deepEqual([c.check, c.verified, c.bulk, c.date ?? null, c.source], [true, false, true, null, "Beebom"]);
   assert.deepEqual([r.aktif.SHINOBI.sources, r.aktif.SHINOBI.reward, r.aktif.UPDATE1.sourceUrls.Beebom], [["Beebom", "Techwiser"], "2x Luck", B]);
-  assert.deepEqual([r.g.name, r.g.slug, r.g.universeId, r.g.placeId, r.g.players, r.g.tanpaPrimer, r.g.howTo.length], ["Shinobi Origins", ID, UID, PLACE, 27000, true, 3]);
+  assert.deepEqual([r.g.name, r.g.slug, r.g.universeId, r.g.placeId, r.g.players, r.g.tanpaPrimer, r.g.howTo.length], ["Ninja Tiruan", ID, UID, PLACE, 27000, true, 3]);
   assert.deepEqual(r.baru.codes, [], "tanpa notifikasi");
   assert.deepEqual(r.baru.bulkGames.map((x) => x.game).sort(), ["build-an-army", ID], "halaman barunya tetap dikabarkan ke IndexNow");
   assert.deepEqual(r.mati.filter((m) => m.game === ID), [], "belum terbit bukan slug mati");
@@ -217,7 +217,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   assert.deepEqual([r.ambil(B), r.ambil("https://beebom.com/kosong-melulu-codes/")], [false, false]);
 
   // 3. Halaman RoCodes bernama sama tapi milik game lain diabaikan; TUTUP dinyatakan expired → arsip.
-  halaman[RO] = rocodes("Shinobi Origins", 999, 9, [["PALSU", null]]);
+  halaman[RO] = rocodes("Ninja Tiruan", 999, 9, [["PALSU", null]]);
   halaman[B] = beebom([["SHINOBI", "2x Luck"], ["UPDATE1", "100 Spins"]], ["TUTUP"]);
   artikel = artikel.map((a) => (a.link === B ? { ...a, modified_gmt: tulis(T0 + 20 * JAM) } : a));
   pesan = [...pesan, dc("SHINOBI", 1), dc("UPDATE1", 30, new Date(T0 + 24 * JAM).toISOString())];
@@ -232,7 +232,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
 
   // 4. RoCodes menerbitkan halaman yang benar: kodenya diambil alih, sisanya CEK DULU, tanpa notifikasi katalog.
   const baruRilis = new Date(T0 + 4 * HARI).toISOString();
-  halaman[RO] = rocodes("Shinobi Origins", UID, PLACE, [["Tutup", baruRilis], ["ROCODES1", baruRilis]]);
+  halaman[RO] = rocodes("Ninja Tiruan", UID, PLACE, [["Tutup", baruRilis], ["ROCODES1", baruRilis]]);
   r = await jalan(5 * HARI);
   assert.deepEqual(Object.keys(r.aktif).sort(), ["ROCODES1", "SHINOBI", "Tutup"]);
   assert.deepEqual([r.aktif.Tutup.editorial, r.aktif.Tutup.check, r.aktif.SHINOBI.check, r.g.tanpaPrimer], [undefined, undefined, true, undefined]);

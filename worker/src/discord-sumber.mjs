@@ -187,9 +187,10 @@ export const SERVER_RESMI = [
   { guildId: "950244160684834837", game: "endfield", platform: "mobile", server: "Arknights: Endfield Official", invite: "https://discord.gg/akendfield" },
   { guildId: "1123003699644596285", game: "crk", platform: "mobile", server: "CookieRun: Kingdom", invite: "https://discord.gg/crkingdomen" },
   { guildId: "1504750596933030000", game: "evernight", platform: "mobile", server: "Ever Night", invite: "https://discord.com/invite/5cJWYEj5wE", komunitas: true },
-  // Shinobi Origins (21 Des 2026): pesan di #official-links server ini menautkan place 134359460940511 dan grup Roblox
-  // 175661976, sama persis dengan game & pembuatnya di API Roblox. #codes bukan channel pengumuman (tak bisa di-Follow).
-  { guildId: "1572328438461890660", game: "shinobi-origins", platform: "roblox", server: "Shinobi Origins", invite: "https://discord.com/invite/tYw7p7a5P7" },
+  // Shinobi Origins (21 Des 2026): #official-links servernya menaut place 134359460940511 dan grup Roblox 175661976, sama
+  // dengan game aslinya, dan undangan di artikel Beebom menuju server yang sama. Undangannya yang ditulis developer di
+  // #announcements 19 Des, sekaligus peringatan bahwa ada server palsu yang meniru.
+  { guildId: "1572328438461890660", game: "shinobi-origins", platform: "roblox", server: "Shinobi Origins", invite: "https://discord.gg/uZg6PK24e" },
 ];
 
 /** guildId → entri server resmi. */
