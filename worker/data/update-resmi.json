@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:32:01.493Z",
+ "updatedAt": "2026-12-21T09:11:44.122Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -275,6 +275,23 @@
    }
   ],
   "anime-crusaders": [
+   {
+    "id": "1584495405687644161",
+    "waktu": "2026-12-21T08:37:48.814Z",
+    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
+    "jenis": "event",
+    "kode": [
+     "CHRISTMASSPIRITRUKIA"
+    ],
+    "judul": {
+     "id": "Snowflake Currency boost",
+     "en": "Snowflake Currency boost"
+    },
+    "isi": {
+     "id": "Currency Snowflake naik 70% selama 4 hari. Kalau boost belum aktif di run kamu, rejoin.",
+     "en": "Snowflake currency gets a 70% boost for 4 days. If the boost is not active in your run, rejoin."
+    }
+   },
    {
     "id": "1584215207050223818",
     "waktu": "2026-12-20T14:22:32.435Z",
@@ -1724,6 +1741,21 @@
    }
   ],
   "hsr": [
+   {
+    "id": "1584498052159246456",
+    "waktu": "2026-12-21T06:08:25.957Z",
+    "url": "https://discord.com/channels/884849473329692723/894451265323552808/1584452467507077140",
+    "jenis": "jadwal",
+    "sampai": "2026-12-23",
+    "judul": {
+     "id": "Maintenance update Version 4.8 dijadwalkan 23 Desember 2026",
+     "en": "Version 4.8 maintenance scheduled for December 23, 2026"
+    },
+    "isi": {
+     "id": "Pre-installation Version 4.8 dimulai 21 Desember 2026 pukul 14:00 (UTC+8), dan beberapa resource bisa diunduh lebih awal. Maintenance update oleh Express Crew dijadwalkan 23 Desember 2026 pukul 06:00 (UTC+8), setelah itu game diperbarui ke Version 4.8 \"Traveler from the Film Reel\".",
+     "en": "Version 4.8 pre-installation begins December 21, 2026 at 14:00 (UTC+8), and some resources can be downloaded early. Maintenance by the Express Crew is scheduled for December 23, 2026 at 06:00 (UTC+8), after which the game updates to Version 4.8 \"Traveler from the Film Reel\"."
+    }
+   },
    {
     "id": "1583725948933771264",
     "waktu": "2026-12-19T05:03:18.967Z",
@@ -4642,6 +4674,9 @@
   "1584486994631856170": "bb71d01293bb",
   "1584487032066146355": "d584e626f869",
   "1584487064840446016": "fb6e6bb19f8c",
-  "1584487094242386042": "e2c4c17a027a"
+  "1584487094242386042": "e2c4c17a027a",
+  "1584498052159246456": "3172e601af4e",
+  "1584495405687644161": "6aa00acfbf8c",
+  "1584495442719146086": "4c37026d3ee4"
  }
 }
