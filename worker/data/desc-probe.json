@@ -113867,6 +113867,11 @@
    "tulis": "Underworld",
    "pertama": 1797836359517,
    "terakhir": "2026-12-21"
+  },
+  "1000likes": {
+   "tulis": "1000LIKES",
+   "pertama": 1797851137081,
+   "terakhir": "2026-12-21"
   }
  },
  "build-a-mosque": {
@@ -113923,6 +113928,18 @@
   "lamps": {
    "tulis": "lamps",
    "pertama": 1797836359517,
+   "terakhir": "2026-12-21"
+  }
+ },
+ "ability-craft": {
+  "fundamentals": {
+   "tulis": "fundamentals",
+   "pertama": 1797851137081,
+   "terakhir": "2026-12-21"
+  },
+  "craftable": {
+   "tulis": "craftable",
+   "pertama": 1797851137081,
    "terakhir": "2026-12-21"
   }
  }

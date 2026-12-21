@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:15:15.323Z",
+ "updatedAt": "2026-12-21T11:05:58.412Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -356,8 +356,14 @@
   ],
   "anime-girl-rng": [
    {
+    "id": "3215559789197263484",
+    "judul": "[ POST CHRISTMAS UPDATE ]",
+    "mulai": "2026-12-23T20:00:51.243Z",
+    "akhir": "2026-12-24T20:00:51.243Z"
+   },
+   {
     "id": "6314552618498785932",
-    "judul": "[ POST CHRISTMAS UPD! ]",
+    "judul": "[ PRE CHRISTMAS UPD! ]",
     "mulai": "2026-12-26T20:00:13.023Z",
     "akhir": "2026-12-27T20:00:13.023Z"
    }
@@ -2260,6 +2266,12 @@
     "judul": "Community Update",
     "mulai": "2026-12-23T17:00:35.713Z",
     "akhir": "2026-12-23T17:40:35.713Z"
+   },
+   {
+    "id": "3787077611816092427",
+    "judul": "NEW YEAR'S UPDATE",
+    "mulai": "2026-12-30T17:00:23.818Z",
+    "akhir": "2026-12-30T18:00:23.818Z"
    }
   ],
   "pull-a-sword": [
