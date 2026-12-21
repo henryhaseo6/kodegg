@@ -28,10 +28,10 @@ export default {
       en: "How to shift, level up fast and use Prestige, plus Waves Market prices and Divine perks in Attack on Titan Revolution.",
     },
   },
-  diperbarui: "2026-12-20T19:30:00Z",
+  diperbarui: "2026-12-21T20:15:00Z",
   ringkas: {
-    id: "Attack on Titan Revolution adalah game aksi di Roblox dari AoTR [PI]. Kamu melawan titan dengan ODM gear, menamatkan misi dan raid, lalu merebut kemampuan berubah menjadi titan. Demonya keluar Oktober 2023, versi penuhnya Mei 2024, dan sekarang sudah dikunjungi 1,3 miliar kali. Developer sudah membagikan 190 kode di Discord resminya. Per 20 Desember 2026 hanya empat yang masih berlaku: CHRISTMAS2026, LIKES1M500K, TERRA70K, dan WZINS.",
-    en: "Attack on Titan Revolution is an action game on Roblox by AoTR [PI]. You fight titans with ODM gear, clear missions and raids, and earn the power to turn into a titan yourself. The demo came out in October 2023, the full release in May 2024, and it has now passed 1.3 billion visits. The developers have shared 190 codes on their official Discord. As of 20 December 2026 only four still work: CHRISTMAS2026, LIKES1M500K, TERRA70K and WZINS.",
+    id: "Attack on Titan Revolution adalah game aksi di Roblox dari AoTR [PI]. Kamu melawan titan dengan ODM gear, menamatkan misi dan raid, lalu merebut kemampuan berubah menjadi titan. Demonya keluar Oktober 2023, versi penuhnya Mei 2024, dan sekarang sudah dikunjungi 1,3 miliar kali. Developer sudah membagikan 190 kode di Discord resminya. LIKES1M500K habis 21 Desember 2026, jadi sekarang tinggal tiga yang masih berlaku: CHRISTMAS2026, TERRA70K, dan WZINS.",
+    en: "Attack on Titan Revolution is an action game on Roblox by AoTR [PI]. You fight titans with ODM gear, clear missions and raids, and earn the power to turn into a titan yourself. The demo came out in October 2023, the full release in May 2024, and it has now passed 1.3 billion visits. The developers have shared 190 codes on their official Discord. LIKES1M500K ran out on 21 December 2026, so only three still work: CHRISTMAS2026, TERRA70K and WZINS.",
   },
   mendatang: [
     {
@@ -179,15 +179,15 @@ export default {
     },
     {
       judul: { id: "Cara kerja Waves", en: "How Waves works" },
-      ket: { id: "Dari FAQ staf, Mei 2026, dan dokumen Update 5. Tugasmu mempertahankan HQ di Trost, dan boss muncul tiap 10 wave.", en: "From the staff FAQ, May 2026, and the Update 5 document. Your job is to defend the HQ in Trost, and a boss shows up every 10 waves." },
+      ket: { id: "Dari FAQ staf, Mei 2026, dokumen Update 5, dan pengumuman Desember 2026. Tugasmu mempertahankan HQ di Trost, dan boss muncul tiap 10 wave.", en: "From the staff FAQ, May 2026, the Update 5 document and the December 2026 announcement. Your job is to defend the HQ in Trost, and a boss shows up every 10 waves." },
       baris: [
         { nama: "Difficulty", id: "Wave 1–10 Easy, 11–20 Normal, 21–30 Hard, 31–40 Severe, 41–80 Aberrant, 81 ke atas Freedom.", en: "Waves 1–10 Easy, 11–20 Normal, 21–30 Hard, 31–40 Severe, 41–80 Aberrant, 81 and up Freedom." },
         { nama: { id: "Jumlah pemain", en: "Players" }, id: "Sampai 3 di server publik dan 5 di private server.", en: "Up to 3 in a public server and 5 in a private one." },
         { nama: { id: "Mulai dari nol", en: "Starting from zero" }, id: "Perk, memory, artifact, dan skill tree milikmu tidak dibawa masuk. Passive family tetap berlaku.", en: "Your own perks, memories, artifacts and skill tree do not carry over. Family passives still count." },
         { nama: "Streak", id: "Tidak bertambah dan tidak hilang, walaupun kamu kalah.", en: "Waves neither adds to it nor breaks it, even if you lose." },
         { nama: "Skill", id: "Didapat dari crate yang muncul tiap wave. Bawa crate itu kembali ke HQ.", en: "They come from the crate that spawns each wave. Bring it back to the HQ." },
-        { nama: "Shards", id: "25.000 Gold menjadi 1 Shard. Bonusnya 50 di wave 11, 75 di wave 21, 125 di wave 31, 250 di wave 41, dan 500 di wave 51.", en: "25,000 Gold becomes 1 Shard. Bonuses are 50 at wave 11, 75 at wave 21, 125 at wave 31, 250 at wave 41 and 500 at wave 51." },
-        { nama: "Gems", id: "500 tiap boss wave, paling banyak 2.000 per boss. Ditambah 1 Gem tiap 50.000 Gold.", en: "500 for every boss wave, up to 2,000 per boss. Plus 1 Gem per 50,000 Gold." },
+        { nama: "Shards", id: "Bonus Shard diberikan tiap 5 wave sampai wave 100, setelah wave itu selesai. Gold di akhir run masih menjadi Shard, tapi dengan rasio yang diturunkan. Sebelumnya 25.000 Gold menjadi 1 Shard, dan angka barunya belum disebut developer. Jadi sekarang sebagian besar Shard datang dari bonus wave, dan semua anggota tim mendapat jumlah yang hampir sama.", en: "Shard bonuses now come every 5 waves up to wave 100, once you clear the wave. Gold left at the end of a run still turns into Shards, but at a lower rate. It used to be 25,000 Gold for 1 Shard, and the developers have not given the new figure. So most Shards now come from the wave bonuses, and everyone in a team gets about the same amount." },
+        { nama: "Gems", id: "500 tiap boss wave, paling banyak 2.000 per boss. Ditambah 1 Gem tiap 50.000 Gold. Tidak diubah oleh perombakan Waves Desember 2026.", en: "500 for every boss wave, up to 2,000 per boss. Plus 1 Gem per 50,000 Gold. Unchanged by the December 2026 Waves rework." },
         { nama: "Serum", id: "Serum boss yang baru kalah muncul di shop sampai 10 wave berikutnya. Colossal Serum punya peluang 10% menggantikannya.", en: "The serum of the boss you just beat appears in the shop for the next 10 waves. The Colossal Serum has a 10% chance to take its place." },
       ],
     },
@@ -201,7 +201,7 @@ export default {
         { nama: { id: "Key untuk perk", en: "Perk keys" }, id: "Worn 9, Wallsteel 19, Command 44, Lazurite 169, Crimson 649. Nilainya sama dengan satu perk serarity saat crafting dan enhancing.", en: "Worn 9, Wallsteel 19, Command 44, Lazurite 169, Crimson 649. Each counts as one perk of its rarity when crafting or enhancing." },
         { nama: "Feathered Bicorn", id: "3.499. Artifact topi: semua stat ODM dan TS +10%, dash cooldown reduction +15%.", en: "3,499. A hat artifact: all ODM and TS stats +10%, dash cooldown reduction +15%." },
         { nama: "Boost", id: "30 menit 599, 1 jam 1.099, 2 jam 1.999.", en: "30 minutes 599, 1 hour 1,099, 2 hours 1,999." },
-        { nama: "Cosmetic", id: "Common 69, Uncommon 279, Rare 559, Epic 2.799, Legendary 10.499, Mythic 34.999. Pilihannya berganti tiap 6 jam.", en: "Common 69, Uncommon 279, Rare 559, Epic 2,799, Legendary 10,499, Mythic 34,999. The selection changes every 6 hours." },
+        { nama: "Cosmetic", id: "Common 69, Uncommon 279, Rare 559, Epic 2.799, Legendary 10.499, Mythic 34.999. Pilihannya berganti tiap 6 jam. Sejak Desember 2026, cosmetic Epic ke atas lebih sering muncul.", en: "Common 69, Uncommon 279, Rare 559, Epic 2,799, Legendary 10,499, Mythic 34,999. The selection changes every 6 hours. Since December 2026, Epic and better cosmetics show up more often." },
       ],
     },
     {
@@ -361,6 +361,9 @@ export default {
     en: ["Summarised from the announcements and updates channels on the", "official Attack on Titan Revolution Discord"],
   },
   update: [
+    { waktu: "2026-12-21T17:44:00Z", kode: [],
+      id: ["Shard Waves kini dari bonus tiap 5 wave", "Bonus Shard diberikan tiap 5 wave sampai wave 100, sedangkan Gold di akhir run kini menghasilkan lebih sedikit Shard. Jadi semua anggota tim mendapat Shard yang hampir sama. Cosmetic Epic ke atas juga lebih sering muncul di Waves Market, dan hadiah Gems tidak berubah."],
+      en: ["Waves Shards now come from bonuses every 5 waves", "Shard bonuses come every 5 waves up to wave 100, while Gold at the end of a run now gives fewer Shards. So everyone in a team gets about the same amount. Epic and better cosmetics also show up more often in the Waves Market, and Gem rewards are unchanged."] },
     { waktu: "2026-12-20T17:00:00Z", kode: ["CHRISTMAS2026"], besar: true, url: DOK.natal,
       rincian: {
         id: ["Canes: mata uang event dari titan bertopi elf dan Santa, 5 sampai 20 per titan menurut difficulty", "Winter Crate [2]: 17 cosmetic bertema Natal", "Skin titan: Abominable Yeti dan Mother Christmas", "Market: crate sekarang punya kategori sendiri", "Leaderboard: hadiah Agustus dan September 2026 sudah dibagikan"],
