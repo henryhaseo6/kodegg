@@ -132,6 +132,12 @@ export const PENGUMUMAN_MANUAL = [
     teks: "New codes: DESERT (2x cash), SANDSTORM (2x training) and 40KCCU (2 free GPU Crates)", kode: [{ code: "DESERT" }, { code: "SANDSTORM" }, { code: "40KCCU", reward: "2 GPU Crates" }] },
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-15T03:58:27Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1582245431809671180", dariTeks: true,
     teks: "Thank you for 80,000 players! Use code 80KCCU for a marble statue of your own avatar", kode: [{ code: "80KCCU", reward: "Marble statue of your own avatar" }] },
+  // Half Punch — #codes (ekspor pemilik situs 21 Des 2026). Hadiah 100MVISITS ditulis developer "x3 X2 Tokens" di #update;
+  // dibiarkan kosong supaya sebutan yang lebih jelas dari situs lain ("3 Double Earnings Tokens") tetap tampil.
+  { game: "half-punch", platform: "roblox", waktu: "2026-12-13T19:47:51Z", server: "Half Punch #codes", url: "https://discord.com/channels/1579919080624754788/1580907452281397258/1581759581116178526", dariTeks: true,
+    teks: "NEW REDEEM CODE:\n100MVISITS", kode: [{ code: "100MVISITS" }] },
+  { game: "half-punch", platform: "roblox", waktu: "2026-12-19T21:08:01Z", server: "Half Punch #codes", url: "https://discord.com/channels/1579919080624754788/1580907452281397258/1583954083197493459", dariTeks: true,
+    teks: "NEW REDEEM CODE:\nGWENISTHEGOAT\nRewards : 1x Ultra Token", kode: [{ code: "GWENISTHEGOAT", reward: "1x Ultra Token" }] },
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.

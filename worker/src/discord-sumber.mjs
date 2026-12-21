@@ -199,6 +199,9 @@ export const SERVER_RESMI = [
   // Build an AI (21 Des 2026): pengumuman updatenya cocok dengan event resmi gamenya di Roblox sampai ke menitnya
   // ("UPD + The Rocket Program" 19 Des 17.00 UTC, diumumkan 16.59), dan undangan dari artikel Beebom menuju guild yang sama.
   { guildId: "1578094177370243194", game: "build-an-ai", platform: "roblox", server: "Build an AI", invite: "https://discord.gg/393Gy9cunD" },
+  // Half Punch (21 Des 2026): jam rilis yang diumumkan (13 Des 19.00 dan 19 Des 21.00 UTC) sama dengan dua event resmi
+  // gamenya di Roblox, dan pesannya menyebut grup pembuatnya, The Big G Studio.
+  { guildId: "1579919080624754788", game: "half-punch", platform: "roblox", server: "Half Punch", invite: "https://discord.gg/halfpunchofficial" },
 ];
 
 /** guildId → entri server resmi. */
@@ -209,7 +212,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -226,6 +229,9 @@ export const KANAL_ASAL = {
   "1573674565916172348": { guildId: SNIPE, nama: "official-links" },
   "1578097667895197848": { guildId: BAI, nama: "announcements" },
   "1579867457919647896": { guildId: BAI, nama: "faq" },
+  "1580907452281397258": { guildId: HALF, nama: "codes" },
+  "1579948113358098512": { guildId: HALF, nama: "announcement" },
+  "1579946549029634180": { guildId: HALF, nama: "update" },
   "1578532241943036014": { guildId: CHOP, nama: "tips-and-guides" },
 };
 
