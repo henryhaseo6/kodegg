@@ -6,6 +6,13 @@
 // Melania ditandai E1 karena indeks Ultimate menautkannya sebagai "Melania | E1".
 // Salah ketik di arketipe dibetulkan (Assasination, Posion). Tak ada yang diuji di dalam game.
 
+/** Potret kecil karakter (karya Bluepoch, dari wiki Fandom, 21 Des 2026): public/assets/catatan/r1999-karakter/. "37 (E1)" → 37.webp. */
+export const potret = (nama) => {
+  const n = nama.replace(/ \(E\d\)$/, "");
+  const s = n === "Зима" ? "zima" : n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return `/assets/catatan/r1999-karakter/${s}.webp`;
+};
+
 /** [karakter, kode Resonance Plan, arketipe], urut abjad. (E1)/(E2) = dengan Euphoria pertama/kedua. */
 export const PLAN = [
   ["37", "BDhFOAUlBCtE9CQoUSpQQDBCMUISRDNIAyUALAE", "AoE DPT, Extra Action, Crit-Rate Dependent"],
