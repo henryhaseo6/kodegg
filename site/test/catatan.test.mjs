@@ -256,3 +256,15 @@ test("Build an Army!: 5 kode resmi ada di catatannya, dan angkanya sama di dua b
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   assert.equal(c.halaman, undefined, "update-nya belum cukup untuk halaman sendiri");
 });
+
+test("Operation Z-Day: 8 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "operation-z-day", c = Object.fromEntries(semuaCatatan())[id];
+  const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(resmi.length, 8);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});

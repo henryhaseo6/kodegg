@@ -213,6 +213,9 @@ export const SERVER_RESMI = [
   // gamenya ("JOIN FOR CODES!", screenshot pemilik situs), dan #announcements menaut place 85665362410523. Servernya juga
   // dipakai game mereka yang lain (Build a Snowman), jadi kode dari sini harus dicek milik game yang mana.
   { guildId: "1569721273779753062", game: "build-an-army", platform: "roblox", server: "Guff Inco.", invite: "https://discord.gg/uyVDZz5txh" },
+  // Operation Z-Day (21 Des 2026): server jCaffie, pembuat gamenya. Tautannya ada di Social Links halaman Roblox gamenya
+  // (screenshot pemilik situs), dan deskripsi servernya menyebut Operation Z-Day. Pengumuman sebelum 24 Nov 2026 milik game lamanya.
+  { guildId: "741281919135907991", game: "operation-z-day", platform: "roblox", server: "jCaffie's Games", invite: "https://discord.gg/jcaffie" },
 ];
 
 /** guildId → entri server resmi. */
@@ -223,7 +226,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -251,6 +254,10 @@ export const KANAL_ASAL = {
   "1579072736557408336": { guildId: WINGS, nama: "patch-notes" },
   "1583965856465944698": { guildId: GUFF, nama: "codes" },
   "1569722216608825475": { guildId: GUFF, nama: "announcements" },
+  "1580050404404891751": { guildId: JCAFFIE, nama: "codes" },
+  "741281919320195127": { guildId: JCAFFIE, nama: "announcements" },
+  "1580542446713053204": { guildId: JCAFFIE, nama: "sub-announcement" },
+  "1578581856667045888": { guildId: JCAFFIE, nama: "server-news" },
   "1578532241943036014": { guildId: CHOP, nama: "tips-and-guides" },
 };
 
