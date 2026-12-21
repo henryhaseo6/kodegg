@@ -193,6 +193,23 @@ export const PENGUMUMAN_MANUAL = [
   { game: "build-an-army", platform: "roblox", waktu: "2026-12-20T11:06:00Z", server: "Guff Inco. #announcements", url: "https://discord.com/channels/1569721273779753062/1569722216608825475/1584165184120029225", dariTeks: true,
     teks: "New code: 10KLIKES",
     kode: [{ code: "10KLIKES" }] },
+  // Operation Z-Day — semua isi #codes (ekspor pemilik situs 21 Des 2026). Developer jarang menyebut hadiahnya di sana, jadi hadiah
+  // yang lebih rinci dari situs lain dibiarkan tampil. 1MFAVORITES dan 1MILLY: "a MYTHIC CRATE and a MYTHIC IMPLANT CASE" (berdua).
+  { game: "operation-z-day", platform: "roblox", waktu: "2026-12-09T02:42:00Z", server: "jCaffie's Games #codes", url: "https://discord.com/channels/741281919135907991/1580050404404891751/1580051942791712862", dariTeks: true,
+    teks: "PREXMAS",
+    kode: [{ code: "PREXMAS" }] },
+  { game: "operation-z-day", platform: "roblox", waktu: "2026-12-12T00:33:00Z", server: "jCaffie's Games #codes", url: "https://discord.com/channels/741281919135907991/1580050404404891751/1581106505053110293", dariTeks: true,
+    teks: "HAPPYHOLIDAYS\nILIKEZOMBIES\n70KEVENT",
+    kode: [{ code: "HAPPYHOLIDAYS" }, { code: "ILIKEZOMBIES" }, { code: "70KEVENT" }] },
+  { game: "operation-z-day", platform: "roblox", waktu: "2026-12-14T04:06:00Z", server: "jCaffie's Games #codes", url: "https://discord.com/channels/741281919135907991/1580050404404891751/1581885063149396049", dariTeks: true,
+    teks: "Sorry for the back to back restarts, heres a code:\nLITTLEGIFT",
+    kode: [{ code: "LITTLEGIFT" }] },
+  { game: "operation-z-day", platform: "roblox", waktu: "2026-12-17T03:39:00Z", server: "jCaffie's Games #codes", url: "https://discord.com/channels/741281919135907991/1580050404404891751/1582965514173550667", dariTeks: true,
+    teks: "1MFAVORITES\n1MILLY",
+    kode: [{ code: "1MFAVORITES" }, { code: "1MILLY" }] },
+  { game: "operation-z-day", platform: "roblox", waktu: "2026-12-21T03:13:00Z", server: "jCaffie's Games #codes", url: "https://discord.com/channels/741281919135907991/1580050404404891751/1584408401549463634", dariTeks: true,
+    teks: "NEW CODE 15KDC x2 Elite Implants",
+    kode: [{ code: "15KDC", reward: "x2 Elite Implants" }] },
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.
