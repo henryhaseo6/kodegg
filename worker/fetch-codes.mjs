@@ -29,7 +29,7 @@ import { fetchYoutube } from "./src/sources/youtube.mjs";
 import { fetchDiscordResmi, perkayaLama, petaPindahGame, petaPindahLabel, lepasLabelMode, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "./src/sources/discord-resmi.mjs";
 import { saringSalahBaca, jumlahSaja } from "./src/discord-ocr.mjs";
 import { fetchCurated, combineCodes } from "./src/sources/curated.mjs";
-import { codeKey } from "./src/normalize.mjs";
+import { codeKey, decodeEntities } from "./src/normalize.mjs";
 // GamerPower (giveaway gift-pack) sengaja TIDAK dipakai di halaman kode: item-nya
 // tanpa kode redeem & diklaim via URL eksternal (redirect) — tak cocok dengan
 // konsep "Kode Redeem". src/sources/gamerpower.mjs disimpan untuk kemungkinan
@@ -169,7 +169,17 @@ async function main() {
   const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems, ...dc.expiredItems, ...habisArsip];
   for (const daftar of [freshItems, freshArchive]) daftar.splice(0, daftar.length, ...buangSalahCatat(daftar));
   const beforeExpiryFilter = freshItems.length;
-  freshItems = freshItems.filter((item) => !expiredKeys.has(codeKey(item, true)));
+  // Kode SAMBUTAN (curated.mjs) kadang kena batas pemakaian lalu hidup lagi: GENSHINGIFT tercatat habis 20 Mei 2026 di
+  // riwayat wiki, sesudah berkali-kali kembali. Vonis mati dari wiki menjadikannya CEK DULU, bukan menghilangkannya.
+  const kunciSambutan = new Set(curated.items.map((x) => codeKey(x, true)));
+  const matiDiWiki = new Set([...wiki.expired].map((k) => k.toLowerCase()));
+  const ragu = new Set([...kunciSambutan].filter((k) => matiDiWiki.has(k)));
+  freshItems = freshItems.filter((item) => {
+    const k = codeKey(item, true);
+    if (ragu.has(k)) item.srcCheck = true;
+    return !expiredKeys.has(k) || ragu.has(k);
+  });
+  freshArchive.splice(0, freshArchive.length, ...freshArchive.filter((x) => !ragu.has(codeKey(x, true))));
 
   // ToT: seria mandek 2024 & tak bisa dipercaya untuk status aktif. Jadikan
   // tot.wiki OTORITAS TUNGGAL kode aktif ToT — kode ToT hanya lolos bila tot.wiki
@@ -201,6 +211,8 @@ async function main() {
       prev[bagian] = sah;
     }
   }
+  // Teks hadiah lama yang tersimpan dengan entity HTML mentah ("Mora &times;10,000", Genshin, sampai 21 Des 2026).
+  for (const bagian of ["active", "archive"]) for (const c of prev[bagian] ?? []) if (/&[#a-z0-9]+;/i.test(c.reward ?? "")) c.reward = decodeEntities(c.reward);
   // Yang jelas BUKAN kode game itu (salah-catat.mjs) juga dibuang, tak diarsip.
   for (const bagian of ["active", "archive"]) if (prev[bagian]) prev[bagian] = buangSalahCatat(prev[bagian]);
   if (pindah.size) {

@@ -332,3 +332,45 @@ test("Reverse: 1999: kode bertanggal ikut tanggalnya, kode versi lama tanpa tang
   assert.equal(tandaiVersiLama(items, (i) => (lihat[i.code] ? { firstSeenAt: lihat[i.code] } : null), Date.parse("2026-12-21T10:00:00Z")), 1);
   assert.deepEqual(items.filter((i) => i.srcCheck).map((i) => i.code), ["TanpaTanggal"]);
 });
+
+// Halaman riwayat Genshin/ZZZ/Nikki (21 Des 2026): editor memindahkan kode mati ke halaman terpisah.
+const RIWAYAT = `
+{{Code Row<!-- -->|EPIC2026|G<!-- -->|Primogem*40;Mora*20000;Hero's Wit*5<!-- -->|2026-09-23|2026-11-23<!-- -->}}
+{{Code Row|GS71XAVWDS;GS71XDYGEO|G|Mora*30000|2026-09-15|2026-11-23|ref=<ref>X: [https://x.com/a|b]</ref>}}
+{{Code Row|KODECINA1|CN|Primogem*100|2026-03-27|2026-03-30}}
+{{Code Row|TANPAAKHIR|G|Primogem*60|2026-10-01|unknown}}
+{{Code Row|MASIHLAMA|G|Primogem*60|2026-12-01|2027-02-01}}
+{{Code Row|HIDUPLAGI|G|Primogem*50|2020-11-10|2026-05-20}}
+{{Code Row|DUAKALI|G|Primogem*50|2025-01-01|2025-02-01}}
+{{Code Row|DUAKALI|G|Primogem*50|2026-01-01|2026-02-01}}
+`;
+
+test("riwayat wiki: cuma kode yang tanggal habisnya sudah lewat, dan yang masih aktif tak ikut", async () => {
+  const { matiDariRiwayat } = await import("../src/sources/wiki.mjs");
+  const r = matiDariRiwayat(RIWAYAT, "Code Row", ["hiduplagi"], Date.parse("2026-12-21T12:00:00Z"));
+  assert.deepEqual(r.map((x) => x.code), ["EPIC2026", "GS71XAVWDS", "GS71XDYGEO", "DUAKALI"]);
+  assert.equal(r[0].reward, "Primogem ×40 · Mora ×20000 · Hero's Wit ×5");
+  assert.equal(r.at(-1).expiry.slice(0, 10), "2026-02-01", "tanggal habis terakhir yang berlaku");
+  // Habis kemarin masih diberi satu hari: wiki tak menulis jamnya.
+  assert.equal(matiDariRiwayat(RIWAYAT, "Code Row", [], Date.parse("2026-11-23T20:00:00Z")).some((x) => x.code === "EPIC2026"), false);
+});
+
+test("gi: kode di halaman riwayat jadi bukti mati, lengkap dengan tanggal habisnya", async () => {
+  const real = globalThis.fetch, segar = new Date().toISOString();
+  globalThis.fetch = async (u) => {
+    const s = decodeURIComponent(String(u));
+    if (s.includes("prop=revisions")) return { ok: true, json: async () => ({ query: { pages: { 1: { revisions: [{ timestamp: segar }] } } } }) };
+    if (/History\/\d{4}/.test(s)) return { ok: true, json: async () => ({ error: { code: "missingtitle" } }) };
+    return { ok: true, json: async () => ({ parse: { wikitext: { "*": s.includes("/History") ? RIWAYAT : GI_TEMPLATE } } }) };
+  };
+  try {
+    const { fetchWiki } = await import(`../src/sources/wiki.mjs?riwayat=${Math.random()}`);
+    const r = await fetchWiki({ games: { gi: { name: "Genshin Impact" } }, userAgent: UA });
+    assert.equal(r.failed, 0, "halaman tahun lalu yang tak ada tak menggagalkan apa pun");
+    assert.ok(r.expired.has("gi:EPIC2026") && !r.expired.has("gi:GENSHINGLOBAL1"));
+    const e = r.expiredItems.find((x) => x.code === "EPIC2026");
+    assert.deepEqual([e.endsAt, e.expiredBy], ["2026-11-23T12:00:00.000Z", "sumber"]);
+  } finally {
+    globalThis.fetch = real;
+  }
+});

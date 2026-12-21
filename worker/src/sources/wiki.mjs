@@ -400,8 +400,9 @@ function parseTemplateRows(body, templateName) {
     const parts = splitTemplateParams(inner).map((s) => s.trim());
     // parts[0] = nama template. Buang param BERNAMA (ref=, notacode=, mode=…).
     const pos = parts.slice(1).filter((p) => !/^[A-Za-z_ ]+=/.test(p));
-    const code = codeFromCell(pos[0] ?? "");
-    if (!code) continue;
+    // Satu baris bisa memuat beberapa kode dengan hadiah sama: "GS71XAVWDS;GS71XDYGEO".
+    const kode = (pos[0] ?? "").split(";").map((s) => codeFromCell(s.trim())).filter(Boolean);
+    if (!kode.length) continue;
     // Lewati kode KHUSUS CHINA (server "CN") — tak bisa di-redeem internasional.
     // (Untuk wiki tanpa kolom server spt Nikki, pos[1]=reward → tak pernah "CN".)
     if (/^(cn|china)$/i.test((pos[1] ?? "").trim())) continue;
@@ -410,7 +411,7 @@ function parseTemplateRows(body, templateName) {
     const reward = templateReward(params.find((p) => /\*|\{\{Item List/i.test(p)) ?? "");
     const discIdx = params.findIndex((p) => parseWikiDate(p)); // tanggal ISO pertama
     const expiryStr = discIdx >= 0 ? (params[discIdx + 1] ?? "") : "";
-    out.push({
+    for (const code of kode) out.push({
       code,
       reward,
       discovery: discIdx >= 0 ? parseWikiDate(params[discIdx]) : null,
@@ -456,12 +457,15 @@ const WIKI_CONFIGS = {
   // Wiki HoYo (gi/hsr/zzz): pelengkap TANGGAL & arsip di atas API. API tak punya
   // tanggal; wiki ini menyimpan discovery + expiry per kode (format template).
   // Aktif/expired dibedakan dari tanggal EXPIRY, bukan section.
-  gi: { host: "genshin-impact.fandom.com", page: "Promotional Code", sections: ["Active Codes"], parser: "template", template: "Code Row" },
+  // `riwayat` (21 Des 2026): kode mati DIPINDAH editor ke halaman terpisah, jadi halaman utamanya saja tak cukup.
+  // Tanpa ini 13 dari 36 kode Genshin "aktif" kita ternyata mati (EPIC2026 sejak 23 Nov, TempleofSpace sejak 30 Mar),
+  // karena situs panduan masih memajangnya. Isinya tahun berjalan; tahun sebelumnya di "<riwayat>/<tahun>".
+  gi: { host: "genshin-impact.fandom.com", page: "Promotional Code", sections: ["Active Codes"], parser: "template", template: "Code Row", riwayat: "Promotional Code/History" },
   hsr: { host: "honkai-star-rail.fandom.com", page: "Redemption Code", sections: ["All Codes"], parser: "template", template: "Redemption Code Row" },
-  zzz: { host: "zenless-zone-zero.fandom.com", page: "Redemption Code", sections: ["All Codes"], parser: "template", template: "Redemption Code Row" },
+  zzz: { host: "zenless-zone-zero.fandom.com", page: "Redemption Code", sections: ["All Codes"], parser: "template", template: "Redemption Code Row", riwayat: "Redemption Code/History" },
   // Infinity Nikki (bukan HoYo): {{Code Row|CODE|reward|discovery|expiry|notes}}.
   // Dua section (Active + Expired) diproses bersama; aktif/expired dari tgl EXPIRY.
-  nikki: { host: "infinity-nikki.fandom.com", page: "Redeem_Code", sections: ["Active Codes", "Expired Codes"], parser: "template", template: "Code Row" },
+  nikki: { host: "infinity-nikki.fandom.com", page: "Redeem_Code", sections: ["Active Codes", "Expired Codes"], parser: "template", template: "Code Row", riwayat: "Redeem Code/History" },
   // ToT: DIPINDAH ke src/sources/totwiki.mjs (tot.wiki via Wayback) — jauh lebih
   // lengkap & bertanggal daripada arsip Fandom 2022. Lihat modul itu.
 };
@@ -469,6 +473,21 @@ const WIKI_CONFIGS = {
 export const WIKI_IDS = Object.keys(WIKI_CONFIGS);
 /** Alamat wiki satu game, untuk site/scripts/ambil-ikon-hadiah.mjs. */
 export const hostWiki = (game) => WIKI_CONFIGS[game]?.host ?? null;
+
+/**
+ * Baris halaman riwayat → kode yang sudah pasti mati: punya tanggal habis yang lewat (+1 hari), dan tak sedang aktif di
+ * halaman utama. Baris tanpa tanggal habis dilewati, karena riwayat bukan bukti mati kalau tanggalnya tak ada. Murni.
+ */
+export function matiDariRiwayat(wikitext, template, aktif, now = Date.now()) {
+  const hidup = new Set([...aktif].map((c) => c.toLowerCase())), out = new Map();
+  for (const r of parseTemplateRows(wikitext, template)) {
+    const k = r.code.toLowerCase(), akhir = Date.parse(r.expiry ?? "");
+    if (hidup.has(k) || !(akhir + 864e5 <= now)) continue;
+    // Kode yang pernah hidup lagi tercatat dua kali: tanggal habis TERAKHIR yang berlaku.
+    if (!out.has(k) || akhir > Date.parse(out.get(k).expiry)) out.set(k, r);
+  }
+  return [...out.values()];
+}
 
 /** Parser wiki HoYo (template): pisah aktif/expired dari tanggal EXPIRY.
  *  Tanpa tanggal expiry (indefinite/unknown) → dianggap aktif. */
@@ -506,7 +525,22 @@ function fetchTemplate(cfg, base, body) {
   return { items, expiredItems };
 }
 
-async function fetchOne(id, meta, ua) {
+/** Halaman riwayat tahun ini & tahun lalu. Halaman yang tak ada dilewati; gagal baca tak menggagalkan kode aktifnya. */
+async function bacaRiwayat(cfg, base, aktif, ua, log) {
+  const mati = new Map();
+  for (const hal of [cfg.riwayat, `${cfg.riwayat}/${new Date().getUTCFullYear() - 1}`]) {
+    try {
+      for (const r of matiDariRiwayat(await fetchWikitext(cfg.host, hal, ua), cfg.template, aktif)) if (!mati.has(r.code.toLowerCase())) mati.set(r.code.toLowerCase(), r);
+    } catch (e) { log(`[${base.game}] · riwayat "${hal}" tak terbaca: ${e.message}`); }
+  }
+  // Wiki cuma menulis tanggalnya, tanpa jam: tengah hari UTC supaya tanggal yang tampil (WIB) tetap tanggal itu.
+  return [...mati.values()].map((r) => {
+    const akhir = new Date(Date.parse(r.expiry) + 432e5).toISOString();
+    return { ...base, code: r.code, reward: r.reward ?? null, date: r.discovery ?? null, endsAt: akhir, expiredAt: akhir, expiredBy: "sumber", status: "expired", perm: false };
+  });
+}
+
+async function fetchOne(id, meta, ua, log = () => {}) {
   const cfg = WIKI_CONFIGS[id];
 
   const age = await pageAgeDays(cfg.host, cfg.page, ua);
@@ -518,6 +552,10 @@ async function fetchOne(id, meta, ua) {
   // Wiki HoYo format template: aktif vs expired dibedakan dari tanggal EXPIRY.
   if (cfg.parser === "template") {
     const { items, expiredItems } = fetchTemplate(cfg, base, activeBody(wt, cfg.sections));
+    if (cfg.riwayat) {
+      const ada = new Set(expiredItems.map((x) => x.code.toLowerCase()));
+      expiredItems.push(...(await bacaRiwayat(cfg, base, items.map((x) => x.code), ua, log)).filter((x) => !ada.has(x.code.toLowerCase())));
+    }
     return { items: stale ? [] : items, expiredItems, stale };
   }
 
@@ -569,7 +607,7 @@ export async function fetchWiki({ games, userAgent, log = () => {} }) {
   await Promise.all(
     WIKI_IDS.filter((id) => games[id]).map(async (id) => {
       try {
-        const { items: rows, expiredItems: dead, stale } = await fetchOne(id, games[id], userAgent);
+        const { items: rows, expiredItems: dead, stale } = await fetchOne(id, games[id], userAgent, log);
         // Hanya wiki SEGAR yang "cover" (aman auto-arsip kode aktif yang hilang).
         // Wiki basi tetap menyumbang ARSIP, tapi tak dianggap otoritas aktif.
         if (!stale) covered.add(id);
