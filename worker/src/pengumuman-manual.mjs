@@ -162,6 +162,20 @@ export const PENGUMUMAN_MANUAL = [
     teks: "UPDATE4: 10 lucky spins", kode: [{ code: "UPDATE4", reward: "10 Lucky Spins" }] },
   { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-19T22:41:00Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1583977480606195763", dariTeks: true,
     teks: "SPEAR: 5 class spins + 3 lucky spins", kode: [{ code: "SPEAR", reward: "5 Class Spins + 3 Lucky Spins" }] },
+  // THE PHONE — #codes dan #updates Zynapse Studio (ekspor pemilik situs 21 Des 2026). Tak ada tanggal akhir. Hadiah ditulis hanya kalau
+  // developer menyebutnya (1KLIKES: "1,000 likes = 1,500 coins"). THEPHONE, 1KLIKES, SORRY, dan 1500LIKES sudah divonis mati
+  // sumber lain pada 14 Des. Yang tak pernah diposting di Discord: 4KLIKES, 6500LIKES, 10KLIKES, dan kode judul "Blowing Up" (cuma di media sosial).
+  ...[
+    { waktu: "2026-11-19T16:36:00Z", id: "1573014181853266093", mati: true, teks: "NEW CODE ALERT: Dial THEPHONE for 1,000 free coins.", kode: [{ code: "THEPHONE", reward: "1,000 Coins" }] },
+    { waktu: "2026-11-19T20:25:00Z", id: "1573071858176364565", mati: true, teks: "NEW CODE: 1KLIKES", kode: [{ code: "1KLIKES", reward: "1,500 Coins" }] },
+    { waktu: "2026-11-20T23:53:00Z", id: "1573486535930810591", mati: true, teks: "NEW CODE: \"SORRY\"     +1,500 COINS", kode: [{ code: "SORRY", reward: "1,500 Coins" }] },
+    { waktu: "2026-11-20T23:54:00Z", id: "1573486837652127945", mati: true, teks: "NEW CODE: \"1500LIKES\"  +2,000 COINS", kode: [{ code: "1500LIKES", reward: "2,000 Coins" }] },
+    { waktu: "2026-11-21T17:08:00Z", id: "1573746969363353782", teks: "NEW CODE: 2KLIKES", kode: [{ code: "2KLIKES" }] },
+    { waktu: "2026-11-23T17:54:00Z", id: "1574483338805256204", teks: "NEW CODE: 3KLIKES", kode: [{ code: "3KLIKES" }] },
+    { waktu: "2026-11-27T22:28:00Z", id: "1576001691273142343", kanal: "updates", teks: "NEW CODE: BLACKFRIDAY\nRedeem now for 1,000 COINS!", kode: [{ code: "BLACKFRIDAY", reward: "1,000 Coins" }] },
+    { waktu: "2026-12-06T14:47:00Z", id: "1579147399505645669", teks: "NEWCODE: “8KLIKES”", kode: [{ code: "8KLIKES" }] },
+  ].map(({ id, kanal = "codes", ...e }) => ({ game: "the-phone", platform: "roblox", server: `Zynapse Studio #${kanal}`, dariTeks: true,
+    url: `https://discord.com/channels/1531160030081191958/${kanal === "codes" ? "1572631291332001882" : "1569614313881341963"}/${id}`, ...e })),
   // Project Bikelife — #update-log, #announcement, dan #codes (ekspor pemilik situs 21 Des 2026). #codes berisi satu pesan bot game yang
   // terus diedit ("Active Codes"): pada 21 Des hanya tercantum 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion, jadi semua kode lain `mati` (OBLOXKZ dan
   // NEWYORK di situs lain masih tercatat aktif). Mr2MuchMotion tak pernah diumumkan dan hadiahnya

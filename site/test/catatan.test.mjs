@@ -303,6 +303,24 @@ test("Blind But Dangerous: 22 kode resmi ada di riwayat update, tiga masih aktif
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
+test("THE PHONE: 8 kode resmi ada di riwayat update, empat yang pertama sudah mati, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const id = "the-phone", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
+  const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(resmi.length, 8);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T00:00:00Z"), manual });
+  assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["3KLIKES", "8KLIKES", "BLACKFRIDAY"]);
+  assert.equal(mati.length, 4);
+  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
+
 test("Project Bikelife: 26 kode resmi, 25 di antaranya ada di riwayat update, cuma tiga yang masih di daftar aktif developer, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");

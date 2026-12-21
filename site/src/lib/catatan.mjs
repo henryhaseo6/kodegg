@@ -18,6 +18,7 @@ import nikki from "../catatan/nikki.mjs";
 import nte from "../catatan/nte.mjs";
 import overkill from "../catatan/overkill.mjs";
 import powerFruit from "../catatan/power-fruit-evolution.mjs";
+import thePhone from "../catatan/the-phone.mjs";
 import projectBikelife from "../catatan/project-bikelife.mjs";
 import projectDelta from "../catatan/project-delta.mjs";
 import ragdollSoccer from "../catatan/ragdoll-soccer.mjs";
@@ -42,7 +43,7 @@ import voxelWars from "../catatan/voxel-wars.mjs";
 import wos from "../catatan/wos.mjs";
 import { semuaUbah, terapkanUbah } from "./panduan-ubah.mjs";
 
-const CATATAN = { "1-power-fruit-evolution": powerFruit, "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "blind-but-dangerous": blindButDangerous, "build-an-ai": buildAnAi, "chop-a-tree-and-grow-an-egg": chopATree, "fish-it": fishIt, grimwilds, "half-punch": halfPunch, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-bikelife": projectBikelife, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, r1999: reverse1999, "pixel-zombie-arena": pixelZombieArena, "operation-z-day": operationZDay, "build-an-army": buildAnArmy, "grow-wings": growWings, "roll-for-cars": rollForCars, "shinobi-origins": shinobiOrigins, "snipe-for-animals": snipeForAnimals, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "towers-of-fortune": towersOfFortune, "trench-decay": trenchDecay, nikki, nte, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars, wos };
+const CATATAN = { "the-phone": thePhone, "1-power-fruit-evolution": powerFruit, "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "blind-but-dangerous": blindButDangerous, "build-an-ai": buildAnAi, "chop-a-tree-and-grow-an-egg": chopATree, "fish-it": fishIt, grimwilds, "half-punch": halfPunch, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-bikelife": projectBikelife, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, r1999: reverse1999, "pixel-zombie-arena": pixelZombieArena, "operation-z-day": operationZDay, "build-an-army": buildAnArmy, "grow-wings": growWings, "roll-for-cars": rollForCars, "shinobi-origins": shinobiOrigins, "snipe-for-animals": snipeForAnimals, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "towers-of-fortune": towersOfFortune, "trench-decay": trenchDecay, nikki, nte, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars, wos };
 // Tulisan tangan + perubahan dari pengumuman developer yang ditempelkan bot (lib/panduan-ubah.mjs).
 const jadi = new Map();
 export const catatanGame = (id) => {
