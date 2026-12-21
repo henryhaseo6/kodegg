@@ -226,3 +226,21 @@ test("Roll for Cars: 12 kode resmi ada di riwayat update, dan angkanya sama di d
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
+
+test("Grow Wings!: 14 kode resmi ada di riwayat update, tabelnya utuh, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "grow-wings", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode);
+  const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(resmi.length, 14);
+  assert.deepEqual([...ditulis].sort(), [...resmi].sort());
+  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+  for (const t of c.tabel) for (const r of t.data) for (const l of ["id", "en"]) assert.equal(r.length, t.kolom[l].length, `${t.judul.en}: ${r[0]}`);
+  const t = (en) => c.tabel.find((x) => x.judul.en.startsWith(en)).data;
+  assert.deepEqual([t("All 20 zones").length, t("Ascension").length, t("Every wing").length, t("Permanent luck").length], [22, 14, 19, 11]);
+  // Panduannya menulis totalnya 254.51M feathers.
+  const angka = (s) => parseFloat(s) * ({ K: 1e3, M: 1e6 }[s.at(-1)] ?? 1) || 0;
+  assert.equal(Math.round(t("Every wing").reduce((a, r) => a + angka(r[1]), 0) / 1e4), 25451);
+});
