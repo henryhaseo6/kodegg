@@ -23,7 +23,7 @@ export default {
   },
   gambarMilik: "Zynapse Studio",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-21T18:18:00Z",
+  diperbarui: "2026-12-21T18:45:00Z",
   ringkas: t(
     "THE PHONE adalah game bertahan hidup di Roblox dari Zynapse Studio. Pemain duduk melingkar mengelilingi telepon, dan setiap kali telepon berdering ada minigame yang bisa menyingkirkan seseorang. Satu pertandingan diikuti paling banyak 18 pemain, dan yang tersingkir menonton sebagai hantu. Kodenya memberi coins, yang dipakai untuk kursi, pose, dan dance.",
     "THE PHONE is a Roblox survival game by Zynapse Studio. Players sit in a circle around a telephone, and every time it rings a minigame can knock someone out. A match holds up to 18 players, and anyone eliminated watches as a ghost. Its codes give coins, which you spend on chairs, poses and dances.",
@@ -46,13 +46,11 @@ export default {
     },
   ],
   ejaan: [
-    { kode: "8KLIKES", id: "angka 8, huruf K, lalu LIKES, tanpa spasi", en: "the number 8, the letter K, then LIKES, no spaces" },
-    { kode: "3KLIKES", id: "angka 3, huruf K, lalu LIKES, tanpa spasi", en: "the number 3, the letter K, then LIKES, no spaces" },
-    { kode: "BLACKFRIDAY", id: "satu kata, tanpa spasi", en: "one word, no space" },
+    { kode: "10KLIKES", id: "angka 10, huruf K, lalu LIKES, tanpa spasi", en: "the number 10, the letter K, then LIKES, no spaces" },
   ],
   ditolak: t(
-    "Developer tidak menulis tanggal akhir kode. Empat kode pertama, yaitu THEPHONE, 1KLIKES, SORRY, dan 1500LIKES, sudah tercatat mati sejak pertengahan Desember.",
-    "The developer does not write end dates for codes. The first four, THEPHONE, 1KLIKES, SORRY and 1500LIKES, have been listed as expired since mid-December.",
+    "Developer hanya menyisakan satu kode aktif. Pada pertengahan Desember pemilik server menulis bahwa 10KLIKES satu-satunya yang masih bisa dipakai, jadi 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY sudah mati.",
+    "The developer keeps only one code active. In mid-December the server owner wrote that 10KLIKES was the only one still working, so 8KLIKES, 4KLIKES, 3KLIKES and BLACKFRIDAY are dead.",
   ),
   angka: [
     {
@@ -107,7 +105,7 @@ export default {
         { nama: t("Tutorial", "Tutorial"), id: "Pemain baru mendapat bonus coins.", en: "New callers get bonus coins." },
         { nama: t("Tebakan hantu", "Ghost Voting"), id: "Sudah tersingkir? Tebak pemenang Last Call. Kalau benar, kamu mendapat 25 coins.", en: "Already out? Predict the Last Call winner. A correct guess pays 25 coins." },
         { nama: t("Season 1 Pass", "Season 1 Pass"), id: "Beberapa misinya berhadiah coins. Hadiah yang sudah kamu punya juga diganti dengan coins.", en: "Some of its missions pay coins. A prize you already own is swapped for coins too." },
-        { nama: t("Kode like", "Like codes"), id: "Papan LIKE GOAL di lobby menunjukkan target berikutnya. Tiap target tercapai, kode baru dibuka untuk semua pemain.", en: "The LIKE GOAL board in the lobby shows the next target. Every goal reached unlocks a new code for everyone." },
+        { nama: t("Kode like", "Like codes"), id: "Papan LIKE GOAL di lobby menunjukkan target berikutnya. Tiap target tercapai, kode baru dibuka untuk semua pemain. Kode yang sedang aktif ditulis di lobby.", en: "The LIKE GOAL board in the lobby shows the next target. Every goal reached unlocks a new code for everyone. The active code is written in the lobby." },
         { nama: t("Hadiah harian", "Daily gifts"), id: "Gratis tiap hari selama update Natal.", en: "Free every day during the Christmas update." },
       ],
     },
@@ -176,6 +174,9 @@ export default {
         id: ["Title Menu: lihat dan pasang judul yang sudah terbuka", "Judul baru: sampai 1,000 menang", "Custom Title: pass berbayar untuk menulis judul sendiri, lengkap dengan font, gradasi 2 atau 3 warna, dan efek"],
         en: ["Title Menu: browse and equip the titles you have unlocked", "New titles: up to 1,000 wins", "Custom Title: a paid pass for writing your own, with a font, a 2 or 3 colour gradient and an effect"],
       } },
+    { waktu: "2026-12-13T21:50:00Z", kode: ["10KLIKES"],
+      id: ["Kode 10 ribu like", "Pemilik server memastikan 10KLIKES satu-satunya kode yang masih aktif."],
+      en: ["The 10,000 likes code", "The server owner confirmed that 10KLIKES is the only code still active."] },
     { waktu: "2026-12-12T00:30:00Z", besar: true, kode: [],
       id: ["Event Séance", "Pemain bisa memanggil satu hantu untuk hidup kembali."],
       en: ["The Séance event", "Players can call on one ghost to come back to life."] },

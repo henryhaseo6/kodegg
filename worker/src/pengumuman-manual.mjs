@@ -164,7 +164,15 @@ export const PENGUMUMAN_MANUAL = [
     teks: "SPEAR: 5 class spins + 3 lucky spins", kode: [{ code: "SPEAR", reward: "5 Class Spins + 3 Lucky Spins" }] },
   // THE PHONE — #codes dan #updates Zynapse Studio (ekspor pemilik situs 21 Des 2026). Tak ada tanggal akhir. Hadiah ditulis hanya kalau
   // developer menyebutnya (1KLIKES: "1,000 likes = 1,500 coins"). THEPHONE, 1KLIKES, SORRY, dan 1500LIKES sudah divonis mati
-  // sumber lain pada 14 Des. Yang tak pernah diposting di Discord: 4KLIKES, 6500LIKES, 10KLIKES, dan kode judul "Blowing Up" (cuma di media sosial).
+  // sumber lain pada 14 Des. Yang tak pernah diumumkan di Discord: 4KLIKES, 6500LIKES, dan kode judul "Blowing Up" (cuma di media sosial).
+  // 10KLIKES: jawaban pemilik server di channel obrolan (13 Des 21:50 UTC, screenshot pemilik situs 21 Des) = satu-satunya kode aktif saat itu,
+  // jadi semua kode yang lebih tua mati, termasuk 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY yang masih dicatat Den (matikanSumber). Staf
+  // mengulangnya pada 15 Des. Hadiahnya tidak disebut.
+  { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, matikanSumber: true,
+    teks: "10KLIKES Is the only active code at the moment, you can find it in lobby", kode: [{ code: "10KLIKES" }] },
+  // 4KLIKES cuma ada di Den dan baru kita catat 14 Des, sesudah jawaban di atas, jadi tak kena matikanSumber: dimatikan langsung.
+  { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, mati: true,
+    teks: "10KLIKES Is the only active code at the moment", kode: [{ code: "4KLIKES" }] },
   ...[
     { waktu: "2026-11-19T16:36:00Z", id: "1573014181853266093", mati: true, teks: "NEW CODE ALERT: Dial THEPHONE for 1,000 free coins.", kode: [{ code: "THEPHONE", reward: "1,000 Coins" }] },
     { waktu: "2026-11-19T20:25:00Z", id: "1573071858176364565", mati: true, teks: "NEW CODE: 1KLIKES", kode: [{ code: "1KLIKES", reward: "1,500 Coins" }] },
