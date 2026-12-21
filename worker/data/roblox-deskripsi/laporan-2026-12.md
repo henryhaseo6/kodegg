@@ -3244,3 +3244,16 @@ Kode:
 - BARU · **Play30MinsForPet** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Ketiga kode diambil dari baris 'Use codes:'. Hadiah tidak disebut untuk kode-kode ini, jadi kolom hadiah dikosongkan. Daftar Ignore Tags bukan kode.
 
+## 2026-12-21 07:20 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Skibidi Tower Defense · 6116 pemain · [deskripsi](https://www.roblox.com/games/15444929588/)
+Versi 2026-12-21 07:16 UTC · berubah +3/−2 baris
+  + `This is a Skibidi Toilet Tower Defense game in which you use Camera Men, Speaker Men and other units to fend off the Skibidi Toilets! Don't `
+  + `💻 Available on PC, Mobile, Tablet & Console!`
+  + `~ HxD`
+  − `This is a Skibidi Toilet Tower Defense game in which you use Camera Men, Speaker Men and other Units to fend off the Skibidi Toilets! Don't `
+  − `👑 Premium Players get +50% Luck and +1 Coins in the AFK Area!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem; 'HUGE UPDATE AT 525,000 LIKES' adalah target like, bukan kode.
+
