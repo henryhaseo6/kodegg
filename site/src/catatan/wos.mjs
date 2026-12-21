@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Whiteout Survival. Bahan: ekspor #giftcodes, #patch_notes, #news, #ongoing_events,
 // #state_transfer_preview & #social_media_feed (isi postingan Facebook resminya) dari Discord resmi, plus FAQ di
-// forum Discord itu: Combat, Troops, Resource, Survivors, Alliance, Facility/Fortress/Sunfire Castle, Foundry Battle,
+// forum Discord itu: Building, Item, Combat, Troops, Resource, Survivors, Alliance, Facility/Fortress/Sunfire Castle, Foundry Battle,
 // Mercenary Prestige, State, State Transfer, State Merger, Frostdragon Tyrant, Auto-Hunting, Top Up, Troubleshooting, dan Other (disalin pemilik situs 21 Des 2026). Data kode: worker/src/riwayat-wos.mjs. Nama mode, item,
 // dan angka verbatim. Tak ada yang diuji di dalam game.
 // FAQ-nya berumur (2023–2024). Yang sudah dibantah pengumuman lebih baru tak dipakai: "state merge belum ada"
@@ -10,14 +10,14 @@
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: { id: "Pertempuran, Alliance & State Transfer", en: "Combat, Alliances & State Transfer" },
+    topik: { id: "Syarat Furnace, Alliance & State Transfer", en: "Furnace Levels, Alliances & State Transfer" },
     update: {
       id: "Update besar Whiteout Survival dan perubahan yang paling terasa, diringkas dari catatan update resminya sejak Desember 2025.",
       en: "The big Whiteout Survival updates and the changes you will notice most, summarised from the official update notes since December 2025.",
     },
     panduan: {
-      id: "Cara kerja pertempuran, pasukan, alliance, Sunfire Castle, sampai State Transfer, menurut FAQ resminya.",
-      en: "How combat, troops, alliances, Sunfire Castle and State Transfer work, based on the official FAQs.",
+      id: "Syarat upgrade Furnace, cara kerja pertempuran, alliance, sampai State Transfer, menurut FAQ resminya.",
+      en: "Furnace upgrade requirements, plus how combat, alliances and State Transfer work, based on the official FAQs.",
     },
   },
   diperbarui: "2026-12-21T06:30:00Z",
@@ -77,6 +77,35 @@ export default {
       ],
     },
     {
+      judul: { id: "Syarat upgrade Furnace Lv. 1 sampai 30", en: "Furnace upgrade requirements, Lv. 1 to 30" },
+      ket: { id: "Dari tabel di FAQ bangunan Discord resminya (2023). Mulai Lv. 11 polanya tetap: Embassy harus satu level di bawah target, ditambah satu bangunan lain yang bergiliran, juga satu level di bawahnya.", en: "From the table in the buildings FAQ on the official Discord (2023). From Lv. 11 the pattern is fixed: the Embassy must be one level below the target, plus one other building in turn, also one level below." },
+      baris: [
+        { nama: "Lv. 2 & 3", id: "Sawmill Lv. 1 untuk Furnace 2, lalu Shelter 1 Lv. 2 untuk Furnace 3.", en: "Sawmill Lv. 1 for Furnace 2, then Shelter 1 Lv. 2 for Furnace 3." },
+        { nama: "Lv. 4 & 5", id: "Coal Mine Lv. 3 untuk Furnace 4, lalu Hero Hall dan Shelter 3 Lv. 3 untuk Furnace 5.", en: "Coal Mine Lv. 3 for Furnace 4, then Hero Hall and Shelter 3 Lv. 3 for Furnace 5." },
+        { nama: "Lv. 6 & 7", id: "Iron Mine Lv. 5 untuk Furnace 6, lalu Hunter's Hut Lv. 6 untuk Furnace 7.", en: "Iron Mine Lv. 5 for Furnace 6, then Hunter's Hut Lv. 6 for Furnace 7." },
+        { nama: "Lv. 8 & 9", id: "Infantry Camp Lv. 7 untuk Furnace 8, lalu Embassy Lv. 8 dan Infirmary Lv. 1 untuk Furnace 9.", en: "Infantry Camp Lv. 7 for Furnace 8, then Embassy Lv. 8 and Infirmary Lv. 1 for Furnace 9." },
+        { nama: "Lv. 10", id: "Marksman Camp Lv. 9 dan Research Center.", en: "Marksman Camp Lv. 9 and the Research Center." },
+        { nama: "Lv. 11, 15, 19, 23, 27", id: "Embassy dan Lancer Camp, satu level di bawah target.", en: "Embassy and Lancer Camp, one level below the target." },
+        { nama: "Lv. 12", id: "Embassy Lv. 11 dan Command Center Lv. 1.", en: "Embassy Lv. 11 and Command Center Lv. 1." },
+        { nama: "Lv. 13, 17, 21, 25, 29", id: "Embassy dan Infantry Camp, satu level di bawah target.", en: "Embassy and Infantry Camp, one level below the target." },
+        { nama: "Lv. 14, 18, 22, 26, 30", id: "Embassy dan Marksman Camp, satu level di bawah target.", en: "Embassy and Marksman Camp, one level below the target." },
+        { nama: "Lv. 16, 20, 24, 28", id: "Embassy dan Research Center, satu level di bawah target.", en: "Embassy and Research Center, one level below the target." },
+      ],
+    },
+    {
+      judul: { id: "Yang terbuka di tiap level Furnace", en: "What each Furnace level unlocks" },
+      ket: { id: "Dari tabel yang sama. Setelah Lv. 30, Furnace naik lewat Fire Crystal.", en: "From the same table. After Lv. 30 the Furnace continues with Fire Crystal levels." },
+      baris: [
+        { nama: "Lv. 4 & 5", id: "Hero Hall, Clinic, dan Explorer's Cabin di Lv. 4, lalu Iron Mine di Lv. 5.", en: "Hero Hall, Clinic and Explorer's Cabin at Lv. 4, then Iron Mine at Lv. 5." },
+        { nama: "Lv. 6 & 7", id: "Chief's House di Lv. 6, lalu Lighthouse, Infantry Camp, dan Barricade di Lv. 7.", en: "Chief's House at Lv. 6, then Lighthouse, Infantry Camp and Barricade at Lv. 7." },
+        { nama: "Lv. 8", id: "Embassy, Arena, Marksman Camp, dan Infirmary.", en: "Embassy, Arena, Marksman Camp and Infirmary." },
+        { nama: "Lv. 9 & 10", id: "Storehouse, Research Center, dan Lancer Camp di Lv. 9, lalu Command Center di Lv. 10.", en: "Storehouse, Research Center and Lancer Camp at Lv. 9, then Command Center at Lv. 10." },
+        { nama: "Lv. 11 & 13", id: "Enlistment Office di Lv. 11 dan Drill Camp di Lv. 13.", en: "Enlistment Office at Lv. 11 and Drill Camp at Lv. 13." },
+        { nama: "Lv. 15 & 20", id: "Hero Gear di Lv. 15 dan Mastery Forging di Lv. 20.", en: "Hero Gear at Lv. 15 and Mastery Forging at Lv. 20." },
+        { nama: "Lv. 22 & 25", id: "Chief Gear di Lv. 22 dan Chief Gear Charms di Lv. 25.", en: "Chief Gear at Lv. 22 and Chief Gear Charms at Lv. 25." },
+      ],
+    },
+    {
       judul: { id: "Cara kerja pertempuran", en: "How combat works" },
       ket: { id: "Dari FAQ pertempuran di Discord resminya, ditulis sepanjang 2023.", en: "From the combat FAQ on the official Discord, written during 2023." },
       baris: [
@@ -125,6 +154,20 @@ export default {
         { nama: { id: "Penduduk sakit", en: "Sick survivors" }, id: "Dirawat di Clinic. Kalau tempat tidurnya penuh, mereka sembuh lebih lambat di rumah. Cegah dengan Furnace yang lebih panas di malam hari dan makanan yang cukup.", en: "They recover at the Clinic, or more slowly at home if there are no free beds. Prevent it with a hotter Furnace at night and plenty of food." },
         { nama: { id: "Cek kesehatan & pekerjaan", en: "Checking health and jobs" }, id: "Ketuk jumlah penduduk di bar paling atas.", en: "Tap the survivor count in the top bar." },
         { nama: "Rush Job", id: "Memberi hasil 5 hari waktu game, bukan 5 hari sungguhan. Satu hari game sama dengan 12 menit dan penduduk bekerja 10 jam sehari, jadi hasilnya setara 25 menit produksi.", en: "It gives 5 days of game time, not 5 real days. One game day is 12 minutes and survivors work 10 hours a day, so you get about 25 minutes of production." },
+      ],
+    },
+    {
+      judul: { id: "Teleport, Shield, dan Stamina", en: "Teleports, Shields and Stamina" },
+      ket: { id: "Dari FAQ item dan bangunan di Discord resminya, ditulis 2023. Shield 12 jam ditambahkan Agustus 2026.", en: "From the item and building FAQs on the official Discord, written in 2023. The 12-hour Shield was added in August 2026." },
+      baris: [
+        { nama: "Advanced Teleport", id: "Pindah ke titik pilihanmu. Tanpa item-nya, biayanya 4.000 Gems.", en: "Moves you to a spot you choose. Without the item it costs 4,000 Gems." },
+        { nama: "Territory Teleport", id: "Pindah ke dekat Alliance HQ, dan mengutamakan HQ di Tundra kalau sudah ada.", en: "Moves you near the Alliance HQ, preferring the Tundra HQ if there is one." },
+        { nama: "Alliance Teleport", id: "Pindah ke dekat ketua (R5), walaupun dia sedang di luar wilayah alliance. Kamu punya 3 sejak awal.", en: "Moves you near the leader (R5), even if they are outside alliance territory. You start with 3." },
+        { nama: "Random Teleport", id: "Pindah ke tempat acak di peta. Jatah gratisnya terisi lagi seiring waktu.", en: "Moves you to a random place on the map. Your free uses recharge over time." },
+        { nama: "Shield", id: "Tersedia untuk 2, 8, 12, dan 24 jam. Menyerang atau mengintai pemain lain menghapus Shield, dan kamu tidak bisa memasang yang baru selama 30 menit.", en: "Available for 2, 8, 12 and 24 hours. Attacking or scouting another player removes it, and you cannot put up a new one for 30 minutes." },
+        { nama: "Stamina", id: "Bertambah 1 setiap 5 menit. Storehouse memberi 120 setiap 12 jam, dan satu kaleng memberi 10.", en: "You gain 1 every 5 minutes. The Storehouse gives 120 every 12 hours, and one can gives 10." },
+        { nama: { id: "Bonus skin", en: "Skin bonuses" }, id: "Semua bonus skin yang kamu punya dijumlahkan, jadi tidak perlu dipakai. Lihat di Skins, lalu Bonus Details.", en: "Bonuses from every skin you own add up, so you do not have to equip them. Check Skins, then Bonus Details." },
+        { nama: "Enlistment Office", id: "Baru bekerja setelah Infirmary penuh, dengan kapasitas 4 kali Infirmary.", en: "It only starts working once the Infirmary is full, and holds 4 times as many troops as the Infirmary." },
       ],
     },
     {
