@@ -15,8 +15,14 @@ export function slugify(s) {
   return (s ?? "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 }
 
-// Semua sort game explore-api Roblox. Gabungan → ~366 game populer unik (jauh
-// lebih banyak dari satu sort yg cuma ~95). Roblox tak expose lebih dari ini.
+// Semua sort game explore-api Roblox. Gabungan → ~450 game populer unik per negara (jauh
+// lebih banyak dari satu sort yg cuma ~95).
+//
+// DAFTARNYA BEDA PER NEGARA, dan tanpa `country` Roblox memakai negara IP peminta. Runner GitHub ada di Amerika, jadi
+// sampai 21 Des 2026 bot hanya melihat ranking Amerika: Tukang Parkir Simulator, Build a Mosque, Knife For Animals,
+// dan game lain yang ramai di Indonesia tak pernah terlihat. Diukur hari itu, game ≥2.000 pemain: us 287, id 289,
+// all 304, us+id 365. Indonesia pengunjung utama kita, us & all menutup sisanya.
+const NEGARA = ["id", "us", "all"];
 const SORTS = ["top-playing-now", "top-trending", "up-and-coming", "fun-with-friends", "top-revisited", "top-earning", "top-rated"];
 
 /**
@@ -24,12 +30,14 @@ const SORTS = ["top-playing-now", "top-trending", "up-and-coming", "fun-with-fri
  * @returns {Promise<{name:string, universeId:number, players:number}[]>}
  */
 export async function discoverTopGames() {
-  const sid = globalThis.crypto?.randomUUID?.() ?? "00000000-0000-4000-8000-000000000000";
   const games = new Map(); // universeId → {name, universeId, players} (pemain tertinggi menang)
-  await Promise.all(
-    SORTS.map(async (s) => {
+  // Negara bergiliran, sort-nya serentak: 7 permintaan sekaligus, bukan 21. Sesinya baru per negara: Roblox
+  // mengingat negara di sesi, jadi satu sesi untuk semua mengembalikan daftar negara pertama tiga kali.
+  for (const negara of NEGARA) {
+    const sid = globalThis.crypto?.randomUUID?.() ?? "00000000-0000-4000-8000-000000000000";
+    await Promise.all(SORTS.map(async (s) => {
       try {
-        const res = await fetch(`https://apis.roblox.com/explore-api/v1/get-sort-content?sessionId=${sid}&sortId=${s}`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(15000) });
+        const res = await fetch(`https://apis.roblox.com/explore-api/v1/get-sort-content?sessionId=${sid}&country=${negara}&sortId=${s}`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(15000) });
         if (!res.ok) return;
         for (const g of (await res.json()).games ?? []) {
           const uid = g.universeId;
@@ -41,8 +49,8 @@ export async function discoverTopGames() {
       } catch {
         /* satu sort gagal → lanjut */
       }
-    }),
-  );
+    }));
+  }
   return [...games.values()].sort((a, b) => b.players - a.players);
 }
 
