@@ -5,14 +5,14 @@
 import { urutanKode } from "../lib/catatan.mjs";
 import { t } from "../lib/i18n.mjs";
 
-import { jangkar, menurutSoal, subPaths } from "../lib/halaman-game.mjs";
+import { isiPanduan as daftarIsi, menurutSoal, subPaths } from "../lib/halaman-game.mjs";
 
 /** `riwayat` terisi = game ini punya halaman /update/ dan /panduan/: di sini cukup yang soal kode. */
 interface Props { lang: "id" | "en"; nama: string; catatan: any; kode: any[]; riwayat?: any[] | null; dasar?: string }
 const { lang, nama, catatan: c, kode, riwayat = null, dasar = "" } = Astro.props;
 const angka = riwayat ? menurutSoal(c.angka, "kode") : [c.angka ?? []].flat();
 const lain = riwayat ? menurutSoal(c.lain, "kode") : c.lain;
-const isiPanduan = riwayat ? [c.tier && { j: jangkar(c.tier.judul.en), h: c.tier.judul[lang] }, ...menurutSoal(c.angka, "panduan").map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang] })), ...menurutSoal(c.lain, "panduan").map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0] }))].filter(Boolean).slice(0, 6) : [];
+const isiPanduan = riwayat ? daftarIsi(c, lang).slice(0, 6) : [];
 const id = lang === "id";
 const tr = t(lang);
 const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });

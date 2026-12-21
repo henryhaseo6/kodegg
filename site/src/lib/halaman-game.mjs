@@ -6,8 +6,10 @@
 import { catatanGame, semuaCatatan } from "./catatan.mjs";
 import { semuaUpdateGame } from "./update-resmi.mjs";
 
-export const SUB = { update: { id: "update", en: "updates" }, panduan: { id: "panduan", en: "guide" } };
+export const SUB = { update: { id: "update", en: "updates" }, panduan: { id: "panduan", en: "guide" }, hero: { id: "hero", en: "heroes" } };
 export const SUB_KEYS = Object.keys(SUB);
+/** Halaman yang dipunyai satu game: Hero hanya bila catatannya punya data `hero` (Whiteout Survival, 21 Des 2026). */
+export const subGame = (id) => SUB_KEYS.filter((k) => k !== "hero" || catatanGame(id)?.hero);
 /** Syarat minimal supaya halaman Update layak berdiri sendiri (dijaga test/halaman-game.test.mjs). */
 export const MIN_UPDATE = 10;
 
@@ -53,6 +55,13 @@ export const jangkar = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-
 
 /**
  * Bagian catatan menurut halamannya: `soal: "kode"` tetap di halaman kode, `soal: "update"` di
- * halaman Update, sisanya di Panduan.
+ * halaman Update, `soal: "hero"` di halaman Hero, sisanya di Panduan.
  */
 export const menurutSoal = (daftar, soal) => [daftar ?? []].flat().filter((x) => (x.soal ?? "panduan") === soal);
+
+/** Daftar isi halaman Panduan, urut seperti tampilannya: [{ j: penanda, h: judul }]. */
+export const isiPanduan = (c, lang) => [
+  c.tier && { j: jangkar(c.tier.judul.en), h: c.tier.judul[lang] },
+  ...[...(c.tabel ?? []), ...menurutSoal(c.angka, "panduan")].map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang] })),
+  ...menurutSoal(c.lain, "panduan").map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0] })),
+].filter(Boolean);

@@ -25,7 +25,7 @@ import RelatedGames from "../../../components/RelatedGames.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
 import TabGame from "../../../components/TabGame.astro";
-import { punyaHalaman, riwayatGame } from "../../../lib/halaman-game.mjs";
+import { punyaHalaman, riwayatGame, subGame } from "../../../lib/halaman-game.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { relatedMobile } from "../../../lib/related.mjs";
@@ -259,7 +259,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
         )}
       </div>
     </section>
-    {riwayat && <TabGame lang={lang} dasar={`game/${game}`} aktif="kode" kode={[...resmi, ...lain].length} update={riwayat.length} />}
+    {riwayat && <TabGame lang={lang} dasar={`game/${game}`} aktif="kode" kode={[...resmi, ...lain].length} update={riwayat.length} sub={subGame(gid)} />}
     {!pensiun && <BuktiCek lang={lang} cekMs={Math.max(0, ...gameCodes.map((c) => Date.parse(c.fetchedAt ?? "") || 0))} resmi={resmi.length} aktif={gameCodes.length} sumber={gameCodes.flatMap((c) => c.sources?.length ? c.sources : [c.source])} />}
 
     {pensiun && (
