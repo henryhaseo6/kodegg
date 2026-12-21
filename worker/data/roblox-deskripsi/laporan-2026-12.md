@@ -3422,3 +3422,21 @@ Versi 2026-12-21 18:01 UTC · game baru dipantau / potret pertama
 Kode:
 - BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-21 20:06 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Prodigy Drift · 131 pemain · [deskripsi](https://www.roblox.com/games/8424052013/)
+Versi 2026-12-21 20:02 UTC · berubah +1/−1 baris
+  + `- Christmas Event`
+  − `- New Drift Point System`
+Kode: tidak ada
+Catatan AI: 'New code at 82.000 Likes' adalah target like untuk kode baru, bukan kode, sehingga tidak diambil.
+
+### War Tycoon · 6509 pemain · [deskripsi](https://www.roblox.com/games/4639625707/)
+Versi 2026-12-21 20:02 UTC · berubah +0/−1 baris
+  − `Several items are on SALE for the weekend!`
+Kode: tidak ada
+Catatan AI: 'New Code at 1.1M Likes' adalah target like, dan '(Code Unlock)' merujuk pada skin yang tidak diredeem, sehingga tidak ada kode yang diambil.
+
+**Tanpa kode & tanpa catatan (2):** Murder Duels (berubah +1/−0 baris) · Redfield Elementary School (berubah +1/−1 baris)
+

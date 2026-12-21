@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:12:12.853Z",
+ "updatedAt": "2026-12-21T20:01:36.764Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,7 +28,7 @@
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584646739418419233",
-  "1584114733475438642": "1584648235149168764",
+  "1584114733475438642": "1584661812022874196",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584629532915273860",
   "1584636479571886150": "1584636605996470277"
@@ -6970,6 +6970,52 @@
      "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
     }
    ],
+   "ai": true
+  },
+  {
+   "id": "1584660892195229811",
+   "waktu": "2026-12-21T19:52:08.638Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584659761255944274",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "10KMEMBERS",
+     "reward": "5x Money Boost for 20 minutes",
+     "endsAt": null
+    },
+    {
+     "code": "BESTCOMMUNITY",
+     "reward": "5x Faster Garage for 20 minutes",
+     "endsAt": null
+    },
+    {
+     "code": "ADVENT22",
+     "reward": "20 Minutes of Cash",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Thanks To Everyone for Completing our 10kMembers Community On Discord 💖 Here is Three Codes For You 😉 1) **10KMEMBERS** - 5x Money Boost for 20 minutes | expires at: <t:1798482600:s> 2) **BESTCOMMUNITY** - 5x Faster Garage for 20 minutes | expires at: <t:1798482600:s> 3) **ADVE",
+   "ai": true
+  },
+  {
+   "id": "1584661812022874196",
+   "waktu": "2026-12-21T19:59:49.699Z",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1584577257781985310/1584661695085809724",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 👀 Coming Soon...",
    "ai": true
   }
  ]
