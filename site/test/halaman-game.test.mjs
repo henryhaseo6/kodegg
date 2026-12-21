@@ -72,6 +72,9 @@ test("halaman Hero hanya untuk game yang punya datanya, dan penanda tautannya ta
   assert.deepEqual(subGame("wos"), ["update", "panduan", "hero"]);
   assert.deepEqual(subGame("adopt-me"), ["update", "panduan"]);
   assert.deepEqual(subPaths("game/w", "hero"), { id: "/id/game/w/hero/", en: "/en/game/w/heroes/" });
+  assert.deepEqual(subGame("r1999"), ["update", "panduan", "karakter"]);
+  assert.deepEqual(subPaths("game/r", "karakter"), { id: "/id/game/r/karakter/", en: "/en/game/r/characters/" });
+  for (const [id, c] of semuaCatatan()) if (c.karakter) for (const l of ["id", "en"]) assert.ok(c.karakter.ket[l].length <= 160 && c.karakter.sumber[l].length === 2, id);
   for (const id of gameBerhalaman()) {
     const c = catatanGame(id), j = isiPanduan(c, "id").map((x) => x.j);
     assert.equal(new Set(j).size, j.length, `${id}: penanda Panduan kembar`);

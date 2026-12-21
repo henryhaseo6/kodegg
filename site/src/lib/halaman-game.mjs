@@ -6,10 +6,10 @@
 import { catatanGame, semuaCatatan } from "./catatan.mjs";
 import { semuaUpdateGame } from "./update-resmi.mjs";
 
-export const SUB = { update: { id: "update", en: "updates" }, panduan: { id: "panduan", en: "guide" }, hero: { id: "hero", en: "heroes" } };
+export const SUB = { update: { id: "update", en: "updates" }, panduan: { id: "panduan", en: "guide" }, hero: { id: "hero", en: "heroes" }, karakter: { id: "karakter", en: "characters" } };
 export const SUB_KEYS = Object.keys(SUB);
-/** Halaman yang dipunyai satu game: Hero hanya bila catatannya punya data `hero` (Whiteout Survival, 21 Des 2026). */
-export const subGame = (id) => SUB_KEYS.filter((k) => k !== "hero" || catatanGame(id)?.hero);
+/** Halaman yang dipunyai satu game: Hero (Whiteout Survival) dan Karakter (Reverse: 1999) hanya bila catatannya punya datanya. */
+export const subGame = (id) => SUB_KEYS.filter((k) => !["hero", "karakter"].includes(k) || catatanGame(id)?.[k]);
 /** Syarat minimal supaya halaman Update layak berdiri sendiri (dijaga test/halaman-game.test.mjs). */
 export const MIN_UPDATE = 10;
 /**

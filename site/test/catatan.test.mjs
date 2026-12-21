@@ -287,11 +287,24 @@ test("Reverse: 1999: kode resminya ada di riwayat, tabel versinya urut, dan angk
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "r1999", c = Object.fromEntries(semuaCatatan())[id];
   const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode);
-  assert.equal(resmi.length, 14);
+  assert.equal(resmi.length, 16);
   assert.ok(resmi.every((k) => k.endsAt && Date.parse(k.endsAt) < Date.parse("2026-12-21")), "semuanya sudah habis");
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.map((k) => k.code).sort());
-  const v = c.tabel[0].data;
+  const [plan, tim, b, v] = c.karakter.tabel.map((x) => x.data);
+  // Kode Resonance Plan: base64 yang sah, tiap karakter + Euphoria sekali saja, dan tiap karakter di tabel tim punya kodenya.
+  assert.equal(plan.length, 107);
+  assert.equal(new Set(plan.map((r) => r[0])).size, 107);
+  for (const r of plan) { assert.match(r[1], /^[A-Za-z0-9+/]{30,}=?$/, r[0]); assert.equal(Buffer.from(r[1], "base64").length % 2, 1, r[0]); assert.ok(r[2] && !/undefined|–/.test(r[0] + r[2]), r[0]); }
+  const ada = new Set(plan.flatMap((r) => [r[0], r[0].replace(/ \(E\d\)$/, "")]));
+  for (const r of tim) for (const x of r.slice(1).join(", ").split(", ")) assert.ok(x === "–" || ada.has(x), `${r[0]}: ${x}`);
   assert.equal(v.length, 32);
+  // Riwayat banner: tiap karakter satu baris, terbaru di atas, dan tiap karakter 6★ di tabel versi ada barisnya.
+  assert.equal(b.length, 72);
+  assert.equal(new Set(b.map((r) => r[0])).size, 72);
+  assert.deepEqual(b.map((r) => r[1]), b.map((r) => r[1]).toSorted().reverse());
+  for (const r of b) { const [a, z] = r[1].split(" – "), hari = (Date.parse(z) - Date.parse(a)) / 864e5; assert.ok(hari >= 12 && hari <= 45, `${r[0]}: ${hari} hari`); }
+  const punya = new Set(b.map((r) => r[0]));
+  assert.deepEqual(v.flatMap((r) => r[3].split(", ")).filter((x) => x !== "–" && !punya.has(x)), ["Drake", "Coppélia"]);
   assert.deepEqual(v.map((r) => r[2]), v.map((r) => r[2]).toSorted().reverse(), "terbaru di atas");
   const no = v.map((r) => Number(r[0])).filter(Number.isFinite);
   assert.deepEqual(no, no.toSorted((a, b) => b - a));

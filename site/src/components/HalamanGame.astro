@@ -1,10 +1,11 @@
 ---
-// Halaman Update, Panduan, atau Hero satu game (lib/halaman-game.mjs), dipakai rute Roblox & mobile.
+// Halaman Update, Panduan, Hero, atau Karakter satu game (lib/halaman-game.mjs), dipakai rute Roblox & mobile.
 import Base from "../layouts/Base.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import AdSlot from "./AdSlot.astro";
+import CopyScript from "./CopyScript.astro";
 import HeroGame from "./HeroGame.astro";
 import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
@@ -16,7 +17,7 @@ import { bannerUpdate } from "../lib/banner-event.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
 interface Props {
-  lang: "id" | "en"; sub: "update" | "panduan" | "hero";
+  lang: "id" | "en"; sub: "update" | "panduan" | "hero" | "karakter";
   /** dasar = "roblox/<slug>" atau "game/<slug>"; jejak = breadcrumb sebelum nama gamenya. */
   game: { id: string; nama: string; ikon: string; dasar: string; tag: string; jejak: { label: string; href: string }[]; og: string; roblox?: boolean };
   /** Kode aktif game ini, terbaru dulu. */
@@ -51,9 +52,9 @@ const isiPanduan = [
 // Terakhir diperbarui: tulisan tangan, atau perubahan dari pengumuman developer (lib/panduan-ubah.mjs).
 const ubah = [sub === "update" ? riwayat[0].waktu : null, c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
 
-const N = game.nama, T = (sub === "hero" ? c.hero : c.halaman).topik[lang];
-const awal = sub === "hero" ? c.hero.ket[lang] : c.halaman[sub][lang];
-const h1 = { update: id ? `Update ${N}` : `${N} Updates`, panduan: id ? `Panduan ${N}` : `${N} Guide`, hero: id ? `Hero ${N}` : `${N} Heroes` }[sub];
+const N = game.nama, T = (c[sub]?.topik ?? c.halaman.topik)[lang]; // Hero & Karakter punya topik sendiri
+const awal = c.halaman[sub]?.[lang] ?? c[sub].ket[lang];
+const h1 = { update: id ? `Update ${N}` : `${N} Updates`, panduan: id ? `Panduan ${N}` : `${N} Guide`, hero: id ? `Hero ${N}` : `${N} Heroes`, karakter: id ? `Karakter ${N}` : `${N} Characters` }[sub];
 const baru = terakhir[lang][0];
 const title = sub === "update"
   ? judulPas(id ? [`Update ${N} Terbaru: ${baru} | KodeGG`, `Update ${N} Terbaru & Riwayat Patch | KodeGG`, `Update ${N} Terbaru | KodeGG`, `Update ${N}`] : [`${N} Updates: ${baru} & Patch History | KodeGG`, `${N} Updates & Patch History | KodeGG`, `${N} Updates | KodeGG`, `${N} Updates`])
@@ -76,7 +77,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
 
 <Base lang={lang} title={title} description={desc} paths={paths} jsonLd={jsonLd} ogImage={game.og}>
   <Header lang={lang} active={null} paths={paths} />
-  <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...game.jejak, { label: N, href: kodePath }, { label: { update: id ? "Update" : "Updates", panduan: id ? "Panduan" : "Guide", hero: id ? "Hero" : "Heroes" }[sub] }]} />
+  <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...game.jejak, { label: N, href: kodePath }, { label: { update: id ? "Update" : "Updates", panduan: id ? "Panduan" : "Guide", hero: id ? "Hero" : "Heroes", karakter: id ? "Karakter" : "Characters" }[sub] }]} />
   <main id="main" class:list={["gp", "hg", { "gp-rbx": game.roblox }]}>
     <section class="gp-hero">
       {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
@@ -93,6 +94,20 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
           <p class="hg-awal">{awal}</p>
 
           {sub === "hero" && <HeroGame lang={lang} hero={c.hero} angka={menurutSoal(c.angka, "hero")} />}
+
+          {sub === "karakter" && (
+            <>
+              <nav class="hg-lompat" aria-label={id ? "Isi halaman" : "On this page"}>
+                <span>{id ? "Isi halaman" : "On this page"}</span>
+                {c.karakter.tabel.map((x) => <a href={`#${jangkar(x.judul.en)}`}>{x.judul[lang]}</a>)}
+              </nav>
+              {c.karakter.tabel.map((x) => (
+                <section id={jangkar(x.judul.en)}><h2>{x.judul[lang]}</h2><p>{x.ket[lang]}</p><TabelAngka lang={lang} tabel={x} /></section>
+              ))}
+              <p class="hg-sumber">{c.karakter.sumber[lang][0]}{" "}<a href={c.karakter.sumber.url} target="_blank" rel="noopener nofollow">{c.karakter.sumber[lang][1]}</a>.</p>
+              <CopyScript />
+            </>
+          )}
 
           {sub === "update" && (
             <>
