@@ -1,15 +1,15 @@
 ---
-// /{lang}/game/{slug}/{update|panduan} untuk game yang catatannya punya `halaman` (lib/halaman-game.mjs).
+// /{lang}/game/{slug}/{update|panduan|hero} untuk game yang catatannya punya `halaman` (lib/halaman-game.mjs).
 import HalamanGame from "../../../../components/HalamanGame.astro";
 import { LANGS, t } from "../../../../lib/i18n.mjs";
-import { punyaHalaman, SUB, SUB_KEYS } from "../../../../lib/halaman-game.mjs";
+import { punyaHalaman, SUB, subGame } from "../../../../lib/halaman-game.mjs";
 import { loadCatalog } from "../../../../lib/catalog.mjs";
 import { loadCodes } from "../../../../lib/codes.mjs";
 import { route } from "../../../../lib/routes.mjs";
 
 export async function getStaticPaths() {
   const games = (await loadCatalog()).games.filter((g) => g.hasCodes && punyaHalaman(g.id));
-  return LANGS.flatMap((lang) => games.flatMap((g) => SUB_KEYS.map((key) => ({ params: { lang, game: g.slug, sub: SUB[key][lang] }, props: { key, g } }))));
+  return LANGS.flatMap((lang) => games.flatMap((g) => subGame(g.id).map((key) => ({ params: { lang, game: g.slug, sub: SUB[key][lang] }, props: { key, g } }))));
 }
 const { lang, game: slug } = Astro.params;
 const { key, g } = Astro.props;
