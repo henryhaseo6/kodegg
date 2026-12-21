@@ -141,12 +141,20 @@ export const PENGUMUMAN_MANUAL = [
     teks: "NEW REDEEM CODE:\nGWENISTHEGOAT\nRewards : 1x Ultra Token", kode: [{ code: "GWENISTHEGOAT", reward: "1x Ultra Token" }] },
   // Roll for Cars — "Code Master List" di #codes (ekspor pemilik situs 21 Des 2026). Satu pesan, dua masa berlaku: empat kode
   // tanpa batas waktu, dan delapan kode Admin Abuse 24 jam (acaranya 20 Des 15.00 UTC, daftarnya ditulis 15.47).
+  // `cek: true` pada empat kode tanpa batas waktu: 21 Des sekitar 19.10 UTC daftar itu ditulis ulang dan
+  // hanya memuat tiga kode baru ("[Added 22/12/2026]"). Kode Admin Abuse juga dihapus dari daftar begitu
+  // habis, tapi untuk empat kode ini developer tak bilang apa-apa → MUNGKIN HABIS, bukan arsip.
   { game: "roll-for-cars", platform: "roblox", waktu: "2026-12-20T15:47:00Z", server: "Roll for Cars #codes", url: "https://discord.com/channels/1561382357146144938/1578862621753479369/1584235830950629558", dariTeks: true,
     teks: "Code Master List for “Roll for Cars”\n1) 8MILLIONVISITS - 20 minutes of Cash\n2) 100KMEMBERS - 3X Money Boost for 10 minutes\n3) 5KCOMMUNITY - 3X Faster Garage for 20 minutes\n4) 12MILLIONSVISITS - 20 minutes of Cash",
-    kode: [{ code: "8MILLIONVISITS", reward: "20 minutes of Cash" }, { code: "100KMEMBERS", reward: "3X Money Boost for 10 minutes" }, { code: "5KCOMMUNITY", reward: "3X Faster Garage for 20 minutes" }, { code: "12MILLIONSVISITS", reward: "20 minutes of Cash" }] },
+    kode: [{ code: "8MILLIONVISITS", reward: "20 minutes of Cash", cek: true }, { code: "100KMEMBERS", reward: "3X Money Boost for 10 minutes", cek: true }, { code: "5KCOMMUNITY", reward: "3X Faster Garage for 20 minutes", cek: true }, { code: "12MILLIONSVISITS", reward: "20 minutes of Cash", cek: true }] },
   { game: "roll-for-cars", platform: "roblox", waktu: "2026-12-20T15:47:35Z", server: "Roll for Cars #codes", url: "https://discord.com/channels/1561382357146144938/1578862621753479369/1584235830950629558", dariTeks: true, berlaku: "2026-12-21T15:47:35Z",
     teks: "5) Force88 - Admin Abuse Car 3 (24h)\n6) GIANT - 24H Admin Abuse Code\n7) ROLLFORCARS - 24H Admin Abuse Code\n8) ADMINABUSE3 - 24H Admin Abuse Code\n9) INEEDMORELUCK - 24H Admin Abuse Code\n10) GARAGEBOOST3 - 24H Admin Abuse Code\n11) 50KPLAYERS - 24H Admin Abuse Code\n12) MOREGARAGEBOOST - 24H Admin Abuse Code",
     kode: [{ code: "Force88", reward: "Admin Abuse Car 3" }, { code: "GIANT" }, { code: "ROLLFORCARS" }, { code: "ADMINABUSE3" }, { code: "INEEDMORELUCK" }, { code: "GARAGEBOOST3" }, { code: "50KPLAYERS" }, { code: "MOREGARAGEBOOST" }] },
+  // Kode 10 ribu anggota Discord. Pesannya sudah masuk feed 21 Des, tapi stempel "<t:…:s>" belum terbaca
+  // waktu itu, jadi masa berlakunya hilang. Pesan feed tak dibaca ulang → ditulis di sini.
+  { game: "roll-for-cars", platform: "roblox", waktu: "2026-12-21T19:52:08Z", server: "Roll for Cars #codes", url: "https://discord.com/channels/1561382357146144938/1578862621753479369/1584659761255944274", dariTeks: true,
+    teks: "Thanks To Everyone for Completing our 10kMembers Community On Discord 💖\nHere is Three Codes For You 😉\n1) 10KMEMBERS - 5x Money Boost for 20 minutes | expires at: <t:1798482600:s>\n2) BESTCOMMUNITY - 5x Faster Garage for 20 minutes | expires at: <t:1798482600:s>\n3) ADVENT22 - 20 Minutes of Cash | expires at: <t:1798482600:s>",
+    kode: [{ code: "10KMEMBERS", reward: "5x Money Boost for 20 minutes" }, { code: "BESTCOMMUNITY", reward: "5x Faster Garage for 20 minutes" }, { code: "ADVENT22", reward: "20 Minutes of Cash" }] },
   // Towers of Fortune — #codes dan #update-log (ekspor pemilik situs 21 Des 2026). Batas waktu cuma tertulis untuk tiga kode:
   // FIXES1 "expires in 2 days", RANKED dan UPDATE3 "expire in 1 week". MACENERF, Shutdown1, dan Shutdown2 di situs lain tidak
   // tercantum di sini, jadi dibiarkan ikut aturan biasa.
