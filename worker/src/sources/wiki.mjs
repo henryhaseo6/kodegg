@@ -467,6 +467,8 @@ const WIKI_CONFIGS = {
 };
 
 export const WIKI_IDS = Object.keys(WIKI_CONFIGS);
+/** Alamat wiki satu game, untuk site/scripts/ambil-ikon-hadiah.mjs. */
+export const hostWiki = (game) => WIKI_CONFIGS[game]?.host ?? null;
 
 /** Parser wiki HoYo (template): pisah aktif/expired dari tanggal EXPIRY.
  *  Tanpa tanggal expiry (indefinite/unknown) → dianggap aktif. */

@@ -2,6 +2,7 @@
 // Halaman per-game — fokus satu game: kode aktif + event berlangsung + tautan
 // karakter. Di-generate untuk tiap game berkode × bahasa. Bagus untuk SEO
 // ("genshin impact kode redeem"). Template untuk semua game.
+import { ikonGame } from "../../../lib/ikon-hadiah.mjs";
 import { judulPas } from "../../../lib/judul.mjs";
 import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
@@ -297,7 +298,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
               </button>
             )}
           </div>
-          <div class="gp-sisa" data-sisa hidden>
+          <div class="gp-sisa" data-sisa data-ikon={ikonGame(gid) ? JSON.stringify(ikonGame(gid)) : undefined} hidden>
             <span class="gp-lbl">{id ? "HADIAH YANG BELUM KAMU AMBIL" : "REWARDS YOU HAVEN'T CLAIMED"}</span>
             <b data-sisa-text></b>
             <span class="gp-sisa-note" data-sisa-note></span>

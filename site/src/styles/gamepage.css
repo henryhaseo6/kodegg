@@ -30,6 +30,9 @@
 .gp-lbl { display: block; margin: 0; font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); text-transform: uppercase; }
 .gp-sisa .gp-lbl { display: inline; }
 .gp-sisa b { font-size: 13.5px; color: var(--acc); }
+.gp-its { display: flex; flex-wrap: wrap; gap: 5px 16px; }
+.gp-it { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; white-space: nowrap; }
+.gp-it img { flex: none; object-fit: contain; }
 .gp-sisa-note { font-size: 11px; color: var(--faint); }
 .gp-empty { margin: 0; padding: 18px 20px; font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; color: var(--muted); }
 /* Kode basi — sumber mati ≥14 hari (lib/codes.mjs BASI_HARI). Peringatan selalu
