@@ -3368,3 +3368,11 @@ Versi 2026-12-21 14:01 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; hanya ajakan like dan favorit untuk update.
 
+## 2026-12-21 14:28 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Zombie Castle Defense · 2039 pemain · [deskripsi](https://www.roblox.com/games/139613881315988/)
+Versi 2026-12-21 14:23 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi daftar fitur dan ajakan Like/Favorite tanpa kode redeem yang bisa diketik.
+

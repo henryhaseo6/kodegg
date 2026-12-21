@@ -113989,5 +113989,37 @@
    "pertama": 1797858334362,
    "terakhir": "2026-12-21"
   }
+ },
+ "zombie-castle-defense": {
+  "undead": {
+   "tulis": "undead",
+   "pertama": 1797863304033,
+   "terakhir": "2026-12-21"
+  },
+  "skeletons": {
+   "tulis": "skeletons",
+   "pertama": 1797863304033,
+   "terakhir": "2026-12-21"
+  },
+  "worse": {
+   "tulis": "worse",
+   "pertama": 1797863304033,
+   "terakhir": "2026-12-21"
+  },
+  "attachments": {
+   "tulis": "attachments",
+   "pertama": 1797863304033,
+   "terakhir": "2026-12-21"
+  },
+  "bounties": {
+   "tulis": "bounties",
+   "pertama": 1797863304033,
+   "terakhir": "2026-12-21"
+  },
+  "defender": {
+   "tulis": "defender",
+   "pertama": 1797863304033,
+   "terakhir": "2026-12-21"
+  }
  }
 }
