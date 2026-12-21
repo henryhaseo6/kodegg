@@ -282,3 +282,20 @@ test("Pixel Zombie Arena: 7 kode resmi, enam di antaranya habis 1 Januari, dan a
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
   for (const t of c.tabel) for (const r of t.data) assert.equal(r.length, t.kolom.id.length, r[0]);
 });
+
+test("Reverse: 1999: kode resminya ada di riwayat, tabel versinya urut, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "r1999", c = Object.fromEntries(semuaCatatan())[id];
+  const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode);
+  assert.equal(resmi.length, 14);
+  assert.ok(resmi.every((k) => k.endsAt && Date.parse(k.endsAt) < Date.parse("2026-12-21")), "semuanya sudah habis");
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.map((k) => k.code).sort());
+  const v = c.tabel[0].data;
+  assert.equal(v.length, 32);
+  assert.deepEqual(v.map((r) => r[2]), v.map((r) => r[2]).toSorted().reverse(), "terbaru di atas");
+  const no = v.map((r) => Number(r[0])).filter(Number.isFinite);
+  assert.deepEqual(no, no.toSorted((a, b) => b - a));
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) if (!/WIB/.test(b.id)) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});

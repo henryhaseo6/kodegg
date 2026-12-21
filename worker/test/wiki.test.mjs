@@ -280,3 +280,55 @@ test("expired: kode di section Legacy/Expired dikembalikan sebagai expired (siny
     globalThis.fetch = real;
   }
 });
+
+// Reverse: 1999: tanggal habis di komentar tersembunyi (21 Des 2026: empat kode mati tampil aktif berhari-hari).
+test("expiry di komentar wiki: DD/MM dan MM/DD, akhir hari jam server, dan yang tak diketahui dibiarkan kosong", async () => {
+  const { expiryKomentar } = await import("../src/sources/wiki.mjs");
+  const o = { offsetJam: -5, now: Date.parse("2026-12-21T10:00:00Z") }, x = (s) => expiryKomentar(`|KODE<!-- Expires: ${s} -->`, o);
+  assert.equal(x("14/12/2026"), "2026-12-15T04:59:59.000Z");
+  assert.equal(x("01/25/2027"), "2027-01-26T04:59:59.000Z");
+  assert.equal(x("07/12/2026"), "2026-12-08T04:59:59.000Z", "7 Desember, bukan 12 Juli");
+  assert.equal(x("04/01/27"), "2027-01-05T04:59:59.000Z", "4 Januari, bukan 1 April");
+  assert.equal(x("12/01/2027"), "2027-01-13T04:59:59.000Z");
+  for (const s of ["??/??/2026", "idk", "31/02/2026", "00/00/2026"]) assert.equal(x(s), null, s);
+  assert.equal(expiryKomentar("|KODE", o), null);
+  // Dua-duanya dekat: yang lebih akhir.
+  assert.equal(expiryKomentar("<!-- Expires: 01/02/2027 -->", { offsetJam: 0, now: Date.parse("2027-01-15T00:00:00Z") }), "2027-02-01T23:59:59.000Z");
+});
+
+test("Reverse: 1999: kode bertanggal ikut tanggalnya, kode versi lama tanpa tanggal CEK DULU, kode permanen tidak", async (t) => {
+  const { fetchWiki, tandaiVersiLama } = await import("../src/sources/wiki.mjs");
+  const asli = globalThis.fetch; t.after(() => { globalThis.fetch = asli; });
+  globalThis.fetch = stubWikitext(`==Active==
+===Permanent===
+{| class="wikitable"
+! Code
+! Rewards
+|-
+|5YRBRF9
+| {{Item Box|19,999|Dust|3}}
+|}
+===Current===
+{| class="wikitable"
+! Code
+! Rewards
+|-
+|HabisDesember<!-- Expires: 14/12/2026 -->
+|{{Item Box|30|Clear Drop|6}}
+|-
+|TanpaTanggal<!-- Expires: ??/??/2026 -->
+|{{Item Box|30|Clear Drop|6}}
+|-
+|BaruVersiIni<!-- Expires: ??/??/???? -->
+|{{Item Box|30|Clear Drop|6}}
+|}
+==Expired==
+`);
+  const h = await fetchWiki({ games: { r1999: { name: "Reverse: 1999", codeSource: "wiki" } }, userAgent: UA });
+  const items = h.items ?? h, k = (c) => items.find((i) => i.code === c);
+  assert.ok(k("HabisDesember").endsAt.startsWith("2026-12-15"));
+  assert.deepEqual([k("5YRBRF9").tanpaAkhir, k("HabisDesember").tanpaAkhir, k("TanpaTanggal").tanpaAkhir], [undefined, undefined, true]);
+  const lihat = { TanpaTanggal: "2026-11-06T21:00:00Z", BaruVersiIni: "2026-12-18T18:00:00Z", "5YRBRF9": "2026-07-17T00:00:00Z" };
+  assert.equal(tandaiVersiLama(items, (i) => (lihat[i.code] ? { firstSeenAt: lihat[i.code] } : null), Date.parse("2026-12-21T10:00:00Z")), 1);
+  assert.deepEqual(items.filter((i) => i.srcCheck).map((i) => i.code), ["TanpaTanggal"]);
+});

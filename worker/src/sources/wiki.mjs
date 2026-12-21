@@ -155,6 +155,41 @@ function activeBody(wt, names) {
 const EXPIRED_SECTION = /expired|legacy|invalid|inactive|past|^20\d\d$/i;
 
 // Ekstraksi kode dari section expired — PERMISIF (tak bergantung struktur tabel):
+/**
+ * Tanggal habis di komentar tersembunyi wiki: "Kode<!-- Expires: 07/12/2026 -->" (Reverse: 1999). Pembaca halaman tak
+ * melihatnya, dan sampai 21 Des 2026 bot juga tidak: empat kode yang habis 7 dan 14 Desember tetap tampil aktif.
+ *
+ * Penulisnya campur DD/MM dan MM/DD. Angka > 12 menentukan sendiri; kalau dua-duanya mungkin, dipakai yang paling dekat
+ * dengan sekarang, dan bila sama-sama dekat (≤45 hari, umur satu versi) yang lebih akhir, supaya kode yang masih jalan
+ * tak hilang lebih cepat. "??" = null. Tanpa jam: akhir hari itu menurut jam server (`offsetJam` dari UTC). Murni.
+ */
+export function expiryKomentar(text, { offsetJam = 0, now = Date.now() } = {}) {
+  const m = /<!--\s*Expires:?\s*(\d{1,2})\/(\d{1,2})\/(\d{4}|\d{2})\s*-->/i.exec(text);
+  if (!m) return null;
+  const [a, b, y] = [+m[1], +m[2], +m[3] < 100 ? 2000 + +m[3] : +m[3]];
+  const akhir = (h, bln) => (bln >= 1 && bln <= 12 && h >= 1 && h <= new Date(Date.UTC(y, bln, 0)).getUTCDate() ? Date.UTC(y, bln - 1, h, 23, 59, 59) - offsetJam * 36e5 : null);
+  const calon = [...new Set([akhir(a, b), akhir(b, a)])].filter((t) => t !== null).sort((p, q) => q - p);
+  if (!calon.length) return null;
+  const jauh = (t) => Math.abs(t - now);
+  const t = calon.length === 1 || calon.every((x) => jauh(x) <= 45 * 864e5) ? calon[0] : calon.reduce((p, q) => (jauh(q) < jauh(p) ? q : p));
+  return new Date(t).toISOString();
+}
+
+/**
+ * Kode wiki tanpa tanggal habis yang sudah kita lihat SEBELUM versi game yang sekarang mulai → CEK DULU: kode
+ * Reverse: 1999 biasanya mati bersama versinya, dan wikinya sering telat memindahkannya. Kode bagian "Permanent" tidak.
+ * Mengubah `items` di tempat. @returns {number} jumlah yang ditandai
+ */
+export function tandaiVersiLama(items, aktifDulu, now = Date.now()) {
+  let n = 0;
+  for (const it of items) {
+    if (!it.tanpaAkhir) continue;
+    const mulai = Date.parse(WIKI_CONFIGS[it.game]?.versiMulai ?? ""), dulu = Date.parse(aktifDulu(it)?.firstSeenAt ?? "");
+    if (mulai <= now && dulu < mulai) { it.srcCheck = true; n++; }
+  }
+  return n;
+}
+
 // cukup ambil token dalam <code>/'''bold'''/<p> yang berbentuk kode. Untuk
 // memfilter, kita hanya perlu string kodenya (bukan reward), dan makin lengkap
 // makin baik agar kode basi benar-benar terbuang.
@@ -387,7 +422,7 @@ function parseTemplateRows(body, templateName) {
 }
 
 /** Parser tabel terpadu untuk semua wiki: baris <code>/<p>/teks + sel reward. */
-function parseTable(body, rewardParser) {
+function parseTable(body, rewardParser, komentar = null) {
   const out = [];
   for (const row of body.split(/\n\|-/)) {
     if (/^\s*!/.test(row) || row.includes("!!")) continue; // baris header
@@ -403,7 +438,7 @@ function parseTable(body, rewardParser) {
     const date = extractDate(cells.slice(1).join(" "));
     // Kedaluwarsa dari sel yang SAMA dengan tanggal temuan — WuWa menaruh
     // "Discovered: …<br />Valid until: …" dalam satu sel Duration.
-    const endsAt = extractExpiry(row);
+    const endsAt = extractExpiry(row) ?? (komentar ? expiryKomentar(row, komentar) : null);
     out.push({ code, reward: REWARD[rewardParser](cells), date, endsAt });
   }
   return out;
@@ -411,7 +446,10 @@ function parseTable(body, rewardParser) {
 
 const WIKI_CONFIGS = {
   wuwa: { host: "wutheringwaves.fandom.com", page: "Redemption Code", sections: ["Active"], reward: "cardList" },
-  r1999: { host: "reverse1999.fandom.com", page: "Promotional Code", sections: ["Current", "Permanent"], reward: "itemBox" },
+  r1999: { host: "reverse1999.fandom.com", page: "Promotional Code", sections: ["Current", "Permanent"], reward: "itemBox",
+    // Tanggal habisnya di komentar tersembunyi, jam server UTC-5. `versiMulai` = versi 4.0; naikkan tiap versi baru
+    // (±6 minggu, berikutnya sekitar 28 Jan 2027). Kalau lupa, akibatnya cuma kode lama tak ditandai CEK DULU.
+    expiryKomentar: { offsetJam: -5 }, permanen: "Permanent", versiMulai: "2026-12-17T10:00:00Z" },
   afkj: { host: "afk-journey.fandom.com", page: "Redemption Code", sections: ["Active"], reward: "templates" },
   // HI3: sumber KEDUA di atas API seria (game ini sebelumnya sumber-tunggal).
   hi3: { host: "honkaiimpact3.fandom.com", page: "Exchange Rewards", sections: ["Active"], reward: "itemTemplate" },
@@ -488,7 +526,8 @@ async function fetchOne(id, meta, ua) {
   let activeCodes = new Set();
   if (!stale) {
     const body = activeBody(wt, cfg.sections); // melempar bila section hilang
-    const raw = parseTable(body, cfg.reward);
+    const raw = parseTable(body, cfg.reward, cfg.expiryKomentar);
+    const tetap = new Set(cfg.permanen ? parseTable(activeBody(wt, [cfg.permanen]), cfg.reward).map((r) => r.code) : []);
     const byCode = new Map();
     for (const r of raw) if (!byCode.has(r.code)) byCode.set(r.code, r);
     if (byCode.size === 0) {
@@ -501,6 +540,7 @@ async function fetchOne(id, meta, ua) {
       code: r.code,
       reward: r.reward,
       date: r.date ?? null, // tanggal sumber (kolom Date/Released), bila ada
+      ...(cfg.versiMulai && !r.endsAt && !tetap.has(r.code) ? { tanpaAkhir: true } : {}),
       ...(r.endsAt ? { endsAt: r.endsAt } : {}), // menimpa endsAt:null bawaan dari objek base 
       status: "active",
       perm: false,
