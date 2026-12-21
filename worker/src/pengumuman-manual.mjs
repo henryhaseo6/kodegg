@@ -179,6 +179,20 @@ export const PENGUMUMAN_MANUAL = [
   { game: "grow-wings", platform: "roblox", waktu: "2026-12-19T17:53:00Z", server: "Grow Wings! #patch-notes", url: "https://discord.com/channels/1577257228296003614/1579072736557408336/1583905080392810567", dariTeks: true,
     teks: "Here is a code as apology: THANKYOU78",
     kode: [{ code: "THANKYOU78", reward: "2x Luck and Training 20mins / Money" }] },
+  // Build an Army! — kelima kodenya masih ada di "Current codes" #codes, terakhir diedit 20 Des 2026 13.01 UTC (ekspor pemilik
+  // situs 21 Des 2026). Hadiah 1MVISITS dan 10KLIKES tidak disebut developer.
+  { game: "build-an-army", platform: "roblox", waktu: "2026-11-28T23:43:00Z", server: "Guff Inco. #announcements", url: "https://discord.com/channels/1569721273779753062/1569722216608825475/1576383089578352703", dariTeks: true,
+    teks: "Use code DISCORD for some cash, and code RELEASE for x2 luck for 15 minutes!",
+    kode: [{ code: "DISCORD", reward: "some cash" }, { code: "RELEASE", reward: "x2 luck for 15 minutes" }] },
+  { game: "build-an-army", platform: "roblox", waktu: "2026-12-15T16:02:00Z", server: "Guff Inco. #announcements", url: "https://discord.com/channels/1569721273779753062/1569722216608825475/1582427678663774349", dariTeks: true,
+    teks: "Use code \"1MVISITS\"!",
+    kode: [{ code: "1MVISITS" }] },
+  { game: "build-an-army", platform: "roblox", waktu: "2026-12-17T15:17:00Z", server: "Guff Inco. #announcements", url: "https://discord.com/channels/1569721273779753062/1569722216608825475/1583141151697797212", dariTeks: true,
+    teks: "Use code XMASUPD for 500 snowflakes!",
+    kode: [{ code: "XMASUPD", reward: "500 snowflakes" }] },
+  { game: "build-an-army", platform: "roblox", waktu: "2026-12-20T11:06:00Z", server: "Guff Inco. #announcements", url: "https://discord.com/channels/1569721273779753062/1569722216608825475/1584165184120029225", dariTeks: true,
+    teks: "New code: 10KLIKES",
+    kode: [{ code: "10KLIKES" }] },
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.

@@ -209,6 +209,10 @@ export const SERVER_RESMI = [
   // Grow Wings! (21 Des 2026): #announcements menaut place 135213262003668 dan event Roblox 3639271688415347466, dua-duanya
   // milik game ini (Scute Studios). Undangannya nama tetap servernya (vanity_url_code dari API undangan Discord).
   { guildId: "1577257228296003614", game: "grow-wings", platform: "roblox", server: "Grow Wings!", invite: "https://discord.gg/grow-wings" },
+  // Build an Army! (21 Des 2026): server studionya, Guff Inco. Tautan ini dipasang developer di Social Links halaman Roblox
+  // gamenya ("JOIN FOR CODES!", screenshot pemilik situs), dan #announcements menaut place 85665362410523. Servernya juga
+  // dipakai game mereka yang lain (Build a Snowman), jadi kode dari sini harus dicek milik game yang mana.
+  { guildId: "1569721273779753062", game: "build-an-army", platform: "roblox", server: "Guff Inco.", invite: "https://discord.gg/uyVDZz5txh" },
 ];
 
 /** guildId → entri server resmi. */
@@ -219,7 +223,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -245,6 +249,8 @@ export const KANAL_ASAL = {
   "1580169080932012133": { guildId: WINGS, nama: "codes" },
   "1579075121274945668": { guildId: WINGS, nama: "announcements" },
   "1579072736557408336": { guildId: WINGS, nama: "patch-notes" },
+  "1583965856465944698": { guildId: GUFF, nama: "codes" },
+  "1569722216608825475": { guildId: GUFF, nama: "announcements" },
   "1578532241943036014": { guildId: CHOP, nama: "tips-and-guides" },
 };
 
