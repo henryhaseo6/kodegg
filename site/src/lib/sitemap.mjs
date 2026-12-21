@@ -127,8 +127,8 @@ export async function isiSitemap() {
   const berhalaman = [...gameEntries.map((g) => [g.id, `game/${g.slug}`]), ...robloxGames.filter((g) => g.indexable).map((g) => [g.id, `roblox/${g.slug}`])].filter(([id]) => punyaHalaman(id));
   for (const [id, dasar] of berhalaman) {
     const c = catatanGame(id), tulis = catatanUbahMs(c), update = Date.parse((await riwayatGame(id))[0]?.waktu ?? "") || 0;
-    const { update: riwayat, hero, ...isi } = c;
-    const sidik = { update: sidikIsi([riwayat, await semuaUpdateGame(id), c.mendatang]), panduan: sidikIsi([isi]), hero: sidikIsi([hero]) };
+    const { update: riwayat, hero, karakter, ...isi } = c;
+    const sidik = { update: sidikIsi([riwayat, await semuaUpdateGame(id), c.mendatang]), panduan: sidikIsi([isi]), hero: sidikIsi([hero]), karakter: sidikIsi([karakter]) };
     for (const key of subGame(id)) panduan.push({ paths: subPaths(dasar, key), lastmod: hariDari(key === "update" ? Math.max(tulis, update) : tulis, build), sidik: sidik[key] });
   }
 

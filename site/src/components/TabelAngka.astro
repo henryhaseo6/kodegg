@@ -1,14 +1,16 @@
 ---
 // Tabel angka lebar: isinya sama di dua bahasa, cuma judul kolomnya yang beda (mis. catatan/wos-tabel.mjs).
+// `salin` = nomor kolom yang isinya kode dengan tombol Salin (halamannya memuat CopyScript).
 // Di layar sempit tabelnya digeser ke samping, dan kolom pertamanya tetap terlihat.
-interface Props { lang: "id" | "en"; tabel: { judul: Record<string, string>; kolom: Record<string, string[]>; data: string[][] } }
+interface Props { lang: "id" | "en"; tabel: { judul: Record<string, string>; kolom: Record<string, string[]>; data: string[][]; salin?: number } }
 const { lang, tabel } = Astro.props;
+const [salin, beres] = lang === "id" ? ["Salin", "Tersalin"] : ["Copy", "Copied"];
 ---
 
 <div class="ta" tabindex="0" role="region" aria-label={tabel.judul[lang]}>
   <table>
     <thead><tr>{tabel.kolom[lang].map((k) => <th scope="col">{k}</th>)}</tr></thead>
-    <tbody>{tabel.data.map((r) => <tr>{r.map((s, i) => (i ? <td class:list={{ kosong: s === "–" }}>{s}</td> : <th scope="row">{s}</th>))}</tr>)}</tbody>
+    <tbody>{tabel.data.map((r) => <tr>{r.map((s, i) => (i === 0 ? <th scope="row">{s}</th> : i === tabel.salin ? <td class="kd"><code>{s}</code><button type="button" class="kg-btn" data-copy={s} data-label={salin} data-done={beres} aria-label={`${salin} ${tabel.kolom[lang][i]} ${r[0]}`}>{salin}</button></td> : <td class:list={{ kosong: s === "–" }}>{s}</td>))}</tr>)}</tbody>
   </table>
 </div>
 
@@ -22,5 +24,7 @@ const { lang, tabel } = Astro.props;
   th:first-child { position: sticky; left: 0; }
   td { color: #b7c1cd; }
   .kosong { color: var(--faint); }
+  .kd code { display: block; margin: 0 0 6px; font-family: var(--mono); font-size: 12px; line-height: 1.5; color: var(--txt); overflow-wrap: anywhere; }
+  .kd button { min-width: 92px; padding: 6px 12px; }
   @media (max-width: 760px) { table { width: max-content; min-width: 100%; } td, thead th { max-width: 170px; } }
 </style>
