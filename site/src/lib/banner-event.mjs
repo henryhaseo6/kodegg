@@ -44,6 +44,13 @@ export function gabungBanner(lama, baru, besar, buang = new Set()) {
   return Object.fromEntries(semua.sort(([a], [b]) => b.localeCompare(a)));
 }
 
+let galeri;
+/** Gambar resmi satu game Roblox dari galeri halamannya (scripts/ambil-galeri-game.mjs), atau null. */
+export function gambarGaleri(game) {
+  galeri ??= (() => { try { return JSON.parse(readFileSync(resolve(process.cwd(), "src/data/galeri-game.json"), "utf8")); } catch { return {}; } })();
+  return galeri[game] ? { src: `/assets/galeri/${game}.webp`, lebar: 768, tinggi: 432 } : null;
+}
+
 let peta;
 /** @returns {{src:string, url:string|null, judul:string}|null} */
 export function bannerUpdate(game, waktu) {
