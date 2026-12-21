@@ -1,22 +1,25 @@
-// Catatan KodeGG untuk The Legend of Neverland (Global). Bahan: channel #important, #update-patch-note,
+// Catatan KodeGG untuk The Legend of Neverland (Global). Versi 1.19–1.48 di tlon-versi.mjs, riwayat banner Flower Fairy di tlon-fairy.mjs. Bahan: channel #important, #update-patch-note,
 // #developer-feedback, #faq, #verified-guide, #event & #random-giveaway di Discord resminya (disalin
 // pemilik situs 18 Des 2026), plus data kode kita (worker/src/riwayat-tlon.mjs). Nama mode, item, skill,
 // dan angka verbatim. Tak ada yang diuji di dalam game. Ketersediaan di App Store Indonesia dicek 18 Des
 // 2026 lewat iTunes Lookup: yang ada com.gameark.lonsea, sedangkan com.arkgames.tlonglobal tidak ada.
+import { FAIRY, POOL, potret, SEASON } from "./tlon-fairy.mjs";
+import { bergambar, VERSI_LAMA } from "./tlon-versi.mjs";
+
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
     topik: { id: "Class, Fitur per Level & Flower Fairy", en: "Classes, Level Unlocks & Flower Fairies" },
     update: {
-      id: "Versi-versi penting The Legend of Neverland sejak rilis Global, diringkas dari catatan update resminya. Setelah versi besar, developer biasanya menambah perbaikan kecil tiap Selasa.",
-      en: "The key versions of The Legend of Neverland since the Global release, summarised from the official update notes. After a major version, the developer usually ships small fixes every Tuesday.",
+      id: "Semua versi The Legend of Neverland sejak v1.19 pada Oktober 2022, diringkas dari catatan update resminya. Setelah versi besar, developer biasanya menambah perbaikan kecil tiap Selasa.",
+      en: "Every version of The Legend of Neverland since v1.19 in October 2022, summarised from the official update notes. After a major version, the developer usually ships small fixes every Tuesday.",
     },
     panduan: {
       id: "Fitur apa yang terbuka di level berapa, beda tiap class, dan Flower Fairy mana yang ada di Link Pool.",
       en: "Which features open at which level, how the classes differ, and which Flower Fairies are in the Link Pools.",
     },
   },
-  diperbarui: "2026-12-19T16:10:00Z",
+  diperbarui: "2026-12-21T13:29:00Z",
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/tlon-atas.webp", besar: "/assets/catatan/tlon-atas-1200.webp", lebar: 768, tinggi: 355 },
   gambarMilik: "ArkGames",
@@ -25,6 +28,17 @@ export default {
     en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 106 official codes on record since September 2022.",
   },
   mendatang: [
+    {
+      sampai: "2026-12-25T08:00:00Z",
+      gambar: { src: "/assets/catatan/tlon-borage.webp", lebar: 768, tinggi: 459, milik: "ArkGames", id: "Banner resmi Flower Fairy Borage di The Legend of Neverland", en: "Official banner for the Flower Fairy Borage in The Legend of Neverland" },
+      id: ["Banner Borage kembali, 21 sampai 24 Desember", "Flower Fairy elemen Water ini terakhir muncul Agustus. Event-nya tidak ada di semua server, jadi cek halaman event di dalam game."],
+      en: ["Borage's banner is back, 21 to 24 December", "This Water Flower Fairy last appeared in August. The event is not on every server, so check the event page in the game."],
+    },
+    {
+      sampai: "2026-12-25T07:59:00Z",
+      id: ["Holy Flower Fairy Selection Pool sampai 24 Desember", "Pilih Scarlet Bloom, Nightshade, Peony, atau Poinsettia. Poinsettia baru debut 1 Desember."],
+      en: ["The Holy Flower Fairy Selection Pool runs until 24 December", "Choose Scarlet Bloom, Nightshade, Peony or Poinsettia. Poinsettia only debuted on 1 December."],
+    },
     {
       // "server time" berbeda tiap region; batasnya dilonggarkan sampai region paling barat selesai.
       sampai: "2026-12-27T08:00:00Z",
@@ -55,6 +69,48 @@ export default {
     id: "Cek versi game yang terpasang. Kode di halaman ini dari Discord versi Global, yang servernya NA, EU, SA, dan EE. Di App Store Indonesia yang tersedia adalah aplikasi terpisah untuk Asia Tenggara, dan kami belum menemukan pengumuman bahwa kode Global berlaku di sana.",
     en: "Check which version of the game you have. The codes on this page come from the Discord of the Global version, which has NA, EU, SA and EE servers. Southeast Asia has a separate app, and we have not found any announcement saying that Global codes work there.",
   },
+  // Halaman /karakter/ (lib/halaman-game.mjs).
+  karakter: {
+    topik: { id: "Riwayat Banner Flower Fairy & Season", en: "Flower Fairy Banner History & Seasons" },
+    ket: {
+      id: "Kapan 52 Flower Fairy terakhir dapat banner, isi Selection Pool tiap elemen, dan siapa yang debut di tiap Flower Fairy Season.",
+      en: "When each of 52 Flower Fairies last had a banner, what is in every element's Selection Pool, and who debuted in each Flower Fairy Season.",
+    },
+    tabel: [
+      {
+        judul: { id: "Riwayat banner tiap Flower Fairy", en: "Banner history of every Flower Fairy" },
+        ket: {
+          id: "Dihitung dari pengumuman resmi server Global sejak Oktober 2022, urut dari yang terbaru. Yang paling sering kembali adalah Butterfly Orchid dan Snakeberry, masing-masing 10 kali. Kolom Tercatat sejak berisi debutnya di Flower Fairy Season, atau banner pertama yang kami temukan. Tidak semua event ada di semua server.",
+          en: "Counted from the official Global announcements since October 2022, newest first. Butterfly Orchid and Snakeberry have come back most often, 10 times each. The Recorded since column has the Flower Fairy Season debut, or the first banner we found. Not every event runs on every server.",
+        },
+        kolom: { id: ["Flower Fairy", "Elemen", "Banner terakhir", "Kali", "Selection Pool terakhir", "Tercatat sejak"], en: ["Flower Fairy", "Element", "Last banner", "Times", "Last Selection Pool", "Recorded since"] },
+        data: FAIRY, ikon: { url: potret, kolom: [0] },
+      },
+      {
+        judul: { id: "Isi Selection Pool terakhir", en: "What was in the latest Selection Pools" },
+        ket: {
+          id: "Di pool ini kamu memilih sendiri Flower Fairy yang kamu mau. Holy ditulis dua kali karena isinya bergantian.",
+          en: "In these pools you choose which Flower Fairy you want. Holy is listed twice because its line-up rotates.",
+        },
+        kolom: { id: ["Elemen", "Flower Fairy", "Tanggal"], en: ["Element", "Flower Fairies", "Dates"] },
+        data: POOL, ikon: { url: potret, kolom: [1] },
+      },
+      {
+        judul: { id: "Debut di Flower Fairy Season", en: "Flower Fairy Season debuts" },
+        ket: {
+          id: "Tiap season memperkenalkan satu Flower Fairy baru. Selama 2026 season-nya selalu mulai tanggal 1. Season yang tidak diumumkan namanya tidak ditulis.",
+          en: "Each season introduces one new Flower Fairy. Throughout 2026 they have always started on the 1st. Seasons without a named announcement are left out.",
+        },
+        kolom: { id: ["Season", "Flower Fairy", "Mulai"], en: ["Season", "Flower Fairy", "Started"] },
+        data: SEASON, ikon: { url: potret, kolom: [1] },
+      },
+    ],
+    sumber: {
+      url: "https://discord.gg/tlonglobal",
+      id: ["Semuanya dari channel official-news di", "Discord resmi The Legend of Neverland"],
+      en: ["All of it comes from the official-news channel on the", "official The Legend of Neverland Discord"],
+    },
+  },
   angka: [
     {
       soal: "kode",
@@ -72,6 +128,17 @@ export default {
         { nama: "Thanksgiving", id: "Setiap tahun di akhir November: arigatou, TYVM2023, THANKU, CABALAFE, GOBBLE26.", en: "Every year in late November: arigatou, TYVM2023, THANKU, CABALAFE, GOBBLE26." },
         { nama: { id: "Natal", en: "Christmas" }, id: "Setiap tahun, 24 Desember: XmasGift, Xmas2023, Xmas2024, Santa25.", en: "Every year, on 24 December: XmasGift, Xmas2023, Xmas2024, Santa25." },
         { nama: { id: "Kolaborasi", en: "Collaborations" }, id: "Saat kolaborasi anime berjalan: FT100YQ, OVERLORD, OreRebe, bclover.", en: "While an anime collaboration is running: FT100YQ, OVERLORD, OreRebe, bclover." },
+      ],
+    },
+    {
+      judul: { id: "Kolaborasi anime", en: "Anime collaborations" },
+      ket: { id: "Dari pengumuman resmi server Global. Karakternya bisa didapat dari Collaboration Companion Pool, dan kodenya biasanya ikut keluar.", en: "From the official Global announcements. The characters come from the Collaboration Companion Pool, and a code usually comes out too." },
+      baris: [
+        { nama: "Black Clover", id: "1 sampai 14 Mei 2026. Asta, Yuno, dan Noelle.", en: "1 to 14 May 2026. Asta, Yuno and Noelle." },
+        { nama: "That Time I Got Reincarnated as a Slime", id: "Tiga kali: 1 sampai 14 Januari 2024, 1 sampai 14 Juli 2024, dan 1 sampai 8 Maret 2026. Rimuru, Milim, dan Diablo.", en: "Three times: 1 to 14 January 2024, 1 to 14 July 2024, and 1 to 8 March 2026. Rimuru, Milim and Diablo." },
+        { nama: "Solo Leveling", id: "1 sampai 14 November 2025. Sung Jinwoo, Cha Hae-in, dan Lee Joohee.", en: "1 to 14 November 2025. Sung Jinwoo, Cha Hae-in and Lee Joohee." },
+        { nama: "FAIRY TAIL: 100 YEARS QUEST", id: "Dua kali: 30 Oktober sampai 13 November 2024, dan 1 sampai 14 Agustus 2025. Natsu dan Erza.", en: "Twice: 30 October to 13 November 2024, and 1 to 14 August 2025. Natsu and Erza." },
+        { nama: "OVERLORD", id: "1 sampai 15 Mei 2025. Ainz, Albedo, dan Shalltear.", en: "1 to 15 May 2025. Ainz, Albedo and Shalltear." },
       ],
     },
     {
@@ -126,7 +193,7 @@ export default {
     id: ["Diringkas dari catatan update di", "Discord resmi The Legend of Neverland"],
     en: ["Summarised from the update notes on the", "official The Legend of Neverland Discord"],
   },
-  update: [
+  update: [...[
     { waktu: "2026-12-01T08:00:00Z", kode: [], besar: true, rincian: {
         id: ["Remodel Stats Only di Inscription & Order mengacak ulang angka atribut memakai protection materials dan Cabala Tree Essence", "Will yang tersimpan di Will Preset tidak lagi muncul saat memilih bahan Attribute Reroll", "Cross-server Honor Ranking aktif di Elemental Realm selama Flower Fairy Season, dan quest season memakai ranking ini", "Flower Fairy Fragments di Bag bisa dikunci", "Batas level Thunder Soul Awakening naik ke Lv. 400", "Dragon Scale Research, Dragon Resonance, dan Dragon Scale Enchantment naik sampai Tier 16", "Dragon Territory bertambah sampai Floor 36, dan Dragon Soul Awakening sampai +16"],
         en: ["Remodel Stats Only in Inscription & Order rerolls attribute values using protection materials and Cabala Tree Essence", "Wills saved in a Will Preset no longer show up when you pick materials for Attribute Reroll", "Cross-server Honor Ranking opens in the Elemental Realm during a Flower Fairy Season, and season quests are based on it", "Flower Fairy Fragments in the Bag can be locked", "The Thunder Soul Awakening level cap rose to Lv. 400", "Dragon Scale Research, Dragon Resonance and Dragon Scale Enchantment now go up to Tier 16", "Dragon Territory goes up to Floor 36, and Dragon Soul Awakening up to +16"] },
@@ -185,7 +252,7 @@ export default {
     { waktu: "2022-09-08T10:00:00Z", kode: [], besar: true,
       id: ["Rilis Global", "Game dibuka untuk semua negara di Android dan iOS."],
       en: ["Global release", "The game opened to all countries on Android and iOS."] },
-  ],
+  ], ...VERSI_LAMA].sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu)).map(bergambar),
   lain: [
     {
       soal: "kode",
