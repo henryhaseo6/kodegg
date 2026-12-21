@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T03:41:47.075Z",
+ "updatedAt": "2026-12-21T03:51:36.464Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3781,6 +3781,21 @@
   ],
   "wuwa": [
    {
+    "id": "1584415659381760152",
+    "waktu": "2026-12-21T03:10:15.048Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584407626584948818",
+    "jenis": "event",
+    "sampai": "2027-01-14",
+    "judul": {
+     "id": "Featured Weapon Convene Nightmare's Desire",
+     "en": "Nightmare's Desire Featured Weapon Convene"
+    },
+    "isi": {
+     "id": "Selama event, drop rate senjata bintang 5 Nightmare's Desire serta senjata bintang 4 Discord, Commando of Conviction, dan Jinzhou Keeper naik. Event berlaku sampai 14 Januari 2027 pukul 09:59 (server time).",
+     "en": "During the event, drop rates for the 5-Star Weapon Nightmare's Desire and the 4-Star Weapons Discord, Commando of Conviction, and Jinzhou Keeper are boosted. The event runs until 14 January 2027 at 09:59 (server time)."
+    }
+   },
+   {
     "id": "1584414421047054349",
     "waktu": "2026-12-21T03:10:14.468Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584407624151998546",
@@ -4410,6 +4425,7 @@
   "1584414803450003456": "b259785cc070",
   "1584415285899821097": "2191d69d8632",
   "1584414421047054349": "de4b5450aa45",
-  "1584413263343394897": "971b243499da"
+  "1584413263343394897": "971b243499da",
+  "1584415659381760152": "876f7317662b"
  }
 }
