@@ -1,11 +1,7 @@
 {
  "date": "2026-12-21",
- "todayCount": 10,
+ "todayCount": 11,
  "posted": {
-  "anime-astral-simulator:UPDATE3.5": true,
-  "anime-astral-simulator:UPDATE4": true,
-  "anime-astral-simulator:SUMMERMOUNT": true,
-  "anime-astral-simulator:UPDATE4.5": true,
   "anime-astral-simulator:DIVINEPASSIVES": true,
   "anime-astral-simulator:MINIUPDATE4.75": true,
   "anime-astral-simulator:UPDATE5": true,
@@ -4001,17 +3997,13 @@
   "pixel-zombie-arena:GINGERBREAD": true,
   "pixel-zombie-arena:SURVIVOR": true,
   "drop-an-egg-to-the-core:1000LIKES": true,
-  "hi3:jqsmmxe5to": true
+  "hi3:jqsmmxe5to": true,
+  "operation-z-day:15KDC": true,
+  "operation-z-day:1MFAVORITES": true,
+  "operation-z-day:1MILLY": true,
+  "operation-z-day:PREXMAS": true
  },
  "log": [
-  {
-   "at": "2026-11-02T01:07:15.977Z",
-   "game": "legacy-piece",
-   "name": "Legacy Piece",
-   "videoId": "m9BsmScZE78",
-   "title": "Legacy Piece Codes (November 2026) 🎁 Kode Terbaru Update 2 November 2026 — KodeGG",
-   "mode": "upload"
-  },
   {
    "at": "2026-11-02T01:07:15.977Z",
    "game": "defeat-anime-rng",
@@ -6402,6 +6394,14 @@
    "name": "Honkai Impact 3rd",
    "videoId": "iPkCTdET72Q",
    "title": "Honkai Impact 3rd Codes (December 2026) 🎁 Kode Terbaru Update 21 Desember 2026 — KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-21T14:06:35.747Z",
+   "game": "operation-z-day",
+   "name": "Operation Z-Day",
+   "videoId": "Sq3jOH8DEvk",
+   "title": "Operation Z-Day Codes (December 2026) 🎁 New Codes — Updated December 21, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
