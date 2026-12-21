@@ -290,10 +290,11 @@ test("Reverse: 1999: kode resminya ada di riwayat, tabel versinya urut, dan angk
   assert.equal(resmi.length, 16);
   assert.ok(resmi.every((k) => k.endsAt && Date.parse(k.endsAt) < Date.parse("2026-12-21")), "semuanya sudah habis");
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.map((k) => k.code).sort());
-  const [plan, tim, b, v] = c.karakter.tabel.map((x) => x.data);
+  const [utama, lainnya, tim, b, v] = c.karakter.tabel.map((x) => x.data), plan = [...utama, ...lainnya];
   // Kode Resonance Plan: base64 yang sah, tiap karakter + Euphoria sekali saja, dan tiap karakter di tabel tim punya kodenya.
-  assert.equal(plan.length, 107);
-  assert.equal(new Set(plan.map((r) => r[0])).size, 107);
+  assert.deepEqual([utama.length, lainnya.length], [108, 42]);
+  assert.equal(new Set(plan.map((r) => r[0])).size, 150);
+  assert.equal(new Set(plan.map((r) => r[0].replace(/ \(E\d\)$/, ""))).size, 133, "angka di deskripsi halaman");
   for (const r of plan) { assert.match(r[1], /^[A-Za-z0-9+/]{30,}=?$/, r[0]); assert.equal(Buffer.from(r[1], "base64").length % 2, 1, r[0]); assert.ok(r[2] && !/undefined|–/.test(r[0] + r[2]), r[0]); }
   const ada = new Set(plan.flatMap((r) => [r[0], r[0].replace(/ \(E\d\)$/, "")]));
   for (const r of tim) for (const x of r.slice(1).join(", ").split(", ")) assert.ok(x === "–" || ada.has(x), `${r[0]}: ${x}`);
