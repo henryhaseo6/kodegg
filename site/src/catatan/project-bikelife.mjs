@@ -24,7 +24,7 @@ export default {
   },
   gambarMilik: "Project Bikelife",
   gambarAsal: t("dari pengumuman resminya di Discord", "comes from its official Discord announcements"),
-  diperbarui: "2026-12-21T17:55:00Z",
+  diperbarui: "2026-12-21T18:03:00Z",
   ringkas: t(
     "Project Bikelife adalah game motor di Roblox yang mengandalkan wheelie, combo, dan kontrol motor. Kamu mulai dengan satu Yamaha YZ250F, mencari uang di jalan, lalu membeli motor lain di Dealership. Full release-nya awal September 2026, dan gamenya sudah dikunjungi lebih dari 18 juta kali. Kodenya memberi uang game atau level gratis.",
     "Project Bikelife is a Roblox bike game built around wheelies, combos and bike control. You start with one Yamaha YZ250F, earn cash on the streets, then buy more bikes at the Dealership. The full release came in early September 2026, and the game has passed 18 million visits. Its codes give in-game cash or free levels.",
@@ -44,10 +44,11 @@ export default {
   ejaan: [
     { kode: "17MVISITS", id: "angka 17 lalu huruf M, tanpa spasi", en: "the number 17 followed by M, no space" },
     { kode: "MERRYCHRISTMAS", id: "satu kata, tanpa spasi", en: "one word, no space" },
+    { kode: "Mr2MuchMotion", id: "huruf M besar tiga kali, sisanya kecil, dengan angka 2", en: "three capital Ms, the rest lowercase, with the number 2" },
   ],
   ditolak: t(
-    "Developer bisa mematikan kode kapan saja, dan beberapa kode lama hanya untuk 200 sampai 500 orang pertama. Pada 21 Desember, daftar kode aktif resminya cuma berisi 17MVISITS dan MERRYCHRISTMAS.",
-    "The developer can switch codes off at any time, and some older ones were only for the first 200 to 500 people. On 21 December the official list of active codes only had 17MVISITS and MERRYCHRISTMAS.",
+    "Developer bisa mematikan kode kapan saja, dan beberapa kode lama hanya untuk 200 sampai 500 orang pertama. Pada 21 Desember, daftar kode aktif resminya cuma berisi 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion.",
+    "The developer can switch codes off at any time, and some older ones were only for the first 200 to 500 people. On 21 December the official list of active codes only had 17MVISITS, MERRYCHRISTMAS and Mr2MuchMotion.",
   ),
   angka: [
     {
@@ -156,8 +157,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kenapa OBLOXKZ dan NEWYORK masuk arsip?", "Developer punya daftar kode aktif di Discord yang terus diedit. Pada 21 Desember isinya tinggal 17MVISITS dan MERRYCHRISTMAS. Kode lain sudah tidak tercantum, jadi kami pindahkan ke arsip."],
-      en: ["Why are OBLOXKZ and NEWYORK in the archive?", "The developer keeps an edited list of active codes on Discord. On 21 December it only had 17MVISITS and MERRYCHRISTMAS. The other codes are no longer on it, so we moved them to the archive."],
+      id: ["Kenapa OBLOXKZ dan NEWYORK masuk arsip?", "Developer punya daftar kode aktif di Discord yang terus diedit. Pada 21 Desember isinya tinggal 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion. Kode lain sudah tidak tercantum, jadi kami pindahkan ke arsip."],
+      en: ["Why are OBLOXKZ and NEWYORK in the archive?", "The developer keeps an edited list of active codes on Discord. On 21 December it only had 17MVISITS, MERRYCHRISTMAS and Mr2MuchMotion. The other codes are no longer on it, so we moved them to the archive."],
     },
     {
       id: ["Ada Project Bikelife yang minta bayar Robux. Itu asli?", "Bukan. Game resminya gratis dan dibuat oleh grup Project Bikelife yang punya centang di Roblox. Pada November developer memperingatkan ada tiruan yang memasang harga masuk 25 Robux."],
