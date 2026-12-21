@@ -13,7 +13,7 @@ import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
 import { isiPanduan as daftarIsi, jangkar, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
 import { catatanGame } from "../lib/catatan.mjs";
-import { bannerUpdate } from "../lib/banner-event.mjs";
+import { bannerUpdate, gambarGaleri } from "../lib/banner-event.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
 interface Props {
@@ -52,6 +52,9 @@ const isiPanduan = [
 // Terakhir diperbarui: tulisan tangan, atau perubahan dari pengumuman developer (lib/panduan-ubah.mjs).
 const ubah = [sub === "update" ? riwayat[0].waktu : null, c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
 
+// Gambar resmi di bagian atas: selalu di Panduan, dan di Update kalau riwayatnya belum punya gambar sama sekali.
+const rilis = riwayat.find((u) => u.gambar)?.gambar, galeri = gambarGaleri(game.id);
+const atas = sub === "panduan" ? galeri ?? rilis : sub === "update" && !riwayat.some((u) => u.banner || u.gambar) ? galeri : null;
 const N = game.nama, T = (c[sub]?.topik ?? c.halaman.topik)[lang]; // Hero & Karakter punya topik sendiri
 const awal = c.halaman[sub]?.[lang] ?? c[sub].ket[lang];
 const h1 = { update: id ? `Update ${N}` : `${N} Updates`, panduan: id ? `Panduan ${N}` : `${N} Guide`, hero: id ? `Hero ${N}` : `${N} Heroes`, karakter: id ? `Karakter ${N}` : `${N} Characters` }[sub];
@@ -92,6 +95,12 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
       <div class="gp-main">
         <div class="hg-isi">
           <p class="hg-awal">{awal}</p>
+          {atas && (
+            <figure class="hg-atas">
+              <img src={atas.src} srcset={atas.besar && `${atas.src} 768w, ${atas.besar} 1200w`} sizes="(max-width: 700px) 93vw, 640px" width={atas.lebar} height={atas.tinggi} decoding="async" fetchpriority="high" alt={id ? `Gambar resmi ${N}` : `Official ${N} artwork`} />
+              <figcaption>{id ? `Gambar resmi ${N}, milik ${c.gambarMilik ?? "developer gamenya"}` : `Official ${N} artwork by ${c.gambarMilik ?? "the game's developer"}`}</figcaption>
+            </figure>
+          )}
 
           {sub === "hero" && <HeroGame lang={lang} hero={c.hero} angka={menurutSoal(c.angka, "hero")} />}
 
@@ -265,6 +274,9 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   .hg-fakta dt { font-size: 14px; line-height: 1.75; color: var(--muted); }
   .hg-fakta dd { margin: 0; font-weight: 700; color: #fff; }
   .hg-fakta dd span { display: block; font-size: 15px; font-weight: 400; color: #b7c1cd; }
+  .hg-atas { max-width: 640px; margin: 14px 0 18px; }
+  .hg-atas img { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid var(--line3); background: var(--surface); }
+  .hg-atas figcaption { margin-top: 5px; font-size: 13px; color: var(--muted); }
   .hg-fg { max-width: 480px; margin: 10px 0 4px; }
   .hg-fg img { display: block; width: 100%; height: auto; border: 1px solid var(--line3); }
   .hg-fg figcaption { margin-top: 4px; font-size: 13px; font-weight: 400; color: var(--muted); }
