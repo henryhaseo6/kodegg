@@ -164,3 +164,15 @@ test("Shinobi Origins: 32 kode resmi ada di riwayat update, dan angkanya sama di
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
+
+test("Chop a Tree and Grow an Egg: 7 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "chop-a-tree-and-grow-an-egg", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode);
+  const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(resmi.length, 7);
+  assert.deepEqual([...ditulis].sort(), [...resmi].sort());
+  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
