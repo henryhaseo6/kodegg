@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T03:11:39.586Z",
+ "updatedAt": "2026-12-21T03:41:47.075Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3781,6 +3781,21 @@
   ],
   "wuwa": [
    {
+    "id": "1584414421047054349",
+    "waktu": "2026-12-21T03:10:14.468Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584407624151998546",
+    "jenis": "event",
+    "sampai": "2027-01-14",
+    "judul": {
+     "id": "Featured Resonator Convene dengan rate drop Anna naik",
+     "en": "Featured Resonator Convene with boosted drop rate for Anna"
+    },
+    "isi": {
+     "id": "Selama event, Anna (bintang 5) dan Chixia, Mortefi, serta Lumi (bintang 4) mendapat rate drop yang naik. Event berjalan sejak update Version 4.0 hingga 14 Januari 2027 pukul 09:59 (server time).",
+     "en": "During the event, Anna (5-star) and Chixia, Mortefi, and Lumi (4-star) receive boosted drop rates. The event runs from the Version 4.0 update until 14 January 2027, 09:59 (server time)."
+    }
+   },
+   {
     "id": "1583891528802246677",
     "waktu": "2026-12-19T15:00:54.140Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583861692167626832",
@@ -4391,6 +4406,10 @@
   "1584405998729175104": "49a078f40af0",
   "1584406176617988158": "9fec9090aa67",
   "1584407448700198984": "1085d27269de",
-  "1584403079938441327": "d84f21389aaa"
+  "1584403079938441327": "d84f21389aaa",
+  "1584414803450003456": "b259785cc070",
+  "1584415285899821097": "2191d69d8632",
+  "1584414421047054349": "de4b5450aa45",
+  "1584413263343394897": "971b243499da"
  }
 }
