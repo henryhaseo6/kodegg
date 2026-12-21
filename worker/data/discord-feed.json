@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:23:19.335Z",
+ "updatedAt": "2026-12-21T15:01:31.311Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,7 +27,7 @@
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584500751160447097",
-  "1584114733475438642": "1584568506899501220",
+  "1584114733475438642": "1584580188858097715",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584536616905482353"
  },
@@ -6597,6 +6597,51 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@everyone Thank you so much for 1000 members on the discord ❤️. As a thanks there is a HUGE giveaway make sure to enter since 5 people are winning this one!",
+   "ai": true
+  },
+  {
+   "id": "1584579112876638249",
+   "waktu": "2026-12-21T14:25:42.656Z",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1584577257781985310/1584577611693301793",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "something wicked this way comes.. 👀",
+   "ai": true
+  },
+  {
+   "id": "1584579910259970152",
+   "waktu": "2026-12-21T14:33:27.495Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584579561369116763",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Guys, we know about the issues with the chat and slowmode. We are working on it, please be patient. You're not muted, it's a problem with specific users.",
+   "ai": true
+  },
+  {
+   "id": "1584580188858097715",
+   "waktu": "2026-12-21T14:34:59.368Z",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1584577257781985310/1584579946712539271",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Mod Application Results The following members have been accepted to join our Moderation Team: <@966703723189526578> <@667560016332455957> <@987083291016462446> <@649617482746691624> <@1424534107345522762> <@329997260626853888> <@304086405775097857> <@1532759046996889611> <@1345",
    "ai": true
   }
  ]

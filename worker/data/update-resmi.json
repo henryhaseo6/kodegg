@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:41:46.077Z",
+ "updatedAt": "2026-12-21T15:14:00.571Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -935,6 +935,22 @@
     "isi": {
      "id": "Ada 5 picnic teddy untuk dikumpulkan, satu berbeda tiap jam. Picnic berlangsung 15 menit setiap jam dan bisa dicek di papan WHAT'S ON.",
      "en": "There are 5 picnic teddies to collect, one different each hour. The picnic runs for 15 minutes every hour and can be checked on the WHAT'S ON board."
+    }
+   }
+  ],
+  "conquer-europe-ww-2": [
+   {
+    "id": "1584586240819644867",
+    "waktu": "2026-12-21T15:00:00.000Z",
+    "url": "https://www.roblox.com/events/7362443515917369904",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Front Lines, Army AI, skin Russia WW1, dan Winter Mode",
+     "en": "Front Lines Update, Improved Army AI, Russia WW1 Skins, and Winter Mode"
+    },
+    "isi": {
+     "id": "Armada kini membuat garis depannya sendiri di perbatasan musuh dan menutup cincin di sekitar kantong yang terkepung. Army AI juga sudah diperbaiki, dan ada skin Russia WW1 dengan WW1 armoured cars serta Winter Mode dengan salju.",
+     "en": "Armies now draw their own front on the enemy border and close a ring around encircled pockets. Army AI has been improved, and there are new Russia WW1 skins with WW1 armoured cars plus a Winter Mode with snowfall."
     }
    }
   ],
@@ -4233,7 +4249,6 @@
   "1581415441082755795": "e010a7ce0f28",
   "1583559709741460716": "1ff006040f95",
   "1583184754227331890": "00ca8d027422",
-  "1581324921299116211": "b151799846e5",
   "1581355029019772620": "686e18c13579",
   "1583594933846383008": "7e2e6d7d426d",
   "1581340038695238871": "adf03e0d8fe1",
@@ -4269,7 +4284,6 @@
   "1581747779464855251": "c99acbd146d2",
   "1582487503259613952": "ba44242a1b79",
   "1583559714183667174": "28c5777e8ed2",
-  "1581324810913694650": "2cff9b4565ce",
   "1583574577807447827": "34dfe3979c52",
   "1582569932729190861": "f47e1b3d76e9",
   "1583521924179750888": "f8a8041c6103",
@@ -4738,6 +4752,7 @@
   "1582079724749517462": "b3fe133a99db",
   "1584579112876638249": "a50b374a54cd",
   "1584580188858097715": "61be2c653cb7",
-  "1584579910259970152": "7e246f166726"
+  "1584579910259970152": "7e246f166726",
+  "1584586240819644867": "5f0aa2295259"
  }
 }

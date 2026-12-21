@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:28:41.733Z",
+ "updatedAt": "2026-12-21T15:14:00.573Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -998,14 +998,6 @@
     "akhir": "2027-01-09T13:00:33.219Z"
    }
   ],
-  "conquer-europe-ww-2": [
-   {
-    "id": "7362443515917369904",
-    "judul": "Front Lines Update",
-    "mulai": "2026-12-21T15:00:00.000Z",
-    "akhir": "2027-01-04T15:00:00.000Z"
-   }
-  ],
   "cook-and-sell": [
    {
     "id": "3338345838834483843",
@@ -1094,14 +1086,6 @@
     "judul": "WINTER UPDATE #4",
     "mulai": "2026-12-26T14:00:00.069Z",
     "akhir": "2027-01-02T14:00:00.069Z"
-   }
-  ],
-  "death-ball": [
-   {
-    "id": "6677197152552354441",
-    "judul": "LAST CHAPTER",
-    "mulai": "2026-12-21T15:00:18.600Z",
-    "akhir": "2026-12-25T15:30:18.600Z"
    }
   ],
   "death-order-simon-says": [
@@ -1406,6 +1390,12 @@
     "judul": "DECEMBER UPDATE 2",
     "mulai": "2026-12-24T18:00:56.071Z",
     "akhir": "2026-12-31T06:00:56.071Z"
+   },
+   {
+    "id": "1514997802950459664",
+    "judul": "2X WEEKEND",
+    "mulai": "2026-12-25T12:00:00.000Z",
+    "akhir": "2026-12-28T06:00:00.000Z"
    }
   ],
   "flood-a-house": [
@@ -1624,14 +1614,6 @@
     "judul": "WINTER EVENT W3!",
     "mulai": "2026-12-25T22:00:00.000Z",
     "akhir": "2027-01-01T22:00:53.000Z"
-   }
-  ],
-  "hots-rng": [
-   {
-    "id": "8988804561793843760",
-    "judul": "weekly update",
-    "mulai": "2026-12-21T14:30:34.697Z",
-    "akhir": "2026-12-22T14:15:34.697Z"
    }
   ],
   "how-to-train-your-dragon": [

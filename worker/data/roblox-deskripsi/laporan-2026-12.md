@@ -3376,3 +3376,29 @@ Versi 2026-12-21 14:23 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi hanya berisi daftar fitur dan ajakan Like/Favorite tanpa kode redeem yang bisa diketik.
 
+## 2026-12-21 15:13 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WeAreBack** · Animal Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **GOAT** · producer-simulator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Animal Ragdoll · 4477 pemain · [deskripsi](https://www.roblox.com/games/105472828172758/)
+Versi 2026-12-21 15:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **WeAreBack** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode WeAreBack diambil dari baris 'Code: WeAreBack!'; tanda seru di belakang disalin sebagai bagian kode karena menempel langsung di tempat kode diumumkan, sehingga kode yang dicatat adalah WeAreBack!.
+
+### NBA Heroes · 907 pemain · [deskripsi](https://www.roblox.com/games/126424052816775/)
+Versi 2026-12-21 15:01 UTC · berubah +1/−1 baris
+  + `👍 LIKE to ACTIVATE CODES before you join!`
+  − `👍 Like and ⭐ favorite for CODES new PLAYERS every update!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang disebut; hanya ajakan 'LIKE to ACTIVATE CODES' tanpa kode tertulis.
+
+### producer-simulator · 0 pemain
+Versi 2026-12-21 15:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **GOAT** — hadiah: free cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode GOAT diambil dari 'Use code GOAT for free cash!'; hadiah 'free cash' disalin dari teks.
+
