@@ -13,7 +13,7 @@ const data = {
   },
   news: { articles: [{ game: "gi", source: "HoYoLAB", url: "https://www.hoyolab.com/article/1" }] },
   events: { events: [{ game: "gi", source: "HoYoLAB" }] },
-  roblox: { active: [{ game: "a", sources: ["Roblox Den"], sourceUrls: { "Roblox Den": "https://robloxden.com/game-codes/a" } }], games: { a: { xHasil: { s: [["Beebom", []], ["Game Rant", []]] } }, b: { xHasil: { s: [["Beebom", []]] } }, c: {} } },
+  roblox: { active: [{ game: "a", sources: ["Roblox Den"], sourceUrls: { "Roblox Den": "https://robloxden.com/game-codes/a" } }], games: { a: { xHasil: { s: [["Beebom", []], ["Techwiser", []]] } }, b: { xHasil: { s: [["Beebom", []]] } }, c: {} } },
   arsipRoblox: [{ game: "b", sources: ["Roblox Den"] }],
 };
 
@@ -32,7 +32,7 @@ test("situs yang dipakai mobile & cek silang Roblox jadi satu baris", () => {
   const beebom = semua.filter((x) => x.name.toLowerCase() === "beebom");
   assert.equal(beebom.length, 1);
   assert.deepEqual([beebom[0].mobile, beebom[0].cek, beebom[0].kelompok], [1, 2, "media"]);
-  assert.equal(semua.find((x) => x.kunci === "Game Rant").url, "https://gamerant.com");
+  assert.equal(semua.find((x) => x.kunci === "Techwiser").url, "https://techwiser.com");
 });
 
 test("sumber baru yang belum dikenal tetap terkredit; data kosong tak melempar", () => {

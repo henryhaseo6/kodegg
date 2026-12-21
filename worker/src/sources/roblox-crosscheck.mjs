@@ -20,9 +20,9 @@ import { bacaKetat, langkahEditorial } from "../kode-editorial.mjs";
 const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 const CODE_RE = /^[A-Za-z0-9_!.\- ]{3,60}$/; // maks 60 = KODE_MAKS
 const EXTRACTORS = [
-  /<strong>([^<]{3,60})<\/strong>/gi, // pockettactics/gamerant/beebom/techwiser
+  /<strong>([^<]{3,60})<\/strong>/gi, // pockettactics/beebom/techwiser
   /<code[^>]*>([^<]{3,60})<\/code>/gi, // sebagian situs pakai <code>
-  /<td[^>]*>([^<]{3,60})<\/td>/gi, // tabel (pcgamesn)
+  /<td[^>]*>([^<]{3,60})<\/td>/gi, // tabel
 ];
 
 async function fetchHtml(url) {
@@ -84,12 +84,12 @@ function robloxDenActive(html) {
 }
 
 // Situs cross-check. Tiap fetch di-timeout & try/catch → satu gagal tak jatuhkan
-// yang lain. Diverifikasi cocok dg kode RoCodes (lihat probe): tryhardguides &
-// gamerant paling lengkap; pockettactics stabil; pcgamesn/progameguides parsial.
+// yang lain. Diverifikasi cocok dg kode RoCodes (lihat probe).
 const SITES = [
   { name: "Pocket Tactics", url: (s) => `https://www.pockettactics.com/${s}/codes` },
-  { name: "Game Rant", url: (s) => `https://gamerant.com/${s}-codes/` },
-  { name: "PCGamesN", url: (s) => `https://www.pcgamesn.com/${s}/codes` },
+  // Game Rant & PCGamesN DILEPAS (keputusan pemilik situs 21 Des 2026): robots.txt keduanya menulis bahwa
+  // pengambilan otomatis tanpa izin tertulis tidak diperbolehkan. Jangan dipasang lagi tanpa izin mereka.
+  // Eurogamer melarang hal yang sama. Dampaknya 73 dari 9.500 label VERIFIED.
   // Try Hard Guides & Pro Game Guides DIBUANG (16 Des 2026): keduanya 403 ke
   // semua klien — UA jujur maupun Chrome, dari IP rumah juga — jadi tiap
   // cross-check cuma menambah dua permintaan gagal.
@@ -156,6 +156,10 @@ export async function crossCheckActive(slug) {
   );
   return { set, bySite, expiredSet, ketat: ketat.filter(Boolean) };
 }
+
+/** Situs yang masih dibaca. Hasil simpanan dari situs yang sudah dilepas tak ikut dipakai. */
+export const SITUS_CEK = new Set(SITES.map((s) => s.name));
+export const situsMasihDibaca = (s) => (s ?? []).filter(([nama]) => SITUS_CEK.has(nama));
 
 // Untuk uji & pengukuran (tanpa jaringan).
 export { activeCodes, expiredCodes };

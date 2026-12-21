@@ -37,7 +37,7 @@ import { bacaTerkini, DIR_DESKRIPSI, simpanDeskripsi } from "./src/deskripsi-db.
 import { kodeMirip, kunciKode } from "./src/deskripsi-kode.mjs";
 import { rekamProbe, ringkasProbe } from "./src/lastmod-probe.mjs";
 import { fetchRoCodesIndex, genreDariRoblox } from "./src/roblox-discover.mjs";
-import { crossCheckActive } from "./src/sources/roblox-crosscheck.mjs";
+import { crossCheckActive, situsMasihDibaca } from "./src/sources/roblox-crosscheck.mjs";
 import { calonEditorial, kodeEditorialAktif } from "./src/kode-editorial.mjs";
 import { calonRamai, kodeDeskripsi, menyebutKode, RAMAI_PER_RUN } from "./src/calon-ramai.mjs";
 import { artikelBeebom } from "./src/sources/beebom.mjs";
@@ -1208,10 +1208,11 @@ async function main() {
       // Tak dicek run ini → pakai hasil terakhir selama masih berlaku.
       const lama = prevGamesMap[id]?.xHasil;
       if (lama?.at && Date.now() - lama.at < X_BERLAKU_MS) {
-        bySite = (lama.s ?? []).map(([name, kode]) => ({ name, set: new Set(kode) }));
+        const s = situsMasihDibaca(lama.s); // hasil simpanan situs yang sudah dilepas dibuang
+        bySite = s.map(([name, kode]) => ({ name, set: new Set(kode) }));
         xset = new Set(bySite.flatMap((b) => [...b.set]));
         xExpired = new Set(lama.x ?? []);
-        xHasil = lama;
+        xHasil = { ...lama, s };
       }
     }
     // Vonis expired dari levelupplay — dibaca dari memo, nol tembakan jaringan.
