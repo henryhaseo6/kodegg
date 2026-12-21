@@ -45,6 +45,7 @@ const DISPLAY = {
   memuplay: "MEmu Blog",
   "redeem-code-tracker": "redeem-code-tracker",
   "whiteoutsurvival-community": "Whiteout Community",
+  whiteoutredeem: "Whiteout Redeem",
   crimsonwitch: "crimsonwitch",
   // CC BY 4.0 — kredit + link wajib; nama domain ditampilkan apa adanya.
   "zenlesscodes.com": "zenlesscodes.com",
@@ -56,6 +57,8 @@ const URL_OVERRIDE = {
   wiki: "https://www.fandom.com",
   "ennead.cc": "https://ennead.cc",
   Techwiser: "https://techwiser.com",
+  // Halaman daftar kodenya, bukan beranda yang menjual langganan (21 Des 2026).
+  whiteoutredeem: "https://whiteoutredeem.com/whiteout-survival-codes",
 };
 
 function homepage(url) {

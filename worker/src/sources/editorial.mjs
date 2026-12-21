@@ -21,6 +21,7 @@
 // tambah adapter di SITES (harus punya pemisah section aktif/expired yang jelas).
 
 import { fetchAsBrowser } from "../http.mjs";
+import { bacaWhiteoutredeem, URL_WR } from "./whiteoutredeem.mjs";
 import { decodeEntities } from "../normalize.mjs";
 import { keluargaGame } from "../discord-sumber.mjs";
 
@@ -272,6 +273,14 @@ export const SITES = {
       return { active, expired };
     },
   },
+  whiteoutredeem: {
+    // whiteoutredeem.com (21 Des 2026) — bukan artikel editorial: alat redeem massal yang
+    // mencatat hasil redeem sungguhan per kode. memuplay & beebom tak punya WINTER1219,
+    // VIP1219, WOS27TGS dan masih memajang HelloDecember yang di sana sudah expired (19 Des).
+    // Dibaca dengan syarat izin pemiliknya (sekali sejam, kredit di tiap kode): whiteoutredeem.mjs.
+    url: () => URL_WR,
+    baca: bacaWhiteoutredeem,
+  },
   game8: {
     // Dari IP GitHub Actions, game8 membalas 200 tapi ISI halamannya beda — hub
     // maupun artikel. Karena statusnya sukses, retry-proxy otomatis (yang cuma
@@ -501,7 +510,8 @@ export const GAMES_CFG = {
   // (9 Des), (2) kolom "berlaku sampai" → endsAt, kode lewat diarsip otomatis,
   // (3) punya section Expired. Kode tanpa tanggal tetap aktif sampai memuplay
   // memindah/menghapusnya. Tambah situs kedua → hapus minSumber.
-  wos: { minSumber: 1, sources: { memuplay: "whiteout-survival-codes", beebom: "whiteout-survival-codes" } },
+  // 21 Des 2026: + whiteoutredeem (hasil redeem sungguhan, lihat SITES.whiteoutredeem).
+  wos: { minSumber: 1, sources: { memuplay: "whiteout-survival-codes", beebom: "whiteout-survival-codes", whiteoutredeem: "whiteout-survival-codes" } },
   // GAME BARU Des 2026 — game.guide + pocketgamer, irisan aktif saat diuji:
   // Legend of Mushroom 17, BLEACH: Soul Resonance 6, Blue Archive 2 (dulu di-hold
   // karena sumber lama beda region; dua sumber ini sama-sama Global), CookieRun:
@@ -590,6 +600,8 @@ export async function fetchEditorial({ games, log = () => {} }) {
               // Situs dengan URL artikel tak-tertebak (game8: /archives/<id>)
               // menyediakan resolve() async utk mencari halaman kodenya dulu.
               const url = SITES[site].resolve ? await SITES[site].resolve(slug) : SITES[site].url(slug);
+              // Situs dengan aturan baca sendiri (whiteoutredeem) tak lewat fetchHtml.
+              if (SITES[site].baca) return { site, slug, url, ...(await SITES[site].baca()) };
               const html = await fetchHtml(url, { forceProxy: SITES[site].alwaysProxy === true });
               const parsed = SITES[site].parse(html);
               // HALAMAN BASI (16 Des 2026). Daftar "aktif" halaman yang tak
@@ -642,7 +654,9 @@ export async function fetchEditorial({ games, log = () => {} }) {
 
         // Kode di section Expired sumber mana pun → arsip (database kode mati).
         for (const k of expiredUnion) {
-          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: "editorial", sourceUrl: primaryUrl, vonis: pemvonis.get(k), ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
+          // Kode mati yang HANYA dicatat whiteoutredeem tetap menyebut namanya: syarat izinnya.
+          const wr = pemvonis.get(k).length === 1 && pemvonis.get(k)[0] === "whiteoutredeem";
+          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: wr ? "whiteoutredeem" : "editorial", sourceUrl: wr ? URL_WR : primaryUrl, vonis: pemvonis.get(k), ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
           expired.add(`${id}:${k}`);
         }
 

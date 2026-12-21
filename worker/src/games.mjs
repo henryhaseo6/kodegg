@@ -383,7 +383,7 @@ export const GAMES = {
     androidId: "com.devsisters.ck",
     iconFile: "crk.png",
   },
-  // --- Whiteout Survival (dulu via whiteoutsurvival-community; kini memuplay) ---
+  // --- Whiteout Survival (dulu via whiteoutsurvival-community; kini memuplay, beebom, whiteoutredeem) ---
   wos: {
     name: "Whiteout Survival",
     // Sejak 13 Des 2026 lewat editorial: memuplay, SATU sumber (GAMES_CFG.wos di

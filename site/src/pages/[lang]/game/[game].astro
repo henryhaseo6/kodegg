@@ -35,6 +35,7 @@ import { route } from "../../../lib/routes.mjs";
 import { redeemInfo } from "../../../lib/redeem.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 import { loadCodes, archiveDeathDate, pisahResmi } from "../../../lib/codes.mjs";
+import { kreditWajib } from "../../../lib/kredit.mjs";
 import { deskripsiKode } from "../../../lib/deskripsi-meta.mjs";
 import BuktiCek from "../../../components/BuktiCek.astro";
 import { ytPlaylistUrl } from "../../../lib/ytPlaylists.mjs";
@@ -208,7 +209,7 @@ const nextEvent =
   null;
 const fmtDay = (iso) =>
   new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
-const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead: archiveDeathDate(c) }));
+const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead: archiveDeathDate(c), kredit: kreditWajib(c) }));
 
 ---
 
@@ -392,7 +393,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
               {archRows.map((c) => (
                 <div class="gp-arow" data-arch-card>
                   <code>{c.code}</code>
-                  <span class="gp-arew">{c.reward || (id ? "hadiah tidak dicatat sumber" : "reward not recorded by the source")}</span>
+                  <span class:list={["gp-arew", { "gp-akr": c.kredit }]}>{c.reward || (id ? "hadiah tidak dicatat sumber" : "reward not recorded by the source")}{c.kredit && <Fragment> · via <a href={c.kredit.url} rel="noopener nofollow" target="_blank">{c.kredit.nama}</a></Fragment>}</span>
                   <span class:list={["gp-adead", { unk: !c.dead }]}>{c.dead ? `${id ? "mati" : "died"} ${fmtDay(c.dead)}` : id ? "tgl mati tak diketahui" : "death date unknown"}</span>
                 </div>
               ))}

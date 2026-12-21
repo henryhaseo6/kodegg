@@ -9,6 +9,9 @@ const EN = {
   "Discord komunitas": "community Discord",
 };
 
+// Nama diri yang kuncinya bukan ejaan aslinya.
+const TAMPIL = { whiteoutredeem: "Whiteout Redeem" };
+
 const EVENT = /^https:\/\/www\.roblox\.com\/events\/\d+/;
 /** Pengumuman developer yang tautannya event Roblox (19 Des 2026): jalurnya sama dengan pengumuman
  * Discord, tapi sumbernya harus disebut apa adanya. */
@@ -17,6 +20,6 @@ export const namaPengumuman = (url, lang) => (dariEvent(url) ? (lang === "id" ? 
 
 /** Nama tampilan sumber. `awal` = huruf pertama kapital (daftar di halaman Sumber). */
 export function namaSumber(nama, lang, { awal = false } = {}) {
-  const n = lang === "id" ? nama : EN[nama] ?? nama;
+  const n = TAMPIL[nama] ?? (lang === "id" ? nama : EN[nama] ?? nama);
   return awal && n !== nama ? n[0].toUpperCase() + n.slice(1) : n;
 }
