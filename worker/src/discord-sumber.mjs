@@ -194,6 +194,8 @@ export const SERVER_RESMI = [
   // Chop a Tree and Grow an Egg (21 Des 2026): #announcements menaut place 86473586185495 dan event Roblox
   // 7903856595881296500, dan event itu memang milik game ini di API Roblox. Undangannya dari artikel Beebom, guild-nya sama.
   { guildId: "1576877261209206834", game: "chop-a-tree-and-grow-an-egg", platform: "roblox", server: "Chop a Tree and Grow an Egg", invite: "https://discord.gg/JcaRBhhFWg" },
+  // Snipe For Animals (21 Des 2026): #official-links menaut place 134649509355224, grup Roblox 943135088, dan undangan ini.
+  { guildId: "1573670144268574863", game: "snipe-for-animals", platform: "roblox", server: "Snipe For Animals", invite: "https://discord.gg/sS3RrxhbMz" },
 ];
 
 /** guildId → entri server resmi. */
@@ -204,7 +206,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -215,6 +217,10 @@ export const KANAL_ASAL = {
   "1576877890530975805": { guildId: CHOP, nama: "updates" },
   "1576877880351391764": { guildId: CHOP, nama: "announcements" },
   "1576877678504452268": { guildId: CHOP, nama: "events" },
+  "1576250868943290388": { guildId: SNIPE, nama: "codes" },
+  "1573674628704894986": { guildId: SNIPE, nama: "announcements" },
+  "1573674630286151742": { guildId: SNIPE, nama: "sub-announcements" },
+  "1573674565916172348": { guildId: SNIPE, nama: "official-links" },
   "1578532241943036014": { guildId: CHOP, nama: "tips-and-guides" },
 };
 

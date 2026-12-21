@@ -197,10 +197,12 @@ export async function loadSyncStamp() {
 /** Tanggal mati kode arsip (ISO) — HANYA bila kita menyaksikannya. Kode yang
  *  sudah mati saat pertama kali tercatat (mis. impor riwayat dari sumber tanpa
  *  tanggal kedaluwarsa) punya expiredAt = waktu impor, bukan tanggal mati →
- *  null ("tak diketahui"), jangan dikarang. */
+ *  null ("tak diketahui"), jangan dikarang. Kecuali batas waktunya memang
+ *  tertulis di sumbernya (kode 1 jam: diumumkan 13.19, `endsAt` 14.19). */
 export function archiveDeathDate(c) {
   const x = Date.parse(c?.expiredAt ?? "");
   if (!Number.isFinite(x)) return null;
+  if (Date.parse(c.endsAt ?? "") === x) return c.expiredAt;
   const seen = Date.parse(c?.firstSeenAt ?? "");
   if (Number.isFinite(seen) && Math.abs(x - seen) < 2 * 3600e3) return null;
   return c.expiredAt;

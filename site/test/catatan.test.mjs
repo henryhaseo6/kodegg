@@ -176,3 +176,18 @@ test("Chop a Tree and Grow an Egg: 7 kode resmi ada di riwayat update, dan angka
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
+
+test("Snipe For Animals: kode resmi ada di riwayat update, yang ditandai EXPIRED developer mati, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const id = "snipe-for-animals", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode), manual = pesanManual().filter((p) => p.game === id);
+  assert.deepEqual([...ditulis].sort(), manual.flatMap((p) => p.kode.map((k) => k.code)).sort());
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-21T07:30:00Z"), manual });
+  assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["KING", "R4NG3"]);
+  assert.deepEqual(mati.map((k) => k.code).sort(), ["100KCCU", "CRIMSON", "GOBLINS12", "NEWZONE", "WINTERISCOMING"]);
+  for (const e of c.ejaan) assert.ok(ditulis.includes(e.kode), e.kode);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  // Jam reset ditulis WIB di versi Indonesia dan UTC di versi Inggris.
+  for (const t of c.angka) for (const b of t.baris) if (b.nama.en !== "Reset time") assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
