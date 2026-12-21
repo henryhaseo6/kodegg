@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { hadiahBerikon, ikonGame, namaItem, pecahHadiah } from "../src/lib/ikon-hadiah.mjs";
+import { hadiahBerikon, ikonDipakai, ikonGame, namaItem, pecahHadiah } from "../src/lib/ikon-hadiah.mjs";
 
 const PETA = JSON.parse(readFileSync(new URL("../src/data/ikon-hadiah.json", import.meta.url), "utf8"));
 
@@ -23,6 +23,13 @@ test("teks hadiah tidak berubah setelah diberi ikon", () => {
   assert.equal(hadiahBerikon("g", "Clear Drop ×30", isi)[0].ikon, "/assets/item/g/clear-drop.webp");
   // Tak satu pun item dikenal, game tanpa ikon, atau tanpa hadiah: tampil sebagai teks biasa.
   for (const [g, r] of [["g", "Free Coins"], ["lain", "Clear Drop ×30"], ["g", null]]) assert.equal(hadiahBerikon(g, r, isi), null);
+});
+
+test("halaman hanya membawa ikon yang dipakai kodenya", () => {
+  const isi = { g: { "Clear Drop": "clear-drop", Dust: "dust", Mora: "mora" } };
+  assert.deepEqual(ikonDipakai("g", ["Clear Drop ×30 · Dust ×2", null, "Free Coins"], isi), { "Clear Drop": "/assets/item/g/clear-drop.webp", Dust: "/assets/item/g/dust.webp" });
+  assert.equal(ikonDipakai("g", ["Free Coins"], isi), null);
+  assert.equal(ikonDipakai("lain", ["Dust ×2"], isi), null);
 });
 
 test("tiap ikon di peta ada berkasnya, dan tak ada berkas yatim", () => {

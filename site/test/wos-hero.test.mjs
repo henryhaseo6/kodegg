@@ -37,6 +37,8 @@ test("kalimat skill: angkanya sama di dua bahasa dan tak ada istilah yang bocor"
   assert.equal(tulisSenjata(["Y", "R", "Attack"], "en"), "Y: Rally Troops Attack +15%.");
 });
 
-test("tiap hero punya potretnya, dan tak ada berkas yatim", () => {
+test("tiap hero punya potret dan ikon skill-nya, dan tak ada berkas yatim", () => {
   assert.deepEqual(readdirSync(new URL("../public/assets/catatan/wos-hero/", import.meta.url)).sort(), semua.map((h) => `${jangkar(h.nama)}.webp`).sort());
+  const ikon = semua.flatMap((h) => [...h.skill.map((_, i) => i + 1), h.bakat && "bakat", h.senjata && "senjata"].filter(Boolean).map((k) => `${jangkar(h.nama)}-${k}.webp`));
+  assert.deepEqual(readdirSync(new URL("../public/assets/catatan/wos-skill/", import.meta.url)).sort(), ikon.sort());
 });

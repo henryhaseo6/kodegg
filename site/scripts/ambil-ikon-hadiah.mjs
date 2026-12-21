@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Ikon item hadiah kode untuk satu game (21 Des 2026): node site/scripts/ambil-ikon-hadiah.mjs r1999
-// Sumbernya wiki game itu (host-nya dari worker/src/sources/wiki.mjs), berkas "File:<Nama Item>.png". Gambarnya karya
+// Sumbernya wiki game itu (host-nya dari worker/src/sources/wiki.mjs). Tiap wiki menamai gambarnya beda, jadi dicoba berurutan:
+// "Item <Nama>.png" (Genshin, HSR, ZZZ, WuWa), "<Nama>.png" (Reverse: 1999, HI3), "<Nama> Icon.png" (Nikki), "Icon <Nama>.png". Gambarnya karya
 // developer gamenya, dikecilkan ke 64 px dan disimpan di server sendiri. Dijalankan tangan, bukan saat build; ikon yang
 // sudah ada tidak diunduh ulang. Item yang tak punya gambar disebutkan, dan baris kodenya tetap tampil sebagai teks.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -8,6 +9,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import { namaItem, pecahHadiah } from "../src/lib/ikon-hadiah.mjs";
+import { buangSalahCatat } from "../../worker/src/salah-catat.mjs";
 import { hostWiki } from "../../worker/src/sources/wiki.mjs";
 
 const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/ikon-hadiah.json");
@@ -19,25 +21,27 @@ const slug = (n) => n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,
 for (const game of process.argv.slice(2)) {
   const host = hostWiki(game);
   if (!host) { console.log(`${game}: tak ada wiki-nya`); continue; }
-  const item = [...new Set([...kode.active, ...kode.archive].filter((c) => c.game === game && c.reward).flatMap((c) => pecahHadiah(c.reward).filter((x) => !x.pemisah).map((x) => namaItem(x.teks))))].filter(Boolean).sort();
+  const item = [...new Set(buangSalahCatat([...kode.active, ...kode.archive]).filter((c) => c.game === game && c.reward).flatMap((c) => pecahHadiah(c.reward).filter((x) => !x.pemisah).map((x) => namaItem(x.teks))))].filter((n) => n && n.length < 60 && !/[|#<>[\]{}]|^\d/.test(n)).sort();
   const D = join(SITUS, "public/assets/item", game), ada = {}, kurang = [];
   mkdirSync(D, { recursive: true });
-  for (let i = 0; i < item.length; i += 45) {
+  const POLA = [(n) => `File:Item ${n}.png`, (n) => `File:${n}.png`, (n) => `File:${n} Icon.png`, (n) => `File:Icon ${n}.png`];
+  for (const pola of POLA) for (let sisa = item.filter((n) => !ada[n]), i = 0; i < sisa.length; i += 45) {
     const u = new URL(`https://${host}/api.php`);
-    for (const [k, v] of Object.entries({ action: "query", format: "json", formatversion: 2, redirects: 1, prop: "imageinfo", iiprop: "url", titles: item.slice(i, i + 45).map((n) => `File:${n}.png`).join("|") })) u.searchParams.set(k, v);
+    for (const [k, v] of Object.entries({ action: "query", format: "json", formatversion: 2, redirects: 1, prop: "imageinfo", iiprop: "url", titles: sisa.slice(i, i + 45).map(pola).join("|") })) u.searchParams.set(k, v);
     const q = (await (await fetch(u, { headers: H, signal: AbortSignal.timeout(20_000) })).json()).query;
     const alih = Object.fromEntries([...(q.normalized ?? []), ...(q.redirects ?? [])].map((x) => [x.from, x.to])), hal = Object.fromEntries(q.pages.map((p) => [p.title, p.imageinfo?.[0]?.url]));
-    for (const n of item.slice(i, i + 45)) { let t = `File:${n}.png`; for (let k = 0; alih[t] && k < 4; k++) t = alih[t]; if (hal[t]) ada[n] = { url: hal[t], dari: t }; else kurang.push(n); }
+    for (const n of sisa.slice(i, i + 45)) { let t = pola(n); for (let k = 0; alih[t] && k < 4; k++) t = alih[t]; if (hal[t]) ada[n] = { url: hal[t], dari: t }; }
   }
+  kurang.push(...item.filter((n) => !ada[n]));
   for (const [n, { url, dari }] of Object.entries(ada)) {
-    if (dari !== `File:${n}.png`) console.log(`  ${n} memakai ${dari}`);
+    if (!dari.includes(n)) console.log(`  ${n} memakai ${dari}`);
     const berkas = join(D, `${slug(n)}.webp`);
     if (existsSync(berkas)) continue;
     const r = await fetch(url, { headers: H, signal: AbortSignal.timeout(20_000) });
     if (!r.ok) throw new Error(`${r.status} ${url}`);
     // trim: gambar aslinya punya pinggiran kosong, jadi ikonnya tampak kekecilan di samping teks.
     await sharp(await sharp(Buffer.from(await r.arrayBuffer())).trim().toBuffer()).resize(64, 64, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).webp({ quality: 82, effort: 6 }).toFile(berkas);
-    await new Promise((ok) => setTimeout(ok, 250));
+    await new Promise((ok) => setTimeout(ok, 120));
   }
   peta[game] = Object.fromEntries(Object.keys(ada).map((n) => [n, slug(n)]));
   console.log(`${game}: ${Object.keys(ada).length} ikon dari ${item.length} item`, kurang.length ? `| tanpa gambar: ${kurang.join(", ")}` : "");

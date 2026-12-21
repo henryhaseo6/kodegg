@@ -24,7 +24,7 @@ import { fetchHoyolabCodes } from "./src/sources/hoyolab.mjs";
 import { fetchTotWiki } from "./src/sources/totwiki.mjs";
 import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
 import { fetchZenlessCodes } from "./src/sources/zenlesscodes.mjs";
-import { fetchEditorial, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
+import { fetchEditorial, pisahTanggal, SITES as SITUS_EDITORIAL } from "./src/sources/editorial.mjs";
 import { fetchYoutube } from "./src/sources/youtube.mjs";
 import { fetchDiscordResmi, perkayaLama, petaPindahGame, petaPindahLabel, lepasLabelMode, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "./src/sources/discord-resmi.mjs";
 import { saringSalahBaca, jumlahSaja } from "./src/discord-ocr.mjs";
@@ -212,7 +212,11 @@ async function main() {
     }
   }
   // Teks hadiah lama yang tersimpan dengan entity HTML mentah ("Mora &times;10,000", Genshin, sampai 21 Des 2026).
-  for (const bagian of ["active", "archive"]) for (const c of prev[bagian] ?? []) if (/&[#a-z0-9]+;/i.test(c.reward ?? "")) c.reward = decodeEntities(c.reward);
+  for (const bagian of ["active", "archive"]) for (const c of prev[bagian] ?? []) {
+    if (/&[#a-z0-9]+;/i.test(c.reward ?? "")) c.reward = decodeEntities(c.reward);
+    // Penanda yang dulu ikut tersimpan: "Mora ×20000 (expires September 2nd) (new!)".
+    if (/\(new!?\)|\((?:expires?|valid until)[^)]*\)/i.test(c.reward ?? "")) c.reward = pisahTanggal(c.reward).reward;
+  }
   // Yang jelas BUKAN kode game itu (salah-catat.mjs) juga dibuang, tak diarsip.
   for (const bagian of ["active", "archive"]) if (prev[bagian]) prev[bagian] = buangSalahCatat(prev[bagian]);
   if (pindah.size) {

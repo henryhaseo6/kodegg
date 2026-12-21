@@ -65,6 +65,7 @@
 .gp-blk ol { margin: 0; padding-left: 18px; font-family: "Satoshi", system-ui, sans-serif; font-size: 13.5px; line-height: 1.6; color: var(--txt); }
 .gp-full { width: 100%; box-sizing: border-box; }
 .gp-note { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 12.5px; line-height: 1.5; color: var(--faint); font-style: italic; }
+.gp-note.gp-milik { padding: 8px 20px 0; }
 .gp-next { border-left: 3px solid var(--acc); }
 .gp-next b { font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; color: #fff; line-height: 1.35; }
 .gp-next:hover b { color: var(--acc); }
