@@ -80,10 +80,17 @@ const TAMBAH = {
   "2024-09-19": { id: "Versi ulang tahun pertama, sekaligus penutup seri 1.0. Semmelweis (6★) dibagikan gratis.", en: "The first anniversary version, and the finale of the 1.0 series. Semmelweis (6★) was given away for free." },
   "2023-10-26": { id: "Server global dibuka di iOS, Android, dan PC.", en: "The global server opened on iOS, Android and PC." },
 };
+/**
+ * Gambar rilis resmi tiap versi (karya Bluepoch, dari pengumuman "is now available!" di #announcements), dikecilkan ke lebar 768:
+ * public/assets/catatan/r1999/. Versi 1.1 tak punya. Kalau Bluepoch minta dihapus: hapus foldernya dan baris `gambar` di bawah.
+ */
+const berkasGambar = (v, nama) => (v === "Collab" ? (nama.startsWith("Atomic") ? "atomic-heart" : "assassins-creed") : v);
 const update = VERSI.map(([v, nama, tgl, karakter]) => {
   const x = TAMBAH[tgl] ?? {}, judul = v === "Collab" ? nama : v === "1.0" ? null : `Version ${v}: ${nama}`;
   const baru = karakter === "–" ? null : karakter;
+  const gambar = v === "1.1" ? null : { src: `/assets/catatan/r1999/${berkasGambar(v, nama)}.webp`, lebar: 768, tinggi: v === "1.2" ? 402 : 432, id: `Gambar rilis resmi Reverse: 1999 ${judul ?? "Rilis global"}`, en: `Official release art for Reverse: 1999 ${judul ?? "Global release"}` };
   return {
+    ...(gambar ? { gambar } : {}),
     waktu: `${tgl}T12:00:00Z`, ...(x.besar ? { besar: true } : {}), kode: x.kode ?? [],
     id: [judul ?? "Rilis global", x.id ?? (baru ? `Karakter 6★ baru: ${baru}.` : "Cerita dan event baru.")],
     en: [judul ?? "Global release", x.en ?? (baru ? `New 6★ characters: ${baru}.` : "New story and events.")],
@@ -104,7 +111,7 @@ export default {
       "Current banners, the version 4.0 schedule and rewards, over 200 free summons for new players, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-21T14:00:00Z",
+  diperbarui: "2026-12-21T14:30:00Z",
   ringkas: t(
     "Reverse: 1999 adalah RPG strategi giliran dari Bluepoch tentang Vertin, yang menyelamatkan orang dari \"Storm\", badai yang memutar balik waktu. Server globalnya dibuka 26 Oktober 2023 untuk iOS, Android, dan PC, dan versi baru datang kira-kira tiap enam minggu.",
     "Reverse: 1999 is a turn-based strategy RPG by Bluepoch about Vertin, who saves people from the \"Storm\" that turns back time. Its global server opened on 26 October 2023 for iOS, Android and PC, and a new version arrives roughly every six weeks.",
@@ -360,6 +367,7 @@ export default {
     },
   ],
   gambar: [],
+  gambarMilik: "Bluepoch",
   sumberUpdate: {
     url: "https://discord.gg/reverse1999",
     id: ["Dirangkum dari pengumuman di", "Discord resmi Reverse: 1999"],

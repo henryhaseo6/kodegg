@@ -290,6 +290,12 @@ test("Reverse: 1999: kode resminya ada di riwayat, tabel versinya urut, dan angk
   assert.equal(resmi.length, 16);
   assert.ok(resmi.every((k) => k.endsAt && Date.parse(k.endsAt) < Date.parse("2026-12-21")), "semuanya sudah habis");
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.map((k) => k.code).sort());
+  // Gambar rilis: tiap versi kecuali 1.1, berkasnya ada dan ukurannya benar, dan tak ada berkas yatim.
+  const { readdirSync, readFileSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/r1999/", import.meta.url);
+  const gb = c.update.filter((u) => u.gambar).map((u) => u.gambar);
+  assert.equal(gb.length, 31);
+  assert.deepEqual(gb.map((g) => g.src.split("/").at(-1)).sort(), readdirSync(dir).sort());
+  for (const g of gb) { const d = readFileSync(new URL(g.src.split("/").at(-1), dir)); assert.deepEqual([d.readUInt16LE(26) & 0x3fff, d.readUInt16LE(28) & 0x3fff], [g.lebar, g.tinggi], g.src); }
   const [utama, lainnya, tim, b, v] = c.karakter.tabel.map((x) => x.data), plan = [...utama, ...lainnya];
   // Kode Resonance Plan: base64 yang sah, tiap karakter + Euphoria sekali saja, dan tiap karakter di tabel tim punya kodenya.
   assert.deepEqual([utama.length, lainnya.length], [108, 42]);
