@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:22:01.376Z",
+ "updatedAt": "2026-12-21T09:58:27.359Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -19,15 +19,15 @@
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
   "1582830229150499087": "1584498052159246456",
-  "1583047144301006979": "1584443263929286679",
-  "1583056298260439101": "1584467171075956756",
+  "1583047144301006979": "1584507918202441791",
+  "1583056298260439101": "1584505841569239082",
   "1583072703068373043": "1584394255844114507",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1584499952187478098",
-  "1583710403215630387": "1584407751403249677",
+  "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584500751160447097",
-  "1584114733475438642": "1584495442719146086",
+  "1584114733475438642": "1584506969291759721",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584498021595615296"
  },
@@ -6358,6 +6358,57 @@
      "Preview"
     ]
    }
+  },
+  {
+   "id": "1584505841569239082",
+   "waktu": "2026-12-21T09:40:31.325000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584501389630111846",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2134942342151049577 【List of Restricted Accounts Due to Misconduct (Updated on 2026/12/21)】 Commanders, Following the publication of the Misconduct Sanction List on November 20, we continue to detect and review misconduct. In this notice, we wi"
+  },
+  {
+   "id": "1584506969291759721",
+   "waktu": "2026-12-21T09:30:18.984Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1584503273224798291",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# :tada: Celebrate the New Year Together: Indonesia Watch Party Calling all Timekeepers in Indonesia! Our Indonesian community creators from Mundur:1999 are hosting their very first watch party for Reverse: 1999's New Year Fan Creation Special Program, \"The First Chiming\"! Join f",
+   "dihapus": true
+  },
+  {
+   "id": "1584507612198731943",
+   "waktu": "2026-12-21T09:47:33.476000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1584503273224798291",
+   "channelAsal": "Reverse: 1999 #📢community-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# :tada: Celebrate the New Year Together: Indonesia Watch Party Calling all Timekeepers in Indonesia! Our Indonesian community creators from Mundur:1999 are hosting their very first watch party for Reverse: 1999's New Year Fan Creation Special Program, \"The First Chiming\"! Join f"
+  },
+  {
+   "id": "1584507918202441791",
+   "waktu": "2026-12-21T09:48:46.433000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584500252411564146",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134906715518980489> Version 1.6 PC Pre-Download Available PC pre-download for Version 1.6, \"Crimson Vows and Final Bows\", is now available! Appraisers can download part of the update ahead of time and get into the game faster on"
   }
  ]
 }

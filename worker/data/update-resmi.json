@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:51:37.924Z",
+ "updatedAt": "2026-12-21T10:09:30.157Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -762,6 +762,22 @@
     "isi": {
      "id": "Update Echo menghadirkan mutasi baru yang bisa di-roll dan Guild Hall yang didesain ulang. The Fracture memuat kilatan terang, tetapi efeknya bisa disembunyikan dengan boost tetap aktif.",
      "en": "The Echo update adds a new mutation to roll and a redesigned Guild Hall. The Fracture contains bright flashes, but the effects can be hidden while keeping the boosts."
+    }
+   }
+  ],
+  "build-a-mosque": [
+   {
+    "id": "1582729153126960843",
+    "waktu": "2026-12-16T12:00:35.791Z",
+    "url": "https://www.roblox.com/events/8360388273748705976",
+    "jenis": "update",
+    "judul": {
+     "id": "Kendaraan baru segera hadir di Build a Mosque",
+     "en": "New vehicles arriving in Build a Mosque"
+    },
+    "isi": {
+     "id": "Tiga kendaraan baru akan hadir di game dan bisa dijelajahi di map. Update Vehicles ini menghadirkan ketiga kendaraan tersebut.",
+     "en": "Three new vehicles are arriving in the game and can be explored on the map. The Vehicles Update brings all three vehicles."
     }
    }
   ],
@@ -4677,6 +4693,7 @@
   "1584503700721057395": "f9b2e165a72e",
   "1584505841569239082": "af4791bfe837",
   "1584507918202441791": "9022eb503979",
-  "1584507612198731943": "e1e05a00feb5"
+  "1584507612198731943": "e1e05a00feb5",
+  "1582729153126960843": "75a71b1b948e"
  }
 }
