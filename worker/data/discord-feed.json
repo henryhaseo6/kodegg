@@ -6344,7 +6344,20 @@
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1165809559396508&set=a.244977714813035&type=3 Ice crystals sparkle and snowflakes swirl as the state gets ready for Wintertide Celebration! Come t Ice crystals sparkle and snowflakes swirl as the state",
    "ai": true,
-   "gambarSejak": "2026-12-21T09:22:01.353Z"
+   "gambarSejak": "2026-12-21T09:22:01.353Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2026-12-21T09:35:00.496Z",
+    "gambar": 1,
+    "jejak": [
+     "WHITE&UT",
+     "SURVIVAL",
+     "Event",
+     "Preview"
+    ]
+   }
   }
  ]
 }
