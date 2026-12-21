@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T02:01:19.814Z",
+  "updatedAt": "2026-12-21T03:01:29.590Z",
   "counts": {
-    "active": 53,
+    "active": 54,
     "archived": 200
   },
   "events": [
@@ -1304,6 +1304,33 @@
       "startsAt": "2026-12-19T05:00:00.000Z",
       "endsAt": "2027-01-31T19:59:00.000Z",
       "postedAt": "2026-12-19T05:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://hsr.hoyoverse.com/en/news"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": "Notices",
+      "title": {
+        "en": "\"Traveler from the Film Reel\" Mission Description",
+        "id": "Penjelasan Misi \"Pengembara dari Rol Film\""
+      },
+      "subtitle": {
+        "en": "\"Traveler from the Film Reel\" Mission Description",
+        "id": "Penjelasan Misi \"Pengembara dari Rol Film\""
+      },
+      "desc": {
+        "en": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Availability Permanently available after the Version 4.8 update Unlock Requirement Trailblaze Level ≥ 21 ※ During Version 4.8, this content can be experienced in advance through the Finality's Vision function. ※ It is recommended that Trailblazers complete the Trailblaze Mission \"Planarcadia — Now, Lay Laughter to All Stars\" before experiencing this content. Mission Rewards",
+        "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... Waktu Dibuka Dibuka secara permanen setelah update Versi 4.8 Syarat Dibuka Level Trailblaze ≥ Lv. 21 ※ Selama periode Versi 4.8, konten ini dapat dimainkan lebih awal melalui fitur \"Pandangan Finality\". ※ Trailblazer disarankan untuk memainkan konten ini setelah menyelesaikan Misi Trailblaze \"Planarcadia\" - \"Kini, Sematkan Tawa pada Seluruh Bintang\". Hadiah Misi"
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/e1966e2128662f1b97f49bcce0421ede_3586525299830796835_transformed.png",
+      "startsAt": "2026-12-21T03:00:00.000Z",
+      "endsAt": "2027-01-31T22:00:00.000Z",
+      "postedAt": "2026-12-21T03:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
