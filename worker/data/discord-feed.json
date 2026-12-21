@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T13:40:43.820Z",
+ "updatedAt": "2026-12-21T14:01:19.883Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,7 +27,7 @@
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584500751160447097",
-  "1584114733475438642": "1584549175335329813",
+  "1584114733475438642": "1584568506899501220",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584536616905482353"
  },
@@ -6568,6 +6568,36 @@
    "kandidat": [],
    "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!",
    "dihapus": true
+  },
+  {
+   "id": "1584568474842308800",
+   "waktu": "2026-12-21T13:46:29.714Z",
+   "game": "build-an-army",
+   "platform": "roblox",
+   "server": "Guff Inco.",
+   "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1584567742739120311",
+   "channelAsal": "Guff Inco. #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "1 Inverted Mammoth Win an inverted Mammoth in Build an Army! Ends: <t:1797947189:R> (<t:1797947189:f>) Hosted by: <@397449848603017226> Entries: **24** Winners: **5**",
+   "ai": true
+  },
+  {
+   "id": "1584568506899501220",
+   "waktu": "2026-12-21T13:48:34.126Z",
+   "game": "build-an-army",
+   "platform": "roblox",
+   "server": "Guff Inco.",
+   "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1584568264561004555",
+   "channelAsal": "Guff Inco. #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone Thank you so much for 1000 members on the discord ❤️. As a thanks there is a HUGE giveaway make sure to enter since 5 people are winning this one!",
+   "ai": true
   }
  ]
 }

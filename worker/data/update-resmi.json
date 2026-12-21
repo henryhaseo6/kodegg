@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T13:51:47.992Z",
+ "updatedAt": "2026-12-21T14:06:09.610Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1563,6 +1563,22 @@
     "isi": {
      "id": "Update ini menambahkan Boeing 737-600, Concorde dan 737 MAX yang direvisi, kegagalan pesawat, dan tailstrike.",
      "en": "This update adds the Boeing 737-600, a remodeled Concorde and 737 MAX, aircraft failures, and tailstrikes."
+    }
+   }
+  ],
+  "for-glory": [
+   {
+    "id": "1582079724749517462",
+    "waktu": "2026-12-14T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/3875228276983202412",
+    "jenis": "update",
+    "judul": {
+     "id": "Evolusi kelas dan True Ranked PvP",
+     "en": "Evolutions and True Ranked PvP"
+    },
+    "isi": {
+     "id": "Kelas dapat berevolusi menjadi bentuk legendaris dengan kemampuan dan kekuatan baru. Mode True Ranked PvP hadir untuk menguji build dan naik papan peringkat di arena.",
+     "en": "Classes can evolve into a legendary form with new abilities and power. True Ranked PvP lets you test your build and climb the leaderboard in the arena."
     }
    }
   ],
@@ -4717,6 +4733,8 @@
   "1584548821029883919": "be33d72555ae",
   "1584548864080347187": "bea6e58d02e0",
   "1584568474842308800": "87e7c044bb22",
-  "1584568506899501220": "cadc160dcab6"
+  "1584568506899501220": "cadc160dcab6",
+  "1583861525423572636": "00234d7db227",
+  "1582079724749517462": "b3fe133a99db"
  }
 }
