@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:01:16.220Z",
+ "updatedAt": "2026-12-21T18:22:13.674Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -14,7 +14,8 @@
   "1584088213268594859",
   "1584114733475438642",
   "1584467313623699549",
-  "1584487925129805874"
+  "1584487925129805874",
+  "1584636479571886150"
  ],
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
@@ -27,9 +28,10 @@
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584500751160447097",
-  "1584114733475438642": "1584628658633445537",
+  "1584114733475438642": "1584636374240206951",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584629532915273860"
+  "1584487925129805874": "1584629532915273860",
+  "1584636479571886150": "1584636605996470277"
  },
  "pesan": [
   {
@@ -6829,6 +6831,87 @@
    "game": null,
    "platform": null,
    "server": "Zynapse Studio #updates",
+   "kandidat": []
+  },
+  {
+   "id": "1584633641718517891",
+   "waktu": "2026-12-20T15:47:35.777Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584235830950629558",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "100KMEMBERS",
+     "reward": "3X Money Boost for 10 minutes",
+     "endsAt": null
+    },
+    {
+     "code": "12MILLIONSVISITS",
+     "reward": "- 20 minutes of Cash",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# **__Code Master List for “Roll for Cars”__** 1) **8MILLIONVISITS** - 20 minutes of Cash 2) **100KMEMBERS** - 3X Money Boost for 10 minutes 3) **5KCOMMUNITY** - 3X Faster Garage for 20 minutes 4) **12MILLIONSVISITS ** - 20 minutes of Cash 5) **BESTCOMMUNITY** - 5x garage for 20 ",
+   "ragu": [
+    {
+     "code": "BESTCOMMUNITY",
+     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
+    }
+   ],
+   "ai": true
+  },
+  {
+   "id": "1584636374240206951",
+   "waktu": "2026-12-21T18:15:34.888Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584635460506886155",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "10KMEMBERS",
+     "reward": "- 5x cash boost for 20 minutes",
+     "endsAt": null
+    },
+    {
+     "code": "BESTCOMMUNITY",
+     "reward": "- 5x garage for 20 minutes",
+     "endsAt": null
+    },
+    {
+     "code": "ADVENT22",
+     "reward": "20 min cash",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Thanks To Everyone for Completing our 10kMembers Community On Discord 💖 This is Three Codes For You 😉 10KMEMBERS :- 5x cash boost for 20 minutes BESTCOMMUNITY :- 5x garage for 20 minutes ADVENT22 - 20 min cash",
+   "ai": true
+  },
+  {
+   "id": "1584636566972670017",
+   "waktu": "2026-12-21T18:19:58.690000+00:00",
+   "jenis": "follow",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584636605996470277",
+   "waktu": "2026-12-21T18:20:07.994000+00:00",
+   "jenis": "follow",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang #official-news",
    "kandidat": []
   }
  ]
