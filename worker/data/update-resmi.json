@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T12:31:28.729Z",
+ "updatedAt": "2026-12-21T12:41:37.276Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -275,23 +275,6 @@
    }
   ],
   "anime-crusaders": [
-   {
-    "id": "1584495405687644161",
-    "waktu": "2026-12-21T08:37:48.814Z",
-    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
-    "jenis": "event",
-    "kode": [
-     "CHRISTMASSPIRITRUKIA"
-    ],
-    "judul": {
-     "id": "Snowflake Currency boost",
-     "en": "Snowflake Currency boost"
-    },
-    "isi": {
-     "id": "Currency Snowflake naik 70% selama 4 hari. Kalau boost belum aktif di run kamu, rejoin.",
-     "en": "Snowflake currency gets a 70% boost for 4 days. If the boost is not active in your run, rejoin."
-    }
-   },
    {
     "id": "1584215207050223818",
     "waktu": "2026-12-20T14:22:32.435Z",
@@ -4730,6 +4713,8 @@
   "1584537200442482700": "d1965ad8819b",
   "1583536873891646520": "3dfc12eb18af",
   "1584543416451207331": "6724dcacb88a",
-  "1584548785785147487": "5e3e1aefc9e9"
+  "1584548785785147487": "5e3e1aefc9e9",
+  "1584548821029883919": "be33d72555ae",
+  "1584548864080347187": "bea6e58d02e0"
  }
 }
