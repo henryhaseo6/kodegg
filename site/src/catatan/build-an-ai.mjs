@@ -1,0 +1,231 @@
+// Catatan KodeGG untuk Build an AI (Roblox, grup dog go brrrrr). Bahan: #announcements Discord resminya (4 sampai 21 Des
+// 2026) dan #faq, diekspor pemilik situs 21 Des 2026 (kodenya di worker/src/pengumuman-manual.mjs); deskripsi dan event
+// resminya di Roblox (API publik, 21 Des 2026); "Rocket Update Guide" buatan pemain yang ditautkan di #faq; dan jawaban
+// yang berulang di #community-help. Yang dua terakhir selalu disebut dari pemain, tanpa nama selain penulis panduannya.
+//
+// Panduan roket itu menulis total 930,4B. Bahan baku dari supplier (202,7B) dihitung dua kali: angka yang sama muncul lagi
+// di rincian tiap section. Di sini totalnya 727,7B. Batas level Risk-nya perkiraan penulisnya, dan disebut begitu.
+// Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
+const t = (id, en) => ({ id, en });
+
+export default {
+  // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
+  halaman: {
+    topik: t("Rocket Program, Grade A & Desert Hall", "Rocket Program, Grade A & Desert Hall"),
+    update: t(
+      "Semua update Build an AI sejak Desember 2026: Big Warehouse, Desert Site, dan Rocket Program, lengkap dengan perbaikan bug dan kodenya.",
+      "Every Build an AI update since December 2026: the Big Warehouse, the Desert Site and the Rocket Program, with bug fixes and codes.",
+    ),
+    panduan: t(
+      "Langkah Rocket Program, perkiraan biayanya, cara memilih supplier dan menurunkan Risk, sampai cara mendapat grade A.",
+      "Rocket Program steps and costs, choosing suppliers, lowering Risk, and how to get an A grade on your AI's test.",
+    ),
+  },
+  diperbarui: "2026-12-21T07:38:00Z",
+  ringkas: t(
+    "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 39 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
+    "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 39 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
+  ),
+  mendatang: [
+    {
+      sampai: "2026-12-28T08:00:00Z",
+      id: ["Rocket Program Part 2, 27 Desember 00.00 WIB", "Developer menjanjikan data center di luar angkasa. Menurut panduan pemain, roketmu bisa meledak saat diluncurkan, jadi turunkan dulu Risk-nya."],
+      en: ["Rocket Program Part 2, 26 December 17:00 UTC", "The developer promises a data center in space. According to a player guide, your rocket can explode at launch, so lower its Risk first."],
+    },
+    {
+      sampai: "2027-01-04T23:59:00Z",
+      id: ["Christmas Pack sampai 4 Januari", "Lampu dan server bertema Natal untuk semua gedungmu."],
+      en: ["Christmas Pack until 4 January", "Festive lights and a festive server for every building you own."],
+    },
+  ],
+  ejaan: [
+    { kode: "80KCCU", id: "KCCU dengan dua huruf C. 20KCCU dan 40KCCU adalah kode lain", en: "KCCU has a double C. 20KCCU and 40KCCU are separate codes" },
+    { kode: "OVERCLOCK", id: "satu kata, tanpa spasi", en: "one word, no space" },
+  ],
+  ditolak: t(
+    "Kotak kodenya ada di Settings (tombol M), tab GAME. Di console, geser ke bawah dengan stik kanan. Tidak satu pun kodenya diumumkan dengan batas waktu, jadi periksa dulu ejaannya. Kode boost tidak menambah waktu lagi kalau boost-mu sudah mencapai 3 jam.",
+    "The code box is in Settings (the M key), under the GAME tab. On console, scroll down with the right stick. None of the codes were announced with an end date, so check the spelling first. Boost codes add no more time once your boost has reached 3 hours.",
+  ),
+  angka: [
+    {
+      judul: t("Dari garasi sampai landasan roket", "From the garage to the launch range"),
+      ket: t("Urutan besarnya, dari deskripsi gamenya dan catatan update developer.", "The big steps, from the game description and the developer's update notes."),
+      baris: [
+        { nama: "Garage", id: "Rakit komputer pertamamu dengan tangan, lalu latih AI untuk mulai menghasilkan Cash.", en: "Put your first computer together by hand, then train your AI to start earning Cash." },
+        { nama: "City loft", id: "Tempat kedua. Jangan sampai breaker turun atau ruangannya kepanasan.", en: "Your second place. Do not trip the breaker or let the room overheat." },
+        { nama: "Small warehouse", id: "Server rack pertama. Row B perlu listrik 144 kW dari Brightwire.", en: "Your first server racks. Row B needs the 144 kW service from Brightwire." },
+        { nama: "Big warehouse", id: "60 bay dengan server berpendingin cairan yang dirakit sendiri.", en: "60 bays with liquid-cooled servers you build by hand." },
+        { nama: "Desert Hall", id: "Latih Frontier (Gen 7) dulu, lalu beli lahannya. Dibangun dalam 7 fase, juga saat kamu offline, dan muat 120 bay.", en: "Train Frontier (Gen 7) first, then buy the land. It is built in 7 phases, even while you are offline, and holds 120 bays." },
+        { nama: "Launch range", id: "Latih Hivemind (Gen 8) dan buka Desert Hall, lalu beli lahan di belakangnya.", en: "Train Hivemind (Gen 8) and open your Desert Hall, then buy the land behind it." },
+      ],
+    },
+    {
+      judul: t("Cara mendapat grade A saat melatih AI", "How to get an A grade when training your AI"),
+      ket: t("Jawaban yang paling sering muncul dari pemain di Discord resminya, bukan dari developer.", "The answer that comes up most from players on the official Discord, not from the developer."),
+      baris: [
+        { nama: t("Hadir di akhir", "Be there at the end"), id: "Pastikan kamu ada di game pada 2 menit terakhir training.", en: "Make sure you are in the game for the last 2 minutes of training." },
+        { nama: t("Bereskan tugasnya", "Fix the problem"), id: "Breaker akan turun atau satu kabel lepas, dan gamenya menunjukkan tempatnya.", en: "A breaker trips or a cable slips out, and the game shows you where." },
+        { nama: t("Batas waktunya", "Time limit"), id: "Kalau beres dalam 30 detik, nilainya A. Kalau tidak, biasanya B.", en: "Fix it within 30 seconds for an A. Otherwise it is usually a B." },
+        { nama: t("Kenapa penting", "Why it matters"), id: "Grade menaikkan batas pendapatanmu, dan tidak bisa diulang sampai generasi berikutnya.", en: "The grade raises your income cap, and you cannot redo it until the next generation." },
+      ],
+    },
+    {
+      judul: t("Langkah Rocket Program", "Rocket Program steps"),
+      ket: t("Dari catatan update 19 Desember 2026, dilengkapi panduan pemain yang ditautkan di FAQ resminya.", "From the 19 December 2026 update notes, filled in with the player guide linked in the official FAQ."),
+      baris: [
+        { nama: t("1. Bangun launch range", "1. Build the launch range"), id: "Arlo menggambar rancangannya, Bedrock Builders yang membangun.", en: "Arlo draws the plans and Bedrock Builders build it." },
+        { nama: t("2. Rekrut Rhea Calder", "2. Hire Rhea Calder"), id: "Chief engineer ini ada di pintu lab, di research floor. Engineer lain direkrut lewat tab CREW.", en: "The chief engineer waits at the lab door on the research floor. Other engineers are hired on the CREW tab." },
+        { nama: t("3. Pilih supplier", "3. Pick suppliers"), id: "Temui wakilnya di research lounge untuk Carbon, Superalloy, Titanium, dan Wiring.", en: "Meet their reps in the research lounge for Carbon, Superalloy, Titanium and Wiring." },
+        { nama: t("4. Pesan 6 section", "4. Order the 6 sections"), id: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage, dan payload bay, lewat papan program Rhea.", en: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage and payload bay, from Rhea's program board." },
+        { nama: t("5. Pasang flight computer", "5. Fit the flight computers"), id: "Rakit 3 server node dengan tangan dan pasang di avionics ring.", en: "Build 3 server nodes by hand and fit them in the avionics ring." },
+        { nama: t("6. Periksa dan uji", "6. Inspect and test"), id: "Inspeksi tiap section, uji mesinnya, lalu static fire di landasan.", en: "Inspect every section, test fire the engines, then do a full static fire at the pad." },
+      ],
+    },
+    {
+      judul: t("Perkiraan biaya dan waktu membuat roket", "What a rocket costs in cash and time"),
+      ket: t("Dari satu pemain yang menyelesaikannya. Angkamu akan berbeda menurut engineer dan supplier yang kamu pilih.", "From one player who finished it. Yours will differ depending on the engineers and suppliers you choose."),
+      baris: [
+        { nama: t("Lahan dan bangunan", "Land and building"), id: "323,5B: lahan 50B, rancangan 2,5B, dan 6 tahap bangunan 271B.", en: "323.5B: 50B for the land, 2.5B for the plans and 271B for the 6 building stages." },
+        { nama: t("Engineer", "Engineers"), id: "33,5B, termasuk Rhea 5B.", en: "33.5B, including 5B for Rhea." },
+        { nama: t("Roketnya", "The rocket"), id: "370,7B, sudah termasuk bahan baku dan perbaikan sekitar 30B.", en: "370.7B, with materials and about 30B of repairs included." },
+        { nama: "Total", id: "Sekitar 728B. Panduan aslinya menulis 930B, karena bahan bakunya terhitung dua kali.", en: "About 728B. The original guide says 930B because it counts the materials twice." },
+        { nama: t("Waktu", "Time"), id: "10 sampai 12 jam kalau uangnya sudah cukup.", en: "10 to 12 hours if you already have the money." },
+      ],
+    },
+    {
+      judul: t("Memilih supplier yang tidak menipu", "Picking a supplier you can trust"),
+      ket: t("Developer menulis bahwa sebagian supplier jujur dan sebagian mengirim barang jelek. Tipsnya dari pemain.", "The developer says some suppliers are honest and some ship shoddy parts. The tips come from players."),
+      baris: [
+        { nama: t("Tanya dulu", "Ask first"), id: "Tiap bahan punya 3 supplier awal, dan kamu bisa mengajukan 3 pertanyaan. Hindari yang mengelak.", en: "Each material starts with 3 suppliers, and you can ask 3 questions. Avoid anyone who dodges them." },
+        { nama: "Warranty", id: "Pilih yang memberi garansi, supaya barang cacat bisa dikembalikan.", en: "Choose one with a warranty, so faulty parts can go back." },
+        { nama: "Audit", id: "Butuh sekitar 15 menit. Hasil terbaik Sound Shop, masih aman It will do, dan hindari I would not buy.", en: "Takes about 15 minutes. Sound Shop is the best result, It will do is fine, and avoid I would not buy." },
+        { nama: "New quotes", id: "Kalau ketiganya jelek, minta penawaran baru dari papan program.", en: "If all of them look bad, ask for new quotes on the program board." },
+      ],
+    },
+    {
+      judul: t("Arti Readiness dan cara menurunkan Risk", "What Readiness means and how to lower Risk"),
+      ket: t("Batas angka Risk adalah perkiraan penulis panduannya, bukan angka resmi.", "The Risk ranges are the guide author's own estimate, not official numbers."),
+      baris: [
+        { nama: "Built", id: "Section-nya sudah selesai dibuat engineer.", en: "Your engineers have finished the section." },
+        { nama: "Inspected", id: "Sudah diperiksa. Mengulang inspeksi adalah cara utama menurunkan Risk.", en: "It has been checked. Repeating inspections is the main way to lower Risk." },
+        { nama: "By hand", id: "Cari 3 titik bertanda ? kuning di tiap section dan periksa sendiri.", en: "Find the 3 spots with a yellow ? on each section and check them yourself." },
+        { nama: "Fired", id: "Sudah diuji nyala. Payload bay dan upper stage tidak bisa diuji sendiri.", en: "It has been test fired. The payload bay and upper stage cannot be tested on their own." },
+        { nama: "Risk", id: "Low 0 sampai 5, Some 5 sampai 15, High 15 sampai 34, dan Very High 35 ke atas.", en: "Low is 0 to 5, Some is 5 to 15, High is 15 to 34 and Very High is 35 and up." },
+        { nama: "Static fire", id: "Bisa gagal dan meledakkan roketmu, jadi jangan dicoba selagi Risk-nya tinggi.", en: "It can fail and blow up your rocket, so do not try it while Risk is high." },
+      ],
+    },
+    {
+      judul: t("Flight computer yang tidak mau terpasang", "When a flight computer will not fit"),
+      ket: t("Masalah yang paling sering ditanyakan pemain sejak Rocket Program.", "The problem players ask about most since the Rocket Program."),
+      baris: [
+        { nama: t("Harus rakitan sendiri", "It has to be hand-built"), id: "Server node siap pakai tidak diterima.", en: "Ready-built server nodes are not accepted." },
+        { nama: t("Cara gampangnya", "The easy way"), id: "Beli satu node siap pakai dan satu chassis kosong, lalu pindahkan semua isinya.", en: "Buy one ready-built node and one empty chassis, then move every part across." },
+        { nama: "Corbel N4", id: "Kalau tertulis belum selesai, coba node N4. Node berpendingin cairan sering bermasalah menurut pemain.", en: "If it says unfinished, try an N4 node. Players report that liquid-cooled ones often cause trouble." },
+      ],
+    },
+    {
+      judul: t("Kru yang bisa kamu rekrut", "The crew you can hire"),
+      ket: t("Dari tab CREW di aplikasi Sites, menurut catatan 11 sampai 21 Desember 2026.", "From the CREW tab in the Sites app, based on notes from 11 to 21 December 2026."),
+      baris: [
+        { nama: "Technician", id: "Mengisi rack, mengganti server lama dengan yang baru, dan tetap bekerja saat kamu offline.", en: "Fills racks, swaps old servers for newer ones, and keeps working while you are offline." },
+        { nama: "Cabler", id: "Memasang semua kabel. Kalau pod power, coolant loop, atau fiber belum siap, rack-nya dilewati dan alasannya disebut.", en: "Plugs in every cable. If pod power, the coolant loop or fiber is not ready, the rack is skipped and they say why." },
+        { nama: "Recycler", id: "Membuang kardus dan kemasan kosong.", en: "Clears away empty boxes and packaging." },
+        { nama: "Engineer", id: "Membuat dan memeriksa section roket di bawah Rhea.", en: "Builds and inspects rocket sections under Rhea." },
+      ],
+    },
+    {
+      judul: "Frost Pass",
+      ket: t("Event musim dingin dari Rocket Program. Tekan P atau cari kiosnya di lahanmu.", "The winter event from the Rocket Program. Press P or find the stall on your lot."),
+      baris: [
+        { nama: "Tier", id: "30, dengan jalur gratis dan Premium. Tier 30 memberi patung es dirimu.", en: "30, with a free and a Premium track. Tier 30 gives an ice sculpture of you." },
+        { nama: "Frostbytes", id: "Didapat dari 5 misi harian.", en: "Earned from 5 daily missions." },
+        { nama: "Frost Shop & Frost Crate", id: "Berisi kipas Blizzard, frost rack, Sled, dan barang musim dingin lain.", en: "They hold the Blizzard fan, frost racks, the Sled and other winter items." },
+      ],
+    },
+  ].map((a) => (typeof a.judul === "string" ? { ...a, judul: t(a.judul, a.judul) } : a)),
+  lain: [
+    {
+      id: ["Contract: pendapatanmu turun dulu", "Contract di aplikasi Mail menyewakan compute-mu yang menganggur. Selama berjalan pendapatanmu berkurang, dan bayarannya datang di akhir. Sejak 21 Desember bayaran per jamnya tertulis, jadi bandingkan dulu dengan pendapatanmu. Beberapa pemain menilai contract kurang menguntungkan di tahap akhir."],
+      en: ["Contracts: your income drops first", "Contracts in the Mail app rent out your spare compute. Your income goes down while one runs, and the pay comes at the end. Since 21 December they show their pay per hour, so compare it with your income first. Some players find contracts less worthwhile late in the game."],
+    },
+    {
+      id: ["Kehabisan uang dan tidak ada server yang jalan?", "Gamenya memberi starter kit gratis. Kamu juga bisa menjual hampir semua barang, dan komputer utuh yang dimasukkan ke bin bernilai 75% dari harganya. Kunci barang yang tidak mau terjual dengan ikon gembok di halaman Sell."],
+      en: ["Out of money with nothing running?", "The game gives you a free starter kit. You can also sell almost anything, and a whole computer dropped in the bin pays 75% of its value. Lock the things you want to keep with the padlock on the Sell page."],
+    },
+    {
+      id: ["Main bareng teman", "Co-op membuat sampai 4 teman menjalankan satu perusahaan. Kamu juga bisa membagikan save-mu supaya mereka melanjutkannya sendiri. Untuk mencoba dari awal tanpa kehilangan progres, pakai salah satu dari 3 save slot, dan slot yang tidak dipakai tetap menghasilkan."],
+      en: ["Playing with friends", "Co-op lets up to 4 friends run one company. You can also share your save so they can keep playing it on their own. To start over without losing progress, use one of the 3 save slots, and parked slots keep earning."],
+    },
+    {
+      id: ["Lag di gedung besar?", "Buka Settings, tab PERFORMANCE: satu tombol membuat gamenya lebih mulus di HP dan gedung besar. Pengaturan pintu rack dan Crate display juga membantu."],
+      en: ["Lag in big halls?", "Open Settings and the PERFORMANCE tab: one switch makes the game smoother on phones and in big halls. The rack doors and Crate display settings help too."],
+    },
+  ],
+  panduan: {
+    ket: t("Panduan ini ditautkan developer di channel FAQ Discord resminya.", "The developer links this guide in the FAQ channel on the official Discord."),
+    daftar: [
+      { nama: "Build an AI: Rocket Update Guide", url: "https://docs.google.com/document/d/1qFfwpufLtvOaKRar7-GfTr5OwrHSV0oS8P7m6cbr_as/edit", oleh: "k3rmitthefr0gg", waktu: "2026-12",
+        id: "biaya tiap tahap, supplier, Readiness, dan lokasi uji mesin, lengkap dengan gambar", en: "costs of every stage, suppliers, Readiness and test locations, with pictures" },
+    ],
+  },
+  gambar: [],
+  sumberUpdate: {
+    url: "https://discord.gg/393Gy9cunD",
+    id: ["Dirangkum dari pengumuman di", "Discord resmi Build an AI"],
+    en: ["Summarised from the announcements on the", "official Build an AI Discord"],
+  },
+  update: [
+    { waktu: "2026-12-21T03:23:00Z", kode: [],
+      id: ["Perbaikan sesudah Rocket Program", "Server publik yang ramai jadi lebih ringan, dan panel roketnya lebih jelas."],
+      en: ["Fixes after the Rocket Program", "Busy public servers run smoother, and the rocket panels are clearer."],
+      rincian: {
+        id: ["Server publik: gedung besar pemain lain dimuat hanya saat kamu masuk ke lahannya", "Timer: tidak lagi macet di 0 detik kalau jam perangkatmu salah", "Risk: panelnya menyebut angkanya untuk roket utuh, section, atau uji tertentu", "Contract: bayaran per jam sekarang tertulis", "Barang di tangan: yang kamu pegang saat keluar kembali di dekat delivery pad"],
+        en: ["Public servers: other players' big bases load only when you step onto their lot", "Timers: no longer stuck at 0 seconds when your device clock is off", "Risk: the panel says whether a number is for the whole rocket, a section or a test", "Contracts: pay per hour is now shown", "Held items: what you were holding when you left comes back by the delivery pad"],
+      } },
+    { waktu: "2026-12-19T16:59:00Z", besar: true, kode: [],
+      id: ["The Rocket Program", "Beli landasan di belakang Desert Hall, rekrut engineer, dan rakit roket dari 6 section."],
+      en: ["The Rocket Program", "Buy a launch range behind your Desert Hall, hire engineers and build a rocket from 6 sections."],
+      rincian: {
+        id: ["Launch range: terbuka sesudah Hivemind (Gen 8) dan Desert Hall", "Supplier: temui wakilnya, ajukan pertanyaan, dan periksa contohnya", "Roket: 3 flight computer, inspeksi, uji mesin, lalu static fire", "Frost Pass: 30 tier dengan 5 misi harian", "Co-op: sampai 4 teman dalam satu perusahaan", "Contract: sewakan compute yang menganggur lewat Mail", "Settings: tab PERFORMANCE baru untuk HP dan gedung besar"],
+        en: ["Launch range: unlocks after Hivemind (Gen 8) and the Desert Hall", "Suppliers: meet their reps, ask questions and check samples", "Rocket: 3 flight computers, inspections, engine tests, then a static fire", "Frost Pass: 30 tiers with 5 daily missions", "Co-op: up to 4 friends in one company", "Contracts: rent out spare compute through Mail", "Settings: a new PERFORMANCE tab for phones and big halls"],
+      } },
+    { waktu: "2026-12-15T03:58:00Z", kode: ["80KCCU"],
+      id: ["80.000 pemain dan perbaikan kru", "Technician bisa mengganti server lama langsung di tempatnya, dan kodenya memberi patung avatarmu."],
+      en: ["80,000 players and crew fixes", "Technicians can swap old servers in place, and the code gives a statue of your avatar."],
+      rincian: {
+        id: ["Technician: ganti server satu rack, satu baris, atau semuanya, dan yang lama ditukar jadi Cash", "Gembok: kunci barang supaya tidak terjual", "Console: kode bisa ditukar, dengan stik kanan untuk menggeser", "Pengaturan: Field of view dan Crate display", "Varro Ember 6400: harganya naik dari $16M jadi $48M"],
+        en: ["Technicians: swap one rack, a row or all of them, with the old servers traded in for Cash", "Padlock: lock items so they cannot be sold", "Console: codes can be redeemed, with the right stick to scroll", "Settings: Field of view and Crate display", "Varro Ember 6400: the price went from $16M to $48M"],
+      } },
+    { waktu: "2026-12-13T04:20:00Z", kode: [],
+      id: ["Bug Fix Update", "Puluhan perbaikan untuk gurun, forklift, dan kru."],
+      en: ["Bug Fix Update", "Dozens of fixes for the desert, the forklift and the crew."],
+      rincian: {
+        id: ["Technician: tetap bekerja saat kamu offline", "Jual barang: 4x lebih cepat, dengan tombol Sell all", "Pesanan macet: sampai juga, atau uangnya kembali", "Batas pendapatan: terlihat sebelum training dan di HUD", "Decor: batasnya naik jadi 60"],
+        en: ["Technicians: keep working while you are offline", "Selling: 4x faster, with a Sell all button", "Stuck orders: they arrive now, or you get a refund", "Income cap: shown before you train and on the HUD", "Decor: the limit went up to 60"],
+      } },
+    { waktu: "2026-12-11T08:38:00Z", besar: true, kode: ["DESERT", "SANDSTORM", "40KCCU"],
+      id: ["The Desert Site", "Lahan baru di luar kota, arsitek, dan data center terbesarmu sejauh ini."],
+      en: ["The Desert Site", "New land outside the city, an architect and your biggest data center yet."],
+      rincian: {
+        id: ["Desert Hall: 120 bay, lift, research floor, dan loading dock sendiri", "AI: Gen 8 Hivemind dan Gen 9 Omnimind", "Server: Corbel A8 dan E8 dengan kartu Varro Arc 3200 dan Ember 6400", "Fiber: bentangkan tiap baris dengan tangan", "Save slot: sampai 3 permainan terpisah", "Kendaraan: Kelpie, Strix V10, dan forklift Liftrite", "Crewline: rekrut technician, recycler, dan cabler"],
+        en: ["Desert Hall: 120 bays, a lift, a research floor and its own loading dock", "AI: Gen 8 Hivemind and Gen 9 Omnimind", "Servers: the Corbel A8 and E8 with Varro Arc 3200 and Ember 6400 cards", "Fiber: lay each row by hand", "Save slots: up to 3 separate runs", "Vehicles: the Kelpie, the Strix V10 and the Liftrite forklift", "Crewline: hire technicians, recyclers and cablers"],
+      } },
+    { waktu: "2026-12-06T21:37:00Z", besar: true, kode: ["20KCCU", "GARAGE", "OVERCLOCK"],
+      id: ["Quality of Life", "Pesanan besar datang dengan pallet dan kontainer, dan semua barang bisa dijual."],
+      en: ["Quality of Life", "Big orders arrive on pallets and in containers, and every item can be sold."],
+      rincian: {
+        id: ["Kiriman: hand cart membawa 6 kardus sekaligus, pallet jack membawa satu pallet", "Kabel: jepit di dinding supaya rapi, dan penanda port menunjukkan yang belum terpasang", "Listrik: Row B di small warehouse dengan 144 kW", "Bin: komputer utuh dihargai 75%", "Starter kit: gratis kalau kamu bangkrut tanpa server yang jalan"],
+        en: ["Deliveries: a hand cart carries 6 boxes at once, a pallet jack moves a whole pallet", "Cables: clip them along the walls, and port markers show what is missing", "Power: Row B in the small warehouse with 144 kW", "Bin: a whole computer pays 75%", "Starter kit: free if you are broke with nothing running"],
+      } },
+    { waktu: "2026-12-04T01:19:00Z", besar: true, kode: [],
+      id: ["The Big Warehouse", "Gedung raksasa pertama, dengan server berpendingin cairan."],
+      en: ["The Big Warehouse", "The first giant hall, with liquid-cooled servers."],
+      rincian: {
+        id: ["Kapasitas: 60 server bay", "Server: berpendingin cairan, dirakit dengan tangan", "Coolant: selang dan keran untuk tiap rack", "Atap: pendingin baru dan jalur listrik yang lebih besar", "Server Crate: kartu Halo yang hanya ada di crate"],
+        en: ["Capacity: 60 server bays", "Servers: liquid-cooled and built by hand", "Coolant: hoses and taps for every rack", "Roof: new cooling plants and a bigger power line", "Server Crate: Halo cards found only in crates"],
+      } },
+    { waktu: "2026-11-14T03:20:00Z", kode: [],
+      id: ["Gamenya dibuat", "Tanggal ini dari halaman Roblox-nya. Pengumuman di Discord resminya baru mulai 4 Desember."],
+      en: ["The game was created", "This date comes from its Roblox page. Announcements on the official Discord only start on 4 December."] },
+  ],
+};

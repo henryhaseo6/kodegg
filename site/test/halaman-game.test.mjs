@@ -1,7 +1,7 @@
 // Halaman Update & Panduan per game (src/lib/halaman-game.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { MIN_UPDATE, SUB, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiPanduan, jangkar, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
+import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiPanduan, jangkar, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
 import { catatanGame, semuaCatatan } from "../src/lib/catatan.mjs";
 
 const NOW = Date.parse("2026-12-19T12:00:00Z");
@@ -51,7 +51,7 @@ test("halaman hanya untuk game yang bahannya cukup, dan isinya lengkap dua bahas
   assert.ok(gameBerhalaman().length > 0);
   for (const id of gameBerhalaman()) {
     const c = catatanGame(id);
-    assert.ok(c.update.length >= MIN_UPDATE, `${id}: baru ${c.update.length} update`);
+    assert.ok(cukupUpdate(c), `${id}: baru ${c.update.length} update`);
     const bagian = [c.tier, ...menurutSoal(c.angka, "panduan"), ...menurutSoal(c.lain, "panduan")].filter(Boolean);
     assert.ok(bagian.length >= 5, `${id}: panduannya baru ${bagian.length} bagian`);
     for (const x of [c.halaman.topik, c.halaman.update, c.halaman.panduan]) assert.ok(x.id && x.en, id);
@@ -87,4 +87,9 @@ test("tabel angka: lebarnya sama dengan judul kolomnya di dua bahasa", () => {
     assert.equal(t.kolom.id.length, t.kolom.en.length, `${id} ${t.judul.en}`);
     for (const r of t.data) assert.ok(r.length === t.kolom.id.length && r.every(Boolean), `${id} ${t.judul.en}: ${r[0]}`);
   }
+});
+
+test("syarat halaman Update: sepuluh entri, atau tujuh entri yang tebal", () => {
+  const u = (n, butir) => ({ update: Array.from({ length: n }, () => ({ ...(butir ? { rincian: { id: Array(butir).fill("x"), en: [] } } : {}) })) });
+  assert.deepEqual([u(MIN_UPDATE, 0), u(9, 0), u(7, 5), u(7, 4), u(6, 9)].map(cukupUpdate), [true, false, true, false, false]);
 });
