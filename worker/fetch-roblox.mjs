@@ -43,6 +43,7 @@ import { calonRamai, kodeDeskripsi, menyebutKode, RAMAI_PER_RUN } from "./src/ca
 import { artikelBeebom } from "./src/sources/beebom.mjs";
 import { kodeDiscord } from "./src/sources/discord-resmi.mjs";
 import { rapikanNama } from "./src/nama-roblox.mjs";
+import { gantiGame } from "./src/ganti-game.mjs";
 import { scanLevelup, petaExpired, normSlug } from "./src/sources/levelupplay.mjs";
 import { fetchPromoCodes } from "./src/sources/roblox-promo.mjs";
 import { terapkanVonis } from "./src/promo-verifikasi.mjs";
@@ -438,7 +439,8 @@ function dedupByUniverse(gamesMap, activeArr, archiveArr) {
 
 async function main() {
   const now = new Date().toISOString();
-  const prev = await readPrevious();
+  const { prev, diganti } = gantiGame(await readPrevious()); // halaman yang dialihkan ke game lain bernama sama
+  if (diganti.length) console.log(`[identitas] dialihkan ke game lain bernama sama: ${diganti.join(", ")}`);
 
   const top = await discoverTopGames();
   const set = await buildGameSet(prev.games ?? {}, top);
@@ -1963,7 +1965,7 @@ async function main() {
         const teks = infoCalon[c.uid]?.description;
         if (typeof teks === "string" && !mergedGames[c.id] && (menyebutKode(teks) || deskTersimpan[c.id])) sekarang.set(c.id, teks);
       }
-      const r = await simpanDeskripsi(dirname(OUT), sekarang, now);
+      const r = await simpanDeskripsi(dirname(OUT), sekarang, now, diganti);
       if (r.awal) console.log(`[deskripsi-db] POTRET PERTAMA: ${r.total} deskripsi game dicatat sebagai database`);
       else console.log(`[deskripsi-db] ${sekarang.size} deskripsi dibaca · ${r.berubah} berubah · ${r.baru} game baru · total ${r.total}`);
       for (const v of r.awal ? [] : r.versiBaru.slice(0, 8)) console.log(`  ✎ ${v.game}${v.sidikLama ? "" : " (baru)"}`);

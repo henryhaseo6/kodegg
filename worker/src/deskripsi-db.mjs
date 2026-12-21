@@ -85,9 +85,10 @@ export async function bacaTerkini(dataDir) {
  * Satu putaran pencatatan: bandingkan, lalu tulis terkini.json + tambahkan
  * versi baru ke riwayat bulanan. Tak menulis apa pun kalau tak ada perubahan.
  */
-export async function simpanDeskripsi(dataDir, sekarang, now) {
+export async function simpanDeskripsi(dataDir, sekarang, now, diganti = []) {
   const dir = DIR_DESKRIPSI(dataDir);
   const terkini = await bacaTerkini(dataDir);
+  for (const g of diganti) if (sekarang.has(g)) delete terkini[g]; // halamannya kini milik game lain: ini versi pertamanya
   const awal = Object.keys(terkini).length === 0;
   const hasil = catatVersi({ sekarang, terkini, now });
   if (hasil.versiBaru.length) {
