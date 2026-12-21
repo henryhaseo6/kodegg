@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:51:34.377Z",
+ "updatedAt": "2026-12-21T12:11:10.719Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1502,6 +1502,22 @@
     "isi": {
      "id": "Update ini menambahkan Level Rewards yang bisa dibuka saat naik level, dan Bounty Minigame tempat pemain menjadi tuan rumah Bounty Events atau ikut serta dalam event yang muncul secara acak.",
      "en": "This update adds Level Rewards unlocked by leveling up, and a Bounty Minigame where players can host Bounty Events or join randomly occurring ones."
+    }
+   }
+  ],
+  "find-the-anomaly": [
+   {
+    "id": "1583536873891646520",
+    "waktu": "2026-12-18T17:30:11.428Z",
+    "url": "https://www.roblox.com/events/5469463685751767676",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Natal: Anomali, event, dan Frost Crate Terbatas",
+     "en": "Christmas Update: Limited Anomalies, Events and Frost Crate"
+    },
+    "isi": {
+     "id": "Update Natal menambahkan Anomali Terbatas baru, event Terbatas, Frost Crate Terbatas dengan skin Mythical, dan Krampus Bundle. Ada juga hadiah dan Candy event Natal serta lobby bertema Christmas.",
+     "en": "The Christmas Update adds new Limited Anomalies, Limited Events, a Limited Frost Crate with Mythical skins, and the Krampus Bundle. It also brings Christmas Event rewards and Candy, plus a Christmas lobby."
     }
    }
   ],
@@ -4711,6 +4727,7 @@
   "1582729153126960843": "75a71b1b948e",
   "1584510973534797845": "c3eaccba40fc",
   "1584513488540940768": "5bfd2d8cd738",
-  "1584537200442482700": "d1965ad8819b"
+  "1584537200442482700": "d1965ad8819b",
+  "1583536873891646520": "3dfc12eb18af"
  }
 }

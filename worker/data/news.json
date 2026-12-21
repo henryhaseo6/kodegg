@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T11:07:48.198Z",
+  "updatedAt": "2026-12-21T12:01:42.597Z",
   "counts": {
-    "active": 102,
+    "active": 103,
     "archived": 200
   },
   "articles": [
@@ -68,6 +68,22 @@
       "url": "https://www.hoyolab.com/article/47892678",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-21T03:00:04.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Wuthering Waves Fan Creation Event Winners Reveal",
+        "id": "Wuthering Waves Fan Creation Event Winners Reveal"
+      },
+      "excerpt": {
+        "en": "Wuthering Waves Fan Creation Event \"Lilies in a Dying Dream\" has concluded, and we want to express our heartfelt appreciation to all participants for their dedication and creativit",
+        "id": "Wuthering Waves Fan Creation Event \"Lilies in a Dying Dream\" has concluded, and we want to express our heartfelt appreciation to all participants for their dedication and creativit"
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797782400000/oijhkjuhxvuwj5igg5-1797839108788.png",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6035",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-21T02:31:38.000Z"
     },
     {
       "game": "hi3",
