@@ -2,9 +2,11 @@
 // Isi halaman /hero/: ikhtisar per generasi, lalu tiap hero dengan skill-nya (data: catatan/<game>-hero.mjs).
 import { KELAS, tulisSenjata, tulisSkill } from "../catatan/wos-hero.mjs";
 import { jangkar } from "../lib/halaman-game.mjs";
-interface Props { lang: "id" | "en"; hero: any; angka: any[] }
-const { lang, hero: h, angka } = Astro.props;
+interface Props { lang: "id" | "en"; hero: any; angka: any[]; milik: string }
+const { lang, hero: h, angka, milik } = Astro.props;
 const id = lang === "id";
+// Potret resmi tiap hero (whiteoutsurvival.wiki, 21 Des 2026): public/assets/catatan/wos-hero/<penanda>.webp.
+const potret = (nama) => `/assets/catatan/wos-hero/${jangkar(nama)}.webp`;
 const angkaHari = (g) => (g.hari == null ? "–" : g.hari.toLocaleString(id ? "id-ID" : "en-US"));
 const hari = (g) => (g.hari == null ? null : g.hari === 0 ? (id ? "sejak awal" : "from the start") : `${id ? "hari" : "day"} ${angkaHari(g)}`);
 const kelompok = [
@@ -31,14 +33,14 @@ const kelompok = [
           <tr>
             <th scope="row"><a href={`#${g.j}`}>{g.judul.replace("Generation ", "").replace(/^Hero |^(Epic|Rare) heroes|\s*\(\w+\)/g, "$1").trim()}</a></th>
             <td>{g.n ?? "–"}</td>
-            {Object.keys(KELAS).map((k) => { const isi = g.hero.filter((x) => x.kelas === k); return <td>{isi.map((x, i) => <>{i > 0 && ", "}<a href={`#${jangkar(x.nama)}`}>{x.nama}</a></>)}</td>; })}
+            {Object.keys(KELAS).map((k) => { const isi = g.hero.filter((x) => x.kelas === k); return <td>{isi.map((x, i) => <a class="hr-or" href={`#${jangkar(x.nama)}`}><img src={potret(x.nama)} width="30" height="30" loading="lazy" decoding="async" alt="" />{x.nama}</a>)}</td>; })}
           </tr>
         ))}
       </tbody>
     </table>
   </div>
   <p class="hr-kecil">{h.baca[lang]}</p>
-  <p class="hr-kecil">{h.sumber[lang][0]}{" "}<a href={h.sumber.url} target="_blank" rel="noopener nofollow">{h.sumber[lang][1]}</a>{" "}{h.sumber[lang][2]}</p>
+  <p class="hr-kecil">{h.sumber[lang][0]}{" "}<a href={h.sumber.url} target="_blank" rel="noopener nofollow">{h.sumber[lang][1]}</a>{" "}{h.sumber[lang][2]} {id ? `Potret heronya milik ${milik}.` : `The hero portraits belong to ${milik}.`}</p>
 </section>
 
 {kelompok.map((g) => (
@@ -46,7 +48,8 @@ const kelompok = [
     <h2>{g.judul}{g.ket && <span>{g.ket}</span>}</h2>
     {g.hero.map((x) => (
       <article id={jangkar(x.nama)}>
-        <div>
+        <div class="hr-kepala">
+          <img src={potret(x.nama)} width="80" height="80" loading="lazy" decoding="async" alt={id ? `Potret hero ${x.nama}` : `Portrait of ${x.nama}`} />
           <h3>{x.nama}</h3>
           <p>{KELAS[x.kelas]}</p>
           {x.asal && <p class="hr-asal">{x.asal}</p>}
@@ -87,6 +90,10 @@ const kelompok = [
   td a, tbody th a { color: var(--txt); text-decoration: none; }
   td a:hover, tbody th a:hover { color: var(--acc); text-decoration: underline; }
   td:nth-child(2) { color: var(--muted); white-space: nowrap; }
+  .hr-or { display: flex; align-items: center; gap: 8px; }
+  .hr-or + .hr-or { margin-top: 5px; }
+  .hr-or img { flex: none; border-radius: 6px; }
+  .hr-kepala img { display: block; margin: 0 0 8px; border-radius: 10px; }
   .hr-kecil { font-size: 14px; color: var(--muted); }
   article { display: grid; grid-template-columns: 170px 1fr; gap: 6px 22px; padding: 16px 0; border-top: 1px solid var(--line); }
   h3 { margin: 0 0 2px; font-family: "Space Grotesk", sans-serif; font-size: 18px; line-height: 1.35; color: #fff; }
@@ -104,6 +111,11 @@ const kelompok = [
   .hr-daftar dd { margin: 0; }
   @media (max-width: 760px) {
     article, .hr-daftar > div { grid-template-columns: 1fr; }
+    .hr-kepala { display: grid; grid-template-columns: 64px 1fr; column-gap: 12px; align-content: center; }
+    .hr-kepala img { grid-row: 1 / span 4; width: 64px; height: 64px; margin: 0; }
+    .hr-kepala h3 { align-self: end; }
+    .hr-or { flex-direction: column; align-items: flex-start; gap: 3px; line-height: 1.25; }
+    .hr-or img { width: 40px; height: 40px; }
     table { font-size: 14.5px; } th, td { padding: 8px 5px; } th:first-child { padding-left: 10px; }
   }
 </style>
