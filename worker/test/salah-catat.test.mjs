@@ -21,6 +21,11 @@ test("kode Infinity Nikki yang tersasar ke Honkai: Star Rail dibuang, yang di ga
   assert.deepEqual(buangSalahCatat(d).map((c) => `${c.game}:${c.code}`), ["nikki:TOGETHERUNDERMOON", "hsr:STARRAILGIFT"]);
 });
 
+test("salinan kode NTE yang angka depannya hilang dibuang, kode aslinya tetap", () => {
+  const d = [{ game: "nte", code: "04980102FKGOVNS" }, { game: "nte", code: "504980102FKGOVNS" }];
+  assert.deepEqual(buangSalahCatat(d).map((c) => c.code), ["504980102FKGOVNS"]);
+});
+
 test("arsip tanpa tanggal mati mendapat masa berlaku dari pengumuman developer; tanggal yang disaksikan tak ditimpa", () => {
   const now = "2026-12-18T20:00:00.000Z";
   const resmi = (code) => ({ game: "tlon", code, endsAt: "2022-12-31T23:59:59Z", expiredAt: "2022-12-31T23:59:59Z", expiredBy: "sumber", reward: "X ×1" });
