@@ -16,7 +16,9 @@ import { berkasBanner, berkasBaru, pasanganBanner, gabungBanner } from "../src/l
 // Gambar teaser yang isinya cuma tanda tanya (Fish It! Natal, Throw An Egg Into Space): tak ada gunanya.
 const LEWATI = new Set(["3702782537190081009", "2101087139736453729", "1816558911979914003", "4051775484665659973", "6336393941524546147", "1478826497006109228", "8612731981660291670", "2463927979181474366",
   // 21 Des 2026: Grow Wings! (dua siluet "???"), dan "ADMIN ABUSE III" Roll for Cars yang jatuh di jam Update 2.5.
-  "5618896715250795087", "3639271688415347466", "8041330757414814296"]);
+  "5618896715250795087", "3639271688415347466", "8041330757414814296",
+  // 21 Des 2026: +1 Power Fruit Evolution, enam event Admin Abuse bergambar "???".
+  "8492673823284527764", "6843193076364739245", "5864557358899921505", "2566937269246231107", "8111220254260200079", "1187780252108194366"]);
 
 const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/banner-event.json");
 // Dua event dibuka di jam yang sama, dan yang ini cuma iklan bundle-nya: pakai banner event utamanya

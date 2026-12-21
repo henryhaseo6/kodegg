@@ -162,6 +162,23 @@ export const PENGUMUMAN_MANUAL = [
     teks: "UPDATE4: 10 lucky spins", kode: [{ code: "UPDATE4", reward: "10 Lucky Spins" }] },
   { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-19T22:41:00Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1583977480606195763", dariTeks: true,
     teks: "SPEAR: 5 class spins + 3 lucky spins", kode: [{ code: "SPEAR", reward: "5 Class Spins + 3 Lucky Spins" }] },
+  // +1 Power Fruit Evolution — #announcements dan #codes (ekspor pemilik situs 21 Des 2026). Tak ada batas waktu yang tertulis.
+  // SECRETCODE, WELCOME5000, dan POWER diposting ulang di #codes 8 Nov; yang dipakai pengumuman pertamanya. WORLD4 dan WORLD6
+  // di situs lain tidak tercantum di sini, jadi dibiarkan ikut aturan biasa.
+  { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-10-26T05:15:43Z", server: "+1 Power Fruit Evolution #announcements", url: "https://discord.com/channels/1562810587702886520/1562855408971022456/1564145482417307711", dariTeks: true,
+    teks: "`SECRETCODE` → Gold + 3 Seeds\n`WELCOME5000` → 5,000 Gold\n`POWER` → 7,500 Power", kode: [{ code: "SECRETCODE", reward: "Gold + 3 Seeds" }, { code: "WELCOME5000", reward: "5,000 Gold" }, { code: "POWER", reward: "7,500 Power" }] },
+  { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-10-31T14:06:57Z", server: "+1 Power Fruit Evolution #announcements", url: "https://discord.com/channels/1562810587702886520/1562855408971022456/1566091112299364384", dariTeks: true,
+    teks: "FREE CODES\nRedeem them at the bottom of the Shop!\n`WORLD2` · `SUMMON`", kode: [{ code: "WORLD2" }, { code: "SUMMON" }] },
+  { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-11-09T02:46:22Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1569181329642365051", dariTeks: true,
+    teks: "WORLD3\nSCROLLS\nSEEDS", kode: [{ code: "WORLD3" }, { code: "SCROLLS" }, { code: "SEEDS" }] },
+  { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-11-14T17:28:32Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1571215273388937337", dariTeks: true,
+    teks: "WORLD5\nGRANDLADY", kode: [{ code: "WORLD5" }, { code: "GRANDLADY" }] },
+  { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-11-21T20:06:32Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1573791747501199431", dariTeks: true,
+    teks: "SEATRIALS\nENDLESS\nAWAKENING", kode: [{ code: "SEATRIALS" }, { code: "ENDLESS" }, { code: "AWAKENING" }] },
+  { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-11-28T14:45:15Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1576247611932024832", dariTeks: true,
+    teks: "SETSAIL\nUNCHARTED\nMECHA", kode: [{ code: "SETSAIL" }, { code: "UNCHARTED" }, { code: "MECHA" }] },
+  { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-12-17T14:28:09Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1583128675099091158", dariTeks: true,
+    teks: "NEW CODES!\nWORLD10\n55KLIKES\nHAKIPACK", kode: [{ code: "WORLD10" }, { code: "55KLIKES" }, { code: "HAKIPACK" }] },
   // Grow Wings! — daftar 14 kode di #codes, terakhir diedit 20 Des 2026 14.35 UTC (ekspor pemilik situs 21 Des 2026). Hadiahnya dari
   // daftar itu; tanggalnya dari pengumuman kodenya sendiri. Lima kode tak punya pengumuman, tapi daftarnya urut waktu: dua di antara
   // WINGS5 (11 Des) dan SORRY83 (12 Des), tiga sebelum 50KLIKES56 (15 Des), jadi dipakai tanggal paling akhir yang mungkin.

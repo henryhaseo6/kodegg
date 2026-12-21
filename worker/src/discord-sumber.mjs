@@ -212,6 +212,10 @@ export const SERVER_RESMI = [
   // Towers of Fortune (21 Des 2026): #announcements menaut event Roblox 3011552919853073080 dan 8641710948771562141,
   // dua-duanya milik game ini di API Roblox (900 Pixels). Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1574899178876702750", game: "towers-of-fortune", platform: "roblox", server: "Towers of Fortune", invite: "https://discord.gg/YFQHd3Dhma" },
+  // +1 Power Fruit Evolution (21 Des 2026): isi dan jam #announcements cocok dengan event resminya di Roblox (World 5 +
+  // raid boss 14 Nov 14:30 UTC, Kaydo Hybrid 28 Nov 14:30 UTC), dan akun pengumumannya bernama sama dengan pemilik grup
+  // Power Fruits. Undangannya permanen, dicek lewat API undangan Discord.
+  { guildId: "1562810587702886520", game: "1-power-fruit-evolution", platform: "roblox", server: "+1 Power Fruit Evolution", invite: "https://discord.gg/NfSFApt3BY" },
   // Build an Army! (21 Des 2026): server studionya, Guff Inco. Tautan ini dipasang developer di Social Links halaman Roblox
   // gamenya ("JOIN FOR CODES!", screenshot pemilik situs), dan #announcements menaut place 85665362410523. Servernya juga
   // dipakai game mereka yang lain (Build a Snowman), jadi kode dari sini harus dicek milik game yang mana.
