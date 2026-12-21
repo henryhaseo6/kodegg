@@ -137,3 +137,19 @@ test("The Legend of Neverland: kode dan angka di catatan cocok dengan riwayat pe
   for (const k of ["OVERLORD", "OreRebe", "bclover"]) assert.equal(Math.round(tgl.find((x) => x.code === k).hari) <= 7, true, k);
   for (const p of c.panduan.daftar) assert.ok(/^https:\/\/docs\.google\.com\//.test(p.url) && p.id && p.en && p.oleh);
 });
+
+test("Whiteout Survival: kode dan angka di catatan cocok dengan riwayat pengumuman resmi", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const kode = pesanManual().filter((p) => p.game === "wos").map((p) => ({ ...p.kode[0], waktu: p.waktu })), ada = new Set(kode.map((k) => k.code));
+  const c = Object.fromEntries(semuaCatatan()).wos, n = (s) => (s.match(/\d+/g) ?? []).sort().join();
+  for (const l of ["id", "en"]) {
+    assert.match(c.ringkas[l], new RegExp(`\\b${kode.length}\\b`));
+    for (const b of c.angka[0].baris) for (const k of b[l].split(": ")[1].replace(/\.$/, "").split(", ")) assert.ok(ada.has(k), `${k} tak tercatat`);
+  }
+  // "biasanya hanya berlaku sekitar 4 hari"
+  const hari = kode.filter((k) => k.endsAt && k.waktu > "2025-12-21").map((k) => (Date.parse(k.endsAt) - Date.parse(k.waktu)) / 864e5).sort((a, b) => a - b);
+  assert.equal(Math.floor(hari[hari.length >> 1]), 4);
+  // Angka sama di dua bahasa (kecuali jam WIB/UTC di teks lepas).
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});

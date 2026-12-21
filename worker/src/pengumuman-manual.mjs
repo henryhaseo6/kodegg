@@ -46,6 +46,7 @@ import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
 import { RIWAYAT_AOTR } from "./riwayat-aotr.mjs";
 import { RIWAYAT_FISH_IT } from "./riwayat-fish-it.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
+import { RIWAYAT_WOS } from "./riwayat-wos.mjs";
 import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
@@ -106,7 +107,9 @@ export const PENGUMUMAN_MANUAL = [
   // (di channel pengumuman, postingan baru sampai ke pengikut sesudah adminnya menekan Publish).
   { game: "throw-an-egg-into-space", platform: "roblox", waktu: "2026-12-19T15:30:00Z", server: "Throw An Egg Into Space #「🆕」update-log", url: null, masihAktif: "2026-12-19T15:56:00Z", teks: "INFINITY UPDATE OUT NOW!\nCodes\n`METEOR` `70KLIKES`", dariTeks: true, kode: [{ code: "METEOR" }, { code: "70KLIKES" }] },
   // Whiteout Survival — #giftcodes, terbit sebelum Follow tersambung.
-  { game: "wos", platform: "mobile", waktu: "2026-12-16T03:45:00Z", server: "Whiteout Survival #🎁giftcodes", url: null, teks: "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/" },
+  { game: "wos", platform: "mobile", waktu: "2026-12-16T03:45:00Z", server: "Whiteout Survival #🎁giftcodes", url: "https://discord.com/channels/973157270554804264/973162050333327390/1582604510856089632", teks: "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/" },
+  // Sisanya (2022–2026): riwayat-wos.mjs.
+  ...RIWAYAT_WOS,
   // AFK Arena — #gift-code (di-Follow 17 Des 2026; dua pengumuman ini terbit
   // sebelumnya). Kodenya HANYA di banner, berlabel CLASSIC / COMPANIONS — dua
   // game KodeGG berbeda (afka / afkac). Thanksgiving: sumber pihak ketiga
