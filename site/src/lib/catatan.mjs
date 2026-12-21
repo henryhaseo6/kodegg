@@ -17,6 +17,7 @@ import projectDelta from "../catatan/project-delta.mjs";
 import ragdollSoccer from "../catatan/ragdoll-soccer.mjs";
 import restaurantTycoon3 from "../catatan/restaurant-tycoon-3.mjs";
 import aDustyTrip from "../catatan/a-dusty-trip.mjs";
+import shinobiOrigins from "../catatan/shinobi-origins.mjs";
 import stealAnAnimePack from "../catatan/steal-an-anime-pack.mjs";
 import throwAnEgg from "../catatan/throw-an-egg-into-space.mjs";
 import trenchDecay from "../catatan/trench-decay.mjs";
@@ -26,7 +27,7 @@ import voxelWars from "../catatan/voxel-wars.mjs";
 import wos from "../catatan/wos.mjs";
 import { semuaUbah, terapkanUbah } from "./panduan-ubah.mjs";
 
-const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars, wos };
+const CATATAN = { "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "fish-it": fishIt, grimwilds, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, "shinobi-origins": shinobiOrigins, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "trench-decay": trenchDecay, nikki, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars, wos };
 // Tulisan tangan + perubahan dari pengumuman developer yang ditempelkan bot (lib/panduan-ubah.mjs).
 const jadi = new Map();
 export const catatanGame = (id) => {
