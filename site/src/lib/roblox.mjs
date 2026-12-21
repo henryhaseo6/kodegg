@@ -360,7 +360,8 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       // Pengumuman ULANG sesudah kode itu hilang tetap menghidupkannya. Hilang massal dan kode yang
       // terlihat masih aktif sesudahnya: lib/hilang.mjs.
       const dicatatAktif = jenis === "aktif" || jenis === "ejaan-aktif";
-      const nasib = dicatatAktif ? "tampil" : nasibHilang(k, hilangPer[g]?.get(k.code.toLowerCase()), massal);
+      const lenyapnya = hilangPer[g]?.get(k.code.toLowerCase());
+      const nasib = dicatatAktif ? "tampil" : nasibHilang(k, lenyapnya, massal);
       if (nasib === "mati") continue;
       // Pengumuman >30 hari hanya mengonfirmasi kode yang sumber masih catat aktif, atau yang belum
       // lama ini terlihat di daftar aktif resmi.
@@ -368,7 +369,8 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(k.masihAktif ? { masihAktif: true } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
+      // Pengumumannya tak menyebut hadiah → yang pernah dicatat sumbernya sebelum kodenya lenyap.
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? lenyapnya?.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(k.masihAktif ? { masihAktif: true } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
     }
   }
   return { per, hapus };
