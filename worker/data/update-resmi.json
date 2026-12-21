@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T03:51:36.464Z",
+ "updatedAt": "2026-12-21T04:06:38.654Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3781,6 +3781,21 @@
   ],
   "wuwa": [
    {
+    "id": "1584418983778717867",
+    "waktu": "2026-12-21T03:24:46.594Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584411282113826868",
+    "jenis": "event",
+    "sampai": "2027-02-01",
+    "judul": {
+     "id": "Event Collab Resonator Convene Dreaming Upon the Moon",
+     "en": "Dreaming Upon the Moon Collab Resonator Convene"
+    },
+    "isi": {
+     "id": "Selama event, drop rate Lucy (bintang 5) serta Chixia, Mortefi, dan Lumi (bintang 4) dinaikkan. Event berlangsung hingga Version 4.0 Update, 1 Februari 2027 pukul 11:59 (server time).",
+     "en": "During the event, drop rates are boosted for 5-Star Resonator Lucy and 4-Star Resonators Chixia, Mortefi, and Lumi. The event lasts until the Version 4.0 Update, 1 February 2027 at 11:59 (server time)."
+    }
+   },
+   {
     "id": "1584415659381760152",
     "waktu": "2026-12-21T03:10:15.048Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584407626584948818",
@@ -4426,6 +4441,9 @@
   "1584415285899821097": "2191d69d8632",
   "1584414421047054349": "de4b5450aa45",
   "1584413263343394897": "971b243499da",
-  "1584415659381760152": "876f7317662b"
+  "1584415659381760152": "876f7317662b",
+  "1584419159385702557": "62ec0c7b0c39",
+  "1584418983778717867": "05255148e02d",
+  "1584420329634383147": "b21dde5d879d"
  }
 }

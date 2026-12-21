@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T03:01:29.590Z",
+  "updatedAt": "2026-12-21T04:02:04.778Z",
   "counts": {
-    "active": 54,
+    "active": 55,
     "archived": 200
   },
   "events": [
@@ -166,30 +166,6 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 3.3 Twitch Drops Event Now Live",
-        "id": "Event Twitch Drops Ver.3.3 sudah dibuka!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Watch streams, win Polychrome! Join the Twitch Drops event and unlock your viewer rewards! ▼ Event Rewards Watch for 15 mins in total >> Denny ×12,000 Watch for 30 mins in total >> Senior Investigator Log ×2 Watch for 45 mins in total >> W-",
-        "id": "Tonton siaran langsungnya dan menangkan Polychrome! Ayo ikuti event Twitch Drops untuk mendapatkan hadiah~ ▼ Hadiah Event Tonton total 15 menit >> Denny ×12.000 Tonton total 30 menit >> Senior Investigator Log ×2 Tonton total 45 menit >> W-"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/9aaa215d99240b580a037e6bde854285_6403381895697546238.jpeg",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2026-12-23T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628510"
     },
     {
       "game": "zzz",
@@ -495,30 +471,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
-        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
-      "startsAt": "2026-12-16T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-16T02:00:11.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47808675"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -541,6 +493,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47628511"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
+        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:11.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808675"
     },
     {
       "game": "gi",
@@ -673,6 +649,33 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://zenless.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": "Announcements",
+      "title": {
+        "en": "\"'En-Nah' Into Your Lap\" Event Details",
+        "id": "\"Ehn-Nah\" Jatuh dari Langit | Penjelasan Event"
+      },
+      "subtitle": {
+        "en": "\"'En-Nah' Into Your Lap\" Event Details",
+        "id": "\"Ehn-Nah\" Jatuh dari Langit | Penjelasan Event"
+      },
+      "desc": {
+        "en": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv. 5 , and unlock the Event feature in the Main Story Prologue \"The Hare and the Proxy\" Event Details During the \"'En-Nah' Into Your Lap\" event, players can log in for a total of 7 days to obtain Boopon ×10 !",
+        "id": "[Waktu Event] 2026/12/23 10:00 (waktu server) - 2027/01/12 03:59 (waktu server) [Syarat Partisipasi] Capai Inter-Knot Lv. 5 dan selesaikan Prolog Cerita Utama \"Kelinci dan Proxy\", serta buka fitur Event [Penjelasan Event] Selama event \"Ehn-Nah\" Jatuh dari Langit berlangsung, login total 7 hari untuk mendapatkan Boopon ×10 !"
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/bc59d22baa9dcab799c760d5d677b667_2717603250646503040_transformed.jpg",
+      "startsAt": "2026-12-23T02:00:00.000Z",
+      "endsAt": "2027-01-11T19:59:59.000Z",
+      "postedAt": "2026-12-21T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893013"
     },
     {
       "game": "zzz",
@@ -1072,6 +1075,33 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+        "id": "Event \"Stygian Onslaught\": Tantangan Ley Line yang Tidak Stabil"
+      },
+      "subtitle": {
+        "en": "Stygian Onslaught",
+        "id": "Stygian Onslaught"
+      },
+      "desc": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 Event Duration: 2026/12/23 10:00 - 2027/01/26 03:59 Disturbance Outbreak: 2026/12/23 10:00 - 2027/01/02 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete Archon Quest \"Perilous Trail\" first to get the best experience from this event. 〓Event Details〓 ● Challenge gameplay: You must select a difficulty first. After you enter a challenge, you must complete 3 phases, for a total of 3 time-limited battles. The challenge is considered complete once all opponents in all 3 battles are beaten. ● Difficulty: difficulty levels in ascending order are \"Normal,\" \"Advancing,\" \"Hard,\" \"Menacing,\" \"Fearless,\" and \"Dire.\" The higher the initial difficulty selected, the more restrictive the rules applied during the challenge, and the tougher enemies will be. From the \"Hard\" difficulty onward, you can only unlock the next difficulty by clearing the current one. ● \"Exalted Ones\": There can be a maximum of 16 \"Exalted Ones\" at any one time during the challenge. \"Exalted Ones\" will obtain buff effects; adding them to your party will help you complete the challenge. There can be a maximum of 16 \"Exalted Ones\" at any one time during the challenge, and their number is subject to change. Under the \"Dire\" difficulty, \"Exalted Ones\" no longer obtain buff effects. ● Disturbance Outbreak: In the first 10 days from when the challenge is available, the Ley Line disturbance will be in an \"Outbreak\" state. During the Disturbance Outbreak, players with Adventure Rank 45 and above can challenge stages at \"Hard\" difficulty onwards, and upon completing them, can consume Resin to earn the rewards from their chosen Domains of Blessing, while also accumulating Dire Prestige. Accumulate a certain amount of Dire Prestige to receive extra Artifact rewards and Dust of Enlightenment . After the Disturbance Outbreak ends, players will not be able to consume Resins to claim rewards from their selected Domain of Blessing. ● Completing a more difficult challenge will also let you obtain the rewards from the difficulties below that one. Rewards for \"Fearless\" and \"Dire\" difficulties can only be claimed upon completing the single-player challenge. ● Co-Op Mode: All difficulty levels support Co-Op Mode of up to 4 players. \"Normal,\" \"Advancing,\" and \"Hard\" difficulties support matchmaking or Co-Op Mode within the same world. \"Menacing,\" \"Fearless,\" and \"Dire\" difficulties only support Co-Op challenges within the same world.",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 Waktu Event: 2026/12/23 10:00 - 2027/01/26 03:59 Disturbance Outbreak: 2026/12/23 10:00 - 2027/01/02 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest Archon \"Jalur Berbahaya\" terlebih dahulu untuk pengalaman bermain yang lebih baik. 〓 Penjelasan Event 〓 ● Gameplay tantangan: Traveler harus memilih 1 tingkat kesulitan sebelum memasuki tantangan. Setelah memasuki tantangan, Traveler harus menyelesaikan 3 pertempuran dan mengalahkan semua musuh dalam batas waktu. Traveler akan dianggap berhasil setelah berhasil menyelesaikan ketiga tantangan. ● Tingkat kesulitan：Mulai dari \"Normal\", \"Lanjutan\", \"Sulit\", \"Mengancam\", \"Ekstra Sulit\", dan \"Ekstrem\". Semakin tinggi tingkat kesulitan yang dipilih, semakin banyak batasan yang ada dalam tantangannya, dan semakin kuat pula musuhnya. Mulai dari tingkat \"Sulit\", Traveler harus menyelesaikan tingkat kesulitan tersebut untuk membuka tingkat kesulitan berikutnya. ● \"Exalted One\": Dalam tantangan, maksimum 16 Karakter dapat menjadi \"Exalted One\" di saat yang sama. \"Exalted One\" bisa mendapatkan buff, jadi ayo tambahkan ke dalam party-mu untuk menyelesaikan tantangannya dengan lebih mudah. Maksimum bisa ada 16 \"Exalted One\" di saat yang sama dalam suatu tantangan, dan jumlahnya dapat berubah tergantung pada situasi. Dalam tingkat kesulitan \"Ekstrem\", \"Exalted One\" tidak akan mendapatkan buff. ● Disturbance Outbreak: Selama 10 hari setelah tantangan dibuka, Gangguan Ley Line akan berada di dalam status \"Outbreak\" Selama Disturbance Outbreak, pemain dengan Rank Adventure 45 ke atas dapat menantang tingkat kesulitan \"Sulit\" atau lebih tinggi, dan dapat menggunakan Original Resin untuk mengambil hadiah dari Domain of Blessing yang dipilih, serta mengakumulasi Dire Prestige. Akumulasi \"Dire Prestige\" hingga jumlah tertentu untuk mendapatkan hadiah Artefak tambahan dan Dust of Enlightenment . Setelah Disturbance Outbreak berakhir, Traveler tidak dapat mengonsumsi Original Resin lagi untuk mengambil hadiah dari Domain of Blessing yang dipilih. ● Pengambilan Hadiah: Menyelesaikan tantangan di tingkat kesulitan yang lebih tinggi juga akan memberikanmu semua hadiah dari tingkat kesulitan di bawahnya. Hadiah untuk tingkat kesulitan \"Ekstra Sulit\" dan \"Ekstrem\" hanya bisa diambil setelah menyelesaikan tantangan dalam Mode Solo. ● Mode Co-Op: Semua tingkat kesulitan mendukung Mode Co-Op 4 orang. Tingkat kesulitan \"Normal\", \"Lanjutan\", dan \"Sulit\" mendukung Mode Matchmaking atau Co-Op di dunia yang sama. Tingkat kesulitan \"Mengancam\", \"Ekstra Sulit\", dan \"Ekstrem\" hanya mendukung Mode Co-Op di dunia yang sama."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/40da7ab1ce17afd008e7a10c6ee6e67b_3372052251159312794_transformed.jpg",
+      "startsAt": "2026-12-23T02:00:00.000Z",
+      "endsAt": "2027-01-25T19:59:59.000Z",
+      "postedAt": "2026-12-21T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893012"
     },
     {
       "game": "gi",
