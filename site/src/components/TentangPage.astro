@@ -3,6 +3,7 @@
 // dan diperiksa, arti badge, dan cara melapor. SEMUA pernyataan di sini harus cocok dengan cara
 // kerja bot yang sebenarnya — kalau aturannya berubah, teks ini ikut diubah. Kita TIDAK mengetes
 // tiap kode di dalam game; jangan pernah menulis seolah-olah begitu.
+import Lencana from "./Lencana.astro";
 import Header from "./Header.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import Footer from "./Footer.astro";
@@ -29,9 +30,9 @@ const langkah = id
     ];
 
 const badge = [
-  { b: "VERIFIED", p: id ? "Dicatat sumber kode, dan juga dikonfirmasi situs editorial atau ditulis developer." : "Listed by a code source, and also confirmed by an editorial site or published by the developer." },
-  { b: id ? "DESKRIPSI RESMI" : "OFFICIAL DESC.", p: id ? "Ditulis developer di deskripsi gamenya di Roblox." : "Written by the developer in the game's Roblox description." },
-  { b: id ? "DISCORD RESMI" : "OFFICIAL DISCORD", p: id ? "Diumumkan developer di server Discord resminya." : "Announced by the developer on their official Discord server." },
+  { b: "Verified", l: "verified", p: id ? "Dicatat sumber kode, dan juga dikonfirmasi situs editorial atau ditulis developer." : "Listed by a code source, and also confirmed by an editorial site or published by the developer." },
+  { b: id ? "Resmi di Roblox" : "Official on Roblox", l: "roblox", p: id ? "Ditulis developer di deskripsi gamenya di Roblox, atau diumumkan di event resminya." : "Written by the developer in the game's Roblox description, or announced in its official event." },
+  { b: id ? "Discord resmi" : "Official Discord", l: "discord", p: id ? "Diumumkan developer di server Discord resminya." : "Announced by the developer on their official Discord server." },
   { b: tr("card.active"), p: id ? "Masih dicatat aktif oleh sumbernya, belum ada konfirmasi tambahan." : "Still listed as active by its source, with no extra confirmation yet." },
   { b: id ? "1 SUMBER" : "1 SOURCE", p: id ? "Baru dicatat satu sumber." : "Only one source lists it so far." },
   { b: tr("card.limit"), p: id ? "Jumlah pemain yang bisa menukarnya, seperti yang diumumkan developer." : "How many players can redeem it, as announced by the developer." },
@@ -95,7 +96,7 @@ const badge = [
     <dl class="tt-badge">
       {badge.map((x) => (
         <div>
-          <dt>{x.b}</dt>
+          <dt>{x.l && <Lencana jenis={x.l} diam />}{x.b}</dt>
           <dd>{x.p}</dd>
         </div>
       ))}
@@ -145,7 +146,7 @@ const badge = [
   .tt-badge { margin: 4px 0 10px; }
   .tt-badge div { display: grid; grid-template-columns: 170px 1fr; gap: 4px 16px; padding: 9px 0; }
   .tt-badge div + div { border-top: 1px solid var(--line); }
-  .tt-badge dt { font-family: var(--mono); font-size: 12px; font-weight: 700; line-height: 1.9; color: var(--txt); }
+  .tt-badge dt { display: flex; align-items: center; align-self: start; gap: 8px; font-family: var(--mono); font-size: 12px; font-weight: 700; line-height: 1.9; color: var(--txt); }
   .tt-badge dd { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.6; color: #b7c1cd; }
   @media (max-width: 640px) {
     .tt-langkah { grid-template-columns: 1fr; }

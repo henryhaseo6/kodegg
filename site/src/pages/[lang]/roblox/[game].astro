@@ -18,6 +18,7 @@ import CopyScript from "../../../components/CopyScript.astro";
 import CountdownScript from "../../../components/CountdownScript.astro";
 import ShareButton from "../../../components/ShareButton.astro";
 import SyaratRedeem from "../../../components/SyaratRedeem.astro";
+import Lencana from "../../../components/Lencana.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
@@ -333,7 +334,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
           </div>
           {g.redeemNote && semuaKode.length > 0 && <SyaratRedeem lang={lang} catatan={g.redeemNote} tempat="atas" />}
           {g.verifiedCount > 0 && (
-            <p class="gp-legend"><b>VERIFIED</b> {id ? "= kode juga dikonfirmasi aktif oleh situs editorial (cross-check) atau tertulis di deskripsi resmi game." : "= code also confirmed active by an editorial site (cross-check) or written in the game's official description."}</p>
+            <p class="gp-legend"><Lencana jenis="verified" diam /> {id ? "Verified = kode juga dikonfirmasi aktif oleh situs editorial (cross-check) atau tertulis di deskripsi resmi game." : "Verified = code also confirmed active by an editorial site (cross-check) or written in the game's official description."}</p>
           )}
           <div class="gp-sisa" data-sisa hidden>
             <span class="gp-lbl">{id ? "HADIAH YANG BELUM KAMU AMBIL" : "REWARDS YOU HAVEN'T CLAIMED"}</span>
