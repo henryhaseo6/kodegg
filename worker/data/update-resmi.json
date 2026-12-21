@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T04:06:38.654Z",
+ "updatedAt": "2026-12-21T04:21:30.584Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3781,6 +3781,21 @@
   ],
   "wuwa": [
    {
+    "id": "1584423631767740518",
+    "waktu": "2026-12-21T03:35:55.904Z",
+    "url": "https://discord.com/channels/963760374543450182/1464629301503594628/1584414089403441202",
+    "jenis": "jadwal",
+    "sampai": "2027-02-01",
+    "judul": {
+     "id": "Version 4.0 rilis 22 Desember 2026, maintenance mulai 21 Desember",
+     "en": "Version 4.0 releases 22 December 2026, maintenance from 21 December"
+    },
+    "isi": {
+     "id": "Maintenance berlangsung 21 Desember 2026 pukul 20:00 UTC hingga 22 Desember 2026 pukul 03:00 UTC. Patch Version 4.0 tersedia 22 Desember 2026 pukul 03:00 UTC hingga 1 Februari 2027 pukul 16:59 UTC.",
+     "en": "Maintenance runs from 21 December 2026 20:00 UTC to 22 December 2026 03:00 UTC. The Version 4.0 patch is available from 22 December 2026 03:00 UTC to 1 February 2027 16:59 UTC."
+    }
+   },
+   {
     "id": "1584418983778717867",
     "waktu": "2026-12-21T03:24:46.594Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584411282113826868",
@@ -4444,6 +4459,8 @@
   "1584415659381760152": "876f7317662b",
   "1584419159385702557": "62ec0c7b0c39",
   "1584418983778717867": "05255148e02d",
-  "1584420329634383147": "b21dde5d879d"
+  "1584420329634383147": "b21dde5d879d",
+  "1584424461950517335": "78f3754b1280",
+  "1584423631767740518": "5c6df26798bb"
  }
 }
