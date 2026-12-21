@@ -151,8 +151,10 @@ export function langkahRedeem(nama, howTo, standar, gameId = null) {
   // Sumber cuma menyebut tombol akhirnya ("Press Submit"): cara membuka kolom kodenya memakai langkah baku.
   const tanpaMenu = t.length === 1 && TOMBOL_AKHIR.test(t[0]);
   const buka = t[0];
-  const akhir = tanpaMenu || t.length > 1 ? t[t.length - 1] : null;
-  const tengah = t.slice(1, -1);
+  // "Codes" di urutan terakhir = tab yang dibuka, bukan tombol penutup: sumbernya menulis tombol Redeem di kalimat yang sama (Mechanic Legends).
+  const tabKode = !tanpaMenu && t.length > 1 && /^codes?$/i.test(t[t.length - 1]);
+  const akhir = !tabKode && (tanpaMenu || t.length > 1) ? t[t.length - 1] : null;
+  const tengah = t.slice(1, tabKode ? undefined : -1);
 
   const id = [`Jalankan ${nama} di Roblox dan tunggu sampai masuk sepenuhnya`];
   const en = [`Launch ${nama} on Roblox and wait until you are fully in-game`];

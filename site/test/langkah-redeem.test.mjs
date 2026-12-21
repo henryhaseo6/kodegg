@@ -33,3 +33,8 @@ test("tak ada halaman yang menyuruh membuka menu bernama gamenya sendiri", () =>
   const salah = Object.entries(games).filter(([id, g]) => g.howTo?.length && langkahRedeem(g.name, g.howTo, LANGKAH_STANDAR, id).en.some((x) => x.toLowerCase() === `open the menu via ${g.name}`.toLowerCase()));
   assert.deepEqual(salah.map(([id]) => id), []);
 });
+
+test("'Codes' di urutan terakhir itu tab yang dibuka, bukan tombol penutup", () => {
+  assert.deepEqual(isi("Mechanic Legends", ["To claim codes in Mechanics Legends, first click the Settings icon in the top left corner of the screen", "Next, click on the Codes tab in settings menu, type a code into the Enter code... field and click Redeem to claim it"]),
+    ["Buka menu lewat Settings", "Pilih Codes", "Tempel kodenya di kolom kode, lalu konfirmasi"]);
+});
