@@ -268,3 +268,17 @@ test("Operation Z-Day: 8 kode resmi ada di riwayat update, dan angkanya sama di 
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
+
+test("Pixel Zombie Arena: 7 kode resmi, enam di antaranya habis 1 Januari, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "pixel-zombie-arena", c = Object.fromEntries(semuaCatatan())[id], pesan = pesanManual().filter((p) => p.game === id);
+  const resmi = pesan.flatMap((p) => p.kode);
+  assert.equal(resmi.length, 7);
+  assert.equal(resmi.filter((k) => k.endsAt === "2027-01-01T00:00:00Z" || k.endsAt === "2027-01-01T00:00:00.000Z").length, 6);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.map((k) => k.code).sort());
+  for (const e of c.ejaan) assert.ok(resmi.some((k) => k.code === e.kode), e.kode);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+  for (const t of c.tabel) for (const r of t.data) assert.equal(r.length, t.kolom.id.length, r[0]);
+});
