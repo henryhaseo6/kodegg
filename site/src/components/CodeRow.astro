@@ -10,6 +10,7 @@
 import { t } from "../lib/i18n.mjs";
 import { dariEvent, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
 import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
+import { hadiahBerikon } from "../lib/ikon-hadiah.mjs";
 import { GAMES } from "../../../worker/src/games.mjs";
 
 // hideGame: kolom game disembunyikan (halaman per game). check: kolom centang
@@ -24,6 +25,8 @@ const tr = t(lang);
 const id = lang === "id";
 const gameHref = card.gameSlug ? `/${lang}/${gameBase}/${card.gameSlug}/` : null;
 const isClaim = !card.code && card.claimUrl;
+// Ikon item hanya di halaman per game (hideGame); di daftar campuran sudah ada ikon gamenya.
+const berikon = hideGame ? hadiahBerikon(card.game, card.reward) : null;
 
 const fmtDate = (iso) =>
   new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
@@ -154,7 +157,7 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
   </div>
 
   <div class="kr-rew">
-    {card.reward ? <span>{card.reward}</span> : <span class="kr-none">{tr("card.noReward")}</span>}
+    {berikon ? <span class="kr-item">{berikon.map((x) => (x.pemisah ? <i>{x.teks}</i> : <span>{x.ikon && <img src={x.ikon} width="22" height="22" loading="lazy" decoding="async" alt="" />}{x.teks}</span>))}</span> : card.reward ? <span>{card.reward}</span> : <span class="kr-none">{tr("card.noReward")}</span>}
     {
       card.regions?.length > 0 && (
         <span class="kr-region" title={id ? "Akun di server lain akan mendapat error saat menukar kode ini." : "Accounts on other servers will get an error with this code."}>
@@ -495,6 +498,11 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
+  /* Hadiah berikon: tiap item utuh di satu baris, pemisahnya tetap ada untuk pembaca layar & salin teks. */
+  .kr-rew > .kr-item:first-child { display: flex; flex-wrap: wrap; gap: 4px 12px; overflow: visible; }
+  .kr-item > span { display: inline-flex; align-items: center; gap: 5px; }
+  .kr-item img { flex: none; width: 22px; height: 22px; object-fit: contain; }
+  .kr-item > i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: pre; }
   .kr-none {
     color: var(--faint);
     font-style: italic;

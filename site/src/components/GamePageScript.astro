@@ -124,6 +124,8 @@ const ARCH_PAGE = archPage;
     const cnt = $("[data-done-count]");
     const sisa = $("[data-sisa]"), sisaT = $("[data-sisa-text]"), sisaN = $("[data-sisa-note]");
     const RE = /^(.+?)\s*×\s*([\d.,]+)$/;
+    let ikon = {};
+    try { ikon = JSON.parse(sisa?.dataset.ikon || "{}"); } catch {}
     function refresh() {
       let n = 0;
       const tot = new Map();
@@ -148,7 +150,17 @@ const ARCH_PAGE = archPage;
       if (!rows.length || (!bisa && n < rows.length)) { sisa.hidden = true; return; }
       sisa.hidden = false;
       const fmt = new Intl.NumberFormat(id ? "id-ID" : "en-GB");
-      sisaT.textContent = tot.size ? [...tot].map(([k, v]) => `${k} ×${fmt.format(v)}`).join(" · ") : (id ? "semua sudah kamu ambil" : "you've claimed them all");
+      sisaT.textContent = tot.size ? "" : (id ? "semua sudah kamu ambil" : "you've claimed them all");
+      // Ikon item (lib/ikon-hadiah.mjs) dititipkan halaman di data-ikon; tanpa itu teksnya sama seperti dulu.
+      const berikon = [...tot.keys()].some((k) => ikon[k]);
+      sisaT.classList.toggle("gp-its", berikon);
+      [...tot].forEach(([k, v], i) => {
+        if (i) sisaT.append(berikon ? " " : " · ");
+        const s = document.createElement("span");
+        if (ikon[k]) { const g = new Image(22, 22); g.src = ikon[k]; g.alt = ""; s.className = "gp-it"; s.append(g); }
+        s.append(`${k} ×${fmt.format(v)}`);
+        sisaT.append(s);
+      });
       sisaN.textContent = bebas
         ? (id ? `+ ${bebas} kode yang hadiahnya ditulis bebas oleh sumber (tidak ikut dijumlah)` : `+ ${bebas} code(s) whose reward text isn't itemised by the source (not counted)`)
         : (id ? "dijumlah dari hadiah tiap kode, apa adanya" : "summed from each code's reward, as listed");
