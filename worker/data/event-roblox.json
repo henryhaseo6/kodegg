@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:12:30.484Z",
+ "updatedAt": "2026-12-21T09:32:16.478Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -2154,6 +2154,14 @@
     "judul": "CHRISTMAS UPDATE",
     "mulai": "2026-12-21T20:00:45.961Z",
     "akhir": "2027-01-03T20:00:45.961Z"
+   }
+  ],
+  "pixel-zombie-arena": [
+   {
+    "id": "3250784192931431069",
+    "judul": "Christmas Tree Rush",
+    "mulai": "2026-12-25T00:00:00.000Z",
+    "akhir": "2027-01-01T00:00:00.000Z"
    }
   ],
   "plants-vs-brainrots": [

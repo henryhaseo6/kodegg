@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:12:30.482Z",
+ "updatedAt": "2026-12-21T09:32:16.476Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2428,6 +2428,21 @@
   ],
   "nte": [
    {
+    "id": "1584503700721057395",
+    "waktu": "2026-12-21T09:32:00.907Z",
+    "url": "https://nte.perfectworld.com/en/article/news/gamebroad/20261221/265724.html",
+    "jenis": "jadwal",
+    "sampai": "2026-12-23",
+    "judul": {
+     "id": "Pre-download PC Versi 1.6 dibuka, maintenance 23 Desember 2026",
+     "en": "PC pre-download for Version 1.6 open, maintenance on 23 December 2026"
+    },
+    "isi": {
+     "id": "Pre-download PC Versi 1.6 \"Crimson Vows and Final Bows\" berlangsung 21 Desember 2026 pukul 15:00 hingga 23 Desember 2026 pukul 05:59 (UTC+8). Maintenance 23 Desember 2026 pukul 06:00 hingga 11:00 (UTC+8) dengan kompensasi Annulith x300.",
+     "en": "PC pre-download for Version 1.6 \"Crimson Vows and Final Bows\" runs from 21 December 2026 15:00 to 23 December 2026 05:59 (UTC+8). Maintenance on 23 December 2026 from 06:00 to 11:00 (UTC+8) comes with Annulith x300 compensation."
+    }
+   },
+   {
     "id": "1584431755983724676",
     "waktu": "2026-12-21T04:37:58.041Z",
     "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584429701177417790",
@@ -3889,43 +3904,6 @@
   ],
   "wos": [
    {
-    "id": "1584476299785670760",
-    "waktu": "2026-12-21T07:37:56.744Z",
-    "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584474994220732477",
-    "jenis": "event",
-    "judul": {
-     "id": "Wintertide Celebration",
-     "en": "Wintertide Celebration"
-    },
-    "isi": {
-     "id": "Di Penguin Park, Ice Orb dijatuhkan ke papan untuk mendapat Penguin Coins, yang bisa ditukar di Penguin Shop dengan skin, Avatar Frames, dan hadiah lain.",
-     "en": "In Penguin Park, Ice Orbs are dropped onto a board to earn Penguin Coins, which can be redeemed at the Penguin Shop for skins, Avatar Frames and other rewards."
-    },
-    "rincian": {
-     "id": [
-      "Penguin Park: selesaikan misi event untuk mendapat Ice Orb, lalu jatuhkan lewat salah satu dari tiga penguin ke papan menuju salah satu dari tujuh exit; kumpulkan Fun Points untuk membuka milestone reward",
-      "Penguin Shop: tukar Penguin Coins dengan City Skins, March Skins, Avatar Frames, Nameplates, dan hadiah lain",
-      "Ice Bomb Frenzy: selesaikan Daily Missions untuk hadiah, dan bayar untuk membuka Epic rewards yang lebih besar",
-      "Lost Loot: ikuti petunjuk untuk menemukan barang tersembunyi dengan peluang mendapat Daybreak Island Decorations dan Lucky Hero Gear Chests",
-      "Chiefs of Wintertide: Hall of Chiefs bertema Wintertide Celebration; selesaikan tugas tiap stage untuk poin dan milestone reward, dan naikkan peringkat untuk hadiah teratas",
-      "Christmas Symphony: selesaikan objektif event untuk menyusun gambar dan mendapat hadiah",
-      "Top-up Benefits dan Holiday Greetings: Top-up Benefits memberi hadiah sesuai total top-up, termasuk March Skin bertema festival; Holiday Greetings memberi hadiah dasar tiap login, dan pass membuka hadiah tambahan",
-      "Find the Santa: Santa mengunjungi kota dengan hadiah, dan temukan dia untuk mengambil hadiah kejutan"
-     ],
-     "en": [
-      "Penguin Park: complete event missions to earn Ice Orbs, then drop one through one of the three penguins onto the board toward one of seven exits; collect Fun Points to unlock milestone rewards",
-      "Penguin Shop: redeem Penguin Coins for City Skins, March Skins, Avatar Frames, Nameplates and other rewards",
-      "Ice Bomb Frenzy: complete Daily Missions for rewards, and pay to unlock even greater Epic rewards",
-      "Lost Loot: follow the clues to find hidden items for a chance to earn Daybreak Island Decorations and Lucky Hero Gear Chests",
-      "Chiefs of Wintertide: a Wintertide Celebration-themed Hall of Chiefs; complete tasks in each stage for points and milestone rewards, and climb the rankings for the top prizes",
-      "Christmas Symphony: complete the event objectives to piece the picture together and earn rewards",
-      "Top-up Benefits and Holiday Greetings: Top-up Benefits gives rewards based on total top-ups, including a festival-themed March Skin; Holiday Greetings gives a basic reward for each daily login, and the pass unlocks more",
-      "Find the Santa: Santa visits your city with gifts, and finding him earns a surprise gift"
-     ]
-    },
-    "besar": true
-   },
-   {
     "id": "1584212798324346902",
     "waktu": "2026-12-20T13:37:56.280Z",
     "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584203201375371438",
@@ -4695,6 +4673,7 @@
   "1584495405687644161": "6aa00acfbf8c",
   "1584495442719146086": "4c37026d3ee4",
   "1583831360332844294": "6c7af6591ce1",
-  "1584495739621869853": "bea907c6677b"
+  "1584495739621869853": "bea907c6677b",
+  "1584503700721057395": "f9b2e165a72e"
  }
 }

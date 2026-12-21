@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:01:41.908Z",
+  "updatedAt": "2026-12-21T09:22:14.209Z",
   "counts": {
     "active": 59,
     "archived": 200
@@ -522,30 +522,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
-        "id": "[Hadiah Polychrome] Kolaborasi Zenless Zone Zero × Honkai: Star Rail Dimulai Ikuti Diskusi dan Menangkan Dekorasi Komentar"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "The Zenless Zone Zero × Honkai: Star Rail crossover is officially live! Log in to claim the limited S-Rank Agent Robin! The collab event \"Lost in a Theatrical Dream\" is now underway. Join Kafka and Robin to finish shooting the series \"Ere P",
-        "id": "Kolaborasi Zenless Zone Zero × Honkai: Star Rail resmi dimulai! Login untuk mendapatkan Agen Tier-S terbatas \"Robin\"! Event kolaborasi \"Tidak Ada Tempat untuk Mimpi\" telah dimulai. Proxy akan bekerja sama dengan Kafka dan Robin untuk menyel"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/f1819d879292170c666565a83f52856a_57460301821510716.png",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:08.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628511"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "type": "event",
@@ -568,6 +544,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47808675"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
+        "id": "[Hadiah Polychrome] Kolaborasi Zenless Zone Zero × Honkai: Star Rail Dimulai Ikuti Diskusi dan Menangkan Dekorasi Komentar"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "The Zenless Zone Zero × Honkai: Star Rail crossover is officially live! Log in to claim the limited S-Rank Agent Robin! The collab event \"Lost in a Theatrical Dream\" is now underway. Join Kafka and Robin to finish shooting the series \"Ere P",
+        "id": "Kolaborasi Zenless Zone Zero × Honkai: Star Rail resmi dimulai! Login untuk mendapatkan Agen Tier-S terbatas \"Robin\"! Event kolaborasi \"Tidak Ada Tempat untuk Mimpi\" telah dimulai. Proxy akan bekerja sama dengan Kafka dan Robin untuk menyel"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/f1819d879292170c666565a83f52856a_57460301821510716.png",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:08.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628511"
     },
     {
       "game": "gi",

@@ -23295,7 +23295,7 @@
   "alot": {
    "tulis": "alot",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-23",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "growth": {
@@ -40510,7 +40510,7 @@
   "alot": {
    "tulis": "ALOT",
    "pertama": 1785996161549,
-   "terakhir": "2026-10-23",
+   "terakhir": "2026-12-21",
    "n": 1,
    "awal": true
   },
@@ -49153,7 +49153,7 @@
   "hotkeys": {
    "tulis": "hotkeys",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "ingame": {
@@ -50731,7 +50731,7 @@
   "cooking": {
    "tulis": "Cooking",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-23",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "kawaii": {
@@ -52203,7 +52203,7 @@
   "themes": {
    "tulis": "themes",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "victories": {
@@ -59311,7 +59311,7 @@
   "hotkeys": {
    "tulis": "Hotkeys",
    "pertama": 1786028694473,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-21"
   },
   "shooting": {
    "tulis": "Shooting",
@@ -65509,7 +65509,7 @@
   "cooking": {
    "tulis": "cooking",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-23"
+   "terakhir": "2026-12-21"
   },
   "meals": {
    "tulis": "meals",
@@ -79460,7 +79460,7 @@
   "alot": {
    "tulis": "alot",
    "pertama": 1789049085498,
-   "terakhir": "2026-10-23"
+   "terakhir": "2026-12-21"
   },
   "procedurally": {
    "tulis": "procedurally",
@@ -92001,7 +92001,7 @@
   "hotkeys": {
    "tulis": "hotkeys",
    "pertama": 1792926270422,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-21"
   },
   "enact": {
    "tulis": "enact",
@@ -97826,7 +97826,7 @@
   "themes": {
    "tulis": "themes",
    "pertama": 1796115958774,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-21"
   },
   "already": {
    "tulis": "already",
@@ -108788,6 +108788,11 @@
    "tulis": "Chef",
    "pertama": 1796962012828,
    "terakhir": "2026-12-21"
+  },
+  "cooking": {
+   "tulis": "Cooking",
+   "pertama": 1797845504466,
+   "terakhir": "2026-12-21"
   }
  },
  "volleyball-spike-evolved": {
@@ -112153,6 +112158,11 @@
   "lighter": {
    "tulis": "lighter",
    "pertama": 1797795363678,
+   "terakhir": "2026-12-21"
+  },
+  "themes": {
+   "tulis": "themes",
+   "pertama": 1797845504466,
    "terakhir": "2026-12-21"
   }
  },

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:01:24.852Z",
+ "updatedAt": "2026-12-21T09:22:01.376Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -18,18 +18,18 @@
  ],
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
-  "1582830229150499087": "1584455254496518177",
+  "1582830229150499087": "1584498052159246456",
   "1583047144301006979": "1584443263929286679",
   "1583056298260439101": "1584467171075956756",
   "1583072703068373043": "1584394255844114507",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1584360662883238051",
+  "1583708059933614231": "1584499952187478098",
   "1583710403215630387": "1584407751403249677",
   "1583839939781599292": "1584457190289313854",
-  "1584088213268594859": "1584495326822400002",
+  "1584088213268594859": "1584500751160447097",
   "1584114733475438642": "1584495442719146086",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584487973557248145"
+  "1584487925129805874": "1584498021595615296"
  },
  "pesan": [
   {
@@ -6013,26 +6013,12 @@
    "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584474994220732477",
    "channelAsal": "Whiteout Survival #📱social_media_feed",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1165809559396508&set=a.244977714813035&type=3 Ice crystals sparkle and snowflakes swirl as the state gets ready for Wintertide Celebration! Come t Ice crystals sparkle and snowflakes swirl as the state",
    "ai": true,
-   "gambarSejak": "2026-12-21T07:52:33.369Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-21T07:58:26.033Z",
-    "gambar": 1,
-    "jejak": [
-     "WHITE&UT",
-     "SURVIVAL",
-     "Event",
-     "Preview"
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1584476670616666145",
@@ -6308,7 +6294,57 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!",
-   "ai": true
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584498021595615296",
+   "waktu": "2026-12-21T09:09:26.898000+00:00",
+   "jenis": "follow",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584498052159246456",
+   "waktu": "2026-12-21T09:09:34.185000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1584452467507077140",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2134891616359858209 Version 4.8 Update and Maintenance Notice Hello, Trailblazers! The Version 4.8 pre-installation will begin at 2026/12/21 14:00 (UTC+8). Trailblazers can download some resources in advance, allowing for faster game ac"
+  },
+  {
+   "id": "1584499952187478098",
+   "waktu": "2026-12-21T09:17:07.187000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490767651705044",
+   "channelAsal": "Anime Crusaders X #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!"
+  },
+  {
+   "id": "1584500751160447097",
+   "waktu": "2026-12-21T09:20:17.677000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584474994220732477",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584088213268594859",
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1165809559396508&set=a.244977714813035&type=3 Ice crystals sparkle and snowflakes swirl as the state gets ready for Wintertide Celebration! Come t Ice crystals sparkle and snowflakes swirl as the state",
+   "ai": true,
+   "gambarSejak": "2026-12-21T09:22:01.353Z"
   }
  ]
 }
