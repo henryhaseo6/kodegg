@@ -91,6 +91,22 @@ export const PENGUMUMAN_MANUAL = [
   ...RIWAYAT_VOLI,
   // Restaurant Tycoon 3 & 2: riwayat-ultraw.mjs.
   ...RIWAYAT_ULTRAW,
+  // Chop a Tree and Grow an Egg — #codes & #announcements (ekspor pemilik situs 21 Des 2026). Tak satu pun menulis batas
+  // waktu. Hadiah SANTA dari pengumuman 5 Des, yang menyebutnya bersama METEOR.
+  { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-11-30T14:21:37Z", server: "Chop a Tree and Grow an Egg #codes", url: "https://discord.com/channels/1576877261209206834/1576877913523888231/1576966439624122369", dariTeks: true,
+    teks: "Code: SANTA", kode: [{ code: "SANTA", reward: "x2 Strength + x2 Cash for 10 minutes + 25 Chocolate" }] },
+  { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-05T12:50:17Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1578755392748654693", dariTeks: true,
+    teks: "CODES\n`METEOR` (new!) and `SANTA` (still active!)\nx2 Strength + x2 Cash for 10 minutes + 25 Chocolate", kode: [{ code: "METEOR", reward: "x2 Strength + x2 Cash for 10 minutes + 25 Chocolate" }] },
+  { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-06T11:34:34Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1579098725656305718", dariTeks: true,
+    teks: "New code\n`200FRUITS` ➜ x2 Strength + x2 Cash for 10 min\nStill active: `SANTA` and `METEOR`", kode: [{ code: "200FRUITS", reward: "x2 Strength + x2 Cash for 10 minutes" }] },
+  { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-07T11:41:22Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1579462824676302888", dariTeks: true,
+    teks: "New code\nCHOCOTRADE → x2 Strength & x2 Cash\nSANTA, METEOR and 200FRUITS still work!\nType the codes at the bottom of the Shop", kode: [{ code: "CHOCOTRADE", reward: "x2 Strength + x2 Cash" }] },
+  { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-12T12:56:58Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1581293790658830357", dariTeks: true,
+    teks: "NEW CODE\n`GIANTEGG` → x2 Strength + x2 Cash for 10 minutes", kode: [{ code: "GIANTEGG", reward: "x2 Strength + x2 Cash for 10 minutes" }] },
+  { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-13T13:02:28Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1581657561894101173", dariTeks: true,
+    teks: "NEW CODE: BOB (x5 Strength + x2 Cash for 20 min)", kode: [{ code: "BOB", reward: "x5 Strength + x2 Cash for 20 minutes" }] },
+  { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-19T15:11:24Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1583864334776279042", dariTeks: true,
+    teks: "CODE: `CHRISTMAS` → x3 Strength + x3 Cash for 10 min!", kode: [{ code: "CHRISTMAS", reward: "x3 Strength + x3 Cash for 10 minutes" }] },
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.
