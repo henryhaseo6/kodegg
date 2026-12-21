@@ -113942,5 +113942,37 @@
    "pertama": 1797851137081,
    "terakhir": "2026-12-21"
   }
+ },
+ "chessbox": {
+  "pawn": {
+   "tulis": "pawn",
+   "pertama": 1797858334362,
+   "terakhir": "2026-12-21"
+  },
+  "pushing": {
+   "tulis": "pushing",
+   "pertama": 1797858334362,
+   "terakhir": "2026-12-21"
+  },
+  "tolerated": {
+   "tulis": "tolerated",
+   "pertama": 1797858334362,
+   "terakhir": "2026-12-21"
+  },
+  "chesspass": {
+   "tulis": "CHESSPASS",
+   "pertama": 1797858334362,
+   "terakhir": "2026-12-21"
+  },
+  "spectate": {
+   "tulis": "SPECTATE",
+   "pertama": 1797858334362,
+   "terakhir": "2026-12-21"
+  },
+  "noclip": {
+   "tulis": "NOCLIP",
+   "pertama": 1797858334362,
+   "terakhir": "2026-12-21"
+  }
  }
 }
