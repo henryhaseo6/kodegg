@@ -1674,7 +1674,7 @@ async function main() {
     };
   };
   const results = await mapLimit(entries, CONCURRENCY, proses);
-  {
+  try {
     // Calon yang ternyata punya kode di RoCodes/Den sudah masuk lewat jalur biasa di atas. Artikel yang waktu
     // terakhir dibaca tak memuat satu pun kode layak dibaca lagi hanya sesudah diubah (calon-ramai.json).
     const MEMO = resolve(dirname(OUT), "calon-ramai.json");
@@ -1689,7 +1689,7 @@ async function main() {
     masuk.forEach((r, i) => { if (r.ok) results.push(r); else if (artikel) memo[layak[i].uid] = artikel.get(layak[i].id)?.at ?? 0; });
     await writeFile(MEMO, JSON.stringify(memo));
     console.log(`[ramai] ${ramai.calon.length} game ramai di luar katalog · ${ramai.calon.filter((c) => artikel?.has(c.id)).length} punya artikel Beebom · ${masuk.filter((r) => r.ok).length} masuk${ramai.dilewati.length ? ` · slug bentrok/kosong: ${ramai.dilewati.map((c) => c.name).join(", ")}` : ""}`);
-  }
+  } catch (e) { console.log(`[ramai] dilewati: ${e.message}`); }
 
   const freshActive = [];
   const freshArchive = [];

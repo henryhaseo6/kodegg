@@ -31,7 +31,7 @@ export function sasaranUI(howTo = [], nama = "") {
     const tuts = s.match(/\b(?:press|hit|tap)\s+(?:the\s+)?["“']?([A-Z])["”']?(?:\s+key)?\s+to\s+open\b/i);
     if (tuts && tuts[1] === tuts[1].toUpperCase()) { out.push(`[${tuts[1]}]`); continue; }
     // Tombol keyboard untuk hal lain ("Press V to activate your cursor", "Press E to talk to him"): bukan menu.
-    if (/\b(?:press|hit|tap)\s+(?:the\s+)?["“']?[A-Z]["”']?(?:\s+key)?\s+to\s/.test(s)) continue;
+    if (/\b(?:[Pp]ress|[Hh]it|[Tt]ap)\s+(?:the\s+)?["“']?[A-Z]["”']?(?:\s+key)?\s+to\s/.test(s)) continue;
     // Kalau tak ada kutip, ambil frasa setelah verba aksi.
     const m = s.match(/\b(?:click|press|tap|open|select|hit)\s+(?:on\s+)?(?:the\s+)?([A-Za-z0-9 '/-]{2,34}?)(?:\s+(?:button|icon|tab|menu|box))?(?:\s+(?:at|on|in|inside|within|from|located|to\s+(?:claim|collect|receive|get|redeem|open|obtain|unlock))\b|[,.]|$)/i);
     if (m) out.push(m[1].trim());
