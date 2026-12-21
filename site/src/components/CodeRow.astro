@@ -659,14 +659,29 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     .kr-head {
       display: none;
     }
+    /* Badge punya baris sendiri: di samping nama game, empat badge (BARU + KUOTA
+       + VERIFIED + DISCORD RESMI) menghabiskan kolom kiri, nama gamenya hilang
+       dan kodenya patah per dua huruf. Kolom ketiga: tanggal boleh melebar ke
+       kiri tanpa mempersempit kolom kode. */
     .kr {
-      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-columns: minmax(0, 1fr) auto auto;
       grid-template-areas:
-        "game st"
-        "code act"
-        "rew rew";
+        "game when when"
+        "badges badges badges"
+        "code code act"
+        "rew rew rew";
       gap: 6px 10px;
       padding: 12px 14px;
+    }
+    .kr:not(.kr-g0) .kr-st {
+      display: contents;
+    }
+    .kr:not(.kr-g0) .kr-badges {
+      grid-area: badges;
+    }
+    .kr:not(.kr-g0) .kr-when {
+      grid-area: when;
+      text-align: right;
     }
     .kr-game {
       grid-area: game;
@@ -677,9 +692,8 @@ const status = (card.dariDeskripsi || card.dariDiscord) && !card.terkonfirmasi &
     .kr-rew {
       grid-area: rew;
     }
-    .kr-st {
+    .kr.kr-g0 .kr-st {
       grid-area: st;
-      align-items: flex-end;
     }
     .kr-act {
       grid-area: act;
