@@ -24,7 +24,7 @@ export default {
   },
   gambarMilik: "nεхus",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-21T16:35:00Z",
+  diperbarui: "2026-12-21T17:46:00Z",
   ringkas: t(
     "Blind But Dangerous adalah game petak umpet di Roblox dari grup nεхus. Satu pemain menjadi Blind Man yang bersenjata tapi matanya tertutup, jadi ia berburu lewat suara. Pemain lain menjadi Hider dan harus diam. Satu server berisi paling banyak 8 pemain. Gamenya rilis 22 Oktober 2026 dan sudah dikunjungi lebih dari 10 juta kali. Kodenya memberi tix, mata uang yang dulu bernama coins.",
     "Blind But Dangerous is a Roblox hide and seek game by the nεхus group. One player is the Blind Man, armed but blindfolded, who hunts by sound. Everyone else is a Hider and has to stay quiet. A server holds up to 8 players. The game was released on 22 October 2026 and has passed 10 million visits. Its codes give tix, the currency that used to be called coins.",
@@ -143,8 +143,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa kode like yang berlaku sekarang?", "Developer membuat kode like otomatis: satu kode baru tiap 500 like, dan yang lama langsung mati. Lihat jumlah like di halaman Roblox-nya, bulatkan ke bawah ke kelipatan 500, lalu tambahkan LIKES. Contoh dari developer: 4KLIKES dan 4500LIKES. Pada 21 Desember like-nya 29.679, jadi menurut pola itu kodenya 29500LIKES. Kami belum mencobanya di dalam game."],
-      en: ["Which like code works right now?", "Like codes are automatic: a new one arrives every 500 likes and the previous one expires. Check the like count on the Roblox page, round it down to the nearest 500, then add LIKES. The developer's own examples are 4KLIKES and 4500LIKES. On 21 December the game had 29,679 likes, so by that pattern the code is 29500LIKES. We have not tried it in game."],
+      id: ["Bagaimana cara tahu kode like yang berlaku?", "Developer membuat kode like otomatis: satu kode baru tiap 500 like, dan yang lama langsung mati. Halaman Roblox-nya hanya menulis angka singkat seperti 29K+, jadi buka di komputer dan arahkan kursor ke angka itu untuk melihat jumlah lengkapnya. Bulatkan ke bawah ke kelipatan 500, lalu tambahkan LIKES. Kalau hasilnya ribuan bulat, tulis dengan K. Contoh dari developer: 4KLIKES dan 4500LIKES."],
+      en: ["How do you find the like code that works?", "Like codes are automatic: a new one arrives every 500 likes and the previous one expires. The Roblox page only shows a short number such as 29K+, so open it on a computer and hover over it to see the full count. Round that down to the nearest 500, then add LIKES. Write even thousands with a K. The developer's own examples are 4KLIKES and 4500LIKES."],
     },
     {
       id: ["Apa saja yang bisa membuatmu kena ban?", "Bekerja sama dengan Blind Man, termasuk memberi tahu posisi Hider lewat Discord atau setelah kamu mati. Bersikap sangat toxic atau mengganggu pemain lain juga dilarang. Begitu juga memulai votekick tanpa alasan, memakai bug, serta memakai macro atau auto-clicker untuk AFK. Untuk AFK, pakai AFK Servers yang resmi."],

@@ -11,6 +11,7 @@ import CodeRow from "../../../components/CodeRow.astro";
 import VoteScript from "../../../components/VoteScript.astro";
 import LaporKode from "../../../components/LaporKode.astro";
 import KodeDeskripsi from "../../../components/KodeDeskripsi.astro";
+import KodeLike from "../../../components/KodeLike.astro";
 import { undanganResmi } from "../../../../../worker/src/discord-sumber.mjs";
 import GamePageScript from "../../../components/GamePageScript.astro";
 import "../../../styles/gamepage.css";
@@ -27,6 +28,7 @@ import TabGame from "../../../components/TabGame.astro";
 import { punyaHalaman, riwayatGame, subGame } from "../../../lib/halaman-game.mjs";
 import { loadUpdateGame } from "../../../lib/update-resmi.mjs";
 import { loadJadwal } from "../../../lib/event-roblox.mjs";
+import { loadKodeLike } from "../../../lib/kode-like.mjs";
 import { catatanGame } from "../../../lib/catatan.mjs";
 import { namaSumber, namaPengumuman } from "../../../lib/nama-sumber.mjs";
 import RelatedGames from "../../../components/RelatedGames.astro";
@@ -63,6 +65,7 @@ const semuaKode = [...resmi, ...lain].filter((c) => c.code);
 const catatan = g.hilangSejak ? null : catatanGame(g.id);
 const updateResmi = g.hilangSejak ? [] : await loadUpdateGame(g.id, catatan);
 const jadwalEvent = g.hilangSejak ? [] : await loadJadwal(g.id);
+const kodeLike = g.hilangSejak ? null : await loadKodeLike(g.id, semuaKode);
 // Halaman /update/ dan /panduan/ game ini (lib/halaman-game.mjs), null = tak punya.
 const riwayat = catatan && punyaHalaman(g.id) ? await riwayatGame(g.id) : null;
 // Statistik memakai kode yang sama dengan daftar di atas. Kode yang cuma ada di Discord/deskripsi
@@ -342,6 +345,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             <span class="gp-sisa-note" data-sisa-note></span>
           </div>
           <KodeDeskripsi lang={lang} kode={resmi} nama={g.name} url={g.urlDeskripsi} discord={undanganResmi(g.id)} />
+          {kodeLike && <KodeLike lang={lang} data={kodeLike} />}
           {lain.length > 0 ? (
             <>
               {resmi.length > 0 && (
