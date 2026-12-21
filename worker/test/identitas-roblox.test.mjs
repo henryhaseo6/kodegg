@@ -139,3 +139,14 @@ test("kode game lain dikenali dari sumbernya", () => {
   assert.ok(!kodeSumberLain({ sources: ["RoCodes.gg", "Roblox Den"] }, "Roblox Den"));
   assert.ok(!kodeSumberLain({ source: "RoCodes.gg" }, "Roblox Den"));
 });
+
+test("Roblox tak menjawab: putusan lama tentang halaman Den dipertahankan (Build an Army!, 21 Des 2026)", async () => {
+  const lama = { universeId: 10777341527, placeId: 85665362410523, rootPlaceId: 85665362410523, denLain: 10569834961 };
+  const o = { uid: 10777341527, uidRo: 10777341527, lama, placeDen: 124537469746086, sama: () => false, pemain: async () => ({}), resolveUniverse: async () => null };
+  assert.deepEqual(await periksaDen(o), { uid: 10777341527, denLain: 10569834961, roLain: null });
+  // Belum pernah diputus, atau game tersimpannya sudah lain: tetap tak mengubah apa pun.
+  assert.equal((await periksaDen({ ...o, lama: { ...lama, denLain: undefined } })).denLain, null);
+  assert.equal((await periksaDen({ ...o, lama: { ...lama, universeId: 5 } })).denLain, null);
+  // Begitu Roblox menjawab bahwa halamannya memang milik game ini, putusan lamanya gugur.
+  assert.equal((await periksaDen({ ...o, resolveUniverse: async () => 10777341527 })).denLain, null);
+});
