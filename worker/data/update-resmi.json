@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:11:33.277Z",
+ "updatedAt": "2026-12-21T17:51:36.279Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -507,6 +507,36 @@
    }
   ],
   "attack-on-titan-revolution": [
+   {
+    "id": "1584628658633445537",
+    "waktu": "2026-12-21T17:44:18.981Z",
+    "url": "https://discord.com/channels/1035306790222561414/1156739290374619157/1584627592382775418",
+    "jenis": "update",
+    "judul": {
+     "id": "Perubahan Waves",
+     "en": "Wave Changes"
+    },
+    "isi": {
+     "id": "Shard sekarang paling banyak didapat dari milestone tiap 5 wave sampai wave 100, bukan dari Gold di akhir run.",
+     "en": "Shards now mostly come from milestones every 5 waves up to wave 100, instead of Gold at the end of a run."
+    },
+    "rincian": {
+     "id": [
+      "Market: peluang cosmetic Epic+ muncul di Market \"Waves\" naik",
+      "Milestone: Shards diberikan tiap 5 wave sampai wave 100, setelah wave selesai",
+      "Gold ke Shards: rasio perubahan di akhir run diturunkan",
+      "Gem: hadiah tidak berubah",
+      "Tim: semua anggota tim mendapat Shards yang kurang lebih sama"
+     ],
+     "en": [
+      "Market: the chance of any Epic+ cosmetic showing up in the \"Waves\" Market is higher",
+      "Milestones: Shards are given every 5 waves up to wave 100, after clearing the wave",
+      "Gold to Shards: the rate at the end of a run is lowered",
+      "Gems: rewards are unchanged",
+      "Teams: everyone in a team earns about the same amount of Shards"
+     ]
+    }
+   },
    {
     "id": "1584006218790338633",
     "waktu": "2026-12-19T19:45:06.721Z",
@@ -4815,6 +4845,7 @@
   "1583484013359138724": "32c093d31e7a",
   "1584616682034143055": "1a9d0f8517a4",
   "1584617384763727905": "5fb57624fab3",
-  "1584617558810566791": "3f5c4696f5fb"
+  "1584617558810566791": "3f5c4696f5fb",
+  "1584628658633445537": "6ce39a00715f"
  }
 }
