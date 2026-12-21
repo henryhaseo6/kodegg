@@ -13,6 +13,11 @@ test("menjalankan gamenya bukan menu, dan ekor kalimat tak ikut jadi nama tombol
   assert.deepEqual(isi("Car Dealership Tycoon", ["Open Car Dealership Tycoon on Roblox.", "Tap the Settings button.", "Press the Plus button."]), ["Buka menu lewat Settings", "Tempel kodenya, lalu tekan Plus"]);
 });
 
+test("tombol yang disertai alasannya, dan tombol keyboard yang bukan pembuka menu", () => {
+  assert.deepEqual(isi("Bike Engine", ["Launch Bike Engine on Roblox.", "Click the CODES button in the bottom-right corner.", "Click REDEEM to collect your Cash."]), ["Buka menu lewat CODES", "Tempel kodenya, lalu tekan REDEEM"]);
+  assert.deepEqual(isi("Half Punch", ["Press V to activate your cursor.", "Click the Settings button at the top of the screen.", "Click the Redeem button to claim your rewards."]), ["Buka menu lewat Settings", "Tempel kodenya, lalu tekan Redeem"]);
+});
+
 test("sumber yang cuma menyebut tombol akhir memakai langkah baku untuk membuka kolom kode", () => {
   assert.deepEqual(isi("IT GIRL", ["Open IT GIRL on Roblox.", "Press Redeem to claim the reward."]), [LANGKAH_STANDAR.id[1], "Tempel kodenya, lalu tekan Redeem"]);
 });

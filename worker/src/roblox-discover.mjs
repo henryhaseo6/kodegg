@@ -236,8 +236,8 @@ export function inferGenres(name, slug = "") {
  * salah satu / keduanya) → dua primary saling melengkapi coverage.
  * @returns {Promise<{rocodesSlug:string|null, denSlug:string|null, name:string, universeId:number, players:number}[]>}
  */
-export async function discoverPopularWithCodes() {
-  const [top, roset, denset, featured] = await Promise.all([discoverTopGames(), fetchRoCodesSlugs(), fetchRobloxDenSlugs(), fetchRoCodesFeatured()]);
+export async function discoverPopularWithCodes(top) {
+  const [roset, denset, featured] = await Promise.all([fetchRoCodesSlugs(), fetchRobloxDenSlugs(), fetchRoCodesFeatured()]);
   const out = [];
   const seen = new Set();
   // 1) UNGGULAN RoCodes DULU (slug persis dari homepage) → jaminan game teramai

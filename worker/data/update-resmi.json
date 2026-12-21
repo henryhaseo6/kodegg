@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T04:51:29.503Z",
+ "updatedAt": "2026-12-21T05:41:48.116Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3912,6 +3912,38 @@
      "en": "After the Version 4.0 update, Endstate Matrix will enter its third Challenge Cycle, Nightmare's End, with updated challenge rules and rewards."
     }
    }
+  ],
+  "zzz": [
+   {
+    "id": "1584443263794810943",
+    "waktu": "2026-12-21T04:33:28.047Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1584428568740499613",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Event 'Operation Maximum Decibels' dimulai 23 Desember 2026",
+     "en": "Event 'Operation Maximum Decibels' starts 23 December 2026"
+    },
+    "isi": {
+     "id": "Syarat: Inter-Knot Lv. 20 dan menyelesaikan Main Story Chapter 1 - Intermission. Berlangsung 23 Desember 2026 10:00 sampai 12 Januari 2027 03:59 (waktu server). Lagu baru terbuka tiap hari; event memberi Polychromes, Boopons, dan material upgrade.",
+     "en": "Requires Inter-Knot Lv. 20 and completing Main Story Chapter 1 - Intermission. Runs 23 December 2026 10:00 to 12 January 2027 03:59 (server time). New songs unlock daily; rewards include Polychromes, Boopons, and upgrade materials."
+    }
+   },
+   {
+    "id": "1584443262868000793",
+    "waktu": "2026-12-21T04:03:15.879Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1584420967957004360",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Event 'En-Nah' Into Your Lap: login total 7 hari untuk Boopon ×10",
+     "en": "'En-Nah' Into Your Lap event: log in for a total of 7 days for Boopon ×10"
+    },
+    "isi": {
+     "id": "Event berlangsung 23 Desember 2026 pukul 10:00 (waktu server) hingga 12 Januari 2027 pukul 03:59 (waktu server). Syaratnya mencapai Inter-Knot Lv. 5 dan membuka fitur Event lewat Main Story Prologue 'The Hare and the Proxy'. Pemain yang login total 7 hari mendapat Boopon ×10.",
+     "en": "The event runs from 23 December 2026 10:00 (server time) to 12 January 2027 03:59 (server time). Requirements: reach Inter-Knot Lv. 5 and unlock the Event feature in the Main Story Prologue 'The Hare and the Proxy'. Players who log in for a total of 7 days receive Boopon ×10."
+    }
+   }
   ]
  },
  "kodeNyasar": [],
@@ -4480,6 +4512,9 @@
   "1584430270948315297": "d86a5cae8b6a",
   "1584430357158301821": "0ca553bd99d4",
   "1584431755983724676": "f433993ea02c",
-  "1584430679683371058": "49d4a42359c1"
+  "1584430679683371058": "49d4a42359c1",
+  "1584443262868000793": "17076f14413b",
+  "1584443263929286679": "52977636e0fb",
+  "1584443263794810943": "8b0ed217df9c"
  }
 }

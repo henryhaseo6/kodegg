@@ -167,9 +167,10 @@ const kunciProbe = (k) => String(k).toLowerCase().replace(/^[-_!]+|[-_!]+$/g, ""
  *   2. arsip probe deskripsi (mengamati sejak 6 Agu 2026) — token yang sudah
  *      ada saat probe mulai dicap `awal`: tanggal persisnya tak diketahui, jadi
  *      ditandai `sebelum` ("sudah ada sejak sebelum <tanggal>");
- *   3. waktu versi deskripsi yang sedang dibaca.
+ *   3. waktu versi deskripsi yang sedang dibaca. Versi PERTAMA yang kita lihat (game baru masuk katalog)
+ *      ditandai `sebelum` juga: kodenya bisa berumur berbulan-bulan, jadi tanpa BARU dan video kode baru.
  */
-function sejakKode({ kode, lama, probeGame, probeMulai, versiSejak }) {
+function sejakKode({ kode, lama, probeGame, probeMulai, versiSejak, versiAwal = false }) {
   const dulu = (lama ?? []).find((x) => x.kode === kode);
   if (dulu) return { sejak: dulu.sejak, ...(dulu.sebelum ? { sebelum: true } : {}) };
   const p = probeGame?.[kunciProbe(kode)];
@@ -180,7 +181,7 @@ function sejakKode({ kode, lama, probeGame, probeMulai, versiSejak }) {
       if (iso < versiSejak) return { sejak: iso };
     }
   }
-  return { sejak: versiSejak };
+  return { sejak: versiSejak, ...(versiAwal ? { sebelum: true } : {}) };
 }
 
 const KUTIP = /^(.{0,40}?)["“'‘`]([^"“”'‘’`]{1,50})["”'’`](.*)$/u;
@@ -321,7 +322,7 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
       versi: v.sejak,
       kode: kode.map((k) => ({
         kode: k,
-        ...sejakKode({ kode: k, lama, probeGame: probe?.[g], probeMulai: probe?._mulai, versiSejak: v.sejak }),
+        ...sejakKode({ kode: k, lama, probeGame: probe?.[g], probeMulai: probe?._mulai, versiSejak: v.sejak, versiAwal: v.awal === true }),
         ...(hadiahDari.has(k) ? { hadiah: hadiahDari.get(k) } : {}),
       })),
       // Alasan AI ikut disimpan hanya bila ada yang ragu: isi email "cek manual" (alarm-deskripsi.mjs).

@@ -9,8 +9,13 @@
 // (union <strong>/<code>/<td>): token ter-bold yang bukan kode tak akan cocok dg
 // key RoCodes → aman. Lebih banyak sumber = lebih banyak kode terkonfirmasi.
 //
+// Halaman yang sama juga dibaca KETAT (kode-editorial.mjs → `ketat`), untuk kode yang
+// belum ada di RoCodes/Den: di situ tak ada irisan yang menyaring salah baca.
+//
 // Menambah situs: tambah entri di SITES (name + url(slug)). Slug = slug game
 // Roblox (mis. "blox-fruits"); tiap situs menyusun path-nya sendiri.
+
+import { bacaKetat, langkahEditorial } from "../kode-editorial.mjs";
 
 const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 const CODE_RE = /^[A-Za-z0-9_!.\- ]{3,60}$/; // maks 60 = KODE_MAKS
@@ -118,23 +123,26 @@ const SITES = [
 
 /**
  * Kode AKTIF & EXPIRED menurut situs editorial untuk 1 game.
- * @returns {Promise<{set:Set<string>, bySite:{name:string,set:Set<string>}[], expiredSet:Set<string>}>}
+ * @returns {Promise<{set:Set<string>, bySite:{name:string,set:Set<string>}[], expiredSet:Set<string>, ketat:{name:string,url:string,aktif:{code:string,reward:string|null}[],mati:string[]}[]}>}
  *   set = gabungan kode aktif (lowercase); bySite = per-situs (atribusi Verified);
- *   expiredSet = gabungan kode yg dilisting kadaluarsa (suara expiry).
+ *   expiredSet = gabungan kode yg dilisting kadaluarsa (suara expiry);
+ *   ketat = hasil baca ketat per situs, bahan kode yang hanya ada di situs editorial.
  */
 export async function crossCheckActive(slug) {
   const set = new Set();
   const expiredSet = new Set();
   const bySite = [];
+  const ketat = new Array(SITES.length);
   await Promise.all(
-    SITES.map(async (site) => {
+    SITES.map(async (site, i) => {
       try {
         // `urls` = beberapa calon alamat (lihat Techwiser); yang pertama berhasil dipakai.
-        let html = null;
+        let html = null, url = null;
         for (const u of site.urls ? site.urls(slug) : [site.url(slug)]) {
-          try { html = await fetchHtml(u); break; } catch { /* calon berikutnya */ }
+          try { html = await fetchHtml(u); url = u; break; } catch { /* calon berikutnya */ }
         }
         if (html == null) return;
+        ketat[i] = { name: site.name, url, ...bacaKetat(html), ...(site.name === "Beebom" ? { langkah: langkahEditorial(html) } : {}) }; // urutan SITES tetap: hadiah situs pertama yang dipakai
         const codes = (site.extract ?? activeCodes)(html);
         if (codes.size) {
           for (const c of codes) set.add(c);
@@ -146,7 +154,7 @@ export async function crossCheckActive(slug) {
       }
     }),
   );
-  return { set, bySite, expiredSet };
+  return { set, bySite, expiredSet, ketat: ketat.filter(Boolean) };
 }
 
 // Untuk uji & pengukuran (tanpa jaringan).

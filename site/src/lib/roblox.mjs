@@ -259,6 +259,9 @@ const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => 
 // sama persis, beda huruf besar/kecil/tanda baca, atau disingkat sumber
 // (kodeMirip). Kode yang sudah diarsip sumber (golongan "arsip") tak masuk:
 // arsip tetap diputuskan sumber, deskripsi pengembang sering basi.
+// Arsip tanpa vonis sumber mana pun, jadi tak menyembunyikan kode yang developer tulis: "hilang" (lihat di
+// bawah), dan kode yang cuma ada di situs editorial lalu tak pernah dicatat sumber lain selama 7 hari.
+const bukanVonis = (c) => c.expiredBy === "hilang" || (c.editorial === true && c.expiredBy === "cek-mandek");
 const olahDeskripsi = memoOnFiles(DESK, async () => {
   const per = Object.create(null);
   const hapus = Object.create(null); // kode yang DIHAPUS pengembang dari deskripsinya → arsip
@@ -282,8 +285,8 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
   // Dipakai kode Discord di bawah, bukan kode deskripsi.
   const hilangPer = Object.create(null);
   for (const c of await readRobloxArchive()) {
-    if (c.expiredBy !== "hilang") (arsipPer[c.game] ??= []).push(c.code);
-    else (hilangPer[c.game] ??= new Map()).set(String(c.code).toLowerCase(), Date.parse(c.hilangSejak ?? c.expiredAt ?? "") || 0);
+    if (!bukanVonis(c)) (arsipPer[c.game] ??= []).push(c.code);
+    else if (c.expiredBy === "hilang") (hilangPer[c.game] ??= new Map()).set(String(c.code).toLowerCase(), Date.parse(c.hilangSejak ?? c.expiredAt ?? "") || 0);
   }
   for (const [g, h] of Object.entries(ai?.hasil ?? {})) {
     const teks = terkini?.game?.[g]?.teks;
@@ -366,6 +369,19 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
 const bacaDeskripsi = async () => (await olahDeskripsi()).per;
 /** Semua kode resmi dari deskripsi per game (dipakai indeks Cari Cepat & halaman game). */
 export const kodeDeskripsiPerGame = bacaDeskripsi;
+
+// Jumlah kode aktif per game, sama dengan yang tertulis di halamannya: kode dari sumber ditambah kode yang
+// hanya ditulis developer. Tanpa yang kedua, game yang kodenya cuma ada di deskripsi resmi (Build an Army)
+// tampil "0 kode" di daftar game dan hilang dari hub genre.
+const aktifPerGame = memoOnFiles(DESK, async () => {
+  const n = Object.create(null);
+  for (const c of (await read()).active ?? []) n[c.game] = (n[c.game] ?? 0) + 1;
+  for (const [g, d] of Object.entries(await bacaDeskripsi())) {
+    const hanyaDeveloper = d.filter((k) => !k.aktif).length;
+    if (hanyaDeveloper) n[g] = (n[g] ?? 0) + hanyaDeveloper;
+  }
+  return n;
+});
 
 // Kode yang diumumkan di DISCORD RESMI tapi belum dicatat sumber mana pun, dalam
 // bentuk rekaman kode biasa — supaya ikut "Baru masuk" beranda & "kode minggu ini",
@@ -522,7 +538,7 @@ function kartuResmi(id, g, active, daftar) {
       const beda = k.code !== a.code;
       // Hadiah: tulisan developer di pengumuman Discord resmi menang (verbatim,
       // dan sumber sering cuma "Rewards not confirmed"); selain itu hadiah sumber.
-      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, endsAt: k.endsAt ?? a.endsAt ?? null, terkonfirmasi: true, ...(k.masihAktif ? { check: false, srcCheck: false } : {}) };
+      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, endsAt: k.endsAt ?? a.endsAt ?? null, terkonfirmasi: true, ...(k.masihAktif || a.editorial ? { check: false, srcCheck: false } : {}) }; // editorial: CEK DULU-nya cuma karena belum ada yang mengonfirmasi
       // Kartu kembar (ejaan lain dari sumber lain) dilebur ke sini: sumbernya
       // digabung, ejaannya jadi "ejaan lain" bila slot itu masih kosong.
       // Status: VERIFIED bila salah satu terverifikasi; CEK DULU dari sumber
@@ -637,8 +653,7 @@ export async function loadRobloxHome(limit = 8) {
   }
   // TRENDING Roblox: game teramai (pemain konkuren realtime, di-refresh tiap jam
   // di worker). Dinamis — urutan otomatis berubah saat popularitas bergeser.
-  const activeByGame = {};
-  for (const c of raw.active ?? []) activeByGame[c.game] = (activeByGame[c.game] ?? 0) + 1;
+  const activeByGame = await aktifPerGame();
   const trending = Object.entries(games)
     .filter(([, g]) => !g.hilangSejak)
     .map(([gid, g]) => ({
@@ -695,7 +710,7 @@ export async function loadRobloxCatalog() {
   const raw = await read();
   const games = raw.games ?? {};
   const mati = await kematianTerakhir();
-  const activeByGame = {};
+  const activeByGame = await aktifPerGame();
   const newestByGame = {};
   // lastChangeByGame = kapan ISI HALAMAN game ini terakhir berubah = saat kode
   // terakhir MASUK (firstSeenAt) atau dirilis (date), mana yg lebih baru.
@@ -704,7 +719,6 @@ export async function loadRobloxCatalog() {
   // massal justru DIHITUNG — halamannya memang baru berubah saat itu.
   const lastChangeByGame = {};
   for (const c of raw.active ?? []) {
-    activeByGame[c.game] = (activeByGame[c.game] ?? 0) + 1;
     const rilis = Date.parse(c.date ?? c.denSejak ?? "") || 0; // sama dengan shape()
     const ubah = Math.max(Date.parse(c.firstSeenAt ?? "") || 0, rilis);
     if (ubah > (lastChangeByGame[c.game] ?? 0)) lastChangeByGame[c.game] = ubah;
@@ -766,8 +780,7 @@ export const loadRobloxGameList = memoOnFiles([CACHE], async () => {
 
 const relatedIndex = memoOnFiles(ARSIP, async () => {
   const raw = await read();
-  const aktif = {};
-  for (const c of raw.active ?? []) aktif[c.game] = (aktif[c.game] ?? 0) + 1;
+  const aktif = await aktifPerGame();
   const mati = await kematianTerakhir();
   const byGenre = {};
   const semua = [];
@@ -859,7 +872,7 @@ export async function loadRobloxGame(slug) {
   // di arsip yang sama. Hanya arsip "hilang" yang bisa bertabrakan begini
   // (lihat bacaDeskripsi); arsip vonis sumber sudah menyaring kode resmi.
   const diResmi = new Set(resmi.flatMap((c) => [c.code, c.altCode]).filter(Boolean).map((k) => String(k).toLowerCase()));
-  const arsipSumber = ((await arsipPerGame())[id] ?? []).filter((c) => !(c.expiredBy === "hilang" && diResmi.has(String(c.code).toLowerCase())));
+  const arsipSumber = ((await arsipPerGame())[id] ?? []).filter((c) => !(bukanVonis(c) && diResmi.has(String(c.code).toLowerCase())));
   // Kode Discord yang sudah mati, yang belum ada di arsip / daftar aktif / kelompok resmi.
   const sudahAda = new Set([...arsipSumber, ...active].map((c) => String(c.code).toLowerCase()));
   for (const c of diResmi) sudahAda.add(c);
@@ -886,6 +899,8 @@ export async function loadRobloxGame(slug) {
     // = experience dihapus/di-private. Halaman tetap terbit dengan peringatan.
     hilangSejak: g.hilangSejak ?? null,
     crossCheck: Array.isArray(g.crossCheck) ? g.crossCheck : [], // situs editorial pengonfirmasi
+    // Kodenya belum dicatat RoCodes/Den: dari deskripsi resmi game dan/atau Beebom (worker/src/calon-ramai.mjs).
+    tanpaPrimer: g.tanpaPrimer === true,
     // Kode yang sumbernya menandai CHECK tak dihitung, walau ia lolos
     // cross-check: chip ini berdiri di kepala halaman sebagai janji, dan
     // menghitung kode yang salah satu sumbernya ragukan membuat janji itu
@@ -906,7 +921,7 @@ export async function loadRobloxGame(slug) {
     // padahal sumbernya ditarik rata-rata 2,9 jam sebelumnya (audit, 16 Des 2026).
     // fetchedAt tetap cadangan untuk game yang belum pernah punya stempel tarik.
     checkedAt:
-      Math.max(Number(g.roAt) || 0, Number(g.denAt) || 0) ||
+      Math.max(Number(g.roAt) || 0, Number(g.denAt) || 0, Number(g.cekAt) || 0) || // cekAt: game tanpa RoCodes/Den
       [...active, ...archive].reduce((mx, c) => Math.max(mx, Date.parse(c.fetchedAt ?? "") || 0), 0) ||
       (raw.updatedAt ? Date.parse(raw.updatedAt) : 0),
     active,
@@ -915,7 +930,7 @@ export async function loadRobloxGame(slug) {
     lain,
     urlDeskripsi,
     indexable: robloxIndexable({
-      activeCount: active.length,
+      activeCount: resmi.length + lain.length,
       hilang: !!g.hilangSejak,
       lastDeathMs: ((await kematianTerakhir())[id] ?? 0),
       players: g.players ?? 0,
