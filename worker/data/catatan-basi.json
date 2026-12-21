@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T07:57:23.006Z",
+ "updatedAt": "2026-12-21T09:12:30.485Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -24,6 +24,22 @@
      "jenis": "tambahan",
      "kutipan": "Code: 25KLIKES (lasts 4 days)",
      "alasan": "Catatan punya daftar 9 kode dan belum memuat 25KLIKES. Kode ini sekarang berlaku 4 hari."
+    }
+   ]
+  },
+  {
+   "id": "1584495405687644161",
+   "game": "anime-crusaders",
+   "waktu": "2026-12-21T08:37:48.814Z",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
+   "poin": [
+    {
+     "no": "lain19",
+     "bagian": "Kode 450K likes dan 1.5M favorites",
+     "teks": "Deskripsi game menjanjikan kode baru di 450K Likes dan 1.5M Favorites. Pada 18 Desember 2026 angkanya sudah 465 ribu likes dan 1,76 juta favorit, jadi dua target itu sudah lewat. Pengumuman yang kami pantau belum menyebut kode mana yang diberikan untuk target tersebut.",
+     "jenis": "berubah",
+     "kutipan": "NEW CODE at 500K Likes 💫 ⭐ NEW CODE at 2M Favorites ⭐",
+     "alasan": "Catatan menyebut target kode di 450K Likes dan 1.5M Favorites, tapi deskripsi game sekarang menyebut 500K Likes dan 2M Favorites."
     }
    ]
   }
@@ -73,6 +89,13 @@
   "1584460491797958758": "869664327bcc",
   "1584465377901940899": "71b51f302f48",
   "1584465980950843503": "9329560fcfc0",
-  "1584476299785670760": "840d657a9b73"
+  "1584476299785670760": "840d657a9b73",
+  "1584495405687644161": "6aa00acfbf8c",
+  "1584495442719146086": "4c37026d3ee4",
+  "1584495277455188021": "3f7ea943dbb5",
+  "1584495277459378228": "bb71d01293bb",
+  "1584495277933596729": "d584e626f869",
+  "1584495278025613347": "fb6e6bb19f8c",
+  "1584495326822400002": "e2c4c17a027a"
  }
 }

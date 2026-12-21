@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:11:44.122Z",
+ "updatedAt": "2026-12-21T09:12:30.482Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -439,6 +439,22 @@
     "isi": {
      "id": "Krampus Hunt terdiri dari 6 perburuan sebelum Krampus sendiri, dimulai pukul 15:00 UTC. Yule Monarch bisa dibuat dengan 4,200 Snowflakes di sebelah Yule Shop.",
      "en": "Krampus Hunt has 6 hunts before the Krampus himself, starting at 15:00 UTC. Yule Monarch can be crafted with 4,200 Snowflakes next to the Yule Shop."
+    }
+   }
+  ],
+  "arise-shadow-hunt": [
+   {
+    "id": "1584495739621869853",
+    "waktu": "2026-12-21T09:00:22.833Z",
+    "url": "https://www.roblox.com/events/5824937953232814729",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas Event 2026: buah, hero, dan Holiday Multiplier",
+     "en": "2026 Christmas Update: fruits, heroes, and Holiday Multiplier"
+    },
+    "isi": {
+     "id": "Christmas Event menambahkan 2 fruit baru, 3 hero baru, 2 mount baru, dan 2 weapon baru. Holiday Multiplier menaikkan ATK, Gold, dan Accessory Luck sebesar 50%. Semua Raids memiliki peluang memunculkan Red Door (100x HP, 10x rewards).",
+     "en": "Christmas Event adds 2 new fruits, 3 new heroes, 2 new mounts, and 2 new weapons. Holiday Multiplier raises ATK, Gold, and Accessory Luck by 50%. All Raids have a chance to spawn a Red Door (100x HP, 10x rewards)."
     }
    }
   ],
@@ -4677,6 +4693,8 @@
   "1584487094242386042": "e2c4c17a027a",
   "1584498052159246456": "3172e601af4e",
   "1584495405687644161": "6aa00acfbf8c",
-  "1584495442719146086": "4c37026d3ee4"
+  "1584495442719146086": "4c37026d3ee4",
+  "1583831360332844294": "6c7af6591ce1",
+  "1584495739621869853": "bea907c6677b"
  }
 }

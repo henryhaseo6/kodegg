@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:15:32.521Z",
+ "updatedAt": "2026-12-21T09:01:24.852Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -13,7 +13,8 @@
   "1583839939781599292",
   "1584088213268594859",
   "1584114733475438642",
-  "1584467313623699549"
+  "1584467313623699549",
+  "1584487925129805874"
  ],
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
@@ -25,9 +26,10 @@
   "1583708059933614231": "1584360662883238051",
   "1583710403215630387": "1584407751403249677",
   "1583839939781599292": "1584457190289313854",
-  "1584088213268594859": "1584455889086324751",
-  "1584114733475438642": "1584476299785670760",
-  "1584467313623699549": "1584483324615852142"
+  "1584088213268594859": "1584495326822400002",
+  "1584114733475438642": "1584495442719146086",
+  "1584467313623699549": "1584487821291556946",
+  "1584487925129805874": "1584487973557248145"
  },
  "pesan": [
   {
@@ -4839,7 +4841,7 @@
    "kandidat": [
     {
      "kode": "HBDFISH",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "# 🎂 HAPPY BIRTHDAY FishDude! 🐟🎉 วันนี้วันเกิด <@276308328882241537> เอารถตู้ไปซิ่งกันหน่อยนะพี่น้องชาว **คนใต้เนทีฟ** ทุกคน! 🫶 🎁 **โค้ดพิเศษฉลองวันเกิด** ``` HBDFISH ``` 🎣 ตั๋วตกปลาออโต้ 3 ชั่วโมง 🚐 บัตรเช่ารถอังกต 2 วัน 🛺 บัตรเช่าซาเล้งครอบครัว 1 วัน 🔓 บัตรประกันตัว 10 ",
@@ -6085,6 +6087,218 @@
    "platform": null,
    "server": "Guff Inco. #📣┃announcements",
    "kandidat": []
+  },
+  {
+   "id": "1584486958972018829",
+   "waktu": "2026-12-21T08:22:11.054Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486127203520624",
+   "channelAsal": "Whiteout Survival #patch-notes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584486994631856170",
+   "waktu": "2026-12-21T08:22:37.407Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486237736275970",
+   "channelAsal": "Whiteout Survival #patch-notes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584487032066146355",
+   "waktu": "2026-12-21T08:23:00.878Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486336180654091",
+   "channelAsal": "Whiteout Survival #patch-notes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "7. Event Mission Optimization: Chief Gear and Chief Charm missions in Alliance Showdown, Armament Competition, King of Icefield, Hall of Chiefs, State of Power, and Alliance Mobilization will now track spending of specified upgrade materials instead of increases in Chief Gear and",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584487064840446016",
+   "waktu": "2026-12-21T08:23:21.561Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486422931443804",
+   "channelAsal": "Whiteout Survival #patch-notes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "15. Task List Optimization: The Task List now jumps to the next task scheduled for today. Chiefs can also add supported events to their phone's calendar to get reminders. 16. Alliance Vote Optimization: The details screen for a completed vote now has a \"Reinitiate\" button. R4 and",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584487094242386042",
+   "waktu": "2026-12-21T08:23:26.608Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486444100096171",
+   "channelAsal": "Whiteout Survival #patch-notes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "26. Spectral Ice Shack Optimization: Added cumulative Vivid Jam spending reward tiers. During the event, Chiefs can claim the corresponding rewards once their total Vivid Jam spending reaches the required amounts. 27. State of Power Preparation Points Rule Optimization: If a Chie",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584487796666535999",
+   "waktu": "2026-12-21T08:28:49.085000+00:00",
+   "jenis": "follow",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games #📢┃announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584487821291556946",
+   "waktu": "2026-12-21T08:28:54.956000+00:00",
+   "jenis": "follow",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games #📣┃sub-announcement",
+   "kandidat": []
+  },
+  {
+   "id": "1584487973557248145",
+   "waktu": "2026-12-21T08:29:31.259000+00:00",
+   "jenis": "follow",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games #📰┃server-news",
+   "kandidat": []
+  },
+  {
+   "id": "1584495277455188021",
+   "waktu": "2026-12-21T08:58:32.644000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486127203520624",
+   "channelAsal": "Whiteout Survival #📝patch_notes",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
+   "ai": true
+  },
+  {
+   "id": "1584495277459378228",
+   "waktu": "2026-12-21T08:58:32.645000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486237736275970",
+   "channelAsal": "Whiteout Survival #📝patch_notes",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
+   "ai": true
+  },
+  {
+   "id": "1584495277933596729",
+   "waktu": "2026-12-21T08:58:32.758000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486336180654091",
+   "channelAsal": "Whiteout Survival #📝patch_notes",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "7. Event Mission Optimization: Chief Gear and Chief Charm missions in Alliance Showdown, Armament Competition, King of Icefield, Hall of Chiefs, State of Power, and Alliance Mobilization will now track spending of specified upgrade materials instead of increases in Chief Gear and"
+  },
+  {
+   "id": "1584495278025613347",
+   "waktu": "2026-12-21T08:58:32.780000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486422931443804",
+   "channelAsal": "Whiteout Survival #📝patch_notes",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "15. Task List Optimization: The Task List now jumps to the next task scheduled for today. Chiefs can also add supported events to their phone's calendar to get reminders. 16. Alliance Vote Optimization: The details screen for a completed vote now has a \"Reinitiate\" button. R4 and"
+  },
+  {
+   "id": "1584495326822400002",
+   "waktu": "2026-12-21T08:58:44.414000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486444100096171",
+   "channelAsal": "Whiteout Survival #📝patch_notes",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "26. Spectral Ice Shack Optimization: Added cumulative Vivid Jam spending reward tiers. During the event, Chiefs can claim the corresponding rewards once their total Vivid Jam spending reaches the required amounts. 27. State of Power Preparation Points Rule Optimization: If a Chie"
+  },
+  {
+   "id": "1584495405687644161",
+   "waktu": "2026-12-21T08:37:48.814Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [
+    {
+     "code": "CHRISTMASSPIRITRUKIA",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "CHRISTMASSPIRITRUKIA",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "# Snowflake Currency boost To help out with the grind we've activated a **70%** currency boost that's only available for the next 4 days Use Code: `CHRISTMASSPIRITRUKIA` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders ||@everyone || [❄️CHRISTMAS🎁] Anime C",
+   "gambarSejak": "2026-12-21T09:01:24.830Z",
+   "ai": true
+  },
+  {
+   "id": "1584495442719146086",
+   "waktu": "2026-12-21T08:40:37.423Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490767651705044",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!",
+   "ai": true
   }
  ]
 }
