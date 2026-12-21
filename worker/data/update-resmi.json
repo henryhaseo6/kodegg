@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T01:06:14.802Z",
+ "updatedAt": "2026-12-21T02:21:35.000Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3507,6 +3507,23 @@
     }
    }
   ],
+  "tot": [
+   {
+    "id": "1584394255844114507",
+    "waktu": "2026-12-21T02:01:38.016Z",
+    "url": "https://discord.com/channels/836849831413547019/836849832236154973/1584390358501036173",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Dollhouse Furniture Blueprints baru tersedia secara permanen",
+     "en": "New Dollhouse Furniture Blueprints now permanently available"
+    },
+    "isi": {
+     "id": "Mulai 24 Desember 2026 pukul 11:00 (UTC+9) hingga 2 Januari 2027 pukul 04:00 (UTC+9), Dollhouse Furniture Blueprints baru tersedia secara permanen. Item seperti Auspicious Tiger Winter Hat dan Moonlit Lanterns juga dapat dibeli secara permanen.",
+     "en": "From 24 December 2026 at 11:00 (UTC+9) to 2 January 2027 at 04:00 (UTC+9), new Dollhouse Furniture Blueprints are permanently available. Items such as Auspicious Tiger Winter Hat and Moonlit Lanterns can also be purchased permanently."
+    }
+   }
+  ],
   "tower-defense-simulator": [
    {
     "id": "1583529355241250742",
@@ -4338,6 +4355,7 @@
   "1584360662883238051": "3b8d54ceac60",
   "1584193802716400682": "7fb8d97ecb33",
   "1584369828998129004": "922848cb797c",
-  "1584246710967516491": "d358adbcd8ef"
+  "1584246710967516491": "d358adbcd8ef",
+  "1584394255844114507": "76e13e7bda80"
  }
 }
