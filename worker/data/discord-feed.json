@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:01:36.764Z",
+ "updatedAt": "2026-12-21T20:25:18.007Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -6964,12 +6964,6 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# **__Code Master List for “Roll for Cars”__** 1) **BESTCOMMUNITY** - 5x garage for 20 minutes _[Added 22/12/2026]_ 2) **10KMEMBERS** - 5x cash boost for 20 minutes _[Added 22/12/2026]_ 3) **ADVENT22** - 20 min cash _[Added 22/12/2026]_ ### _Thank you for supporting **Roll for Ca",
-   "ragu": [
-    {
-     "code": "BESTCOMMUNITY",
-     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
-    }
-   ],
    "ai": true
   },
   {
@@ -6984,17 +6978,17 @@
     {
      "code": "10KMEMBERS",
      "reward": "5x Money Boost for 20 minutes",
-     "endsAt": null
+     "endsAt": "2026-12-28T18:30:00.000Z"
     },
     {
      "code": "BESTCOMMUNITY",
      "reward": "5x Faster Garage for 20 minutes",
-     "endsAt": null
+     "endsAt": "2026-12-28T18:30:00.000Z"
     },
     {
      "code": "ADVENT22",
      "reward": "20 Minutes of Cash",
-     "endsAt": null
+     "endsAt": "2026-12-28T18:30:00.000Z"
     }
    ],
    "kanal": "1584114733475438642",

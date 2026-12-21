@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:07:18.259Z",
+ "updatedAt": "2026-12-21T20:30:20.660Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -1059,7 +1059,7 @@
   "creatures-of-sonaria": [
    {
     "id": "5572318619653374572",
-    "judul": "WINTER EVENT WEEK 2",
+    "judul": "MEGA AURORA EVENT",
     "mulai": "2026-12-25T08:00:54.000Z",
     "akhir": "2026-12-26T08:00:54.000Z"
    },
@@ -1330,6 +1330,12 @@
     "judul": "SANTA'S COMING",
     "mulai": "2026-12-25T16:00:23.122Z",
     "akhir": "2027-01-02T16:55:23.122Z"
+   },
+   {
+    "id": "4689019320999739950",
+    "judul": "CHAPTER 2 UPDATE",
+    "mulai": "2027-01-02T17:00:27.201Z",
+    "akhir": "2027-01-09T16:55:27.201Z"
    }
   ],
   "elemental-magic-arena": [
