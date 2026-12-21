@@ -3166,3 +3166,65 @@ Versi 2026-12-21 06:27 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem yang diumumkan dalam deskripsi.
 
+## 2026-12-21 06:44 UTC — API (claude-haiku-5-5)
+Dibaca 9 deskripsi · 10 kode · 10 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **cookiecollector** · blast-through-buildings — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPD1** · build-a-mosque — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PETUPDATE** · build-a-mosque — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **100LIKES** · drop-an-egg-to-the-core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **core** · drop-an-egg-to-the-core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **release** · drop-an-egg-to-the-core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **JINGLE** · knife-for-animals — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RAIDS** · Toilet Masters Tower Defense — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ADMINABUSE** · Toilet Masters Tower Defense — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PARKIRLIAR** · tukang-parkir-simulator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### blast-through-buildings · 0 pemain
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **cookiecollector** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### build-a-mosque · 0 pemain
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **UPD1** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **PETUPDATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### drop-an-egg-to-the-core · 0 pemain
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **100LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **core** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **release** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 100LIKES dicantumkan di bawah ACTIVE CODES sehingga diambil sebagai kode.
+
+### game-night · 0 pemain
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diumumkan untuk diketik.
+
+### knife-for-animals · 0 pemain
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **JINGLE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### The Pran · 4294 pemain · [deskripsi](https://www.roblox.com/games/82610847982078/)
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Hanya menyebut redeem codes secara umum tanpa kode yang ditulis.
+
+### Toilet Masters Tower Defense · 3269 pemain · [deskripsi](https://www.roblox.com/games/78656041389908/)
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RAIDS** — hadiah: 150 Coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **ADMINABUSE** — hadiah: 150 Coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### tukang-parkir-simulator · 0 pemain
+Versi 2026-12-21 06:38 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **PARKIRLIAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (1):** Pixel Zombie Arena (game baru dipantau / potret pertama)
+
