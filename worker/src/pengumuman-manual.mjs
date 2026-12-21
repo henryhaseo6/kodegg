@@ -170,6 +170,9 @@ export const PENGUMUMAN_MANUAL = [
   // mengulangnya pada 15 Des. Hadiahnya tidak disebut.
   { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, matikanSumber: true,
     teks: "10KLIKES Is the only active code at the moment, you can find it in lobby", kode: [{ code: "10KLIKES" }] },
+  // 4KLIKES cuma ada di Den dan baru kita catat 14 Des, sesudah jawaban di atas, jadi tak kena matikanSumber: dimatikan langsung.
+  { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, mati: true,
+    teks: "10KLIKES Is the only active code at the moment", kode: [{ code: "4KLIKES" }] },
   ...[
     { waktu: "2026-11-19T16:36:00Z", id: "1573014181853266093", mati: true, teks: "NEW CODE ALERT: Dial THEPHONE for 1,000 free coins.", kode: [{ code: "THEPHONE", reward: "1,000 Coins" }] },
     { waktu: "2026-11-19T20:25:00Z", id: "1573071858176364565", mati: true, teks: "NEW CODE: 1KLIKES", kode: [{ code: "1KLIKES", reward: "1,500 Coins" }] },
