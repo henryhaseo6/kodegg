@@ -212,6 +212,10 @@ export const SERVER_RESMI = [
   // Towers of Fortune (21 Des 2026): #announcements menaut event Roblox 3011552919853073080 dan 8641710948771562141,
   // dua-duanya milik game ini di API Roblox (900 Pixels). Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1574899178876702750", game: "towers-of-fortune", platform: "roblox", server: "Towers of Fortune", invite: "https://discord.gg/YFQHd3Dhma" },
+  // Blind But Dangerous (21 Des 2026): "Official Discord Server for Blind But Dangerous", 12 ribu anggota. #official-links menaut
+  // place 112270456220062 dan grup 13105595 (nεхus), sama dengan pembuat gamenya di Roblox. Undangannya alamat khusus server,
+  // tanpa batas waktu, dicek lewat API undangan Discord.
+  { guildId: "1562633089761415239", game: "blind-but-dangerous", platform: "roblox", server: "nexus", invite: "https://discord.gg/nexusstudio" },
   // +1 Power Fruit Evolution (21 Des 2026): isi dan jam #announcements cocok dengan event resminya di Roblox (World 5 +
   // raid boss 14 Nov 14:30 UTC, Kaydo Hybrid 28 Nov 14:30 UTC), dan akun pengumumannya bernama sama dengan pemilik grup
   // Power Fruits. Undangannya permanen, dicek lewat API undangan Discord.
@@ -236,7 +240,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -270,6 +274,9 @@ export const KANAL_ASAL = {
   "1578581856667045888": { guildId: JCAFFIE, nama: "server-news" },
   "1575638168730992710": { guildId: PZA, nama: "announcements" },
   "1578532241943036014": { guildId: CHOP, nama: "tips-and-guides" },
+  "1562986352641970276": { guildId: NEXUS, nama: "codes" },
+  "1562857877297954987": { guildId: NEXUS, nama: "updates" },
+  "1562635016541044808": { guildId: NEXUS, nama: "announcements" },
 };
 
 /**
