@@ -162,6 +162,30 @@ export const PENGUMUMAN_MANUAL = [
     teks: "UPDATE4: 10 lucky spins", kode: [{ code: "UPDATE4", reward: "10 Lucky Spins" }] },
   { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-19T22:41:00Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1583977480606195763", dariTeks: true,
     teks: "SPEAR: 5 class spins + 3 lucky spins", kode: [{ code: "SPEAR", reward: "5 Class Spins + 3 Lucky Spins" }] },
+  // Project Bikelife — #update-log, #announcement, dan #codes (ekspor pemilik situs 21 Des 2026). #codes berisi satu pesan bot game yang
+  // terus diedit ("Active Codes"): pada 21 Des hanya tercantum 17MVISITS dan MERRYCHRISTMAS, jadi semua kode lain `mati` (OBLOXKZ dan
+  // NEWYORK di situs lain masih tercatat aktif). Baris ketiga pesan itu, "Mr2MuchMotion" tanpa hadiah, belum jelas kode atau bukan,
+  // jadi tidak dimasukkan. Bikelife Society, Bikelife Netherlands, dan Bikelife Poland adalah game lain.
+  ...[
+    { waktu: "2026-09-04T00:31:00Z", id: "1545229683874857102", kanal: "announcement", mati: true, teks: "LIMITED CODE - `MOTION`\nUse code `MOTION` in-game to receive:\n$15,000 In-Game Cash\nONLY 350 REDEMPTIONS AVAILABLE!", kode: [{ code: "MOTION", reward: "$15,000 In-Game Cash", batas: 350 }] },
+    { waktu: "2026-09-04T13:46:00Z", id: "1545429767807832164", mati: true, teks: "NEW CODE\nCode: PATCH 1.1\nReward: $20,000 In-Game Cash", kode: [{ code: "PATCH 1.1", reward: "$20,000 In-Game Cash" }] },
+    { waktu: "2026-09-06T17:53:00Z", id: "1546216817125757078", kanal: "announcement", mati: true, teks: "NEW CODE: `3MILLION`\nREWARD: $15,000 In-Game Cash", kode: [{ code: "3MILLION", reward: "$15,000 In-Game Cash" }] },
+    { waktu: "2026-09-06T20:39:00Z", id: "1546258457970213024", mati: true, teks: "Added Code \"UPDATE\" - $10,000 In-Game Cash.\nAdded Code \"BIGMOTION\" - 10 Free Levels. | 350 Uses Only!", kode: [{ code: "UPDATE", reward: "$10,000 In-Game Cash" }, { code: "BIGMOTION", reward: "10 Free Levels", batas: 350 }] },
+    { waktu: "2026-09-07T17:48:00Z", id: "1546577869122048043", mati: true, teks: "NEW CODE\nCode: WELOVEACE\nReward: $15,000 In-Game Cash", kode: [{ code: "WELOVEACE", reward: "$15,000 In-Game Cash" }] },
+    { waktu: "2026-09-08T18:50:00Z", id: "1546955828580458537", mati: true, teks: "Added Code \"CREWS\" - 5 Free Levels. | 200 Uses Only!", kode: [{ code: "CREWS", reward: "5 In-Game Levels", batas: 200 }] },
+    { waktu: "2026-09-11T15:51:00Z", id: "1547998096359686215", kanal: "announcement", mati: true, teks: "NEVERFORGET - +5 Levels\n911 - +$10,000 In-Game Cash\nBoth codes are limited to only 500 redemptions each.", kode: [{ code: "NEVERFORGET", reward: "+5 Levels", batas: 500 }, { code: "911", reward: "+$10,000 In-Game Cash", batas: 500 }] },
+    { waktu: "2026-09-15T02:54:00Z", id: "1549252106211426305", mati: true, teks: "NEW CODE\nCode: STOPDAHACKERS\nReward: $20,000 In-Game Cash", kode: [{ code: "STOPDAHACKERS", reward: "$20,000 In-Game Cash" }] },
+    { waktu: "2026-10-01T20:35:00Z", id: "1555317214318559293", mati: true, teks: "NEW CODE\nCode: EVENTS\nReward: $20,000 In-Game Cash", kode: [{ code: "EVENTS", reward: "$20,000 In-Game Cash" }] },
+    { waktu: "2026-10-06T04:01:00Z", id: "1556879043314450563", mati: true, teks: "NEW CODE\nCode: PBL4L\nReward: $20,000 In-Game Cash\nCode: TRAILMAP\nReward: $20,000 In-Game Cash", kode: [{ code: "PBL4L", reward: "$20,000 In-Game Cash" }, { code: "TRAILMAP", reward: "$20,000 In-Game Cash" }] },
+    { waktu: "2026-10-15T03:07:00Z", id: "1560127054869954612", mati: true, teks: "NEW CODE\nCode: HALLOWEENUPDATE\nReward: $10,000 In-Game Cash\nCode: GHOSTRIDER\nReward: 10 In-Game Levels", kode: [{ code: "HALLOWEENUPDATE", reward: "$10,000 In-Game Cash" }, { code: "GHOSTRIDER", reward: "10 In-Game Levels" }] },
+    { waktu: "2026-10-25T16:28:00Z", id: "1563952528440168471", mati: true, teks: "NEW CODE\nCode: PBLFORLIFE\nReward: $10,000 In-Game Cash\nCode: 70KCOMMUNITYSERVER\nReward: $10,000 In-Game Cash", kode: [{ code: "PBLFORLIFE", reward: "$10,000 In-Game Cash" }, { code: "70KCOMMUNITYSERVER", reward: "$10,000 In-Game Cash" }] },
+    { waktu: "2026-11-10T12:38:00Z", id: "1569692603639668849", mati: true, teks: "NEW CODE\nCode: CUSTOMIZABLETRICKS\nReward: $10,000 In-Game Cash\nCode: 70THANNIVERSARY\nReward: $10,000 In-Game Cash", kode: [{ code: "CUSTOMIZABLETRICKS", reward: "$10,000 In-Game Cash" }, { code: "70THANNIVERSARY", reward: "$10,000 In-Game Cash" }] },
+    { waktu: "2026-11-15T08:03:00Z", id: "1571435430832767041", mati: true, teks: "NEW CODE\nCode: OBLOXKZ\nReward: $10,000 In-Game Cash\nCode: NEWYORK\nReward: $10,000 In-Game Cash", kode: [{ code: "OBLOXKZ", reward: "$10,000 In-Game Cash" }, { code: "NEWYORK", reward: "$10,000 In-Game Cash" }] },
+    // "Valid until 11:59 PM EST" pada 26 Nov = 27 Nov 04:59 UTC.
+    { waktu: "2026-11-26T16:53:00Z", id: "1575555080936095889", kanal: "announcement", berlaku: "2026-11-27T04:59:00Z", teks: "New Code: `THANKSGIVING2026` (Valid until 11:59 PM EST)\nReward: $25,000 In-Game Cash", kode: [{ code: "THANKSGIVING2026", reward: "$25,000 In-Game Cash" }] },
+    { waktu: "2026-11-28T18:35:00Z", id: "1576305455922286744", mati: true, teks: "NEW CODE\nCode: 50THANNIVERSARY\nReward: $10,000 In-Game Cash", kode: [{ code: "50THANNIVERSARY", reward: "$10,000 In-Game Cash" }] },
+    { waktu: "2026-12-13T14:43:00Z", id: "1581682866188976260", masihAktif: "2026-12-21T17:42:00Z", teks: "NEW CODE\nCode: 17MVISITS\nReward: $20,000 In-Game Cash\nCode: MERRYCHRISTMAS\nReward: 5 Ingame Levels", kode: [{ code: "17MVISITS", reward: "$20,000 In-Game Cash" }, { code: "MERRYCHRISTMAS", reward: "5 Ingame Levels" }] },
+  ].map(({ id, kanal = "update-log", ...e }) => ({ game: "project-bikelife", platform: "roblox", server: `Project Bikelife #${kanal}`, url: `https://discord.com/channels/1515766175471112323/${kanal === "announcement" ? "1515766176171561050" : "1515766176624410861"}/${id}`, dariTeks: true, ...e })),
   // Blind But Dangerous — #updates dan #codes (ekspor pemilik situs 21 Des 2026). Tak ada batas waktu yang tertulis; `mati` = developer
   // sendiri menulis kodenya habis di log sesudahnya. FIXUPDATE2, 1KLIKES, DUMBOWNER, dan AISLOPLOVER cuma disebut saat sudah habis, jadi tidak
   // dimasukkan. Kode like otomatis tiap 500 like (4KLIKES, 4500LIKES) tak pernah diposting satu per satu. Mata uangnya coins, lalu tix sejak Nov.
@@ -940,7 +964,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
     if (p.kode) {
       const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu, p.server, p.kode.map((k) => k.code));
-      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.batas !== undefined ? { batas: k.batas } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
+      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.batas !== undefined ? { batas: k.batas } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
     }
     return {
       id: `manual-${i}`,

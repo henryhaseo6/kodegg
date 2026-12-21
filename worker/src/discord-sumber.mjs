@@ -230,6 +230,9 @@ export const SERVER_RESMI = [
   // Pixel Zombie Arena (21 Des 2026): "Official community for Pixel Zombie Arena on Roblox", 7 ribu anggota. Pengumumannya
   // menaut place 133429828096108 dan channel YouTube grup pembuatnya, OMG - One More Games. Undangannya tanpa batas waktu.
   { guildId: "1575633135474057227", game: "pixel-zombie-arena", platform: "roblox", server: "Pixel Zombie Arena", invite: "https://discord.gg/UJxyFfk434" },
+  // Project Bikelife (21 Des 2026): 76 ribu anggota, undangan permanen (dicek lewat API undangan Discord). Pengumumannya
+  // menaut place 140175932233171 dan grup Roblox 454248238, pemilik gamenya yang terverifikasi.
+  { guildId: "1515766175471112323", game: "project-bikelife", platform: "roblox", server: "Project Bikelife", invite: "https://discord.gg/projectbikelife" },
 ];
 
 /** guildId → entri server resmi. */
@@ -240,7 +243,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -277,6 +280,9 @@ export const KANAL_ASAL = {
   "1562986352641970276": { guildId: NEXUS, nama: "codes" },
   "1562857877297954987": { guildId: NEXUS, nama: "updates" },
   "1562635016541044808": { guildId: NEXUS, nama: "announcements" },
+  "1545434511632769024": { guildId: PBL, nama: "codes" },
+  "1515766176624410861": { guildId: PBL, nama: "update-log" },
+  "1515766176171561050": { guildId: PBL, nama: "announcement" },
 };
 
 /**
