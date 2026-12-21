@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T04:41:43.489Z",
+ "updatedAt": "2026-12-21T04:51:29.503Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2350,6 +2350,20 @@
   ],
   "nte": [
    {
+    "id": "1584431755983724676",
+    "waktu": "2026-12-21T04:37:58.041Z",
+    "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584429701177417790",
+    "jenis": "event",
+    "judul": {
+     "id": "Limited Board \"The Lifeline\" dan event Wayfarer Perks kembali",
+     "en": "\"The Lifeline\" Limited Board and Wayfarer Perks event return"
+    },
+    "isi": {
+     "id": "Karakter S-class terbatas Iroi kembali lewat Arc Research Program \"Dreamgate Special\" bersama Arc S-class terbatas \"The Wrong Gate\".",
+     "en": "Limited S-class character Iroi returns in the \"Dreamgate Special\" Arc Research Program, alongside the limited S-class Arc \"The Wrong Gate\"."
+    }
+   },
+   {
     "id": "1584406176617988158",
     "waktu": "2026-12-21T02:52:49.785Z",
     "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584403242434175111",
@@ -3781,6 +3795,21 @@
   ],
   "wuwa": [
    {
+    "id": "1584430679683371058",
+    "waktu": "2026-12-21T03:42:04.659Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584415636073873419",
+    "jenis": "event",
+    "sampai": "2027-02-01",
+    "judul": {
+     "id": "Convene senjata kolaborasi Skull Thrasher dengan drop rate naik",
+     "en": "Skull Thrasher collab weapon Convene with boosted drop rates"
+    },
+    "isi": {
+     "id": "Selama event, senjata bintang 5 Skull Thrasher dan senjata bintang 4 Discord, Commando of Conviction, serta Jinzhou Keeper mendapat drop rate yang dinaikkan. Event berakhir 1 Februari 2027 pukul 11:59 (server time).",
+     "en": "During the event, 5-Star Weapon Skull Thrasher and 4-Star Weapons Discord, Commando of Conviction, and Jinzhou Keeper have boosted drop rates. The event ends on 1 February 2027 at 11:59 (server time)."
+    }
+   },
+   {
     "id": "1584430270948315297",
     "waktu": "2026-12-21T03:42:04.020Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584415633393848403",
@@ -3881,20 +3910,6 @@
     "isi": {
      "id": "Setelah update Version 4.0, Endstate Matrix akan masuk ke Challenge Cycle ketiga, Nightmare's End, dengan aturan dan hadiah tantangan yang diperbarui.",
      "en": "After the Version 4.0 update, Endstate Matrix will enter its third Challenge Cycle, Nightmare's End, with updated challenge rules and rewards."
-    }
-   },
-   {
-    "id": "1583682958185865219",
-    "waktu": "2026-12-18T14:39:17.773Z",
-    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583493866944995399",
-    "jenis": "event",
-    "judul": {
-     "id": "Drop rate Nightmare's Desire naik setelah Version 4.0",
-     "en": "Nightmare's Desire drop rate boost after Version 4.0"
-    },
-    "isi": {
-     "id": "Senjata bintang 5 Nightmare's Desire mendapat peningkatan drop rate mulai 14 Januari 2027 pukul 09:59 waktu server, setelah Version 4.0 Update.",
-     "en": "The 5-star weapon Nightmare's Desire receives a boosted drop rate starting 14 January 2027 at 09:59 server time, after the Version 4.0 Update."
     }
    }
   ]
@@ -4463,6 +4478,8 @@
   "1584424461950517335": "78f3754b1280",
   "1584423631767740518": "5c6df26798bb",
   "1584430270948315297": "d86a5cae8b6a",
-  "1584430357158301821": "0ca553bd99d4"
+  "1584430357158301821": "0ca553bd99d4",
+  "1584431755983724676": "f433993ea02c",
+  "1584430679683371058": "49d4a42359c1"
  }
 }
