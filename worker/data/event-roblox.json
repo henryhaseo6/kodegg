@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:24:37.313Z",
+ "updatedAt": "2026-12-21T06:35:18.032Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -744,6 +744,14 @@
     "judul": null,
     "mulai": "2026-12-26T17:00:31.668Z",
     "akhir": "2026-12-28T08:00:31.668Z"
+   }
+  ],
+  "build-an-army": [
+   {
+    "id": "9153098596074259215",
+    "judul": "UPDATE",
+    "mulai": "2026-12-26T13:00:48.247Z",
+    "akhir": "2026-12-26T14:00:48.247Z"
    }
   ],
   "build-and-hide-to-survive": [

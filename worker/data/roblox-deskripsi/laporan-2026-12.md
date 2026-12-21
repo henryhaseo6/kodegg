@@ -3149,3 +3149,20 @@ Catatan AI: Deskripsi hanya menyebut 'codes' di server komunitas tanpa menuliska
 
 **Tanpa kode & tanpa catatan (14):** Bed Brawl (game baru dipantau / potret pertama) · Build an AI (game baru dipantau / potret pertama) · Burn Every Pixel (game baru dipantau / potret pertama) · Chop a Tree and Grow an Egg (game baru dipantau / potret pertama) · Dig the Desert! (game baru dipantau / potret pertama) · Find The Anomaly (game baru dipantau / potret pertama) · For Glory (game baru dipantau / potret pertama) · Grow Wings! (game baru dipantau / potret pertama) · Half Punch (game baru dipantau / potret pertama) · Link Start (game baru dipantau / potret pertama) · My Pho Restaurant (game baru dipantau / potret pertama) · Roll for Cars (game baru dipantau / potret pertama) · Shinobi Origins (game baru dipantau / potret pertama) · Snipe For Animals (game baru dipantau / potret pertama)
 
+## 2026-12-21 06:35 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · Build an Army! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build an Army! · 11049 pemain · [deskripsi](https://www.roblox.com/games/85665362410523/)
+Versi 2026-12-21 06:27 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — hadiah: x2 luck for 15 minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode RELEASE diambil dari kalimat 'Use code RELEASE for x2 luck for 15 minutes!'. Tanda seru penutup dianggap tanda baca kalimat, jadi tidak disalin.
+
+### Five Nights TD · 234 pemain · [deskripsi](https://www.roblox.com/games/15846919378/)
+Versi 2026-12-21 06:27 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang diumumkan dalam deskripsi.
+
