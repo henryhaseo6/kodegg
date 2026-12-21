@@ -163,9 +163,9 @@ export const PENGUMUMAN_MANUAL = [
   { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-19T22:41:00Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1583977480606195763", dariTeks: true,
     teks: "SPEAR: 5 class spins + 3 lucky spins", kode: [{ code: "SPEAR", reward: "5 Class Spins + 3 Lucky Spins" }] },
   // Project Bikelife — #update-log, #announcement, dan #codes (ekspor pemilik situs 21 Des 2026). #codes berisi satu pesan bot game yang
-  // terus diedit ("Active Codes"): pada 21 Des hanya tercantum 17MVISITS dan MERRYCHRISTMAS, jadi semua kode lain `mati` (OBLOXKZ dan
-  // NEWYORK di situs lain masih tercatat aktif). Baris ketiga pesan itu, "Mr2MuchMotion" tanpa hadiah, belum jelas kode atau bukan,
-  // jadi tidak dimasukkan. Bikelife Society, Bikelife Netherlands, dan Bikelife Poland adalah game lain.
+  // terus diedit ("Active Codes"): pada 21 Des hanya tercantum 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion, jadi semua kode lain `mati` (OBLOXKZ dan
+  // NEWYORK di situs lain masih tercatat aktif). Mr2MuchMotion tak pernah diumumkan dan hadiahnya
+  // tak tertulis; pemilik situs memastikan itu kode aktif. Waktunya = saat daftarnya terlihat, bukan saat kodenya terbit. Bikelife Society, Bikelife Netherlands, dan Bikelife Poland adalah game lain.
   ...[
     { waktu: "2026-09-04T00:31:00Z", id: "1545229683874857102", kanal: "announcement", mati: true, teks: "LIMITED CODE - `MOTION`\nUse code `MOTION` in-game to receive:\n$15,000 In-Game Cash\nONLY 350 REDEMPTIONS AVAILABLE!", kode: [{ code: "MOTION", reward: "$15,000 In-Game Cash", batas: 350 }] },
     { waktu: "2026-09-04T13:46:00Z", id: "1545429767807832164", mati: true, teks: "NEW CODE\nCode: PATCH 1.1\nReward: $20,000 In-Game Cash", kode: [{ code: "PATCH 1.1", reward: "$20,000 In-Game Cash" }] },
@@ -185,7 +185,8 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-11-26T16:53:00Z", id: "1575555080936095889", kanal: "announcement", berlaku: "2026-11-27T04:59:00Z", teks: "New Code: `THANKSGIVING2026` (Valid until 11:59 PM EST)\nReward: $25,000 In-Game Cash", kode: [{ code: "THANKSGIVING2026", reward: "$25,000 In-Game Cash" }] },
     { waktu: "2026-11-28T18:35:00Z", id: "1576305455922286744", mati: true, teks: "NEW CODE\nCode: 50THANNIVERSARY\nReward: $10,000 In-Game Cash", kode: [{ code: "50THANNIVERSARY", reward: "$10,000 In-Game Cash" }] },
     { waktu: "2026-12-13T14:43:00Z", id: "1581682866188976260", masihAktif: "2026-12-21T17:42:00Z", teks: "NEW CODE\nCode: 17MVISITS\nReward: $20,000 In-Game Cash\nCode: MERRYCHRISTMAS\nReward: 5 Ingame Levels", kode: [{ code: "17MVISITS", reward: "$20,000 In-Game Cash" }, { code: "MERRYCHRISTMAS", reward: "5 Ingame Levels" }] },
-  ].map(({ id, kanal = "update-log", ...e }) => ({ game: "project-bikelife", platform: "roblox", server: `Project Bikelife #${kanal}`, url: `https://discord.com/channels/1515766175471112323/${kanal === "announcement" ? "1515766176171561050" : "1515766176624410861"}/${id}`, dariTeks: true, ...e })),
+    { waktu: "2026-12-21T17:42:00Z", id: "1553168093264740413", kanal: "codes", masihAktif: "2026-12-21T17:42:00Z", teks: "Project Bikelife • Active Codes\n17MVISITS\nMERRYCHRISTMAS\nMr2MuchMotion", kode: [{ code: "Mr2MuchMotion" }] },
+  ].map(({ id, kanal = "update-log", ...e }) => ({ game: "project-bikelife", platform: "roblox", server: `Project Bikelife #${kanal}`, url: `https://discord.com/channels/1515766175471112323/${{ announcement: "1515766176171561050", codes: "1545434511632769024" }[kanal] ?? "1515766176624410861"}/${id}`, dariTeks: true, ...e })),
   // Blind But Dangerous — #updates dan #codes (ekspor pemilik situs 21 Des 2026). Tak ada batas waktu yang tertulis; `mati` = developer
   // sendiri menulis kodenya habis di log sesudahnya. FIXUPDATE2, 1KLIKES, DUMBOWNER, dan AISLOPLOVER cuma disebut saat sudah habis, jadi tidak
   // dimasukkan. Kode like otomatis tiap 500 like (4KLIKES, 4500LIKES) tak pernah diposting satu per satu. Mata uangnya coins, lalu tix sejak Nov.
