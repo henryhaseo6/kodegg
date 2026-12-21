@@ -2,7 +2,8 @@
 // (29 Sep 2022 sampai 18 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs) beserta
 // gambar "Free Rewards Schedule" dan "Great Rewards & Rich Content" versi 4.0. Ditambah 3.819 postingan #twitter-feed (akun X
 // resminya, Jul 2023 sampai 21 Des 2026): jadwal banner (reverse-1999-banner.mjs), karakter 6★ tiap versi, dan jadwal 4.0.
-// Peluang summon dan tanggal banner Drake dari wiki Fandom. Halaman Karakter: reverse-1999-karakter.mjs. Bagian pemain baru dan
+// Peluang summon dari wiki Fandom. Banner Drake dan jadwal 4.0 dari gambar "Ver.4.0 Event Calendar" di #uttu-extra-issue (17 Des
+// 2026). Halaman Karakter: reverse-1999-karakter.mjs. Bagian pemain baru dan
 // banner From the Lake's Heart Januari 2027 dari #newbie-guide & FAQ (14 Des 2026).
 //
 // Sengaja TIDAK ditulis: harga paket, undian uang tunai, lomba kreator, dan event khusus Discord yang butuh undangan orang lain.
@@ -103,7 +104,7 @@ export default {
       "Current banners, the version 4.0 schedule and rewards, over 200 free summons for new players, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-21T13:00:00Z",
+  diperbarui: "2026-12-21T13:30:00Z",
   ringkas: t(
     "Reverse: 1999 adalah RPG strategi giliran dari Bluepoch tentang Vertin, yang menyelamatkan orang dari \"Storm\", badai yang memutar balik waktu. Server globalnya dibuka 26 Oktober 2023 untuk iOS, Android, dan PC, dan versi baru datang kira-kira tiap enam minggu.",
     "Reverse: 1999 is a turn-based strategy RPG by Bluepoch about Vertin, who saves people from the \"Storm\" that turns back time. Its global server opened on 26 October 2023 for iOS, Android and PC, and a new version arrives roughly every six weeks.",
@@ -128,6 +129,11 @@ export default {
       sampai: "2027-01-22T09:59:00Z",
       id: ["From the Lake's Heart, 1 sampai 22 Januari", "Banner pilihan karakter limited lama: Nautika, Lucy, Anjo Nala, Liang Yue, atau Jiu Niangzi."],
       en: ["From the Lake's Heart, 1 to 22 January", "A selection banner for past limited characters: Nautika, Lucy, Anjo Nala, Liang Yue or Jiu Niangzi."],
+    },
+    {
+      sampai: "2027-01-28T09:59:00Z",
+      id: ["Banner Drake, 7 sampai 28 Januari", "To Be and to Burn. Drake (Beast) adalah karakter 6★ baru kedua di versi 4.0."],
+      en: ["Drake's banner, 7 to 28 January", "To Be and to Burn. Drake (Beast) is the second new 6★ character in version 4.0."],
     },
     {
       sampai: "2027-01-28T10:00:00Z",
@@ -200,7 +206,7 @@ export default {
         { nama: "The Book of Whys", id: "Flutterpage (Star), sampai 29 Desember. Ini banner reguler yang ganti tiap 14 hari.", en: "Flutterpage (Star), until 29 December. This is the regular banner that changes every 14 days." },
         { nama: "Ripples on the Water", id: "Pilih satu dari 37, Centurion, Voyager, Isolde, J, atau Regulus, sampai 28 Januari. Pilihannya bisa diganti kapan saja.", en: "Pick one of 37, Centurion, Voyager, Isolde, J or Regulus, until 28 January. You can change your pick at any time." },
         { nama: "From the Lake's Heart", id: "Pilih satu karakter limited lama, 1 sampai 22 Januari: Nautika, Lucy, Anjo Nala, Liang Yue, atau Jiu Niangzi.", en: "Pick one past limited character, 1 to 22 January: Nautika, Lucy, Anjo Nala, Liang Yue or Jiu Niangzi." },
-        { nama: "To Be and to Burn", id: "Drake (Beast), 7 sampai 28 Januari. Tanggalnya dari wiki komunitas, karena jadwal resminya belum keluar.", en: "Drake (Beast), 7 to 28 January. The dates come from the community wiki, because the official schedule is not out yet." },
+        { nama: "To Be and to Burn", id: "Drake (Beast), karakter 6★ baru, 7 sampai 28 Januari.", en: "Drake (Beast), a new 6★ character, 7 to 28 January." },
       ],
     },
     {
@@ -228,11 +234,13 @@ export default {
       judul: t("Jadwal versi 4.0", "Version 4.0 schedule"),
       ket: t("Yang baru mulai pukul 17.00 WIB di tanggalnya.", "New things start at 10:00 UTC on the day."),
       baris: [
-        { nama: t("24 Desember", "24 December"), id: "Garment Regulus The Greatest Chord, event Art of Illumination, dan The Sun's Thrall di Mane's Bulletin.", en: "Regulus's garment The Greatest Chord, the Art of Illumination event, and The Sun's Thrall in Mane's Bulletin." },
+        { nama: t("24 Desember", "24 December"), id: "Garment Regulus The Greatest Chord, event Art of Illumination, The Sun's Thrall di Mane's Bulletin, dan event A Snowflake Like No Other dengan 180 Clear Drop sampai 7 Januari.", en: "Regulus's garment The Greatest Chord, the Art of Illumination event, The Sun's Thrall in Mane's Bulletin, and A Snowflake Like No Other with 180 Clear Drops until 7 January." },
         { nama: t("29 Desember", "29 December"), id: "Banner reguler berikutnya.", en: "The next regular banner." },
         { nama: t("31 Desember", "31 December"), id: "Distortion of Faith Type II di Mane's Bulletin.", en: "Distortion of Faith Type II in Mane's Bulletin." },
-        { nama: t("1 Januari", "1 January"), id: "Banner pilihan From the Lake's Heart dibuka sampai 22 Januari.", en: "The From the Lake's Heart selection banner opens until 22 January." },
-        { nama: t("7 Januari", "7 January"), id: "Putaran kedua login harian, dan banner Beryl selesai.", en: "The second round of daily logins starts, and Beryl's banner ends." },
+        { nama: t("1 Januari", "1 January"), id: "Banner pilihan From the Lake's Heart dibuka sampai 22 Januari. Lucidscape diulang, dengan 700 Clear Drop.", en: "The From the Lake's Heart selection banner opens until 22 January. Lucidscape resets, with 700 Clear Drops." },
+        { nama: t("7 Januari", "7 January"), id: "Banner Drake dan putaran kedua login harian dimulai, dan banner Beryl selesai. Event Critter Crash: Roaming in Mor Pankh juga dibuka.", en: "Drake's banner and the second round of daily logins start, and Beryl's banner ends. The Critter Crash: Roaming in Mor Pankh event opens too." },
+        { nama: t("16 Januari", "16 January"), id: "Limbo diulang, dengan 700 Clear Drop. Putaran sebelumnya dimulai 16 Desember.", en: "Limbo resets, with 700 Clear Drops. The previous round started on 16 December." },
+        { nama: t("21 Januari", "21 January"), id: "Event Silhouettes Along the Thames, dengan 400 Clear Drop. Cuma sampai 28 Januari.", en: "The Silhouettes Along the Thames event, with 400 Clear Drops. It only runs until 28 January." },
         { nama: t("25 Januari", "25 January"), id: "Event web The Gatekeeper's Footnotes, yang membagikan Clear Drop, selesai pukul 11.00 WIB.", en: "The Gatekeeper's Footnotes, a web event that gives out Clear Drops, ends at 04:00 UTC." },
         { nama: t("28 Januari", "28 January"), id: "Versi 4.0 selesai.", en: "Version 4.0 ends." },
       ],
@@ -244,7 +252,7 @@ export default {
         { nama: t("10 summon", "10 summons"), id: "Cukup login sekali.", en: "Just log in once." },
         { nama: "20 Unilog", id: "Satu tiap hari login, dalam dua putaran. Putaran kedua mulai 7 Januari.", en: "One for each day you log in, over two rounds. The second round starts on 7 January." },
         { nama: "Night of Endless Melodies", id: "10 summon, satu 6★ yang belum kamu punya, satu 6★ Euphoria pilihanmu, dan satu 5★ pilihanmu. Login pertama memberi 5 Starlit Plectrum, lalu 1 tiap hari sampai 16.", en: "10 summons, a 6★ you do not own, a 6★ Euphoria of your choice and a 5★ of your choice. The first login gives 5 Starlit Plectrums, then 1 a day up to 16." },
-        { nama: "3310 Clear Drop", id: "Dari cerita utama dan event baru.", en: "From the new main story and events." },
+        { nama: "3310 Clear Drop", id: "Dari cerita utama dan event baru. Chapter 14 dan Special Chapter-nya saja sudah memberi 2.130.", en: "From the new main story and events. Chapter 14 and its Special Chapter alone give 2,130." },
         { nama: t("Garment Voyager", "Voyager's garment"), id: "Gabungkan dua hadiah login, Roar Jukebox dan Cut-to-fit Garment.", en: "Combine two login rewards, the Roar Jukebox and the Cut-to-fit Garment." },
         { nama: t("Garment Regulus", "Regulus's garment"), id: "Login mulai 24 Desember.", en: "Log in from 24 December." },
         { nama: "37", id: "Bahan upgrade Euphoria dan satu Psychube, juga dari login.", en: "A Euphoria upgrade item and a Psychube, also from logging in." },
