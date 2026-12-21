@@ -19,7 +19,7 @@ import { fileURLToPath } from "node:url";
 import { GAMES, PENSIUN_IDS } from "./src/games.mjs";
 import { keluargaGame } from "./src/discord-sumber.mjs";
 import { fetchHoyo } from "./src/sources/hoyo.mjs";
-import { fetchWiki } from "./src/sources/wiki.mjs";
+import { fetchWiki, tandaiVersiLama } from "./src/sources/wiki.mjs";
 import { fetchHoyolabCodes } from "./src/sources/hoyolab.mjs";
 import { fetchTotWiki } from "./src/sources/totwiki.mjs";
 import { fetchCrimsonwitch } from "./src/sources/crimsonwitch.mjs";
@@ -272,6 +272,10 @@ async function main() {
     if (p && !p.bulk && editorialSaja(p) && t >= GELOMBANG_16DES[0] && t < GELOMBANG_16DES[1]) { it.bulk = true; gelombang++; }
   }
   if (gelombang) console.log(`  ↪ ${gelombang} kode satu-situs dari gelombang 16 Des 08:03 → impor massal`);
+
+  // Kode dari versi game sebelumnya yang wikinya tak tahu kapan habis (Reverse: 1999) → CEK DULU.
+  const versiLama = tandaiVersiLama(freshItems, (it) => aktifDulu.get(codeKey(it, true)));
+  if (versiLama) console.log(`  ↪ ${versiLama} kode dari versi sebelumnya tanpa tanggal habis → CEK DULU`);
 
   // SUMBER BEKU (audit masalah 6). redeem-code-tracker masih bisa dibuka tapi
   // berhenti menambah kode — terbaru 19 Nov 2026 — dan tak ada yang tahu, karena
