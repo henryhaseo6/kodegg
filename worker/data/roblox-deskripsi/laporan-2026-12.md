@@ -3323,3 +3323,21 @@ Versi 2026-12-21 09:58 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang diketik. Ajakan join grup NOYO, like, dan favorite bukan kode; tidak ada kode yang bisa disalin.
 
+## 2026-12-21 11:05 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 4 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **1000LIKES** · Drop An Egg To The Core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Drop An Egg To The Core · 4411 pemain · [deskripsi](https://www.roblox.com/games/126736795799098/)
+Versi 2026-12-21 11:01 UTC · berubah +1/−0 baris
+  + `・1000LIKES`
+Kode:
+- BARU · **1000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **100LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **core** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **release** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari daftar ACTIVE CODES. 'next code at 1000 likes' adalah target like, bukan kode. Hadiah tidak disebut untuk tiap kode, jadi dikosongkan.
+
+**Tanpa kode & tanpa catatan (1):** Ability Craft (game baru dipantau / potret pertama)
+
