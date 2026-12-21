@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:01:17.615Z",
+ "updatedAt": "2026-12-21T19:12:12.853Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,7 +28,7 @@
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584646739418419233",
-  "1584114733475438642": "1584639007093170329",
+  "1584114733475438642": "1584648235149168764",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584629532915273860",
   "1584636479571886150": "1584636605996470277"
@@ -6842,29 +6842,12 @@
    "server": "Roll for Cars",
    "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584235830950629558",
    "channelAsal": "Roll for Cars #codes",
-   "kode": [
-    {
-     "code": "100KMEMBERS",
-     "reward": "3X Money Boost for 10 minutes",
-     "endsAt": null
-    },
-    {
-     "code": "12MILLIONSVISITS",
-     "reward": "- 20 minutes of Cash",
-     "endsAt": null
-    }
-   ],
+   "kode": [],
+   "dihapus": true,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "# **__Code Master List for “Roll for Cars”__** 1) **8MILLIONVISITS** - 20 minutes of Cash 2) **100KMEMBERS** - 3X Money Boost for 10 minutes 3) **5KCOMMUNITY** - 3X Faster Garage for 20 minutes 4) **12MILLIONSVISITS ** - 20 minutes of Cash 5) **BESTCOMMUNITY** - 5x garage for 20 ",
-   "ragu": [
-    {
-     "code": "BESTCOMMUNITY",
-     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
-    }
-   ],
-   "ai": true
+   "cuplikan": ""
   },
   {
    "id": "1584636374240206951",
@@ -6956,6 +6939,38 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "## Wave Changes: - Increased the chances of any Epic+ cosmetic showing up in the \"Waves\" Market - Shard milestones are now given every 5 waves up to wave 100 (after clearing the wave) - Lowered the rate at which Gold turns into Shards at the end of a run - (Gem rewards are unchan"
+  },
+  {
+   "id": "1584648235149168764",
+   "waktu": "2026-12-20T15:47:35.777Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584235830950629558",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "10KMEMBERS",
+     "reward": "5x cash boost for 20 minutes _[Added 22/12/2026]",
+     "endsAt": null
+    },
+    {
+     "code": "ADVENT22",
+     "reward": "20 min cash _[Added 22/12/2026]",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# **__Code Master List for “Roll for Cars”__** 1) **BESTCOMMUNITY** - 5x garage for 20 minutes _[Added 22/12/2026]_ 2) **10KMEMBERS** - 5x cash boost for 20 minutes _[Added 22/12/2026]_ 3) **ADVENT22** - 20 min cash _[Added 22/12/2026]_ ### _Thank you for supporting **Roll for Ca",
+   "ragu": [
+    {
+     "code": "BESTCOMMUNITY",
+     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
+    }
+   ],
+   "ai": true
   }
  ]
 }
