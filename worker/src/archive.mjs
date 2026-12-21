@@ -199,6 +199,14 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
         existing.endsAt = item.endsAt;
         existing.expiredAt = item.endsAt;
       }
+      // Masa berlaku dari developer menang atas tanggal situs lain: kode tak mungkin mati SESUDAH batas resminya
+      // (NTE DRAGONGIRL habis 28 Jul 2026, tapi tercatat 16 Des, saat situs lain akhirnya mencabutnya; 21 Des 2026).
+      // Cuma memajukan tanggal, jadi kode yang mati lebih cepat karena kuotanya habis tak ikut berubah.
+      if (item.source === "Discord resmi" && existing.source !== "Discord resmi" && item.expiredBy === "sumber" && kedaluwarsa(item)
+        && Date.parse(item.endsAt) < Math.min(diarsip, Date.parse(existing.endsAt ?? "") || Infinity) && !(Date.parse(existing.date ?? "") > Date.parse(item.endsAt))) {
+        existing.endsAt = item.endsAt;
+        existing.expiredAt = item.endsAt;
+      }
       // Vonis PRIMER mengunci (audit masalah 13, 16 Des 2026). Alasan arsip dulu
       // tak pernah diperbarui, jadi kode yang diarsip lewat jalur lemah (hilang,
       // sepi-den, cek-mandek, editorial, atau entri lama tanpa alasan) tetap

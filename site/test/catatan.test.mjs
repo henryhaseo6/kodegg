@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { semuaCatatan, urutanKode } from "../src/lib/catatan.mjs";
+import { catatanGame, semuaCatatan, urutanKode } from "../src/lib/catatan.mjs";
 
 const now = Date.parse("2026-12-18T14:00:00Z");
 
@@ -322,4 +322,32 @@ test("Reverse: 1999: kode resminya ada di riwayat, tabel versinya urut, dan angk
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) if (!/WIB/.test(b.id)) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
+
+test("Neverness to Everness: kode cocok dengan channel resminya, tabel karakter utuh, dan versi yang belum rilis tak tampil", async () => {
+  const { existsSync } = await import("node:fs"), { RIWAYAT_NTE } = await import("../../worker/src/riwayat-nte.mjs");
+  const { BAHAN, BOARD, HADIAH, NAMA } = await import("../src/catatan/nte-karakter.mjs");
+  const c = catatanGame("nte"), resmi = RIWAYAT_NTE.flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(resmi.length, 32);
+  assert.equal(new Set(resmi).size, 32);
+  const ditulis = c.update.flatMap((u) => u.kode), rilis16 = Date.now() >= Date.parse("2026-12-23T03:00:00Z"), k16 = ["CRAZYPUKALAND", "RVRomance", "FINALE1223"];
+  assert.equal(new Set(ditulis).size, ditulis.length, "tiap kode sekali saja");
+  assert.deepEqual(resmi.filter((k) => !ditulis.includes(k) && (rilis16 || !k16.includes(k))), []);
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && u.gambar), "versi yang belum rilis tak tampil, dan semua update bergambar");
+  assert.equal(NAMA.length, 28);
+  assert.deepEqual([...BAHAN.map((b) => b[0])].sort(), [...NAMA].sort());
+  for (const [n] of [...BOARD, ...HADIAH]) assert.ok(NAMA.includes(n), n);
+  // Satu board = tepat tiga minggu, tak ada celah, dan yang "2 kali" memang debutnya lebih awal.
+  for (const [n, , r, pertama, kali] of BOARD) {
+    const [a, b] = r.split(" – ").map((x) => Date.parse(x));
+    assert.equal((b - a) / 864e5, 21, n);
+    assert.equal(kali, Date.parse(pertama) < a ? "2" : "1", n);
+  }
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of Array.isArray(x.data) ? x.data : x.data[l]) {
+    assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
+    assert.ok(r.every(Boolean), `${x.judul.en}: ${r[0]}`);
+  }
+  const berkas = [...NAMA.map((n) => c.karakter.tabel[0].ikon.url(n)), ...c.update.flatMap((u) => [u.gambar.src, u.gambar.besar]).filter(Boolean), c.gambarAtas.src, c.gambarAtas.besar];
+  for (const b of berkas) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
+  for (const x of c.angka) for (const b of x.baris) for (const l of ["id", "en"]) assert.ok(!/undefined|NaN/.test(b[l]), b[l]);
 });

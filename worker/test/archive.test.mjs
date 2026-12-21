@@ -280,3 +280,18 @@ test("vonis primer menaikkan alasan arsip yang lemah (kunci 'mati tetap mati'), 
   assert.equal(by.B.expiredBy, "primer");
   assert.equal(by.C.expiredBy, "uji-manual");
 });
+
+test("masa berlaku resmi memajukan tanggal mati dari situs lain, tapi tak pernah memundurkannya", () => {
+  const lama = (code, expiredAt, endsAt = null, x = {}) => ({ game: "nte", code, source: "editorial", status: "expired", expiredBy: "hilang", date: "2026-07-08T00:00:00.000Z", expiredAt, endsAt, ...x });
+  const resmi = (code, endsAt) => ({ game: "nte", code, source: "Discord resmi", status: "expired", expiredBy: "sumber", endsAt, expiredAt: endsAt });
+  const prev = { active: [], archive: [
+    lama("DRAGONGIRL", "2026-12-16T10:00:00.000Z", "2027-03-27T23:59:00.000Z"),
+    lama("HABISDULUAN", "2026-07-10T00:00:00.000Z"),
+    lama("RESMI", "2026-12-16T10:00:00.000Z", null, { source: "Discord resmi" }),
+    lama("DIPAKAILAGI", "2026-12-16T10:00:00.000Z", null, { date: "2026-11-01T00:00:00.000Z" }),
+  ] };
+  const mati = "2026-07-28T15:59:00.000Z";
+  const { archive } = mergeWithPrevious([], prev.archive.map((c) => resmi(c.code, mati)), prev, new Set(["nte"]), "2026-12-21T16:00:00.000Z", { ci: true });
+  assert.deepEqual(archive.map((c) => [c.code, c.expiredAt.slice(0, 10)]), [["DRAGONGIRL", "2026-07-28"], ["HABISDULUAN", "2026-07-10"], ["RESMI", "2026-12-16"], ["DIPAKAILAGI", "2026-12-16"]]);
+  assert.equal(archive[0].endsAt, mati);
+});

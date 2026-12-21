@@ -45,6 +45,7 @@ import { SERVER_RESMI } from "./discord-sumber.mjs";
 import { RIWAYAT_ACX } from "./riwayat-acx.mjs";
 import { RIWAYAT_AOTR } from "./riwayat-aotr.mjs";
 import { RIWAYAT_FISH_IT } from "./riwayat-fish-it.mjs";
+import { RIWAYAT_NTE } from "./riwayat-nte.mjs";
 import { RIWAYAT_SHINOBI } from "./riwayat-shinobi.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
 import { RIWAYAT_WOS } from "./riwayat-wos.mjs";
@@ -265,6 +266,8 @@ export const PENGUMUMAN_MANUAL = [
   { game: "r1999", platform: "mobile", waktu: "2026-12-16T10:00:00Z", server: "Reverse: 1999 #announcements", url: "https://discord.com/channels/928141101846650890/929226112368783431/1582698841419812934", dariTeks: true, berlaku: "2026-12-18T04:59:59Z",
     teks: "Giftcode: TempestWitch",
     kode: [{ code: "TempestWitch", reward: "Exquisite Insight Casket x1, Jar of Picrasma Candy (Limited Time) x1, MF Polarization x1, Sharpodonty x10,000" }] },
+  // Neverness to Everness — #gift-code: riwayat-nte.mjs.
+  ...RIWAYAT_NTE,
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.

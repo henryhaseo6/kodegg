@@ -24,7 +24,9 @@ for (const game of process.argv.slice(2)) {
   const item = [...new Set(buangSalahCatat([...kode.active, ...kode.archive]).filter((c) => c.game === game && c.reward).flatMap((c) => pecahHadiah(c.reward).filter((x) => !x.pemisah).map((x) => namaItem(x.teks))))].filter((n) => n && n.length < 60 && !/[|#<>[\]{}]|^\d/.test(n)).sort();
   const D = join(SITUS, "public/assets/item", game), ada = {}, kurang = [];
   mkdirSync(D, { recursive: true });
-  const POLA = [(n) => `File:Item ${n}.png`, (n) => `File:${n}.png`, (n) => `File:${n} Icon.png`, (n) => `File:Icon ${n}.png`];
+  const POLA = [(n) => `File:Item ${n}.png`, (n) => `File:${n}.png`, (n) => `File:${n} Icon.png`, (n) => `File:Icon ${n}.png`,
+    // "BeetleCoin", tulisan redeem-code-tracker untuk "Beetle Coin".
+    (n) => `File:Item ${n.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/_/g, " ")}.png`];
   for (const pola of POLA) for (let sisa = item.filter((n) => !ada[n]), i = 0; i < sisa.length; i += 45) {
     const u = new URL(`https://${host}/api.php`);
     for (const [k, v] of Object.entries({ action: "query", format: "json", formatversion: 2, redirects: 1, prop: "imageinfo", iiprop: "url", titles: sisa.slice(i, i + 45).map(pola).join("|") })) u.searchParams.set(k, v);

@@ -240,7 +240,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
           {kode.length > 0
             ? <ul class="hg-k3">{kode.slice(0, 4).map((x) => <li><code>{x.code}</code>{x.reward && <span>{x.reward}</span>}</li>)}</ul>
             : <p class="gp-note">{id ? "Belum ada kode aktif saat ini." : "No active codes right now."}</p>}
-          <a class="kg-btn-acc hg-semua" href={kodePath}>{id ? `LIHAT ${kode.length} KODE AKTIF` : `SEE ${kode.length} ACTIVE CODES`}</a>
+          <a class="kg-btn-acc hg-semua" href={kodePath}>{kode.length ? (id ? `LIHAT ${kode.length} KODE AKTIF` : `SEE ${kode.length} ACTIVE CODES`) : id ? "LIHAT HALAMAN KODE" : "SEE THE CODE PAGE"}</a>
         </section>
         {sub === "panduan" ? (
           <section class="gp-blk">
