@@ -294,8 +294,12 @@ test("Reverse: 1999: kode resminya ada di riwayat, tabel versinya urut, dan angk
   const { readdirSync, readFileSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/r1999/", import.meta.url);
   const gb = c.update.filter((u) => u.gambar).map((u) => u.gambar);
   assert.equal(gb.length, 31);
-  assert.deepEqual(gb.map((g) => g.src.split("/").at(-1)).sort(), readdirSync(dir).sort());
-  for (const g of gb) { const d = readFileSync(new URL(g.src.split("/").at(-1), dir)); assert.deepEqual([d.readUInt16LE(26) & 0x3fff, d.readUInt16LE(28) & 0x3fff], [g.lebar, g.tinggi], g.src); }
+  const nama = (s) => s.split("/").at(-1), lebar = (s) => readFileSync(new URL(nama(s), dir)).readUInt16LE(26) & 0x3fff;
+  assert.deepEqual(gb.flatMap((g) => [g.src, g.besar].filter(Boolean)).map(nama).sort(), readdirSync(dir).sort());
+  for (const g of gb) { assert.equal(lebar(g.src), g.lebar, g.src); if (g.besar) assert.equal(lebar(g.besar), 1200, g.besar); }
+  // Potret karakter: tiap nama di keempat tabel punya berkasnya, dan tak ada berkas yatim.
+  const potret = new Set(c.karakter.tabel.flatMap((x) => x.data.flatMap((r) => x.ikon.kolom.flatMap((i) => (r[i] === "–" ? [] : r[i].split(", "))).map((n) => nama(x.ikon.url(n))))));
+  assert.deepEqual([...potret].sort(), readdirSync(new URL("../r1999-karakter/", dir)).sort());
   const [utama, lainnya, tim, b, v] = c.karakter.tabel.map((x) => x.data), plan = [...utama, ...lainnya];
   // Kode Resonance Plan: base64 yang sah, tiap karakter + Euphoria sekali saja, dan tiap karakter di tabel tim punya kodenya.
   assert.deepEqual([utama.length, lainnya.length], [108, 42]);

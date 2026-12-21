@@ -9,7 +9,7 @@
 // Sengaja TIDAK ditulis: harga paket, undian uang tunai, lomba kreator, dan event khusus Discord yang butuh undangan orang lain.
 // Tak ada yang diuji di dalam game.
 import { BANNER } from "./reverse-1999-banner.mjs";
-import { PLAN, PLAN_LAIN, TIM } from "./reverse-1999-karakter.mjs";
+import { PLAN, PLAN_LAIN, potret, TIM } from "./reverse-1999-karakter.mjs";
 const t = (id, en) => ({ id, en });
 /** [versi, nama, tanggal rilis, karakter 6★ baru]. Terbaru dulu. */
 export const VERSI = [
@@ -81,14 +81,15 @@ const TAMBAH = {
   "2023-10-26": { id: "Server global dibuka di iOS, Android, dan PC.", en: "The global server opened on iOS, Android and PC." },
 };
 /**
- * Gambar rilis resmi tiap versi (karya Bluepoch, dari pengumuman "is now available!" di #announcements), dikecilkan ke lebar 768:
+ * Gambar rilis resmi tiap versi (karya Bluepoch, dari pengumuman "is now available!" di #announcements), dikecilkan ke lebar 768 dan 1200
+ * (layar HP rapat butuh sekitar 1.100; sumber 1.6 cuma 800):
  * public/assets/catatan/r1999/. Versi 1.1 tak punya. Kalau Bluepoch minta dihapus: hapus foldernya dan baris `gambar` di bawah.
  */
 const berkasGambar = (v, nama) => (v === "Collab" ? (nama.startsWith("Atomic") ? "atomic-heart" : "assassins-creed") : v);
 const update = VERSI.map(([v, nama, tgl, karakter]) => {
   const x = TAMBAH[tgl] ?? {}, judul = v === "Collab" ? nama : v === "1.0" ? null : `Version ${v}: ${nama}`;
   const baru = karakter === "–" ? null : karakter;
-  const gambar = v === "1.1" ? null : { src: `/assets/catatan/r1999/${berkasGambar(v, nama)}.webp`, lebar: 768, tinggi: v === "1.2" ? 402 : 432, id: `Gambar rilis resmi Reverse: 1999 ${judul ?? "Rilis global"}`, en: `Official release art for Reverse: 1999 ${judul ?? "Global release"}` };
+  const gambar = v === "1.1" ? null : { src: `/assets/catatan/r1999/${berkasGambar(v, nama)}.webp`, ...(v === "1.6" ? {} : { besar: `/assets/catatan/r1999/${berkasGambar(v, nama)}-1200.webp` }), lebar: 768, tinggi: v === "1.2" ? 402 : 432, id: `Gambar rilis resmi Reverse: 1999 ${judul ?? "Rilis global"}`, en: `Official release art for Reverse: 1999 ${judul ?? "Global release"}` };
   return {
     ...(gambar ? { gambar } : {}),
     waktu: `${tgl}T12:00:00Z`, ...(x.besar ? { besar: true } : {}), kode: x.kode ?? [],
@@ -170,7 +171,7 @@ export default {
           "Each code sets a whole Resonance layout at once: open Load Settings, choose Use Resonance/Reasoning Plan, then enter the code. E1 and E2 mean with the first or second Euphoria. Some characters do share the same code. Players wrote these on the official Discord forum, mostly in June 2026, so they are not the only good builds.",
         ),
         kolom: { id: ["Karakter", "Kode", "Arketipe"], en: ["Character", "Code", "Archetype"] }, salin: 1,
-        data: PLAN,
+        data: PLAN, ikon: { url: potret, kolom: [0] },
       },
       {
         judul: t("Kode Resonance Plan karakter lainnya", "Resonance Plan codes for other characters"),
@@ -179,7 +180,7 @@ export default {
           "Mostly lower-star characters that new players often use. The codes come from the player-made Resonance Sheet shared on the official Discord, as of 17 December 2026. Only its main recommendation is listed.",
         ),
         kolom: { id: ["Karakter", "Kode", "Untuk"], en: ["Character", "Code", "Built for"] }, salin: 1,
-        data: PLAN_LAIN,
+        data: PLAN_LAIN, ikon: { url: potret, kolom: [0] },
       },
       {
         judul: t("Tim tiap arketipe", "Teams for each archetype"),
@@ -188,7 +189,7 @@ export default {
           "From the player guides on the same forum, September to December 2026. Pick one carry, then fill up with utility and sustain from the same row. The last column has characters from other archetypes that also fit.",
         ),
         kolom: { id: ["Arketipe", "Carry", "Utility", "Sustain", "Tambahan"], en: ["Archetype", "Carry", "Utility", "Sustain", "Extra"] },
-        data: TIM,
+        data: TIM, ikon: { url: potret, kolom: [1, 2, 3, 4] },
       },
       {
         judul: t("Riwayat banner tiap karakter 6★", "Banner history of every 6★ character"),
@@ -197,13 +198,13 @@ export default {
           "Global server, up to 18 December 2026, newest banner first. Only banners featuring that one character are counted. The Ripples column is the last day the character could be picked on Ripples on the Water. The Euphoria column is the version their Euphoria arrived in.",
         ),
         kolom: { id: ["Karakter", "Banner terakhir", "Berapa kali", "Ripples", "Euphoria", "Afflatus"], en: ["Character", "Last banner", "Times", "Ripples", "Euphoria", "Afflatus"] },
-        data: BANNER,
+        data: BANNER, ikon: { url: potret, kolom: [0] },
       },
       {
         judul: t("Semua versi dan karakter barunya", "Every version and its new characters"),
         ket: t("Dari pengumuman rilis dan banner resminya. Cuma karakter 6★ yang ditulis.", "From the official release and banner announcements. Only 6★ characters are listed."),
         kolom: { id: ["Versi", "Nama", "Rilis", "Karakter 6★ baru"], en: ["Version", "Name", "Released", "New 6★ characters"] },
-        data: VERSI,
+        data: VERSI, ikon: { url: potret, kolom: [3] },
       },
     ],
     sumber: {

@@ -1,16 +1,20 @@
 ---
 // Tabel angka lebar: isinya sama di dua bahasa, cuma judul kolomnya yang beda (mis. catatan/wos-tabel.mjs).
 // `salin` = nomor kolom yang isinya kode dengan tombol Salin (halamannya memuat CopyScript).
+// `ikon` = { url(nama), kolom: [nomor kolom berisi nama karakter, dipisah koma] }: potret kecil di depan tiap nama.
 // Di layar sempit tabelnya digeser ke samping, dan kolom pertamanya tetap terlihat.
-interface Props { lang: "id" | "en"; tabel: { judul: Record<string, string>; kolom: Record<string, string[]>; data: string[][]; salin?: number } }
+interface Props { lang: "id" | "en"; tabel: { judul: Record<string, string>; kolom: Record<string, string[]>; data: string[][]; salin?: number; ikon?: { url: (nama: string) => string; kolom: number[] } } }
 const { lang, tabel } = Astro.props;
 const [salin, beres] = lang === "id" ? ["Salin", "Tersalin"] : ["Copy", "Copied"];
+// "2026-12-15 – 2026-12-29" hanya boleh pindah baris di tanda pisahnya.
+const rentang = (s: string) => /^\d{4}-\d\d-\d\d – \d{4}-\d\d-\d\d$/.test(s) ? s.split(" – ") : null;
+const orang = (s: string, i: number) => (tabel.ikon?.kolom.includes(i) && s !== "–" ? s.split(", ").map((n) => [n, tabel.ikon!.url(n)]) : null);
 ---
 
 <div class="ta" tabindex="0" role="region" aria-label={tabel.judul[lang]}>
   <table>
     <thead><tr>{tabel.kolom[lang].map((k) => <th scope="col">{k}</th>)}</tr></thead>
-    <tbody>{tabel.data.map((r) => <tr>{r.map((s, i) => (i === 0 ? <th scope="row">{s}</th> : i === tabel.salin ? <td class="kd"><code>{s}</code><button type="button" class="kg-btn" data-copy={s} data-label={salin} data-done={beres} aria-label={`${salin} ${tabel.kolom[lang][i]} ${r[0]}`}>{salin}</button></td> : <td class:list={{ kosong: s === "–" }}>{s}</td>))}</tr>)}</tbody>
+    <tbody>{tabel.data.map((r) => <tr>{r.map((s, i) => (i === 0 ? <th scope="row">{orang(s, i)?.map(([n, src]) => <span class="or"><img src={src} width="44" height="44" loading="lazy" decoding="async" alt="" />{n}</span>) ?? s}</th> : i === tabel.salin ? <td class="kd"><code>{s}</code><button type="button" class="kg-btn" data-copy={s} data-label={salin} data-done={beres} aria-label={`${salin} ${tabel.kolom[lang][i]} ${r[0]}`}>{salin}</button></td> : <td class:list={{ kosong: s === "–", ors: orang(s, i) }}>{orang(s, i)?.map(([n, src]) => <span class="or"><img src={src} width="30" height="30" loading="lazy" decoding="async" alt="" />{n}</span>) ?? (rentang(s) ? <><span class="tg">{rentang(s)![0]} –</span>{" "}<span class="tg">{rentang(s)![1]}</span></> : s)}</td>))}</tr>)}</tbody>
   </table>
 </div>
 
@@ -23,8 +27,19 @@ const [salin, beres] = lang === "id" ? ["Salin", "Tersalin"] : ["Copy", "Copied"
   tbody th { background: var(--bg); font-weight: 700; color: var(--txt); white-space: nowrap; }
   th:first-child { position: sticky; left: 0; }
   td { color: #b7c1cd; }
+  .or { display: flex; align-items: center; gap: 10px; }
+  .or img { flex: none; border-radius: 6px; background: var(--surface); }
+  .ors { min-width: 150px; }
+  .ors .or { gap: 8px; white-space: nowrap; }
+  .ors .or + .or { margin-top: 5px; }
+  .tg { white-space: nowrap; }
   .kosong { color: var(--faint); }
   .kd code { display: block; margin: 0 0 6px; font-family: var(--mono); font-size: 12px; line-height: 1.5; color: var(--txt); overflow-wrap: anywhere; }
   .kd button { min-width: 92px; padding: 6px 12px; }
-  @media (max-width: 760px) { table { width: max-content; min-width: 100%; } td, thead th { max-width: 170px; } }
+  @media (max-width: 760px) {
+    table { width: max-content; min-width: 100%; }
+    td, thead th { max-width: 170px; }
+    th .or { gap: 8px; width: 124px; white-space: normal; line-height: 1.3; }
+    th .or img { width: 36px; height: 36px; }
+  }
 </style>

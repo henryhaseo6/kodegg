@@ -104,7 +104,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
               {c.karakter.tabel.map((x) => (
                 <section id={jangkar(x.judul.en)}><h2>{x.judul[lang]}</h2><p>{x.ket[lang]}</p><TabelAngka lang={lang} tabel={x} /></section>
               ))}
-              <p class="hg-sumber">{c.karakter.sumber[lang][0]}{" "}<a href={c.karakter.sumber.url} target="_blank" rel="noopener nofollow">{c.karakter.sumber[lang][1]}</a>.</p>
+              <p class="hg-sumber">{c.karakter.sumber[lang][0]}{" "}<a href={c.karakter.sumber.url} target="_blank" rel="noopener nofollow">{c.karakter.sumber[lang][1]}</a>.{c.gambarMilik && (id ? ` Potret karakternya milik ${c.gambarMilik}.` : ` The character portraits belong to ${c.gambarMilik}.`)}</p>
               <CopyScript />
             </>
           )}
@@ -146,7 +146,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                             <img src={u.banner.src} width="768" height="432" loading="lazy" decoding="async" alt={id ? `Banner event resmi ${u.id[0]} di ${N}` : `Official event banner for ${u.en[0]} in ${N}`} />
                           </a>
                         )}
-                        {u.gambar && <img class="hg-gb" src={u.gambar.src} width={u.gambar.lebar} height={u.gambar.tinggi} loading="lazy" decoding="async" alt={u.gambar[lang]} />}
+                        {u.gambar && <img class="hg-gb" src={u.gambar.src} srcset={u.gambar.besar && `${u.gambar.src} 768w, ${u.gambar.besar} 1200w`} sizes="(max-width: 620px) 93vw, 560px" width={u.gambar.lebar} height={u.gambar.tinggi} loading="lazy" decoding="async" alt={u.gambar[lang]} />}
                         {u.rincian && <ul>{u.rincian[lang].map(pisahLabel).map(([l, r]) => <li>{l && <b>{l}:</b>}{l && " "}{r}</li>)}</ul>}
                         {u.video && <VideoResmi lang={lang} id={u.video.id} judul={u.video.judul} />}
                         {u.kode.length > 0 && (
