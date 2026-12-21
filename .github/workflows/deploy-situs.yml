@@ -87,6 +87,11 @@ jobs:
       - name: Periksa hasil build
         run: node worker/cek-hasil-build.mjs site/dist "$SHA"
 
+      # Sidik isi yang SEDANG tayang, diambil sebelum ditimpa. Pembanding untuk langkah "Kabari Bing" di bawah.
+      - name: Simpan sidik halaman yang tayang
+        if: env.CABANG == 'main'
+        run: curl -sf --max-time 15 -A 'KodeGGBot/1.0 (+https://kodegg.com)' "https://kodegg.com/sidik.json?cek=$SHA" -o "$RUNNER_TEMP/sidik-lama.json" || echo "belum ada sidik yang tayang"
+
       - name: Unggah ke Cloudflare Pages
         id: unggah
         env:
@@ -111,6 +116,13 @@ jobs:
       - name: Pastikan sudah tampil di kodegg.com
         if: steps.unggah.outputs.terunggah == '1' && env.CABANG == 'main'
         run: bash .github/skrip/tunggu-deploy.sh "$SHA" 18 10 || echo "::warning::unggahan selesai tapi build-id situs belum berubah"
+
+      # Catatan, halaman Update & Panduan, dan kode resmi yang dimasukkan dari Discord tak lewat jalur "kode baru"
+      # (push-notify.yml), jadi dulu Bing tak pernah dikabari. Tak pernah menggagalkan deploy.
+      - name: Kabari Bing halaman yang berubah (IndexNow)
+        if: steps.unggah.outputs.terunggah == '1' && env.CABANG == 'main'
+        continue-on-error: true
+        run: node worker/indexnow.mjs --sidik="$RUNNER_TEMP/sidik-lama.json",site/dist/sidik.json
 
       # Dua kegagalan beruntun → satu issue (email ke pemilik). Satu kegagalan pulih sendiri di
       # permintaan berikutnya, dan selama gagal Cloudflare kembali membangun dari Git.

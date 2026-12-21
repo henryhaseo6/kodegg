@@ -729,6 +729,10 @@ export async function loadRobloxCatalog() {
     const ms = rilis || (c.bulk ? 0 : Date.parse(c.firstSeenAt ?? "")) || 0;
     if (ms > (newestByGame[c.game] ?? 0)) newestByGame[c.game] = ms;
   }
+  // Kode yang HANYA ditulis developer (Discord, deskripsi game) juga mengubah halamannya. Yang sudah dicatat sumber tak
+  // dihitung lagi: halamannya cuma dapat badge "resmi", dan tanggal masuk kodenya sudah dihitung di atas.
+  for (const [g, d] of Object.entries(await bacaDeskripsi()))
+    for (const k of d) if (!k.aktif) lastChangeByGame[g] = Math.max(lastChangeByGame[g] ?? 0, Date.parse(k.sejak ?? "") || 0);
   return Object.entries(games)
     .map(([id, g]) => ({
       id,

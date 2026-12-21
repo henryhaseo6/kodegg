@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { urlBerubah, urlSitemap, urlSitemapSemua, adalahIndeksSitemap, badan, kirim, KUNCI, MAKS_URL } from "../src/indexnow.mjs";
+import { MAKS_SIDIK, urlBerubah, urlSidik, urlSitemap, urlSitemapSemua, adalahIndeksSitemap, badan, kirim, KUNCI, MAKS_URL } from "../src/indexnow.mjs";
 
 const S = "https://kodegg.com";
 
@@ -60,4 +60,29 @@ test("urlSitemapSemua: indeks sitemap diikuti ke anak-anaknya, sitemap biasa dib
   ]);
   assert.equal(diambil.length, 3);
   assert.deepEqual(await urlSitemapSemua("https://kodegg.com/sitemap-a.xml", ambil), ["https://kodegg.com/id/", "https://kodegg.com/en/"]);
+});
+
+// /sidik.json: catatan, halaman Update & Panduan, dan kode resmi (21 Des 2026: Bing dulu cuma dikabari soal kode baru dari bot).
+const sidik = (halaman, v = 1) => ({ v, halaman });
+
+test("sidik berubah atau halamannya baru → dua bahasa dikabari, yang sama dan yang hilang tidak", () => {
+  const lama = sidik({ "/id/roblox/a/": ["/en/roblox/a/", "1", "2026-12-20"], "/id/roblox/a/update/": ["/en/roblox/a/updates/", "2", "2026-12-20"], "/id/roblox/hilang/": ["/en/roblox/hilang/", "9", "2026-12-20"] });
+  const baru = sidik({ "/id/roblox/a/": ["/en/roblox/a/", "1", "2026-12-21"], "/id/roblox/a/update/": ["/en/roblox/a/updates/", "3", "2026-12-21"], "/id/game/b/": ["/en/game/b/", "4", "2026-12-01"] });
+  assert.deepEqual(urlSidik(lama, baru), { urls: [`${S}/id/roblox/a/update/`, `${S}/en/roblox/a/updates/`, `${S}/id/game/b/`, `${S}/en/game/b/`], alasan: null });
+  assert.deepEqual(urlSidik(baru, baru).urls, []);
+  assert.match(urlSidik(baru, baru).alasan, /tak ada/);
+});
+
+test("tanpa pembanding, atau cara hitungnya sudah beda: cuma yang berubah hari ini", () => {
+  const baru = sidik({ "/id/roblox/a/": ["/en/roblox/a/", "1", "2026-12-21"], "/id/roblox/b/": ["/en/roblox/b/", "2", "2026-12-20"] });
+  const harap = [`${S}/id/roblox/a/`, `${S}/en/roblox/a/`];
+  assert.deepEqual(urlSidik(null, baru, { hariIni: "2026-12-21" }).urls, harap);
+  assert.deepEqual(urlSidik(sidik(baru.halaman, 0), baru, { hariIni: "2026-12-21" }).urls, harap);
+});
+
+test("sidik rusak atau berubah serentak → tak mengirim apa pun, dan alasannya tertulis", () => {
+  assert.deepEqual(urlSidik(sidik({}), null), { urls: [], alasan: "sidik hasil build tak terbaca" });
+  const banyak = sidik(Object.fromEntries(Array.from({ length: MAKS_SIDIK / 2 + 1 }, (_, i) => [`/id/roblox/${i}/`, [`/en/roblox/${i}/`, "x", "2026-12-21"]])));
+  assert.deepEqual(urlSidik(sidik({}), banyak).urls, []);
+  assert.match(urlSidik(sidik({}), banyak).alasan, /batasnya/);
 });
