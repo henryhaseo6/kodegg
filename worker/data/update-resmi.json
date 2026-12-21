@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T04:21:30.584Z",
+ "updatedAt": "2026-12-21T04:41:43.489Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3781,6 +3781,21 @@
   ],
   "wuwa": [
    {
+    "id": "1584430270948315297",
+    "waktu": "2026-12-21T03:42:04.020Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584415633393848403",
+    "jenis": "event",
+    "sampai": "2027-02-01",
+    "judul": {
+     "id": "Convene senjata kolaborasi Spectral Trigger dengan drop rate naik",
+     "en": "Spectral Trigger collab weapon Convene with boosted drop rates"
+    },
+    "isi": {
+     "id": "Selama event, senjata bintang 5 Spectral Trigger serta senjata bintang 4 Discord, Commando of Conviction, dan Jinzhou Keeper mendapat drop rate yang ditingkatkan. Event berlaku selama Version 4.0 hingga 1 Februari 2027 pukul 11:59 (waktu server).",
+     "en": "During the event, the 5-Star weapon Spectral Trigger and the 4-Star weapons Discord, Commando of Conviction, and Jinzhou Keeper receive boosted drop rates. The event runs during Version 4.0 until 1 February 2027 at 11:59 (server time)."
+    }
+   },
+   {
     "id": "1584423631767740518",
     "waktu": "2026-12-21T03:35:55.904Z",
     "url": "https://discord.com/channels/963760374543450182/1464629301503594628/1584414089403441202",
@@ -3880,21 +3895,6 @@
     "isi": {
      "id": "Senjata bintang 5 Nightmare's Desire mendapat peningkatan drop rate mulai 14 Januari 2027 pukul 09:59 waktu server, setelah Version 4.0 Update.",
      "en": "The 5-star weapon Nightmare's Desire receives a boosted drop rate starting 14 January 2027 at 09:59 server time, after the Version 4.0 Update."
-    }
-   },
-   {
-    "id": "1583135537596858572",
-    "waktu": "2026-12-17T05:54:03.897Z",
-    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1582999300303228980",
-    "jenis": "jadwal",
-    "sampai": "2026-12-22",
-    "judul": {
-     "id": "Chapter of the Year Embers of the Everbright dirilis 22 Desember",
-     "en": "Chapter of the Year Embers of the Everbright releases December 22"
-    },
-    "isi": {
-     "id": "Wuthering Waves: Embers of the Everbright akan tayang pada 22 Desember (UTC+8).",
-     "en": "Wuthering Waves: Embers of the Everbright arrives on December 22 (UTC+8)."
     }
    }
   ]
@@ -4461,6 +4461,8 @@
   "1584418983778717867": "05255148e02d",
   "1584420329634383147": "b21dde5d879d",
   "1584424461950517335": "78f3754b1280",
-  "1584423631767740518": "5c6df26798bb"
+  "1584423631767740518": "5c6df26798bb",
+  "1584430270948315297": "d86a5cae8b6a",
+  "1584430357158301821": "0ca553bd99d4"
  }
 }
