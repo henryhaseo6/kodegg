@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T02:51:39.626Z",
+ "updatedAt": "2026-12-21T03:11:39.586Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2350,6 +2350,36 @@
   ],
   "nte": [
    {
+    "id": "1584406176617988158",
+    "waktu": "2026-12-21T02:52:49.785Z",
+    "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584403242434175111",
+    "jenis": "event",
+    "sampai": "2027-01-13",
+    "judul": {
+     "id": "Program Arc Research \"Endgame Special\" dengan rate Arc naik",
+     "en": "\"Endgame Special\" Arc Research Program with boosted rates"
+    },
+    "isi": {
+     "id": "Program Arc Research \"Endgame Special\" berlaku dari 23 Desember 2026 (setelah update) hingga 13 Januari 2027, pukul 5:59 (UTC+8), dengan rate yang ditingkatkan untuk S-Class Arc limited \"e8=Q#\".",
+     "en": "The \"Endgame Special\" Arc Research Program runs from Dec 23, 2026 (after update) to Jan 13, 2027, 5:59 (UTC+8), with boosted rates for the featured limited S-Class Arc \"e8=Q#\"."
+    }
+   },
+   {
+    "id": "1584405998729175104",
+    "waktu": "2026-12-21T02:52:49.503Z",
+    "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584403241251110984",
+    "jenis": "event",
+    "sampai": "2027-01-13",
+    "judul": {
+     "id": "Banner Limited Board \"Theory of Fluidity\" berisi Nitsa, S-class",
+     "en": "Limited \"Theory of Fluidity\" Board featuring Nitsa, S-class"
+    },
+    "isi": {
+     "id": "Banner Limited Board \"Theory of Fluidity\" berlaku dari 23 Desember 2026 (setelah update) hingga 13 Januari 2027, pukul 5:59 (UTC+8). Peluang mendapatkan Nitsa, karakter S-class limited unggulan, tersedia di banner ini.",
+     "en": "The Limited Board \"Theory of Fluidity\" is available from Dec 23, 2026 (after update) to Jan 13, 2027, 5:59 (UTC+8). It offers a chance to get Nitsa, the featured limited S-class character."
+    }
+   },
+   {
     "id": "1583313073329147970",
     "waktu": "2026-12-18T02:32:12.665Z",
     "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1583310889980006471",
@@ -4357,6 +4387,10 @@
   "1584369828998129004": "922848cb797c",
   "1584246710967516491": "d358adbcd8ef",
   "1584394255844114507": "76e13e7bda80",
-  "1584402820302381077": "5fc3ea0cec43"
+  "1584402820302381077": "5fc3ea0cec43",
+  "1584405998729175104": "49a078f40af0",
+  "1584406176617988158": "9fec9090aa67",
+  "1584407448700198984": "1085d27269de",
+  "1584403079938441327": "d84f21389aaa"
  }
 }
