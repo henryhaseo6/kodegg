@@ -3302,3 +3302,14 @@ Versi 2026-12-21 08:01 UTC · berubah +6/−8 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya berisi ajakan LIKE dan JOIN GROUP untuk hadiah, tanpa kode yang diketik, sehingga tidak ada kode yang diambil.
 
+## 2026-12-21 08:19 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · Build an Army! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build an Army! · 10988 pemain · [deskripsi](https://www.roblox.com/games/85665362410523/)
+Versi 2026-12-21 08:15 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — hadiah: x2 luck for 15 minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
