@@ -31,6 +31,34 @@
    "kurang": "bukan perubahan angka di satu baris tabel",
    "pada": "2026-12-20T11:00:00.000Z",
    "disetujui": "2026-12-20T11:11:28.425Z"
+  },
+  {
+   "id": "cd151155c3",
+   "kunci": [
+    "baris",
+    "Raft prices and space",
+    "Lv5"
+   ],
+   "bagian": "Raft prices and space",
+   "nama": "Lv5",
+   "jenis": "berubah",
+   "lama": {
+    "id": "฿2,000,000. 6 keramba dan 10 petak kebun.",
+    "en": "฿2,000,000. 6 cages and 10 garden plots."
+   },
+   "kutipan": "Rafts go up to Lv15 with new houses and rebirth decor",
+   "alasan": "Rakit ternyata bisa naik sampai Lv15, jadi Lv5 bukan yang tertinggi lagi.",
+   "baru": {
+    "id": "฿2,000,000. 6 keramba dan 10 petak kebun. Rakit bisa dinaikkan sampai Lv15.",
+    "en": "฿2,000,000. 6 cages and 10 garden plots. Rafts can be upgraded up to Lv15."
+   },
+   "game": "native-southerner",
+   "pesan": "1584597441825611857",
+   "waktu": "2026-12-21T15:43:45.135Z",
+   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1584597251433693245",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-21T16:07:21.345Z"
   }
  ],
  "dibaca": {
@@ -87,6 +115,7 @@
   "1584568506899501220": "cadc160dcab6",
   "1584579112876638249": "a50b374a54cd",
   "1584580188858097715": "61be2c653cb7",
-  "1584579910259970152": "7e246f166726"
+  "1584579910259970152": "7e246f166726",
+  "1584597441825611857": "10512b2ea39a"
  }
 }

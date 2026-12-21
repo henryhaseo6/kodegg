@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:52:01.234Z",
+ "updatedAt": "2026-12-21T16:07:12.784Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -956,6 +956,20 @@
   ],
   "cook-and-sell": [
    {
+    "id": "1584601506089506178",
+    "waktu": "2026-12-21T16:00:39.524Z",
+    "url": "https://www.roblox.com/events/3338345838834483843",
+    "jenis": "update",
+    "judul": {
+     "id": "Hot Drinks Update: Espresso Machine dan 8 minuman panas",
+     "en": "Hot Drinks Update: Espresso Machine and 8 hot drinks"
+    },
+    "isi": {
+     "id": "Mesin Espresso berwarna pink kini tersedia. Pemain mulai dengan Espresso gratis dan dapat membuka Cappuccino, Matcha Latte, Vanilla Latte, Caramel Latte, Mocha, Strawberry Latte, serta Hot Chocolate di Cake Shop Life.",
+     "en": "The pink Espresso Machine is now available. Players start with a free Espresso and can unlock Cappuccino, Matcha Latte, Vanilla Latte, Caramel Latte, Mocha, Strawberry Latte, and Hot Chocolate in Cake Shop Life."
+    }
+   },
+   {
     "id": "1584271746390563082",
     "waktu": "2026-12-20T18:10:18.685Z",
     "url": "https://www.roblox.com/events/7557131272680768100",
@@ -1340,6 +1354,22 @@
     "isi": {
      "id": "Hadiah race Winterfest yang memberi kelebihan uang tunai kini kembali normal, dan selisih itu diambil dari dompet pemain. Kendaraan yang dibeli dengan uang tersebut umumnya tetap dimiliki, tetapi penyalahgunaan bug ditangani per kasus.",
      "en": "Winterfest race rewards that gave surplus cash are back to normal, and that surplus is deducted from players' wallets. Vehicles bought with it are generally kept, but excessive bug abuse will be handled case by case."
+    }
+   }
+  ],
+  "drop-an-egg-to-the-core": [
+   {
+    "id": "1584014015196618789",
+    "waktu": "2026-12-20T01:06:10.780Z",
+    "url": "https://www.roblox.com/events/1731517681584177730",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Xmas: 11 zona baru dan bonus x2 LUCK",
+     "en": "XMAS UPDATE: 11 new zones and x2 LUCK bonus"
+    },
+    "isi": {
+     "id": "Ditambahkan 11 zona baru berisi monster luar angkasa raksasa dan jalan menuju THE CORE. Bonus x2 LUCK dan hadiah dari Santa masih tersedia.",
+     "en": "11 new zones are added, featuring giant space monsters and the route to THE CORE. The x2 LUCK bonus and Santa's presents are also available."
     }
    }
   ],
@@ -4235,7 +4265,6 @@
   "1583773989707186310": "d4ae042d4afb",
   "1583795766970032209": "2d9cb662f9f1",
   "1583799720500003009": "518e49df32ca",
-  "1581339896030590922": "4654b0ae2ee4",
   "1583574639694171951": "d707e5d97cda",
   "1583182159807457494": "942ac98a1fb2",
   "1582797111710187892": "de5794d34cea",
@@ -4251,7 +4280,6 @@
   "1583184754227331890": "00ca8d027422",
   "1581355029019772620": "686e18c13579",
   "1583594933846383008": "7e2e6d7d426d",
-  "1581340038695238871": "adf03e0d8fe1",
   "1583574749534492025": "81e7ddc45b5a",
   "1583287684301301742": "dc08a937314b",
   "1583831413508117605": "4a576442dc30",
@@ -4271,7 +4299,6 @@
   "1583605022003504837": "887b13f86899",
   "1583607309220458627": "8b73e659922c",
   "1583847899563823249": "1f264a751b0c",
-  "1581339963302394538": "b3f2d1d579a1",
   "1581355096514947143": "c076e3f633d4",
   "1583846482644553325": "6a8f9f8732e4",
   "1581747630466841677": "388997ff339c",
@@ -4307,14 +4334,12 @@
   "1581415486083387904": "13f655e07798",
   "1583845223564934944": "7f8929916c89",
   "1583861675991139303": "edd837b0b804",
-  "1581339888094548968": "90828a1e2934",
   "1581961991609142824": "54b1ec8c7e19",
   "1583182175468299485": "e747609a1460",
   "1583619873177638232": "c6b5d04de1e7",
   "1581445647436417935": "0ed1c6a93964",
   "1583861703916630508": "a322ea974342",
   "1581400295622061770": "2bfef549723d",
-  "1581340060451054434": "669219a1231e",
   "1583865575984333051": "de5db4d1b30d",
   "1583876796012126640": "f59d00b3ba7e",
   "1583846569898285851": "125ca76cb8e9",
@@ -4754,6 +4779,9 @@
   "1584580188858097715": "61be2c653cb7",
   "1584579910259970152": "7e246f166726",
   "1584586240819644867": "5f0aa2295259",
-  "1584597441825611857": "10512b2ea39a"
+  "1584597441825611857": "10512b2ea39a",
+  "1584014015196618789": "b1d433b7fdea",
+  "1583906926645756254": "d6ad3cd9ce95",
+  "1584601506089506178": "f1e09da4c518"
  }
 }
