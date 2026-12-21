@@ -12,6 +12,11 @@ export const SUB_KEYS = Object.keys(SUB);
 export const subGame = (id) => SUB_KEYS.filter((k) => k !== "hero" || catatanGame(id)?.hero);
 /** Syarat minimal supaya halaman Update layak berdiri sendiri (dijaga test/halaman-game.test.mjs). */
 export const MIN_UPDATE = 10;
+/**
+ * Halaman Update layak berdiri sendiri? Sepuluh entri, atau tujuh entri yang isinya tebal: game muda seperti Build an AI
+ * (21 Des 2026) baru punya 8 update, tapi 39 butir rincian. Yang dijaga isinya, bukan sekadar jumlah judulnya.
+ */
+export const cukupUpdate = (c) => c.update.length >= MIN_UPDATE || (c.update.length >= 7 && c.update.reduce((n, u) => n + (u.rincian?.id.length ?? 0), 0) >= 30);
 
 export const punyaHalaman = (id) => !!catatanGame(id)?.halaman;
 /** ID semua game yang punya halaman tambahan. */

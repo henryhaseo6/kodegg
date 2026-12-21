@@ -196,6 +196,9 @@ export const SERVER_RESMI = [
   { guildId: "1576877261209206834", game: "chop-a-tree-and-grow-an-egg", platform: "roblox", server: "Chop a Tree and Grow an Egg", invite: "https://discord.gg/JcaRBhhFWg" },
   // Snipe For Animals (21 Des 2026): #official-links menaut place 134649509355224, grup Roblox 943135088, dan undangan ini.
   { guildId: "1573670144268574863", game: "snipe-for-animals", platform: "roblox", server: "Snipe For Animals", invite: "https://discord.gg/sS3RrxhbMz" },
+  // Build an AI (21 Des 2026): pengumuman updatenya cocok dengan event resmi gamenya di Roblox sampai ke menitnya
+  // ("UPD + The Rocket Program" 19 Des 17.00 UTC, diumumkan 16.59), dan undangan dari artikel Beebom menuju guild yang sama.
+  { guildId: "1578094177370243194", game: "build-an-ai", platform: "roblox", server: "Build an AI", invite: "https://discord.gg/393Gy9cunD" },
 ];
 
 /** guildId → entri server resmi. */
@@ -206,7 +209,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  * tak membawa nama channel): { "<ID channel>": { guildId, nama: "codes", game? } }. Opsional; `nama`
  * membantu pembaca kode, `game` untuk channel khusus satu game di server berisi beberapa game.
  */
-const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
+const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
@@ -221,6 +224,8 @@ export const KANAL_ASAL = {
   "1573674628704894986": { guildId: SNIPE, nama: "announcements" },
   "1573674630286151742": { guildId: SNIPE, nama: "sub-announcements" },
   "1573674565916172348": { guildId: SNIPE, nama: "official-links" },
+  "1578097667895197848": { guildId: BAI, nama: "announcements" },
+  "1579867457919647896": { guildId: BAI, nama: "faq" },
   "1578532241943036014": { guildId: CHOP, nama: "tips-and-guides" },
 };
 
