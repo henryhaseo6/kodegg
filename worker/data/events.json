@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T04:02:04.778Z",
+  "updatedAt": "2026-12-21T05:01:21.952Z",
   "counts": {
-    "active": 55,
+    "active": 57,
     "archived": 200
   },
   "events": [
@@ -649,6 +649,60 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://zenless.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": "Announcements",
+      "title": {
+        "en": "\"Operation Maximum Decibels\" Event Details",
+        "id": "\"Operasi Decibel Maksimum\" | Penjelasan Event"
+      },
+      "subtitle": {
+        "en": "\"Operation Maximum Decibels\" Event Details",
+        "id": "\"Operasi Decibel Maksimum\" | Penjelasan Event"
+      },
+      "desc": {
+        "en": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • During the event, head to Fantasy Resort and speak with the Bangboo to take command of the music equipment and begin the Bangboo music festival! • New tracks will unlock each day throughout the event, with a total of 5 songs available. Each song features two difficulty levels: \"Easy\" and \"Hard.\" Proxies must follow the rhythm and deliver a successful performance. • Complete the event to obtain Polychromes , Boopons , and various upgrade materials.",
+        "id": "[Waktu Event] 2026/12/23 10:00 (waktu server) - 2027/01/12 03:59 (waktu server) [Hadiah Event] [Syarat Partisipasi] Capai Inter-Knot Lv. 20 dan selesaikan Cerita Utama Chapter 1 - Intermission [Penjelasan Event] • Selama event berlangsung, Proxy dapat pergi ke Resor Fantasy untuk berbicara dengan para Bangboo , memainkan alat musik, dan memulai festival musik Bangboo! • Selama event berlangsung, lagu baru akan terbuka setiap harinya, dengan total 5 lagu. Setiap lagu terdiri dari dua mode, mode Mudah dan mode Sulit. Proxy harus menampilkan pertunjukan dengan lancar dengan mengikuti ritme musik. • Selesaikan event untuk mendapatkan Polychrome , Boopon , dan berbagai hadiah material pengembangan."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/0fd539b4828e42602119d603fd7d770f_6957058415951424287_transformed.png",
+      "startsAt": "2026-12-23T02:00:00.000Z",
+      "endsAt": "2027-01-11T19:59:59.000Z",
+      "postedAt": "2026-12-21T04:30:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893246"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": "Announcements",
+      "title": {
+        "en": "\"Starbound Rendezvous\" Event Details",
+        "id": "\"Meniti Jalan Bintang Menuju Janji\" | Penjelasan Event"
+      },
+      "subtitle": {
+        "en": "\"Starbound Rendezvous\" Event Details",
+        "id": "\"Meniti Jalan Bintang Menuju Janji\" | Penjelasan Event"
+      },
+      "desc": {
+        "en": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 5 , and unlock the Event feature in the Main Story Prologue \"The Hare and the Proxy\" Event Details • Log in for a total of 7 days during the \"Starbound Rendezvous\" event to receive Polychrome ×240 , Proxy Accessory \"Pom-Pom Plush\" , and more rewards!",
+        "id": "[Waktu Event] 2026/12/23 10:00 (waktu server) - 2027/01/12 03:59 (waktu server) [Hadiah Event] [Syarat Partisipasi] Capai Inter-Knot Lv. 5 dan selesaikan Prolog Cerita Utama \"Kelinci dan Proxy\", serta buka fitur Event [Penjelasan Event] • Selama event \"Meniti Jalan Bintang Menuju Janji\" berlangsung, login total 7 hari untuk mendapatkan Polychrome ×240 , aksesori Proxy Boneka \"Pom-Pom\" dan hadiah lainnya!"
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/43f7090631ae4e044045fd2e9d09abef_6331123466476352234_transformed.png",
+      "startsAt": "2026-12-23T02:00:00.000Z",
+      "endsAt": "2027-01-11T19:59:59.000Z",
+      "postedAt": "2026-12-21T04:15:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893134"
     },
     {
       "game": "zzz",

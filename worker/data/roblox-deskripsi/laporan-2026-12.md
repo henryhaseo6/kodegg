@@ -3041,3 +3041,27 @@ Versi 2026-12-21 02:01 UTC · berubah +16/−9 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem yang diumumkan; deskripsi hanya memuat membership, perk, perbaikan, dan rencana update.
 
+## 2026-12-21 05:05 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **12.5K** · Simple Drift — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Simple Drift · 1742 pemain · [deskripsi](https://www.roblox.com/games/72708474319092/)
+Versi 2026-12-21 05:01 UTC · berubah +4/−5 baris
+  + `🎁 CODE: 12.5K = FREE Encore wrap!`
+  + `🎁 NEXT CODE @ 17,500 LIKES!`
+  + `🎄 CHRISTMAS LIMITED DROP: only 250 Midnight Editions, Dec 25 at 7 PM ET!`
+  + `🎆 2027 COUNTDOWN: a free drop every day, Dec 26 - Jan 1!`
+  − `🎁 NEXT CODE @ 12,500 LIKES!`
+  − `🎁 CODE: 10K = $10,000 cash!`
+  − `🏎 NEW: 3 muscle cars + quarter-mile drag events!`
+  − `🎨 WRAP STUDIO: design your own wraps!`
+  − `Phone, tablet, PC and console.`
+Kode:
+- BARU · **12.5K** — hadiah: FREE Encore wrap — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTER** — hadiah: $5,000 + 1 hour of 2x cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: NEXT CODE @ 17,500 LIKES adalah target like, bukan kode. Hadiah untuk main, favorite, dan join grup tidak diambil karena bukan kode yang diketik.
+
+**Tanpa kode & tanpa catatan (1):** Okishima:1336 (berubah +3/−1 baris)
+

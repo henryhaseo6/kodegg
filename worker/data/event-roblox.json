@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T04:06:38.656Z",
+ "updatedAt": "2026-12-21T05:05:42.993Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -191,7 +191,7 @@
   "1-stand-evolution": [
    {
     "id": "754896150236103307",
-    "judul": "BOSS RAIDS + UPDATE",
+    "judul": "WORLD 4 + BOSS RAIDS",
     "mulai": "2026-12-26T20:00:32.301Z",
     "akhir": "2026-12-30T20:00:32.301Z"
    }
@@ -2157,7 +2157,7 @@
     "id": "2085330439037387324",
     "judul": "Primeval Earth Christmas",
     "mulai": "2026-12-23T15:02:52.167Z",
-    "akhir": "2027-01-01T07:02:52.167Z"
+    "akhir": "2027-02-20T07:02:52.167Z"
    }
   ],
   "prism-runway-show": [
@@ -2446,6 +2446,14 @@
     "judul": "NEXT UPDATE+ ADMIN ABUSE",
     "mulai": "2027-01-01T18:00:00.000Z",
     "akhir": "2027-01-02T04:00:00.000Z"
+   }
+  ],
+  "sell-fries": [
+   {
+    "id": "2621436452040475198",
+    "judul": "New Update!",
+    "mulai": "2026-12-26T16:00:22.043Z",
+    "akhir": "2026-12-27T16:00:22.043Z"
    }
   ],
   "sf-bike": [
