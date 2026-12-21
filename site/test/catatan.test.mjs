@@ -351,3 +351,30 @@ test("Neverness to Everness: kode cocok dengan channel resminya, tabel karakter 
   for (const b of berkas) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
   for (const x of c.angka) for (const b of x.baris) for (const l of ["id", "en"]) assert.ok(!/undefined|NaN/.test(b[l]), b[l]);
 });
+
+test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {
+  const { existsSync, readdirSync } = await import("node:fs"), { FAIRY, POOL, potret, SEASON } = await import("../src/catatan/tlon-fairy.mjs");
+  const c = catatanGame("tlon"), nama = FAIRY.map((r) => r[0]), dir = (d) => new URL(`../public/assets/catatan/${d}/`, import.meta.url);
+  assert.equal(nama.length, 52);
+  assert.equal(new Set(nama).size, 52);
+  const elemen = Object.fromEntries(FAIRY.map((r) => [r[0], r[1]]));
+  let dulu = Infinity;
+  for (const [n, e, r, kali, , sejak] of FAIRY) {
+    const [a, b] = r.split(" – ").map((x) => Date.parse(x));
+    assert.ok(["Holy", "Water", "Fire", "Wind", "Earth"].includes(e), n);
+    assert.ok(a <= b && a <= dulu && Date.parse(sejak) <= a && Number(kali) >= 1, n);
+    dulu = a;
+  }
+  for (const [e, isi] of POOL) for (const n of isi.split(", ")) assert.equal(elemen[n], e, n);
+  for (const [, n, mulai] of SEASON) assert.equal(FAIRY.find((r) => r[0] === n)?.[5], mulai, n);
+  // Potret: berkasnya ada untuk yang punya, dan folder-nya tak berisi yang lain.
+  const p = nama.map(potret).filter(Boolean);
+  assert.deepEqual(p.map((x) => x.split("/").pop()).sort(), readdirSync(dir("tlon-fairy")).sort());
+  // Versi: urut dari yang terbaru, tak ada yang dobel, dan semua sejak v1.23 punya dua ukuran gambar.
+  const v = c.update.map((u) => /^v(1\.\d\d)$/.exec(u.en[0])?.[1]).filter(Boolean);
+  assert.equal(new Set(v).size, v.length);
+  assert.deepEqual(v, [...v].sort((a, b) => b - a));
+  for (let n = 119; n <= 160; n++) assert.ok(v.includes((n / 100).toFixed(2)), `v${n / 100}`);
+  for (const u of c.update) if (u.gambar) for (const b of [u.gambar.src, u.gambar.besar]) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
+  assert.equal(c.update.filter((u) => u.gambar).length, 38);
+});
