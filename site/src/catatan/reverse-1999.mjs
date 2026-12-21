@@ -9,7 +9,7 @@
 // Sengaja TIDAK ditulis: harga paket, undian uang tunai, lomba kreator, dan event khusus Discord yang butuh undangan orang lain.
 // Tak ada yang diuji di dalam game.
 import { BANNER } from "./reverse-1999-banner.mjs";
-import { PLAN, TIM } from "./reverse-1999-karakter.mjs";
+import { PLAN, PLAN_LAIN, TIM } from "./reverse-1999-karakter.mjs";
 const t = (id, en) => ({ id, en });
 /** [versi, nama, tanggal rilis, karakter 6★ baru]. Terbaru dulu. */
 export const VERSI = [
@@ -104,7 +104,7 @@ export default {
       "Current banners, the version 4.0 schedule and rewards, over 200 free summons for new players, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-21T13:30:00Z",
+  diperbarui: "2026-12-21T14:00:00Z",
   ringkas: t(
     "Reverse: 1999 adalah RPG strategi giliran dari Bluepoch tentang Vertin, yang menyelamatkan orang dari \"Storm\", badai yang memutar balik waktu. Server globalnya dibuka 26 Oktober 2023 untuk iOS, Android, dan PC, dan versi baru datang kira-kira tiap enam minggu.",
     "Reverse: 1999 is a turn-based strategy RPG by Bluepoch about Vertin, who saves people from the \"Storm\" that turns back time. Its global server opened on 26 October 2023 for iOS, Android and PC, and a new version arrives roughly every six weeks.",
@@ -152,8 +152,8 @@ export default {
   karakter: {
     topik: t("Kode Resonance Plan, Tim & Riwayat Banner", "Resonance Plan Codes, Teams & Banner History"),
     ket: t(
-      "Kode Resonance Plan siap salin untuk 90 karakter, tim tiap arketipe, dan kapan tiap karakter 6★ terakhir dapat banner.",
-      "Copy-ready Resonance Plan codes for 90 characters, teams for each archetype, and when each 6★ character last had a banner.",
+      "Kode Resonance Plan siap salin untuk 133 karakter, tim tiap arketipe, dan kapan tiap karakter 6★ terakhir dapat banner.",
+      "Copy-ready Resonance Plan codes for 133 characters, teams for each archetype, and when each 6★ character last had a banner.",
     ),
     tabel: [
       {
@@ -164,6 +164,15 @@ export default {
         ),
         kolom: { id: ["Karakter", "Kode", "Arketipe"], en: ["Character", "Code", "Archetype"] }, salin: 1,
         data: PLAN,
+      },
+      {
+        judul: t("Kode Resonance Plan karakter lainnya", "Resonance Plan codes for other characters"),
+        ket: t(
+          "Kebanyakan karakter bintang rendah yang sering dipakai pemain baru. Kodenya dari Resonance Sheet yang disusun pemain dan dibagikan di Discord resminya, versi 17 Desember 2026. Yang ditulis adalah saran utamanya.",
+          "Mostly lower-star characters that new players often use. The codes come from the player-made Resonance Sheet shared on the official Discord, as of 17 December 2026. Only its main recommendation is listed.",
+        ),
+        kolom: { id: ["Karakter", "Kode", "Untuk"], en: ["Character", "Code", "Built for"] }, salin: 1,
+        data: PLAN_LAIN,
       },
       {
         judul: t("Tim tiap arketipe", "Teams for each archetype"),
@@ -192,8 +201,8 @@ export default {
     ],
     sumber: {
       url: "https://discord.gg/reverse1999",
-      id: ["Kode dan timnya dari forum guides-and-builds, jadwal bannernya dari pengumuman akun resminya. Semuanya di", "Discord resmi Reverse: 1999"],
-      en: ["The codes and teams come from the guides-and-builds forum, and the banner dates from the official account's posts. All of it is on the", "official Reverse: 1999 Discord"],
+      id: ["Kode dan timnya dari guides-and-builds dan faq-resources, jadwal bannernya dari pengumuman akun resminya. Semuanya di", "Discord resmi Reverse: 1999"],
+      en: ["The codes and teams come from guides-and-builds and faq-resources, and the banner dates from the official account's posts. All of it is on the", "official Reverse: 1999 Discord"],
     },
   },
   angka: [
@@ -285,6 +294,21 @@ export default {
       ],
     },
     {
+      judul: t("Jawaban teka-teki cerita utama", "Main story puzzle answers"),
+      ket: t("Dari kumpulan jawaban pemain di Discord resminya. Untuk 3-12 dan 4-6, solusinya berupa gambar, jadi buka", "From the players' answer list on the official Discord. The solutions for 3-12 and 4-6 are pictures, so open the"),
+      tautan: { url: { id: "https://discord.com/channels/928141101846650890/1190177293776195604", en: "https://discord.com/channels/928141101846650890/1190177293776195604" }, id: "postingan aslinya", en: "original post" },
+      baris: [
+        { nama: "1-7", id: "Quiet Ravenheart", en: "Quiet Ravenheart" },
+        { nama: "1-10", id: "86", en: "86" },
+        { nama: "1-15", id: "12", en: "12" },
+        { nama: "2-4", id: "Dari gundukan tanah: kanan sampai Cactus, naik satu, kiri sampai Gold, naik dua, kanan ke Homeless, turun satu, kanan lewat dua critter berikutnya sampai ujung, lalu naik satu ke bendera.", en: "From the dirt mound: right to Cactus, up one, left to Gold, up two, right to Homeless, down one, right past the next two critters to the edge, then up one to the flag." },
+        { nama: "3-7", id: "Basket, lalu Cabinet", en: "Basket, then Cabinet" },
+        { nama: "3-15", id: "Red squirrels and woodpeckers", en: "Red squirrels and woodpeckers" },
+        { nama: "5-4", id: "4 years", en: "4 years" },
+        { nama: "5-9", id: "Right, lalu left", en: "Right, then left" },
+      ],
+    },
+    {
       judul: t("Versi yang hadiahnya paling besar", "The versions with the biggest rewards"),
       ket: t("Dua jenis versi ini selalu membagikan karakter 6★ atau puluhan summon gratis.", "These two kinds of versions always give away 6★ characters or dozens of free summons."),
       baris: [
@@ -303,14 +327,36 @@ export default {
       ],
     },
   ],
+  // Alat dan panduan buatan pemain, dari #faq-resources (21 Des 2026); semua tautannya dicek hidup.
+  // Farming guide-nya berlisensi CC BY-NC, jadi cuma ditautkan, tidak disalin.
+  panduan: {
+    judul: t("Alat dan panduan buatan pemain", "Tools and guides made by players"),
+    ket: t("Semuanya dalam bahasa Inggris dan dibagikan di Discord resminya.", "All in English and shared on the official Discord."),
+    daftar: [
+      { nama: "Reverse:1999 Beginner Guide", oleh: "magicalgirloflove, stymenace, neraptor & soytheproton", waktu: "2026-03", url: "https://docs.google.com/spreadsheets/d/1Ca6mrrHKU1SP1-54gbasiAMX_xqL6Ft9e01UPJg4fPg/", id: "urutan perkembangan akun dari awal", en: "how to progress an account from the start" },
+      { nama: "Kornblume", oleh: "windbow, fran & zero.day", url: "https://windbow27.github.io/kornblume/", id: "perencana bahan upgrade dan pencatat summon", en: "an upgrade material planner and summon tracker" },
+      { nama: "Gnomon", oleh: "_remagi_", waktu: "2025-11", url: "https://reverse1999-gnomon.pages.dev/", id: "database karakter dan Psychube, plus panduan Reveries in the Rain", en: "a character and Psychube database, with a guide to Reveries in the Rain" },
+      { nama: "Resonance Sheet", oleh: "bluforest, penguin132 & feell", waktu: "2026-12", url: "https://docs.google.com/spreadsheets/d/1iwL7Otp6IG797DIbQKZ632B4zRvIsJfbna7sPXVrtVk/", id: "susunan Resonance untuk hampir semua karakter, lengkap dengan pilihan kedua", en: "Resonance layouts for almost every character, with second options" },
+      { nama: "R1999 Team Rotations", oleh: "yawmoo", waktu: "2026-06", url: "https://docs.google.com/spreadsheets/d/1NoTA0Q-aQmhZemVMxEv6C9INUbjz5pOxb7XLXfGu4pk/", id: "urutan kartu tiap ronde untuk tim populer", en: "round-by-round card orders for popular teams" },
+      { nama: "Milagro Incomprensible", oleh: "hn_ks", waktu: "2026-08", url: "https://sites.google.com/view/milagro-incompresible/home", id: "infografis cara memainkan tiap tim", en: "infographics on how to play each team" },
+      { nama: "Apeiron Cave", oleh: "vaevictis", waktu: "2025-06", url: "https://sites.google.com/view/apeironcave/home", id: "infografis karakter, Euphoria, dan cara memilih healer", en: "infographics on characters, Euphoria and choosing a healer" },
+      { nama: "Reveries P0 Clears Database", oleh: { id: "banyak pemain", en: "many players" }, waktu: "2025-02", url: "https://docs.google.com/spreadsheets/d/1RW_8QqAyiIzuG0Zv0supj6aralSJsO1L3qVPYYxs_Og/", id: "tim yang menamatkan Reveries in the Rain tanpa Portrait", en: "teams that cleared Reveries in the Rain without Portraits" },
+      { nama: "3.3 Material Farming Guide", oleh: "Kenhel, penguin132 & vaevictis", waktu: "2026-03", url: "https://discord.com/channels/928141101846650890/1482689753764728872", id: "stage terbaik untuk tiap bahan upgrade", en: "the best stage for each upgrade material" },
+      { nama: "R1999 Roster", oleh: "Underlotus", waktu: "2026-10", url: "https://underlotus.github.io/r1999-roster/", id: "membuat gambar koleksi karaktermu", en: "makes a picture of your character collection" },
+    ],
+  },
   lain: [
     {
-      id: ["Launcher PC bermasalah?", "Kalau diminta .NET Desktop Runtime, pasang dulu lalu buka lagi launcher-nya. Kalau tombol Update hilang, pilih Clear Installation Resources di Download Settings. Kalau unduhannya berhenti di 0%, tekan Retry sampai tiga kali, lalu ganti mode unduhannya. Kalau semua itu gagal, pasang ulang dari situs resminya."],
-      en: ["Trouble with the PC launcher?", "If it asks for the .NET Desktop Runtime, install that and open the launcher again. If the Update button is missing, choose Clear Installation Resources in Download Settings. If the download stays at 0%, press Retry up to three times, then switch the download mode. If none of that works, reinstall from the official website."],
+      id: ["Jam reset harian", "Tiap hari pukul 17.00 WIB. Tugas harian, login, dan pergantian banner mengikuti jam ini."],
+      en: ["Daily reset time", "Every day at 10:00 UTC. Daily tasks, logins and banner changes follow this time."],
     },
     {
-      id: ["Butuh bantuan akun?", "Tulis ke re1999_gl_cs@bluepoch.com, atau pakai Feedback di layar utama gamenya."],
-      en: ["Need help with your account?", "Write to re1999_gl_cs@bluepoch.com, or use Feedback on the game's home screen."],
+      id: ["Launcher PC bermasalah?", "Kalau diminta .NET Desktop Runtime, pasang dulu lalu buka lagi launcher-nya. Kalau tombol Update hilang, pilih Clear Installation Resources di Download Settings. Kalau unduhannya berhenti di 0%, tekan Retry sampai tiga kali, lalu ganti mode unduhannya. Kalau muncul File corrupted, matikan antivirus selama mengunduh. Kalau semua itu gagal, pasang ulang dari situs resminya."],
+      en: ["Trouble with the PC launcher?", "If it asks for the .NET Desktop Runtime, install that and open the launcher again. If the Update button is missing, choose Clear Installation Resources in Download Settings. If the download stays at 0%, press Retry up to three times, then switch the download mode. If it says File corrupted, turn off your antivirus while downloading. If none of that works, reinstall from the official website."],
+    },
+    {
+      id: ["Butuh bantuan akun?", "Kirim pesan ke bot Customer Service di Discord resminya, tulis ke re1999_gl_cs@bluepoch.com, atau pakai Feedback di layar utama gamenya. Sertakan ID gamemu, dan foto bukti pesanan kalau pembelianmu belum masuk setelah satu jam. Lupa ID? Minta teman mencari namamu lewat fitur tambah teman."],
+      en: ["Need help with your account?", "Message the Customer Service bot on the official Discord, write to re1999_gl_cs@bluepoch.com, or use Feedback on the game's home screen. Include your in-game ID, plus a screenshot of the order if a purchase has not arrived after an hour. Lost your ID? Have a friend search your name with the add friend feature."],
     },
   ],
   gambar: [],
