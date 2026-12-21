@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:36:06.160Z",
+ "updatedAt": "2026-12-21T19:06:26.575Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -507,36 +507,6 @@
    }
   ],
   "attack-on-titan-revolution": [
-   {
-    "id": "1584628658633445537",
-    "waktu": "2026-12-21T17:44:18.981Z",
-    "url": "https://discord.com/channels/1035306790222561414/1156739290374619157/1584627592382775418",
-    "jenis": "update",
-    "judul": {
-     "id": "Perubahan Waves",
-     "en": "Wave Changes"
-    },
-    "isi": {
-     "id": "Shard sekarang paling banyak didapat dari milestone tiap 5 wave sampai wave 100, bukan dari Gold di akhir run.",
-     "en": "Shards now mostly come from milestones every 5 waves up to wave 100, instead of Gold at the end of a run."
-    },
-    "rincian": {
-     "id": [
-      "Market: peluang cosmetic Epic+ muncul di Market \"Waves\" naik",
-      "Milestone: Shards diberikan tiap 5 wave sampai wave 100, setelah wave selesai",
-      "Gold ke Shards: rasio perubahan di akhir run diturunkan",
-      "Gem: hadiah tidak berubah",
-      "Tim: semua anggota tim mendapat Shards yang kurang lebih sama"
-     ],
-     "en": [
-      "Market: the chance of any Epic+ cosmetic showing up in the \"Waves\" Market is higher",
-      "Milestones: Shards are given every 5 waves up to wave 100, after clearing the wave",
-      "Gold to Shards: the rate at the end of a run is lowered",
-      "Gems: rewards are unchanged",
-      "Teams: everyone in a team earns about the same amount of Shards"
-     ]
-    }
-   },
    {
     "id": "1584006218790338633",
     "waktu": "2026-12-19T19:45:06.721Z",
@@ -1580,6 +1550,22 @@
     }
    }
   ],
+  "firework-ragdoll": [
+   {
+    "id": "1583469053707445745",
+    "waktu": "2026-12-18T13:00:41.836Z",
+    "url": "https://www.roblox.com/events/8374802447799026229",
+    "jenis": "update",
+    "judul": {
+     "id": "Update besar: kendaraan, api, dan skin baru",
+     "en": "The Huge Update: vehicles, fire, and new skins"
+    },
+    "isi": {
+     "id": "Monster Truck, Fire Truck, dan Wrecking Crane kini bisa dikendarai. Rumah bisa terbakar dan roboh, dummy bereaksi terhadap setiap pukulan, dan Goo Box mendapat warna goo baru.",
+     "en": "Monster Truck, Fire Truck, and Wrecking Crane can now be driven. Houses can catch fire and burn down, dummies react to every hit, and Goo Box has new goo colours."
+    }
+   }
+  ],
   "fish-it": [
    {
     "id": "1584030238881429843",
@@ -2230,6 +2216,20 @@
   ],
   "military-tycoon": [
    {
+    "id": "1584616650979499955",
+    "waktu": "2026-12-21T17:00:50.347Z",
+    "url": "https://www.roblox.com/events/5426243825257546347",
+    "jenis": "event",
+    "judul": {
+     "id": "Event SANTA OPS: 4 Reindeer Armor baru",
+     "en": "SANTA OPS event: 4 new Reindeer Armor"
+    },
+    "isi": {
+     "id": "Bergabunglah dengan Reinforcers dan selesaikan misi Santa Ops untuk membuka 4 Reindeer Armor baru, termasuk Rudolf.",
+     "en": "Join the Reinforcers and complete Santa Ops missions to unlock 4 new Reindeer Armor, including Rudolf."
+    }
+   },
+   {
     "id": "1583876775753706081",
     "waktu": "2026-12-19T16:00:50.347Z",
     "url": "https://www.roblox.com/events/6600226097137320715",
@@ -2387,30 +2387,6 @@
    }
   ],
   "native-southerner": [
-   {
-    "id": "1584639007093170329",
-    "waktu": "2026-12-21T18:29:17.946Z",
-    "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1584638912662478942",
-    "jenis": "update",
-    "judul": {
-     "id": "Keringanan syarat Lahir Kembali 6, 10",
-     "en": "Easier Rebirth 6, 10 requirements"
-    },
-    "isi": {
-     "id": "Pembaruan berikutnya meringankan syarat Lahir Kembali 6, 10, jadi sebaiknya jangan buru-buru mengerjakannya dulu.",
-     "en": "The next update makes Rebirth 6, 10 easier, so it is better not to rush it yet."
-    },
-    "rincian": {
-     "id": [
-      "Tiket memancing auto: 2.000 ikan pancingan tangan juga dihitung dari tiket memancing auto",
-      "Sifat perubahan: berlaku satu kali saja"
-     ],
-     "en": [
-      "Auto-fishing ticket: the 2,000 hand-caught fish will also count with the auto-fishing ticket",
-      "One-time change: this applies only once"
-     ]
-    }
-   },
    {
     "id": "1584290353215709215",
     "waktu": "2026-12-20T19:20:57.862Z",
@@ -3726,6 +3702,23 @@
     }
    }
   ],
+  "tiny-skies": [
+   {
+    "id": "1584578713789095028",
+    "waktu": "2026-12-21T14:30:05.416Z",
+    "url": "https://www.roblox.com/events/2202611769936052837",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Christmas Event Tiny Skies: 13 hadiah dan X-32A Delta Prototype",
+     "en": "Tiny Skies Christmas Event: 13 rewards and the X-32A Delta Prototype"
+    },
+    "isi": {
+     "id": "Selesaikan tiga target untuk membuka X-32A Delta Prototype: 600 air kills, 720 ground kills, dan 150.000 event XP. Event berlangsung 21 Desember sampai 1 Januari, dan progres terbawa setiap hari.",
+     "en": "Complete all three objectives (600 air kills, 720 ground kills, 150,000 event XP) to unlock the X-32A Delta Prototype. The event runs December 21 to January 1, and progress carries over each day."
+    }
+   }
+  ],
   "tiny-snipers": [
    {
     "id": "1583514401544784802",
@@ -4354,7 +4347,6 @@
   "1583574639694171951": "d707e5d97cda",
   "1583182159807457494": "942ac98a1fb2",
   "1582797111710187892": "de5794d34cea",
-  "1581370091923156125": "1925e0757d53",
   "1581430630389505887": "1923e94f94a6",
   "1581493507850492044": "e6acf7526536",
   "1583620060495662826": "a56dbcc21947",
@@ -4369,11 +4361,9 @@
   "1583287684301301742": "dc08a937314b",
   "1583831413508117605": "4a576442dc30",
   "1583831360181851249": "737229f884f1",
-  "1581385196127965300": "c1c50085658f",
   "1583623831245895112": "aa3890686af7",
   "1583831363478985429": "604b1ccc58b6",
   "1583514347869948038": "1ada568edd3f",
-  "1581385194324863848": "23de31a8dbdd",
   "1581415426326567529": "18659b612e53",
   "1583219777848897004": "9fa4897b966c",
   "1583559710044253159": "de7e6ed5e0e0",
@@ -4436,8 +4426,6 @@
   "1583876583104589466": "f8979a34d433",
   "1583876639212236664": "b17ee5430358",
   "1581747575248211059": "d8214858d83a",
-  "1581385191350922286": "260153f9c048",
-  "1581385398658760250": "117b7648047b",
   "1581401694888595203": "17737abf5edc",
   "1583515464431634167": "0b8c2025471b",
   "1583574712930850371": "f1ae6a3a5e03",
@@ -4462,7 +4450,6 @@
   "1583816305780491115": "9257332993e3",
   "1582598281148873880": "310fb85bd14a",
   "1583891874371483531": "7db43cf8bd03",
-  "1581385237345730049": "141b721982c0",
   "1581430576765331884": "b0b7dfa8b537",
   "1583514185101288838": "82c367bfb11d",
   "1583891702203659096": "c6f583d71974",
@@ -4874,6 +4861,9 @@
   "1584633641718517891": "d2ccd0f8ee37",
   "1584631621187868596": "45729f3d082d",
   "1584636374240206951": "aa1f0709b3a7",
-  "1584639007093170329": "abdc2f6addb7"
+  "1584639007093170329": "abdc2f6addb7",
+  "1583469053707445745": "6f9b5c439810",
+  "1584616650979499955": "d3e65bb02113",
+  "1584578713789095028": "ec4a3430be14"
  }
 }

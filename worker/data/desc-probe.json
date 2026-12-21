@@ -890,7 +890,7 @@
   "coolest": {
    "tulis": "coolest",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   }
  },
@@ -2302,7 +2302,7 @@
   "factories": {
    "tulis": "factories",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-28",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "focus": {
@@ -2692,7 +2692,7 @@
   "county": {
    "tulis": "county",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   }
  },
@@ -3093,6 +3093,11 @@
   "apps": {
    "tulis": "Apps",
    "pertama": 1794657918395,
+   "terakhir": "2026-12-21"
+  },
+  "offroad": {
+   "tulis": "Offroad",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -5695,6 +5700,11 @@
    "tulis": "Peppermintnado",
    "pertama": 1797685770773,
    "terakhir": "2026-12-21"
+  },
+  "continues": {
+   "tulis": "CONTINUES",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "bloxstrike": {
@@ -7067,6 +7077,11 @@
    "tulis": "Optimizations",
    "pertama": 1796429238384,
    "terakhir": "2026-12-21"
+  },
+  "ragdolled": {
+   "tulis": "Ragdolled",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "anime-warriors": {
@@ -7207,7 +7222,7 @@
   "ranking": {
    "tulis": "ranking",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-03",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "rolling": {
@@ -9240,7 +9255,7 @@
   "affiliation": {
    "tulis": "affiliation",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-17",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "joining": {
@@ -9517,7 +9532,7 @@
   "clicks": {
    "tulis": "Clicks",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-27",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "enjoying": {
@@ -9670,7 +9685,7 @@
   "allows": {
    "tulis": "allows",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-30",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "wheels": {
@@ -9890,7 +9905,7 @@
   "feeling": {
    "tulis": "feeling",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-29",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "evil": {
@@ -10013,7 +10028,7 @@
   "threats": {
    "tulis": "threats",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "developing": {
@@ -10314,13 +10329,13 @@
   "safety": {
    "tulis": "safety",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-14",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "rates": {
    "tulis": "rates",
    "pertama": 1785999727547,
-   "terakhir": "2026-09-05"
+   "terakhir": "2026-12-21"
   },
   "getting": {
    "tulis": "getting",
@@ -10656,7 +10671,7 @@
   "heal": {
    "tulis": "heal",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "matters": {
@@ -10914,7 +10929,7 @@
   "rumble": {
    "tulis": "Rumble",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "option": {
@@ -12407,7 +12422,7 @@
   "environment": {
    "tulis": "environment",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "caves": {
@@ -13872,7 +13887,7 @@
   "looking": {
    "tulis": "Looking",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-14",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "jumping": {
@@ -14883,7 +14898,7 @@
   "distance": {
    "tulis": "distance",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-21",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "records": {
@@ -16140,7 +16155,7 @@
   "ranking": {
    "tulis": "ranking",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-03",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "enjoyed": {
@@ -17025,6 +17040,12 @@
    "tulis": "MINDLESS",
    "pertama": 1791032706857,
    "terakhir": "2026-12-21"
+  },
+  "nightmares": {
+   "tulis": "NIGHTMARES",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21",
+   "sudahPunya": true
   }
  },
  "1-speed-keyboard-escape": {
@@ -17063,7 +17084,7 @@
   "vibes": {
    "tulis": "vibes",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-08",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "included": {
@@ -17087,7 +17108,7 @@
   "clicks": {
    "tulis": "clicks",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-27",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "creamy": {
@@ -18036,7 +18057,7 @@
   "fallen": {
    "tulis": "fallen",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-18",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "dead": {
@@ -18163,7 +18184,7 @@
   "landscapes": {
    "tulis": "landscapes",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "stunning": {
@@ -19080,7 +19101,7 @@
   "letter": {
    "tulis": "Letter",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-03",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "word": {
@@ -19323,7 +19344,7 @@
   "villains": {
    "tulis": "villains",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-17",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "battling": {
@@ -19637,7 +19658,7 @@
   "ensure": {
    "tulis": "ensure",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-28",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "tojidanteupdate": {
@@ -20304,6 +20325,11 @@
   "cabin": {
    "tulis": "cabin",
    "pertama": 1797566771995,
+   "terakhir": "2026-12-21"
+  },
+  "refine": {
+   "tulis": "refine",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -22703,7 +22729,7 @@
   "coolest": {
    "tulis": "coolest",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "asmr": {
@@ -23271,7 +23297,7 @@
   "ending": {
    "tulis": "ending",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-27",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "maltese": {
@@ -27029,7 +27055,7 @@
   "rumble": {
    "tulis": "Rumble",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "teleport": {
@@ -28830,7 +28856,7 @@
   "ranking": {
    "tulis": "Ranking",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-03",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "stylish": {
@@ -29502,7 +29528,7 @@
   "authentic": {
    "tulis": "authentic",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-22",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "mixed": {
@@ -29780,6 +29806,11 @@
    "tulis": "returns",
    "pertama": 1796483200779,
    "terakhir": "2026-12-07"
+  },
+  "letter": {
+   "tulis": "Letter",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "elevator-of-fun": {
@@ -31728,7 +31759,7 @@
   "continues": {
    "tulis": "continues",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-21",
    "awal": true
   }
  },
@@ -33665,7 +33696,7 @@
   "ragdolled": {
    "tulis": "ragdolled",
    "pertama": 1788362338242,
-   "terakhir": "2026-09-02"
+   "terakhir": "2026-12-21"
   },
   "ranked": {
    "tulis": "Ranked",
@@ -36371,7 +36402,7 @@
   "explosion": {
    "tulis": "explosion",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-16",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "leveling": {
@@ -37305,6 +37336,11 @@
    "tulis": "Fling",
    "pertama": 1796652650199,
    "terakhir": "2026-12-21"
+  },
+  "safety": {
+   "tulis": "safety",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "1-power-per-click": {
@@ -38176,7 +38212,7 @@
   "refine": {
    "tulis": "Refine",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-13",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "login": {
@@ -38716,7 +38752,7 @@
   "heal": {
    "tulis": "Heal",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "negative": {
@@ -38734,7 +38770,7 @@
   "kaisen": {
    "tulis": "Kaisen",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-12",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "exclusively": {
@@ -38940,7 +38976,7 @@
   "personalize": {
    "tulis": "Personalize",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-07",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "workshop": {
@@ -40299,6 +40335,11 @@
    "tulis": "enable",
    "pertama": 1797469582611,
    "terakhir": "2026-12-19"
+  },
+  "actions": {
+   "tulis": "actions",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "mafia": {
@@ -41574,7 +41615,7 @@
   "affiliation": {
    "tulis": "affiliation",
    "pertama": 1786881953211,
-   "terakhir": "2026-09-17"
+   "terakhir": "2026-12-21"
   },
   "entity": {
    "tulis": "entity",
@@ -41789,7 +41830,7 @@
   "outlast": {
    "tulis": "outlast",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-24",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "arenas": {
@@ -43557,7 +43598,7 @@
   "allows": {
    "tulis": "allows",
    "pertama": 1785997647571,
-   "terakhir": "2026-10-30",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "notorious": {
@@ -43587,7 +43628,7 @@
   "upon": {
    "tulis": "Upon",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-05",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "heists": {
@@ -44205,7 +44246,7 @@
   "obtained": {
    "tulis": "obtained",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-29",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "eligible": {
@@ -45213,7 +45254,7 @@
   "gone": {
    "tulis": "gone",
    "pertama": 1787360712457,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-21"
   },
   "wound": {
    "tulis": "wound",
@@ -45243,7 +45284,7 @@
   "letter": {
    "tulis": "letter",
    "pertama": 1788775480097,
-   "terakhir": "2026-12-03"
+   "terakhir": "2026-12-21"
   },
   "explains": {
    "tulis": "explains",
@@ -45394,7 +45435,7 @@
   "landscapes": {
    "tulis": "landscapes",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "looting": {
@@ -45980,7 +46021,7 @@
   "strengthen": {
    "tulis": "strengthen",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-20",
+   "terakhir": "2026-12-21",
    "awal": true
   }
  },
@@ -46068,7 +46109,7 @@
   "rumble": {
    "tulis": "Rumble",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-30",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "spino": {
@@ -46202,6 +46243,11 @@
   "sponsored": {
    "tulis": "sponsored",
    "pertama": 1797113172161,
+   "terakhir": "2026-12-21"
+  },
+  "threats": {
+   "tulis": "threats",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -47016,7 +47062,7 @@
   "firefighter": {
    "tulis": "firefighter",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "medic": {
@@ -47178,7 +47224,7 @@
   "routes": {
    "tulis": "routes",
    "pertama": 1786795590846,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "tune": {
    "tulis": "tune",
@@ -47432,7 +47478,7 @@
   "landscapes": {
    "tulis": "landscapes",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "stretches": {
@@ -47790,7 +47836,7 @@
   "obtained": {
    "tulis": "obtained",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-29",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "duplicates": {
@@ -47802,7 +47848,7 @@
   "ragdolled": {
    "tulis": "ragdolled",
    "pertama": 1788362338242,
-   "terakhir": "2026-09-02"
+   "terakhir": "2026-12-21"
   }
  },
  "tower-of-hell": {
@@ -48816,7 +48862,7 @@
   "county": {
    "tulis": "County",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-30",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "emergency": {
@@ -48864,7 +48910,7 @@
   "firefighter": {
    "tulis": "firefighter",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-01",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "farmer": {
@@ -48910,7 +48956,7 @@
   "county": {
    "tulis": "County",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-30",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "york": {
@@ -49123,7 +49169,7 @@
   "environment": {
    "tulis": "environment",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "destiny": {
@@ -49813,7 +49859,7 @@
   "distance": {
    "tulis": "distance",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-21",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "violent": {
@@ -50048,7 +50094,7 @@
   "instead": {
    "tulis": "instead",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-28",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "ransack": {
@@ -51055,7 +51101,7 @@
   "refreshes": {
    "tulis": "refreshes",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-15",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "description": {
@@ -51874,6 +51920,11 @@
    "tulis": "containing",
    "pertama": 1794071137653,
    "terakhir": "2026-12-21"
+  },
+  "personalize": {
+   "tulis": "personalize",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "idle-defense": {
@@ -52545,7 +52596,7 @@
   "heal": {
    "tulis": "Heal",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-02",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "bari": {
@@ -52713,7 +52764,7 @@
   "rates": {
    "tulis": "rates",
    "pertama": 1785999727547,
-   "terakhir": "2026-09-05"
+   "terakhir": "2026-12-21"
   },
   "soul": {
    "tulis": "Soul",
@@ -53304,7 +53355,7 @@
   "upon": {
    "tulis": "upon",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-05",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "decision": {
@@ -54000,6 +54051,11 @@
    "tulis": "maze",
    "pertama": 1796656027525,
    "terakhir": "2026-12-10"
+  },
+  "allows": {
+   "tulis": "allows",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "cut-a-gem": {
@@ -54499,7 +54555,7 @@
   "villains": {
    "tulis": "villains",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-17",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "superpowers": {
@@ -56040,7 +56096,7 @@
   "actions": {
    "tulis": "actions",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-17",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "cough": {
@@ -56106,7 +56162,7 @@
   "instead": {
    "tulis": "instead",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-28",
+   "terakhir": "2026-12-21",
    "awal": true
   },
   "desk": {
@@ -58971,7 +59027,7 @@
   "coolest": {
    "tulis": "coolest",
    "pertama": 1786021440182,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-21"
   },
   "road-train": {
    "tulis": "road-train",
@@ -59254,7 +59310,7 @@
   "kaisen": {
    "tulis": "Kaisen",
    "pertama": 1787306743659,
-   "terakhir": "2026-11-12"
+   "terakhir": "2026-12-21"
   },
   "projection": {
    "tulis": "Projection",
@@ -59792,7 +59848,7 @@
   "feeling": {
    "tulis": "feeling",
    "pertama": 1786061074947,
-   "terakhir": "2026-10-29"
+   "terakhir": "2026-12-21"
   },
   "hard-working": {
    "tulis": "hard-working",
@@ -60020,7 +60076,7 @@
   "airline": {
    "tulis": "airline",
    "pertama": 1786071856434,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-12-21"
   },
   "aircraft": {
    "tulis": "aircraft",
@@ -60040,7 +60096,7 @@
   "ensure": {
    "tulis": "Ensure",
    "pertama": 1786071856434,
-   "terakhir": "2026-08-28"
+   "terakhir": "2026-12-21"
   },
   "passengers": {
    "tulis": "passengers",
@@ -60060,7 +60116,7 @@
   "emergencies": {
    "tulis": "emergencies",
    "pertama": 1786071856434,
-   "terakhir": "2026-08-27"
+   "terakhir": "2026-12-21"
   },
   "in-flight": {
    "tulis": "in-flight",
@@ -60409,6 +60465,11 @@
    "tulis": "creation",
    "pertama": 1788930271682,
    "terakhir": "2026-10-22"
+  },
+  "humans": {
+   "tulis": "humans",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "age-of-titans": {
@@ -63023,7 +63084,7 @@
   "environment": {
    "tulis": "environment",
    "pertama": 1786208515719,
-   "terakhir": "2026-09-02"
+   "terakhir": "2026-12-21"
   },
   "lore": {
    "tulis": "lore",
@@ -63528,7 +63589,7 @@
   "ending": {
    "tulis": "ending",
    "pertama": 1786810019943,
-   "terakhir": "2026-08-27"
+   "terakhir": "2026-12-21"
   },
   "materials": {
    "tulis": "Materials",
@@ -63657,7 +63718,7 @@
   "distance": {
    "tulis": "distance",
    "pertama": 1786695454025,
-   "terakhir": "2026-08-21"
+   "terakhir": "2026-12-21"
   },
   "expanded": {
    "tulis": "EXPANDED",
@@ -64464,7 +64525,7 @@
   "personalize": {
    "tulis": "personalize",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-07"
+   "terakhir": "2026-12-21"
   },
   "quadratech": {
    "tulis": "QuadraTech",
@@ -64491,7 +64552,7 @@
   "instead": {
    "tulis": "instead",
    "pertama": 1786695454025,
-   "terakhir": "2026-08-28"
+   "terakhir": "2026-12-21"
   },
   "equipped": {
    "tulis": "equipped",
@@ -64818,7 +64879,7 @@
   "troops": {
    "tulis": "Troops",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "gate": {
    "tulis": "Gate",
@@ -65694,7 +65755,7 @@
   "humans": {
    "tulis": "humans",
    "pertama": 1786695454025,
-   "terakhir": "2026-08-27"
+   "terakhir": "2026-12-21"
   },
   "furrys": {
    "tulis": "furrys",
@@ -65985,6 +66046,11 @@
   "storylines": {
    "tulis": "storylines",
    "pertama": 1797700113601,
+   "terakhir": "2026-12-21"
+  },
+  "strengthen": {
+   "tulis": "strengthen",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -66508,7 +66574,7 @@
   "outlast": {
    "tulis": "Outlast",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-24"
+   "terakhir": "2026-12-21"
   },
   "rest": {
    "tulis": "rest",
@@ -66877,7 +66943,7 @@
   "nightmares": {
    "tulis": "Nightmares",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-05"
+   "terakhir": "2026-12-21"
   },
   "lsplash": {
    "tulis": "LSplash",
@@ -67303,7 +67369,7 @@
   "ensure": {
    "tulis": "ensure",
    "pertama": 1786695454025,
-   "terakhir": "2026-08-28"
+   "terakhir": "2026-12-21"
   },
   "fairness": {
    "tulis": "fairness",
@@ -67335,7 +67401,7 @@
   "humans": {
    "tulis": "Humans",
    "pertama": 1786695454025,
-   "terakhir": "2026-08-27"
+   "terakhir": "2026-12-21"
   },
   "discipline": {
    "tulis": "Discipline",
@@ -67635,7 +67701,7 @@
   "destroyed": {
    "tulis": "destroyed",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-12-21"
   },
   "dimension": {
    "tulis": "Dimension",
@@ -67832,12 +67898,12 @@
   "upon": {
    "tulis": "Upon",
    "pertama": 1786695454025,
-   "terakhir": "2026-09-05"
+   "terakhir": "2026-12-21"
   },
   "reaching": {
    "tulis": "reaching",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-09"
+   "terakhir": "2026-12-21"
   },
   "nilgarf": {
    "tulis": "Nilgarf",
@@ -68491,6 +68557,11 @@
    "tulis": "marks",
    "pertama": 1793232329426,
    "terakhir": "2026-11-13"
+  },
+  "affiliation": {
+   "tulis": "affiliation",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "mutant-plants-base-defense": {
@@ -68730,7 +68801,7 @@
   "explosion": {
    "tulis": "explosion",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-16"
+   "terakhir": "2026-12-21"
   },
   "directly": {
    "tulis": "directly",
@@ -68793,7 +68864,7 @@
   "nightmares": {
    "tulis": "NIGHTMARES",
    "pertama": 1786695454025,
-   "terakhir": "2026-10-05"
+   "terakhir": "2026-12-21"
   },
   "sense": {
    "tulis": "sense",
@@ -68900,7 +68971,7 @@
   "factories": {
    "tulis": "FACTORIES",
    "pertama": 1786695454025,
-   "terakhir": "2026-09-28"
+   "terakhir": "2026-12-21"
   },
   "warships": {
    "tulis": "WARSHIPS",
@@ -69113,7 +69184,7 @@
   "actions": {
    "tulis": "actions",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-17"
+   "terakhir": "2026-12-21"
   },
   "taken": {
    "tulis": "taken",
@@ -69748,7 +69819,7 @@
   "refreshes": {
    "tulis": "refreshes",
    "pertama": 1786755979972,
-   "terakhir": "2026-11-15"
+   "terakhir": "2026-12-21"
   },
   "rarities": {
    "tulis": "rarities",
@@ -70064,7 +70135,7 @@
   "gone": {
    "tulis": "gone",
    "pertama": 1786770823708,
-   "terakhir": "2026-11-28"
+   "terakhir": "2026-12-21"
   },
   "order": {
    "tulis": "Order",
@@ -71158,7 +71229,7 @@
   "reaching": {
    "tulis": "reaching",
    "pertama": 1786940419066,
-   "terakhir": "2026-10-09"
+   "terakhir": "2026-12-21"
   },
   "trophies": {
    "tulis": "trophies",
@@ -71531,7 +71602,7 @@
   "safety": {
    "tulis": "safety",
    "pertama": 1787058406641,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-21"
   },
   "views": {
    "tulis": "views",
@@ -71576,7 +71647,7 @@
   "emergencies": {
    "tulis": "emergencies",
    "pertama": 1787058406641,
-   "terakhir": "2026-08-27"
+   "terakhir": "2026-12-21"
   },
   "supply": {
    "tulis": "Supply",
@@ -71863,7 +71934,7 @@
   "villages": {
    "tulis": "villages",
    "pertama": 1787144935969,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-21"
   },
   "grid": {
    "tulis": "grid",
@@ -71936,7 +72007,7 @@
   "airline": {
    "tulis": "airline",
    "pertama": 1787209441889,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-12-21"
   },
   "seats": {
    "tulis": "seats",
@@ -72090,7 +72161,7 @@
   "threats": {
    "tulis": "threats",
    "pertama": 1787245412451,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-21"
   },
   "rerolls": {
    "tulis": "REROLLS",
@@ -73921,7 +73992,7 @@
   "clicks": {
    "tulis": "Clicks",
    "pertama": 1787698996760,
-   "terakhir": "2026-08-27"
+   "terakhir": "2026-12-21"
   },
   "anywhere": {
    "tulis": "anywhere",
@@ -78204,6 +78275,11 @@
    "tulis": "Respond",
    "pertama": 1796473931695,
    "terakhir": "2026-12-21"
+  },
+  "emergencies": {
+   "tulis": "emergencies",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "faith-incremental": {
@@ -78240,7 +78316,7 @@
   "prize": {
    "tulis": "Prize",
    "pertama": 1788678317163,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "prayer": {
    "tulis": "Prayer",
@@ -79312,7 +79388,7 @@
   "weird": {
    "tulis": "weird",
    "pertama": 1789045455760,
-   "terakhir": "2026-10-23"
+   "terakhir": "2026-12-21"
   },
   "catboy": {
    "tulis": "Catboy",
@@ -79622,7 +79698,7 @@
   "troops": {
    "tulis": "troops",
    "pertama": 1789175091638,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "formations": {
    "tulis": "formations",
@@ -81012,7 +81088,7 @@
   "routes": {
    "tulis": "routes",
    "pertama": 1789585448469,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "tours": {
    "tulis": "tours",
@@ -81604,6 +81680,11 @@
    "tulis": "Sense",
    "pertama": 1789650269691,
    "terakhir": "2026-10-03"
+  },
+  "villains": {
+   "tulis": "villains",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "the-vampire-legacies-2": {
@@ -82313,6 +82394,11 @@
   "posted": {
    "tulis": "posted",
    "pertama": 1789952729149,
+   "terakhir": "2026-12-21"
+  },
+  "rates": {
+   "tulis": "rates",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -83746,7 +83832,7 @@
   "continues": {
    "tulis": "continues",
    "pertama": 1796947691236,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-21"
   },
   "medieval": {
    "tulis": "Medieval",
@@ -84147,6 +84233,11 @@
   "ty15000": {
    "tulis": "TY15000",
    "pertama": 1796656027525,
+   "terakhir": "2026-12-21"
+  },
+  "factories": {
+   "tulis": "factories",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -86047,7 +86138,7 @@
   "offroad": {
    "tulis": "Offroad",
    "pertama": 1791019547430,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-21"
   },
   "sport": {
    "tulis": "Sport",
@@ -86776,6 +86867,11 @@
    "tulis": "Fade",
    "pertama": 1791471994231,
    "terakhir": "2026-12-21"
+  },
+  "vibes": {
+   "tulis": "vibes",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "eat-blobs-simulator": {
@@ -86882,6 +86978,11 @@
    "tulis": "costs",
    "pertama": 1791993907963,
    "terakhir": "2026-12-13"
+  },
+  "reaching": {
+   "tulis": "Reaching",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "destroy-a-vault": {
@@ -88501,6 +88602,11 @@
    "tulis": "sweep",
    "pertama": 1794247680993,
    "terakhir": "2026-11-24"
+  },
+  "ending": {
+   "tulis": "ENDING",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "start-your-blue-lock-career": {
@@ -88674,7 +88780,7 @@
   "downtown": {
    "tulis": "Downtown",
    "pertama": 1791911406574,
-   "terakhir": "2026-10-31"
+   "terakhir": "2026-12-21"
   },
   "suspension": {
    "tulis": "suspension",
@@ -88719,7 +88825,7 @@
   "destroyed": {
    "tulis": "destroyed",
    "pertama": 1791911406574,
-   "terakhir": "2026-11-20"
+   "terakhir": "2026-12-21"
   },
   "wreck": {
    "tulis": "wreck",
@@ -88946,6 +89052,11 @@
   "blacktide": {
    "tulis": "BLACKTIDE",
    "pertama": 1792857909461,
+   "terakhir": "2026-12-21"
+  },
+  "explosion": {
+   "tulis": "explosion",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -90441,7 +90552,7 @@
   "offroad": {
    "tulis": "Offroad",
    "pertama": 1792717488655,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-21"
   },
   "funny": {
    "tulis": "Funny",
@@ -90900,6 +91011,11 @@
    "tulis": "nonstop",
    "pertama": 1797707300495,
    "terakhir": "2026-12-21"
+  },
+  "weird": {
+   "tulis": "weird",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "rochess": {
@@ -91239,7 +91355,7 @@
   "authentic": {
    "tulis": "authentic",
    "pertama": 1793480710695,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-21"
   },
   "appearance": {
    "tulis": "appearance",
@@ -91679,7 +91795,7 @@
   "refine": {
    "tulis": "Refine",
    "pertama": 1792861521989,
-   "terakhir": "2026-12-13"
+   "terakhir": "2026-12-21"
   },
   "samurai": {
    "tulis": "Samurai",
@@ -91869,6 +91985,11 @@
   "am-2": {
    "tulis": "AM-2",
    "pertama": 1795881973961,
+   "terakhir": "2026-12-21"
+  },
+  "refreshes": {
+   "tulis": "refreshes",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -93344,6 +93465,11 @@
    "tulis": "languages",
    "pertama": 1793282755501,
    "terakhir": "2026-12-21"
+  },
+  "feeling": {
+   "tulis": "Feeling",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "power-lifters": {
@@ -93460,7 +93586,7 @@
   "volcano": {
    "tulis": "Volcano",
    "pertama": 1794755210111,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-21"
   }
  },
  "ragdoll-playground": {
@@ -95278,6 +95404,11 @@
    "tulis": "tunnel",
    "pertama": 1793909133203,
    "terakhir": "2026-11-07"
+  },
+  "downtown": {
+   "tulis": "Downtown",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "project-iron": {
@@ -95791,6 +95922,11 @@
   "falls": {
    "tulis": "falls",
    "pertama": 1794665093740,
+   "terakhir": "2026-12-21"
+  },
+  "weird": {
+   "tulis": "weird",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -96676,7 +96812,7 @@
   "horn": {
    "tulis": "horn",
    "pertama": 1793934323685,
-   "terakhir": "2026-11-07"
+   "terakhir": "2026-12-21"
   },
   "cord": {
    "tulis": "cord",
@@ -96737,6 +96873,11 @@
    "tulis": "storms",
    "pertama": 1793934323685,
    "terakhir": "2026-11-13"
+  },
+  "firefighter": {
+   "tulis": "firefighter",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "backrooms": {
@@ -97940,6 +98081,11 @@
    "tulis": "Misc",
    "pertama": 1794056661087,
    "terakhir": "2026-12-21"
+  },
+  "horn": {
+   "tulis": "Horn",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "a-bizarre-run": {
@@ -98559,7 +98705,7 @@
   "prize": {
    "tulis": "prize",
    "pertama": 1796295991066,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "thanksgiving": {
    "tulis": "THANKSGIVING",
@@ -99726,7 +99872,7 @@
   "miles": {
    "tulis": "Miles",
    "pertama": 1794319540926,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "morales": {
    "tulis": "Morales",
@@ -100207,6 +100353,11 @@
   "cubes": {
    "tulis": "CUBES",
    "pertama": 1794492339012,
+   "terakhir": "2026-12-21"
+  },
+  "kaisen": {
+   "tulis": "Kaisen",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -101763,7 +101914,7 @@
   "villages": {
    "tulis": "villages",
    "pertama": 1794668792583,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-21"
   },
   "expansive": {
    "tulis": "expansive",
@@ -101839,6 +101990,11 @@
    "tulis": "possibilities",
    "pertama": 1795687592289,
    "terakhir": "2026-12-19"
+  },
+  "looking": {
+   "tulis": "looking",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "gym-legacy": {
@@ -102168,6 +102324,11 @@
    "tulis": "desk",
    "pertama": 1795215938742,
    "terakhir": "2026-12-21"
+  },
+  "looking": {
+   "tulis": "looking",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "run-a-christmas-tree-lot": {
@@ -102438,6 +102599,11 @@
   "raptor": {
    "tulis": "Raptor",
    "pertama": 1795885595442,
+   "terakhir": "2026-12-21"
+  },
+  "gone": {
+   "tulis": "gone",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -104121,6 +104287,11 @@
    "tulis": "Helicopter",
    "pertama": 1795140446040,
    "terakhir": "2026-12-21"
+  },
+  "destroyed": {
+   "tulis": "destroyed",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "pixel-z": {
@@ -104376,6 +104547,11 @@
   "multiverse": {
    "tulis": "multiverse",
    "pertama": 1795144095947,
+   "terakhir": "2026-12-21"
+  },
+  "strengthen": {
+   "tulis": "strengthen",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -106172,6 +106348,11 @@
    "tulis": "heights",
    "pertama": 1795273636691,
    "terakhir": "2026-12-21"
+  },
+  "airline": {
+   "tulis": "airline",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "evil-crawling-things": {
@@ -106407,6 +106588,11 @@
    "tulis": "throws",
    "pertama": 1796954787256,
    "terakhir": "2026-12-20"
+  },
+  "outlast": {
+   "tulis": "Outlast",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "teddy": {
@@ -106636,6 +106822,11 @@
   "varieties": {
    "tulis": "varieties",
    "pertama": 1796295991066,
+   "terakhir": "2026-12-21"
+  },
+  "authentic": {
+   "tulis": "authentic",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -107235,7 +107426,7 @@
   "fallen": {
    "tulis": "Fallen",
    "pertama": 1795327645104,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-21"
   },
   "lineage": {
    "tulis": "Lineage",
@@ -110485,6 +110676,11 @@
    "tulis": "Traveling",
    "pertama": 1797602815477,
    "terakhir": "2026-12-21"
+  },
+  "villages": {
+   "tulis": "villages",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "deceive": {
@@ -110567,6 +110763,11 @@
   "asylum": {
    "tulis": "Asylum",
    "pertama": 1797602815477,
+   "terakhir": "2026-12-21"
+  },
+  "fallen": {
+   "tulis": "fallen",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -111664,6 +111865,11 @@
    "tulis": "cost",
    "pertama": 1797689356313,
    "terakhir": "2026-12-21"
+  },
+  "obtained": {
+   "tulis": "obtained",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "realistic-ragdoll-soccer": {
@@ -111880,6 +112086,11 @@
    "pertama": 1797689356313,
    "terakhir": "2026-12-21",
    "sudahPunya": true
+  },
+  "volcano": {
+   "tulis": "Volcano",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "build-an-internet-cafe": {
@@ -112266,7 +112477,7 @@
   "miles": {
    "tulis": "miles",
    "pertama": 1797725669760,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-21"
   },
   "fueled": {
    "tulis": "fueled",
@@ -112388,6 +112599,11 @@
   "territory": {
    "tulis": "territory",
    "pertama": 1797766053692,
+   "terakhir": "2026-12-21"
+  },
+  "troops": {
+   "tulis": "troops",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -112616,6 +112832,16 @@
    "tulis": "defibrillators",
    "pertama": 1797797121381,
    "terakhir": "2026-12-21"
+  },
+  "miles": {
+   "tulis": "miles",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
+  },
+  "routes": {
+   "tulis": "routes",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "ragdoll-fight-club": {
@@ -112712,6 +112938,11 @@
   "berserker": {
    "tulis": "Berserker",
    "pertama": 1797797121381,
+   "terakhir": "2026-12-21"
+  },
+  "prize": {
+   "tulis": "prize",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -112978,6 +113209,11 @@
   "realis": {
    "tulis": "Realis",
    "pertama": 1797834223144,
+   "terakhir": "2026-12-21"
+  },
+  "handling": {
+   "tulis": "handling",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },
@@ -113508,6 +113744,11 @@
    "tulis": "purple",
    "pertama": 1797834897425,
    "terakhir": "2026-12-21"
+  },
+  "milk": {
+   "tulis": "milk",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "pixel-zombie-arena": {
@@ -113853,6 +114094,11 @@
    "tulis": "motorbikes",
    "pertama": 1797836359517,
    "terakhir": "2026-12-21"
+  },
+  "handle": {
+   "tulis": "Handle",
+   "pertama": 1797879958763,
+   "terakhir": "2026-12-21"
   }
  },
  "blast-through-buildings": {
@@ -113869,6 +114115,11 @@
   "cookiecollector": {
    "tulis": "cookiecollector",
    "pertama": 1797836359517,
+   "terakhir": "2026-12-21"
+  },
+  "cannon": {
+   "tulis": "Cannon",
+   "pertama": 1797879958763,
    "terakhir": "2026-12-21"
   }
  },

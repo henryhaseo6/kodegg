@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:22:13.674Z",
+ "updatedAt": "2026-12-21T19:01:17.615Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,11 +24,11 @@
   "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584537200442482700",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1584499952187478098",
+  "1583708059933614231": "1584639527903821986",
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
-  "1584088213268594859": "1584500751160447097",
-  "1584114733475438642": "1584636374240206951",
+  "1584088213268594859": "1584646739418419233",
+  "1584114733475438642": "1584639007093170329",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584629532915273860",
   "1584636479571886150": "1584636605996470277"
@@ -6804,7 +6804,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "## Wave Changes: - Increased the chances of any Epic+ cosmetic showing up in the \"Waves\" Market - Shard milestones are now given every 5 waves up to wave 100 (after clearing the wave) - Lowered the rate at which Gold turns into Shards at the end of a run - (Gem rewards are unchan",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1584629306532040736",
@@ -6913,6 +6914,48 @@
    "platform": "mobile",
    "server": "Mobile Legends: Bang Bang #official-news",
    "kandidat": []
+  },
+  {
+   "id": "1584639007093170329",
+   "waktu": "2026-12-21T18:29:17.946Z",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ",
+   "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1584638912662478942",
+   "channelAsal": "คนใต้เนทีฟ #📢ประกาศ-news-berita",
+   "kode": [],
+   "bahasa": "th",
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 📢 ประกาศเรื่องจุติ 6–10 · อย่าเพิ่งรีบจุตินะ ทีมงานกำลังจะปรับเงื่อนไขจุติให้ **ง่ายขึ้นกว่าเดิมระดับหนึ่ง** ในอัปเดตหน้า **จะปรับอะไรบ้าง** 🤖 เงื่อนไข \"ตกปลาเอง 2,000 ตัว\" จะใช้ **ตั๋วตกปลาออโต้** นับได้ด้วย 🎣 ปลาที่ตอนนี้ต้องตกมือเท่านั้นถึงจะเก็บลงสมุดปลาได้ (ปลาเกาะลุงซิ",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584639527903821986",
+   "waktu": "2026-12-21T18:31:44.631000+00:00",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ",
+   "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1584638912662478942",
+   "channelAsal": "คนใต้เนทีฟ #📢ประกาศ-news-berita",
+   "kode": [],
+   "bahasa": "th",
+   "kandidat": [],
+   "cuplikan": "# 📢 ประกาศเรื่องจุติ 6–10 · อย่าเพิ่งรีบจุตินะ ทีมงานกำลังจะปรับเงื่อนไขจุติให้ **ง่ายขึ้นกว่าเดิมระดับหนึ่ง** ในอัปเดตหน้า **จะปรับอะไรบ้าง** 🤖 เงื่อนไข \"ตกปลาเอง 2,000 ตัว\" จะใช้ **ตั๋วตกปลาออโต้** นับได้ด้วย 🎣 ปลาที่ตอนนี้ต้องตกมือเท่านั้นถึงจะเก็บลงสมุดปลาได้ (ปลาเกาะลุงซิ"
+  },
+  {
+   "id": "1584646739418419233",
+   "waktu": "2026-12-21T19:00:23.990000+00:00",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156739290374619157/1584627592382775418",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #🔔︱updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## Wave Changes: - Increased the chances of any Epic+ cosmetic showing up in the \"Waves\" Market - Shard milestones are now given every 5 waves up to wave 100 (after clearing the wave) - Lowered the rate at which Gold turns into Shards at the end of a run - (Gem rewards are unchan"
   }
  ]
 }
