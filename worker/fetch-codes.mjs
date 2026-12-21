@@ -142,6 +142,8 @@ async function main() {
   // gamenya ter-cover sumber lain (lihat mergeWithPrevious). `rct` sudah dicabut,
   // jadi sengaja tanpa `tarikan`: kodenya diarsip, bukan ditahan.
   const tarikan = new Map([hoyo, wiki, hylab, totw, cw, zc, rct, edi, yt, dc].flatMap((s) => [...(s.tarikan ?? [])]));
+  // Daftar matinya bisa bernasib lain dari daftar aktifnya (halaman riwayat wiki, cross-check editorial batal).
+  const tarikanVonis = new Map([wiki, edi].flatMap((s) => [...(s.tarikanVonis ?? [])]));
   // Hanya tot.wiki yang menentukan kode aktif ToT (lihat di bawah). Selama ia gagal,
   // kode yang masih disajikan hoyo-codes pun tersaring, jadi terbacanya hoyo-codes tak berarti.
   if (tarikan.get("tot:tot.wiki") === false) for (const s of ["hoyo-codes", "HoYoLAB"]) tarikan.delete(`tot:${s}`);
@@ -319,7 +321,11 @@ async function main() {
     if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Sumber kode beku::${pesan}`);
   }
 
-  const { active, archive, newlyArchived } = mergeWithPrevious(
+  // Pengumuman ulang di Discord resmi boleh menghidupkan kode arsip walau sumber pemvonisnya sedang gagal. Dipakai waktu
+  // pengumumannya, bukan label sumbernya: perkayaLama menempelkan label itu juga ke kode dari pengumuman lama.
+  const diumumkan = new Map(dc.items.filter((x) => x.source === DISCORD_RESMI).map((x) => [codeKey(x, true), x.date]));
+
+  const { active, archive, newlyArchived, tetapMati } = mergeWithPrevious(
     freshItems,
     freshArchive,
     prev,
@@ -332,18 +338,20 @@ async function main() {
     // kode aktif terakhirnya ditahan sbg `stale` selamanya karena gamenya tak
     // pernah masuk `covered` — persis yang menahan 1 kode Guardian Tales tayang
     // 39 hari setelah sumbernya menghapus gamenya.
-    { ci: true, pensiun: PENSIUN_IDS, tarikan },
+    { ci: true, pensiun: PENSIUN_IDS, tarikan, tarikanVonis, diumumkan },
   );
 
-  const ditahan = active.filter((c) => c.stale);
-  if (ditahan.length) {
+  const perSumber = (daftar) => {
     const per = new Map();
-    for (const c of ditahan) {
+    for (const c of daftar) {
       const k = `${c.game} (${sumberDari(c).join("+")})`;
       per.set(k, (per.get(k) ?? 0) + 1);
     }
-    console.log(`  ⏸ ${ditahan.length} kode ditahan aktif karena sumbernya gagal ditarik: ${[...per].map(([k, n]) => `${k} ${n}`).join(", ")}`);
-  }
+    return [...per].map(([k, n]) => `${k} ${n}`).join(", ");
+  };
+  const ditahan = active.filter((c) => c.stale);
+  if (ditahan.length) console.log(`  ⏸ ${ditahan.length} kode ditahan aktif karena sumbernya gagal ditarik: ${perSumber(ditahan)}`);
+  if (tetapMati.length) console.log(`  ⏸ ${tetapMati.length} kode tetap di arsip: sumber yang memvonisnya mati gagal ditarik, masih dipajang ${perSumber(tetapMati)}`);
 
   const payload = {
     updatedAt: now,

@@ -106,12 +106,15 @@ function extractExpiry(text) {
   return Number.isFinite(ms) ? new Date(ms).toISOString() : null;
 }
 
+const KOSONG = "wikitext kosong"; // halamannya tak ada, bukan gagal dibuka
 async function fetchWikitext(host, page, ua) {
   const url = `https://${host}/api.php?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json`;
   const res = await fetch(url, { headers: { "User-Agent": ua } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const wt = (await res.json()).parse?.wikitext?.["*"];
-  if (!wt) throw new Error("wikitext kosong");
+  const { parse, error } = await res.json();
+  if (error && error.code !== "missingtitle") throw new Error(`API wiki: ${error.code}`);
+  const wt = parse?.wikitext?.["*"];
+  if (!wt) throw new Error(KOSONG);
   return wt;
 }
 
@@ -527,19 +530,25 @@ function fetchTemplate(cfg, base, body) {
   return { items, expiredItems };
 }
 
-/** Halaman riwayat tahun ini & tahun lalu. Halaman yang tak ada dilewati; gagal baca tak menggagalkan kode aktifnya. */
+/** Halaman riwayat tahun ini & tahun lalu. Halaman yang tak ada dilewati; gagal baca tak menggagalkan kode aktifnya,
+ *  tapi dilaporkan (`gagal`) supaya kode mati yang hanya tercatat di sana tak hidup lagi. */
 async function bacaRiwayat(cfg, base, aktif, ua, log) {
   const mati = new Map();
+  let gagal = false;
   for (const hal of [cfg.riwayat, `${cfg.riwayat}/${new Date().getUTCFullYear() - 1}`]) {
     try {
       for (const r of matiDariRiwayat(await fetchWikitext(cfg.host, hal, ua), cfg.template, aktif)) if (!mati.has(r.code.toLowerCase())) mati.set(r.code.toLowerCase(), r);
-    } catch (e) { log(`[${base.game}] · riwayat "${hal}" tak terbaca: ${e.message}`); }
+    } catch (e) {
+      if (e.message !== KOSONG) gagal = true;
+      log(`[${base.game}] · riwayat "${hal}" tak terbaca: ${e.message}`);
+    }
   }
   // Wiki cuma menulis tanggalnya, tanpa jam: tengah hari UTC supaya tanggal yang tampil (WIB) tetap tanggal itu.
-  return [...mati.values()].map((r) => {
+  const daftar = [...mati.values()].map((r) => {
     const akhir = new Date(Date.parse(r.expiry) + 432e5).toISOString();
     return { ...base, code: r.code, reward: r.reward ?? null, date: r.discovery ?? null, endsAt: akhir, expiredAt: akhir, expiredBy: "sumber", status: "expired", perm: false };
   });
+  return { daftar, gagal };
 }
 
 async function fetchOne(id, meta, ua, log = () => {}) {
@@ -554,11 +563,14 @@ async function fetchOne(id, meta, ua, log = () => {}) {
   // Wiki HoYo format template: aktif vs expired dibedakan dari tanggal EXPIRY.
   if (cfg.parser === "template") {
     const { items, expiredItems } = fetchTemplate(cfg, base, activeBody(wt, cfg.sections));
+    let riwayatGagal = false;
     if (cfg.riwayat) {
       const ada = new Set(expiredItems.map((x) => x.code.toLowerCase()));
-      expiredItems.push(...(await bacaRiwayat(cfg, base, items.map((x) => x.code), ua, log)).filter((x) => !ada.has(x.code.toLowerCase())));
+      const { daftar, gagal } = await bacaRiwayat(cfg, base, items.map((x) => x.code), ua, log);
+      expiredItems.push(...daftar.filter((x) => !ada.has(x.code.toLowerCase())));
+      riwayatGagal = gagal;
     }
-    return { items: stale ? [] : items, expiredItems, stale };
+    return { items: stale ? [] : items, expiredItems, stale, riwayatGagal };
   }
 
   // Arsip diambil SELALU (bahkan bila wiki basi) — kode expired tetap expired.
@@ -602,6 +614,7 @@ async function fetchOne(id, meta, ua, log = () => {}) {
 export async function fetchWiki({ games, userAgent, log = () => {} }) {
   const covered = new Set();
   const tarikan = new Map(); // lihat mergeWithPrevious (archive.mjs)
+  const tarikanVonis = new Map(); // hanya yang halaman riwayatnya gagal padahal halaman utamanya terbaca
   const items = [];
   const expiredItems = []; // objek kode kadaluarsa → mengisi arsip
   const expired = new Set(); // "game:code" kadaluarsa → memfilter dari aktif
@@ -610,7 +623,8 @@ export async function fetchWiki({ games, userAgent, log = () => {} }) {
   await Promise.all(
     WIKI_IDS.filter((id) => games[id]).map(async (id) => {
       try {
-        const { items: rows, expiredItems: dead, stale } = await fetchOne(id, games[id], userAgent, log);
+        const { items: rows, expiredItems: dead, stale, riwayatGagal } = await fetchOne(id, games[id], userAgent, log);
+        if (riwayatGagal) tarikanVonis.set(`${id}:wiki`, false);
         // Hanya wiki SEGAR yang "cover" (aman auto-arsip kode aktif yang hilang).
         // Wiki basi tetap menyumbang ARSIP, tapi tak dianggap otoritas aktif.
         if (!stale) {
@@ -635,5 +649,5 @@ export async function fetchWiki({ games, userAgent, log = () => {} }) {
     }),
   );
 
-  return { items, covered, tarikan, failed, expired, expiredItems };
+  return { items, covered, tarikan, tarikanVonis, failed, expired, expiredItems };
 }
