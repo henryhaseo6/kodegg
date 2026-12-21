@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:07:18.257Z",
+ "updatedAt": "2026-12-21T21:12:59.527Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1260,6 +1260,22 @@
     "isi": {
      "id": "Update ini menambahkan unit baru dan naga-naga baru yang disebut OP oleh pengembang.",
      "en": "This update adds new units and new dragons, described by the developer as OP."
+    }
+   }
+  ],
+  "draw-spells-magic-arena": [
+   {
+    "id": "1584640526479674112",
+    "waktu": "2026-12-21T18:35:42.710Z",
+    "url": "https://www.roblox.com/events/8764335349462860440",
+    "jenis": "update",
+    "judul": {
+     "id": "Tampilan semua spell dan seluruh UI didesain ulang",
+     "en": "Visuals of all spells and the whole UI redesigned"
+    },
+    "isi": {
+     "id": "Visual semua spell dan seluruh UI telah didesain ulang dalam update game ini.",
+     "en": "The visuals of all spells and the whole UI have been redesigned in this game update."
     }
    }
   ],
@@ -4369,7 +4385,6 @@
   "1583619969559537362": "b8f6c70cb538",
   "1583619878173591178": "38deafc26b11",
   "1583620038459312665": "55eaaadac4b6",
-  "1581415441082755795": "e010a7ce0f28",
   "1583559709741460716": "1ff006040f95",
   "1583184754227331890": "00ca8d027422",
   "1583594933846383008": "7e2e6d7d426d",
@@ -4380,7 +4395,6 @@
   "1583623831245895112": "aa3890686af7",
   "1583831363478985429": "604b1ccc58b6",
   "1583514347869948038": "1ada568edd3f",
-  "1581415426326567529": "18659b612e53",
   "1583219777848897004": "9fa4897b966c",
   "1583559710044253159": "de7e6ed5e0e0",
   "1583227457421533971": "a3a48c14cb5d",
@@ -4419,7 +4433,6 @@
   "1583559577339831738": "e56be11c7e28",
   "1583838850836242409": "71b8e19f4c13",
   "1583476633821455961": "f8d22a33af48",
-  "1581415486083387904": "13f655e07798",
   "1583845223564934944": "7f8929916c89",
   "1583861675991139303": "edd837b0b804",
   "1581961991609142824": "54b1ec8c7e19",
@@ -4878,6 +4891,7 @@
   "1584648235149168764": "44896343d01f",
   "1584661931066098415": "b867309170c4",
   "1584661880042027773": "988e334b3006",
-  "1584660892195229811": "6dd0f7311c57"
+  "1584660892195229811": "6dd0f7311c57",
+  "1584640526479674112": "d229bdd4de98"
  }
 }
