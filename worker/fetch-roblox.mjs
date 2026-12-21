@@ -21,7 +21,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { preferCasing, kodeInti } from "./src/normalize.mjs";
-import { ROBLOX_GAMES, ROBLOX_EDITORIAL, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
+import { ROBLOX_GAMES, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen, fetchRobloxDenIndex } from "./src/sources/robloxden.mjs";
 import { fetchPlayers, resolveUniverse } from "./src/pemain-roblox.mjs";
@@ -33,16 +33,20 @@ import { deteksiMiss, auditBadgeBaru } from "./src/miss-detector.mjs";
 import { vonisMati, vonisHidup } from "./src/uji-vonis.mjs";
 import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi, bawaanSumber } from "./src/seksi-sumber.mjs";
 import { catatDeskripsi, laporanDeskripsi } from "./src/desc-probe.mjs";
-import { simpanDeskripsi } from "./src/deskripsi-db.mjs";
+import { bacaTerkini, DIR_DESKRIPSI, simpanDeskripsi } from "./src/deskripsi-db.mjs";
 import { kodeMirip, kunciKode } from "./src/deskripsi-kode.mjs";
 import { rekamProbe, ringkasProbe } from "./src/lastmod-probe.mjs";
 import { fetchRoCodesIndex, genreDariRoblox } from "./src/roblox-discover.mjs";
 import { crossCheckActive } from "./src/sources/roblox-crosscheck.mjs";
 import { calonEditorial, kodeEditorialAktif } from "./src/kode-editorial.mjs";
+import { calonRamai, kodeDeskripsi, menyebutKode, RAMAI_PER_RUN } from "./src/calon-ramai.mjs";
+import { artikelBeebom } from "./src/sources/beebom.mjs";
+import { kodeDiscord } from "./src/sources/discord-resmi.mjs";
+import { rapikanNama } from "./src/nama-roblox.mjs";
 import { scanLevelup, petaExpired, normSlug } from "./src/sources/levelupplay.mjs";
 import { fetchPromoCodes } from "./src/sources/roblox-promo.mjs";
 import { terapkanVonis } from "./src/promo-verifikasi.mjs";
-import { discoverPopularWithCodes, inferGenres } from "./src/roblox-discover.mjs";
+import { discoverPopularWithCodes, discoverTopGames, inferGenres } from "./src/roblox-discover.mjs";
 import { mergeWithPrevious } from "./src/archive.mjs";
 import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
 import { pilihUniverse, halamanSama, periksaDen, kodeSumberLain } from "./src/identitas-roblox.mjs";
@@ -312,7 +316,7 @@ function mergeCodes(perSource) {
   return { active, archive };
 }
 
-async function buildGameSet(prevGames) {
+async function buildGameSet(prevGames, top) {
   const set = new Map();
   const seen = new Set();
   const canon = (e) => e.rocodesSlug || e.denSlug;
@@ -345,11 +349,7 @@ async function buildGameSet(prevGames) {
   // bukan karena petanya kurang, tapi karena kuncinya tak pernah ada. Diukur 7
   // Agu 2026: 15 dari 49 game sebenarnya sudah bisa disambung saat itu juga.
   for (const [id, g] of Object.entries(prevGames)) add(id, { rocodesSlug: g.rocodesSlug ?? g.slug ?? null, denSlug: g.denSlug ?? null, name: g.name, genres: g.genres ?? [], universeId: g.universeId, players: g.players, placeId: g.placeId ?? null, rootPlaceId: g.rootPlaceId ?? null, roLain: g.roLain ?? null });
-  // Game yang belum ada di RoCodes/Den. Den dibiarkan kosong: slug-nya terisi sendiri dari sitemap (`ditambal`).
-  // Dilewati bila gamenya sudah masuk lewat slug lain.
-  const uidAda = new Set([...set.values()].map((e) => Number(e.universeId)).filter(Boolean));
-  for (const [id, m] of Object.entries(ROBLOX_EDITORIAL)) if (!uidAda.has(m.universeId)) add(id, { rocodesSlug: id, denSlug: null, name: m.name, genres: [], universeId: m.universeId, placeId: m.placeId });
-  const popular = await discoverPopularWithCodes();
+  const popular = await discoverPopularWithCodes(top);
   const sebelumDiscovery = set.size;
   for (const g of popular) {
     if (set.size - sebelumDiscovery >= DISCOVERY_PER_RUN) break;
@@ -440,7 +440,8 @@ async function main() {
   const now = new Date().toISOString();
   const prev = await readPrevious();
 
-  const set = await buildGameSet(prev.games ?? {});
+  const top = await discoverTopGames();
+  const set = await buildGameSet(prev.games ?? {}, top);
 
   // ── Roblox Den: tarik HANYA yang halamannya berubah ───────────────────────
   // Cakupan Den melonjak (35 → ~300 game) sejak daftar slug pindah ke sitemap.
@@ -475,12 +476,10 @@ async function main() {
   const jamIni = new Date().getUTCHours();
   const putaranTingkat1 = jamIni % CROSS_TIAP_JAM === 0;
   const HARI_MS = 24 * 3600 * 1000;
-  // Didaftarkan tangan dan RoCodes maupun Den belum pernah memberi satu kode pun: situs editorial satu-satunya
-  // sumber game ini, jadi dibaca tiap jam seperti sumber primer. Hanya yang didaftarkan tangan: game temuan
-  // otomatis yang sumbernya kebetulan gagal run ini belum terbukti identitasnya. (denPunya & roPunya dibangun
-  // sebelum ini dipakai.)
-  const tanpaPrimer = (id) => !!ROBLOX_EDITORIAL[id] && !denPunya[id] && !roPunya[id];
-  const tingkat1 = (e, id) => e.seed || e.featured || tanpaPrimer(id) || (putaranTingkat1 && (e.players ?? 0) >= CROSSCHECK_MIN);
+  // Artikel Beebom game yang belum dicatat RoCodes/Den, diisi sebelum penarikan (null = API-nya tak menjawab).
+  let artikel = null;
+  const artikelBaru = (id) => (artikel?.get(id)?.at ?? 0) > Number(prevGamesMap[id]?.beebom?.at ?? 0);
+  const tingkat1 = (e, id) => e.seed || e.featured || e.calon || artikelBaru(id) || (putaranTingkat1 && (e.players ?? 0) >= CROSSCHECK_MIN);
   // Tingkat 2: yang PALING LAMA tak di-cross-check didahulukan. Dulu jatahnya
   // diambil urut katalog, jadi ekor katalog tak pernah kebagian (audit masalah
   // 3: per seperenam katalog, game yang telat 1 / 2 / 2 / 77 / 197 / 177).
@@ -539,7 +538,7 @@ async function main() {
     const mati = [];
     for (const [id, e] of set) {
       if (!e.rocodesSlug || roIndexSlug.has(e.rocodesSlug)) continue;
-      if (ROBLOX_EDITORIAL[id] && !prevGamesMap[id]?.roAt) continue; // halamannya memang belum terbit, bukan mati
+      if (prevGamesMap[id]?.tanpaPrimer && !prevGamesMap[id].roAt) continue; // halamannya memang belum terbit, bukan mati
       mati.push({ game: id, slug: e.rocodesSlug, denSlug: e.denSlug ?? null, players: e.players ?? 0 });
     }
     mati.sort((a, b) => b.players - a.players);
@@ -953,7 +952,28 @@ async function main() {
 
   console.log(`memproses ${entries.length} game (2 primer: RoCodes + Roblox Den; indeks Den ${denIndex.size} slug)…`);
 
-  const results = await mapLimit(entries, CONCURRENCY, async ([id, entry]) => {
+  // ── GAME RAMAI TANPA RoCodes/Den (src/calon-ramai.mjs) ────────────────────
+  // Deskripsi & tanggal buat semua calon ditanyakan dulu (±4 permintaan Roblox), lalu daftar artikel Beebom
+  // sekaligus untuk calon baru dan game yang sudah masuk lewat jalur ini (±4 permintaan).
+  const katalogLama = Object.entries(prevGamesMap);
+  const ramai = calonRamai(top, { uidAda: new Set(katalogLama.map(([, g]) => Number(g.universeId)).filter(Boolean)), idAda: new Set(katalogLama.flatMap(([id, g]) => [id, g.slug])) });
+  const { hasil: infoCalon } = ramai.calon.length ? await fetchPlayers(ramai.calon.map((c) => c.uid), { coba: 2 }) : { hasil: {} };
+  {
+    const lama = katalogLama.filter(([, g]) => g.tanpaPrimer).map(([id, g]) => ({ id, dibuat: g.dibuat }));
+    const semua = [...lama, ...ramai.calon.map((c) => ({ id: c.id, dibuat: infoCalon[c.uid]?.dibuat }))];
+    if (semua.length) artikel = await artikelBeebom(semua);
+  }
+  // Kode yang ditulis developer: deskripsi gamenya (dibaca AI, baca-deskripsi-api.mjs) & Discord resminya.
+  const bacaBerkas = async (p, awal) => { try { return JSON.parse(await readFile(p, "utf8")); } catch { return awal; } };
+  const kodeAi = (await bacaBerkas(resolve(DIR_DESKRIPSI(dirname(OUT)), "kode-ai.json"), {})).hasil ?? {};
+  const deskTersimpan = await bacaTerkini(dirname(OUT));
+  const discordAktif = kodeDiscord(await bacaBerkas(resolve(dirname(OUT), "discord-feed.json"), null), { platform: "roblox" }).aktif;
+  const kodeDeveloper = (id, uid) => [
+    ...kodeDeskripsi(kodeAi[id], infoCalon[uid]?.description ?? deskTersimpan[id]?.teks),
+    ...(discordAktif.get(id) ?? []).filter((k) => !k.komunitas).map((k) => k.code),
+  ];
+
+  const proses = async ([id, entry]) => {
     // Tarik dari tiap primer yang punya slug untuk game ini.
     const perSource = [];
     let rocodesMeta = null;
@@ -1037,9 +1057,11 @@ async function main() {
     }
     // RoCodes & Den menunjuk game berbeda? Yang tersimpan dan dibenarkan placeId Den bertahan, dan
     // halaman RoCodes-nya (milik game lain) tak dipakai: kode, nama, maupun metanya.
-    // Game yang didaftarkan tangan (ROBLOX_EDITORIAL): ID-nya sudah dicek manusia, jadi berlaku sejak run pertama.
-    const tangan = ROBLOX_EDITORIAL[id];
-    let { uid: uidTerpilih, roLain } = await pilihUniverse({ uidRo: rocodesMeta?.universeId, uidEntri: entry.universeId, lama: prevGamesMap[id] ?? (tangan && { ...tangan, rootPlaceId: tangan.placeId }), placeDen: denMeta?.placeId, resolveUniverse });
+    // Game dari jalur calon-ramai: ID-nya dari Roblox sendiri, jadi halaman RoCodes/Den bernama sama yang
+    // menunjuk game lain ditolak sejak run pertama.
+    const ramaiLama = prevGamesMap[id]?.tanpaPrimer ? prevGamesMap[id] : null;
+    const pasti = ramaiLama ?? (entry.calon ? { universeId: entry.universeId, placeId: entry.placeId, rootPlaceId: entry.placeId } : null);
+    let { uid: uidTerpilih, roLain } = await pilihUniverse({ uidRo: rocodesMeta?.universeId, uidEntri: entry.universeId, lama: prevGamesMap[id] ?? pasti, placeDen: denMeta?.placeId, resolveUniverse });
     // Kodenya sama dengan Den = game yang sama, hanya pindah ID → halamannya tetap dipakai.
     if (roLain && halamanSama(perSource.find((p) => p.name === "RoCodes.gg"), perSource.find((p) => p.name === "Roblox Den"))) roLain = null;
     if (roLain) {
@@ -1054,7 +1076,7 @@ async function main() {
       const cabut = (nama) => { const i = perSource.findIndex((p) => p.name === nama); return i >= 0 ? perSource.splice(i, 1)[0] : null; };
       const cari = (nama) => perSource.find((p) => p.name === nama);
       const d = await periksaDen({
-        uid: uidTerpilih, uidRo: tangan?.universeId ?? rocodesMeta?.universeId ?? uidRo[entry.rocodesSlug]?.uid, lama: prevGamesMap[id], placeDen: denMeta.placeId, resolveUniverse,
+        uid: uidTerpilih, uidRo: pasti?.universeId ?? rocodesMeta?.universeId ?? uidRo[entry.rocodesSlug]?.uid, lama: prevGamesMap[id], placeDen: denMeta.placeId, resolveUniverse,
         sama: () => halamanSama(cari("RoCodes.gg"), cari("Roblox Den")), pemain: async (u) => (await fetchPlayers(u, { coba: 2 })).hasil,
       });
       if (d.uid !== Number(uidTerpilih)) {
@@ -1078,9 +1100,11 @@ async function main() {
         console.log(`  [${id}] halaman Den milik game lain ${d.denLain} → ${denLain ? "diabaikan" : `pindah ke ${entry.denSlug}`}`);
       }
     }
-    const edSaja = perSource.length === 0 && tanpaPrimer(id);
-    // Halaman RoCodes/Den pertama untuk game yang tadinya editorial saja: isinya katalog lama, bukan kode baru.
-    if (!edSaja && tanpaPrimer(id) && prevGamesMap[id]) sumberBaru.add(id);
+    const edSaja = perSource.length === 0 && !!pasti;
+    // Halaman RoCodes/Den pertama untuk game dari jalur itu: isinya katalog lama, bukan kode yang baru rilis.
+    if (!edSaja && ramaiLama) sumberBaru.add(id);
+    const resmi = kodeDeveloper(id, uidTerpilih);
+    const beebom = artikel ? artikel.get(id) ?? null : prevGamesMap[id]?.beebom ?? null; // null = tak ada artikel yang terbukti milik game ini
     if (perSource.length === 0 && !edSaja) { if (!denKosong) hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
 
     const { active, archive } = mergeCodes(perSource);
@@ -1105,31 +1129,14 @@ async function main() {
     //       tak memuat kata "Roblox" sama sekali.
     // Game yang memang bernama "Roblox ..." tak tersentuh karena kedua bukti itu
     // akan gagal.
-    // Rapikan nama apa pun sumbernya: buang tag pembaruan dalam kurung siku/biasa,
-    // emoji, dan embel-embel promosi setelah "|". Developer Roblox rutin
-    // menempelkan itu ke nama game ("[249]", "(Shinobi Life 2)", "🐟", "| Candy &
-    // Chocolate") dan tiap situs kode menyalinnya berbeda-beda.
     //
-    // Diterapkan ke nama TERPILIH, bukan mengganti sumbernya. Diukur pada 429
+    // rapikanNama (src/nama-roblox.mjs) diterapkan ke nama TERPILIH, bukan mengganti sumbernya. Diukur pada 429
     // game: nama dari RoCodes/Den ternyata SUDAH bersih — cuma 1 yang bocor
     // ("Shindo Life (Shinobi Life 2)"). Sebaliknya, mengganti sumber ke nama
     // resmi Roblox mengubah 114 nama dan mengimpor penjejalan kata kunci milik
     // developer ("Driving Empire Car Racing RP", "Berry Avenue RP") — lebih
     // konsisten tapi lebih buruk dibaca. Jadi yang dibetulkan bentuknya, bukan
-    // sumbernya. Tanda seperti "+" dan "!" SENGAJA dipertahankan
-    // ("+1 Speed Monkey Escape" tetap utuh).
-    const rapikanNama = (n) => {
-      const out = String(n || "")
-        .replace(/\[[^\]]*\]/g, " ")
-        .replace(/\([^)]*\)/g, " ")
-        .replace(/\p{Extended_Pictographic}/gu, " ")
-        .replace(/[️‍]/g, "")
-        .replace(/\s*\|.*$/, "")
-        .replace(/\s+/g, " ")
-        .replace(/^[\s\-–—|:,·]+|[\s\-–—|:,·]+$/g, "")
-        .trim();
-      return out || String(n || "").trim(); // jangan sampai jadi kosong
-    };
+    // sumbernya.
     const buangAwalanRoblox = (n) => {
       if (!n || !/^roblox\s+/i.test(n)) return n;
       const tanpa = n.replace(/^roblox\s+/i, "").trim();
@@ -1177,15 +1184,20 @@ async function main() {
     let bySite = [];
     let xJalan = false;
     let xHasil = null; // hasil editorial yang disimpan (lihat X_BERLAKU_MS)
+    let langkahBeebom = [], beebomDibaca = false;
     let matiKetat = []; // daftar expired hasil baca ketat, hanya untuk kode editorial (Beebom menulisnya tanpa tebal)
     if (perluCrossCheck(id, entry)) {
       let ketat;
-      ({ set: xset, bySite, expiredSet: xExpired, ketat } = await crossCheckActive(slugRo || slugDen, { tanpaPrimer: edSaja }));
+      ({ set: xset, bySite, expiredSet: xExpired, ketat } = await crossCheckActive(slugRo || slugDen));
       xJalan = true;
+      if (edSaja && !beebom) ketat = ketat.filter((s) => s.name !== "Beebom");
       matiKetat = ketat.flatMap((s) => s.mati);
+      const halamanBeebom = ketat.find((s) => s.name === "Beebom");
+      beebomDibaca = !!halamanBeebom;
+      langkahBeebom = halamanBeebom?.langkah ?? [];
       // Calon kode editorial disaring dengan yang sudah kita kenal, supaya yang tersimpan cuma segelintir.
       const primer = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
-      const e = kodeEditorialAktif({ calon: calonEditorial(ketat, edSaja ? [] : [...primer, ...(arsipKode[id] ?? [])]), primer, arsip: arsipKode[id] })
+      const e = kodeEditorialAktif({ calon: (edSaja ? calonEditorial(ketat, [], { utama: "Beebom" }) : calonEditorial(ketat, [...primer, ...(arsipKode[id] ?? [])])), primer, arsip: arsipKode[id] })
         .map(({ code, reward, sources, sourceUrls }) => ({ code, reward, sources, sourceUrls }));
       xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired], ...(e.length ? { e } : {}) };
     } else {
@@ -1225,12 +1237,12 @@ async function main() {
     // awal: jam ragunya berjalan, jadi cek-mandek mengarsipkannya sesudah 7 hari (kode-editorial.mjs).
     const vonisEditorial = new Set([...xExpired, ...matiKetat].map(kunciKode));
     const primerKode = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
-    for (const c of kodeEditorialAktif({ calon: xHasil?.e, lama: editorialLama[id], primer: primerKode, arsip: arsipKode[id] })) {
+    for (const c of kodeEditorialAktif({ calon: xHasil?.e, lama: editorialLama[id], primer: primerKode, arsip: arsipKode[id], resmi })) {
       // Divonis expired oleh satu situs saja: calon baru tak ditampilkan, yang sudah tampil diarsipkan.
       if (vonisEditorial.has(kunciKode(c.code)) && !(editorialLama[id] ?? []).some((l) => l.code === c.code)) continue;
       active.push(c);
     }
-    if (edSaja && !active.length && !prevGamesMap[id]) return { id, ok: false }; // belum ada satu pun kode yang layak
+    if (edSaja && !active.length && !resmi.length && !ramaiLama) return { id, ok: false }; // belum ada satu pun kode yang layak
 
     // universeId: RoCodes → placeId Den (resolve) → discovery. Normalisasi ke
     // Number (sumber kadang string) → dedup & fetchPlayers konsisten.
@@ -1514,8 +1526,9 @@ async function main() {
       // apa yang terjadi saat kodenya benar-benar dimasukkan ke game. Ditaruh
       // paling depan supaya tak ada syarat lain yang bisa menahannya.
       const matiUji = ujiMati.has(`${id}:${key}`);
-      // Kode editorial hanya boleh tampil selama tak ada situs yang menyatakannya expired.
-      const matiEditorial = c.editorial === true && vonisEditorial.has(kunciKode(c.code)) && !ujiHidup.has(`${id}:${key}`);
+      // Kode editorial hanya boleh tampil selama tak ada situs yang menyatakannya expired, kecuali developernya
+      // sendiri masih menulisnya.
+      const matiEditorial = c.editorial === true && !c.resmi && vonisEditorial.has(kunciKode(c.code)) && !ujiHidup.has(`${id}:${key}`);
       if (endsPassed || olehPrimer || matiUji || matiEditorial || sepiDen || (mandek && !isFresh) || kunciMandek) {
         // expiredBy = ALASAN kode ini diarsipkan. Tanpa jejak ini, kode yang
         // hilang dari daftar aktif tak bisa dipertanggungjawabkan: tak ada cara
@@ -1589,7 +1602,7 @@ async function main() {
     const fArchive = [...archMap.values()];
 
     const nExp = archFromActive.length;
-    console.log(`  [${id}] ✓ ${fActive.length} aktif (${nVer} verified) + ${fArchive.length} arsip${nExp ? ` (${nExp} di-expire)` : ""} [${primaryNames.join("+") || "editorial"}]`);
+    console.log(`  [${id}] ✓ ${fActive.length} aktif (${nVer} verified) + ${fArchive.length} arsip${nExp ? ` (${nExp} di-expire)` : ""} [${edSaja ? "tanpa RoCodes/Den" : primaryNames.join("+")}]`);
     return {
       id,
       ok: true,
@@ -1617,7 +1630,10 @@ async function main() {
         // placeId halaman Den — identitas halaman yang kodenya kita pakai.
         // Disimpan supaya identitas bisa diperiksa ulang TANPA menarik halaman
         // Den lagi (lihat audit identitas di bawah).
-        ...(!denLain && (denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? tangan?.placeId) ? { placeId: denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? tangan.placeId } : {}),
+        ...(!denLain && (denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? pasti?.placeId) ? { placeId: denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? pasti.placeId } : {}),
+        // Belum satu pun kode dari RoCodes/Den. `beebom` = artikel yang terbukti milik game ini & kapan terakhir
+        // diubah; `cekAt` = kapan deskripsi & daftar artikelnya terakhir dibaca (tiap run, untuk "Dicek" di halaman).
+        ...(edSaja ? { tanpaPrimer: true, ...(beebom ? { beebom: { url: beebom.url, at: beebomDibaca ? beebom.at : prevGamesMap[id]?.beebom?.at ?? 0 } } : {}), cekAt: artikel ? Date.now() : prevGamesMap[id]?.cekAt ?? Date.now() } : {}),
         // Kapan cross-check editorial terakhir dijalankan utk game ini — dasar
         // penjadwalan tingkat 2 (jaminan minimal 1× sehari untuk SEMUA game).
         ...(xJalan ? { xAt: Date.now() } : prevGamesMap[id]?.xAt ? { xAt: prevGamesMap[id].xAt } : {}),
@@ -1637,7 +1653,7 @@ async function main() {
         // sedang dipakai — tanpa itu, carry-forward tak bisa membedakan langkah
         // hasil pin dari langkah fallback.
         // Sesudah identitasnya diganti, langkah & syarat lama milik game lain: tak dibawa.
-        ...pilihHowTo(id, rocodesMeta?.howTo, denMeta?.howTo, ...(kodeNyasar.has(id) ? [] : prevGamesMap[id]?.howTo?.length ? [prevGamesMap[id].howTo, prevGamesMap[id].howToSrc] : tangan ? [tangan.howTo, "editorial"] : [])),
+        ...pilihHowTo(id, rocodesMeta?.howTo, denMeta?.howTo, ...(kodeNyasar.has(id) ? [] : prevGamesMap[id]?.howTo?.length ? [prevGamesMap[id].howTo, prevGamesMap[id].howToSrc] : langkahBeebom.length && edSaja ? [langkahBeebom, "beebom"] : [])),
         // Syarat/catatan redeem. Sumbernya berlapis:
         //   1. ROBLOX_REDEEM_NOTE — kurasi manual, satu-satunya yang punya
         //      terjemahan ID. Menang supaya terjemahan tak tertimpa.
@@ -1656,7 +1672,24 @@ async function main() {
         ...(ROBLOX_ALIAS[id]?.length ? { alias: ROBLOX_ALIAS[id] } : {}),
       },
     };
-  });
+  };
+  const results = await mapLimit(entries, CONCURRENCY, proses);
+  {
+    // Calon yang ternyata punya kode di RoCodes/Den sudah masuk lewat jalur biasa di atas. Artikel yang waktu
+    // terakhir dibaca tak memuat satu pun kode layak dibaca lagi hanya sesudah diubah (calon-ramai.json).
+    const MEMO = resolve(dirname(OUT), "calon-ramai.json");
+    const memoLama = await bacaBerkas(MEMO, {}), memo = {};
+    const jadi = results.filter((r) => r?.ok), uidJadi = new Set(jadi.map((r) => Number(r.meta.universeId))), idJadi = new Set(jadi.map((r) => r.id));
+    const layak = ramai.calon.filter((c) => {
+      if (memoLama[c.uid]) memo[c.uid] = memoLama[c.uid];
+      if (uidJadi.has(c.uid) || idJadi.has(c.id) || !infoCalon[c.uid]) return false;
+      return (artikel?.get(c.id)?.at ?? 0) > (memoLama[c.uid] ?? 0) || kodeDeveloper(c.id, c.uid).length > 0;
+    }).slice(0, RAMAI_PER_RUN);
+    const masuk = await mapLimit(layak, CONCURRENCY, (c) => proses([c.id, { rocodesSlug: c.id, denSlug: denIndex.has(c.id) ? c.id : null, name: c.name, genres: [], universeId: c.uid, placeId: infoCalon[c.uid].rootPlaceId, players: infoCalon[c.uid].playing, calon: true }]));
+    masuk.forEach((r, i) => { if (r.ok) results.push(r); else if (artikel) memo[layak[i].uid] = artikel.get(layak[i].id)?.at ?? 0; });
+    await writeFile(MEMO, JSON.stringify(memo));
+    console.log(`[ramai] ${ramai.calon.length} game ramai di luar katalog · ${ramai.calon.filter((c) => artikel?.has(c.id)).length} punya artikel Beebom · ${masuk.filter((r) => r.ok).length} masuk${ramai.dilewati.length ? ` · slug bentrok/kosong: ${ramai.dilewati.map((c) => c.name).join(", ")}` : ""}`);
+  }
 
   const freshActive = [];
   const freshArchive = [];
@@ -1923,6 +1956,11 @@ async function main() {
         const pd = g.universeId ? players[g.universeId] : null;
         if (pd && typeof pd.description === "string") sekarang.set(gid, pd.description);
       }
+      // Calon game ramai: deskripsi yang menyebut kode ikut dibaca AI, supaya game-nya bisa masuk run berikutnya.
+      for (const c of ramai.calon) {
+        const teks = infoCalon[c.uid]?.description;
+        if (typeof teks === "string" && !mergedGames[c.id] && (menyebutKode(teks) || deskTersimpan[c.id])) sekarang.set(c.id, teks);
+      }
       const r = await simpanDeskripsi(dirname(OUT), sekarang, now);
       if (r.awal) console.log(`[deskripsi-db] POTRET PERTAMA: ${r.total} deskripsi game dicatat sebagai database`);
       else console.log(`[deskripsi-db] ${sekarang.size} deskripsi dibaca · ${r.berubah} berubah · ${r.baru} game baru · total ${r.total}`);
@@ -2173,6 +2211,8 @@ async function main() {
     if (d > 0 && nowMs - d <= FRESH_MS && !c.perm) b.fresh.push({ code: c.code, reward: c.reward ?? "" });
   }
   const bulkGames = Object.entries(bulk).map(([game, b]) => ({ game, count: b.count, fresh: b.fresh }));
+  // Halaman baru yang kodenya hanya di deskripsi resmi tak punya kode di `active`, tapi tetap perlu dikabarkan ke IndexNow.
+  for (const [id, g] of Object.entries(mergedGames)) if (g.tanpaPrimer && !prev.games?.[id] && !bulk[id]) bulkGames.push({ game: id, count: 0, fresh: [] });
   await writeFile(resolve(dirname(OUT), "new-roblox-codes.json"), JSON.stringify({ generatedAt: now, codes: newly, bulkGames }, null, 2));
 
   console.log(

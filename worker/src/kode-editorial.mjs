@@ -3,11 +3,13 @@
 // Beebom, Techwiser, dan kawan-kawan kadang memuat kode sebelum RoCodes/Roblox Den, dan ada game
 // ramai yang belum punya halaman di keduanya (Shinobi Origins, 27 ribu pemain, 21 Des 2026). Kodenya
 // boleh tampil dengan syarat ketat, karena daftar "aktif" situs editorial sering memuat kode mati:
-//   1. minimal 2 situs mencantumkannya aktif (tiap situs dihitung sekali);
+//   1. minimal 2 situs mencantumkannya aktif (tiap situs dihitung sekali). Untuk game yang belum dicatat
+//      RoCodes/Den cukup Beebom (keputusan pemilik situs 21 Des 2026), karena jarang ada situs keduanya;
 //   2. tak ada di daftar expired situs mana pun;
 //   3. belum tercatat di RoCodes/Den maupun arsip kita;
 //   4. tampil CEK DULU, tanpa BARU dan tanpa notifikasi (`bulk`);
-//   5. diarsipkan sesudah 7 hari bila RoCodes/Den tak pernah mencantumkannya (cek-mandek).
+//   5. diarsipkan sesudah 7 hari bila tak ada sumber lain yang mencantumkannya (cek-mandek).
+// Kode yang juga ditulis developer (deskripsi game / Discord resmi) sudah terkonfirmasi: tanpa CEK DULU.
 import { kunciKode, kodeMirip } from "./deskripsi-kode.mjs";
 
 const MIN_SITUS = 2;
@@ -26,8 +28,9 @@ const teks = (h) =>
 /** Jenis bagian halaman menurut judulnya: "aktif", "mati", atau null (bukan daftar kode). */
 function jenisJudul(judul) {
   const t = teks(judul);
-  if (/\b(how|why|where|what|when|which|redeem|more|find|faqs?|not working)\b/i.test(t)) return null;
-  if (/\b(expired|inactive|invalid|old)\b/i.test(t)) return "mati";
+  // Dicocokkan di awal judul: nama gamenya sendiri bisa memuat kata-kata ini ("Find The Anomaly").
+  if (/^(how|why|where|what|when|which|redeem|can|do|does|is|are|faqs?)\b|\bnot working\b/i.test(t)) return null;
+  if (/\b(expired|inactive|invalid)\b|\bold (?:\S+ ){0,6}codes\b/i.test(t) && !/^all new\b/i.test(t)) return "mati";
   return /\bcodes?\b/i.test(t) && /\b(active|working|new|newest|latest|current|valid|available|all)\b/i.test(t) ? "aktif" : null;
 }
 
@@ -58,6 +61,14 @@ export function bacaKetat(html, now = Date.now()) {
   return { aktif: basi ? [] : [...aktif.values()], mati: [...mati] };
 }
 
+/** Langkah redeem dari artikel editorial, hanya sebagai fakta nama tombol (kalimatnya disusun situs, lib/robloxSteps.mjs). Murni. */
+export function langkahEditorial(html) {
+  const m = /<h[2-3]\b[^>]*>(?:(?!<\/h)[\s\S])*?how to redeem[\s\S]*?<\/h[2-3]>([\s\S]*?)(?=<h[2-3]\b|$)/i.exec(String(html ?? ""));
+  // Beebom membuka kutip dengan &lsquo; dan menutupnya dengan ' biasa: disamakan, supaya "I've" di dalamnya tak memotong nama tombol.
+  const kutip = (s) => s.replace(/(?:&lsquo;|‘)([^<]{2,40}?)['’](?=[\s.,)]|$)/g, (_, x) => `“${x.replace(/'/g, "’")}”`);
+  return m ? [...m[1].matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map((x) => teks(kutip(x[1]))).filter(Boolean).slice(0, 8) : [];
+}
+
 /**
  * Kode yang memenuhi syarat 1 & 2. Murni.
  *
@@ -65,9 +76,11 @@ export function bacaKetat(html, now = Date.now()) {
  * yang kita kenal bisa jadi membahas game LAIN bernama sama (kasus OVERKILL, KILLSTREAK), jadi
  * suaranya tak dihitung. Minimal 2 kode yang sama, supaya satu kode umum seperti RELEASE tak cukup.
  * @param {{name:string, url:string, aktif:{code:string,reward:string|null}[], mati:string[]}[]} situs
+ * `utama` = situs yang artikelnya sudah terbukti membahas game ini, untuk game tanpa RoCodes/Den: kode yang
+ * dicatatnya cukup satu suara, dan kode yang tak dicatatnya tak dipakai.
  * @returns {{code:string, reward:string|null, sources:string[], sourceUrls:Record<string,string>}[]}
  */
-export function calonEditorial(situs, kenal = []) {
+export function calonEditorial(situs, kenal = [], { utama = null } = {}) {
   const kunciKenal = new Set([...kenal].map(kunciKode));
   const perlu = Math.min(2, kunciKenal.size);
   const mati = new Set(situs.flatMap((s) => s.mati.map(kunciKode)));
@@ -85,7 +98,7 @@ export function calonEditorial(situs, kenal = []) {
       peta.set(k, e);
     }
   }
-  return [...peta].filter(([k, e]) => e.sources.length >= MIN_SITUS && !mati.has(k)).map(([, e]) => e);
+  return [...peta].filter(([k, e]) => (utama ? e.sources.includes(utama) : e.sources.length >= MIN_SITUS) && !mati.has(k)).map(([, e]) => e);
 }
 
 /**
@@ -97,8 +110,10 @@ export function calonEditorial(situs, kenal = []) {
  * @param {object[]} o.lama     kode `editorial` game ini yang sedang tampil
  * @param {string[]} o.primer   semua kode RoCodes/Den run ini (aktif maupun arsip)
  * @param {string[]} o.arsip    semua kode game ini di arsip kita
+ * @param {string[]} o.resmi    kode yang sekarang ditulis developer
  */
-export function kodeEditorialAktif({ calon = [], lama = [], primer = [], arsip = [] }) {
+export function kodeEditorialAktif({ calon = [], lama = [], primer = [], arsip = [], resmi = [] }) {
+  const ditulisDeveloper = new Set([...resmi].map(kunciKode));
   const tutup = new Set([...primer, ...arsip].map(kunciKode));
   const out = new Map();
   for (const c of [...lama, ...calon]) {
@@ -107,7 +122,8 @@ export function kodeEditorialAktif({ calon = [], lama = [], primer = [], arsip =
     const baru = calon.find((x) => kunciKode(x.code) === k);
     out.set(k, {
       code: c.code, reward: c.reward ?? baru?.reward ?? null, date: null, endsAt: null,
-      sources: baru?.sources ?? c.sources, sourceUrls: baru?.sourceUrls ?? c.sourceUrls ?? {}, check: true, editorial: true,
+      sources: baru?.sources ?? c.sources, sourceUrls: baru?.sourceUrls ?? c.sourceUrls ?? {},
+      editorial: true, ...(ditulisDeveloper.has(k) ? { resmi: true } : { check: true }),
     });
   }
   return [...out.values()];

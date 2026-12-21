@@ -14,7 +14,7 @@ const T2 = "2026-12-15T11:00:00.000Z";
 test("catatVersi: potret pertama mencatat semua game sebagai versi baru", () => {
   const r = catatVersi({ sekarang: new Map([["a", "halo"], ["b", ""]]), terkini: {}, now: T1 });
   assert.equal(r.versiBaru.length, 2);
-  assert.deepEqual(r.terkini.a, { teks: "halo", sidik: sidik("halo"), sejak: T1 });
+  assert.deepEqual(r.terkini.a, { teks: "halo", sidik: sidik("halo"), sejak: T1, awal: true });
   assert.equal(r.versiBaru[0].sidikLama, null);
 });
 
@@ -26,6 +26,7 @@ test("catatVersi: yang tak berubah tak dicatat ulang, yang berubah dapat versi b
   assert.equal(r.versiBaru[0].sidikLama, sidik("x"));
   assert.equal(r.terkini.a.sejak, T1, "versi lama tetap dengan waktunya sendiri");
   assert.equal(r.terkini.b.sejak, T2);
+  assert.equal(r.terkini.b.awal, undefined, "versi berikutnya bukan potret pertama lagi");
 });
 
 test("catatVersi: game yang tak terambil run ini dibiarkan, bukan dianggap kosong", () => {
@@ -150,6 +151,11 @@ test("terapkanHasil: temuan hanya kode yang belum ada di baca sebelumnya", () =>
   const kodeAi = { hasil: { a: { sidik: "s1", kode: [{ kode: "LAMA", sejak: T1 }] } } };
   const r = terapkanHasil({ masukan: [{ game: "a", sidik: "s2", kode: ["LAMA", "BARU"] }], terkini, kodeAi, now: T2 });
   assert.deepEqual(r.temuan, [{ game: "a", kode: "BARU" }]);
+});
+
+test("terapkanHasil: kode di potret pertama deskripsi sebuah game tak diketahui umurnya (tanpa BARU & video)", () => {
+  const jalan = (awal) => terapkanHasil({ masukan: [{ game: "g", sidik: "s1", kode: [{ kode: "PRESENT", hadiah: "" }], ragu: [], catatan: "" }], terkini: { g: { teks: "Use code PRESENT", sidik: "s1", sejak: T1, ...(awal ? { awal: true } : {}) } }, now: T2 }).kodeAi.hasil.g.kode[0];
+  assert.deepEqual([jalan(true).sejak, jalan(true).sebelum, jalan(false).sebelum], [T1, true, undefined]);
 });
 
 test("terapkanHasil: tanggal 'sejak' dibawa dari baca sebelumnya & dari arsip probe", () => {

@@ -15,7 +15,7 @@
 // Menambah situs: tambah entri di SITES (name + url(slug)). Slug = slug game
 // Roblox (mis. "blox-fruits"); tiap situs menyusun path-nya sendiri.
 
-import { bacaKetat } from "../kode-editorial.mjs";
+import { bacaKetat, langkahEditorial } from "../kode-editorial.mjs";
 
 const UA = "KodeGGBot/1.0 (+https://kodegg.com)"; // jujur, bukan Chrome (audit masalah 7, 16 Des 2026)
 const CODE_RE = /^[A-Za-z0-9_!.\- ]{3,60}$/; // maks 60 = KODE_MAKS
@@ -121,34 +121,20 @@ const SITES = [
   },
 ];
 
-// Hanya untuk game yang belum ada di RoCodes/Den. Tak ikut memberi VERIFIED: diukur 21 Des 2026,
-// 22 dari 58 kode "aktif" iGeeksBlog (7 game) sudah mati di arsip kita, dan ia tak punya daftar expired.
-const SITUS_TANPA_PRIMER = [
-  {
-    name: "iGeeksBlog",
-    urls: (s) => {
-      const dasar = s.replace(/^roblox-/, "");
-      return [`https://www.igeeksblog.com/${dasar}-codes/`, `https://www.igeeksblog.com/roblox-${dasar}-codes/`];
-    },
-  },
-];
-
 /**
  * Kode AKTIF & EXPIRED menurut situs editorial untuk 1 game.
- * @param {{tanpaPrimer?: boolean}} [opsi] tanpaPrimer = game ini belum ada di RoCodes/Den → situs tambahan ikut dibaca
  * @returns {Promise<{set:Set<string>, bySite:{name:string,set:Set<string>}[], expiredSet:Set<string>, ketat:{name:string,url:string,aktif:{code:string,reward:string|null}[],mati:string[]}[]}>}
  *   set = gabungan kode aktif (lowercase); bySite = per-situs (atribusi Verified);
  *   expiredSet = gabungan kode yg dilisting kadaluarsa (suara expiry);
  *   ketat = hasil baca ketat per situs, bahan kode yang hanya ada di situs editorial.
  */
-export async function crossCheckActive(slug, { tanpaPrimer = false } = {}) {
+export async function crossCheckActive(slug) {
   const set = new Set();
   const expiredSet = new Set();
   const bySite = [];
-  const semua = tanpaPrimer ? [...SITES, ...SITUS_TANPA_PRIMER] : SITES;
-  const ketat = new Array(semua.length);
+  const ketat = new Array(SITES.length);
   await Promise.all(
-    semua.map(async (site, i) => {
+    SITES.map(async (site, i) => {
       try {
         // `urls` = beberapa calon alamat (lihat Techwiser); yang pertama berhasil dipakai.
         let html = null, url = null;
@@ -156,8 +142,7 @@ export async function crossCheckActive(slug, { tanpaPrimer = false } = {}) {
           try { html = await fetchHtml(u); url = u; break; } catch { /* calon berikutnya */ }
         }
         if (html == null) return;
-        ketat[i] = { name: site.name, url, ...bacaKetat(html) }; // urutan SITES tetap: hadiah situs pertama yang dipakai
-        if (SITUS_TANPA_PRIMER.includes(site)) return;
+        ketat[i] = { name: site.name, url, ...bacaKetat(html), ...(site.name === "Beebom" ? { langkah: langkahEditorial(html) } : {}) }; // urutan SITES tetap: hadiah situs pertama yang dipakai
         const codes = (site.extract ?? activeCodes)(html);
         if (codes.size) {
           for (const c of codes) set.add(c);

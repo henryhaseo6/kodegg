@@ -55,7 +55,8 @@ export function catatVersi({ sekarang, terkini = {}, now }) {
     const s = sidik(teks);
     const lama = terkini[game];
     if (lama && lama.sidik === s) continue;
-    baru[game] = { teks, sidik: s, sejak: now };
+    // `awal` = pertama kali deskripsi game ini terlihat: kode yang sudah tertulis di situ tak diketahui umurnya.
+    baru[game] = { teks, sidik: s, sejak: now, ...(lama ? {} : { awal: true }) };
     versiBaru.push({ game, at: now, sidik: s, sidikLama: lama?.sidik ?? null, teks });
   }
   return { terkini: baru, versiBaru };

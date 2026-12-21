@@ -76,19 +76,6 @@ export const ROBLOX_GAMES = {
   adoptme: { slug: "adopt-me", name: "Adopt Me!", genres: ["roleplay", "casual"] },
 };
 
-// Game ramai yang BELUM punya halaman di RoCodes maupun Roblox Den (21 Des 2026). Kodenya datang dari
-// situs editorial dengan aturan kode-editorial.mjs (≥2 situs sepakat, CEK DULU, 7 hari). Kunci = slug
-// halaman kita, juga slug yang dicoba di RoCodes/Den: begitu halamannya terbit, sumber itu tersambung sendiri.
-//
-// Didaftarkan TANGAN, tidak ditemukan otomatis: situs editorial tak menyebut ID gamenya, dan nama saja
-// menipu (gamertweak "Shinobi Origin Codes" memuat kode game lain). universeId & placeId dicek manusia,
-// jadi halaman RoCodes/Den yang ternyata milik game lain bernama sama akan ditolak.
-// howTo = fakta tombolnya saja; kalimatnya disusun situs (lib/robloxSteps.mjs).
-export const ROBLOX_EDITORIAL = {
-  // Anime Core Studio (grup 175661976, centang biru), 27 ribu pemain. Langkah redeem: Beebom & iGeeksBlog sepakat.
-  "shinobi-origins": { name: "Shinobi Origins", universeId: 10773435967, placeId: 134359460940511, howTo: ["Click the Shop button", "Click Redeem"] },
-};
-
 // Override NAMA saja (slug/URL TAK berubah) — utk game auto-discover yg nama
 // sumbernya kurang tepat / nyesatin. Mis. RoCodes judulin "The Strongest
 // Battlegrounds Music" padahal kode-nya Kill Sound Effect (bukan lagu) → pakai
