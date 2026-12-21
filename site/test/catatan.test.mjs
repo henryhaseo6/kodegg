@@ -257,6 +257,21 @@ test("Build an Army!: 5 kode resmi ada di catatannya, dan angkanya sama di dua b
   assert.equal(c.halaman, undefined, "update-nya belum cukup untuk halaman sendiri");
 });
 
+test("Towers of Fortune: 8 kode resmi ada di riwayat update, tiga yang berbatas waktu mati, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const id = "towers-of-fortune", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
+  const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-21T15:00:00Z"), manual });
+  assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["BALANCE1", "RELEASE", "SPEAR", "UPDATE2", "UPDATE4"]);
+  assert.deepEqual(mati.map((k) => k.code).sort(), ["FIXES1", "RANKED", "UPDATE3"]);
+  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
+
 test("Operation Z-Day: 8 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "operation-z-day", c = Object.fromEntries(semuaCatatan())[id];

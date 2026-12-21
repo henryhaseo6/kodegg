@@ -147,6 +147,21 @@ export const PENGUMUMAN_MANUAL = [
   { game: "roll-for-cars", platform: "roblox", waktu: "2026-12-20T15:47:35Z", server: "Roll for Cars #codes", url: "https://discord.com/channels/1561382357146144938/1578862621753479369/1584235830950629558", dariTeks: true, berlaku: "2026-12-21T15:47:35Z",
     teks: "5) Force88 - Admin Abuse Car 3 (24h)\n6) GIANT - 24H Admin Abuse Code\n7) ROLLFORCARS - 24H Admin Abuse Code\n8) ADMINABUSE3 - 24H Admin Abuse Code\n9) INEEDMORELUCK - 24H Admin Abuse Code\n10) GARAGEBOOST3 - 24H Admin Abuse Code\n11) 50KPLAYERS - 24H Admin Abuse Code\n12) MOREGARAGEBOOST - 24H Admin Abuse Code",
     kode: [{ code: "Force88", reward: "Admin Abuse Car 3" }, { code: "GIANT" }, { code: "ROLLFORCARS" }, { code: "ADMINABUSE3" }, { code: "INEEDMORELUCK" }, { code: "GARAGEBOOST3" }, { code: "50KPLAYERS" }, { code: "MOREGARAGEBOOST" }] },
+  // Towers of Fortune — #codes dan #update-log (ekspor pemilik situs 21 Des 2026). Batas waktu cuma tertulis untuk tiga kode:
+  // FIXES1 "expires in 2 days", RANKED dan UPDATE3 "expire in 1 week". MACENERF, Shutdown1, dan Shutdown2 di situs lain tidak
+  // tercantum di sini, jadi dibiarkan ikut aturan biasa.
+  { game: "towers-of-fortune", platform: "roblox", waktu: "2026-11-25T00:04:40Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1574938838655049801", dariTeks: true,
+    teks: "`RELEASE`: 500 coins\n`UPDATE2`: 5 Lucky Spins", kode: [{ code: "RELEASE", reward: "500 coins" }, { code: "UPDATE2", reward: "5 Lucky Spins" }] },
+  { game: "towers-of-fortune", platform: "roblox", waktu: "2026-11-29T01:46:45Z", server: "Towers of Fortune #update-log", url: "https://discord.com/channels/1574899178876702750/1574910529510572204/1576414082263810059", dariTeks: true, berlaku: "2026-12-01T01:46:45Z",
+    teks: "New code: FIXES1 for 10 Lucky Spins, expires in 2 days", kode: [{ code: "FIXES1", reward: "10 Lucky Spins" }] },
+  { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-05T22:02:40Z", server: "Towers of Fortune #update-log", url: "https://discord.com/channels/1574899178876702750/1574910529510572204/1578894405673160716", dariTeks: true, berlaku: "2026-12-12T22:02:40Z",
+    teks: "New codes: RANKED for 5 Class Rolls + 5 Lucky Spins and UPDATE3 for 10 Lucky Spins, expire in 1 week", kode: [{ code: "RANKED", reward: "5 Class Spins + 5 Lucky Spins" }, { code: "UPDATE3", reward: "10 Lucky Spins" }] },
+  { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-06T20:35:43Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1579234909355118704", dariTeks: true,
+    teks: "`BALANCE1`: 3 Lucky Spins", kode: [{ code: "BALANCE1", reward: "3 Lucky Spins" }] },
+  { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-19T22:40:31Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1583977361827827824", dariTeks: true,
+    teks: "UPDATE4: 10 lucky spins", kode: [{ code: "UPDATE4", reward: "10 Lucky Spins" }] },
+  { game: "towers-of-fortune", platform: "roblox", waktu: "2026-12-19T22:41:00Z", server: "Towers of Fortune #codes", url: "https://discord.com/channels/1574899178876702750/1574913496804761723/1583977480606195763", dariTeks: true,
+    teks: "SPEAR: 5 class spins + 3 lucky spins", kode: [{ code: "SPEAR", reward: "5 Class Spins + 3 Lucky Spins" }] },
   // Grow Wings! — daftar 14 kode di #codes, terakhir diedit 20 Des 2026 14.35 UTC (ekspor pemilik situs 21 Des 2026). Hadiahnya dari
   // daftar itu; tanggalnya dari pengumuman kodenya sendiri. Lima kode tak punya pengumuman, tapi daftarnya urut waktu: dua di antara
   // WINGS5 (11 Des) dan SORRY83 (12 Des), tiga sebelum 50KLIKES56 (15 Des), jadi dipakai tanggal paling akhir yang mungkin.

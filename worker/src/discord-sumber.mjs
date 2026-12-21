@@ -209,6 +209,9 @@ export const SERVER_RESMI = [
   // Grow Wings! (21 Des 2026): #announcements menaut place 135213262003668 dan event Roblox 3639271688415347466, dua-duanya
   // milik game ini (Scute Studios). Undangannya nama tetap servernya (vanity_url_code dari API undangan Discord).
   { guildId: "1577257228296003614", game: "grow-wings", platform: "roblox", server: "Grow Wings!", invite: "https://discord.gg/grow-wings" },
+  // Towers of Fortune (21 Des 2026): #announcements menaut event Roblox 3011552919853073080 dan 8641710948771562141,
+  // dua-duanya milik game ini di API Roblox (900 Pixels). Undangannya permanen, dicek lewat API undangan Discord.
+  { guildId: "1574899178876702750", game: "towers-of-fortune", platform: "roblox", server: "Towers of Fortune", invite: "https://discord.gg/YFQHd3Dhma" },
   // Build an Army! (21 Des 2026): server studionya, Guff Inco. Tautan ini dipasang developer di Social Links halaman Roblox
   // gamenya ("JOIN FOR CODES!", screenshot pemilik situs), dan #announcements menaut place 85665362410523. Servernya juga
   // dipakai game mereka yang lain (Build a Snowman), jadi kode dari sini harus dicek milik game yang mana.
