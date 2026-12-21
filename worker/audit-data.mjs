@@ -171,15 +171,19 @@ let bekuGame = 0;
   const perGame = new Map();
   for (const c of mc.active ?? []) {
     if (!c.game) continue;
-    const g = perGame.get(c.game) ?? { beku: 0, terakhir: 0, sumber: new Set(), nama: c.gameName ?? c.game };
-    if (c.stale) g.beku += 1;
-    const t = Date.parse(c.fetchedAt ?? "") || 0;
-    if (t > g.terakhir) g.terakhir = t; // penarikan SUKSES terakhir utk game ini
-    for (const s of (c.sources?.length ? c.sources : [c.source])) if (s) g.sumber.add(s);
+    const g = perGame.get(c.game) ?? { beku: 0, terakhir: 0, sumber: new Map(), nama: c.gameName ?? c.game };
+    if (c.stale) {
+      g.beku += 1;
+      const t = Date.parse(c.fetchedAt ?? "") || 0;
+      if (t > g.terakhir) g.terakhir = t; // penarikan SUKSES terakhir utk kode yang tertahan
+    }
+    // sumber → semua kodenya di game ini tertahan?
+    for (const s of (c.sources?.length ? c.sources : [c.source])) if (s) g.sumber.set(s, (g.sumber.get(s) ?? true) && !!c.stale);
     perGame.set(c.game, g);
   }
-  // `stale` dipasang saat TAK ADA satu pun sumber yang meng-cover game itu, jadi
-  // satu kode beku = seluruh game beku. Umur dihitung dari fetchedAt TERBARU.
+  // `stale` dipasang saat tak ada sumber yang meng-cover game itu, ATAU (sejak 21 Des
+  // 2026) saat semua sumber kode itu gagal walau gamenya masih ditarik dari sumber
+  // lain. Jadi umur & nama sumbernya dibaca dari kode yang tertahan saja.
   const beku = [...perGame.entries()]
     .filter(([, g]) => g.beku > 0 && g.terakhir > 0)
     .map(([id, g]) => ({ id, ...g, jam: Math.round((Date.now() - g.terakhir) / 36e5) }))
@@ -189,16 +193,16 @@ let bekuGame = 0;
   // BERTAHAN: 6 jam = sudah ~6 run gagal beruntun, 24 jam = sumbernya mati.
   const mati = beku.filter((g) => g.jam >= 24);
   const goyah = beku.filter((g) => g.jam >= 6 && g.jam < 24);
-  const sebut = (arr) => potong(arr.map((g) => `${g.nama} ${g.jam}j (${[...g.sumber].join("+") || "?"})`), 6);
+  const sebut = (arr) => potong(arr.map((g) => `${g.nama} ${g.jam}j (${[...g.sumber].filter(([, mati]) => mati).map(([s]) => s).join("+") || "?"})`), 6);
   if (mati.length) lapor("TINGGI", "game MOBILE beku ≥24 jam", `${sebut(mati)} — sumbernya gagal ditarik berturut-turut; kode baru tak akan masuk & daftarnya menyesatkan`);
   if (goyah.length) lapor("SEDANG", "game MOBILE beku ≥6 jam", `${sebut(goyah)} — pantau, kalau tembus 24 jam berarti sumbernya mati`);
-  // Sumber yang SEMUA gamenya beku = sumbernya yang mati, bukan game-nya. Beda
+  // Sumber yang SEMUA kodenya beku di SEMUA gamenya = sumbernya yang mati, bukan game-nya. Beda
   // penanganan: satu game beku bisa jadi slug berubah; satu sumber beku total
   // berarti markup/akses berubah (crimsonwitch 403, host memblokir, dst).
   const perSumber = new Map();
-  for (const [, g] of perGame) for (const s of g.sumber) {
+  for (const [, g] of perGame) for (const [s, mati] of g.sumber) {
     const v = perSumber.get(s) ?? { n: 0, beku: 0 };
-    v.n += 1; if (g.beku > 0) v.beku += 1;
+    v.n += 1; if (mati) v.beku += 1;
     perSumber.set(s, v);
   }
   const sumberMati = [...perSumber.entries()].filter(([, v]) => v.n >= 2 && v.beku === v.n).map(([s, v]) => `${s} (${v.n} game)`);

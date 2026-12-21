@@ -601,6 +601,7 @@ async function fetchOne(id, meta, ua, log = () => {}) {
 
 export async function fetchWiki({ games, userAgent, log = () => {} }) {
   const covered = new Set();
+  const tarikan = new Map(); // lihat mergeWithPrevious (archive.mjs)
   const items = [];
   const expiredItems = []; // objek kode kadaluarsa → mengisi arsip
   const expired = new Set(); // "game:code" kadaluarsa → memfilter dari aktif
@@ -612,7 +613,10 @@ export async function fetchWiki({ games, userAgent, log = () => {} }) {
         const { items: rows, expiredItems: dead, stale } = await fetchOne(id, games[id], userAgent, log);
         // Hanya wiki SEGAR yang "cover" (aman auto-arsip kode aktif yang hilang).
         // Wiki basi tetap menyumbang ARSIP, tapi tak dianggap otoritas aktif.
-        if (!stale) covered.add(id);
+        if (!stale) {
+          covered.add(id);
+          tarikan.set(`${id}:wiki`, true);
+        }
         items.push(...rows);
         for (const it of dead) {
           expiredItems.push(it);
@@ -625,10 +629,11 @@ export async function fetchWiki({ games, userAgent, log = () => {} }) {
         }
       } catch (err) {
         failed += 1;
+        tarikan.set(`${id}:wiki`, false);
         log(`[${id}] · wiki gagal: ${err.message} — kode lama dipertahankan`);
       }
     }),
   );
 
-  return { items, covered, failed, expired, expiredItems };
+  return { items, covered, tarikan, failed, expired, expiredItems };
 }

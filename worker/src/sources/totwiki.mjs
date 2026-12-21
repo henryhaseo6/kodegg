@@ -132,5 +132,7 @@ export async function fetchTotWiki({ games, userAgent, log = () => {} }) {
     }
   }
 
-  return { items, expiredItems, expired, covered: new Set(["tot"]), failed };
+  // Wayback gagal → kode yang tak ada di dataset manual tak bisa dinilai run ini,
+  // walau gamenya tetap ter-cover (tarikan: lihat mergeWithPrevious, archive.mjs).
+  return { items, expiredItems, expired, covered: new Set(["tot"]), tarikan: new Map([["tot:tot.wiki", !failed]]), failed };
 }

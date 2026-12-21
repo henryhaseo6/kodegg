@@ -218,7 +218,7 @@ export async function bacaVoteKuota(path) {
 // `itemLain`: item sumber teks lain — memastikan kode gambar yang ditahan karena huruf
 // kembar O/0, I/1 (konfirmasiTertahan).
 export async function fetchDiscordResmi({ games, feedPath, itemLain = [], votePath = feedPath && resolve(dirname(feedPath), "vote-kuota.json"), now = Date.now(), log = () => {} }) {
-  const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0, lama: [], habisItems: [] };
+  const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), tarikan: new Map(), failed: 0, lama: [], habisItems: [] };
   const vote = votePath ? await bacaVoteKuota(votePath) : {};
   const feed = await bacaFeed(feedPath);
   if (itemLain.length && feed.pesan?.length) feed.pesan = konfirmasiTertahan(feed.pesan, itemLain);
@@ -227,7 +227,15 @@ export async function fetchDiscordResmi({ games, feedPath, itemLain = [], votePa
   // mis. The Legend of Neverland sejak redeem-code-tracker dicabut 17 Des 2026):
   // feed meng-cover gamenya, supaya kode yang tak lagi diumumkan bisa diarsip.
   // Feed kosong / tak terbaca → tak meng-cover (kode dipertahankan, bukan diarsip).
-  if (feed.pesan?.length) for (const [id, g] of Object.entries(games)) if (g.codeSource === "discord") hasil.covered.add(id);
+  // `tarikan` (lihat mergeWithPrevious, archive.mjs) mengikuti aturan yang sama; di game
+  // lain feed yang terbaca tak dicatat, karena pengumuman >30 hari memang tak ikut lagi.
+  for (const [id, g] of Object.entries(games)) {
+    if (!feed.pesan?.length) for (const s of [SUMBER, SUMBER_KOMUNITAS]) hasil.tarikan.set(`${id}:${s}`, false);
+    else if (g.codeSource === "discord") {
+      hasil.covered.add(id);
+      hasil.tarikan.set(`${id}:${SUMBER}`, true);
+    }
+  }
   // Pengumuman >30 hari: cuma untuk diperkaya ke kode yang sumber lain masih
   // catat aktif (lihat perkayaLama), tak pernah jadi item sendiri.
   for (const [, daftar] of lama) hasil.lama.push(...daftar);

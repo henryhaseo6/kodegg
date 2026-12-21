@@ -88,7 +88,9 @@ export function parseYoutube(xml, game, meta, now = Date.now()) {
 }
 
 export async function fetchYoutube({ games, userAgent, log = () => {} }) {
-  const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), failed: 0 };
+  // tarikan (lihat mergeWithPrevious, archive.mjs): hanya kegagalan yang dicatat. Kode
+  // yang lenyap dari feed yang terbaca cuma berarti videonya sudah lama.
+  const hasil = { items: [], expiredItems: [], expired: new Set(), covered: new Set(), tarikan: new Map(), failed: 0 };
   for (const [game, k] of Object.entries(KANAL)) {
     const meta = games[game];
     if (!meta) continue;
@@ -104,6 +106,7 @@ export async function fetchYoutube({ games, userAgent, log = () => {} }) {
       log(`[${game}] ✓ YouTube resmi: ${items.length} aktif + ${expiredItems.length} lewat masa berlaku`);
     } catch (err) {
       hasil.failed++;
+      hasil.tarikan.set(`${game}:${SUMBER}`, false);
       log(`[${game}] · YouTube resmi gagal: ${err.message}`);
     }
   }

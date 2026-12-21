@@ -262,6 +262,7 @@ export async function fetchHoyolabCodes({ games, userAgent, log = () => {} }) {
   const MAX_AGE = 14 * 86400000; // hanya post SANGAT baru (proxy "masih aktif")
   const nowMs = Date.now();
   const covered = new Set();
+  const tarikan = new Map(); // lihat mergeWithPrevious (archive.mjs)
   const items = [];
 
   await Promise.all(
@@ -281,6 +282,7 @@ export async function fetchHoyolabCodes({ games, userAgent, log = () => {} }) {
           }
           // Sumber ini SUKSES (posts terbaca) → covered, meski 0 kode.
           covered.add(id);
+          tarikan.set(`${id}:HoYoLAB`, true);
           for (const r of byCode.values()) {
             items.push({
               game: id,
@@ -297,9 +299,10 @@ export async function fetchHoyolabCodes({ games, userAgent, log = () => {} }) {
           }
           if (byCode.size) log(`[${id}] ✓ ${byCode.size} kode dari HoYoLAB`);
         } catch (err) {
+          tarikan.set(`${id}:HoYoLAB`, false);
           log(`[${id}] · HoYoLAB kode gagal: ${err.message}`);
         }
       }),
   );
-  return { items, covered, failed: 0 };
+  return { items, covered, tarikan, failed: 0 };
 }
