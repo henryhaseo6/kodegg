@@ -1,7 +1,8 @@
 // Catatan KodeGG untuk Whiteout Survival. Bahan: ekspor #giftcodes, #patch_notes, #news, #ongoing_events,
 // #state_transfer_preview & #social_media_feed (isi postingan Facebook resminya) dari Discord resmi, plus FAQ di
 // forum Discord itu: Building, Item, Combat, Troops, Resource, Survivors, Alliance, Facility/Fortress/Sunfire Castle, Foundry Battle,
-// Mercenary Prestige, State, State Transfer, State Merger, Frostdragon Tyrant, Auto-Hunting, Top Up, Troubleshooting, dan Other (disalin pemilik situs 21 Des 2026). Data kode: worker/src/riwayat-wos.mjs. Nama mode, item,
+// Mercenary Prestige, State, State Transfer, State Merger, Frostdragon Tyrant, Auto-Hunting, Top Up, Troubleshooting, dan Other (disalin pemilik situs 21 Des 2026),
+// serta panduan hero Gen 18 buatan pemain di forum yang sama. Data kode: worker/src/riwayat-wos.mjs. Nama mode, item,
 // dan angka verbatim. Tak ada yang diuji di dalam game.
 // FAQ-nya berumur (2023–2024). Yang sudah dibantah pengumuman lebih baru tak dipakai: "state merge belum ada"
 // (2023, kini ada), "tak ada surat alliance" (2023, Alliance Mail ada sejak 20 Okt 2026), bonus march Facility 5/10/15%
@@ -120,6 +121,16 @@ export default {
         { nama: "Garrison", id: "Bonus pertahanan diambil dari pemain dengan stat tertinggi, ditambah 4 skill pertama dari anggota lain.", en: "Defense bonuses come from the player with the highest stats, plus 4 first skills from the other members." },
         { nama: { id: "Pasukan yang hilang", en: "Troop losses" }, id: "Saat menyerang kota pemain lain, 35% korban di pihak penyerang mati. Di Sunfire Castle semua korban masuk Infirmary dulu, dan baru mati setelah Infirmary penuh.", en: "When you attack another player's city, 35% of the attacker's casualties die. At Sunfire Castle all casualties go to the Infirmary first and only die once it is full." },
         { nama: { id: "Mempercepat march", en: "Marching faster" }, id: "Lewat skill pasif Gina, skin march (5% per skin dan bisa ditumpuk), Expedition Facility milik alliance (15%), atau Gems untuk satu march (25% atau 50%).", en: "Through Gina's passive skill, march skins (5% each, and they stack), an Expedition Facility held by your alliance (15%), or Gems for a single march (25% or 50%)." },
+      ],
+    },
+    {
+      judul: { id: "Hero Generation 18: Jordan, Nikola, dan Aisha", en: "Generation 18 heroes: Jordan, Nikola and Aisha" },
+      ket: { id: "Dari panduan pemain di forum Discord resminya, 24 September 2026. Hero SSR ini terbuka sekitar hari ke-1.260 sebuah state. Angkanya skill Expedition di Lv. 5.", en: "From a player guide on the official Discord forum, 24 September 2026. These SSR heroes arrive around day 1,260 of a state. The numbers are Expedition skills at Lv. 5." },
+      baris: [
+        { nama: "Jordan (Infantry)", id: "Didapat di Hall of Heroes. Blessings of the Deep: Troops Health +25%. Tsunami Strike: tiap 2 giliran, Lethality Lancer dan Marksman +30% dan Defense musuh -30% selama 1 giliran. Unbreakable Dam: Infantry menerima 25% lebih sedikit damage dari serangan biasa dan 30% dari skill.", en: "From the Hall of Heroes. Blessings of the Deep: Troops Health +25%. Tsunami Strike: every 2 turns, Lancer and Marksman Lethality +30% and enemy Defense -30% for 1 turn. Unbreakable Dam: Infantry take 25% less damage from normal attacks and 30% less from skills." },
+        { nama: "Nikola (Lancer)", id: "Didapat di Lucky Wheel. Static Frailty: Attack pasukan musuh -25%. Static Tips: damage Lancer +60% per serangan dan Defense target -25% selama 1 giliran. Resonance Upgrade: Marksman dan Infantry menerima damage 15% lebih sedikit dan memberi 15% lebih banyak.", en: "From the Lucky Wheel. Static Frailty: enemy Troops Attack -25%. Static Tips: Lancer damage +60% per attack and target Defense -25% for 1 turn. Resonance Upgrade: Marksmen and Infantry take 15% less damage and deal 15% more." },
+        { nama: "Aisha (Marksman)", id: "Didapat dari State of Power, King of Icefield, Daily Deals, dan Hero Rally. Fire Armor: damage yang diterima pasukan -25%. Scorching Tides: tiap 3 giliran, Defense Infantry dan Lancer musuh -60% dan Attack Marksman +60% selama 1 giliran. Light Blast: 20% peluang memberi 100% damage tambahan ke semua musuh.", en: "From State of Power, King of Icefield, Daily Deals and Hero Rally. Fire Armor: Troops Damage Taken -25%. Scorching Tides: every 3 turns, enemy Infantry and Lancer Defense -60% and Marksman Attack +60% for 1 turn. Light Blast: a 20% chance to deal 100% extra damage to all enemies." },
+        { nama: { id: "Senjata eksklusif", en: "Exclusive weapons" }, id: "Wavebreaker (Jordan) menambah Defense pasukan bertahan 15%, Stormbolt (Nikola) menambah Defense pasukan rally 15%, dan Glitterflame Staff (Aisha) menambah Lethality pasukan bertahan 15%.", en: "Wavebreaker (Jordan) adds 15% Defense to defending troops, Stormbolt (Nikola) adds 15% Defense to rally troops, and Glitterflame Staff (Aisha) adds 15% Lethality to defending troops." },
       ],
     },
     {
