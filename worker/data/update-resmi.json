@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:24:37.311Z",
+ "updatedAt": "2026-12-21T06:31:27.317Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3648,6 +3648,23 @@
     }
    }
   ],
+  "trench-decay": [
+   {
+    "id": "1584457190289313854",
+    "waktu": "2026-12-21T06:26:12.359Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584456940321251452",
+    "jenis": "jadwal",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "The Story Begins",
+     "en": "The Story Begins"
+    },
+    "isi": {
+     "id": "Update The Story Begins dijadwalkan rilis pada 26 Desember 2026 pukul 00:00 UTC.",
+     "en": "The Story Begins update is scheduled to release on 26 December 2026 at 00:00 UTC."
+    }
+   }
+  ],
   "typical-colors-2": [
    {
     "id": "1582532737792276077",
@@ -4539,6 +4556,7 @@
   "1582753251877574152": "9554e78811ac",
   "1583861704725370765": "c98df7805f02",
   "1583891879777928029": "887d8c150fe3",
-  "1583967198161403073": "6684d8770332"
+  "1583967198161403073": "6684d8770332",
+  "1584457190289313854": "e7a2140b97b0"
  }
 }
