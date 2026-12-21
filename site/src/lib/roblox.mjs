@@ -886,6 +886,8 @@ export async function loadRobloxGame(slug) {
     // = experience dihapus/di-private. Halaman tetap terbit dengan peringatan.
     hilangSejak: g.hilangSejak ?? null,
     crossCheck: Array.isArray(g.crossCheck) ? g.crossCheck : [], // situs editorial pengonfirmasi
+    // Belum ada di RoCodes/Den: kodenya dari situs editorial (worker/src/kode-editorial.mjs), semua CEK DULU.
+    tanpaPrimer: !g.roAt && !g.denAt,
     // Kode yang sumbernya menandai CHECK tak dihitung, walau ia lolos
     // cross-check: chip ini berdiri di kepala halaman sebagai janji, dan
     // menghitung kode yang salah satu sumbernya ragukan membuat janji itu
@@ -907,6 +909,7 @@ export async function loadRobloxGame(slug) {
     // fetchedAt tetap cadangan untuk game yang belum pernah punya stempel tarik.
     checkedAt:
       Math.max(Number(g.roAt) || 0, Number(g.denAt) || 0) ||
+      Number(g.xAt) || // belum ada di RoCodes/Den: kapan situs editorialnya dibaca
       [...active, ...archive].reduce((mx, c) => Math.max(mx, Date.parse(c.fetchedAt ?? "") || 0), 0) ||
       (raw.updatedAt ? Date.parse(raw.updatedAt) : 0),
     active,

@@ -21,7 +21,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { preferCasing, kodeInti } from "./src/normalize.mjs";
-import { ROBLOX_GAMES, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
+import { ROBLOX_GAMES, ROBLOX_EDITORIAL, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen, fetchRobloxDenIndex } from "./src/sources/robloxden.mjs";
 import { fetchPlayers, resolveUniverse } from "./src/pemain-roblox.mjs";
@@ -34,10 +34,11 @@ import { vonisMati, vonisHidup } from "./src/uji-vonis.mjs";
 import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi, bawaanSumber } from "./src/seksi-sumber.mjs";
 import { catatDeskripsi, laporanDeskripsi } from "./src/desc-probe.mjs";
 import { simpanDeskripsi } from "./src/deskripsi-db.mjs";
-import { kodeMirip } from "./src/deskripsi-kode.mjs";
+import { kodeMirip, kunciKode } from "./src/deskripsi-kode.mjs";
 import { rekamProbe, ringkasProbe } from "./src/lastmod-probe.mjs";
 import { fetchRoCodesIndex, genreDariRoblox } from "./src/roblox-discover.mjs";
 import { crossCheckActive } from "./src/sources/roblox-crosscheck.mjs";
+import { calonEditorial, kodeEditorialAktif } from "./src/kode-editorial.mjs";
 import { scanLevelup, petaExpired, normSlug } from "./src/sources/levelupplay.mjs";
 import { fetchPromoCodes } from "./src/sources/roblox-promo.mjs";
 import { terapkanVonis } from "./src/promo-verifikasi.mjs";
@@ -344,6 +345,10 @@ async function buildGameSet(prevGames) {
   // bukan karena petanya kurang, tapi karena kuncinya tak pernah ada. Diukur 7
   // Agu 2026: 15 dari 49 game sebenarnya sudah bisa disambung saat itu juga.
   for (const [id, g] of Object.entries(prevGames)) add(id, { rocodesSlug: g.rocodesSlug ?? g.slug ?? null, denSlug: g.denSlug ?? null, name: g.name, genres: g.genres ?? [], universeId: g.universeId, players: g.players, placeId: g.placeId ?? null, rootPlaceId: g.rootPlaceId ?? null, roLain: g.roLain ?? null });
+  // Game yang belum ada di RoCodes/Den. Den dibiarkan kosong: slug-nya terisi sendiri dari sitemap (`ditambal`).
+  // Dilewati bila gamenya sudah masuk lewat slug lain.
+  const uidAda = new Set([...set.values()].map((e) => Number(e.universeId)).filter(Boolean));
+  for (const [id, m] of Object.entries(ROBLOX_EDITORIAL)) if (!uidAda.has(m.universeId)) add(id, { rocodesSlug: id, denSlug: null, name: m.name, genres: [], universeId: m.universeId, placeId: m.placeId });
   const popular = await discoverPopularWithCodes();
   const sebelumDiscovery = set.size;
   for (const g of popular) {
@@ -470,16 +475,21 @@ async function main() {
   const jamIni = new Date().getUTCHours();
   const putaranTingkat1 = jamIni % CROSS_TIAP_JAM === 0;
   const HARI_MS = 24 * 3600 * 1000;
-  const tingkat1 = (e) => e.seed || e.featured || (putaranTingkat1 && (e.players ?? 0) >= CROSSCHECK_MIN);
+  // Didaftarkan tangan dan RoCodes maupun Den belum pernah memberi satu kode pun: situs editorial satu-satunya
+  // sumber game ini, jadi dibaca tiap jam seperti sumber primer. Hanya yang didaftarkan tangan: game temuan
+  // otomatis yang sumbernya kebetulan gagal run ini belum terbukti identitasnya. (denPunya & roPunya dibangun
+  // sebelum ini dipakai.)
+  const tanpaPrimer = (id) => !!ROBLOX_EDITORIAL[id] && !denPunya[id] && !roPunya[id];
+  const tingkat1 = (e, id) => e.seed || e.featured || tanpaPrimer(id) || (putaranTingkat1 && (e.players ?? 0) >= CROSSCHECK_MIN);
   // Tingkat 2: yang PALING LAMA tak di-cross-check didahulukan. Dulu jatahnya
   // diambil urut katalog, jadi ekor katalog tak pernah kebagian (audit masalah
   // 3: per seperenam katalog, game yang telat 1 / 2 / 2 / 77 / 197 / 177).
   let antreanHarian = null;
   const perluCrossCheck = (id, entry) => {
-    if (tingkat1(entry)) return true;
+    if (tingkat1(entry, id)) return true;
     antreanHarian ??= new Set(
       [...set]
-        .filter(([gid, e]) => !tingkat1(e) && Date.now() - Number(prevGamesMap[gid]?.xAt ?? 0) > HARI_MS)
+        .filter(([gid, e]) => !tingkat1(e, gid) && Date.now() - Number(prevGamesMap[gid]?.xAt ?? 0) > HARI_MS)
         .sort(([a], [b]) => Number(prevGamesMap[a]?.xAt ?? 0) - Number(prevGamesMap[b]?.xAt ?? 0))
         .slice(0, CROSS_HARIAN_MAX)
         .map(([gid]) => gid),
@@ -529,6 +539,7 @@ async function main() {
     const mati = [];
     for (const [id, e] of set) {
       if (!e.rocodesSlug || roIndexSlug.has(e.rocodesSlug)) continue;
+      if (ROBLOX_EDITORIAL[id] && !prevGamesMap[id]?.roAt) continue; // halamannya memang belum terbit, bukan mati
       mati.push({ game: id, slug: e.rocodesSlug, denSlug: e.denSlug ?? null, players: e.players ?? 0 });
     }
     mati.sort((a, b) => b.players - a.players);
@@ -771,6 +782,10 @@ async function main() {
       if (src.includes("RoCodes.gg")) ((roPunya[c.game] ??= { active: [], archive: [] })[kunci]).push(c);
     }
   }
+  // Untuk kode yang hanya ada di situs editorial (kode-editorial.mjs): yang sedang tampil & yang sudah diarsip.
+  const editorialLama = {}, arsipKode = {};
+  for (const c of prev.active ?? []) if (c.editorial) (editorialLama[c.game] ??= []).push(c);
+  for (const c of prev.archive ?? []) if (!ujiHidup.has(`${c.game}:${String(c.code).toLowerCase()}`)) (arsipKode[c.game] ??= []).push(...[c.code, c.altCode].filter(Boolean));
   let seksiPakai = 0, seksiCadangan = 0;
   const bawaan = (id, sumber, cadangan) => {
     const dari = susunUlang(memoSeksi, id, sumber, detailKode[id] ?? new Map());
@@ -1022,7 +1037,9 @@ async function main() {
     }
     // RoCodes & Den menunjuk game berbeda? Yang tersimpan dan dibenarkan placeId Den bertahan, dan
     // halaman RoCodes-nya (milik game lain) tak dipakai: kode, nama, maupun metanya.
-    let { uid: uidTerpilih, roLain } = await pilihUniverse({ uidRo: rocodesMeta?.universeId, uidEntri: entry.universeId, lama: prevGamesMap[id], placeDen: denMeta?.placeId, resolveUniverse });
+    // Game yang didaftarkan tangan (ROBLOX_EDITORIAL): ID-nya sudah dicek manusia, jadi berlaku sejak run pertama.
+    const tangan = ROBLOX_EDITORIAL[id];
+    let { uid: uidTerpilih, roLain } = await pilihUniverse({ uidRo: rocodesMeta?.universeId, uidEntri: entry.universeId, lama: prevGamesMap[id] ?? (tangan && { ...tangan, rootPlaceId: tangan.placeId }), placeDen: denMeta?.placeId, resolveUniverse });
     // Kodenya sama dengan Den = game yang sama, hanya pindah ID → halamannya tetap dipakai.
     if (roLain && halamanSama(perSource.find((p) => p.name === "RoCodes.gg"), perSource.find((p) => p.name === "Roblox Den"))) roLain = null;
     if (roLain) {
@@ -1037,7 +1054,7 @@ async function main() {
       const cabut = (nama) => { const i = perSource.findIndex((p) => p.name === nama); return i >= 0 ? perSource.splice(i, 1)[0] : null; };
       const cari = (nama) => perSource.find((p) => p.name === nama);
       const d = await periksaDen({
-        uid: uidTerpilih, uidRo: rocodesMeta?.universeId ?? uidRo[entry.rocodesSlug]?.uid, lama: prevGamesMap[id], placeDen: denMeta.placeId, resolveUniverse,
+        uid: uidTerpilih, uidRo: tangan?.universeId ?? rocodesMeta?.universeId ?? uidRo[entry.rocodesSlug]?.uid, lama: prevGamesMap[id], placeDen: denMeta.placeId, resolveUniverse,
         sama: () => halamanSama(cari("RoCodes.gg"), cari("Roblox Den")), pemain: async (u) => (await fetchPlayers(u, { coba: 2 })).hasil,
       });
       if (d.uid !== Number(uidTerpilih)) {
@@ -1061,10 +1078,13 @@ async function main() {
         console.log(`  [${id}] halaman Den milik game lain ${d.denLain} → ${denLain ? "diabaikan" : `pindah ke ${entry.denSlug}`}`);
       }
     }
-    if (perSource.length === 0) { if (!denKosong) hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
+    const edSaja = perSource.length === 0 && tanpaPrimer(id);
+    // Halaman RoCodes/Den pertama untuk game yang tadinya editorial saja: isinya katalog lama, bukan kode baru.
+    if (!edSaja && tanpaPrimer(id) && prevGamesMap[id]) sumberBaru.add(id);
+    if (perSource.length === 0 && !edSaja) { if (!denKosong) hasilPerGame.set(id, "keluar dini: tak ada sumber"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
 
     const { active, archive } = mergeCodes(perSource);
-    if (active.length === 0 && archive.length === 0) { if (!denKosong) hasilPerGame.set(id, "keluar dini: nol kode"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
+    if (active.length === 0 && archive.length === 0 && !edSaja) { if (!denKosong) hasilPerGame.set(id, "keluar dini: nol kode"); return { id, ok: false, ...(denKosong ? { denAt } : {}) }; }
 
     // Verifikasi identitas untuk token-match longgar (needsVerify): universeId yg
     // DILAPORKAN sumber harus == universeId API Roblox. Buang false-positive game
@@ -1157,10 +1177,17 @@ async function main() {
     let bySite = [];
     let xJalan = false;
     let xHasil = null; // hasil editorial yang disimpan (lihat X_BERLAKU_MS)
+    let matiKetat = []; // daftar expired hasil baca ketat, hanya untuk kode editorial (Beebom menulisnya tanpa tebal)
     if (perluCrossCheck(id, entry)) {
-      ({ set: xset, bySite, expiredSet: xExpired } = await crossCheckActive(slugRo || slugDen));
+      let ketat;
+      ({ set: xset, bySite, expiredSet: xExpired, ketat } = await crossCheckActive(slugRo || slugDen, { tanpaPrimer: edSaja }));
       xJalan = true;
-      xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired] };
+      matiKetat = ketat.flatMap((s) => s.mati);
+      // Calon kode editorial disaring dengan yang sudah kita kenal, supaya yang tersimpan cuma segelintir.
+      const primer = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
+      const e = kodeEditorialAktif({ calon: calonEditorial(ketat, edSaja ? [] : [...primer, ...(arsipKode[id] ?? [])]), primer, arsip: arsipKode[id] })
+        .map(({ code, reward, sources, sourceUrls }) => ({ code, reward, sources, sourceUrls }));
+      xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired], ...(e.length ? { e } : {}) };
     } else {
       // Tak dicek run ini → pakai hasil terakhir selama masih berlaku.
       const lama = prevGamesMap[id]?.xHasil;
@@ -1193,6 +1220,17 @@ async function main() {
       // menstempel xAt, jadi 60 game kecil yang dikenal levelupplay tak pernah
       // masuk antrean cross-check editorial harian.
     }
+
+    // KODE YANG HANYA ADA DI SITUS EDITORIAL ikut diproses seperti kode lain, dengan tanda CEK DULU sejak
+    // awal: jam ragunya berjalan, jadi cek-mandek mengarsipkannya sesudah 7 hari (kode-editorial.mjs).
+    const vonisEditorial = new Set([...xExpired, ...matiKetat].map(kunciKode));
+    const primerKode = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
+    for (const c of kodeEditorialAktif({ calon: xHasil?.e, lama: editorialLama[id], primer: primerKode, arsip: arsipKode[id] })) {
+      // Divonis expired oleh satu situs saja: calon baru tak ditampilkan, yang sudah tampil diarsipkan.
+      if (vonisEditorial.has(kunciKode(c.code)) && !(editorialLama[id] ?? []).some((l) => l.code === c.code)) continue;
+      active.push(c);
+    }
+    if (edSaja && !active.length && !prevGamesMap[id]) return { id, ok: false }; // belum ada satu pun kode yang layak
 
     // universeId: RoCodes → placeId Den (resolve) → discovery. Normalisasi ke
     // Number (sumber kadang string) → dedup & fetchPlayers konsisten.
@@ -1284,7 +1322,7 @@ async function main() {
     // Terjadi pada `altCode` 5 Agu 2026: merge-nya benar, tapi 0 dari 5.929 kode
     // membawanya sampai ke data. Kalau menambah field baru di mergeCodes,
     // TAMBAHKAN JUGA DI SINI.
-    const mk = (c, extra) => ({ game: id, gameName: name, source: c.sources[0], sources: c.sources, sourceUrls: c.sourceUrls, code: c.code, ...(c.altCode ? { altCode: c.altCode } : {}), reward: c.reward, date: c.date, ...(c.denSejak ? { denSejak: c.denSejak } : {}), ...(c.srcNew ? { srcNew: true } : {}), ...(c.srcNewAt > 0 ? { srcNewAt: c.srcNewAt } : {}), ...extra });
+    const mk = (c, extra) => ({ game: id, gameName: name, source: c.sources[0], sources: c.sources, sourceUrls: c.sourceUrls, code: c.code, ...(c.altCode ? { altCode: c.altCode } : {}), reward: c.reward, date: c.date, ...(c.denSejak ? { denSejak: c.denSejak } : {}), ...(c.srcNew ? { srcNew: true } : {}), ...(c.srcNewAt > 0 ? { srcNewAt: c.srcNewAt } : {}), ...(c.editorial ? { editorial: true, bulk: true } : {}), ...extra });
 
     const fActive = [];
     const archFromActive = [];
@@ -1296,7 +1334,7 @@ async function main() {
       const dateMs = c.date ? Date.parse(c.date) : 0;
       const isFresh = dateMs > 0 && nowMs - dateMs <= GRACE_MS;
       const edConfirm = xset.has(key) ? 1 : 0;
-      const verified = c.sources.length + edConfirm >= 2; // >=2 sumber sepakat
+      const verified = !c.editorial && c.sources.length + edConfirm >= 2; // >=2 sumber sepakat
       // Umur = TANGGAL RILIS dari sumber, dan hanya itu (keputusan pemilik situs
       // 16 Des 2026). Dulu kode tanpa tanggal — praktis semua kode Den — memakai
       // "sejak kita pertama menyimpannya" sebagai gantinya. Itu mengukur berapa
@@ -1476,13 +1514,15 @@ async function main() {
       // apa yang terjadi saat kodenya benar-benar dimasukkan ke game. Ditaruh
       // paling depan supaya tak ada syarat lain yang bisa menahannya.
       const matiUji = ujiMati.has(`${id}:${key}`);
-      if (endsPassed || olehPrimer || matiUji || sepiDen || (mandek && !isFresh) || kunciMandek) {
+      // Kode editorial hanya boleh tampil selama tak ada situs yang menyatakannya expired.
+      const matiEditorial = c.editorial === true && vonisEditorial.has(kunciKode(c.code)) && !ujiHidup.has(`${id}:${key}`);
+      if (endsPassed || olehPrimer || matiUji || matiEditorial || sepiDen || (mandek && !isFresh) || kunciMandek) {
         // expiredBy = ALASAN kode ini diarsipkan. Tanpa jejak ini, kode yang
         // hilang dari daftar aktif tak bisa dipertanggungjawabkan: tak ada cara
         // membedakan kode yang memang habis waktunya dari kode yang dibunuh satu
         // situs editorial yang parsing-nya rusak. Penting terutama saat cakupan
         // sumber berubah (mis. gelombang arsip dari Roblox Den).
-        const expiredBy = matiUji ? "uji-manual" : endsPassed ? "endsAt" : olehPrimer ? "primer" : sepiDen ? "sepi-den" : "cek-mandek";
+        const expiredBy = matiUji ? "uji-manual" : endsPassed ? "endsAt" : olehPrimer ? "primer" : sepiDen ? "sepi-den" : matiEditorial ? "editorial" : "cek-mandek";
         // Sumber PEMVONIS ikut dicatat, bukan cuma sumber yang mendaftarkannya
         // aktif — lihat `arsipSumber` di atas. Ini yang memutus kelingkaran:
         // entri arsipnya kini menyebut Den, sehingga saat halaman Den dilewati,
@@ -1540,7 +1580,7 @@ async function main() {
     const roActive = new Set(fActive.map((c) => c.code.toLowerCase()));
     const edSrc = bySite.filter((s) => [...s.set].some((c) => roActive.has(c))).map((s) => s.name);
     // Atribusi cross-check = primer selain sumber utama + situs editorial pengonfirmasi.
-    const primaryNames = [...new Set(active.flatMap((c) => c.sources))];
+    const primaryNames = [...new Set(active.filter((c) => !c.editorial).flatMap((c) => c.sources))];
     const crossCheck = [...new Set([...primaryNames.slice(1), ...edSrc])];
     // Arsip = expired eksplisit primer + kode yg dipindah dari aktif (dedup by code).
     const archMap = new Map();
@@ -1549,7 +1589,7 @@ async function main() {
     const fArchive = [...archMap.values()];
 
     const nExp = archFromActive.length;
-    console.log(`  [${id}] ✓ ${fActive.length} aktif (${nVer} verified) + ${fArchive.length} arsip${nExp ? ` (${nExp} di-expire)` : ""} [${primaryNames.join("+")}]`);
+    console.log(`  [${id}] ✓ ${fActive.length} aktif (${nVer} verified) + ${fArchive.length} arsip${nExp ? ` (${nExp} di-expire)` : ""} [${primaryNames.join("+") || "editorial"}]`);
     return {
       id,
       ok: true,
@@ -1577,7 +1617,7 @@ async function main() {
         // placeId halaman Den — identitas halaman yang kodenya kita pakai.
         // Disimpan supaya identitas bisa diperiksa ulang TANPA menarik halaman
         // Den lagi (lihat audit identitas di bawah).
-        ...(!denLain && (denMeta?.placeId ?? prevGamesMap[id]?.placeId) ? { placeId: denMeta?.placeId ?? prevGamesMap[id].placeId } : {}),
+        ...(!denLain && (denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? tangan?.placeId) ? { placeId: denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? tangan.placeId } : {}),
         // Kapan cross-check editorial terakhir dijalankan utk game ini — dasar
         // penjadwalan tingkat 2 (jaminan minimal 1× sehari untuk SEMUA game).
         ...(xJalan ? { xAt: Date.now() } : prevGamesMap[id]?.xAt ? { xAt: prevGamesMap[id].xAt } : {}),
@@ -1597,7 +1637,7 @@ async function main() {
         // sedang dipakai — tanpa itu, carry-forward tak bisa membedakan langkah
         // hasil pin dari langkah fallback.
         // Sesudah identitasnya diganti, langkah & syarat lama milik game lain: tak dibawa.
-        ...pilihHowTo(id, rocodesMeta?.howTo, denMeta?.howTo, ...(kodeNyasar.has(id) ? [] : [prevGamesMap[id]?.howTo, prevGamesMap[id]?.howToSrc])),
+        ...pilihHowTo(id, rocodesMeta?.howTo, denMeta?.howTo, ...(kodeNyasar.has(id) ? [] : prevGamesMap[id]?.howTo?.length ? [prevGamesMap[id].howTo, prevGamesMap[id].howToSrc] : tangan ? [tangan.howTo, "editorial"] : [])),
         // Syarat/catatan redeem. Sumbernya berlapis:
         //   1. ROBLOX_REDEEM_NOTE — kurasi manual, satu-satunya yang punya
         //      terjemahan ID. Menang supaya terjemahan tak tertimpa.
@@ -2126,6 +2166,7 @@ async function main() {
   const bulk = {};
   for (const c of active) {
     if (c.firstSeenAt !== now || !c.code || !c.bulk) continue;
+    if (c.editorial && prev.games?.[c.game]) continue; // game lama: bukan impor pertama. Game baru tetap dicatat supaya halamannya dikabarkan ke IndexNow
     const b = (bulk[c.game] ??= { count: 0, fresh: [] });
     b.count++;
     const d = Date.parse(c.date ?? "");

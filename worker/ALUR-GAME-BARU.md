@@ -64,6 +64,13 @@ nyasar ke "sea-mansion-tycoon".
 **(d) den-scout** — game yang sedang NAIK tak masuk chart Roblox, padahal di
 situlah permintaan pencarian kode paling besar.
 
+**(e) daftar tangan `ROBLOX_EDITORIAL`** (21 Des 2026) — game ramai yang belum
+punya halaman di RoCodes maupun Den. Kodenya dari situs editorial, dengan aturan
+di `src/kode-editorial.mjs`: minimal 2 situs sepakat, tak ada situs yang
+menyatakannya expired, tampil CEK DULU, diarsip sesudah 7 hari. Didaftarkan
+tangan karena situs editorial tak menyebut universeId dan nama saja menipu.
+Begitu RoCodes/Den menerbitkan halamannya, sumber itu tersambung sendiri.
+
 ## Aturan identitas (yang mahal dipelajari)
 
 1. **Nama bukan identitas.** `brainrot` ≠ `to-be-brainrot`, `fighting-simulator`

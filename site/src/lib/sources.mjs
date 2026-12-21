@@ -28,7 +28,7 @@ const SAMA = { Beebom: "beebom", "Pocket Tactics": "pockettactics" };
 
 // Kelompok di halaman Sumber. Yang tak terdaftar = "pencatat" (tetap ter-kredit).
 const RESMI = new Set(["Discord resmi", "YouTube", "HoYoLAB", "HoYoverse", "Wuthering Waves"]);
-const MEDIA = new Set(["beebom", "destructoid", "dexerto", "game8", "gameguide", "memuplay", "pocketgamer", "pockettactics", "progameguides", "Techwiser", "PCGamesN", "Game Rant"]);
+const MEDIA = new Set(["beebom", "destructoid", "dexerto", "game8", "gameguide", "memuplay", "pocketgamer", "pockettactics", "progameguides", "Techwiser", "PCGamesN", "Game Rant", "iGeeksBlog"]);
 const kelompok = (k) => (RESMI.has(k) ? "resmi" : MEDIA.has(k) ? "media" : "pencatat");
 
 // Nama tampilan yang lebih rapi untuk sumber yang dikenal (opsional).

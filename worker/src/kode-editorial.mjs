@@ -1,0 +1,114 @@
+// KODE YANG HANYA ADA DI SITUS EDITORIAL (Step 2, disetujui pemilik situs 16 Des 2026).
+//
+// Beebom, Techwiser, dan kawan-kawan kadang memuat kode sebelum RoCodes/Roblox Den, dan ada game
+// ramai yang belum punya halaman di keduanya (Shinobi Origins, 27 ribu pemain, 21 Des 2026). Kodenya
+// boleh tampil dengan syarat ketat, karena daftar "aktif" situs editorial sering memuat kode mati:
+//   1. minimal 2 situs mencantumkannya aktif (tiap situs dihitung sekali);
+//   2. tak ada di daftar expired situs mana pun;
+//   3. belum tercatat di RoCodes/Den maupun arsip kita;
+//   4. tampil CEK DULU, tanpa BARU dan tanpa notifikasi (`bulk`);
+//   5. diarsipkan sesudah 7 hari bila RoCodes/Den tak pernah mencantumkannya (cek-mandek).
+import { kunciKode, kodeMirip } from "./deskripsi-kode.mjs";
+
+const MIN_SITUS = 2;
+const HALAMAN_BASI_HARI = 60; // sama dengan sources/editorial.mjs: daftar aktif halaman tua tak dipercaya
+const KODE = /^[A-Za-z0-9_!.\-?&+$#@*]{3,60}$/; // tanpa spasi: judul langkah bertebal ("Kuromu Chakra") bukan kode
+
+const teks = (h) =>
+  String(h ?? "")
+    .replace(/<button\b[\s\S]*?<\/button>/gi, " ")
+    .replace(/<[^>]*>/g, "")
+    .replace(/&nbsp;|&#160;/g, " ").replace(/&amp;|&#0?38;/g, "&").replace(/&#8217;|&#0?39;|&rsquo;/g, "'").replace(/&#8211;|&ndash;/g, "–").replace(/&quot;|&#34;/g, '"')
+    .replace(/[\u200b-\u200f\u2060-\u206f\ufeff]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+/** Jenis bagian halaman menurut judulnya: "aktif", "mati", atau null (bukan daftar kode). */
+function jenisJudul(judul) {
+  const t = teks(judul);
+  if (/\b(how|why|where|what|when|which|redeem|more|find|faqs?|not working)\b/i.test(t)) return null;
+  if (/\b(expired|inactive|invalid|old)\b/i.test(t)) return "mati";
+  return /\bcodes?\b/i.test(t) && /\b(active|working|new|newest|latest|current|valid|available|all)\b/i.test(t) ? "aktif" : null;
+}
+
+/**
+ * Daftar kode satu halaman editorial, dibaca ketat: hanya <li> yang DIBUKA teks tebal, di bawah judul
+ * daftar aktif / expired. Teks tebal di bagian lain (langkah redeem, FAQ) tak pernah terbaca. Murni.
+ * @returns {{aktif:{code:string,reward:string|null}[], mati:string[]}}
+ */
+export function bacaKetat(html, now = Date.now()) {
+  const h = String(html ?? "").replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ");
+  const judul = [...h.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)];
+  const aktif = new Map(), mati = new Set();
+  judul.forEach((j, i) => {
+    const jenis = jenisJudul(j[2]);
+    if (!jenis) return;
+    for (const [, isi] of h.slice(j.index + j[0].length, judul[i + 1]?.index).matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)) {
+      const m = /^(?:[\s\u200b-\u206f\ufeff]|<(?!strong\b|b\b|code\b)[^>]*>)*<(strong|b|code)\b[^>]*>([\s\S]*?)<\/\1>([\s\S]*)$/i.exec(isi);
+      const polos = !m && jenis === "mati" ? teks(isi).split(/\s|:/)[0] : null; // Beebom menulis kode expired tanpa tebal
+      const code = m ? teks(m[2]).replace(/\s*:$/, "") : polos;
+      if (!code || !KODE.test(code)) continue;
+      if (jenis === "mati") { mati.add(code); continue; }
+      const reward = teks(m[3]).replace(/\(\s*(new|latest)?\s*!?\)/gi, "").replace(/^[\s:–—-]+/, "").trim();
+      if (!aktif.has(code)) aktif.set(code, { code, reward: reward && reward.length <= 200 ? reward : null });
+    }
+  });
+  const diubah = Date.parse(String(html ?? "").match(/"dateModified"\s*:\s*"([^"]+)"/)?.[1] ?? "");
+  const basi = diubah && now - diubah > HALAMAN_BASI_HARI * 864e5;
+  return { aktif: basi ? [] : [...aktif.values()], mati: [...mati] };
+}
+
+/**
+ * Kode yang memenuhi syarat 1 & 2. Murni.
+ *
+ * `kenal` = semua kode game ini yang sudah tercatat. Situs yang halamannya tak memuat satu pun kode
+ * yang kita kenal bisa jadi membahas game LAIN bernama sama (kasus OVERKILL, KILLSTREAK), jadi
+ * suaranya tak dihitung. Minimal 2 kode yang sama, supaya satu kode umum seperti RELEASE tak cukup.
+ * @param {{name:string, url:string, aktif:{code:string,reward:string|null}[], mati:string[]}[]} situs
+ * @returns {{code:string, reward:string|null, sources:string[], sourceUrls:Record<string,string>}[]}
+ */
+export function calonEditorial(situs, kenal = []) {
+  const kunciKenal = new Set([...kenal].map(kunciKode));
+  const perlu = Math.min(2, kunciKenal.size);
+  const mati = new Set(situs.flatMap((s) => s.mati.map(kunciKode)));
+  const peta = new Map();
+  for (const s of situs) {
+    const kunci = new Set([...s.aktif.map((c) => kunciKode(c.code)), ...s.mati.map(kunciKode)]);
+    if ([...kunci].filter((k) => kunciKenal.has(k)).length < perlu) continue;
+    for (const c of s.aktif) {
+      const k = kunciKode(c.code);
+      const e = peta.get(k) ?? { code: c.code, reward: null, sources: [], sourceUrls: {} };
+      if (e.sources.includes(s.name)) continue;
+      e.sources.push(s.name);
+      e.sourceUrls[s.name] = s.url;
+      e.reward ||= c.reward;
+      peta.set(k, e);
+    }
+  }
+  return [...peta].filter(([k, e]) => e.sources.length >= MIN_SITUS && !mati.has(k)).map(([, e]) => e);
+}
+
+/**
+ * Kode editorial yang ikut diproses run ini: calon baru + yang sudah tampil. Yang sudah tampil tetap
+ * dibawa walau satu situs berhenti mencantumkannya, supaya nasibnya diputus jam ragunya (7 hari) dan
+ * tidak mendapat masa tenggang kedua. Murni.
+ * @param {object} o
+ * @param {object[]} o.calon    hasil calonEditorial (run ini atau yang tersimpan)
+ * @param {object[]} o.lama     kode `editorial` game ini yang sedang tampil
+ * @param {string[]} o.primer   semua kode RoCodes/Den run ini (aktif maupun arsip)
+ * @param {string[]} o.arsip    semua kode game ini di arsip kita
+ */
+export function kodeEditorialAktif({ calon = [], lama = [], primer = [], arsip = [] }) {
+  const tutup = new Set([...primer, ...arsip].map(kunciKode));
+  const out = new Map();
+  for (const c of [...lama, ...calon]) {
+    const k = kunciKode(c.code);
+    if (tutup.has(k) || out.has(k) || kodeMirip(c.code, primer)) continue;
+    const baru = calon.find((x) => kunciKode(x.code) === k);
+    out.set(k, {
+      code: c.code, reward: c.reward ?? baru?.reward ?? null, date: null, endsAt: null,
+      sources: baru?.sources ?? c.sources, sourceUrls: baru?.sourceUrls ?? c.sourceUrls ?? {}, check: true, editorial: true,
+    });
+  }
+  return [...out.values()];
+}
