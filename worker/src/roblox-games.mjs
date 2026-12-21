@@ -185,10 +185,10 @@ export const ROBLOX_REDEEM_NOTE = {
       { label: "Discord TRENCH: DECAY", url: "https://discord.gg/trenchdecay" },
     ],
   },
-  // #change-logs Discord resminya, UPDATE 1 (19 Des 2026): "Codes now require you to be in the game's Roblox group."
+  // Sejak Update 1 (19 Des 2026): en verbatim dari #change-logs Discord resminya.
   "shinobi-origins": {
-    en: "You must join the Anime Core Studio group on Roblox. Since Update 1, codes only work for its members.",
-    id: "Kamu harus bergabung dengan grup Roblox Anime Core Studio. Sejak Update 1, kode hanya bisa dipakai anggotanya.",
+    en: "Codes now require you to be in the game's Roblox group.",
+    id: "Kode sekarang hanya bisa dipakai kalau kamu sudah bergabung dengan grup Roblox game ini.",
     links: [{ label: "Anime Core Studio", url: "https://www.roblox.com/communities/175661976" }],
   },
 };

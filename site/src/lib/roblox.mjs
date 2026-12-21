@@ -260,8 +260,9 @@ const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => 
 // (kodeMirip). Kode yang sudah diarsip sumber (golongan "arsip") tak masuk:
 // arsip tetap diputuskan sumber, deskripsi pengembang sering basi.
 // Arsip tanpa vonis sumber mana pun, jadi tak menyembunyikan kode yang developer tulis: "hilang" (lihat di
-// bawah), dan kode yang cuma ada di situs editorial lalu tak pernah dicatat sumber lain selama 7 hari.
-const bukanVonis = (c) => c.expiredBy === "hilang" || (c.editorial === true && c.expiredBy === "cek-mandek");
+// bawah), dan kode yang cuma pernah ada di situs editorial (diarsip karena 7 hari tanpa sumber lain, atau karena
+// situs lain menyatakannya expired). Pengumuman developer yang lebih baru menang atas keduanya.
+const bukanVonis = (c) => c.expiredBy === "hilang" || (c.editorial === true && (c.expiredBy === "cek-mandek" || c.expiredBy === "editorial"));
 const olahDeskripsi = memoOnFiles(DESK, async () => {
   const per = Object.create(null);
   const hapus = Object.create(null); // kode yang DIHAPUS pengembang dari deskripsinya → arsip

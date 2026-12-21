@@ -168,7 +168,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   const art = (slug, judul, ubah = T0 - HARI) => ({ slug, link: `https://beebom.com/${slug}/`, title: { rendered: judul }, date_gmt: "2026-12-01T00:00:00", modified_gmt: tulis(ubah) });
   let artikel = [art("ninja-tiruan-codes", "Ninja Tiruan Codes (December 2026)"), art("build-an-army-codes", "Build an Army Codes"), art("kosong-melulu-codes", "Kosong Melulu Codes"), art("salah-orang-codes", "Salah Orang 2 Codes")];
   const halaman = {
-    [B]: beebom([["UPDATE1", "100 Spins"], ["SHINOBI", "2x Luck"], ["TUTUP", "5 Spins"], ["DIBANTAH", "x"]]),
+    [B]: beebom([["UPDATE1", "100 Spins"], ["SHINOBI", "2x Luck"], ["TUTUP", "5 Spins"], ["DIBANTAH", "x"], ["10KDC", "40 Spins"]]),
     "https://techwiser.com/roblox-ninja-tiruan-codes/": beebom([["SHINOBI", "x"], ["CUMATECHWISER", "x"]], ["DIBANTAH"]),
     "https://beebom.com/build-an-army-codes/": beebom([["PRESENT", "1 Gift"], ["ARMY1", "x"]]),
     "https://beebom.com/kosong-melulu-codes/": beebom([]),
@@ -179,7 +179,11 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
     "https://techwiser.com/roblox-contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"]], ["RAGU1"]),
     "https://gamerant.com/contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["RAGU1", "x"]]),
   };
+  // Discord resmi: masa berlaku yang sudah lewat menang atas Beebom; yang masih berlaku menguatkannya.
+  const dc = (code, jamLalu, endsAt = null) => ({ id: code, waktu: new Date(T0 - jamLalu * JAM).toISOString(), game: ID, platform: "roblox", server: "Ninja Tiruan #codes", cuplikan: code, kode: [{ code, reward: null, ...(endsAt ? { endsAt } : {}) }] });
+  let pesan = [dc("10KDC", 72, new Date(T0 - 24 * JAM).toISOString())];
   const jalan = async (geser) => {
+    writeFileSync(join(data, "discord-feed.json"), JSON.stringify({ pesan }));
     writeFileSync(join(dir, "jaringan.json"), JSON.stringify({ halaman, game, artikel }));
     const r = spawnSync(process.execPath, ["--import", "./tiruan.mjs", "fetch-roblox.mjs"], { cwd: dir, encoding: "utf8", env: { PATH: process.env.PATH, TZ: "UTC", ROBLOX_JEDA_MS: "0", UJI_GESER: String(geser), CROSSCHECK_MIN: "999999" } });
     assert.equal(r.status, 0, r.stdout.slice(-3000) + r.stderr);
@@ -191,7 +195,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   // 1. Yang punya kode masuk; kode Beebom CEK DULU, tanpa BARU & notifikasi.
   let r = await jalan(0);
   assert.deepEqual(Object.keys(r.d.games).sort(), ["build-an-army", "contoh", ID], "kosong, artikel game lain, dan yang di bawah ambang tak masuk");
-  assert.deepEqual(Object.keys(r.aktif), ["UPDATE1", "SHINOBI", "TUTUP"], "yang dibantah Techwiser atau tak ada di Beebom tak tampil");
+  assert.deepEqual(Object.keys(r.aktif), ["UPDATE1", "SHINOBI", "TUTUP"], "yang dibantah Techwiser, tak ada di Beebom, atau sudah mati menurut Discord resmi tak tampil");
   for (const c of Object.values(r.aktif)) assert.deepEqual([c.check, c.verified, c.bulk, c.date ?? null, c.source], [true, false, true, null, "Beebom"]);
   assert.deepEqual([r.aktif.SHINOBI.sources, r.aktif.SHINOBI.reward, r.aktif.UPDATE1.sourceUrls.Beebom], [["Beebom", "Techwiser"], "2x Luck", B]);
   assert.deepEqual([r.g.name, r.g.slug, r.g.universeId, r.g.placeId, r.g.players, r.g.tanpaPrimer, r.g.howTo.length], ["Ninja Tiruan", ID, UID, PLACE, 27000, true, 3]);
@@ -216,26 +220,28 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   halaman[RO] = rocodes("Ninja Tiruan", 999, 9, [["PALSU", null]]);
   halaman[B] = beebom([["SHINOBI", "2x Luck"], ["UPDATE1", "100 Spins"]], ["TUTUP"]);
   artikel = artikel.map((a) => (a.link === B ? { ...a, modified_gmt: tulis(T0 + 20 * JAM) } : a));
+  pesan = [...pesan, dc("SHINOBI", 1), dc("UPDATE1", 30, new Date(T0 + 24 * JAM).toISOString())];
   game[104].desk = "NEW CODE: BUKAN"; // developernya baru menulis kode → masuk dari deskripsi saja
   r = await jalan(25 * JAM);
-  assert.deepEqual(Object.keys(r.aktif).sort(), ["SHINOBI", "UPDATE1"]);
-  assert.deepEqual([r.arsip.TUTUP.expiredBy, r.g.universeId], ["editorial", UID]);
-  assert.deepEqual([r.aktif.SHINOBI.checkAt, r.aktif.SHINOBI.firstSeenAt], [awal.checkAt, awal.firstSeenAt], "jam ragunya tak diulang");
+  assert.deepEqual(Object.keys(r.aktif), ["SHINOBI"]);
+  assert.deepEqual([r.arsip.TUTUP.expiredBy, r.arsip.UPDATE1.expiredBy, r.g.universeId], ["editorial", "editorial", UID], "masa berlaku resmi UPDATE1 lewat walau Beebom masih memajangnya");
+  assert.deepEqual([r.aktif.SHINOBI.check, r.aktif.SHINOBI.firstSeenAt], [undefined, awal.firstSeenAt], "diumumkan di Discord resmi → tanpa CEK DULU");
+  pesan = pesan.filter((p) => p.id === "10KDC"); // pengumumannya ditarik → ragu lagi
   assert.deepEqual([r.d.games["salah-orang"]?.universeId, r.d.active.filter((c) => c.game === "salah-orang").length], [104, 0], "artikel game lain tetap tak dipakai");
   assert.deepEqual(r.baru.bulkGames, [{ game: "salah-orang", count: 0, fresh: [] }]);
 
-  // 4. RoCodes menerbitkan halaman yang benar: kodenya diambil alih, sisanya tetap CEK DULU, tanpa notifikasi katalog.
+  // 4. RoCodes menerbitkan halaman yang benar: kodenya diambil alih, sisanya CEK DULU, tanpa notifikasi katalog.
   const baruRilis = new Date(T0 + 4 * HARI).toISOString();
-  halaman[RO] = rocodes("Ninja Tiruan", UID, PLACE, [["Update1", baruRilis], ["ROCODES1", baruRilis]]);
+  halaman[RO] = rocodes("Ninja Tiruan", UID, PLACE, [["Tutup", baruRilis], ["ROCODES1", baruRilis]]);
   r = await jalan(5 * HARI);
-  assert.deepEqual(Object.keys(r.aktif).sort(), ["ROCODES1", "SHINOBI", "Update1"]);
-  assert.deepEqual([r.aktif.Update1.editorial, r.aktif.Update1.check, r.aktif.SHINOBI.check, r.g.tanpaPrimer], [undefined, undefined, true, undefined]);
+  assert.deepEqual(Object.keys(r.aktif).sort(), ["ROCODES1", "SHINOBI", "Tutup"]);
+  assert.deepEqual([r.aktif.Tutup.editorial, r.aktif.Tutup.check, r.aktif.SHINOBI.check, r.g.tanpaPrimer], [undefined, undefined, true, undefined]);
   assert.deepEqual(r.baru.codes, []);
 
   // 5. Lewat 7 hari tanpa sumber lain → arsip, dan tak hidup lagi. Yang masih ditulis developer tetap aktif.
-  r = await jalan(7 * HARI + 2 * JAM);
+  r = await jalan(12 * HARI + 2 * JAM);
   assert.deepEqual([r.aktif.SHINOBI, r.arsip.SHINOBI.expiredBy], [undefined, "cek-mandek"]);
-  r = await jalan(8 * HARI);
+  r = await jalan(13 * HARI);
   assert.equal(r.aktif.SHINOBI, undefined);
   assert.deepEqual(Object.keys(r.army), ["PRESENT"]);
 });

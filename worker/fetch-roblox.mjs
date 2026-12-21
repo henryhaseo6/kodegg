@@ -967,7 +967,9 @@ async function main() {
   const bacaBerkas = async (p, awal) => { try { return JSON.parse(await readFile(p, "utf8")); } catch { return awal; } };
   const kodeAi = (await bacaBerkas(resolve(DIR_DESKRIPSI(dirname(OUT)), "kode-ai.json"), {})).hasil ?? {};
   const deskTersimpan = await bacaTerkini(dirname(OUT));
-  const discordAktif = kodeDiscord(await bacaBerkas(resolve(dirname(OUT), "discord-feed.json"), null), { platform: "roblox" }).aktif;
+  const discord = kodeDiscord(await bacaBerkas(resolve(dirname(OUT), "discord-feed.json"), null), { platform: "roblox" });
+  const discordAktif = discord.aktif, discordMati = {}; // game → kode yang menurut developernya sudah mati (masa berlaku lewat, dinyatakan expired)
+  for (const k of discord.mati) if (!k.komunitas) (discordMati[k.game] ??= []).push(k.code);
   const kodeDeveloper = (id, uid) => [
     ...kodeDeskripsi(kodeAi[id], infoCalon[uid]?.description ?? deskTersimpan[id]?.teks),
     ...(discordAktif.get(id) ?? []).filter((k) => !k.komunitas).map((k) => k.code),
@@ -1235,10 +1237,10 @@ async function main() {
 
     // KODE YANG HANYA ADA DI SITUS EDITORIAL ikut diproses seperti kode lain, dengan tanda CEK DULU sejak
     // awal: jam ragunya berjalan, jadi cek-mandek mengarsipkannya sesudah 7 hari (kode-editorial.mjs).
-    const vonisEditorial = new Set([...xExpired, ...matiKetat].map(kunciKode));
+    const vonisEditorial = new Set([...xExpired, ...matiKetat, ...(discordMati[id] ?? [])].map(kunciKode));
     const primerKode = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
     for (const c of kodeEditorialAktif({ calon: xHasil?.e, lama: editorialLama[id], primer: primerKode, arsip: arsipKode[id], resmi })) {
-      // Divonis expired oleh satu situs saja: calon baru tak ditampilkan, yang sudah tampil diarsipkan.
+      // Divonis expired oleh satu situs saja, atau oleh developernya di Discord: calon baru tak ditampilkan, yang sudah tampil diarsipkan.
       if (vonisEditorial.has(kunciKode(c.code)) && !(editorialLama[id] ?? []).some((l) => l.code === c.code)) continue;
       active.push(c);
     }
