@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:14:51.366Z",
+ "updatedAt": "2026-12-22T15:35:45.221Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -16,6 +16,30 @@
      "jenis": "berubah",
      "kutipan": "HADES UPDATE IS OUT!",
      "alasan": "Catatan bilang Hades extension masih dikerjakan dan belum keluar, sekarang pesan ini menyebut update Hades sudah rilis."
+    }
+   ]
+  },
+  {
+   "id": "1584950382910513375",
+   "game": "grimwilds",
+   "waktu": "2026-12-22T15:06:35.766Z",
+   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1584950288647721011",
+   "poin": [
+    {
+     "no": "ringkas",
+     "bagian": "Ringkasan",
+     "teks": "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan sebelas kode sampai Christmas Update. Yang berbatas waktu cuma bertahan 2 jam sampai 4 hari, jadi tukar kode baru secepatnya.",
+     "jenis": "berubah",
+     "kutipan": "Code: 35KLIKES (lasts 7 days)",
+     "alasan": "Catatan bilang kode berbatas waktu cuma bertahan 2 jam sampai 4 hari, tapi pesan ini menyebut 35KLIKES bertahan 7 hari."
+    },
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Kode berikutnya di 35 ribu like — Developer menjanjikannya waktu membagikan 25KLIKES. Pada 22 Desember jumlahnya sudah lewat 34 ribu, jadi tinggal sedikit lagi.",
+     "jenis": "berubah",
+     "kutipan": "Next code at 50K likes!",
+     "alasan": "Catatan bilang kode berikutnya di 35 ribu like, sedangkan pesan ini menyebut kode berikutnya di 50K likes."
     }
    ]
   }
@@ -150,6 +174,9 @@
   "1584940459107688541": "a0c41e81cb96",
   "1584940322541150239": "afeb50d9f37a",
   "1584947107100627197": "8d299c97441e",
-  "1584935099844136991": "bf6fae425ab9"
+  "1584935099844136991": "bf6fae425ab9",
+  "1584950382910513375": "fa7de7b5e3b7",
+  "1584948936370819237": "e5fe09537536",
+  "1584950054953820323": "4dd113507e0a"
  }
 }

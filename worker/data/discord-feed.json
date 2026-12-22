@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:01:16.721Z",
+ "updatedAt": "2026-12-22T15:22:21.117Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -15,7 +15,8 @@
   "1584114733475438642",
   "1584467313623699549",
   "1584487925129805874",
-  "1584636479571886150"
+  "1584636479571886150",
+  "1584951581517021235"
  ],
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
@@ -26,12 +27,13 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1584740936574050340",
   "1583710403215630387": "1584905531657822309",
-  "1583839939781599292": "1584903574855622658",
+  "1583839939781599292": "1584948936370819237",
   "1584088213268594859": "1584788493291229205",
-  "1584114733475438642": "1584947107100627197",
+  "1584114733475438642": "1584950382910513375",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584895630646579312",
-  "1584636479571886150": "1584947796547608720"
+  "1584636479571886150": "1584951430702174268",
+  "1584951581517021235": "1584951680045424757"
  },
  "pesan": [
   {
@@ -7215,7 +7217,7 @@
    "kandidat": [
     {
      "kode": "GRIMSMAS",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "**Boons:** - Hunter's Call: 4% → 2% per Mark - Font of Life: +25% healing and wards → 30% of overhealing goes to your most wounded ally - Lifewell: 30% → 20% - Tender Mercies: 6% → 5% per card - Dawn Prayer: healing → your first holy hit each fight deals 25/40/55% more damage ## ",
@@ -9168,6 +9170,331 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135287978394305020> Version 3.8 Wuthering Waves Battle Rush Outstanding Piece Credit to: @DailyLingyangs #WutheringWaves #WuwaBattle https://"
+  },
+  {
+   "id": "1584948936370819237",
+   "waktu": "2026-12-22T15:01:13.358000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584948621370073139",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Announcement Ping The OPEN TESTING IS STARTING NOW! JOIN THE LIVESTREAM STAGE! CODE RELEASES IN ONE MINUTE",
+   "ai": true
+  },
+  {
+   "id": "1584950017427505203",
+   "waktu": "2026-12-22T14:59:58.256Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584948621370073139",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1524172852851376229> The OPEN TESTING IS STARTING NOW! JOIN THE LIVESTREAM STAGE! CODE RELEASES IN ONE MINUTE",
+   "dihapus": true
+  },
+  {
+   "id": "1584950054953820323",
+   "waktu": "2026-12-22T15:01:34.291Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584949024170180730",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [
+    {
+     "code": "VERFALLOPENTEST",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1524172852851376229> Hello! Here is the code: VERFALLOPENTEST All you need to do is redeem it s you would normally, then in the War Table menu, click the Three stacked lines button top open up more for gameplay options, and you will have story mode unlocked again, where you ca",
+   "ai": true,
+   "gambarSejak": "2026-12-22T15:22:21.094Z"
+  },
+  {
+   "id": "1584950224718405754",
+   "waktu": "2026-12-22T14:54:13.964Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1576350805097844777/1584947177304621087",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "AURAFIXMONDAY",
+     "reward": "3x Drop Rate (25 Minutes)",
+     "endsAt": null
+    },
+    {
+     "code": "LOVEYAGUYS",
+     "reward": "15 Race & 15 Lineage Spins",
+     "endsAt": null
+    },
+    {
+     "code": "KANESRIGHTABTDATDOE",
+     "reward": "30 Race, 15 Lineage & 3 Blessing Spins",
+     "endsAt": null
+    },
+    {
+     "code": "SMALLDELAY",
+     "reward": "3x Drop Rate (30 Minutes)",
+     "endsAt": null
+    },
+    {
+     "code": "SUBSCRIBETOIAMILB",
+     "reward": "40 Race Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ANUBIS",
+     "reward": "3 Blessing Spins",
+     "endsAt": null
+    },
+    {
+     "code": "FLOOR3NEW",
+     "reward": "3x Drop Rate (20 Minutes)",
+     "endsAt": null
+    },
+    {
+     "code": "LOVEUGUYS",
+     "reward": "5 Race & 5 Lineage Spins",
+     "endsAt": null
+    },
+    {
+     "code": "FORTHECOM",
+     "reward": "5 Race & 5 Lineage Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ANUBISFIX",
+     "reward": "5 Race Spins, 5 Lineage Spins & 1 Blessing Spin",
+     "endsAt": null
+    },
+    {
+     "code": "500CCU",
+     "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
+     "endsAt": null,
+     "permanen": true
+    },
+    {
+     "code": "400CCU",
+     "reward": "5 Race Spins",
+     "endsAt": null,
+     "permanen": true
+    },
+    {
+     "code": "WHODECIDEDTHAT",
+     "reward": "2 Blessing Spins",
+     "endsAt": null,
+     "permanen": true
+    },
+    {
+     "code": "WRATH",
+     "reward": "3 Blessing Spins",
+     "endsAt": null,
+     "permanen": true
+    },
+    {
+     "code": "SUNSHINE",
+     "reward": "5 Race & 5 Lineage Spins",
+     "endsAt": null,
+     "permanen": true
+    },
+    {
+     "code": "MEGABOOST",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "MOVIENIGHT",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "bahasa": "pt",
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "AURAFIXMONDAY",
+     "status": "aktif"
+    },
+    {
+     "kode": "LOVEYAGUYS",
+     "status": "aktif"
+    },
+    {
+     "kode": "KANESRIGHTABTDATDOE",
+     "status": "baru"
+    },
+    {
+     "kode": "SMALLDELAY",
+     "status": "baru"
+    },
+    {
+     "kode": "SUBSCRIBETOIAMILB",
+     "status": "baru"
+    },
+    {
+     "kode": "ANUBIS",
+     "status": "aktif"
+    },
+    {
+     "kode": "FLOOR3NEW",
+     "status": "aktif"
+    },
+    {
+     "kode": "LOVEUGUYS",
+     "status": "aktif"
+    },
+    {
+     "kode": "FORTHECOM",
+     "status": "aktif"
+    },
+    {
+     "kode": "ANUBISFIX",
+     "status": "baru"
+    },
+    {
+     "kode": "500CCU",
+     "status": "aktif"
+    },
+    {
+     "kode": "400CCU",
+     "status": "aktif"
+    },
+    {
+     "kode": "FADE",
+     "status": "aktif"
+    },
+    {
+     "kode": "WHODECIDEDTHAT",
+     "status": "aktif"
+    },
+    {
+     "kode": "WRATH",
+     "status": "aktif"
+    },
+    {
+     "kode": "SUNSHINE",
+     "status": "aktif"
+    },
+    {
+     "kode": "PLAT",
+     "status": "baru"
+    },
+    {
+     "kode": "MEGABOOST",
+     "status": "baru"
+    },
+    {
+     "kode": "FLOOR3SNEAKS",
+     "status": "baru"
+    },
+    {
+     "kode": "MOVIENIGHT",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "### 🟢・Limited-Time Codes -# **Dates are estimated. Codes may expire before the end of the day.** **`AURAFIXMONDAY`** | <t:1797993480:D> | <t:1797993480:R> - 3x Drop Rate (25 Minutes) **`LOVEYAGUYS`** | <t:1797997080:D> | <t:1797997080:R> - 15 Race & 15 Lineage Spins **`KANESRIGH",
+   "ai": true
+  },
+  {
+   "id": "1584950382910513375",
+   "waktu": "2026-12-22T15:06:35.766Z",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds",
+   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1584950288647721011",
+   "channelAsal": "Grimwilds #announcement",
+   "kode": [
+    {
+     "code": "35KLIKES",
+     "reward": null,
+     "endsAt": "2026-12-29T15:06:35.766Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "35KLIKES",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "Code: **35KLIKES** (lasts 7 days) Next code at 50K likes!",
+   "ai": true
+  },
+  {
+   "id": "1584951063193198594",
+   "waktu": "2026-12-22T15:09:40.432000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Ability Craft #🎮・game-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584951089009270969",
+   "waktu": "2026-12-22T15:09:46.587000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Ability Craft #🛠・updates",
+   "kandidat": []
+  },
+  {
+   "id": "1584951309063430198",
+   "waktu": "2026-12-22T15:10:39.052000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Ability Craft #💻・codes",
+   "kandidat": []
+  },
+  {
+   "id": "1584951430127689860",
+   "waktu": "2026-12-22T15:11:07.916000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1584769789371359314",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=uMLb2INq1ys [PRE-LIVE] Countdown to Chapter of the Year Wuthering Waves: Embers of the Everbright—Chapter of the Year is coming soon. Version 4.0 \"Homebou"
+  },
+  {
+   "id": "1584951430702174268",
+   "waktu": "2026-12-22T15:11:08.053000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1584782566513316011",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=pFtrVt8lUbs Wuthering Waves Version 4.0 Opening Cinematics | Rustbone's Plaint Beyond the dust and sands, a new adventure began. Wuthering Waves: Embers o"
+  },
+  {
+   "id": "1584951680045424757",
+   "waktu": "2026-12-22T15:12:07.501000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "Ability Craft #📣・server-announcements",
+   "kandidat": []
   }
  ]
 }
