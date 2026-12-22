@@ -10013,7 +10013,18 @@
    "kandidat": [],
    "cuplikan": "Hello Rovers! We have added the <#1584969522216177885> channel. We encourage sending your returnee codes and/or links in the specified channel. <:NamiponHappy:1446065446993268858>",
    "ai": true,
-   "gambarSejak": "2026-12-22T19:52:00.482Z"
+   "gambarSejak": "2026-12-22T19:52:00.482Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2026-12-22T20:33:49.424Z",
+    "gambar": 1,
+    "jejak": [
+     "Web Event",
+     "Back to Solaris"
+    ]
+   }
   },
   {
    "id": "1585022888921010297",
