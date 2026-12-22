@@ -902,6 +902,14 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     if (PERMANEN.test(l) && !/\b(?:expires?|ends?)\s+(?:in|on|at)\b|\bvalid\s+(?:until|for)\b|\buntil\b/i.test(l)) { h.endsAt = null; h.permanen = true; }
   }
   };
+  // "Use the Code CANDYCANE for 2,500 Candy Canes, and also TheBestGift for $40,000 CASH" (Mechanic Legends,
+  // 22 Des 2026): kode kedua beserta hadiahnya sempat terbaca sebagai hadiah kode pertama.
+  for (const h of [...hasil]) {
+    const m = h.reward?.match(new RegExp(`^(.+?)[,;]?\\s+(?:and|&|plus)(?:\\s+also)?\\s+[*_\`"“]*(${KODE})[*_\`"”]*\\s+for\\s+[*_]*(.+)$`, "u"));
+    if (!m || !/\d/.test(m[1]) || !/\d/.test(m[3]) || !jelasKode(rapikan(m[2])) || !layak(rapikan(m[2]))) continue;
+    h.reward = rapikan(m[1]);
+    tambah(m[2], m[3]);
+  }
   pasangTanggal(hasil);
   // Bentuk kode yang LEBIH PANJANG dari KODE_MAKS (dalam `backtick`/**tebal**/
   // "kutip" atau tepat sesudah kata "code") tak ditebak — dicatat supaya

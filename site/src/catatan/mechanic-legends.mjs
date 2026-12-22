@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Mechanic Legends (Roblox, grup Wrench Work 229375011). Bahan: #announcements, #sub-announcements, dan
 // #game-codes Discord resminya (22 Okt sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
-// dan API publik Roblox (hari yang sama).
+// dan API publik Roblox (hari yang sama). Update Natal: pengumuman lengkap 22 Des 2026 11:03 UTC; akhir event-nya dari halaman event Roblox.
 //
 // Tabel engine swap = tabel resmi 29 Okt + kecocokan 1.3L Twin-Rotor dari update 7 Des. Tabel "Mobil pertama" BUKAN dari developer:
 // faktanya dari tiga panduan pemain di web yang isinya cocok, ditulis ulang. Batas $250,000 untuk High-End Buyer cuma dari satu panduan
@@ -17,34 +17,52 @@ export default {
   halaman: {
     topik: t("Engine Swap, Mobil & Body Kit", "Engine Swaps, Cars & Body Kits"),
     update: t(
-      "Semua update Mechanic Legends: Winter Event, Car Wash, Racing Update, Live Auctions, Paint Booth, body kit, dan kodenya.",
-      "Every Mechanic Legends update: the Winter Event, Car Wash, Racing Update, Live Auctions, Paint Booth, body kits and codes.",
+      "Semua update Mechanic Legends: Christmas Update, Car Wash, Racing Update, Live Auctions, Paint Booth, body kit, dan kodenya.",
+      "Every Mechanic Legends update: the Christmas Update, Car Wash, Racing Update, Live Auctions, Paint Booth, body kits and codes.",
     ),
     panduan: t(
-      "Mesin yang cocok untuk tiap mobil, mobil langka dan body kit, cara menjual mobil pertama, dan semua tempat di Los Archilis.",
-      "Which engines fit each car, rare cars and body kits, how to flip your first car, and every spot in Los Archilis.",
+      "Cara dapat Candy Canes, mesin yang cocok untuk tiap mobil, mobil langka, body kit, dan cara menjual mobil pertama.",
+      "How to earn Candy Canes, which engines fit each car, rare cars and body kits, and how to flip your first car.",
     ),
   },
   gambarMilik: "Wrench Work",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-21T18:49:00Z",
+  diperbarui: "2026-12-22T11:43:00Z",
   ringkas: t(
     "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya memberi uang game, dan biasanya muncul saat ada update baru.",
     "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes give in-game cash and usually arrive with a new update.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-24T00:00:00Z",
-      id: ["Winter Event tertunda, kode Candy Cane menyusul", "Seharusnya rilis 20 Desember. Developer menjanjikan kode berisi Candy Cane, mata uang event-nya, begitu update-nya keluar."],
-      en: ["The Winter Event is late, with a Candy Cane code to follow", "It was due on 20 December. The developer promised a code for Candy Canes, the event currency, as soon as the update is out."],
+      sampai: "2027-01-01T04:00:00Z",
+      id: ["Event Auction, 27 Desember pukul 07.00 WIB", "Dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Mobil yang dilelang belum diumumkan."],
+      en: ["Event Auction, 27 December 00:00 UTC", "From its Roblox event page, until 1 January 04:00 UTC. The cars up for auction have not been announced yet."],
+    },
+    {
+      sampai: "2026-12-31T17:00:00Z",
+      id: ["Event Natal berakhir 1 Januari pukul 00.00 WIB", "Tanggal ini dari halaman event Roblox-nya. 250 teratas di Candy Cane Leaderboard saat event berakhir mendapat Christmas Go-Kart."],
+      en: ["The Christmas Event ends on 31 December at 17:00 UTC", "The date is from its Roblox event page. The top 250 on the Candy Cane Leaderboard when it ends win the Christmas Go-Kart."],
     },
   ],
   ejaan: [],
   ditolak: t(
-    "Pada 21 Desember developer menulis bahwa tidak ada kode yang aktif. Ketujuh kode di daftar resminya sudah ditandai mati, termasuk ROLLRACE dan sorryforthewait dari Desember.",
-    "On 21 December the developer wrote that no codes are active. All seven codes on the official list are marked as inactive, including ROLLRACE and sorryforthewait from December.",
+    "Yang diumumkan developer sejak 22 Desember hanya CANDYCANE dan TheBestGift. Tujuh kode sebelumnya sudah ditandai mati di daftar resminya, termasuk ROLLRACE dan sorryforthewait.",
+    "The only codes announced since 22 December are CANDYCANE and TheBestGift. The seven earlier codes are marked as inactive on the official list, including ROLLRACE and sorryforthewait.",
   ),
   angka: [
+    {
+      judul: t("Event Natal: Candy Canes dan Holiday Pass", "Christmas Event: Candy Canes and the Holiday Pass"),
+      ket: t("Dari pengumuman update 22 Desember. Candy Canes adalah mata uang event ini.", "From the 22 December update announcement. Candy Canes are the event currency."),
+      baris: [
+        { nama: "Christmas Tree Run", id: "Ambil Roof Rack gratis dari Tree Clerk, cari pohon di map, lalu bawa pulang di atap mobil. Pohon di sekitar kota 60 Candy Canes, pohon berlampu di perbukitan 350, dan pohon emas di pegunungan 900.", en: "Grab a free Roof Rack from the Tree Clerk, find a tree on your map and drive it back on your roof. Trees around town pay 60 Candy Canes, lit trees in the hills 350, and golden trees in the mountains 900." },
+        { nama: "Elf Customer Jobs", id: "Elf milik Santa membawa mobil Natal mereka ke bengkelmu dan membayar dengan Candy Canes.", en: "Santa's elves bring their Christmas cars to your shop and pay in Candy Canes." },
+        { nama: "Holiday Pass", id: "15 tier di stall Santa, dibuka dengan Candy Canes. Isinya cash, Christmas Aero Discs, Winter Carbon Bucket Seats, tiga kali buka Christmas Auction Garage gratis, dan 2026 Christmas Light Kit di akhir.", en: "15 tiers at Santa's stall, unlocked with Candy Canes: cash, Christmas Aero Discs, Winter Carbon Bucket Seats, three free Christmas Auction Garage opens, and a 2026 Christmas Light Kit at the end." },
+        { nama: "Christmas Junkyard", id: "Sekitar tiap 2 jam junkyard berubah selama 10 menit, dan mobilnya dijual dengan Candy Canes. Mobil langka 2x lebih mungkin muncul, dan separuhnya berwarna Natal.", en: "About every 2 hours the junkyard changes for 10 minutes, and its cars sell for Candy Canes. Rare cars are 2x as likely, and half of them wear a Christmas color." },
+        { nama: "Candy Cane Buyer", id: "Pembeli mobil Natalmu. Mobil dari Christmas Junkyard hanya bisa dijual di sini.", en: "Buys your Christmas cars. Cars from a Christmas lot can only be sold here." },
+        { nama: "Candy Cane Leaderboard", id: "250 teratas saat event berakhir mendapat Christmas Go-Kart. Skornya direset 22 Desember, dan hasil Christmas Auction Garage tidak dihitung lagi.", en: "The top 250 when the event ends win the Christmas Go-Kart. Scores were reset on 22 December, and the Christmas Auction Garage no longer counts." },
+        { nama: "2026 Christmas Light Kit", id: "Lampu hias yang dipasang seperti body kit dan menaikkan nilai mobil. Sekali terpasang, hanya cocok di mobil itu.", en: "String lights that work like a body kit and raise your car's value. Once they are on a car, they only fit that car." },
+      ],
+    },
     {
       judul: t("Mesin yang cocok untuk tiap mobil", "Which engines fit each car"),
       ket: t("Tabel resmi developer, 29 Oktober, ditambah mesin rotary dari update 7 Desember. Mobil yang rilis sesudahnya belum ada di tabel itu.", "The developer's own table from 29 October, plus the rotary engine from the 7 December update. Cars released later are not in it yet."),
@@ -71,10 +89,13 @@ export default {
       judul: t("Mobil langka dan tempat mencarinya", "Rare cars and where to find them"),
       ket: t("Mobil yang ditambahkan sejak November, dari pengumuman update.", "Cars added since November, from the update announcements."),
       baris: [
+        { nama: "Avelin Vektor GT & GT Aero", id: "SUPER RARE sejak 22 Desember. Dua supercar 2007 dengan mesin 5.4L V8. GT Aero adalah hadiah paling langka di Christmas Auction Garage.", en: "SUPER RARE, added on 22 December. Two 2007 supercars with a 5.4L V8. The GT Aero is the rarest prize in the Christmas Auction Garage." },
+        { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM." },
+        { nama: "Avelin Vektor Speedster", id: "Hanya di Store untuk waktu terbatas. Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang senada.", en: "Only in the Store, for a limited time. A 2009 supercar with no roof, in 4 colorways with a matching helmet." },
         { nama: "Tahara Tracer", id: "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.", en: "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors." },
         { nama: "Nisho Zenith Apex-R", id: "Junkyard dan Auction Garage. Versi Apex-R NSM SUPER RARE.", en: "Junkyard and Auction Garages. The Apex-R NSM version is SUPER RARE." },
         { nama: "Hoshin Pei", id: "Junkyard dan Auction Garage. Truk kei mungil berlabel RARE.", en: "Junkyard and Auction Garage. A tiny kei truck labelled RARE." },
-        { nama: "Varenza Prisma Evoluzione", id: "Junkyard dan Auction Garage, SUPER RARE. Versi GT-S hanya dijual di Store sampai 12 Desember.", en: "Junkyard and Auction Garages, SUPER RARE. The GT-S version was only in the Store until 12 December." },
+        { nama: "Varenza Prisma Evoluzione", id: "Junkyard dan Auction Garage, SUPER RARE. Versi GT-S hanya dijual di Store sampai 12 Desember. Sejak 22 Desember keduanya bawaan turbo dan all-wheel drive.", en: "Junkyard and Auction Garages, SUPER RARE. The GT-S version was only in the Store until 12 December. Since 22 December both come turbocharged with all-wheel drive." },
         { nama: "Nisho Revela S", id: "Junkyard dan auction. Coupe turbo yang gampang drift.", en: "Junkyard and auctions. A turbo coupe that loves to slide." },
         { nama: "Venom & Venom ATK", id: "Junkyard dan auction. Keduanya memakai 8.4L V10, dan ATK lebih langka.", en: "Junkyard and auctions. Both run an 8.4L V10, and the ATK is rarer." },
         { nama: "Serpent", id: "Special Drop: Venom ATK rakitan penuh yang sangat langka, hanya 2 warna.", en: "A Special Drop: a very rare, fully built Venom ATK in only 2 colors." },
@@ -112,12 +133,13 @@ export default {
     },
     {
       judul: t("Uang tambahan dan mobil murah", "Extra cash and cheap cars"),
-      ket: t("Dari pengumuman resmi, 29 Oktober sampai 7 Desember.", "From the official announcements, 29 October to 7 December."),
+      ket: t("Dari pengumuman resmi, 29 Oktober sampai 22 Desember.", "From the official announcements, 29 October to 22 December."),
       baris: [
         { nama: t("Hadiah grup", "Group reward"), id: "$5,000 sekali saja. Gabung grup Roblox Wrench Work lewat papan update di junkyard.", en: "$5,000, one time. Join the Wrench Work Roblox group at the updates board in the junkyard." },
         { nama: t("Mobil pelanggan", "Customer cars"), id: "Bagian mesin yang hilang atau hancur gratis dipesan. Bagian itu hanya cocok di mobil tersebut.", en: "Missing or scrapped engine parts are free to order. They only fit that car." },
         { nama: t("Jual bagian mobil", "Selling parts"), id: "Jual ke Parts Clerk di toko suku cadang. Makin bagus kondisinya, makin mahal.", en: "Sell to the Parts Clerk at the parts store. Better condition pays more." },
         { nama: "Junkyard", id: "Isinya berganti tiap 10 menit, sebelumnya 12 menit. Mobil langka diumumkan di chat.", en: "It refreshes every 10 minutes, down from 12. Rare cars are announced in chat." },
+        { nama: t("Harga di dealer", "Dealer prices"), id: "Mobil yang velgnya tidak lengkap dibayar lebih murah. Mobil dengan aksesori Natal dibayar lebih mahal.", en: "The dealer pays less for a car with missing wheels and more for Christmas extras." },
         { nama: "Tow Deals", id: "Mobil berlabel Needs a Tow lebih murah, tapi hanya untuk pemilik truk derek. Mobilnya tidak bisa menyala dan perlu lebih banyak perbaikan.", en: "Cars marked Needs a Tow are cheaper, but only for tow truck owners. They do not start and need more fixing." },
         { nama: "Premium Auction Garage", id: "$125,000 untuk satu mobil acak. Peluangnya ditampilkan saat mobilnya dibuka.", en: "$125,000 for a random car. The odds are shown when the car is revealed." },
       ],
@@ -127,8 +149,8 @@ export default {
       ket: t("Tekan Y untuk membuka map penuh, memasang rute GPS, atau teleport ke toko.", "Press Y to open the full map, set a GPS route or teleport to the shops."),
       baris: [
         { nama: "Performance Shop", id: "Turbo, supercharger, dan mesin billet. Ada Tuning Bay, Suspension Bay, Dyno untuk mengukur tenaga, dan rak Featured yang berganti tiap 24 jam.", en: "Turbos, superchargers and billet engine parts. It has a Tuning Bay, a Suspension Bay, a Dyno to measure power, and Featured stands that change every 24 hours." },
-        { nama: "Wheel Store", id: "Velg, warna velg, dan ukuran ban. Rak Limited berganti tiap 24 jam.", en: "Rims, rim colors and tire sizes. The Limited shelf changes every 24 hours." },
-        { nama: "Paint Booth", id: "Cat bodi, velg, dan interior dengan preview. Warna pabrik yang langka akan hilang kalau ditimpa, dan gamenya memberi peringatan dulu.", en: "Paint the body, rims and interior with a live preview. Rare factory colors are lost if you paint over them, and the game warns you first." },
+        { nama: "Wheel Store", id: "Velg, warna velg, ukuran ban, dan Snow Tires. Rak Limited berganti tiap 24 jam.", en: "Rims, rim colors, tire sizes and Snow Tires. The Limited shelf changes every 24 hours." },
+        { nama: "Paint Booth", id: "Cat bodi, velg, interior, dan kursi aftermarket dengan preview. Warna pabrik yang langka akan hilang kalau ditimpa, dan gamenya memberi peringatan dulu.", en: "Paint the body, rims, interior and aftermarket seats with a live preview. Rare factory colors are lost if you paint over them, and the game warns you first." },
         { nama: "Car Wash", id: "$25 untuk 1 menit. Pakai Foam dulu, lalu semprot. Sisa waktunya dikembalikan.", en: "$25 for 1 minute. Cover the car in Foam, then spray it off. Unused time is refunded." },
         { nama: "Drag Strip", id: "Di loading dock, sendirian atau lawan teman. Hasilnya reaction time, ET, dan trap speed.", en: "At the loading dock, solo or against a friend. You get your reaction time, ET and trap speed." },
         { nama: "Roll Race", id: "Balapan setengah mil di jembatan pelabuhan, mulai dari 30 atau 60 mph. Bisa lawan bot.", en: "A half-mile race down the harbor bridge from a 30 or 60 mph roll. You can race a bot." },
@@ -142,6 +164,7 @@ export default {
       judul: t("Tombol yang jarang diketahui", "Controls worth knowing"),
       ket: t("Dari update log, November dan Desember.", "From the update logs, November and December."),
       baris: [
+        { nama: "Phone", id: "Q, atau N saat menyetir. Isinya peluang junkyard, daftar job, petunjuk arah, daftar server, dan tune dari Handheld Tuner.", en: "Q, or N while you drive. It shows junkyard odds, jobs, directions and servers, and flashes Handheld Tuner tunes." },
         { nama: t("Klakson", "Horn"), id: "H", en: "H" },
         { nama: "Drag Parachute", id: "V, di atas 40 mph. Parasutnya $1,450 di Performance Shop.", en: "V, above 40 mph. The parachute is $1,450 at the Performance Shop." },
         { nama: "Burnout", id: "Matikan TCS, lalu tahan rem tangan dan gas. Bisa di mobil RWD dan FWD.", en: "Turn TCS off, then hold the handbrake and gas. Works on RWD and FWD cars." },
@@ -155,13 +178,13 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode Mechanic Legends berikutnya?", "Developer menjanjikan kode Candy Cane saat Winter Event rilis. Kode sebelumnya biasanya muncul bersama update atau saat update terlambat, jadi cek lagi setelah ada update baru."],
-      en: ["When is the next Mechanic Legends code?", "The developer promised a Candy Cane code when the Winter Event is out. Earlier codes usually came with an update, or when one ran late, so check back after each new update."],
+      id: ["Kapan kode Mechanic Legends berikutnya?", "Belum ada tanggalnya. Yang terbaru CANDYCANE dan TheBestGift, rilis bersama update Natal 22 Desember. Kode baru biasanya muncul bersama update atau saat update terlambat, jadi cek lagi setelah ada update baru."],
+      en: ["When is the next Mechanic Legends code?", "No date has been announced. The latest are CANDYCANE and TheBestGift, released with the Christmas update on 22 December. New codes usually come with an update, or when one ran late, so check back after each new update."],
     },
     {
       soal: "kode",
-      id: ["Kenapa kode seperti LAUNCH atau 30KLIKES ditolak?", "Kode itu tidak ada di daftar resmi developer. Daftarnya hanya memuat 7 kode, semuanya sudah mati: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis, dan delaylegends."],
-      en: ["Why are codes like LAUNCH or 30KLIKES rejected?", "They are not on the developer's official list. It only has 7 codes, all inactive now: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis and delaylegends."],
+      id: ["Kenapa kode seperti LAUNCH atau 30KLIKES ditolak?", "Kode itu tidak pernah diumumkan developer. Selain CANDYCANE dan TheBestGift, daftar resminya hanya memuat 7 kode yang semuanya sudah mati: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis, dan delaylegends."],
+      en: ["Why are codes like LAUNCH or 30KLIKES rejected?", "The developer never announced them. Besides CANDYCANE and TheBestGift, the official list only has 7 codes, all inactive now: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis and delaylegends."],
     },
     {
       id: ["Apakah junkyard di VIP server lebih jelek?", "Hanya untuk mobil gelombang pertama. Developer menurunkan peluangnya 15% di VIP server supaya pemain tidak keluar masuk server demi mobil baru. Gelombang pertama itu berganti lebih cepat, yaitu 6 menit, dan sesudahnya peluangnya sama dengan server biasa."],
@@ -179,13 +202,21 @@ export default {
     en: ["Summarised from the announcements on the", "official Mechanic Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-22T11:03:35Z", besar: true, kode: ["CANDYCANE", "TheBestGift"],
+      gambar: gbr("christmas", 432, "Gambar resmi Christmas Event Mechanic Legends", "Official artwork for the Mechanic Legends Christmas Event"),
+      id: ["Christmas Update", "Event Natal dengan Candy Canes, empat mobil baru, dan Phone di dalam game."],
+      en: ["Christmas Update", "A Christmas event with Candy Canes, four new cars and an in-game Phone."],
+      rincian: {
+        id: ["Candy Canes: dari Christmas Tree Run dan Elf Customer Jobs", "Holiday Pass: 15 tier di stall Santa", "Christmas Junkyard: sekitar tiap 2 jam, selama 10 menit", "Mobil: Avelin Vektor GT, GT Aero, Takumi Tenrai, dan Avelin Vektor Speedster", "Phone: tekan Q, atau N saat menyetir. Marketplace menyusul", "Prisma Evoluzione dan GT-S: kini turbo dan all-wheel drive, gratis untuk yang masih memakai suku cadang bawaan", "Reizan S320: berganti nama jadi Takumi S320", "Jatuh ke bawah map: kamu dikembalikan ke jalan terdekat, masih di dalam mobil"],
+        en: ["Candy Canes: from Christmas Tree Runs and Elf Customer Jobs", "Holiday Pass: 15 tiers at Santa's stall", "Christmas Junkyard: about every 2 hours, for 10 minutes", "Cars: Avelin Vektor GT, GT Aero, Takumi Tenrai and Avelin Vektor Speedster", "Phone: press Q, or N while you drive. Marketplace is coming soon", "Prisma Evoluzione and GT-S: now turbocharged with all-wheel drive, free of charge if yours still has its stock parts", "Reizan S320: now called the Takumi S320", "Falling under the map: you are put back on the nearest road, still in your car"],
+      } },
     { waktu: "2026-12-20T00:06:00Z", kode: [],
       gambar: gbr("winter", 432, "Gambar resmi Winter Event Mechanic Legends", "Official artwork for the Mechanic Legends Winter Event"),
-      id: ["Winter Event diumumkan, lalu tertunda", "Update terbesar mereka sejauh ini. Pada 21 Desember developer masih mengerjakannya."],
-      en: ["Winter Event announced, then delayed", "Their biggest update so far. On 21 December the developer was still working on it."],
+      id: ["Winter Event diumumkan, lalu tertunda", "Disebut sebagai update terbesar mereka sejauh ini. Rilisnya mundur dari 20 ke 22 Desember."],
+      en: ["Winter Event announced, then delayed", "Announced as their biggest update so far. The release slipped from 20 to 22 December."],
       rincian: {
-        id: ["Salju: menutupi seluruh map", "Kendaraan: 6 yang baru, dengan cara mendapatkan yang baru juga", "Index: salah satu fitur yang paling banyak diminta", "Candy Cane: mata uang event, dan akan ada kodenya"],
-        en: ["Snow: covers the whole map", "Vehicles: 6 new ones, with new ways to get them", "Index: one of the most requested features", "Candy Canes: the event currency, with a code to come"],
+        id: ["Salju: menutupi seluruh map", "Kendaraan: 6 yang baru, dengan cara mendapatkan yang baru juga", "Index: salah satu fitur yang paling banyak diminta", "Candy Cane: mata uang event"],
+        en: ["Snow: covers the whole map", "Vehicles: 6 new ones, with new ways to get them", "Index: one of the most requested features", "Candy Canes: the event currency"],
       } },
     { waktu: "2026-12-13T03:10:00Z", besar: true, kode: ["ROLLRACE"],
       gambar: gbr("car-wash", 432, "Mencuci mobil di Car Wash, gambar dari developer", "Washing a car at the Car Wash, picture from the developer"),

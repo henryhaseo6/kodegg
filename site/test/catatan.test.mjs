@@ -348,16 +348,16 @@ test("Project Bikelife: 26 kode resmi, 25 di antaranya ada di riwayat update, cu
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
-test("Mechanic Legends: 7 kode resmi semuanya mati menurut daftar developer, 5 yang pernah diumumkan ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
+test("Mechanic Legends: 2 kode update Natal aktif, 7 kode lama mati menurut daftar developer, yang pernah diumumkan ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord, batasSemuaMati } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "mechanic-legends-wffi", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
   const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 7);
+  assert.equal(resmi.length, 9);
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.filter((k) => !["delaylegends", "newupdatewhodis"].includes(k)).sort());
-  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T00:00:00Z"), manual });
-  assert.equal(aktif.get(id)?.length ?? 0, 0);
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T12:00:00Z"), manual });
+  assert.deepEqual(aktif.get(id).map((k) => [k.code, k.reward]), [["CANDYCANE", "2,500 Candy Canes"], ["TheBestGift", "$40,000 CASH"]]);
   assert.equal(mati.length, 7);
   assert.equal(batasSemuaMati({ platform: "roblox", manual }).get(id), Date.parse("2026-12-21T10:51:35Z"), "kode Den yang lebih tua ikut mati, kode Winter Event tidak");
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
