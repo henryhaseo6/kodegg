@@ -50120,7 +50120,7 @@
   "storages": {
    "tulis": "storages",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-20",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "weird": {
@@ -114979,6 +114979,13 @@
    "pertama": 1797901561953,
    "terakhir": "2026-12-22",
    "sudahPunya": true
+  }
+ },
+ "anime-girl-card-farm": {
+  "girls": {
+   "tulis": "Girls",
+   "pertama": 1797963138827,
+   "terakhir": "2026-12-22"
   }
  }
 }

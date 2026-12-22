@@ -1,5 +1,30 @@
 {
-  "generatedAt": "2026-12-22T17:22:40.078Z",
+  "generatedAt": "2026-12-22T18:01:51.195Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "half-punch",
+      "count": 2,
+      "fresh": [
+        {
+          "code": "100MVISITS",
+          "reward": "Double Earned Tokens x3"
+        },
+        {
+          "code": "GWENISTHEGOAT",
+          "reward": "Ultra Token x1"
+        }
+      ]
+    },
+    {
+      "game": "anime-girl-card-farm",
+      "count": 3,
+      "fresh": [
+        {
+          "code": "COMMUNITY",
+          "reward": "Aurora x1, Grade Tokens x10, Trait Tokens x10"
+        }
+      ]
+    }
+  ]
 }

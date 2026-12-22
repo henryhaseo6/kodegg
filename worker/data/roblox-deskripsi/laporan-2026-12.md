@@ -3825,3 +3825,15 @@ Versi 2026-12-22 17:22 UTC · berubah +1/−1 baris
 Kode:
 - **PARKIRLIAR** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-22 18:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · Anime Girl Card Farm — ada di ARSIP (expired) di sumber → tidak tampil
+
+### Anime Girl Card Farm · 319 pemain · [deskripsi](https://www.roblox.com/games/100148885983929/)
+Versi 2026-12-22 18:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — hadiah: FREE rewards — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: Hadiah hanya ditulis umum sebagai 'FREE rewards' sehingga hanya kode yang diambil; hadiah tetap dicatat karena disebut langsung di kalimat kode.
+
