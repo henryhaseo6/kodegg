@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:31:55.225Z",
+ "updatedAt": "2026-12-22T15:12:07.551Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4464,6 +4464,37 @@
   ],
   "trench-decay": [
    {
+    "id": "1584947107100627197",
+    "waktu": "2026-12-22T14:41:07.436Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584943878367215786",
+    "jenis": "event",
+    "kode": [
+     "VERFALLOPENTEST"
+    ],
+    "judul": {
+     "id": "Open playtest Verfall 2.0",
+     "en": "Verfall 2.0 open playtest"
+    },
+    "isi": {
+     "id": "Open playtest pertama Verfall 2.0 dimulai pada 22 Desember 2026 pukul 15:00 UTC, dan The Brazier bisa langsung dipakai di story maupun Campaign Mode.",
+     "en": "The first open playtest of Verfall 2.0 starts on 22 December 2026 at 15:00 UTC, and The Brazier can be used right away in both story and Campaign Mode."
+    },
+    "rincian": {
+     "id": [
+      "Host lobby: hanya 300 orang pertama yang memakai kode yang bisa membuat lobby",
+      "Join: semua pemain boleh masuk ke lobby tanpa kode",
+      "The Brazier: senjata flamethrower pertama yang asli, terbuka lebih awal di story dan Campaign Mode",
+      "Cara membuka: tukarkan kode seperti biasa, lalu di menu War Table klik tombol tiga garis untuk membuka story mode dan membuat lobby"
+     ],
+     "en": [
+      "Hosting: only the first 300 people to use the code can create a lobby",
+      "Joining: any player can join a lobby without a code",
+      "The Brazier: the first real flamethrower weapon, unlocked early in story and Campaign Mode",
+      "How to unlock: redeem the code as usual, then in the War Table menu click the three stacked lines button to open story mode and create lobbies"
+     ]
+    }
+   },
+   {
     "id": "1584457190289313854",
     "waktu": "2026-12-21T06:26:12.359Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584456940321251452",
@@ -5517,7 +5548,16 @@
   "1584934351613988935": "f0fecb9ceaaa",
   "1584935099844136991": "bf6fae425ab9",
   "1584940459107688541": "a0c41e81cb96",
-  "1584940322541150239": "afeb50d9f37a"
+  "1584940322541150239": "afeb50d9f37a",
+  "1584951430127689860": "633b22cc6457",
+  "1584951430702174268": "3376814d8924",
+  "1584947324038291596": "424ed8cff98f",
+  "1584947796547608720": "9c20fa696f49",
+  "1584947550505410673": "97d37c440a73",
+  "1584947107100627197": "8d299c97441e",
+  "1584948936370819237": "e5fe09537536",
+  "1584950054953820323": "4dd113507e0a",
+  "1584950382910513375": "fa7de7b5e3b7"
  },
  "ditahan": []
 }
