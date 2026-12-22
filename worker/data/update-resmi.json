@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T03:21:39.341Z",
+ "updatedAt": "2026-12-22T03:31:42.891Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1772,6 +1772,32 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1584773245708542143",
+    "waktu": "2026-12-22T03:14:56.918Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1584771196698755083",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan Mobile",
+     "en": "Mobile Fixes"
+    },
+    "isi": {
+     "id": "Beberapa tampilan di camp dan lobby untuk pemain HP dibenahi, termasuk tombol jump yang dikecilkan dan UI lobby yang lebih kecil.",
+     "en": "Several camp and lobby screens were fixed for mobile players, including a smaller jump button and a smaller lobby UI."
+    },
+    "rincian": {
+     "id": [
+      "Camp: attribute points dan boon card tidak lagi menutupi move stick",
+      "Chat: tidak lagi menutupi Trader dan Leave di camp",
+      "Lobby: jump button lebih kecil, dan UI lobby sedikit lebih kecil di HP"
+     ],
+     "en": [
+      "Camp: attribute points and boon cards no longer cover the move stick",
+      "Chat: it no longer covers Trader and Leave at camp",
+      "Lobby: the jump button is smaller, and the lobby UI is a bit smaller on phones"
+     ]
+    }
+   },
    {
     "id": "1584707145315550000",
     "waktu": "2026-12-21T23:00:25.878Z",
@@ -5087,6 +5113,8 @@
   "1584770770561933317": "9aaa37097aab",
   "1584769481601712169": "ff3c49cc616c",
   "1584769616750845957": "9bbfaa99305c",
-  "1584769686459912323": "375f56e29b01"
+  "1584769686459912323": "375f56e29b01",
+  "1584775092917768326": "cb28107efb64",
+  "1584773245708542143": "1351701eb824"
  }
 }
