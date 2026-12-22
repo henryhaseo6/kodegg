@@ -170,7 +170,7 @@ export default {
       "The version 1.6 schedule, the 90-roll guarantee, materials for Nitsa, when new codes appear, City Tycoon and café staff.",
     ),
   },
-  diperbarui: "2026-12-22T09:51:55Z",
+  diperbarui: "2026-12-22T10:03:33Z",
   gambarAtas: { src: "/assets/catatan/nte-atas.webp", besar: "/assets/catatan/nte-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Hotta Studio",
   ringkas: t(
@@ -263,10 +263,10 @@ export default {
       baris: [
         { nama: "Circle Gifts", id: "10 Solid Dice dari 7 hari login: 1, 1, 2, 1, 1, 1, lalu 3.", en: "10 Solid Dice from 7 days of logging in: 1, 1, 2, 1, 1, 1, then 3." },
         { nama: "Stamina Recharge", id: "28 Desember sampai 11 Januari, jam server. City Stamina bernilai dobel di kegiatan Hethereau Hobbies.", en: "28 December to 11 January, server time. City Stamina counts double in Hethereau Hobbies activities." },
-        { nama: "Anomaly Rumble", id: "23 Desember sampai 3 Februari. Hadiahnya Annulith, Fons, Fabricated Dice, dan Elite Hunter Guide.", en: "23 December to 2 February. It gives Annulith, Fons, Fabricated Dice and Elite Hunter Guides." },
-        { nama: "Shadows of the Past", id: "23 Desember sampai 3 Februari. Event bertarung yang mengulang musuh lama.", en: "23 December to 2 February. A combat event that brings back past enemies." },
+        { nama: "Anomaly Rumble", id: "23 Desember sampai 3 Februari. Kumpulkan Dazzling Card, lalu tukar di Event Shop dengan Annulith, Fabricated Dice, Fons, Floe Cinema Ticket, Elite Hunter Guide, dan Chaotic Dye. Menang satu challenge match memberi title Apex Hunter.", en: "23 December to 2 February. Earn Dazzling Cards and trade them in the Event Shop for Annulith, Fabricated Dice, Fons, Floe Cinema Tickets, Elite Hunter Guides and Chaotic Dye. Winning one challenge match unlocks the title Apex Hunter." },
+        { nama: "Shadows of the Past", id: "23 Desember sampai 3 Februari. Event bertarung yang mengulang musuh lama. Hadiahnya Annulith, Floe Cinema Ticket, Fons, Elite Hunter Guide, dan Chaotic Dye.", en: "23 December to 2 February. A combat event that brings back past enemies. It gives Annulith, Floe Cinema Tickets, Fons, Elite Hunter Guides and Chaotic Dye." },
         { nama: "Camp & Roam Mystery Boxes", id: "23 Desember sampai 3 Februari. Dibuka dengan Fons atau Annulith, dan harganya naik tiap kotak. Semuanya ada 15 kotak, termasuk kendaraan OFFLINE dan Miracle Float.", en: "23 December to 2 February. Opened with Fons or Annulith, and each box costs more than the last. There are 15 in total, including the OFFLINE and Miracle Float vehicles." },
-        { nama: "Zero's Companion - Pukaland Edition", id: "31 Desember sampai 3 Februari. Selesaikan Companion Quest, lalu klaim hadiahnya di Zero's Companion, Target Rewards.", en: "30 December to 2 February. Complete Companion Quests, then claim the rewards under Zero's Companion, Target Rewards." },
+        { nama: "Zero's Companion - Pukaland Edition", id: "31 Desember sampai 3 Februari. Selesaikan Companion Quest, lalu klaim hadiahnya di Zero's Companion, Target Rewards: Annulith, Fons, Elite Hunter Guide, Colorless Dye, dan Beetle Coin.", en: "30 December to 2 February. Complete Companion Quests, then claim the rewards under Zero's Companion, Target Rewards: Annulith, Fons, Elite Hunter Guides, Colorless Dye and Beetle Coins." },
         { nama: "Muted Circle", id: "31 Desember sampai 14 Januari, jam server. Special Route berikutnya di Beyond the Rails, sesudah Heartforge Circle.", en: "31 December to 14 January, server time. The next Special Route in Beyond the Rails, after Heartforge Circle." },
         { nama: "Dvořák Super Cup", id: "13 Januari sampai 3 Februari. Balap sepeda.", en: "13 January to 2 February. A bicycle race." },
         { nama: "Pixel Surge", id: "18 sampai 25 Januari, jam server. Hadiah dobel saat memakai Character Pixel di empat tempat farming, termasuk Bubble Can Factory dan Rabbit Hole.", en: "18 to 25 January, server time. Double rewards for spending Character Pixels in four farming spots, including Bubble Can Factory and Rabbit Hole." },
