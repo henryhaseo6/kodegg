@@ -2,6 +2,7 @@
 // #builds di Discord resminya (disalin pemilik situs 19 Des 2026). Build ditulis pemain, bukan developer:
 // disebut nama penulisnya, dan angkanya dihitung dari ke-22 utas itu. Sebagian ditulis sebelum patch 16 Des
 // 2026. Nama class, skill, boon, dan item verbatim. Tak ada yang diuji di dalam game.
+// 22 Des 2026: angka Christmas Update dari empat pesan #updates; semua build di atas lebih tua dari update itu.
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -15,24 +16,31 @@ export default {
       en: "Stats, races, gear and skill order for each class, drawn from 22 player builds on the official Discord.",
     },
   },
-  diperbarui: "2026-12-20T18:50:00Z",
+  diperbarui: "2026-12-22T04:12:00Z",
   ringkas: {
-    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer membagikan sembilan kode di minggu pertamanya. Yang berbatas waktu cuma bertahan 2 jam sampai 4 hari, jadi tukar kode baru secepatnya.",
-    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer shared nine codes in the first week. The time-limited ones only lasted between 2 hours and 4 days, so redeem new codes quickly.",
+    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan sebelas kode sampai Christmas Update. Yang berbatas waktu cuma bertahan 2 jam sampai 4 hari, jadi tukar kode baru secepatnya.",
+    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared eleven codes by the Christmas Update. The time-limited ones only lasted between 2 hours and 4 days, so redeem new codes quickly.",
   },
   mendatang: [
     {
       sampai: "2027-01-04T23:00:00Z",
-      id: ["Event Natal, 22 Desember sampai 5 Januari", "Menurut jadwal resminya di Roblox, event ini mulai 22 Desember pukul 06.00 WIB dan berakhir 5 Januari pukul 06.00 WIB, dengan konten khusus musim liburan. Developer juga bilang subclass Devourer akan dirombak sebagian di update 21 Desember."],
-      en: ["Christmas event, 21 December to 4 January", "The official Roblox schedule has it starting on 21 December at 23:00 UTC and ending on 4 January at 23:00 UTC, with content exclusive to the holiday season. The developer also said the Devourer subclass is getting a partial rework in the 21 December update."],
+      id: ["Event Natal, sampai 5 Januari", "Berjalan sejak 22 Desember. Menurut jadwal resminya di Roblox, event ini berakhir 5 Januari pukul 06.00 WIB. Mulai dengan bicara ke Lucien di lobby."],
+      en: ["Christmas event, until 4 January", "Running since 21 December. The official Roblox schedule has it ending on 4 January at 23:00 UTC. Start by talking to Lucien in the lobby."],
+    },
+    {
+      sampai: "2027-01-11T23:59:00Z",
+      id: ["Jadescale dan Yulestag, sampai 11 Januari", "Dua varian ras langka ini cuma tersedia sampai tanggal itu: Jadescale untuk Wyrmkin dan Yulestag untuk Cerythian. Developer tidak menyebut jamnya."],
+      en: ["Jadescale and Yulestag, until 11 January", "These two rare race variants are only available until that date: Jadescale for Wyrmkin and Yulestag for Cerythian. The developer did not give a time."],
     },
     {
       sampai: "2026-12-26T00:00:00Z",
-      id: ["Kode berikutnya di 25 ribu like", "Sejak rilis, kode baru keluar setiap target like tercapai: 5K, 8K, 12K, 16K, lalu 20K pada 20 Desember dini hari WIB."],
-      en: ["Next code at 25K likes", "Since launch, a new code has come out at every like goal: 5K, 8K, 12K, 16K, then 20K on 19 December."],
+      id: ["Kode berikutnya di 35 ribu like", "Developer menjanjikannya waktu membagikan 25KLIKES. Pada 22 Desember jumlahnya sudah lewat 34 ribu, jadi tinggal sedikit lagi."],
+      en: ["Next code at 35K likes", "The developer promised it when sharing 25KLIKES. On 22 December the game had passed 34K likes, so it is close."],
     },
   ],
   ejaan: [
+    { kode: "GRIMSMAS", id: "GRIM lalu SMAS, bukan XMAS", en: "GRIM, then SMAS, not XMAS" },
+    { kode: "25KLIKES", id: "angka 25, huruf K, lalu LIKES", en: "the number 25, the letter K, then LIKES" },
     { kode: "20KLIKES", id: "angka 20, huruf K, lalu LIKES", en: "the number 20, the letter K, then LIKES" },
     { kode: "16KLIKES", id: "angka 16, huruf K, lalu LIKES", en: "the number 16, the letter K, then LIKES" },
     { kode: "1MVISITS", id: "diawali angka 1, bukan huruf I. Versi lamanya, 1MLIKES, salah ketik dan sudah diganti", en: "starts with the number 1, not the letter I. The earlier 1MLIKES was a typo and has been replaced" },
@@ -63,9 +71,9 @@ export default {
     },
     {
       judul: { id: "Ras yang paling sering disarankan", en: "Most recommended races" },
-      ket: { id: "Dihitung dari 22 build. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds. Several authors say race matters little until high Dread." },
+      ket: { id: "Dihitung dari 22 build yang ditulis sebelum Christmas Update. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds written before the Christmas Update. Several authors say race matters little until high Dread." },
       baris: [
-        { nama: "Kitsune", id: "11 build. Punya skill penyembuh dan pengurang damage, jadi cocok untuk hampir semua class. Tidak cocok untuk Soulwarden.", en: "11 builds. It brings a heal and damage reduction, so it suits almost every class. It does not work with Soulwarden." },
+        { nama: "Kitsune", id: "11 build. Punya skill penyembuh dan pengurang damage, jadi cocok untuk hampir semua class. Tidak cocok untuk Soulwarden. Sejak Christmas Update, Moon Veil menyembuhkan 5% max HP dan tidak bisa diperkuat lagi.", en: "11 builds. It brings a heal and damage reduction, so it suits almost every class. It does not work with Soulwarden. Since the Christmas Update, Moon Veil heals 5% of max health and nothing can boost it anymore." },
         { nama: "Hellsworn", id: "8 build, terutama untuk class penyerang: Berserker, Ranger, Rogue, dan Stormslinger.", en: "8 builds, mostly for attackers: Berserker, Ranger, Rogue and Stormslinger." },
         { nama: "Runemend", id: "5 build. Varian Runeborn yang menyembuhkan, dipilih Priest, Paladin, dan Bard.", en: "5 builds. A healing Runeborn variant picked by Priest, Paladin and Bard." },
         { nama: "Corvin", id: "5 build, untuk Rogue, Ranger, Mistwalker, dan Stormslinger. Varian Goose paling sering disebut.", en: "5 builds, for Rogue, Ranger, Mistwalker and Stormslinger. The Goose variant is named most." },
@@ -74,38 +82,55 @@ export default {
     },
     {
       judul: { id: "Gear yang paling sering disarankan", en: "Most recommended gear" },
-      ket: { id: "Angkanya jumlah build yang menyebut item itu, dari 22 build.", en: "The number is how many of the 22 builds name the item." },
+      ket: { id: "Angkanya jumlah build yang menyebut item itu, dari 22 build yang ditulis sebelum Christmas Update.", en: "The number is how many of the 22 builds name the item. All were written before the Christmas Update." },
       baris: [
         { nama: { id: "Sepatu", en: "Boots" }, id: "Sepatu Delver, 14 build dari hampir semua class.", en: "Delver boots, 14 builds across almost every class." },
         { nama: { id: "Anting", en: "Earrings" }, id: "Nightshade 13 build dan Alphafang 10 build untuk penyerang. Veinglass 8 build untuk tank dan support. Iron Studs dipakai di awal.", en: "Nightshade in 13 builds and Alphafang in 10 for attackers. Veinglass in 8 for tanks and supports. Iron Studs are the early pick." },
-        { nama: { id: "Cincin", en: "Rings" }, id: "Emerald Ring 13 build, biasanya dua sekaligus. Twinroot Ring 5 build untuk tank dan support.", en: "Emerald Ring in 13 builds, usually two of them. Twinroot Ring in 5 for tanks and supports." },
+        { nama: { id: "Cincin", en: "Rings" }, id: "Emerald Ring 13 build, biasanya dua sekaligus. Twinroot Ring 5 build untuk tank dan support, tapi sejak Christmas Update cincin ini memberi ward dan tidak lagi membagi penyembuhan.", en: "Emerald Ring in 13 builds, usually two of them. Twinroot Ring in 5 for tanks and supports, but since the Christmas Update it gives a ward and no longer shares healing." },
         { nama: { id: "Kalung", en: "Necklace" }, id: "Hollowheart Charm 11 build untuk lifesteal. Deepvein Pendant 7 build untuk HP.", en: "Hollowheart Charm in 11 builds for lifesteal. Deepvein Pendant in 7 for HP." },
         { nama: { id: "Sabuk", en: "Belt" }, id: "Orehide Girdle 11 build dan Plunderer's Purse 9 build. Tank memakai Wardstone Talisman.", en: "Orehide Girdle in 11 builds and Plunderer's Purse in 9. Tanks use the Wardstone Talisman." },
         { nama: { id: "Punggung", en: "Back" }, id: "Packleader's Cloak 10 build, terutama kalau sudah punya Alphafang karena memberi bonus set.", en: "Packleader's Cloak in 10 builds, especially with Alphafang, since the two give a set bonus." },
-        { nama: "Dread Relic", id: "Vow Ring 9 build. Kalau tidak dapat, Crown of Thorns 5 build.", en: "Vow Ring in 9 builds. Failing that, Crown of Thorns in 5." },
+        { nama: "Dread Relic", id: "Vow Ring 9 build. Kalau tidak dapat, Crown of Thorns 5 build. Dua-duanya dilemahkan di Christmas Update.", en: "Vow Ring in 9 builds. Failing that, Crown of Thorns in 5. Both were weakened in the Christmas Update." },
       ],
     },
     {
       judul: { id: "Boon yang layak diambil", en: "Boons worth taking" },
-      ket: { id: "Boon yang muncul di paling banyak build. Boon khusus class ada di panduan masing-masing penulis di bawah.", en: "The boons that appear in the most builds. Class-specific boons are in each author's guide below." },
+      ket: { id: "Boon yang muncul di paling banyak build sebelum Christmas Update. Boon khusus class ada di panduan masing-masing penulis di bawah.", en: "The boons that appear in the most builds from before the Christmas Update. Class-specific boons are in each author's guide below." },
       baris: [
         { nama: "Thickened Skin", id: "Common, 9 build. Menambah HP, dan disarankan untuk semua peran.", en: "Common, 9 builds. Adds HP and is recommended for every role." },
         { nama: "Encore", id: "Legendary, 8 build. Masuk daftar teratas Wizard, Priest, Paladin, dan Stormslinger.", en: "Legendary, 8 builds. A top pick for Wizard, Priest, Paladin and Stormslinger." },
         { nama: "Wicked Edge", id: "Common, 6 build. Menambah crit damage.", en: "Common, 6 builds. Adds crit damage." },
         { nama: "Opportunist, Riptide, Blightcaller", id: "Rare, masing-masing 5 build. Menurut zutokaka tambahan damage-nya 15%, 15%, dan 10%.", en: "Rare, 5 builds each. According to zutokaka they add 15%, 15% and 10% damage." },
-        { nama: "Font of Life", id: "Legendary, 5 build, semuanya Priest atau Paladin. Memperkuat penyembuhan.", en: "Legendary, 5 builds, all Priest or Paladin. It strengthens healing." },
-        { nama: "Oath of Blood", id: "Oath Shrine, 5 build. Dipakai untuk menutup kebutuhan mana, misalnya oleh Mistwalker.", en: "Oath Shrine, 5 builds. Used to cover mana costs, for example by Mistwalker." },
+        { nama: "Font of Life", id: "Legendary, 5 build, semuanya Priest atau Paladin. Sejak Christmas Update, 30% overhealing dialirkan ke teman yang paling terluka. Sebelumnya boon ini menambah penyembuhan dan ward 25%.", en: "Legendary, 5 builds, all Priest or Paladin. Since the Christmas Update, 30% of overhealing goes to your most wounded ally. Before that, it added 25% to healing and wards." },
+        { nama: "Oath of Blood", id: "Oath Shrine, 5 build. Dulu menukar HP dengan mana. Sejak Christmas Update, tiap kill mengembalikan 15% max mana, tapi Focus memberi 25% lebih sedikit.", en: "Oath Shrine, 5 builds. It used to pay health for mana. Since the Christmas Update, kills restore 15% of your max mana, but Focus gives 25% less." },
+      ],
+    },
+    {
+      judul: { id: "Perubahan angka di Christmas Update", en: "Balance changes in the Christmas Update" },
+      ket: { id: "Dari catatan update resminya, dipilih yang menyentuh build di halaman ini. Angka sebelum panah berlaku sebelum update.", en: "From the official update notes, limited to what touches the builds on this page. The number before the arrow is the old value." },
+      baris: [
+        { nama: "Berserker", id: "Rage terkumpul 25% lebih lambat. Bearsark War-Horn: damage teman +10% → +5%.", en: "Rage builds 25% slower. Bearsark War-Horn: ally damage +10% → +5%." },
+        { nama: "Priest", id: "Twin Aspect: pukulan kedua Radiance 100% → 50% damage. Shared Light 40% → 25%. Kindled Ring sekarang mengurangi biaya Wrath Radiance 5 mana, bukan cooldown-nya.", en: "Twin Aspect: second Radiance hit 100% → 50% damage. Shared Light 40% → 25%. Kindled Ring now makes Wrath Radiance cost 5 less mana instead of cutting its cooldown." },
+        { nama: "Paladin", id: "Hearth Oath 50% → 30%. Dengan Oath of the Dawnblade, setengah stack Holy Flame tersisa sesudah diledakkan. Dengan Twin Edge, Smiting Blow memukul dua kali, masing-masing 75%, di turn kamu ganti stance.", en: "Hearth Oath 50% → 30%. With Oath of the Dawnblade, half of Holy Flame's stacks stay when you detonate it. With Twin Edge, Smiting Blow strikes twice for 75% each on a turn you switch stance." },
+        { nama: "Rogue", id: "Node Execution sekarang menembus ward: Backstab memberi 100% damage lebih ke ward. Oath of the Executioner (Dread 60): Thousand Cuts +25% damage, dan dari Stealth mengeksekusi musuh di bawah 40% HP.", en: "Execution nodes now break wards: Backstab deals 100% more to wards. Oath of the Executioner (Dread 60): Thousand Cuts +25% damage, and it executes below 40% health from Stealth." },
+        { nama: "Stormslinger", id: "Arc Round 10 → 12 damage dan Thunderclap 6 → 8, dua-duanya membuatmu Charged. Live Wire counter 4 → 6 damage. Hot Lead 0,24 → 0,22. Hair Trigger 35% → 25%.", en: "Arc Round 10 → 12 damage and Thunderclap 6 → 8, and both make you Charged. Live Wire counter 4 → 6 damage. Hot Lead 0.24 → 0.22. Hair Trigger 35% → 25%." },
+        { nama: "Devourer", id: "Dirombak: sekarang memakai hammer, dan semuanya bergantung pada Strength, bukan Faith. Jalur barunya Inferno (damage bertahap) dan Pyrebreaker (burst). Hotfix beberapa jam kemudian mengubah cooldown Great Kindling jadi 2 turn.", en: "Reworked: it now fights with a hammer, and everything scales with Strength instead of Faith. The new paths are Inferno (damage over time) and Pyrebreaker (burst). A hotfix a few hours later set Great Kindling's cooldown to 2 turns." },
+        { nama: "Bard", id: "Rising Anthem, Protective Echo, Iron Sonata, dan Echoing Affliction bisa mengenai beberapa target, masing-masing dengan biaya mana penuh.", en: "Rising Anthem, Protective Echo, Iron Sonata and Echoing Affliction can hit several targets, each at the full mana cost." },
+        { nama: "Revenant", id: "Bangkit sekali per zone. Sebelumnya sekali per run.", en: "Revives once per zone. It was once per run before." },
+        { nama: { id: "Boon lain", en: "Other boons" }, id: "Hunter's Call 4% → 2% per Mark. Lifewell 30% → 20%. Tender Mercies 6% → 5% per kartu. Dawn Prayer tidak lagi menyembuhkan: holy hit pertamamu di tiap pertarungan memberi 25/40/55% damage lebih.", en: "Hunter's Call 4% → 2% per Mark. Lifewell 30% → 20%. Tender Mercies 6% → 5% per card. Dawn Prayer no longer heals: your first holy hit each fight deals 25/40/55% more damage." },
+        { nama: "Camp Oath", id: "Giant-Slayer +20% → +12%. Rampart: ward 12% → 6% max HP, block +15% → +8%. Reaper tidak lagi memberi +15% damage saat membunuh. Sun: ward 50% → 20% dari penyembuhan. Gallows mengeksekusi di bawah 20% HP, dulu 30%, dan sesudahnya damage-mu turun 25% selama 2 turn.", en: "Giant-Slayer +20% → +12%. Rampart: ward 12% → 6% of max health, block +15% → +8%. Reaper no longer gives +15% damage on a kill. Sun: ward 50% → 20% of healing. Gallows kills below 20% health, down from 30%, and you deal 25% less damage for 2 turns after." },
+        { nama: { id: "Cincin dan relic", en: "Rings and relics" }, id: "Vow Ring per Dread: damage 1% → 0,5%, max HP 0,5% → 0,25%, block 0,5% → 0,25%. Crown of Thorns: 1 → 3 elite kill per stack. Twinroot Ring: sekali per pertarungan, kamu atau teman yang turun di bawah 35% HP mendapat ward 12% max HP.", en: "Vow Ring per Dread: damage 1% → 0.5%, max health 0.5% → 0.25%, block 0.5% → 0.25%. Crown of Thorns: 1 → 3 elite kills per stack. Twinroot Ring: once per fight, you or an ally dropping below 35% health gets a ward worth 12% of max health." },
       ],
     },
     {
       judul: { id: "Urutan skill per class", en: "Skill order by class" },
-      ket: { id: "Rotasi dasar dari penulis build. Sesuaikan dengan musuh dan boon yang kamu dapat.", en: "Basic rotations from the build authors. Adjust them to the enemy and the boons you get." },
+      ket: { id: "Rotasi dasar dari penulis build, ditulis sebelum Christmas Update. Sesuaikan dengan musuh dan boon yang kamu dapat.", en: "Basic rotations from the build authors, written before the Christmas Update. Adjust them to the enemy and the boons you get." },
       baris: [
         { nama: "Wizard", id: "Selalu buka dengan Arcane Overflow. Kumpulkan 3 arcane charge dan 100 mana, lalu pakai Annihilation.", en: "Always open with Arcane Overflow. Build 3 arcane charges and 100 mana, then use Annihilation." },
         { nama: "Soulwarden", id: "Musuh biasa: Ghastly Armament, Soul Imbue, Invoke Reaper. Boss: Ghastly Armament, lalu langsung Invoke Reaper.", en: "Normal fights: Ghastly Armament, Soul Imbue, Invoke Reaper. Bosses: Ghastly Armament, then Invoke Reaper right away." },
         { nama: "Priest", id: "Mend, Radiance, Mend, Bless. Lawan musuh yang pukulannya besar, mulai dari Radiance karena membutakan mereka.", en: "Mend, Radiance, Mend, Bless. Against heavy hitters, start with Radiance because it blinds them." },
         { nama: "Stormslinger", id: "Sebelum ult terbuka: Live Wire, Fan the Hammer, Arc Round, lalu ulangi.", en: "Before your ult unlocks: Live Wire, Fan the Hammer, Arc Round, then repeat." },
-        { nama: "Mistwalker", id: "Haunt, lalu Flicker ke musuh yang terkena Haunt. Butuh Oath of Blood supaya mana-nya cukup.", en: "Haunt, then Flicker on the haunted enemy. You need Oath of Blood to have enough mana." },
+        { nama: "Mistwalker", id: "Haunt, lalu Flicker ke musuh yang terkena Haunt. Penulisnya memakai Oath of Blood supaya mana-nya cukup, dan cara kerja oath itu berubah di Christmas Update.", en: "Haunt, then Flicker on the haunted enemy. The author relies on Oath of Blood for mana, and that oath works differently since the Christmas Update." },
         { nama: "Paladin", id: "Tank: pakai Guard untuk pindah ke Aegis supaya musuh menyerangmu, dan jaga Consecrate tetap aktif. DPS: tumpuk Holy Flame, lalu ledakkan dengan Smiting Blow atau Final Judgement.", en: "Tank: Guard-swap into Aegis so enemies target you, and keep Consecrate up. DPS: stack Holy Flame, then detonate it with Smiting Blow or Final Judgement." },
         { nama: "Bard", id: "Echoing Chord ke penyerang utama, Iron Sonata ke tank, Protective Echo ke yang belum terlindungi, lalu Fracturing Chorus.", en: "Echoing Chord on the main attacker, Iron Sonata on the tank, Protective Echo on whoever is unprotected, then Fracturing Chorus." },
       ],
@@ -126,13 +151,21 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, dan 1MVISITS 4 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, dan 5KLIKES diumumkan tanpa batas waktu."],
-      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES and 1MVISITS 4 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1 and 5KLIKES were announced without an end date."],
+      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, 25KLIKES, dan 1MVISITS 4 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, 5KLIKES, dan GRIMSMAS diumumkan tanpa batas waktu."],
+      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES, 25KLIKES and 1MVISITS 4 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1, 5KLIKES and GRIMSMAS were announced without an end date."],
     },
     {
       soal: "kode",
       id: ["Isi kodenya", "Developer tidak menulis hadiahnya di pengumuman. Hadiah di kartu kode berasal dari situs lain, dan kebanyakan berupa Race Reroll dan Variant Reroll."],
       en: ["What the codes give", "The developer does not list the rewards in the announcements. The rewards on the code cards come from other sites and are mostly Race Rerolls and Variant Rerolls."],
+    },
+    {
+      id: ["Cara memulai event Natal", "Bicara ke Lucien di lobby untuk memulai The Stolen Yule, quest dengan 11 chapter. Mata uang event-nya, Presents, didapat dari pertarungan, menamatkan run, daily errand, memancing, dan hadiah yang tersembunyi di lobby. Di lobby juga ada 50 lonceng tersembunyi, dan membunyikan semuanya memberi hadiah."],
+      en: ["Starting the Christmas event", "Talk to Lucien in the lobby to begin The Stolen Yule, a quest with 11 chapters. The event currency, Presents, comes from fights, clears, daily errands, fishing and gifts hidden around the lobby. The lobby also has 50 hidden bells, and ringing them all gives a reward."],
+    },
+    {
+      id: ["Cara melawan The Yuletide Terror", "Capai chapter 11, lalu main di Dread 20 atau lebih tinggi. Developer menyarankan party 4 orang. Di Dread 84, The Terror's Cape selalu didapat setiap kill dan The Split Skull punya peluang 10%. Di Dread 50 ke atas, title Grimsmas Miracle punya peluang 50%."],
+      en: ["Fighting The Yuletide Terror", "Reach chapter 11, then play on Dread 20 or higher. The developer recommends a party of 4. On Dread 84, The Terror's Cape drops on every kill and The Split Skull has a 10% chance. On Dread 50 and above, the Grimsmas Miracle title has a 50% chance."],
     },
     {
       id: ["Tips di awal run", "Buat gear begitu bahannya cukup, dan isi semua slot walaupun dengan cincin murah. Potion dan bahan lebih berguna daripada whetstone. Whetstone milik NPC sebaiknya dikembalikan sebelum boss Zone 1, karena gantinya potion yang menambah damage 30% untuk tiga serangan. (SlumpedGod)"],
@@ -143,22 +176,22 @@ export default {
       en: ["Switching Paladin stances", "Click the small sword icon between the HP and Mana bars. Aegis cuts the damage you take by 10% and draws enemy attacks. Zeal adds 20% damage, but you take 10% more. (normalperson2_u)"],
     },
     {
-      id: ["Membuka subclass Devourer", "Menurut Pnut, kamu butuh Brawler level 25, satu run di Dread 25, dan 1.000 Rune. Syarat ini ditulis saat masa tes 1 Desember, jadi bisa saja sudah berubah."],
-      en: ["Unlocking the Devourer subclass", "According to Pnut you need a level 25 Brawler, a Dread 25 run and 1,000 Runes. This was written during the test phase on 1 December, so it may have changed."],
+      id: ["Membuka subclass Devourer", "Menurut Pnut, kamu butuh Brawler level 25, satu run di Dread 25, dan 1.000 Rune. Syarat ini ditulis saat masa tes 1 Desember, jadi bisa saja sudah berubah. Class-nya sendiri dirombak di Christmas Update dan sekarang bergantung pada Strength."],
+      en: ["Unlocking the Devourer subclass", "According to Pnut you need a level 25 Brawler, a Dread 25 run and 1,000 Runes. This was written during the test phase on 1 December, so it may have changed. The class itself was reworked in the Christmas Update and now scales with Strength."],
     },
     {
       id: ["Cari teman main", "Pakai Find a Party untuk antre bersama pemain dari server lain. Fitur ini ada sejak 13 Desember, dan pemimpin party bisa menyerahkan posisi host."],
       en: ["Finding a party", "Use Find a Party to queue with players from other servers. It has been in the game since 13 December, and party leaders can hand over host."],
     },
     {
-      id: ["Kalau gamenya berat", "Nyalakan Low Graphics mode, yang ditambahkan 16 Desember. Pada 18 Desember developer bilang perbaikan untuk versi HP segera menyusul."],
-      en: ["If the game runs slowly", "Turn on Low Graphics mode, added on 16 December. On 18 December the developer said mobile improvements are coming soon."],
+      id: ["Kalau gamenya berat", "Nyalakan Low Graphics mode, yang ditambahkan 16 Desember. Christmas Update juga membuat lobby lebih lancar dan memberi tata letak baru untuk HP."],
+      en: ["If the game runs slowly", "Turn on Low Graphics mode, added on 16 December. The Christmas Update also made the lobby run smoother and gave phones new layouts."],
     },
   ],
   panduan: {
     ket: {
-      id: "Ditulis pemain di channel builds. Semuanya berbahasa Inggris, dan tautannya baru terbuka kalau kamu sudah bergabung di Discord resminya. Yang bertanggal November ditulis sebelum game rilis.",
-      en: "Written by players in the builds channel. The links only open once you have joined the official Discord. The ones dated November were written before the game launched.",
+      id: "Ditulis pemain di channel builds. Semuanya berbahasa Inggris, dan tautannya baru terbuka kalau kamu sudah bergabung di Discord resminya. Yang bertanggal November ditulis sebelum game rilis, dan semuanya lebih tua dari Christmas Update.",
+      en: "Written by players in the builds channel. The links only open once you have joined the official Discord. The ones dated November were written before the game launched, and all of them are older than the Christmas Update.",
     },
     daftar: [
       { nama: "Ranger/Archer 103", oleh: "Neqris", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583378400507334756", id: "panduan Ranger paling lengkap, dari level awal sampai gear akhir", en: "the most complete Ranger guide, from early levels to end-game gear" },
@@ -182,6 +215,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Grimwilds Discord"],
   },
   update: [
+    { waktu: "2026-12-20T19:35:00Z", kode: ["25KLIKES"],
+      id: ["Kode 25K like", "Kode 25KLIKES berlaku 4 hari, sampai 25 Desember pukul 02.35 WIB. Berikutnya keluar di 35 ribu like."],
+      en: ["25K likes code", "The code 25KLIKES lasts 4 days, until 24 December at 19:35 UTC. The next one comes at 35K likes."] },
     { waktu: "2026-12-19T18:04:00Z", kode: ["20KLIKES"],
       id: ["Kode 20K like", "Kode 20KLIKES berlaku 4 hari, sampai 24 Desember pukul 01.04 WIB. Berikutnya keluar di 25 ribu like."],
       en: ["20K likes code", "The code 20KLIKES lasts 4 days, until 23 December at 18:04 UTC. The next one comes at 25K likes."] },

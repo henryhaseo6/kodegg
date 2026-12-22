@@ -165,6 +165,15 @@ test("Shinobi Origins: 32 kode resmi ada di riwayat update, dan angkanya sama di
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
+test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christmas Update", () => {
+  const c = Object.fromEntries(semuaCatatan()).grimwilds, n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  const baris = (judul, nama) => c.angka.find((t) => t.judul.en === judul).baris.find((b) => (b.nama.en ?? b.nama) === nama);
+  assert.match(baris("Boons worth taking", "Font of Life").en, /30% of overhealing/);
+  assert.match(baris("Boons worth taking", "Oath of Blood").en, /restore 15%/);
+  assert.equal(c.update[0].kode[0], "25KLIKES", "entri tulisan terakhir sebelum Christmas Update, yang diringkas otomatis");
+});
+
 test("Chop a Tree and Grow an Egg: 7 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "chop-a-tree-and-grow-an-egg", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode);
