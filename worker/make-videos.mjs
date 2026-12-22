@@ -23,7 +23,7 @@ import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } fr
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
 import { petaVote } from "./src/vote-kuota.mjs";
 import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "./video/kode-discord.mjs";
-import { kodeDeskripsiUntukVideo } from "./video/kode-deskripsi.mjs";
+import { kodeDeskripsiUntukVideo, kodeSusulan } from "./video/kode-deskripsi.mjs";
 import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -745,12 +745,7 @@ function buildCandidates() {
   // dengan gerbang & saringan yang sama dengan kode Discord.
   const dariDesk = [];
   try {
-    const DESK = resolve(DATA, "roblox-deskripsi");
-    const aktifPer = {}, arsipPer = {};
-    for (const c of rb.active) (aktifPer[c.game] ??= []).push(c.code);
-    for (const c of bacaArsip(DATA, rb)) if (c.expiredBy !== "hilang") (arsipPer[c.game] ??= []).push(c.code);
-    const kd = kodeDeskripsiUntukVideo({ ai: readJSON(resolve(DESK, "kode-ai.json"), {}), terkini: readJSON(resolve(DESK, "terkini.json"), {}), aktifPer, arsipPer, now: nowMs });
-    for (const [id, kode] of kd) dariDesk.push(...masukkanResmi(id, kode));
+    for (const [id, kode] of kodeDeskripsi(rb, { now: nowMs })) dariDesk.push(...masukkanResmi(id, kode));
   } catch (e) { console.log(`[deskripsi] kode deskripsi tak terbaca: ${e.message}`); }
   if (dariDesk.length) console.log(`[deskripsi] ${dariDesk.length} kode resmi deskripsi (≤48 jam) masuk kandidat video: ${dariDesk.slice(0, 8).join(", ")}${dariDesk.length > 8 ? ", …" : ""}`);
 
@@ -888,6 +883,18 @@ function bacaRbDiperkaya() {
   const rb = readJSON(resolve(DATA, "roblox-codes.json"), { games: {}, active: [] });
   perkayaKeterangan(rb.active, infoDiscord());
   return rb;
+}
+// Kode dari deskripsi resmi game Roblox (video/kode-deskripsi.mjs), digolongkan
+// terhadap kode aktif & arsip sumber. `opsi` diteruskan apa adanya.
+function kodeDeskripsi(rb, opsi) {
+  const DESK = resolve(DATA, "roblox-deskripsi");
+  const aktifPer = {}, arsipPer = {};
+  for (const c of rb.active) (aktifPer[c.game] ??= []).push(c.code);
+  for (const c of bacaArsip(DATA, rb)) if (c.expiredBy !== "hilang") (arsipPer[c.game] ??= []).push(c.code);
+  return kodeDeskripsiUntukVideo({
+    ai: readJSON(resolve(DESK, "kode-ai.json"), {}), terkini: readJSON(resolve(DESK, "terkini.json"), {}),
+    aktifPer, arsipPer, divote: petaVote(readJSON(resolve(DATA, "vote-kuota.json"), {}).mati), ...opsi,
+  });
 }
 // Field keterangan yang ikut ke kartu video & deskripsi.
 const ketKode = (c) => ({
@@ -1034,18 +1041,28 @@ function buildOnDemand(id) {
  * dipakai jalur bulk), TAPI tak cukup sendirian: pembuatan playlist bisa gagal
  * kena rate-limit padahal videonya sudah tayang. Karena itu state `posted` ikut
  * diperiksa — kalau semua kode aktifnya sudah pernah divideokan, lewati.
+ *
+ * Kode dari DESKRIPSI RESMI ikut dihitung (22 Des 2026, kodeSusulan).
  */
 function buildBacklog(state, batas) {
   if (batas <= 0) return [];
   const rb = bacaRbDiperkaya();
   const ytpl = readJSON(resolve(DATA, "yt-playlists.json"), {});
+  let desk = new Map();
+  try { desk = kodeDeskripsi(rb, { semua: true }); } catch (e) { console.log(`[deskripsi] kode deskripsi tak terbaca: ${e.message}`); }
+  const ragu = new Set(rb.active.filter(diragukan).map((c) => `${c.game}:${c.code}`.toLowerCase()));
+  const pernah = new Set([...Object.keys(state.posted ?? {}).map((k) => k.slice(0, k.indexOf(":"))), ...(state.log ?? []).map((e) => e.game)]);
   const out = [];
   for (const [id, g] of Object.entries(rb.games)) {
     if ((g.players ?? 0) < BACKLOG_MIN_PLAYERS) continue;
     if (ytpl[g.slug ?? id] || ytpl[id]) continue;
-    const active = rb.active.filter((c) => c.game === id && !diragukan(c)); // kode "CEK DULU" tak pernah masuk video
-    if (active.length === 0) continue;
-    if (active.every((c) => sudahDiposting(state, id, c.code, "ROBLOX"))) continue;
+    const pilih = kodeSusulan({
+      aktif: rb.active.filter((c) => c.game === id && !diragukan(c)), // kode "CEK DULU" tak pernah masuk video
+      resmi: desk.get(id), ragu: (code) => ragu.has(`${id}:${code}`.toLowerCase()),
+      sudah: (code) => sudahDiposting(state, id, code, "ROBLOX"), pernahVideo: pernah.has(id),
+    });
+    if (!pilih) continue;
+    const active = pilih.kode;
     const urut = terbaruDulu(active);
     out.push({
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id,
@@ -1064,7 +1081,7 @@ function buildBacklog(state, batas) {
       // Terbukti 6 Agu 2026: dua run berjarak 25 menit menghasilkan 5 video
       // duplikat (A Dusty Trip, Build A Boat For Treasure, My Avatar, Realistic
       // Street Soccer, Tower Defense Simulator).
-      allCodes: active.map((c) => c.code),
+      allCodes: pilih.tandai,
       allMode: true, backlog: true,
       // SENGAJA TANPA tandaiBaru — video borongan TIDAK BOLEH memasang badge/[NEW]
       // (keputusan 12 Agu 2026). Alasannya bukan estetika: game borongan justru
