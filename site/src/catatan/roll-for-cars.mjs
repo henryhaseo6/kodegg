@@ -18,15 +18,15 @@ export default {
   halaman: {
     topik: t("Merge, Truck Luck & Drag Race", "Merging, Truck Luck & Drag Racing"),
     update: t(
-      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.5, tiga Admin Abuse, dan jadwal Update 3, beserta kodenya.",
-      "Every Roll for Cars update since the Merge Update: Update 1 to 2.5, three Admin Abuse events and the Update 3 date, with codes.",
+      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.7, tiga Admin Abuse, dan jadwal Update 3, beserta kodenya.",
+      "Every Roll for Cars update since the Merge Update: Update 1 to 2.7, three Admin Abuse events and the Update 3 date, with codes.",
     ),
     panduan: t(
       "Peluang merge, cara mengatur Truck Luck, aturan Drag Race, Cash gratis tiap 10 menit, dan semua keluarga mobil.",
       "Merge odds, how to set your Truck Luck, Drag Race rules, free Cash every 10 minutes, and every car family.",
     ),
   },
-  diperbarui: "2026-12-21T20:19:00Z",
+  diperbarui: "2026-12-22T16:55:00Z",
   ringkas: t(
     "Roll for Cars adalah simulator di Roblox dari Triple Fox Games. Kamu roll untuk mendapat container, membuka mobil dari dalamnya, lalu menaruhnya di track supaya menghasilkan Cash. Gamenya dibuat 9 Oktober 2026 dan sudah dikunjungi 16 juta kali. Banyak kodenya keluar saat Admin Abuse dan hanya berlaku 24 jam.",
     "Roll for Cars is a Roblox simulator by Triple Fox Games. You roll for containers, unbox the cars inside, then put them on your track to earn Cash. The game was created on 9 October 2026 and has passed 16 million visits. Many of its codes come out during Admin Abuse and last only 24 hours.",
