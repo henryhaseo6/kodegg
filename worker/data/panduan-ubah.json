@@ -60,6 +60,34 @@
    "kurang": "kalimatnya ikut berubah",
    "pada": "2026-12-21T16:07:21.345Z",
    "disetujui": "2026-12-21T20:30:21.850Z"
+  },
+  {
+   "id": "079d6dab8d",
+   "kunci": [
+    "baris",
+    "Boons worth taking",
+    "Font of Life"
+   ],
+   "bagian": "Boons worth taking",
+   "nama": "Font of Life",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Legendary, 5 build, semuanya Priest atau Paladin. Memperkuat penyembuhan.",
+    "en": "Legendary, 5 builds, all Priest or Paladin. It strengthens healing."
+   },
+   "kutipan": "- Font of Life: +25% healing and wards → 30% of overhealing goes to your most wounded ally",
+   "alasan": "Font of Life tidak lagi memperkuat penyembuhan, sekarang 30% overhealing dialirkan ke sekutu paling terluka.",
+   "baru": {
+    "id": "Legendary, 5 build, semuanya Priest atau Paladin. Menyalurkan 30% overhealing ke sekutu yang paling terluka.",
+    "en": "Legendary, 5 builds, all Priest or Paladin. It sends 30% of overhealing to your most wounded ally."
+   },
+   "game": "grimwilds",
+   "pesan": "1584769127359184907",
+   "waktu": "2026-12-21T22:20:02.681Z",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1584696981689868469",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-22T03:33:53.865Z"
   }
  ],
  "dibaca": {
@@ -130,6 +158,21 @@
   "1584732213998657608": "fcb0917b7bc6",
   "1584740936574050340": "6c3ebbaa33e0",
   "1584755529052594246": "981d711e3a10",
-  "1584755527747895308": "fd3cd095d796"
+  "1584755527747895308": "fd3cd095d796",
+  "1584768796051382343": "29abfef453bf",
+  "1584768823960019077": "a8f74e3ca638",
+  "1584768894852272319": "0eab6e41b065",
+  "1584768995687407809": "a9ca580a0db2",
+  "1584769042328195093": "7ae7580aab5c",
+  "1584769096745222166": "0ffe1968b4a1",
+  "1584769127359184907": "f3336c42e223",
+  "1584769158321668214": "a3667ee06898",
+  "1584768686969847870": "4683796e7cac",
+  "1584769966664847426": "cdb49fd29ff4",
+  "1584769415025795204": "0493ef7f3840",
+  "1584770770561933317": "9aaa37097aab",
+  "1584769481601712169": "ff3c49cc616c",
+  "1584769616750845957": "9bbfaa99305c",
+  "1584769686459912323": "375f56e29b01"
  }
 }
