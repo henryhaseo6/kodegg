@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:21:59.224Z",
+ "updatedAt": "2026-12-22T13:06:35.554Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1611,6 +1611,20 @@
    }
   ],
   "firework-ragdoll": [
+   {
+    "id": "1584918547263261578",
+    "waktu": "2026-12-22T13:00:28.030Z",
+    "url": "https://www.roblox.com/events/4913760960421954232",
+    "jenis": "update",
+    "judul": {
+     "id": "Black Market Update: petasan baru dan rumah yang bisa dimasuki",
+     "en": "Black Market Update: new firecrackers and houses you can enter"
+    },
+    "isi": {
+     "id": "Black Market menyediakan firecrackers baru yang tidak bisa didapat di tempat lain. Rumah kini bisa dimasuki, temboknya bisa diledakkan, dan dummies penghuninya bisa diambil.",
+     "en": "The Black Market has new firecrackers you can't get anywhere else. You can now walk into houses, blast the walls open and grab the dummies who live there."
+    }
+   },
    {
     "id": "1583469053707445745",
     "waktu": "2026-12-18T13:00:41.836Z",
@@ -5402,6 +5416,7 @@
   "1584741069130838187": "a6f772f419b8",
   "1584903543725573042": "56c8c325aa9d",
   "1584907501499850834": "cc6a07f13cd2",
-  "1584908554219954276": "fc0717ae121a"
+  "1584908554219954276": "fc0717ae121a",
+  "1584918547263261578": "ce50acfc623e"
  }
 }
