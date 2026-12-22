@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:21:28.344Z",
+ "updatedAt": "2026-12-22T03:12:30.685Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1775,15 +1775,41 @@
    {
     "id": "1584707145315550000",
     "waktu": "2026-12-21T23:00:25.878Z",
-    "url": "https://www.roblox.com/events/3990839791924150850",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1584696657159917709",
     "jenis": "update",
+    "sampai": "2027-01-11",
+    "kode": [
+     "GRIMSMAS"
+    ],
     "judul": {
-     "id": "Christmas Update",
-     "en": "Christmas Update"
+     "id": "The Christmas Update",
+     "en": "The Christmas Update"
     },
     "isi": {
-     "id": "Christmas Update dengan event Grimsmas sudah rilis, berisi konten baru yang hanya ada selama musim liburan.",
-     "en": "The Christmas Update with the Grimsmas event is out, bringing new content exclusive to the holiday season."
+     "id": "Christmas Event dengan quest 11 chapter, boss Yeti, dan Yuletide Terror hadir bersama quest log baru, rework Wyrmkin, dan rework Devourer.",
+     "en": "The Christmas Event adds an 11-chapter quest, the Yeti boss, and the Yuletide Terror, along with a new quest log and reworks of Wyrmkin and Devourer."
+    },
+    "rincian": {
+     "id": [
+      "Event: The Stolen Yule dimulai dengan bicara ke Lucien di lobby, quest 11 chapter",
+      "Boss: The Yeti khusus event, dan The Yuletide Terror dengan second ending Hollow Below",
+      "Yuletide Terror: butuh chapter 11 dan Dread 20 atau lebih, party 4 disarankan",
+      "Presents: mata uang event dari fight, clear, daily errands, fishing, dan hadiah di lobby",
+      "Quests: quest log baru dan 8 side quest yang memberi Runes dan class XP",
+      "Boss: Ironsnout's Mine jadi map baru, dan Blood Moon Wolf menggantikan Dire Wolf",
+      "Race: Wyrmkin dirombak, Jadescale dan Yulestag hanya sampai 11 Januari",
+      "Balance dan perbaikan: banyak class, oath, gear, dan bug disesuaikan"
+     ],
+     "en": [
+      "Event: The Stolen Yule starts by talking to Lucien in the lobby, an 11-chapter quest",
+      "Bosses: the event-exclusive Yeti, and the Yuletide Terror with a second ending for the Hollow Below",
+      "Yuletide Terror: needs chapter 11 and Dread 20 or higher, a party of 4 is recommended",
+      "Presents: event currency from fights, clears, daily errands, fishing, and gifts in the lobby",
+      "Quests: a new quest log and 8 side quests that pay Runes and class XP",
+      "Bosses: Ironsnout's Mine is a new map, and the Blood Moon Wolf replaces the Dire Wolf",
+      "Races: Wyrmkin was reworked, and Jadescale and Yulestag are only available until January 11",
+      "Balance and fixes: many classes, oaths, gear, and bugs were adjusted"
+     ]
     },
     "besar": true
    }
@@ -2438,6 +2464,20 @@
   ],
   "native-southerner": [
    {
+    "id": "1584768686969847870",
+    "waktu": "2026-12-21T22:23:55.159Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1584697956773142624",
+    "jenis": "update",
+    "judul": {
+     "id": "Rebirths 6–10 lebih mudah, tiket mancing otomatis kini dihitung",
+     "en": "Rebirths 6–10 easier, auto-fishing tickets now count"
+    },
+    "isi": {
+     "id": "Tiket mancing otomatis kini dihitung untuk Rebirths 6–10, termasuk ikan di Lung Sin Island. Buku Lung Sin Island juga terisi saat mancing otomatis di dalam lingkaran pulau, dan Lionfish kini dihitung untuk rebirth.",
+     "en": "Auto-fishing tickets now count toward Rebirths 6–10, including fish from Lung Sin Island. The Lung Sin Island book fills during auto fishing inside the ring around the island, and Lionfish now count toward rebirths."
+    }
+   },
+   {
     "id": "1584290353215709215",
     "waktu": "2026-12-20T19:20:57.862Z",
     "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1584289526786949170",
@@ -2956,6 +2996,21 @@
    }
   ],
   "r1999": [
+   {
+    "id": "1584770028991942789",
+    "waktu": "2026-12-22T03:00:59.356Z",
+    "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1584767683709243413",
+    "jenis": "event",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "A Snowflake Like No Other",
+     "en": "A Snowflake Like No Other"
+    },
+    "isi": {
+     "id": "Event [A Snowflake Like No Other] berlaku dari 24 Desember 2026 pukul 05:00 sampai 7 Januari 2027 pukul 04:59 (UTC-5), dengan berbagai hadiah.",
+     "en": "The [A Snowflake Like No Other] event runs from 24 December 2026 at 05:00 until 7 January 2027 at 04:59 (UTC-5), with various rewards."
+    }
+   },
    {
     "id": "1583334679535423673",
     "waktu": "2026-12-18T04:00:10.990Z",
@@ -4984,6 +5039,18 @@
   "1584740936574050340": "6c3ebbaa33e0",
   "1584655484122933067": "b12501ecf1f0",
   "1584755529052594246": "981d711e3a10",
-  "1584755527747895308": "fd3cd095d796"
+  "1584755527747895308": "fd3cd095d796",
+  "1584768686969847870": "4683796e7cac",
+  "1584768796051382343": "29abfef453bf",
+  "1584769966664847426": "cdb49fd29ff4",
+  "1584769415025795204": "0493ef7f3840",
+  "1584770028991942789": "031bd35aa6ef",
+  "1584768995687407809": "a9ca580a0db2",
+  "1584769042328195093": "7ae7580aab5c",
+  "1584769096745222166": "0ffe1968b4a1",
+  "1584769127359184907": "f3336c42e223",
+  "1584769158321668214": "a3667ee06898",
+  "1584768823960019077": "a8f74e3ca638",
+  "1584768894852272319": "0eab6e41b065"
  }
 }
