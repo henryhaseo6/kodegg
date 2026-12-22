@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:57:25.245Z",
+ "updatedAt": "2026-12-22T12:11:41.494Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3999,6 +3999,22 @@
     }
    }
   ],
+  "sxs": [
+   {
+    "id": "1584905789406056514",
+    "waktu": "2026-12-22T11:55:57.500Z",
+    "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1584902313083019426",
+    "jenis": "event",
+    "judul": {
+     "id": "Starfrost Fete: dekorasi Natal untuk rumah dan Wonder Boxes",
+     "en": "Starfrost Fete: Christmas home decorations and Wonder Boxes"
+    },
+    "isi": {
+     "id": "Rumah bisa dihias dengan dekorasi Natal. Wonder Boxes bisa dibuka mulai 25 Desember, dengan kemungkinan isi seperti Covenites, Auroral Elemental Badges, dan Summon Crystals.",
+     "en": "Your home can be given a Christmas makeover. Wonder Boxes can be opened starting 25 December, with possible contents including Covenites, Auroral Elemental Badges and Summon Crystals."
+    }
+   }
+  ],
   "tank-game": [
    {
     "id": "1583559714183667174",
@@ -5336,6 +5352,8 @@
   "1584896282571575317": "92bef836156d",
   "1584896413412753431": "1fe794775fc1",
   "1584898954833961105": "972b55b16203",
-  "1583453778740074264": "512a6afb3863"
+  "1583453778740074264": "512a6afb3863",
+  "1584905789406056514": "c2148c34082b",
+  "1584903574855622658": "e5dbdb7bf115"
  }
 }
