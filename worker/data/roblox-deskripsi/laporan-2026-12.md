@@ -3477,3 +3477,53 @@ Versi 2026-12-22 00:01 UTC · berubah +1/−0 baris
 Kode:
 - **dodfhoif** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-22 01:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · Roll Knights to Fight — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE1** · Roll Knights to Fight — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Dragon Ball Legendary Forces · 186 pemain · [deskripsi](https://www.roblox.com/games/7446466648/)
+Versi 2026-12-22 01:01 UTC · berubah +12/−26 baris
+  + `🐉 Dragon Ball Legendary Forces is an anime fighting RPG on Roblox! Train, raise your Power Level, unlock powerful transformations and becom`
+  + `🔥 TRANSFORM: Go from Super Saiyan to God, Blue, Ultra Instinct, Ultra Ego, Beast and more`
+  + `💥 LEARN SKILLS: Master the Kamehameha, Final Flash, Genkidama and other techniques`
+  + `⚔️ FIGHT: Defeat iconic bosses and challenge other players in PvP`
+  + `🏆 COMPETE: Enter the Tournament of Power`
+  + `🌍 EXPLORE: Fly across West City, Namek, King Kai's Planet, Beerus' Planet and more`
+  + `📜 QUEST: Complete missions to earn Zeni and get stronger`
+  + `✨ COLLECT: Find transformation skins, mounts and titles of different rarities and trade with other players`
+  + `⭐ Roblox Premium: +10% EXP bonus`
+  + `🎮 Play on PC, mobile or controller`
+  + `🎁 Like the game and follow our Social Links for new codes and updates!`
+  + `👥 Developed by: @Venon_Sabio, @ISonDevISI, @Knuppsama, @0xHaphy, @PiraKiller05 and @TheLadyViola`
+  − `Premium players receive a 10% EXP bonus.`
+  − `--------------------`
+  − `💪Train to get powerful`
+  − `📝Do quests to earn money, rewards and improve your skills`
+  − `⬆️Unlock new techniques and transformations and master them to surpass your limits`
+  − `⚔️Fight bosses to earn Zeni and other rewards`
+  − `💸Use your money to buy items in the shop`
+  − `🔥Break the barriers by obtaining divine powers`
+  − `🌌Participate in the Tournament of Power and show who is the strongest in the universe`
+  − `--------------------`
+  − `Keybinds:`
+  − `Left Click - Punch`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya mengajak like dan follow untuk kode baru, tanpa menuliskan kode apa pun.
+
+### Make Soaps · 658 pemain · [deskripsi](https://www.roblox.com/games/138046507944353/)
+Versi 2026-12-22 01:01 UTC · berubah +1/−1 baris
+  + `thumbnail arts by @loonaleen, @L3m0nadeGOD, @Pixelartgal33, @seraphim_sugar`
+  − `thumbnail arts by @loonaleen, @L3m0nadeGOD`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode sama sekali.
+
+### Roll Knights to Fight · 5050 pemain · [deskripsi](https://www.roblox.com/games/73334228007177/)
+Versi 2026-12-22 01:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **UPDATE1** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode tertulis setelah label 'Code:' tanpa hadiah yang disebutkan, sehingga hadiah dikosongkan.
+

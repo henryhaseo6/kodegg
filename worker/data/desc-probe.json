@@ -1181,7 +1181,7 @@
   "meditate": {
    "tulis": "Meditate",
    "pertama": 1786402956547,
-   "terakhir": "2026-08-14"
+   "terakhir": "2026-12-22"
   },
   "grip": {
    "tulis": "Grip",
@@ -22525,6 +22525,31 @@
    "tulis": "divine",
    "pertama": 1790784439140,
    "terakhir": "2026-11-15"
+  },
+  "saiyan": {
+   "tulis": "Saiyan",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22"
+  },
+  "instinct": {
+   "tulis": "Instinct",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22"
+  },
+  "genkidama": {
+   "tulis": "Genkidama",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22"
+  },
+  "namek": {
+   "tulis": "Namek",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22"
+  },
+  "beerus": {
+   "tulis": "Beerus",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22"
   }
  },
  "nfl-universe-football": {
@@ -28782,7 +28807,7 @@
   "meditate": {
    "tulis": "Meditate",
    "pertama": 1786402956547,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-22"
   }
  },
  "looksmax-and-mog": {
@@ -58211,7 +58236,7 @@
   "meditate": {
    "tulis": "Meditate",
    "pertama": 1788362338242,
-   "terakhir": "2026-11-22"
+   "terakhir": "2026-12-22"
   }
  },
  "anime-astral-simulator": {
@@ -114554,6 +114579,25 @@
    "tulis": "targets",
    "pertama": 1797878146924,
    "terakhir": "2026-12-22"
+  }
+ },
+ "roll-knights-to-fight": {
+  "knights": {
+   "tulis": "Knights",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22",
+   "sudahPunya": true
+  },
+  "golems": {
+   "tulis": "Golems",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22"
+  },
+  "update1": {
+   "tulis": "UPDATE1",
+   "pertama": 1797901561953,
+   "terakhir": "2026-12-22",
+   "sudahPunya": true
   }
  }
 }

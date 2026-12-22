@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:01:19.600Z",
+ "updatedAt": "2026-12-22T01:01:16.186Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -30,7 +30,7 @@
   "1584088213268594859": "1584646739418419233",
   "1584114733475438642": "1584661812022874196",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584707965661741172",
+  "1584487925129805874": "1584732213998657608",
   "1584636479571886150": "1584636605996470277"
  },
  "pesan": [
@@ -7023,6 +7023,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hi @everyone applications are closed! Hope to catch those of you who didn't make it on the next one! Happy Holidays guys!"
+  },
+  {
+   "id": "1584732213998657608",
+   "waktu": "2026-12-22T00:40:02.718000+00:00",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1584732120222269532",
+   "channelAsal": "Pixel Zombie Arena #announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**Hotfix (Dec 22)** 🔧 • Every Clan Boss run that uses an entry now counts toward the weekly clan quest, even with low damage. Practice runs still don't count. • Your cap no longer goes under the camp table when you sit. • Long red floor warnings for boss attacks no longer vanish"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:12:21.500Z",
+ "updatedAt": "2026-12-22T01:06:36.454Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -534,6 +534,14 @@
     "akhir": "2026-12-25T15:35:58.225Z"
    }
   ],
+  "asylum-life": [
+   {
+    "id": "5345996242931155612",
+    "judul": "NEW CONTENT UPDATE",
+    "mulai": "2026-12-23T21:30:00.000Z",
+    "akhir": "2027-01-01T01:00:22.000Z"
+   }
+  ],
   "avataria-life": [
    {
     "id": "3071099226627899971",
@@ -754,14 +762,6 @@
     "akhir": "2027-01-02T19:00:31.769Z"
    }
   ],
-  "breakdoor": [
-   {
-    "id": "6209970780632121999",
-    "judul": "Christmas Hunter: ???",
-    "mulai": "2026-12-22T01:00:38.515Z",
-    "akhir": "2027-01-04T15:30:38.515Z"
-   }
-  ],
   "bubble-gum-simulator-infinity": [
    {
     "id": "6978297127489372734",
@@ -978,6 +978,14 @@
     "judul": "Christmas week!",
     "mulai": "2026-12-25T14:00:20.984Z",
     "akhir": "2026-12-26T14:00:20.984Z"
+   }
+  ],
+  "catch-a-pet-and-ride-it": [
+   {
+    "id": "502770029652214380",
+    "judul": null,
+    "mulai": "2026-12-27T16:00:52.035Z",
+    "akhir": "2026-12-27T16:45:52.035Z"
    }
   ],
   "catch-and-ride-a-sandworm": [
@@ -3318,6 +3326,14 @@
     "judul": "CHRISTMAS EVENT",
     "mulai": "2026-12-25T17:00:02.529Z",
     "akhir": "2027-01-20T19:11:02.529Z"
+   }
+  ],
+  "world-of-nukes": [
+   {
+    "id": "9001745469250077357",
+    "judul": "CHRISTMAS + LIVE EVENT",
+    "mulai": "2026-12-26T05:50:56.015Z",
+    "akhir": "2026-12-29T01:59:56.015Z"
    }
   ],
   "world-of-stands": [
