@@ -327,6 +327,11 @@ export const PENGUMUMAN_MANUAL = [
     ["2026-11-21", "5MINCRASHCODE", 50], ["2026-12-17", "SNOWEDIN", 20], ["2026-12-22", "SLEDSEASON", 50],
   ].map(([tgl, code, n]) => ({ game: "kizuna", platform: "roblox", waktu: `${tgl}T00:00:00Z`, server: "kizunahigh.com/codes", url: "https://kizunahigh.com/codes", mati: true, dariTeks: true,
     teks: `EXPIRED\n${code}\n${n} REROLLS`, kode: [{ code, reward: `${n} Rerolls` }] })),
+  // Ability Craft — #codes (ekspor pemilik situs 22 Des 2026). Masa berlakunya dari gambar panel kode developer di #server-announcements,
+  // 20 Des 00:12 UTC: "On, ends in 6d 19h" = antara 19:12 dan 20:12 UTC tanggal 26 → dipakai yang paling awal. Kode kedua (20 Des) harus
+  // dicari pemain di lobby dan hurufnya tak pernah ditulis di Discord, jadi TIDAK dicatat.
+  { game: "ability-craft", platform: "roblox", waktu: "2026-12-19T19:23:43Z", server: "Ability Craft #codes", url: "https://discord.com/channels/1574625832016678944/1578183676036915230/1583927835167555776", dariTeks: true, berlaku: "2026-12-26T19:12:00Z",
+    teks: "As promised, use code `HYPE26` for 5 free Hype Packs!\nredeem hype packs in the Shop", kode: [{ code: "HYPE26", reward: "5 Hype Packs" }] },
   // Deceive — #announcements dan #codes (ekspor pemilik situs 22 Des 2026). Developernya tak pernah menulis tanggal berakhir.
   { game: "deceive", platform: "roblox", waktu: "2026-12-02T17:34:32Z", server: "Deceive #announcements", url: "https://discord.com/channels/1575988472617902331/1576008005982355509/1577739761177596010", dariTeks: true,
     teks: "Guys use code BETA and DECEIVE in shop/codes", kode: [{ code: "BETA" }, { code: "DECEIVE" }] },

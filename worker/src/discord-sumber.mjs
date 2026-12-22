@@ -220,6 +220,9 @@ export const SERVER_RESMI = [
   // raid boss 14 Nov 14:30 UTC, Kaydo Hybrid 28 Nov 14:30 UTC), dan akun pengumumannya bernama sama dengan pemilik grup
   // Power Fruits. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1562810587702886520", game: "1-power-fruit-evolution", platform: "roblox", server: "+1 Power Fruit Evolution", invite: "https://discord.gg/NfSFApt3BY" },
+  // Ability Craft (22 Des 2026): jam update di sana cocok dengan event resminya di Roblox (12 dan 19 Des 19:00 UTC), badge "Killed a
+  // Developer" dipamerkan sebelum dirilis, dan pengurusnya menunjukkan panel kode HYPE26 dari dalam game.
+  { guildId: "1574625832016678944", game: "ability-craft", platform: "roblox", server: "Ability Craft", invite: "https://discord.gg/YmKMpDZZwQ" },
   // Kizuna (22 Des 2026): #announcements menaut place 79285429406839 dan grup 206710124 (Kizuna High), pemilik gamenya di Roblox, dan jam
   // semua updatenya cocok dengan event resminya. Undangannya alamat khusus server itu sendiri ("New vanity url", 31 Agu 2026).
   { guildId: "1534551286375120979", game: "kizuna", platform: "roblox", server: "Kizuna", invite: "https://discord.gg/kizunahigh" },
@@ -267,6 +270,10 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  "1578183676036915230": { guildId: "1574625832016678944", nama: "codes" }, // Ability Craft
+  "1578182828955541686": { guildId: "1574625832016678944", nama: "updates" },
+  "1578182766548492461": { guildId: "1574625832016678944", nama: "game-announcements" },
+  "1579629444715515935": { guildId: "1574625832016678944", nama: "server-announcements" },
   "1572445218983383040": { guildId: SHINOBI, nama: "codes" },
   "1572445806190137485": { guildId: SHINOBI, nama: "updates" },
   "1572407869205385388": { guildId: SHINOBI, nama: "announcements" },
