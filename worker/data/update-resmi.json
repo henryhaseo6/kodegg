@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:01:58.439Z",
+ "updatedAt": "2026-12-22T06:31:38.623Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2681,7 +2681,7 @@
   ],
   "nte": [
    {
-    "id": "1584811228054691860",
+    "id": "1584819180794806475",
     "waktu": "2026-12-22T05:52:48.399Z",
     "url": "https://discord.com/channels/1224197061889757204/1224240425762816031/1584810922969407549",
     "jenis": "update",
@@ -2690,25 +2690,25 @@
      "en": "Version 1.6: Crimson Vows and Final Bows"
     },
     "isi": {
-     "id": "Maintenance berlangsung 22 Desember 2026 22:00 UTC sampai 23 Desember 2026 03:00 UTC, lalu Version 1.6 rilis dengan Nitsa dan rerun Iroi.",
+     "id": "Maintenance berlangsung 22 Desember 2026 pukul 22:00 UTC sampai 23 Desember 2026 pukul 03:00 UTC, lalu Version 1.6 rilis dengan Nitsa dan rerun Iroi.",
      "en": "Maintenance runs from 22 December 2026 22:00 UTC to 23 December 2026 03:00 UTC, then Version 1.6 goes live with Nitsa and the Iroi rerun."
     },
     "rincian": {
      "id": [
       "Karakter: Nitsa (Limited S-Class baru) dengan Arc e8=Q#, dan rerun Iroi dengan Arc The Wrong Gate",
-      "Cerita: episode utama A Carnival Night to Forget dan City Hangouts baru bersama Nitsa",
-      "Mode: mode Invitation baru dengan Nitsa dan Anomaly Pilgrimage baru: Inquisitor",
+      "Cerita: episode utama baru A Carnival Night to Forget, dan City Hangouts baru bersama Nitsa",
+      "Mode: mode Invitation baru dengan Nitsa, dan Anomaly Pilgrimage baru: Inquisitor",
       "Event: Camp & Roam, Anomaly Rumble, Shadows of the Past, Zero's Companion, dan Stamina Recharge",
-      "Event web: Pop Toys Selection",
-      "Kompensasi: Annulith ×300 untuk maintenance dan Annulith x300 untuk perbaikan bug, untuk Appraiser yang membuat karakter sebelum 22 Desember 2026 22:00 UTC"
+      "Web event: Pop Toys Selection",
+      "Kompensasi: Annulith ×300 untuk maintenance dan Annulith x300 untuk bug fix, untuk Appraiser yang membuat karakter sebelum 22 Desember 2026 pukul 22:00 UTC"
      ],
      "en": [
       "Characters: Nitsa (new Limited S-Class) with the Arc e8=Q#, and the Iroi rerun with the Arc The Wrong Gate",
-      "Story: the main story episode A Carnival Night to Forget and a new City Hangouts story with Nitsa",
-      "Modes: a new Invitation mode featuring Nitsa and a new Anomaly Pilgrimage: Inquisitor",
+      "Story: new main story episode A Carnival Night to Forget, and a new City Hangouts story with Nitsa",
+      "Modes: new Invitation mode featuring Nitsa, and a new Anomaly Pilgrimage: Inquisitor",
       "Events: Camp & Roam, Anomaly Rumble, Shadows of the Past, Zero's Companion, and Stamina Recharge",
       "Web event: Pop Toys Selection",
-      "Compensation: Annulith ×300 for maintenance and Annulith x300 for bug fixes, for Appraisers who created a character before 22 December 2026 22:00 UTC"
+      "Compensation: Annulith ×300 for maintenance and Annulith x300 for bug fix, for Appraisers who created a character before 22 December 2026 22:00 UTC"
      ]
     },
     "besar": true
@@ -5183,6 +5183,7 @@
   "1584804132462657628": "2e1a0caa88ce",
   "1584803664990703690": "d0c5a98c41c0",
   "1584782534246543210": "3d2ef29b27ef",
-  "1584811228054691860": "86280087ac57"
+  "1584811228054691860": "86280087ac57",
+  "1584819180794806475": "1c9f8ebaf79b"
  }
 }
