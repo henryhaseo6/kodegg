@@ -85,6 +85,7 @@ jobs:
 
       # Hasil build yang tak lengkap tak boleh menimpa situs yang sehat.
       - name: Periksa hasil build
+        id: periksa
         run: node worker/cek-hasil-build.mjs site/dist "$SHA"
 
       # Sidik isi yang SEDANG tayang, diambil sebelum ditimpa. Pembanding untuk langkah "Kabari Bing" di bawah.
@@ -123,6 +124,15 @@ jobs:
         if: steps.unggah.outputs.terunggah == '1' && env.CABANG == 'main'
         continue-on-error: true
         run: node worker/indexnow.mjs --sidik="$RUNNER_TEMP/sidik-lama.json",site/dist/sidik.json
+
+      # Batas Cloudflare 20.000 berkas per situs: dikabari di 17.000 dan 19.000, sebelum deploy tertolak.
+      - name: Jumlah berkas mendekati batas → issue
+        if: steps.periksa.outputs.berkas != '' && env.CABANG == 'main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BERKAS: ${{ steps.periksa.outputs.berkas }}
+        run: node worker/alarm-berkas.mjs
 
       # Dua kegagalan beruntun → satu issue (email ke pemilik). Satu kegagalan pulih sendiri di
       # permintaan berikutnya, dan selama gagal Cloudflare kembali membangun dari Git.

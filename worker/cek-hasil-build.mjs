@@ -3,7 +3,7 @@
 // menimpa situs yang sehat. Build Cloudflare dulu tak punya palang ini.
 //
 //   node worker/cek-hasil-build.mjs <folder dist> <sha commit>      exit 1 = jangan diunggah
-import { readFile, readdir, stat } from "node:fs/promises";
+import { appendFile, readFile, readdir, stat } from "node:fs/promises";
 import { join, relative } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -50,6 +50,7 @@ async function main() {
   const masalah = periksa({ berkas, buildId: await teks("build-id.txt"), sha, jumlahGameRoblox: Object.keys(rb.games ?? {}).length, berandaId: await teks("id/index.html"), adsTxt: await teks("ads.txt") });
   const mb = berkas.reduce((n, b) => n + b.ukuran, 0) / 1048576;
   console.log(`hasil build: ${berkas.length} berkas, ${mb.toFixed(0)} MB, ${berkas.filter((b) => b.nama.endsWith(".html")).length} halaman, ${Object.keys(rb.games ?? {}).length} game Roblox`);
+  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `berkas=${berkas.length}\n`); // untuk alarm-berkas.mjs
   if (!masalah.length) return console.log("✓ layak diunggah");
   for (const m of masalah) console.log(`::error title=Hasil build ditolak::${m}`);
   process.exit(1);
