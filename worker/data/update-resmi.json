@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T19:21:51.892Z",
+ "updatedAt": "2026-12-22T20:14:22.506Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1071,6 +1071,20 @@
    }
   ],
   "cook-and-sell": [
+   {
+    "id": "1585024160609491241",
+    "waktu": "2026-12-22T20:00:08.214Z",
+    "url": "https://www.roblox.com/events/2003590222459306576",
+    "jenis": "update",
+    "judul": {
+     "id": "Resep Holiday baru dan kejutan Christmas",
+     "en": "New holiday recipes and Christmas surprises"
+    },
+    "isi": {
+     "id": "Jelajahi kota bersalju, temukan resep festive holiday bertema salju, dan nikmati kejutan Christmas di bakery milikmu.",
+     "en": "Explore the snowy town, discover snowy festive holiday recipes, and enjoy cozy Christmas surprises across your bakery."
+    }
+   },
    {
     "id": "1584601506089506178",
     "waktu": "2026-12-21T16:00:39.524Z",
@@ -4269,6 +4283,22 @@
     }
    }
   ],
+  "supernations": [
+   {
+    "id": "1583937089609813056",
+    "waktu": "2026-12-19T20:00:30.291Z",
+    "url": "https://www.roblox.com/events/2348985700371792465",
+    "jenis": "update",
+    "judul": {
+     "id": "Power baru Water bending dan boss axiom",
+     "en": "New Water bending power and a boss called axiom"
+    },
+    "isi": {
+     "id": "Water bending hadir sebagai power baru. Update ini juga membawa build, fitur, dan boss bernama axiom.",
+     "en": "Water bending arrives as a new power. The update also brings builds, features, and a boss called axiom."
+    }
+   }
+  ],
   "superstar-baseball": [
    {
     "id": "1581868535461544071",
@@ -5191,7 +5221,6 @@
   "1583846482644553325": "6a8f9f8732e4",
   "1582804691107911798": "e46ed7d958aa",
   "1583514208904562194": "98eddcef311e",
-  "1581762635366597077": "2844b28c8d32",
   "1582366834198819699": "4142a88a0e58",
   "1582366765722492265": "b625fbb2c6ee",
   "1582487503259613952": "ba44242a1b79",
@@ -5296,7 +5325,6 @@
   "1583922008076106443": "1e3fa44f2d4e",
   "1583514187564038758": "c59755feda6c",
   "1581823033344542426": "aee5c70d3122",
-  "1581762857639652346": "d5e16dd87333",
   "1583891687813346830": "0f36cdf7393b",
   "1581785454293439810": "537dbc50bc47",
   "1583878537360758810": "7771b7fac507",
@@ -5815,7 +5843,10 @@
   "1585006123818422325": "13d48facb6ef",
   "1585001686803044979": "9b6fd5151dfe",
   "1585009191347839440": "e813a9811f53",
-  "1585013451854585939": "b82a8d167b7b"
+  "1585013451854585939": "b82a8d167b7b",
+  "1585025579630982155": "03271203bad1",
+  "1583937089609813056": "48e63f14a656",
+  "1585024160609491241": "a84b3cc5195f"
  },
  "ditahan": []
 }

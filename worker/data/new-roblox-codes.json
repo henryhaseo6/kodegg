@@ -1,203 +1,30 @@
 {
-  "generatedAt": "2026-12-22T19:52:30.533Z",
+  "generatedAt": "2026-12-22T20:09:17.741Z",
   "codes": [
     {
-      "game": "anime-nexus-rng-x",
-      "gameName": "Anime Nexus RNG X",
+      "game": "my-trading-card-shop",
+      "gameName": "My Trading Card Shop!",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-nexus-rng-x"
+        "RoCodes.gg": "https://rocodes.gg/codes/my-trading-card-shop"
       },
-      "code": "XMASUPDATE",
-      "reward": "Tons of Rewards",
-      "date": "2026-12-22T19:40:34.373Z",
+      "code": "XMAS",
+      "reward": "50 gems, Deck of Halls Booster Boxes x10",
+      "date": "2026-12-22T19:59:50.515Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-22T19:52:30.533Z",
-      "fetchedAt": "2026-12-22T19:52:30.533Z"
-    },
-    {
-      "game": "anime-nexus-rng-x",
-      "gameName": "Anime Nexus RNG X",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-nexus-rng-x"
-      },
-      "code": "TEMPESTUPDATE",
-      "reward": null,
-      "date": "2026-12-22T19:42:57.468Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-22T19:52:30.533Z",
-      "fetchedAt": "2026-12-22T19:52:30.533Z"
-    },
-    {
-      "game": "road-to-area-51",
-      "gameName": "Road to Area 51",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/road-to-area-51"
-      },
-      "code": "100KLAUNCH",
-      "reward": "50 Stamps",
-      "date": "2026-12-22T19:19:11.704Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-22T19:52:30.533Z",
-      "fetchedAt": "2026-12-22T19:52:30.533Z"
-    },
-    {
-      "game": "road-to-area-51",
-      "gameName": "Road to Area 51",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/road-to-area-51"
-      },
-      "code": "THANKYOU",
-      "reward": "50 Stamps",
-      "date": "2026-12-22T19:19:11.566Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-22T19:52:30.533Z",
-      "fetchedAt": "2026-12-22T19:52:30.533Z"
-    },
-    {
-      "game": "road-to-area-51",
-      "gameName": "Road to Area 51",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/road-to-area-51"
-      },
-      "code": "UPD51",
-      "reward": "25 Stamps",
-      "date": "2026-12-22T19:19:11.242Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-22T19:52:30.533Z",
-      "fetchedAt": "2026-12-22T19:52:30.533Z"
+      "firstSeenAt": "2026-12-22T20:09:17.741Z",
+      "fetchedAt": "2026-12-22T20:09:17.741Z"
     }
   ],
   "bulkGames": [
     {
-      "game": "pixel-zombie-arena",
-      "count": 7,
-      "fresh": [
-        {
-          "code": "COZYSHELTER",
-          "reward": "300 Clan Tokens"
-        },
-        {
-          "code": "CINDERDRAGON",
-          "reward": "200 Clan Tokens"
-        },
-        {
-          "code": "PHARAOH",
-          "reward": "2k Money, Revive Ticket"
-        },
-        {
-          "code": "FROST",
-          "reward": "Frost Crate"
-        },
-        {
-          "code": "SEASON3",
-          "reward": "3k Money, Diamond Boost x2"
-        },
-        {
-          "code": "GINGERBREAD",
-          "reward": "100 Gingergread"
-        },
-        {
-          "code": "SURVIVOR",
-          "reward": "Diamond Boost, 2.5k Money"
-        }
-      ]
-    },
-    {
-      "game": "my-little-pony-card-opening",
-      "count": 3,
-      "fresh": [
-        {
-          "code": "HEARTHSWARMING",
-          "reward": "1k Coins, Golden Moon III Pack"
-        },
-        {
-          "code": "MRSSAUCE",
-          "reward": "1k Coins, Golden Moon III Pack"
-        },
-        {
-          "code": "POOPCARD",
-          "reward": "1k Coins, Rainbow I Pack"
-        }
-      ]
-    },
-    {
-      "game": "1-solo-hunter-evolution",
-      "count": 5,
-      "fresh": [
-        {
-          "code": "ARISE",
-          "reward": "x2 Power Boost for 15 Min, x2 Wins Boost for 15 Min"
-        },
-        {
-          "code": "MONARCH",
-          "reward": "x2 Win Boost for 30 Min"
-        },
-        {
-          "code": "SOLOHUNTER",
-          "reward": "x2 Power Boost for 60 Min"
-        },
-        {
-          "code": "SHADOW",
-          "reward": "x2 Power Boost for 30 Min"
-        },
-        {
-          "code": "RELEASE",
-          "reward": "x2 Win Boost for 45 Min"
-        }
-      ]
-    },
-    {
-      "game": "sanrio-card-opening",
-      "count": 2,
-      "fresh": [
-        {
-          "code": "5KLIKES",
-          "reward": "5k Hearts"
-        },
-        {
-          "code": "SANRIOXMAS",
-          "reward": "Golden Kabao Snowy Ode, 2x Kabao Snowy Ode, Christmas Tree"
-        }
-      ]
-    },
-    {
-      "game": "1-one-punch-evolution",
-      "count": 2,
-      "fresh": [
-        {
-          "code": "RELEASE",
-          "reward": "2x Wins for 15 Mins, 2x Power for 15 Mins"
-        },
-        {
-          "code": "GAROU",
-          "reward": "2x Power for 15 Mins"
-        }
-      ]
+      "game": "survive-dr-doom",
+      "count": 0,
+      "fresh": []
     }
   ]
 }
