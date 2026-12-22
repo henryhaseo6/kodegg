@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:11:28.405Z",
+ "updatedAt": "2026-12-22T16:22:30.381Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -21,7 +21,7 @@
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
   "1582830229150499087": "1584920712659861645",
-  "1583047144301006979": "1584963662962237463",
+  "1583047144301006979": "1584969027279917067",
   "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584905789406056514",
   "1583100724567609525": "1584285119391338707",
@@ -9584,6 +9584,28 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] Collaboration Heroes' Skills Showcase! ✨ Be sure to check out the special skills unique to these collaboration heroes right now!"
+  },
+  {
+   "id": "1584969027279917067",
+   "waktu": "2026-12-22T16:21:03.404000+00:00",
+   "game": "afka",
+   "platform": "mobile",
+   "server": "AFK Arena",
+   "url": "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
+   "channelAsal": "AFK Arena #gift-code",
+   "kode": [
+    {
+     "code": "afkxdanmachigo",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1583047144301006979",
+   "kandidat": [],
+   "cuplikan": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here! 🔥 Here's a gift code to celebrate together: Classic: goafkxdanmachi Companions：afkxdanmachigo",
+   "ai": true,
+   "gambarSejak": "2026-12-22T16:22:30.361Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:11:51.810Z",
+  "updatedAt": "2026-12-22T16:22:49.748Z",
   "counts": {
     "active": 108,
     "archived": 200
@@ -246,22 +246,6 @@
       "publishedAt": "2026-12-20T07:00:03.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"This love... all along, it was mine.\" | The Tsaritsa's Recollection",
-        "id": "\"Cinta ini ... sejak awal, adalah milikku.\" | Memori Tsaritsa"
-      },
-      "excerpt": {
-        "en": "When love is only spoken of, it's easy to wonder if it's nothing more than a fantasy we indulge in to make ourselves feel good. Whether our love is for those closest to us or for t",
-        "id": "Jika mengucapkan cinta dengan kata-kata saja, rasanya mudah untuk membuat orang merasa bahwa cinta yang dimaksud tak lebih dari sekadar imajinasi untuk membuat diri sendiri merasa "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
-      "url": "https://www.hoyolab.com/article/47881218",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-20T04:00:04.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -274,6 +258,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
       "url": "https://www.hoyolab.com/article/47881217",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T04:00:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"This love... all along, it was mine.\" | The Tsaritsa's Recollection",
+        "id": "\"Cinta ini ... sejak awal, adalah milikku.\" | Memori Tsaritsa"
+      },
+      "excerpt": {
+        "en": "When love is only spoken of, it's easy to wonder if it's nothing more than a fantasy we indulge in to make ourselves feel good. Whether our love is for those closest to us or for t",
+        "id": "Jika mengucapkan cinta dengan kata-kata saja, rasanya mudah untuk membuat orang merasa bahwa cinta yang dimaksud tak lebih dari sekadar imajinasi untuk membuat diri sendiri merasa "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
+      "url": "https://www.hoyolab.com/article/47881218",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-20T04:00:04.000Z"
     },

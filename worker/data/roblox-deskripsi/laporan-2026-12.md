@@ -3730,3 +3730,14 @@ Versi 2026-12-22 15:53 UTC · berubah +1/−0 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem. Ajakan bergabung ke grup NOYO untuk koin gratis bukan kode yang bisa diketik.
 
+## 2026-12-22 16:27 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### PINKIE PROMISE · 12553 pemain · [deskripsi](https://www.roblox.com/games/75815532269840/)
+Versi 2026-12-22 16:22 UTC · berubah +2/−1 baris
+  + `A chapter based Pinkie Pie story horror game!`
+  + `The last train to the Crystal Empire is boarding. Hurry quick!`
+  − `The last train to the Crystal Empire is boarding. Reach the town before`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; kalimat 'Play free for 30 days' dan nama event bukan kode.
+
