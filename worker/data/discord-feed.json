@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:52:04.509Z",
+ "updatedAt": "2026-12-22T12:01:20.232Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -26,7 +26,7 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1584740936574050340",
   "1583710403215630387": "1584876020807246018",
-  "1583839939781599292": "1584457190289313854",
+  "1583839939781599292": "1584903574855622658",
   "1584088213268594859": "1584788493291229205",
   "1584114733475438642": "1584899067471732857",
   "1584467313623699549": "1584487821291556946",
@@ -8510,10 +8510,22 @@
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "sebab": "server Ultraw Games menaungi beberapa game dan pesan ini tak menyebut yang mana",
    "kandidat": [],
    "cuplikan": "<@&1577876769321517156> Pizza Factory Tycoon Update https://www.roblox.com/games/470702250/Pizza-Factory-Tycoon Release Notes - v1.1.0 **🍕 RETRO DINER UPDATE!** - Build a 1950s diner with shiny chrome, glowing neon and checkerboard floors! - Over 60 Retro items to unlock, from r",
-   "ai": true
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584903574855622658",
+   "waktu": "2026-12-22T12:00:58.330000+00:00",
+   "game": "restaurant-tycoon-3",
+   "platform": "roblox",
+   "server": "Ultraw Games",
+   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1584898337138548819",
+   "channelAsal": "Ultraw Games #updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Other Games Pizza Factory Tycoon Update https://www.roblox.com/games/470702250/Pizza-Factory-Tycoon Release Notes - v1.1.0 **🍕 RETRO DINER UPDATE!** - Build a 1950s diner with shiny chrome, glowing neon and checkerboard floors! - Over 60 Retro items to unlock, from red booths t"
   }
  ]
 }

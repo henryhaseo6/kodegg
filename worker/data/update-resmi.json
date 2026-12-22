@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:11:41.494Z",
+ "updatedAt": "2026-12-22T12:13:13.947Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3682,6 +3682,22 @@
     }
    }
   ],
+  "simple-drift": [
+   {
+    "id": "1584903543725573042",
+    "waktu": "2026-12-22T12:00:50.908Z",
+    "url": "https://www.roblox.com/events/5420410209952727725",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Week Update: Trophy Rig, Free Cam, dan Custom servers",
+     "en": "Christmas Week Update: Trophy Rig, Free Cam and Custom servers"
+    },
+    "isi": {
+     "id": "Ada Trophy Rig (pengangkut dua mobilmu, hanya 250 yang dibuat), Free Cam baru, weekly team goals dan rallies, ranks dan prestige looks baru, Custom servers publik buatanmu, serta Advent door baru tiap hari.",
+     "en": "Adds the Trophy Rig (a hauler for two of your cars, only 250 ever made), a new Free Cam, weekly team goals and rallies, new ranks and prestige looks, public Custom servers you make, and a daily Advent door."
+    }
+   }
+  ],
   "slap-battles": [
    {
     "id": "1583529400380312268",
@@ -5354,6 +5370,8 @@
   "1584898954833961105": "972b55b16203",
   "1583453778740074264": "512a6afb3863",
   "1584905789406056514": "c2148c34082b",
-  "1584903574855622658": "e5dbdb7bf115"
+  "1584903574855622658": "e5dbdb7bf115",
+  "1584741069130838187": "a6f772f419b8",
+  "1584903543725573042": "56c8c325aa9d"
  }
 }
