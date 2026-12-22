@@ -6825,6 +6825,22 @@
    "tulis": "removed",
    "pertama": 1795277200599,
    "terakhir": "2026-11-30"
+  },
+  "stardust": {
+   "tulis": "Stardust",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "kreekcraft": {
+   "tulis": "Kreekcraft",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22",
+   "sudahPunya": true
+  },
+  "winter26": {
+   "tulis": "winter26",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
   }
  },
  "night-at-the-infirmary": {
@@ -15018,7 +15034,7 @@
   "kitty": {
    "tulis": "Kitty",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-20",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "world-famous": {
@@ -19951,6 +19967,11 @@
   "heroic": {
    "tulis": "HEROIC",
    "pertama": 1795194359234,
+   "terakhir": "2026-12-22"
+  },
+  "doombringer": {
+   "tulis": "DOOMBRINGER",
+   "pertama": 1797959171187,
    "terakhir": "2026-12-22"
   }
  },
@@ -47852,7 +47873,7 @@
   "reindeer": {
    "tulis": "Reindeer",
    "pertama": 1797689356313,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-22"
   },
   "griffin": {
    "tulis": "Griffin",
@@ -50910,7 +50931,7 @@
   "kitty": {
    "tulis": "Kitty",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-20",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "icons": {
@@ -55274,7 +55295,7 @@
   "kitty": {
    "tulis": "Kitty",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-20",
+   "terakhir": "2026-12-22",
    "awal": true
   }
  },
@@ -85111,6 +85132,11 @@
    "tulis": "MERRY",
    "pertama": 1797801104607,
    "terakhir": "2026-12-22"
+  },
+  "cane": {
+   "tulis": "Cane",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
   }
  },
  "dream-car-collection": {
@@ -93801,7 +93827,7 @@
   "cane": {
    "tulis": "Cane",
    "pertama": 1793365494790,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-22"
   },
   "toxic": {
    "tulis": "Toxic",
@@ -95430,7 +95456,7 @@
   "krampus": {
    "tulis": "Krampus",
    "pertama": 1797088045947,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-22"
   },
   "elites": {
    "tulis": "elites",
@@ -96401,7 +96427,7 @@
   "somewhere": {
    "tulis": "somewhere",
    "pertama": 1796241945854,
-   "terakhir": "2026-12-06"
+   "terakhir": "2026-12-22"
   }
  },
  "1-spider-arm": {
@@ -100772,7 +100798,7 @@
   "somebody": {
    "tulis": "somebody",
    "pertama": 1794539126237,
-   "terakhir": "2026-11-21"
+   "terakhir": "2026-12-22"
   },
   "answers": {
    "tulis": "answers",
@@ -100832,7 +100858,7 @@
   "neighborhood": {
    "tulis": "Neighborhood",
    "pertama": 1794539126237,
-   "terakhir": "2026-12-06",
+   "terakhir": "2026-12-22",
    "sudahPunya": true
   },
   "noise": {
@@ -100883,7 +100909,7 @@
   "guests": {
    "tulis": "guests",
    "pertama": 1795273636691,
-   "terakhir": "2026-11-27"
+   "terakhir": "2026-12-22"
   },
   "stampede": {
    "tulis": "Stampede",
@@ -101013,6 +101039,76 @@
   "jayqui": {
    "tulis": "Jayqui",
    "pertama": 1796580484807,
+   "terakhir": "2026-12-22"
+  },
+  "linen": {
+   "tulis": "linen",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "lockers": {
+   "tulis": "lockers",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "barrage": {
+   "tulis": "BARRAGE",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "floor13": {
+   "tulis": "FLOOR13",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "teepeed": {
+   "tulis": "TEEPEED",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "sledgehammers": {
+   "tulis": "sledgehammers",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "alarms": {
+   "tulis": "alarms",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "horns": {
+   "tulis": "horns",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "barrages": {
+   "tulis": "barrages",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "grandmas": {
+   "tulis": "grandmas",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "screaming": {
+   "tulis": "screaming",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "dads": {
+   "tulis": "dads",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "dogs": {
+   "tulis": "dogs",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "worse": {
+   "tulis": "worse",
+   "pertama": 1797959171187,
    "terakhir": "2026-12-22"
   }
  },
@@ -103500,7 +103596,7 @@
   "somewhere": {
    "tulis": "somewhere",
    "pertama": 1794953162746,
-   "terakhir": "2026-12-06"
+   "terakhir": "2026-12-22"
   },
   "pattern": {
    "tulis": "pattern",
@@ -104683,7 +104779,7 @@
   "somewhere": {
    "tulis": "somewhere",
    "pertama": 1795140446040,
-   "terakhir": "2026-12-06"
+   "terakhir": "2026-12-22"
   },
   "disguise": {
    "tulis": "disguise",
@@ -105058,13 +105154,13 @@
   "krampus": {
    "tulis": "KRAMPUS",
    "pertama": 1796954787256,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-22",
    "sudahPunya": true
   },
   "cane": {
    "tulis": "Cane",
    "pertama": 1796954787256,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-22"
   },
   "frostbite": {
    "tulis": "Frostbite",
@@ -105079,7 +105175,7 @@
   "reindeer": {
    "tulis": "reindeer",
    "pertama": 1796954787256,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-22"
   },
   "bats": {
    "tulis": "bats",
@@ -113322,6 +113418,16 @@
   "laggy": {
    "tulis": "Laggy",
    "pertama": 1797834223144,
+   "terakhir": "2026-12-22"
+  },
+  "reindeer": {
+   "tulis": "Reindeer",
+   "pertama": 1797959171187,
+   "terakhir": "2026-12-22"
+  },
+  "krampus": {
+   "tulis": "Krampus",
+   "pertama": 1797959171187,
    "terakhir": "2026-12-22"
   }
  },

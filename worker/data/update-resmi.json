@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:31:47.859Z",
+ "updatedAt": "2026-12-22T17:07:02.086Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2172,6 +2172,22 @@
     }
    }
   ],
+  "jailbreak": [
+   {
+    "id": "1584978979453654072",
+    "waktu": "2026-12-22T17:00:36.187Z",
+    "url": "https://www.roblox.com/events/3531800201534767727",
+    "jenis": "update",
+    "judul": {
+     "id": "The 2026 Winter Update: Robbery baru The Dealership",
+     "en": "The 2026 Winter Update: new The Dealership Robbery"
+    },
+    "isi": {
+     "id": "Di The Dealership, potong kaca atau tabrakkan mobil untuk masuk, cari kuncinya, lalu kabur. Ada juga Winter Map terbaru, lokasi baru termasuk Crown City Parking Garage, dan Radio Upgrade.",
+     "en": "In The Dealership, cut the glass or smash your car through it to get in, find the keys, and get out. There is also the latest Winter Map, new locations including Crown City Parking Garage, and a Radio Upgrade."
+    }
+   }
+  ],
   "jujutsu-ragdoll": [
    {
     "id": "1583820097674894391",
@@ -2863,6 +2879,20 @@
    }
   ],
   "notoriety": [
+   {
+    "id": "1584979069898939288",
+    "waktu": "2026-12-22T17:00:57.751Z",
+    "url": "https://www.roblox.com/events/4403594745379684943",
+    "jenis": "update",
+    "judul": {
+     "id": "Shotgun AA12 gratis dan Shade Heister Pack",
+     "en": "Free AA12 shotgun and the Shade Heister Pack"
+    },
+    "isi": {
+     "id": "Shotgun AA12 masuk di update ini secara gratis. Shade Heister Pack berisi Wachter 2000 Sniper, melee MPV Briefcase, serta outfit khas Shade dengan mask miliknya dan 20 variasi.",
+     "en": "The AA12 shotgun is included in this update for free. The Shade Heister Pack contains the Wachter 2000 Sniper, the MPV Briefcase melee, and Shade's signature outfit, including his mask and 20 variations."
+    }
+   },
    {
     "id": "1584616682034143055",
     "waktu": "2026-12-21T17:00:57.751Z",
@@ -4569,31 +4599,33 @@
    {
     "id": "1584947107100627197",
     "waktu": "2026-12-22T14:41:07.436Z",
-    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584943878367215786",
-    "jenis": "event",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584965215416750130",
+    "jenis": "update",
     "kode": [
      "VERFALLOPENTEST"
     ],
     "judul": {
      "id": "Open playtest Verfall 2.0",
-     "en": "Verfall 2.0 open playtest"
+     "en": "Open playtest Verfall 2.0"
     },
     "isi": {
-     "id": "Open playtest pertama Verfall 2.0 dimulai pada 22 Desember 2026 pukul 15:00 UTC, dan The Brazier bisa langsung dipakai di story maupun Campaign Mode.",
-     "en": "The first open playtest of Verfall 2.0 starts on 22 December 2026 at 15:00 UTC, and The Brazier can be used right away in both story and Campaign Mode."
+     "id": "Open playtest pertama Verfall 2.0 dimulai pada 22 Desember 2026 pukul 15:00 UTC, dan The Brazier bisa langsung dipakai di story maupun Campaign Mode. Playtest dibuka selama 24 jam.",
+     "en": "The first open playtest for Verfall 2.0 starts on 22 December 2026 at 15:00 UTC, and The Brazier can be used right away in both story and Campaign Mode. The playtest stays open for 24 hours."
     },
     "rincian": {
      "id": [
       "Host lobby: hanya 300 orang pertama yang memakai kode yang bisa membuat lobby",
       "Join: semua pemain boleh masuk ke lobby tanpa kode",
       "The Brazier: senjata flamethrower pertama yang asli, terbuka lebih awal di story dan Campaign Mode",
-      "Cara membuka: tukarkan kode seperti biasa, lalu di menu War Table klik tombol tiga garis untuk membuka story mode dan membuat lobby"
+      "Cara membuka: tukarkan kode seperti biasa, lalu di menu War Table klik tombol tiga garis untuk membuka story mode dan membuat lobby",
+      "Masukan: bug dan masukan bisa dikirim lewat halaman Notion QA Testing"
      ],
      "en": [
       "Hosting: only the first 300 people to use the code can create a lobby",
       "Joining: any player can join a lobby without a code",
       "The Brazier: the first real flamethrower weapon, unlocked early in story and Campaign Mode",
-      "How to unlock: redeem the code as usual, then in the War Table menu click the three stacked lines button to open story mode and create lobbies"
+      "How to unlock: redeem the code as usual, then in the War Table menu click the three stacked lines button to unlock story mode and create lobbies",
+      "Feedback: bugs and feedback can be submitted through the Notion QA Testing page"
      ]
     }
    },
@@ -5144,7 +5176,6 @@
   "1583574764428094903": "c0ca5e69e770",
   "1583860423865028171": "1a28d12174aa",
   "1583831362023484578": "f54473193e96",
-  "1581709797194147710": "05cdcfce8ec2",
   "1583865301111286882": "781bd48ac97b",
   "1583846604942593386": "df89a50cc5d7",
   "1583903211503478064": "001c85ac65d5",
@@ -5667,7 +5698,17 @@
   "1584963662962237463": "50267f3a5b1b",
   "1584969027279917067": "6a2f7b7f3991",
   "1584969689489215633": "50267f3a5b1b",
-  "1584970017957478603": "f0cc319a1929"
+  "1584970017957478603": "f0cc319a1929",
+  "1584977420405182624": "f280178d21d5",
+  "1584977684029751356": "ec46b7542eb4",
+  "1584978966719436266": "39515e57d4ff",
+  "1584978979453654072": "ca9ac35bc05a",
+  "1584979069898939288": "5b6368151d2b",
+  "1584971504863515710": "7f49779070d7",
+  "1584976998735020084": "78b929260d5d",
+  "1584977177395597354": "623859f6266f",
+  "1584977103462473799": "d2b5e8ab45bf",
+  "1584977276636893307": "143475395152"
  },
  "ditahan": []
 }

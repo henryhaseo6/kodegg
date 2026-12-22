@@ -3741,3 +3741,63 @@ Versi 2026-12-22 16:22 UTC · berubah +2/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; kalimat 'Play free for 30 days' dan nama event bukan kode.
 
+## 2026-12-22 17:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 6 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **winter26** · Jailbreak — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **FLOOR13** · The Ditch Hotel — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **TEEPEED** · The Ditch Hotel — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Jailbreak · 31056 pemain · [deskripsi](https://www.roblox.com/games/606849621/)
+Versi 2026-12-22 17:02 UTC · berubah +7/−1 baris
+  + `The Winter Update is here:`
+  + `❄️ New Dealership robbery!`
+  + `❄️ LIMITED Stardust Vehicle!`
+  + `❄️ Winter Map with new visuals!`
+  + `❄️ DRIVE Radio with Kreekcraft!`
+  + `❄️ Map weapon pickups!`
+  + `Use code winter26 for a free 15,000 cash! ❤️`
+  − `👀`
+Kode:
+- BARU · **winter26** — hadiah: 15,000 cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Retro Tower Defense · 1563 pemain · [deskripsi](https://www.roblox.com/games/98936097545088/)
+Versi 2026-12-22 17:02 UTC · berubah +1/−1 baris
+  + `NEW UPDATE: DOOMBRINGER RETURNS TO THE GAME!`
+  − `NEW UPDATE: SHEDLETSKY HEROIC, KITTY SKIN PACK!`
+Kode:
+- **RETRO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FREETIX** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### The Ditch Hotel · 330 pemain · [deskripsi](https://www.roblox.com/games/83379330867218/)
+Versi 2026-12-22 17:02 UTC · berubah +13/−13 baris
+  + `🔔 KNOCK. RUN. DON'T GET CAUGHT. 🔔`
+  + `Welcome to The Ditch Hotel. Every room has somebody inside. Knock on their door, RUN before they open it, and get paid for every door you di`
+  + `🆕 UPDATE:`
+  + `🧻 TEE PEE - NEW limited knock!`
+  + `😤 CRASH OUT is BACK - limited time!`
+  + `🍌 BANANA BARRAGE - they SLIP on the peel!`
+  + `🚪 FLOOR 13 - the scary hotel. If you dare...`
+  + `🎟️ CODES: FLOOR13 · TEEPEED`
+  + `🗺️ MAPS: The Hotel, Floor 13, The North Pole, The School, The Neighborhood and more`
+  + `👊 30+ knocks: kicks, sledgehammers, fire alarms, air horns, banana barrages...`
+  + `😱 Guests: grandmas, screaming dads, guard dogs, and worse`
+  + `🎄 The Christmas Pass: 40 levels of rewards (ends January 1!)`
+  − `🔔 DING DONG DITCH 🔔`
+  − `Knock on the door... then RUN!`
+  − `Check in at The Ditch Hotel, ride the elevator up with your friends and ding dong ditch every door you can find. Knock, hide and get away be`
+  − `🎅 NEW MAP: THE NORTH POLE`
+  − `34 doors to knock. Santa, elves, gingerbread men, reindeer and the Nutcracker all chase you. Escape through the Candy Cane Gate!`
+  − `😈 KRAMPUS HAS RUINED CHRISTMAS`
+  − `Krampus can take over the hotel at any time. When he does, he hides somewhere at the North Pole. FIND HIM for $50,000 + 500 candy canes + th`
+  − `👹 KRAMPUS NIGHT: Fri + Sat, 7-11pm ET`
+  − `Survive him for x2 candy canes.`
+  − `🚪 Unlock new knocks`
+  − `💰 Earn cash, even while you're AFK`
+  − `🍬 Christmas Pass + Candy Cane Shop`
+Kode:
+- BARU · **FLOOR13** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **TEEPEED** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
