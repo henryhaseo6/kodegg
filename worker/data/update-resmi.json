@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:43:42.835Z",
+ "updatedAt": "2026-12-22T11:06:10.202Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2501,6 +2501,22 @@
     }
    }
   ],
+  "my-jail-cell": [
+   {
+    "id": "1584828001601138067",
+    "waktu": "2026-12-22T07:00:40.262Z",
+    "url": "https://www.roblox.com/events/5693066421850997314",
+    "jenis": "update",
+    "judul": {
+     "id": "100 item baru ditambahkan, termasuk di Christmas Faire",
+     "en": "100 new items added, including at the Christmas Faire"
+    },
+    "isi": {
+     "id": "Game ini menambahkan 100 item baru yang bisa dilihat di Christmas Faire.",
+     "en": "The game adds 100 new items, which can be viewed at the Christmas Faire."
+    }
+   }
+  ],
   "my-prison": [
    {
     "id": "1582759368914186944",
@@ -4962,7 +4978,6 @@
   "1583574636196240681": "049a0adc9cd5",
   "1583574632975265280": "8818c2cf4d42",
   "1583876747852526783": "6ec35bb42247",
-  "1581626851322016950": "3396c05a2833",
   "1581748728208038472": "544190e8054d",
   "1582849864835747035": "f4deefe7fb50",
   "1582759344024725311": "af79db74957b",
@@ -5271,6 +5286,7 @@
   "1584873582515982388": "3ccc71701581",
   "1584876020807246018": "6e0b812dd15c",
   "1584876091728855052": "32ad6172230c",
-  "1584877033534525493": "3623a2e88016"
+  "1584877033534525493": "3623a2e88016",
+  "1584828001601138067": "f828d45d7217"
  }
 }
