@@ -120,6 +120,7 @@ test("hadiah bacaan AI wajib tertulis berurutan di pengumumannya dan tak memuat 
   assert.equal(hadiahSah(t, "**$40,000 CASH!**", ["CANDYCANE"]), "$40,000 CASH");
   assert.equal(hadiahSah(t, "5x Lucky Potions + 2,500 Candy Canes"), "5x Lucky Potions + 2,500 Candy Canes");
   assert.equal(hadiahSah(t, "2,500 Candy Canes, and also TheBestGift for $40,000 CASH", ["TheBestGift"]), null);
+  assert.equal(hadiahSah("โค้ด THX80K: คูปอง 5 ใบ", "คูปอง 5 ใบ"), null, "bukan bahasa situs");
   for (const h of ["25,000 Candy Canes", "2,500 Candies", "5 Lucky Potions", "", null]) assert.equal(hadiahSah(t, h), null, String(h));
 });
 
@@ -129,10 +130,9 @@ test("Mechanic Legends 22 Des 2026: hadiah AI menang, hadiah aturan yang memuat 
   assert.deepEqual(sengketa(p, ai, null, t), ["TheBestGift"]);
   const q = bandingkan(p, { ...ai, tinjau: { thebestgift: "kode" } }, null, t);
   assert.deepEqual([q.kode.map((k) => [k.code, k.reward]), q.ragu], [[["CANDYCANE", "2,500 Candy Canes"], ["TheBestGift", "$40,000 CASH"]], undefined]);
-  assert.equal(bandingkan(p, { ...ai, hadiah: {} }, null, t).kode[0].reward, null, "AI tak menyebut hadiah, hadiah aturan memuat kode lain");
-  const lain = P(5, { kode: [{ code: "CANDYCANE", reward: "2,500 Candy Canes", endsAt: null }] });
-  assert.equal(bandingkan(lain, { ...ai, hadiah: {} }, null, t).kode[0].reward, "2,500 Candy Canes", "hadiah aturan yang wajar dipakai");
-  assert.equal(bandingkan({ ...lain, bahasa: "ja" }, ai, null, t).kode[0].reward, "2,500 Candy Canes", "bahasa lain: hadiah AI tak dipakai");
+  assert.equal(bandingkan(p, { ...ai, hadiah: {} }, null, t).kode[0].reward, null, "AI bilang hadiahnya tak disebut → bacaan aturan tak dipakai");
+  const lain = P(5, { kode: [{ code: "PUNYA1", reward: "5 Gems", endsAt: null }] });
+  assert.equal(bandingkan(lain, { ...ai, hadiah: {} }, new Map([["punya1", "aktif"]]), t).kode[0].reward, "5 Gems", "kode yang tak dinilai AI memakai bacaan aturan");
   assert.equal(bandingkan(p, AI(["CANDYCANE", "TheBestGift"]), null, t).kode[0].reward, salah, "hasil versi lama tanpa hadiah tak mengubah apa pun");
 });
 
