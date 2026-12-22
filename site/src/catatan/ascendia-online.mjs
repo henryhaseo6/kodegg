@@ -19,31 +19,26 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-20T05:35:00Z",
+  diperbarui: "2026-12-22T12:41:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
-      sampai: "2026-12-20T13:27:00Z",
-      id: ["GoatedCommunity berakhir 20 Desember, 20.27 WIB", "Kode ini memberi 25 Lineage Spins dan hanya berlaku 3 hari."],
-      en: ["GoatedCommunity ends on 20 December, 13:27 UTC", "The code gives 25 Lineage Spins and only lasts 3 days."],
-    },
-    {
       sampai: "2026-12-23T03:37:00Z",
       id: ["LOVEYAGUYS dan AURAFIXMONDAY berakhir 23 Desember, 10.37 WIB", "LOVEYAGUYS memberi 15 Race Spins dan 15 Lineage Spins, AURAFIXMONDAY memberi 3x drops selama 25 menit. Jumlah pemakainya tidak dibatasi."],
       en: ["LOVEYAGUYS and AURAFIXMONDAY end on 23 December, 03:37 UTC", "LOVEYAGUYS gives 15 Race Spins and 15 Lineage Spins, and AURAFIXMONDAY gives 3x drops for 25 minutes. Neither has a limit on how many players can use it."],
     },
     {
-      sampai: "2026-12-22T08:00:00Z",
-      id: ["Isi Floor 3 masih ditambah", "Developer menulis konten baru untuk Floor 3 keluar tiap 2 hari, dan Hades extension kemungkinan besar hari Senin, 21 Desember."],
-      en: ["Floor 3 is still growing", "The developer said more Floor 3 content arrives every 2 days, and that the Hades extension will most probably be on Monday, 21 December."],
-    },
-    {
       sampai: "2026-12-22T23:38:00Z",
       id: ["Lomba konten sampai 23 Desember, 06.38 WIB", "Buat video tentang gamenya dan kirim tautannya di Discord. 10 video dengan interaksi terbanyak mendapat Crowns, dan jumlah pengikutmu tidak berpengaruh."],
       en: ["Content contest until 22 December, 23:38 UTC", "Make a video about the game and submit the link on Discord. The 10 with the most engagement win Crowns, whatever your follower count."],
+    },
+    {
+      sampai: "2026-12-26T00:00:00Z",
+      id: ["Hades extension masih dikerjakan", "Tadinya diperkirakan keluar Senin, 21 Desember. Pada 22 Desember developer menulis masih mengerjakannya, sambil menyeimbangkan ulang Floor 3. Karena molor, mereka menjanjikan kode berisi 30 Race Spins, 15 Lineage Spins, dan 3 Blessing Spins."],
+      en: ["The Hades extension is still in the works", "It was expected on Monday, 21 December. On 22 December the developer said they were still working on it and rebalancing Floor 3. To make up for the delay, they promised codes with 30 Race Spins, 15 Lineage Spins and 3 Blessing Spins."],
     },
   ],
   ejaan: [
