@@ -9122,7 +9122,21 @@
    "kandidat": [],
    "cuplikan": "<@&1511906922201350186> Hello all! Greetings from the North! At <t:1797951600:f> , we will be having the ***FIRST*** open playtest for Verfall 2.0! I will be releasing a code, where the first 300 people will be able to then play the game! ***That's not all! You only need a code t",
    "gambarSejak": "2026-12-22T15:01:16.699Z",
-   "ai": true
+   "ai": true,
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2026-12-22T16:41:29.663Z",
+    "gambar": 1,
+    "jejak": [
+     "C",
+     "+",
+     "THE BRAZIER",
+     "The Brazier",
+     "ISSUED"
+    ]
+   }
   },
   {
    "id": "1584947324038291596",
@@ -9209,7 +9223,27 @@
    "kandidat": [],
    "cuplikan": "<@&1524172852851376229> Hello! Here is the code: VERFALLOPENTEST All you need to do is redeem it s you would normally, then in the War Table menu, click the Three stacked lines button top open up more for gameplay options, and you will have story mode unlocked again, where you ca",
    "ai": true,
-   "gambarSejak": "2026-12-22T15:22:21.094Z"
+   "gambarSejak": "2026-12-22T15:22:21.094Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "waktu": "2026-12-22T16:41:37.499Z",
+    "gambar": 1,
+    "jejak": [
+     "CAMPAIGN MISSIONS",
+     "ROAD TO VOSTOKOSLAVIA",
+     "JOIN LOBBY",
+     "^",
+     "FIELD GUIDE",
+     "CHRISTMAS EVENT",
+     "o PLAYERS IN LOBBIES",
+     "2 PLAYING",
+     "STORY MISSIONS",
+     "389 PLAYING",
+     "WAR TABLE",
+     "DIVISION HEADQUARTERS"
+    ]
+   }
   },
   {
    "id": "1584950224718405754",
@@ -9605,7 +9639,24 @@
    "kandidat": [],
    "cuplikan": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here! 🔥 Here's a gift code to celebrate together: Classic: goafkxdanmachi Companions：afkxdanmachigo",
    "ai": true,
-   "gambarSejak": "2026-12-22T16:22:30.361Z"
+   "gambarSejak": "2026-12-22T16:22:30.361Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "waktu": "2026-12-22T16:41:59.772Z",
+    "gambar": 1,
+    "jejak": [
+     "JALOK",
+     "ARENA",
+     "16 1 Wrong to Tr l Pick Up",
+     "Girls ina Dungeon?&",
+     "Cressover Begins December 16 €",
+     "Is It Wreng te Seek",
+     "Adventure in Esperia?",
+     "©Lilith Games",
+     "©Fujino Omori-SB Creative Corp/Danmachi6 Project"
+    ]
+   }
   }
  ]
 }
