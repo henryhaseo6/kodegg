@@ -18,12 +18,17 @@ export default {
       en: "How to get the best units, which relics and traits fit, free Trait Remnants, and tips from the developer.",
     },
   },
-  diperbarui: "2026-12-20T18:20:00Z",
+  diperbarui: "2026-12-22T03:05:00Z",
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
   },
   mendatang: [
+    {
+      sampai: "2026-12-25T08:37:00Z",
+      id: ["Snowflakes +70% sampai sekitar 25 Desember", "Boost ini diumumkan 21 Desember untuk 4 hari, bersama kode CHRISTMASSPIRITRUKIA. Jam berakhirnya tidak ditulis developer."],
+      en: ["Snowflakes +70% until around 25 December", "The boost was announced on 21 December for 4 days, together with the code CHRISTMASSPIRITRUKIA. The developer did not give an end time."],
+    },
     {
       sampai: "2026-12-20T20:00:00Z",
       id: ["Dracula pergi 20 Desember", "Dracula (Sealed) dijual 500 Event Tokens di Event Shop, satu per pemain. Versi ini tidak bisa di-trade dan tidak bisa shiny."],
@@ -257,6 +262,9 @@ export default {
     en: ["Summarised from the developer's announcements since August 2025 on the", "official Anime Crusaders X Discord"],
   },
   update: [
+    { waktu: "2026-12-21T08:37:48Z", url: kanal("1584490060454174801"), kode: ["CHRISTMASSPIRITRUKIA"],
+      id: ["Boost Snowflakes 70%", "Berlaku 4 hari untuk membantu grinding di event Natal, dan dibagikan bersama satu kode baru."],
+      en: ["A 70% Snowflakes boost", "Active for 4 days to help with the Christmas event grind, and shared along with one new code."] },
     { waktu: "2026-12-19T19:01:00Z", kode: [],
       id: ["Perbaikan unit dan Infinite", "Bonus damage Chopa tiap 5 wave dan jurus gratis Rainheart kini direset saat pertandingan diulang. Party tak lagi terpisah saat macro memindahkan kalian ke server baru, dan pemain yang terputus dari Infinite Tournament tetap dihitung sampai wave terakhir run itu."],
       en: ["Unit and Infinite fixes", "Chopa's damage boost every 5 waves and Rainheart's free moves now reset when a match is restarted or replayed. Parties no longer get split up when the macro moves to a new server, and players who disconnect from an Infinite Tournament run still get credit for its final wave."] },
@@ -505,8 +513,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode 450K likes dan 1.5M favorites", "Deskripsi game menjanjikan kode baru di 450K Likes dan 1.5M Favorites. Pada 18 Desember 2026 angkanya sudah 465 ribu likes dan 1,76 juta favorit, jadi dua target itu sudah lewat. Pengumuman yang kami pantau belum menyebut kode mana yang diberikan untuk target tersebut."],
-      en: ["The 450K likes and 1.5M favorites codes", "The game description promises new codes at 450K Likes and 1.5M Favorites. On 18 December 2026 the game had 465 thousand likes and 1.76 million favorites, so both targets have passed. The announcements we follow have not said which codes were given for them."],
+      id: ["Kode 500K likes dan 2M favorites", "Deskripsi game menjanjikan kode baru di 500K Likes dan 2M Favorites. Pada 22 Desember 2026 angkanya 467 ribu likes dan hampir 1,8 juta favorit, jadi dua target itu belum tercapai. Target sebelumnya, 450K Likes dan 1.5M Favorites, sudah lewat, tapi pengumuman yang kami pantau tidak menyebut kode mana yang diberikan untuk itu."],
+      en: ["The 500K likes and 2M favorites codes", "The game description promises new codes at 500K Likes and 2M Favorites. On 22 December 2026 the game had 467 thousand likes and almost 1.8 million favorites, so neither goal has been reached yet. The earlier goals, 450K Likes and 1.5M Favorites, have passed, but the announcements we follow did not say which codes were given for them."],
     },
   ],
   // Screenshot dari dalam game (cara menukar). Kosong = bagiannya tak tampil.
