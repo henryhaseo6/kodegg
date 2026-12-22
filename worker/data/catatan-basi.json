@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-22T12:13:13.956Z",
+ "updatedAt": "2026-12-22T12:53:57.129Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1584908554219954276",
+   "game": "mechanic-legends-wffi",
+   "waktu": "2026-12-22T12:17:13.679Z",
+   "url": "https://discord.com/channels/1491314257126756352/1555382928861696113/1584907665765826591",
+   "poin": [
+    {
+     "no": "angka3.1",
+     "bagian": "Mobil langka dan tempat mencarinya",
+     "teks": "Avelin Vektor GT & GT Aero: SUPER RARE sejak 22 Desember. Dua supercar 2007 dengan mesin 5.4L V8. GT Aero adalah hadiah paling langka di Christmas Auction Garage.",
+     "jenis": "berubah",
+     "kutipan": "The Vektor GT is balanced for the Christmas Lot, and it is an Epic",
+     "alasan": "Catatan sekarang menyebut Avelin Vektor GT SUPER RARE, sedangkan pengumuman ini menyebutnya Epic."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -117,6 +134,7 @@
   "1584892372695912541": "4971b2b080a0",
   "1584898954833961105": "972b55b16203",
   "1584895630646579312": "16adc843711a",
-  "1584903574855622658": "e5dbdb7bf115"
+  "1584903574855622658": "e5dbdb7bf115",
+  "1584908554219954276": "fc0717ae121a"
  }
 }

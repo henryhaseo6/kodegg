@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:01:20.232Z",
+ "updatedAt": "2026-12-22T12:42:20.405Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,13 +22,13 @@
   "1582830229150499087": "1584896413412753431",
   "1583047144301006979": "1584869069352472679",
   "1583056298260439101": "1584510973534797845",
-  "1583072703068373043": "1584783912922779691",
+  "1583072703068373043": "1584905789406056514",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1584740936574050340",
-  "1583710403215630387": "1584876020807246018",
+  "1583710403215630387": "1584905531657822309",
   "1583839939781599292": "1584903574855622658",
   "1584088213268594859": "1584788493291229205",
-  "1584114733475438642": "1584899067471732857",
+  "1584114733475438642": "1584908554219954276",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584895630646579312",
   "1584636479571886150": "1584855088252452898"
@@ -3940,11 +3940,11 @@
    "platform": "roblox",
    "server": "100 Days at Sea",
    "url": "https://discord.com/channels/1440719174899990612/1470118919258767381/1583571467172577332",
-   "channelAsal": null,
+   "channelAsal": "100 Days at Sea #updates",
    "kode": [
     {
      "code": "MERRYXMAS",
-     "reward": null,
+     "reward": "Dragon Egg",
      "endsAt": null
     }
    ],
@@ -4016,31 +4016,31 @@
    "platform": "mobile",
    "server": "Infinity Nikki",
    "url": "https://discord.com/channels/1245702850340978751/1253227663263531018/1579071959407271967",
-   "channelAsal": null,
+   "channelAsal": "Infinity Nikki #redeem-codes",
    "kode": [
     {
      "code": "ABIRTHDAYSONGFORNIKKI",
-     "reward": null,
+     "reward": "126",
      "endsAt": "2026-12-31T15:59:00.000Z"
     },
     {
      "code": "BIRTHDAYCAKEFORNIKKI",
-     "reward": null,
+     "reward": "126",
      "endsAt": "2026-12-31T15:59:00.000Z"
     },
     {
      "code": "BELLSRINGFORNIKKISBDAY",
-     "reward": null,
+     "reward": "500 + 12k + 2",
      "endsAt": "2026-12-31T15:59:00.000Z"
     },
     {
      "code": "EVERYFRAMEHAPPYNIKKI",
-     "reward": null,
+     "reward": "100",
      "endsAt": "2026-12-31T15:59:00.000Z"
     },
     {
      "code": "AWINTERWITHNIKKI",
-     "reward": null,
+     "reward": "520",
      "endsAt": "2026-12-31T15:59:00.000Z"
     }
    ],
@@ -4184,7 +4184,7 @@
    "kode": [
     {
      "code": "PIXELMAS",
-     "reward": "50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25",
+     "reward": "50K gems + 15,000 ORE + 500 crest tokens",
      "endsAt": null
     }
    ],
@@ -4831,7 +4831,7 @@
    "kode": [
     {
      "code": "HBDFISH",
-     "reward": null,
+     "reward": "3h auto-fishing ticket + 2-day Angkot rental + 1-day Family Trike rental + 10 bail cards",
      "endsAt": "2027-01-03T15:48:00.000Z"
     }
    ],
@@ -5004,7 +5004,7 @@
    "kode": [
     {
      "code": "FINALLYFREEFROMEXAMS",
-     "reward": null,
+     "reward": "1 free war bond",
      "endsAt": "2026-12-21T18:30:00.000Z"
     }
    ],
@@ -6529,7 +6529,7 @@
    "kode": [
     {
      "code": "CHRISTMASSPIRITRUKIA",
-     "reward": null,
+     "reward": "70% currency boost",
      "endsAt": null
     }
    ],
@@ -6860,12 +6860,12 @@
    "kode": [
     {
      "code": "10KMEMBERS",
-     "reward": "- 5x cash boost for 20 minutes",
+     "reward": "5x cash boost for 20 minutes",
      "endsAt": null
     },
     {
      "code": "BESTCOMMUNITY",
-     "reward": "- 5x garage for 20 minutes",
+     "reward": "5x garage for 20 minutes",
      "endsAt": null
     },
     {
@@ -6951,12 +6951,12 @@
    "kode": [
     {
      "code": "10KMEMBERS",
-     "reward": "5x cash boost for 20 minutes _[Added 22/12/2026]",
+     "reward": "5x cash boost for 20 minutes",
      "endsAt": null
     },
     {
      "code": "ADVENT22",
-     "reward": "20 min cash _[Added 22/12/2026]",
+     "reward": "20 min cash",
      "endsAt": null
     }
    ],
@@ -8289,7 +8289,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "♾️ Whimsical Moments | A Special Challenge from Cicia After days of exploring Cicia, stylists have surely taken in its many sights and wonders. Now, are you ready for a special challenge? Take a close look at each picture and pick out all the elements associated with Cicia City a",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1584876976877994134",
@@ -8526,6 +8527,60 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Other Games Pizza Factory Tycoon Update https://www.roblox.com/games/470702250/Pizza-Factory-Tycoon Release Notes - v1.1.0 **🍕 RETRO DINER UPDATE!** - Build a 1950s diner with shiny chrome, glowing neon and checkerboard floors! - Over 60 Retro items to unlock, from red booths t"
+  },
+  {
+   "id": "1584905531657822309",
+   "waktu": "2026-12-22T12:08:44.868000+00:00",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1584873240914952192",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "♾️ Whimsical Moments | A Special Challenge from Cicia After days of exploring Cicia, stylists have surely taken in its many sights and wonders. Now, are you ready for a special challenge? Take a close look at each picture and pick out all the elements associated with Cicia City a"
+  },
+  {
+   "id": "1584905789406056514",
+   "waktu": "2026-12-22T12:09:46.320000+00:00",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1584902313083019426",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# Home Chroma | Let's Deck the Halls and Unwrap Some Gifts! We've heard quite a few Adventurers say their little cottage could use a makeover. Fair enough. The place the Goddess left you has seen a few winters! Wait, did someone say Christmas decorations for the house? We heard y"
+  },
+  {
+   "id": "1584907501499850834",
+   "waktu": "2026-12-22T12:01:55.407Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1584903814253780992",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "📜 **Wuthering Waves Official Discord Version 4.0 Community Event — Buffalo Rock Alliance Is Now Live!** Rovers, the Bounty Board is now open! Take on bounties across the New Federation! Join discussions, cast your votes, capture the wilderness, and complete challenges to earn Bo",
+   "ai": true
+  },
+  {
+   "id": "1584908554219954276",
+   "waktu": "2026-12-22T12:17:13.679Z",
+   "game": "mechanic-legends-wffi",
+   "platform": "roblox",
+   "server": "Mechanic Legends",
+   "url": "https://discord.com/channels/1491314257126756352/1555382928861696113/1584907665765826591",
+   "channelAsal": "Mechanic Legends #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "To clear confusion about the Christmas Junkyard! The Christmas Junkyard now shows more context in new servers. Apologies for the confusion! The regular **Vektor GT** is the **only Christmas Junkyard exclusive**, the rest can be found in normal junkyard! Just Increased odds in the",
+   "ai": true
   }
  ]
 }
