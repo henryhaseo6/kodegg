@@ -125,6 +125,9 @@ export const PENGUMUMAN_MANUAL = [
     teks: "(EXPIRED) FREE 2X MONEY\n`NEWZONE` → 2x Money for 5 min!", kode: [{ code: "NEWZONE", reward: "2x Money for 5 minutes" }] },
   { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-19T10:10:00Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1583788485838512245", dariTeks: true,
     teks: "FREE 2X TRAINING\n`KING` → 2x Training for 5 min!", kode: [{ code: "KING", reward: "2x Training for 5 minutes" }] },
+  // Bot membaca hadiahnya cuma "5 min". Jamnya persis sama dengan pesan di feed, supaya entri ini yang menang.
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-22T00:23:37.604Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1584728082130935869", dariTeks: true,
+    teks: "FREE 2X MONEY\n`GUNDRIP` → 2x Money for 5 min!", kode: [{ code: "GUNDRIP", reward: "2x Money for 5 minutes" }] },
   // Build an AI — #announcements (ekspor pemilik situs 21 Des 2026). Tak satu pun menulis batas waktu. Untuk boost 2x
   // developer tak menyebut lamanya, jadi hadiahnya dibiarkan kosong supaya "10 minutes" dari situs lain tetap tampil.
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-06T21:37:52Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1579250551105790096", dariTeks: true,
