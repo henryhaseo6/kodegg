@@ -480,6 +480,12 @@ test("daftar kode dengan syarat level, hadiah berlabel, dan \"CODE - X\" (ketemu
   assert.deepEqual(baca("NEW UPDATE\nSTARFALL | Level 10 unit\nUse the codes menu to redeem.").map(([k]) => k), []);
 });
 
+test("dua kode beserta hadiahnya dalam satu kalimat (Mechanic Legends, 22 Des 2026)", () => {
+  const k = (t) => kodeDariPengumuman(t).kode.map((x) => [x.code, x.reward]);
+  assert.deepEqual(k("Use the Code **CANDYCANE** for 2,500 Candy Canes, and also **TheBestGift** for ***$40,000 CASH!***"), [["CANDYCANE", "2,500 Candy Canes"], ["TheBestGift", "$40,000 CASH"]]);
+  assert.deepEqual(k("Use code ABC123 for 500 Gems and 3 Spins for free"), [["ABC123", "500 Gems and 3 Spins for free"]]);
+});
+
 test("stempel Discord gaya baru <t:…:s> dibaca sebagai masa berlaku (Roll for Cars, 21 Des 2026)", () => {
   const teks = "1) **10KMEMBERS** - 5x Money Boost for 20 minutes  |  expires at: <t:1798482600:s>\n\n2) **ADVENT22** - 20 Minutes of Cash  |  expires at: <t:1798482600:S>";
   const { kode } = kodeDariPengumuman(teks, { asal: "Roll for Cars #codes", waktu: "2026-12-21T19:52:08Z" });
