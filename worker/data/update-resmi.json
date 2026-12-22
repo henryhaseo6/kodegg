@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:13:13.947Z",
+ "updatedAt": "2026-12-22T12:21:59.224Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2345,6 +2345,34 @@
    }
   ],
   "mechanic-legends-wffi": [
+   {
+    "id": "1584908554219954276",
+    "waktu": "2026-12-22T12:17:13.679Z",
+    "url": "https://discord.com/channels/1491314257126756352/1555382928861696113/1584907665765826591",
+    "jenis": "update",
+    "judul": {
+     "id": "Penjelasan Christmas Junkyard",
+     "en": "Christmas Junkyard clarification"
+    },
+    "isi": {
+     "id": "Christmas Junkyard kini menampilkan lebih banyak keterangan di server baru. Hanya Vektor GT biasa yang eksklusif di sana, mobil lainnya juga ada di junkyard biasa.",
+     "en": "The Christmas Junkyard now shows more context in new servers. Only the regular Vektor GT is exclusive to it, and the other cars can also be found in the normal junkyard."
+    },
+    "rincian": {
+     "id": [
+      "Peluang: di Christmas Junkyard lot, peluang mobil lain lebih besar",
+      "Christmas modifications: hanya muncul di Christmas Lot",
+      "Christmas Lights: modifikasi paling langka yang bisa muncul di mobil",
+      "Nilai mobil: semua Christmas Modifications menaikkan nilai mobil"
+     ],
+     "en": [
+      "Odds: other cars have increased odds in the Christmas Junkyard lot",
+      "Christmas modifications: only spawn during the Christmas Lot",
+      "Christmas Lights: the rarest modification that can spawn on a car",
+      "Car value: all Christmas Modifications increase car value"
+     ]
+    }
+   },
    {
     "id": "1584892481537835051",
     "waktu": "2026-12-22T11:03:34.298Z",
@@ -5372,6 +5400,8 @@
   "1584905789406056514": "c2148c34082b",
   "1584903574855622658": "e5dbdb7bf115",
   "1584741069130838187": "a6f772f419b8",
-  "1584903543725573042": "56c8c325aa9d"
+  "1584903543725573042": "56c8c325aa9d",
+  "1584907501499850834": "cc6a07f13cd2",
+  "1584908554219954276": "fc0717ae121a"
  }
 }
