@@ -619,3 +619,18 @@ test("Mobile Legends: season urut, peringkat hero berurutan dan berpotret, dan a
   for (const x of [...c.lain, ...c.mendatang, ...c.update]) assert.equal(n(x.id.join(" ")), n(x.en.join(" ")), x.en[0]);
   for (const u of c.update) (u.rincian?.id ?? []).forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
+
+test("Ability Craft: HYPE26 dari Discord resmi, jumlah ability cocok dengan hitungannya, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const c = catatanGame("ability-craft"), manual = pesanManual().filter((p) => p.game === "ability-craft");
+  const hidup = (now) => (kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual }).aktif.get("ability-craft") ?? []).map((k) => [k.code, k.reward, k.endsAt]);
+  assert.deepEqual(hidup("2026-12-22T16:00:00Z"), [["HYPE26", "5 Hype Packs", "2026-12-26T19:12:00Z"]]);
+  assert.deepEqual(hidup("2026-12-26T20:00:00Z"), []);
+  for (const b of c.angka[0].baris) { const n = Number(/\d+/.exec(b.nama.en)[0]); assert.equal(Number(/^\d+/.exec(b.en)[0]), (n * (n - 1)) / 2 + (n * (n - 1) * (n - 2)) / 6, b.nama.en); }
+  for (const g of c.gambar) assert.ok(existsSync(new URL(`../public${g.src}`, import.meta.url)), g.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]);
+});
