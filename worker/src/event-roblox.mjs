@@ -54,7 +54,7 @@ export function uraiEvent(game, daftar, { now = Date.now(), nama = null } = {}) 
     const waktu = new Date(mulai).toISOString();
     const teks = [e.title, e.subtitle, e.description].map((x) => String(x ?? "").trim()).filter(Boolean).join("\n");
     const { kode } = kodeDariPengumuman(teks, { asal: "Roblox #event", waktu });
-    pesan.push({ p: { id: idSitus(`event:${e.id}`, waktu), waktu, game, platform: "roblox", server: `${nama ?? game} (event Roblox)`, situs: true, event: true, url: `https://www.roblox.com/events/${e.id}`, cuplikan: teks.replace(/\s+/g, " ").slice(0, 300), kode }, teks });
+    pesan.push({ p: { id: idSitus(`event:${e.id}`, waktu), waktu, game, platform: "roblox", server: `${nama ?? game} (event Roblox)`, situs: true, event: true, url: `https://www.roblox.com/events/${e.id}`, cuplikan: teks.replace(/\s+/g, " ").slice(0, 300), kode, ...(akhir > mulai ? { akhir: new Date(akhir).toISOString() } : {}) }, teks });
   }
   return { jadwal: jadwal.sort((a, b) => a.mulai.localeCompare(b.mulai)).slice(0, JADWAL_MAKS), pesan };
 }

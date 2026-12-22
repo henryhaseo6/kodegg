@@ -9,8 +9,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// USD per 1 juta token (platform.claude.com, dicek 20 Des 2026).
-export const HARGA = { "claude-haiku-5-5": { masuk: 0.1, keluar: 0.5 }, "claude-sonnet-5-5": { masuk: 2, keluar: 10 } };
+// USD per 1 juta token (platform.claude.com, dicek 22 Des 2026).
+export const HARGA = { "claude-haiku-5-5": { masuk: 0.1, keluar: 0.5 }, "claude-sonnet-5-5": { masuk: 2, keluar: 10 }, "claude-sonnet-5-6": { masuk: 2, keluar: 10 } };
 export const MURAH = "claude-haiku-5-5";
 const TANGGAL_ISI = 26, SIMPAN_HARI = 70;
 const REM = 0.85, HENTI = 0.97, SEHARI = 0.1;
