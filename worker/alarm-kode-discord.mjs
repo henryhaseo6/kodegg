@@ -9,7 +9,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { kodeKita } from "./baca-discord.mjs";
-import { rencanaCekKode, LABEL } from "./src/alarm-kode-discord.mjs";
+import { petaTangan, rencanaCekKode, rencanaTutup, LABEL } from "./src/alarm-kode-discord.mjs";
 import { rencanaCekDeskripsi } from "./src/alarm-deskripsi.mjs";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
@@ -44,10 +44,12 @@ async function main() {
   const kita = await kodeKita().catch(() => null);
   const teks = await readFile(resolve(dirname(FEED), "discord-teks.json"), "utf8").then((x) => JSON.parse(x).teks, () => null);
   // Kode yang sudah dimasukkan tangan (pengumuman-manual.mjs) tak perlu dialarmkan lagi.
-  if (kita) for (const p of pesanManual()) for (const k of p.kode ?? []) { const g = k.game ?? p.game; if (!kita.has(g)) kita.set(g, new Map()); kita.get(g).set(String(k.code).toLowerCase(), "manual"); }
+  const manual = pesanManual();
+  if (kita) for (const p of manual) for (const k of p.kode ?? []) { const g = k.game ?? p.game; if (!kita.has(g)) kita.set(g, new Map()); kita.get(g).set(String(k.code).toLowerCase(), "manual"); }
   const opsi = {
     teks,
     dikenal: kita && new Map([...kita].map(([g, m]) => [g, new Set(m.keys())])),
+    tangan: petaTangan(manual),
     mention: process.env.GITHUB_REPOSITORY_OWNER || null,
     runUrl: process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL ?? "https://github.com"}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}` : null,
   };
@@ -74,6 +76,12 @@ async function main() {
     const baru = await gh("POST", `/repos/${repo}/issues`, { title: x.title, body: x.body, labels: [LABEL] });
     console.log(`alarm cek-kode: issue #${baru.number} dibuka — ${x.title}`);
     console.log(`::warning title=Kode perlu dicek manual::${x.title} — issue #${baru.number}`);
+  }
+  // Yang sudah beres ditutup sendiri (issue #48, 22 Des 2026: dua kodenya sudah dimasukkan tangan).
+  for (const x of rencanaTutup(issues, opsi)) {
+    await gh("POST", `/repos/${repo}/issues/${x.nomor}/comments`, { body: x.komentar });
+    await gh("PATCH", `/repos/${repo}/issues/${x.nomor}`, { state: "closed", state_reason: "completed" });
+    console.log(`alarm cek-kode: issue #${x.nomor} ditutup — ${x.komentar}`);
   }
   if (!r.length) console.log("alarm cek-kode: tak ada kode baru yang perlu dicek manual.");
 }

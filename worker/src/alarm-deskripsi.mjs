@@ -9,7 +9,7 @@
 
 export const MAKS_UMUR_MS = 7 * 864e5;
 
-const inti = (k) => String(k ?? "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "") || encodeURIComponent(String(k ?? ""));
+export const inti = (k) => String(k ?? "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "") || encodeURIComponent(String(k ?? ""));
 export const penandaDeskripsi = (game, kode) => `<!-- kodegg-cek-deskripsi:${game}:${inti(kode)} -->`;
 // Teks pihak ketiga: "@nama" tak boleh jadi sebutan GitHub sungguhan, ` tak boleh memecah format.
 const aman = (t) => String(t ?? "").replace(/@/g, "@\u200b").replace(/`/g, "'").replace(/<!--|-->/g, "");

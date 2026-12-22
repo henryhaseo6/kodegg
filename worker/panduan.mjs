@@ -138,6 +138,25 @@ export function terapkanBalasan(ubah, issues, { pemilik, cocok = () => true, now
   return ubah.map((u) => hasil.get(u.id));
 }
 
+/**
+ * Usulan yang menunggu tapi sudah dibereskan di luar jalur balasan → "basi", supaya emailnya tertutup sendiri. Murni.
+ *  - `sebab: "ditulis"`: bagiannya sudah diubah tangan di catatan. Teks lamanya tak ada lagi, jadi "ya" pun tak bisa
+ *    memasangnya. Baris baru baru dianggap ditulis kalau barisnya memang sudah ada: baris tetangganya yang berubah
+ *    belum berarti apa-apa.
+ *  - `sebab: "ditutup"`: issue-nya ditutup tangan tanpa balasan (#40, 22 Des 2026: isinya ditulis di bagian lain).
+ */
+export function tandaiBeres(ubah, { catatan, issues = [], now = new Date().toISOString() }) {
+  const tutup = new Set(issues.filter((i) => i.state === "closed").flatMap((i) => idDiIssue(i.body)));
+  return ubah.map((u) => {
+    if (u.status !== "menunggu") return u;
+    const poin = poinPanduan(catatan[u.game]);
+    const ditulis = u.jenis === "tambahan" ? poin.some((p) => p.kunci[0] === "baris" && p.kunci[1] === u.kunci[1] && p.nama === u.baru.nama) : !poin.some((p) => masihSama(p, u));
+    const sebab = ditulis ? "ditulis" : tutup.has(u.id) ? "ditutup" : null;
+    return sebab ? { ...u, status: "basi", sebab, diputus: now } : u;
+  });
+}
+const masihSama = (p, u) => p.kunci.join("|") === u.kunci.join("|") && p.id === u.lama.id && p.en === u.lama.en;
+
 const aman = (t) => String(t ?? "").replace(/\s+/g, " ").trim().replace(/@/g, "@\u200b").replace(/<!--|-->/g, "").replace(/([\\`*_[\]<>|#])/g, "\\$1");
 const tgl = (w) => new Date(w).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" });
 
@@ -179,14 +198,16 @@ const ambilIssue = () => gh("GET", `/issues?state=all&labels=${LABEL}&per_page=1
 export async function setujui() {
   const d = await bacaUbah(DATA);
   if (!d.ubah.some((u) => u.status === "menunggu" || u.status === "tayang")) { console.log("Panduan: tak ada yang menunggu balasan."); return; }
-  const issues = (await ambilIssue()).filter((i) => i.comments > 0 && idDiIssue(i.body).length);
+  const semua = await ambilIssue(), issues = semua.filter((i) => i.comments > 0 && idDiIssue(i.body).length);
   for (const i of issues) i.komentar = (await gh("GET", `/issues/${i.number}/comments?per_page=100`)).map((k) => ({ oleh: k.user?.login, teks: k.body }));
   const catatan = Object.fromEntries(semuaCatatan());
-  const cocok = (u) => poinPanduan(catatan[u.game]).some((p) => p.kunci.join("|") === u.kunci.join("|") && p.id === u.lama.id && p.en === u.lama.en);
-  const ubah = terapkanBalasan(d.ubah, issues, { pemilik: process.env.GITHUB_REPOSITORY_OWNER ?? repo.split("/")[0], cocok });
+  const cocok = (u) => poinPanduan(catatan[u.game]).some((p) => masihSama(p, u));
+  // Balasan dulu: "ya" yang datang bersamaan dengan issue ditutup tetap dipasang.
+  const dibalas = terapkanBalasan(d.ubah, issues, { pemilik: process.env.GITHUB_REPOSITORY_OWNER ?? repo.split("/")[0], cocok });
+  const ubah = tandaiBeres(dibalas, { catatan, issues: semua });
   const beda = ubah.filter((u, i) => u.status !== d.ubah[i].status);
   if (beda.length) await simpan(DATA, { ...d, ubah });
-  console.log(`Panduan: ${beda.length} balasan diterapkan${beda.length ? `: ${beda.map((u) => `${u.game} ${u.status}`).join(", ")}` : ""}`);
+  console.log(`Panduan: ${beda.length} usulan diputuskan${beda.length ? `: ${beda.map((u) => `${u.game} ${u.status}${u.sebab ? ` (${u.sebab})` : ""}`).join(", ")}` : ""}`);
 }
 
 export async function kirim() {
@@ -204,7 +225,7 @@ export async function kirim() {
   for (const i of issues.filter((x) => x.state === "open")) {
     const U = idDiIssue(i.body).map((id) => per.get(id));
     if (!U.length || U.some((u) => u?.status === "menunggu")) continue;
-    await gh("POST", `/issues/${i.number}/comments`, { body: `Beres. ${U.map((u, n) => `Nomor ${n + 1} ${KATA[u?.status] ?? "dilewati"}`).join(", ")}.` });
+    await gh("POST", `/issues/${i.number}/comments`, { body: `Beres. ${U.map((u, n) => `Nomor ${n + 1} ${(u?.sebab === "ditulis" ? "sudah ditulis langsung di catatannya" : KATA[u?.status]) ?? "dilewati"}`).join(", ")}.` });
     await gh("PATCH", `/issues/${i.number}`, { state: "closed" });
   }
 }
