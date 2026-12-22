@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:01:58.442Z",
+ "updatedAt": "2026-12-22T06:14:24.883Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -2554,6 +2554,14 @@
     "judul": "NEXT UPDATE?!",
     "mulai": "2026-12-26T15:00:00.000Z",
     "akhir": "2026-12-27T17:00:00.000Z"
+   }
+  ],
+  "racket-rivals": [
+   {
+    "id": "4402638756123902621",
+    "judul": "VAULT RESCUE!",
+    "mulai": "2026-12-24T12:30:02.962Z",
+    "akhir": "2027-01-09T12:30:02.962Z"
    }
   ],
   "ragdoll-craft-sandbox": [
