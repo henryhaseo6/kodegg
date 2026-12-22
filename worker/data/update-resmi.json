@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:41:42.275Z",
+ "updatedAt": "2026-12-22T15:52:02.377Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3794,6 +3794,45 @@
     }
    }
   ],
+  "shinobi-origins": [
+   {
+    "id": "1584959698019291418",
+    "waktu": "2026-12-22T15:42:05.959Z",
+    "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
+    "jenis": "update",
+    "judul": {
+     "id": "Safe zone Grass Village dan Mastery mode",
+     "en": "Grass Village safe zone and mode Mastery"
+    },
+    "isi": {
+     "id": "Seluruh Grass Village kini safe zone, dan jalur Kuromu, Shikaku, dan Suzanu pindah dari skill tree ke Mastery. Dua mode sekaligus di-nerf.",
+     "en": "All of Grass Village is now a safe zone, and the Kuromu, Shikaku and Suzanu paths moved from the skill tree to Mastery. Using two modes at once was nerfed."
+    },
+    "rincian": {
+     "id": [
+      "Grass Village: seluruh desa dari gerbang ke dalam jadi safe zone, pemain tidak bisa saling memukul, NPC tetap menyerang",
+      "Kamui Dimension: tidak pernah membawa siapa pun ke dalam safe zone, dan lewat portal hanya party atau pemain dengan PvP on yang bisa ikut",
+      "Dua mode sekaligus (NERF): Ninjutsu dan Taijutsu dihitung dari yang lebih besar penuh ditambah setengah yang lebih kecil, dan pengurangan cooldown jutsu dari semua mode maksimal 1.5 s",
+      "Mastery: jalur Kuromu, Shikaku, dan Suzanu naik lewat Mastery (0 sampai 100) dengan mengalahkan NPC saat mode aktif, dan boost 2x MASTERY dihitung",
+      "Form: Kuromu Two Tails di 15, Three Tails di 35, Four Tails di 60, Six Tails di 100; Shikaku Blood Form di 40, Hybrid Form di 100",
+      "Boss: Kamui Dimension kembali membawa boss dan menutup setelah 5 s, sedangkan raid boss Kuromu dan Shikaku tidak ditarik masuk",
+      "Chakra: mengisi chakra (C) sekarang sekitar 2.5 s dari kosong untuk semua pemain",
+      "Akuma Obuto: pembeli lama yang belum dapat outfit, mask, dan Gonpai mendapatkannya sekali, atau 50 spins + 1 Stat Reset kalau sudah punya ketiganya"
+     ],
+     "en": [
+      "Grass Village: the whole village from the gate in is a safe zone, players can't hit each other, NPCs still attack",
+      "Kamui Dimension: never takes anyone inside the safe zone, and through the portal only your party or players with PvP on can follow",
+      "Two modes at once (NERF): Ninjutsu and Taijutsu = the bigger one in full + half of the smaller one, and jutsu cooldown reduction from all modes caps at 1.5 s",
+      "Mastery: the Kuromu, Shikaku and Suzanu paths level up through Mastery (0 to 100) by defeating NPCs while the mode is on, and 2x MASTERY boosts count",
+      "Forms: Kuromu Two Tails at 15, Three Tails at 35, Four Tails at 60, Six Tails at 100; Shikaku Blood Form at 40, Hybrid Form at 100",
+      "Bosses: Kamui Dimension takes bosses again and closes after 5 s, while raid bosses Kuromu and Shikaku are not pulled in",
+      "Chakra: charging chakra (C) now takes about 2.5 s from empty for everyone",
+      "Akuma Obuto: early buyers missing the outfit, mask and Gonpai get them once, or 50 spins + 1 Stat Reset if they had all three"
+     ]
+    },
+    "besar": true
+   }
+  ],
   "shoot-to-steal-an-egg": [
    {
     "id": "1581672288607593274",
@@ -5558,7 +5597,9 @@
   "1584948936370819237": "e5fe09537536",
   "1584950054953820323": "4dd113507e0a",
   "1584950382910513375": "fa7de7b5e3b7",
-  "1584958140095533188": "1b2cbae32350"
+  "1584958140095533188": "1b2cbae32350",
+  "1584959698019291418": "9689c9d08158",
+  "1584959745926627481": "2660c26aeda8"
  },
  "ditahan": []
 }
