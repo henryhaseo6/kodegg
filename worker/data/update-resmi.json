@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T01:06:36.449Z",
+ "updatedAt": "2026-12-22T01:21:36.483Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -3865,6 +3865,20 @@
   ],
   "tlon": [
    {
+    "id": "1584740936574050340",
+    "waktu": "2026-12-22T00:00:19.861Z",
+    "url": "https://discord.com/channels/961211379472293908/961485134010408980/1584722219571871977",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "Maintenance rutin 22 Desember",
+     "en": "Regular maintenance on 22 December"
+    },
+    "isi": {
+     "id": "Maintenance rutin berlangsung pada 22 Desember pukul 5:00 AM sampai 5:15 AM (Server Time). Game tidak bisa diakses selama waktu itu.",
+     "en": "Regular maintenance runs on 22 December from 5:00 AM to 5:15 AM (Server Time). The game cannot be accessed during this time."
+    }
+   },
+   {
     "id": "1584360662883238051",
     "waktu": "2026-12-20T23:46:37.566Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1584356382751203468",
@@ -4966,6 +4980,7 @@
   "1584707965661741172": "72a94ed8fc0d",
   "1584722271296140692": "5eedc61e5356",
   "1584732213998657608": "fcb0917b7bc6",
-  "1584737397307055150": "bbb04999648b"
+  "1584737397307055150": "bbb04999648b",
+  "1584740936574050340": "6c3ebbaa33e0"
  }
 }
