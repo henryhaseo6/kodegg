@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:52:35.209Z",
+ "updatedAt": "2026-12-22T16:11:28.405Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -21,7 +21,7 @@
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
   "1582830229150499087": "1584920712659861645",
-  "1583047144301006979": "1584869069352472679",
+  "1583047144301006979": "1584963662962237463",
   "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584905789406056514",
   "1583100724567609525": "1584285119391338707",
@@ -9320,11 +9320,11 @@
     },
     {
      "kode": "KANESRIGHTABTDATDOE",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "SMALLDELAY",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "SUBSCRIBETOIAMILB",
@@ -9348,7 +9348,7 @@
     },
     {
      "kode": "ANUBISFIX",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "500CCU",
@@ -9572,6 +9572,18 @@
    "kandidat": [],
    "cuplikan": "<#1572445218983383040> **9MVISITS - 35 SPINS AND 15 2X LUCK** **400KFAV - Reset Status** **50KLIKES - RESET SKILL TREE** **60KDC - 30 MINUTES 2X DROP AND XP**",
    "ai": true
+  },
+  {
+   "id": "1584963662962237463",
+   "waktu": "2026-12-22T15:59:44.451000+00:00",
+   "game": "afkac",
+   "platform": "mobile",
+   "server": "AFK Arena",
+   "url": "https://discord.com/channels/441477431501783060/1318112317916975124/1584963514152521801",
+   "channelAsal": "AFK Arena #companions-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] Collaboration Heroes' Skills Showcase! ✨ Be sure to check out the special skills unique to these collaboration heroes right now!"
   }
  ]
 }
