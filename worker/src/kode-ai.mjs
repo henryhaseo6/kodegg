@@ -63,12 +63,17 @@ const katanya = (s) => String(s ?? "").replace(/<a?:\w+:\d+>|:\w{2,40}:/g, " ").
 // Hadiah cuma ditampilkan dalam bahasa situs (ID/EN); aksara lain berarti disalin dari pengumuman bahasa lain.
 const AKSARA_LAIN = /[\p{Script=Thai}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}]/u;
 /**
+ * Tiap bagian hadiah menyebut barangnya, atau uang. Di pengumuman yang nama barangnya cuma emoji
+ * (`<:diamond:…>126`), yang tersisa hanya angka: "126", "500 + 12k + 2" tak berarti apa-apa. Murni.
+ */
+export const hadiahBernama = (h) => String(h ?? "").split(/\s*\+\s+|\s+\+\s*/).every((b) => /\p{Sc}\s*\d/u.test(b) || /\p{L}{2,}/u.test(b.replace(/(?<![\p{L}\p{N}])[x×]?\d[\d.,]*(?:mil|[kmbx×])?(?![\p{L}\p{N}])/giu, " ")));
+/**
  * Hadiah bacaan AI yang sudah dirapikan, atau null kalau tak bisa dibuktikan: tiap bagiannya (dipisah " + ")
  * harus tertulis berurutan di pengumumannya, dan kode lain tak boleh ikut di dalamnya. Murni.
  */
 export function hadiahSah(teks, hadiah, kodeLain = []) {
   const h = String(hadiah ?? "").replace(/<a?:\w+:\d+>/g, " ").replace(/[*_~`|]+/g, " ").replace(/\s+/g, " ").replace(/^[\s\-–—:•+]+|[\s!.,;:•+]+$/g, "").trim();
-  if (h.length < 2 || h.length > 240 || AKSARA_LAIN.test(h)) return null;
+  if (h.length < 2 || h.length > 240 || AKSARA_LAIN.test(h) || !hadiahBernama(h)) return null;
   const isi = ` ${katanya(teks).join(" ")} `, kata = ` ${katanya(h).join(" ")} `;
   if (kodeLain.some((k) => k && kata.includes(` ${katanya(k).join(" ")} `))) return null;
   return h.split(/\s*\+\s+|\s+\+\s*/).every((b) => { const k = katanya(b); return k.length > 0 && isi.includes(` ${k.join(" ")} `); }) ? h : null;
@@ -196,7 +201,8 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   // Hadiah: bacaan AI yang dipakai, juga saat AI bilang tak disebut. Diukur 22 Des 2026 di 253 pengumuman:
   // AI 171 dari 191 hadiah persis (sisanya hampir semua beda tanda baca), aturan 78, dan saat AI
   // mengosongkan, isian aturan tak pernah benar ("24H Admin Abuse Code", "celebrate with us").
-  const berhadiah = (k) => (!ai.hadiah || k.dariGambar || (!A.has(kunci(k.code)) && !(kunci(k.code) in ai.hadiah)) ? k : { ...k, reward: ai.hadiah[kunci(k.code)] ?? null });
+  const hadiahAi = (k) => { const h = ai.hadiah[kunci(k)]; return h && hadiahBernama(h) ? h : null; }; // diperiksa lagi: hasil lama yang tersimpan ditempelkan tiap jam
+  const berhadiah = (k) => (!ai.hadiah || k.dariGambar || (!A.has(kunci(k.code)) && !(kunci(k.code) in ai.hadiah)) ? k : { ...k, reward: hadiahAi(k.code) });
   // Kode yang tak dikenal aturan: masa berlakunya dibaca dari teksnya, sama seperti entri manual.
   const dariAi = (k) => berhadiah({ code: k, reward: null, endsAt: teks === null ? null : tanggalBerlaku(teks, p.waktu, p.channelAsal ?? p.server ?? "", [k]) });
   const kode = [], ragu = [];
