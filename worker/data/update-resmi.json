@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T07:06:14.695Z",
+ "updatedAt": "2026-12-22T07:32:20.207Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -1950,6 +1950,21 @@
   ],
   "hsr": [
    {
+    "id": "1584834387147620394",
+    "waktu": "2026-12-22T06:03:36.083Z",
+    "url": "https://discord.com/channels/884849473329692723/894451265323552808/1584813639552999465",
+    "jenis": "event",
+    "sampai": "2027-02-01",
+    "judul": {
+     "id": "Event Warp Version 4.8 Fase I dengan drop rate Ellen dan Astra Yao",
+     "en": "Version 4.8 Event Warp: Phase I with boosted Ellen and Astra Yao rates"
+    },
+    "isi": {
+     "id": "Drop rate Ellen (Destruction: Ice), Astra Yao (Harmony: Quantum), dan Light Cone bintang 5 \"No Shifts on Rainy Days (Destruction)\" serta \"Shine Bright Like Her (Harmony)\" dinaikkan untuk waktu terbatas. Warp berlangsung dari setelah update 23 Desember 2026 hingga 1 Februari 2027 pukul 03:59 (UTC+8).",
+     "en": "Drop rates are boosted for Ellen (Destruction: Ice), Astra Yao (Harmony: Quantum), and 5-star Light Cones \"No Shifts on Rainy Days (Destruction)\" and \"Shine Bright Like Her (Harmony).\" Warp runs after the Version 4.8 update on 23 December 2026 until 1 February 2027 03:59 (UTC+8)."
+    }
+   },
+   {
     "id": "1584498052159246456",
     "waktu": "2026-12-21T06:08:25.957Z",
     "url": "https://discord.com/channels/884849473329692723/894451265323552808/1584452467507077140",
@@ -2683,15 +2698,15 @@
    {
     "id": "1584819180794806475",
     "waktu": "2026-12-22T05:52:48.399Z",
-    "url": "https://discord.com/channels/1224197061889757204/1224240425762816031/1584810922969407549",
+    "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584832710847766580",
     "jenis": "update",
     "judul": {
      "id": "Version 1.6: Crimson Vows and Final Bows",
      "en": "Version 1.6: Crimson Vows and Final Bows"
     },
     "isi": {
-     "id": "Maintenance berlangsung 22 Desember 2026 pukul 22:00 UTC sampai 23 Desember 2026 pukul 03:00 UTC, lalu Version 1.6 rilis dengan Nitsa dan rerun Iroi.",
-     "en": "Maintenance runs from 22 December 2026 22:00 UTC to 23 December 2026 03:00 UTC, then Version 1.6 goes live with Nitsa and the Iroi rerun."
+     "id": "Maintenance berlangsung 23 Desember 2026 pukul 06:00 sampai 11:00 (UTC+8), lalu Version 1.6 rilis dengan Nitsa dan rerun Iroi.",
+     "en": "Maintenance runs on 23 December 2026 from 06:00 to 11:00 (UTC+8), then Version 1.6 goes live with Nitsa and the Iroi rerun."
     },
     "rincian": {
      "id": [
@@ -2699,16 +2714,18 @@
       "Cerita: episode utama baru A Carnival Night to Forget, dan City Hangouts baru bersama Nitsa",
       "Mode: mode Invitation baru dengan Nitsa, dan Anomaly Pilgrimage baru: Inquisitor",
       "Event: Camp & Roam, Anomaly Rumble, Shadows of the Past, Zero's Companion, dan Stamina Recharge",
+      "Camp & Roam Mystery Boxes: buka dengan Fons atau Annulith, harga naik tiap box, total 15 box, sampai 3 Februari pukul 05:59 (UTC+8)",
       "Web event: Pop Toys Selection",
       "Kompensasi: Annulith ×300 untuk maintenance dan Annulith x300 untuk bug fix, untuk Appraiser yang membuat karakter sebelum 22 Desember 2026 pukul 22:00 UTC"
      ],
      "en": [
       "Characters: Nitsa (new Limited S-Class) with the Arc e8=Q#, and the Iroi rerun with the Arc The Wrong Gate",
-      "Story: new main story episode A Carnival Night to Forget, and a new City Hangouts story with Nitsa",
-      "Modes: new Invitation mode featuring Nitsa, and a new Anomaly Pilgrimage: Inquisitor",
+      "Story: new main episode A Carnival Night to Forget, and new City Hangouts with Nitsa",
+      "Modes: new Invitation mode with Nitsa, and new Anomaly Pilgrimage: Inquisitor",
       "Events: Camp & Roam, Anomaly Rumble, Shadows of the Past, Zero's Companion, and Stamina Recharge",
+      "Camp & Roam Mystery Boxes: open with Fons or Annulith, the cost goes up with each box, 15 boxes in total, until 3 February at 05:59 (UTC+8)",
       "Web event: Pop Toys Selection",
-      "Compensation: Annulith ×300 for maintenance and Annulith x300 for bug fix, for Appraisers who created a character before 22 December 2026 22:00 UTC"
+      "Compensation: Annulith ×300 for maintenance and Annulith x300 for a bug fix, for Appraisers who created a character before 22 December 2026 at 22:00 UTC"
      ]
     },
     "besar": true
@@ -4375,6 +4392,34 @@
   ],
   "wuwa": [
    {
+    "id": "1584835518355607653",
+    "waktu": "2026-12-22T04:15:26.565Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584786420541956136",
+    "jenis": "update",
+    "judul": {
+     "id": "Embers of the Everbright—Chapter of the Year sudah tersedia",
+     "en": "Embers of the Everbright—Chapter of the Year now live"
+    },
+    "isi": {
+     "id": "Konten Embers of the Everbright—Chapter of the Year sudah bisa dimainkan.",
+     "en": "Embers of the Everbright—Chapter of the Year content is now available to play."
+    }
+   },
+   {
+    "id": "1584834726235996171",
+    "waktu": "2026-12-22T04:15:25.418Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584786415730819133",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch Notes Version 4.0: Homebound, Into Twilight, Scars and All",
+     "en": "Version 4.0 Patch Notes: Homebound, Into Twilight, Scars and All"
+    },
+    "isi": {
+     "id": "Ringkasan konten Version 4.0 memuat Homebound, Into Twilight, dan Scars and All.",
+     "en": "The Version 4.0 summary covers Homebound, Into Twilight, and Scars and All."
+    }
+   },
+   {
     "id": "1584783879099654227",
     "waktu": "2026-12-21T09:18:52.971Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584500395877863505",
@@ -4462,35 +4507,6 @@
     "isi": {
      "id": "Selama event, drop rate senjata bintang 5 Nightmare's Desire serta senjata bintang 4 Discord, Commando of Conviction, dan Jinzhou Keeper naik. Event berlaku sampai 14 Januari 2027 pukul 09:59 (server time).",
      "en": "During the event, drop rates for the 5-Star Weapon Nightmare's Desire and the 4-Star Weapons Discord, Commando of Conviction, and Jinzhou Keeper are boosted. The event runs until 14 January 2027 at 09:59 (server time)."
-    }
-   },
-   {
-    "id": "1584414421047054349",
-    "waktu": "2026-12-21T03:10:14.468Z",
-    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584407624151998546",
-    "jenis": "event",
-    "sampai": "2027-01-14",
-    "judul": {
-     "id": "Featured Resonator Convene dengan rate drop Anna naik",
-     "en": "Featured Resonator Convene with boosted drop rate for Anna"
-    },
-    "isi": {
-     "id": "Selama event, Anna (bintang 5) dan Chixia, Mortefi, serta Lumi (bintang 4) mendapat rate drop yang naik. Event berjalan sejak update Version 4.0 hingga 14 Januari 2027 pukul 09:59 (server time).",
-     "en": "During the event, Anna (5-star) and Chixia, Mortefi, and Lumi (4-star) receive boosted drop rates. The event runs from the Version 4.0 update until 14 January 2027, 09:59 (server time)."
-    }
-   },
-   {
-    "id": "1583891528802246677",
-    "waktu": "2026-12-19T15:00:54.140Z",
-    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583861692167626832",
-    "jenis": "jadwal",
-    "judul": {
-     "id": "Version 4.0 Wuthering Waves dijadwalkan rilis 22 Desember",
-     "en": "Version 4.0 of Wuthering Waves is scheduled for release on December 22"
-    },
-    "isi": {
-     "id": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" dijadwalkan rilis pada 22 Desember (UTC+8). Kalender event untuk Version 4.0 juga sudah dibagikan.",
-     "en": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" is planned for release on December 22 (UTC+8). An event calendar for Version 4.0 has also been shared."
     }
    }
   ],
@@ -5186,6 +5202,15 @@
   "1584811228054691860": "86280087ac57",
   "1584819180794806475": "1c9f8ebaf79b",
   "1584826489809928243": "22deb0524fce",
-  "1584826370670731326": "6624a999da9b"
+  "1584826370670731326": "6624a999da9b",
+  "1584834387147620394": "25c104c25e22",
+  "1584834726235996171": "ce944c55ca5c",
+  "1584835587570143236": "fd95881cef7b",
+  "1584835518355607653": "bb1cca6cfb61",
+  "1584834985314222134": "99590c7a2612",
+  "1584835626849665067": "60b7183fec72",
+  "1584833715098620007": "aaf94adb4556",
+  "1584833756970360957": "4b86c636e61a",
+  "1584833791287894150": "b228c0891c5b"
  }
 }
