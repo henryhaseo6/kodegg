@@ -118,6 +118,42 @@ const jelasKode = (k) => /\d/.test(k) || (k.length >= 5 && k === k.toUpperCase()
 const BARIS_STEMPEL = new RegExp(`^([^\\p{L}\\p{N}]*)(${KODE}[\`*_"”'’]*)[ \\t]*[|｜][ \\t]*<t:(\\d{9,11})(?::[a-zA-Z])?>(?:[ \\t]*[|｜(]?[ \\t]*<t:(\\d{9,11})(?::[a-zA-Z])?>[ \\t]*\\)?)?[ \\t]*$`, "u");
 const LAMA_KODE = /^(.*?)((?=[^\s(]*[A-Z0-9])[A-Za-z0-9][A-Za-z0-9_!.-]{2,}[`*_"”'’]*)[ \t]*[-–—]?[ \t]*\([ \t]*(?:it[ \t]+|this[ \t]+code[ \t]+)?(?:only[ \t]+|will[ \t]+)*lasts?[ \t]+(?:for[ \t]+|only[ \t]+)*(\d{1,3}[ \t]*(?:minutes?|mins?|hours?|hrs?|days?|weeks?))[^()\n]{0,20}\)/;
 
+// Batas waktu yang ditulis tanpa kata "expires" (Shinobi Origins, 22 Des 2026: empat kode "1 DAY ONLY" tayang tanpa
+// tanggal berakhir). Hanya yang menempel ke kode: "Limited banner, 3 days only" dan "2x Luck (30 minutes)" bukan
+// masa berlaku kode. Menit tak dibaca, karena hampir selalu lama hadiahnya.
+const LAMA = "(?:\\d{1,3}|one|two|three|four|five|six|seven|ten|fourteen)[ \\t-]*(?:hours?|hrs?|days?|weeks?)";
+const HANYA = `(?:(?:only[ \\t]+)?(?:available|valid|active|usable|works?|lasts?)?[ \\t]*(?:only[ \\t]+)?(?:for[ \\t]+)?(${LAMA})[ \\t]+(?:only|limit))`;
+const BARIS_HANYA = new RegExp(`^[^\\p{L}\\p{N}]*${HANYA}[^\\p{L}\\p{N}]*$`, "iu"); // seluruh barisnya: "1 DAY ONLY."
+const BATAS_KODE = new RegExp(`\\bcodes?[ \\t]+(?:time[ \\t]+)?limit[*_ \\t]*[:：][*_ \\t]*(${LAMA})(?![ \\t]*[\\p{L}\\p{N}])`, "giu"); // "Code Limit: 3 Days"
+const KURUNG_HANYA = new RegExp(`[ \\t]*(?:\\([ \\t]*|[;,][ \\t]*|[ \\t]+(?=(?:only[ \\t]+)?(?:available|valid|active|usable)\\b))${HANYA}[ \\t]*\\)`, "iu"); // "(1 Day Limit)", "(40 Race Spins; available for 3 days only)"
+const UNTUK_HANYA = new RegExp(`(\\bcodes?[ \\t]*[:：]?[ \\t]*[*_\`"“'‘]*${KODE}[*_\`"”'’]*)[ \\t]+for[ \\t]+(${LAMA})[ \\t]+only\\b`, "iu"); // "Use code PURPLEMOON for ONE DAY ONLY"
+const AWAL_KODE = new RegExp(`^[^\\p{L}\\p{N}]*(?:(?:new[ \\t]+|use[ \\t]+)?codes?[ \\t]*[:：]?[ \\t]*[*_\`"“'‘]*)?(${KODE})[*_\`"”'’]*[ \\t]*(?:$|[-–—:：=(|]|\\bfor\\b)`, "iu");
+/** Kode di awal baris daftar ("**60KDC - 30 MINUTES 2X DROP**"), atau null. */
+const kodeBaris = (l) => { const k = rapikan(String(l).match(AWAL_KODE)?.[1]); return k && jelasKode(k) && layak(k) ? k : null; };
+function batasWaktu(s) {
+  if (!/\b(?:only|limit)\b/i.test(s)) return s;
+  const b = s.split("\n").map((l) => {
+    l = l.replace(BATAS_KODE, "Codes expire in $1").replace(UNTUK_HANYA, "$1 (expires in $2)");
+    if (!kodeBaris(l) || !KURUNG_HANYA.test(l)) return l;
+    return l.replace(KURUNG_HANYA, (u, lama) => (/^[ \t]*\(/.test(u) ? ` (expires in ${lama})` : `) (expires in ${lama})`));
+  });
+  for (let i = 1; i < b.length; i++) {
+    const lama = b[i].match(BARIS_HANYA)?.[1];
+    if (!lama) continue;
+    // Tepat di bawah daftar kode → milik daftar itu. Terpisah baris kosong → milik semua kode di atasnya, sampai baris yang bukan kode.
+    const jauh = !b[i - 1].trim(), milik = [];
+    for (let j = i - 1; j >= 0; j--) {
+      if (!b[j].trim()) { if (jauh) continue; break; }
+      if (!kodeBaris(b[j])) break;
+      milik.push(j);
+    }
+    if (!milik.length) continue;
+    for (const j of milik) if (!/\b(?:expires?|until|permanent)\b/i.test(b[j])) b[j] = `${b[j].trimEnd()} (expires in ${lama})`;
+    b[i] = "";
+  }
+  return b.join("\n");
+}
+
 /**
  * Teks siap baca: huruf hias → biasa, label/tanggal/kuota bahasa lain → Inggris
  * (discord-bahasa.mjs), jam 12 → 24, dan frasa yang memuat kata "code" tapi bukan
@@ -151,6 +187,7 @@ export function siapkanTeks(teks, asal = "", bahasa = bahasaTeks(teks, asal)) {
   // will last 1 hour" dan "2x Luck (lasts 2 hours)" bukan masa berlaku kode.
   s = s.split("\n").map((l) => l.replace(LAMA_KODE, (u, depan, kode, lama) => (/(?:^|\bcodes?\s*[:：]?\s*)[^\p{L}\p{N}]*$/iu.test(depan) ? `${depan}${kode} (expires in ${lama})` : u))).join("\n");
   s = s.split("\n").map((l) => l.replace(BARIS_STEMPEL, (u, depan, kode, a, b) => (!b || a === b ? `${depan}${kode} (expires <t:${a}:f>)` : u))).join("\n");
+  s = batasWaktu(s);
   return { s, bahasa };
 }
 const KREATOR = /(?<![\p{L}])(?:streamers?|creators?|criador\p{L}*|créateur\p{L}*|creador\p{L}*|influencer\p{L}*|parceir\p{L}*|kreator\p{L}*|youtubers?|크리에이터|スト리머|クリエイター|ストリーマー|創作者|创作者|主播)/iu;
@@ -162,7 +199,11 @@ const BUKAN_KODE_HADIAH = /\b(?:error|status|exit|source|area|zip|postal|friend|
 /** Masa berlaku pertama dalam teks pengumuman (bahasa apa pun), atau null. */
 export function tanggalBerlaku(teks, waktuPesan, asal = "", kode = []) {
   const { s, bahasa } = siapkanTeks(teks, asal);
-  return tanggalTeks(s, waktuPesan, { zona: ZONA_BAHASA[bahasa] ?? 0, kode, asing: bahasa !== "en" });
+  const o = { zona: ZONA_BAHASA[bahasa] ?? 0, kode, asing: bahasa !== "en" };
+  if (kode.length !== 1) return tanggalTeks(s, waktuPesan, o);
+  // Satu kode dari daftar: tanggal di barisnya sendiri menang, dan tanggal di baris kode lain bukan miliknya.
+  const k = String(kode[0]).toLowerCase(), semua = semuaTanggal(s, waktuPesan, o);
+  return (semua.find((x) => x.baris.toLowerCase().includes(k)) ?? semua.find((x) => !kodeBaris(x.baris)))?.iso ?? null;
 }
 /** SEMUA pernyataan masa berlaku dalam teks, urut posisi (pada teks siap baca): [{ i, iso }]. */
 export function semuaBerlaku(teks, waktuPesan, asal = "") {
