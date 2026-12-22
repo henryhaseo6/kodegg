@@ -171,6 +171,16 @@ export function waktuRelatif(teks, istilah = []) {
   return null;
 }
 
+// Kalimat tentang pengumumannya, bukan gamenya: "Bagian kompensasi belum tercantum di teks ini",
+// "postingan ini tidak menyebut tanggalnya" (Haiku, 22 Des 2026, padahal petunjuknya sudah melarang).
+const KOMENTAR = [
+  "(?:teks|postingan|unggahan|pesan|pengumuman)(?:nya)?(?: ini)? (?:juga )?(?:tidak|belum|tak) (?:menyebut|mencantum|memuat|menjelas|merinci|memberi|menulis)",
+  "(?:tidak|belum|tak) (?:di|ter)(?:sebut|cantum|muat|jelas|rinci|tulis)(?:kan)? (?:di|dalam|pada) (?:teks|postingan|unggahan|pesan|pengumuman)",
+  "(?:this|the) (?:post|text|announcement|message) (?:does not|doesn't|did not|didn't) (?:mention|give|include|say|state|list|specify|provide)",
+  "not (?:included|mentioned|stated|given|listed|specified|provided) in (?:this|the) (?:post|text|announcement|message)",
+].map((x) => new RegExp(x, "iu"));
+const mengomentari = (s) => KOMENTAR.some((r) => r.test(rata(s)));
+
 /**
  * Catatan "sudah dibaca" sesudah versi aturannya naik: versi 2 (istilah) membaca ulang semuanya,
  * versi 3 (waktu relatif) hanya ringkasan yang melanggar, versi 4 (pilihan kata) dan 5 (rentang, nama
@@ -208,6 +218,7 @@ export function periksa(h, teks, { kode = [], konteks = "" } = {}) {
   for (const i of h.istilah ?? []) if (String(i).trim() && keluaran.includes(rata(i)) && !asli.includes(rata(i))) return tolak(`istilah "${i}" tak ada di pengumuman`);
   for (const k of kode) if (semua.some((s) => s.includes(k))) return tolak(`memuat kode ${k}`);
   for (const s of semua) { const w = waktuRelatif(s, h.istilah); if (w) return tolak(`waktu relatif "${w}", tulis tanggalnya atau jangan sebut waktunya`); }
+  if (semua.some(mengomentari)) return tolak("mengomentari pengumumannya; tulis tentang gamenya saja, bagian yang tidak ada tidak usah disebut");
   // Istilah yang dipakai di versi Inggris harus tertulis sama di versi Indonesia (18 Des 2026:
   // "Holy Flower Fairy Selection Pool" sempat jadi "Pool Pemilihan Holy Flower Fairy").
   const en = rata([x.judul.en, x.isi.en, ...poin.map((r) => r.en)].join(" \n ")), indo = rata([x.judul.id, x.isi.id, ...poin.map((r) => r.id)].join(" \n "));

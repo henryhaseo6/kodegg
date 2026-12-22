@@ -6,7 +6,7 @@ import { ringkas } from "../baca-update.mjs";
 import { poinBertanggal } from "../src/catatan-basi.mjs";
 import { bahanEntri, tulisEntri } from "../src/entri-update.mjs";
 import { indeksPoin, periksaTulisan, PETUNJUK_PERIKSA, SKEMA_PERIKSA } from "../src/periksa-ai.mjs";
-import { pilihCalon, siapTeks, sudahLewat } from "../src/update-resmi.mjs";
+import { periksa, pilihCalon, siapTeks, sudahLewat } from "../src/update-resmi.mjs";
 import { uraiEvent } from "../src/event-roblox.mjs";
 
 const KRAKEN = "【Co-Op Battle Start Notice】\n\nThe Co-Op battle has started.\nThe enemy for this Co-Op battle is [Kraken].\n\n📅 Event Period\nUntil 20 Dec, 23:59 (UTC+9)";
@@ -49,6 +49,15 @@ test("ringkas: yang ditandai pemeriksa ditulis ulang sekali dengan alasannya; te
   assert.match(r.ditahan.join(), /gov 2: ditahan pemeriksa/);
   assert.deepEqual(Object.keys(r.dibaca).sort(), ["1", "2", "3"]);
   assert.deepEqual([minta[0].catatan, diperiksa[0].catatan, diperiksa[0].sumber.includes("Kraken")], [{ gov: ["Yang akan datang: X"] }, ["Yang akan datang: X"], true]);
+});
+
+test("kalimat yang mengomentari pengumumannya ditolak, kalimat tentang gamenya lolos", () => {
+  const p = (isi_id, isi_en = "New Christmas content.") => periksa({ judul_id: "Update Natal", judul_en: "Christmas update", isi_id, isi_en, istilah: [] }, "Christmas update: new content").ok;
+  assert.equal(p("Bagian waktu maintenance dan kompensasi belum tercantum di teks ini."), false);
+  assert.equal(p("Waktu rilisnya sudah dipastikan, tetapi postingan ini tidak menyebut tanggalnya."), false);
+  assert.equal(p("Konten Natal baru.", "The compensation section is not included in this text."), false);
+  assert.equal(p("Konten Natal baru.", "This post does not give a date."), false);
+  assert.equal(p("Konten Natal baru. Practice run tidak dihitung, dan hadiahnya belum termasuk bonus.", "New Christmas content. Practice runs are not included in the weekly quest."), true);
 });
 
 const TEKS = "Version 1.6 launches December 23 with new characters Nitsa & Ellie. Nitsa board: Dec 23 to Jan 13.";
