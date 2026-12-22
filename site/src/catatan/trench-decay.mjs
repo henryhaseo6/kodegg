@@ -207,7 +207,7 @@ export default {
       en: "Road to Vostokoslavia tips, class stats, armor and Pierce, every boss, Tartarus rewards and campaign areas.",
     },
   },
-  diperbarui: "2026-12-20T20:08:00Z",
+  diperbarui: "2026-12-22T16:55:00Z",
   ringkas: {
     id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,6 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
     en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.6 million visits. Most of its codes give Medals and crates.",
@@ -439,6 +439,11 @@ export default {
   },
   update: [...UPDATE].sort((a, b) => Date.parse(b[0]) - Date.parse(a[0])).map(([waktu, jId, iId, jEn, iEn, rincian, video]) => ({ waktu, kode: KODE[waktu] ?? [], ...(rincian ? { besar: true, rincian } : {}), ...(video ? { video } : {}), id: [jId, iId], en: [jEn, iEn] })),
   lain: [
+    {
+      soal: "kode",
+      id: ["VERFALLOPENTEST cuma untuk 300 orang pertama", "Kode ini membuka story mode supaya kamu bisa membuat lobby di open playtest Verfall 2.0, yang dimulai 22 Desember pukul 22.00 WIB. Kemungkinan jatahnya sudah habis. Untuk masuk ke lobby orang lain, kamu tidak perlu kode."],
+      en: ["VERFALLOPENTEST is only for the first 300 people", "It unlocks story mode so you can host a lobby in the Verfall 2.0 open playtest, which started on 22 December at 15:00 UTC. The 300 uses are probably gone. You do not need a code to join someone else's lobby."],
+    },
     {
       soal: "kode",
       id: ["Kode harian Natal cuma berlaku beberapa jam", "Kode hari pertama, FREEGIFTDAYONE dan STANDOUTAGAIN, habis dalam 10 jam. Keduanya memberi Medals dan jatah membuka kado di bawah pohon, jadi cek lagi setiap hari selama event Natal."],

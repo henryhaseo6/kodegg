@@ -154,9 +154,9 @@ test("Whiteout Survival: kode dan angka di catatan cocok dengan riwayat pengumum
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
-test("Shinobi Origins: 32 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
+test("Shinobi Origins: 36 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { RIWAYAT_SHINOBI } = await import("../../worker/src/riwayat-shinobi.mjs");
-  const c = Object.fromEntries(semuaCatatan())["shinobi-origins"], ditulis = c.update.flatMap((u) => u.kode), resmi = RIWAYAT_SHINOBI.flatMap((p) => p.kode.map((k) => k.code));
+  const c = Object.fromEntries(semuaCatatan())["shinobi-origins"], ditulis = c.update.flatMap((u) => u.kode), resmi = [...RIWAYAT_SHINOBI.flatMap((p) => p.kode.map((k) => k.code)), "9MVISITS", "400KFAV", "50KLIKES", "60KDC"]; // empat terakhir lewat feed Discord, 22 Des 2026
   assert.equal(new Set(ditulis).size, ditulis.length, "tiap kode sekali saja");
   assert.deepEqual([...ditulis].sort(), [...resmi].sort());
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);

@@ -1,11 +1,11 @@
 // Catatan KodeGG untuk Shinobi Origins (Roblox, Anime Core Studio). Bahan: #change-logs, #updates, #announcements, dan
-// #codes Discord resminya (7 sampai 20 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
+// #codes Discord resminya (7 sampai 22 Des 2026, diekspor dan diteruskan pemilik situs; kodenya di
 // worker/src/riwayat-shinobi.mjs), serta event dan deskripsi resminya di Roblox (API publik, 21 Des 2026).
 //
 // Nama jurus, boss, bloodline, dan item verbatim. Developer menulis satu nama dengan beberapa ejaan (Suzanu/Susanoo/
 // Susanoo quest, Shukako/Shikaku); yang dipakai ejaan catatan patch terakhir. Yang sudah diubah sesudahnya ditulis versi
 // terakhirnya: latihan Suzanu (hotfix 19 Des menulis 5 kemenangan berjeda 20 menit, patch 20 Des menggantinya jadi 3
-// latihan tanpa jeda), Phase Shift (tak lagi memantulkan serangan boss), dan drop Kuromu Mode (1% jadi 1,45%).
+// latihan tanpa jeda), jalur Kuromu/Shikaku/Suzanu (skill tree, pindah ke Mastery 22 Des), Phase Shift (tak lagi memantulkan serangan boss), dan drop Kuromu Mode (1% jadi 1,45%).
 // Sengaja TIDAK ditulis: harga Robux, bundle, dan urusan staff. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
 
@@ -22,7 +22,7 @@ export default {
       "Bloodline rarities and Spin pity, boss drops, how to enter the Kuromu Raid, unlocking Suzanu, and PvP rules.",
     ),
   },
-  diperbarui: "2026-12-21T06:20:00Z",
+  diperbarui: "2026-12-22T16:55:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, dan Update 1 menyusul enam hari kemudian. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, and Update 1 followed six days later. Most codes give Spins and 2x Luck.",
@@ -39,6 +39,7 @@ export default {
     { kode: "SUZANOAWAITED", id: "SUZANO memakai huruf Z, bukan SUSANOO", en: "SUZANO is spelled with a Z, not SUSANOO" },
     { kode: "THELASTSHUTDOWN", id: "dengan THE di depan. LASTSHUTDOWN tanpa THE adalah kode lain", en: "with THE in front. LASTSHUTDOWN without THE is a different code" },
     { kode: "BUGFIX", id: "BUGFIX, BUGFIXES, dan ALLBUGFIXES adalah tiga kode berbeda", en: "BUGFIX, BUGFIXES and ALLBUGFIXES are three different codes" },
+    { kode: "400KFAV", id: "FAV saja, bukan FAVORITES seperti kode 100KFAVORITES", en: "just FAV, not FAVORITES as in the code 100KFAVORITES" },
     { kode: "550VISITS", id: "angkanya 550 saja, tanpa huruf K", en: "just the number 550, without a K" },
     { kode: "SWALLOWLOVEU", id: "berakhir dengan satu huruf U, bukan YOU", en: "it ends in a single U, not YOU" },
   ],
@@ -105,20 +106,46 @@ export default {
         { nama: t("Masuk Kuromu Raid", "Entering the Kuromu Raid"), id: "Capai level 100, kalahkan Zaruto sampai dapat Kuromu Chakra, lalu bawa ke NPC di gua. Gerbangnya terbuka lewat quest itu.", en: "Reach level 100, beat Zaruto until you get the Kuromu Chakra, then bring it to the NPC at the cave. That quest opens the gate." },
         { nama: t("Hadiah Kuromu Raid", "Kuromu Raid rewards"), id: "Ryo, Spins, dan peluang 1,45% untuk Kuromu Mode. Health Kuromu dibatasi 200.000.", en: "Ryo, Spins and a 1.45% chance at the Kuromu Mode. Kuromu's health is capped at 200,000." },
         { nama: t("Masuk Shikaku Raid", "Entering the Shikaku Raid"), id: "Kalahkan Saara dari misi Desert Warden. Ada 40% peluang beast-nya bangun di Sand Arena.", en: "Defeat Saara from the Desert Warden's mission. There is a 40% chance the beast awakens in the Sand Arena." },
-        { nama: t("Hadiah Shikaku Raid", "Shikaku Raid rewards"), id: "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form dan Hybrid Form dibuka di skill tree.", en: "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood and Hybrid Forms unlock in the skill tree." },
+        { nama: t("Hadiah Shikaku Raid", "Shikaku Raid rewards"), id: "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form terbuka di Mastery 40 dan Hybrid Form di Mastery 100.", en: "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood Form unlocks at Mastery 40 and the Hybrid Form at Mastery 100." },
         { nama: "PvP", id: "Mati di dalam arena raid yang sedang berjalan.", en: "Turned off inside an active raid arena." },
       ],
     },
     {
       judul: t("Cara membuka Suzanu", "How to unlock Suzanu"),
-      ket: t("Khusus pemilik Bloodline Akuma, menurut questline baru di patch 20 Desember 2026. Developer juga menulisnya Susanoo.", "Only for players with an Akuma Bloodline, following the new questline from the 20 December 2026 patch. The developer also spells it Susanoo."),
+      ket: t("Khusus pemilik Bloodline Akuma, menurut questline baru di patch 20 Desember 2026, dengan bonus M1 dari patch 22 Desember. Developer juga menulisnya Susanoo.", "Only for players with an Akuma Bloodline, following the new questline from the 20 December 2026 patch, with the M1 bonus from the 22 December patch. The developer also spells it Susanoo."),
       baris: [
         { nama: t("1. Latihan", "1. Training"), id: "Temui Tony Uch di Uch House dan selesaikan 3 latihan. Tidak ada jeda tunggu lagi di antaranya.", en: "Meet Tony Uch at the Uch House and finish 3 trainings. There is no waiting between them anymore." },
         { nama: t("2. Kumpulkan 12 mark", "2. Collect 12 marks"), id: "Kalahkan pemain level 100 ke atas saat Mangekyou-mu aktif untuk 3 mark, atau Rogue Uch dari misi Rogue Eyes untuk 1 mark.", en: "Defeat a level 100+ player with your Mangekyou on for 3 marks, or a Rogue Uch from the Rogue Eyes mission for 1 mark." },
         { nama: t("3. Lawan Tony", "3. Fight Tony"), id: "Ini langkah terakhir questline-nya.", en: "This is the last step of the questline." },
         { nama: "Ribs", id: "+15 Taijutsu, +25 Ninjutsu, +100 HP, dan damage yang diterima -5%.", en: "+15 Taijutsu, +25 Ninjutsu, +100 HP and -5% damage taken." },
-        { nama: "Arms", id: "+35 Taijutsu, +50 Ninjutsu, +200 HP, damage yang diterima -10%, dan Suzanu M1 +15%.", en: "+35 Taijutsu, +50 Ninjutsu, +200 HP, -10% damage taken and +15% Suzanu M1." },
-        { nama: "Full", id: "+50 Taijutsu, +80 Ninjutsu, +350 HP, damage yang diterima -15%, dan Suzanu M1 +40%.", en: "+50 Taijutsu, +80 Ninjutsu, +350 HP, -15% damage taken and +40% Suzanu M1." },
+        { nama: "Arms", id: "+35 Taijutsu, +50 Ninjutsu, +200 HP, damage yang diterima -10%, dan Suzanu M1 memberi +35 Taijutsu.", en: "+35 Taijutsu, +50 Ninjutsu, +200 HP, -10% damage taken, and Suzanu M1 gives +35 Taijutsu." },
+        { nama: "Full", id: "+50 Taijutsu, +80 Ninjutsu, +350 HP, damage yang diterima -15%, dan Suzanu M1 memberi +90 Taijutsu.", en: "+50 Taijutsu, +80 Ninjutsu, +350 HP, -15% damage taken, and Suzanu M1 gives +90 Taijutsu." },
+      ],
+    },
+    {
+      judul: t("Membuka wujud Kuromu, Shikaku, dan Suzanu lewat Mastery", "Unlocking Kuromu, Shikaku and Suzanu forms with Mastery"),
+      ket: t("Sejak patch 22 Desember 2026, jalur ketiganya tidak ada lagi di skill tree. Poin yang sudah kamu pakai di sana kembali saat kamu masuk.", "Since the 22 December 2026 patch, these three paths are no longer in the skill tree. The points you spent there come back when you join."),
+      baris: [
+        { nama: t("Cara menaikkannya", "How to level it"), id: "Kalahkan NPC selama mode-nya aktif. Mastery naik dari 0 sampai 100, dan boost 2x MASTERY ikut berlaku.", en: "Defeat NPCs while the mode is on. Mastery goes from 0 to 100, and 2x MASTERY boosts count." },
+        { nama: "Kuromu", id: "Two Tails di 15, Three Tails di 35, Four Tails di 60, dan Six Tails di 100.", en: "Two Tails at 15, Three Tails at 35, Four Tails at 60 and Six Tails at 100." },
+        { nama: "Shikaku", id: "Blood Form di 40 dan Hybrid Form di 100.", en: "Blood Form at 40 and Hybrid Form at 100." },
+        { nama: "Suzanu", id: "Satu Mastery dipakai bersama oleh ketiga Akuma. Tahapnya tetap dibuka lewat Tony.", en: "All three Akumas share one Mastery. Its stages still come from Tony." },
+        { nama: t("Pasif dari skill tree lama", "Old skill tree passives"), id: "Sekarang gratis di level Mastery tertentu dengan efek yang sama, selama mode-nya aktif.", en: "Now free at certain Mastery levels with the same effects, as long as the mode is on." },
+        { nama: t("Sudah punya wujudnya?", "Already had a form?"), id: "Kamu langsung mendapat Mastery yang dibutuhkan, beserta semua pasif sampai level itu.", en: "You get the Mastery it needs right away, plus every passive up to that level." },
+      ],
+    },
+    {
+      judul: t("Bonus tiap tahap mata Akuma", "Akuma eye bonuses at each stage"),
+      ket: t("Dari patch 22 Desember 2026. Developer menulis dua angka chakra untuk tiap tomoe tanpa menjelaskan bedanya. Mata Akuma tidak lagi menambah Weapon damage.", "From the 22 December 2026 patch. The developer lists two chakra numbers for each tomoe without explaining the difference. Akuma eyes no longer add Weapon damage."),
+      baris: [
+        { nama: "1 tomoe", id: "+10 Ninjutsu, +5 Taijutsu, dan +75 / +50 chakra.", en: "+10 Ninjutsu, +5 Taijutsu and +75 / +50 chakra." },
+        { nama: "2 tomoe", id: "+15 Ninjutsu, +10 Taijutsu, +125 / +100 chakra, dan cooldown jutsu -0,5 detik.", en: "+15 Ninjutsu, +10 Taijutsu, +125 / +100 chakra and -0.5 s jutsu cooldown." },
+        { nama: "3 tomoe", id: "+25 Ninjutsu, +15 Taijutsu, +175 / +150 chakra, dan cooldown jutsu -1 detik.", en: "+25 Ninjutsu, +15 Taijutsu, +175 / +150 chakra and -1 s jutsu cooldown." },
+        { nama: "Mangekyou Itochi", id: "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP, dan cooldown jutsu -1,5 detik.", en: "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP and -1.5 s jutsu cooldown." },
+        { nama: "Mangekyou Sazuke", id: "+60 Ninjutsu, +30 Taijutsu, +300 chakra, +125 HP, dan cooldown jutsu -1,5 detik.", en: "+60 Ninjutsu, +30 Taijutsu, +300 chakra, +125 HP and -1.5 s jutsu cooldown." },
+        { nama: "Mangekyou Obuto", id: "+50 Ninjutsu, +28 Taijutsu, +275 chakra, +110 HP, dan cooldown jutsu -1,5 detik.", en: "+50 Ninjutsu, +28 Taijutsu, +275 chakra, +110 HP and -1.5 s jutsu cooldown." },
+        { nama: t("Digabung dengan wujud beast", "Together with a beast form"), id: "Ninjutsu dan Taijutsu dihitung dari yang lebih besar ditambah setengah yang lebih kecil. Contoh: Six Tails (+165) dan Mangekyou Itochi (+40) jadi +185 Ninjutsu. Health dan chakra tetap dijumlahkan penuh.", en: "Ninjutsu and Taijutsu use the bigger bonus plus half of the smaller one. Example: Six Tails (+165) and Mangekyou Itochi (+40) make +185 Ninjutsu. Health and chakra still add up in full." },
+        { nama: t("Batas potongan cooldown", "Cooldown cap"), id: "Semua mode digabung paling banyak memotong cooldown jutsu 1,5 detik.", en: "All modes together cut jutsu cooldowns by 1.5 s at most." },
       ],
     },
     {
@@ -146,22 +173,25 @@ export default {
     },
     {
       judul: t("Tombol mode dan Substitution", "Mode and Substitution controls"),
-      ket: t("Dari catatan 15 dan 19 Desember 2026.", "From the 15 and 19 December 2026 notes."),
+      ket: t("Dari catatan 15, 19, dan 22 Desember 2026.", "From the 15, 19 and 22 December 2026 notes."),
       baris: [
         { nama: t("Pilih mode di PC", "Pick a mode on PC"), id: "Tahan C, lalu tekan angka level mode-nya.", en: "Hold C, then press the number of the mode level." },
         { nama: t("Pilih mode di HP", "Pick a mode on mobile"), id: "Ketuk cepat tombol Akuma atau Kuromu untuk membuka daftarnya.", en: "Quickly tap the Akuma or Kuromu button to open the list." },
         { nama: t("Pilih mode di controller", "Pick a mode on controller"), id: "Tahan B, pilih dengan D-pad, lalu tekan A.", en: "Hold B, choose with the D-pad, then press A." },
         { nama: t("Matikan transformasi", "Turn transformations off"), id: "Tekan X, dan semuanya mati sekaligus.", en: "Press X and all of them end at once." },
+        { nama: t("Isi chakra", "Charge chakra"), id: "Tahan C. Dari kosong sampai penuh sekitar 2,5 detik untuk semua pemain, berapa pun chakra maksimalnya.", en: "Hold C. It takes about 2.5 seconds from empty for every player, whatever their max chakra." },
         { nama: "Substitution", id: "Lolos dari combo saat kamu stun atau ragdoll. Ctrl di PC, Dash di controller, dan tombol sendiri di HP. Cooldown-nya 35 detik.", en: "Escapes a combo while you are stunned or ragdolled. Ctrl on PC, Dash on controller, and its own button on mobile. It has a 35-second cooldown." },
       ],
     },
     {
       judul: t("Aturan PvP", "PvP rules"),
-      ket: t("Berlaku sejak Update 1, 19 Desember 2026.", "In place since Update 1, 19 December 2026."),
+      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch."),
       baris: [
         { nama: t("Saat baru masuk", "When you join"), id: "PvP langsung aktif.", en: "PvP is on by default." },
         { nama: t("Sesudah dikalahkan pemain", "After another player beats you"), id: "Kamu terlindungi dari PvP selama 30 menit.", en: "You get 30 minutes of PvP protection." },
         { nama: t("Selama bertarung", "While fighting"), id: "Health tidak pulih sendiri, dan kamu tidak bisa pindah server.", en: "Health does not regenerate, and you cannot hop servers." },
+        { nama: "Grass Village", id: "Seluruh desa dari gerbang ke dalam adalah safe zone. Pemain tidak bisa saling memukul, tapi NPC tetap menyerang.", en: "The whole village, from the gate in, is a safe zone. Players cannot hit each other, but NPCs still attack." },
+        { nama: "Kamui Dimension", id: "Tidak bisa menarik siapa pun dari safe zone. Yang bisa ikut lewat portalnya hanya party-mu atau pemain dengan PvP aktif.", en: "Cannot take anyone from inside the safe zone. Only your party or players with PvP on can follow you through its portal." },
       ],
     },
   ],
@@ -182,6 +212,13 @@ export default {
     en: ["Summarised from the announcements and change logs on the", "official Shinobi Origins Discord"],
   },
   update: [
+    { waktu: "2026-12-22T15:42:00Z", besar: true, kode: ["9MVISITS", "400KFAV", "50KLIKES", "60KDC"],
+      id: ["Mastery untuk Kuromu, Shikaku, dan Suzanu", "Ketiga jalurnya pindah dari skill tree ke Mastery, Grass Village jadi safe zone, dan memakai dua mode sekaligus di-nerf."],
+      en: ["Mastery for Kuromu, Shikaku and Suzanu", "All three paths moved from the skill tree to Mastery, the Grass Village became a safe zone, and using two modes at once was nerfed."],
+      rincian: {
+        id: ["Mastery: naik dari 0 sampai 100 dengan mengalahkan NPC saat mode aktif, dan poin skill tree lamamu dikembalikan", "Grass Village: pemain tidak bisa saling memukul di dalamnya, tapi NPC tetap menyerang", "Dua mode sekaligus: bonus yang lebih kecil cuma dihitung setengah, dan potongan cooldown jutsu maksimal 1,5 detik", "Mata Akuma: tidak lagi menambah Weapon damage, dan hanya Mangekyou yang memberi health", "Kuromu: wujudnya tidak lagi memberi % damage, kekuatannya dari poin Ninjutsu", "Suzanu M1: +35 Taijutsu dengan Arms dan +90 dengan Full", "Kamui Dimension: bisa membawa boss lagi, tapi menutup setelah 5 detik. Raid boss Kuromu dan Shikaku tidak ikut tertarik", "Chakra: mengisi dari kosong sekitar 2,5 detik untuk semua pemain", "Black Fire: hanya membakar pemain yang bisa kamu lihat, dan Amaterasu Explosion tidak lagi menembus dinding", "Combo: burn dan bleed sekarang dihitung sebagai pukulan"],
+        en: ["Mastery: goes from 0 to 100 by defeating NPCs while the mode is on, and your old skill tree points come back", "Grass Village: players cannot hit each other inside, but NPCs still attack", "Two modes at once: the smaller bonus only counts for half, and jutsu cooldown cuts stop at 1.5 seconds", "Akuma eyes: no longer add Weapon damage, and only the Mangekyou gives health", "Kuromu: its forms no longer give % damage, their power comes from Ninjutsu points", "Suzanu M1: +35 Taijutsu with the Arms and +90 with the Full Suzanu", "Kamui Dimension: takes bosses again but closes after 5 seconds. Raid bosses Kuromu and Shikaku are not pulled in", "Chakra: charging from empty takes about 2.5 seconds for everyone", "Black Fire: only burns players you can see, and Amaterasu Explosion no longer hits through walls", "Combos: burn and bleed now count as hits"],
+      } },
     { waktu: "2026-12-20T15:07:00Z", kode: ["300KFAVORITES", "5MVISITS", "20KLIKES"],
       id: ["Tiga target komunitas tercapai", "Tiga kode dibagikan sekaligus, dan cuma berlaku satu hari."],
       en: ["Three community goals reached", "Three codes were released at once, and they last only one day."] },

@@ -12,6 +12,8 @@
 // Diukur 20 Des 2026 di 833 pengumuman lama yang menyebut kode: aturan melewatkan ±2% dan salah
 // menganggap kode 13 kata ("CODES UPDATED: SOON!").
 import { KANAL_KODE, menyebutKode, tanggalBerlaku } from "./discord-kode.mjs";
+import { gameKodeTeks, modeKanal } from "./discord-mode.mjs";
+import { modeGame } from "./discord-sumber.mjs";
 import { sebelumnya } from "./riwayat-kanal.mjs";
 import { sidik } from "./update-resmi.mjs";
 
@@ -206,6 +208,14 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   // Kode yang tak dikenal aturan: masa berlakunya dibaca dari teksnya, sama seperti entri manual.
   const dariAi = (k) => berhadiah({ code: k, reward: null, endsAt: teks === null ? null : tanggalBerlaku(teks, p.waktu, p.channelAsal ?? p.server ?? "", [k]) });
   const kode = [], ragu = [], mati = [];
+  // Server ber-mode: kode dari AI juga dicocokkan ke label gamenya, sama seperti catatPesan. "Classic: goafkxdanmachi /
+  // Companions：afkxdanmachigo" (AFK Arena, 22 Des 2026) cuma terbaca AI, dan kode Companions-nya tayang di halaman Classic.
+  const mode = teks === null ? null : modeGame(p.game);
+  const pasang = (k) => {
+    const g = mode ? gameKodeTeks(teks, k, { mode, kanalGame: modeKanal(p.channelAsal, mode), bawaan: p.game }) : p.game;
+    if (mode && !g) ragu.push({ code: k, alasan: "game (mode) kode tak jelas" });
+    else kode.push({ ...dariAi(k), ...(g !== p.game ? { game: g } : {}) });
+  };
   for (const k of p.kode ?? []) {
     // AI membacanya sebagai kode mati: kode yang sudah kita catat pun ditinjau dulu. Daftar kode Ascendia Online
     // (22 Des 2026) menulis MEGABOOST "400/400 claimed", tapi karena kodenya sudah ada di arsip, ia tayang lagi sebagai aktif.
@@ -224,7 +234,7 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
     const k = kunci(r.code);
     ada.add(k);
     if (!r.bentuk) { ragu.push(r); continue; }
-    if (A.has(k) || T[k] === "kode") { kode.push(dariAi(ai.kode.find((x) => kunci(x) === k) ?? r.code)); continue; }
+    if (A.has(k) || T[k] === "kode") { pasang(ai.kode.find((x) => kunci(x) === k) ?? r.code); continue; }
     // AI bilang bukan kode: dua pembaca sama-sama tak yakin, jadi tak perlu mengirim email.
     if ((M.has(k) || R.has(k)) && !["bukan", "mati"].includes(T[k])) ragu.push({ ...r, beda: true });
   }
@@ -232,7 +242,7 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   for (const k of ai.kode) {
     if (ada.has(kunci(k)) || tolak.has(kunci(k)) || tahu(k)) continue;
     ada.add(kunci(k));
-    if (T[kunci(k)] === "kode") kode.push(dariAi(k));
+    if (T[kunci(k)] === "kode") pasang(k);
     else if (!["bukan", "mati"].includes(T[kunci(k)])) ragu.push({ code: k, beda: true, alasan: "AI membacanya sebagai kode, tapi aturan tidak" });
   }
   const { ragu: _, ...q } = p;
