@@ -48,7 +48,7 @@ export const MODEL = "claude-haiku-5-5";
 // Penulis ringkasan pendek. Diadu 22 Des 2026 pada 49 pengumuman publik, dinilai pemeriksa Sonnet dan
 // dibaca satu per satu: Sonnet 5.6 tak ada yang keliru, Haiku 3 dari 38 keliru dan beberapa kabar benar
 // tertahan pagar. Haiku 8x lebih murah.
-export const MODEL_RINGKAS = MODEL;
+export const MODEL_RINGKAS = "claude-sonnet-5-6";
 // Entri halaman Update (src/entri-update.mjs). Diadu 20 Des 2026 pada 17 update yang teks resminya
 // publik: Sonnet paling tepat dan lengkap (±$0.026 per game per run), Haiku 11× lebih murah tapi
 // masih salah menerjemahkan istilah ("goal" kosmetik jadi "gol"). Rem biaya: src/biaya-ai.mjs.
