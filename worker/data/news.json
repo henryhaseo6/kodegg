@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-22T22:01:46.542Z",
+  "updatedAt": "2026-12-22T23:01:44.028Z",
   "counts": {
-    "active": 108,
+    "active": 109,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Version 4.8 \"Traveler from the Film Reel\" Update Details",
+        "id": "Penjelasan Update Versi 4.8 \"Pengembara dari Rol Film\""
+      },
+      "excerpt": {
+        "en": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Hell",
+        "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... Halo, Trai"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/3d3b79db89c169194df3a1f09300ac32_1554372911013228531.png",
+      "url": "https://www.hoyolab.com/article/47911800",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-22T23:00:06.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
