@@ -1,0 +1,19 @@
+---
+// Pemberitahuan di atas halaman game yang sudah tak ada di Roblox (halaman kode, Update, Panduan). Halamannya tetap
+// diindeks dengan data lamanya (keputusan pemilik situs, 22 Des 2026): orang masih mencarinya, dan jawabannya ada di sini.
+// Sebabnya tak kita ketahui (ditutup, dibuat privat, atau dihapus), jadi ketiganya disebut.
+interface Props { lang: "id" | "en"; nama: string; sejak: string }
+const { lang, nama, sejak } = Astro.props;
+const id = lang === "id";
+const tgl = new Date(sejak).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" });
+---
+
+<div class="gp-notice gp-danger gp-tutup" role="note">
+  <b>{id ? "GAME SUDAH TUTUP" : "GAME CLOSED"}</b>
+  <p>
+    <strong>{id ? `${nama} sudah tidak bisa dimainkan di Roblox sejak ${tgl}.` : `${nama} has not been playable on Roblox since ${tgl}.`}</strong>{" "}
+    {id
+      ? "Halaman gamenya tidak bisa dibuka lagi, entah ditutup developernya, dibuat privat, atau dihapus Roblox. Semua kodenya tidak bisa ditukar lagi. Isi halaman ini kami simpan sebagai arsip, dan kalau gamenya dibuka lagi, pemberitahuan ini hilang sendiri."
+      : "Its Roblox page no longer opens, whether the developer closed it, made it private, or Roblox removed it. None of its codes can be redeemed anymore. We keep this page as an archive, and this notice goes away by itself if the game reopens."}
+  </p>
+</div>

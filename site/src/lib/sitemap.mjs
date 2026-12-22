@@ -87,7 +87,8 @@ export async function isiSitemap() {
   const resmiMobile = {};
   for (const c of codes.active ?? []) if (c.dariDiscord) (resmiMobile[c.game] ??= []).push(c.code);
   const resmiRoblox = await kodeDeskripsiPerGame();
-  const sidikGame = async (id, kode) => sidikIsi([catatanGame(id), await semuaUpdateGame(id), [...new Set(kode ?? [])].sort()]);
+  // `tutup` cuma ikut kalau ada, supaya sidik game lain tak berubah semua.
+  const sidikGame = async (id, kode, tutup) => sidikIsi([catatanGame(id), await semuaUpdateGame(id), [...new Set(kode ?? [])].sort(), ...(tutup ? [`tutup ${tutup}`] : [])]);
   const catMod = day(catalog.updatedAt);
   const newsMod = day(feed.updatedAt);
   const lmFor = (key) => (key === "codes" ? codesMod : key === "discover" ? catMod : key === "news" || key === "calendar" ? newsMod : build);
@@ -109,10 +110,10 @@ export async function isiSitemap() {
   // halaman itu dibuat adalah menyasar kueri generik ("roblox game codes this
   // week", 135rb/bln), dan halaman SEO yang tak terdaftar praktis tak ada.
   halaman.push({ paths: { id: "/id/roblox/codes-this-week", en: "/en/roblox/codes-this-week" }, lastmod: robloxMod });
-  // Halaman game ber-noindex (game hilang / kode terakhir mati > 30 hari, lihat
+  // Halaman game ber-noindex (kode terakhir mati > 30 hari, lihat
   // robloxIndexable) tak dimasukkan: sitemap = daftar halaman yang MINTA diindeks.
   for (const g of robloxGames.filter((x) => x.indexable))
-    roblox.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(Math.max(g.lastChangeMs ?? 0, catatanUbahMs(catatanGame(g.id))), robloxMod), sidik: await sidikGame(g.id, (resmiRoblox[g.id] ?? []).map((k) => k.code)) });
+    roblox.push({ paths: { id: `/id/roblox/${g.slug}`, en: `/en/roblox/${g.slug}` }, lastmod: hariDari(Math.max(g.lastChangeMs ?? 0, catatanUbahMs(catatanGame(g.id)), Date.parse(g.hilangSejak ?? "") || 0), robloxMod), sidik: await sidikGame(g.id, (resmiRoblox[g.id] ?? []).map((k) => k.code), g.hilangSejak) });
   // Hub per genre: HALAMAN 1 saja. Halaman lanjutannya (/2/, /3/ …) noindex
   // sejak 17 Des 2026 (Bing: "Content quality"), jadi tak dimasukkan — sitemap =
   // daftar halaman yang MINTA diindeks. Crawler tetap sampai ke sana lewat

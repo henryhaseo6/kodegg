@@ -42,7 +42,7 @@ export function deskripsiKode({ lang, nama, roblox = false, redeem = false, akti
   const arsipan = id ? "Dicek tiap jam, kode mati diarsipkan." : "Checked hourly; expired codes are archived.";
   // Tiap isi dicoba dengan penutup panjang dulu, lalu yang pendek.
   const tutup = (isi, panjang = discord ? cepat : arsipan) => isi.flatMap((t) => [`${t} ${panjang}`, `${t} ${cek}`]);
-  if (hilang) return id ? `${nama} sudah tidak tersedia di Roblox. Arsip ${arsip} kode yang pernah dirilis tetap bisa dilihat di sini.` : `${nama} is no longer available on Roblox. The archive of ${arsip} released codes is still here.`;
+  if (hilang) return id ? `${nama} sudah tidak tersedia di Roblox. Arsip ${arsip} kode yang pernah dirilis tetap bisa dilihat di sini.` : `${nama} is no longer available on Roblox. The archive of ${arsip} released code${arsip === 1 ? "" : "s"} is still here.`;
   if (!aktif) {
     const a = !arsip ? "" : id ? ` Lihat ${arsip} kode kedaluwarsa di arsip.` : ` See ${arsip} expired code${arsip === 1 ? "" : "s"} in the archive.`;
     return pas(tutup([id ? `Belum ada kode ${n} yang aktif sekarang.${a}` : `No active ${n} codes right now.${a}`, id ? `Belum ada kode ${nama} yang aktif sekarang.` : `No active ${nama} codes right now.`], discord ? cepat : cek));
