@@ -106,7 +106,7 @@ const gname = gameMeta.name;
 const faqs = [];
 {
   let a = id ? `Di dalam game: ${rd.ingame.join(" → ")}.` : `In-game: ${rd.ingame.join(" → ")}.`;
-  if (rd.web) a += id ? ` Bisa juga redeem online lewat halaman resmi (lihat bagian “Cara redeem” di atas).` : ` You can also redeem online on the official page (see the “How to redeem” section above).`;
+  if (rd.web) a += id ? ` Bisa juga lewat halaman redeem resmi: ketuk tombol TUKAR di samping kodenya.` : ` You can also use the official redeem page: tap the REDEEM button next to a code.`;
   if (rd.note) a += ` ${rd.note}`;
   faqs.push({ q: id ? `Bagaimana cara redeem kode ${gname}?` : `How do I redeem ${gname} codes?`, a });
 }
@@ -298,6 +298,9 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
               >
                 {id ? "SALIN SEMUA" : "COPY ALL"}
               </button>
+            )}
+            {rd.web && gameCodes.some((c) => c.code) && (
+              <a class="kg-btn" href={rd.web} target="_blank" rel="noopener nofollow">{id ? "HALAMAN REDEEM ↗" : "REDEEM PAGE ↗"}</a>
             )}
           </div>
           <div class="gp-sisa" data-sisa data-ikon={ikonItem ? JSON.stringify(ikonItem) : undefined} hidden>

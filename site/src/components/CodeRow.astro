@@ -12,7 +12,7 @@ import { dariEvent, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
 import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
 import { hadiahBerikon } from "../lib/ikon-hadiah.mjs";
 import Lencana from "./Lencana.astro";
-import { GAMES } from "../../../worker/src/games.mjs";
+import { redeemInfo, tautanTukar } from "../lib/redeem.mjs";
 
 // hideGame: kolom game disembunyikan (halaman per game). check: kolom centang
 // "sudah ditukar" (disimpan di perangkat, kunci localStorage kodegg:done).
@@ -72,13 +72,12 @@ else if (card.date) when = { label: id ? "Terdaftar" : "Listed", value: fmtDate(
 else if (card.firstSeenAt) when = { label: tr("card.seen"), value: fmtDate(card.firstSeenAt) };
 else when = { label: "—", value: null };
 
-// Halaman tukar RESMI (bukan halaman sumber). HoYoverse menerima ?code= →
-// kolom kode langsung terisi.
-const officialRedeem = GAMES[card.game]?.redeemUrl ?? null;
-const redeemHref =
-  officialRedeem && card.code && /hoyoverse\.com\/.*(gift|redemption)/.test(officialRedeem)
-    ? `${officialRedeem}?code=${encodeURIComponent(card.code)}`
-    : officialRedeem;
+// Halaman tukar RESMI (bukan halaman sumber), lib/redeem.mjs. Kode Roblox tak punya: ditukar di dalam gamenya.
+const redeemHref = rbx ? null : tautanTukar(card.game, card.code);
+const tukar = card.code && redeemHref;
+const artiTukar = !tukar ? null : redeemInfo(card.game, lang).isi
+  ? id ? "buka halaman redeem resmi, kodenya sudah terisi" : "opens the official redeem page with the code filled in"
+  : id ? "salin kodenya dan buka halaman redeem resmi" : "copies the code and opens the official redeem page";
 
 // Kode resmi dari deskripsi: lencana Roblox SELALU tampil (lihat di
 // bawah); status sumber (CEK DULU/VERIFIED/AKTIF) ikut tampil hanya bila sumber
@@ -101,7 +100,7 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
 ---
 
 <article
-  class:list={["kr", { "kr-new": card.isNew, "kr-g0": hideGame, "kr-c1": check, "kr-rbx": rbx }]}
+  class:list={["kr", { "kr-new": card.isNew, "kr-g0": hideGame, "kr-c1": check, "kr-rbx": rbx, "kr-web": tukar }]}
   data-code-card
   data-done-key={check && card.code ? `${card.game}:${card.code}` : undefined}
   data-game={card.game ?? ""}
@@ -316,6 +315,13 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
         </button>
       )
     }
+    {
+      tukar && (
+        <a class="kr-copy kr-tukar" href={redeemHref} target="_blank" rel="noopener nofollow" data-copy={card.code} data-label={id ? "TUKAR ↗" : "REDEEM ↗"} data-done="✓" title={artiTukar} aria-label={`${id ? "Tukar" : "Redeem"} ${card.code}: ${artiTukar}`}>
+          {id ? "TUKAR ↗" : "REDEEM ↗"}
+        </a>
+      )
+    }
   </div>
 </article>
 
@@ -323,7 +329,7 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
   /* Grid tabel dipakai bersama oleh kepala tabel (.kr-head) di halaman.
      Kolom status & tombol selebar isi terpanjangnya (JetBrains Mono, jadi
      lebar per huruf tetap): ID "Terpantau 12 Des 2026" = 132px & "SALIN" =
-     61px; EN "ends in 123d 15h 38m" = 126px & "COPY" = 54px. Sisa ruang
+     61px; EN "ends in 123d 15h 38m" = 126px & "REDEEM ↗" = 61px. Sisa ruang
      lebih banyak ke kolom reward daripada kolom kode. */
   .kr,
   .kr-head {
@@ -338,7 +344,6 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
   .kr:lang(en),
   .kr-head:lang(en) {
     --kr-st: 126px;
-    --kr-act: 56px;
   }
   .kr.kr-g0,
   .kr-head.kr-g0 {
@@ -605,7 +610,23 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
   }
   .kr-act {
     display: flex;
-    justify-content: flex-end;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 5px;
+  }
+  /* Tukar di halaman resmi: di bawah SALIN dan lebih kalem, karena SALIN dipakai semua game. */
+  .kr-act .kr-copy.kr-tukar {
+    padding: 5px 0;
+    font-size: 10.5px;
+    border-color: var(--line3);
+    color: var(--acc);
+  }
+  .kr-act .kr-copy.kr-tukar:hover {
+    border-color: var(--acc);
+  }
+  .kr-act .kr-copy.kr-tukar.kr-done {
+    color: var(--ink);
   }
   /* Lebar tombol tetap saat berubah jadi "✓" sesudah disalin, supaya tidak
      melebar menimpa kolom status. */
@@ -690,6 +711,34 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
         "ck code act"
         "ck rew rew"
         "ck st st";
+    }
+    /* Dua tombol (SALIN dan TUKAR): kolomnya memanjang sampai baris hadiah. */
+    .kr.kr-web {
+      grid-template-areas:
+        "game when when"
+        "badges badges badges"
+        "code code act"
+        "rew rew act";
+    }
+    .kr.kr-g0.kr-web {
+      grid-template-areas:
+        "code act"
+        "rew act"
+        "st st";
+    }
+    .kr.kr-g0.kr-c1.kr-web {
+      grid-template-areas:
+        "ck code act"
+        "ck rew act"
+        "ck st st";
+    }
+    .kr-web .kr-act {
+      align-self: start;
+      gap: 6px;
+    }
+    .kr-web .kr-act .kr-copy.kr-tukar {
+      padding: 8px 0;
+      font-size: 11px;
     }
     .kr-ck {
       grid-area: ck;
