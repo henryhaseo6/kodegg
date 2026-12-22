@@ -1,6 +1,7 @@
 // Pembaca event resmi Roblox (src/event-roblox.mjs) dan sambungannya ke ringkasan, jadwal & alarm kode.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { petaTangan, rencanaCekKode, rencanaTutup } from "../src/alarm-kode-discord.mjs";
 import { bacaEvent, judulEvent, pilihGame, uraiEvent } from "../src/event-roblox.mjs";
 import { kodeNyasar, pilihCalon, waktuId } from "../src/update-resmi.mjs";
 import { kodeDariPengumuman } from "../src/discord-kode.mjs";
@@ -91,6 +92,28 @@ test("daftar 'Active Codes (level 10+)' terbaca utuh, dan kode arsip yang dituli
   const [n] = kodeNyasar([p], kita, { now: NOW });
   assert.deepEqual(n.ragu.map((r) => r.code), ["FirstPerson", "NewAura", "130kLikes"], "yang diarsip SESUDAH event-nya mulai memang sudah mati");
   assert.match(n.ragu[2].alasan, /MATI di arsip/);
+});
+
+// 22 Des 2026: alarmnya tak pernah terkirim, karena kode di arsip dianggap "sudah tercatat" oleh alarm-kode-discord.
+test("kode arsip yang ditulis lagi sampai ke email, dan diam begitu ada jawabannya", () => {
+  const p = { id: "1", waktu: "2026-12-19T18:00:21Z", game: "csr", server: "CSR (event Roblox)", url: "https://www.roblox.com/events/1", event: true, situs: true, kode: [{ code: "130kLikes" }] };
+  const kita = new Map([["csr", new Map([["130klikes", "arsip"]])]]);
+  kita.arsipPada = new Map([["csr:130klikes", Date.parse("2026-12-16T14:02:59Z")]]);
+  const nyasar = (...feed) => kodeNyasar([p], kita, { now: NOW, feed }), sebut = (waktu, extra = {}) => ({ game: "csr", waktu, kode: [{ code: "130KLIKES", ...extra }] });
+  const dikenal = new Map([["csr", new Set(["130klikes"])]]), email = (n, o = {}) => rencanaCekKode(n, [], { now: NOW, dikenal, ...o });
+
+  const [x] = email(nyasar());
+  assert.match(x.body, /- kode `130kLikes` — tercatat MATI di arsip kita/);
+  // Pengumuman lama dan pernyataan mati yang lebih tua dari event-nya bukan jawaban.
+  assert.equal(email(nyasar(sebut("2026-11-20T00:00:00Z"), sebut("2026-12-18T00:00:00Z", { mati: true }), { ...sebut("2026-12-17T00:00:00Z"), mati: true })).length, 1);
+  assert.deepEqual(nyasar(sebut("2026-12-17T00:00:00Z")), [], "diumumkan lagi sesudah diarsipkan: sudah tayang");
+  assert.deepEqual(nyasar(sebut("2026-12-19T20:00:00Z", { mati: true })), [], "dinyatakan mati sesudah event-nya mulai");
+  assert.deepEqual(nyasar({ game: "csr", kode: [{ code: "130kLikes" }] }), [], "sekarang tertulis di deskripsi gamenya");
+
+  const aktif = new Map([["csr", new Set(["130klikes"])]]), tangan = petaTangan([{ url: p.url, waktu: p.waktu, game: "csr", kode: [{ code: "130kLikes" }] }]);
+  assert.deepEqual([email(nyasar(), { aktif }), email(nyasar(), { tangan })], [[], []], "aktif lagi, atau event-nya sudah dimasukkan tangan");
+  const issue = [{ number: 7, state: "open", body: x.body }];
+  assert.deepEqual([{}, { aktif }, { tangan }].map((o) => rencanaTutup(issue, { dikenal, ...o }).length), [0, 1, 1], "issue-nya tertutup dengan syarat yang sama");
 });
 
 test("kata biasa di daftar kode: hanya sesudah kode yang jelas dan dengan jumlah hadiah", () => {

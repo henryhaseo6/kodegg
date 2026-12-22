@@ -43,6 +43,8 @@ async function main() {
   const nyasar = await readFile(resolve(dirname(FEED), "update-resmi.json"), "utf8").then((x) => JSON.parse(x).kodeNyasar ?? [], () => []);
   const kita = await kodeKita().catch(() => null);
   const teks = await readFile(resolve(dirname(FEED), "discord-teks.json"), "utf8").then((x) => JSON.parse(x).teks, () => null);
+  // Sebelum yang manual dicampur: pemasukan lama tak berarti kodenya masih aktif.
+  const aktif = kita && new Map([...kita].map(([g, m]) => [g, new Set([...m].filter(([, s]) => s === "aktif").map(([k]) => k))]));
   // Kode yang sudah dimasukkan tangan (pengumuman-manual.mjs) tak perlu dialarmkan lagi.
   const manual = pesanManual();
   if (kita) for (const p of manual) for (const k of p.kode ?? []) { const g = k.game ?? p.game; if (!kita.has(g)) kita.set(g, new Map()); kita.get(g).set(String(k.code).toLowerCase(), "manual"); }
@@ -50,6 +52,7 @@ async function main() {
     teks,
     dikenal: kita && new Map([...kita].map(([g, m]) => [g, new Set(m.keys())])),
     tangan: petaTangan(manual),
+    aktif,
     mention: process.env.GITHUB_REPOSITORY_OWNER || null,
     runUrl: process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL ?? "https://github.com"}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}` : null,
   };

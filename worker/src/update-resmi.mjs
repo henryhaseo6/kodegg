@@ -278,9 +278,15 @@ export const pangkasDibaca = (dibaca, now = Date.now()) => Object.fromEntries(Ob
  *   Channel yang di-Follow di kode-resmi DAN update-resmi mengirim pengumuman yang sama dua kali
  *   (Anime Crusaders X MAJORSNOWFLAKEBOOST, 19 Des 2026: kodenya sudah tayang, alarmnya tetap
  *   terkirim karena `kita` hanya memuat kode dari situs sumber).
+ *   Kode yang diberi `waktu` sendiri memakainya; `mati` (di pengumuman atau kodenya) = sumber itu menyatakannya mati.
  */
 export function kodeNyasar(catatan, kita, { feed = [], now = Date.now() } = {}) {
-  const dikenal = new Set(feed.flatMap((f) => (f.kode ?? []).map((k) => `${k.game ?? f.game}:${String(k.code).toLowerCase()}`)));
+  const dikenal = new Map(); // "game:kode" → tiap penyebutannya; tanpa waktu = berlaku sekarang
+  for (const f of feed) for (const k of f.kode ?? []) {
+    const c = `${k.game ?? f.game}:${String(k.code).toLowerCase()}`, waktu = k.waktu ?? f.waktu;
+    if (!dikenal.has(c)) dikenal.set(c, []);
+    dikenal.get(c).push({ waktu: waktu ? Date.parse(waktu) : Infinity, mati: !!(k.mati ?? f.mati) });
+  }
   const pesanFeed = new Set(feed.map((f) => f.url).filter(Boolean));
   return (catatan ?? []).flatMap((p) => {
     if (p.jenis === "follow" || !p.game) return [];
@@ -290,13 +296,15 @@ export function kodeNyasar(catatan, kita, { feed = [], now = Date.now() } = {}) 
     if (!p.situs && now - (Date.parse(p.waktu ?? "") || 0) < TUNGGU_NYASAR_MS) return [];
     // Event yang mencantumkan kode yang SUDAH kita arsipkan sebelum event itu mulai: developernya menyatakan
     // kode itu masih aktif (Case Simulator RNG 130kLikes: hilang dari Den 16 Des, ditulis aktif 19 Des 2026).
+    // Pengumuman lama yang memuat kode itu bukan jawaban; yang menyelesaikannya cuma pengumuman sesudah kodenya
+    // diarsipkan, atau pernyataan mati sesudah event-nya mulai.
     const hidupLagi = (k) => {
-      const g = k.game ?? p.game, c = String(k.code).toLowerCase(), pada = kita?.arsipPada?.get(`${g}:${c}`);
-      return !!p.event && kita?.get(g)?.get?.(c) === "arsip" && pada > 0 && pada < Date.parse(p.waktu ?? "");
+      const g = k.game ?? p.game, c = String(k.code).toLowerCase(), pada = kita?.arsipPada?.get(`${g}:${c}`), mulai = Date.parse(p.waktu ?? "");
+      return !!p.event && kita?.get(g)?.get?.(c) === "arsip" && pada > 0 && pada < mulai && !(dikenal.get(`${g}:${c}`) ?? []).some((s) => (s.mati ? s.waktu >= mulai : s.waktu > pada));
     };
-    const baru = (p.kode ?? []).filter((k) => !dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && (hidupLagi(k) || !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase())));
+    const baru = (p.kode ?? []).filter((k) => hidupLagi(k) || (!dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase())));
     if (!baru.length) return [];
     return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, ...(p.situs ? { situs: true } : {}), ...(p.event ? { event: true } : {}), cuplikan: p.cuplikan, kode: [], kandidat: [],
-      ragu: baru.map((k) => ({ code: k.code, alasan: hidupLagi(k) ? "tercatat MATI di arsip kita, tapi developernya menulisnya lagi di event resmi yang lebih baru" : p.event ? "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita" : p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
+      ragu: baru.map((k) => ({ code: k.code, ...(hidupLagi(k) ? { hidupLagi: true } : {}), alasan: hidupLagi(k) ? "tercatat MATI di arsip kita, tapi developernya menulisnya lagi di event resmi yang lebih baru" : p.event ? "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita" : p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
   });
 }

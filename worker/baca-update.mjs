@@ -215,7 +215,7 @@ async function main() {
   // Artikel situs dibuka sekali saja, jadi kode yang ditemukan di sana diingat sampai kita punya kodenya.
   const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && ![...dariSitus.pesan, ...dariEvent.pesan].some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
   // Kode yang sudah tayang dari deskripsi gamenya (kode-ai.json) tak tercatat di `kita`.
-  const deskripsi = Object.entries((await bacaJson(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), {})).hasil ?? {}).map(([game, h]) => ({ game, kode: [...(h.kode ?? []), ...(h.hapus ?? [])].map((k) => ({ code: k.kode })) }));
+  const deskripsi = Object.entries((await bacaJson(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), {})).hasil ?? {}).map(([game, h]) => ({ game, kode: [...(h.kode ?? []).map((k) => ({ code: k.kode })), ...(h.hapus ?? []).map((k) => ({ code: k.kode, mati: true, waktu: k.dihapus ?? h.versi }))] }));
   const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual(), ...deskripsi] });
   // Event Roblox sesudah yang lain, dari game yang paling ramai (urutan bacaEvent).
   const urutan = new Map(dariEvent.pesan.map(({ p }, i) => [p.id, i]));
