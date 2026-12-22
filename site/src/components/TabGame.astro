@@ -1,9 +1,9 @@
 ---
-// Tab Kode · Update · Panduan (· Hero · Karakter) untuk game yang punya halaman tambahan (lib/halaman-game.mjs).
+// Tab Kode · Update · Panduan (· Event · Hero · Karakter) untuk game yang punya halaman tambahan (lib/halaman-game.mjs).
 import { subPaths } from "../lib/halaman-game.mjs";
-interface Props { lang: "id" | "en"; dasar: string; aktif: "kode" | "update" | "panduan" | "hero" | "karakter"; kode: number; update: number; /** subGame(id) */ sub: string[] }
+interface Props { lang: "id" | "en"; dasar: string; aktif: "kode" | "update" | "panduan" | "event" | "hero" | "karakter"; kode: number; update: number; /** subGame(id) */ sub: string[] }
 const { lang, dasar, aktif, kode, update, sub } = Astro.props;
-const LABEL = { kode: lang === "id" ? "Kode" : "Codes", update: lang === "id" ? "Update" : "Updates", panduan: lang === "id" ? "Panduan" : "Guide", hero: lang === "id" ? "Hero" : "Heroes", karakter: lang === "id" ? "Karakter" : "Characters" };
+const LABEL = { kode: lang === "id" ? "Kode" : "Codes", update: lang === "id" ? "Update" : "Updates", panduan: lang === "id" ? "Panduan" : "Guide", event: lang === "id" ? "Event" : "Events", hero: lang === "id" ? "Hero" : "Heroes", karakter: lang === "id" ? "Karakter" : "Characters" };
 const tab = [
   { key: "kode", href: `/${lang}/${dasar}/`, n: kode },
   ...sub.map((key) => ({ key, href: subPaths(dasar, key)[lang], n: key === "update" ? update : null })),

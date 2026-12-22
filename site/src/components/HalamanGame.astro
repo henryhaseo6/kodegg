@@ -1,5 +1,5 @@
 ---
-// Halaman Update, Panduan, Hero, atau Karakter satu game (lib/halaman-game.mjs), dipakai rute Roblox & mobile.
+// Halaman Update, Panduan, Event, Hero, atau Karakter satu game (lib/halaman-game.mjs), dipakai rute Roblox & mobile.
 import Base from "../layouts/Base.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
@@ -11,13 +11,13 @@ import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
 import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
-import { isiPanduan as daftarIsi, jangkar, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
+import { isiPanduan as daftarIsi, jangkar, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
 import { catatanGame } from "../lib/catatan.mjs";
 import { bannerUpdate, gambarGaleri } from "../lib/banner-event.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
 interface Props {
-  lang: "id" | "en"; sub: "update" | "panduan" | "hero" | "karakter";
+  lang: "id" | "en"; sub: "update" | "panduan" | "event" | "hero" | "karakter";
   /** dasar = "roblox/<slug>" atau "game/<slug>"; jejak = breadcrumb sebelum nama gamenya. */
   game: { id: string; nama: string; ikon: string; dasar: string; tag: string; jejak: { label: string; href: string }[]; og: string; roblox?: boolean };
   /** Kode aktif game ini, terbaru dulu. */
@@ -55,10 +55,10 @@ const ubah = [sub === "update" ? riwayat[0].waktu : null, c.diperbarui, c.diperb
 // Gambar resmi di bagian atas: selalu di Panduan, dan di Update kalau riwayatnya belum punya gambar sama sekali.
 // Game Roblox dari galerinya, game mobile dari App Store (gambarAtas di catatannya).
 const rilis = riwayat.find((u) => u.gambar)?.gambar, galeri = gambarGaleri(game.id) ?? c.gambarAtas;
-const atas = sub === "panduan" ? galeri ?? rilis : sub === "update" && !riwayat.some((u) => u.banner || u.gambar) ? galeri : null;
-const N = game.nama, T = (c[sub]?.topik ?? c.halaman.topik)[lang]; // Hero & Karakter punya topik sendiri
+const atas = ["panduan", "event"].includes(sub) ? galeri ?? rilis : sub === "update" && !riwayat.some((u) => u.banner || u.gambar) ? galeri : null;
+const N = game.nama, T = (c[sub]?.topik ?? c.halaman.topik)[lang]; // Event, Hero & Karakter punya topik sendiri
 const awal = c.halaman[sub]?.[lang] ?? c[sub].ket[lang];
-const h1 = { update: id ? `Update ${N}` : `${N} Updates`, panduan: id ? `Panduan ${N}` : `${N} Guide`, hero: id ? `Hero ${N}` : `${N} Heroes`, karakter: id ? `Karakter ${N}` : `${N} Characters` }[sub];
+const h1 = { update: id ? `Update ${N}` : `${N} Updates`, panduan: id ? `Panduan ${N}` : `${N} Guide`, event: id ? `Event ${N}` : `${N} Events`, hero: id ? `Hero ${N}` : `${N} Heroes`, karakter: id ? `Karakter ${N}` : `${N} Characters` }[sub];
 const baru = terakhir[lang][0];
 const title = sub === "update"
   ? judulPas(id ? [`Update ${N} Terbaru: ${baru} | KodeGG`, `Update ${N} Terbaru & Riwayat Patch | KodeGG`, `Update ${N} Terbaru | KodeGG`, `Update ${N}`] : [`${N} Updates: ${baru} & Patch History | KodeGG`, `${N} Updates & Patch History | KodeGG`, `${N} Updates | KodeGG`, `${N} Updates`])
@@ -81,7 +81,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
 
 <Base lang={lang} title={title} description={desc} paths={paths} jsonLd={jsonLd} ogImage={game.og}>
   <Header lang={lang} active={null} paths={paths} />
-  <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...game.jejak, { label: N, href: kodePath }, { label: { update: id ? "Update" : "Updates", panduan: id ? "Panduan" : "Guide", hero: id ? "Hero" : "Heroes", karakter: id ? "Karakter" : "Characters" }[sub] }]} />
+  <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...game.jejak, { label: N, href: kodePath }, { label: { update: id ? "Update" : "Updates", panduan: id ? "Panduan" : "Guide", event: id ? "Event" : "Events", hero: id ? "Hero" : "Heroes", karakter: id ? "Karakter" : "Characters" }[sub] }]} />
   <main id="main" class:list={["gp", "hg", { "gp-rbx": game.roblox }]}>
     <section class="gp-hero">
       {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
@@ -104,6 +104,30 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
           )}
 
           {sub === "hero" && <HeroGame lang={lang} hero={c.hero} angka={menurutSoal(c.angka, "hero")} milik={c.gambarMilik} />}
+
+          {sub === "event" && (
+            <>
+              <nav class="hg-lompat" aria-label={id ? "Isi halaman" : "On this page"}>
+                <a href={`#${jangkar(c.event.jadwal.judul.en)}`}>{c.event.jadwal.judul[lang]}</a>
+                {kelompokEvent(c).map((k) => <><span>{k.judul[lang]}</span>{k.bagian.map((a) => <a href={`#${jangkar(a.judul.en)}`}>{a.pendek?.[lang] ?? a.judul[lang]}</a>)}</>)}
+              </nav>
+              <section id={jangkar(c.event.jadwal.judul.en)}><h2>{c.event.jadwal.judul[lang]}</h2><p>{c.event.jadwal.ket[lang]}</p><TabelAngka lang={lang} tabel={c.event.jadwal} /></section>
+              {kelompokEvent(c).map((k) => (
+                <section>
+                  <h2 class="hg-kel">{k.judul[lang]}</h2>
+                  {k.bagian.map((a) => (
+                    <section class="hg-ev" id={jangkar(a.judul.en)}>
+                      <h3>{a.judul[lang]}</h3>
+                      <p>{a.ket[lang]}</p>
+                      <table><tbody>{a.baris.map((b) => <tr><th scope="row">{b.nama[lang] ?? b.nama}</th><td>{b[lang]}</td></tr>)}</tbody></table>
+                      {[a.tabel ?? []].flat().map((x) => <><h4>{x.judul[lang]}</h4>{x.ket && <p>{x.ket[lang]}</p>}<TabelAngka lang={lang} tabel={x} /></>)}
+                    </section>
+                  ))}
+                </section>
+              ))}
+              <p class="hg-sumber">{c.event.sumber[lang][0]}{" "}<a href={c.event.sumber.url} target="_blank" rel="noopener nofollow">{c.event.sumber[lang][1]}</a>{c.event.sumber[lang][2]}</p>
+            </>
+          )}
 
           {sub === "karakter" && (
             <>
@@ -268,6 +292,9 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   .hg-awal { font-size: 17px; color: var(--txt); }
   .hg-isi h2 { margin: 34px 0 10px; font-family: "Space Grotesk", sans-serif; font-size: 22px; line-height: 1.3; color: #fff; }
   .hg-isi h3 { margin: 0 0 4px; font-family: "Space Grotesk", sans-serif; font-size: 17px; line-height: 1.35; color: #fff; }
+  .hg-isi .hg-kel { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line3); }
+  .hg-ev h3 { margin: 28px 0 6px; font-size: 19px; }
+  .hg-ev h4 { margin: 18px 0 8px; font-family: "Space Grotesk", sans-serif; font-size: 16px; color: #fff; }
   .hg-isi [id] { scroll-margin-top: 76px; }
   .hg-fakta { margin: 18px 0; border: 1px solid var(--line3); background: var(--surface); }
   .hg-fakta > div { display: grid; grid-template-columns: 190px 1fr; gap: 2px 16px; padding: 12px 16px; }

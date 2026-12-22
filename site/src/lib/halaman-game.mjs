@@ -6,10 +6,10 @@
 import { catatanGame, semuaCatatan } from "./catatan.mjs";
 import { semuaUpdateGame } from "./update-resmi.mjs";
 
-export const SUB = { update: { id: "update", en: "updates" }, panduan: { id: "panduan", en: "guide" }, hero: { id: "hero", en: "heroes" }, karakter: { id: "karakter", en: "characters" } };
+export const SUB = { update: { id: "update", en: "updates" }, panduan: { id: "panduan", en: "guide" }, event: { id: "event", en: "events" }, hero: { id: "hero", en: "heroes" }, karakter: { id: "karakter", en: "characters" } };
 export const SUB_KEYS = Object.keys(SUB);
-/** Halaman yang dipunyai satu game: Hero (Whiteout Survival) dan Karakter (Reverse: 1999) hanya bila catatannya punya datanya. */
-export const subGame = (id) => SUB_KEYS.filter((k) => !["hero", "karakter"].includes(k) || catatanGame(id)?.[k]);
+/** Halaman yang dipunyai satu game: Event & Hero (Whiteout Survival) dan Karakter (Reverse: 1999) hanya bila catatannya punya datanya. */
+export const subGame = (id) => SUB_KEYS.filter((k) => !["event", "hero", "karakter"].includes(k) || catatanGame(id)?.[k]);
 /** Syarat minimal supaya halaman Update layak berdiri sendiri (dijaga test/halaman-game.test.mjs). */
 export const MIN_UPDATE = 10;
 /**
@@ -60,9 +60,12 @@ export const jangkar = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-
 
 /**
  * Bagian catatan menurut halamannya: `soal: "kode"` tetap di halaman kode, `soal: "update"` di
- * halaman Update, `soal: "hero"` di halaman Hero, sisanya di Panduan.
+ * halaman Update, `soal: "hero"` di halaman Hero, `soal: "event"` di halaman Event, sisanya di Panduan.
  */
 export const menurutSoal = (daftar, soal) => [daftar ?? []].flat().filter((x) => (x.soal ?? "panduan") === soal);
+
+/** Isi halaman Event per kelompok: [{ kunci, judul, bagian: angka[] }]. Bagiannya tetap di `angka`, jadi ikut dijaga alarm catatan basi. */
+export const kelompokEvent = (c) => c.event.kelompok.map((k) => ({ ...k, bagian: menurutSoal(c.angka, "event").filter((a) => a.grup === k.kunci) }));
 
 /** Daftar isi halaman Panduan, urut seperti tampilannya: [{ j: penanda, h: judul }]. */
 export const isiPanduan = (c, lang) => [
