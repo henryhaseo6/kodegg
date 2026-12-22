@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T09:01:39.337Z",
+ "updatedAt": "2026-12-22T10:01:18.489Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -19,8 +19,8 @@
  ],
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
-  "1582830229150499087": "1584834387147620394",
-  "1583047144301006979": "1584846080347082843",
+  "1582830229150499087": "1584868141798920232",
+  "1583047144301006979": "1584869069352472679",
   "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584783912922779691",
   "1583100724567609525": "1584285119391338707",
@@ -28,9 +28,9 @@
   "1583710403215630387": "1584785974213345425",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584788493291229205",
-  "1584114733475438642": "1584855977298231400",
+  "1584114733475438642": "1584861730977358016",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584846723556057149",
+  "1584487925129805874": "1584864675991126083",
   "1584636479571886150": "1584855088252452898"
  },
  "pesan": [
@@ -8131,6 +8131,122 @@
    "kandidat": [],
    "cuplikan": "The update is on <t:1798072200:s>",
    "ai": true
+  },
+  {
+   "id": "1584859650514358345",
+   "waktu": "2026-12-22T08:59:39.732Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584857946708516895",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1245983337760297002> <https://twitter.com/NTE_GL/status/2135284216480817563> Containment Rehearsal | Nitsa Nitsa's combat data is now available! Full breakdown below. \"...Time to calm down.\" NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class C",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584861730977358016",
+   "waktu": "2026-12-22T09:13:55.530Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584861536185487493",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1245983337760297002> <https://twitter.com/NTE_GL/status/2135299304076038173> NTE - Version 1.6 Event Calendar Check out event dates and rewards for NTE Launch Version 1.6! *All dates in this calendar are in UTC+8. Please refer to in-game notices for exact times, details, and r",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584862723601338503",
+   "waktu": "2026-12-22T09:18:38.632000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584857946708516895",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2135284216480817563> Containment Rehearsal | Nitsa Nitsa's combat data is now available! Full breakdown below. \"...Time to calm down.\" NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Character"
+  },
+  {
+   "id": "1584864675991126083",
+   "waktu": "2026-12-22T09:26:24.118000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584861536185487493",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2135299304076038173> NTE - Version 1.6 Event Calendar Check out event dates and rewards for NTE Launch Version 1.6! *All dates in this calendar are in UTC+8. Please refer to in-game notices for exact times, details, and reward in"
+  },
+  {
+   "id": "1584868001725939866",
+   "waktu": "2026-12-22T09:39:37.035000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584784054912417795",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135224561658396769 Pingmo: Moonlight Reflects the Heart Streetward Rambler #GenshinImpact #Pingmo \"Madame Ping said so herself!\" Whenever the children reach a point in their arguments where neither side can talk the other around, someon"
+  },
+  {
+   "id": "1584868048282583061",
+   "waktu": "2026-12-22T09:39:48.135000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584782939307118714",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135223808764117475 Happy Birthday, Gaming! #GenshinImpact #Gaming Hey, check it out! Knew you were coming, so I made sure to have a whole steamer of suanni buns ready for you! C'mon, we can chat while we eat! Grab one while they're stil"
+  },
+  {
+   "id": "1584868118688432140",
+   "waktu": "2026-12-22T09:40:04.921000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584784056468639774",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135224813287293253 #GenshinImpact #Pingmo \"You wish the leave the mountains? Very well... We shall do as you have arranged. Your elixirs and tomes shall go to Moon Carver and Mountain Shaper, and your plants will be theirs to tend as we"
+  },
+  {
+   "id": "1584868141798920232",
+   "waktu": "2026-12-22T09:40:10.431000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584782940695695460",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135223922924609961 Happy Birthday, Anastasya! #GenshinImpact #Anastasya The hour has crept up on us... Let us leave our conversation here for tonight. Are you cold? Come, sit a little closer to the fire. If that isn't enough, I'll have "
+  },
+  {
+   "id": "1584869069352472679",
+   "waktu": "2026-12-22T09:43:51.577000+00:00",
+   "game": "hi3",
+   "platform": "mobile",
+   "server": "Honkai Impact Official",
+   "url": "https://discord.com/channels/418652140454674432/438184521603743745/1584859082173579344",
+   "channelAsal": "Honkai Impact Official #hi3-twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/HonkaiImpact3rd/status/2135299304331846074 Preloading is now available. Dear Captains, Preloading of the new version is now available on PC and mobile devices. After completing the preloading, you can access the latest version immediately once the server mai"
   }
  ]
 }

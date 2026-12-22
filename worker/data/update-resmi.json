@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T09:51:57.754Z",
+ "updatedAt": "2026-12-22T10:06:26.531Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -765,6 +765,20 @@
    }
   ],
   "build-a-mosque": [
+   {
+    "id": "1584783870841509871",
+    "waktu": "2026-12-22T04:05:18.669Z",
+    "url": "https://www.roblox.com/events/6005106580568277777",
+    "jenis": "update",
+    "judul": {
+     "id": "Security Post dan Security Guard hadir di Build a Mosque",
+     "en": "Security Post and Security Guard arrive in Build a Mosque"
+    },
+    "isi": {
+     "id": "Security Post dan Security Guard kini bisa menghentikan pencuri sebelum mengambil uang. Ada seragam baru untuk tiap pekerja, kustomisasi warna Security Post dan Worker House, hadiah harian yang lebih besar, serta harga VIP, 2X Cash, 2X Nur, 2X Speed, dan Night Keeper yang diturunkan.",
+     "en": "Security Post and Security Guard can now stop thieves before they take your cash. Every worker gets new uniforms, you can customize the colors of your Security Post and Worker House, daily rewards are bigger, and prices for VIP, 2X Cash, 2X Nur, 2X Speed, and Night Keeper are lower."
+    }
+   },
    {
     "id": "1582729153126960843",
     "waktu": "2026-12-16T12:00:35.791Z",
@@ -5267,6 +5281,7 @@
   "1584868141798920232": "dfc81eb44480",
   "1584868001725939866": "92bef836156d",
   "1584868118688432140": "7be16bbb20ec",
-  "1584869069352472679": "9a65c2ba9498"
+  "1584869069352472679": "9a65c2ba9498",
+  "1584783870841509871": "a1948d935537"
  }
 }
