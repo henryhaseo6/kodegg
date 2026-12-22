@@ -6,6 +6,16 @@
 // (dihapus developer, kedaluwarsa). Pembedanya `dibaca`: sisi yang sudah membaca pengumuman itu tapi
 // tak menyimpannya memang membuangnya.
 
+/**
+ * Tulisan yang ditahan (update-ditahan.mjs) dan masih berlaku: pengumumannya belum dibaca ulang sejak itu
+ * (`dibaca` masih sidik yang sama) dan kabarnya belum tayang. Yang sama: catatan terbaru menang. Murni.
+ */
+export function ditahanBerlaku(daftar, { update, dibaca }) {
+  const tayang = new Set(Object.values(update ?? {}).flat().map((u) => u.id)), per = new Map();
+  for (const t of daftar) if (dibaca?.[t.id] === t.sidik && !tayang.has(t.id) && !(per.get(t.id)?.pada > t.pada)) per.set(t.id, t);
+  return [...per.values()].sort((x, y) => x.waktu.localeCompare(y.waktu) || x.id.localeCompare(y.id));
+}
+
 /** @param {object} a versi sendiri (menang bila keduanya punya) · @param {object|null} b versi remote. Murni. */
 export function gabungUpdateResmi(a, b) {
   if (!b?.update) return a;
@@ -16,9 +26,6 @@ export function gabungUpdateResmi(a, b) {
     const d = [...sini, ...(b.update[g] ?? []).filter((u) => !ada.has(u.id) && !(u.id in (a.dibaca ?? {})))];
     if (d.length) per[g] = d.sort((x, y) => String(y.waktu).localeCompare(String(x.waktu)));
   }
-  return {
-    ...a,
-    update: Object.fromEntries(Object.entries(per).sort(([x], [y]) => x.localeCompare(y))),
-    dibaca: { ...b.dibaca, ...a.dibaca },
-  };
+  const h = { ...a, update: Object.fromEntries(Object.entries(per).sort(([x], [y]) => x.localeCompare(y))), dibaca: { ...b.dibaca, ...a.dibaca } };
+  return a.ditahan || b.ditahan ? { ...h, ditahan: ditahanBerlaku([...(b.ditahan ?? []), ...(a.ditahan ?? [])], h) } : h;
 }

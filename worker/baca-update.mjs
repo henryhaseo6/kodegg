@@ -29,6 +29,8 @@ import { gameBerhalaman } from "../site/src/lib/halaman-game.mjs";
 import { semuaCatatan } from "../site/src/lib/catatan.mjs";
 import { poinBertanggal, poinCatatan } from "./src/catatan-basi.mjs";
 import { alasanTemuan, periksaTulisan } from "./src/periksa-ai.mjs";
+import { ditahanBerlaku } from "./src/gabung-update.mjs";
+import { catatDitahan } from "./src/update-ditahan.mjs";
 import { bacaSitus } from "./src/situs-resmi.mjs";
 import { bacaEvent } from "./src/event-roblox.mjs";
 import { PANTAU, bacaHalaman, dokumenCatatan, masihTunda } from "./src/pantau-halaman.mjs";
@@ -86,10 +88,11 @@ export async function bacaChannelUpdate(kita) {
  * lolos pagar, atau ditandai keliru oleh `pemeriksa` (src/periksa-ai.mjs), dicoba sekali lagi, lalu
  * dilewati (lebih baik tak tampil daripada salah).
  * @param {Record<string,string[]>} o.catatan  fakta bertanggal dari catatan redaksi per game (poinBertanggal)
- * @returns {{ update: object[], dibaca: object, ditahan: string[], masuk: number, keluar: number, galat: Error|null }}
+ * @returns {{ update: object[], dibaca: object, ditahan: string[], tahan: object[], masuk: number, keluar: number, galat: Error|null }}
+ *   `ditahan` untuk log; `tahan` = yang kabarnya hilang dari situs karenanya, dikirim lewat email (alarm-update.mjs)
  */
 export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = {}, catatan = {}, model = MODEL, pemeriksa = null, log = console.log } = {}) {
-  const r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
+  const r = { update: [], dibaca: {}, ditahan: [], tahan: [], masuk: 0, keluar: 0, galat: null };
   // Judul pengumuman yang sedang dibaca ULANG (diedit developer, atau versi petunjuk baru) tak ikut
   // dihitung "sudah tayang": model akan menganggapnya kabar lama dan ringkasannya hilang.
   const dibacaUlang = new Set(calon.map((x) => x.id));
@@ -111,6 +114,7 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
       if (kelompok.length > 1) { for (const x of kelompok) await tanya([x], perbaiki); return; }
       r.dibaca[kelompok[0].id] = kelompok[0].sidik;
       r.ditahan.push(`${kelompok[0].game} ${kelompok[0].id}: tak terjawab (${res.stop_reason})`);
+      r.tahan.push(catatDitahan(kelompok[0], null, `AI penulisnya nggak memberi jawaban yang bisa dipakai (${res.stop_reason})`));
       return;
     }
     const per = new Map(hasil.map((h) => [h.id, h])), siap = [], ulang = [];
@@ -121,14 +125,14 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
       if (!h) continue; // tak dijawab → tetap di antrean
       if (h.jenis === "lain") { lewati(x); continue; }
       const c = periksa(h, x.teks, { kode: kode[x.id] });
-      if (!c.ok) { if (perbaiki) lewati(x, c.alasan); else ulang.push([x, c.alasan]); continue; }
+      if (!c.ok) { if (perbaiki) { lewati(x, c.alasan); r.tahan.push(catatDitahan(x, h, c.alasan)); } else ulang.push([x, c.alasan]); continue; }
       if (h.jenis !== "update" && sudahLewat(h.sampai, x.teks, x.waktu)) { lewati(x, `${h.jenis} sudah habis ${h.sampai}, sebelum pengumumannya terbit`); continue; }
       siap.push({ x, h, c });
     }
     const temuan = pemeriksa && siap.length ? await pemeriksa(siap.map(({ x, c }) => ({ no: x.id, game: nama[x.game] ?? x.game, waktu: x.waktu, sumber: x.teks, isi: c.isi, catatan: catatan[x.game] }))) : new Map();
     for (const { x, h, c } of siap) {
       const t = temuan.get(x.id);
-      if (t) { if (perbaiki) lewati(x, `ditahan pemeriksa (${alasanTemuan(t)})`); else ulang.push([x, alasanTemuan(t)]); continue; }
+      if (t) { if (perbaiki) { lewati(x, `ditahan pemeriksa (${alasanTemuan(t)})`); r.tahan.push(catatDitahan(x, h, alasanTemuan(t))); } else ulang.push([x, alasanTemuan(t)]); continue; }
       r.dibaca[x.id] = x.sidik;
       const sampai = sampaiKapan(h.sampai, x.teks, x.waktu) ?? (h.jenis === "event" ? x.akhir?.slice(0, 10) : null) ?? null;
       r.update.push({ id: x.id, game: x.game, waktu: x.waktu, url: x.url, jenis: h.jenis, ...(sampai ? { sampai } : {}), ...c.isi });
@@ -226,7 +230,7 @@ async function main() {
   // Yang ditarik (dihapus developer, atau digantikan forward yang lebih baru) dikeluarkan SEBELUM AI
   // membaca: kalau masih terlihat "sudah tercatat", gantinya tak ditulis dan entrinya hilang.
   lama.update = gabungUpdate(lama.update, [], { dihapus, permanen });
-  let r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
+  let r = { update: [], dibaca: {}, ditahan: [], tahan: [], masuk: 0, keluar: 0, galat: null };
   if (calon.length && !process.env.ANTHROPIC_API_KEY) console.log(`::notice title=Update resmi::ANTHROPIC_API_KEY belum dipasang — ${calon.length} pengumuman tetap di antrean`);
   else if (calon.length && !modelBoleh(MODEL, bacaBiaya(DATA))) console.log(`::notice title=Update resmi::biaya API sudah di batas siklus ini — ${calon.length} pengumuman tetap di antrean`);
   else if (calon.length) {
@@ -264,6 +268,7 @@ async function main() {
   }
   if (cepat && !Object.keys(r.dibaca).length) return keluar({ tayang: 0 }); // API tak menjawab: jangan menyimpan apa pun
   const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
+  isi.ditahan = ditahanBerlaku([...(lama.ditahan ?? []), ...r.tahan].filter((t) => !dihapus.has(t.id)), isi);
   const tayang = r.update.filter((u) => u.judul);
   console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${(r.biaya ?? 0).toFixed(4)}`);
   if (r.lengkap?.masuk) console.log(`Entri halaman Update: ${r.lengkap.update.length} entri, ${r.lengkap.gagal.length} pesan diserahkan ke ringkasan singkat · ${r.lengkap.masuk} token masuk, ${r.lengkap.keluar} keluar ≈ $${r.lengkap.biaya.toFixed(4)}`);
