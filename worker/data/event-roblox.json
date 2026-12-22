@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T23:06:32.318Z",
+ "updatedAt": "2026-12-22T00:12:21.500Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -320,6 +320,14 @@
     "judul": "Alliance Defense",
     "mulai": "2026-12-25T16:00:15.405Z",
     "akhir": "2026-12-25T16:15:15.405Z"
+   }
+  ],
+  "animal-ragdoll": [
+   {
+    "id": "1755845248713622185",
+    "judul": "UPDATE",
+    "mulai": "2026-12-25T18:00:08.455Z",
+    "akhir": "2027-01-02T20:00:08.455Z"
    }
   ],
   "anime-apocalypse": [
@@ -2199,7 +2207,7 @@
    },
    {
     "id": "8387710862753923673",
-    "judul": null,
+    "judul": "Card Shop Heist!",
     "mulai": "2026-12-23T17:00:57.751Z",
     "akhir": "2027-01-01T07:55:57.751Z"
    }
@@ -2410,14 +2418,6 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2026-12-26T16:00:00.000Z",
     "akhir": "2026-12-26T16:25:00.000Z"
-   }
-  ],
-  "primal-pursuit": [
-   {
-    "id": "8044814478470152977",
-    "judul": "RPG + Christmas Skins",
-    "mulai": "2026-12-22T00:00:32.193Z",
-    "akhir": "2026-12-28T04:55:32.193Z"
    }
   ],
   "primeval-earth": [

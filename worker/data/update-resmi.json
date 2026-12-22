@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T23:11:29.163Z",
+ "updatedAt": "2026-12-22T00:12:21.495Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2341,6 +2341,23 @@
     }
    }
   ],
+  "murder-duels": [
+   {
+    "id": "1584661880042027773",
+    "waktu": "2026-12-21T20:00:33.796Z",
+    "url": "https://www.roblox.com/events/8002137292932252433",
+    "jenis": "update",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Season 3 dengan Christmas Battle Pass dan skill baru",
+     "en": "Season 3 with a Christmas Battle Pass and new skills"
+    },
+    "isi": {
+     "id": "Season 3 menambahkan Christmas Battle Pass, skin dan case bertema Natal, bundle Krampus, Shining Star, dan Aurora, serta skill baru Seeker Round dan Web Shot. Hitungan mundur Ranked Season 0 sudah dimulai.",
+     "en": "Season 3 adds the Christmas Battle Pass, festive skins and cases, the Krampus, Shining Star and Aurora bundles, and new skills Seeker Round and Web Shot. The countdown to Ranked Season 0 has started."
+    }
+   }
+  ],
   "murder-mystery-duels": [
    {
     "id": "1583922008076106443",
@@ -2811,6 +2828,22 @@
     "isi": {
      "id": "Christmas Event 2026 membawa Season 2, Season Pass baru, Christmas Pass terbatas, mata uang Candy Canes, Event Store, dan Christmas Clash Event.",
      "en": "Christmas Event 2026 brings Season 2, a new Season Pass, a limited Christmas Pass, Candy Canes currency, an Event Store, and the Christmas Clash Event."
+    }
+   }
+  ],
+  "primal-pursuit": [
+   {
+    "id": "1584722271296140692",
+    "waktu": "2026-12-22T00:00:32.193Z",
+    "url": "https://www.roblox.com/events/8044814478470152977",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Event Part 2 dengan senjata RPG",
+     "en": "Christmas Event Part 2 with the RPG weapon"
+    },
+    "isi": {
+     "id": "Update ini menghadirkan senjata RPG, skin dan quest tambahan untuk Christmas Event, serta logika matchmaking yang diperbarui.",
+     "en": "This update adds the RPG weapon, more skins and quests for the Christmas Event, and updated matchmaking logic."
     }
    }
   ],
@@ -4536,7 +4569,6 @@
   "1583922008076106443": "1e3fa44f2d4e",
   "1583514187564038758": "c59755feda6c",
   "1581823033344542426": "aee5c70d3122",
-  "1581460672397730268": "92ed489283ad",
   "1581762857639652346": "d5e16dd87333",
   "1583891687813346830": "0f36cdf7393b",
   "1581785454293439810": "537dbc50bc47",
@@ -4898,10 +4930,11 @@
   "1584578713789095028": "ec4a3430be14",
   "1584648235149168764": "44896343d01f",
   "1584661931066098415": "b867309170c4",
-  "1584661880042027773": "988e334b3006",
+  "1584661880042027773": "b2be1e830f6c",
   "1584660892195229811": "6dd0f7311c57",
   "1584640526479674112": "d229bdd4de98",
   "1584707145315550000": "950fc8bd6bdb",
-  "1584707965661741172": "72a94ed8fc0d"
+  "1584707965661741172": "72a94ed8fc0d",
+  "1584722271296140692": "5eedc61e5356"
  }
 }
