@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-22T14:06:42.515Z",
+ "updatedAt": "2026-12-22T15:14:51.366Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1584934448468594762",
+   "game": "ascendia-online",
+   "waktu": "2026-12-22T13:06:59.238Z",
+   "url": "https://discord.com/channels/1571014994550849537/1571795959141109790/1584920188107882517",
+   "poin": [
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Hades extension masih dikerjakan — Tadinya diperkirakan keluar Senin, 21 Desember. Pada 22 Desember developer menulis masih mengerjakannya, sambil menyeimbangkan ulang Floor 3. Karena molor, mereka menjanjikan kode berisi 30 Race Spins, 15 Lineage Spins, dan 3 Blessing Spins.",
+     "jenis": "berubah",
+     "kutipan": "HADES UPDATE IS OUT!",
+     "alasan": "Catatan bilang Hades extension masih dikerjakan dan belum keluar, sekarang pesan ini menyebut update Hades sudah rilis."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -122,6 +139,17 @@
   "1584932668578201693": "19e623d248e9",
   "1584932757174489280": "84d6c8c013fb",
   "1584933202936463361": "eb5a30e9dd6b",
-  "1584933463205617705": "03b1bffa2f76"
+  "1584933463205617705": "03b1bffa2f76",
+  "1584934351613988935": "f0fecb9ceaaa",
+  "1584934448468594762": "488b62a47f9d",
+  "1584934516814909653": "e7b5663b2f55",
+  "1584934588814459076": "23524dd522d2",
+  "1584934795828404385": "2da699245503",
+  "1584934827306516581": "79ef6e0f6220",
+  "1584935014645243916": "9fdd69b1de99",
+  "1584940459107688541": "a0c41e81cb96",
+  "1584940322541150239": "afeb50d9f37a",
+  "1584947107100627197": "8d299c97441e",
+  "1584935099844136991": "bf6fae425ab9"
  }
 }
