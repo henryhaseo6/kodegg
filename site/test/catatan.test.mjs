@@ -512,3 +512,26 @@ test("Blade Odyssey: tiga kode resmi, dua masih aktif, gambarnya ada, dan angkan
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
+
+test("Mobile Legends: season urut, peringkat hero berurutan dan berpotret, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync, readdirSync } = await import("node:fs"), { BAN, MENANG, potret, SEASON } = await import("../src/catatan/mlbb.mjs");
+  const c = catatanGame("mlbb"), ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  for (const [d, k] of [[MENANG, 2], [BAN, 3]]) {
+    assert.equal(d.length, 10);
+    assert.deepEqual(d.map((r) => Number(r[k])), d.map((r) => Number(r[k])).toSorted((a, b) => b - a));
+  }
+  // Hero yang ada di kedua tabel angkanya harus sama.
+  for (const r of MENANG) for (const s of BAN) if (r[0] === s[0]) assert.deepEqual(r, s);
+  assert.deepEqual(SEASON.map((s) => s[0]), ["S43", "S42", "S41", "S40", "S39", "S38", "S37"]);
+  for (const [n, , mulai] of SEASON) assert.ok(c.update.some((u) => u.waktu.startsWith(mulai) && u.en[0].startsWith(`Season ${n.slice(1)}:`)), n);
+  assert.deepEqual(c.update.map((u) => u.waktu), c.update.map((u) => u.waktu).toSorted().reverse());
+  const hero = new Set([...MENANG, ...BAN].map((r) => r[0]).concat(SEASON.map((s) => s[3]).filter((x) => x !== "–")));
+  for (const n of hero) assert.ok(ada(potret(n)), n);
+  assert.equal(readdirSync(new URL("../public/assets/catatan/mlbb/hero/", import.meta.url)).length, hero.size, "potret tanpa pemakai");
+  for (const u of c.update) if (u.gambar) for (const b of [u.gambar.src, u.gambar.besar]) assert.ok(ada(b), b);
+  // Bulan dan pemisah ribuan boleh beda, angkanya tidak.
+  const n = (s) => (s.match(/\d[\d.,:]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const x of c.angka) for (const b of x.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const x of [...c.lain, ...c.mendatang, ...c.update]) assert.equal(n(x.id.join(" ")), n(x.en.join(" ")), x.en[0]);
+  for (const u of c.update) (u.rincian?.id ?? []).forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
