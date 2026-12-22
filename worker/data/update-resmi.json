@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:12:48.945Z",
+ "updatedAt": "2026-12-22T18:52:07.172Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -197,6 +197,39 @@
    }
   ],
   "adoptme": [
+   {
+    "id": "1585006013701038193",
+    "waktu": "2026-12-22T18:36:30.827Z",
+    "url": "https://discord.com/channels/602275027802652673/602277125105385475/1585003116162584739",
+    "jenis": "update",
+    "judul": {
+     "id": "Uplift with a Gift",
+     "en": "Uplift with a Gift"
+    },
+    "isi": {
+     "id": "Sekarang kamu bisa mengirim hadiah dari Shop ke teman, termasuk yang sedang offline. Tiap hadiah memberi point sesuai nilai Robux-nya.",
+     "en": "You can now send gifts from the Shop to friends, including those who are offline. Each gift earns points based on its Robux value."
+    },
+    "rincian": {
+     "id": [
+      "Kirim hadiah: pilih teman, pilih item yang bisa dihadiahkan, lalu sertakan pesan pribadi yang sudah disediakan",
+      "Teman offline: hadiah menunggu sampai mereka masuk ke game lagi",
+      "Gift Rewards: tiap hadiah memberi point sesuai nilai Robux, jadi item 100 Robux memberi 100 point",
+      "Penukaran: kumpulkan point untuk menukar item spesial dari Shop untuk dirimu sendiri",
+      "Bisa dihadiahkan: physical item yang dibeli dengan Robux dan Bucks",
+      "Tidak bisa dihadiahkan: passes, subscriptions, perks, dan event currency"
+     ],
+     "en": [
+      "Sending gifts: pick a friend, choose an eligible item and include a pre-set personal message",
+      "Offline friends: the gift waits for them when they next join the game",
+      "Gift Rewards: each gift earns points based on its Robux value, so a 100 Robux item earns 100 points",
+      "Redeeming: save up points to redeem a special item from the Shop for yourself",
+      "Giftable: physical items purchased with Robux, and Bucks",
+      "Not giftable: passes, subscriptions, perks and event currency"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1582547844311687433",
     "waktu": "2026-12-16T00:00:08.401Z",
@@ -3875,6 +3908,42 @@
   ],
   "shinobi-origins": [
    {
+    "id": "1585006167149772954",
+    "waktu": "2026-12-22T18:47:40.587Z",
+    "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 1 Patch 2",
+     "en": "Update 1 Patch 2"
+    },
+    "isi": {
+     "id": "Mastery bar muncul di HUD, beberapa form terbuka lebih cepat, Mangekyou Itochi jadi yang terkuat, dan Shikaku lebih tanky.",
+     "en": "The mastery bar now shows on your HUD, some forms unlock sooner, Itochi has the strongest Mangekyou, and the Shikaku is tankier."
+    },
+    "rincian": {
+     "id": [
+      "Mode Mastery: bar di HUD mengikuti mode yang aktif (wujud Suzanu, Kuromu, dan Shikaku). Klik bar untuk membuka tampilan MASTERY di tab MODES, dan form yang terbuka lewat mastery muncul di popup NEW FORM UNLOCKED",
+      "Form: Six Tails di mastery 80 (sebelumnya 100), Shikaku Blood Form di 35 (sebelumnya 40), Hybrid Form di 60 (sebelumnya 100). Kalau sudah lewat, form didapat saat masuk",
+      "Mangekyou Itochi: +120 Ninjutsu, +60 Taijutsu, +300 chakra, +125 health",
+      "Mangekyou Sazuke: +40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 health. Obuto tetap di tengah",
+      "Shikaku: health lebih banyak di setiap form. Chakra Form +140, Blood Form +355, Hybrid Form +410 (sebelumnya 60, 100, 140)",
+      "Kamui Dimension: membawa party lagi, bahkan di dalam safe zone, sedangkan pemain di luar party tetap tertinggal. Boss dan NPC di safe zone juga bisa ikut tertarik",
+      "Ikon: ikon kepalan Suzanu baru untuk Itochi, Obuto, dan Sazuke, serta ikon elemen baru untuk Fire, Water, Wind, Earth, dan Lightning (Lightning beranimasi)",
+      "Perbaikan bug: bar mastery di layar PC sempit (4:3, 5:4) pindah ke atas hotbar, tombol INFO tidak lagi merusak tab GUIDE, dan distorsi spiral Obuto kembali setelah jeda saat memori perangkat rendah"
+     ],
+     "en": [
+      "Mode Mastery: the HUD bar follows the mode you have on (Suzanu, Kuromu and Shikaku forms). Click the bar to open the MASTERY view in the MODES tab, and forms unlocked through mastery show in the NEW FORM UNLOCKED popup",
+      "Forms: Six Tails at mastery 80 (was 100), Shikaku Blood Form at 35 (was 40), Hybrid Form at 60 (was 100). If you are already past it, you get the form when you join",
+      "Itochi Mangekyou: +120 Ninjutsu, +60 Taijutsu, +300 chakra, +125 health",
+      "Sazuke Mangekyou: +40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 health. Obuto stays in the middle",
+      "Shikaku: more health in every form. Chakra Form +140, Blood Form +355, Hybrid Form +410 (was 60, 100, 140)",
+      "Kamui Dimension: takes your party again, even inside a safe zone, while players outside your party stay behind. Bosses and NPCs inside a safe zone can also be pulled in",
+      "Icons: new Suzanu fist icons for Itochi, Obuto and Sazuke, and new element icons for Fire, Water, Wind, Earth and Lightning (Lightning is animated)",
+      "Bug fixes: on narrow PC screens (4:3, 5:4) the mastery bar moves above the hotbar, the INFO button no longer breaks the GUIDE tab, and Obuto's spiral distortion comes back after a short pause when device memory is low"
+     ]
+    }
+   },
+   {
     "id": "1584959698019291418",
     "waktu": "2026-12-22T15:42:05.959Z",
     "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
@@ -5713,7 +5782,10 @@
   "1584990236709093512": "7de09da257c5",
   "1584990175296102588": "d0173c669d16",
   "1584993161439355093": "bc2880c0bb29",
-  "1584994154843436284": "da96f8e3e715"
+  "1584994154843436284": "da96f8e3e715",
+  "1585006013701038193": "48bc9c921292",
+  "1585006167149772954": "c3ae34315d00",
+  "1585006123818422325": "13d48facb6ef"
  },
  "ditahan": []
 }
