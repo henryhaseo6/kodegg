@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T04:06:29.936Z",
+ "updatedAt": "2026-12-22T04:11:51.328Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -4328,6 +4328,21 @@
   ],
   "wuwa": [
    {
+    "id": "1584783879099654227",
+    "waktu": "2026-12-21T09:18:52.971Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584500395877863505",
+    "jenis": "event",
+    "sampai": "2027-02-01",
+    "judul": {
+     "id": "Event santai Square Up: Game of Fate segera hadir",
+     "en": "Square Up: Game of Fate leisure event coming soon"
+    },
+    "isi": {
+     "id": "Event santai Square Up: Game of Fate berlangsung hingga 2027-02-01 11:59 (waktu server). Hadiahnya Astrite x1200, Custom Livery: First Light, Phantom: Wreck Shark, dan Fate in Your Grasp.",
+     "en": "The leisure event Square Up: Game of Fate runs until 2027-02-01 11:59 (server time). Rewards include Astrite x1200, Custom Livery: First Light, Phantom: Wreck Shark, and Fate in Your Grasp."
+    }
+   },
+   {
     "id": "1584430679683371058",
     "waktu": "2026-12-21T03:42:04.659Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584415636073873419",
@@ -4429,20 +4444,6 @@
     "isi": {
      "id": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" dijadwalkan rilis pada 22 Desember (UTC+8). Kalender event untuk Version 4.0 juga sudah dibagikan.",
      "en": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" is planned for release on December 22 (UTC+8). An event calendar for Version 4.0 has also been shared."
-    }
-   },
-   {
-    "id": "1583892769787740334",
-    "waktu": "2026-12-19T05:39:56.372Z",
-    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583720521256673341",
-    "jenis": "event",
-    "judul": {
-     "id": "Challenge Cycle ketiga Endstate Matrix: Nightmare's End",
-     "en": "Third Challenge Cycle for Endstate Matrix: Nightmare's End"
-    },
-    "isi": {
-     "id": "Setelah update Version 4.0, Endstate Matrix akan masuk ke Challenge Cycle ketiga, Nightmare's End, dengan aturan dan hadiah tantangan yang diperbarui.",
-     "en": "After the Version 4.0 update, Endstate Matrix will enter its third Challenge Cycle, Nightmare's End, with updated challenge rules and rewards."
     }
    }
   ],
@@ -5115,6 +5116,18 @@
   "1584775092917768326": "cb28107efb64",
   "1584773245708542143": "1351701eb824",
   "1584776357701881986": "dfdc5b340880",
-  "1584778969809559563": "2fb3a031d661"
+  "1584778969809559563": "2fb3a031d661",
+  "1584783750703874179": "31a17cad9e33",
+  "1584783543794663581": "0839d63120ac",
+  "1584783912922779691": "4d798b2d5591",
+  "1584783225975345184": "d7b8864a64bd",
+  "1584783627366039674": "11ec7ec2119e",
+  "1584783982581653555": "dd09892b8b6e",
+  "1584783879099654227": "f500e7b61736",
+  "1584783872476844113": "91a1e03e201a",
+  "1584784332482945074": "ea9fac93fd4d",
+  "1584783939690696785": "e3015dcd22f5",
+  "1584785136212508733": "35212dff07cf",
+  "1584785046617727047": "a0f564349959"
  }
 }
