@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T19:15:18.605Z",
+ "updatedAt": "2026-12-22T19:52:00.509Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,14 +25,14 @@
   "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584905789406056514",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1584970017957478603",
+  "1583708059933614231": "1585013451854585939",
   "1583710403215630387": "1584905531657822309",
   "1583839939781599292": "1584948936370819237",
   "1584088213268594859": "1584954834916737229",
   "1584114733475438642": "1585006167149772954",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584895630646579312",
-  "1584636479571886150": "1584951430702174268",
+  "1584636479571886150": "1585019567049277442",
   "1584951581517021235": "1584980106353316096"
  },
  "pesan": [
@@ -9805,24 +9805,12 @@
    "url": "https://discord.com/channels/963760374543450182/966212301747261452/1584975334728802497",
    "channelAsal": null,
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! We have added the <#1584969522216177885> channel. We encourage sending your returnee codes and/or links in the specified channel. <:NamiponHappy:1446065446993268858>",
-   "gambarSejak": "2026-12-22T17:01:27.173Z",
    "ai": true,
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-22T17:36:35.173Z",
-    "gambar": 1,
-    "jejak": [
-     "Web Event",
-     "Back to Solaris"
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1584978263946563716",
@@ -9997,6 +9985,35 @@
    "kandidat": [],
    "cuplikan": "# 🩹 SHINOBI ORIGINS ・ UPDATE 1 PATCH 2 -# Mode mastery on your HUD, forms unlock sooner, a stronger Itochi Mangekyou and a tankier Shikaku! ## 🐛 BUG FIXES - 🌀 **Kamui Dimension** takes your **party** again, even inside a safe zone. Players outside your party still stay behind ",
    "ai": true
+  },
+  {
+   "id": "1585013451854585939",
+   "waktu": "2026-12-22T19:17:35.048000+00:00",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ",
+   "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1585012616739160086",
+   "channelAsal": "คนใต้เนทีฟ #📢ประกาศ-news-berita",
+   "kode": [],
+   "bahasa": "th",
+   "kandidat": [],
+   "cuplikan": "🚨 **เมื่อสักครู่เราเพิ่งแบนเวฟไปครับ** วันนี้แบนไปแล้ว **กว่า 1,000 ไอดี** ส่วนใหญ่เป็นโปรออโต้ผ่าทุเรียน 📢 แจ้งโปร / ขอตรวจซ้ำ • Reports & appeals 24/7 👉 <#1574424834002395228> ⚠️ **ใครซื้อไอดีต่อหรือจ้างร้านฟาร์ม อ่านตรงนี้นิดนึงครับ** เรื่องจ้างฟาร์ม ทางเกมไม่ได้แบนใครเพราะ"
+  },
+  {
+   "id": "1585019567049277442",
+   "waktu": "2026-12-22T19:41:53.024000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1584975334728802497",
+   "channelAsal": "Wuthering Waves Official #server-updates",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584636479571886150",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! We have added the <#1584969522216177885> channel. We encourage sending your returnee codes and/or links in the specified channel. <:NamiponHappy:1446065446993268858>",
+   "ai": true,
+   "gambarSejak": "2026-12-22T19:52:00.482Z"
   }
  ]
 }

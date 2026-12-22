@@ -3864,3 +3864,74 @@ Catatan AI: Kata 'Alpha' hanya disebut dalam kalimat biasa tentang versi game, b
 
 **Tanpa kode & tanpa catatan (1):** Basketball Duels (game baru dipantau / potret pertama)
 
+## 2026-12-22 19:56 UTC — API (claude-haiku-5-5)
+Dibaca 9 deskripsi · 9 kode · 8 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **240KLIKES** · CRAZY 8 Ball — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **DOOMSMAS** · survive-dr-doom — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HAPPYHOLIDAYS** · survive-dr-doom — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **KRAMPUS** · survive-dr-doom — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LATVERIA** · survive-dr-doom — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE5!** · survive-dr-doom — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE5-15MIN** · survive-dr-doom — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2.5KLIKES** · survive-dr-doom — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### BEAR · 59 pemain · [deskripsi](https://www.roblox.com/games/4785497374/)
+Versi 2026-12-22 19:52 UTC · berubah +8/−2 baris
+  + `Join the BEAR* Group to redeem Daily Rewards!`
+  + `Bear is a vicious, all devouring entity that overran the world faster than anyone could've anticipated. Bear only needs to get lucky once, w`
+  + `CONTROLS`
+  + `Sprinting - (Keyboard - Shift) (Controller - B)`
+  + `Flashlight - (Keyboard - F) (Controller - X)`
+  + `Crouching - (Keyboard - C) (Controller - Left Thumbstick Tap)`
+  + `BEAR* 2020-2023`
+  + `Piloted by Cheedaman and Croutonium.`
+  − `One day it began. Out of nowhere. Quite literally as if it was always here. Nobody knows where it came from, or where it went. Bear. Do you `
+  − `For the record, the word "Alpha" has kind of become synonymous with this game especially with the two versions, that's why it reads that aft`
+Kode: tidak ada
+Catatan AI: Teks hanya menyebut grup untuk klaim Daily Rewards, tidak ada kode yang ditulis.
+
+### CRAZY 8 Ball · 5200 pemain · [deskripsi](https://www.roblox.com/games/107430170196919/)
+Versi 2026-12-22 19:52 UTC · berubah +4/−4 baris
+  + `THANK YOU FOR 240K LIKES!`
+  + `🎟️ USE CODE “240KLIKES” FOR 5 FREE SPINS + $5,000!`
+  + `🔓 NEXT CODE AT 260K LIKES!`
+  + `Still working code: 220KLIKES`
+  − `THANK YOU FOR 220K LIKES!`
+  − `🎟️ USE CODE “220KLIKES” FOR 5 FREE SPINS + A MYSTERY BLOCK!`
+  − `🔓 NEXT CODE AT 240K LIKES!`
+  − `Still working code: 200KLIKES`
+Kode:
+- BARU · **240KLIKES** — hadiah: 5 FREE SPINS + $5,000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **220KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 220KLIKES diambil dari 'Still working code' tanpa hadiah yang disebut. NEXT CODE AT 260K LIKES bukan kode karena merupakan target like.
+
+### NBA Heroes · 1652 pemain · [deskripsi](https://www.roblox.com/games/126424052816775/)
+Versi 2026-12-22 19:52 UTC · berubah +1/−1 baris
+  + `👍 LIKE to ACTIVATE CODES!`
+  − `👍 LIKE to ACTIVATE CODES before you join!`
+Kode: tidak ada
+Catatan AI: Teks hanya menyuruh LIKE untuk mengaktifkan kode, tanpa kode yang ditulis.
+
+### survive-dr-doom · 0 pemain
+Versi 2026-12-22 19:52 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **DOOMSMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **HAPPYHOLIDAYS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **KRAMPUS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **LATVERIA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **UPDATE5!** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **UPDATE5-15MIN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **2.5KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: UPDATE5
+Catatan AI: UPDATE5! disalin dengan tanda seru karena menempel langsung pada kode di daftar CODES; versi tanpa tanda seru dimasukkan ke ragu. Tidak ada hadiah yang disebut untuk kode-kode ini.
+
+### Tower Defense X · 4429 pemain · [deskripsi](https://www.roblox.com/games/9503261072/)
+Versi 2026-12-22 19:52 UTC · berubah +0/−1 baris
+  − `The most prestige late game spawner tower is here, we proudly introduce, the Hangar tower!`
+Kode: tidak ada
+Catatan AI: Teks hanya menyebut grup untuk bonus, tanpa kode yang ditulis.
+
+**Tanpa kode & tanpa catatan (4):** +1 One Punch Evolution (game baru dipantau / potret pertama) · +1 Solo Hunter Evolution (game baru dipantau / potret pertama) · My Little Pony Card Opening (game baru dipantau / potret pertama) · Sanrio Card Opening (game baru dipantau / potret pertama)
+
