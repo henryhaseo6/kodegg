@@ -1,7 +1,7 @@
 // Alarm "kode perlu dicek manual" (src/alarm-kode-discord.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { perluCek, isiIssue, rencanaCekKode, penanda } from "../src/alarm-kode-discord.mjs";
+import { perluCek, isiIssue, petaTangan, rencanaCekKode, rencanaTutup, penanda } from "../src/alarm-kode-discord.mjs";
 
 const NOW = Date.parse("2026-12-20T12:00:00Z");
 const p = (id, extra = {}) => ({ id, waktu: "2026-12-20T08:00:00Z", game: "afka", server: "AFK Arena", channelAsal: "AFK Arena #gift-code", url: `https://discord.com/channels/1/2/${id}`, kode: [], kandidat: [], cuplikan: "Happy Thanksgiving! gift codes", ...extra });
@@ -50,4 +50,41 @@ test("rencana: satu issue per pengumuman, tak dibuka ulang walau issue lama ditu
   const issues = [{ number: 5, state: "closed", body: `${penanda("20")}\nlama` }];
   assert.deepEqual(rencanaCekKode(pesan, issues, { now: NOW }).map((x) => x.id), ["21"]);
   assert.equal(rencanaCekKode(pesan, [], { now: NOW, maks: 1 }).length, 1);
+});
+
+// Issue #48 (22 Des 2026): kode DanMachi sudah dimasukkan tangan, tapi alarmnya tetap terbuka.
+const URL48 = "https://discord.com/channels/1/2/48", manual48 = [{ url: URL48, waktu: "2026-12-20T07:40:00Z", game: "afka", kode: [{ code: "goafkxdanmachi" }, { code: "afkxdanmachigo", game: "afkac" }] }];
+const p48 = (extra = {}) => p("48", { url: URL48, gambar: 1, ocr: { selesai: true }, ...extra });
+
+test("gambar pengumuman yang sudah dimasukkan tangan tak dialarmkan, kode baru di teksnya tetap", () => {
+  const tangan = petaTangan(manual48), cek = (x) => perluCek([x], NOW, new Map(), tangan).flatMap((h) => h.alasan);
+  assert.equal(perluCek([p48()], NOW).length, 1, "tanpa pemasukan tangan tetap alarm");
+  for (const x of [p48(), p48({ ocr: { selesai: true, ragu: [{ teks: "g0afk", alasan: "varian" }] } }), p48({ ocr: { coba: 3 } }), p48({ ocr: undefined }), p48({ masuk: true, game: null }), p48({ ragu: [{ code: "AFKxDanMachiGo", alasan: "ragu" }] })]) assert.deepEqual(cek(x), []);
+  assert.match(cek(p48({ ragu: [{ code: "KODEBARU", alasan: "ragu" }] }))[0], /KODEBARU/);
+  assert.match(cek(p48({ kandidat: [{ kode: "KODEBARU1", status: "baru" }, { kode: "goafkxdanmachi", status: "baru" }] }))[0], /^kandidat kode baru `KODEBARU1` terlihat/);
+  // Pesan #codes yang diedit di tempat: tautannya sama, tapi kiriman barunya jauh sesudah yang dimasukkan tangan.
+  assert.equal(perluCek([p48()], NOW, new Map(), petaTangan([{ ...manual48[0], waktu: "2026-11-01T00:00:00Z" }])).length, 1);
+  assert.equal(petaTangan([{ url: "https://discord.gg/abc", waktu: "2026-12-20T07:40:00Z" }, { url: null }]).size, 0, "undangan server bukan pengumuman");
+});
+
+test("issue ditutup sendiri kalau semua kodenya tercatat atau pengumumannya dimasukkan tangan", () => {
+  const issue = (number, x, extra = {}) => ({ number, state: "open", body: isiIssue({ p: x, alasan: perluCek([x], NOW)[0].alasan }).body, ...extra });
+  const ragu = (id, ...kode) => p(id, { ragu: kode.map((code) => ({ code, alasan: "AI membacanya sebagai kode, tapi aturan tidak" })) });
+  const dikenal = new Map([["afka", new Set(["satu", "dua1"])], ["supes", new Set(["2500likes!"])]]), tangan = petaTangan(manual48);
+  const tutup = (...i) => rencanaTutup(i, { dikenal, tangan }).map((x) => x.nomor);
+
+  assert.deepEqual(rencanaTutup([issue(48, p48())], { dikenal, tangan }), [{ nomor: 48, komentar: "Beres. Kodenya sudah tercatat: `goafkxdanmachi`, `afkxdanmachigo`." }]);
+  assert.deepEqual(tutup(issue(1, ragu("a", "SATU"))), [1]);
+  assert.deepEqual(tutup(issue(2, ragu("b", "SATU", "BELUM"))), [], "satu kode belum tercatat → tetap terbuka");
+  assert.deepEqual(tutup(issue(3, p("c", { kandidat: [{ kode: "SATU", status: "baru" }, { kode: "DUA1", status: "baru" }] }))), [3]);
+  assert.deepEqual(tutup(issue(4, p("d", { gambar: 1, ocr: { selesai: true }, kode: [] }))), [], "gambar tak terbaca, tak dimasukkan tangan");
+  assert.deepEqual(tutup(issue(5, p("e", { gambar: 1, ocr: { selesai: true }, ragu: [{ code: "SATU", alasan: "x" }] }))), [], "kodenya tercatat, tapi gambarnya masih belum terbaca");
+  assert.deepEqual(tutup(issue(6, ragu("f", "SATU"), { state: "closed" }), issue(7, ragu("g", "SATU"), { state_reason: "reopened" })), [], "sudah tutup, atau dibuka lagi oleh orang");
+  // Ada di arsip justru alasannya: pencatatan lama bukan tanda beres.
+  assert.deepEqual(tutup(issue(8, p("h", { ragu: [{ code: "SATU", alasan: "tercatat MATI di arsip kita, tapi developernya menulisnya lagi" }] }))), []);
+  // Teks pengumuman milik orang lain: baris yang menyerupai bagian alasan tak ikut dinilai.
+  assert.deepEqual(tutup(issue(9, { ...ragu("i", "BELUM"), cuplikan: "**Kenapa ditahan:**\n- kode `SATU` — x\n**Pengumuman:** " + URL48 })), []);
+  const desk = (number, kode) => ({ number, state: "open", body: `<!-- kodegg-cek-deskripsi:supes:${kode} -->\nBot tidak yakin` });
+  assert.deepEqual(tutup(desk(10, "2500likes"), desk(11, "5000likes"), { number: 12, state: "open", body: "tulisan orang" }, { number: 13, state: "open", body: null }), [10]);
+  assert.deepEqual(rencanaTutup([issue(14, ragu("j", "SATU"))]), [], "data kode tak terbaca → tak ada yang ditutup");
 });
