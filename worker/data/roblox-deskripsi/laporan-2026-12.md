@@ -3579,3 +3579,39 @@ Kode:
 - **WINTER** — ada di ARSIP (expired) di sumber → tidak tampil
 Catatan AI: Hadiah tidak disebutkan. Kode lain di deskripsi hanya menjelaskan mode permainan.
 
+## 2026-12-22 05:05 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 5 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **PULSAR** · CHAOS TANKS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1000LIKES** · CHAOS TANKS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### CHAOS TANKS · 2603 pemain · [deskripsi](https://www.roblox.com/games/103402983218206/)
+Versi 2026-12-22 05:01 UTC · berubah +1/−1 baris
+  + `🎁 Codes: PULSAR (new skin!), 1000LIKES, CHAOS, XMAS. Next one at 2500 likes!`
+  − `🎁 Codes: 100LIKES, CHAOS, XMAS. Next one at 250 likes!`
+Kode:
+- BARU · **PULSAR** — hadiah: new skin — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **1000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHAOS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **XMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Keempat kode berada di daftar Codes. Target 'Next one at 2500 likes' bukan kode. Hadiah 'new skin' diambil dari tanda kurung pada PULSAR.
+
+### Dream Car Collection · 933 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-22 05:01 UTC · berubah +2/−0 baris
+  + `🍀X5 SECRET LUCK FOR 24 HOURS!`
+  + `(make up for update delay :p)`
+Kode:
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode LARP disebut dalam kalimat ajakan 'use code'. 'X5 SECRET LUCK' tidak disebut sebagai kode, jadi tidak diambil.
+
+### My Jail Cell · 228 pemain · [deskripsi](https://www.roblox.com/games/91746497060666/)
+Versi 2026-12-22 05:01 UTC · berubah +1/−2 baris
+  + `🎅MERRY JAILMAS EVERYONE🎅`
+  − `🗓️Play for 7 days to unlock a Garage + Model SCALING [PERMANENT]`
+  − `or... Unlock it with just a button to SKIP all 30 Day rewards!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode. 'LIKE + FAVORITE' adalah ajakan, bukan kode.
+
+**Tanpa kode & tanpa catatan (2):** Jailbreak (berubah +2/−2 baris) · Star Catchers RNG (berubah +10/−9 baris)
+
