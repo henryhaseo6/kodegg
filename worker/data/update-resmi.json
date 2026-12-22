@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:52:07.172Z",
+ "updatedAt": "2026-12-22T19:07:01.671Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2205,6 +2205,22 @@
     }
    }
   ],
+  "it-girl": [
+   {
+    "id": "1585009191347839440",
+    "waktu": "2026-12-22T19:00:39.264Z",
+    "url": "https://www.roblox.com/events/3100458503955939925",
+    "jenis": "update",
+    "judul": {
+     "id": "IT GIRL Winter 2026 membawa map baru dan banyak item",
+     "en": "IT GIRL Winter 2026 brings a new map and many items"
+    },
+    "isi": {
+     "id": "Update musim dingin ini menghadirkan map yang benar-benar baru, serta banyak item, faces, hairs, dan fitur baru.",
+     "en": "This winter update adds a brand new map, along with many new items, faces, hairs and features."
+    }
+   }
+  ],
   "jailbreak": [
    {
     "id": "1584978979453654072",
@@ -2861,6 +2877,23 @@
     "isi": {
      "id": "Season 3 Cold Snap menambahkan map dan build baru. Event admin abuse akan hadir saat peluncuran.",
      "en": "Season 3 Cold Snap adds new maps and new builds. An admin abuse event will be available on launch."
+    }
+   }
+  ],
+  "nights99": [
+   {
+    "id": "1585001686803044979",
+    "waktu": "2026-12-22T18:30:50.041Z",
+    "url": "https://www.roblox.com/events/2841170468698980947",
+    "jenis": "event",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "Christmas Week 2: bangun 3 struktur baru bertema Christmas",
+     "en": "Christmas Week 2: build 3 new Christmas themed structures"
+    },
+    "isi": {
+     "id": "Bicara dengan elf di dekat santa sack untuk membangun struktur. Hadiahnya mencakup Christmas furniture bench, Zamboni untuk membuat jalur es buat skating, dan upgrade Christmas Light untuk dua struktur di base.",
+     "en": "Talk to the elf near the santa sack to build the structures. Rewards include a Christmas furniture bench, a Zamboni for making ice paths to skate on, and Christmas Light upgrades to two structures in your base."
     }
    }
   ],
@@ -5785,7 +5818,9 @@
   "1584994154843436284": "da96f8e3e715",
   "1585006013701038193": "48bc9c921292",
   "1585006167149772954": "c3ae34315d00",
-  "1585006123818422325": "13d48facb6ef"
+  "1585006123818422325": "13d48facb6ef",
+  "1585001686803044979": "9b6fd5151dfe",
+  "1585009191347839440": "e813a9811f53"
  },
  "ditahan": []
 }

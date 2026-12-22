@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:01:17.020Z",
+ "updatedAt": "2026-12-22T18:52:58.146Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,7 +29,7 @@
   "1583710403215630387": "1584905531657822309",
   "1583839939781599292": "1584948936370819237",
   "1584088213268594859": "1584954834916737229",
-  "1584114733475438642": "1584993161439355093",
+  "1584114733475438642": "1585006167149772954",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584895630646579312",
   "1584636479571886150": "1584951430702174268",
@@ -9930,6 +9930,72 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Staff applications are here for those who are interested. Ideally we’ll be looking for around 4-6 new additions to the team. Good luck to all those who are applying Minimum age requirement is 16 though please don’t bother applying if you’re younger than 16. If you do your applica",
+   "ai": true
+  },
+  {
+   "id": "1585002055460978850",
+   "waktu": "2026-12-22T18:31:59.494Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1585001978109370612",
+   "channelAsal": "SUPES #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone",
+   "ai": true
+  },
+  {
+   "id": "1585006013701038193",
+   "waktu": "2026-12-22T18:36:30.827Z",
+   "game": "adoptme",
+   "platform": "roblox",
+   "server": "Adopt Me!",
+   "url": "https://discord.com/channels/602275027802652673/602277125105385475/1585003116162584739",
+   "channelAsal": "Adopt Me! #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "## Uplift with a Gift! Spread some joy this Christmas by sending your friends gifts from the Shop! Simply pick a friend, choose an eligible item and include a pre-set personal message with your gift. You can even send gifts to friends who are offline, and they'll be waiting for t",
+   "ai": true
+  },
+  {
+   "id": "1585006123818422325",
+   "waktu": "2026-12-22T18:47:47.219Z",
+   "game": "shinobi-origins",
+   "platform": "roblox",
+   "server": "Shinobi Origins",
+   "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1585005953156124724",
+   "channelAsal": "Shinobi Origins #codes",
+   "kode": [
+    {
+     "code": "SHUTDOWNAGAIN",
+     "reward": "30 Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1573915974573232249> **SHUTDOWNAGAIN - 30 Spins**",
+   "ai": true
+  },
+  {
+   "id": "1585006167149772954",
+   "waktu": "2026-12-22T18:47:40.587Z",
+   "game": "shinobi-origins",
+   "platform": "roblox",
+   "server": "Shinobi Origins",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
+   "channelAsal": "Shinobi Origins #change-logs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🩹 SHINOBI ORIGINS ・ UPDATE 1 PATCH 2 -# Mode mastery on your HUD, forms unlock sooner, a stronger Itochi Mangekyou and a tankier Shikaku! ## 🐛 BUG FIXES - 🌀 **Kamui Dimension** takes your **party** again, even inside a safe zone. Players outside your party still stay behind ",
    "ai": true
   }
  ]

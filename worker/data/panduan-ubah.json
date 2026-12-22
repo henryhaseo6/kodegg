@@ -85,9 +85,11 @@
    "pesan": "1584769127359184907",
    "waktu": "2026-12-21T22:20:02.681Z",
    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1584696981689868469",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-22T03:33:53.865Z"
+   "pada": "2026-12-22T03:33:53.865Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-22T19:07:38.781Z"
   },
   {
    "id": "70888f3740",
@@ -111,9 +113,11 @@
    "pesan": "1584892481537835051",
    "waktu": "2026-12-22T11:03:34.298Z",
    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "bukan perubahan angka di satu baris tabel",
-   "pada": "2026-12-22T11:28:04.205Z"
+   "pada": "2026-12-22T11:28:04.205Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-22T19:07:38.781Z"
   },
   {
    "id": "6a96bb5291",
@@ -140,9 +144,11 @@
    "pesan": "1584892481537835051",
    "waktu": "2026-12-22T11:03:34.298Z",
    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "bukan perubahan angka di satu baris tabel",
-   "pada": "2026-12-22T11:28:04.205Z"
+   "pada": "2026-12-22T11:28:04.205Z",
+   "sebab": "ditutup",
+   "diputus": "2026-12-22T19:07:38.781Z"
   },
   {
    "id": "b95a0a6882",
@@ -169,9 +175,11 @@
    "pesan": "1584892481537835051",
    "waktu": "2026-12-22T11:03:34.298Z",
    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "bukan perubahan angka di satu baris tabel",
-   "pada": "2026-12-22T11:28:04.205Z"
+   "pada": "2026-12-22T11:28:04.205Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-22T19:07:38.781Z"
   },
   {
    "id": "40fb9db1e6",
@@ -197,9 +205,11 @@
    "pesan": "1584892481537835051",
    "waktu": "2026-12-22T11:03:34.298Z",
    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-22T11:28:04.205Z"
+   "pada": "2026-12-22T11:28:04.205Z",
+   "sebab": "ditutup",
+   "diputus": "2026-12-22T19:07:38.781Z"
   },
   {
    "id": "35ca2564ba",
@@ -225,9 +235,11 @@
    "pesan": "1584959698019291418",
    "waktu": "2026-12-22T15:42:05.959Z",
    "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-22T16:05:38.836Z"
+   "pada": "2026-12-22T16:05:38.836Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-22T19:07:38.781Z"
   },
   {
    "id": "b827526b96",
@@ -253,9 +265,11 @@
    "pesan": "1584959698019291418",
    "waktu": "2026-12-22T15:42:05.959Z",
    "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-22T16:05:38.836Z"
+   "pada": "2026-12-22T16:05:38.836Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-22T19:07:38.781Z"
   },
   {
    "id": "1f8492bcc7",
@@ -281,9 +295,177 @@
    "pesan": "1584959698019291418",
    "waktu": "2026-12-22T15:42:05.959Z",
    "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
+   "status": "basi",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-22T16:05:38.836Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-22T19:07:38.781Z"
+  },
+  {
+   "id": "d885a2664d",
+   "kunci": [
+    "baris",
+    "PvP rules",
+    "Kamui Dimension"
+   ],
+   "bagian": "PvP rules",
+   "nama": "Kamui Dimension",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Tidak bisa menarik siapa pun dari safe zone. Yang bisa ikut lewat portalnya hanya party-mu atau pemain dengan PvP aktif.",
+    "en": "Cannot take anyone from inside the safe zone. Only your party or players with PvP on can follow you through its portal."
+   },
+   "kutipan": "Kamui Dimension takes your party again, even inside a safe zone. Players outside your party still stay behind",
+   "alasan": "Kamui sekarang bisa menarik party dari safe zone, dan pemain di luar party tertinggal, bukan lagi tidak bisa menarik siapa pun.",
+   "baru": {
+    "id": "Bisa menarik party-mu, bahkan dari dalam safe zone. Pemain di luar party tetap tertinggal. Boss dan NPC di dalam safe zone juga bisa ditarik ke Kamui.",
+    "en": "Takes your party along, even from inside the safe zone. Players outside your party stay behind. Bosses and NPCs inside a safe zone can also be taken into the Kamui."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585006167149772954",
+   "waktu": "2026-12-22T18:47:40.587Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-22T16:05:38.836Z"
+   "pada": "2026-12-22T19:07:15.246Z"
+  },
+  {
+   "id": "3cd818be7e",
+   "kunci": [
+    "baris",
+    "Unlocking Kuromu, Shikaku and Suzanu forms with Mastery",
+    "Kuromu"
+   ],
+   "bagian": "Unlocking Kuromu, Shikaku and Suzanu forms with Mastery",
+   "nama": "Kuromu",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Two Tails di 15, Three Tails di 35, Four Tails di 60, dan Six Tails di 100.",
+    "en": "Two Tails at 15, Three Tails at 35, Four Tails at 60 and Six Tails at 100."
+   },
+   "kutipan": "Forms unlock sooner: Six Tails at mastery 80 *(was 100)*, Shikaku Blood Form at 35 *(was 40)*, Hybrid Form at 60 *(was 100)*. Already past it? You get the form when you join",
+   "alasan": "Six Tails sekarang terbuka di Mastery 80, sebelumnya 100.",
+   "baru": {
+    "id": "Two Tails di 15, Three Tails di 35, Four Tails di 60, dan Six Tails di 80.",
+    "en": "Two Tails at 15, Three Tails at 35, Four Tails at 60 and Six Tails at 80."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585006167149772954",
+   "waktu": "2026-12-22T18:47:40.587Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
+   "status": "menunggu",
+   "kurang": "baris itu tak menyebut namanya",
+   "pada": "2026-12-22T19:07:15.246Z"
+  },
+  {
+   "id": "5bf67b21d4",
+   "kunci": [
+    "baris",
+    "Unlocking Kuromu, Shikaku and Suzanu forms with Mastery",
+    "Shikaku"
+   ],
+   "bagian": "Unlocking Kuromu, Shikaku and Suzanu forms with Mastery",
+   "nama": "Shikaku",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Blood Form di 40 dan Hybrid Form di 100.",
+    "en": "Blood Form at 40 and Hybrid Form at 100."
+   },
+   "kutipan": "Forms unlock sooner: Six Tails at mastery 80 *(was 100)*, Shikaku Blood Form at 35 *(was 40)*, Hybrid Form at 60 *(was 100)*. Already past it? You get the form when you join",
+   "alasan": "Blood Form turun dari 40 ke 35 dan Hybrid Form dari 100 ke 60.",
+   "baru": {
+    "id": "Blood Form di 35 dan Hybrid Form di 60.",
+    "en": "Blood Form at 35 and Hybrid Form at 60."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585006167149772954",
+   "waktu": "2026-12-22T18:47:40.587Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
+   "status": "tayang",
+   "pada": "2026-12-22T19:07:15.246Z"
+  },
+  {
+   "id": "3032ecb64e",
+   "kunci": [
+    "baris",
+    "How to enter the Kuromu and Shikaku raids",
+    "Shikaku Raid rewards"
+   ],
+   "bagian": "How to enter the Kuromu and Shikaku raids",
+   "nama": "Shikaku Raid rewards",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form terbuka di Mastery 40 dan Hybrid Form di Mastery 100.",
+    "en": "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood Form unlocks at Mastery 40 and the Hybrid Form at Mastery 100."
+   },
+   "kutipan": "Forms unlock sooner: Six Tails at mastery 80 *(was 100)*, Shikaku Blood Form at 35 *(was 40)*, Hybrid Form at 60 *(was 100)*. Already past it? You get the form when you join",
+   "alasan": "Blood Form terbuka di Mastery 35 (was 40) dan Hybrid Form di 60 (was 100).",
+   "baru": {
+    "id": "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form terbuka di Mastery 35 dan Hybrid Form di Mastery 60.",
+    "en": "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood Form unlocks at Mastery 35 and the Hybrid Form at Mastery 60."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585006167149772954",
+   "waktu": "2026-12-22T18:47:40.587Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
+   "status": "tayang",
+   "pada": "2026-12-22T19:07:15.246Z"
+  },
+  {
+   "id": "1152376fd9",
+   "kunci": [
+    "baris",
+    "Akuma eye bonuses at each stage",
+    "Mangekyou Itochi"
+   ],
+   "bagian": "Akuma eye bonuses at each stage",
+   "nama": "Mangekyou Itochi",
+   "jenis": "berubah",
+   "lama": {
+    "id": "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP, dan cooldown jutsu -1,5 detik.",
+    "en": "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP and -1.5 s jutsu cooldown."
+   },
+   "kutipan": "Itochi has the strongest Mangekyou now: +120 Ninjutsu, +60 Taijutsu, +300 chakra, +125 health",
+   "alasan": "Bonus Mangekyou Itochi naik dari +40/+25/+250/+100 jadi +120/+60/+300/+125.",
+   "baru": {
+    "id": "+120 Ninjutsu, +60 Taijutsu, +300 chakra, +125 HP, dan cooldown jutsu -1,5 detik.",
+    "en": "+120 Ninjutsu, +60 Taijutsu, +300 chakra, +125 HP and -1.5 s jutsu cooldown."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585006167149772954",
+   "waktu": "2026-12-22T18:47:40.587Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
+   "status": "menunggu",
+   "kurang": "angka lamanya tak disebut developer",
+   "pada": "2026-12-22T19:07:15.246Z"
+  },
+  {
+   "id": "a214a80d81",
+   "kunci": [
+    "baris",
+    "Akuma eye bonuses at each stage",
+    "Mangekyou Sazuke"
+   ],
+   "bagian": "Akuma eye bonuses at each stage",
+   "nama": "Mangekyou Sazuke",
+   "jenis": "berubah",
+   "lama": {
+    "id": "+60 Ninjutsu, +30 Taijutsu, +300 chakra, +125 HP, dan cooldown jutsu -1,5 detik.",
+    "en": "+60 Ninjutsu, +30 Taijutsu, +300 chakra, +125 HP and -1.5 s jutsu cooldown."
+   },
+   "kutipan": "Sazuke Mangekyou: +40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 health. Obuto stays in the middle",
+   "alasan": "Bonus Mangekyou Sazuke turun dari +60/+30/+300/+125 jadi +40/+25/+250/+100.",
+   "baru": {
+    "id": "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP, dan cooldown jutsu -1,5 detik.",
+    "en": "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP and -1.5 s jutsu cooldown."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585006167149772954",
+   "waktu": "2026-12-22T18:47:40.587Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
+   "status": "menunggu",
+   "kurang": "baris itu tak menyebut namanya",
+   "pada": "2026-12-22T19:07:15.246Z"
   }
  ],
  "dibaca": {
@@ -419,6 +601,9 @@
   "1584959698019291418": "9689c9d08158",
   "1584970017957478603": "f0cc319a1929",
   "1584982041160589413": "480a30d97fbe",
-  "1584993161439355093": "bc2880c0bb29"
+  "1584993161439355093": "bc2880c0bb29",
+  "1585006013701038193": "48bc9c921292",
+  "1585006123818422325": "13d48facb6ef",
+  "1585006167149772954": "c3ae34315d00"
  }
 }

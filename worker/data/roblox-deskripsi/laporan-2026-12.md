@@ -3837,3 +3837,20 @@ Kode:
 - BARU · **RELEASE** — hadiah: FREE rewards — ada di ARSIP (expired) di sumber → tidak tampil
 Catatan AI: Hadiah hanya ditulis umum sebagai 'FREE rewards' sehingga hanya kode yang diambil; hadiah tetap dicatat karena disebut langsung di kalimat kode.
 
+## 2026-12-22 19:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Simple Drift · 3140 pemain · [deskripsi](https://www.roblox.com/games/72708474319092/)
+Versi 2026-12-22 18:53 UTC · berubah +3/−2 baris
+  + `120 cars with body kits, wraps, stickers, underglow and air ride. Tune power, turbo, gearing, brakes, stance or swap the engine.`
+  + `'Lexus LC-500' by Socksthecat, CC Attribution, modified.`
+  + `'Fiat_147' by lael.eugenio, CC Attribution, modified.`
+  − `120 cars from Japan, Europe and the US with body kits, wraps, stickers, underglow and air ride. Tune power, turbo, gearing, brakes, stance o`
+  − `Easy to learn: hold the 2-step, kick the clutch, link long drifts for cash and XP.`
+Kode:
+- **12.5K** — hadiah: FREE Encore wrap — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTER** — hadiah: $5,000 + 1 hour of 2x cash — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: NEXT CODE @ 17,500 LIKES adalah target like, bukan kode, sehingga tidak diambil.
+
+**Tanpa kode & tanpa catatan (2):** SuperNations (game baru dipantau / potret pertama) · Track & Field Dreams (game baru dipantau / potret pertama)
+
