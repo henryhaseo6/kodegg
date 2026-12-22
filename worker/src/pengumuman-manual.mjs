@@ -286,6 +286,15 @@ export const PENGUMUMAN_MANUAL = [
     teks: "SETSAIL\nUNCHARTED\nMECHA", kode: [{ code: "SETSAIL" }, { code: "UNCHARTED" }, { code: "MECHA" }] },
   { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-12-17T14:28:09Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1583128675099091158", dariTeks: true,
     teks: "NEW CODES!\nWORLD10\n55KLIKES\nHAKIPACK", kode: [{ code: "WORLD10" }, { code: "55KLIKES" }, { code: "HAKIPACK" }] },
+  // Deceive — #announcements dan #codes (ekspor pemilik situs 22 Des 2026). Developernya tak pernah menulis tanggal berakhir.
+  { game: "deceive", platform: "roblox", waktu: "2026-12-02T17:34:32Z", server: "Deceive #announcements", url: "https://discord.com/channels/1575988472617902331/1576008005982355509/1577739761177596010", dariTeks: true,
+    teks: "Guys use code BETA and DECEIVE in shop/codes", kode: [{ code: "BETA" }, { code: "DECEIVE" }] },
+  { game: "deceive", platform: "roblox", waktu: "2026-12-03T17:24:04Z", server: "Deceive #codes", url: "https://discord.com/channels/1575988472617902331/1577741723176534186/1578099516895268985", dariTeks: true,
+    teks: "5 Christmas cases code - Christmas2026", kode: [{ code: "Christmas2026", reward: "5 Christmas cases" }] },
+  { game: "deceive", platform: "roblox", waktu: "2026-12-17T18:21:01Z", server: "Deceive #codes", url: "https://discord.com/channels/1575988472617902331/1577741723176534186/1583187277029449769", dariTeks: true,
+    teks: "COMMUNITY", kode: [{ code: "COMMUNITY" }] },
+  { game: "deceive", platform: "roblox", waktu: "2026-12-20T19:04:25Z", server: "Deceive #codes", url: "https://discord.com/channels/1575988472617902331/1577741723176534186/1584285365601046649", dariTeks: true,
+    teks: "3MDECEIVE", kode: [{ code: "3MDECEIVE" }] },
   // STAY ALIVE — #announcements (ekspor pemilik situs 22 Des 2026). 13 Des: "All codes expire on December 31, 2026", tanpa jam. Kalimat itu
   // berdiri di bawah tabel kode barunya, jadi batas itu juga dipakai untuk POOL, tapi POOL diberi `cek`. Empat titik di MORT....TY memang
   // bagian kodenya (dipastikan pemilik situs 22 Des 2026), seperti titik di P.RABBIT.

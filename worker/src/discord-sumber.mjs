@@ -220,6 +220,10 @@ export const SERVER_RESMI = [
   // raid boss 14 Nov 14:30 UTC, Kaydo Hybrid 28 Nov 14:30 UTC), dan akun pengumumannya bernama sama dengan pemilik grup
   // Power Fruits. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1562810587702886520", game: "1-power-fruit-evolution", platform: "roblox", server: "+1 Power Fruit Evolution", invite: "https://discord.gg/NfSFApt3BY" },
+  // Deceive (22 Des 2026): "This is the OFFICIAL Deceive community Discord Server!". Pengumumannya menyebut place 107432910600267 dan
+  // romeupro2, pembuat gamenya di Roblox, dan kode BETA + DECEIVE di sana sama dengan di deskripsi resminya. Undangannya permanen,
+  // dicek lewat API undangan Discord.
+  { guildId: "1575988472617902331", game: "deceive", platform: "roblox", server: "Deceive", invite: "https://discord.gg/8FtJNAtJqA" },
   // STAY ALIVE (22 Des 2026): server studionya, "LARPers lair". #links menaut place 73274756083320 dan grup definitely not larpers
   // (407506657), pemilik gamenya di Roblox. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "710812797025386516", game: "stay-alive", platform: "roblox", server: "STAY ALIVE", invite: "https://discord.gg/CXCNU8Qafx" },
