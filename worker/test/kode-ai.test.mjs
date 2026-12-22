@@ -47,6 +47,15 @@ test("keraguan soal bentuk diputuskan AI; keraguan soal gamenya tidak", () => {
   assert.deepEqual(ragu(bandingkan(P(5, { ragu: [{ code: "SPOILER", alasan: "x", bentuk: true }] }), AI([], [], ["SPOILER"]), null, "SPOILER")), ["SPOILER"], "AI juga ragu → tetap email");
 });
 
+test("kode yang cuma terbaca AI di server dua game masuk ke game menurut labelnya (AFK Arena 22 Des 2026)", () => {
+  const t = "Here's a gift code to celebrate together:\nClassic: goafkxdanmachi\nCompanions：afkxdanmachigo";
+  const p = P(5, { game: "afka", platform: "mobile", server: "AFK Arena", channelAsal: "AFK Arena #gift-code" });
+  const ai = { ...AI(["goafkxdanmachi", "afkxdanmachigo"]), tinjau: { goafkxdanmachi: "kode", afkxdanmachigo: "kode" } };
+  assert.deepEqual(bandingkan(p, ai, null, t).kode.map((k) => [k.code, k.game ?? p.game]), [["goafkxdanmachi", "afka"], ["afkxdanmachigo", "afkac"]]);
+  const kabur = bandingkan(p, { ...AI(["AAA111"]), tinjau: { aaa111: "kode" } }, null, "Classic and Companions players, enjoy!\n\nAAA111");
+  assert.deepEqual([kode(kabur), ragu(kabur)], [[], ["AAA111"]], "dua game disebut tanpa label → ditahan");
+});
+
 test("kode dari gambar, kode di tautan resmi, dan yang dibenarkan pemilik situs tak ditahan", () => {
   const p = P(5, { kode: [...K("LINKGIFT"), { code: "GAMBAR1", dariGambar: true }] });
   assert.deepEqual(kode(bandingkan(p, AI([]), null, "Redeem: https://hsr.hoyoverse.com/gift?code=LINKGIFT")), ["LINKGIFT", "GAMBAR1"]);

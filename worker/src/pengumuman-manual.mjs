@@ -543,6 +543,13 @@ export const PENGUMUMAN_MANUAL = [
     teks: "Happy Halloween from Esperia!\nThis spooky season, we're celebrating in Esperia with Theowyn and Dracula and we've prepared exclusive gift codes for everyone~\nRedeem now: https://cdkey.lilith.com/afk-global\nValid Until: <t:1796054340:f>\nOne redemption per UID",
     kode: [{ code: "a7gcuga2tn", game: "afkac" }],
   },
+  // Kolaborasi DanMachi V: bot cuma mencatat kode Companions, dan menaruhnya di AFK Arena Classic.
+  {
+    game: "afka", platform: "mobile", waktu: "2026-12-22T15:59:00Z", server: "AFK Arena #gift-code", dariTeks: true,
+    url: "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
+    teks: "[AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here!\nHere's a gift code to celebrate together:\nClassic: goafkxdanmachi\nCompanions：afkxdanmachigo",
+    kode: [{ code: "goafkxdanmachi" }, { code: "afkxdanmachigo", game: "afkac" }],
+  },
   // Blue Archive — #game-news (screenshot pemilik situs 17 Des 2026). Kodenya
   // HANYA di banner, di bawah label "COUPON CODE". Awal teks pesan terpotong
   // di screenshot; bagian yang terlihat disalin. 5YEARSWITHSENSEI masih tampil
