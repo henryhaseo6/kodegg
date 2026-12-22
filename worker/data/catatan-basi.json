@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-22T06:01:58.444Z",
+ "updatedAt": "2026-12-22T06:43:48.540Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1584819180794806475",
+   "game": "nte",
+   "waktu": "2026-12-22T05:52:48.399Z",
+   "url": "https://discord.com/channels/1224197061889757204/1224240425762816031/1584810922969407549",
+   "poin": [
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Board Nitsa dan Iroi, 23 Desember sampai 13 Januari — Theory of Fluidity dan The Lifeline. Hitungan jaminannya sama.",
+     "jenis": "berubah",
+     "kutipan": "New Limited S-Class Arc: e8=Q#",
+     "alasan": "Catatan menyebut arc Theory of Fluidity dan The Lifeline, sedangkan pengumuman menyebut arc Nitsa yang baru e8=Q# dan arc rerun Iroi The Wrong Gate."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -97,6 +114,7 @@
   "1584785974213345425": "b658ad144a98",
   "1584788493291229205": "35212dff07cf",
   "1584811228054691860": "86280087ac57",
-  "1584803664990703690": "d0c5a98c41c0"
+  "1584803664990703690": "d0c5a98c41c0",
+  "1584819180794806475": "1c9f8ebaf79b"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:03:07.409Z",
+ "updatedAt": "2026-12-22T06:32:46.047Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -30,8 +30,8 @@
   "1584088213268594859": "1584788493291229205",
   "1584114733475438642": "1584811228054691860",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584732213998657608",
-  "1584636479571886150": "1584636605996470277"
+  "1584487925129805874": "1584819180794806475",
+  "1584636479571886150": "1584817990384226476"
  },
  "pesan": [
   {
@@ -7734,7 +7734,47 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "## Version 1.6 \"Crimson Vows and Final Bows\" Update Notice NTE will undergo maintenance on <t:1797976800:f> – <t:1797994800:t>. Once it's done, the all-new Version 1.6 \"Crimson Vows and Final Bows\" goes live. ※ Maintenance may end earlier or later than scheduled depending on actu",
-   "ai": true
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1584817766299340851",
+   "waktu": "2026-12-22T06:19:59.976000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "SUPES #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584817823346200590",
+   "waktu": "2026-12-22T06:20:13.577000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "SUPES #sub-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1584817990384226476",
+   "waktu": "2026-12-22T06:20:53.402000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "SUPES #updates",
+   "kandidat": []
+  },
+  {
+   "id": "1584819180794806475",
+   "waktu": "2026-12-22T06:25:37.218000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240425762816031/1584810922969407549",
+   "channelAsal": "NTE Global Official #📢┆announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## Version 1.6 \"Crimson Vows and Final Bows\" Update Notice NTE will undergo maintenance on <t:1797976800:f> – <t:1797994800:t>. Once it's done, the all-new Version 1.6 \"Crimson Vows and Final Bows\" goes live. ※ Maintenance may end earlier or later than scheduled depending on actu"
   }
  ]
 }
