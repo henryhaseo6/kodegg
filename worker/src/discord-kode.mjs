@@ -113,6 +113,9 @@ function layak(k, { angka = false, pendek = false } = {}) {
 // huruf besar-kecil di tengah kata seperti gogoWOS), bukan kata biasa.
 const jelasKode = (k) => /\d/.test(k) || (k.length >= 5 && k === k.toUpperCase()) || /!$/.test(k) || /[a-z][A-Z]/.test(k);
 
+// Daftar kode dengan kolom tanggal: "**`KODE`** | <t:1798123080:D> | <t:1798123080:R>" (Ascendia Online, 22 Des 2026).
+// Barisnya cuma kode dan satu waktu yang sama; waktu yang berbeda (mulai | selesai) tak ditebak.
+const BARIS_STEMPEL = new RegExp(`^([^\\p{L}\\p{N}]*)(${KODE}[\`*_"”'’]*)[ \\t]*[|｜][ \\t]*<t:(\\d{9,11})(?::[a-zA-Z])?>(?:[ \\t]*[|｜(]?[ \\t]*<t:(\\d{9,11})(?::[a-zA-Z])?>[ \\t]*\\)?)?[ \\t]*$`, "u");
 const LAMA_KODE = /^(.*?)((?=[^\s(]*[A-Z0-9])[A-Za-z0-9][A-Za-z0-9_!.-]{2,}[`*_"”'’]*)[ \t]*[-–—]?[ \t]*\([ \t]*(?:it[ \t]+|this[ \t]+code[ \t]+)?(?:only[ \t]+|will[ \t]+)*lasts?[ \t]+(?:for[ \t]+|only[ \t]+)*(\d{1,3}[ \t]*(?:minutes?|mins?|hours?|hrs?|days?|weeks?))[^()\n]{0,20}\)/;
 
 /**
@@ -147,6 +150,7 @@ export function siapkanTeks(teks, asal = "", bahasa = bahasaTeks(teks, asal)) {
   // Hanya tepat sesudah kode, di baris yang menyebut "code" atau yang isinya cuma itu: "the maintenance
   // will last 1 hour" dan "2x Luck (lasts 2 hours)" bukan masa berlaku kode.
   s = s.split("\n").map((l) => l.replace(LAMA_KODE, (u, depan, kode, lama) => (/(?:^|\bcodes?\s*[:：]?\s*)[^\p{L}\p{N}]*$/iu.test(depan) ? `${depan}${kode} (expires in ${lama})` : u))).join("\n");
+  s = s.split("\n").map((l) => l.replace(BARIS_STEMPEL, (u, depan, kode, a, b) => (!b || a === b ? `${depan}${kode} (expires <t:${a}:f>)` : u))).join("\n");
   return { s, bahasa };
 }
 const KREATOR = /(?<![\p{L}])(?:streamers?|creators?|criador\p{L}*|créateur\p{L}*|creador\p{L}*|influencer\p{L}*|parceir\p{L}*|kreator\p{L}*|youtubers?|크리에이터|スト리머|クリエイター|ストリーマー|創作者|创作者|主播)/iu;
@@ -268,6 +272,8 @@ function pisahMati(s) {
   if (/\bcodes?\b/i.test(s)) {
     s = s.replace(new RegExp(`(?:,\\s*|\\(\\s*|\\band\\s+|\\s)(?:not|instead\\s+of|rather\\s+than)\\s+(?:the\\s+(?:code\\s+)?)?${K}`, "gi"), (u, k) => { if (!jelasKode(rapikan(k))) return u; mati.add(rapikan(k)); return " "; });
   }
+  // "**`MEGABOOST`** | 400/400 claimed" (Ascendia Online, 22 Des 2026): kuotanya sudah penuh.
+  s = s.replace(new RegExp(`^([^\\p{L}\\p{N}\\n]*)${K}[ \\t]*[|｜:：–—-]+[ \\t]*(\\d[\\d.,]*)[ \\t]*/[ \\t]*\\3[ \\t]+(?:claimed|redeemed|used|uses)\\b.*$`, "gimu"), (u, _, k) => { if (!jelasLepas(rapikan(k))) return u; mati.add(rapikan(k)); return " "; });
   // "wrong: X" (誤）X) / "correct is Y, not X".
   s = s.replace(new RegExp(`\\bwrong(?:\\s+code)?\\s*[:：]\\s*${K}`, "gi"), (u, k) => { if (!jelasKode(rapikan(k))) return u; mati.add(rapikan(k)); return " "; });
   s = s.replace(/\b(?:the\s+)?(?:correct|right|actual|real|fixed)\s+(?:code|one|spelling)?\s*(?:is|should\s+be|[:：])\s*/gi, " code: ");
@@ -279,7 +285,7 @@ function pisahMati(s) {
     if (PENIPUAN.test(polos) && token(polos).some((k) => jelasKode(k))) { for (const k of token(polos)) if (jelasKode(k)) toko.add(k); continue; }
     if (lainBawah && polos) { if (token(polos).length && !/\bcodes?\b/i.test(polos)) { for (const k of token(polos)) if (jelasKode(k)) toko.add(k); continue; } lainBawah = false; }
     if (/\bother-id\b[^\p{L}\p{N}]*$/u.test(polos) || (/\bother-id\b[^\n]*[:：]\s*$/.test(polos) && KREATOR.test(polos))) lainBawah = true;
-    if (/^[^\p{L}\p{N}]*(?:recently\s+)?(?:expired|inactive|old|previous|past|invalid)\s+codes?\s*(?:\([^)]*\))?\s*[:：]?\s*$/iu.test(polos)) { daftarMati = true; continue; }
+    if (/^[^\p{L}\p{N}]*(?:recently\s+)?(?:expired|inactive|old|previous|past|invalid|(?:fully|already|all)\s+(?:claimed|redeemed|used))\s+codes?\s*(?:\([^)]*\))?\s*[:：]?\s*$/iu.test(polos) || /^[^\p{L}\p{N}]*fully\s+(?:claimed|redeemed|used)\s*[:：]?\s*$/iu.test(polos)) { daftarMati = true; continue; }
     if (daftarMati) {
       const t = token(polos);
       if (polos && t.length && !/\b(?:new|active|working|current|latest)\b/i.test(polos)) { catat(polos, true); continue; }

@@ -181,3 +181,12 @@ test("hadiah yang nama barangnya cuma emoji tak ditampilkan sebagai angka telanj
   const p = P(5, { kode: K("SONGNIKKI") }), ai = { ...AI(["SONGNIKKI"]), hadiah: { songnikki: "126" } };
   assert.equal(bandingkan(p, ai, null, t).kode[0].reward, null, "hasil lama yang tersimpan juga disaring");
 });
+
+test("kode yang sudah kita catat tapi dibaca AI sebagai mati: ditinjau dulu, tak langsung tayang lagi (MEGABOOST, 22 Des 2026)", () => {
+  const p = P(5, { kode: K("SMALLDELAY", "MEGABOOST") }), ai = AI(["SMALLDELAY"], ["MEGABOOST"]), kenal = new Map([["megaboost", "arsip"]]), t = "SMALLDELAY MEGABOOST";
+  assert.deepEqual(sengketa(p, ai, kenal, t), ["MEGABOOST"]);
+  const q = bandingkan(p, { ...ai, tinjau: { megaboost: "mati" } }, kenal, t);
+  assert.deepEqual([kode(q), ragu(q), q.kodeMati], [["SMALLDELAY"], [], ["MEGABOOST"]]);
+  assert.deepEqual(kode(bandingkan(p, { ...ai, tinjau: { megaboost: "kode" } }, kenal, t)), ["SMALLDELAY", "MEGABOOST"]);
+  assert.deepEqual(kode(bandingkan({ ...p, yakin: true }, ai, kenal, t)), ["SMALLDELAY", "MEGABOOST"], "dibenarkan pemilik situs → tetap");
+});

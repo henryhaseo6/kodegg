@@ -19,16 +19,16 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-22T12:41:00Z",
+  diperbarui: "2026-12-22T15:33:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
-      sampai: "2026-12-23T03:37:00Z",
-      id: ["LOVEYAGUYS dan AURAFIXMONDAY berakhir 23 Desember, 10.37 WIB", "LOVEYAGUYS memberi 15 Race Spins dan 15 Lineage Spins, AURAFIXMONDAY memberi 3x drops selama 25 menit. Jumlah pemakainya tidak dibatasi."],
-      en: ["LOVEYAGUYS and AURAFIXMONDAY end on 23 December, 03:37 UTC", "LOVEYAGUYS gives 15 Race Spins and 15 Lineage Spins, and AURAFIXMONDAY gives 3x drops for 25 minutes. Neither has a limit on how many players can use it."],
+      sampai: "2026-12-23T03:38:00Z",
+      id: ["AURAFIXMONDAY dan LOVEYAGUYS berakhir 23 Desember", "AURAFIXMONDAY memberi drop rate 3x selama 25 menit, sampai sekitar 09.38 WIB. LOVEYAGUYS memberi 15 Race Spins dan 15 Lineage Spins, sampai sekitar 10.38 WIB. Jumlah pemakainya tidak dibatasi."],
+      en: ["AURAFIXMONDAY and LOVEYAGUYS end on 23 December", "AURAFIXMONDAY gives a 3x drop rate for 25 minutes, until about 02:38 UTC. LOVEYAGUYS gives 15 Race Spins and 15 Lineage Spins, until about 03:38 UTC. Neither has a limit on how many players can use it."],
     },
     {
       sampai: "2026-12-22T23:38:00Z",
@@ -36,12 +36,29 @@ export default {
       en: ["Content contest until 22 December, 23:38 UTC", "Make a video about the game and submit the link on Discord. The 10 with the most engagement win Crowns, whatever your follower count."],
     },
     {
-      sampai: "2026-12-26T00:00:00Z",
-      id: ["Hades extension masih dikerjakan", "Tadinya diperkirakan keluar Senin, 21 Desember. Pada 22 Desember developer menulis masih mengerjakannya, sambil menyeimbangkan ulang Floor 3. Karena molor, mereka menjanjikan kode berisi 30 Race Spins, 15 Lineage Spins, dan 3 Blessing Spins."],
-      en: ["The Hades extension is still in the works", "It was expected on Monday, 21 December. On 22 December the developer said they were still working on it and rebalancing Floor 3. To make up for the delay, they promised codes with 30 Race Spins, 15 Lineage Spins and 3 Blessing Spins."],
+      sampai: "2026-12-24T00:00:00Z",
+      id: ["Kode baru dijanjikan 23 Desember", "Sesudah membagikan kode baru pada 22 Desember, developer menulis masih ada kode lagi besoknya."],
+      en: ["More codes promised for 23 December", "After sharing new codes on 22 December, the developer wrote that more would come the next day."],
+    },
+    {
+      sampai: "2026-12-24T14:38:00Z",
+      id: ["Tiga kode berakhir sekitar 24 Desember, 21.38 WIB", "KANESRIGHTABTDATDOE, SubscribeToiaMiLb, dan SmallDelay. KANESRIGHTABTDATDOE adalah kode yang dijanjikan karena Hades extension molor. Developer menulis tanggalnya cuma perkiraan dan kodenya bisa mati lebih cepat, jadi pakai secepatnya."],
+      en: ["Three codes end around 24 December, 14:38 UTC", "KANESRIGHTABTDATDOE, SubscribeToiaMiLb and SmallDelay. KANESRIGHTABTDATDOE is the code promised for the Hades extension delay. The developer says the dates are estimates and codes may end sooner, so use them early."],
+    },
+    {
+      sampai: "2026-12-26T14:38:00Z",
+      id: ["ANUBIS dan FLOOR3NEW berakhir sekitar 26 Desember, 21.38 WIB", "ANUBIS memberi 3 Blessing Spins, dan FLOOR3NEW memberi drop rate 3x selama 20 menit."],
+      en: ["ANUBIS and FLOOR3NEW end around 26 December, 14:38 UTC", "ANUBIS gives 3 Blessing Spins, and FLOOR3NEW gives a 3x drop rate for 20 minutes."],
+    },
+    {
+      sampai: "2026-12-28T14:38:00Z",
+      id: ["Kode berikutnya berakhir 27 dan 28 Desember, sekitar 21.38 WIB", "LOVEUGUYS dan FORTHECOM sampai 27 Desember, lalu ANUBISFIX sampai 28 Desember."],
+      en: ["The next codes end on 27 and 28 December, around 14:38 UTC", "LOVEUGUYS and FORTHECOM last until 27 December, and ANUBISFIX until 28 December."],
     },
   ],
   ejaan: [
+    { kode: "KANESRIGHTABTDATDOE", id: "KANES, RIGHT, ABT, DAT, dan DOE disambung, huruf besar semua", en: "KANES, RIGHT, ABT, DAT and DOE joined together, all capitals" },
+    { kode: "SubscribeToiaMiLb", id: "SubscribeTo, lalu iaMiLb dengan hanya M dan L yang besar", en: "SubscribeTo, then iaMiLb with only the M and L in capitals" },
     { kode: "LOVEYAGUYS", id: "LOVE, YA, dan GUYS disambung, huruf besar semua", en: "LOVE, YA and GUYS joined together, all capitals" },
     { kode: "AURAFIXMONDAY", id: "AURA, FIX, dan MONDAY disambung, huruf besar semua", en: "AURA, FIX and MONDAY joined together, all capitals" },
     { kode: "FLOOR3NEW", id: "FLOOR, angka 3, lalu NEW, tanpa spasi", en: "FLOOR, the number 3, then NEW, no spaces" },
@@ -50,8 +67,8 @@ export default {
     { kode: "FADE", id: "semuanya huruf besar", en: "all capitals" },
   ],
   ditolak: {
-    id: "Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 sampai 3 hari, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
-    en: "Codes go in Settings, then Codes. Some only last 1 to 3 days, and the ones shared at Discord events are limited to 500 uses.",
+    id: "Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 hari sampai seminggu, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
+    en: "Codes go in Settings, then Codes. Some only last from a day to a week, and the ones shared at Discord events are limited to 500 uses.",
   },
   tier: {
     judul: { id: "Race, Lineage, dan Blessing terbaik", en: "Best Races, Lineages and Blessings" },
@@ -130,7 +147,7 @@ export default {
     },
     {
       judul: { id: "Semua boss Floor 3", en: "Every Floor 3 boss" },
-      ket: { id: "Dari catatan update dan peta yang dibagikan developer, 20 Desember 2026.", en: "From the developer's update notes and map, 20 December 2026." },
+      ket: { id: "Dari catatan update dan peta yang dibagikan developer, 20 Desember 2026. Floor 3 diseimbangkan ulang pada 22 Desember tanpa rincian, jadi sebagian angkanya mungkin sudah berubah.", en: "From the developer's update notes and map, 20 December 2026. Floor 3 was rebalanced on 22 December with no details given, so some numbers may have changed." },
       baris: [
         { nama: "Varkesh", id: "Level 120, di Sunken Observatory. Quest-nya diambil di kota, di sisi yang menghadap gurun.", en: "Level 120, at the Sunken Observatory. His quest starts in town, on the side facing the desert." },
         { nama: "Centaur", id: "Level 140, di Dragon Ruins.", en: "Level 140, at the Dragon Ruins." },
@@ -157,7 +174,7 @@ export default {
     },
     {
       judul: { id: "Level monster di gurun Floor 3", en: "Monster levels in the Floor 3 desert" },
-      ket: { id: "Dari peta developer, 20 Desember 2026. Makin jauh dari kota, makin tinggi levelnya, jadi naiklah berurutan dari atas ke bawah.", en: "From the developer's map, 20 December 2026. The farther from town, the higher the level, so work your way down this list." },
+      ket: { id: "Dari peta developer, 20 Desember 2026. Makin jauh dari kota, makin tinggi levelnya, jadi naiklah berurutan dari atas ke bawah. Peta ini dibuat sebelum Floor 3 diseimbangkan ulang pada 22 Desember.", en: "From the developer's map, 20 December 2026. The farther from town, the higher the level, so work your way down this list. The map predates the Floor 3 rebalance of 22 December." },
       baris: [
         { nama: "Gilded Sandworm", id: "Level 102, yang paling dekat dengan kota.", en: "Level 102, the closest to town." },
         { nama: "Sandworm", id: "Level 106, banyak di sekitar Mirage Spring.", en: "Level 106, mostly around Mirage Spring." },
@@ -318,8 +335,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Simpan kode drop rate untuk saat grinding", "FADE dan Rework memberi drop rate 3x selama 1 jam, AURAFIXMONDAY 25 menit, dan FLOOR3NEW 20 menit. Akhir pekan juga ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu."],
-      en: ["Save drop rate codes for a grind", "FADE and Rework give a 3x drop rate for 1 hour, AURAFIXMONDAY for 25 minutes and FLOOR3NEW for 20. Weekends also have 2x luck for everyone, so Saturday or Sunday is the best time to use them."],
+      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. Kode drop rate lain jangan ditunda: AURAFIXMONDAY (25 menit) berakhir 23 Desember, SmallDelay (30 menit) 24 Desember, dan FLOOR3NEW (20 menit) 26 Desember."],
+      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. Don't wait with the other drop rate codes: AURAFIXMONDAY (25 minutes) ends on 23 December, SmallDelay (30 minutes) on 24 December and FLOOR3NEW (20 minutes) on 26 December."],
     },
     {
       soal: "update",
@@ -327,8 +344,8 @@ export default {
       en: ["Servers restart for big updates", "The developer wrote that sudden restarts are over after 17 December 2026. Weekly updates are planned for Saturday but can slip: Floor 3 arrived early on Sunday, UTC."],
     },
     {
-      id: ["Divine Axe Rhitta punya stok", "Jumlahnya terbatas untuk semua pemain. Developer menulis akan menambah 10 setiap Sabtu kalau stoknya habis, bersama 5 tusk pet."],
-      en: ["The Divine Axe Rhitta has limited stock", "Only so many exist across all players. The developer said 10 more are added every Saturday if none are left, along with 5 tusk pets."],
+      id: ["Divine Axe Rhitta punya stok", "Jumlahnya terbatas untuk semua pemain. Developer menulis akan menambah 10 setiap Sabtu kalau stoknya habis, bersama 5 tusk pet. Pada 22 Desember 2026 ada tambahan 5 lagi."],
+      en: ["The Divine Axe Rhitta has limited stock", "Only so many exist across all players. The developer said 10 more are added every Saturday if none are left, along with 5 tusk pets. Another 5 were added on 22 December 2026."],
     },
     {
       id: ["Jangan grinding di satu tempat terus", "Hadiahnya pelan-pelan turun kalau kamu terlalu lama di tempat yang sama. Berpindah tempat membuatnya penuh lagi."],
