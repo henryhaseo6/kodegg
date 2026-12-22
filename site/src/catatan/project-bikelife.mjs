@@ -24,12 +24,17 @@ export default {
   },
   gambarMilik: "Project Bikelife",
   gambarAsal: t("dari pengumuman resminya di Discord", "comes from its official Discord announcements"),
-  diperbarui: "2026-12-21T18:03:00Z",
+  diperbarui: "2026-12-22T12:41:00Z",
   ringkas: t(
     "Project Bikelife adalah game motor di Roblox yang mengandalkan wheelie, combo, dan kontrol motor. Kamu mulai dengan satu Yamaha YZ250F, mencari uang di jalan, lalu membeli motor lain di Dealership. Full release-nya awal September 2026, dan gamenya sudah dikunjungi lebih dari 18 juta kali. Kodenya memberi uang game atau level gratis.",
     "Project Bikelife is a Roblox bike game built around wheelies, combos and bike control. You start with one Yamaha YZ250F, earn cash on the streets, then buy more bikes at the Dealership. The full release came in early September 2026, and the game has passed 18 million visits. Its codes give in-game cash or free levels.",
   ),
   mendatang: [
+    {
+      sampai: "2027-01-01T05:00:00Z",
+      id: ["Advent Calendar sampai 31 Desember", "Buka satu hadiah gratis per hari di situs resminya, apply.projectbikelife.com/advent. Jatahnya berganti pukul 12.00 WIB, dan hari yang terlewat tidak bisa diambil lagi."],
+      en: ["Advent Calendar until 31 December", "Open one free gift a day on the official site, apply.projectbikelife.com/advent. It resets at 05:00 UTC, and missed days cannot be claimed later."],
+    },
     {
       sampai: "2026-12-28T05:00:00Z",
       id: ["Motor Natal berikutnya, minggu ini", "Developer menyebut masih ada motor Natal lain setelah update 20 Desember. Simpan Candy Canes kamu."],
@@ -184,6 +189,13 @@ export default {
     en: ["Summarised from the update logs on the", "official Project Bikelife Discord"],
   },
   update: [
+    { waktu: "2026-12-22T01:10:00Z", kode: [], url: "https://discord.com/channels/1515766175471112323/1515766176171561050/1584739892007673968",
+      id: ["Christmas Advent Calendar", "Dari 21 sampai 31 Desember, ada satu hadiah gratis per hari di situs resminya. Akun Roblox-mu harus terverifikasi dan terhubung ke Discord."],
+      en: ["Christmas Advent Calendar", "From 21 to 31 December there is one free gift a day on the official site. You need a verified Roblox account linked to your Discord."],
+      rincian: {
+        id: ["Uang game: sampai 50.000", "Level: sampai 10", "Motor: motor Natal eksklusif", "Isinya acak untuk tiap pemain, dan bisa juga cuma dapat coal"],
+        en: ["In-game cash: up to 50,000", "Levels: up to 10", "Bikes: exclusive Christmas bikes", "Gifts are random for each player, and you may just get coal"],
+      } },
     { waktu: "2026-12-20T05:09:00Z", besar: true, kode: [],
       id: ["Patch 3.1: motor Natal", "11 motor baru, dan Candy Canes akhirnya bisa dibelanjakan. Honda CRF450R Supreme berhenti dijual."],
       en: ["Patch 3.1: Christmas bikes", "11 new bikes, and Candy Canes can finally be spent. The Honda CRF450R Supreme left the shop."],

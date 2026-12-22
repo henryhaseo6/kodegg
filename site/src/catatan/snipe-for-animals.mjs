@@ -29,7 +29,7 @@ export default {
       "Arena Portal and Rift times, how to collect Candy Canes, the Christmas Pass, Daily Quests and every stage.",
     ),
   },
-  diperbarui: "2026-12-21T07:17:00Z",
+  diperbarui: "2026-12-22T12:41:00Z",
   ringkas: t(
     "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 255 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
     "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 255 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
@@ -141,6 +141,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Snipe For Animals Discord"],
   },
   update: [
+    { waktu: "2026-12-22T00:23:00Z", kode: ["GUNDRIP"], url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1584728082130935869",
+      id: ["Kode GUNDRIP", "Memberi 2x Money selama 5 menit. Developer tidak menulis batas waktunya."],
+      en: ["The GUNDRIP code", "It gives 2x Money for 5 minutes. The developer did not give an end date."] },
     { waktu: "2026-12-19T13:48:00Z", besar: true, kode: ["KING"],
       id: ["Update 4: XMAS P2", "Bagian kedua event Natal, dengan stage Subzero dan jalan masuk ke Goblin Mine."],
       en: ["Update 4: XMAS P2", "Part two of the Christmas event, with the Subzero stage and a way into the Goblin Mine."],
