@@ -281,6 +281,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node worker/alarm-catatan.mjs || true
+      # Kabar update yang tulisannya dua kali tak lolos pemeriksaan, jadi tak tayang → GitHub Issue
+      # berlabel update-ditahan (email). Termasuk yang ditahan jalur cepat sejak run sebelumnya.
+      - name: Alarm tulisan update ditahan (GitHub Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node worker/alarm-update.mjs || true
       - name: Usulan perubahan Panduan (GitHub Issue)
         env:
           GH_TOKEN: ${{ github.token }}
