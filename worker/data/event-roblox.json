@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T03:33:19.800Z",
+ "updatedAt": "2026-12-22T04:06:29.944Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -2592,7 +2592,7 @@
    {
     "id": "4754988917292401423",
     "judul": "Christmas",
-    "mulai": "2026-12-25T20:00:55.603Z",
+    "mulai": "2026-12-25T14:00:55.603Z",
     "akhir": "2027-01-08T20:00:55.603Z"
    }
   ],
@@ -2858,6 +2858,14 @@
     "judul": "NEW YEAR'S DROP",
     "mulai": "2026-12-31T23:00:30.202Z",
     "akhir": "2027-01-04T04:59:30.202Z"
+   }
+  ],
+  "skibidi-toilet-war": [
+   {
+    "id": "4170812861546889867",
+    "judul": "Story mode and Optim",
+    "mulai": "2026-12-25T12:00:34.875Z",
+    "akhir": "2026-12-27T12:00:34.875Z"
    }
   ],
   "sky-fighters": [
@@ -3147,6 +3155,18 @@
    }
   ],
   "throw-a-coin": [
+   {
+    "id": "360923756834718363",
+    "judul": "CHRISTMAS EVE ADMIN ABUSE",
+    "mulai": "2026-12-24T13:00:21.274Z",
+    "akhir": "2026-12-24T16:00:21.274Z"
+   },
+   {
+    "id": "8300126685586653853",
+    "judul": "CHRISTMAS DAY ADMIN ABUSE",
+    "mulai": "2026-12-25T19:00:23.481Z",
+    "akhir": "2026-12-25T22:00:23.481Z"
+   },
    {
     "id": "3027112947324420710",
     "judul": "WORLD 17 + ADMIN ABUSE",

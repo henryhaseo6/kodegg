@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-22T03:22:30.507Z",
+  "updatedAt": "2026-12-22T04:01:50.650Z",
   "counts": {
     "active": 105,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Planarcadia Reverie",
+        "id": "Mimpi di Planarcadia"
+      },
+      "excerpt": {
+        "en": "A vacation that should've been nothing but relaxing turns into an unforeseen crisis: Wispae sweep across the arcadia, and travelers from afar with their \"en-nah\" companions stumble",
+        "id": "Liburan yang seharusnya santai malah berubah menjadi kekacauan total. Selain wispae yang merajalela di utopia, para pendatang asing dan rekan \"en-nah\" mereka pun ikut tergulung ke "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/56149afcf0c2a76f5658de857c601047_220712377959650644.jpg",
+      "url": "https://www.hoyolab.com/article/47903289",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-22T04:00:05.000Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -13,8 +29,8 @@
         "id": "Tears of Themis × Anhui Travel ✦The Unfettered Journey✦ Trailer"
       },
       "excerpt": {
-        "en": "The Unfettered Journey collaboration event begins on 2026/12/31 at 12:00! Rain whispers against the eaves, while branches bow beneath clusters of crimson persimmons. Winding street",
-        "id": "The Unfettered Journey collaboration event begins on 2026/12/31 at 12:00! Rain whispers against the eaves, while branches bow beneath clusters of crimson persimmons. Winding street"
+        "en": "The Unfettered Journey collaboration event begins on 2026/12/31 at 11:00! Rain whispers against the eaves, while branches bow beneath clusters of crimson persimmons. Winding street",
+        "id": "The Unfettered Journey collaboration event begins on 2026/12/31 at 11:00! Rain whispers against the eaves, while branches bow beneath clusters of crimson persimmons. Winding street"
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2bae70cc1a6e0446787531e7123f3bb1_7379899970380501614.jpg",
       "url": "https://www.hoyolab.com/article/47902951",
@@ -438,22 +454,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Maintenance Announcement and New Events Preview",
-        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
-      },
-      "excerpt": {
-        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
-        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
-      "url": "https://www.hoyolab.com/article/47821414",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -466,6 +466,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
       "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Maintenance Announcement and New Events Preview",
+        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
+      },
+      "excerpt": {
+        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
+        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "url": "https://www.hoyolab.com/article/47821414",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -980,22 +996,6 @@
       "url": "https://www.hoyolab.com/article/47759133",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-11T13:05:07.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Innominate Negative | Kafka",
-        "id": "Negatif Tanpa Nama | Kafka"
-      },
-      "excerpt": {
-        "en": "An anonymous old friend shall pluck the fruit of a wish. Welcome to Terra Innominata.",
-        "id": "Teman lama yang anonim akan memetik buah harapan. Selamat datang di Terra Innominata."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/d34b542210cae93fdd70196a71665ace_7008240095301975121.png",
-      "url": "https://www.hoyolab.com/article/47759078",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T13:00:06.000Z"
     },
     {
       "game": "hsr",
