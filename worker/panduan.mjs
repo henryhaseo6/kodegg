@@ -148,12 +148,12 @@ export function isiIssue(usul, { nama, halaman = null, mention = null }) {
     title: menunggu ? `[PANDUAN] ${nama}: ${n} perubahan menunggu persetujuan` : `[PANDUAN] ${nama}: ${n} angka diperbarui otomatis`,
     body: [
       penanda(usul.map((u) => u.id)),
-      menunggu ? `Developer **${nama}** mengumumkan sesuatu yang mengubah isi Panduan. **Belum tayang.**` : `Panduan **${nama}** baru saja diperbarui otomatis, karena angka lama dan barunya tertulis jelas di pengumuman developer.`,
+      menunggu ? `${usul.every((u) => u.halaman) ? `"${aman(usul[0].halaman.judul)}" di ${aman(usul[0].halaman.sumber)} berubah, dan itu kayaknya mengubah isi Panduan **${nama}**.` : `Developer **${nama}** mengumumkan sesuatu yang mengubah isi Panduan.`} **Belum tayang.**` : `Panduan **${nama}** baru saja diperbarui otomatis, karena angka lama dan barunya tertulis jelas di pengumuman developer.`,
       ...(halaman ? ["", `Halaman: ${halaman}`] : []), "",
       ...usul.flatMap((u, i) => [
         `### ${i + 1}. ${aman(u.bagian)}${u.nama ? ` → ${aman(u.jenis === "tambahan" ? u.baru.nama : u.nama)}` : ""}${u.jenis === "tambahan" ? " (baris baru)" : u.jenis === "hapus" ? " (dihapus)" : ""}`,
         `- **Kenapa:** ${aman(u.alasan)}`,
-        `- **Kata developer, ${tgl(u.waktu)}:** "${aman(u.kutipan)}"${u.url ? ` ([lihat](${u.url}))` : ""}`,
+        `- **${u.halaman ? "Tertulis di sana, dibaca" : "Kata developer,"} ${tgl(u.waktu)}:** "${aman(u.kutipan)}"${u.url ? ` ([lihat](${u.url}))` : ""}`,
         ...(u.jenis === "tambahan" ? [`- **Baris baru:** ${aman(u.baru.nama)}`] : [`- **Sebelum:** ${aman(u.lama.id)}`]),
         ...(u.baru ? [`- **${u.jenis === "tambahan" ? "Isinya" : "Sesudah"}:** ${aman(u.baru.id)}`, `- **Inggrisnya:** ${aman(u.baru.en)}`] : []),
         ...(u.kurang ? [`- **Ditanyakan karena:** ${aman(u.kurang)}`] : []), "",

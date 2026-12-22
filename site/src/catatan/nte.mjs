@@ -170,7 +170,7 @@ export default {
       "The version 1.6 schedule, the 90-roll guarantee, materials for Nitsa, when new codes appear, City Tycoon and café staff.",
     ),
   },
-  diperbarui: "2026-12-22T07:43:23Z",
+  diperbarui: "2026-12-22T09:51:55Z",
   gambarAtas: { src: "/assets/catatan/nte-atas.webp", besar: "/assets/catatan/nte-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Hotta Studio",
   ringkas: t(
@@ -348,7 +348,6 @@ export default {
       { nama: "Ghroth Island Interactive Map", oleh: "яє∂яυмgνя & xWinG", waktu: "2026-12", url: "https://ntestoryness.com/hethereau/ghroth-island/map", id: "denah penjara Ghroth Island", en: "a map of the Ghroth Island prison" },
       { nama: "NTE Daily", oleh: "Magna.EXE", waktu: "2026-11", url: "https://ntedaily.com/", id: "daftar tugas harian dan mingguan yang bisa dicentang, plus kalender event", en: "a daily and weekly checklist, plus an event calendar" },
       { nama: "NTE City Companion", oleh: "Blackbird's Husband", waktu: "2026-10", url: "https://nte-city-companion.neverness-to-everness.workers.dev/", id: "pencatat semua aktivitas di Hethereau", en: "tracks every activity in Hethereau" },
-      { nama: "NTE Database", oleh: "H311crozz", waktu: "2026-09", url: "https://nte-database.com/", id: "data karakter, Arc, dan Cartridge, dengan penghitung build", en: "character, Arc and Cartridge data, with a build calculator" },
       { nama: "NTE Team Builder", oleh: "SalmanStarneo", waktu: "2026-11", url: "https://silverneostar.github.io/nte-team-builder/", id: "menyusun tim berdasarkan Esper Cycle", en: "plan teams around the Esper Cycle" },
       { nama: "Filter Guide", oleh: "Rhymescheme", waktu: "2026-05", url: "https://docs.google.com/document/d/1nnDCGycEVQ0FQYi-16P6o-WsqbPJFQ5LycCZn4JHjJA", id: "mencari Module dan Console terbaik dengan filter di dalam game", en: "find your best Modules and Consoles with the in-game filters" },
       { nama: "Nitsa Pre-Farm Guide", oleh: "RedSolus", waktu: "2026-12", url: "https://www.youtube.com/watch?v=o951dwM5JlI", id: "video bahan, Console, dan hadiah Bond untuk Nitsa", en: "a video on materials, Consoles and Bond gifts for Nitsa" },

@@ -6,6 +6,7 @@ import { resolve } from "node:path";
 import { semuaCatatan } from "../site/src/lib/catatan.mjs";
 import { PETUNJUK_BASI, SKEMA_BASI, VERSI_BASI, gabungTemuan, pangkasBasi, pilihBasi, poinCatatan, saringTemuan } from "./src/catatan-basi.mjs";
 import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
+import { poinHalaman } from "./src/pantau-halaman.mjs";
 
 const MODEL = "claude-haiku-5-5";
 const PER_PANGGILAN = 8, MAKS = 40;
@@ -17,7 +18,7 @@ const PER_PANGGILAN = 8, MAKS = 40;
 export async function bandingkan(client, calon, catatan, { now = Date.now() } = {}) {
   const r = { temuan: [], dibaca: {}, ditolak: [], masuk: 0, keluar: 0, galat: null };
   const tanya = async (game, kelompok) => {
-    const c = catatan[game], poin = poinCatatan(c, now);
+    const c = catatan[game], poin = [...poinCatatan(c, now), ...kelompok.flatMap((x) => (x.halaman ? poinHalaman(c, x.halaman.judul) : []))];
     const res = await client.messages.create({
       model: MODEL,
       max_tokens: 16000,
@@ -43,7 +44,7 @@ export async function bandingkan(client, calon, catatan, { now = Date.now() } = 
       r.dibaca[x.id] = x.sidik;
       r.ditolak.push(...ditolak.map((d) => `${game} ${x.id} ${d}`));
       // Pengumuman yang diedit developer dibaca ulang: temuan lamanya ikut diganti, juga kalau kosong.
-      r.temuan.push({ id: x.id, game, waktu: x.waktu, url: x.url, poin: lolos });
+      r.temuan.push({ id: x.id, game, waktu: x.waktu, url: x.url, ...(x.halaman ? { halaman: x.halaman } : {}), poin: lolos });
     }
   };
   try {

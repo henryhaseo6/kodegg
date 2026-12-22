@@ -30,6 +30,7 @@ import { semuaCatatan } from "../site/src/lib/catatan.mjs";
 import { poinCatatan } from "./src/catatan-basi.mjs";
 import { bacaSitus } from "./src/situs-resmi.mjs";
 import { bacaEvent } from "./src/event-roblox.mjs";
+import { PANTAU, bacaHalaman, dokumenCatatan, masihTunda } from "./src/pantau-halaman.mjs";
 import { MURAH, bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
 import { saringUpdate } from "./src/saring-ai.mjs";
 import { gabungKonteks, sebelumnya } from "./src/riwayat-kanal.mjs";
@@ -174,7 +175,9 @@ async function main() {
   let roblox = {};
   try { roblox = bacaRoblox(DATA).games ?? {}; } catch { /* tanpa data Roblox: event dilewati, nama game cuma konteks */ }
   const eventLama = await bacaJson("event-roblox.json", { v: 1, jadwal: {} });
-  const [dariUpdate, dariSitus, dariEvent] = await Promise.all([
+  // Wiki & dokumen yang dipakai menulis catatan: cuma untuk menjaga catatannya, tak pernah jadi kabar update.
+  const pantauLama = await bacaJson("pantau-halaman.json", { v: 1, sumber: {}, tunda: [] });
+  const [dariUpdate, dariSitus, dariEvent, dariHalaman] = await Promise.all([
     bacaChannelUpdate(kita),
     cepat ? { log: [], pesan: [], temuan: [], keadaan: situsLama.situs } : bacaSitus(situsLama.situs, {
       catatan, poinCatatan,
@@ -182,8 +185,9 @@ async function main() {
       sudah: (id, game, waktu) => !!lama.dibaca[id] && (!catatan[game] || Date.parse(waktu) <= Date.parse(catatan[game].diperbarui) || !!basi[id]),
     }),
     cepat ? { log: [], pesan: [], jadwal: eventLama.jadwal } : bacaEvent(roblox, eventLama.jadwal, { catatan }),
+    cepat ? { log: [], pesan: [], temuan: [], sumber: pantauLama.sumber } : bacaHalaman(pantauLama, { sumber: { ...PANTAU, ...dokumenCatatan(catatan, (g) => (GAMES[g] ? "mobile" : "roblox")) } }),
   ]);
-  for (const l of [...dariSitus.log, ...dariEvent.log]) console.log(l);
+  for (const l of [...dariSitus.log, ...dariEvent.log, ...dariHalaman.log]) console.log(l);
   const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan];
   const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
   // Artikel situs dibuka sekali saja, jadi kode yang ditemukan di sana diingat sampai kita punya kodenya.
@@ -247,9 +251,12 @@ async function main() {
   // Bahan yang sama dipakai untuk menjaga catatan game tetap benar (src/catatan-basi.mjs).
   // Keadaan situs disimpan terakhir: perubahan wiki yang belum tercatat dibaca lagi jam berikutnya.
   try {
-    const { temuan } = await cekCatatan(semua, { data: DATA, temuan: dariSitus.temuan });
+    const halaman = [...(pantauLama.tunda ?? []), ...dariHalaman.pesan], bahan = [...semua, ...halaman];
+    const { temuan, dibaca } = await cekCatatan(bahan, { data: DATA, temuan: [...dariSitus.temuan, ...dariHalaman.temuan] });
     // Yang bisa langsung diusulkan isi barunya tak perlu jadi alarm (panduan.mjs).
-    await usulPanduan(semua, { data: DATA, curiga: new Set(temuan.map((t) => t.id)), nama: Object.fromEntries(Object.keys(catatan).map((g) => [g, roblox[g]?.name ?? GAMES[g]?.name ?? g])) });
+    const usul = await usulPanduan(bahan, { data: DATA, curiga: new Set(temuan.map((t) => t.id)), nama: Object.fromEntries(Object.keys(catatan).map((g) => [g, roblox[g]?.name ?? GAMES[g]?.name ?? g])) });
+    const pantau = { v: 1, sumber: dariHalaman.sumber, tunda: masihTunda(halaman, { catatan, basi: dibaca, panduan: usul.dibaca }) }, { updatedAt: __, ...pantauDulu } = pantauLama;
+    if (JSON.stringify(pantau) !== JSON.stringify(pantauDulu)) await writeFile(resolve(DATA, "pantau-halaman.json"), JSON.stringify({ updatedAt: new Date().toISOString(), ...pantau }) + "\n");
     if (JSON.stringify(dariSitus.keadaan) !== JSON.stringify(situsLama.situs)) await writeFile(resolve(DATA, "situs-resmi.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, situs: dariSitus.keadaan }, null, 1) + "\n");
   } catch (e) { console.log(`::warning title=Cek catatan game gagal::${String(e.message ?? e).slice(0, 200)}`); }
 }

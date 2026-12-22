@@ -69,7 +69,7 @@ export function pilihCalon(daftar, dibaca, now = Date.now()) {
     // Pesan yang di-Follow tiba saat DITERUSKAN (Anime Crusaders X 13 menit sesudah aslinya); waktu
     // terbit aslinya ada di ID pesan pada tautannya.
     const asli = /\/(\d{17,20})$/.exec(p.url ?? "")?.[1];
-    out.set(p.id, { id: p.id, waktu: new Date(asli ? Math.min(t, waktuId(asli)) : t).toISOString(), game: p.game, platform: p.platform, url: p.url ?? null, teks: isi, sidik: s });
+    out.set(p.id, { id: p.id, waktu: new Date(asli ? Math.min(t, waktuId(asli)) : t).toISOString(), game: p.game, platform: p.platform, url: p.url ?? null, teks: isi, sidik: s, ...(p.halaman ? { halaman: p.halaman } : {}) });
   }
   return [...out.values()].sort((a, b) => a.game.localeCompare(b.game) || a.waktu.localeCompare(b.waktu));
 }
