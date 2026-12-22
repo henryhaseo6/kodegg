@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T08:21:32.370Z",
+ "updatedAt": "2026-12-22T09:12:00.710Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2853,6 +2853,23 @@
     }
    }
   ],
+  "operation-z-day": [
+   {
+    "id": "1584855977298231400",
+    "waktu": "2026-12-22T08:48:41.788Z",
+    "url": "https://discord.com/channels/741281919135907991/1580542446713053204/1584855187091103745",
+    "jenis": "jadwal",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Jadwal update 24 Desember",
+     "en": "Update scheduled for 24 December"
+    },
+    "isi": {
+     "id": "Update dijadwalkan rilis pada 24 Desember 2026 pukul 00:30 UTC.",
+     "en": "The update is scheduled for 24 December 2026 at 00:30 UTC."
+    }
+   }
+  ],
   "petsim99": [
    {
     "id": "1584026267811053589",
@@ -5238,6 +5255,8 @@
   "1584844949126651925": "c27e1c9ce3f3",
   "1584845604889043007": "9a1ca131eb05",
   "1584846080347082843": "84a18eb98778",
-  "1584846723556057149": "22f731e02fc2"
+  "1584846723556057149": "22f731e02fc2",
+  "1584859650514358345": "4fb8ac916fdf",
+  "1584855977298231400": "d3921cf395fe"
  }
 }
