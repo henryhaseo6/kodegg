@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T13:06:35.561Z",
+ "updatedAt": "2026-12-22T14:06:42.514Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -2340,6 +2340,14 @@
     "akhir": "2027-01-16T20:26:29.805Z"
    }
   ],
+  "onthel-purwodadi": [
+   {
+    "id": "6670262882353152782",
+    "judul": "ONTHEL PURWODADI V2?",
+    "mulai": "2027-01-03T12:00:56.755Z",
+    "akhir": "2027-01-07T15:00:56.755Z"
+   }
+  ],
   "open-sea-for-animals": [
    {
     "id": "9154544600715756112",
@@ -2351,7 +2359,7 @@
   "operation-z-day": [
    {
     "id": "1616418928158966373",
-    "judul": "The North Pole Raid",
+    "judul": "Holiday Mega Update Pt. 2",
     "mulai": "2026-12-24T00:30:47.616Z",
     "akhir": "2027-01-03T23:00:47.616Z"
    }
@@ -2952,6 +2960,14 @@
     "akhir": "2027-01-08T17:00:15.629Z"
    }
   ],
+  "slime-card-collection": [
+   {
+    "id": "8500411883845714698",
+    "judul": "Volcano & Jurassic",
+    "mulai": "2026-12-25T15:00:21.243Z",
+    "akhir": "2027-01-01T15:00:21.243Z"
+   }
+  ],
   "slop-tower-defense": [
    {
     "id": "382231458957361713",
@@ -3154,6 +3170,14 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2026-12-26T17:00:19.759Z",
     "akhir": "2026-12-26T17:30:19.759Z"
+   }
+  ],
+  "subterra": [
+   {
+    "id": "7054517302630417018",
+    "judul": "Holidays & More!",
+    "mulai": "2026-12-24T18:00:25.951Z",
+    "akhir": "2027-01-05T18:00:25.951Z"
    }
   ],
   "superstar-baseball": [
