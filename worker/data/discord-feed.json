@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T01:01:16.186Z",
+ "updatedAt": "2026-12-22T02:01:18.661Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,7 +24,7 @@
   "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584537200442482700",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1584639527903821986",
+  "1583708059933614231": "1584740936574050340",
   "1583710403215630387": "1584507612198731943",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584646739418419233",
@@ -7035,6 +7035,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "**Hotfix (Dec 22)** 🔧 • Every Clan Boss run that uses an entry now counts toward the weekly clan quest, even with low damage. Practice runs still don't count. • Your cap no longer goes under the camp table when you sit. • Long red floor warnings for boss attacks no longer vanish"
+  },
+  {
+   "id": "1584740936574050340",
+   "waktu": "2026-12-22T01:14:42.342000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961485134010408980/1584722219571871977",
+   "channelAsal": "The Legend of Neverland Global #🔔important",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Greetings adventurers, We will be carrying out regular maintenance from 5:00 AM to 5:15 AM (Server Time) 22nd December. During this time you will not be able to access the game. Apologies for any inconvenience. To keep your account safe, please log out in advance to avoid unneces"
   }
  ]
 }

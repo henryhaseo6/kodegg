@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T01:06:36.454Z",
+ "updatedAt": "2026-12-22T02:06:43.784Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -448,6 +448,14 @@
     "akhir": "2026-12-27T17:00:55.602Z"
    }
   ],
+  "anime-ragdoll": [
+   {
+    "id": "749211081609708201",
+    "judul": "Massive Christmas Update",
+    "mulai": "2026-12-22T02:48:27.581Z",
+    "akhir": "2026-12-22T03:48:27.581Z"
+   }
+  ],
   "animon": [
    {
     "id": "755695663095874123",
@@ -736,6 +744,26 @@
     "judul": "MASTER Chris Prince Style",
     "mulai": "2026-12-26T17:00:20.794Z",
     "akhir": "2027-01-02T17:00:20.794Z"
+   }
+  ],
+  "brainrot-card-battles": [
+   {
+    "id": "5740140834299445879",
+    "judul": "WINTER UPDATE",
+    "mulai": "2026-12-25T16:00:00.000Z",
+    "akhir": "2026-12-29T08:00:00.000Z"
+   },
+   {
+    "id": "6408054565754765922",
+    "judul": "ADMIN ABUSE",
+    "mulai": "2026-12-26T17:00:00.000Z",
+    "akhir": "2026-12-26T18:00:00.000Z"
+   },
+   {
+    "id": "6512389423137686171",
+    "judul": "NEW YEAR UPDATE",
+    "mulai": "2027-01-01T16:00:00.000Z",
+    "akhir": "2027-01-05T08:00:00.000Z"
    }
   ],
   "brainrot-evolution": [
@@ -2239,7 +2267,7 @@
   "off-roading-epic": [
    {
     "id": "7052190548322550428",
-    "judul": "Future Update",
+    "judul": "Next Update",
     "mulai": "2026-12-24T20:00:42.117Z",
     "akhir": "2026-12-31T20:00:42.117Z"
    },
@@ -2376,6 +2404,12 @@
     "judul": "Christmas Tree Rush",
     "mulai": "2026-12-25T00:00:00.000Z",
     "akhir": "2027-01-01T00:00:00.000Z"
+   },
+   {
+    "id": "5727266511989637773",
+    "judul": "Season 4 Wolf Moon",
+    "mulai": "2027-01-01T00:00:00.000Z",
+    "akhir": "2027-01-29T00:00:00.000Z"
    }
   ],
   "plants-vs-brainrots": [
