@@ -739,12 +739,12 @@
     "url": "https://www.roblox.com/events/2989897231745811104",
     "jenis": "update",
     "judul": {
-     "id": "Kelas baru, 2 New Bosses, dan secret loot dalam CHRISTMAS PRESENTS",
-     "en": "New Class, 2 New Bosses, and secret loot in CHRISTMAS PRESENTS"
+     "id": "Christmas Presents, New Class, dan 2 New Bosses",
+     "en": "Christmas Presents, New Class, and 2 New Bosses"
     },
     "isi": {
-     "id": "Update ini menambahkan New Class dan 2 New Bosses, serta secret loot sebagai bagian dari CHRISTMAS PRESENTS.",
-     "en": "This update adds a New Class and 2 New Bosses, along with secret loot as part of CHRISTMAS PRESENTS."
+     "id": "Update ini menambahkan Christmas Presents, New Class, 2 New Bosses, dan secret loot.",
+     "en": "This update adds Christmas Presents, a New Class, 2 New Bosses, and secret loot."
     }
    }
   ],
@@ -979,7 +979,7 @@
      "en": "Front Lines Update, Improved Army AI, Russia WW1 Skins, and Winter Mode"
     },
     "isi": {
-     "id": "Armada kini membuat garis depannya sendiri di perbatasan musuh dan menutup cincin di sekitar kantong yang terkepung. Army AI juga sudah diperbaiki, dan ada skin Russia WW1 dengan WW1 armoured cars serta Winter Mode dengan salju.",
+     "id": "Pasukan kini membentuk garis depannya sendiri di perbatasan musuh dan menutup kepungan di sekitar kantong yang terkurung. Army AI juga ditingkatkan, dan ada skin Russia WW1 dengan WW1 armoured cars serta Winter Mode dengan salju.",
      "en": "Armies now draw their own front on the enemy border and close a ring around encircled pockets. Army AI has been improved, and there are new Russia WW1 skins with WW1 armoured cars plus a Winter Mode with snowfall."
     }
    }
@@ -1164,7 +1164,7 @@
      "en": "Solo Cash Cup: earn points from solo ranked matches for 3 hours"
     },
     "isi": {
-     "id": "Selama Solo Cash Cup, ranked solo memberi poin: +1 per inmate yang bertahan, +10 menang, +5 posisi 2, +3 posisi 3. Lima pertandingan solo ranked pertama dihitung, dan teratas di papan peringkat mendapat hadiah. Ikut gratis, perlu rank dan akun Roblox berumur 30 hari.",
+     "id": "Selama Solo Cash Cup, ranked solo memberi poin: +1 untuk tiap inmate yang tersingkir lebih dulu darimu, +10 menang, +5 posisi 2, +3 posisi 3. Lima pertandingan solo ranked pertama dihitung, dan teratas di papan peringkat mendapat hadiah. Ikut gratis, perlu rank dan akun Roblox berumur 30 hari.",
      "en": "During the Solo Cash Cup, solo ranked matches award points: +1 per inmate outlasted, +10 for a win, +5 for 2nd, +3 for 3rd. The first 5 solo ranked matches count, and the top of the board wins prizes. Free to enter, requires a rank and a Roblox account 30 days old."
     }
    },
@@ -1573,8 +1573,8 @@
      "en": "2x Bonus Weekend for Limited rewards in Facecard"
     },
     "isi": {
-     "id": "Event Bonus Weekend memberikan bonus 2x untuk reward Limited. Pengumuman ini tidak mencantumkan tanggal berlakunya.",
-     "en": "The 2x Bonus Weekend event applies to Limited rewards. No dates for the event are given."
+     "id": "Event Bonus Weekend memberikan bonus 2x untuk reward Limited.",
+     "en": "The 2x Bonus Weekend event applies to Limited rewards."
     }
    }
   ],
@@ -1786,20 +1786,6 @@
    }
   ],
   "gov": [
-   {
-    "id": "1584467161018269746",
-    "waktu": "2026-12-21T06:49:55.721Z",
-    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462910334173185",
-    "jenis": "event",
-    "judul": {
-     "id": "Co-Op Battle melawan Kraken dimulai",
-     "en": "Co-Op Battle against Kraken has started"
-    },
-    "isi": {
-     "id": "Co-Op Battle melawan Kraken sudah dimulai dan berlangsung sampai 20 Dec, 23:59 (UTC+9). Ikuti lewat Lobby, Event, Coordinated Operation.",
-     "en": "The Co-Op Battle against Kraken has started and runs until 20 Dec, 23:59 (UTC+9). Join via Lobby, Event, Coordinated Operation."
-    }
-   },
    {
     "id": "1584467160372084809",
     "waktu": "2026-12-21T06:49:52.756Z",
@@ -2624,7 +2610,7 @@
      "en": "Durian Cutting Is Back"
     },
     "isi": {
-     "id": "Durian Cutting kembali: petik durian, seberang jembatan, lalu parkir di sand circle. Pilih satu durian dan ikuti glowing seam untuk membelahnya, siapa tahu ada special seed di dalamnya.",
+     "id": "Durian Cutting kembali: petik durian, seberangi jembatan, lalu parkir di sand circle. Pilih satu durian dan ikuti glowing seam untuk membelahnya, siapa tahu ada special seed di dalamnya.",
      "en": "Durian Cutting is back: harvest your durians, cross the bridge and park in the sand circle. Pick one and follow the glowing seam to crack it open, as there may be a special seed inside."
     }
    }
@@ -2736,12 +2722,12 @@
      "en": "Version 1.6: Crimson Vows and Final Bows"
     },
     "isi": {
-     "id": "Maintenance berlangsung 23 Desember 2026 pukul 06:00 sampai 11:00 (UTC+8), lalu Version 1.6 rilis dengan Nitsa, Ellie, dan rerun Iroi.",
-     "en": "Maintenance runs on 23 December 2026 from 06:00 to 11:00 (UTC+8), then Version 1.6 goes live with Nitsa, Ellie, and the Iroi rerun."
+     "id": "Maintenance berlangsung 23 Desember 2026 pukul 06:00 sampai 11:00 (UTC+8), lalu Version 1.6 rilis dengan Nitsa dan rerun Iroi. Ellie menyusul 13 Januari.",
+     "en": "Maintenance runs on 23 December 2026 from 06:00 to 11:00 (UTC+8), then Version 1.6 goes live with Nitsa and the Iroi rerun. Ellie follows on 13 January."
     },
     "rincian": {
      "id": [
-      "Karakter: Nitsa dan Ellie (Limited S-Class baru), Nitsa dengan Arc e8=Q#, dan rerun Iroi dengan Arc The Wrong Gate, 23 Desember sampai 13 Januari pukul 05:59 (UTC+8)",
+      "Karakter: Nitsa (Limited S-Class baru) dengan Arc e8=Q#, dan rerun Iroi dengan Arc The Wrong Gate, 23 Desember sampai 13 Januari pukul 05:59 (UTC+8)",
       "Cerita: episode utama baru A Carnival Night to Forget, dan City Hangouts baru bersama Nitsa",
       "Mode: mode Invitation baru dengan Nitsa, dan Anomaly Pilgrimage baru: Inquisitor",
       "Outfit dan kendaraan: outfit Nitsa Stillwater Reverie, Snowfall's Hush, Indigo Moon, dan Tender Thoughts, kendaraan OFFLINE, Miracle Float, dan Novus SW01 RS",
@@ -2750,7 +2736,7 @@
       "Kompensasi: Annulith x300 untuk maintenance dan Annulith x300 untuk bug fix, untuk Appraiser yang membuat karakter sebelum 23 Desember 2026 pukul 06:00 (UTC+8)"
      ],
      "en": [
-      "Characters: Nitsa and Ellie (new Limited S-Class), Nitsa with the Arc e8=Q#, and the Iroi rerun with the Arc The Wrong Gate, 23 December to 13 January 05:59 (UTC+8)",
+      "Characters: Nitsa (new Limited S-Class) with the Arc e8=Q#, and the Iroi rerun with the Arc The Wrong Gate, 23 December to 13 January 05:59 (UTC+8)",
       "Story: new main episode A Carnival Night to Forget, and new City Hangouts with Nitsa",
       "Modes: new Invitation mode with Nitsa, and a new Anomaly Pilgrimage: Inquisitor",
       "Outfits and vehicles: Nitsa outfits Stillwater Reverie, Snowfall's Hush, Indigo Moon, and Tender Thoughts, and vehicles OFFLINE, Miracle Float, and Novus SW01 RS",
@@ -2786,8 +2772,8 @@
      "en": "\"The Lifeline\" Limited Board and Wayfarer Perks event return"
     },
     "isi": {
-     "id": "Karakter S-class terbatas Iroi kembali lewat Arc Research Program \"Dreamgate Special\" bersama Arc S-class terbatas \"The Wrong Gate\".",
-     "en": "Limited S-class character Iroi returns in the \"Dreamgate Special\" Arc Research Program, alongside the limited S-class Arc \"The Wrong Gate\"."
+     "id": "Karakter S-class limited Iroi kembali di Limited Board \"The Lifeline\". Arc Research Program \"Dreamgate Special\" membawa Arc S-class limited \"The Wrong Gate\".",
+     "en": "Limited S-class character Iroi returns in the \"The Lifeline\" Limited Board. The \"Dreamgate Special\" Arc Research Program features the limited S-class Arc \"The Wrong Gate\"."
     }
    },
    {
@@ -3748,8 +3734,8 @@
      "en": "Christmas event with Santa's sleigh and Yuletide Night"
     },
     "isi": {
-     "id": "Saat Santa's sleigh melintas, pemain dapat membuka hadiah yang dijatuhkannya. Bintang Natal baru bisa ditemukan saat Yuletide Night, Starflakes dapat dipakai untuk dekorasi di Christmas Stall, dan Star Tree dapat dinyalakan dengan berseluncur di laut beku bersama pemain lain.",
-     "en": "Watch for Santa's sleigh and unwrap the presents it drops. New Christmas stars can be found on Yuletide Night, Starflakes can be spent on decor at the Christmas Stall, and players can skate the frozen sea to light up the Star Tree together."
+     "id": "Buka hadiah yang dijatuhkan Santa's sleigh dan cari bintang Natal baru di Yuletide Night. Starflakes bisa dipakai untuk dekorasi di Christmas Stall. Pemain juga bisa berseluncur di laut beku dan menyalakan Star Tree bersama-sama.",
+     "en": "Unwrap the presents Santa's sleigh drops and find new Christmas stars on Yuletide Night. Starflakes can be spent on decor at the Christmas Stall. Players can also skate the frozen sea and light up the Star Tree together."
     }
    }
   ],
@@ -4459,12 +4445,12 @@
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584786415730819133",
     "jenis": "update",
     "judul": {
-     "id": "Patch Notes Version 4.0: Homebound, Into Twilight, Scars and All",
-     "en": "Version 4.0 Patch Notes: Homebound, Into Twilight, Scars and All"
+     "id": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" sudah rilis",
+     "en": "Version 4.0 \"Homebound, Into Twilight, Scars and All\" is out"
     },
     "isi": {
-     "id": "Ringkasan konten Version 4.0 memuat Homebound, Into Twilight, dan Scars and All.",
-     "en": "The Version 4.0 summary covers Homebound, Into Twilight, and Scars and All."
+     "id": "Version 4.0 tersedia sejak 22 Desember 2026 pukul 03:00 UTC. Banner Phase 1 memuat Anna, Aemeath, dan Mornye, dan banner kolaborasi Cyberpunk dengan Lucy & Rebecca kembali.",
+     "en": "Version 4.0 has been available since 22 December 2026 at 03:00 UTC. The Phase 1 banner features Anna, Aemeath, and Mornye, and the Cyberpunk collab banner with Lucy & Rebecca returns."
     }
    },
    {
@@ -4538,8 +4524,8 @@
      "en": "Dreaming Upon the Moon Collab Resonator Convene"
     },
     "isi": {
-     "id": "Selama event, drop rate Lucy (bintang 5) serta Chixia, Mortefi, dan Lumi (bintang 4) dinaikkan. Event berlangsung hingga Version 4.0 Update, 1 Februari 2027 pukul 11:59 (server time).",
-     "en": "During the event, drop rates are boosted for 5-Star Resonator Lucy and 4-Star Resonators Chixia, Mortefi, and Lumi. The event lasts until the Version 4.0 Update, 1 February 2027 at 11:59 (server time)."
+     "id": "Selama event, drop rate Lucy (bintang 5) serta Chixia, Mortefi, dan Lumi (bintang 4) dinaikkan. Event mulai setelah Version 4.0 Update dan berakhir 1 Februari 2027 pukul 11:59 (server time).",
+     "en": "During the event, drop rates are boosted for 5-Star Resonator Lucy and 4-Star Resonators Chixia, Mortefi, and Lumi. The event starts after the Version 4.0 Update and ends on 1 February 2027 at 11:59 (server time)."
     }
    },
    {
