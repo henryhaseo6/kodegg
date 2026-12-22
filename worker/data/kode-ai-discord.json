@@ -1582,6 +1582,100 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1584947107100627197": {
+   "sidik": "59048a73c2ba",
+   "versi": 2,
+   "waktu": "2026-12-22T15:11:33.562Z",
+   "kode": [],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1584948936370819237": {
+   "sidik": "e5fe09537536",
+   "versi": 2,
+   "waktu": "2026-12-22T15:11:33.562Z",
+   "kode": [],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "releases": "bukan"
+   }
+  },
+  "1584950054953820323": {
+   "sidik": "77814cf8f9ff",
+   "versi": 2,
+   "waktu": "2026-12-22T15:11:33.562Z",
+   "kode": [
+    "VERFALLOPENTEST"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1584950224718405754": {
+   "sidik": "76fe7643deab",
+   "versi": 2,
+   "waktu": "2026-12-22T15:11:33.562Z",
+   "kode": [
+    "AURAFIXMONDAY",
+    "LOVEYAGUYS",
+    "KANESRIGHTABTDATDOE",
+    "SMALLDELAY",
+    "SUBSCRIBETOIAMILB",
+    "ANUBIS",
+    "FLOOR3NEW",
+    "LOVEUGUYS",
+    "FORTHECOM",
+    "ANUBISFIX",
+    "500CCU",
+    "400CCU",
+    "FADE",
+    "WHODECIDEDTHAT",
+    "WRATH",
+    "SUNSHINE"
+   ],
+   "hadiah": {
+    "aurafixmonday": "3x Drop Rate (25 Minutes)",
+    "loveyaguys": "15 Race & 15 Lineage Spins",
+    "kanesrightabtdatdoe": "30 Race, 15 Lineage & 3 Blessing Spins",
+    "smalldelay": "3x Drop Rate (30 Minutes)",
+    "subscribetoiamilb": "40 Race Spins",
+    "anubis": "3 Blessing Spins",
+    "floor3new": "3x Drop Rate (20 Minutes)",
+    "loveuguys": "5 Race & 5 Lineage Spins",
+    "forthecom": "5 Race & 5 Lineage Spins",
+    "anubisfix": "5 Race Spins, 5 Lineage Spins & 1 Blessing Spin",
+    "500ccu": "10 Race, 10 Lineage & 3 Blessing Spins",
+    "400ccu": "5 Race Spins",
+    "fade": "3x Drop Rate (1 Hour)",
+    "whodecidedthat": "2 Blessing Spins",
+    "wrath": "3 Blessing Spins",
+    "sunshine": "5 Race & 5 Lineage Spins"
+   },
+   "mati": [
+    "PLAT",
+    "MEGABOOST",
+    "FLOOR3SNEAKS",
+    "MOVIENIGHT"
+   ],
+   "ragu": [],
+   "tinjau": {
+    "floor3sneaks": "mati"
+   }
+  },
+  "1584950382910513375": {
+   "sidik": "6b059c23c78a",
+   "versi": 2,
+   "waktu": "2026-12-22T15:11:33.562Z",
+   "kode": [
+    "35KLIKES"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
   }
  }
 }
