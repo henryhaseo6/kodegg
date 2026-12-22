@@ -509,3 +509,25 @@ test("daftar kode berkolom tanggal: tiap kode dapat tanggalnya sendiri, yang ful
   assert.deepEqual(s.mati ?? [], []);
   assert.deepEqual(s.kode.map((k) => [k.code, k.endsAt]), [["WINTER26", null], ["FROST26", null]]);
 });
+
+test("batas waktu tanpa kata expires: \"1 DAY ONLY\", \"(3 Day Limit)\", \"Code Limit: 3 Days\"", () => {
+  const w = "2026-12-22T15:42:45.740Z", asal = "Shinobi Origins #codes";
+  const k = (t) => Object.fromEntries(kodeDariPengumuman(t, { asal, waktu: w }).kode.map((x) => [x.code, x.endsAt]));
+  const h = (n) => new Date(Date.parse(w) + n * 864e5).toISOString();
+  // Shinobi Origins, 22 Des 2026: berlaku untuk keempat kodenya, juga saat ditanya satu per satu (jalur kode dari AI).
+  const empat = "**9MVISITS - 35 SPINS AND 15 2X LUCK**\n**400KFAV - Reset Status**\n**50KLIKES - RESET SKILL TREE**\n**60KDC - 30 MINUTES 2X DROP AND XP**\n\n1 DAY ONLY.";
+  assert.deepEqual(k(empat), { "9MVISITS": h(1), "400KFAV": h(1), "50KLIKES": h(1), "60KDC": h(1) });
+  for (const c of ["9MVISITS", "400KFAV", "50KLIKES", "60KDC"]) assert.equal(tanggalBerlaku(empat, w, asal, [c]), h(1), c);
+  // Ascendia Online
+  assert.deepEqual(k("New Codes:\n\nSubscribeToiaMiLb (40 Race Spins; available for 3 days only)\nSmallDelay (3x Droprates; 30 minutes available for 3 days only)"), { SubscribeToiaMiLb: h(3), SmallDelay: h(3) });
+  assert.deepEqual(k("1 New Code: GoatedCommunity (25 Lineage Spins)\nCode Limit: 3 Days"), { GoatedCommunity: h(3) });
+  const beda = "Limited-Time Codes\nKELIKRBX — 3 Blessing Spins (3 Day Limit)\nSORRYFORRESTART — 2 Hours 3x Drop Rate (1 Day Limit)";
+  assert.deepEqual(k(beda), { KELIKRBX: h(3), SORRYFORRESTART: h(1) });
+  assert.equal(tanggalBerlaku(beda, w, asal, ["SORRYFORRESTART"]), h(1), "tanggal di baris kode lain bukan miliknya");
+  assert.deepEqual(k("Use code PURPLEMOON for ONE DAY ONLY"), { PURPLEMOON: h(1) });
+  // Tepat di bawah satu daftar: kode di daftar lain tak ikut berakhir.
+  assert.deepEqual(k("NEW CODES\nFOREVER10K - 10 Spins\n\nQUICK20K - 20 Spins\n2 days only"), { FOREVER10K: null, QUICK20K: h(2) });
+  // Yang berbatas waktu bukan kodenya.
+  for (const t of ["Use code `XMAS2026` for 50 Spins!\n\nLimited banner\n3 days only", "XMAS2026 - 2x Luck (30 minutes only)", "Use code XMAS2026 for 2 hours of 2x Luck", "Use code `XMAS2026` for 50 Spins!\nClover Rivals: limited banner, 15 days only", "Use code `XMAS2026` for 50 Spins!\n\nThe bundle is on sale for 1 week only", "XMAS2026 - 50 Spins\nIn-game for 36 hours only: Santa outfit"])
+    assert.deepEqual(k(t), { XMAS2026: null }, t);
+});
