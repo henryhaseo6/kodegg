@@ -286,6 +286,17 @@ export const PENGUMUMAN_MANUAL = [
     teks: "SETSAIL\nUNCHARTED\nMECHA", kode: [{ code: "SETSAIL" }, { code: "UNCHARTED" }, { code: "MECHA" }] },
   { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-12-17T14:28:09Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1583128675099091158", dariTeks: true,
     teks: "NEW CODES!\nWORLD10\n55KLIKES\nHAKIPACK", kode: [{ code: "WORLD10" }, { code: "55KLIKES" }, { code: "HAKIPACK" }] },
+  // STAY ALIVE — #announcements (ekspor pemilik situs 22 Des 2026). 13 Des: "All codes expire on December 31, 2026", tanpa jam. Kalimat itu
+  // berdiri di bawah tabel kode barunya, jadi batas itu juga dipakai untuk POOL, tapi POOL diberi `cek`. Empat titik di MORT....TY memang
+  // bagian kodenya (dipastikan pemilik situs 22 Des 2026), seperti titik di P.RABBIT.
+  { game: "stay-alive", platform: "roblox", waktu: "2026-11-06T12:58:47Z", server: "STAY ALIVE #announcements", url: "https://discord.com/channels/710812797025386516/1547251322674348163/1568248282914754622", dariTeks: true,
+    teks: "here is the first promo code: 500K", kode: [{ code: "500K" }] },
+  { game: "stay-alive", platform: "roblox", waktu: "2026-11-21T11:49:19Z", server: "STAY ALIVE #announcements", url: "https://discord.com/channels/710812797025386516/1547251322674348163/1573666620520534040", dariTeks: true,
+    teks: "NEW PROMOCODE\nA new promocode is available: POOL\nMake sure to redeem it!", kode: [{ code: "POOL", cek: true, endsAt: "2026-12-31T23:59:59Z" }] },
+  { game: "stay-alive", platform: "roblox", waktu: "2026-12-13T16:49:55Z", server: "STAY ALIVE #announcements", url: "https://discord.com/channels/710812797025386516/1547251322674348163/1581714799518027947", dariTeks: true,
+    teks: "NEW REDEEM CODES\nHUNTER: 350 Money\nP.RABBIT: 550 Money, 3 Bloxy, 3 Random Teleports\nMORT....TY: 350 Money\nIMPORTANT: All codes expire on December 31, 2026. Redeem them before they're gone!",
+    kode: [{ code: "HUNTER", reward: "350 Money", endsAt: "2026-12-31T23:59:59Z" }, { code: "P.RABBIT", reward: "550 Money, 3 Bloxy, 3 Random Teleports", endsAt: "2026-12-31T23:59:59Z" },
+      { code: "MORT....TY", reward: "350 Money", endsAt: "2026-12-31T23:59:59Z" }] },
   // SUPES — #announcements dan #updates (ekspor pemilik situs 22 Des 2026). Tak ada daftar kode aktif. Satu-satunya keterangan umur:
   // "it expires in a week" untuk 400LIKES (14 Des 16.20 UTC), jadi semua kode sampai 15 Des diberi `cek: true` (MUNGKIN HABIS).
   // Roblox Den juga sudah mencabut 1KINTHEHOOD dan THXFOR1KLIKES pada 19 Des, tapi masih menulis 400LIKES aktif pada 22 Des.
