@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk คนใต้เนทีฟ / Native Southerner. Bahan: channel codes-kode, news-berita, dan
 // update-pembaruan Discord resminya (teks aslinya disalin pemilik situs 19 Des 2026) serta wiki resmi
 // ns.hagame.gg (punya halaman Indonesia & Inggris: istilahnya dipakai apa adanya).
+// 22 Des 2026: update 21 dan 22 Des dari Discord resminya, angka Rebirth dari halaman /wiki/rebirth/ (dibaca hari itu).
 // Jam Thailand = WIB (UTC+7). Gambar & peta milik developer tak diunggah.
 
 export default {
@@ -16,7 +17,7 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-20T19:30:00Z",
+  diperbarui: "2026-12-22T12:41:00Z",
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
@@ -75,6 +76,26 @@ export default {
       ],
     },
     {
+      judul: { id: "Syarat, biaya, dan bonus tiap Rebirth", en: "Rebirth requirements, fees and bonuses" },
+      ket: { id: "Bonusnya berlaku untuk hasil jual ikan, kepiting, sayur, buah, dan karet, dan tidak ditumpuk. Angkanya sesudah syarat Rebirth 6 sampai 10 dipermudah pada 22 Desember 2026. Dari", en: "The bonus applies to sales of fish, crabs, vegetables, fruit and rubber, and does not stack. These are the numbers after Rebirths 6 to 10 were made easier on 22 December 2026. From the" },
+      tautan: { url: { id: "https://ns.hagame.gg/id/wiki/rebirth/", en: "https://ns.hagame.gg/en/wiki/rebirth/" }, id: "halaman Rebirth di wiki resminya", en: "Rebirth page on the official wiki" },
+      baris: [
+        { nama: { id: "Yang hilang", en: "What you lose" }, id: "Uangmu kembali ke ฿5,000 dan rakit ke Lv1. Joran, perangkap kepiting, ikan, dan barang yang belum dijual juga hilang, jadi jual dulu semuanya.", en: "Cash goes back to ฿5,000 and the raft to Lv1. Rods, crab traps, fish and unsold goods are lost too, so sell everything first." },
+        { nama: { id: "Yang tetap", en: "What you keep" }, id: "Buku ikan, buku perahu, dekorasi, kendaraan, gamepass, tiket sewa, dan kartu boost. Perahu tetap milikmu, tapi perahu Lv2 baru bisa dipakai lagi di rakit Lv4, dan perahu Lv3 serta Lv4 di rakit Lv5.", en: "Fish and boat logs, decor, vehicles, game passes, rental tickets and boost cards. You still own your boats, but the Lv2 boat needs a Lv4 raft again, and the Lv3 and Lv4 boats need a Lv5 raft." },
+        { nama: "Rebirth 1", id: "Rakit Lv5 dan ฿135,000. Lengkapi buku ikan pesisir, laut lepas, dan bakau. Bonus jual 2%, rakit bisa sampai Lv6.", en: "Lv5 raft and ฿135,000. Complete the fish log for the shore, open sea and mangroves. 2% sale bonus, rafts up to Lv6." },
+        { nama: "Rebirth 2", id: "Rakit Lv6, ฿225,000, dan jeda 24 jam. Lengkapi Rock Island dan catat 4 jenis kepiting. Bonus jual 4%.", en: "Lv6 raft, ฿225,000 and a 24-hour wait. Complete Rock Island and log all 4 crab species. 4% sale bonus." },
+        { nama: "Rebirth 3", id: "Rakit Lv7, ฿360,000, dan jeda 24 jam. Lengkapi Nail Island, lalu lepaskan Sawfish, Manta ray, dan Pufferfish masing-masing sekali. Bonus jual 6%.", en: "Lv7 raft, ฿360,000 and a 24-hour wait. Complete Nail Island, and release a Sawfish, a Manta ray and a Pufferfish once each. 6% sale bonus." },
+        { nama: "Rebirth 4", id: "Rakit Lv8, ฿540,000, dan jeda 24 jam. Lengkapi halaman laut dalam. Bonus jual 8%.", en: "Lv8 raft, ฿540,000 and a 24-hour wait. Complete the deep sea page. 8% sale bonus." },
+        { nama: "Rebirth 5", id: "Rakit Lv9, ฿675,000, dan jeda 24 jam. Catat 5 jenis ikan emas. Bonus jual 10%, dan rakit Lv10 sudah seluas Lv15: 120 ikan dan 18 petak kebun.", en: "Lv9 raft, ฿675,000 and a 24-hour wait. Log 5 gold species. 10% sale bonus, and a Lv10 raft already has as much room as Lv15: 120 fish and 18 planting spots." },
+        { nama: "Rebirth 6", id: "Rakit Lv10, ฿6,000,000, dan jeda 5 hari. Tangkap 2.000 ikan, termasuk 30 emas, 15 pelangi, dan 25 legenda ke atas. Bonus jual 13%.", en: "Lv10 raft, ฿6,000,000 and a 5-day wait. Catch 2,000 fish, with 30 gold, 15 rainbow and 25 legendary or higher. 13% sale bonus." },
+        { nama: "Rebirth 7", id: "Rakit Lv11, ฿10,000,000, dan jeda 7 hari. Tangkap 3.000 ikan, termasuk 30 emas, 25 pelangi, dan 35 legenda ke atas. Bonus jual 16%.", en: "Lv11 raft, ฿10,000,000 and a 7-day wait. Catch 3,000 fish, with 30 gold, 25 rainbow and 35 legendary or higher. 16% sale bonus." },
+        { nama: "Rebirth 8", id: "Rakit Lv12, ฿15,000,000, dan jeda 7 hari. Tangkap 4.000 ikan, termasuk 40 emas, 30 pelangi, dan 45 legenda ke atas. Bonus jual 19%.", en: "Lv12 raft, ฿15,000,000 and a 7-day wait. Catch 4,000 fish, with 40 gold, 30 rainbow and 45 legendary or higher. 19% sale bonus." },
+        { nama: "Rebirth 9", id: "Rakit Lv13, ฿20,000,000, dan jeda 7 hari. Tangkap 5.000 ikan, termasuk 50 emas, 40 pelangi, dan 55 legenda ke atas. Bonus jual 22%.", en: "Lv13 raft, ฿20,000,000 and a 7-day wait. Catch 5,000 fish, with 50 gold, 40 rainbow and 55 legendary or higher. 22% sale bonus." },
+        { nama: "Rebirth 10", id: "Rakit Lv14, ฿30,000,000, dan jeda 7 hari. Tangkap 6.000 ikan, termasuk 60 emas, 50 pelangi, dan 70 legenda ke atas. Bonus jual 25%, yang tertinggi sekarang.", en: "Lv14 raft, ฿30,000,000 and a 7-day wait. Catch 6,000 fish, with 60 gold, 50 rainbow and 70 legendary or higher. 25% sale bonus, the highest right now." },
+        { nama: { id: "Syarat lain di 6 sampai 10", en: "Also needed for 6 to 10" }, id: "Main 5 hari, minimal 45 menit per hari, ditambah panen, perangkap, ikan Pulau Lung Sin, dan buku perahu. Perahunya harus milikmu sendiri: pukat Lv3 sejak Rebirth 6 dan perahu cumi Lv4 sejak Rebirth 7. Tiket mancing otomatis ikut dihitung.", en: "Play on 5 days for at least 45 minutes each, plus harvests, traps, Lung Sin Island fish and the boat log. The boats must be your own: the Lv3 trawler from Rebirth 6 and the Lv4 squid boat from Rebirth 7. Auto-fishing tickets count." },
+      ],
+    },
+    {
       judul: { id: "Harga jual hasil kebun dan perangkap", en: "What orchard goods and traps sell for" },
       ket: { id: "Hasil kebun dijual ke Pengepul di pulau kecil sebelah barat, lewat jembatan. Ini harga normalnya per 20 Desember 2026, dan harga aslinya naik turun di tiap server. Warna emas dibayar 2 kali lipat, pelangi 4 kali lipat. Dari", en: "Orchard goods go to the buyer on the small island to the west, across the bridge. These are the normal prices as of 20 December 2026, and the real ones move with each server's market. Gold pays double and rainbow pays four times as much. From the" },
       tautan: { url: { id: "https://ns.hagame.gg/id/wiki/shops/", en: "https://ns.hagame.gg/en/wiki/shops/" }, id: "halaman toko di wiki resminya", en: "shop page on the official wiki" },
@@ -124,6 +145,19 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-21T22:23:00Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1584697956773142624", rincian: {
+        id: ["Rebirth 6 sampai 10: uang dan barang yang dibutuhkan berkurang di setiap tahap", "Tiket mancing otomatis: dihitung untuk ikan biasa, emas, pelangi, legendaris, dan ikan Pulau Lung Sin di dalam lingkaran pulau", "Buku Pulau Lung Sin: terisi juga saat mancing otomatis, termasuk Ikan Singa dan kawanan Kerapu Raksasa", "Ganti rugi: yang pernah mancing di Pulau Lung Sin sebelum update ini mendapat tiket mancing otomatis lewat surat di dalam game", "Buku Perahu 4: hewan yang tersangkut jaring lalu dilepas masuk ke buku pemilik perahu", "Yang diperbaiki: Ikan Singa yang tidak dihitung untuk rebirth, dan mobil yang tenggelam saat dinaiki di dekat rakit"],
+        en: ["Rebirths 6 to 10: less money and fewer items at every step", "Auto-fishing tickets: count for regular, gold, rainbow, legendary and Lung Sin Island fish inside the ring around the island", "Lung Sin Island book: auto fishing fills it too, including the Lionfish and the Giant Grouper school", "Apology: anyone who fished at Lung Sin Island before this update gets auto-fishing tickets by in-game mail", "Boat 4 book: creatures caught in the net and released go into the boat owner's book", "Fixed: Lionfish that did not count for rebirths, and cars sinking when you get in near the raft"] },
+      id: ["Update 22 Desember: Rebirth 6–10 dipermudah", "Developer mengakui syaratnya terlalu berat, jadi angkanya diturunkan beberapa jam sesudah dibuka. Tiket mancing otomatis sekarang ikut dihitung."],
+      en: ["22 December update: easier Rebirths 6–10", "The developer said the requirements were far too hard, so they were lowered a few hours after opening. Auto-fishing tickets now count too."] },
+    { waktu: "2026-12-21T15:43:00Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1584597251433693245", rincian: {
+        id: ["Rebirth 6 ke atas: butuh perahu jaring Lv3, perahu cumi Lv4, dan stempel buku perahu. Tugasnya dihitung mulai hari itu", "Rakit: bisa sampai Lv15, dengan rumah baru dan dekorasi rebirth", "Pulau Lung Sin: dibuka, dengan ikan spesial", "Ikan dilindungi: 5 jenis baru yang wajib dilepas", "Buku Ikan: tampilan baru", "Rakit dan perahu: lampu keramba gratis, lantai kayu di tepi keramba, dan peti baru di Perahu 3 dan 4", "Durian Emas: durian yang diambil orang bisa diambil kembali", "Yang diperbaiki: tidak bisa jalan setelah jatuh atau tabrakan, mobil penuh durian yang tidak bisa dibelah, dan tombol yang keluar dari layar ponsel"],
+        en: ["Rebirth 6 and up: needs your own Lv3 trawler, Lv4 squid boat and boat book stamps. Tasks count from that day", "Rafts: up to Lv15, with new houses and rebirth decor", "Lung Sin Island: open, with special fish", "Protected fish: 5 new kinds you have to release", "Fish book: a new look", "Rafts and boats: free cage lights, a wooden deck by the cages, and new crates on Boat 3 and Boat 4", "Golden Durian: take back a durian someone grabbed", "Fixed: not being able to walk after a fall or crash, full durian cars that could not be cut, and buttons off phone screens"] },
+      id: ["Update 21 Desember: Rebirth 6–10 dibuka", "Rakit sekarang bisa sampai Lv15, dan Pulau Lung Sin dibuka."],
+      en: ["21 December update: Rebirths 6–10 open", "Rafts now go up to Lv15, and Lung Sin Island is open."] },
+    { waktu: "2026-12-20T19:20:00Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1571175711040077875/1584289526786949170",
+      id: ["Kotak Natal dari misi harian", "Selesaikan 3 misi harian untuk menebus 2 Kotak Natal gratis. Kotak lama bisa ditukar dengan yang baru pada 25 Desember, atau dibuka setelah event berakhir."],
+      en: ["Christmas Boxes from daily quests", "Complete 3 daily quests to redeem 2 free Christmas Boxes. Old boxes can be swapped for new ones on 25 December, or opened after the event."] },
     { waktu: "2026-12-20T16:02:00Z", kode: ["HBDFISH"], url: "https://discord.com/channels/1570993525959565333/1576843229330935899/1584239610941153432",
       id: ["Kode HBDFISH dan Angkot", "Memberi sewa Angkot 2 hari, untuk 100.000 pemain pertama. Kalau Angkotmu tidak ada sesudah server restart, panggil lagi dari tempat parkir motor di rakitmu."],
       en: ["The HBDFISH code and the Angkot", "It gives a 2-day Angkot rental to the first 100,000 players. If your Angkot was missing after the server restart, call it again from the motorbike parking spot on your raft."] },
