@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T03:13:53.379Z",
+ "updatedAt": "2026-12-22T03:21:39.341Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2997,7 +2997,7 @@
   ],
   "r1999": [
    {
-    "id": "1584770028991942789",
+    "id": "1584770770561933317",
     "waktu": "2026-12-22T03:00:59.356Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1584767683709243413",
     "jenis": "event",
@@ -3007,8 +3007,8 @@
      "en": "A Snowflake Like No Other"
     },
     "isi": {
-     "id": "Event [A Snowflake Like No Other] berlaku dari 24 Desember 2026 pukul 05:00 sampai 7 Januari 2027 pukul 04:59 (UTC-5), dengan berbagai hadiah.",
-     "en": "The [A Snowflake Like No Other] event runs from 24 December 2026 at 05:00 until 7 January 2027 at 04:59 (UTC-5), with various rewards."
+     "id": "Event ini berlaku dari 24 Desember 2026 pukul 05:00 sampai 7 Januari 2027 pukul 04:59 (UTC-5), dengan berbagai hadiah untuk peserta.",
+     "en": "The event runs from 24 December 2026 at 05:00 until 7 January 2027 at 04:59 (UTC-5), with various rewards for participants."
     }
    },
    {
@@ -3120,6 +3120,36 @@
    }
   ],
   "ragdoll-soccer": [
+   {
+    "id": "1584769481601712169",
+    "waktu": "2026-12-22T01:57:53.359Z",
+    "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1584751804086882326",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan performa dan bug",
+     "en": "Performance and bug fixes"
+    },
+    "isi": {
+     "id": "Low performance mode makin ringan dan ada \"potato\" mode, performa 8v8 dioptimalkan di semua performance setting.",
+     "en": "Low performance mode is lighter and a \"potato\" mode was added, and 8v8 performance was optimized across all performance settings."
+    },
+    "rincian": {
+     "id": [
+      "Performa: low performance mode lebih ringan, ditambah \"potato\" mode",
+      "8v8: performa dioptimalkan di semua performance setting",
+      "Dribbling: bug bola hilang acak saat dribble diperbaiki, tapi masih bisa terjadi saat memakai skill move dan sedang diselidiki",
+      "Shop: item tidak lagi buram di HP",
+      "Pack: item di dalam pack bisa diperiksa dengan mengkliknya"
+     ],
+     "en": [
+      "Performance: low performance mode is lighter, plus a new \"potato\" mode",
+      "8v8: performance optimized across all performance settings",
+      "Dribbling: fixed a glitch where you randomly lost the ball, though it may still happen with skill moves and is being investigated",
+      "Shop: items are no longer blurry on mobile",
+      "Packs: you can inspect items in packs by clicking on them"
+     ]
+    }
+   },
    {
     "id": "1583559709741460716",
     "waktu": "2026-12-18T19:00:55.919Z",
@@ -5052,6 +5082,11 @@
   "1584769158321668214": "a3667ee06898",
   "1584768823960019077": "a8f74e3ca638",
   "1584768894852272319": "0eab6e41b065",
-  "1583854091485584769": "8687fa52a5ef"
+  "1583854091485584769": "8687fa52a5ef",
+  "1584771764439875650": "8184118a7a67",
+  "1584770770561933317": "9aaa37097aab",
+  "1584769481601712169": "ff3c49cc616c",
+  "1584769616750845957": "9bbfaa99305c",
+  "1584769686459912323": "375f56e29b01"
  }
 }
