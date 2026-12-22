@@ -1,78 +1,35 @@
 {
-  "generatedAt": "2026-12-22T18:53:14.037Z",
+  "generatedAt": "2026-12-22T19:15:46.893Z",
   "codes": [],
   "bulkGames": [
     {
-      "game": "dig-the-desert",
-      "count": 5,
-      "fresh": [
-        {
-          "code": "BONECANYON",
-          "reward": "300 Points, x2 Dig 60min"
-        },
-        {
-          "code": "1MVISITS",
-          "reward": "250 Points, x2 Dig 60min"
-        },
-        {
-          "code": "5KLIKES",
-          "reward": "150 Points, x2 Dig 30min"
-        },
-        {
-          "code": "NORTHPOLE",
-          "reward": "200 Points, x2 Dig 30min"
-        },
-        {
-          "code": "WELCOME",
-          "reward": "10 Points, x2 Cash 15min"
-        }
-      ]
-    },
-    {
-      "game": "my-pho-restaurant",
-      "count": 3,
-      "fresh": [
-        {
-          "code": "BOOST",
-          "reward": "Boost Potion: 2x Cash, 2x Staff and 2x XP for 10 min"
-        },
-        {
-          "code": "MEKONG",
-          "reward": "+$600"
-        },
-        {
-          "code": "UPDATE4",
-          "reward": "2x XP for 15 min"
-        }
-      ]
-    },
-    {
-      "game": "track-and-field-dreams",
-      "count": 3,
-      "fresh": [
-        {
-          "code": "5kdisc",
-          "reward": "5k Cash, 25k EXP"
-        },
-        {
-          "code": "College",
-          "reward": "30k EXP + Luck Roll"
-        },
-        {
-          "code": "1MVisits",
-          "reward": "10k Cash + Lucky Rolls x2"
-        }
-      ]
-    },
-    {
-      "game": "supernations",
+      "game": "roll-for-cars",
       "count": 1,
       "fresh": [
         {
-          "code": "WATER",
-          "reward": "+10 Gene Rerolls"
+          "code": "AUTOMERGE",
+          "reward": "2x Garage 20 Min"
         }
       ]
+    },
+    {
+      "game": "basketball-duels",
+      "count": 2,
+      "fresh": [
+        {
+          "code": "DECEMBERUPD",
+          "reward": "Lucky Spin"
+        },
+        {
+          "code": "HAPPYHOLIDAYZZZ",
+          "reward": "125 Tickets"
+        }
+      ]
+    },
+    {
+      "game": "bear",
+      "count": 5,
+      "fresh": []
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T19:07:01.675Z",
+ "updatedAt": "2026-12-22T19:20:30.667Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -366,6 +366,14 @@
     "judul": "Big Update ?",
     "mulai": "2026-12-26T16:00:45.583Z",
     "akhir": "2026-12-26T16:45:45.583Z"
+   }
+  ],
+  "anime-champions-x": [
+   {
+    "id": "2201719312776036978",
+    "judul": "Holiday Update 2",
+    "mulai": "2026-12-24T12:00:00.000Z",
+    "akhir": "2026-12-25T12:00:00.000Z"
    }
   ],
   "anime-dimensions": [
@@ -1091,9 +1099,15 @@
    },
    {
     "id": "3022711051530666597",
-    "judul": "XMAS",
+    "judul": "CHRISTMAS UPDATE",
     "mulai": "2026-12-25T13:00:44.763Z",
-    "akhir": "2026-12-30T15:00:44.763Z"
+    "akhir": "2026-12-29T15:00:44.763Z"
+   },
+   {
+    "id": "170642369557955122",
+    "judul": "Christmas Admin Abuse #3",
+    "mulai": "2026-12-26T13:00:51.449Z",
+    "akhir": "2026-12-26T14:00:51.449Z"
    }
   ],
   "climb-and-jump-tower": [
