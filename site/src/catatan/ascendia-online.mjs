@@ -19,16 +19,16 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-22T15:19:00Z",
+  diperbarui: "2026-12-22T15:33:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
-      sampai: "2026-12-23T03:37:00Z",
-      id: ["LOVEYAGUYS dan AURAFIXMONDAY berakhir 23 Desember, 10.37 WIB", "LOVEYAGUYS memberi 15 Race Spins dan 15 Lineage Spins, AURAFIXMONDAY memberi 3x drops selama 25 menit. Jumlah pemakainya tidak dibatasi."],
-      en: ["LOVEYAGUYS and AURAFIXMONDAY end on 23 December, 03:37 UTC", "LOVEYAGUYS gives 15 Race Spins and 15 Lineage Spins, and AURAFIXMONDAY gives 3x drops for 25 minutes. Neither has a limit on how many players can use it."],
+      sampai: "2026-12-23T03:38:00Z",
+      id: ["AURAFIXMONDAY dan LOVEYAGUYS berakhir 23 Desember", "AURAFIXMONDAY memberi drop rate 3x selama 25 menit, sampai sekitar 09.38 WIB. LOVEYAGUYS memberi 15 Race Spins dan 15 Lineage Spins, sampai sekitar 10.38 WIB. Jumlah pemakainya tidak dibatasi."],
+      en: ["AURAFIXMONDAY and LOVEYAGUYS end on 23 December", "AURAFIXMONDAY gives a 3x drop rate for 25 minutes, until about 02:38 UTC. LOVEYAGUYS gives 15 Race Spins and 15 Lineage Spins, until about 03:38 UTC. Neither has a limit on how many players can use it."],
     },
     {
       sampai: "2026-12-22T23:38:00Z",
@@ -41,19 +41,19 @@ export default {
       en: ["More codes promised for 23 December", "After sharing new codes on 22 December, the developer wrote that more would come the next day."],
     },
     {
-      sampai: "2026-12-25T13:12:27Z",
-      id: ["SubscribeToiaMiLb dan SmallDelay berakhir 25 Desember, 20.12 WIB", "SubscribeToiaMiLb memberi 40 Race Spins, dan SmallDelay memberi drop rate 3x selama 30 menit. Keduanya cuma berlaku 3 hari."],
-      en: ["SubscribeToiaMiLb and SmallDelay end on 25 December, 13:12 UTC", "SubscribeToiaMiLb gives 40 Race Spins, and SmallDelay gives a 3x drop rate for 30 minutes. Both only last 3 days."],
+      sampai: "2026-12-24T14:38:00Z",
+      id: ["Tiga kode berakhir sekitar 24 Desember, 21.38 WIB", "KANESRIGHTABTDATDOE, SubscribeToiaMiLb, dan SmallDelay. KANESRIGHTABTDATDOE adalah kode yang dijanjikan karena Hades extension molor. Developer menulis tanggalnya cuma perkiraan dan kodenya bisa mati lebih cepat, jadi pakai secepatnya."],
+      en: ["Three codes end around 24 December, 14:38 UTC", "KANESRIGHTABTDATDOE, SubscribeToiaMiLb and SmallDelay. KANESRIGHTABTDATDOE is the code promised for the Hades extension delay. The developer says the dates are estimates and codes may end sooner, so use them early."],
     },
     {
-      sampai: "2026-12-25T13:24:09Z",
-      id: ["KANESRIGHTABTDATDOE berakhir 25 Desember, 20.24 WIB", "Ini kode yang dijanjikan karena Hades extension molor: 30 Race Spins, 15 Lineage Spins, dan 3 Blessing Spins."],
-      en: ["KANESRIGHTABTDATDOE ends on 25 December, 13:24 UTC", "This is the code promised for the Hades extension delay: 30 Race Spins, 15 Lineage Spins and 3 Blessing Spins."],
+      sampai: "2026-12-26T14:38:00Z",
+      id: ["ANUBIS dan FLOOR3NEW berakhir sekitar 26 Desember, 21.38 WIB", "ANUBIS memberi 3 Blessing Spins, dan FLOOR3NEW memberi drop rate 3x selama 20 menit."],
+      en: ["ANUBIS and FLOOR3NEW end around 26 December, 14:38 UTC", "ANUBIS gives 3 Blessing Spins, and FLOOR3NEW gives a 3x drop rate for 20 minutes."],
     },
     {
-      sampai: "2026-12-29T13:29:12Z",
-      id: ["ANUBISFIX berakhir 29 Desember, 20.29 WIB", "Memberi 5 Race Spins, 5 Lineage Spins, dan 1 Blessing Spin. Dibagikan bersama perbaikan Anubis Death dan Sun Collar."],
-      en: ["ANUBISFIX ends on 29 December, 13:29 UTC", "Gives 5 Race Spins, 5 Lineage Spins and 1 Blessing Spin. It came with the fixes to Anubis Death and Sun Collar."],
+      sampai: "2026-12-28T14:38:00Z",
+      id: ["Kode berikutnya berakhir 27 dan 28 Desember, sekitar 21.38 WIB", "LOVEUGUYS dan FORTHECOM sampai 27 Desember, lalu ANUBISFIX sampai 28 Desember."],
+      en: ["The next codes end on 27 and 28 December, around 14:38 UTC", "LOVEUGUYS and FORTHECOM last until 27 December, and ANUBISFIX until 28 December."],
     },
   ],
   ejaan: [
@@ -67,8 +67,8 @@ export default {
     { kode: "FADE", id: "semuanya huruf besar", en: "all capitals" },
   ],
   ditolak: {
-    id: "Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 sampai 3 hari, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
-    en: "Codes go in Settings, then Codes. Some only last 1 to 3 days, and the ones shared at Discord events are limited to 500 uses.",
+    id: "Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 hari sampai seminggu, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
+    en: "Codes go in Settings, then Codes. Some only last from a day to a week, and the ones shared at Discord events are limited to 500 uses.",
   },
   tier: {
     judul: { id: "Race, Lineage, dan Blessing terbaik", en: "Best Races, Lineages and Blessings" },
@@ -335,8 +335,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Simpan kode drop rate untuk saat grinding", "FADE dan Rework memberi drop rate 3x selama 1 jam, SmallDelay 30 menit, AURAFIXMONDAY 25 menit, dan FLOOR3NEW 20 menit. Akhir pekan juga ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. Pengecualiannya AURAFIXMONDAY dan SmallDelay, yang berakhir 23 dan 25 Desember, sebelum akhir pekan."],
-      en: ["Save drop rate codes for a grind", "FADE and Rework give a 3x drop rate for 1 hour, SmallDelay for 30 minutes, AURAFIXMONDAY for 25 and FLOOR3NEW for 20. Weekends also have 2x luck for everyone, so Saturday or Sunday is the best time to use them. The exceptions are AURAFIXMONDAY and SmallDelay, which end on 23 and 25 December, before the weekend."],
+      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. Kode drop rate lain jangan ditunda: AURAFIXMONDAY (25 menit) berakhir 23 Desember, SmallDelay (30 menit) 24 Desember, dan FLOOR3NEW (20 menit) 26 Desember."],
+      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. Don't wait with the other drop rate codes: AURAFIXMONDAY (25 minutes) ends on 23 December, SmallDelay (30 minutes) on 24 December and FLOOR3NEW (20 minutes) on 26 December."],
     },
     {
       soal: "update",

@@ -491,3 +491,21 @@ test("stempel Discord gaya baru <t:…:s> dibaca sebagai masa berlaku (Roll for 
   const { kode } = kodeDariPengumuman(teks, { asal: "Roll for Cars #codes", waktu: "2026-12-21T19:52:08Z" });
   assert.deepEqual(kode.map((k) => [k.code, k.endsAt]), [["10KMEMBERS", "2026-12-28T18:30:00.000Z"], ["ADVENT22", "2026-12-28T18:30:00.000Z"]]);
 });
+
+test("daftar kode berkolom tanggal: tiap kode dapat tanggalnya sendiri, yang fully claimed dibaca mati (Ascendia Online, 22 Des 2026)", () => {
+  const teks = [
+    "### 🟢・Limited-Time Codes", "-# **Dates are estimated. Codes may expire before the end of the day.**", "",
+    "**`SMALLDELAY`** | <t:1798123080:D> | <t:1798123080:R>", "- 3x Drop Rate (30 Minutes)", "",
+    "**`ANUBISFIX`** | <t:1798468680:D> | <t:1798468680:R>", "- 5 Race Spins, 5 Lineage Spins & 1 Blessing Spin",
+    "### 🟢・No Expiration", "", "**`500CCU`** | No expiration", "- 10 Race, 10 Lineage & 3 Blessing Spins",
+    "### 🟠・Fully Claimed", "", "**`MEGABOOST`** | 400/400 claimed", "- 3x Drop Rate & 3x Marks (1 Hour)", "",
+    "**`MOVIENIGHT`** | 500/500 claimed", "- 3x Drop Rate (1 Hour)", "-# Last updated <t:1797951253:f>",
+  ].join("\n");
+  const r = kodeDariPengumuman(teks, { waktu: "2026-12-22T14:54:13Z" });
+  assert.deepEqual(r.kode.map((k) => [k.code, k.endsAt]), [["SMALLDELAY", "2026-12-24T14:38:00.000Z"], ["ANUBISFIX", "2026-12-28T14:38:00.000Z"], ["500CCU", null]]);
+  assert.deepEqual(r.mati, ["MEGABOOST", "MOVIENIGHT"]);
+  // Kuota yang belum penuh tetap hidup, dan dua waktu yang berbeda (mulai | selesai) tak ditebak.
+  const s = kodeDariPengumuman("Active codes\n**`WINTER26`** | 12/500 claimed\n**`FROST26`** | <t:1798123080:D> | <t:1798468680:D>", { waktu: "2026-12-22T14:54:13Z" });
+  assert.deepEqual(s.mati ?? [], []);
+  assert.deepEqual(s.kode.map((k) => [k.code, k.endsAt]), [["WINTER26", null], ["FROST26", null]]);
+});

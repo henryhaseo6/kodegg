@@ -205,12 +205,19 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   const berhadiah = (k) => (!ai.hadiah || k.dariGambar || (!A.has(kunci(k.code)) && !(kunci(k.code) in ai.hadiah)) ? k : { ...k, reward: hadiahAi(k.code) });
   // Kode yang tak dikenal aturan: masa berlakunya dibaca dari teksnya, sama seperti entri manual.
   const dariAi = (k) => berhadiah({ code: k, reward: null, endsAt: teks === null ? null : tanggalBerlaku(teks, p.waktu, p.channelAsal ?? p.server ?? "", [k]) });
-  const kode = [], ragu = [];
+  const kode = [], ragu = [], mati = [];
   for (const k of p.kode ?? []) {
+    // AI membacanya sebagai kode mati: kode yang sudah kita catat pun ditinjau dulu. Daftar kode Ascendia Online
+    // (22 Des 2026) menulis MEGABOOST "400/400 claimed", tapi karena kodenya sudah ada di arsip, ia tayang lagi sebagai aktif.
+    if (M.has(kunci(k.code)) && !A.has(kunci(k.code)) && !k.dariGambar && !p.yakin && T[kunci(k.code)] !== "kode") {
+      if (T[kunci(k.code)] === "mati") mati.push(k.code);
+      else if (T[kunci(k.code)] !== "bukan") ragu.push({ code: k.code, beda: true, alasan: "aturan membacanya sebagai kode aktif, tapi AI membacanya sebagai kode yang sudah mati" });
+      continue;
+    }
     // Dibenarkan pemilik situs (balasan "kode"), dari gambar, atau cuma tertulis di tautan penukaran resmi (gift?code=…): AI tak menilainya.
     if (A.has(kunci(k.code)) || tahu(k.code) || k.dariGambar || p.yakin || (teks !== null && !tertulis(teks, k.code)) || T[kunci(k.code)] === "kode") kode.push(berhadiah(k));
     else if (["bukan", "mati"].includes(T[kunci(k.code)])) continue; // dua pembacaan AI sepakat: bukan kode yang bisa dipakai
-    else ragu.push({ code: k.code, beda: true, alasan: M.has(kunci(k.code)) ? "aturan membacanya sebagai kode aktif, tapi AI membacanya sebagai kode yang sudah mati" : R.has(kunci(k.code)) ? "aturan membacanya sebagai kode, tapi AI ragu" : "aturan membacanya sebagai kode, tapi menurut AI bukan kode" });
+    else ragu.push({ code: k.code, beda: true, alasan: R.has(kunci(k.code)) ? "aturan membacanya sebagai kode, tapi AI ragu" : "aturan membacanya sebagai kode, tapi menurut AI bukan kode" });
   }
   const ada = new Set([...kode, ...ragu, ...(p.kode ?? [])].map((k) => kunci(k.code)));
   for (const r of p.ragu ?? []) {
@@ -229,5 +236,5 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
     else if (!["bukan", "mati"].includes(T[kunci(k)])) ragu.push({ code: k, beda: true, alasan: "AI membacanya sebagai kode, tapi aturan tidak" });
   }
   const { ragu: _, ...q } = p;
-  return { ...q, kode, ...(ragu.length ? { ragu } : {}), ai: true };
+  return { ...q, kode, ...(ragu.length ? { ragu } : {}), ...(mati.length ? { kodeMati: [...new Set([...(p.kodeMati ?? []), ...mati])] } : {}), ai: true };
 }
