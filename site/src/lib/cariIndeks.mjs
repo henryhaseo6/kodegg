@@ -10,6 +10,7 @@ import { loadCatalog } from "./catalog.mjs";
 import { loadCodes } from "./codes.mjs";
 import { loadRobloxCatalog, readRobloxActive, kodeDeskripsiPerGame } from "./roblox.mjs";
 import { aliasGame } from "./cari.mjs";
+import { judulIndonesia } from "./namaId.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 
 /** Versi indeks = waktu build (sama untuk semua halaman dalam satu build). */
@@ -25,13 +26,14 @@ export function dataCari() {
 }
 
 async function bangun() {
-  const [cat, codes, rbx, rbxActive] = await Promise.all([loadCatalog(), loadCodes(), loadRobloxCatalog(), readRobloxActive()]);
+  const [cat, codes, rbx, rbxActive, namaId] = await Promise.all([loadCatalog(), loadCodes(), loadRobloxCatalog(), readRobloxActive(), judulIndonesia()]);
 
   const aktif = {};
   for (const c of codes.active) if (c.game) aktif[c.game] = (aktif[c.game] ?? 0) + 1;
 
   // Entri: t = m(obile)/r(oblox), n = nama, s = path tanpa /{lang}/, i = ikon,
-  // c = jumlah kode aktif, p = pemain (popularitas), a = alias tambahan.
+  // c = jumlah kode aktif, p = pemain (popularitas), a = alias tambahan,
+  // d = judul Indonesia di Roblox (hanya bila beda dari nama aslinya).
   const game = [];
   const urutan = new Map(); // "m:gi" / "r:123" → indeks di `game`
   for (const g of cat.games.filter((x) => x.hasCodes)) {
@@ -41,7 +43,7 @@ async function bangun() {
   // Game yang sudah HILANG dari Roblox tak ditawarkan (sama dengan hub Roblox).
   for (const g of rbx.filter((x) => !x.hilang)) {
     urutan.set(`r:${g.id}`, game.length);
-    game.push({ t: "r", n: g.name, s: `roblox/${g.slug}/`, i: g.icon, c: g.activeCount, p: g.players });
+    game.push({ t: "r", n: g.name, s: `roblox/${g.slug}/`, i: g.icon, c: g.activeCount, p: g.players, ...(namaId[g.id] ? { d: namaId[g.id] } : {}) });
   }
 
   // Kode: [kode, indeks game, 1 = aktif / 0 = arsip]. Arsip Roblox (puluhan

@@ -105,12 +105,13 @@ const id = lang === "id";
   const esc = (s: unknown) =>
     String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c] as string);
 
-  function htmlGame(g: Game) {
+  // d = judul Indonesia di Roblox, bila itu yang cocok ("warisan tr" → TR Legacy).
+  function htmlGame(g: Game, d = "") {
     const rb = g.t === "r";
     return (
       `<span class="kc-ic">${g.i ? `<img src="${esc(g.i)}" alt="" width="28" height="28" loading="lazy" decoding="async">` : ""}</span>` +
       `<span class="kc-tx"><span class="kc-nm">${esc(g.n)}</span>` +
-      `<span class="kc-n${g.c ? "" : " nol"}">${esc(T.nKode(g.c))}</span></span>` +
+      `<span class="kc-n${g.c ? "" : " nol"}">${d ? `${esc(d)} · ` : ""}${esc(T.nKode(g.c))}</span></span>` +
       `<span class="kc-tag${rb ? " rb" : ""}">${rb ? "ROBLOX" : "MOBILE"}</span>`
     );
   }
@@ -212,7 +213,7 @@ const id = lang === "id";
       }
       if (hg.length) {
         h += `<div class="kc-lb">${T.game}</div>`;
-        h += hg.map(({ g }) => `<a class="kc-opt" role="option" href="${esc(urlGame(g))}">${htmlGame(g as Game)}</a>`).join("");
+        h += hg.map(({ g, d }) => `<a class="kc-opt" role="option" href="${esc(urlGame(g))}">${htmlGame(g as Game, d)}</a>`).join("");
       }
       if (!hk.length && !hg.length) h += `<div class="kc-info">${esc(core.miripKode(mentah) ? T.kodeTak : T.kosong)}</div>`;
       clearTimeout(tKosong);
@@ -407,6 +408,9 @@ const id = lang === "id";
   .kc-n {
     font-size: 11px;
     color: var(--muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .kc-n.nol {
     color: var(--faint);
