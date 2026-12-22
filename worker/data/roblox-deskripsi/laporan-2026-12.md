@@ -3801,3 +3801,27 @@ Kode:
 - BARU · **FLOOR13** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - BARU · **TEEPEED** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-22 17:26 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 3 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **2.5KLIKES** · Draw to Score! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Draw to Score! · 2147 pemain · [deskripsi](https://www.roblox.com/games/79977242861563/)
+Versi 2026-12-22 17:22 UTC · berubah +2/−2 baris
+  + `NEW CODE AT 3000 LIKES! 💥`
+  + `USE CODE ”2.5KLIKES” & ”UPDATE2” FOR FREE LUCKY SPINS!`
+  − `NEW CODE AT 2500 LIKES! 💥`
+  − `USE CODE ”2KLIKES” & ”UPDATE2” FOR FREE LUCKY SPINS!`
+Kode:
+- BARU · **2.5KLIKES** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE2** — hadiah: FREE LUCKY SPINS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: NEW CODE AT 3000 LIKES adalah target like, bukan kode. Hadiah FREE LUCKY SPINS berlaku untuk kedua kode dan disalin untuk masing-masing.
+
+### Tukang Parkir Simulator · 1849 pemain · [deskripsi](https://www.roblox.com/games/106431382581460/)
+Versi 2026-12-22 17:22 UTC · berubah +1/−1 baris
+  + `Parking Attendant Simulator (Tukang Parkir Simulator) is set in the busy streets of an Indonesian city.`
+  − `Tukang Parkir Simulator is a parking attendant simulator set in the busy streets of an Indonesian city.`
+Kode:
+- **PARKIRLIAR** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

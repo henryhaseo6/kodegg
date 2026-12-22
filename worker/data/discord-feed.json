@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T17:01:27.225Z",
+ "updatedAt": "2026-12-22T17:22:11.868Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,11 +29,11 @@
   "1583710403215630387": "1584905531657822309",
   "1583839939781599292": "1584948936370819237",
   "1584088213268594859": "1584954834916737229",
-  "1584114733475438642": "1584977420405182624",
+  "1584114733475438642": "1584982041160589413",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584895630646579312",
   "1584636479571886150": "1584951430702174268",
-  "1584951581517021235": "1584978647515799756"
+  "1584951581517021235": "1584980106353316096"
  },
  "pesan": [
   {
@@ -9606,7 +9606,14 @@
    "server": "AFK Arena",
    "url": "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
    "channelAsal": "AFK Arena #gift-code",
-   "kode": [],
+   "kode": [
+    {
+     "code": "afkxdanmachigo",
+     "reward": null,
+     "endsAt": null,
+     "game": "afkac"
+    }
+   ],
    "gambar": 1,
    "kanal": "1583047144301006979",
    "kandidat": [],
@@ -9832,6 +9839,36 @@
    "platform": "mobile",
    "server": "NIKKE #events",
    "kandidat": []
+  },
+  {
+   "id": "1584980106353316096",
+   "waktu": "2026-12-22T17:05:04.861000+00:00",
+   "jenis": "follow",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE #cd-keys",
+   "kandidat": []
+  },
+  {
+   "id": "1584982041160589413",
+   "waktu": "2026-12-22T17:11:33.493Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584981736394326057",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "UPDATE2POINT7",
+     "reward": "2x cash 10 Mins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "New code **UPDATE2POINT7** - 2x cash 10 Mins @everyone",
+   "ai": true
   }
  ]
 }
