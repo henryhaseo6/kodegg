@@ -513,6 +513,22 @@ test("Blade Odyssey: tiga kode resmi, dua masih aktif, gambarnya ada, dan angkan
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
+test("SUPES: sembilan kode resmi, yang lewat seminggu diragukan, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const c = catatanGame("supes"), manual = pesanManual().filter((p) => p.game === "supes"), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(resmi.length, 9);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T09:00:00Z"), manual }).aktif.get("supes");
+  assert.deepEqual(aktif.filter((k) => !k.cekKuota).map((k) => k.code).sort(), ["2500LIKES", "7000LIKES", "CHRISTMAS", "ROKA"]);
+  for (const u of [...c.update, ...c.mendatang]) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+  c.tabel[0].data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(c.tabel[0].data.id[i][k]), n(x), x)));
+});
+
 test("Mobile Legends: season urut, peringkat hero berurutan dan berpotret, dan angkanya sama di dua bahasa", async () => {
   const { existsSync, readdirSync } = await import("node:fs"), { BAN, MENANG, potret, SEASON } = await import("../src/catatan/mlbb.mjs");
   const c = catatanGame("mlbb"), ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
