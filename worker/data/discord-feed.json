@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:22:21.117Z",
+ "updatedAt": "2026-12-22T15:52:35.209Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,8 +28,8 @@
   "1583708059933614231": "1584740936574050340",
   "1583710403215630387": "1584905531657822309",
   "1583839939781599292": "1584948936370819237",
-  "1584088213268594859": "1584788493291229205",
-  "1584114733475438642": "1584950382910513375",
+  "1584088213268594859": "1584954834916737229",
+  "1584114733475438642": "1584959745926627481",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584895630646579312",
   "1584636479571886150": "1584951430702174268",
@@ -8708,13 +8708,7 @@
    "server": "Ascendia Online",
    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584924460077809819",
    "channelAsal": "Ascendia Online #announcements",
-   "kode": [
-    {
-     "code": "KANESRIGHTABTDATDOE",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -8890,13 +8884,7 @@
    "server": "Ascendia Online",
    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584925772227809373",
    "channelAsal": "Ascendia Online #announcements",
-   "kode": [
-    {
-     "code": "ANUBISFIX",
-     "reward": "5 race spins + 5 lineage spins + 1 blessing spin",
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -9081,7 +9069,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1167102752600522&set=a.244977714813035&type=3 It’s the winter solstice—the shortest day and longest night of the year! ❄️🌙 Chiefs, how would you It’s the winter solstice—the shortest day and longest n",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1584940322541150239",
@@ -9234,52 +9223,52 @@
     {
      "code": "AURAFIXMONDAY",
      "reward": "3x Drop Rate (25 Minutes)",
-     "endsAt": null
+     "endsAt": "2026-12-23T02:38:00.000Z"
     },
     {
      "code": "LOVEYAGUYS",
      "reward": "15 Race & 15 Lineage Spins",
-     "endsAt": null
+     "endsAt": "2026-12-23T03:38:00.000Z"
     },
     {
      "code": "KANESRIGHTABTDATDOE",
      "reward": "30 Race, 15 Lineage & 3 Blessing Spins",
-     "endsAt": null
+     "endsAt": "2026-12-24T14:38:00.000Z"
     },
     {
      "code": "SMALLDELAY",
      "reward": "3x Drop Rate (30 Minutes)",
-     "endsAt": null
+     "endsAt": "2026-12-24T14:38:00.000Z"
     },
     {
      "code": "SUBSCRIBETOIAMILB",
      "reward": "40 Race Spins",
-     "endsAt": null
+     "endsAt": "2026-12-24T14:38:00.000Z"
     },
     {
      "code": "ANUBIS",
      "reward": "3 Blessing Spins",
-     "endsAt": null
+     "endsAt": "2026-12-26T14:38:00.000Z"
     },
     {
      "code": "FLOOR3NEW",
      "reward": "3x Drop Rate (20 Minutes)",
-     "endsAt": null
+     "endsAt": "2026-12-26T14:38:00.000Z"
     },
     {
      "code": "LOVEUGUYS",
      "reward": "5 Race & 5 Lineage Spins",
-     "endsAt": null
+     "endsAt": "2026-12-27T14:38:00.000Z"
     },
     {
      "code": "FORTHECOM",
      "reward": "5 Race & 5 Lineage Spins",
-     "endsAt": null
+     "endsAt": "2026-12-27T14:38:00.000Z"
     },
     {
      "code": "ANUBISFIX",
      "reward": "5 Race Spins, 5 Lineage Spins & 1 Blessing Spin",
-     "endsAt": null
+     "endsAt": "2026-12-28T14:38:00.000Z"
     },
     {
      "code": "500CCU",
@@ -9310,19 +9299,14 @@
      "reward": "5 Race & 5 Lineage Spins",
      "endsAt": null,
      "permanen": true
-    },
-    {
-     "code": "MEGABOOST",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "MOVIENIGHT",
-     "reward": null,
-     "endsAt": null
     }
    ],
    "bahasa": "pt",
+   "kodeMati": [
+    "MEGABOOST",
+    "FLOOR3SNEAKS",
+    "MOVIENIGHT"
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [
@@ -9495,6 +9479,99 @@
    "platform": null,
    "server": "Ability Craft #📣・server-announcements",
    "kandidat": []
+  },
+  {
+   "id": "1584954834916737229",
+   "waktu": "2026-12-22T15:24:39.681000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584927984542941194",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1167102752600522&set=a.244977714813035&type=3 It’s the winter solstice—the shortest day and longest night of the year! ❄️🌙 Chiefs, how would you It’s the winter solstice—the shortest day and longest n"
+  },
+  {
+   "id": "1584955224139894867",
+   "waktu": "2026-12-22T15:23:17.518Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1584954490300399717",
+   "channelAsal": "Roll for Cars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Coming in 1 hour!",
+   "ai": true
+  },
+  {
+   "id": "1584958140095533188",
+   "waktu": "2026-12-22T15:27:50.099Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1584955633587851435",
+   "channelAsal": "Half Punch #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Application For Support-Staff are Open again 2-3 Spot barely , Dm me with your experience and how good u are and how active u are , if its valid i will reply back.",
+   "ai": true
+  },
+  {
+   "id": "1584959698019291418",
+   "waktu": "2026-12-22T15:42:05.959Z",
+   "game": "shinobi-origins",
+   "platform": "roblox",
+   "server": "Shinobi Origins",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
+   "channelAsal": "Shinobi Origins #change-logs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🐛 BUG FIXES • Amaterasu Explosion no longer hits through walls, and it no longer spawns inside walls or ceilings. • Black Fire only burns players you can see. • Black Fire Bird no longer spawns inside ceilings or slanted walls. • Burn and bleed ticks now count as hits in your co",
+   "ai": true
+  },
+  {
+   "id": "1584959745926627481",
+   "waktu": "2026-12-22T15:42:45.740Z",
+   "game": "shinobi-origins",
+   "platform": "roblox",
+   "server": "Shinobi Origins",
+   "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1584959390178345083",
+   "channelAsal": "Shinobi Origins #codes",
+   "kode": [
+    {
+     "code": "9MVISITS",
+     "reward": "35 SPINS AND 15 2X LUCK",
+     "endsAt": null
+    },
+    {
+     "code": "400KFAV",
+     "reward": "Reset Status",
+     "endsAt": null
+    },
+    {
+     "code": "50KLIKES",
+     "reward": "RESET SKILL TREE",
+     "endsAt": null
+    },
+    {
+     "code": "60KDC",
+     "reward": "30 MINUTES 2X DROP AND XP",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<#1572445218983383040> **9MVISITS - 35 SPINS AND 15 2X LUCK** **400KFAV - Reset Status** **50KLIKES - RESET SKILL TREE** **60KDC - 30 MINUTES 2X DROP AND XP**",
+   "ai": true
   }
  ]
 }

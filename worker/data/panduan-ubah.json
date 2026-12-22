@@ -200,6 +200,90 @@
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
    "pada": "2026-12-22T11:28:04.205Z"
+  },
+  {
+   "id": "35ca2564ba",
+   "kunci": [
+    "baris",
+    "How to enter the Kuromu and Shikaku raids",
+    "Shikaku Raid rewards"
+   ],
+   "bagian": "How to enter the Kuromu and Shikaku raids",
+   "nama": "Shikaku Raid rewards",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form dan Hybrid Form dibuka di skill tree.",
+    "en": "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood and Hybrid Forms unlock in the skill tree."
+   },
+   "kutipan": "Shikaku: Blood Form at 40, Hybrid Form at 100.",
+   "alasan": "Blood Form dan Hybrid Form tidak lagi dibuka di skill tree, tapi lewat Mastery 40 dan 100.",
+   "baru": {
+    "id": "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form dibuka di Mastery 40 dan Hybrid Form di Mastery 100.",
+    "en": "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood Form unlocks at Mastery 40 and the Hybrid Form at Mastery 100."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1584959698019291418",
+   "waktu": "2026-12-22T15:42:05.959Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-22T16:05:38.836Z"
+  },
+  {
+   "id": "b827526b96",
+   "kunci": [
+    "baris",
+    "How to unlock Suzanu",
+    "Arms"
+   ],
+   "bagian": "How to unlock Suzanu",
+   "nama": "Arms",
+   "jenis": "berubah",
+   "lama": {
+    "id": "+35 Taijutsu, +50 Ninjutsu, +200 HP, damage yang diterima -10%, dan Suzanu M1 +15%.",
+    "en": "+35 Taijutsu, +50 Ninjutsu, +200 HP, -10% damage taken and +15% Suzanu M1."
+   },
+   "kutipan": "Suzanu M1 now gives flat Taijutsu: +35 with the arms, +90 with the full Suzanu.",
+   "alasan": "Bonus Suzanu M1 untuk Arms berubah dari +15% jadi +35 Taijutsu flat.",
+   "baru": {
+    "id": "+35 Taijutsu, +50 Ninjutsu, +200 HP, damage yang diterima -10%, dan Suzanu M1 +35 Taijutsu.",
+    "en": "+35 Taijutsu, +50 Ninjutsu, +200 HP, -10% damage taken and +35 Taijutsu on Suzanu M1."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1584959698019291418",
+   "waktu": "2026-12-22T15:42:05.959Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-22T16:05:38.836Z"
+  },
+  {
+   "id": "1f8492bcc7",
+   "kunci": [
+    "baris",
+    "How to unlock Suzanu",
+    "Full"
+   ],
+   "bagian": "How to unlock Suzanu",
+   "nama": "Full",
+   "jenis": "berubah",
+   "lama": {
+    "id": "+50 Taijutsu, +80 Ninjutsu, +350 HP, damage yang diterima -15%, dan Suzanu M1 +40%.",
+    "en": "+50 Taijutsu, +80 Ninjutsu, +350 HP, -15% damage taken and +40% Suzanu M1."
+   },
+   "kutipan": "Suzanu M1 now gives flat Taijutsu: +35 with the arms, +90 with the full Suzanu.",
+   "alasan": "Bonus Suzanu M1 untuk Full berubah dari +40% jadi +90 Taijutsu flat.",
+   "baru": {
+    "id": "+50 Taijutsu, +80 Ninjutsu, +350 HP, damage yang diterima -15%, dan Suzanu M1 +90 Taijutsu.",
+    "en": "+50 Taijutsu, +80 Ninjutsu, +350 HP, -15% damage taken and +90 Taijutsu on Suzanu M1."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1584959698019291418",
+   "waktu": "2026-12-22T15:42:05.959Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1584959223324876801",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-22T16:05:38.836Z"
   }
  ],
  "dibaca": {
@@ -329,6 +413,9 @@
   "1584935099844136991": "bf6fae425ab9",
   "1584950382910513375": "fa7de7b5e3b7",
   "1584948936370819237": "e5fe09537536",
-  "1584950054953820323": "4dd113507e0a"
+  "1584950054953820323": "4dd113507e0a",
+  "1584958140095533188": "1b2cbae32350",
+  "1584959745926627481": "2660c26aeda8",
+  "1584959698019291418": "9689c9d08158"
  }
 }

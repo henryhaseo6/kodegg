@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:52:02.377Z",
+ "updatedAt": "2026-12-22T16:05:25.666Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2220,6 +2220,23 @@
     }
    }
   ],
+  "jungle-life": [
+   {
+    "id": "1584963728180142737",
+    "waktu": "2026-12-22T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/6122711764567196239",
+    "jenis": "update",
+    "sampai": "2026-12-22",
+    "judul": {
+     "id": "Looks Update: looks, patterns, dan aksesori baru untuk hewan hutan",
+     "en": "Looks Update: new looks, patterns and accessories for jungle animals"
+    },
+    "isi": {
+     "id": "Mulai 22 Desember pukul 16:00 UTC, pemain bisa membuka looks dan patterns baru serta memasang aksesori khusus hewannya, seperti torn ear, bright beaded collar, atau festive wreath.",
+     "en": "From 22 December at 16:00 UTC, players can unlock new looks and patterns and add accessories made for their animal, such as a torn ear, a bright beaded collar or a festive wreath."
+    }
+   }
+  ],
   "kawaii-anime-rng": [
    {
     "id": "1583891678862653492",
@@ -2973,6 +2990,21 @@
    }
   ],
   "ocean-life": [
+   {
+    "id": "1584963728179836156",
+    "waktu": "2026-12-22T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/6062377163504616002",
+    "jenis": "update",
+    "sampai": "2026-12-22",
+    "judul": {
+     "id": "Looks Update: looks, patterns, dan aksesori baru untuk hewan laut",
+     "en": "Looks Update: new looks, patterns and accessories for sea animals"
+    },
+    "isi": {
+     "id": "Mulai 22 Desember pukul 16:00 UTC, pemain bisa membuka looks dan patterns baru serta aksesori khusus hewannya, termasuk bent dorsal fin, kamera di punggung, atau glowing patterns.",
+     "en": "From 22 December at 16:00 UTC, players can unlock new looks, patterns and accessories made for their animal, including a bent dorsal fin, a camera on the back or glowing patterns."
+    }
+   },
    {
     "id": "1583511879408692286",
     "waktu": "2026-12-18T15:50:52.279Z",
@@ -3759,6 +3791,23 @@
     "isi": {
      "id": "Senjata kini bisa disesuaikan dengan skin, stiker, dan attachment.",
      "en": "Weapons can now be customised with skins, stickers and attachments."
+    }
+   }
+  ],
+  "savannah-life": [
+   {
+    "id": "1584963728179903414",
+    "waktu": "2026-12-22T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/4730861985198113388",
+    "jenis": "update",
+    "sampai": "2026-12-22",
+    "judul": {
+     "id": "Looks Update: looks, patterns, dan aksesori baru untuk hewan",
+     "en": "Looks Update: new looks, patterns and accessories for animals"
+    },
+    "isi": {
+     "id": "Mulai 22 Desember pukul 16:00 UTC, pemain bisa membuka looks dan patterns baru serta memasang aksesori khusus hewannya, misalnya broken tusk untuk elephant atau tampilan baru untuk lion.",
+     "en": "From 22 December at 16:00 UTC, players can unlock new looks and patterns and add accessories made for their animal, such as a broken tusk for the elephant or a new look for the lion."
     }
    }
   ],
@@ -5599,7 +5648,11 @@
   "1584950382910513375": "fa7de7b5e3b7",
   "1584958140095533188": "1b2cbae32350",
   "1584959698019291418": "9689c9d08158",
-  "1584959745926627481": "2660c26aeda8"
+  "1584959745926627481": "2660c26aeda8",
+  "1584888325343332356": "cea1931933fb",
+  "1584963728179903414": "73361f037f31",
+  "1584963728179836156": "bdb99d0a67d1",
+  "1584963728180142737": "bed5575c8eb4"
  },
  "ditahan": []
 }
