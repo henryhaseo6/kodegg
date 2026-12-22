@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:27:15.895Z",
+ "updatedAt": "2026-12-22T16:31:47.859Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4378,6 +4378,21 @@
   ],
   "tlon": [
    {
+    "id": "1584970017957478603",
+    "waktu": "2026-12-22T16:00:09.082Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1584963766272004155",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "Bull Market Investment",
+     "en": "Bull Market Investment"
+    },
+    "isi": {
+     "id": "Event Bull Market Investment berlangsung dari 22 Desember 2026 pukul 05:00 sampai 28 Desember 2026 pukul 23:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "The Bull Market Investment event runs from 22 December 2026 at 05:00 until 28 December 2026 at 23:59 (server time). The event does not apply to all servers."
+    }
+   },
+   {
     "id": "1584740936574050340",
     "waktu": "2026-12-22T00:00:19.861Z",
     "url": "https://discord.com/channels/961211379472293908/961485134010408980/1584722219571871977",
@@ -5650,7 +5665,9 @@
   "1584963728179836156": "bdb99d0a67d1",
   "1584963728180142737": "bed5575c8eb4",
   "1584963662962237463": "50267f3a5b1b",
-  "1584969027279917067": "6a2f7b7f3991"
+  "1584969027279917067": "6a2f7b7f3991",
+  "1584969689489215633": "50267f3a5b1b",
+  "1584970017957478603": "f0cc319a1929"
  },
  "ditahan": []
 }
