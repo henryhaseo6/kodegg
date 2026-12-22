@@ -220,6 +220,9 @@ export const SERVER_RESMI = [
   // raid boss 14 Nov 14:30 UTC, Kaydo Hybrid 28 Nov 14:30 UTC), dan akun pengumumannya bernama sama dengan pemilik grup
   // Power Fruits. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1562810587702886520", game: "1-power-fruit-evolution", platform: "roblox", server: "+1 Power Fruit Evolution", invite: "https://discord.gg/NfSFApt3BY" },
+  // SUPES (22 Des 2026): #announcements dan #links menaut place 83200528182906 dan dua event resminya di Roblox, dan akun
+  // pengumumannya (okey) bernama sama dengan grup bird game okey. Undangannya permanen, dicek lewat API undangan Discord.
+  { guildId: "1571873730735382548", game: "supes", platform: "roblox", server: "SUPES", invite: "https://discord.gg/UXXyxUuzwg" },
   // Blade Odyssey (22 Des 2026): #announcements menaut place 136167497667219, dan wiki yang diumumkan di sana diisi akun bernama
   // sama dengan pemilik grup TaleSun Studios. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1526292902312022036", game: "blade-odyssey", platform: "roblox", server: "Blade Odyssey", invite: "https://discord.gg/dsv5gpwMJY" },

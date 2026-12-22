@@ -286,6 +286,27 @@ export const PENGUMUMAN_MANUAL = [
     teks: "SETSAIL\nUNCHARTED\nMECHA", kode: [{ code: "SETSAIL" }, { code: "UNCHARTED" }, { code: "MECHA" }] },
   { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-12-17T14:28:09Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1583128675099091158", dariTeks: true,
     teks: "NEW CODES!\nWORLD10\n55KLIKES\nHAKIPACK", kode: [{ code: "WORLD10" }, { code: "55KLIKES" }, { code: "HAKIPACK" }] },
+  // SUPES — #announcements dan #updates (ekspor pemilik situs 22 Des 2026). Tak ada daftar kode aktif. Satu-satunya keterangan umur:
+  // "it expires in a week" untuk 400LIKES (14 Des 16.20 UTC), jadi semua kode sampai 15 Des diberi `cek: true` (MUNGKIN HABIS).
+  // Roblox Den juga sudah mencabut 1KINTHEHOOD dan THXFOR1KLIKES pada 19 Des, tapi masih menulis 400LIKES aktif pada 22 Des.
+  { game: "supes", platform: "roblox", waktu: "2026-12-11T20:18:02Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1581042398623174758", dariTeks: true,
+    teks: "Use code \"WRELEASE\" for gems n money NP", kode: [{ code: "WRELEASE", reward: "Gems, Money", cek: true }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-13T17:15:34Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1581721258519961731", dariTeks: true,
+    teks: "New code 200LIKES ill drop new code at 400", kode: [{ code: "200LIKES", cek: true }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-14T15:20:30Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1582054688105439375", dariTeks: true,
+    teks: "New code 400LIKES", kode: [{ code: "400LIKES", cek: true }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-15T19:08:27Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1582474441890209839", dariTeks: true,
+    teks: "new code 1KINTHEHOOD", kode: [{ code: "1KINTHEHOOD", cek: true }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-15T23:03:37Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1582533621921874021", dariTeks: true,
+    teks: "NEW CODE: THXFOR1KLIKES", kode: [{ code: "THXFOR1KLIKES", cek: true }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-18T01:43:51Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1583298723558195423", dariTeks: true,
+    teks: "Ok new code\n2500LIKES", kode: [{ code: "2500LIKES" }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-19T17:50:00Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1583904250013155542", dariTeks: true,
+    teks: "Use code CHRISTMAS", kode: [{ code: "CHRISTMAS" }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-20T18:10:59Z", server: "SUPES #updates", url: "https://discord.com/channels/1571873730735382548/1574085233471398028/1584271916875649095", dariTeks: true,
+    teks: "use code ROKA", kode: [{ code: "ROKA" }] },
+  { game: "supes", platform: "roblox", waktu: "2026-12-21T22:55:32Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1584705916773597265", dariTeks: true,
+    teks: "NEW CODE 7000LIKES", kode: [{ code: "7000LIKES" }] },
   // Blade Odyssey — #announcements dan #updates (ekspor pemilik situs 22 Des 2026). Dua kode itu masih ada di "CURRENT AVAILABLE
   // CODE" (#codes), yang dilanjutkan 24 Nov dan 11 Des dengan "NO NEW CODE". BLADEODYSSEYTEST khusus closed beta, berakhir 19 Okt.
   { game: "blade-odyssey", platform: "roblox", waktu: "2026-09-26T01:11:40Z", server: "Blade Odyssey #announcements", url: "https://discord.com/channels/1526292902312022036/1552802378170769550/1553212430874845225", dariTeks: true, mati: true,
