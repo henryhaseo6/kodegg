@@ -50,6 +50,7 @@ import { RIWAYAT_SHINOBI } from "./riwayat-shinobi.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
 import { RIWAYAT_WOS } from "./riwayat-wos.mjs";
 import { RIWAYAT_WUWA } from "./riwayat-wuwa.mjs";
+import { RIWAYAT_NIKKE } from "./riwayat-nikke.mjs";
 import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
@@ -505,6 +506,8 @@ export const PENGUMUMAN_MANUAL = [
   ...RIWAYAT_NTE,
   // Wuthering Waves — #server-updates dan #game-updates: riwayat-wuwa.mjs.
   ...RIWAYAT_WUWA,
+  // GODDESS OF VICTORY: NIKKE — #cd-keys dan #game-news: riwayat-nikke.mjs.
+  ...RIWAYAT_NIKKE,
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.
