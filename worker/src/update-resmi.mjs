@@ -18,7 +18,7 @@ export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
 const TUNGGU_NYASAR_MS = 60 * 60e3; // kode di channel update baru dilaporkan sesudah sejam
 const SIMPAN_HARI = 45; // cukup yang terbaru, kecuali game yang punya halaman Update sendiri
 const MAKS_PER_GAME = 8;
-const TEKS_MAKS = 9000; // update log terpanjang yang pernah dipasang: Ascendia Online, 7.067 huruf
+const TEKS_MAKS = 9000; // update log terpanjang yang pernah dipasang: Ascendia Online, 7.067 huruf. Situs resmi bisa punya batas sendiri (teksMaks di situs-resmi.mjs)
 
 export const sidik = (teks) => createHash("sha1").update(String(teks)).digest("hex").slice(0, 12);
 export const waktuId = (id) => Number(BigInt(id) >> 22n) + 1420070400000;
@@ -30,7 +30,7 @@ const tanggalUtc = (unix) => {
 const EMOJI = /[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\uFE0F\u200D\u20E3]/gu;
 
 /** Teks pengumuman siap dibaca: stempel waktu jadi tanggal UTC, sebutan & tautan dibuang. */
-export function siapTeks(teks) {
+export function siapTeks(teks, maks = TEKS_MAKS) {
   return String(teks ?? "").normalize("NFKC") // huruf hias Facebook/Discord ("𝗦𝘂𝗽𝗿𝗲𝗺𝗲") jadi huruf biasa
     .replace(/<t:(\d+)(?::[a-zA-Z])?>/g, (_, u) => tanggalUtc(u))
     .replace(/<a?:\w+:\d+>|<[@#][&!]?\d+>|<id:\w+>|@everyone|@here/g, " ")
@@ -39,7 +39,7 @@ export function siapTeks(teks) {
     .replace(/[*_~`|]{2,}|^#{1,3} |^-# |^> ?/gm, "")
     .replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&amp;/g, "&")
     .replace(/[ \t]+/g, " ").replace(/ *\n */g, "\n").replace(/\n{3,}/g, "\n\n")
-    .trim().slice(0, TEKS_MAKS);
+    .trim().slice(0, maks);
 }
 
 /**
@@ -50,7 +50,7 @@ export function siapTeks(teks) {
  */
 export function pilihCalon(daftar, dibaca, now = Date.now()) {
   const out = new Map();
-  const isiSiap = (p, teks) => siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks);
+  const isiSiap = (p, teks) => siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks, p.teksMaks);
   // Pesan asli yang salinannya sudah dibaca (di-Follow di dua channel, atau di-Follow lalu di-forward):
   // ID salinannya berbeda, tautan aslinya sama. Tanpa ini salinan kedua dibaca & dibayar lagi.
   const sudah = new Set((daftar ?? []).filter(({ p }) => p.url && dibaca?.[p.id]).map(({ p, teks }) => [p, sidik(isiSiap(p, teks))]).filter(([p, s]) => dibaca[p.id] === s).map(([p, s]) => `${p.url}|${s}`));

@@ -146,3 +146,23 @@ test("Native Southerner: harga rakit & data benih; benih di luar catatan diam, a
   assert.equal(dua.pesan[0].teks, "Update 20 Des\nRakit\n- Harga Lv2 naik");
   assert.deepEqual(dua.temuan.map((t) => [t.url, t.poin[0].rincian]), [["https://ns.hagame.gg/id/wiki/rafts/", ["Lv2, Harga: ฿25,000 jadi ฿30,000"]]]);
 });
+
+test("Wuthering Waves: waktu UTC+8, lomba & cerita dilewati, artikel sebelum catatan ditulis tak dibuka, tautannya ke halaman resmi", async () => {
+  const J = "/akiwebsite/website2.0/json/G152/en", now = Date.parse("2027-01-14T03:00:00Z");
+  const art = (articleId, startTime, articleTitle) => ({ articleId, startTime, articleTitle, articleContent: "<div>" });
+  const menu = JSON.stringify([art(758, "2024-05-23 10:00:00", "Convene Details"), art(6037, "2026-12-22 10:00:00", "Patch Notes for Version 4.0"), art(6201, "2027-01-13 11:00:00", "[Version 4.0 Featured Resonator/Weapon Convene: Phase II]"), art(6202, "2027-01-13 12:00:00", "Resonator Review | Lucielle"), art(6203, "2027-01-13 20:00:00", "Wuthering Waves Fan Creation Event Winners Reveal"), art(6204, "2027-01-13 21:00:00", 'Wuthering Waves Version Preview | Version 4.1 "X" Scheduled for Release on February 2nd (UTC+8)')]);
+  const isi = (articleTitle, articleContent) => JSON.stringify({ articleTitle, articleContent }), catat = [], panjang = "Lucielle ".repeat(1400);
+  const jawab = { [`${J}/ArticleMenu.json`]: menu, [`${J}/article/6201.json`]: isi("Phase II", `<div><p>5-Star Resonator: Lucielle &amp; Mornye</p><p>${panjang}</p></div>`), [`${J}/article/6204.json`]: isi('Version Preview | Version 4.1 "X" Scheduled for Release on February 2nd (UTC+8)', '<p><img src="a.jpg"></p>') };
+  const r = await bacaSitus({ wuwa: { terbit: {}, dibaca: "2027-01-13T00:00:00Z" } }, { situs: { wuwa: SITUS.wuwa }, now, jeda: 0, ambil: palsu(jawab, catat) });
+  assert.equal(r.keadaan.wuwa.galat, undefined);
+  assert.deepEqual(catat.filter((x) => x.includes("/article/")).map((x) => x.split("/").at(-1)).sort(), ["6201.json", "6204.json"]);
+  assert.deepEqual(r.pesan.map(({ p }) => [p.waktu, p.url]).sort(), [["2027-01-13T03:00:00.000Z", "https://wutheringwaves.kurogames.com/en/main/news/detail/6201"], ["2027-01-13T13:00:00.000Z", "https://wutheringwaves.kurogames.com/en/main/news/detail/6204"]]);
+  const calon = pilihCalon(r.pesan, {}, now);
+  assert.equal(calon[0].teks.slice(0, 48), "Phase II\n5-Star Resonator: Lucielle & Mornye\nLuc");
+  assert.ok(calon[0].teks.length > 12_000, "patch notes panjang tak dipotong di 9.000 huruf");
+  assert.match(calon[1].teks, /Version 4\.1 "X" Scheduled for Release on February 2nd/, "artikel yang cuma gambar memakai judulnya");
+  // Artikel yang lebih tua dari `mulai` diingat, tapi tak dibuka walau baru sehari.
+  const buka = [];
+  const awal = await bacaSitus(null, { situs: { wuwa: SITUS.wuwa }, now: Date.parse("2026-12-22T18:00:00Z"), jeda: 0, ambil: palsu({ [`${J}/ArticleMenu.json`]: JSON.stringify([art(6037, "2026-12-22 10:00:00", "Patch Notes for Version 4.0")]) }, buka) });
+  assert.deepEqual([awal.pesan.length, buka.length, awal.keadaan.wuwa.terbit], [0, 1, { 6037: "2026-12-22T02:00:00.000Z" }]);
+});

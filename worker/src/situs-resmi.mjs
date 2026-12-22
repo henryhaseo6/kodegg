@@ -188,6 +188,8 @@ export const barisTeks = (h) => urai(h.replace(/<(script|style|template)\b[\s\S]
   .split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean).join("\n");
 const artikel = (judul, isi, o = {}) => { const teks = barisTeks(isi ?? ""); return judul && teks ? { teks: `${polos(judul)}\n${teks}`, ...o } : null; };
 const detik = (x) => new Date(Number(x) * 1000).toISOString();
+// Wuthering Waves: artikel yang bukan kabar isi game (lomba karya, pemenang, profil karakter, cerita).
+const BUKAN_KABAR_WUWA = /winners? reveal|fan ?(?:creation|art)|creative event|battle rush|photo (?:challenge|contest)|wallpaper|discord quest|resonator (?:review|reveal)|profile reveal|region preview|post-lament anthropocene|wutherium geographic|pioneer observations|model set/i;
 
 export const SITUS = {
   "voxel-wars": {
@@ -258,6 +260,22 @@ export const SITUS = {
     daftar: (html) => [...html.matchAll(/href="(\/en\/article\/news\/\w+\/(\d{4})(\d{2})(\d{2})\/(\d+)\.html)"/g)].map((m) => ({ kunci: m[5], path: m[1], tanggal: `${m[2]}-${m[3]}-${m[4]}` })),
     isi: (html) => artikel(isiElemen(html, /<h1\b[^>]*articleTitle[^>]*>/), isiElemen(html, /<div\b[^>]*class="articleContent"[^>]*>/)),
   },
+  wuwa: {
+    platform: "mobile",
+    nama: "wutheringwaves.kurogames.com", // robots.txt: tak ada larangan
+    // Halaman beritanya dirender JavaScript dari JSON publik ini; pembaca diarahkan ke halamannya.
+    asal: "https://hw-media-cdn-mingchao.kurogame.com",
+    tautan: (kunci) => `https://wutheringwaves.kurogames.com/en/main/news/detail/${kunci}`,
+    tiapJam: 3,
+    mulai: "2026-12-22T09:00:00Z", // yang lebih tua sudah ditulis tangan di catatannya
+    teksMaks: 14_000, // konten baru di patch notes 4.0 saja 10.961 huruf, sesudahnya optimasi & bug
+    berita: ["/akiwebsite/website2.0/json/G152/en/ArticleMenu.json"],
+    // Daftarnya memuat semua artikel sejak 2024 (750+), waktunya UTC+8. 40 terbaru = sekitar enam minggu.
+    daftar: (json) => JSON.parse(json).sort((a, b) => b.startTime.localeCompare(a.startTime)).slice(0, 40).filter((a) => !BUKAN_KABAR_WUWA.test(a.articleTitle))
+      .map((a) => ({ kunci: String(a.articleId), path: `/akiwebsite/website2.0/json/G152/en/article/${a.articleId}.json`, waktu: new Date(`${a.startTime.replace(" ", "T")}+08:00`).toISOString() })),
+    // Jadwal versi sering cuma gambar, tapi tanggalnya ada di judul.
+    isi(json) { const d = JSON.parse(json); return artikel(d.articleTitle, d.articleContent) ?? (d.articleTitle ? { teks: polos(d.articleTitle) } : null); },
+  },
 };
 
 /**
@@ -289,11 +307,11 @@ export async function bacaSitus(lama, { catatan = {}, poinCatatan = () => [], su
       return (kini.terbit[kunci] = new Date(t).toISOString());
     };
     const kirim = (kunci, waktu, path, teks) => {
-      const url = new URL(path, s.asal).href;
+      const url = s.tautan?.(kunci) ?? new URL(path, s.asal).href;
       // Yang sudah ditulis tangan di catatan tak perlu ringkasan otomatis.
       if ((catatan[game]?.update ?? []).some((u) => u.url === url)) return;
       const { kode } = kodeDariPengumuman(teks.slice(0, TEKS_KODE), { asal: s.nama, waktu });
-      pesan.push({ p: { id: idSitus(`${game}:${kunci}`, waktu), waktu, game, kunci, platform: s.platform, server: s.nama, situs: true, url, cuplikan: teks.slice(0, 300), kode }, teks });
+      pesan.push({ p: { id: idSitus(`${game}:${kunci}`, waktu), waktu, game, kunci, platform: s.platform, server: s.nama, situs: true, url, cuplikan: teks.slice(0, 300), kode, ...(s.teksMaks ? { teksMaks: s.teksMaks } : {}) }, teks });
     };
     try {
       if (dulu && !dulu.gagalSejak && now - Date.parse(dulu.dibaca ?? 0) < ((s.tiapJam ?? 1) - 0.5) * JAM) return { game, kini, pesan, temuan, log };
@@ -320,7 +338,7 @@ export async function bacaSitus(lama, { catatan = {}, poinCatatan = () => [], su
         const kosong = [], ada = [];
         for (const x of daftar) {
           const kenal = kini.terbit[x.kunci] ?? (s.nomor ? null : terbit(x.kunci, x));
-          if (kenal && (!muda(kenal) || sudah(idSitus(`${game}:${x.kunci}`, kenal), game, kenal))) continue;
+          if (kenal && (!muda(kenal) || Date.parse(kenal) < Date.parse(s.mulai) || sudah(idSitus(`${game}:${x.kunci}`, kenal), game, kenal))) continue;
           const a = s.isi(await buka(x.path));
           if (!a && s.bolehKosong) { log.push(`${s.nama}: ${x.path} kosong, dilewati`); continue; }
           if (a?.terbit && !muda(a.terbit)) { kini.terbit[x.kunci] = new Date(a.terbit).toISOString(); continue; }
