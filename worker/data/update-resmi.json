@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T09:12:00.710Z",
+ "updatedAt": "2026-12-22T09:12:34.174Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2714,34 +2714,35 @@
    {
     "id": "1584819180794806475",
     "waktu": "2026-12-22T05:52:48.399Z",
-    "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584832710847766580",
+    "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html",
     "jenis": "update",
+    "sampai": "2027-02-03",
     "judul": {
      "id": "Version 1.6: Crimson Vows and Final Bows",
      "en": "Version 1.6: Crimson Vows and Final Bows"
     },
     "isi": {
      "id": "Maintenance berlangsung 23 Desember 2026 pukul 06:00 sampai 11:00 (UTC+8), lalu Version 1.6 rilis dengan Nitsa dan rerun Iroi.",
-     "en": "Maintenance runs on 23 December 2026 from 06:00 to 11:00 (UTC+8), then Version 1.6 goes live with Nitsa and the Iroi rerun."
+     "en": "Maintenance runs on 23 December 2026 from 06:00 to 11:00 (UTC+8), then Version 1.6 goes live with Nitsa and the return of Iroi."
     },
     "rincian": {
      "id": [
-      "Karakter: Nitsa (Limited S-Class baru) dengan Arc e8=Q#, dan rerun Iroi dengan Arc The Wrong Gate",
+      "Karakter: Nitsa (Limited S-Class baru) dengan Arc e8=Q#, dan rerun Iroi dengan Arc The Wrong Gate, 23 Desember sampai 13 Januari pukul 05:59 (UTC+8)",
       "Cerita: episode utama baru A Carnival Night to Forget, dan City Hangouts baru bersama Nitsa",
       "Mode: mode Invitation baru dengan Nitsa, dan Anomaly Pilgrimage baru: Inquisitor",
-      "Event: Camp & Roam, Anomaly Rumble, Shadows of the Past, Zero's Companion, dan Stamina Recharge",
+      "Outfit dan kendaraan: outfit Nitsa Stillwater Reverie, Snowfall's Hush, Indigo Moon, dan Tender Thoughts, kendaraan OFFLINE, Miracle Float, dan Novus SW01 RS",
       "Camp & Roam Mystery Boxes: buka dengan Fons atau Annulith, harga naik tiap box, total 15 box, sampai 3 Februari pukul 05:59 (UTC+8)",
-      "Web event: Pop Toys Selection",
-      "Kompensasi: Annulith ×300 untuk maintenance dan Annulith x300 untuk bug fix, untuk Appraiser yang membuat karakter sebelum 22 Desember 2026 pukul 22:00 UTC"
+      "Event: Circle Gifts, Anomaly Rumble, Shadows of the Past, dan Zero's Companion, sampai 3 Februari pukul 05:59 (UTC+8)",
+      "Kompensasi: Annulith x300 untuk maintenance dan Annulith x300 untuk bug fix, untuk Appraiser yang membuat karakter sebelum 23 Desember 2026 pukul 06:00 (UTC+8)"
      ],
      "en": [
-      "Characters: Nitsa (new Limited S-Class) with the Arc e8=Q#, and the Iroi rerun with the Arc The Wrong Gate",
+      "Characters: Nitsa (new Limited S-Class) with the Arc e8=Q#, and the return of Iroi with the Arc The Wrong Gate, 23 December to 13 January at 05:59 (UTC+8)",
       "Story: new main episode A Carnival Night to Forget, and new City Hangouts with Nitsa",
-      "Modes: new Invitation mode with Nitsa, and a new Anomaly Pilgrimage: Inquisitor",
-      "Events: Camp & Roam, Anomaly Rumble, Shadows of the Past, Zero's Companion, and Stamina Recharge",
-      "Camp & Roam Mystery Boxes: open with Fons or Annulith, the cost goes up with each box, 15 boxes in total, until 3 February at 05:59 (UTC+8)",
-      "Web event: Pop Toys Selection",
-      "Compensation: Annulith ×300 for maintenance and Annulith x300 for a bug fix, for Appraisers who created a character before 22 December 2026 at 22:00 UTC"
+      "Modes: new Invitation mode with Nitsa, and new Anomaly Pilgrimage: Inquisitor",
+      "Outfits and vehicles: Nitsa's outfits Stillwater Reverie, Snowfall's Hush, Indigo Moon, and Tender Thoughts, and the vehicles OFFLINE, Miracle Float, and Novus SW01 RS",
+      "Camp & Roam Mystery Boxes: open with Fons or Annulith, the cost rises with each box, 15 boxes in total, until 3 February at 05:59 (UTC+8)",
+      "Events: Circle Gifts, Anomaly Rumble, Shadows of the Past, and Zero's Companion, until 3 February at 05:59 (UTC+8)",
+      "Compensation: Annulith x300 for maintenance and Annulith x300 for bug fix, for Appraisers who created a character before 23 December 2026 at 06:00 (UTC+8)"
      ]
     },
     "besar": true
@@ -5257,6 +5258,7 @@
   "1584846080347082843": "84a18eb98778",
   "1584846723556057149": "22f731e02fc2",
   "1584859650514358345": "4fb8ac916fdf",
-  "1584855977298231400": "d3921cf395fe"
+  "1584855977298231400": "d3921cf395fe",
+  "1584861125928041291": "05b35aa0c7b7"
  }
 }

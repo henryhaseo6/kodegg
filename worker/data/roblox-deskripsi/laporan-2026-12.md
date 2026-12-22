@@ -3638,3 +3638,12 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Ascendia Online (berubah +1/−1 baris)
 
+## 2026-12-22 09:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Driving School Taipei, Taiwan · 1552 pemain · [deskripsi](https://www.roblox.com/games/113417458098065/)
+Versi 2026-12-22 09:02 UTC · berubah +0/−1 baris
+  − `⚠️Recommended Device: More than 4 GB of RAM`
+Kode:
+- **dodfhoif** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

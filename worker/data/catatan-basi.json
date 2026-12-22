@@ -1,8 +1,41 @@
 {
- "updatedAt": "2026-12-22T08:07:11.674Z",
+ "updatedAt": "2026-12-22T09:12:34.177Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1584846723556057149",
+   "game": "nte",
+   "waktu": "2026-12-22T08:00:15.757Z",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584842998313652356",
+   "poin": [
+    {
+     "no": "mendatang4",
+     "bagian": "Yang akan datang",
+     "teks": "Board Ellie dan Zankou, 13 Januari sampai 3 Februari — The Paradox of Puppetry dan Alluring Shadows. Versi 1.6 selesai bersama kedua board ini.",
+     "jenis": "berubah",
+     "kutipan": "launches December 23 with new Limited S-Class Characters Nitsa & Ellie.",
+     "alasan": "Catatan menulis board Ellie mulai 13 Januari, sedangkan pengumuman ini menyebut Ellie rilis 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1584861125928041291",
+   "game": "nte",
+   "waktu": "2026-12-22T09:12:17.717Z",
+   "url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html",
+   "poin": [
+    {
+     "no": "angka1.3",
+     "bagian": "Jadwal event versi 1.6",
+     "teks": "Anomaly Rumble: 23 Desember sampai 3 Februari. Hadiahnya Annulith, Fons, Fabricated Dice, dan Elite Hunter Guide.",
+     "jenis": "tambahan",
+     "kutipan": "Then head to the Event Shop to trade for Annulith, Fabricated Dice, Fons, Floe Cinema Tickets, Elite Hunter Guides, Chaotic Dye, and more.",
+     "alasan": "Catatan hanya menyebut Annulith, Fons, Fabricated Dice, dan Elite Hunter Guide, padahal Event Shop juga menukar Floe Cinema Tickets dan Chaotic Dye."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -102,6 +135,9 @@
   "1584826489809928243": "22deb0524fce",
   "1584826370670731326": "6624a999da9b",
   "1584843088189460480": "5956125854fb",
-  "1584843233467441255": "f5bb2d834af8"
+  "1584843233467441255": "f5bb2d834af8",
+  "1584846723556057149": "22f731e02fc2",
+  "1584861125928041291": "05b35aa0c7b7",
+  "1584855977298231400": "d3921cf395fe"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T08:07:11.673Z",
+ "updatedAt": "2026-12-22T09:12:34.176Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -1016,6 +1016,14 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2027-01-02T00:00:27.220Z",
     "akhir": "2027-01-03T08:00:27.220Z"
+   }
+  ],
+  "case-simulator-rng": [
+   {
+    "id": "7681668598336717585",
+    "judul": "Admin Abuse + Updates",
+    "mulai": "2026-12-26T18:00:21.373Z",
+    "akhir": "2026-12-27T17:00:21.373Z"
    }
   ],
   "cast-for-fish": [
@@ -3338,7 +3346,7 @@
    {
     "id": "1543404223224480511",
     "judul": "NEXT UPDATE!",
-    "mulai": "2026-12-22T16:00:48.499Z",
+    "mulai": "2026-12-26T16:00:48.499Z",
     "akhir": "2026-12-29T05:55:48.499Z"
    }
   ],
@@ -3356,6 +3364,14 @@
     "judul": "??? STYLE + ??? SHINY",
     "mulai": "2026-12-25T01:10:02.375Z",
     "akhir": "2026-12-31T18:50:02.375Z"
+   }
+  ],
+  "untitled-wheelie-game": [
+   {
+    "id": "2712844003054846637",
+    "judul": "Mini Big Update",
+    "mulai": "2026-12-25T23:00:50.391Z",
+    "akhir": "2026-12-26T22:00:50.391Z"
    }
   ],
   "village-incremental": [
