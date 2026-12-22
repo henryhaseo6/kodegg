@@ -16,10 +16,10 @@ export default {
       en: "Stats, races, gear and skill order for each class, drawn from 22 player builds on the official Discord.",
     },
   },
-  diperbarui: "2026-12-22T04:12:00Z",
+  diperbarui: "2026-12-22T15:54:00Z",
   ringkas: {
-    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan sebelas kode sampai Christmas Update. Yang berbatas waktu cuma bertahan 2 jam sampai 4 hari, jadi tukar kode baru secepatnya.",
-    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared eleven codes by the Christmas Update. The time-limited ones only lasted between 2 hours and 4 days, so redeem new codes quickly.",
+    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan dua belas kode sampai 22 Desember. Yang berbatas waktu bertahan 2 jam sampai 7 hari, jadi tukar kode baru secepatnya.",
+    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared twelve codes by 22 December. The time-limited ones last between 2 hours and 7 days, so redeem new codes quickly.",
   },
   mendatang: [
     {
@@ -33,13 +33,14 @@ export default {
       en: ["Jadescale and Yulestag, until 11 January", "These two rare race variants are only available until that date: Jadescale for Wyrmkin and Yulestag for Cerythian. The developer did not give a time."],
     },
     {
-      sampai: "2026-12-26T00:00:00Z",
-      id: ["Kode berikutnya di 35 ribu like", "Developer menjanjikannya waktu membagikan 25KLIKES. Pada 22 Desember jumlahnya sudah lewat 34 ribu, jadi tinggal sedikit lagi."],
-      en: ["Next code at 35K likes", "The developer promised it when sharing 25KLIKES. On 22 December the game had passed 34K likes, so it is close."],
+      sampai: "2026-12-29T15:06:00Z",
+      id: ["Kode berikutnya di 50 ribu like", "Developer menjanjikannya waktu membagikan 35KLIKES. Pada 22 Desember jumlahnya sudah lewat 36 ribu."],
+      en: ["Next code at 50K likes", "The developer promised it when sharing 35KLIKES. On 22 December the game had passed 36K likes."],
     },
   ],
   ejaan: [
     { kode: "GRIMSMAS", id: "GRIM lalu SMAS, bukan XMAS", en: "GRIM, then SMAS, not XMAS" },
+    { kode: "35KLIKES", id: "angka 35, huruf K, lalu LIKES", en: "the number 35, the letter K, then LIKES" },
     { kode: "25KLIKES", id: "angka 25, huruf K, lalu LIKES", en: "the number 25, the letter K, then LIKES" },
     { kode: "20KLIKES", id: "angka 20, huruf K, lalu LIKES", en: "the number 20, the letter K, then LIKES" },
     { kode: "16KLIKES", id: "angka 16, huruf K, lalu LIKES", en: "the number 16, the letter K, then LIKES" },
@@ -151,8 +152,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, 25KLIKES, dan 1MVISITS 4 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, 5KLIKES, dan GRIMSMAS diumumkan tanpa batas waktu."],
-      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES, 25KLIKES and 1MVISITS 4 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1, 5KLIKES and GRIMSMAS were announced without an end date."],
+      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, 25KLIKES, dan 1MVISITS 4 hari, 35KLIKES 7 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, 5KLIKES, dan GRIMSMAS diumumkan tanpa batas waktu."],
+      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES, 25KLIKES and 1MVISITS 4 days, 35KLIKES lasts 7 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1, 5KLIKES and GRIMSMAS were announced without an end date."],
     },
     {
       soal: "kode",
