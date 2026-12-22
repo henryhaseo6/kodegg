@@ -1,5 +1,5 @@
-// AI membaca pengumuman Discord sebagai PEMBACA KODE KEDUA, lalu hasilnya dibandingkan dengan pembaca
-// aturan (src/kode-ai.mjs). Dijalankan sesudah baca-discord.mjs, di update-codes.yml dan
+// AI membaca kode dan hadiahnya dari pengumuman Discord, lalu hasilnya dibandingkan dengan pembaca
+// aturan (src/kode-ai.mjs). Yang beda dibaca ulang AI yang lebih teliti sebelum diputuskan. Dijalankan sesudah baca-discord.mjs, di update-codes.yml dan
 // discord-cepat.yml. Hasil bacanya disimpan per pengumuman (data/kode-ai-discord.json), jadi tiap
 // pengumuman cukup dibayar sekali dan baca ulang tiap jam memakai hasil yang sama.
 //
@@ -19,13 +19,15 @@ import { konteksArsip } from "./src/arsip.mjs";
 import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { gabungKonteks } from "./src/riwayat-kanal.mjs";
 import { gabungKodeAi, susun } from "./src/gabung-berkas.mjs";
-import { VERSI_KODE_AI, bacaKodeAi, bandingkan, calonKodeAi } from "./src/kode-ai.mjs";
+import { VERSI_KODE_AI, bacaKodeAi, bandingkan, calonKodeAi, kunci, sengketa, tinjauKode } from "./src/kode-ai.mjs";
 import { saringKode } from "./src/saring-ai.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 // Diuji 20 Des 2026 atas 204 pengumuman yang jawabannya sudah pasti: Sonnet membaca 171 dari 175
 // kode, Haiku 150, keduanya tanpa kode karangan. ±$0.001 per pengumuman, dan cuma 3–6 sehari.
 export const MODEL = "claude-sonnet-5-5";
+// Peninjau untuk yang diperselisihkan AI dan aturan: jarang (±3 pengumuman seminggu), jadi boleh lebih teliti.
+export const MODEL_TINJAU = "claude-sonnet-5-6";
 const MAKS = 40;
 
 const baca = (f, awal) => readFile(resolve(DATA, f), "utf8").then(JSON.parse).catch(() => awal);
@@ -62,6 +64,15 @@ export async function jalankan({ client = null, hitung = false, log = console.lo
   catatBiaya(DATA, "kode", biaya);
   if (r.galat) log(`::warning title=AI pembaca kode::${String(r.galat.message ?? r.galat).slice(0, 200)} — memakai hasil aturan, dicoba lagi nanti`);
   const kita = await kodeKita().catch(() => new Map()), kenal = kenalSemua(kita), kena = [];
+  const kasus = perlu.map((x) => { const p = feed.pesan.find((y) => y.id === x.id); return { ...x, dipertanyakan: sengketa({ ...p, ai: undefined }, r.hasil[x.id], kenal.get(p.game), teks[x.id] ?? "") }; }).filter((x) => x.dipertanyakan.length);
+  const modelTinjau = kasus.length ? modelBoleh(MODEL_TINJAU, bacaBiaya(DATA)) : null;
+  if (modelTinjau && modelTinjau !== MURAH) { // Haiku tak dipakai memutuskan: tanpa peninjau, yang beda ditahan seperti biasa
+    const t = await tinjauKode(client, kasus, { model: modelTinjau }), biayaTinjau = usd(modelTinjau, t.masuk, t.keluar);
+    catatBiaya(DATA, "kode", biayaTinjau);
+    for (const [id, x] of Object.entries(t.tinjau)) r.hasil[id] = { ...r.hasil[id], tinjau: x, hadiah: { ...r.hasil[id].hadiah, ...t.hadiah[id] } };
+    log(`Peninjau kode (${modelTinjau}): ${kasus.length} pengumuman ≈ $${biayaTinjau.toFixed(4)}${t.galat ? ` · galat ${String(t.galat.message ?? t.galat).slice(0, 120)}` : ""}`);
+    for (const x of kasus) for (const k of x.dipertanyakan) log(`  ${x.game ?? "?"} ${k} → ${t.tinjau[x.id]?.[kunci(k)] ?? "tak terjawab, ditahan"}: ${t.alasan[x.id]?.[kunci(k)] ?? "-"}`);
+  }
   const pesan = feed.pesan.map((p) => {
     if (!r.hasil[p.id]) return p;
     const q = bandingkan({ ...p, ai: undefined }, r.hasil[p.id], kenal.get(p.game), teks[p.id] ?? "");
