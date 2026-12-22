@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T07:41:41.829Z",
+ "updatedAt": "2026-12-22T08:07:11.671Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -729,6 +729,22 @@
     "isi": {
      "id": "Lobby Natal yang baru, Christmas Pass dengan hadiah eksklusif, pet Natal edisi terbatas, dan skin bertema liburan. Event ini berlangsung terbatas waktu.",
      "en": "The Christmas event adds a festive lobby, a Christmas Pass with exclusive rewards, limited-edition Christmas pets, and holiday skins. The event is limited-time."
+    }
+   }
+  ],
+  "build-a-ball": [
+   {
+    "id": "1584843055457769541",
+    "waktu": "2026-12-22T08:00:29.381Z",
+    "url": "https://www.roblox.com/events/2989897231745811104",
+    "jenis": "update",
+    "judul": {
+     "id": "Kelas baru, 2 New Bosses, dan secret loot dalam CHRISTMAS PRESENTS",
+     "en": "New Class, 2 New Bosses, and secret loot in CHRISTMAS PRESENTS"
+    },
+    "isi": {
+     "id": "Update ini menambahkan New Class dan 2 New Bosses, serta secret loot sebagai bagian dari CHRISTMAS PRESENTS.",
+     "en": "This update adds a New Class and 2 New Bosses, along with secret loot as part of CHRISTMAS PRESENTS."
     }
    }
   ],
@@ -5215,6 +5231,9 @@
   "1584836000742375544": "92acde3555b2",
   "1584837251547009078": "6213b45b998a",
   "1584837318408273935": "c917ba4ec799",
-  "1584836786486640710": "41e38ef34775"
+  "1584836786486640710": "41e38ef34775",
+  "1584843055457769541": "3bfe48a505fa",
+  "1584843088189460480": "5956125854fb",
+  "1584843233467441255": "f5bb2d834af8"
  }
 }

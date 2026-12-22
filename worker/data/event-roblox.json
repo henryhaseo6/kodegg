@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T07:06:14.703Z",
+ "updatedAt": "2026-12-22T08:07:11.673Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -815,12 +815,6 @@
    }
   ],
   "build-a-ball": [
-   {
-    "id": "2989897231745811104",
-    "judul": "CHRISTMAS PRESENTS AND",
-    "mulai": "2026-12-22T08:00:29.381Z",
-    "akhir": "2027-01-02T00:00:29.381Z"
-   },
    {
     "id": "6595052805136974604",
     "judul": "THE SECRET OF BALLS",
@@ -3094,6 +3088,12 @@
     "judul": "RAIDS, NEW DUGEON & ZONE?",
     "mulai": "2026-12-23T15:00:56.135Z",
     "akhir": "2026-12-31T10:00:56.135Z"
+   },
+   {
+    "id": "3542990286493975162",
+    "judul": "AWAKENINGS, XMAS + AA",
+    "mulai": "2026-12-26T14:15:46.996Z",
+    "akhir": "2026-12-28T09:00:46.996Z"
    }
   ],
   "steal-with-spider-arms": [
@@ -3356,14 +3356,6 @@
     "judul": "??? STYLE + ??? SHINY",
     "mulai": "2026-12-25T01:10:02.375Z",
     "akhir": "2026-12-31T18:50:02.375Z"
-   }
-  ],
-  "venture-aot": [
-   {
-    "id": "4208347590869254772",
-    "judul": "HARDCORE MODE",
-    "mulai": "2026-12-25T16:00:56.254Z",
-    "akhir": "2026-12-31T05:01:56.254Z"
    }
   ],
   "village-incremental": [
