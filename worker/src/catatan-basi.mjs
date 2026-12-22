@@ -43,6 +43,19 @@ export function poinCatatan(c, now = Date.now()) {
   return out;
 }
 
+const BULAN = "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split(" ");
+/**
+ * Fakta bertanggal di catatan yang masih berlaku (menyebut hari ini atau sesudahnya): patokan jadwal
+ * untuk penulis entri dan pemeriksanya. Tahun yang tak ditulis = tahun yang paling dekat. Murni.
+ */
+export function poinBertanggal(c, now = Date.now(), maks = 40) {
+  const depan = (teks) => [...teks.matchAll(new RegExp(`(?<!\\d)(\\d{1,2}) (${BULAN.join("|")})(?: (\\d{4}))?`, "g"))].some(([, d, b, y]) => {
+    const ini = new Date(now).getUTCFullYear(), pada = (y ? [Number(y)] : [ini - 1, ini, ini + 1]).map((t) => Date.UTC(t, BULAN.indexOf(b), Number(d)));
+    return pada.sort((p, q) => Math.abs(p - now) - Math.abs(q - now))[0] >= now - 2 * 864e5;
+  });
+  return poinCatatan(c, now).filter((p) => depan(p.teks)).slice(0, maks).map((p) => `${p.bagian}: ${p.teks}`);
+}
+
 /**
  * Pengumuman yang perlu dibandingkan: gamenya punya catatan & terbit sesudah catatannya ditulis.
  * Disaring dua kali: sebelum pilihCalon supaya salinan lama tak menggeser yang baru, dan sesudahnya

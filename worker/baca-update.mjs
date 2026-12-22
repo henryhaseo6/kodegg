@@ -27,7 +27,8 @@ import { cekCatatan } from "./cek-catatan.mjs";
 import { usulPanduan } from "./panduan.mjs";
 import { gameBerhalaman } from "../site/src/lib/halaman-game.mjs";
 import { semuaCatatan } from "../site/src/lib/catatan.mjs";
-import { poinCatatan } from "./src/catatan-basi.mjs";
+import { poinBertanggal, poinCatatan } from "./src/catatan-basi.mjs";
+import { alasanTemuan, periksaTulisan } from "./src/periksa-ai.mjs";
 import { bacaSitus } from "./src/situs-resmi.mjs";
 import { bacaEvent } from "./src/event-roblox.mjs";
 import { PANTAU, bacaHalaman, dokumenCatatan, masihTunda } from "./src/pantau-halaman.mjs";
@@ -39,15 +40,21 @@ import { konteksArsip } from "./src/arsip.mjs";
 import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { hanyaKode, tulisEntri } from "./src/entri-update.mjs";
-import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan } from "./src/update-resmi.mjs";
+import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sudahLewat } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const OUT = resolve(DATA, "update-resmi.json");
 export const MODEL = "claude-haiku-5-5";
+// Penulis ringkasan pendek. Diadu 22 Des 2026 pada 49 pengumuman publik, dinilai pemeriksa Sonnet dan
+// dibaca satu per satu: Sonnet 5.6 tak ada yang keliru, Haiku 3 dari 38 keliru dan beberapa kabar benar
+// tertahan pagar. Haiku 8x lebih murah.
+export const MODEL_RINGKAS = "claude-sonnet-5-6";
 // Entri halaman Update (src/entri-update.mjs). Diadu 20 Des 2026 pada 17 update yang teks resminya
 // publik: Sonnet paling tepat dan lengkap (±$0.026 per game per run), Haiku 11× lebih murah tapi
 // masih salah menerjemahkan istilah ("goal" kosmetik jadi "gol"). Rem biaya: src/biaya-ai.mjs.
 export const MODEL_ENTRI = "claude-sonnet-5-5";
+// Pemeriksa tulisan jadi sebelum tayang (src/periksa-ai.mjs).
+export const MODEL_PERIKSA = "claude-sonnet-5-6";
 const MAKS = 60; // pengumuman per run; sisanya jam berikutnya
 const MAKS_EVENT = 36; // di antaranya dari event Roblox, supaya Discord & situs resmi tak tersisih
 const PER_PANGGILAN = 12;
@@ -76,10 +83,12 @@ export async function bacaChannelUpdate(kita) {
 
 /**
  * Ringkas lewat API. Kelompok yang ditolak/terpotong diulang satu per satu; ringkasan yang tak
- * lolos pagar dicoba sekali lagi, lalu dilewati (lebih baik tak tampil daripada salah).
+ * lolos pagar, atau ditandai keliru oleh `pemeriksa` (src/periksa-ai.mjs), dicoba sekali lagi, lalu
+ * dilewati (lebih baik tak tampil daripada salah).
+ * @param {Record<string,string[]>} o.catatan  fakta bertanggal dari catatan redaksi per game (poinBertanggal)
  * @returns {{ update: object[], dibaca: object, ditahan: string[], masuk: number, keluar: number, galat: Error|null }}
  */
-export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = {}, log = console.log } = {}) {
+export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = {}, catatan = {}, model = MODEL, pemeriksa = null, log = console.log } = {}) {
   const r = { update: [], dibaca: {}, ditahan: [], masuk: 0, keluar: 0, galat: null };
   // Judul pengumuman yang sedang dibaca ULANG (diedit developer, atau versi petunjuk baru) tak ikut
   // dihitung "sudah tayang": model akan menganggapnya kabar lama dan ringkasannya hilang.
@@ -88,10 +97,10 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
   const tanya = async (kelompok, perbaiki = null) => {
     const games = [...new Set(kelompok.map((x) => x.game))];
     const res = await client.messages.create({
-      model: MODEL,
+      model,
       max_tokens: 16000, // memuat waktu berpikir (adaptif, bawaan Haiku 5.5)
       system: PETUNJUK,
-      messages: [{ role: "user", content: JSON.stringify({ tercatat: Object.fromEntries(games.filter((g) => judul[g]?.length).map((g) => [g, judul[g]])), pesan: kelompok.map(({ id, game, waktu, teks }) => ({ id, game, nama: nama[game] ?? game, waktu, teks, ...(perbaiki ? { perbaiki } : {}) })) }) }],
+      messages: [{ role: "user", content: JSON.stringify({ tercatat: Object.fromEntries(games.filter((g) => judul[g]?.length).map((g) => [g, judul[g]])), ...(games.some((g) => catatan[g]?.length) ? { catatan: Object.fromEntries(games.filter((g) => catatan[g]?.length).map((g) => [g, catatan[g]])) } : {}), pesan: kelompok.map(({ id, game, waktu, teks }) => ({ id, game, nama: nama[game] ?? game, waktu, teks, ...(perbaiki ? { perbaiki } : {}) })) }) }],
       output_config: { effort: "medium", format: { type: "json_schema", schema: SKEMA } },
     });
     r.masuk += res.usage?.input_tokens ?? 0;
@@ -104,19 +113,28 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
       r.ditahan.push(`${kelompok[0].game} ${kelompok[0].id}: tak terjawab (${res.stop_reason})`);
       return;
     }
-    const per = new Map(hasil.map((h) => [h.id, h]));
+    const per = new Map(hasil.map((h) => [h.id, h])), siap = [], ulang = [];
+    // Tak ditampilkan: tanpa `alasan` = memang bukan kabar update.
+    const lewati = (x, alasan = null) => { r.dibaca[x.id] = x.sidik; r.update.push({ id: x.id, game: x.game, waktu: x.waktu }); if (alasan) r.ditahan.push(`${x.game} ${x.id}: ${alasan}`); };
     for (const x of kelompok) {
       const h = per.get(x.id);
       if (!h) continue; // tak dijawab → tetap di antrean
-      if (h.jenis === "lain") { r.dibaca[x.id] = x.sidik; r.update.push({ id: x.id, game: x.game, waktu: x.waktu }); continue; }
+      if (h.jenis === "lain") { lewati(x); continue; }
       const c = periksa(h, x.teks, { kode: kode[x.id] });
-      if (!c.ok && !perbaiki) { await tanya([x], c.alasan); continue; }
+      if (!c.ok) { if (perbaiki) lewati(x, c.alasan); else ulang.push([x, c.alasan]); continue; }
+      if (h.jenis !== "update" && sudahLewat(h.sampai, x.teks, x.waktu)) { lewati(x, `${h.jenis} sudah habis ${h.sampai}, sebelum pengumumannya terbit`); continue; }
+      siap.push({ x, h, c });
+    }
+    const temuan = pemeriksa && siap.length ? await pemeriksa(siap.map(({ x, c }) => ({ no: x.id, game: nama[x.game] ?? x.game, waktu: x.waktu, sumber: x.teks, isi: c.isi, catatan: catatan[x.game] }))) : new Map();
+    for (const { x, h, c } of siap) {
+      const t = temuan.get(x.id);
+      if (t) { if (perbaiki) lewati(x, `ditahan pemeriksa (${alasanTemuan(t)})`); else ulang.push([x, alasanTemuan(t)]); continue; }
       r.dibaca[x.id] = x.sidik;
-      if (!c.ok) { r.ditahan.push(`${x.game} ${x.id}: ${c.alasan}`); r.update.push({ id: x.id, game: x.game, waktu: x.waktu }); continue; }
-      const sampai = sampaiKapan(h.sampai, x.teks, x.waktu);
+      const sampai = sampaiKapan(h.sampai, x.teks, x.waktu) ?? (h.jenis === "event" ? x.akhir?.slice(0, 10) : null) ?? null;
       r.update.push({ id: x.id, game: x.game, waktu: x.waktu, url: x.url, jenis: h.jenis, ...(sampai ? { sampai } : {}), ...c.isi });
       (judul[x.game] ??= []).push(c.isi.judul.id);
     }
+    for (const [x, alasan] of ulang) await tanya([x], alasan);
   };
   try {
     for (let i = 0; i < calon.length; i += PER_PANGGILAN) await tanya(calon.slice(i, i + PER_PANGGILAN));
@@ -126,14 +144,14 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
 }
 
 /** Entri halaman Update untuk semua game berhalaman yang punya pengumuman baru, tiga game sekaligus. */
-export async function tulisSemua(client, calon, { lama = {}, catatan = {}, nama = {}, kode = {}, model = MODEL_ENTRI, log = console.log } = {}) {
+export async function tulisSemua(client, calon, { lama = {}, catatan = {}, nama = {}, kode = {}, model = MODEL_ENTRI, pemeriksa = null, log = console.log } = {}) {
   const total = { update: [], dibaca: {}, gagal: [], masuk: 0, keluar: 0 };
   const antre = [...Map.groupBy(calon, (x) => x.game)];
   await Promise.all([1, 2, 3].map(async () => {
     for (let g; (g = antre.shift());) {
       const [game, pesan] = g;
       try {
-        const r = await tulisEntri(client, { model, game, nama: nama[game] ?? game, bot: lama[game] ?? [], tangan: catatan[game]?.update ?? [], pesan, kode });
+        const r = await tulisEntri(client, { model, game, nama: nama[game] ?? game, bot: lama[game] ?? [], tangan: catatan[game]?.update ?? [], terjadwal: catatan[game]?.terjadwal ?? [], catatan: catatan[game] ? poinBertanggal(catatan[game]) : [], pesan, kode, pemeriksa });
         total.update.push(...r.update); total.gagal.push(...r.gagal); Object.assign(total.dibaca, r.dibaca);
         total.masuk += r.masuk; total.keluar += r.keluar;
         for (const t of r.ditahan) log(`  entri ditahan — ${t}`);
@@ -218,7 +236,7 @@ async function main() {
     const client = new Anthropic({ maxRetries: 2, timeout: 180_000 }), jatah = calon.slice(0, cepat ? MAKS_CEPAT : MAKS);
     // Game dengan halaman Update sendiri: entri lengkap. Yang tak lolos pagar ikut ringkasan singkat.
     const cumaKode = jatah.filter((x) => permanen.has(x.game) && hanyaKode(x.teks, kita.get(x.game)));
-    const diProses = new Set(jatah.map((x) => x.id)), modelEntri = modelBoleh(MODEL_ENTRI, bacaBiaya(DATA)) ?? MODEL, arsip = arsipAda();
+    const diProses = new Set(jatah.map((x) => x.id)), modelRingkas = modelBoleh(MODEL_RINGKAS, bacaBiaya(DATA)) ?? MODEL, modelEntri = modelBoleh(MODEL_ENTRI, bacaBiaya(DATA)) ?? MODEL, arsip = arsipAda();
     const bahan = jatah.filter((x) => permanen.has(x.game) && !cumaKode.includes(x)).map((x) => {
       const k = konteksArsip(arsip, { ...feed.pesan.find((p) => p.id === x.id), ...x }, { server: SERVER_RESMI }), tulisan = new Set(jatah.filter((y) => y.game === x.game).map((y) => y.teks.slice(0, 80)));
       return { ...x, sebelumnya: gabungKonteks(k.sebelumnya, sebelumnya(feed.pesan, teks, x, { kecuali: diProses })).filter((y) => !tulisan.has(y.teks.slice(0, 80))), terkait: k.terkait };
@@ -228,20 +246,26 @@ async function main() {
     const dariDiscord = new Set([...feed.pesan.map((p) => p.id), ...dariUpdate.map(({ p }) => p.id)]), berentri = new Set(Object.values(lama.update).flat().filter((u) => u.judul).map((u) => u.id));
     const { sisih, biaya: biayaSaring } = modelEntri === MURAH ? { sisih: [], biaya: 0 } : await sisihkan(client, bahan, { dariDiscord, berentri, nama });
     catatBiaya(DATA, "saring", biayaSaring);
-    const lengkap = await tulisSemua(client, bahan.filter((x) => !sisih.includes(x)), { lama: lama.update, catatan, nama, kode, model: modelEntri });
+    // Kalimat yang angkanya benar tapi maksudnya keliru, atau bertentangan dengan catatan redaksi.
+    const modelPeriksa = modelBoleh(MODEL_PERIKSA, bacaBiaya(DATA)) ?? MODEL, periksaan = { biaya: 0, tulisan: 0, ditandai: 0 };
+    const pemeriksa = async (daftar) => { const p = await periksaTulisan(client, daftar, { model: modelPeriksa }); periksaan.biaya += p.biaya; periksaan.tulisan += daftar.length; periksaan.ditandai += p.temuan.size; return p.temuan; };
+    const lengkap = await tulisSemua(client, bahan.filter((x) => !sisih.includes(x)), { lama: lama.update, catatan, nama, kode, model: modelEntri, pemeriksa });
     lengkap.biaya = usd(modelEntri, lengkap.masuk, lengkap.keluar);
     catatBiaya(DATA, "entri", lengkap.biaya);
-    r = await ringkas(client, [...jatah.filter((x) => !permanen.has(x.game)), ...lengkap.gagal], { tercatat: lama.update, nama, kode });
+    r = await ringkas(client, [...jatah.filter((x) => !permanen.has(x.game)), ...lengkap.gagal], { model: modelRingkas, tercatat: lama.update, nama, kode, pemeriksa, catatan: Object.fromEntries([...new Set(jatah.map((x) => x.game))].filter((g) => catatan[g]).map((g) => [g, poinBertanggal(catatan[g])])) });
     r.update.push(...lengkap.update);
     Object.assign(r.dibaca, lengkap.dibaca, Object.fromEntries([...cumaKode, ...sisih].map((x) => [x.id, x.sidik])));
     r.lengkap = lengkap;
-    catatBiaya(DATA, "ringkasan", usd(MODEL, r.masuk, r.keluar));
+    r.biaya = usd(modelRingkas, r.masuk, r.keluar);
+    catatBiaya(DATA, "ringkasan", r.biaya);
+    catatBiaya(DATA, "periksa", periksaan.biaya);
+    if (periksaan.tulisan) console.log(`Pemeriksa tulisan: ${periksaan.ditandai} dari ${periksaan.tulisan} ditandai keliru ≈ $${periksaan.biaya.toFixed(4)}`);
     if (r.galat) console.log(`::warning title=Update resmi::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
   }
   if (cepat && !Object.keys(r.dibaca).length) return keluar({ tayang: 0 }); // API tak menjawab: jangan menyimpan apa pun
   const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const tayang = r.update.filter((u) => u.judul);
-  console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${usd(MODEL, r.masuk, r.keluar).toFixed(4)}`);
+  console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${(r.biaya ?? 0).toFixed(4)}`);
   if (r.lengkap?.masuk) console.log(`Entri halaman Update: ${r.lengkap.update.length} entri, ${r.lengkap.gagal.length} pesan diserahkan ke ringkasan singkat · ${r.lengkap.masuk} token masuk, ${r.lengkap.keluar} keluar ≈ $${r.lengkap.biaya.toFixed(4)}`);
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}]${u.rincian ? ` ${u.rincian.id.length} poin` : ""} ${u.judul.id}`);
   const { updatedAt: _, ...dulu } = lama;

@@ -382,5 +382,6 @@ export default {
     en: ["Summarised from the patch notes on the official website. The latest announcements are on the", "official NTE Discord"],
   },
   update: UPDATE.filter(tayang),
+  terjadwal: UPDATE.filter((u) => !tayang(u)), // cuma dibaca bot (worker/src/entri-update.mjs), supaya updatenya tak ditulis dua kali
   gambar: [],
 };

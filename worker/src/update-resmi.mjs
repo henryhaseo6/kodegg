@@ -13,7 +13,7 @@ import { BAHASA_SITUS, bagianSitus } from "./discord-bahasa.mjs";
 export const NAMA_UPDATE = /^update-resmi/;
 export const JENIS = ["update", "jadwal", "event", "lain"];
 // Naikkan bila PETUNJUK atau pagarnya berubah, lalu tulis di perluDibaca apa yang dibaca ulang.
-export const VERSI_RINGKAS = 4;
+export const VERSI_RINGKAS = 5;
 export const UMUR_BACA_HARI = 7; // pengumuman yang lebih tua tak diringkas lagi
 const TUNGGU_NYASAR_MS = 60 * 60e3; // kode di channel update baru dilaporkan sesudah sejam
 const SIMPAN_HARI = 45; // cukup yang terbaru, kecuali game yang punya halaman Update sendiri
@@ -69,10 +69,20 @@ export function pilihCalon(daftar, dibaca, now = Date.now()) {
     // Pesan yang di-Follow tiba saat DITERUSKAN (Anime Crusaders X 13 menit sesudah aslinya); waktu
     // terbit aslinya ada di ID pesan pada tautannya.
     const asli = /\/(\d{17,20})$/.exec(p.url ?? "")?.[1];
-    out.set(p.id, { id: p.id, waktu: new Date(asli ? Math.min(t, waktuId(asli)) : t).toISOString(), game: p.game, platform: p.platform, url: p.url ?? null, teks: isi, sidik: s, ...(p.halaman ? { halaman: p.halaman } : {}) });
+    out.set(p.id, { id: p.id, waktu: new Date(asli ? Math.min(t, waktuId(asli)) : t).toISOString(), game: p.game, platform: p.platform, url: p.url ?? null, teks: isi, sidik: s, ...(p.halaman ? { halaman: p.halaman } : {}), ...(p.akhir ? { akhir: p.akhir } : {}) });
   }
   return [...out.values()].sort((a, b) => a.game.localeCompare(b.game) || a.waktu.localeCompare(b.waktu));
 }
+
+/**
+ * Salah baca yang lolos dari pagar angka & istilah (22 Des 2026: 4 dari 54 tulisan). Angka dan namanya
+ * benar, maksudnya keliru: nama versi berkoma dikira daftar isi, awal rentang dikira akhirnya, dan
+ * tanggal satu karakter ditempelkan ke karakter lain. Dipakai juga oleh entri-update.mjs.
+ */
+export const ATURAN_BACA = `- Nama versi, event, atau update yang memuat koma atau "and" tetap SATU nama: "Version 3.2: Ember, Ash and Echo" bernama "Ember, Ash and Echo", dan tiga kata itu bukan daftar isinya. Tulis utuh, jangan diurai.
+- Rentang "A - B" berarti mulai di A dan berakhir di B. "Version 3.2 Update - 2026-11-05 11:59" artinya mulai sesudah Version 3.2 Update dan berakhir 5 November 2026 pukul 11:59, bukan berlangsung sampai update itu.
+- Tanggal hanya berlaku untuk hal yang disebut bersamanya. Kalau dua karakter, banner, atau event disebut tetapi tanggalnya hanya tertulis untuk salah satunya, jangan memberi tanggal itu ke yang lain.
+- Teks yang terpotong ("…", atau berhenti di tengah kalimat) hanya dipakai sampai bagian yang utuh. Jangan menerka lanjutannya.`;
 
 export const PETUNJUK = `Kamu memilih pengumuman resmi developer game yang layak masuk bagian "Update terbaru" di halaman game KodeGG, lalu meringkasnya dalam bahasa Indonesia dan bahasa Inggris.
 
@@ -83,7 +93,7 @@ Pilih "jenis":
 - "update": versi, patch, atau update yang sudah rilis, atau rincian isinya (unit, karakter, map, mode, perbaikan, perubahan balance) yang membuat pemain tahu apa yang berubah.
 - "jadwal": waktu maintenance, waktu rilis update, atau penundaan, dengan waktu yang jelas.
 - "event": event atau banner DI DALAM game yang mulai, berakhir, atau diumumkan waktunya, dengan isi yang jelas. Tips resmi untuk event yang sedang berjalan juga masuk sini.
-- "lain": selebihnya. Termasuk: perkenalan atau pratinjau karakter, trailer, cerita, ulang tahun, fanart, pemenang lomba, undian, polling, survei, event di Discord atau media sosial, merchandise, acara offline, paket berbayar dan promosi toko, pengumuman yang isinya kode redeem beserta hadiahnya (kodenya sudah punya tempat sendiri), promosi game lain, pesan pendek yang tak jelas tanpa pesan lain ("update in 35 minutes"), pesan yang bukan berbahasa Inggris atau Indonesia, dan kabar yang sama dengan judul di "tercatat".
+- "lain": selebihnya. Termasuk: perkenalan atau pratinjau karakter, trailer, cerita, ulang tahun, fanart, pemenang lomba, undian, polling, survei, event di Discord atau media sosial, merchandise, acara offline, paket berbayar dan promosi toko, pengumuman yang isinya kode redeem beserta hadiahnya (kodenya sudah punya tempat sendiri), promosi game lain, event atau jadwal yang waktunya sudah habis sebelum "waktu" pesannya terbit (tweet lama yang baru diteruskan), pesan pendek yang tak jelas tanpa pesan lain ("update in 35 minutes"), pesan yang bukan berbahasa Inggris atau Indonesia, dan kabar yang sama dengan judul di "tercatat".
 Kalau beberapa pesan mengabarkan hal yang sama, pilih satu yang paling lengkap dan beri "lain" untuk sisanya. Kalau ragu, pilih "lain".
 
 Cara menulis (selain "lain"):
@@ -91,12 +101,14 @@ Cara menulis (selain "lain"):
 - isi_id dan isi_en: satu atau dua kalimat, paling panjang 280 huruf, berisi hal yang paling berguna buat pemain. Kedua bahasa memuat fakta yang sama. Jangan mengulang judul.
 - Tulis tentang gamenya, jangan mengomentari pengumumannya ("update log di pengumuman ini kosong", "pengumuman yang sama juga"). Bagian yang kosong atau tautan yang hilang diabaikan saja.
 - Hanya fakta yang tertulis di teks pesan itu sendiri, bukan dari pesan lain. Jangan menebak, menyimpulkan, atau menambah pengetahuanmu sendiri tentang gamenya.
+${ATURAN_BACA}
+- "catatan" (kadang ada di masukan): fakta bertanggal tentang game itu yang sudah dicek redaksi. Jangan menulis yang bertentangan dengannya; bagian yang berbeda tidak usah disebut.
 - Semua angka disalin apa adanya. Tanggal ditulis dengan angka ("18 Desember 2026", "18 December 2026"), jamnya beserta zona waktu yang tertulis. Kalau zona waktunya tidak disebut, tulis tanggalnya saja. Kalau tahunnya tidak disebut, jangan ditambahkan.
 - Waktu tidak pernah ditulis relatif ("dalam 5 hari", "3 hari lagi", "besok", "hari ini", "minggu depan", "in 5 days", "tomorrow", "this week"), karena ringkasanmu dibaca beberapa hari kemudian. Tulis tanggalnya. Kalau teksnya hanya memberi waktu relatif tanpa tanggal, waktunya tidak disebut; kalau tanpa itu isinya tidak ada lagi, pilih "lain".
 - Nama karakter, unit, item, mode, event, versi, dan istilah game disalin persis dan TIDAK diterjemahkan, juga di dalam kalimat bahasa Indonesia: "Holy Flower Fairy Selection Pool", "wave", "guarantee", "pity", "Garment", bukan "Pool Pemilihan", "gelombang", "jaminan", atau "kostum".
 - "leaves", "is gone", atau "ends" ditulis "hilang" atau "berakhir", bukan "keluar", yang dibaca pemain sebagai "dirilis". "map" tetap "map", bukan "peta".
 - Tulis dengan kalimat sendiri yang tenang dan langsung. Tanpa emoji, tanda seru, ajakan membeli atau gacha, nama pemain, tautan, atau kode redeem.
-- "sampai": tanggal terakhir info ini masih berguna, format YYYY-MM-DD, kalau tertulis di teks: hari terakhir event atau banner, atau hari maintenance/rilisnya. Kalau tidak tertulis, teks kosong.
+- "sampai": tanggal terakhir info ini masih berguna, format YYYY-MM-DD, kalau tertulis di teks: hari terakhir event atau banner, atau hari maintenance/rilisnya. Kalau tahunnya tidak tertulis, pakai tahun yang paling dekat dengan "waktu" pesannya. Kalau tanggalnya tidak tertulis, teks kosong.
 - "istilah": semua nama dan istilah game yang kamu pakai, disalin persis dari teks.
 Untuk "lain", semua kolom selain id dan jenis diisi teks atau daftar kosong.`;
 
@@ -159,9 +171,20 @@ export function waktuRelatif(teks, istilah = []) {
   return null;
 }
 
+// Kalimat tentang pengumumannya, bukan gamenya: "Bagian kompensasi belum tercantum di teks ini",
+// "postingan ini tidak menyebut tanggalnya" (Haiku, 22 Des 2026, padahal petunjuknya sudah melarang).
+const KOMENTAR = [
+  "(?:teks|postingan|unggahan|pesan|pengumuman)(?:nya)?(?: ini)? (?:juga )?(?:tidak|belum|tak) (?:menyebut|mencantum|memuat|menjelas|merinci|memberi|menulis)",
+  "(?:tidak|belum|tak) (?:di|ter)(?:sebut|cantum|muat|jelas|rinci|tulis)(?:kan)? (?:di|dalam|pada) (?:teks|postingan|unggahan|pesan|pengumuman)",
+  "(?:this|the) (?:post|text|announcement|message) (?:does not|doesn't|did not|didn't) (?:mention|give|include|say|state|list|specify|provide)",
+  "not (?:included|mentioned|stated|given|listed|specified|provided) in (?:this|the) (?:post|text|announcement|message)",
+].map((x) => new RegExp(x, "iu"));
+const mengomentari = (s) => KOMENTAR.some((r) => r.test(rata(s)));
+
 /**
  * Catatan "sudah dibaca" sesudah versi aturannya naik: versi 2 (istilah) membaca ulang semuanya,
- * versi 3 (waktu relatif) hanya ringkasan yang melanggar, versi 4 (pilihan kata) tak satu pun.
+ * versi 3 (waktu relatif) hanya ringkasan yang melanggar, versi 4 (pilihan kata) dan 5 (rentang, nama
+ * versi, event yang sudah lewat) tak satu pun.
  */
 export function perluDibaca({ versi = 1, dibaca = {}, update = {} } = {}) {
   if (versi < 2) return {};
@@ -195,6 +218,7 @@ export function periksa(h, teks, { kode = [], konteks = "" } = {}) {
   for (const i of h.istilah ?? []) if (String(i).trim() && keluaran.includes(rata(i)) && !asli.includes(rata(i))) return tolak(`istilah "${i}" tak ada di pengumuman`);
   for (const k of kode) if (semua.some((s) => s.includes(k))) return tolak(`memuat kode ${k}`);
   for (const s of semua) { const w = waktuRelatif(s, h.istilah); if (w) return tolak(`waktu relatif "${w}", tulis tanggalnya atau jangan sebut waktunya`); }
+  if (semua.some(mengomentari)) return tolak("mengomentari pengumumannya; tulis tentang gamenya saja, bagian yang tidak ada tidak usah disebut");
   // Istilah yang dipakai di versi Inggris harus tertulis sama di versi Indonesia (18 Des 2026:
   // "Holy Flower Fairy Selection Pool" sempat jadi "Pool Pemilihan Holy Flower Fairy").
   const en = rata([x.judul.en, x.isi.en, ...poin.map((r) => r.en)].join(" \n ")), indo = rata([x.judul.id, x.isi.id, ...poin.map((r) => r.id)].join(" \n "));
@@ -211,6 +235,20 @@ export function sampaiKapan(sampai, teks, waktu) {
   const t = m ? Date.parse(`${m[0]}T23:59:59Z`) : NaN, mulai = Date.parse(waktu);
   if (!Number.isFinite(t) || t < mulai - 864e5 || t - mulai > 120 * 864e5) return null;
   return angka(teks).includes(String(Number(m[3]))) ? m[0] : null;
+}
+
+/**
+ * Event atau jadwal yang sudah habis saat pengumumannya terbit? NIKKE meneruskan tweet beberapa hari
+ * sesudahnya: "The Co-Op battle has started … Until 20 Dec, 23:59 (UTC+9)" tiba 21 Des 2026. Jam dan
+ * zona yang tertulis sesudah tanggalnya dipakai; tanpa itu, akhir harinya ditambah kelonggaran zona. Murni.
+ */
+export function sudahLewat(sampai, teks, waktu) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(sampai ?? "").trim());
+  if (!m || !angka(teks).includes(String(Number(m[3])))) return false;
+  const hari = Date.UTC(+m[1], +m[2] - 1, +m[3]), h = Number(m[3]);
+  const jam = new RegExp(`(?<!\\d)0?${h}(?!\\d)[^\\n]{0,20}?(?<!\\d)(\\d{1,2}):(\\d{2})[^\\n\\d]{0,12}?(?:UTC|GMT)\\s*([+-]\\d{1,2})?`, "giu");
+  const akhir = [...String(teks).matchAll(jam)].map((x) => hari + Number(x[1]) * 36e5 + Number(x[2]) * 6e4 - Number(x[3] ?? 0) * 36e5);
+  return (akhir.length ? Math.max(...akhir) : hari + 36 * 36e5) < Date.parse(waktu);
 }
 
 /**
