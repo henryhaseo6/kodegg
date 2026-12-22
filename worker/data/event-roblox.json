@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T05:06:03.934Z",
+ "updatedAt": "2026-12-22T06:01:58.442Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -498,6 +498,14 @@
     "akhir": "2027-01-01T23:55:21.089Z"
    }
   ],
+  "apple-ipad-original": [
+   {
+    "id": "1006607248667050620",
+    "judul": "MASSIVE UPDATE!",
+    "mulai": "2026-12-25T14:00:01.226Z",
+    "akhir": "2026-12-26T00:00:01.226Z"
+   }
+  ],
   "arise-a-shadow": [
    {
     "id": "1968946509846282890",
@@ -834,6 +842,14 @@
     "akhir": "2027-01-09T18:00:01.018Z"
    }
   ],
+  "build-a-steal-an-egg": [
+   {
+    "id": "4586234397054861932",
+    "judul": "ROAD TO NEW YEAR!",
+    "mulai": "2026-12-23T22:00:44.237Z",
+    "akhir": "2026-12-25T22:00:44.237Z"
+   }
+  ],
   "build-a-striker": [
    {
     "id": "7269073680647455331",
@@ -1125,7 +1141,7 @@
   "cook-and-sell": [
    {
     "id": "2003590222459306576",
-    "judul": "Holiday Update!",
+    "judul": "Holiday + New Recipes!",
     "mulai": "2026-12-22T16:00:08.214Z",
     "akhir": "2026-12-22T17:00:08.214Z"
    }
@@ -2678,6 +2694,14 @@
     "judul": "Catmas",
     "mulai": "2026-12-24T16:00:04.416Z",
     "akhir": "2026-12-26T16:00:04.416Z"
+   }
+  ],
+  "roblox-go-fishing": [
+   {
+    "id": "3996375374012482194",
+    "judul": "Xmas Extension",
+    "mulai": "2026-12-26T14:00:32.227Z",
+    "akhir": "2026-12-28T22:28:32.227Z"
    }
   ],
   "rogue-piece": [
