@@ -1,7 +1,7 @@
 // Halaman Update & Panduan per game (src/lib/halaman-game.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiPanduan, jangkar, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
+import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiPanduan, jangkar, kelompokEvent, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
 import { catatanGame, semuaCatatan } from "../src/lib/catatan.mjs";
 
 const NOW = Date.parse("2026-12-19T12:00:00Z");
@@ -44,7 +44,7 @@ test("pembagian catatan: tiap bagian tepat di satu halaman", () => {
   const x = [{ a: 1 }, { a: 2, soal: "kode" }, { a: 3, soal: "update" }];
   assert.deepEqual(["panduan", "kode", "update"].map((s) => menurutSoal(x, s).map((y) => y.a)), [[1], [2], [3]]);
   assert.deepEqual(menurutSoal(undefined, "kode"), []);
-  for (const [id, c] of semuaCatatan()) for (const b of [c.angka ?? [], c.lain].flat()) assert.ok(["panduan", "kode", "update", ...(c.hero ? ["hero"] : [])].includes(b.soal ?? "panduan"), id);
+  for (const [id, c] of semuaCatatan()) for (const b of [c.angka ?? [], c.lain].flat()) assert.ok(["panduan", "kode", "update", ...(c.hero ? ["hero"] : []), ...(c.event ? ["event"] : [])].includes(b.soal ?? "panduan"), id);
 });
 
 test("halaman hanya untuk game yang bahannya cukup, dan isinya lengkap dua bahasa", () => {
@@ -69,7 +69,7 @@ test("halaman hanya untuk game yang bahannya cukup, dan isinya lengkap dua bahas
 });
 
 test("halaman Hero hanya untuk game yang punya datanya, dan penanda tautannya tak kembar", () => {
-  assert.deepEqual(subGame("wos"), ["update", "panduan", "hero"]);
+  assert.deepEqual(subGame("wos"), ["update", "panduan", "event", "hero"]);
   assert.deepEqual(subGame("adopt-me"), ["update", "panduan"]);
   assert.deepEqual(subPaths("game/w", "hero"), { id: "/id/game/w/hero/", en: "/en/game/w/heroes/" });
   assert.deepEqual(subGame("r1999"), ["update", "panduan", "karakter"]);
@@ -95,4 +95,21 @@ test("tabel angka: lebarnya sama dengan judul kolomnya di dua bahasa", () => {
 test("syarat halaman Update: sepuluh entri, atau tujuh entri yang tebal", () => {
   const u = (n, butir) => ({ update: Array.from({ length: n }, () => ({ ...(butir ? { rincian: { id: Array(butir).fill("x"), en: [] } } : {}) })) });
   assert.deepEqual([u(MIN_UPDATE, 0), u(9, 0), u(7, 5), u(7, 4), u(6, 9)].map(cukupUpdate), [true, false, true, false, false]);
+});
+
+test("halaman Event Whiteout Survival: semua bagian masuk kelompok, jangkar unik, tabel lurus, dan angkanya sama di dua bahasa", async () => {
+  const c = Object.fromEntries(semuaCatatan()).wos, bagian = c.angka.filter((a) => a.soal === "event"), n = (s) => (s.match(/\d+/g) ?? []).sort().join();
+  assert.equal(kelompokEvent(c).flatMap((k) => k.bagian).length, bagian.length);
+  assert.ok(kelompokEvent(c).every((k) => k.bagian.length >= 3));
+  const j = [c.event.jadwal, ...bagian].map((a) => jangkar(a.judul.en));
+  assert.equal(new Set(j).size, j.length);
+  for (const l of ["id", "en"]) assert.ok(c.event.ket[l].length <= 125, `${l}: ${c.event.ket[l].length}`);
+  for (const x of [c.event.jadwal, ...bagian.flatMap((a) => a.tabel ?? [])]) {
+    const [id, en] = Array.isArray(x.data) ? [x.data, x.data] : [x.data.id, x.data.en];
+    assert.equal(id.length, en.length, x.judul.en);
+    id.forEach((r, i) => { assert.equal(n(r.join(" ")), n(en[i].join(" ")), r[0]); for (const y of [r, en[i]]) { assert.equal(y.length, x.kolom.id.length, r[0]); assert.ok(y.every(Boolean), r[0]); } });
+  }
+  // Potret hero di tabel rasio & Bear Hunt memang ada berkasnya.
+  const { existsSync } = await import("node:fs");
+  for (const x of [...c.tabel, ...bagian.flatMap((a) => a.tabel ?? [])].filter((y) => y.ikon)) for (const r of x.data) for (const i of x.ikon.kolom) for (const h of r[i].split(", ")) assert.ok(existsSync(new URL(`../public${x.ikon.url(h)}`, import.meta.url)), h);
 });

@@ -2,7 +2,8 @@
 // #state_transfer_preview & #social_media_feed (isi postingan Facebook resminya) dari Discord resmi, plus FAQ di
 // forum Discord itu: Building, Item, Combat, Troops, Resource, Survivors, Alliance, Facility/Fortress/Sunfire Castle, Foundry Battle,
 // Mercenary Prestige, State, State Transfer, State Merger, Frostdragon Tyrant, Auto-Hunting, Top Up, Troubleshooting, dan Other (disalin pemilik situs 21 Des 2026),
-// serta panduan pemain di forum yang sama (hero, XP, bintang, widget, gear).
+// serta panduan pemain di forum yang sama (hero, XP, bintang, widget, gear, dan sejak 22 Des 2026 #guide_submission,
+// #event-guide, #other-guide, #faqs & #wiki-guide-submission). Isi halaman Event ada di ./wos-event.mjs.
 // Wiki resminya (whiteoutsurvival.wiki, dibaca 21 Des 2026) jadi sumber utama hero, pet, expert, umur state, dan tabel biaya. Data kode: worker/src/riwayat-wos.mjs. Nama mode, item,
 // dan angka verbatim. Tak ada yang diuji di dalam game.
 // FAQ-nya berumur (2023–2024). Yang sudah dibantah pengumuman lebih baru tak dipakai: "state merge belum ada"
@@ -10,10 +11,12 @@
 // (Mar 2023; peta Facility Sep 2023 cuma punya Expedition Facility Lv.3, 15%), dan Sunfire Castle jam 10:00 UTC
 // (Feb 2023, digeser ke 12:00 UTC pada April 2023). Harga pack tak ditulis.
 import hero from "./wos-hero.mjs";
+import { ANGKA_EVENT, PVP, event } from "./wos-event.mjs";
 import { CHIEF_CHARM, CHIEF_GEAR, FIRE_CRYSTAL, FURNACE } from "./wos-tabel.mjs";
 
 export default {
   hero,
+  event,
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
     topik: { id: "Biaya Furnace, Chief Gear & State Transfer", en: "Furnace Costs, Chief Gear & State Transfer" },
@@ -22,11 +25,11 @@ export default {
       en: "The big Whiteout Survival updates and the changes you will notice most, summarised from the official update notes since December 2025.",
     },
     panduan: {
-      id: "Biaya Furnace dan Chief Gear, umur state, cara kerja pertempuran, sampai State Transfer.",
-      en: "Furnace and Chief Gear costs, the server timeline, and how combat, alliances and State Transfer work.",
+      id: "Biaya Furnace dan Chief Gear, umur state, rasio pasukan, rutinitas harian, sampai State Transfer.",
+      en: "Furnace and Chief Gear costs, the server timeline, troop ratios, a daily routine and State Transfer.",
     },
   },
-  diperbarui: "2026-12-21T05:16:00Z",
+  diperbarui: "2026-12-22T05:28:00Z",
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/wos-atas.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Century Games",
@@ -42,8 +45,8 @@ export default {
     },
     {
       sampai: "2026-12-31T23:59:00Z",
-      id: ["Voting Avatar Frame ulang tahun ke-4", "Karya untuk lomba desain Avatar Frame bisa dikirim sampai 21 Desember. Lima finalis dipilih tim seni gamenya, lalu pemain memberi suara pada 26 sampai 31 Desember. Pemenangnya diumumkan 1 sampai 5 Januari."],
-      en: ["Fourth anniversary Avatar Frame vote", "Entries for the Avatar Frame design contest are open until 21 December. The art team picks five finalists, then players vote from 26 to 31 December. Winners are announced between 1 and 5 January."],
+      id: ["Voting Avatar Frame ulang tahun ke-4", "Pengiriman karya ditutup 21 Desember. Tim seni gamenya memilih lima finalis, lalu pemain memberi suara pada 26 sampai 31 Desember. Pemenangnya diumumkan 1 sampai 5 Januari."],
+      en: ["Fourth anniversary Avatar Frame vote", "Entries closed on 21 December. The art team picks five finalists, then players vote from 26 to 31 December. Winners are announced between 1 and 5 January."],
     },
     {
       sampai: "2027-01-03T00:00:00Z",
@@ -74,6 +77,7 @@ export default {
       ket: { id: "Total untuk menyelesaikan satu tier dengan semua bintangnya, per satu potong gear. Terbuka di Furnace Lv. 22, dan T6 baru ada setelah state-mu punya hero Gen 6.", en: "The total to finish one tier with all its stars, for a single piece. It unlocks at Furnace Lv. 22, and T6 only appears once your state has Gen 6 heroes." } },
     { ...CHIEF_CHARM, judul: { id: "Bahan Chief Charm per level", en: "Chief Charm materials per level" },
       ket: { id: "Dihitung dari level sebelumnya, per satu charm. Terbuka di Furnace Lv. 25.", en: "Counted from the previous level, for a single charm. It unlocks at Furnace Lv. 25." } },
+    PVP,
   ],
   angka: [
     {
@@ -212,7 +216,7 @@ export default {
     },
     {
       judul: { id: "Facility, Fortress, dan Sunfire Castle", en: "Facilities, Fortresses and Sunfire Castle" },
-      ket: { id: "Dari FAQ dan peta di Discord resminya, ditulis Februari sampai September 2023.", en: "From the FAQ and maps on the official Discord, written between February and September 2023." },
+      ket: { id: "Dari FAQ dan peta di Discord resminya tahun 2023. Aturan Sunfire Castle dari wiki resmi, dibaca 22 Desember 2026.", en: "From the FAQ and maps on the official Discord in 2023. Sunfire Castle rules from the official wiki, read on 22 December 2026." },
       baris: [
         { nama: { id: "Bonus Facility 5% dan 8%", en: "Facility bonuses of 5% and 8%" }, id: "Construction dan Tech memberi 5% di Lv.1 dan 8% di Lv.3. Weapons (Attack) dan Defense memberi 5% di Lv.2 dan 8% di Lv.4.", en: "Construction and Tech give 5% at Lv.1 and 8% at Lv.3. Weapons (Attack) and Defense give 5% at Lv.2 and 8% at Lv.4." },
         { nama: { id: "Facility dengan satu level", en: "Single-level Facilities" }, id: "Gathering dan Production 5% (Lv.1), Training 5% (Lv.2), dan Expedition 15% kecepatan march (Lv.3).", en: "Gathering and Production 5% (Lv.1), Training 5% (Lv.2), and Expedition 15% march speed (Lv.3)." },
@@ -221,26 +225,15 @@ export default {
         { nama: "Fortress & Stronghold", id: "Alliance memilih 3 dari 5 jam yang ditawarkan, dan yang paling banyak dipilih menjadi jam perang. Bertahan 30 menit untuk menguasainya.", en: "Alliances pick 3 of the 5 times on offer, and the most popular one becomes the battle time. Hold it for 30 minutes to capture it." },
         { nama: { id: "Baru pindah alliance", en: "Just switched alliance" }, id: "Kamu tidak bisa ikut perang Fortress dalam 24 jam pertama setelah bergabung.", en: "You cannot fight for a Fortress during the first 24 hours after joining." },
         { nama: { id: "Zona merah Sunfire Castle", en: "Sunfire Castle red zone" }, id: "Dua jam sebelum perang ada badai yang melempar semua kota keluar dari zona merah. Teleport ke sana setelah badai berhenti, satu jam sebelum mulai.", en: "Two hours before the battle a storm throws every city out of the red zone. Teleport in after it stops, one hour before the start." },
-        { nama: { id: "Menang di Sunfire Castle", en: "Winning Sunfire Castle" }, id: "Pemenangnya alliance yang paling lama menduduki kastel. Kuasai juga turret-nya, karena turret milik lawan terus melukai pasukan di dalam kastel.", en: "The alliance that holds the castle the longest wins. Take the turrets too, because enemy turrets keep damaging the troops inside." },
-        { nama: "President", id: "Siapa pun di alliance pemenang bisa dipilih. Kalau tidak dipilih dalam 2 jam, gelarnya jatuh ke ketua alliance. President tidak bisa keluar dari alliance selama menjabat.", en: "Anyone in the winning alliance can be chosen. If nobody is picked within 2 hours, the title goes to the alliance leader. The President cannot leave the alliance while in office." },
-      ],
-    },
-    {
-      judul: { id: "Foundry Battle", en: "Foundry Battle" },
-      ket: { id: "Dari FAQ Foundry Battle di Discord resminya, ditulis 2023.", en: "From the Foundry Battle FAQ on the official Discord, written in 2023." },
-      baris: [
-        { nama: { id: "Syarat", en: "Requirement" }, id: "Alliance harus masuk 20 besar Alliance Power tepat sebelum tahap voting dimulai.", en: "Your alliance must be in the top 20 for Alliance Power right before voting starts." },
-        { nama: { id: "Persiapan", en: "Preparation" }, id: "Voting jam selama 2 hari, pendaftaran oleh R4 dan R5 selama 2 hari, lalu pencarian lawan selama 2 hari.", en: "2 days of voting on the time, 2 days of registration by R4 and R5, then 2 days of matchmaking." },
-        { nama: { id: "Peserta", en: "Participants" }, id: "Sampai 30 petarung dan 10 cadangan. Pertarungannya berlangsung satu jam.", en: "Up to 30 combatants and 10 substitutes. The battle lasts one hour." },
-        { nama: { id: "Pasukan yang terluka", en: "Wounded troops" }, id: "Sembuh sendiri begitu event selesai.", en: "They recover on their own when the event ends." },
-        { nama: { id: "Tips poin", en: "Points tip" }, id: "Incar bangunan yang sudah lama dikuasai satu pihak. Saat pemiliknya berganti, poin yang terkumpul berserakan di sekitarnya dan bisa diambil siapa saja.", en: "Watch buildings that one side has held for a long time. When the owner changes, the collected points scatter around it and anyone can pick them up." },
+        { nama: { id: "Menang di Sunfire Castle", en: "Winning Sunfire Castle" }, id: "Perangnya 5 jam, mulai 12.00 UTC. Menang langsung kalau menahan kastel 2,5 jam berturut-turut, dan kalau tidak ada, yang paling lama menduduki. Kuasai juga turret-nya, karena turret milik lawan terus melukai pasukan di dalam.", en: "The battle lasts 5 hours from 12:00 UTC. Holding the castle for 2.5 hours in a row wins it outright, and otherwise the longest holder wins. Take the turrets too, because enemy turrets keep damaging the troops inside." },
+        { nama: "President", id: "Ketua alliance pemenang bisa memilih siapa pun di alliance-nya dalam 10 jam. Kalau tidak, ia sendiri yang menjabat. President tidak bisa keluar dari alliance selama menjabat.", en: "The winning alliance's leader can pick anyone in the alliance within 10 hours. Otherwise the leader takes the title. The President cannot leave the alliance while in office." },
       ],
     },
     {
       judul: { id: "State Transfer: aturan utamanya", en: "State Transfer: the main rules" },
       ket: { id: "Dari FAQ resmi bulan Oktober 2024. Event-nya belakangan dibuka sebulan sekali, dan grupnya diumumkan beberapa hari sebelumnya.", en: "From the official FAQ of October 2024. The event has lately been held once a month, with the groups announced a few days in advance." },
       baris: [
-        { nama: { id: "Bisa pindah ke mana", en: "Where you can go" }, id: "Hanya ke state di grup yang sama, dan karaktermu tidak boleh lebih dari 90 hari lebih tua daripada state tujuan. Pindahnya permanen.", en: "Only to a state in the same group, and your character cannot be more than 90 days older than that state. The move is permanent." },
+        { nama: { id: "Bisa pindah ke mana", en: "Where you can go" }, id: "Hanya ke state di grup yang sama, dan karaktermu tidak boleh lebih dari 90 hari lebih tua daripada state tujuan. Menurut pemain batasnya naik menjadi 180 hari sejak Januari 2025, jadi cek di layar transfer. Pindahnya permanen.", en: "Only to a state in the same group, and your character cannot be more than 90 days older than that state. Players say the limit went up to 180 days in January 2025, so check the transfer screen. The move is permanent." },
         { nama: "Transfer Pass", id: "Butuh 1 sampai 50, dihitung dari Transfer Score kamu dan Transfer Rating state tujuan. Alliance Shop menjual 1 per minggu, dan bisa ditabung dari sekarang.", en: "You need 1 to 50, based on your Transfer Score and the state's Transfer Rating. The Alliance Shop sells 1 per week, and you can save them up ahead of time." },
         { nama: { id: "Kuota per state", en: "Slots per state" }, id: "Ordinary State menerima 55 pemain dan Leading State 30. Siapa cepat dia dapat.", en: "An Ordinary State takes 55 players and a Leading State 30, first come, first served." },
         { nama: "Special Invite", id: "Untuk pemain yang melebihi Power Cap. Tiap state punya maksimal 3, dan yang terpakai kembali 1 setiap tanggal 1. Transfer Pass tetap harus dibayar.", en: "For players above the Power Cap. Each state holds up to 3 and gets 1 used invite back on the 1st of every month. You still have to pay the Transfer Passes." },
@@ -262,13 +255,48 @@ export default {
       ],
     },
     {
-      judul: { id: "Frostdragon Tyrant", en: "Frostdragon Tyrant" },
-      ket: { id: "Dari FAQ resmi bulan September 2024, saat event ini pertama kali diadakan.", en: "From the official FAQ of September 2024, when the event was first held." },
+      judul: { id: "Rutinitas harian", en: "A daily routine" },
+      ket: { id: "Dari panduan pemain di Discord resminya, Agustus 2026. Jam mengikuti isi ulang Intel.", en: "From a player guide on the official Discord, August 2026. The times follow the Intel refresh." },
       baris: [
-        { nama: { id: "Lawan", en: "Matchmaking" }, id: "State dengan progres mirip masuk zona yang sama, dilihat dari level Fire Crystal, generasi hero, Chief Gear, Charm, dan Pet.", en: "States with similar progress share a zone, judged by Fire Crystal level, hero generation, Chief Gear, Charms and Pets." },
-        { nama: { id: "Peserta", en: "Participants" }, id: "R4 dan R5 memilih sampai 60 anggota. Kamu harus sudah di alliance itu sebelum Phase 1: Alliance Sign-Up selesai.", en: "R4 and R5 members pick up to 60 members. You must be in the alliance before Phase 1: Alliance Sign-Up ends." },
-        { nama: { id: "Yang tidak ikut bertarung", en: "Members who stay behind" }, id: "Masih bisa membantu menyembuhkan pasukan peserta.", en: "They can still help heal the participants' troops." },
-        { nama: { id: "Korban", en: "Losses" }, id: "Menyerang bangunan atau bertahan hanya melukai pasukan, tapi menyerang kota pemain membuat pasukan mati. Infirmary di medan perang tidak ada batasnya. Kosongkan dulu setelah keluar, karena cedera berikutnya bisa membuat pasukan mati kalau Infirmary penuh.", en: "Attacking buildings or defending only injures troops, but attacking a player's city kills some of them. The Infirmary has no cap inside the battlefield. Empty it after you leave, because new injuries can kill troops while it is full." },
+        { nama: "08.00 UTC", id: "Kerjakan 24 Intel yang terkumpul, 5 rally Polar Terror, donasi alliance, 3 Pet Adventure, dan 40 Tundra Trek.", en: "Clear the 24 Intel missions you saved up, 5 Polar Terror rallies, alliance donations, 3 Pet Adventures and 40 Tundra Treks." },
+        { nama: "16.00 UTC", id: "8 Intel baru, 1 Pet Adventure, dan 10 Tundra Trek gratis.", en: "8 new Intel missions, 1 Pet Adventure and 10 free Tundra Treks." },
+        { nama: { id: "Sebelum 00.00 UTC", en: "Before 00:00 UTC" }, id: "Main Arena paling akhir, supaya lawan tidak sempat menggeser peringkatmu.", en: "Play Arena last, so nobody has time to push your rank down." },
+        { nama: "Chief Order", id: "Urgent Mobilization bisa tiap 8 jam, Productivity Day tiap 12 jam, dan Rush Job tiap 24 jam.", en: "Urgent Mobilization every 8 hours, Productivity Day every 12 hours and Rush Job every 24 hours." },
+        { nama: { id: "Jangan terlewat", en: "Do not miss" }, id: "5 Advanced Recruitment gratis, bantu 3 teman di Tree of Life, The Labyrinth, Storehouse, dan toko harian.", en: "5 free Advanced Recruitments, helping 3 friends at the Tree of Life, The Labyrinth, the Storehouse and the daily shops." },
+      ],
+    },
+    {
+      judul: { id: "Pet Adventure", en: "Pet Adventure" },
+      ket: { id: "Dari panduan pemain di Discord resminya, 3 Agustus 2026.", en: "From a player guide on the official Discord, 3 August 2026." },
+      baris: [
+        { nama: { id: "Aturan dasar", en: "Basics" }, id: "Selalu ada 3 lokasi di peta dan kamu bisa membuka 4 peti per hari. Lokasi baru muncul tiap kali satu peti dibuka.", en: "There are always 3 spots on the map and you can open 4 chests a day. A new spot appears each time you open a chest." },
+        { nama: { id: "Peluang lokasi baru", en: "Odds of a new spot" }, id: "Lv. 4 2,5%, Lv. 3 10%, Lv. 2 37,5%, dan Lv. 1 50%.", en: "Lv. 4 2.5%, Lv. 3 10%, Lv. 2 37.5% and Lv. 1 50%." },
+        { nama: { id: "Kalau Lv. 3 atau 4 muncul", en: "When an Lv. 3 or 4 appears" }, id: "Selesaikan yang itu dulu. Hanya boleh ada satu di peta, jadi membuka peti lain membuang peluang 12,5% untuk yang berikutnya.", en: "Finish that one first. Only one can be on the map, so opening another chest wastes a 12.5% chance at the next." },
+        { nama: { id: "Syarat Pet Power", en: "Pet Power needed" }, id: "10.000 untuk Lv. 3 dan 300.000 untuk Lv. 4. Pencariannya 3 sampai 5 jam.", en: "10,000 for Lv. 3 and 300,000 for Lv. 4. A search takes 3 to 5 hours." },
+      ],
+    },
+    {
+      judul: { id: "Bonus posisi dari President", en: "Bonuses from President positions" },
+      ket: { id: "Dari panduan pemain di Discord resminya, Februari 2025. Angka pertama untuk President biasa, angka kedua untuk Supreme President.", en: "From a player guide on the official Discord, February 2025. The first number is for a regular President, the second for a Supreme President." },
+      baris: [
+        { nama: "Vice President", id: "Kecepatan Research, Construction, dan Training +10% atau +15%.", en: "Research, Construction and Training Speed +10% or +15%." },
+        { nama: "Minister of Education", id: "Training Speed +50% atau +75%, Training Capacity +200 atau +300.", en: "Training Speed +50% or +75%, Training Capacity +200 or +300." },
+        { nama: "Minister of Strategy", id: "Attack +5% atau +8%, Deployment Capacity +2.500 atau +3.750.", en: "Attack +5% or +8%, Deployment Capacity +2,500 or +3,750." },
+        { nama: "Minister of Defense", id: "Lethality +10% atau +15%.", en: "Lethality +10% or +15%." },
+        { nama: "Minister of Health", id: "Healing Speed +100% atau +150%, Infirmary Capacity +5.000 atau +7.500.", en: "Healing Speed +100% or +150%, Infirmary Capacity +5,000 or +7,500." },
+        { nama: "Minister of Interior", id: "Resource Production Speed +80% atau +120%.", en: "Resource Production Speed +80% or +120%." },
+      ],
+    },
+    {
+      judul: { id: "Daybreak Island", en: "Daybreak Island" },
+      ket: { id: "Dari panduan dan lembar data pemain di Discord resminya, ditulis 2024.", en: "From player guides and data sheets on the official Discord, written in 2024." },
+      baris: [
+        { nama: { id: "Mulai", en: "Start" }, id: "Terbuka di Furnace Lv. 19. Tebang pohon untuk memperluas pulau dan menemukan peti Life Essence berisi 500 sampai 5.000.", en: "Unlocks at Furnace Lv. 19. Cut trees to expand the island and find Life Essence chests worth 500 to 5,000." },
+        { nama: "Tree of Life", id: "Naikkan dulu sampai Lv. 10. Produksinya 150 Life Essence per jam di Lv. 2 dan 420 di Lv. 10.", en: "Raise it to Lv. 10 first. It makes 150 Life Essence per hour at Lv. 2 and 420 at Lv. 10." },
+        { nama: { id: "Bantuan teman", en: "Helping friends" }, id: "3 kali membantu dan 3 kali dibantu per hari. Dua-duanya memberi Life Essence.", en: "Give help 3 times and get help 3 times a day. Both give Life Essence." },
+        { nama: "Starry Lighthouse", id: "Terbuka setelah Tree of Life maksimal. Blueprint-nya 50.000 Life Essence, dan berikutnya butuh 10 scroll per blueprint.", en: "Unlocks once the Tree of Life is maxed. The blueprint costs 50,000 Life Essence, and later ones take 10 scrolls each." },
+        { nama: { id: "Bonus bangunan", en: "Building bonuses" }, id: "Bangunan biru dan ungu sampai Lv. 5, oranye sampai Lv. 10. Di Lv. 10, Ferris Wheel dan Giant Horn memberi Troops Attack +10%, sedangkan Carousel dan Tundra Truck memberi Troops Defense +10%.", en: "Blue and purple buildings go up to Lv. 5, orange ones to Lv. 10. At Lv. 10, Ferris Wheel and Giant Horn give Troops Attack +10%, while Carousel and Tundra Truck give Troops Defense +10%." },
+        { nama: { id: "Bangunan oranye", en: "Orange buildings" }, id: "10 pecahan dekorasi Mythic bisa ditukar menjadi 1 bangunan.", en: "10 Mythic decoration fragments can be turned into 1 building." },
       ],
     },
     {
@@ -369,6 +397,8 @@ export default {
         { nama: "Justus", id: "2 Pet Adventure tambahan per hari dengan 35% peluang hadiah ganda, Glowstone dari Labyrinth +20%, dan sampai 10 Dynasty Honor Chest per hari dari rally Beast.", en: "2 extra Pet Adventures a day with a 35% chance of double rewards, Labyrinth Glowstones +20%, and up to 10 Dynasty Honor Chests a day from beast rallies." },
       ],
     },
+    // Halaman /event/ (wos-event.mjs).
+    ...ANGKA_EVENT,
   ],
   panduan: {
     judul: { id: "Wiki resminya", en: "The official wiki" },
@@ -456,10 +486,6 @@ export default {
     {
       id: ["Auto Hunting", "Buka peta, ketuk kaca pembesar, pilih Beasts, lalu Auto Hunting. Atur level Beast, batas isi Infirmary, dan pemakaian item Stamina. Maksimal 2 march bisa berburu sekaligus, dan march itu terkunci sampai kamu hentikan. Perburuan berhenti sendiri kalau kamu keluar dari game, kehabisan Stamina, kalah, atau teleport. FAQ resminya mensyaratkan VIP aktif."],
       en: ["Auto Hunting", "Open the map, tap the magnifying glass, choose Beasts, then Auto Hunting. Set the Beast levels, the Infirmary limit and the use of Stamina items. Up to 2 marches can hunt at once, and they stay locked until you stop them. Hunting ends by itself when you quit the game, run out of Stamina, lose a battle or teleport. The official FAQ says you need active VIP."],
-    },
-    {
-      id: ["Mercenary Prestige", "Tingkat kesulitan berikutnya baru terbuka setelah kamu mengalahkan ke-50 Mercenary di tingkat sebelumnya. Boss-nya dipanggil oleh R4 atau R5, dan yang tidak online saat itu kehilangan kesempatan menyerang. Sepakati jamnya dulu di alliance."],
-      en: ["Mercenary Prestige", "The next difficulty only unlocks after you defeat all 50 Mercenaries on the previous one. An R4 or R5 summons the boss, and anyone offline at that moment loses the chance to hit it. Agree on a time with your alliance first."],
     },
     {
       id: ["Karakter baru di state lain", "Ketuk avatar, Settings, Characters, lalu Create new character. Kamu bisa membuat maksimal 2 karakter per state. State baru dibuka saat state sebelumnya penuh, dan hitung mundurnya terlihat di halaman yang sama."],
