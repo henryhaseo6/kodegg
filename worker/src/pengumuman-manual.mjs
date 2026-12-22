@@ -286,6 +286,40 @@ export const PENGUMUMAN_MANUAL = [
     teks: "SETSAIL\nUNCHARTED\nMECHA", kode: [{ code: "SETSAIL" }, { code: "UNCHARTED" }, { code: "MECHA" }] },
   { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-12-17T14:28:09Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1583128675099091158", dariTeks: true,
     teks: "NEW CODES!\nWORLD10\n55KLIKES\nHAKIPACK", kode: [{ code: "WORLD10" }, { code: "55KLIKES" }, { code: "HAKIPACK" }] },
+  // Kizuna — #announcements dan #update-logs (ekspor pemilik situs 22 Des 2026), dicocokkan dengan kizunahigh.com/codes ("Straight from the
+  // game, so this list is always current", screenshot pemilik situs 22 Des 2026; situs itu menolak bot, jadi tidak dibaca otomatis). Daftar itu
+  // yang menang: MERRYCHRISTMAS dan RIPMYWIFI masih aktif ("ENDS IN 4D 14H") walau di Discord tertulis sampai 20 Des 07:23 UTC, THANKSGIVING
+  // sudah berakhir 28 Nov, dan 32 kode lain EXPIRED. Hadiah yang tak disebut di Discord diambil dari sana. `endsAt` = jam dari Discord; tanpa jam
+  // pasti → `mati`. CONTENTCREATOR (150 rerolls tiap minggu) tertulis CONTENT CREATORS ONLY, jadi tidak dimasukkan.
+  ...[
+    { waktu: "2026-11-14T13:29:27Z", id: "1571155103761698847", teks: "Use code RELEASE for 100 free rerolls until November 21st.", kode: [{ code: "RELEASE", reward: "100 Rerolls", endsAt: "2026-11-21T23:59:59Z" }] },
+    { waktu: "2026-11-14T16:55:54Z", id: "1571207059179831397", teks: "EARLYBIRD: 50 free rerolls\nOnly available during the first 30 minutes after release.", kode: [{ code: "EARLYBIRD", reward: "50 Rerolls", endsAt: "2026-11-14T18:45:00Z" }] },
+    { waktu: "2026-11-14T17:44:25Z", id: "1571219268576616531", mati: true, teks: "New code! : SORRYFORDELAY\nExtended EARLYBIRD code to <t:1794681900:f>", kode: [{ code: "SORRYFORDELAY", reward: "30 Rerolls" }] },
+    { waktu: "2026-11-15T16:23:21Z", id: "1571561255771045969", kanal: "update-logs", teks: "new code: 100KVISITS\n50 free rerolls for 100k visits, till nov 21.", kode: [{ code: "100KVISITS", reward: "50 Rerolls", endsAt: "2026-11-21T23:59:59Z" }] },
+    { waktu: "2026-11-15T19:38:58Z", id: "1571610484443058307", kanal: "update-logs", teks: "EACLOSURE gives early access players 100 rerolls till nov 22, even if your role changed since.", kode: [{ code: "EACLOSURE", reward: "100 Rerolls (early access players)", endsAt: "2026-11-22T23:59:59Z" }] },
+    { waktu: "2026-11-21T18:44:13Z", id: "1573771032232206460", kanal: "update-logs", teks: "new code: LOVEKIZUNA\n150 free rerolls till nov 28", kode: [{ code: "LOVEKIZUNA", reward: "150 Rerolls", endsAt: "2026-11-28T23:59:59Z" }] },
+    { waktu: "2026-11-21T18:49:28Z", id: "1573772353475969194", teks: "EARLYUPD1 - Available until <t:1795288500:f>, come get it before it expires", kode: [{ code: "EARLYUPD1", reward: "30 Rerolls", endsAt: "2026-11-21T19:15:00Z" }] },
+    { waktu: "2026-11-24T20:15:30Z", id: "1574881169785233409", mati: true, teks: "USE CODE THANKSGIVINGDELAYIHATEKIZUNA WHILE YOU WAIT", kode: [{ code: "THANKSGIVINGDELAYIHATEKIZUNA", reward: "50 Rerolls" }] },
+    { waktu: "2026-11-24T20:32:56Z", id: "1574885556138016770", kanal: "update-logs", teks: "new code: THANKSGIVING\n100 free rerolls till dec 1", kode: [{ code: "THANKSGIVING", reward: "100 Rerolls", endsAt: "2026-11-28T19:59:59Z" }] },
+    { waktu: "2026-11-25T02:00:34Z", id: "1574968006692311125", teks: "NEW CODE INFINITELOOP (70 RRs, lasts 45mins)", kode: [{ code: "INFINITELOOP", reward: "70 Rerolls", endsAt: "2026-11-25T02:45:34Z" }] },
+    { waktu: "2026-11-28T19:04:50Z", id: "1576312935544787110", kanal: "update-logs", teks: "new codes: GAKURANMOGGED and MBFORDELAY\n100 and 20 free rerolls till <t:1796335199:f>", kode: [{ code: "GAKURANMOGGED", reward: "100 Rerolls", endsAt: "2026-12-03T21:59:59Z" }, { code: "MBFORDELAY", reward: "20 Rerolls", endsAt: "2026-12-03T21:59:59Z" }] },
+    { waktu: "2026-11-28T19:30:15Z", id: "1576319332273881312", kanal: "update-logs", teks: "extra update code btw expires at <t:1795896000:f>\n\nNOTSOEARLYBIRD", kode: [{ code: "NOTSOEARLYBIRD", reward: "25 Rerolls", endsAt: "2026-11-28T20:00:00Z" }] },
+    { waktu: "2026-11-30T15:40:13Z", id: "1576986219563450531", teks: "Use code SORRYFORRESTART for 50 re rolls expires in 2 hours", kode: [{ code: "SORRYFORRESTART", reward: "50 Rerolls", endsAt: "2026-11-30T17:40:13Z" }] },
+    { waktu: "2026-12-05T19:04:51Z", id: "1578849653846450337", kanal: "update-logs", teks: "SNOWUPDATE and 2MILVISITS give 50 and 40 free rerolls till <t:1796939999:f>\nEARLYTOTHESNOW gives 30 free rerolls but only till <t:1796499900:f>, so be quick",
+      kode: [{ code: "SNOWUPDATE", reward: "50 Rerolls", endsAt: "2026-12-10T21:59:59Z" }, { code: "2MILVISITS", reward: "40 Rerolls", endsAt: "2026-12-10T21:59:59Z" }, { code: "EARLYTOTHESNOW", reward: "30 Rerolls", endsAt: "2026-12-05T19:45:00Z" }] },
+    { waktu: "2026-12-11T18:22:41Z", id: "1581013372936265779", mati: true, teks: "use code IGLOOMISCALCULATION", kode: [{ code: "IGLOOMISCALCULATION", reward: "30 Rerolls" }] },
+    { waktu: "2026-12-11T19:54:50Z", id: "1581036561103851631", teks: "As a sorry for the wait, use code IWAITEDFORTHIS for 50 rerolls before the update drops", kode: [{ code: "IWAITEDFORTHIS", reward: "50 Rerolls", endsAt: "2026-12-12T23:19:02Z" }] },
+    { waktu: "2026-12-12T23:39:58Z", id: "1581455608027283560", mati: true, kanal: "update-logs", teks: "Live Kizuna redeem codes, straight from the game: SORRYFORTHEWAIT (30 rerolls), WHOPUTTHATBLOCKTHERE (20 rerolls), 50KMEMBERS (50 rerolls), HOLIDAYUPDATE (50 rerolls), CONTENTCREATOR (150 rerolls)",
+      kode: [{ code: "HOLIDAYUPDATE", reward: "50 Rerolls" }, { code: "50KMEMBERS", reward: "50 Rerolls" }, { code: "SORRYFORTHEWAIT", reward: "30 Rerolls" }, { code: "WHOPUTTHATBLOCKTHERE", reward: "20 Rerolls" }] },
+    { waktu: "2026-12-20T03:57:24Z", id: "1584057106783539336", kanal: "update-logs", teks: "new code: MERRYCHRISTMAS\n70 free rerolls till <t:1797751427:f>\nnew code: RIPMYWIFI\n30 free rerolls till <t:1797751427:f>\nnew code: ALWAYSDELAYING\n20 free rerolls till <t:1797751427:f>",
+      kode: [{ code: "MERRYCHRISTMAS", reward: "70 Rerolls", endsAt: "2026-12-26T22:25:00Z" }, { code: "RIPMYWIFI", reward: "30 Rerolls", endsAt: "2026-12-26T22:25:00Z" }, { code: "ALWAYSDELAYING", reward: "20 Rerolls", endsAt: "2026-12-20T07:23:47Z" }] },
+  ].map(({ id, kanal = "announcements", ...e }) => ({ game: "kizuna", platform: "roblox", server: `Kizuna #${kanal}`, dariTeks: true,
+    url: `https://discord.com/channels/1534551286375120979/${kanal === "announcements" ? "1534697065165361194" : "1534551290552516690"}/${id}`, ...e })),
+  // Hanya tercantum di daftar EXPIRED situs resminya; waktunya = tanggal berakhir di sana, bukan tanggal terbit.
+  ...[["2026-10-18", "EARLYACCESSOMG", 150], ["2026-10-26", "SOCCEROMG", 50], ["2026-11-02", "LAGFIXES", 30], ["2026-11-03", "VERITY", 100], ["2026-11-09", "EAUPDATE", 100],
+    ["2026-11-21", "5MINCRASHCODE", 50], ["2026-12-17", "SNOWEDIN", 20], ["2026-12-22", "SLEDSEASON", 50],
+  ].map(([tgl, code, n]) => ({ game: "kizuna", platform: "roblox", waktu: `${tgl}T00:00:00Z`, server: "kizunahigh.com/codes", url: "https://kizunahigh.com/codes", mati: true, dariTeks: true,
+    teks: `EXPIRED\n${code}\n${n} REROLLS`, kode: [{ code, reward: `${n} Rerolls` }] })),
   // Deceive — #announcements dan #codes (ekspor pemilik situs 22 Des 2026). Developernya tak pernah menulis tanggal berakhir.
   { game: "deceive", platform: "roblox", waktu: "2026-12-02T17:34:32Z", server: "Deceive #announcements", url: "https://discord.com/channels/1575988472617902331/1576008005982355509/1577739761177596010", dariTeks: true,
     teks: "Guys use code BETA and DECEIVE in shop/codes", kode: [{ code: "BETA" }, { code: "DECEIVE" }] },

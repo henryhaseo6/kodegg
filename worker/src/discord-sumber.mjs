@@ -220,6 +220,9 @@ export const SERVER_RESMI = [
   // raid boss 14 Nov 14:30 UTC, Kaydo Hybrid 28 Nov 14:30 UTC), dan akun pengumumannya bernama sama dengan pemilik grup
   // Power Fruits. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1562810587702886520", game: "1-power-fruit-evolution", platform: "roblox", server: "+1 Power Fruit Evolution", invite: "https://discord.gg/NfSFApt3BY" },
+  // Kizuna (22 Des 2026): #announcements menaut place 79285429406839 dan grup 206710124 (Kizuna High), pemilik gamenya di Roblox, dan jam
+  // semua updatenya cocok dengan event resminya. Undangannya alamat khusus server itu sendiri ("New vanity url", 31 Agu 2026).
+  { guildId: "1534551286375120979", game: "kizuna", platform: "roblox", server: "Kizuna", invite: "https://discord.gg/kizunahigh" },
   // Deceive (22 Des 2026): "This is the OFFICIAL Deceive community Discord Server!". Pengumumannya menyebut place 107432910600267 dan
   // romeupro2, pembuat gamenya di Roblox, dan kode BETA + DECEIVE di sana sama dengan di deskripsi resminya. Undangannya permanen,
   // dicek lewat API undangan Discord.
