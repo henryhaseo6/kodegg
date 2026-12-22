@@ -41,6 +41,9 @@ const CODES = [
     [["BUGFIX", "75 Spins, 15 minutes of 2x Drops"]]],
   ["2026-12-20T15:07:03Z", "1584225629950189780", "300KFAVORITES- 1 HOUR 2X DROP\n5MVISITS - 1 HOUR 2X LUCK\n20KLIKES - 1 HOUR 2X DROP\nThanks guys, we're happy of what we're doing for all of you!\n1 DAY ONLY.",
     [["300KFAVORITES", "1 hour of 2x Drop"], ["5MVISITS", "1 hour of 2x Luck"], ["20KLIKES", "1 hour of 2x Drop"]], "2026-12-21T15:07:03Z"],
+  // Sudah terbaca lewat feed, tapi tanpa "1 DAY ONLY"-nya; ditulis di sini supaya berakhir tepat waktu.
+  ["2026-12-22T15:42:45.740Z", "1584959390178345083", "9MVISITS - 35 SPINS AND 15 2X LUCK\n400KFAV - Reset Status\n50KLIKES - RESET SKILL TREE\n60KDC - 30 MINUTES 2X DROP AND XP\n1 DAY ONLY.",
+    [["9MVISITS", "35 Spins and 15 2x Luck"], ["400KFAV", "Reset Status"], ["50KLIKES", "Reset Skill Tree"], ["60KDC", "30 minutes of 2x Drop and XP"]], "2026-12-23T15:42:45.740Z"],
 ];
 
 export const RIWAYAT_SHINOBI = CODES.map(([waktu, id, teks, kode, berlaku]) => ({
