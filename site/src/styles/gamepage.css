@@ -106,6 +106,7 @@
 .gp-danger { border-color: rgba(255, 92, 119, 0.45); background: rgba(255, 92, 119, 0.07); }
 .gp-danger p { color: #ffc2cc; }
 .gp-danger strong { color: var(--danger); }
+.gp-tutup b { color: var(--danger); font-size: 13px; }
 .gp-gone .kr { opacity: 0.6; }
 .gp-legend { margin: 0; padding: 8px 20px; font-size: 11px; color: var(--faint); border-bottom: 1px solid var(--line); }
 .gp-legend .lc { margin-right: 4px; }

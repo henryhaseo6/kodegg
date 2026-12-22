@@ -13,8 +13,9 @@ export async function getStaticPaths() {
 }
 const { lang, game: slug } = Astro.params;
 const g = await loadRobloxGame(slug);
-const kode = [...(g.resmi ?? []), ...(g.lain ?? [])].filter((c) => c.code);
+const tercatat = [...(g.resmi ?? []), ...(g.lain ?? [])].filter((c) => c.code);
+const kode = g.hilangSejak ? [] : tercatat; // game tutup: semua kodenya mati, jadi dicoret di riwayat update
 const og = existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png";
 ---
 
-<HalamanGame lang={lang} sub={Astro.props.key} kode={kode} game={{ id: g.id, nama: g.name, ikon: g.icon, dasar: `roblox/${slug}`, tag: "ROBLOX", roblox: true, og, jejak: [{ label: "Roblox", href: robloxHome(lang) }] }} />
+<HalamanGame lang={lang} sub={Astro.props.key} kode={kode} game={{ id: g.id, nama: g.name, ikon: g.icon, dasar: `roblox/${slug}`, tag: "ROBLOX", roblox: true, tutup: g.hilangSejak, ...(g.hilangSejak && { jumlahKode: tercatat.length + g.archive.length }), og, jejak: [{ label: "Roblox", href: robloxHome(lang) }] }} />

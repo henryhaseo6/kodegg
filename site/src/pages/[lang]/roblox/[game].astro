@@ -8,6 +8,7 @@ import Header from "../../../components/Header.astro";
 import Footer from "../../../components/Footer.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
 import CodeRow from "../../../components/CodeRow.astro";
+import GameTutup from "../../../components/GameTutup.astro";
 import VoteScript from "../../../components/VoteScript.astro";
 import LaporKode from "../../../components/LaporKode.astro";
 import KodeDeskripsi from "../../../components/KodeDeskripsi.astro";
@@ -58,11 +59,12 @@ const discordCepat = !g.hilangSejak && (await gameDiscordCepat()).has(g.id);
 if (!g) return Astro.redirect(`/${lang}/roblox/`);
 // Susunan kode aktif (16 Des 2026): kelompok "Kode resmi dari deskripsi game"
 // di paling atas (lib/roblox.mjs → resmi), lalu "Dari sumber kode lain". Game
-// yang sudah hilang dari Roblox tetap memakai satu daftar seperti dulu.
+// yang sudah hilang dari Roblox: tak ada kode "aktif", semuanya di arsip.
 const resmi = g.hilangSejak ? [] : g.resmi;
-const lain = g.hilangSejak ? g.active : g.lain;
+const lain = g.hilangSejak ? [] : g.lain;
+const kodeTerakhir = g.hilangSejak ? [...g.resmi, ...g.lain].filter((c) => c.code) : []; // masih tercatat aktif saat gamenya tutup
 const semuaKode = [...resmi, ...lain].filter((c) => c.code);
-const catatan = g.hilangSejak ? null : catatanGame(g.id);
+const catatan = catatanGame(g.id); // game tutup pun tetap memakai catatannya, sebagai arsip
 const updateResmi = g.hilangSejak ? [] : await loadUpdateGame(g.id, catatan);
 const jadwalEvent = g.hilangSejak ? [] : await loadJadwal(g.id);
 const kodeLike = g.hilangSejak ? null : await loadKodeLike(g.id, semuaKode);
@@ -146,7 +148,22 @@ const situsRagu = [...new Set(g.active.filter((c) => c.editorial && c.check).fla
 
 // FAQ per game — jawaban BERSUMBER dari fakta nyata (data kode, cara redeem
 // standar Roblox, cara kerja KodeGG), bukan trivia game yang dikarang.
-const faqs = [
+const jumlahTercatat = g.archive.length + kodeTerakhir.length;
+const hilangTgl = g.hilangSejak ? new Date(g.hilangSejak).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" }) : null;
+const faqs = g.hilangSejak ? [
+  {
+    q: id ? `Apakah ${gname} masih bisa dimainkan?` : `Can you still play ${gname}?`,
+    a: id
+      ? `Tidak. Halaman ${gname} di Roblox tidak bisa dibuka lagi sejak ${hilangTgl}. Kami mengeceknya otomatis tiap jam, dan halaman ini kembali normal kalau gamenya dibuka lagi.`
+      : `No. The ${gname} page on Roblox has not opened since ${hilangTgl}. We check automatically every hour, and this page goes back to normal if the game reopens.`,
+  },
+  {
+    q: id ? `Apakah kode ${gname} masih bisa ditukar?` : `Do ${gname} codes still work?`,
+    a: id
+      ? `Tidak, karena kodenya hanya bisa ditukar di dalam game. ${jumlahTercatat} kode yang pernah kami catat tetap disimpan di halaman ini sebagai arsip.`
+      : `No, because the codes could only be redeemed inside the game. ${jumlahTercatat === 1 ? "The one code we recorded stays" : `The ${jumlahTercatat} codes we recorded stay`} on this page as an archive.`,
+  },
+] : [
   {
     q: id ? `Bagaimana cara redeem kode ${gname}?` : `How do I redeem ${gname} codes?`,
     a: (g.redeemNote ? (g.redeemNote[lang] ?? g.redeemNote.en) + " " : "") +
@@ -176,7 +193,7 @@ const faqs = [
       : (discordCepat ? "Codes from the developer's official Discord are read every 10 minutes and usually show up within 15 minutes. " : "") + "Automatically every hour from RoCodes.gg, Roblox Den, the official game description and the developer's Discord, then cross-checked with major editorial sites (Pocket Tactics, Beebom, Techwiser, etc.). Expired codes are archived, not deleted.",
   },
 ];
-if (g.players > 0) {
+if (g.players > 0 && !g.hilangSejak) {
   faqs.push({
     q: id ? `Berapa pemain ${gname} saat ini?` : `How many people play ${gname} right now?`,
     a: id
@@ -188,10 +205,15 @@ if (g.players > 0) {
 // Kode terbaru = yang tampil paling baru di daftar lintas game (tak diragukan & bertanggal).
 const kt = g.hilangSejak ? null : (await kodeTerbaruPerGame()).get(g.id);
 const desc = deskripsiKode({
-  lang, nama: g.name, roblox: true, aktif: semuaKode.length, resmi: resmi.length, arsip: g.archive.length, hilang: !!g.hilangSejak, discord: discordCepat,
+  lang, nama: g.name, roblox: true, aktif: semuaKode.length, resmi: resmi.length, arsip: g.archive.length + kodeTerakhir.length, hilang: !!g.hilangSejak, discord: discordCepat,
   terbaru: kt ? { code: kt.code, reward: kt.reward, ms: kt.rankMs } : null,
 });
-const meta = id
+const meta = g.hilangSejak
+  ? {
+      title: judulPas(id ? [`Kode Roblox ${g.name}: Game Sudah Tutup, Arsip Kode | KodeGG`, `Kode ${g.name}: Game Sudah Tutup | KodeGG`, `Kode ${g.name}: Sudah Tutup`] : [`${g.name} Codes: Game Closed, Roblox Code Archive | KodeGG`, `${g.name} Codes: Game Closed | KodeGG`, `${g.name} Codes: Game Closed`]),
+      desc,
+    }
+  : id
   ? {
       title: judulPas([`Kode Roblox ${g.name} ${my} — Terbaru & Aktif | KodeGG`, `Kode Roblox ${g.name} ${my} | KodeGG`, `Kode Roblox ${g.name} ${my}`, `Kode ${g.name} ${my}`]),
       desc,
@@ -214,7 +236,7 @@ const jsonLd = [
     ],
   },
 ];
-jsonLd.push({
+if (!g.hilangSejak) jsonLd.push({
   "@context": "https://schema.org",
   "@type": "HowTo",
   name: id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`,
@@ -239,8 +261,10 @@ jsonLd.push({
 
 const fmtDay = (iso) =>
   new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
-const archRows = g.archive.map((c) => ({ code: c.code, reward: c.reward, dead: archiveDeathDate(c) }));
-const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
+const archRows = [
+  ...kodeTerakhir.map((c) => ({ code: c.code, reward: c.reward, terakhir: true })),
+  ...g.archive.map((c) => ({ code: c.code, reward: c.reward, dead: archiveDeathDate(c) })),
+];
 ---
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={robloxGamePaths(slug)} jsonLd={jsonLd} noindex={!g.indexable} ogImage={existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png"}>
@@ -261,10 +285,10 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         <span class="gp-sub">
           <span class="gp-tag">ROBLOX</span>{" "}
           {g.hilangSejak
-            ? <span class="gp-bad">{id ? `hilang dari Roblox sejak ${hilangTgl}` : `gone from Roblox since ${hilangTgl}`}</span>
+            ? <span class="gp-bad">{id ? `tutup sejak ${hilangTgl}` : `closed since ${hilangTgl}`}</span>
             : <span title={id ? "Pemain konkuren (data resmi Roblox, tiap jam)" : "Concurrent players (official Roblox data, hourly)"}><b>{fmtPlayers(g.players || 0)}</b> {id ? "pemain" : "players"}</span>}
-          <span> · <b>{resmi.length + lain.length}</b> {id ? "kode aktif" : "active codes"}</span>
-          {g.verifiedCount > 0 && <span class="gp-ok"> · ✓ {g.verifiedCount} {id ? "terverifikasi" : "verified"}</span>}
+          <span> · <b>{g.hilangSejak ? jumlahTercatat : resmi.length + lain.length}</b> {g.hilangSejak ? (id ? "kode di arsip" : jumlahTercatat === 1 ? "archived code" : "archived codes") : id ? "kode aktif" : "active codes"}</span>
+          {g.verifiedCount > 0 && !g.hilangSejak && <span class="gp-ok"> · ✓ {g.verifiedCount} {id ? "terverifikasi" : "verified"}</span>}
           {genreHubs.length
             ? <span> · {genreHubs.slice(0, 2).map((h, i) => <>{i > 0 && " · "}<a class="gp-genre" href={genreHubPath(lang, h.slug)}>{h.label}</a></>)}</span>
             : g.genres?.length ? <span> · {g.genres.slice(0, 2).map((k) => RGENRE_LABEL[k] ?? k).join(" · ")}</span> : null}
@@ -293,35 +317,26 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
         )}
       </div>
     </section>
-    {riwayat && <TabGame lang={lang} dasar={`roblox/${slug}`} aktif="kode" kode={semuaKode.length} update={riwayat.length} sub={subGame(g.id)} />}
+    {riwayat && <TabGame lang={lang} dasar={`roblox/${slug}`} aktif="kode" kode={g.hilangSejak ? jumlahTercatat : semuaKode.length} update={riwayat.length} sub={subGame(g.id)} />}
     {!g.hilangSejak && <BuktiCek lang={lang} cekMs={g.checkedAt} resmi={resmi.length} aktif={semuaKode.length} sumber={[...semuaKode.flatMap((c) => c.sources ?? []), ...g.crossCheck]} />}
 
     {/* Halaman TIDAK dihapus walau gamenya hilang: URL-nya sudah terindeks, dan
         menghilangkannya menukar satu masalah (info usang) dengan yang lain
         (404 + pembaca yang tak pernah tahu kenapa). Berterus terang di paling
         atas, sebelum satu kode pun terbaca. Kodenya tetap tampil sebagai arsip. */}
-    {g.hilangSejak && (
-      <div class="gp-notice gp-danger">
-        <p>
-          <strong>{id ? "Game ini sudah tidak tersedia di Roblox." : "This game is no longer available on Roblox."}</strong>{" "}
-          {id
-            ? "Halaman experience-nya menjawab “Content not accessible”, jadi kode di bawah kemungkinan besar tak bisa lagi ditukar. Kami menyimpannya sebagai arsip."
-            : "Its experience page returns “Content not accessible”, so the codes below most likely cannot be redeemed anymore. We keep them as an archive."}
-        </p>
-      </div>
-    )}
+    {g.hilangSejak && <GameTutup lang={lang} nama={g.name} sejak={g.hilangSejak} />}
 
     <div class="gp-body">
       <div class="gp-main">
-        <!-- KODE AKTIF -->
-        <section aria-labelledby="gp-codes">
+        <!-- KODE AKTIF (game yang tutup tak punya: semuanya di arsip) -->
+        {!g.hilangSejak && <section aria-labelledby="gp-codes">
           <div class="gp-sh">
-            <h2 id="gp-codes">{g.hilangSejak ? (id ? "Kode terakhir yang tercatat" : "Last recorded codes") : id ? "Kode aktif" : "Active codes"} <span class="gp-n">({resmi.length + lain.length})</span></h2>
-            {semuaKode.length > 0 && !g.hilangSejak && (
+            <h2 id="gp-codes">{id ? "Kode aktif" : "Active codes"} <span class="gp-n">({resmi.length + lain.length})</span></h2>
+            {semuaKode.length > 0 && (
               <span class="gp-done" data-done-count data-total={semuaKode.length}>0/{semuaKode.length} {id ? "sudah ditukar" : "redeemed"}</span>
             )}
             <span class="gp-fill"></span>
-            {semuaKode.length > 0 && !g.hilangSejak && <span class="gp-hint">{id ? "kode Roblox case-sensitive — salin persis" : "Roblox codes are case-sensitive — copy exactly"}</span>}
+            {semuaKode.length > 0 && <span class="gp-hint">{id ? "kode Roblox case-sensitive — salin persis" : "Roblox codes are case-sensitive — copy exactly"}</span>}
             {semuaKode.length > 0 && (
               <button
                 class="kg-btn-acc"
@@ -355,7 +370,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
               )}
               <div class="kr-head kr-g0 kr-c1" aria-hidden="true"><span></span><span>{id ? "KODE" : "CODE"}</span><span>{id ? "HADIAH" : "REWARD"}</span><span>STATUS</span><span></span></div>
               <div data-code-grid>
-                {lain.map((c) => <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check={!g.hilangSejak} vote={!g.hilangSejak} rbx />)}
+                {lain.map((c) => <CodeRow card={c} lang={lang} linkGame={false} gameBase="roblox" hideGame check vote rbx />)}
               </div>
             </>
           ) : (
@@ -363,8 +378,8 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
           )}
           <nav data-code-pager class="kp-pager" aria-label="Pagination"></nav>
           <a class="gp-more" href={robloxHome(lang)}>{id ? "semua game Roblox →" : "all Roblox games →"}</a>
-          {!g.hilangSejak && <LaporKode lang={lang} g={`roblox/${slug}`} rbx />}
-        </section>
+          <LaporKode lang={lang} g={`roblox/${slug}`} rbx />
+        </section>}
 
         <AdSlot kind="inline" lang={lang} />
 
@@ -372,13 +387,13 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
 
         {!riwayat && <UpdateResmi lang={lang} daftar={updateResmi} />}
 
-        {catatan && <CatatanGame lang={lang} nama={g.name} catatan={catatan} kode={semuaKode} riwayat={riwayat} dasar={`roblox/${slug}`} />}
+        {catatan && <CatatanGame lang={lang} nama={g.name} catatan={catatan} kode={semuaKode} tutup={!!g.hilangSejak} riwayat={riwayat} dasar={`roblox/${slug}`} />}
 
         <!-- ARSIP -->
         {archRows.length > 0 && (
           <section aria-labelledby="gp-arch">
             <div class="gp-sh">
-              <h2 id="gp-arch">{id ? "Arsip kode kedaluwarsa" : "Expired codes archive"} <span class="gp-n">({archRows.length})</span></h2>
+              <h2 id="gp-arch">{g.hilangSejak ? (id ? "Kode yang pernah dirilis" : "Codes released before it closed") : id ? "Arsip kode kedaluwarsa" : "Expired codes archive"} <span class="gp-n">({archRows.length})</span></h2>
               <span class="gp-hint">
                 {atCap
                   ? id ? `menyimpan ${ARCHIVE_CAP} kode kedaluwarsa terbaru per game` : `keeping the latest ${ARCHIVE_CAP} expired codes per game`
@@ -390,7 +405,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
                 <div class="gp-arow" data-arch-card>
                   <code>{c.code}</code>
                   <span class="gp-arew">{c.reward || (id ? "hadiah tidak dicatat sumber" : "reward not recorded by the source")}</span>
-                  <span class:list={["gp-adead", { unk: !c.dead }]}>{c.dead ? `${id ? "mati" : "died"} ${fmtDay(c.dead)}` : id ? "tgl mati tak diketahui" : "death date unknown"}</span>
+                  <span class:list={["gp-adead", { unk: !c.dead }]}>{c.terakhir ? (id ? "aktif sampai game tutup" : "active until the game closed") : c.dead ? `${id ? "mati" : "died"} ${fmtDay(c.dead)}` : id ? "tgl mati tak diketahui" : "death date unknown"}</span>
                 </div>
               ))}
             </div>
@@ -412,7 +427,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
 
       <aside class="gp-side">
         <section class="gp-blk">
-          <h2 class="gp-lbl">{id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`}</h2>
+          <h2 class="gp-lbl">{g.hilangSejak ? (id ? `Cara redeem dulu, saat ${g.name} masih buka` : `How codes were redeemed while ${g.name} was open`) : id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`}</h2>
           {g.redeemNote && <SyaratRedeem lang={lang} catatan={g.redeemNote} tempat={semuaKode.length > 0 ? "samping" : "tetap"} />}
           <ol>{redeemSteps[lang].map((x) => <li>{x}</li>)}</ol>
           <p class="gp-note">{id ? "Kode Roblox umumnya case-sensitive — salin persis." : "Roblox codes are usually case-sensitive — copy exactly."}</p>
@@ -427,7 +442,7 @@ const hilangTgl = g.hilangSejak ? fmtDay(g.hilangSejak) : null;
             )}
           </span>
         </section>
-        <CodeInsights lang={lang} name={g.name} active={kodeStatistik} archive={arsipStatistik} accent="var(--acc2)" side />
+        {!g.hilangSejak && <CodeInsights lang={lang} name={g.name} active={kodeStatistik} archive={arsipStatistik} accent="var(--acc2)" side />}
         <AdSlot kind="side" lang={lang} />
         <RelatedGames lang={lang} title={id ? "Game Roblox serupa" : "Similar Roblox games"} items={related} accent="var(--acc2)" side />
       </aside>

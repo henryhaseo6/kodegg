@@ -6,6 +6,7 @@ import Footer from "./Footer.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import AdSlot from "./AdSlot.astro";
 import CopyScript from "./CopyScript.astro";
+import GameTutup from "./GameTutup.astro";
 import HeroGame from "./HeroGame.astro";
 import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
@@ -19,7 +20,7 @@ import { judulPas } from "../lib/judul.mjs";
 interface Props {
   lang: "id" | "en"; sub: "update" | "panduan" | "event" | "hero" | "karakter";
   /** dasar = "roblox/<slug>" atau "game/<slug>"; jejak = breadcrumb sebelum nama gamenya. */
-  game: { id: string; nama: string; ikon: string; dasar: string; tag: string; jejak: { label: string; href: string }[]; og: string; roblox?: boolean };
+  game: { id: string; nama: string; ikon: string; dasar: string; tag: string; jejak: { label: string; href: string }[]; og: string; roblox?: boolean; /** ISO: sejak kapan gamenya tak ada lagi di Roblox. */ tutup?: string | null; /** Angka di tab Kode kalau bukan jumlah kode aktif. */ jumlahKode?: number };
   /** Kode aktif game ini, terbaru dulu. */
   kode: any[];
 }
@@ -39,7 +40,7 @@ const mati = (k) => !hidup.has(k.toLowerCase());
 
 const besar = riwayat.filter((u) => u.besar);
 const terakhir = besar[0] ?? riwayat[0];
-const mendatang = [c.mendatang ?? []].flat().filter((m) => Date.parse(m.sampai) > Date.now());
+const mendatang = (game.tutup ? [] : [c.mendatang ?? []].flat()).filter((m) => Date.parse(m.sampai) > Date.now());
 const tahun = (u) => new Date(u.waktu).getUTCFullYear();
 const perTahun = [...new Set(riwayat.map(tahun))].map((t) => [t, riwayat.filter((u) => tahun(u) === t)]);
 
@@ -90,7 +91,8 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
         <span class="gp-sub"><span class="gp-tag">{game.tag}</span>{" "}{id ? "diperbarui " : "updated "}<time datetime={ubah}>{tgl(ubah)}</time></span>
       </div>
     </section>
-    <TabGame lang={lang} dasar={game.dasar} aktif={sub} kode={kode.length} update={riwayat.length} sub={subGame(game.id)} />
+    <TabGame lang={lang} dasar={game.dasar} aktif={sub} kode={game.jumlahKode ?? kode.length} update={riwayat.length} sub={subGame(game.id)} />
+    {game.tutup && <GameTutup lang={lang} nama={N} sejak={game.tutup} />}
 
     <div class="gp-body">
       <div class="gp-main">

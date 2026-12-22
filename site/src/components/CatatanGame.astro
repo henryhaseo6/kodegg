@@ -8,8 +8,8 @@ import { t } from "../lib/i18n.mjs";
 import { isiPanduan as daftarIsi, menurutSoal, subPaths } from "../lib/halaman-game.mjs";
 
 /** `riwayat` terisi = game ini punya halaman /update/ dan /panduan/: di sini cukup yang soal kode. */
-interface Props { lang: "id" | "en"; nama: string; catatan: any; kode: any[]; riwayat?: any[] | null; dasar?: string }
-const { lang, nama, catatan: c, kode, riwayat = null, dasar = "" } = Astro.props;
+interface Props { lang: "id" | "en"; nama: string; catatan: any; kode: any[]; riwayat?: any[] | null; dasar?: string; /** Game sudah tutup: tanpa ajakan menukar kode. */ tutup?: boolean }
+const { lang, nama, catatan: c, kode, riwayat = null, dasar = "", tutup = false } = Astro.props;
 const angka = riwayat ? menurutSoal(c.angka, "kode") : [c.angka ?? []].flat();
 const lain = riwayat ? menurutSoal(c.lain, "kode") : c.lain;
 const isiPanduan = riwayat ? daftarIsi(c, lang).slice(0, 6) : [];
@@ -23,7 +23,7 @@ const ejaan = c.ejaan.filter((x) => ada.has(x.kode));
 const hidup = new Set(kode.flatMap((x) => [x.code, x.altCode]).filter(Boolean).map((k) => String(k).toLowerCase()));
 const mati = (k) => !hidup.has(k.toLowerCase());
 
-const mendatang = [c.mendatang ?? []].flat().filter((m) => Date.parse(m.sampai) > Date.now()).map((m) => m[lang]);
+const mendatang = (tutup ? [] : [c.mendatang ?? []].flat()).filter((m) => Date.parse(m.sampai) > Date.now()).map((m) => m[lang]);
 const UPDATE_TAMPIL = 5; // sisanya dilipat, isinya tetap ada di halaman
 const kelompokUpdate = [c.update.slice(0, UPDATE_TAMPIL), c.update.slice(UPDATE_TAMPIL)];
 
@@ -72,7 +72,7 @@ const langkah = [
         </ol>
       </>
     )}
-    {(ejaan.length > 0 || c.ditolak || level) && <h3>{id ? "Kalau kodenya ditolak" : "If a code is rejected"}</h3>}
+    {!tutup && (ejaan.length > 0 || c.ditolak || level) && <h3>{id ? "Kalau kodenya ditolak" : "If a code is rejected"}</h3>}
     {ejaan.length > 0 && (
       <ul>
         {ejaan.map((x) => <li><code>{x.kode}</code>: {x[lang]}.</li>)}
@@ -85,7 +85,7 @@ const langkah = [
           : `${level.jumlah} code${level.jumlah === 1 ? " has" : "s have"} a minimum level, ${level.min === level.maks ? `level ${level.min}` : `from level ${level.min} to ${level.maks}`}. The requirement is written in the reward column.`}
       </p>
     )}
-    {c.ditolak && <p>{c.ditolak[lang]}</p>}
+    {!tutup && c.ditolak && <p>{c.ditolak[lang]}</p>}
     {c.cekStatus && (
       <p>{c.cekStatus[lang][0]}{" "}<a href={c.cekStatus.url} target="_blank" rel="noopener nofollow">{c.cekStatus[lang][1]}</a>. {c.cekStatus[lang][2]}</p>
     )}

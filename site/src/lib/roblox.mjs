@@ -476,11 +476,13 @@ const kematianTerakhir = memoOnFiles(ARSIP, async () => {
   return mati;
 });
 
-/** Layak diindeks: game masih ada di Roblox DAN (punya kode aktif ATAU masih
- * ramai — ≥PEMAIN_TETAP_INDEKS pemain — ATAU kode terakhirnya mati
- * < NOINDEX_SETELAH_HARI hari lalu). */
+/** Layak diindeks: punya kode aktif ATAU masih ramai — ≥PEMAIN_TETAP_INDEKS pemain —
+ * ATAU kode terakhirnya mati < NOINDEX_SETELAH_HARI hari lalu.
+ * Game yang sudah TUTUP (hilang dari Roblox) tetap diindeks selama kita punya kodenya, aktif atau arsip: halamannya
+ * bilang terus terang bahwa gamenya tutup (GameTutup.astro), dan itu jawaban yang dicari orang (keputusan pemilik
+ * situs, 22 Des 2026). Ia tetap tak ditawarkan di daftar, hub genre, pencarian, dan "game serupa". */
 export function robloxIndexable({ activeCount, hilang, lastDeathMs, players }, now = Date.now()) {
-  if (hilang) return false;
+  if (hilang) return activeCount > 0 || lastDeathMs > 0;
   if (activeCount > 0) return true;
   if ((players ?? 0) >= PEMAIN_TETAP_INDEKS) return true;
   return now - (lastDeathMs || 0) < NOINDEX_SETELAH_HARI * 864e5;
@@ -799,6 +801,7 @@ const relatedIndex = memoOnFiles(ARSIP, async () => {
   const byGenre = {};
   const semua = [];
   for (const [id, g] of Object.entries(raw.games ?? {})) {
+    if (g.hilangSejak) continue;
     // Game hilang & halaman ber-noindex tak ditawarkan: pembaca tak dapat kode
     // di sana, dan tautan internal lebih berguna ke halaman yang diindeks.
     if (!robloxIndexable({ activeCount: aktif[id] ?? 0, hilang: !!g.hilangSejak, lastDeathMs: mati[id] ?? 0, players: g.players ?? 0 })) continue;
@@ -843,7 +846,7 @@ export async function loadRobloxRelated(id, n = 12) {
  * semua genrenya), urut pemain terbanyak. Genre < HUB_MIN_GAMES dilewati.
  * Hasil: [{ key, slug, label, games:[...] }] dalam urutan RGENRES. */
 export const loadRobloxGenreHubs = memoOnFiles(ARSIP, async () => {
-  const katalog = (await loadRobloxCatalog()).filter((g) => g.indexable && g.activeCount > 0);
+  const katalog = (await loadRobloxCatalog()).filter((g) => g.indexable && !g.hilang && g.activeCount > 0);
   const urut = (a, b) => b.players - a.players || b.activeCount - a.activeCount || a.name.localeCompare(b.name);
   return RGENRES.map((gen) => ({ ...gen, games: katalog.filter((g) => g.genres.includes(gen.key)).sort(urut) })).filter(
     (h) => h.games.length >= HUB_MIN_GAMES,
