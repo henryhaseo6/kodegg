@@ -49,7 +49,9 @@ export const penanda = (id) => `<!-- kodegg-cek-kode:${id} -->`;
 // ditahan tapi sementara itu sudah masuk lewat sumber lain tak perlu dicek lagi.
 // `tangan` = petaTangan(): gambar pengumuman yang sudah dimasukkan tangan tak perlu dicek lagi; kode
 // di TEKS-nya yang belum tercatat tetap dilaporkan.
-export function perluCek(pesan, now = Date.now(), dikenal = null, tangan = null) {
+// `aktif` = seperti `dikenal`, tapi cuma kode yang aktif. Kode `hidupLagi` (kodeNyasar) tercatat di arsip, dan justru
+// itu yang dilaporkan: ia baru beres kalau aktif lagi atau event-nya dimasukkan tangan.
+export function perluCek(pesan, now = Date.now(), dikenal = null, tangan = null, aktif = null) {
   const hasil = [];
   for (const p of pesan ?? []) {
     if (p.jenis === "follow" || p.manual) continue;
@@ -61,7 +63,8 @@ export function perluCek(pesan, now = Date.now(), dikenal = null, tangan = null)
     if (p.masuk && p.dihapus) continue; // ditarik pemilik situs, atau digantikan forward yang lebih baru
     if (p.masuk && !p.game && !cat.tangan) alasan.push(`gamenya belum jelas: ${p.sebab ?? "tak dikenali"}. Balas pesan itu di #kotak-masuk dengan nama gamenya saja (mis. "Trench Decay") paling lambat 3 hari sesudah dikirim, nanti terbaca sendiri`);
     if (p.masuk && !cat.tangan && p.ocr?.selesai && p.ocr.tanpaKode && !(p.kode ?? []).length && tanpaIsi(p.cuplikan)) alasan.push("isinya cuma gambar dan gambarnya tak memuat kode, jadi belum bisa diringkas otomatis. Kirim teksnya kalau ada");
-    for (const r of p.ragu ?? []) if (!beres(r.code)) alasan.push(`kode \`${r.code}\` — ${r.alasan}`);
+    const bangkit = (k) => cat.dariTangan(k) || !!aktif?.get(p.game)?.has(String(k).toLowerCase());
+    for (const r of p.ragu ?? []) if (!(r.hidupLagi ? bangkit : beres)(r.code)) alasan.push(`kode \`${r.code}\` — ${r.alasan}`);
     if (cat.tangan) {
       // gambarnya sudah dilihat orang
     } else if (p.ocr?.selesai) {
@@ -121,10 +124,10 @@ export function isiIssue({ p, alasan }, { mention = null, runUrl = null, teks = 
 }
 
 /** Issue yang perlu DIBUKA: yang belum pernah punya issue (penanda tak ada di issue mana pun). */
-export function rencanaCekKode(pesan, issues, { now = Date.now(), maks = 5, dikenal = null, tangan = null, ...opsi } = {}) {
+export function rencanaCekKode(pesan, issues, { now = Date.now(), maks = 5, dikenal = null, tangan = null, aktif = null, ...opsi } = {}) {
   const sudah = new Set();
   for (const i of issues ?? []) for (const [, id] of String(i.body ?? "").matchAll(/<!-- kodegg-cek-kode:([^ ]+) -->/g)) sudah.add(id);
-  return perluCek(pesan, now, dikenal, tangan)
+  return perluCek(pesan, now, dikenal, tangan, aktif)
     .filter((x) => !sudah.has(x.p.id))
     .slice(0, maks)
     .map((x) => ({ id: x.p.id, ...isiIssue(x, opsi) }));
@@ -137,7 +140,7 @@ export function rencanaCekKode(pesan, issues, { now = Date.now(), maks = 5, dike
  * kode apa yang terlewat. Issue yang dibuka lagi oleh orang tak ditutup bot. Murni.
  * @returns {{ nomor: number, komentar: string }[]}
  */
-export function rencanaTutup(issues, { dikenal = null, tangan = null } = {}) {
+export function rencanaTutup(issues, { dikenal = null, tangan = null, aktif = null } = {}) {
   const hasil = [];
   for (const i of issues ?? []) {
     if (i.state !== "open" || i.state_reason === "reopened") continue;
@@ -151,15 +154,16 @@ export function rencanaTutup(issues, { dikenal = null, tangan = null } = {}) {
     const alasan = (/\*\*Kenapa ditahan:\*\*\n((?:- .*(?:\n|$))+)/.exec(body)?.[1] ?? "").split("\n").filter(Boolean);
     if (!body.includes("<!-- kodegg-cek-kode:") || !alasan.length) continue;
     const ambil = (re) => re.exec(body)?.[1] ?? null;
-    const cat = catatanPesan({ game: ambil(/game KodeGG: `([^`]+)`/), url: ambil(/^\*\*Pengumuman:\*\* (\S+)/m), waktu: ambil(/^\*\*Terbit:\*\* (\S+)/m) }, { dikenal, tangan });
+    const game = ambil(/game KodeGG: `([^`]+)`/);
+    const cat = catatanPesan({ game, url: ambil(/^\*\*Pengumuman:\*\* (\S+)/m), waktu: ambil(/^\*\*Terbit:\*\* (\S+)/m) }, { dikenal, tangan });
     const disebut = [];
     const beres = alasan.every((a) => {
       const satu = /^- kode `([^`]+)` — (.*)$/.exec(a), banyak = /^- kandidat kode baru (.+) terlihat, tapi/.exec(a);
       if (!satu && !banyak) return cat.tangan;
-      // "tercatat MATI … ditulis lagi": ada di arsip justru masalahnya, jadi harus dimasukkan tangan.
+      // "tercatat MATI … ditulis lagi": ada di arsip justru masalahnya, jadi harus aktif lagi atau dimasukkan tangan.
       const milik = satu ? [satu[1]] : [...banyak[1].matchAll(/`([^`]+)`/g)].map((x) => x[1]), mati = /^tercatat MATI/.test(satu?.[2] ?? "");
       disebut.push(...milik);
-      return milik.every((k) => (mati ? cat.dariTangan(k) : cat.tercatat.has(k.toLowerCase())));
+      return milik.every((k) => (mati ? cat.dariTangan(k) || !!aktif?.get(game)?.has(k.toLowerCase()) : cat.tercatat.has(k.toLowerCase())));
     });
     const kode = disebut.length ? disebut : cat.kode;
     if (beres) hasil.push({ nomor: i.number, komentar: `Beres. ${kode.length ? `Kodenya sudah tercatat: ${kode.map((k) => `\`${k}\``).join(", ")}.` : "Pengumuman ini sudah dimasukkan tangan."}` });
