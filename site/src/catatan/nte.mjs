@@ -18,13 +18,13 @@ const gambar = (berkas, id, en, { tinggi = 432, besar = true } = {}) => ({
 const UPDATE = [
   {
     // Tampil sendiri begitu versinya rilis (lihat `tayang` di bawah).
-    waktu: "2026-12-23T03:00:00Z", besar: true, kode: ["CRAZYPUKALAND", "RVRomance", "FINALE1223"], url: A + "gamebroad/20261221/265724.html",
+    waktu: "2026-12-23T03:00:00Z", besar: true, kode: ["CRAZYPUKALAND", "RVRomance", "FINALE1223"], url: A + "gamenews/20261221/265734.html",
     gambar: gambar("1.6", "Gambar resmi NTE versi 1.6, Crimson Vows and Final Bows", "Official art for NTE version 1.6, Crimson Vows and Final Bows"),
     id: ["Version 1.6: Crimson Vows and Final Bows", "Episode utama baru A Carnival Night to Forget, dengan Nitsa di paruh pertama dan Ellie di paruh kedua."],
     en: ["Version 1.6: Crimson Vows and Final Bows", "A new main episode, A Carnival Night to Forget, with Nitsa in the first half and Ellie in the second."],
     rincian: {
-      id: ["Karakter S-class baru: Nitsa (Psyche, Main DPS), lalu Ellie (Incantation) mulai 13 Januari", "Kembali: Iroi, lalu Zankou mulai 13 Januari", "Anomaly Pilgrimage baru: Inquisitor", "Kendaraan baru: OFFLINE, Novus SW01 RS, dan Miracle Float", "Slot tim naik dari 6 jadi 15, bahan upgrade bisa ditukar, dan file quest yang sudah selesai bisa dihapus supaya gamenya lebih kecil"],
-      en: ["New S-class characters: Nitsa (Psyche, Main DPS), then Ellie (Incantation) from 13 January", "Returning: Iroi, then Zankou from 13 January", "New Anomaly Pilgrimage: Inquisitor", "New vehicles: OFFLINE, Novus SW01 RS and Miracle Float", "Team slots go from 6 to 15, upgrade items can be converted, and files of finished quests can be deleted to shrink the game"],
+      id: ["Karakter S-class baru: Nitsa (Psyche, Main DPS), lalu Ellie (Incantation) mulai 13 Januari", "Kembali: Iroi, lalu Zankou mulai 13 Januari", "Anomaly Pilgrimage baru: Inquisitor", "Arc baru: e8=Q#, dan The Wrong Gate kembali", "Kendaraan baru: Novus SW01 RS seharga 1.000.000 Fons, lalu OFFLINE dan Miracle Float dari Camp & Roam Mystery Box", "Slot tim naik dari 6 jadi 15, bahan upgrade bisa ditukar, dan file quest yang sudah selesai bisa dihapus supaya gamenya lebih kecil"],
+      en: ["New S-class characters: Nitsa (Psyche, Main DPS), then Ellie (Incantation) from 13 January", "Returning: Iroi, then Zankou from 13 January", "New Anomaly Pilgrimage: Inquisitor", "New Arc: e8=Q#, and The Wrong Gate returns", "New vehicles: the Novus SW01 RS for 1,000,000 Fons, plus OFFLINE and Miracle Float from Camp & Roam Mystery Boxes", "Team slots go from 6 to 15, upgrade items can be converted, and files of finished quests can be deleted to shrink the game"],
     },
   },
   {
@@ -170,7 +170,7 @@ export default {
       "The version 1.6 schedule, the 90-roll guarantee, materials for Nitsa, when new codes appear, City Tycoon and café staff.",
     ),
   },
-  diperbarui: "2026-12-21T16:00:00Z",
+  diperbarui: "2026-12-22T07:43:23Z",
   gambarAtas: { src: "/assets/catatan/nte-atas.webp", besar: "/assets/catatan/nte-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Hotta Studio",
   ringkas: t(
@@ -190,8 +190,8 @@ export default {
     },
     {
       sampai: "2027-01-12T21:59:00Z",
-      id: ["Board Nitsa dan Iroi, 23 Desember sampai 13 Januari", "Theory of Fluidity dan The Lifeline. Hitungan jaminannya sama."],
-      en: ["The Nitsa and Iroi boards, 23 December to 12 January", "Theory of Fluidity and The Lifeline. They share one guarantee count."],
+      id: ["Board Nitsa dan Iroi, 23 Desember sampai 13 Januari", "Board karakternya Theory of Fluidity dan The Lifeline, dengan hitungan jaminan yang sama. Arc e8=Q# dan The Wrong Gate ada di board terpisah, Endgame Special dan Dreamgate Special, sampai jam yang sama."],
+      en: ["The Nitsa and Iroi boards, 23 December to 12 January", "The character boards are Theory of Fluidity and The Lifeline, which share one guarantee count. The Arcs e8=Q# and The Wrong Gate have their own boards, Endgame Special and Dreamgate Special, until the same time."],
     },
     {
       sampai: "2027-02-02T21:59:00Z",
@@ -259,12 +259,13 @@ export default {
   angka: [
     {
       judul: t("Jadwal event versi 1.6", "Version 1.6 event schedule"),
-      ket: t("Dari rangkuman resmi siaran pratinjau 9 Desember. Kecuali yang ditulis jam server, semuanya selesai pukul 04.59 WIB.", "From the official recap of the 9 December preview stream. Unless it says server time, everything ends at 21:59 UTC."),
+      ket: t("Dari patch notes resmi 21 Desember dan rangkuman siaran pratinjau 9 Desember. Kecuali yang ditulis jam server, semuanya selesai pukul 04.59 WIB.", "From the official patch notes of 21 December and the recap of the 9 December preview stream. Unless it says server time, everything ends at 21:59 UTC."),
       baris: [
         { nama: "Circle Gifts", id: "10 Solid Dice dari 7 hari login: 1, 1, 2, 1, 1, 1, lalu 3.", en: "10 Solid Dice from 7 days of logging in: 1, 1, 2, 1, 1, 1, then 3." },
-        { nama: "Stamina Recharge", id: "Sampai 4 Januari, jam server. City Stamina yang dipakai dobel di Hethereau Hobbies tertentu, dan hadiahnya ikut dobel.", en: "Until 4 January, server time. Spend double City Stamina in select Hethereau Hobbies for double rewards." },
+        { nama: "Stamina Recharge", id: "28 Desember sampai 11 Januari, jam server. City Stamina bernilai dobel di kegiatan Hethereau Hobbies.", en: "28 December to 11 January, server time. City Stamina counts double in Hethereau Hobbies activities." },
         { nama: "Anomaly Rumble", id: "23 Desember sampai 3 Februari. Hadiahnya Annulith, Fons, Fabricated Dice, dan Elite Hunter Guide.", en: "23 December to 2 February. It gives Annulith, Fons, Fabricated Dice and Elite Hunter Guides." },
         { nama: "Shadows of the Past", id: "23 Desember sampai 3 Februari. Event bertarung yang mengulang musuh lama.", en: "23 December to 2 February. A combat event that brings back past enemies." },
+        { nama: "Camp & Roam Mystery Boxes", id: "23 Desember sampai 3 Februari. Dibuka dengan Fons atau Annulith, dan harganya naik tiap kotak. Semuanya ada 15 kotak, termasuk kendaraan OFFLINE dan Miracle Float.", en: "23 December to 2 February. Opened with Fons or Annulith, and each box costs more than the last. There are 15 in total, including the OFFLINE and Miracle Float vehicles." },
         { nama: "Zero's Companion - Pukaland Edition", id: "31 Desember sampai 3 Februari. Selesaikan Companion Quest, lalu klaim hadiahnya di Zero's Companion, Target Rewards.", en: "30 December to 2 February. Complete Companion Quests, then claim the rewards under Zero's Companion, Target Rewards." },
         { nama: "Muted Circle", id: "31 Desember sampai 14 Januari, jam server. Special Route berikutnya di Beyond the Rails, sesudah Heartforge Circle.", en: "31 December to 14 January, server time. The next Special Route in Beyond the Rails, after Heartforge Circle." },
         { nama: "Dvořák Super Cup", id: "13 Januari sampai 3 Februari. Balap sepeda.", en: "13 January to 2 February. A bicycle race." },
