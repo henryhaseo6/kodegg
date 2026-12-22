@@ -3,8 +3,10 @@
 // `salin` = nomor kolom yang isinya kode dengan tombol Salin (halamannya memuat CopyScript).
 // `ikon` = { url(nama), kolom: [nomor kolom berisi nama karakter, dipisah koma] }: potret kecil di depan tiap nama.
 //          url() boleh null kalau potretnya memang tak ada; tempatnya dikosongkan supaya namanya tetap sejajar.
+// Sel yang isinya memuat baris baru (\n) ditampilkan bersusun.
+// `tautan` = { kolom, url(nama) }: isi kolom itu jadi tautan ke sumber barisnya (mis. panduan pemain).
 // Di layar sempit tabelnya digeser ke samping, dan kolom pertamanya tetap terlihat.
-interface Props { lang: "id" | "en"; tabel: { judul: Record<string, string>; kolom: Record<string, string[]>; data: string[][] | Record<string, string[][]>; salin?: number; ikon?: { url: (nama: string) => string | null; kolom: number[] } } }
+interface Props { lang: "id" | "en"; tabel: { judul: Record<string, string>; kolom: Record<string, string[]>; data: string[][] | Record<string, string[][]>; salin?: number; ikon?: { url: (nama: string) => string | null; kolom: number[] }; tautan?: { kolom: number; url: (nama: string) => string } } }
 const { lang, tabel } = Astro.props;
 // `data` boleh { id, en } kalau ada kolom yang memang harus diterjemahkan.
 const baris = Array.isArray(tabel.data) ? tabel.data : tabel.data[lang];
@@ -18,7 +20,7 @@ const orang = (s: string, i: number) => (tabel.ikon?.kolom.includes(i) && s !== 
 <div class="ta" tabindex="0" role="region" aria-label={tabel.judul[lang]}>
   <table>
     <thead><tr>{tabel.kolom[lang].map((k) => <th scope="col">{k}</th>)}</tr></thead>
-    <tbody>{baris.map((r) => <tr>{r.map((s, i) => (i === 0 ? <th scope="row">{orang(s, i)?.map(([n, src]) => <span class="or">{src ? <img src={src} width="44" height="44" loading="lazy" decoding="async" alt="" /> : <span class="nol" aria-hidden="true"></span>}{n}</span>) ?? s}</th> : i === tabel.salin ? <td class="kd"><code>{s}</code><button type="button" class="kg-btn" data-copy={s} data-label={salin} data-done={beres} aria-label={`${salin} ${tabel.kolom[lang][i]} ${r[0]}`}>{salin}</button></td> : <td class:list={{ kosong: s === "–", ors: orang(s, i) }}>{orang(s, i)?.map(([n, src]) => <span class="or"><img src={src} width="30" height="30" loading="lazy" decoding="async" alt="" />{n}</span>) ?? (rentang(s) ? <><span class="tg">{rentang(s)![0]} –</span>{" "}<span class="tg">{rentang(s)![1]}</span></> : satuTanggal(s) ? <span class="tg">{s}</span> : s)}</td>))}</tr>)}</tbody>
+    <tbody>{baris.map((r) => <tr>{r.map((s, i) => (i === 0 ? <th scope="row">{orang(s, i)?.map(([n, src]) => <span class="or">{src ? <img src={src} width="44" height="44" loading="lazy" decoding="async" alt="" /> : <span class="nol" aria-hidden="true"></span>}{n}</span>) ?? s}</th> : i === tabel.salin ? <td class="kd"><code>{s}</code><button type="button" class="kg-btn" data-copy={s} data-label={salin} data-done={beres} aria-label={`${salin} ${tabel.kolom[lang][i]} ${r[0]}`}>{salin}</button></td> : i === tabel.tautan?.kolom ? <td><a href={tabel.tautan!.url(r[0])} target="_blank" rel="noopener nofollow" aria-label={`${tabel.kolom[lang][i]} ${s}, ${r[0]}`}>{s}</a></td> : <td class:list={{ baris: s.includes("\n"), kosong: s === "–", ors: orang(s, i) }}>{orang(s, i)?.map(([n, src]) => <span class="or"><img src={src} width="30" height="30" loading="lazy" decoding="async" alt="" />{n}</span>) ?? (rentang(s) ? <><span class="tg">{rentang(s)![0]} –</span>{" "}<span class="tg">{rentang(s)![1]}</span></> : satuTanggal(s) ? <span class="tg">{s}</span> : s)}</td>))}</tr>)}</tbody>
   </table>
 </div>
 
@@ -38,6 +40,8 @@ const orang = (s: string, i: number) => (tabel.ikon?.kolom.includes(i) && s !== 
   .ors .or { gap: 8px; white-space: nowrap; }
   .ors .or + .or { margin-top: 5px; }
   .tg { white-space: nowrap; }
+  td a { color: var(--acc); }
+  .baris { min-width: 190px; white-space: pre-line; }
   .kosong { color: var(--faint); }
   .kd code { display: block; margin: 0 0 6px; font-family: var(--mono); font-size: 12px; line-height: 1.5; color: var(--txt); overflow-wrap: anywhere; }
   .kd button { min-width: 92px; padding: 6px 12px; }

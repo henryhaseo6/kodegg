@@ -6,6 +6,7 @@
 // Jadwal resminya "server time" (beda tiap server); versi Indonesia memakai jam server SEA (UTC+8) dalam WIB.
 //
 // Tiap versi baru (sekitar 6 minggu, dua paruh): entri update, baris K/BANNER/BAHAN, jadwal, dan key art dari gambar pertama patch notes-nya.
+import { build, PANDUAN } from "./wuwa-build.mjs";
 import { BAHAN, BANNER, karakter, potret } from "./wuwa-karakter.mjs";
 
 const t = (id, en) => ({ id, en });
@@ -344,7 +345,7 @@ export default {
       "The version 4.0 schedule, pity rules, the Strider Mechsuit, Endstate Matrix, Anna's materials, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-22T17:30:21Z",
+  diperbarui: "2026-12-22T18:16:26Z",
   gambarAtas: { src: "/assets/catatan/wuwa-atas.webp", besar: "/assets/catatan/wuwa-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Kuro Games",
   ringkas: t(
@@ -375,10 +376,10 @@ export default {
   ),
   // Halaman /karakter/ (lib/halaman-game.mjs).
   karakter: {
-    topik: t("Riwayat Banner & Bahan Upgrade", "Banner History & Materials"),
+    topik: t("Build, Riwayat Banner & Bahan", "Builds, Banner History & Materials"),
     ket: t(
-      "Semua Resonator Wuthering Waves: cara mendapatkannya, kapan terakhir dapat banner, dan bahan untuk menaikkan levelnya.",
-      "Every Wuthering Waves Resonator: how to get them, when they last had a banner, and the materials to level them.",
+      "Semua Resonator Wuthering Waves: cara mendapatkannya, build yang disarankan, kapan terakhir dapat banner, dan bahan upgrade-nya.",
+      "Every Wuthering Waves Resonator: how to get them, a recommended build, when they last had a banner, and their upgrade materials.",
     ),
     tabel: [
       {
@@ -389,6 +390,15 @@ export default {
         ),
         kolom: { id: ["Resonator", "Rarity", "Attribute", "Senjata", "Dari"], en: ["Resonator", "Rarity", "Attribute", "Weapon", "From"] },
         data: { id: karakter("id"), en: karakter("en") }, ikon: { url: potret, kolom: [0] },
+      },
+      {
+        judul: t("Build tiap Resonator", "A build for each Resonator"),
+        ket: t(
+          "Ringkasan panduan WW Echoes di Discord resminya. Ini pendapat pemain, bukan data resmi. Senjata terbaik ditulis duluan, dan susunan Echo-nya COST 4-3-3-1-1 kecuali disebut lain. Target dihitung untuk karakter Level 90, biasanya dengan senjata khasnya. Klik versinya untuk membuka panduan lengkapnya. Panduan versi 1 dan 2 ditulis sebelum banyak Sonata baru ada, jadi cek lagi sebelum menghabiskan bahan. Lucielle dan karakter lain yang tidak ada di sini belum punya panduan di seri itu.",
+          "A summary of the WW Echoes guides on the official Discord. This is player opinion, not official data. The best weapon comes first, and the Echo setup is COST 4-3-3-1-1 unless noted. Targets assume a Level 90 character, usually with their signature weapon. Select the version to open the full guide. Guides from versions 1 and 2 predate many newer Sonata Effects, so check again before spending materials. Lucielle and other characters missing here have no guide in that series yet.",
+        ),
+        kolom: { id: ["Resonator", "Senjata", "Sonata dan Echo utama", "Stat utama", "Substat", "Target minimal", "Peran", "Versi panduan"], en: ["Resonator", "Weapon", "Sonata and main Echo", "Main stats", "Substats", "Minimum targets", "Role", "Guide version"] },
+        data: { id: build("id"), en: build("en") }, ikon: { url: potret, kolom: [0] }, tautan: { kolom: 7, url: (n) => PANDUAN[n] },
       },
       {
         judul: t("Riwayat banner karakter limited", "Banner history of limited characters"),
@@ -411,8 +421,8 @@ export default {
     ],
     sumber: {
       url: "https://discord.gg/wutheringwaves",
-      id: ["Tanggal banner dari situs resminya, data karakter dan bahan dari wiki komunitas, dan bahan Anna dari panduan pemain di", "Discord resmi Wuthering Waves"],
-      en: ["Banner dates come from the official website, character and material data from the community wiki, and Anna's materials from player guides on the", "official Wuthering Waves Discord"],
+      id: ["Tanggal banner dari situs resminya, data karakter dan bahan dari wiki komunitas, sedangkan build dan bahan Anna dari panduan pemain di", "Discord resmi Wuthering Waves"],
+      en: ["Banner dates come from the official website, character and material data from the community wiki, and the builds and Anna's materials from player guides on the", "official Wuthering Waves Discord"],
     },
   },
   angka: [
@@ -496,6 +506,16 @@ export default {
       ],
     },
     {
+      judul: t("Negative Status sejak versi 2.8", "Negative Status since version 2.8"),
+      ket: t("Ringkasan panduan pemain WUWA Guide di Discord resminya, November 2025. Batas stack-nya bisa dinaikkan karakter tertentu, misalnya Chisa (+3).", "A summary of a player guide by WUWA Guide on the official Discord, November 2025. Some characters raise the stack limits, such as Chisa (+3)."),
+      baris: [
+        { nama: "Havoc Bane", id: "Tiap stack mengurangi DEF musuh 2%, maksimal 3 stack.", en: "Each stack lowers the enemy's DEF by 2%, up to 3 stacks." },
+        { nama: "Fusion Burst", id: "Meledak di 10 stack, mengenai target dan musuh di dekatnya. Kalau 10 stack tidak tercapai dalam sekitar 15 detik, stack-nya hilang.", en: "Explodes at 10 stacks, hitting the target and nearby enemies. If it does not reach 10 stacks within about 15 seconds, the stacks are lost." },
+        { nama: "Glacio Chafe", id: "Memperlambat musuh dan membekukannya di 10 stack. Tiap kali dipasang, langsung memberi Glacio DMG sesuai jumlah stack.", en: "Slows enemies and freezes them at 10 stacks. Every application also deals Glacio DMG based on the current stacks." },
+        { nama: "Electro Flare", id: "Terus memberi Electro DMG, dan tiap kali kena setengah stack-nya terpakai. Di atas 10 stack, sisanya menjadi Electro Rage yang memperkuat DMG berikutnya.", en: "Keeps dealing Electro DMG, using up half the stacks with each tick. Past 10 stacks, extra applications become Electro Rage, which strengthens the next tick." },
+      ],
+    },
+    {
       judul: t("Endstate Matrix: Nightmare's End", "Endstate Matrix: Nightmare's End"),
       ket: t("Siklus ketiga, versi 4.0 sampai 4.4, dalam lima fase. Dari pengumuman resminya.", "The third cycle, versions 4.0 to 4.4, in five phases. From the official notice."),
       baris: [
@@ -541,6 +561,10 @@ export default {
       { nama: "Waveplate Calculator 3.7", oleh: "Sydney", waktu: "2026-11", url: "https://docs.google.com/spreadsheets/d/1U2YVlmHSMOB8kiUSjtSU4dWN3r_EwaZSPTMiB9nH9vo/edit?usp=sharing", id: "menghitung Waveplate dan bahan sampai karaktermu selesai", en: "how many Waveplates and materials a character still needs" },
       { nama: "The Rotation Vault", oleh: "TheCollector", waktu: "2026-09", url: D + "1551280446204289075", id: "urutan serangan tim premium", en: "rotations for premium teams" },
       { nama: "Resonator Overworld Locations", oleh: "xris", waktu: "2026-09", url: D + "1548239133728702494", id: "tempat bertemu tiap karakter di peta, sampai versi 3.6", en: "where to meet each character on the map, up to version 3.6" },
+      { nama: "Version 3.8 Achievement", oleh: "Rito", waktu: "2026-11", url: D + "1570424471746125945", id: "letak achievement baru, termasuk yang tersembunyi; ada juga untuk tiap versi sejak 2.4", en: "where to find the new achievements, hidden ones included; earlier threads cover each version since 2.4" },
+      { nama: "Best Daily Farm Routes", oleh: "Senodus", waktu: "2026-12", url: D + "1583258054844227685", id: "rute harian untuk Shell Credit serta EXP senjata dan karakter, dengan video", en: "daily routes for Shell Credits, weapon EXP and character EXP, with a video" },
+      { nama: "Whimpering Wastes In-depth Guide", oleh: "wakocoke", waktu: "2026-08", url: D + "1534093355544219780", id: "cara poinnya dihitung, daftar musuh, dan tips, dengan video", en: "how points work, the enemies and tips, with a video" },
+      { nama: "Efficient Use of Weekly Material", oleh: "sean6919", waktu: "2025-10", url: D + "1433408920646455378", id: "skill mana yang layak dinaikkan sampai level 10", en: "which skills are worth raising to level 10" },
       { nama: "Tidal Supply Chests Locations", oleh: "Noodles", waktu: "2026-10", url: D + "1555474782722457660", id: "letak peti berisi Lustrous Tide, versi 2.0 sampai 3.7", en: "chests that hold Lustrous Tides, versions 2.0 to 3.7" },
       { nama: "Wuthering Waves Changelogs", oleh: "Noodles", waktu: "2026-12", url: "https://github.com/noodlescritic/WutheringWavesArchive/tree/main/Changelogs", id: "arsip bug dan perbaikan yang diumumkan di dalam game", en: "an archive of known issues and fixes posted in the game" },
     ],

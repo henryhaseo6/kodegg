@@ -489,6 +489,11 @@ test("Wuthering Waves: kode cocok dengan Discord resminya, riwayat banner dan ba
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const u of semua) for (let i = 0; i < Math.max(u.rincian.id.length, u.rincian.en.length); i++) assert.equal(n(u.rincian.id[i]), n(u.rincian.en[i]), u.rincian.id[i]);
   // Potret: semua ada kecuali dua karakter kolaborasi berlisensi pihak ketiga. Gambar update: tak ada berkas yang hilang atau yatim.
+  // Build: tiap Resonator limited yang sudah rilis punya satu baris, senjata pertamanya senjata khasnya, dan versinya menautkan panduannya.
+  const { build, PANDUAN } = await import("../src/catatan/wuwa-build.mjs"), b1 = build("id"), khas = Object.fromEntries(BANNER.map((r) => [r[0], r[5]]));
+  assert.equal(new Set(b1.map((r) => r[0])).size, b1.length);
+  assert.ok(b1.every((r) => NAMA.includes(r[0]) && /^\d\.\d$/.test(r[7]) && /^https:\/\/discord\.com\/channels\/963760374543450182\/\d{19}$/.test(PANDUAN[r[0]])));
+  for (const x of Object.keys(khas)) if (x !== "Lucielle") assert.equal(b1.find((r) => r[0] === x)?.[1].split("\n")[0], khas[x], x);
   const url = c.karakter.tabel[0].ikon.url, ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
   assert.deepEqual(NAMA.filter((x) => !url(x)), ["Lucy", "Rebecca"]);
   for (const x of NAMA) if (url(x)) assert.ok(ada(url(x)), x);
