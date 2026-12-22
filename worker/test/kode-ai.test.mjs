@@ -1,4 +1,4 @@
-// AI sebagai pembaca kode kedua: yang sama tayang, yang beda ditahan, dan AI tak pernah bisa mengarang kode.
+// AI sebagai pembaca kode utama: hadiahnya dipakai, yang beda ditinjau ulang, dan AI tak pernah bisa mengarang kode atau hadiah.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
@@ -7,7 +7,7 @@ import { join } from "node:path";
 import { catatPesan } from "../baca-discord.mjs";
 import { perluCek } from "../src/alarm-kode-discord.mjs";
 import { gabungKodeAi } from "../src/gabung-berkas.mjs";
-import { bacaKodeAi, bandingkan, calonKodeAi, kunci, tertulis, VERSI_KODE_AI } from "../src/kode-ai.mjs";
+import { bacaKodeAi, bandingkan, calonKodeAi, hadiahSah, kunci, sengketa, tertulis, tinjauKode, VERSI_KODE_AI } from "../src/kode-ai.mjs";
 import { kunciKanal, sebelumnya } from "../src/riwayat-kanal.mjs";
 import { sidik } from "../src/update-resmi.mjs";
 
@@ -81,11 +81,12 @@ test("konteks: pesan sebelumnya di channel yang sama, urut waktu ASLI, tanpa cha
 });
 
 test("baca lewat API: kode karangan dibuang, kelompok yang ditolak diulang satu per satu, galat tak melempar", async () => {
-  const calon = [{ id: "1", game: "g", channel: "codes", waktu: "w", teks: "FROST99", sidik: "a", sebelumnya: [{ waktu: "w", teks: "kode menyusul" }] }, { id: "2", game: "g", channel: null, waktu: "w", teks: "SNOW11 only", sidik: "b", sebelumnya: [] }];
+  const calon = [{ id: "1", game: "g", channel: "codes", waktu: "w", teks: "FROST99 = 5 Gems", sidik: "a", sebelumnya: [{ waktu: "w", teks: "kode menyusul" }] }, { id: "2", game: "g", channel: null, waktu: "w", teks: "SNOW11 only", sidik: "b", sebelumnya: [] }];
   const minta = [], jawab = (h) => ({ stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 2 }, content: [{ type: "text", text: JSON.stringify({ hasil: h }) }] });
-  const client = { messages: { create: async (o) => { const m = JSON.parse(o.messages[0].content); minta.push(m); return m.length > 1 ? { stop_reason: "refusal", content: [], usage: {} } : jawab([{ id: m[0].id, kode: m[0].id === "1" ? ["FROST99", "FROST99!", "KARANGAN"] : ["SNOW11"], mati: [], ragu: [] }]); } } };
+  const client = { messages: { create: async (o) => { const m = JSON.parse(o.messages[0].content); minta.push(m); return m.length > 1 ? { stop_reason: "refusal", content: [], usage: {} } : jawab([{ id: m[0].id, kode: (m[0].id === "1" ? ["FROST99", "FROST99!", "KARANGAN"] : ["SNOW11"]).map((k) => ({ kode: k, hadiah: "5 Gems" })), mati: [], ragu: [] }]); } } };
   const r = await bacaKodeAi(client, calon, { model: "m", now: "t" });
   assert.deepEqual([r.hasil["1"].kode, r.hasil["2"].kode, r.masuk, r.galat], [["FROST99"], ["SNOW11"], 20, null]);
+  assert.deepEqual([r.hasil["1"].hadiah, r.hasil["2"].hadiah], [{ frost99: "5 Gems" }, {}], "hadiah karangan dibuang");
   assert.equal(minta[1][0].sebelumnya[0].teks, "kode menyusul");
   assert.ok(!("sebelumnya" in minta[2][0]) && !("sidik" in minta[2][0]));
   const g = await bacaKodeAi({ messages: { create: async () => { throw new Error("529"); } } }, calon, { model: "m" });
@@ -105,10 +106,68 @@ test("penjalan: hasil AI masuk feed, biayanya tercatat, dan satu pengumuman diba
   tulis("discord-feed.json", { v: 1, pesan: [p] }); tulis("discord-teks.json", { teks: { [p.id]: "New code: `UJICOBA77`\nCODES UPDATED: SOON!" } });
   const { jalankan } = await import("../baca-kode-ai.mjs");
   let n = 0;
-  const client = { messages: { create: async () => { n++; return { stop_reason: "end_turn", usage: { input_tokens: 1000, output_tokens: 100 }, content: [{ type: "text", text: JSON.stringify({ hasil: [{ id: p.id, kode: ["UJICOBA77"], mati: [], ragu: [] }] }) }] }; } } };
+  const client = { messages: { create: async () => { n++; return { stop_reason: "end_turn", usage: { input_tokens: 1000, output_tokens: 100 }, content: [{ type: "text", text: JSON.stringify({ hasil: [{ id: p.id, kode: [{ kode: "UJICOBA77", hadiah: null }], mati: [], ragu: [] }] }) }] }; } } };
   const r = await jalankan({ client, log: () => {} });
   assert.deepEqual([r.kode, kode(baca("discord-feed.json").pesan[0]), baca("discord-feed.json").pesan[0].ai], [1, ["UJICOBA77"], true]);
-  assert.equal(Object.values(Object.values(baca("biaya-ai.json").hari)[0])[0], 0.003);
+  assert.equal(Object.values(Object.values(baca("biaya-ai.json").hari)[0])[0], 0.006, 'satu bacaan + satu tinjauan: aturan membaca kata di "CODES UPDATED: SOON!" sebagai kode');
   await jalankan({ client, log: () => {} });
-  assert.equal(n, 1);
+  assert.equal(n, 2);
+});
+
+test("hadiah bacaan AI wajib tertulis berurutan di pengumumannya dan tak memuat kode lain", () => {
+  const t = "Use the Code **CANDYCANE** for 2,500 Candy Canes, and also **TheBestGift** for ***$40,000 CASH!***\n`BIGUPD` → 5x <:gem:123> Lucky Potions";
+  assert.equal(hadiahSah(t, "2,500 Candy Canes", ["TheBestGift"]), "2,500 Candy Canes");
+  assert.equal(hadiahSah(t, "**$40,000 CASH!**", ["CANDYCANE"]), "$40,000 CASH");
+  assert.equal(hadiahSah(t, "5x Lucky Potions + 2,500 Candy Canes"), "5x Lucky Potions + 2,500 Candy Canes");
+  assert.equal(hadiahSah(t, "2,500 Candy Canes, and also TheBestGift for $40,000 CASH", ["TheBestGift"]), null);
+  for (const h of ["25,000 Candy Canes", "2,500 Candies", "5 Lucky Potions", "", null]) assert.equal(hadiahSah(t, h), null, String(h));
+});
+
+test("Mechanic Legends 22 Des 2026: hadiah AI menang, hadiah aturan yang memuat kode lain dibuang", () => {
+  const t = "Use the Code CANDYCANE for 2,500 Candy Canes, and also TheBestGift for $40,000 CASH!", salah = "2,500 Candy Canes, and also TheBestGift for *$40,000 CASH";
+  const p = P(5, { kode: [{ code: "CANDYCANE", reward: salah, endsAt: null }] }), ai = { ...AI(["CANDYCANE", "TheBestGift"]), hadiah: { candycane: "2,500 Candy Canes", thebestgift: "$40,000 CASH" } };
+  assert.deepEqual(sengketa(p, ai, null, t), ["TheBestGift"]);
+  const q = bandingkan(p, { ...ai, tinjau: { thebestgift: "kode" } }, null, t);
+  assert.deepEqual([q.kode.map((k) => [k.code, k.reward]), q.ragu], [[["CANDYCANE", "2,500 Candy Canes"], ["TheBestGift", "$40,000 CASH"]], undefined]);
+  assert.equal(bandingkan(p, { ...ai, hadiah: {} }, null, t).kode[0].reward, null, "AI tak menyebut hadiah, hadiah aturan memuat kode lain");
+  const lain = P(5, { kode: [{ code: "CANDYCANE", reward: "2,500 Candy Canes", endsAt: null }] });
+  assert.equal(bandingkan(lain, { ...ai, hadiah: {} }, null, t).kode[0].reward, "2,500 Candy Canes", "hadiah aturan yang wajar dipakai");
+  assert.equal(bandingkan({ ...lain, bahasa: "ja" }, ai, null, t).kode[0].reward, "2,500 Candy Canes", "bahasa lain: hadiah AI tak dipakai");
+  assert.equal(bandingkan(p, AI(["CANDYCANE", "TheBestGift"]), null, t).kode[0].reward, salah, "hasil versi lama tanpa hadiah tak mengubah apa pun");
+});
+
+test("putusan peninjau: kode → tayang, bukan & mati → dibuang tanpa email, ragu atau tak terjawab → email", () => {
+  const p = P(5, { kode: K("WINTER26", "THANK", "LAMA1", "SAMAR1"), ragu: [{ code: "HOHOHO", alasan: "x", bentuk: true }] }), ai = AI(["WINTER26", "THANK YOU", "FREEBIE"], ["LAMA1"], ["HOHOHO"]);
+  const t = "WINTER26 THANK YOU LAMA1 SAMAR1 HOHOHO FREEBIE";
+  assert.deepEqual(sengketa(p, ai, null, t), ["THANK", "LAMA1", "SAMAR1", "HOHOHO", "THANK YOU", "FREEBIE"]);
+  const q = bandingkan(p, { ...ai, tinjau: { thank: "bukan", lama1: "mati", hohoho: "kode", "thank you": "kode", freebie: "ragu" } }, null, t);
+  assert.deepEqual([kode(q), ragu(q)], [["WINTER26", "HOHOHO", "THANK YOU"], ["SAMAR1", "FREEBIE"]]);
+  assert.equal(perluCek([q], now)[0].alasan.length, 2);
+  assert.deepEqual(sengketa(p, AI(["WINTER26", "THANK", "LAMA1", "SAMAR1"]), null, t), [], "sepakat → tak ada yang ditinjau");
+  assert.deepEqual(sengketa(P(5, { ragu: [{ code: "A7F3", alasan: "game (mode) kode tak jelas" }] }), AI(["A7F3"]), null, "A7F3"), [], "soal game bukan urusan peninjau");
+});
+
+test("peninjau: cuma menjawab yang ditanyakan, hadiahnya dicek, dan galat tak melempar", async () => {
+  const kasus = [{ id: "1", game: "g", channel: "codes", waktu: "w", teks: "TheBestGift for $40,000 CASH", sebelumnya: [], dipertanyakan: ["TheBestGift"] }];
+  const u = (teks, putusan, hadiah) => ({ teks, putusan, hadiah, alasan: "a" });
+  const client = { messages: { create: async () => ({ stop_reason: "end_turn", usage: { input_tokens: 5, output_tokens: 1 }, content: [{ type: "text", text: JSON.stringify({ hasil: [{ id: "1", putusan: [u("TheBestGift", "kode", "$40,000 CASH"), u("LAIN", "kode", null)] }] }) }] }) } };
+  const r = await tinjauKode(client, kasus, { model: "m" });
+  assert.deepEqual([r.tinjau, r.hadiah, r.masuk], [{ 1: { thebestgift: "kode" } }, { 1: { thebestgift: "$40,000 CASH" } }, 5]);
+  const g = await tinjauKode({ messages: { create: async () => { throw new Error("529"); } } }, kasus, { model: "m" });
+  assert.deepEqual([g.tinjau, g.galat.message], [{}, "529"]);
+});
+
+test("penjalan: yang diperselisihkan ditinjau sekali, putusannya tersimpan, dan kodenya langsung tayang", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "kodegg-tinjau-")), tulis = (f, x) => writeFileSync(join(dir, f), JSON.stringify(x)), baca = (f) => JSON.parse(readFileSync(join(dir, f), "utf8"));
+  process.env.KODEGG_DATA = dir;
+  const t = "SNOWY77 is live, and kindness is a code too for 10 Gems", p = P(5, { kode: K("SNOWY77") });
+  tulis("discord-feed.json", { v: 1, pesan: [p] }); tulis("discord-teks.json", { teks: { [p.id]: t } });
+  const { jalankan } = await import(`../baca-kode-ai.mjs?tinjau`), model = [];
+  const client = { messages: { create: async (o) => { model.push(o.model); const isi = JSON.parse(o.messages[0].content)[0]; return { stop_reason: "end_turn", usage: { input_tokens: 1000, output_tokens: 100 }, content: [{ type: "text", text: JSON.stringify({ hasil: [isi.dipertanyakan ? { id: p.id, putusan: [{ teks: "kindness", putusan: "kode", hadiah: "10 Gems", alasan: "disebut kode" }] } : { id: p.id, kode: [{ kode: "SNOWY77", hadiah: null }, { kode: "kindness", hadiah: "10 Gems" }], mati: [], ragu: [] }] }) }] }; } } };
+  await jalankan({ client, log: () => {} });
+  const f = baca("discord-feed.json").pesan[0];
+  assert.deepEqual([f.kode.map((k) => [k.code, k.reward]), f.ragu], [[["SNOWY77", null], ["kindness", "10 Gems"]], undefined]);
+  assert.deepEqual([baca("kode-ai-discord.json").hasil[p.id].tinjau, model.length], [{ kindness: "kode" }, 2]);
+  await jalankan({ client, log: () => {} });
+  assert.equal(model.length, 2);
 });
