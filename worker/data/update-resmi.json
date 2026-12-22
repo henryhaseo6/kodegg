@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:14:22.506Z",
+ "updatedAt": "2026-12-22T20:31:52.084Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1916,6 +1916,40 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1585030281403043871",
+    "waktu": "2026-12-22T20:24:02.491Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585030176402702351",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan Bug dan Mobile",
+     "en": "Bug Fixes and Mobile Improvements"
+    },
+    "isi": {
+     "id": "Multi-hit move tidak lagi berhenti saat musuh mati di tengah serangan, dan Great Kindling kini selalu menyelesaikan swing, punch, dan Witchburn tick.",
+     "en": "Multi-hit moves no longer stop when the enemy dies partway through, and Great Kindling now always finishes its swings, punch and Witchburn tick."
+    },
+    "rincian": {
+     "id": [
+      "Multi-hit: semua hit tetap mengenai dan masih bisa proc walau musuh mati di tengah serangan",
+      "Great Kindling: selalu menyelesaikan swing, punch, dan Witchburn tick",
+      "Reckless Slashes: slash yang tersisa kini jadi hit sungguhan",
+      "Smiting Blow dan Final Judgement: tetap meledakkan Holy Flame saat hit membunuh musuh",
+      "Oriel: tidak lagi menghilang sebentar sebelum cutscene saat dikalahkan",
+      "Krampus: arena phase ke-3 lebih terang",
+      "Mobile: UI dibenahi dan ditingkatkan"
+     ],
+     "en": [
+      "Multi-hit moves: every hit lands and can still proc even if the enemy dies partway through",
+      "Great Kindling: always finishes its swings, punch and Witchburn tick",
+      "Reckless Slashes: leftover slashes are now real hits",
+      "Smiting Blow and Final Judgement: still detonate Holy Flame when the hit kills",
+      "Oriel: no longer disappears for a second before the cutscene when he's defeated",
+      "Krampus: the 3rd phase arena is brighter",
+      "Mobile: UI changes and improvements"
+     ]
+    }
+   },
    {
     "id": "1584773245708542143",
     "waktu": "2026-12-22T03:14:56.918Z",
@@ -5846,7 +5880,8 @@
   "1585013451854585939": "b82a8d167b7b",
   "1585025579630982155": "03271203bad1",
   "1583937089609813056": "48e63f14a656",
-  "1585024160609491241": "a84b3cc5195f"
+  "1585024160609491241": "a84b3cc5195f",
+  "1585030281403043871": "9665784ec52a"
  },
  "ditahan": []
 }
