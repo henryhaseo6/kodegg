@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-22T10:43:42.838Z",
+ "updatedAt": "2026-12-22T11:27:44.237Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1584892481537835051",
+   "game": "mechanic-legends-wffi",
+   "waktu": "2026-12-22T11:03:34.298Z",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
+   "poin": [
+    {
+     "no": "angka2.ket",
+     "bagian": "Mobil langka dan tempat mencarinya",
+     "teks": "Mobil yang ditambahkan sejak November, dari pengumuman update.",
+     "jenis": "tambahan",
+     "kutipan": "Avelin Vektor GT & GT Aero: two *SUPER RARE* 2007 supercars with a 5.4L V8",
+     "alasan": "Catatan hanya mencakup mobil langka yang ditambahkan sejak November, tapi pengumuman ini menambah Avelin Vektor GT dan GT Aero berlabel SUPER RARE."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -110,6 +127,10 @@
   "1584864675991126083": "f94101a73a08",
   "1584877033534525493": "3623a2e88016",
   "1584876091728855052": "32ad6172230c",
-  "1584876020807246018": "6e0b812dd15c"
+  "1584876020807246018": "6e0b812dd15c",
+  "1584892481537835051": "6294512c3036",
+  "1584892418572943381": "268d0cee4a0a",
+  "1584892338608672831": "8ca113191c05",
+  "1584892372695912541": "4971b2b080a0"
  }
 }

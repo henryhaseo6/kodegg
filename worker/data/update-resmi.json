@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T11:06:10.202Z",
+ "updatedAt": "2026-12-22T11:27:44.234Z",
  "v": 1,
- "versi": 4,
+ "versi": 5,
  "update": {
   "1-anime-destroy-planet": [
    {
@@ -2342,6 +2342,46 @@
      "id": "Ending baru ditambahkan di New Chapter. Perilaku Upin/Ipin dikerjakan ulang, dan beberapa objektif dibuat tidak terlalu merepotkan.",
      "en": "A new ending has been added in the New Chapter. Upin/Ipin's behavior has been reworked, and some objectives were reworked to be less tedious."
     }
+   }
+  ],
+  "mechanic-legends-wffi": [
+   {
+    "id": "1584892481537835051",
+    "waktu": "2026-12-22T11:03:34.298Z",
+    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
+    "jenis": "update",
+    "kode": [
+     "CANDYCANE"
+    ],
+    "judul": {
+     "id": "CHRISTMAS UPDATE",
+     "en": "CHRISTMAS UPDATE"
+    },
+    "isi": {
+     "id": "Christmas Event dengan Candy Canes, Holiday Pass, Christmas Junkyard, empat mobil baru, dan Phone untuk membuka info junkyard, job, serta server.",
+     "en": "The Christmas Event brings Candy Canes, a Holiday Pass, the Christmas Junkyard, four new cars, and a Phone for junkyard odds, jobs and servers."
+    },
+    "rincian": {
+     "id": [
+      "Christmas Event: Candy Canes didapat dari tree run dan elf job, lalu dibelanjakan di stall Santa untuk Holiday Pass atau mobil di Christmas Junkyard",
+      "Christmas Tree Run: ambil Roof Rack gratis dari Tree Clerk, lalu bawa pohon di atap mobil. Pohon biasa 60, lit tree 350, golden tree 900 Candy Canes",
+      "Holiday Pass: 15 tier dibuka dengan Candy Canes, hadiah akhirnya 2026 Christmas Light Kit",
+      "Leaderboard: 250 teratas saat event berakhir mendapat Christmas Go-Kart. Skor direset pada 22 Desember, dan Christmas Auction Garage tidak lagi dihitung",
+      "Christmas Junkyard: sekitar tiap 2 jam berubah selama 10 menit, mobilnya dijual dengan Candy Canes. Mobil rare 2x lebih mungkin muncul",
+      "Phone: tekan Q (N saat menyetir) untuk melihat peluang junkyard, job, arah, dan server. Marketplace menyusul",
+      "Perubahan: Prisma Evoluzione dan GT-S kini turbo dengan all-wheel drive, Reizan S320 menjadi Takumi S320, dan ada perbaikan bug"
+     ],
+     "en": [
+      "Christmas Event: earn Candy Canes from tree runs and elf jobs, then spend them at Santa's stall on the Holiday Pass or on cars in the Christmas Junkyard",
+      "Christmas Tree Run: take a free Roof Rack from the Tree Clerk and drive a tree back on your roof. Trees pay 60, lit trees 350, golden trees 900 Candy Canes",
+      "Holiday Pass: 15 tiers unlocked with Candy Canes, ending with a 2026 Christmas Light Kit",
+      "Leaderboard: the top 250 when the event ends win the Christmas Go-Kart. Scores were reset on 22 December, and the Christmas Auction Garage no longer counts",
+      "Christmas Junkyard: about every 2 hours it turns into a Christmas lot for 10 minutes, with cars sold for Candy Canes. Rare cars are 2x as likely",
+      "Phone: press Q (N while you drive) to see junkyard odds, jobs, directions and servers. Marketplace is coming soon",
+      "Changes: the Prisma Evoluzione and GT-S now come turbocharged with all-wheel drive, the Reizan S320 is now the Takumi S320, and bugs were fixed"
+     ]
+    },
+    "besar": true
    }
   ],
   "military-tycoon": [
@@ -5287,6 +5327,10 @@
   "1584876020807246018": "6e0b812dd15c",
   "1584876091728855052": "32ad6172230c",
   "1584877033534525493": "3623a2e88016",
-  "1584828001601138067": "f828d45d7217"
+  "1584828001601138067": "f828d45d7217",
+  "1584892418572943381": "268d0cee4a0a",
+  "1584892481537835051": "6294512c3036",
+  "1584892338608672831": "8ca113191c05",
+  "1584892372695912541": "4971b2b080a0"
  }
 }

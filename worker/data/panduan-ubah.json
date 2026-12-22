@@ -88,6 +88,118 @@
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
    "pada": "2026-12-22T03:33:53.865Z"
+  },
+  {
+   "id": "70888f3740",
+   "kunci": [
+    "lain",
+    "When is the next Mechanic Legends code?"
+   ],
+   "bagian": "When is the next Mechanic Legends code?",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Developer menjanjikan kode Candy Cane saat Winter Event rilis. Kode sebelumnya biasanya muncul bersama update atau saat update terlambat, jadi cek lagi setelah ada update baru.",
+    "en": "The developer promised a Candy Cane code when the Winter Event is out. Earlier codes usually came with an update, or when one ran late, so check back after each new update."
+   },
+   "kutipan": "Use the Code CANDYCANE for 2,500 Candy Canes, and also TheBestGift for $40,000 CASH!",
+   "alasan": "Kode Candy Cane yang dijanjikan sekarang sudah rilis, dari janji jadi kode CANDYCANE.",
+   "baru": {
+    "id": "Kode Candy Cane sudah dirilis bersama Winter Event, yaitu CANDYCANE untuk 2,500 Candy Canes. Kode sebelumnya biasanya muncul bersama update atau saat update terlambat, jadi cek lagi setelah ada update baru.",
+    "en": "The Candy Cane code is out with the Winter Event: CANDYCANE for 2,500 Candy Canes. Earlier codes usually came with an update, or when one ran late, so check back after each new update."
+   },
+   "game": "mechanic-legends-wffi",
+   "pesan": "1584892481537835051",
+   "waktu": "2026-12-22T11:03:34.298Z",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-22T11:28:04.205Z"
+  },
+  {
+   "id": "6a96bb5291",
+   "kunci": [
+    "baris",
+    "Rare cars and where to find them",
+    "Tahara Tracer"
+   ],
+   "bagian": "Rare cars and where to find them",
+   "nama": "Tahara Tracer",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.",
+    "en": "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors."
+   },
+   "kutipan": "- Avelin Vektor GT & GT Aero: two *SUPER RARE* 2007 supercars with a 5.4L V8",
+   "alasan": "Ada mobil langka baru yang ditambahkan, jadi perlu baris baru di tabel mobil langka.",
+   "baru": {
+    "id": "Dari Christmas Junkyard dan hadiah Christmas Auction Garage. Dua supercar 2007 SUPER RARE dengan mesin 5.4L V8.",
+    "en": "From the Christmas Junkyard and Christmas Auction Garage prizes. Two SUPER RARE 2007 supercars with a 5.4L V8.",
+    "nama": "Avelin Vektor GT & GT Aero"
+   },
+   "game": "mechanic-legends-wffi",
+   "pesan": "1584892481537835051",
+   "waktu": "2026-12-22T11:03:34.298Z",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-22T11:28:04.205Z"
+  },
+  {
+   "id": "b95a0a6882",
+   "kunci": [
+    "baris",
+    "Rare cars and where to find them",
+    "Hudson Reaper"
+   ],
+   "bagian": "Rare cars and where to find them",
+   "nama": "Hudson Reaper",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Truk derek yang parkir di junkyard. Menurut panduan pemain, butuh gamepass. Tidak memakan slot garasi.",
+    "en": "The tow truck parked in the junkyard. Player guides say it needs a game pass. It does not use a garage spot."
+   },
+   "kutipan": "- Takumi Tenrai: a *super rare* 2012 supercar with a 4.8L V10 that revs to 9,000 RPM",
+   "alasan": "Mobil super rare baru ditambahkan, jadi masuk tabel mobil langka.",
+   "baru": {
+    "id": "Supercar 2012 super rare dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM.",
+    "en": "A super rare 2012 supercar with a 4.8L V10 that revs to 9,000 RPM.",
+    "nama": "Takumi Tenrai"
+   },
+   "game": "mechanic-legends-wffi",
+   "pesan": "1584892481537835051",
+   "waktu": "2026-12-22T11:03:34.298Z",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-22T11:28:04.205Z"
+  },
+  {
+   "id": "40fb9db1e6",
+   "kunci": [
+    "baris",
+    "Extra cash and cheap cars",
+    "Junkyard"
+   ],
+   "bagian": "Extra cash and cheap cars",
+   "nama": "Junkyard",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Isinya berganti tiap 10 menit, sebelumnya 12 menit. Mobil langka diumumkan di chat.",
+    "en": "It refreshes every 10 minutes, down from 12. Rare cars are announced in chat."
+   },
+   "kutipan": "About every 2 hours the Junkyard turns into a snowy Christmas lot for 10 minutes",
+   "alasan": "Junkyard sekarang juga punya lot Natal tiap sekitar 2 jam, jadi poin ini perlu info tambahan.",
+   "baru": {
+    "id": "Isinya berganti tiap 10 menit, sebelumnya 12 menit. Mobil langka diumumkan di chat. Sekitar tiap 2 jam Junkyard berubah jadi lot Natal selama 10 menit.",
+    "en": "It refreshes every 10 minutes, down from 12. Rare cars are announced in chat. About every 2 hours the Junkyard turns into a Christmas lot for 10 minutes."
+   },
+   "game": "mechanic-legends-wffi",
+   "pesan": "1584892481537835051",
+   "waktu": "2026-12-22T11:03:34.298Z",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-22T11:28:04.205Z"
   }
  ],
  "dibaca": {
@@ -191,6 +303,10 @@
   "1584864675991126083": "f94101a73a08",
   "1584877033534525493": "3623a2e88016",
   "1584876091728855052": "32ad6172230c",
-  "1584876020807246018": "6e0b812dd15c"
+  "1584876020807246018": "6e0b812dd15c",
+  "1584892481537835051": "6294512c3036",
+  "1584892418572943381": "268d0cee4a0a",
+  "1584892338608672831": "8ca113191c05",
+  "1584892372695912541": "4971b2b080a0"
  }
 }
