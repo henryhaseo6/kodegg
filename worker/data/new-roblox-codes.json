@@ -1,28 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:01:57.981Z",
+  "generatedAt": "2026-12-22T22:01:52.216Z",
   "codes": [],
-  "bulkGames": [
-    {
-      "game": "fbi-raid-defense",
-      "count": 4,
-      "fresh": [
-        {
-          "code": "SRYFORDELAY3",
-          "reward": "Operator Rolls x3"
-        },
-        {
-          "code": "NEWPERKS!",
-          "reward": "10 Diamonds"
-        },
-        {
-          "code": "5STARPLUS!",
-          "reward": "$2k"
-        },
-        {
-          "code": "CHRISTMASEVENT!",
-          "reward": "Operator Rolls x3"
-        }
-      ]
-    }
-  ]
+  "bulkGames": []
 }

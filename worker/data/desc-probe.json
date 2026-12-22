@@ -16210,7 +16210,7 @@
   "curve": {
    "tulis": "Curve",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "feint": {
@@ -16264,7 +16264,7 @@
   "sharpen": {
    "tulis": "sharpen",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "captures": {
@@ -36406,6 +36406,16 @@
   "homes": {
    "tulis": "homes",
    "pertama": 1797721694382,
+   "terakhir": "2026-12-22"
+  },
+  "25th": {
+   "tulis": "25th",
+   "pertama": 1797977153041,
+   "terakhir": "2026-12-22"
+  },
+  "covered": {
+   "tulis": "covered",
+   "pertama": 1797977153041,
    "terakhir": "2026-12-22"
   }
  },
@@ -85764,7 +85774,7 @@
   "sharpen": {
    "tulis": "sharpen",
    "pertama": 1791507949820,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-22"
   },
   "grounds": {
    "tulis": "Grounds",
@@ -89398,7 +89408,7 @@
   "curve": {
    "tulis": "curve",
    "pertama": 1792199177322,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-22"
   },
   "shots": {
    "tulis": "shots",
@@ -96128,7 +96138,7 @@
   "scoop": {
    "tulis": "Scoop",
    "pertama": 1793711075597,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-22"
   },
   "cones": {
    "tulis": "Cones",
@@ -101551,7 +101561,7 @@
   "curve": {
    "tulis": "curve",
    "pertama": 1794582322854,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-22"
   },
   "instantly": {
    "tulis": "instantly",
@@ -102049,7 +102059,7 @@
   "sharpen": {
    "tulis": "sharpen",
    "pertama": 1794585928120,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-22"
   },
   "physics-driven": {
    "tulis": "Physics-driven",
@@ -102696,7 +102706,7 @@
   "scoop": {
    "tulis": "Scoop",
    "pertama": 1794704768439,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-22"
   },
   "bills": {
    "tulis": "bills",
@@ -114003,6 +114013,11 @@
   "1999studios": {
    "tulis": "1999Studios",
    "pertama": 1797834223144,
+   "terakhir": "2026-12-22"
+  },
+  "scoop": {
+   "tulis": "scoop",
+   "pertama": 1797977153041,
    "terakhir": "2026-12-22"
   }
  },

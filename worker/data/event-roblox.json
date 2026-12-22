@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T21:12:32.557Z",
+ "updatedAt": "2026-12-22T22:06:28.698Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -336,6 +336,14 @@
     "judul": "UPDATE",
     "mulai": "2026-12-25T18:00:08.455Z",
     "akhir": "2027-01-02T20:00:08.455Z"
+   }
+  ],
+  "animatronic-nights": [
+   {
+    "id": "222903774281335404",
+    "judul": "Holiday Event - Part 5!",
+    "mulai": "2026-12-24T19:00:05.668Z",
+    "akhir": "2026-12-31T19:00:05.668Z"
    }
   ],
   "anime-apocalypse": [
@@ -826,6 +834,14 @@
     "judul": "THE SECRET OF BALLS",
     "mulai": "2026-12-25T08:00:54.787Z",
     "akhir": "2027-01-01T08:00:54.787Z"
+   }
+  ],
+  "build-a-mosque": [
+   {
+    "id": "3417174083071246908",
+    "judul": "Demon Boss Fight",
+    "mulai": "2026-12-23T02:30:40.088Z",
+    "akhir": "2026-12-28T17:00:40.088Z"
    }
   ],
   "build-a-pet-factory": [
@@ -1368,7 +1384,7 @@
    {
     "id": "6005772570427785874",
     "judul": "The Winter Solstice",
-    "mulai": "2026-12-22T23:32:42.869Z",
+    "mulai": "2026-12-23T10:32:42.869Z",
     "akhir": "2027-01-31T20:32:42.869Z"
    }
   ],
@@ -2662,7 +2678,7 @@
    {
     "id": "133760419564225111",
     "judul": "Krampus & Snowman Arrived",
-    "mulai": "2026-12-26T14:55:38.135Z",
+    "mulai": "2026-12-24T14:55:38.135Z",
     "akhir": "2027-01-02T14:55:38.135Z"
    }
   ],
@@ -3206,6 +3222,14 @@
     "judul": "CAPRI and D...",
     "mulai": "2026-12-25T23:00:26.244Z",
     "akhir": "2026-12-31T23:00:26.244Z"
+   }
+  ],
+  "survive-dr-doom": [
+   {
+    "id": "5163780329619718764",
+    "judul": "God of Stories",
+    "mulai": "2026-12-26T19:00:55.815Z",
+    "akhir": "2027-01-02T19:00:55.815Z"
    }
   ],
   "survive-the-killer": [

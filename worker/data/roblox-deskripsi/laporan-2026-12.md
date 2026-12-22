@@ -3940,3 +3940,24 @@ Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (2):** A Lion's Pride (berubah +1/−2 baris) · FBI Raid Defense (game baru dipantau / potret pertama)
 
+## 2026-12-22 22:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Cook & Sell · 174 pemain · [deskripsi](https://www.roblox.com/games/106131416903029/)
+Versi 2026-12-22 22:01 UTC · berubah +9/−4 baris
+  + `🎄 CHRISTMAS UPDATE IS HERE! ❄️`
+  + `🍪 New Christmas recipes to bake and sell`
+  + `📅 Advent Calendar: open a free gift every day until January 5th!`
+  + `🍬 Complete quests and find candy canes around town`
+  + `🎁 Spend them in the Christmas Shop on recipes and decorations`
+  + `🏠 Come back on Dec 25th for a free Gingerbread House!`
+  + `🏘️ Explore a mini town, now covered in snow`
+  + `☕ Buy tables and chairs so customers can sit down and eat in your shop!`
+  + `🍦 Ice Cream Station: make ice cream with toppings for your customers`
+  − `🌟 MASSIVE UPDATE IS NOW HERE:`
+  − `🏘️ Brand new map with a mini town to explore`
+  − `☕ Café & dine-in customers: buy tables and chairs so customers can sit down and eat in your shop!`
+  − `🍦 Ice Cream Station: scoop and serve ice cream with toppings`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang ditulis di deskripsi; hanya ajakan membuka hadiah harian dan kalender Advent.
+
