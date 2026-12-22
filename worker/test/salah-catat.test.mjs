@@ -61,3 +61,9 @@ test("tulisan tombol \"Copy\" yang ikut tersalin: dibuang kalau kode aslinya dik
   assert.equal(buangSalahCatat(aktif, arsip)[0].reward, "10 Gems");
   assert.deepEqual(buangSalahCatat([{ game: "x", code: "ACopy" }, { game: "x", code: "A" }]).map((c) => c.code), ["A"]);
 });
+
+test("Mobile Legends: hadiah milik Adventure dikosongkan tanpa membuang kodenya, dan kode AFK Journey yang nyasar dibuang", () => {
+  const h = "1000 Diamonds and ten Miracle Summon Scrolls";
+  const d = [{ game: "mlbb", code: "se237hey1", reward: h }, { game: "mlbb", code: "ada", reward: "100 Diamonds" }, { game: "lain", code: "x", reward: h }, { game: "mlbb", code: "E8BESLBQZLZUD" }, { game: "afkj", code: "E8BESLBQZLZUD" }];
+  assert.deepEqual(buangSalahCatat(d).map((c) => [c.game, c.code, c.reward ?? null]), [["mlbb", "se237hey1", null], ["mlbb", "ada", "100 Diamonds"], ["lain", "x", h], ["afkj", "E8BESLBQZLZUD", null]]);
+});

@@ -19,9 +19,14 @@ const SALAH_CATAT = {
 const MILIK_GAME_LAIN = {
   // Kode Infinity Nikki (hadiahnya Diamond & Bling), dicatat crimsonwitch juga di Honkai: Star Rail (21 Des 2026).
   hsr: ["TOGETHERUNDERMOON", "MOMOWISHESNIKKILISTENS"],
+  // Kode AFK Journey (hadiahnya Hamsters), pernah tercatat juga di Mobile Legends (22 Des 2026).
+  mlbb: ["E8BESLBQZLZUD"],
   "restaurant-tycoon-3": ["builder26", "BikeRide", "Bugs2026", "christmasmiracle"],
   "restaurant-tycoon-2": ["UltrawEats", "grass99", "horse2026", "vip123", "heart5", "gift123", "snowball", "bacon", "thanks5", "outrage", "spotlight", "birthday", "spook1", "10million", "RT3", "EarlyBird"],
 };
+// Item milik game lain di teks hadiah: "Miracle Summon Scroll" = tiket summon Mobile Legends: Adventure, tapi PocketGamer &
+// Dexerto menuliskannya di lima kode Bang Bang (22 Des 2026). Kodenya belum terbukti salah, jadi cuma hadiahnya yang dikosongkan.
+const HADIAH_GAME_LAIN = { mlbb: /\bSummon Scrolls?\b/i };
 const KUNCI_LAIN = new Set(Object.entries(MILIK_GAME_LAIN).flatMap(([g, d]) => d.map((k) => `${g}:${k.toLowerCase()}`)));
 const KUNCI = new Set(Object.entries(SALAH_CATAT).flatMap(([g, d]) => d.map((k) => `${g}:${k}`)));
 // Potongan kalimat yang terbaca sebagai hadiah: "Use code SUNNCARN to celebrate with us".
@@ -48,4 +53,4 @@ function tanpaTombol(daftar, dikenal) {
 export const buangSalahCatat = (daftar, dikenal = []) =>
   tanpaTombol(daftar ?? [], dikenal ?? [])
     .filter((c) => !KUNCI.has(`${c.game}:${c.code}`) && !KUNCI_LAIN.has(`${c.game}:${String(c.code).toLowerCase()}`))
-    .map((c) => (BUKAN_HADIAH.test(c.reward ?? "") ? { ...c, reward: null } : c));
+    .map((c) => (BUKAN_HADIAH.test(c.reward ?? "") || HADIAH_GAME_LAIN[c.game]?.test(c.reward ?? "") ? { ...c, reward: null } : c));
