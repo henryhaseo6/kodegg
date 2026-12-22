@@ -1832,6 +1832,36 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1585006013701038193": {
+   "sidik": "f091caf0b8d8",
+   "versi": 2,
+   "waktu": "2026-12-22T18:51:46.800Z",
+   "kode": [],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1585006123818422325": {
+   "sidik": "59146690cd0a",
+   "versi": 2,
+   "waktu": "2026-12-22T18:51:46.800Z",
+   "kode": [
+    "SHUTDOWNAGAIN"
+   ],
+   "hadiah": {
+    "shutdownagain": "30 Spins"
+   },
+   "mati": [],
+   "ragu": []
+  },
+  "1585006167149772954": {
+   "sidik": "82078d4d1c4d",
+   "versi": 2,
+   "waktu": "2026-12-22T18:51:48.092Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
   }
  }
 }
