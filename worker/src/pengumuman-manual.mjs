@@ -49,6 +49,7 @@ import { RIWAYAT_NTE } from "./riwayat-nte.mjs";
 import { RIWAYAT_SHINOBI } from "./riwayat-shinobi.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
 import { RIWAYAT_WOS } from "./riwayat-wos.mjs";
+import { RIWAYAT_WUWA } from "./riwayat-wuwa.mjs";
 import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
@@ -502,6 +503,8 @@ export const PENGUMUMAN_MANUAL = [
     kode: [{ code: "TempestWitch", reward: "Exquisite Insight Casket x1, Jar of Picrasma Candy (Limited Time) x1, MF Polarization x1, Sharpodonty x10,000" }] },
   // Neverness to Everness — #gift-code: riwayat-nte.mjs.
   ...RIWAYAT_NTE,
+  // Wuthering Waves — #server-updates dan #game-updates: riwayat-wuwa.mjs.
+  ...RIWAYAT_WUWA,
   // Shinobi Origins — #codes: riwayat-shinobi.mjs.
   ...RIWAYAT_SHINOBI,
   // TRENCH: DECAY — #codes: riwayat-trench.mjs.

@@ -464,6 +464,39 @@ test("Neverness to Everness: kode cocok dengan channel resminya, tabel karakter 
   for (const x of c.angka) for (const b of x.baris) for (const l of ["id", "en"]) assert.ok(!/undefined|NaN/.test(b[l]), b[l]);
 });
 
+test("Wuthering Waves: kode cocok dengan Discord resminya, riwayat banner dan bahan konsisten, dan versi yang belum rilis tak tampil", async () => {
+  const { existsSync, readdirSync } = await import("node:fs"), { RIWAYAT_WUWA } = await import("../../worker/src/riwayat-wuwa.mjs");
+  const { BAHAN, BANNER, NAMA } = await import("../src/catatan/wuwa-karakter.mjs");
+  const c = catatanGame("wuwa"), resmi = RIWAYAT_WUWA.flatMap((p) => p.kode.map((k) => k.code)), semua = [...c.terjadwal, ...c.update];
+  assert.deepEqual(semua.flatMap((u) => u.kode).sort(), [...resmi].sort(), "tiap kode resmi tepat sekali");
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now()) && c.terjadwal.every((u) => Date.parse(u.waktu) > Date.now()));
+  assert.ok(semua.every((u, i) => u.gambar && (!i || Date.parse(semua[i - 1].waktu) > Date.parse(u.waktu))), "bergambar, terbaru dulu");
+  assert.equal(new Set(NAMA).size, NAMA.length);
+  assert.equal(NAMA.length, 60);
+  // Bahan semua Resonator kecuali Lucielle (belum diketahui) dan Rover (beda tiap elemen).
+  assert.deepEqual(BAHAN.map((b) => b[0]).sort(), NAMA.filter((n) => !["Lucielle", "Rover"].includes(n)).sort());
+  const senjata = BANNER.map((r) => r[5]);
+  assert.equal(new Set(senjata).size, senjata.length, "senjata khas tak ada yang kembar");
+  for (const [n, , r, pertama, kali] of BANNER) {
+    const [a, b] = r.split(" – ").map((x) => Date.parse(x));
+    assert.ok(NAMA.includes(n) && b > a && (b - a) / 864e5 <= 42, n);
+    assert.equal(kali === "1", Date.parse(pertama) === a, n);
+  }
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of Array.isArray(x.data) ? x.data : x.data[l]) {
+    assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
+    assert.ok(r.every(Boolean), `${x.judul.en}: ${r[0]}`);
+  }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of semua) for (let i = 0; i < Math.max(u.rincian.id.length, u.rincian.en.length); i++) assert.equal(n(u.rincian.id[i]), n(u.rincian.en[i]), u.rincian.id[i]);
+  // Potret: semua ada kecuali dua karakter kolaborasi berlisensi pihak ketiga. Gambar update: tak ada berkas yang hilang atau yatim.
+  const url = c.karakter.tabel[0].ikon.url, ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  assert.deepEqual(NAMA.filter((x) => !url(x)), ["Lucy", "Rebecca"]);
+  for (const x of NAMA) if (url(x)) assert.ok(ada(url(x)), x);
+  const berkas = new Set(semua.flatMap((u) => [u.gambar.src, u.gambar.besar]));
+  for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
+  for (const f of readdirSync(new URL("../public/assets/catatan/wuwa/", import.meta.url))) assert.ok(berkas.has(`/assets/catatan/wuwa/${f}`), `yatim: ${f}`);
+});
+
 test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {
   const { existsSync, readdirSync } = await import("node:fs"), { FAIRY, POOL, potret, SEASON } = await import("../src/catatan/tlon-fairy.mjs");
   const c = catatanGame("tlon"), nama = FAIRY.map((r) => r[0]), dir = (d) => new URL(`../public/assets/catatan/${d}/`, import.meta.url);
