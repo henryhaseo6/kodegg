@@ -88,7 +88,7 @@ test("halaman Hero hanya untuk game yang punya datanya, dan penanda tautannya ta
 test("tabel angka: lebarnya sama dengan judul kolomnya di dua bahasa", () => {
   for (const [id, c] of semuaCatatan()) for (const t of c.tabel ?? []) {
     assert.equal(t.kolom.id.length, t.kolom.en.length, `${id} ${t.judul.en}`);
-    for (const r of t.data) assert.ok(r.length === t.kolom.id.length && r.every(Boolean), `${id} ${t.judul.en}: ${r[0]}`);
+    for (const r of Array.isArray(t.data) ? t.data : [...t.data.id, ...t.data.en]) assert.ok(r.length === t.kolom.id.length && r.every(Boolean), `${id} ${t.judul.en}: ${r[0]}`);
   }
 });
 

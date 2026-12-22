@@ -286,6 +286,14 @@ export const PENGUMUMAN_MANUAL = [
     teks: "SETSAIL\nUNCHARTED\nMECHA", kode: [{ code: "SETSAIL" }, { code: "UNCHARTED" }, { code: "MECHA" }] },
   { game: "1-power-fruit-evolution", platform: "roblox", waktu: "2026-12-17T14:28:09Z", server: "+1 Power Fruit Evolution #codes", url: "https://discord.com/channels/1562810587702886520/1567927719247880272/1583128675099091158", dariTeks: true,
     teks: "NEW CODES!\nWORLD10\n55KLIKES\nHAKIPACK", kode: [{ code: "WORLD10" }, { code: "55KLIKES" }, { code: "HAKIPACK" }] },
+  // Blade Odyssey — #announcements dan #updates (ekspor pemilik situs 22 Des 2026). Dua kode itu masih ada di "CURRENT AVAILABLE
+  // CODE" (#codes), yang dilanjutkan 24 Nov dan 11 Des dengan "NO NEW CODE". BLADEODYSSEYTEST khusus closed beta, berakhir 19 Okt.
+  { game: "blade-odyssey", platform: "roblox", waktu: "2026-09-26T01:11:40Z", server: "Blade Odyssey #announcements", url: "https://discord.com/channels/1526292902312022036/1552802378170769550/1553212430874845225", dariTeks: true, mati: true,
+    teks: "An exclusive in-game accessory: a big capybara, to celebrate Mount RNG! You can claim it with the redeem code BLADEODYSSEYTEST when you join.", kode: [{ code: "BLADEODYSSEYTEST", reward: "Capybara", endsAt: "2026-10-19T18:17:16Z" }] },
+  { game: "blade-odyssey", platform: "roblox", waktu: "2026-10-31T20:32:26Z", server: "Blade Odyssey #announcements", url: "https://discord.com/channels/1526292902312022036/1552802378170769550/1566188121006018751", dariTeks: true, masihAktif: "2026-12-22T05:31:00Z",
+    teks: "Use ANTIMAGIC to get a free Anti Magic Cloak!", kode: [{ code: "ANTIMAGIC", reward: "Anti Magic Cloak" }] },
+  { game: "blade-odyssey", platform: "roblox", waktu: "2026-11-14T13:28:15Z", server: "Blade Odyssey #updates", url: "https://discord.com/channels/1526292902312022036/1526292903364657220/1571154803768430613", dariTeks: true, masihAktif: "2026-12-22T05:31:00Z",
+    teks: "Use JOURNEY to get a free Petal Crown!", kode: [{ code: "JOURNEY", reward: "Petal Crown" }] },
   // Grow Wings! — daftar 14 kode di #codes, terakhir diedit 20 Des 2026 14.35 UTC (ekspor pemilik situs 21 Des 2026). Hadiahnya dari
   // daftar itu; tanggalnya dari pengumuman kodenya sendiri. Lima kode tak punya pengumuman, tapi daftarnya urut waktu: dua di antara
   // WINGS5 (11 Des) dan SORRY83 (12 Des), tiga sebelum 50KLIKES56 (15 Des), jadi dipakai tanggal paling akhir yang mungkin.
