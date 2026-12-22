@@ -7,7 +7,7 @@ import { join } from "node:path";
 import { catatPesan } from "../baca-discord.mjs";
 import { perluCek } from "../src/alarm-kode-discord.mjs";
 import { gabungKodeAi } from "../src/gabung-berkas.mjs";
-import { bacaKodeAi, bandingkan, calonKodeAi, hadiahSah, kunci, sengketa, tertulis, tinjauKode, VERSI_KODE_AI } from "../src/kode-ai.mjs";
+import { bacaKodeAi, bandingkan, calonKodeAi, hadiahBernama, hadiahSah, kunci, sengketa, tertulis, tinjauKode, VERSI_KODE_AI } from "../src/kode-ai.mjs";
 import { kunciKanal, sebelumnya } from "../src/riwayat-kanal.mjs";
 import { sidik } from "../src/update-resmi.mjs";
 
@@ -170,4 +170,14 @@ test("penjalan: yang diperselisihkan ditinjau sekali, putusannya tersimpan, dan 
   assert.deepEqual([baca("kode-ai-discord.json").hasil[p.id].tinjau, model.length], [{ kindness: "kode" }, 2]);
   await jalankan({ client, log: () => {} });
   assert.equal(model.length, 2);
+});
+
+test("hadiah yang nama barangnya cuma emoji tak ditampilkan sebagai angka telanjang", () => {
+  const t = "Code: SONGNIKKI\nRewards: <:diamond:1337>126, <:bling:1338>12k";
+  assert.equal(hadiahSah(t, "126"), null);
+  assert.equal(hadiahSah(t, "126 + 12k"), null);
+  for (const h of ["126", "500 + 12k + 2", "x2", "5 Gems + 100", "3x", "1.5M"]) assert.ok(!hadiahBernama(h), h);
+  for (const h of ["$20,000", "฿60", "$40,000 CASH", "50 RR", "2,500 Candy Canes", "3x drops 25 mins", "Capybara", "50K gems + 15,000 ORE", "Diamond ×500", "10 Lucky Spins + $500", "3h auto-fishing ticket"]) assert.ok(hadiahBernama(h), h);
+  const p = P(5, { kode: K("SONGNIKKI") }), ai = { ...AI(["SONGNIKKI"]), hadiah: { songnikki: "126" } };
+  assert.equal(bandingkan(p, ai, null, t).kode[0].reward, null, "hasil lama yang tersimpan juga disaring");
 });
