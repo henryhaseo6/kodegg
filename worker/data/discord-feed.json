@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:21:58.973Z",
+ "updatedAt": "2026-12-22T11:52:04.509Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -19,7 +19,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1584448118873653426",
-  "1582830229150499087": "1584868141798920232",
+  "1582830229150499087": "1584896413412753431",
   "1583047144301006979": "1584869069352472679",
   "1583056298260439101": "1584510973534797845",
   "1583072703068373043": "1584783912922779691",
@@ -28,9 +28,9 @@
   "1583710403215630387": "1584876020807246018",
   "1583839939781599292": "1584457190289313854",
   "1584088213268594859": "1584788493291229205",
-  "1584114733475438642": "1584892481537835051",
+  "1584114733475438642": "1584899067471732857",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584864675991126083",
+  "1584487925129805874": "1584895630646579312",
   "1584636479571886150": "1584855088252452898"
  },
  "pesan": [
@@ -8410,7 +8410,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1245983337760297002> <https://twitter.com/NTE_GL/status/2135314410659078426> \"Pop Toys Selection\" Web Top-Up Event Coming Soon! During the event, purchase a total of 300 Riftcrystals from the Top-Up Center on the official NTE website to get the limited avatar frame \"Linked Up\"",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1584892481537835051",
@@ -8423,7 +8424,12 @@
    "kode": [
     {
      "code": "CANDYCANE",
-     "reward": "2,500 Candy Canes, and also TheBestGift for *$40,000 CASH",
+     "reward": "2,500 Candy Canes",
+     "endsAt": null
+    },
+    {
+     "code": "TheBestGift",
+     "reward": "$40,000 CASH",
      "endsAt": null
     }
    ],
@@ -8440,12 +8446,73 @@
     }
    ],
    "cuplikan": "@here # 🔧 CHRISTMAS UPDATE! - December 22 **Christmas Event** - Earn **Candy Canes** from tree runs & elf jobs, then spend them at Santa's stall on the **Holiday Pass** or on cars in the **Christmas Junkyard**! **Christmas Tree Run** - Grab a ***free*** **Roof Rack** from the **",
-   "ragu": [
-    {
-     "code": "TheBestGift",
-     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
-    }
-   ],
+   "ai": true
+  },
+  {
+   "id": "1584895630646579312",
+   "waktu": "2026-12-22T11:29:24.283000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584887611464360077",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2135314410659078426> \"Pop Toys Selection\" Web Top-Up Event Coming Soon! During the event, purchase a total of 300 Riftcrystals from the Top-Up Center on the official NTE website to get the limited avatar frame \"Linked Up\"! Every "
+  },
+  {
+   "id": "1584896282571575317",
+   "waktu": "2026-12-22T11:31:59.714000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584849554749132961",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135289368688431132 Pingmo: Moonlight Reflects the Heart Streetward Rambler #GenshinImpact #Pingmo \"Madame Ping said so herself!\" Whenever the children reach a point in their arguments where neither side can talk the other around, someon"
+  },
+  {
+   "id": "1584896413412753431",
+   "waktu": "2026-12-22T11:32:30.909000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584849555709755464",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135289762659303434 #GenshinImpact #Pingmo \"You wish to leave the mountains? Very well... We shall do as you have arranged. Your elixirs and tomes shall go to Moon Carver and Mountain Shaper, and your plants will be theirs to tend as wel"
+  },
+  {
+   "id": "1584898954833961105",
+   "waktu": "2026-12-22T11:41:47.334Z",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1584577257781985310/1584898747228491918",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NOTICE OF NEW CHANNELS Hello everybody! We've just added a couple of new channels: ## <#1584894567109365771> - Speak in any language you want. **We're testing this channel to see if our staff can handle it and we'll close it permanently after the test if our staff cannot handle",
+   "ai": true
+  },
+  {
+   "id": "1584899067471732857",
+   "waktu": "2026-12-22T11:40:09.561Z",
+   "game": null,
+   "platform": "roblox",
+   "server": "Ultraw Games",
+   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1584898337138548819",
+   "channelAsal": "Ultraw Games #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "sebab": "server Ultraw Games menaungi beberapa game dan pesan ini tak menyebut yang mana",
+   "kandidat": [],
+   "cuplikan": "<@&1577876769321517156> Pizza Factory Tycoon Update https://www.roblox.com/games/470702250/Pizza-Factory-Tycoon Release Notes - v1.1.0 **🍕 RETRO DINER UPDATE!** - Build a 1950s diner with shiny chrome, glowing neon and checkerboard floors! - Over 60 Retro items to unlock, from r",
    "ai": true
   }
  ]
