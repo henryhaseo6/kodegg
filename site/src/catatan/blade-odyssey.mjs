@@ -1,0 +1,248 @@
+// Catatan KodeGG untuk Blade Odyssey (Roblox, TaleSun Studios). Bahan: #announcements, #updates, #codes, dan #faq Discord resminya
+// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
+// ditautkan developer 25 Okt, dan halaman Roblox gamenya. Sembilan gambar di #faq (13 Des) ditulis ulang jadi tabel di
+// blade-odyssey-tabel.mjs.
+//
+// Wikinya hampir semuanya berisi data hari rilis (24 Okt), jadi yang dipakai cuma yang tidak diubah update sesudahnya: resep,
+// peluang race, misi Hero's Path, stat. Damage dan darah musuh TIDAK dipakai karena disetel ulang di v3.5. Bero menurut #faq ada
+// di Snow Peaks, bukan Ancient Tree seperti di sebagian halaman wiki.
+// Tanggal rilis persisnya tak pernah ditulis: beta berakhir 19 Okt, Update v2 terbit 31 Okt. BLADEODYSSEYTEST cuma untuk penguji.
+// Sengaja TIDAK ditulis: harga Robux, nama staf dan moderator, lowongan. Tak ada yang diuji di dalam game.
+import { AKSESORI, BAHAN, BOSS, EFEK, FRUIT, HERO, POWER, PULAU, RACE, RELIC, RESEP, TITLE, WEAPON } from "./blade-odyssey-tabel.mjs";
+
+const t = (id, en) => ({ id, en });
+const gbr = (nama, id, en, lebih) => ({ src: `/assets/catatan/blade-odyssey/${nama}.webp`, lebar: 768, tinggi: 432, id, en, ...lebih });
+
+export default {
+  // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
+  halaman: {
+    topik: t("Pulau, Race & Relic", "Islands, Races & Relics"),
+    update: t(
+      "Semua update Blade Odyssey: Neon Oasis, Shadow Realm, Dungeon Tower, Rush Altar, dan kodenya.",
+      "Every Blade Odyssey update: Neon Oasis, the Shadow Realm, the Dungeon Tower, Rush Altar, and the codes.",
+    ),
+    panduan: t(
+      "Level tiap pulau, drop boss, cara mendapat semua weapon, power, fruit, dan aksesori, plus race, title, dan relic.",
+      "Island levels, boss drops, how to get every weapon, power, fruit and accessory, plus races, titles and relics.",
+    ),
+  },
+  gambarMilik: "TaleSun Studios",
+  gambarAsal: t("dari Discord dan halaman Roblox resminya", "comes from its official Discord and Roblox page"),
+  diperbarui: "2026-12-22T05:50:00Z",
+  ringkas: t(
+    "Blade Odyssey adalah action RPG bertema anime di Roblox dari TaleSun Studios. Kamu berlayar dari pulau ke pulau, melawan musuh dan boss, lalu mengumpulkan weapon, power, fruit, dan aksesori. Sekarang ada 11 pulau dan level maksimalnya 2.000. Gamenya sudah dikunjungi lebih dari 2 juta kali. Dua kodenya memberi aksesori gratis.",
+    "Blade Odyssey is an anime-inspired action RPG on Roblox by TaleSun Studios. You sail from island to island, fight mobs and bosses, and collect weapons, powers, fruits and accessories. There are now 11 islands and the level cap is 2,000. The game has passed 2 million visits. Its two codes each give a free accessory.",
+  ),
+  mendatang: [
+    {
+      sampai: "2026-12-25T00:00:00Z",
+      id: ["Aura Pass berakhir sekitar 24 Desember", "Pass ini dibuka 24 November dan berjalan 30 hari. Pass pertama dulu diperpanjang 2 hari, jadi lihat sisa waktunya di jendela pass."],
+      en: ["The Aura Pass ends around 24 December", "It opened on 24 November and runs for 30 days. The first pass got 2 extra days, so check the time left in the pass window."],
+    },
+    {
+      sampai: "2027-02-01T00:00:00Z",
+      gambar: { ...gbr("pulau-baru", "Cuplikan resmi pulau baru Blade Odyssey dengan pohon raksasa", "Official preview of a new Blade Odyssey island with a giant tree"), milik: "TaleSun Studios" },
+      id: ["Update berikutnya: dua pulau baru dan Guild Hall", "Developer juga menyiapkan Battle Pass baru. Tanggalnya belum diumumkan."],
+      en: ["Next update: two new islands and a Guild Hall", "A new Battle Pass is planned as well. There is no date yet."],
+    },
+  ],
+  ejaan: [
+    { kode: "ANTIMAGIC", id: "satu kata, tanpa spasi", en: "one word, no space" },
+    { kode: "JOURNEY", id: "berakhir dengan EY", en: "it ends in EY" },
+  ],
+  ditolak: t(
+    "Tiap kode berlaku sekali per akun, dan ditukar di NPC Redeem Codes dekat air mancur di Mushroom Village. Update 4 dan 5 tidak membawa kode baru. BLADEODYSSEYTEST hanya untuk penguji beta, dan SORRY yang beredar di situs lain tidak pernah ada di channel kode resminya.",
+    "Each code works once per account, at the Redeem Codes NPC near the fountain in Mushroom Village. Updates 4 and 5 came without a new code. BLADEODYSSEYTEST was only for beta testers, and SORRY, which appears on another site, was never in the official codes channel.",
+  ),
+  tabel: [PULAU, BOSS, BAHAN, WEAPON, POWER, FRUIT, RESEP, AKSESORI, EFEK, RACE, TITLE, RELIC, HERO],
+  angka: [
+    {
+      judul: t("Level, stat, dan mastery", "Levels, stats and mastery"),
+      ket: t("Batas level dan stat dari Update 4. Sisanya dari wiki resmi saat rilis.", "Level and stat caps are from Update 4. The rest is from the official wiki at release."),
+      baris: [
+        { nama: t("Level maksimal", "Max level"), id: "2.000 sejak 24 November. Tiap level memberi 3 poin stat, dan satu stat bisa diisi sampai 5.000.", en: "2,000 since 24 November. Each level gives 3 stat points, and a single stat goes up to 5,000." },
+        { nama: "Vitality", id: "Menambah darah. Damage Titan Fruit juga ikut stat ini.", en: "Raises your health. Titan Fruit damage scales with it too." },
+        { nama: "Weapon", id: "Damage hampir semua weapon.", en: "Damage of nearly every weapon." },
+        { nama: "Physical", id: "Damage power fisik dan Flame Fruit.", en: "Damage of physical powers and Flame Fruit." },
+        { nama: "Magic", id: "Damage power magic, sebagian besar fruit, dan Moonlight Sword.", en: "Damage of magic powers, most fruits and Moonlight Sword." },
+        { nama: "Mastery", id: "Naik lewat kill memakai item itu dan membuka skill-nya. Level 50 butuh 3.000 kill.", en: "Rises with kills made using that item and unlocks its skills. Level 50 takes 3,000 kills." },
+        { nama: "Boss", id: "Memberi XP 10x sampai 12x musuh biasa di level yang sama.", en: "Give 10x to 12x the XP of a regular mob of the same level." },
+      ],
+    },
+    {
+      judul: t("Pity drop dari boss", "Boss drop pity"),
+      ket: t("Dari wiki resmi. Batasnya diturunkan ke 50 kill sejak masa beta.", "From the official wiki. The limit has been 50 kills since the beta."),
+      baris: [
+        { nama: t("Kapan pasti dapat", "When it is guaranteed"), id: "Pada kill ke-51 kalau 50 kill sebelumnya tidak memberi drop pity.", en: "On the 51st kill, if the 50 before it gave no pity drop." },
+        { nama: t("Yang didahulukan", "What comes first"), id: "Item yang belum kamu punya.", en: "Items you do not own yet." },
+        { nama: t("Contohnya", "Examples"), id: "Magma Sword, Acey Hat, Magma Essence, Ruination, Shadow Monarch Greatsword, dan Shadow Monarch Cloak.", en: "Magma Sword, Acey Hat, Magma Essence, Ruination, Shadow Monarch Greatsword and Shadow Monarch Cloak." },
+        { nama: t("Yang tidak termasuk", "Not included"), id: "Bahan seperti Boss Essence dan Essence of Rebirth.", en: "Materials such as Boss Essence and Essence of Rebirth." },
+      ],
+    },
+    {
+      judul: t("Star Upgrade dan Trait", "Star Upgrades and Traits"),
+      ket: t("Dari catatan Update v2 dan Update 4.", "From the notes of Update v2 and Update 4."),
+      baris: [
+        { nama: "Star Upgrade", id: "Sampai 5 bintang, masing-masing +10% base damage. Tidak pernah gagal.", en: "Up to 5 stars, each worth +10% base damage. Upgrades never fail." },
+        { nama: t("Tempatnya", "Where"), id: "Weapon di Blacksmith, Red Valley. Power dan fruit di Spellsmith, Skull Island.", en: "Weapons at the Blacksmith in Red Valley. Powers and fruits at the Spellsmith on Skull Island." },
+        { nama: "Trait", id: "Ada 30 trait dalam 6 rarity, dari Common sampai Mythic. Roll di Trait Altar, Red Valley.", en: "30 traits in 6 rarities, from Common to Mythic. Roll them at the Trait Altar in Red Valley." },
+        { nama: t("Pity trait", "Trait pity"), id: "Legendary atau lebih baik dalam 150 roll, Mythic dalam 500 roll.", en: "Legendary or better within 150 rolls, Mythic within 500." },
+        { nama: "Trait Crystal", id: "Dipakai untuk roll ulang. Pasti jatuh dari Abyss Dragon, dan 1% dari Giant Statue, Colossal Titan, dan Berserker Armor.", en: "Used for rerolls. Always drops from the Abyss Dragon, and at 1% from Giant Statue, Colossal Titan and Berserker Armor." },
+        { nama: "Filter", id: "Simpan hanya trait yang kamu mau saat roll ulang.", en: "Keeps only the traits you want while rerolling." },
+      ],
+    },
+    {
+      judul: t("Boss Rush dan Rush Shard", "Boss Rush and Rush Shards"),
+      ket: t("Ada di Rush Altar. Hadiahnya dari daftar resmi 13 Desember.", "Found on the Rush Altar. Rewards are from the official list of 13 December."),
+      baris: [
+        { nama: "Easy", id: "20 Rush Coin, 2 Boss Essence, dan 0,25% Anti Magic. Tiap wave 1.000 Gold.", en: "20 Rush Coins, 2 Boss Essence and 0.25% for Anti Magic. 1,000 Gold per wave." },
+        { nama: "Medium", id: "40 Rush Coin, 3 Boss Essence, dan 0,5% Anti Magic. Tiap wave 1.500 Gold.", en: "40 Rush Coins, 3 Boss Essence and 0.5% for Anti Magic. 1,500 Gold per wave." },
+        { nama: "Hard", id: "70 Rush Coin, 4 Boss Essence, dan 1% Anti Magic. Tiap wave 2.000 Gold.", en: "70 Rush Coins, 4 Boss Essence and 1% for Anti Magic. 2,000 Gold per wave." },
+        { nama: "Extreme", id: "110 Rush Coin, 5 Boss Essence, 1 Essence of Rebirth, dan 2% Anti Magic. Tiap wave 3.000 Gold.", en: "110 Rush Coins, 5 Boss Essence, 1 Essence of Rebirth and 2% for Anti Magic. 3,000 Gold per wave." },
+        { nama: t("Kunci masuk", "Entry key"), id: "Ditukar dari Rush Shard, yang didapat dari Bounty di jendela Quests.", en: "Traded for Rush Shards, which come from Bounties in the Quests window." },
+        { nama: t("Contoh Bounty", "Bounty examples"), id: "Kalahkan 40 Ice Knight untuk 2 Rush Shard, 40 Fallen Angel atau 40 Titan untuk 3, dan 40 Redmane untuk 4.", en: "Defeat 40 Ice Knights for 2 Rush Shards, 40 Fallen Angels or 40 Titans for 3, and 40 Redmanes for 4." },
+        { nama: "Upgrade", id: "Damage, Health, Gold, dan XP masing-masing sampai +20%, khusus di dalam Boss Rush.", en: "Damage, Health, Gold and XP up to +20% each, only inside Boss Rush." },
+        { nama: "Rush Merchant", id: "Menjual Experience Candy, Essence of Rebirth, Divine Beauty, dan Stellar Grace.", en: "Sells Experience Candy, Essence of Rebirth, Divine Beauty and Stellar Grace." },
+      ],
+    },
+    {
+      judul: t("Dungeon Tower", "The Dungeon Tower"),
+      ket: t("Ada di Rush Altar dan bisa dimainkan bersama party. Angkanya dari v3.5 dan daftar drop 13 Desember.", "Found on the Rush Altar and playable with a party. Numbers are from v3.5 and the drop list of 13 December."),
+      baris: [
+        { nama: "Wave", id: "Tidak ada habisnya, dengan boss tiap 10 wave. Mastery naik 2x lebih cepat.", en: "Endless, with a boss every 10 waves. Mastery rises 2x as fast." },
+        { nama: "Mimic", id: "Boss tiap lantai, yaitu bayangan dari salah satu anggota party-mu.", en: "The boss of every floor, a shadow copy of one of your party members." },
+        { nama: t("Drop musuh", "Mob drops"), id: "Undead Dust 3%, Dungeon Shard 1,5%, dan Grimoire Page 1%. Mimic Fang mulai lantai 3, Demon Horn mulai lantai 8.", en: "Undead Dust 3%, Dungeon Shard 1.5% and Grimoire Page 1%. Mimic Fang starts on floor 3, Demon Horn on floor 8." },
+        { nama: t("Lantai tinggi", "High floors"), id: "Drop khusus Dungeon bertambah tiap lantai setelah lantai 10, sampai x1,8. Boss memberi lebih banyak mulai lantai 15.", en: "Dungeon-only drops increase with every floor past 10, up to x1.8. Bosses drop more from floor 15." },
+        { nama: "Dungeon Merchant", id: "Menukar bahan Dungeon dengan 6 aksesori dan 2 weapon. Harganya turun 45% sejak 16 November.", en: "Trades Dungeon materials for 6 accessories and 2 weapons. Prices dropped by 45% on 16 November." },
+      ],
+    },
+    {
+      judul: t("Void Portal, Void Trace, dan relic", "Void Portals, Void Traces and relics"),
+      ket: t("Sistem dari Update 5, 11 Desember.", "The system added in Update 5, 11 December."),
+      baris: [
+        { nama: "Void Portal", id: "Terbuka 6 menit di pulau acak dan selalu diumumkan di chat.", en: "Opens for 6 minutes on a random island and is always announced in chat." },
+        { nama: t("Musuh Voided", "Voided mobs"), id: "50% lebih kuat, tapi XP dan Gold-nya lebih besar dan mereka menjatuhkan Void Trace.", en: "50% stronger, but they give more XP and Gold and drop Void Traces." },
+        { nama: "Void Dealer", id: "Menjual 5 relic yang berganti tiap 8 menit. Item yang berlebih bisa kamu jual kepadanya untuk Void Trace.", en: "Sells 5 relics and restocks every 8 minutes. You can also sell him extra copies of items for Void Traces." },
+        { nama: t("Membuka relic", "Opening a relic"), id: "Pasang relic, isi dengan kill, lalu tekan USE di inventory saat penuh.", en: "Equip a relic, charge it with kills, then press USE in your inventory once it is full." },
+        { nama: t("Tier relic", "Relic tiers"), id: "Bisa dinaikkan sampai Tier III supaya peluang hadiah langkanya lebih besar.", en: "Relics go up to Tier III for much better odds at the rarest rewards." },
+        { nama: "Void Artisan", id: "Membuat Void Hunter, Severed Fate, Deep Sea Visitor, dan Eternal Verse. Masing-masing butuh 1.000.000 Gold, 50 Boss Essence, dan 3 bahan dari Void Relic.", en: "Crafts Void Hunter, Severed Fate, Deep Sea Visitor and Eternal Verse. Each costs 1,000,000 Gold, 50 Boss Essence and 3 materials from Void Relics." },
+      ],
+    },
+    {
+      judul: t("World boss dan race dari quest", "World boss and quest races"),
+      ket: t("Dari catatan Update 4 dan 5, serta daftar resmi 13 Desember.", "From the notes of Updates 4 and 5 and the official lists of 13 December."),
+      baris: [
+        { nama: "Abyss Dragon", id: "Muncul di Shadow Realm dengan peluang 10% tiap 30 menit. Semua yang membantu mendapat hadiah.", en: "Has a 10% chance to spawn in the Shadow Realm every 30 minutes. Everyone who helps gets rewards." },
+        { nama: "The Ghoul's Hunger", id: "100 quest dari Kaneki di Neon Oasis. Hadiah akhirnya race Ghoul.", en: "100 quests with Kaneki on Neon Oasis. Finishing it unlocks the Ghoul race." },
+        { nama: "The Gambler's Odyssey", id: "77 quest dari Lucky Lou di Neon Oasis. Hadiah akhirnya race Gambler.", en: "77 quests with Lucky Lou on Neon Oasis. Finishing it unlocks the Gambler race." },
+        { nama: t("Hadiah lain", "Other rewards"), id: "Tiap rangkaian juga memberi 10 Trait Crystal, Gold, dan Essence of Rebirth.", en: "Each questline also gives 10 Trait Crystals, Gold and Essence of Rebirth." },
+      ],
+    },
+    {
+      judul: t("Memancing dan makanan", "Fishing and food"),
+      ket: t("Dua-duanya di Floating Village. Efek makanan berlangsung 8 menit. Resepnya dari wiki resmi saat rilis.", "Both are in Floating Village. Food effects last 8 minutes. Recipes are from the official wiki at release."),
+      baris: [
+        { nama: t("Peluang ikan", "Fishing odds"), id: "Alien Fish 0,5%, Bird Fish 2,3%, Fish Bones 4,7%, Sir Swims-a-Lot 7%. Ada 20% peluang tidak dapat apa-apa.", en: "Alien Fish 0.5%, Bird Fish 2.3%, Fish Bones 4.7%, Sir Swims-a-Lot 7%. There is a 20% chance to catch nothing." },
+        { nama: "Tasty Soup", id: "Weapon Damage +10%. 1.250 Gold, 3 Mushroom, 3 Apple.", en: "Weapon Damage +10%. 1,250 Gold, 3 Mushrooms, 3 Apples." },
+        { nama: "Pizza", id: "Physical Damage +10%. 3.120 Gold, 3 Mushroom, 3 Spicy Fruit, 2 Desert Spices, 5 Cheese.", en: "Physical Damage +10%. 3,120 Gold, 3 Mushrooms, 3 Spicy Fruits, 2 Desert Spices, 5 Cheese." },
+        { nama: "Sweet Breakfast", id: "Magic Damage +10%. 2.500 Gold, 2 Bread, 3 Frozen Flower.", en: "Magic Damage +10%. 2,500 Gold, 2 Bread, 3 Frozen Flowers." },
+        { nama: "Spicy Food", id: "Health +10%. 1.820 Gold, 1 Spicy Fruit, 1 Bird Fish, 3 Desert Spices.", en: "Health +10%. 1,820 Gold, 1 Spicy Fruit, 1 Bird Fish, 3 Desert Spices." },
+        { nama: "Strong Juice", id: "Movement Speed +10%. 4.250 Gold, 3 Apple, 3 Frozen Flower.", en: "Movement Speed +10%. 4,250 Gold, 3 Apples, 3 Frozen Flowers." },
+        { nama: "Experience Candy", id: "XP +10%. 8.600 Gold, 6 Frozen Flower, 1 Alien Fish, 1 Sky Flower.", en: "XP +10%. 8,600 Gold, 6 Frozen Flowers, 1 Alien Fish, 1 Sky Flower." },
+      ],
+    },
+  ],
+  lain: [
+    {
+      id: ["Di mana menukar kode?", "Temui NPC Redeem Codes di Mushroom Village, pulau pertama. NPC-nya ada di dekat air mancur."],
+      en: ["Where do I redeem codes?", "Talk to the Redeem Codes NPC in Mushroom Village, the first island. The NPC stands near the fountain."],
+    },
+    {
+      id: ["Apa yang tidak bisa di-trade?", "Semua weapon, power, dan fruit, 38 aksesori, serta 7 item: Golden Ticket, Golden Bar, Honored Key, Aura Key, Rush Key, Dungeon Key, dan Trait Crystal. Bahan biasa bisa di-trade. Daftarnya dari developer, 13 Desember."],
+      en: ["What can't be traded?", "All weapons, powers and fruits, 38 accessories, and 7 items: Golden Ticket, Golden Bar, Honored Key, Aura Key, Rush Key, Dungeon Key and Trait Crystal. Regular materials can be traded. The list is from the developer, 13 December."],
+    },
+    {
+      id: ["Bagaimana mendapat Golden Bar dan Golden Ticket?", "Golden Bar datang dari Golden Quest harian, rata-rata sekitar 3,6 per hari. Golden Ticket hanya 1 per minggu dari quest mingguan. Keduanya dipakai di Golden Store, di menu Golden Quests."],
+      en: ["How do I get Golden Bars and Golden Tickets?", "Golden Bars come from the daily Golden Quests, about 3.6 per day on average. Golden Tickets are limited to 1 per week from the weekly quests. Both are spent in the Golden Store, inside the Golden Quests menu."],
+    },
+    {
+      id: ["Race mana yang bagus?", "Tergantung stat utamamu. Angel punya bonus Magic Damage terbesar (+30%), Draconic untuk Weapon Damage (+25%), Demon untuk Physical Damage (+20%), dan Giant untuk Health (+42%). Kalau tidak mau bergantung pada roll, Ghoul dan Gambler didapat dari quest."],
+      en: ["Which race is good?", "It depends on your main stat. Angel has the biggest Magic Damage bonus (+30%), Draconic leads in Weapon Damage (+25%), Demon in Physical Damage (+20%), and Giant in Health (+42%). If you would rather not rely on rolls, Ghoul and Gambler come from quests."],
+    },
+  ],
+  gambar: [],
+  sumberUpdate: {
+    url: "https://discord.gg/dsv5gpwMJY",
+    id: ["Dirangkum dari pengumuman di", "Discord resmi Blade Odyssey"],
+    en: ["Summarised from the announcements on the", "official Blade Odyssey Discord"],
+  },
+  update: [
+    { waktu: "2026-12-16T14:49:00Z", kode: [],
+      id: ["Cuplikan dua pulau baru", "Developer memamerkan dua pulau untuk update berikutnya saat gamenya melewati 1.700 pemain bersamaan. Battle Pass baru dan Guild Hall yang bisa dihias juga disiapkan."],
+      en: ["Preview of two new islands", "The developer showed two islands for the next update as the game passed 1,700 players at once. A new Battle Pass and a customizable Guild Hall are also planned."],
+      gambar: gbr("pulau-baru-2", "Cuplikan resmi pulau baru Blade Odyssey dengan gerbang torii dan jembatan", "Official preview of a new Blade Odyssey island with a torii gate and a bridge") },
+    { waktu: "2026-12-11T15:30:00Z", besar: true, kode: [],
+      id: ["Update 5: Neon Oasis", "Kota neon untuk level 1.800 ke atas, dengan Void Portal, relic, empat power baru, dan dua race dari quest."],
+      en: ["Update 5: Neon Oasis", "A neon city for level 1,800 and up, with Void Portals, relics, four new powers and two races from quests."],
+      rincian: {
+        id: ["Neon Oasis: pulau para Ghoul dan boss Rize", "Void Portal: terbuka 6 menit di pulau acak, musuhnya 50% lebih kuat dan menjatuhkan Void Trace", "Void Relic: dibeli di Void Dealer, diisi dengan kill, dan bisa dinaikkan sampai Tier III", "Void Artisan: Void Hunter, Severed Fate, Deep Sea Visitor, dan Eternal Verse", "Aksesori: Kaneki Mask dan Centipede Kagune dari Uncommon relic", "Race baru: Ghoul dari 100 quest Kaneki, Gambler dari 77 quest Lucky Lou", "Auto attack: sekarang punya tombol sendiri", "Guild: terlihat kapan tiap anggota terakhir online"],
+        en: ["Neon Oasis: home of the Ghouls and the boss Rize", "Void Portals: open for 6 minutes on a random island, with mobs that are 50% stronger and drop Void Traces", "Void Relics: bought from the Void Dealer, charged with kills, upgradable to Tier III", "Void Artisan: Void Hunter, Severed Fate, Deep Sea Visitor and Eternal Verse", "Accessories: Kaneki Mask and Centipede Kagune from Uncommon relics", "New races: Ghoul from Kaneki's 100 quests, Gambler from Lucky Lou's 77 quests", "Auto attack: now has its own button", "Guilds: you can see when each member was last online"],
+      } },
+    { waktu: "2026-11-24T17:20:00Z", besar: true, kode: [],
+      id: ["Update 4: Shadow Realm", "Pulau untuk level 1.500 ke atas, world boss pertama, Trait, dan Aura Pass. Level maksimal naik ke 2.000."],
+      en: ["Update 4: Shadow Realm", "An island for level 1,500 and up, the first world boss, Traits and the Aura Pass. The level cap rose to 2,000."],
+      rincian: {
+        id: ["Musuh: Skull Knight, Abyssal Beast, dan boss Berserker Armor", "Abyss Dragon: world boss yang dilawan satu server", "Weapon: Dragonslayer, Alter Saber, dan Great Sage", "Power: Shadow Monarch, Flame Alchemist, dan Bomb Devil", "Aksesori: 7 item dengan efek khusus", "Trait: 30 trait dalam 6 rarity untuk weapon, power, dan fruit", "Slot Keeper: buka sampai 3 slot aksesori", "Aura Pass: berjalan 30 hari dengan 3 title baru", "Level: batasnya naik dari 1.700 ke 2.000, dan tiap stat dari 4.000 ke 5.000"],
+        en: ["Enemies: Skull Knight, Abyssal Beast and the boss Berserker Armor", "Abyss Dragon: a world boss the whole server fights together", "Weapons: Dragonslayer, Alter Saber and Great Sage", "Powers: Shadow Monarch, Flame Alchemist and Bomb Devil", "Accessories: 7 items with special effects", "Traits: 30 traits in 6 rarities for weapons, powers and fruits", "Slot Keeper: unlock up to 3 accessory slots", "Aura Pass: runs for 30 days with 3 new titles", "Levels: the cap went from 1,700 to 2,000, and each stat from 4,000 to 5,000"],
+      } },
+    { waktu: "2026-11-21T11:49:00Z", kode: [],
+      id: ["Battle Pass pertama diperpanjang", "Pemain mendapat 2 hari tambahan untuk menyelesaikan pass The Honored One."],
+      en: ["First Battle Pass extended", "Players got 2 more days to finish The Honored One pass."] },
+    { waktu: "2026-11-16T14:40:00Z", besar: true, kode: [],
+      id: ["v3.5: combat disetel ulang", "Semua weapon, power, dan fruit diseimbangkan lagi, dan level maksimal menjadi 1.700."],
+      en: ["v3.5: combat rebalance", "Every weapon, power and fruit was rebalanced, and the level cap became 1,700."],
+      rincian: {
+        id: ["Serangan: M1 lebih cepat di seluruh game", "Cooldown: skill paling lama 30 detik", "Damage: weapon late game dan endgame jauh lebih kuat", "Dungeon Merchant: harga turun 45%", "Dungeon: drop khusus bertambah tiap lantai setelah lantai 10, sampai x1,8", "Hold to Attack: sekarang jalan di HP dan console", "Bug: skill meteor dan petir sudah mengenai musuh di dalam Dungeon"],
+        en: ["Attacks: faster M1s across the whole game", "Cooldowns: skills are capped at 30 seconds", "Damage: late-game and endgame weapons hit much harder", "Dungeon Merchant: prices are 45% cheaper", "Dungeon: exclusive drops increase with every floor past 10, up to x1.8", "Hold to Attack: now works on mobile and console", "Bug: meteor and lightning skills now land inside the Dungeon"],
+      } },
+    { waktu: "2026-11-14T13:28:00Z", besar: true, kode: ["JOURNEY"],
+      id: ["Update v3: Dungeons and Mages", "Dungeon Tower di Rush Altar, dengan bayangan anggota party-mu sebagai boss tiap lantai."],
+      en: ["Update v3: Dungeons and Mages", "The Dungeon Tower on the Rush Altar, where a shadow copy of a party member guards every floor."],
+      gambar: gbr("dungeon", "Gambar resmi Blade Odyssey: seorang penyihir melayang di aula, dihadang dua petarung", "Official Blade Odyssey artwork: a mage floating in a hall, faced by two fighters"),
+      rincian: {
+        id: ["Dungeon Tower: wave demi wave bersama party, plus leaderboard", "Dungeon Merchant: tukar bahan Dungeon dengan perlengkapan baru", "Weapon: Elven Mage, Heroic Warrior, dan Gilgamesh", "Aksesori: 7 yang baru, termasuk Petal Crown dari kode", "Training Dummy: tempat mencoba damage di Mushroom Village", "Hold to Attack: tahan M1 untuk combo terus", "Bounty: diambil langsung dari jendela Quests", "Guild: chat, info, logo, dan warna sendiri", "Balance: Star Rage +30%, semua sword +20%"],
+        en: ["Dungeon Tower: wave after wave with your party, plus a leaderboard", "Dungeon Merchant: trade Dungeon materials for new gear", "Weapons: Elven Mage, Heroic Warrior and Gilgamesh", "Accessories: 7 new ones, including the Petal Crown from the code", "Training Dummy: test your damage in Mushroom Village", "Hold to Attack: hold M1 to chain combos", "Bounties: picked straight from the Quests window", "Guilds: chat, info, custom logos and colors", "Balance: Star Rage +30%, all swords +20%"],
+      } },
+    { waktu: "2026-10-31T20:32:00Z", besar: true, kode: ["ANTIMAGIC"],
+      id: ["Update v2: Rush Altar", "Update besar pertama, dengan Boss Rush, Bounty, dan Star Upgrade."],
+      en: ["Update v2: Rush Altar", "The first big update, with Boss Rush, Bounties and Star Upgrades."],
+      rincian: {
+        id: ["Boss Rush: lawan boss satu per satu tanpa jeda", "Bounty Board: buru musuh tertentu untuk hadiah", "Star Upgrade: sampai 5 bintang, total +50% base damage", "Weapon: Anti Magic", "Power: Stellar Grace", "Aksesori: Anti Magic Cloak", "Balance: semua sword +20% base damage dan +20% skill damage"],
+        en: ["Boss Rush: take on bosses back to back", "Bounty Board: hunt specific targets for rewards", "Star Upgrades: up to 5 stars, +50% base damage in total", "Weapon: Anti Magic", "Power: Stellar Grace", "Accessory: Anti Magic Cloak", "Balance: all swords +20% base damage and +20% skill damage"],
+      } },
+    { waktu: "2026-10-25T04:37:00Z", kode: [],
+      id: ["Wiki resmi dibuka", "Gamenya terbuka untuk umum di antara akhir beta, 19 Oktober, dan Update v2. Saat itu ada 8 pulau dan level maksimalnya 1.500."],
+      en: ["The official wiki opened", "The game went public between the end of the beta on 19 October and Update v2. It had 8 islands and a level cap of 1,500 back then."] },
+    { waktu: "2026-10-13T20:57:00Z", kode: [],
+      id: ["Closed beta kedua", "Berjalan sampai 19 Oktober, dengan lebih dari 100 perubahan sejak beta pertama."],
+      en: ["Second closed beta", "It ran until 19 October, with more than 100 changes since the first beta."],
+      rincian: {
+        id: ["Tampilan: seluruh UI dibuat ulang", "Konten: pulau, musuh, dan boss baru", "Data: progres semua penguji dihapus"],
+        en: ["Interface: the whole UI was rebuilt", "Content: new islands, mobs and bosses", "Data: every tester's progress was reset"],
+      } },
+    { waktu: "2026-09-28T00:30:00Z", kode: [],
+      id: ["Perubahan pertama dari hasil beta", "Naik level dibuat lebih lama setelah awal game, dan pity drop boss turun ke 50 kill."],
+      en: ["First changes from the beta", "Leveling became slower after the early game, and boss drop pity went to 50 kills."],
+      rincian: {
+        id: ["Boss: darahnya naik 300%", "Musuh dan boss: +10% ketahanan tiap pemain di dekatnya, paling banyak 60%", "Gold: tidak hilang lagi saat mati", "Kontrol: shift-lock untuk console dan HP"],
+        en: ["Bosses: health increased by 300%", "Mobs and bosses: +10% resistance for each nearby player, capped at 60%", "Gold: no longer lost on death", "Controls: shift-lock for console and mobile"],
+      } },
+    { waktu: "2026-09-27T00:58:00Z", kode: ["BLADEODYSSEYTEST"],
+      id: ["Closed beta pertama", "Hanya untuk penguji terdaftar, sampai 2 Oktober. Kodenya memberi aksesori Capybara."],
+      en: ["First closed beta", "Only for whitelisted testers, until 2 October. The code gave a Capybara accessory."],
+      gambar: gbr("logo", "Logo resmi Blade Odyssey di atas Mushroom Village", "Official Blade Odyssey logo above Mushroom Village") },
+    { waktu: "2026-04-05T20:22:00Z", kode: [],
+      id: ["Gamenya dibuat", "Tanggal ini dari halaman Roblox-nya. Pengerjaannya sekitar setengah tahun sebelum beta."],
+      en: ["The game was created", "This date comes from its Roblox page. It was about half a year in the making before the beta."] },
+  ],
+};

@@ -487,3 +487,28 @@ test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua vers
   for (const u of c.update) if (u.gambar) for (const b of [u.gambar.src, u.gambar.besar]) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
   assert.equal(c.update.filter((u) => u.gambar).length, 38);
 });
+
+test("Blade Odyssey: tiga kode resmi, dua masih aktif, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const id = "blade-odyssey", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
+  const ada = (src) => assert.ok(existsSync(new URL(`../public${src}`, import.meta.url)), src);
+  const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  assert.deepEqual([...resmi].sort(), ["ANTIMAGIC", "BLADEODYSSEYTEST", "JOURNEY"]);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  const { aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T08:00:00Z"), manual });
+  assert.ok(!(aktif.get(id) ?? []).some((k) => k.code === "BLADEODYSSEYTEST"));
+  for (const u of [...c.update, ...c.mendatang]) if (u.gambar) ada(u.gambar.src);
+  // Tiap gambar item ada berkasnya, dan bonus/peluang di tabel sama di dua bahasa.
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.tabel) {
+    assert.equal(t.data.id.length, t.data.en.length);
+    t.data.en.forEach((r, i) => {
+      if (t.ikon?.url(r[0])) ada(t.ikon.url(r[0]));
+      r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), `${r[0]}: ${x}`));
+    });
+  }
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});

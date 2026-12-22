@@ -220,6 +220,9 @@ export const SERVER_RESMI = [
   // raid boss 14 Nov 14:30 UTC, Kaydo Hybrid 28 Nov 14:30 UTC), dan akun pengumumannya bernama sama dengan pemilik grup
   // Power Fruits. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1562810587702886520", game: "1-power-fruit-evolution", platform: "roblox", server: "+1 Power Fruit Evolution", invite: "https://discord.gg/NfSFApt3BY" },
+  // Blade Odyssey (22 Des 2026): #announcements menaut place 136167497667219, dan wiki yang diumumkan di sana diisi akun bernama
+  // sama dengan pemilik grup TaleSun Studios. Undangannya permanen, dicek lewat API undangan Discord.
+  { guildId: "1526292902312022036", game: "blade-odyssey", platform: "roblox", server: "Blade Odyssey", invite: "https://discord.gg/dsv5gpwMJY" },
   // Build an Army! (21 Des 2026): server studionya, Guff Inco. Tautan ini dipasang developer di Social Links halaman Roblox
   // gamenya ("JOIN FOR CODES!", screenshot pemilik situs), dan #announcements menaut place 85665362410523. Servernya juga
   // dipakai game mereka yang lain (Build a Snowman), jadi kode dari sini harus dicek milik game yang mana.
