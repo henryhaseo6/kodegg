@@ -513,6 +513,17 @@ test("Blade Odyssey: tiga kode resmi, dua masih aktif, gambarnya ada, dan angkan
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
+test("CHAOS TANKS: kodenya pernah ada di deskripsi resmi, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync, readFileSync } = await import("node:fs");
+  const c = catatanGame("chaos-tanks"), teks = readFileSync(new URL("../../worker/data/roblox-deskripsi/riwayat-2026-12.jsonl", import.meta.url), "utf8")
+    .split("\n").filter((l) => l.includes('"game":"chaos-tanks"')).map((l) => JSON.parse(l).teks).join("\n");
+  for (const k of c.update.flatMap((u) => u.kode)) assert.ok(teks.includes(k), k);
+  for (const g of c.gambar) assert.ok(existsSync(new URL(`../public${g.src}`, import.meta.url)), g.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,:]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id.replace(/(\d)\.(\d\d) (WIB|waktu)/g, "$1:$2 $3")), n(b.en), b.nama.en ?? b.nama);
+  for (const x of [...c.lain, ...c.update]) assert.equal(n(x.id[1]), n(x.en[1]), x.en[0]);
+});
+
 test("Deceive: lima kode resmi yang semuanya aktif, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");

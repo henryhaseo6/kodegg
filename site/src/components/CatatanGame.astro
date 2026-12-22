@@ -92,7 +92,7 @@ const langkah = [
 
     {c.gambar.length > 0 && (
       <>
-        <h3>{id ? "Cara menukar, dengan gambar" : "How to redeem, with pictures"}</h3>
+        <h3>{c.gambarJudul?.[lang] ?? (id ? "Cara menukar, dengan gambar" : "How to redeem, with pictures")}</h3>
         <div class="ct-gbr">
           {c.gambar.map((g) => (
             <figure>
