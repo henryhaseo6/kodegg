@@ -3554,3 +3554,28 @@ Versi 2026-12-22 02:01 UTC · berubah +1/−4 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang bisa diketik. '2x Data Chips EVERY WEEKEND' adalah event, dan ajakan Group serta Discord bukan kode.
 
+## 2026-12-22 03:13 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 3 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **like15k** · Steal A Dumpling — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Steal A Dumpling · 2372 pemain · [deskripsi](https://www.roblox.com/games/106848769832476/)
+Versi 2026-12-22 03:01 UTC · berubah +2/−2 baris
+  + `🔥 Use CODE "like15k" and LIKE the game for free rewards!`
+  + `👍 NEW CODE releases once the game gets 17000 Upvotes!`
+  − `🔥 Use CODE "like12k" and LIKE the game for free rewards!`
+  − `👍 NEW CODE releases once the game gets 15000 Upvotes!`
+Kode:
+- BARU · **like15k** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **dumpling2026** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah 'free rewards' bersifat umum, jadi tidak diisi. Target 17000 Upvotes tidak diambil sebagai kode.
+
+### Technical Ragdoll MMA · 5571 pemain · [deskripsi](https://www.roblox.com/games/100580661895757/)
+Versi 2026-12-22 03:01 UTC · berubah +1/−1 baris
+  + `❄️ NEW CODE: "WINTER" ❄️`
+  − `❄️ NEW CODE: "WINTER" and "FREESPINS" ❄️`
+Kode:
+- **WINTER** — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: Hadiah tidak disebutkan. Kode lain di deskripsi hanya menjelaskan mode permainan.
+
