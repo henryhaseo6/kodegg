@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:12:21.495Z",
+ "updatedAt": "2026-12-22T00:41:48.260Z",
  "v": 1,
  "versi": 4,
  "update": {
@@ -2753,6 +2753,36 @@
     }
    }
   ],
+  "pixel-zombie-arena": [
+   {
+    "id": "1584732213998657608",
+    "waktu": "2026-12-22T00:39:40.360Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1584732120222269532",
+    "jenis": "update",
+    "judul": {
+     "id": "Hotfix 22 Desember",
+     "en": "Hotfix (Dec 22)"
+    },
+    "isi": {
+     "id": "Setiap run Clan Boss yang memakai entry kini dihitung untuk weekly clan quest, walau damage-nya rendah. Server baru sudah memuat perbaikan ini; kalau di server lama, join ulang.",
+     "en": "Every Clan Boss run that uses an entry now counts toward the weekly clan quest, even with low damage. New servers have the fixes, and older servers need a rejoin."
+    },
+    "rincian": {
+     "id": [
+      "Clan Boss: run latihan tetap tidak dihitung, dan lava circles naga tidak lagi menetap dan melukai pemain setelah naga naik level",
+      "Thornhorn Raid: kalah dalam waktu kurang dari 90 seconds kini memberi lebih sedikit XP dan money, sedangkan clear, run yang lebih lama, dan Medals tidak berubah",
+      "Mechanist: laser tidak lagi meleset dari Thornhorn saat Thornhorn di udara",
+      "Bug: cap tidak lagi masuk ke bawah camp table saat duduk, dan peringatan lantai merah panjang untuk serangan boss tidak lagi hilang saat miring"
+     ],
+     "en": [
+      "Clan Boss: practice runs still don't count, and the dragon's lava circles no longer stay and hurt you after it levels up",
+      "Thornhorn Raid: losing in under 90 seconds now gives less XP and money, while clears, longer runs and Medals are unchanged",
+      "Mechanist: lasers no longer miss Thornhorn while it's in the air",
+      "Fixes: your cap no longer goes under the camp table when you sit, and long red floor warnings for boss attacks no longer vanish at an angle"
+     ]
+    }
+   }
+  ],
   "plants-vs-brainrots": [
    {
     "id": "1583982418502448805",
@@ -4935,6 +4965,7 @@
   "1584640526479674112": "d229bdd4de98",
   "1584707145315550000": "950fc8bd6bdb",
   "1584707965661741172": "72a94ed8fc0d",
-  "1584722271296140692": "5eedc61e5356"
+  "1584722271296140692": "5eedc61e5356",
+  "1584732213998657608": "fcb0917b7bc6"
  }
 }
