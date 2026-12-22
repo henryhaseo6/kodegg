@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Shinobi Origins (Roblox, Anime Core Studio). Bahan: #change-logs, #updates, #announcements, dan
-// #codes Discord resminya (7 sampai 22 Des 2026, diekspor dan diteruskan pemilik situs; kodenya di
+// #codes Discord resminya (7 sampai 22 Des 2026 18.47 UTC, diekspor dan diteruskan pemilik situs; kodenya di
 // worker/src/riwayat-shinobi.mjs), serta event dan deskripsi resminya di Roblox (API publik, 21 Des 2026).
 //
 // Nama jurus, boss, bloodline, dan item verbatim. Developer menulis satu nama dengan beberapa ejaan (Suzanu/Susanoo/
@@ -22,7 +22,7 @@ export default {
       "Bloodline rarities and Spin pity, boss drops, how to enter the Kuromu Raid, unlocking Suzanu, and PvP rules.",
     ),
   },
-  diperbarui: "2026-12-22T16:55:00Z",
+  diperbarui: "2026-12-22T19:16:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, dan Update 1 menyusul enam hari kemudian. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, and Update 1 followed six days later. Most codes give Spins and 2x Luck.",
@@ -106,7 +106,7 @@ export default {
         { nama: t("Masuk Kuromu Raid", "Entering the Kuromu Raid"), id: "Capai level 100, kalahkan Zaruto sampai dapat Kuromu Chakra, lalu bawa ke NPC di gua. Gerbangnya terbuka lewat quest itu.", en: "Reach level 100, beat Zaruto until you get the Kuromu Chakra, then bring it to the NPC at the cave. That quest opens the gate." },
         { nama: t("Hadiah Kuromu Raid", "Kuromu Raid rewards"), id: "Ryo, Spins, dan peluang 1,45% untuk Kuromu Mode. Health Kuromu dibatasi 200.000.", en: "Ryo, Spins and a 1.45% chance at the Kuromu Mode. Kuromu's health is capped at 200,000." },
         { nama: t("Masuk Shikaku Raid", "Entering the Shikaku Raid"), id: "Kalahkan Saara dari misi Desert Warden. Ada 40% peluang beast-nya bangun di Sand Arena.", en: "Defeat Saara from the Desert Warden's mission. There is a 40% chance the beast awakens in the Sand Arena." },
-        { nama: t("Hadiah Shikaku Raid", "Shikaku Raid rewards"), id: "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form terbuka di Mastery 40 dan Hybrid Form di Mastery 100.", en: "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood Form unlocks at Mastery 40 and the Hybrid Form at Mastery 100." },
+        { nama: t("Hadiah Shikaku Raid", "Shikaku Raid rewards"), id: "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form terbuka di Mastery 35 dan Hybrid Form di Mastery 60.", en: "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood Form unlocks at Mastery 35 and the Hybrid Form at Mastery 60." },
         { nama: "PvP", id: "Mati di dalam arena raid yang sedang berjalan.", en: "Turned off inside an active raid arena." },
       ],
     },
@@ -124,27 +124,28 @@ export default {
     },
     {
       judul: t("Membuka wujud Kuromu, Shikaku, dan Suzanu lewat Mastery", "Unlocking Kuromu, Shikaku and Suzanu forms with Mastery"),
-      ket: t("Sejak patch 22 Desember 2026, jalur ketiganya tidak ada lagi di skill tree. Poin yang sudah kamu pakai di sana kembali saat kamu masuk.", "Since the 22 December 2026 patch, these three paths are no longer in the skill tree. The points you spent there come back when you join."),
+      ket: t("Sejak patch 22 Desember 2026, jalur ketiganya tidak ada lagi di skill tree. Poin yang sudah kamu pakai di sana kembali saat kamu masuk. Level di bawah sudah mengikuti Update 1 Patch 2, yang membuat beberapa wujud terbuka lebih cepat.", "Since the 22 December 2026 patch, these three paths are no longer in the skill tree. The points you spent there come back when you join. The levels below follow Update 1 Patch 2, which made some forms unlock sooner."),
       baris: [
-        { nama: t("Cara menaikkannya", "How to level it"), id: "Kalahkan NPC selama mode-nya aktif. Mastery naik dari 0 sampai 100, dan boost 2x MASTERY ikut berlaku.", en: "Defeat NPCs while the mode is on. Mastery goes from 0 to 100, and 2x MASTERY boosts count." },
-        { nama: "Kuromu", id: "Two Tails di 15, Three Tails di 35, Four Tails di 60, dan Six Tails di 100.", en: "Two Tails at 15, Three Tails at 35, Four Tails at 60 and Six Tails at 100." },
-        { nama: "Shikaku", id: "Blood Form di 40 dan Hybrid Form di 100.", en: "Blood Form at 40 and Hybrid Form at 100." },
+        { nama: t("Cara menaikkannya", "How to level it"), id: "Kalahkan NPC selama mode-nya aktif. Mastery naik dari 0 sampai 100, dan boost 2x MASTERY ikut berlaku. Klik bar mastery di layar untuk melihat level yang membuka tiap wujud.", en: "Defeat NPCs while the mode is on. Mastery goes from 0 to 100, and 2x MASTERY boosts count. Click the mastery bar on your screen to see the level that unlocks each form." },
+        { nama: "Kuromu", id: "Two Tails di 15, Three Tails di 35, Four Tails di 60, dan Six Tails di 80.", en: "Two Tails at 15, Three Tails at 35, Four Tails at 60 and Six Tails at 80." },
+        { nama: "Shikaku", id: "Blood Form di 35 dan Hybrid Form di 60.", en: "Blood Form at 35 and Hybrid Form at 60." },
+        { nama: t("Health dari wujud Shikaku", "Health from Shikaku forms"), id: "Chakra Form +140, Blood Form +355, dan Hybrid Form +410. Sebelumnya 60, 100, dan 140.", en: "Chakra Form +140, Blood Form +355 and Hybrid Form +410. It was 60, 100 and 140 before." },
         { nama: "Suzanu", id: "Satu Mastery dipakai bersama oleh ketiga Akuma. Tahapnya tetap dibuka lewat Tony.", en: "All three Akumas share one Mastery. Its stages still come from Tony." },
         { nama: t("Pasif dari skill tree lama", "Old skill tree passives"), id: "Sekarang gratis di level Mastery tertentu dengan efek yang sama, selama mode-nya aktif.", en: "Now free at certain Mastery levels with the same effects, as long as the mode is on." },
-        { nama: t("Sudah punya wujudnya?", "Already had a form?"), id: "Kamu langsung mendapat Mastery yang dibutuhkan, beserta semua pasif sampai level itu.", en: "You get the Mastery it needs right away, plus every passive up to that level." },
+        { nama: t("Sudah punya wujudnya?", "Already had a form?"), id: "Kamu langsung mendapat Mastery yang dibutuhkan, beserta semua pasif sampai level itu. Kalau Mastery-mu sudah melewati syarat yang baru, wujudnya kamu dapat saat masuk.", en: "You get the Mastery it needs right away, plus every passive up to that level. If your Mastery is already past the new requirement, you get the form when you join." },
       ],
     },
     {
       judul: t("Bonus tiap tahap mata Akuma", "Akuma eye bonuses at each stage"),
-      ket: t("Dari patch 22 Desember 2026. Developer menulis dua angka chakra untuk tiap tomoe tanpa menjelaskan bedanya. Mata Akuma tidak lagi menambah Weapon damage.", "From the 22 December 2026 patch. The developer lists two chakra numbers for each tomoe without explaining the difference. Akuma eyes no longer add Weapon damage."),
+      ket: t("Dari patch 22 Desember 2026, dengan angka Itochi dan Sazuke dari Update 1 Patch 2 sesudahnya. Developer menulis dua angka chakra untuk tiap tomoe tanpa menjelaskan bedanya. Mata Akuma tidak lagi menambah Weapon damage.", "From the 22 December 2026 patch, with the Itochi and Sazuke numbers from Update 1 Patch 2 after it. The developer lists two chakra numbers for each tomoe without explaining the difference. Akuma eyes no longer add Weapon damage."),
       baris: [
         { nama: "1 tomoe", id: "+10 Ninjutsu, +5 Taijutsu, dan +75 / +50 chakra.", en: "+10 Ninjutsu, +5 Taijutsu and +75 / +50 chakra." },
         { nama: "2 tomoe", id: "+15 Ninjutsu, +10 Taijutsu, +125 / +100 chakra, dan cooldown jutsu -0,5 detik.", en: "+15 Ninjutsu, +10 Taijutsu, +125 / +100 chakra and -0.5 s jutsu cooldown." },
         { nama: "3 tomoe", id: "+25 Ninjutsu, +15 Taijutsu, +175 / +150 chakra, dan cooldown jutsu -1 detik.", en: "+25 Ninjutsu, +15 Taijutsu, +175 / +150 chakra and -1 s jutsu cooldown." },
-        { nama: "Mangekyou Itochi", id: "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP, dan cooldown jutsu -1,5 detik.", en: "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP and -1.5 s jutsu cooldown." },
-        { nama: "Mangekyou Sazuke", id: "+60 Ninjutsu, +30 Taijutsu, +300 chakra, +125 HP, dan cooldown jutsu -1,5 detik.", en: "+60 Ninjutsu, +30 Taijutsu, +300 chakra, +125 HP and -1.5 s jutsu cooldown." },
+        { nama: "Mangekyou Itochi", id: "Yang terkuat sejak Patch 2: +120 Ninjutsu, +60 Taijutsu, +300 chakra, +125 HP, dan cooldown jutsu -1,5 detik.", en: "The strongest since Patch 2: +120 Ninjutsu, +60 Taijutsu, +300 chakra, +125 HP and -1.5 s jutsu cooldown." },
+        { nama: "Mangekyou Sazuke", id: "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP, dan cooldown jutsu -1,5 detik.", en: "+40 Ninjutsu, +25 Taijutsu, +250 chakra, +100 HP and -1.5 s jutsu cooldown." },
         { nama: "Mangekyou Obuto", id: "+50 Ninjutsu, +28 Taijutsu, +275 chakra, +110 HP, dan cooldown jutsu -1,5 detik.", en: "+50 Ninjutsu, +28 Taijutsu, +275 chakra, +110 HP and -1.5 s jutsu cooldown." },
-        { nama: t("Digabung dengan wujud beast", "Together with a beast form"), id: "Ninjutsu dan Taijutsu dihitung dari yang lebih besar ditambah setengah yang lebih kecil. Contoh: Six Tails (+165) dan Mangekyou Itochi (+40) jadi +185 Ninjutsu. Health dan chakra tetap dijumlahkan penuh.", en: "Ninjutsu and Taijutsu use the bigger bonus plus half of the smaller one. Example: Six Tails (+165) and Mangekyou Itochi (+40) make +185 Ninjutsu. Health and chakra still add up in full." },
+        { nama: t("Digabung dengan wujud beast", "Together with a beast form"), id: "Ninjutsu dan Taijutsu dihitung dari yang lebih besar ditambah setengah yang lebih kecil. Contoh: Six Tails (+165) dan Mangekyou Sazuke (+40) jadi +185 Ninjutsu. Health dan chakra tetap dijumlahkan penuh.", en: "Ninjutsu and Taijutsu use the bigger bonus plus half of the smaller one. Example: Six Tails (+165) and Mangekyou Sazuke (+40) make +185 Ninjutsu. Health and chakra still add up in full." },
         { nama: t("Batas potongan cooldown", "Cooldown cap"), id: "Semua mode digabung paling banyak memotong cooldown jutsu 1,5 detik.", en: "All modes together cut jutsu cooldowns by 1.5 s at most." },
       ],
     },
@@ -185,13 +186,14 @@ export default {
     },
     {
       judul: t("Aturan PvP", "PvP rules"),
-      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch."),
+      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember dan aturan Kamui dari Update 1 Patch 2.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch and the Kamui rules from Update 1 Patch 2."),
       baris: [
         { nama: t("Saat baru masuk", "When you join"), id: "PvP langsung aktif.", en: "PvP is on by default." },
         { nama: t("Sesudah dikalahkan pemain", "After another player beats you"), id: "Kamu terlindungi dari PvP selama 30 menit.", en: "You get 30 minutes of PvP protection." },
         { nama: t("Selama bertarung", "While fighting"), id: "Health tidak pulih sendiri, dan kamu tidak bisa pindah server.", en: "Health does not regenerate, and you cannot hop servers." },
         { nama: "Grass Village", id: "Seluruh desa dari gerbang ke dalam adalah safe zone. Pemain tidak bisa saling memukul, tapi NPC tetap menyerang.", en: "The whole village, from the gate in, is a safe zone. Players cannot hit each other, but NPCs still attack." },
-        { nama: "Kamui Dimension", id: "Tidak bisa menarik siapa pun dari safe zone. Yang bisa ikut lewat portalnya hanya party-mu atau pemain dengan PvP aktif.", en: "Cannot take anyone from inside the safe zone. Only your party or players with PvP on can follow you through its portal." },
+        { nama: "Kamui Dimension", id: "Bisa membawa party-mu, bahkan dari dalam safe zone, tapi pemain di luar party tetap tertinggal. Boss dan NPC di dalam safe zone juga bisa ikut ditarik, karena safe zone hanya melindungi pemain.", en: "Takes your party with you, even inside a safe zone, but players outside your party stay behind. Bosses and NPCs inside a safe zone can be taken too, because the safe zone only protects players." },
+        { nama: t("Portal Kamui", "Kamui portal"), id: "Hanya party-mu atau pemain dengan PvP aktif yang bisa ikut masuk.", en: "Only your party or players with PvP on can follow you through it." },
       ],
     },
   ],
