@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:08:46.591Z",
+ "updatedAt": "2026-12-22T21:01:24.101Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,7 +29,7 @@
   "1583710403215630387": "1584905531657822309",
   "1583839939781599292": "1584948936370819237",
   "1584088213268594859": "1584954834916737229",
-  "1584114733475438642": "1585022888921010297",
+  "1584114733475438642": "1585030281403043871",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1584895630646579312",
   "1584636479571886150": "1585019567049277442",
@@ -8620,12 +8620,12 @@
     {
      "code": "SubscribeToiaMiLb",
      "reward": "40 Race Spins",
-     "endsAt": null
+     "endsAt": "2026-12-25T13:12:27.113Z"
     },
     {
      "code": "SmallDelay",
      "reward": "3x Droprates; 30 minutes",
-     "endsAt": null
+     "endsAt": "2026-12-25T13:12:27.113Z"
     }
    ],
    "kanal": "1584114733475438642",
@@ -9716,22 +9716,22 @@
     {
      "code": "9MVISITS",
      "reward": "35 SPINS AND 15 2X LUCK",
-     "endsAt": null
+     "endsAt": "2026-12-23T15:42:45.740Z"
     },
     {
      "code": "400KFAV",
      "reward": "Reset Status",
-     "endsAt": null
+     "endsAt": "2026-12-23T15:42:45.740Z"
     },
     {
      "code": "50KLIKES",
      "reward": "RESET SKILL TREE",
-     "endsAt": null
+     "endsAt": "2026-12-23T15:42:45.740Z"
     },
     {
      "code": "60KDC",
      "reward": "30 MINUTES 2X DROP AND XP",
-     "endsAt": null
+     "endsAt": "2026-12-23T15:42:45.740Z"
     }
    ],
    "kanal": "1584114733475438642",
@@ -10041,6 +10041,21 @@
    "kandidat": [],
    "cuplikan": "🚨 **เมื่อสักครู่เราเพิ่งแบนเวฟไปครับ** วันนี้แบนไปแล้ว **กว่า 1,000 ไอดี** ส่วนใหญ่เป็นโปรออโต้ผ่าทุเรียน 📢 แจ้งโปร / ขอตรวจซ้ำ • Reports & appeals 24/7 👉 <#1574424834002395228> ⚠️ **ใครซื้อไอดีต่อหรือจ้างร้านฟาร์ม อ่านตรงนี้นิดนึงครับ** เรื่องจ้างฟาร์ม ทางเกมไม่ได้แบนใครเพราะ",
    "dihapus": true
+  },
+  {
+   "id": "1585030281403043871",
+   "waktu": "2026-12-22T20:24:02.491Z",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585030176402702351",
+   "channelAsal": "Grimwilds #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "## **Bugs/Fixes:** - Multi-hit moves no longer stop when the enemy dies partway through; every hit lands and can still proc - Great Kindling now always finishes its swings, punch and Witchburn tick - Reckless Slashes' leftover slashes are now real hits - Smiting Blow and Final Ju",
+   "ai": true
   }
  ]
 }

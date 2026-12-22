@@ -1,30 +1,28 @@
 {
-  "generatedAt": "2026-12-22T20:09:17.741Z",
-  "codes": [
-    {
-      "game": "my-trading-card-shop",
-      "gameName": "My Trading Card Shop!",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/my-trading-card-shop"
-      },
-      "code": "XMAS",
-      "reward": "50 gems, Deck of Halls Booster Boxes x10",
-      "date": "2026-12-22T19:59:50.515Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-22T20:09:17.741Z",
-      "fetchedAt": "2026-12-22T20:09:17.741Z"
-    }
-  ],
+  "generatedAt": "2026-12-22T21:01:57.981Z",
+  "codes": [],
   "bulkGames": [
     {
-      "game": "survive-dr-doom",
-      "count": 0,
-      "fresh": []
+      "game": "fbi-raid-defense",
+      "count": 4,
+      "fresh": [
+        {
+          "code": "SRYFORDELAY3",
+          "reward": "Operator Rolls x3"
+        },
+        {
+          "code": "NEWPERKS!",
+          "reward": "10 Diamonds"
+        },
+        {
+          "code": "5STARPLUS!",
+          "reward": "$2k"
+        },
+        {
+          "code": "CHRISTMASEVENT!",
+          "reward": "Operator Rolls x3"
+        }
+      ]
     }
   ]
 }

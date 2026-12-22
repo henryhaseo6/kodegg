@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:31:52.084Z",
+ "updatedAt": "2026-12-22T21:12:32.554Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1675,6 +1675,22 @@
     "isi": {
      "id": "Event Bonus Weekend memberikan bonus 2x untuk reward Limited.",
      "en": "The 2x Bonus Weekend event applies to Limited rewards."
+    }
+   }
+  ],
+  "fbi-raid-defense": [
+   {
+    "id": "1583695440849977390",
+    "waktu": "2026-12-19T04:00:16.737Z",
+    "url": "https://www.roblox.com/events/6909760408473698947",
+    "jenis": "update",
+    "judul": {
+     "id": "5 STAR+: Extreme Difficulty, map, dan operators baru",
+     "en": "5 STAR+: new Extreme Difficulty, map and operators"
+    },
+    "isi": {
+     "id": "Isinya extreme difficulties baru, Defender/FBI Perks, unique guns baru, skins baru, operators baru, dan map baru.",
+     "en": "It brings new extreme difficulties, Defender/FBI Perks, new unique guns, new skins, new operators and a new map."
     }
    }
   ],
@@ -3413,6 +3429,54 @@
     "isi": {
      "id": "Detour II menambah misi baru dengan hadiah lebih banyak dan dua Abnormalities baru. Pemilik Detour Reward Bag tidak perlu membeli lagi, sedangkan banner Musicians of Bremen memberi rate up +500% untuk Musicians.",
      "en": "Detour II adds new missions with more rewards and two new Abnormalities. Owners of the Detour Reward Bag do not need to buy it again, and the Musicians of Bremen banner gives +500% rate up on Musicians."
+    }
+   }
+  ],
+  "project-souls": [
+   {
+    "id": "1585039397446321119",
+    "waktu": "2026-12-22T21:00:40.959Z",
+    "url": "https://www.roblox.com/events/9167642079107613452",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Event, UNBOUND PAPYRUS, dan RESET 3",
+     "en": "Christmas Event, UNBOUND PAPYRUS and RESET 3"
+    },
+    "isi": {
+     "id": "Update ini membawa CHRISTMAS EVENT, UNBOUND PAPYRUS, RESET 3, dan UI REWORK.",
+     "en": "The update brings the CHRISTMAS EVENT, UNBOUND PAPYRUS, RESET 3 and a UI REWORK."
+    }
+   }
+  ],
+  "protect-the-house-from-monsters": [
+   {
+    "id": "1584999181578198300",
+    "waktu": "2026-12-22T18:20:52.749Z",
+    "url": "https://www.roblox.com/events/5278916337322820253",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "judul": {
+     "id": "Boss Fight di Winter Event 2026 berhadiah turret baru",
+     "en": "Winter Event 2026 Boss Fight offers a new turret"
+    },
+    "isi": {
+     "id": "Kalahkan boss tahun ini untuk membuka reward eksklusif, termasuk sebuah turret baru.",
+     "en": "Defeat this year's boss to unlock exclusive rewards, including a brand-new turret."
+    }
+   },
+   {
+    "id": "1584999181578438132",
+    "waktu": "2026-12-22T18:20:52.749Z",
+    "url": "https://www.roblox.com/events/2853590086713475723",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "judul": {
+     "id": "Ticket World hadir selama Winter Event 2026",
+     "en": "Ticket World arrives for Winter Event 2026"
+    },
+    "isi": {
+     "id": "Map baru yang terinspirasi dari World 1 ini hanya tersedia selama event. Mainkan untuk mendapat lebih banyak stars dan mengumpulkan Boss Tickets.",
+     "en": "This new map inspired by World 1 is available only during the event. Play it to earn more stars and collect Boss Tickets."
     }
    }
   ],
@@ -5390,7 +5454,6 @@
   "1583906982787046869": "fee10be91e81",
   "1583499178624460522": "1a2fe98eec67",
   "1583936972572338702": "ecf6c83201e7",
-  "1581777937651613753": "5dff7fae8389",
   "1583559655752856643": "1f9041bd2354",
   "1583921919932810987": "0c9f330ba296",
   "1583937050896977271": "f9a5455edf9d",
@@ -5474,7 +5537,6 @@
   "1583650262739408635": "b256135948bf",
   "1583989968928932975": "40a39454f7ff",
   "1583877846421007257": "46c59ac4a357",
-  "1581779048274146948": "a15d4fa020e4",
   "1583650140504352570": "4afa1c7d828f",
   "1582902847060709906": "003fe7786fae",
   "1582668605030692806": "34357600e763",
@@ -5881,7 +5943,11 @@
   "1585025579630982155": "03271203bad1",
   "1583937089609813056": "48e63f14a656",
   "1585024160609491241": "a84b3cc5195f",
-  "1585030281403043871": "9665784ec52a"
+  "1585030281403043871": "9665784ec52a",
+  "1584999181578198300": "fde8a35df1a6",
+  "1584999181578438132": "50083188316f",
+  "1583695440849977390": "e729b6f8e017",
+  "1585039397446321119": "3196418977d3"
  },
  "ditahan": []
 }

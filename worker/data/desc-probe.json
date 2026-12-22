@@ -9915,7 +9915,7 @@
   "shake": {
    "tulis": "shake",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-16",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "feeling": {
@@ -46413,7 +46413,7 @@
   "shake": {
    "tulis": "shake",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-16",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "white": {
@@ -52571,7 +52571,7 @@
   "shake": {
    "tulis": "Shake",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-23",
+   "terakhir": "2026-12-22",
    "awal": true
   },
   "apples": {
@@ -115450,6 +115450,28 @@
   "doomsday": {
    "tulis": "Doomsday",
    "pertama": 1797970415183,
+   "terakhir": "2026-12-22"
+  }
+ },
+ "fbi-raid-defense": {
+  "barricade": {
+   "tulis": "Barricade",
+   "pertama": 1797973907903,
+   "terakhir": "2026-12-22"
+  },
+  "operators": {
+   "tulis": "operators",
+   "pertama": 1797973907903,
+   "terakhir": "2026-12-22"
+  },
+  "utility": {
+   "tulis": "Utility",
+   "pertama": 1797973907903,
+   "terakhir": "2026-12-22"
+  },
+  "lean": {
+   "tulis": "Lean",
+   "pertama": 1797973907903,
    "terakhir": "2026-12-22"
   }
  }
