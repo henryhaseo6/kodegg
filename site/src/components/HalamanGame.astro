@@ -236,7 +236,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                   <table><tbody>{a.baris.map((b) => <tr><th scope="row">{b.nama[lang] ?? b.nama}</th><td>
                     {b[lang]}
                     {b.warna && <ul class="hg-warna">{b.warna.map(([n, rgb]) => <li><span style={`background:rgb(${rgb})`}></span>{n}{" "}<code>{rgb.replaceAll(",", ", ")}</code></li>)}</ul>}
-                    {b.ubah && <span class="hg-ubah">{id ? "Diperbarui" : "Updated"} {tgl(b.ubah.waktu)}{b.ubah.url && <>{", "}<a href={b.ubah.url} target="_blank" rel="noopener nofollow">{id ? "pengumuman resmi" : "official announcement"}</a></>}</span>}
+                    {b.ubah && <span class="hg-ubah">{id ? "Diperbarui" : "Updated"} {tgl(b.ubah.waktu)}{b.ubah.url && <>{", "}<a href={b.ubah.url} target="_blank" rel="noopener nofollow">{b.ubah.halaman ? (id ? "sumbernya" : "source") : id ? "pengumuman resmi" : "official announcement"}</a></>}</span>}
                   </td></tr>)}</tbody></table>
                 </section>
               ))}

@@ -11,6 +11,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { GAMES, PENSIUN_IDS } from "./src/games.mjs";
+import { pantauGagal } from "./src/pantau-halaman.mjs";
 import { gameBeku, rencanaAlarm, situsGagal, LABEL, JUDUL } from "./src/alarm-beku.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -40,7 +41,9 @@ async function main() {
   const codes = JSON.parse(await readFile(resolve(DATA, "codes.json"), "utf8"));
   const nama = Object.fromEntries(Object.entries(GAMES).map(([id, g]) => [id, g.name]));
   const situs = await readFile(resolve(DATA, "situs-resmi.json"), "utf8").then((x) => JSON.parse(x).situs, () => ({}));
-  const beku = [...gameBeku(codes, { pensiun: PENSIUN_IDS, nama }), ...situsGagal(situs, { nama: { ...nama, "voxel-wars": "Voxel Wars" } })];
+  // Wiki & dokumen dicek sehari sekali, jadi baru dilaporkan sesudah gagal beberapa hari berturut-turut.
+  const pantau = pantauGagal((await readFile(resolve(DATA, "pantau-halaman.json"), "utf8").then(JSON.parse, () => ({}))).sumber, nama), namaPantau = Object.fromEntries(Object.entries(pantau).map(([k, s]) => [k, s.nama]));
+  const beku = [...gameBeku(codes, { pensiun: PENSIUN_IDS, nama }), ...situsGagal(situs, { nama: { ...nama, "voxel-wars": "Voxel Wars", adoptme: "Adopt Me!" } }), ...situsGagal(pantau, { minJam: 72, nama: namaPantau })];
   console.log(`alarm-beku: ${beku.length} game beku ≥48 jam${beku.length ? ` — ${beku.map((g) => `${g.game} ${g.jam}j`).join(", ")}` : ""}`);
 
   const opsi = {

@@ -184,7 +184,7 @@ export function isiElemen(html, pola) {
   for (let dalam = 1, t; (t = re.exec(html)); ) if (!(dalam += t[1] ? -1 : 1)) return html.slice(mulai, t.index);
   return html.slice(mulai);
 }
-const barisTeks = (h) => urai(h.replace(/<(script|style|template)\b[\s\S]*?<\/\1>/gi, "").replace(/<li\b[^>]*>/gi, "\n- ").replace(/<br\s*\/?>|<\/?(?:h[1-6]|li|ul|ol|p|div|section|article|tr|table)\b[^>]*>/gi, "\n").replace(/<\/t[dh]>/gi, " | ").replace(/<[^>]+>/g, ""))
+export const barisTeks = (h) => urai(h.replace(/<(script|style|template)\b[\s\S]*?<\/\1>/gi, "").replace(/<li\b[^>]*>/gi, "\n- ").replace(/<br\s*\/?>|<\/?(?:h[1-6]|li|ul|ol|p|div|section|article|tr|table)\b[^>]*>/gi, "\n").replace(/<\/t[dh]>/gi, " | ").replace(/<[^>]+>/g, ""))
   .split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean).join("\n");
 const artikel = (judul, isi, o = {}) => { const teks = barisTeks(isi ?? ""); return judul && teks ? { teks: `${polos(judul)}\n${teks}`, ...o } : null; };
 const detik = (x) => new Date(Number(x) * 1000).toISOString();
@@ -210,6 +210,22 @@ export const SITUS = {
     isi: (html) => artikel(/<h1\b[^>]*>([\s\S]*?)<\/h1>/.exec(html)?.[1], isiElemen(html, /<div\b[^>]*class="prose"[^>]*>/)),
     wiki: ["/id/wiki/rafts/", "/id/wiki/plants/"],
     fakta: faktaHagame,
+  },
+  adoptme: {
+    platform: "roblox",
+    nama: "playadopt.me",
+    asal: "https://www.playadopt.me", // robots.txt: semua boleh
+    tiapJam: 6,
+    berita: ["/news"],
+    // Daftarnya tak bertanggal: yang muncul sesudah bot memantau memakai waktu ditemukan, dan tanggal
+    // "Published" di artikelnya menahan artikel lama yang masuk daftar lagi.
+    daftar: (html) => [...html.matchAll(/href="(\/news\/([a-z0-9-]+))"/g)].map((m) => ({ kunci: m[2], path: m[1] })),
+    isi(html) {
+      const h = utama(html).replace(/<noscript\b[\s\S]*?<\/noscript>/gi, ""), terbit = Date.parse(`${/Published:(?:\s|<[^>]+>)*([A-Z][a-z]{2}, [A-Z][a-z]{2} \d{2}, \d{4})/.exec(h)?.[1]} UTC`);
+      const a = artikel(/<h1\b[^>]*>([\s\S]*?)<\/h1>/.exec(h)?.[1], h.slice(h.search(/Published:/)));
+      return a && terbit ? { ...a, terbit } : null;
+    },
+    bolehKosong: true, // sebagian artikel lama tak punya isi untuk pembaca tanpa JavaScript
   },
   nikki: {
     platform: "mobile",
@@ -269,7 +285,7 @@ export async function bacaSitus(lama, { catatan = {}, poinCatatan = () => [], su
     const terbit = (kunci, { waktu = null, tanggal = null }) => {
       if (kini.terbit[kunci]) return kini.terbit[kunci];
       const tengah = Date.parse(`${tanggal}T12:00:00Z`);
-      const t = waktu ? Date.parse(waktu) : dulu && Math.abs(now - tengah) <= 2 * HARI ? now : Math.min(now, tengah);
+      const t = !waktu && !tanggal ? (dulu ? now : now - (UMUR_HARI + 1) * HARI) : waktu ? Date.parse(waktu) : dulu && Math.abs(now - tengah) <= 2 * HARI ? now : Math.min(now, tengah);
       return (kini.terbit[kunci] = new Date(t).toISOString());
     };
     const kirim = (kunci, waktu, path, teks) => {
@@ -290,7 +306,7 @@ export async function bacaSitus(lama, { catatan = {}, poinCatatan = () => [], su
         for (const x of daftar) kirim(x.versi, terbit(x.versi, x), x.url ?? s.patch, x.teks);
         adaBaru = baru.length > 0;
       } else {
-        const muda = (t) => now - Date.parse(t) <= UMUR_HARI * HARI;
+        const muda = (t) => now - new Date(t).getTime() <= UMUR_HARI * HARI;
         let daftar = [];
         if (s.nomor) {
           const n = (kini.nomor ??= { maks: s.nomor.mulai, kosong: [] });
@@ -306,6 +322,8 @@ export async function bacaSitus(lama, { catatan = {}, poinCatatan = () => [], su
           const kenal = kini.terbit[x.kunci] ?? (s.nomor ? null : terbit(x.kunci, x));
           if (kenal && (!muda(kenal) || sudah(idSitus(`${game}:${x.kunci}`, kenal), game, kenal))) continue;
           const a = s.isi(await buka(x.path));
+          if (!a && s.bolehKosong) { log.push(`${s.nama}: ${x.path} kosong, dilewati`); continue; }
+          if (a?.terbit && !muda(a.terbit)) { kini.terbit[x.kunci] = new Date(a.terbit).toISOString(); continue; }
           if (!a) {
             if (!s.nomor) throw new Error(`${x.path}: isinya tak terbaca, bentuk halamannya mungkin berubah`);
             kosong.push(Number(x.kunci));

@@ -29,7 +29,7 @@ export function terapkanUbah(c, ubah) {
   let terakhir = null;
   for (const u of tayang) {
     const [jenis, judul, nama] = u.kunci, tabel = hasil.angka?.find((a) => a.judul.en === judul);
-    const sumber = { waktu: u.waktu, ...(u.url ? { url: u.url } : {}) };
+    const sumber = { waktu: u.waktu, ...(u.url ? { url: u.url } : {}), ...(u.halaman ? { halaman: true } : {}) }; // halaman = wiki/dokumen, bukan pengumuman
     if (jenis === "baris") {
       const i = tabel?.baris.findIndex((b) => (b.nama.en ?? b.nama) === nama && b.id === u.lama.id && b.en === u.lama.en) ?? -1;
       if (i < 0) continue;

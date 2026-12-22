@@ -136,7 +136,7 @@ const MAKS_RINCIAN = 25;
 /** Angka wiki resmi yang berubah (src/situs-resmi.mjs): satu bagian wiki = satu poin berisi daftar. */
 const bagianWiki = (t, p) => [
   `### ${aman(p.bagian)}`,
-  `- **${p.jenis === "tambahan" ? "Yang baru" : "Yang berubah"} di situs resmi** ([${aman(t.situs)}](${t.url}), ${jam(t.waktu)}):`,
+  `- **${p.jenis === "tambahan" ? "Yang baru" : "Yang berubah"} di ${p.no === "halaman:baru" ? "wikinya" : "situs resmi"}** ([${aman(t.situs)}](${t.url}), ${jam(t.waktu)}):`,
   ...p.rincian.slice(0, MAKS_RINCIAN).map((r) => `  - ${aman(r)}`),
   ...(p.rincian.length > MAKS_RINCIAN ? [`  - dan ${p.rincian.length - MAKS_RINCIAN} lagi`] : []),
   ...(p.catatan?.length ? [`- **Bagian catatan yang kena:** ${p.catatan.map(aman).join(", ")}`] : []),
@@ -148,7 +148,7 @@ const bagianTemuan = (t) => [
   ...t.poin.flatMap((p) => p.rincian ? bagianWiki(t, p) : [
     `### ${aman(p.bagian)}`,
     `- **${p.jenis === "tambahan" ? "Yang kurang" : "Yang berubah"}:** ${aman(p.alasan)}`,
-    `- **Kata developer:** "${aman(p.kutipan)}" (${t.url ? `[lihat di ${/^https:\/\/discord\.com\//.test(t.url) ? "Discord" : "situs resmi"}](${t.url}), ` : ""}${jam(t.waktu)})`,
+    `- **${t.halaman ? `Tertulis di "${aman(t.halaman.judul)}" (${aman(t.halaman.sumber)}, bukan pengumuman developer)` : "Kata developer"}:** "${aman(p.kutipan)}" (${t.url ? `[lihat di ${/^https:\/\/discord\.com\//.test(t.url) ? "Discord" : t.halaman ? "halamannya" : "situs resmi"}](${t.url}), ` : ""}${jam(t.waktu)})`,
     `- **Tertulis di catatan:** ${aman(potong(p.teks, 320))}`,
     "",
   ]),
@@ -174,7 +174,7 @@ export function rencanaBasi(temuan, issues, game, { mention = null, runUrl = nul
     } else if (baru.length) {
       out.push({ aksi: "buka", game: id, title: `[CATATAN] ${g.nama}: ${n} bagian kayaknya udah nggak cocok`, body: [
         penandaGame(id),
-        `Ada pengumuman resmi baru yang kayaknya bikin catatan **${g.nama}** di situs nggak cocok lagi. Catatannya belum diubah.`,
+        `${baru.every((t) => t.halaman || t.situs) ? "Ada halaman di luar Discord yang berubah, dan itu" : "Ada pengumuman resmi baru yang"} kayaknya bikin catatan **${g.nama}** di situs nggak cocok lagi. Catatannya belum diubah.`,
         ...(g.url ? ["", `Halaman: ${g.url}`] : []),
         "", baru.map(bagianTemuan).join("\n"),
         `**Kalau memang berubah:** bilang ke Claude "benerin catatan ${g.nama}". Issue ini ketutup sendiri setelah catatannya diperbarui.`,

@@ -143,7 +143,7 @@ export function isiIssue(beku, { mention = null, runUrl = null } = {}) {
       ...situs.map((g) => `| ${g.nama} | ${tgl(g.sejak)} | ${g.galat.replace(/[|\n]/g, " ")} |`),
       "",
       "Update dan perubahan angka dari situs ini tak masuk selama belum terbaca. Kode redeem tak terpengaruh. " +
-        "Kalau galatnya \"bentuk halamannya mungkin berubah\", pembacanya di `worker/src/situs-resmi.mjs` perlu disesuaikan.",
+        "Kalau galatnya \"bentuk halamannya mungkin berubah\", pembacanya di `worker/src/situs-resmi.mjs` (wiki dan dokumen: `worker/src/pantau-halaman.mjs`) perlu disesuaikan. Dokumen yang HTTP 401 atau 404 sudah ditutup pembuatnya: tautannya di catatan perlu dilepas.",
       "",
     );
   }

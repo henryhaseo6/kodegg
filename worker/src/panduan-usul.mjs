@@ -126,8 +126,9 @@ export async function usulkan(client, { model, effort = "medium", game, nama, ca
       sudah.add(u.no);
       const c = periksaUsul(u, poin, x.teks);
       if (!c.ok) { r.ditolak.push(`${game} ${c.alasan}`); continue; }
-      const kurang = kurangJelas(c.usul, x.teks);
-      r.usul.push({ ...c.usul, game, pesan: x.id, waktu: x.waktu, url: x.url ?? null, status: kurang ? "menunggu" : "tayang", ...(kurang ? { kurang } : {}) });
+      // Wiki dan dokumen bisa diedit siapa saja: tak pernah tayang tanpa disetujui.
+      const kurang = x.halaman ? `sumbernya ${x.halaman.sumber}, bukan pengumuman developer` : kurangJelas(c.usul, x.teks);
+      r.usul.push({ ...c.usul, game, pesan: x.id, ...(x.halaman ? { halaman: x.halaman } : {}), waktu: x.waktu, url: x.url ?? null, status: kurang ? "menunggu" : "tayang", ...(kurang ? { kurang } : {}) });
     }
   }
   return r;
