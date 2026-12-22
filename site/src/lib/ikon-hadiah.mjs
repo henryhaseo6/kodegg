@@ -8,7 +8,7 @@ let peta;
 const muat = () => (peta ??= (() => { try { return JSON.parse(readFileSync(resolve(process.cwd(), "src/data/ikon-hadiah.json"), "utf8")); } catch { return {}; } })());
 
 /** "Clear Drop ×30" → "Clear Drop"; "Jar of Picrasma Candy (Limited Time) x1" → "Jar of Picrasma Candy". Murni. */
-export const namaItem = (s) => s.replace(/\s*(?:[×x*]\s?[\d.,]+[kKmM]?$|\(\s*(?:Limited Time|Time-limited)\s*\))/gi, "").replace(/\s*[×x*]\s?[\d.,]+$/i, "").trim();
+export const namaItem = (s) => s.replace(/\s*(?:[×x*]\s?[\d.,]+[kKmM]?$|\(\s*(?:Limited Time|Time-limited|\d+\s?H)\s*\))/gi, "").replace(/\s*[×x*]\s?[\d.,]+$/i, "").trim();
 
 /** Pecah teks hadiah jadi potongan yang kalau disambung lagi sama persis dengan aslinya. Murni. */
 export const pecahHadiah = (reward) => (reward ?? "").split(/(\s*·\s*|,\s+(?=[A-Z]))/).map((teks, i) => ({ teks, pemisah: i % 2 === 1 }));

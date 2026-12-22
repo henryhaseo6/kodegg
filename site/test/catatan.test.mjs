@@ -672,3 +672,35 @@ test("Ability Craft: HYPE26 dari Discord resmi, jumlah ability cocok dengan hitu
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]);
 });
+
+test("NIKKE: kode livestream sejak 3rd Anniversary cocok dengan Discord resminya, karakter dan banner konsisten, gambar lengkap", async () => {
+  const { existsSync, readdirSync } = await import("node:fs"), { RIWAYAT_NIKKE } = await import("../../worker/src/riwayat-nikke.mjs");
+  const { BANNER, K, NAMA, potret } = await import("../src/catatan/nikke-karakter.mjs");
+  const c = catatanGame("gov"), semua = [...c.terjadwal, ...c.update];
+  const resmi = RIWAYAT_NIKKE.filter((p) => p.waktu >= "2025-10-25").flatMap((p) => p.kode.map((k) => k.code));
+  assert.deepEqual(semua.flatMap((u) => u.kode).sort(), resmi.sort(), "tiap kode resmi tepat sekali");
+  assert.equal(NAMA.length, 210);
+  assert.equal(new Set(NAMA).size, 210);
+  for (const l of ["id", "en"]) assert.match(c.karakter.ket[l], /\b210\b/);
+  for (const r of K) assert.ok(["SSR", "SR", "R"].includes(r[1]) && ["Fire", "Water", "Wind", "Electric", "Iron"].includes(r[2]) && /^(1|2|3|All)$/.test(r[4]) && /^20\d\d-\d\d-\d\d$/.test(r[8]), r[0]);
+  // Banner: Nikkenya dikenal, terbaru dulu per versi, dan banner pertama mulai di hari rilisnya.
+  for (const [n, , a, b, j] of BANNER) {
+    const hari = (Date.parse(b) - Date.parse(a)) / 864e5;
+    assert.ok(NAMA.includes(n) && hari >= 12 && hari <= 29, n);
+    if (j === "baru") assert.equal(K.find((r) => r[0] === n)[8], a, n);
+  }
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of x.data[l]) assert.ok(r.length === x.kolom[l].length && r.every((v) => v && !/undefined|NaN/.test(v)), `${x.judul.en}: ${r[0]}`);
+  // Potret semua kecuali karakter kolaborasi, dan tak ada berkas yatim.
+  const p = NAMA.map(potret).filter(Boolean), ada = (d) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).sort();
+  assert.deepEqual(p.map((x) => x.split("/").pop()).sort(), ada("nikke-karakter"));
+  assert.equal(p.length, 210 - K.filter((r) => r[6] === "Abnormal").length);
+  assert.deepEqual(semua.flatMap((u) => (u.gambar ? [u.gambar.src, u.gambar.besar] : [])).map((x) => x.split("/").pop()).sort(), ada("nikke"));
+  for (const b of [c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of semua) {
+    assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]);
+    assert.equal(u.rincian.id.length, u.rincian.en.length, u.id[0]);
+    u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+  }
+  for (const t of c.angka.filter((t) => t.judul.en !== "Current version schedule")) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+});

@@ -476,7 +476,7 @@ const WIKI_CONFIGS = {
 export const WIKI_IDS = Object.keys(WIKI_CONFIGS);
 /** Alamat wiki satu game, untuk site/scripts/ambil-ikon-hadiah.mjs. */
 // Wiki yang tak punya halaman kode, jadi cuma dipakai untuk ikonnya.
-const WIKI_IKON = { nte: "neverness-to-everness.fandom.com" };
+const WIKI_IKON = { nte: "neverness-to-everness.fandom.com", gov: "nikke-goddess-of-victory-international.fandom.com" };
 export const hostWiki = (game) => WIKI_CONFIGS[game]?.host ?? WIKI_IKON[game] ?? null;
 
 /**

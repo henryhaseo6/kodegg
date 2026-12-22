@@ -11,6 +11,7 @@ import sharp from "sharp";
 import { namaItem, pecahHadiah } from "../src/lib/ikon-hadiah.mjs";
 import { buangSalahCatat } from "../../worker/src/salah-catat.mjs";
 import { hostWiki } from "../../worker/src/sources/wiki.mjs";
+import { pesanManual } from "../../worker/src/pengumuman-manual.mjs";
 
 const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = join(SITUS, "src/data/ikon-hadiah.json");
 const H = { "User-Agent": "KodeGGBot/1.0 (+https://kodegg.com)" };
@@ -21,7 +22,7 @@ const slug = (n) => n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,
 for (const game of process.argv.slice(2)) {
   const host = hostWiki(game);
   if (!host) { console.log(`${game}: tak ada wiki-nya`); continue; }
-  const item = [...new Set(buangSalahCatat([...kode.active, ...kode.archive]).filter((c) => c.game === game && c.reward).flatMap((c) => pecahHadiah(c.reward).filter((x) => !x.pemisah).map((x) => namaItem(x.teks))))].filter((n) => n && n.length < 60 && !/[|#<>[\]{}]|^\d/.test(n)).sort();
+  const item = [...new Set(buangSalahCatat([...kode.active, ...kode.archive, ...pesanManual().flatMap((p) => p.kode.map((k) => ({ ...k, game: p.game })))]).filter((c) => c.game === game && c.reward).flatMap((c) => pecahHadiah(c.reward).filter((x) => !x.pemisah).map((x) => namaItem(x.teks))))].filter((n) => n && n.length < 60 && !/[|#<>[\]{}]|^\d/.test(n)).sort();
   const D = join(SITUS, "public/assets/item", game), ada = {}, kurang = [];
   mkdirSync(D, { recursive: true });
   const POLA = [(n) => `File:Item ${n}.png`, (n) => `File:${n}.png`, (n) => `File:${n} Icon.png`, (n) => `File:Icon ${n}.png`,
