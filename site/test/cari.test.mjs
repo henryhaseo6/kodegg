@@ -140,3 +140,43 @@ test("cariKode: persis dulu, aktif di atas arsip, awalan ≥5 huruf", () => {
   assert.deepEqual(cariKode(list, "gens").length, 0); // 4 huruf: hanya persis
   assert.deepEqual(cariKode(list, "abc"), []);
 });
+
+// Judul yang benar-benar diketik pengunjung dan dulu kosong (penghitung anonim, 16–22 Des 2026).
+const RBX = [
+  { n: "TR Legacy", d: "Warisan TR", c: 5, p: 3000 },
+  { n: "Build A Plane", d: "Bangun Pesawat", c: 2, p: 2000 },
+  { n: "Catch a Plane!", d: "Tangkap Pesawat!", c: 1, p: 500 },
+  { n: "Drill to Earth’s Core", d: "Bor ke Inti Bumi", c: 1, p: 100 },
+  { n: "Roblox Is Unbreakable", c: 3, p: 800 },
+  { n: "Rivals", d: "Lawan", c: 1, p: 90000 },
+  { n: "Grow a Garden", d: "Tumbuhkan Kebun", c: 8, p: 900000 },
+].map(siapkanGame);
+
+test("judul Indonesia dari Roblox ikut dicocokkan, termasuk salah ketik", () => {
+  for (const [q, n] of [
+    ["warisan tr", "TR Legacy"],
+    ["bangun pesawat", "Build A Plane"],
+    ["bagun pesawat", "Build A Plane"],
+    ["bor ke", "Drill to Earth’s Core"],
+    ["kebun", "Grow a Garden"],
+  ]) assert.equal(cariGame(RBX, q)[0]?.g.n, n, q);
+  assert.equal(cariGame(RBX, "warisan tr")[0].d, "Warisan TR"); // ditampilkan di bawah namanya
+  assert.equal(cariGame(RBX, "warisan tr")[0].s, 100);
+});
+
+test("nama asli tetap diutamakan: judul Indonesia tak ditampilkan bila nama aslinya cocok", () => {
+  const [h] = cariGame(RBX, "tr legacy");
+  assert.equal(h.g.n, "TR Legacy");
+  assert.equal(h.d, "");
+  assert.equal(cariGame(RBX, "tr")[0].d, "");
+  const war = [{ n: "King Legacy", d: "Warisan Raja", c: 9, p: 50000 }, { n: "War Tycoon", c: 9, p: 20000 }].map(siapkanGame);
+  assert.deepEqual(cariGame(war, "war").map((x) => x.g.n), ["War Tycoon", "King Legacy"]);
+  assert.equal(cariGame(war, "warisan raja")[0].g.n, "King Legacy");
+});
+
+test("kata pengantar dilepas hanya bila kueri utuhnya kosong", () => {
+  assert.equal(cariGame(RBX, "roblox bangun pesawat")[0]?.g.n, "Build A Plane");
+  assert.equal(cariGame(RBX, "kode tr legacy")[0]?.g.n, "TR Legacy");
+  assert.deepEqual(cariGame(RBX, "roblox").map((h) => h.g.n), ["Roblox Is Unbreakable"]);
+  assert.deepEqual(cariGame(GAMES, "kode redem roblox"), []);
+});

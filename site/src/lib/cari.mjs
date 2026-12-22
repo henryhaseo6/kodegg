@@ -99,15 +99,22 @@ export function kueri(s) {
   return { n, k: kata(n), r: n.replace(/ /g, "") };
 }
 
-/** Siapkan entri game {n: nama, a?: alias[], c?: kode aktif, p?: pemain}. */
+const bentuk = (s) => {
+  const n = norm(s);
+  return { _n: n, _k: kata(n), _r: n.replace(/ /g, "") };
+};
+
+/**
+ * Siapkan entri game {n: nama, d?: judul Indonesia dari Roblox, a?: alias[], c?: kode aktif,
+ * p?: pemain}. Pemain Indonesia melihat "Warisan TR" di Roblox, bukan "TR Legacy", jadi itu yang
+ * diketik (penghitung anonim, Des 2026) — lihat worker/src/nama-id.mjs.
+ */
 export function siapkanGame(g) {
-  const n = norm(g.n);
   return {
     ...g,
-    _n: n,
-    _k: kata(n),
-    _r: n.replace(/ /g, ""),
+    ...bentuk(g.n),
     _a: [...new Set([...(g.a ?? []).map(rapat), ...inisial(g.n)])],
+    _d: g.d ? bentuk(g.d) : null,
   };
 }
 
@@ -117,9 +124,13 @@ export function siapkanGame(g) {
  *  30–35 = hasil salah ketik (hanya dipakai bila tak ada yang cocok langsung).
  */
 export function skorGame(g, q) {
+  return Math.max(skorNama(g, q, g._a), g._d ? skorNama(g._d, q) : 0);
+}
+
+function skorNama(g, q, alias = []) {
   if (!q.r) return 0;
   if (g._n === q.n || g._r === q.r) return 100;
-  if (g._a.includes(q.r)) return 95;
+  if (alias.includes(q.r)) return 95;
   if (g._n.startsWith(q.n) || g._r.startsWith(q.r)) return 85;
   if (q.k.every((t) => g._k.some((w) => w.startsWith(t)))) return 70;
   // Potongan di tengah nama rapat ("earthscore"). Minimal 5 huruf: potongan
@@ -139,8 +150,13 @@ export function skorGame(g, q) {
 // dulu. Bonus maks 15 — tak pernah melompati selisih antar-tingkat skor.
 const bonus = (g) => (g.c > 0 ? 0 : -12) + Math.min(15, Math.log10((g.p || 0) + 1) * 2.5);
 
+// Kata pengantar yang sering ikut diketik ("roblox bangun pesawat", "kode warisan tr"). Dilepas
+// HANYA bila kueri utuhnya kosong: "Roblox Is Unbreakable" dan sejenisnya nama game sungguhan.
+const PENGANTAR = new Set(["roblox", "kode", "code", "codes", "redeem", "redem"]);
+
 /**
- * Saring daftar game TERSIAP (siapkanGame) → [{g, s}] belum diurutkan.
+ * Saring daftar game TERSIAP (siapkanGame) → [{g, s, d}] belum diurutkan; d = judul Indonesia bila
+ * itulah yang cocok (ditampilkan supaya jelas kenapa "warisan tr" memunculkan TR Legacy).
  * Hasil salah ketik (<50) dibuang bila ada yang cocok langsung.
  */
 export function saringGame(list, input) {
@@ -148,17 +164,26 @@ export function saringGame(list, input) {
   if (!q.r) return [];
   let out = [];
   for (const g of list) {
-    const s = skorGame(g, q);
-    if (s) out.push({ g, s });
+    const s = skorNama(g, q, g._a);
+    const d = g._d ? skorNama(g._d, q) : 0;
+    if (s || d) out.push({ g, s: Math.max(s, d), d: d > s ? g.d : "" });
+  }
+  if (!out.length) {
+    const inti = q.k.filter((t) => !PENGANTAR.has(t));
+    return inti.length && inti.length < q.k.length ? saringGame(list, inti.join(" ")) : [];
   }
   if (out.some((h) => h.s >= 50)) out = out.filter((h) => h.s >= 50);
   return out;
 }
 
+// Cocok sebagian lewat judul Indonesia kalah dari cocok setingkat lewat nama asli: "war" → War
+// Tycoon, bukan King Legacy ("Warisan Raja"). Judul yang persis sama tidak dikurangi.
+const KALAH_ASLI = 14;
+
 /** Game paling relevan untuk dropdown: skor, lalu kode aktif & popularitas. */
 export function cariGame(list, input, n = 6) {
   return saringGame(list, input)
-    .map((h) => ({ ...h, v: h.s + bonus(h.g) }))
+    .map((h) => ({ ...h, v: h.s + bonus(h.g) - (h.d && h.s < 100 ? KALAH_ASLI : 0) }))
     .sort((a, b) => b.v - a.v || (b.g.c || 0) - (a.g.c || 0) || a.g.n.localeCompare(b.g.n))
     .slice(0, n);
 }

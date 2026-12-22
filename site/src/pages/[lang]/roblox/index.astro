@@ -250,7 +250,7 @@ function fmtPlayers(n) {
         return (
           `<a href="/${LANG}/roblox/${esc(g.s)}/" class="rb-row">` +
           `<span class="rb-rank">${String(i + 1).padStart(2, "0")}</span>` +
-          `<span class="rb-g"><span class="rb-ic"><img src="${esc(g.ic)}" alt="" width="30" height="30" loading="lazy" decoding="async"></span><span class="rb-name">${esc(g.n)}</span></span>` +
+          `<span class="rb-g"><span class="rb-ic"><img src="${esc(g.ic)}" alt="" width="30" height="30" loading="lazy" decoding="async"></span><span class="rb-name">${esc(g.n)}${state.q.trim() && g.cocok ? ` <small>${esc(g.cocok)}</small>` : ""}</span></span>` +
           `<span class="rb-pl"><i aria-hidden="true"></i><b>${fmtPlayers(g.p || 0)}</b> <span class="rb-pl-lb">${esc(L.playing)}</span></span>` +
           `<span class="rb-gen">${esc(gen)}</span>` +
           `<span class="rb-n${g.a ? "" : " zero"}">${g.a > 0 ? `${g.a} ${esc(L.codes)}` : esc(L.archive)}</span>` +
@@ -268,10 +268,11 @@ function fmtPlayers(n) {
         let shown = games.filter((g) => state.genre === "all" || g.gen.split(" ").includes(state.genre));
         if (qs && K) {
           const hits = K.saringGame(
-            shown.map((g) => (g._kg ??= Object.assign(K.siapkanGame({ n: g.n, c: g.a, p: g.p }), { el: g }))),
+            shown.map((g) => (g._kg ??= Object.assign(K.siapkanGame({ n: g.n, d: g.d, c: g.a, p: g.p }), { el: g }))),
             K.kueri(state.q),
           );
           skor = new Map(hits.map((h) => [h.g.el, h.s]));
+          for (const h of hits) h.g.el.cocok = h.d;
           shown = hits.map((h) => h.g.el);
         } else if (qs) shown = shown.filter((g) => g.n.toLowerCase().includes(qs));
         shown.sort((a, b) => {
@@ -333,7 +334,7 @@ function fmtPlayers(n) {
             return r.json();
           })
           .then((d) => {
-            games = (d.g || []).map(([s, id, n, gen, a, t, p, v]) => ({ s, ic: ICO.replace("{}", id || s), n, gen, a, t, p, v }));
+            games = (d.g || []).map(([s, id, n, gen, a, t, p, v, d]) => ({ s, ic: ICO.replace("{}", id || s), n, gen, a, t, p, v, d }));
             applySiap();
           })
           .catch(() => {

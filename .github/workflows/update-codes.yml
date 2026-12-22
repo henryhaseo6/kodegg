@@ -189,6 +189,7 @@ jobs:
           node worker/fetch-roblox.mjs || { echo "::warning::fetch-roblox GAGAL — data Roblox tidak diperbarui run ini"; echo "roblox gagal, lanjut"; }
           node worker/fetch-roblox-icons.mjs || echo "roblox icons gagal, lanjut"
           node worker/fetch-like.mjs || echo "jumlah like gagal, lanjut"
+          node worker/fetch-nama-id.mjs || echo "judul Indonesia gagal, lanjut"
 
       # KODE DARI DESKRIPSI GAME ROBLOX lewat Claude API (18 Des 2026), menggantikan jadwal
       # Claude Code di Mac pemilik situs. Hanya deskripsi yang BERUBAH sejak dibaca terakhir;
