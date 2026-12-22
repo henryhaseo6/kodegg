@@ -115,6 +115,9 @@ test("artikel dari daftar: isi elemen bersarang utuh, tanggal tanpa jam, kode ba
   assert.equal(r.pesan.length, 1, JSON.stringify(r.log));
   assert.equal(r.pesan[0].teks, "Version 1.7 & codes\nRedeem code: NTEXMAS26\nMaintenance ends soon.");
   assert.ok(!catat.includes("/en/article/news/gamenews/20261101/8.html"), "artikel tua tak dibuka");
+  // Fitur baru NTE ditulis di ujung catatan update-nya (1.6: 13.897 huruf), jadi tak boleh terpotong di 9.000.
+  const [{ p }] = r.pesan, panjang = pilihCalon([{ p, teks: `${"Patch notes. ".repeat(1000)}Max number of team slots raised to 15.` }], {}, NOW);
+  assert.match(panjang[0].teks, /team slots raised to 15\.$/);
   const n = kodeNyasar(r.pesan.map((x) => x.p), new Map(), { now: Date.parse(r.pesan[0].p.waktu) });
   assert.deepEqual(n.map((x) => [x.situs, x.server, x.ragu[0].code, x.ragu[0].alasan]), [[true, "nte.perfectworld.com", "NTEXMAS26", "tertulis di artikel situs resmi, belum ada di daftar kode kita"]]);
   assert.deepEqual(kodeNyasar(r.pesan.map((x) => x.p), new Map([["nte", new Map([["ntexmas26", "aktif"]])]]), { now: NOW }), []);

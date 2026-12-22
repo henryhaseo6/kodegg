@@ -256,6 +256,7 @@ export const SITUS = {
     nama: "nte.perfectworld.com",
     asal: "https://nte.perfectworld.com",
     tiapJam: 3,
+    teksMaks: 14_000, // catatan update 1.6: 13.897 huruf, fitur barunya ada di sepertiga terakhir
     berita: ["/en/article/news/gamenews/index.html", "/en/article/news/gamebroad/index.html", "/en/article/news/gameevent/index.html"],
     daftar: (html) => [...html.matchAll(/href="(\/en\/article\/news\/\w+\/(\d{4})(\d{2})(\d{2})\/(\d+)\.html)"/g)].map((m) => ({ kunci: m[5], path: m[1], tanggal: `${m[2]}-${m[3]}-${m[4]}` })),
     isi: (html) => artikel(isiElemen(html, /<h1\b[^>]*articleTitle[^>]*>/), isiElemen(html, /<div\b[^>]*class="articleContent"[^>]*>/)),
