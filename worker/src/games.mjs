@@ -57,7 +57,7 @@ export const GAMES = {
   hi3: {
     name: "Honkai Impact 3rd",
     isHoyo: true,
-    redeemUrl: "https://honkaiimpact3.hoyoverse.com/gift",
+    redeemUrl: null,
     genres: ["action", "rpg", "gacha"],
     appleId: "com.miHoYo.bh3global",
     androidId: "com.miHoYo.bh3global",
@@ -66,7 +66,7 @@ export const GAMES = {
   tot: {
     name: "Tears of Themis",
     isHoyo: true, // seria mendukung key "tot"
-    redeemUrl: "https://tot.hoyoverse.com/gift",
+    redeemUrl: "https://tot.hoyoverse.com/gift/",
     genres: ["otome", "gacha"],
     appleId: "com.miHoYo.tot.glb",
     androidId: "com.miHoYo.tot.glb",
@@ -76,7 +76,7 @@ export const GAMES = {
   wuwa: {
     name: "Wuthering Waves",
     codeSource: "wiki",
-    redeemUrl: "https://wutheringwaves.kurogames.com/",
+    redeemUrl: null,
     genres: ["rpg", "action", "gacha"],
     appleId: "com.kurogame.wutheringwaves.global",
     androidId: "com.kurogame.wutheringwaves.global",
@@ -94,7 +94,7 @@ export const GAMES = {
   afkj: {
     name: "AFK Journey",
     codeSource: "wiki",
-    redeemUrl: "https://www.afkjourney.com/gift-code",
+    redeemUrl: null,
     genres: ["idle", "rpg"],
     appleId: "com.farlightgames.igame.ios",
     androidId: "com.farlightgames.igame.gp",
@@ -105,7 +105,7 @@ export const GAMES = {
   nikki: {
     name: "Infinity Nikki",
     codeSource: "wiki",
-    redeemUrl: null,
+    redeemUrl: "https://infinitynikki.infoldgames.com/proj/redeem_code.html",
     genres: ["adventure", "gacha"],
     appleId: "com.infoldgames.infinitynikkien",
     androidId: "com.infoldgames.infinitynikki",
@@ -115,7 +115,7 @@ export const GAMES = {
   e7: {
     name: "Epic Seven",
     codeSource: "redeemtracker",
-    redeemUrl: null, // redeem in-game (Menu → coupon)
+    redeemUrl: "https://epic7.onstove.com/en/coupon",
     genres: ["rpg", "gacha"],
     appleId: "com.stove.epic7.ios",
     androidId: "com.stove.epic7.google",
@@ -155,7 +155,7 @@ export const GAMES = {
     // Mencabut pensiun: hapus field ini + pasang balik slug di redeemtracker.mjs.
     pensiun: { sejak: "2026-08-26", alasan: "ditutup di balik login redeem-code-tracker" },
     codeSource: "redeemtracker",
-    redeemUrl: null,
+    redeemUrl: "https://diabloimmortalredeem.com/",
     genres: ["action", "rpg", "mmorpg"],
     appleId: "com.blizzard.diablo.immortal",
     androidId: "com.blizzard.diablo.immortal",
@@ -164,7 +164,7 @@ export const GAMES = {
   afka: {
     name: "AFK Arena",
     codeSource: "redeemtracker",
-    redeemUrl: null,
+    redeemUrl: "https://cdkey.lilith.com/afk-global",
     genres: ["idle", "rpg"],
     appleId: "com.lilithgame.hgames.ios",
     androidId: "com.lilithgame.hgame.gp",
@@ -184,7 +184,7 @@ export const GAMES = {
     // ke feed KodeGG (src/sources/discord-resmi.mjs) — pengumuman kuponnya
     // menyebut kode + "expires on <t:…>" sendiri, jadi ada sumber yang jujur lagi.
     codeSource: "redeemtracker",
-    redeemUrl: null,
+    redeemUrl: "https://coupon.kakaogames.com/guardiantales/en/",
     genres: ["action", "adventure", "rpg"],
     appleId: "com.kakaogames.gdts",
     androidId: "com.kakaogames.gdts",
@@ -193,7 +193,7 @@ export const GAMES = {
   mongil: {
     name: "Mongil: Star Dive",
     codeSource: "redeemtracker",
-    redeemUrl: null,
+    redeemUrl: "https://coupon.netmarble.com/monster2",
     genres: ["rpg", "gacha"],
     appleId: "com.netmarble.monster2",
     androidId: "com.netmarble.monster2",
@@ -211,7 +211,7 @@ export const GAMES = {
   sxs: {
     name: "Sword x Staff",
     codeSource: "redeemtracker",
-    redeemUrl: null,
+    redeemUrl: "https://webcp01.boltray.com/zjcs/act/202607/exch/?lang=en",
     genres: ["rpg", "idle", "strategy"],
     appleId: "com.zjcs.ios.us",
     androidId: "com.zjcs.android.us",
@@ -266,7 +266,7 @@ export const GAMES = {
     // resmi AFK Arena (label COMPANIONS) dan dari halaman editorial AFK Arena yang
     // menandai kodenya "(Companions)" — lihat petaPindahLabel (discord-resmi.mjs).
     codeSource: "discord",
-    redeemUrl: null,
+    redeemUrl: "https://cdkey.lilith.com/afk-global",
     genres: ["idle", "rpg", "gacha"],
     appleId: "com.lilithgame.hgames.ios",
     androidId: "com.lilithgame.hgame.gp",
@@ -296,7 +296,7 @@ export const GAMES = {
   starsail: {
     name: "Star Sailors",
     codeSource: "redeemtracker",
-    redeemUrl: null,
+    redeemUrl: "https://coupon.withhive.com/3167",
     genres: ["rpg", "gacha", "strategy"],
     appleId: "com.com2usholdings.starsailors.ios.apple.global.normal",
     androidId: "com.com2usholdings.starsailors.android.google.global.normal",
@@ -308,7 +308,7 @@ export const GAMES = {
   gov: {
     name: "Goddess of Victory: NIKKE",
     codeSource: "editorial",
-    redeemUrl: null, // redeem in-game (Settings → Other → coupon)
+    redeemUrl: "https://www.blablalink.com/cdk",
     genres: ["rpg", "action", "gacha"],
     appleId: "com.proximabeta.nikke",
     androidId: "com.proximabeta.nikke",
@@ -353,7 +353,7 @@ export const GAMES = {
     // berbeda (Global vs JP) → irisan 0. game.guide & pocketgamer sama-sama Global.
     name: "Blue Archive",
     codeSource: "editorial",
-    redeemUrl: null, // redeem in-game (Menu → Account → Coupon)
+    redeemUrl: "https://mcoupon.nexon.com/bluearchive",
     genres: ["rpg", "gacha"],
     appleId: "com.nexon.bluearchive",
     androidId: "com.nexon.bluearchive",

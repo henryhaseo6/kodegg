@@ -89,7 +89,6 @@ function shape(item) {
     name: displayName(item),
     icon: iconUrl(item.game),
     gameSlug: item.game ? gameSlug(item.game) : null,
-    redeemUrl: GAMES[item.game]?.redeemUrl ?? item.sourceUrl ?? null,
     search: searchIndex(item),
     // Sejak kapan sumbernya tak bisa ditarik (null = segar).
     staleSince: item.stale ? item.fetchedAt ?? null : null,

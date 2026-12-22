@@ -6,6 +6,7 @@
 //
 // Struktur tiap entri:
 //   web      : URL halaman redeem resmi, atau null (in-game only)
+//   isi      : true = halaman itu mengisi kolom kodenya sendiri dari ?code= (dicoba di browser 22 Des 2026)
 //   account  : nama akun untuk login di web ("HoYoverse"/"Bluepoch"/dst)
 //   req      : {id,en} syarat sebelum kode bisa dipakai, atau null
 //   note     : {id,en} catatan penting (iOS/case-sensitive), atau null
@@ -14,6 +15,7 @@
 export const REDEEM = {
   gi: {
     web: "https://genshin.hoyoverse.com/en/gift",
+    isi: true,
     account: "HoYoverse",
     req: { id: "Adventure Rank 10 ke atas", en: "Adventure Rank 10 or higher" },
     note: {
@@ -38,6 +40,7 @@ export const REDEEM = {
 
   hsr: {
     web: "https://hsr.hoyoverse.com/gift",
+    isi: true,
     account: "HoYoverse",
     req: {
       id: "Fitur Mail sudah terbuka (selesaikan misi awal “A Moment of Peace”)",
@@ -64,7 +67,8 @@ export const REDEEM = {
   },
 
   zzz: {
-    web: "https://zenless.hoyoverse.com/redemption/",
+    web: "https://zenless.hoyoverse.com/redemption",
+    isi: true,
     account: "HoYoverse",
     req: {
       id: "Inter-Knot Level 5 (selesaikan prolog untuk membuka Mailbox)",
@@ -100,6 +104,7 @@ export const REDEEM = {
 
   tot: {
     web: "https://tot.hoyoverse.com/gift/",
+    isi: true,
     account: "HoYoverse",
     req: {
       id: "Sudah membuat karakter & menautkan akun HoYoverse di User Center",
@@ -142,8 +147,8 @@ export const REDEEM = {
   },
 
   r1999: {
-    web: "https://re1999.bluepoch.com/en/gift",
-    account: "Bluepoch",
+    web: null, // halaman /en/gift lama sudah 404 (22 Des 2026) dan beranda resminya tak punya tautan tukar
+    account: null,
     req: { id: "Selesaikan tutorial awal untuk mencapai layar utama", en: "Finish the opening tutorial to reach the main screen" },
     note: { id: "Kode tidak case-sensitive.", en: "Codes are not case-sensitive." },
     ingame: {
@@ -212,13 +217,13 @@ export const REDEEM = {
     note: null,
     webSteps: {
       id: [
-        "Buka halaman kupon resmi (tombol di atas)",
+        "Buka halaman kupon resmi (tombolnya ada di halaman ini)",
         "Login akun STOVE, atau masukkan Membership Number + pilih server",
         "Masukkan kode kupon",
         "Klik Redeem — hadiah masuk ke in-game mail",
       ],
       en: [
-        "Open the official coupon page (button above)",
+        "Open the official coupon page (the button is on this page)",
         "Log in with STOVE, or enter your Membership Number + pick your server",
         "Enter the coupon code",
         "Click Redeem — rewards arrive in your in-game mail",
@@ -289,10 +294,24 @@ export const REDEEM = {
   },
 
   diablo: {
-    web: null, // situs .com yang beredar BUKAN domain Blizzard → andalkan in-game
+    web: "https://diabloimmortalredeem.com/", // resmi: diabloimmortal.com/redeem milik Blizzard mengarah ke sini (dicek 22 Des 2026)
     account: null,
     req: null,
-    note: { id: "Sebagian kode terkunci region. Cara paling andal lewat dalam game.", en: "Some codes are region-locked. The most reliable route is in-game." },
+    note: { id: "Sebagian kode terkunci region.", en: "Some codes are region-locked." },
+    webSteps: {
+      id: [
+        "Perbarui Diablo Immortal ke versi terbaru",
+        "Buka halaman redeem resmi (tombolnya ada di halaman ini)",
+        "Masukkan kode dan UID kamu (lihat di Settings dalam game), lalu pilih server",
+        "Klik Redeem Code — hadiah masuk ke in-game mail",
+      ],
+      en: [
+        "Update Diablo Immortal to the latest version",
+        "Open the official redeem page (the button is on this page)",
+        "Enter the code and your UID (found in the in-game Settings), then select your server",
+        "Click Redeem Code — the reward arrives via in-game mail",
+      ],
+    },
     ingame: {
       id: [
         "Buka Settings dari menu utama",
@@ -318,13 +337,13 @@ export const REDEEM = {
     note: { id: "Kode case-sensitive; spasi berlebih membatalkannya. Tombol redeem di dalam game sudah dihapus — pakai web.", en: "Codes are case-sensitive; an extra space invalidates them. The in-game redeem button was removed — use the web." },
     webSteps: {
       id: [
-        "Buka halaman resmi (tombol di atas)",
+        "Buka halaman resmi (tombolnya ada di halaman ini)",
         "Masukkan UID (lihat di avatar pojok kiri atas game)",
         "Buat Verification Code di dalam game (Settings), berlaku ~2 menit, lalu masukkan",
         "Tempel kode redeem, klik Redeem — hadiah ke Mailbox",
       ],
       en: [
-        "Open the official page (button above)",
+        "Open the official page (the button is on this page)",
         "Enter your UID (found on your avatar, top-left in-game)",
         "Generate a Verification Code in-game (Settings), valid ~2 min, then enter it",
         "Paste the redeem code and click Redeem — rewards go to your Mailbox",
@@ -345,6 +364,31 @@ export const REDEEM = {
       ],
     },
   },
+  // Halaman yang sama dengan AFK Arena, dari pengumuman resmi #gift-code (Thanksgiving 2026).
+  afkac: {
+    web: "https://cdkey.lilith.com/afk-global",
+    account: null,
+    req: null,
+    note: { id: "Kode Companions hanya berlaku di server Companions, bukan di AFK Arena Classic. Satu kali per UID.", en: "Companions codes only work on the Companions server, not in AFK Arena Classic. One redemption per UID." },
+    webSteps: {
+      id: [
+        "Lihat UID di avatar kamu di dalam game",
+        "Buka halaman Gift Redemption resmi (tombolnya ada di halaman ini)",
+        "Pilih server dan masukkan UID, juga Verification Code dari Settings kalau diminta",
+        "Tempel kodenya, lalu konfirmasi",
+      ],
+      en: [
+        "Find your UID on your in-game avatar",
+        "Open the official Gift Redemption page (the button is on this page)",
+        "Select your server and enter your UID, plus the Verification Code from Settings if asked",
+        "Paste the code, then confirm",
+      ],
+    },
+    ingame: {
+      id: ["Buka avatar kamu untuk melihat UID", "Lanjutkan penukaran di halaman web resmi"],
+      en: ["Open your avatar to see your UID", "Finish redeeming on the official web page"],
+    },
+  },
 
   gtales: {
     web: "https://coupon.kakaogames.com/guardiantales/en/",
@@ -353,13 +397,13 @@ export const REDEEM = {
     note: { id: "Tidak ada tanggal kedaluwarsa resmi — redeem secepatnya.", en: "No official expiry dates — redeem as soon as possible." },
     webSteps: {
       id: [
-        "Buka halaman kupon resmi (tombol di atas)",
+        "Buka halaman kupon resmi (tombolnya ada di halaman ini)",
         "Pilih region kamu + masukkan User ID",
         "Masukkan Coupon Code",
         "Konfirmasi — hadiah masuk ke mailbox",
       ],
       en: [
-        "Open the official coupon page (button above)",
+        "Open the official coupon page (the button is on this page)",
         "Select your region + enter your User ID",
         "Enter the Coupon Code",
         "Confirm — rewards go to your mailbox",
@@ -390,13 +434,13 @@ export const REDEEM = {
     note: { id: "Kode case-sensitive; satu kode sekali per akun. Di iOS tombol redeem in-game tak ada — wajib pakai web.", en: "Codes are case-sensitive; one code once per account. On iOS the in-game redeem button is missing — you must use the web." },
     webSteps: {
       id: [
-        "Buka halaman kupon resmi (tombol di atas)",
+        "Buka halaman kupon resmi (tombolnya ada di halaman ini)",
         "Masukkan Player ID (32 karakter) di kolom 'Member code'",
         "Masukkan Coupon code",
         "Klik Redeem — hadiah masuk ke Mail",
       ],
       en: [
-        "Open the official coupon page (button above)",
+        "Open the official coupon page (the button is on this page)",
         "Enter your Player ID (32 characters) in the 'Member code' field",
         "Enter the Coupon code",
         "Click Redeem — rewards arrive in your Mail",
@@ -421,19 +465,19 @@ export const REDEEM = {
   },
 
   mlbb: {
-    web: "https://m.mobilelegends.com/en/codexchange",
+    web: "https://www.mobilelegends.com/redeem", // alamat lama (m.mobilelegends.com/en/codexchange) kini membuka beranda
     account: null,
     req: null,
     note: { id: "Verification code berlaku 30 menit. Kode redeem case-sensitive — masukkan persis, tanpa spasi.", en: "The verification code is valid 30 minutes. Redemption codes are case-sensitive — enter exactly, no spaces." },
     webSteps: {
       id: [
-        "Buka halaman code exchange resmi (tombol di atas)",
+        "Buka halaman code exchange resmi (tombolnya ada di halaman ini)",
         "Masukkan Game ID + Zone/Server ID (lihat di profil avatar in-game)",
         "Minta Verification Code — cek in-game Mail lalu masukkan (berlaku 30 menit)",
         "Masukkan kode redeem, klik Redeem",
       ],
       en: [
-        "Open the official code exchange page (button above)",
+        "Open the official code exchange page (the button is on this page)",
         "Enter your Game ID + Zone/Server ID (from your in-game avatar profile)",
         "Request a Verification Code — check your in-game Mail then enter it (valid 30 min)",
         "Enter the redemption code and click Redeem",
@@ -465,13 +509,13 @@ export const REDEEM = {
     },
     webSteps: {
       id: [
-        "Buka halaman kupon resmi Netmarble (tombol di atas)",
+        "Buka halaman kupon resmi Netmarble (tombolnya ada di halaman ini)",
         "Login / masukkan Netmarble ID kamu",
         "Masukkan kode kupon",
         "Klik Redeem — hadiah masuk ke in-game mail",
       ],
       en: [
-        "Open the official Netmarble coupon page (button above)",
+        "Open the official Netmarble coupon page (the button is on this page)",
         "Log in / enter your Netmarble ID",
         "Enter the coupon code",
         "Click Redeem — rewards arrive in your in-game mail",
@@ -496,10 +540,24 @@ export const REDEEM = {
   },
 
   gov: {
-    web: null,
+    web: "https://www.blablalink.com/cdk", // Blablalink = situs komunitas resmi NIKKE, ditautkan dari nikke-en.com
     account: null,
     req: { id: "Selesaikan Stage 1-4 untuk membuka portal CD-Key", en: "Clear Stage 1-4 to unlock the CD-Key portal" },
     note: { id: "CD-Key sekali pakai per akun; sebagian terkunci region.", en: "CD-Keys are single-use per account; some are region-restricted." },
+    webSteps: {
+      id: [
+        "Buka halaman CDKey di Blablalink (tombolnya ada di halaman ini)",
+        "Login dengan akun yang kamu pakai main NIKKE",
+        "Tempel kode di kolom Redeem CDK, lalu klik Confirm",
+        "Ambil hadiahnya di Mailbox dalam game",
+      ],
+      en: [
+        "Open the CDKey page on Blablalink (the button is on this page)",
+        "Log in with the account you play NIKKE on",
+        "Paste the code under Redeem CDK, then click Confirm",
+        "Collect the rewards from your in-game Mailbox",
+      ],
+    },
     ingame: {
       id: [
         "Di Lobby, ketuk tombol Notice (kanan atas)",
@@ -525,13 +583,13 @@ export const REDEEM = {
     note: { id: "Kode case-sensitive & sekali pakai per akun; cepat kedaluwarsa. Hadiah lewat in-game mail.", en: "Codes are case-sensitive & single-use per account; they expire quickly. Rewards via in-game mail." },
     webSteps: {
       id: [
-        "Buka halaman gift code resmi (tombol di atas)",
+        "Buka halaman gift code resmi (tombolnya ada di halaman ini)",
         "Masukkan Player ID (lihat di profil avatar in-game)",
         "Masukkan kode, klik Redeem",
         "Hadiah masuk ke in-game mail",
       ],
       en: [
-        "Open the official gift code page (button above)",
+        "Open the official gift code page (the button is on this page)",
         "Enter your Player ID (from your in-game avatar profile)",
         "Enter the code and click Redeem",
         "Rewards arrive in your in-game mail",
@@ -579,12 +637,26 @@ export const REDEEM = {
   },
 
   ba: {
-    web: null,
+    web: "https://mcoupon.nexon.com/bluearchive", // diumumkan GM-Arona di forum resmi Nexon
     account: null,
     req: { id: "Selesaikan tutorial", en: "Finish the tutorial" },
     note: {
       id: "Untuk Blue Archive versi Global (NEXON), bukan server Jepang.",
       en: "For the Global version of Blue Archive (NEXON), not the Japanese server.",
+    },
+    webSteps: {
+      id: [
+        "Lihat Member Code di game: Menu Tab → Account → Customer Center",
+        "Buka halaman kupon resmi Nexon (tombolnya ada di halaman ini)",
+        "Pilih server, lalu masukkan Member Code dan kode kupon",
+        "Klik Redeem",
+      ],
+      en: [
+        "Find your Member Code in-game: Menu Tab → Account → Customer Center",
+        "Open Nexon's official coupon page (the button is on this page)",
+        "Select your server, then enter your Member Code and the coupon code",
+        "Click Redeem",
+      ],
     },
     ingame: {
       id: [
@@ -637,13 +709,13 @@ export const REDEEM = {
     },
     webSteps: {
       id: [
-        "Buka halaman kupon resmi DevPlay (tombol di atas)",
+        "Buka halaman kupon resmi DevPlay (tombolnya ada di halaman ini)",
         "Masukkan User ID kamu (lihat langkah di dalam game)",
         "Masukkan kode kupon, lalu klik Claim Reward",
         "Buka ulang game — hadiah masuk ke mailbox",
       ],
       en: [
-        "Open DevPlay's official coupon page (button above)",
+        "Open DevPlay's official coupon page (the button is on this page)",
         "Enter your User ID (see the in-game steps)",
         "Enter the coupon code and click Claim Reward",
         "Restart the game — rewards arrive in your mailbox",
@@ -687,10 +759,25 @@ export const REDEEM = {
   },
 
   sxs: {
-    web: null,
+    // Dari tombol redeem di swordxstaff.boltray.com. Alamatnya memuat "202607", jadi bisa berganti: ambil lagi dari sana.
+    web: "https://webcp01.boltray.com/zjcs/act/202607/exch/?lang=en",
     account: null,
     req: { id: "Mailbox terbuka setelah menuntaskan stage pertama World (Originisle)", en: "Mailbox unlocks after clearing the first World (Originisle) stage" },
     note: { id: "Kode case-sensitive — ketik persis. Hadiah di Mailbox (burung di rumah).", en: "Codes are case-sensitive — type exactly. Rewards in the Mailbox (bird at your house)." },
+    webSteps: {
+      id: [
+        "Buka halaman gift code resmi (tombolnya ada di halaman ini)",
+        "Login dengan akun game kamu",
+        "Tempel gift code dan pilih karakter kamu",
+        "Konfirmasi, lalu cek Mailbox di game",
+      ],
+      en: [
+        "Open the official gift code page (the button is on this page)",
+        "Log in with your game account",
+        "Paste the gift code and select your character",
+        "Confirm, then check your in-game Mailbox",
+      ],
+    },
     ingame: {
       id: [
         "Ketuk ikon kubus/Menu (kanan bawah)",
@@ -784,13 +871,13 @@ export const REDEEM = {
     webSteps: {
       id: [
         "Ambil CS Code dari game (Menu → Settings → Account)",
-        "Buka halaman kupon resmi (tombol di atas)",
+        "Buka halaman kupon resmi (tombolnya ada di halaman ini)",
         "Masukkan CS Code + kode kupon",
         "Klik Use Coupon — hadiah masuk ke Mailbox",
       ],
       en: [
         "Get your CS Code from the game (Menu → Settings → Account)",
-        "Open the official coupon page (button above)",
+        "Open the official coupon page (the button is on this page)",
         "Enter your CS Code + the coupon code",
         "Click Use Coupon — rewards go to your Mailbox",
       ],
@@ -873,17 +960,28 @@ function webSteps(account, lang) {
   const acc = account || "";
   return lang === "id"
     ? [
-        "Buka halaman redeem resmi (tombol di atas)",
+        "Buka halaman redeem resmi (tombolnya ada di halaman ini)",
         `Login akun ${acc} lalu pilih server/karakter kamu`,
         "Masukkan kode redeem",
         "Klik Redeem — hadiah masuk ke in-game mail",
       ]
     : [
-        "Open the official redeem page (button above)",
+        "Open the official redeem page (the button is on this page)",
         `Log in with your ${acc} account and pick your server/character`,
         "Enter the redeem code",
         "Click Redeem — rewards arrive in your in-game mail",
       ];
+}
+
+/**
+ * Tautan ke halaman tukar RESMI satu game, atau null kalau kodenya cuma bisa ditukar di dalam game.
+ * Halaman yang menerima ?code= (`isi`) langsung terisi kodenya; di halaman lain kodenya tinggal ditempel,
+ * karena tombolnya sekaligus menyalin (CopyScript).
+ */
+export function tautanTukar(gameId, code = null) {
+  const e = REDEEM[gameId];
+  if (!e?.web) return null;
+  return e.isi && code ? `${e.web}?code=${encodeURIComponent(code)}` : e.web;
 }
 
 // Info redeem siap-render untuk satu game + bahasa. gameId tak dikenal → FALLBACK.
@@ -892,6 +990,7 @@ export function redeemInfo(gameId, lang) {
   return {
     generic: !!e.generic,
     web: e.web || null,
+    isi: !!e.isi,
     account: e.account || null,
     req: e.req ? e.req[lang] : null,
     note: e.note ? e.note[lang] : null,

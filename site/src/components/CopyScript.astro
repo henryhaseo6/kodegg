@@ -55,7 +55,9 @@
         }, 1400);
       };
 
-      let handled = false;
+      // Tautan (TUKAR): tab baru langsung dibuka dan mengambil fokus, jadi menyalinnya harus selesai saat itu juga.
+      let handled = btn.matches("a[href]") && legacyCopy(text);
+      if (handled) return flash();
       try {
         if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
           const p = navigator.clipboard.writeText(text);

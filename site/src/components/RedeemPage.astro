@@ -218,7 +218,7 @@ const L = {
       <p class="kp-p-rew" data-p-rew></p>
       <div class="kp-p-btns">
         <button type="button" class="kp-btn-acc" data-copy="" data-p-copy data-label={L.copyCode} data-done={tr("card.copied")}>{L.copyCode}</button>
-        <a class="kp-btn" data-p-redeem href="#" target="_blank" rel="noopener nofollow" hidden>{L.redeemWeb}</a>
+        <a class="kp-btn" data-p-redeem data-copy="" data-label={L.redeemWeb} data-done={tr("card.copied")} href="#" target="_blank" rel="noopener nofollow" hidden>{L.redeemWeb}</a>
         <a class="kp-btn" data-p-claim href="#" target="_blank" rel="noopener nofollow" hidden>{tr("card.claim")} ↗</a>
       </div>
       <div class="kp-p-cd" data-p-cdwrap hidden>
@@ -1056,7 +1056,7 @@ const L = {
       const cp = P("[data-p-copy]");
       if (cp) { cp.hidden = !d.code; cp.setAttribute("data-copy", d.code || ""); }
       const rd = P("[data-p-redeem]");
-      if (rd) { rd.hidden = !d.redeem; rd.href = d.redeem || "#"; }
+      if (rd) { rd.hidden = !d.redeem; rd.href = d.redeem || "#"; rd.setAttribute("data-copy", d.code || ""); }
       const cl = P("[data-p-claim]");
       if (cl) { cl.hidden = !d.claim; cl.href = d.claim || "#"; }
       const cw = P("[data-p-cdwrap]"), cd = P("[data-p-cd]");
@@ -1322,7 +1322,9 @@ const L = {
         btn.classList.add("kr-done");
         setTimeout(() => { btn.textContent = label; btn.classList.remove("kr-done"); }, 1400);
       };
-      let handled = false;
+      // Tautan (TUKAR): tab baru langsung mengambil fokus, jadi menyalinnya harus selesai saat itu juga.
+      let handled = btn.matches("a[href]") && legacyCopy(code);
+      if (handled) return flash();
       try {
         if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
           const p = navigator.clipboard.writeText(code);
