@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-22T10:01:39.242Z",
+  "updatedAt": "2026-12-22T10:38:32.845Z",
   "counts": {
     "active": 108,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cares Forgotten Amidst the Board",
+        "id": "Di Tengah Papan Permainan Segala Beban Terlupakan"
+      },
+      "excerpt": {
+        "en": "\"I hear that after young Qingping rose to the first rank, she became so absorbed in the 'Book of Forgetting Worries' that she has lost far more than she has won. Yet in my view, sh",
+        "id": "\"Kudengar setelah Qingping naik ke peringkat satu, dia jadi lebih sering kalah daripada menang karena terlalu terlena pada Buku Pelupa Lara. Tapi menurutku, justru itulah jalannya "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/05b446e758243a1c75c91c57180c6b3a_3279831299318036084.jpg",
+      "url": "https://www.hoyolab.com/article/47905815",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-22T10:03:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -518,22 +534,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
-        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
-      },
-      "excerpt": {
-        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
-        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
-      "url": "https://www.hoyolab.com/article/47821413",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -546,6 +546,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
       "url": "https://www.hoyolab.com/article/47821414",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
+        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
+      },
+      "excerpt": {
+        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
+        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
+      "url": "https://www.hoyolab.com/article/47821413",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -836,22 +852,6 @@
       "url": "https://www.hoyolab.com/article/47798917",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-15T04:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact",
-        "id": "Trailer Karakter - \"Danica: Jangkar yang Berputar\" | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "Anything can stand in your way. Your enemies, your surroundings, even... your allies. Raise your blade and sweep them all aside.",
-        "id": "Hambatan bisa datang dari berbagai arah. Dari musuh, lingkungan, bahkan ... rekanmu sendiri. Angkatlah pedangmu dan sapu bersih semuanya."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_8243286072002795717.jpeg",
-      "url": "https://www.hoyolab.com/article/47798916",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-15T04:00:05.000Z"
     },
     {
       "game": "hi3",
