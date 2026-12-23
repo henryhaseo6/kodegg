@@ -4028,3 +4028,29 @@ Versi 2026-12-23 04:22 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; hanya membahas gameplay, cheat sebagai upgrade, dan sistem rank.
 
+## 2026-12-23 05:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### BikeLife Society · 147 pemain · [deskripsi](https://www.roblox.com/games/114502773150473/)
+Versi 2026-12-23 05:01 UTC · berubah +4/−4 baris
+  + `🎄 NEW: CHRISTMAS UPDATE`
+  + `🏍️ Unlock 7 LIMITED Christmas bikes!`
+  + `⚔️ Challenge riders to Wheelie Battles!`
+  + `🎁 Earn Candy Canes & exclusive rewards!`
+  − `🛠️ NEW: CUSTOMIZATION UPDATE`
+  − `🎨 Customize your bikes with graphics kits and paints.`
+  − `🤸 Create custom tricks and unlock new combos.`
+  − `🛒 Explore the new Mod Shop and Trick Shop!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diumumkan untuk diketik; deskripsi hanya memuat fitur dan kredit tim.
+
+### Jailbreak · 11803 pemain · [deskripsi](https://www.roblox.com/games/606849621/)
+Versi 2026-12-23 05:01 UTC · berubah +2/−2 baris
+  + `The Winter Update is here!`
+  + `Organize a robbery or catch criminals! Go together or solo! And find the fastest cars to rule the server.`
+  − `Crime or Justice! Organize a robbery or catch criminals! Go together or solo! And find the fastest cars to rule the server.`
+  − `The Winter Update is here:`
+Kode:
+- **winter26** — hadiah: 15,000 cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode winter26 disalin persis. Hadiah diambil dari frasa 'free 15,000 cash' tanpa kata 'free'.
+

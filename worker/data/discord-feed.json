@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T04:22:17.845Z",
+ "updatedAt": "2026-12-23T05:01:16.215Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1584114733475438642": "1585147709789053000",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585134142222241846",
-  "1584636479571886150": "1585019567049277442",
+  "1584636479571886150": "1585157071589085186",
   "1584951581517021235": "1585136963130884217"
  },
  "pesan": [
@@ -10828,7 +10828,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/shorts/lwD7jGlBKWs Resonator Highlights | Anna It's rose-flavored. Care to try one? #NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585148177844281437",
@@ -10942,6 +10943,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2135574869861667201 Ellen & Astra Yao both on rate-up! Honkai: Star Rail × Zenless Zone Zero Collab in Progress You're hosting the two of them in Planarcadia. What would you recommend they check out? Follow & select a button below to su"
+  },
+  {
+   "id": "1585157071589085186",
+   "waktu": "2026-12-23T04:48:16.661000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1585145074470101134",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/shorts/lwD7jGlBKWs Resonator Highlights | Anna It's rose-flavored. Care to try one? #NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna"
   }
  ]
 }
