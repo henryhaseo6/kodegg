@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:06:09.969Z",
+ "updatedAt": "2026-12-23T05:11:33.133Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2238,6 +2238,20 @@
    }
   ],
   "hi3": [
+   {
+    "id": "1585162459868696631",
+    "waktu": "2026-12-23T04:09:20.580Z",
+    "url": "https://discord.com/channels/418652140454674432/438184521603743745/1585147273355071498",
+    "jenis": "event",
+    "judul": {
+     "id": "A Delightful Visit From Feathers dan AstralOp Supply Vita di v9.2",
+     "en": "A Delightful Visit From Feathers and Vita's AstralOp Supply in v9.2"
+    },
+    "isi": {
+     "id": "Setelah update v9.2, AstralOp Supply untuk Vita dan bonuses event A Delightful Visit From Feathers akan tersedia, bersama konten lainnya.",
+     "en": "After the v9.2 update, AstralOp Supply for Vita and the bonuses event A Delightful Visit From Feathers will be available, along with more."
+    }
+   },
    {
     "id": "1583448072577486909",
     "waktu": "2026-12-18T11:09:01.089Z",
@@ -6249,7 +6263,8 @@
   "1585148618128498730": "9d1163104546",
   "1585149766306631721": "ec4b1dc4501a",
   "1585148177844281437": "e8510111ecd5",
-  "1585150273616220213": "3a604c44bc62"
+  "1585150273616220213": "3a604c44bc62",
+  "1585162459868696631": "45b232843674"
  },
  "ditahan": []
 }
