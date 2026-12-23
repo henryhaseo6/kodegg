@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Blade Odyssey (Roblox, TaleSun Studios). Bahan: #announcements, #updates, #codes, dan #faq Discord resminya
-// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
+// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; Update 6 dari #updates, 23 Des; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
 // ditautkan developer 25 Okt, dan halaman Roblox gamenya. Sembilan gambar di #faq (13 Des) ditulis ulang jadi tabel di
 // blade-odyssey-tabel.mjs.
 //
@@ -18,8 +18,8 @@ export default {
   halaman: {
     topik: t("Pulau, Race & Relic", "Islands, Races & Relics"),
     update: t(
-      "Semua update Blade Odyssey: Neon Oasis, Shadow Realm, Dungeon Tower, Rush Altar, dan kodenya.",
-      "Every Blade Odyssey update: Neon Oasis, the Shadow Realm, the Dungeon Tower, Rush Altar, and the codes.",
+      "Semua update Blade Odyssey: Elbaf, Neon Oasis, Shadow Realm, Dungeon Tower, Rush Altar, dan kodenya.",
+      "Every Blade Odyssey update: Elbaf, Neon Oasis, the Shadow Realm, the Dungeon Tower, Rush Altar, and the codes.",
     ),
     panduan: t(
       "Level tiap pulau, drop boss, cara mendapat semua weapon, power, fruit, dan aksesori, plus race, title, dan relic.",
@@ -28,25 +28,20 @@ export default {
   },
   gambarMilik: "TaleSun Studios",
   gambarAsal: t("dari Discord dan halaman Roblox resminya", "comes from its official Discord and Roblox page"),
-  diperbarui: "2026-12-22T05:50:00Z",
+  diperbarui: "2026-12-23T16:48:00Z",
   ringkas: t(
-    "Blade Odyssey adalah action RPG bertema anime di Roblox dari TaleSun Studios. Kamu berlayar dari pulau ke pulau, melawan musuh dan boss, lalu mengumpulkan weapon, power, fruit, dan aksesori. Sekarang ada 11 pulau dan level maksimalnya 2.000. Gamenya sudah dikunjungi lebih dari 2 juta kali. Dua kodenya memberi aksesori gratis.",
-    "Blade Odyssey is an anime-inspired action RPG on Roblox by TaleSun Studios. You sail from island to island, fight mobs and bosses, and collect weapons, powers, fruits and accessories. There are now 11 islands and the level cap is 2,000. The game has passed 2 million visits. Its two codes each give a free accessory.",
+    "Blade Odyssey adalah action RPG bertema anime di Roblox dari TaleSun Studios. Kamu berlayar dari pulau ke pulau, melawan musuh dan boss, lalu mengumpulkan weapon, power, fruit, dan aksesori. Sejak Update 6 ada 13 pulau dan level maksimalnya 2.500. Gamenya sudah dikunjungi lebih dari 2 juta kali. Kodenya memberi aksesori gratis, dan kode Natalnya juga memberi title.",
+    "Blade Odyssey is an anime-inspired action RPG on Roblox by TaleSun Studios. You sail from island to island, fight mobs and bosses, and collect weapons, powers, fruits and accessories. Since Update 6 there are 13 islands and the level cap is 2,500. The game has passed 2 million visits. Its codes give free accessories, and the Christmas code adds a title.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-25T00:00:00Z",
-      id: ["Aura Pass berakhir sekitar 24 Desember", "Pass ini dibuka 24 November dan berjalan 30 hari. Pass pertama dulu diperpanjang 2 hari, jadi lihat sisa waktunya di jendela pass."],
-      en: ["The Aura Pass ends around 24 December", "It opened on 24 November and runs for 30 days. The first pass got 2 extra days, so check the time left in the pass window."],
-    },
-    {
-      sampai: "2027-02-01T00:00:00Z",
-      gambar: { ...gbr("pulau-baru", "Cuplikan resmi pulau baru Blade Odyssey dengan pohon raksasa", "Official preview of a new Blade Odyssey island with a giant tree"), milik: "TaleSun Studios" },
-      id: ["Update berikutnya: dua pulau baru dan Guild Hall", "Developer juga menyiapkan Battle Pass baru. Tanggalnya belum diumumkan."],
-      en: ["Next update: two new islands and a Guild Hall", "A new Battle Pass is planned as well. There is no date yet."],
+      sampai: "2026-12-24T15:00:00Z",
+      id: ["Aura Pass berakhir 24 Desember, sekitar 22.00 WIB", "Sesudah itu Netherwing Pass menggantikannya, dengan 200 level hadiah. Developer mengumumkan sisa waktunya 24 jam bersama Update 6."],
+      en: ["The Aura Pass ends on 24 December, around 15:00 UTC", "The Netherwing Pass then takes its place, with 200 levels of rewards. The developer gave the 24 hour notice together with Update 6."],
     },
   ],
   ejaan: [
+    { kode: "Christmas 2026", id: "dua kata, dengan spasi sebelum 2026", en: "two words, with a space before 2026" },
     { kode: "ANTIMAGIC", id: "satu kata, tanpa spasi", en: "one word, no space" },
     { kode: "JOURNEY", id: "berakhir dengan EY", en: "it ends in EY" },
   ],
@@ -58,9 +53,9 @@ export default {
   angka: [
     {
       judul: t("Level, stat, dan mastery", "Levels, stats and mastery"),
-      ket: t("Batas level dan stat dari Update 4. Sisanya dari wiki resmi saat rilis.", "Level and stat caps are from Update 4. The rest is from the official wiki at release."),
+      ket: t("Batas level dari Update 6, dan batas stat dari Update 4. Sisanya dari wiki resmi saat rilis.", "The level cap is from Update 6 and the stat cap from Update 4. The rest is from the official wiki at release."),
       baris: [
-        { nama: t("Level maksimal", "Max level"), id: "2.000 sejak 24 November. Tiap level memberi 3 poin stat, dan satu stat bisa diisi sampai 5.000.", en: "2,000 since 24 November. Each level gives 3 stat points, and a single stat goes up to 5,000." },
+        { nama: t("Level maksimal", "Max level"), id: "2.500 sejak 23 Desember. Tiap level memberi 3 poin stat. Batas satu stat 5.000 sejak Update 4, dan Update 6 tidak menyebut batas baru.", en: "2,500 since 23 December. Each level gives 3 stat points. A single stat has been capped at 5,000 since Update 4, and Update 6 names no new cap." },
         { nama: "Vitality", id: "Menambah darah. Damage Titan Fruit juga ikut stat ini.", en: "Raises your health. Titan Fruit damage scales with it too." },
         { nama: "Weapon", id: "Damage hampir semua weapon.", en: "Damage of nearly every weapon." },
         { nama: "Physical", id: "Damage power fisik dan Flame Fruit.", en: "Damage of physical powers and Flame Fruit." },
@@ -125,17 +120,40 @@ export default {
         { nama: "Void Dealer", id: "Menjual 5 relic yang berganti tiap 8 menit. Item yang berlebih bisa kamu jual kepadanya untuk Void Trace.", en: "Sells 5 relics and restocks every 8 minutes. You can also sell him extra copies of items for Void Traces." },
         { nama: t("Membuka relic", "Opening a relic"), id: "Pasang relic, isi dengan kill, lalu tekan USE di inventory saat penuh.", en: "Equip a relic, charge it with kills, then press USE in your inventory once it is full." },
         { nama: t("Tier relic", "Relic tiers"), id: "Bisa dinaikkan sampai Tier III supaya peluang hadiah langkanya lebih besar.", en: "Relics go up to Tier III for much better odds at the rarest rewards." },
-        { nama: "Void Artisan", id: "Membuat Void Hunter, Severed Fate, Deep Sea Visitor, dan Eternal Verse. Masing-masing butuh 1.000.000 Gold, 50 Boss Essence, dan 3 bahan dari Void Relic.", en: "Crafts Void Hunter, Severed Fate, Deep Sea Visitor and Eternal Verse. Each costs 1,000,000 Gold, 50 Boss Essence and 3 materials from Void Relics." },
+        { nama: "Void Artisan", id: "Membuat Void Hunter, Severed Fate, Deep Sea Visitor, dan Eternal Verse. Masing-masing butuh 1.000.000 Gold, 50 Boss Essence, dan 3 bahan dari Void Relic. Sejak Update 6 keempatnya juga ada di Store.", en: "Crafts Void Hunter, Severed Fate, Deep Sea Visitor and Eternal Verse. Each costs 1,000,000 Gold, 50 Boss Essence and 3 materials from Void Relics. Since Update 6 all four are in the Store too." },
       ],
     },
     {
       judul: t("World boss dan race dari quest", "World boss and quest races"),
-      ket: t("Dari catatan Update 4 dan 5, serta daftar resmi 13 Desember.", "From the notes of Updates 4 and 5 and the official lists of 13 December."),
+      ket: t("Dari catatan Update 4, 5, dan 6, serta daftar resmi 13 Desember.", "From the notes of Updates 4, 5 and 6 and the official lists of 13 December."),
       baris: [
-        { nama: "Abyss Dragon", id: "Muncul di Shadow Realm dengan peluang 10% tiap 30 menit. Semua yang membantu mendapat hadiah.", en: "Has a 10% chance to spawn in the Shadow Realm every 30 minutes. Everyone who helps gets rewards." },
+        { nama: "Abyss Dragon", id: "Sejak Update 6 muncul di Shadow Realm tiap 3 jam, di waktu yang sama di semua server. Semua yang membantu mendapat hadiah.", en: "Since Update 6 it spawns in the Shadow Realm every 3 hours, at the same time in every server. Everyone who helps gets rewards." },
         { nama: "The Ghoul's Hunger", id: "100 quest dari Kaneki di Neon Oasis. Hadiah akhirnya race Ghoul.", en: "100 quests with Kaneki on Neon Oasis. Finishing it unlocks the Ghoul race." },
-        { nama: "The Gambler's Odyssey", id: "77 quest dari Lucky Lou di Neon Oasis. Hadiah akhirnya race Gambler.", en: "77 quests with Lucky Lou on Neon Oasis. Finishing it unlocks the Gambler race." },
+        { nama: "The Gambler's Odyssey", id: "77 quest dari Lucky Lou di Neon Oasis. Hadiah akhirnya race Gambler. Sejak Update 6 tidak ada lagi quest roll trait.", en: "77 quests with Lucky Lou on Neon Oasis. Finishing it unlocks the Gambler race. Since Update 6 it no longer asks for trait rolls." },
         { nama: t("Hadiah lain", "Other rewards"), id: "Tiap rangkaian juga memberi 10 Trait Crystal, Gold, dan Essence of Rebirth.", en: "Each questline also gives 10 Trait Crystals, Gold and Essence of Rebirth." },
+      ],
+    },
+    {
+      judul: t("Weapon, power, dan pass dari Update 6", "Weapons, powers and the pass from Update 6"),
+      ket: t("Dari catatan Update 6, 23 Desember. Developer belum menulis stat, harga, atau peluang drop-nya.", "From the Update 6 notes, 23 December. The developer has not listed stats, prices or drop odds yet."),
+      baris: [
+        { nama: "Ragnir & Rytha", id: "Dari Elbaf Merchant, ditukar dengan drop Gunko dan boss Leopard Lucci di Elbaf.", en: "From the Elbaf Merchant, traded for drops from Gunko and the boss Leopard Lucci on Elbaf." },
+        { nama: "Lightsaber", id: "Tersembunyi di sekitar Floating Village. Developer tidak menyebut tempat persisnya.", en: "Hidden somewhere near the Floating Village. The developer does not say exactly where." },
+        { nama: "Goddess of Death", id: "Dari Netherwing Chest di Netherwing Pass. Dijamin dalam 300 key.", en: "From the Netherwing Chest in the Netherwing Pass. Guaranteed within 300 keys." },
+        { nama: "Moon Fox", id: "Netherwing Pass, jalur gratis, level 50.", en: "Netherwing Pass, free track, level 50." },
+        { nama: "Starsong Phantom", id: "Netherwing Pass, jalur premium, level 50.", en: "Netherwing Pass, premium track, level 50." },
+        { nama: "Adventure Tags", id: "Didapat dengan mengalahkan pemain lain di Shura Island, lalu ditukar di PvP Merchant.", en: "Earned by defeating other players on Shura Island, then traded at the PvP Merchant." },
+        { nama: "Librarian", id: "NPC baru dengan Index semua item di dalam game.", en: "A new NPC with an Index of every item in the game." },
+      ],
+    },
+    {
+      judul: t("Guild Hall", "Guild Halls"),
+      ket: t("Dari catatan Update 6, 23 Desember.", "From the Update 6 notes, 23 December."),
+      baris: [
+        { nama: t("Ruangnya", "The hall"), id: "Tiap guild bisa punya hall sendiri, dan menghiasnya dengan furnitur, karpet, patung, dan lainnya.", en: "Every guild can have its own hall and decorate it with furniture, rugs, statues and more." },
+        { nama: "Guild bank", id: "Anggota menyumbang Gold ke bank bersama, lalu Gold itu dipakai untuk upgrade hall.", en: "Members donate Gold to a shared bank, and that Gold pays for hall upgrades." },
+        { nama: "NPC", id: "Blacksmith, Spell Smith, Potion Shop, dan Librarian bisa dibawa ke dalam hall.", en: "The Blacksmith, Spell Smith, Potion Shop and Librarian can be brought into the hall." },
+        { nama: t("Papan peringkat mingguan", "Weekly leaderboards"), id: "Satu untuk Gold yang disumbangkan, satu untuk Guild Points. Peringkat 3 teratas di tiap papan mendapat hadiah dan chest di hall-nya.", en: "One for Gold donated and one for Guild Points. The top 3 on each board win rewards and a chest in their hall." },
       ],
     },
     {
