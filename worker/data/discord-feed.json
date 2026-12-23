@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:01:16.681Z",
+ "updatedAt": "2026-12-23T12:01:17.972Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -21,7 +21,7 @@
  "lastIds": {
   "1582806347139907654": "1584990236709093512",
   "1582830229150499087": "1585192851388764223",
-  "1583047144301006979": "1585169639128825927",
+  "1583047144301006979": "1585264194452717639",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585191945444139078",
   "1583100724567609525": "1584285119391338707",
@@ -29,11 +29,11 @@
   "1583710403215630387": "1585224770088341505",
   "1583839939781599292": "1585125676493570133",
   "1584088213268594859": "1585167947532476429",
-  "1584114733475438642": "1585242275359760415",
+  "1584114733475438642": "1585253012702498908",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
   "1584636479571886150": "1585250758947774576",
-  "1584951581517021235": "1585136963130884217"
+  "1584951581517021235": "1585263995072413749"
  },
  "pesan": [
   {
@@ -11500,6 +11500,117 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135599949786288209> Dear Rovers, The Wuthering Waves V4.0 Discord Sign-In Event is live today! Join our official Discord server and link your"
+  },
+  {
+   "id": "1585251016293744804",
+   "waktu": "2026-12-23T11:00:43.352Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585250800404529212",
+   "channelAsal": "Roll for Cars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "***Update 2.9 | New Cars and More*** 🚗 - **100+ New Cars** – Expand your collection with brand-new vehicles! - **22 New Containers** – Discover new cars and complete your collection. - **5 New Car Families** – Including 3 families dedicated to Police Cars! 🚓 - **10 New Rebirth ",
+   "ai": true
+  },
+  {
+   "id": "1585251062128975873",
+   "waktu": "2026-12-23T11:01:34.415Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585251014578151536",
+   "channelAsal": "Roll for Cars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://www.roblox.com/events/4979015862328623789 UPDATE 2.9 - Roll for Cars [🏎️] - 100+ new cars - 22 new containers - 5 new car families, including 3 Police families - 10 new Rebirth levels - 10 additional track floors - New Celestial mutation with 100x earnings - Bug fixes",
+   "ai": true
+  },
+  {
+   "id": "1585253012702498908",
+   "waktu": "2026-12-23T11:06:48.968Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585252333908926586",
+   "channelAsal": "Roll for Cars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Time: <t:1798383600:s> @everyone",
+   "ai": true
+  },
+  {
+   "id": "1585263407945228342",
+   "waktu": "2026-12-23T11:50:49.224000+00:00",
+   "jenis": "follow",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot #📱▏social_media_feed",
+   "kandidat": []
+  },
+  {
+   "id": "1585263431085326399",
+   "waktu": "2026-12-23T11:50:54.741000+00:00",
+   "jenis": "follow",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot #📣▏announcement",
+   "kandidat": []
+  },
+  {
+   "id": "1585263457542869035",
+   "waktu": "2026-12-23T11:51:01.049000+00:00",
+   "jenis": "follow",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot #🎁▏giveaway-n-code",
+   "kandidat": []
+  },
+  {
+   "id": "1585263514275020904",
+   "waktu": "2026-12-23T11:51:14.575000+00:00",
+   "jenis": "follow",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot #📝▏patch_notes",
+   "kandidat": []
+  },
+  {
+   "id": "1585263582059434007",
+   "waktu": "2026-12-23T11:51:30.736000+00:00",
+   "jenis": "follow",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot #📦▏kingdom-transfer-preview",
+   "kandidat": []
+  },
+  {
+   "id": "1585263995072413749",
+   "waktu": "2026-12-23T11:53:09.206000+00:00",
+   "jenis": "follow",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot #📺▏kingshot-tv",
+   "kandidat": []
+  },
+  {
+   "id": "1585264194452717639",
+   "waktu": "2026-12-23T11:53:56.742000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585251461514919999",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2135691889529569728 [Zenless Zone Zero × Honkai: Star Rail Crossover] Special Discord Event Now Live! Head to the official Zenless Zone Zero Discord and link your account to enter the giveaway for a chance to win Polychromes and merch! Join Now"
   }
  ]
 }

@@ -561,6 +561,35 @@
    "kurang": "angka lamanya tak disebut developer",
    "pada": "2026-12-23T10:08:11.378Z",
    "diputus": "2026-12-23T10:46:51.524Z"
+  },
+  {
+   "id": "a5f0eb6305",
+   "kunci": [
+    "baris",
+    "Merge odds and what you get",
+    "Void"
+   ],
+   "bagian": "Merge odds and what you get",
+   "nama": "Void",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Pendapatan 30x. Dibuat dari mobil Diamond.",
+    "en": "Earns 30x. Made from Diamond cars."
+   },
+   "kutipan": "Celestial Mutation – A brand-new mutation that multiplies your car's earnings by 100x!",
+   "alasan": "Ada mutation baru Celestial dengan pendapatan 100x, jadi ditambah ke tabel mutation.",
+   "baru": {
+    "id": "Pendapatan 100x.",
+    "en": "Earns 100x.",
+    "nama": "Celestial"
+   },
+   "game": "roll-for-cars",
+   "pesan": "1585251016293744804",
+   "waktu": "2026-12-23T11:00:43.352Z",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585250800404529212",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-23T12:14:18.470Z"
   }
  ],
  "dibaca": {
@@ -745,6 +774,9 @@
   "1585244355877412947": "612de6072013",
   "1585244899307946070": "e9561ec4cbf4",
   "1585244483312820256": "e54cdf335633",
-  "1585244678385832016": "413ca09f6926"
+  "1585244678385832016": "413ca09f6926",
+  "1585253012702498908": "ec3859aa1753",
+  "1585251016293744804": "d0054fd36d41",
+  "1585264194452717639": "c6c975bb51c0"
  }
 }
