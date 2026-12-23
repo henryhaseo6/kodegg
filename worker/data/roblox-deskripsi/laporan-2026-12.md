@@ -4082,3 +4082,19 @@ Versi 2026-12-23 06:01 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi hanya mengajak bergabung ke grup untuk hadiah tanpa kode yang bisa disalin, sehingga tidak ada kode yang diambil.
 
+## 2026-12-23 07:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Stickman TD · 114 pemain · [deskripsi](https://www.roblox.com/games/18495650842/)
+Versi 2026-12-23 07:02 UTC · berubah +2/−2 baris
+  + `📋2026.12.23 Update Log📋`
+  + `--🎄Christmas Event 2🎄`
+  − `📋2026.12.4 Update Log📋`
+  − `--🎄Christmas Event🎄`
+Kode:
+- **welcome** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **super** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **tower** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **likeus** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Empat kata dalam tanda kutip di kalimat 'Use code' diambil sebagai kode. Hadiah hanya disebut umum sebagai 'free reward', jadi kolom hadiah dikosongkan.
+

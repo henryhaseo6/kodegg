@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-23T06:01:49.788Z",
+  "updatedAt": "2026-12-23T07:01:55.868Z",
   "counts": {
     "active": 107,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Project Astro-Warp Beta Sign-Up Reminder",
+        "id": "Pengingat Pendaftaran Tes Beta \"Proyek Warp Antargalaksi\""
+      },
+      "excerpt": {
+        "en": "The Honkai: Star Rail Project Astro-Warp is about to begin a new round of small-scale full-wipe confidential beta testing. Trailblazers who have successfully signed up before 2026/",
+        "id": "\"Proyek Warp Antargalaksi\" dari \"Honkai: Star Rail\" akan segera memulai tes beta tertutup batch baru. Trailblazer yang berhasil mendaftar \"Proyek Warp Antargalaksi\" sebelum 28/12/2"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/addec2d24a1f50df8d94fec2c70705f1_4269866819100828336.png",
+      "url": "https://www.hoyolab.com/article/47915375",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T07:00:03.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Discord \"Account Linking Check-In Event\" Reminder",
+        "id": "Pengingat \"Event Check In Penghubungan Akun\" Discord"
+      },
+      "excerpt": {
+        "en": "Dear Trailblazers, With the release of Version 4.8 \"Traveler from the Film Reel,\" the Discord \"Account Linking Check-In\" event has been updated with a brand-new batch of redemption",
+        "id": "Dear Trailblazer, Seiring dengan rilisnya Versi 4.8 \"Pengembara dari Rol Film\", event \"Check In Penghubungan Akun\" Discord telah memperbarui sekumpulan kode penukaran baru! Selesai"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/b97f9f4e6eb3a0378be6773d17b28c9f_8546342982580201048.png",
+      "url": "https://www.hoyolab.com/article/47914862",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T06:05:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -38,22 +70,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
-        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
-      },
-      "excerpt": {
-        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
-        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
-      "url": "https://www.hoyolab.com/article/47913649",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -66,6 +82,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
       "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -326,22 +358,6 @@
       "publishedAt": "2026-12-20T07:00:03.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
-      },
-      "excerpt": {
-        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
-        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
-      "url": "https://www.hoyolab.com/article/47881217",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-20T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -354,6 +370,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
       "url": "https://www.hoyolab.com/article/47881218",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
+      },
+      "excerpt": {
+        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
+        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
+      "url": "https://www.hoyolab.com/article/47881217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-20T04:00:04.000Z"
     },
@@ -614,22 +646,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Maintenance Announcement and New Events Preview",
-        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
-      },
-      "excerpt": {
-        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
-        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
-      "url": "https://www.hoyolab.com/article/47821414",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -642,6 +658,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
       "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Maintenance Announcement and New Events Preview",
+        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
+      },
+      "excerpt": {
+        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
+        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "url": "https://www.hoyolab.com/article/47821414",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -1046,22 +1078,6 @@
       "publishedAt": "2026-12-12T05:00:06.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
-        "id": "\"Fantasi Kosmis Tanpa Nama\" | Firefly • Afterflare"
-      },
-      "excerpt": {
-        "en": "\"It's been a while. Now that I've claimed the Glamoth legacy from Terra Innominata, I can finally meet you in the sunlight. Just an ordinary girl, getting to know you all over agai",
-        "id": "\"Sudah lama tidak berjumpa. Kini setelah mewarisi peninggalan Glamoth dari Terra Innominata, akhirnya aku bisa bertemu denganmu di bawah sinar matahari. Hanya seorang gadis biasa y"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/c3f6068de75c2d1fb015e2adec8e4249_787842982423419897.png",
-      "url": "https://www.hoyolab.com/article/47766117",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-12T04:00:06.000Z"
-    },
-    {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
       "title": {
@@ -1092,22 +1108,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5899",
       "source": "Wuthering Waves",
       "publishedAt": "2026-12-11T13:41:49.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Reward Event\" Let's Chat About Terra Innominata! New World Discussion Event",
-        "id": "[Event Berhadiah] Mari Mengobrol Tentang Terra Innominata! Event Diskusi Dunia Baru"
-      },
-      "excerpt": {
-        "en": "▌Event Introduction Participate in the discussion & share your thoughts on \"Terra Innominata\" for a chance to win a $25 gift card! - Which of the new characters are you looking for",
-        "id": "▌Ringkasan Event Ikut berdiskusi dan bagikan pendapatmu tentang \"Terra Innominata\" untuk berkesempatan memenangkan Gift Card senilai US$25! - Karakter baru mana yang paling kamu na"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/9e5c7c1994a2bcde4fba74f01a66c80e_2611358806050966692.png",
-      "url": "https://www.hoyolab.com/article/47759282",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T13:15:07.000Z"
     },
     {
       "game": "hsr",
