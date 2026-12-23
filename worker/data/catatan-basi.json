@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:18:00.186Z",
+ "updatedAt": "2026-12-23T16:57:51.120Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -24,6 +24,22 @@
      "jenis": "berubah",
      "kutipan": "2 New Islands",
      "alasan": "Catatan bilang tanggal dua pulau baru dan Battle Pass baru belum diumumkan, sekarang sudah rilis."
+    }
+   ]
+  },
+  {
+   "id": "1585333721148481049",
+   "game": "volleyballlegends",
+   "waktu": "2026-12-23T16:30:13.198Z",
+   "url": "https://www.roblox.com/events/8487308251352924734",
+   "poin": [
+    {
+     "no": "angka3.22",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "KAZANA: 16 Mei 2026, selama 2 minggu. Sebelumnya 29 November 2025.",
+     "jenis": "berubah",
+     "kutipan": "KAZANA returns from the 23rd to 25th of December!",
+     "alasan": "Catatan menulis KAZANA terakhir kembali 16 Mei 2026, tapi pesan ini bilang KAZANA kembali 23 sampai 25 Desember, jadi tanggal terakhirnya sudah lewat."
     }
    ]
   }
@@ -238,6 +254,9 @@
   "1585313454015778868": "20ccc77c37b6",
   "1585322290353016832": "4f5a5cabeda1",
   "1585322466660585485": "9b15d95543a0",
-  "1585327654964564121": "f601e0ee72e4"
+  "1585327654964564121": "f601e0ee72e4",
+  "1585337483338588301": "693e4f0fed51",
+  "1585337537164214423": "9b15d95543a0",
+  "1585333721148481049": "18626689a7f5"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:51:53.102Z",
+ "updatedAt": "2026-12-23T16:57:51.114Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1121,6 +1121,22 @@
     "isi": {
      "id": "Santa May mengunjungi taman air kamu dan memberi hadiah. Winter shop terbatas waktu menawarkan slide bertema winter, dekorasi winter, path, tower, dan lainnya.",
      "en": "Santa May visits your park and gives you presents. The limited-time Winter shop offers new winter-themed slides, winter decorations, paths, towers, and more."
+    }
+   }
+  ],
+  "car-crushers-2": [
+   {
+    "id": "1585335080686562119",
+    "waktu": "2026-12-23T16:35:37.337Z",
+    "url": "https://www.roblox.com/events/8005824803743335184",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Part 2: kendaraan baru dan event server",
+     "en": "Christmas Part 2: new vehicles and an event server"
+    },
+    "isi": {
+     "id": "Ada 4 Vehicles baru, 1 Gift Car, kendaraan max Tier 4 dengan lengan yang berfungsi dan shredder, serta Christmas Part 2 event server berisi 3 stages. Shredder Super Drill dan Industrial Excavator yang tidak memberi damage dengan benar sudah diperbaiki.",
+     "en": "Adds 4 new Vehicles, 1 Gift Car, a max Tier 4 vehicle with a working arm and shredder, and a Christmas Part 2 event server with 3 stages. The Super Drill and Industrial Excavator shredders not dealing damage properly have been fixed."
     }
    }
   ],
@@ -5549,6 +5565,21 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1585333721148481049",
+    "waktu": "2026-12-23T16:30:13.198Z",
+    "url": "https://www.roblox.com/events/8487308251352924734",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "KAZANA Returns",
+     "en": "KAZANA Returns"
+    },
+    "isi": {
+     "id": "KAZANA kembali dari 23 sampai 25 Desember.",
+     "en": "KAZANA returns from 23 to 25 December."
+    }
+   },
+   {
     "id": "1583884195770833190",
     "waktu": "2026-12-19T16:30:19.417Z",
     "url": "https://www.roblox.com/events/2831134670052262666",
@@ -5878,7 +5909,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1585335080686562119",
+   "waktu": "2026-12-23T16:35:37.337Z",
+   "game": "car-crushers-2",
+   "platform": "roblox",
+   "server": "Car Crushers 2 (event Roblox)",
+   "url": "https://www.roblox.com/events/8005824803743335184",
+   "situs": true,
+   "event": true,
+   "cuplikan": "Christmas Part 2 🎁 Use code 'GIFTHUNT2026' - Added 4 new Vehicles + 1 New Gift Car - Added a new max Tier 4 vehicle with functional arm movement and shreddder - Added a Christmas Part 2 event server with 3 stages of activities (Including Target Attack & Santa's gift rain) - Added a new destruction ",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "GIFTHUNT2026",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -6731,7 +6782,9 @@
   "1585327654964564121": "f601e0ee72e4",
   "1585282703833149215": "85195703eb3d",
   "1585337537164214423": "9b15d95543a0",
-  "1585337483338588301": "693e4f0fed51"
+  "1585337483338588301": "693e4f0fed51",
+  "1585335080686562119": "3451f12872a1",
+  "1585333721148481049": "18626689a7f5"
  },
  "ditahan": []
 }

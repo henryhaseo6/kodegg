@@ -4271,3 +4271,28 @@ Catatan AI: Keempat kode ada di daftar 'Previous Codes', jadi sudah tidak berlak
 
 **Tanpa kode & tanpa catatan (1):** Make Soccer Players (berubah +9/−0 baris)
 
+## 2026-12-23 16:57 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Sorcerer Tower Defense · 13143 pemain · [deskripsi](https://www.roblox.com/games/17720162456/)
+Versi 2026-12-23 16:53 UTC · berubah +8/−9 baris
+  + `⬆️ Update 33.0`
+  + `🎄 The Christmas Update is here! 🎄`
+  + `Protect your candles in the new Christmas Arena, beat enemies carrying gifts to earn Snowflakes, and open Christmas Gifts to get new units!`
+  + `4 new units:`
+  + `- Curse Manipulator (Evil Santa) [NEW SPECIAL GRADE]`
+  + `- Stars Sorcerer (North Star) [NEW MYTHIC]`
+  + `- Snowman Sorcerer [NEW LEGENDARY]`
+  + `- Santa's Workshop [NEW FARM UNIT, BUNDLE]`
+  − `⬆️ Update 32.0`
+  − `🎉 2nd Anniversary Event is here! 🎉`
+  − `Smash piñatas at the end of every stage, take down the Great Piñata in Piñata Rush, and roll brand new Anniversary Traits at the Cauldron!`
+  − `New units:`
+  − `- Cursed Sorcerer (Wrangler) [NEW ANNIVERSARY]`
+  − `- Dance Floor [NEW MYTHIC]`
+  − `- Party Sorcerer [NEW LEGENDARY]`
+  − `- Candy Machine [ANNIVERSARY BUNDLE]`
+  − `- Boogie Sorcerer (Anniversary)`
+Kode: tidak ada
+Catatan AI: Deskripsi menyebut '3 New Codes!' tetapi tidak mencantumkan kode apa pun, jadi tidak ada yang bisa disalin. 'VERSION ALPHA' adalah label versi, bukan kode.
+
