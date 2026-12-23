@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T12:42:08.642Z",
+ "updatedAt": "2026-12-23T13:07:36.541Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -32,6 +32,22 @@
     "isi": {
      "id": "Time Stop kini ditingkatkan dan pemain mendapat 3 Revives gratis. NINJA Pack baru bisa ditemukan di dalam game, bersama perbaikan bug dan peningkatan lainnya.",
      "en": "Time Stop has been improved and players get 3 free Revives. The new NINJA Pack can be discovered in-game, along with bug fixes and other improvements."
+    }
+   }
+  ],
+  "1-bow-forge": [
+   {
+    "id": "1585280902874465503",
+    "waktu": "2026-12-23T13:00:20.340Z",
+    "url": "https://www.roblox.com/events/2217190623434375947",
+    "jenis": "update",
+    "judul": {
+     "id": "Boss Krampus dan hadiah baru di Santa's Workshop",
+     "en": "Krampus boss and new gifts in Santa's Workshop"
+    },
+    "isi": {
+     "id": "Lawan Krampus bersama di Storm Gate untuk mendapat banyak Presents. Ada Christmas Admin Abuse bersama Santa Jake, dan World 4 kini dibuka pada Christmas Day.",
+     "en": "Team up against Krampus at the Storm Gate for a huge pile of Presents. There is also a Christmas Admin Abuse with Santa Jake, and World 4 now opens on Christmas Day."
     }
    }
   ],
@@ -4652,6 +4668,45 @@
     }
    }
   ],
+  "steal-an-anime-pack": [
+   {
+    "id": "1585279700647813181",
+    "waktu": "2026-12-23T12:55:13.914Z",
+    "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1585279617630085192",
+    "jenis": "update",
+    "judul": {
+     "id": "UPDATE 6 (53 NEW UNITS and MORE)",
+     "en": "UPDATE 6 (53 NEW UNITS and MORE)"
+    },
+    "isi": {
+     "id": "Dua rarity baru, BOUNDLESS dan IMPOSSIBLE, datang bersama dungeon GHOUL'S PLAYGROUND, raid INFINITE TRAIN, banner MOONFALL, dan zone HELL'S PARADISE.",
+     "en": "Two new rarities, BOUNDLESS and IMPOSSIBLE, arrive with the GHOUL'S PLAYGROUND dungeon, the INFINITE TRAIN raid, the MOONFALL banner and the HELL'S PARADISE zone."
+    },
+    "rincian": {
+     "id": [
+      "Rarity: BOUNDLESS lebih langka dari ABOVE ALL, dan IMPOSSIBLE adalah rarity tertinggi yang baru dimiliki 1 unit",
+      "Dungeon: GHOUL'S PLAYGROUND berisi 8 unit baru sampai BOUNDLESS dan 17 gear baru, dan IXA Quinque, senjata raid terkuat, tersembunyi di dalamnya",
+      "Aura: Kagune Aura [BOUNDLESS] berisi 4 kagune hidup dan hanya tersedia 7 hari",
+      "Raid: INFINITE TRAIN punya 8 unit baru, 10 raid gear, title baru, mode Hard dan Nightmare dengan luck lebih besar, dan Cell Transfer untuk memindahkan grade atau trait ke unit lain",
+      "Banner: MOONFALL berisi 10 unit summon baru, memakai Moon Shards atau Blood Moon Shards untuk PAID x10, dan ada duo Goja & Sakuna di STARFALL serta Goko & Vegota di ECLIPSE",
+      "SHENRAN: kumpulkan 7 Dragon Bolls untuk summon Shenran, unit IMPOSSIBLE pertama, selama 14 hari",
+      "Zone: HELL'S PARADISE berisi 24 unit baru sampai BOUNDLESS",
+      "Lainnya: mutation GALAXY x35, Universal Syringe, TURBO MODE, slot WEAPON di GEARS, 2 grade dan 3 trait baru, serta jalan lebih cepat kalau Speed tinggi"
+     ],
+     "en": [
+      "Rarities: BOUNDLESS is rarer than ABOVE ALL, and IMPOSSIBLE is the highest rarity, with only 1 unit so far",
+      "Dungeon: GHOUL'S PLAYGROUND has 8 new units up to BOUNDLESS and 17 new gears, and the IXA Quinque, the strongest raid weapon, is hidden inside",
+      "Aura: Kagune Aura [BOUNDLESS] has 4 living kagune and is available for 7 days only",
+      "Raid: INFINITE TRAIN has 8 new units, 10 raid gears, new titles, Hard and Nightmare modes with more luck, and Cell Transfer to move a grade or a trait to another unit",
+      "Banner: MOONFALL has 10 new summon units, uses Moon Shards or Blood Moon Shards for PAID x10, and adds the duos Goja & Sakuna on STARFALL and Goko & Vegota on ECLIPSE",
+      "SHENRAN: collect the 7 Dragon Bolls to summon Shenran, the first IMPOSSIBLE unit, for 14 days only",
+      "Zone: HELL'S PARADISE has 24 new units up to BOUNDLESS",
+      "Also new: GALAXY mutation x35, Universal Syringe, TURBO MODE, a WEAPON slot in GEARS, 2 new grades and 3 new traits, and faster walking with more Speed"
+     ]
+    },
+    "besar": true
+   }
+  ],
   "strike-warfare": [
    {
     "id": "1583559655752856643",
@@ -5695,7 +5750,6 @@
   "1583746316293644341": "57ec7fe1f079",
   "1583746314326507631": "bbf3a6ecbe67",
   "1582343965901652666": "17053975b0ea",
-  "1582004227277736881": "8710703f0963",
   "1582729003008343534": "4c574b4b1047",
   "1583773989707186310": "d4ae042d4afb",
   "1583795766970032209": "2d9cb662f9f1",
@@ -6430,7 +6484,10 @@
   "1585268953113169982": "ae6c5d99ce30",
   "1585275022141038695": "8c3170ee662b",
   "1585274473286996050": "ad1f00450518",
-  "1585274396459794483": "790484406b33"
+  "1585274396459794483": "790484406b33",
+  "1585280902874465503": "919c50568861",
+  "1585279700647813181": "293e78eb3e02",
+  "1585279869745365096": "30d9c1eeb819"
  },
  "ditahan": []
 }

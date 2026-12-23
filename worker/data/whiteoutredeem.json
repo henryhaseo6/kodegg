@@ -1,26 +1,26 @@
 {
- "dicoba": "2026-12-23T12:01:29.131Z",
+ "dicoba": "2026-12-23T13:01:49.780Z",
  "gagal": null,
  "kartu": [
   {
    "code": "Winter26",
    "status": "active",
-   "terakhir": "2026-12-23T12:00:00.000Z"
+   "terakhir": "2026-12-23T12:54:00.000Z"
   },
   {
    "code": "WOS27TGS",
    "status": "active",
-   "terakhir": "2026-12-23T11:25:00.000Z"
+   "terakhir": "2026-12-23T12:54:00.000Z"
   },
   {
    "code": "gogoWOS",
    "status": "active",
-   "terakhir": "2026-12-23T11:25:00.000Z"
+   "terakhir": "2026-12-23T12:54:00.000Z"
   },
   {
    "code": "VIP1219",
    "status": "expired",
-   "terakhir": "2026-12-23T12:01:00.000Z"
+   "terakhir": "2026-12-23T13:01:00.000Z"
   },
   {
    "code": "WINTER1219",
@@ -95,7 +95,7 @@
   {
    "code": "VIP1021",
    "status": "expired",
-   "terakhir": "2026-12-23T12:01:00.000Z"
+   "terakhir": "2026-12-23T13:01:00.000Z"
   },
   {
    "code": "WOS1018",
@@ -121,7 +121,132 @@
    "code": "WOS1007",
    "status": "expired",
    "terakhir": "2026-10-10T00:00:00.000Z"
+  },
+  {
+   "code": "THXTeacher",
+   "status": "expired",
+   "terakhir": "2026-10-12T12:05:00.000Z"
+  },
+  {
+   "code": "GAECHEONJEOL",
+   "status": "expired",
+   "terakhir": "2026-10-07T12:50:00.000Z"
+  },
+  {
+   "code": "26FullMoon",
+   "status": "expired",
+   "terakhir": "2026-10-05T17:32:00.000Z"
+  },
+  {
+   "code": "FallEquinox26",
+   "status": "expired",
+   "terakhir": "2026-09-27T00:52:00.000Z"
+  },
+  {
+   "code": "JPsilverweek26",
+   "status": "expired",
+   "terakhir": "2026-09-25T11:19:00.000Z"
+  },
+  {
+   "code": "WOS0919",
+   "status": "expired",
+   "terakhir": "2026-09-25T11:20:00.000Z"
+  },
+  {
+   "code": "K5aM8vzKq",
+   "status": "expired",
+   "terakhir": "2026-09-25T11:20:00.000Z"
+  },
+  {
+   "code": "WOS0909",
+   "status": "expired",
+   "terakhir": "2026-09-12T02:35:00.000Z"
+  },
+  {
+   "code": "4dp5ZGM4c",
+   "status": "expired",
+   "terakhir": "2026-09-12T02:35:00.000Z"
+  },
+  {
+   "code": "100gomYTKOR",
+   "status": "expired",
+   "terakhir": "2026-11-10T19:16:00.000Z"
+  },
+  {
+   "code": "WOS0812",
+   "status": "expired",
+   "terakhir": "2026-11-12T16:12:00.000Z"
+  },
+  {
+   "code": "K6ZbjAXK6",
+   "status": "expired",
+   "terakhir": "2026-11-29T00:47:00.000Z"
+  },
+  {
+   "code": "wm6B7MM4u",
+   "status": "expired",
+   "terakhir": "2026-11-20T12:50:00.000Z"
+  },
+  {
+   "code": "VIP0815",
+   "status": "expired",
+   "terakhir": "2026-11-15T08:54:00.000Z"
+  },
+  {
+   "code": "WOS0815",
+   "status": "expired",
+   "terakhir": "2026-11-16T04:02:00.000Z"
+  },
+  {
+   "code": "summer26jp",
+   "status": "expired",
+   "terakhir": "2026-11-14T23:36:00.000Z"
+  },
+  {
+   "code": "WOS0806",
+   "status": "expired",
+   "terakhir": "2026-11-07T07:51:00.000Z"
+  },
+  {
+   "code": "WOS0803",
+   "status": "expired",
+   "terakhir": "2026-11-03T23:15:00.000Z"
+  },
+  {
+   "code": "0803FORU",
+   "status": "expired",
+   "terakhir": "2026-11-03T01:10:00.000Z"
+  },
+  {
+   "code": "47ar5vzKz",
+   "status": "expired",
+   "terakhir": "2026-11-01T04:32:00.000Z"
+  },
+  {
+   "code": "WOS0804",
+   "status": "expired",
+   "terakhir": "2026-11-01T21:37:00.000Z"
+  },
+  {
+   "code": "FB4Million",
+   "status": "expired",
+   "terakhir": "2026-10-29T00:19:00.000Z"
+  },
+  {
+   "code": "GuDokYTKOR",
+   "status": "unknown",
+   "terakhir": "2026-12-03T11:09:00.000Z"
+  },
+  {
+   "code": "2ndYoutubeKR",
+   "status": "unknown",
+   "terakhir": "2026-10-29T17:19:00.000Z"
+  },
+  {
+   "code": "1stYoutubeKR",
+   "status": "unknown",
+   "terakhir": "2026-10-11T17:34:00.000Z"
   }
  ],
- "dibaca": "2026-12-23T12:01:29.131Z"
+ "dibaca": "2026-12-23T13:01:49.780Z"
 }

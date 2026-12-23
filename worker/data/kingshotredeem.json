@@ -1,7 +1,22 @@
 {
- "dicoba": "2026-12-23T11:38:24.000Z",
+ "dicoba": "2026-12-23T13:01:49.782Z",
  "gagal": null,
  "kartu": [
+  {
+   "code": "KS27TGS",
+   "status": "active",
+   "terakhir": "2026-12-23T11:46:00.000Z"
+  },
+  {
+   "code": "FORTHEKINGDOM",
+   "status": "active",
+   "terakhir": "2026-12-23T11:47:00.000Z"
+  },
+  {
+   "code": "VIP777",
+   "status": "active",
+   "terakhir": "2026-12-23T11:47:00.000Z"
+  },
   {
    "code": "WINTER1220",
    "status": "expired",
@@ -58,19 +73,9 @@
    "terakhir": "2026-11-30T01:17:00.000Z"
   },
   {
-   "code": "KS27TGS",
-   "status": "unknown",
-   "terakhir": "2026-12-18T14:57:00.000Z"
-  },
-  {
    "code": "11OFFICIALSTORE08",
    "status": "unknown",
    "terakhir": "2026-11-08T12:07:00.000Z"
-  },
-  {
-   "code": "FORTHEKINGDOM",
-   "status": "unknown",
-   "terakhir": "2026-11-05T13:49:00.000Z"
   },
   {
    "code": "KS1104",
@@ -103,15 +108,10 @@
    "terakhir": "2026-10-13T06:33:00.000Z"
   },
   {
-   "code": "VIP777",
-   "status": "unknown",
-   "terakhir": "2026-10-23T12:57:00.000Z"
-  },
-  {
    "code": "Kingshot888",
    "status": "unknown",
    "terakhir": "2026-10-12T12:01:00.000Z"
   }
  ],
- "dibaca": "2026-12-23T11:38:24.000Z"
+ "dibaca": "2026-12-23T13:01:49.782Z"
 }

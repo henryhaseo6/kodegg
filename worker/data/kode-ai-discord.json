@@ -2332,6 +2332,42 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1585279700647813181": {
+   "sidik": "dd492264a0ff",
+   "versi": 2,
+   "waktu": "2026-12-23T13:01:40.231Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
+  },
+  "1585279869745365096": {
+   "sidik": "8c1939e21e9a",
+   "versi": 2,
+   "waktu": "2026-12-23T13:01:38.317Z",
+   "kode": [
+    "HellsParadise",
+    "HolyGrades",
+    "FallenAngel",
+    "LotusGifts",
+    "DragonWish",
+    "UPDATE6",
+    "Richy"
+   ],
+   "hadiah": {
+    "hellsparadise": "x3 Speed (1h30)",
+    "holygrades": "x2 Grade Luck (1h)",
+    "fallenangel": "x2 Trait Luck (1h)",
+    "lotusgifts": "x2 Gift Luck (4h)",
+    "dragonwish": "8 Divinity Spins",
+    "update6": "x2 Dungeon Drops (2h45)",
+    "richy": "x2 Cash (1h30)"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "richy": "kode"
+   }
   }
  }
 }
