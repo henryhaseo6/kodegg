@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T03:11:23.864Z",
+ "updatedAt": "2026-12-23T04:06:32.737Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1100,6 +1100,12 @@
   ],
   "catch-and-ride-a-sandworm": [
    {
+    "id": "4389385288328282735",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-23T21:00:22.563Z",
+    "akhir": "2027-01-06T21:00:22.563Z"
+   },
+   {
     "id": "2324709984184697499",
     "judul": "Christmas Admin Abuse",
     "mulai": "2026-12-25T21:00:22.563Z",
@@ -1132,6 +1138,14 @@
     "judul": "WINTER SEASON UPD!",
     "mulai": "2026-12-23T14:30:49.363Z",
     "akhir": "2027-01-09T12:52:49.363Z"
+   }
+  ],
+  "chop-a-forest": [
+   {
+    "id": "8053292811088429737",
+    "judul": "New Egg, Skins & More",
+    "mulai": "2026-12-27T20:00:34.305Z",
+    "akhir": "2026-12-30T20:00:34.305Z"
    }
   ],
   "chop-a-tree-and-grow-an-egg": [

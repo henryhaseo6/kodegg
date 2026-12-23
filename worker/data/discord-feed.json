@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T03:22:35.343Z",
+ "updatedAt": "2026-12-23T04:01:16.915Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,18 +22,18 @@
   "1582806347139907654": "1584990236709093512",
   "1582830229150499087": "1585117837650034830",
   "1583047144301006979": "1584969763283800185",
-  "1583056298260439101": "1584510973534797845",
+  "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585132515985981452",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585013451854585939",
-  "1583710403215630387": "1585132327288180867",
+  "1583710403215630387": "1585135487495180389",
   "1583839939781599292": "1585125676493570133",
   "1584088213268594859": "1584954834916737229",
-  "1584114733475438642": "1585135145810264236",
+  "1584114733475438642": "1585138559784845414",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585134142222241846",
   "1584636479571886150": "1585019567049277442",
-  "1584951581517021235": "1584980106353316096"
+  "1584951581517021235": "1585136963130884217"
  },
  "pesan": [
   {
@@ -9448,7 +9448,7 @@
    "kandidat": [
     {
      "kode": "35KLIKES",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "Code: **35KLIKES** (lasts 7 days) Next code at 50K likes!",
@@ -10576,7 +10576,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2135571378799869957 【4th Anniversary Global Creator Contest Voting Event】 The 4th Anniversary Global Creator Contest, celebrating the 4th Anniversary of GODDESS OF VICTORY: NIKKE, has received countless amazing entries from creators around the ",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585131398291914824",
@@ -10716,7 +10717,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2135574868649562137) Betsy: A Familiar Silhouette Once More | Reverse: 1999 \"I want them to fly higher and faster,",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585135145810264236",
@@ -10731,6 +10733,70 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "[▻](https://video.twimg.com/amplify_video/2135308988090875904/vid/avc1/1080x1920/RrTHDG7sGr3U-C_1.mp4)",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1585135487004446772",
+   "waktu": "2026-12-23T03:22:30.495000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585133670145069200",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2135574868649562137) Betsy: A Familiar Silhouette Once More | Reverse: 1999 \"I want them to fly higher and faster, that is our"
+  },
+  {
+   "id": "1585135487495180389",
+   "waktu": "2026-12-23T03:22:30.612000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585133674377252917",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2135308988090875904/vid/avc1/1080x1920/RrTHDG7sGr3U-C_1.mp4)"
+  },
+  {
+   "id": "1585136953974587433",
+   "waktu": "2026-12-23T03:28:20.248000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1585130337359364127",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2135571378799869957 【4th Anniversary Global Creator Contest Voting Event】 The 4th Anniversary Global Creator Contest, celebrating the 4th Anniversary of GODDESS OF VICTORY: NIKKE, has received countless amazing entries from creators around the "
+  },
+  {
+   "id": "1585136963130884217",
+   "waktu": "2026-12-23T03:28:22.431000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1585130337359364127",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2135571378799869957 【4th Anniversary Global Creator Contest Voting Event】 The 4th Anniversary Global Creator Contest, celebrating the 4th Anniversary of GODDESS OF VICTORY: NIKKE, has received countless amazing entries from creators around the "
+  },
+  {
+   "id": "1585138559784845414",
+   "waktu": "2026-12-23T03:33:15.532Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1585138192485449899",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Good morning/afternoon/evening to all This is message from all SAAP team: Thanks to you all for 50K members, thats big goal for us. We appreciate you all for a lot of support, ideas , bug reports and some giveaways that were made by you guys! WISH YOU HEALTH, LUCK, RICHNESS AND E",
    "ai": true
   }
  ]

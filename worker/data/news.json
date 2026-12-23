@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-23T03:22:58.697Z",
+  "updatedAt": "2026-12-23T04:01:42.016Z",
   "counts": {
     "active": 107,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Happy Birthday, Ben | Tallied Up",
+        "id": "Selamat Ulang Tahun, Ben | Waktunya Telah Tiba"
+      },
+      "excerpt": {
+        "en": "\"Ahh, nothing beats Old Duyi's massage parlor. This feels amazing...\" \"The service this time around's even better than before!\" \"We finally... closed the books for this year withou",
+        "id": "\"Tempat pijat Kakek Duyi memang luar biasa, haaah—\" \"Layanan baru kali ini bahkan lebih baik dari sebelumnya—\" \"Rekap akhir tahun kali ini... akhirnya selesai juga dengan lancar..."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/0/0d14827ba5a52ac91fa096f53d703138_1901441799998704150.jpeg",
+      "url": "https://www.hoyolab.com/article/47913651",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:07.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -1049,22 +1097,6 @@
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
-        "en": "Innominate Negative | Firefly",
-        "id": "Negatif Tanpa Nama | Firefly"
-      },
-      "excerpt": {
-        "en": "The girl who flies to the flames will once again ignite the long night. Welcome to Terra Innominata.",
-        "id": "Sang gadis yang menerjang api akan kembali menyalakan malam panjang. Selamat datang di Terra Innominata."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ed69b04e9bfd060231821253ee74ca99_6968609402833442418.png",
-      "url": "https://www.hoyolab.com/article/47759133",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-11T13:05:07.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
         "en": "Version 4.8 Store Update",
         "id": "Baru di Toko Versi 4.8"
       },
@@ -1430,22 +1462,6 @@
       "publishedAt": "2026-12-02T04:15:01.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Bangboo Manual | Pom-Pom",
-        "id": "Buku Manual Bangboo | \"Pom-Pom\""
-      },
-      "excerpt": {
-        "en": "\"Out of the way! All you Ethereals up ahead, listen up:\" \"This whole area's getting cleaned up today, and Pom-Pom's in charge!\"",
-        "id": "\"Minggir! Para Ethereal, dengarkan baik-baik—\" \"Hari ini, Pom-Pom yang bertugas membersihkan area ini!\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/0/dc58f09ca211d68842af18ecb40b22cb_3924605325029808707.jpeg",
-      "url": "https://www.hoyolab.com/article/47629507",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:00:03.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -1700,22 +1716,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5810",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-24T08:31:26.000Z"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦ Stellis' Heartbeat - Luke ✦ Limited-Time Event Preview",
-        "id": "✦ Stellis' Heartbeat - Luke ✦ Limited-Time Event Preview"
-      },
-      "excerpt": {
-        "en": "On 2026/11/27, Luke's birthday event, Stellis' Heartbeat - Luke, is about to begin! A gentle breeze sweeps through the courtyard as snowflakes drift softly to the ground, while lay",
-        "id": "On 2026/11/27, Luke's birthday event, Stellis' Heartbeat - Luke, is about to begin! A gentle breeze sweeps through the courtyard as snowflakes drift softly to the ground, while lay"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/23/01ac4f5a667903e3d430d35b29707b41_4597211096756533511.jpg",
-      "url": "https://www.hoyolab.com/article/47546369",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-11-24T02:00:04.000Z"
     }
   ],
   "archive": [

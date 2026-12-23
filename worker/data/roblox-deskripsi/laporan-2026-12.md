@@ -4007,3 +4007,16 @@ Kode:
 - BARU · **4KCCU** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - BARU · **DEMONKINREALM** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-23 04:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MERRYXMAS** · horror-one-block-but-anime — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HORRORANIME** · horror-one-block-but-anime — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### horror-one-block-but-anime · 0 pemain
+Versi 2026-12-23 04:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **MERRYXMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **HORRORANIME** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
