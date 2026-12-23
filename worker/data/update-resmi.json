@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:58:15.872Z",
+ "updatedAt": "2026-12-23T03:11:23.861Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -451,6 +451,22 @@
     "isi": {
      "id": "Update Part 2 menambahkan banner SHRINE MAIDEN, skin senjata, costume baru di Snowflake Shop, dan new settings. Bonus 2X GEMS berlaku di akhir pekan. Christmas Event dimulai 24 Desember, dan New Year 2027 dimulai 1 Januari 2027.",
      "en": "Update Part 2 adds the SHRINE MAIDEN banner, weapon skins, new costumes in Snowflake Shop, and new settings. 2X GEMS applies on weekends. Christmas Event starts December 24, and New Year 2027 starts January 1, 2027."
+    }
+   }
+  ],
+  "anime-girl-card-farm": [
+   {
+    "id": "1583876634921390883",
+    "waktu": "2026-12-19T16:00:16.770Z",
+    "url": "https://www.roblox.com/events/7300120531760710211",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update #2 membawa konten khusus Natal",
+     "en": "Christmas Update #2 brings Christmas-only content"
+    },
+    "isi": {
+     "id": "Ada konten baru di Christmas Update #2, termasuk konten eksklusif yang hanya untuk Christmas.",
+     "en": "Christmas Update #2 has new content, including exclusive content that is only for Christmas."
     }
    }
   ],
@@ -5611,7 +5627,6 @@
   "1583861701777598678": "8a40af75ea25",
   "1583635086069629100": "5bb6f6600ead",
   "1583861701647238532": "b5ca4adb05c6",
-  "1581868535461544071": "14531925debc",
   "1583891818008216799": "35619b26cc02",
   "1583574785294835594": "e9326e3f3145",
   "1583964644967005418": "793e6146782e",
@@ -6066,7 +6081,16 @@
   "1585084764610980476": "befa7e349a23",
   "1585117837650034830": "05cb4ad06357",
   "1585125676493570133": "1db158b5f8b1",
-  "1585122441012300177": "54740e6d864d"
+  "1585122441012300177": "54740e6d864d",
+  "1583876634921390883": "d7ed11446639",
+  "1585129502177235068": "a80393e31a03",
+  "1585129582661468241": "fcd53ed00732",
+  "1585129653801062532": "df1538b25fed",
+  "1585129684725665977": "5b18910f8500",
+  "1585129788182495535": "ef6f161d67bb",
+  "1585129929656242280": "abc61d8020b7",
+  "1585129547958067211": "45cf437c600c",
+  "1585129862337794109": "6f3436951baa"
  },
  "ditahan": []
 }
