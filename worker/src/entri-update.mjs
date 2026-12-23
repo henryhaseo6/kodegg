@@ -7,11 +7,18 @@
 // lebih dulu, update log lengkap menyusul di Discord). Pesan yang menyusul MELENGKAPI entri bot yang
 // sudah ada, bukan dibuang sebagai kabar yang sama. Entri tulisan tangan tak pernah diubah bot.
 // Fakta dijaga `periksaEntri`: semua angka, istilah, dan nama berhuruf besar harus ada di teks aslinya.
+import { masukSetara, petunjukTersimpan } from "./biaya-ai.mjs";
 import { alasanTemuan, indeksPoin } from "./periksa-ai.mjs";
 import { ATURAN_BACA, JENIS, periksa, rata, sampaiKapan, sudahLewat } from "./update-resmi.mjs";
 
 export const BUTIR_MAKS = 8;
 const TERCATAT = 10, CONTOH = 2;
+// Entri lama cukup judul dan intinya supaya kabar yang sama dikenali; poinnya cuma perlu untuk entri yang
+// masih mungkin dilengkapi. Bagian ini dulu seperlima isi tiap permintaan (diukur 23 Des 2026).
+const BERINCI = 3, DILENGKAPI_HARI = 14;
+
+/** Konteks chat untuk satu pesan: yang panjang menjelaskan dirinya sendiri, yang pendek butuh chat sebelumnya. Murni. */
+export const takaranKonteks = (teks) => (String(teks ?? "").length >= 600 ? { maks: 3, huruf: 250, terkait: 0 } : { maks: 5, huruf: 350, terkait: 3 });
 
 export const PETUNJUK_ENTRI = `Kamu menulis halaman "Update" sebuah game di situs KodeGG, dalam bahasa Indonesia dan bahasa Inggris, dari pengumuman resmi developernya. Pembacanya pemain yang ingin cepat tahu apa yang berubah.
 
@@ -94,7 +101,10 @@ export function hanyaKode(teks, dikenal) {
   return s.length < 200 && !!awal && !!(dikenal?.has(awal) || dikenal?.has(awal.replace(/!+$/, "")));
 }
 
-const rapi = (s) => String(s ?? "").replace(/\s*[—–]\s*/g, ", ").replace(/\s+/g, " ").trim();
+// Tanda hubung panjang jadi koma, kecuali yang berarti "sampai": "Rebirths 6–10" pernah jadi "6, 10" (uji 23 Des 2026).
+const RENTANG = /(?<=\d[KMB%]?)([—–])(?=[\p{L}+$]{0,3}\d)/giu;
+const RENTANG_RENGGANG = /(?<=\d[KMB%]?) – (?=[+$]?\d|(?:jan|feb|mar|apr|mei|may|jun|jul|agu|aug|sep|okt|oct|nov|des|dec)\p{L}*\.? \d)/giu;
+export const rapi = (s) => String(s ?? "").replace(RENTANG, "-").replace(RENTANG_RENGGANG, " - ").replace(/\s*[—–]\s*/g, ", ").replace(/\s+/g, " ").trim();
 
 /** Pagar satu entri. `teks` = gabungan teks pesan sumbernya (+ isi entri yang dilanjutkan). → { ok, alasan?, isi? } Murni. */
 export function periksaEntri(e, teks, { kode = [], nama = "", konteks = "" } = {}) {
@@ -136,11 +146,12 @@ const teksEntri = (u) => [u.judul?.id, u.judul?.en, u.isi?.id, u.isi?.en, ...(u.
  *   catatan = poinBertanggal; pesan = calon dari pilihCalon
  */
 export function bahanEntri({ bot = [], tangan = [], terjadwal = [], catatan = [], pesan, nama, perbaiki = null }) {
-  const batas = Date.parse(tangan[0]?.waktu ?? "") + 60_000 || 0, ini = new Set(pesan.map((p) => p.id));
+  const batas = Date.parse(tangan[0]?.waktu ?? "") + 60_000 || 0, ini = new Set(pesan.map((p) => p.id)), kini = Math.max(...pesan.map((p) => Date.parse(p.waktu) || 0));
   const tercatat = [
     ...bot.filter((u) => Date.parse(u.waktu) > batas).map((u) => ({ id: u.id, waktu: u.waktu, judul: u.judul.id, isi: u.isi.id, ...(u.rincian ? { rincian: u.rincian.id } : {}), ...(ini.has(u.id) ? { diedit: true } : {}) })),
     ...[...terjadwal.map((u) => [u, { terjadwal: true }]), ...tangan.slice(0, TERCATAT).map((u) => [u, {}])].map(([u, tanda]) => ({ waktu: u.waktu, judul: u.id[0], isi: u.id[1], ...(u.rincian ? { rincian: u.rincian.id } : {}), ...tanda })),
-  ].sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu)).slice(0, TERCATAT);
+  ].sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu)).slice(0, TERCATAT)
+    .map(({ rincian, ...u }, i) => (rincian && (i < BERINCI || u.diedit || (u.id && Date.parse(u.waktu) >= kini - DILENGKAPI_HARI * 864e5)) ? { ...u, rincian } : u));
   const contoh = tangan.filter((u) => u.rincian).slice(0, CONTOH).map((u) => ({ judul_id: u.id[0], judul_en: u.en[0], isi_id: u.id[1], isi_en: u.en[1], rincian: u.rincian.id.map((r, i) => ({ id: r, en: u.rincian.en[i] })), besar: !!u.besar }));
   return { game: nama, tercatat, ...(catatan.length ? { catatan } : {}), contoh, pesan: pesan.map(({ id, waktu, teks, sebelumnya: s, terkait: k }) => ({ id, waktu, teks, ...(s?.length ? { sebelumnya: s } : {}), ...(k?.length ? { terkait: k } : {}) })), ...(perbaiki ? { perbaiki } : {}) };
 }
@@ -158,11 +169,11 @@ export async function tulisEntri(client, { model, effort = "medium", game, nama,
   const per = new Map(pesan.map((p) => [p.id, p])), lama = new Map(bot.map((u) => [u.id, u]));
   const tanya = async (daftar, perbaiki = null) => {
     const res = await client.messages.create({
-      model, max_tokens: 16000, system: PETUNJUK_ENTRI,
+      model, max_tokens: 16000, system: petunjukTersimpan(PETUNJUK_ENTRI),
       messages: [{ role: "user", content: JSON.stringify(bahanEntri({ bot, tangan, terjadwal, catatan, pesan: daftar, nama, perbaiki })) }],
       output_config: { effort, format: { type: "json_schema", schema: SKEMA_ENTRI } },
     });
-    r.masuk += res.usage?.input_tokens ?? 0;
+    r.masuk += masukSetara(model, res.usage);
     r.keluar += res.usage?.output_tokens ?? 0;
     if (res.stop_reason !== "end_turn") return null;
     try { const d = JSON.parse(res.content.find((b) => b.type === "text").text).entri; return Array.isArray(d) ? d : null; } catch { return null; }
