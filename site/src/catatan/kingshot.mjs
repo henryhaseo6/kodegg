@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Kingshot (Century Games). Bahan: ekspor Discord resminya (#announcement, #patch_notes, #giveaway-n-code,
-// #social_media_feed = postingan Facebook resminya, #kingdom-transfer-preview, #event-guide, #general-guides, #game-data; 23 Des 2026),
+// #social_media_feed = postingan Facebook resminya, #kingdom-transfer-preview, #event-guide, #general-guides, #game-data, #community-guides; 23 Des 2026),
 // wiki resminya (kingshotwiki.com, 23 Des 2026) dan catatan versi 1.15.22 di App Store. Game ini tak punya bahasa Indonesia di App Store,
 // jadi nama fitur, event, item, dan mode dibiarkan dalam bahasa Inggris. Data kode: worker/src/riwayat-kingshot.mjs.
 // Hero ada di ./kingshot-hero.mjs, event di ./kingshot-event.mjs, tabel biaya di ./kingshot-tabel.mjs. Tak ada yang diuji di dalam game.
@@ -29,7 +29,7 @@ export default {
       "Town Center, Governor Gear and Charm costs, the kingdom timeline, troop formations and Truegold priorities.",
     ),
   },
-  diperbarui: "2026-12-23T15:05:00Z",
+  diperbarui: "2026-12-23T13:31:00Z",
   gambarAtas: { src: "/assets/catatan/kingshot-atas.webp", besar: "/assets/catatan/kingshot-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Century Games",
   ringkas: t(
@@ -169,6 +169,9 @@ export default {
         b(["Cukup 3 set", "Only 3 sets"], "Pilih satu Infantry, satu Cavalry, dan satu Archer terkuat, lalu taruh semua XP dan Forgehammer di sana.", "Pick your strongest Infantry, Cavalry and Archer, then put all XP and Forgehammers there."),
         b("Infantry", "Chestplate dan Gloves dulu, untuk Health.", "Chestplate and Gloves first, for Health."),
         b("Archer & Cavalry", "Helmet dan Boots dulu, untuk Lethality.", "Helmet and Boots first, for Lethality."),
+        b(["Urutan lengkap", "Full order"], "Health Infantry, Lethality Archer, Lethality Cavalry, Health Archer, Lethality Infantry, lalu Health Cavalry.", "Infantry Health, Archer Lethality, Cavalry Lethality, Archer Health, Infantry Lethality, then Cavalry Health."),
+        b(["Bonus gear merah", "Red gear bonuses"], "+20, +60, dan +100 menambah stat pasukan. +40 dan +80 cuma untuk Arena dan Conquest, jadi langsung kejar level berikutnya.", "+20, +60 and +100 add troop stats. +40 and +80 only help in Arena and Conquest, so go straight for the next one."),
+        b(["Salah pilih gear", "Upgraded the wrong gear"], "XP kembali 100% lewat Reforge, tetapi Forgehammer cuma 50%.", "Reforging returns 100% of the XP but only 50% of the Forgehammers."),
       ],
     },
     {
@@ -180,6 +183,7 @@ export default {
         b("Archer", "Ring dan Staff.", "Ring and Staff."),
         b(["Bonus set", "Set bonus"], "3 potong dengan tier yang sama memberi Defense, dan 6 potong memberi Attack. Naikkan semuanya merata supaya bonusnya tidak hilang.", "3 pieces of the same tier give Defense, and 6 pieces give Attack. Level them evenly to keep the bonus."),
         b(["Bonus sejak 19 Oktober 2026", "Bonus since 19 October 2026"], "Governor Gear Legendary ke atas juga menambah Deployment Capacity.", "Governor Gear of Legendary tier or higher also adds Deployment Capacity."),
+        b(["Charm Lv. 4", "Lv. 4 Charms"], "Saran pemain: jangan berhenti di sini. Lv. 3 ke 4 cuma menambah 3%, sedangkan Lv. 4 ke 5 menambah 6%.", "Player advice: do not stop here. Lv. 3 to 4 adds only 3%, while Lv. 4 to 5 adds 6%."),
         b(["Bahan berlebih", "Spare materials"], "Bisa ditukar dengan bahan Gear atau Charm lain di layar Gear, setelah kingdom mencapai progres tertentu.", "You can exchange them for other Gear or Charm materials on the Gear screen once your kingdom has progressed far enough."),
       ],
     },
@@ -193,6 +197,40 @@ export default {
         b(["Bangunan pertama", "First buildings"], "Bangunan pasukan. Infantry dulu untuk PvP dan Viking Vengeance, Archer dulu untuk Bear Hunt.", "Troop buildings. Infantry first for PvP and Viking Vengeance, Archers first for Bear Hunt."),
         b("Embassy & Command Center", "Embassy dinaikkan pelan-pelan karena selalu jadi syarat. Command Center penting untuk pemimpin rally.", "Raise the Embassy steadily because it is always required. The Command Center matters for rally leaders."),
         b(["Yang bisa ditunda", "What can wait"], "Infirmary cukup sampai Lv. 30, dan Town Center dinaikkan terakhir.", "The Infirmary can stop at Lv. 30, and the Town Center comes last."),
+      ],
+    },
+    {
+      judul: t("Hari pertama di kingdom baru", "Your first day in a new kingdom"),
+      ket: t("Saran pemain di Discord resminya, Juni 2026.", "Player advice on the official Discord, June 2026."),
+      baris: [
+        b("Chapter Mission", "Kerjakan dulu, karena memberi resource dan speedup paling banyak di awal.", "Do these first, because they give the most resources and speedups early on."),
+        b(["Bangunan", "Buildings"], "Town Center, bangunan pasukan, Academy, lalu bangunan resource.", "Town Center, troop buildings, Academy, then resource buildings."),
+        b(["Antrean bangunan kedua", "Second builder"], "Buka permanen dengan Gems secepatnya.", "Unlock it permanently with Gems as soon as you can."),
+        b(["Riset", "Research"], "Construction Speed dan Research Speed di cabang Growth.", "Construction Speed and Research Speed in the Growth branch."),
+        b("Alliance", "Pilih yang masuk 3 besar supaya bantuan bangunannya cepat.", "Join a top 3 Alliance to get building help quickly."),
+        b(["Kunci recruit", "Recruitment keys"], "Kumpulkan sampai 10, lalu pakai sekaligus.", "Save them until you have 10, then use them together."),
+      ],
+    },
+    {
+      judul: t("Dekrit Court of Justice: urutan supaya resource maksimal", "Court of Justice decrees: the best order for resources"),
+      ket: t("Hasil percobaan pemain di Discord resminya, Juli 2026, dan sebagian masih perkiraan. Satu hari di dalam kota sekitar 12 menit waktu nyata.", "Tested by a player on the official Discord, July 2026, and partly still a guess. One day in town takes about 12 minutes of real time."),
+      baris: [
+        b("1. Urgent Mobilization", "Semua warga bekerja tanpa tidur selama sekitar 24 menit.", "All residents work without sleep for about 24 minutes."),
+        b("2. Productivity Day", "Hasil Bread, Wood, Stone, dan Iron +100% selama sekitar 12 menit. Nyalakan selama dekrit pertama masih berjalan.", "Bread, Wood, Stone and Iron output +100% for about 12 minutes. Start it while the first decree is still running."),
+        b("3. Rush Job", "Memberi hasil menurut produksi saat itu, jadi pakai saat produksinya sedang tertinggi.", "Pays out based on current production, so use it at the peak."),
+        b("4. Festivities", "Mengembalikan Mood warga. Baru bisa dipakai setelah Urgent Mobilization selesai.", "Restores the residents' Mood. It only works after Urgent Mobilization has ended."),
+        b("Double Time", "Waktu bangunan 20% lebih singkat, untuk yang dimulai dalam 5 menit setelahnya.", "Construction takes 20% less time for anything started within the next 5 minutes."),
+      ],
+    },
+    {
+      judul: t("Oasis Island: yang dikerjakan lebih dulu", "Oasis Island: what to do first"),
+      ket: t("Saran pemain di Discord resminya.", "Player advice on the official Discord."),
+      baris: [
+        b("Fountain of Life", "Paling penting. Naikkan secepatnya, lalu Reservoir.", "The most important one. Raise it as fast as you can, then the Reservoir."),
+        b("Reservoir", "Taruh dekat kaktus, karena kaktus terdekat dibersihkan sendiri.", "Place it near cacti, because the nearest ones are cleared automatically."),
+        b(["Peti", "Chests"], "Buka semua peti sebelum menambah bangunan.", "Open every chest before adding buildings."),
+        b(["Bantuan harian", "Daily assists"], "3 bantuan sehari untuk memberi, dan 3 untuk menerima.", "3 assists a day to give, and 3 to receive."),
+        b(["Dekorasi pertama", "First decorations"], "Halo of Valor dan Construction Hut untuk Construction Speed, Oasis Springs untuk Research Speed, dan Picnic Mat untuk Training Speed.", "Halo of Valor and Construction Hut for Construction Speed, Oasis Springs for Research Speed, and Picnic Mat for Training Speed."),
       ],
     },
     {
@@ -242,6 +280,21 @@ export default {
         b("Isnor", "Untuk Eternity's Reach: XP +50%, Deployment Capacity +50.000, dan hero pulih 60% lebih cepat.", "For Eternity's Reach: XP +50%, Deployment Capacity +50,000, and heroes recover 60% faster.", "master-isnor"),
         b("Aena", "Untuk Merchant Empire: caravan 20% lebih cepat, dan 3 refresh gratis tambahan.", "For Merchant Empire: caravans travel 20% faster, with 3 extra free refreshes.", "master-aena"),
         b("Catherine", "Untuk mode harian: Trial Crystal +30%, 2 Pet Adventure tambahan, dan peti dari rally Terror.", "For daily modes: Trial Crystals +30%, 2 extra Pet Adventures, and chests from Terror rallies.", "master-catherine"),
+      ],
+    },
+    {
+      soal: "hero",
+      judul: t("Master: cukup sampai level berapa", "Masters: how far to level each one"),
+      ket: t("Saran pemain di Discord resminya, September 2026, untuk pemain gratis atau yang belanja sedikit.", "Player advice on the official Discord, September 2026, for free players and low spenders."),
+      baris: [
+        b("Wilson", "Minimal Lv. 40, lebih baik Lv. 80. Skill ke-2 memberi bahan untuk menaikkan semua Master lain.", "At least Lv. 40, better Lv. 80. His 2nd skill gives materials for every other Master."),
+        b("Pan", "Lv. 40, atau Lv. 60 kalau kingdom-mu sudah punya Advanced Truegold Research.", "Lv. 40, or Lv. 60 if your kingdom already has Advanced Truegold Research."),
+        b("Valora", "Lv. 50, cukup untuk 4 Forgehammer dan 4 Enhancement XP Part tambahan di Bear Hunt.", "Lv. 50, enough for 4 extra Forgehammers and 4 extra Enhancement XP Parts in Bear Hunt."),
+        b("Roman", "Lv. 30, untuk Arena Token +20% dan 1 barang diskon di Arena Shop.", "Lv. 30, for Arena Tokens +20% and 1 discounted item in the Arena Shop."),
+        b("Guinevere", "Lv. 30, setelah Wilson.", "Lv. 30, after Wilson."),
+        b("Isnor & Olander", "Lv. 40.", "Lv. 40."),
+        b("Catherine", "Lv. 60, atau Lv. 80 kalau sanggup.", "Lv. 60, or Lv. 80 if you can afford it."),
+        b("Cassia & Aena", "Belakangan saja. Cassia paling mahal, dan bonus Aena paling kecil manfaatnya.", "Leave them for later. Cassia costs the most, and Aena's bonuses help the least."),
       ],
     },
     {

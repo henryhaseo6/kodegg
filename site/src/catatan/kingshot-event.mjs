@@ -1,5 +1,5 @@
 // Halaman /event/ Kingshot. Bahan utama: halaman event di wiki resminya (kingshotwiki.com/events/<nama>, dibaca 23 Des 2026),
-// lalu catatan update resmi di #patch_notes. Yang dari panduan pemain di Discord resminya ditandai di `ket`.
+// lalu catatan update resmi di #patch_notes, dan panduan pemain di #community-guides (Discord resminya, 23 Des 2026). Yang dari panduan pemain di Discord resminya ditandai di `ket`.
 // Beda sumber: catatan update menang atas wiki yang lebih tua (Cesares Fury kini 25 stage, wiki masih 50; Viking Bounty milik Wilson).
 // Harga pack dan Transfer Pass tidak ditulis. Tak ada yang diuji di dalam game.
 import { jangkar } from "../lib/halaman-game.mjs";
@@ -40,6 +40,8 @@ export const event = {
         ["Cesares Fury", "Sebulan sekali, 3 hari", "–"],
         ["Eternity's Reach", "Tiap 2 minggu, Selasa, 30 menit", "Daftar paling lambat 15 menit sebelumnya"],
         ["Desert Trial", "Tiap 2 minggu, 3 hari", "Sampai Gen 4, lalu diganti Champion's Way"],
+        ["Blizzard Brawl", "Tidak rutin, 2 hari", "Town Center Lv. 25, mulai Gen 3"],
+        ["Icefire Showdown League", "Tidak rutin, seminggu", "Town Center Lv. 30"],
       ],
       en: [
         ["Kingdom of Power (KvK)", "Every 28 days, with the battle on a Saturday", "Kingdom about 70 days old, Town Center Lv. 16"],
@@ -64,6 +66,8 @@ export const event = {
         ["Cesares Fury", "Once a month, 3 days", "–"],
         ["Eternity's Reach", "Every 2 weeks on Tuesday, 30 minutes", "Register at least 15 minutes before"],
         ["Desert Trial", "Every 2 weeks, 3 days", "Until Gen 4, then Champion's Way replaces it"],
+        ["Blizzard Brawl", "Irregular, 2 days", "Town Center Lv. 25, from Gen 3"],
+        ["Icefire Showdown League", "Irregular, one week", "Town Center Lv. 30"],
       ],
     },
   },
@@ -186,12 +190,13 @@ export const ANGKA_EVENT = [
     b(["Kosongkan kotamu", "Empty your town"], "Tukar pasukan dengan anggota lain. Pasukan sendiri yang tertinggal mengurangi poin anggota yang membantu.", "Swap troops with other members. Your own troops left at home take points away from those helping you."),
     b(["Jangan Healing terlalu cepat", "Do not heal too early"], "Pasukan yang sembuh kembali ke kotamu dan mengurangi poin anggota yang membantu. Waktu yang aman hanya setelah stage 9, sebelum HQ diserang.", "Healed troops return to your town and take points away from those helping you. The safe moment is after stage 9, before the HQ is attacked."),
   ]),
-  ev("alliance", "Swordland Showdown", WIKI, [
+  ev("alliance", "Swordland Showdown", ["Dari wiki resminya. Angka poin per menit dan Undercellar dari panduan pemain di Discord resminya, Desember 2026.", "From the official wiki. Points per minute and Undercellars come from a player guide on the official Discord, December 2026."], [
     b(["Peserta", "Players"], "Dua legion per Alliance, masing-masing 30 pemain dan 10 cadangan. Cadangan bisa masuk setelah 3 menit kalau ada tempat kosong.", "Two legions per Alliance, each with 30 players and 10 substitutes. Substitutes can enter after 3 minutes if there is room."),
     b(["Legion 1 lebih penting", "Legion 1 matters most"], "Hasilnya menentukan hadiah semua anggota, jadi isi dengan pemain terkuat dan paling aktif.", "Its result decides the rewards for all members, so fill it with your strongest and most active players."),
     b(["Merebut bangunan", "Taking buildings"], "Butuh 3 menit sampai dikuasai penuh. Bell Tower mempersingkat waktunya.", "It takes 3 minutes to gain full control. The Bell Tower shortens that."),
     b(["Poin yang bisa direbut", "Points you can steal"], "50% poin Alliance tersimpan di bangunannya, dan jatuh saat bangunan itu direbut. Ambil sebelum lawan.", "50% of the Alliance points stay in the building and drop when it changes hands. Pick them up before the enemy does."),
-    b(["Bangunan bernilai tinggi", "Most valuable buildings"], "Swordshrine paling tinggi, lalu Sanctum, lalu Abbey.", "The Swordshrine is worth the most, then the Sanctum, then the Abbeys."),
+    b(["Bangunan bernilai tinggi", "Most valuable buildings"], "Swordshrine 1.600 poin per menit, Sanctum 1.200, dan Abbey 600. Bell Tower dan Stables cuma 240, tetapi efeknya berguna sejak awal.", "The Swordshrine gives 1,600 points per minute, a Sanctum 1,200 and an Abbey 600. The Bell Tower and Stables give only 240, but their effects help from the start."),
+    b("Undercellar", "Muncul dalam 2 gelombang dan bisa memberi lebih dari 100.000 poin. Sering menentukan kalau skornya tipis.", "They appear in 2 waves and can give more than 100,000 points. They often decide close matches."),
     b(["Healing gratis", "Free healing"], "Sejak 28 Oktober 2025 ada Healing Speedup 1 jam gratis yang terisi lagi seiring waktu.", "Since 28 October 2025 you get free 1-hour Healing Speedups that refill over time."),
   ]),
   ev("alliance", "Tri-Alliance Clash", WIKI, [
@@ -296,6 +301,54 @@ export const ANGKA_EVENT = [
     b("Champion's Way", "Menggantikan Desert Trial di Gen 4. Hadiahnya terbuka di 1, 3, 5, 7, dan 10 kemenangan atas Elite Rebel.", "Replaces Desert Trial in Gen 4. Chests unlock at 1, 3, 5, 7 and 10 wins against Elite Rebels."),
     b("Weapon Scraps", "Tidak hangus dan bisa dipakai setelah event selesai.", "They never expire and can be used after the event ends."),
     b(["Hadiah ikut rally", "Rally rewards"], "Sampai 50 kali sehari di Champion's Way.", "Up to 50 times a day in Champion's Way."),
+  ]),
+  ev("mode", "Arena & Conquest", ["Saran pemain di Discord resminya, terakhir diperbarui 20 Desember 2026. Dua hero di depan, tiga di belakang, ditulis dari kiri ke kanan.", "Player advice on the official Discord, last updated on 20 December 2026. Two heroes in front and three behind, listed from left to right."], [
+    b(["Depan kanan", "Front right"], "Tank, karena posisi ini paling banyak dipukul.", "Your tank, because this spot takes the most hits."),
+    b(["Depan kiri", "Front left"], "Tank kedua atau hero pendukung.", "A second tank or a support hero."),
+    b(["Belakang kiri", "Back left"], "Penyerang utama. Ini hero yang harus bertahan paling lama.", "Your main damage dealer. This hero has to survive the longest."),
+    b(["Belakang kanan", "Back right"], "Hero dengan serangan besar sekali pukul.", "A hero with one big burst of damage."),
+    b(["Kapan menyerang di Arena", "When to attack in the Arena"], "5 sampai 10 menit terakhir sebelum reset jam 00.00 UTC, supaya lawan tak sempat membalas.", "In the last 5 to 10 minutes before the 00:00 UTC reset, so rivals have no time to hit back."),
+    b(["Lawan yang dipilih", "Which rival to pick"], "Yang paling atas di daftar, selama kamu yakin menang. Peringkat lebih tinggi memberi poin lebih banyak.", "The top one on your list, as long as you are sure to win. Higher ranks give more points."),
+  ], {
+    tabel: {
+      judul: { id: "Formasi Arena dan Conquest menurut generasi", en: "Arena and Conquest line-ups by generation" },
+      ket: { id: "Di Gen 9, Theia bisa menggantikan Liz untuk Healing.", en: "In Gen 9, Theia can replace Liz for healing." },
+      kolom: { id: ["Gen", "Depan", "Belakang"], en: ["Gen", "Front", "Back"] },
+      ikon: { url: potret, kolom: [1, 2] },
+      data: [
+        ["3", "Amadeus, Eric", "Jaeger, Marlin, Petra"],
+        ["4", "Alcar, Amadeus", "Rosa, Marlin, Margot"],
+        ["5", "Alcar, Long Fei", "Vivian, Thrud, Margot"],
+        ["6", "Triton, Long Fei", "Yang, Thrud, Vivian"],
+        ["7", "Charles, Triton", "Yang, Ava, Wee & Woo"],
+        ["8", "Charles, Diego", "Luna, Liz, Wee & Woo"],
+        ["9", "Lotte, Diego", "Bayar, Wee & Woo, Liz"],
+      ],
+    },
+  }),
+  ev("mode", "Mystic Trial", ["Dari panduan pemain di Discord resminya, Oktober 2025. Zona yang buka berganti tiap hari.", "From a player guide on the official Discord, October 2025. The open zones change every day."], [
+    b(["Syarat", "Requirement"], "Town Center Lv. 19 dan kingdom berumur 20 hari. Masuknya lewat Command Center.", "Town Center Lv. 19 and a kingdom that is 20 days old. Enter through the Command Center."),
+    b("Coliseum", "Memakai stat hero, Hero Gear, dan widget.", "Uses stats from heroes, Hero Gear and widgets."),
+    b("Forest of Life", "Memakai stat dan skill pet. Skill-nya aktif sendiri dan tidak memakai jeda.", "Uses pet stats and skills. The skills activate by themselves and do not use up the cooldown."),
+    b("Crystal Cave & Molten Fort", "Crystal Cave memakai Governor Charm, dan Molten Fort memakai Governor Gear.", "Crystal Cave uses Governor Charms, and Molten Fort uses Governor Gear."),
+    b("Knowledge Nexus", "Memakai riset Academy dan War Academy.", "Uses Academy and War Academy research."),
+    b("Radiant Spire", "Memakai semua stat dan pasukanmu sendiri. Zona lain memberi semua pemain pasukan Lv. 10.", "Uses all your stats and your own troops. Every other zone gives all players Lv. 10 troops."),
+    b(["Rasio pasukan", "Troop ratio"], "Mulai dari 50/20/30. Pertarungan ke-10 paling berat, jadi ubah rasionya kalau mentok di sana.", "Start with 50/20/30. The 10th fight is the hardest, so change the ratio if you get stuck there."),
+  ]),
+  ev("mode", "Blizzard Brawl", ["Dari panduan pemain di Discord resminya, Agustus 2026.", "From a player guide on the official Discord, August 2026."], [
+    b(["Cara main", "How it works"], "10 Governor bertarung sendiri-sendiri. Skor tertinggi yang menang, bukan jumlah pasukan yang dikalahkan.", "10 Governors fight on their own. The highest score wins, not the most troops defeated."),
+    b(["Jatah", "Matches"], "6 pertandingan per event. Tiap hari ada 4 waktu masuk, masing-masing 2 jam.", "6 matches per event. Each day has 4 entry windows of 2 hours."),
+    b(["Sebelum masuk", "Before you enter"], "Tarik semua pasukan yang sedang keluar, dan kosongkan Embassy.", "Bring all marching troops home, and empty your Embassy."),
+    b(["Sumber poin", "Points"], "Kuasai bangunan dan ambil Strategic Supply. Airdrop pertama jatuh di 1.30, lalu tiap 2 menit.", "Hold buildings and collect Strategic Supplies. The first airdrop lands at 1:30, then every 2 minutes."),
+    b(["Pasukan luka", "Wounded troops"], "Healing di sana gratis lewat MedKit, dan semua pasukan sembuh saat kamu keluar.", "Healing there is free with MedKits, and all troops recover when you leave."),
+    b(["Yang tidak berlaku", "What does not count"], "Bonus King, Flamedragon Tyrant, dan wilayah. Pet tetap berlaku.", "Bonuses from the King, Flamedragon Tyrant and territory. Pets still count."),
+  ]),
+  ev("mode", "Icefire Showdown League", ["Dari pengumuman resmi dan panduan pemain di Discord resminya, untuk musim Desember 2026.", "From the official announcement and a player guide on the official Discord, for the December 2026 season."], [
+    b(["Ikut bertanding", "Taking part"], "Town Center Lv. 30, daftar sendiri di hari Senin atau Selasa, dan siapkan 3 squad.", "Town Center Lv. 30. Sign up yourself on Monday or Tuesday and prepare 3 squads."),
+    b(["Jangan lupa formasinya", "Set your formation"], "Tanpa formasi, kamu otomatis kalah. Formasi dikunci 1 menit sebelum tiap ronde.", "Without one you lose automatically. Formations are locked 1 minute before each round."),
+    b("Qualifier", "Sampai 12 pertandingan, dan berhenti setelah 3 kekalahan. 64 Governor teratas lanjut.", "Up to 12 matches, ending after 3 losses. The top 64 Governors move on."),
+    b(["Hadiah tanpa bertanding", "Rewards without playing"], "Town Center Lv. 20 cukup untuk hadiah peringkat Alliance dan kingdom, asal login minimal sekali selama event.", "Town Center Lv. 20 is enough for Alliance and kingdom ranking rewards, if you log in at least once during the event."),
+    b("Showdown Sigil", "Dari misi liga, untuk League Shop. Habiskan sebelum event selesai.", "Earned from league missions for the League Shop. Spend them before the event ends."),
   ]),
   ev("mode", "Fishing Tournament", WIKI, [
     b("Bait", "Mulai dengan 5, bertambah 1 tiap 3 jam, dan paling banyak tersimpan 10.", "You start with 5, get 1 every 3 hours, and can store up to 10."),
