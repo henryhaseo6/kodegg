@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:11:46.686Z",
+ "updatedAt": "2026-12-23T08:42:09.044Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5339,6 +5339,28 @@
   ],
   "wuwa": [
    {
+    "id": "1585215208341766176",
+    "waktu": "2026-12-23T08:37:48.628Z",
+    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585214835405099058",
+    "jenis": "event",
+    "judul": {
+     "id": "Back to Solaris",
+     "en": "Back to Solaris"
+    },
+    "isi": {
+     "id": "Event web Back to Solaris sudah dibuka, dengan hadiah sampai 530 Astrite serta hadiah lain.",
+     "en": "The Back to Solaris web event is live, with rewards of up to 530 Astrite and more."
+    },
+    "rincian": {
+     "id": [
+      "Cara main: ajak Rover lain kembali ke Solaris dan selesaikan tugas bersama untuk mendapat Astrite, Shell Credit, dan hadiah lain"
+     ],
+     "en": [
+      "How to play: invite fellow Rovers back to Solaris and complete tasks together to win Astrite, Shell Credit and other rewards"
+     ]
+    }
+   },
+   {
     "id": "1585131897615425558",
     "waktu": "2026-12-23T02:30:09.783Z",
     "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585122313903284235",
@@ -6324,7 +6346,10 @@
   "1585116077200515544": "7c06c19278a7",
   "1585205320089892806": "4976a648946b",
   "1585204459670343681": "f908473491d1",
-  "1585206459942043730": "274a42878b91"
+  "1585206459942043730": "274a42878b91",
+  "1585215208341766176": "939669504980",
+  "1585215241271382169": "df0eb45033ea",
+  "1585215278642626571": "2ba12fbc16c1"
  },
  "ditahan": []
 }
