@@ -26,6 +26,7 @@ import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeteranga
 import { kodeDeskripsiUntukVideo, kodeSusulan } from "./video/kode-deskripsi.mjs";
 import { norm, umurKode, recency, terbaruDulu, pilihTampil } from "./video/urutan-kode.mjs";
 import { rapikanCatatan } from "./video/catatan-unggah.mjs";
+import { pembacaHalaman, samakanKode, benarBaru, jumlahAktif } from "./video/halaman-game.mjs";
 import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -442,7 +443,7 @@ async function redeemRegistry() {
  *  ada di codes.json, jadi `aktif` kosong dan fungsinya memulangkan null diam-
  *  diam. Kelihatan seperti fitur yang menolak jalan tanpa sebab.
  */
-function wawasanUntuk(c) {
+async function wawasanUntuk(c) {
   // Arsip Roblox ada di roblox-archive/ (src/roblox-store.mjs), bukan di
   // roblox-codes.json — bacaRoblox menggabungkannya, format lama pun terbaca.
   const mc = c.platform === "ROBLOX"
@@ -452,15 +453,18 @@ function wawasanUntuk(c) {
   // MEMANG tampil di video — saringan yang sama dengan kartu (saring-kode.mjs),
   // supaya narasi tak menyebut kode yang kartunya buang.
   const layak = c.platform === "ROBLOX" ? (x) => !diragukan(x) : (x) => !diragukanMobile(x);
-  const aktif = (mc.active ?? []).filter((x) => x.game === c.id && layak(x));
-  const arsip = (mc.archive ?? []).filter((x) => x.game === c.id);
+  // Roblox: aktif & arsip dari halaman game, supaya panel "masih aktif / sudah mati" menulis
+  // angka yang sama dengan judul video dan halamannya.
+  const hal = c.platform === "ROBLOX" ? await halaman(c.slug) : null;
+  const aktif = hal?.tampil ?? (mc.active ?? []).filter((x) => x.game === c.id && layak(x));
+  const arsip = hal?.arsip ?? (mc.archive ?? []).filter((x) => x.game === c.id);
   if (!aktif.length) return null;
   const nowMs = Date.now();
   return {
     siklus: siklusRilis([...aktif, ...arsip], { nowMs }),
     sekarat: kodeSekarat(aktif, { nowMs }),
     baru: kodeBaru(aktif, { nowMs }),
-    arsip: kedalamanArsip(aktif, arsip),
+    arsip: hal ? { ...kedalamanArsip(aktif, arsip), aktif: c.activeCount, total: c.activeCount + arsip.length } : kedalamanArsip(aktif, arsip),
   };
 }
 
@@ -501,7 +505,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
   // Naskah & adegan wawasan untuk SEMUA game landscape (Roblox dibuka 15 Agu
   // 2026, setelah mobile jalan sehari penuh tanpa keluhan). Shorts tetap memakai
   // voScript lama — jalur itu tak punya adegan wawasan sama sekali.
-  const wawasan = FORMAT === "short" ? null : wawasanUntuk(c);
+  const wawasan = FORMAT === "short" ? null : await wawasanUntuk(c);
   // CARA REDEEM — dua sumber berbeda, karena dua platform menyimpannya di tempat
   // berbeda:
   //   MOBILE → registry manual site/src/lib/redeem.mjs (26 game, diverifikasi
@@ -632,7 +636,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
 // game besar dari kanal atas dasar dugaan. Buang kalau nanti ada buktinya.
 // (Definisi `diragukan` & `diragukanMobile` kini di video/saring-kode.mjs.)
 
-function buildCandidates(state) {
+async function buildCandidates(state) {
   const out = [];
   // ROBLOX
   const rb = bacaRbDiperkaya();
@@ -834,10 +838,24 @@ function buildCandidates(state) {
   // + kode baru kandidat itu sendiri: kode resmi Discord belum tentu dicatat sumber
   // (17 Des 2026: video Anime Crusaders X memuat 3 kode Discord, tapi allCodes cuma
   // berisi kode sumber → ketiganya tak ditandai → run berikutnya mengunggah ulang).
+  const siap = [];
   for (const c of deduped) {
     const mobile = c.platform !== "ROBLOX";
-    const aktif = (mobile ? mcByGame[c.id] : rbByGame[c.id]) ?? [];
-    c.allCodes = [...new Set([...aktif.map((k) => k.code), ...c.newCodes.flatMap((n) => (n.ejaan ? [n.code, n.ejaan] : [n.code]))])];
+    let aktif = (mobile ? mcByGame[c.id] : rbByGame[c.id]) ?? [];
+    const kodeAktif = aktif.map((k) => k.code); // sebelum disamakan: kode yang sudah mati pun jangan memicu lagi
+    // Roblox: hadiah, ejaan, dan jumlah kodenya diambil dari halaman game (video/halaman-game.mjs).
+    const hal = mobile ? null : await halaman(c.slug);
+    if (hal) {
+      const semula = c.newCodes;
+      const hidup = samakanKode(semula, hal);
+      c.newCodes = benarBaru(hidup, (nc) => !sudahTercakup(state, c, nc));
+      if (!hidup.length) console.log(`  ⏭ skip ${c.id}: kode barunya sudah mati atau diragukan di halaman (${semula.slice(0, 5).map((n) => n.code).join(", ")})`);
+      if (!c.newCodes.length) continue; // atau: cuma kode lama yang diumumkan ulang, semuanya sudah divideokan
+      aktif = perkayaKeterangan(hal.tampil, infoDiscord(), () => c.id);
+      c.activeCount = jumlahAktif(c.newCodes, hal);
+    }
+    siap.push(c);
+    c.allCodes = [...new Set([...kodeAktif, ...[...aktif, ...c.newCodes].flatMap((n) => (n.ejaan ? [n.code, n.ejaan] : [n.code]))])];
     // KARTU & DESKRIPSI disusun di sini, sesudah semua jalur (sumber, Discord,
     // deskripsi) selesai menambah kode — kode PEMICU paling depan (video/urutan-kode.mjs).
     // allMode = video "semua kode aktif": tak ada kode yang berbadge BARU.
@@ -846,7 +864,7 @@ function buildCandidates(state) {
     c.displayCodes = pickDisplay(baru, aktif, mobile, MAX_DISPLAY, pemicu);
     c.descCodes = pickDisplay(baru, aktif, mobile, DESC_MAX, pemicu);
   }
-  return deduped.sort((a, b) => b.rank - a.rank);
+  return siap.sort((a, b) => b.rank - a.rank);
 }
 
 // Kartu tampil di video: kode BARU dulu (maks MAX_DISPLAY), lalu kode aktif
@@ -881,6 +899,18 @@ function infoDiscord() {
     _infoDc = new Map();
   }
   return _infoDc;
+}
+// Kode satu game persis seperti di halamannya (video/halaman-game.mjs); null = game tak punya
+// halaman, atau library situs gagal dimuat → video memakai data sumber seperti sebelum 23 Des 2026.
+let _halaman = null;
+async function halaman(slug) {
+  try {
+    _halaman ??= pembacaHalaman(DATA);
+    return await (await _halaman)(slug);
+  } catch (e) {
+    console.log(`::warning::[video] kode halaman ${slug} tak terbaca, memakai data sumber: ${e.message}`);
+    return null;
+  }
 }
 // Kode Roblox aktif + keterangan Discord resmi yang tak dicatat RoCodes/Den (AoTR
 // LIKES1M500K "(Expires in 10D)") — tampil di kartu & deskripsi (video/catatan-kode.mjs).
@@ -938,19 +968,21 @@ function tandaiBaru(disp, active, ci = false) {
  * sudah lewat) tapi layak dibuatkan video — mode "semua kode aktif", hasilnya ke
  * _video-out/ untuk diupload manual. Tak menyentuh video-state.json.
  */
-function buildOnDemand(id) {
+async function buildOnDemand(id) {
   const rb = bacaRbDiperkaya();
   // Terima ID internal ATAU slug URL (mis. "blox-fruits" utk id "bloxfruits") —
   // biar `--game=` gampang (user liat slug di URL, bukan id).
   if (!rb.games[id]) { const f = Object.entries(rb.games).find(([, gg]) => (gg.slug ?? "") === id); if (f) id = f[0]; }
   const g = rb.games[id];
   if (g) {
-    const active = rb.active.filter((c) => c.game === id && !diragukan(c)); // buang kode "CEK DULU"
+    const hal = await halaman(g.slug ?? id);
+    const active = hal ? perkayaKeterangan(hal.tampil, infoDiscord(), () => id)
+      : rb.active.filter((c) => c.game === id && !diragukan(c)); // buang kode "CEK DULU"
     if (active.length === 0) return null;
     return {
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
-      iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: 0, newCodes: [], activeCount: active.length,
-      fetchedAt: new Date().toISOString(), allMode: true, displayCodes: tandaiBaru(pickDisplay([], terbaruDulu(active)), active), descCodes: tandaiBaru(pickDisplay([], terbaruDulu(active), false, DESC_MAX), active),
+      iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: 0, newCodes: [], activeCount: hal?.jumlah ?? active.length,
+      fetchedAt: new Date().toISOString(), allMode: true, displayCodes: tandaiBaru(pickDisplay([], active), active), descCodes: tandaiBaru(pickDisplay([], active, false, DESC_MAX), active),
     };
   }
   const mc = readJSON(resolve(DATA, "codes.json"), { active: [] });
@@ -982,7 +1014,7 @@ function buildOnDemand(id) {
  *
  * Kode dari DESKRIPSI RESMI ikut dihitung (22 Des 2026, kodeSusulan).
  */
-function buildBacklog(state, batas) {
+async function buildBacklog(state, batas) {
   if (batas <= 0) return [];
   const rb = bacaRbDiperkaya();
   const ytpl = readJSON(resolve(DATA, "yt-playlists.json"), {});
@@ -994,19 +1026,20 @@ function buildBacklog(state, batas) {
   for (const [id, g] of Object.entries(rb.games)) {
     if ((g.players ?? 0) < BACKLOG_MIN_PLAYERS) continue;
     if (ytpl[g.slug ?? id] || ytpl[id]) continue;
+    const hal = await halaman(g.slug ?? id);
+    const samakan = (daftar) => (hal ? samakanKode(daftar, hal) : daftar); // buang yang di halaman sudah mati / diragukan
     const pilih = kodeSusulan({
-      aktif: rb.active.filter((c) => c.game === id && !diragukan(c)), // kode "CEK DULU" tak pernah masuk video
-      resmi: desk.get(id), ragu: (code) => ragu.has(`${id}:${code}`.toLowerCase()),
+      aktif: samakan(rb.active.filter((c) => c.game === id && !diragukan(c))), // kode "CEK DULU" tak pernah masuk video
+      resmi: samakan(desk.get(id) ?? []), ragu: (code) => ragu.has(`${id}:${code}`.toLowerCase()),
       sudah: (code) => sudahDiposting(state, id, code, "ROBLOX"), pernahVideo: pernah.has(id),
     });
     if (!pilih) continue;
-    const active = pilih.kode;
-    const urut = terbaruDulu(active);
+    const active = hal ? perkayaKeterangan(hal.tampil, infoDiscord(), () => id) : pilih.kode;
     out.push({
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id,
       players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
-      newCodes: [], activeCount: active.length, fetchedAt: new Date().toISOString(),
+      newCodes: [], activeCount: hal?.jumlah ?? active.length, fetchedAt: new Date().toISOString(),
       // allCodes WAJIB diisi di sini. Penanda "sudah divideokan" ditulis lewat:
       //   for (const code of c.allCodes ?? c.newCodes.map(n => n.code)) tandaiPosted(...)
       // dan item borongan lahir dengan newCodes: [] — jadi tanpa allCodes, loop
@@ -1019,7 +1052,7 @@ function buildBacklog(state, batas) {
       // Terbukti 6 Agu 2026: dua run berjarak 25 menit menghasilkan 5 video
       // duplikat (A Dusty Trip, Build A Boat For Treasure, My Avatar, Realistic
       // Street Soccer, Tower Defense Simulator).
-      allCodes: pilih.tandai,
+      allCodes: [...new Set([...pilih.tandai, ...active.flatMap((c) => (c.ejaan ? [c.code, c.ejaan] : [c.code]))])],
       allMode: true, backlog: true,
       // SENGAJA TANPA tandaiBaru — video borongan TIDAK BOLEH memasang badge/[NEW]
       // (keputusan 12 Agu 2026). Alasannya bukan estetika: game borongan justru
@@ -1028,8 +1061,8 @@ function buildBacklog(state, batas) {
       // (praktis semua kode Roblox Den) → hampir seluruh kartunya akan dicap BARU
       // padahal isinya arsip. Jalur pemicu (newCodes) & on-demand tetap menandai:
       // di sana penandanya memang menjawab "kode ini baru buat penonton".
-      displayCodes: pickDisplay([], urut),
-      descCodes: pickDisplay([], urut, false, DESC_MAX),
+      displayCodes: pickDisplay([], active),
+      descCodes: pickDisplay([], active, false, DESC_MAX),
     });
   }
   out.sort((a, b) => b.players - a.players); // yang paling ramai duluan
@@ -1125,14 +1158,14 @@ async function main() {
   // Dipakai CI utk melewati install deps video (canvas/ffmpeg/edge-tts) & render
   // pada run tanpa video (hemat menit Actions). Exit 0=ada kerja, 1=tidak.
   if (CHECK) {
-    const cands = buildCandidates(state).filter((c) => c.newCodes.some((nc) => !sudahTercakup(state, c, nc)));
+    const cands = (await buildCandidates(state)).filter((c) => c.newCodes.some((nc) => !sudahTercakup(state, c, nc)));
     const promoC = buildPromoCandidate(state, now);
     const pv = readJSON(PENDING_VID, []).length, pp = readJSON(PENDING_PL, []).length;
     // Susulan WAJIB ikut dihitung. Tanpa ini CI menyimpulkan "tak ada kerja" lalu
     // melewati install deps video — dan itu terjadi justru di malam sepi, yaitu
     // malam yang kuotanya paling banyak tersisa dan paling butuh borongan.
     const bl = !BACKLOG_OFF && jamPT(now) >= BACKLOG_HOUR_PT && batasHarian(state) - state.todayCount > 0
-      ? buildBacklog(state, RENDER_MAX).length : 0;
+      ? (await buildBacklog(state, RENDER_MAX)).length : 0;
     const kerja = cands.length + (promoC ? 1 : 0) + pv + pp + bl;
     console.log(`cek video: ${kerja} unit (fresh ${cands.length}, promo ${promoC ? 1 : 0}, antri-vid ${pv}, antri-pl ${pp}, susulan ${bl})`);
     process.exit(kerja > 0 ? 0 : 1);
@@ -1202,7 +1235,7 @@ async function main() {
 
   const onDemandId = process.argv.find((a) => a.startsWith("--game="))?.slice(7);
   if (onDemandId) {
-    const c = buildOnDemand(onDemandId);
+    const c = await buildOnDemand(onDemandId);
     if (!c) { console.log(`game "${onDemandId}" tak ditemukan / tak punya kode aktif.`); return; }
     mkdirSync(TMP, { recursive: true }); mkdirSync(OUTDIR, { recursive: true });
     console.log(`▶ [atas permintaan] ${c.name} (${c.platform}) — ${c.activeCount} kode aktif`);
@@ -1219,7 +1252,7 @@ async function main() {
   }
 
   const tanpaPlaylist = []; // VIDEO_SKIP_PLAYLIST: dibuatkan playlist manual
-  const fresh = buildCandidates(state);
+  const fresh = await buildCandidates(state);
   // Vertikal PROMO Roblox: video tiap bulan (rekap) ATAU saat ada kode promo baru.
   const promoC = buildPromoCandidate(state, now);
   if (promoC) fresh.unshift(promoC);
@@ -1303,7 +1336,7 @@ async function main() {
     // field di record KODE dan di entri log). Himpunannya selalu kosong, jadi
     // semua lolos. Pindah ke video/susulan.mjs supaya ada tesnya + alarm bila
     // field identitas berganti nama lagi.
-    const susulan = saringSusulan(buildBacklog(state, muat), candidates);
+    const susulan = saringSusulan(await buildBacklog(state, muat), candidates);
     if (susulan.length) {
       candidates.push(...susulan);
       console.log(`borongan susulan (jam ${jamPT(now)} PT, sisa kuota ${remaining}): +${susulan.length} game belum pernah ada videonya — ${susulan.slice(0, 3).map((c) => `${c.name} (${c.players})`).join(", ")}${susulan.length > 3 ? ", …" : ""}`);
@@ -1603,7 +1636,7 @@ async function main() {
       })();
       const muatSebelumReset = Math.max(0, Math.floor((kePT00 - perVideo) / Math.max(0.2, perVideo)));
       const jatah = Math.min(remaining, RENDER_MAX, muatWaktu, muatSebelumReset);
-      const lanjut = jatah > 0 ? buildBacklog(state, jatah) : [];
+      const lanjut = jatah > 0 ? await buildBacklog(state, jatah) : [];
       if (lanjut.length) {
         gelombang += 1;
         picks = lanjut;
