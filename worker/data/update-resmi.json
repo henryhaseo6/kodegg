@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:21:28.804Z",
+ "updatedAt": "2026-12-23T02:51:59.342Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4899,6 +4899,20 @@
   ],
   "trench-decay": [
    {
+    "id": "1585125676493570133",
+    "waktu": "2026-12-23T02:42:58.039Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585125536202752010",
+    "jenis": "update",
+    "judul": {
+     "id": "Verfall 2.0 diperbarui, pratinjau Warbond berikutnya ada di toko",
+     "en": "Verfall 2.0 updated, next Warbond can be previewed in the store"
+    },
+    "isi": {
+     "id": "Developer juga memastikan senjata Flamethrower akan hadir di Trench Decay.",
+     "en": "The developer also confirmed that Flamethrower weapons are coming to Trench Decay."
+    }
+   },
+   {
     "id": "1584947107100627197",
     "waktu": "2026-12-22T14:41:07.436Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584965215416750130",
@@ -6037,7 +6051,8 @@
   "1585024337080817246": "a5f5e9edaef0",
   "1585084671669989652": "7dae047861ef",
   "1585084764610980476": "befa7e349a23",
-  "1585117837650034830": "05cb4ad06357"
+  "1585117837650034830": "05cb4ad06357",
+  "1585125676493570133": "1db158b5f8b1"
  },
  "ditahan": []
 }
