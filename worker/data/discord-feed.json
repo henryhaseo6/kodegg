@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:01:29.012Z",
+ "updatedAt": "2026-12-23T15:32:11.410Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,11 +29,11 @@
   "1583710403215630387": "1585224770088341505",
   "1583839939781599292": "1585125676493570133",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585311288710660097",
+  "1584114733475438642": "1585313454015778868",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
   "1584636479571886150": "1585250758947774576",
-  "1584951581517021235": "1585311234557878354"
+  "1584951581517021235": "1585311586149728463"
  },
  "pesan": [
   {
@@ -11920,7 +11920,7 @@
    "kode": [
     {
      "code": "Christmas 2026",
-     "reward": "Christmas Hat + exclusive title",
+     "reward": "Christmas Hat + an exclusive title",
      "endsAt": null
     }
    ],
@@ -11928,6 +11928,66 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# ⚔️ UPDATE 6: ELBAF 🌩️ @everyone The land of giants is open, a new Battle Pass is here, and it's finally time to fight each other! ## 2 New Islands <:0_PlusOne:1583368569805213727> <:0_PlusOne:1583368569805213727> - **Elbaf:** home of **Gunko** and the boss **Leopard Lucci**. T",
+   "ai": true
+  },
+  {
+   "id": "1585311422810689609",
+   "waktu": "2026-12-23T15:00:03.728Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1585311032187031670",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Update releasing soon Hi everyone, the new update is rolling out soon. If you run into any bugs, please let us know in <#1563901156311437373>. The dev team will be on this all day, working on fixes as reports come in. When reporting, please include: - What you were doing when i",
+   "ai": true
+  },
+  {
+   "id": "1585311586149728463",
+   "waktu": "2026-12-23T15:02:15.803000+00:00",
+   "jenis": "follow",
+   "game": "my-avatar",
+   "platform": "roblox",
+   "server": "My Avatar #changelog",
+   "kandidat": []
+  },
+  {
+   "id": "1585312216624668924",
+   "waktu": "2026-12-23T15:04:03.201Z",
+   "game": "blade-odyssey",
+   "platform": "roblox",
+   "server": "Blade Odyssey",
+   "url": "https://discord.com/channels/1526292902312022036/1568661737740304456/1585312036609589300",
+   "channelAsal": "Blade Odyssey #codes",
+   "kode": [
+    {
+     "code": "Christmas 2026",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "## [UPDATE V6: ELBAF] 📌 **Christmas 2026** <@&1568664004316897500>",
+   "ai": true
+  },
+  {
+   "id": "1585313454015778868",
+   "waktu": "2026-12-23T15:07:42.883Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1585312958022549606",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "THANKS FOR THE 100K CCU 🤩 🎉",
    "ai": true
   }
  ]
