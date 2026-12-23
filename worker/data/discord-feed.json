@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:01:23.669Z",
+ "updatedAt": "2026-12-23T07:31:52.745Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -20,10 +20,10 @@
  ],
  "lastIds": {
   "1582806347139907654": "1584990236709093512",
-  "1582830229150499087": "1585181647211601976",
+  "1582830229150499087": "1585192851388764223",
   "1583047144301006979": "1585169639128825927",
   "1583056298260439101": "1585136953974587433",
-  "1583072703068373043": "1585149766306631721",
+  "1583072703068373043": "1585191945444139078",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585013451854585939",
   "1583710403215630387": "1585135487495180389",
@@ -11087,6 +11087,34 @@
    "kandidat": [],
    "cuplikan": "|| <@&1571795803138424892> || # <:Announcement:1581984895280873574>・Staff Application Results Hello everyone! Our Trial Moderator applications have officially closed! With a total of **114 applications** received, we would like to thank everyone who took the time to apply and sho",
    "ai": true
+  },
+  {
+   "id": "1585191945444139078",
+   "waktu": "2026-12-23T07:06:51.236000+00:00",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1585190595649863770",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# ✦ Official Top-Up Platform: Limited-Time Packs Just Dropped! ✦ 🎒 Never head into battle with an empty bag! Molly's here to help you stock up! ⏳ Event Period: December 23, 00:00– December 25, 23:59 （UTC-5) 🎁 Pack Contents: Grants Covenite, Grants Legendary Universal Relic Shar"
+  },
+  {
+   "id": "1585192851388764223",
+   "waktu": "2026-12-23T07:10:27.230000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585178491773780008",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1582830229150499087",
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2135617650017345618 Discord \"Account Linking Check-In Event\" Reminder Dear Trailblazers, With the release of Version 4.8 \"Traveler from the Film Reel,\" the Discord \"Account Linking Check-In\" event has been updated with a brand-new batch",
+   "ai": true,
+   "gambarSejak": "2026-12-23T07:31:52.720Z"
   }
  ]
 }
