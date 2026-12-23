@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
-import { namaItem, pecahHadiah } from "../src/lib/ikon-hadiah.mjs";
+import { itemPolos, kunciItem, namaItem, pecahHadiah } from "../src/lib/ikon-hadiah.mjs";
 import { buangSalahCatat } from "../../worker/src/salah-catat.mjs";
 import { hostWiki } from "../../worker/src/sources/wiki.mjs";
 import { pesanManual } from "../../worker/src/pengumuman-manual.mjs";
@@ -17,12 +17,18 @@ const SITUS = resolve(dirname(fileURLToPath(import.meta.url)), ".."), PETA = joi
 const H = { "User-Agent": "KodeGGBot/1.0 (+https://kodegg.com)" };
 const peta = existsSync(PETA) ? JSON.parse(readFileSync(PETA, "utf8")) : {};
 const kode = JSON.parse(readFileSync(join(SITUS, "../worker/data/codes.json"), "utf8"));
+/** "lost gold fragments" → "Lost Gold Fragment": tulisan kalimat dari sumber, disamakan dengan nama halaman wikinya. */
+const judul = (n) => n.replace(/[’‘]/g, "'").replace(/([^s'])s$/, "$1").replace(/(^|\s)([a-z])/g, (_, a, b) => a + b.toUpperCase());
 const slug = (n) => n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 for (const game of process.argv.slice(2)) {
   const host = hostWiki(game);
   if (!host) { console.log(`${game}: tak ada wiki-nya`); continue; }
-  const item = [...new Set(buangSalahCatat([...kode.active, ...kode.archive, ...pesanManual().flatMap((p) => p.kode.map((k) => ({ ...k, game: p.game })))]).filter((c) => c.game === game && c.reward).flatMap((c) => pecahHadiah(c.reward).filter((x) => !x.pemisah).map((x) => namaItem(x.teks))))].filter((n) => n && n.length < 60 && !/[|#<>[\]{}]|^\d/.test(n)).sort();
+  const potong = buangSalahCatat([...kode.active, ...kode.archive, ...pesanManual().flatMap((p) => p.kode.map((k) => ({ ...k, game: p.game })))]).filter((c) => c.game === game && c.reward).flatMap((c) => pecahHadiah(c.reward).filter((x) => !x.pemisah).map((x) => x.teks));
+  const layak = (n) => n && n.length < 60 && !/[|#<>[\]{}]|^\d/.test(n), baku = new Set(potong.filter((x) => namaItem(x) === itemPolos(x)).map(namaItem).filter(layak));
+  // Dari kalimat: cuma item yang belum ada namanya di atas.
+  const kunci = new Set([...baku].map(kunciItem));
+  const item = [...new Set([...baku, ...potong.filter((x) => namaItem(x) !== itemPolos(x)).map(itemPolos).filter((n) => layak(n) && !kunci.has(kunciItem(n))).map(judul)])].sort();
   const D = join(SITUS, "public/assets/item", game), ada = {}, kurang = [];
   mkdirSync(D, { recursive: true });
   const POLA = [(n) => `File:Item ${n}.png`, (n) => `File:${n}.png`, (n) => `File:${n} Icon.png`, (n) => `File:Icon ${n}.png`,

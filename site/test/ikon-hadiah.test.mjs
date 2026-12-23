@@ -25,6 +25,23 @@ test("teks hadiah tidak berubah setelah diberi ikon", () => {
   for (const [g, r] of [["g", "Free Coins"], ["lain", "Clear Drop ×30"], ["g", null]]) assert.equal(hadiahBerikon(g, r, isi), null);
 });
 
+test("hadiah yang ditulis sebagai kalimat juga dapat ikon, teksnya tetap utuh", () => {
+  const isi = { g: { "Stellar Jade": "jade", "Traveler's Guide": "guide", Credit: "credit", Mora: "mora", "Jueyun Chili Chicken": "ayam", Polychrome: "poly", Astrite: "astrite", "Shell Credit": "shell" } };
+  const ikon = (r) => hadiahBerikon("g", r, isi)?.filter((x) => !x.pemisah).map((x) => x.ikon && x.ikon.split("/").pop().replace(".webp", ""));
+  for (const [r, mau] of [
+    ["60 stellar jade", ["jade"]],
+    ["30 stellar jade, three traveler\u2019s guides, five condensed aether, and 20k credits", ["jade", "guide", null, "credit"]],
+    ["10,000 Mora, 5 Jueyun Chili Chicken \u00d75", ["mora", "ayam"]],
+    ["x50 Polychromes", ["poly"]],
+    ["20 Astrites and 20000 Shell Credit", ["astrite", "shell"]],
+  ]) {
+    assert.deepEqual(ikon(r), mau, r);
+    assert.equal(hadiahBerikon("g", r, isi).map((x) => x.teks).join(""), r);
+  }
+  // Nama item yang memuat "and" atau koma tanpa angka tidak terpotong.
+  assert.equal(pecahHadiah("Salt and Pepper \u00d72").length, 1);
+});
+
 test("halaman hanya membawa ikon yang dipakai kodenya", () => {
   const isi = { g: { "Clear Drop": "clear-drop", Dust: "dust", Mora: "mora" } };
   assert.deepEqual(ikonDipakai("g", ["Clear Drop ×30 · Dust ×2", null, "Free Coins"], isi), { "Clear Drop": "/assets/item/g/clear-drop.webp", Dust: "/assets/item/g/dust.webp" });
