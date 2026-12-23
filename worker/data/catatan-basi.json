@@ -1,73 +1,8 @@
 {
- "updatedAt": "2026-12-23T13:07:36.545Z",
+ "updatedAt": "2026-12-23T14:06:45.123Z",
  "v": 1,
  "versi": 1,
- "temuan": [
-  {
-   "id": "1585251016293744804",
-   "game": "roll-for-cars",
-   "waktu": "2026-12-23T11:00:43.352Z",
-   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585250800404529212",
-   "poin": [
-    {
-     "no": "angka6.1",
-     "bagian": "Track, parkir, dan garasi",
-     "teks": "Track: Bisa sampai 20 lantai. Batas mobilnya naik lewat upgrade, dan sebagian upgrade meminta rebirth, misalnya 120 ke 140 mobil di Rebirth 5.",
-     "jenis": "berubah",
-     "kutipan": "10 New Track Floors – Build higher and fit even more cars on your track.",
-     "alasan": "Catatan bilang track bisa sampai 20 lantai, tapi pengumuman ini menambah 10 lantai track baru."
-    },
-    {
-     "no": "angka3.2",
-     "bagian": "Dari mana Luck-mu berasal",
-     "teks": "Rebirth: x5. Batas rebirth-nya sekarang 20.",
-     "jenis": "berubah",
-     "kutipan": "10 New Rebirth Levels – Take your progression even further.",
-     "alasan": "Catatan bilang batas rebirth sekarang 20, tapi pengumuman ini menambah 10 level rebirth baru."
-    },
-    {
-     "no": "angka8.ket",
-     "bagian": "Semua keluarga mobil dan berapa pemain yang melengkapinya",
-     "teks": "Mengikuti urutan badge resminya. Tiap keluarga punya rarity Common, Rare, Epic, Legendary, dan Mythic. Jumlahnya dari badge resmi Roblox, 21 Desember 2026.",
-     "jenis": "tambahan",
-     "kutipan": "5 New Car Families – Including 3 families dedicated to Police Cars!",
-     "alasan": "Daftar keluarga mobil di catatan belum memuat 5 keluarga baru, termasuk 3 keluarga Police Cars."
-    }
-   ]
-  },
-  {
-   "id": "1585251062128975873",
-   "game": "roll-for-cars",
-   "waktu": "2026-12-23T11:01:34.415Z",
-   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585251014578151536",
-   "poin": [
-    {
-     "no": "angka6.1",
-     "bagian": "Track, parkir, dan garasi",
-     "teks": "Track: Bisa sampai 20 lantai. Batas mobilnya naik lewat upgrade, dan sebagian upgrade meminta rebirth, misalnya 120 ke 140 mobil di Rebirth 5.",
-     "jenis": "berubah",
-     "kutipan": "10 additional track floors",
-     "alasan": "Catatan bilang track bisa sampai 20 lantai, tapi pengumuman ini menambah 10 lantai track tambahan."
-    },
-    {
-     "no": "angka3.2",
-     "bagian": "Dari mana Luck-mu berasal",
-     "teks": "Rebirth: x5. Batas rebirth-nya sekarang 20.",
-     "jenis": "berubah",
-     "kutipan": "10 new Rebirth levels",
-     "alasan": "Catatan bilang batas rebirth sekarang 20, tapi pengumuman ini menambah 10 level rebirth baru."
-    },
-    {
-     "no": "angka8.ket",
-     "bagian": "Semua keluarga mobil dan berapa pemain yang melengkapinya",
-     "teks": "Mengikuti urutan badge resminya. Tiap keluarga punya rarity Common, Rare, Epic, Legendary, dan Mythic. Jumlahnya dari badge resmi Roblox, 21 Desember 2026.",
-     "jenis": "tambahan",
-     "kutipan": "5 new car families, including 3 Police families",
-     "alasan": "Daftar keluarga mobil di catatan belum memuat 5 keluarga baru, termasuk 3 keluarga Police."
-    }
-   ]
-  }
- ],
+ "temuan": [],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -266,6 +201,8 @@
   "1585279700647813181": "293e78eb3e02",
   "1585279869745365096": "30d9c1eeb819",
   "1585274396459794483": "790484406b33",
-  "1585274473286996050": "ad1f00450518"
+  "1585274473286996050": "ad1f00450518",
+  "1585290769542025388": "dc2518972c91",
+  "1585285082875428935": "16daa1d3a834"
  }
 }

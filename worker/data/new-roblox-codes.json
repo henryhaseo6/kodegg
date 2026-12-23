@@ -1,5 +1,16 @@
 {
-  "generatedAt": "2026-12-23T13:02:02.258Z",
+  "generatedAt": "2026-12-23T14:01:53.287Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "fish-for-space-animals",
+      "count": 4,
+      "fresh": []
+    },
+    {
+      "game": "build-a-muay-thai-gym",
+      "count": 2,
+      "fresh": []
+    }
+  ]
 }

@@ -4989,6 +4989,11 @@
    "tulis": "Statue",
    "pertama": 1797588692620,
    "terakhir": "2026-12-23"
+  },
+  "26th": {
+   "tulis": "26th",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23"
   }
  },
  "dragon-adventures": {
@@ -116043,6 +116048,63 @@
   "diesoft": {
    "tulis": "DieSoft",
    "pertama": 1798020421854,
+   "terakhir": "2026-12-23"
+  }
+ },
+ "fish-for-space-animals": {
+  "transcendent": {
+   "tulis": "Transcendent",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23"
+  },
+  "megalodon": {
+   "tulis": "Megalodon",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23",
+   "sudahPunya": true
+  }
+ },
+ "build-a-muay-thai-gym": {
+  "release2026": {
+   "tulis": "RELEASE2026",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23",
+   "sudahPunya": true
+  },
+  "muaythai2026": {
+   "tulis": "MUAYTHAI2026",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23",
+   "sudahPunya": true
+  },
+  "baht": {
+   "tulis": "Baht",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23"
+  },
+  "empty": {
+   "tulis": "empty",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23"
+  },
+  "mats": {
+   "tulis": "mats",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23"
+  },
+  "visiting": {
+   "tulis": "visiting",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23"
+  },
+  "sovereign": {
+   "tulis": "Sovereign",
+   "pertama": 1798034764590,
+   "terakhir": "2026-12-23"
+  },
+  "waits": {
+   "tulis": "waits",
+   "pertama": 1798034764590,
    "terakhir": "2026-12-23"
   }
  }
