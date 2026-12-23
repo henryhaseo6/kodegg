@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:01:20.562Z",
+ "updatedAt": "2026-12-23T00:01:20.852Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,7 +31,7 @@
   "1584088213268594859": "1584954834916737229",
   "1584114733475438642": "1585030281403043871",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1584895630646579312",
+  "1584487925129805874": "1585083039409504310",
   "1584636479571886150": "1585019567049277442",
   "1584951581517021235": "1584980106353316096"
  },
@@ -10056,6 +10056,18 @@
    "kandidat": [],
    "cuplikan": "## **Bugs/Fixes:** - Multi-hit moves no longer stop when the enemy dies partway through; every hit lands and can still proc - Great Kindling now always finishes its swings, punch and Witchburn tick - Reckless Slashes' leftover slashes are now real hits - Smiting Blow and Final Ju",
    "ai": true
+  },
+  {
+   "id": "1585083039409504310",
+   "waktu": "2026-12-22T23:54:06.014000+00:00",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585082974246805676",
+   "channelAsal": "Pixel Zombie Arena #announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**Update v7.8.5** 🛠️ **Clans** • The Clan Boss window has a new look, with big boss art and the time left this week • Clan Boss: Ult Batteries drop 50 seconds into the fight, one for each player with an Ultimate. Each one fills 25% of it! • Clan Boss: if your Clan defeats the we"
   }
  ]
 }

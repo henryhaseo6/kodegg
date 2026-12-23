@@ -474,6 +474,32 @@
    "pada": "2026-12-22T19:07:15.246Z",
    "sebab": "ditulis",
    "diputus": "2026-12-22T21:12:38.689Z"
+  },
+  {
+   "id": "f3b58bcb6c",
+   "kunci": [
+    "ket",
+    "Decorating your Clan Shelter"
+   ],
+   "bagian": "Decorating your Clan Shelter",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Sejak v7.8, 19 Desember 2026. Hanya Leader yang bisa.",
+    "en": "Since v7.8 on 19 December 2026. Only the Leader can do it."
+   },
+   "kutipan": "Clan Leaders can now let Co-Leaders decorate the Clan Shelter. It's off by default, so turn it on in the Clan Settings (gear button)",
+   "alasan": "Dulu hanya Leader yang bisa dekorasi Clan Shelter, sekarang Co-Leader juga bisa kalau Leader menyalakannya.",
+   "baru": {
+    "id": "Sejak v7.8, 19 Desember 2026. Leader yang bisa, dan Co-Leader juga bisa kalau Leader menyalakannya di Clan Settings.",
+    "en": "Since v7.8 on 19 December 2026. The Leader can do it, and Co-Leaders can too if the Leader turns it on in the Clan Settings."
+   },
+   "game": "pixel-zombie-arena",
+   "pesan": "1585083039409504310",
+   "waktu": "2026-12-22T23:53:50.478Z",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585082974246805676",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-23T00:15:02.036Z"
   }
  ],
  "dibaca": {
@@ -614,6 +640,8 @@
   "1585006123818422325": "13d48facb6ef",
   "1585006167149772954": "c3ae34315d00",
   "1585013451854585939": "b82a8d167b7b",
-  "1585030281403043871": "9665784ec52a"
+  "1585030281403043871": "9665784ec52a",
+  "1585084764610980476": "befa7e349a23",
+  "1585083039409504310": "1e2a2d2218bf"
  }
 }

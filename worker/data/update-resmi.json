@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T00:11:50.728Z",
+ "updatedAt": "2026-12-23T00:14:52.957Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -214,6 +214,33 @@
    }
   ],
   "adoptme": [
+   {
+    "id": "1585084764610980476",
+    "waktu": "2026-12-23T00:00:57.334Z",
+    "url": "https://www.roblox.com/events/1800859729197662991",
+    "jenis": "event",
+    "sampai": "2026-12-23",
+    "judul": {
+     "id": "ADOPT ME 2D TUESDAY",
+     "en": "ADOPT ME 2D TUESDAY"
+    },
+    "isi": {
+     "id": "Semua pemain mendapat 2D Kitty sementara yang memberi 2X Bucks dan XP. Selesaikan 20 Needs pada 2D Kitty untuk mendapat 2D Box gratis.",
+     "en": "All players get a free temporary 2D Kitty that gives 2X Bucks and XP. Complete 20 Needs on the 2D Kitty to get a free 2D Box."
+    },
+    "rincian": {
+     "id": [
+      "Jadwal: 12:00am Pacific (5pm South Korea, 5pm Eastern Australia), 8:00am Pacific (4pm UK, 5pm Central Europe), dan 4:00pm Pacific (8pm Eastern USA)",
+      "2D Kitty: gratis dan sementara, memberi 2X Bucks dan XP",
+      "2D Box: dibuka untuk peluang mendapat berbagai hadiah, termasuk 2D Kitty yang bisa kamu simpan"
+     ],
+     "en": [
+      "Schedule: 12:00am Pacific (5pm South Korea, 5pm Eastern Australia), 8:00am Pacific (4pm UK, 5pm Central Europe), and 4:00pm Pacific (8pm Eastern USA)",
+      "2D Kitty: free and temporary, gives 2X Bucks and XP",
+      "2D Box: opening it gives a chance at a variety of rewards, including a 2D Kitty you can keep"
+     ]
+    }
+   },
    {
     "id": "1585006013701038193",
     "waktu": "2026-12-22T18:36:30.827Z",
@@ -2742,14 +2769,13 @@
     "waktu": "2026-12-21T20:00:33.796Z",
     "url": "https://www.roblox.com/events/8002137292932252433",
     "jenis": "update",
-    "sampai": "2026-12-31",
     "judul": {
-     "id": "Season 3 dengan Christmas Battle Pass dan skill baru",
-     "en": "Season 3 with a Christmas Battle Pass and new skills"
+     "id": "Season 3: Christmas Battle Pass, Festive Case, dan dua Skill baru",
+     "en": "Season 3: Christmas Battle Pass, Festive Case and two new Skills"
     },
     "isi": {
-     "id": "Season 3 menambahkan Christmas Battle Pass, skin dan case bertema Natal, bundle Krampus, Shining Star, dan Aurora, serta skill baru Seeker Round dan Web Shot. Hitungan mundur Ranked Season 0 sudah dimulai.",
-     "en": "Season 3 adds the Christmas Battle Pass, festive skins and cases, the Krampus, Shining Star and Aurora bundles, and new skills Seeker Round and Web Shot. The countdown to Ranked Season 0 has started."
+     "id": "Season 3 membawa Christmas Battle Pass, Festive Case, serta Skill Seeker Round dan Web Shot. Selesaikan quest Santa di lobby untuk mengambil mainan dari Toy Sack; 4 Hyperlaser bisa digabung menjadi Chroma Hyperlaser.",
+     "en": "Season 3 brings a Christmas Battle Pass, a Festive Case and the Seeker Round and Web Shot Skills. Finish Santa's quests in the lobby to pull toys from his Toy Sack; 4 Hyperlasers combine into the Chroma Hyperlaser."
     }
    }
   ],
@@ -4288,6 +4314,21 @@
   ],
   "star-catchers-rng": [
    {
+    "id": "1585084671669989652",
+    "waktu": "2026-12-23T00:00:35.175Z",
+    "url": "https://www.roblox.com/events/3580402337054851684",
+    "jenis": "event",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Wildstar Wednesday: giant meteor di hub setiap jam",
+     "en": "Wildstar Wednesday: a giant meteor at the hub every hour"
+    },
+    "isi": {
+     "id": "Setiap Rabu, giant meteor mendarat di hub tiap jam tepat. Pecahkan bersama pemain di server untuk mencari Perseid stars langka dan memicu star shower singkat.",
+     "en": "Every Wednesday, a giant meteor lands at the hub every hour, on the hour. Crack it open with everyone on your server to find rare Perseid stars and set off a short star shower."
+    }
+   },
+   {
     "id": "1584246710967516491",
     "waktu": "2026-12-20T16:30:49.775Z",
     "url": "https://www.roblox.com/events/4991182099015926456",
@@ -5067,6 +5108,22 @@
     }
    }
   ],
+  "would-you-rather-mix-outfit-tower": [
+   {
+    "id": "1585024337080817246",
+    "waktu": "2026-12-22T20:00:50.288Z",
+    "url": "https://www.roblox.com/events/4239330980015506034",
+    "jenis": "update",
+    "judul": {
+     "id": "Map New Year, fitur Profile, dan lagu New Year baru",
+     "en": "New Year map, Profile feature and a new New Year song"
+    },
+    "isi": {
+     "id": "Map berdesain New Year hadir dengan salju yang bisa dimatikan di settings dan lagu eksklusif baru. Klik dua kali pemain untuk membuka Profile, tempat kamu bisa memberi LIKE serta menyalin gambar CURRENT dan SAVED.",
+     "en": "A New Year map design arrives with snow you can turn off in the settings and a new exclusive song. Double click a player to open their Profile, where you can LIKE them and copy CURRENT and SAVED images."
+    }
+   }
+  ],
   "wuwa": [
    {
     "id": "1584835518355607653",
@@ -5802,7 +5859,7 @@
   "1584578713789095028": "ec4a3430be14",
   "1584648235149168764": "44896343d01f",
   "1584661931066098415": "b867309170c4",
-  "1584661880042027773": "b2be1e830f6c",
+  "1584661880042027773": "907ba4280a83",
   "1584660892195229811": "6dd0f7311c57",
   "1584640526479674112": "d229bdd4de98",
   "1584707145315550000": "950fc8bd6bdb",
@@ -5979,7 +6036,10 @@
   "1585039397446321119": "3196418977d3",
   "1583559606653797476": "ed5b20c3c674",
   "1583891819426002582": "ae4a1765dd04",
-  "1585083039409504310": "1e2a2d2218bf"
+  "1585083039409504310": "1e2a2d2218bf",
+  "1585024337080817246": "a5f5e9edaef0",
+  "1585084671669989652": "7dae047861ef",
+  "1585084764610980476": "befa7e349a23"
  },
  "ditahan": []
 }
