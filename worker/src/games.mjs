@@ -395,6 +395,16 @@ export const GAMES = {
     androidId: "com.gof.global",
     iconFile: "wos.png",
   },
+  // --- Kingshot (Century Games, 23 Des 2026: Kingshot Redeem + beebom) ---
+  kingshot: {
+    name: "Kingshot",
+    codeSource: "editorial",
+    redeemUrl: "https://ks-giftcode.centurygame.com/", // Gift Code Center resmi (Player ID + Kingdom)
+    genres: ["strategy", "survival"],
+    appleId: "com.run.tower.defense",
+    androidId: "com.run.tower.defense",
+    iconFile: "kingshot.png",
+  },
 };
 
 /** Jalur publik icon sebuah game (dipakai situs). */

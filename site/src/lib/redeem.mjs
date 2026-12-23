@@ -612,6 +612,32 @@ export const REDEEM = {
     },
   },
 
+  // Langkah web dari Gift Code Center resminya sendiri (dibuka 23 Des 2026: Player ID, Kingdom, Gift Code), langkah di dalam game dari beebom.
+  kingshot: {
+    web: "https://ks-giftcode.centurygame.com/",
+    account: null,
+    req: null,
+    note: { id: "Kode peka huruf besar/kecil. Situs resminya meminta Player ID dan Kingdom. Hadiah lewat mail di dalam game.", en: "Codes are case-sensitive. The official site asks for your Player ID and Kingdom. Rewards arrive in your in-game mail." },
+    webSteps: {
+      id: [
+        "Buka Gift Code Center resmi (tombolnya ada di halaman ini)",
+        "Masukkan Player ID dan Kingdom. Keduanya ada di balik avatar di kiri atas layar game",
+        "Masukkan kode di Enter Gift Code, lalu klik Confirm",
+        "Hadiah langsung dikirim ke mail karaktermu",
+      ],
+      en: [
+        "Open the official Gift Code Center (the button is on this page)",
+        "Enter your Player ID and Kingdom. Both are behind your avatar in the top left of the game",
+        "Type the code in Enter Gift Code and click Confirm",
+        "Rewards are sent directly to your character's mail",
+      ],
+    },
+    ingame: {
+      id: ["Selesaikan tutorial, lalu ketuk avatar di kiri atas", "Buka Settings", "Pilih Gift Code", "Masukkan kode dan ketuk Redeem"],
+      en: ["Finish the tutorial, then tap your avatar in the top left", "Open Settings", "Select Gift Code", "Enter the code and tap Redeem"],
+    },
+  },
+
   // --- Ditambah Des 2026. Langkah dicocokkan dari DUA sumber yang sama-sama
   // menulisnya (game.guide & pocketgamer, 13 Des 2026). Nama tombol/menu in-game
   // dibiarkan dalam bahasa aslinya (aturan CLAUDE.md). ---

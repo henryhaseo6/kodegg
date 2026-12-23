@@ -59,6 +59,7 @@ export const SERVER_RESMI = [
   // (CLASSIC: / COMPANIONS: di gambar #gift-code) ke game yang benar.
   { guildId: "441477431501783060", game: "afka", platform: "mobile", server: "AFK Arena", invite: "https://discord.gg/afkarena", mode: [{ game: "afkac", kata: "companions?" }, { game: "afka", kata: "classic" }] },
   { guildId: "973157270554804264", game: "wos", platform: "mobile", server: "Whiteout Survival", invite: "https://discord.gg/whiteoutsurvival" },
+  { guildId: "1260478586188730398", game: "kingshot", platform: "mobile", server: "Kingshot", invite: "https://discord.gg/kingshot" }, // undangan resmi di Play Store & App Store-nya, dicek 23 Des 2026
   // Tambahan 17 Des 2026: 57 game Roblox berikutnya (tautan sosial resmi di
   // halaman game, dibaca lewat akun pemilik situs) dan 9 server game mobile
   // (undangan resmi/terverifikasi; Diablo Immortal belum pasti resmi).

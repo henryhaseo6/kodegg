@@ -21,7 +21,7 @@
 // tambah adapter di SITES (harus punya pemisah section aktif/expired yang jelas).
 
 import { fetchAsBrowser } from "../http.mjs";
-import { bacaWhiteoutredeem, URL_WR } from "./whiteoutredeem.mjs";
+import { bacaKingshotredeem, bacaWhiteoutredeem, SITUS_REDEEM, URL_KS, URL_WR } from "./whiteoutredeem.mjs";
 import { decodeEntities } from "../normalize.mjs";
 import { keluargaGame } from "../discord-sumber.mjs";
 
@@ -111,7 +111,7 @@ export function pisahTanggal(mentah, now = Date.now()) {
 // Reward "kosong makna" (tak menyebut item spesifik) → jangan dipakai kalau ada
 // yang lebih lengkap; kalau semua generik → null (jangan mengarang isi).
 function isGeneric(r) {
-  return !r || /^(redeem[^.]*?for\s+)?(free\s+)?(in-?game\s+)?(rewards?|gifts?|goodies)$/i.test(r.trim());
+  return !r || /^(redeem[^.]*?for\s+|get\s+)?(free\s+)?(in-?game\s+)?(rewards?|gifts?|goodies)$/i.test(r.trim());
 }
 
 // --- Adapter per situs. parse(html) → { active:[{code,reward}], expired:[code] } ---
@@ -281,6 +281,8 @@ export const SITES = {
     url: () => URL_WR,
     baca: bacaWhiteoutredeem,
   },
+  // kingshotredeem.com (23 Des 2026): situs saudaranya untuk Kingshot, izin dan syaratnya sama.
+  kingshotredeem: { url: () => URL_KS, baca: bacaKingshotredeem },
   game8: {
     // Dari IP GitHub Actions, game8 membalas 200 tapi ISI halamannya beda — hub
     // maupun artikel. Karena statusnya sukses, retry-proxy otomatis (yang cuma
@@ -512,6 +514,10 @@ export const GAMES_CFG = {
   // memindah/menghapusnya. Tambah situs kedua → hapus minSumber.
   // 21 Des 2026: + whiteoutredeem (hasil redeem sungguhan, lihat SITES.whiteoutredeem).
   wos: { minSumber: 1, sources: { memuplay: "whiteout-survival-codes", beebom: "whiteout-survival-codes", whiteoutredeem: "whiteout-survival-codes" } },
+  // Kingshot (23 Des 2026): Kingshot Redeem dengan izin pemiliknya, + beebom (diperbarui 16 Des, punya daftar expired).
+  // PocketGamer SENGAJA tidak: daftar polosnya masih memajang KS0518 (Mei) sebagai aktif. game.guide, memuplay, dan
+  // Dexerto belum punya halamannya. minSumber 1: kingshotredeem sendirian pun hasil redeem sungguhan.
+  kingshot: { minSumber: 1, sources: { beebom: "kingshot-codes", kingshotredeem: "codes" } },
   // GAME BARU Des 2026 — game.guide + pocketgamer, irisan aktif saat diuji:
   // Legend of Mushroom 17, BLEACH: Soul Resonance 6, Blue Archive 2 (dulu di-hold
   // karena sumber lama beda region; dua sumber ini sama-sama Global), CookieRun:
@@ -600,7 +606,7 @@ export async function fetchEditorial({ games, log = () => {} }) {
               // Situs dengan URL artikel tak-tertebak (game8: /archives/<id>)
               // menyediakan resolve() async utk mencari halaman kodenya dulu.
               const url = SITES[site].resolve ? await SITES[site].resolve(slug) : SITES[site].url(slug);
-              // Situs dengan aturan baca sendiri (whiteoutredeem) tak lewat fetchHtml.
+              // Situs dengan aturan baca sendiri (whiteoutredeem, kingshotredeem) tak lewat fetchHtml.
               if (SITES[site].baca) return { site, slug, url, ...(await SITES[site].baca()) };
               const html = await fetchHtml(url, { forceProxy: SITES[site].alwaysProxy === true });
               const parsed = SITES[site].parse(html);
@@ -654,9 +660,10 @@ export async function fetchEditorial({ games, log = () => {} }) {
 
         // Kode di section Expired sumber mana pun → arsip (database kode mati).
         for (const k of expiredUnion) {
-          // Kode mati yang HANYA dicatat whiteoutredeem tetap menyebut namanya: syarat izinnya.
-          const wr = pemvonis.get(k).length === 1 && pemvonis.get(k)[0] === "whiteoutredeem";
-          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: wr ? "whiteoutredeem" : "editorial", sourceUrl: wr ? URL_WR : primaryUrl, vonis: pemvonis.get(k), ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
+          // Kode mati yang dicatat situs berizin tetap menyebut namanya: syarat izinnya kredit di samping TIAP kode, jadi
+          // sejak 23 Des 2026 juga waktu situs lain ikut mencatatnya.
+          const izin = pemvonis.get(k).find((s) => Object.hasOwn(SITUS_REDEEM, s));
+          expiredItems.push({ ...base, code: ejaanMati.get(k) ?? k, reward: null, status: "expired", source: izin ?? "editorial", sourceUrl: izin ? SITUS_REDEEM[izin] : primaryUrl, vonis: pemvonis.get(k), ...(matiPada.has(k) ? { expiredAt: matiPada.get(k) } : {}) });
           expired.add(`${id}:${k}`);
         }
 

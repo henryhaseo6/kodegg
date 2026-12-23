@@ -46,6 +46,7 @@ const DISPLAY = {
   "redeem-code-tracker": "redeem-code-tracker",
   "whiteoutsurvival-community": "Whiteout Community",
   whiteoutredeem: "Whiteout Redeem",
+  kingshotredeem: "Kingshot Redeem",
   crimsonwitch: "crimsonwitch",
   // CC BY 4.0 — kredit + link wajib; nama domain ditampilkan apa adanya.
   "zenlesscodes.com": "zenlesscodes.com",
@@ -59,6 +60,7 @@ const URL_OVERRIDE = {
   Techwiser: "https://techwiser.com",
   // Halaman daftar kodenya, bukan beranda yang menjual langganan (21 Des 2026).
   whiteoutredeem: "https://whiteoutredeem.com/whiteout-survival-codes",
+  kingshotredeem: "https://kingshotredeem.com/codes",
 };
 
 function homepage(url) {

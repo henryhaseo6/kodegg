@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-import { bacaKartu, bacaWhiteoutredeem, pilihKartu, URL_WR } from "../src/sources/whiteoutredeem.mjs";
-import { SITES } from "../src/sources/editorial.mjs";
+import { bacaKartu, bacaKingshotredeem, bacaWhiteoutredeem, pilihKartu, URL_KS, URL_WR } from "../src/sources/whiteoutredeem.mjs";
+import { fetchEditorial, SITES } from "../src/sources/editorial.mjs";
 
 // Kartu buatan sendiri yang meniru bentuk halamannya (21 Des 2026).
 const kartuWr = (code, status, terakhir) => `
@@ -78,7 +78,36 @@ test("whiteoutredeem: satu-satunya jalan ke halamannya lewat pembaca yang direm"
   assert.equal(SITES.whiteoutredeem.baca, bacaWhiteoutredeem);
   assert.equal(SITES.whiteoutredeem.parse, undefined);
   assert.equal(SITES.whiteoutredeem.url("apa pun"), URL_WR);
+  assert.equal(SITES.kingshotredeem.baca, bacaKingshotredeem);
+  assert.equal(SITES.kingshotredeem.parse, undefined);
+  assert.equal(SITES.kingshotredeem.url("apa pun"), URL_KS);
   const akar = resolve(import.meta.dirname, "../../.github/workflows");
   const yang = readdirSync(akar).filter((f) => readFileSync(join(akar, f), "utf8").includes("BACA_WHITEOUTREDEEM"));
   assert.deepEqual(yang, ["update-codes.yml"]);
+});
+
+test("kingshotredeem: halaman izinnya sendiri, rem sejamnya terpisah, dan kode berstatus unknown tak dipakai", async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "ks-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const berkas = join(dir, "ks.json"), minta = [];
+  const isi = `<ul>${[kartuWr("KSBARU", "active", "Dec 21, 2026 00:33 UTC"), kartuWr("KSMATI", "expired", "Dec 20, 2026 02:55 UTC"), kartuWr("KSRAGU", "unknown", "Dec 21, 2026 00:33 UTC")].join("")}</ul>`;
+  const baca = (menit) => bacaKingshotredeem({ now: T0 + menit * MENIT, berkas, boleh: true, ambil: async (url, init) => { minta.push([url, init.headers["User-Agent"]]); return new Response(isi); } });
+  const r = await baca(0);
+  assert.deepEqual([r.active.map((x) => x.code), r.expired], [["KSBARU"], ["KSMATI"]]);
+  await baca(59);
+  assert.deepEqual(minta, [["https://kingshotredeem.com/codes", "KodeGGBot/1.0 (+https://kodegg.com)"]]);
+  await assert.rejects(bacaKingshotredeem({ now: T0, berkas: join(dir, "x.json"), boleh: true, ambil: async () => new Response("<html></html>") }), /layout kingshotredeem/);
+});
+
+test("kode mati dari situs berizin selalu membawa kreditnya, juga saat situs lain ikut mencatatnya", async (t) => {
+  const asli = { beebom: SITES.beebom.parse, ks: SITES.kingshotredeem.baca, fetch: globalThis.fetch };
+  t.after(() => { SITES.beebom.parse = asli.beebom; SITES.kingshotredeem.baca = asli.ks; globalThis.fetch = asli.fetch; });
+  globalThis.fetch = async () => new Response("<html></html>");
+  SITES.beebom.parse = () => ({ active: [{ code: "HIDUP1", reward: null }], expired: ["DUADUANYA", "BEEBOMSAJA"] });
+  SITES.kingshotredeem.baca = async () => ({ active: [], expired: ["DUADUANYA", "KSSAJA"], kosongSah: true });
+  const r = await fetchEditorial({ games: { kingshot: { name: "Kingshot", redeemUrl: "https://ks-giftcode.centurygame.com/" } } });
+  assert.deepEqual(Object.fromEntries(r.expiredItems.map((x) => [x.code, [x.source, x.sourceUrl]])), {
+    DUADUANYA: ["kingshotredeem", URL_KS], KSSAJA: ["kingshotredeem", URL_KS], BEEBOMSAJA: ["editorial", "https://beebom.com/kingshot-codes/"],
+  });
+  assert.deepEqual(r.items.map((x) => [x.code, x.source]), [["HIDUP1", "beebom"]]);
 });

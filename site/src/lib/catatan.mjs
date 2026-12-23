@@ -58,9 +58,10 @@ import epicSeven from "../catatan/epic-seven.mjs";
 import petSimulator99 from "../catatan/pet-simulator-99.mjs";
 import hsr from "../catatan/hsr.mjs";
 import nikke from "../catatan/nikke.mjs";
+import kingshot from "../catatan/kingshot.mjs";
 import { semuaUbah, terapkanUbah } from "./panduan-ubah.mjs";
 
-const CATATAN = { petsim99: petSimulator99, "the-phone": thePhone, "mechanic-legends-wffi": mechanicLegends, "1-power-fruit-evolution": powerFruit, "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "blade-odyssey": bladeOdyssey,
+const CATATAN = { kingshot, petsim99: petSimulator99, "the-phone": thePhone, "mechanic-legends-wffi": mechanicLegends, "1-power-fruit-evolution": powerFruit, "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "blade-odyssey": bladeOdyssey,
   "blind-but-dangerous": blindButDangerous, gi: genshin, hsr, zzz, endfield, e7: epicSeven, supes, "stay-alive": stayAlive, deceive, "ability-craft": abilityCraft, "chaos-tanks": chaosTanks, kizuna, "build-an-ai": buildAnAi, "chop-a-tree-and-grow-an-egg": chopATree, "fish-it": fishIt, grimwilds, "half-punch": halfPunch, "illegal-soccer": illegalSoccer, "murderers-vs-sheriffs": murderersVsSheriffs, "native-southerner": nativeSoutherner, overkill, "project-bikelife": projectBikelife, "project-delta": projectDelta, "restaurant-tycoon-3": restaurantTycoon3, r1999: reverse1999, "pixel-zombie-arena": pixelZombieArena, "operation-z-day": operationZDay, "build-an-army": buildAnArmy, "grow-wings": growWings, "roll-for-cars": rollForCars, "shinobi-origins": shinobiOrigins, "snipe-for-animals": snipeForAnimals, "steal-an-anime-pack": stealAnAnimePack, "ragdoll-soccer": ragdollSoccer, "throw-an-egg-into-space": throwAnEgg, "towers-of-fortune": towersOfFortune, "trench-decay": trenchDecay, mlbb, nikki, nte, tlon, volleyballlegends: volleyballLegends, "voxel-wars": voxelWars, wos, wuwa, gov: nikke };
 // Tulisan tangan + perubahan dari pengumuman developer yang ditempelkan bot (lib/panduan-ubah.mjs).
 const jadi = new Map();
