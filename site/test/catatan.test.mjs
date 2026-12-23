@@ -253,6 +253,17 @@ test("Half Punch: 2 kode resmi ada di riwayat update, dan angkanya sama di dua b
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
 });
 
+test("My Avatar: dua kode resminya sudah habis, ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "my-avatar", c = Object.fromEntries(semuaCatatan())[id], resmi = pesanManual().filter((p) => p.game === id);
+  assert.deepEqual(resmi.flatMap((p) => p.kode.map((k) => k.code)).sort(), ["100POINTS", "50Points"]);
+  assert.ok(resmi.every((p) => p.mati));
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), ["100POINTS", "50Points"]);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) assert.equal(n(u.id.join(" ")), n(u.en.join(" ")), u.en[0]);
+});
+
 test("Roll for Cars: 15 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "roll-for-cars", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode);
