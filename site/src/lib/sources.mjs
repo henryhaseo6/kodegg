@@ -27,7 +27,7 @@ const EXCLUDE = new Set(["curated", "editorial"]);
 const SAMA = { Beebom: "beebom", "Pocket Tactics": "pockettactics" };
 
 // Kelompok di halaman Sumber. Yang tak terdaftar = "pencatat" (tetap ter-kredit).
-const RESMI = new Set(["Discord resmi", "YouTube", "HoYoLAB", "HoYoverse", "Wuthering Waves"]);
+const RESMI = new Set(["Discord resmi", "kingshotwiki", "YouTube", "HoYoLAB", "HoYoverse", "Wuthering Waves"]);
 const MEDIA = new Set(["beebom", "destructoid", "dexerto", "game8", "gameguide", "memuplay", "pocketgamer", "pockettactics", "progameguides", "Techwiser"]);
 const kelompok = (k) => (RESMI.has(k) ? "resmi" : MEDIA.has(k) ? "media" : "pencatat");
 
@@ -47,6 +47,7 @@ const DISPLAY = {
   "whiteoutsurvival-community": "Whiteout Community",
   whiteoutredeem: "Whiteout Redeem",
   kingshotredeem: "Kingshot Redeem",
+  kingshotwiki: "Kingshot Wiki",
   crimsonwitch: "crimsonwitch",
   // CC BY 4.0 — kredit + link wajib; nama domain ditampilkan apa adanya.
   "zenlesscodes.com": "zenlesscodes.com",

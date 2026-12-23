@@ -612,12 +612,13 @@ export const REDEEM = {
     },
   },
 
-  // Langkah web dari Gift Code Center resminya sendiri (dibuka 23 Des 2026: Player ID, Kingdom, Gift Code), langkah di dalam game dari beebom.
+  // Langkah web dari Gift Code Center resminya sendiri (dibuka 23 Des 2026: Player ID, Kingdom, Gift Code). Langkah di
+  // dalam game dari beebom; batas Android dari pengumuman kode di Discord resminya ("Android users only").
   kingshot: {
     web: "https://ks-giftcode.centurygame.com/",
     account: null,
     req: null,
-    note: { id: "Kode peka huruf besar/kecil. Situs resminya meminta Player ID dan Kingdom. Hadiah lewat mail di dalam game.", en: "Codes are case-sensitive. The official site asks for your Player ID and Kingdom. Rewards arrive in your in-game mail." },
+    note: { id: "Kode peka huruf besar/kecil. Situs resminya meminta Player ID dan Kingdom. Hadiah lewat mail di dalam game. Tombol Gift Code di dalam game hanya ada di Android, jadi pemain iPhone dan iPad menukarnya di situs itu.", en: "Codes are case-sensitive. The official site asks for your Player ID and Kingdom. Rewards arrive in your in-game mail. The in-game Gift Code button is Android only, so iPhone and iPad players redeem on that site." },
     webSteps: {
       id: [
         "Buka Gift Code Center resmi (tombolnya ada di halaman ini)",
@@ -633,8 +634,8 @@ export const REDEEM = {
       ],
     },
     ingame: {
-      id: ["Selesaikan tutorial, lalu ketuk avatar di kiri atas", "Buka Settings", "Pilih Gift Code", "Masukkan kode dan ketuk Redeem"],
-      en: ["Finish the tutorial, then tap your avatar in the top left", "Open Settings", "Select Gift Code", "Enter the code and tap Redeem"],
+      id: ["Pakai versi Android. Selesaikan tutorial, lalu ketuk avatar di kiri atas", "Buka Settings", "Pilih Gift Code", "Masukkan kode dan ketuk Redeem"],
+      en: ["Use the Android version. Finish the tutorial, then tap your avatar in the top left", "Open Settings", "Select Gift Code", "Enter the code and tap Redeem"],
     },
   },
 

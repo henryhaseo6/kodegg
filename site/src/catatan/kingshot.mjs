@@ -1,70 +1,577 @@
-// Catatan KodeGG untuk Kingshot (Century Games). Bahan: deskripsi dan catatan versi 1.15.22 di App Store (rilis 21 Des 2026), serta
-// Gift Code Center resminya (ks-giftcode.centurygame.com), semuanya dibaca 23 Des 2026. Versi Indonesianya tidak ada di App Store ID,
-// jadi nama fitur, event, dan item dibiarkan dalam bahasa Inggris.
+// Catatan KodeGG untuk Kingshot (Century Games). Bahan: ekspor Discord resminya (#announcement, #patch_notes, #giveaway-n-code,
+// #social_media_feed = postingan Facebook resminya, #kingdom-transfer-preview, #event-guide, #general-guides, #game-data; 23 Des 2026),
+// wiki resminya (kingshotwiki.com, 23 Des 2026) dan catatan versi 1.15.22 di App Store. Game ini tak punya bahasa Indonesia di App Store,
+// jadi nama fitur, event, item, dan mode dibiarkan dalam bahasa Inggris. Data kode: worker/src/riwayat-kingshot.mjs.
+// Hero ada di ./kingshot-hero.mjs, event di ./kingshot-event.mjs, tabel biaya di ./kingshot-tabel.mjs. Tak ada yang diuji di dalam game.
 //
-// Bahannya baru satu versi, jadi catatan ini tampil di halaman kode saja, tanpa halaman Update dan Panduan. Kode dari Kingshot Redeem
-// JANGAN disebut di sini: syarat izinnya tautan kredit di samping tiap kode, dan itu cuma dipasang di daftar kodenya.
+// Kode yang cuma ada di Kingshot Redeem JANGAN disebut di catatan: syarat izinnya tautan kredit di samping tiap kode, dan itu cuma
+// dipasang di daftar kodenya. Harga pack, Kingdom Star, dan nama pemenang lomba tidak ditulis.
+// Wiki kadang menyisakan istilah dari Whiteout Survival (syarat pet "Cave Lion", "Saber-tooth Tiger"); syarat itu tidak dipakai.
+import hero from "./kingshot-hero.mjs";
+import { ANGKA_EVENT, event } from "./kingshot-event.mjs";
+import { GOVERNOR_CHARM, GOVERNOR_GEAR, TOWN_CENTER, TRUEGOLD_TC } from "./kingshot-tabel.mjs";
+
 const t = (id, en) => ({ id, en });
+const b = (nama, id, en, gambar) => ({ nama: Array.isArray(nama) ? { id: nama[0], en: nama[1] } : nama, id, en, ...(gambar ? { gambar: `/assets/catatan/kingshot/${gambar}.webp` } : {}) });
+const poster = (nama, id, en) => ({ src: `/assets/catatan/kingshot/update-${nama}.webp`, lebar: 520, tinggi: 520, id, en });
 
 export default {
-  diperbarui: "2026-12-23T11:42:00Z",
+  hero,
+  event,
+  halaman: {
+    topik: t("Biaya Town Center, Governor Gear & Truegold", "Town Center Costs, Governor Gear & Truegold"),
+    update: t(
+      "Update besar Kingshot dan perubahan yang paling terasa, diringkas dari catatan update resminya sejak Maret 2025.",
+      "The big Kingshot updates and the changes you will notice most, summarised from the official update notes since March 2025.",
+    ),
+    panduan: t(
+      "Biaya Town Center, Governor Gear, dan Charm, umur kingdom, formasi pasukan, sampai prioritas Truegold.",
+      "Town Center, Governor Gear and Charm costs, the kingdom timeline, troop formations and Truegold priorities.",
+    ),
+  },
+  diperbarui: "2026-12-23T15:05:00Z",
+  gambarAtas: { src: "/assets/catatan/kingshot-atas.webp", besar: "/assets/catatan/kingshot-atas-1200.webp", lebar: 768, tinggi: 432 },
+  gambarMilik: "Century Games",
   ringkas: t(
-    "Kingshot adalah game strategi bertahan hidup bertema abad pertengahan dari Century Games, pembuat Whiteout Survival. Kamu jadi governor yang membangun kota, membagi tugas penduduk, mengumpulkan hero, lalu berebut takhta bersama Alliance. Kodenya bisa ditukar di situs resmi tanpa login, cukup dengan Player ID dan Kingdom.",
-    "Kingshot is a medieval survival strategy game from Century Games, the maker of Whiteout Survival. You are a governor who builds a town, assigns jobs to survivors, recruits heroes and fights for the throne with an Alliance. Codes can be redeemed on the official site without logging in, using your Player ID and Kingdom.",
+    "Kingshot adalah game strategi bertahan hidup bertema abad pertengahan dari Century Games, pembuat Whiteout Survival. Kamu membangun kota, mengumpulkan hero, lalu berebut takhta bersama Alliance. Kodenya dibagikan developer di Discord dan Facebook resmi, dan umurnya pendek: biasanya hanya sekitar 4 hari. Sejak April 2025 tercatat 101 kode resmi di halaman ini.",
+    "Kingshot is a medieval survival strategy game from Century Games, the maker of Whiteout Survival. You build a town, recruit heroes and fight for the throne with an Alliance. The developer shares codes on the official Discord and Facebook page, and they are short-lived: usually only about 4 days. This page has 101 official codes on record since April 2025.",
   ),
+  mendatang: [
+    {
+      sampai: "2026-12-26T00:00:00Z",
+      id: ["Kode Natal", "Tahun lalu developer membagikan kode Natal pada 25 Desember jam 12.02 UTC, yaitu 19.02 WIB."],
+      en: ["Christmas code", "Last year the developer shared a Christmas code on 25 December at 12:02 UTC."],
+    },
+    {
+      sampai: "2026-12-28T23:59:59Z",
+      id: ["Event musim dingin", "Berjalan 22 sampai 28 Desember. Selesaikan misi untuk Wish Box, lalu nyalakan satu baris atau kolom di Winter Wishes untuk Winter Credits."],
+      en: ["Winter event", "Runs from 22 to 28 December. Complete missions for Wish Boxes, then light up a row or column in Winter Wishes to earn Winter Credits."],
+    },
+    {
+      sampai: "2026-12-29T23:59:59Z",
+      id: ["Winter Gift Shop tutup 29 Desember", "Tokonya tutup 23.59 UTC, sehari setelah event selesai. Habiskan Winter Credits sebelum itu."],
+      en: ["Winter Gift Shop closes on 29 December", "The shop closes at 23:59 UTC, one day after the event ends. Spend your Winter Credits before then."],
+    },
+    {
+      sampai: "2027-01-02T00:00:00Z",
+      id: ["Kode Tahun Baru", "Tahun lalu kodenya keluar 31 Desember jam 02.01 UTC."],
+      en: ["New Year code", "Last year it came out on 31 December at 02:01 UTC."],
+    },
+    {
+      sampai: "2027-01-04T23:59:59Z",
+      id: ["Voting Avatar Frame ulang tahun ke-2", "Tim seni gamenya memilih 5 karya, lalu pemain memberi suara pada 29 Desember sampai 4 Januari. Pemenangnya diumumkan 5 sampai 8 Januari."],
+      en: ["Second anniversary Avatar Frame vote", "The art team picks 5 entries, then players vote from 29 December to 4 January. The winner is announced between 5 and 8 January."],
+    },
+    {
+      sampai: "2027-01-05T00:00:00Z",
+      id: ["Master baru: Maia", "Mulai 4 Januari 00.00 UTC, Quinn bisa bertemu Maia, Master untuk Tri-Alliance Clash. Kingdom 1 sampai 1221 mendapatnya lebih dulu."],
+      en: ["New Master: Maia", "From 4 January 00:00 UTC, Quinn can meet Maia, a Master for Tri-Alliance Clash. Kingdoms 1 to 1221 get her first."],
+    },
+    {
+      sampai: "2027-01-09T23:59:59Z",
+      id: ["Kingdom Transfer berikutnya, 3 sampai 9 Januari", "Daftar grup kingdom biasanya diumumkan 2 atau 3 hari sebelum event dibuka."],
+      en: ["Next Kingdom Transfer, 3 to 9 January", "The kingdom groups are usually announced 2 or 3 days before the event opens."],
+    },
+  ],
   ejaan: [],
   ditolak: t(
-    "Salin kodenya persis, termasuk huruf besarnya. Di situs resmi, periksa juga Player ID dan Kingdom, karena dua-duanya wajib diisi. Keduanya ada di balik avatar di kiri atas layar game.",
-    "Copy the code exactly, including capital letters. On the official site, also check your Player ID and Kingdom, because both are required. You can find them by tapping your avatar in the top left of the game.",
+    "Cek dulu tanggalnya, karena kebanyakan kode Kingshot mati sekitar 4 hari setelah dibagikan. Salin kodenya persis, termasuk huruf besarnya. Di situs resmi, periksa juga Player ID dan Kingdom, karena dua-duanya wajib diisi. Keduanya ada di balik avatar di kiri atas layar game.",
+    "Check the date first, because most Kingshot codes die about 4 days after they are shared. Copy the code exactly, including capital letters. On the official site, also check your Player ID and Kingdom, because both are required. You can find them by tapping your avatar in the top left of the game.",
   ),
   gambar: [],
+  tabel: [
+    { ...TOWN_CENTER, judul: t("Biaya dan syarat upgrade Town Center Lv. 2 sampai 30", "Town Center upgrade costs and requirements, Lv. 2 to 30"),
+      ket: t("Dari wiki resminya. Waktunya waktu dasar, jadi punyamu lebih singkat kalau ada bonus Construction Speed. K = ribu, M = juta, d = hari, h = jam, m = menit.", "From the official wiki. Times are base times, so yours will be shorter with Construction Speed bonuses. K = thousand, M = million.") },
+    { ...TRUEGOLD_TC, judul: t("Biaya Truegold Town Center, TG 1 sampai TG 8", "Truegold Town Center costs, TG 1 to TG 8"),
+      ket: t("Setelah Lv. 30, tiap level terdiri dari 5 tahap. Truegold di sini sudah total untuk kelima tahapnya, sedangkan resource dan waktunya untuk satu tahap.", "After Lv. 30, every level has 5 steps. Truegold here is the total for all five, while resources and time are for a single step.") },
+    { ...GOVERNOR_GEAR, judul: t("Bahan Governor Gear per tier", "Governor Gear materials per tier"),
+      ket: t("Total untuk menyelesaikan satu tier, per satu potong gear. Terbuka di Town Center Lv. 22. Sejak 19 Oktober 2026 tahapnya dipecah lebih kecil mulai Mythic T2 bintang 3, tetapi totalnya tetap sama.", "The total to finish one tier, for a single piece. It unlocks at Town Center Lv. 22. Since 19 October 2026 the steps are smaller from Mythic T2 3-Star up, but the totals are unchanged.") },
+    { ...GOVERNOR_CHARM, judul: t("Bahan Governor Charm per level", "Governor Charm materials per level"),
+      ket: t("Dihitung dari level sebelumnya, per satu charm. Terbuka di Town Center Lv. 25.", "Counted from the previous level, for a single charm. It unlocks at Town Center Lv. 25.") },
+  ],
   angka: [
     {
-      judul: t("Fitur baru dan syarat membukanya", "New features and how to unlock them"),
-      ket: t("Dari catatan resmi versi 1.15.22 di App Store.", "From the official 1.15.22 release notes on the App Store."),
+      soal: "kode",
+      judul: t("Kapan kode baru biasanya keluar", "When new codes usually come out"),
+      ket: t("Dari 101 pengumuman kode resmi sejak April 2025, kebanyakan jam 12.02 UTC. Ini pola yang sudah lewat, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa.", "Based on 101 official code announcements since April 2025, most of them at 12:02 UTC. This is a past pattern, not a promise from the developer. The codes named here have expired."),
       baris: [
-        { nama: "Hall of Glory", id: "Terbuka saat Town Center Lv. 15. Tempat memajang Skin permanen, dan poin galerinya membuka hadiah level serta Medallion yang menaikkan stat tempur.", en: "Opens at Town Center Lv. 15. It shows your permanent Skins, and its gallery points unlock level rewards and Medallions that boost combat stats." },
-        { nama: t("Berbagi formasi", "Formation sharing"), id: "Terbuka saat Town Center Lv. 16. Governor lain bisa langsung memakai formasimu di preset mereka.", en: "Opens at Town Center Lv. 16. Other Governors can apply your formation directly to one of their presets." },
-        { nama: "Alliance Affiliations", id: "Terbuka saat Alliance Lv. 5. R5 dan R4 bisa menandai Alliance lain sebagai Friendly atau Hostile.", en: "Opens at Alliance Lv. 5. R5 and R4 can mark other Alliances as Friendly or Hostile." },
-        { nama: "Finder's Fortune: Express Mode", id: "Terbuka di putaran ke-2 event ini di Kingdom-mu, dengan Finder's Way Lv. 12. Pakai Focusbells untuk menyelesaikan satu chapter seketika.", en: "Opens in the event's 2nd run in your Kingdom, with Finder's Way at Lv. 12. Spend Focusbells to clear a chapter instantly." },
-        { nama: "Ancient Trial", id: "Event yang segera datang. Setelah Kingdom mencapai progres yang diminta, Ancient Keeper bisa dilawan tiap hari sesudah 00:30 UTC (07:30 WIB).", en: "An event coming soon. Once the Kingdom reaches the required progress, the Ancient Keeper can be fought each day after 00:30 UTC (07:30 in Jakarta)." },
+        b(["Hari Jumat", "Fridays"], "Kode akhir pekan yang datang sesekali: TGIFTIME, TGIF1016, TGIF1107, ITSFRIDAY227, FIREFRIDAY.", "Weekend codes that turn up now and then: TGIFTIME, TGIF1016, TGIF1107, ITSFRIDAY227, FIREFRIDAY."),
+        b(["Toko resmi", "Official store"], "Hampir tiap bulan sejak Desember 2025: STORELAUNCH, KINGSTORE210, OFFICIALSTORE0709, OFFICIALSTORE1023.", "Almost every month since December 2025: STORELAUNCH, KINGSTORE210, OFFICIALSTORE0709, OFFICIALSTORE1023."),
+        b(["Jumlah pengikut", "Follower milestones"], "Saat Discord atau Facebook-nya mencapai angka bulat: KSFB500K, KSDC400K, DC600KTHANKS, FB2500KT.", "When the Discord or Facebook page hits a round number: KSFB500K, KSDC400K, DC600KTHANKS, FB2500KT."),
+        b(["Paskah & Hari Buruh", "Easter & Labor Day"], "Dua tahun berturut-turut: EASTER2025, BUNNY405, WORKERS2025, WORKERPOWER.", "Two years in a row: EASTER2025, BUNNY405, WORKERS2025, WORKERPOWER."),
+        b(["Hari Ibu, Hari Keluarga & Hari Ayah", "Mother's, Family & Father's Day"], "Mei dan Juni, dua tahun berturut-turut: THXMOM, BESTMOM2026, FAMILY25, LOVEFAMILY, HIDAD25, BESTDAD0621.", "May and June, two years in a row: THXMOM, BESTMOM2026, FAMILY25, LOVEFAMILY, HIDAD25, BESTDAD0621."),
+        b(["Hari Anak", "Children's Day"], "1 Juni, dua tahun berturut-turut: CHILDHOOD25, CHILDFUN2026.", "1 June, two years in a row: CHILDHOOD25, CHILDFUN2026."),
+        b(["Ramadan & Idulfitri", "Ramadan & Eid"], "Tahun 2026: RAMADAN, EIDMUB2026, EIDALADHA0527.", "In 2026: RAMADAN, EIDMUB2026, EIDALADHA0527."),
+        b("Halloween", "31 Oktober, dua tahun berturut-turut: HALLOWEEN25, TREAT4U.", "31 October, two years in a row: HALLOWEEN25, TREAT4U."),
+        b(["21 November & Thanksgiving", "21 November & Thanksgiving"], "Dua tahun berturut-turut: HELLOWORLD25, SAYHIHI, TOGOVERNOR, GOBBLE.", "Two years in a row: HELLOWORLD25, SAYHIHI, TOGOVERNOR, GOBBLE."),
+        b(["Natal & Tahun Baru", "Christmas & New Year"], "Akhir Desember 2025: KINGSHOTXMAS, SEEYOUIN2026.", "Late December 2025: KINGSHOTXMAS, SEEYOUIN2026."),
       ],
     },
+    {
+      judul: t("Umur kingdom: kapan fitur dan hero baru terbuka", "Kingdom timeline: when features and heroes unlock"),
+      ket: t("Dihitung dari hari kingdom dibuka. Hari untuk pet, event, dan Truegold dari wiki dan catatan update resmi. Hari untuk generasi hero dan Master dari panduan pemain, jadi bisa meleset beberapa hari.", "Counted from the day the kingdom opened. Pet, event and Truegold days come from the wiki and official update notes. Hero generation and Master days come from player guides, so they can be off by a few days."),
+      baris: [
+        b(["Hari 6", "Day 6"], "Hall of Governors pertama.", "The first Hall of Governors."),
+        b(["Hari 40", "Day 40"], "Hero Gen 2.", "Gen 2 heroes."),
+        b(["Hari 54", "Day 54"], "Pet pertama: Gray Wolf, Lynx, dan Bison. Castle Battle pertama juga datang paling lambat di sekitar hari ini.", "The first pets: Gray Wolf, Lynx and Bison. The first Castle Battle also arrives by about this day."),
+        b(["Hari 70", "Day 70"], "Age of Truegold dan Kingdom of Power pertama. Jadwal KvK sama untuk semua kingdom, jadi bisa mundur beberapa minggu.", "The Age of Truegold and the first Kingdom of Power. KvK runs on one schedule for every kingdom, so yours can start a few weeks later."),
+        b(["Hari 90", "Day 90"], "Pet Cheetah dan Moose.", "The Cheetah and Moose pets."),
+        b(["Hari 105 sampai 120", "Days 105 to 120"], "Hero Gen 3, lalu Master System untuk Town Center Lv. 25.", "Gen 3 heroes, then the Master System for Town Center Lv. 25."),
+        b(["Hari 140", "Day 140"], "Pet Lion dan Grizzly Bear.", "The Lion and Grizzly Bear pets."),
+        b(["Hari 190 sampai 200", "Days 190 to 200"], "Hero Gen 4, Champion's Way menggantikan Desert Trial, serta pet Giant Rhino dan Mighty Bison.", "Gen 4 heroes, Champion's Way replacing Desert Trial, and the Giant Rhino and Mighty Bison pets."),
+        b(["Hari 280", "Day 280"], "Pet Great Moose dan Alpha Black Panther. Hero Gen 5 datang di sekitar waktu yang sama.", "The Great Moose and Alpha Black Panther pets. Gen 5 heroes arrive around the same time."),
+        b(["Hari 370", "Day 370"], "Pet Regal White Lion dan Ironclad War Elephant.", "The Regal White Lion and Ironclad War Elephant pets."),
+        b(["Hari 450", "Day 450"], "Pet Ironclad War Bear. Generasi hero baru terus datang kira-kira tiap 80 hari.", "The Ironclad War Bear pet. New hero generations keep coming roughly every 80 days."),
+      ],
+    },
+    {
+      judul: t("Yang terbuka di tiap level Town Center", "What each Town Center level unlocks"),
+      ket: t("Dari wiki dan catatan update resminya.", "From the official wiki and update notes."),
+      baris: [
+        b("Lv. 4 & 5", "Clinic dan Hero Hall di Lv. 4, lalu Iron Mine di Lv. 5.", "Clinic and Hero Hall at Lv. 4, then Iron Mine at Lv. 5."),
+        b("Lv. 6 & 7", "Watchtower, Alliance, dan Court of Justice di Lv. 6, lalu Barracks dan Guard Station di Lv. 7. Lv. 7 juga memberi 10 Deployment Recall.", "Watchtower, Alliance and Court of Justice at Lv. 6, then Barracks and Guard Station at Lv. 7. Lv. 7 also gives 10 Deployment Recalls."),
+        b("Lv. 8", "Embassy, Arena, Range, dan Infirmary.", "Embassy, Arena, Range and Infirmary."),
+        b("Lv. 9 & 10", "Storehouse, Academy, dan Stable di Lv. 9, lalu Command Center di Lv. 10.", "Storehouse, Academy and Stable at Lv. 9, then Command Center at Lv. 10."),
+        b("Lv. 11 & 13", "Enlistment Office di Lv. 11 dan Drill Camp di Lv. 13.", "Enlistment Office at Lv. 11 and Drill Camp at Lv. 13."),
+        b("Lv. 15 & 16", "Hero Gear dan Hall of Glory di Lv. 15, lalu berbagi formasi di Lv. 16.", "Hero Gear and Hall of Glory at Lv. 15, then formation sharing at Lv. 16."),
+        b("Lv. 18 & 20", "Pet pertama di Lv. 18 dan Mastery Forging di Lv. 20.", "The first pets at Lv. 18 and Mastery Forging at Lv. 20."),
+        b("Lv. 22, 25 & 30", "Governor Gear di Lv. 22, Governor Charm di Lv. 25, dan bangunan Truegold di Lv. 30.", "Governor Gear at Lv. 22, Governor Charms at Lv. 25 and Truegold buildings at Lv. 30."),
+      ],
+    },
+    {
+      judul: t("Formasi pasukan dan tim hero", "Troop formations and hero teams"),
+      ket: t("Saran pemain di Discord resminya. Rasionya Infantry/Cavalry/Archer dalam persen.", "Player advice on the official Discord. Ratios are Infantry/Cavalry/Archer in percent."),
+      baris: [
+        b(["Menyerang", "Attacking"], "50/20/30 untuk umum. Pilihan lain 60/40/0, tanpa Archer.", "50/20/30 as a general setup. The alternative is 60/40/0, without Archers."),
+        b(["Bertahan", "Defending"], "60/20/20, atau 70/30/0 kalau garrison-nya butuh lebih tahan lama.", "60/20/20, or 70/30/0 when the garrison has to last longer."),
+        b("Bear Hunt", "Hampir semuanya Archer, misalnya 10/10/80. Rinciannya ada di halaman Event.", "Almost all Archers, for example 10/10/80. The Events page has the details."),
+        b(["Mythic daripada Epic", "Mythic over Epic"], "Hero Mythic punya 3 skill Expedition dan widget, sedangkan Epic cuma 2 skill tanpa widget.", "Mythic heroes have 3 Expedition skills and a widget, while Epic heroes have 2 skills and no widget."),
+        b(["Cek jenis widget-nya", "Check the widget type"], "Untuk rally pilih widget yang menaikkan stat Rally, untuk garrison pilih yang menaikkan stat Defender.", "For rallies pick widgets that boost Rally stats, and for garrisons those that boost Defender stats."),
+        b(["Serangan sendiri", "Solo attacks"], "Skill widget tidak bekerja di serangan sendiri, jadi pilih hero dari stat dan skill biasanya.", "Widget skills do not work in solo attacks, so choose heroes by their stats and normal skills."),
+      ],
+    },
+    {
+      judul: t("Cara ikut rally yang berguna", "How to be a useful rally joiner"),
+      ket: t("Dari panduan pemain di Discord resminya, Oktober 2025.", "From a player guide on the official Discord, October 2025."),
+      baris: [
+        b(["Slot pertama yang dihitung", "Only the first slot counts"], "Dari anggota yang ikut, hanya skill Expedition pertama milik hero di slot pertama yang ditambahkan ke rally.", "From each joiner, only the first Expedition skill of the hero in the first slot is added to the rally."),
+        b(["Jatahnya 4 skill", "4 skills at most"], "Rally hanya menerima 4 skill dari anggota. Skill yang sudah maksimal didahulukan.", "A rally takes 4 skills from joiners. Maxed skills go first."),
+        b(["Campur heronya", "Mix the heroes"], "4 Chenko memberi Damage +100%, sedangkan 2 Chenko dan 2 Amane +125%, karena dua jenis bonus itu saling mengali.", "4 Chenkos give +100% damage, while 2 Chenkos and 2 Amanes give +125%, because the two kinds of bonus multiply."),
+        b(["Hero bertahan", "Defensive heroes"], "Howard, Quinn, dan Gordon menambah pertahanan, jadi cocok untuk garrison, bukan rally.", "Howard, Quinn and Gordon add defense, so they suit garrisons, not rallies."),
+      ],
+    },
+    {
+      judul: t("Hero Gear, Forgehammer, dan Mithril", "Hero Gear, Forgehammers and Mithril"),
+      ket: t("Aturannya dari wiki resminya. Urutan prioritasnya saran pemain.", "The rules come from the official wiki. The priority order is player advice."),
+      baris: [
+        b("Mastery Forging", "Terbuka di Town Center Lv. 20 untuk gear emas Lv. 20. Tiap level butuh 10 Forgehammer lebih banyak, dan menambah stat gear 10%.", "Unlocks at Town Center Lv. 20 for gold gear at Lv. 20. Each level needs 10 more Forgehammers and adds 10% to the gear's stats."),
+        b(["Gear merah", "Red gear"], "Butuh gear Lv. 100 dengan Forging 10, ditambah 2 gear Mythic dari tipe yang sama. Setelah itu Mithril dipakai tiap 20 level.", "Needs gear at Lv. 100 with Forging 10, plus 2 Mythic pieces of the same type. After that, Mithril is used every 20 levels."),
+        b(["Cukup 3 set", "Only 3 sets"], "Pilih satu Infantry, satu Cavalry, dan satu Archer terkuat, lalu taruh semua XP dan Forgehammer di sana.", "Pick your strongest Infantry, Cavalry and Archer, then put all XP and Forgehammers there."),
+        b("Infantry", "Chestplate dan Gloves dulu, untuk Health.", "Chestplate and Gloves first, for Health."),
+        b("Archer & Cavalry", "Helmet dan Boots dulu, untuk Lethality.", "Helmet and Boots first, for Lethality."),
+      ],
+    },
+    {
+      judul: t("Governor Gear dan Charm: potongan mana untuk siapa", "Governor Gear and Charms: which piece does what"),
+      ket: t("Dari wiki resminya. Tiap potong menaikkan satu tipe pasukan.", "From the official wiki. Each piece boosts one troop type."),
+      baris: [
+        b("Infantry", "Cloak dan Breeches.", "Cloak and Breeches."),
+        b("Cavalry", "Hood dan Necklace.", "Hood and Necklace."),
+        b("Archer", "Ring dan Staff.", "Ring and Staff."),
+        b(["Bonus set", "Set bonus"], "3 potong dengan tier yang sama memberi Defense, dan 6 potong memberi Attack. Naikkan semuanya merata supaya bonusnya tidak hilang.", "3 pieces of the same tier give Defense, and 6 pieces give Attack. Level them evenly to keep the bonus."),
+        b(["Bonus sejak 19 Oktober 2026", "Bonus since 19 October 2026"], "Governor Gear Legendary ke atas juga menambah Deployment Capacity.", "Governor Gear of Legendary tier or higher also adds Deployment Capacity."),
+        b(["Bahan berlebih", "Spare materials"], "Bisa ditukar dengan bahan Gear atau Charm lain di layar Gear, setelah kingdom mencapai progres tertentu.", "You can exchange them for other Gear or Charm materials on the Gear screen once your kingdom has progressed far enough."),
+      ],
+    },
+    {
+      judul: t("Truegold: cara dapat dan urutan memakainya", "Truegold: how to get it and what to spend it on"),
+      ket: t("Angka dari wiki resminya. Urutan prioritasnya saran pemain.", "Numbers from the official wiki. The priority order is player advice."),
+      baris: [
+        b("Truegold Crucible", "Terbuka di TG 5. Tukar resource jadi Truegold, 5 sampai 8 kali sehari. Tiap refine memberi 1 sampai 5: peluang 1 adalah 40%, 2 adalah 30%, 3 adalah 15%, 4 adalah 10%, dan 5 adalah 5%.", "Unlocks at TG 5. Turns resources into Truegold, 5 to 8 times a day. Each refine gives 1 to 5: the chance is 40% for 1, 30% for 2, 15% for 3, 10% for 4 and 5% for 5."),
+        b("War Academy", "Riset untuk pasukan Lv. 11, memakai Truegold Dust.", "Research for Lv. 11 troops, paid with Truegold Dust."),
+        b("Truegold Dust", "5.000 Gold jadi 1 Dust, paling banyak 20 sehari. 10 Truegold jadi 13 Dust, paling banyak 200 sehari.", "5,000 Gold makes 1 Dust, up to 20 a day. 10 Truegold make 13 Dust, up to 200 a day."),
+        b(["Bangunan pertama", "First buildings"], "Bangunan pasukan. Infantry dulu untuk PvP dan Viking Vengeance, Archer dulu untuk Bear Hunt.", "Troop buildings. Infantry first for PvP and Viking Vengeance, Archers first for Bear Hunt."),
+        b("Embassy & Command Center", "Embassy dinaikkan pelan-pelan karena selalu jadi syarat. Command Center penting untuk pemimpin rally.", "Raise the Embassy steadily because it is always required. The Command Center matters for rally leaders."),
+        b(["Yang bisa ditunda", "What can wait"], "Infirmary cukup sampai Lv. 30, dan Town Center dinaikkan terakhir.", "The Infirmary can stop at Lv. 30, and the Town Center comes last."),
+      ],
+    },
+    {
+      judul: t("Hemat Gems dan speedup", "Saving Gems and speedups"),
+      ket: t("Saran pemain dari panduan di Discord resminya.", "Player advice from guides on the official Discord."),
+      baris: [
+        b(["Gems terbaik untuk", "Best use of Gems"], "Hero Roulette sampai 120 putaran, atau 70 kalau belum cukup. Setelah itu Hall of Heroes.", "Hero Roulette up to 120 spins, or 70 if you cannot reach that. After that, Hall of Heroes."),
+        b(["Jangan dipakai untuk", "Avoid"], "Mempercepat bangunan langsung dengan Gems.", "Speeding up buildings directly with Gems."),
+        b(["Speedup serbaguna", "General speedups"], "Untuk bangunan sampai Town Center Lv. 30, lalu untuk riset.", "Use them on construction until Town Center Lv. 30, then on research."),
+        b(["Bahan mahal", "Rare materials"], "Tunggu Kingdom of Power, Strongest Governor, atau Officer Project. Bahan yang sama memberi poin di beberapa event.", "Wait for Kingdom of Power, Strongest Governor or Officer Project. The same item earns points in several events."),
+      ],
+    },
+    // ---- halaman Hero ----
+    {
+      soal: "hero",
+      judul: t("Pet: skill dan kapan terbuka", "Pets: skills and when they unlock"),
+      ket: t("Dari wiki resminya. Angkanya dari level terendah sampai tertinggi. Pet terbuka di Town Center Lv. 18, dan harinya dihitung sejak kingdom dibuka.", "From the official wiki. Numbers run from the lowest to the highest level. Pets unlock at Town Center Lv. 18, and days count from when the kingdom opened."),
+      baris: [
+        b("Gray Wolf", "Hari 54. Construction Speed +5% sampai 15% selama 5 menit.", "Day 54. Construction Speed +5% to 15% for 5 minutes.", "pet-gray-wolf"),
+        b("Lynx", "Hari 54. Memberi 35 sampai 60 Stamina.", "Day 54. Gives 35 to 60 Stamina.", "pet-lynx"),
+        b("Bison", "Hari 54. Gathering selesai seketika.", "Day 54. Finishes gathering instantly.", "pet-bison"),
+        b("Cheetah", "Hari 90. Memberi 200 sampai 500 Pet Food.", "Day 90. Gives 200 to 500 Pet Food.", "pet-cheetah"),
+        b("Moose", "Hari 90. Health musuh berkurang 1,5% sampai 5% selama 2 jam.", "Day 90. Enemy Health drops by 1.5% to 5% for 2 hours.", "pet-moose"),
+        b("Lion", "Hari 140. Menemukan barang yang hilang.", "Day 140. Digs up a lost item.", "pet-lion"),
+        b("Grizzly Bear", "Hari 140. March speed +15% sampai 30%, dan Lethality musuh berkurang 1,5% sampai 5%.", "Day 140. March speed +15% to 30%, and enemy Lethality drops by 1.5% to 5%.", "pet-grizzly-bear"),
+        b("Giant Rhino", "Hari 200. Attack pasukan +2,5% sampai 10%.", "Day 200. Squads' Attack +2.5% to 10%.", "pet-giant-rhino"),
+        b("Mighty Bison", "Hari 200. Kapasitas squad dan rally +1.500 sampai 15.000.", "Day 200. Squad and Rally Capacity +1,500 to 15,000.", "pet-mighty-bison"),
+        b("Great Moose", "Hari 280. Rally Capacity +60.000 sampai 150.000.", "Day 280. Rally Capacity +60,000 to 150,000.", "pet-great-moose"),
+        b("Alpha Black Panther", "Hari 280. Lethality pasukan +2,5% sampai 10%.", "Day 280. Squads' Lethality +2.5% to 10%.", "pet-alpha-black-panther"),
+        b("Regal White Lion", "Hari 370. Defense pasukan +2,5% sampai 10%.", "Day 370. Squads' Defense +2.5% to 10%.", "pet-regal-white-lion"),
+        b("Ironclad War Elephant", "Hari 370. Health pasukan +2,5% sampai 10%.", "Day 370. Squads' Health +2.5% to 10%.", "pet-ironclad-war-elephant"),
+        b("Ironclad War Bear", "Hari 450. Defense musuh berkurang 2,5% sampai 10%.", "Day 450. Enemy Defense drops by 2.5% to 10%.", "pet-ironclad-war-bear"),
+      ],
+    },
+    {
+      soal: "hero",
+      judul: t("Master: bonus di level skill tertinggi", "Masters: bonuses at the highest skill level"),
+      ket: t("Dari wiki resminya. Urutan yang disarankan pemain: Pan, Valora, Wilson, Roman, lalu Cassia untuk pemimpin rally. Maia menyusul mulai 4 Januari 2027.", "From the official wiki. The order players suggest is Pan, Valora, Wilson, Roman, then Cassia for rally leaders. Maia follows from 4 January 2027."),
+      baris: [
+        b("Pan", "Bangunan selesai 8 jam lebih cepat, 8 Intel Mission tambahan, dan 40 Stamina dari Storehouse.", "Buildings finish 8 hours sooner, 8 more Intel Missions, and 40 Stamina from the Storehouse.", "master-pan"),
+        b("Valora", "Untuk Bear Hunt: Rally Capacity +300.000, serta sampai 5 Enhancement XP Part dan 5 Forgehammer tambahan.", "For Bear Hunt: Rally Capacity +300,000, plus up to 5 extra Enhancement XP Parts and 5 Forgehammers.", "master-valora"),
+        b("Wilson", "Untuk event Alliance: Championship Badge +50%, poin Alliance Brawl +50%, dan peti tambahan di Viking Vengeance.", "For Alliance events: Championship Badges +50%, Alliance Brawl points +50%, and extra chests in Viking Vengeance.", "master-wilson"),
+        b("Roman", "Untuk Arena: Arena Token +50%, serta Attack dan Health +20%.", "For the Arena: Arena Tokens +50%, and Attack and Health +20%.", "master-roman"),
+        b("Cassia", "Untuk pertempuran umum: Attack, Defense, Lethality, dan Health pasukan +10%, serta Rally Capacity +100.000.", "For general combat: squads' Attack, Defense, Lethality and Health +10%, and Rally Capacity +100,000.", "master-cassia"),
+        b("Guinevere", "Untuk Swordland Showdown: Lethality dan Health +30%, Rally Capacity +150.000, dan Relic Coin +100%.", "For Swordland Showdown: Lethality and Health +30%, Rally Capacity +150,000, and Relic Coins +100%.", "master-guinevere"),
+        b("Olander", "Untuk Kingdom of Power: poin persiapan +20%, Kingdom Coin +50%, serta Lethality dan Health +30% di fase perang.", "For Kingdom of Power: preparation points +20%, Kingdom Coins +50%, and Lethality and Health +30% in the battle.", "master-olander"),
+        b("Isnor", "Untuk Eternity's Reach: XP +50%, Deployment Capacity +50.000, dan hero pulih 60% lebih cepat.", "For Eternity's Reach: XP +50%, Deployment Capacity +50,000, and heroes recover 60% faster.", "master-isnor"),
+        b("Aena", "Untuk Merchant Empire: caravan 20% lebih cepat, dan 3 refresh gratis tambahan.", "For Merchant Empire: caravans travel 20% faster, with 3 extra free refreshes.", "master-aena"),
+        b("Catherine", "Untuk mode harian: Trial Crystal +30%, 2 Pet Adventure tambahan, dan peti dari rally Terror.", "For daily modes: Trial Crystals +30%, 2 extra Pet Adventures, and chests from Terror rallies.", "master-catherine"),
+      ],
+    },
+    {
+      soal: "hero",
+      judul: t("Tips pet dan Master", "Pet and Master tips"),
+      ket: t("Saran pemain dari panduan di Discord resminya.", "Player advice from guides on the official Discord."),
+      baris: [
+        b(["Pet yang didahulukan", "Pets to level first"], "Gray Wolf dan Lynx, lalu Bison. Setelah itu Lion, karena jeda skill-nya turun dari 2 hari 3 jam di Lv. 1 menjadi 23 jam di Lv. 8.", "Gray Wolf and Lynx, then Bison. After that the Lion, because its cooldown drops from 2 days 3 hours at Lv. 1 to 23 hours at Lv. 8."),
+        b("Taming Mark", "Common Taming Mark cukup sampai stat berwarna ungu. Simpan Advanced Taming Mark untuk setelah ungu.", "Common Taming Marks are enough until a stat turns purple. Keep Advanced Taming Marks for after that."),
+        b(["Mulai dari pet biasa", "Start with common pets"], "Stat pet dengan rarity rendah naik lebih cepat. Tiap warna yang tercapai tidak bisa turun lagi.", "Lower-rarity pets refine faster. Once a stat reaches a color, it cannot fall below it."),
+        b(["Perjalanan mencari Master", "Journeys for Masters"], "40 gratis sehari: 20 saat reset, lalu 10 di jam 08.00 dan 10 di jam 16.00 UTC. Paling banyak tersimpan 100.", "40 free a day: 20 at reset, then 10 at 08:00 and 10 at 16:00 UTC. You can store up to 100."),
+      ],
+    },
+    ...ANGKA_EVENT,
   ],
   lain: [
     {
+      soal: "kode",
       id: ["Apakah harus login untuk menukar kode Kingshot?", "Tidak. Gift Code Center resminya cuma meminta Player ID, Kingdom, dan kodenya. Hadiahnya dikirim ke mail karaktermu di dalam game."],
       en: ["Do I need to log in to redeem Kingshot codes?", "No. The official Gift Code Center only asks for your Player ID, Kingdom and the code. The rewards are sent to your character's mail in the game."],
     },
     {
+      soal: "kode",
+      id: ["Kenapa tombol Gift Code tidak ada di iPhone?", "Menukar kode di dalam game hanya tersedia di Android. Di iPhone dan iPad, pakai situs Gift Code Center resminya."],
+      en: ["Why is there no Gift Code button on iPhone?", "Redeeming inside the game only works on Android. On iPhone and iPad, use the official Gift Code Center website."],
+    },
+    {
+      soal: "kode",
       id: ["Di mana server Discord resmi Kingshot?", "Di discord.gg/kingshot. Century Games menautkannya sendiri di halaman gamenya di App Store dan Google Play."],
       en: ["Where is the official Kingshot Discord?", "At discord.gg/kingshot. Century Games links to it on the game's App Store and Google Play pages."],
     },
+    {
+      id: ["Apakah Kingshot sama dengan Whiteout Survival?", "Pembuatnya sama, dan banyak eventnya mirip, misalnya Bear Hunt dan Alliance Championship. Tetapi akun, hero, dan kodenya terpisah. Kode dari satu game tidak bisa dipakai di game lainnya."],
+      en: ["Is Kingshot the same as Whiteout Survival?", "They share a developer, and many events are alike, such as Bear Hunt and Alliance Championship. Accounts, heroes and codes are separate, though. A code from one game does not work in the other."],
+    },
+    {
+      id: ["Bagaimana cara pindah kingdom?", "Lewat event Kingdom Transfer, yang datang kira-kira tiap dua bulan. Siapkan Transfer Pass, keluar dari Alliance, dan bawa pulang semua pasukan. Syarat lengkapnya ada di halaman Event."],
+      en: ["How do I move to another kingdom?", "Through the Kingdom Transfer event, which comes about every two months. Have your Transfer Passes ready, leave your Alliance and bring all troops home. The Events page lists all the requirements."],
+    },
+    {
+      soal: "update",
+      id: ["Apa yang disiapkan developer berikutnya?", "Di Developer Feedback bulan November 2026, developer menyebut rencana pilihan waktu UTC atau setempat untuk Bear Hunt, tombol Exchange All di Champagne Fair, dan pengaturan auto-join yang tersimpan. Tanggalnya belum ada untuk semuanya."],
+      en: ["What is the developer planning next?", "In the November 2026 Developer Feedback, the developer mentioned plans for a UTC or local time option in Bear Hunt, an Exchange All button in Champagne Fair, and auto-join settings that are remembered. Not all of them have dates."],
+    },
   ],
   sumberUpdate: {
-    url: "https://apps.apple.com/us/app/kingshot/id6739554056",
-    id: ["Dirangkum dari catatan versi resmi di", "halaman Kingshot di App Store"],
-    en: ["Summarised from the official release notes on the", "Kingshot page on the App Store"],
+    url: "https://discord.gg/kingshot",
+    id: ["Diringkas dari catatan update di", "Discord resmi Kingshot"],
+    en: ["Summarised from the update notes on the", "official Kingshot Discord"],
   },
   update: [
+    {
+      waktu: "2026-12-22T12:00:00Z", kode: [],
+      id: ["Master baru: Maia", "Maia, Master untuk Tri-Alliance Clash, bisa ditemui mulai 4 Januari 2027 di Kingdom 1 sampai 1221. Kingdom lain menyusul bertahap."],
+      en: ["New Master: Maia", "Maia, a Master for Tri-Alliance Clash, can be met from 4 January 2027 in Kingdoms 1 to 1221. Other kingdoms follow gradually."],
+    },
+    {
+      waktu: "2026-12-21T12:00:00Z", kode: [],
+      id: ["Event musim dingin", "Berjalan 22 sampai 28 Desember dengan Winter Wishes, Gift's Jingle, Winter Symphony, dan Winter Treasure Hunt. Winter Gift Shop buka sampai 29 Desember."],
+      en: ["Winter event", "Runs from 22 to 28 December with Winter Wishes, Gift's Jingle, Winter Symphony and Winter Treasure Hunt. The Winter Gift Shop stays open until 29 December."],
+    },
     {
       waktu: "2026-12-21T07:59:40Z", besar: true, kode: [],
       id: ["Versi 1.15.22", "Hall of Glory dan Popularity datang, event Ancient Trial menyusul, dan Alliance bisa ditandai kawan atau lawan."],
       en: ["Version 1.15.22", "Hall of Glory and Popularity arrived, the Ancient Trial event is coming next, and Alliances can be marked as friend or foe."],
       rincian: {
         id: [
+          "Hall of Glory: terbuka di Town Center Lv. 15. Skin permanen memberi poin galeri, dan poinnya membuka hadiah serta Medallion yang menaikkan stat tempur",
           "Popularity: Like dari Governor lain sekarang dihitung dan tampil di Governor Profile. Like lama tidak ikut, kecuali yang dari Oasis Island",
+          "Berbagi formasi: terbuka di Town Center Lv. 16. Governor lain bisa langsung memakai formasimu",
+          "Alliance Affiliations: mulai Alliance Lv. 5, R5 dan R4 bisa menandai Alliance lain sebagai Friendly atau Hostile",
+          "Finder's Fortune: Express Mode terbuka di putaran ke-2 event ini, dengan Finder's Way Lv. 12. Focusbells menyelesaikan satu chapter seketika",
+          "Ancient Trial: event yang segera datang. Ancient Keeper bisa dilawan tiap hari sesudah 00.30 UTC",
           "Swordland Summit League: jadwal dan prediksi bisa dilihat dalam UTC atau waktu setempat",
           "Flamedragon Tyrant: laporan pertarungannya dikumpulkan di satu tempat",
           "Group Chat: undangan sekarang menampilkan level Town Center tiap Governor",
         ],
         en: [
+          "Hall of Glory: opens at Town Center Lv. 15. Permanent Skins give gallery points, which unlock rewards and Medallions that boost combat stats",
           "Popularity: Likes from other Governors now add up and show on your Governor Profile. Old Likes don't count, except those from Oasis Island",
+          "Formation sharing: opens at Town Center Lv. 16. Other Governors can apply your formation directly",
+          "Alliance Affiliations: from Alliance Lv. 5, R5 and R4 can mark other Alliances as Friendly or Hostile",
+          "Finder's Fortune: Express Mode opens in the event's 2nd run, with Finder's Way at Lv. 12. Focusbells clear a chapter instantly",
+          "Ancient Trial: an event coming soon. The Ancient Keeper can be fought each day after 00:30 UTC",
           "Swordland Summit League: the schedule and predictions can be shown in UTC or local time",
           "Flamedragon Tyrant: battle reports are grouped in one place",
           "Group Chat: invitations now show each Governor's Town Center level",
         ],
       },
+    },
+    {
+      waktu: "2026-12-16T00:00:00Z", kode: [],
+      id: ["Progres Kingdom 1827 sampai 1883 disamakan", "Kingdom itu kini mengikuti progres Kingdom 1884 sampai 1935, supaya eventnya berjalan bersamaan. Ini bukan penggabungan kingdom."],
+      en: ["Kingdoms 1827 to 1883 brought into line", "They now follow the progress of Kingdoms 1884 to 1935, so their events run together. This is not a kingdom merger."],
+    },
+    {
+      waktu: "2026-12-15T12:00:00Z", kode: [],
+      id: ["Grand Defense", "Mode tower defense yang berakhir 19 Desember. Progres stage dan level gear-nya kembali dari awal, sedangkan Combat Stamina Supply Crate, isi Handbook, dan bintangnya tersimpan untuk event berikutnya."],
+      en: ["Grand Defense", "A tower defense mode that ended on 19 December. Stage progress and gear levels reset, while Combat Stamina Supply Crates, Handbook entries and stars carry over to the next run."],
+    },
+    {
+      waktu: "2026-11-29T12:00:00Z", kode: [],
+      id: ["Icefire Showdown League", "Liga 3 lawan 3 selama seminggu untuk Town Center Lv. 30 ke atas. 64 Governor teratas dari Qualifier maju ke babak Elimination."],
+      en: ["Icefire Showdown League", "A week-long 3-on-3 league for Town Center Lv. 30 and above. The top 64 Governors of the Qualifier move on to Elimination."],
+    },
+    {
+      waktu: "2026-11-14T02:00:00Z", kode: [],
+      id: ["Governor Duel", "Event 3 lawan 3 selama 6 hari. Tiap Governor mendaftar sendiri dan masuk grup acak setiap hari."],
+      en: ["Governor Duel", "A 3-on-3 event over 6 days. Governors sign up individually and land in a random group each day."],
+    },
+    {
+      waktu: "2026-10-19T06:00:00Z", besar: true, kode: [],
+      gambar: poster("2026-10", "Gambar resmi update Kingshot 19 Oktober 2026", "Official art for the Kingshot update of 19 October 2026"),
+      id: ["40 perbaikan Oktober 2026", "Tahap upgrade Governor Gear dan Charm dibuat lebih kecil, formasi bertambah 4, dan Fishing Tournament mendapat Seaweed Guide."],
+      en: ["40 improvements in October 2026", "Governor Gear and Charm upgrades come in smaller steps, there are 4 more formations, and the Fishing Tournament gets a Seaweed Guide."],
+      rincian: {
+        id: [
+          "Governor Gear mulai Mythic T2 bintang 3 dan Charm mulai Lv. 5: tiap level dibagi jadi beberapa tahap kecil. Total bahannya tidak berubah",
+          "Governor Gear Legendary ke atas menambah Deployment Capacity",
+          "4 formasi baru terbuka bertahap mengikuti level Town Center",
+          "Fishing Tournament: Seaweed Guide, misi musiman, dan pilihan 10x di Power Cast",
+          "Rally: pemimpin rally bisa memindahkan satu pemain ke posisi ke-2 dengan tombol Pin",
+          "Hero Recruitment: jumlah recruit sekarang bisa dipilih sendiri lewat Multi Recruit",
+          "Pet Adventure: Dispatch All dan Claim All terbuka setelah kingdom mencapai progres yang diminta",
+          "Kingdom Waystation: peti mingguan baru yang berisi Gems gratis",
+          "Kingdom Transfer: batas Power untuk 2 tingkat terakhir dinaikkan",
+          "Master Wilson: Viking Bounty memberi 1 peti tiap 100.000 poin, paling banyak 2 kali level skill-nya per event",
+        ],
+        en: [
+          "Governor Gear from Mythic T2 3-Star and Charms from Lv. 5: each level is split into several small steps. The total materials stay the same",
+          "Governor Gear of Legendary tier or higher adds Deployment Capacity",
+          "4 new formations unlock step by step with your Town Center level",
+          "Fishing Tournament: a Seaweed Guide, seasonal missions and a 10x option in Power Cast",
+          "Rally: the leader can move one player to the 2nd position with the Pin button",
+          "Hero Recruitment: you can now pick the number of recruits with Multi Recruit",
+          "Pet Adventure: Dispatch All and Claim All unlock once the kingdom reaches the required progress",
+          "Kingdom Waystation: a new weekly chest with free Gems",
+          "Kingdom Transfer: the Power cap for the last 2 tiers was raised",
+          "Master Wilson: Viking Bounty gives 1 chest for every 100,000 points, up to 2 times the skill level per event",
+        ],
+      },
+    },
+    {
+      waktu: "2026-09-14T00:00:00Z", kode: [],
+      id: ["Master baru: Isnor dan Aena", "Isnor membantu di Eternity's Reach, dan Aena di Merchant Empire. Keduanya hadir dulu di Kingdom 1 sampai 1426."],
+      en: ["New Masters: Isnor and Aena", "Isnor helps in Eternity's Reach, and Aena in Merchant Empire. Both came to Kingdoms 1 to 1426 first."],
+    },
+    {
+      waktu: "2026-08-24T06:00:00Z", besar: true, kode: [],
+      gambar: poster("2026-08", "Gambar resmi update Kingshot 24 Agustus 2026", "Official art for the Kingshot update of 24 August 2026"),
+      id: ["Duel of the Elites dan Blizzard Brawl", "Fase persiapan Kingdom of Power mendapat pertarungan grup, event Blizzard Brawl hadir, dan Cesares Fury jadi lebih singkat."],
+      en: ["Duel of the Elites and Blizzard Brawl", "Kingdom of Power preparation gets group battles, the Blizzard Brawl event arrives, and Cesares Fury becomes shorter."],
+      rincian: {
+        id: [
+          "Duel of the Elites: 150 Governor dengan Power tertinggi di tiap kingdom bertarung demi bonus poin persiapan",
+          "Blizzard Brawl: pertarungan real-time melawan Governor lain, dalam mode Same-Gen atau Cross-Gen",
+          "Cesares Fury: jumlah stage di semua tingkat kesulitan turun dari 50 menjadi 25",
+          "Jabatan kastel: mode By Time Slot untuk memesan jabatan di jam tertentu dalam 24 jam ke depan",
+          "Rally Terror sekarang bisa diatur 3, 5, 10, atau 15 menit",
+          "Town Center Lv. 7 memberi 10 Deployment Recall, juga untuk yang sudah melewatinya",
+          "Beast dan Terror: kecepatan march bawaannya dinaikkan, dan scout jauh lebih cepat",
+          "Infirmary mengingat jumlah pasukan yang terakhir kamu sembuhkan",
+          "Transfer Chat hanya untuk Town Center Lv. 20 ke atas",
+        ],
+        en: [
+          "Duel of the Elites: the top 150 Governors by Power in each kingdom fight for a preparation point bonus",
+          "Blizzard Brawl: real-time battles against other Governors in Same-Gen or Cross-Gen matches",
+          "Cesares Fury: the number of stages in every difficulty drops from 50 to 25",
+          "Castle positions: a By Time Slot mode to reserve a position within the next 24 hours",
+          "Terror rallies can now be set to 3, 5, 10 or 15 minutes",
+          "Town Center Lv. 7 gives 10 Deployment Recalls, also to those already past it",
+          "Beasts and Terrors: the default march speed is higher, and scouting is much faster",
+          "The Infirmary remembers how many troops you healed last time",
+          "Transfer Chat is only open to Town Center Lv. 20 and above",
+        ],
+      },
+    },
+    {
+      waktu: "2026-08-01T12:00:00Z", kode: [],
+      id: ["Kolaborasi dengan Whiteout Survival", "Twin Star Adventure mengajak pemain menjelajah papan dengan Twin Star Dice untuk mengumpulkan Twin Star Coins. Event ini sudah selesai."],
+      en: ["Whiteout Survival collaboration", "Twin Star Adventure had players cross a board with Twin Star Dice to collect Twin Star Coins. The event has ended."],
+    },
+    {
+      waktu: "2026-07-20T00:00:00Z", kode: [],
+      id: ["Master baru: Guinevere dan Wilson", "Guinevere untuk Swordland Showdown dan Wilson untuk event Alliance. Keduanya hadir dulu di Kingdom 1 sampai 1558."],
+      en: ["New Masters: Guinevere and Wilson", "Guinevere is for Swordland Showdown and Wilson for Alliance events. Both came to Kingdoms 1 to 1558 first."],
+    },
+    {
+      waktu: "2026-07-08T06:00:00Z", kode: [],
+      id: ["Prestige Merit Shop dan Name Card", "Prestige Shop diperbarui, dan Name Card jadi jenis skin baru. Di Castle Battle, lamaran jabatan sekarang bisa dibatalkan."],
+      en: ["Prestige Merit Shop and Name Cards", "The Prestige Shop was upgraded, and Name Cards became a new kind of skin. In Castle Battle, position applications can now be cancelled."],
+    },
+    {
+      waktu: "2026-04-27T06:00:00Z", besar: true, kode: [],
+      id: ["Master System", "Quinn menjelajahi Badlands untuk mencari Master. Setelah berteman, mereka mengajar di Master Academy dan memberi bonus tetap untuk kotamu."],
+      en: ["Master System", "Quinn travels the Badlands in search of Masters. Once you befriend them, they teach at the Master Academy and give your town lasting bonuses."],
+      rincian: {
+        id: [
+          "Master System terbuka setelah kingdom mencapai progres yang diminta",
+          "March Skin: sampai 6 skin bisa dipakai bersamaan, dan tampil acak atau berurutan",
+        ],
+        en: [
+          "The Master System unlocks once your kingdom reaches the required progress",
+          "March Skins: up to 6 skins can be active at once, shown at random or in order",
+        ],
+      },
+    },
+    {
+      waktu: "2026-03-04T06:00:00Z", besar: true, kode: [],
+      id: ["Bear Hunt terjadwal dan Titan Roc", "Bear Hunt mendapat hadiah damage baru dan trap yang mulai sendiri. Alliance juga punya tempat gathering yang tidak bisa diserang."],
+      en: ["Scheduled Bear Hunts and the Titan Roc", "Bear Hunt gets new damage rewards and traps that start by themselves. Alliances also get a gathering spot that cannot be attacked."],
+      rincian: {
+        id: [
+          "Bear Hunt: hadiah pribadi baru dari total damage. Damage sebelum update tidak dihitung",
+          "Auto-Trap Scheduling: Bear Hunt berikutnya mulai otomatis setelah cooldown, mengikuti jam terakhir",
+          "Secured Alliance Resource Node: anggota bisa gathering dengan aman, satu squad per anggota",
+          "Titan Roc: Terror Lv. 8 yang baru",
+        ],
+        en: [
+          "Bear Hunt: new personal rewards for total damage. Damage dealt before the update does not count",
+          "Auto-Trap Scheduling: the next Bear Hunt starts automatically after the cooldown, based on the last time",
+          "Secured Alliance Resource Node: members can gather safely, with one squad per member",
+          "Titan Roc: a new Lv. 8 Terror",
+        ],
+      },
+    },
+    {
+      waktu: "2026-02-23T12:00:00Z", kode: [],
+      id: ["Flamedragon Tyrant", "Event antar-kingdom baru tentang perebutan Flamedragon Palace. Governor yang menguasainya paling lama menjadi Flamedragon Tyrant."],
+      en: ["Flamedragon Tyrant", "A new cross-kingdom event about the Flamedragon Palace. The Governor who holds it the longest becomes the Flamedragon Tyrant."],
+    },
+    {
+      waktu: "2025-12-18T06:00:00Z", kode: [],
+      id: ["Tukar bahan Gear dan Truegold Myth", "Bahan Governor Gear dan Charm yang berlebih bisa ditukar. Misi mingguan Truegold Myth di War Academy memberi Truegold Dust dan Gold."],
+      en: ["Gear material exchange and Truegold Myth", "Spare Governor Gear and Charm materials can be exchanged. Weekly Truegold Myth missions at the War Academy give Truegold Dust and Gold."],
+    },
+    {
+      waktu: "2025-10-28T06:00:00Z", besar: true, kode: [],
+      gambar: poster("2025-10", "Gambar resmi update Kingshot 28 Oktober 2025", "Official art for the Kingshot update of 28 October 2025"),
+      id: ["Mystic Trial dan Swordland yang baru", "Mode tantangan Mystic Trial hadir, dan Swordland Showdown mendapat tingkatan legion dengan hadiah yang lebih baik."],
+      en: ["Mystic Trial and a new Swordland", "The Mystic Trial challenge mode arrives, and Swordland Showdown gets legion tiers with better rewards."],
+      rincian: {
+        id: [
+          "Mystic Trial: stage tantangan dengan dekorasi eksklusif. Waktu bukanya mengikuti progres kingdom",
+          "Swordland Showdown: Healing Speedup 1 jam gratis yang terisi lagi, dan hitung mundur saat bangunan ditinggalkan",
+          "Leading Glory: skin untuk kingdom yang berkali-kali jadi Leading Kingdom di Kingdom Transfer",
+          "Alliance Bomb: membersihkan resource, beast, dan Terror kosong supaya teleport lebih mudah",
+          "Intel Mission: tombol Claim All",
+          "Mail sekarang merinci pasukan yang gugur karena Infirmary penuh",
+        ],
+        en: [
+          "Mystic Trial: challenge stages with exclusive Decorations. The opening time depends on kingdom progress",
+          "Swordland Showdown: free 1-hour Healing Speedups that refill, and a countdown when a building is abandoned",
+          "Leading Glory: skins for kingdoms that often qualify as a Leading Kingdom in Kingdom Transfer",
+          "Alliance Bomb: clears vacant resource nodes, beasts and Terrors to make teleporting easier",
+          "Intel Missions: a Claim All button",
+          "Mail now lists the soldiers lost to a full Infirmary",
+        ],
+      },
+    },
+    {
+      waktu: "2025-09-04T06:00:00Z", besar: true, kode: [],
+      id: ["Kingdom Transfer dan Tri-Alliance Clash", "Untuk pertama kalinya pemain bisa pindah kingdom, tiga Alliance bisa bertarung di satu medan, dan Bear Hunt mendapat trap kedua."],
+      en: ["Kingdom Transfer and Tri-Alliance Clash", "Players can move to another kingdom for the first time, three Alliances can fight on one battlefield, and Bear Hunt gets a second trap."],
+      rincian: {
+        id: [
+          "Bear Hunt: ada 2 trap, tetapi tiap pemain hanya bisa ikut salah satunya selama cooldown",
+          "Bear Hunt: hadiah damage Alliance digabung ke hadiah pribadi",
+          "Swordland Showdown: March Speedup gratis naik jadi 5 di awal, bertambah 1 tiap menit, paling banyak 30",
+          "Rally: tombol waktu UTC untuk mengatur jam kedatangan",
+          "Banyak hadiah event sekarang berupa Secured Resource dengan jumlah yang sama",
+          "Chat: pesan bisa ditarik kembali",
+        ],
+        en: [
+          "Bear Hunt: there are 2 traps, but each player can only join one of them per cooldown",
+          "Bear Hunt: Alliance damage rewards were merged into personal ones",
+          "Swordland Showdown: free March Speedups rise to 5 at the start, refill by 1 every minute, and stack up to 30",
+          "Rally: a UTC time button to plan rally times",
+          "Many event rewards are now Secured Resources in the same amounts",
+          "Chat: messages can be recalled",
+        ],
+      },
+    },
+    {
+      waktu: "2025-06-26T06:00:00Z", besar: true, kode: [],
+      id: ["Oasis Island dan Alliance Brawl", "Pemain mendapat pulau sendiri untuk dibangun, dan dua event antar-kingdom baru datang bersamaan."],
+      en: ["Oasis Island and Alliance Brawl", "Players get an island of their own to build, and two new cross-kingdom events arrive together."],
+      rincian: {
+        id: [
+          "Oasis Island: pulau pribadi yang bisa dihias dan dikembangkan",
+          "Alliance Brawl: Alliance terkuat dari kingdom berbeda saling mengumpulkan poin",
+          "Merchant Empire: kawal caravan milikmu dan serang milik lawan",
+          "Alliance Triumph: hadiah mingguan untuk anggota Alliance yang aktif",
+        ],
+        en: [
+          "Oasis Island: a personal island to decorate and develop",
+          "Alliance Brawl: the strongest Alliances of different kingdoms compete for points",
+          "Merchant Empire: escort your caravans and raid those of others",
+          "Alliance Triumph: weekly rewards for active Alliance members",
+        ],
+      },
+    },
+    {
+      waktu: "2025-04-16T06:00:00Z", besar: true, kode: [],
+      gambar: poster("2025-04", "Gambar resmi update Kingshot 16 April 2025", "Official art for the Kingshot update of 16 April 2025"),
+      id: ["Kingdom of Power dan Age of Truegold", "Perang antar-kingdom pertama, bangunan Truegold, empat pet baru, dan event Strongest Governor."],
+      en: ["Kingdom of Power and the Age of Truegold", "The first kingdom wars, Truegold buildings, four new pets and the Strongest Governor event."],
+      rincian: {
+        id: [
+          "Kingdom of Power: perang antar-kingdom dengan skin eksklusif",
+          "Age of Truegold: terbuka saat kingdom berumur 70 hari",
+          "Pet baru: Bison, Moose, Lion, dan Grizzly Bear",
+          "Strongest Governor dan Golden Glaives: dua event baru",
+          "Skin Shop: skin gratis dari misi harian",
+          "Conquest: pertarungan cepat setelah stage 30, kalau Power heromu dua kali lipat musuh",
+        ],
+        en: [
+          "Kingdom of Power: wars between kingdoms with exclusive skins",
+          "Age of Truegold: unlocks when the kingdom is 70 days old",
+          "New pets: Bison, Moose, Lion and Grizzly Bear",
+          "Strongest Governor and Golden Glaives: two new events",
+          "Skin Shop: free skins from daily missions",
+          "Conquest: quick battles after stage 30, if your heroes have twice the enemy's Power",
+        ],
+      },
+    },
+    {
+      waktu: "2025-03-04T07:02:00Z", kode: [],
+      id: ["Skill Saul, Amadeus, Helga, dan Jabel diubah", "Saul mendapat skill Expedition baru, Taskforce Training. Efek stun milik Amadeus, Helga, dan Jabel diganti dengan bonus damage atau pertahanan."],
+      en: ["Saul, Amadeus, Helga and Jabel reworked", "Saul gets a new Expedition skill, Taskforce Training. The stun effects of Amadeus, Helga and Jabel were replaced with damage or defense bonuses."],
     },
   ],
 };

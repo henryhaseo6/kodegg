@@ -70,6 +70,7 @@ test("halaman hanya untuk game yang bahannya cukup, dan isinya lengkap dua bahas
 
 test("halaman Hero hanya untuk game yang punya datanya, dan penanda tautannya tak kembar", () => {
   assert.deepEqual(subGame("wos"), ["update", "panduan", "event", "hero"]);
+  assert.deepEqual(subGame("kingshot"), ["update", "panduan", "event", "hero"]);
   assert.deepEqual(subGame("adopt-me"), ["update", "panduan"]);
   assert.deepEqual(subPaths("game/w", "hero"), { id: "/id/game/w/hero/", en: "/en/game/w/heroes/" });
   assert.deepEqual(subGame("r1999"), ["update", "panduan", "karakter"]);
@@ -97,17 +98,17 @@ test("syarat halaman Update: sepuluh entri, atau tujuh entri yang tebal", () => 
   assert.deepEqual([u(MIN_UPDATE, 0), u(9, 0), u(7, 5), u(7, 4), u(6, 9)].map(cukupUpdate), [true, false, true, false, false]);
 });
 
-test("halaman Event Whiteout Survival: semua bagian masuk kelompok, jangkar unik, tabel lurus, dan angkanya sama di dua bahasa", async () => {
-  const c = Object.fromEntries(semuaCatatan()).wos, bagian = c.angka.filter((a) => a.soal === "event"), n = (s) => (s.match(/\d+/g) ?? []).sort().join();
+for (const id of ["wos", "kingshot"]) test(`halaman Event ${id}: semua bagian masuk kelompok, jangkar unik, tabel lurus, dan angkanya sama di dua bahasa`, async () => {
+  const c = Object.fromEntries(semuaCatatan())[id], bagian = c.angka.filter((a) => a.soal === "event"), n = (s) => (s.match(/\d+/g) ?? []).sort().join();
   assert.equal(kelompokEvent(c).flatMap((k) => k.bagian).length, bagian.length);
   assert.ok(kelompokEvent(c).every((k) => k.bagian.length >= 3));
   const j = [c.event.jadwal, ...bagian].map((a) => jangkar(a.judul.en));
   assert.equal(new Set(j).size, j.length);
   for (const l of ["id", "en"]) assert.ok(c.event.ket[l].length <= 125, `${l}: ${c.event.ket[l].length}`);
   for (const x of [c.event.jadwal, ...bagian.flatMap((a) => a.tabel ?? [])]) {
-    const [id, en] = Array.isArray(x.data) ? [x.data, x.data] : [x.data.id, x.data.en];
-    assert.equal(id.length, en.length, x.judul.en);
-    id.forEach((r, i) => { assert.equal(n(r.join(" ")), n(en[i].join(" ")), r[0]); for (const y of [r, en[i]]) { assert.equal(y.length, x.kolom.id.length, r[0]); assert.ok(y.every(Boolean), r[0]); } });
+    const [ind, en] = Array.isArray(x.data) ? [x.data, x.data] : [x.data.id, x.data.en];
+    assert.equal(ind.length, en.length, x.judul.en);
+    ind.forEach((r, i) => { assert.equal(n(r.join(" ")), n(en[i].join(" ")), r[0]); for (const y of [r, en[i]]) { assert.equal(y.length, x.kolom.id.length, r[0]); assert.ok(y.every(Boolean), r[0]); } });
   }
   // Potret hero di tabel rasio & Bear Hunt memang ada berkasnya.
   const { existsSync } = await import("node:fs");

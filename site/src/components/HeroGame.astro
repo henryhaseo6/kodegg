@@ -1,21 +1,23 @@
 ---
-// Isi halaman /hero/: ikhtisar per generasi, lalu tiap hero dengan skill-nya (data: catatan/<game>-hero.mjs).
-import { KELAS, tulisSenjata, tulisSkill } from "../catatan/wos-hero.mjs";
+// Isi halaman /hero/: ikhtisar per generasi, lalu tiap hero dengan skill-nya (data: catatan/<game>-hero.mjs, yang juga
+// membawa nama kelas, cara menulis skill, dan nama folder gambarnya lewat `alat`).
 import { jangkar } from "../lib/halaman-game.mjs";
 interface Props { lang: "id" | "en"; hero: any; angka: any[]; milik: string }
 const { lang, hero: h, angka, milik } = Astro.props;
 const id = lang === "id";
-// Potret resmi tiap hero (whiteoutsurvival.wiki, 21 Des 2026): public/assets/catatan/wos-hero/<penanda>.webp.
-const potret = (nama) => `/assets/catatan/wos-hero/${jangkar(nama)}.webp`;
-// Ikon skill & senjata dari halaman hero yang sama: wos-skill/<hero>-<1|2|3|bakat|senjata>.webp. Ditaruh di dalam <dt> supaya
+const { KELAS, tulisSkill, tulisSenjata, folder, sr = ["SR", "R"] } = h.alat;
+// Potret resmi tiap hero dari wiki resmi gamenya: public/assets/catatan/<folder>-hero/<penanda>.webp.
+const potret = (nama) => `/assets/catatan/${folder}-hero/${jangkar(nama)}.webp`;
+// Ikon skill & senjata dari halaman hero yang sama: <folder>-skill/<hero>-<1|2|3|bakat|senjata>.webp. Ditaruh di dalam <dt> supaya
 // <dl>-nya tetap sah.
-const ikon = (nama, k) => `/assets/catatan/wos-skill/${jangkar(nama)}-${k}.webp`;
+const ikon = (nama, k) => `/assets/catatan/${folder}-skill/${jangkar(nama)}-${k}.webp`;
 const angkaHari = (g) => (g.hari == null ? "–" : g.hari.toLocaleString(id ? "id-ID" : "en-US"));
 const hari = (g) => (g.hari == null ? null : g.hari === 0 ? (id ? "sejak awal" : "from the start") : `${id ? "hari" : "day"} ${angkaHari(g)}`);
+const adaHari = h.generasi.some((g) => g.hari != null);
 const kelompok = [
   ...h.generasi.map((g) => ({ j: `gen-${g.gen}`, judul: `Generation ${g.gen}`, ket: hari(g), n: angkaHari(g), hero: g.hero })),
-  { j: "epic", judul: id ? "Hero Epic (SR)" : "Epic heroes (SR)", hero: h.epic },
-  { j: "rare", judul: id ? "Hero Rare (R)" : "Rare heroes (R)", hero: h.rare },
+  { j: "epic", judul: (id ? "Hero Epic" : "Epic heroes") + (sr[0] ? ` (${sr[0]})` : ""), hero: h.epic },
+  { j: "rare", judul: (id ? "Hero Rare" : "Rare heroes") + (sr[1] ? ` (${sr[1]})` : ""), hero: h.rare },
 ];
 ---
 
@@ -30,12 +32,12 @@ const kelompok = [
   <p>{h.hari[lang]}</p>
   <div class="hr-peta" tabindex="0" role="region" aria-label={id ? "Semua hero per generasi" : "All heroes by generation"}>
     <table>
-      <thead><tr><th scope="col">Gen</th><th scope="col">{id ? "Hari" : "Day"}</th>{Object.values(KELAS).map((k) => <th scope="col">{k}</th>)}</tr></thead>
+      <thead><tr><th scope="col">Gen</th>{adaHari && <th scope="col">{id ? "Hari" : "Day"}</th>}{Object.values(KELAS).map((k) => <th scope="col">{k}</th>)}</tr></thead>
       <tbody>
         {kelompok.map((g) => (
           <tr>
             <th scope="row"><a href={`#${g.j}`}>{g.judul.replace("Generation ", "").replace(/^Hero |^(Epic|Rare) heroes|\s*\(\w+\)/g, "$1").trim()}</a></th>
-            <td>{g.n ?? "–"}</td>
+            {adaHari && <td class="hr-n">{g.n ?? "–"}</td>}
             {Object.keys(KELAS).map((k) => { const isi = g.hero.filter((x) => x.kelas === k); return <td>{isi.map((x, i) => <a class="hr-or" href={`#${jangkar(x.nama)}`}><img src={potret(x.nama)} width="30" height="30" loading="lazy" decoding="async" alt="" />{x.nama}</a>)}</td>; })}
           </tr>
         ))}
@@ -71,7 +73,7 @@ const kelompok = [
   <section id={jangkar(a.judul.en)}>
     <h2>{a.judul[lang]}</h2>
     <p>{a.ket[lang]}</p>
-    <dl class="hr-daftar">{a.baris.map((b) => <div><dt>{b.nama[lang] ?? b.nama}</dt><dd>{b[lang]}</dd></div>)}</dl>
+    <dl class="hr-daftar">{a.baris.map((b) => <div><dt class:list={{ "hr-g": b.gambar }}>{b.gambar && <img src={b.gambar} width="48" height="48" loading="lazy" decoding="async" alt="" />}{b.nama[lang] ?? b.nama}</dt><dd>{b[lang]}</dd></div>)}</dl>
   </section>
 ))}
 
@@ -92,7 +94,7 @@ const kelompok = [
   tbody tr { border-top: 1px solid var(--line); }
   td a, tbody th a { color: var(--txt); text-decoration: none; }
   td a:hover, tbody th a:hover { color: var(--acc); text-decoration: underline; }
-  td:nth-child(2) { color: var(--muted); white-space: nowrap; }
+  .hr-n { color: var(--muted); white-space: nowrap; }
   .hr-or { display: flex; align-items: center; gap: 8px; }
   .hr-or + .hr-or { margin-top: 5px; }
   .hr-or img { flex: none; border-radius: 6px; }
@@ -113,7 +115,9 @@ const kelompok = [
   article dd { display: inline; margin: 0; }
   .hr-daftar > div { display: grid; grid-template-columns: 200px 1fr; gap: 2px 18px; padding: 10px 0; border-top: 1px solid var(--line); }
   .hr-daftar dt { font-weight: 700; color: var(--txt); }
-  .hr-daftar dd { margin: 0; }
+  .hr-daftar .hr-g { display: flex; align-items: center; gap: 12px; }
+  .hr-daftar .hr-g img { flex: none; border-radius: 8px; }
+  .hr-daftar dd { margin: 0; align-self: center; }
   @media (max-width: 760px) {
     article, .hr-daftar > div { grid-template-columns: 1fr; }
     .hr-kepala { display: grid; grid-template-columns: 64px 1fr; column-gap: 12px; align-content: center; }

@@ -154,6 +154,29 @@ test("Whiteout Survival: kode dan angka di catatan cocok dengan riwayat pengumum
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
+test("Kingshot: kode, angka, dan gambar di catatan cocok dengan sumbernya", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs"), { existsSync } = await import("node:fs");
+  const kode = pesanManual().filter((p) => p.game === "kingshot").map((p) => ({ ...p.kode[0], waktu: p.waktu })), ada = new Map(kode.map((k) => [k.code, k]));
+  const c = Object.fromEntries(semuaCatatan()).kingshot, n = (s) => (s.match(/\d+/g) ?? []).sort().join();
+  const pola = c.angka.find((a) => a.soal === "kode");
+  for (const l of ["id", "en"]) {
+    assert.match(c.ringkas[l], new RegExp(`\\b${kode.length}\\b`));
+    // Tabel polanya bilang semua kode di sana sudah kedaluwarsa.
+    for (const b of pola.baris) for (const k of b[l].split(": ")[1].replace(/\.$/, "").split(", ")) assert.ok(ada.has(k) && ada.get(k).endsAt < c.diperbarui, `${k} tak tercatat atau masih aktif`);
+  }
+  const hari = kode.map((k) => (Date.parse(k.endsAt) - Date.parse(k.waktu)) / 864e5).sort((a, b) => a - b);
+  assert.equal(Math.floor(hari[hari.length >> 1]), 4);
+  for (const t of c.angka) for (const b of t.baris) {
+    assert.equal(n(b.id), n(b.en), `${t.judul.en}: ${b.nama.en ?? b.nama}`);
+    if (b.gambar) assert.ok(existsSync(new URL(`../public${b.gambar}`, import.meta.url)), b.gambar);
+  }
+  for (const u of c.update) {
+    if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+    if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
+  }
+  assert.deepEqual(c.update.map((u) => u.waktu), c.update.map((u) => u.waktu).sort().reverse());
+});
+
 test("Shinobi Origins: 36 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { RIWAYAT_SHINOBI } = await import("../../worker/src/riwayat-shinobi.mjs");
   const c = Object.fromEntries(semuaCatatan())["shinobi-origins"], ditulis = c.update.flatMap((u) => u.kode), resmi = RIWAYAT_SHINOBI.flatMap((p) => p.kode.map((k) => k.code));
