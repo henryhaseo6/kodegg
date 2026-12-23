@@ -4107,3 +4107,11 @@ Versi 2026-12-23 07:32 UTC · berubah +0/−1 baris
 Kode:
 - **winter26** — hadiah: a free 15,000 cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-23 08:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Destroy Planets for Powers! · 17866 pemain · [deskripsi](https://www.roblox.com/games/77455314188256/)
+Versi 2026-12-23 08:02 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem. Ajakan LIKE & FAVORITE bukan kode.
+

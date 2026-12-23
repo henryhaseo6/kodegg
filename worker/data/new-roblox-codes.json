@@ -1,5 +1,11 @@
 {
-  "generatedAt": "2026-12-23T07:32:27.146Z",
+  "generatedAt": "2026-12-23T08:02:01.103Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "destroy-planets-for-powers",
+      "count": 4,
+      "fresh": []
+    }
+  ]
 }

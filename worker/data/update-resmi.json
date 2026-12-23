@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:11:37.844Z",
+ "updatedAt": "2026-12-23T08:07:27.957Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1469,6 +1469,22 @@
     }
    }
   ],
+  "destroy-planets-for-powers": [
+   {
+    "id": "1583846373341194557",
+    "waktu": "2026-12-19T14:00:01.847Z",
+    "url": "https://www.roblox.com/events/3118907816423850763",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 3: galaxy, rank, senjata, dan raid baru",
+     "en": "Update 3: new galaxies, ranks, weapons and raid"
+    },
+    "isi": {
+     "id": "Isi Update 3 mencakup galaxy, rank, dan senjata baru serta satu raid baru. Update ini disertai ADMIN ABUSE.",
+     "en": "Update 3 includes new galaxies, new ranks, new weapons and a new raid. It comes with ADMIN ABUSE."
+    }
+   }
+  ],
   "dont-brake": [
    {
     "id": "1581339963302394538",
@@ -2694,6 +2710,20 @@
   ],
   "magic-school-rp": [
    {
+    "id": "1585116077200515544",
+    "waktu": "2026-12-23T02:05:22.837Z",
+    "url": "https://www.roblox.com/events/2992535379168592553",
+    "jenis": "update",
+    "judul": {
+     "id": "Demonkin Realm: ekspedisi PvPvE untuk mencari Artifacts",
+     "en": "Demonkin Realm: PvPvE expeditions to hunt for Artifacts"
+    },
+    "isi": {
+     "id": "Party berisi 4 murid dan teacher escort acak menjelajahi 7 region dengan 28 Unique Artifacts dan 7 Demonkin Captains. Murid lain bisa merampas temuanmu, dan hanya yang berhasil extract yang menyimpannya.",
+     "en": "A party of 4 students with a random teacher escort explores 7 regions with 28 Unique Artifacts and 7 Demonkin Captains. Other students can steal your finds, and only those who extract keep them."
+    }
+   },
+   {
     "id": "1582266001218371681",
     "waktu": "2026-12-15T05:20:11.771Z",
     "url": "https://www.roblox.com/events/4564580072834597461",
@@ -3191,6 +3221,21 @@
    }
   ],
   "notoriety": [
+   {
+    "id": "1585205320089892806",
+    "waktu": "2026-12-23T08:00:00.000Z",
+    "url": "https://www.roblox.com/events/1912932851991577134",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Shady Contracts Week 13 berhadiah cosmetic",
+     "en": "Shady Contracts Week 13 offers cosmetic rewards"
+    },
+    "isi": {
+     "id": "Kontrak di Shady Contracts Week 13 memberi kesempatan mendapatkan cosmetic. Kontrak ini hanya tersedia dalam waktu singkat dan belum pasti kapan muncul lagi.",
+     "en": "Contracts in Shady Contracts Week 13 let you earn cosmetics. They are only available for a short time, and there is no telling when they will return."
+    }
+   },
    {
     "id": "1584979069898939288",
     "waktu": "2026-12-22T17:00:57.751Z",
@@ -6274,7 +6319,11 @@
   "1585185481644179487": "f8fc6101100e",
   "1585188157727711364": "09cac1cf10d8",
   "1585192851388764223": "88708c184ad1",
-  "1585191945444139078": "adab58da3ce8"
+  "1585191945444139078": "adab58da3ce8",
+  "1583846373341194557": "d89ef2e03a3d",
+  "1585116077200515544": "7c06c19278a7",
+  "1585205320089892806": "4976a648946b",
+  "1585204459670343681": "f908473491d1"
  },
  "ditahan": []
 }

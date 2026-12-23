@@ -115640,5 +115640,27 @@
    "pertama": 1798006415645,
    "terakhir": "2026-12-23"
   }
+ },
+ "destroy-planets-for-powers": {
+  "punching": {
+   "tulis": "punching",
+   "pertama": 1798013193060,
+   "terakhir": "2026-12-23"
+  },
+  "bare": {
+   "tulis": "bare",
+   "pertama": 1798013193060,
+   "terakhir": "2026-12-23"
+  },
+  "spaceship": {
+   "tulis": "spaceship",
+   "pertama": 1798013193060,
+   "terakhir": "2026-12-23"
+  },
+  "galaxies": {
+   "tulis": "galaxies",
+   "pertama": 1798013193060,
+   "terakhir": "2026-12-23"
+  }
  }
 }
