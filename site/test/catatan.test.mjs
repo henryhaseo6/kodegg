@@ -632,6 +632,55 @@ test("Zenless Zone Zero: kode tercatat, riwayat Pencarian Sinyal dan bahan konsi
   assert.deepEqual([...yatim("zzz", berkas), ...yatim("zzz-karakter", new Set(NAMA.map(url)))], []);
 });
 
+test("Arknights: Endfield: kode tercatat, operator dan riwayat banner konsisten, dua bahasa berangka sama, dan gambar lengkap", async () => {
+  const { existsSync, readdirSync, readFileSync } = await import("node:fs");
+  const { BANNER, NAMA, operator } = await import("../src/catatan/endfield-karakter.mjs");
+  const c = catatanGame("endfield"), arsip = JSON.parse(readFileSync(new URL("../../worker/data/codes.json", import.meta.url), "utf8"));
+  const punya = new Set([...arsip.active, ...arsip.archive].filter((k) => k.game === "endfield" && k.code).map((k) => k.code.toUpperCase()));
+  assert.deepEqual(c.update.flatMap((u) => u.kode).filter((k) => !punya.has(k)), []);
+  assert.equal(c.update.length, 9);
+  assert.ok(c.update.every((u, i) => !i || Date.parse(c.update[i - 1].waktu) > Date.parse(u.waktu)), "terbaru dulu");
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && u.url.id.replace("/id-id/", "/en-us/") === u.url.en));
+  assert.equal(new Set(c.update.map((u) => u.url.en)).size, 9);
+  assert.equal(new Set(NAMA).size, 36);
+  for (const n of NAMA) {
+    const [, b, k, e] = operator(n);
+    assert.ok([4, 5, 6].includes(b) && ["Guard", "Caster", "Supporter", "Defender", "Vanguard", "Striker"].includes(k) && ["Heat", "Cryo", "Electric", "Nature", "Physical"].includes(e), n);
+  }
+  // Tiap operator limited punya tepat satu banner Headhunt Khusus; rerun-nya datang sesudah itu, dengan senjata yang sama.
+  const limited = NAMA.filter((n) => operator(n)[4] === "limited"), khusus = BANNER.filter((b) => !b[7]);
+  assert.deepEqual(khusus.map((b) => b[0]).sort(), [...limited].sort());
+  assert.deepEqual(khusus.map((b) => b[0]), limited, "urutan tabel operator sama dengan urutan bannernya");
+  let dulu = Infinity;
+  for (const [n, , , a, b, senjata, , re] of BANNER) {
+    assert.ok(Date.parse(a) <= dulu && (!b || (Date.parse(b) > Date.parse(a) && (Date.parse(b) - Date.parse(a)) / 864e5 <= 40)), `${n} ${a}`);
+    dulu = Date.parse(a);
+    if (re) assert.ok(khusus.some((k) => k[0] === n && k[5] === senjata && Date.parse(k[3]) < Date.parse(a)), n);
+  }
+  khusus.forEach((b, i) => { if (i) assert.ok(b[4] <= khusus[i - 1][3], `${b[0]} tak bertumpuk`); });
+  const baru = c.update.flatMap((u) => u.rincian.en.map((s) => /^New \d★ operator: (.+?) \(/.exec(s)?.[1]).filter(Boolean));
+  assert.deepEqual([...baru].sort(), [...limited, "Mimino", "Purrchena"].sort());
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of x.data[l]) {
+    assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
+    assert.ok(r.every((s) => s && !/undefined/.test(s)), `${x.judul.en}: ${r[0]}`);
+  }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of c.update) {
+    assert.equal(u.rincian.id.length, u.rincian.en.length, u.en[0]);
+    u.rincian.id.forEach((s, i) => { assert.ok(!/undefined/.test(s + u.rincian.en[i]), s); assert.equal(n(s), n(u.rincian.en[i]), s); });
+  }
+  // Jumlah Oroberyl dari event sama dengan rinciannya.
+  const jumlah = c.angka.flatMap((a) => a.baris).find((b) => b.nama.en === "Oroberyl ×5,000 from events").en.match(/×[\d,]+/g).map((x) => Number(x.replace(/[×,]/g, "")));
+  assert.equal(jumlah.length, 7);
+  assert.equal(jumlah.reduce((a, b) => a + b), 5000);
+  const url = c.karakter.tabel[0].ikon.url, ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  for (const x of NAMA) assert.ok(ada(url(x)), x);
+  const berkas = new Set(c.update.flatMap((u) => [u.gambar.src, u.gambar.besar]));
+  for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
+  const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
+  assert.deepEqual([...yatim("endfield", berkas), ...yatim("endfield-karakter", new Set(NAMA.map(url)))], []);
+});
+
 test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {
   const { existsSync, readdirSync } = await import("node:fs"), { FAIRY, POOL, potret, SEASON } = await import("../src/catatan/tlon-fairy.mjs");
   const c = catatanGame("tlon"), nama = FAIRY.map((r) => r[0]), dir = (d) => new URL(`../public/assets/catatan/${d}/`, import.meta.url);
