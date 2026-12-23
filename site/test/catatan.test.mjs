@@ -589,6 +589,49 @@ test("Genshin Impact: kode tercatat, riwayat Permohonan dan bahan konsisten, dua
   assert.deepEqual([...yatim("genshin", berkas), ...yatim("genshin-karakter", new Set(NAMA.map(url)))], []);
 });
 
+test("Zenless Zone Zero: kode tercatat, riwayat Pencarian Sinyal dan bahan konsisten, dua bahasa berangka sama, dan gambar lengkap", async () => {
+  const { existsSync, readdirSync, readFileSync } = await import("node:fs");
+  const { BAHAN, BANNER, NAMA } = await import("../src/catatan/zzz-karakter.mjs");
+  const c = catatanGame("zzz"), arsip = JSON.parse(readFileSync(new URL("../../worker/data/codes.json", import.meta.url), "utf8"));
+  const punya = new Set([...arsip.active, ...arsip.archive].filter((k) => k.game === "zzz" && k.code).map((k) => k.code.toUpperCase())), kode = c.update.flatMap((u) => u.kode);
+  assert.equal(new Set(kode).size, kode.length, "tak ada kode ganda");
+  assert.deepEqual(kode.filter((k) => !punya.has(k.toUpperCase())), []);
+  assert.equal(c.update.length, 22);
+  assert.ok(c.update.every((u, i) => !i || Date.parse(c.update[i - 1].waktu) > Date.parse(u.waktu)), "terbaru dulu");
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && u.url.id.replace("/id-id/", "/en-us/") === u.url.en));
+  assert.equal(new Set(c.update.map((u) => u.url.en)).size, 22);
+  assert.equal(new Set(NAMA).size, 65);
+  assert.deepEqual(BAHAN.map((b) => b[0]).sort(), NAMA.filter((n) => n !== "Kafka").sort());
+  const khas = c.karakter.tabel[0].data.en.map((r) => r[4]);
+  assert.equal(new Set(khas).size, khas.length, "W-Engine khas tak ada yang kembar");
+  let dulu = Infinity;
+  for (const [n, , r, pertama, kali] of BANNER) {
+    const [a, b] = r.split(" – ").map((x) => Date.parse(x));
+    assert.ok(NAMA.includes(n) && b > a && a <= dulu && (b - a) / 864e5 <= 50, `${n} ${r}`);
+    assert.equal(String(kali) === "1", Date.parse(pertama) === a, n);
+    dulu = a;
+  }
+  // Tiap agen limited punya entri di versi pertamanya.
+  const baru = c.update.flatMap((u) => u.rincian.en.map((s) => /^New [SA]-Rank Agent: (.+?) \(/.exec(s)?.[1]).filter(Boolean));
+  assert.equal(new Set(baru).size, baru.length, "agen baru tak disebut dua kali");
+  for (const [n] of BANNER) assert.ok(baru.includes(n), n);
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of x.data[l]) {
+    assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
+    assert.ok(r.every(Boolean), `${x.judul.en}: ${r[0]}`);
+  }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of c.update) {
+    assert.equal(u.rincian.id.length, u.rincian.en.length, u.en[0]);
+    u.rincian.id.forEach((s, i) => { assert.ok(!/undefined/.test(s + u.rincian.en[i]), s); assert.equal(n(s), n(u.rincian.en[i]), s); });
+  }
+  const url = c.karakter.tabel[0].ikon.url, ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  for (const x of NAMA) assert.ok(ada(url(x)), x);
+  const berkas = new Set(c.update.flatMap((u) => [u.gambar.src, u.gambar.besar]).filter(Boolean));
+  for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
+  const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
+  assert.deepEqual([...yatim("zzz", berkas), ...yatim("zzz-karakter", new Set(NAMA.map(url)))], []);
+});
+
 test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {
   const { existsSync, readdirSync } = await import("node:fs"), { FAIRY, POOL, potret, SEASON } = await import("../src/catatan/tlon-fairy.mjs");
   const c = catatanGame("tlon"), nama = FAIRY.map((r) => r[0]), dir = (d) => new URL(`../public/assets/catatan/${d}/`, import.meta.url);
