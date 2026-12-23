@@ -148,6 +148,24 @@ export const ROBLOX_HOWTO_PIN = {
   // RoCodes masih menyuruh "Verify your Twitter account after following
   // @NosniyRBLX"; alur sebenarnya sekarang + → More → Codes (dicek 3 Agu 2026).
   rivals: "den",
+  // 23 Des 2026: RoCodes dan Den menunjuk tombol yang berbeda, dicocokkan dengan situs
+  // ketiga (Beebom, Pocket Gamer, Gamer Guides; tanggal = pembaruan halaman mereka).
+  nights99: "den", // + di kiri bawah lalu Codes; RoCodes masih menyuruh ke NPC Currency Shop
+  evade: "den", // tombol Codes di main menu sudah dihapus, kolomnya pindah ke Shop
+  "dandy-s-world": "den", // komputer di toko Dyle
+  "practical-basketball": "den", // Store lalu Codes
+  "steal-a-brainrot": "den", // tombol Codes di sisi kiri + Submit (Beebom 4 Okt, Pocket Gamer)
+  neighbors: "den", // Settings lalu Codes (Beebom 8 Des)
+  bloxstrike: "den", // sisi kanan, bukan kiri (Beebom 8 Des)
+  "slap-battles": "den", // ikon burung Twitter di kiri (Beebom 16 Okt, Pocket Gamer 3 Okt)
+  baddies: "den", // Rewards lalu "Redeem Code" (Pocket Gamer 19 Des)
+  "da-hood": "den", // ikon peti di kiri bawah (Pocket Gamer 19 Des)
+  "azure-latch": "den", // Menu lalu Rewards (Pocket Gamer 19 Des)
+  // Kebalikannya: langkah Den yang berbeda sendirian.
+  "sonic-speed-simulator": "rocodes", // Shop lalu Redeem Codes (Beebom 1 Des, Pocket Gamer)
+  // Den menyebut dua cara sekaligus; cara lewat chat lebih singkat dan ada di keduanya.
+  "heroes-battlegrounds": "rocodes",
+  ryujin: "rocodes", // langkah Den memutar lewat pencarian di GPS
 };
 
 // SYARAT redeem per-game — hal yang bikin kode GAGAL walau kodenya benar & masih
