@@ -4385,3 +4385,46 @@ Versi 2026-12-23 19:01 UTC · berubah +4/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak memuat kode redeem.
 
+## 2026-12-23 20:07 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 6 kode · 5 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WINTER26** · Criminality — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **3KLIKES** · Draw to Score! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SNEAKY** · sneak-out-with-friends — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PARTYTIME** · sneak-out-with-friends — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LIGHTSOUT** · sneak-out-with-friends — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build a Base and Steal · 0 pemain · [deskripsi](https://www.roblox.com/games/132016691802922/)
+Versi 2026-12-23 20:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Teks deskripsi berisi '[ Content Deleted ]', jadi tidak ada kode yang bisa dicatat.
+
+### Criminality · 4661 pemain · [deskripsi](https://www.roblox.com/games/4588604953/)
+Versi 2026-12-23 20:01 UTC · berubah +1/−0 baris
+  + `WINTER 2026 IS HERE! - use code "WINTER26"`
+Kode:
+- BARU · **WINTER26** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 'New code @ 400k likes' adalah target like, dan '!cmds' adalah perintah chat, sehingga keduanya tidak dicatat. Hadiah untuk WINTER26 tidak disebutkan.
+
+### Draw to Score! · 2694 pemain · [deskripsi](https://www.roblox.com/games/79977242861563/)
+Versi 2026-12-23 20:01 UTC · berubah +2/−2 baris
+  + `NEW CODE AT 3500 LIKES! 💥`
+  + `USE CODE ”3KLIKES” & ”UPDATE2” FOR FREE LUCKY SPINS!`
+  − `NEW CODE AT 3000 LIKES! 💥`
+  − `USE CODE ”2.5KLIKES” & ”UPDATE2” FOR FREE LUCKY SPINS!`
+Kode:
+- BARU · **3KLIKES** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE2** — hadiah: FREE LUCKY SPINS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 'NEW CODE AT 3500 LIKES' adalah target like. Tanda kutip lengkung dihapus, dan kedua kode berbagi hadiah yang sama dari kalimat yang sama.
+
+### sneak-out-with-friends · 0 pemain
+Versi 2026-12-23 20:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **SNEAKY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **PARTYTIME** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **LIGHTSOUT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kata 'AND' di daftar kode dianggap pemisah, bukan bagian kode. Emoji di sekitar kode tidak disalin. Hadiah tidak disebutkan.
+
+**Tanpa kode & tanpa catatan (1):** Dandy's World (berubah +3/−2 baris)
+

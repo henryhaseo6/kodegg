@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:07:35.837Z",
+ "updatedAt": "2026-12-23T20:07:40.520Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -96,6 +96,20 @@
     "judul": "ADMIN ABUSE!",
     "mulai": "2026-12-30T17:00:00.000Z",
     "akhir": "2026-12-30T18:00:00.000Z"
+   }
+  ],
+  "1-heat-a-knife": [
+   {
+    "id": "7811449111552590591",
+    "judul": "CHRISTMAS EVE",
+    "mulai": "2026-12-24T20:00:56.700Z",
+    "akhir": "2026-12-27T06:00:56.700Z"
+   },
+   {
+    "id": "1470441008069214842",
+    "judul": "CHRISTMAS DAY + AA",
+    "mulai": "2026-12-25T20:00:12.609Z",
+    "akhir": "2026-12-27T06:00:12.609Z"
    }
   ],
   "1-huss-training": [
@@ -459,12 +473,6 @@
    }
   ],
   "anime-girl-rng": [
-   {
-    "id": "6314552618498785932",
-    "judul": "[ PRE CHRISTMAS UPD! ]",
-    "mulai": "2026-12-23T20:00:13.023Z",
-    "akhir": "2026-12-24T20:00:13.023Z"
-   },
    {
     "id": "3215559789197263484",
     "judul": "[ POST CHRISTMAS UPDATE ]",
@@ -1146,14 +1154,6 @@
     "akhir": "2027-01-04T19:00:19.705Z"
    }
   ],
-  "chasing": [
-   {
-    "id": "2604051967863030370",
-    "judul": "WINTER UPDATE!",
-    "mulai": "2026-12-23T20:00:56.399Z",
-    "akhir": "2026-12-27T20:00:56.399Z"
-   }
-  ],
   "chop-a-forest": [
    {
     "id": "8053292811088429737",
@@ -1316,12 +1316,6 @@
   ],
   "dandy-s-world": [
    {
-    "id": "6346124169257812582",
-    "judul": "New Weekly Quests!",
-    "mulai": "2026-12-23T20:00:15.497Z",
-    "akhir": "2027-01-01T20:00:15.497Z"
-   },
-   {
     "id": "5983547496828371576",
     "judul": "Only Two Weeks Left!",
     "mulai": "2027-01-01T20:00:59.608Z",
@@ -1334,14 +1328,6 @@
     "judul": "CHRISTMAS BUNDLE!!!!",
     "mulai": "2026-12-25T05:00:46.612Z",
     "akhir": "2026-12-26T05:00:46.612Z"
-   }
-  ],
-  "daybreak": [
-   {
-    "id": "7696233659738751563",
-    "judul": "Christmas Event",
-    "mulai": "2026-12-23T19:08:22.967Z",
-    "akhir": "2027-01-20T07:08:22.967Z"
    }
   ],
   "deagle-arena": [
@@ -1632,14 +1618,6 @@
     "akhir": "2027-01-01T14:00:15.510Z"
    }
   ],
-  "emergency-response-liberty-county": [
-   {
-    "id": "3300818221038436951",
-    "judul": "HOLIDAY UPDATE!",
-    "mulai": "2026-12-23T20:00:06.874Z",
-    "akhir": "2027-01-01T06:00:06.874Z"
-   }
-  ],
   "escape-huss-valley": [
    {
     "id": "2691076433090052674",
@@ -1904,12 +1882,6 @@
   ],
   "grand-blue": [
    {
-    "id": "1060780714915660334",
-    "judul": "Christmas Update",
-    "mulai": "2026-12-23T20:00:14.072Z",
-    "akhir": "2026-12-30T20:00:14.072Z"
-   },
-   {
     "id": "2045010122121544291",
     "judul": "Christmas Sale + 2x EXP",
     "mulai": "2026-12-24T06:00:12.852Z",
@@ -2150,12 +2122,6 @@
   ],
   "jujutsu-farm": [
    {
-    "id": "280310003961823823",
-    "judul": "NEW CUBE",
-    "mulai": "2026-12-23T20:00:57.824Z",
-    "akhir": "2026-12-24T05:55:57.824Z"
-   },
-   {
     "id": "5080902945103544951",
     "judul": "ADMIN ABUSE + NEW CONTENT",
     "mulai": "2026-12-26T20:00:49.984Z",
@@ -2222,6 +2188,14 @@
     "judul": null,
     "mulai": "2026-12-26T19:00:41.094Z",
     "akhir": "2027-01-02T18:00:41.094Z"
+   }
+  ],
+  "killstreak": [
+   {
+    "id": "6166302356001653392",
+    "judul": "Christmas Chaos",
+    "mulai": "2026-12-24T15:00:53.025Z",
+    "akhir": "2026-12-31T22:00:53.025Z"
    }
   ],
   "kizuna": [
@@ -2500,6 +2474,14 @@
     "akhir": "2027-01-08T20:00:27.885Z"
    }
   ],
+  "native-southerner": [
+   {
+    "id": "8797618029855900298",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-24T16:59:46.433Z",
+    "akhir": "2026-12-25T17:00:46.433Z"
+   }
+  ],
   "navy-war": [
    {
     "id": "2217602186930684561",
@@ -2644,6 +2626,14 @@
     "judul": "Big Update v5.0",
     "mulai": "2027-01-01T14:00:16.401Z",
     "akhir": "2027-01-01T15:00:16.401Z"
+   }
+  ],
+  "parkour-fighting-game": [
+   {
+    "id": "376133686923493972",
+    "judul": "CHRISTMAS CONTENT EVENT",
+    "mulai": "2026-12-25T00:00:53.103Z",
+    "akhir": "2026-12-28T00:00:53.103Z"
    }
   ],
   "pets-universe": [
@@ -3444,6 +3434,14 @@
     "judul": "AWAKENINGS, XMAS + AA",
     "mulai": "2026-12-27T14:15:46.996Z",
     "akhir": "2026-12-28T09:00:46.996Z"
+   }
+  ],
+  "steal-kpop-eggs": [
+   {
+    "id": "3613273920089752115",
+    "judul": "Admin Abuse + Update",
+    "mulai": "2026-12-26T13:00:10.268Z",
+    "akhir": "2026-12-26T14:00:10.268Z"
    }
   ],
   "steal-with-spider-arms": [

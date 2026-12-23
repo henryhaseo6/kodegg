@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:07:35.834Z",
+ "updatedAt": "2026-12-23T20:07:40.517Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1235,6 +1235,22 @@
     }
    }
   ],
+  "chasing": [
+   {
+    "id": "1585386750577079261",
+    "waktu": "2026-12-23T20:00:56.399Z",
+    "url": "https://www.roblox.com/events/2604051967863030370",
+    "jenis": "update",
+    "judul": {
+     "id": "Winter Update: Winter Pass, Item Skins, dan fitur Profiles",
+     "en": "Winter Update: Winter Pass, Item Skins and Profiles feature"
+    },
+    "isi": {
+     "id": "Update 8 membawa Item Skins, Winter Pass, fitur Profiles, serta Accessories, Titles, Emotes, Bundle, Kill Sounds Gamepass, dan Heartbeat Visual QoL yang baru.",
+     "en": "Update 8 brings Item Skins, a Winter Pass, the Profiles feature, plus new Accessories, Titles, Emotes, a Bundle, a Kill Sounds Gamepass and a Heartbeat Visual QoL."
+    }
+   }
+  ],
   "clover-retribution": [
    {
     "id": "1581785454293439810",
@@ -1435,6 +1451,20 @@
   ],
   "dandy-s-world": [
    {
+    "id": "1585386579022112983",
+    "waktu": "2026-12-23T20:00:15.497Z",
+    "url": "https://www.roblox.com/events/6346124169257812582",
+    "jenis": "update",
+    "judul": {
+     "id": "Weekly Quests baru dan Toon Dialogue Natal",
+     "en": "New Weekly Quests and Christmas Toon Dialogue"
+    },
+    "isi": {
+     "id": "Ada Christmas Toon Dialogue baru. Skin Calendar Reward Bobette bisa diklaim di calendar mulai 26 Desember.",
+     "en": "New Christmas Toon Dialogue has been added. The Bobette Calendar Reward skin can be claimed in the calendar starting 26 December."
+    }
+   },
+   {
     "id": "1583574639694171951",
     "waktu": "2026-12-18T20:00:15.497Z",
     "url": "https://www.roblox.com/events/3385270472418656854",
@@ -1464,6 +1494,21 @@
    }
   ],
   "daybreak": [
+   {
+    "id": "1585373524124958466",
+    "waktu": "2026-12-23T19:08:22.967Z",
+    "url": "https://www.roblox.com/events/7696233659738751563",
+    "jenis": "event",
+    "sampai": "2027-01-20",
+    "judul": {
+     "id": "Christmas Event: kumpulkan snowflakes untuk skin eksklusif",
+     "en": "Christmas Event: collect snowflakes for exclusive skins"
+    },
+    "isi": {
+     "id": "Kumpulkan snowflakes untuk mendapat currency dan skin eksklusif secara gratis. Event ini juga menghadirkan musik dan efek spesial.",
+     "en": "Collect snowflakes to earn currency and exclusive skins for free. The event also features special music and effects."
+    }
+   },
    {
     "id": "1585282703833149215",
     "waktu": "2026-12-23T13:07:29.722Z",
@@ -1840,6 +1885,22 @@
     "isi": {
      "id": "Update 19 menambahkan lantai baru dan item baru, serta perubahan lainnya.",
      "en": "Update 19 adds a new floor and new items, plus more changes."
+    }
+   }
+  ],
+  "emergency-response-liberty-county": [
+   {
+    "id": "1585386542854907024",
+    "waktu": "2026-12-23T20:00:06.874Z",
+    "url": "https://www.roblox.com/events/3300818221038436951",
+    "jenis": "update",
+    "judul": {
+     "id": "Holiday Update: Santa, sledding, dan Mills Family Tree Farm",
+     "en": "Holiday Update: Santa, sledding and Mills Family Tree Farm"
+    },
+    "isi": {
+     "id": "Santa menjatuhkan hadiah di sekitar map, ada sledding di resort baru di High Rock Park, dan pekerjaan menebang serta mengantar pohon di Mills Family Tree Farm untuk mendapat uang.",
+     "en": "Santa is dropping presents around the map, there is sledding at the new resort in High Rock Park, and a job at Mills Family Tree Farm pays you to chop and deliver trees."
     }
    }
   ],
@@ -2764,6 +2825,21 @@
    }
   ],
   "killstreak": [
+   {
+    "id": "1585386756055144716",
+    "waktu": "2026-12-23T20:00:57.705Z",
+    "url": "https://www.roblox.com/events/5310599984211690051",
+    "jenis": "event",
+    "sampai": "2027-01-23",
+    "judul": {
+     "id": "Quest eksklusif KILLSTREAK x TanqR",
+     "en": "KILLSTREAK x TanqR exclusive quest"
+    },
+    "isi": {
+     "id": "Raih 1000 kills untuk membuka Rebel TanqR Skin, TanqR Chibi Charm, dan beberapa hadiah tambahan.",
+     "en": "Get 1000 kills to unlock the Rebel TanqR Skin, the TanqR Chibi Charm, and some extra goodies."
+    }
+   },
    {
     "id": "1584186120240187788",
     "waktu": "2026-12-20T12:30:03.820Z",
@@ -5997,7 +6073,31 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1585386573044828417",
+   "waktu": "2026-12-23T20:00:14.072Z",
+   "game": "grand-blue",
+   "platform": "roblox",
+   "server": "Grand Blue (event Roblox)",
+   "url": "https://www.roblox.com/events/1060780714915660334",
+   "situs": true,
+   "event": true,
+   "cuplikan": "Christmas Update New fruits + a new race! The Christmas Update is out! - 2 new fruits: Ice (Mythic) and Operation (Celestial) - New race: Lunari, with wings and fire - 76 Trademark Skills, get a skill to level 10 and finish its quest to unlock its upgrade - Event Servers: open your own private serve",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "ChristmasUpdate",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    },
+    {
+     "code": "FreshStart",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -6858,7 +6958,14 @@
   "1585363589097726207": "e548df6ea956",
   "1585363668747550896": "70bd1173380f",
   "1585363864781788850": "cd94f88a12b8",
-  "1585371483654760295": "391d0020e046"
+  "1585371483654760295": "391d0020e046",
+  "1585386568645458834": "042f7d5aff67",
+  "1585386573044828417": "760502d13dc1",
+  "1585386579022112983": "9db935357d8b",
+  "1585386756055144716": "f5b8d5c0d865",
+  "1585386542854907024": "796890ee6f4f",
+  "1585386750577079261": "ac5225721636",
+  "1585373524124958466": "bc216dc0c93e"
  },
  "ditahan": []
 }
