@@ -345,7 +345,7 @@ export default {
       "The version 4.0 schedule, pity rules, the Strider Mechsuit, Endstate Matrix, Anna's materials, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-22T18:16:26Z",
+  diperbarui: "2026-12-23T05:17:00Z",
   gambarAtas: { src: "/assets/catatan/wuwa-atas.webp", besar: "/assets/catatan/wuwa-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Kuro Games",
   ringkas: t(
@@ -357,6 +357,11 @@ export default {
       sampai: "2026-12-29T09:00:00Z",
       id: ["Endstate Matrix siklus ketiga mulai 29 Desember", "Fase pertama Nightmare's End dibuka pukul 03.00 WIB di server SEA, dan berjalan sampai maintenance versi 4.1."],
       en: ["The third Endstate Matrix cycle starts on 29 December", "Phase one of Nightmare's End opens at 04:00 server time and runs until the version 4.1 maintenance."],
+    },
+    {
+      sampai: "2027-01-05T15:59:00Z",
+      id: ["V4.0 Discord Sign-In Event sampai 5 Januari", "Hubungkan akun game di Discord resminya, lalu tekan Sign-In untuk mendapat Astrite. Hadiahnya mengikuti jumlah hari kamu sign-in, dan masuk ke Mails di game. Selesai pukul 22.59 WIB."],
+      en: ["The V4.0 Discord Sign-In Event ends on 5 January", "Link your game account on the official Discord, then press Sign-In to earn Astrites. Rewards depend on how many days you sign in and arrive in your in-game Mails. It closes at 23:59 (UTC+8)."],
     },
     {
       sampai: "2027-01-14T14:59:00Z",
