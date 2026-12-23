@@ -1,4 +1,4 @@
-// Catatan KodeGG untuk Pixel Zombie Arena (Roblox, OMG - One More Games). Bahan: 70 pengumuman di #announcements Discord
+// Catatan KodeGG untuk Pixel Zombie Arena (Roblox, OMG - One More Games). Bahan: patch notes v7.8.5 (22 Des 2026) dan 70 pengumuman di #announcements Discord
 // resminya (26 Nov sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
 // beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
 //
@@ -20,7 +20,7 @@ export default {
       "Clan rules and rewards, the Clan Boss, all three raids, Weapon Reforge, the Gift Tower, crate guarantees and wave 100+.",
     ),
   },
-  diperbarui: "2026-12-21T10:00:00Z",
+  diperbarui: "2026-12-23T02:59:00Z",
   ringkas: t(
     "Pixel Zombie Arena adalah game bertahan dari gelombang zombie di Roblox, dibuat OMG - One More Games. Kamu bisa main sendiri atau berempat, memilih class, lalu menahan zombie di tiga map: Rooftops, Cargo Ship, dan Subway. Gamenya dibuat 29 September 2026 dan sudah dikunjungi 26 juta kali.",
     "Pixel Zombie Arena is a zombie wave defense game on Roblox by OMG - One More Games. Play solo or in a squad of four, pick a class, then hold the line on three maps: Rooftops, Cargo Ship and Subway. The game was created on 29 September 2026 and has passed 26 million visits.",
@@ -65,6 +65,7 @@ export default {
         { nama: "Donate", id: "Sampai 10.000 Money per hari untuk menaikkan level clan.", en: "Up to 10,000 Money a day to level up your clan." },
         { nama: t("Jumlah anggota", "Members"), id: "Mulai dari 10 anggota, jadi 15 di level 5, dan bisa sampai 30.", en: "Starts at 10 members, grows to 15 at level 5, and can reach 30." },
         { nama: "Clan Bonus", id: "Leader mendapat 1 poin tiap level clan untuk menaikkan Gun Damage atau Max Health semua anggota.", en: "The Leader gets 1 point per clan level to raise things like Gun Damage or Max Health for everyone." },
+        { nama: "Acting Leader", id: "Kalau Leader pergi 3 hari, anggota yang menggantikannya jadi Acting Leader. Leader lama mendapat posisinya lagi kalau kembali dalam 14 hari.", en: "If the Leader is away for 3 days, the member who takes over is the Acting Leader. The old Leader gets the role back by returning within 14 days." },
         { nama: t("Keluar terlalu cepat", "Leaving too early"), id: "Clan XP yang kamu bawa ditarik lagi kalau kamu keluar dalam 24 jam.", en: "The Clan XP you brought is taken back if you leave within 24 hours." },
       ],
     },
@@ -74,8 +75,11 @@ export default {
       baris: [
         { nama: t("Tiap run", "Each run"), id: "2 menit, dengan 6 anggota clan paling banyak.", en: "2 minutes, with up to 6 clan members." },
         { nama: t("Jatah harian", "Daily runs"), id: "3 run gratis, ditambah 3 lagi seharga 50 Clan Tokens per run. Latihan selalu gratis dan tidak dihitung.", en: "3 free runs, plus 3 more for 50 Clan Tokens each. Practice is always free and does not count." },
+        { nama: t("Batas damage", "Damage limit"), id: "Satu run menghitung sampai 200M damage, naik dari 100M di v7.8.5.", en: "One run counts up to 200M damage, up from 100M since v7.8.5." },
+        { nama: "Ult Battery", id: "Jatuh 50 detik setelah pertarungan mulai, satu untuk tiap pemain yang punya Ultimate. Isinya 25% Ultimate.", en: "Drops 50 seconds into the fight, one for each player with an Ultimate. Each one fills 25% of it." },
+        { nama: t("Boss kalah saat kamu bertarung", "Boss beaten during your run"), id: "Kalau clan-mu mengalahkan boss mingguan di tengah run-mu, jatah run itu dikembalikan.", en: "If your clan defeats the weekly boss during your run, you get that try back." },
         { nama: "Boss Rewards", id: "Sampai 9 hadiah dari total damage clan. Kamu harus ikut minimal 1 run minggu itu untuk mengambilnya.", en: "Up to 9 rewards from your clan's total damage. You must do at least 1 run that week to claim them." },
-        { nama: "Dragon Slayer", id: "Class dari Clan Shop ini memberi 50% damage lebih besar ke naga.", en: "This class from the Clan Shop deals 50% more damage to dragons." },
+        { nama: "Dragon Slayer", id: "Class dari Clan Shop ini memberi 50% damage lebih besar ke naga. Kamu tidak bisa terluka saat Dragon Thrust dan 1 detik setelah mendarat dari Dragonfall.", en: "This class from the Clan Shop deals 50% more damage to dragons. You can't be hurt during Dragon Thrust, or for 1 second after landing from Dragonfall." },
         { nama: "Clan Shop", id: "Stoknya ganti tiap 15 menit. Selain Dragon Slayer, ada Dragonbone Bow, Quake Hammer, serta pet Mimic dan Lava Salamander.", en: "New stock every 15 minutes. Besides Dragon Slayer it has the Dragonbone Bow, the Quake Hammer, and the Mimic and Lava Salamander pets." },
       ],
     },
@@ -159,8 +163,10 @@ export default {
     },
     {
       judul: t("Menghias Clan Shelter", "Decorating your Clan Shelter"),
-      ket: t("Sejak v7.8, 19 Desember 2026. Hanya Leader yang bisa.", "Since v7.8 on 19 December 2026. Only the Leader can do it."),
+      ket: t("Dibuka di v7.8, 19 Desember 2026. Mulai v7.8.5, Co-Leader juga bisa kalau Leader menyalakannya di Clan Settings.", "Opened in v7.8 on 19 December 2026. From v7.8.5, Co-Leaders can do it too if the Leader turns it on in the Clan Settings."),
       baris: [
+        { nama: t("Izin untuk Co-Leader", "Letting Co-Leaders decorate"), id: "Awalnya mati. Leader menyalakannya di Clan Settings (tombol roda gigi).", en: "Off by default. The Leader turns it on in the Clan Settings (gear button)." },
+        { nama: t("Bergantian", "One at a time"), id: "Hanya satu orang yang bisa menghias dalam satu waktu. Tunggu sampai mereka selesai.", en: "Only one person can decorate at a time. Wait until they finish." },
         { nama: t("Batas barang", "Item limit"), id: "20 barang, lalu 35 di level 5, 55 di level 10, dan 70 di level 20.", en: "20 items, then 35 at level 5, 55 at level 10 and 70 at level 20." },
         { nama: t("Barang berbayar", "Token items"), id: "Dibeli sekali dengan Clan Tokens milik Leader, lalu boleh dipasang sebanyak apa pun.", en: "Bought once with the Leader's own Clan Tokens, then placed as often as you like." },
         { nama: t("Hanya musim dingin", "Winter only"), id: "Christmas Tree, Gift Pile, dan Snowman.", en: "Christmas Tree, Gift Pile and Snowman." },
