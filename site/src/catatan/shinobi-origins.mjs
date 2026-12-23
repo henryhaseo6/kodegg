@@ -22,7 +22,7 @@ export default {
       "Bloodline rarities and Spin pity, boss drops, how to enter the Kuromu Raid, unlocking Suzanu, and PvP rules.",
     ),
   },
-  diperbarui: "2026-12-22T19:16:00Z",
+  diperbarui: "2026-12-23T06:55:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, dan Update 1 menyusul enam hari kemudian. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, and Update 1 followed six days later. Most codes give Spins and 2x Luck.",
@@ -203,13 +203,13 @@ export default {
       en: ["Suzanu effects too much on your screen?", "Open the Graphics tab in the settings. It has options to lower Suzanu effects and opacity if they bother you. Two more settings help weaker devices: tree rendering distance and hiding other players' jutsus."],
     },
     {
-      id: ["Awas server Discord palsu", "Developer memperingatkan pada 19 Desember 2026 bahwa ada server tiruan yang mengaku komunitas resmi Shinobi Origins. Percayai hanya tautan dari server resminya, dan jangan membagikan data akun atau mengunduh apa pun dari tautan yang mencurigakan."],
-      en: ["Watch out for fake Discord servers", "On 19 December 2026 the developer warned about copycat servers posing as the official Shinobi Origins community. Only trust links from the official server, and never share account details or download anything from suspicious links."],
+      id: ["Awas server Discord palsu", "Developer memperingatkan pada 19 Desember 2026 bahwa ada server tiruan yang mengaku komunitas resmi Shinobi Origins, lalu mengumumkan tautan resmi baru pada 23 Desember: discord.gg/shinobioriginsofc. Percayai hanya tautan dari server resminya, dan jangan membagikan data akun atau mengunduh apa pun dari tautan yang mencurigakan."],
+      en: ["Watch out for fake Discord servers", "On 19 December 2026 the developer warned about copycat servers posing as the official Shinobi Origins community, and on 22 December it announced a new official link: discord.gg/shinobioriginsofc. Only trust links from the official server, and never share account details or download anything from suspicious links."],
     },
   ],
   gambar: [],
   sumberUpdate: {
-    url: "https://discord.gg/uZg6PK24e",
+    url: "https://discord.gg/shinobioriginsofc",
     id: ["Dirangkum dari pengumuman dan change log di", "Discord resmi Shinobi Origins"],
     en: ["Summarised from the announcements and change logs on the", "official Shinobi Origins Discord"],
   },
