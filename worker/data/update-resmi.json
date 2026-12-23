@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:41:40.111Z",
+ "updatedAt": "2026-12-23T23:51:57.495Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5704,7 +5704,7 @@
    {
     "id": "1584457190289313854",
     "waktu": "2026-12-21T06:26:12.359Z",
-    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585327160820895957",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585443819279622194",
     "jenis": "update",
     "sampai": "2026-12-26",
     "kode": [
@@ -5715,19 +5715,21 @@
      "en": "The Story Begins"
     },
     "isi": {
-     "id": "Update The Story Begins dimajukan dan rilis pada 24 Desember 2026 pukul 00:00 UTC, lebih awal dari jadwal semula 26 Desember.",
-     "en": "The Story Begins update has been moved up and releases on 24 December 2026 at 00:00 UTC, earlier than the original 26 December schedule."
+     "id": "Update The Story Begins sudah rilis dengan lore dan konten baru, termasuk senjata FLAMETHROWERS.",
+     "en": "The Story Begins update is out with new lore and content, including FLAMETHROWERS weapons."
     },
     "rincian": {
      "id": [
-      "Jadwal: rilis 24 Desember 2026 pukul 00:00 UTC",
+      "Jadwal: rilis 24 Desember 2026 pukul 00:00 UTC, lebih awal dari jadwal semula 26 Desember",
+      "Konten: lore dan konten baru, termasuk FLAMETHROWERS",
       "Warbond gratis: tersedia di Trench Decay dan Dead West 1912, berisi outfit ikonik dari The Good, The Bad, and The Ugly",
       "Cara klaim: masukkan kode redeem setelah update keluar"
      ],
      "en": [
-      "Schedule: releases 24 December 2026 at 00:00 UTC",
-      "Free warbond: available in Trench Decay and Dead West 1912, with the iconic outfit from The Good, The Bad, and The Ugly",
-      "How to claim: enter the redeem code once the update is out"
+      "Schedule: released 24 December 2026 at 00:00 UTC, earlier than the original 26 December",
+      "Content: new lore and content, including FLAMETHROWERS",
+      "Free Warbond: available in Trench Decay and Dead West 1912, with iconic outfits from The Good, The Bad, and The Ugly",
+      "How to claim: enter the redeem code after the update is out"
      ]
     },
     "besar": true
@@ -7065,7 +7067,8 @@
   "1585416758465710625": "4c673b0712b7",
   "1585431812506060572": "299b0e5ae712",
   "1585434196678156308": "d44f33f06ade",
-  "1585441527994523774": "0b58378d9b18"
+  "1585441527994523774": "0b58378d9b18",
+  "1585443987584450754": "d2b52482da4a"
  },
  "ditahan": []
 }
