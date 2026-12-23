@@ -28,7 +28,7 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     const w = c.update.map((u) => Date.parse(u.waktu));
     assert.ok(w.every(Number.isFinite) && w.every((t, i) => !i || t <= w[i - 1]), `${game}: urutan update`);
     // Tiap update menaut pengumumannya, atau halamannya menyebut Discord/situs resmi/halaman Roblox-nya sekali.
-    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
+    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
     for (const l of ["id", "en"]) {
       for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
       if (c.tier?.bawah) assert.ok(c.tier.bawah[l], `${game} tier bawah ${l}`);
@@ -541,6 +541,52 @@ test("Honkai: Star Rail: kode tercatat, riwayat Event Warp dan bahan konsisten, 
   for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
   const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
   assert.deepEqual([...yatim("hsr", berkas), ...yatim("hsr-karakter", new Set(NAMA.map(url)))], []);
+});
+
+test("Genshin Impact: kode tercatat, riwayat Permohonan dan bahan konsisten, dua bahasa berangka sama, dan gambar lengkap", async () => {
+  const { existsSync, readdirSync, readFileSync } = await import("node:fs");
+  const { BAHAN, BANNER, BUKU, NAMA } = await import("../src/catatan/genshin-karakter.mjs");
+  const c = catatanGame("gi"), arsip = JSON.parse(readFileSync(new URL("../../worker/data/codes.json", import.meta.url), "utf8"));
+  const punya = new Set([...arsip.active, ...arsip.archive].filter((k) => k.game === "gi").map((k) => k.code.toUpperCase())), kode = c.update.flatMap((u) => u.kode);
+  assert.equal(new Set(kode).size, kode.length, "tak ada kode ganda");
+  assert.deepEqual(kode.filter((k) => !punya.has(k.toUpperCase())), []);
+  assert.equal(c.update.length, 54);
+  assert.ok(c.update.every((u, i) => !i || Date.parse(c.update[i - 1].waktu) > Date.parse(u.waktu)), "terbaru dulu");
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && u.url.id.replace("/id/", "/en/") === u.url.en));
+  assert.equal(new Set(c.update.map((u) => u.url.en)).size, 54);
+  assert.equal(new Set(NAMA).size, 125);
+  assert.deepEqual(BAHAN.map((b) => b[0]).sort(), NAMA.filter((n) => n !== "Traveler").sort());
+  const khas = BANNER.map((r) => r[5]).filter((x) => x !== "–");
+  assert.equal(new Set(khas).size, khas.length, "senjata khas tak ada yang kembar");
+  let dulu = Infinity;
+  for (const [n, , r, pertama, kali] of BANNER) {
+    const [a, b] = r.split(" – ").map((x) => Date.parse(x));
+    assert.ok(NAMA.includes(n) && b > a && a <= dulu && (b - a) / 864e5 <= 50, `${n} ${r}`);
+    assert.equal(String(kali) === "1", Date.parse(pertama) === a, n);
+    dulu = a;
+  }
+  // Tiap karakter limited punya entri di versi Permohonan pertamanya, dan tiap domain buku ada di tabel harinya.
+  const baru = c.update.flatMap((u) => u.rincian.en.map((s) => /^New [45]★ character: ([^(]+) \(/.exec(s)?.[1]).filter(Boolean));
+  assert.equal(new Set(baru).size, baru.length, "karakter baru tak disebut dua kali");
+  for (const [n] of BANNER) if (!["Venti", "Klee", "Keqing"].includes(n)) assert.ok(baru.includes(n), n);
+  const hari = c.angka.find((a) => a.judul.en === "Talent book days").baris;
+  for (const [seri] of BUKU) assert.equal(hari.filter((b) => b.en.includes(`${seri} on `)).length, 1, seri);
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of x.data[l]) {
+    assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
+    assert.ok(r.every(Boolean), `${x.judul.en}: ${r[0]}`);
+  }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of c.update) {
+    assert.equal(u.rincian.id.length, u.rincian.en.length, u.en[0]);
+    u.rincian.id.forEach((s, i) => { assert.ok(!/undefined/.test(s + u.rincian.en[i]), s); assert.equal(n(s), n(u.rincian.en[i]), s); });
+  }
+  const url = c.karakter.tabel[0].ikon.url, ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  assert.deepEqual(NAMA.filter((x) => !url(x)), ["Aloy"]); // karakter Horizon, bukan milik HoYoverse
+  for (const x of NAMA) if (url(x)) assert.ok(ada(url(x)), x);
+  const berkas = new Set(c.update.flatMap((u) => [u.gambar.src, u.gambar.besar]).filter(Boolean));
+  for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
+  const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
+  assert.deepEqual([...yatim("genshin", berkas), ...yatim("genshin-karakter", new Set(NAMA.map(url)))], []);
 });
 
 test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {
