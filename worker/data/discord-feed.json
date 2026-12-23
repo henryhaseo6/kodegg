@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T18:01:23.780Z",
+ "updatedAt": "2026-12-23T19:01:20.496Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,11 +25,11 @@
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585191945444139078",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1585013451854585939",
+  "1583708059933614231": "1585365511183663315",
   "1583710403215630387": "1585224770088341505",
   "1583839939781599292": "1585327654964564121",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585341482787807243",
+  "1584114733475438642": "1585363668747550896",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
   "1584636479571886150": "1585354183056564285",
@@ -11746,11 +11746,6 @@
      "code": "UPDATE6",
      "reward": "x2 Dungeon Drops (2h45)",
      "endsAt": "2026-12-30T12:55:58.474Z"
-    },
-    {
-     "code": "Richy",
-     "reward": "x2 Cash (1h30)",
-     "endsAt": "2026-12-30T12:55:58.474Z"
     }
    ],
    "kanal": "1584114733475438642",
@@ -11770,7 +11765,7 @@
     },
     {
      "kode": "LotusGifts",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "DragonWish",
@@ -11778,11 +11773,11 @@
     },
     {
      "kode": "UPDATE6",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "Richy",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "## 🎁 7 NEW CODES! -# Available as soon as the servers restart for Update 6! -# ⏰ All codes expire in 1 week! - `HellsParadise` → **x3 Speed** (1h30) - `HolyGrades` → **x2 Grade Luck** (1h) - `FallenAngel` → **x2 Trait Luck** (1h) - `LotusGifts` → **x2 Gift Luck** (4h) - `DragonW",
@@ -12155,6 +12150,49 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135676803280728144> Post-Lament Anthropocene: Enemies—Ceto A large Tacet Discord resembling a Glaucoros, but actually a Bioform made up of Re"
+  },
+  {
+   "id": "1585363589097726207",
+   "waktu": "2026-12-23T17:52:54.657Z",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1585354531015753830",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "just published a mini update making slide tackles have slightly smaller and fairer hitboxes, if you have any clips of you still getting tripped from a different continent pls make a post in <#1568335494939414589> and @ me",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1585363668747550896",
+   "waktu": "2026-12-23T17:26:05.838Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1585347783139921950",
+   "channelAsal": "Volleyball Legends #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🪽 KAZANA TAKES FLIGHT! <:CharKazanaFly:1445252545168543817> KAZANA has spread his wings and returned for 48 hours only! Nobody gets higher above the net. Get him before <t:1798216200:F> (<t:1798216200:R>) 2X LUCKY IS LIVE Secret pity is halved and secret chances are doubled all ",
+   "ai": true
+  },
+  {
+   "id": "1585365511183663315",
+   "waktu": "2026-12-23T18:36:32.533000+00:00",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1585354531015753830",
+   "channelAsal": "Ragdoll Soccer #📣〡sub-announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "just published a mini update making slide tackles have slightly smaller and fairer hitboxes, if you have any clips of you still getting tripped from a different continent pls make a post in <#1568335494939414589> and @ me"
   }
  ]
 }

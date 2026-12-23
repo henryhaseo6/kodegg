@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T18:31:47.969Z",
+ "updatedAt": "2026-12-23T19:07:35.834Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4156,20 +4156,6 @@
   ],
   "ragdoll-soccer": [
    {
-    "id": "1585363589097726207",
-    "waktu": "2026-12-23T17:52:54.657Z",
-    "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1585354531015753830",
-    "jenis": "update",
-    "judul": {
-     "id": "Hitbox slide tackle",
-     "en": "Slide tackle hitboxes"
-    },
-    "isi": {
-     "id": "Hitbox slide tackle diperkecil sedikit supaya lebih adil.",
-     "en": "Slide tackle hitboxes were made slightly smaller and fairer."
-    }
-   },
-   {
     "id": "1584769481601712169",
     "waktu": "2026-12-22T01:57:53.359Z",
     "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1584751804086882326",
@@ -5962,6 +5948,22 @@
     }
    }
   ],
+  "zombie-castle-defense": [
+   {
+    "id": "1585371483654760295",
+    "waktu": "2026-12-23T19:00:16.481Z",
+    "url": "https://www.roblox.com/events/2216808608373539594",
+    "jenis": "update",
+    "judul": {
+     "id": "World 10 dan Dungeon tanpa akhir",
+     "en": "World 10 and the endless Dungeon"
+    },
+    "isi": {
+     "id": "Jelajahi World 10 untuk mencari gear dalam dua rarities baru. Di Dungeon tanpa akhir, lawan ruangan penuh zombie dan boss, lalu buka loot chests untuk berpeluang mendapat Stat Tokens.",
+     "en": "Explore World 10 to hunt for gear in two new rarities. In the endless Dungeon, fight through rooms full of zombies, take on bosses, and open loot chests for a chance at Stat Tokens."
+    }
+   }
+  ],
   "zzz": [
    {
     "id": "1584443263794810943",
@@ -6232,7 +6234,6 @@
   "1583931967009853062": "eb1251c64c6c",
   "1583598565409394265": "d38322c9a43c",
   "1583559615475053317": "eca0287b1ba5",
-  "1582110120819994286": "71507eb146f5",
   "1583937152021489972": "232cd16a3128",
   "1583511879408692286": "7c835b17775c",
   "1583846508053996410": "acb619c129a7",
@@ -6287,7 +6288,6 @@
   "1583967335965498880": "6c266c1c4e0e",
   "1583689268558048589": "9011bd9a7fb6",
   "1583499202129599754": "57021e880af7",
-  "1582110030567178786": "1f61db34f4e6",
   "1583438908149701834": "8480211035c9",
   "1583967321218318229": "5dc9858c8bfc",
   "1583861701777598678": "8a40af75ea25",
@@ -6856,7 +6856,9 @@
   "1585352780757986357": "f23698785119",
   "1583559625528423430": "143f3134bc92",
   "1585363589097726207": "e548df6ea956",
-  "1585363668747550896": "70bd1173380f"
+  "1585363668747550896": "70bd1173380f",
+  "1585363864781788850": "cd94f88a12b8",
+  "1585371483654760295": "391d0020e046"
  },
  "ditahan": []
 }
