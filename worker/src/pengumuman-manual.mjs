@@ -1160,6 +1160,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "7954013297062314558", waktu: "2026-12-12T20:00:55Z", teks: "Use code UPDATE4 for 1,000 free coins!", kode: [{ code: "UPDATE4", reward: "1,000 free coins" }] },
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "2576792011761910338", waktu: "2026-12-19T20:00:25Z", teks: "Use code UPDATE5 for 1,000 coins.", kode: [{ code: "UPDATE5", reward: "1,000 coins" }] },
     { game: "build-a-mosque", nama: "Build a Mosque", event: "6005106580568277777", waktu: "2026-12-22T04:05:18Z", teks: "CODE: SECURITY\n25 Nur + 1 Legendary Wall + 1 Legendary Lamp + 1 Cash Boost\n(Open the Shop and scroll down to Codes)", kode: [{ code: "SECURITY", reward: "25 Nur + 1 Legendary Wall + 1 Legendary Lamp + 1 Cash Boost" }] },
+    // Hadiahnya tak disebut di event-nya. Dicocokkan 23 Des 2026.
+    { game: "car-crushers-2", nama: "Car Crushers 2", event: "8005824803743335184", waktu: "2026-12-23T16:35:37Z", teks: "Christmas Part 2\nUse code 'GIFTHUNT2026'", kode: [{ code: "GIFTHUNT2026" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 

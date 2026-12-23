@@ -18,16 +18,16 @@ export default {
       en: "Win rates for every style, the Christmas schedule, when each style was last back, pity, Masteries and controls.",
     },
   },
-  diperbarui: "2026-12-20T03:11:00Z",
+  diperbarui: "2026-12-23T17:15:00Z",
   ringkas: {
     id: "Volleyball Legends adalah game voli di Roblox dari Volleyball Game Group. Kamu memutar spin untuk mendapat style dan ability, lalu bertanding biasa atau di Ranked. Gamenya rilis Januari 2025 dengan nama Haikyuu Legends, dan sudah dikunjungi 4,3 miliar kali. Kodenya memberi lucky spin, dan baru bisa dipakai mulai level 15.",
     en: "Volleyball Legends is a volleyball game on Roblox by Volleyball Game Group. You use spins to get styles and abilities, then play casual matches or Ranked. It launched in January 2025 as Haikyuu Legends and has passed 4.3 billion visits. Its codes give lucky spins, and you need level 15 to use them.",
   },
   mendatang: [
     {
-      sampai: "2026-12-23T16:30:00Z",
-      id: ["TIMESKIP KYAMO dan TIMESKIP HINTO sampai 23 Desember", "Keduanya pergi pukul 23.30 WIB, dan langsung diganti style lain yang masih dirahasiakan."],
-      en: ["TIMESKIP KYAMO and TIMESKIP HINTO until 23 December", "Both leave at 16:30 UTC, and another style that is still a secret takes their place."],
+      sampai: "2026-12-25T16:30:00Z",
+      id: ["KAZANA sampai 25 Desember, 23.30 WIB", "Cuma 48 jam. Sesudah itu style yang kembali berganti tiap hari sampai 30 Desember, dan namanya masih dirahasiakan."],
+      en: ["KAZANA until 25 December, 16:30 UTC", "For 48 hours only. After that a different style returns each day until 30 December, and the names are still a secret."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
@@ -47,11 +47,11 @@ export default {
   angka: [
     {
       judul: { id: "Jadwal event Natal 2026", en: "Christmas 2026 schedule" },
-      ket: { id: "Dari pengumuman Update 101 dan halaman depan situs resminya, vbl.gg. Jamnya sudah diubah ke WIB.", en: "From the Update 101 announcement and the front page of the official site, vbl.gg." },
+      ket: { id: "Dari pengumuman Update 101, event resminya di Roblox, dan halaman depan situs resminya, vbl.gg. Jamnya sudah diubah ke WIB.", en: "From the Update 101 announcement, the official Roblox events and the front page of the official site, vbl.gg." },
       baris: [
         { nama: "TIMESKIP KYAMO & TIMESKIP HINTO", id: "Sampai 23 Desember, 23.30 WIB.", en: "Until 23 December, 16:30 UTC." },
-        { nama: { id: "Style rahasia pertama", en: "First secret style" }, id: "23 sampai 25 Desember. Kelangkaannya bisa dilihat di STYLOTRON mulai 21 Desember.", en: "23 to 25 December. The STYLOTRON shows its rarity from 21 December." },
-        { nama: { id: "Style rahasia berikutnya", en: "The other secret styles" }, id: "Ganti tiap hari pada 25, 26, 27, 28, 29, dan 30 Desember, pukul 23.30 WIB.", en: "A new one on 25, 26, 27, 28, 29 and 30 December, at 16:30 UTC." },
+        { nama: "KAZANA", id: "23 sampai 25 Desember, 23.30 WIB. Cuma 48 jam.", en: "23 to 25 December, 16:30 UTC. For 48 hours only." },
+        { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "Ganti tiap hari pada 25, 26, 27, 28, 29, dan 30 Desember, pukul 23.30 WIB.", en: "A new one on 25, 26, 27, 28, 29 and 30 December, at 16:30 UTC." },
         { nama: "2X Lucky", id: "Sampai 1 Januari, 12.00 WIB, tanpa jeda.", en: "Until 1 January, 05:00 UTC, without a break." },
         { nama: { id: "3 bundle Natal", en: "3 Christmas bundles" }, id: "Sampai 26 Desember, 23.30 WIB.", en: "Until 26 December, 16:30 UTC." },
         { nama: "LEAD FEET", id: "Ada di daftar ability sampai 9 Januari, menggantikan MAGNETIC PULL.", en: "In the ability pool until 9 January, replacing MAGNETIC PULL." },
@@ -74,8 +74,9 @@ export default {
       judul: { id: "Kapan tiap style terakhir kembali", en: "When each style was last available" },
       ket: { id: "Style terbatas kembali bergiliran, biasanya 1 atau 2 minggu. Style yang sudah kamu dapat tetap jadi milikmu.", en: "Limited styles return in turns, usually for 1 or 2 weeks. Once you have a style, you keep it." },
       baris: [
-        { nama: "TIMESKIP KYAMO", id: "Tersedia sekarang, sampai 23 Desember 2026. Sebelumnya 26 September sampai 10 Oktober 2026.", en: "Available now, until 23 December 2026. Before that, 26 September to 10 October 2026." },
-        { nama: "TIMESKIP HINTO", id: "Tersedia sejak 12 Desember 2026, sampai 23 Desember. Sebelumnya 25 April 2026.", en: "Available since 12 December 2026, until 23 December. Before that, 25 April 2026." },
+        { nama: "KAZANA", id: "23 sampai 25 Desember 2026, selama 48 jam. Sebelumnya 16 Mei 2026.", en: "23 to 25 December 2026, for 48 hours. Before that, 16 May 2026." },
+        { nama: "TIMESKIP KYAMO", id: "19 sampai 23 Desember 2026. Sebelumnya 26 September sampai 10 Oktober 2026.", en: "19 to 23 December 2026. Before that, 26 September to 10 October 2026." },
+        { nama: "TIMESKIP HINTO", id: "12 sampai 23 Desember 2026. Sebelumnya 25 April 2026.", en: "12 to 23 December 2026. Before that, 25 April 2026." },
         { nama: "FEIKO", id: "5 sampai 19 Desember 2026. Sebelumnya 30 Mei 2026.", en: "5 to 19 December 2026. Before that, 30 May 2026." },
         { nama: "KORUTO", id: "28 November sampai 12 Desember 2026, rilis pertamanya.", en: "28 November to 12 December 2026, its first release." },
         { nama: "YOGAN", id: "21 November sampai 5 Desember 2026. Sebelumnya 17 Januari 2026.", en: "21 November to 5 December 2026. Before that, 17 January 2026." },
@@ -95,7 +96,6 @@ export default {
         { nama: "ENCHO", id: "27 Juni sampai 4 Juli 2026. Sebelumnya 28 Maret 2026.", en: "27 June to 4 July 2026. Before that, 28 March 2026." },
         { nama: "KUMO", id: "13 sampai 27 Juni 2026, rilis pertamanya.", en: "13 to 27 June 2026, its first release." },
         { nama: "IBARA", id: "23 Mei 2026, rilis pertamanya.", en: "23 May 2026, its first release." },
-        { nama: "KAZANA", id: "16 Mei 2026, selama 2 minggu. Sebelumnya 29 November 2025.", en: "16 May 2026, for 2 weeks. Before that, 29 November 2025." },
         { nama: "AKARI", id: "2 sampai 9 Mei 2026. Sebelumnya 24 Januari 2026.", en: "2 to 9 May 2026. Before that, 24 January 2026." },
       ],
     },
