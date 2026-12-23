@@ -17,15 +17,15 @@ export default {
   halaman: {
     topik: t("Zona, Skill Pet & Ascension", "Zones, Pet Abilities & Ascension"),
     update: t(
-      "Semua update Grow Wings! dari The Gates, Frost Update, sampai Christmas Update, beserta 14 kode resminya.",
-      "Every Grow Wings! update from The Gates and the Frost Update to the Christmas Update, with all 14 official codes.",
+      "Semua update Grow Wings! dari The Gates, Frost Update, sampai Christmas Update, beserta 15 kode resminya.",
+      "Every Grow Wings! update from The Gates and the Frost Update to the Christmas Update, with all 15 official codes.",
     ),
     panduan: t(
       "Stamina untuk 20 zona, skill semua pet, biaya Ascension, pengali mutation dan ukuran, serta cara menumpuk luck.",
       "Stamina for all 20 zones, every pet ability, Ascension costs, mutation and size multipliers, and luck stacking.",
     ),
   },
-  diperbarui: "2026-12-21T08:30:00Z",
+  diperbarui: "2026-12-23T05:17:00Z",
   ringkas: t(
     "Grow Wings! adalah game Roblox dari Scute Studios. Kamu terbang dari satu zona ke zona berikutnya, menangkap pet, lalu memakai sayap dan skill mereka. Feathers membuat sayapmu makin besar. Gamenya dibuat 7 November 2026 dan sudah dikunjungi lebih dari 37 juta kali.",
     "Grow Wings! is a Roblox game by Scute Studios. You fly from zone to zone, catch pets, then use their wings and abilities. Feathers make your wings bigger. The game was created on 7 November 2026 and has passed 37 million visits.",
@@ -209,6 +209,14 @@ export default {
   ],
   lain: [
     {
+      id: ["Latihan stamina tanpa autoclicker", "Sejak patch 23 Desember, latihan Stamina punya pencegah AFK kick sendiri. Developer menulis autoclicker tidak diperlukan lagi."],
+      en: ["Train stamina without an autoclicker", "Since the 22 December patch, Stamina has its own AFK kick prevention. The developer says there is no need for autoclickers now."],
+    },
+    {
+      id: ["Growth stage memberi boost training permanen", "Berlaku sejak patch 23 Desember. Tujuannya membantu midgame dan meringankan grind Ascension. Developer tidak menyebut besar boost-nya."],
+      en: ["Growth stages give permanent training boosts", "New in the 22 December patch, to help with the midgame and lessen the Ascension grind. The developer does not say how big the boosts are."],
+    },
+    {
       id: ["Simpan kode boost untuk saat yang tepat", "Sebagian besar kodenya memberi boost 15 sampai 30 menit. Tukarkan saat kamu siap bermain lama. Sejak 15 Desember, boost berhenti berjalan kalau koneksimu terputus."],
       en: ["Save boost codes for the right moment", "Most codes give a boost of 15 to 30 minutes. Redeem them when you have time to play. Since 15 December, boosts stop running if you get disconnected."],
     },
@@ -224,6 +232,13 @@ export default {
     en: ["Summarised from the patch notes and announcements on the", "official Grow Wings! Discord"],
   },
   update: [
+    { waktu: "2026-12-22T22:26:00Z", kode: ["SKYHIGH59"], url: "https://discord.com/channels/1577257228296003614/1579072736557408336/1585060859670167564",
+      id: ["Patch 10 ribu anggota Discord", "Growth stage memberi boost training permanen, dan latihan Stamina tidak butuh autoclicker lagi."],
+      en: ["The 10K Discord members patch", "Growth stages give permanent training boosts, and Stamina no longer needs an autoclicker."],
+      rincian: {
+        id: ["Growth stage: boost training permanen, untuk membantu midgame dan meringankan grind Ascension", "Stamina: ada pencegah AFK kick", "Feathers: fitur baru \"Call feather merging\", tanpa penjelasan lebih lanjut dari developer", "Pet eksklusif: skala kekuatannya dirombak lagi"],
+        en: ["Growth stages: permanent training boosts, to help with the midgame and lessen the Ascension grind", "Stamina: AFK kick prevention", "Feathers: a new \"Call feather merging\" feature, which the developer does not explain further", "Exclusives: their scaling was reworked again"],
+      } },
     { waktu: "2026-12-20T14:35:00Z", kode: ["5MVISITS8", "25KLIKES27", "SNOWFALL55", "1MVISITS87", "SCUTE71"],
       id: ["Daftar 14 kode diperbarui", "Developer merapikan daftar kodenya di Discord. Lima di antaranya tidak punya pengumuman sendiri."],
       en: ["The list of 14 codes was updated", "The developer tidied up the code list on Discord. Five of them never had their own announcement."] },

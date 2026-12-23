@@ -239,12 +239,13 @@ test("Roll for Cars: 15 kode resmi ada di riwayat update, dan angkanya sama di d
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
-test("Grow Wings!: 14 kode resmi ada di riwayat update, tabelnya utuh, dan angkanya sama di dua bahasa", async () => {
+test("Grow Wings!: 15 kode resmi ada di riwayat update, tabelnya utuh, dan angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "grow-wings", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode);
   const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code));
   assert.equal(resmi.length, 14);
-  assert.deepEqual([...ditulis].sort(), [...resmi].sort());
+  // SKYHIGH59 (22 Des) masuk lewat feed Discord, jadi tak ada di daftar manual.
+  assert.deepEqual([...ditulis].sort(), [...resmi, "SKYHIGH59"].sort());
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
