@@ -56,6 +56,19 @@ export function tungguRestart(teks) {
   return m ? (m[1] ? "restart" : "update") : null;
 }
 
+/**
+ * Pembaca AI sengaja membuang syarat dari teks hadiah, jadi "LEVEL REQ: 25" ikut hilang dan pemain level
+ * rendah mengira kodenya mati (PIXELMAS, Anime Pixel Legends, 23 Des 2026). Dipasang lagi hanya kalau
+ * tertulis di baris kode itu sendiri, dengan kata-kata developernya.
+ */
+export function hadiahBerlevel(k, teks) {
+  const reward = k.reward ?? null;
+  if (!reward || /\b(?:level|lvl)\b/i.test(reward)) return reward;
+  const baris = String(teks ?? "").split("\n").find((x) => x.includes(k.code)), i = baris?.indexOf(k.code) ?? -1;
+  const m = i < 0 ? null : /\b(?:level|lvl) req(?:uirement|uired)?\s*:?\s*\d+/i.exec(baris.slice(i + k.code.length));
+  return m ? `${reward}. ${m[0]}` : reward;
+}
+
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
 // digabung dengan feed lalu diurutkan menurut waktu terbit.
@@ -111,7 +124,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       const g = k.game ?? p.game;
       const keluarga = keluargaGame(g);
       const item = {
-        game: g, code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
+        game: g, code: k.code, reward: hadiahBerlevel(k, p.cuplikan), endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
         ...(k.dariGambar ? { dariGambar: true } : {}),
         ...(k.permanen ? { permanen: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
