@@ -16,21 +16,26 @@ export default {
       en: "Arena order, how many players have made it, the rarest pet tiers, and the settings that save you time.",
     },
   },
-  diperbarui: "2026-12-20T03:11:00Z",
+  diperbarui: "2026-12-23T16:48:00Z",
   ringkas: {
     id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 19 Desember rekornya sudah 480 ribu pemain sekaligus.",
     en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 19 December its record was 480 thousand players at once.",
   },
   mendatang: [
     {
-      sampai: "2026-12-21T00:00:00Z",
-      id: ["Title mingguan pertama, 21 Desember, 07.00 WIB", "Selesaikan minggu ini di 10 besar leaderboard mana pun untuk mendapat title seperti #1 WORLD, atau title untuk negaramu."],
-      en: ["The first weekly titles, 21 December, 00:00 UTC", "Finish the week in the top 10 of any leaderboard to win a title like #1 WORLD, or one for your country."],
+      sampai: "2026-12-24T15:00:00Z",
+      id: ["Christmas Admin Abuse, 24 Desember, 21.00 WIB", "Yang pertama dari 3 Admin Abuse Natal, dan berjalan satu jam. Event resminya di Roblox menjanjikan luck besar, Super Lucky Throws, dan kode."],
+      en: ["Christmas Admin Abuse, 24 December, 14:00 UTC", "The first of 3 Christmas Admin Abuses, lasting one hour. The official Roblox event promises big luck, Super Lucky Throws and codes."],
     },
     {
-      sampai: "2026-12-26T18:00:00Z",
-      id: ["Update berikutnya Kamis, 24 Desember", "Tanggal itu tertulis di Discord resminya, tanpa jam. Event di Roblox masih mencantumkan 26 Desember, pukul 21.00 WIB."],
-      en: ["The next update is on Thursday, 24 December", "That date comes from the official Discord, with no time given. The Roblox event still says 26 December at 14:00 UTC."],
+      sampai: "2026-12-25T18:00:00Z",
+      id: ["CHRISTMAS DAY, 25 Desember, 21.00 WIB", "Event LIVE bersama semua pemain di server-mu, dengan satu Admin Abuse sebelum dan satu lagi sesudahnya. Kode juga dijanjikan di sini."],
+      en: ["CHRISTMAS DAY, 25 December, 14:00 UTC", "A LIVE event with everyone in your server, with one Admin Abuse before it and another right after. Codes are promised here too."],
+    },
+    {
+      sampai: "2026-12-26T15:00:00Z",
+      id: ["LUCK HOUR, 26 Desember, 21.00 WIB", "Satu jam dengan x5 Luck di tiap lemparan, lalu x10 Luck di 15 menit terakhir. Auto Throw juga ikut dihitung."],
+      en: ["LUCK HOUR, 26 December, 14:00 UTC", "One hour of x5 Luck on every throw, then x10 Luck in the last 15 minutes. It works with Auto Throw too."],
     },
     {
       sampai: "2027-01-07T23:59:00Z",
