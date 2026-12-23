@@ -2,8 +2,10 @@
 // Pemberitahuan di atas halaman game yang sudah tak ada di Roblox (halaman kode, Update, Panduan). Halamannya tetap
 // diindeks dengan data lamanya (keputusan pemilik situs, 22 Des 2026): orang masih mencarinya, dan jawabannya ada di sini.
 // Sebabnya tak kita ketahui (ditutup, dibuat privat, atau dihapus), jadi ketiganya disebut.
-interface Props { lang: "id" | "en"; nama: string; sejak: string }
-const { lang, nama, sejak } = Astro.props;
+// `lanjut` = game pengganti dari developer yang sama (lib/game-lanjutan.mjs), kalau ada.
+import { urlLanjutan } from "../lib/game-lanjutan.mjs";
+interface Props { lang: "id" | "en"; nama: string; sejak: string; lanjut?: { nama: string; placeId: number; grup: string } | null }
+const { lang, nama, sejak, lanjut = null } = Astro.props;
 const id = lang === "id";
 const tgl = new Date(sejak).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" });
 ---
@@ -16,4 +18,11 @@ const tgl = new Date(sejak).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "n
       ? "Halaman gamenya tidak bisa dibuka lagi, entah ditutup developernya, dibuat privat, atau dihapus Roblox. Semua kodenya tidak bisa ditukar lagi. Isi halaman ini kami simpan sebagai arsip, dan kalau gamenya dibuka lagi, pemberitahuan ini hilang sendiri."
       : "Its Roblox page no longer opens, whether the developer closed it, made it private, or Roblox removed it. None of its codes can be redeemed anymore. We keep this page as an archive, and this notice goes away by itself if the game reopens."}
   </p>
+  {lanjut && (
+    <p>
+      {id
+        ? <>Developernya, grup Roblox “{lanjut.grup}”, sekarang melanjutkan di game baru: <a href={urlLanjutan(lanjut)} target="_blank" rel="noopener">{lanjut.nama} ↗</a>. Kode di halaman ini milik game lamanya, dan kami belum menemukan kode untuk game barunya.</>
+        : <>The developer, Roblox group “{lanjut.grup}”, has moved on to a new game: <a href={urlLanjutan(lanjut)} target="_blank" rel="noopener">{lanjut.nama} ↗</a>. The codes on this page belong to the old game, and we have not found any codes for the new one yet.</>}
+    </p>
+  )}
 </div>

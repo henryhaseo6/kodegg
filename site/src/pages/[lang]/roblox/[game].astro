@@ -9,6 +9,7 @@ import Footer from "../../../components/Footer.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
 import CodeRow from "../../../components/CodeRow.astro";
 import GameTutup from "../../../components/GameTutup.astro";
+import { LANJUTAN } from "../../../lib/game-lanjutan.mjs";
 import VoteScript from "../../../components/VoteScript.astro";
 import LaporKode from "../../../components/LaporKode.astro";
 import KodeDeskripsi from "../../../components/KodeDeskripsi.astro";
@@ -150,7 +151,14 @@ const situsRagu = [...new Set(g.active.filter((c) => c.editorial && c.check).fla
 // standar Roblox, cara kerja KodeGG), bukan trivia game yang dikarang.
 const jumlahTercatat = g.archive.length + kodeTerakhir.length;
 const hilangTgl = g.hilangSejak ? new Date(g.hilangSejak).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" }) : null;
+const lanjut = (g.hilangSejak && LANJUTAN[g.id]) || null; // game pengganti dari developer yang sama
 const faqs = g.hilangSejak ? [
+  ...(lanjut ? [{
+    q: id ? `Apakah ${gname} ganti nama jadi ${lanjut.nama}?` : `Was ${gname} renamed to ${lanjut.nama}?`,
+    a: id
+      ? `Bukan sekadar ganti nama. ${gname} yang lama sudah hilang dari Roblox, dan developer yang sama, grup “${lanjut.grup}”, membuat ${lanjut.nama} sebagai game baru.`
+      : `It is more than a new name. The original ${gname} is gone from Roblox, and the same developer, the group “${lanjut.grup}”, made ${lanjut.nama} as a new game.`,
+  }] : []),
   {
     q: id ? `Apakah ${gname} masih bisa dimainkan?` : `Can you still play ${gname}?`,
     a: id
@@ -324,7 +332,7 @@ const archRows = [
         menghilangkannya menukar satu masalah (info usang) dengan yang lain
         (404 + pembaca yang tak pernah tahu kenapa). Berterus terang di paling
         atas, sebelum satu kode pun terbaca. Kodenya tetap tampil sebagai arsip. */}
-    {g.hilangSejak && <GameTutup lang={lang} nama={g.name} sejak={g.hilangSejak} />}
+    {g.hilangSejak && <GameTutup lang={lang} nama={g.name} sejak={g.hilangSejak} lanjut={lanjut} />}
 
     <div class="gp-body">
       <div class="gp-main">
