@@ -122,6 +122,21 @@ export const LANGKAH_STANDAR = {
 };
 
 export const LANGKAH_MANUAL = {
+  // Dari FAQ resmi developernya (biggames.io/faq/pet-simulator-99, 23 Des 2026), bukan dari membuka gamenya.
+  petsim99: {
+    id: [
+      "Jalankan Pet Simulator 99 di Roblox dan main minimal 5 menit",
+      "Buka Exclusive Shop",
+      "Pilih Official Merch, lalu tekan Redeem",
+      "Ketik kodenya persis seperti tertulis. Merch code hanya bisa ditukar di komputer, tidak di HP atau tablet",
+    ],
+    en: [
+      "Launch Pet Simulator 99 on Roblox and play for at least 5 minutes",
+      "Open the Exclusive Shop",
+      "Go to Official Merch, then press Redeem",
+      "Type the code exactly as written. Merch codes only work on a computer, not on a phone or tablet",
+    ],
+  },
   "drag-drive-simulator": {
     id: [
       "Jalankan Drag Drive Simulator di Roblox dan tunggu sampai masuk sepenuhnya",

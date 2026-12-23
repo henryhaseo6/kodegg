@@ -29,7 +29,8 @@ export async function loadUpdateGame(id, catatan = null) {
   try {
     const { update = {} } = await readJson(CACHE);
     // +1 menit: pengumuman yang sama tercatat di catatan dengan detik yang dibulatkan.
-    const terakhir = Date.parse(catatan?.update?.[0]?.waktu ?? "") || 0;
+    // `diumumkan` = jam pengumumannya, kalau `waktu` cuma tanggal dari situs resminya (Pet Simulator 99).
+    const terakhir = Date.parse(catatan?.update?.[0]?.diumumkan ?? catatan?.update?.[0]?.waktu ?? "") || 0;
     return pilihUpdate(update[id], { sejak: terakhir ? terakhir + 60_000 : 0 });
   } catch {
     return []; // belum ada data
