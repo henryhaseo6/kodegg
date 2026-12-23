@@ -12,9 +12,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "retitle / delete / playlist / audit (baca-saja, tanpa ids)"
+        description: "retitle / delete / privat / playlist / audit (baca-saja, tanpa ids)"
         type: choice
-        options: [retitle, delete, playlist, audit, show, addloc, playlistadd]
+        options: [retitle, delete, privat, playlist, audit, show, addloc, playlistadd]
         required: true
       ids:
         description: "Video ID — atau Playlist ID bila mode=playlist (pisah koma). Kosongkan utk mode=audit"
@@ -26,7 +26,7 @@ on:
         description: "retitle/playlist: teks baru, mis. August 2026"
         required: false
       require_title:
-        description: "delete: judul WAJIB memuat teks ini (palang pengaman)"
+        description: "delete/privat: judul WAJIB cocok dengan pola ini (regex, palang pengaman)"
         required: false
       apply:
         description: "Eksekusi beneran? Kosongkan utk DRY-RUN"

@@ -8,17 +8,19 @@
 // Pakai:
 //   node worker/video/yt-maintenance.mjs --mode=retitle --ids=a,b --from="July 2026" --to="August 2026"
 //   node worker/video/yt-maintenance.mjs --mode=delete --ids=a,b --require-title="Roblox Promo Codes" --apply
+//   node worker/video/yt-maintenance.mjs --mode=privat --ids=a --require-title="Ascendia Online Codes" --apply
+//     (disembunyikan, bukan dihapus: tayangan & komentarnya tetap ada, bisa dipublikkan lagi di Studio)
 const arg = (n, d = "") => (process.argv.find((a) => a.startsWith(`--${n}=`)) ?? "").split("=").slice(1).join("=") || d;
 const APPLY = process.argv.includes("--apply");
 const MODE = arg("mode");
 const IDS = arg("ids").split(",").map((s) => s.trim()).filter(Boolean);
 const FROM = arg("from"), TO = arg("to");
-const REQ = arg("require-title"); // palang pengaman hapus: judul WAJIB memuat teks ini
+const REQ = arg("require-title"); // palang pengaman hapus/privat: judul WAJIB cocok dengan pola (regex) ini
 
-if (!["retitle", "delete", "playlist", "audit", "show", "addloc", "playlistadd"].includes(MODE)) { console.error("--mode wajib: retitle | delete | playlist | audit | show | addloc | playlistadd"); process.exit(1); }
+if (!["retitle", "delete", "privat", "playlist", "audit", "show", "addloc", "playlistadd"].includes(MODE)) { console.error("--mode wajib: retitle | delete | privat | playlist | audit | show | addloc | playlistadd"); process.exit(1); }
 if (!["audit", "addloc"].includes(MODE) && IDS.length === 0) { console.error("--ids kosong"); process.exit(1); }
-if (!["delete", "audit", "show", "addloc", "playlistadd"].includes(MODE) && (!FROM || !TO)) { console.error(`mode ${MODE} butuh --from dan --to`); process.exit(1); }
-if (MODE === "delete" && !REQ) { console.error("mode delete WAJIB pakai --require-title (palang pengaman)"); process.exit(1); }
+if (!["delete", "privat", "audit", "show", "addloc", "playlistadd"].includes(MODE) && (!FROM || !TO)) { console.error(`mode ${MODE} butuh --from dan --to`); process.exit(1); }
+if (["delete", "privat"].includes(MODE) && !REQ) { console.error(`mode ${MODE} WAJIB pakai --require-title (palang pengaman)`); process.exit(1); }
 if (!process.env.YT_REFRESH_TOKEN) { console.error("kredensial YouTube belum di-set"); process.exit(1); }
 
 const { google } = await import("googleapis");
@@ -334,7 +336,7 @@ if (MODE === "playlist") {
 const bacaSemua = async () => {
   const out = [];
   for (let i = 0; i < IDS.length; i += 50) {
-    const r = await yt.videos.list({ part: ["snippet", "statistics", "localizations"], id: IDS.slice(i, i + 50) });
+    const r = await yt.videos.list({ part: ["snippet", "status", "statistics", "localizations"], id: IDS.slice(i, i + 50) });
     out.push(...(r.data.items ?? []));
   }
   return out;
@@ -375,6 +377,22 @@ for (const id of IDS) {
     }
     console.log(`HAPUS  ${id} · ${view} view · ${s.title}`);
     if (APPLY) { await yt.videos.delete({ id }); console.log("       ✓ terhapus"); }
+    ubah++; continue;
+  }
+
+  if (MODE === "privat") {
+    if (!new RegExp(REQ, "i").test(s.title ?? "")) {
+      console.log(`TOLAK  ${id} · judul tak memuat "${REQ}" → TIDAK diubah\n       ${s.title}`);
+      lewat++; continue;
+    }
+    if (v.status?.privacyStatus === "private") { console.log(`-      ${id} · sudah privat, lewati · ${s.title}`); lewat++; continue; }
+    console.log(`PRIVAT ${id} · ${view} view · ${v.status?.privacyStatus} → private · ${s.title}`);
+    if (APPLY) {
+      const { statusPrivat } = await import("./status-privat.mjs");
+      await yt.videos.update({ part: ["status"], requestBody: { id, status: statusPrivat(v.status) } });
+      const nyata = (await yt.videos.list({ part: ["status"], id: [id] })).data.items?.[0]?.status?.privacyStatus;
+      console.log(nyata === "private" ? "       ✓ sekarang privat" : `       ! YouTube masih menjawab "${nyata}" — cek lagi dengan mode show`);
+    }
     ubah++; continue;
   }
 
