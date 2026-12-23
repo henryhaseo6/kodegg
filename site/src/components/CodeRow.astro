@@ -8,8 +8,8 @@
 //    sumber per kode (wajib — lisensi CC BY zenlesscodes, dll.).
 // Atribut data-* dibaca skrip halaman (filter, urut, panel detail, salin).
 import { t } from "../lib/i18n.mjs";
-import { dariEvent, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
-import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
+import { dariEvent, dariSitus, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
+import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, SITUS_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
 import { hadiahBerikon } from "../lib/ikon-hadiah.mjs";
 import Lencana from "./Lencana.astro";
 import { redeemInfo, tautanTukar } from "../lib/redeem.mjs";
@@ -38,11 +38,12 @@ const srcUrl = (s) => card.sourceUrls?.[s] ?? (s === primarySource ? card.source
 
 // Diumumkan lewat event Roblox gamenya, bukan Discord (lib/nama-sumber.mjs).
 const event = card.dariDiscord && dariEvent(card.urlDiscord);
+const situs = card.dariDiscord && dariSitus(card.urlDiscord);
 const namaSumberKartu = (s) => (s === "Discord resmi" ? namaPengumuman(srcUrl(s), lang) : namaSumber(s, lang));
 
 // Semua sumber kartu ini, yang resmi dulu — untuk tampilan logo.
 const logo = !logoSumber ? [] : [
-  card.dariDiscord && { nama: namaPengumuman(card.urlDiscord, lang), href: card.urlDiscord, ...(event ? { path: ROBLOX_PATH, warna: "#fff" } : { path: DISCORD_PATH, warna: DISCORD_WARNA }) },
+  card.dariDiscord && { nama: namaPengumuman(card.urlDiscord, lang), href: card.urlDiscord, ...(event ? { path: ROBLOX_PATH, warna: "#fff" } : situs ? { path: SITUS_PATH, warna: "#fff" } : { path: DISCORD_PATH, warna: DISCORD_WARNA }) },
   card.dariDeskripsi && { nama: id ? "deskripsi resmi di Roblox" : "official Roblox description", href: card.urlDeskripsi, path: ROBLOX_PATH, warna: "#fff" },
   ...allSources.map((s) => ({ nama: namaSumber(s, lang), href: srcUrl(s), gambar: LOGO_SUMBER[s] })),
 ].filter((x) => !!x);
@@ -95,6 +96,7 @@ const artiVerified = card.verifiedResmi
   ? id ? "Verified: ditulis developer sendiri dan dicatat sumber kode." : "Verified: published by the developer and listed by a code source."
   : id ? "Verified: dikonfirmasi aktif oleh situs editorial (cross-check)." : "Verified: confirmed active by an editorial site (cross-check).";
 const artiDiscord = (id ? "Discord resmi: diumumkan developer di server Discord resminya" : "Official Discord: announced by the developer on their official server") + juga;
+const artiSitus = (id ? "Situs resmi: diumumkan developer di papan pengumuman resminya" : "Official site: announced by the developer on its official notice board") + juga;
 const artiEvent = (id ? "Event resmi: diumumkan developer di event resmi gamenya di Roblox" : "Official event: announced by the developer in the game's official Roblox event") + juga;
 const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi resmi game di Roblox" : "Official description: written by the developer in the game's official Roblox description") + juga;
 ---
@@ -248,7 +250,7 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
         : <b class="kr-b kr-b-check" title={tr("card.checkHint")}>{tr("card.check")}</b>)}
       {status === "active" && <b class="kr-b">{tr("card.active")}</b>}
       {status === "verified" && <Lencana jenis="verified" arti={artiVerified} />}
-      {card.dariDiscord && !event && <Lencana jenis="discord" arti={artiDiscord} />}
+      {card.dariDiscord && !event && <Lencana jenis={situs ? "situs" : "discord"} arti={situs ? artiSitus : artiDiscord} />}
       {(card.dariDeskripsi || event) && <Lencana jenis="roblox" arti={[event && artiEvent, card.dariDeskripsi && artiDeskripsi].filter(Boolean).join(" ")} />}
       {card.satuSumber && !card.staleSince && (
         <b

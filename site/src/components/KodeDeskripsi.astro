@@ -12,8 +12,8 @@
 // Kode yang dihapus pengembang dari deskripsi turun ke "Dari sumber kode lain";
 // yang diarsip sumber masuk arsip seperti biasa. Kosong → tak dirender.
 import CodeRow from "./CodeRow.astro";
-import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH } from "../lib/logo.mjs";
-import { dariEvent } from "../lib/nama-sumber.mjs";
+import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, SITUS_PATH } from "../lib/logo.mjs";
+import { dariEvent, dariSitus } from "../lib/nama-sumber.mjs";
 
 interface Props {
   lang: "id" | "en";
@@ -32,14 +32,20 @@ const id = lang === "id";
 const hanyaDeskripsi = kode.filter((c) => !c.terkonfirmasi).length;
 // Sejak 17 Des 2026 kelompok ini juga memuat kode dari pengumuman Discord resmi.
 const adaDesk = kode.some((c) => c.dariDeskripsi);
-const adaDiscord = kode.some((c) => c.dariDiscord && !dariEvent(c.urlDiscord));
+const adaDiscord = kode.some((c) => c.dariDiscord && !dariEvent(c.urlDiscord) && !dariSitus(c.urlDiscord));
+// Sejak 23 Des 2026 juga kode dari papan pengumuman developer sendiri (game mobile, Epic Seven di STOVE).
+const urlSitus = kode.find((c) => c.dariDiscord && dariSitus(c.urlDiscord))?.urlDiscord ?? null;
 // Sejak 19 Des 2026 juga kode yang ditulis di event resmi gamenya di Roblox.
 const urlEvent = kode.find((c) => c.dariDiscord && dariEvent(c.urlDiscord))?.urlDiscord ?? null;
-const judul = adaDiscord || urlEvent
+const judul = adaDiscord || urlEvent || urlSitus
   ? id ? "Kode resmi dari developer" : "Official codes from the developer"
   : id ? "Kode resmi dari deskripsi game" : "Official codes from the game description";
 // Keterangan sengaja satu kalimat pendek (permintaan pemilik situs 17 Des 2026).
-const catatan = urlEvent
+const catatan = urlSitus
+  ? adaDiscord
+    ? id ? "Diumumkan developer di situs resmi dan Discord resmi." : "Announced by the developer on its official site and Discord."
+    : id ? "Diumumkan developer di situs resminya." : "Announced by the developer on its official site."
+  : urlEvent
   ? adaDiscord || adaDesk
     ? id
       ? `Dari ${[adaDesk && "deskripsi resmi", adaDiscord && "Discord resmi", "event resmi gamenya di Roblox"].filter(Boolean).join(" dan ").replace(/ dan (?=.* dan )/, ", ")}.`
@@ -53,7 +59,7 @@ const catatan = urlEvent
 // Label sumber tanpa tulisan "SUMBER:" (17 Des 2026, biar ringkas): logo Roblox
 // dan/atau Discord saja. Kata "Sumber" tetap ada untuk pembaca layar (.kd-sr)
 // dan sebagai tooltip.
-const sumber = urlEvent
+const sumber = urlEvent || urlSitus
   ? id ? "Sumber: developer gamenya" : "Source: the game's developer"
   : adaDiscord && adaDesk
   ? id ? "Sumber: deskripsi Roblox & Discord resmi" : "Source: Roblox description & official Discord"
@@ -66,6 +72,7 @@ const cobaDulu = hanyaDeskripsi ? (id ? " Yang belum dicatat sumber lain, coba d
 // game (tempat deskripsinya), Discord → server resminya. Tanpa alamat → logo biasa.
 const logo = [
   (adaDesk || urlEvent) && { merek: "Roblox", href: adaDesk ? url : urlEvent, path: ROBLOX_PATH, warna: "#fff", label: id ? `Buka ${nama} di Roblox` : `Open ${nama} on Roblox` },
+  urlSitus && { merek: id ? "Situs resmi" : "Official site", href: urlSitus, path: SITUS_PATH, warna: "#fff", label: id ? `Buka pengumuman resmi ${nama}` : `Open the official ${nama} notice` },
   adaDiscord && { merek: "Discord", href: discord, path: DISCORD_PATH, warna: DISCORD_WARNA, label: id ? `Buka server Discord resmi ${nama}` : `Open the official ${nama} Discord server` },
 ].filter((x) => !!x);
 ---

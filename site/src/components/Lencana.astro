@@ -1,6 +1,6 @@
 ---
 // Lencana bergambar (permintaan pemilik situs 21 Des 2026): centang bersegel = VERIFIED,
-// logo Discord / Roblox = diumumkan developer di sana. Artinya muncul saat kursor di
+// logo Discord / Roblox = diumumkan developer di sana, lembar bertulisan = di situs resminya. Artinya muncul saat kursor di
 // atasnya ATAU saat disentuh (tabindex: atribut title tak pernah tampil di HP), dan
 // dibacakan pembaca layar. Gambarnya di CSS, sekali saja: satu halaman bisa memuat
 // ratusan baris kode, jadi SVG-nya tidak diulang di tiap baris.
@@ -39,6 +39,12 @@ const { jenis, arti, diam = false } = Astro.props;
     background-color: #2a2f38;
     background-size: 13px 13px;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M18.926 23.998 0 18.892 5.075.002 24 5.108ZM15.348 10.09l-5.282-1.453-1.414 5.273 5.282 1.453z'/%3E%3C/svg%3E");
+  }
+  /* Pengumuman di situs developer sendiri (SITUS_PATH, lib/logo.mjs). */
+  .lc-situs {
+    background-color: #2a2f38;
+    background-size: 14px 14px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M4 2h11l5 5v15H4zM8 10v2h8v-2zM8 14v2h8v-2zM8 18v2h5v-2z'/%3E%3C/svg%3E");
   }
   .lc[data-arti]:hover::after,
   .lc[data-arti]:focus::after {
