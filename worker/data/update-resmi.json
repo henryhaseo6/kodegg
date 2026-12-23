@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T04:11:37.068Z",
+ "updatedAt": "2026-12-23T04:21:37.071Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1740,6 +1740,20 @@
   ],
   "evade": [
    {
+    "id": "1585149766306631721",
+    "waktu": "2026-12-23T03:46:47.983Z",
+    "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1585141600151928958",
+    "jenis": "update",
+    "judul": {
+     "id": "Perubahan perolehan dan spawn ticket, batas harian jadi 1500",
+     "en": "Ticket rewards and spawns adjusted, daily cap now 1500"
+    },
+    "isi": {
+     "id": "Powerups kini memberi 1 ticket saat dibuka, dan batas harian ticket menjadi 1500 dari 1000. Spawn ticket diperbaiki agar lebih konsisten, rare spawns lebih sering muncul, serta ada perbaikan bug.",
+     "en": "Powerups now give 1 ticket when unlocked, and the daily ticket cap is 1500 instead of 1000. Ticket spawning is adjusted to be more consistent, rare spawns should appear more often, and bugs are fixed."
+    }
+   },
+   {
     "id": "1583619969559537362",
     "waktu": "2026-12-18T23:00:22.979Z",
     "url": "https://www.roblox.com/events/8949136970301440595",
@@ -2270,6 +2284,20 @@
    }
   ],
   "hsr": [
+   {
+    "id": "1585148177844281437",
+    "waktu": "2026-12-23T03:03:17.459Z",
+    "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585130650820939806",
+    "jenis": "update",
+    "judul": {
+     "id": "Version 4.8 \"Traveler from the Film Reel\" sudah rilis",
+     "en": "Version 4.8 \"Traveler from the Film Reel\" is now live"
+    },
+    "isi": {
+     "id": "Trailblazers sudah bisa login dengan versi terbaru game untuk mencoba konten baru.",
+     "en": "Trailblazers can log in with the latest version of the game to experience the new content."
+    }
+   },
    {
     "id": "1584834387147620394",
     "waktu": "2026-12-22T06:03:36.083Z",
@@ -6222,7 +6250,10 @@
   "1585135487004446772": "25a6d80bccd3",
   "1585138559784845414": "c47de87cfd5a",
   "1585147625299247105": "f6cccba76ecc",
-  "1585147709789053000": "b4ead65af24c"
+  "1585147709789053000": "b4ead65af24c",
+  "1585148618128498730": "9d1163104546",
+  "1585149766306631721": "ec4b1dc4501a",
+  "1585148177844281437": "e8510111ecd5"
  },
  "ditahan": []
 }
