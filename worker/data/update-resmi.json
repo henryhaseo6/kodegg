@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:51:55.564Z",
+ "updatedAt": "2026-12-23T16:07:37.411Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -20,6 +20,20 @@
    }
   ],
   "1-anime-speed": [
+   {
+    "id": "1585326211955976864",
+    "waktu": "2026-12-23T16:00:22.867Z",
+    "url": "https://www.roblox.com/events/6828494668341314167",
+    "jenis": "update",
+    "judul": {
+     "id": "Quests berhadiah dan Daily Rewards yang dirombak",
+     "en": "Reward quests and revamped Daily Rewards"
+    },
+    "isi": {
+     "id": "Selesaikan quests untuk mendapat hadiah, dan cek Daily Rewards versi baru. Bermain lebih lama memberi hasil lebih banyak.",
+     "en": "Complete quests to earn rewards, and check out the revamped Daily Rewards. Playing longer earns you more."
+    }
+   },
    {
     "id": "1583514272628040219",
     "waktu": "2026-12-18T16:00:22.867Z",
@@ -1997,6 +2011,22 @@
     }
    }
   ],
+  "fix-a-phone": [
+   {
+    "id": "1585326275269281118",
+    "waktu": "2026-12-23T16:00:37.962Z",
+    "url": "https://www.roblox.com/events/2934336254015308341",
+    "jenis": "update",
+    "judul": {
+     "id": "Mekanik Phone Salesperson dan offline rewards",
+     "en": "Phone Salesperson mechanic and offline rewards"
+    },
+    "isi": {
+     "id": "Mencakup offline rewards, mekanik untuk menaikkan level karyawan, dan penyempurnaan mekanik \"Phone Salesperson\".",
+     "en": "Includes offline rewards, a mechanic for leveling up employees, and refinements to the \"Phone Salesperson\" mechanic."
+    }
+   }
+  ],
   "flag-football": [
    {
     "id": "1581777937651613753",
@@ -2962,6 +2992,20 @@
    }
   ],
   "military-tycoon": [
+   {
+    "id": "1585326327216167053",
+    "waktu": "2026-12-23T16:00:50.347Z",
+    "url": "https://www.roblox.com/events/8770062601781642002",
+    "jenis": "update",
+    "judul": {
+     "id": "CL-1201 Flying Fortress hadir di Golden Crate",
+     "en": "CL-1201 Flying Fortress arrives in the Golden Crate"
+    },
+    "isi": {
+     "id": "Pesawat terbesar di Military Tycoon ini bisa didapat dari Golden Crate.",
+     "en": "The biggest aircraft in Military Tycoon can be found in the Golden Crate."
+    }
+   },
    {
     "id": "1584616650979499955",
     "waktu": "2026-12-21T17:00:50.347Z",
@@ -4658,6 +4702,22 @@
     }
    }
   ],
+  "sorcerer-tower-defense": [
+   {
+    "id": "1585326201256834884",
+    "waktu": "2026-12-23T16:00:20.316Z",
+    "url": "https://www.roblox.com/events/8163434431774851723",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: Evil Santa Geto dan Christmas Mode",
+     "en": "Christmas Update: Evil Santa Geto and Christmas Mode"
+    },
+    "isi": {
+     "id": "Unit baru: Evil Santa Geto, Stars Sorcerer (North Star), Snowman Sorcerer, dan Gift Factory. Unique Christmas Mode tanpa path meminta pemain mempertahankan 4 base, dengan boss tiap 5 wave dan power-up unik.",
+     "en": "New units: Evil Santa Geto, Stars Sorcerer (North Star), Snowman Sorcerer, and Gift Factory. The Unique Christmas Mode has no path, with 4 bases to defend, bosses every 5 waves, and unique power-ups."
+    }
+   }
+  ],
   "southwest-florida": [
    {
     "id": "1584337228032205948",
@@ -4823,6 +4883,21 @@
    }
   ],
   "strongman-simulator": [
+   {
+    "id": "1585284627625555318",
+    "waktu": "2026-12-23T13:15:08.390Z",
+    "url": "https://www.roblox.com/events/4891932926601724589",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "3 OP LIMITED PETS baru hadir terbatas",
+     "en": "3 new OP LIMITED PETS available for a limited time"
+    },
+    "isi": {
+     "id": "OP DRAGON, OP DJ, dan OP GRAFFITI NINJA tersedia hanya sampai 27 Desember.",
+     "en": "OP DRAGON, OP DJ, and OP GRAFFITI NINJA are available only until 27 December."
+    }
+   },
    {
     "id": "1581969482644079868",
     "waktu": "2026-12-14T09:41:56.234Z",
@@ -6599,7 +6674,13 @@
   "1585303673846886118": "94b085545c1e",
   "1585311738671336124": "cca5b21916a5",
   "1585322466660585485": "9b15d95543a0",
-  "1585322290353016832": "4f5a5cabeda1"
+  "1585322290353016832": "4f5a5cabeda1",
+  "1583906892999951590": "60013a5346ed",
+  "1585326201256834884": "8440421cad60",
+  "1585284627625555318": "16988e352ebf",
+  "1585326327216167053": "dbfbcfdc9850",
+  "1585326211955976864": "a215b1563c1f",
+  "1585326275269281118": "2114a5830671"
  },
  "ditahan": []
 }
