@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:06:25.727Z",
+ "updatedAt": "2026-12-23T00:11:50.728Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3279,6 +3279,20 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1585083039409504310",
+    "waktu": "2026-12-22T23:53:50.478Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585082974246805676",
+    "jenis": "update",
+    "judul": {
+     "id": "Update v7.8.5: Clan Boss, Dragon Slayer, dan perbaikan bug",
+     "en": "Update v7.8.5: Clan Boss, Dragon Slayer and bug fixes"
+    },
+    "isi": {
+     "id": "Di Clan Boss, Ult Batteries kini jatuh pada detik ke-50 dan batas damage per run naik dari 100M ke 200M. Dragon Slayer tidak bisa terluka saat Dragon Thrust dan selama 1 detik setelah mendarat dari Dragonfall.",
+     "en": "In Clan Boss, Ult Batteries now drop 50 seconds into the fight and the damage cap per run rises from 100M to 200M. Dragon Slayer can't be hurt during Dragon Thrust or for 1 second after landing from Dragonfall."
+    }
+   },
+   {
     "id": "1584732213998657608",
     "waktu": "2026-12-22T00:39:40.360Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1584732120222269532",
@@ -5964,7 +5978,8 @@
   "1583695440849977390": "e729b6f8e017",
   "1585039397446321119": "3196418977d3",
   "1583559606653797476": "ed5b20c3c674",
-  "1583891819426002582": "ae4a1765dd04"
+  "1583891819426002582": "ae4a1765dd04",
+  "1585083039409504310": "1e2a2d2218bf"
  },
  "ditahan": []
 }
