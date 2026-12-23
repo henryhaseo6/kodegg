@@ -2,7 +2,8 @@
 // #tier-list Discord resminya (screenshot 18 Des 2026, lalu teks lengkapnya disalin pemilik situs
 // 19 Des 2026), deskripsi resmi & API Roblox. Nama unit, item, mode, dan angka verbatim; kalau sebuah
 // angka berubah di update berikutnya, yang dipakai yang TERBARU. Gambar tier list milik developer:
-// ditulis ulang sebagai teks, tak diunggah. Tak ada yang diuji di dalam game.
+// ditulis ulang sebagai teks, tak diunggah. Tiga gambar cara menukar dan tabel hadiah gratis: screenshot
+// pemilik situs dari dalam game, 23 Des 2026 (dipotong supaya nama pemain di chat tak ikut).
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -16,7 +17,7 @@ export default {
       en: "The official tier list, summon prices, pity, raid drop rates and auction rules for Anime Pixel Legends.",
     },
   },
-  diperbarui: "2026-12-19T16:10:00Z",
+  diperbarui: "2026-12-23T17:36:00Z",
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
@@ -59,6 +60,15 @@ export default {
     ],
   },
   angka: [
+    {
+      judul: { id: "Hadiah gratis tanpa kode", en: "Free rewards without a code" },
+      ket: { id: "Semuanya ada di menu REWARDS, tab DAILY. Dicatat dari layar gamenya, 23 Desember 2026.", en: "All of it is in the REWARDS menu, on the DAILY tab. Taken from the game screen on 23 December 2026." },
+      baris: [
+        { nama: { id: "Login harian", en: "Daily login" }, id: "Hari 1: 500 Gems. Hari 2: 1 Pet Egg. Hari 3: 2.000 Gems. Hari 4: 5 Pet Eggs. Hari 5: 1 Beast Egg.", en: "Day 1: 500 Gems. Day 2: 1 Pet Egg. Day 3: 2,000 Gems. Day 4: 5 Pet Eggs. Day 5: 1 Beast Egg." },
+        { nama: { id: "Kalau bolong sehari", en: "If you miss a day" }, id: "Hitungannya mulai lagi dari hari 1. Hari berganti pukul 07.00 WIB.", en: "The streak starts over from day 1. The day changes at 00:00 UTC." },
+        { nama: { id: "Gabung grup", en: "Joining the group" }, id: "Gabung grup Roblox FAIRSGAMES dari halaman gamenya, lalu tekan CLAIM untuk 900 Super Gems.", en: "Join the FAIRSGAMES group on Roblox from the game's page, then press CLAIM for 900 Super Gems." },
+      ],
+    },
     {
       judul: { id: "Harga summon dan pity", en: "Summon prices and pity" },
       ket: { id: "Angka terbaru yang disebut developer. Gold dan Diamond Summon turun harga pada 4 Desember.", en: "The latest numbers given by the developer. Gold and Diamond Summons got cheaper on 4 December." },
@@ -267,5 +277,9 @@ export default {
       en: ["Dangerous trade links", "Accounts get stolen through fake trade links. Opening one does no harm yet, but never enter account details there. The developer does not restore items from a compromised account."],
     },
   ],
-  gambar: [],
+  gambar: [
+    { src: "/assets/catatan/anime-pixel-legends/rewards.webp", w: 780, h: 440, id: "1. Tombol REWARDS ada di bagian atas layar, di sebelah kanan papan WAVE.", en: "1. The REWARDS button is at the top of the screen, to the right of the WAVE panel." },
+    { src: "/assets/catatan/anime-pixel-legends/tab-codes.webp", w: 780, h: 440, id: "2. Di menu Rewards, CODES adalah tab paling kanan.", en: "2. In the Rewards menu, CODES is the last tab on the right." },
+    { src: "/assets/catatan/anime-pixel-legends/kolom-kode.webp", w: 780, h: 440, id: "3. Isi kodenya di kolom ini, lalu tekan REDEEM. Tulisan KODEGG di gambar cuma contoh, bukan kode.", en: "3. Enter the code in this box, then press REDEEM. KODEGG in the picture is only an example, not a code." },
+  ],
 };

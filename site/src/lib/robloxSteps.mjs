@@ -404,6 +404,23 @@ export const LANGKAH_MANUAL = {
       "Copy it EXACTLY — Roblox codes are case-sensitive",
     ],
   },
+  // Tiga screenshot dari dalam game, 23 Des 2026: tombol REWARDS, tab CODES, dan kolomnya ("Each code works once per account").
+  "anime-pixel-legends": {
+    id: [
+      "Jalankan Anime Pixel Legends di Roblox dan tunggu sampai masuk sepenuhnya",
+      "Ketuk tombol REWARDS (ikon kado) di bagian atas layar, di sebelah kanan papan WAVE",
+      "Pilih tab CODES, yang paling kanan di menu Rewards",
+      "Tempel kodenya di kolom di bawah tulisan \"GOT A CODE?\", lalu tekan REDEEM",
+      "Salin PERSIS. Tiap kode cuma bisa dipakai sekali per akun",
+    ],
+    en: [
+      "Launch Anime Pixel Legends on Roblox and wait until you are fully in-game",
+      "Tap the REWARDS button (gift icon) at the top of the screen, to the right of the WAVE panel",
+      "Select the CODES tab, the last one on the right in the Rewards menu",
+      "Paste the code into the box under \"GOT A CODE?\", then press REDEEM",
+      "Copy it EXACTLY. Each code works once per account",
+    ],
+  },
   // Kodenya tidak diketik: menu CODES memajang daftar kode dengan tombol REDEEM masing-masing (Roblox Den, 23 Des 2026).
   "anime-pixel-defense": {
     id: [

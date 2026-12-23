@@ -1,7 +1,7 @@
 // Kode aktif dari pengumuman Discord resmi (src/sources/discord-resmi.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, matiBersama, tungguRestart } from "../src/sources/discord-resmi.mjs";
+import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, hadiahBerlevel, matiBersama, tungguRestart } from "../src/sources/discord-resmi.mjs";
 import { mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -248,4 +248,16 @@ test("kode yang menunggu server di-restart ditandai, dan tandanya hilang sesudah
   assert.equal(tungguRestart("These codes will be available as soon as Update 5 goes live!"), "update");
   assert.equal(tungguRestart("SHUTDOWNAGAIN - 30 Spins"), null);
   assert.equal(tungguRestart("NEW CODES! Redeem them in-game! The servers restart every day."), null);
+});
+
+test("syarat level di baris kodenya tetap ikut di teks hadiah", () => {
+  const teks = "PIXELMAS - 50K gems, 15,000 ORE. LEVEL REQ: 25\nSNOWDAY - 500 gems";
+  assert.equal(hadiahBerlevel({ code: "PIXELMAS", reward: "50K gems + 15,000 ORE" }, teks), "50K gems + 15,000 ORE. LEVEL REQ: 25");
+  assert.equal(hadiahBerlevel({ code: "SNOWDAY", reward: "500 gems" }, teks), "500 gems");
+  assert.equal(hadiahBerlevel({ code: "PIXELMAS", reward: "50K gems. LEVEL REQ: 25" }, teks), "50K gems. LEVEL REQ: 25");
+  assert.equal(hadiahBerlevel({ code: "PIXELMAS", reward: null }, teks), null);
+  // "Max level raised" di pengumuman yang sama bukan syarat kode.
+  assert.equal(hadiahBerlevel({ code: "XMAS", reward: "Hat" }, "Redeem XMAS for a Hat! Max level raised to 2,500"), "Hat");
+  const feed = { pesan: [{ id: "1", waktu: new Date(Date.now() - 864e5).toISOString(), game: "anime-pixel-legends", platform: "roblox", server: "X", cuplikan: teks, kode: [{ code: "PIXELMAS", reward: "50K gems", endsAt: null }] }] };
+  assert.equal(kodeDiscord(feed, { platform: "roblox", manual: [] }).aktif.get("anime-pixel-legends")[0].reward, "50K gems. LEVEL REQ: 25");
 });
