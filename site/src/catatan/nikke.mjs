@@ -256,7 +256,7 @@ export default {
       "The NIKKE event schedule, when new codes appear, Recruit and Mileage rules, the level 160 wall, and Anomaly Interception.",
     ),
   },
-  diperbarui: "2026-12-22T20:39:44Z",
+  diperbarui: "2026-12-23T05:17:00Z",
   gambarAtas: { src: "/assets/catatan/nikke-atas.webp", besar: "/assets/catatan/nikke-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "SHIFT UP",
   ringkas: t(
@@ -288,6 +288,11 @@ export default {
       sampai: "2026-12-31T14:59:00Z",
       id: ["Banner Quiry: Blind Rudolph sampai 31 Desember", "Selesai pukul 21.59 WIB, 19 jam sesudah event ceritanya."],
       en: ["The Quiry: Blind Rudolph banner ends on 31 December", "It closes at 23:59 (UTC+9), 19 hours after the story event."],
+    },
+    {
+      sampai: "2027-01-03T14:59:00Z",
+      id: ["Voting Players' Choice Award sampai 3 Januari", "Pilih karya favoritmu di 4th Anniversary Global Creator Contest dan dapatkan Recruit Voucher. Selesai pukul 21.59 WIB. Tautan voting-nya ada di thread postingan X resmi NIKKE."],
+      en: ["Players' Choice Award voting ends on 3 January", "Vote for your favorite entries in the 4th Anniversary Global Creator Contest to get Recruit Vouchers. It closes at 23:59 (UTC+9). The voting link is in the thread of NIKKE's official X post."],
     },
     {
       sampai: "2027-01-04T19:59:00Z",
@@ -345,6 +350,7 @@ export default {
         { nama: "MECHA PATROL DRIFT", id: "Mini game, sampai 31 Desember, 02.59.", en: "Mini game, until 31 December, 04:59." },
         { nama: "Christmas Village Map", id: "Login 21 hari, sampai 31 Desember, 02.59.", en: "21-day login event, until 31 December, 04:59." },
         { nama: "COZY ROZY X-MAS", id: "Login 21 hari, sampai 5 Januari, 02.59.", en: "21-day login event, until 5 January, 04:59." },
+        { nama: "Players' Choice Award", id: "Voting berhadiah Recruit Voucher, sampai 3 Januari, 21.59.", en: "Vote for Recruit Vouchers, until 3 January, 23:59." },
         { nama: "NIKKE Creator Festival", id: "Untuk kreator, sampai 20 Januari, 21.59.", en: "For creators, until 20 January, 23:59." },
       ],
     },

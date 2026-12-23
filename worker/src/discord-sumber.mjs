@@ -190,7 +190,7 @@ export const SERVER_RESMI = [
   // Shinobi Origins (21 Des 2026): #official-links servernya menaut place 134359460940511 dan grup Roblox 175661976, sama
   // dengan game aslinya, dan undangan di artikel Beebom menuju server yang sama. Undangannya yang ditulis developer di
   // #announcements 19 Des, sekaligus peringatan bahwa ada server palsu yang meniru.
-  { guildId: "1572328438461890660", game: "shinobi-origins", platform: "roblox", server: "Shinobi Origins", invite: "https://discord.gg/uZg6PK24e" },
+  { guildId: "1572328438461890660", game: "shinobi-origins", platform: "roblox", server: "Shinobi Origins", invite: "https://discord.gg/shinobioriginsofc" },
   // Chop a Tree and Grow an Egg (21 Des 2026): #announcements menaut place 86473586185495 dan event Roblox
   // 7903856595881296500, dan event itu memang milik game ini di API Roblox. Undangannya dari artikel Beebom, guild-nya sama.
   { guildId: "1576877261209206834", game: "chop-a-tree-and-grow-an-egg", platform: "roblox", server: "Chop a Tree and Grow an Egg", invite: "https://discord.gg/JcaRBhhFWg" },

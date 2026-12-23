@@ -207,7 +207,7 @@ export default {
       en: "Road to Vostokoslavia tips, class stats, armor and Pierce, every boss, Tartarus rewards and campaign areas.",
     },
   },
-  diperbarui: "2026-12-22T16:55:00Z",
+  diperbarui: "2026-12-23T05:17:00Z",
   ringkas: {
     id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,6 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
     en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.6 million visits. Most of its codes give Medals and crates.",
@@ -220,8 +220,8 @@ export default {
     },
     {
       sampai: "2026-12-26T02:00:00Z",
-      id: ["Maps and Mayhem, 26 Desember 07.00 WIB", "Update berikutnya merombak map dan membuat ulang area. Verfall Cathedral juga kembali, dengan map yang dibangun ulang supaya tidak lag."],
-      en: ["Maps and Mayhem, 26 December 00:00 UTC", "The next update brings a map overhaul and remade areas. Verfall Cathedral returns too, rebuilt so it no longer lags."],
+      id: ["Maps and Mayhem, 26 Desember 07.00 WIB", "Update berikutnya merombak map dan membuat ulang area. Verfall Cathedral juga kembali, dengan map yang dibangun ulang supaya tidak lag. Kalau pendaftar event-nya di Discord mencapai 1.500, developer akan membagikan kode."],
+      en: ["Maps and Mayhem, 26 December 00:00 UTC", "The next update brings a map overhaul and remade areas. Verfall Cathedral returns too, rebuilt so it no longer lags. If the Discord event reaches 1,500 sign-ups, the developer will give codes away."],
     },
     {
       sampai: "2027-01-01T21:43:00Z",
@@ -441,8 +441,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["VERFALLOPENTEST cuma untuk 300 orang pertama", "Kode ini membuka story mode supaya kamu bisa membuat lobby di open playtest Verfall 2.0, yang dimulai 22 Desember pukul 22.00 WIB. Kemungkinan jatahnya sudah habis. Untuk masuk ke lobby orang lain, kamu tidak perlu kode."],
-      en: ["VERFALLOPENTEST is only for the first 300 people", "It unlocks story mode so you can host a lobby in the Verfall 2.0 open playtest, which started on 22 December at 15:00 UTC. The 300 uses are probably gone. You do not need a code to join someone else's lobby."],
+      id: ["VERFALLOPENTEST cuma untuk 300 orang pertama", "Kode ini membuka story mode supaya kamu bisa membuat lobby di open playtest Verfall 2.0, yang dimulai 22 Desember pukul 22.00 WIB. Kemungkinan jatahnya sudah habis. Untuk masuk ke lobby orang lain, kamu tidak perlu kode. Playtest-nya dibuka sampai sekitar 23 Desember pukul 23.05 WIB."],
+      en: ["VERFALLOPENTEST is only for the first 300 people", "It unlocks story mode so you can host a lobby in the Verfall 2.0 open playtest, which started on 22 December at 15:00 UTC. The 300 uses are probably gone. You do not need a code to join someone else's lobby. The playtest stays open until about 16:05 UTC on 23 December."],
     },
     {
       soal: "kode",
@@ -473,6 +473,11 @@ export default {
       soal: "update",
       id: ["Update datang Sabtu pagi waktu Indonesia", "Sejak akhir Agustus 2026, hampir semuanya dijadwalkan Sabtu pukul 06.00 atau 07.00 WIB. Cuma Lost Pages yang keluar hari Senin."],
       en: ["Updates arrive late on Friday, UTC", "Since late August 2026, almost every one has been scheduled for 23:00 UTC on Friday or 00:00 UTC on Saturday. Only Lost Pages came out on a Monday."],
+    },
+    {
+      soal: "update",
+      id: ["Warbond berikutnya sudah bisa dilihat di toko", "Pratinjaunya dibuka 23 Desember. Developer juga memastikan senjata Flamethrower akan hadir di Trench Decay."],
+      en: ["The next Warbond can be previewed in the store", "The preview opened on 23 December. The developer also confirmed that Flamethrower weapons are coming to Trench Decay."],
     },
     {
       id: ["Nyalakan Aim Assist dan Auto Shoot kalau main di HP", "Keduanya ada di Preferences Menu, bersama FOV, Brightness, Sensitivity, dan Gamma. Daftar kontrolnya juga di menu itu."],
