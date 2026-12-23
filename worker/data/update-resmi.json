@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:57:51.114Z",
+ "updatedAt": "2026-12-23T17:06:51.936Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -66,6 +66,21 @@
    }
   ],
   "1-gun-forge": [
+   {
+    "id": "1585341215540173050",
+    "waktu": "2026-12-23T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/6256974142644552242",
+    "jenis": "event",
+    "sampai": "2026-12-23",
+    "judul": {
+     "id": "ADMIN ABUSE dengan ADMIN WORLD BOSS dan ADMIN DUNGEON",
+     "en": "ADMIN ABUSE with ADMIN WORLD BOSS and ADMIN DUNGEON"
+    },
+    "isi": {
+     "id": "Event ADMIN ABUSE menghadirkan ADMIN WORLD BOSS, ADMIN DUNGEON, OP ADMIN RUNES + ORE, ADMIN WEAPONS, AWAKEN SHARDS, dan hadiah gratis.",
+     "en": "The ADMIN ABUSE event features an ADMIN WORLD BOSS, ADMIN DUNGEON, OP ADMIN RUNES + ORE, ADMIN WEAPONS, AWAKEN SHARDS, and free prizes."
+    }
+   },
    {
     "id": "1583891664077264145",
     "waktu": "2026-12-19T17:00:00.000Z",
@@ -5909,27 +5924,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1585335080686562119",
-   "waktu": "2026-12-23T16:35:37.337Z",
-   "game": "car-crushers-2",
-   "platform": "roblox",
-   "server": "Car Crushers 2 (event Roblox)",
-   "url": "https://www.roblox.com/events/8005824803743335184",
-   "situs": true,
-   "event": true,
-   "cuplikan": "Christmas Part 2 🎁 Use code 'GIFTHUNT2026' - Added 4 new Vehicles + 1 New Gift Car - Added a new max Tier 4 vehicle with functional arm movement and shreddder - Added a Christmas Part 2 event server with 3 stages of activities (Including Target Attack & Santa's gift rain) - Added a new destruction ",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "GIFTHUNT2026",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -6784,7 +6779,11 @@
   "1585337537164214423": "9b15d95543a0",
   "1585337483338588301": "693e4f0fed51",
   "1585335080686562119": "3451f12872a1",
-  "1585333721148481049": "18626689a7f5"
+  "1585333721148481049": "18626689a7f5",
+  "1585341365330742184": "8f049dfacb0d",
+  "1585341255435941594": "891fa135dfcc",
+  "1585341215540173050": "4d38e981dc50",
+  "1585341482787807243": "a7acf4c62598"
  },
  "ditahan": []
 }

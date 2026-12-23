@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:52:27.887Z",
+ "updatedAt": "2026-12-23T17:01:20.450Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,7 +29,7 @@
   "1583710403215630387": "1585224770088341505",
   "1583839939781599292": "1585327654964564121",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585337595276296374",
+  "1584114733475438642": "1585341482787807243",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
   "1584636479571886150": "1585250758947774576",
@@ -11756,7 +11756,7 @@
    "kandidat": [
     {
      "kode": "HellsParadise",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "HolyGrades",
@@ -11764,7 +11764,7 @@
     },
     {
      "kode": "FallenAngel",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "LotusGifts",
@@ -11772,7 +11772,7 @@
     },
     {
      "kode": "DragonWish",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "UPDATE6",
@@ -12091,6 +12091,27 @@
    "kandidat": [],
    "cuplikan": "<@&1511906922201350186> Great news! I have seen your polls and have decided to release this update early, today <t:1798070400:f> ! This is so we can all enjoy Christmas and the holidays *(I need a break)*! I hope you join in! It is story rich and super fun! I have codes for the l",
    "dihapus": true
+  },
+  {
+   "id": "1585341482787807243",
+   "waktu": "2026-12-23T16:57:26.849Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1585340573177348360",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "ADVENT24",
+     "reward": "2O Mins cash",
+     "endsAt": "2026-12-29T18:30:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "New code **ADVENT24** - 2O Mins cash | expire on: <t:1798569000:s> @everyone",
+   "ai": true
   }
  ]
 }

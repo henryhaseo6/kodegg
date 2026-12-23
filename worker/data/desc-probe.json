@@ -8238,7 +8238,7 @@
   "snowball": {
    "tulis": "Snowball",
    "pertama": 1794009960515,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-23"
   },
   "frozen": {
    "tulis": "frozen",
@@ -16918,7 +16918,7 @@
   "crusher": {
    "tulis": "crusher",
    "pertama": 1795277200599,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-23"
   },
   "mayday": {
    "tulis": "MAYDAY",
@@ -16953,6 +16953,31 @@
   "xmaspart1": {
    "tulis": "XMASPART1",
    "pertama": 1797091569361,
+   "terakhir": "2026-12-23"
+  },
+  "functional": {
+   "tulis": "functional",
+   "pertama": 1798045568674,
+   "terakhir": "2026-12-23"
+  },
+  "tunnel": {
+   "tulis": "Tunnel",
+   "pertama": 1798045568674,
+   "terakhir": "2026-12-23"
+  },
+  "forcefield": {
+   "tulis": "Forcefield",
+   "pertama": 1798045568674,
+   "terakhir": "2026-12-23"
+  },
+  "gifthunt2026": {
+   "tulis": "GIFTHUNT2026",
+   "pertama": 1798045568674,
+   "terakhir": "2026-12-23"
+  },
+  "desc": {
+   "tulis": "desc",
+   "pertama": 1798045568674,
    "terakhir": "2026-12-23"
   }
  },
@@ -21047,7 +21072,7 @@
   "eggman": {
    "tulis": "EGGMAN",
    "pertama": 1785996161549,
-   "terakhir": "2026-12-18",
+   "terakhir": "2026-12-23",
    "n": 1,
    "awal": true
   },
@@ -21175,7 +21200,7 @@
   "tickets": {
    "tulis": "Tickets",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-18",
+   "terakhir": "2026-12-23",
    "awal": true
   },
   "marine": {
@@ -21295,7 +21320,7 @@
   "tails": {
    "tulis": "Tails",
    "pertama": 1786810019943,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-23"
   },
   "zebra": {
    "tulis": "Zebra",
@@ -21911,6 +21936,21 @@
   "cyclone": {
    "tulis": "Cyclone",
    "pertama": 1797639162978,
+   "terakhir": "2026-12-23"
+  },
+  "crisis": {
+   "tulis": "CRISIS",
+   "pertama": 1798045568674,
+   "terakhir": "2026-12-23"
+  },
+  "emeralds": {
+   "tulis": "Emeralds",
+   "pertama": 1798045568674,
+   "terakhir": "2026-12-23"
+  },
+  "hedgehog": {
+   "tulis": "Hedgehog",
+   "pertama": 1798045568674,
    "terakhir": "2026-12-23"
   }
  },
@@ -25876,7 +25916,7 @@
   "location": {
    "tulis": "Location",
    "pertama": 1795352757828,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-23"
   }
  },
  "wheelie-district": {
@@ -26158,7 +26198,7 @@
   "location": {
    "tulis": "Location",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-18",
+   "terakhir": "2026-12-23",
    "awal": true
   },
   "icons": {
@@ -29044,7 +29084,7 @@
   "location": {
    "tulis": "location",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-18",
+   "terakhir": "2026-12-23",
    "awal": true
   },
   "intertwined": {
@@ -47933,6 +47973,11 @@
   "griffin": {
    "tulis": "Griffin",
    "pertama": 1797689356313,
+   "terakhir": "2026-12-23"
+  },
+  "silver": {
+   "tulis": "Silver",
+   "pertama": 1798045568674,
    "terakhir": "2026-12-23"
   }
  },
@@ -101455,7 +101500,7 @@
   "silver": {
    "tulis": "Silver",
    "pertama": 1794575167954,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-23"
   },
   "stones": {
    "tulis": "Stones",
@@ -104461,6 +104506,11 @@
   "woods": {
    "tulis": "Woods",
    "pertama": 1797610165712,
+   "terakhir": "2026-12-23"
+  },
+  "snowball": {
+   "tulis": "Snowball",
+   "pertama": 1798045568674,
    "terakhir": "2026-12-23"
   }
  },
@@ -108902,7 +108952,7 @@
   "snowball": {
    "tulis": "snowball",
    "pertama": 1796342847972,
-   "terakhir": "2026-12-18"
+   "terakhir": "2026-12-23"
   },
   "off-road": {
    "tulis": "off-road",
@@ -110287,7 +110337,7 @@
   "silver": {
    "tulis": "Silver",
    "pertama": 1795701972868,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-23"
   },
   "freeplay": {
    "tulis": "Freeplay",
