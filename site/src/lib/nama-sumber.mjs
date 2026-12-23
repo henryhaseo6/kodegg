@@ -10,7 +10,7 @@ const EN = {
 };
 
 // Nama diri yang kuncinya bukan ejaan aslinya.
-const TAMPIL = { whiteoutredeem: "Whiteout Redeem" };
+const TAMPIL = { whiteoutredeem: "Whiteout Redeem", kingshotredeem: "Kingshot Redeem" };
 
 const EVENT = /^https:\/\/www\.roblox\.com\/events\/\d+/;
 /** Pengumuman developer yang tautannya event Roblox (19 Des 2026): jalurnya sama dengan pengumuman

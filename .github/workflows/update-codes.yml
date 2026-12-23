@@ -182,7 +182,7 @@ jobs:
           # Kosong = 7. Kode tanpa tanggal rilis tak terpengaruh.
           NEW_MAX_AGE_DAYS: ${{ vars.NEW_MAX_AGE_DAYS }}
         run: |
-          # Satu-satunya tempat yang boleh membuka whiteoutredeem.com (paling banyak sekali sejam, syarat izinnya).
+          # Satu-satunya tempat yang boleh membuka whiteoutredeem.com dan kingshotredeem.com (masing-masing paling banyak sekali sejam, syarat izinnya).
           BACA_WHITEOUTREDEEM=1 node worker/fetch-codes.mjs || echo "codes gagal, lanjut"
           node worker/fetch-events.mjs || echo "events gagal, lanjut"
           node worker/fetch-news.mjs || echo "news gagal, lanjut"
