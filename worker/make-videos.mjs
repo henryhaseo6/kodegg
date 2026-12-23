@@ -937,6 +937,7 @@ const ketKode = (c) => ({
   ...(c.kuota ? { kuota: c.kuota } : {}),
   ...(c.kuotaJumlah ? { kuotaJumlah: c.kuotaJumlah } : {}),
   ...(c.kuotaSegera ? { kuotaSegera: true } : {}),
+  ...(c.tungguRestart ? { tungguRestart: c.tungguRestart } : {}),
 });
 
 // Urutan & pemilihan kodenya di video/urutan-kode.mjs.

@@ -29,6 +29,26 @@ export function tglUTC(iso, { pendek = false } = {}) {
   return `${BULAN_EN[d.getUTCMonth()]} ${d.getUTCDate()}${pendek ? "" : `, ${d.getUTCFullYear()}`}, ${jam} UTC`;
 }
 
+// Kode yang diumumkan sebelum server gamenya di-restart atau update-nya masuk (`tungguRestart`,
+// src/sources/discord-resmi.mjs). Ditulis sebagai syarat, bukan "belum aktif": video ditonton
+// berbulan-bulan, dan kalimat ini tetap benar sesudah server-nya di-restart.
+const TUNGGU = {
+  restart: ["Berlaku sesudah server di-restart", "Works after the server restart", "Sesudah restart"],
+  update: ["Berlaku sesudah update masuk", "Works once the update is live", "Sesudah update"],
+};
+const tunggu = (c, i) => TUNGGU[c?.tungguRestart]?.[i] ?? null;
+
+/** Satu kalimat penjelas untuk deskripsi video, atau null bila tak ada kode yang menunggu. */
+export function penjelasanTunggu(codes, bahasa = "id") {
+  const jenis = ["restart", "update"].filter((j) => (codes ?? []).some((c) => c.tungguRestart === j));
+  if (!jenis.length) return null;
+  const i = bahasa === "en" ? 1 : 0;
+  const tanda = jenis.map((j) => `"${TUNGGU[j][i]}"`).join(i ? " or " : " atau ");
+  return i
+    ? `Codes marked ${tanda} were announced before they could be redeemed. If one is rejected, leave the game and join another server.`
+    : `Kode bertanda ${tanda} diumumkan sebelum bisa ditukar. Kalau ditolak, keluar dari game lalu masuk ke server lain.`;
+}
+
 function catatanEN(c, now, ringkas) {
   const t = Date.parse(c.endsAt ?? "");
   const exp = t && t > now ? tglUTC(c.endsAt) : null;
@@ -36,6 +56,8 @@ function catatanEN(c, now, ringkas) {
     ? c.kuotaJumlah ? `Limit ${angkaEN(c.kuotaJumlah)}` : c.kuotaSegera ? "Expires soon" : "Limited"
     : null;
   if (ringkas) return [kuota, exp ? `Exp. ${tglUTC(c.endsAt, { pendek: true }).replace(/,.*$/, "")}` : null].filter(Boolean).join(" · ") || null;
+  const syarat = tunggu(c, 1);
+  if (syarat) return [syarat, kuota, exp ? `Exp. ${tglUTC(c.endsAt, { pendek: true })}` : null].filter(Boolean).join(" · ");
   if (kuota && exp) return `${kuota} · Exp. ${tglUTC(c.endsAt, { pendek: true })}`;
   if (kuota) return c.kuotaSegera && !c.kuotaJumlah ? `${kuota} · redeem fast` : `${kuota} · first come, first served`;
   return exp ? `Exp. ${exp}` : null;
@@ -48,8 +70,9 @@ const tglRingkas = (iso) => (tglWIB(iso, { pendek: true }) ?? "").replace(/,.*$/
  * Keterangan satu kode: kuota dan/atau masa berlaku yang MASIH di depan `now`.
  * null bila tak ada. Dua-duanya → versi ringkas supaya muat di satu baris kartu.
  * `ringkas` (layar rekap penutup): "Kuota 100.000 · Exp. 20 Des", tanpa jam.
+ * `sempit` (kartu video tegak): syarat restart/update versi pendek, tanggal tanpa jam.
  */
-export function catatanKode(c, now = Date.now(), { ringkas = false, bahasa = "id" } = {}) {
+export function catatanKode(c, now = Date.now(), { ringkas = false, sempit = false, bahasa = "id" } = {}) {
   if (!c) return null;
   if (bahasa === "en") return catatanEN(c, now, ringkas);
   const t = Date.parse(c.endsAt ?? "");
@@ -58,6 +81,9 @@ export function catatanKode(c, now = Date.now(), { ringkas = false, bahasa = "id
     ? c.kuotaJumlah ? `Kuota ${angkaID(c.kuotaJumlah)}` : c.kuotaSegera ? "Segera expired" : "Kuota terbatas"
     : null;
   if (ringkas) return [kuota, exp ? `Exp. ${tglRingkas(c.endsAt)}` : null].filter(Boolean).join(" · ") || null;
+  const syarat = tunggu(c, sempit ? 2 : 0);
+  if (syarat && sempit) return [syarat, exp ? `Exp. ${tglRingkas(c.endsAt)}` : kuota].filter(Boolean).join(" · ");
+  if (syarat) return [syarat, kuota, exp ? `Exp. ${tglWIB(c.endsAt, { pendek: true })}` : null].filter(Boolean).join(" · ");
   if (kuota && exp) return `${kuota} · Exp. ${tglWIB(c.endsAt, { pendek: true })}`;
   if (kuota) return c.kuotaSegera && !c.kuotaJumlah ? `${kuota} · cepat redeem` : `${kuota} · siapa cepat dia dapat`;
   return exp ? `Exp. ${exp}` : null;

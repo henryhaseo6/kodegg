@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "../video/kode-discord.mjs";
-import { catatanKode } from "../video/catatan-kode.mjs";
+import { catatanKode, penjelasanTunggu } from "../video/catatan-kode.mjs";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
 import { infoKuota } from "../src/discord-kode.mjs";
 import { buildMetadata } from "../video/metadata.mjs";
@@ -87,4 +87,28 @@ test("kode baru MOBILE (new-codes.json tanpa endsAt) mewarisi masa berlaku & kuo
   assert.deepEqual(baru.map((c) => catatanKode(c, now, { bahasa: "en" })), ["Exp. Jan 17, 2027, 14:59 UTC", "Exp. Dec 31, 2026, 23:59 UTC", null]);
   assert.equal(catatanKode(baru[0], now), "Exp. 17 Jan 2027, 21:59 WIB");
   assert.equal(infoDariAktif(aktif).get("ba:kuota26").kuota, 2);
+});
+
+test("kode yang diumumkan sebelum server di-restart membawa syaratnya ke kartu & deskripsi — Steal an Anime Pack Update 6, 23 Des 2026", () => {
+  const t0 = Date.parse("2026-12-23T13:08:00Z");
+  const feed = { pesan: [
+    pesan("sap", "2026-12-23T12:55:58Z", ["UPDATE6"], { cuplikan: "UPDATE 6 CODES. Available as soon as the servers restart!" }),
+    pesan("sap", "2026-12-20T13:32:00Z", ["SorrySaap"], { cuplikan: "Sorry for the bugs" }),
+  ] };
+  feed.pesan[0].kode[0].endsAt = "2026-12-30T12:55:58Z";
+  const baru = kodeDiscordUntukVideo(feed, { now: t0, manual: [] }).get("sap");
+  assert.deepEqual(baru.map((c) => [c.code, c.tungguRestart]), [["UPDATE6", "restart"]]);
+  const info = infoKodeDiscord(feed, { now: t0, manual: [] });
+  const [a, b] = perkayaKeterangan([{ game: "sap", code: "UPDATE6" }, { game: "sap", code: "SorrySaap" }], info);
+  assert.equal(a.tungguRestart, "restart");
+  assert.equal(b.tungguRestart, undefined);
+  assert.equal(catatanKode(a, t0), "Berlaku sesudah server di-restart · Exp. 30 Des, 19:55 WIB");
+  assert.equal(catatanKode(a, t0, { bahasa: "en" }), "Works after the server restart · Exp. Dec 30, 12:55 UTC");
+  assert.equal(catatanKode(a, t0, { sempit: true }), "Sesudah restart · Exp. 30 Des");
+  assert.equal(catatanKode({ tungguRestart: "update" }, t0), "Berlaku sesudah update masuk");
+  assert.equal(penjelasanTunggu([b]), null);
+  const meta = (codes, bahasa) => buildMetadata({ name: "Steal an Anime Pack", platform: "ROBLOX", slug: "steal-an-anime-pack", codes, activeCount: codes.length, now: new Date(t0), bahasa }).description;
+  assert.match(meta([a, b]), /UPDATE6 \(Berlaku sesudah server di-restart · Exp\. 30 Des, 19:55 WIB\)[\s\S]*Kode bertanda "Berlaku sesudah server di-restart" diumumkan sebelum bisa ditukar/);
+  assert.match(meta([a, b], "en"), /UPDATE6 \(Works after the server restart[\s\S]*Codes marked "Works after the server restart"/);
+  assert.doesNotMatch(meta([b]), /diumumkan sebelum/);
 });

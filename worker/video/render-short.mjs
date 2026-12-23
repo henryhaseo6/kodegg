@@ -195,7 +195,7 @@ export async function renderShort({ game, codes, iconPath, activeCount, moreCoun
         const rwFull = c.reward || "Reward in-game";
         // Keterangan kuota / masa berlaku (catatan-kode.mjs) menyambung sesudah
         // hadiah, warna peringatan; hadiah yang dipotong lebih dulu.
-        const cat = catatanKode(c, fetchedAt ? new Date(fetchedAt).getTime() : Date.now());
+        const cat = catatanKode(c, fetchedAt ? new Date(fetchedAt).getTime() : Date.now(), { sempit: true });
         ctx.font = "700 26px Grotesk"; const catW = cat ? ctx.measureText(` · ${cat}`).width : 0;
         ctx.font = "700 30px Grotesk, Emoji"; ctx.fillStyle = C.muted;
         const rwMax = w - 130 - (badgeW ? badgeW + 30 : 0) - catW;

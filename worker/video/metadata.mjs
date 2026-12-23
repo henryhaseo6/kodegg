@@ -1,6 +1,6 @@
 // Metadata YouTube otomatis (judul/deskripsi/tag SEO) dari data game + kode.
 import { ROBLOX_PLAYLIST_NAMA } from "../src/roblox-games.mjs";
-import { catatanKode } from "./catatan-kode.mjs";
+import { catatanKode, penjelasanTunggu } from "./catatan-kode.mjs";
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const SITE = "https://kodegg.com";
 
@@ -71,6 +71,7 @@ function metaID({ name, platform, slug, codes, activeCount, allMode = false, isP
   // Sisa kode yang tak muat di deskripsi — disebut angkanya supaya penonton tahu
   // daftarnya jauh lebih panjang, bukan cuma segini.
   const sisa = Math.max(0, (activeCount || 0) - dipakai.length);
+  const barisTunggu = penjelasanTunggu(dipakai);
   const barisSisa = sisa > 0 ? `\n➕ ${sisa} kode aktif lainnya ada di kodegg.com\n` : "";
   const description =
     // "semua terverifikasi" dulu dicetak TANPA SYARAT, padahal daftar yang
@@ -83,6 +84,7 @@ function metaID({ name, platform, slug, codes, activeCount, allMode = false, isP
     `${allMode ? `Semua kode redeem ${name} yang masih aktif ${my}!` : `Kode redeem ${name} terbaru & aktif ${my}!`} ${activeCount} kode aktif${dipakai.every((c) => c.verified) ? ", semua terverifikasi" : ""}.\n` +
     `🕒 Update terakhir: ${w.d} ${w.mon} ${w.y}, ${w.hm} WIB\n\n` +
     `🎁 KODE:\n${codeLines}\n${barisSisa}\n` +
+    (barisTunggu ? `⚠️ ${barisTunggu}\n\n` : "") +
     // SYARAT redeem (mis. RIVALS wajib follow developer-nya dulu). Ditaruh
     // SEBELUM tautan: kalau syaratnya tak dipenuhi, kode yang benar & masih
     // aktif pun ditolak game — penonton yang cuma menyalin kode dari video akan
@@ -199,11 +201,13 @@ function metaEN({ name, platform, slug, codes, activeCount, allMode = false, isP
   const dipakai = codes.slice(0, 8);
   const nowMs = now?.getTime?.() ?? (Date.parse(now ?? "") || Date.now());
   const codeLines = dipakai.map((c) => { const cat = catatanKode(c, nowMs, { bahasa: "en" }); return `• ${c.isNew ? "[NEW] " : ""}${c.code}${c.reward ? ` — ${c.reward}` : ""}${cat ? ` (${cat})` : ""}`; }).join("\n");
+  const tungguEN = penjelasanTunggu(dipakai, "en");
   const sisa = Math.max(0, (activeCount || 0) - dipakai.length);
   const description =
     `${allMode ? `All active ${name} codes for ${my}!` : `New ${name} codes for ${my}!`} ${activeCount} active code${activeCount === 1 ? "" : "s"}${dipakai.every((c) => c.verified) ? ", all verified" : ""}.\n` +
     `🕒 Last updated: ${w.monEn} ${w.d}, ${w.y}, ${w.hm.replace(".", ":")} WIB (UTC+7)\n\n` +
     `🎁 CODES:\n${codeLines}\n${sisa > 0 ? `\n➕ ${sisa} more active code${sisa === 1 ? "" : "s"} on kodegg.com\n` : ""}\n` +
+    (tungguEN ? `⚠️ ${tungguEN}\n\n` : "") +
     (redeemNote?.en || redeemNote?.id
       ? `⚠️ ${redeemNote.kind === "catatan" ? "NOTE" : "REQUIREMENT"}: ${redeemNote.en ?? redeemNote.id}\n` +
         (redeemNote.links?.length ? redeemNote.links.map((l) => `   • ${l.label}: ${l.url}`).join("\n") + "\n" : "") +

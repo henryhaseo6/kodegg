@@ -39,6 +39,7 @@ function kodeVideo(c, resmi, tanggalMs) {
     ...(c.bulk ? { bulk: true } : {}),
     ...(c.srcNew === true ? { srcNew: true } : {}),
     ...(c.endsAt ? { endsAt: c.endsAt } : {}),
+    ...(c.tungguRestart ? { tungguRestart: c.tungguRestart } : {}),
   };
 }
 

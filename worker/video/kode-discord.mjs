@@ -23,6 +23,7 @@ const keterangan = (k) => ({
   ...(k.kuota ? { kuota: k.kuota } : {}),
   ...(k.kuotaJumlah ? { kuotaJumlah: k.kuotaJumlah } : {}),
   ...(k.kuotaSegera ? { kuotaSegera: true } : {}),
+  ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}),
 });
 
 /**
@@ -79,6 +80,7 @@ export function perkayaKeterangan(daftar, info, game = (c) => c.game) {
     const i = info.get(`${game(c)}:${String(c.code).toLowerCase()}`);
     if (!i) continue;
     if (!c.endsAt && i.endsAt) c.endsAt = i.endsAt;
+    if (i.tungguRestart) c.tungguRestart = i.tungguRestart;
     if (!c.kuota && i.kuota) Object.assign(c, { kuota: i.kuota, ...(i.kuotaJumlah ? { kuotaJumlah: i.kuotaJumlah } : {}), ...(i.kuotaSegera ? { kuotaSegera: true } : {}) });
   }
   return daftar;
