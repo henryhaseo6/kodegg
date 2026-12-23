@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:18:00.183Z",
+ "updatedAt": "2026-12-23T16:51:53.102Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4846,6 +4846,20 @@
   ],
   "steal-an-anime-pack": [
    {
+    "id": "1585337483338588301",
+    "waktu": "2026-12-23T15:58:04.669Z",
+    "url": "https://discord.com/channels/1563463451089571970/1563855180477374484/1585325632311525417",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan damage unit Zone",
+     "en": "Zone units damage fix"
+    },
+    "isi": {
+     "id": "Developer sedang memperbaiki damage unit terakhir di Zone.",
+     "en": "The developers are fixing the damage of the last Zone units."
+    }
+   },
+   {
     "id": "1585279700647813181",
     "waktu": "2026-12-23T12:55:13.914Z",
     "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1585279617630085192",
@@ -6715,7 +6729,9 @@
   "1585326211955976864": "a215b1563c1f",
   "1585326275269281118": "2114a5830671",
   "1585327654964564121": "f601e0ee72e4",
-  "1585282703833149215": "85195703eb3d"
+  "1585282703833149215": "85195703eb3d",
+  "1585337537164214423": "9b15d95543a0",
+  "1585337483338588301": "693e4f0fed51"
  },
  "ditahan": []
 }
