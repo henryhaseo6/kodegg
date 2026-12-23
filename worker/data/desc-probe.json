@@ -10345,7 +10345,7 @@
   "safety": {
    "tulis": "safety",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-23",
    "awal": true
   },
   "rates": {
@@ -37432,6 +37432,11 @@
    "tulis": "safety",
    "pertama": 1797879958763,
    "terakhir": "2026-12-21"
+  },
+  "cocoa": {
+   "tulis": "COCOA",
+   "pertama": 1798022753361,
+   "terakhir": "2026-12-23"
   }
  },
  "1-power-per-click": {
@@ -46021,7 +46026,7 @@
   "blizzard": {
    "tulis": "Blizzard",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-12",
+   "terakhir": "2026-12-23",
    "awal": true
   },
   "mammoth": {
@@ -71838,7 +71843,7 @@
   "safety": {
    "tulis": "safety",
    "pertama": 1787058406641,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-23"
   },
   "views": {
    "tulis": "views",
@@ -75846,7 +75851,7 @@
   "safety": {
    "tulis": "safety",
    "pertama": 1787841050167,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-23"
   },
   "airports": {
    "tulis": "airports",
@@ -95557,6 +95562,11 @@
    "tulis": "KRAMPUSNIGHT",
    "pertama": 1797693286858,
    "terakhir": "2026-12-23"
+  },
+  "blizzard": {
+   "tulis": "Blizzard",
+   "pertama": 1798022753361,
+   "terakhir": "2026-12-23"
   }
  },
  "wheelie-a-kukirin-escooter-simulator": {
@@ -102931,7 +102941,7 @@
   "blizzard": {
    "tulis": "Blizzard",
    "pertama": 1795885595442,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-23"
   },
   "advent": {
    "tulis": "ADVENT",
