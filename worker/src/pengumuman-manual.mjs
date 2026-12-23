@@ -140,6 +140,12 @@ export const PENGUMUMAN_MANUAL = [
     teks: "New codes: DESERT (2x cash), SANDSTORM (2x training) and 40KCCU (2 free GPU Crates)", kode: [{ code: "DESERT" }, { code: "SANDSTORM" }, { code: "40KCCU", reward: "2 GPU Crates" }] },
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-15T03:58:27Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1582245431809671180", dariTeks: true,
     teks: "Thank you for 80,000 players! Use code 80KCCU for a marble statue of your own avatar", kode: [{ code: "80KCCU", reward: "Marble statue of your own avatar" }] },
+  // My Avatar! — #codes (ekspor pemilik situs 23 Des 2026), cuma dua pesan dan keduanya sudah diedit developer jadi "copies redeemed".
+  // `berlaku` = jam pesannya diedit. RoCodes, Den, dan situs lain masih mencatat 50Points aktif.
+  ...[
+    { waktu: "2026-01-10T17:44:09Z", berlaku: "2026-01-11T12:39:53Z", id: "1459603737029906565", teks: "CODE: 100POINTS (250/250 copies redeemed)", kode: [{ code: "100POINTS", reward: "100 Points", batas: 250 }] },
+    { waktu: "2026-03-10T10:47:39Z", berlaku: "2026-04-16T17:21:14Z", id: "1480879806567678012", teks: "Discord exclusive code: 50Points (5,000/5,000 Copies redeemed)", kode: [{ code: "50Points", reward: "50 Points", batas: 5000 }] },
+  ].map(({ id, ...e }) => ({ game: "my-avatar", platform: "roblox", server: "My Avatar #codes", dariTeks: true, mati: true, url: `https://discord.com/channels/1420886937463554120/1459527749768315069/${id}`, ...e })),
   // Half Punch — #codes (ekspor pemilik situs 21 Des 2026). Hadiah 100MVISITS ditulis developer "x3 X2 Tokens" di #update;
   // dibiarkan kosong supaya sebutan yang lebih jelas dari situs lain ("3 Double Earnings Tokens") tetap tampil.
   { game: "half-punch", platform: "roblox", waktu: "2026-12-13T19:47:51Z", server: "Half Punch #codes", url: "https://discord.com/channels/1579919080624754788/1580907452281397258/1581759581116178526", dariTeks: true,
