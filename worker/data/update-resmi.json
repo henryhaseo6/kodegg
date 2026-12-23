@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:22:03.282Z",
+ "updatedAt": "2026-12-23T09:32:04.293Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2070,6 +2070,20 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1585227067086209025",
+    "waktu": "2026-12-23T09:26:03.898Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585226979047637064",
+    "jenis": "update",
+    "judul": {
+     "id": "Lobby luar dirombak, Lobby fishing, dan trait mercenary bertambah",
+     "en": "Outside Lobby remade, Lobby fishing and more mercenary traits"
+    },
+    "isi": {
+     "id": "Trait mercenary kini tiga kali lipat, termasuk tambahan mythic. Boss weapon butuh 1 trophy agar bisa dibuat saat solo, outfit Stormslinger dirombak, ada outfit Ranger baru, dan Lanternkeeper dihapus sementara dengan refund bagi pemiliknya.",
+     "en": "Mercenary traits have tripled, with mythic ones added. Boss weapons require 1 trophy so solo players can craft them, Stormslinger outfits are revamped, Ranger gets new outfits, and Lanternkeeper is temporarily removed, with owners refunded."
+    }
+   },
    {
     "id": "1585030281403043871",
     "waktu": "2026-12-22T20:24:02.491Z",
@@ -6389,7 +6403,8 @@
   "1583936962560380867": "826bae7b5b57",
   "1585221660175237143": "233791fef4e5",
   "1585225147651068027": "cd89f2d19e84",
-  "1585224770088341505": "d81848b511c4"
+  "1585224770088341505": "d81848b511c4",
+  "1585227067086209025": "3415d98575fe"
  },
  "ditahan": []
 }
