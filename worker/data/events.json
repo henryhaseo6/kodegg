@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T01:01:33.369Z",
+  "updatedAt": "2026-12-23T02:01:38.034Z",
   "counts": {
-    "active": 53,
+    "active": 54,
     "archived": 200
   },
   "events": [
@@ -883,6 +883,30 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Stellar Jade Rewards] Take Part in the Discussions for the Honkai: Star Rail × Zenless Zone Zero Collaboration and Win Stellar Jades",
+        "id": "[Berhadiah Stellar Jade] Ikuti Diskusi untuk Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\" dan Menangkan Stellar Jade"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Greetings, Trailblazers! The Honkai: Star Rail × Zenless Zone Zero collaboration has officially begun! Log in to the game to claim the limited 5-star character Astra Yao! The collaboration event, \"En-nah\" Arcadia Symphony!, is now live! Com",
+        "id": "Mi~ Hai, Trailblazer! Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\" resmi dimulai! Log in ke dalam game untuk mengambil karakter 5★ eksklusif \"Astra Yao\"! Event Kolaborasi, Simfoni Utopia \"En-nah\"! telah dimulai! Ayo bergabung bersam"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/a6dd1ddca19cade46905fd92424e7cbc_5807780045386802351.png",
+      "startsAt": "2026-12-23T02:00:00.000Z",
+      "endsAt": "2027-01-20T15:59:59.000Z",
+      "postedAt": "2026-12-23T02:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47912836"
     },
     {
       "game": "gi",
