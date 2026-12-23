@@ -558,8 +558,9 @@ export const PENGUMUMAN_MANUAL = [
   },
   // Trench Decay — open playtest Verfall 2.0. Bot membaca kodenya tanpa kuota: batas 300 orang cuma tertulis di
   // pengumuman sebelumnya, 22 Des 14:41 UTC ("I will be releasing a code, where the first 300 people will be able to then play the game!").
+  // Berakhir bersama playtest-nya: 22 Des 16:05 UTC developer menulis "I will leave it open for 24 hours!".
   {
-    game: "trench-decay", platform: "roblox", waktu: "2026-12-22T15:01:35Z", server: "TRENCH: DECAY #announcements", dariTeks: true, kuota: 1,
+    game: "trench-decay", platform: "roblox", waktu: "2026-12-22T15:01:35Z", berlaku: "2026-12-23T16:05:54Z", server: "TRENCH: DECAY #announcements", dariTeks: true, kuota: 1,
     url: "https://discord.com/channels/1435354354533273663/1435356607021191370/1584949024170180730",
     teks: "Hello! Here is the code:\n\nVERFALLOPENTEST\n\nAll you need to do is redeem it s you would normally, then in the War Table menu, click the Three stacked lines button top open up more for gameplay options, and you will have story mode unlocked again, where you can then create lobbies!",
     kode: [{ code: "VERFALLOPENTEST", reward: "story mode unlocked", batas: 300, cek: true }],
