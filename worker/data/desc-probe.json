@@ -114742,6 +114742,11 @@
    "tulis": "UPD2",
    "pertama": 1797905163045,
    "terakhir": "2026-12-23"
+  },
+  "thewhisperer": {
+   "tulis": "THEWHISPERER",
+   "pertama": 1798020421854,
+   "terakhir": "2026-12-23"
   }
  },
  "ability-craft": {
@@ -116007,6 +116012,28 @@
    "pertama": 1798016930677,
    "terakhir": "2026-12-23",
    "sudahPunya": true
+  }
+ },
+ "driving-simulator": {
+  "programmed": {
+   "tulis": "Programmed",
+   "pertama": 1798020421854,
+   "terakhir": "2026-12-23"
+  },
+  "fractality": {
+   "tulis": "Fractality",
+   "pertama": 1798020421854,
+   "terakhir": "2026-12-23"
+  },
+  "stuntdesigner": {
+   "tulis": "StuntDesigner",
+   "pertama": 1798020421854,
+   "terakhir": "2026-12-23"
+  },
+  "diesoft": {
+   "tulis": "DieSoft",
+   "pertama": 1798020421854,
+   "terakhir": "2026-12-23"
   }
  }
 }

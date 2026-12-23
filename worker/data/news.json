@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T09:01:52.087Z",
+  "updatedAt": "2026-12-23T10:02:06.127Z",
   "counts": {
-    "active": 107,
+    "active": 108,
     "archived": 200
   },
   "articles": [
@@ -70,22 +70,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -98,6 +82,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -132,6 +132,22 @@
       "url": "https://www.hoyolab.com/article/47905815",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-22T10:03:06.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Post-Lament Anthropocene: Enemies—Ceto",
+        "id": "Post-Lament Anthropocene: Enemies—Ceto"
+      },
+      "excerpt": {
+        "en": "A large Tacet Discord resembling a Glaucoros, but actually a Bioform made up of Remnant Creatures.",
+        "id": "A large Tacet Discord resembling a Glaucoros, but actually a Bioform made up of Remnant Creatures."
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/5j880tqh0tqqeutzdk-1797927362881.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6069",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-22T08:21:28.000Z"
     },
     {
       "game": "hsr",

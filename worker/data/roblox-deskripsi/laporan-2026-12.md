@@ -4175,3 +4175,22 @@ Kode:
 
 **Tanpa kode & tanpa catatan (2):** Build an engine (game baru dipantau / potret pertama) · Parkour Fighting Game (game baru dipantau / potret pertama)
 
+## 2026-12-23 10:07 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 3 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **THEWHISPERER** · Build a Mosque — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build a Mosque · 2579 pemain · [deskripsi](https://www.roblox.com/games/124633116186246/)
+Versi 2026-12-23 10:02 UTC · berubah +2/−2 baris
+  + `NEW CODE : THEWHISPERER`
+  + `CODE : SECURITY`
+  − `NEW CODE : SECURITY`
+  − `CODE : UPD2`
+Kode:
+- BARU · **THEWHISPERER** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SECURITY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPD1** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (2):** Driving Simulator (game baru dipantau / potret pertama) · Jujutsu Infinite (berubah +1/−1 baris)
+

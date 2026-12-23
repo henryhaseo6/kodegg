@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:01:28.952Z",
+ "updatedAt": "2026-12-23T10:01:38.359Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -26,13 +26,13 @@
   "1583072703068373043": "1585191945444139078",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585013451854585939",
-  "1583710403215630387": "1585135487495180389",
+  "1583710403215630387": "1585224770088341505",
   "1583839939781599292": "1585125676493570133",
   "1584088213268594859": "1585167947532476429",
-  "1584114733475438642": "1585215278642626571",
+  "1584114733475438642": "1585233858532745217",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1585134142222241846",
-  "1584636479571886150": "1585157071589085186",
+  "1584487925129805874": "1585229672923398147",
+  "1584636479571886150": "1585232633582059705",
   "1584951581517021235": "1585136963130884217"
  },
  "pesan": [
@@ -10592,7 +10592,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1245983337760297002> <https://twitter.com/NTE_GL/status/2135536608674025978> Server Maintenance Complete: Dec 23, 2026 🎉 Hey Appraiser, Maintenance is complete and the servers are back online. You're all clear to log back in. The new version awaits. Log in now to claim your r",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585131522434932849",
@@ -11159,7 +11160,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The MLBB × Avatar: The Last Airbender collab-exclusive skin Kadita \"Katara\" is coming soon! Watch the video for a sneak peek at its in-game visual effects! -# Note: Available only in regions where the collab is released. https://youtu.be/A1cDiVO_OD0 <:b9:853296952643944652> -# #M",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585215208341766176",
@@ -11206,6 +11208,120 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135599949786288209> Dear Rovers, The Wuthering Waves V4.0 Discord Sign-In Event is live today! Join our official Discord server and link your",
+   "ai": true
+  },
+  {
+   "id": "1585221660175237143",
+   "waktu": "2026-12-23T09:00:10.777Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1585220464786145303",
+   "channelAsal": "Reverse: 1999 #📢community-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Fan Meetup Event in LA | Reverse: 1999 × Meet Fresh To celebrate the collaboration between Reverse: 1999 and Meet Fresh, mar.aculous and friends will be hosting a fan meetup during the special pop-up at a themed Meet Fresh store in the LA area, bringing Timekeepers together to ",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1585224768737509408",
+   "waktu": "2026-12-23T09:17:16.919000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1585220464786145303",
+   "channelAsal": "Reverse: 1999 #📢community-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# Fan Meetup Event in LA | Reverse: 1999 × Meet Fresh To celebrate the collaboration between Reverse: 1999 and Meet Fresh, mar.aculous and friends will be hosting a fan meetup during the special pop-up at a themed Meet Fresh store in the LA area, bringing Timekeepers together to "
+  },
+  {
+   "id": "1585224770088341505",
+   "waktu": "2026-12-23T09:17:17.241000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1583423733228371988",
+   "channelAsal": "Reverse: 1999 #📢community-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# :lion_face: Mane's Bulletin Discord Leaderboard Fortune favors the bold! Join the event in our Discord community to earn Clear Drops and a chance to win cash prizes, exclusive merch and more! Over 300 prizes up for grabs! @Radio News@Community News ## 〓Event Details〓 > **◆ Even"
+  },
+  {
+   "id": "1585225147651068027",
+   "waktu": "2026-12-23T09:18:09.137Z",
+   "game": "mechanic-legends-wffi",
+   "platform": "roblox",
+   "server": "Mechanic Legends",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1585224987755684013",
+   "channelAsal": "Mechanic Legends #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "right",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@here 🎄 Small Christmas Update & Changes - December 23 **Elf Jobs** - Elf jobs now pay almost **40% more Candy Canes**, & elves show up on your job board *a lot* more often! **Christmas Junkyard** - Odds of rare cars are now **3x** as likely in a **Christmas lot** . - The **Vekt",
+   "ai": true
+  },
+  {
+   "id": "1585227067086209025",
+   "waktu": "2026-12-23T09:26:03.898Z",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585226979047637064",
+   "channelAsal": "Grimwilds #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- Entire Lobby outside has been enhanced and remade - Lobby fishing - tripled the amount of mercenary traits and added mythic ones - Krampus has a bestiary page - Stormslinger outfits revamped (old ones bought with crowns will refund them) - Lanternkeeper removed temporarily (own",
+   "ai": true
+  },
+  {
+   "id": "1585229672923398147",
+   "waktu": "2026-12-23T09:36:46.168000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1585105358668562504",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2135536608674025978> Server Maintenance Complete: Dec 23, 2026 🎉 Hey Appraiser, Maintenance is complete and the servers are back online. You're all clear to log back in. The new version awaits. Log in now to claim your rewards a"
+  },
+  {
+   "id": "1585232633582059705",
+   "waktu": "2026-12-23T09:48:32.044000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585205349319704666",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The MLBB × Avatar: The Last Airbender collab-exclusive skin Kadita \"Katara\" is coming soon! Watch the video for a sneak peek at its in-game visual effects! -# Note: Available only in regions where the collab is released. https://youtu.be/A1cDiVO_OD0 <:b9:853296952643944652> -# #M"
+  },
+  {
+   "id": "1585233858532745217",
+   "waktu": "2026-12-23T09:52:54.597Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585233734808903805",
+   "channelAsal": "Roll for Cars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎥 CONTENT CREATOR PROGRAM We're officially opening Content Creator applications for **Roll for Cars and Expand!** Create content, grow your audience and earn exclusive rewards while supporting our game! # 📋 CC Requirements 🔴 **Long-form Content — YouTube** • Minimum **1,000 ",
    "ai": true
   }
  ]

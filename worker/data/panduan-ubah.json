@@ -532,6 +532,34 @@
    "pada": "2026-12-23T03:36:03.060Z",
    "sebab": "ditulis",
    "diputus": "2026-12-23T04:27:51.769Z"
+  },
+  {
+   "id": "7eff9683e2",
+   "kunci": [
+    "baris",
+    "Christmas Event: Candy Canes and the Holiday Pass",
+    "Christmas Junkyard"
+   ],
+   "bagian": "Christmas Event: Candy Canes and the Holiday Pass",
+   "nama": "Christmas Junkyard",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Sekitar tiap 2 jam junkyard berubah selama 10 menit, dan mobilnya dijual dengan Candy Canes. Mobil langka 2x lebih mungkin muncul, dan separuhnya berwarna Natal. Hanya terjadi di server publik.",
+    "en": "About every 2 hours the junkyard changes for 10 minutes, and its cars sell for Candy Canes. Rare cars are 2x as likely, and half of them wear a Christmas color. It only happens in public servers."
+   },
+   "kutipan": "Odds of rare cars are now 3x as likely in a Christmas lot .",
+   "alasan": "Peluang mobil langka di Christmas Junkyard naik dari 2x jadi 3x.",
+   "baru": {
+    "id": "Sekitar tiap 2 jam junkyard berubah selama 10 menit, dan mobilnya dijual dengan Candy Canes. Mobil langka 3x lebih mungkin muncul, dan separuhnya berwarna Natal. Hanya terjadi di server publik.",
+    "en": "About every 2 hours the junkyard changes for 10 minutes, and its cars sell for Candy Canes. Rare cars are 3x as likely, and half of them wear a Christmas color. It only happens in public servers."
+   },
+   "game": "mechanic-legends-wffi",
+   "pesan": "1585225147651068027",
+   "waktu": "2026-12-23T09:18:09.137Z",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1585224987755684013",
+   "status": "menunggu",
+   "kurang": "angka lamanya tak disebut developer",
+   "pada": "2026-12-23T10:08:11.378Z"
   }
  ],
  "dibaca": {
@@ -707,6 +735,11 @@
   "1585206459942043730": "274a42878b91",
   "1585215208341766176": "939669504980",
   "1585215241271382169": "df0eb45033ea",
-  "1585215278642626571": "2ba12fbc16c1"
+  "1585215278642626571": "2ba12fbc16c1",
+  "1585227067086209025": "3415d98575fe",
+  "1585225147651068027": "cd89f2d19e84",
+  "1585229672923398147": "021d47f16cb8",
+  "1585224768737509408": "233791fef4e5",
+  "1585233858532745217": "0c2d2b6ac40c"
  }
 }
