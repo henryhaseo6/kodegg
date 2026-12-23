@@ -6,12 +6,12 @@ export const lokal = (s) => s.replace(/(\d),(?=\d{3})/g, "$1#").replace(/(\d)\.(
 const dua = (data) => ({ id: data.map((r) => r.map((x) => lokal(x.id ?? x))), en: data.map((r) => r.map((x) => x.en ?? x)) });
 const slug = (n) => n.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-");
 const ikon = { url: (n) => `/assets/catatan/blade-odyssey/${slug(n)}.webp`, kolom: [0] };
-// Boss dari Update 3 sampai 5 belum punya potret di wiki resmi (dan "Berserker Armor" juga nama aksesori).
-const TANPA_POTRET = new Set(["Mimic", "Berserker Armor", "Abyss Dragon", "Rize"]);
+// Boss dari Update 3 sampai 6 belum punya potret di wiki resmi (dan "Berserker Armor" juga nama aksesori).
+const TANPA_POTRET = new Set(["Mimic", "Berserker Armor", "Abyss Dragon", "Rize", "Leopard Lucci"]);
 const potret = { url: (n) => (TANPA_POTRET.has(n) ? null : ikon.url(n)), kolom: [0] };
 
 const beli = (toko) => t(`Beli di ${toko}`, `Sold by the ${toko}`);
-const craft = t("Craft di Void Artisan", "Crafted at the Void Artisan");
+const craft = t("Craft di Void Artisan, atau di Store", "Crafted at the Void Artisan, or in the Store");
 const belum = t("Belum ditulis developer", "Not stated by the developer");
 const kode = (k) => t(`Kode ${k}`, `Code ${k}`);
 const pass = (jalur, tier) => t(`Pass The Honored One, jalur ${jalur.id}, tier ${tier}`, `The Honored One pass, ${jalur.en} track, tier ${tier}`);
@@ -20,7 +20,7 @@ const vip = t("Gamepass VIP", "VIP gamepass");
 
 export const PULAU = {
   judul: t("Urutan pulau dan level minimalnya", "Every island in order, with its level"),
-  ket: t("Dari daftar pulau resmi, 13 Desember. Alchemist di lima pulau menjual potion yang memulihkan 20%, 50%, atau semua darahmu.", "From the official island list, 13 December. The Alchemist on five of them sells potions that restore 20%, 50% or all of your health."),
+  ket: t("Dari daftar pulau resmi, 13 Desember, ditambah Elbaf dan Shura Island dari Update 6. Alchemist di lima pulau menjual potion yang memulihkan 20%, 50%, atau semua darahmu.", "From the official island list, 13 December, plus Elbaf and Shura Island from Update 6. The Alchemist on five of them sells potions that restore 20%, 50% or all of your health."),
   kolom: { id: ["Pulau", "Level", "Musuh", "Boss", "Toko dan NPC penting"], en: ["Island", "Level", "Mobs", "Boss", "Shops and key NPCs"] },
   data: dua([
     ["Mushroom Village", "1", "Bandit", "Bandit Chief", t("Redeem Codes, Group Reward, Merchant", "Redeem Codes, Group Reward, Merchant")],
@@ -34,6 +34,8 @@ export const PULAU = {
     ["Ancient Tree", "1,000", "Redmane", "Starscourge Demigod", "Goddess"],
     ["Shadow Realm", "1,500", "Skull Knight, Abyssal Beast", "Berserker Armor, Abyss Dragon", "Slot Keeper, Abyss Merchant"],
     ["Neon Oasis", "1,800", "Ghoul", "Rize", "Void Dealer, Void Artisan, Kaneki, The Gambler"],
+    ["Elbaf", belum, "Gunko", "Leopard Lucci", "Elbaf Merchant"],
+    ["Shura Island", belum, t("Pemain lain (PvP)", "Other players (PvP)"), "–", "PvP Merchant"],
   ]),
 };
 
@@ -56,6 +58,7 @@ export const BOSS = {
     ["Berserker Armor", "Shadow Realm", "Abyss Soul Fragment 3%, Berserker Armor Shoulder 8%, Essence of Rebirth 14%, Heavy Armor 15%, Hatred Bathed Cloth 25%, Berserker Chains 35%"],
     ["Abyss Dragon", "Shadow Realm", "Shadow Monarch 5%, Monarch Crown 10%, Abyss Soul Fragment 25%, Trait Crystal 100%, Essence of Rebirth 100%"],
     ["Rize", "Neon Oasis", t("Dusk, Ash, Murk, Gloom, dan Shade Relic masing-masing 2%, Essence of Rebirth 14%", "Dusk, Ash, Murk, Gloom and Shade Relic 2% each, Essence of Rebirth 14%")],
+    ["Leopard Lucci", "Elbaf", t("Drop-nya ditukar di Elbaf Merchant. Peluangnya belum ditulis developer", "Its drops are traded at the Elbaf Merchant. The developer has not listed the odds")],
   ]),
 };
 
