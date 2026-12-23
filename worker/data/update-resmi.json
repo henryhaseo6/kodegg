@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:11:33.763Z",
+ "updatedAt": "2026-12-23T09:22:03.282Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2771,6 +2771,42 @@
    }
   ],
   "mechanic-legends-wffi": [
+   {
+    "id": "1585225147651068027",
+    "waktu": "2026-12-23T09:18:09.137Z",
+    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1585224987755684013",
+    "jenis": "update",
+    "judul": {
+     "id": "Small Christmas Update & Changes",
+     "en": "Small Christmas Update & Changes"
+    },
+    "isi": {
+     "id": "Elf jobs memberi hampir 40% lebih banyak Candy Canes, dan peluang mobil langka di Christmas Junkyard jadi 3x lebih besar.",
+     "en": "Elf jobs now pay almost 40% more Candy Canes, and rare cars are 3x as likely in a Christmas lot."
+    },
+    "rincian": {
+     "id": [
+      "Elf Jobs: bayaran Candy Canes naik hampir 40%, dan elf muncul lebih sering di job board",
+      "Christmas Junkyard: Vektor GT Aero juga bisa muncul di Junkyard biasa, Tenrai punya 2 warna Natal, lot hanya di server publik",
+      "Holiday Pass: tier akhir sedikit lebih mahal karena elf membayar lebih, tetapi masih jauh lebih murah dari sebelumnya",
+      "Vektor Speedster: keluar dari Store pada 26 Desember pukul 7 PM EST, helmet kini bisa dicat warna sendiri",
+      "Performance Parts: R64 Turbo dan Taurino dapat twin turbos serta exhaust, Vektor GT, Aero, dan Speedster dapat Upgraded Turbos dan Top Mount, 5.4L V8 dapat Sequential Transmission",
+      "Phone dan mobile: Phone kini bisa dipakai dengan controller, di mobile ada tombol mata untuk first person",
+      "Warna baru: Dausk Yellow, warna pabrik legendary untuk Venom ATK dan Beaur R3",
+      "Perbaikan: request garage di mobile dan pengetikan paint code kini berfungsi, stock exhaust Z630 bisa dilepas"
+     ],
+     "en": [
+      "Elf Jobs: pay almost 40% more Candy Canes, and elves show up more often on your job board",
+      "Christmas Junkyard: the Vektor GT Aero can show up in the normal Junkyard too, the Tenrai comes in 2 Christmas colors, lots on public servers only",
+      "Holiday Pass: later tiers cost slightly more since elves pay more, still significantly down from before",
+      "Vektor Speedster: leaves the Store on December 26 at 7 PM EST, and the helmet can now be painted its own color",
+      "Performance Parts: R64 Turbo and Taurino get twin turbos and an exhaust, Vektor GT, Aero and Speedster get Upgraded Turbos and Top Mount, 5.4L V8 gets a Sequential Transmission",
+      "Phone and mobile: the phone now works with a controller, and mobile has a new eye button for first person",
+      "New color: Dausk Yellow, a legendary factory color for the Venom ATK and Beaur R3",
+      "Fixes: requesting a garage and typing paint codes now work on mobile, and the Z630 stock exhaust can be removed"
+     ]
+    }
+   },
    {
     "id": "1584908554219954276",
     "waktu": "2026-12-22T12:17:13.679Z",
@@ -6351,7 +6387,9 @@
   "1585215241271382169": "df0eb45033ea",
   "1585215278642626571": "2ba12fbc16c1",
   "1583936962560380867": "826bae7b5b57",
-  "1585221660175237143": "233791fef4e5"
+  "1585221660175237143": "233791fef4e5",
+  "1585225147651068027": "cd89f2d19e84",
+  "1585224770088341505": "d81848b511c4"
  },
  "ditahan": []
 }
