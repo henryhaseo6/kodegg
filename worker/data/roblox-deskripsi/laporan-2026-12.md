@@ -4115,3 +4115,40 @@ Versi 2026-12-23 08:02 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem. Ajakan LIKE & FAVORITE bukan kode.
 
+## 2026-12-23 08:48 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 4 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **350KVISITS** · Run a Paris Café — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Anime Incursions · 6529 pemain · [deskripsi](https://www.roblox.com/games/98761131900777/)
+Versi 2026-12-23 08:43 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode eksklusif secara umum tanpa menuliskan kodenya.
+
+### Run a Paris Café · 3881 pemain · [deskripsi](https://www.roblox.com/games/82236686635291/)
+Versi 2026-12-23 08:43 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **350KVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode diambil dari baris 'CODE: 350KVISITS'. Hadiahnya tidak disebut dalam deskripsi.
+
+### SF BIKE · 514 pemain · [deskripsi](https://www.roblox.com/games/133214978843288/)
+Versi 2026-12-23 08:43 UTC · berubah +0/−0 baris
+Kode:
+- **15MILLIONVISITS** — ada di ARSIP (expired) di sumber → tidak tampil
+- **CHRISTMAS** — ada di ARSIP (expired) di sumber → tidak tampil
+- **GIFTCHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Ketiga kode diambil dari baris 'CODES :' yang dipisahkan koma. Hadiah tidak disebut. Klaim motor gratis lewat grup bukan kode.
+
+### Sneaky Thief · 20905 pemain · [deskripsi](https://www.roblox.com/games/109520242064017/)
+Versi 2026-12-23 08:43 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem.
+
+### Steal an Anime Pack · 52182 pemain · [deskripsi](https://www.roblox.com/games/133151378618377/)
+Versi 2026-12-23 08:43 UTC · berubah +1/−1 baris
+  + `🚨 NEW OP CODES at 125K LIKES! 🚨`
+  − `🚨 NEW OP CODES at 100K LIKES! 🚨`
+Kode: tidak ada
+Catatan AI: '125K LIKES' adalah target like, bukan kode. Tidak ada kode yang dituliskan.
+
