@@ -500,6 +500,34 @@
    "status": "menunggu",
    "kurang": "bukan perubahan angka di satu baris tabel",
    "pada": "2026-12-23T00:15:02.036Z"
+  },
+  {
+   "id": "8fdf8707c6",
+   "kunci": [
+    "baris",
+    "What is in Floor 3: The Hollow Sands",
+    "Beacon"
+   ],
+   "bagian": "What is in Floor 3: The Hollow Sands",
+   "nama": "Beacon",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Oasis (tempat mulai), Dragon Ruins, Southern Dunes, dan Last Sun Gate, yang paling dekat dengan pintu The Last Sun Dungeon.",
+    "en": "Oasis (where you start), Dragon Ruins, Southern Dunes, and Last Sun Gate, the closest one to The Last Sun Dungeon door."
+   },
+   "kutipan": "New Beacons for the Forest, Ice and Desert zones.",
+   "alasan": "Daftar Beacon Floor 3 sebelumnya cuma empat, sekarang ada Beacon baru di zona Forest, Ice, dan Desert.",
+   "baru": {
+    "id": "Oasis (tempat mulai), Dragon Ruins, Southern Dunes, dan Last Sun Gate, yang paling dekat dengan pintu The Last Sun Dungeon. Ada juga Beacon baru di zona Forest, Ice, dan Desert.",
+    "en": "Oasis (where you start), Dragon Ruins, Southern Dunes, and Last Sun Gate, the closest one to The Last Sun Dungeon door. There are also new Beacons in the Forest, Ice and Desert zones."
+   },
+   "game": "ascendia-online",
+   "pesan": "1585130390471966777",
+   "waktu": "2026-12-22T21:33:34.351Z",
+   "url": "https://discord.com/channels/1571014994550849537/1571795959141109790/1585047674451787847",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-23T03:36:03.060Z"
   }
  ],
  "dibaca": {
@@ -651,6 +679,17 @@
   "1585129684725665977": "5b18910f8500",
   "1585129788182495535": "ef6f161d67bb",
   "1585129929656242280": "abc61d8020b7",
-  "1585129862337794109": "6f3436951baa"
+  "1585129862337794109": "6f3436951baa",
+  "1585130390471966777": "14a4b886bbd8",
+  "1585131327966027919": "03c9de7c2bb8",
+  "1585130638602666015": "f3bf9b802e58",
+  "1585131398291914824": "2eb218d02dd2",
+  "1585133646267031595": "5c4c64b19d36",
+  "1585134142222241846": "c338c717bd45",
+  "1585131059278905519": "08911ce4e3ea",
+  "1585132327288180867": "4cb4737be860",
+  "1585135106052325491": "38705c1cb021",
+  "1585131181329088644": "5b556ad652f8",
+  "1585131897615425558": "73cb517083f6"
  }
 }
