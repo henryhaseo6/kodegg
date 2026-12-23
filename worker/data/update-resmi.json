@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:51:59.342Z",
+ "updatedAt": "2026-12-23T02:58:15.872Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -895,6 +895,20 @@
    }
   ],
   "build-a-mosque": [
+   {
+    "id": "1585122441012300177",
+    "waktu": "2026-12-23T02:30:40.088Z",
+    "url": "https://www.roblox.com/events/3417174083071246908",
+    "jenis": "update",
+    "judul": {
+     "id": "Boss fight The Whisperer akan hadir di Build a Mosque",
+     "en": "The Whisperer boss fight is coming to Build a Mosque"
+    },
+    "isi": {
+     "id": "Muncul tiap 2 jam, arena memuat hingga 6 pemain dengan 3 nyawa. Pemain yang selamat saat menang berbagi hingga 300 Nur (maks. 100 per pemain, hadiah penuh sekali sehari) dan membuka title LIGHT DEFENDER.",
+     "en": "It appears every 2 hours, with up to 6 players in the arena and 3 lives. Survivors of a win share up to 300 Nur (max 100 per player, full reward once a day) and unlock the LIGHT DEFENDER title."
+    }
+   },
    {
     "id": "1584783870841509871",
     "waktu": "2026-12-22T04:05:18.669Z",
@@ -5596,7 +5610,6 @@
   "1583967321218318229": "5dc9858c8bfc",
   "1583861701777598678": "8a40af75ea25",
   "1583635086069629100": "5bb6f6600ead",
-  "1581855751964913658": "e9a55e4fed48",
   "1583861701647238532": "b5ca4adb05c6",
   "1581868535461544071": "14531925debc",
   "1583891818008216799": "35619b26cc02",
@@ -6052,7 +6065,8 @@
   "1585084671669989652": "7dae047861ef",
   "1585084764610980476": "befa7e349a23",
   "1585117837650034830": "05cb4ad06357",
-  "1585125676493570133": "1db158b5f8b1"
+  "1585125676493570133": "1db158b5f8b1",
+  "1585122441012300177": "54740e6d864d"
  },
  "ditahan": []
 }

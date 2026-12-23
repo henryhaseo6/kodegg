@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:06:46.225Z",
+ "updatedAt": "2026-12-23T02:58:15.874Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -584,6 +584,14 @@
     "akhir": "2026-12-25T15:35:58.225Z"
    }
   ],
+  "ascendia-online": [
+   {
+    "id": "7194628697496879700",
+    "judul": "XMAS EVENT",
+    "mulai": "2026-12-25T00:00:24.326Z",
+    "akhir": "2026-12-26T16:00:24.326Z"
+   }
+  ],
   "asylum-life": [
    {
     "id": "5345996242931155612",
@@ -846,14 +854,6 @@
     "judul": "THE SECRET OF BALLS",
     "mulai": "2026-12-25T08:00:54.787Z",
     "akhir": "2027-01-01T08:00:54.787Z"
-   }
-  ],
-  "build-a-mosque": [
-   {
-    "id": "3417174083071246908",
-    "judul": "Demon Boss Fight",
-    "mulai": "2026-12-23T02:30:40.088Z",
-    "akhir": "2026-12-28T17:00:40.088Z"
    }
   ],
   "build-a-pet-factory": [
@@ -3139,12 +3139,6 @@
    }
   ],
   "spin-a-catboy": [
-   {
-    "id": "6310905086384145039",
-    "judul": "BIGG UPDATE :3",
-    "mulai": "2026-12-23T02:45:59.504Z",
-    "akhir": "2026-12-23T03:00:59.504Z"
-   },
    {
     "id": "3613642259874054799",
     "judul": "ADMIN ABUSE :3",
