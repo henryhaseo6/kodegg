@@ -17,7 +17,7 @@ export default {
       en: "Needs to reach Full Grown, egg odds, Pet Releaser tickets and Christmas pet prices in Adopt Me!.",
     },
   },
-  diperbarui: "2026-12-20T16:30:00Z",
+  diperbarui: "2026-12-23T05:17:00Z",
   ringkas: {
     id: "Adopt Me! adalah game roleplay di Roblox tentang membesarkan pet: tetaskan telur, penuhi Needs mereka, hias rumah, lalu trade dengan pemain lain. Gamenya ada sejak Juli 2017 dan sudah dikunjungi lebih dari 45 miliar kali. Update baru datang hampir tiap minggu. Kode redeem justru jarang: yang terakhir diumumkan di Discord resminya adalah PROUDFROG, Juni 2026.",
     en: "Adopt Me! is a Roblox roleplay game about raising pets: hatch eggs, take care of their Needs, decorate your house, and trade with other players. It has been around since July 2017 and has passed 45 billion visits. New updates arrive almost every week. Codes are rare, though: the last one announced on the official Discord was PROUDFROG, in June 2026.",
@@ -157,6 +157,13 @@ export default {
     en: ["Summarised from the release notes on playadopt.me and the announcements channel on the", "official Adopt Me! Discord"],
   },
   update: [
+    { waktu: "2026-12-22T18:37:00Z", kode: [], besar: true, url: "https://discord.com/channels/602275027802652673/602277125105385475/1585003116162584739",
+      id: ["Uplift with a Gift", "Kirim barang dari Shop sebagai hadiah untuk teman, juga saat mereka offline."],
+      en: ["Uplift with a Gift", "Send items from the Shop to friends as gifts, even while they are offline."],
+      rincian: {
+        id: ["Cara mengirim: pilih teman, pilih barangnya, lalu sertakan pesan yang sudah disediakan", "Teman offline: hadiahnya menunggu sampai mereka masuk lagi", "Bisa dihadiahkan: barang fisik yang dijual dengan Robux, dan Bucks", "Tidak bisa dihadiahkan: passes, subscriptions, perks, dan event currency", "Gift Rewards: tiap hadiah memberi poin menurut nilai Robux-nya, dan poinnya bisa ditukar dengan barang spesial dari Shop"],
+        en: ["How to send: pick a friend, choose an item and add one of the pre-set messages", "Offline friends: the gift waits until they next join", "Can be gifted: physical items sold for Robux, and Bucks", "Cannot be gifted: passes, subscriptions, perks and event currency", "Gift Rewards: every gift earns points based on its Robux value, and points can be redeemed for a special item from the Shop"],
+      } },
     { waktu: "2026-12-18T16:47:00Z", kode: [],
       id: ["Larangan trade yang keliru dicabut", "Sebagian kecil pemain jujur terkena pembatasan Gingerbread dan trade. Semuanya dicabut, dan tiap pemain yang terdampak mendapat 100.000 Gingerbread."],
       en: ["Mistaken trade bans lifted", "A small share of legitimate players got caught by limits on Gingerbread and trading. All of them were lifted, and everyone affected gets 100,000 Gingerbread."] },
@@ -298,6 +305,10 @@ export default {
     {
       id: ["Kalau peka terhadap kilatan cahaya", "Nyalakan Reduce Visual Effects di menu Graphics pada Settings sebelum masuk Lightning Dimension. Petir, hujan, dan efek hatch jadi jauh lebih tenang."],
       en: ["If flashing lights bother you", "Turn on Reduce Visual Effects in the Graphics menu under Settings before entering the Lightning Dimension. Lightning, rain and hatch effects become much calmer."],
+    },
+    {
+      id: ["Mengirim hadiah ke teman", "Sejak 23 Desember kamu bisa menghadiahkan Bucks dan barang fisik dari Shop yang dijual dengan Robux. Passes, subscriptions, perks, dan event currency tidak bisa dihadiahkan. Temanmu tidak perlu online: hadiahnya menunggu sampai mereka masuk lagi."],
+      en: ["Sending gifts to friends", "Since 22 December you can gift Bucks and physical Shop items sold for Robux. Passes, subscriptions, perks and event currency cannot be gifted. Your friend does not need to be online: the gift waits until they next join."],
     },
     {
       id: ["Staf tidak pernah menghubungi lewat DM", "Developer menegaskan stafnya tidak mengirim DM untuk alasan apa pun. Untuk bantuan, pakai halaman Support di playadopt.me."],
