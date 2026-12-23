@@ -623,6 +623,62 @@
    "pada": "2026-12-23T13:08:01.674Z",
    "sebab": "ditulis",
    "diputus": "2026-12-23T14:06:51.005Z"
+  },
+  {
+   "id": "43309eb5aa",
+   "kunci": [
+    "baris",
+    "Levels, stats and mastery",
+    "Max level"
+   ],
+   "bagian": "Levels, stats and mastery",
+   "nama": "Max level",
+   "jenis": "berubah",
+   "lama": {
+    "id": "2.000 sejak 24 November. Tiap level memberi 3 poin stat, dan satu stat bisa diisi sampai 5.000.",
+    "en": "2,000 since 24 November. Each level gives 3 stat points, and a single stat goes up to 5,000."
+   },
+   "kutipan": "- Max level raised to 2,500",
+   "alasan": "Max level naik dari 2.000 jadi 2.500.",
+   "baru": {
+    "id": "2.500 sejak 24 November. Tiap level memberi 3 poin stat, dan satu stat bisa diisi sampai 5.000.",
+    "en": "2,500 since 24 November. Each level gives 3 stat points, and a single stat goes up to 5,000."
+   },
+   "game": "blade-odyssey",
+   "pesan": "1585311288710660097",
+   "waktu": "2026-12-23T14:59:28.583Z",
+   "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
+   "status": "menunggu",
+   "kurang": "angka lamanya tak disebut developer",
+   "pada": "2026-12-23T15:16:34.153Z"
+  },
+  {
+   "id": "ec87fa5970",
+   "kunci": [
+    "baris",
+    "World boss and quest races",
+    "Abyss Dragon"
+   ],
+   "bagian": "World boss and quest races",
+   "nama": "Abyss Dragon",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Muncul di Shadow Realm dengan peluang 10% tiap 30 menit. Semua yang membantu mendapat hadiah.",
+    "en": "Has a 10% chance to spawn in the Shadow Realm every 30 minutes. Everyone who helps gets rewards."
+   },
+   "kutipan": "- The Abyss Dragon is no longer random. It now spawns every 3 hours, at the same time in every server",
+   "alasan": "Abyss Dragon tadinya peluang 10% tiap 30 menit, sekarang pasti muncul tiap 3 jam.",
+   "baru": {
+    "id": "Muncul di Shadow Realm tiap 3 jam, pada waktu yang sama di setiap server. Semua yang membantu mendapat hadiah.",
+    "en": "Spawns in the Shadow Realm every 3 hours, at the same time in every server. Everyone who helps gets rewards."
+   },
+   "game": "blade-odyssey",
+   "pesan": "1585311288710660097",
+   "waktu": "2026-12-23T14:59:28.583Z",
+   "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-23T15:16:34.153Z"
   }
  ],
  "dibaca": {
@@ -819,6 +875,10 @@
   "1585274396459794483": "790484406b33",
   "1585274473286996050": "ad1f00450518",
   "1585290769542025388": "dc2518972c91",
-  "1585285082875428935": "16daa1d3a834"
+  "1585285082875428935": "16daa1d3a834",
+  "1585311288710660097": "9f1f0405b253",
+  "1585310583366877235": "fb59bdf05865",
+  "1585310744101257248": "d080bc269775",
+  "1585297650612174958": "e80a8396c2f0"
  }
 }

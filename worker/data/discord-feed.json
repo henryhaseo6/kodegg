@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:01:19.012Z",
+ "updatedAt": "2026-12-23T15:01:29.012Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,12 +28,12 @@
   "1583708059933614231": "1585013451854585939",
   "1583710403215630387": "1585224770088341505",
   "1583839939781599292": "1585125676493570133",
-  "1584088213268594859": "1585167947532476429",
-  "1584114733475438642": "1585294299589902346",
+  "1584088213268594859": "1585304124927254719",
+  "1584114733475438642": "1585311288710660097",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
   "1584636479571886150": "1585250758947774576",
-  "1584951581517021235": "1585268953113169982"
+  "1584951581517021235": "1585311234557878354"
  },
  "pesan": [
   {
@@ -11811,7 +11811,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1168130042497793&set=a.244977714813035&type=3 Wish upon a star and let ‘Starlight Dreamer’ light up your Christmas! 🌟🎄✨ ======================= Wish upon a star and let ‘Starlight Dreamer’ light up y",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585294299589902346",
@@ -11840,6 +11841,93 @@
     }
    ],
    "cuplikan": "## 🎉 50 ล้านครั้งแล้ว เล่นกันโหดเกิ๊นนนนน ❤️ 🌴 จากเกมเล็ก ๆ ที่พวกเราตั้งใจทำ จนวันนี้ **คนใต้เนทีฟ** มียอดเข้าเล่นทะลุ **50,000,000 ครั้ง** แล้ว! ขอบคุณทุกคนที่อยู่ด้วยกันมาตั้งแต่วันแรก ทั้งคนที่เพิ่งเข้ามาเล่นและคนที่อยู่ด้วยกันมาตั้งแต่เบต้า ถ้าไม่มีทุกคนก็คงมาไม่ถึงวันนี้ ",
+   "ai": true
+  },
+  {
+   "id": "1585297650612174958",
+   "waktu": "2026-12-23T14:03:10.155Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585296714624139274",
+   "channelAsal": "Wuthering Waves Official #server-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**Version 3.8 [Lilies in a Dying Dream] Strategy Guide Creation Event Concludes** Greetings, Rovers! The Version 3.8 [Lilies in a Dying Dream] Strategy Guide Creation Event has officially come to a close. Don't forget to head over to our <#1288814778139017237> channel - [ 3.8 [Li",
+   "ai": true
+  },
+  {
+   "id": "1585304124927254719",
+   "waktu": "2026-12-23T14:32:36.909000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1585290369334255638",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1168130042497793&set=a.244977714813035&type=3 Wish upon a star and let ‘Starlight Dreamer’ light up your Christmas! 🌟🎄✨ ======================= Wish upon a star and let ‘Starlight Dreamer’ light up y"
+  },
+  {
+   "id": "1585310583366877235",
+   "waktu": "2026-12-23T14:48:29.480Z",
+   "game": "snipe-for-animals",
+   "platform": "roblox",
+   "server": "Snipe For Animals",
+   "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1585308120299737203",
+   "channelAsal": "Snipe For Animals #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The Frost Giant King Mystery in Subzero is now around 3× as rare and earns more than a Frost Hydra! All previously caught ones will become exclusive Legacy Frost Kings with their original earnings!",
+   "ai": true
+  },
+  {
+   "id": "1585310744101257248",
+   "waktu": "2026-12-23T14:44:09.289Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1585307028979716107",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here star shards are staying do not throw them all away thinking they are leaving",
+   "ai": true
+  },
+  {
+   "id": "1585311234557878354",
+   "waktu": "2026-12-23T15:00:51.977000+00:00",
+   "jenis": "follow",
+   "game": "my-avatar",
+   "platform": "roblox",
+   "server": "My Avatar #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585311288710660097",
+   "waktu": "2026-12-23T14:59:28.583Z",
+   "game": "blade-odyssey",
+   "platform": "roblox",
+   "server": "Blade Odyssey",
+   "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
+   "channelAsal": "Blade Odyssey #updates",
+   "kode": [
+    {
+     "code": "Christmas 2026",
+     "reward": "Christmas Hat + exclusive title",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# ⚔️ UPDATE 6: ELBAF 🌩️ @everyone The land of giants is open, a new Battle Pass is here, and it's finally time to fight each other! ## 2 New Islands <:0_PlusOne:1583368569805213727> <:0_PlusOne:1583368569805213727> - **Elbaf:** home of **Gunko** and the boss **Leopard Lucci**. T",
    "ai": true
   }
  ]

@@ -4258,3 +4258,16 @@ Catatan AI: Keempat kode digabung dalam satu kalimat dengan 'for free items'. Ha
 
 **Tanpa kode & tanpa catatan (1):** Restaurant Tycoon 3 (berubah +1/−0 baris)
 
+## 2026-12-23 15:16 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 4 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Doodle World · 991 pemain · [deskripsi](https://www.roblox.com/games/5116869569/)
+Versi 2026-12-23 15:02 UTC · berubah +1/−1 baris
+  + `🎄Christmas event has been added! Go to Snowpeak Alcove (after you obtain the first key)  to go on Expeditions!`
+  − `🎉 Event tint Joyful & Frigid have been readded!`
+Kode: tidak ada
+Ragu: BungoPizza, 225KLikes, 225KLikes1, YippeeGems
+Catatan AI: Keempat kode ada di daftar 'Previous Codes', jadi sudah tidak berlaku dan tidak diambil sebagai kode. Dicatat di ragu untuk dicek manual. 'New code at 250K Likes!' adalah target like, bukan kode.
+
+**Tanpa kode & tanpa catatan (1):** Make Soccer Players (berubah +9/−0 baris)
+

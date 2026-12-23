@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:12:01.269Z",
+ "updatedAt": "2026-12-23T15:16:18.750Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1171,6 +1171,22 @@
     "isi": {
      "id": "Pembaruan ini membuka dunia Buccaneer Bay dengan tiga zona baru, 45 ikan baru, rod dan bait baru, serta mata uang Doubloons. Dunia ini terbuka setelah mencapai Rebirth 2.",
      "en": "This update opens Buccaneer Bay with three new zones, 45 new fish, new rods and baits, and the new currency Doubloons. It is unlocked by reaching Rebirth 2."
+    }
+   }
+  ],
+  "cave-casualties": [
+   {
+    "id": "1585303673846886118",
+    "waktu": "2026-12-23T14:30:49.363Z",
+    "url": "https://www.roblox.com/events/7546449447423705720",
+    "jenis": "update",
+    "judul": {
+     "id": "Winter Season: BLOCK & PARRY, biome baru, dan senjata baru",
+     "en": "Winter Season: BLOCK & PARRY, new biomes and new weapons"
+    },
+    "isi": {
+     "id": "Ada 3 biome baru (Molten nether, Infected fungus lands, Frozen tundras), 4+ senjata baru termasuk Tactical Pistol, trait LEGENDARY HEAVY, buff untuk Paramedic dan Swordmaster, serta hadiah Advent Calendar waktu terbatas.",
+     "en": "It has 3 new biomes (Molten nether, Infected fungus lands, Frozen tundras), 4+ new weapons including the Tactical Pistol, the LEGENDARY trait HEAVY, buffs for Paramedic and Swordmaster, and limited-time Advent Calendar rewards."
     }
    }
   ],
@@ -3743,6 +3759,23 @@
     "isi": {
      "id": "Update ini menghadirkan senjata RPG, skin dan quest tambahan untuk Christmas Event, serta logika matchmaking yang diperbarui.",
      "en": "This update adds the RPG weapon, more skins and quests for the Christmas Event, and updated matchmaking logic."
+    }
+   }
+  ],
+  "primeval-earth": [
+   {
+    "id": "1585311738671336124",
+    "waktu": "2026-12-23T15:02:52.167Z",
+    "url": "https://www.roblox.com/events/2085330439037387324",
+    "jenis": "event",
+    "sampai": "2027-02-20",
+    "judul": {
+     "id": "Primeval Earth Christmas: Frostbound Era dengan map baru",
+     "en": "Primeval Earth Christmas: Frostbound Era brings a new map"
+    },
+    "isi": {
+     "id": "Event waktu terbatas ini berisi map baru, dino dan skin baru seperti Woolly Mammoth, Saber Tooth, dan Colossal T. rex, 50 level di ICE PASS, serta story quests.",
+     "en": "This limited-time event has a new map, new dinos and skins such as Woolly Mammoth, Saber Tooth and Colossal T. rex, 50 levels in the ICE PASS, and story quests."
     }
    }
   ],
@@ -6562,7 +6595,9 @@
   "1585310583366877235": "fb59bdf05865",
   "1585311288710660097": "9f1f0405b253",
   "1585312216624668924": "dadb3fc43ad6",
-  "1585313454015778868": "20ccc77c37b6"
+  "1585313454015778868": "20ccc77c37b6",
+  "1585303673846886118": "94b085545c1e",
+  "1585311738671336124": "cca5b21916a5"
  },
  "ditahan": []
 }
