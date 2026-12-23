@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:07:37.411Z",
+ "updatedAt": "2026-12-23T16:11:47.428Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5439,17 +5439,33 @@
    {
     "id": "1584457190289313854",
     "waktu": "2026-12-21T06:26:12.359Z",
-    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1584456940321251452",
-    "jenis": "jadwal",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585327160820895957",
+    "jenis": "update",
     "sampai": "2026-12-26",
+    "kode": [
+     "ATRIBUTETOTHEWEST"
+    ],
     "judul": {
      "id": "The Story Begins",
      "en": "The Story Begins"
     },
     "isi": {
-     "id": "Update The Story Begins dijadwalkan rilis pada 26 Desember 2026 pukul 00:00 UTC.",
-     "en": "The Story Begins update is scheduled to release on 26 December 2026 at 00:00 UTC."
-    }
+     "id": "Update The Story Begins dimajukan dan rilis pada 24 Desember 2026 pukul 00:00 UTC, lebih awal dari jadwal semula 26 Desember.",
+     "en": "The Story Begins update has been moved up and releases on 24 December 2026 at 00:00 UTC, earlier than the original 26 December schedule."
+    },
+    "rincian": {
+     "id": [
+      "Jadwal: rilis 24 Desember 2026 pukul 00:00 UTC",
+      "Warbond gratis: tersedia di Trench Decay dan Dead West 1912, berisi outfit ikonik dari The Good, The Bad, and The Ugly",
+      "Cara klaim: masukkan kode redeem setelah update keluar"
+     ],
+     "en": [
+      "Schedule: releases 24 December 2026 at 00:00 UTC",
+      "Free warbond: available in Trench Decay and Dead West 1912, with the iconic outfit from The Good, The Bad, and The Ugly",
+      "How to claim: enter the redeem code once the update is out"
+     ]
+    },
+    "besar": true
    }
   ],
   "twilight-daycare": [
@@ -6680,7 +6696,8 @@
   "1585284627625555318": "16988e352ebf",
   "1585326327216167053": "dbfbcfdc9850",
   "1585326211955976864": "a215b1563c1f",
-  "1585326275269281118": "2114a5830671"
+  "1585326275269281118": "2114a5830671",
+  "1585327654964564121": "f601e0ee72e4"
  },
  "ditahan": []
 }
