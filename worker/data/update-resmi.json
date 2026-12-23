@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T21:16:04.189Z",
+ "updatedAt": "2026-12-23T22:08:55.924Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -331,6 +331,22 @@
     "isi": {
      "id": "Event kalender ini memberi 2X Bucks dan XP di tiga waktu: 12:00am Pacific, 8:00am Pacific, dan 4:00pm Pacific. Semua pemain mendapat 2D Kitty sementara; 20 Needs pada 2D Kitty memberi 2D Box.",
      "en": "This calendar event gives 2X Bucks and XP at three times: 12:00am Pacific, 8:00am Pacific, and 4:00pm Pacific. All players get a temporary 2D Kitty; completing 20 Needs on it earns a 2D Box."
+    }
+   }
+  ],
+  "adventure-time-rpg": [
+   {
+    "id": "1585416948215723685",
+    "waktu": "2026-12-23T22:00:56.077Z",
+    "url": "https://www.roblox.com/events/4316097022280205067",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 12 hadirkan Ice Kingdom Fishing Spot",
+     "en": "Update 12 brings the Ice Kingdom Fishing Spot"
+    },
+    "isi": {
+     "id": "Ada fishing spot baru bertema beku, Ice Kingdom Fishing Spot, tempat pemain bisa bersantai sambil memancing.",
+     "en": "A new frozen fishing spot, the Ice Kingdom Fishing Spot, lets players sit back, relax and fish."
     }
    }
   ],
@@ -1663,6 +1679,38 @@
     "isi": {
      "id": "Isi Update 3 mencakup galaxy, rank, dan senjata baru serta satu raid baru. Update ini disertai ADMIN ABUSE.",
      "en": "Update 3 includes new galaxies, new ranks, new weapons and a new raid. It comes with ADMIN ABUSE."
+    }
+   }
+  ],
+  "detective-duck": [
+   {
+    "id": "1584721028569908610",
+    "waktu": "2026-12-21T23:55:35.904Z",
+    "url": "https://www.roblox.com/events/7398124970878042672",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Christmas Advent Calendar bagikan hadiah gratis harian",
+     "en": "Christmas Advent Calendar offers a free gift daily"
+    },
+    "isi": {
+     "id": "Kunjungi Santa di lobby untuk membuka pintu kalender. Ada hadiah gratis baru setiap hari sampai 25 Desember.",
+     "en": "Visit Santa in the lobby to open the calendar doors. There is a new free gift every day until 25 December."
+    }
+   },
+   {
+    "id": "1583876787745175525",
+    "waktu": "2026-12-19T16:00:53.206Z",
+    "url": "https://www.roblox.com/events/8755904015866397322",
+    "jenis": "event",
+    "sampai": "2026-12-20",
+    "judul": {
+     "id": "Weekly case [SCHOOL]: siapa pencuri Laptop?",
+     "en": "[SCHOOL] weekly case: who stole the Laptop?"
+    },
+    "isi": {
+     "id": "Weekly case eksklusif ini menantang pemain memecahkan kasus pencurian Laptop.",
+     "en": "This exclusive weekly case challenges players to solve the theft of the Laptop."
     }
    }
   ],
@@ -6967,7 +7015,24 @@
   "1585401629552345421": "456e4638fdf7",
   "1585404224735332356": "cea1931933fb",
   "1585399276740548934": "c633c1ee3292",
-  "1585397695828010823": "3b7dfd3b6b59"
+  "1585397695828010823": "3b7dfd3b6b59",
+  "1585326194067835459": "a936eb084cfb",
+  "1585326116045588492": "f451b15e6a96",
+  "1585083434870476187": "c438dc2066be",
+  "1584358526234057112": "b546864cacb3",
+  "1583996319998497750": "afae69ac65bd",
+  "1583633853417941270": "0d722bff9103",
+  "1583514416661328097": "bf323a04e766",
+  "1585416713011611334": "39ec4c7ae75d",
+  "1585416948215723685": "0f110aa5ccd0",
+  "1584721028569908610": "520bb69e4099",
+  "1583876787745175525": "beb5ac347d9f",
+  "1583514365553241663": "d497e2dd3fa0",
+  "1583271476692552704": "77fba0d3c06d",
+  "1582909056938303988": "53ff6d8c83ee",
+  "1585416803445058900": "f5d166a4b0e1",
+  "1585416898555031025": "5b066b6cb1a5",
+  "1585416758465710625": "4c673b0712b7"
  },
  "ditahan": []
 }

@@ -4480,3 +4480,21 @@ Catatan AI: Dua kode aktif disebut di baris 'Current Active Codes'. 'Next code a
 
 **Tanpa kode & tanpa catatan (1):** Ghost Driver (berubah +1/−1 baris)
 
+## 2026-12-23 22:08 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Detective Duck · 5953 pemain · [deskripsi](https://www.roblox.com/games/131572543049913/)
+Versi 2026-12-23 22:02 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; hanya ajakan join grup, like, favorite, dan notifikasi.
+
+### DONT SPLASH · 7395 pemain · [deskripsi](https://www.roblox.com/games/119958473240233/)
+Versi 2026-12-23 22:02 UTC · berubah +3/−2 baris
+  + `This is an unofficial fan-made game inspired by The Infinite Shift: Backrooms, available on`
+  + `Steam. This Roblox experience is not affiliated with, authorized by, or endorsed by the original`
+  + `developer.`
+  − `DONT SPLASH V2`
+  − `DONT SPLASH is inspired by the eerie atmosphere of the Poolrooms and House of the Locust.`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem; 'DONT SPLASH, IT KNOWS' adalah kalimat promosi, bukan kode.
+
