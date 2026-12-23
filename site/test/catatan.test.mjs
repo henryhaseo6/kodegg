@@ -28,7 +28,7 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     const w = c.update.map((u) => Date.parse(u.waktu));
     assert.ok(w.every(Number.isFinite) && w.every((t, i) => !i || t <= w[i - 1]), `${game}: urutan update`);
     // Tiap update menaut pengumumannya, atau halamannya menyebut Discord/situs resmi/halaman Roblox-nya sekali.
-    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|page\.onstove\.com|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
+    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|page\.onstove\.com|www\.biggames\.io|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
     for (const l of ["id", "en"]) {
       for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
       if (c.tier?.bawah) assert.ok(c.tier.bawah[l], `${game} tier bawah ${l}`);
@@ -722,6 +722,46 @@ test("Epic Seven: kode ada di riwayat resminya, hero dan riwayat banner konsiste
   for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
   const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
   assert.deepEqual([...yatim("epic-seven", berkas), ...yatim("epic-seven-karakter", new Set(BERPOTRET.map(url)))], []);
+});
+
+test("Pet Simulator 99: tiap update tercatat, tabel pet dan hadiah lengkap, dua bahasa berangka sama, dan gambar lengkap", async () => {
+  const { existsSync, readdirSync } = await import("node:fs");
+  const { BERIKON, HADIAH, urlPet } = await import("../src/catatan/pet-simulator-99-tabel.mjs");
+  const c = catatanGame("petsim99"), nomor = c.update.map((u) => Number(/^https:\/\/www\.biggames\.io\/post\/pet-simulator-99-update-(\d+)$/.exec(u.url)?.[1]));
+  assert.ok(nomor.at(-1) === 72 && nomor.every((n, i) => !i || nomor[i - 1] === n + 1), "tak ada nomor yang terlewat");
+  for (const [i, u] of c.update.entries()) {
+    // Selalu terbit hari Sabtu, dan belum ada yang ditulis sebelum terbit.
+    assert.ok(new Date(u.waktu).getUTCDay() === 6 && Date.parse(u.waktu) <= Date.now(), u.en[0]);
+    for (const l of ["id", "en"]) assert.ok(u[l][0].endsWith(` (Update ${nomor[i]})`), u[l][0]);
+  }
+  // Ringkasan otomatis dari pengumuman update yang sama tak ikut tampil, update berikutnya tampil.
+  const { gabungRiwayat } = await import("../src/lib/halaman-game.mjs"), auto = (waktu) => ({ id: waktu, waktu, jenis: "update", judul: { id: "a", en: "a" }, isi: { id: "b", en: "b" }, url: "https://discord.com/channels/1/2/3" });
+  const tampil = gabungRiwayat(c, [auto("2026-12-19T17:33:43.591Z"), auto("2026-12-26T17:10:00Z")], Date.parse("2026-12-27T00:00:00Z"));
+  assert.deepEqual(tampil.filter((u) => u.otomatis).map((u) => u.waktu), ["2026-12-26T17:10:00Z"]);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of c.update) {
+    assert.equal(u.rincian.id.length, u.rincian.en.length, u.en[0]);
+    u.rincian.id.forEach((s, i) => { assert.ok(s && !/undefined/.test(s + u.rincian.en[i]), s); assert.equal(n(s), n(u.rincian.en[i]), s); });
+  }
+  for (const x of c.angka) for (const b of x.baris) assert.equal(n(b.id), n(b.en), `${x.judul.en}: ${b.nama.en ?? b.nama}`);
+  for (const x of c.tabel) for (const [i, r] of x.data.id.entries()) {
+    assert.ok(r.length === x.kolom.id.length && r.every((s) => s && !/undefined|NaN/.test(s)), r[0]);
+    assert.equal(n(r.join(" | ")), n(x.data.en[i].join(" | ")), r[0]);
+  }
+  // Peringkat hadiah bersambung dari 1 sampai batas terakhirnya.
+  for (const [nama, batas] of [["RNG Leaderboards", 10000], ["RNG League", 5000]]) {
+    let akhir = 0;
+    for (const [, r] of HADIAH.data.en.filter((x) => x[0] === nama)) {
+      const [a, b = a] = r.replaceAll(",", "").split("-").map(Number);
+      assert.equal(a, akhir + 1, `${nama} ${r}`);
+      akhir = b;
+    }
+    assert.equal(akhir, batas, nama);
+  }
+  const ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url)), berkas = new Set(c.update.flatMap((u) => [u.gambar.src, u.gambar.besar]));
+  for (const b of [...berkas, ...BERIKON.map(urlPet)]) assert.ok(ada(b), b);
+  const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
+  assert.deepEqual([...yatim("pet-simulator-99", berkas), ...yatim("pet-simulator-99-pet", new Set(BERIKON.map(urlPet)))], []);
 });
 
 test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {

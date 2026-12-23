@@ -32,7 +32,7 @@ export const subDariSlug = (slug, lang) => SUB_KEYS.find((k) => SUB[k][lang] ===
  */
 export function gabungRiwayat(catatan, otomatis, now = Date.now()) {
   const tulis = (catatan.update ?? []).map((u) => ({ ...u, otomatis: false }));
-  const batas = Date.parse(tulis[0]?.waktu ?? "") + 60_000 || 0; // detiknya dibulatkan di catatan
+  const batas = Date.parse(tulis[0]?.diumumkan ?? tulis[0]?.waktu ?? "") + 60_000 || 0; // detiknya dibulatkan di catatan
   const auto = (otomatis ?? [])
     .filter((u) => u.judul?.id && u.judul?.en && Date.parse(u.waktu) > batas)
     .filter((u) => u.jenis !== "jadwal" || (u.sampai ? Date.parse(`${u.sampai}T23:59:59Z`) : Date.parse(u.waktu) + 3 * 864e5) > now)
