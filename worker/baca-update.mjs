@@ -41,7 +41,7 @@ import { arsipAda } from "./baca-kode-ai.mjs";
 import { konteksArsip } from "./src/arsip.mjs";
 import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
-import { hanyaKode, tulisEntri } from "./src/entri-update.mjs";
+import { hanyaKode, takaranKonteks, tulisEntri } from "./src/entri-update.mjs";
 import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sudahLewat } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
@@ -242,8 +242,8 @@ async function main() {
     const cumaKode = jatah.filter((x) => permanen.has(x.game) && hanyaKode(x.teks, kita.get(x.game)));
     const diProses = new Set(jatah.map((x) => x.id)), modelRingkas = modelBoleh(MODEL_RINGKAS, bacaBiaya(DATA)) ?? MODEL, modelEntri = modelBoleh(MODEL_ENTRI, bacaBiaya(DATA)) ?? MODEL, arsip = arsipAda();
     const bahan = jatah.filter((x) => permanen.has(x.game) && !cumaKode.includes(x)).map((x) => {
-      const k = konteksArsip(arsip, { ...feed.pesan.find((p) => p.id === x.id), ...x }, { server: SERVER_RESMI }), tulisan = new Set(jatah.filter((y) => y.game === x.game).map((y) => y.teks.slice(0, 80)));
-      return { ...x, sebelumnya: gabungKonteks(k.sebelumnya, sebelumnya(feed.pesan, teks, x, { kecuali: diProses })).filter((y) => !tulisan.has(y.teks.slice(0, 80))), terkait: k.terkait };
+      const t = takaranKonteks(x.teks), k = konteksArsip(arsip, { ...feed.pesan.find((p) => p.id === x.id), ...x }, { server: SERVER_RESMI, ...t }), tulisan = new Set(jatah.filter((y) => y.game === x.game).map((y) => y.teks.slice(0, 80)));
+      return { ...x, sebelumnya: gabungKonteks(k.sebelumnya, sebelumnya(feed.pesan, teks, x, { kecuali: diProses, maks: t.maks, huruf: t.huruf }), t.maks).filter((y) => !tulisan.has(y.teks.slice(0, 80))), terkait: k.terkait };
     });
     // Obrolan di channel pengumuman disisihkan Haiku dulu. Yang sudah punya entri (pesannya diedit), event Roblox,
     // dan artikel situs resmi selalu ke penulisnya.
@@ -271,7 +271,7 @@ async function main() {
   isi.ditahan = ditahanBerlaku([...(lama.ditahan ?? []), ...r.tahan].filter((t) => !dihapus.has(t.id)), isi);
   const tayang = r.update.filter((u) => u.judul);
   console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${(r.biaya ?? 0).toFixed(4)}`);
-  if (r.lengkap?.masuk) console.log(`Entri halaman Update: ${r.lengkap.update.length} entri, ${r.lengkap.gagal.length} pesan diserahkan ke ringkasan singkat · ${r.lengkap.masuk} token masuk, ${r.lengkap.keluar} keluar ≈ $${r.lengkap.biaya.toFixed(4)}`);
+  if (r.lengkap?.masuk) console.log(`Entri halaman Update: ${r.lengkap.update.length} entri, ${r.lengkap.gagal.length} pesan diserahkan ke ringkasan singkat · ${Math.round(r.lengkap.masuk)} token masuk (setara), ${r.lengkap.keluar} keluar ≈ $${r.lengkap.biaya.toFixed(4)}`);
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}]${u.rincian ? ` ${u.rincian.id.length} poin` : ""} ${u.judul.id}`);
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...isi }, null, 1) + "\n");

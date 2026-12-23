@@ -9,8 +9,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// USD per 1 juta token (platform.claude.com, dicek 22 Des 2026).
-export const HARGA = { "claude-haiku-5-5": { masuk: 0.1, keluar: 0.5 }, "claude-sonnet-5-5": { masuk: 2, keluar: 10 }, "claude-sonnet-5-6": { masuk: 2, keluar: 10 } };
+// USD per 1 juta token (platform.claude.com, dicek 23 Des 2026). `baca` = token masuk yang sudah ada di cache.
+export const HARGA = { "claude-haiku-5-5": { masuk: 0.1, keluar: 0.5, baca: 0.01 }, "claude-sonnet-5-5": { masuk: 2, keluar: 10, baca: 0.1 }, "claude-sonnet-5-6": { masuk: 2, keluar: 10, baca: 0.1 } };
 export const MURAH = "claude-haiku-5-5";
 const TANGGAL_ISI = 26, SIMPAN_HARI = 70;
 const REM = 0.85, HENTI = 0.97, SEHARI = 0.1;
@@ -23,6 +23,18 @@ export const usd = (model, masuk, keluar) => {
   if (!h) throw new Error(`harga ${model} belum dicatat di biaya-ai.mjs`);
   return (masuk * h.masuk + keluar * h.keluar) / 1e6;
 };
+
+/**
+ * Petunjuk yang selalu sama disimpan di cache API selama satu jam: dibaca lagi cuma 5% harga, menulisnya 2x
+ * harga. Untung mulai pemakaian ketiga dalam sejam; tiap pembacaan memperpanjang umurnya.
+ */
+export const petunjukTersimpan = (teks) => [{ type: "text", text: teks, cache_control: { type: "ephemeral", ttl: "1h" } }];
+
+/** Token masuk satu jawaban, disetarakan ke harga token biasa (cache ditulis 1,25x atau 2x, dibaca `baca`). Murni. */
+export function masukSetara(model, usage) {
+  const u = usage ?? {}, h = HARGA[model], sejam = u.cache_creation?.ephemeral_1h_input_tokens ?? 0;
+  return (u.input_tokens ?? 0) + ((u.cache_creation_input_tokens ?? sejam) - sejam) * 1.25 + sejam * 2 + (u.cache_read_input_tokens ?? 0) * (h ? h.baca / h.masuk : 0.1);
+}
 
 /** Awal siklus kredit yang sedang berjalan, "YYYY-MM-DD" UTC. Murni. */
 export function awalSiklus(now = Date.now()) {
