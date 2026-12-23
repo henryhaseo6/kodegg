@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:21:39.142Z",
+ "updatedAt": "2026-12-23T05:41:53.311Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2117,7 +2117,7 @@
    {
     "id": "1584707145315550000",
     "waktu": "2026-12-21T23:00:25.878Z",
-    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1584696657159917709",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585167731613900913",
     "jenis": "update",
     "sampai": "2027-01-11",
     "kode": [
@@ -2128,8 +2128,8 @@
      "en": "The Christmas Update"
     },
     "isi": {
-     "id": "Christmas Event dengan quest 11 chapter, boss Yeti, dan Yuletide Terror hadir bersama quest log baru, rework Wyrmkin, dan rework Devourer.",
-     "en": "The Christmas Event adds an 11-chapter quest, the Yeti boss, and the Yuletide Terror, along with a new quest log and reworks of Wyrmkin and Devourer."
+     "id": "Christmas Event dengan quest 11 chapter, boss Yeti, dan Yuletide Terror hadir bersama quest log baru, rework Wyrmkin, dan rework Devourer. Ada juga Christmas Lobby OST baru.",
+     "en": "The Christmas Event with an 11-chapter quest, the Yeti boss, and the Yuletide Terror arrives with a new quest log, a Wyrmkin rework, and a Devourer rework. There is also a new Christmas Lobby OST."
     },
     "rincian": {
      "id": [
@@ -2140,17 +2140,17 @@
       "Quests: quest log baru dan 8 side quest yang memberi Runes dan class XP",
       "Boss: Ironsnout's Mine jadi map baru, dan Blood Moon Wolf menggantikan Dire Wolf",
       "Race: Wyrmkin dirombak, Jadescale dan Yulestag hanya sampai 11 Januari",
-      "Balance dan perbaikan: banyak class, oath, gear, dan bug disesuaikan"
+      "Musik: Christmas Lobby OST baru"
      ],
      "en": [
       "Event: The Stolen Yule starts by talking to Lucien in the lobby, an 11-chapter quest",
-      "Bosses: the event-exclusive Yeti, and the Yuletide Terror with a second ending for the Hollow Below",
+      "Bosses: The Yeti is event exclusive, and The Yuletide Terror comes with a second ending for the Hollow Below",
       "Yuletide Terror: needs chapter 11 and Dread 20 or higher, a party of 4 is recommended",
-      "Presents: event currency from fights, clears, daily errands, fishing, and gifts in the lobby",
-      "Quests: a new quest log and 8 side quests that pay Runes and class XP",
-      "Bosses: Ironsnout's Mine is a new map, and the Blood Moon Wolf replaces the Dire Wolf",
-      "Races: Wyrmkin was reworked, and Jadescale and Yulestag are only available until January 11",
-      "Balance and fixes: many classes, oaths, gear, and bugs were adjusted"
+      "Presents: event currency from fights, clears, daily errands, fishing, and lobby rewards",
+      "Quests: a new quest log and 8 side quests that give Runes and class XP",
+      "Bosses: Ironsnout's Mine is a new map, and Blood Moon Wolf replaces Dire Wolf",
+      "Race: Wyrmkin was reworked, Jadescale and Yulestag are only available until 11 January",
+      "Music: a new Christmas Lobby OST"
      ]
     },
     "besar": true
@@ -6265,7 +6265,11 @@
   "1585148177844281437": "e8510111ecd5",
   "1585150273616220213": "3a604c44bc62",
   "1585162459868696631": "45b232843674",
-  "1585163636408848527": "46974f7d1545"
+  "1585163636408848527": "46974f7d1545",
+  "1585169639128825927": "a9244533604e",
+  "1585169639082692631": "214dcc238006",
+  "1585168081397874901": "dac288a54f6a",
+  "1585167947532476429": "c3cd92b33f7b"
  },
  "ditahan": []
 }
