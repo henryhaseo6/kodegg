@@ -16,7 +16,13 @@ const EVENT = /^https:\/\/www\.roblox\.com\/events\/\d+/;
 /** Pengumuman developer yang tautannya event Roblox (19 Des 2026): jalurnya sama dengan pengumuman
  * Discord, tapi sumbernya harus disebut apa adanya. */
 export const dariEvent = (url) => EVENT.test(url ?? "");
-export const namaPengumuman = (url, lang) => (dariEvent(url) ? (lang === "id" ? "event resmi di Roblox" : "official Roblox event") : namaSumber("Discord resmi", lang));
+// Papan pengumuman developer sendiri di luar Discord (Epic Seven di STOVE, 23 Des 2026): jalurnya sama juga.
+const SITUS = /^https:\/\/page\.onstove\.com\//;
+export const dariSitus = (url) => SITUS.test(url ?? "");
+export const namaPengumuman = (url, lang) =>
+  dariEvent(url) ? (lang === "id" ? "event resmi di Roblox" : "official Roblox event")
+  : dariSitus(url) ? (lang === "id" ? "situs resmi" : "official site")
+  : namaSumber("Discord resmi", lang);
 
 /** Nama tampilan sumber. `awal` = huruf pertama kapital (daftar di halaman Sumber). */
 export function namaSumber(nama, lang, { awal = false } = {}) {

@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { namaSumber } from "../src/lib/nama-sumber.mjs";
+import { dariSitus, namaPengumuman, namaSumber } from "../src/lib/nama-sumber.mjs";
 import { SUMBER, SUMBER_KOMUNITAS } from "../../worker/src/sources/discord-resmi.mjs";
 
 test("nama sumber Discord diterjemahkan di EN, apa adanya di ID; nama diri tak berubah", () => {
@@ -22,4 +22,12 @@ test("baris kode & halaman Sumber memakai namaSumber, bukan nama mentah", () => 
   const baca = (f) => readFileSync(new URL(`../src/components/${f}`, import.meta.url), "utf8");
   assert.match(baca("CodeRow.astro"), /namaSumber\(s, lang\)/);
   assert.match(baca("SumberPage.astro"), /namaSumber\(s\.name, lang/);
+});
+
+test("pengumuman di papan STOVE disebut situs resmi, bukan Discord", () => {
+  const u = "https://page.onstove.com/epicseven/global/view/14660637";
+  assert.equal(namaPengumuman(u, "id"), "situs resmi");
+  assert.equal(namaPengumuman(u, "en"), "official site");
+  assert.equal(namaPengumuman("https://discord.com/channels/1/2/3", "en"), "official Discord");
+  for (const x of [null, "https://page.onstove.com.palsu.id/", "https://epic7.onstove.com/en/coupon"]) assert.equal(dariSitus(x), false);
 });

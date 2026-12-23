@@ -28,7 +28,7 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     const w = c.update.map((u) => Date.parse(u.waktu));
     assert.ok(w.every(Number.isFinite) && w.every((t, i) => !i || t <= w[i - 1]), `${game}: urutan update`);
     // Tiap update menaut pengumumannya, atau halamannya menyebut Discord/situs resmi/halaman Roblox-nya sekali.
-    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
+    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|page\.onstove\.com|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
     for (const l of ["id", "en"]) {
       for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
       if (c.tier?.bawah) assert.ok(c.tier.bawah[l], `${game} tier bawah ${l}`);
@@ -679,6 +679,49 @@ test("Arknights: Endfield: kode tercatat, operator dan riwayat banner konsisten,
   for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
   const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
   assert.deepEqual([...yatim("endfield", berkas), ...yatim("endfield-karakter", new Set(NAMA.map(url)))], []);
+});
+
+test("Epic Seven: kode ada di riwayat resminya, hero dan riwayat banner konsisten, dua bahasa berangka sama, dan gambar lengkap", async () => {
+  const { existsSync, readdirSync } = await import("node:fs");
+  const { ARENA, BERPOTRET, DROP, K, MYSTIC, NAMA } = await import("../src/catatan/epic-seven-karakter.mjs");
+  const { RIWAYAT_E7 } = await import("../../worker/src/riwayat-e7.mjs");
+  const c = catatanGame("e7"), punya = new Set(RIWAYAT_E7.flatMap((p) => p.kode.map((k) => k.code)));
+  assert.deepEqual(c.update.flatMap((u) => u.kode).filter((k) => !punya.has(k)), []);
+  assert.equal(c.update.length, 24);
+  assert.ok(c.update.every((u, i) => !i || Date.parse(c.update[i - 1].waktu) > Date.parse(u.waktu)), "terbaru dulu");
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && /^https:\/\/page\.onstove\.com\/epicseven\/global\/view\/\d{8}$/.test(u.url)));
+  assert.equal(new Set(NAMA).size, 25);
+  for (const [n, k, e, a, lewat, art] of K) {
+    assert.ok(["Knight", "Warrior", "Thief", "Ranger", "Mage", "Soul Weaver"].includes(k) && ["Fire", "Ice", "Earth", "Light", "Dark", "Aether"].includes(e), n);
+    // Hero Moonlight dan Aether lewat Mystic Summon tanpa Artifact, hero Covenant lewat Drop Rate Up dengan Artifact-nya. Renoa dibagikan gratis.
+    if (n !== "Renoa") assert.equal(lewat === "Mystic Summon", ["Light", "Dark", "Aether"].includes(e), n);
+    assert.equal(!art, lewat === "Mystic Summon", n);
+    if (lewat === "Mystic Summon") assert.ok(MYSTIC.some((m) => m[0] === a && m[2]?.length === 1 && m[2][0] === n), `${n} di Mystic Summon`);
+    // Tiap hero baru disebut sekali di update tepat pada atau sebelum tanggal keluarnya.
+    const u = c.update.filter((x) => x.rincian.en.some((s) => s.startsWith(`New 5★ hero: ${n} (`)));
+    assert.ok(u.length === 1 && u[0].waktu.slice(0, 10) <= a && Date.parse(a) - Date.parse(u[0].waktu) < 9 * 864e5, n);
+  }
+  // Mystic Summon tak pernah bertumpuk dan selalu bersambung.
+  MYSTIC.forEach((m, i) => { assert.ok(m[0] < m[1], m[0]); if (i) assert.equal(m[1], MYSTIC[i - 1][0], m[0]); });
+  // Hero baru tiga minggu (Politis dan Haru memang bertumpuk seminggu), rerun selalu satu minggu.
+  assert.ok(DROP.filter((d) => d[4] !== "ulang").every((d) => Date.parse(d[3]) - Date.parse(d[2]) === 21 * 864e5));
+  assert.ok(DROP.filter((d) => d[4] === "ulang").every((d) => Date.parse(d[3]) - Date.parse(d[2]) === 7 * 864e5));
+  assert.ok(ARENA.every((a, i) => a.length === 4 && (!i || a[1] <= ARENA[i - 1][1])));
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of x.data[l]) {
+    assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
+    assert.ok(r.every((s) => s && !/undefined|NaN/.test(s)), `${x.judul.en}: ${r[0]}`);
+  }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of c.update) {
+    assert.equal(u.rincian.id.length, u.rincian.en.length, u.en[0]);
+    u.rincian.id.forEach((s, i) => { assert.ok(!/undefined/.test(s + u.rincian.en[i]), s); assert.equal(n(s), n(u.rincian.en[i]), s); });
+  }
+  const url = c.karakter.tabel[0].ikon.url, ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  for (const x of BERPOTRET) assert.ok(ada(url(x)), x);
+  const berkas = new Set(c.update.flatMap((u) => (u.gambar ? [u.gambar.src, u.gambar.besar] : [])));
+  for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
+  const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
+  assert.deepEqual([...yatim("epic-seven", berkas), ...yatim("epic-seven-karakter", new Set(BERPOTRET.map(url)))], []);
 });
 
 test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {
