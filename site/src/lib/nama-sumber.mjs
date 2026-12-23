@@ -7,10 +7,12 @@
 const EN = {
   "Discord resmi": "official Discord",
   "Discord komunitas": "community Discord",
+  kingshotwiki: "official Kingshot wiki",
 };
 
 // Nama diri yang kuncinya bukan ejaan aslinya.
 const TAMPIL = { whiteoutredeem: "Whiteout Redeem", kingshotredeem: "Kingshot Redeem" };
+const TAMPIL_ID = { kingshotwiki: "wiki resmi Kingshot" };
 
 const EVENT = /^https:\/\/www\.roblox\.com\/events\/\d+/;
 /** Pengumuman developer yang tautannya event Roblox (19 Des 2026): jalurnya sama dengan pengumuman
@@ -26,6 +28,6 @@ export const namaPengumuman = (url, lang) =>
 
 /** Nama tampilan sumber. `awal` = huruf pertama kapital (daftar di halaman Sumber). */
 export function namaSumber(nama, lang, { awal = false } = {}) {
-  const n = TAMPIL[nama] ?? (lang === "id" ? nama : EN[nama] ?? nama);
+  const n = TAMPIL[nama] ?? (lang === "id" ? TAMPIL_ID[nama] ?? nama : EN[nama] ?? nama);
   return awal && n !== nama ? n[0].toUpperCase() + n.slice(1) : n;
 }

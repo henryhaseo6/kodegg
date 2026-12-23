@@ -7,6 +7,7 @@
 //
 // Skill = [nama, efek[], syarat?]. Efek = [siapa, stat, nilai, giliran?] atau { id, en } untuk yang tak bisa
 // ditulis sebagai stat. Istilah stat memakai bahasa gamenya. siapa "" = semua pasukanmu.
+import { buatTulis } from "../lib/tulis-skill.mjs";
 const AT = "Attack", DF = "Defense", LT = "Lethality", HP = "Health", DD = "Damage Dealt", DT = "Damage Taken";
 const x = (id, en) => ({ id, en });
 
@@ -20,30 +21,7 @@ const SIAPA = {
   e: ["musuh", "Enemy"], eI: ["Infantry musuh", "Enemy Infantry"], eM: ["Marksman musuh", "Enemy Marksman"],
   eIL: ["Infantry & Lancer musuh", "Enemy Infantry & Lancer"], eLM: ["Lancer & Marksman musuh", "Enemy Lancer & Marksman"], t: ["target", "Target"],
 };
-const giliran = (n, id) => (id ? `${n} giliran` : `${n} turn${n > 1 ? "s" : ""}`);
-
-/** Satu skill → kalimat pendek. Murni. */
-export function tulisSkill([, efek, s = {}], lang) {
-  const id = lang === "id";
-  const isi = efek.map((e) => {
-    if (!Array.isArray(e)) return e[lang];
-    const [w, stat, nilai, d] = e, n = w ? SIAPA[w][id ? 0 : 1] : "";
-    return (id ? [stat, n, nilai] : [n, stat, nilai]).filter(Boolean).join(" ") + (d ? (id ? ` selama ${giliran(d, id)}` : ` for ${giliran(d, id)}`) : "");
-  }).join(", ");
-  const syarat = [
-    s.p && (id ? `peluang ${s.p}%` : `${s.p}% chance`),
-    s.k && (id ? `tiap ${giliran(s.k, id)}` : `every ${giliran(s.k, id)}`),
-    s.h && (id ? `tiap ${s.h} serangan` : `every ${s.h} attacks`) + (s.oleh ? ` ${KELAS[s.oleh]}` : ""),
-    s.d && (id ? `selama ${giliran(s.d, id)}` : `for ${giliran(s.d, id)}`),
-  ].filter(Boolean);
-  return isi[0].toUpperCase() + isi.slice(1) + (syarat.length ? ` (${syarat.join(", ")})` : "") + ".";
-}
-
-/** Skill Expedition senjata eksklusif: D = pasukan bertahan (Defender Troops), R = pasukan rally. Semuanya +15%. */
-export const tulisSenjata = ([nama, untuk, stat], lang) => {
-  const w = { D: ["pasukan bertahan", "Defender Troops"], R: ["pasukan rally", "Rally Troops"] }[untuk];
-  return lang === "id" ? `${nama}: ${stat} ${w[0]} +15%.` : `${nama}: ${w[1]} ${stat} +15%.`;
-};
+export const { tulisSkill, tulisSenjata } = buatTulis(KELAS, SIAPA);
 
 // [nama, kelas, asal, skill[], senjata]
 const G = (gen, hari, ...hero) => ({ gen, hari, hero: hero.map(([nama, kelas, asal, skill, senjata, bakat]) => ({ nama, kelas, asal: ASAL[asal] ?? asal, skill, senjata, bakat })) });
@@ -145,6 +123,7 @@ export const RARE = [
 ];
 
 export default {
+  alat: { KELAS, tulisSkill, tulisSenjata, folder: "wos" },
   ket: {
     id: `Semua ${GENERASI.reduce((n, g) => n + g.hero.length, 0) + EPIC.length + RARE.length} hero Whiteout Survival menurut generasinya, lengkap dengan cara mendapatkannya dan skill Expedition di Lv. 5.`,
     en: `All ${GENERASI.reduce((n, g) => n + g.hero.length, 0) + EPIC.length + RARE.length} Whiteout Survival heroes by generation, with how to get them and their Expedition skills at Lv. 5.`,

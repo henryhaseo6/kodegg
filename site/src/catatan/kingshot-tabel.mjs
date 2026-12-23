@@ -1,0 +1,102 @@
+// Tabel biaya Kingshot, dihitung dari wiki resminya (kingshotwiki.com, 23 Des 2026): /buildings/town-center,
+// /buildings/true-gold-town-center, /governor-gear/governor-gear. Waktu bangun = waktu dasar, sebelum bonus kecepatan.
+// Truegold: tiap level 5 tahap; resource & waktunya per tahap, Truegold-nya sudah dijumlahkan. TG 9 tak ditulis karena
+// tabelnya di wiki belum lengkap (baru 4 dari 5 tahap, dan waktunya lebih pendek daripada TG 8).
+// Governor Gear dijumlahkan per tier. Update 19 Okt 2026 memecah tahapnya jadi lebih kecil dengan total yang sama.
+export const TOWN_CENTER = {
+  kolom: { id: ["Town Center", "Syarat", "Bread", "Wood", "Stone", "Iron", "Waktu"], en: ["Town Center", "Requires", "Bread", "Wood", "Stone", "Iron", "Time"] },
+  data: [
+    ["Lv. 2", "Sawmill Lv. 1", "–", "180", "–", "–", "6s"],
+    ["Lv. 3", "House 1 Lv. 2", "–", "805", "–", "–", "1m"],
+    ["Lv. 4", "Quarry Lv. 3", "–", "1.8K", "360", "–", "3m"],
+    ["Lv. 5", "Hero Hall + House 3 Lv. 3", "–", "7.6K", "1.5K", "–", "10m"],
+    ["Lv. 6", "Iron Mine Lv. 5", "–", "19K", "3.8K", "960", "30m"],
+    ["Lv. 7", "Kitchen Lv. 6", "–", "69K", "13K", "3.4K", "1h"],
+    ["Lv. 8", "Barracks Lv. 7", "–", "120K", "25K", "6.3K", "2h 30m"],
+    ["Lv. 9", "Embassy Lv. 8 + Infirmary Lv. 1", "–", "260K", "52K", "13K", "4h 30m"],
+    ["Lv. 10", "Range Lv. 9 + Academy", "–", "460K", "92K", "23K", "6h"],
+    ["Lv. 11", "Embassy Lv. 10 + Stable Lv. 10", "1.3M", "1.3M", "260K", "65K", "7h 30m"],
+    ["Lv. 12", "Embassy Lv. 11 + Command Center Lv. 1", "1.6M", "1.6M", "330K", "84K", "9h"],
+    ["Lv. 13", "Embassy Lv. 12 + Barracks Lv. 12", "2.3M", "2.3M", "470K", "110K", "11h"],
+    ["Lv. 14", "Embassy Lv. 13 + Range Lv. 13", "3.1M", "3.1M", "630K", "150K", "14h"],
+    ["Lv. 15", "Embassy Lv. 14 + Stable Lv. 14", "4.6M", "4.6M", "930K", "230K", "18h"],
+    ["Lv. 16", "Embassy Lv. 15 + Academy Lv. 15", "5.9M", "5.9M", "1.1M", "290K", "1d 6h"],
+    ["Lv. 17", "Embassy Lv. 16 + Barracks Lv. 16", "9.3M", "9.3M", "1.8M", "460K", "1d 12h"],
+    ["Lv. 18", "Embassy Lv. 17 + Range Lv. 17", "12M", "12M", "2.5M", "620K", "1d 19h"],
+    ["Lv. 19", "Embassy Lv. 18 + Stable Lv. 18", "15M", "15M", "3.1M", "780K", "2d 17h"],
+    ["Lv. 20", "Embassy Lv. 19 + Academy Lv. 19", "21M", "21M", "4.3M", "1M", "3d 10h"],
+    ["Lv. 21", "Embassy Lv. 20 + Barracks Lv. 20", "27M", "27M", "5.4M", "1.3M", "4d 10h"],
+    ["Lv. 22", "Embassy Lv. 21 + Range Lv. 21", "36M", "36M", "7.2M", "1.8M", "6d 16h"],
+    ["Lv. 23", "Embassy Lv. 22 + Stable Lv. 22", "44M", "44M", "8.9M", "2.2M", "9d 8h"],
+    ["Lv. 24", "Embassy Lv. 23 + Academy Lv. 23", "60M", "60M", "12M", "3M", "13d 2h"],
+    ["Lv. 25", "Embassy Lv. 24 + Barracks Lv. 24", "81M", "81M", "16M", "4M", "18d 8h"],
+    ["Lv. 26", "Embassy Lv. 25 + Range Lv. 25", "100M", "100M", "21M", "5.2M", "21d 2h"],
+    ["Lv. 27", "Embassy Lv. 26 + Stable Lv. 26", "140M", "140M", "24M", "7.4M", "25d 7h"],
+    ["Lv. 28", "Embassy Lv. 27 + Academy Lv. 27", "190M", "190M", "39M", "9.9M", "29d 2h"],
+    ["Lv. 29", "Embassy Lv. 28 + Barracks Lv. 28", "240M", "240M", "49M", "12M", "33d 11h"],
+    ["Lv. 30", "Embassy Lv. 29 + Range Lv. 29", "300M", "300M", "60M", "15M", "40d 4h"],
+  ],
+};
+
+export const TRUEGOLD_TC = {
+  kolom: { id: ["Level", "Syarat", "Truegold", "Tempered Truegold", "Bread per tahap", "Wood per tahap", "Stone per tahap", "Iron per tahap", "Waktu per tahap"], en: ["Level", "Requires", "Truegold", "Tempered Truegold", "Bread per step", "Wood per step", "Stone per step", "Iron per step", "Time per step"] },
+  data: [
+    ["TG 1", "Embassy Lv. 30 + Academy Lv. 30", "660", "–", "67M", "67M", "13M", "3.3M", "7d"],
+    ["TG 2", "Embassy TG 1 + Stable TG 1", "790", "–", "72M", "72M", "14M", "3.6M", "9d"],
+    ["TG 3", "Embassy TG 2 + Barracks TG 2", "1,190", "–", "79M", "79M", "15M", "3.9M", "11d"],
+    ["TG 4", "Embassy TG 3 + Range TG 3", "1,400", "–", "82M", "82M", "16M", "4.1M", "12d"],
+    ["TG 5", "Embassy TG 4 + Stable TG 4", "1,675", "–", "84M", "84M", "16M", "4.2M", "14d"],
+    ["TG 6", "Embassy TG 5 + Barracks TG 5", "900", "60", "96M", "96M", "19M", "4.8M", "15d"],
+    ["TG 7", "Embassy TG 6 + Range TG 6", "1,080", "90", "100M", "100M", "21M", "5.4M", "18d"],
+    ["TG 8", "Embassy TG 7 + Stable TG 7", "1,080", "120", "130M", "130M", "26M", "6.6M", "20d"],
+  ],
+};
+
+export const GOVERNOR_GEAR = {
+  kolom: { id: ["Tier", "Tahap", "Satin", "Gilded Threads", "Artisan's Vision", "Bonus stat di akhir tier"], en: ["Tier", "Steps", "Satin", "Gilded Threads", "Artisan's Vision", "Stat bonus at the end"] },
+  data: [
+    ["Green", "2", "5,300", "55", "–", "+12.75%"],
+    ["Blue", "4", "18,700", "185", "95", "+29.75%"],
+    ["Purple", "4", "17,500", "175", "220", "+42.67%"],
+    ["Purple T1", "4", "49,000", "495", "315", "+54.23%"],
+    ["Gold", "4", "96,000", "960", "170", "+64.43%"],
+    ["Gold T1", "4", "125,000", "1,240", "210", "+74.63%"],
+    ["Gold T2", "4", "174,000", "1,780", "295", "+84.83%"],
+    ["Gold T3", "4", "300,000", "3,000", "600", "+95.00%"],
+    ["Red", "4", "471,000", "4,710", "940", "+105.00%"],
+    ["Red T1", "4", "673,000", "6,730", "1,320", "+115.00%"],
+    ["Red T2", "4", "964,000", "9,640", "1,900", "+125.00%"],
+    ["Red T3", "4", "1,326,000", "13,260", "2,680", "+136.00%"],
+    ["Red T4", "4", "1,774,000", "17,740", "3,660", "+147.00%"],
+    ["Red T5", "4", "1,972,000", "19,720", "4,000", "+159.00%"],
+    ["Red T6", "4", "2,294,000", "22,940", "4,630", "+171.00%"],
+  ],
+};
+
+export const GOVERNOR_CHARM = {
+  kolom: { id: ["Level", "Charm Guide", "Charm Design", "Bonus stat"], en: ["Level", "Charm Guide", "Charm Design", "Stat bonus"] },
+  data: [
+    ["Lv. 1", "5", "5", "+9.00%"],
+    ["Lv. 2", "40", "15", "+12.00%"],
+    ["Lv. 3", "60", "40", "+16.00%"],
+    ["Lv. 4", "80", "100", "+19.00%"],
+    ["Lv. 5", "100", "200", "+25.00%"],
+    ["Lv. 6", "120", "300", "+30.00%"],
+    ["Lv. 7", "140", "400", "+35.00%"],
+    ["Lv. 8", "200", "400", "+40.00%"],
+    ["Lv. 9", "300", "400", "+45.00%"],
+    ["Lv. 10", "420", "420", "+50.00%"],
+    ["Lv. 11", "560", "420", "+55.00%"],
+    ["Lv. 12", "580", "600", "+59.00%"],
+    ["Lv. 13", "610", "780", "+63.00%"],
+    ["Lv. 14", "645", "960", "+67.00%"],
+    ["Lv. 15", "685", "1,140", "+71.00%"],
+    ["Lv. 16", "730", "1,320", "+75.00%"],
+    ["Lv. 17", "780", "1,500", "+79.00%"],
+    ["Lv. 18", "835", "1,680", "+83.00%"],
+    ["Lv. 19", "895", "1,860", "+87.00%"],
+    ["Lv. 20", "960", "2,040", "+91.00%"],
+    ["Lv. 21", "1,030", "2,220", "+95.00%"],
+    ["Lv. 22", "1,105", "2,400", "+99.00%"],
+  ],
+};

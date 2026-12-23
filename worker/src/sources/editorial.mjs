@@ -283,6 +283,17 @@ export const SITES = {
   },
   // kingshotredeem.com (23 Des 2026): situs saudaranya untuk Kingshot, izin dan syaratnya sama.
   kingshotredeem: { url: () => URL_KS, baca: bacaKingshotredeem },
+  kingshotwiki: {
+    // kingshotwiki.com (23 Des 2026) — wiki resmi Kingshot (Century Games), robots.txt membolehkan. Kode aktifnya di
+    // <span class="code"> antara "Active Codes" dan "How to Redeem"; tak ada daftar expired maupun hadiahnya.
+    url: (slug) => `https://kingshotwiki.com/${slug}/`,
+    parse(html) {
+      const a = html.search(/<strong>\s*Active Codes/i);
+      const isi = a < 0 ? "" : html.slice(a).split(/How to Redeem/i)[0];
+      const active = [...isi.matchAll(/<span class="code">([^<]+)<\/span>/g)].map((m) => ({ code: clean(m[1]), reward: null }));
+      return { active, expired: [] };
+    },
+  },
   game8: {
     // Dari IP GitHub Actions, game8 membalas 200 tapi ISI halamannya beda — hub
     // maupun artikel. Karena statusnya sukses, retry-proxy otomatis (yang cuma
@@ -517,7 +528,8 @@ export const GAMES_CFG = {
   // Kingshot (23 Des 2026): Kingshot Redeem dengan izin pemiliknya, + beebom (diperbarui 16 Des, punya daftar expired).
   // PocketGamer SENGAJA tidak: daftar polosnya masih memajang KS0518 (Mei) sebagai aktif. game.guide, memuplay, dan
   // Dexerto belum punya halamannya. minSumber 1: kingshotredeem sendirian pun hasil redeem sungguhan.
-  kingshot: { minSumber: 1, sources: { beebom: "kingshot-codes", kingshotredeem: "codes" } },
+  // kingshotwiki = wiki resminya. Dulu telat membuang kode mati (WEEWOO2GETHER), tapi tanggal di riwayat-kingshot.mjs yang menang.
+  kingshot: { minSumber: 1, sources: { beebom: "kingshot-codes", kingshotredeem: "codes", kingshotwiki: "giftcodes" } },
   // GAME BARU Des 2026 — game.guide + pocketgamer, irisan aktif saat diuji:
   // Legend of Mushroom 17, BLEACH: Soul Resonance 6, Blue Archive 2 (dulu di-hold
   // karena sumber lama beda region; dua sumber ini sama-sama Global), CookieRun:

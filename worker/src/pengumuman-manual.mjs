@@ -49,6 +49,7 @@ import { RIWAYAT_NTE } from "./riwayat-nte.mjs";
 import { RIWAYAT_SHINOBI } from "./riwayat-shinobi.mjs";
 import { RIWAYAT_TLON } from "./riwayat-tlon.mjs";
 import { RIWAYAT_WOS } from "./riwayat-wos.mjs";
+import { RIWAYAT_KINGSHOT } from "./riwayat-kingshot.mjs";
 import { RIWAYAT_WUWA } from "./riwayat-wuwa.mjs";
 import { RIWAYAT_E7 } from "./riwayat-e7.mjs";
 import { RIWAYAT_NIKKE } from "./riwayat-nikke.mjs";
@@ -533,6 +534,8 @@ export const PENGUMUMAN_MANUAL = [
   { game: "wos", platform: "mobile", waktu: "2026-12-16T03:45:00Z", server: "Whiteout Survival #🎁giftcodes", url: "https://discord.com/channels/973157270554804264/973162050333327390/1582604510856089632", teks: "📌Code: 4EmrNaz4a\n⏰Valid Until: Dec. 20, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/" },
   // Sisanya (2022–2026): riwayat-wos.mjs.
   ...RIWAYAT_WOS,
+  // Kingshot: #giveaway-n-code, Facebook, dan #announcement: riwayat-kingshot.mjs.
+  ...RIWAYAT_KINGSHOT,
   // AFK Arena — #gift-code (di-Follow 17 Des 2026; dua pengumuman ini terbit
   // sebelumnya). Kodenya HANYA di banner, berlabel CLASSIC / COMPANIONS — dua
   // game KodeGG berbeda (afka / afkac). Thanksgiving: sumber pihak ketiga
