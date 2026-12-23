@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:11:39.106Z",
+ "updatedAt": "2026-12-23T15:12:01.269Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -830,6 +830,48 @@
      "id": "Update ini menambah skill Nen Specialist, konten Chimera Ant, dan upgrade map besar, disertai perbaikan combat, balance skill Nen, perubahan lineage, dan peningkatan EXP gamepass.",
      "en": "This update adds Specialist Nen skills, Chimera Ant content, and a major map upgrade, along with combat fixes, Nen ability balance changes, lineage changes, and EXP gamepass improvements."
     }
+   }
+  ],
+  "blade-odyssey": [
+   {
+    "id": "1585311288710660097",
+    "waktu": "2026-12-23T14:59:28.583Z",
+    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
+    "jenis": "update",
+    "kode": [
+     "Christmas 2026"
+    ],
+    "judul": {
+     "id": "UPDATE 6: ELBAF",
+     "en": "UPDATE 6: ELBAF"
+    },
+    "isi": {
+     "id": "Dua pulau baru, Netherwing Pass, Guild Hall, dan level maksimal naik ke 2.500. Aura Pass berakhir 24 jam setelah pengumuman ini.",
+     "en": "Two new islands, the Netherwing Pass, Guild Halls, and the max level rising to 2,500. The Aura Pass ends 24 hours after this announcement."
+    },
+    "rincian": {
+     "id": [
+      "Pulau: Elbaf, rumah Gunko dan boss Leopard Lucci, dropnya ditukar di Elbaf Merchant untuk weapon dan aksesori baru",
+      "Shura Island: pulau PvP, kalahkan pemain lain untuk Adventure Tags yang ditukar di PvP Merchant",
+      "Weapon dan power: Ragnir dan Rytha dari Elbaf Merchant, Lightsaber tersembunyi dekat Floating Village",
+      "Netherwing Pass: 200 level hadiah, Goddess of Death dijamin dalam 300 key dari Netherwing Chest, Moon Fox gratis di level 50, Starsong Phantom premium di level 50",
+      "Guild Hall: ruang sendiri yang bisa dihias, guild bank untuk donasi Gold, upgrade hall, NPC Blacksmith, Spell Smith, Potion Shop, dan Librarian, serta leaderboard mingguan dengan hadiah untuk 3 teratas",
+      "World Boss: Abyss Dragon sekarang spawn tiap 3 jam, di waktu yang sama di setiap server",
+      "Level: batas naik ke 2.500, dan Librarian punya Index semua item di game",
+      "Perubahan lain: lebih dari 10 aksesori baru, Void Hunter, Severed Fate, Eternal Verse, dan Deep Sea Visitor masuk Store, Elven Mage di-buff, serta tutorial dan ikon diperbarui"
+     ],
+     "en": [
+      "Islands: Elbaf, home of Gunko and the boss Leopard Lucci, with drops traded at the Elbaf Merchant for new weapons and accessories",
+      "Shura Island: a PvP island where defeating other players earns Adventure Tags to trade at the PvP Merchant",
+      "Weapons and powers: Ragnir and Rytha from the Elbaf Merchant, and a Lightsaber hidden near the Floating Village",
+      "Netherwing Pass: 200 reward levels, Goddess of Death guaranteed within 300 keys from the Netherwing Chest, Moon Fox free at level 50, Starsong Phantom premium at level 50",
+      "Guild Halls: a customizable space of your own, a guild bank for Gold donations, hall upgrades, Blacksmith, Spell Smith, Potion Shop and Librarian NPCs, and weekly leaderboards with rewards for the top 3",
+      "World Boss: the Abyss Dragon now spawns every 3 hours, at the same time in every server",
+      "Levels: max level raised to 2,500, and the Librarian has an Index of every item in the game",
+      "Other changes: over 10 new accessories, Void Hunter, Severed Fate, Eternal Verse and Deep Sea Visitor added to the Store, Elven Mage buffed, and the tutorial and icons updated"
+     ]
+    },
+    "besar": true
    }
   ],
   "blair": [
@@ -4543,6 +4585,30 @@
     }
    }
   ],
+  "snipe-for-animals": [
+   {
+    "id": "1585310583366877235",
+    "waktu": "2026-12-23T14:48:29.480Z",
+    "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1585308120299737203",
+    "jenis": "update",
+    "judul": {
+     "id": "Frost Giant King Mystery lebih langka",
+     "en": "Frost Giant King Mystery rarity change"
+    },
+    "isi": {
+     "id": "Frost Giant King Mystery di Subzero sekarang sekitar 3× lebih langka dan penghasilannya lebih besar dari Frost Hydra.",
+     "en": "The Frost Giant King Mystery in Subzero is now around 3× as rare and earns more than a Frost Hydra."
+    },
+    "rincian": {
+     "id": [
+      "Legacy Frost King: semua yang sudah ditangkap sebelumnya menjadi Legacy Frost King eksklusif dengan penghasilan aslinya"
+     ],
+     "en": [
+      "Legacy Frost Kings: all previously caught ones become exclusive Legacy Frost Kings with their original earnings"
+     ]
+    }
+   }
+  ],
   "sonic-speed-simulator": [
    {
     "id": "1583635165988383476",
@@ -6490,7 +6556,13 @@
   "1585279869745365096": "30d9c1eeb819",
   "1585285082875428935": "16daa1d3a834",
   "1585290769542025388": "dc2518972c91",
-  "1585297650612174958": "e80a8396c2f0"
+  "1585297650612174958": "e80a8396c2f0",
+  "1585310744101257248": "d080bc269775",
+  "1585311422810689609": "3fec2518630b",
+  "1585310583366877235": "fb59bdf05865",
+  "1585311288710660097": "9f1f0405b253",
+  "1585312216624668924": "dadb3fc43ad6",
+  "1585313454015778868": "20ccc77c37b6"
  },
  "ditahan": []
 }
