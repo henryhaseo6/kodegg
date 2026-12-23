@@ -1,7 +1,7 @@
 // Catatan KodeGG untuk Steal an Anime Pack. Bahan: channel codes, update-log, announcement,
 // sub-announcement & faq di Discord resminya (disalin pemilik situs 18 Des 2026, channel biasa yang
 // tak bisa di-Follow), gambar channel dungeon-index (13 Des) & tier-list (27 Nov) yang dikirim 19 Des
-// 2026, deskripsi resmi di Roblox, dan data kode kita. FAQ, kartu unit, dan daftar gear dibuat tim
+// 2026, rincian Update 6 di update-log (23 Des), deskripsi resmi di Roblox, dan data kode kita. FAQ, kartu unit, dan daftar gear dibuat tim
 // servernya; gambarnya ditulis ulang sebagai teks, tak diunggah. Nama unit, item, dan angka verbatim;
 // developer menulis "Dugeon" untuk dungeon. Tak ada yang diuji di dalam game. Harga Robux dan jual
 // beli lewat perantara sengaja tak dimuat.
@@ -126,36 +126,65 @@ export default {
       en: "Steal an Anime Pack updates from UPDATE 1 to the latest patch: summon banners, dungeons, the festive event and codes. Summarised from the official Discord.",
     },
     panduan: {
-      id: "Kemampuan 33 unit banner, buff 27 gear, isi pack, dan prioritas drop dungeon di Steal an Anime Pack.",
-      en: "Abilities of 33 banner units, buffs of 27 gear items, pack contents and dungeon drop priorities.",
+      id: "Isi Update 6, kemampuan 33 unit banner, buff 27 gear, dan prioritas drop dungeon di Steal an Anime Pack.",
+      en: "What Update 6 adds, abilities of 33 banner units, buffs of 27 gear items and dungeon drop priorities.",
     },
   },
-  diperbarui: "2026-12-20T18:55:00Z",
+  diperbarui: "2026-12-23T13:54:00Z",
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
   },
   mendatang: {
-    sampai: "2026-12-26T17:00:00Z",
-    id: ["Update 5.5, 23 Desember pukul 22.00 WIB", "Jadwal resminya di Roblox menyebut raid, dungeon baru, dan mungkin zone baru. Rencana awalnya 13 atau 16 Desember, jadi waktunya masih bisa berubah lagi."],
-    en: ["Update 5.5, 23 December at 15:00 UTC", "The official Roblox schedule lists raids, a new dungeon and possibly a new zone. It was first planned for 13 or 16 December, so the time may still change."],
+    sampai: "2026-12-28T09:00:00Z",
+    id: ["XMAS, AWAKENINGS, dan Admin Abuse, 27 Desember pukul 21.15 WIB", "Itu jadwal resminya di Roblox. Di Discord, developer menulis Sabtu atau Minggu ini, jadi waktunya masih bisa berubah."],
+    en: ["XMAS, AWAKENINGS and Admin Abuse, 27 December at 14:15 UTC", "That is the official schedule on Roblox. On Discord the developer wrote this Saturday or Sunday, so the time may still change."],
   },
   ejaan: [
-    { kode: "NemesisWasHere", id: "satu kata, dengan N, W, dan H besar", en: "one word, with a capital N, W and H" },
-    { kode: "BUUBACY", id: "semuanya huruf besar, dengan dua huruf U di awal", en: "all in capital letters, with a double U near the start" },
+    { kode: "HellsParadise", id: "satu kata tanpa tanda petik, dengan H dan P besar", en: "one word without an apostrophe, with a capital H and P" },
+    { kode: "SorrySaap", id: "satu kata, dan Saap ditulis dengan S besar saja", en: "one word, with only the S of Saap in capitals" },
+    { kode: "UPDATE6", id: "semuanya huruf besar", en: "all in capital letters" },
     { kode: "DugeonSummon", id: "tertulis Dugeon, tanpa huruf n sebelum g", en: "written as Dugeon, without an n before the g" },
     { kode: "UPDATE5", id: "semuanya huruf besar", en: "all in capital letters" },
   ],
   ditolak: {
-    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Dua kode 19 Desember cuma berlaku 3 hari, dan kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Kalau kode barunya ditolak, pindah ke server lain, karena kode itu baru aktif sesudah server di-restart. Tombol CODES juga ada di dalam dungeon.",
-    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The two 19 December codes last only 3 days, and the 12 December codes came without an end date, so redeem them as soon as you can. If a new code is rejected, switch servers, because it only works after the server restart. The CODES button is available inside dungeons too.",
+    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Tujuh kode Update 6 berlaku seminggu sejak 23 Desember, sedangkan kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Kalau kode Update 6 ditolak, masuk lagi ke server lain, karena kode itu baru aktif sesudah server di-restart untuk update tersebut. Tombol CODES juga ada di dalam dungeon.",
+    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The seven Update 6 codes last one week from 23 December, while the 12 December codes came without an end date, so redeem them as soon as you can. If an Update 6 code is rejected, rejoin another server, because these codes only work after the servers restart for that update. The CODES button is available inside dungeons too.",
   },
   angka: [
     {
+      judul: { id: "Update 6: yang baru dan cara mendapatkannya", en: "Update 6: what is new and how to get it" },
+      ket: { id: "Dari rincian update di Discord resminya, 23 Desember 2026.", en: "From the update log on the official Discord, 23 December 2026." },
+      baris: [
+        { nama: "SHENRAN", id: "Unit IMPOSSIBLE pertama, cuma tersedia 14 hari. Kumpulkan 7 Dragon Bolls: 2 di map, 2 di raid, 2 di Ghoul's Playground, dan 1 di Valley Of The End.", en: "The first IMPOSSIBLE unit, available for 14 days only. Collect the 7 Dragon Bolls: 2 on the map, 2 in the raid, 2 in Ghoul's Playground and 1 in Valley Of The End." },
+        { nama: "GHOUL'S PLAYGROUND", id: "Dungeon baru dengan 8 unit sampai BOUNDLESS dan 17 gear. IXA Quinque, senjata raid terkuat, tersembunyi di sini.", en: "A new dungeon with 8 units up to BOUNDLESS and 17 gears. IXA Quinque, the strongest raid weapon, is hidden here." },
+        { nama: "Kagune Aura", id: "Aura BOUNDLESS dari Ghoul's Playground, cuma tersedia 7 hari.", en: "A BOUNDLESS aura from Ghoul's Playground, available for 7 days only." },
+        { nama: "INFINITE TRAIN", id: "Raid baru dengan 8 unit dan 10 raid gear. Tiap wave ada luck chest, dan luck di mode Hard dan Nightmare jauh lebih besar. Developer menyarankan masuk bersama guild atau teman.", en: "A new raid with 8 units and 10 raid gears. Every wave has luck chests, and Hard and Nightmare give far more luck. The developer recommends going with your guild or friends." },
+        { nama: "MOONFALL", id: "Banner dengan 10 unit baru, sampai Mikima Final Form dan Rios Gremary. Memakai Moon Shards, atau Blood Moon Shards untuk PAID x10.", en: "A banner with 10 new units, up to Mikima Final Form and Rios Gremary. It uses Moon Shards, or Blood Moon Shards for PAID x10." },
+        { nama: { id: "Duo baru", en: "New duos" }, id: "Goja & Sakuna di STARFALL, dan Goko & Vegota di ECLIPSE.", en: "Goja & Sakuna on STARFALL, and Goko & Vegota on ECLIPSE." },
+        { nama: "HELL'S PARADISE", id: "Zone baru dengan 24 unit sampai BOUNDLESS. Siang jadi Paradise, malam jadi Hell.", en: "A new zone with 24 units up to BOUNDLESS. It is Paradise by day and Hell by night." },
+      ],
+    },
+    {
+      judul: { id: "Item, grade, dan trait baru di Update 6", en: "New items, grades and traits in Update 6" },
+      ket: { id: "Juga dari rincian update 23 Desember 2026.", en: "Also from the 23 December 2026 update log." },
+      baris: [
+        { nama: "Coach Token", id: "Dari GHOUL'S PLAYGROUND. Memasang coach ke-2, berlaku selamanya.", en: "From GHOUL'S PLAYGROUND. Equips a 2nd coach, forever." },
+        { nama: "Cell Transfer", id: "Dari INFINITE TRAIN. Memindahkan satu grade atau trait ke unit lain.", en: "From INFINITE TRAIN. Moves a grade or a trait to another unit." },
+        { nama: "Centipede Core", id: "Dari GHOUL'S PLAYGROUND. Mengorbankan 2 unit untuk menaikkan cash unit lain.", en: "From GHOUL'S PLAYGROUND. Sacrifices 2 units to boost another one's cash." },
+        { nama: "Universal Syringe", id: "Memilih sendiri mutasi yang kamu mau. Item ini langka.", en: "Lets you choose the mutation you want. This item is rare." },
+        { nama: "GALAXY", id: "Mutasi x35, yang paling langka sejauh ini.", en: "An x35 mutation, the rarest one yet." },
+        { nama: "Grade", id: "Seraph (x1000) dan Genesis (x2000).", en: "Seraph (x1000) and Genesis (x2000)." },
+        { nama: "Trait", id: "Seraphim, Hellfire, dan Godslayer.", en: "Seraphim, Hellfire and Godslayer." },
+        { nama: "TURBO MODE", id: "Auto Roll 2x lebih cepat untuk Grade dan Trait, gratis.", en: "2x Auto Roll for Grades and Traits, free." },
+        { nama: "Speed", id: "Makin besar Speed-mu, makin cepat kamu berjalan.", en: "The more Speed you have, the faster you walk." },
+      ],
+    },
+    {
       judul: { id: "Unit banner menurut kegunaannya", en: "Banner units by what they do" },
       ket: {
-        id: "Kami susun dari kartu ke-33 unit STARFALL dan ECLIPSE di channel dungeon-index, 13 Desember 2026. Angkanya efek Ultimate tiap unit.",
-        en: "Sorted from the cards of all 33 STARFALL and ECLIPSE units in the dungeon-index channel, 13 December 2026. The numbers are each unit's Ultimate.",
+        id: "Kami susun dari kartu ke-33 unit STARFALL dan ECLIPSE di channel dungeon-index, 13 Desember 2026, sebelum Update 6. Angkanya efek Ultimate tiap unit.",
+        en: "Sorted from the cards of all 33 STARFALL and ECLIPSE units in the dungeon-index channel, 13 December 2026, before Update 6. The numbers are each unit's Ultimate.",
       },
       baris: [
         { nama: { id: "Melewati wave", en: "Wave skips" }, ...menurut((e) => e.wave, (v) => `${v}`, { maks: 4 }) },
@@ -261,6 +290,16 @@ export default {
     en: ["Summarised from the update logs and announcements on the", "official Steal an Anime Pack Discord"],
   },
   update: [
+    { waktu: "2026-12-23T12:55:00Z", kode: ["HellsParadise", "HolyGrades", "FallenAngel", "LotusGifts", "DragonWish", "UPDATE6", "Richy"], besar: true,
+      rincian: {
+        id: ["Rarity: BOUNDLESS di atas ABOVE ALL, dan IMPOSSIBLE sebagai yang tertinggi", "Dungeon: GHOUL'S PLAYGROUND, dengan 8 unit dan 17 gear baru", "Raid: INFINITE TRAIN, dengan mode Hard dan Nightmare", "Summon: banner MOONFALL dengan 10 unit, plus duo baru di STARFALL dan ECLIPSE", "SHENRAN: kumpulkan 7 Dragon Bolls dalam 14 hari", "Zone: HELL'S PARADISE, dengan 24 unit baru", "Lainnya: 4 coach, 3 treadmill, 2 grade, 3 trait, mutasi GALAXY x35, dan slot WEAPON di GEARS", "In-game Update Log: muncul di bagian atas layar"],
+        en: ["Rarities: BOUNDLESS above ABOVE ALL, and IMPOSSIBLE as the highest", "Dungeon: GHOUL'S PLAYGROUND, with 8 new units and 17 new gears", "Raid: INFINITE TRAIN, with Hard and Nightmare modes", "Summons: the MOONFALL banner with 10 units, plus new duos on STARFALL and ECLIPSE", "SHENRAN: collect the 7 Dragon Bolls within 14 days", "Zone: HELL'S PARADISE, with 24 new units", "Also new: 4 coaches, 3 treadmills, 2 grades, 3 traits, the GALAXY x35 mutation and a WEAPON slot in GEARS", "In-game Update Log: shown at the top of the screen"],
+      },
+      id: ["Update 6 (53 NEW UNITS)", "Dungeon, raid, zone, dan banner baru sekaligus. Tujuh kodenya diumumkan bersamaan, dan baru aktif sesudah server di-restart untuk update ini."],
+      en: ["Update 6 (53 NEW UNITS)", "A new dungeon, raid, zone and banner at once. Its seven codes were announced together and only work after the servers restart for this update."] },
+    { waktu: "2026-12-20T13:32:00Z", kode: ["SorrySaap"],
+      id: ["Kode 20 Divinity Spins", "Satu kode khusus, jauh lebih besar dari kode Divinity Spins sehari sebelumnya."],
+      en: ["A 20 Divinity Spins code", "One exclusive code, much larger than the Divinity Spins codes of the day before."] },
     { waktu: "2026-12-19T18:51:00Z", kode: ["NemesisWasHere", "BUUBACY"],
       id: ["Dua kode Divinity Spins", "Totalnya 12 Divinity Spins. Keduanya aktif sesudah server di-restart dan cuma berlaku 3 hari."],
       en: ["Two Divinity Spins codes", "12 Divinity Spins in total. Both work after the server restart and last only 3 days."] },
@@ -324,8 +363,8 @@ export default {
   ],
   lain: [
     {
-      id: ["STARFALL atau ECLIPSE", "Peluang DIVINITY di kedua banner hampir sama: 0,05% di STARFALL dan 0,048% di ECLIPSE, dijumlah dari kartu unitnya. Bedanya di isi. Unit DIVINITY STARFALL punya DMG lebih tinggi untuk dungeon, sedangkan yang dari ECLIPSE menghasilkan uang lebih banyak."],
-      en: ["STARFALL or ECLIPSE", "The DIVINITY chance is nearly the same on both banners: 0.05% on STARFALL and 0.048% on ECLIPSE, added up from the unit cards. The units differ. STARFALL's DIVINITY units have higher DMG for dungeons, while those from ECLIPSE earn more money."],
+      id: ["STARFALL atau ECLIPSE", "Sebelum Update 6, peluang DIVINITY di kedua banner hampir sama: 0,05% di STARFALL dan 0,048% di ECLIPSE, dijumlah dari kartu unitnya. Bedanya di isi. Unit DIVINITY STARFALL punya DMG lebih tinggi untuk dungeon, sedangkan yang dari ECLIPSE menghasilkan uang lebih banyak."],
+      en: ["STARFALL or ECLIPSE", "Before Update 6, the DIVINITY chance was nearly the same on both banners: 0.05% on STARFALL and 0.048% on ECLIPSE, added up from the unit cards. The units differ. STARFALL's DIVINITY units have higher DMG for dungeons, while those from ECLIPSE earn more money."],
     },
     {
       id: ["Dungeon untuk pemula", "Unit paling rendah yang bisa dibawa adalah rarity Cosmic. Wave yang lebih tinggi tidak langsung memberi hadiah lebih bagus, yang naik adalah pity-nya. Kalau dua unit digabung, taruh yang KG-nya paling besar di urutan pertama, karena grade unit itulah yang dipertahankan. Gamepass Luck juga tidak bisa ditumpuk."],

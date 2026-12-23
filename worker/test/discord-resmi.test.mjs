@@ -1,7 +1,7 @@
 // Kode aktif dari pengumuman Discord resmi (src/sources/discord-resmi.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, matiBersama } from "../src/sources/discord-resmi.mjs";
+import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, matiBersama, tungguRestart } from "../src/sources/discord-resmi.mjs";
 import { mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -236,4 +236,16 @@ test("kata biasa yang dilabeli kode ditahan dan diemailkan, tak dipasang (Projec
   assert.deepEqual(baca("Use code FREE"), [[], ["FREE"]]);
   // Yang bukan kode tak boleh jadi email.
   for (const x of ["@everyone Try the code below:\n:point_down:", "Expired codes:\nFREE\nplsfix", "* Codes\n* Index\n* Tourney Of Power", "Error code: server", "New codes:\nsoon", "codes will be posted here", "Use code below to claim"]) assert.deepEqual(baca(x), [[], []], x);
+});
+
+test("kode yang menunggu server di-restart ditandai, dan tandanya hilang sesudah dua hari", () => {
+  const isi = "## 7 NEW CODES! -# Available as soon as the servers restart for Update 6! -# All codes expire in 1 week!";
+  const feed = { pesan: [p("1", "saap", "2026-12-17T10:00:00Z", [{ code: "UPDATE6", reward: null, endsAt: null }], { cuplikan: isi })] };
+  const tanda = (now) => kodeDiscord(feed, { platform: "roblox", now, manual: [] }).aktif.get("saap")[0].tungguRestart ?? null;
+  assert.equal(tanda(NOW), "restart");
+  assert.equal(tanda(NOW + 2 * 864e5), null);
+  assert.equal(tungguRestart("These codes will be available after the shutdown!"), "restart");
+  assert.equal(tungguRestart("These codes will be available as soon as Update 5 goes live!"), "update");
+  assert.equal(tungguRestart("SHUTDOWNAGAIN - 30 Spins"), null);
+  assert.equal(tungguRestart("NEW CODES! Redeem them in-game! The servers restart every day."), null);
 });

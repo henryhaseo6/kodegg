@@ -180,6 +180,13 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
       )
     }
     {
+      card.tungguRestart && (
+        <span class="kr-region" title={id ? "Developer mengumumkan kode ini sebelum bisa ditukar. Kalau ditolak, masuk lagi ke server lain." : "The developer announced this code before it could be redeemed. If it is rejected, rejoin another server."}>
+          {card.tungguRestart === "update" ? (id ? "Aktif sesudah update masuk" : "Works once the update is live") : id ? "Aktif sesudah server di-restart" : "Works after the server restart"}
+        </span>
+      )
+    }
+    {
       logo.length > 0 && (
         <span class="kr-src kr-logos">
           <span>via</span>

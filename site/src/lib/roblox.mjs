@@ -348,7 +348,7 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
     {
       const sama = (per[g] ?? []).find((x) => x.code.toLowerCase() === k.code.toLowerCase());
       if (sama) {
-        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null, sejakDiscord: sama.sejakDiscord ?? k.date });
+        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null, sejakDiscord: sama.sejakDiscord ?? k.date, ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}) });
         continue;
       }
       const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], arsipPer[g]);
@@ -370,7 +370,7 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
       // Pengumumannya tak menyebut hadiah → yang pernah dicatat sumbernya sebelum kodenya lenyap.
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? lenyapnya?.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(k.masihAktif ? { masihAktif: true } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? lenyapnya?.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(k.masihAktif ? { masihAktif: true } : {}), ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
     }
   }
   return { per, hapus };
@@ -424,6 +424,7 @@ const kodeDiscordSaja = memoOnFiles(DESK, async () => {
         // "via Discord resmi" sekali) — sama dengan kartu kelompok resmi di halaman game.
         dariDiscord: true, urlDiscord: k.urlDiscord ?? null,
         ...(k.cekKuota ? { cekKuota: true } : {}),
+        ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}),
         ...(k.ragu ? { srcCheck: true } : {}),
         ...(k.batas ? { batas: k.batas } : {}),
       });
@@ -537,6 +538,7 @@ function kartuResmi(id, g, active, daftar) {
       urlDiscord: k.urlDiscord ?? null,
       // Kode berkuota lewat masa aktifnya (TINGKAT_KUOTA) → CEK DULU.
       cekKuota: !!k.cekKuota,
+      tungguRestart: k.tungguRestart ?? null,
       batas: k.batas ?? null, // kuota kodenya (angka) / true = terbatas tanpa angka
       deskripsiSejak: k.sejak,
       deskripsiSebelum: k.sebelum,
