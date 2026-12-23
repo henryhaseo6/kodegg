@@ -44,6 +44,18 @@ function kuotaBadge(k, p, berkuota) {
   return batas ? { batas } : {};
 }
 
+// "Available as soon as the servers restart for Update 6!" (Steal an Anime Pack, 23 Des 2026): kodenya
+// diumumkan duluan dan baru bisa ditukar sesudah server game di-restart. Kodenya tetap tampil, dengan
+// catatan di barisnya. Kapan restart-nya terjadi tak bisa kita lihat, jadi catatannya hilang sendiri
+// sesudah dua hari.
+export const TUNGGU_RESTART_MS = 2 * 864e5;
+const RE_TUNGGU = /\b(?:available|works?|working|active|usable|redeemable)\b[^.!\n]{0,40}\b(?:after|as soon as|once|when)\b[^.!\n]{0,40}\b(?:(restart(?:s|ed)?|shut ?down)|(?:goes|is) live)\b/i;
+/** "restart" | "update" ("as soon as Update 5 goes live") | null. */
+export function tungguRestart(teks) {
+  const m = RE_TUNGGU.exec(teks ?? "");
+  return m ? (m[1] ? "restart" : "update") : null;
+}
+
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
 // digabung dengan feed lalu diurutkan menurut waktu terbit.
@@ -104,6 +116,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         ...(k.permanen ? { permanen: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
         ...(p.komunitas ? { komunitas: true } : {}),
+        ...(usia <= TUNGGU_RESTART_MS && tungguRestart(p.cuplikan) ? { tungguRestart: tungguRestart(p.cuplikan) } : {}),
         ...(p.bahasa ? { bahasa: p.bahasa } : {}),
         ...(T ? { kuota: p.kuota ?? 1 } : {}),
         ...(T && (p.kuotaJumlah ?? infoKuota(p.cuplikan)?.jumlah) ? { kuotaJumlah: p.kuotaJumlah ?? infoKuota(p.cuplikan).jumlah } : {}),

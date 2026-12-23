@@ -97,14 +97,17 @@ test("Steal an Anime Pack: semua kode Discord ada di riwayat update, yang mati p
   const ditulis = new Set(Object.fromEntries(semuaCatatan())[id].update.flatMap((u) => u.kode));
   assert.equal(kode.length, 54);
   assert.deepEqual(kode.filter((k) => !ditulis.has(k)), []);
-  assert.equal(ditulis.size, 54, "tak ada kode karangan di catatan");
   const { mati, aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", manual, now: Date.parse("2026-12-18T19:00:00Z") });
   const tgl = Object.fromEntries(mati.filter((k) => k.game === id).map((k) => [k.code, k.endsAt?.slice(0, 10) ?? null]));
   assert.deepEqual([tgl.UPDATE4, tgl.GuildsWaves, tgl["3mMembers"], tgl.BuublesGift, tgl.Update3], ["2026-12-12", "2026-12-10", "2026-12-09", "2026-11-25", null]);
   assert.equal(aktif.get(id).filter((k) => k.date?.startsWith("2026-12-12")).length, 10, "kode 12 Desember tetap aktif");
   process.env.KODEGG_ROBLOX ??= new URL("../../worker/data/roblox-codes.json", import.meta.url).pathname;
   const { loadRobloxGame } = await import("../src/lib/roblox.mjs");
-  const arsip = new Map((await loadRobloxGame(id)).archive.map((x) => [x.code, x.expiredAt?.slice(0, 10) ?? null]));
+  const g = await loadRobloxGame(id);
+  const arsip = new Map(g.archive.map((x) => [x.code, x.expiredAt?.slice(0, 10) ?? null]));
+  // Kode yang datang lewat Forward tak ada di riwayat manual, tapi harus tercatat di data.
+  const tercatat = new Set([...kode, ...g.resmi, ...g.lain, ...g.archive].map((c) => c.code ?? c));
+  assert.deepEqual([...ditulis].filter((k) => !tercatat.has(k)), [], "tak ada kode karangan di catatan");
   assert.equal(arsip.get("BuublesGift"), "2026-11-25", "tanggal resmi menang atas tanggal sumber mengarsipkan");
 });
 
