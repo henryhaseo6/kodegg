@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T22:08:55.924Z",
+ "updatedAt": "2026-12-23T23:07:29.370Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4485,6 +4485,22 @@
     }
    }
   ],
+  "rng-heroes": [
+   {
+    "id": "1585431812506060572",
+    "waktu": "2026-12-23T23:00:00.000Z",
+    "url": "https://www.roblox.com/events/6421705357485277762",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 20: Gingerbread Hollow, Toy Factory, dan 10 Heroes baru",
+     "en": "Update 20: Gingerbread Hollow, Toy Factory and 10 new Heroes"
+    },
+    "isi": {
+     "id": "Ada 10 Heroes baru dengan rarity baru Primordial, serta world boss Star Leviathan dengan 6 artifacts baru. Update ini juga memuat Tower Blessings, Wild Skies, dan Guild Finder.",
+     "en": "There are 10 new Heroes in a new Primordial rarity, plus the world boss Star Leviathan with 6 new artifacts. The update also includes Tower Blessings, Wild Skies and Guild Finder."
+    }
+   }
+  ],
   "road-to-area-51": [
    {
     "id": "1583967317292630378",
@@ -7032,7 +7048,8 @@
   "1582909056938303988": "53ff6d8c83ee",
   "1585416803445058900": "f5d166a4b0e1",
   "1585416898555031025": "5b066b6cb1a5",
-  "1585416758465710625": "4c673b0712b7"
+  "1585416758465710625": "4c673b0712b7",
+  "1585431812506060572": "299b0e5ae712"
  },
  "ditahan": []
 }

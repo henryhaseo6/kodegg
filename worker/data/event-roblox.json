@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T22:08:55.928Z",
+ "updatedAt": "2026-12-23T23:07:29.377Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -8,6 +8,12 @@
     "judul": "CHRISTMAS ADMIN ABUSE!",
     "mulai": "2026-12-24T18:00:42.398Z",
     "akhir": "2026-12-24T19:05:42.398Z"
+   },
+   {
+    "id": "2933144781953565455",
+    "judul": "CHRISTMAS ADMIN ABUSE 2!",
+    "mulai": "2026-12-25T08:00:34.004Z",
+    "akhir": "2026-12-25T09:05:34.004Z"
    }
   ],
   "1-anime-eyes": [
@@ -170,7 +176,7 @@
    {
     "id": "3515387238204703352",
     "judul": "WORLD BOSS UPDATE",
-    "mulai": "2026-12-24T00:30:36.612Z",
+    "mulai": "2026-12-24T19:00:36.612Z",
     "akhir": "2026-12-30T21:30:36.612Z"
    }
   ],
@@ -242,14 +248,6 @@
     "judul": "WORLD 4 + BOSS RAIDS",
     "mulai": "2026-12-26T20:00:32.301Z",
     "akhir": "2026-12-30T20:00:32.301Z"
-   }
-  ],
-  "1-stickman-evolution": [
-   {
-    "id": "326953984585761401",
-    "judul": "Christmas UPD + World 6",
-    "mulai": "2026-12-23T23:00:11.039Z",
-    "akhir": "2027-01-01T23:00:11.039Z"
    }
   ],
   "1-sword-loot-monarch": [
@@ -786,6 +784,14 @@
     "judul": "Update + Admin Abuse",
     "mulai": "2026-12-27T17:00:33.797Z",
     "akhir": "2026-12-27T17:30:33.797Z"
+   }
+  ],
+  "blind-but-dangerous": [
+   {
+    "id": "4524210022277841477",
+    "judul": "XMAS Update",
+    "mulai": "2026-12-25T15:00:33.292Z",
+    "akhir": "2026-12-31T15:00:33.292Z"
    }
   ],
   "blockspin": [
@@ -1815,7 +1821,7 @@
   "garden-tower-defense": [
    {
     "id": "4895144272340320857",
-    "judul": "FREE Units",
+    "judul": "Festive Gift Hunt",
     "mulai": "2026-12-25T13:00:09.039Z",
     "akhir": "2026-12-31T18:00:09.039Z"
    }
@@ -2401,7 +2407,7 @@
   "murderers-vs-sheriffs": [
    {
     "id": "6934143280185737847",
-    "judul": null,
+    "judul": "LIMITED STOCK DROPS",
     "mulai": "2026-12-25T15:00:26.727Z",
     "akhir": "2026-12-26T04:55:26.727Z"
    }
@@ -2760,6 +2766,12 @@
   ],
   "pull-a-lucky-fish": [
    {
+    "id": "567804574335894115",
+    "judul": "Admin Abuse",
+    "mulai": "2026-12-25T17:00:09.868Z",
+    "akhir": "2026-12-25T17:35:09.868Z"
+   },
+   {
     "id": "3787077611816092427",
     "judul": "NEW YEAR'S UPDATE",
     "mulai": "2026-12-30T17:00:23.818Z",
@@ -2888,8 +2900,8 @@
    {
     "id": "5730040511794905753",
     "judul": "Next Update",
-    "mulai": "2026-12-23T23:00:01.432Z",
-    "akhir": "2026-12-30T23:00:01.432Z"
+    "mulai": "2026-12-23T23:30:01.432Z",
+    "akhir": "2026-12-30T23:30:01.432Z"
    }
   ],
   "restaurant-tycoon-3": [
@@ -2920,14 +2932,6 @@
     "judul": null,
     "mulai": "2026-12-26T13:00:00.892Z",
     "akhir": "2027-02-01T04:55:00.892Z"
-   }
-  ],
-  "rng-heroes": [
-   {
-    "id": "6421705357485277762",
-    "judul": "Update 20",
-    "mulai": "2026-12-23T23:00:00.000Z",
-    "akhir": "2026-12-30T22:00:00.000Z"
    }
   ],
   "road-to-area-51": [
@@ -3156,7 +3160,7 @@
    {
     "id": "6916661355481269008",
     "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-24T11:00:26.249Z",
+    "mulai": "2026-12-24T22:00:26.249Z",
     "akhir": "2026-12-24T23:00:26.249Z"
    },
    {
@@ -3208,8 +3212,8 @@
    {
     "id": "4238918516455113354",
     "judul": "CHRISTMAS IS COMING!",
-    "mulai": "2026-12-24T00:00:15.971Z",
-    "akhir": "2027-01-24T00:00:15.971Z"
+    "mulai": "2026-12-24T01:00:15.971Z",
+    "akhir": "2027-01-24T01:00:15.971Z"
    }
   ],
   "skyfront-military-flight-sim": [

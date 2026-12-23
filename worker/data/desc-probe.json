@@ -28184,7 +28184,7 @@
   "hearts": {
    "tulis": "hearts",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-22",
+   "terakhir": "2026-12-23",
    "awal": true
   },
   "cleaning": {
@@ -63144,7 +63144,7 @@
   "hearts": {
    "tulis": "Hearts",
    "pertama": 1786172529463,
-   "terakhir": "2026-12-22"
+   "terakhir": "2026-12-23"
   },
   "iron": {
    "tulis": "Iron",
@@ -63585,6 +63585,31 @@
   "personal": {
    "tulis": "Personal",
    "pertama": 1796900807040,
+   "terakhir": "2026-12-23"
+  },
+  "charlatan": {
+   "tulis": "Charlatan",
+   "pertama": 1798067210699,
+   "terakhir": "2026-12-23"
+  },
+  "countess": {
+   "tulis": "Countess",
+   "pertama": 1798067210699,
+   "terakhir": "2026-12-23"
+  },
+  "squid": {
+   "tulis": "Squid",
+   "pertama": 1798067210699,
+   "terakhir": "2026-12-23"
+  },
+  "disharmony": {
+   "tulis": "Disharmony",
+   "pertama": 1798067210699,
+   "terakhir": "2026-12-23"
+  },
+  "convergence": {
+   "tulis": "Convergence",
+   "pertama": 1798067210699,
    "terakhir": "2026-12-23"
   }
  },
@@ -89181,7 +89206,7 @@
   "worm": {
    "tulis": "worm",
    "pertama": 1791911406574,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-23"
   },
   "ufos": {
    "tulis": "UFOs",
@@ -93237,7 +93262,7 @@
   "worm": {
    "tulis": "Worm",
    "pertama": 1793279173129,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-23",
    "sudahPunya": true
   },
   "tinier": {
@@ -99377,7 +99402,7 @@
   "worm": {
    "tulis": "worm",
    "pertama": 1794189901323,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-23"
   },
   "crankbait": {
    "tulis": "crankbait",
@@ -112957,6 +112982,11 @@
    "tulis": "1000CCU",
    "pertama": 1797714976064,
    "terakhir": "2026-12-23"
+  },
+  "nametags": {
+   "tulis": "nametags",
+   "pertama": 1798067210699,
+   "terakhir": "2026-12-23"
   }
  },
  "pixel-smash": {
@@ -114875,6 +114905,11 @@
    "tulis": "100LIKES",
    "pertama": 1797915937202,
    "terakhir": "2026-12-23"
+  },
+  "xmas24": {
+   "tulis": "XMAS24",
+   "pertama": 1798067210699,
+   "terakhir": "2026-12-23"
   }
  },
  "build-a-mosque": {
@@ -115651,6 +115686,11 @@
   "desk": {
    "tulis": "Desk",
    "pertama": 1797969397701,
+   "terakhir": "2026-12-23"
+  },
+  "hearts": {
+   "tulis": "hearts",
+   "pertama": 1798067210699,
    "terakhir": "2026-12-23"
   }
  },

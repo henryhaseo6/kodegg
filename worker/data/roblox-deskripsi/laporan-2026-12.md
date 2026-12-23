@@ -4498,3 +4498,39 @@ Versi 2026-12-23 22:02 UTC · berubah +3/−2 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem; 'DONT SPLASH, IT KNOWS' adalah kalimat promosi, bukan kode.
 
+## 2026-12-23 23:07 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 6 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **XMAS** · Catch and Ride a Sandworm — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMAS24** · Drop An Egg To The Core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Catch and Ride a Sandworm · 2016 pemain · [deskripsi](https://www.roblox.com/games/81335546821845/)
+Versi 2026-12-23 23:01 UTC · berubah +1/−1 baris
+  + `[NEW] Christmas event battlepass, new abilities, mutations, nametags and so much more! Use code XMAS for 100 candy canes!`
+  − `[NEW] Worm variants, Abilities and MORE! Use code 1000CCU! for 100 power shards!`
+Kode:
+- BARU · **XMAS** — hadiah: 100 candy canes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Drop An Egg To The Core · 4740 pemain · [deskripsi](https://www.roblox.com/games/126736795799098/)
+Versi 2026-12-23 23:01 UTC · berubah +2/−1 baris
+  + `・XMAS24`
+  + `👍 LIKE THE GAME FOR MORE CODES (next code at 10000 likes!)`
+  − `👍 LIKE THE GAME FOR MORE CODES (next code at 1000 likes!)`
+Kode:
+- **1000LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **100LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **core** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **release** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **XMAS24** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Angka 10000 likes pada 'next code at 10000 likes' adalah target like, bukan kode, jadi tidak diambil. Hadiah FROST EGG pada kalimat gabung grup tidak terkait kode, jadi tidak dicatat.
+
+### Mermaid Isle · 1259 pemain · [deskripsi](https://www.roblox.com/games/18956320538/)
+Versi 2026-12-23 23:01 UTC · berubah +2/−2 baris
+  + `🫧 Latest Update [RR 1.5.3] - The Charlatan Countess`
+  + `» .•°✮・.・The new 'Charlatan Countess' Squid set is available in the Shrine now! Or take on the Disharmony Pool with the new 'Convergence of `
+  − `🫧 Latest Update [RR 1.5] - Wintery Interlude`
+  − `» .•°✮・.・Winter is on its way with a new and festive login event to celebrate! Or decorate your new 'Personal Cove' to your hearts content, `
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diketik. Ajakan 'join the group and like the game for 250 free pearls' tidak menyebut kode.
+
