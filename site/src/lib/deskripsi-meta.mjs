@@ -28,6 +28,7 @@ const tgl = (ms, lang) => new Date(ms).toLocaleDateString(lang === "id" ? "id-ID
  * @param {string} o.nama
  * @param {boolean} [o.roblox]  tulis "(Roblox)" sesudah nama
  * @param {boolean} [o.redeem]  game mobile: "kode redeem X" / "X redeem codes"
+ * @param {string|null} [o.sebutan] nama lain kode redeem di gamenya, mis. "CD Key" (NIKKE)
  * @param {number} o.aktif      jumlah kode aktif yang TAMPIL di halaman
  * @param {number} [o.resmi]    di antaranya yang diumumkan/ditulis developer
  * @param {number} [o.arsip]    dipakai hanya bila tak ada kode aktif / gamenya hilang
@@ -35,7 +36,7 @@ const tgl = (ms, lang) => new Date(ms).toLocaleDateString(lang === "id" ? "id-ID
  * @param {boolean} [o.hilang]  gamenya sudah tak ada di Roblox
  * @param {boolean} [o.discord] kode dari Discord resmi game ini tampil cepat (gameDiscordCepat)
  */
-export function deskripsiKode({ lang, nama, roblox = false, redeem = false, aktif, resmi = 0, arsip = 0, terbaru = null, hilang = false, discord = false, now = Date.now() }) {
+export function deskripsiKode({ lang, nama, roblox = false, redeem = false, sebutan = null, aktif, resmi = 0, arsip = 0, terbaru = null, hilang = false, discord = false, now = Date.now() }) {
   const id = lang === "id", n = roblox ? `${nama} (Roblox)` : nama;
   const cek = id ? "Dicek tiap jam." : "Checked every hour.";
   const cepat = id ? "Kode Discord resmi biasanya tampil dalam 15 menit." : "Official Discord codes usually show up within 15 minutes.";
@@ -47,7 +48,8 @@ export function deskripsiKode({ lang, nama, roblox = false, redeem = false, akti
     const a = !arsip ? "" : id ? ` Lihat ${arsip} kode kedaluwarsa di arsip.` : ` See ${arsip} expired code${arsip === 1 ? "" : "s"} in the archive.`;
     return pas(tutup([id ? `Belum ada kode ${n} yang aktif sekarang.${a}` : `No active ${n} codes right now.${a}`, id ? `Belum ada kode ${nama} yang aktif sekarang.` : `No active ${nama} codes right now.`], discord ? cepat : cek));
   }
-  const kepala = (x) => (id ? `${aktif} kode ${redeem ? "redeem " : ""}${x} aktif` : `${aktif} active ${x} ${redeem ? "redeem " : ""}code${aktif === 1 ? "" : "s"}`);
+  const s = aktif === 1 ? "" : "s";
+  const kepala = (x) => (id ? `${aktif} kode ${redeem ? "redeem " : ""}${sebutan ? `(${sebutan}) ` : ""}${x} aktif` : `${aktif} active ${x} ${redeem ? "redeem " : ""}code${s}${sebutan ? ` (${sebutan}${s})` : ""}`);
   const hadiah = terbaru?.reward && terbaru.reward.length <= 40 ? (id ? ` berhadiah ${terbaru.reward}` : ` for ${terbaru.reward}`) : "";
   const segar = terbaru?.ms > 0 && now - terbaru.ms <= TERBARU_MS;
   const baru = (h) => (!segar ? "" : ` (${id ? "terbaru" : "newest"}: ${terbaru.code}${h}, ${tgl(terbaru.ms, lang)})`);

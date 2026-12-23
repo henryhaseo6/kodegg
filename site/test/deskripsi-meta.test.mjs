@@ -60,3 +60,11 @@ test("tautan: tak menaut diri sendiri, tak dobel, hanya halaman yang diindeks, t
     for (let i = 1; i < baru.length; i++) assert.ok(baru[i - 1].ms >= baru[i].ms);
   }
 });
+
+test("nama lain kode redeem (NIKKE: CD Key) ikut ditulis, game lain tidak berubah", () => {
+  const o = { nama: "NIKKE", roblox: false, redeem: true };
+  assert.match(d({ ...o, lang: "id", sebutan: "CD Key" }), /^\d+ kode redeem \(CD Key\) NIKKE aktif/);
+  assert.match(d({ ...o, lang: "en", aktif: 2, sebutan: "CD Key" }), /^2 active NIKKE redeem codes \(CD Keys\)/);
+  assert.match(d({ ...o, lang: "en", aktif: 1, sebutan: "CD Key" }), /^1 active NIKKE redeem code \(CD Key\)/);
+  assert.ok(!d({ ...o, lang: "id" }).includes("CD Key"));
+});
