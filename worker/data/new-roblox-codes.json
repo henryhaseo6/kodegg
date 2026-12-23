@@ -1,10 +1,60 @@
 {
-  "generatedAt": "2026-12-23T08:02:01.103Z",
+  "generatedAt": "2026-12-23T08:43:20.952Z",
   "codes": [],
   "bulkGames": [
     {
-      "game": "destroy-planets-for-powers",
+      "game": "knife-for-animals",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "blast-through-buildings",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "drop-an-egg-to-the-core",
       "count": 4,
+      "fresh": []
+    },
+    {
+      "game": "producer-simulator",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "survive-dr-doom",
+      "count": 10,
+      "fresh": []
+    },
+    {
+      "game": "be-a-cheater",
+      "count": 2,
+      "fresh": []
+    },
+    {
+      "game": "horror-one-block-but-anime",
+      "count": 2,
+      "fresh": []
+    },
+    {
+      "game": "sneaky-thief",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "cross-country",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "run-a-paris-cafe",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "anime-incursions",
+      "count": 13,
       "fresh": []
     }
   ]
