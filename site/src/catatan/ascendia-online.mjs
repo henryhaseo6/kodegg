@@ -19,22 +19,12 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-22T15:33:00Z",
+  diperbarui: "2026-12-23T04:13:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
-    {
-      sampai: "2026-12-23T03:38:00Z",
-      id: ["AURAFIXMONDAY dan LOVEYAGUYS berakhir 23 Desember", "AURAFIXMONDAY memberi drop rate 3x selama 25 menit, sampai sekitar 09.38 WIB. LOVEYAGUYS memberi 15 Race Spins dan 15 Lineage Spins, sampai sekitar 10.38 WIB. Jumlah pemakainya tidak dibatasi."],
-      en: ["AURAFIXMONDAY and LOVEYAGUYS end on 23 December", "AURAFIXMONDAY gives a 3x drop rate for 25 minutes, until about 02:38 UTC. LOVEYAGUYS gives 15 Race Spins and 15 Lineage Spins, until about 03:38 UTC. Neither has a limit on how many players can use it."],
-    },
-    {
-      sampai: "2026-12-22T23:38:00Z",
-      id: ["Lomba konten sampai 23 Desember, 06.38 WIB", "Buat video tentang gamenya dan kirim tautannya di Discord. 10 video dengan interaksi terbanyak mendapat Crowns, dan jumlah pengikutmu tidak berpengaruh."],
-      en: ["Content contest until 22 December, 23:38 UTC", "Make a video about the game and submit the link on Discord. The 10 with the most engagement win Crowns, whatever your follower count."],
-    },
     {
       sampai: "2026-12-24T00:00:00Z",
       id: ["Kode baru dijanjikan 23 Desember", "Sesudah membagikan kode baru pada 22 Desember, developer menulis masih ada kode lagi besoknya."],
@@ -59,8 +49,7 @@ export default {
   ejaan: [
     { kode: "KANESRIGHTABTDATDOE", id: "KANES, RIGHT, ABT, DAT, dan DOE disambung, huruf besar semua", en: "KANES, RIGHT, ABT, DAT and DOE joined together, all capitals" },
     { kode: "SubscribeToiaMiLb", id: "SubscribeTo, lalu iaMiLb dengan hanya M dan L yang besar", en: "SubscribeTo, then iaMiLb with only the M and L in capitals" },
-    { kode: "LOVEYAGUYS", id: "LOVE, YA, dan GUYS disambung, huruf besar semua", en: "LOVE, YA and GUYS joined together, all capitals" },
-    { kode: "AURAFIXMONDAY", id: "AURA, FIX, dan MONDAY disambung, huruf besar semua", en: "AURA, FIX and MONDAY joined together, all capitals" },
+    { kode: "IBYISGOATED", id: "IBY, IS, dan GOATED disambung, huruf besar semua", en: "IBY, IS and GOATED joined together, all capitals" },
     { kode: "FLOOR3NEW", id: "FLOOR, angka 3, lalu NEW, tanpa spasi", en: "FLOOR, the number 3, then NEW, no spaces" },
     { kode: "WhoDecidedThat", id: "tiga kata disambung, tiap kata diawali huruf besar", en: "three words joined together, each with a capital letter" },
     { kode: "GoatedCommunity", id: "huruf G dan C besar, sisanya kecil", en: "a capital G and C, the rest in lower case" },
@@ -147,7 +136,7 @@ export default {
     },
     {
       judul: { id: "Semua boss Floor 3", en: "Every Floor 3 boss" },
-      ket: { id: "Dari catatan update dan peta yang dibagikan developer, 20 Desember 2026. Floor 3 diseimbangkan ulang pada 22 Desember tanpa rincian, jadi sebagian angkanya mungkin sudah berubah.", en: "From the developer's update notes and map, 20 December 2026. Floor 3 was rebalanced on 22 December with no details given, so some numbers may have changed." },
+      ket: { id: "Dari catatan update dan peta yang dibagikan developer, 20 Desember 2026. XP, health, dan damage sebagian boss diubah pada 23 Desember WIB. Angkanya ada di bagian balance Floor 3.", en: "From the developer's update notes and map, 20 December 2026. XP, health and damage changed for some bosses on 22 December. See the Floor 3 balance section for the numbers." },
       baris: [
         { nama: "Varkesh", id: "Level 120, di Sunken Observatory. Quest-nya diambil di kota, di sisi yang menghadap gurun.", en: "Level 120, at the Sunken Observatory. His quest starts in town, on the side facing the desert." },
         { nama: "Centaur", id: "Level 140, di Dragon Ruins.", en: "Level 140, at the Dragon Ruins." },
@@ -156,6 +145,26 @@ export default {
         { nama: "Anubis", id: "Level 160, boss terakhir floor ini di The Last Sun Dungeon. Mengalahkannya memberi title Desert Conqueror.", en: "Level 160, the floor's final boss in The Last Sun Dungeon. Defeating him gives the Desert Conqueror title." },
         { nama: "Minotaur Warlord", id: "Level 168, menunggu di Court of Apis di dalam dungeon yang sama.", en: "Level 168, waiting in the Court of Apis inside the same dungeon." },
         { nama: "Tusk", id: "Punya dungeon baru dengan drop rate 2 kali lipat dari Floor 2. Bicara dengan anggota Hunter Association di kota.", en: "Has a new dungeon with double his Floor 2 drop rates. Talk to the Hunter Association member in town." },
+        { nama: "Ashen Patriarch, Infernal Jailer, Cerberus, Overlord", id: "Ada di catatan balance developer, tapi level dan lokasinya belum disebut.", en: "Listed in the developer's balance notes, with no level or location given yet." },
+      ],
+    },
+    {
+      judul: { id: "Balance Floor 3: XP naik, boss lebih lemah", en: "Floor 3 balance: more XP, weaker bosses" },
+      ket: { id: "Dari catatan developer, 23 Desember 2026, 04.33 WIB. Semua angka dibandingkan dengan sebelum update itu.", en: "From the developer's notes, 22 December 2026, 21:33 UTC. Every number is compared with before that update." },
+      baris: [
+        { nama: "Varkesh", id: "XP +86%.", en: "XP +86%." },
+        { nama: "Sun Sphinx", id: "XP +122%, health -15%, damage -28%.", en: "XP +122%, health -15%, damage -28%." },
+        { nama: "Minotaur Warlord", id: "XP +159%.", en: "XP +159%." },
+        { nama: "Ashen Patriarch", id: "XP +163%, health -42%, damage -26%.", en: "XP +163%, health -42%, damage -26%." },
+        { nama: "Infernal Jailer", id: "XP +193%, health -37%, damage -46%.", en: "XP +193%, health -37%, damage -46%." },
+        { nama: "Anubis", id: "XP +43%, health -20%, damage -28%.", en: "XP +43%, health -20%, damage -28%." },
+        { nama: "Cerberus", id: "XP +267%, health -33%, damage -34%. Sekarang menjatuhkan S chest.", en: "XP +267%, health -33%, damage -34%. Now drops an S chest." },
+        { nama: "Overlord", id: "XP +85%, health -40%, damage -50%. Sekarang menjatuhkan S chest.", en: "XP +85%, health -40%, damage -50%. Now drops an S chest." },
+        { nama: { id: "Monster gurun", en: "Desert monsters" }, id: "XP Gilded Sandworm +65%, Sandworm +70%, Scorpion +78%, Sand Viper +86%, Wasp +94%, Dunelance +103%, Sand Golem +112%, Rocknose +121%, dan Armored Armadillo +139%.", en: "XP for Gilded Sandworm +65%, Sandworm +70%, Scorpion +78%, Sand Viper +86%, Wasp +94%, Dunelance +103%, Sand Golem +112%, Rocknose +121% and Armored Armadillo +139%." },
+        { nama: { id: "Monster dungeon", en: "Dungeon monsters" }, id: "Golden Beetle: XP +122%, health -30%. Axe Minotaur: XP +159%, health -20%. Hammer Minotaur: XP +159%, health -31%.", en: "Golden Beetle: XP +122%, health -30%. Axe Minotaur: XP +159%, health -20%. Hammer Minotaur: XP +159%, health -31%." },
+        { nama: { id: "Monster lain", en: "Other monsters" }, id: "XP Underworld Tree +137%, Gargoyle +119%, dan Cell Jailer +105%. Pallbearer: XP +105%, health -57%, damage -50%.", en: "XP for Underworld Tree +137%, Gargoyle +119% and Cell Jailer +105%. Pallbearer: XP +105%, health -57%, damage -50%." },
+        { nama: "Quest chest", id: "Quest chest untuk monster biasa di Floor 3 juga memberi lebih banyak XP.", en: "Quest chests for regular Floor 3 mobs give more XP too." },
+        { nama: "Beacon", id: "Ada Beacon baru untuk zona Forest, Ice, dan Desert, yang menyala penuh warna sesudah kamu attune. Fast travel ke Tavern Shore sekarang mendarat di depan Beacon.", en: "The Forest, Ice and Desert zones have new Beacons, which light up in full colour once you attune to them. Fast travel to Tavern Shore now lands you in front of the Beacon." },
       ],
     },
     {
@@ -166,7 +175,7 @@ export default {
         { nama: "The Hollow Sands", id: "Gurunnya, dengan Dragon Ruins, Sunken Observatory, dan Dry Aqueduct.", en: "The desert itself, with the Dragon Ruins, the Sunken Observatory and the Dry Aqueduct." },
         { nama: "The Underworld", id: "Tanah gelap berisi lava di bawah gurun, dengan jalan menuju Cinderfall. Pintu turunnya di tepi gurun yang paling jauh dari kota.", en: "A dark land of lava beneath the desert, with the road to Cinderfall. The way down is at the edge of the desert farthest from town." },
         { nama: "The Last Sun Dungeon", id: "Labirin berisi Golden Beetle dan Minotaur, lalu Minotaur Warlord dan Anubis.", en: "A maze of Golden Beetles and Minotaurs, then the Minotaur Warlord and Anubis." },
-        { nama: "Beacon", id: "Oasis (tempat mulai), Dragon Ruins, Southern Dunes, dan Last Sun Gate, yang paling dekat dengan pintu The Last Sun Dungeon.", en: "Oasis (where you start), Dragon Ruins, Southern Dunes, and Last Sun Gate, the closest one to The Last Sun Dungeon door." },
+        { nama: "Beacon", id: "Oasis (tempat mulai), Dragon Ruins, Southern Dunes, dan Last Sun Gate, yang paling dekat dengan pintu The Last Sun Dungeon. Pada 23 Desember WIB developer menulis ada Beacon baru untuk zona Desert, tanpa menyebut lokasinya.", en: "Oasis (where you start), Dragon Ruins, Southern Dunes, and Last Sun Gate, the closest one to The Last Sun Dungeon door. On 22 December the developer wrote that the Desert zone has new Beacons, without saying where." },
         { nama: { id: "Monster dungeon", en: "Dungeon monsters" }, id: "Golden Beetle, Axe Minotaur, dan Hammer Minotaur.", en: "Golden Beetle, Axe Minotaur and Hammer Minotaur." },
         { nama: "Divine", id: "Staff of Anubis, Ra's Judgement, dan Riddle of the Sun.", en: "Staff of Anubis, Ra's Judgement and Riddle of the Sun." },
         { nama: { id: "Perlengkapan lain", en: "Other gear" }, id: "30 senjata dan 20 armor untuk level 102 sampai 174, 33 resep Forge, dan 13 material baru.", en: "30 weapons and 20 armors from level 102 to 174, 33 Forge recipes and 13 new materials." },
@@ -335,8 +344,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. Kode drop rate lain jangan ditunda: AURAFIXMONDAY (25 menit) berakhir 23 Desember, SmallDelay (30 menit) 24 Desember, dan FLOOR3NEW (20 menit) 26 Desember."],
-      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. Don't wait with the other drop rate codes: AURAFIXMONDAY (25 minutes) ends on 23 December, SmallDelay (30 minutes) on 24 December and FLOOR3NEW (20 minutes) on 26 December."],
+      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. Kode drop rate lain jangan ditunda: SmallDelay (30 menit) berakhir sekitar 24 Desember, dan FLOOR3NEW (20 menit) sekitar 26 Desember."],
+      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. Don't wait with the other drop rate codes: SmallDelay (30 minutes) ends around 24 December and FLOOR3NEW (20 minutes) around 26 December."],
     },
     {
       soal: "update",
