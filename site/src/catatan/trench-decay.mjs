@@ -207,7 +207,7 @@ export default {
       en: "Road to Vostokoslavia tips, class stats, armor and Pierce, every boss, Tartarus rewards and campaign areas.",
     },
   },
-  diperbarui: "2026-12-23T05:17:00Z",
+  diperbarui: "2026-12-23T16:48:00Z",
   ringkas: {
     id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,6 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
     en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.6 million visits. Most of its codes give Medals and crates.",
@@ -219,9 +219,9 @@ export default {
       en: ["Beat Krampus on Christmas Day itself", "A special badge called Krampus on Christmas Day goes to players who defeat him in Christmas Crash on 25 December. The developer does not name a time zone."],
     },
     {
-      sampai: "2026-12-26T02:00:00Z",
-      id: ["Maps and Mayhem, 26 Desember 07.00 WIB", "Update berikutnya merombak map dan membuat ulang area. Verfall Cathedral juga kembali, dengan map yang dibangun ulang supaya tidak lag. Kalau pendaftar event-nya di Discord mencapai 1.500, developer akan membagikan kode."],
-      en: ["Maps and Mayhem, 26 December 00:00 UTC", "The next update brings a map overhaul and remade areas. Verfall Cathedral returns too, rebuilt so it no longer lags. If the Discord event reaches 1,500 sign-ups, the developer will give codes away."],
+      sampai: "2026-12-24T02:00:00Z",
+      id: ["Update berikutnya dimajukan ke 24 Desember, 07.00 WIB", "Tadinya 26 Desember, lalu dimajukan sesudah polling pemain. Verfall Cathedral kembali dengan map yang dibangun ulang supaya tidak lag. Developer sudah menyiapkan kode untuk livestream-nya, dan ATRIBUTETOTHEWEST baru bisa dipakai sesudah update ini keluar. Event Maps and Mayhem di Roblox masih mencantumkan 26 Desember."],
+      en: ["The next update moved up to 24 December, 00:00 UTC", "It was set for 26 December until a player poll brought it forward. Verfall Cathedral returns, rebuilt so it no longer lags. The developer has codes ready for the livestream, and ATRIBUTETOTHEWEST only works once this update is out. The Maps and Mayhem event on Roblox still says 26 December."],
     },
     {
       sampai: "2027-01-01T21:43:00Z",
@@ -361,7 +361,7 @@ export default {
     },
     {
       judul: t("Misi cerita: Railway, Battery, Cathedral", "Story missions: Railway, Battery, Cathedral"),
-      ket: t("Developer menutup misi ini untuk perbaikan pada 3 Desember 2026. Verfall Cathedral dibuka lagi di update 26 Desember, sedangkan dua lainnya belum diumumkan. Angkanya jumlah pemain yang punya badge-nya.", "The developer closed these missions for repairs on 3 December 2026. Verfall Cathedral reopens with the 26 December update, while the other two have not been announced. The numbers are players who own each badge."),
+      ket: t("Developer menutup misi ini untuk perbaikan pada 3 Desember 2026. Verfall Cathedral dibuka lagi di update 24 Desember, sedangkan dua lainnya belum diumumkan. Angkanya jumlah pemain yang punya badge-nya.", "The developer closed these missions for repairs on 3 December 2026. Verfall Cathedral reopens with the 24 December update, while the other two have not been announced. The numbers are players who own each badge."),
       baris: baris([
         [t("Menang di Cathedral", "Win the Cathedral"), 12896],
         [t("Menang di Railway", "Win the Railway"), 10805],
@@ -441,8 +441,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["VERFALLOPENTEST cuma untuk 300 orang pertama", "Kode ini membuka story mode supaya kamu bisa membuat lobby di open playtest Verfall 2.0, yang dimulai 22 Desember pukul 22.00 WIB. Kemungkinan jatahnya sudah habis. Untuk masuk ke lobby orang lain, kamu tidak perlu kode. Playtest-nya dibuka sampai sekitar 23 Desember pukul 23.05 WIB."],
-      en: ["VERFALLOPENTEST is only for the first 300 people", "It unlocks story mode so you can host a lobby in the Verfall 2.0 open playtest, which started on 22 December at 15:00 UTC. The 300 uses are probably gone. You do not need a code to join someone else's lobby. The playtest stays open until about 16:05 UTC on 23 December."],
+      id: ["VERFALLOPENTEST cuma untuk 300 orang pertama", "Kode ini membuka story mode supaya kamu bisa membuat lobby di open playtest Verfall 2.0, yang dimulai 22 Desember pukul 22.00 WIB. Playtest-nya cuma dibuka 24 jam dan sudah selesai sekitar 23 Desember pukul 23.05 WIB."],
+      en: ["VERFALLOPENTEST is only for the first 300 people", "It unlocks story mode so you can host a lobby in the Verfall 2.0 open playtest, which started on 22 December at 15:00 UTC. The playtest was only open for 24 hours and ended at about 16:05 UTC on 23 December."],
     },
     {
       soal: "kode",
@@ -456,8 +456,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode baru keluar bersama update", "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Update berikutnya 26 Desember, pukul 07.00 WIB."],
-      en: ["New codes arrive with updates", "In #codes they usually appear within minutes of a big update. The next one is on 26 December, 00:00 UTC."],
+      id: ["Kode baru keluar bersama update", "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Update berikutnya 24 Desember, pukul 07.00 WIB."],
+      en: ["New codes arrive with updates", "In #codes they usually appear within minutes of a big update. The next one is on 24 December, 00:00 UTC."],
     },
     {
       soal: "kode",
@@ -471,8 +471,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update datang Sabtu pagi waktu Indonesia", "Sejak akhir Agustus 2026, hampir semuanya dijadwalkan Sabtu pukul 06.00 atau 07.00 WIB. Cuma Lost Pages yang keluar hari Senin."],
-      en: ["Updates arrive late on Friday, UTC", "Since late August 2026, almost every one has been scheduled for 23:00 UTC on Friday or 00:00 UTC on Saturday. Only Lost Pages came out on a Monday."],
+      id: ["Update datang Sabtu pagi waktu Indonesia", "Sejak akhir Agustus 2026, hampir semuanya dijadwalkan Sabtu pukul 06.00 atau 07.00 WIB. Pengecualiannya Lost Pages, yang keluar hari Senin, dan update Natal yang dimajukan ke Kamis 24 Desember."],
+      en: ["Updates arrive late on Friday, UTC", "Since late August 2026, almost every one has been scheduled for 23:00 UTC on Friday or 00:00 UTC on Saturday. The exceptions are Lost Pages, which came out on a Monday, and the Christmas week update, moved up to Thursday 24 December."],
     },
     {
       soal: "update",
