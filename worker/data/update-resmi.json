@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:07:29.370Z",
+ "updatedAt": "2026-12-23T23:11:41.582Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4471,6 +4471,20 @@
   ],
   "rivals": [
    {
+    "id": "1585434196678156308",
+    "waktu": "2026-12-23T16:28:36.351Z",
+    "url": "https://discord.com/channels/170261767480410112/554317618916360192/1585333314942935085",
+    "jenis": "event",
+    "judul": {
+     "id": "Tips klaim hadiah Advent Calendar lewat Private Server",
+     "en": "Tip for claiming Advent Calendar rewards in a Private Server"
+    },
+    "isi": {
+     "id": "Jika kesulitan mengklaim hadiah harian Advent Calendar, coba klaim di Private Server. Private Server bisa dipakai gratis.",
+     "en": "If you have trouble claiming the daily Advent Calendar reward, try claiming it in a Private Server. Private Servers are free."
+    }
+   },
+   {
     "id": "1583182159807457494",
     "waktu": "2026-12-17T18:00:41.000Z",
     "url": "https://www.roblox.com/events/8627987553812480558",
@@ -7049,7 +7063,8 @@
   "1585416803445058900": "f5d166a4b0e1",
   "1585416898555031025": "5b066b6cb1a5",
   "1585416758465710625": "4c673b0712b7",
-  "1585431812506060572": "299b0e5ae712"
+  "1585431812506060572": "299b0e5ae712",
+  "1585434196678156308": "d44f33f06ade"
  },
  "ditahan": []
 }
