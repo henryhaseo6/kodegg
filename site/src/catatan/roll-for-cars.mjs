@@ -18,29 +18,30 @@ export default {
   halaman: {
     topik: t("Merge, Truck Luck & Drag Race", "Merging, Truck Luck & Drag Racing"),
     update: t(
-      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.7, tiga Admin Abuse, dan jadwal Update 3, beserta kodenya.",
-      "Every Roll for Cars update since the Merge Update: Update 1 to 2.7, three Admin Abuse events and the Update 3 date, with codes.",
+      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.7, tiga Admin Abuse, serta jadwal Update 2.9 dan Update 3, beserta kodenya.",
+      "Every Roll for Cars update since the Merge Update: Update 1 to 2.7, three Admin Abuse events, and the dates of Update 2.9 and Update 3, with codes.",
     ),
     panduan: t(
       "Peluang merge, cara mengatur Truck Luck, aturan Drag Race, Cash gratis tiap 10 menit, dan semua keluarga mobil.",
       "Merge odds, how to set your Truck Luck, Drag Race rules, free Cash every 10 minutes, and every car family.",
     ),
   },
-  diperbarui: "2026-12-22T16:55:00Z",
+  diperbarui: "2026-12-23T13:17:00Z",
   ringkas: t(
     "Roll for Cars adalah simulator di Roblox dari Triple Fox Games. Kamu roll untuk mendapat container, membuka mobil dari dalamnya, lalu menaruhnya di track supaya menghasilkan Cash. Gamenya dibuat 9 Oktober 2026 dan sudah dikunjungi 16 juta kali. Banyak kodenya keluar saat Admin Abuse dan hanya berlaku 24 jam.",
     "Roll for Cars is a Roblox simulator by Triple Fox Games. You roll for containers, unbox the cars inside, then put them on your track to earn Cash. The game was created on 9 October 2026 and has passed 16 million visits. Many of its codes come out during Admin Abuse and last only 24 hours.",
   ),
+  // Jadwal dari event resminya di Roblox (dibaca 23 Des 2026). Update 3 semula 27 Des, lalu diundur ke 3 Jan pada 23 Des.
   mendatang: [
     {
-      sampai: "2026-12-21T15:47:00Z",
-      id: ["Delapan kode Admin Abuse habis 21 Desember, sekitar 22.47 WIB", "Developer memberi masa berlaku 24 jam. Tukarkan dulu kode yang punya batas waktu, baru sisanya."],
-      en: ["Eight Admin Abuse codes run out on 21 December, around 15:47 UTC", "The developer gave them 24 hours. Redeem the codes with a time limit first, then the rest."],
+      sampai: "2026-12-28T15:00:00Z",
+      id: ["Update 2.9 dan Admin Abuse 4, 27 Desember 22.00 WIB", "Lebih dari 100 mobil baru, 22 container, 5 keluarga mobil (3 di antaranya Police), 10 level rebirth, 10 lantai track, dan mutation Celestial. Admin Abuse 4 dijadwalkan satu jam."],
+      en: ["Update 2.9 and Admin Abuse 4, 27 December 15:00 UTC", "Over 100 new cars, 22 containers, 5 car families (3 of them Police), 10 rebirth levels, 10 track floors and the Celestial mutation. Admin Abuse 4 is scheduled for one hour."],
     },
     {
-      sampai: "2026-12-30T15:00:00Z",
-      id: ["Update 3, 27 Desember 22.00 WIB", "Drag Racing dirombak total, ditambah Season berhadiah, Car Mastery, 2 keluarga mobil, 8 container, dan lebih dari 50 mobil baru."],
-      en: ["Update 3, 27 December 15:00 UTC", "A full Drag Racing revamp, Seasons with rewards, Car Mastery, 2 car families, 8 containers and over 50 new cars."],
+      sampai: "2027-01-06T15:00:00Z",
+      id: ["Update 3, 3 Januari 22.00 WIB", "Diundur dari 27 Desember. Drag Racing dirombak total, ditambah Season berhadiah, Car Mastery, 2 keluarga mobil, 8 container, dan lebih dari 50 mobil baru."],
+      en: ["Update 3, 3 January 15:00 UTC", "Moved from 27 December. A full Drag Racing revamp, Seasons with rewards, Car Mastery, 2 car families, 8 containers and over 50 new cars."],
     },
   ],
   ejaan: [
@@ -63,6 +64,7 @@ export default {
         { nama: "Golden", id: "Pendapatan 3x mobil Normal.", en: "Earns 3x a Normal car." },
         { nama: "Diamond", id: "Pendapatan 10x. Dibuat dari mobil Golden.", en: "Earns 10x. Made from Golden cars." },
         { nama: "Void", id: "Pendapatan 30x. Dibuat dari mobil Diamond.", en: "Earns 30x. Made from Diamond cars." },
+        { nama: "Celestial", id: "Pendapatan 100x. Hadir di Update 2.9 pada 27 Desember. Developer belum menulis cara mendapatkannya.", en: "Earns 100x. Arrives with Update 2.9 on 27 December. The developer has not said how to get it yet." },
         { nama: "Auto-Merge", id: "Terbuka di Rebirth 1. Pilih targetnya, dan tentukan apakah mobil di track ikut dipakai.", en: "Unlocks at Rebirth 1. Pick your targets and choose whether cars on your track are used." },
       ],
     },
@@ -81,7 +83,7 @@ export default {
       ket: t("Semua angka ini saling dikalikan. Ini contoh satu pemain dari panduan studio, 8 Desember 2026.", "These all multiply each other. This is one player's example from the studio's guide, 8 December 2026."),
       baris: [
         { nama: "Truck", id: "x1500. Ini pengali terbesar, dan naik lewat level truck-mu.", en: "x1500. This is the biggest multiplier, and it grows with your truck level." },
-        { nama: "Rebirth", id: "x5. Batas rebirth-nya sekarang 20.", en: "x5. The rebirth cap is now 20." },
+        { nama: "Rebirth", id: "x5. Batas rebirth-nya 20, dan Update 2.9 menambah 10 level pada 27 Desember.", en: "x5. The rebirth cap is 20, and Update 2.9 adds 10 levels on 27 December." },
         { nama: "Index", id: "x2,1. Ini dari koleksi mobil di menu Index.", en: "x2.1. This comes from your car collection in the Index menu." },
         { nama: "Friends", id: "x1,05 saat bermain bareng teman. Di contoh lain bonusnya 10%.", en: "x1.05 when playing with friends. In another example the bonus is 10%." },
         { nama: "Gamepass", id: "x3,9. Pass 2x Luck dan 3x Luck tidak menumpuk, yang berlaku hanya 3x.", en: "x3.9. The 2x Luck and 3x Luck passes do not stack, only the 3x counts." },
@@ -90,7 +92,7 @@ export default {
     },
     {
       judul: t("Aturan Drag Race", "Drag Race rules"),
-      ket: t("Dari panduan studio dan Update 2.5. Mode ini dirombak total di Update 3.", "From the studio's guide and Update 2.5. The mode gets a full revamp in Update 3."),
+      ket: t("Dari panduan studio dan Update 2.5. Mode ini dirombak total di Update 3, 3 Januari 2027.", "From the studio's guide and Update 2.5. The mode gets a full revamp in Update 3, on 3 January 2027."),
       baris: [
         { nama: t("Kecepatan", "Speed"), id: "Semua mobil sama cepat, apa pun model, mutation, atau kategorinya.", en: "Every car is equally fast, whatever its model, mutation or category." },
         { nama: t("Lawan pemain", "Racing players"), id: "Tantang siapa saja di server yang sama. Pemenangnya mendapat mobil lawan, jadi jangan pertaruhkan yang terbaik.", en: "Challenge anyone in your server. The winner takes the other player's car, so do not bet your best one." },
@@ -111,9 +113,9 @@ export default {
     },
     {
       judul: t("Track, parkir, dan garasi", "Track, parking and garage"),
-      ket: t("Dari catatan Update 1 sampai 2.5.", "From the notes of Update 1 to 2.5."),
+      ket: t("Dari catatan Update 1 sampai 2.9.", "From the notes of Update 1 to 2.9."),
       baris: [
-        { nama: "Track", id: "Bisa sampai 20 lantai. Batas mobilnya naik lewat upgrade, dan sebagian upgrade meminta rebirth, misalnya 120 ke 140 mobil di Rebirth 5.", en: "Goes up to 20 floors. Upgrades raise the car limit, and some need rebirths, such as 120 to 140 cars at Rebirth 5." },
+        { nama: "Track", id: "Bisa sampai 20 lantai, dan Update 2.9 menambah 10 lantai pada 27 Desember. Batas mobilnya naik lewat upgrade, dan sebagian upgrade meminta rebirth, misalnya 120 ke 140 mobil di Rebirth 5.", en: "Goes up to 20 floors, and Update 2.9 adds 10 more on 27 December. Upgrades raise the car limit, and some need rebirths, such as 120 to 140 cars at Rebirth 5." },
         { nama: "Parking", id: "9 lantai gratis dengan 572 tempat.", en: "9 free floors with 572 spaces." },
         { nama: "Container Storage", id: "Simpan container sekarang, buka kapan saja.", en: "Save containers now and open them whenever you like." },
         { nama: t("Awas dicuri", "Watch for thieves"), id: "Sejak Update 2.5, mobil di Parking dan Showroom Podium juga bisa dicuri.", en: "Since Update 2.5, cars in Parking and on Showroom Podiums can be stolen too." },
@@ -130,7 +132,7 @@ export default {
     },
     {
       judul: t("Semua keluarga mobil dan berapa pemain yang melengkapinya", "Every car family and how many players completed it"),
-      ket: t("Mengikuti urutan badge resminya. Tiap keluarga punya rarity Common, Rare, Epic, Legendary, dan Mythic. Jumlahnya dari badge resmi Roblox, 21 Desember 2026.", "In the order of the official badges. Each one has Common, Rare, Epic, Legendary and Mythic cars. Counts come from the official Roblox badges, 21 December 2026."),
+      ket: t("Mengikuti urutan badge resminya. Tiap keluarga punya rarity Common, Rare, Epic, Legendary, dan Mythic. Jumlahnya dari badge resmi Roblox, 21 Desember 2026. Update 2.9 menambah 5 keluarga pada 27 Desember, 3 di antaranya Police.", "In the order of the official badges. Each one has Common, Rare, Epic, Legendary and Mythic cars. Counts come from the official Roblox badges, 21 December 2026. Update 2.9 adds 5 families on 27 December, 3 of them Police."),
       baris: [
         ...KELUARGA.map(([nama, n]) => ({ nama, id: `Dilengkapi ${ribu(n, "id")} pemain.`, en: `Completed by ${ribu(n, "en")} players.` })),
         { nama: t("Semuanya", "All of them"), id: `Badge MASTER COLLECTOR! dimiliki ${ribu(5898, "id")} pemain.`, en: `The MASTER COLLECTOR! badge belongs to ${ribu(5898, "en")} players.` },
