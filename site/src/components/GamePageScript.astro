@@ -137,7 +137,8 @@ const ARCH_PAGE = archPage;
         if (box) box.checked = isDone;
         if (isDone) { n++; continue; }
         const parts = (r.dataset.reward || "").split("·").map((p) => p.trim().match(RE));
-        if (!r.dataset.reward || !parts.every(Boolean)) { bebas++; continue; }
+        // "10,000 Mora, 5 Jueyun Chili Chicken ×5": satu kalimat, bukan satu item.
+        if (!r.dataset.reward || !parts.every((m) => m && !/,\s+(?:and\s+)?\d/.test(m[1]))) { bebas++; continue; }
         bisa++;
         for (const m of parts) tot.set(m[1], (tot.get(m[1]) || 0) + Number(m[2].replace(/[.,]/g, "")));
       }
