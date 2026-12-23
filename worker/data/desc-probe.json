@@ -23817,7 +23817,7 @@
   "expires": {
    "tulis": "expires",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-11",
+   "terakhir": "2026-12-23",
    "awal": true
   },
   "chus_robloxx": {
@@ -23860,6 +23860,11 @@
   "funnybubble": {
    "tulis": "FUNNYBUBBLE",
    "pertama": 1790183098661,
+   "terakhir": "2026-12-23"
+  },
+  "xmas2026": {
+   "tulis": "XMAS2026",
+   "pertama": 1798060516006,
    "terakhir": "2026-12-23"
   }
  },
@@ -32277,6 +32282,11 @@
    "tulis": "Hangar",
    "pertama": 1797098809916,
    "terakhir": "2026-12-22"
+  },
+  "xenon": {
+   "tulis": "Xenon",
+   "pertama": 1798060516006,
+   "terakhir": "2026-12-23"
   }
  },
  "makeup-store-simulator": {

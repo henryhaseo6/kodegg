@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:07:40.520Z",
+ "updatedAt": "2026-12-23T21:16:04.192Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -170,8 +170,8 @@
    {
     "id": "3515387238204703352",
     "judul": "WORLD BOSS UPDATE",
-    "mulai": "2026-12-23T21:00:36.612Z",
-    "akhir": "2026-12-30T21:00:36.612Z"
+    "mulai": "2026-12-24T00:30:36.612Z",
+    "akhir": "2026-12-30T21:30:36.612Z"
    }
   ],
   "1-power-fruit-evolution": [
@@ -413,7 +413,7 @@
   "anime-champions-x": [
    {
     "id": "2201719312776036978",
-    "judul": "Holiday Update 2",
+    "judul": "Update 3",
     "mulai": "2026-12-24T14:00:00.000Z",
     "akhir": "2026-12-25T14:00:00.000Z"
    }
@@ -483,7 +483,7 @@
   "anime-incursions": [
    {
     "id": "653650401104626450",
-    "judul": null,
+    "judul": "NEW YEARS UPD",
     "mulai": "2026-12-27T17:00:00.783Z",
     "akhir": "2026-12-27T20:00:00.783Z"
    }
@@ -676,16 +676,16 @@
   ],
   "basketballzero": [
    {
-    "id": "1956376065532363412",
-    "judul": "NEW GRINCH STYLE + MORE",
-    "mulai": "2026-12-24T20:00:35.505Z",
-    "akhir": "2026-12-31T23:58:35.505Z"
-   },
-   {
     "id": "3322368440167170641",
     "judul": "NEW SANTA STYLE + MORE",
-    "mulai": "2026-12-25T17:30:31.772Z",
+    "mulai": "2026-12-24T17:30:31.772Z",
     "akhir": "2026-12-29T07:00:31.772Z"
+   },
+   {
+    "id": "1956376065532363412",
+    "judul": "NEW GRINCH STYLE + MORE",
+    "mulai": "2026-12-25T20:00:35.505Z",
+    "akhir": "2026-12-31T23:58:35.505Z"
    }
   ],
   "be-a-cheater": [
@@ -1122,12 +1122,6 @@
   ],
   "catch-and-ride-a-sandworm": [
    {
-    "id": "4389385288328282735",
-    "judul": "Christmas Event",
-    "mulai": "2026-12-23T21:00:22.563Z",
-    "akhir": "2027-01-06T21:00:22.563Z"
-   },
-   {
     "id": "2324709984184697499",
     "judul": "Christmas Admin Abuse",
     "mulai": "2026-12-25T21:00:22.563Z",
@@ -1478,14 +1472,6 @@
     "judul": "BIGGEST UPDATE",
     "mulai": "2026-12-25T17:00:44.538Z",
     "akhir": "2027-01-01T17:00:44.538Z"
-   }
-  ],
-  "dragon-ball-rage": [
-   {
-    "id": "6005772570427785874",
-    "judul": "The Winter Solstice",
-    "mulai": "2026-12-23T21:32:42.869Z",
-    "akhir": "2027-01-31T20:32:42.869Z"
    }
   ],
   "dragon-generations": [
@@ -2126,6 +2112,12 @@
     "judul": "ADMIN ABUSE + NEW CONTENT",
     "mulai": "2026-12-26T20:00:49.984Z",
     "akhir": "2026-12-26T23:30:49.984Z"
+   },
+   {
+    "id": "7500964645824496400",
+    "judul": "NEW CUBE",
+    "mulai": "2026-12-30T20:00:08.963Z",
+    "akhir": "2026-12-31T22:00:08.963Z"
    }
   ],
   "jujutsu-infinite": [
@@ -2530,20 +2522,6 @@
     "akhir": "2026-12-28T17:20:49.141Z"
    }
   ],
-  "noob-experiment-warzone": [
-   {
-    "id": "1430581520608920117",
-    "judul": "SIEGE, HORDE, SKINS",
-    "mulai": "2026-12-23T20:35:25.950Z",
-    "akhir": "2027-01-09T16:40:25.950Z"
-   },
-   {
-    "id": "5241458730933027602",
-    "judul": "??? | SURPRISE",
-    "mulai": "2026-12-23T20:40:27.916Z",
-    "akhir": "2027-01-13T23:00:27.916Z"
-   }
-  ],
   "notoriety": [
    {
     "id": "8387710862753923673",
@@ -2708,6 +2686,14 @@
     "judul": "Season 4 Wolf Moon",
     "mulai": "2027-01-01T00:00:00.000Z",
     "akhir": "2027-01-29T00:00:00.000Z"
+   }
+  ],
+  "plane-crash-simulator": [
+   {
+    "id": "6102603225735758382",
+    "judul": "HUGE UPDATE",
+    "mulai": "2026-12-26T14:30:20.650Z",
+    "akhir": "2026-12-29T18:00:20.650Z"
    }
   ],
   "plants-vs-brainrots": [
@@ -2957,7 +2943,7 @@
   "road-to-area-51": [
    {
     "id": "261949649728963346",
-    "judul": "Road to Area 51 Christmas",
+    "judul": "Road to the North Pole",
     "mulai": "2026-12-24T22:00:06.602Z",
     "akhir": "2026-12-31T22:00:06.602Z"
    },
@@ -3488,7 +3474,7 @@
    {
     "id": "2594039563657806603",
     "judul": "Season 3!",
-    "mulai": "2026-12-24T00:00:25.119Z",
+    "mulai": "2026-12-25T00:00:25.119Z",
     "akhir": "2027-01-07T00:00:25.119Z"
    }
   ],
@@ -3650,14 +3636,6 @@
     "akhir": "2027-01-01T17:00:18.842Z"
    }
   ],
-  "tower-defense-x": [
-   {
-    "id": "5572833440964936280",
-    "judul": "Xenon Invasion",
-    "mulai": "2026-12-23T21:00:41.526Z",
-    "akhir": "2027-01-31T20:00:41.526Z"
-   }
-  ],
   "trade-squishy-dumplings": [
    {
     "id": "426289652312441517",
@@ -3767,12 +3745,6 @@
    }
   ],
   "vox-seas": [
-   {
-    "id": "9063593913341837984",
-    "judul": "[???] Vox Seas",
-    "mulai": "2026-12-23T21:00:03.823Z",
-    "akhir": "2026-12-26T20:00:03.823Z"
-   },
    {
     "id": "2205417348001825391",
     "judul": "[CHRISTMAS] Vox Seas",

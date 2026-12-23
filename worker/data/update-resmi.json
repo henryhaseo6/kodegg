@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:31:45.582Z",
+ "updatedAt": "2026-12-23T21:16:04.189Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1679,6 +1679,22 @@
     "isi": {
      "id": "Map baru City hadir dengan empat tingkat kesulitan, mode 4 pemain lewat DUO atau QUAD, tiga kendaraan baru, dan mode ENDLESS yang kini juga melewati City.",
      "en": "The new City map has four difficulties, with 4-player mode through DUO or QUAD, three new vehicles, and ENDLESS mode that now also runs through City."
+    }
+   }
+  ],
+  "dragon-ball-rage": [
+   {
+    "id": "1585399276740548934",
+    "waktu": "2026-12-23T20:50:42.869Z",
+    "url": "https://www.roblox.com/events/6005772570427785874",
+    "jenis": "update",
+    "judul": {
+     "id": "The Winter Solstice: Everwinter Island muncul lagi",
+     "en": "The Winter Solstice: Everwinter Island surfaces again"
+    },
+    "isi": {
+     "id": "Event enemies hadir untuk waktu terbatas dan memberi seasonal rewards saat dikalahkan. Lawan Garuri untuk mendapatkan skill miliknya; ada juga balance changes.",
+     "en": "Event enemies appear for a limited time and give seasonal rewards when defeated. Battle Garuri to acquire his skills; there are also balance changes."
     }
    }
   ],
@@ -6073,31 +6089,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1585386573044828417",
-   "waktu": "2026-12-23T20:00:14.072Z",
-   "game": "grand-blue",
-   "platform": "roblox",
-   "server": "Grand Blue (event Roblox)",
-   "url": "https://www.roblox.com/events/1060780714915660334",
-   "situs": true,
-   "event": true,
-   "cuplikan": "Christmas Update New fruits + a new race! The Christmas Update is out! - 2 new fruits: Ice (Mythic) and Operation (Celestial) - New race: Lunari, with wings and fire - 76 Trademark Skills, get a skill to level 10 and finish its quest to unlock its upgrade - Event Servers: open your own private serve",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "ChristmasUpdate",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    },
-    {
-     "code": "FreshStart",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -6421,7 +6413,6 @@
   "1583982305394497721": "1a99d0d5adad",
   "1583604905552612230": "d94af2439871",
   "1583891774907591276": "f768b51c8337",
-  "1582135100148303177": "a0c67ba450a8",
   "1583070626338311229": "1bdbfa528176",
   "1583967317292630378": "795c68d9a7cc",
   "1583990015909544343": "79d6d02f6be5",
@@ -6971,7 +6962,12 @@
   "1585392023202955417": "586956a879a7",
   "1585391900544729220": "5e5585defbab",
   "1585392055658741832": "667ff9b34ab0",
-  "1585392088034578643": "1a786ec88c58"
+  "1585392088034578643": "1a786ec88c58",
+  "1585401787690145841": "ef7a675ca412",
+  "1585401629552345421": "456e4638fdf7",
+  "1585404224735332356": "cea1931933fb",
+  "1585399276740548934": "c633c1ee3292",
+  "1585397695828010823": "3b7dfd3b6b59"
  },
  "ditahan": []
 }
