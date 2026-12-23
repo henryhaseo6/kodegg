@@ -1162,6 +1162,9 @@ export const PENGUMUMAN_MANUAL = [
     { game: "build-a-mosque", nama: "Build a Mosque", event: "6005106580568277777", waktu: "2026-12-22T04:05:18Z", teks: "CODE: SECURITY\n25 Nur + 1 Legendary Wall + 1 Legendary Lamp + 1 Cash Boost\n(Open the Shop and scroll down to Codes)", kode: [{ code: "SECURITY", reward: "25 Nur + 1 Legendary Wall + 1 Legendary Lamp + 1 Cash Boost" }] },
     // Hadiahnya tak disebut di event-nya. Dicocokkan 23 Des 2026.
     { game: "car-crushers-2", nama: "Car Crushers 2", event: "8005824803743335184", waktu: "2026-12-23T16:35:37Z", teks: "Christmas Part 2\nUse code 'GIFTHUNT2026'", kode: [{ code: "GIFTHUNT2026" }] },
+    // Dicocokkan dengan teks utuh event-nya 24 Des 2026. LetItSnow: "It works until December 15" → arsip.
+    { game: "grand-blue", nama: "Grand Blue", event: "1060780714915660334", waktu: "2026-12-23T20:00:14Z", teks: "Code ChristmasUpdate: 1,000 Celestial Coins, 20 Trait Rerolls, 10 Race Rerolls and a Fruit Chest\nCode FreshStart: a free Stat Reset", kode: [{ code: "ChristmasUpdate", reward: "1,000 Celestial Coins, 20 Trait Rerolls, 10 Race Rerolls and a Fruit Chest" }, { code: "FreshStart", reward: "a free Stat Reset" }] },
+    { game: "grand-blue", nama: "Grand Blue", event: "6341004849963991693", waktu: "2026-12-08T21:00:14Z", mati: true, teks: "Use code LetItSnow for 1,000 Celestial Coins, 25 Trait Rerolls, 10 Race Rerolls, a Fruit Chest, a Gold present and a Gold Christmas present. It works until December 15.", kode: [{ code: "LetItSnow", reward: "1,000 Celestial Coins, 25 Trait Rerolls, 10 Race Rerolls, a Fruit Chest, a Gold present and a Gold Christmas present" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
