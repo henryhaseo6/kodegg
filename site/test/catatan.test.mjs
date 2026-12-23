@@ -503,6 +503,46 @@ test("Wuthering Waves: kode cocok dengan Discord resminya, riwayat banner dan ba
   for (const f of readdirSync(new URL("../public/assets/catatan/wuwa/", import.meta.url))) assert.ok(berkas.has(`/assets/catatan/wuwa/${f}`), `yatim: ${f}`);
 });
 
+test("Honkai: Star Rail: kode tercatat, riwayat Event Warp dan bahan konsisten, dua bahasa berangka sama, dan gambar lengkap", async () => {
+  const { existsSync, readdirSync, readFileSync } = await import("node:fs");
+  const { BAHAN, BANNER, NAMA, TUKAR, UNDANGAN, bahan, banner } = await import("../src/catatan/hsr-karakter.mjs");
+  const c = catatanGame("hsr"), arsip = JSON.parse(readFileSync(new URL("../../worker/data/codes.json", import.meta.url), "utf8"));
+  const punya = new Set([...arsip.active, ...arsip.archive].filter((k) => k.game === "hsr").map((k) => k.code.toUpperCase())), kode = c.update.flatMap((u) => u.kode);
+  assert.equal(new Set(kode).size, kode.length, "tak ada kode ganda");
+  assert.deepEqual(kode.filter((k) => !punya.has(k.toUpperCase())), []);
+  assert.equal(c.update.length, 32);
+  assert.ok(c.update.every((u, i) => !i || Date.parse(c.update[i - 1].waktu) > Date.parse(u.waktu)), "terbaru dulu");
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && u.url.id.replace("id-id", "en-us") === u.url.en));
+  assert.equal(new Set(NAMA).size, 91);
+  assert.deepEqual(BAHAN.map((b) => b[0]).sort(), NAMA.filter((n) => !["Trailblazer", "March 7th"].includes(n)).sort());
+  assert.equal(new Set(BANNER.map((r) => r[5])).size, BANNER.length, "Light Cone khas tak ada yang kembar");
+  for (const n of [...UNDANGAN, ...TUKAR]) assert.ok(BANNER.some((r) => r[0] === n), n);
+  let dulu = Infinity;
+  for (const [n, , r, pertama, kali] of BANNER) {
+    const [a, b] = r.split(" – ").map((x) => Date.parse(x));
+    assert.ok(NAMA.includes(n) && b > a && a <= dulu && (b - a) / 864e5 <= 50, `${n} ${r}`);
+    assert.equal(kali === "1", Date.parse(pertama) === a, n);
+    dulu = a;
+  }
+  assert.ok(banner("id").every((r) => r.every(Boolean)) && bahan("id").every((r) => r.every(Boolean)));
+  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of x.data[l]) {
+    assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
+    assert.ok(r.every(Boolean), `${x.judul.en}: ${r[0]}`);
+  }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of c.update) {
+    assert.equal(u.rincian.id.length, u.rincian.en.length, u.en[0]);
+    u.rincian.id.forEach((s, i) => { assert.ok(!/undefined/.test(s + u.rincian.en[i]), s); assert.equal(n(s), n(u.rincian.en[i]), s); });
+  }
+  const url = c.karakter.tabel[0].ikon.url, ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  assert.deepEqual(NAMA.filter((x) => !url(x)).sort(), ["Archer", "Gilgamesh", "Rin Tohsaka", "Saber"]);
+  for (const x of NAMA) if (url(x)) assert.ok(ada(url(x)), x);
+  const berkas = new Set(c.update.flatMap((u) => [u.gambar.src, u.gambar.besar]));
+  for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar]) assert.ok(ada(b), b);
+  const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
+  assert.deepEqual([...yatim("hsr", berkas), ...yatim("hsr-karakter", new Set(NAMA.map(url)))], []);
+});
+
 test("The Legend of Neverland: riwayat banner Flower Fairy konsisten, semua versi sejak v1.23 bergambar, dan tak ada berkas yatim", async () => {
   const { existsSync, readdirSync } = await import("node:fs"), { FAIRY, POOL, potret, SEASON } = await import("../src/catatan/tlon-fairy.mjs");
   const c = catatanGame("tlon"), nama = FAIRY.map((r) => r[0]), dir = (d) => new URL(`../public/assets/catatan/${d}/`, import.meta.url);
