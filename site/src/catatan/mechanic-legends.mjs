@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Mechanic Legends (Roblox, grup Wrench Work 229375011). Bahan: #announcements, #sub-announcements, dan
 // #game-codes Discord resminya (22 Okt sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
-// dan API publik Roblox (hari yang sama). Update Natal: pengumuman lengkap 22 Des 2026 11:03 UTC, penjelasan Christmas Junkyard 12:17 UTC (peluang mobil dari gambar layar game di pesan itu); akhir event-nya dari halaman event Roblox.
+// dan API publik Roblox (hari yang sama). Update Natal: pengumuman lengkap 22 Des 2026 11:03 UTC, penjelasan Christmas Junkyard 12:17 UTC (peluang mobil dari gambar layar game di pesan itu); akhir event-nya dari halaman event Roblox. Update kecil 23 Des 2026: pengumuman 09:18 UTC.
 //
 // Tabel engine swap = tabel resmi 29 Okt + kecocokan 1.3L Twin-Rotor dari update 7 Des. Tabel "Mobil pertama" BUKAN dari developer:
 // faktanya dari tiga panduan pemain di web yang isinya cocok, ditulis ulang. Batas $250,000 untuk High-End Buyer cuma dari satu panduan
@@ -27,16 +27,21 @@ export default {
   },
   gambarMilik: "Wrench Work",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-22T12:58:00Z",
+  diperbarui: "2026-12-23T10:16:00Z",
   ringkas: t(
     "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya memberi uang game, dan biasanya muncul saat ada update baru.",
     "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes give in-game cash and usually arrive with a new update.",
   ),
   mendatang: [
     {
+      sampai: "2026-12-27T00:00:00Z",
+      id: ["Avelin Vektor Speedster keluar dari Store, 27 Desember pukul 07.00 WIB", "Developer menyebutnya kesempatan terakhir."],
+      en: ["The Avelin Vektor Speedster leaves the Store, 27 December 00:00 UTC", "The developer calls it the last chance."],
+    },
+    {
       sampai: "2027-01-01T04:00:00Z",
-      id: ["Event Auction, 27 Desember pukul 07.00 WIB", "Dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Mobil yang dilelang belum diumumkan."],
-      en: ["Event Auction, 27 December 00:00 UTC", "From its Roblox event page, until 1 January 04:00 UTC. The cars up for auction have not been announced yet."],
+      id: ["Christmas Auction, 27 Desember pukul 07.00 WIB", "Jamnya dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Mobil yang dilelang belum diumumkan."],
+      en: ["Christmas Auction, 27 December 00:00 UTC", "The time is from its Roblox event page, until 1 January 04:00 UTC. The cars up for auction have not been announced yet."],
     },
     {
       sampai: "2026-12-31T17:00:00Z",
@@ -52,13 +57,13 @@ export default {
   angka: [
     {
       judul: t("Event Natal: Candy Canes dan Holiday Pass", "Christmas Event: Candy Canes and the Holiday Pass"),
-      ket: t("Dari pengumuman update 22 Desember. Candy Canes adalah mata uang event ini.", "From the 22 December update announcement. Candy Canes are the event currency."),
+      ket: t("Dari pengumuman update 22 dan 23 Desember. Candy Canes adalah mata uang event ini.", "From the 22 and 23 December update announcements. Candy Canes are the event currency."),
       baris: [
         { nama: "Christmas Tree Run", id: "Ambil Roof Rack gratis dari Tree Clerk, cari pohon di map, lalu bawa pulang di atap mobil. Pohon di sekitar kota 60 Candy Canes, pohon berlampu di perbukitan 350, dan pohon emas di pegunungan 900.", en: "Grab a free Roof Rack from the Tree Clerk, find a tree on your map and drive it back on your roof. Trees around town pay 60 Candy Canes, lit trees in the hills 350, and golden trees in the mountains 900." },
-        { nama: "Elf Customer Jobs", id: "Elf milik Santa membawa mobil Natal mereka ke bengkelmu dan membayar dengan Candy Canes.", en: "Santa's elves bring their Christmas cars to your shop and pay in Candy Canes." },
-        { nama: "Holiday Pass", id: "15 tier di stall Santa, dibuka dengan Candy Canes. Isinya cash, Christmas Aero Discs, Winter Carbon Bucket Seats, tiga kali buka Christmas Auction Garage gratis, dan 2026 Christmas Light Kit di akhir.", en: "15 tiers at Santa's stall, unlocked with Candy Canes: cash, Christmas Aero Discs, Winter Carbon Bucket Seats, three free Christmas Auction Garage opens, and a 2026 Christmas Light Kit at the end." },
-        { nama: "Christmas Junkyard", id: "Sekitar tiap 2 jam junkyard berubah selama 10 menit, dan mobilnya dijual dengan Candy Canes. Mobil langka 2x lebih mungkin muncul, dan separuhnya berwarna Natal. Hanya terjadi di server publik.", en: "About every 2 hours the junkyard changes for 10 minutes, and its cars sell for Candy Canes. Rare cars are 2x as likely, and half of them wear a Christmas color. It only happens in public servers." },
-        { nama: t("Peluang mobil di Christmas Junkyard", "Car odds in the Christmas Junkyard"), id: "Avelin Vektor GT 0.15%, Takumi Tenrai 0.022%, dan Avelin Vektor GT Aero 0.004%. Hanya Vektor GT yang eksklusif di sini. Mobil lain juga ada di junkyard biasa, tapi peluangnya lebih kecil.", en: "Avelin Vektor GT 0.15%, Takumi Tenrai 0.022% and Avelin Vektor GT Aero 0.004%. Only the Vektor GT is exclusive to it. The other cars also appear in the normal junkyard, at lower odds." },
+        { nama: "Elf Customer Jobs", id: "Elf milik Santa membawa mobil Natal mereka ke bengkelmu dan membayar dengan Candy Canes. Sejak 23 Desember bayarannya hampir 40% lebih banyak, dan elf jauh lebih sering muncul di job board.", en: "Santa's elves bring their Christmas cars to your shop and pay in Candy Canes. Since 23 December they pay almost 40% more, and elves show up on your job board a lot more often." },
+        { nama: "Holiday Pass", id: "15 tier di stall Santa, dibuka dengan Candy Canes. Isinya cash, Christmas Aero Discs, Winter Carbon Bucket Seats, tiga kali buka Christmas Auction Garage gratis, dan 2026 Christmas Light Kit di akhir. Sejak 23 Desember tier-tier akhirnya sedikit lebih mahal.", en: "15 tiers at Santa's stall, unlocked with Candy Canes: cash, Christmas Aero Discs, Winter Carbon Bucket Seats, three free Christmas Auction Garage opens, and a 2026 Christmas Light Kit at the end. Since 23 December the later tiers cost slightly more." },
+        { nama: "Christmas Junkyard", id: "Sekitar tiap 2 jam junkyard berubah selama 10 menit, dan mobilnya dijual dengan Candy Canes. Mobil langka 3x lebih mungkin muncul (sebelum 23 Desember 2x), dan separuhnya berwarna Natal. Hanya terjadi di server publik.", en: "About every 2 hours the junkyard changes for 10 minutes, and its cars sell for Candy Canes. Rare cars are 3x as likely (2x before 23 December), and half of them wear a Christmas color. It only happens in public servers." },
+        { nama: t("Peluang mobil di Christmas Junkyard", "Car odds in the Christmas Junkyard"), id: "Avelin Vektor GT 0.15%, Takumi Tenrai 0.022%, dan Avelin Vektor GT Aero 0.004%. Ini angka 22 Desember. Sehari kemudian developer menaikkan peluangnya, tanpa menyebut angka barunya. Hanya Vektor GT yang eksklusif di sini. Mobil lain juga ada di junkyard biasa, tapi peluangnya lebih kecil.", en: "Avelin Vektor GT 0.15%, Takumi Tenrai 0.022% and Avelin Vektor GT Aero 0.004%. These are the 22 December numbers. The developer raised the odds a day later, without giving the new numbers. Only the Vektor GT is exclusive to it. The other cars also appear in the normal junkyard, at lower odds." },
         { nama: "Christmas modifications", id: "Hanya muncul di mobil Christmas Junkyard, dan semuanya menaikkan nilai mobil. Yang paling langka adalah Christmas Lights.", en: "They only spawn on cars in the Christmas Junkyard, and all of them raise the car's value. Christmas Lights are the rarest." },
         { nama: "Candy Cane Buyer", id: "Pembeli mobil Natalmu. Mobil dari Christmas Junkyard hanya bisa dijual di sini.", en: "Buys your Christmas cars. Cars from a Christmas lot can only be sold here." },
         { nama: "Candy Cane Leaderboard", id: "250 teratas saat event berakhir mendapat Christmas Go-Kart. Skornya direset 22 Desember, dan hasil Christmas Auction Garage tidak dihitung lagi.", en: "The top 250 when the event ends win the Christmas Go-Kart. Scores were reset on 22 December, and the Christmas Auction Garage no longer counts." },
@@ -93,14 +98,14 @@ export default {
       baris: [
         { nama: "Avelin Vektor GT", id: "Hanya di Christmas Junkyard, sejak 22 Desember. Supercar 2007 dengan mesin 5.4L V8. Developer menyebutnya Epic, dengan perkiraan nilai sekitar $400k.", en: "Only in the Christmas Junkyard, since 22 December. A 2007 supercar with a 5.4L V8. The developer calls it an Epic, with an estimated value of about $400k." },
         { nama: "Avelin Vektor GT Aero", id: "SUPER RARE sejak 22 Desember. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan menjadi hadiah paling langka di Christmas Auction Garage. Mesinnya 5.4L V8.", en: "SUPER RARE, added on 22 December. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and is the rarest prize in the Christmas Auction Garage. It has a 5.4L V8." },
-        { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM. It appears in the normal junkyard, with better odds in the Christmas Junkyard." },
-        { nama: "Avelin Vektor Speedster", id: "Hanya di Store untuk waktu terbatas. Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang senada.", en: "Only in the Store, for a limited time. A 2009 supercar with no roof, in 4 colorways with a matching helmet." },
+        { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan bisa muncul dalam 2 warna Natal.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and can come in 2 Christmas colors." },
+        { nama: "Avelin Vektor Speedster", id: "Hanya di Store, dan keluar dari sana 27 Desember (WIB). Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang bisa dicat warna sendiri.", en: "Only in the Store, and it leaves on 27 December (UTC). A 2009 supercar with no roof, in 4 colorways, with a helmet you can paint its own color." },
         { nama: "Tahara Tracer", id: "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.", en: "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors." },
         { nama: "Nisho Zenith Apex-R", id: "Junkyard dan Auction Garage. Versi Apex-R NSM SUPER RARE.", en: "Junkyard and Auction Garages. The Apex-R NSM version is SUPER RARE." },
         { nama: "Hoshin Pei", id: "Junkyard dan Auction Garage. Truk kei mungil berlabel RARE.", en: "Junkyard and Auction Garage. A tiny kei truck labelled RARE." },
         { nama: "Varenza Prisma Evoluzione", id: "Junkyard dan Auction Garage, SUPER RARE. Versi GT-S hanya dijual di Store sampai 12 Desember. Sejak 22 Desember keduanya bawaan turbo dan all-wheel drive.", en: "Junkyard and Auction Garages, SUPER RARE. The GT-S version was only in the Store until 12 December. Since 22 December both come turbocharged with all-wheel drive." },
         { nama: "Nisho Revela S", id: "Junkyard dan auction. Coupe turbo yang gampang drift.", en: "Junkyard and auctions. A turbo coupe that loves to slide." },
-        { nama: "Venom & Venom ATK", id: "Junkyard dan auction. Keduanya memakai 8.4L V10, dan ATK lebih langka.", en: "Junkyard and auctions. Both run an 8.4L V10, and the ATK is rarer." },
+        { nama: "Venom & Venom ATK", id: "Junkyard dan auction. Keduanya memakai 8.4L V10, dan ATK lebih langka. Sejak 23 Desember ATK punya warna pabrik legendary, Dausk Yellow. Bauer R3 juga.", en: "Junkyard and auctions. Both run an 8.4L V10, and the ATK is rarer. Since 23 December the ATK has a legendary factory color, Dausk Yellow. So does the Bauer R3." },
         { nama: "Serpent", id: "Special Drop: Venom ATK rakitan penuh yang sangat langka, hanya 2 warna.", en: "A Special Drop: a very rare, fully built Venom ATK in only 2 colors." },
         { nama: "Stripe Delete LM", id: "Special Drop pertama. Harganya lebih tinggi dari versi biasa. Cari di junkyard dan auction.", en: "The first Special Drop. It is worth more than the normal version. Watch the junkyard and auctions." },
         { nama: "Falken Strada GT", id: "Junkyard. Disebut mobil paling langka di sana saat ditambahkan 1 November.", en: "Junkyard. Called the rarest car on the lot when it was added on 1 November." },
@@ -167,13 +172,14 @@ export default {
       judul: t("Tombol yang jarang diketahui", "Controls worth knowing"),
       ket: t("Dari update log, November dan Desember.", "From the update logs, November and December."),
       baris: [
-        { nama: "Phone", id: "Q, atau N saat menyetir. Isinya peluang junkyard, daftar job, petunjuk arah, daftar server, dan tune dari Handheld Tuner.", en: "Q, or N while you drive. It shows junkyard odds, jobs, directions and servers, and flashes Handheld Tuner tunes." },
+        { nama: "Phone", id: "Q, atau N saat menyetir. Isinya peluang junkyard, daftar job, petunjuk arah, daftar server, dan tune dari Handheld Tuner. Sejak 23 Desember bisa dipakai dengan controller.", en: "Q, or N while you drive. It shows junkyard odds, jobs, directions and servers, and flashes Handheld Tuner tunes. Since 23 December it works with a controller." },
         { nama: t("Klakson", "Horn"), id: "H", en: "H" },
         { nama: "Drag Parachute", id: "V, di atas 40 mph. Parasutnya $1,450 di Performance Shop.", en: "V, above 40 mph. The parachute is $1,450 at the Performance Shop." },
         { nama: "Burnout", id: "Matikan TCS, lalu tahan rem tangan dan gas. Bisa di mobil RWD dan FWD.", en: "Turn TCS off, then hold the handbrake and gas. Works on RWD and FWD cars." },
         { nama: "Sequential", id: "Tekan tombol naik atau turun gigi saat mode Auto.", en: "Tap shift up or down while in Auto." },
         { nama: "Controller", id: "A untuk rem tangan, B dan X untuk pindah gigi, tahan RB untuk melihat ke belakang.", en: "A is the handbrake, B and X shift, and holding RB looks back." },
         { nama: t("Setir di HP", "Steering on mobile"), id: "Tombol kiri dan kanan. Bisa diganti ke slider di Settings.", en: "Left and right buttons. You can switch to a slider in Settings." },
+        { nama: t("First person di HP", "First person on mobile"), id: "Ketuk tombol mata, ada sejak 23 Desember.", en: "Tap the eye button, added on 23 December." },
         { nama: "Freecam", id: "Ada di bar atas, untuk screenshot dan video.", en: "In the top bar, for screenshots and videos." },
       ],
     },
@@ -205,6 +211,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Mechanic Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-23T09:18:09Z", kode: [], url: "https://discord.com/channels/1491314257126756352/1502177517770117251/1585224987755684013",
+      id: ["Small Christmas Update", "Elf job membayar hampir 40% lebih banyak Candy Canes, dan mobil langka 3x lebih mungkin muncul di Christmas Junkyard. Avelin Vektor Speedster keluar dari Store 27 Desember pukul 07.00 WIB."],
+      en: ["Small Christmas Update", "Elf jobs pay almost 40% more Candy Canes, and rare cars are 3x as likely in the Christmas Junkyard. The Avelin Vektor Speedster leaves the Store on 27 December at 00:00 UTC."],
+      rincian: {
+        id: ["Elf job: jauh lebih sering muncul di job board", "Holiday Pass: tier-tier akhir sedikit lebih mahal", "Takumi Tenrai: bisa muncul dalam 2 warna Natal", "Avelin Vektor Speedster: helmnya bisa dicat warna sendiri", "R64 Turbo: twin turbo dan knalpot baru", "Taurino: twin turbo dan Center-Exit Exhaust. Kedua knalpot baru ini hanya ada di rak Limited Stock Performance Shop", "5.4L V8: Upgraded Turbos, Top Mount, dan transmisi Sequential", "Dausk Yellow: warna pabrik legendary untuk Venom ATK dan Bauer R3", "Nisho Z630: knalpot bawaannya bisa dilepas", "Phone: bisa dipakai dengan controller", "HP: ada tombol mata untuk first person. Meminta masuk garasi, mengetik kode cat, dan masuk lobby dengan kode sudah berfungsi"],
+        en: ["Elf jobs: show up on your job board a lot more often", "Holiday Pass: the later tiers cost slightly more", "Takumi Tenrai: can come in 2 Christmas colors", "Avelin Vektor Speedster: its helmet can be painted its own color", "R64 Turbo: twin turbos and a new exhaust", "Taurino: twin turbos and a Center-Exit Exhaust. Both new exhausts are only on the Performance Shop's Limited Stock stands", "5.4L V8: Upgraded Turbos, a Top Mount and a Sequential transmission", "Dausk Yellow: a legendary factory color for the Venom ATK and Bauer R3", "Nisho Z630: the stock exhaust can be taken off", "Phone: works with a controller", "Mobile: a new eye button for first person. Requesting a garage visit, typing paint codes and joining a lobby with a code now work"],
+      } },
     { waktu: "2026-12-22T12:17:00Z", kode: [], url: "https://discord.com/channels/1491314257126756352/1555382928861696113/1584907665765826591",
       id: ["Penjelasan Christmas Junkyard", "Hanya Avelin Vektor GT biasa yang eksklusif di sana. Server baru sekarang menampilkan peluang tiap mobil."],
       en: ["Christmas Junkyard explained", "Only the regular Avelin Vektor GT is exclusive to it. New servers now show the odds of each car."],
