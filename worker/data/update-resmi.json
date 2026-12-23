@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T03:12:12.035Z",
+ "updatedAt": "2026-12-23T03:21:56.523Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4915,6 +4915,21 @@
   ],
   "tot": [
    {
+    "id": "1585132515985981452",
+    "waktu": "2026-12-23T03:01:27.085Z",
+    "url": "https://discord.com/channels/836849831413547019/836849832236154973/1585130187878694913",
+    "jenis": "event",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "Event terbatas The Unfettered Journey diumumkan",
+     "en": "The Unfettered Journey limited-time event announced"
+    },
+    "isi": {
+     "id": "Mulai 31 Desember 2026 11:00 sampai 7 Januari 2027 04:00 (UTC+9), selesaikan tugas untuk collaboration MR cards dan Namecard \"Celebration - The Unfettered\". Ada Pine Smoke Tea Crisps ×100 via in-game mail.",
+     "en": "From 31 December 2026 11:00 to 7 January 2027 04:00 (UTC+9), complete tasks for collaboration MR cards and the \"Celebration - The Unfettered\" Namecard. Pine Smoke Tea Crisps ×100 come via in-game mail."
+    }
+   },
+   {
     "id": "1584394255844114507",
     "waktu": "2026-12-21T02:01:38.016Z",
     "url": "https://discord.com/channels/836849831413547019/836849832236154973/1584390358501036173",
@@ -5236,6 +5251,39 @@
    }
   ],
   "wuwa": [
+   {
+    "id": "1585131897615425558",
+    "waktu": "2026-12-23T02:30:09.783Z",
+    "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585122313903284235",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "V4.0 Discord Sign-In Event",
+     "en": "V4.0 Discord Sign-In Event"
+    },
+    "isi": {
+     "id": "Hubungkan akun Discord ke akun game dan dapatkan Astrite dari sign-in, sampai 5 Januari 2027 pukul 15:59 UTC.",
+     "en": "Link your Discord account to your game account and earn Astrite by signing in, until 5 January 2027 at 15:59 UTC."
+    },
+    "rincian": {
+     "id": [
+      "Periode: 22 Desember 2026 pukul 16:00 UTC sampai 5 Januari 2027 pukul 15:59 UTC",
+      "Hadiah: ditentukan dari total hari sign-in selama event, dikirim ke mail karakter yang sudah membuka fitur Mails",
+      "Server: America, Europe, Asia, HMT (HK, MO, TW), dan SEA",
+      "Syarat: akun harus sudah terhubung, dan tombol Sign-In Reminder memberi role pengingat harian",
+      "Catatan: hadiah sign-in diperbarui setiap hari pukul 04:00 (UTC+8), progres direset setelah event selesai, dan tiap karakter hanya bisa menerima satu hadiah per level",
+      "Unbind: setelah melepas Discord atau karakter, ada masa tunggu 14 hari sebelum bisa menghubungkan lagi"
+     ],
+     "en": [
+      "Period: 22 December 2026 at 16:00 UTC until 5 January 2027 at 15:59 UTC",
+      "Rewards: based on the total days you sign in during the event, sent to the mail of a character that has unlocked Mails",
+      "Servers: America, Europe, Asia, HMT (HK, MO, TW) and SEA",
+      "Requirement: the accounts must already be linked, and the Sign-In Reminder button gives a daily reminder role",
+      "Notes: sign-in rewards update daily at 04:00 (UTC+8), progress resets after the event ends, and each character can receive only one reward per level",
+      "Unbinding: after unbinding Discord or a character, there is a 14-day cooling-off period before you can rebind"
+     ]
+    }
+   },
    {
     "id": "1584835518355607653",
     "waktu": "2026-12-22T04:15:26.565Z",
@@ -6162,7 +6210,15 @@
   "1585131327966027919": "03c9de7c2bb8",
   "1585131398291914824": "2eb218d02dd2",
   "1585130638602666015": "f3bf9b802e58",
-  "1585130390471966777": "14a4b886bbd8"
+  "1585130390471966777": "14a4b886bbd8",
+  "1585132515985981452": "f716e69f7824",
+  "1585133646267031595": "5c4c64b19d36",
+  "1585134142222241846": "c338c717bd45",
+  "1585132327288180867": "4cb4737be860",
+  "1585135106052325491": "38705c1cb021",
+  "1585131897615425558": "73cb517083f6",
+  "1585131059278905519": "08911ce4e3ea",
+  "1585131181329088644": "5b556ad652f8"
  },
  "ditahan": []
 }
