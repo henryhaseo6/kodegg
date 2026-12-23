@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T12:21:37.255Z",
+ "updatedAt": "2026-12-23T12:42:08.642Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3092,6 +3092,20 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1585275022141038695",
+    "waktu": "2026-12-23T12:36:40.055Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585274945766695036",
+    "jenis": "update",
+    "judul": {
+     "id": "Papan nama rakit, buku ikan, dan perbaikan mancing otomatis",
+     "en": "Raft name signs, fish book changes and auto-fishing fix"
+    },
+    "isi": {
+     "id": "Setiap rakit kini menampilkan nama pemiliknya, dan ikan tangkapan sendiri masuk buku ikan. Ikan bisa dijual di toko walau ada mobil di depannya, serta masalah auto-fishing berhenti setelah pindah server diperbaiki.",
+     "en": "Every raft now shows its owner's name, and fish you catch yourself now fill the fish book. You can sell at the shop even with a car parked in front, and auto-fishing stopping after a server move is fixed."
+    }
+   },
    {
     "id": "1584768686969847870",
     "waktu": "2026-12-21T22:23:55.159Z",
@@ -6413,7 +6427,10 @@
   "1585251062128975873": "9ed16bca2c9d",
   "1585253012702498908": "ec3859aa1753",
   "1585264194452717639": "c6c975bb51c0",
-  "1585268953113169982": "ae6c5d99ce30"
+  "1585268953113169982": "ae6c5d99ce30",
+  "1585275022141038695": "8c3170ee662b",
+  "1585274473286996050": "ad1f00450518",
+  "1585274396459794483": "790484406b33"
  },
  "ditahan": []
 }
