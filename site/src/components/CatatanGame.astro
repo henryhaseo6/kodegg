@@ -164,7 +164,7 @@ const langkah = [
               <time datetime={u.waktu}>{tgl(u.waktu)}</time>
               <div>
                 <b>{u[lang][0]}</b>
-                <p>{u[lang][1]}{u.url && <>{" "}<a href={u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a></>}{u.log && <>{" "}<a href={u.log} target="_blank" rel="noopener nofollow">{id ? "Update log resmi" : "Official update log"}</a></>}</p>
+                <p>{u[lang][1]}{u.url && <>{" "}<a href={u.url[lang] ?? u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a></>}{u.log && <>{" "}<a href={u.log} target="_blank" rel="noopener nofollow">{id ? "Update log resmi" : "Official update log"}</a></>}</p>
                 {u.kode.length > 0 && <span class="ct-kode">{u.kode.map((k) => (mati(k) ? <s title={id ? "Sudah kedaluwarsa" : "Expired"}><code>{k}</code></s> : <code>{k}</code>))}</span>}
               </div>
             </article>

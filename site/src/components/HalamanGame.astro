@@ -190,7 +190,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                         )}
                         {(u.url || u.log || u.otomatis) && (
                           <p class="hg-link">
-                            {u.url && <a href={u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a>}
+                            {u.url && <a href={u.url[lang] ?? u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a>}
                             {u.log && <a href={u.log} target="_blank" rel="noopener nofollow">{id ? "Update log resmi" : "Official update log"}</a>}
                             {u.otomatis && <span>{JENIS[u.jenis]} · {id ? "ringkasan otomatis" : "automatic summary"}</span>}
                           </p>
