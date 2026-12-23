@@ -141,16 +141,18 @@ const klaimAktif = gameCodes.length > 0 || gameBasi.length === 0;
 const kodeTampil = gameCodes.filter((c) => c.code);
 const terbaru = kodeTampil.filter((c) => c.rankMs > 0 && !c.check && !c.srcCheck && !c.cekKuota).sort((a, b) => b.rankMs - a.rankMs)[0];
 const descKode = kodeTampil.length === 0 ? null : deskripsiKode({
-  lang, nama: gameMeta.name, redeem: true, aktif: kodeTampil.length, resmi: resmi.length, arsip: gameArchive.length,
+  lang, nama: gameMeta.name, redeem: true, sebutan: rd.sebutan, aktif: kodeTampil.length, resmi: resmi.length, arsip: gameArchive.length,
   terbaru: terbaru ? { code: terbaru.code, reward: terbaru.reward, ms: terbaru.rankMs } : null,
 });
+// Game yang punya nama sendiri untuk kode redeem (NIKKE: "CD Key"): judulnya memuat dua-duanya.
+const sebut = rd.sebutan ? (id ? ` & ${rd.sebutan}` : ` & ${rd.sebutan}s`) : "";
 const meta = {
   title: id
-    ? judulPas([`Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my}`, `Kode ${gameMeta.name} ${my}`])
-    : judulPas([`${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`, `${gameMeta.name} Redeem Codes ${my} — KodeGG`, `${gameMeta.name} Redeem Codes ${my}`, `${gameMeta.name} Codes ${my}`]),
+    ? judulPas([sebut && `Kode Redeem${sebut} ${gameMeta.name} ${my} — KodeGG`, sebut && `Kode Redeem${sebut} ${gameMeta.name} ${my}`, `Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my}`, `Kode ${gameMeta.name} ${my}`])
+    : judulPas([sebut && `${gameMeta.name} Redeem Codes${sebut} ${my} — KodeGG`, sebut && `${gameMeta.name} Redeem Codes${sebut} ${my}`, `${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`, `${gameMeta.name} Redeem Codes ${my} — KodeGG`, `${gameMeta.name} Redeem Codes ${my}`, `${gameMeta.name} Codes ${my}`]),
   desc: descKode ?? (id
-    ? `Kode redeem ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Dicek tiap jam, kode mati diarsipkan.`
-    : `Latest active ${gameMeta.name} redeem codes for ${my} plus live events. Checked hourly; expired codes are archived.`),
+    ? `Kode redeem${sebut} ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Dicek tiap jam, kode mati diarsipkan.`
+    : `Latest active ${gameMeta.name} redeem codes${sebut} for ${my} plus live events. Checked hourly; expired codes are archived.`),
 };
 
 const site = Astro.site.href.replace(/\/$/, "");

@@ -540,6 +540,7 @@ export const REDEEM = {
   },
 
   gov: {
+    sebutan: "CD Key", // nama kode redeem di dalam gamenya; ikut ditulis di judul & deskripsi halaman kode
     web: "https://www.blablalink.com/cdk", // Blablalink = situs komunitas resmi NIKKE, ditautkan dari nikke-en.com
     account: null,
     req: { id: "Selesaikan Stage 1-4 untuk membuka portal CD-Key", en: "Clear Stage 1-4 to unlock the CD-Key portal" },
@@ -992,6 +993,7 @@ export function redeemInfo(gameId, lang) {
     web: e.web || null,
     isi: !!e.isi,
     account: e.account || null,
+    sebutan: e.sebutan || null,
     req: e.req ? e.req[lang] : null,
     note: e.note ? e.note[lang] : null,
     ingame: e.ingame[lang],
