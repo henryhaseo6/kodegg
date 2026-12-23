@@ -12,9 +12,9 @@ import { alasanTemuan, indeksPoin } from "./periksa-ai.mjs";
 import { ATURAN_BACA, JENIS, periksa, rata, sampaiKapan, sudahLewat } from "./update-resmi.mjs";
 
 export const BUTIR_MAKS = 8;
-const TERCATAT = 10, CONTOH = 1;
+const TERCATAT = 10, CONTOH = 2;
 // Entri lama cukup judul dan intinya supaya kabar yang sama dikenali; poinnya cuma perlu untuk entri yang
-// masih mungkin dilengkapi. Bagian ini dan contohnya dulu sepertiga isi tiap permintaan (diukur 23 Des 2026).
+// masih mungkin dilengkapi. Bagian ini dulu seperlima isi tiap permintaan (diukur 23 Des 2026).
 const BERINCI = 3, DILENGKAPI_HARI = 14;
 
 /** Konteks chat untuk satu pesan: yang panjang menjelaskan dirinya sendiri, yang pendek butuh chat sebelumnya. Murni. */
@@ -101,7 +101,10 @@ export function hanyaKode(teks, dikenal) {
   return s.length < 200 && !!awal && !!(dikenal?.has(awal) || dikenal?.has(awal.replace(/!+$/, "")));
 }
 
-const rapi = (s) => String(s ?? "").replace(/\s*[—–]\s*/g, ", ").replace(/\s+/g, " ").trim();
+// Tanda hubung panjang jadi koma, kecuali yang berarti "sampai": "Rebirths 6–10" pernah jadi "6, 10" (uji 23 Des 2026).
+const RENTANG = /(?<=\d[KMB%]?)([—–])(?=[\p{L}+$]{0,3}\d)/giu;
+const RENTANG_RENGGANG = /(?<=\d[KMB%]?) – (?=[+$]?\d|(?:jan|feb|mar|apr|mei|may|jun|jul|agu|aug|sep|okt|oct|nov|des|dec)\p{L}*\.? \d)/giu;
+export const rapi = (s) => String(s ?? "").replace(RENTANG, "-").replace(RENTANG_RENGGANG, " - ").replace(/\s*[—–]\s*/g, ", ").replace(/\s+/g, " ").trim();
 
 /** Pagar satu entri. `teks` = gabungan teks pesan sumbernya (+ isi entri yang dilanjutkan). → { ok, alasan?, isi? } Murni. */
 export function periksaEntri(e, teks, { kode = [], nama = "", konteks = "" } = {}) {

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { alarmBiaya, awalSiklus, bacaBiaya, batasAi, catatBiaya, gabungBiaya, HARGA, modelBoleh, MURAH, pakai, usd } from "../src/biaya-ai.mjs";
+import { alarmBiaya, awalSiklus, bacaBiaya, batasAi, catatBiaya, gabungBiaya, HARGA, masukSetara, modelBoleh, MURAH, pakai, petunjukTersimpan, usd } from "../src/biaya-ai.mjs";
 
 const T = Date.parse("2026-12-20T09:00:00Z"), S = "claude-sonnet-5-5";
 const isi = (h) => ({ v: 1, hari: h });
@@ -58,4 +58,16 @@ test("email sekali per siklus per tahap", () => {
   assert.equal(alarmBiaya(b, [{ body: a.body }], o), null);
   assert.match(alarmBiaya(isi({ "2026-12-01": { "x:entri": 98 } }), [{ body: a.body }], o).title, /dihentikan/);
   assert.equal(alarmBiaya(isi({}), [], o), null);
+});
+
+test("cache petunjuk: dibaca 5% harga, ditulis 1,25x (5 menit) atau 2x (1 jam)", () => {
+  const S = "claude-sonnet-5-5";
+  assert.equal(masukSetara(S, { input_tokens: 3000 }), 3000);
+  assert.equal(masukSetara(S, { input_tokens: 3000, cache_creation_input_tokens: 4000, cache_creation: { ephemeral_1h_input_tokens: 4000 }, cache_read_input_tokens: 0 }), 11000);
+  assert.equal(masukSetara(S, { input_tokens: 3000, cache_creation_input_tokens: 4000, cache_creation: { ephemeral_5m_input_tokens: 4000, ephemeral_1h_input_tokens: 0 } }), 8000);
+  assert.ok(Math.abs(masukSetara(S, { input_tokens: 3000, cache_read_input_tokens: 4000 }) - 3200) < 1e-9);
+  assert.ok(Math.abs(usd(S, masukSetara(S, { input_tokens: 0, cache_read_input_tokens: 1e6 }), 0) - 0.1) < 1e-9, "1 juta token dibaca = $0,10");
+  assert.equal(masukSetara(S, undefined), 0);
+  for (const [m, h] of Object.entries(HARGA)) assert.ok(h.baca > 0 && h.baca < h.masuk, m);
+  assert.deepEqual(petunjukTersimpan("abc"), [{ type: "text", text: "abc", cache_control: { type: "ephemeral", ttl: "1h" } }]);
 });

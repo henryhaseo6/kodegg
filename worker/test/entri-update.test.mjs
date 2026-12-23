@@ -1,7 +1,7 @@
 // Entri halaman Update yang ditulis API: pagar fakta, melengkapi entri lama, dan tak pernah menyentuh tulisan tangan.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { bahanEntri, BUTIR_MAKS, hanyaKode, namaAsing, periksaEntri, PETUNJUK_ENTRI, selamatkan, SKEMA_ENTRI, tulisEntri } from "../src/entri-update.mjs";
+import { bahanEntri, BUTIR_MAKS, hanyaKode, namaAsing, periksaEntri, PETUNJUK_ENTRI, rapi, selamatkan, SKEMA_ENTRI, takaranKonteks, tulisEntri } from "../src/entri-update.mjs";
 
 const TEKS = "WINTER UPDATE is out! New map: Frozen Harbor. Yeti Boss spawns every 30 minutes and drops the Ice Rod. Event runs until 8 January 2027. Fixed trading bugs.";
 const E = (x = {}) => ({
@@ -139,4 +139,36 @@ test("petunjuk & skema sejalan", () => {
   assert.deepEqual(Object.keys(k.properties).sort(), [...k.required].sort());
   assert.ok(!k.properties.jenis.enum.includes("lain"));
   assert.ok(PETUNJUK_ENTRI.includes(`sampai ${BUTIR_MAKS} poin`));
+});
+
+test("hemat: petunjuk lewat cache, token cache ikut dihitung biayanya", async () => {
+  const minta = [], client = { messages: { create: async (o) => { minta.push(o); return { content: [{ type: "text", text: '{"entri":[]}' }], usage: { input_tokens: 1000, output_tokens: 10, cache_read_input_tokens: 4000 } }; } } };
+  const r = await jalan(client, { model: "claude-sonnet-5-5" });
+  assert.equal(minta[0].system[0].text, PETUNJUK_ENTRI);
+  assert.equal(minta[0].system[0].cache_control.ttl, "1h");
+  assert.ok(Math.abs(r.masuk - 1200) < 1e-9);
+});
+
+test("hemat: poin entri lama cuma dibawa kalau masih bisa dilengkapi; contoh gaya tetap dua", () => {
+  const hari = (n) => new Date(Date.parse("2026-12-20T09:00:00Z") - n * 864e5).toISOString(), r = { id: ["a: b"], en: ["a: b"] };
+  const bot = [["7", 1], ["6", 4], ["5", 13], ["4", 20]].map(([id, n]) => ({ id, waktu: hari(n), jenis: "update", judul: { id: `B${id}`, en: "B" }, isi: { id: "i", en: "i" }, rincian: r }));
+  const tangan = [30, 40].map((n) => ({ waktu: hari(n), id: [`T${n}`, "i"], en: ["T", "i"], rincian: r }));
+  const b = bahanEntri({ nama: "X", pesan: [P("9")], bot, tangan, terjadwal: [], catatan: [] });
+  assert.deepEqual(b.tercatat.map((t) => [t.judul, !!t.rincian]), [["B7", true], ["B6", true], ["B5", true], ["B4", false], ["T30", false], ["T40", false]], "bot > 14 hari dan redaksi lama tinggal judul + inti");
+  assert.equal(b.contoh.length, 2);
+  const lama = bahanEntri({ nama: "X", pesan: [{ ...P("4"), diedit: true }], bot, tangan: [], terjadwal: [], catatan: [] });
+  assert.ok(lama.tercatat.find((t) => t.id === "4").rincian, "entri yang pesannya diedit selalu lengkap");
+});
+
+test("hemat: pesan panjang dapat sedikit konteks chat, pesan pendek tetap lengkap", () => {
+  assert.deepEqual(takaranKonteks("it's back"), { maks: 5, huruf: 350, terkait: 3 });
+  assert.deepEqual(takaranKonteks("x".repeat(600)), { maks: 3, huruf: 250, terkait: 0 });
+  assert.deepEqual(takaranKonteks(null), { maks: 5, huruf: 350, terkait: 3 });
+});
+
+test("tanda rentang tetap rentang, tanda hubung sebagai tanda baca jadi koma", () => {
+  for (const [a, b] of [["Rebirths 6–10", "Rebirths 6-10"], ["Lv5–Lv10", "Lv5-Lv10"], ["50%—100%", "50%-100%"], ["10:00 – 12:00", "10:00 - 12:00"], ["December 27, 2026 – January 5, 2027", "December 27, 2026 - January 5, 2027"],
+    ["Update 5 — 3 new maps", "Update 5, 3 new maps"], ["Season 3 – New map", "Season 3, New map"], ["Frozen Harbor—new", "Frozen Harbor, new"]]) assert.equal(rapi(a), b);
+  const p = periksaEntri(E({ judul_id: "Rebirth 6–10", judul_en: "Rebirths 6–10", isi_id: "Rebirth 6–10 lebih mudah.", isi_en: "Rebirths 6–10 are easier.", rincian: [], sampai: "", istilah: [] }), "Rebirths 6–10 are easier now");
+  assert.deepEqual([p.ok, p.isi?.judul.id, p.isi?.isi.en], [true, "Rebirth 6-10", "Rebirths 6-10 are easier."]);
 });
