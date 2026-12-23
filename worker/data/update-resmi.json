@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:06:51.936Z",
+ "updatedAt": "2026-12-23T18:16:09.316Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2555,6 +2555,23 @@
     }
    }
   ],
+  "hyper-goal": [
+   {
+    "id": "1583559625528423430",
+    "waktu": "2026-12-18T19:00:35.841Z",
+    "url": "https://www.roblox.com/events/1658213006143783511",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Christmas Update: Snow Globe ball gratis",
+     "en": "Christmas Update: free Snow Globe ball"
+    },
+    "isi": {
+     "id": "Cetak 10 goals sebelum 1 Januari untuk mendapatkan Snow Globe ball limited secara permanen; setelah itu bola ini hilang. Ada juga winter lobby untuk bermain bersama teman.",
+     "en": "Score 10 goals before January 1 to keep the limited Snow Globe ball forever; after that it is gone. There is also a winter lobby where you can play with friends."
+    }
+   }
+  ],
   "ice-fishing-simulator": [
    {
     "id": "1582189243466362094",
@@ -2932,6 +2949,22 @@
     "isi": {
      "id": "Ending baru ditambahkan di New Chapter. Perilaku Upin/Ipin dikerjakan ulang, dan beberapa objektif dibuat tidak terlalu merepotkan.",
      "en": "A new ending has been added in the New Chapter. Upin/Ipin's behavior has been reworked, and some objectives were reworked to be less tedious."
+    }
+   }
+  ],
+  "malam-sama-opah": [
+   {
+    "id": "1585346631585331407",
+    "waktu": "2026-12-23T17:21:31.286Z",
+    "url": "https://www.roblox.com/events/2190676437636350730",
+    "jenis": "update",
+    "judul": {
+     "id": "Chapter 2: Surau, bertahan lima malam dari Opah",
+     "en": "Chapter 2: Surau, survive five nights against Opah"
+    },
+    "isi": {
+     "id": "Opah mengikutimu ke surau. Bekerja samalah menjaga generator tetap menyala, pantau CCTV, waspadai anomali, dan bertahan selama lima malam untuk mengejar nilai S bersama tim.",
+     "en": "Opah has followed you to the surau. Work together to keep the generators running, watch the CCTV, look out for anomalies and survive five nights to earn an S grade with your team."
     }
    }
   ],
@@ -5590,8 +5623,8 @@
      "en": "KAZANA Returns"
     },
     "isi": {
-     "id": "KAZANA kembali dari 23 sampai 25 Desember.",
-     "en": "KAZANA returns from 23 to 25 December."
+     "id": "KAZANA kembali selama 48 jam, dari 23 sampai 25 Desember.",
+     "en": "KAZANA returns for 48 hours, from 23 to 25 December."
     }
    },
    {
@@ -5642,6 +5675,20 @@
    }
   ],
   "war-tycoon": [
+   {
+    "id": "1585352780757986357",
+    "waktu": "2026-12-23T17:45:57.363Z",
+    "url": "https://www.roblox.com/events/1945161464010637970",
+    "jenis": "update",
+    "judul": {
+     "id": "Chinook dengan fitur Air Lifting dan Rappelling",
+     "en": "Chinook with Air Lifting and Rappelling features"
+    },
+    "isi": {
+     "id": "Update War Tycoon akan menambahkan Chinook, yang mendukung fitur baru untuk Air Lifting kendaraan serta Player Rappelling.",
+     "en": "A War Tycoon update will add the Chinook, which supports a new feature for Air Lifting vehicles as well as Player Rappelling."
+    }
+   },
    {
     "id": "1583891826379728787",
     "waktu": "2026-12-19T17:00:38.696Z",
@@ -6093,7 +6140,6 @@
   "1582532933217578274": "7b6b8acaffc4",
   "1583876794485367894": "906a48d6ca10",
   "1583876646787012633": "acbc8523cfc9",
-  "1582094966405817399": "814abb343258",
   "1583881401873203476": "15952f087835",
   "1583890660774248570": "439ac8c09850",
   "1583890915498532958": "2cebe712c6b6",
@@ -6293,7 +6339,6 @@
   "1584030238881429843": "3a7a561cc6ed",
   "1583486503571965811": "533d7710d852",
   "1583955981145484162": "b16a3e92e21d",
-  "1582072288080525130": "4bd826abd603",
   "1583899259588269133": "4838a4ebe892",
   "1583982494192828312": "7e3e305fccf0",
   "1583957135350857132": "7f5207396613",
@@ -6468,7 +6513,6 @@
   "1584568474842308800": "87e7c044bb22",
   "1584568506899501220": "cadc160dcab6",
   "1583861525423572636": "00234d7db227",
-  "1582079724749517462": "b3fe133a99db",
   "1584579112876638249": "a50b374a54cd",
   "1584580188858097715": "61be2c653cb7",
   "1584579910259970152": "7e246f166726",
@@ -6779,11 +6823,14 @@
   "1585337537164214423": "9b15d95543a0",
   "1585337483338588301": "693e4f0fed51",
   "1585335080686562119": "3451f12872a1",
-  "1585333721148481049": "18626689a7f5",
+  "1585333721148481049": "78082bbfe7aa",
   "1585341365330742184": "8f049dfacb0d",
   "1585341255435941594": "891fa135dfcc",
   "1585341215540173050": "4d38e981dc50",
-  "1585341482787807243": "a7acf4c62598"
+  "1585341482787807243": "a7acf4c62598",
+  "1585346631585331407": "6612a94f47ff",
+  "1585352780757986357": "f23698785119",
+  "1583559625528423430": "143f3134bc92"
  },
  "ditahan": []
 }

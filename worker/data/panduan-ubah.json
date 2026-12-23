@@ -648,9 +648,11 @@
    "pesan": "1585311288710660097",
    "waktu": "2026-12-23T14:59:28.583Z",
    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "angka lamanya tak disebut developer",
-   "pada": "2026-12-23T15:16:34.153Z"
+   "pada": "2026-12-23T15:16:34.153Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-23T18:16:20.461Z"
   },
   {
    "id": "ec87fa5970",
@@ -676,9 +678,11 @@
    "pesan": "1585311288710660097",
    "waktu": "2026-12-23T14:59:28.583Z",
    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-23T15:16:34.153Z"
+   "pada": "2026-12-23T15:16:34.153Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-23T18:16:20.461Z"
   },
   {
    "id": "9301ccbbd4",
@@ -702,9 +706,11 @@
    "pesan": "1585327654964564121",
    "waktu": "2026-12-23T16:04:09.094Z",
    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585327160820895957",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "bukan perubahan angka di satu baris tabel",
-   "pada": "2026-12-23T16:18:03.461Z"
+   "pada": "2026-12-23T16:18:03.461Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-23T18:16:20.461Z"
   }
  ],
  "dibaca": {
@@ -914,7 +920,7 @@
   "1585327654964564121": "f601e0ee72e4",
   "1585337483338588301": "693e4f0fed51",
   "1585337537164214423": "9b15d95543a0",
-  "1585333721148481049": "18626689a7f5",
+  "1585333721148481049": "78082bbfe7aa",
   "1585341482787807243": "a7acf4c62598"
  }
 }

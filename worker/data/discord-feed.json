@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:01:20.450Z",
+ "updatedAt": "2026-12-23T18:01:23.780Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1584114733475438642": "1585341482787807243",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
-  "1584636479571886150": "1585250758947774576",
+  "1584636479571886150": "1585354183056564285",
   "1584951581517021235": "1585311586149728463"
  },
  "pesan": [
@@ -11658,7 +11658,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135661704407036112> Wuthering Waves EP—Anna - \"APPETITE\" is now available on Spotify, Apple Music, and other platforms. A taste of desire. A ",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585274473286996050",
@@ -11673,7 +11674,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135676803280728144> Post-Lament Anthropocene: Enemies—Ceto A large Tacet Discord resembling a Glaucoros, but actually a Bioform made up of Re",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585275022141038695",
@@ -11760,7 +11762,7 @@
     },
     {
      "kode": "HolyGrades",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "FallenAngel",
@@ -12129,6 +12131,30 @@
    "kandidat": [],
    "cuplikan": "New code **ADVENT24** - 2O Mins cash | expire on: <t:1798569000:s> @everyone",
    "ai": true
+  },
+  {
+   "id": "1585353363095035976",
+   "waktu": "2026-12-23T17:48:16.203000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585272071129137213",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135661704407036112> Wuthering Waves EP—Anna - \"APPETITE\" is now available on Spotify, Apple Music, and other platforms. A taste of desire. A "
+  },
+  {
+   "id": "1585354183056564285",
+   "waktu": "2026-12-23T17:51:31.697000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585272072643543123",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135676803280728144> Post-Lament Anthropocene: Enemies—Ceto A large Tacet Discord resembling a Glaucoros, but actually a Bioform made up of Re"
   }
  ]
 }

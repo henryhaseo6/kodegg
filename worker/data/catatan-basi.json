@@ -1,32 +1,8 @@
 {
- "updatedAt": "2026-12-23T17:06:51.941Z",
+ "updatedAt": "2026-12-23T18:16:09.321Z",
  "v": 1,
  "versi": 1,
  "temuan": [
-  {
-   "id": "1585311288710660097",
-   "game": "blade-odyssey",
-   "waktu": "2026-12-23T14:59:28.583Z",
-   "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
-   "poin": [
-    {
-     "no": "ringkas",
-     "bagian": "Ringkasan",
-     "teks": "Blade Odyssey adalah action RPG bertema anime di Roblox dari TaleSun Studios. Kamu berlayar dari pulau ke pulau, melawan musuh dan boss, lalu mengumpulkan weapon, power, fruit, dan aksesori. Sekarang ada 11 pulau dan level maksimalnya 2.000. Gamenya sudah dikunjungi lebih dari 2 juta kali. Dua kodenya memberi aksesori gratis.",
-     "jenis": "berubah",
-     "kutipan": "Max level raised to 2,500",
-     "alasan": "Catatan bilang level maksimal 2.000 dan ada 11 pulau, padahal sekarang level maksimal 2.500 dan ada 2 pulau baru."
-    },
-    {
-     "no": "mendatang2",
-     "bagian": "Yang akan datang",
-     "teks": "Update berikutnya: dua pulau baru dan Guild Hall — Developer juga menyiapkan Battle Pass baru. Tanggalnya belum diumumkan.",
-     "jenis": "berubah",
-     "kutipan": "2 New Islands",
-     "alasan": "Catatan bilang tanggal dua pulau baru dan Battle Pass baru belum diumumkan, sekarang sudah rilis."
-    }
-   ]
-  },
   {
    "id": "1585333721148481049",
    "game": "volleyballlegends",
@@ -39,7 +15,7 @@
      "teks": "KAZANA: 16 Mei 2026, selama 2 minggu. Sebelumnya 29 November 2025.",
      "jenis": "berubah",
      "kutipan": "KAZANA returns from the 23rd to 25th of December!",
-     "alasan": "Catatan menulis KAZANA terakhir kembali 16 Mei 2026, tapi pesan ini bilang KAZANA kembali 23 sampai 25 Desember, jadi tanggal terakhirnya sudah lewat."
+     "alasan": "Catatan bilang KAZANA terakhir kembali 16 Mei 2026, tapi pengumuman ini menyebut KAZANA kembali 23 sampai 25 Desember."
     }
    ]
   }
@@ -257,7 +233,7 @@
   "1585327654964564121": "f601e0ee72e4",
   "1585337483338588301": "693e4f0fed51",
   "1585337537164214423": "9b15d95543a0",
-  "1585333721148481049": "18626689a7f5",
+  "1585333721148481049": "78082bbfe7aa",
   "1585341482787807243": "a7acf4c62598"
  }
 }
