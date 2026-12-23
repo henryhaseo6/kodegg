@@ -115608,5 +115608,37 @@
    "pertama": 1798000018415,
    "terakhir": "2026-12-23"
   }
+ },
+ "musket-defender": {
+  "napoleonic": {
+   "tulis": "Napoleonic",
+   "pertama": 1798006415645,
+   "terakhir": "2026-12-23"
+  },
+  "undead": {
+   "tulis": "undead",
+   "pertama": 1798006415645,
+   "terakhir": "2026-12-23"
+  },
+  "fort": {
+   "tulis": "fort",
+   "pertama": 1798006415645,
+   "terakhir": "2026-12-23"
+  },
+  "musketeers": {
+   "tulis": "musketeers",
+   "pertama": 1798006415645,
+   "terakhir": "2026-12-23"
+  },
+  "cannons": {
+   "tulis": "cannons",
+   "pertama": 1798006415645,
+   "terakhir": "2026-12-23"
+  },
+  "cavalry": {
+   "tulis": "cavalry",
+   "pertama": 1798006415645,
+   "terakhir": "2026-12-23"
+  }
  }
 }

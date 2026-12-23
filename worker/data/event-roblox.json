@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:06:09.972Z",
+ "updatedAt": "2026-12-23T06:14:19.002Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1313,11 +1313,11 @@
     "id": "7696233659738751563",
     "judul": "Christmas Event",
     "mulai": "2026-12-23T19:08:22.967Z",
-    "akhir": "2027-01-15T22:08:22.967Z"
+    "akhir": "2027-01-20T07:08:22.967Z"
    },
    {
     "id": "4937316860441002665",
-    "judul": "December Update",
+    "judul": "Repentant Moon",
     "mulai": "2026-12-24T01:07:29.722Z",
     "akhir": "2026-12-31T02:07:29.722Z"
    }
@@ -1920,6 +1920,14 @@
     "judul": "Showtime Pass & Gears",
     "mulai": "2027-01-01T18:00:08.075Z",
     "akhir": "2027-04-01T17:00:08.075Z"
+   }
+  ],
+  "horror-one-block-but-anime": [
+   {
+    "id": "7442861029721244248",
+    "judul": "NEW UPDATE",
+    "mulai": "2026-12-26T18:00:35.357Z",
+    "akhir": "2027-01-02T18:00:35.357Z"
    }
   ],
   "horse-life": [
@@ -3568,6 +3576,14 @@
     "judul": "??? STYLE",
     "mulai": "2026-12-25T20:25:30.960Z",
     "akhir": "2026-12-31T21:25:30.960Z"
+   }
+  ],
+  "untitled-tag-game-recode": [
+   {
+    "id": "8941618161025942200",
+    "judul": "tagmas: part 1",
+    "mulai": "2026-12-23T23:00:54.226Z",
+    "akhir": "2027-01-09T23:00:54.226Z"
    }
   ],
   "untitled-wheelie-game": [

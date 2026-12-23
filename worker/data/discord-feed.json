@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:01:16.215Z",
+ "updatedAt": "2026-12-23T06:01:24.663Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -20,16 +20,16 @@
  ],
  "lastIds": {
   "1582806347139907654": "1584990236709093512",
-  "1582830229150499087": "1585150273616220213",
-  "1583047144301006979": "1584969763283800185",
+  "1582830229150499087": "1585163636408848527",
+  "1583047144301006979": "1585169639128825927",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585149766306631721",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585013451854585939",
   "1583710403215630387": "1585135487495180389",
   "1583839939781599292": "1585125676493570133",
-  "1584088213268594859": "1585148358522314874",
-  "1584114733475438642": "1585147709789053000",
+  "1584088213268594859": "1585167947532476429",
+  "1584114733475438642": "1585168081397874901",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585134142222241846",
   "1584636479571886150": "1585157071589085186",
@@ -9362,7 +9362,7 @@
     },
     {
      "kode": "SUBSCRIBETOIAMILB",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "ANUBIS",
@@ -10955,6 +10955,81 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/shorts/lwD7jGlBKWs Resonator Highlights | Anna It's rose-flavored. Care to try one? #NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna"
+  },
+  {
+   "id": "1585162459868696631",
+   "waktu": "2026-12-23T05:09:41.327000+00:00",
+   "game": "hi3",
+   "platform": "mobile",
+   "server": "Honkai Impact Official",
+   "url": "https://discord.com/channels/418652140454674432/438184521603743745/1585147273355071498",
+   "channelAsal": "Honkai Impact Official #hi3-twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/HonkaiImpact3rd/status/2135586193181970882 ☆☆ Version Update Week Event Updates ☆☆ After the v9.2 update, AstralOp Supply for Vita, bonuses event A Delightful Visit From Feathers, and more will be available! ※ Please refer to in-game announcements for more d"
+  },
+  {
+   "id": "1585163636408848527",
+   "waktu": "2026-12-23T05:14:21.836000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585145824311255260",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2135586193500684584 \"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. "
+  },
+  {
+   "id": "1585167947532476429",
+   "waktu": "2026-12-23T05:31:29.688000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/1093169941974368256/1585161097978314865",
+   "channelAsal": "Whiteout Survival #🎉ongoing_events",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "You can click with button above to assign web tester role to your self. If you activate @🛠️Web Tester role. Once you have the role, you’ll be able to access https://discord.com/channels/973157270554804264/1584198693429715024/1584199432008638495 for instructions on how to report "
+  },
+  {
+   "id": "1585168081397874901",
+   "waktu": "2026-12-23T05:30:38.209Z",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585167731613900913",
+   "channelAsal": "Grimwilds #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "* New Christmas Lobby OST",
+   "ai": true
+  },
+  {
+   "id": "1585169639082692631",
+   "waktu": "2026-12-23T05:38:12.985000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585149551512387584",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2135589968474935418 Happy Birthday, Promeia | A Present for Who Else but Me \"Promeia, you're gonna love this birthday present. Hehehe...\" \"Lemme just... Help you get it on... Heave-ho...\" \"Umm... This headwear has a seriously weird design, and."
+  },
+  {
+   "id": "1585169639128825927",
+   "waktu": "2026-12-23T05:38:12.996000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585145815578443786",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2135586193278439466 Happy Birthday, Ben | Tallied Up \"Ahh, nothing beats Old Duyi's massage parlor. This feels amazing...\" \"The service this time around's even better than before!\" \"We finally... closed the books for this year without a hitch.."
   }
  ]
 }
