@@ -24,7 +24,8 @@ import { preferCasing, kodeInti } from "./src/normalize.mjs";
 import { ROBLOX_GAMES, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBLOX_REDEEM_NOTE, ROBLOX_HOWTO_PIN, ROBLOX_ALIAS, NAMA_BEDA_OK } from "./src/roblox-games.mjs";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen, fetchRobloxDenIndex } from "./src/sources/robloxden.mjs";
-import { fetchPlayers, resolveUniverse } from "./src/pemain-roblox.mjs";
+import { fetchPlayers, resolveUniverse, tanpaRating } from "./src/pemain-roblox.mjs";
+import { catatHilang } from "./src/game-hilang.mjs";
 import { lengkapiUid, kandidatPanen, giliranPanen } from "./src/panen.mjs";
 import { scoutDen } from "./src/den-scout.mjs";
 import { scoutRoCodes } from "./src/rocodes-scout.mjs";
@@ -1853,7 +1854,9 @@ async function main() {
   const uids = [...semuaUid.filter((u) => belumAda.has(String(u))), ...semuaUid.filter((u) => !belumAda.has(String(u)))];
   if (belumAda.size) console.log(`[players] ${belumAda.size} game belum pernah dapat data — didahulukan di antrean permintaan`);
   const { hasil: players, diperiksa: uidDiperiksa } = await fetchPlayers(uids);
-  const hilang = [];
+  // Yang tak dijawab: benar-benar hilang, atau cuma belum punya rating usia (null = tak terbaca).
+  const belumRating = await tanpaRating(uids.filter((u) => uidDiperiksa.has(String(u)) && !players[u]));
+  const hilang = [], menunggu = [];
   for (const [gid, g] of Object.entries(mergedGames)) {
     const pd = g.universeId ? players[g.universeId] : null;
     if (pd) { if (pd.playing != null) { g.players = pd.playing; catatPuncak(g, pd.playing, prev.games?.[gid]?.peakHari); } if (pd.name) g.rawName = pd.name; if (pd.rootPlaceId) g.rootPlaceId = pd.rootPlaceId; } // rawName = nama asli Roblox (+emoji/tag) utk visual video
@@ -1864,17 +1867,11 @@ async function main() {
     //
     // BUKTINYA HARUS DARI BATCH YANG SUKSES. Absen karena batch kena 429 bukan
     // bukti apa pun — tanpa syarat ini, satu batch gagal akan memvonis 50 game
-    // sekaligus, dan itu persis kegagalan yang baru saja kita perbaiki.
-    //
-    // Tiga run berturut sebelum divonis: API Roblox sesekali melewatkan satu
-    // entri walau batch-nya 200, dan menghapus game dari katalog karena satu
-    // respons yang kebetulan pelit itu tak sepadan.
-    else if (g.universeId && uidDiperiksa.has(String(g.universeId))) {
-      g.hilangBerturut = (g.hilangBerturut ?? 0) + 1;
-      if (g.hilangBerturut >= 3 && !g.hilangSejak) g.hilangSejak = new Date().toISOString();
-      if (g.hilangSejak) hilang.push(g.slug ?? g.name);
-    }
-    if (pd && g.hilangBerturut) { delete g.hilangBerturut; delete g.hilangSejak; } // muncul lagi → bersihkan
+    // sekaligus. Syarat lengkapnya di src/game-hilang.mjs.
+    const uid = String(g.universeId ?? "");
+    catatHilang(g, prev.games?.[gid], { id: gid, ada: !!pd || !uid, diperiksa: uidDiperiksa.has(uid) && !!belumRating, tanpaRating: belumRating?.has(uid) });
+    if (g.hilangSejak) hilang.push(g.slug ?? g.name);
+    else if (g.hilangPertama) menunggu.push(g.slug ?? g.name);
     // GENRE RESMI menggantikan tebakan-dari-nama untuk genre struktural, dan
     // `anime` dari tebakan dipertahankan karena Roblox tak punya genre itu
     // padahal bagi pembaca kita ia penanda paling berarti.
@@ -1908,7 +1905,9 @@ async function main() {
       }
     }
   }
-  if (hilang.length) console.log(`[players] ${hilang.length} game HILANG dari Roblox (≥3 run berturut tak dijawab API): ${hilang.join(", ")}`);
+  if (hilang.length) console.log(`[players] ${hilang.length} game HILANG dari Roblox (halamannya bilang tutup): ${hilang.join(", ")}`);
+  if (menunggu.length) console.log(`[players] ${menunggu.length} game baru tak ditemukan, belum dinyatakan tutup: ${menunggu.join(", ")}`);
+  if (belumRating?.size) console.log(`[players] ${belumRating.size} game disembunyikan Roblox karena belum punya rating usia`);
 
   // ── PROBE DESKRIPSI (mencatat saja, tak menyentuh situs) ──────────────────
   // Menguji satu-satunya jalur hulu yang tersisa setelah yang lain mati satu per

@@ -102,6 +102,28 @@ export async function fetchPlayers(universeIds, { coba: COBA = 4 } = {}) {
 }
 
 /**
+ * Game yang DISEMBUNYIKAN Roblox karena belum punya rating usia. API jumlah pemain tak
+ * menjawab game seperti ini, sama persis dengan game yang dihapus — padahal gamenya
+ * masih ada dan muncul lagi begitu developernya mengisi ratingnya.
+ * @returns {Promise<Set<string>|null>} universeId tanpa rating; null = tak terbaca, jangan simpulkan apa pun
+ */
+export async function tanpaRating(universeIds) {
+  const out = new Set();
+  for (let i = 0; i < universeIds.length; i += 50) {
+    await giliran();
+    try {
+      const res = await fetch(`https://games.roblox.com/v1/games/multiget-playability-status?universeIds=${universeIds.slice(i, i + 50).join(",")}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      for (const x of await res.json()) if (/unrated/i.test(x.playabilityStatus ?? "")) out.add(String(x.universeId));
+    } catch (e) {
+      console.log(`[players] status rating tak terbaca (${e.message}) — hitungan game hilang ditunda run ini`);
+      return null;
+    }
+  }
+  return out;
+}
+
+/**
  * placeId → universeId, dengan kepastiannya.
  * @returns {Promise<{uid:number|null, pasti:boolean, batas:boolean}>}
  *   pasti = Roblox benar-benar menjawab (uid null = tempatnya memang tak ada);

@@ -819,6 +819,7 @@ function buildCandidates(state) {
   for (const plid of Object.keys(ytpl)) { const gg = rb.games[plid]; if (gg?.universeId) uniWithVideo.add(gg.universeId); }
   const deduped = out.filter((c) => {
     if (c.platform !== "ROBLOX") return true;
+    if (rb.games[c.id]?.hilangPertama) { console.log(`  ⏭ skip ${c.id}: gamenya sedang tak ditemukan di Roblox`); return false; }
     const uni = rb.games[c.id]?.universeId;
     if (uni && !ytpl[c.id] && uniWithVideo.has(uni)) { console.log(`  ⏭ skip ${c.id}: universeId ${uni} sudah punya video di id lain (anti-dup)`); return false; }
     return true;
