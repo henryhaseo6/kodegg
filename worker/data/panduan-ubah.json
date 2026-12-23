@@ -679,6 +679,32 @@
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
    "pada": "2026-12-23T15:16:34.153Z"
+  },
+  {
+   "id": "9301ccbbd4",
+   "kunci": [
+    "lain",
+    "New codes arrive with updates"
+   ],
+   "bagian": "New codes arrive with updates",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Update berikutnya 26 Desember, pukul 07.00 WIB.",
+    "en": "In #codes they usually appear within minutes of a big update. The next one is on 26 December, 00:00 UTC."
+   },
+   "kutipan": "I have seen your polls and have decided to release this update early, today 24 December 2026 00:00 UTC !",
+   "alasan": "Update berikutnya dimajukan, dari 26 Desember jadi 24 Desember 2026 pukul 00.00 UTC.",
+   "baru": {
+    "id": "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Update berikutnya 24 Desember, pukul 07.00 WIB.",
+    "en": "In #codes they usually appear within minutes of a big update. The next one is on 24 December, 00:00 UTC."
+   },
+   "game": "trench-decay",
+   "pesan": "1585327654964564121",
+   "waktu": "2026-12-23T16:04:09.094Z",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585327160820895957",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-23T16:18:03.461Z"
   }
  ],
  "dibaca": {
@@ -884,6 +910,7 @@
   "1585311422810689609": "3fec2518630b",
   "1585313454015778868": "20ccc77c37b6",
   "1585322290353016832": "4f5a5cabeda1",
-  "1585322466660585485": "9b15d95543a0"
+  "1585322466660585485": "9b15d95543a0",
+  "1585327654964564121": "f601e0ee72e4"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:11:47.428Z",
+ "updatedAt": "2026-12-23T16:18:00.183Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1429,6 +1429,23 @@
     "isi": {
      "id": "Christmas Week 2 menghadirkan golden skin quest untuk Coal dan Bobette, Sleigh-Time Bundle premium seharga 700 Robux, serta Experiment baru Skating Score Attack di Floor 5 The Labs.",
      "en": "Christmas Week 2 brings golden skin quests for Coal and Bobette, the premium Sleigh-Time Bundle for 700 Robux, and the new Skating Score Attack experiment on Floor 5 of The Labs."
+    }
+   }
+  ],
+  "daybreak": [
+   {
+    "id": "1585282703833149215",
+    "waktu": "2026-12-23T13:07:29.722Z",
+    "url": "https://www.roblox.com/events/4937316860441002665",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Repentant Moon: lore event dengan 1 survivor baru",
+     "en": "Repentant Moon: a lore event with 1 new survivor"
+    },
+    "isi": {
+     "id": "Repentant Moon menghadirkan lore event baru, 1 survivor baru, skins baru, dan archive baru.",
+     "en": "Repentant Moon brings a brand new lore event, 1 new survivor, new skins, and a new archive."
     }
    }
   ],
@@ -6697,7 +6714,8 @@
   "1585326327216167053": "dbfbcfdc9850",
   "1585326211955976864": "a215b1563c1f",
   "1585326275269281118": "2114a5830671",
-  "1585327654964564121": "f601e0ee72e4"
+  "1585327654964564121": "f601e0ee72e4",
+  "1585282703833149215": "85195703eb3d"
  },
  "ditahan": []
 }

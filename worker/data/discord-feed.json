@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:01:41.093Z",
+ "updatedAt": "2026-12-23T16:12:21.667Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,7 +27,7 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585013451854585939",
   "1583710403215630387": "1585224770088341505",
-  "1583839939781599292": "1585125676493570133",
+  "1583839939781599292": "1585327654964564121",
   "1584088213268594859": "1585304124927254719",
   "1584114733475438642": "1585322466660585485",
   "1584467313623699549": "1584487821291556946",
@@ -12019,6 +12019,33 @@
    "kandidat": [],
    "cuplikan": "🎄🎅<a:z_question:1213134641423454259> <a:z_question:1213134641423454259> <a:z_question:1213134641423454259> 🎅🎄 ❄️ <t:1798120800:F> 🎁 <t:1798120800:R> ☃️ Don’t miss out! ❤️",
    "ai": true
+  },
+  {
+   "id": "1585327654964564121",
+   "waktu": "2026-12-23T16:06:06.907000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585327160820895957",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [
+    {
+     "code": "ATRIBUTETOTHEWEST",
+     "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1583839939781599292",
+   "kandidat": [
+    {
+     "kode": "ATRIBUTETOTHEWEST",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@Enlisted Great news! I have seen your polls and have decided to release this update early, today <t:1798070400:f> ! This is so we can all enjoy Christmas and the holidays *(I need a break)*! I hope you join in! It is story rich and super fun! I have codes for the livestream, as ",
+   "ai": true,
+   "gambarSejak": "2026-12-23T16:12:21.647Z"
   }
  ]
 }
