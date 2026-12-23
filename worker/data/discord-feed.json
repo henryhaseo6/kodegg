@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:40:17.706Z",
+ "updatedAt": "2026-12-23T11:01:16.681Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1584114733475438642": "1585242275359760415",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
-  "1584636479571886150": "1585232633582059705",
+  "1584636479571886150": "1585250758947774576",
   "1584951581517021235": "1585136963130884217"
  },
  "pesan": [
@@ -11172,13 +11172,12 @@
    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585214835405099058",
    "channelAsal": "Wuthering Waves Official #twitter-feed",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135571105679339966> The \"Back to Solaris\" web event is live now! Participate to win up to 530 Astrites, as well as other rewards. Invite fell",
    "ai": true,
-   "gambarSejak": "2026-12-23T08:42:42.484Z"
+   "dihapus": true
   },
   {
    "id": "1585215241271382169",
@@ -11193,7 +11192,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135586193664528486> Resonator Highlights | Anna It's rose-flavored. Care to try one? #NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Ann",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585215278642626571",
@@ -11208,7 +11208,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135599949786288209> Dear Rovers, The Wuthering Waves V4.0 Discord Sign-In Event is live today! Join our official Discord server and link your",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585221660175237143",
@@ -11435,6 +11436,46 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2135572353967161823> The \"Promise for Next Time\" web event is live! Go Now&gt;&gt; https://t.co/ewj318NQTo Lending a hand at work! Partnering up on a case? See where the day takes you and Nitsa, Appraiser! Join the event to earn "
+  },
+  {
+   "id": "1585250751482040391",
+   "waktu": "2026-12-23T11:00:31.688000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585214838144245811",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135586193664528486> Resonator Highlights | Anna It's rose-flavored. Care to try one? #NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Ann"
+  },
+  {
+   "id": "1585250752488542322",
+   "waktu": "2026-12-23T11:00:31.928000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585214835405099058",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584636479571886150",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135571105679339966> The \"Back to Solaris\" web event is live now! Participate to win up to 530 Astrites, as well as other rewards. Invite fell",
+   "gambarSejak": "2026-12-23T11:01:16.656Z",
+   "ai": true
+  },
+  {
+   "id": "1585250758947774576",
+   "waktu": "2026-12-23T11:00:33.468000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585214839591018639",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135599949786288209> Dear Rovers, The Wuthering Waves V4.0 Discord Sign-In Event is live today! Join our official Discord server and link your"
   }
  ]
 }

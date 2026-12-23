@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:46:43.232Z",
+ "updatedAt": "2026-12-23T11:06:36.422Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5209,6 +5209,22 @@
     }
    }
   ],
+  "twilight-daycare": [
+   {
+    "id": "1585250711984296216",
+    "waktu": "2026-12-23T11:00:22.271Z",
+    "url": "https://www.roblox.com/events/6670754732344214123",
+    "jenis": "update",
+    "judul": {
+     "id": "Cocoa Cart Update: avatar editor dan minigame Cocoa cart",
+     "en": "Cocoa Cart Update: avatar editor and Cocoa cart minigame"
+    },
+    "isi": {
+     "id": "Ada avatar editor baru yang mendukung tambahan tipe aksesori, Cocoa cart minigame dengan tiga quest berhadiah, serta Snow Globe Gift Box berisi banyak hadiah.",
+     "en": "A new avatar editor supports additional accessory types, the Cocoa cart minigame has three quests that give rewards, and the Snow Globe Gift Box holds many rewards to win."
+    }
+   }
+  ],
   "typical-colors-2": [
    {
     "id": "1582532737792276077",
@@ -5387,28 +5403,6 @@
    }
   ],
   "wuwa": [
-   {
-    "id": "1585215208341766176",
-    "waktu": "2026-12-23T08:37:48.628Z",
-    "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585214835405099058",
-    "jenis": "event",
-    "judul": {
-     "id": "Back to Solaris",
-     "en": "Back to Solaris"
-    },
-    "isi": {
-     "id": "Event web Back to Solaris sudah dibuka, dengan hadiah sampai 530 Astrite serta hadiah lain.",
-     "en": "The Back to Solaris web event is live, with rewards of up to 530 Astrite and more."
-    },
-    "rincian": {
-     "id": [
-      "Cara main: ajak Rover lain kembali ke Solaris dan selesaikan tugas bersama untuk mendapat Astrite, Shell Credit, dan hadiah lain"
-     ],
-     "en": [
-      "How to play: invite fellow Rovers back to Solaris and complete tasks together to win Astrite, Shell Credit and other rewards"
-     ]
-    }
-   },
    {
     "id": "1585131897615425558",
     "waktu": "2026-12-23T02:30:09.783Z",
@@ -5743,7 +5737,6 @@
   "1583476633821455961": "f8d22a33af48",
   "1583845223564934944": "7f8929916c89",
   "1583861675991139303": "edd837b0b804",
-  "1581961991609142824": "54b1ec8c7e19",
   "1583182175468299485": "e747609a1460",
   "1583619873177638232": "c6b5d04de1e7",
   "1583861703916630508": "a322ea974342",
@@ -5973,7 +5966,6 @@
   "1584044436520702083": "2c778dbe258f",
   "1583589770657985557": "0b1f58d55f5c",
   "1583901730407055122": "683d0cb9b9d5",
-  "1581969482644079868": "e70433a66f64",
   "1583997370222893949": "1f873c514ecc",
   "1584060033551958087": "6ca57df75ad7",
   "1584086046633893933": "fc7f05334cb3",
@@ -6415,7 +6407,8 @@
   "1585244899307946070": "e9561ec4cbf4",
   "1585244483312820256": "e54cdf335633",
   "1585244355877412947": "612de6072013",
-  "1585244678385832016": "413ca09f6926"
+  "1585244678385832016": "413ca09f6926",
+  "1585250711984296216": "e4b7b2c91585"
  },
  "ditahan": []
 }

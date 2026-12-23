@@ -4199,3 +4199,20 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Twilight Daycare (berubah +4/−4 baris)
 
+## 2026-12-23 11:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 6 kode · 0 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Survive Dr Doom · 1937 pemain · [deskripsi](https://www.roblox.com/games/96834120797459/)
+Versi 2026-12-23 11:01 UTC · berubah +1/−1 baris
+  + `CODES: DOOMSMAS, HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES`
+  − `CODES: DOOMSMAS, HAPPYHOLIDAYS, KRAMPUS, LATVERIA, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES`
+Kode:
+- **DOOMSMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HAPPYHOLIDAYS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KRAMPUS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE5!** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE5-15MIN** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **2.5KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: UPDATE5
+Catatan AI: UPDATE5! disalin dengan tanda seru karena menempel langsung pada kode di daftar CODES; versi tanpa tanda seru masuk ragu. Deskripsi tidak menyebut hadiah untuk kode mana pun, sehingga hadiah dikosongkan.
+
