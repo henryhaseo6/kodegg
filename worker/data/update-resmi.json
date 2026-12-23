@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:51:57.495Z",
+ "updatedAt": "2026-12-23T23:58:37.202Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4404,6 +4404,23 @@
     }
    }
   ],
+  "rensselaer-county": [
+   {
+    "id": "1585439368259713392",
+    "waktu": "2026-12-23T23:30:01.432Z",
+    "url": "https://www.roblox.com/events/5730040511794905753",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "judul": {
+     "id": "Christmas Event bawa mobil baru dan kembalinya job Snow Plow",
+     "en": "Christmas Event brings new cars and the return of the Snow Plow job"
+    },
+    "isi": {
+     "id": "Ada petualangan Christmas berhadiah untuk maksimal 4 anggota party, resep masakan baru, dan 35 desain license plate. Mesin dan transmisi mobil yang mendukung kini bisa diganti lewat kustomisasi.",
+     "en": "There is a Christmas adventure with gifts for up to 4 party members, new cooking recipes and 35 license plate designs. Applicable cars can now have engines and transmissions swapped in customization."
+    }
+   }
+  ],
   "restaurant-tycoon-2": [
    {
     "id": "1584116145521295473",
@@ -6169,7 +6186,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1585439368259713392",
+   "waktu": "2026-12-23T23:30:01.432Z",
+   "game": "rensselaer-county",
+   "platform": "roblox",
+   "server": "Rensselaer County (event Roblox)",
+   "url": "https://www.roblox.com/events/5730040511794905753",
+   "situs": true,
+   "event": true,
+   "cuplikan": "CHRISTMAS EVENT CHRISTMAS + CARS ❄️Enjoy a brand-new Christmas Event, new cars, winter weather, more realistic snow accumulation, the return of the Snow Plow, and more! 🎁NEW CHRISTMAS ADVENTURE WITH GIFTS! Allows up to 4 party members! 🚗CARS: - (Limited) 2014 Comrader Bellicose EGPD w/ Holiday Liv",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "CHRISTMAS26",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -7068,7 +7105,9 @@
   "1585431812506060572": "299b0e5ae712",
   "1585434196678156308": "d44f33f06ade",
   "1585441527994523774": "0b58378d9b18",
-  "1585443987584450754": "d2b52482da4a"
+  "1585443987584450754": "d2b52482da4a",
+  "1585445732562181348": "3f7b665e93ad",
+  "1585439368259713392": "442d37d11fee"
  },
  "ditahan": []
 }

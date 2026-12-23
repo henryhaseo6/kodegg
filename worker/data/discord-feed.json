@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:01:20.281Z",
+ "updatedAt": "2026-12-23T23:52:30.224Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -20,14 +20,14 @@
  ],
  "lastIds": {
   "1582806347139907654": "1584990236709093512",
-  "1582830229150499087": "1585285082875428935",
+  "1582830229150499087": "1585434196678156308",
   "1583047144301006979": "1585388649946554451",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585191945444139078",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585365511183663315",
   "1583710403215630387": "1585224770088341505",
-  "1583839939781599292": "1585327654964564121",
+  "1583839939781599292": "1585444120917446689",
   "1584088213268594859": "1585304124927254719",
   "1584114733475438642": "1585392088034578643",
   "1584467313623699549": "1584487821291556946",
@@ -12279,6 +12279,60 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "also 2 new heists coming dis update",
+   "ai": true
+  },
+  {
+   "id": "1585434196678156308",
+   "waktu": "2026-12-23T23:09:28.431000+00:00",
+   "game": "rivals",
+   "platform": "roblox",
+   "server": "Nosniy Games",
+   "url": "https://discord.com/channels/170261767480410112/554317618916360192/1585333314942935085",
+   "channelAsal": "Nosniy Games #updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "*If you're having trouble claiming today's Advent Calendar reward, try claiming it in a Private Server (they're free)!*"
+  },
+  {
+   "id": "1585441527994523774",
+   "waktu": "2026-12-23T23:38:36.353000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585441419974418504",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Update Ping LIVESTREAM IS STARTING! YOU HIT THE GOAL, SO FREE CODES! https://discord.gg/trenchdecay?event=1584275821244190880",
+   "ai": true
+  },
+  {
+   "id": "1585443987584450754",
+   "waktu": "2026-12-23T23:48:22.765000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585443819279622194",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1583839939781599292",
+   "kandidat": [],
+   "cuplikan": "@Enlisted THE STORY IS OUT! ENJOY THE MASSIVE NEW LORE DROP AND CONTENT! ***GET YOUR FLAMETHROWERS TODAY!!!*** https://www.roblox.com/games/127608823846098/TRENCH-DECAY HOP IN THE GAME AND ILL RELEASE CODES IN <#1514007778140618883> [🔥FLAMETHROWERS] TRENCH: DECAY TRENCH: DECAY i",
+   "ai": true,
+   "gambarSejak": "2026-12-23T23:52:30.200Z"
+  },
+  {
+   "id": "1585444120917446689",
+   "waktu": "2026-12-23T23:48:54.554000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585443858077057035",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "JOIN THE LIVESTREAM TO GET THE CODES!!",
    "ai": true
   }
  ]
