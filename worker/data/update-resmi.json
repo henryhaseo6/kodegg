@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:58:15.872Z",
+ "updatedAt": "2026-12-23T03:12:12.035Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -568,6 +568,40 @@
    }
   ],
   "ascendia-online": [
+   {
+    "id": "1585130390471966777",
+    "waktu": "2026-12-22T21:33:34.351Z",
+    "url": "https://discord.com/channels/1571014994550849537/1571795959141109790/1585047674451787847",
+    "jenis": "update",
+    "judul": {
+     "id": "FLOOR 3 BALANCE UPDATE",
+     "en": "FLOOR 3 BALANCE UPDATE"
+    },
+    "isi": {
+     "id": "XP mob dan boss Floor 3 naik di semua mob dan boss, sementara health dan damage sebagian boss diturunkan.",
+     "en": "Floor 3 mob and boss XP goes up across the board, while health and damage are lowered for several bosses."
+    },
+    "rincian": {
+     "id": [
+      "XP mob: naik untuk semua mob Floor 3, mulai Gilded Sandworm +65% sampai Axe & Hammer Minotaur +159%",
+      "XP boss: Varkesh +86%, Sun Sphinx +122%, Minotaur Warlord +159%, Ashen Patriarch +163%, Infernal Jailer +193%, Anubis +43%, Cerberus +267%, Overlord +85%",
+      "Quest chest: quest chest untuk mob Floor 3 biasa juga memberi lebih banyak XP",
+      "Health dan damage: Pallbearer -57% health dan -50% damage, Overlord -40% health dan -50% damage, Cerberus -33% health dan -34% damage",
+      "Health saja: Golden Beetle -30%, Axe Minotaur -20%, Hammer Minotaur -31%",
+      "Boss chest: Overlord dan Cerberus sekarang drop S chest, sebelumnya tidak drop chest",
+      "Beacon: Beacon baru di zona Forest, Ice, dan Desert, yang menyala penuh warna setelah di-attune; fast travel ke Tavern Shore sekarang mendarat di depan Beacon"
+     ],
+     "en": [
+      "Mob XP: up for every Floor 3 mob, from Gilded Sandworm +65% to Axe & Hammer Minotaur +159%",
+      "Boss XP: Varkesh +86%, Sun Sphinx +122%, Minotaur Warlord +159%, Ashen Patriarch +163%, Infernal Jailer +193%, Anubis +43%, Cerberus +267%, Overlord +85%",
+      "Quest chests: quest chests for regular Floor 3 mobs also give more XP",
+      "Health and damage: Pallbearer -57% health and -50% damage, Overlord -40% health and -50% damage, Cerberus -33% health and -34% damage",
+      "Health only: Golden Beetle -30%, Axe Minotaur -20%, Hammer Minotaur -31%",
+      "Boss chests: Overlord and Cerberus now drop an S chest, after not dropping chests before",
+      "Beacons: new Beacons in the Forest, Ice and Desert zones that light up in full colour once attuned; fast travel to Tavern Shore now lands in front of the Beacon"
+     ]
+    }
+   },
    {
     "id": "1584933202936463361",
     "waktu": "2026-12-22T13:28:14.058Z",
@@ -2121,6 +2155,39 @@
     "isi": {
      "id": "Winter World baru dibuka setelah 20 Rebirths, dengan Candy Canes, trail dan aura baru, serta boss Giant Snowman yang muncul setiap 20 menit.",
      "en": "The new Winter World opens at 20 Rebirths, with Candy Canes, new trails and auras, and the Giant Snowman boss, which spawns every 20 minutes."
+    }
+   }
+  ],
+  "grow-wings": [
+   {
+    "id": "1585130638602666015",
+    "waktu": "2026-12-22T22:25:57.952Z",
+    "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1585060859670167564",
+    "jenis": "update",
+    "kode": [
+     "SKYHIGH59"
+    ],
+    "judul": {
+     "id": "Patch fitur baru Grow Wings",
+     "en": "Grow Wings feature patch"
+    },
+    "isi": {
+     "id": "Growth stage sekarang memberi boost training permanen, dan Stamina kini mencegah AFK kick tanpa autoclicker.",
+     "en": "Growth stages now give permanent training boosts, and Stamina now prevents AFK kicks without autoclickers."
+    },
+    "rincian": {
+     "id": [
+      "Growth stage: memberi boost training permanen, untuk membantu midgame dan mengurangi grind Ascension",
+      "Stamina: pencegahan AFK kick, autoclicker tidak diperlukan lagi",
+      "Feather: bisa digabung (merging)",
+      "Exclusive: skala kekuatan dirombak lagi"
+     ],
+     "en": [
+      "Growth stages: give permanent training boosts, to help the midgame and lessen the Ascension grind",
+      "Stamina: AFK kick prevention, so autoclickers are no longer needed",
+      "Feathers: call feather merging",
+      "Exclusives: scaling reworked again"
+     ]
     }
    }
   ],
@@ -6091,7 +6158,11 @@
   "1585129929656242280": "abc61d8020b7",
   "1585129547958067211": "45cf437c600c",
   "1585129862337794109": "6f3436951baa",
-  "1581868535461544071": "14531925debc"
+  "1581868535461544071": "14531925debc",
+  "1585131327966027919": "03c9de7c2bb8",
+  "1585131398291914824": "2eb218d02dd2",
+  "1585130638602666015": "f3bf9b802e58",
+  "1585130390471966777": "14a4b886bbd8"
  },
  "ditahan": []
 }
