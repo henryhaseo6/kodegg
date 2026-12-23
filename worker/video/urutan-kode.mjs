@@ -1,9 +1,17 @@
 // URUTAN KODE DI VIDEO: kode mana yang dapat slot kartu & baris deskripsi.
 //
 // Slotnya sedikit (10 kartu, 8 baris deskripsi), jadi urutan menentukan kode mana
-// yang benar-benar dilihat penonton. Dua kelompok, masing-masing terbaru dulu:
-//   1. PEMICU  — kode baru yang belum pernah divideokan; karena merekalah video dibuat.
-//   2. sisanya — kode baru yang sudah ada di video sebelumnya, lalu kode aktif lain.
+// yang benar-benar dilihat penonton. Tiga kelompok:
+//   1. PEMICU — kode baru yang belum pernah divideokan; karena merekalah video dibuat.
+//   2. kode baru yang sudah ada di video sebelumnya.
+//   3. kode aktif lain.
+// Di tiap kelompok kode RESMI (`resmi`: ditulis developer di Discord / deskripsi game)
+// di depan kode yang cuma dicatat situs lain, sama seperti susunan halaman game; lalu
+// terbaru dulu.
+//
+// Pengecualian: pemicu LEMAH (`lemah`: cuma dicatat Roblox Den) mengalah pada semua kode
+// resmi yang baru. Video Ascendia Online 23 Des 2026 dibuka LOVEYOUGUYS, yang mungkin salah
+// ketik Den, di atas enam kode yang baru diumumkan developernya. Ia tetap dijamin tampil.
 //
 // Kenapa pemicu didahulukan (23 Des 2026): Ascendia Online punya 16–22 kode berumur
 // ≤48 jam, dan ketiga videonya memajang 8 kode yang itu-itu saja — kode yang memicu
@@ -67,7 +75,7 @@ export const terbaruDulu = (arr) =>
   [...arr].sort((a, b) => recency(b) - recency(a) || (b.srcNew === true ? 1 : 0) - (a.srcNew === true ? 1 : 0));
 
 /**
- * Pilih kode yang tampil: kode BARU dulu (pemicu paling depan), lalu kode aktif terbaru.
+ * Pilih kode yang tampil: kode BARU dulu (pemicu paling depan), lalu kode aktif; resmi dulu di tiap kelompok.
  *
  * Penyortiran DILAKUKAN DI SINI, bukan di pemanggil. Dulu `terbaruDulu()` cuma
  * dipasang di dua pemanggil jalur manual (--game=), sedangkan 6 pemanggil jalur
@@ -83,23 +91,27 @@ export const terbaruDulu = (arr) =>
  * @param {object[]} newCodes kode baru (kartunya berbadge BARU)
  * @param {object[]} active   semua kode aktif game itu
  * @param {{ci?: boolean, max: number, pemicu?: (c: object) => boolean, ket?: (c: object) => object}} o
- *   `pemicu` = kode ini belum pernah divideokan; `ket` = field keterangan (masa berlaku, kuota)
+ *   `pemicu` = kode ini belum pernah divideokan; `c.resmi` / `c.lemah` = mutu sumbernya (halaman-game.mjs); `ket` = field keterangan (masa berlaku, kuota)
  */
 export function pilihTampil(newCodes, active, { ci = false, max, pemicu = () => false, ket = () => ({}) }) {
   const seen = new Set();
   const disp = [];
-  const isi = (daftar, isNew) => {
+  const isi = (daftar, isNew, sampai = max) => {
     for (const c of daftar) {
-      if (disp.length >= max) return;
+      if (disp.length >= sampai) return;
       const kunci = norm(c.code, ci);
       if (seen.has(kunci)) continue;
       seen.add(kunci);
       disp.push({ code: c.code, reward: c.reward || "", isNew, ...ket(c) });
     }
   };
-  const depan = [], belakang = [];
-  for (const c of terbaruDulu(newCodes)) (pemicu(c) ? depan : belakang).push(c);
-  isi([...depan, ...belakang], true);
-  isi(terbaruDulu(active), false);
+  const resmiDulu = (arr) => { const t = terbaruDulu(arr); return [...t.filter((c) => c.resmi), ...t.filter((c) => !c.resmi)]; };
+  const depan = [], lemah = [], belakang = [];
+  for (const c of newCodes) (!pemicu(c) ? belakang : c.lemah ? lemah : depan).push(c);
+  // Slot yang dijaga untuk pemicu lemah: seperempat, supaya kode pemicu selalu kelihatan.
+  const jaga = Math.min(lemah.length, Math.ceil(max / 4));
+  isi([...resmiDulu(depan), ...terbaruDulu(belakang.filter((c) => c.resmi))], true, max - jaga);
+  isi([...terbaruDulu(lemah), ...resmiDulu(belakang)], true);
+  isi(resmiDulu(active), false);
   return disp;
 }
