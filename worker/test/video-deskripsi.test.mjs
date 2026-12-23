@@ -22,9 +22,9 @@ test("kode deskripsi ≤48 jam yang masih tertulis & tak diarsip sumber masuk; y
   const terkini = { game: { planet: { teks: "Codes: UPDATE, BLACKHOLE, LAMA3HARI, SEBELUMPANTAU, DIARSIP, Update60Part4" } } };
   const hasil = kodeDeskripsiUntukVideo({ ai, terkini, aktifPer: { planet: ["Update60P4"] }, arsipPer: { planet: ["diarsip"] }, now });
   assert.deepEqual([...hasil], [["planet", [
-    { code: "UPDATE", reward: "" },
-    { code: "BLACKHOLE", reward: "500 Gems" },
-    { code: "Update60Part4", reward: "", ejaan: "Update60P4" },
+    { code: "UPDATE", reward: "", firstSeenAt: jamLalu(26) },
+    { code: "BLACKHOLE", reward: "500 Gems", firstSeenAt: jamLalu(26) },
+    { code: "Update60Part4", reward: "", ejaan: "Update60P4", firstSeenAt: jamLalu(2) },
   ]]]);
 });
 

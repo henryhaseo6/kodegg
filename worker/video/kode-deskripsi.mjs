@@ -24,9 +24,9 @@ export const DESKRIPSI_FRESH_MS = 48 * 3600 * 1000;
 
 /**
  * @param {{ai: object, terkini: object, aktifPer?: Record<string,string[]>, arsipPer?: Record<string,string[]>, now?: number, freshMs?: number, semua?: boolean, divote?: Map<string,string|null>}} o
- *   `semua` = jalur susulan: umur tak disaring, dan entri membawa firstSeenAt/bulk untuk pengurutan.
+ *   `semua` = jalur susulan: umur tak disaring, dan entri membawa `bulk` untuk pengurutan.
  *   `divote` = kode yang diarsipkan vote pemain (petaVote) → dibuang, sama seperti di situs.
- * @returns {Map<string, {code: string, reward: string, ejaan?: string}[]>} game → kode deskripsi yang layak divideokan.
+ * @returns {Map<string, {code: string, reward: string, firstSeenAt: string|null, ejaan?: string}[]>} game → kode deskripsi yang layak divideokan.
  *   `ejaan` = ejaan sumber bila beda tanda baca/singkatan (ikut ditandai "sudah divideokan").
  */
 export function kodeDeskripsiUntukVideo({ ai, terkini, aktifPer = {}, arsipPer = {}, now = Date.now(), freshMs = DESKRIPSI_FRESH_MS, semua = false, divote = new Map() }) {
@@ -50,7 +50,8 @@ export function kodeDeskripsiUntukVideo({ ai, terkini, aktifPer = {}, arsipPer =
       if (jenis !== "aktif" && !ejaan && matiOlehVote(divote, g, k.kode, k.sejak)) continue;
       pilih.push({
         code: k.kode, reward: k.hadiah ?? "", ...(ejaan && ejaan !== k.kode ? { ejaan } : {}),
-        ...(semua ? { firstSeenAt: k.sejak ?? null, bulk: !!k.sebelum } : {}), // `sebelum` = umurnya tak diketahui
+        firstSeenAt: k.sejak ?? null, // umur, untuk urutan kartu (video/urutan-kode.mjs)
+        ...(semua ? { bulk: !!k.sebelum } : {}), // `sebelum` = umurnya tak diketahui
       });
     }
     if (pilih.length) out.set(g, pilih);

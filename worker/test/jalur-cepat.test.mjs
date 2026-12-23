@@ -31,6 +31,8 @@ function repo(t) {
   mkdirSync(join(kerja, "site/public/assets/roblox"), { recursive: true });
   writeFileSync(join(kerja, "site/public/assets/roblox/.gitkeep"), "");
   copyFileSync(join(AKAR, "worker/gabung-state.mjs"), join(kerja, "worker/gabung-state.mjs"));
+  mkdirSync(join(kerja, "worker/video"), { recursive: true });
+  copyFileSync(join(AKAR, "worker/video/catatan-unggah.mjs"), join(kerja, "worker/video/catatan-unggah.mjs"));
   for (const f of ["gabung-ocr.mjs", "gabung-update.mjs", "gabung-berkas.mjs", "biaya-ai.mjs"]) copyFileSync(join(AKAR, "worker/src", f), join(kerja, "worker/src", f));
   const tulis = (nama, isi) => writeFileSync(join(kerja, "worker/data", nama), JSON.stringify(isi));
   tulis("codes.json", { v: 1 }); tulis("new-codes.json", { codes: [] }); tulis("new-roblox-codes.json", { codes: [] }); tulis("yt-playlists.json", {}); tulis("video-state.json", { date: "2026-12-20", todayCount: 1, posted: {}, log: [] });

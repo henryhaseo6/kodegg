@@ -32,6 +32,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { tempelOcr } from "./src/gabung-ocr.mjs";
 import { GABUNG, susun } from "./src/gabung-berkas.mjs";
+import { rapikanCatatan } from "./video/catatan-unggah.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ref = process.argv[2] || "origin/main";
@@ -69,10 +70,7 @@ let berubah = [];
     // objek = urutan sisip), bukan acak.
     const kunci = Object.keys(a.posted);
     if (kunci.length > 4000) { const buang = kunci.slice(0, kunci.length - 4000); for (const k of buang) delete a.posted[k]; }
-    const gab = [...(b.log ?? []), ...(a.log ?? [])];
-    const lihat = new Set();
-    a.log = gab.filter((e) => { const k = e.videoId ?? `${e.at}|${e.game}`; return !lihat.has(k) && lihat.add(k); })
-      .sort((x, y) => String(x.at).localeCompare(String(y.at))).slice(-300);
+    a.log = rapikanCatatan(b.log, a.log);
     fs.writeFileSync(abs, JSON.stringify(a, null, 1) + "\n");
     berubah.push(`video-state: ${sebelum.d}/${sebelum.c} + remote ${b.date}/${b.todayCount} → ${a.date}/${a.todayCount} · posted ${sebelum.p}→${Object.keys(a.posted).length} · log ${a.log.length}`);
   }

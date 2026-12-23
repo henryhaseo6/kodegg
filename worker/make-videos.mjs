@@ -24,6 +24,8 @@ import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
 import { petaVote } from "./src/vote-kuota.mjs";
 import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "./video/kode-discord.mjs";
 import { kodeDeskripsiUntukVideo, kodeSusulan } from "./video/kode-deskripsi.mjs";
+import { norm, umurKode, recency, terbaruDulu, pilihTampil } from "./video/urutan-kode.mjs";
+import { rapikanCatatan } from "./video/catatan-unggah.mjs";
 import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -297,7 +299,6 @@ const sudahTercakup = (state, c, nc) => sudahDiposting(state, c.id, nc.code, c.p
 // jangan sampai video mengklaim jumlah kode yg digelembungkan (kejadian 31 Jul:
 // video Genshin bilang "13 kode aktif" padahal 10) atau memajang kode yg sama
 // dua kali (EVERWINTER + Everwinter di satu video).
-const norm = (code, ci) => (ci ? String(code).toLowerCase() : code);
 const countAll = (active, newCodes, ci = false) => new Set([...active.map((c) => norm(c.code, ci)), ...newCodes.map((c) => norm(c.code, ci))]).size;
 // Path ikon dari deskriptor kandidat (di-recompute saat rekonstruksi antrian).
 const iconFor = (d) => (d.isPromo ? resolve(ASSETS_ROBLOX, "roblox-promo.png") : resolve(d.platform === "ROBLOX" ? ASSETS_ROBLOX : ASSETS_GAMES, `${d.id}.png`));
@@ -631,7 +632,7 @@ async function buatVideo(c, { base, vo, fin, th }, allMode, now) {
 // game besar dari kanal atas dasar dugaan. Buang kalau nanti ada buktinya.
 // (Definisi `diragukan` & `diragukanMobile` kini di video/saring-kode.mjs.)
 
-function buildCandidates() {
+function buildCandidates(state) {
   const out = [];
   // ROBLOX
   const rb = bacaRbDiperkaya();
@@ -657,7 +658,6 @@ function buildCandidates() {
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: (g.players ?? 0),
       newCodes: nc, activeCount: countAll(active, nc), fetchedAt: rbNewFile.generatedAt,
-      displayCodes: pickDisplay(nc, active), descCodes: pickDisplay(nc, active, false, DESC_MAX),
     });
   }
   // Dicetak, bukan didiam-diamkan: gerbang yang memangkas seperlima output harus
@@ -695,12 +695,11 @@ function buildCandidates() {
     // Kode Den tak bertanggal rilis, tapi yang baru keluar membawa jam ditemukannya (denSejak).
     const fresh = active.filter((c) => { const d = Date.parse(c.date ?? c.denSejak ?? "") || 0; return d > 0 && nowMs - d <= FRESH_MS && !c.perm; });
     if (fresh.length === 0) continue;
-    const freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "", ...ketKode(c) }));
+    const freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "", ...umurKode(c), ...ketKode(c) }));
     out.push({
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
       newCodes: freshCodes, activeCount: countAll(active, freshCodes), fetchedAt: rbNewFile.generatedAt,
-      displayCodes: pickDisplay(freshCodes, active), descCodes: pickDisplay(freshCodes, active, false, DESC_MAX),
     });
   }
   // ROBLOX — KODE RESMI DISCORD (lihat video/kode-discord.mjs). Kode yang sudah
@@ -722,8 +721,6 @@ function buildCandidates() {
       if (!tambahan.length) return [];
       ada.newCodes = [...ada.newCodes, ...tambahan];
       ada.activeCount = countAll(active, ada.newCodes);
-      ada.displayCodes = pickDisplay(ada.newCodes, active);
-      ada.descCodes = pickDisplay(ada.newCodes, active, false, DESC_MAX);
       return tambahan.map((c) => `${id}:${c.code}`);
     }
     if (puncakPemain(g) < KODEBARU_MIN_PEAK) return [];
@@ -731,7 +728,6 @@ function buildCandidates() {
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
       newCodes: kode, activeCount: countAll(active, kode), fetchedAt: rbNewFile.generatedAt,
-      displayCodes: pickDisplay(kode, active), descCodes: pickDisplay(kode, active, false, DESC_MAX),
     });
     return kode.map((c) => `${id}:${c.code}`);
   };
@@ -762,7 +758,6 @@ function buildCandidates() {
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
       newCodes: active, activeCount: active.length, fetchedAt: rbNewFile.generatedAt, allMode: true,
-      displayCodes: pickDisplay([], active), descCodes: pickDisplay([], active, false, DESC_MAX),
     });
   }
 
@@ -797,7 +792,6 @@ function buildCandidates() {
       platform: "MOBILE", id, name: meta?.name ?? nc[0]?.gameName ?? id, slug: gameSlug(id), players: 0,
       iconPath: resolve(ASSETS_GAMES, `${id}.png`), rank: 1e9, // mobile prioritas (game besar, jarang)
       newCodes: nc, activeCount: countAll(active, nc, true), fetchedAt: mNewFile.generatedAt,
-      displayCodes: pickDisplay(nc, active, true), descCodes: pickDisplay(nc, active, true, DESC_MAX),
     });
   }
   // MOBILE — KODE FRESH (fallback, dicek TIAP run) — sejajar jalur fresh Roblox.
@@ -811,12 +805,11 @@ function buildCandidates() {
     const active = mc.active.filter((c) => c.game === id);
     const fresh = active.filter((c) => { const d = Date.parse(c.date ?? "") || 0; return d > 0 && nowMsM - d <= FRESH_MS && !c.perm; });
     if (!fresh.length) continue;
-    const meta = catById[id], freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "", ...ketKode(c) }));
+    const meta = catById[id], freshCodes = fresh.map((c) => ({ code: c.code, reward: c.reward ?? "", ...umurKode(c), ...ketKode(c) }));
     out.push({
       platform: "MOBILE", id, name: meta?.name ?? active[0]?.gameName ?? id, slug: gameSlug(id), players: 0,
       iconPath: resolve(ASSETS_GAMES, `${id}.png`), rank: 1e9,
       newCodes: freshCodes, activeCount: countAll(active, freshCodes, true), fetchedAt: mNewFile.generatedAt,
-      displayCodes: pickDisplay(freshCodes, active, true), descCodes: pickDisplay(freshCodes, active, true, DESC_MAX),
     });
   }
   // Dedup by universeId: buang kandidat ROBLOX yg universeId-nya SUDAH punya
@@ -835,12 +828,23 @@ function buildCandidates() {
   // Cegah jalur fresh-codes nge-surface ULANG game yg baru divideokan (dobel);
   // hanya kode yg benar2 baru (muncul setelahnya) yg memicu video berikutnya.
   const rbByGame = {}, mcByGame = {};
-  for (const c of rb.active) (rbByGame[c.game] ??= []).push(c.code);
-  for (const c of mc.active) (mcByGame[c.game] ??= []).push(c.code);
+  for (const c of rb.active) (rbByGame[c.game] ??= []).push(c);
+  for (const c of mc.active) (mcByGame[c.game] ??= []).push(c);
   // + kode baru kandidat itu sendiri: kode resmi Discord belum tentu dicatat sumber
   // (17 Des 2026: video Anime Crusaders X memuat 3 kode Discord, tapi allCodes cuma
   // berisi kode sumber → ketiganya tak ditandai → run berikutnya mengunggah ulang).
-  for (const c of deduped) c.allCodes = [...new Set([...((c.platform === "ROBLOX" ? rbByGame[c.id] : mcByGame[c.id]) ?? []), ...c.newCodes.flatMap((n) => (n.ejaan ? [n.code, n.ejaan] : [n.code]))])];
+  for (const c of deduped) {
+    const mobile = c.platform !== "ROBLOX";
+    const aktif = (mobile ? mcByGame[c.id] : rbByGame[c.id]) ?? [];
+    c.allCodes = [...new Set([...aktif.map((k) => k.code), ...c.newCodes.flatMap((n) => (n.ejaan ? [n.code, n.ejaan] : [n.code]))])];
+    // KARTU & DESKRIPSI disusun di sini, sesudah semua jalur (sumber, Discord,
+    // deskripsi) selesai menambah kode — kode PEMICU paling depan (video/urutan-kode.mjs).
+    // allMode = video "semua kode aktif": tak ada kode yang berbadge BARU.
+    const baru = c.allMode ? [] : c.newCodes;
+    const pemicu = (nc) => !sudahTercakup(state, c, nc);
+    c.displayCodes = pickDisplay(baru, aktif, mobile, MAX_DISPLAY, pemicu);
+    c.descCodes = pickDisplay(baru, aktif, mobile, DESC_MAX, pemicu);
+  }
   return deduped.sort((a, b) => b.rank - a.rank);
 }
 
@@ -904,75 +908,8 @@ const ketKode = (c) => ({
   ...(c.kuotaSegera ? { kuotaSegera: true } : {}),
 });
 
-function pickDisplay(newCodes, active, ci = false, max = MAX_DISPLAY) {
-  const seen = new Set();
-  const disp = [];
-  // Penyortiran DILAKUKAN DI SINI, bukan di pemanggil. Dulu `terbaruDulu()` cuma
-  // dipasang di dua pemanggil jalur manual (--game=), sedangkan 6 pemanggil jalur
-  // OTOMATIS mengoper daftar apa adanya — jadi bug yang dicatat di komentar
-  // `recency` (video Genshin memilih kode rilis Juni & melewatkan kode hari itu,
-  // semata karena posisi array) tetap hidup di jalur yang paling sering jalan.
-  // Karena slotnya cuma 4, urutan menentukan kode mana yang benar-benar dilihat
-  // penonton. Ditaruh di dalam fungsi supaya tak bisa terlupa lagi.
-  newCodes = terbaruDulu(newCodes);
-  active = terbaruDulu(active);
-  for (const c of newCodes) { if (disp.length >= max) break; if (seen.has(norm(c.code, ci))) continue; seen.add(norm(c.code, ci)); disp.push({ code: c.code, reward: c.reward || "", isNew: true, ...ketKode(c) }); }
-  // Pad MURNI berdasarkan KEBARUAN — reward TIDAK lagi menyalip.
-  //
-  // Dulu kode ber-reward didahulukan supaya kartunya lebih informatif. Tapi
-  // akibatnya kode yang lebih baru tapi rewardnya tak dilaporkan sumber bisa
-  // kalah oleh kode lama yang kebetulan punya reward — padahal yang dicari
-  // penonton adalah kode yang MASIH JALAN, dan kode terbaru paling mungkin
-  // begitu. Kartu tanpa reward tetap layak: render mengisinya "Reward in-game".
-  for (const c of active) { if (disp.length >= max) break; if (seen.has(norm(c.code, ci))) continue; seen.add(norm(c.code, ci)); disp.push({ code: c.code, reward: c.reward || "", isNew: false, ...ketKode(c) }); }
-  return disp;
-}
-
-// Kebaruan sebuah kode: tanggal RILIS sumber, jatuh ke firstSeenAt kalau sumber
-// tak punya tanggal. Dipakai video "semua kode aktif" — kartunya cuma 4, jadi yg
-// tampil harus kode TERBARU, bukan urutan array mentah. (Kejadian 1 Agt 2026:
-// video Genshin on-demand memilih LEGEDILJKSGM (rilis Juni) & melewatkan
-// Everwinter yang rilis hari itu, semata karena posisinya di array.)
-// HARUS sama persis dengan rankMs di site/src/lib/roblox.mjs, kalau tidak urutan
-// kartu video berbeda dari urutan kartu di halaman game — pembaca yang menonton
-// video lalu membuka situs melihat dua daftar "terbaru" yang bertentangan.
-//
-// Dulu `max(date, firstSeen)`, dan itu melanggar prinsip yang sama yang sudah
-// ditegakkan di badge & roundup: kode yang RILIS lama tapi baru KITA TEMUKAN
-// ikut terangkat ke atas. `date` (tanggal rilis sumber) adalah kebenarannya;
-// firstSeen cuma cadangan saat sumber tak memberi tanggal. `bulk` = impor
-// pertama game baru → umurnya tak diketahui, jangan diangkat.
-//
-// JEBAKAN: pakai `?? ""`, JANGAN `?? 0`. Untuk kode tanpa tanggal, Date.parse(0)
-// memulangkan 1999-12-31 (angka 0 dikoersi jadi string "0" = tahun 2000), bukan
-// NaN — nilainya truthy sehingga cadangan firstSeen tak pernah terpakai. Versi
-// lama lolos karena dibungkus Math.max, di rumus baru ini langsung salah.
-const recency = (c) => (Date.parse(c.date ?? "") || 0) || (c.bulk ? 0 : Date.parse(c.firstSeenAt ?? "") || 0);
-// PEMECAH SERI: kode yang SUMBER tandai "baru" menang saat skor kebaruannya sama.
-//
-// JUJUR SOAL DAMPAKNYA: diukur 7 Agu 2026, ini mengubah NOL dari 262 game yang
-// kodenya melebihi jumlah slot. Bukan perbaikan, melainkan penghapus
-// kesewenangan. 693 kode (12%) berskor NOL — tanpa tanggal rilis DAN bulk,
-// sehingga cadangan firstSeen pun mati — dan untuk mereka urutan selama ini
-// ditentukan POSISI ARRAY, yang bisa berubah kapan saja tanpa alasan. Kebetulan
-// hari ini posisi array sudah menaruh yang ber-srcNew di depan; besok belum tentu.
-//
-// Alasan srcNew yang dipilih sebagai pemecah, bukan kriteria lain: uji lapangan
-// 7 Agu 2026 (34 kode, 4 game) menunjukkan di antara kode yang kita sebut bisa
-// dipakai, yang ber-srcNew 10 hidup 0 mati, yang tanpa 2 hidup 3 mati. Ketiga
-// kesalahan kita — IDULADHA2026, WEHEARYOU, DRAGDRIVEDANGCAP — semuanya tanpa
-// srcNew.
-//
-// Yang TIDAK boleh disimpulkan dari situ: menyaring kode tanpa srcNew. Dua kode
-// hidup di sampel juga tak punya penanda itu — Den mencabut badge NEW seiring
-// waktu, jadi ketiadaannya berarti "tak tahu", bukan "mati".
-//
-// Sengaja TIDAK memakai srcNewAt sebagai tanggal, walau tersedia di 849 kode:
-// nilainya adalah jam KITA menarik halaman, bukan jam kode dirilis. Memasukkannya
-// ke recency akan membuat kode ber-srcNew selalu mengalahkan kode yang benar-benar
-// rilis hari ini. Sebagai pemecah seri ia aman — hanya bekerja saat recency sama.
-const terbaruDulu = (arr) =>
-  [...arr].sort((a, b) => recency(b) - recency(a) || (b.srcNew === true ? 1 : 0) - (a.srcNew === true ? 1 : 0));
+// Urutan & pemilihan kodenya di video/urutan-kode.mjs.
+const pickDisplay = (newCodes, active, ci = false, max = MAX_DISPLAY, pemicu) => pilihTampil(newCodes, active, { ci, max, pemicu, ket: ketKode });
 
 /**
  * Badge "BARU · NEW" pada kartu video on-demand.
@@ -1187,7 +1124,7 @@ async function main() {
   // Dipakai CI utk melewati install deps video (canvas/ffmpeg/edge-tts) & render
   // pada run tanpa video (hemat menit Actions). Exit 0=ada kerja, 1=tidak.
   if (CHECK) {
-    const cands = buildCandidates().filter((c) => c.newCodes.some((nc) => !sudahTercakup(state, c, nc)));
+    const cands = buildCandidates(state).filter((c) => c.newCodes.some((nc) => !sudahTercakup(state, c, nc)));
     const promoC = buildPromoCandidate(state, now);
     const pv = readJSON(PENDING_VID, []).length, pp = readJSON(PENDING_PL, []).length;
     // Susulan WAJIB ikut dihitung. Tanpa ini CI menyimpulkan "tak ada kerja" lalu
@@ -1281,7 +1218,7 @@ async function main() {
   }
 
   const tanpaPlaylist = []; // VIDEO_SKIP_PLAYLIST: dibuatkan playlist manual
-  const fresh = buildCandidates();
+  const fresh = buildCandidates(state);
   // Vertikal PROMO Roblox: video tiap bulan (rekap) ATAU saat ada kode promo baru.
   const promoC = buildPromoCandidate(state, now);
   if (promoC) fresh.unshift(promoC);
@@ -1684,7 +1621,7 @@ async function main() {
   if (!DRY_RUN) {
     // prune state biar tak membengkak
     const keys = Object.keys(state.posted); if (keys.length > 4000) for (const k of keys.slice(0, keys.length - 4000)) delete state.posted[k];
-    state.log = state.log.slice(0, 300);
+    state.log = rapikanCatatan(state.log);
     writeFileSync(STATE_PATH, JSON.stringify(state, null, 2));
   }
   try { rmSync(TMP, { recursive: true, force: true }); } catch {}
