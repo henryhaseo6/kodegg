@@ -1,6 +1,6 @@
 // Penghitung anonim pemakaian situs (Des 2026) — pelengkap Cloudflare Web
 // Analytics, yang hanya melihat HALAMAN mana yang dibuka, bukan apa yang terjadi
-// di dalamnya. Empat hal yang ingin diketahui pemilik situs:
+// di dalamnya. Enam hal yang ingin diketahui pemilik situs:
 //   cari-kosong  pencarian Cari Cepat yang TAK menemukan apa pun (teks yang
 //                diketik, dirapikan, ≤40 huruf) → game/kode yang dicari orang
 //                tapi belum ada di situs
@@ -10,6 +10,14 @@
 //                "baru>game/genshin-impact", "hero>kode-redeem", "nav>berita"…
 //   salin        tombol SALIN per game ("roblox/fisch"; "semua:…" = SALIN SEMUA;
 //                "komunitas:…" = kode laporan komunitas)
+//   masuk        kunjungan yang datang dari luar situs, per sumber dan negara:
+//                "google>US", "bing>ID", "langsung>PH", "contoh.com>BR"
+//                (nama sumber: sumber-kunjungan.mjs)
+//   masuk-salin  kunjungan "masuk" yang menekan SALIN di halaman masuknya itu.
+//                Dibagi "masuk" = sumber mana yang benar-benar memakai kodenya.
+//                Yang pindah halaman dulu baru menyalin TIDAK terhitung: untuk
+//                tahu itu asalnya harus disimpan di browser, dan itu sengaja
+//                tidak dilakukan.
 //
 // SENGAJA anonim total, sama dengan app-hitung-core.mjs: hanya angka per hari
 // per kunci. Tanpa ID perangkat, tanpa IP (bahkan hash), tanpa cookie — tak
@@ -34,9 +42,14 @@
 //   SELECT kunci, SUM(n) n FROM hitung WHERE jenis = 'cari-kosong' AND hari >= date('now','-14 days') GROUP BY kunci ORDER BY n DESC LIMIT 50;
 //   SELECT kunci, SUM(n) n FROM hitung WHERE jenis = 'beranda' AND hari >= date('now','-14 days') GROUP BY kunci ORDER BY n DESC LIMIT 50;
 //   SELECT kunci, SUM(n) n FROM hitung WHERE jenis = 'salin' AND hari >= date('now','-14 days') GROUP BY kunci ORDER BY n DESC LIMIT 50;
+//   sumber (14 hari), dengan persen yang menyalin:
+//   SELECT substr(kunci, 1, instr(kunci, '>') - 1) sumber, SUM(CASE jenis WHEN 'masuk' THEN n ELSE 0 END) masuk, SUM(CASE jenis WHEN 'masuk-salin' THEN n ELSE 0 END) salin, ROUND(100.0 * SUM(CASE jenis WHEN 'masuk-salin' THEN n ELSE 0 END) / MAX(1, SUM(CASE jenis WHEN 'masuk' THEN n ELSE 0 END)), 1) persen FROM hitung WHERE jenis IN ('masuk', 'masuk-salin') AND hari >= date('now','-14 days') GROUP BY sumber ORDER BY masuk DESC LIMIT 50;
+//   negara: sama, dengan substr(kunci, instr(kunci, '>') + 1) negara … GROUP BY negara
+//   (AM = pemilik situs sendiri; Singapura "langsung" kebanyakan bot)
 //   SELECT hari, jenis, SUM(n) n, COUNT(*) kunci FROM hitung GROUP BY hari, jenis ORDER BY hari DESC LIMIT 60;
 
 import { hariWIB } from "./app-hitung-core.mjs";
+import { namaSumber, kodeNegara } from "./sumber-kunjungan.mjs";
 export { hariWIB };
 
 const PATH = "(game|roblox)\\/[a-z0-9-]{1,80}";
@@ -46,12 +59,17 @@ export const POLA = {
   "cari-klik": new RegExp(`^(kode:)?${PATH}$`),
   beranda: /^[a-z0-9-]{1,20}>[a-z0-9:/._-]{1,100}$/,
   salin: new RegExp(`^((semua|komunitas):)?${PATH}$`),
+  // dibentuk server: nama sumber + negara dari Cloudflare
+  masuk: /^[a-z0-9:._-]{1,70}>[A-Z][A-Z0-9]$/,
+  "masuk-salin": /^[a-z0-9:._-]{1,70}>[A-Z][A-Z0-9]$/,
 };
 export const JENIS = Object.keys(POLA);
 export const MAKS_EVENT = 20; // kejadian per kiriman
 export const MAKS_KUNCI = 1000; // kunci BARU per jenis per hari (jenis tanpa daftar sah)
 /** Jenis yang kuncinya path game → divalidasi ke daftar game, tanpa jatah kunci. */
 export const JENIS_GAME = ["salin", "cari-klik"];
+/** Jenis yang kuncinya "sumber>negara". Satu halaman hanya bisa dimasuki sekali → paling banyak satu per kiriman. */
+export const JENIS_SUMBER = ["masuk", "masuk-salin"];
 /** "semua:roblox/fisch" → "roblox/fisch" */
 const pathGame = (k) => k.replace(/^(semua|komunitas|kode):/, "");
 
@@ -70,15 +88,18 @@ export const rapikanCari = (s) =>
  * Kejadian tak sah dibuang diam-diam (yang sah tetap dihitung); null bila
  * bentuk kirimannya sendiri salah. `gameSah` (Set "roblox/fisch", …): bila
  * diberikan, kunci salin & cari-klik harus menunjuk game yang benar-benar ada.
+ * `negara`: kode negara dari Cloudflare, ditempelkan ke kunci jenis sumber.
  */
-export function saring(e, { gameSah = null } = {}) {
+export function saring(e, { gameSah = null, negara = null } = {}) {
   if (!Array.isArray(e) || e.length === 0 || e.length > MAKS_EVENT) return null;
   const out = new Map();
   for (const x of e) {
     if (!Array.isArray(x) || x.length !== 2) continue;
     const [j, k0] = x;
     if (!JENIS.includes(j) || typeof k0 !== "string") continue;
-    const k = j === "cari-kosong" ? rapikanCari(k0) : k0;
+    const sumber = JENIS_SUMBER.includes(j) ? namaSumber(k0) : null;
+    if (JENIS_SUMBER.includes(j) && (!sumber || [...out.keys()].some((x) => x.startsWith(`${j}\u0000`)))) continue;
+    const k = sumber ? `${sumber}>${kodeNegara(negara)}` : j === "cari-kosong" ? rapikanCari(k0) : k0;
     if (!POLA[j].test(k)) continue;
     if (gameSah && JENIS_GAME.includes(j) && !gameSah.has(pathGame(k))) continue;
     const kunci = `${j}\u0000${k}`;

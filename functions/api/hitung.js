@@ -6,6 +6,8 @@
 // otomatis). Tanpa binding → 503 dan tak ada yang dicatat.
 //
 //   POST /api/hitung { e: [["salin", "roblox/fisch"], ["beranda", "trend>roblox/fisch"], …] }
+//   Kunjungan dari luar situs: ["masuk", "www.google.com"]; negaranya ditambahkan di
+//   sini dari Cloudflare, jadi yang tersimpan "google>US" (sumber-kunjungan.mjs).
 //   → { ok, n } (n = kejadian yang tercatat; kejadian tak sah dibuang diam-diam)
 
 import { pastikanSkema, catat, saring, JENIS_GAME } from "../../worker/src/hitung-core.mjs";
@@ -33,7 +35,7 @@ export async function onRequestPost({ request, env }) {
   } catch {
     /* tanpa indeks */
   }
-  const peta = saring(b?.e, { gameSah: game });
+  const peta = saring(b?.e, { gameSah: game, negara: request.cf?.country ?? request.headers.get("cf-ipcountry") });
   if (!peta) return jawab({ ok: false, alasan: "e" }, 400);
   if (!peta.size) return jawab({ ok: true, n: 0 });
   await pastikanSkema(env.DB);

@@ -2,7 +2,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
+import { readFileSync } from "node:fs";
 import { saring, catat, pastikanSkema, rapikanCari, MAKS_EVENT, MAKS_KUNCI, JENIS_GAME } from "../src/hitung-core.mjs";
+import { namaSumber, kodeNegara } from "../src/sumber-kunjungan.mjs";
 import { onRequestPost } from "../../functions/api/hitung.js";
 
 function d1() {
@@ -152,3 +154,62 @@ test("endpoint dengan indeks game: game karangan ditolak, game asli tercatat tan
   assert.deepEqual(await r.json(), { ok: true, n: 2 });
 });
 
+test("namaSumber: situs & aplikasi yang dikenal diringkas, yang lain memakai nama situsnya, bentuk aneh ditolak", () => {
+  const harap = {
+    "www.google.com": "google", "google.co.id": "google", "www.google.com.ph": "google", "WWW.GOOGLE.DE": "google",
+    "app:com.google.android.googlequicksearchbox": "google", "gemini.google.com": "gemini",
+    "www.bing.com": "bing", "cn.bing.com": "bing", "copilot.microsoft.com": "copilot",
+    "search.yahoo.com": "yahoo", "id.search.yahoo.com": "yahoo", "search.yahoo.co.jp": "yahoo",
+    "duckduckgo.com": "duckduckgo", "yandex.ru": "yandex", "ya.ru": "yandex", "search.brave.com": "brave",
+    "chatgpt.com": "chatgpt", "www.perplexity.ai": "perplexity",
+    "m.youtube.com": "youtube", "youtu.be": "youtube", "discord.com": "discord", "app:com.discord": "discord",
+    "t.co": "x", "l.facebook.com": "facebook", "lm.facebook.com": "facebook", "l.instagram.com": "instagram", "old.reddit.com": "reddit", "www.roblox.com": "roblox",
+    langsung: "langsung", aplikasi: "aplikasi",
+    "utm:chatgpt.com": "chatgpt", "utm:google": "google", "utm:apa-saja": "langsung",
+    "www.contoh-situs.com.br": "contoh-situs.com.br", "app:com.contoh.aplikasi": "app:com.contoh.aplikasi",
+    // mirip tapi bukan: jangan disamakan dengan yang asli
+    "google.com.jahat.net": "google.com.jahat.net", "notbing.com": "notbing.com", "docs.google.com": "docs.google.com",
+  };
+  for (const [k, v] of Object.entries(harap)) assert.equal(namaSumber(k), v, k);
+  for (const k of ["", "localhost", "127.0.0.1", "https://www.google.com/search?q=x", "google.com/a", "a b.com", "<b>.com", "app:", "app:x", "-a.com", "x".repeat(200) + ".com", null, 7, {}])
+    assert.equal(namaSumber(k), null, String(k).slice(0, 40));
+  assert.deepEqual([kodeNegara("ID"), kodeNegara("T1"), kodeNegara("id"), kodeNegara(undefined), kodeNegara("USA")], ["ID", "T1", "XX", "XX", "XX"]);
+});
+
+test("saring masuk: negara dari server, paling banyak satu kunjungan per kiriman", () => {
+  const p = saring(
+    [
+      ["masuk", "www.google.com"],
+      ["masuk", "www.google.com"], // kembar
+      ["masuk", "www.bing.com"], // satu halaman tak bisa dimasuki dari dua tempat
+      ["masuk-salin", "www.google.com"],
+      ["salin", "roblox/fisch"],
+      ["salin", "roblox/fisch"],
+    ],
+    { negara: "PH" },
+  );
+  assert.deepEqual(Object.fromEntries([...p].map(([k, n]) => [k.replace("\u0000", " "), n])), { "masuk google>PH": 1, "masuk-salin google>PH": 1, "salin roblox/fisch": 2 });
+  assert.deepEqual([...saring([["masuk", "langsung"]]).keys()], ["masuk\u0000langsung>XX"]);
+  // negara titipan pengirim tak pernah dipakai
+  assert.equal(saring([["masuk", "google>US"]], { negara: "ID" }).size, 0);
+});
+
+test("endpoint masuk: negara diambil dari Cloudflare; kueri di komentar hitung-core jalan dan benar", async () => {
+  const O = "https://kodegg.com";
+  const env = { DB: d1() };
+  const kirim = (e, negara, lewatCf = true) => {
+    const request = new Request(`${O}/api/hitung`, { method: "POST", headers: { "content-type": "application/json", origin: O, ...(lewatCf ? {} : { "cf-ipcountry": negara }) }, body: JSON.stringify({ e }) });
+    if (lewatCf) Object.defineProperty(request, "cf", { value: { country: negara } });
+    return onRequestPost({ env, request });
+  };
+  await kirim([["masuk", "www.google.com"]], "US");
+  await kirim([["masuk", "www.google.co.id"], ["masuk-salin", "www.google.co.id"]], "ID", false);
+  await kirim([["masuk", "langsung"]], undefined);
+  assert.deepEqual(isi(env.DB).map((x) => `${x.jenis} ${x.kunci} ${x.n}`), ["masuk google>ID 1", "masuk google>US 1", "masuk langsung>XX 1", "masuk-salin google>ID 1"]);
+  const sumber = readFileSync(new URL("../src/hitung-core.mjs", import.meta.url), "utf8");
+  const kueri = sumber.match(/SELECT substr\(kunci, 1.*?LIMIT 50/)[0].replace("date('now','-14 days')", "'2000-01-01'");
+  assert.deepEqual(env.DB.raw.prepare(kueri).all().map((r) => ({ ...r })), [
+    { sumber: "google", masuk: 2, salin: 1, persen: 50 },
+    { sumber: "langsung", masuk: 1, salin: 0, persen: 0 },
+  ]);
+});
