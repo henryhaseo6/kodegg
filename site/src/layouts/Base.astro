@@ -16,8 +16,8 @@ import "../styles/fonts.css"; // @font-face self-hosted (public/fonts/*.woff2)
 // Cloudflare Web Analytics (17 Jul–13 Des) menunjukkan mayoritas pengunjung di
 // luar Indonesia (AS, Filipina, Thailand, Brasil, Vietnam…) — bagi mereka versi
 // Inggris jauh lebih berguna. Pembaca Indonesia tak terdampak: mereka tetap
-// diarahkan ke /id/ lewat hreflang="id", dan tampilan default situs (/ → /id/)
-// tetap bahasa Indonesia. Dulu "id", sehingga pencari dari negara lain dikirim
+// diarahkan ke /id/ lewat hreflang="id", dan "/" memilih bahasa sesuai
+// pengunjungnya (functions/index.js). Dulu "id", sehingga pencari dari negara lain dikirim
 // ke halaman berbahasa Indonesia.
 const { lang, title, description, path, paths, jsonLd = [], noindex = false, ogImage: ogImageProp, defaultLang = "en", noAds = false } = Astro.props;
 const other = otherLang(lang);
