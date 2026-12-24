@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:06:03.950Z",
+ "updatedAt": "2026-12-24T19:11:52.154Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -924,6 +924,20 @@
    }
   ],
   "attack-on-titan-revolution": [
+   {
+    "id": "1585732617297461309",
+    "waktu": "2026-12-24T18:50:55.463Z",
+    "url": "https://discord.com/channels/1035306790222561414/1156736066934558740/1585731518440145161",
+    "jenis": "update",
+    "judul": {
+     "id": "Mythic cosmetic di Waves Market",
+     "en": "Mythic cosmetics in Waves Market"
+    },
+    "isi": {
+     "id": "Empat rotasi Waves Market berikutnya akan memuat mythic cosmetic, dan ketiga mythic cosmetic akan muncul semuanya.",
+     "en": "The next 4 Waves Market rotations will each have a mythic cosmetic, and all 3 mythic cosmetics will appear."
+    }
+   },
    {
     "id": "1584006218790338633",
     "waktu": "2026-12-19T19:45:06.721Z",
@@ -3013,6 +3027,23 @@
     "isi": {
      "id": "Update ini memperkenalkan Christmas Event baru, berbagai aktivitas, cara menggunakan pet di kebun Natal, serta tanaman, pet, pagar, dan hadiah baru.",
      "en": "This update adds the new Christmas Event, various activities, a way to use pets in your Christmas garden, plus new plants, pets, fence and rewards."
+    }
+   }
+  ],
+  "half-punch": [
+   {
+    "id": "1585734853444378797",
+    "waktu": "2026-12-24T19:03:38.304Z",
+    "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1585734718026948699",
+    "jenis": "jadwal",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Update berikutnya membawa map baru dan secret event",
+     "en": "Next update brings a brand-new map and a secret event"
+    },
+    "isi": {
+     "id": "Update berikutnya dijadwalkan hadir pada 26 December 2026 pukul 19:00 UTC dengan map yang benar-benar baru serta sebuah secret event.",
+     "en": "The next update is scheduled to arrive on 26 December 2026 at 19:00 UTC with a brand-new map and a secret event."
     }
    }
   ],
@@ -8369,7 +8400,11 @@
   "1585734041880896824": "0f95030910bd",
   "1585733993280766976": "e3c15a19529b",
   "1585734031281126339": "9c25f137471a",
-  "1585733906567884077": "4b720db18a80"
+  "1585733906567884077": "4b720db18a80",
+  "1585734853444378797": "5df4200b3ab5",
+  "1585734938987073547": "53f4430ca87a",
+  "1585732617297461309": "f34e5bc8cfa5",
+  "1585732649241280683": "a91c9b4759d3"
  },
  "ditahan": []
 }
