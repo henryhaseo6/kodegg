@@ -139,7 +139,7 @@ export default {
       judul: { id: "Jadwal tetap tiap minggu", en: "The weekly schedule" },
       ket: { id: "Hitungan mundur di atas lonceng menunjukkan yang terdekat: cuaca, update, Admin Abuse, atau 2D Tuesday.", en: "The countdown above the bell shows what comes next: the weather, an update, Admin Abuse, or 2D Tuesday." },
       baris: [
-        { nama: "Update", id: "Biasanya Jumat pukul 23.00 WIB (16.00 UTC). Dari lima update terakhir, Mistletoe Mimics terbit hari Sabtu dan Christmas Celebrations hari Kamis.", en: "Usually Friday at 16:00 UTC. Of the last five updates, Mistletoe Mimics came out on a Saturday and Christmas Celebrations on a Thursday." },
+        { nama: "Update", id: "Biasanya Jumat pukul 23.00 WIB (16.00 UTC). Dari lima update mingguan terakhir, Mistletoe Mimics terbit hari Sabtu dan Christmas Celebrations hari Kamis.", en: "Usually Friday at 16:00 UTC. Of the last five weekly updates, Mistletoe Mimics came out on a Saturday and Christmas Celebrations on a Thursday." },
         { nama: "2D Tuesday", id: "Tiga kali: Selasa 15.00, Selasa 23.00, dan Rabu 07.00 WIB. Satu kotak per minggu, jadi cukup ikut sekali. Selama waktu musim panas Amerika, semuanya satu jam lebih awal.", en: "Three times each Tuesday: 12 am, 8 am and 4 pm Pacific. You get one box a week, so joining once is enough." },
         { nama: { id: "Cuaca", en: "Weather" }, id: "Berganti tiap Rabu, dan tiap cuaca punya satu Need sendiri.", en: "Changes every Wednesday, and each weather has its own Need." },
       ],
