@@ -2,6 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, hadiahBerlevel, matiBersama, tungguRestart, giftCardRoblox } from "../src/sources/discord-resmi.mjs";
+import { kodeDariPengumuman } from "../src/discord-kode.mjs";
 import { mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -28,6 +29,10 @@ test("gift card Roblox di channel pengumuman bukan kode game (Fisch, 24 Des 2026
   assert.deepEqual(kodeDiscord(feed, { platform: "roblox", now: NOW, manual: [] }).aktif.get("fisch").map((k) => k.code), ["MerryChristmas"]);
   // Kode game yang kebetulan mirip tetap lolos: tanpa angka, huruf kecil, atau panjangnya lain.
   for (const k of ["RBXCHRISTMASGIFT", "RB100KLIKES", "RbJPUGQ9UWEQ3RQC", "RBJPUGQ9UWEQ3RQCX"]) assert.equal(giftCardRoblox(k), false, k);
+});
+
+test("'CODE RELEASES IN ONE MINUTE' cuma janji kode (TRENCH: DECAY, 22 Des 2026)", () => {
+  assert.deepEqual(kodeDariPengumuman("JOIN THE LIVESTREAM STAGE!\n\nCODE RELEASES IN ONE MINUTE", { asal: "TRENCH: DECAY #announcements" }).kode.map((k) => k.code), []);
 });
 
 test("'old codes expired' mematikan kode Discord game itu dari pengumuman sebelumnya", () => {
