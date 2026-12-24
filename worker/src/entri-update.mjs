@@ -9,7 +9,7 @@
 // Fakta dijaga `periksaEntri`: semua angka, istilah, dan nama berhuruf besar harus ada di teks aslinya.
 import { masukSetara, petunjukTersimpan } from "./biaya-ai.mjs";
 import { alasanTemuan, indeksPoin } from "./periksa-ai.mjs";
-import { ATURAN_BACA, JENIS, periksa, rata, sampaiKapan, sudahLewat } from "./update-resmi.mjs";
+import { ATURAN_BACA, JENIS, periksa, rata, ribuanId, sampaiKapan, sudahLewat } from "./update-resmi.mjs";
 
 export const BUTIR_MAKS = 8;
 const TERCATAT = 10, CONTOH = 2;
@@ -122,7 +122,8 @@ export function periksaEntri(e, teks, { kode = [], nama = "", konteks = "" } = {
   if (!c.ok) return c;
   const asing = namaAsing([judul.en, c.isi.isi.en, ...rincian.map((r) => r.en)].join("\n"), `${teks} ${konteks} ${nama}`);
   if (asing) return tolak(`nama "${asing}" tak ada di pengumuman`);
-  return { ok: true, isi: { ...c.isi, ...(rincian.length ? { rincian: { id: rincian.map((r) => r.id), en: rincian.map((r) => r.en) } } : {}), ...(e.besar && e.jenis !== "jadwal" ? { besar: true } : {}) } };
+  const inggris = [judul.en, c.isi.isi.en, ...rincian.map((r) => r.en)].join("\n");
+  return { ok: true, isi: { ...c.isi, ...(rincian.length ? { rincian: { id: rincian.map((r) => ribuanId(r.id, inggris)), en: rincian.map((r) => r.en) } } : {}), ...(e.besar && e.jenis !== "jadwal" ? { besar: true } : {}) } };
 }
 
 /**

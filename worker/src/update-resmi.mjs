@@ -151,6 +151,17 @@ export function angkaSah(teks, keluaran = []) {
 export const rata = (s) => String(s).toLowerCase().replace(/[’‘`"“”「」『』\[\]]|(?<!\p{L})'|'(?!\p{L})/gu, "").replace(/\s+/g, " ").trim();
 const bersih = (s) => String(s ?? "").replace(EMOJI, "").replace(/\s+/g, " ").trim();
 
+/**
+ * Pemisah ribuan ala Inggris jadi titik di teks Indonesia: "4,000 spin" → "4.000 spin" (24 Des 2026:
+ * empat entri tayang begitu, dan "4,200" di bahasa Indonesia terbaca 4,2). Cuma angka yang tertulis
+ * sama persis di versi Inggrisnya, jadi desimal koma Indonesia ("1,125 detik") tak tersentuh. Murni.
+ */
+const RIBUAN = /(?<![\d.,])[1-9]\d{0,2}(?:,\d{3})+(?:\.\d+)?(?![\d]|[.,]\d)/g;
+export function ribuanId(id, en) {
+  const inggris = new Set(String(en ?? "").match(RIBUAN) ?? []);
+  return String(id ?? "").replace(RIBUAN, (a) => (inggris.has(a) ? a.replace(/[.,]/g, (x) => (x === "," ? "." : ",")) : a));
+}
+
 // Waktu yang dihitung dari hari pengumumannya terbit: salah begitu ringkasannya dibaca besok
 // (Wuthering Waves "dirilis dalam 5 hari", 18 Des 2026). Lama waktu ("login 7 hari", "within
 // 7 days") bukan waktu relatif.
@@ -223,7 +234,9 @@ export function periksa(h, teks, { kode = [], konteks = "" } = {}) {
   // "Holy Flower Fairy Selection Pool" sempat jadi "Pool Pemilihan Holy Flower Fairy").
   const en = rata([x.judul.en, x.isi.en, ...poin.map((r) => r.en)].join(" \n ")), indo = rata([x.judul.id, x.isi.id, ...poin.map((r) => r.id)].join(" \n "));
   for (const i of h.istilah ?? []) if (/\s/.test(rata(i)) && en.includes(rata(i)) && !indo.includes(rata(i)) && !semuaKata(rata(i), indo)) return tolak(`istilah "${i}" diterjemahkan di versi Indonesia`);
-  return { ok: true, isi: x };
+  // Paling akhir, sesudah semua pagar: tulisan angkanya saja yang berubah, nilainya tidak.
+  const inggris = [x.judul.en, x.isi.en, ...poin.map((r) => r.en)].join("\n");
+  return { ok: true, isi: { judul: { ...x.judul, id: ribuanId(x.judul.id, inggris) }, isi: { ...x.isi, id: ribuanId(x.isi.id, inggris) } } };
 }
 
 /**
