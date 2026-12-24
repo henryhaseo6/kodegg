@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:51:42.356Z",
+ "updatedAt": "2026-12-24T14:07:39.501Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -399,6 +399,20 @@
   ],
   "anime-champions-x": [
    {
+    "id": "1585658304921955561",
+    "waktu": "2026-12-24T14:00:00.000Z",
+    "url": "https://www.roblox.com/events/2201719312776036978",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "Update 3 dijadwalkan hadir pada Christmas Eve",
+     "en": "Update 3 is set to arrive on Christmas Eve"
+    },
+    "isi": {
+     "id": "Pengumuman Update 3 memperkenalkan Golden Heir, serta menyebut champion baru, bossfight baru, dan konten besar baru.",
+     "en": "The Update 3 announcement introduces Golden Heir and mentions new champions, a new bossfight, and big new content."
+    }
+   },
+   {
     "id": "1583574574694938276",
     "waktu": "2026-12-18T20:00:00.000Z",
     "url": "https://www.roblox.com/events/6516253384157299362",
@@ -611,6 +625,21 @@
    }
   ],
   "ant-evolution": [
+   {
+    "id": "1585657163983424806",
+    "waktu": "2026-12-24T13:55:27.979Z",
+    "url": "https://www.roblox.com/events/4674762153841001122",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Admin Abuse Malam Natal dengan Santa Pack dan Krampus",
+     "en": "Christmas Eve Admin Abuse with Santa Pack and Krampus"
+    },
+    "isi": {
+     "id": "Dalam Admin Abuse di Malam Natal ini, Santa Pack dirilis secara live dan Krampus akan muncul.",
+     "en": "During this Christmas Eve Admin Abuse, the Santa Pack drops live and Krampus shows up."
+    }
+   },
    {
     "id": "1583845223564934944",
     "waktu": "2026-12-19T13:55:27.719Z",
@@ -2311,36 +2340,32 @@
   ],
   "fish-it": [
    {
-    "id": "1585552099301654609",
+    "id": "1585657619987697745",
     "waktu": "2026-12-24T06:45:33.895Z",
-    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585585541095886900",
+    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585548975753134183",
     "jenis": "update",
     "sampai": "2026-12-26",
     "judul": {
-     "id": "Aktivitas Natal 24 Desember",
-     "en": "Christmas activities on 24 December"
+     "id": "Aktivitas Natal dan Christmas Bundle",
+     "en": "Christmas activities and Christmas Bundle"
     },
     "isi": {
-     "id": "Christmas Bundle diperkuat dengan pet Baby Yeti, dan ada Jolly Mutation terbatas untuk ikan Mythic+ sampai 26 Desember 2026 pukul 08:00 UTC.",
-     "en": "The Christmas Bundle now includes the Baby Yeti pet, and a limited Jolly Mutation for Mythic+ fish runs until 26 December 2026 at 08:00 UTC."
+     "id": "Ada Christmas Admin Event, Christmas Card 2026, Jolly Mutation, dan Christmas Bundle yang di-buff dengan pet Baby Yeti.",
+     "en": "There is a Christmas Admin Event, the 2026 Christmas Card, the Jolly Mutation, and a buffed Christmas Bundle with a Baby Yeti pet."
     },
     "rincian": {
      "id": [
-      "Christmas Admin Event: 26 Desember 2026 pukul 02:00 UTC, peserta mendapat Christmas Spin gratis",
-      "2026 Christmas Card: item spesial dari dev dengan hadiah bonus, tersedia 25 Desember 2026 pukul 05:00 UTC sampai 26 Desember 2026 pukul 08:00 UTC",
-      "Christmas Bundle: ditambah pet Baby Yeti yang memancing untuk kamu, pembeli sebelumnya juga mendapatkannya",
-      "Baby Yeti untuk pembeli lama: pembeli awal Christmas Bundle bisa mendapatkannya dengan masuk ke private server baru",
-      "Jolly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 Desember 2026 pukul 17:00 UTC sampai 26 Desember 2026 pukul 08:00 UTC",
-      "Tampilan Jolly Mutation: ikan mendapat topi Santa dan warna merah muda atau merah",
-      "Quality of life: menu dialog NPC dan menu skin crate dibuat ulang"
+      "Christmas Admin Event: peserta mendapat Christmas Spin gratis, pada 26 December 2026 02:00 UTC",
+      "2026 Christmas Card: item spesial dari dev berisi hadiah bonus, login pada hari Natal, tersedia 25 December 2026 05:00 UTC sampai 26 December 2026 08:00 UTC",
+      "Christmas Bundle: kini berisi pet Baby Yeti yang memancing untukmu, pembeli sebelumnya juga mendapatkannya",
+      "Jolly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 December 2026 17:00 UTC sampai 26 December 2026 08:00 UTC",
+      "Perbaikan kenyamanan: menu dialog NPC dan menu skin crate dibuat ulang"
      ],
      "en": [
-      "Christmas Admin Event: 26 December 2026 at 02:00 UTC, attendees get a free Christmas Spin",
-      "2026 Christmas Card: a special item from the devs with bonus rewards, available 25 December 2026 at 05:00 UTC until 26 December 2026 at 08:00 UTC",
-      "Christmas Bundle: adds a Baby Yeti pet that fishes for you, and earlier buyers get it too",
-      "Baby Yeti for earlier buyers: OG buyers of the Christmas Bundle can get it by joining a new private server",
-      "Jolly Mutation: a limited mutation for Mythic+ fish, available 24 December 2026 at 17:00 UTC until 26 December 2026 at 08:00 UTC",
-      "Jolly Mutation look: fish get a Santa hat and a pink or red color scheme",
+      "Christmas Admin Event: attendees get a free Christmas Spin, on 26 December 2026 02:00 UTC",
+      "2026 Christmas Card: a special item from the devs with a bonus reward inside, log in on Christmas day, available 25 December 2026 05:00 UTC till 26 December 2026 08:00 UTC",
+      "Christmas Bundle: now includes a Baby Yeti pet that fishes for you, and previous buyers also receive it",
+      "Jolly Mutation: a limited mutation on Mythic+ fish, available 24 December 2026 17:00 UTC till 26 December 2026 08:00 UTC",
       "Quality of life: the NPC dialogue menu and the skin crate menu were remade"
      ]
     }
@@ -5629,6 +5654,22 @@
     }
    }
   ],
+  "subterra": [
+   {
+    "id": "1585658413768781357",
+    "waktu": "2026-12-24T14:00:25.951Z",
+    "url": "https://www.roblox.com/events/7054517302630417018",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 1.6.0: Holidays Event, Parties system, dan Server Events",
+     "en": "Update 1.6.0: Holidays Event, Parties system and Server Events"
+    },
+    "isi": {
+     "id": "Frosty kembali, dan event berhadiah dua lantern cosmetics serta hadiah lain. Parties system memungkinkan teleport ke teman, Server Events mengadu semua pemain demi medals, plus perbaikan bug.",
+     "en": "Frosty returns, and the event rewards two lantern cosmetics and more. The Parties system lets you teleport to friends, Server Events pit all players against each other for medals, and bugs are fixed."
+    }
+   }
+  ],
   "super-tag": [
    {
     "id": "1583438908149701834",
@@ -5803,6 +5844,23 @@
     }
    }
   ],
+  "the-morgue-shift": [
+   {
+    "id": "1585650820396053158",
+    "waktu": "2026-12-24T13:30:15.550Z",
+    "url": "https://www.roblox.com/events/7485098258170249872",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Christmas 2026: Santa berkunjung ke morgue",
+     "en": "Christmas 2026: Santa visits the morgue"
+    },
+    "isi": {
+     "id": "Bantu Santa memberikan hadiah kepada bodies dan entities di morgue. Ada UGC yang bisa dimenangkan dengan membantu Santa.",
+     "en": "Help Santa give gifts to the bodies and entities in the morgue. Helping Santa gives you the chance to win the UGC."
+    }
+   }
+  ],
   "the-portal": [
    {
     "id": "1582487617201524622",
@@ -5839,37 +5897,37 @@
    {
     "id": "1585642655856205946",
     "waktu": "2026-12-24T12:57:34.665Z",
-    "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585655260784099441",
-    "jenis": "update",
-    "sampai": "2026-12-24",
+    "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585656446597734613",
+    "jenis": "event",
+    "sampai": "2026-12-25",
     "judul": {
      "id": "Admin Abuse 24 Desember",
      "en": "Admin Abuse 24 December"
     },
     "isi": {
-     "id": "Admin abuse dimulai 24 Desember 2026 pukul 14:00 UTC dan berjalan satu jam penuh. Admin abuse berikutnya 25 Desember 2026 pukul 14:00 UTC.",
-     "en": "Admin abuse starts 24 December 2026 at 14:00 UTC and runs for a full hour. The next admin abuse is 25 December 2026 at 14:00 UTC."
+     "id": "Admin abuse dimulai 24 Desember 2026 pukul 14:00 UTC dan berjalan satu jam penuh, dengan achievements dan weekly quest baru. Admin abuse berikutnya 25 Desember 2026 pukul 14:00 UTC.",
+     "en": "Admin abuse starts on 24 December 2026 at 14:00 UTC and runs for a full hour, with new achievements and weekly quests. The next admin abuse is on 25 December 2026 at 14:00 UTC."
     },
     "rincian": {
      "id": [
       "Selama event: ada hadiah untuk semua yang bertahan sampai akhir, serta pass baru dan 2 limited pet yang drop",
+      "Achievements: 27 achievement di quest menu, makin sulit makin besar hadiahnya, dan sebagian besar yang sudah kamu lakukan ikut dihitung",
+      "Title: bisa didapat dari achievements dan tampil di atas kepala",
+      "Weekly quest: 6 quest mingguan dengan 6 gift yang dibuka setiap minggu",
       "Backpack: tampilannya lebih jelas",
       "Rare egg: bercahaya di pens",
       "Rare pet: membuka bars lebih cepat",
-      "Present shop: restock setiap hari",
-      "Pet: bisa diperkecil di settings",
-      "Trade: terbuka lebih cepat",
-      "Countdown: kalau tidak terlihat, masuk ulang ke game"
+      "Lain-lain: present shop restock setiap hari, pet bisa diperkecil di settings, trade terbuka lebih cepat"
      ],
      "en": [
       "During the event: gifts for everyone who stays till the end, plus a new pass and 2 limited pets that drop",
-      "Backpack: clearer",
+      "Achievements: 27 achievements in the quest menu, each one harder and paying more, and most of what you already did counts",
+      "Titles: earned from achievements and shown over your head",
+      "Weekly quests: 6 weekly quests with 6 gifts to unlock every week",
+      "Backpack: clearer look",
       "Rare eggs: glow in pens",
-      "Rare pets: open bars sooner",
-      "Present shop: restocks daily",
-      "Pets: can be shrunk in settings",
-      "Trades: open faster",
-      "Countdown: if you don't see it, rejoin"
+      "Rare pets: open bars faster",
+      "Other: present shop restocks every day, pets can be made smaller in settings, trade opens sooner"
      ]
     }
    },
@@ -7736,7 +7794,17 @@
   "1585648607753797643": "4fa9433a30b2",
   "1585653329407639765": "0e05c050104e",
   "1585655461045342341": "7577011843fd",
-  "1585655374755659848": "aeb0d628f514"
+  "1585655374755659848": "aeb0d628f514",
+  "1585652954587903383": "b1a66d83d5d1",
+  "1585650820396053158": "e16d5fcce584",
+  "1585658413768781357": "404be292ef7a",
+  "1585658304921955561": "6e17cb7b3bbe",
+  "1585657163983424806": "5c280e2c8e34",
+  "1585658503308042144": "88aaa1e5558b",
+  "1585657619987697745": "9f838c14c2f9",
+  "1585658431023680315": "6001b833e708",
+  "1585656579523477576": "a447ec7adf36",
+  "1585658251117072386": "b86158d79a9a"
  },
  "ditahan": []
 }

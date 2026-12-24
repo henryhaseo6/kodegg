@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:22:22.074Z",
+ "updatedAt": "2026-12-24T14:01:22.089Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,37 +27,17 @@
   "1583072703068373043": "1585583139722629142",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585643469064634481",
-  "1583710403215630387": "1585642655856205946",
-  "1583839939781599292": "1585464564647198910",
+  "1583710403215630387": "1585656579523477576",
+  "1583839939781599292": "1585657703882293350",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585648607753797643",
+  "1584114733475438642": "1585658251117072386",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585622669364039747",
   "1584636479571886150": "1585533062534664276",
   "1584951581517021235": "1585633607408680971",
-  "1585613661584494734": "1585638789114495019"
+  "1585613661584494734": "1585649486980718595"
  },
  "pesan": [
-  {
-   "id": "1582820594087497852",
-   "waktu": "2026-12-16T18:03:57.015000+00:00",
-   "jenis": "follow",
-   "game": "adoptme",
-   "platform": "roblox",
-   "server": "Adopt Me! #ag-announcements",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582821101271253229",
-   "waktu": "2026-12-16T18:05:57.937000+00:00",
-   "jenis": "follow",
-   "game": "adoptme",
-   "platform": "roblox",
-   "server": "Adopt Me! #content-creator-announcements",
-   "kandidat": [],
-   "kode": []
-  },
   {
    "id": "1582822413559668868",
    "waktu": "2026-12-16T18:11:10.811000+00:00",
@@ -12043,7 +12023,7 @@
    "kandidat": [
     {
      "kode": "ATRIBUTETOTHEWEST",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "@Enlisted Great news! I have seen your polls and have decided to release this update early, today <t:1798070400:f> ! This is so we can all enjoy Christmas and the holidays *(I need a break)*! I hope you join in! It is story rich and super fun! I have codes for the livestream, as ",
@@ -12979,7 +12959,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@everyone Servers have been restarted in preparation for some fun Christmas activities 🎅 <a:fish_dance:1474305440799264768> ## Christmas Admin Event - Attendees of the Admin Event will also receive a free Christmas Spin. **Event time:** <t:1798250400:R> on <t:1798250400:D> <t:17",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585552200271142965",
@@ -13120,7 +13101,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "OG buyers of the Christmas bundle can get Baby Yeti by joining a new private server",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585588347932250194",
@@ -13868,6 +13850,168 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136054288069935308> Snuggle up and keep the winter chill at bay. Turn up a brisk tune, and make this winter night your own. #NewFederation #C",
+   "ai": true
+  },
+  {
+   "id": "1585649459084263616",
+   "waktu": "2026-12-24T13:24:50.988000+00:00",
+   "jenis": "follow",
+   "game": "rivals",
+   "platform": "roblox",
+   "server": "Nosniy Games #updates",
+   "kandidat": []
+  },
+  {
+   "id": "1585649479363854389",
+   "waktu": "2026-12-24T13:24:55.823000+00:00",
+   "jenis": "follow",
+   "game": "rivals",
+   "platform": "roblox",
+   "server": "Nosniy Games #codes",
+   "kandidat": []
+  },
+  {
+   "id": "1585649486980718595",
+   "waktu": "2026-12-24T13:24:57.639000+00:00",
+   "jenis": "follow",
+   "game": "rivals",
+   "platform": "roblox",
+   "server": "Nosniy Games #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585653329407639765",
+   "waktu": "2026-12-24T13:37:57.693Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1585652758764068998",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1169151785728952&set=a.244977714813035&type=3 One song to set the holiday mood… what's your pick?🎶✨👇 ============================= 👉Join us on One song to set the holiday mood… what's your pick?🎶✨\ud83d",
+   "ai": true
+  },
+  {
+   "id": "1585655365452959857",
+   "waktu": "2026-12-24T13:47:54.221Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585655260784099441",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎄 ADMIN ABUSE UPDATE LOG 🎄 starts <t:1798120800:t> (<t:1798120800:R>), a full hour, and it's NOT like the last ones 👀 🤫 not telling you what happens, you gotta be there 🎁 stay till the end, there's gifts for everyone 🛒 a new pass and 2 limited pets drop during it also new",
+   "dihapus": true
+  },
+  {
+   "id": "1585655374755659848",
+   "waktu": "2026-12-24T13:48:21.394000+00:00",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585655260784099441",
+   "channelAsal": "Throw An Egg Into Space #「🆕」update-log",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# 🎄 ADMIN ABUSE UPDATE LOG 🎄 starts <t:1798120800:t> (<t:1798120800:R>), a full hour, and it's NOT like the last ones 👀 🤫 not telling you what happens, you gotta be there 🎁 stay till the end, there's gifts for everyone 🛒 a new pass and 2 limited pets drop during it also new"
+  },
+  {
+   "id": "1585655461045342341",
+   "waktu": "2026-12-24T13:48:10.247Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855180477374484/1585655328001884281",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone @here Please let us know what do you want for Christmas update in <#1585655002884735038> , thanks you.",
+   "ai": true
+  },
+  {
+   "id": "1585656509923066059",
+   "waktu": "2026-12-24T13:52:36.941Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585656446597734613",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🏆 ALSO NEW: ACHIEVEMENTS 🏆 🎯 27 achievements in the quest menu, each one gets harder and pays more 👑 earn titles that show over your head ✅ most of what you already did counts, so go claim yours now 📅 6 WEEKLY QUESTS too, with 6 gifts to unlock every week admin abuse <t:1798",
+   "dihapus": true
+  },
+  {
+   "id": "1585656579523477576",
+   "waktu": "2026-12-24T13:53:08.633000+00:00",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585656446597734613",
+   "channelAsal": "Throw An Egg Into Space #「🆕」update-log",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "🏆 ALSO NEW: ACHIEVEMENTS 🏆 🎯 27 achievements in the quest menu, each one gets harder and pays more 👑 earn titles that show over your head ✅ most of what you already did counts, so go claim yours now 📅 6 WEEKLY QUESTS too, with 6 gifts to unlock every week admin abuse <t:1798"
+  },
+  {
+   "id": "1585657619987697745",
+   "waktu": "2026-12-24T13:57:16.699000+00:00",
+   "game": "fish-it",
+   "platform": "roblox",
+   "server": "Fish It!",
+   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585548975753134183",
+   "channelAsal": "Fish It! #📢┃game-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@everyone Servers have been restarted in preparation for some fun Christmas activities 🎅 <a:fish_dance:1474305440799264768> ## Christmas Admin Event - Attendees of the Admin Event will also receive a free Christmas Spin. **Event time:** <t:1798250400:R> on <t:1798250400:D> <t:17"
+  },
+  {
+   "id": "1585657634940395607",
+   "waktu": "2026-12-24T13:57:20.264000+00:00",
+   "game": "fish-it",
+   "platform": "roblox",
+   "server": "Fish It!",
+   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585549342977036419",
+   "channelAsal": "Fish It! #📢┃game-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "<:BabyYeti:1585549321699336273>"
+  },
+  {
+   "id": "1585657703882293350",
+   "waktu": "2026-12-24T13:57:36.701000+00:00",
+   "game": "fish-it",
+   "platform": "roblox",
+   "server": "Fish It!",
+   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585585541095886900",
+   "channelAsal": "Fish It! #📢┃game-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "OG buyers of the Christmas bundle can get Baby Yeti by joining a new private server"
+  },
+  {
+   "id": "1585658251117072386",
+   "waktu": "2026-12-24T13:59:29.774Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1585658178144829440",
+   "channelAsal": "Throw An Egg Into Space #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space @everyoneJOIN NOW!!!!!! Throw An Egg Into Space Welcome to Throw An Egg Into Space! How to Play: 🥚 Throw your egg as high as you can 🎯 Tap the meter at the top for a PERFECT throw 🐣 Every egg lands and hatche",
    "ai": true
   }
  ]
