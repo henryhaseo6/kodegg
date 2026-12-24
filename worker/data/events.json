@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T05:01:38.549Z",
+  "updatedAt": "2026-12-24T06:01:38.488Z",
   "counts": {
-    "active": 59,
+    "active": 60,
     "archived": 200
   },
   "events": [
@@ -256,6 +256,33 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": "Notices",
+      "title": {
+        "en": "Astral Theater Vol. 4 Event Music OST Officially Released",
+        "id": "OST Musik Event \"Astral Theater Vol. 4\" Resmi Dirilis"
+      },
+      "subtitle": {
+        "en": "Astral Theater Vol. 4 Event Music OST Officially Released",
+        "id": "OST Musik Event \"Astral Theater Vol. 4\" Resmi Dirilis"
+      },
+      "desc": {
+        "en": "Hello, Trailblazers! Honkai: Star Rail's new event music album, Astral Theater Vol. 4, has officially launched! The album includes 31 original tracks created by the HOYO-MiX music team for Honkai: Star Rail. We welcome all Trailblazers to have a listen. Check it out",
+        "id": "Halo, Trailblazer: Album musik event baru \"Astral Theater Vol. 4\" dari \"Honkai: Star Rail\" sudah resmi dirilis! Di dalam album ini terdapat 31 soundtrack asli yang dibuat oleh tim musik HOYO-MiX untuk \"Honkai: Star Rail\". Kami mengundang semua Trailblazer untuk mendengar dan menikmatinya~ Dengarkan Lagu"
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/17/762dbfde3e7320815fe42ef885c37050_2259805432673322282_transformed.jpg",
+      "startsAt": "2026-12-24T06:00:00.000Z",
+      "endsAt": "2026-12-31T15:59:00.000Z",
+      "postedAt": "2026-12-24T06:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://hsr.hoyoverse.com/en/news"
     },
     {
       "game": "zzz",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T06:11:38.144Z",
+ "updatedAt": "2026-12-24T06:14:25.733Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2357,6 +2357,23 @@
     "isi": {
      "id": "Perbaikan sementara Champion Arena: setiap Squad harus berisi lima Nikkes sebelum formasi bisa disimpan, dan slot kosong diisi berurutan dari slot pertama saat battle dimulai. Masalah dekorasi profil saat TRACING THE STARS Special Sticker VI dipakai dengan Texture Quality Basic Quality juga sudah diperbaiki.",
      "en": "Temporary Champion Arena fix: each Squad must have five Nikkes before its formation can be saved, and empty slots are filled in order from the first slot when battle starts. The profile decoration issue with TRACING THE STARS Special Sticker VI under Basic Quality texture setting is also fixed."
+    }
+   }
+  ],
+  "grand-blue": [
+   {
+    "id": "1585537562871649347",
+    "waktu": "2026-12-24T06:00:12.852Z",
+    "url": "https://www.roblox.com/events/2045010122121544291",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "Event Christmas: 2x EXP dan tiga chest rain",
+     "en": "Christmas event: 2x EXP and three chest rains"
+    },
+    "isi": {
+     "id": "2x EXP, Skill EXP, dan Life Skill EXP aktif di semua server selama Christmas Sale. Tiga chest rain memberi pemain di dalam game 5 Fruit Chests, 25 Trait Rerolls, dan 5 Race Rerolls; bergabung terlambat hingga satu jam tetap dapat.",
+     "en": "2x EXP, Skill EXP and Life Skill EXP run in every server during the Christmas Sale. Three chest rains give players in game 5 Fruit Chests, 25 Trait Rerolls and 5 Race Rerolls; joining up to an hour late still counts."
     }
    }
   ],
@@ -7242,7 +7259,8 @@
   "1585514761792004107": "1ec963194a34",
   "1585516895807995929": "5c2b5cb8647b",
   "1585516772302397472": "4d7d3bf3bab4",
-  "1585538524495745119": "396fb30710c7"
+  "1585538524495745119": "396fb30710c7",
+  "1585537562871649347": "086d3b9d8829"
  },
  "ditahan": []
 }

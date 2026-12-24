@@ -4613,3 +4613,14 @@ Kode:
 - **RAINBOW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Hadiah hanya disebut umum sebagai 'free items' untuk seluruh kelompok kode, jadi kolom hadiah dikosongkan.
 
+## 2026-12-24 06:14 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Rogue Demon · 532 pemain · [deskripsi](https://www.roblox.com/games/9103898828/)
+Versi 2026-12-24 06:01 UTC · berubah +0/−1 baris
+  − `WINT3R`
+Kode:
+- **FREEMOVESETS** — ada di ARSIP (expired) di sumber → tidak tampil
+- **350KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Diambil dari 'RECENT CODES (PRESS P IN GAME)', yaitu kode terbaru yang masih berlaku. '360K LIKES FOR NEXT CODE' adalah target like, bukan kode. Tidak ada hadiah yang disebut.
+

@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-24T05:01:47.286Z",
+  "updatedAt": "2026-12-24T06:01:46.709Z",
   "counts": {
     "active": 110,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Astral Theater Vol. 4 Event Music OST Officially Released",
+        "id": "OST Musik Event \"Astral Theater Vol. 4\" Resmi Dirilis"
+      },
+      "excerpt": {
+        "en": "Hello, Trailblazers! Honkai: Star Rail's new event music album, Astral Theater Vol. 4, has officially launched! The album includes 31 original tracks created by the HOYO-MiX music ",
+        "id": "Halo, Trailblazer: Album musik event baru \"Astral Theater Vol. 4\" dari \"Honkai: Star Rail\" sudah resmi dirilis! Di dalam album ini terdapat 31 soundtrack asli yang dibuat oleh tim "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/77f14886557551e9a3061a4b820b43e7_8113025741550263571.jpg",
+      "url": "https://www.hoyolab.com/article/47928233",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T06:00:07.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -1108,22 +1124,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5903",
       "source": "Wuthering Waves",
       "publishedAt": "2026-12-14T02:46:11.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
-        "id": "\"Fantasi Kosmis Tanpa Nama\" | Trailblazer: Finality"
-      },
-      "excerpt": {
-        "en": "\"We chose our own destiny, not the other way around.\" A fateless one, a nameless land. A choice divides the path into light and shadow. Go against the river of time! The Trailblaze",
-        "id": "\"Kitalah yang memilih takdir, bukan takdir yang memilih kita.\" Seseorang tanpa takdir, negeri tanpa nama, pilihan membagi jalan menjadi cahaya dan bayangan. Berjalanlah melawan wak"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/a03ffa1a7f4208273ba4a2810f4e307f_5291231186965182766.png",
-      "url": "https://www.hoyolab.com/article/47767188",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-12T06:00:04.000Z"
     },
     {
       "game": "wuwa",
