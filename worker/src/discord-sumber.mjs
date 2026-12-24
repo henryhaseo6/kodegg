@@ -227,6 +227,10 @@ export const SERVER_RESMI = [
   // Kizuna (22 Des 2026): #announcements menaut place 79285429406839 dan grup 206710124 (Kizuna High), pemilik gamenya di Roblox, dan jam
   // semua updatenya cocok dengan event resminya. Undangannya alamat khusus server itu sendiri ("New vanity url", 31 Agu 2026).
   { guildId: "1534551286375120979", game: "kizuna", platform: "roblox", server: "Kizuna", invite: "https://discord.gg/kizunahigh" },
+  // Get A Grip (24 Des 2026): server studionya, Intermediate Studios, bernama sama dengan grup pemilik gamenya di Roblox (33026353).
+  // #announcements menaut place 76145207802145 dan grup itu, dan update 18 Des cocok dengan event resminya. Undangannya permanen,
+  // dicek lewat API undangan Discord. Servernya juga memuat game lain studio ini.
+  { guildId: "962331206509281310", game: "get-a-grip", platform: "roblox", server: "Intermediate Studios", invite: "https://discord.gg/bD63DgzQUx" },
   // Deceive (22 Des 2026): "This is the OFFICIAL Deceive community Discord Server!". Pengumumannya menyebut place 107432910600267 dan
   // romeupro2, pembuat gamenya di Roblox, dan kode BETA + DECEIVE di sana sama dengan di deskripsi resminya. Undangannya permanen,
   // dicek lewat API undangan Discord.
@@ -277,6 +281,9 @@ export const KANAL_ASAL = {
   "946719849361600562": { guildId: "946719263866101821", nama: "events" },
   "1464629301503594628": { guildId: "963760374543450182", nama: "game-updates" }, // Wuthering Waves
   "966212301747261452": { guildId: "963760374543450182", nama: "server-updates" },
+  "1564579651710619688": { guildId: "962331206509281310", nama: "codes" }, // Get A Grip
+  "1560314485917614150": { guildId: "962331206509281310", nama: "game-updates" },
+  "1092027939169763369": { guildId: "962331206509281310", nama: "announcements" },
   "1578183676036915230": { guildId: "1574625832016678944", nama: "codes" }, // Ability Craft
   "1578182828955541686": { guildId: "1574625832016678944", nama: "updates" },
   "1578182766548492461": { guildId: "1574625832016678944", nama: "game-announcements" },
