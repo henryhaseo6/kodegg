@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:06:52.010Z",
+ "updatedAt": "2026-12-24T01:11:40.069Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5691,6 +5691,32 @@
   ],
   "trench-decay": [
    {
+    "id": "1585464279006576644",
+    "waktu": "2026-12-24T01:08:38.344Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585464185586843712",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan Blurry cam dan Flesh Warden",
+     "en": "Blurry cam and Flesh Warden fixes"
+    },
+    "isi": {
+     "id": "Blurry cam dan Flesh Warden diperbaiki, The Heart di-nerf, dan Boss Blinded HP di-buff.",
+     "en": "Blurry cam and Flesh Warden are fixed, The Heart is nerfed, and Boss Blinded HP is buffed."
+    },
+    "rincian": {
+     "id": [
+      "Perbaikan: Blurry cam dan Flesh Warden",
+      "The Heart: Health di-nerf",
+      "Boss Blinded: HP di-buff"
+     ],
+     "en": [
+      "Fixes: Blurry cam and Flesh Warden",
+      "The Heart: Health nerfed",
+      "Boss Blinded: HP buffed"
+     ]
+    }
+   },
+   {
     "id": "1585446999619492736",
     "waktu": "2026-12-24T00:00:20.890Z",
     "url": "https://www.roblox.com/events/1660728735120360204",
@@ -7143,7 +7169,8 @@
   "1585439368259713392": "442d37d11fee",
   "1585439479958306326": "13d9b6ace5ff",
   "1585446999619492736": "4df671c9c6e0",
-  "1585454661463627896": "37e226bd96e5"
+  "1585454661463627896": "37e226bd96e5",
+  "1585464279006576644": "7ae116ee9452"
  },
  "ditahan": []
 }
