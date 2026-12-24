@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:21:38.732Z",
+ "updatedAt": "2026-12-24T02:42:13.299Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3859,33 +3859,37 @@
    {
     "id": "1584855977298231400",
     "waktu": "2026-12-22T08:48:41.788Z",
-    "url": "https://www.roblox.com/events/1616418928158966373",
+    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1585464884081197091",
     "jenis": "update",
-    "sampai": "2026-12-24",
+    "sampai": "2027-01-03",
     "judul": {
      "id": "Holiday Mega Update Pt. 2",
      "en": "Holiday Mega Update Pt. 2"
     },
     "isi": {
-     "id": "Raid baru THE NORTH POLE untuk 20 pemain dan satu set holiday gun baru di event shop. Raid dan event shop tersedia sampai 3 Januari.",
-     "en": "A new raid, THE NORTH POLE, for up to 20 players, and a new set of holiday guns in the event shop. The raid and the event shop are available until January 3."
+     "id": "Raid THE NORTH POLE untuk 20 pemain, 4 holiday gun baru, dan Astral Operators untuk upgrade Mythic. Raid dan event shop tersedia sampai 3 Januari.",
+     "en": "The THE NORTH POLE raid for up to 20 players, 4 more holiday guns, and Astral Operators to upgrade Mythics. The raid and event shop run until January 3."
     },
     "rincian": {
      "id": [
-      "THE NORTH POLE: raid baru untuk sampai 20 pemain, di Nightmare dan Extinction",
-      "Holiday gun: satu set holiday gun baru di event shop",
-      "Mythic Implants: Mythic Implant baru untuk operator",
-      "Golden Presents: tiap kemenangan raid bisa drop satu, dan kemenangan pertama di North Pole tiap hari pasti memberi satu",
-      "Golden Presents: dipakai untuk membeli holiday gun terkuat",
-      "Batas waktu: raid dan event shop tersedia sampai 3 Januari"
+      "THE NORTH POLE: raid baru untuk sampai 20 pemain, di NIGHTMARE dan EXTINCTION",
+      "SECRET SANTA: gun gratis untuk semua yang bermain sebelum 3 Januari",
+      "ASTRAL OPERATORS: upgrade MYTHICS dengan ability baru, tampilan baru, damage dan health lebih besar. Capai MASTERY 40, selesaikan 5 challenge, lalu tekan ASCEND di HQ",
+      "Operator Astral: PARADOX, RONIN, SLAMFIRE, BEHEMOTH, dan DYNAMO sudah ada, AEGIS menyusul",
+      "Holiday gun: GARLAND, HO HO HOWITZER, SUGARPLUM, dan SLEIGHRIDE",
+      "MYTHIC IMPLANTS: FRENZY dan FRACTURE baru, VOID HEART dan PHOENIX ditingkatkan",
+      "Zombie: 5 zombie baru di HARD ke atas, special lebih kuat di NIGHTMARE dan EXTINCTION",
+      "Balance: ARC COIL milik DYNAMO mengenai sampai 7 zombie (sebelumnya 10), FEARLESS menggantikan STOCKPILE dan mengurangi damage 20% selama 6s setelah E"
      ],
      "en": [
-      "THE NORTH POLE: a new raid for up to 20 players, on Nightmare and Extinction",
-      "Holiday guns: a whole set of new holiday guns in the event shop",
-      "Mythic Implants: new Mythic Implants for your operators",
-      "Golden Presents: every raid win can drop one, and your first North Pole win each day gives one for sure",
-      "Golden Presents: spend them on the strongest holiday guns",
-      "Time limit: the raid and the event shop are available until January 3"
+      "THE NORTH POLE: a new raid for up to 20 players, on NIGHTMARE and EXTINCTION",
+      "SECRET SANTA: a free gun for everyone who plays before January 3",
+      "ASTRAL OPERATORS: upgrade your MYTHICS with a new ability, new look, more damage and health. Reach MASTERY 40, beat 5 challenges, then press ASCEND at the HQ",
+      "Astral operators: PARADOX, RONIN, SLAMFIRE, BEHEMOTH and DYNAMO are available, AEGIS is coming",
+      "Holiday guns: GARLAND, HO HO HOWITZER, SUGARPLUM and SLEIGHRIDE",
+      "MYTHIC IMPLANTS: new FRENZY and FRACTURE, improved VOID HEART and PHOENIX",
+      "Zombies: 5 new zombies on HARD and up, with tougher specials on NIGHTMARE and EXTINCTION",
+      "Balance: DYNAMO's ARC COIL zaps up to 7 zombies (was 10), FEARLESS replaces STOCKPILE for 20% less damage for 6s after your E"
      ]
     },
     "besar": true
@@ -7202,7 +7206,14 @@
   "1585464279006576644": "7ae116ee9452",
   "1585477353214981002": "48017b907b78",
   "1585477196301986733": "6664169f6cba",
-  "1585481774274715825": "de23b3ebdab9"
+  "1585481774274715825": "de23b3ebdab9",
+  "1585487029242957845": "7b61d3c425b6",
+  "1585486710123397152": "d553cdbf56ba",
+  "1585486746014056581": "b9e0605a8fff",
+  "1585486975312466042": "83083964425d",
+  "1585487109274206381": "0a7bef8dda21",
+  "1585487393249820755": "6a4d5b5b4884",
+  "1585487478259978311": "fa1e69fa5f4e"
  },
  "ditahan": []
 }
