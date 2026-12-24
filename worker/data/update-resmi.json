@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:41:46.006Z",
+ "updatedAt": "2026-12-24T17:52:34.246Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3803,38 +3803,6 @@
       "Regions: only available in regions where the collab is live"
      ]
     }
-   },
-   {
-    "id": "1585707197805891725",
-    "waktu": "2026-12-24T16:30:05.815Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585696078047740014",
-    "jenis": "update",
-    "sampai": "2027-01-06",
-    "judul": {
-     "id": "Bang Bang Mode",
-     "en": "Bang Bang Mode"
-    },
-    "isi": {
-     "id": "Bang Bang Mode, mode 5v5 baru, sudah dibuka sejak 24 Desember. Skill Draft dan Overdrive bergantian tiap minggu, dan Bang Bang Mode Challenge berlangsung sampai 6 Januari.",
-     "en": "Bang Bang Mode, a new 5v5 mode, has been open since 24 December. Skill Draft and Overdrive alternate weekly, and the Bang Bang Mode Challenge runs until 6 January."
-    },
-    "rincian": {
-     "id": [
-      "Aturan: Skill Draft dan Overdrive bergantian tiap minggu; Overdrive berisi cooldown yang jauh lebih pendek",
-      "Hero: bisa dipilih tanpa batasan role",
-      "Gold: didapat lebih cepat",
-      "Final: Base berubah menjadi Golem untuk pertarungan akhir",
-      "Challenge: selesaikan task Bang Bang Mode, 24 Desember sampai 6 Januari, untuk hadiah dan Friend Coins yang bisa ditukar dengan skin tertentu"
-     ],
-     "en": [
-      "Rules: Skill Draft and Overdrive alternate weekly; Overdrive has much shorter cooldowns",
-      "Heroes: can be picked without role restrictions",
-      "Gold: earned faster",
-      "Finale: Bases turn into Golems for the final showdown",
-      "Challenge: complete Bang Bang Mode tasks from 24 December to 6 January for rewards and Friend Coins, which can be redeemed for an eligible skin"
-     ]
-    },
-    "besar": true
    }
   ],
   "monster-forest": [
@@ -4042,6 +4010,31 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1585715567904428092",
+    "waktu": "2026-12-24T17:47:22.588Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585715526083153932",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Christmas sampai 31 Desember 2026",
+     "en": "Christmas until 31 December 2026"
+    },
+    "isi": {
+     "id": "Event Natal berjalan sampai 31 Desember 2026 pukul 13:00 UTC, dengan kepingan salju, surat hadiah untuk semua pemain, dan hoki x3 sepanjang 25 Desember.",
+     "en": "The Christmas event runs until 31 December 2026 13:00 UTC, with snowflakes, a mail gift for every player and x3 luck all day on 25 December."
+    },
+    "rincian": {
+     "id": [
+      "Hoki: x3 sepanjang 25 Desember, x5 dengan pass",
+      "Lainnya: muatan kendaraan lebih banyak, Rebirth 6 sampai 10, motif dinding dan lantai baru, dan bisa pikul 2 ikan besar"
+     ],
+     "en": [
+      "Luck: x3 all day on 25 December, x5 with the pass",
+      "Also: vehicles carry more, Rebirth 6 to 10, new walls and floors, and you can carry 2 big fish"
+     ]
+    }
+   },
    {
     "id": "1585584531400822866",
     "waktu": "2026-12-24T09:05:21.291Z",
@@ -8258,7 +8251,12 @@
   "1585713229978406983": "aa9ebe23fa0d",
   "1585713268289175655": "4d26b8ce80cc",
   "1585713790522228819": "7c11e194b7ec",
-  "1585711480215572522": "70cde37ba684"
+  "1585711480215572522": "70cde37ba684",
+  "1585714640749469707": "1886c858677b",
+  "1585714776187740312": "4c0170af4c36",
+  "1585714676271030438": "a4dd2c42eb16",
+  "1585714709146112142": "d6a4efe30f6c",
+  "1585715567904428092": "d6314ccc71c0"
  },
  "ditahan": []
 }
