@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:51:40.049Z",
+ "updatedAt": "2026-12-24T19:06:03.950Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1203,6 +1203,23 @@
     "isi": {
      "id": "Update baru ini menghadirkan gerakan baru, cutscene baru, dan lainnya, dengan perubahan QOL.",
      "en": "This new update brings new moves, cutscenes, and more, with QOL changes."
+    }
+   }
+  ],
+  "bubble-gum-simulator-infinity": [
+   {
+    "id": "1585733906567884077",
+    "waktu": "2026-12-24T19:00:24.837Z",
+    "url": "https://www.roblox.com/events/6978297127489372734",
+    "jenis": "update",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Christmas Eve Update: Christmas Island Wonderland dan 2 Egg baru",
+     "en": "Christmas Eve Update: Christmas Island Wonderland and 2 new Eggs"
+    },
+    "isi": {
+     "id": "Ada Christmas Island Wonderland Mini Area, Nice List & Naughty List Egg yang berganti tiap 2 jam, Wreath Wheel Spin, dan Secret Santa Egg. 2x Milestone Progress aktif 24 Desember - 27 Desember.",
+     "en": "Adds the Christmas Island Wonderland Mini Area, Nice List & Naughty List Eggs that change every 2 hours, Wreath Wheel Spin and Secret Santa Egg. 2x Milestone Progress runs 24 December - 27 December."
     }
    }
   ],
@@ -3485,6 +3502,22 @@
     }
    }
   ],
+  "knife-vs-gun-duels": [
+   {
+    "id": "1585734031281126339",
+    "waktu": "2026-12-24T19:00:54.571Z",
+    "url": "https://www.roblox.com/events/5407840639859688016",
+    "jenis": "update",
+    "judul": {
+     "id": "Divine rarity, bundle, dan gamemode baru",
+     "en": "New Divine rarity, bundles and gamemodes"
+    },
+    "isi": {
+     "id": "Pemain mendapat tingkat rarity Divine, sejumlah bundle dan gamemode tambahan, serta perbaikan bug.",
+     "en": "Players get the Divine rarity tier, additional bundles and gamemodes, plus bug fixes."
+    }
+   }
+  ],
   "last-letter": [
    {
     "id": "1583982291821900642",
@@ -3847,33 +3880,6 @@
       "Draw: the first 1X Draw each day using Diamonds is 50% off, and the first 10X Draw is 30% off",
       "Guarantee: your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS",
       "Shell Coins: earned in the event and exchanged for collab-exclusive items",
-      "Regions: only available in regions where the collab is live"
-     ]
-    }
-   },
-   {
-    "id": "1585707375770206218",
-    "waktu": "2026-12-24T17:00:07.854Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585703636346998904",
-    "jenis": "event",
-    "sampai": "2026-12-30",
-    "judul": {
-     "id": "Battle Privileges",
-     "en": "Battle Privileges"
-    },
-    "isi": {
-     "id": "Event Battle Privileges berlangsung 24 sampai 30 Desember dengan bonus naik rank. All Heroes Free Trial dan 100 Skins Free Trial juga tersedia.",
-     "en": "The Battle Privileges event runs from 24 to 30 December with rank-up bonuses. All Heroes Free Trial and 100 Skins Free Trial are also available."
-    },
-    "rincian": {
-     "id": [
-      "Bonus rank: Star Protection, Double Star-Raising Points, dan Double Protection Points",
-      "Trial: All Heroes Free Trial dan 100 Skins Free Trial",
-      "Wilayah: hanya tersedia di wilayah yang dapat kolaborasinya"
-     ],
-     "en": [
-      "Rank bonuses: Star Protection, Double Star-Raising Points, and Double Protection Points",
-      "Trials: All Heroes Free Trial and 100 Skins Free Trial",
       "Regions: only available in regions where the collab is live"
      ]
     }
@@ -8359,7 +8365,11 @@
   "1585718880729860618": "2474c61f95da",
   "1585724432314532031": "77b4f1c9fe01",
   "1585724607242178641": "205ca5ffefc5",
-  "1585729173610041528": "95b82da58ef0"
+  "1585729173610041528": "95b82da58ef0",
+  "1585734041880896824": "0f95030910bd",
+  "1585733993280766976": "e3c15a19529b",
+  "1585734031281126339": "9c25f137471a",
+  "1585733906567884077": "4b720db18a80"
  },
  "ditahan": []
 }

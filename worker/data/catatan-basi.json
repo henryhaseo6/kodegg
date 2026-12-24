@@ -1,41 +1,8 @@
 {
- "updatedAt": "2026-12-24T18:26:01.336Z",
+ "updatedAt": "2026-12-24T19:06:03.958Z",
  "v": 1,
  "versi": 1,
- "temuan": [
-  {
-   "id": "1585709077093286050",
-   "game": "shinobi-origins",
-   "waktu": "2026-12-24T17:20:55.043Z",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1585708867436806225",
-   "poin": [
-    {
-     "no": "mendatang1",
-     "bagian": "Yang akan datang",
-     "teks": "Christmas Update, 25 Desember 05.00 WIB — Halaman event resminya menyebut event Natal, boss baru, dan item eksklusif.",
-     "jenis": "berubah",
-     "kutipan": "CHRISTMAS UPDATE DROPS IN: 24 December 2026 23:00 UTC",
-     "alasan": "Catatan tulis Christmas Update 25 Desember 05.00 WIB, tapi pengumuman ini 24 Desember 23:00 UTC, setara 25 Desember 06.00 WIB."
-    }
-   ]
-  },
-  {
-   "id": "1585715567904428092",
-   "game": "native-southerner",
-   "waktu": "2026-12-24T17:47:22.588Z",
-   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585715526083153932",
-   "poin": [
-    {
-     "no": "mendatang4",
-     "bagian": "Yang akan datang",
-     "teks": "Buka Kotak Santa sebelum 26 Desember, 20:00 WIB — Kotak Santa sudah tidak dibagikan lagi. Kalau masih punya, buka di area pohon Natal sebelum waktunya habis.",
-     "jenis": "berubah",
-     "kutipan": "Kotak merah Santa (gratis): 24 December 2026 23:00 UTC.",
-     "alasan": "Catatan memberi batas buka Kotak Santa 26 Desember pukul 20:00 WIB, sedangkan pesan ini menetapkan batas kotak merah Santa gratis 24 Desember 23:00 UTC."
-    }
-   ]
-  }
- ],
+ "temuan": [],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -366,6 +333,11 @@
   "1585711480215572522": "70cde37ba684",
   "1585709832617328750": "23eabcf68740",
   "1585715567904428092": "d6314ccc71c0",
-  "1585719276927586384": "c493d9b1d13c"
+  "1585719276927586384": "c493d9b1d13c",
+  "1585724432314532031": "77b4f1c9fe01",
+  "1585724607242178641": "205ca5ffefc5",
+  "1585729173610041528": "95b82da58ef0",
+  "1585723705529471009": "cc889ac2d0ba",
+  "1585723840666013737": "8ce655a13584"
  }
 }

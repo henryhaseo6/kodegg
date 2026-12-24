@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:11:10.863Z",
+ "updatedAt": "2026-12-24T18:52:14.498Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,96 +31,15 @@
   "1583710403215630387": "1585656579523477576",
   "1583839939781599292": "1585670929055482120",
   "1584088213268594859": "1585678023129170021",
-  "1584114733475438642": "1585719276927586384",
+  "1584114733475438642": "1585729173610041528",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585684666218717239",
-  "1584636479571886150": "1585719180521377883",
+  "1584636479571886150": "1585731777572507773",
   "1584951581517021235": "1585633607408680971",
   "1585613661584494734": "1585708560719810591",
   "1585708586577952921": "1585714435690078341"
  },
  "pesan": [
-  {
-   "id": "1583072751613378674",
-   "waktu": "2026-12-17T10:45:56.054000+00:00",
-   "jenis": "follow",
-   "game": "sdsgc",
-   "platform": "mobile",
-   "server": "<The Seven Deadly Sins:Grand Cross> Official #🎁イベント",
-   "kandidat": []
-  },
-  {
-   "id": "1583072847239184498",
-   "waktu": "2026-12-17T10:46:18.853000+00:00",
-   "jenis": "follow",
-   "game": "sdsgc",
-   "platform": "mobile",
-   "server": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
-   "kandidat": []
-  },
-  {
-   "id": "1583072988188905504",
-   "waktu": "2026-12-17T10:46:52.458000+00:00",
-   "jenis": "follow",
-   "game": "sdsgc",
-   "platform": "mobile",
-   "server": "<The Seven Deadly Sins:Grand Cross> Official #🎁이벤트_안내",
-   "kandidat": []
-  },
-  {
-   "id": "1583073022913413165",
-   "waktu": "2026-12-17T10:47:00.737000+00:00",
-   "jenis": "follow",
-   "game": "sdsgc",
-   "platform": "mobile",
-   "server": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
-   "kandidat": []
-  },
-  {
-   "id": "1583074417993457877",
-   "waktu": "2026-12-17T10:52:33.350000+00:00",
-   "jenis": "follow",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff #🔔｜announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1583075192845115555",
-   "waktu": "2026-12-17T10:55:38.089000+00:00",
-   "jenis": "follow",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff #🎁｜gift-code",
-   "kandidat": []
-  },
-  {
-   "id": "1583076948618252422",
-   "waktu": "2026-12-17T11:02:36.698000+00:00",
-   "jenis": "follow",
-   "game": "gtales",
-   "platform": "mobile",
-   "server": "Guardian Tales Official #news",
-   "kandidat": []
-  },
-  {
-   "id": "1583077367851655360",
-   "waktu": "2026-12-17T11:04:16.651000+00:00",
-   "jenis": "follow",
-   "game": "tot",
-   "platform": "mobile",
-   "server": "Tears of Themis Official Server #twitter-アナウンスメント",
-   "kandidat": []
-  },
-  {
-   "id": "1583077389393461429",
-   "waktu": "2026-12-17T11:04:21.787000+00:00",
-   "jenis": "follow",
-   "game": "tot",
-   "platform": "mobile",
-   "server": "Tears of Themis Official Server #twitter-announcements",
-   "kandidat": []
-  },
   {
    "id": "1583078021307433163",
    "waktu": "2026-12-17T11:06:52.447000+00:00",
@@ -8040,7 +7959,13 @@
    "server": "Ascendia Online",
    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584924460077809819",
    "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
+   "kode": [
+    {
+     "code": "KANESRIGHTABTDATDOE",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -8216,7 +8141,13 @@
    "server": "Ascendia Online",
    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584925772227809373",
    "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
+   "kode": [
+    {
+     "code": "ANUBISFIX",
+     "reward": "5 race spins + 5 lineage spins + 1 blessing spin",
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -8665,6 +8596,11 @@
      "reward": "5 Race & 5 Lineage Spins",
      "endsAt": null,
      "permanen": true
+    },
+    {
+     "code": "FADE",
+     "reward": "3x Drop Rate (1 Hour)",
+     "endsAt": null
     }
    ],
    "bahasa": "pt",
@@ -8939,6 +8875,11 @@
    "url": "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
    "channelAsal": "AFK Arena #gift-code",
    "kode": [
+    {
+     "code": "goafkxdanmachi",
+     "reward": null,
+     "endsAt": null
+    },
     {
      "code": "afkxdanmachigo",
      "reward": null,
@@ -11078,6 +11019,11 @@
      "code": "UPDATE6",
      "reward": "x2 Dungeon Drops (2h45)",
      "endsAt": "2026-12-30T12:55:58.474Z"
+    },
+    {
+     "code": "Richy",
+     "reward": "x2 Cash (1h30)",
+     "endsAt": "2026-12-30T12:55:58.474Z"
     }
    ],
    "kanal": "1584114733475438642",
@@ -11246,7 +11192,13 @@
    "server": "Blade Odyssey",
    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
    "channelAsal": "Blade Odyssey #updates",
-   "kode": [],
+   "kode": [
+    {
+     "code": "Christmas 2026",
+     "reward": "Christmas Hat + an exclusive title",
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -11285,7 +11237,13 @@
    "server": "Blade Odyssey",
    "url": "https://discord.com/channels/1526292902312022036/1568661737740304456/1585312036609589300",
    "channelAsal": "Blade Odyssey #codes",
-   "kode": [],
+   "kode": [
+    {
+     "code": "Christmas 2026",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -11760,6 +11718,11 @@
     {
      "code": "60KLIKES",
      "reward": "Reset status and skill tree",
+     "endsAt": "2026-12-24T21:20:05.998Z"
+    },
+    {
+     "code": "80KDC",
+     "reward": null,
      "endsAt": "2026-12-24T21:20:05.998Z"
     }
    ],
@@ -14086,7 +14049,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Friend Fest Event Guide #3 is here! Last chance to claim bonuses! A new event is coming: From 12/24 to 12/30, join [Battle Privileges] for rank-up bonuses like Star Protection, Double Star-Raising Points, and Double Protection Points. Enjoy All Heroes Free Trial and 100 Skins Fre",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585707499137405038",
@@ -14101,7 +14065,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "We agreed to team up. Why are you stealing my crops?! 🌱 This Friend Fest, head to [Farm Pals] to plant crops, harvest them, and visit your friends' farms. You can help fertilize their crops, but don't get caught stealing them! Get collab rewards like the Avatar: The Last Airbend",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585708505841803278",
@@ -14373,22 +14338,14 @@
    "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585714343029252320",
    "channelAsal": "Fisch #announcements",
    "kode": [],
+   "bukanKode": [
+    "RBJPUGQ9UWEQ3RQC",
+    "RBTS5UKUM4ZK7D26"
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "RBJPUGQ9UWEQ3RQC RBTS5UKUM4ZK7D26 TWO MORE ONES THAT I DIDNT REALIZE I HAD OK BYE UNTIL TMRW I LOVE YALLL !!!!!!!!!!! MERRY FISCHMAS AND HAPPY SANTA WISHES!",
-   "ragu": [
-    {
-     "code": "RBJPUGQ9UWEQ3RQC",
-     "beda": true,
-     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
-    },
-    {
-     "code": "RBTS5UKUM4ZK7D26",
-     "beda": true,
-     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
-    }
-   ],
+   "cuplikan": "TWO MORE ONES THAT I DIDNT REALIZE I HAD OK BYE UNTIL TMRW I LOVE YALLL !!!!!!!!!!! MERRY FISCHMAS AND HAPPY SANTA WISHES!",
    "ai": true
   },
   {
@@ -14512,6 +14469,141 @@
    "kandidat": [],
    "cuplikan": "MLBB × SpongeBob SquarePants collab items are making a LIMITED-TIME RETURN! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and",
    "ai": true
+  },
+  {
+   "id": "1585723705529471009",
+   "waktu": "2026-12-24T18:19:29.379Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1585723607630221376",
+   "channelAsal": "SUPES #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ok finishing up last heist",
+   "ai": true
+  },
+  {
+   "id": "1585723740782854165",
+   "waktu": "2026-12-24T18:19:34.428Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1585723628807389236",
+   "channelAsal": "SUPES #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "just polishing it",
+   "ai": true
+  },
+  {
+   "id": "1585723840666013737",
+   "waktu": "2026-12-24T18:20:06.028Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1585723761347526760",
+   "channelAsal": "SUPES #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "i'll announce when update is ready n hope it not too unbalanced or bgugy np",
+   "ai": true
+  },
+  {
+   "id": "1585724432314532031",
+   "waktu": "2026-12-24T18:21:11.720Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1585724036879745138",
+   "channelAsal": "Deceive #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🎉 **GIVEAWAY** 🎉 <:small_star:1302852023741583390> Prize: **1k robux** <:small_star:1302852023741583390> Ends At: <t:1798208471:R> <t:1798208471:d> <t:1798208471:T> <:small_star:1302852023741583390> Hosted By: <@1466120457009758425> <:small_star:1302852023741583390> Winners: **",
+   "ai": true
+  },
+  {
+   "id": "1585724485632262185",
+   "waktu": "2026-12-24T18:21:54.153Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1585724214856650925",
+   "channelAsal": "Deceive #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone Christmas Giveaway",
+   "ai": true
+  },
+  {
+   "id": "1585724607242178641",
+   "waktu": "2026-12-24T18:23:15.298Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1585724555203448945",
+   "channelAsal": "Deceive #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🎉 people have to react to this with this emoji 🎉",
+   "ai": true
+  },
+  {
+   "id": "1585729173610041528",
+   "waktu": "2026-12-24T18:38:31.194Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1585728396749709383",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "ADVENT25",
+     "reward": "30 Mins cash",
+     "endsAt": "2026-12-30T18:30:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "New code **ADVENT25** - 30 Mins cash | expire on: <t:1798655400:s> @everyone",
+   "ai": true
+  },
+  {
+   "id": "1585731704658722857",
+   "waktu": "2026-12-24T18:51:39.861000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585707402567749855",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "We agreed to team up. Why are you stealing my crops?! 🌱 This Friend Fest, head to [Farm Pals] to plant crops, harvest them, and visit your friends' farms. You can help fertilize their crops, but don't get caught stealing them! Get collab rewards like the Avatar: The Last Airbend"
+  },
+  {
+   "id": "1585731777572507773",
+   "waktu": "2026-12-24T18:51:57.245000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585703636346998904",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Friend Fest Event Guide #3 is here! Last chance to claim bonuses! A new event is coming: From 12/24 to 12/30, join [Battle Privileges] for rank-up bonuses like Star Protection, Double Star-Raising Points, and Double Protection Points. Enjoy All Heroes Free Trial and 100 Skins Fre"
   }
  ]
 }

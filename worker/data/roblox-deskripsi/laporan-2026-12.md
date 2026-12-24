@@ -4972,3 +4972,18 @@ Kode:
 - BARU · **WORLD14** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - BARU · **WORLD15** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-24 19:05 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Bubble Gum Simulator INFINITY · 8244 pemain · [deskripsi](https://www.roblox.com/games/85896571713843/)
+Versi 2026-12-24 18:52 UTC · berubah +7/−0 baris
+  + `🎅 New Christmas Island Wonderland Mini Area!`
+  + `🏆 2x Milestone Progress is enabled from December 24th - December 27th!`
+  + `🥚 2 New Eggs! The Nice List & Naughty List Egg! The Eggs change every 2 hours!`
+  + `🏆 Naughty & Nice Egg Leaderboard! Get Coal & Stockings to boost each egg!`
+  + `🎄 Wreath Wheel Spin! Get Wreath Spin Tokens from the Christmas Wonderland area!`
+  + `🔔 Holiday Bell Shop + Reward Track!`
+  + `💎 New Secret Santa Egg + Christmas Giftbox Item in the Omega`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak mengumumkan kode redeem yang bisa diketik; hanya ada event dan hadiah dalam game.
+
