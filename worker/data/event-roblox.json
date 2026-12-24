@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:07:05.610Z",
+ "updatedAt": "2026-12-24T12:15:58.830Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -138,6 +138,12 @@
     "judul": "CHRISTMAS ADMIN ABUSE",
     "mulai": "2026-12-24T13:00:20.840Z",
     "akhir": "2026-12-24T14:00:20.840Z"
+   },
+   {
+    "id": "6651740032059179626",
+    "judul": "ADMIN ABUSE",
+    "mulai": "2026-12-26T13:00:20.840Z",
+    "akhir": "2026-12-31T17:00:20.840Z"
    }
   ],
   "1-kitten-keyboard-escape": [
@@ -152,14 +158,6 @@
     "judul": "ADMIN ABUSE 22",
     "mulai": "2027-01-02T20:30:00.000Z",
     "akhir": "2027-01-09T20:30:00.000Z"
-   }
-  ],
-  "1-loot-to-forge": [
-   {
-    "id": "1907523143902298761",
-    "judul": "MERRY CHRISTMAS!",
-    "mulai": "2026-12-24T11:20:27.595Z",
-    "akhir": "2027-01-03T07:20:27.595Z"
    }
   ],
   "1-luffy-evolution": [
@@ -518,14 +516,6 @@
     "judul": "GUILD REWORK!",
     "mulai": "2026-12-26T16:00:55.602Z",
     "akhir": "2026-12-27T17:00:55.602Z"
-   }
-  ],
-  "anime-reborn": [
-   {
-    "id": "3394435296872497802",
-    "judul": "TYBW Update",
-    "mulai": "2026-12-24T12:00:01.875Z",
-    "akhir": "2026-12-24T13:00:01.875Z"
    }
   ],
   "animon": [
@@ -1066,6 +1056,12 @@
     "judul": "CHRISTMAS UPDATE 2",
     "mulai": "2026-12-24T15:00:54.473Z",
     "akhir": "2027-01-01T10:00:54.473Z"
+   },
+   {
+    "id": "487808735052432041",
+    "judul": "CHRISTMAS UPDATE 3",
+    "mulai": "2026-12-31T15:00:30.958Z",
+    "akhir": "2027-01-08T10:00:30.958Z"
    }
   ],
   "car-soccer": [
@@ -1918,7 +1914,7 @@
    {
     "id": "6345382064686236281",
     "judul": "SECRET UPDATE",
-    "mulai": "2026-12-24T15:00:44.931Z",
+    "mulai": "2026-12-25T15:00:44.931Z",
     "akhir": "2027-01-04T12:15:44.931Z"
    }
   ],
@@ -2028,6 +2024,14 @@
     "judul": "CHRISTMAS PART 4",
     "mulai": "2026-12-26T21:30:30.049Z",
     "akhir": "2027-01-02T21:00:30.049Z"
+   }
+  ],
+  "half-punch": [
+   {
+    "id": "8196973947185660483",
+    "judul": "NEW MAP + SECRET EVENT",
+    "mulai": "2026-12-26T19:00:29.633Z",
+    "akhir": "2026-12-29T19:00:29.633Z"
    }
   ],
   "highway-legends": [
@@ -2382,6 +2386,12 @@
     "judul": "CHRISTMAS SEASON!",
     "mulai": "2026-12-24T13:00:11.284Z",
     "akhir": "2026-12-27T15:00:11.284Z"
+   },
+   {
+    "id": "6416431963990786703",
+    "judul": "BEST ADMIN ABUSE",
+    "mulai": "2026-12-26T15:00:20.273Z",
+    "akhir": "2026-12-26T17:00:20.273Z"
    }
   ],
   "midnight-chasers-highway-racing": [
@@ -2482,6 +2492,14 @@
     "judul": "FREE GIFTS",
     "mulai": "2026-12-25T21:00:07.260Z",
     "akhir": "2026-12-31T22:00:07.260Z"
+   }
+  ],
+  "murder-infinite": [
+   {
+    "id": "2999118412009046617",
+    "judul": "Winter Event Part 2",
+    "mulai": "2026-12-24T15:00:14.181Z",
+    "akhir": "2026-12-31T05:00:14.181Z"
    }
   ],
   "murderers-vs-sheriffs": [
@@ -3026,6 +3044,12 @@
     "judul": "Free Crates + 2X Stamps",
     "mulai": "2026-12-25T14:00:51.571Z",
     "akhir": "2026-12-28T14:00:51.571Z"
+   },
+   {
+    "id": "8899582766444839580",
+    "judul": "NYE CELEBRATION!",
+    "mulai": "2026-12-31T22:00:42.526Z",
+    "akhir": "2027-01-07T22:00:42.526Z"
    }
   ],
   "roanoke-va": [
@@ -3138,6 +3162,14 @@
     "judul": "NEXT UPDATE!",
     "mulai": "2026-12-26T18:00:22.394Z",
     "akhir": "2026-12-31T02:00:22.394Z"
+   }
+  ],
+  "run-a-sari-sari-store": [
+   {
+    "id": "3870535957465924236",
+    "judul": "Christmas Fireworks Show",
+    "mulai": "2026-12-24T15:50:46.201Z",
+    "akhir": "2026-12-24T16:30:46.201Z"
    }
   ],
   "runaways": [
@@ -3282,12 +3314,6 @@
   ],
   "skibidi-toilet-battle-boom": [
    {
-    "id": "7022551366532989559",
-    "judul": "Christmas Event",
-    "mulai": "2026-12-24T11:30:21.934Z",
-    "akhir": "2027-01-07T10:00:21.934Z"
-   },
-   {
     "id": "3621847526289834644",
     "judul": "Event",
     "mulai": "2027-01-07T10:00:21.934Z",
@@ -3382,7 +3408,7 @@
    {
     "id": "7136746006290498303",
     "judul": "Xmas EVENT P2!",
-    "mulai": "2026-12-24T13:00:35.461Z",
+    "mulai": "2026-12-24T14:30:35.461Z",
     "akhir": "2027-01-07T15:55:35.461Z"
    }
   ],

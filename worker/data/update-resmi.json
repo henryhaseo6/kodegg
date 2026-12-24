@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:11:47.355Z",
+ "updatedAt": "2026-12-24T12:15:58.827Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -574,6 +574,22 @@
     "isi": {
      "id": "Ada skin Natal dan Krampus Raid baru, quest harian dengan Frost Crystals, Ranked Arena baru dengan hadiah eksklusif, serta pet musim dingin dan Pet Charms baru.",
      "en": "New Christmas skins and a Krampus Raid, daily quests with Frost Crystals, a new Ranked Arena with exclusive rewards, winter pets and new Pet Charms."
+    }
+   }
+  ],
+  "anime-reborn": [
+   {
+    "id": "1585628113798073233",
+    "waktu": "2026-12-24T12:00:01.875Z",
+    "url": "https://www.roblox.com/events/3394435296872497802",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 14 TYBW: New Units, New World, dan New Bosses",
+     "en": "Update 14 TYBW: New Units, New World and New Bosses"
+    },
+    "isi": {
+     "id": "THE SOUL UPDATE sudah hadir dengan New Units, New Game modes, New Bosses, New World, New Quests, New Crates, dan Christmas Rewards.",
+     "en": "THE SOUL UPDATE is here with New Units, New Game modes, New Bosses, New World, New Quests, New Crates and Christmas Rewards."
     }
    }
   ],
@@ -1804,6 +1820,22 @@
     "isi": {
      "id": "Map baru City hadir dengan empat tingkat kesulitan, mode 4 pemain lewat DUO atau QUAD, tiga kendaraan baru, dan mode ENDLESS yang kini juga melewati City.",
      "en": "The new City map has four difficulties, with 4-player mode through DUO or QUAD, three new vehicles, and ENDLESS mode that now also runs through City."
+    }
+   }
+  ],
+  "dont-trust-your-friends": [
+   {
+    "id": "1584661908693952581",
+    "waktu": "2026-12-21T20:00:40.627Z",
+    "url": "https://www.roblox.com/events/7295141464019960441",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 4: 12 custom floors baru dan perbaikan bug",
+     "en": "Update 4: 12 new custom floors and bug fixes"
+    },
+    "isi": {
+     "id": "Ada 12 custom floors baru plus 1 rahasia, dan group voting dihapus. Saat over quota, floors bisa dilewati dengan sisa $ dihitung ke floor berikutnya; bug transformasi skinwalker diperbaiki.",
+     "en": "There are 12 new custom floors plus 1 secret one, and group voting is removed. When over quota, you can skip floors, with remaining $ counting towards the next floor; a skinwalker transform bug is fixed."
     }
    }
   ],
@@ -5137,6 +5169,23 @@
     }
    }
   ],
+  "skibidi-toilet-battle-boom": [
+   {
+    "id": "1585620648183893168",
+    "waktu": "2026-12-24T11:30:21.934Z",
+    "url": "https://www.roblox.com/events/7022551366532989559",
+    "jenis": "event",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "Christmas Event dengan map baru dan Christmas Stockings",
+     "en": "Christmas Event with a new map and Christmas Stockings"
+    },
+    "isi": {
+     "id": "Cari Christmas Stockings dengan sleigh di map Christmas, lalu buka chests untuk event items yang dipakai di lucky draw. Login 14 hari untuk klaim Titan Speakerman 3.0 gratis.",
+     "en": "Ride your sleigh to find Christmas Stockings on the Christmas map, then open chests for event items to use in the lucky draw. Log in for 14 days to claim Titan Speakerman 3.0 for free."
+    }
+   }
+  ],
   "slap-battles": [
    {
     "id": "1583529400380312268",
@@ -7547,7 +7596,10 @@
   "1585619894697857056": "7ca3f4677459",
   "1585622669364039747": "76eceef9ab4b",
   "1585625650167943259": "8e1539f9febf",
-  "1585628264234360934": "14718dae722d"
+  "1585628264234360934": "14718dae722d",
+  "1584661908693952581": "df1df78150e6",
+  "1585628113798073233": "85dd9fac02e4",
+  "1585620648183893168": "02ce245a7dc3"
  },
  "ditahan": []
 }
