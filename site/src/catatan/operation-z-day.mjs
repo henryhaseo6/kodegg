@@ -38,17 +38,12 @@ export default {
       "Weapon, operator and Implant tier lists, builds for each mode, Mythic farming, skill tree, Guild Rush and the event.",
     ),
   },
-  diperbarui: "2026-12-21T09:00:00Z",
+  diperbarui: "2026-12-24T02:40:00Z",
   ringkas: t(
     "Operation Z-Day adalah game tembak zombie co-op di Roblox dari jCaffie. Kamu memilih satu dari 30 lebih operator, masing-masing dengan gadget dan kemampuan sendiri, lalu bertahan bersama regu dengan 80 lebih senjata. Gamenya dibuat 31 Oktober 2026 dan sudah dikunjungi 31 juta kali.",
     "Operation Z-Day is a co-op zombie shooter on Roblox by jCaffie. You pick one of 30+ operators, each with their own gadget and ability, then hold out with your squad using 80+ guns. The game was created on 31 October 2026 and has passed 31 million visits.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-24T00:30:00Z",
-      id: ["Raid North Pole mulai 24 Desember, 07.30 WIB", "Raid Natal untuk 20 pemain di Nightmare dan Extinction. Kemenangan pertama tiap hari pasti memberi satu Golden Present."],
-      en: ["The North Pole Raid starts on 24 December, 00:30 UTC", "A Christmas raid for 20 players on Nightmare and Extinction. Your first win each day always gives a Golden Present."],
-    },
     {
       sampai: "2027-01-03T23:00:00Z",
       id: ["Event Natal sampai 4 Januari, 06.00 WIB", "Slay Bells, event shop, dan raid North Pole berakhir bersamaan. Belanjakan bells-mu sebelum itu."],
@@ -134,11 +129,12 @@ export default {
     },
     {
       judul: t("Golden Presents dan senjata Natal", "Golden Presents and the holiday guns"),
-      ket: t("Mulai 19 Desember 2026. Raid North Pole menyusul 24 Desember.", "Started on 19 December 2026. The North Pole Raid follows on 24 December."),
+      ket: t("Mulai 19 Desember 2026. Raid North Pole menyusul 24 Desember, dan berakhir bersama event shop.", "Started on 19 December 2026. The North Pole Raid followed on 24 December and ends together with the event shop."),
       baris: [
         { nama: t("Tempat mencarinya", "Where to find them"), id: "Misi, raid, The Gauntlet, dan reward track. Barang ini langka.", en: "Missions, raids, The Gauntlet and the reward track. They are rare." },
-        { nama: "North Pole Raid", id: "Tiap kemenangan bisa menjatuhkan 1, dan kemenangan pertama hari itu pasti memberi 1.", en: "Every win can drop 1, and your first win of the day always gives 1." },
+        { nama: "North Pole Raid", id: "Sampai 20 pemain, di Nightmare dan Extinction. Tiap kemenangan raid bisa menjatuhkan 1, dan kemenangan pertama hari itu di North Pole pasti memberi 1.", en: "Up to 20 players, on Nightmare and Extinction. Every raid win can drop 1, and your first North Pole win of the day always gives 1." },
         { nama: "NORTHWIND", id: "LMG Mythic yang membekukan zombie lalu memecahkannya. Tukarkan Golden Presents untuk mendapatkannya.", en: "A Mythic LMG that freezes zombies, then shatters them. Trade in Golden Presents to get it." },
+        { nama: t("Senjata Natal lain", "Other holiday guns"), id: "Satu set senjata baru masuk ke event shop pada 24 Desember. Golden Presents dipakai untuk yang terkuat.", en: "A whole new set joined the event shop on 24 December. Golden Presents are for the strongest ones." },
       ],
     },
     {
@@ -273,6 +269,13 @@ export default {
     en: ["Summarised from the announcements on the", "official jCaffie's Games Discord"],
   },
   update: [
+    { waktu: "2026-12-24T00:30:00Z", besar: true, kode: [],
+      id: ["Holiday Mega Update Pt. 2: raid The North Pole", "Raid Natal untuk sampai 20 pemain, bersama senjata Natal dan Mythic Implant baru."],
+      en: ["Holiday Mega Update Pt. 2: The North Pole raid", "A Christmas raid for up to 20 players, with new holiday guns and Mythic Implants."],
+      rincian: {
+        id: ["The North Pole: raid baru di Nightmare dan Extinction", "Senjata Natal: satu set baru di event shop", "Mythic Implant: yang baru untuk operatormu", "Golden Presents: tiap kemenangan raid bisa menjatuhkan 1, dan kemenangan pertama di North Pole tiap hari pasti memberi 1", "Batas waktu: raid dan event shop berakhir bersama event Natal"],
+        en: ["The North Pole: a new raid on Nightmare and Extinction", "Holiday guns: a whole new set in the event shop", "Mythic Implants: new ones for your operators", "Golden Presents: every raid win can drop 1, and your first North Pole win each day always gives 1", "Time limit: the raid and the event shop end together with the Christmas event"],
+      } },
     { waktu: "2026-12-21T03:13:00Z", kode: ["15KDC"],
       id: ["Kode baru di Discord", "Hadiahnya 2 Elite Implant."],
       en: ["A new code on Discord", "It gives 2 Elite Implants."] },
