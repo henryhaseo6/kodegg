@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:06:43.049Z",
+ "updatedAt": "2026-12-24T20:11:59.822Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2577,6 +2577,36 @@
     "isi": {
      "id": "Monster Truck, Fire Truck, dan Wrecking Crane kini bisa dikendarai. Rumah bisa terbakar dan roboh, dummy bereaksi terhadap setiap pukulan, dan Goo Box mendapat warna goo baru.",
      "en": "Monster Truck, Fire Truck, and Wrecking Crane can now be driven. Houses can catch fire and burn down, dummies react to every hit, and Goo Box has new goo colours."
+    }
+   }
+  ],
+  "fisch": [
+   {
+    "id": "1585749937155739689",
+    "waktu": "2026-12-24T19:57:14.379Z",
+    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585748207223181386",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch 2.15.3.1",
+     "en": "Patch 2.15.3.1"
+    },
+    "isi": {
+     "id": "Miku's Melody dan Fabulous Rod mendapat penyesuaian mutasi, dan Halibut Harpoon kini bisa dipakai dalam bentuk Rod atau Harpoon Gun secara terpisah.",
+     "en": "Miku's Melody and Fabulous Rod get mutation changes, and the Halibut Harpoon's Rod and Harpoon Gun forms can now be equipped separately."
+    },
+    "rincian": {
+     "id": [
+      "Miku's Melody: peluang mutasi Idol 20% dan batas Control 0.6",
+      "Fabulous Rod: peluang mutasi Refracted 16%",
+      "Halibut Harpoon: bentuk Rod dan Harpoon Gun tidak lagi terhubung paksa, jadi bisa dipakai tanpa satu sama lain",
+      "Perbaikan bug: Nevermoor tidak muncul di crafting menu, skin \"XMAS Halibut Harpoon\" tidak berlaku di Harpoon Gun, dan Miku's Melody memicu Crew Rating nullification"
+     ],
+     "en": [
+      "Miku's Melody: 20% chance for the Idol mutation and a Control cap of 0.6",
+      "Fabulous Rod: 16% chance for the Refracted mutation",
+      "Halibut Harpoon: the Rod and Harpoon Gun forms are no longer forcibly linked, so either can be equipped without the other",
+      "Bug fixes: Nevermoor missing from the crafting menu, the \"XMAS Halibut Harpoon\" skin not applying to the Harpoon Gun, and Miku's Melody triggering Crew Rating nullification"
+     ]
     }
    }
   ],
@@ -6270,6 +6300,43 @@
   ],
   "supes": [
    {
+    "id": "1585750191393341514",
+    "waktu": "2026-12-24T19:45:13.683Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
+    "jenis": "update",
+    "judul": {
+     "id": "Bomb site, Storm, dan Prestige",
+     "en": "Bomb site, Storm and Prestige"
+    },
+    "isi": {
+     "id": "Ada dua power baru, sistem prestige, genetics lab, dua heist baru, dan wanted system yang naik sampai 6 bintang.",
+     "en": "Adds two new powers, a prestige system, a genetics lab, two new heists and a wanted system that now goes up to 6 stars."
+    },
+    "rincian": {
+     "id": [
+      "Power baru: bomb site (legendary baru di Serum V dan V-1) dan storm (epic high-tier baru bersama telekinesis)",
+      "Serum: odds V-1 jadi 30% patriot, 40% soldier boy, 30% bomb site, dan Serum V dapat pity legendary 50 roll",
+      "Prestige: prestige rank, prestige skin, badge prestige I sampai V, dan affinity roll",
+      "Genetics lab: ada di dalam cybernetics room dengan passive affinity roll dan lab ability yang bisa dibuka (telekinesis upheaval dan uproot baru milik patriot)",
+      "Cybernetics: lab diperluas dengan power box untuk mengisi cell, ditambah sandevistan, gorilla arms, dan speedster heart untuk train; biaya repair lebih murah dan durability hilang jauh lebih sedikit saat mati",
+      "Heist: vigil express (heist kereta lapis baja dengan helikopter dan opsi derail) dan raid sub-level 4 (raid black-site di sewer)",
+      "Wanted dan skin: wanted sampai 6 bintang dengan SWAT, roadblock, supe officer di 5 bintang, dan opsi menyuap polisi; christmas skin case menggantikan halloween case",
+      "Optimasi dan perbaikan: FPS, memori, dan stabilitas mobile/console dioptimalkan, loading lebih cepat, ada 3 menit grace setelah mati dibunuh player, plus banyak bug fix"
+     ],
+     "en": [
+      "New powers: bomb site (new legendary in Serum V and V-1) and storm (new high-tier epic alongside telekinesis)",
+      "Serums: V-1 odds are now 30% patriot, 40% soldier boy, 30% bomb site, and Serum V gets a 50-roll legendary pity",
+      "Prestige: prestige ranks, prestige skins, badges for prestige I to V, and affinity rolls",
+      "Genetics lab: inside the cybernetics room with passive affinity rolls and unlockable lab abilities (telekinesis upheaval and patriot's new uproot ability)",
+      "Cybernetics: the lab is expanded with a power box to charge cells, plus sandevistan, gorilla arms and a speedster heart for the train; repairs are cheaper and much less durability is lost on death",
+      "Heists: vigil express (armoured train heist with helicopters and a derail option) and raid sub-level 4 (sewer black-site raid)",
+      "Wanted and skins: wanted goes up to 6 stars with SWAT, roadblocks, supe officers at 5 stars and the option to pay cops off; the christmas skin case replaces the halloween case",
+      "Optimization and fixes: FPS, memory and mobile/console stability optimized, faster loading, a 3-minute grace after dying to a player, plus many bug fixes"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1583901730407055122",
     "waktu": "2026-12-19T17:40:00.000Z",
     "url": "https://www.roblox.com/events/8518232522556048143",
@@ -8462,7 +8529,15 @@
   "1585749107883046539": "cc624fa8aeaf",
   "1585749139705240466": "57ac618b483c",
   "1585741380205758273": "46b0882ee0ef",
-  "1585738835559051138": "193a1a2ccd9b"
+  "1585738835559051138": "193a1a2ccd9b",
+  "1585749937155739689": "f4200d307994",
+  "1585750191393341514": "a7ea0ecf6ff7",
+  "1585750154818887734": "cf897f9affed",
+  "1585750280635555922": "1c3f0e3c01cb",
+  "1585750349413621872": "7c56a600d641",
+  "1585750408582791181": "19ca3a29c029",
+  "1585750312591954112": "77135c8eb3b0",
+  "1585750560076992623": "0cddc54518c3"
  },
  "ditahan": []
 }
