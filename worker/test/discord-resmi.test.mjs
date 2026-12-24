@@ -1,8 +1,8 @@
 // Kode aktif dari pengumuman Discord resmi (src/sources/discord-resmi.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, hadiahBerlevel, matiBersama, tungguRestart, giftCardRoblox } from "../src/sources/discord-resmi.mjs";
-import { kodeDariPengumuman } from "../src/discord-kode.mjs";
+import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, hadiahBerlevel, matiBersama, tungguRestart } from "../src/sources/discord-resmi.mjs";
+import { giftCardRoblox, kodeDariPengumuman } from "../src/discord-kode.mjs";
 import { mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

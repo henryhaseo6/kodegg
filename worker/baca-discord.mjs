@@ -20,7 +20,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, pemilikServer, teksPesan, kandidatKode, asalPesan, gambarPesan, asalDihapus, idWaktu } from "./src/sources/discord.mjs";
 import { KANAL_ASAL, PETA_SERVER } from "./src/discord-sumber.mjs";
-import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, KODE_MAKS } from "./src/discord-kode.mjs";
+import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, giftCardRoblox, KODE_MAKS } from "./src/discord-kode.mjs";
 import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
@@ -113,7 +113,10 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   if (m.type === 12) return { id: m.id, waktu: m.timestamp ?? null, jenis: "follow", game: asal?.game ?? null, platform: asal?.platform ?? null, server: m.content ?? null, kandidat: [] };
   // Pengumuman aslinya dihapus developer → kodenya ditarik (biasanya keliru/salah ketik).
   const dihapus = asalDihapus(m);
-  const teks = dihapus ? "" : teksPesan(m);
+  const utuh = dihapus ? "" : teksPesan(m);
+  // Gift card Roblox disisihkan sebelum dibaca: tak dipasang, dan tak dialarmkan sebagai kode yang diragukan.
+  const giftCard = asal?.platform === "roblox" ? [...new Set(utuh.match(/\b[A-Z0-9]{16}\b/g) ?? [])].filter(giftCardRoblox) : [];
+  const teks = giftCard.reduce((t, k) => t.replaceAll(k, ""), utuh);
   const channelAsal = m.author?.username ?? "";
   // Server yang menaungi beberapa game (AFK Arena Classic + Companions):
   // channel ber-mode menentukan game seluruh pesannya.
@@ -218,7 +221,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     // Kode yang DINYATAKAN mati oleh pengumuman ini ("X has expired", dicoret), dan kode
     // toko/kreator yang bukan kode hadiah.
     ...(resmi.mati?.length ? { kodeMati: resmi.mati } : {}),
-    ...(resmi.bukan?.length ? { bukanKode: resmi.bukan } : {}),
+    ...(resmi.bukan?.length || giftCard.length ? { bukanKode: [...(resmi.bukan ?? []), ...giftCard] } : {}),
     ...(dihapus ? { dihapus: true } : {}),
     // Server yang tak terbukti resmi: kodenya bersumber "Discord komunitas".
     ...(asal?.komunitas ? { komunitas: true } : {}),

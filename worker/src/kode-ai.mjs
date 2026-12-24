@@ -192,7 +192,7 @@ export async function tinjauKode(client, kasus, { model, effort = "medium" } = {
 
 /**
  * Bandingkan hasil aturan (catatan feed segar dari catatPesan) dengan hasil AI. Murni.
- * `kenal` = Map(kode kecil → "aktif"|"arsip") game itu: kode yang sudah dicatat sumber lain tak
+ * `kenal` = Map(kode kecil → "aktif"|"arsip"|"manual") game itu: kode yang sudah dicatat sumber lain tak
  * ditahan dan tak dialarmkan. Menandai `ai: true`, supaya tak dibandingkan dua kali.
  * `ai.tinjau` = putusan pembacaan ulang (tinjauKode) untuk yang diperselisihkan.
  */
@@ -200,6 +200,7 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   if (!ai || p.ai || p.dihapus || p.jenis === "follow") return p;
   const A = new Set(ai.kode.map(kunci)), M = new Set(ai.mati.map(kunci)), R = new Set(ai.ragu.map(kunci)), T = ai.tinjau ?? {};
   const tahu = (k) => !!kenal?.has(String(k).toLowerCase()) || !!kenal?.has(kunci(k));
+  const status = (k) => kenal?.get(String(k).toLowerCase()) ?? kenal?.get(kunci(k)) ?? null;
   // Hadiah: bacaan AI yang dipakai, juga saat AI bilang tak disebut. Diukur 22 Des 2026 di 253 pengumuman:
   // AI 171 dari 191 hadiah persis (sisanya hampir semua beda tanda baca), aturan 78, dan saat AI
   // mengosongkan, isian aturan tak pernah benar ("24H Admin Abuse Code", "celebrate with us").
@@ -240,9 +241,12 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   }
   const tolak = new Set([...(p.kodeMati ?? []), ...(p.bukanKode ?? [])].map(kunci));
   for (const k of ai.kode) {
-    if (ada.has(kunci(k)) || tolak.has(kunci(k)) || tahu(k)) continue;
+    if (ada.has(kunci(k)) || tolak.has(kunci(k)) || status(k) === "manual") continue; // entri tangan sudah memuatnya
+    // Sudah dicatat sumber lain: tak ditahan, tapi yang masih aktif tetap dicatat dari pengumumannya. Dulu dilewati, jadi
+    // begitu Beebom ikut mencatat 80KDC (Shinobi Origins, 24 Des 2026), tanda resmi dan masa berlakunya hilang.
+    if (tahu(k) && status(k) !== "aktif" && T[kunci(k)] !== "kode") continue;
     ada.add(kunci(k));
-    if (T[kunci(k)] === "kode") pasang(k);
+    if (T[kunci(k)] === "kode" || (status(k) === "aktif" && !T[kunci(k)])) pasang(k);
     else if (!["bukan", "mati"].includes(T[kunci(k)])) ragu.push({ code: k, beda: true, alasan: "AI membacanya sebagai kode, tapi aturan tidak" });
   }
   const { ragu: _, ...q } = p;
