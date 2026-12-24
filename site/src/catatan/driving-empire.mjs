@@ -209,7 +209,7 @@ export default {
     },
   ],
   gambar: [],
-  sumberUpdate: { url: "https://discord.gg/driving", id: "Discord resmi Driving Empire", en: "the official Driving Empire Discord" },
+  sumberUpdate: { url: "https://discord.gg/driving", id: ["Sumber: channel update di", "Discord resmi Driving Empire"], en: ["Source: the update channels on", "the official Driving Empire Discord"] },
   update: [
     { waktu: "2026-12-23T19:06:00Z", kode: [],
       id: ["Rekor 104 ribu pemain", "Winterfest 2026 mencetak rekor pemain bersamaan. Event di Roblox berlanjut sampai 2 Januari, dan developer menjanjikan kode kejutan di sekitar Tahun Baru. Pemain di forum juga sudah memakai Pagani Huayra R Evo mulai hari itu."],

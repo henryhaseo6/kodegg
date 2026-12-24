@@ -21,6 +21,7 @@ const teks = (h) =>
     .replace(/<button\b[\s\S]*?<\/button>/gi, " ")
     .replace(/<[^>]*>/g, "")
     .replace(/&nbsp;|&#160;/g, " ").replace(/&amp;|&#0?38;/g, "&").replace(/&#8217;|&#0?39;|&rsquo;/g, "'").replace(/&#8211;|&ndash;/g, "–").replace(/&quot;|&#34;/g, '"')
+    .replace(/&#(\d{4,6});/g, (m, n) => (Number(n) <= 0x10ffff ? String.fromCodePoint(Number(n)) : m)) // emoji di nama Title (Fisch)
     .replace(/[\u200b-\u200f\u2060-\u206f\ufeff]/g, "")
     .replace(/\s+/g, " ")
     .trim();
@@ -69,6 +70,30 @@ export function langkahEditorial(html) {
   return m ? [...m[1].matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map((x) => teks(kutip(x[1]))).filter(Boolean).slice(0, 8) : [];
 }
 
+/** Situs yang halamannya terbukti membahas game yang sama: minimal 2 kodenya sudah kita kenal. Murni. */
+function situsSegame(situs, kenal) {
+  const kunciKenal = new Set([...kenal].map(kunciKode));
+  const perlu = Math.min(2, kunciKenal.size);
+  return situs.filter((s) => new Set([...s.aktif.map((c) => c.code), ...s.mati].map(kunciKode).filter((k) => kunciKenal.has(k))).size >= perlu);
+}
+
+/**
+ * Isi hadiah menurut artikel editorial, HANYA untuk kode yang sumber utamanya tak merinci hadiah (Fisch, 24 Des 2026: developernya
+ * jarang menulis hadiah, RoCodes cuma "Rewards", Den kosong). `sudah` = kode yang hadiahnya sudah jelas. Tak menambah kode baru
+ * dan tak mengubah status kode apa pun. Murni.
+ * @returns {Record<string,string>}  kunci kode → hadiah
+ */
+export function hadiahEditorial(situs, kenal = [], sudah = []) {
+  const jelas = new Set([...sudah].map(kunciKode)), out = {};
+  if (new Set(kenal).size < 2) return out; // tanpa kode yang dikenal, gamenya belum terbukti sama
+  for (const s of situsSegame(situs, kenal)) for (const c of s.aktif) {
+    const k = kunciKode(c.code);
+    // Cuma daftar isi hadiah: harus memuat angka atau koma, supaya "Free rewards" dan sejenisnya tak ikut.
+    if (c.reward && /[\d,]/.test(c.reward) && !jelas.has(k)) out[k] ??= c.reward;
+  }
+  return out;
+}
+
 /**
  * Kode yang memenuhi syarat 1 & 2. Murni.
  *
@@ -81,13 +106,9 @@ export function langkahEditorial(html) {
  * @returns {{code:string, reward:string|null, sources:string[], sourceUrls:Record<string,string>}[]}
  */
 export function calonEditorial(situs, kenal = [], { utama = null } = {}) {
-  const kunciKenal = new Set([...kenal].map(kunciKode));
-  const perlu = Math.min(2, kunciKenal.size);
   const mati = new Set(situs.flatMap((s) => s.mati.map(kunciKode)));
   const peta = new Map();
-  for (const s of situs) {
-    const kunci = new Set([...s.aktif.map((c) => kunciKode(c.code)), ...s.mati.map(kunciKode)]);
-    if ([...kunci].filter((k) => kunciKenal.has(k)).length < perlu) continue;
+  for (const s of situsSegame(situs, kenal)) {
     for (const c of s.aktif) {
       const k = kunciKode(c.code);
       const e = peta.get(k) ?? { code: c.code, reward: null, sources: [], sourceUrls: {} };
