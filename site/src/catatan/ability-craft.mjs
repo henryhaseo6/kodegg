@@ -23,12 +23,12 @@ export default {
       en: ["HYPE26 ends around 26 December, 19:12 UTC", "Worked out from the code panel the developer showed on 20 December. It gives 5 free Hype Packs."],
     },
     {
-      sampai: "2026-12-26T00:00:00Z",
+      sampai: "2026-12-26T06:00:00Z",
       id: ["Season baru Ranked setiap Jumat", "Season 0 dimulai 19 Desember, jadi season berikutnya jatuh pada Jumat, 25 Desember. Rank terbaikmu menentukan hadiahnya, sampai 10 Hype Pack. Developer juga menjanjikan update Ranked yang besar di hari yang sama."],
       en: ["A new Ranked season every Friday", "Season 0 began on 19 December, so the next one falls on Friday, 25 December. Your best rank decides the reward, up to 10 Hype Packs. The developer also promised a big ranked update that same day."],
     },
     {
-      sampai: "2026-12-27T00:00:00Z",
+      sampai: "2026-12-27T06:00:00Z",
       id: ["Update besar hari Sabtu, 26 Desember", "Diumumkan developer pada 24 Desember. Isi dan jamnya belum disebut."],
       en: ["A big update on Saturday, 26 December", "The developer announced it on 24 December. What it brings and the time have not been shared."],
     },
