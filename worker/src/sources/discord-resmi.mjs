@@ -69,6 +69,13 @@ export function hadiahBerlevel(k, teks) {
   return m ? `${reward}. ${m[0]}` : reward;
 }
 
+/**
+ * Bentuk kode gift card Roblox: 16 huruf besar dan angka, diawali "RB". Developer kadang membagikannya di channel
+ * pengumuman untuk satu pemain tercepat (Fisch, 24 Des 2026: RBJPUGQ9UWEQ3RQC). Ditukar di roblox.com, sekali pakai,
+ * jadi bukan kode game. Tak ada kode game yang pernah kita catat berbentuk begini.
+ */
+export const giftCardRoblox = (k) => /^RB(?=[A-Z0-9]*\d)[A-Z0-9]{14}$/.test(String(k ?? ""));
+
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
 // digabung dengan feed lalu diurutkan menurut waktu terbit.
@@ -118,6 +125,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       // Catatan feed lama yang terlanjur memuat jumlah hadiah sebagai kode gambar.
       // Pagar terakhir untuk semua jalur: tanggal, jumlah hadiah, nama berkas, zona waktu.
       if (k.dariGambar && (jumlahSaja(k.code) || bukanKode(k.code, { lepas: true }))) continue;
+      if (platform === "roblox" && giftCardRoblox(k.code) && !p.manual) continue;
       if (bukanKode(k.code) && !p.manual) continue; // dicek manusia ("X20" memang kode) → lolos
       // Server ber-mode (AFK Arena): kode bisa milik game lain dari server yang
       // sama (k.game, dari label CLASSIC/COMPANIONS atau channel asal).

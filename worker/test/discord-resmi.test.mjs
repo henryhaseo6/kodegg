@@ -1,7 +1,7 @@
 // Kode aktif dari pengumuman Discord resmi (src/sources/discord-resmi.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, hadiahBerlevel, matiBersama, tungguRestart } from "../src/sources/discord-resmi.mjs";
+import { kodeDiscord, fetchDiscordResmi, pengumumanPertama, batasSemuaMati, hadiahBerlevel, matiBersama, tungguRestart, giftCardRoblox } from "../src/sources/discord-resmi.mjs";
 import { mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -20,6 +20,14 @@ test("kode aktif, masa berlaku lewat, pengumuman terlalu tua, dan Follow diabaik
   const { aktif, mati } = kodeDiscord(feed, { platform: "roblox", now: NOW, manual: [] });
   assert.deepEqual(aktif.get("apl").map((k) => [k.code, k.reward, k.url]), [["CONTRACTQUEEN", "50K gems, 500 crest tokens. LEVEL REQ: 25", "https://discord.com/channels/1/2/1"]]);
   assert.deepEqual(mati.map((k) => k.code), ["LEWATKODE"]);
+});
+
+test("gift card Roblox di channel pengumuman bukan kode game (Fisch, 24 Des 2026)", () => {
+  const kode = ["RBJPUGQ9UWEQ3RQC", "RBTS5UKUM4ZK7D26", "MerryChristmas"].map((code) => ({ code, reward: null, endsAt: null }));
+  const feed = { pesan: [p("1", "fisch", "2026-12-16T00:01:00Z", kode)] };
+  assert.deepEqual(kodeDiscord(feed, { platform: "roblox", now: NOW, manual: [] }).aktif.get("fisch").map((k) => k.code), ["MerryChristmas"]);
+  // Kode game yang kebetulan mirip tetap lolos: tanpa angka, huruf kecil, atau panjangnya lain.
+  for (const k of ["RBXCHRISTMASGIFT", "RB100KLIKES", "RbJPUGQ9UWEQ3RQC", "RBJPUGQ9UWEQ3RQCX"]) assert.equal(giftCardRoblox(k), false, k);
 });
 
 test("'old codes expired' mematikan kode Discord game itu dari pengumuman sebelumnya", () => {
