@@ -282,6 +282,8 @@ export const KANAL_ASAL = {
   "1464629301503594628": { guildId: "963760374543450182", nama: "game-updates" }, // Wuthering Waves
   "966212301747261452": { guildId: "963760374543450182", nama: "server-updates" },
   "1564579651710619688": { guildId: "962331206509281310", nama: "codes" }, // Get A Grip
+  "1130183204666626128": { guildId: "1130182472924147854", nama: "update-logs" }, // Toilet Tower Defense
+  "1130183265513394176": { guildId: "1130182472924147854", nama: "announcements" },
   "1560314485917614150": { guildId: "962331206509281310", nama: "game-updates" },
   "1092027939169763369": { guildId: "962331206509281310", nama: "announcements" },
   "1578183676036915230": { guildId: "1574625832016678944", nama: "codes" }, // Ability Craft

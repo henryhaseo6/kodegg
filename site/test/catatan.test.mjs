@@ -920,6 +920,30 @@ test("Get A Grip: 13 kode resmi, cuma CHRISTMAS yang aktif, gambarnya ada, dan a
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Toilet Tower Defense: kode resminya benar, potret dan gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync, readdirSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const { POTRET, potret } = await import("../src/catatan/toilet-tower-defense.mjs");
+  const c = catatanGame("toilet-tower-defense"), manual = pesanManual().filter((p) => p.game === "toilet-tower-defense"), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(new Set(resmi).size, 14);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), manual.filter((p) => p.waktu > "2026").flatMap((p) => p.kode.map((k) => k.code)).sort());
+  const h = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-24T12:00:00Z"), manual });
+  assert.deepEqual(h.aktif.get("toilet-tower-defense").map((k) => k.code).sort(), ["ChristmasEve", "ChristmasXP", "TVMenAura"]);
+  assert.equal(h.mati.find((k) => k.code === "PlzMythic").reward, "300 Coins");
+  assert.ok(!h.mati.some((k) => k.code === "REBALANCE"), "REBALANCE tak pernah dinyatakan mati oleh developer");
+  // Tiap potret dipakai di tabel, dan tiap berkas punya pemilik.
+  const nama = new Set(c.tabel.filter((t) => t.ikon).flatMap((t) => t.data.en.map((r) => r[0])));
+  for (const n of POTRET) assert.ok(nama.has(n), n);
+  assert.deepEqual([...POTRET].map((n) => potret(n).split("/").pop()).sort(), readdirSync(new URL("../public/assets/catatan/ttd-unit/", import.meta.url)).sort());
+  for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  // Baris "2x tiap akhir pekan" berisi jam WIB di versi Indonesia dan UTC di versi Inggris.
+  for (const t of c.angka) for (const b of t.baris) if (b.nama.en !== "2x every weekend") assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
+
 test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");

@@ -80,9 +80,29 @@ export const PENGUMUMAN_MANUAL = [
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-19T16:02:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "PIXELMAS - 50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25" },
-  // Toilet Tower Defense — #update-logs (sudah di-Follow, tapi postingannya belum diteruskan waktu dicek
-  // 18:31Z). Copasan, screenshot, dan tautan dari pemilik situs 19 Des 2026.
-  { game: "toilet-tower-defense", platform: "roblox", waktu: "2026-12-19T18:05:19Z", server: "Toilet Tower Defense #〔🔔〕update-logs", url: "https://discord.com/channels/1130182472924147854/1130183204666626128/1583908103764574399", teks: "EPISODE 83 UPDATE @everyone\nNew Code\nRedeem code \"TVMenAura\" for a 2x luck boost!" },
+  // Toilet Tower Defense — #update-logs dan #announcements (ekspor pemilik situs 24 Des 2026). Kode 2023 semuanya dicabut 31 Agu 2023,
+  // bersamaan dengan trading ("Sadly, with trading, we have to remove codes"). MondayLuck "only works today" (30 Nov, tanggal New York).
+  // ChristmasEve diumumkan di bawah "for today AND christmas day", tapi developernya tak menulis kodenya mati kapan → tanpa tanggal.
+  // Sengaja tidak dicatat: "New code: Rimzula. Use to feel sadness" (#announcements, 7 Des), ditulis anggota tim, tanpa hadiah.
+  ...[
+    ["1132899763902218250", "2023-07-24T04:59:00Z", "You can type in chat '/redeem SummonFix' to get 1 Luck Boost and 100 Coins!", { code: "SummonFix", reward: "1 Luck Boost and 100 Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1134173617828151386", "2023-07-27T17:21:00Z", "Redeem the new code by typing '/redeem CoolScientist'", { code: "CoolScientist", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1135966710806106174", "2023-08-01T16:06:00Z", 'Type "/redeem YayMech" to get 2 free summons of coins!', { code: "YayMech", reward: "2 free summons of Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1137053859114655865", "2023-08-04T16:06:00Z", 'Use code "AutoSkip" to get 200 free coins!', { code: "AutoSkip", reward: "200 Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1138144217688985792", "2023-08-07T16:18:00Z", "Use new code 'CameraHeli' for 200 Coins!", { code: "CameraHeli", reward: "200 Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1139227529480253460", "2023-08-10T16:03:00Z", "Use the new code 'NewGifts' for 200 free coins!", { code: "NewGifts", reward: "200 Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1141038701401624646", "2023-08-15T16:00:00Z", 'Use code "PlzMythic" in the code menu (at bottom of Shop) to recieve 300 Coins!', { code: "PlzMythic", reward: "300 Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1142504238774239293", "2023-08-19T17:03:00Z", 'Use code "Parasites" at the bottom of the shop menu for 200 coins!', { code: "Parasites", reward: "200 Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1144678260135956520", "2023-08-25T17:02:00Z", 'Use code "SpeakerUpgrade" for 200 free coins!', { code: "SpeakerUpgrade", reward: "200 Coins", endsAt: "2023-08-31T17:00:00Z" }],
+    ["1568325404836626443", "2026-11-06T18:05:00Z", "Codes are back after being gone for about 3 years!\nUse code REBALANCE for a free 2x Luck boost.", { code: "REBALANCE", reward: "2x Luck Boost" }],
+    ["1576895890440847521", "2026-11-30T09:41:00Z", "For a luck boost - here is a code: MondayLuck (it also only works today!)", { code: "MondayLuck", reward: "Luck Boost", endsAt: "2026-12-01T05:00:00Z" }],
+    ["1578842788823441530", "2026-12-05T18:37:00Z", "### NEW CODE\n* `ChristmasXP` — 2x Level XP Boost", { code: "ChristmasXP", reward: "2x Level XP Boost" }],
+    ["1583908103764574399", "2026-12-19T18:05:19Z", 'EPISODE 83 UPDATE @everyone\nNew Code\nRedeem code "TVMenAura" for a 2x luck boost!', { code: "TVMenAura", reward: "2x Luck Boost" }],
+    ["1585611896659124237", "2026-12-24T10:55:35Z", "merry christmas!! @everyone\nfor today AND christmas day:\n2X COINS!!\n5X CAMERA TOKEN CHANCE!!\nNEW CODE: ChristmasEve\nuse for a 2x luck AND 2x coin boost!", { code: "ChristmasEve", reward: "2x Luck Boost, 2x Coin Boost" }, "announcements"],
+  ].map(([id, waktu, teks, kode, kanal = "update-logs"]) => ({
+    game: "toilet-tower-defense", platform: "roblox", waktu, server: `Toilet Tower Defense #〔${kanal === "update-logs" ? "🔔" : "🎉"}〕${kanal}`, dariTeks: true, teks, kode: [kode],
+    url: `https://discord.com/channels/1130182472924147854/${kanal === "update-logs" ? "1130183204666626128" : "1130183265513394176"}/${id}`,
+  })),
   // Murderers VS Sheriffs — #game-news (copasan pemilik situs 19 Des 2026, tanpa tautan pesan). Ketiganya sudah
   // kedaluwarsa di situs sumber; gunanya tanggal pengumumannya.
   ...[["2026-04-01T17:58:00Z", "EGGHUNT", "Code: EGGHUNT for free coins!"], ["2026-05-02T16:13:00Z", "MAYFIFTH", "Code: MAYFIFTH for free coins"], ["2026-06-14T20:18:00Z", "1BVISITS", 'Use the code "1BVISITS" for a free knife. Thanks for playing and supporting our game']]
