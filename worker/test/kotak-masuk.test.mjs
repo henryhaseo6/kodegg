@@ -6,7 +6,7 @@ import { bacaTempelan, dariFollow, ditarik, gantikanForward, lengkapiBerkas, pet
 import { perluCek, isiIssue } from "../src/alarm-kode-discord.mjs";
 import { NAMA_FEED, channelFeed, pemilikServer } from "../src/sources/discord.mjs";
 import { pilihCalon, sidik, siapTeks } from "../src/update-resmi.mjs";
-import { calonKodeAi } from "../src/kode-ai.mjs";
+import { bandingkan, calonKodeAi } from "../src/kode-ai.mjs";
 
 const SAYA = "111111111111111111", NAMA = "nama_akun_pemilik";
 const roblox = Object.fromEntries([["trench-decay", "Trench Decay"], ["fish-it", "Fish It!"], ["restaurant-tycoon-2", "Restaurant Tycoon 2"], ["restaurant-tycoon-3", "Restaurant Tycoon 3"], ["overkill", "OVERKILL"], ["illegal-soccer", "Illegal Soccer"], ["k1", "Kembar"], ["k2", "Kembar"]].map(([id, name]) => [id, { name }]));
@@ -173,4 +173,13 @@ test("channel kotak-masuk ikut dibaca bersama kode-resmi, dan pemilik server dia
   const fetchImpl = async (u) => ({ ok: true, status: 200, json: async () => (/channels$/.test(u) ? [{ id: "1", type: 0, name: "kode-resmi" }, { id: "2", type: 0, name: "kotak-masuk", position: 5 }, { id: "3", type: 0, name: "umum" }] : /guilds/.test(u) ? { owner_id: SAYA } : { guild_id: "9" }) });
   assert.deepEqual(await channelFeed({ token: "t", channel: "1", fetchImpl }), ["1", "2"]);
   assert.equal(await pemilikServer({ token: "t", channel: "1", fetchImpl }), SAYA);
+});
+
+test("gift card Roblox: tak dicatat sebagai kode dan tak dikirimi email, kode game di pesan yang sama tetap terbaca", () => {
+  const ai = { kode: ["RBJPUGQ9UWEQ3RQC", "RBTS5UKUM4ZK7D26"], hadiah: {}, mati: [], ragu: [] }, teks = "RBJPUGQ9UWEQ3RQC\n\nRBTS5UKUM4ZK7D26\n\nTWO MORE ONES THAT I DIDNT REALIZE I HAD OK BYE UNTIL TMRW";
+  const [a, b] = baca([forward(0, TRENCH, teks), forward(1, TRENCH, "RBJPUGQ9UWEQ3RQC\nUse code `WINTERTRENCH` for 500 cash!")]);
+  const p = bandingkan(a, ai, null, teks);
+  assert.deepEqual([p.kode, p.ragu ?? [], p.bukanKode], [[], [], ["RBJPUGQ9UWEQ3RQC", "RBTS5UKUM4ZK7D26"]]);
+  assert.deepEqual(perluCek([p], DASAR), []);
+  assert.deepEqual(b.kode.map((k) => k.code), ["WINTERTRENCH"]);
 });

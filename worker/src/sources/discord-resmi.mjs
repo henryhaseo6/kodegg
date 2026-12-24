@@ -21,7 +21,7 @@ import { dirname, resolve } from "node:path";
 import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame, modeGame } from "../discord-sumber.mjs";
 import { modeKurung, tanpaLabelMode } from "../discord-mode.mjs";
-import { TINGKAT_KUOTA, infoKuota, bukanKode } from "../discord-kode.mjs";
+import { TINGKAT_KUOTA, infoKuota, bukanKode, giftCardRoblox } from "../discord-kode.mjs";
 import { petaVote, matiOlehVote } from "../vote-kuota.mjs";
 import { BAHASA_SITUS } from "../discord-bahasa.mjs";
 import { jumlahSaja, konfirmasiTertahan } from "../discord-ocr.mjs";
@@ -68,13 +68,6 @@ export function hadiahBerlevel(k, teks) {
   const m = i < 0 ? null : /\b(?:level|lvl) req(?:uirement|uired)?\s*:?\s*\d+/i.exec(baris.slice(i + k.code.length));
   return m ? `${reward}. ${m[0]}` : reward;
 }
-
-/**
- * Bentuk kode gift card Roblox: 16 huruf besar dan angka, diawali "RB". Developer kadang membagikannya di channel
- * pengumuman untuk satu pemain tercepat (Fisch, 24 Des 2026: RBJPUGQ9UWEQ3RQC). Ditukar di roblox.com, sekali pakai,
- * jadi bukan kode game. Tak ada kode game yang pernah kita catat berbentuk begini.
- */
-export const giftCardRoblox = (k) => /^RB(?=[A-Z0-9]*\d)[A-Z0-9]{14}$/.test(String(k ?? ""));
 
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),

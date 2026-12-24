@@ -199,3 +199,16 @@ test("kode yang sudah kita catat tapi dibaca AI sebagai mati: ditinjau dulu, tak
   assert.deepEqual(kode(bandingkan(p, { ...ai, tinjau: { megaboost: "kode" } }, kenal, t)), ["SMALLDELAY", "MEGABOOST"]);
   assert.deepEqual(kode(bandingkan({ ...p, yakin: true }, ai, kenal, t)), ["SMALLDELAY", "MEGABOOST"], "dibenarkan pemilik situs → tetap");
 });
+
+test("kode yang cuma terbaca AI tetap dicatat dari pengumumannya walau situs lain sudah mencatatnya (80KDC, 24 Des 2026)", () => {
+  const p = P(6, { kode: K("500KVISITS") }), ai = AI(["80KDC", "500KVISITS"]), t = "80KDC\n500KVISITS", kenal = (s) => new Map([["80kdc", s]]);
+  assert.deepEqual(kode(bandingkan(p, { ...ai, tinjau: { "80kdc": "kode" } }, null, t)), ["500KVISITS", "80KDC"], "sebelum situs lain mencatatnya");
+  assert.deepEqual(kode(bandingkan(p, { ...ai, tinjau: { "80kdc": "kode" } }, kenal("aktif"), t)), ["500KVISITS", "80KDC"]);
+  assert.deepEqual(kode(bandingkan(p, ai, kenal("aktif"), t)), ["500KVISITS", "80KDC"], "situs lain mencatatnya aktif = pendapat kedua");
+  // Di arsip tanpa tinjauan tak dihidupkan; yang diputus bukan kode atau sudah dimasukkan tangan tak dicatat dobel.
+  for (const [s, tinjau] of [["arsip", {}], ["aktif", { "80kdc": "bukan" }], ["aktif", { "80kdc": "mati" }], ["manual", { "80kdc": "kode" }]]) {
+    const q = bandingkan(p, { ...ai, tinjau }, kenal(s), t);
+    assert.deepEqual([kode(q), ragu(q)], [["500KVISITS"], []], s);
+  }
+  assert.deepEqual(sengketa(p, ai, kenal("aktif"), t), [], "tak menambah pembacaan ulang");
+});
