@@ -84,6 +84,11 @@ const LANGKA = [
 
 // [waktu UTC, judul ID, isi ID, judul EN, isi EN, rincian?, video resmi?]. Yang punya rincian tampil sebagai update besar.
 const UPDATE = [
+  ["2026-12-24T00:00:00Z", "Maps and Mayhem", "Verfall Cathedral kembali sebagai cerita baru, bersama senjata Flamethrower dan dua kode.", "Maps and Mayhem", "Verfall Cathedral is back as a new story, together with Flamethrower weapons and two codes.", {
+    id: ["Verfall Cathedral: dibuat ulang seluruhnya supaya tidak lag, dengan gaya Telltale", "Cerita: lore baru dalam jumlah besar", "Senjata: Flamethrower pertama", "Warbond gratis: outfit dari The Good, The Bad, and The Ugly, lewat kode ATRIBUTETOTHEWEST"],
+    en: ["Verfall Cathedral: fully remade so it no longer lags, with a Telltale spin", "Story: a massive new lore drop", "Weapons: the first Flamethrowers", "Free Warbond: the outfit from The Good, The Bad, and The Ugly, through the code ATRIBUTETOTHEWEST"] }],
+  ["2026-12-23T02:42:00Z", "Verfall 2.0 diperbarui", "Hasil playtest dipakai untuk membenahi Verfall 2.0, dan Warbond berikutnya bisa dilihat di toko.", "Verfall 2.0 updated", "Verfall 2.0 was updated after the playtest, and the next Warbond could be previewed in the store."],
+  ["2026-12-22T15:00:00Z", "Open playtest Verfall 2.0", "Playtest terbuka pertama, selama 24 jam. Kodenya untuk membuat lobby, sedangkan ikut bermain bebas untuk semua orang.", "Verfall 2.0 open playtest", "The first open playtest, for 24 hours. The code was for hosting a lobby, while anyone could join one."],
   ["2026-12-19T00:00:00Z", "Merry Christmas! dan Vostokoslavia", "Perjalanan akhirnya sampai di negeri es, bersamaan dengan event Natal.", "Merry Christmas! and Vostokoslavia", "The journey finally reached the icy lands, together with the Christmas event.", {
     id: ["Event Natal: mode terbatas, kosmetik, dan musuh baru", "Vostokoslavia: map, misi, dan cerita baru", "Faction: yang baru di Vostokoslavia", "Lainnya: item, kosmetik, dan musuh baru"],
     en: ["Christmas event: a limited mode, cosmetics and enemies", "Vostokoslavia: new maps, missions and story", "Factions: new ones in Vostokoslavia", "Also: new items, cosmetics and enemies"] }],
@@ -175,6 +180,8 @@ const UPDATE = [
 
 // Kode yang dibagikan di #codes pada hari update itu (worker/src/riwayat-trench.mjs).
 const KODE = {
+  "2026-12-24T00:00:00Z": ["ATRIBUTETOTHEWEST", "VERFALLAGAIN"],
+  "2026-12-22T15:00:00Z": ["VERFALLOPENTEST"],
   "2026-08-23T08:04:00Z": ["HIDDENCODELOLUFOUNDME"],
   "2026-08-21T23:00:00Z": ["4MVISITS", "DEFENSEWEEKENDBASH"],
   "2026-07-27T05:05:00Z": ["DMH1AMTESTING"],
@@ -207,21 +214,16 @@ export default {
       en: "Road to Vostokoslavia tips, class stats, armor and Pierce, every boss, Tartarus rewards and campaign areas.",
     },
   },
-  diperbarui: "2026-12-23T16:48:00Z",
+  diperbarui: "2026-12-24T05:18:00Z",
   ringkas: {
-    id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,6 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
-    en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.6 million visits. Most of its codes give Medals and crates.",
+    id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,9 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
+    en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.9 million visits. Most of its codes give Medals and crates.",
   },
   mendatang: [
     {
       sampai: "2026-12-26T08:00:00Z",
       id: ["Kalahkan Krampus tepat di hari Natal", "Ada badge khusus bernama Krampus on Christmas Day untuk yang mengalahkannya di Christmas Crash pada 25 Desember. Developer tidak menyebut zona waktunya."],
       en: ["Beat Krampus on Christmas Day itself", "A special badge called Krampus on Christmas Day goes to players who defeat him in Christmas Crash on 25 December. The developer does not name a time zone."],
-    },
-    {
-      sampai: "2026-12-24T02:00:00Z",
-      id: ["Update berikutnya dimajukan ke 24 Desember, 07.00 WIB", "Tadinya 26 Desember, lalu dimajukan sesudah polling pemain. Verfall Cathedral kembali dengan map yang dibangun ulang supaya tidak lag. Developer sudah menyiapkan kode untuk livestream-nya, dan ATRIBUTETOTHEWEST baru bisa dipakai sesudah update ini keluar. Event Maps and Mayhem di Roblox masih mencantumkan 26 Desember."],
-      en: ["The next update moved up to 24 December, 00:00 UTC", "It was set for 26 December until a player poll brought it forward. Verfall Cathedral returns, rebuilt so it no longer lags. The developer has codes ready for the livestream, and ATRIBUTETOTHEWEST only works once this update is out. The Maps and Mayhem event on Roblox still says 26 December."],
     },
     {
       sampai: "2027-01-01T21:43:00Z",
@@ -235,6 +237,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "ATRIBUTETOTHEWEST", id: "A, TRIBUTE, TO, THE, dan WEST disambung, jadi cuma satu huruf T sesudah A", en: "A, TRIBUTE, TO, THE and WEST joined together, so only one T after the A" },
     { kode: "SANTASNICELIST", id: "SANTAS, NICE, dan LIST disambung, tanpa apostrof", en: "SANTAS, NICE and LIST joined together, no apostrophe" },
     { kode: "DONTOPENTOOSOON", id: "DONT tanpa apostrof, dan TOO dengan dua huruf O", en: "DONT without an apostrophe, and TOO with a double O" },
     { kode: "NOTREALLYAWRAPPEDGIFT", id: "ada huruf A di antara REALLY dan WRAPPED", en: "there is an A between REALLY and WRAPPED" },
@@ -361,7 +364,7 @@ export default {
     },
     {
       judul: t("Misi cerita: Railway, Battery, Cathedral", "Story missions: Railway, Battery, Cathedral"),
-      ket: t("Developer menutup misi ini untuk perbaikan pada 3 Desember 2026. Verfall Cathedral dibuka lagi di update 24 Desember, sedangkan dua lainnya belum diumumkan. Angkanya jumlah pemain yang punya badge-nya.", "The developer closed these missions for repairs on 3 December 2026. Verfall Cathedral reopens with the 24 December update, while the other two have not been announced. The numbers are players who own each badge."),
+      ket: t("Developer menutup misi ini untuk perbaikan pada 3 Desember 2026. Verfall Cathedral dibuka lagi di update 24 Desember dengan map yang dibuat ulang, sedangkan dua lainnya belum diumumkan. Angkanya jumlah pemain yang punya badge-nya.", "The developer closed these missions for repairs on 3 December 2026. Verfall Cathedral reopened with the 24 December update on a rebuilt map, while the other two have not been announced. The numbers are players who own each badge."),
       baris: baris([
         [t("Menang di Cathedral", "Win the Cathedral"), 12896],
         [t("Menang di Railway", "Win the Railway"), 10805],
@@ -441,8 +444,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["VERFALLOPENTEST cuma untuk 300 orang pertama", "Kode ini membuka story mode supaya kamu bisa membuat lobby di open playtest Verfall 2.0, yang dimulai 22 Desember pukul 22.00 WIB. Playtest-nya cuma dibuka 24 jam dan sudah selesai sekitar 23 Desember pukul 23.05 WIB."],
-      en: ["VERFALLOPENTEST is only for the first 300 people", "It unlocks story mode so you can host a lobby in the Verfall 2.0 open playtest, which started on 22 December at 15:00 UTC. The playtest was only open for 24 hours and ended at about 16:05 UTC on 23 December."],
+      id: ["ATRIBUTETOTHEWEST membuka Warbond gratis", "Isinya outfit ikonik dari The Good, The Bad, and The Ugly, untuk mengenang Clint Eastwood. Kodenya dibagikan bersama VERFALLAGAIN di #codes pada 24 Desember. Tekan reaction api di postingan itu dulu, baru tukarkan kodenya."],
+      en: ["ATRIBUTETOTHEWEST unlocks a free Warbond", "It holds the iconic outfit from The Good, The Bad, and The Ugly, in honor of Clint Eastwood. The code was shared together with VERFALLAGAIN in #codes on 23 December, UTC. Press the fire reaction on that post first, then redeem the code."],
     },
     {
       soal: "kode",
@@ -456,8 +459,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode baru keluar bersama update", "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Update berikutnya 24 Desember, pukul 07.00 WIB."],
-      en: ["New codes arrive with updates", "In #codes they usually appear within minutes of a big update. The next one is on 24 December, 00:00 UTC."],
+      id: ["Kode baru keluar bersama update", "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Update besar berikutnya, The New Order, dijadwalkan 2 Januari pukul 07.00 WIB."],
+      en: ["New codes arrive with updates", "In #codes they usually appear within minutes of a big update. The next major one, The New Order, is scheduled for 2 January, 00:00 UTC."],
     },
     {
       soal: "kode",
@@ -476,8 +479,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Warbond berikutnya sudah bisa dilihat di toko", "Pratinjaunya dibuka 23 Desember. Developer juga memastikan senjata Flamethrower akan hadir di Trench Decay."],
-      en: ["The next Warbond can be previewed in the store", "The preview opened on 23 December. The developer also confirmed that Flamethrower weapons are coming to Trench Decay."],
+      id: ["Flamethrower sudah hadir sejak 24 Desember", "Yang pertama bernama The Brazier. Developer menyebutnya flamethrower sungguhan pertama di gamenya, dan bisa dipakai di story maupun Campaign Mode."],
+      en: ["Flamethrowers have been in the game since 24 December", "The first one is called The Brazier. The developer calls it the first real flamethrower weapon, and it works in both the story and Campaign Mode."],
     },
     {
       id: ["Nyalakan Aim Assist dan Auto Shoot kalau main di HP", "Keduanya ada di Preferences Menu, bersama FOV, Brightness, Sensitivity, dan Gamma. Daftar kontrolnya juga di menu itu."],
