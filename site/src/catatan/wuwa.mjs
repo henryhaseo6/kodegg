@@ -1,13 +1,16 @@
 // Catatan KodeGG untuk Wuthering Waves. Bahan: patch notes 1.1–4.0 dan pengumuman banner di situs resminya
 // (wutheringwaves.kurogames.com/en/main/news, robots.txt-nya tidak melarang apa pun; isinya JSON publik di
 // hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en/article/<id>.json, dibaca 22 Des 2026), ekspor Discord resminya dari
-// pemilik situs (game-updates, server-updates, featured-guides, guide-submission), dan wiki Fandom untuk data karakter.
+// pemilik situs (game-updates, server-updates, featured-guides, guide-submission, v4x-guide-submission), dan wiki Fandom untuk data karakter.
 // Data karakter: wuwa-karakter.mjs. Nama quest, event, item, dan Sonata verbatim. Tak ada yang diuji di dalam game.
 // Jadwal resminya "server time" (beda tiap server); versi Indonesia memakai jam server SEA (UTC+8) dalam WIB.
+//
+// Wilayah, musim, dan hadiah event 4.0: dibaca dari gambar pengumuman resminya, artikel 5937, 5945, dan 6015 (24 Des 2026).
 //
 // Tiap versi baru (sekitar 6 minggu, dua paruh): entri update, baris K/BANNER/BAHAN, jadwal, dan key art dari gambar pertama patch notes-nya.
 import { build, PANDUAN } from "./wuwa-build.mjs";
 import { BAHAN, BANNER, karakter, potret } from "./wuwa-karakter.mjs";
+import { fotoWilayah, tim, wilayah } from "./wuwa-wilayah.mjs";
 
 const t = (id, en) => ({ id, en });
 const A = "https://wutheringwaves.kurogames.com/en/main/news/detail/";
@@ -341,11 +344,11 @@ export default {
       "What came with every Wuthering Waves version since 1.1, with new characters, returning banners and preview stream codes.",
     ),
     panduan: t(
-      "Jadwal versi 4.0, aturan pity, Strider Mechsuit, Endstate Matrix, bahan Anna, dan kapan kode baru biasanya keluar.",
-      "The version 4.0 schedule, pity rules, the Strider Mechsuit, Endstate Matrix, Anna's materials, and when new codes appear.",
+      "Wilayah Sierra Buffalo, jadwal dan hadiah event 4.0, aturan pity, Mechsuit, build Anna, dan kapan kode baru keluar.",
+      "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, Anna's build, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-23T05:17:00Z",
+  diperbarui: "2026-12-24T04:52:00Z",
   gambarAtas: { src: "/assets/catatan/wuwa-atas.webp", besar: "/assets/catatan/wuwa-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Kuro Games",
   ringkas: t(
@@ -406,6 +409,15 @@ export default {
         data: { id: build("id"), en: build("en") }, ikon: { url: potret, kolom: [0] }, tautan: { kolom: 7, url: (n) => PANDUAN[n] },
       },
       {
+        judul: t("Tim dan rotasi Anna", "Anna's teams and rotations"),
+        ket: t(
+          "Dari panduan WW Echoes di Discord resminya, 23 Desember. Ini pendapat pemain, bukan data resmi. A = Basic Attack, H = Heavy Attack, E = Resonance Skill, R = Resonance Liberation, Q = Echo Skill, dan n berarti ulangi sampai penuh. Tiap karakter bertahan sampai Concerto Energy penuh, lalu ganti. Rotasi untuk Lupa, Suisui, dan Hiyuki ada di kartu rotasi yang ditautkan di halaman Panduan.",
+          "From the WW Echoes guide on the official Discord, 23 December. This is player opinion, not official data. A = Basic Attack, H = Heavy Attack, E = Resonance Skill, R = Resonance Liberation, Q = Echo Skill, and n means repeat until full. Each character stays in until Concerto Energy is full, then swaps. Rotations with Lupa, Suisui and Hiyuki are on the rotation cards linked from the Guide page.",
+        ),
+        kolom: { id: ["Karakter utama", "Teman tim", "Mode Anna", "Urutan serangan"], en: ["Main carry", "Teammates", "Anna's mode", "Attack order"] },
+        data: { id: tim("id"), en: tim("en") }, ikon: { url: potret, kolom: [0, 1] },
+      },
+      {
         judul: t("Riwayat banner karakter limited", "Banner history of limited characters"),
         ket: t(
           "Dari pengumuman resminya, termasuk paruh kedua versi 4.0. Tanggalnya jam server. Banner pilihan tidak dihitung: Anniversary (April dan Mei 2025) dan Starpath Reverbs (Juli dan November 2026). Jiyan, Yinlin, Jinhsi, Changli, Zhezhi, dan Xiangli Yao terakhir bisa dipilih di Starpath Reverbs pertama, sedangkan Camellya, Roccia, Phoebe, dan Brant di yang kedua.",
@@ -430,19 +442,48 @@ export default {
       en: ["Banner dates come from the official website, character and material data from the community wiki, and the builds and Anna's materials from player guides on the", "official Wuthering Waves Discord"],
     },
   },
+  // Halaman /panduan/: bagian pertama.
+  tabel: [
+    {
+      judul: t("Tujuh area di Sierra Buffalo", "The seven areas of Sierra Buffalo"),
+      ket: t(
+        "Ringkasan dari pengumuman wilayah barunya, 16 Desember. Kamu sampai di sini lewat prolog Main Quest Chapter V. Pemain RoseZayd menyarankan urutan Buffalo Rock, Hawks' Roost, Saltcoral Springs, lalu Brineheart dan Old Eden. Gambarnya milik Kuro Games.",
+        "Summarised from the new region notice of 16 December. You get here in the prologue of Main Quest Chapter V. Player RoseZayd suggests going to Buffalo Rock, Hawks' Roost, Saltcoral Springs, then Brineheart and Old Eden. Artwork by Kuro Games.",
+      ),
+      kolom: { id: ["Area", "Tempat penting", "Isinya", "Quest dan event"], en: ["Area", "Landmarks", "What it is", "Quests and events"] },
+      data: { id: wilayah("id"), en: wilayah("en") }, ikon: { url: fotoWilayah, kolom: [0], foto: true },
+    },
+  ],
   angka: [
     {
-      judul: t("Jadwal event versi 4.0", "Version 4.0 event schedule"),
-      ket: t("Dari patch notes resmi. Jam di bawah ini untuk server SEA, dalam WIB.", "From the official patch notes. All times are server time."),
+      judul: t("Musim dan aktivitas di Sierra Buffalo", "Seasons and activities in Sierra Buffalo"),
+      ket: t("Dari dua pengumuman wilayah barunya, 16 dan 17 Desember, dan kalender event resminya.", "From the two new region notices of 16 and 17 December, and the official event calendar."),
       baris: [
-        { nama: "Gifts of Wilderness", id: "Sampai 1 Februari, 02.59. Login tujuh hari: Radiant Tide ×5 dan Lustrous Tide ×5.", en: "Until 1 February, 03:59. Seven days of logging in: Radiant Tide ×5 and Lustrous Tide ×5." },
-        { nama: "Square Up: Game of Fate", id: "Sampai 1 Februari, 10.59. Event santai di Sierra Buffalo: Astrite ×1.200, livery Mechsuit First Light, dan Phantom: Wreck Shark.", en: "Until 1 February, 11:59. A leisure event around Sierra Buffalo: Astrite ×1,200, the Mechsuit livery First Light, and Phantom: Wreck Shark." },
-        { nama: "New Federation: An Invitation", id: "Selama versi 4.0. Lanjutkan Main Quest Chapter V Act I untuk Astrite sampai ×300.", en: "During version 4.0. Progress through Main Quest Chapter V Act I for up to Astrite ×300." },
-        { nama: "Traces of the Past", id: "31 Desember, 03.00 sampai 14 Januari, 02.59. Cari tempat dari foto-foto lama.", en: "31 December, 04:00 to 14 January, 03:59. Find the places shown in old photos." },
-        { nama: "Dream in the Shell", id: "14 Januari, 09.00 sampai 1 Februari, 02.59. Event login: Astrite ×800 dan livery Mechsuit Silence.", en: "14 January, 10:00 to 1 February, 03:59. Login event: Astrite ×800 and the Mechsuit livery Silence." },
-        { nama: "Sync Simulation", id: "14 Januari, 09.00 sampai 1 Februari, 02.59. Event tempur dengan Mechsuit.", en: "14 January, 10:00 to 1 February, 03:59. A Mechsuit combat event." },
-        { nama: "Beyond the Waves: Sierra Buffalo", id: "21 Januari, 03.00 sampai 1 Februari, 02.59. Tugas sekali sehari untuk Adventure Log.", en: "21 January, 04:00 to 1 February, 03:59. Once-a-day tasks that give Adventure Logs." },
-        { nama: "Mechsuit Prime, Buffalo Gold Rush, New Fed, Old Scars", id: "Permanen, jadi tidak perlu buru-buru.", en: "Permanent, so there is no rush." },
+        { nama: "Switch Season", id: "Buka panel Switch Season di peta untuk mengganti musim sendiri.", en: "Open the Switch Season panel on the map to change the season yourself." },
+        { nama: "Dry Season", id: "Air surut dan tanahnya kering.", en: "Water levels drop and the land turns arid." },
+        { nama: "Flood Season", id: "Remnant Creatures lebih aktif.", en: "Remnant Creatures grow more active." },
+        { nama: "Storm Season", id: "Langitnya hampir penuh ombak dan kawanan Flying Mirages. Terbuka di Union Level 8, sesudah kamu sampai di Hawks' Roost dalam Main Quest Rustbone's Plaint.", en: "Waves and swarms of Flying Mirages almost fill the sky. It unlocks at Union Level 8, once you reach Hawks' Roost in the Main Quest Rustbone's Plaint." },
+        { nama: "Spent Casings", id: "Didapat dari tab Goldrunner's Gazetteer, Bounty Hunt, dan Rain Curtain Race. Kumpulkan untuk menaikkan level Buffalo Gold Rush, dengan hadiah sampai Astrite ×500.", en: "Earned in the Goldrunner's Gazetteer, Bounty Hunt and Rain Curtain Race tabs. Collect them to raise your Buffalo Gold Rush level, for up to Astrite ×500." },
+        { nama: "Dream Pathway Relics", id: "Dreamcatcher bernama Anzeni kehilangan relik yang sudah dia kumpulkan.", en: "A Dreamcatcher named Anzeni has lost the relics he had gathered." },
+        { nama: "Bounties and Oddities", id: "Cari potongan poster buronan untuk Maggie Siringo. Informannya ada di sekitar papan buronan di Hawks' Roost.", en: "Find bounty poster scraps for Maggie Siringo. The informant wanders around the bounty board in Hawks' Roost." },
+        { nama: "Side Quest", id: "The Light That Descended from the Sky (lewat pesan WavesLine dari Freya), Heaven for a Day (di Buffalo Rock), dan Story of a Tin Dog (Carlov di Down Town).", en: "The Light That Descended from the Sky (a WavesLine message from Freya), Heaven for a Day (in Buffalo Rock) and Story of a Tin Dog (Carlov in Down Town)." },
+        { nama: "Tidal Supply Chest", id: "Satu sudah ditemukan pemain bernama Noodles, dari Exploration Quest The Sea with a Heart at Peace. Daftarnya masih bertambah.", en: "A player named Noodles has found one so far, from the Exploration Quest The Sea with a Heart at Peace. The list is still growing." },
+      ],
+    },
+    {
+      judul: t("Jadwal dan hadiah event versi 4.0", "Version 4.0 event schedule and rewards"),
+      ket: t("Dari patch notes dan kalender event resminya. Jam di bawah ini untuk server SEA, dalam WIB. UL berarti Union Level.", "From the official patch notes and event calendar. All times are server time. UL means Union Level."),
+      baris: [
+        { nama: "Gifts of Wilderness", id: "Sampai 1 Februari, 02.59. UL 8. Login tujuh hari: Radiant Tide ×5 dan Lustrous Tide ×5.", en: "Until 1 February, 03:59. UL 8. Seven days of logging in: Radiant Tide ×5 and Lustrous Tide ×5." },
+        { nama: "Square Up: Game of Fate", id: "Sampai 1 Februari, 10.59. UL 14, sesudah sampai di Old Eden atau meninggalkan Buffalo Rock. Astrite ×1.200, livery Mechsuit First Light, dan Phantom: Wreck Shark. Sesudah itu eventnya jadi permanen, tapi hadiah terbatasnya hilang.", en: "Until 1 February, 11:59. UL 14, after reaching Old Eden or leaving Buffalo Rock. Astrite ×1,200, the Mechsuit livery First Light, and Phantom: Wreck Shark. It then becomes permanent, without the limited-time rewards." },
+        { nama: "New Federation: An Invitation", id: "Sampai 1 Februari, 10.59. UL 14. Lanjutkan Main Quest Rustbone's Plaint untuk Astrite sampai ×300.", en: "Until 1 February, 11:59. UL 14. Progress through the Main Quest Rustbone's Plaint for up to Astrite ×300." },
+        { nama: "Traces of the Past", id: "31 Desember, 03.00 sampai 14 Januari, 02.59. UL 8, sesudah sampai di Old Eden. Dua foto per hari: tebak tempatnya di peta sampai skor 100, lalu potret ulang di sana. Astrite ×400.", en: "31 December, 04:00 to 14 January, 03:59. UL 8, after reaching Old Eden. Two photos a day: guess the spot on the map until you score 100, then recreate the shot there. Astrite ×400." },
+        { nama: "Bountiful Crescendo", id: "7 Januari, 03.00 sampai 14 Januari, 02.59. UL 14. Hadiah dobel dari Simulation dan Forgery Challenge.", en: "7 January, 04:00 to 14 January, 03:59. UL 14. Double rewards from Simulation and Forgery Challenges." },
+        { nama: "Dream in the Shell", id: "14 Januari, 09.00 sampai 1 Februari, 02.59. UL 8. Event login: Astrite ×800 dan livery Mechsuit Silence.", en: "14 January, 10:00 to 1 February, 03:59. UL 8. Login event: Astrite ×800 and the Mechsuit livery Silence." },
+        { nama: "Sync Simulation", id: "14 Januari, 09.00 sampai 1 Februari, 02.59. UL 14 dan punya Strider Mechsuit. Event tempur dengan Mechsuit: Astrite ×500.", en: "14 January, 10:00 to 1 February, 03:59. UL 14 with the Strider Mechsuit unlocked. A Mechsuit combat event: Astrite ×500." },
+        { nama: "Beyond the Waves: Sierra Buffalo", id: "21 Januari, 03.00 sampai 1 Februari, 02.59. UL 14. Tugas sekali sehari untuk Adventure Log: Astrite ×400 dan Lustrous Tide ×5.", en: "21 January, 04:00 to 1 February, 03:59. UL 14. Once-a-day tasks that give Adventure Logs: Astrite ×400 and Lustrous Tide ×5." },
+        { nama: "Chord Cleansing", id: "25 Januari, 03.00 sampai 1 Februari, 02.59. UL 19. Hadiah dobel dari Tacet Suppression, jadi waktu yang pas untuk mencari Echo.", en: "25 January, 04:00 to 1 February, 03:59. UL 19. Double rewards from Tacet Suppression, so a good time to farm Echoes." },
+        { nama: t("Permanen", "Permanent"), id: "Buffalo Gold Rush (Astrite ×500, UL 8), Mechsuit Prime (Astrite ×300, UL 14), dan New Fed, Old Scars (Astrite ×210, sesudah Rustbone's Plaint selesai). Tidak perlu buru-buru.", en: "Buffalo Gold Rush (Astrite ×500, UL 8), Mechsuit Prime (Astrite ×300, UL 14), and New Fed, Old Scars (Astrite ×210, after finishing Rustbone's Plaint). There is no rush." },
       ],
     },
     {
@@ -470,11 +511,14 @@ export default {
     },
     {
       judul: t("Convene gratis di versi 4.0", "Free Convenes in version 4.0"),
-      ket: t("Hadiah yang sudah diumumkan, di luar quest, eksplorasi, dan tantangan.", "Rewards announced so far, not counting quests, exploration and challenges."),
+      ket: t("Dijumlah dari kalender event dan pengumuman resminya, di luar peti, quest, dan mode tantangan.", "Added up from the official event calendar and notices, not counting chests, quests and challenge modes."),
       baris: [
         { nama: "Radiant Tide ×15", id: "×10 lewat mail (Union Level 2, sampai versi berikutnya) dan ×5 dari Gifts of Wilderness.", en: "×10 by mail (Union Level 2, until the next version) and ×5 from Gifts of Wilderness." },
-        { nama: "Lustrous Tide ×5", id: "Dari Gifts of Wilderness, untuk banner standar.", en: "From Gifts of Wilderness, for the standard banner." },
-        { nama: t("Astrite ×2.900", "Astrite ×2,900"), id: "×600 kompensasi untuk akun yang dibuat sebelum maintenance 22 Desember, ×300 dari New Federation: An Invitation, ×1.200 dari Square Up: Game of Fate, dan ×800 dari Dream in the Shell. Satu Convene butuh Astrite ×160.", en: "×600 in compensation for accounts made before the 22 December maintenance, ×300 from New Federation: An Invitation, ×1,200 from Square Up: Game of Fate, and ×800 from Dream in the Shell. One Convene costs Astrite ×160." },
+        { nama: "Lustrous Tide ×10", id: "×5 dari Gifts of Wilderness dan ×5 dari Beyond the Waves, untuk banner standar.", en: "×5 from Gifts of Wilderness and ×5 from Beyond the Waves, for the standard banner." },
+        { nama: t("Astrite ×3.600 dari event terbatas", "Astrite ×3,600 from limited events"), id: "×1.200 Square Up: Game of Fate, ×800 Dream in the Shell, ×500 Sync Simulation, ×400 Traces of the Past, ×400 Beyond the Waves, dan ×300 New Federation: An Invitation.", en: "×1,200 Square Up: Game of Fate, ×800 Dream in the Shell, ×500 Sync Simulation, ×400 Traces of the Past, ×400 Beyond the Waves and ×300 New Federation: An Invitation." },
+        { nama: t("Astrite ×1.010 dari event permanen", "Astrite ×1,010 from permanent events"), id: "×500 Buffalo Gold Rush, ×300 Mechsuit Prime, dan ×210 New Fed, Old Scars.", en: "×500 Buffalo Gold Rush, ×300 Mechsuit Prime and ×210 New Fed, Old Scars." },
+        { nama: t("Astrite ×600 kompensasi", "Astrite ×600 in compensation"), id: "Untuk akun yang dibuat sebelum maintenance 22 Desember.", en: "For accounts made before the 22 December maintenance." },
+        { nama: t("Totalnya", "In total"), id: "Astrite ×5.210. Satu Convene butuh Astrite ×160, jadi cukup untuk 32 Convene di luar Radiant Tide tadi.", en: "Astrite ×5,210. One Convene costs Astrite ×160, so that covers 32 Convenes on top of the Radiant Tides." },
       ],
     },
     {
@@ -484,7 +528,7 @@ export default {
         { nama: "Dreamcatcher Tide", id: "Dipakai di banner karakter kolaborasi. 50% dapat karakter bannernya, lalu 5★ berikutnya pasti.", en: "Used on the collab character banners. 50% for the featured character, then guaranteed on the next 5★." },
         { nama: "Shadowforge Tide", id: "Dipakai di banner senjata kolaborasi. 5★-nya pasti Spectral Trigger atau Skull Thrasher, sesuai bannernya.", en: "Used on the collab weapon banners. The 5★ is always that banner's weapon, Spectral Trigger or Skull Thrasher." },
         { nama: t("Hitungan jaminan", "Guarantee count"), id: "Hanya dibagi antar-banner kolaborasi, terpisah dari banner limited biasa.", en: "Shared only between the collab banners, and separate from regular limited banners." },
-        { nama: "Sweetdream Tuning", id: "Hadiah tambahan di 20, 40, 80, 120, 160, 200, 280, 360, dan 420 Convene. Totalnya Dreamcatcher Tide ×30 dan Dream's Edge Waveband ×2. Hitungan dari versi 3.4 masih terbawa.", en: "Extra rewards at 20, 40, 80, 120, 160, 200, 280, 360 and 420 Convenes, for a total of Dreamcatcher Tide ×30 and Dream's Edge Waveband ×2. Your count from version 3.4 still applies." },
+        { nama: "Sweetdream Tuning", id: "Hadiah tambahan di 20, 40, 80, 120, 160, 200, 280, 360, dan 420 Convene. Totalnya Dreamcatcher Tide ×30 dan At Dream's Edge - Waveband ×2 (Waveband Lucy atau Rebecca, pilih sendiri). Hitungan dari versi 3.4 masih terbawa.", en: "Extra rewards at 20, 40, 80, 120, 160, 200, 280, 360 and 420 Convenes, for a total of Dreamcatcher Tide ×30 and At Dream's Edge - Waveband ×2 (Lucy's or Rebecca's Waveband, your choice). Your count from version 3.4 still applies." },
       ],
     },
     {
@@ -524,7 +568,7 @@ export default {
       judul: t("Endstate Matrix: Nightmare's End", "Endstate Matrix: Nightmare's End"),
       ket: t("Siklus ketiga, versi 4.0 sampai 4.4, dalam lima fase. Dari pengumuman resminya.", "The third cycle, versions 4.0 to 4.4, in five phases. From the official notice."),
       baris: [
-        { nama: t("Syarat", "Requirements"), id: "Minimal 24 Crest di satu fase Hazard Zone, dan 3.500 poin di satu fase Respawning Waters: Torrents.", en: "At least 24 Crests in one Hazard Zone phase, and 3,500 points in one Respawning Waters: Torrents phase." },
+        { nama: t("Syarat", "Requirements"), id: "Minimal 24 Crest di satu fase Hazard Zone (Tower of Adversity), dan 3.500 poin di satu fase Respawning Waters: Torrents (Whimpering Wastes), sejak versi 3.2.", en: "At least 24 Crests in one Hazard Zone phase (Tower of Adversity), and 3,500 points in one Respawning Waters: Torrents phase (Whimpering Wastes), any time since version 3.2." },
         { nama: "Stability Accords", id: "Maksimal tiga tim. Menyelesaikannya membuka Singularity Expansion.", en: "Up to three teams. Clearing it unlocks Singularity Expansion." },
         { nama: "Singularity Expansion", id: "Jumlah tim bebas. Dengan 56.000 poin, Stability Accords di fase berikutnya bisa dilewati.", en: "Any number of teams. At 56,000 points you can skip Stability Accords in the next phase." },
         { nama: "Computational Support", id: "Tiga 5★ tertentu dengan Vigor penuh membuat musuh menerima DMG 45% lebih besar, dua kali per fase. Di fase ini pilihannya Carlotta, Cantarella, Cartethyia, Lupa, dan Phrolova.", en: "Three specific 5★ with full Vigor make enemies take 45% more DMG, twice per phase. This phase's choices are Carlotta, Cantarella, Cartethyia, Lupa and Phrolova." },
@@ -533,13 +577,17 @@ export default {
     },
     {
       judul: t("Bahan dan build Anna", "Anna's materials and build"),
-      ket: t("Dari dua panduan pemain di Discord resminya, 22 Desember. Build-nya pendapat mereka, dan bisa berubah.", "From two player guides on the official Discord, 22 December. The build is their opinion and may change."),
+      ket: t("Dari empat panduan pemain di Discord resminya, 22 dan 23 Desember. Build dan hitungan DMG-nya pendapat mereka, dan bisa berubah. Rotasi timnya ada di halaman Karakter.", "From four player guides on the official Discord, 22 and 23 December. The build and DMG figures are their opinion and may change. Team rotations are on the Characters page."),
       baris: [
-        { nama: t("Bahan level", "Ascension materials"), id: "Cagebreaker's Slough, Blood and Marrow, dan LF sampai FF Warborn Core.", en: "Cagebreaker's Slough, Blood and Marrow, and LF to FF Warborn Core." },
-        { nama: t("Bahan skill", "Skill materials"), id: "Rain-, Drizzle-, Shower-, dan Storm-Etched Stone, dan To Tomorrow dari bos mingguan.", en: "Rain-, Drizzle-, Shower- and Storm-Etched Stone, and To Tomorrow from the weekly boss." },
-        { nama: "Sonata", id: "Thorns of Ambition, lima buah.", en: "Thorns of Ambition, five pieces." },
-        { nama: t("Peran", "Role"), id: "Sub-DPS yang memperkuat karakter berikutnya.", en: "A sub-DPS who boosts the next character in." },
-        { nama: t("Teman tim", "Teammates"), id: "Suoming, atau Aemeath dengan Mornye atau Lucielle.", en: "Suoming, or Aemeath with Mornye or Lucielle." },
+        { nama: t("Bahan level", "Ascension materials"), id: "Cagebreaker's Slough ×46, Blood and Marrow ×60, Warborn Core (LF ×4, MF ×12, HF ×12, FF ×4), dan Shell Credit ×170.000.", en: "Cagebreaker's Slough ×46, Blood and Marrow ×60, Warborn Core (LF ×4, MF ×12, HF ×12, FF ×4) and Shell Credit ×170,000." },
+        { nama: t("Bahan skill", "Skill materials"), id: "Rain-, Drizzle-, Shower-, dan Storm-Etched Stone, Warborn Core, dan To Tomorrow ×26 dari bos mingguan.", en: "Rain-, Drizzle-, Shower- and Storm-Etched Stone, Warborn Core, and To Tomorrow ×26 from the weekly boss." },
+        { nama: t("Peran", "Role"), id: "Sub-DPS yang memperkuat karakter berikutnya: Outro Skill-nya memberi 15% All DMG Amplification, atau 40% di mode Tune Rupture.", en: "A sub-DPS who boosts the next character in: her Outro Skill gives 15% All DMG Amplification, or 40% in Tune Rupture mode." },
+        { nama: t("Pilih mode", "Which mode"), id: "Tune Concord untuk karakter yang mengandalkan Basic Attack, seperti Suoming dan Camellya. Tune Rupture untuk Aemeath.", en: "Tune Concord for carries who rely on Basic Attacks, such as Suoming and Camellya. Tune Rupture for Aemeath." },
+        { nama: "Sonata", id: "Thorns of Ambition ×5 dengan Polemos di mode Tune Concord. Di mode Tune Rupture pilihannya berbeda-beda: Reel of Spliced Memories, Moonlit Clouds, atau tetap Thorns of Ambition.", en: "Thorns of Ambition ×5 with Polemos in Tune Concord mode. For Tune Rupture the guides differ: Reel of Spliced Memories, Moonlit Clouds, or still Thorns of Ambition." },
+        { nama: t("Senjata lain", "Other weapons"), id: "Menurut Alex & Noela Gaming, Whisper of Sirens sekitar 11% di bawah Nightmare's Desire, dan Cosmic Ripples sekitar 12%. Pilihan 4★: Radiant Dawn, Augment, atau Variation.", en: "By Alex & Noela Gaming's figures, Whisper of Sirens is about 11% behind Nightmare's Desire and Cosmic Ripples about 12%. 4★ options are Radiant Dawn, Augment or Variation." },
+        { nama: t("Urutan skill", "Skill order"), id: "Forte Circuit dulu, sekitar 64% dari DMG-nya, lalu Resonance Liberation, sekitar 17%. Intro Skill paling akhir.", en: "Forte Circuit first, at about 64% of her DMG, then Resonance Liberation at about 17%. Intro Skill comes last." },
+        { nama: "Resonance Chain", id: "Tanpa Resonance Chain pun kemampuannya sudah lengkap.", en: "She is already fully functional without any." },
+        { nama: t("Perkiraan DMG tim", "Estimated team DMG"), id: "Per rotasi 25 sampai 30 detik: Suoming dan Mornye 2,34 juta, Aemeath dan Lupa 2,32 juta, Aemeath dan Mornye 2,17 juta. Dengan Lucielle, yang baru ada 14 Januari: 2,54 juta bersama Suoming dan 2,36 juta bersama Aemeath.", en: "Per 25 to 30 second rotation: Suoming and Mornye 2.34 million, Aemeath and Lupa 2.32 million, Aemeath and Mornye 2.17 million. With Lucielle, who arrives on 14 January: 2.54 million with Suoming and 2.36 million with Aemeath." },
       ],
     },
     {
@@ -558,6 +606,10 @@ export default {
     ket: t("Dibagikan di Discord resminya, dan sebagian dipilih adminnya untuk channel featured-guides. Semuanya dalam bahasa Inggris.", "Shared on the official Discord, some picked by its staff for the featured-guides channel. All in English."),
     daftar: [
       { nama: "Returning Player Guide 4.0", oleh: "Alex & Noela Gaming", waktu: "2026-12", url: D + "1584864587063492658", id: "urutan yang perlu dikerjakan pemain lama, dengan video", en: "what returning players should do first, with a video" },
+      { nama: "Sierra Buffalo Guide", oleh: "RoseZayd", waktu: "2026-12", url: D + "1584938986529366127", id: "tujuh infografis: wilayah, Mechsuit, tempat mencari Echo, jadwal, dan build", en: "seven infographics on the areas, the Mechsuit, Echo farming, the schedule and builds" },
+      { nama: "Anna Guide", oleh: "Alex & Noela Gaming", waktu: "2026-12", url: D + "1584861073025015898", id: "senjata, Echo, dan perbandingan DMG tiap tim", en: "weapons, Echoes and a DMG comparison of each team" },
+      { nama: "Anna Build Infographic Guide", oleh: "WW Echoes", waktu: "2026-12", url: D + "1585188017545547866", id: "tiga tim Anna, dengan perlengkapan semua anggotanya", en: "three Anna teams, with gear for every member" },
+      { nama: "Resonator Rotation Cards 4.0", oleh: t("pemain di Discord resminya", "a player on the official Discord"), waktu: "2026-12", url: D + "1585229070545977354", id: "rotasi Anna dengan Suoming, Aemeath, dan Hiyuki, dari yang mudah sampai yang sulit", en: "Anna rotations with Suoming, Aemeath and Hiyuki, from easy to hard" },
       { nama: "Anna Material & Farming Route", oleh: "WW Echoes", waktu: "2026-12", url: D + "1584843001321226321", id: "semua bahan Anna dan rute mengambilnya", en: "all of Anna's materials and a route to collect them" },
       { nama: "Anna, Aemeath & Mornye Pull and Build Guide", oleh: "WW Echoes", waktu: "2026-12", url: D + "1584845018705956995", id: "analisis banner paruh pertama 4.0", en: "an analysis of the first-half 4.0 banners" },
       { nama: "Check This Before Spending Your Astrites", oleh: "Setsuna", waktu: "2026-12", url: D + "1584857967663120504", id: "cara menentukan banner mana yang perlu akunmu", en: "how to decide which banner your account needs" },
@@ -571,6 +623,7 @@ export default {
       { nama: "Whimpering Wastes In-depth Guide", oleh: "wakocoke", waktu: "2026-08", url: D + "1534093355544219780", id: "cara poinnya dihitung, daftar musuh, dan tips, dengan video", en: "how points work, the enemies and tips, with a video" },
       { nama: "Efficient Use of Weekly Material", oleh: "sean6919", waktu: "2025-10", url: D + "1433408920646455378", id: "skill mana yang layak dinaikkan sampai level 10", en: "which skills are worth raising to level 10" },
       { nama: "Tidal Supply Chests Locations", oleh: "Noodles", waktu: "2026-10", url: D + "1555474782722457660", id: "letak peti berisi Lustrous Tide, versi 2.0 sampai 3.7", en: "chests that hold Lustrous Tides, versions 2.0 to 3.7" },
+      { nama: "Tidal Supply Chests Locations 4.0", oleh: "Noodles", waktu: "2026-12", url: D + "1585340915310919680", id: "lanjutannya untuk Sierra Buffalo, masih dilengkapi", en: "the Sierra Buffalo follow-up, still being filled in" },
       { nama: "Wuthering Waves Changelogs", oleh: "Noodles", waktu: "2026-12", url: "https://github.com/noodlescritic/WutheringWavesArchive/tree/main/Changelogs", id: "arsip bug dan perbaikan yang diumumkan di dalam game", en: "an archive of known issues and fixes posted in the game" },
     ],
   },
