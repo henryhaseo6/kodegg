@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:31:43.944Z",
+ "updatedAt": "2026-12-24T17:06:55.924Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2720,6 +2720,22 @@
     }
    }
   ],
+  "ghoul-re": [
+   {
+    "id": "1585703737011079280",
+    "waktu": "2026-12-24T17:00:31.854Z",
+    "url": "https://www.roblox.com/events/7308498544680370841",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas update: kakujas, senjata, dan perluasan map baru",
+     "en": "Christmas update: new kakujas, weapons and map expansion"
+    },
+    "isi": {
+     "id": "Christmas update membawa 2 kakujas baru, perluasan map baru, 4 senjata baru, dan banyak lagi.",
+     "en": "The Christmas update brings 2 new kakujas, a new map expansion, 4 new weapons and much more."
+    }
+   }
+  ],
   "glorybound": [
    {
     "id": "1583846508053996410",
@@ -3403,6 +3419,23 @@
     "isi": {
      "id": "Update Natal menambahkan Christmas Case baru, GLOVES, map baru, Ranked Season baru, Battlepass baru, dan 2 Winter Exclusives baru.",
      "en": "The Christmas update adds a new Christmas Case, GLOVES, a new map, a new Ranked Season, a new Battlepass, and 2 new Winter Exclusives."
+    }
+   }
+  ],
+  "knife-for-animals": [
+   {
+    "id": "1585696214152912426",
+    "waktu": "2026-12-24T16:30:38.265Z",
+    "url": "https://www.roblox.com/events/8772658706709086863",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Tiga event Christmas Admin Abuse di Knife For Animals",
+     "en": "Three Christmas Admin Abuse events in Knife For Animals"
+    },
+    "isi": {
+     "id": "CRAZY Christmas Admin Abuse 1 pada 24 Desember, EVIL SANTA TAKE-OVER pada 25 Desember, lalu EVEN CRAZIER Christmas Admin Abuse 3 pada 26 Desember.",
+     "en": "CRAZY Christmas Admin Abuse 1 is on 24 December, EVIL SANTA TAKE-OVER on 25 December, then EVEN CRAZIER Christmas Admin Abuse 3 on 26 December."
     }
    }
   ],
@@ -5345,6 +5378,20 @@
   ],
   "san-diego-border-roleplay": [
    {
+    "id": "1585703703280436498",
+    "waktu": "2026-12-24T17:00:23.812Z",
+    "url": "https://www.roblox.com/events/8541352034889237145",
+    "jenis": "update",
+    "judul": {
+     "id": "Museum Heist dan BODYKITS di San Diego Border Roleplay",
+     "en": "Museum Heist and BODYKITS in San Diego Border Roleplay"
+    },
+    "isi": {
+     "id": "Pemain bisa ikut heist baru bernama Museum Heist. Update ini juga membawa BODYKITS.",
+     "en": "Players can take part in a new heist called the Museum Heist. This update also brings BODYKITS."
+    }
+   },
+   {
     "id": "1581355096514947143",
     "waktu": "2026-12-12T17:00:35.166Z",
     "url": "https://www.roblox.com/events/5917771838341120780",
@@ -5618,6 +5665,23 @@
      "en": [
       "Legacy Frost Kings: all previously caught ones become exclusive Legacy Frost Kings with their original earnings"
      ]
+    }
+   }
+  ],
+  "sniper-arena": [
+   {
+    "id": "1585677328024494902",
+    "waktu": "2026-12-24T15:15:35.461Z",
+    "url": "https://www.roblox.com/events/7136746006290498303",
+    "jenis": "event",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "Xmas EVENT P2 hadirkan [HSCRT] Series baru",
+     "en": "Xmas EVENT P2 brings the new [HSCRT] Series"
+    },
+    "isi": {
+     "id": "[HSCRT] Series yang baru kini tersedia dalam Xmas EVENT P2.",
+     "en": "The new [HSCRT] Series is now available in Xmas EVENT P2."
     }
    }
   ],
@@ -8092,7 +8156,14 @@
   "1585686181109113051": "0da911491420",
   "1585688613876793854": "73b6eb2b6aea",
   "1585687131538329713": "a90e15c6fd5a",
-  "1585690192508410204": "9a6ab2b4891b"
+  "1585690192508410204": "9a6ab2b4891b",
+  "1585703741448318381": "e8f015c4c6f8",
+  "1585703638427749076": "ea42a4f93248",
+  "1585696214152912426": "1ffe4677d770",
+  "1585677328024494902": "e55e59c50c96",
+  "1585703703280436498": "a76ec5e99132",
+  "1585703737011079280": "7d19024a01af",
+  "1585703546501009595": "a8e3106debd1"
  },
  "ditahan": []
 }

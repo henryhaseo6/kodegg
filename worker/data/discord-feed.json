@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:01:23.330Z",
+ "updatedAt": "2026-12-24T17:01:19.911Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -12208,11 +12208,6 @@
      "code": "60KLIKES",
      "reward": "Reset status and skill tree",
      "endsAt": "2026-12-24T21:20:05.998Z"
-    },
-    {
-     "code": "80KDC",
-     "reward": null,
-     "endsAt": "2026-12-24T21:20:05.998Z"
     }
    ],
    "kanal": "1584114733475438642",
@@ -13151,7 +13146,7 @@
     {
      "code": "WINTERGIFTNTE",
      "reward": null,
-     "endsAt": null
+     "endsAt": "2027-01-31T15:59:00.000Z"
     }
    ],
    "kandidat": [
@@ -13160,7 +13155,7 @@
      "status": "aktif"
     }
    ],
-   "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1769875140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
+   "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1801411140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
    "ai": true
   },
   {

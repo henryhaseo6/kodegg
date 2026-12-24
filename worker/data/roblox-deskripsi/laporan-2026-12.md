@@ -4895,3 +4895,42 @@ Versi 2026-12-24 16:02 UTC · berubah +3/−11 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem dalam deskripsi.
 
+## 2026-12-24 17:06 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 4 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **XMASEVE** · +1 Heat a Knife — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Heat a Knife · 9657 pemain · [deskripsi](https://www.roblox.com/games/91619100760084/)
+Versi 2026-12-24 17:01 UTC · berubah +3/−2 baris
+  + `Latest codes:`
+  + `UPDATE1 (Heat + Wins and 2x heat potion)`
+  + `XMASEVE (Candy canes + 2x heat potion)`
+  − `Latest code: UPDATE1`
+  − `(Heat + Wins and 2x heat potion)`
+Kode:
+- **UPDATE1** — hadiah: Heat + Wins and 2x heat potion — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **XMASEVE** — hadiah: Candy canes + 2x heat potion — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Blox Fruits · 980182 pemain · [deskripsi](https://www.roblox.com/games/2753915549/)
+Versi 2026-12-24 17:01 UTC · berubah +1/−0 baris
+  + `☠️ MYTHICAL VENOM REWORK + Holiday Event ❄️`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis dalam deskripsi.
+
+### Simple Drift · 2547 pemain · [deskripsi](https://www.roblox.com/games/72708474319092/)
+Versi 2026-12-24 17:01 UTC · berubah +1/−1 baris
+  + `🎄 CHRISTMAS LIMITED DROP: 250 Midnight Editions, Dec 25 at 9 AM ET!`
+  − `🎄 CHRISTMAS LIMITED DROP: 250 Midnight Editions, Dec 25 at 7 PM ET!`
+Kode:
+- **12.5K** — hadiah: FREE Encore wrap — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTER** — hadiah: $5,000 + 1 hour of 2x cash — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: NEXT CODE @ 17,500 LIKES adalah target like, bukan kode. Tanda seru di akhir kalimat hadiah dibuang sebagai tanda baca.
+
+### The Woods · 2519 pemain · [deskripsi](https://www.roblox.com/games/74839905851803/)
+Versi 2026-12-24 17:01 UTC · berubah +1/−1 baris
+  + `⚡ 22 POWERS - Blood Manipulation, Rock Hard, Laser Vision, Flight, Pyrokinesis, Invisibility, Tendrils, Warp Speed, Sonic Scream, Nuke and m`
+  − `⚡ 19 POWERS - Blood Manipulation, Rock Hard, Laser Vision, Flight, Pyrokinesis, Invisibility, Tendrils, Warp Speed, Sonic Scream, Nuke and m`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode ada di tab CODES tanpa menuliskannya.
+
