@@ -904,6 +904,22 @@ test("Deceive: lima kode resmi yang semuanya aktif, gambarnya ada, dan angkanya 
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Get A Grip: 13 kode resmi, dua diragukan, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const c = catatanGame("get-a-grip"), manual = pesanManual().filter((p) => p.game === "get-a-grip"), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(new Set(resmi).size, 13);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  const h = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-24T10:00:00Z"), manual });
+  assert.deepEqual(h.aktif.get("get-a-grip").map((k) => [k.code, !!k.cekKuota]).sort(), [["10MILLION", true], ["CHRISTMAS", false], ["MAPREWORK", true]]);
+  for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
+
 test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");

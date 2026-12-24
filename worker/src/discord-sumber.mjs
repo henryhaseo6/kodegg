@@ -227,6 +227,10 @@ export const SERVER_RESMI = [
   // Kizuna (22 Des 2026): #announcements menaut place 79285429406839 dan grup 206710124 (Kizuna High), pemilik gamenya di Roblox, dan jam
   // semua updatenya cocok dengan event resminya. Undangannya alamat khusus server itu sendiri ("New vanity url", 31 Agu 2026).
   { guildId: "1534551286375120979", game: "kizuna", platform: "roblox", server: "Kizuna", invite: "https://discord.gg/kizunahigh" },
+  // Get A Grip (24 Des 2026): server studionya, Intermediate Studios, bernama sama dengan grup pemilik gamenya di Roblox (33026353).
+  // #announcements menaut place 76145207802145 dan grup itu, dan update 18 Des cocok dengan event resminya. Undangannya permanen,
+  // dicek lewat API undangan Discord. Servernya juga memuat game lain studio ini.
+  { guildId: "962331206509281310", game: "get-a-grip", platform: "roblox", server: "Intermediate Studios", invite: "https://discord.gg/bD63DgzQUx" },
   // Deceive (22 Des 2026): "This is the OFFICIAL Deceive community Discord Server!". Pengumumannya menyebut place 107432910600267 dan
   // romeupro2, pembuat gamenya di Roblox, dan kode BETA + DECEIVE di sana sama dengan di deskripsi resminya. Undangannya permanen,
   // dicek lewat API undangan Discord.
