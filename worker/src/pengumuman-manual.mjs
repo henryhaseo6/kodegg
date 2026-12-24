@@ -770,6 +770,19 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-06-17T15:12:53Z", id: "1516822955076747286", mati: true,
       teks: "Promo Code\nThe Warlock is here! Celebrate the arrival of our newest Class with a special Promo Code! Head to diabloimmortalredeem.com to redeem the code HELLOBEYSME" },
   ].map(({ id, ...e }) => ({ game: "diablo", platform: "mobile", server: "Diablo Immortal #announcements", url: `https://discord.com/channels/1306678804848185344/1316441201821483008/${id}`, ...e })),
+  // Blox Fruits (Roblox) — semua kode yang pernah ditulis utuh di Discord resminya (ekspor pemilik situs 24 Des 2026, pesan 2019–22 Des 2026).
+  // Kode di video YouTube-nya hanya disebut "berlaku seminggu" tanpa ditulis, jadi tidak dicatat di sini. EASTEREXP dan fudd10 tak pernah
+  // diberi tanggal habis dan masih dicatat aktif oleh sumber lain; yang lain sudah mati (UPD14 menggantikan 1BILLION, 20 Mar 2021).
+  ...[
+    ["2019-12-25T09:04:00Z", "announcements", "659320617035890708", true, [{ code: "XMAS", reward: "Stat Refund" }], "Use code XMAS for a free stat refund! Expires Friday."],
+    ["2021-01-09T07:24:00Z", "announcements", "797365073738858527", true, [{ code: "SHUTDOWNFIX" }], "Sorry for the shutdown - use code: SHUTDOWNFIX when you rejoin!"],
+    ["2021-01-11T09:42:00Z", "announcements", "798124785094623293", true, [{ code: "SHUTDOWNFIX2", reward: "2x EXP (40 minutes)" }], "Use code SHUTDOWNFIX2 for 40 minutes of 2x exp"],
+    ["2021-02-26T07:11:00Z", "announcements", "814756597145665586", true, [{ code: "1BILLION", reward: "2x EXP (2 hours)" }], "use code 1BILLION for 2x exp for 2 hours"],
+    ["2021-03-20T04:32:00Z", "game-updates", "822688977408622592", true, [{ code: "UPD14" }], "Disabled 1 billion code. New code: UPD14"],
+    ["2021-05-14T00:44:00Z", "server-announcements", "842562933825339423", false, [{ code: "fudd10" }], "Use code fudd10 in blox fruits"],
+    ["2022-10-06T01:33:00Z", "server-announcements", "1027393039678849064", true, [{ code: "GAMERROBOT_YT", reward: "2x EXP (20 minutes)" }], "NEW CODE: “GAMERROBOT_YT” (2x EXP boost for 20 minutes)"],
+    ["2026-03-28T16:06:00Z", "announcements", "1487482967021453542", false, [{ code: "EASTEREXP", reward: "2x EXP (20 minutes)" }], ":egg: 20 mins 2x EXP code: EASTEREXP"],
+  ].map(([waktu, kanal, id, mati, kode, teks]) => ({ game: "bloxfruits", platform: "roblox", server: `Blox Fruits #${kanal}`, waktu, ...(mati ? { mati: true } : {}), dariTeks: true, url: `https://discord.com/channels/586704051148816385/${{ announcements: "586706702649524234", "game-updates": "586709988978851841", "server-announcements": "587000520791818251" }[kanal]}/${id}`, teks, kode })),
   // Evade (Roblox) — thread "Codes" di forum #faq Discord resminya (ekspor pemilik situs 24 Des 2026). Staf mencatat tiap kode di sana
   // dan mengedit pesannya dari centang menjadi silang saat kodenya mati. WINTERISHERE2026 HANYA diumumkan di sana: tak ada di
   // #announcements, #change-log, atau #news, jadi kode Evade berikutnya perlu di-Forward dari thread itu.

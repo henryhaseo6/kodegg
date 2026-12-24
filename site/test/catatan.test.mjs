@@ -944,6 +944,23 @@ test("Toilet Tower Defense: kode resminya benar, potret dan gambarnya ada, dan a
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Blox Fruits: kode resmi lama hanya mengonfirmasi, kode mati tetap mati, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const c = catatanGame("bloxfruits"), manual = pesanManual().filter((p) => p.game === "bloxfruits"), resmi = new Set(manual.flatMap((p) => p.kode.map((k) => k.code)));
+  for (const k of c.update.flatMap((u) => u.kode)) assert.ok(resmi.has(k), k);
+  const h = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-24T13:00:00Z"), manual });
+  assert.equal(h.aktif.get("bloxfruits"), undefined);
+  assert.deepEqual(h.lama.get("bloxfruits").map((k) => k.code).sort(), ["EASTEREXP", "fudd10"]);
+  assert.equal(h.mati.filter((k) => k.game === "bloxfruits").length, 6);
+  for (const g of [...c.gambar, ...c.update.map((u) => u.gambar).filter(Boolean)]) assert.ok(existsSync(new URL(`../public${g.src}`, import.meta.url)), g.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
+
 test("Evade: satu kode resmi aktif, kode mati tetap mati, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
