@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:05:52.706Z",
+ "updatedAt": "2026-12-24T13:22:22.074Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -21,7 +21,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585569841538932872",
-  "1582830229150499087": "1585639342410567803",
+  "1582830229150499087": "1585648413708390513",
   "1583047144301006979": "1585625650167943259",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585583139722629142",
@@ -30,7 +30,7 @@
   "1583710403215630387": "1585642655856205946",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585642854783524986",
+  "1584114733475438642": "1585648607753797643",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585622669364039747",
   "1584636479571886150": "1585533062534664276",
@@ -13797,19 +13797,9 @@
      "status": "baru"
     }
    ],
-   "cuplikan": "Merry Christmas to everyone to celebrate it, for this occasion we've activated a **250%** currency boost ONLY for this weekend do NOT miss it ( This will be our final major boost ) Use Code: `MERRYCHRISTMASEVEAC` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusa",
-   "gambarSejak": "2026-12-24T13:05:52.673Z",
+   "cuplikan": "Merry Christmas to everyone to who celebrates it, for this occasion we've activated a **250%** currency boost ONLY for this weekend do NOT miss it ( This will be our final major boost ) Use Code: `MERRYCHRISTMASEVEAC` Game Link: https://www.roblox.com/games/107573139811370/Anime-",
    "ai": true,
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-24T13:22:15.591Z",
-    "gambar": 1,
-    "jejak": [
-     "AUNUUMEO",
-     "CRUSADERS"
-    ]
-   }
+   "gambarSejak": "2026-12-24T13:05:52.673Z"
   },
   {
    "id": "1585643469064634481",
@@ -13822,6 +13812,63 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Happy macros be sure to spend time with your family and loved ones"
+  },
+  {
+   "id": "1585648413708390513",
+   "waktu": "2026-12-24T13:20:41.751000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585628957913522217",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2136069376231010326 Astral Glamor | Ellen \"I'd rather just prove it with actions than waste my breath explaining.\" #HonkaiStarRail #StarRail #Ellen ``💖37 🔁3``"
+  },
+  {
+   "id": "1585648544805691617",
+   "waktu": "2026-12-24T13:08:05.680Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585645242516775013",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136024079828463675> Post-Lament Anthropocene: Enemies—Polemos An aggregate of the lingering frequencies of those who died in the Resonator Wa",
+   "ai": true
+  },
+  {
+   "id": "1585648577022271630",
+   "waktu": "2026-12-24T13:08:06.046Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585645244052148246",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136039191435702473> Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, Westbound\" is now available on Spotify, Apple Music, a",
+   "ai": true
+  },
+  {
+   "id": "1585648607753797643",
+   "waktu": "2026-12-24T13:08:06.801Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585645247218851954",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136054288069935308> Snuggle up and keep the winter chill at bay. Turn up a brisk tune, and make this winter night your own. #NewFederation #C",
+   "ai": true
   }
  ]
 }
