@@ -1165,6 +1165,8 @@ export const PENGUMUMAN_MANUAL = [
     // Dicocokkan dengan teks utuh event-nya 24 Des 2026. LetItSnow: "It works until December 15" → arsip.
     { game: "grand-blue", nama: "Grand Blue", event: "1060780714915660334", waktu: "2026-12-23T20:00:14Z", teks: "Code ChristmasUpdate: 1,000 Celestial Coins, 20 Trait Rerolls, 10 Race Rerolls and a Fruit Chest\nCode FreshStart: a free Stat Reset", kode: [{ code: "ChristmasUpdate", reward: "1,000 Celestial Coins, 20 Trait Rerolls, 10 Race Rerolls and a Fruit Chest" }, { code: "FreshStart", reward: "a free Stat Reset" }] },
     { game: "grand-blue", nama: "Grand Blue", event: "6341004849963991693", waktu: "2026-12-08T21:00:14Z", mati: true, teks: "Use code LetItSnow for 1,000 Celestial Coins, 25 Trait Rerolls, 10 Race Rerolls, a Fruit Chest, a Gold present and a Gold Christmas present. It works until December 15.", kode: [{ code: "LetItSnow", reward: "1,000 Celestial Coins, 25 Trait Rerolls, 10 Race Rerolls, a Fruit Chest, a Gold present and a Gold Christmas present" }] },
+    // Dicocokkan dengan teks utuh event-nya 24 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
+    { game: "rensselaer-county", nama: "Rensselaer County", event: "5730040511794905753", waktu: "2026-12-23T23:30:01Z", teks: "CODE: CHRISTMAS26", kode: [{ code: "CHRISTMAS26" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
