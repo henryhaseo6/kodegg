@@ -18,21 +18,26 @@ export default {
       en: "How to get the best units, which relics and traits fit, free Trait Remnants, and tips from the developer.",
     },
   },
-  diperbarui: "2026-12-22T03:05:00Z",
+  diperbarui: "2026-12-24T19:19:00Z",
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
   },
   mendatang: [
     {
+      sampai: "2026-12-28T12:00:00Z",
+      id: ["Currency boost 250% selama akhir pekan ini", "Diumumkan 24 Desember bersama kode MERRYCHRISTMASEVEAC. Developer menyebutnya boost besar terakhir, dan jam berakhirnya tidak ditulis."],
+      en: ["250% currency boost for this weekend only", "It was announced on 24 December together with the code MERRYCHRISTMASEVEAC. The developer calls it the final major boost and did not give an end time."],
+    },
+    {
+      sampai: "2027-01-01T00:00:00Z",
+      id: ["Event Natal berikutnya segera rilis", "Developer menulisnya pada 24 Desember, tanpa tanggal."],
+      en: ["Another Christmas event is coming really soon", "The developer said so on 24 December, without giving a date."],
+    },
+    {
       sampai: "2026-12-25T08:37:00Z",
       id: ["Snowflakes +70% sampai sekitar 25 Desember", "Boost ini diumumkan 21 Desember untuk 4 hari, bersama kode CHRISTMASSPIRITRUKIA. Jam berakhirnya tidak ditulis developer."],
       en: ["Snowflakes +70% until around 25 December", "The boost was announced on 21 December for 4 days, together with the code CHRISTMASSPIRITRUKIA. The developer did not give an end time."],
-    },
-    {
-      sampai: "2026-12-20T20:00:00Z",
-      id: ["Dracula pergi 20 Desember", "Dracula (Sealed) dijual 500 Event Tokens di Event Shop, satu per pemain. Versi ini tidak bisa di-trade dan tidak bisa shiny."],
-      en: ["Dracula leaves on 20 December", "Dracula (Sealed) costs 500 Event Tokens in the Event Shop, one per player. This version cannot be traded or shiny."],
     },
     {
       sampai: "2026-12-31T17:00:00Z",

@@ -1,5 +1,5 @@
 // Riwayat kode Neverness to Everness di Discord resminya (NTE Global Official #gift-code), ekspor lengkap channel itu
-// dari pemilik situs 21 Des 2026: 19 pesan, 30 Apr – 9 Des 2026. Jam UTC dari pesannya, masa berlaku dari stempel
+// dari pemilik situs 21 Des 2026: 19 pesan, 30 Apr – 9 Des 2026, ditambah pesan 24 Des lewat Forward (hadiahnya ditulis sebagai emoji item). Jam UTC dari pesannya, masa berlaku dari stempel
 // waktu Discord ("Available until <t:…>").
 //
 // Siaran pratinjau tiap versi memberi tiga kode yang cuma hidup 2–5 hari, dan situs lain sering membiarkannya aktif:
@@ -29,6 +29,7 @@ const RIWAYAT = [
   ["2026-10-28T12:16:47Z", "1564976225087127575", "2026-11-01T15:59:00Z", [["INVALIDNUMBER", "Annulith ×100 · Light Dye ×5 · Rising Hunter Guide ×5 · Beetle Coin ×4000"], ["HIOLDFRIEND", "Annulith ×100 · Colorless Dye ×5 · Senior Hunter Guide ×5 · Beetle Coin ×6000"], ["EXENORESPONSE", "Annulith ×100 · Colorless Dye ×2 · Elite Hunter Guide ×2 · Beetle Coin ×12000"]]],
   ["2026-11-11T12:47:27Z", "1570057372993593425", "2026-11-30T15:59:00Z", [["CALLELYMS", "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×20000"]]],
   ["2026-12-09T12:28:12Z", "1580199388461142027", "2026-12-13T15:59:00Z", [["CRAZYPUKALAND", "Annulith ×100 · Light Dye ×5 · Rising Hunter Guide ×5 · Beetle Coin ×4000"], ["RVRomance", "Annulith ×100 · Colorless Dye ×5 · Senior Hunter Guide ×5 · Beetle Coin ×6000"], ["FINALE1223", "Annulith ×100 · Colorless Dye ×2 · Elite Hunter Guide ×2 · Beetle Coin ×12000"]]],
+  ["2026-12-24T10:10:50Z", "1585600632931356833", "2027-01-31T15:59:00Z", [["WINTERGIFTNTE", "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×50000"]]],
 ];
 
 export const RIWAYAT_NTE = RIWAYAT.map(([waktu, id, berlaku, kode]) => ({

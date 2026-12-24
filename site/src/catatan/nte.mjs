@@ -18,7 +18,7 @@ const gambar = (berkas, id, en, { tinggi = 432, besar = true } = {}) => ({
 const UPDATE = [
   {
     // Tampil sendiri begitu versinya rilis (lihat `tayang` di bawah).
-    waktu: "2026-12-23T03:00:00Z", besar: true, kode: ["CRAZYPUKALAND", "RVRomance", "FINALE1223"], url: A + "gamenews/20261221/265734.html",
+    waktu: "2026-12-23T03:00:00Z", besar: true, kode: ["CRAZYPUKALAND", "RVRomance", "FINALE1223", "WINTERGIFTNTE"], url: A + "gamenews/20261221/265734.html",
     gambar: gambar("1.6", "Gambar resmi NTE versi 1.6, Crimson Vows and Final Bows", "Official art for NTE version 1.6, Crimson Vows and Final Bows"),
     id: ["Version 1.6: Crimson Vows and Final Bows", "Episode utama baru A Carnival Night to Forget, dengan Nitsa di paruh pertama dan Ellie di paruh kedua."],
     en: ["Version 1.6: Crimson Vows and Final Bows", "A new main episode, A Carnival Night to Forget, with Nitsa in the first half and Ellie in the second."],
@@ -170,7 +170,7 @@ export default {
       "The version 1.6 schedule, the 90-roll guarantee, materials for Nitsa, when new codes appear, City Tycoon and café staff.",
     ),
   },
-  diperbarui: "2026-12-22T10:03:33Z",
+  diperbarui: "2026-12-24T19:19:00Z",
   gambarAtas: { src: "/assets/catatan/nte-atas.webp", besar: "/assets/catatan/nte-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Hotta Studio",
   ringkas: t(
@@ -179,14 +179,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-22T21:59:00Z",
-      id: ["Board Exe dan Chaos sampai 23 Desember, 04.59 WIB", "Tukar juga hadiah kosmetik di halaman Readout Perks dan Fogshroud Perks sebelum itu. Event versi 1.5 juga selesai di jam yang sama."],
-      en: ["The Exe and Chaos boards end on 22 December, 21:59 UTC", "Claim their cosmetics on the Readout Perks and Fogshroud Perks pages before then. Version 1.5 events end at the same time."],
-    },
-    {
-      sampai: "2026-12-23T03:00:00Z",
-      id: ["Versi 1.6 dibuka 23 Desember, sekitar 10.00 WIB", "Maintenance mulai 05.00 WIB, dan kompensasinya Annulith ×600. Di hari rilis biasanya ada satu kode baru, jadi cek lagi halaman ini."],
-      en: ["Version 1.6 opens on 23 December, around 03:00 UTC", "Maintenance starts on 22 December at 22:00 UTC, with Annulith ×600 as compensation. Release days usually bring one new code, so check this page again."],
+      sampai: "2027-01-31T15:59:00Z",
+      id: ["WINTERGIFTNTE habis 31 Januari, 22.59 WIB", "Isinya Annulith ×30, Senior Hunter Guide ×3, dan Fons ×50.000."],
+      en: ["WINTERGIFTNTE ends on 31 January at 15:59 UTC", "It gives Annulith ×30, Senior Hunter Guide ×3 and Fons ×50,000."],
     },
     {
       sampai: "2027-01-12T21:59:00Z",
@@ -301,7 +296,7 @@ export default {
       ket: t("Dihitung dari semua kode di channel gift-code Discord resminya, April sampai Desember 2026.", "Worked out from every code in the gift-code channel on the official Discord, April to December 2026."),
       baris: [
         { nama: t("Siaran pratinjau", "Preview streams"), id: "3 kode dengan total 300 Annulith, 11 sampai 14 hari sebelum versi baru. Sejak versi 1.4 berlaku 4 hari, sebelumnya cuma 2 hari.", en: "3 codes worth 300 Annulith in total, 11 to 14 days before a new version. Since version 1.4 they last 4 days, and before that only 2." },
-        { nama: t("Hari rilis versi", "Version release day"), id: "1 kode berisi 30 Annulith di hari rilis versi 1.1, 1.2, 1.4, dan 1.5. Jadi cek lagi tanggal 23 Desember.", en: "1 code with 30 Annulith on the release day of versions 1.1, 1.2, 1.4 and 1.5. So check again on 23 December." },
+        { nama: t("Hari rilis versi", "Version release day"), id: "1 kode berisi 30 Annulith di hari rilis versi 1.1, 1.2, 1.4, dan 1.5. Sesudah versi 1.6 rilis, WINTERGIFTNTE keluar sehari kemudian, 24 Desember.", en: "1 code with 30 Annulith on the release day of versions 1.1, 1.2, 1.4 and 1.5. WINTERGIFTNTE came a day after the release of version 1.6, on 24 December." },
         { nama: t("Siaran berikutnya", "The next stream"), id: "Belum diumumkan. Kalau jaraknya sama seperti tiga versi terakhir, sekitar 20 Januari.", en: "Not announced yet. If it follows the last three versions, around 20 January." },
         { nama: t("Kode berkuota", "Codes with limited stock"), id: "Sekali saja sejauh ini: NTENIGHT1021 pada 21 Oktober, yang bisa habis sebelum tanggalnya.", en: "Only once so far: NTENIGHT1021 on 21 October, which could run out before its end date." },
       ],

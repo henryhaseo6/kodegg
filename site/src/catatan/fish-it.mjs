@@ -16,12 +16,32 @@ export default {
       en: "Charybdis boss times, how to craft the Withering and Voidspire Rods, SECRET fish locations, charms and halo colors.",
     },
   },
-  diperbarui: "2026-12-20T04:49:00Z",
+  diperbarui: "2026-12-24T19:19:00Z",
   ringkas: {
     id: "Fish It! adalah game memancing di Roblox dari Fish Atelier. Kamu menjelajahi pulau, mengumpulkan rod, dan memburu ikan dengan lebih dari 1 juta variasi. Gamenya ada sejak Oktober 2024 dan sudah dikunjungi 4,8 miliar kali. Kebanyakan kodenya memberi kosmetik, dan baru bisa ditukar mulai level 10.",
     en: "Fish It! is a Roblox fishing game by Fish Atelier. You explore islands, collect rods and hunt fish with more than 1 million variations. It has been around since October 2024 and has passed 4.8 billion visits. Most of its codes give cosmetics, and you need level 10 to redeem them.",
   },
   mendatang: [
+    {
+      sampai: "2026-12-26T03:00:00Z",
+      id: ["Christmas Admin Event, 26 Desember 09.00 WIB", "Event resminya di Roblox menulis +200K Luck dan X2 Mutations selama satu jam. Yang hadir juga mendapat satu Christmas Spin gratis."],
+      en: ["Christmas Admin Event, 26 December 02:00 UTC", "The official Roblox event lists +200K Luck and X2 Mutations for one hour. Everyone who attends also gets a free Christmas Spin."],
+    },
+    {
+      sampai: "2026-12-26T08:00:00Z",
+      id: ["Christmas Card 2026, 25 Desember 12.00 WIB sampai 26 Desember 15.00 WIB", "Login di antara jam itu untuk mendapat kartu dari developer, dengan hadiah bonus di dalamnya."],
+      en: ["2026 Christmas Card, 25 December 05:00 UTC to 26 December 08:00 UTC", "Log in between those times to receive a card from the developers, with a bonus reward inside."],
+    },
+    {
+      sampai: "2026-12-26T08:00:00Z",
+      id: ["Mutation Jolly, 25 Desember 00.00 WIB sampai 26 Desember 15.00 WIB", "Mutation terbatas ini hanya ada di ikan Mythic ke atas. Ikannya memakai topi Santa dan berwarna merah muda dan merah."],
+      en: ["Jolly mutation, 24 December 17:00 UTC to 26 December 08:00 UTC", "This limited mutation is only found on Mythic+ fish. It gives them a Santa hat and a pink and red color scheme."],
+    },
+    {
+      sampai: "2026-12-27T05:00:00Z",
+      id: ["Christmas Week 3 mulai 27 Desember, 09.00 WIB", "Halaman event resminya di Roblox menyebut SECRET baru bernama Icebreaker. Isi lainnya belum diumumkan."],
+      en: ["Christmas Week 3 starts 27 December, 02:00 UTC", "The official Roblox event page mentions a new Icebreaker SECRET. The rest has not been announced yet."],
+    },
     {
       sampai: "2027-01-10T02:00:00Z",
       id: ["Event Natal sampai 10 Januari, 09.00 WIB", "Pulau Natal cuma ada selama 4 minggu, dan sejak 20 Desember bertambah Winter Cavern dengan boss Yeti. Kumpulkan Ornaments untuk membuka Gingerbread Boat gratis di Battle Pass."],
