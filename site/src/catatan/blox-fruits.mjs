@@ -241,7 +241,7 @@ export default {
         { nama: t("Buah ber-skin", "Skinned fruits"), id: "Frostbound Dragon (North), Ravenous Venom, Snow Leopard Tiger, Daydream Portal, Sundown Dark, Moonstone Ice, Requiem Eagle, dan Bluesteel Rocket.", en: "Frostbound Dragon (North), Ravenous Venom, Snow Leopard Tiger, Daydream Portal, Sundown Dark, Moonstone Ice, Requiem Eagle and Bluesteel Rocket." },
         { nama: t("Toko candy", "Candy shop"), id: "Candy juga bisa ditukar dengan aksesori dan sleigh yang kembali.", en: "Candy also buys returning accessories and sleighs." },
         { nama: t("Kotak hadiah", "Gift boxes"), id: "Tersebar di berbagai pulau. Isinya hiasan untuk pohon Natal, tapi kadang juga musuh.", en: "Spread across the islands. They hold decorations for the big tree, but sometimes enemies too." },
-        { nama: t("Buah gratis", "Free fruit"), id: "Dari 25 Desember pukul 12.00 WIB sampai 27 Desember pukul 10.00 WIB, satu buah tiap jam dari kado raksasa di Christmas Island. Kamu harus berdiri di sana saat dibagikan.", en: "From 25 December, 05:00 UTC until 27 December, 03:00 UTC, one fruit every hour from the giant present on Christmas Island. You have to be standing there when it is handed out." },
+        { nama: t("Buah gratis", "Free fruit"), id: "Dari 25 sampai 27 Desember, satu buah tiap jam dari kado raksasa di Christmas Island. Kamu harus berdiri di sana saat dibagikan.", en: "From 25 to 27 December, one fruit every hour from the giant present on Christmas Island. You have to be standing there when it is handed out." },
       ],
     },
     {
