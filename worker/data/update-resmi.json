@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:31:41.750Z",
+ "updatedAt": "2026-12-24T17:41:46.006Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3835,103 +3835,6 @@
      ]
     },
     "besar": true
-   },
-   {
-    "id": "1585707121951903746",
-    "waktu": "2026-12-24T16:17:22.707Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692877340803164",
-    "jenis": "event",
-    "judul": {
-     "id": "December StarLight Membership",
-     "en": "December StarLight Membership"
-    },
-    "isi": {
-     "id": "December StarLight Membership dijual seharga 300 Diamonds dan berisi skin Suyou \"Frostblade Duelist\", 300 Crystals of Aurora, serta \"Radiant Kits: StarLight\".",
-     "en": "The December StarLight Membership is on sale for 300 Diamonds and includes the Suyou \"Frostblade Duelist\" skin, 300 Crystals of Aurora, and \"Radiant Kits: StarLight\"."
-    },
-    "rincian": {
-     "id": [
-      "Painted Skin: naikkan level StarLight untuk membuka Suyou \"Primoblade Duelist\"",
-      "StarLight Perks: Member bisa membuka Painted Skin Suyou \"Sunblade Duelist\" dengan tambahan 100 Diamonds",
-      "Weekly privileges: pilih kombinasi sendiri sekali seminggu dari lebih dari 100 hero gratis mingguan dan lebih dari 200 skin gratis mingguan",
-      "Star Protection Cards: didapat dari StarLight Tasks untuk mengamankan match promosi Rank",
-      "StarLight Chest: 10 Diamonds per draw, dijamin dapat StarLight Card dalam 50 draw",
-      "StarLight Killing Notification: Savage dan Legendary terlihat oleh kawan dan lawan"
-     ],
-     "en": [
-      "Painted Skin: level up StarLight to unlock Suyou \"Primoblade Duelist\"",
-      "StarLight Perks: Members can unlock the Painted Skin Suyou \"Sunblade Duelist\" for an additional 100 Diamonds",
-      "Weekly privileges: choose your own combination once per week from over 100 weekly free heroes and over 200 weekly free skins",
-      "Star Protection Cards: earned from StarLight Tasks to secure Rank promotion matches",
-      "StarLight Chest: 10 Diamonds per draw, with a StarLight Card guaranteed within 50 draws",
-      "StarLight Killing Notification: allies and enemies can see your Savage and Legendary"
-     ]
-    }
-   },
-   {
-    "id": "1585707089584459946",
-    "waktu": "2026-12-24T16:16:23.120Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692627414556892",
-    "jenis": "update",
-    "judul": {
-     "id": "Stellar Summon: Lightborn series",
-     "en": "Stellar Summon: Lightborn series"
-    },
-    "isi": {
-     "id": "Skin seri Lightborn masuk ke prize pool Stellar Summon untuk waktu terbatas. Draw pertama gratis, dan 1X Draw hanya 20 Crystal of Aurora.",
-     "en": "Lightborn series skins join the Stellar Summon prize pool for a limited time. The first draw is free, and a 1X Draw costs only 20 Crystal of Aurora."
-    },
-    "rincian": {
-     "id": [
-      "Skin: Alucard \"Lightborn - Striker\", Tigreal \"Lightborn - Defender\", Fanny \"Lightborn - Ranger\", Harith \"Lightborn - Inspirer\", dan Granger \"Lightborn - Overrider\"",
-      "Harga: draw pertama gratis, 1X Draw 20 Crystal of Aurora",
-      "StarLight Member: dapat diskon draw tambahan"
-     ],
-     "en": [
-      "Skins: Alucard \"Lightborn - Striker\", Tigreal \"Lightborn - Defender\", Fanny \"Lightborn - Ranger\", Harith \"Lightborn - Inspirer\", and Granger \"Lightborn - Overrider\"",
-      "Cost: first draw is free, 1X Draw is 20 Crystal of Aurora",
-      "StarLight Members: get additional draw discounts"
-     ]
-    }
-   },
-   {
-    "id": "1585707048270827652",
-    "waktu": "2026-12-24T16:15:03.499Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692293459878010",
-    "jenis": "event",
-    "sampai": "2027-01-19",
-    "judul": {
-     "id": "Martis \"Capricorn\" kembali",
-     "en": "Martis \"Capricorn\" returns"
-    },
-    "isi": {
-     "id": "Skin Martis \"Capricorn\" kembali untuk waktu terbatas dengan diskon 30% di minggu pertama. Event berlangsung 22 Desember sampai 19 Januari.",
-     "en": "The Martis \"Capricorn\" skin returns for a limited time with 30% off in the first week. The event runs from 22 December to 19 January."
-    }
-   },
-   {
-    "id": "1585707012891869286",
-    "waktu": "2026-12-24T16:00:05.394Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585688526534484038",
-    "jenis": "event",
-    "judul": {
-     "id": "Lucky Flip kolaborasi Avatar: The Last Airbender",
-     "en": "Avatar: The Last Airbender Lucky Flip"
-    },
-    "isi": {
-     "id": "Lucky Flip sudah dibuka dengan skin kolaborasi eksklusif Kadita \"Katara\". Hanya tersedia di wilayah yang dapat kolaborasinya.",
-     "en": "Lucky Flip is now open with the collab-exclusive skin Kadita \"Katara\". Only available in regions where the collab is released."
-    },
-    "rincian": {
-     "id": [
-      "Skin: Kadita \"Katara\" bisa didapat lewat Lucky Flip",
-      "Shop: Recall Effect Pack, Killing Notification Pack, dan Interactive Effect Pack dijual terbatas di Shop dalam game"
-     ],
-     "en": [
-      "Skin: Kadita \"Katara\" can be won through Lucky Flip",
-      "Shop: the Recall Effect Pack, Killing Notification Pack, and Interactive Effect Pack are available for a limited time in the in-game Shop"
-     ]
-    }
    }
   ],
   "monster-forest": [
@@ -8351,7 +8254,11 @@
   "1585707499137405038": "753485628fbd",
   "1585706842989010995": "f227073d45b7",
   "1585709077093286050": "5bde7bf1b1b2",
-  "1585709832617328750": "23eabcf68740"
+  "1585709832617328750": "23eabcf68740",
+  "1585713229978406983": "aa9ebe23fa0d",
+  "1585713268289175655": "4d26b8ce80cc",
+  "1585713790522228819": "7c11e194b7ec",
+  "1585711480215572522": "70cde37ba684"
  },
  "ditahan": []
 }
