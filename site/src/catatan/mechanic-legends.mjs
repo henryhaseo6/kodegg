@@ -27,7 +27,7 @@ export default {
   },
   gambarMilik: "Wrench Work",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-23T10:16:00Z",
+  diperbarui: "2026-12-24T05:18:00Z",
   ringkas: t(
     "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya memberi uang game, dan biasanya muncul saat ada update baru.",
     "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes give in-game cash and usually arrive with a new update.",
@@ -40,8 +40,8 @@ export default {
     },
     {
       sampai: "2027-01-01T04:00:00Z",
-      id: ["Christmas Auction, 27 Desember pukul 07.00 WIB", "Jamnya dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Mobil yang dilelang belum diumumkan."],
-      en: ["Christmas Auction, 27 December 00:00 UTC", "The time is from its Roblox event page, until 1 January 04:00 UTC. The cars up for auction have not been announced yet."],
+      id: ["Christmas Auction, 27 Desember pukul 08.00 WIB", "Jamnya dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Mobil yang dilelang belum diumumkan."],
+      en: ["Christmas Auction, 27 December 01:00 UTC", "The time is from its Roblox event page, until 1 January 04:00 UTC. The cars up for auction have not been announced yet."],
     },
     {
       sampai: "2026-12-31T17:00:00Z",

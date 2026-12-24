@@ -17,7 +17,7 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-23T16:48:00Z",
+  diperbarui: "2026-12-24T05:18:00Z",
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
@@ -32,6 +32,11 @@ export default {
       sampai: "2026-12-24T11:00:00Z",
       id: ["Lomba TikTok sampai 24 Desember, 18:00 WIB", "Unggah dua slide gambar dengan tagar #คนใต้เนทีฟ dan username Roblox-mu. Mulai 50 likes ada hadiah kotak mobil pikap, yang dikirim lewat surat di dalam game pada 25 Desember."],
       en: ["TikTok contest until 24 December, 18:00 Thai time", "Post two image slides with the hashtag #คนใต้เนทีฟ and your Roblox username. From 50 likes you get pickup truck boxes, sent by in-game mail on 25 December."],
+    },
+    {
+      sampai: "2026-12-25T17:00:00Z",
+      id: ["Kejutan Natal tepat tengah malam, 25 Desember", "Masuk ke game sebelum 24 Desember pukul 23.59 WIB. Developer cuma memberi petunjuk soal sosok di balik bayangan. Kotak Santa yang tersisa bisa dibuka sepanjang 25 Desember."],
+      en: ["A Christmas surprise at midnight, 25 December", "Join the game before 24 December, 23:59 Thai time. The only hint from the developer is someone in the shadows. Leftover Santa Boxes can be opened all day on 25 December."],
     },
     {
       sampai: "2026-12-26T13:00:00Z",

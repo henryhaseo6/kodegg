@@ -22,16 +22,21 @@ export default {
       "Bloodline rarities and Spin pity, boss drops, how to enter the Kuromu Raid, unlocking Suzanu, and PvP rules.",
     ),
   },
-  diperbarui: "2026-12-23T06:55:00Z",
+  diperbarui: "2026-12-24T05:18:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, dan Update 1 menyusul enam hari kemudian. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, and Update 1 followed six days later. Most codes give Spins and 2x Luck.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-24T23:00:00Z",
-      id: ["Christmas Update, 24 Desember 18.00 WIB", "Halaman event resminya menyebut event Natal, boss baru, dan item eksklusif."],
-      en: ["Christmas Update, 24 December 11:00 UTC", "The official event page lists a Christmas event, a new boss and exclusive items."],
+      sampai: "2026-12-25T01:00:00Z",
+      id: ["Christmas Update, 25 Desember 05.00 WIB", "Halaman event resminya menyebut event Natal, boss baru, dan item eksklusif."],
+      en: ["Christmas Update, 24 December 22:00 UTC", "The official event page lists a Christmas event, a new boss and exclusive items."],
+    },
+    {
+      sampai: "2026-12-28T23:00:00Z",
+      id: ["Event Tahun Baru, 28 Desember 18.00 WIB", "Sudah dijadwalkan di halaman event resminya sampai 29 Desember pukul 06.00 WIB. Isinya belum diumumkan."],
+      en: ["New Year event, 28 December 11:00 UTC", "It is scheduled on the official event page until 23:00 UTC the same day. What it brings has not been announced."],
     },
   ],
   ejaan: [

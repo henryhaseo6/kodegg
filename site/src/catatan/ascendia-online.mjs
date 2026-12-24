@@ -19,16 +19,16 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-23T04:13:00Z",
+  diperbarui: "2026-12-24T05:18:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
-      sampai: "2026-12-24T00:00:00Z",
-      id: ["Kode baru dijanjikan 23 Desember", "Sesudah membagikan kode baru pada 22 Desember, developer menulis masih ada kode lagi besoknya."],
-      en: ["More codes promised for 23 December", "After sharing new codes on 22 December, the developer wrote that more would come the next day."],
+      sampai: "2026-12-26T16:00:00Z",
+      id: ["Event Natal, 25 Desember 07.00 WIB", "Ada dungeon Natal dengan boss dan senjata eksklusif. Di halaman event Roblox-nya, event ini berakhir 26 Desember pukul 23.00 WIB."],
+      en: ["Christmas event, 25 December 00:00 UTC", "It brings a Christmas dungeon with an exclusive boss and weapon. On its Roblox event page it ends on 26 December at 16:00 UTC."],
     },
     {
       sampai: "2026-12-24T14:38:00Z",
