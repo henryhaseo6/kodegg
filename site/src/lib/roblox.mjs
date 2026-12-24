@@ -688,7 +688,8 @@ export async function loadRobloxHome(limit = 8) {
     counts: raw.counts ?? { active: active.length, archived: (await readRobloxArchive()).length, games: Object.keys(games).length },
     top,
     trending,
-    gamesCount: Object.keys(games).length,
+    // Game yang sudah hilang dari Roblox tak dihitung, sama dengan daftar di halaman /roblox/.
+    gamesCount: Object.values(games).filter((g) => !g.hilangSejak).length,
   };
 }
 

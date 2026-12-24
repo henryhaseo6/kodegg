@@ -57,8 +57,8 @@ const favPool = [
 const stats = [
   { n: fmtNum(codes.counts.active), label: id ? "kode mobile aktif" : "active mobile codes", href: route("codes", lang) },
   { n: fmtNum(roblox?.counts?.active ?? 0), label: id ? "kode Roblox aktif" : "active Roblox codes", href: robloxHome(lang), rbx: true },
-  { n: fmtNum(feed.counts.events), label: id ? "event & banner" : "events & banners", href: route("news", lang) },
   { n: fmtNum(catalog.games.length), label: id ? "game mobile" : "mobile games", href: route("discover", lang) },
+  { n: fmtNum(roblox?.gamesCount ?? 0), label: id ? "game Roblox" : "Roblox games", href: robloxHome(lang), rbx: true },
 ];
 const promoCode = promo?.active?.[0] ?? null;
 
