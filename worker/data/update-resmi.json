@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T06:51:45.018Z",
+ "updatedAt": "2026-12-24T07:07:54.374Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2170,6 +2170,37 @@
    }
   ],
   "fish-it": [
+   {
+    "id": "1585552099301654609",
+    "waktu": "2026-12-24T06:45:33.895Z",
+    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585548975753134183",
+    "jenis": "update",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Aktivitas Natal 24 Desember",
+     "en": "Christmas activities, 24 December"
+    },
+    "isi": {
+     "id": "Christmas Bundle diperkuat dengan pet Baby Yeti, dan ada Joly Mutation terbatas untuk ikan Mythic+ sampai 26 Desember 2026 pukul 08:00 UTC.",
+     "en": "The Christmas Bundle now includes a Baby Yeti pet, and a limited Joly Mutation is available on Mythic+ fish until 26 December 2026 08:00 UTC."
+    },
+    "rincian": {
+     "id": [
+      "Christmas Admin Event: 26 Desember 2026 pukul 02:00 UTC, peserta mendapat Christmas Spin gratis",
+      "2026 Christmas Card: item spesial dari dev dengan hadiah bonus, tersedia 25 Desember 2026 pukul 05:00 UTC sampai 26 Desember 2026 pukul 08:00 UTC",
+      "Christmas Bundle: ditambah pet Baby Yeti yang memancing untuk kamu, pembeli sebelumnya juga mendapatkannya",
+      "Joly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 Desember 2026 pukul 17:00 UTC sampai 26 Desember 2026 pukul 08:00 UTC",
+      "Quality of life: menu dialog NPC dan menu skin crate dibuat ulang"
+     ],
+     "en": [
+      "Christmas Admin Event: 26 December 2026 02:00 UTC, attendees get a free Christmas Spin",
+      "2026 Christmas Card: a special item from the devs with a bonus reward, available 25 December 2026 05:00 UTC till 26 December 2026 08:00 UTC",
+      "Christmas Bundle: now includes a Baby Yeti pet that fishes for you, and previous buyers also receive it",
+      "Joly Mutation: a limited mutation on Mythic+ fish, available 24 December 2026 17:00 UTC till 26 December 2026 08:00 UTC",
+      "Quality of life: the NPC dialogue menu and the skin crate menu were remade"
+     ]
+    }
+   },
    {
     "id": "1584030238881429843",
     "waktu": "2026-12-20T02:10:38.808Z",
@@ -4456,6 +4487,23 @@
     }
    }
   ],
+  "realistic-street-soccer": [
+   {
+    "id": "1585554405959909259",
+    "waktu": "2026-12-24T07:07:08.557Z",
+    "url": "https://www.roblox.com/events/7831938082313208481",
+    "jenis": "event",
+    "sampai": "2027-01-11",
+    "judul": {
+     "id": "Holiday Event: selesaikan quest dan buka hadiah harian",
+     "en": "Holiday Event: complete quests and open daily gifts"
+    },
+    "isi": {
+     "id": "Selesaikan quest mudah dan buka daily gift untuk mendapat special item. Hadiah berikutnya bisa diklaim dengan kembali lagi selagi event masih ada.",
+     "en": "Complete easy quests and open your daily gift for a special item. Come back to claim the next gift while the event is still available."
+    }
+   }
+  ],
   "realm-of-beasts": [
    {
     "id": "1583272637563019483",
@@ -6556,7 +6604,6 @@
   "1583725604238121634": "87170521300e",
   "1583544438385420159": "328f4777eb87",
   "1583518017999797359": "09a8c8e7dd89",
-  "1582291361196093351": "27e4d0890aa6",
   "1583922018695631193": "400ca6b92f41",
   "1583921940413548251": "9df99394d932",
   "1583936217597214841": "80cbc246518c",
@@ -6566,7 +6613,6 @@
   "1583937152021489972": "232cd16a3128",
   "1583511879408692286": "7c835b17775c",
   "1583846508053996410": "acb619c129a7",
-  "1582266001218371681": "2305251fd32f",
   "1583937112666338327": "89ccb9215d89",
   "1583853915341597495": "0fcbb18fede2",
   "1583129139610414035": "05e4a9305fbe",
@@ -7261,7 +7307,11 @@
   "1585516772302397472": "4d7d3bf3bab4",
   "1585538524495745119": "396fb30710c7",
   "1585537562871649347": "086d3b9d8829",
-  "1585542281283239950": "8ca2a0277a55"
+  "1585542281283239950": "8ca2a0277a55",
+  "1585552610155437990": "23f41d442531",
+  "1585552667613464161": "552db92fcab1",
+  "1585554405959909259": "fd7426fe7c42",
+  "1585552099301654609": "277f183d18a2"
  },
  "ditahan": []
 }

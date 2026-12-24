@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T06:14:25.735Z",
+ "updatedAt": "2026-12-24T07:07:54.378Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1671,7 +1671,7 @@
   "elemental-dungeons": [
    {
     "id": "1725448361124954890",
-    "judul": "CRIMSON UPDATE",
+    "judul": "SANGUINE UPDATE",
     "mulai": "2026-12-24T16:00:27.512Z",
     "akhir": "2026-12-24T17:00:27.512Z"
    }
@@ -1701,12 +1701,6 @@
    }
   ],
   "evomon": [
-   {
-    "id": "5198809847199564457",
-    "judul": "S5 Midseason Update!",
-    "mulai": "2026-12-24T07:00:00.404Z",
-    "akhir": "2027-01-21T07:00:00.404Z"
-   },
    {
     "id": "407421537979859625",
     "judul": "Weekend Events",
@@ -2214,10 +2208,10 @@
   ],
   "jujutsu-ragdoll": [
    {
-    "id": "6756209483113956002",
-    "judul": "Winter Update!",
-    "mulai": "2026-12-24T14:00:57.767Z",
-    "akhir": "2026-12-28T22:28:57.767Z"
+    "id": "1008752201069363779",
+    "judul": "New Update",
+    "mulai": "2026-12-27T20:00:51.070Z",
+    "akhir": "2026-12-29T14:00:51.070Z"
    }
   ],
   "jujutsu-randomizer": [
@@ -2233,7 +2227,7 @@
     "id": "692221777692197443",
     "judul": "World 10 + AA",
     "mulai": "2026-12-26T21:00:12.933Z",
-    "akhir": "2026-12-26T21:30:12.933Z"
+    "akhir": "2026-12-28T21:00:00.000Z"
    }
   ],
   "jump-to-animals": [
@@ -2274,6 +2268,14 @@
     "judul": "Class of '26",
     "mulai": "2026-12-26T21:30:00.000Z",
     "akhir": "2026-12-31T21:30:00.000Z"
+   }
+  ],
+  "knife-duels": [
+   {
+    "id": "7201835817002730137",
+    "judul": "SECRET UPDATE",
+    "mulai": "2026-12-24T18:00:54.544Z",
+    "akhir": "2026-12-26T18:00:54.544Z"
    }
   ],
   "knife-for-animals": [
@@ -2780,14 +2782,6 @@
     "judul": "NEXT UPDATE",
     "mulai": "2026-12-26T23:00:57.622Z",
     "akhir": "2027-01-02T22:45:57.622Z"
-   }
-  ],
-  "player-select": [
-   {
-    "id": "2545282582185116322",
-    "judul": "PLAYER SELECT: REVAMPED",
-    "mulai": "2026-12-24T07:00:14.103Z",
-    "akhir": "2027-01-08T14:07:14.103Z"
    }
   ],
   "poly-loot": [
@@ -3764,14 +3758,6 @@
     "judul": "??? STYLE",
     "mulai": "2026-12-25T20:25:30.960Z",
     "akhir": "2026-12-31T21:25:30.960Z"
-   }
-  ],
-  "untitled-tag-game-recode": [
-   {
-    "id": "8941618161025942200",
-    "judul": "tagmas: part 1",
-    "mulai": "2026-12-24T06:30:54.226Z",
-    "akhir": "2027-01-09T23:00:54.226Z"
    }
   ],
   "untitled-wheelie-game": [
