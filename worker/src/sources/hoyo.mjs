@@ -54,13 +54,16 @@ const ennead = {
   async fetch(gameKey, ua) {
     const data = await getJSON(`https://api.ennead.cc/mihoyo/${gameKey}/codes`, ua);
     const rows = data.active ?? [];
-    return rows
+    const hidup = rows
       .filter((c) => c.code)
       .map((c) => ({
         code: String(c.code).trim(),
         // Sudah berupa daftar string dari sumber → gabung apa adanya (verbatim).
         reward: Array.isArray(c.rewards) ? c.rewards.join(" · ") || null : normalizeReward(c.rewards),
       }));
+    // Daftar matinya ikut dibaca sejak 24 Des 2026, dipakai vonisPenyedia (vonis-mobile.mjs).
+    hidup.mati = (data.inactive ?? []).filter((c) => c.code).map((c) => String(c.code).trim());
+    return hidup;
   },
 };
 
@@ -91,6 +94,7 @@ export async function fetchHoyo({ userAgent, log = () => {} }) {
   const covered = new Set(); // game yang SUKSES ditarik (aman untuk diarsipkan)
   const tarikan = new Map(); // per penyedia, lihat mergeWithPrevious (archive.mjs)
   const items = [];
+  const mati = []; // daftar mati penyedia, belum tentu dipakai (vonisPenyedia)
   let failed = 0;
 
   await Promise.all(
@@ -102,6 +106,10 @@ export async function fetchHoyo({ userAgent, log = () => {} }) {
       );
 
       for (const p of providers) tarikan.set(`${id}:${p.label}`, ok.some((r) => r.name === p.name));
+      for (const r of ok) {
+        const p = providers.find((x) => x.name === r.name);
+        for (const code of r.value.mati ?? []) mati.push({ game: id, code, source: p.label, sourceUrl: p.url });
+      }
       for (const f of down) log(`[${id}] · ${f.name}: ${f.error}, dilewati`);
 
       if (ok.length === 0) {
@@ -143,5 +151,5 @@ export async function fetchHoyo({ userAgent, log = () => {} }) {
     }),
   );
 
-  return { items, covered, tarikan, failed };
+  return { items, mati, covered, tarikan, failed };
 }

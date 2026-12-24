@@ -36,6 +36,7 @@ import { codeKey, decodeEntities } from "./src/normalize.mjs";
 // halaman "Giveaway" terpisah nanti.
 import { mergeWithPrevious } from "./src/archive.mjs";
 import { buangSalahCatat } from "./src/salah-catat.mjs";
+import { vonisPenyedia, terapkanVonisManual } from "./src/vonis-mobile.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, "data/codes.json");
@@ -176,7 +177,13 @@ async function main() {
   // (database lengkap); yang masih dicatat sumber lain tetap aktif lewat sumber itu.
   const kunciLain = new Set(itemLain.map((x) => `${x.game}:${String(x.code).toLowerCase()}`));
   const habisArsip = (dc.habisItems ?? []).filter((x) => !kunciLain.has(`${x.game}:${String(x.code).toLowerCase()}`));
-  const freshArchive = [...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems, ...dc.expiredItems, ...habisArsip];
+  // Kode yang tinggal dipajang situs editorial: daftar mati ennead.cc + kode yang dicek manusia (vonis-mobile.mjs).
+  const matiPenyedia = vonisPenyedia(hoyo.mati, edi.items, [...dc.items, ...yt.items, ...hoyo.items, ...cw.items, ...zc.items, ...rct.items, ...wiki.items, ...totw.items, ...hylab.items, ...curated.items]);
+  const manual = terapkanVonisManual(freshItems);
+  freshItems = manual.aktif;
+  for (const x of matiPenyedia) expiredKeys.add(codeKey(x, true));
+  if (matiPenyedia.length + manual.mati.length) console.log(`  ✂ ${matiPenyedia.length} kode editorial mati menurut ennead.cc, ${manual.mati.length} dicek manusia`);
+  const freshArchive = [...matiPenyedia, ...manual.mati, ...wiki.expiredItems, ...totw.expiredItems, ...cw.expiredItems, ...zc.expiredItems, ...rct.expiredItems, ...edi.expiredItems, ...yt.expiredItems, ...dc.expiredItems, ...habisArsip];
   for (const daftar of [freshItems, freshArchive]) daftar.splice(0, daftar.length, ...buangSalahCatat(daftar));
   const beforeExpiryFilter = freshItems.length;
   // Kode SAMBUTAN (curated.mjs) kadang kena batas pemakaian lalu hidup lagi: GENSHINGIFT tercatat habis 20 Mei 2026 di
