@@ -57,6 +57,7 @@ import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
 import { RIWAYAT_RIVALS } from "./riwayat-rivals.mjs";
+import { RIWAYAT_DRIVING_EMPIRE } from "./riwayat-driving-empire.mjs";
 
 export const PENGUMUMAN_MANUAL = [
   // Adopt Me! — #announcements, semua kode yang pernah diumumkan di sana (ekspor pemilik situs 20 Des 2026).
@@ -893,17 +894,8 @@ export const PENGUMUMAN_MANUAL = [
     game: "escape-huss-valley", platform: "roblox", server: `Huss Valley #${kanal === "g" ? "game-updates" : "announcements"}`,
     url: `https://discord.com/channels/1551684901907210300/${kanal === "g" ? "1551691086504923206" : "1551691084508307609"}/${id}`, ...e,
   })),
-  // Driving Empire (Roblox) — #changelog, sebelum di-Follow (17 Des 2026). Hanya tiga
-  // kode yang masih aktif (RoCodes/Den); 13 kode lain di screenshot (2023–2026) sudah
-  // diarsipkan sumber.
-  ...[
-    { waktu: "2026-12-11T19:07:46Z", id: "1581024717110910987",
-      teks: "@Changelog Ping\n# AIR UPDATE ✈️\nPS: Check Settings - Inverted Flight Controls are a thing!!!!\n\n- CODE: **SPOILER** FOR SECRET DEV PLANE\n- FULLY INTERACTABLE AIRPORT! 👀" },
-    { waktu: "2026-09-25T17:19:31Z", id: "1553093608586879017",
-      teks: "@Changelog Ping\n\n🔷 2025 Rivian R1S\n🔷 Large Pizza Floaty\n\nCODE: RAMBO for 50k - congrats to FreshRambo" },
-    { waktu: "2026-09-18T18:32:48Z", id: "1550575336725422211",
-      teks: "@Changelog Ping\n\n2025 Subaru Performance-E STI Concept ✨\nNew Delivery Modes\nTrailers add more capacity to runs\n\nNew code UWU for 75k!" },
-  ].map(({ id, ...e }) => ({ game: "driving-empire", platform: "roblox", server: "Driving Empire Community #changelog", url: `https://discord.com/channels/706613146156138557/1060755561701965834/${id}`, ...e })),
+  // Driving Empire (Roblox): seluruh kode sejak 2021 dari #announcements, #updates, dan #changelog (ekspor pemilik situs 24 Des 2026).
+  ...RIWAYAT_DRIVING_EMPIRE,
   // Ragdoll Soccer (Roblox) — #codes channel teks biasa (tak bisa di-Follow). Admin:
   // "I will be deleting expired codes from this list now, so any code you ever see
   // here will be active". Per 18 Des 2026 19:05 UTC yang tertera hanya tiga kode ini, jadi
