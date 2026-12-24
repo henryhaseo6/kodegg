@@ -16,21 +16,16 @@ export default {
       en: "Arena order, how many players have made it, the rarest pet tiers, and the settings that save you time.",
     },
   },
-  diperbarui: "2026-12-23T16:48:00Z",
+  diperbarui: "2026-12-24T19:19:00Z",
   ringkas: {
     id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 19 Desember rekornya sudah 480 ribu pemain sekaligus.",
     en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 19 December its record was 480 thousand players at once.",
   },
   mendatang: [
     {
-      sampai: "2026-12-24T15:00:00Z",
-      id: ["Christmas Admin Abuse, 24 Desember, 21.00 WIB", "Yang pertama dari 3 Admin Abuse Natal, dan berjalan satu jam. Event resminya di Roblox menjanjikan luck besar, Super Lucky Throws, dan kode."],
-      en: ["Christmas Admin Abuse, 24 December, 14:00 UTC", "The first of 3 Christmas Admin Abuses, lasting one hour. The official Roblox event promises big luck, Super Lucky Throws and codes."],
-    },
-    {
       sampai: "2026-12-25T18:00:00Z",
-      id: ["CHRISTMAS DAY, 25 Desember, 21.00 WIB", "Event LIVE bersama semua pemain di server-mu, dengan satu Admin Abuse sebelum dan satu lagi sesudahnya. Kode juga dijanjikan di sini."],
-      en: ["CHRISTMAS DAY, 25 December, 14:00 UTC", "A LIVE event with everyone in your server, with one Admin Abuse before it and another right after. Codes are promised here too."],
+      id: ["CHRISTMAS DAY, 25 Desember, 21.00 WIB", "Event LIVE bersama semua pemain di server-mu, dengan satu Admin Abuse sebelum dan satu lagi sesudahnya."],
+      en: ["CHRISTMAS DAY, 25 December, 14:00 UTC", "A LIVE event with everyone in your server, with one Admin Abuse before it and another right after."],
     },
     {
       sampai: "2026-12-26T15:00:00Z",
@@ -117,7 +112,9 @@ export default {
         { nama: "Strength", id: "Didapat dengan mengangkat curl bar, supaya telurmu sampai ke arena yang lebih jauh. Update 6 dan 12 Desember menambah 43 bar baru.", en: "Comes from lifting curl bars, so your egg reaches further arenas. The 6 and 12 December updates added 43 new bars." },
         { nama: "Pet Index", id: "Melengkapinya memberi bonus cash permanen sampai +100%.", en: "Completing it gives a permanent cash boost of up to +100%." },
         { nama: "Daily Quests", id: "Tiga quest baru setiap hari, dengan hadiah cash, XP, dan BIG pet.", en: "Three new quests every day for cash, XP and a BIG pet." },
-        { nama: "Present Shop", id: "Tangkap hadiah selama melempar, lalu tukar dengan Rainbow Egg, Super Lucky Throws, pet FROZEN, atau cash. Gingerbread Pen harganya 4.000 hadiah, dan satu pet besar yang berganti tiap minggu 3.000 hadiah.", en: "Catch presents while you throw, then spend them on a Rainbow Egg, Super Lucky Throws, a FROZEN pet or cash. The Gingerbread Pen costs 4,000 presents, and a big pet that changes every week costs 3,000." },
+        { nama: "Weekly Quests", id: "Ada 6 quest mingguan dengan 6 hadiah yang bisa dibuka tiap minggu, sejak 24 Desember 2026.", en: "There are 6 weekly quests with 6 gifts to unlock every week, since 24 December 2026." },
+        { nama: "Achievements", id: "Ada 27 di menu quest. Makin lama makin sulit, dan hadiahnya makin besar. Sebagian besar yang sudah pernah kamu lakukan ikut dihitung, jadi klaim dulu.", en: "There are 27 in the quest menu. Each one gets harder and pays more. Most of what you already did counts, so claim those first." },
+        { nama: "Present Shop", id: "Tangkap hadiah selama melempar, lalu tukar dengan Rainbow Egg, Super Lucky Throws, pet FROZEN, atau cash. Gingerbread Pen harganya 4.000 hadiah, dan satu pet besar yang berganti tiap minggu 3.000 hadiah. Stoknya diisi ulang setiap hari.", en: "Catch presents while you throw, then spend them on a Rainbow Egg, Super Lucky Throws, a FROZEN pet or cash. The Gingerbread Pen costs 4,000 presents, and a big pet that changes every week costs 3,000. The stock refills daily." },
         { nama: "Blizzard", id: "Badai di seluruh server sejam sekali, tepat di awal jam. Sebelum 19 Desember masih setiap 30 menit. Dua dari lima lemparan menghasilkan pet FROZEN.", en: "A server-wide storm once an hour, on the hour. It was every 30 minutes before 19 December. Two in five tosses come out FROZEN." },
         { nama: { id: "Hujan meteor", en: "Meteor showers" }, id: "Setiap jam di menit 15, 30, dan 45.", en: "Every hour at :15, :30 and :45." },
         { nama: "Stardust Egg", id: "Gratis di kandangmu setiap 12 jam. Isinya selalu HUGE, dan GOLD atau lebih bagus.", en: "Free at your pen every 12 hours, always HUGE and GOLD or better." },
@@ -239,12 +236,12 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember. Yang berikutnya pengecualian, dijadwalkan Kamis 24 Desember."],
-      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December. The next one is an exception, set for Thursday 24 December."],
+      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember. Achievements dan Weekly Quests jadi pengecualian, karena keluar hari Kamis 24 Desember."],
+      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December. Achievements and Weekly Quests were an exception, arriving on Thursday 24 December."],
     },
     {
-      id: ["Title dari leaderboard", "Setiap minggu, 10 besar di leaderboard mana pun mendapat title. Ada juga title per negara, jadi kamu tidak harus bersaing dengan seluruh dunia. Minggu pertamanya berakhir Senin, 21 Desember, pukul 07.00 WIB."],
-      en: ["Titles from the leaderboards", "Every week, the top 10 of any leaderboard win a title. There are titles for each country too, so you don't have to beat the whole world. The first week ends on Monday 21 December at 00:00 UTC."],
+      id: ["Title dari leaderboard dan achievement", "Sejak 24 Desember 2026, title juga bisa didapat dari achievement, dan tampil di atas kepalamu. Setiap minggu, 10 besar di leaderboard mana pun mendapat title. Ada juga title per negara, jadi kamu tidak harus bersaing dengan seluruh dunia."],
+      en: ["Titles from leaderboards and achievements", "Since 24 December 2026 you can also earn titles from achievements, and they show over your head. Every week, the top 10 of any leaderboard win a title. There are titles for each country too, so you don't have to beat the whole world."],
     },
     {
       id: ["Isi AUTO SELL dengan hati-hati", "Pilih tingkat yang sudah tidak kamu butuhkan, karena pet di bawahnya langsung terjual. Beri tanda hati pada pet yang ingin disimpan sebelum menjual dari tas."],
