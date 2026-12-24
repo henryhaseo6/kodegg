@@ -348,7 +348,7 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, Anna's build, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-24T04:52:00Z",
+  diperbarui: "2026-12-24T19:19:00Z",
   gambarAtas: { src: "/assets/catatan/wuwa-atas.webp", besar: "/assets/catatan/wuwa-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Kuro Games",
   ringkas: t(
@@ -365,6 +365,11 @@ export default {
       sampai: "2027-01-05T15:59:00Z",
       id: ["V4.0 Discord Sign-In Event sampai 5 Januari", "Hubungkan akun game di Discord resminya, lalu tekan Sign-In untuk mendapat Astrite. Hadiahnya mengikuti jumlah hari kamu sign-in, dan masuk ke Mails di game. Selesai pukul 22.59 WIB."],
       en: ["The V4.0 Discord Sign-In Event ends on 5 January", "Link your game account on the official Discord, then press Sign-In to earn Astrites. Rewards depend on how many days you sign in and arrive in your in-game Mails. It closes at 23:59 (UTC+8)."],
+    },
+    {
+      sampai: "2027-01-08T15:59:00Z",
+      id: ["Journey with Friends sampai 8 Januari", "Event Discord resminya untuk mengajak teman yang sudah lama tidak main. Kalau kalian masing-masing mencapai 60 Bounty Points, keduanya mendapat Astrite ×20. Selesai pukul 22.59 WIB."],
+      en: ["Journey with Friends ends on 8 January", "An official Discord event for inviting back a friend who has not played in a while. If each of you reaches 60 Bounty Points, you both get Astrite ×20. It closes at 23:59 (UTC+8)."],
     },
     {
       sampai: "2027-01-14T14:59:00Z",
@@ -592,9 +597,10 @@ export default {
     },
     {
       judul: t("Kembali main sesudah lama berhenti", "Coming back after a break"),
-      ket: t("Ringkasan saran pemain di channel panduan pemain lama, Discord resminya.", "A summary of player advice in the returning-player channel on the official Discord."),
+      ket: t("Ringkasan saran pemain di channel panduan pemain lama, Discord resminya. Journey with Friends dari pengumuman resminya, 24 Desember.", "A summary of player advice in the returning-player channel on the official Discord. Journey with Friends comes from the official announcement of 24 December."),
       baris: [
         { nama: t("Hari pertama", "Day one"), id: "Klaim mail, buka event login, lalu cek event Reprise of Tides untuk pemain yang kembali.", en: "Claim your mail, open the login events, then check the Reprise of Tides event for returning players." },
+        { nama: "Journey with Friends", id: "Sampai 8 Januari 2027. Terima undangan teman di Discord resminya sebelum login lagi ke game. Syaratnya Union Level 8 ke atas dan tidak login minimal 30 hari berturut-turut.", en: "Until 8 January 2027. Accept a friend's invitation on the official Discord before you log back in. You need Union Level 8 or above and at least 30 days in a row without logging in." },
         { nama: t("Cerita", "Story"), id: "Pioneer Experience membuka Chapter V lebih awal, dan progres Main Quest lamamu tidak terpengaruh. Mechsuit dan Astrite ×300 ada di sana.", en: "Pioneer Experience lets you start Chapter V early, and it does not affect your current Main Quest progress. The Mechsuit and Astrite ×300 are there." },
         { nama: "Skill Training", id: "Di menu Path of Growth, untuk mencoba lagi karakter yang sudah kamu lupa.", en: "In the Path of Growth menu, to relearn characters you have forgotten." },
         { nama: "Echo", id: "Total COST 12, biasanya susunan 4-3-3-1-1. Bereskan ini sebelum mengejar karakter baru.", en: "12 total COST, usually as 4-3-3-1-1. Sort these out before pulling new characters." },
