@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:41:38.240Z",
+ "updatedAt": "2026-12-24T13:51:42.356Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5839,16 +5839,38 @@
    {
     "id": "1585642655856205946",
     "waktu": "2026-12-24T12:57:34.665Z",
-    "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1585642595848032269",
-    "jenis": "jadwal",
+    "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585655260784099441",
+    "jenis": "update",
     "sampai": "2026-12-24",
     "judul": {
      "id": "Admin Abuse 24 Desember",
-     "en": "Admin Abuse on 24 December"
+     "en": "Admin Abuse 24 December"
     },
     "isi": {
-     "id": "Admin abuse dimulai 24 Desember 2026 pukul 14:00 UTC.",
-     "en": "The admin abuse starts on 24 December 2026 at 14:00 UTC."
+     "id": "Admin abuse dimulai 24 Desember 2026 pukul 14:00 UTC dan berjalan satu jam penuh. Admin abuse berikutnya 25 Desember 2026 pukul 14:00 UTC.",
+     "en": "Admin abuse starts 24 December 2026 at 14:00 UTC and runs for a full hour. The next admin abuse is 25 December 2026 at 14:00 UTC."
+    },
+    "rincian": {
+     "id": [
+      "Selama event: ada hadiah untuk semua yang bertahan sampai akhir, serta pass baru dan 2 limited pet yang drop",
+      "Backpack: tampilannya lebih jelas",
+      "Rare egg: bercahaya di pens",
+      "Rare pet: membuka bars lebih cepat",
+      "Present shop: restock setiap hari",
+      "Pet: bisa diperkecil di settings",
+      "Trade: terbuka lebih cepat",
+      "Countdown: kalau tidak terlihat, masuk ulang ke game"
+     ],
+     "en": [
+      "During the event: gifts for everyone who stays till the end, plus a new pass and 2 limited pets that drop",
+      "Backpack: clearer",
+      "Rare eggs: glow in pens",
+      "Rare pets: open bars sooner",
+      "Present shop: restocks daily",
+      "Pets: can be shrunk in settings",
+      "Trades: open faster",
+      "Countdown: if you don't see it, rejoin"
+     ]
     }
    },
    {
@@ -7712,7 +7734,9 @@
   "1585648544805691617": "5fe1c9d3ee0b",
   "1585648577022271630": "d37964b4dadf",
   "1585648607753797643": "4fa9433a30b2",
-  "1585653329407639765": "0e05c050104e"
+  "1585653329407639765": "0e05c050104e",
+  "1585655461045342341": "7577011843fd",
+  "1585655374755659848": "aeb0d628f514"
  },
  "ditahan": []
 }
