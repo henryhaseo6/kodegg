@@ -1,14 +1,14 @@
 ---
 // Beranda — tampilan "Konsol" (Des 2026), acuan desain K10 (desktop) & K19
 // (HP). Isinya ringkasan yang menaut ke halaman penuh:
-//   kiri : kode baru masuk (mobile) · kode Roblox terbaru · berita & event · game trending
+//   kiri : kode baru masuk (mobile) · kode Roblox terbaru · update game terbaru · game trending
 //   kanan: berakhir segera · game kamu (favorit) · Roblox teramai · kode promo · YouTube
 // Di HP kedua kolom dilebur jadi satu urutan (display: contents + order).
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
 import CodeRow from "./CodeRow.astro";
-import FeedRow from "./FeedRow.astro";
+import UpdateRow from "./UpdateRow.astro";
 import FeedModal from "./FeedModal.astro";
 import CopyScript from "./CopyScript.astro";
 import CountdownScript from "./CountdownScript.astro";
@@ -18,7 +18,7 @@ import { feedPayload } from "../lib/feedPayload.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { loadRobloxGame } from "../lib/roblox.mjs";
 
-const { lang, codes, catalog, feed, roblox, promo } = Astro.props;
+const { lang, codes, catalog, feed, updates = [], roblox, promo } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const L = (p) => `/${lang}${p}${p.endsWith("/") ? "" : "/"}`;
@@ -36,7 +36,6 @@ function fmtPlayers(n) {
   if (n >= 1e3) return Math.round(n / 1e3) + "K";
   return String(n);
 }
-const topFeed = feed.items.slice(0, 6); // event + berita tercampur, terbaru dulu
 const trending = [...catalog.games].sort((a, b) => a.pop - b.pop).slice(0, 8);
 const slugOf = Object.fromEntries(catalog.games.map((g) => [g.id, g.slug]));
 
@@ -160,11 +159,11 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
 
       <AdSlot kind="inline" lang={lang} class="o1" />
 
-      <!-- BERITA & EVENT — kartu klik → modal (gambar utuh) -->
-      {topFeed.length > 0 && (
-        <section class="hp-p o6" aria-labelledby="hp-news">
-          <div class="hp-ph"><h2 id="hp-news">{id ? "Berita & event terbaru" : "Latest news & events"}</h2><a href={route("news", lang)}>{id ? "semua update" : "all updates"} →</a></div>
-          <div class="hp-feed">{topFeed.map((it) => <FeedRow it={it} lang={lang} />)}</div>
+      <!-- UPDATE GAME TERBARU: tiap baris menaut ke halaman gamenya (lib/update-beranda.mjs) -->
+      {updates.length > 0 && (
+        <section class="hp-p o6" aria-labelledby="hp-update">
+          <div class="hp-ph"><h2 id="hp-update">{id ? "Update game terbaru" : "Latest game updates"}</h2><a href={route("news", lang)}>{id ? "berita & event" : "news & events"} →</a></div>
+          <div class="hp-feed">{updates.map((u) => <UpdateRow u={u} lang={lang} />)}</div>
         </section>
       )}
 
