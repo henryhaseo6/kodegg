@@ -26,7 +26,7 @@ export default {
   },
   gambarMilik: "Fisching",
   gambarAsal: t("dari event dan galeri resminya di Roblox", "comes from its official Roblox events and gallery"),
-  diperbarui: "2026-12-24T17:55:00Z",
+  diperbarui: "2026-12-24T18:04:00Z",
   ringkas: t(
     "Fisch adalah game memancing dan petualangan di Roblox dari Fisching. Kamu menangkap ikan langka, mengumpulkan rod, dan menjelajahi pulau sampai dasar laut. Game ini genap berusia dua tahun pada Oktober 2026, sudah melewati 5,3 miliar kunjungan, dan mendapat update hampir setiap Sabtu. Event yang sedang berjalan adalah Fischmas 3.",
     "Fisch is a fishing and adventure game on Roblox by Fisching. You catch rare fish, collect rods and explore everything from islands to the sea floor. It turned two in October 2026, has passed 5.3 billion visits and gets an update almost every Saturday. The current event is Fischmas 3.",
@@ -122,6 +122,7 @@ export default {
       baris: [
         { nama: t("Isi permintaan", "What you can wish for"), id: "Hampir semua fishing rod, di level berapa pun, ditambah 2 enchant pilihanmu.", en: "Almost any fishing rod, at any level, plus 2 enchants of your choice." },
         { nama: "Wish Ticket", id: "Tiket dari Winter Village ini memberi permintaan kedua.", en: "This ticket from the Winter Village lets you make a second wish." },
+        { nama: "Lullaby", id: "Kalau kamu meminta Lullaby, buka Quest Book. Quest untuk mode lainnya seharusnya sudah masuk otomatis.", en: "If you wished for Lullaby, open your Quest Book. The quests for its other modes should already be there." },
         { nama: t("Cari Peppermint", "Earning Peppermints"), id: "Jual ikan Fischmas, buka present, dan selesaikan quest.", en: "Sell Fischmas catches, open presents and complete quests." },
         { nama: "Winter Weekend", id: "Harga dalam Peppermint turun 10%, dan Peppermint dari quest serta jual ikan naik 10%.", en: "Peppermint prices drop by 10%, and you get 10% more Peppermints from quests and selling fish." },
         { nama: "Northstar Borealis Totem", id: "15.000 Peppermint sejak patch 14 Desember. Cuacanya menambah luck, peluang Shiny dan Sparkling, serta mutasi Northstarry.", en: "15,000 Peppermints since the 14 December patch. The weather adds luck, better Shiny and Sparkling odds, and the Northstarry mutation." },

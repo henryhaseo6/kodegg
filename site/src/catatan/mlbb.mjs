@@ -169,7 +169,7 @@ export default {
       "Current hero win and ban rates, Dori's skills, patch 2.2.38 numbers, Friend Fest dates and Bang Bang Mode.",
     ),
   },
-  diperbarui: "2026-12-22T06:26:00Z",
+  diperbarui: "2026-12-24T18:04:00Z",
   gambarAtas: { src: "/assets/catatan/mlbb-atas.webp", besar: "/assets/catatan/mlbb-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Moonton",
   gambarAsal: t("dari Discord dan situs resminya", "comes from its official Discord and website"),
@@ -179,9 +179,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-25T00:00:00Z",
-      id: ["Mode Bang Bang dibuka 24 Desember", "Mode Arcade 5v5 baru tanpa batasan role. Aturan minggu pertamanya Skill Draft: kamu memilih skill dari hero lain."],
-      en: ["Bang Bang Mode opens on 24 December", "A new 5v5 Arcade mode with no role restrictions. The first week's rule set is Skill Draft: you pick skills from other heroes."],
+      sampai: "2027-01-07T00:00:00Z",
+      id: ["Bang Bang Mode Challenge sampai 6 Januari", "Mode Arcade 5v5 baru ini sudah dibuka. Misinya memberi hadiah dan Friend Coins, yang bisa ditukar dengan skin."],
+      en: ["Bang Bang Mode Challenge ends on 6 January", "The new 5v5 Arcade mode is live. Its tasks give rewards and Friend Coins, which you can trade for a skin."],
     },
     {
       sampai: "2027-01-01T00:00:00Z",
@@ -271,7 +271,7 @@ export default {
     },
     {
       judul: t("Mode Bang Bang", "Bang Bang Mode"),
-      ket: t("Dibuka 24 Desember. Satu match sekitar 10 menit, dan aturannya berganti tiap minggu.", "Opens on 24 December. A match takes about 10 minutes, and the rules change every week."),
+      ket: t("Sudah dibuka sejak 24 Desember. Satu match sekitar 10 menit, dan aturannya berganti tiap minggu.", "Live since 24 December. A match takes about 10 minutes, and the rules change every week."),
       baris: [
         { nama: t("Aturan dasar", "Basic rules"), id: "5v5 tanpa batasan role. Gold dan EXP diberikan penuh untuk maksimal 3 pemain di sekitarnya.", en: "5v5 with no role restrictions. Gold and EXP are given in full to up to 3 players nearby." },
         { nama: "Golem", id: "Di menit 10, kedua tim memanggil Golem dan semua pemain dikurung di area kecil Mid Lane. Kalahkan Golem lawan untuk menang.", en: "At minute 10 both teams summon a Golem and everyone is confined to a small Mid Lane area. Defeat the enemy Golem to win." },
@@ -286,6 +286,7 @@ export default {
         { nama: "Friend Fest Event Shop", id: "4 Desember sampai 17 Januari. Friend Coins ditukar dengan Zilong \"Aang\" dan item lain.", en: "4 December to 17 January. Trade Friend Coins for Zilong \"Aang\" and other items." },
         { nama: "Farm Pals", id: "4 Desember sampai 17 Januari. Lengkapi galeri panen untuk dapat Friend Coins. Tiap Minggu, hasil panen dan hadiah misi hariannya dobel.", en: "4 December to 17 January. Fill the crop gallery to earn Friend Coins. Harvests and Daily Task rewards are doubled every Sunday." },
         { nama: "Friend Coin Giveaway", id: "4 Desember sampai 17 Januari. Misinya memberi Friend Coins dan satu skin Elite pilihan dari 5.", en: "4 December to 17 January. Its tasks give Friend Coins and one Elite skin of your choice out of 5." },
+        { nama: "Bang Bang Mode Challenge", id: "24 Desember sampai 6 Januari. Misi di Mode Bang Bang memberi hadiah dan Friend Coins.", en: "24 December to 6 January. Bang Bang Mode tasks give rewards and Friend Coins." },
         { nama: "Super Monday", id: "7 Desember sampai 11 Januari. Login tiap Senin untuk dapat Friend Coins.", en: "7 December to 11 January. Log in every Monday for Friend Coins." },
         { nama: "Free Elimination Effect", id: "11 Desember sampai 7 Januari.", en: "11 December to 7 January." },
         { nama: "Team Gathering", id: "11 Desember sampai 4 Januari. Hadiahnya Faramis \"Starseer Bishop\".", en: "11 December to 4 January. The reward is Faramis \"Starseer Bishop\"." },
