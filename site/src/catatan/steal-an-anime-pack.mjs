@@ -130,7 +130,7 @@ export default {
       en: "What Update 6 adds, abilities of 33 banner units, buffs of 27 gear items and dungeon drop priorities.",
     },
   },
-  diperbarui: "2026-12-23T13:54:00Z",
+  diperbarui: "2026-12-24T12:36:00Z",
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
@@ -246,13 +246,14 @@ export default {
     },
     {
       judul: { id: "Angka yang perlu diingat", en: "Numbers worth knowing" },
-      ket: { id: "Dari update log developer dan FAQ di Discord resminya sampai 16 Desember 2026. Bisa berubah di update berikutnya.", en: "From the developer's update logs and the FAQ on the official Discord, up to 16 December 2026. They may change in the next update." },
+      ket: { id: "Dari update log developer dan FAQ di Discord resminya sampai 24 Desember 2026. Bisa berubah di update berikutnya.", en: "From the developer's update logs and the FAQ on the official Discord, up to 24 December 2026. They may change in the next update." },
       baris: [
         { nama: { id: "Boost tiap Rabu", en: "Wednesday boosts" }, id: "x2 GIFT LUCK, SHOP LUCK BOOST, dan x2 SUMMON LUCK sepanjang hari.", en: "x2 GIFT LUCK, SHOP LUCK BOOST, and x2 SUMMON LUCK for the whole day." },
         { nama: "ECLIPSE", id: "x10 = 5 Essences, x50 = 20 Essences. Pity 250 spin, dan unit unggulannya berganti tiap 15 menit.", en: "x10 = 5 Essences, x50 = 20 Essences. Pity at 250 spins, and the featured unit changes every 15 minutes." },
         { nama: "STARFALL", id: "Memakai Star Shards yang jatuh di semua dungeon. Pity-nya memberi DIVINITY.", en: "Uses Star Shards, which drop in every dungeon. Its pity gives a DIVINITY." },
         { nama: "Limited Shop", id: "Isi dan stoknya berganti tiap 12 jam. Peluang unit ABOVE ALL hanya 0.1%.", en: "Changes and restocks every 12 hours. ABOVE ALL units have only a 0.1% chance." },
-        { nama: "Grade Pity", id: "Urutannya Z+, God, Infinity, lalu Omega.", en: "The order is Z+, God, Infinity, then Omega." },
+        { nama: "Grade Pity", id: "Urutannya Z+, God, Infinity, Omega, lalu 龍 (x250) di 4.000 spin.", en: "The order is Z+, God, Infinity, Omega, then 龍 (x250) at 4,000 spins." },
+        { nama: "Raid", id: "Tiap chest yang dibuka mengisi DIVINITY PITY BAR, dan 300 chest menjamin 1 DIVINITY. Makin langka chest-nya, makin bagus isinya. AUTO sudah menyala sejak awal, dan ada setting Skip Cinematics.", en: "Every chest you open fills the DIVINITY PITY BAR, and 300 chests guarantee 1 DIVINITY. The rarer the chest, the better the loot. AUTO is on by default, and there is a Skip Cinematics setting." },
         { nama: { id: "Wave dungeon", en: "Dungeon wave" }, id: "Disimpan 30 menit kalau koneksi terputus, tapi hilang kalau menekan LEAVE.", en: "Kept for 30 minutes if you disconnect, but lost if you press LEAVE." },
         { nama: "Mount", id: "Tiger, Nimbus, dan Kitsune Fox: speed +10%, uang +5%. Eagle: +30% dan +15%. Wings: +50% dan +25%. Dragon: +100% dan +50%.", en: "Tiger, Nimbus and Kitsune Fox: +10% speed, +5% money. Eagle: +30% and +15%. Wings: +50% and +25%. Dragon: +100% and +50%." },
       ],
@@ -290,6 +291,13 @@ export default {
     en: ["Summarised from the update logs and announcements on the", "official Steal an Anime Pack Discord"],
   },
   update: [
+    { waktu: "2026-12-24T11:11:00Z", kode: [],
+      rincian: {
+        id: ["DIVINITY PITY BAR: terisi tiap kali kamu membuka chest di raid, dan 300 chest menjamin 1 DIVINITY", "Chest raid: makin langka chest-nya, makin bagus isinya", "Skip Cinematics: setting baru di dalam raid", "AUTO: menyala sejak awal, jadi tidak perlu dinyalakan tiap mengulang raid", "Ghoul's Playground: drop langkanya lebih sering keluar", "Pack Hell's Paradise: IMMORTAL, SUPREME, dan DIVINITY lebih sering keluar", "Grade: semua grade langka lebih sering keluar", "Grade Pity: tahap baru sesudah Ω, yaitu 龍 (x250) di 4.000 spin"],
+        en: ["DIVINITY PITY BAR: fills with every raid chest you open, and 300 chests guarantee 1 DIVINITY", "Raid chests: the rarer the chest, the better the loot", "Skip Cinematics: a new setting inside the raid", "AUTO: on by default, so you no longer turn it on for every replay", "Ghoul's Playground: its rare drops come more often", "Hell's Paradise packs: IMMORTAL, SUPREME and DIVINITY come more often", "Grades: all the rare grades come more often", "Grade Pity: a new step after Ω, 龍 (x250) at 4,000 spins"],
+      },
+      id: ["MORE LUCK UPDATE", "Raid mendapat pity DIVINITY, dan drop serta grade langka lebih sering keluar."],
+      en: ["MORE LUCK UPDATE", "Raids gain a DIVINITY pity, and rare drops and grades come more often."] },
     { waktu: "2026-12-23T12:55:00Z", kode: ["HellsParadise", "HolyGrades", "FallenAngel", "LotusGifts", "DragonWish", "UPDATE6", "Richy"], besar: true,
       rincian: {
         id: ["Rarity: BOUNDLESS di atas ABOVE ALL, dan IMPOSSIBLE sebagai yang tertinggi", "Dungeon: GHOUL'S PLAYGROUND, dengan 8 unit dan 17 gear baru", "Raid: INFINITE TRAIN, dengan mode Hard dan Nightmare", "Summon: banner MOONFALL dengan 10 unit, plus duo baru di STARFALL dan ECLIPSE", "SHENRAN: kumpulkan 7 Dragon Bolls dalam 14 hari", "Zone: HELL'S PARADISE, dengan 24 unit baru", "Lainnya: 4 coach, 3 treadmill, 2 grade, 3 trait, mutasi GALAXY x35, dan slot WEAPON di GEARS", "In-game Update Log: muncul di bagian atas layar"],
