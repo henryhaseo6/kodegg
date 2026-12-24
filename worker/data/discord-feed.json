@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:01:18.688Z",
+ "updatedAt": "2026-12-24T02:42:43.907Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,15 +25,15 @@
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585191945444139078",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1585365511183663315",
+  "1583708059933614231": "1585487713388470366",
   "1583710403215630387": "1585224770088341505",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585392088034578643",
+  "1584114733475438642": "1585487659504246935",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585244899307946070",
   "1584636479571886150": "1585354183056564285",
-  "1584951581517021235": "1585311586149728463"
+  "1584951581517021235": "1585481774274715825"
  },
  "pesan": [
   {
@@ -10488,7 +10488,7 @@
    "kandidat": [
     {
      "kode": "SKYHIGH59",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "<@&1579072161619116207> Thank you guys for 10k members!!! **New Features in this patch:** - Growth stages now give __permanent__ training boosts, this should help with the midgame and lessening the Ascension grind ⚡ - Stamina current AFK kick prevention (No need for autoclickers ",
@@ -12365,6 +12365,237 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": ""
+  },
+  {
+   "id": "1585481774274715825",
+   "waktu": "2026-12-24T02:18:31.814000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1585477172347404389",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2135918382746603580 【NIKKE New Year Special Livestream】 3 days until the NIKKE New Year Special Livestream! We’ve invited special hosts to join us this time. Today, we’re revealing some hints about one of them. Can you guess who it is, Commande"
+  },
+  {
+   "id": "1585486710123397152",
+   "waktu": "2026-12-24T00:31:59.091Z",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games",
+   "url": "https://discord.com/channels/741281919135907991/741281919320195127/1585454961251323975",
+   "channelAsal": "jCaffie's Games #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone UPDATE IS DELAYED 30 MINUTES! FINALIZING IT NOW",
+   "ai": true
+  },
+  {
+   "id": "1585486746014056581",
+   "waktu": "2026-12-24T01:11:24.878Z",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games",
+   "url": "https://discord.com/channels/741281919135907991/741281919320195127/1585464884081197091",
+   "channelAsal": "jCaffie's Games #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone # 🎄 HOLIDAY UPDATE PART 2 IS OUT NOW 🎄 **And the biggest part is still coming on CHRISTMAS DAY** 👇 ## 🕳️ CHRISTMAS DAY, 7:30 PM EST: THE DESCENT A whole new mode. Take a squad of 4 deep underground. It starts hard and gets crazy. **How deep can you go?** ## 🔥 OUT R",
+   "ai": true
+  },
+  {
+   "id": "1585486975312466042",
+   "waktu": "2026-12-23T23:38:08.176Z",
+   "game": "snipe-for-animals",
+   "platform": "roblox",
+   "server": "Snipe For Animals",
+   "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1585441409811615907",
+   "channelAsal": "Snipe For Animals #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1573674550351237261> Thank you all for helping us reach 50k members! 🎉 We appreciate all of the support we've gotten from you all ❤️ You're all amazing ❤️",
+   "ai": true
+  },
+  {
+   "id": "1585487029242957845",
+   "waktu": "2026-12-23T21:20:05.998Z",
+   "game": "shinobi-origins",
+   "platform": "roblox",
+   "server": "Shinobi Origins",
+   "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1585406671839170712",
+   "channelAsal": "Shinobi Origins #codes",
+   "kode": [
+    {
+     "code": "500KVISITS",
+     "reward": null,
+     "endsAt": "2026-12-24T21:20:05.998Z"
+    },
+    {
+     "code": "60KLIKES",
+     "reward": "Reset status and skill tree",
+     "endsAt": "2026-12-24T21:20:05.998Z"
+    },
+    {
+     "code": "80KDC",
+     "reward": null,
+     "endsAt": "2026-12-24T21:20:05.998Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1573915974573232249> **80KDC** **500KVISITS** **60KLIKES - Reset status and skill tree** 1 Day only.",
+   "ai": true
+  },
+  {
+   "id": "1585487109274206381",
+   "waktu": "2026-12-23T23:44:57.338Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1585443125961166900",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1577833525837566052> Merry Christmas <a:christmasclap:786753236346339378> On behalf of the entire Throw an Egg Into Space team, we wish you all a wonderful Christmas Eve! We hope you enjoy this special time with your family and friends, have a great evening, and receive some a",
+   "ai": true
+  },
+  {
+   "id": "1585487209409286347",
+   "waktu": "2026-12-23T23:38:10.599Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585441419974418504",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1524173087031951451> LIVESTREAM IS STARTING! YOU HIT THE GOAL, SO FREE CODES! https://discord.gg/trenchdecay?event=1584275821244190880",
+   "dihapus": true
+  },
+  {
+   "id": "1585487242091303039",
+   "waktu": "2026-12-23T23:47:42.638Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585443819279622194",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1511906922201350186> THE STORY IS OUT! ENJOY THE MASSIVE NEW LORE DROP AND CONTENT! ***GET YOUR FLAMETHROWERS TODAY!!!*** https://www.roblox.com/games/127608823846098/TRENCH-DECAY HOP IN THE GAME AND ILL RELEASE CODES IN <#1514007778140618883> [🔥FLAMETHROWERS] TRENCH: DECAY T",
+   "dihapus": true
+  },
+  {
+   "id": "1585487295459622975",
+   "waktu": "2026-12-23T23:47:51.888Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585443858077057035",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "JOIN THE LIVESTREAM TO GET THE CODES!!",
+   "dihapus": true
+  },
+  {
+   "id": "1585487325620871210",
+   "waktu": "2026-12-24T01:08:38.344Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585464185586843712",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1524173087031951451> Blurry cam fix Flesh Warden Fix The Heart Health Nerfed Boss Blinded HP Buffed Enjoy!",
+   "dihapus": true
+  },
+  {
+   "id": "1585487393249820755",
+   "waktu": "2026-12-23T23:49:59.018Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1514007778140618883/1585444391298928644",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "ATRIBUTETOTHEWEST",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "VERFALLAGAIN",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1524172852851376229> Code release! Verify by reacting with 🔥 to claim with <@853327905357561948> ! ATRIBUTETOTHEWEST VERFALLAGAIN",
+   "ai": true
+  },
+  {
+   "id": "1585487478259978311",
+   "waktu": "2026-12-23T23:56:53.093Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1514007778140618883/1585446128055226561",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "I made it free, so just get it for free!",
+   "ai": true
+  },
+  {
+   "id": "1585487659504246935",
+   "waktu": "2026-12-24T02:00:14.629Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1585477172347404389",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2135918382746603580 【NIKKE New Year Special Livestream】 3 days until the NIKKE New Year Special Livestream! We’ve invited special hosts to join us this time. Today, we’re revealing some hints about one of them. Can you guess who it is, Commande",
+   "dihapus": true
+  },
+  {
+   "id": "1585487713388470366",
+   "waktu": "2026-12-24T02:42:07.809000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381660977598575/1585486035549294806",
+   "channelAsal": "Anime Crusaders X #「📣」sub-anncs",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Merry Christmas Everyone! 🎄❤️"
   }
  ]
 }

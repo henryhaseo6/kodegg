@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:07:31.095Z",
+ "updatedAt": "2026-12-24T02:48:46.995Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -16,6 +16,38 @@
      "jenis": "berubah",
      "kutipan": "The raid and the event shop are only here until January 3!",
      "alasan": "Catatan menulis event Natal, termasuk raid North Pole dan event shop, berakhir 4 Januari 06.00 WIB, tapi pengumuman ini bilang raid dan event shop cuma sampai 3 Januari."
+    }
+   ]
+  },
+  {
+   "id": "1585486746014056581",
+   "game": "operation-z-day",
+   "waktu": "2026-12-24T01:11:24.878Z",
+   "url": "https://discord.com/channels/741281919135907991/741281919320195127/1585464884081197091",
+   "poin": [
+    {
+     "no": "angka5.5",
+     "bagian": "Cara mendapatkan dan memilih Implant",
+     "teks": "B: VOID HEART dan PHOENIX.",
+     "jenis": "berubah",
+     "kutipan": "better VOID HEART and PHOENIX",
+     "alasan": "Catatan menyebut VOID HEART dan PHOENIX di tier B, sekarang developer bilang keduanya diperkuat, jadi tier-nya perlu dicek ulang."
+    },
+    {
+     "no": "angka2.1",
+     "bagian": "Tier list operator",
+     "teks": "S+: DYNAMO, PARADOX, SLAMFIRE, RONIN, AEGIS",
+     "jenis": "berubah",
+     "kutipan": "ASTRAL OPERATORS: upgrade your MYTHICS! New ability, new look, more damage and health",
+     "alasan": "Catatan menaruh DYNAMO, PARADOX, SLAMFIRE, RONIN, dan AEGIS di S+, sekarang Astral menambah damage dan health untuk Mythic itu."
+    },
+    {
+     "no": "angka2.2",
+     "bagian": "Tier list operator",
+     "teks": "S: BEHEMOTH, VERDANT, TEMPEST",
+     "jenis": "berubah",
+     "kutipan": "ASTRAL OPERATORS: upgrade your MYTHICS! New ability, new look, more damage and health",
+     "alasan": "Catatan menaruh BEHEMOTH di S, sekarang Astral menambah damage dan health untuk BEHEMOTH, jadi unit ini ikut diperkuat."
     }
    ]
   }
@@ -246,6 +278,14 @@
   "1585443987584450754": "d2b52482da4a",
   "1585446999619492736": "4df671c9c6e0",
   "1585454661463627896": "37e226bd96e5",
-  "1585464279006576644": "7ae116ee9452"
+  "1585464279006576644": "7ae116ee9452",
+  "1585481774274715825": "de23b3ebdab9",
+  "1585486710123397152": "d553cdbf56ba",
+  "1585486746014056581": "b9e0605a8fff",
+  "1585487029242957845": "7b61d3c425b6",
+  "1585486975312466042": "83083964425d",
+  "1585487109274206381": "0a7bef8dda21",
+  "1585487393249820755": "6a4d5b5b4884",
+  "1585487478259978311": "fa1e69fa5f4e"
  }
 }
