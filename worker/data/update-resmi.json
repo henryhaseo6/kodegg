@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T22:07:08.510Z",
+ "updatedAt": "2026-12-24T22:51:46.063Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1378,6 +1378,46 @@
      "id": "Update 10 menambahkan gamemode baru, fitur quality of life, dan beberapa rework.",
      "en": "Update 10 adds a brand new gamemode, quality of life features, and some reworks."
     }
+   }
+  ],
+  "build-an-ai": [
+   {
+    "id": "1585789835866669057",
+    "waktu": "2026-12-24T22:42:02.004Z",
+    "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1585789678928535577",
+    "jenis": "update",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "THE SANTA'S WORKSHOP UPDATE",
+     "en": "THE SANTA'S WORKSHOP UPDATE"
+    },
+    "isi": {
+     "id": "Santa's Workshop adalah data center terpisah di North Pole yang dibuka lewat pintu merah di street atau tombol H, setelah AI model pertamamu selesai.",
+     "en": "Santa's Workshop is a separate data center at the North Pole, reached through the red door on the street or with H, once your first AI model is finished."
+    },
+    "rincian": {
+     "id": [
+      "Santa's Workshop: data center sendiri yang terpisah dari main save, dan base utamamu tetap menghasilkan selama kamu di dalam",
+      "Hall: empat hall untuk diisi gift machine, dari Mailroom sampai Sleigh Hall",
+      "Elf: bisa direkrut dan tetap bekerja beberapa jam setelah kamu keluar",
+      "Lost letters: baca surat dan pilih gift yang tepat untuk tiap kid",
+      "Bell: bunyikan empat bell untuk hadiah eksklusif di main base: Elf Lantern lights, Evergreen graphics cards, dan Nice List bernomor",
+      "Stocking: delapan stocking untuk dibuka sepanjang jalan",
+      "Santa's shop: Santa berhenti di roundabout baru di street dengan part eksklusif bernomor, 5 menit dari setiap 10 menit, sampai 1 Januari",
+      "Perbaikan: Sell all menjual semuanya sekaligus, mesin yang berhenti karena panas atau supply hilang menyala lagi sendiri, delivery tidak menumpuk jadi menara, dan supplier contract bisa diakhiri"
+     ],
+     "en": [
+      "Santa's Workshop: your own data center, separate from your main save, and your base keeps earning while you're inside",
+      "Halls: four halls to fill with gift machines, from the Mailroom to the Sleigh Hall",
+      "Elves: can be hired and keep working for a few hours after you leave",
+      "Lost letters: read them and pick the right gift for each kid",
+      "Bells: ring four bells for exclusive prizes on your main base: Elf Lantern lights, Evergreen graphics cards and a numbered Nice List",
+      "Stockings: eight stockings to open along the way",
+      "Santa's shop: Santa stops at the new roundabout on the street with exclusive numbered parts, 5 minutes out of every 10, until January 1",
+      "Fixes: Sell all sells everything at once, machines stopped by heat or a lost supply restart by themselves, deliveries no longer stack into towers, and supplier contracts can be ended"
+     ]
+    },
+    "besar": true
    }
   ],
   "build-an-engine": [
@@ -8596,7 +8636,9 @@
   "1585764247185569015": "59411a88f941",
   "1585779128567908508": "1431be610187",
   "1585767881114503423": "2e9d5c704562",
-  "1585703710687116340": "08d9ee498080"
+  "1585703710687116340": "08d9ee498080",
+  "1585789835866669057": "4c88d0b50667",
+  "1585789754350379023": "2aaf289e5769"
  },
  "ditahan": []
 }
