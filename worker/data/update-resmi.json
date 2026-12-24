@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T08:11:43.274Z",
+ "updatedAt": "2026-12-24T09:11:52.497Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2219,31 +2219,33 @@
    {
     "id": "1585552099301654609",
     "waktu": "2026-12-24T06:45:33.895Z",
-    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585548975753134183",
-    "jenis": "update",
+    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585584871529521296",
+    "jenis": "event",
     "sampai": "2026-12-26",
     "judul": {
      "id": "Aktivitas Natal 24 Desember",
-     "en": "Christmas activities, 24 December"
+     "en": "Christmas activities 24 December"
     },
     "isi": {
-     "id": "Christmas Bundle diperkuat dengan pet Baby Yeti, dan ada Joly Mutation terbatas untuk ikan Mythic+ sampai 26 Desember 2026 pukul 08:00 UTC.",
-     "en": "The Christmas Bundle now includes a Baby Yeti pet, and a limited Joly Mutation is available on Mythic+ fish until 26 December 2026 08:00 UTC."
+     "id": "Christmas Bundle diperkuat dengan pet Baby Yeti, dan ada Jolly Mutation terbatas untuk ikan Mythic+ sampai 26 Desember 2026 pukul 08:00 UTC.",
+     "en": "The Christmas Bundle gets the Baby Yeti pet, and a limited Jolly Mutation for Mythic+ fish is available until 26 December 2026 at 08:00 UTC."
     },
     "rincian": {
      "id": [
       "Christmas Admin Event: 26 Desember 2026 pukul 02:00 UTC, peserta mendapat Christmas Spin gratis",
       "2026 Christmas Card: item spesial dari dev dengan hadiah bonus, tersedia 25 Desember 2026 pukul 05:00 UTC sampai 26 Desember 2026 pukul 08:00 UTC",
       "Christmas Bundle: ditambah pet Baby Yeti yang memancing untuk kamu, pembeli sebelumnya juga mendapatkannya",
-      "Joly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 Desember 2026 pukul 17:00 UTC sampai 26 Desember 2026 pukul 08:00 UTC",
+      "Jolly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 Desember 2026 pukul 17:00 UTC sampai 26 Desember 2026 pukul 08:00 UTC",
+      "Tampilan Jolly Mutation: ikan mendapat topi Santa dan warna merah muda atau merah",
       "Quality of life: menu dialog NPC dan menu skin crate dibuat ulang"
      ],
      "en": [
-      "Christmas Admin Event: 26 December 2026 02:00 UTC, attendees get a free Christmas Spin",
-      "2026 Christmas Card: a special item from the devs with a bonus reward, available 25 December 2026 05:00 UTC till 26 December 2026 08:00 UTC",
-      "Christmas Bundle: now includes a Baby Yeti pet that fishes for you, and previous buyers also receive it",
-      "Joly Mutation: a limited mutation on Mythic+ fish, available 24 December 2026 17:00 UTC till 26 December 2026 08:00 UTC",
-      "Quality of life: the NPC dialogue menu and the skin crate menu were remade"
+      "Christmas Admin Event: 26 December 2026 at 02:00 UTC, attendees get a free Christmas Spin",
+      "2026 Christmas Card: a special item from the devs with bonus rewards, available 25 December 2026 at 05:00 UTC until 26 December 2026 at 08:00 UTC",
+      "Christmas Bundle: now includes the Baby Yeti pet that fishes for you, and previous buyers get it too",
+      "Jolly Mutation: a limited mutation for Mythic+ fish, available 24 December 2026 at 17:00 UTC until 26 December 2026 at 08:00 UTC",
+      "Jolly Mutation look: fish get a Santa hat and a pink/red color scheme",
+      "Quality of life: the NPC dialog menu and the skin crate menu were remade"
      ]
     }
    },
@@ -3541,6 +3543,32 @@
   ],
   "native-southerner": [
    {
+    "id": "1585584531400822866",
+    "waktu": "2026-12-24T09:05:21.291Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585584155041996891",
+    "jenis": "update",
+    "judul": {
+     "id": "Pancing auto saat ember penuh",
+     "en": "Auto-fishing when the bucket is full"
+    },
+    "isi": {
+     "id": "Kalau ember penuh, ikan berikutnya langsung masuk ke peti di perahumu. Fitur ini sudah aktif dan hanya berlaku di perahumu sendiri.",
+     "en": "Once your bucket is full, your next fish go straight into your boat's crate. It is already on and works on your own boat only."
+    },
+    "rincian": {
+     "id": [
+      "Cara pakai: berdiri di perahumu sendiri, pakai Auto Fishing Ticket, lalu tekan Auto",
+      "Mematikan: ketuk kartu pancing auto di layar, lalu matikan \"Bucket full → boat crate\"",
+      "Ember dan peti penuh: Auto berhenti dan ada bunyi. Jual ikannya, lalu tekan Auto lagi"
+     ],
+     "en": [
+      "How to use: stand on your own boat, use an Auto Fishing Ticket, then press Auto",
+      "Turning it off: tap the auto-fishing card on your screen, then switch off \"Bucket full → boat crate\"",
+      "Bucket and crate both full: Auto stops and plays a sound. Sell your fish, then press Auto again"
+     ]
+    }
+   },
+   {
     "id": "1585275022141038695",
     "waktu": "2026-12-23T12:36:40.055Z",
     "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585274945766695036",
@@ -4036,6 +4064,38 @@
    }
   ],
   "pixel-zombie-arena": [
+   {
+    "id": "1585583422703800422",
+    "waktu": "2026-12-24T09:01:53.016Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585583281473196114",
+    "jenis": "update",
+    "judul": {
+     "id": "Update v7.8.6: Legendary Class Cutscenes",
+     "en": "Update v7.8.6: Legendary Class Cutscenes"
+    },
+    "isi": {
+     "id": "Class Legendary kini punya cutscene layar penuh sendiri, dan squad naik truck bersama menuju pertandingan. Di Clan Shop, class bisa dicoba dulu sebelum dibeli.",
+     "en": "Legendary classes now have their own full-screen cutscene, and your squad rides the truck together to a match. In the Clan Shop you can try a class before you buy it."
+    },
+    "rincian": {
+     "id": [
+      "Cutscene: kalau sudah punya class Legendary, buka Classes, pilih class-nya, lalu tekan ▶ kecil di gambarnya",
+      "Truck: squad naik bersama menuju pertandingan, dengan pet di atap",
+      "Clan Shop: tekan Try it untuk memainkan class sebelum membeli",
+      "Solo run: zombie menunggu sampai loading screen hilang",
+      "Tampilan: tembakan musuh kini tampil di atas efek skill",
+      "Bug: karakter tidak lagi terus berjalan setelah chat, dan tap cepat di crate dan egg tidak lagi membuka lebih banyak secara tidak sengaja"
+     ],
+     "en": [
+      "Cutscenes: if you already own a Legendary class, open Classes, pick it and press the small ▶ on its picture",
+      "Truck: your squad rides together on the way to a match, with your pet on the roof",
+      "Clan Shop: press Try it to play a class before you buy it",
+      "Solo runs: zombies wait until your loading screen is gone",
+      "Visuals: enemy shots now show on top of skill effects",
+      "Bugs: your character no longer keeps walking after you chat, and tapping fast on crates and eggs no longer opens more by mistake"
+     ]
+    }
+   },
    {
     "id": "1585083039409504310",
     "waktu": "2026-12-22T23:53:50.478Z",
@@ -7362,7 +7422,10 @@
   "1585567847689305170": "5d1301d3eeb4",
   "1585463369589164938": "93eb67a83a0c",
   "1585462078696295547": "b47a813aba5f",
-  "1585569841538932872": "bdb06c049789"
+  "1585569841538932872": "bdb06c049789",
+  "1585583422703800422": "bc2333c4b5a5",
+  "1585584531400822866": "aeb32445523c",
+  "1585585315681275994": "eee435d8dcfd"
  },
  "ditahan": []
 }
