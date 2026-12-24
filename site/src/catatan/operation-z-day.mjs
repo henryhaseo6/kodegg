@@ -6,6 +6,7 @@
 // Tier list-nya cuma yang terbaru ("The Power Update", 19 Des). Yang 5 dan 6 Des sudah ditandai usang oleh pembuatnya. Panduan
 // Patch 1.5 (7 Des) dipakai hanya untuk bagian yang tidak diubah Holiday Update. Yang dicocokkan ke rekaman gym: +1% damage tiap
 // Strength Level, dan batas level 10 + 3 x rebirth (di layar: Rebirth 1, batas 13).
+// Holiday Update Part 2 (The North Pole, Astral Operators, SECRET SANTA, The Descent): #announcements, 24 Des 2026 01.11 UTC.
 // Isi update 2 Desember diambil dari daftar yang dijanjikan developer sehari sebelumnya; pengumuman rilisnya tidak ada di ekspor.
 // Sengaja TIDAK ditulis: harga gamepass, nama guild dan pemain yang dihukum, lowongan moderator, dan syarat kreator. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
@@ -38,12 +39,22 @@ export default {
       "Weapon, operator and Implant tier lists, builds for each mode, Mythic farming, skill tree, Guild Rush and the event.",
     ),
   },
-  diperbarui: "2026-12-24T02:40:00Z",
+  diperbarui: "2026-12-24T05:18:00Z",
   ringkas: t(
     "Operation Z-Day adalah game tembak zombie co-op di Roblox dari jCaffie. Kamu memilih satu dari 30 lebih operator, masing-masing dengan gadget dan kemampuan sendiri, lalu bertahan bersama regu dengan 80 lebih senjata. Gamenya dibuat 31 Oktober 2026 dan sudah dikunjungi 31 juta kali.",
     "Operation Z-Day is a co-op zombie shooter on Roblox by jCaffie. You pick one of 30+ operators, each with their own gadget and ability, then hold out with your squad using 80+ guns. The game was created on 31 October 2026 and has passed 31 million visits.",
   ),
   mendatang: [
+    {
+      sampai: "2026-12-26T03:00:00Z",
+      id: ["Mode baru The Descent, 26 Desember 07.30 WIB", "Turun jauh ke bawah tanah dengan regu berisi 4 orang. Awalnya sudah sulit, lalu makin gila. Developer menyebutnya bagian terbesar dari update Natal."],
+      en: ["New mode The Descent, 26 December 00:30 UTC", "Take a squad of 4 deep underground. It starts hard and gets crazy. The developer calls it the biggest part of the holiday update."],
+    },
+    {
+      sampai: "2027-01-03T00:00:00Z",
+      id: ["Senjata gratis SECRET SANTA sebelum 3 Januari", "Untuk semua orang yang bermain sebelum tanggal itu."],
+      en: ["Free gun SECRET SANTA before 3 January", "For everyone who plays before that date."],
+    },
     {
       sampai: "2027-01-03T23:00:00Z",
       id: ["Event Natal sampai 4 Januari, 06.00 WIB", "Slay Bells, event shop, dan raid North Pole berakhir bersamaan. Belanjakan bells-mu sebelum itu."],
@@ -98,6 +109,7 @@ export default {
       ket: t("Dari panduan pemain, 6 sampai 12 Desember 2026. Dua peluang hariannya direset tiap hari.", "From player guides, 6 to 12 December 2026. The two daily chances reset every day."),
       baris: [
         { nama: "Mutagen Vault", id: "Punya jaminan: kalau 49 kali belum dapat Mythic, yang ke-50 pasti Mythic. Hitungannya ada di menu CRATES.", en: "It has a pity: after 49 without a Mythic, the 50th is guaranteed. Your count is in the CRATES menu." },
+        { nama: t("Harga crate", "Crate prices"), id: "Mutagen Vault dan Prototype Case jauh lebih murah sejak 24 Desember.", en: "Mutagen Vaults and Prototype Cases have cost way less since 24 December." },
         { nama: "Extinction Raid", id: "Tiap kemenangan memberi minimal 1 Mutagen Vault. Kemenangan pertama hari itu juga berpeluang 15% memberi Mythic Crate.", en: "Every win gives at least 1 Mutagen Vault. The first win of the day also has a 15% chance of a Mythic Crate." },
         { nama: "The Gauntlet", id: "Capai wave 30 sekali sehari untuk peluang 15% Mythic Crate.", en: "Reach wave 30 once a day for a 15% chance of a Mythic Crate." },
         { nama: t("Misi Extinction", "Extinction missions"), id: "MELTDOWN paling cepat, dengan peluang sekitar 19% untuk Mutagen Vault. Semua misi Extinction juga punya peluang 1% untuk Mythic Crate.", en: "MELTDOWN is the fastest, with about a 19% chance of a Mutagen Vault. Every Extinction mission also has a 1% chance of a Mythic Crate." },
@@ -113,6 +125,7 @@ export default {
         { nama: "S", id: "REAPER, bagus untuk membersihkan gerombolan dan elite.", en: "REAPER, great for clearing hordes and elites." },
         { nama: "A+", id: "AFTERIMAGE, terutama untuk Conquest.", en: "AFTERIMAGE, mostly for Conquest." },
         { nama: "B", id: "VOID HEART dan PHOENIX.", en: "VOID HEART and PHOENIX." },
+        { nama: t("Berubah 24 Desember", "Changed on 24 December"), id: "Mythic Implant baru: FRENZY dan FRACTURE. VOID HEART dan PHOENIX diperkuat, jadi peringkatnya di sini bisa berubah.", en: "New Mythic Implants: FRENZY and FRACTURE. VOID HEART and PHOENIX got better, so their rank here may change." },
         { nama: t("Stat yang dicari", "Stats to look for"), id: "Headshot damage dulu, lalu damage, fire rate, dan reload.", en: "Headshot damage first, then damage, fire rate and reload." },
         { nama: t("Dari kode", "From codes"), id: "Kode 15KDC memberi 2 Elite Implant.", en: "The code 15KDC gives 2 Elite Implants." },
       ],
@@ -134,14 +147,16 @@ export default {
         { nama: t("Tempat mencarinya", "Where to find them"), id: "Misi, raid, The Gauntlet, dan reward track. Barang ini langka.", en: "Missions, raids, The Gauntlet and the reward track. They are rare." },
         { nama: "North Pole Raid", id: "Sampai 20 pemain, di Nightmare dan Extinction. Tiap kemenangan raid bisa menjatuhkan 1, dan kemenangan pertama hari itu di North Pole pasti memberi 1.", en: "Up to 20 players, on Nightmare and Extinction. Every raid win can drop 1, and your first North Pole win of the day always gives 1." },
         { nama: "NORTHWIND", id: "LMG Mythic yang membekukan zombie lalu memecahkannya. Tukarkan Golden Presents untuk mendapatkannya.", en: "A Mythic LMG that freezes zombies, then shatters them. Trade in Golden Presents to get it." },
-        { nama: t("Senjata Natal lain", "Other holiday guns"), id: "Satu set senjata baru masuk ke event shop pada 24 Desember. Golden Presents dipakai untuk yang terkuat.", en: "A whole new set joined the event shop on 24 December. Golden Presents are for the strongest ones." },
+        { nama: t("Senjata Natal lain", "Other holiday guns"), id: "GARLAND, HO HO HOWITZER, SUGARPLUM, dan SLEIGHRIDE masuk pada 24 Desember. Golden Presents dipakai untuk yang terkuat.", en: "GARLAND, HO HO HOWITZER, SUGARPLUM and SLEIGHRIDE joined on 24 December. Golden Presents are for the strongest ones." },
+        { nama: "SECRET SANTA", id: "Senjata gratis untuk semua yang bermain sebelum 3 Januari.", en: "A free gun for everyone who plays before 3 January." },
       ],
     },
     {
-      judul: t("Operator Mastery, Gun Level, dan Paragon", "Operator Mastery, Gun Levels and Paragon"),
-      ket: t("Tiga jalur progres dari update 17 Desember 2026.", "Three ways to progress from the 17 December 2026 update."),
+      judul: t("Operator Mastery, Astral, Gun Level, dan Paragon", "Operator Mastery, Astral, Gun Levels and Paragon"),
+      ket: t("Jalur progres dari update 17 Desember 2026, ditambah Astral Operators dari update 24 Desember.", "Ways to progress from the 17 December 2026 update, plus Astral Operators from the 24 December update."),
       baris: [
         { nama: "Operator Mastery", id: "Naik dengan memainkan operator Legendary dan Mythic. Mastery 20 meningkatkan satu kemampuan, dan Mastery 40 membuka ultimate baru.", en: "Goes up as you play Legendary and Mythic operators. Mastery 20 upgrades an ability, and Mastery 40 unlocks a new ultimate." },
+        { nama: "Astral Operators", id: "Capai Mastery 40, selesaikan 5 tantangan, lalu tekan ASCEND di HQ. Operator Mythic-mu mendapat kemampuan dan tampilan baru, serta damage dan health lebih besar. Berlaku untuk PARADOX, RONIN, SLAMFIRE, BEHEMOTH, dan DYNAMO, sedangkan AEGIS segera menyusul.", en: "Reach Mastery 40, beat 5 challenges, then press ASCEND at the HQ. Your Mythic operator gets a new ability, a new look, and more damage and health. It works for PARADOX, RONIN, SLAMFIRE, BEHEMOTH and DYNAMO, with AEGIS coming very soon." },
         { nama: "Gun Level", id: "Duplikat senjata Legendary dan Mythic jadi scrap. Pakai scrap untuk menaikkan senjata sampai +10, dengan +2% damage tiap level.", en: "Duplicate Legendary and Mythic guns become scrap. Use it to raise a gun up to +10, with +2% damage per level." },
         { nama: "Paragon", id: "Terbuka setelah 500 poin terpakai di skill tree. Ada 6 stat baru untuk poin berikutnya.", en: "Opens once you have spent 500 points in the skill tree. There are 6 new stats for the points after that." },
         { nama: "Skill point", id: "3 untuk tiap rebirth dan 2 untuk tiap level.", en: "3 for each rebirth and 2 for each level." },
@@ -178,7 +193,7 @@ export default {
         { nama: "SLAMFIRE", id: "Mythic, petarung jarak dekat. GRAPPLE menarikmu ke gerombolan, MULE KICK menerjang sambil menembak, dan BOTH BARRELS memberi peluru tanpa batas.", en: "Mythic, a close-range brawler. GRAPPLE pulls you into the horde, MULE KICK dashes and shoots, and BOTH BARRELS gives you infinite ammo." },
         { nama: "BEHEMOTH", id: "Mythic, tank. PROVOKE mengurangi damage sampai 90%. Isi bar Pressure dulu sebelum memakai BLOWOUT, yang bisa mencapai 3.750 damage.", en: "Mythic, a tank. PROVOKE cuts damage by up to 90%. Fill the Pressure bar before using BLOWOUT, which can reach 3,750 damage." },
         { nama: "VERDANT", id: "Legendary, support. LIFEBLOOM memberi perisai, THICKET menahan zombie, dan HEARTWOOD membangkitkan temanmu.", en: "Legendary, a support. LIFEBLOOM gives a shield, THICKET holds zombies back, and HEARTWOOD revives your team." },
-        { nama: "DYNAMO", id: "Mythic, memakai turret.", en: "Mythic, uses turrets." },
+        { nama: "DYNAMO", id: "Mythic, memakai turret. Sejak 24 Desember ARC COIL menyetrum sampai 7 zombie, tadinya 10.", en: "Mythic, uses turrets. Since 24 December ARC COIL zaps up to 7 zombies, down from 10." },
         { nama: "AEGIS", id: "Naik jadi Mythic sejak 5 Desember.", en: "Moved up to Mythic on 5 December." },
         { nama: "MAGNITUDE", id: "Sniper. Headshot-nya memicu gelombang kejut di sekitar target.", en: "A sniper. Its headshots set off a shockwave around the target." },
         { nama: "VITRIOL", id: "LMG. Lendirnya membuat zombie menerima 12% damage lebih besar dari semua pemain.", en: "An LMG. Its slime makes zombies take 12% more damage from everyone." },
@@ -239,10 +254,11 @@ export default {
     },
     {
       judul: t("Bermain di HP", "Playing on your phone"),
-      ket: t("Dari screenshot pengaturan yang dibagikan developer, 30 November 2026.", "From the settings screenshot the developer shared, 30 November 2026."),
+      ket: t("Dari screenshot pengaturan yang dibagikan developer, 30 November 2026, dan update 24 Desember.", "From the settings screenshot the developer shared, 30 November 2026, and the 24 December update."),
       baris: [
         { nama: "Auto Shoot", id: "Menembak otomatis. Nyalakan di Settings, tab Controls.", en: "Fires for you. Turn it on in Settings, under Controls." },
         { nama: "Phone Aim Assist", id: "Kekuatannya bisa diatur. Di contoh developer angkanya 65%.", en: "You can set how strong it is. The developer's example shows 65%." },
+        { nama: t("Efek pemain lain", "Other players' effects"), id: "Bisa dimatikan di Settings, tab Video, sejak 24 Desember.", en: "You can turn them off in Settings, under Video, since 24 December." },
         { nama: "Phone Buttons", id: "Posisi dan ukuran tombol bisa diubah.", en: "You can move and resize the buttons." },
       ],
     },
@@ -269,12 +285,12 @@ export default {
     en: ["Summarised from the announcements on the", "official jCaffie's Games Discord"],
   },
   update: [
-    { waktu: "2026-12-24T00:30:00Z", besar: true, kode: [],
-      id: ["Holiday Mega Update Pt. 2: raid The North Pole", "Raid Natal untuk sampai 20 pemain, bersama senjata Natal dan Mythic Implant baru."],
-      en: ["Holiday Mega Update Pt. 2: The North Pole raid", "A Christmas raid for up to 20 players, with new holiday guns and Mythic Implants."],
+    { waktu: "2026-12-24T01:11:00Z", besar: true, kode: [],
+      id: ["Holiday Mega Update Pt. 2: raid The North Pole", "Raid Natal untuk sampai 20 pemain, Astral Operators untuk operator Mythic, dan satu senjata gratis."],
+      en: ["Holiday Mega Update Pt. 2: The North Pole raid", "A Christmas raid for up to 20 players, Astral Operators for your Mythics, and a free gun."],
       rincian: {
-        id: ["The North Pole: raid baru di Nightmare dan Extinction", "Senjata Natal: satu set baru di event shop", "Mythic Implant: yang baru untuk operatormu", "Golden Presents: tiap kemenangan raid bisa menjatuhkan 1, dan kemenangan pertama di North Pole tiap hari pasti memberi 1", "Batas waktu: raid dan event shop berakhir bersama event Natal"],
-        en: ["The North Pole: a new raid on Nightmare and Extinction", "Holiday guns: a whole new set in the event shop", "Mythic Implants: new ones for your operators", "Golden Presents: every raid win can drop 1, and your first North Pole win each day always gives 1", "Time limit: the raid and the event shop end together with the Christmas event"],
+        id: ["The North Pole: raid baru di Nightmare dan Extinction", "SECRET SANTA: senjata gratis untuk semua yang bermain sebelum 3 Januari", "Astral Operators: upgrade untuk PARADOX, RONIN, SLAMFIRE, BEHEMOTH, dan DYNAMO", "Senjata Natal: GARLAND, HO HO HOWITZER, SUGARPLUM, dan SLEIGHRIDE", "Mythic Implant: FRENZY dan FRACTURE baru, VOID HEART dan PHOENIX diperkuat", "Zombie: 5 jenis baru mulai tingkat HARD, dan yang spesial lebih kuat di Nightmare dan Extinction", "DYNAMO: ARC COIL menyetrum sampai 7 zombie, tadinya 10", "FEARLESS: menggantikan STOCKPILE, dengan 20% less damage selama 6 detik sesudah memakai E", "Tampilan: loadout dan store baru", "Golden Presents: tiap kemenangan raid bisa menjatuhkan 1, dan kemenangan pertama di North Pole tiap hari pasti memberi 1", "Batas waktu: raid dan event shop berakhir bersama event Natal"],
+        en: ["The North Pole: a new raid on Nightmare and Extinction", "SECRET SANTA: a free gun for everyone who plays before 3 January", "Astral Operators: an upgrade for PARADOX, RONIN, SLAMFIRE, BEHEMOTH and DYNAMO", "Holiday guns: GARLAND, HO HO HOWITZER, SUGARPLUM and SLEIGHRIDE", "Mythic Implants: new FRENZY and FRACTURE, better VOID HEART and PHOENIX", "Zombies: 5 new ones on HARD and up, and tougher specials on Nightmare and Extinction", "DYNAMO: ARC COIL zaps up to 7 zombies, down from 10", "FEARLESS: replaces STOCKPILE, with 20% less damage for 6 seconds after your E", "Looks: a new loadout and store", "Golden Presents: every raid win can drop 1, and your first North Pole win each day always gives 1", "Time limit: the raid and the event shop end together with the Christmas event"],
       } },
     { waktu: "2026-12-21T03:13:00Z", kode: ["15KDC"],
       id: ["Kode baru di Discord", "Hadiahnya 2 Elite Implant."],
