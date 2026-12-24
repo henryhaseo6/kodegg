@@ -281,6 +281,9 @@ export const KANAL_ASAL = {
   "946719849361600562": { guildId: "946719263866101821", nama: "events" },
   "1464629301503594628": { guildId: "963760374543450182", nama: "game-updates" }, // Wuthering Waves
   "966212301747261452": { guildId: "963760374543450182", nama: "server-updates" },
+  "1564579651710619688": { guildId: "962331206509281310", nama: "codes" }, // Get A Grip
+  "1560314485917614150": { guildId: "962331206509281310", nama: "game-updates" },
+  "1092027939169763369": { guildId: "962331206509281310", nama: "announcements" },
   "1578183676036915230": { guildId: "1574625832016678944", nama: "codes" }, // Ability Craft
   "1578182828955541686": { guildId: "1574625832016678944", nama: "updates" },
   "1578182766548492461": { guildId: "1574625832016678944", nama: "game-announcements" },
