@@ -904,7 +904,7 @@ test("Deceive: lima kode resmi yang semuanya aktif, gambarnya ada, dan angkanya 
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
-test("Get A Grip: 13 kode resmi, dua diragukan, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+test("Get A Grip: 13 kode resmi, cuma CHRISTMAS yang aktif, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
@@ -912,7 +912,7 @@ test("Get A Grip: 13 kode resmi, dua diragukan, gambarnya ada, dan angkanya sama
   assert.equal(new Set(resmi).size, 13);
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
   const h = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-24T10:00:00Z"), manual });
-  assert.deepEqual(h.aktif.get("get-a-grip").map((k) => [k.code, !!k.cekKuota]).sort(), [["10MILLION", true], ["CHRISTMAS", false], ["MAPREWORK", true]]);
+  assert.deepEqual(h.aktif.get("get-a-grip").map((k) => [k.code, !!k.cekKuota]).sort(), [["CHRISTMAS", false]]);
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);

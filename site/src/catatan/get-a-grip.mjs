@@ -23,7 +23,7 @@ export default {
   },
   gambarMilik: "Intermediate Studios",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and event"),
-  diperbarui: "2026-12-24T09:32:00Z",
+  diperbarui: "2026-12-24T09:37:00Z",
   ringkas: t(
     "Get A Grip adalah game memanjat dunia terbuka di Roblox dari Intermediate Studios. Kamu menjelajahi Redcliff City dengan memanjat gedung, menumpang kereta dan bus, mengantar pesanan, dan mencari scrap di bunker. Gamenya rilis 14 Oktober 2026, masih beta, dan sudah dikunjungi lebih dari 11 juta kali.",
     "Get A Grip is an open-world climbing game on Roblox by Intermediate Studios. You explore Redcliff City by scaling buildings, riding trains and buses, making deliveries and looking for scrap in bunkers. It was released on 14 October 2026, is still in beta, and has passed 11 million visits.",
@@ -35,9 +35,7 @@ export default {
       en: ["Get your lost streak back", "Did the broken Sapsan quest end your Daily Quests streak? Join the game before 31 December, 12:00 UTC, and it will be restored."],
     },
   ],
-  ejaan: [
-    { kode: "10MILLION", id: "angka 10 lalu MILLION, tanpa spasi", en: "the number 10, then MILLION, no space" },
-  ],
+  ejaan: [],
   ditolak: t(
     "Kode Get A Grip biasanya cuma bertahan sampai update besar berikutnya, sekitar seminggu. Jadi tukar secepatnya, dan salin huruf besarnya apa adanya.",
     "Get A Grip codes usually last only until the next big update, about a week. Redeem them quickly, and copy the capital letters exactly.",

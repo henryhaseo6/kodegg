@@ -342,10 +342,9 @@ export const PENGUMUMAN_MANUAL = [
   // dicari pemain di lobby dan hurufnya tak pernah ditulis di Discord, jadi TIDAK dicatat.
   { game: "ability-craft", platform: "roblox", waktu: "2026-12-19T19:23:43Z", server: "Ability Craft #codes", url: "https://discord.com/channels/1574625832016678944/1578183676036915230/1583927835167555776", dariTeks: true, berlaku: "2026-12-26T19:12:00Z",
     teks: "As promised, use code `HYPE26` for 5 free Hype Packs!\nredeem hype packs in the Shop", kode: [{ code: "HYPE26", reward: "5 Hype Packs" }] },
-  // Get A Grip — #codes dan #game-updates (ekspor pemilik situs 24 Des 2026). Developernya tak pernah menulis masa berlaku, tapi tiap pesan
-  // di #codes DIEDIT tepat saat kode update berikutnya keluar, dan kode yang diedit begitu tercatat mati di situs lain: jam edit itu yang
-  // dipakai sebagai akhir masa berlaku. Coretannya sendiri tak ikut di ekspor, jadi dua kode terakhir yang diedit (23 Des 22:59 UTC, satu
-  // jam sebelum CHRISTMAS) diberi `cek`, bukan dimatikan.
+  // Get A Grip — #codes dan #game-updates (ekspor pemilik situs 24 Des 2026). Developernya tak pernah menulis masa berlaku, tapi tiap kode
+  // di #codes DICORET saat kode update berikutnya keluar: jam edit pesannya dipakai sebagai akhir masa berlaku. Coretan tak ikut di ekspor;
+  // screenshot #codes dari pemilik situs (24 Des 2026) memastikan semuanya sudah dicoret. CHRISTMAS hanya ada di #game-updates.
   { game: "get-a-grip", platform: "roblox", waktu: "2026-10-23T16:31:39Z", server: "Intermediate Studios #game-updates", url: "https://discord.com/channels/962331206509281310/1560314485917614150/1563228424137478256", dariTeks: true,
     teks: "CODE IS: UPDATE1", kode: [{ code: "UPDATE1", endsAt: "2026-10-30T19:53:07Z" }] },
   { game: "get-a-grip", platform: "roblox", waktu: "2026-10-30T17:48:23Z", server: "Intermediate Studios #game-updates", url: "https://discord.com/channels/962331206509281310/1560314485917614150/1565784447348121726", dariTeks: true,
@@ -363,11 +362,11 @@ export const PENGUMUMAN_MANUAL = [
   { game: "get-a-grip", platform: "roblox", waktu: "2026-12-04T18:17:02Z", server: "Intermediate Studios #game-updates", url: "https://discord.com/channels/962331206509281310/1560314485917614150/1578475236058464391", dariTeks: true,
     teks: "`SPARKATRAINRIDE` - 500 Cash", kode: [{ code: "SPARKATRAINRIDE", reward: "500 Cash", endsAt: "2026-12-12T15:06:41Z" }] },
   { game: "get-a-grip", platform: "roblox", waktu: "2026-12-11T18:18:05Z", server: "Intermediate Studios #game-updates", url: "https://discord.com/channels/962331206509281310/1560314485917614150/1581012213508874432", dariTeks: true,
-    teks: "`ACTIONCAMERA` - 250 Cash\n`10MILLION` - 1,000 Cash + 24 PU ammo", kode: [{ code: "ACTIONCAMERA", reward: "250 Cash", endsAt: "2026-12-18T17:38:30Z" }, { code: "10MILLION", reward: "1,000 Cash + 24 PU ammo", cek: true }] },
+    teks: "`ACTIONCAMERA` - 250 Cash\n`10MILLION` - 1,000 Cash + 24 PU ammo", kode: [{ code: "ACTIONCAMERA", reward: "250 Cash", endsAt: "2026-12-18T17:38:30Z" }, { code: "10MILLION", reward: "1,000 Cash + 24 PU ammo", endsAt: "2026-12-23T22:59:35Z" }] },
   { game: "get-a-grip", platform: "roblox", waktu: "2026-12-12T18:40:57Z", server: "Intermediate Studios #game-updates", url: "https://discord.com/channels/962331206509281310/1560314485917614150/1581380355171029124", dariTeks: true,
     teks: "Code: SORRYFORRESTART (150 Cash)", kode: [{ code: "SORRYFORRESTART", reward: "150 Cash", endsAt: "2026-12-18T17:38:36Z" }] },
   { game: "get-a-grip", platform: "roblox", waktu: "2026-12-18T17:47:51Z", server: "Intermediate Studios #codes", url: "https://discord.com/channels/962331206509281310/1564579651710619688/1583541321237532693", dariTeks: true,
-    teks: "* MAPREWORK", kode: [{ code: "MAPREWORK", cek: true }] },
+    teks: "* MAPREWORK", kode: [{ code: "MAPREWORK", endsAt: "2026-12-23T22:59:28Z" }] },
   { game: "get-a-grip", platform: "roblox", waktu: "2026-12-23T23:54:25Z", server: "Intermediate Studios #game-updates", url: "https://discord.com/channels/962331206509281310/1560314485917614150/1585445508200009809", dariTeks: true,
     teks: "Christmas Update Part 2\n`CHRISTMAS` - 1,000 Cash", kode: [{ code: "CHRISTMAS", reward: "1,000 Cash" }] },
   // Deceive — #announcements dan #codes (ekspor pemilik situs 22 Des 2026). Developernya tak pernah menulis tanggal berakhir.
