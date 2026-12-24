@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:07:52.728Z",
+ "updatedAt": "2026-12-24T20:01:17.481Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -30,7 +30,7 @@
   "1583708059933614231": "1585643469064634481",
   "1583710403215630387": "1585656579523477576",
   "1583839939781599292": "1585670929055482120",
-  "1584088213268594859": "1585678023129170021",
+  "1584088213268594859": "1585747026501701674",
   "1584114733475438642": "1585734938987073547",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585684666218717239",
@@ -40,15 +40,6 @@
   "1585708586577952921": "1585733052099723357"
  },
  "pesan": [
-  {
-   "id": "1583091165048340682",
-   "waktu": "2026-12-17T11:59:06.159000+00:00",
-   "jenis": "follow",
-   "game": "evade",
-   "platform": "roblox",
-   "server": "Evade #change-log",
-   "kandidat": []
-  },
   {
    "id": "1583093727184822335",
    "waktu": "2026-12-17T12:09:17.020000+00:00",
@@ -14563,7 +14554,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Next 4 waves market rotations will have a mythic cosmetic 👀 .. and yes ALL 3 mythic cosmetics WILL appear!",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585732649241280683",
@@ -14618,6 +14610,18 @@
    "kandidat": [],
    "cuplikan": "@here We’re seeing your messages about images for new Christmas content in the game not loading, especially the stickers in your profile that makes them currently unusable. This is a Roblox issue, we’ve filed a bug report with them and are in contact with their staff in the hopes",
    "ai": true
+  },
+  {
+   "id": "1585747026501701674",
+   "waktu": "2026-12-24T19:52:32.873000+00:00",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156736066934558740/1585731518440145161",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #📢︱sub-announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Next 4 waves market rotations will have a mythic cosmetic 👀 .. and yes ALL 3 mythic cosmetics WILL appear!"
   }
  ]
 }

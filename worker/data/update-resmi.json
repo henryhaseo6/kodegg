@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:11:52.154Z",
+ "updatedAt": "2026-12-24T20:06:43.049Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -123,6 +123,23 @@
     "isi": {
      "id": "Update Winter Part 2 menambahkan WORLD 6: CANDY KINGDOM dengan CANDY COASTER TOWER, AVALANCHE RUN, dan SNOWMAN LAUNCHER LIMITED, serta 2 telur baru berisi 13 pet dan boss YETI KING.",
      "en": "The Winter Part 2 update adds WORLD 6: CANDY KINGDOM with CANDY COASTER TOWER, AVALANCHE RUN, and the limited SNOWMAN LAUNCHER, plus 2 new eggs with 13 pets and the YETI KING boss."
+    }
+   }
+  ],
+  "1-heat-a-knife": [
+   {
+    "id": "1585749139705240466",
+    "waktu": "2026-12-24T20:00:56.700Z",
+    "url": "https://www.roblox.com/events/7811449111552590591",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Christmas Boss Fight dengan hadiah pet dan currency eksklusif",
+     "en": "Christmas Boss Fight with exclusive pet and currency rewards"
+    },
+    "isi": {
+     "id": "Lawan boss dalam pertarungan bertema Natal untuk memenangkan Christmas pets dan currency eksklusif.",
+     "en": "Fight a boss in a Christmas-themed battle to win exclusive Christmas pets and currency."
     }
    }
   ],
@@ -924,20 +941,6 @@
    }
   ],
   "attack-on-titan-revolution": [
-   {
-    "id": "1585732617297461309",
-    "waktu": "2026-12-24T18:50:55.463Z",
-    "url": "https://discord.com/channels/1035306790222561414/1156736066934558740/1585731518440145161",
-    "jenis": "update",
-    "judul": {
-     "id": "Mythic cosmetic di Waves Market",
-     "en": "Mythic cosmetics in Waves Market"
-    },
-    "isi": {
-     "id": "Empat rotasi Waves Market berikutnya akan memuat mythic cosmetic, dan ketiga mythic cosmetic akan muncul semuanya.",
-     "en": "The next 4 Waves Market rotations will each have a mythic cosmetic, and all 3 mythic cosmetics will appear."
-    }
-   },
    {
     "id": "1584006218790338633",
     "waktu": "2026-12-19T19:45:06.721Z",
@@ -3095,6 +3098,21 @@
   ],
   "horse-life": [
    {
+    "id": "1585738835559051138",
+    "waktu": "2026-12-24T19:20:00.000Z",
+    "url": "https://www.roblox.com/events/7137376703551897873",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Winter event minggu ketiga: species baru dan Krampine",
+     "en": "Winter event week three: a new species and Krampine"
+    },
+    "isi": {
+     "id": "Minggu ketiga Horse Life Winter event menghadirkan species baru. Jejak kaki berjelaga muncul di salju, hadiah menghilang, dan pemain bisa menemui Krampine, kuda yang mencuri Natal.",
+     "en": "Week three of the Horse Life Winter event brings a new species. Sooty footprints are appearing in the snow, presents are going missing, and players can meet Krampine, the horse who stole Christmas."
+    }
+   },
+   {
     "id": "1583952166912908373",
     "waktu": "2026-12-19T21:00:25.000Z",
     "url": "https://www.roblox.com/events/7344284439023452333",
@@ -3340,6 +3358,22 @@
     "isi": {
      "id": "Di The Dealership, potong kaca atau tabrakkan mobil untuk masuk, cari kuncinya, lalu kabur. Ada juga Winter Map terbaru, lokasi baru termasuk Crown City Parking Garage, dan Radio Upgrade.",
      "en": "In The Dealership, cut the glass or smash your car through it to get in, find the keys, and get out. There is also the latest Winter Map, new locations including Crown City Parking Garage, and a Radio Upgrade."
+    }
+   }
+  ],
+  "jujutsu-infinite": [
+   {
+    "id": "1585741380205758273",
+    "waktu": "2026-12-24T19:30:06.691Z",
+    "url": "https://www.roblox.com/events/4634414210470773369",
+    "jenis": "update",
+    "judul": {
+     "id": "Realm 2 Update membawa realm baru dengan Storyline dan Bosses",
+     "en": "Realm 2 Update brings a new realm with a Storyline and Bosses"
+    },
+    "isi": {
+     "id": "Jujutsu Infinite akan meluas ke Realm 2. Konten barunya mencakup Storyline, Bosses, Investigations, Items, Innates, dan Stat Tree.",
+     "en": "Jujutsu Infinite will expand into Realm 2. The new content includes a Storyline, Bosses, Investigations, Items, Innates and a Stat Tree."
     }
    }
   ],
@@ -7318,7 +7352,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1585749107883046539",
+   "waktu": "2026-12-24T20:00:49.113Z",
+   "game": "decorate-a-cake",
+   "platform": "roblox",
+   "server": "Decorate a Cake (event Roblox)",
+   "url": "https://www.roblox.com/events/979208251690320473",
+   "situs": true,
+   "event": true,
+   "cuplikan": "LIMITED Christmas Party Claim your rare items 🎄 More Christmas Decorations 🌙 Limited Nighttime Setting 🏷️ Free Christmas Title 🎅 Rare Santa Millionaires 🎁 Code: XMAS",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "XMAS",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -8404,7 +8458,11 @@
   "1585734853444378797": "5df4200b3ab5",
   "1585734938987073547": "53f4430ca87a",
   "1585732617297461309": "f34e5bc8cfa5",
-  "1585732649241280683": "a91c9b4759d3"
+  "1585732649241280683": "a91c9b4759d3",
+  "1585749107883046539": "cc624fa8aeaf",
+  "1585749139705240466": "57ac618b483c",
+  "1585741380205758273": "46b0882ee0ef",
+  "1585738835559051138": "193a1a2ccd9b"
  },
  "ditahan": []
 }
