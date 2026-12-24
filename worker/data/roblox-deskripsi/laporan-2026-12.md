@@ -4934,3 +4934,22 @@ Versi 2026-12-24 17:01 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut kode ada di tab CODES tanpa menuliskannya.
 
+## 2026-12-24 17:58 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **XMAS** · +1 Luffy Evolution — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Luffy Evolution · 1171 pemain · [deskripsi](https://www.roblox.com/games/112445452505913/)
+Versi 2026-12-24 17:53 UTC · berubah +3/−3 baris
+  + `🎁 CODES: XMAS, RELEASE, LUFFY`
+  + `⚡ Evolve 8 times: each Evolution brings a new aura, a new attack and way more damage!`
+  + `🏝️ Battle pirate crews across 30 islands, each one ruled by a boss!`
+  − `🎁 CODES: RELEASE, LUFFY`
+  − `⚡ Evolve 6 times: each Evolution brings a new aura, a new attack and way more damage!`
+  − `🏝️ Battle pirate crews across 15 islands, each one ruled by a boss!`
+Kode:
+- BARU · **XMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **LUFFY** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

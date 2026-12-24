@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:22:51.018Z",
+ "updatedAt": "2026-12-24T17:53:07.980Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,7 +22,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585569841538932872",
-  "1582830229150499087": "1585648413708390513",
+  "1582830229150499087": "1585711480215572522",
   "1583047144301006979": "1585625650167943259",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585583139722629142",
@@ -31,213 +31,15 @@
   "1583710403215630387": "1585656579523477576",
   "1583839939781599292": "1585670929055482120",
   "1584088213268594859": "1585678023129170021",
-  "1584114733475438642": "1585709077093286050",
+  "1584114733475438642": "1585716138141028355",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585684666218717239",
-  "1584636479571886150": "1585670338895679554",
+  "1584636479571886150": "1585715408718008412",
   "1584951581517021235": "1585633607408680971",
   "1585613661584494734": "1585708560719810591",
-  "1585708586577952921": "1585708805562302669"
+  "1585708586577952921": "1585714435690078341"
  },
  "pesan": [
-  {
-   "id": "1583053556980916225",
-   "waktu": "2026-12-17T09:29:39.697000+00:00",
-   "jenis": "follow",
-   "game": "hi3",
-   "platform": "mobile",
-   "server": "Honkai Impact Official #sea-exchange-codes",
-   "kandidat": []
-  },
-  {
-   "id": "1583054851577745429",
-   "waktu": "2026-12-17T09:34:48.353000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #server-updates",
-   "kandidat": []
-  },
-  {
-   "id": "1583054945559519398",
-   "waktu": "2026-12-17T09:35:10.760000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #game-updates",
-   "kandidat": []
-  },
-  {
-   "id": "1583055220659851278",
-   "waktu": "2026-12-17T09:36:16.349000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #twitter-feed",
-   "kandidat": []
-  },
-  {
-   "id": "1583055975777050706",
-   "waktu": "2026-12-17T09:39:16.383000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #fr-annonces",
-   "kandidat": []
-  },
-  {
-   "id": "1583056165405728911",
-   "waktu": "2026-12-17T09:40:01.594000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #de-ankündigung",
-   "kandidat": []
-  },
-  {
-   "id": "1583056184384950436",
-   "waktu": "2026-12-17T09:40:06.119000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #de-twitter",
-   "kandidat": []
-  },
-  {
-   "id": "1583056339762946069",
-   "waktu": "2026-12-17T09:40:43.164000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #fr-twitter",
-   "kandidat": []
-  },
-  {
-   "id": "1583056371912417345",
-   "waktu": "2026-12-17T09:40:50.829000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #es-anuncios",
-   "kandidat": []
-  },
-  {
-   "id": "1583056483942137860",
-   "waktu": "2026-12-17T09:41:17.539000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #es-twitter",
-   "kandidat": []
-  },
-  {
-   "id": "1583056553941008456",
-   "waktu": "2026-12-17T09:41:34.228000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #kr-공식트위터",
-   "kandidat": []
-  },
-  {
-   "id": "1583056577278251039",
-   "waktu": "2026-12-17T09:41:39.792000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #kr-공식유튜브",
-   "kandidat": []
-  },
-  {
-   "id": "1583056589835731068",
-   "waktu": "2026-12-17T09:41:42.786000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #kr-공지사항",
-   "kandidat": []
-  },
-  {
-   "id": "1583056603182276608",
-   "waktu": "2026-12-17T09:41:45.968000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #th-ประกาศ",
-   "kandidat": []
-  },
-  {
-   "id": "1583056642977693820",
-   "waktu": "2026-12-17T09:41:55.456000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #pt-anúncios",
-   "kandidat": []
-  },
-  {
-   "id": "1583056675760513026",
-   "waktu": "2026-12-17T09:42:03.272000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #th-twitter",
-   "kandidat": []
-  },
-  {
-   "id": "1583056676716548198",
-   "waktu": "2026-12-17T09:42:03.500000+00:00",
-   "jenis": "follow",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official #pt-twitter",
-   "kandidat": []
-  },
-  {
-   "id": "1583058396205023254",
-   "waktu": "2026-12-17T09:48:53.458000+00:00",
-   "jenis": "follow",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki #newsfeed",
-   "kandidat": []
-  },
-  {
-   "id": "1583059407015776290",
-   "waktu": "2026-12-17T09:52:54.454000+00:00",
-   "jenis": "follow",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki #redeem-codes",
-   "kandidat": []
-  },
-  {
-   "id": "1583060918596534365",
-   "waktu": "2026-12-17T09:58:54.843000+00:00",
-   "jenis": "follow",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE #game-news",
-   "kandidat": []
-  },
-  {
-   "id": "1583064973414891617",
-   "waktu": "2026-12-17T10:15:01.587000+00:00",
-   "jenis": "follow",
-   "game": "ba",
-   "platform": "mobile",
-   "server": "Blue Archive Official(GL) #game-news",
-   "kandidat": []
-  },
-  {
-   "id": "1583070880383377416",
-   "waktu": "2026-12-17T10:38:29.918000+00:00",
-   "jenis": "follow",
-   "game": "sdsgc",
-   "platform": "mobile",
-   "server": "<The Seven Deadly Sins:Grand Cross> Official #🎁event_now",
-   "kandidat": []
-  },
   {
    "id": "1583071821358563382",
    "waktu": "2026-12-17T10:42:14.264000+00:00",
@@ -14196,7 +13998,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "MLBB × Avatar: The Last Airbender Lucky Flip is now live! Join for a chance to get the collab-exclusive skin Kadita \"Katara\". The collab-exclusive Recall Effect Pack, Killing Notification Pack, and Interactive Effect Pack are also available in the in-game Shop for a limited time!",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585707048270827652",
@@ -14211,7 +14014,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Martis \"Capricorn\" skin returns for a limited time! Enjoy 30% OFF in the first week. Join the event now! Event period: 12/22 - 01/19 <:b9:853296952643944652> -# #MobileLegendsBangBang <:b9:853296952643944652>",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585707089584459946",
@@ -14226,7 +14030,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The Stellar Summon update is now live! Lightborn series skins join the prize pool for a limited time! Get Alucard \"Lightborn - Striker\", Tigreal \"Lightborn - Defender\", Fanny \"Lightborn - Ranger\", Harith \"Lightborn - Inspirer\", and Granger \"Lightborn - Overrider\". Your first Stel",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585707121951903746",
@@ -14241,7 +14046,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "December StarLight Membership is on sale now! For just 300 Diamonds, get the exclusive Suyou \"Frostblade Duelist\" skin, 300 Crystals of Aurora, and \"Radiant Kits: StarLight\"! Level up your StarLight to unlock the Suyou \"Primoblade Duelist\" Painted Skin! Plus, StarLight Members ca",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585707162553032858",
@@ -14271,7 +14077,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "How wild can a skill barrage get with much shorter cooldowns? Mix and match Ultimates to create your own godlike combos! Jump into the all-new Bang Bang Mode and turn your wildest ideas into highlight plays! Skill Draft and Overdrive alternate weekly to keep things fresh. The pac",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585707248284340317",
@@ -14386,6 +14193,303 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# 🎄 MERRY CHRISTMAS, SHINOBI! 🎅✨ Merry Christmas, everyone! ❤️ Today is a special day, and we want to wish every single one of you a wonderful Christmas filled with happiness, peace, and unforgettable moments with the people you love. 🎄 We also want to take a moment to thank e",
+   "ai": true
+  },
+  {
+   "id": "1585709744029442139",
+   "waktu": "2026-12-24T17:23:44.788Z",
+   "game": "get-a-grip",
+   "platform": "roblox",
+   "server": "Intermediate Studios",
+   "url": "https://discord.com/channels/962331206509281310/1564579651710619688/1585709579398947059",
+   "channelAsal": "Intermediate Studios #codes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- CHRISTMAS",
+   "ai": true
+  },
+  {
+   "id": "1585709832617328750",
+   "waktu": "2026-12-24T17:20:27.369Z",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585708751363506281",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "👭 Tons of Friend Fest social features are now live! 👍 When your squad gets together, every epic match moment is worth celebrating with a like! 💬 Tag your Friend Fest buddy and share a selfie of you two or a screenshot of your squad in action in the [comments](<https://www.face",
+   "ai": true
+  },
+  {
+   "id": "1585711480215572522",
+   "waktu": "2026-12-24T17:31:17.978000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585689383728713910",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2136129789572645238 🎄❄*.·✧·.*━━━━━━━━━━━━━━*.·✧·.*❄🎄 #HonkaiStarRail Event With Rewards Follow & repost for a chance to win merch! 🎄❄*.·✧·.*━━━━━━━━━━━━━━━*.·✧·.*❄🎄 To my old friend, The stage of hope and laughter is all set. Please"
+  },
+  {
+   "id": "1585711839197536481",
+   "waktu": "2026-12-24T17:32:43.566000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692627414556892",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The Stellar Summon update is now live! Lightborn series skins join the prize pool for a limited time! Get Alucard \"Lightborn - Striker\", Tigreal \"Lightborn - Defender\", Fanny \"Lightborn - Ranger\", Harith \"Lightborn - Inspirer\", and Granger \"Lightborn - Overrider\". Your first Stel"
+  },
+  {
+   "id": "1585711840304828417",
+   "waktu": "2026-12-24T17:32:43.830000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692293459878010",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Martis \"Capricorn\" skin returns for a limited time! Enjoy 30% OFF in the first week. Join the event now! Event period: 12/22 - 01/19 <:b9:853296952643944652> -# #MobileLegendsBangBang <:b9:853296952643944652>"
+  },
+  {
+   "id": "1585711849549074493",
+   "waktu": "2026-12-24T17:32:46.034000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585688526534484038",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "MLBB × Avatar: The Last Airbender Lucky Flip is now live! Join for a chance to get the collab-exclusive skin Kadita \"Katara\". The collab-exclusive Recall Effect Pack, Killing Notification Pack, and Interactive Effect Pack are also available in the in-game Shop for a limited time!"
+  },
+  {
+   "id": "1585713229978406983",
+   "waktu": "2026-12-24T17:34:01.470Z",
+   "game": "anime-pixel-legends",
+   "platform": "roblox",
+   "server": "Anime Pixel Legends",
+   "url": "https://discord.com/channels/1571332677007704127/1585711855094210690/1585712165950857307",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🔗 Links - **List of all Anime Pixel Legends Game Links** - [Anime Pixel Legends](<https://www.roblox.com/games/127888232241302/Anime-Pixel-Legends>) - [Roblox Group](<https://www.roblox.com/communities/52278791/FairsGames#!/about>) - [Main Discord Server](<https://discord.gg/a",
+   "ai": true
+  },
+  {
+   "id": "1585713268289175655",
+   "waktu": "2026-12-24T17:35:12.663Z",
+   "game": "anime-pixel-legends",
+   "platform": "roblox",
+   "server": "Anime Pixel Legends",
+   "url": "https://discord.com/channels/1571332677007704127/1585711855094210690/1585712464555941949",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🔗 Media Links To help prevent scams and impersonation, here are the official social media accounts of our game. Please do not trust accounts claiming to be developers/owners unless they are listed below: **GAME:** OFFICIAL TIKTOK: https://www.tiktok.com/@animepixellegendsrblx ",
+   "ai": true
+  },
+  {
+   "id": "1585713643247378585",
+   "waktu": "2026-12-24T17:39:53.685000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692877340803164",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "December StarLight Membership is on sale now! For just 300 Diamonds, get the exclusive Suyou \"Frostblade Duelist\" skin, 300 Crystals of Aurora, and \"Radiant Kits: StarLight\"! Level up your StarLight to unlock the Suyou \"Primoblade Duelist\" Painted Skin! Plus, StarLight Members ca"
+  },
+  {
+   "id": "1585713790522228819",
+   "waktu": "2026-12-24T17:40:13.714Z",
+   "game": "chop-a-tree-and-grow-an-egg",
+   "platform": "roblox",
+   "server": "Chop a Tree and Grow an Egg",
+   "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1585713727255355392",
+   "channelAsal": "Chop a Tree and Grow an Egg #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "hope to seen you guys on tomorrow’s xmas admin abuse!!",
+   "ai": true
+  },
+  {
+   "id": "1585714156663869627",
+   "waktu": "2026-12-24T17:41:56.093000+00:00",
+   "jenis": "follow",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff #🔔｜announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585714208375439366",
+   "waktu": "2026-12-24T17:42:08.422000+00:00",
+   "jenis": "follow",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff #🔧丨game-updates",
+   "kandidat": []
+  },
+  {
+   "id": "1585714265543671952",
+   "waktu": "2026-12-24T17:42:22.052000+00:00",
+   "jenis": "follow",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff #🛠｜dev-log",
+   "kandidat": []
+  },
+  {
+   "id": "1585714339103375506",
+   "waktu": "2026-12-24T17:42:39.590000+00:00",
+   "jenis": "follow",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff #🔔丨community-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585714435690078341",
+   "waktu": "2026-12-24T17:43:02.618000+00:00",
+   "jenis": "follow",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff #🎁｜gift-code",
+   "kandidat": []
+  },
+  {
+   "id": "1585714640749469707",
+   "waktu": "2026-12-24T17:39:18.982Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585713497692438610",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "WHO EVER GOT THEM GG. dropping 3 more on the story. then ill do more here tmrw on christmas day <3",
+   "ai": true
+  },
+  {
+   "id": "1585714676271030438",
+   "waktu": "2026-12-24T17:41:06.492Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585713948622332069",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "10 seconds from RIGHT b rdy also i love yall say it back, hope everyone reading this has a great christmas !",
+   "ai": true
+  },
+  {
+   "id": "1585714709146112142",
+   "waktu": "2026-12-24T17:42:40.526Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585714343029252320",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "RBJPUGQ9UWEQ3RQC",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "RBTS5UKUM4ZK7D26",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "RBJPUGQ9UWEQ3RQC RBTS5UKUM4ZK7D26 TWO MORE ONES THAT I DIDNT REALIZE I HAD OK BYE UNTIL TMRW I LOVE YALLL !!!!!!!!!!! MERRY FISCHMAS AND HAPPY SANTA WISHES!",
+   "ai": true
+  },
+  {
+   "id": "1585714776187740312",
+   "waktu": "2026-12-24T17:39:39.574Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585713584061550705",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "If you wished for Lullaby, check your Quest Book and you should have automatically received the quests for other modes",
+   "ai": true
+  },
+  {
+   "id": "1585715408718008412",
+   "waktu": "2026-12-24T17:46:54.606000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585696078047740014",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "How wild can a skill barrage get with much shorter cooldowns? Mix and match Ultimates to create your own godlike combos! Jump into the all-new Bang Bang Mode and turn your wildest ideas into highlight plays! Skill Draft and Overdrive alternate weekly to keep things fresh. The pac"
+  },
+  {
+   "id": "1585715567904428092",
+   "waktu": "2026-12-24T17:47:22.588Z",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ",
+   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585715526083153932",
+   "channelAsal": "คนใต้เนทีฟ #update-pembaruan",
+   "kode": [],
+   "bahasa": "th",
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone ## 🇹🇭 ภาษาไทย · อัปเดต 25/12/2026 ### 🎄 คริสต์มาส ถึง 31 ธ.ค. 20:00 - **เข้าเกมครั้งแรกตั้งแต่ 25 ธ.ค.** ได้เกล็ดหิมะ 500 คนละ 1 ครั้ง (100 = กล่องคริสต์มาส 1 กล่อง) - **อยู่ในเกมตอนเที่ยงคืน 25 ธ.ค.** ได้เพิ่มเกล็ดหิมะ 200 + ตั๋วตกปลาออโต้ 3 ชม. - **จดหมายในเกม ทุกค",
+   "ai": true,
+   "gambarSejak": "2026-12-24T17:53:07.946Z"
+  },
+  {
+   "id": "1585716138141028355",
+   "waktu": "2026-12-24T17:49:16.456Z",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ",
+   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585716003680288911",
+   "channelAsal": "คนใต้เนทีฟ #update-pembaruan",
+   "kode": [],
+   "bahasa": "th",
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "📢 ปรับเงื่อนไขจุติ 6–10 ครับ • เอาเงื่อนไข \"เล่นเอง 5 วัน วันละ 45 นาที\" ออกแล้ว • จุติ 6–10 รอ 5 วันเท่ากันทุกครั้ง นับ 5 วันเต็มจากเวลาที่จุติครั้งล่าสุด เงื่อนไขอื่นเหมือนเดิมครับ 🙏",
    "ai": true
   }
  ]

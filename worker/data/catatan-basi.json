@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:28:22.725Z",
+ "updatedAt": "2026-12-24T17:58:25.437Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -16,6 +16,22 @@
      "jenis": "berubah",
      "kutipan": "CHRISTMAS UPDATE DROPS IN: 24 December 2026 23:00 UTC",
      "alasan": "Catatan tulis Christmas Update 25 Desember 05.00 WIB, tapi pengumuman ini 24 Desember 23:00 UTC, setara 25 Desember 06.00 WIB."
+    }
+   ]
+  },
+  {
+   "id": "1585715567904428092",
+   "game": "native-southerner",
+   "waktu": "2026-12-24T17:47:22.588Z",
+   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1585715526083153932",
+   "poin": [
+    {
+     "no": "mendatang4",
+     "bagian": "Yang akan datang",
+     "teks": "Buka Kotak Santa sebelum 26 Desember, 20:00 WIB — Kotak Santa sudah tidak dibagikan lagi. Kalau masih punya, buka di area pohon Natal sebelum waktunya habis.",
+     "jenis": "berubah",
+     "kutipan": "Kotak merah Santa (gratis): 24 December 2026 23:00 UTC.",
+     "alasan": "Catatan memberi batas buka Kotak Santa 26 Desember pukul 20:00 WIB, sedangkan pesan ini menetapkan batas kotak merah Santa gratis 24 Desember 23:00 UTC."
     }
    ]
   }
@@ -343,6 +359,12 @@
   "1585707375770206218": "09ac26b27b0a",
   "1585707499137405038": "753485628fbd",
   "1585709077093286050": "5bde7bf1b1b2",
-  "1585706842989010995": "f227073d45b7"
+  "1585706842989010995": "f227073d45b7",
+  "1585713229978406983": "aa9ebe23fa0d",
+  "1585713268289175655": "4d26b8ce80cc",
+  "1585713790522228819": "7c11e194b7ec",
+  "1585711480215572522": "70cde37ba684",
+  "1585709832617328750": "23eabcf68740",
+  "1585715567904428092": "d6314ccc71c0"
  }
 }
