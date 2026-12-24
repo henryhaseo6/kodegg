@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:41:50.185Z",
+ "updatedAt": "2026-12-24T14:52:46.920Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2359,7 +2359,7 @@
    {
     "id": "1585657619987697745",
     "waktu": "2026-12-24T06:45:33.895Z",
-    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585548975753134183",
+    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585584871529521296",
     "jenis": "update",
     "sampai": "2026-12-26",
     "judul": {
@@ -2368,22 +2368,22 @@
     },
     "isi": {
      "id": "Ada Christmas Admin Event, Christmas Card 2026, Jolly Mutation, dan Christmas Bundle yang di-buff dengan pet Baby Yeti.",
-     "en": "There is a Christmas Admin Event, the 2026 Christmas Card, the Jolly Mutation, and a buffed Christmas Bundle with a Baby Yeti pet."
+     "en": "There is a Christmas Admin Event, the 2026 Christmas Card, the Jolly Mutation, and a Christmas Bundle buffed with the Baby Yeti pet."
     },
     "rincian": {
      "id": [
       "Christmas Admin Event: peserta mendapat Christmas Spin gratis, pada 26 December 2026 02:00 UTC",
       "2026 Christmas Card: item spesial dari dev berisi hadiah bonus, login pada hari Natal, tersedia 25 December 2026 05:00 UTC sampai 26 December 2026 08:00 UTC",
       "Christmas Bundle: kini berisi pet Baby Yeti yang memancing untukmu, pembeli sebelumnya juga mendapatkannya",
-      "Jolly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 December 2026 17:00 UTC sampai 26 December 2026 08:00 UTC",
+      "Jolly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 December 2026 17:00 UTC sampai 26 December 2026 08:00 UTC, memberi ikan topi Santa dan warna pink/merah",
       "Perbaikan kenyamanan: menu dialog NPC dan menu skin crate dibuat ulang"
      ],
      "en": [
       "Christmas Admin Event: attendees get a free Christmas Spin, on 26 December 2026 02:00 UTC",
-      "2026 Christmas Card: a special item from the devs with a bonus reward inside, log in on Christmas day, available 25 December 2026 05:00 UTC till 26 December 2026 08:00 UTC",
-      "Christmas Bundle: now includes a Baby Yeti pet that fishes for you, and previous buyers also receive it",
-      "Jolly Mutation: a limited mutation on Mythic+ fish, available 24 December 2026 17:00 UTC till 26 December 2026 08:00 UTC",
-      "Quality of life: the NPC dialogue menu and the skin crate menu were remade"
+      "2026 Christmas Card: a special item from the devs with bonus rewards, log in on Christmas day, available 25 December 2026 05:00 UTC until 26 December 2026 08:00 UTC",
+      "Christmas Bundle: now includes the Baby Yeti pet that fishes for you, previous buyers get it too",
+      "Jolly Mutation: a limited mutation for Mythic+ fish, available 24 December 2026 17:00 UTC until 26 December 2026 08:00 UTC, gives fish a Santa hat and a pink/red color scheme",
+      "Quality of life: the NPC dialogue menu and skin crate menu were remade"
      ]
     }
    },
@@ -7823,7 +7823,9 @@
   "1585656579523477576": "a447ec7adf36",
   "1585658251117072386": "b86158d79a9a",
   "1585660470650605641": "518aeeecf3b9",
-  "1585666591184392294": "0ac44a74f933"
+  "1585666591184392294": "0ac44a74f933",
+  "1585670391349649551": "246ca5ef3f18",
+  "1585670929055482120": "ca5646743292"
  },
  "ditahan": []
 }
