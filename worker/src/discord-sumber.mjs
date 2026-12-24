@@ -16,7 +16,7 @@ export const SERVER_RESMI = [
   { guildId: "1376308559536455721", game: "nights99", platform: "roblox", server: "99 Nights in the Forest", invite: "https://discord.gg/nightsintheforest" },
   { guildId: "482699890741477376", game: "murder-mystery-2", platform: "roblox", server: "Murder Mystery 2", invite: "https://discord.gg/pnpbbtZ" },
   { guildId: "170261767480410112", game: "rivals", platform: "roblox", server: "Nosniy Games", invite: "https://discord.gg/ngUdx22" },
-  { guildId: "1254502244926361620", game: "fisch", platform: "roblox", server: "Fisch", invite: "https://discord.gg/cuKz5SK3md" },
+  { guildId: "1254502244926361620", game: "fisch", platform: "roblox", server: "Fisch", invite: "https://discord.gg/fisch" },
   { guildId: "1376018788041887795", game: "steal-a-brainrot", platform: "roblox", server: "Steal a Brainrot", invite: "https://discord.gg/GCxZdgU9je" },
   { guildId: "969934252844138496", game: "dandy-s-world", platform: "roblox", server: "BlushCrunch Studio", invite: "https://discord.gg/W5t424NwAc" },
   { guildId: "866699859813859349", game: "jujutsu-shenanigans", platform: "roblox", server: "the z's", invite: "https://discord.gg/bKaUchYTZK" },
@@ -275,6 +275,10 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  "1254504632114352239": { guildId: "1254502244926361620", nama: "updates" }, // Fisch
+  "1254504608676581376": { guildId: "1254502244926361620", nama: "announcements" },
+  "1292973659341983848": { guildId: "1254502244926361620", nama: "sub-announcements" },
+  "1523751763981893793": { guildId: "1254502244926361620", nama: "qa-alerts" },
   "706630209566146612": { guildId: "706613146156138557", nama: "announcements" }, // Driving Empire
   "763593853298671636": { guildId: "706613146156138557", nama: "updates" },
   "1060755561701965834": { guildId: "706613146156138557", nama: "changelog" },

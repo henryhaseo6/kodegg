@@ -58,6 +58,7 @@ import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
 import { RIWAYAT_RIVALS } from "./riwayat-rivals.mjs";
 import { RIWAYAT_DRIVING_EMPIRE } from "./riwayat-driving-empire.mjs";
+import { RIWAYAT_FISCH } from "./riwayat-fisch.mjs";
 
 export const PENGUMUMAN_MANUAL = [
   // Adopt Me! — #announcements, semua kode yang pernah diumumkan di sana (ekspor pemilik situs 20 Des 2026).
@@ -896,6 +897,7 @@ export const PENGUMUMAN_MANUAL = [
   })),
   // Driving Empire (Roblox): seluruh kode sejak 2021 dari #announcements, #updates, dan #changelog (ekspor pemilik situs 24 Des 2026).
   ...RIWAYAT_DRIVING_EMPIRE,
+  ...RIWAYAT_FISCH,
   // Ragdoll Soccer (Roblox) — #codes channel teks biasa (tak bisa di-Follow). Admin:
   // "I will be deleting expired codes from this list now, so any code you ever see
   // here will be active". Per 18 Des 2026 19:05 UTC yang tertera hanya tiga kode ini, jadi
