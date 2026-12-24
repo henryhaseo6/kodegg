@@ -17,16 +17,31 @@ export default {
       en: "Needs to reach Full Grown, egg odds, Pet Releaser tickets and Christmas pet prices in Adopt Me!.",
     },
   },
-  diperbarui: "2026-12-23T05:17:00Z",
+  diperbarui: "2026-12-24T17:05:00Z",
   ringkas: {
     id: "Adopt Me! adalah game roleplay di Roblox tentang membesarkan pet: tetaskan telur, penuhi Needs mereka, hias rumah, lalu trade dengan pemain lain. Gamenya ada sejak Juli 2017 dan sudah dikunjungi lebih dari 45 miliar kali. Update baru datang hampir tiap minggu. Kode redeem justru jarang: yang terakhir diumumkan di Discord resminya adalah PROUDFROG, Juni 2026.",
     en: "Adopt Me! is a Roblox roleplay game about raising pets: hatch eggs, take care of their Needs, decorate your house, and trade with other players. It has been around since July 2017 and has passed 45 billion visits. New updates arrive almost every week. Codes are rare, though: the last one announced on the official Discord was PROUDFROG, in June 2026.",
   },
   mendatang: [
     {
-      sampai: "2026-12-25T23:59:00Z",
-      id: ["Advent Calendar sampai 25 Desember", "Buka 20 pintu untuk mendapat Fairy Sleigh Stroller, yang bisa ditarik sampai enam pet. Di balik pintu ke-25 ada teman kecil yang baru bisa dibuka pada hari Natal."],
-      en: ["The Advent Calendar runs until 25 December", "Open 20 doors to get the Fairy Sleigh Stroller, which up to six pets can pull. A tiny friend waits behind the 25th door on Christmas Day."],
+      sampai: "2026-12-25T17:30:00Z",
+      id: ["Admin Abuse Hari Natal, 26 Desember, 00.00 WIB", "Berjalan 30 menit, sehari lebih awal dari jadwal biasanya. Santa datang ke Adoption Island dan membagikan pet eksklusif gratis."],
+      en: ["Christmas Day Admin Abuse, 25 December, 17:00 UTC", "It runs for 30 minutes, a day earlier than usual. Santa comes to Adoption Island and gives away a free exclusive pet."],
+    },
+    {
+      sampai: "2026-12-26T16:00:00Z",
+      id: ["Pintu ke-25 Advent Calendar", "Isinya pet gratis, Tiny Whiskerpips. Bisa diambil selama 24 jam sejak jam update biasanya, yaitu 25 Desember pukul 23.00 WIB. Membuka 20 pintu memberi Fairy Sleigh Stroller."],
+      en: ["Door 25 of the Advent Calendar", "It holds a free pet, Tiny Whiskerpips. You can claim it for 24 hours from the usual update time, which is 16:00 UTC on 25 December. Opening 20 doors gives the Fairy Sleigh Stroller."],
+    },
+    {
+      sampai: "2027-01-04T15:45:00Z",
+      id: ["1.2x Bonus Weekend, mulai 1 Januari, 23.05 WIB", "Gingerbread bertambah 20% di akhir pekan terakhir event Natal, sampai 4 Januari pukul 22.45 WIB."],
+      en: ["1.2x Bonus Weekend, from 1 January, 16:05 UTC", "You get an extra 20% Gingerbread in the final weekend of the Christmas event, until 4 January, 15:45 UTC."],
+    },
+    {
+      sampai: "2027-01-08T15:45:00Z",
+      id: ["Winter Wagon, mulai 4 Januari, 23.05 WIB", "Kesempatan terakhir mengambil barang Natal yang belum kamu punya."],
+      en: ["Winter Wagon, from 4 January, 16:05 UTC", "Your last chance to grab the Christmas items you still want."],
     },
   ],
   ejaan: [],
@@ -52,19 +67,21 @@ export default {
     {
       judul: { id: "Pet Natal 2026 dan harganya", en: "Christmas 2026 pets and their prices" },
       ket: {
-        id: "Dibeli dengan Gingerbread, dari catatan rilis 5, 11, dan 18 Desember. Pet yang hanya dijual dengan Robux tidak dimuat di sini.",
-        en: "Bought with Gingerbread, from the release notes of 5, 11 and 18 December. Pets sold only for Robux are left out.",
+        id: "Dibeli dengan Gingerbread, dari catatan rilis 5, 11, 18, dan 24 Desember. Pet yang hanya dijual dengan Robux tidak dimuat di sini.",
+        en: "Bought with Gingerbread, from the release notes of 5, 11, 18 and 24 December. Pets sold only for Robux are left out.",
       },
       baris: [
         { nama: "Reindeer Dragon", id: "150.000 Gingerbread, Legendary.", en: "150,000 Gingerbread, Legendary." },
+        { nama: "Angelic Mistletroll", id: "75.000 Gingerbread, Ultra Rare.", en: "75,000 Gingerbread, Ultra Rare." },
         { nama: "Ezo Flying Squirrel", id: "70.000 Gingerbread, Ultra Rare.", en: "70,000 Gingerbread, Ultra Rare." },
+        { nama: "Holly Moth", id: "36.000 Gingerbread, Rare.", en: "36,000 Gingerbread, Rare." },
         { nama: "Gingerbread Friend", id: "32.000 Gingerbread, Rare.", en: "32,000 Gingerbread, Rare." },
         { nama: "Snowshoe Hare", id: "30.000 Gingerbread, Rare.", en: "30,000 Gingerbread, Rare." },
         { nama: "Snow Globe Box", id: "15.000 Gingerbread. Isinya Snowy Bear 70%, Snowy Walrus 24%, Snowy Cookie 5%, atau Snowy Fox 1%.", en: "15,000 Gingerbread. Holds a Snowy Bear (70%), Snowy Walrus (24%), Snowy Cookie (5%) or Snowy Fox (1%)." },
         { nama: "Pom Pom Lemming", id: "14.000 Gingerbread, Uncommon.", en: "14,000 Gingerbread, Uncommon." },
         { nama: "Teddy Bear Friend", id: "11.000 Gingerbread, Uncommon.", en: "11,000 Gingerbread, Uncommon." },
         { nama: "Clockwork Mouse", id: "4.500 Gingerbread, Common.", en: "4,500 Gingerbread, Common." },
-        { nama: { id: "Menambah Gingerbread", en: "Earning more Gingerbread" }, id: "Memotret semua pet di Holiday Pix memberi 12.000 Gingerbread dari Guide. Menaruh Uplifting Presents di pohon pemain lain juga memberi Gingerbread, dan yang besar nilainya dua kali lipat.", en: "Photographing every pet in Holiday Pix gives 12,000 Gingerbread from your Guide. Putting Uplifting Presents under other players' trees earns Gingerbread too, and the big ones are worth twice as much." },
+        { nama: { id: "Menambah Gingerbread", en: "Earning more Gingerbread" }, id: "Memotret semua pet di Holiday Pix memberi 12.000 Gingerbread dari Guide. Sejak 24 Desember kamu juga bisa membuka Uplifting Presents dari pemain lain di bawah pohonmu, di Pet Pen.", en: "Photographing every pet in Holiday Pix gives 12,000 Gingerbread from your Guide. Since 24 December you can also open the Uplifting Presents other players left under your tree, at the Pet Pen." },
       ],
     },
     {
@@ -122,7 +139,7 @@ export default {
       judul: { id: "Jadwal tetap tiap minggu", en: "The weekly schedule" },
       ket: { id: "Hitungan mundur di atas lonceng menunjukkan yang terdekat: cuaca, update, Admin Abuse, atau 2D Tuesday.", en: "The countdown above the bell shows what comes next: the weather, an update, Admin Abuse, or 2D Tuesday." },
       baris: [
-        { nama: "Update", id: "Biasanya Jumat pukul 23.00 WIB (16.00 UTC). Dari lima update terakhir, hanya Mistletoe Mimics yang terbit hari Sabtu.", en: "Usually Friday at 16:00 UTC. Of the last five updates, only Mistletoe Mimics came out on a Saturday." },
+        { nama: "Update", id: "Biasanya Jumat pukul 23.00 WIB (16.00 UTC). Dari lima update mingguan terakhir, Mistletoe Mimics terbit hari Sabtu dan Christmas Celebrations hari Kamis.", en: "Usually Friday at 16:00 UTC. Of the last five weekly updates, Mistletoe Mimics came out on a Saturday and Christmas Celebrations on a Thursday." },
         { nama: "2D Tuesday", id: "Tiga kali: Selasa 15.00, Selasa 23.00, dan Rabu 07.00 WIB. Satu kotak per minggu, jadi cukup ikut sekali. Selama waktu musim panas Amerika, semuanya satu jam lebih awal.", en: "Three times each Tuesday: 12 am, 8 am and 4 pm Pacific. You get one box a week, so joining once is enough." },
         { nama: { id: "Cuaca", en: "Weather" }, id: "Berganti tiap Rabu, dan tiap cuaca punya satu Need sendiri.", en: "Changes every Wednesday, and each weather has its own Need." },
       ],
@@ -157,6 +174,13 @@ export default {
     en: ["Summarised from the release notes on playadopt.me and the announcements channel on the", "official Adopt Me! Discord"],
   },
   update: [
+    { waktu: "2026-12-24T16:06:00Z", kode: [], besar: true, url: N("christmas-celebrations-notes"),
+      id: ["Christmas Celebrations", "Minggu terakhir event Natal: meteorit yang jatuh terbuka, hadiah di bawah pohon bisa dibuka, dan ada dua pet baru seharga Gingerbread."],
+      en: ["Christmas Celebrations", "The final week of the Christmas event: the crashed meteorite opens, the presents under your tree can be unwrapped, and two new pets arrive for Gingerbread."],
+      rincian: {
+        id: ["Pet: Angelic Mistletroll 75.000 Gingerbread (Ultra Rare) dan Holly Moth 36.000 Gingerbread (Rare)", "Aurelicorn: pet Legendary dari meteorit, dijual dengan Robux", "Uplifting Presents: buka lewat Pet Pen untuk mendapat Gingerbread dan sebagian Designer Accessories", "Hadiah yang belum terkirim: dihapus, dan diganti 500 Gingerbread untuk yang kecil atau 1.000 untuk yang besar", "Designer Accessories di Toy Store: Sneakers, Handbag, dan Brooch masing-masing 39.999 Bucks, Animated Designer Fascinator 199.999 Bucks", "Aksesori: Eaten Cookie 6.000, Milk Mustache 1.800, Aurora Propeller 9.000, dan 2027 Glasses 2.027 Gingerbread", "Kendaraan: Wreath Stroller 12.000 dan Mixing Bowl Vehicle 22.000 Gingerbread", "Christmas 2026 Sticker Pack: 750 Gingerbread, Legendary 4,95% dan Animated 0,05%"],
+        en: ["Pets: Angelic Mistletroll for 75,000 Gingerbread (Ultra Rare) and Holly Moth for 36,000 Gingerbread (Rare)", "Aurelicorn: a Legendary pet from the meteorite, sold for Robux", "Uplifting Presents: open them at the Pet Pen for Gingerbread and some of the Designer Accessories", "Unsent presents: removed, with 500 Gingerbread back for each small one and 1,000 for each large one", "Designer Accessories in the Toy Store: Sneakers, Handbag and Brooch for 39,999 Bucks each, Animated Designer Fascinator for 199,999 Bucks", "Accessories: Eaten Cookie 6,000, Milk Mustache 1,800, Aurora Propeller 9,000 and 2027 Glasses 2,027 Gingerbread", "Rides: Wreath Stroller 12,000 and Mixing Bowl Vehicle 22,000 Gingerbread", "Christmas 2026 Sticker Pack: 750 Gingerbread, Legendary 4.95% and Animated 0.05%"],
+      } },
     { waktu: "2026-12-22T18:37:00Z", kode: [], besar: true, url: "https://discord.com/channels/602275027802652673/602277125105385475/1585003116162584739",
       id: ["Uplift with a Gift", "Kirim barang dari Shop sebagai hadiah untuk teman, juga saat mereka offline."],
       en: ["Uplift with a Gift", "Send items from the Shop to friends as gifts, even while they are offline."],

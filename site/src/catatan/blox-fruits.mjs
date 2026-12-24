@@ -4,8 +4,8 @@
 // /blogs/), serta deskripsi dan event resminya di Roblox (API publik, 24 Des 2026).
 //
 // Angka balance = Balance Patch 001 (blog 6 Agu 2026, rilis 7 Agu). Developer menulis balance masih akan berubah, dan Dark, Flame, Ice,
-// serta Light dirombak di update Natal 2026: bandingkan lagi dengan catatan update 24 Des sesudah diekspor.
-// Isi update Natal ditulis dari Bulletin #028 dan halaman eventnya, sebelum catatan update resminya terbit.
+// serta Light dirombak di Update 31 (24 Des 2026). Catatan Update 31 di #game-updates tak memuat angka balance.
+// Event Natal = catatan Update 31, ditambah Bulletin #028 untuk yang tak disebut di sana.
 // Sengaja TIDAK ditulis: harga Robux, Chromatic Gacha Box dan fruit box berbayar, nilai trading (developer bilang tak ada situs nilai
 // resmi), lomba dan pemenangnya, lowongan QA, video kreator di #youtube-content, dan cerita fiksi di Bulletin.
 // Tak ada yang diuji di dalam game.
@@ -27,7 +27,7 @@ export default {
   },
   gambarMilik: "Gamer Robot Inc",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-24T13:20:00Z",
+  diperbarui: "2026-12-24T17:05:00Z",
   ringkas: t(
     "Blox Fruits adalah game aksi RPG di Roblox dari Gamer Robot Inc. Kamu jadi ahli pedang atau pemakai Blox Fruit, menaikkan level dengan melawan musuh dan bos, lalu berlayar mencari pulau dan rahasia. Gamenya ada sejak Januari 2019 dan sudah dikunjungi lebih dari 66 miliar kali.",
     "Blox Fruits is an action RPG on Roblox by Gamer Robot Inc. You play as a swordsman or a Blox Fruit user, level up by fighting enemies and bosses, and sail out to find islands and secrets. It has been around since January 2019 and has passed 66 billion visits.",
@@ -35,13 +35,13 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-27T03:00:00Z",
-      id: ["Buah gratis tiap jam saat Natal", "Mulai 25 Desember pukul 12.00 WIB sampai 27 Desember pukul 10.00 WIB, ada satu buah gratis tiap jam di pulau Natal. Ketuk ikon kompas untuk teleport ke North Pole."],
-      en: ["A free fruit every hour for Christmas", "From 25 December, 05:00 UTC until 27 December, 03:00 UTC there is one free fruit every hour on the Christmas island. Tap the compass to teleport to the North Pole."],
+      id: ["Buah gratis tiap jam saat Natal", "Mulai 25 Desember pukul 12.00 WIB sampai 27 Desember pukul 10.00 WIB, kado raksasa di Christmas Island memberi satu buah gratis tiap jam ke semua yang berdiri di sana. Ketuk ikon kompas untuk teleport ke North Pole."],
+      en: ["A free fruit every hour for Christmas", "From 25 December, 05:00 UTC until 27 December, 03:00 UTC a giant present on Christmas Island gives everyone standing there one free fruit every hour. Tap the compass to teleport to the North Pole."],
     },
     {
       sampai: "2027-01-04T05:00:00Z",
-      id: ["Venom Rework dan event Natal", "Update ini dijadwalkan rilis 24 Desember pukul 21.00 WIB. Eventnya berjalan sampai 4 Januari pukul 12.00 WIB, jadi habiskan candy kamu sebelum itu."],
-      en: ["Venom Rework and the Christmas event", "The update is scheduled for 24 December, 14:00 UTC. The event runs until 4 January, 05:00 UTC, so spend your candy before then."],
+      id: ["Event Natal sampai 4 Januari", "Eventnya dibuka bersama Update 31 dan berjalan sampai 4 Januari pukul 12.00 WIB, jadi habiskan candy kamu sebelum itu."],
+      en: ["Christmas event until 4 January", "The event opened with Update 31 and runs until 4 January, 05:00 UTC, so spend your candy before then."],
     },
   ],
   ejaan: [],
@@ -81,7 +81,7 @@ export default {
     },
     {
       judul: t("Buah yang diperkuat", "Buffed fruits"),
-      ket: t("Dari balance PvP terbesar mereka, 7 Agustus 2026. Dark, Flame, dan Ice dirombak lagi di update Natal.", "From their biggest PvP balance patch, 7 August 2026. Dark, Flame and Ice are reworked again in the Christmas update."),
+      ket: t("Dari balance PvP terbesar mereka, 7 Agustus 2026. Dark, Flame, dan Ice dirombak lagi di Update 31, 24 Desember, jadi angkanya mungkin sudah berubah.", "From their biggest PvP balance patch, 7 August 2026. Dark, Flame and Ice were reworked again in Update 31 on 24 December, so their numbers may have changed."),
       kolom: { id: ["Buah", "Perubahan utama"], en: ["Fruit", "Main changes"] },
       data: {
         id: [
@@ -193,6 +193,7 @@ export default {
       data: {
         id: [
           ["Venom", "24 Des 2026, rework"],
+          ["Dragon (North)", "24 Des 2026, form baru"],
           ["Ice, Dark, Light, Flame", "24 Des 2026, rework"],
           ["Hellfire Gas", "31 Okt 2026, mutasi"],
           ["Magnet", "5 Sep 2026, buah baru"],
@@ -210,6 +211,7 @@ export default {
         ],
         en: [
           ["Venom", "24 Dec 2026, rework"],
+          ["Dragon (North)", "24 Dec 2026, new form"],
           ["Ice, Dark, Light, Flame", "24 Dec 2026, rework"],
           ["Hellfire Gas", "31 Oct 2026, mutation"],
           ["Magnet", "5 Sep 2026, new fruit"],
@@ -231,14 +233,29 @@ export default {
   angka: [
     {
       judul: t("Event Natal 2026", "Christmas event 2026"),
-      ket: t("Dari blog resmi 16 Desember dan halaman eventnya. Detailnya bisa berubah saat update rilis.", "From the official blog of 16 December and the event pages. Details may change when the update is out."),
+      ket: t("Dari catatan Update 31, 24 Desember. Kotak hadiah, toko candy, dan candy dari pengantaran berasal dari blog resmi 16 Desember.", "From the Update 31 notes of 24 December. Gift boxes, the candy shop and candy for deliveries come from the official blog of 16 December."),
       baris: [
-        { nama: "Candy", id: "Bantu Santa mengantar hadiah di tiap sea. Setiap pengantaran memberi candy.", en: "Help Santa deliver presents in each sea. Every delivery earns you candy." },
-        { nama: "Holiday Gacha", id: "Gacha Natal dari Zioles kembali. Candy juga bisa ditukar dengan aksesori dan sleigh.", en: "Zioles brings back a holiday gacha. Candy also buys returning accessories and sleighs." },
+        { nama: "Delivery", id: "Turun lewat cerobong di Christmas Island untuk mengantar hadiah, paling banyak 8 tiap jam. Stoknya terisi lagi tiap jam, di tanda 00:30. Menurut blog resmi, tiap pengantaran memberi candy.", en: "Go down the chimneys on Christmas Island to deliver gifts, up to 8 an hour. They restock at the 00:30 mark of each hour. The official blog says every delivery earns candy." },
+        { nama: "Krampus", id: "Bos Natal baru yang dipanggil di Christmas Island. Mengalahkannya memberi candy dan Secret Rewards.", en: "A new Christmas boss you summon at Christmas Island. Defeating it gives candy and Secret Rewards." },
+        { nama: "Festive Winter Gacha", id: "Diputar dengan candy. Isinya buah Uncommon atau lebih bagus, 4 aksesori, 3 profile background, satu background rahasia, dan peluang buah ber-skin.", en: "Rolled with candy. It holds Uncommon or better fruits, 4 accessories, 3 profile backgrounds, a secret background and a chance at a skinned fruit." },
+        { nama: t("Buah ber-skin", "Skinned fruits"), id: "Frostbound Dragon (North), Ravenous Venom, Snow Leopard Tiger, Daydream Portal, Sundown Dark, Moonstone Ice, Requiem Eagle, dan Bluesteel Rocket.", en: "Frostbound Dragon (North), Ravenous Venom, Snow Leopard Tiger, Daydream Portal, Sundown Dark, Moonstone Ice, Requiem Eagle and Bluesteel Rocket." },
+        { nama: t("Toko candy", "Candy shop"), id: "Candy juga bisa ditukar dengan aksesori dan sleigh yang kembali.", en: "Candy also buys returning accessories and sleighs." },
         { nama: t("Kotak hadiah", "Gift boxes"), id: "Tersebar di berbagai pulau. Isinya hiasan untuk pohon Natal, tapi kadang juga musuh.", en: "Spread across the islands. They hold decorations for the big tree, but sometimes enemies too." },
-        { nama: t("Buah gratis", "Free fruit"), id: "Satu buah tiap jam di dekat pohon besar pada hari Natal. Kamu harus ada di sana saat dibagikan.", en: "One fruit every hour next to the big tree on Christmas. You have to be there when it is handed out." },
-        { nama: t("Pulau misterius", "Uncharted islands"), id: "Berlayar sampai danger meter penuh. Di sana ada fruit shards, dan kadang pintu masuk dungeon berisi relic.", en: "Sail until your danger meter is full. You can find fruit shards there, and sometimes a dungeon entrance with relics." },
-        { nama: "Relics", id: "Datang dalam set, dan tiap set mendukung gaya bertarung yang berbeda.", en: "They come in sets, and each set supports a different way to fight." },
+        { nama: t("Buah gratis", "Free fruit"), id: "Dari 25 sampai 27 Desember, satu buah tiap jam dari kado raksasa di Christmas Island. Kamu harus berdiri di sana saat dibagikan.", en: "From 25 to 27 December, one fruit every hour from the giant present on Christmas Island. You have to be standing there when it is handed out." },
+      ],
+    },
+    {
+      judul: t("Yang baru di Update 31", "What is new in Update 31"),
+      ket: t("Dari catatan update resmi, 24 Desember 2026.", "From the official update notes, 24 December 2026."),
+      baris: [
+        { nama: "Venom", id: "M1 dan skill baru. Hydra Form berkepala tiga langsung tersedia, sedangkan Crawler Form yang cepat dibuka dengan Fruit Shards di menu Hidden Abilities.", en: "New M1s and skills. The three-headed Hydra Form comes by default, while the fast Crawler Form is unlocked with Fruit Shards in the Hidden Abilities menu." },
+        { nama: "Dragon (North)", id: "Tubuh lebih besar dan serangan masif. Permanent Dragon tetap memberi East dan West, tapi North dibuka terpisah dengan Fruit Shards.", en: "A larger body and massive attacks. Permanent Dragon still grants East and West, but North is unlocked separately with Fruit Shards." },
+        { nama: "Fruit Shards", id: "Jatuh dari Sea Events dan otomatis masuk ke buah yang sedang kamu pakai. Gunanya membuka form dan kemampuan baru.", en: "They drop from Sea Events and are automatically absorbed into the fruit you have equipped. Use them to unlock forms and new abilities." },
+        { nama: "Hidden Abilities", id: "Yang baru ada untuk Venom, Dragon, Flame, Ice, Dark, Light, Eagle, dan Pain.", en: "New ones for Venom, Dragon, Flame, Ice, Dark, Light, Eagle and Pain." },
+        { nama: "Lairs", id: "Pulau dengan tantangan PvE berwaktu. Kalahkan musuh untuk kunci, lalu lawan bos terakhirnya. Hadiahnya termasuk Relics dan Fruit Shards. Makin cepat selesai, makin tinggi rank dan makin bagus hadiahnya.", en: "Islands with timed PvE challenges. Defeat enemies for keys, then fight the final boss. Rewards include Relics and Fruit Shards. Faster runs earn a higher rank and better rewards." },
+        { nama: "Relics", id: "Equipment baru yang memberi bonus stat, dengan 12 set. Memakai 2 atau 4 bagian dari set yang sama membuka bonus set.", en: "New equipment that gives stat bonuses, with 12 sets. Wearing 2 or 4 pieces of the same set unlocks a set bonus." },
+        { nama: "Chef", id: "Subclass baru yang dipelajari di bagian belakang Tiki Outpost. Kumpulkan bahan dan masak 7 hidangan yang memberi bonus PvE.", en: "A new subclass, learned at the back of Tiki Outpost. Forage ingredients and cook 7 dishes that give PvE bonuses." },
+        { nama: "Third Sea", id: "Pulau acak muncul saat berlayar, dengan chest terkubur dan bahan masakan. HUD kini punya kompas dan peta baru.", en: "Random islands appear while you sail, with buried chests and cooking ingredients. The HUD has a new compass and map." },
       ],
     },
     {
@@ -342,6 +359,13 @@ export default {
     en: ["Summarised from the update notes on the", "official Blox Fruits Discord"],
   },
   update: [
+    { waktu: "2026-12-24T15:53:00Z", besar: true, kode: [], url: "https://discord.com/channels/586704051148816385/586709988978851841/1585686971240685702",
+      id: ["Update 31: Venom Rework dan Natal 2026", "Venom dan empat buah elemental dirombak, Dragon mendapat North Form, dan pulau acak muncul di Third Sea. Lairs dan Relics juga baru."],
+      en: ["Update 31: Venom Rework and Christmas 2026", "Venom and four elemental fruits are reworked, Dragon gets a North Form, and random islands appear in the Third Sea. Lairs and Relics are new too."],
+      rincian: {
+        id: ["Venom: dua transformasi, Hydra Form dan Crawler Form", "Flame, Ice, Dark, dan Light: VFX baru, elemental meter, dan upgrade buah", "Fruit Shards: jatuh dari Sea Events, untuk membuka form dan kemampuan baru", "Lairs: tantangan PvE berwaktu dengan bos terakhir", "Relics: 12 set, dengan bonus untuk 2 atau 4 bagian", "Chef: subclass baru dengan 7 hidangan", "Event Natal: antar hadiah, lawan Krampus, dan putar Festive Winter Gacha dengan candy"],
+        en: ["Venom: two transformations, Hydra Form and Crawler Form", "Flame, Ice, Dark and Light: new VFX, elemental meters and fruit upgrades", "Fruit Shards: drop from Sea Events and unlock forms and new abilities", "Lairs: timed PvE challenges with a final boss", "Relics: 12 sets, with bonuses for 2 or 4 pieces", "Chef: a new subclass with 7 dishes", "Christmas event: deliver gifts, fight Krampus and roll the Festive Winter Gacha with candy"],
+      } },
     { waktu: "2026-12-18T19:38:00Z", kode: [],
       id: ["Performa lebih ringan", "Fast Mode kini mengurangi efek partikel otomatis, lag dari skill berkurang, dan masuk ke pemilihan tim jauh lebih cepat."],
       en: ["Smoother performance", "Fast Mode now scales particle effects down automatically, skills cause fewer lag spikes, and you reach team selection much faster."] },
