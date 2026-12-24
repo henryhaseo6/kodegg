@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-24T03:01:47.798Z",
+  "updatedAt": "2026-12-24T04:01:44.251Z",
   "counts": {
-    "active": 109,
+    "active": 110,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "The Secret to Becoming a Better Maid? Never Stop Learning!",
+        "id": "Jadilah Pelayan yang Lebih Baik. Jangan Pernah Berhenti Berlatih!"
+      },
+      "excerpt": {
+        "en": "As Head Maid of Zapolyarny Palace, Danica has her hands full keeping the palace spotless and orderly, handling a mountain of daily duties, and training aspiring maids. This time, s",
+        "id": "Sebagai Kepala Pelayan istana, Danica tidak hanya harus menjaga kebersihan dan ketertiban Zapolyarny Palace serta menangani berbagai urusan sehari-hari yang rumit, tetapi juga perl"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/50224b689adf5c82b853f2ddeeafc091_4904234167968721149.jpg",
+      "url": "https://www.hoyolab.com/article/47927318",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T04:00:03.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦ Holiday Mail ✦",
+        "id": "✦ Holiday Mail ✦"
+      },
+      "excerpt": {
+        "en": "Log into the game and check your Mailbox to claim holiday-exclusive mail from them: Luke \"Guide to Happiness,\" Artem \"Wherever Into Warmth,\" Vyn \"Hot Spring Reflections,\" Marius \"W",
+        "id": "Log into the game and check your Mailbox to claim holiday-exclusive mail from them: Luke \"Guide to Happiness,\" Artem \"Wherever Into Warmth,\" Vyn \"Hot Spring Reflections,\" Marius \"W"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/0f0ecc3181828a7ca7afea4b79d4d7f2_2518518328564654839.jpg",
+      "url": "https://www.hoyolab.com/article/47927317",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T04:00:02.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -118,22 +150,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -146,6 +162,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -964,22 +996,6 @@
       "url": "https://www.hoyolab.com/article/47800507",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-15T08:00:07.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Wonderland Treasures: Cloudglow in the Drifting Mist\" – Manekin Cosmetics Now Available",
-        "id": "Kostum Manekin \"Harta Karun Wonderland: Kilau Awan dalam Kabut\" Telah Tersedia"
-      },
-      "excerpt": {
-        "en": "〓Event Ode Duration〓 After the Version 7.3 update — 2027/01/26 14:59 〓Event Ode Details〓 ● During the event, the limited Legendary (5-Star) Cosmetic \"Cloud Edge's Glory\" and Elite ",
-        "id": "〓Waktu Pengharapan〓 Setelah update Versi 7.3 - 2027/01/26 14:59 〓 Keterangan Event Pengharapan 〓 ● Selama event berlangsung, Kostum Legendary (5★) \"Cloud Edge's Glory\", dan Kostum "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/8b02b03a7de0c9a82bd0b63cceba25f3_2581635269956185617.jpg",
-      "url": "https://www.hoyolab.com/article/47800254",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-15T07:30:06.000Z"
     },
     {
       "game": "wuwa",

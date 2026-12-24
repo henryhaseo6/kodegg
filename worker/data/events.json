@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T03:01:39.194Z",
+  "updatedAt": "2026-12-24T04:01:35.638Z",
   "counts": {
-    "active": 57,
+    "active": 59,
     "archived": 200
   },
   "events": [
@@ -306,6 +306,30 @@
       "url": "https://www.hoyolab.com/article/47892347"
     },
     {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Holiday Blessing Relay: Share Warmth in the Comments and Win Prizes with Greeting Cards",
+        "id": "Estafet Ucapan Perayaan: Sampaikan Kehangatan Melalui Komentar, Menangkan Hadiah Menarik Melalui Kartu Ucapan"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "The holiday bells are about to ring. Who do you want to send a blessing to this winter, and what kind of wish do you want to make? Ellen has prepared the first holiday blessing. Receive it, then pass your blessing on to the next Trailblazer",
+        "id": "Lonceng perayaan akan segera berbunyi. Di musim dingin ini, kepada siapa kamu ingin menyampaikan ucapan, dan harapan apa yang ingin kamu panjatkan? Ellen sudah menyiapkan ucapan perayaan yang pertama. Terimalah ketulusan ini, lalu sampaikan"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/0394b04be5747a0b300a1f98da40a25d_1845744579954696078.png",
+      "startsAt": "2026-12-24T04:00:00.000Z",
+      "endsAt": "2027-01-03T15:59:59.000Z",
+      "postedAt": "2026-12-24T04:00:09.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47927320"
+    },
+    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -559,6 +583,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47642224"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[ Prize Event] My 2026 Zenless Zone Zero Best 4",
+        "id": "[ Event Berhadiah] 4 Gambar Terbaikku di Zenless Zone Zero 2026"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Dear Proxies, grab your camera or paintbrush and capture all the great memories you've made in Zenless Zone Zero this year! [How to Participate] Share your work along with the hashtag#2026ZZZBest4through any of the following methods to coun",
+        "id": "Dear Proxy, ambil kamera atau kuasmu dan abadikan momen indahmu di Zenless Zone Zero tahun ini! [Cara Partisipasi] Posting karyamu dengan menyertakan tagar#2026ZZZBest4melalui salah satu cara berikut untuk dianggap berhasil berpartisipasi: "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/719c8b6c1fd4172ff7e3a21e36dae8e5_7321223671281687511.jpg",
+      "startsAt": "2026-12-24T04:00:00.000Z",
+      "endsAt": "2027-01-09T15:59:59.000Z",
+      "postedAt": "2026-12-24T04:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47927319"
     },
     {
       "game": "zzz",
