@@ -11,7 +11,7 @@ const t = (id, en) => ({ id, en });
 const gbr = (nama, id, en) => ({ src: `/assets/catatan/ability-craft/${nama}.webp`, w: 768, h: 432, id, en });
 
 export default {
-  diperbarui: "2026-12-22T15:45:00Z",
+  diperbarui: "2026-12-24T18:17:00Z",
   ringkas: t(
     "Ability Craft adalah game bertarung di Roblox dari grup hella aura. Kamu mencampur sampai 3 fundamental, seperti Heat, Wind, Time, dan Shadow, menjadi satu ability, lalu memakainya di arena. Pukulan yang kena memberi Hits, dan Hits dipakai untuk membuka fundamental baru. Gamenya dibuat awal Oktober 2026 dan sudah dikunjungi lebih dari 33 juta kali. Kodenya memberi Hype Pack.",
     "Ability Craft is a fighting game on Roblox by the group hella aura. You mix up to 3 fundamentals, such as Heat, Wind, Time and Shadow, into one ability and take it into the arena. Landing attacks earns Hits, and Hits unlock new fundamentals. The game was created in early October 2026 and has passed 33 million visits. Its codes give Hype Packs.",
@@ -24,8 +24,13 @@ export default {
     },
     {
       sampai: "2026-12-26T00:00:00Z",
-      id: ["Season baru Ranked setiap Jumat", "Season 0 dimulai 19 Desember, jadi season berikutnya jatuh pada Jumat, 25 Desember. Rank terbaikmu menentukan hadiahnya, sampai 10 Hype Pack."],
-      en: ["A new Ranked season every Friday", "Season 0 began on 19 December, so the next one falls on Friday, 25 December. Your best rank decides the reward, up to 10 Hype Packs."],
+      id: ["Season baru Ranked setiap Jumat", "Season 0 dimulai 19 Desember, jadi season berikutnya jatuh pada Jumat, 25 Desember. Rank terbaikmu menentukan hadiahnya, sampai 10 Hype Pack. Developer juga menjanjikan update Ranked yang besar di hari yang sama."],
+      en: ["A new Ranked season every Friday", "Season 0 began on 19 December, so the next one falls on Friday, 25 December. Your best rank decides the reward, up to 10 Hype Packs. The developer also promised a big ranked update that same day."],
+    },
+    {
+      sampai: "2026-12-27T00:00:00Z",
+      id: ["Update besar hari Sabtu, 26 Desember", "Diumumkan developer pada 24 Desember. Isi dan jamnya belum disebut."],
+      en: ["A big update on Saturday, 26 December", "The developer announced it on 24 December. What it brings and the time have not been shared."],
     },
   ],
   ejaan: [
