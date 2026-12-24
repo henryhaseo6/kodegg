@@ -17,7 +17,7 @@ import { semuaCatatan } from "../site/src/lib/catatan.mjs";
 import { poinPanduan } from "../site/src/lib/panduan-ubah.mjs";
 import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
 import { pilihBasi } from "./src/catatan-basi.mjs";
-import { GAMES } from "./src/games.mjs";
+import { GAMES, gameSlug } from "./src/games.mjs";
 import { usulkan } from "./src/panduan-usul.mjs";
 import { saringPanduan } from "./src/saring-ai.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
@@ -216,7 +216,7 @@ export async function kirim() {
   const baru = d.ubah.filter((u) => !sudah.has(u.id) && (u.status === "menunggu" || u.status === "tayang") && Date.now() - Date.parse(u.pada) < SIMPAN_HARI * 864e5);
   for (const usul of Map.groupBy(baru, (u) => `${u.game}|${u.pesan}|${u.status}`).values()) {
     const g = usul[0].game, mobile = GAMES[g], nama = mobile?.name ?? roblox[g]?.name ?? g;
-    const i = await gh("POST", "/issues", { ...isiIssue(usul, { nama, mention: process.env.GITHUB_REPOSITORY_OWNER, halaman: `https://kodegg.com/id/${mobile ? "game" : "roblox"}/${mobile?.slug ?? roblox[g]?.slug ?? g}/panduan/` }), labels: [LABEL] });
+    const i = await gh("POST", "/issues", { ...isiIssue(usul, { nama, mention: process.env.GITHUB_REPOSITORY_OWNER, halaman: `https://kodegg.com/id/${mobile ? `game/${gameSlug(g)}` : `roblox/${roblox[g]?.slug ?? g}`}/panduan/` }), labels: [LABEL] });
     if (usul[0].status === "tayang") await gh("PATCH", `/issues/${i.number}`, { state: "closed" });
     console.log(`::notice title=Panduan::${nama}: ${usul.length} ${usul[0].status} — issue #${i.number}`);
   }

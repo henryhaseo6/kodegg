@@ -37,6 +37,9 @@ const {
 
 const MAX = 3; // maksimal notifikasi kode individual per run (sisanya diringkas)
 
+/** Halaman yang dibuka penerima. Game mobile memakai slug, bukan ID data: /id/game/tlon/ dan delapan lainnya 404 sampai 24 Des 2026. */
+export const halamanKode = (c) => (c.platform === "roblox" ? `${SITE_URL}/id/roblox/${c.gameSlug}/` : `${SITE_URL}/id/game/${gameSlug(c.game)}/`);
+
 /**
  * Notifikasi tak boleh mendahului situs. Commit data memicu build Cloudflare
  * (fetch ulang + build + deploy ≈ 1-3 menit); kalau notif dikirim saat itu,
@@ -57,7 +60,7 @@ async function tungguSitusSegar(codes, { maksDetik = 360, jedaDetik = 20 } = {})
   // terakhir yang punya kode baru), membakar 6 menit lalu mengirim juga.
   const target = codes.slice(0, 5).filter((c) => c.code).map((c) => ({
     code: c.code,
-    url: c.platform === "roblox" ? `${SITE_URL}/id/roblox/${c.gameSlug}/` : `${SITE_URL}/id/game/${c.game}/`,
+    url: halamanKode(c),
   }));
   if (target.length === 0) return;
   const batas = Date.now() + maksDetik * 1000;
@@ -147,7 +150,7 @@ async function main() {
   const msgFor = (c) => ({
     title: `Kode ${c.gameName} baru!`,
     body: c.reward ? `${c.code} — ${c.reward}` : c.code,
-    url: c.platform === "roblox" ? `${SITE_URL}/id/roblox/${c.gameSlug}` : `${SITE_URL}/id/game/${c.game}`,
+    url: halamanKode(c),
     tag: `kodegg-${c.code}`,
   });
   // Pengingat: teks netral zona waktu ("±24 jam") — server tak tahu zona penerima.

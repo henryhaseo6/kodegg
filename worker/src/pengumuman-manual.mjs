@@ -979,11 +979,13 @@ export const PENGUMUMAN_MANUAL = [
   ].map(({ id, ...e }) => ({ game: "practical-basketball", platform: "roblox", server: "Practical's Games #announcements", url: `https://discord.com/channels/1060059704925098054/1060071649870884885/${id}`, ...e })),
   // The Legend of Neverland — #random-giveaway, sebelum Follow tersambung (screenshot
   // pemilik situs 18 Des 2026: 42 pengumuman berkode di #important, #official-news,
-  // #event, #random-giveaway, Sep 2022–Nov 2026). Hanya GOBBLE26 yang masih berlaku;
+  // #event, #random-giveaway, Sep 2022–Nov 2026). Yang masih berlaku GOBBLE26 dan XMAS2026 (forward 24 Des 2026);
   // EERIE26 dicatat supaya vonis matinya resmi (s.d. 30 Nov). Sisanya sudah lewat
   // tanggalnya, atau tanpa tanggal dan >30 hari (BLKWHT, DYE0709, B1W1DYE, TLON4th,
   // DELPHIN) — format-formatnya jadi tes (discord-kode.test.mjs).
   ...[
+    { waktu: "2026-12-24T10:00:27Z", id: "1585598022333497494",
+      teks: "Merry Christmas 2026, Adventurers! @everyone\n\nUse the gift code below to claim your present in The Legend of Neverland!\n\nGift Code: **XMAS2026**\n\nNotes:\n1. The redeem code will expire on 31st December, 2026. Remember to use it before then!\n2. Redeem the code via Settings → Redeem Code.\n3. The code is case sensitive." },
     { waktu: "2026-11-26T10:00:08Z", id: "1575451083403165736",
       teks: "Happy Thanksgiving 2026, Adventurers! @everyone\n\nAs the season of gratitude begins, we've prepared a little Thanksgiving gift for you! Use the gift code below to claim your present in The Legend of Neverland!\n\nGift Code: **GOBBLE26**\n\nThank you for being part of our journey through Cabala. We're grateful to have you with us!\n\nNotes:\n1. The redeem code will expire on on 31st December, 2026. Remember to use it before then!\n2. Redeem the code via Settings → Redeem Code.\n3. The code is case sensitive." },
     { waktu: "2026-10-31T12:00:33Z", id: "1566059300911317166",
