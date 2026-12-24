@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:32:09.864Z",
+ "updatedAt": "2026-12-24T12:52:14.250Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -21,7 +21,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585569841538932872",
-  "1582830229150499087": "1585604797766307923",
+  "1582830229150499087": "1585639342410567803",
   "1583047144301006979": "1585625650167943259",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585583139722629142",
@@ -30,12 +30,12 @@
   "1583710403215630387": "1585633210539442210",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585635025561591929",
+  "1584114733475438642": "1585636996200665140",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585622669364039747",
   "1584636479571886150": "1585533062534664276",
   "1584951581517021235": "1585633607408680971",
-  "1585613661584494734": "1585628652253614188"
+  "1585613661584494734": "1585638789114495019"
  },
  "pesan": [
   {
@@ -13669,6 +13669,77 @@
    "kandidat": [],
    "cuplikan": "✅ Item updated: Witch camerawoman Shiny value: 15m -> 13.5m ✅ Item updated: Owner cameraman Shiny value: 40m -> 25m ✅ Item updated: Titan trap man Shiny value: 7.5m - 10m -> 5m ✅ Item updated: Swat titan cameraman Shiny value: 3m -> 2.5m",
    "ai": true
+  },
+  {
+   "id": "1585636955373445185",
+   "waktu": "2026-12-24T12:29:23.338Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635501908430898",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMASEVEAC",
+     "reward": "250% currency boost",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "MERRYCHRISTMASEVEAC",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "Merry Christmas to everyone to celebrate it, for this occasion we've activated a **250%** currency boost ONLY for this weekend do NOT miss it ( This will be our final major boost ) Use Code: `MERRYCHRISTMASEVEAC` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusa",
+   "ai": true
+  },
+  {
+   "id": "1585636996200665140",
+   "waktu": "2026-12-24T12:29:36.808Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635558405971981",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Happy macros be sure to spend time with your family and loved ones",
+   "ai": true
+  },
+  {
+   "id": "1585638653382893743",
+   "waktu": "2026-12-24T12:41:54.708000+00:00",
+   "jenis": "follow",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585638789114495019",
+   "waktu": "2026-12-24T12:42:27.069000+00:00",
+   "jenis": "follow",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits #game-updates",
+   "kandidat": []
+  },
+  {
+   "id": "1585639342410567803",
+   "waktu": "2026-12-24T12:44:38.985000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1585599510304915577",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2136040438632968278 #GenshinImpact #Danica #Anastasya #Odette #Vodyanitsa Beneath the moon, graceful figures dance as the soft strains of song linger in the falling snow. The bells in the distance have yet to chime, but already the winte"
   }
  ]
 }

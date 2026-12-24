@@ -4821,3 +4821,16 @@ Catatan AI: CHRISTMAS EVE/DAY adalah nama event dan 2x COINS serta 5x CAMERA TOK
 
 **Tanpa kode & tanpa catatan (2):** DON'T TRUST YOUR FRIENDS (game baru dipantau / potret pertama) · Pixel Zombie Arena (berubah +2/−1 baris)
 
+## 2026-12-24 13:02 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **DOOMSDAY** · Spider Rising: Spider-Man — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Spider Rising: Spider-Man · 179 pemain · [deskripsi](https://www.roblox.com/games/133082608403413/)
+Versi 2026-12-24 12:52 UTC · berubah +2/−0 baris
+  + `🌎DOOMSDAY UPDATE OUT NOW!!!`
+  + `CODE: DOOMSDAY`
+Kode:
+- BARU · **DOOMSDAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

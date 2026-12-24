@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:51:42.947Z",
+ "updatedAt": "2026-12-24T13:02:32.530Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1359,6 +1359,35 @@
     "isi": {
      "id": "Update 8 membawa Item Skins, Winter Pass, fitur Profiles, serta Accessories, Titles, Emotes, Bundle, Kill Sounds Gamepass, dan Heartbeat Visual QoL yang baru.",
      "en": "Update 8 brings Item Skins, a Winter Pass, the Profiles feature, plus new Accessories, Titles, Emotes, a Bundle, a Kill Sounds Gamepass and a Heartbeat Visual QoL."
+    }
+   }
+  ],
+  "chop-a-tree-and-grow-an-egg": [
+   {
+    "id": "1585643421220218065",
+    "waktu": "2026-12-24T13:00:51.449Z",
+    "url": "https://www.roblox.com/events/7840575794020745807",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Christmas Admin Abuse",
+     "en": "Christmas Admin Abuse"
+    },
+    "isi": {
+     "id": "Ada 3 event Admin Abuse selama 3 hari berturut-turut: 24, 25, dan 26 Desember, dengan DOUBLE $P, insane mutations, dan Christmas gifts.",
+     "en": "There are 3 Admin Abuse events over 3 consecutive days: December 24, 25 and 26, with DOUBLE $P, insane mutations and Christmas gifts."
+    },
+    "rincian": {
+     "id": [
+      "Part 1: 24 Desember",
+      "Part 2: 25 Desember, bersamaan dengan update baru",
+      "Part 3: 26 Desember"
+     ],
+     "en": [
+      "Part 1: December 24",
+      "Part 2: December 25, alongside a new update",
+      "Part 3: December 26"
+     ]
     }
    }
   ],
@@ -2966,6 +2995,22 @@
     "isi": {
      "id": "Peran baru Elf dan Blizzard Imposter hadir bersama animasi kematian Nutcracker Soldier, Hot Cocoa, dan Christmas Reindeer, serta kosmetik Winter Jackets, Ushankas, dan Yeti Costume.",
      "en": "New Christmas roles Elf and Blizzard Imposter arrive, along with killing animations Nutcracker Soldier, Hot Cocoa, and Christmas Reindeer, and cosmetics Winter Jackets, Ushankas, and Yeti Costume."
+    }
+   }
+  ],
+  "inazuma-strikers": [
+   {
+    "id": "1585643328849158517",
+    "waktu": "2026-12-24T13:00:29.426Z",
+    "url": "https://www.roblox.com/events/3685955726454424170",
+    "jenis": "update",
+    "judul": {
+     "id": "Inazuma Strikers II Open Test sudah dibuka untuk semua",
+     "en": "Inazuma Strikers II Open Test is live and open to everyone"
+    },
+    "isi": {
+     "id": "Pemain bisa mencoba gameplay yang dirombak, mengeluarkan Hissatsu, dan ikut membantu membentuk masa depan game ini.",
+     "en": "Players can try the revamped gameplay, unleash their Hissatsu and help shape the future of the game."
     }
    }
   ],
@@ -6786,8 +6831,6 @@
   "1583846482644553325": "6a8f9f8732e4",
   "1582804691107911798": "e46ed7d958aa",
   "1583514208904562194": "98eddcef311e",
-  "1582366834198819699": "4142a88a0e58",
-  "1582366765722492265": "b625fbb2c6ee",
   "1582487503259613952": "ba44242a1b79",
   "1583559714183667174": "28c5777e8ed2",
   "1583574577807447827": "34dfe3979c52",
@@ -7596,7 +7639,7 @@
   "1585537562871649347": "086d3b9d8829",
   "1585542281283239950": "8ca2a0277a55",
   "1585552610155437990": "23f41d442531",
-  "1585552667613464161": "552db92fcab1",
+  "1585552667613464161": "b6fcedf0270a",
   "1585554405959909259": "fd7426fe7c42",
   "1585552099301654609": "277f183d18a2",
   "1585553174138191993": "3e7ca7529315",
@@ -7641,7 +7684,11 @@
   "1585636955373445185": "7c14619418b3",
   "1585636996200665140": "9c052674ecae",
   "1585635668104200699": "79dfb2b8f123",
-  "1585639342410567803": "bd0c15597c89"
+  "1585639342410567803": "bd0c15597c89",
+  "1585643292837215739": "ba488d2dcacb",
+  "1585643294656898277": "4d571e90d378",
+  "1585643328849158517": "eb0f5d2225f5",
+  "1585643421220218065": "692e9a84ffc3"
  },
  "ditahan": []
 }
