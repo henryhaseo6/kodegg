@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:11:44.305Z",
+ "updatedAt": "2026-12-24T14:41:50.185Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1057,6 +1057,23 @@
      "id": "Event Natal di Duelshire menghadirkan kembali hadiah Teaism dan raid musiman Krampus, serta penawaran toko dengan 20 alt-art bertema Natal. Custom Card Gamepasses dijual hingga 14 Januari.",
      "en": "The Christmas Event in Duelshire brings back Teaism's gifts and the Krampus seasonal raid, along with a shop offer of 20 new festive alt-arts. Custom Card Gamepasses are on sale until January 14th."
     }
+   }
+  ],
+  "bloxfruits": [
+   {
+    "id": "1585666591184392294",
+    "waktu": "2026-12-24T14:31:37.490Z",
+    "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585666263571759176",
+    "jenis": "update",
+    "judul": {
+     "id": "VENOM UPDATE",
+     "en": "VENOM UPDATE"
+    },
+    "isi": {
+     "id": "VENOM UPDATE sudah rilis di Blox Fruits.",
+     "en": "The VENOM UPDATE has been released in Blox Fruits."
+    },
+    "besar": true
    }
   ],
   "bloxng": [
@@ -7805,7 +7822,8 @@
   "1585658431023680315": "6001b833e708",
   "1585656579523477576": "a447ec7adf36",
   "1585658251117072386": "b86158d79a9a",
-  "1585660470650605641": "518aeeecf3b9"
+  "1585660470650605641": "518aeeecf3b9",
+  "1585666591184392294": "0ac44a74f933"
  },
  "ditahan": []
 }
