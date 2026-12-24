@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:11:37.108Z",
+ "updatedAt": "2026-12-24T11:21:51.309Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5369,6 +5369,40 @@
   ],
   "steal-an-anime-pack": [
    {
+    "id": "1585615950336491641",
+    "waktu": "2026-12-24T11:11:14.498Z",
+    "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1585615835488321567",
+    "jenis": "update",
+    "judul": {
+     "id": "MORE LUCK UPDATE",
+     "en": "MORE LUCK UPDATE"
+    },
+    "isi": {
+     "id": "RAIDS mendapat DIVINITY PITY BAR: 300 chest membuka 1 DIVINITY yang dijamin. Drop langka di beberapa tempat dan grade langka juga lebih sering keluar.",
+     "en": "RAIDS get a DIVINITY PITY BAR: 300 chests give 1 guaranteed DIVINITY. Rare drops in several places and the rare grades also come more often."
+    },
+    "rincian": {
+     "id": [
+      "DIVINITY PITY BAR: tiap chest yang dibuka mengisinya, 300 chest = 1 DIVINITY dijamin",
+      "Raid: rare chest memberi loot lebih bagus, makin langka chest-nya makin bagus lootnya",
+      "Skip Cinematics: setting baru di dalam raid",
+      "AUTO: aktif secara default, tidak perlu dinyalakan tiap replay",
+      "Ghoul's Playground: rare drop lebih sering keluar",
+      "Hell's Paradise: pack berisi IMMORTAL, SUPREME, dan DIVINITY lebih sering keluar",
+      "Grades: semua grade langka lebih sering keluar, dan ada Grade pity step baru setelah Ω, yaitu 龍 (x250) di 4,000 spin"
+     ],
+     "en": [
+      "DIVINITY PITY BAR: every chest you open fills it, 300 chests = 1 guaranteed DIVINITY",
+      "Raids: the rarer the chest, the better the loot",
+      "Skip Cinematics: new setting inside the raid",
+      "AUTO: ON by default, no need to turn it on every replay",
+      "Ghoul's Playground: rare drops come more often",
+      "Hell's Paradise packs: IMMORTAL, SUPREME and DIVINITY come more often",
+      "Grades: all the rare grades come more often, with a new Grade pity step after Ω: 龍 (x250) at 4,000 spins"
+     ]
+    }
+   },
+   {
     "id": "1585337483338588301",
     "waktu": "2026-12-23T15:58:04.669Z",
     "url": "https://discord.com/channels/1563463451089571970/1563855180477374484/1585325632311525417",
@@ -7476,7 +7510,9 @@
   "1585613006439321866": "8585488da69b",
   "1585613280481910825": "28e79925075f",
   "1585615428485644388": "9f01063543ff",
-  "1585614656817602803": "73b3cd6420c1"
+  "1585614656817602803": "73b3cd6420c1",
+  "1585615892325077186": "469cfd36154c",
+  "1585615950336491641": "f11b88f8647f"
  },
  "ditahan": []
 }
