@@ -53,6 +53,9 @@ export function gabungRiwayat(catatan, otomatis, now = Date.now()) {
   }).reverse();
 }
 
+/** `id` artikel sebuah update di halamannya: namanya untuk update besar dan yang ditautkan di ringkasan, jamnya untuk sisanya. */
+export const tandaUpdate = (u, riwayat) => (u.besar || u === (riwayat.find((x) => x.besar) ?? riwayat[0]) ? u.jangkar : `u-${Date.parse(u.waktu)}`);
+
 export const riwayatGame = async (id, now = Date.now()) => gabungRiwayat(catatanGame(id), await semuaUpdateGame(id), now);
 
 /** Penanda #tautan dari judul update: "UPDATE 11.5 SUN & MOON" → "update-11-5-sun-moon". */

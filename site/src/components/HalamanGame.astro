@@ -12,7 +12,7 @@ import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
 import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
-import { isiPanduan as daftarIsi, jangkar, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
+import { isiPanduan as daftarIsi, jangkar, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
 import { catatanGame } from "../lib/catatan.mjs";
 import { bannerUpdate, gambarGaleri } from "../lib/banner-event.mjs";
 import { judulPas } from "../lib/judul.mjs";
@@ -172,7 +172,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 <section aria-labelledby={`y${t}`}>
                   <h2 id={`y${t}`}>{t}</h2>
                   {isi.map((u) => (
-                    <article class:list={["hg-u", { besar: u.besar }]} id={u.besar || u === terakhir ? u.jangkar : undefined}>
+                    <article class:list={["hg-u", { besar: u.besar }]} id={tandaUpdate(u, riwayat)}>
                       <time datetime={u.waktu}>{tgl(u.waktu)}</time>
                       <div>
                         <h3>{u[lang][0]}</h3>

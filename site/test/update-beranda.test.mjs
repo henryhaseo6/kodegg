@@ -1,0 +1,43 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { loadUpdateBeranda, pilihBeranda, wakilUpdate } from "../src/lib/update-beranda.mjs";
+import { loadCatalog } from "../src/lib/catalog.mjs";
+import { loadRobloxCatalog } from "../src/lib/roblox.mjs";
+
+const now = Date.parse("2026-12-24T18:00:00Z");
+const u = (jam, en, lain = {}) => ({ waktu: new Date(now - jam * 36e5).toISOString(), id: [en, ""], en: [en, ""], ...lain });
+
+test("wakil update sebuah game: segar, bukan jadwal, perbaikan kecil, atau event yang sudah lewat", () => {
+  const w = (...d) => wakilUpdate(d, now)?.en[0] ?? null;
+  assert.equal(w(u(1, "Boss fixes"), u(2, "New map"), u(3, "New unit")), "New map");
+  assert.equal(w(u(1, "New map"), u(60, "Update 5", { besar: true })), "Update 5", "update besar didahulukan");
+  assert.equal(w(u(80, "Update 5", { besar: true })), null, "update besar > 72 jam");
+  assert.equal(w(u(50, "New map")), null, "update biasa > 48 jam");
+  assert.equal(w(u(-5, "Update 6", { besar: true })), null, "belum rilis");
+  assert.equal(w(u(1, "Server restart", { jenis: "jadwal" })), null);
+  assert.equal(w(u(40, "2x Weekend", { jenis: "event", sampai: "2026-12-23" })), null, "event sudah selesai");
+  assert.equal(w(u(40, "2x Weekend", { jenis: "event", sampai: "2026-12-25" })), "2x Weekend");
+  assert.equal(w(u(1, "Discord Sign-In Event", { jenis: "event" })), null);
+  assert.equal(w(u(1, "Fixes and a new raid", { besar: true })), "Fixes and a new raid", "update besar tak disaring dari judulnya");
+  assert.equal(wakilUpdate(undefined, now), null);
+});
+
+test("beranda: yang teramai dulu, dua tempat untuk game mobile, urut dari update terbaru", () => {
+  const c = (platform, nama, ramai, jam) => ({ platform, nama, ramai, waktu: u(jam, "x").waktu });
+  const rbx = [1, 2, 3, 4, 5, 6, 7].map((n) => c("roblox", `r${n}`, 100 - n, n)), mob = [1, 2, 3].map((n) => c("mobile", `m${n}`, -n, n + 0.5));
+  const nama = (d) => pilihBeranda(d).map((x) => x.nama);
+  assert.deepEqual(nama([...rbx, ...mob]), ["r1", "m1", "r2", "m2", "r3", "r4"]);
+  assert.deepEqual(nama(rbx), ["r1", "r2", "r3", "r4", "r5", "r6"], "tanpa game mobile tempatnya diisi Roblox");
+  assert.deepEqual(nama([rbx[0], ...mob]), ["r1", "m1", "m2", "m3"]);
+});
+
+test("data asli: tiap game sekali, judul & tautan lengkap di kedua bahasa", async () => {
+  const [katalog, roblox] = await Promise.all([loadCatalog(), loadRobloxCatalog()]);
+  const d = await loadUpdateBeranda({ mobile: katalog.games.filter((g) => g.hasCodes), roblox });
+  assert.ok(d.length <= 6);
+  assert.equal(new Set(d.map((x) => x.id)).size, d.length);
+  for (const x of d) for (const l of ["id", "en"]) {
+    assert.ok(x.judul[l], `${x.id}: judul ${l}`);
+    assert.match(x.tautan[l], new RegExp(`^/${l}/(game|roblox)/[a-z0-9-]+/(updates?/)?(#[a-z0-9-]+)?$`));
+  }
+});
