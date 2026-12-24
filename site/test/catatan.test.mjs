@@ -29,6 +29,8 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     assert.ok(w.every(Number.isFinite) && w.every((t, i) => !i || t <= w[i - 1]), `${game}: urutan update`);
     // Tiap update menaut pengumumannya, atau halamannya menyebut Discord/situs resmi/halaman Roblox-nya sekali.
     assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|page\.onstove\.com|www\.biggames\.io|apps\.apple\.com|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
+    // [kalimat pembuka, teks tautan]: string biasa tampil sebagai dua huruf pertamanya (Driving Empire, 24 Des 2026).
+    if (c.sumberUpdate) for (const l of ["id", "en"]) assert.ok(Array.isArray(c.sumberUpdate[l]) && c.sumberUpdate[l].length === 2 && c.sumberUpdate[l].every((x) => x.length > 3), `${game} sumberUpdate.${l}`);
     for (const l of ["id", "en"]) {
       for (const t of c.tier?.daftar ?? []) assert.ok(t.nama[l] && t.S && t.A, `${game} tier ${l}`);
       if (c.tier?.bawah) assert.ok(c.tier.bawah[l], `${game} tier bawah ${l}`);
