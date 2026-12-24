@@ -19244,7 +19244,7 @@
   "depends": {
    "tulis": "depends",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-24",
    "awal": true
   },
   "spice": {
@@ -39366,7 +39366,7 @@
   "depends": {
    "tulis": "depends",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-24",
    "awal": true
   },
   "valorians": {
@@ -56064,7 +56064,7 @@
   "giving": {
    "tulis": "giving",
    "pertama": 1786010555379,
-   "terakhir": "2026-12-03"
+   "terakhir": "2026-12-24"
   },
   "increased": {
    "tulis": "increased",
@@ -56255,6 +56255,21 @@
    "tulis": "Display",
    "pertama": 1793355855980,
    "terakhir": "2026-10-30"
+  },
+  "returning": {
+   "tulis": "Returning",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
+  },
+  "check-in": {
+   "tulis": "Check-In",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
+  },
+  "checking": {
+   "tulis": "checking",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
   }
  },
  "luck-incremental-265l": {
@@ -57845,7 +57860,7 @@
   "depends": {
    "tulis": "depends",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-19",
+   "terakhir": "2026-12-24",
    "awal": true
   },
   "single": {
@@ -86680,6 +86695,11 @@
    "tulis": "Rally",
    "pertama": 1791019547430,
    "terakhir": "2026-10-22"
+  },
+  "pagani": {
+   "tulis": "Pagani",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
   }
  },
  "vampire-life": {
@@ -112562,6 +112582,31 @@
    "tulis": "TYSMFOR5KLIKES",
    "pertama": 1797689356313,
    "terakhir": "2026-12-24"
+  },
+  "tysmfor10klikes": {
+   "tulis": "TYSMFOR10KLIKES",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
+  },
+  "tysmfor25klikes": {
+   "tulis": "TYSMFOR25KLIKES",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
+  },
+  "thanksfor1mvisits": {
+   "tulis": "THANKSFOR1MVISITS",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
+  },
+  "calamity": {
+   "tulis": "Calamity",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
+  },
+  "wouldn": {
+   "tulis": "wouldn",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
   }
  },
  "chaos-tanks": {
@@ -113796,6 +113841,16 @@
    "tulis": "prize",
    "pertama": 1797879958763,
    "terakhir": "2026-12-21"
+  },
+  "winterxmas": {
+   "tulis": "WINTERXMAS",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
+  },
+  "1mvisit": {
+   "tulis": "1MVISIT",
+   "pertama": 1798106830933,
+   "terakhir": "2026-12-24"
   }
  },
  "okishima1336": {
@@ -115081,6 +115136,11 @@
   "thewhisperer": {
    "tulis": "THEWHISPERER",
    "pertama": 1798020421854,
+   "terakhir": "2026-12-24"
+  },
+  "newcats": {
+   "tulis": "NEWCATS",
+   "pertama": 1798106830933,
    "terakhir": "2026-12-24"
   }
  },

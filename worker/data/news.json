@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-24T09:01:41.079Z",
+  "updatedAt": "2026-12-24T10:01:43.848Z",
   "counts": {
-    "active": 108,
+    "active": 109,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "As the Year Ends | Beyond the Spotlight",
+        "id": "Menjelang Akhir Tahun | Di Luar Lampu Sorot"
+      },
+      "excerpt": {
+        "en": "Getting some much-needed rest on a long-overdue vacation is more important, don't you think? But for today, even the superstars are... \"Eve~ quit workin' for a sec and come here! Y",
+        "id": "Liburan yang sudah lama dinantikan akhirnya tiba. Sebaiknya digunakan untuk beristirahat dengan baik, bukan begitu? Namun, para superstar hari ini— \"Eve~ Jangan sibuk terus, cepat "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/0/b279655030259c8710835ad3886d870a_8952622375756164725.jpeg",
+      "url": "https://www.hoyolab.com/article/47930226",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T10:00:05.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "🎁Limited-time Twitch Drops available! Watch Honkai Impact 3rd live streams and claim up to 120 Crystals!🎁",
+        "id": "🎁Twitch Drops waktu terbatas hadir! Tonton live stream konten Honkai Impact 3 dan dapatkan hingga 120 Crystal!🎁"
+      },
+      "excerpt": {
+        "en": "Tune in to Twitch live streams with drops and watch for a specific amount of time to claim fabulous in-game rewards! >>https://hoyo.link/sKebfrCFo Time: 18:00, DEC 24, 2026 ~ 18:00",
+        "id": "Tonton live stream Twitch dengan drops dan tonton selama waktu tertentu untuk mendapatkan banyak hadiah dalam game! >> https://hoyo.link/sKebfrCFo Waktu: 24 Desember 2026 17:00 - 2"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/4cc327135fd03d992c1316d06a9e44cf_7240189851909369846.png",
+      "url": "https://www.hoyolab.com/article/47930225",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T10:00:03.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -1508,22 +1540,6 @@
       "url": "https://www.hoyolab.com/article/47630002",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-02T04:45:02.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Bangboo Manual | Sleepwalkerboo",
-        "id": "Buku Manual Bangboo | Sleepwalkerboo"
-      },
-      "excerpt": {
-        "en": "\"The dust of days gone by shall ultimately be scattered by the sparks—\" \"And just like that, the long night slipped away, and the world woke up again.\"",
-        "id": "\"Debu masa lalu pada akhirnya akan tersapu oleh percikan cahaya bintang...\" \"Begitulah, malam panjang pun berlalu dan dunia kembali terjaga.\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/7457cba8da694811c8526a9f6eb69847_7983052723422184387.jpeg",
-      "url": "https://www.hoyolab.com/article/47629830",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:30:04.000Z"
     },
     {
       "game": "tot",
