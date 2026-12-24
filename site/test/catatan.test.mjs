@@ -480,8 +480,8 @@ test("Neverness to Everness: kode cocok dengan channel resminya, tabel karakter 
   const { existsSync } = await import("node:fs"), { RIWAYAT_NTE } = await import("../../worker/src/riwayat-nte.mjs");
   const { BAHAN, BOARD, HADIAH, NAMA } = await import("../src/catatan/nte-karakter.mjs");
   const c = catatanGame("nte"), resmi = RIWAYAT_NTE.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 32);
-  assert.equal(new Set(resmi).size, 32);
+  assert.equal(resmi.length, 33);
+  assert.equal(new Set(resmi).size, 33);
   const ditulis = c.update.flatMap((u) => u.kode), rilis16 = Date.now() >= Date.parse("2026-12-23T03:00:00Z"), k16 = ["CRAZYPUKALAND", "RVRomance", "FINALE1223"];
   assert.equal(new Set(ditulis).size, ditulis.length, "tiap kode sekali saja");
   assert.deepEqual(resmi.filter((k) => !ditulis.includes(k) && (rilis16 || !k16.includes(k))), []);
