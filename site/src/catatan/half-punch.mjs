@@ -7,12 +7,17 @@
 const t = (id, en) => ({ id, en });
 
 export default {
-  diperbarui: "2026-12-21T07:44:00Z",
+  diperbarui: "2026-12-24T19:19:00Z",
   ringkas: t(
     "Half Punch adalah game bertarung berbasis fisika di Roblox dari The Big G Studio, terinspirasi dari Half Sword. Gamenya dibuat 26 Oktober 2026 dan sudah dikunjungi 152 juta kali. Kodenya memberi token: X2 Token menggandakan pendapatanmu, dan Ultra Token bisa dipakai untuk upgrade apa saja.",
     "Half Punch is a physics-based fighting game on Roblox by The Big G Studio, inspired by Half Sword. The game was created on 26 October 2026 and has passed 152 million visits. Its codes give tokens: X2 Tokens double your earnings, and an Ultra Token can be used for any upgrade.",
   ),
   mendatang: [
+    {
+      sampai: "2026-12-26T22:00:00Z",
+      id: ["Update berikutnya 27 Desember, 02.00 WIB", "Developer menjanjikan satu map baru dan satu event rahasia. Jam yang sama tercatat di event resminya di Roblox."],
+      en: ["Next update: 26 December, 19:00 UTC", "The developer promises a brand-new map and a secret event. The official Roblox event lists the same time."],
+    },
     {
       sampai: "2027-01-10T19:00:00Z",
       id: ["Event musim dingin sampai 11 Januari 02.00 WIB", "Holiday Pass dan Christmas Shop berakhir bersamaan, menurut event resminya di Roblox."],
