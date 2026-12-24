@@ -135,7 +135,7 @@ test("The Legend of Neverland: kode dan angka di catatan cocok dengan riwayat pe
   // "Berapa lama kodenya berlaku"
   const tgl = kode.filter((k) => k.hari != null);
   const akhirBulan = tgl.filter((k) => new Date(Date.parse(k.endsAt) + 1000).getUTCDate() === 1);
-  assert.deepEqual([tgl.length, akhirBulan.length], [90, 78]);
+  assert.deepEqual([tgl.length, akhirBulan.length], [91, 79]);
   assert.ok(tgl.filter((k) => k.hari > 30).length >= tgl.length / 2, "separuh >30 hari");
   for (const k of ["OVERLORD", "OreRebe", "bclover"]) assert.equal(Math.round(tgl.find((x) => x.code === k).hari) <= 7, true, k);
   for (const p of c.panduan.daftar) assert.ok(/^https:\/\/docs\.google\.com\//.test(p.url) && p.id && p.en && p.oleh);

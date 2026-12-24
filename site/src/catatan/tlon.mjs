@@ -19,13 +19,13 @@ export default {
       en: "Which features open at which level, how the classes differ, and which Flower Fairies are in the Link Pools.",
     },
   },
-  diperbarui: "2026-12-21T13:29:00Z",
+  diperbarui: "2026-12-24T10:53:00Z",
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/tlon-atas.webp", besar: "/assets/catatan/tlon-atas-1200.webp", lebar: 768, tinggi: 355 },
   gambarMilik: "ArkGames",
   ringkas: {
-    id: "The Legend of Neverland adalah MMORPG bergaya anime dari ArkGames, dengan Flower Fairy sebagai teman bertarung. Kodenya dibagikan developer di Discord resmi versi Global, paling sering saat hari raya, dan isinya biasanya dye, Sapphires, atau kartu link. Sejak September 2022 tercatat 106 kode resmi di halaman ini.",
-    en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 106 official codes on record since September 2022.",
+    id: "The Legend of Neverland adalah MMORPG bergaya anime dari ArkGames, dengan Flower Fairy sebagai teman bertarung. Kodenya dibagikan developer di Discord resmi versi Global, paling sering saat hari raya, dan isinya biasanya dye, Sapphires, atau kartu link. Sejak September 2022 tercatat 107 kode resmi di halaman ini.",
+    en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 107 official codes on record since September 2022.",
   },
   mendatang: [
     {
@@ -47,14 +47,14 @@ export default {
       en: ["The Orient Express mount is back, 20 to 26 December", "This rideable steam train is available again until 26 December, 23:59 server time. The event is not on every server, so check the event page in the game."],
     },
     {
-      sampai: "2026-12-25T12:00:00Z",
-      id: ["Kode Natal", "Empat tahun berturut-turut developer membagikan kode Natal pada 24 Desember waktu UTC. Tiga yang terakhir keluar antara jam 4 dan 6 sore WIB."],
-      en: ["Christmas code", "The developer has shared a Christmas code on 24 December (UTC) four years in a row. The last three came out between 09:00 and 11:00 UTC."],
+      sampai: "2027-01-01T00:00:00Z",
+      id: ["Tukar kode Natal sebelum 31 Desember berakhir", "Empat kode Natal sebelumnya berlaku sampai 31 Januari, tapi XMAS2026 cuma sampai 31 Desember 2026. GOBBLE26 dari Thanksgiving habis di hari yang sama."],
+      en: ["Redeem the Christmas code before 31 December ends", "The four earlier Christmas codes were valid until 31 January, but XMAS2026 only lasts until 31 December 2026. GOBBLE26 from Thanksgiving runs out on the same day."],
     },
     {
       sampai: "2027-01-02T00:00:00Z",
-      id: ["Kode Tahun Baru", "Sejak 2023 selalu ada kode baru pada 31 Desember atau 1 Januari. Semua kode Natal dan Tahun Baru selama ini berlaku sampai 31 Januari."],
-      en: ["New Year code", "Every year since 2023 there has been a new code on 31 December or 1 January. All Christmas and New Year codes so far were valid until 31 January."],
+      id: ["Kode Tahun Baru", "Sejak 2023 selalu ada kode baru pada 31 Desember atau 1 Januari. Keempat kode Tahun Baru sebelumnya berlaku sampai 31 Januari, tapi yang baru bisa lebih singkat, seperti kode Natal tahun ini."],
+      en: ["New Year code", "Every year since 2023 there has been a new code on 31 December or 1 January. The four earlier New Year codes were valid until 31 January, but the next one may be shorter, like this year's Christmas code."],
     },
     {
       sampai: "2026-12-28T02:00:00Z",
@@ -63,6 +63,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "XMAS2026", id: "huruf besar semua, diikuti angka 2026", en: "all capitals, followed by the number 2026" },
     { kode: "GOBBLE26", id: "huruf besar semua, diikuti angka 26", en: "all capitals, followed by the number 26" },
   ],
   ditolak: {
@@ -115,7 +116,7 @@ export default {
     {
       soal: "kode",
       judul: { id: "Kapan kode baru biasanya keluar", en: "When new codes usually come out" },
-      ket: { id: "Dari 106 pengumuman kode sejak September 2022. Ini pola tahun-tahun sebelumnya, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa, kecuali yang ada di daftar aktif di atas.", en: "Based on 106 code announcements since September 2022. This is the pattern of past years, not a promise from the developer. The codes named here have expired, unless they are in the active list above." },
+      ket: { id: "Dari 107 pengumuman kode sejak September 2022. Ini pola tahun-tahun sebelumnya, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa, kecuali yang ada di daftar aktif di atas.", en: "Based on 107 code announcements since September 2022. This is the pattern of past years, not a promise from the developer. The codes named here have expired, unless they are in the active list above." },
       baris: [
         { nama: { id: "Tahun Baru", en: "New Year" }, id: "Setiap tahun, 31 Desember atau 1 Januari: Year2023, Hi2024, NY2025, HNY2026.", en: "Every year, on 31 December or 1 January: Year2023, Hi2024, NY2025, HNY2026." },
         { nama: "Valentine", id: "Setiap tahun, 14 Februari: Love2023, LOVE4U, VLTN2025, AMORE26.", en: "Every year, on 14 February: Love2023, LOVE4U, VLTN2025, AMORE26." },
@@ -126,7 +127,7 @@ export default {
         { nama: { id: "Ulang tahun game", en: "Game anniversary" }, id: "Setiap tahun, 8 September: OneYear, TLON2nd, Bloom3rd, TLON4th.", en: "Every year, on 8 September: OneYear, TLON2nd, Bloom3rd, TLON4th." },
         { nama: "Halloween", id: "Setiap tahun, 31 Oktober atau 1 November: BlackCat, Pumpkin, BOO2024, HAUNT25, EERIE26.", en: "Every year, on 31 October or 1 November: BlackCat, Pumpkin, BOO2024, HAUNT25, EERIE26." },
         { nama: "Thanksgiving", id: "Setiap tahun di akhir November: arigatou, TYVM2023, THANKU, CABALAFE, GOBBLE26.", en: "Every year in late November: arigatou, TYVM2023, THANKU, CABALAFE, GOBBLE26." },
-        { nama: { id: "Natal", en: "Christmas" }, id: "Setiap tahun, 24 Desember: XmasGift, Xmas2023, Xmas2024, Santa25.", en: "Every year, on 24 December: XmasGift, Xmas2023, Xmas2024, Santa25." },
+        { nama: { id: "Natal", en: "Christmas" }, id: "Setiap tahun, 24 Desember: XmasGift, Xmas2023, Xmas2024, Santa25, XMAS2026.", en: "Every year, on 24 December: XmasGift, Xmas2023, Xmas2024, Santa25, XMAS2026." },
         { nama: { id: "Kolaborasi", en: "Collaborations" }, id: "Saat kolaborasi anime berjalan: FT100YQ, OVERLORD, OreRebe, bclover.", en: "While an anime collaboration is running: FT100YQ, OVERLORD, OreRebe, bclover." },
       ],
     },
@@ -256,8 +257,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa lama kodenya berlaku", "Dari 90 kode yang masa berlakunya ditulis developer, 78 berakhir di akhir bulan, dan separuhnya bertahan lebih dari 30 hari. Kode kolaborasi lebih singkat: OVERLORD, OreRebe, dan bclover habis dalam 6 sampai 7 hari."],
-      en: ["How long codes last", "Of the 90 codes with an official end date, 78 ended at the end of a month, and half lasted more than 30 days. Collaboration codes are shorter: OVERLORD, OreRebe and bclover ran out within 6 to 7 days."],
+      id: ["Berapa lama kodenya berlaku", "Dari 91 kode yang masa berlakunya ditulis developer, 79 berakhir di akhir bulan, dan separuhnya bertahan lebih dari 30 hari. Kode kolaborasi lebih singkat: OVERLORD, OreRebe, dan bclover habis dalam 6 sampai 7 hari."],
+      en: ["How long codes last", "Of the 91 codes with an official end date, 79 ended at the end of a month, and half lasted more than 30 days. Collaboration codes are shorter: OVERLORD, OreRebe and bclover ran out within 6 to 7 days."],
     },
     {
       soal: "kode",

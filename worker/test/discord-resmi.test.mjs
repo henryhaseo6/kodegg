@@ -107,7 +107,7 @@ test("game yang sumbernya hanya Discord resmi (codeSource discord) di-cover feed
   await writeFile(isi, JSON.stringify({ pesan: [{ ...p("1", "tlon", "2026-12-16T00:00:00Z", [{ code: "GOBBLE26", reward: null, endsAt: "2026-12-31T23:59:59Z" }]), platform: "mobile" }] }));
   const r = await fetchDiscordResmi({ games, feedPath: isi, votePath: null, now: NOW });
   assert.deepEqual([...r.covered], ["tlon"]);
-  assert.deepEqual(r.items.filter((i) => i.game === "tlon").map((i) => i.code), ["GOBBLE26"]);
+  assert.deepEqual(r.items.filter((i) => i.game === "tlon").map((i) => i.code).sort(), ["GOBBLE26", "XMAS2026"]); // XMAS2026 dari pengumuman-manual.mjs
   const kosong = await fetchDiscordResmi({ games, feedPath: join(dir, "tak-ada.json"), votePath: null, now: NOW });
   assert.deepEqual([...kosong.covered], []);
 });
@@ -195,15 +195,15 @@ test("masihAktif: kode yang masih tercantum di daftar aktif resmi ditandai selam
   assert.equal(ambil("2027-01-03T00:00:00Z").lama.get("rds")[0].masihAktif, undefined);
 });
 
-test("The Legend of Neverland: 106 kode dari riwayat Discord, hanya GOBBLE26 yang masih berlaku, tanggal mati & isi hadiah resminya ikut", async () => {
+test("The Legend of Neverland: 107 kode dari riwayat Discord, hanya XMAS2026 dan GOBBLE26 yang masih berlaku, tanggal mati & isi hadiah resminya ikut", async () => {
   const { pesanManual } = await import("../src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../src/sources/discord-resmi.mjs");
   const manual = pesanManual();
   const kode = manual.filter((p) => p.game === "tlon").flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(kode.length, 106);
-  assert.equal(new Set(kode.map((k) => k.toLowerCase())).size, 106, "tak ada kode dobel");
-  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "mobile", manual, now: Date.parse("2026-12-18T20:00:00Z") });
-  assert.deepEqual(aktif.get("tlon").map((k) => k.code), ["GOBBLE26"]);
+  assert.equal(kode.length, 107);
+  assert.equal(new Set(kode.map((k) => k.toLowerCase())).size, 107, "tak ada kode dobel");
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "mobile", manual, now: Date.parse("2026-12-24T12:00:00Z") });
+  assert.deepEqual(aktif.get("tlon").map((k) => [k.code, k.endsAt.slice(0, 10)]).sort(), [["GOBBLE26", "2026-12-31"], ["XMAS2026", "2026-12-31"]]);
   const m = new Map(mati.filter((k) => k.game === "tlon").map((k) => [k.code, k]));
   assert.equal(m.get("BlackCat").endsAt.slice(0, 10), "2022-12-31");
   assert.equal(m.get("BlackCat").reward, "Mount Trial Ticket ×3 · Halloween Street Lamp ×2");
