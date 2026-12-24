@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T21:11:41.753Z",
+ "updatedAt": "2026-12-24T22:07:08.510Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1811,6 +1811,23 @@
     "isi": {
      "id": "Update ini menambahkan Limited Case baru, drop Advent Calendar, dan Themed Trading Hub Map bertema musim dingin.",
      "en": "This update adds a new Limited Case, Advent Calendar drops, and a themed Trading Hub map for winter."
+    }
+   }
+  ],
+  "creatures-of-sonaria": [
+   {
+    "id": "1585767881114503423",
+    "waktu": "2026-12-24T21:15:25.000Z",
+    "url": "https://www.roblox.com/events/7927753451146838634",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "Winter Event Week 3: species Dream Bringer bisa dibuka",
+     "en": "Winter Event Week 3: Dream Bringer species can be unlocked"
+    },
+    "isi": {
+     "id": "Dream Bringer dan sebuah frigid subspecies bisa dibuka lewat progres event dan quest. Creature event hanya tersedia sementara, dan konten dari Winter Event terdahulu juga kembali.",
+     "en": "Dream Bringer and a frigid subspecies can be unlocked through event progress and quests. Event creatures are temporary, and content from past Winter Events also returns."
     }
    }
   ],
@@ -6104,6 +6121,21 @@
   ],
   "steal-a-wild-horse": [
    {
+    "id": "1585703710687116340",
+    "waktu": "2026-12-24T17:00:25.578Z",
+    "url": "https://www.roblox.com/events/5329381032772895332",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Secret Friday: 3X Secret chance di alam liar",
+     "en": "Secret Friday: 3X Secret chance in the wild"
+    },
+    "isi": {
+     "id": "Selama Secret Friday, Secret horses muncul 3 kali lebih sering di alam liar.",
+     "en": "During Secret Friday, Secret horses show up 3 times as often in the wild."
+    }
+   },
+   {
     "id": "1584513488540940768",
     "waktu": "2026-12-21T10:10:54.505Z",
     "url": "https://www.roblox.com/events/3924289417352708697",
@@ -7657,7 +7689,6 @@
   "1583903211503478064": "001c85ac65d5",
   "1582789496897257111": "26171945a9ce",
   "1583574822897526680": "cb948cfe5997",
-  "1582517624363993516": "852d9c221770",
   "1583891904553193175": "ba77abcac098",
   "1582547844311687433": "befa7e349a23",
   "1583884195770833190": "9c765ca2ff10",
@@ -8562,7 +8593,10 @@
   "1585760820237963368": "13d3f8238ebd",
   "1585756509168990440": "23c9b7441299",
   "1585756605197932994": "4fb656f76e29",
-  "1585764247185569015": "59411a88f941"
+  "1585764247185569015": "59411a88f941",
+  "1585779128567908508": "1431be610187",
+  "1585767881114503423": "2e9d5c704562",
+  "1585703710687116340": "08d9ee498080"
  },
  "ditahan": []
 }

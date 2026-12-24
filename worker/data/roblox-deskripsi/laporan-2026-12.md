@@ -5055,3 +5055,86 @@ Versi 2026-12-24 21:01 UTC · berubah +4/−4 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak memuat kode redeem.
 
+## 2026-12-24 22:06 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 13 kode · 7 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **PVP** · Mechs vs Kaiju's Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PVPARENA** · Mechs vs Kaiju's Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **KNOCKOUT** · Mechs vs Kaiju's Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHAMPION** · Mechs vs Kaiju's Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BIGUPDATE** · Mechs vs Kaiju's Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SNOWDAY** · Unread — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CASECLOSED** · Unread — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### absorb-an-animals · 0 pemain
+Versi 2026-12-24 22:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut 'redeem codes' secara umum tanpa kode yang ditulis.
+
+### Mechs vs Kaiju's Ragdoll · 0 pemain · [deskripsi](https://www.roblox.com/games/137036044759831/)
+Versi 2026-12-24 22:01 UTC · berubah +15/−11 baris
+  + `THE BIG UPDATE - PVP ARENA IS HERE!`
+  + `CHRISTMAS EVENT until January 9th!`
+  + `PVP, PVPARENA, KNOCKOUT, CHAMPION, BIGUPDATE`
+  + `CHRISTMAS CODES:`
+  + `Pilot a giant ragdoll mech and fight monster waves with real physics. Punch, grab, throw and smash kaiju through buildings.`
+  + `- PVP ARENA: 1v1, 2v2 or free for all with up to 6 mechs`
+  + `- BOTS: practice on EASY, NORMAL or HARD`
+  + `- PVP BADGES and a championship belt`
+  + `- CUSTOMIZE MECH: spray paint your PvP mech`
+  + `- NEW CITY: look inside the buildings and knock them down`
+  + `- SQUADS of up to 5`
+  + `- LEADERBOARDS: today, weekly, monthly and all time`
+  − `CHRISTMAS EVENT - LIVE NOW until January 9th!`
+  − `Pilot a giant ragdoll mech and fight monster waves with real physics. Punch, grab, rip and smash kaiju through buildings.`
+  − `- CHRISTMAS EVENT: get 200 kills to join!`
+  − `- MYSTERY PRESENTS: Santa, Candy Cane, Gingerbread, Frostbite mechs and more`
+  − `- KRAMPUS MECH: limited! Buy him or earn him with festive scrap`
+  − `- RAVAGER BOSS: way stronger - bring your best mech`
+  − `- ABOMINABLE SNOWMAN boss + reindeer bats (find Rudolph for 1.5x scrap!)`
+  − `- BLACK ALPHA BUFF: turbine flames, tesla fists, heavy armour`
+  − `- Christmas lights all over the jungle`
+  − `- Veterans: 10 min of 2x festive scrap for every 100 waves you've beaten`
+  − `- Phone players: move and resize your controls in Settings`
+Kode:
+- BARU · **PVP** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **PVPARENA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **KNOCKOUT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CHAMPION** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BIGUPDATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYMECHMAS** — ada di ARSIP (expired) di sumber → tidak tampil
+- **CHRISTMAS** — ada di ARSIP (expired) di sumber → tidak tampil
+- **HOHOHO** — ada di ARSIP (expired) di sumber → tidak tampil
+- **SNOWMAN** — ada di ARSIP (expired) di sumber → tidak tampil
+- **CANDYCANE** — ada di ARSIP (expired) di sumber → tidak tampil
+- **KRAMPUS** — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: Daftar kode di bawah 'NEW CODES' dan 'CHRISTMAS CODES' diambil; tidak ada hadiah yang disebut per kode.
+
+### meme-defense · 0 pemain
+Versi 2026-12-24 22:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut 'Codes & Rewards' di komunitas tanpa kode yang ditulis.
+
+### Unread · 1917 pemain · [deskripsi](https://www.roblox.com/games/101359896195601/)
+Versi 2026-12-24 22:01 UTC · berubah +3/−16 baris
+  + `❄️ WINTER UPDATE ❄️`
+  + `40 New Cases`
+  + `CODE: SNOWDAY & CASECLOSED [MORE IN COMMUNITY CHANNEL]`
+  − `New`
+  − `Detective Crew: a monthly membership that includes:`
+  − `2 free hints every day`
+  − `1 free reopen a day for a sealed case`
+  − `and more!`
+  − `Roblox Plus perks:`
+  − `Free video hints: once you've used your daily free hint, you can watch a short video for up to 2 more hints a day.`
+  − `Fixes`
+  − `Fixed progress in the newest cases not saving.`
+  − `Fixed the leaderboard.`
+  − `Fixed Delia's badge number.`
+  − `Fixed Blackwood's accusation screen.`
+Kode:
+- BARU · **SNOWDAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CASECLOSED** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Dua kode dari baris 'CODE:' diambil; tidak ada hadiah yang disebut.
+

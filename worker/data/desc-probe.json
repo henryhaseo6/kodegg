@@ -10377,7 +10377,7 @@
   "video": {
    "tulis": "video",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-24",
    "awal": true
   },
   "evidence": {
@@ -32277,7 +32277,7 @@
   "buff": {
    "tulis": "Buff",
    "pertama": 1796918798962,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-24"
   },
   "gymxmas": {
    "tulis": "GYMXMAS",
@@ -46639,7 +46639,7 @@
   "video": {
    "tulis": "video",
    "pertama": 1793534743999,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-24"
   },
   "sponsored": {
    "tulis": "sponsored",
@@ -69667,7 +69667,7 @@
   "buff": {
    "tulis": "Buff",
    "pertama": 1790453146488,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-24"
   },
   "preview": {
    "tulis": "Preview",
@@ -74872,7 +74872,7 @@
   "short": {
    "tulis": "short",
    "pertama": 1787749436290,
-   "terakhir": "2026-12-23"
+   "terakhir": "2026-12-24"
   },
   "cycle": {
    "tulis": "cycle",
@@ -83715,7 +83715,7 @@
   "flames": {
    "tulis": "Flames",
    "pertama": 1790262304818,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-24"
   },
   "divergent": {
    "tulis": "Divergent",
@@ -89028,7 +89028,7 @@
   "buff": {
    "tulis": "buff",
    "pertama": 1791824739985,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-24"
   },
   "tweak": {
    "tulis": "tweak",
@@ -102263,7 +102263,7 @@
   "flames": {
    "tulis": "flames",
    "pertama": 1794582322854,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-24"
   },
   "gaining": {
    "tulis": "gaining",
@@ -102818,7 +102818,7 @@
   "flames": {
    "tulis": "flames",
    "pertama": 1794675930823,
-   "terakhir": "2026-12-11"
+   "terakhir": "2026-12-24"
   },
   "genes": {
    "tulis": "genes",
@@ -105712,6 +105712,36 @@
    "tulis": "Gingerbread",
    "pertama": 1797015985375,
    "terakhir": "2026-12-18"
+  },
+  "pvparena": {
+   "tulis": "PVPARENA",
+   "pertama": 1798149975839,
+   "terakhir": "2026-12-24"
+  },
+  "bigupdate": {
+   "tulis": "BIGUPDATE",
+   "pertama": 1798149975839,
+   "terakhir": "2026-12-24"
+  },
+  "championship": {
+   "tulis": "championship",
+   "pertama": 1798149975839,
+   "terakhir": "2026-12-24"
+  },
+  "belt": {
+   "tulis": "belt",
+   "pertama": 1798149975839,
+   "terakhir": "2026-12-24"
+  },
+  "spray": {
+   "tulis": "spray",
+   "pertama": 1798149975839,
+   "terakhir": "2026-12-24"
+  },
+  "monthly": {
+   "tulis": "monthly",
+   "pertama": 1798149975839,
+   "terakhir": "2026-12-24"
   }
  },
  "flat-the-mountain": {
@@ -107276,7 +107306,7 @@
   "short": {
    "tulis": "short",
    "pertama": 1795190739954,
-   "terakhir": "2026-12-23"
+   "terakhir": "2026-12-24"
   },
   "hiding": {
    "tulis": "hiding",
@@ -111604,7 +111634,7 @@
   "video": {
    "tulis": "video",
    "pertama": 1797602815477,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-24"
   },
   "bug-reports": {
    "tulis": "bug-reports",
@@ -112209,6 +112239,16 @@
   "convicted": {
    "tulis": "Convicted",
    "pertama": 1797818703680,
+   "terakhir": "2026-12-24"
+  },
+  "snowday": {
+   "tulis": "SNOWDAY",
+   "pertama": 1798149975839,
+   "terakhir": "2026-12-24"
+  },
+  "caseclosed": {
+   "tulis": "CASECLOSED",
+   "pertama": 1798149975839,
    "terakhir": "2026-12-24"
   }
  },
@@ -116174,6 +116214,11 @@
   "unranked": {
    "tulis": "Unranked",
    "pertama": 1798000018415,
+   "terakhir": "2026-12-24"
+  },
+  "short": {
+   "tulis": "short",
+   "pertama": 1798149975839,
    "terakhir": "2026-12-24"
   }
  },
