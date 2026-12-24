@@ -40,7 +40,7 @@ import { kodeMirip, kunciKode } from "./src/deskripsi-kode.mjs";
 import { rekamProbe, ringkasProbe } from "./src/lastmod-probe.mjs";
 import { fetchRoCodesIndex, genreDariRoblox } from "./src/roblox-discover.mjs";
 import { crossCheckActive, situsMasihDibaca } from "./src/sources/roblox-crosscheck.mjs";
-import { calonEditorial, kodeEditorialAktif } from "./src/kode-editorial.mjs";
+import { calonEditorial, hadiahEditorial, kodeEditorialAktif } from "./src/kode-editorial.mjs";
 import { calonRamai, kodeDeskripsi, menyebutKode, RAMAI_PER_RUN } from "./src/calon-ramai.mjs";
 import { artikelBeebom } from "./src/sources/beebom.mjs";
 import { kodeDiscord } from "./src/sources/discord-resmi.mjs";
@@ -1176,7 +1176,8 @@ async function main() {
       const primer = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
       const e = kodeEditorialAktif({ calon: (edSaja ? calonEditorial(ketat, [], { utama: "Beebom" }) : calonEditorial(ketat, [...primer, ...(arsipKode[id] ?? [])])), primer, arsip: arsipKode[id] })
         .map(({ code, reward, sources, sourceUrls }) => ({ code, reward, sources, sourceUrls }));
-      xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired], ...(e.length ? { e } : {}) };
+      const h = hadiahEditorial(ketat, primer, [...active, ...archive].filter((c) => !isGeneric(c.reward)).map((c) => c.code));
+      xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired], ...(e.length ? { e } : {}), ...(Object.keys(h).length ? { h } : {}) };
     } else {
       // Tak dicek run ini → pakai hasil terakhir selama masih berlaku.
       const lama = prevGamesMap[id]?.xHasil;
@@ -1221,6 +1222,8 @@ async function main() {
       active.push(c);
     }
     if (edSaja && !active.length && !resmi.length && !ramaiLama) return { id, ok: false }; // belum ada satu pun kode yang layak
+    // Sumber utama tak merinci hadiahnya → pakai rincian artikel editorial yang sudah dibaca (hadiahEditorial).
+    if (xHasil?.h) for (const c of active) if (isGeneric(c.reward)) c.reward = xHasil.h[kunciKode(c.code)] ?? c.reward;
 
     // universeId: RoCodes → placeId Den (resolve) → discovery. Normalisasi ke
     // Number (sumber kadang string) → dedup & fetchPlayers konsisten.

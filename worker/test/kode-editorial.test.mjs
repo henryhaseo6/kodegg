@@ -175,7 +175,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
     "https://beebom.com/salah-orang-codes/": beebom([["SALAH1", "x"]]),
     "https://rocodes.gg/sitemap-codes.xml": "<url><loc>https://rocodes.gg/codes/contoh</loc><lastmod>2026-12-01</lastmod></url>",
     "https://rocodes.gg/codes/contoh": rocodes("Contoh", 77, 7, [["LAMA1", null], ["LAMA2", null]]),
-    "https://beebom.com/contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["SATUSITUS", "x"], ["RAGU1", "x"]]),
+    "https://beebom.com/contoh-codes/": beebom([["LAMA1", "3 Gems, 5x Luck"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["SATUSITUS", "x"], ["RAGU1", "x"]]),
     "https://techwiser.com/roblox-contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"]], ["RAGU1"]),
     "https://www.pockettactics.com/contoh/codes": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["RAGU1", "x"]]),
   };
@@ -207,6 +207,8 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   // Aturan 2 situs untuk game biasa: yang mengenal gamenya, tanpa bantahan situs mana pun.
   assert.deepEqual(Object.keys(r.contoh), ["LAMA1", "LAMA2", "DUASITUS"]);
   assert.deepEqual([r.contoh.DUASITUS.check, r.contoh.DUASITUS.editorial, r.contoh.LAMA1.check], [true, true, undefined]);
+  // Hadiah yang tak dirinci RoCodes diisi dari artikel yang sudah dibaca; yang artikelnya pun tak merinci tetap kosong.
+  assert.deepEqual([r.contoh.LAMA1.reward, r.contoh.LAMA2.reward ?? null], ["3 Gems, 5x Luck", null]);
   const awal = r.aktif.SHINOBI;
 
   // 2. AI sudah membaca deskripsinya: kode yang developer tulis bebas CEK DULU. Halaman Beebom yang tak berubah tak ditarik lagi.
