@@ -11,6 +11,7 @@
 // seperti biasa, jadi gangguan API tak pernah menahan kode.
 // Diukur 20 Des 2026 di 833 pengumuman lama yang menyebut kode: aturan melewatkan ±2% dan salah
 // menganggap kode 13 kata ("CODES UPDATED: SOON!").
+import { katanya, tanpaBoostAcara } from "./boost-acara.mjs";
 import { KANAL_KODE, menyebutKode, tanggalBerlaku } from "./discord-kode.mjs";
 import { gameKodeTeks, modeKanal } from "./discord-mode.mjs";
 import { modeGame } from "./discord-sumber.mjs";
@@ -29,7 +30,7 @@ Keluaran: { "hasil": [...] } dengan tepat satu entri untuk setiap masukan, "id" 
 Kode redeem adalah teks yang diketik pemain di dalam game untuk mendapat hadiah, misalnya "WINTER26", "FreeSpins", atau "THANK YOU". Kodenya bisa berupa kata biasa, huruf kecil, atau memuat spasi dan tanda seru, selama pengumumannya menyebutnya sebagai kode atau menaruhnya di daftar kode.
 
 - "kode": semua kode yang diumumkan dan masih bisa dipakai menurut pengumuman itu. Salin PERSIS seperti tertulis: huruf besar-kecil, spasi, garis bawah, dan tanda serunya kalau memang bagian dari kodenya. Tanda kutip, backtick, tanda bintang, titik, dan koma di sekelilingnya bukan bagian dari kode.
-- "hadiah" pada tiap kode: hadiah milik kode ITU saja, disalin dengan kata-kata pengumumannya, tanpa tanda format dan emoji. Beberapa hadiah dipisah " + ". Kalau satu kalimat menyebut hadiah yang sama untuk semua kode, isi di setiap kodenya. Yang bukan hadiah jangan ikut: kode lain, masa berlaku, tanggal, syarat (level, like, join grup), cara menukar, dan ajakan. Isi null kalau hadiahnya tidak disebut, cuma "rewards", "gift", "surprise", dan sejenisnya, atau pengumumannya tidak berbahasa Inggris atau Indonesia. Jangan pernah menerjemahkan atau mengira-ngira.
+- "hadiah" pada tiap kode: hadiah milik kode ITU saja, disalin dengan kata-kata pengumumannya, tanpa tanda format dan emoji. Beberapa hadiah dipisah " + ". Kalau satu kalimat menyebut hadiah yang sama untuk semua kode, isi di setiap kodenya. Yang bukan hadiah jangan ikut: kode lain, masa berlaku, tanggal, syarat (level, like, join grup), cara menukar, dan ajakan. Boost atau event yang sudah dinyalakan developer untuk seluruh game ("we've activated a 250% currency boost", "2x Luck is now live") juga bukan hadiah kode, walau kodenya ditulis tepat di bawahnya; boost baru jadi hadiah kalau pengumumannya bilang kodenya yang memberi ("Use code X for a 2x Luck Boost"). Isi null kalau hadiahnya tidak disebut, cuma "rewards", "gift", "surprise", dan sejenisnya, atau pengumumannya tidak berbahasa Inggris atau Indonesia. Jangan pernah menerjemahkan atau mengira-ngira.
 - "mati": kode yang dinyatakan sudah kedaluwarsa, habis, atau dicoret, termasuk yang ada di bawah judul seperti "Expired Codes".
 - "ragu": teks yang mungkin kode, tapi pengumumannya tidak cukup jelas.
 
@@ -61,7 +62,6 @@ export function tertulis(teks, kode) {
   return pola.test(s) || pola.test(s.replace(/__|\*\*|~~|`/g, " ")); // "__HELLSPAWN__": garis bawahnya tanda format
 }
 
-const katanya = (s) => String(s ?? "").replace(/<a?:\w+:\d+>|:\w{2,40}:/g, " ").replace(/[*_~`|]+/g, " ").toLowerCase().match(/[\p{L}\p{N}\p{M}]+(?:[.,'’][\p{L}\p{N}]+)*|[$%€£¥]/gu) ?? [];
 // Hadiah cuma ditampilkan dalam bahasa situs (ID/EN); aksara lain berarti disalin dari pengumuman bahasa lain.
 const AKSARA_LAIN = /[\p{Script=Thai}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}]/u;
 /**
@@ -71,14 +71,15 @@ const AKSARA_LAIN = /[\p{Script=Thai}\p{Script=Han}\p{Script=Hiragana}\p{Script=
 export const hadiahBernama = (h) => String(h ?? "").split(/\s*\+\s+|\s+\+\s*/).every((b) => /\p{Sc}\s*\d/u.test(b) || /\p{L}{2,}/u.test(b.replace(/(?<![\p{L}\p{N}])[x×]?\d[\d.,]*(?:mil|[kmbx×])?(?![\p{L}\p{N}])/giu, " ")));
 /**
  * Hadiah bacaan AI yang sudah dirapikan, atau null kalau tak bisa dibuktikan: tiap bagiannya (dipisah " + ")
- * harus tertulis berurutan di pengumumannya, dan kode lain tak boleh ikut di dalamnya. Murni.
+ * harus tertulis berurutan di pengumumannya, dan kode lain tak boleh ikut di dalamnya. Boost seluruh game
+ * yang sudah aktif bukan hadiah `kode` (boost-acara.mjs). Murni.
  */
-export function hadiahSah(teks, hadiah, kodeLain = []) {
+export function hadiahSah(teks, hadiah, kodeLain = [], kode = "") {
   const h = String(hadiah ?? "").replace(/<a?:\w+:\d+>/g, " ").replace(/[*_~`|]+/g, " ").replace(/\s+/g, " ").replace(/^[\s\-–—:•+]+|[\s!.,;:•+]+$/g, "").trim();
   if (h.length < 2 || h.length > 240 || AKSARA_LAIN.test(h) || !hadiahBernama(h)) return null;
   const isi = ` ${katanya(teks).join(" ")} `, kata = ` ${katanya(h).join(" ")} `;
   if (kodeLain.some((k) => k && kata.includes(` ${katanya(k).join(" ")} `))) return null;
-  return h.split(/\s*\+\s+|\s+\+\s*/).every((b) => { const k = katanya(b); return k.length > 0 && isi.includes(` ${k.join(" ")} `); }) ? h : null;
+  return h.split(/\s*\+\s+|\s+\+\s*/).every((b) => { const k = katanya(b); return k.length > 0 && isi.includes(` ${k.join(" ")} `); }) ? tanpaBoostAcara(teks, h, kode) : null;
 }
 
 /** Perlu dibaca AI? Pengumuman baru yang menyebut kode, terbaca berisi kode, atau datang dari kotak-masuk. Murni. */
@@ -118,7 +119,7 @@ export async function bacaKodeAi(client, calon, { model, effort = "medium", now 
       if (!y) continue;
       const bersih = (L) => [...new Map((L ?? []).filter((k) => tertulis(x.teks, k)).map((k) => [kunci(k), String(k).trim()])).values()].slice(0, 60);
       const L = (Array.isArray(y.kode) ? y.kode : []).filter((k) => k?.kode), kode = bersih(L.map((k) => k.kode)), hadiah = {};
-      for (const k of L) if (kode.some((z) => kunci(z) === kunci(k.kode))) { const h = hadiahSah(x.teks, k.hadiah, kode.filter((z) => kunci(z) !== kunci(k.kode))); if (h) hadiah[kunci(k.kode)] ??= h; }
+      for (const k of L) if (kode.some((z) => kunci(z) === kunci(k.kode))) { const h = hadiahSah(x.teks, k.hadiah, kode.filter((z) => kunci(z) !== kunci(k.kode)), k.kode); if (h) hadiah[kunci(k.kode)] ??= h; }
       r.hasil[x.id] = { sidik: x.sidik, versi: VERSI_KODE_AI, waktu: now, kode, hadiah, mati: bersih(y.mati), ragu: bersih(y.ragu) };
     }
   };
@@ -140,7 +141,7 @@ Nilai "putusan":
 Pengumumannya datang dari server resmi developer. Bentuk daftar kode yang lazim seperti '"NAMA" | Level 40', 'NAMA = 500 Gems', 'NAMA: 350 Money', atau "use code NAMA" sudah cukup untuk "kode", walau kata "code" tidak ditulis di baris itu dan namanya kata biasa atau memuat tanda baca.
 
 "alasan": satu kalimat pendek berbahasa Indonesia yang menyebut bukti dari pengumumannya.
-"hadiah": hanya untuk "kode": hadiah milik kode itu saja, disalin dengan kata-kata pengumumannya tanpa tanda format dan emoji, beberapa hadiah dipisah " + ". Null kalau tidak disebut, atau pengumumannya tidak berbahasa Inggris atau Indonesia.`;
+"hadiah": hanya untuk "kode": hadiah milik kode itu saja, disalin dengan kata-kata pengumumannya tanpa tanda format dan emoji, beberapa hadiah dipisah " + ". Boost atau event yang sudah dinyalakan developer untuk seluruh game bukan hadiah kode. Null kalau tidak disebut, atau pengumumannya tidak berbahasa Inggris atau Indonesia.`;
 
 export const SKEMA_TINJAU = {
   type: "object",
@@ -182,7 +183,7 @@ export async function tinjauKode(client, kasus, { model, effort = "medium" } = {
         const k = kunci(u.teks);
         (r.tinjau[x.id] ??= {})[k] = u.putusan;
         (r.alasan[x.id] ??= {})[k] = String(u.alasan ?? "").slice(0, 200);
-        const s = u.putusan === "kode" ? hadiahSah(x.teks, u.hadiah, x.dipertanyakan.filter((z) => kunci(z) !== k)) : null;
+        const s = u.putusan === "kode" ? hadiahSah(x.teks, u.hadiah, x.dipertanyakan.filter((z) => kunci(z) !== k), u.teks) : null;
         if (s) (r.hadiah[x.id] ??= {})[k] = s;
       }
     }
@@ -204,7 +205,7 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   // Hadiah: bacaan AI yang dipakai, juga saat AI bilang tak disebut. Diukur 22 Des 2026 di 253 pengumuman:
   // AI 171 dari 191 hadiah persis (sisanya hampir semua beda tanda baca), aturan 78, dan saat AI
   // mengosongkan, isian aturan tak pernah benar ("24H Admin Abuse Code", "celebrate with us").
-  const hadiahAi = (k) => { const h = ai.hadiah[kunci(k)]; return h && hadiahBernama(h) ? h : null; }; // diperiksa lagi: hasil lama yang tersimpan ditempelkan tiap jam
+  const hadiahAi = (k) => { const h = ai.hadiah[kunci(k)]; return h && hadiahBernama(h) ? tanpaBoostAcara(teks, h, k) : null; }; // diperiksa lagi: hasil lama yang tersimpan ditempelkan tiap jam
   const berhadiah = (k) => (!ai.hadiah || k.dariGambar || (!A.has(kunci(k.code)) && !(kunci(k.code) in ai.hadiah)) ? k : { ...k, reward: hadiahAi(k.code) });
   // Kode yang tak dikenal aturan: masa berlakunya dibaca dari teksnya, sama seperti entri manual.
   const dariAi = (k) => berhadiah({ code: k, reward: null, endsAt: teks === null ? null : tanggalBerlaku(teks, p.waktu, p.channelAsal ?? p.server ?? "", [k]) });

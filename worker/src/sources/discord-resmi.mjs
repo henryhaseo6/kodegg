@@ -18,6 +18,7 @@
 // (games.mjs codeSource "discord"), lihat fetchDiscordResmi.
 import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
+import { tanpaBoostAcara } from "../boost-acara.mjs";
 import { pesanManual } from "../pengumuman-manual.mjs";
 import { keluargaGame, modeGame } from "../discord-sumber.mjs";
 import { modeKurung, tanpaLabelMode } from "../discord-mode.mjs";
@@ -68,6 +69,12 @@ export function hadiahBerlevel(k, teks) {
   const m = i < 0 ? null : /\b(?:level|lvl) req(?:uirement|uired)?\s*:?\s*\d+/i.exec(baris.slice(i + k.code.length));
   return m ? `${reward}. ${m[0]}` : reward;
 }
+
+/**
+ * Hadiah satu kode feed. Catatan yang sudah lewat masa baca ulang (3 hari) tak diperbaiki lagi di berkasnya,
+ * jadi boost seluruh game yang terlanjur tercatat sebagai hadiah dibuang di sini. Entri manual sudah dibaca manusia.
+ */
+const hadiahKode = (k, p) => (p.manual ? k.reward ?? null : tanpaBoostAcara(p.cuplikan, k.reward ?? null, k.code));
 
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
@@ -125,7 +132,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       const g = k.game ?? p.game;
       const keluarga = keluargaGame(g);
       const item = {
-        game: g, code: k.code, reward: hadiahBerlevel(k, p.cuplikan), endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
+        game: g, code: k.code, reward: hadiahBerlevel({ ...k, reward: hadiahKode(k, p) }, p.cuplikan), endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
         ...(k.dariGambar ? { dariGambar: true } : {}),
         ...(k.permanen ? { permanen: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
@@ -202,9 +209,9 @@ export function pengumumanPertama(feed, { platform, manual = pesanManual() } = {
   for (const p of pesan.sort((a, b) => Date.parse(a.waktu) - Date.parse(b.waktu))) {
     for (const k of p.kode ?? []) {
       const key = `${k.game ?? p.game}:${String(k.code).toLowerCase()}`, lama = out.get(key);
-      if (!lama) out.set(key, { date: new Date(p.waktu).toISOString(), reward: k.reward ?? null, endsAt: k.endsAt ?? null });
+      if (!lama) out.set(key, { date: new Date(p.waktu).toISOString(), reward: hadiahKode(k, p), endsAt: k.endsAt ?? null });
       else {
-        lama.reward ??= k.reward ?? null;
+        lama.reward ??= hadiahKode(k, p);
         if ((Date.parse(k.endsAt ?? "") || 0) > (Date.parse(lama.endsAt ?? "") || 0)) lama.endsAt = k.endsAt;
       }
     }
