@@ -520,10 +520,13 @@ test("Wuthering Waves: kode cocok dengan Discord resminya, riwayat banner dan ba
     assert.ok(NAMA.includes(n) && b > a && (b - a) / 864e5 <= 42, n);
     assert.equal(kali === "1", Date.parse(pertama) === a, n);
   }
-  for (const x of c.karakter.tabel) for (const l of ["id", "en"]) for (const r of Array.isArray(x.data) ? x.data : x.data[l]) {
+  for (const x of [...c.tabel, ...c.karakter.tabel]) for (const l of ["id", "en"]) for (const r of Array.isArray(x.data) ? x.data : x.data[l]) {
     assert.equal(r.length, x.kolom[l].length, `${x.judul.en}: ${r[0]}`);
     assert.ok(r.every(Boolean), `${x.judul.en}: ${r[0]}`);
   }
+  // Panduan: tiap area Sierra Buffalo punya fotonya, dan tak ada foto yatim.
+  const area = c.tabel[0].data.id.map((r) => c.tabel[0].ikon.url(r[0]).split("/").at(-1)).sort();
+  assert.deepEqual(readdirSync(new URL("../public/assets/catatan/wuwa-wilayah/", import.meta.url)).sort(), area);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const u of semua) for (let i = 0; i < Math.max(u.rincian.id.length, u.rincian.en.length); i++) assert.equal(n(u.rincian.id[i]), n(u.rincian.en[i]), u.rincian.id[i]);
   // Potret: semua ada kecuali dua karakter kolaborasi berlisensi pihak ketiga. Gambar update: tak ada berkas yang hilang atau yatim.
