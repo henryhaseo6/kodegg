@@ -790,8 +790,9 @@ export const REDEEM = {
     // Dari tombol redeem di swordxstaff.boltray.com. Alamatnya memuat "202607", jadi bisa berganti: ambil lagi dari sana.
     web: "https://webcp01.boltray.com/zjcs/act/202607/exch/?lang=en",
     account: null,
-    req: { id: "Mailbox terbuka setelah menuntaskan stage pertama World (Originisle)", en: "Mailbox unlocks after clearing the first World (Originisle) stage" },
-    note: { id: "Kode case-sensitive — ketik persis. Hadiah di Mailbox (burung di rumah).", en: "Codes are case-sensitive — type exactly. Rewards in the Mailbox (bird at your house)." },
+    // Pengumuman kode resmi (24 Des 2026): iOS cuma lewat web, mail terbuka di Lv. 10, dan kode ini tak berlaku di server SEA.
+    req: { id: "Mail di dalam game terbuka di Lv. 10", en: "In-game mail unlocks at Lv. 10" },
+    note: { id: "Pemain iOS cuma bisa menukar lewat web. Kode ini untuk versi Amerika Utara dan Eropa (Player ID berawalan 7), bukan server SEA. Huruf besar dan kecil dibedakan.", en: "iOS players can only redeem on the web. These codes are for the North America and Europe version (Player IDs starting with 7), not the SEA server. Upper and lower case matter." },
     webSteps: {
       id: [
         "Buka halaman gift code resmi (tombolnya ada di halaman ini)",
@@ -808,14 +809,14 @@ export const REDEEM = {
     },
     ingame: {
       id: [
-        "Ketuk ikon kubus/Menu (kanan bawah)",
+        "Di Home, ketuk Main Menu (kanan bawah)",
         "Pilih User Center",
         "Pilih Gift Code",
         "Ketik kode persis seperti tertulis dan konfirmasi",
         "Ambil hadiah dari Mailbox (burung di rumah kamu)",
       ],
       en: [
-        "Tap the cube/Menu icon (bottom-right)",
+        "At Home, tap Main Menu (bottom-right corner)",
         "Select User Center",
         "Select Gift Code",
         "Type the code exactly as written and confirm",

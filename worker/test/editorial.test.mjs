@@ -149,6 +149,7 @@ test("teks hadiah: entity HTML dibuka, tanggal habis jadi endsAt, penanda (new!)
   const r = pisahTanggal(" - 1,500 Crystals, 500 Rainbow Cubes (expires January 15th) (new!)", kini);
   assert.equal(r.reward, "1,500 Crystals, 500 Rainbow Cubes");
   assert.equal(r.endsAt.slice(0, 10), "2027-01-15");
+  assert.equal(pisahTanggal("80 Dawnium [expires December 22", kini).reward, "80 Dawnium"); // kurung siku terpotong (Sword x Staff, Des 2026)
   assert.equal(pisahTanggal("10 Badge (expires December 7th)", kini).endsAt.slice(0, 10), "2026-12-07");
   // Tanpa tahun dan jauh ke depan: hampir pasti tanggal tahun ini yang lupa dihapus (TempleofSpace, mati 30 Maret 2026).
   assert.equal(pisahTanggal("Primogem &times;100 (expires March 30th)", kini).endsAt, undefined);

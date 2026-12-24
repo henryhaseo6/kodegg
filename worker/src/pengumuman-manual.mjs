@@ -52,6 +52,7 @@ import { RIWAYAT_WOS } from "./riwayat-wos.mjs";
 import { RIWAYAT_KINGSHOT } from "./riwayat-kingshot.mjs";
 import { RIWAYAT_WUWA } from "./riwayat-wuwa.mjs";
 import { RIWAYAT_E7 } from "./riwayat-e7.mjs";
+import { RIWAYAT_SXS } from "./riwayat-sxs.mjs";
 import { RIWAYAT_NIKKE } from "./riwayat-nikke.mjs";
 import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
@@ -719,27 +720,8 @@ export const PENGUMUMAN_MANUAL = [
       teks: "ของขวัญสำหรับสายนอนดึก ที่ยังนั่งตกปลากันอยู่ตอนนี้\nโค้ด: NOSLEEP\nมีแค่ 5,000 สิทธิ์ ใครมาก่อนได้ก่อน\nใช้ได้คนละ 1 ครั้ง · หมดเขต 11 ธ.ค. ตี 4",
       kode: [{ code: "NOSLEEP", reward: "auto-fishing ticket 2 h, Sea ×2 card 1 h, Land ×2 card 1 h" }] },
   ].map(({ id, ...e }) => ({ game: "native-southerner", platform: "roblox", server: "คนใต้เนทีฟ #🎁โค้ด-codes-kod", url: `https://discord.com/channels/1570993525959565333/1576843229330935899/${id}`, ...e })),
-  // Sword x Staff — #gift-code (screenshot pemilik situs 17 Des 2026). Kode
-  // mingguan; sumber utamanya (redeem-code-tracker) beku sejak 19 Nov, jadi
-  // GERALD (aktif s.d. 22 Des) dan FREYA tak pernah masuk data. SXSTENSURA
-  // (kolaborasi Tensura, 1 Des, tanpa masa berlaku) baru ditulis 18 Des atas
-  // permintaan pemilik situs, setelah game.guide mencatatnya aktif; tak dikabarkan
-  // sebagai kode baru (fetch-codes: pengumuman >7 hari).
-  {
-    game: "sxs", platform: "mobile", waktu: "2026-12-15T11:55:27Z", server: "Sword x Staff #🎁 | gift-code",
-    url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1582365471863345272",
-    teks: "Gift Code Rewards\nDear Adventurers,\n\nWe have prepared a special gift code for all players! Claim your rewards before the expiration time.\n\nGift Code:  GERALD\nValid Period: Until December 22, 00:00 (UTC-5)\n iOS users redeem codes click here",
-  },
-  {
-    game: "sxs", platform: "mobile", waktu: "2026-12-08T11:46:44Z", server: "Sword x Staff #🎁 | gift-code",
-    url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1579826563283816481",
-    teks: "Gift Code Rewards\nDear Adventurers,\n\nWe have prepared a special gift code for all players! Claim your rewards before the expiration time.\n\nGift Code:  FREYA\nValid Period: Until December 15, 00:00 (UTC-5)\n iOS users redeem codes click here",
-  },
-  {
-    game: "sxs", platform: "mobile", waktu: "2026-12-01T10:26:52Z", server: "Sword x Staff #🎁 | gift-code",
-    url: "https://discord.com/channels/1410146553573802088/1427172717718929458/1577269749593669672",
-    teks: "To celebrate the launch of the Sword × Staff x That Time I Got Reincarnated as a Slime Collab, we're dropping a sweet Gift Code for all our Adventurers!\n\n■ Gift Code: SXSTENSURA\n\n■ How to Redeem:\niOS: Redeem your Gift Code on our website: https://webcp01.boltray.com/zjcs/act/202607/exch/\nOther platforms: Log into the game and go to Home > Main Menu (bottom-right corner) > User Center > Gift Code.",
-  },
+  // Sword x Staff: seluruh #gift-code dan kode di #announcements (ekspor 24 Des 2026).
+  ...RIWAYAT_SXS,
   // ── ARSIP: kode Discord resmi yang SUDAH MATI dan belum pernah masuk data kita
   // (screenshot pemilik situs 17 Des 2026; permintaan: arsip jadi database lengkap).
   // `mati: true` = diketahui mati walau pengumumannya tak menyebut tanggal.

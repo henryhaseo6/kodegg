@@ -95,7 +95,7 @@ export function tanggalBerakhir(teks, now = Date.now()) {
 
 /**
  * "Primogem ×100, Hero's Wit ×5 (expires March 30th) (new!)" → { reward, endsAt? }. Tanggal tanpa tahun yang jatuhnya lebih
- * dari 75 hari ke depan diabaikan: hampir selalu itu tanggal TAHUN INI yang sudah lewat dan lupa dihapus. Murni.
+ * dari 75 hari ke depan diabaikan (kurungnya bisa siku dan bisa terpotong: "80 Dawnium [expires December 22"): hampir selalu itu tanggal TAHUN INI yang sudah lewat dan lupa dihapus. Murni.
  */
 export function pisahTanggal(mentah, now = Date.now()) {
   const teks = clean(mentah);
@@ -104,7 +104,7 @@ export function pisahTanggal(mentah, now = Date.now()) {
   const potong = /\b(?:expires?|valid until)\b/i.test(teks) ? teks.replace(/^.*?\b(expires?|valid until)\b/i, "") : null;
   let mati = angka ? new Date(Date.UTC(+angka[3], +angka[2] - 1, +angka[1], 23, 59)).toISOString() : potong ? tanggalBerakhir(potong, now) : null;
   if (mati && !angka && !/\b20\d\d\b/.test(potong) && Date.parse(mati) - now > 75 * 864e5) mati = null;
-  const rw = reward(teks.replace(/\((?:expires?|valid until)[^)]*\)/gi, "").replace(/\s+/g, " "));
+  const rw = reward(teks.replace(/[([](?:expires?|valid until)[^)\]]*[)\]]?/gi, "").replace(/\s+/g, " "));
   return { reward: rw || null, ...(mati ? { endsAt: mati } : {}) };
 }
 
