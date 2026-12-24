@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:02:32.530Z",
+ "updatedAt": "2026-12-24T13:11:56.866Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -429,7 +429,7 @@
   ],
   "anime-crusaders": [
    {
-    "id": "1585636955373445185",
+    "id": "1585643432045576371",
     "waktu": "2026-12-24T12:29:23.338Z",
     "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635501908430898",
     "jenis": "event",
@@ -437,12 +437,12 @@
      "MERRYCHRISTMASEVEAC"
     ],
     "judul": {
-     "id": "Boost currency 250%",
-     "en": "250% currency boost"
+     "id": "Currency Boost 250%",
+     "en": "Currency Boost 250%"
     },
     "isi": {
-     "id": "Boost currency 250% aktif khusus akhir pekan Natal dan disebut sebagai boost besar terakhir dari developer.",
-     "en": "A 250% currency boost is active only for the Christmas weekend, and the developer calls it the final major boost."
+     "id": "Currency boost 250% aktif hanya untuk akhir pekan, dan developer menyebut ini boost besar terakhir.",
+     "en": "A 250% currency boost is active for the weekend only, and the developers call it their final major boost."
     }
    },
    {
@@ -1366,7 +1366,7 @@
    {
     "id": "1585643421220218065",
     "waktu": "2026-12-24T13:00:51.449Z",
-    "url": "https://www.roblox.com/events/7840575794020745807",
+    "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1585642488406999141",
     "jenis": "event",
     "sampai": "2026-12-26",
     "judul": {
@@ -1374,19 +1374,19 @@
      "en": "Christmas Admin Abuse"
     },
     "isi": {
-     "id": "Ada 3 event Admin Abuse selama 3 hari berturut-turut: 24, 25, dan 26 Desember, dengan DOUBLE $P, insane mutations, dan Christmas gifts.",
-     "en": "There are 3 Admin Abuse events over 3 consecutive days: December 24, 25 and 26, with DOUBLE $P, insane mutations and Christmas gifts."
+     "id": "Ada 3 event Admin Abuse selama 3 hari berturut-turut: 24, 25, dan 26 Desember, dengan DOUBLE $P, insane mutations, dan Christmas gifts. Part 1 dimulai 24 Desember 2026 pukul 13:00 UTC dengan 2x P.",
+     "en": "There are 3 Admin Abuse events over 3 days in a row: 24, 25 and 26 December, with DOUBLE $P, insane mutations and Christmas gifts. Part 1 starts on 24 December 2026 at 13:00 UTC with 2x P."
     },
     "rincian": {
      "id": [
-      "Part 1: 24 Desember",
+      "Part 1: 24 Desember 2026, mulai pukul 13:00 UTC, dengan Admin Abuse dan 2x P",
       "Part 2: 25 Desember, bersamaan dengan update baru",
       "Part 3: 26 Desember"
      ],
      "en": [
-      "Part 1: December 24",
-      "Part 2: December 25, alongside a new update",
-      "Part 3: December 26"
+      "Part 1: 24 December 2026, starting at 13:00 UTC, with Admin Abuse and 2x P",
+      "Part 2: 25 December, together with the new update",
+      "Part 3: 26 December"
      ]
     }
    }
@@ -5837,6 +5837,21 @@
   ],
   "throw-an-egg-into-space": [
    {
+    "id": "1585642655856205946",
+    "waktu": "2026-12-24T12:57:34.665Z",
+    "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1585642595848032269",
+    "jenis": "jadwal",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Admin Abuse 24 Desember",
+     "en": "Admin Abuse on 24 December"
+    },
+    "isi": {
+     "id": "Admin abuse dimulai 24 Desember 2026 pukul 14:00 UTC.",
+     "en": "The admin abuse starts on 24 December 2026 at 14:00 UTC."
+    }
+   },
+   {
     "id": "1581339896030590922",
     "waktu": "2026-12-12T16:00:11.088Z",
     "url": "https://www.roblox.com/events/2101087139736453729",
@@ -7688,7 +7703,10 @@
   "1585643292837215739": "ba488d2dcacb",
   "1585643294656898277": "4d571e90d378",
   "1585643328849158517": "eb0f5d2225f5",
-  "1585643421220218065": "692e9a84ffc3"
+  "1585643421220218065": "692e9a84ffc3",
+  "1585642655856205946": "5f4f696a0952",
+  "1585642778870808647": "0b67fa5bcee1",
+  "1585643432045576371": "3ef483a0b8aa"
  },
  "ditahan": []
 }
