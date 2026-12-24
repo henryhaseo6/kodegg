@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:52:34.246Z",
+ "updatedAt": "2026-12-24T18:11:46.170Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3777,6 +3777,34 @@
    }
   ],
   "mlbb": [
+   {
+    "id": "1585719276927586384",
+    "waktu": "2026-12-24T18:00:10.115Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585718745324585030",
+    "jenis": "event",
+    "judul": {
+     "id": "Kolaborasi MLBB × SpongeBob SquarePants",
+     "en": "MLBB × SpongeBob SquarePants collab"
+    },
+    "isi": {
+     "id": "Item kolaborasi SpongeBob SquarePants kembali untuk waktu terbatas. 1X Draw pertama tiap hari dengan Diamonds diskon 50%, dan 10X Draw pertama diskon 30%.",
+     "en": "MLBB × SpongeBob SquarePants collab items are back for a limited time. The first 1X Draw each day using Diamonds is 50% off, and the first 10X Draw is 30% off."
+    },
+    "rincian": {
+     "id": [
+      "Draw: 1X Draw pertama tiap hari dengan Diamonds diskon 50%, 10X Draw pertama diskon 30%",
+      "Jaminan: 10 draw pertama menjamin satu dari permanent EXCLUSIVE ITEMS",
+      "Shell Coins: didapat dari event dan ditukar dengan item eksklusif kolaborasi",
+      "Wilayah: hanya tersedia di wilayah yang dapat kolaborasinya"
+     ],
+     "en": [
+      "Draw: the first 1X Draw each day using Diamonds is 50% off, and the first 10X Draw is 30% off",
+      "Guarantee: your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS",
+      "Shell Coins: earned in the event and exchanged for collab-exclusive items",
+      "Regions: only available in regions where the collab is live"
+     ]
+    }
+   },
    {
     "id": "1585707375770206218",
     "waktu": "2026-12-24T17:00:07.854Z",
@@ -8256,7 +8284,8 @@
   "1585714776187740312": "4c0170af4c36",
   "1585714676271030438": "a4dd2c42eb16",
   "1585714709146112142": "d6a4efe30f6c",
-  "1585715567904428092": "d6314ccc71c0"
+  "1585715567904428092": "d6314ccc71c0",
+  "1585719276927586384": "c493d9b1d13c"
  },
  "ditahan": []
 }
