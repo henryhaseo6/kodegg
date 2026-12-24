@@ -172,3 +172,21 @@ test("tanda rentang tetap rentang, tanda hubung sebagai tanda baca jadi koma", (
   const p = periksaEntri(E({ judul_id: "Rebirth 6–10", judul_en: "Rebirths 6–10", isi_id: "Rebirth 6–10 lebih mudah.", isi_en: "Rebirths 6–10 are easier.", rincian: [], sampai: "", istilah: [] }), "Rebirths 6–10 are easier now");
   assert.deepEqual([p.ok, p.isi?.judul.id, p.isi?.isi.en], [true, "Rebirth 6-10", "Rebirths 6-10 are easier."]);
 });
+
+test("angka ribuan di versi Indonesia memakai titik, desimal dan versi Inggrisnya tetap", async () => {
+  const { ribuanId } = await import("../src/update-resmi.mjs");
+  for (const [id, en, harap] of [
+    ["龍 (x250) di 4,000 spin", "龍 (x250) at 4,000 spins", "龍 (x250) di 4.000 spin"],
+    ["harga hingga $220,000, loadout", "priced up to $220,000, loadout", "harga hingga $220.000, loadout"],
+    ["total 1,250,000 dan 1,234.5 poin.", "1,250,000 in total and 1,234.5 points.", "total 1.250.000 dan 1.234,5 poin."],
+    ["cooldown 1,125 detik, peluang 0,004%", "a 1.125 second cooldown, 0.004% chance", "cooldown 1,125 detik, peluang 0,004%"],
+    ["sudah 10.000 coins, wave 5, 100 musuh", "10,000 coins, wave 5, 100 enemies", "sudah 10.000 coins, wave 5, 100 musuh"],
+  ]) assert.equal(ribuanId(id, en), harap);
+  const teks = "GRADES UPDATE\n- New pity step at 4,000 spins\n- 25,000 coins for every player";
+  const e = { jenis: "update", besar: false, judul_id: "GRADES UPDATE", judul_en: "GRADES UPDATE", isi_id: "Semua pemain mendapat 25,000 coins.", isi_en: "Every player gets 25,000 coins.",
+    rincian: [{ id: "Pity: tahap baru di 4,000 spins", en: "Pity: a new step at 4,000 spins" }], sampai: "", istilah: [] };
+  const c = periksaEntri(e, teks);
+  assert.equal(c.ok, true, c.alasan);
+  assert.deepEqual([c.isi.isi.id, c.isi.rincian.id[0]], ["Semua pemain mendapat 25.000 coins.", "Pity: tahap baru di 4.000 spins"]);
+  assert.deepEqual([c.isi.isi.en, c.isi.rincian.en[0]], [e.isi_en, e.rincian[0].en]);
+});
