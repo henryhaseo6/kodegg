@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:52:14.250Z",
+ "updatedAt": "2026-12-24T13:05:52.706Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -26,11 +26,11 @@
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585583139722629142",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1585487713388470366",
-  "1583710403215630387": "1585633210539442210",
+  "1583708059933614231": "1585643469064634481",
+  "1583710403215630387": "1585642655856205946",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585636996200665140",
+  "1584114733475438642": "1585642854783524986",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585622669364039747",
   "1584636479571886150": "1585533062534664276",
@@ -13678,23 +13678,13 @@
    "server": "Anime Crusaders X",
    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635501908430898",
    "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [
-    {
-     "code": "MERRYCHRISTMASEVEAC",
-     "reward": "250% currency boost",
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "MERRYCHRISTMASEVEAC",
-     "status": "baru"
-    }
-   ],
+   "kandidat": [],
    "cuplikan": "Merry Christmas to everyone to celebrate it, for this occasion we've activated a **250%** currency boost ONLY for this weekend do NOT miss it ( This will be our final major boost ) Use Code: `MERRYCHRISTMASEVEAC` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusa",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585636996200665140",
@@ -13709,7 +13699,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Happy macros be sure to spend time with your family and loved ones",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585638653382893743",
@@ -13740,6 +13731,87 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2136040438632968278 #GenshinImpact #Danica #Anastasya #Odette #Vodyanitsa Beneath the moon, graceful figures dance as the soft strains of song linger in the falling snow. The bells in the distance have yet to chime, but already the winte"
+  },
+  {
+   "id": "1585642655856205946",
+   "waktu": "2026-12-24T12:57:48.972000+00:00",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1585642595848032269",
+   "channelAsal": "Throw An Egg Into Space #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here It's time to get rich. Join up the admin abuse, starting <t:1798120800:R> - also thanks for 100K likes! <t:1798120800:t> https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space"
+  },
+  {
+   "id": "1585642778870808647",
+   "waktu": "2026-12-24T12:57:09.049Z",
+   "game": "chop-a-tree-and-grow-an-egg",
+   "platform": "roblox",
+   "server": "Chop a Tree and Grow an Egg",
+   "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1585642488406999141",
+   "channelAsal": "Chop a Tree and Grow an Egg #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ADMIN ABUSE & 2x P STARTING <t:1798117200:R>!! Don't miss out! @everyone",
+   "ai": true
+  },
+  {
+   "id": "1585642854783524986",
+   "waktu": "2026-12-24T12:57:34.665Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1585642595848032269",
+   "channelAsal": "Throw An Egg Into Space #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here It's time to get rich. Join up the admin abuse, starting <t:1798120800:R> - also thanks for 100K likes! <t:1798120800:t> https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space",
+   "dihapus": true
+  },
+  {
+   "id": "1585643432045576371",
+   "waktu": "2026-12-24T13:00:54.030000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635501908430898",
+   "channelAsal": "Anime Crusaders X #「📢」announcements",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMASEVEAC",
+     "reward": "250% currency boost",
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1583708059933614231",
+   "kandidat": [
+    {
+     "kode": "MERRYCHRISTMASEVEAC",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "Merry Christmas to everyone to celebrate it, for this occasion we've activated a **250%** currency boost ONLY for this weekend do NOT miss it ( This will be our final major boost ) Use Code: `MERRYCHRISTMASEVEAC` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusa",
+   "gambarSejak": "2026-12-24T13:05:52.673Z",
+   "ai": true
+  },
+  {
+   "id": "1585643469064634481",
+   "waktu": "2026-12-24T13:01:02.856000+00:00",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635558405971981",
+   "channelAsal": "Anime Crusaders X #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Happy macros be sure to spend time with your family and loved ones"
   }
  ]
 }
