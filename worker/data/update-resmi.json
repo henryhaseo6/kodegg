@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T08:07:42.900Z",
+ "updatedAt": "2026-12-24T08:11:43.274Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1512,6 +1512,21 @@
    }
   ],
   "dandy-s-world": [
+   {
+    "id": "1585569841538932872",
+    "waktu": "2026-12-23T20:06:32.771Z",
+    "url": "https://discord.com/channels/969934252844138496/969959236085899284/1585388161423511662",
+    "jenis": "update",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Christmas Week 3: Holly Jolly Obby dan serangan Stomp baru",
+     "en": "Christmas Week 3: Holly Jolly Obby and a new Stomp attack"
+    },
+    "isi": {
+     "id": "Holly Jolly Obby ada di Floor 5 The Labs, dan Experimental Twisted Bobette punya serangan Stomp. Bermain pada 24–27 Desember memberi hadiah lewat VeeMail; 5 skin dan 5 sticker baru hadir 25 Desember 2026 20:00 UTC.",
+     "en": "Holly Jolly Obby is on Floor 5 of The Labs, and Experimental Twisted Bobette has a Stomp attack. Playing on 24–27 December earns a gift via VeeMail; 5 new skins and 5 new stickers arrive 25 December 2026 20:00 UTC."
+    }
+   },
    {
     "id": "1585386579022112983",
     "waktu": "2026-12-23T20:00:15.497Z",
@@ -7346,7 +7361,8 @@
   "1585553174138191993": "3e7ca7529315",
   "1585567847689305170": "5d1301d3eeb4",
   "1585463369589164938": "93eb67a83a0c",
-  "1585462078696295547": "b47a813aba5f"
+  "1585462078696295547": "b47a813aba5f",
+  "1585569841538932872": "bdb06c049789"
  },
  "ditahan": []
 }
