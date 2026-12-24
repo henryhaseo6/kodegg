@@ -2,6 +2,7 @@
 // update-pembaruan Discord resminya (teks aslinya disalin pemilik situs 19 Des 2026) serta wiki resmi
 // ns.hagame.gg (punya halaman Indonesia & Inggris: istilahnya dipakai apa adanya).
 // 22 Des 2026: update 21 dan 22 Des dari Discord resminya, angka Rebirth dari halaman /wiki/rebirth/ (dibaca hari itu).
+// 25 Des 2026 (jam Thailand): update Natal; jeda Rebirth 7 sampai 10 dan syarat hari mainnya mengikuti pengumuman 00.49, bukan wiki yang masih 22 Des.
 // Jam Thailand = WIB (UTC+7). Gambar & peta milik developer tak diunggah.
 
 export default {
@@ -17,7 +18,7 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-24T05:18:00Z",
+  diperbarui: "2026-12-24T18:17:00Z",
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
@@ -29,14 +30,9 @@ export default {
       en: ["A new Golden Durian round until 26 December", "Pick your own durians, cut them at the Teak Hall, and aim for Sky Gold. You need 30 minutes of total play time first."],
     },
     {
-      sampai: "2026-12-24T11:00:00Z",
-      id: ["Lomba TikTok sampai 24 Desember, 18:00 WIB", "Unggah dua slide gambar dengan tagar #คนใต้เนทีฟ dan username Roblox-mu. Mulai 50 likes ada hadiah kotak mobil pikap, yang dikirim lewat surat di dalam game pada 25 Desember."],
-      en: ["TikTok contest until 24 December, 18:00 Thai time", "Post two image slides with the hashtag #คนใต้เนทีฟ and your Roblox username. From 50 likes you get pickup truck boxes, sent by in-game mail on 25 December."],
-    },
-    {
       sampai: "2026-12-25T17:00:00Z",
-      id: ["Kejutan Natal tepat tengah malam, 25 Desember", "Masuk ke game sebelum 24 Desember pukul 23.59 WIB. Developer cuma memberi petunjuk soal sosok di balik bayangan. Kotak Santa yang tersisa bisa dibuka sepanjang 25 Desember."],
-      en: ["A Christmas surprise at midnight, 25 December", "Join the game before 24 December, 23:59 Thai time. The only hint from the developer is someone in the shadows. Leftover Santa Boxes can be opened all day on 25 December."],
+      id: ["Hoki x3 sepanjang 25 Desember", "Dengan pass hoki jadi x5. Kotak segel es dan Kotak merah Santa, yang gratis 1 per pemain, baru bisa dibuka mulai 06:00 WIB. Rencananya tengah malam, tapi developer menemukan bug."],
+      en: ["x3 luck all day on 25 December", "It is x5 with the luck pass. The Ice-seal box and Santa's red box, free once per player, only open from 06:00 Thai time. They were planned for midnight, but the developer found a bug."],
     },
     {
       sampai: "2026-12-26T13:00:00Z",
@@ -45,8 +41,8 @@ export default {
     },
     {
       sampai: "2026-12-31T13:00:00Z",
-      id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Selesaikan 3 misi harian, lalu tukar kepingan saljunya dengan 2 Kotak Natal gratis di tab Tukar. Kotak lama bisa ditukar dengan kotak baru pada 25 Desember, dan tetap bisa dibuka setelah event-nya selesai."],
-      en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Finish 3 daily quests, then trade the snowflakes for 2 free Christmas Boxes in the Exchange tab. Old boxes can be swapped for new ones on 25 December, and you can still open them after the event ends."],
+      id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Selesaikan 3 misi harian, lalu tukar kepingan saljunya dengan 2 Kotak Natal gratis di tab Tukar. Saat pertama kali masuk mulai 25 Desember, kamu juga dapat 500 kepingan salju, cukup untuk 5 kotak. Kotak lama bisa ditukar dengan kotak baru pada 25 Desember, dan tetap bisa dibuka setelah event-nya selesai."],
+      en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Finish 3 daily quests, then trade the snowflakes for 2 free Christmas Boxes in the Exchange tab. The first time you join from 25 December, you also get 500 snowflakes, enough for 5 boxes. Old boxes can be swapped for new ones on 25 December, and you can still open them after the event ends."],
     },
   ],
   ejaan: [],
@@ -82,7 +78,7 @@ export default {
     },
     {
       judul: { id: "Syarat, biaya, dan bonus tiap Rebirth", en: "Rebirth requirements, fees and bonuses" },
-      ket: { id: "Bonusnya berlaku untuk hasil jual ikan, kepiting, sayur, buah, dan karet, dan tidak ditumpuk. Angkanya sesudah syarat Rebirth 6 sampai 10 dipermudah pada 22 Desember 2026. Dari", en: "The bonus applies to sales of fish, crabs, vegetables, fruit and rubber, and does not stack. These are the numbers after Rebirths 6 to 10 were made easier on 22 December 2026. From the" },
+      ket: { id: "Bonusnya berlaku untuk hasil jual ikan, kepiting, sayur, buah, dan karet, dan tidak ditumpuk. Rebirth 6 sampai 10 dipermudah pada 22 Desember 2026, lalu jedanya disamakan jadi 5 hari pada 25 Desember. Angka lainnya dari", en: "The bonus applies to sales of fish, crabs, vegetables, fruit and rubber, and does not stack. Rebirths 6 to 10 were made easier on 22 December 2026, and on 25 December their wait became 5 days each. The other numbers come from the" },
       tautan: { url: { id: "https://ns.hagame.gg/id/wiki/rebirth/", en: "https://ns.hagame.gg/en/wiki/rebirth/" }, id: "halaman Rebirth di wiki resminya", en: "Rebirth page on the official wiki" },
       baris: [
         { nama: { id: "Yang hilang", en: "What you lose" }, id: "Uangmu kembali ke ฿5,000 dan rakit ke Lv1. Joran, perangkap kepiting, ikan, dan barang yang belum dijual juga hilang, jadi jual dulu semuanya.", en: "Cash goes back to ฿5,000 and the raft to Lv1. Rods, crab traps, fish and unsold goods are lost too, so sell everything first." },
@@ -93,11 +89,11 @@ export default {
         { nama: "Rebirth 4", id: "Rakit Lv8, ฿540,000, dan jeda 24 jam. Lengkapi halaman laut dalam. Bonus jual 8%.", en: "Lv8 raft, ฿540,000 and a 24-hour wait. Complete the deep sea page. 8% sale bonus." },
         { nama: "Rebirth 5", id: "Rakit Lv9, ฿675,000, dan jeda 24 jam. Catat 5 jenis ikan emas. Bonus jual 10%, dan rakit Lv10 sudah seluas Lv15: 120 ikan dan 18 petak kebun.", en: "Lv9 raft, ฿675,000 and a 24-hour wait. Log 5 gold species. 10% sale bonus, and a Lv10 raft already has as much room as Lv15: 120 fish and 18 planting spots." },
         { nama: "Rebirth 6", id: "Rakit Lv10, ฿6,000,000, dan jeda 5 hari. Tangkap 2.000 ikan, termasuk 30 emas, 15 pelangi, dan 25 legenda ke atas. Bonus jual 13%.", en: "Lv10 raft, ฿6,000,000 and a 5-day wait. Catch 2,000 fish, with 30 gold, 15 rainbow and 25 legendary or higher. 13% sale bonus." },
-        { nama: "Rebirth 7", id: "Rakit Lv11, ฿10,000,000, dan jeda 7 hari. Tangkap 3.000 ikan, termasuk 30 emas, 25 pelangi, dan 35 legenda ke atas. Bonus jual 16%.", en: "Lv11 raft, ฿10,000,000 and a 7-day wait. Catch 3,000 fish, with 30 gold, 25 rainbow and 35 legendary or higher. 16% sale bonus." },
-        { nama: "Rebirth 8", id: "Rakit Lv12, ฿15,000,000, dan jeda 7 hari. Tangkap 4.000 ikan, termasuk 40 emas, 30 pelangi, dan 45 legenda ke atas. Bonus jual 19%.", en: "Lv12 raft, ฿15,000,000 and a 7-day wait. Catch 4,000 fish, with 40 gold, 30 rainbow and 45 legendary or higher. 19% sale bonus." },
-        { nama: "Rebirth 9", id: "Rakit Lv13, ฿20,000,000, dan jeda 7 hari. Tangkap 5.000 ikan, termasuk 50 emas, 40 pelangi, dan 55 legenda ke atas. Bonus jual 22%.", en: "Lv13 raft, ฿20,000,000 and a 7-day wait. Catch 5,000 fish, with 50 gold, 40 rainbow and 55 legendary or higher. 22% sale bonus." },
-        { nama: "Rebirth 10", id: "Rakit Lv14, ฿30,000,000, dan jeda 7 hari. Tangkap 6.000 ikan, termasuk 60 emas, 50 pelangi, dan 70 legenda ke atas. Bonus jual 25%, yang tertinggi sekarang.", en: "Lv14 raft, ฿30,000,000 and a 7-day wait. Catch 6,000 fish, with 60 gold, 50 rainbow and 70 legendary or higher. 25% sale bonus, the highest right now." },
-        { nama: { id: "Syarat lain di 6 sampai 10", en: "Also needed for 6 to 10" }, id: "Main 5 hari, minimal 45 menit per hari, ditambah panen, perangkap, ikan Pulau Lung Sin, dan buku perahu. Perahunya harus milikmu sendiri: pukat Lv3 sejak Rebirth 6 dan perahu cumi Lv4 sejak Rebirth 7. Tiket mancing otomatis ikut dihitung.", en: "Play on 5 days for at least 45 minutes each, plus harvests, traps, Lung Sin Island fish and the boat log. The boats must be your own: the Lv3 trawler from Rebirth 6 and the Lv4 squid boat from Rebirth 7. Auto-fishing tickets count." },
+        { nama: "Rebirth 7", id: "Rakit Lv11, ฿10,000,000, dan jeda 5 hari. Tangkap 3.000 ikan, termasuk 30 emas, 25 pelangi, dan 35 legenda ke atas. Bonus jual 16%.", en: "Lv11 raft, ฿10,000,000 and a 5-day wait. Catch 3,000 fish, with 30 gold, 25 rainbow and 35 legendary or higher. 16% sale bonus." },
+        { nama: "Rebirth 8", id: "Rakit Lv12, ฿15,000,000, dan jeda 5 hari. Tangkap 4.000 ikan, termasuk 40 emas, 30 pelangi, dan 45 legenda ke atas. Bonus jual 19%.", en: "Lv12 raft, ฿15,000,000 and a 5-day wait. Catch 4,000 fish, with 40 gold, 30 rainbow and 45 legendary or higher. 19% sale bonus." },
+        { nama: "Rebirth 9", id: "Rakit Lv13, ฿20,000,000, dan jeda 5 hari. Tangkap 5.000 ikan, termasuk 50 emas, 40 pelangi, dan 55 legenda ke atas. Bonus jual 22%.", en: "Lv13 raft, ฿20,000,000 and a 5-day wait. Catch 5,000 fish, with 50 gold, 40 rainbow and 55 legendary or higher. 22% sale bonus." },
+        { nama: "Rebirth 10", id: "Rakit Lv14, ฿30,000,000, dan jeda 5 hari. Tangkap 6.000 ikan, termasuk 60 emas, 50 pelangi, dan 70 legenda ke atas. Bonus jual 25%, yang tertinggi sekarang.", en: "Lv14 raft, ฿30,000,000 and a 5-day wait. Catch 6,000 fish, with 60 gold, 50 rainbow and 70 legendary or higher. 25% sale bonus, the highest right now." },
+        { nama: { id: "Syarat lain di 6 sampai 10", en: "Also needed for 6 to 10" }, id: "Panen, perangkap, ikan Pulau Lung Sin, dan buku perahu. Syarat main 5 hari sudah dihapus, dan jeda 5 harinya dihitung penuh dari rebirth terakhirmu. Perahunya harus milikmu sendiri: pukat Lv3 sejak Rebirth 6 dan perahu cumi Lv4 sejak Rebirth 7. Tiket mancing otomatis ikut dihitung.", en: "Harvests, traps, Lung Sin Island fish and the boat log. The rule to play on 5 days is gone, and the 5-day wait counts in full from your last rebirth. The boats must be your own: the Lv3 trawler from Rebirth 6 and the Lv4 squid boat from Rebirth 7. Auto-fishing tickets count." },
       ],
     },
     {
@@ -150,6 +146,19 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-24T17:49:16Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1585716003680288911",
+      id: ["Rebirth 6–10: jeda 5 hari untuk semua", "Syarat main 5 hari, 45 menit per hari, dihapus. Jeda Rebirth 6 sampai 10 sekarang sama, yaitu 5 hari penuh sejak rebirth terakhirmu. Syarat lainnya tetap."],
+      en: ["Rebirths 6–10: a 5-day wait for all", "The rule to play on 5 days, 45 minutes each, was removed. Rebirths 6 to 10 now all have the same wait, 5 full days from your last rebirth. The other requirements stay the same."] },
+    { waktu: "2026-12-24T17:47:22Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1585715526083153932", rincian: {
+        id: ["Kepingan salju: 500 saat pertama kali masuk mulai 25 Desember, dan 100 cukup untuk 1 Kotak Natal. Yang ada di game tepat tengah malam dapat tambahan 200 dan tiket mancing otomatis 3 jam", "Surat untuk semua pemain: 12 tiket mancing otomatis 1 jam, kartu Laut ×2, kartu Darat ×2, 10 kartu jaminan, serta kupon makan dan minum", "Hoki: x3 sepanjang 25 Desember, atau x5 dengan pass", "Kotak segel es dan Kotak merah Santa: dibuka mulai 25 Desember 06:00 WIB, mundur 6 jam karena bug", "Kotak Pak Daeng: toko baru di ujung pasar ikan. Ada 5 jenis kotak dekorasi rakit dan kotak papan nama rumah, dibeli dengan uang di dalam game. Semua peluangnya terlihat sebelum membeli", "Muatan kendaraan: Family Trike 2 peti ikan dan 6 ikan besar, truk tani 6 ikan besar, pikap Natal 4 peti ikan dan 10 ikan besar", "Rebirth 6 sampai 10: latar, title, dan gaya melempar pancing baru", "Dekorasi rakit: motif dinding, lantai, dan tirai, 10 barang baru untuk tepi rakit, dan tepi keramba juga bisa dihias", "Lainnya: pikul 2 ikan besar sekaligus, potong sashimi sendiri, minigame borgol lebih mudah, dan ikan di tangan serta kepiting di perangkap tidak hilang saat keluar dari game"],
+        en: ["Snowflakes: 500 the first time you join from 25 December, and 100 is enough for 1 Christmas Box. Players in the game right at midnight got 200 more and a 3-hour auto-fishing ticket", "Mail for every player: 12 auto-fishing tickets of 1 hour, a Sea ×2 card, a Land ×2 card, 10 bail cards, and meal and drink coupons", "Luck: x3 all day on 25 December, or x5 with the pass", "Ice-seal box and Santa's red box: open from 25 December, 06:00 Thai time, 6 hours late because of a bug", "Uncle Daeng's Boxes: a new shop at the end of the fish market. It has 5 kinds of raft decor boxes and a house sign box, all for in-game money. Every chance is shown before you buy", "Vehicle loads: Family Trike 2 fish crates and 6 big fish, farm truck 6 big fish, Christmas pickup 4 fish crates and 10 big fish", "Rebirths 6 to 10: new scenes, titles and casting moves", "Raft decor: wall, floor and curtain patterns, 10 new items for the raft edge, and the cage edges can be decorated too", "Also: carry 2 big fish at once, slice sashimi yourself, an easier handcuff mini-game, and fish in your hands and crabs in traps no longer vanish when you leave the game"] },
+      id: ["Update 25 Desember: hadiah Natal dan Kotak Pak Daeng", "Ada kepingan salju, surat hadiah untuk semua pemain, dan hoki x3 seharian. Event Natalnya sendiri berjalan sampai 31 Desember, 20:00 WIB."],
+      en: ["25 December update: Christmas gifts and Uncle Daeng's Boxes", "It brings snowflakes, gifts by mail for every player and a day of x3 luck. The Christmas event itself runs until 31 December, 20:00 Thai time."] },
+    { waktu: "2026-12-24T09:05:21Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1585584155041996891", rincian: {
+        id: ["Cara pakai: berdiri di perahumu sendiri, pakai tiket mancing otomatis, lalu tekan Auto. Fitur ini sudah aktif dari awal", "Mematikan: ketuk kartu mancing otomatis di layar, lalu matikan \"Ember penuh → peti perahu\"", "Ember dan peti sama-sama penuh: Auto berhenti dan ada bunyi. Jual ikannya, lalu tekan Auto lagi"],
+        en: ["How to use it: stand on your own boat, use an auto-fishing ticket, then press Auto. It is already on", "Turning it off: tap the auto-fishing card on your screen, then switch off \"Bucket full → boat crate\"", "Bucket and crate both full: Auto stops and plays a sound. Sell your fish, then press Auto again"] },
+      id: ["Mancing otomatis lanjut saat ember penuh", "Ikan berikutnya langsung masuk ke peti di perahumu. Ini hanya berlaku di perahu sendiri."],
+      en: ["Auto-fishing keeps going with a full bucket", "Your next fish go straight into your boat's crate. It only works on your own boat."] },
     { waktu: "2026-12-23T13:48:00Z", kode: ["THX50M"], url: "https://discord.com/channels/1570993525959565333/1576843229330935899/1585293011640918076",
       id: ["Kode THX50M untuk 50 juta kunjungan", "Untuk 200.000 pemain pertama, dan berlaku 14 hari kalau kuotanya belum habis. Isinya antara lain 10 tiket mancing otomatis 1 jam, serta sewa speaker pesta dan Angkot 1 hari."],
       en: ["The THX50M code for 50 million visits", "For the first 200,000 players, and valid for 14 days unless it runs out first. It includes 10 auto-fishing tickets of 1 hour each, plus 1-day party speaker and Angkot rentals."] },
