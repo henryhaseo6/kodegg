@@ -33910,30 +33910,6 @@
       "expiredBy": "hilang"
     },
     {
-      "game": "gtales",
-      "gameName": "Guardian Tales",
-      "source": "redeem-code-tracker",
-      "sourceUrl": "https://www.redeem-code-tracker.com/games/guardian-tales",
-      "claimUrl": null,
-      "perm": false,
-      "code": "nemesis",
-      "reward": "Gems + Coffee ×Gems + Coffee",
-      "date": "2026-04-13T09:28:25.273Z",
-      "endsAt": null,
-      "status": "expired",
-      "sources": [
-        "redeem-code-tracker"
-      ],
-      "sourceUrls": {
-        "redeem-code-tracker": "https://www.redeem-code-tracker.com/games/guardian-tales"
-      },
-      "firstSeenAt": "2026-07-18T09:01:00.670Z",
-      "fetchedAt": "2026-07-18T20:00:57.932Z",
-      "stale": true,
-      "expiredBy": "pensiun",
-      "expiredAt": "2026-08-27T06:00:59.001Z"
-    },
-    {
       "game": "dtrav",
       "gameName": "Dragon Traveler",
       "source": "redeem-code-tracker",

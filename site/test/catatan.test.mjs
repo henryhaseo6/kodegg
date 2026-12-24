@@ -1083,3 +1083,36 @@ test("NIKKE: kode livestream sejak 3rd Anniversary cocok dengan Discord resminya
   }
   for (const t of c.angka.filter((t) => t.judul.en !== "Current version schedule")) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
 });
+
+test("Guardian Tales: kode ada di riwayat resminya, tiap hero disebut di update yang benar, dua bahasa berangka sama, dan gambar lengkap", async () => {
+  const { existsSync, readdirSync } = await import("node:fs");
+  const { ELEMEN, H, potret } = await import("../src/catatan/guardian-tales-hero.mjs");
+  const { RIWAYAT_GTALES } = await import("../../worker/src/riwayat-gtales.mjs");
+  const c = catatanGame("gtales"), punya = RIWAYAT_GTALES.flatMap((p) => p.kode.map((k) => k.code));
+  assert.deepEqual(c.update.flatMap((u) => u.kode).filter((k) => !punya.includes(k)), []);
+  for (const l of ["id", "en"]) assert.match(c.ringkas[l], new RegExp(`\\b${punya.length}\\b`));
+  assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && /\/685130472224849932\/\d{19}$/.test(u.url)));
+  assert.equal(new Set(c.update.map((u) => u.url)).size, c.update.length, "tiap update punya pengumumannya sendiri");
+  // Update selalu jatuh di hari Selasa; kecuali 22 Des 2025 (Senin) dan pengumuman pindah penerbit 13 Agu 2026 (Kamis).
+  assert.deepEqual(c.update.filter((u) => new Date(u.waktu).getUTCDay() !== 2).map((u) => u.waktu.slice(0, 10)), ["2026-08-13", "2025-12-22"]);
+  assert.ok(H.every((h, i) => !i || h[2] <= H[i - 1][2]), "terbaru dulu");
+  for (const [n, , hari] of H) {
+    const u = c.update.filter((x) => x.rincian?.en.some((s) => s.startsWith(`New hero: ${n}, `) || s.startsWith(`New Myth: ${n}, `)));
+    assert.deepEqual(u.map((x) => x.waktu.slice(0, 10)), [hari], n);
+  }
+  // Daftar elemen dari pemain (Jan 2026) memuat persis hero ber-Myth sampai saat itu.
+  const pendek = ELEMEN.flatMap((e) => e[1].split(", ")), sampaiJan = H.filter((h) => h[2] <= "2026-01-26").map((h) => h[0]);
+  assert.equal(pendek.length, sampaiJan.length);
+  for (const x of pendek) assert.ok(sampaiJan.some((n) => n.endsWith(x === "Idol Eva" ? "Eva" : x === "Beach Rie" ? "Rie" : x)), x);
+  for (const x of [...c.tabel, ...c.karakter.tabel]) for (const l of ["id", "en"]) for (const r of x.data[l]) assert.ok(r.length === x.kolom[l].length && r.every((s) => s && !/undefined|NaN/.test(s)), `${x.judul.en}: ${r[0]}`);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((s, i) => { assert.ok(!/undefined/.test(s + u.rincian.en[i]), s); assert.equal(n(s), n(u.rincian.en[i]), s); });
+  // Total harga stamina = jumlah harga resmi per pembelian (catatan update 8 Jul 2025).
+  const resmi = [100, 100, 200, 200, 300, 300, 300, 400, ...Array(12).fill(500)];
+  for (const [k, , total] of c.tabel[1].data.en) assert.equal(Number(total.replace(/,/g, "")), resmi.slice(0, Number(k.split("–").at(-1))).reduce((a, x) => a + x, 0), k);
+  const ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));
+  const berkas = new Set(c.update.flatMap((u) => (u.gambar ? [u.gambar.src, u.gambar.besar] : [])));
+  for (const b of [...berkas, c.gambarAtas.src, c.gambarAtas.besar, ...H.map((h) => potret(h[0]))]) assert.ok(ada(b), b);
+  const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
+  assert.deepEqual([...yatim("guardian-tales", berkas), ...yatim("guardian-tales-hero", new Set(H.map((h) => potret(h[0]))))], []);
+});

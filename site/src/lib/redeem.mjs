@@ -391,38 +391,26 @@ export const REDEEM = {
   },
 
   gtales: {
-    web: "https://coupon.kakaogames.com/guardiantales/en/",
+    // Sejak 27 Okt 2026 game ini dikelola Kong Studios sendiri. Halaman kupon lama (coupon.kakaogames.com) milik Kakao Games; FAQ kupon resmi menulis
+    // alamat baru untuk iOS "TO BE ANNOUNCED" (dicek 25 Des 2026). Kalau sudah diumumkan: isi `web`, webSteps, dan redeemUrl di worker/src/games.mjs.
+    web: null,
     account: null,
-    req: null,
-    note: { id: "Tidak ada tanggal kedaluwarsa resmi — redeem secepatnya.", en: "No official expiry dates — redeem as soon as possible." },
-    webSteps: {
-      id: [
-        "Buka halaman kupon resmi (tombolnya ada di halaman ini)",
-        "Pilih region kamu + masukkan User ID",
-        "Masukkan Coupon Code",
-        "Konfirmasi — hadiah masuk ke mailbox",
-      ],
-      en: [
-        "Open the official coupon page (the button is on this page)",
-        "Select your region + enter your User ID",
-        "Enter the Coupon Code",
-        "Confirm — rewards go to your mailbox",
-      ],
-    },
+    req: { id: "Tukar di dalam game cuma bisa di Android. Alamat halaman kupon untuk iOS belum diumumkan Kong Studios", en: "In-game redeeming is Android only. Kong Studios has not announced the new coupon page for iOS yet" },
+    note: { id: "Satu kupon cuma bisa dipakai sekali per akun, dan kupon punya tanggal berakhir. Tidak berlaku di versi Nintendo Switch.", en: "Each coupon works once per account, and coupons do expire. They do not work on the Nintendo Switch version." },
     ingame: {
       id: [
-        "Buka Guardian Tales",
-        "Buka menu Options (pojok kanan atas)",
-        "Buka 'Account Settings'",
-        "Ketuk 'Enter Coupon Code'",
-        "Masukkan kode lalu ketuk Confirm",
+        "Buka Options, ikon roda gigi di pojok kanan atas",
+        "Buka Account Settings",
+        "Ketuk Enter Coupon Code",
+        "Tempel kodenya, lalu tekan Confirm",
+        "Ambil hadiahnya di mailbox, tab Manage",
       ],
       en: [
-        "Open Guardian Tales",
-        "Open the Options menu (top-right corner)",
-        "Open 'Account Settings'",
-        "Tap 'Enter Coupon Code'",
-        "Enter the code then tap Confirm",
+        "Open Options, the cogwheel at the top right",
+        "Open Account Settings",
+        "Tap Enter Coupon Code",
+        "Paste the code, then press Confirm",
+        "Collect your reward in the mailbox, under Manage",
       ],
     },
   },
