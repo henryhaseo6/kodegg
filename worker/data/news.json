@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:01:48.741Z",
+  "updatedAt": "2026-12-24T15:22:31.043Z",
   "counts": {
     "active": 109,
     "archived": 200
@@ -118,22 +118,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
-        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
-      },
-      "excerpt": {
-        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
-        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
-      "url": "https://www.hoyolab.com/article/47926822",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -146,6 +130,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
       "url": "https://www.hoyolab.com/article/47926823",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
+        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
+      },
+      "excerpt": {
+        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
+        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
+      "url": "https://www.hoyolab.com/article/47926822",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
@@ -214,22 +214,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
-        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
-      },
-      "excerpt": {
-        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
-        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
-      "url": "https://www.hoyolab.com/article/47913649",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -242,6 +226,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
       "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -822,22 +822,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Maintenance Announcement and New Events Preview",
-        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
-      },
-      "excerpt": {
-        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
-        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
-      "url": "https://www.hoyolab.com/article/47821414",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -850,6 +834,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
       "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Maintenance Announcement and New Events Preview",
+        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
+      },
+      "excerpt": {
+        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
+        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "url": "https://www.hoyolab.com/article/47821414",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
