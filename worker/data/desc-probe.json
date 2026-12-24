@@ -47216,7 +47216,7 @@
   "aurora": {
    "tulis": "Aurora",
    "pertama": 1797635254299,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-24"
   },
   "borealis": {
    "tulis": "Borealis",
@@ -48098,6 +48098,26 @@
   "silver": {
    "tulis": "Silver",
    "pertama": 1798045568674,
+   "terakhir": "2026-12-24"
+  },
+  "toy-size": {
+   "tulis": "TOY-SIZE",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "shrink": {
+   "tulis": "Shrink",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "wind-up": {
+   "tulis": "Wind-up",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "toybot": {
+   "tulis": "Toybot",
+   "pertama": 1798125340802,
    "terakhir": "2026-12-24"
   }
  },
@@ -92057,7 +92077,7 @@
   "aurora": {
    "tulis": "Aurora",
    "pertama": 1792803913258,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-24"
   },
   "update1": {
    "tulis": "UPDATE1",
@@ -103241,7 +103261,7 @@
   "aurora": {
    "tulis": "Aurora",
    "pertama": 1795885595442,
-   "terakhir": "2026-12-19"
+   "terakhir": "2026-12-24"
   },
   "blizzard": {
    "tulis": "Blizzard",
@@ -110685,6 +110705,21 @@
    "tulis": "November",
    "pertama": 1796476014070,
    "terakhir": "2026-12-15"
+  },
+  "rebuilt": {
+   "tulis": "rebuilt",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "guardian": {
+   "tulis": "guardian",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "airship": {
+   "tulis": "airship",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
   }
  },
  "grimwilds": {
@@ -116348,6 +116383,46 @@
    "tulis": "starter",
    "pertama": 1798016930677,
    "terakhir": "2026-12-23"
+  },
+  "2-rotor": {
+   "tulis": "2-Rotor",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "3-rotor": {
+   "tulis": "3-Rotor",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "exhaust": {
+   "tulis": "exhaust",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "smoother": {
+   "tulis": "Smoother",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "shifting": {
+   "tulis": "shifting",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "louder": {
+   "tulis": "louder",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "exhausts": {
+   "tulis": "exhausts",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
+  },
+  "rotaries": {
+   "tulis": "rotaries",
+   "pertama": 1798125340802,
+   "terakhir": "2026-12-24"
   }
  },
  "parkour-fighting-game": {

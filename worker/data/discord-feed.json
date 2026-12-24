@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:01:22.089Z",
+ "updatedAt": "2026-12-24T15:01:22.227Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,136 +28,16 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585643469064634481",
   "1583710403215630387": "1585656579523477576",
-  "1583839939781599292": "1585657703882293350",
+  "1583839939781599292": "1585670929055482120",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585658251117072386",
+  "1584114733475438642": "1585670391349649551",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585622669364039747",
-  "1584636479571886150": "1585533062534664276",
+  "1584636479571886150": "1585670338895679554",
   "1584951581517021235": "1585633607408680971",
-  "1585613661584494734": "1585649486980718595"
+  "1585613661584494734": "1585660937979953315"
  },
  "pesan": [
-  {
-   "id": "1582822413559668868",
-   "waktu": "2026-12-16T18:11:10.811000+00:00",
-   "jenis": "follow",
-   "game": "adoptme",
-   "platform": "roblox",
-   "server": "Adopt Me! #update-feed",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582822463144992881",
-   "waktu": "2026-12-16T18:11:22.633000+00:00",
-   "jenis": "follow",
-   "game": "adoptme",
-   "platform": "roblox",
-   "server": "Adopt Me! #content-creator-announcements",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582823987161866285",
-   "waktu": "2026-12-16T18:17:25.987000+00:00",
-   "jenis": "follow",
-   "game": "bloxfruits",
-   "platform": "roblox",
-   "server": "Blox Fruits #announcements",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582824618316660778",
-   "waktu": "2026-12-16T18:19:56.466000+00:00",
-   "jenis": "follow",
-   "game": "bloxfruits",
-   "platform": "roblox",
-   "server": "Blox Fruits #announcements",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582825460730171522",
-   "waktu": "2026-12-16T18:23:17.313000+00:00",
-   "jenis": "follow",
-   "game": "bloxfruits",
-   "platform": "roblox",
-   "server": "Blox Fruits #game-updates",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582827925491945524",
-   "waktu": "2026-12-16T18:33:04.958000+00:00",
-   "jenis": "follow",
-   "game": "rivals",
-   "platform": "roblox",
-   "server": "Nosniy Games #updates",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582828546890407988",
-   "waktu": "2026-12-16T18:35:33.111000+00:00",
-   "jenis": "follow",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch #〃updates",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582829027301916884",
-   "waktu": "2026-12-16T18:37:27.650000+00:00",
-   "jenis": "follow",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch #〃announcements",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582829284802830468",
-   "waktu": "2026-12-16T18:38:29.043000+00:00",
-   "jenis": "follow",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch #〃sub-announcements",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582829314817261805",
-   "waktu": "2026-12-16T18:38:36.199000+00:00",
-   "jenis": "follow",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch #〃updates",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582829335381811380",
-   "waktu": "2026-12-16T18:38:41.102000+00:00",
-   "jenis": "follow",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch #〃leaks",
-   "kandidat": [],
-   "kode": []
-  },
-  {
-   "id": "1582829357800489124",
-   "waktu": "2026-12-16T18:38:46.447000+00:00",
-   "jenis": "follow",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch #〃qa-alerts",
-   "kandidat": [],
-   "kode": []
-  },
   {
    "id": "1582829431645540374",
    "waktu": "2026-12-16T18:39:04.053000+00:00",
@@ -11900,13 +11780,7 @@
    "server": "Blade Odyssey",
    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
    "channelAsal": "Blade Odyssey #updates",
-   "kode": [
-    {
-     "code": "Christmas 2026",
-     "reward": "Christmas Hat + an exclusive title",
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -11945,13 +11819,7 @@
    "server": "Blade Odyssey",
    "url": "https://discord.com/channels/1526292902312022036/1568661737740304456/1585312036609589300",
    "channelAsal": "Blade Odyssey #codes",
-   "kode": [
-    {
-     "code": "Christmas 2026",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -13086,7 +12954,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Jolly mutation gives fish a Santa hat and a pink/red color scheme <@&1321649127578271744> <@&1321649400313020477>",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585587607809826917",
@@ -13776,7 +13645,7 @@
    "kandidat": [
     {
      "kode": "MERRYCHRISTMASEVEAC",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "Merry Christmas to everyone to who celebrates it, for this occasion we've activated a **250%** currency boost ONLY for this weekend do NOT miss it ( This will be our final major boost ) Use Code: `MERRYCHRISTMASEVEAC` Game Link: https://www.roblox.com/games/107573139811370/Anime-",
@@ -13830,7 +13699,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136024079828463675> Post-Lament Anthropocene: Enemies—Polemos An aggregate of the lingering frequencies of those who died in the Resonator Wa",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585648577022271630",
@@ -13845,7 +13715,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136039191435702473> Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, Westbound\" is now available on Spotify, Apple Music, a",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585648607753797643",
@@ -13860,7 +13731,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136054288069935308> Snuggle up and keep the winter chill at bay. Turn up a brisk tune, and make this winter night your own. #NewFederation #C",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585649459084263616",
@@ -13911,7 +13783,7 @@
    "platform": "roblox",
    "server": "Throw An Egg Into Space",
    "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585655260784099441",
-   "channelAsal": null,
+   "channelAsal": "Throw An Egg Into Space #update-log",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -13953,7 +13825,7 @@
    "platform": "roblox",
    "server": "Throw An Egg Into Space",
    "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585656446597734613",
-   "channelAsal": null,
+   "channelAsal": "Throw An Egg Into Space #update-log",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -14023,6 +13895,156 @@
    "kandidat": [],
    "cuplikan": "https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space @everyoneJOIN NOW!!!!!! Throw An Egg Into Space Welcome to Throw An Egg Into Space! How to Play: 🥚 Throw your egg as high as you can 🎯 Tap the meter at the top for a PERFECT throw 🐣 Every egg lands and hatche",
    "ai": true
+  },
+  {
+   "id": "1585660441877676043",
+   "waktu": "2026-12-24T14:01:13.515Z",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585658613266129008",
+   "channelAsal": "Blox Fruits #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "5 more minutes....",
+   "ai": true
+  },
+  {
+   "id": "1585660470650605641",
+   "waktu": "2026-12-24T14:07:35.260Z",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585660214420574380",
+   "channelAsal": "Blox Fruits #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "holiday gift countdown started freaking out, fixing so it turns on properly for tomorrow morning 🎁",
+   "ai": true
+  },
+  {
+   "id": "1585660775710851095",
+   "waktu": "2026-12-24T14:09:49.082000+00:00",
+   "jenis": "follow",
+   "game": "driving-empire",
+   "platform": "roblox",
+   "server": "Driving Empire Community #📣・updates",
+   "kandidat": []
+  },
+  {
+   "id": "1585660834636496977",
+   "waktu": "2026-12-24T14:10:03.131000+00:00",
+   "jenis": "follow",
+   "game": "driving-empire",
+   "platform": "roblox",
+   "server": "Driving Empire Community #📜・changelog",
+   "kandidat": []
+  },
+  {
+   "id": "1585660937979953315",
+   "waktu": "2026-12-24T14:10:27.770000+00:00",
+   "jenis": "follow",
+   "game": "driving-empire",
+   "platform": "roblox",
+   "server": "Driving Empire Community #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585662415398244546",
+   "waktu": "2026-12-24T14:13:35.509Z",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585661725414396048",
+   "channelAsal": "Blox Fruits #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "sending it out now",
+   "ai": true
+  },
+  {
+   "id": "1585666591184392294",
+   "waktu": "2026-12-24T14:31:37.490Z",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585666263571759176",
+   "channelAsal": "Blox Fruits #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🫟 ☠️ VENOM UPDATE OUT NOW!! https://www.roblox.com/games/2753915549/Blox-Fruits @everyone <@&587328173037846539> [🫟] Blox Fruits Welcome to Blox Fruits! Become a master swordsman or a powerful blox fruit user as you train to become the strongest player to ever live. You can cho",
+   "ai": true
+  },
+  {
+   "id": "1585670335964123269",
+   "waktu": "2026-12-24T14:47:48.424000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585645242516775013",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136024079828463675> Post-Lament Anthropocene: Enemies—Polemos An aggregate of the lingering frequencies of those who died in the Resonator Wa"
+  },
+  {
+   "id": "1585670336995786847",
+   "waktu": "2026-12-24T14:47:48.670000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585645244052148246",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136039191435702473> Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, Westbound\" is now available on Spotify, Apple Music, a"
+  },
+  {
+   "id": "1585670338895679554",
+   "waktu": "2026-12-24T14:47:49.123000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585645247218851954",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136054288069935308> Snuggle up and keep the winter chill at bay. Turn up a brisk tune, and make this winter night your own. #NewFederation #C"
+  },
+  {
+   "id": "1585670391349649551",
+   "waktu": "2026-12-24T14:47:19.299Z",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585670213804756993",
+   "channelAsal": "Blox Fruits #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "xmas gacha got deleted, go earn some candy while we fix it asap ❄️",
+   "ai": true
+  },
+  {
+   "id": "1585670929055482120",
+   "waktu": "2026-12-24T14:50:09.828000+00:00",
+   "game": "fish-it",
+   "platform": "roblox",
+   "server": "Fish It!",
+   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585584871529521296",
+   "channelAsal": "Fish It! #📢┃game-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Jolly mutation gives fish a Santa hat and a pink/red color scheme @Announcement Notifications @Leak Notifications"
   }
  ]
 }

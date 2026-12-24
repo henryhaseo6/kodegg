@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:07:39.505Z",
+ "updatedAt": "2026-12-24T15:16:50.361Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -179,12 +179,6 @@
    }
   ],
   "1-power-fruit-evolution": [
-   {
-    "id": "8111220254260200079",
-    "judul": "ADMIN ABUSE!",
-    "mulai": "2026-12-24T14:30:00.000Z",
-    "akhir": "2026-12-25T14:30:00.000Z"
-   },
    {
     "id": "1187780252108194366",
     "judul": "NEW CONTENT + ADMIN ABUSE",
@@ -410,6 +404,14 @@
     "judul": "Big Update ?",
     "mulai": "2026-12-26T16:00:45.583Z",
     "akhir": "2026-12-26T16:45:45.583Z"
+   }
+  ],
+  "anime-champions-x": [
+   {
+    "id": "4208903805609312906",
+    "judul": "King Yeti",
+    "mulai": "2026-12-25T05:50:00.000Z",
+    "akhir": "2026-12-26T05:50:00.000Z"
    }
   ],
   "anime-expeditions": [
@@ -1032,13 +1034,27 @@
     "akhir": "2026-12-31T12:00:45.721Z"
    }
   ],
-  "car-duels": [
+  "car-dealership-tycoon": [
    {
-    "id": "7040302015966216976",
-    "judul": "CHRISTMAS UPDATE 2",
-    "mulai": "2026-12-24T15:00:54.473Z",
-    "akhir": "2027-01-01T10:00:54.473Z"
+    "id": "310502434850079285",
+    "judul": "2x Candy Cane",
+    "mulai": "2026-12-26T14:00:06.181Z",
+    "akhir": "2026-12-27T14:00:06.181Z"
    },
+   {
+    "id": "3272671388114223757",
+    "judul": "NEW YEARS EVENT",
+    "mulai": "2026-12-31T14:00:29.706Z",
+    "akhir": "2027-01-09T14:00:29.706Z"
+   },
+   {
+    "id": "7765234152124842649",
+    "judul": "2x Candy Cane",
+    "mulai": "2027-01-02T14:00:26.768Z",
+    "akhir": "2027-01-03T14:00:26.768Z"
+   }
+  ],
+  "car-duels": [
    {
     "id": "487808735052432041",
     "judul": "CHRISTMAS UPDATE 3",
@@ -1194,14 +1210,6 @@
     "akhir": "2027-01-08T19:00:07.098Z"
    }
   ],
-  "climb-and-jump-tower": [
-   {
-    "id": "3806669277472359053",
-    "judul": "Christmas Morning!!!",
-    "mulai": "2026-12-24T15:00:18.558Z",
-    "akhir": "2026-12-27T08:00:18.558Z"
-   }
-  ],
   "climb-keyboard-dumpling-tower": [
    {
     "id": "2858706614010118758",
@@ -1252,8 +1260,8 @@
    {
     "id": "405712517174788732",
     "judul": "Customer Quests!",
-    "mulai": "2026-12-24T18:00:38.187Z",
-    "akhir": "2026-12-27T18:00:38.187Z"
+    "mulai": "2026-12-26T18:00:00.000Z",
+    "akhir": "2026-12-29T18:00:00.000Z"
    }
   ],
   "cookie-playground": [
@@ -1414,8 +1422,8 @@
    {
     "id": "4097241999401419365",
     "judul": "New Episode",
-    "mulai": "2026-12-24T15:00:17.444Z",
-    "akhir": "2026-12-31T15:00:17.444Z"
+    "mulai": "2026-12-24T15:55:17.444Z",
+    "akhir": "2026-12-31T15:55:17.444Z"
    }
   ],
   "destroy-planets-for-powers": [
@@ -1812,16 +1820,16 @@
   ],
   "flashpoint-worlds-collide": [
    {
-    "id": "1612345480042381997",
-    "judul": "DECEMBER UPDATE 2",
-    "mulai": "2026-12-24T18:00:56.071Z",
-    "akhir": "2026-12-31T06:00:56.071Z"
-   },
-   {
     "id": "1514997802950459664",
     "judul": "2X WEEKEND",
     "mulai": "2026-12-25T12:00:00.000Z",
     "akhir": "2026-12-28T06:00:00.000Z"
+   },
+   {
+    "id": "1612345480042381997",
+    "judul": "DECEMBER UPDATE 2",
+    "mulai": "2026-12-26T18:00:56.071Z",
+    "akhir": "2026-12-31T06:00:56.071Z"
    }
   ],
   "flat-the-mountain": [
@@ -2236,14 +2244,6 @@
     "akhir": "2027-01-02T18:00:41.094Z"
    }
   ],
-  "killstreak": [
-   {
-    "id": "6166302356001653392",
-    "judul": "Christmas Chaos",
-    "mulai": "2026-12-24T15:00:53.025Z",
-    "akhir": "2026-12-31T22:00:53.025Z"
-   }
-  ],
   "kizuna": [
    {
     "id": "8209369334638838360",
@@ -2294,14 +2294,6 @@
     "judul": "Trade-Ups",
     "mulai": "2026-12-25T16:45:57.711Z",
     "akhir": "2027-01-01T00:00:57.711Z"
-   }
-  ],
-  "last-stop": [
-   {
-    "id": "5226109636303782516",
-    "judul": "Next BIG Update",
-    "mulai": "2026-12-24T14:55:53.108Z",
-    "akhir": "2027-01-02T14:55:53.108Z"
    }
   ],
   "link-start": [
@@ -2362,14 +2354,6 @@
     "judul": "Future Update!",
     "mulai": "2027-01-02T17:00:43.118Z",
     "akhir": "2027-01-03T17:00:43.118Z"
-   }
-  ],
-  "military-army-tycoon": [
-   {
-    "id": "2284711323493335636",
-    "judul": "Christmass Part 2",
-    "mulai": "2026-12-24T15:00:25.849Z",
-    "akhir": "2026-12-27T15:00:25.849Z"
    }
   ],
   "military-tycoon": [
@@ -2454,14 +2438,6 @@
     "judul": "FREE GIFTS",
     "mulai": "2026-12-25T21:00:07.260Z",
     "akhir": "2026-12-31T22:00:07.260Z"
-   }
-  ],
-  "murder-infinite": [
-   {
-    "id": "2999118412009046617",
-    "judul": "Winter Event Part 2",
-    "mulai": "2026-12-24T15:00:14.181Z",
-    "akhir": "2026-12-31T05:00:14.181Z"
    }
   ],
   "murderers-vs-sheriffs": [
@@ -2972,14 +2948,6 @@
     "akhir": "2027-01-07T16:00:35.511Z"
    }
   ],
-  "ride-a-dragon": [
-   {
-    "id": "133760419564225111",
-    "judul": "Krampus & Snowman Arrived",
-    "mulai": "2026-12-24T14:55:38.135Z",
-    "akhir": "2027-01-02T14:55:38.135Z"
-   }
-  ],
   "risky-pirates": [
    {
     "id": "8077401840148415122",
@@ -3360,14 +3328,6 @@
     "akhir": "2026-12-27T14:00:23.752Z"
    }
   ],
-  "sniper-arena": [
-   {
-    "id": "7136746006290498303",
-    "judul": "Xmas EVENT P2!",
-    "mulai": "2026-12-24T14:30:35.461Z",
-    "akhir": "2027-01-07T15:55:35.461Z"
-   }
-  ],
   "soccer-squads": [
    {
     "id": "2233298907589378640",
@@ -3412,14 +3372,6 @@
     "judul": "2x Weekend!",
     "mulai": "2026-12-25T10:00:00.000Z",
     "akhir": "2026-12-27T15:00:00.000Z"
-   }
-  ],
-  "squid-game-x": [
-   {
-    "id": "3624548651942150709",
-    "judul": "Christmas Event?",
-    "mulai": "2026-12-24T15:00:52.766Z",
-    "akhir": "2026-12-31T03:54:52.766Z"
    }
   ],
   "stack-a-butter-squishy": [
