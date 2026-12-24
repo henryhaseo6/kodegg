@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:01:19.623Z",
+ "updatedAt": "2026-12-24T10:22:17.821Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -26,12 +26,12 @@
   "1583072703068373043": "1585583139722629142",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585487713388470366",
-  "1583710403215630387": "1585592602500145155",
+  "1583710403215630387": "1585602791211139144",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585591613521010869",
+  "1584114733475438642": "1585601371967856642",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1585583422703800422",
+  "1584487925129805874": "1585602933670551664",
   "1584636479571886150": "1585533062534664276",
   "1584951581517021235": "1585588365133348987"
  },
@@ -13176,6 +13176,133 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2136008980799324504 [Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event! It's time to shine a spotlight on the Honkai: Star Rail × Zenless Zone Zero Collaboration! Create original art, memes, or d"
+  },
+  {
+   "id": "1585600976797044888",
+   "waktu": "2026-12-24T09:56:33.521Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1585597040908439724",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Helper Applications <:pabuyay:915540178376998922> Glad to announce that we have selected 3 new Helpers! Congratulations to everyone who made it! We appreciate your interest and are happy to have you joining our team. Please keep an eye on your DMs for further information about yo",
+   "ai": true
+  },
+  {
+   "id": "1585601163468865537",
+   "waktu": "2026-12-24T10:00:24.759Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1585598010791034890",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1245983337760297002> https://www.youtube.com/shorts/pz4dUQ693bg Slices of Life | Nitsa \"That's everything on the shopping list.\" \"Hmm... this shop might be worth investigating too.\" #NTE #NevernesstoEverness #Nitsa #shorts",
+   "dihapus": true
+  },
+  {
+   "id": "1585601198558421136",
+   "waktu": "2026-12-24T10:10:49.926Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1585600632931356833",
+   "channelAsal": "NTE Global Official #gift-code",
+   "kode": [
+    {
+     "code": "WINTERGIFTNTE",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "WINTERGIFTNTE",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1769875140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# <@&1584822706744860816>",
+   "ai": true
+  },
+  {
+   "id": "1585601302619103315",
+   "waktu": "2026-12-24T10:10:33.990Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585600566090801321",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kuota": 1,
+   "bahasa": "ko",
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136041693925220396) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2136039225422500232) Sewing Box ",
+   "dihapus": true
+  },
+  {
+   "id": "1585601371967856642",
+   "waktu": "2026-12-24T10:00:27.511Z",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/962952537378521109/1585598022333497494",
+   "channelAsal": "The Legend of Neverland Global #random-giveaway",
+   "kode": [
+    {
+     "code": "XMAS2026",
+     "reward": null,
+     "endsAt": "2026-12-31T23:59:59.000Z"
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "XMAS2026",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "🎄 **Merry Christmas 2026, Adventurers! **🎅 @everyone As the festive holiday season begins, we’ve prepared a little Christmas gift for you! Use the gift code below to claim your present in The Legend of Neverland! 💎 🎁 Gift Code: **XMAS2026** Thank you for being part of our jou",
+   "ai": true,
+   "gambarSejak": "2026-12-24T10:22:17.766Z"
+  },
+  {
+   "id": "1585602791211139144",
+   "waktu": "2026-12-24T10:19:24.500000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585600566090801321",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kuota": 1,
+   "bahasa": "ko",
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136041693925220396) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2136039225422500232) Sewing Box Merchandise "
+  },
+  {
+   "id": "1585602933670551664",
+   "waktu": "2026-12-24T10:19:58.465000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1585598010791034890",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Official Media https://www.youtube.com/shorts/pz4dUQ693bg Slices of Life | Nitsa \"That's everything on the shopping list.\" \"Hmm... this shop might be worth investigating too.\" #NTE #NevernesstoEverness #Nitsa #shorts"
   }
  ]
 }

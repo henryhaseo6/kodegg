@@ -4756,3 +4756,21 @@ Catatan AI: Kode dan hadiah diambil dari daftar CODES di bagian Store > Free. '$
 
 **Tanpa kode & tanpa catatan (1):** Build a Zoo (berubah +9/−9 baris)
 
+## 2026-12-24 10:29 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **Christmas2026** · Surpermarket Together — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Surpermarket Together · 1027 pemain · [deskripsi](https://www.roblox.com/games/117868278782684/)
+Versi 2026-12-24 10:22 UTC · berubah +4/−1 baris
+  + `🧺 Christmas2026 Limited-Time Code "Christmas2026"   – Valid until Jan 2.`
+  + `[2026.12.17]`
+  + `1、Added a Limited-Time Christmas Event.`
+  + `2、Added Limited-Time Christmas Items.`
+  − `🧺 TThanksgiving Limited-Time Code "Thanksgiving2026"   – Valid until December 2.`
+Kode:
+- **Brilliant160k** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **Christmas2026** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode NEW CODE pada target 200K LIKES tidak diambil karena itu syarat, bukan kode. Hadiah untuk kedua kode tidak disebut secara spesifik sehingga dikosongkan.
+

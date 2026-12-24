@@ -741,6 +741,34 @@
    "pada": "2026-12-24T01:06:57.208Z",
    "sebab": "ditutup",
    "diputus": "2026-12-24T02:49:23.379Z"
+  },
+  {
+   "id": "b806c4e06c",
+   "kunci": [
+    "baris",
+    "When new codes usually come out",
+    "Christmas"
+   ],
+   "bagian": "When new codes usually come out",
+   "nama": "Christmas",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Setiap tahun, 24 Desember: XmasGift, Xmas2023, Xmas2024, Santa25.",
+    "en": "Every year, on 24 December: XmasGift, Xmas2023, Xmas2024, Santa25."
+   },
+   "kutipan": "🎁 Gift Code: XMAS2026",
+   "alasan": "Daftar kode Natal di baris Christmas belum memuat XMAS2026, jadi ditambahkan sebagai kode tahun 2026.",
+   "baru": {
+    "id": "Setiap tahun, 24 Desember: XmasGift, Xmas2023, Xmas2024, Santa25, XMAS2026.",
+    "en": "Every year, on 24 December: XmasGift, Xmas2023, Xmas2024, Santa25, XMAS2026."
+   },
+   "game": "tlon",
+   "pesan": "1585601371967856642",
+   "waktu": "2026-12-24T10:00:27.511Z",
+   "url": "https://discord.com/channels/961211379472293908/962952537378521109/1585598022333497494",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-24T10:29:54.960Z"
   }
  ],
  "dibaca": {
@@ -990,6 +1018,12 @@
   "1585593068718137438": "97640a1675da",
   "1585584531400822866": "aeb32445523c",
   "1585583422703800422": "bc2333c4b5a5",
-  "1585592602500145155": "baafccdd0323"
+  "1585592602500145155": "baafccdd0323",
+  "1585602933670551664": "ce31f7bb72ad",
+  "1585601198558421136": "5f6d6d8806c8",
+  "1585602791211139144": "ca39b03a52d9",
+  "1585600976797044888": "b48ca7b2fc39",
+  "1585601371967856642": "cbe3563e9ed6",
+  "1585605312634192627": "aa481b29d95b"
  }
 }
