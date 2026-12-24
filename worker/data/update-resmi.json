@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:17:55.548Z",
+ "updatedAt": "2026-12-24T20:21:52.503Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7022,7 +7022,7 @@
    {
     "id": "1585333721148481049",
     "waktu": "2026-12-23T16:30:13.198Z",
-    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1585347783139921950",
+    "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1585752284560621668",
     "jenis": "event",
     "sampai": "2026-12-25",
     "judul": {
@@ -7030,17 +7030,19 @@
      "en": "KAZANA Returns"
     },
     "isi": {
-     "id": "KAZANA kembali selama 48 jam sampai 25 Desember 2026 pukul 16:30 UTC, bersama 2X Lucky.",
-     "en": "KAZANA is back for 48 hours until 25 December 2026 16:30 UTC, along with 2X Lucky."
+     "id": "KAZANA kembali sampai 25 Desember 2026 pukul 16:30 UTC, bersama 2X Lucky. Sebuah style yang paling banyak diminta kembali pada 25 Desember 2026 pukul 16:30 UTC selama 24 jam saja.",
+     "en": "KAZANA is back until 25 December 2026 16:30 UTC, along with 2X Lucky. The most requested style returns on 25 December 2026 at 16:30 UTC for 24 hours only."
     },
     "rincian": {
      "id": [
-      "KAZANA: style yang kembali selama 48 jam saja, sampai 25 Desember 2026 pukul 16:30 UTC",
-      "2X Lucky: pity SECRET dibagi dua dan peluang SECRET digandakan selama Natal"
+      "KAZANA: style yang kembali, pergi pada 25 Desember 2026 pukul 16:30 UTC",
+      "2X Lucky: pity SECRET dibagi dua dan peluang SECRET digandakan selama Natal",
+      "XMAS PRESENTS: hadiah gratis dan quest gift setiap hari, dari 25 Desember sampai 31 Desember"
      ],
      "en": [
-      "KAZANA: a style returning for 48 hours only, until 25 December 2026 16:30 UTC",
-      "2X Lucky: Secret pity is halved and secret chances are doubled all Christmas"
+      "KAZANA: the returning style, leaves on 25 December 2026 at 16:30 UTC",
+      "2X Lucky: SECRET pity is halved and SECRET chances are doubled all Christmas",
+      "XMAS PRESENTS: a free gift and a quest gift every day, from 25 December until 31 December"
      ]
     }
    },
@@ -8554,7 +8556,12 @@
   "1585750408582791181": "19ca3a29c029",
   "1585750312591954112": "77135c8eb3b0",
   "1585750560076992623": "0cddc54518c3",
-  "1585752734295390440": "23c9b7441299"
+  "1585752734295390440": "23c9b7441299",
+  "1585753931487903927": "3ff5d6edc553",
+  "1585753962055991318": "19d6be338a56",
+  "1585754193451294834": "917ec9754e9f",
+  "1585752357118148618": "b533015d5011",
+  "1585752429352325181": "9a3e0ea8f5c5"
  },
  "ditahan": []
 }
