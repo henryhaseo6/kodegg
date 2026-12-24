@@ -165,7 +165,7 @@ const UPDATE = [
 ];
 
 const LEMAH = [["Basic", "Airborne"], ["Light", "Down"], ["Dark", "Injury"], ["Lava", "Airborne"], ["Deep-Sea", "Down"], ["Verdure", "Injury"], ["Space", "Airborne"]];
-const lemah = (l) => LEMAH.map(([n, a], i) => [i ? `${l === "id" ? `${i} Januari` : `${i} January`}` : (l === "id" ? "31 Desember" : "31 December"), `${n} Slime King`, a]);
+const lemah = (l) => LEMAH.map(([n, a], i) => [i ? `${l === "id" ? `${i} Januari` : `${i} January`}` : (l === "id" ? "31 Desember" : "31 December"), n, a]);
 const angka = (n, l) => (l === "id" ? n.toLocaleString("de-DE") : n.toLocaleString("en-US"));
 // [pembelian, Gems tiap kali, total Gems sesudahnya]: harga resmi sejak 8 Jul 2025, 50 stamina tiap pembelian.
 const HARGA = [["1–2", 100, 200], ["3–4", 200, 600], ["5–7", 300, 1500], ["8", 400, 1900], ["9–20", 500, 7900]];
@@ -221,7 +221,7 @@ export default {
           "Yang terbaru di atas. Party Effect di sini adalah nilai sesudah Awakened Myth penuh. Hero kolaborasi tidak masuk karena cuma bisa didapat selama kolaborasinya.",
           "Newest first. The Party Effect is the value after the full Awakened Myth. Collaboration heroes are left out because they can only be obtained during their event.",
         ),
-        kolom: { id: ["Hero", "Exclusive Equipment", "Party Effect", "Keluar"], en: ["Hero", "Exclusive Equipment", "Party Effect", "Released"] },
+        kolom: { id: ["Hero", "Keluar", "Party Effect", "Exclusive Equipment"], en: ["Hero", "Released", "Party Effect", "Exclusive Equipment"] },
         data: { id: baris(true, "id"), en: baris(true, "en") }, ikon: { url: potret, kolom: [0] },
       },
       {
@@ -230,7 +230,7 @@ export default {
           "Hero yang sudah ada lebih dulu, dengan tanggal Grade 6 Myth-nya dibuka. Hero baru sejak April 2025 langsung punya Myth waktu rilis.",
           "Heroes that were already in the game, with the date their Grade 6 Myth opened. New heroes since April 2025 come with a Myth on release.",
         ),
-        kolom: { id: ["Hero", "Exclusive Equipment", "Party Effect", "Myth dibuka"], en: ["Hero", "Exclusive Equipment", "Party Effect", "Myth opened"] },
+        kolom: { id: ["Hero", "Myth dibuka", "Party Effect", "Exclusive Equipment"], en: ["Hero", "Myth opened", "Party Effect", "Exclusive Equipment"] },
         data: { id: baris(false, "id"), en: baris(false, "en") }, ikon: { url: potret, kolom: [0] },
       },
       {
@@ -250,8 +250,8 @@ export default {
     {
       judul: t("Dungeon Kingdom Arena 31 Desember sampai 6 Januari", "Dungeon Kingdom Arena, 31 December to 6 January"),
       ket: t(
-        "Dari catatan update resmi 22 Desember. Tanggalnya memakai jam server. Bawa hero yang memberi ailment itu, karena kelemahannya berganti tiap hari.",
-        "From the official 22 December patch notes. Dates follow server time. Bring heroes that inflict that ailment, because the weakness changes every day.",
+        "Dari catatan update resmi 22 Desember. Semua bosnya Slime King dengan tipe berbeda, dan tanggalnya memakai jam server. Bawa hero yang memberi ailment itu, karena kelemahannya berganti tiap hari.",
+        "From the official 22 December patch notes. Every boss is a Slime King of a different type, and dates follow server time. Bring heroes that inflict that ailment, because the weakness changes every day.",
       ),
       kolom: { id: ["Hari", "Bos", "Kelemahan"], en: ["Day", "Boss", "Weakness"] },
       data: { id: lemah("id"), en: lemah("en") },

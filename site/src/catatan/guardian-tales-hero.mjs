@@ -50,7 +50,7 @@ const BULAN = { id: ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Se
 export const tgl = (s, l) => { const [y, b, h] = s.split("-").map(Number); return `${h} ${BULAN[l][b - 1]} ${y}`; };
 const berkas = new Map(H.map((h) => [h[0], h[1]]));
 export const potret = (nama) => `/assets/catatan/guardian-tales-hero/${berkas.get(nama)}.webp`;
-export const baris = (baru, l) => H.filter((h) => !!h[5] === baru).map(([n, , s, alat, efek]) => [n, alat, efek, tgl(s, l)]);
+export const baris = (baru, l) => H.filter((h) => !!h[5] === baru).map(([n, , s, alat, efek]) => [n, tgl(s, l), efek, alat]);
 /** Baris rincian hero untuk halaman Update, diambil dari tabel ini supaya tak pernah beda. */
 export const rincianHero = (tanggal, l) => H.filter((h) => h[2] === tanggal).map(([n, , , alat, , baru]) =>
   baru ? (l === "id" ? `Hero baru: ${n}, dengan Exclusive Equipment ${alat}` : `New hero: ${n}, with the Exclusive Equipment ${alat}`)
