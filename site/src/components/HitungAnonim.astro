@@ -1,7 +1,8 @@
 ---
 // Penghitung anonim pemakaian situs — pasangan functions/api/hitung.js (Des
 // 2026). Yang dihitung & alasannya: worker/src/hitung-core.mjs. Hanya jenis
-// kejadian + kunci (mis. "salin", "roblox/fisch"); tanpa ID perangkat, IP,
+// kejadian + kunci (mis. "salin", "roblox/fisch"; untuk kunjungan dari luar,
+// NAMA situs asalnya saja, bukan alamat lengkap); tanpa ID perangkat, IP,
 // cookie, atau penyimpanan apa pun di browser. Lihat halaman Privasi.
 //
 // Kejadian dikumpulkan lalu dikirim sekaligus (maks 4 detik kemudian, atau saat
@@ -61,6 +62,34 @@
     }
   }
 
+  // ---------- Dari mana kunjungan ini datang ----------
+  /** Nama situs asal, "langsung", "aplikasi", "app:…", "utm:…"; "" bila bukan kunjungan baru dari luar. */
+  function asal(): string {
+    if (navigator.webdriver) return ""; // browser yang dikendalikan program
+    const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+    if (nav?.type === "reload" || nav?.type === "back_forward") return ""; // halaman yang sama dibuka lagi
+    const polos = (h: string) => h.replace(/^www\./, "");
+    if (document.referrer) {
+      try {
+        const r = new URL(document.referrer);
+        if (r.protocol === "android-app:") return `app:${r.hostname}`;
+        return polos(r.hostname) === polos(location.hostname) ? "" : r.hostname;
+      } catch {
+        return "langsung";
+      }
+    }
+    if (matchMedia("(display-mode: standalone)").matches || (navigator as any).standalone === true) return "aplikasi";
+    const utm = new URLSearchParams(location.search).get("utm_source");
+    return utm ? `utm:${utm.slice(0, 60)}` : "langsung";
+  }
+  const ASAL = asal();
+  if (ASAL) {
+    const masuk = () => hitung("masuk", ASAL);
+    // Browser bisa menyiapkan halaman sebelum dibuka orang: tunggu sampai benar-benar tampil.
+    if ((document as any).prerendering) document.addEventListener("prerenderingchange", masuk, { once: true });
+    else masuk();
+  }
+
   // ---------- Klik di BERANDA, per bagian ----------
   const BERANDA = /^\/(id|en)\/?$/.test(location.pathname);
   function bagian(el: Element): string {
@@ -101,6 +130,7 @@
     (ev) => {
       const t = ev.target as Element;
       const all = t.closest?.("[data-copy-all]") as HTMLElement | null;
+      if (ASAL && (all || t.closest?.("[data-copy]"))) hitung("masuk-salin", ASAL); // sekali per halaman
       if (all) return hitung("salin", `semua:${tujuan(location.href)}`);
       const one = t.closest?.("[data-copy]") as HTMLElement | null;
       if (!one) return;
