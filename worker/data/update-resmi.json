@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:51:44.343Z",
+ "updatedAt": "2026-12-24T21:11:41.753Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1487,6 +1487,22 @@
     "isi": {
      "id": "Tiga map baru (Snowy Castle, Kraken Strait, Riff Clash), tiga bumper baru (Kraken, Reindeer, Snowman), mobil Santa's Sleigh, hadiah login harian naik menjadi 10.000, dan sistem gifting baru.",
      "en": "Three new maps (Snowy Castle, Kraken Strait, Riff Clash), three new bumpers (Kraken, Reindeer, Snowman), the Santa's Sleigh car, a daily login reward increased to 10,000, and a new gifting system."
+    }
+   }
+  ],
+  "card-chronicles": [
+   {
+    "id": "1585764247185569015",
+    "waktu": "2026-12-24T21:00:58.604Z",
+    "url": "https://www.roblox.com/events/2266538190139687505",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 0 - New Beginnings: Dungeon dan Christmas Event baru",
+     "en": "Update 0 - New Beginnings: new Dungeon and Christmas Event"
+    },
+    "isi": {
+     "id": "Christmas Update ini membawa lebih dari 32 card baru dan card rework, banyak QOL, rework hampir semua UI lama, weather vfx untuk setiap weather, serta Inversion Weather baru.",
+     "en": "This Christmas Update brings over 32 new cards and card reworks, tons of QOL, reworks of almost all old UI, weather vfx for every weather, and the new Inversion Weather."
     }
    }
   ],
@@ -7437,27 +7453,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1585749107883046539",
-   "waktu": "2026-12-24T20:00:49.113Z",
-   "game": "decorate-a-cake",
-   "platform": "roblox",
-   "server": "Decorate a Cake (event Roblox)",
-   "url": "https://www.roblox.com/events/979208251690320473",
-   "situs": true,
-   "event": true,
-   "cuplikan": "LIMITED Christmas Party Claim your rare items 🎄 More Christmas Decorations 🌙 Limited Nighttime Setting 🏷️ Free Christmas Title 🎅 Rare Santa Millionaires 🎁 Code: XMAS",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "XMAS",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -7581,7 +7577,6 @@
   "1583846482644553325": "6a8f9f8732e4",
   "1582804691107911798": "e46ed7d958aa",
   "1583514208904562194": "98eddcef311e",
-  "1582487503259613952": "ba44242a1b79",
   "1583559714183667174": "28c5777e8ed2",
   "1583574577807447827": "34dfe3979c52",
   "1582569932729190861": "f47e1b3d76e9",
@@ -7768,7 +7763,6 @@
   "1583544399702251557": "81ced2b01551",
   "1583589866728780656": "b5e14a0ff4ae",
   "1583891678450870218": "ddd78f54bd4f",
-  "1582487617201524622": "bd0961a92af8",
   "1583937187236634046": "8b070aa2ae79",
   "1583891747979845981": "5cbd41ea8f56",
   "1583529446168998605": "16e66406e924",
@@ -8565,7 +8559,10 @@
   "1585756653150675017": "5d6f4f684447",
   "1585758286085365982": "ca7a907f5d26",
   "1585760787602083954": "5945e41c778d",
-  "1585760820237963368": "13d3f8238ebd"
+  "1585760820237963368": "13d3f8238ebd",
+  "1585756509168990440": "23c9b7441299",
+  "1585756605197932994": "4fb656f76e29",
+  "1585764247185569015": "59411a88f941"
  },
  "ditahan": []
 }
