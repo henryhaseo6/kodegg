@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-24T02:43:06.393Z",
+  "updatedAt": "2026-12-24T03:01:47.798Z",
   "counts": {
-    "active": 108,
+    "active": 109,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Welcome to Astropolis | Anomaly Containment Guidelines",
+        "id": "Selamat Datang di Astropolis | Panduan Penahanan Anomali"
+      },
+      "excerpt": {
+        "en": "By reading this notice, you acknowledge the physical existence of the ASC Center. Do not discuss the contents of this document in unauthorized sectors. For the sake of your █/█ sta",
+        "id": "Dengan membaca pemberitahuan ini, Anda mengakui keberadaan fisik Fasilitas Penahanan Anomali. Mohon untuk tidak mendiskusikan isi dokumen ini di tempat yang tidak sah. Demi stabili"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/099f0116b8f8cef2b73fd8e68499ad1c_6449759499682400642.jpg",
+      "url": "https://www.hoyolab.com/article/47926825",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:04.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
+        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
+      },
+      "excerpt": {
+        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
+        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
+      "url": "https://www.hoyolab.com/article/47926822",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
+        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
+      },
+      "excerpt": {
+        "en": "Dear Travelers, The Team Cryo Archon Offline Event is currently ongoing! ❄️ Let's check out the event photos Paimon picked out for you! 📸 Haven't had a chance to join us yet? Ther",
+        "id": "Dear Traveler, Team Cryo Archon telah resmi berakhir! 🔚 Terima kasih banyak atas dukungan luar biasa dari para Traveler dalam event kali ini~ Yuk, kita kenang kembali momen-momen "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
+      "url": "https://www.hoyolab.com/article/47926823",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -934,22 +982,6 @@
       "publishedAt": "2026-12-15T07:30:06.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Wonderland Treasures: A Game of Formation and Finesse\" – New Manekin Cosmetics Now Available",
-        "id": "Kostum Manekin \"Harta Karun Wonderland: Adu Formasi Cerdik\" Baru"
-      },
-      "excerpt": {
-        "en": "During the event, Travelers can obtain desired Manekin Cosmetics via the \"A Game of Formation and Finesse\" Event Ode, A Contest of Wits, or the Miliastra Shop! Play Popular Miliast",
-        "id": "Selama event berlangsung, Traveler bisa mendapatkan Kostum Manekin melalui Event Pengharapan \"Adu Formasi Cerdik\", \"Perjalanan Adu Kecerdasan\", atau Toko Miliastra! Mainkan Stage M"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/6277d2909db5502282f97901a2fcba95_9063355892264638347.jpg",
-      "url": "https://www.hoyolab.com/article/47800063",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-15T07:00:05.000Z"
-    },
-    {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
       "title": {
@@ -1076,22 +1108,6 @@
       "url": "https://www.hoyolab.com/article/47767188",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-12T06:00:04.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
-        "id": "\"Fantasi Kosmis Tanpa Nama\" | Hearthlorn"
-      },
-      "excerpt": {
-        "en": "\"I've got quite a few titles to my name: 'Captain,' 'Watchmaker,' 'Governor of Trailhead Harbor'... But if you must ask who I really am, well, seeing as Terra Innominata, this univ",
-        "id": "\"Ada banyak gelar yang tersemat pada namaku: 'Kapten', 'Watchmaker', 'Gubernur Pelabuhan Keberangkatan' ... Tapi kalau kamu ingin tahu siapa aku, mengingat Terra Innominata ... ala"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/db42ef81da9b9f0ab014d09ec568083a_3820736633719163803.png",
-      "url": "https://www.hoyolab.com/article/47766653",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-12T05:00:06.000Z"
     },
     {
       "game": "wuwa",

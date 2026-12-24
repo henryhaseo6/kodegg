@@ -1,57 +1,8 @@
 {
- "updatedAt": "2026-12-24T02:48:46.995Z",
+ "updatedAt": "2026-12-24T03:13:55.841Z",
  "v": 1,
  "versi": 1,
- "temuan": [
-  {
-   "id": "1585454661463627896",
-   "game": "operation-z-day",
-   "waktu": "2026-12-24T00:30:47.616Z",
-   "url": "https://www.roblox.com/events/1616418928158966373",
-   "poin": [
-    {
-     "no": "mendatang2",
-     "bagian": "Yang akan datang",
-     "teks": "Event Natal sampai 4 Januari, 06.00 WIB — Slay Bells, event shop, dan raid North Pole berakhir bersamaan. Belanjakan bells-mu sebelum itu.",
-     "jenis": "berubah",
-     "kutipan": "The raid and the event shop are only here until January 3!",
-     "alasan": "Catatan menulis event Natal, termasuk raid North Pole dan event shop, berakhir 4 Januari 06.00 WIB, tapi pengumuman ini bilang raid dan event shop cuma sampai 3 Januari."
-    }
-   ]
-  },
-  {
-   "id": "1585486746014056581",
-   "game": "operation-z-day",
-   "waktu": "2026-12-24T01:11:24.878Z",
-   "url": "https://discord.com/channels/741281919135907991/741281919320195127/1585464884081197091",
-   "poin": [
-    {
-     "no": "angka5.5",
-     "bagian": "Cara mendapatkan dan memilih Implant",
-     "teks": "B: VOID HEART dan PHOENIX.",
-     "jenis": "berubah",
-     "kutipan": "better VOID HEART and PHOENIX",
-     "alasan": "Catatan menyebut VOID HEART dan PHOENIX di tier B, sekarang developer bilang keduanya diperkuat, jadi tier-nya perlu dicek ulang."
-    },
-    {
-     "no": "angka2.1",
-     "bagian": "Tier list operator",
-     "teks": "S+: DYNAMO, PARADOX, SLAMFIRE, RONIN, AEGIS",
-     "jenis": "berubah",
-     "kutipan": "ASTRAL OPERATORS: upgrade your MYTHICS! New ability, new look, more damage and health",
-     "alasan": "Catatan menaruh DYNAMO, PARADOX, SLAMFIRE, RONIN, dan AEGIS di S+, sekarang Astral menambah damage dan health untuk Mythic itu."
-    },
-    {
-     "no": "angka2.2",
-     "bagian": "Tier list operator",
-     "teks": "S: BEHEMOTH, VERDANT, TEMPEST",
-     "jenis": "berubah",
-     "kutipan": "ASTRAL OPERATORS: upgrade your MYTHICS! New ability, new look, more damage and health",
-     "alasan": "Catatan menaruh BEHEMOTH di S, sekarang Astral menambah damage dan health untuk BEHEMOTH, jadi unit ini ikut diperkuat."
-    }
-   ]
-  }
- ],
+ "temuan": [],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -286,6 +237,7 @@
   "1585486975312466042": "83083964425d",
   "1585487109274206381": "0a7bef8dda21",
   "1585487393249820755": "6a4d5b5b4884",
-  "1585487478259978311": "fa1e69fa5f4e"
+  "1585487478259978311": "fa1e69fa5f4e",
+  "1585491058236723292": "91688ab5c285"
  }
 }
