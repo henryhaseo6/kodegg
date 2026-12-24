@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:51:46.339Z",
+ "updatedAt": "2026-12-24T12:11:47.355Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6348,6 +6348,37 @@
   ],
   "wuwa": [
    {
+    "id": "1585628264234360934",
+    "waktu": "2026-12-24T12:00:03.644Z",
+    "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585628121216983184",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "judul": {
+     "id": "Buffalo Rock Alliance | Better Together",
+     "en": "Buffalo Rock Alliance | Better Together"
+    },
+    "isi": {
+     "id": "Round 1 Bounties berlangsung sampai 29 Desember 2026 pukul 15:59 UTC (UTC+8), dan Journey with Friends sampai 8 Januari 2027 pukul 15:59 UTC (UTC+8).",
+     "en": "Round 1 Bounties run until 29 December 2026 15:59 UTC (UTC+8), and Journey with Friends runs until 8 January 2027 15:59 UTC (UTC+8)."
+    },
+    "rincian": {
+     "id": [
+      "Bounty: selesaikan bounty untuk mendapat Bounty Points dan membuka hadiah komunitas, termasuk Nintendo Switch 2 dan PlayStation 5 Pro",
+      "Journey with Friends: berhasil bergabung tim memberi 10 Bounty Points untuk masing-masing (sekali per pemain)",
+      "Hadiah: jika keduanya mencapai 60 Bounty Points secara individu, masing-masing mendapat Astrite ×20",
+      "Rover kembali: bisa mengundang satu teman lagi yang memenuhi syarat untuk tambahan Astrite ×20 setelah mencapai milestone yang sama",
+      "Syarat teman: minimal Union Level 8 dan tidak login ke game selama sedikitnya 30 hari berturut-turut saat menerima undangan, dan undangan harus diterima sebelum login kembali"
+     ],
+     "en": [
+      "Bounties: complete bounties to earn Bounty Points and unlock community prizes, including Nintendo Switch 2 and PlayStation 5 Pro",
+      "Journey with Friends: successfully teaming up gives 10 Bounty Points each (once per player)",
+      "Reward: if both reach 60 Bounty Points individually, each gets Astrite ×20",
+      "Returning Rovers: can invite one more eligible friend for an additional Astrite ×20 after reaching the same milestone together",
+      "Friend requirements: Union Level 8 or above and no login for at least 30 consecutive days when accepting the invitation, and the invitation must be accepted before logging back in"
+     ]
+    }
+   },
+   {
     "id": "1585131897615425558",
     "waktu": "2026-12-23T02:30:09.783Z",
     "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585122313903284235",
@@ -7515,7 +7546,8 @@
   "1585615950336491641": "f11b88f8647f",
   "1585619894697857056": "7ca3f4677459",
   "1585622669364039747": "76eceef9ab4b",
-  "1585625650167943259": "8e1539f9febf"
+  "1585625650167943259": "8e1539f9febf",
+  "1585628264234360934": "14718dae722d"
  },
  "ditahan": []
 }
