@@ -770,13 +770,36 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-06-17T15:12:53Z", id: "1516822955076747286", mati: true,
       teks: "Promo Code\nThe Warlock is here! Celebrate the arrival of our newest Class with a special Promo Code! Head to diabloimmortalredeem.com to redeem the code HELLOBEYSME" },
   ].map(({ id, ...e }) => ({ game: "diablo", platform: "mobile", server: "Diablo Immortal #announcements", url: `https://discord.com/channels/1306678804848185344/1316441201821483008/${id}`, ...e })),
-  // Evade (Roblox) — #announcements. Kode 47 huruf, dulu di atas batas 40; tak
-  // pernah dicatat sumber mana pun. Dianggap mati: semua kode Evade sesudahnya
-  // (ISURVIVEDDATAHAUL 19 Jul) sudah diarsipkan sumber, dan Evade kini tanpa kode aktif.
-  { game: "evade", platform: "roblox", server: "Evade #announcements", waktu: "2026-06-28T00:29:19Z", mati: true,
-    url: "https://discord.com/channels/796246474589470761/1352059967896555631/1520586864652845218",
-    kode: [{ code: "TrollgeTungTungEyelessBaldiBacteriaPacmanDefect", reward: "30 points" }],
-    teks: "use the code `TrollgeTungTungEyelessBaldiBacteriaPacmanDefect` for a pathetic 30 points" },
+  // Evade (Roblox) — thread "Codes" di forum #faq Discord resminya (ekspor pemilik situs 24 Des 2026). Staf mencatat tiap kode di sana
+  // dan mengedit pesannya dari centang menjadi silang saat kodenya mati. WINTERISHERE2026 HANYA diumumkan di sana: tak ada di
+  // #announcements, #change-log, atau #news, jadi kode Evade berikutnya perlu di-Forward dari thread itu.
+  // Tiga kode lama masih dicentang (therealdeal, 901, hdc_roblox), tapi centangnya terakhir ditinjau 18 Mar 2026, sebelum backend game
+  // ditulis ulang (Datahaul, 18 Jul), dan RoCodes serta Den mencatatnya mati Agu–Sep 2026: dibiarkan di arsip, tidak dihidupkan.
+  // "逃避是个糟糕的游戏" cuma lelucon ("it was never real") dan sengaja tidak dicatat.
+  { game: "evade", platform: "roblox", server: "Evade #faq", waktu: "2026-12-19T12:32:59Z", dariTeks: true, masihAktif: "2026-12-24T12:00:00Z",
+    url: "https://discord.com/channels/796246474589470761/1353415857421815919/1583824470462824499",
+    teks: "WINTERISHERE2026: 300 tokens & 15 points", kode: [{ code: "WINTERISHERE2026", reward: "300 Tokens & 15 Points" }] },
+  ...[
+    ["2025-01-29T00:00:00Z", "1353416931239137371", [{ code: "lunaryear", reward: "600 Tokens" }, { code: "anewday", reward: "40 Points" }], "lunaryear: 600 Tokens (Jan 29th, 2025)\nanewday: 40 Tokens (Jan 29th, 2025)"],
+    ["2025-03-01T00:00:00Z", "1353416993696383118", [{ code: "march1stincident", reward: "50 Points" }, { code: "theaftermath", reward: "1000 Tokens" }], "march1stincident: 50 Points (March 1st, 2025)\ntheaftermath: 1000 Tokens (March 1st, 2025)"],
+    ["2025-04-01T19:55:48Z", "1356718717056319729", [{ code: "gullible", reward: "30 Tokens" }], "gullible: 30 Tokens"],
+    ["2025-04-02T02:52:26Z", "1356823564283678810", [{ code: "barrierbroke", reward: "40 Points" }], "barrierbroke: 40 Points"],
+    ["2025-07-06T04:15:54Z", "1391271418955694186", [{ code: "summeroopsies", reward: "30 points" }], "summeroopsies: 30 points"],
+    ["2025-07-06T04:15:56Z", "1391271427637907556", [{ code: "summeroopsies2", reward: "50 tickets" }], "summeroopsies2: 50 tickets"],
+    ["2025-08-04T22:17:18Z", "1402052806898221197", [{ code: "evadethebirthdayboy", reward: "40 points" }], "evadethebirthdayboy: 40 points"],
+    ["2025-08-22T05:04:13Z", "1408315805359280280", [{ code: "900", reward: "10 points" }], "900: 10 points"],
+    ["2025-10-25T23:23:18Z", "1431785225050001528", [{ code: "halloween_23", reward: "23 points" }], "halloween_23: 23 points"],
+    ["2025-11-10T07:42:40Z", "1437346709196898405", [{ code: "indebt", reward: "30 points" }, { code: "indebt2", reward: "1000 tokens" }], "indebt: 30 points\nindebt2: 1000 tokens"],
+    ["2025-12-01T03:40:02Z", "1444895795416535205", [{ code: "THANKSGIVING2025", reward: "15 points" }], "THANKSGIVING2025: 15 points"],
+    ["2025-12-20T04:50:26Z", "1451798883708567695", [{ code: "iloveevadewinterupdate", reward: "20 points" }], "iloveevadewinterupdate: 20 points"],
+    ["2026-01-01T01:07:36Z", "1456091459555033180", [{ code: "HappyNewYears2026", reward: "26 points" }], "HappyNewYears2026: 26 points"],
+    ["2026-06-28T01:59:34Z", "1520609577438023725", [{ code: "TrollgeTungTungEyelessBaldiBacteriaPacmanDefect", reward: "30 points" }], "TrollgeTungTungEyelessBaldiBacteriaPacmanDefect: 30 points"],
+    ["2026-07-19T09:23:52Z", "1528331532291407942", [{ code: "isurviveddatahaul", reward: "60 points" }], "isurviveddatahaul: 60 points"],
+    ["2026-07-19T12:40:22Z", "1528380985111220385", [{ code: "SUMMER2026", reward: "50 points" }], "SUMMER2026: 50 points"],
+    ["2026-08-04T23:34:21Z", "1534343769405522052", [{ code: "HAPPY4THBIRTHDAYEVADE", reward: "40 points" }], "HAPPY4THBIRTHDAYEVADE: 40 points"],
+    ["2026-10-17T05:29:42Z", "1560887512757571677", [{ code: "HALLOWEEN2026", reward: "40 Event Tickets" }], "HALLOWEEN2026: 40 Event Tickets"],
+    ["2026-10-19T05:55:12Z", "1561618704670785639", [{ code: "iloveevade", reward: "15 event tickets" }], "iloveevade: 15 event tickets"],
+  ].map(([waktu, id, kode, teks]) => ({ game: "evade", platform: "roblox", server: "Evade #faq", waktu, mati: true, dariTeks: true, url: `https://discord.com/channels/796246474589470761/1353415857421815919/${id}`, teks, kode })),
   // Anime Crusaders X (Roblox) — #announcements, sebelum di-Follow (17 Des 2026).
   // Kode-kode lain di screenshot pemilik situs sudah ada di data (RoCodes/Den);
   // dua pengumuman terbaru ini belum.

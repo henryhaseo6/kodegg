@@ -944,6 +944,24 @@ test("Toilet Tower Defense: kode resminya benar, potret dan gambarnya ada, dan a
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Evade: satu kode resmi aktif, kode mati tetap mati, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const c = catatanGame("evade"), manual = pesanManual().filter((p) => p.game === "evade"), resmi = new Set(manual.flatMap((p) => p.kode.map((k) => k.code)));
+  assert.equal(resmi.size, 23);
+  for (const k of c.update.flatMap((u) => u.kode)) assert.ok(resmi.has(k), k);
+  const h = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-24T13:00:00Z"), manual });
+  assert.deepEqual(h.aktif.get("evade").map((k) => [k.code, k.reward, !!k.cekKuota]), [["WINTERISHERE2026", "300 Tokens & 15 Points", false]]);
+  assert.equal(h.mati.filter((k) => k.game === "evade").length, 22);
+  for (const x of ["901", "hdc_roblox", "therealdeal"]) assert.ok(!resmi.has(x), x);
+  for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
+
 test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
