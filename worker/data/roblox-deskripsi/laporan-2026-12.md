@@ -4589,3 +4589,13 @@ Versi 2026-12-24 01:01 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang ditulis, deskripsi hanya menyebut kode ada di tab CODES.
 
+## 2026-12-24 02:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Faction Defense Tycoon · 1643 pemain · [deskripsi](https://www.roblox.com/games/891539556/)
+Versi 2026-12-24 02:01 UTC · berubah +1/−1 baris
+  + `NEW: Valkyrie unit, caravans, roaming warbands, raid shop`
+  − `NEW: Forts, raiding, map, leaderboards`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi fitur dan info premium tanpa kode yang bisa diketik.
+

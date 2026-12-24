@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:01:20.145Z",
+ "updatedAt": "2026-12-24T02:01:18.688Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,7 +27,7 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585365511183663315",
   "1583710403215630387": "1585224770088341505",
-  "1583839939781599292": "1585444120917446689",
+  "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
   "1584114733475438642": "1585392088034578643",
   "1584467313623699549": "1584487821291556946",
@@ -12341,6 +12341,30 @@
    "kandidat": [],
    "cuplikan": "JOIN THE LIVESTREAM TO GET THE CODES!!",
    "ai": true
+  },
+  {
+   "id": "1585464279006576644",
+   "waktu": "2026-12-24T01:09:00.617000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585464185586843712",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Update Ping Blurry cam fix Flesh Warden Fix The Heart Health Nerfed Boss Blinded HP Buffed Enjoy!"
+  },
+  {
+   "id": "1585464564647198910",
+   "waktu": "2026-12-24T01:10:08.719000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585464364469719081",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": ""
   }
  ]
 }

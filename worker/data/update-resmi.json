@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:11:40.069Z",
+ "updatedAt": "2026-12-24T02:07:31.089Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -50,6 +50,21 @@
    }
   ],
   "1-bow-forge": [
+   {
+    "id": "1585477196301986733",
+    "waktu": "2026-12-24T02:00:20.340Z",
+    "url": "https://www.roblox.com/events/4882906537198224009",
+    "jenis": "event",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Sesi kedua Christmas Admin Abuse untuk waktu Amerika",
+     "en": "Second Christmas Admin Abuse session for Americas time"
+    },
+    "isi": {
+     "id": "Menghadirkan Santa Jake, Admin Spire, dan Present Crates, sama seperti sesi pertama. Run terbaikmu dari kedua sesi yang dihitung.",
+     "en": "It features Santa Jake, the Admin Spire and Present Crates, the same as the first session. Your best run of the two counts."
+    }
+   },
    {
     "id": "1585280902874465503",
     "waktu": "2026-12-23T13:00:20.340Z",
@@ -3624,6 +3639,20 @@
   ],
   "notoriety": [
    {
+    "id": "1585477353214981002",
+    "waktu": "2026-12-24T02:00:57.751Z",
+    "url": "https://www.roblox.com/events/8387710862753923673",
+    "jenis": "update",
+    "judul": {
+     "id": "Heist baru Card Shop akan hadir di Notoriety",
+     "en": "New Card Shop heist is coming to Notoriety"
+    },
+    "isi": {
+     "id": "Card Shop bisa dimainkan dengan pendekatan loud atau menyusup lewat stealth. Waktu rilis persisnya masih bisa berubah.",
+     "en": "Card Shop can be played with a loud approach or by sneaking in via stealth. The exact release time is subject to change."
+    }
+   },
+   {
     "id": "1585205320089892806",
     "waktu": "2026-12-23T08:00:00.000Z",
     "url": "https://www.roblox.com/events/1912932851991577134",
@@ -7170,7 +7199,9 @@
   "1585439479958306326": "13d9b6ace5ff",
   "1585446999619492736": "4df671c9c6e0",
   "1585454661463627896": "37e226bd96e5",
-  "1585464279006576644": "7ae116ee9452"
+  "1585464279006576644": "7ae116ee9452",
+  "1585477353214981002": "48017b907b78",
+  "1585477196301986733": "6664169f6cba"
  },
  "ditahan": []
 }
