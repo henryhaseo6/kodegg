@@ -1,8 +1,33 @@
 {
- "updatedAt": "2026-12-24T19:13:11.801Z",
+ "updatedAt": "2026-12-24T20:17:55.554Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1585750191393341514",
+   "game": "supes",
+   "waktu": "2026-12-24T19:45:13.683Z",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
+   "poin": [
+    {
+     "no": "angka4.3",
+     "bagian": "Cybernetics untuk non-supe",
+     "teks": "Pilihan: Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, dan leg braces.",
+     "jenis": "tambahan",
+     "kutipan": "added new cybernetics: sandevistan (with slow-mo bullets, replay and strain limits), gorilla arms, and a speedster heart for the train",
+     "alasan": "Catatan daftar pilihan cybernetics cuma enam, sekarang ditambah sandevistan, gorilla arms, dan speedster heart."
+    },
+    {
+     "no": "angka7.5",
+     "bagian": "Event dan boss di map",
+     "teks": "Wanted 5: Bintang tertinggi mendatangkan supe dan militer. Di bintang 4, polisi ikut masuk ke sewers.",
+     "jenis": "berubah",
+     "kutipan": "reworked the wanted system up to 6 stars with swat breaching your home",
+     "alasan": "Catatan bilang bintang tertinggi itu 5, sekarang wanted system naik sampai 6 bintang."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -342,6 +367,14 @@
   "1585734938987073547": "53f4430ca87a",
   "1585732617297461309": "f34e5bc8cfa5",
   "1585732649241280683": "a91c9b4759d3",
-  "1585734853444378797": "5df4200b3ab5"
+  "1585734853444378797": "5df4200b3ab5",
+  "1585749937155739689": "f4200d307994",
+  "1585750154818887734": "cf897f9affed",
+  "1585750191393341514": "a7ea0ecf6ff7",
+  "1585750280635555922": "1c3f0e3c01cb",
+  "1585750312591954112": "77135c8eb3b0",
+  "1585750349413621872": "7c56a600d641",
+  "1585750408582791181": "19ca3a29c029",
+  "1585750560076992623": "0cddc54518c3"
  }
 }

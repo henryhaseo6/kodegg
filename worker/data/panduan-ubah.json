@@ -862,6 +862,62 @@
    "pada": "2026-12-24T16:08:00.432Z",
    "sebab": "ditulis",
    "diputus": "2026-12-24T17:18:19.637Z"
+  },
+  {
+   "id": "11c0a1f641",
+   "kunci": [
+    "baris",
+    "Serum V, V-1 and Rokakaka",
+    "V-1"
+   ],
+   "bagian": "Serum V, V-1 and Rokakaka",
+   "nama": "V-1",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Langsung menaikkan power ke level maksimal dan jauh lebih langka. Peluang power-nya 40% Homelander, 40% Soldier Boy, dan 20% Telekinesis.",
+    "en": "Takes any power straight to max level and is far rarer. Its odds are 40% Homelander, 40% Soldier Boy and 20% Telekinesis."
+   },
+   "kutipan": "updated serum v-1 odds (30% patriot / 40% soldier boy / 30% bomb site)",
+   "alasan": "Peluang V-1 berubah dari 40/40/20 (Homelander, Soldier Boy, Telekinesis) jadi 30% Patriot, 40% Soldier Boy, 30% Bomb Site.",
+   "baru": {
+    "id": "Langsung menaikkan power ke level maksimal dan jauh lebih langka. Peluang power-nya 30% Patriot, 40% Soldier Boy, dan 30% Bomb Site.",
+    "en": "Takes any power straight to max level and is far rarer. Its odds are 30% Patriot, 40% Soldier Boy and 30% Bomb Site."
+   },
+   "game": "supes",
+   "pesan": "1585750191393341514",
+   "waktu": "2026-12-24T19:45:13.683Z",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-24T20:18:18.377Z"
+  },
+  {
+   "id": "3af0493330",
+   "kunci": [
+    "baris",
+    "Serum V, V-1 and Rokakaka",
+    "Pity"
+   ],
+   "bagian": "Serum V, V-1 and Rokakaka",
+   "nama": "Pity",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Terlalu lama tanpa power terbaik? Serum berikutnya pasti Homelander, Soldier Boy, atau A-Train dengan peluang sama. Jumlah serumnya dinaikkan pada 19 Desember tanpa menyebut angkanya.",
+    "en": "Too long without a top power? The next serum is guaranteed to be Homelander, Soldier Boy or A-Train at equal odds. The number of serums needed was raised on 19 December without saying to what."
+   },
+   "kutipan": "added a 50-roll legendary pity to serum v",
+   "alasan": "Pity Serum V sekarang ada tambahan pity legendary 50 roll, sebelumnya tidak disebut.",
+   "baru": {
+    "id": "Terlalu lama tanpa power terbaik? Serum berikutnya pasti Homelander, Soldier Boy, atau A-Train dengan peluang sama. Jumlah serumnya dinaikkan pada 19 Desember tanpa menyebut angkanya. Serum V juga punya pity legendary 50 roll.",
+    "en": "Too long without a top power? The next serum is guaranteed to be Homelander, Soldier Boy or A-Train at equal odds. The number of serums needed was raised on 19 December without saying to what. Serum V also has a 50-roll legendary pity."
+   },
+   "game": "supes",
+   "pesan": "1585750191393341514",
+   "waktu": "2026-12-24T19:45:13.683Z",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-24T20:18:18.377Z"
   }
  ],
  "dibaca": {
@@ -1197,6 +1253,14 @@
   "1585734938987073547": "53f4430ca87a",
   "1585732649241280683": "a91c9b4759d3",
   "1585732617297461309": "f34e5bc8cfa5",
-  "1585734853444378797": "5df4200b3ab5"
+  "1585734853444378797": "5df4200b3ab5",
+  "1585749937155739689": "f4200d307994",
+  "1585750154818887734": "cf897f9affed",
+  "1585750280635555922": "1c3f0e3c01cb",
+  "1585750312591954112": "77135c8eb3b0",
+  "1585750349413621872": "7c56a600d641",
+  "1585750408582791181": "19ca3a29c029",
+  "1585750191393341514": "a7ea0ecf6ff7",
+  "1585750560076992623": "0cddc54518c3"
  }
 }

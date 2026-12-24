@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:11:59.822Z",
+ "updatedAt": "2026-12-24T20:17:55.548Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1425,6 +1425,22 @@
     "isi": {
      "id": "Santa May mengunjungi taman air kamu dan memberi hadiah. Winter shop terbatas waktu menawarkan slide bertema winter, dekorasi winter, path, tower, dan lainnya.",
      "en": "Santa May visits your park and gives you presents. The limited-time Winter shop offers new winter-themed slides, winter decorations, paths, towers, and more."
+    }
+   }
+  ],
+  "cabin-crew-simulator": [
+   {
+    "id": "1585752734295390440",
+    "waktu": "2026-12-24T20:15:13.717Z",
+    "url": "https://www.roblox.com/events/8622120427522753121",
+    "jenis": "update",
+    "judul": {
+     "id": "Major Holiday Update: bandara baru, pesawat baru, dan event liburan",
+     "en": "Major Holiday Update: new airport, aircraft and holiday event"
+    },
+    "isi": {
+     "id": "Akan hadir destinasi baru dengan bandara terbesar dan paling realistis sejauh ini, legacy aircraft baru, varian pesawat baru, natural disasters, evacuation flights, serta pemandangan dan landmark baru dengan pencahayaan malam di setiap destinasi.",
+     "en": "Coming are a new destination with the largest, most realistic airport yet, a new legacy aircraft, a new aircraft variant, natural disasters, evacuation flights, and new scenery and landmarks with nighttime lighting at every destination."
     }
    }
   ],
@@ -8537,7 +8553,8 @@
   "1585750349413621872": "7c56a600d641",
   "1585750408582791181": "19ca3a29c029",
   "1585750312591954112": "77135c8eb3b0",
-  "1585750560076992623": "0cddc54518c3"
+  "1585750560076992623": "0cddc54518c3",
+  "1585752734295390440": "23c9b7441299"
  },
  "ditahan": []
 }

@@ -9243,7 +9243,7 @@
   "midnight": {
    "tulis": "Midnight",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-24",
    "awal": true
   },
   "chasers": {
@@ -22740,6 +22740,11 @@
   "beerus": {
    "tulis": "Beerus",
    "pertama": 1797901561953,
+   "terakhir": "2026-12-24"
+  },
+  "kamehameha": {
+   "tulis": "Kamehameha",
+   "pertama": 1798143427573,
    "terakhir": "2026-12-24"
   }
  },
@@ -72459,7 +72464,7 @@
   "midnight": {
    "tulis": "midnight",
    "pertama": 1787144935969,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-24"
   },
   "strangers": {
    "tulis": "Strangers",
@@ -102264,6 +102269,16 @@
    "tulis": "DRAGONBALLZ",
    "pertama": 1795817175122,
    "terakhir": "2026-12-24"
+  },
+  "fest": {
+   "tulis": "FEST",
+   "pertama": 1798143427573,
+   "terakhir": "2026-12-24"
+  },
+  "merrycursemas": {
+   "tulis": "MERRYCURSEMAS",
+   "pertama": 1798143427573,
+   "terakhir": "2026-12-24"
   }
  },
  "malam-sama-kembar": {
@@ -108413,7 +108428,7 @@
   "kamehameha": {
    "tulis": "Kamehameha",
    "pertama": 1795360017553,
-   "terakhir": "2026-12-22"
+   "terakhir": "2026-12-24"
   },
   "goku": {
    "tulis": "Goku",
@@ -114040,6 +114055,11 @@
    "tulis": "Krampus",
    "pertama": 1797959171187,
    "terakhir": "2026-12-22"
+  },
+  "midnight": {
+   "tulis": "Midnight",
+   "pertama": 1798143427573,
+   "terakhir": "2026-12-24"
   }
  },
  "snipe-for-animals": {
@@ -114953,7 +114973,7 @@
   "kamehameha": {
    "tulis": "Kamehameha",
    "pertama": 1797836359517,
-   "terakhir": "2026-12-22"
+   "terakhir": "2026-12-24"
   },
   "beams": {
    "tulis": "Beams",
@@ -116965,6 +116985,23 @@
   "tacomura": {
    "tulis": "Tacomura",
    "pertama": 1798117900307,
+   "terakhir": "2026-12-24"
+  }
+ },
+ "1-huss-per-click": {
+  "2mil": {
+   "tulis": "2MIL",
+   "pertama": 1798143427573,
+   "terakhir": "2026-12-24"
+  },
+  "basketballs": {
+   "tulis": "Basketballs",
+   "pertama": 1798143427573,
+   "terakhir": "2026-12-24"
+  },
+  "courts": {
+   "tulis": "Courts",
+   "pertama": 1798143427573,
    "terakhir": "2026-12-24"
   }
  }

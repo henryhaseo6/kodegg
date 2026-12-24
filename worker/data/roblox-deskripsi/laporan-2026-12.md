@@ -4998,3 +4998,35 @@ Versi 2026-12-24 20:01 UTC · game baru dipantau / potret pertama
 Kode:
 - BARU · **2MIL** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-24 20:17 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MERRYCURSEMAS** · +1 Sukuna Evolution — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **KRAMPUS** · +1 Sukuna Evolution — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Sukuna Evolution · 240 pemain · [deskripsi](https://www.roblox.com/games/76658223549414/)
+Versi 2026-12-24 20:13 UTC · berubah +2/−2 baris
+  + `🎄CHRISTMAS FEST IS HERE UNTIL JAN 4`
+  + `🎁 CODES: MERRYCURSEMAS, KRAMPUS`
+  − `🗿 WORLD 7 (SOLO LEVELING) IS OUT NOW!`
+  − `🎁 CODES: KAMEHAMEHA, DRAGONBALLZ, SUKUNA, KINGOFCURSES`
+Kode:
+- BARU · **MERRYCURSEMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **KRAMPUS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah kode tidak disebutkan di deskripsi, jadi kolom hadiah dikosongkan.
+
+### Simple Drift · 2207 pemain · [deskripsi](https://www.roblox.com/games/72708474319092/)
+Versi 2026-12-24 20:13 UTC · berubah +0/−9 baris
+  − `🎁 CODE: 12.5K = FREE Encore wrap!`
+  − `🎁 CODE: WINTER = $5,000 + 1 hour of 2x cash!`
+  − `🎁 NEXT CODE @ 17,500 LIKES!`
+  − `🎄 CHRISTMAS LIMITED DROP: 250 Midnight Editions, Dec 25 at 9 AM ET!`
+  − `🎆 2027 COUNTDOWN: a free drop every day, Dec 26 - Jan 1!`
+  − `🎄 ADVENT CALENDAR: a new door every day + Santa's Sleigh Run!`
+  − `'FREIGHTLINER CASCADIA 2020' by liebherr996litronic, CC Attribution, modified.`
+  − `'Lexus LC-500' by Socksthecat, CC Attribution, modified.`
+  − `'Fiat_147' by lael.eugenio, CC Attribution, modified.`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diketik. Hadiah FREE Cuneo 800, $5,000, dan +15% cash didapat dengan bermain dan bergabung grup, bukan lewat kode.
+
