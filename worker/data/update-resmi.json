@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:18:04.838Z",
+ "updatedAt": "2026-12-24T17:22:13.566Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3773,6 +3773,164 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
+    }
+   }
+  ],
+  "mlbb": [
+   {
+    "id": "1585707375770206218",
+    "waktu": "2026-12-24T17:00:07.854Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585703636346998904",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "judul": {
+     "id": "Battle Privileges",
+     "en": "Battle Privileges"
+    },
+    "isi": {
+     "id": "Event Battle Privileges berlangsung 24 sampai 30 Desember dengan bonus naik rank. All Heroes Free Trial dan 100 Skins Free Trial juga tersedia.",
+     "en": "The Battle Privileges event runs from 24 to 30 December with rank-up bonuses. All Heroes Free Trial and 100 Skins Free Trial are also available."
+    },
+    "rincian": {
+     "id": [
+      "Bonus rank: Star Protection, Double Star-Raising Points, dan Double Protection Points",
+      "Trial: All Heroes Free Trial dan 100 Skins Free Trial",
+      "Wilayah: hanya tersedia di wilayah yang dapat kolaborasinya"
+     ],
+     "en": [
+      "Rank bonuses: Star Protection, Double Star-Raising Points, and Double Protection Points",
+      "Trials: All Heroes Free Trial and 100 Skins Free Trial",
+      "Regions: only available in regions where the collab is live"
+     ]
+    }
+   },
+   {
+    "id": "1585707197805891725",
+    "waktu": "2026-12-24T16:30:05.815Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585696078047740014",
+    "jenis": "update",
+    "sampai": "2027-01-06",
+    "judul": {
+     "id": "Bang Bang Mode",
+     "en": "Bang Bang Mode"
+    },
+    "isi": {
+     "id": "Bang Bang Mode, mode 5v5 baru, sudah dibuka sejak 24 Desember. Skill Draft dan Overdrive bergantian tiap minggu, dan Bang Bang Mode Challenge berlangsung sampai 6 Januari.",
+     "en": "Bang Bang Mode, a new 5v5 mode, has been open since 24 December. Skill Draft and Overdrive alternate weekly, and the Bang Bang Mode Challenge runs until 6 January."
+    },
+    "rincian": {
+     "id": [
+      "Aturan: Skill Draft dan Overdrive bergantian tiap minggu; Overdrive berisi cooldown yang jauh lebih pendek",
+      "Hero: bisa dipilih tanpa batasan role",
+      "Gold: didapat lebih cepat",
+      "Final: Base berubah menjadi Golem untuk pertarungan akhir",
+      "Challenge: selesaikan task Bang Bang Mode, 24 Desember sampai 6 Januari, untuk hadiah dan Friend Coins yang bisa ditukar dengan skin tertentu"
+     ],
+     "en": [
+      "Rules: Skill Draft and Overdrive alternate weekly; Overdrive has much shorter cooldowns",
+      "Heroes: can be picked without role restrictions",
+      "Gold: earned faster",
+      "Finale: Bases turn into Golems for the final showdown",
+      "Challenge: complete Bang Bang Mode tasks from 24 December to 6 January for rewards and Friend Coins, which can be redeemed for an eligible skin"
+     ]
+    },
+    "besar": true
+   },
+   {
+    "id": "1585707121951903746",
+    "waktu": "2026-12-24T16:17:22.707Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692877340803164",
+    "jenis": "event",
+    "judul": {
+     "id": "December StarLight Membership",
+     "en": "December StarLight Membership"
+    },
+    "isi": {
+     "id": "December StarLight Membership dijual seharga 300 Diamonds dan berisi skin Suyou \"Frostblade Duelist\", 300 Crystals of Aurora, serta \"Radiant Kits: StarLight\".",
+     "en": "The December StarLight Membership is on sale for 300 Diamonds and includes the Suyou \"Frostblade Duelist\" skin, 300 Crystals of Aurora, and \"Radiant Kits: StarLight\"."
+    },
+    "rincian": {
+     "id": [
+      "Painted Skin: naikkan level StarLight untuk membuka Suyou \"Primoblade Duelist\"",
+      "StarLight Perks: Member bisa membuka Painted Skin Suyou \"Sunblade Duelist\" dengan tambahan 100 Diamonds",
+      "Weekly privileges: pilih kombinasi sendiri sekali seminggu dari lebih dari 100 hero gratis mingguan dan lebih dari 200 skin gratis mingguan",
+      "Star Protection Cards: didapat dari StarLight Tasks untuk mengamankan match promosi Rank",
+      "StarLight Chest: 10 Diamonds per draw, dijamin dapat StarLight Card dalam 50 draw",
+      "StarLight Killing Notification: Savage dan Legendary terlihat oleh kawan dan lawan"
+     ],
+     "en": [
+      "Painted Skin: level up StarLight to unlock Suyou \"Primoblade Duelist\"",
+      "StarLight Perks: Members can unlock the Painted Skin Suyou \"Sunblade Duelist\" for an additional 100 Diamonds",
+      "Weekly privileges: choose your own combination once per week from over 100 weekly free heroes and over 200 weekly free skins",
+      "Star Protection Cards: earned from StarLight Tasks to secure Rank promotion matches",
+      "StarLight Chest: 10 Diamonds per draw, with a StarLight Card guaranteed within 50 draws",
+      "StarLight Killing Notification: allies and enemies can see your Savage and Legendary"
+     ]
+    }
+   },
+   {
+    "id": "1585707089584459946",
+    "waktu": "2026-12-24T16:16:23.120Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692627414556892",
+    "jenis": "update",
+    "judul": {
+     "id": "Stellar Summon: Lightborn series",
+     "en": "Stellar Summon: Lightborn series"
+    },
+    "isi": {
+     "id": "Skin seri Lightborn masuk ke prize pool Stellar Summon untuk waktu terbatas. Draw pertama gratis, dan 1X Draw hanya 20 Crystal of Aurora.",
+     "en": "Lightborn series skins join the Stellar Summon prize pool for a limited time. The first draw is free, and a 1X Draw costs only 20 Crystal of Aurora."
+    },
+    "rincian": {
+     "id": [
+      "Skin: Alucard \"Lightborn - Striker\", Tigreal \"Lightborn - Defender\", Fanny \"Lightborn - Ranger\", Harith \"Lightborn - Inspirer\", dan Granger \"Lightborn - Overrider\"",
+      "Harga: draw pertama gratis, 1X Draw 20 Crystal of Aurora",
+      "StarLight Member: dapat diskon draw tambahan"
+     ],
+     "en": [
+      "Skins: Alucard \"Lightborn - Striker\", Tigreal \"Lightborn - Defender\", Fanny \"Lightborn - Ranger\", Harith \"Lightborn - Inspirer\", and Granger \"Lightborn - Overrider\"",
+      "Cost: first draw is free, 1X Draw is 20 Crystal of Aurora",
+      "StarLight Members: get additional draw discounts"
+     ]
+    }
+   },
+   {
+    "id": "1585707048270827652",
+    "waktu": "2026-12-24T16:15:03.499Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692293459878010",
+    "jenis": "event",
+    "sampai": "2027-01-19",
+    "judul": {
+     "id": "Martis \"Capricorn\" kembali",
+     "en": "Martis \"Capricorn\" returns"
+    },
+    "isi": {
+     "id": "Skin Martis \"Capricorn\" kembali untuk waktu terbatas dengan diskon 30% di minggu pertama. Event berlangsung 22 Desember sampai 19 Januari.",
+     "en": "The Martis \"Capricorn\" skin returns for a limited time with 30% off in the first week. The event runs from 22 December to 19 January."
+    }
+   },
+   {
+    "id": "1585707012891869286",
+    "waktu": "2026-12-24T16:00:05.394Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585688526534484038",
+    "jenis": "event",
+    "judul": {
+     "id": "Lucky Flip kolaborasi Avatar: The Last Airbender",
+     "en": "Avatar: The Last Airbender Lucky Flip"
+    },
+    "isi": {
+     "id": "Lucky Flip sudah dibuka dengan skin kolaborasi eksklusif Kadita \"Katara\". Hanya tersedia di wilayah yang dapat kolaborasinya.",
+     "en": "Lucky Flip is now open with the collab-exclusive skin Kadita \"Katara\". Only available in regions where the collab is released."
+    },
+    "rincian": {
+     "id": [
+      "Skin: Kadita \"Katara\" bisa didapat lewat Lucky Flip",
+      "Shop: Recall Effect Pack, Killing Notification Pack, dan Interactive Effect Pack dijual terbatas di Shop dalam game"
+     ],
+     "en": [
+      "Skin: Kadita \"Katara\" can be won through Lucky Flip",
+      "Shop: the Recall Effect Pack, Killing Notification Pack, and Interactive Effect Pack are available for a limited time in the in-game Shop"
+     ]
     }
    }
   ],
@@ -8181,7 +8339,17 @@
   "1585706369292439553": "74a82d98987b",
   "1585706694556520551": "1f7a15e80631",
   "1585706631856005270": "90460208583e",
-  "1585706518622507062": "a6a1cef06f69"
+  "1585706518622507062": "a6a1cef06f69",
+  "1585707012891869286": "2796dc4ff125",
+  "1585707048270827652": "81a3f4f8076e",
+  "1585707089584459946": "e657519134e3",
+  "1585707121951903746": "bcc9801d4453",
+  "1585707162553032858": "f9128c664bcb",
+  "1585707197805891725": "fb9498c30e31",
+  "1585707248284340317": "f595aba6a643",
+  "1585707375770206218": "09ac26b27b0a",
+  "1585707499137405038": "753485628fbd",
+  "1585706842989010995": "f227073d45b7"
  },
  "ditahan": []
 }
