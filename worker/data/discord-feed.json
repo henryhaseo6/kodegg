@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:53:07.980Z",
+ "updatedAt": "2026-12-24T18:11:10.863Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,38 +31,15 @@
   "1583710403215630387": "1585656579523477576",
   "1583839939781599292": "1585670929055482120",
   "1584088213268594859": "1585678023129170021",
-  "1584114733475438642": "1585716138141028355",
+  "1584114733475438642": "1585719276927586384",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585684666218717239",
-  "1584636479571886150": "1585715408718008412",
+  "1584636479571886150": "1585719180521377883",
   "1584951581517021235": "1585633607408680971",
   "1585613661584494734": "1585708560719810591",
   "1585708586577952921": "1585714435690078341"
  },
  "pesan": [
-  {
-   "id": "1583071821358563382",
-   "waktu": "2026-12-17T10:42:14.264000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1583068998591975530",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kuota": 1,
-   "bahasa": "ko",
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2133510013444296971) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2133502487932154359) Version 4.0 Merchandise"
-  },
-  {
-   "id": "1583071978976186493",
-   "waktu": "2026-12-17T10:42:51.843000+00:00",
-   "jenis": "follow",
-   "game": "sdsgc",
-   "platform": "mobile",
-   "server": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
-   "kandidat": []
-  },
   {
    "id": "1583072751613378674",
    "waktu": "2026-12-17T10:45:56.054000+00:00",
@@ -14089,30 +14066,12 @@
    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585696303118024986",
    "channelAsal": "Mobile Legends: Bang Bang #official-news",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The Bang Bang Mode Challenge will run from 12/24 to 01/06! Complete designated Bang Bang Mode tasks during the event to earn rewards and Friend Coins. Redeem your Friend Coins for an eligible skin. 5v5 gets a shake-up with a different way to play every week! Bang Bang Mode is now",
    "ai": true,
-   "gambarSejak": "2026-12-24T17:22:50.987Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-24T17:34:55.873Z",
-    "gambar": 1,
-    "jejak": [
-     "MMORDE",
-     "BANG",
-     "BANG",
-     "S43",
-     "STAY TUNED",
-     "Tôn Ta Evt",
-     "ANbGRwzoв",
-     "BANG BANG MODE CHALLENGE TASKS."
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1585707375770206218",
@@ -14412,23 +14371,24 @@
    "platform": "roblox",
    "server": "Fisch",
    "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585714343029252320",
-   "channelAsal": null,
-   "kode": [
-    {
-     "code": "RBJPUGQ9UWEQ3RQC",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "RBTS5UKUM4ZK7D26",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
+   "channelAsal": "Fisch #announcements",
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "RBJPUGQ9UWEQ3RQC RBTS5UKUM4ZK7D26 TWO MORE ONES THAT I DIDNT REALIZE I HAD OK BYE UNTIL TMRW I LOVE YALLL !!!!!!!!!!! MERRY FISCHMAS AND HAPPY SANTA WISHES!",
+   "ragu": [
+    {
+     "code": "RBJPUGQ9UWEQ3RQC",
+     "beda": true,
+     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
+    },
+    {
+     "code": "RBTS5UKUM4ZK7D26",
+     "beda": true,
+     "alasan": "AI membacanya sebagai kode, tapi aturan tidak"
+    }
+   ],
    "ai": true
   },
   {
@@ -14503,6 +14463,37 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "📢 ปรับเงื่อนไขจุติ 6–10 ครับ • เอาเงื่อนไข \"เล่นเอง 5 วัน วันละ 45 นาที\" ออกแล้ว • จุติ 6–10 รอ 5 วันเท่ากันทุกครั้ง นับ 5 วันเต็มจากเวลาที่จุติครั้งล่าสุด เงื่อนไขอื่นเหมือนเดิมครับ 🙏",
+   "ai": true
+  },
+  {
+   "id": "1585719180521377883",
+   "waktu": "2026-12-24T18:01:53.874000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585696303118024986",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584636479571886150",
+   "kandidat": [],
+   "cuplikan": "The Bang Bang Mode Challenge will run from 12/24 to 01/06! Complete designated Bang Bang Mode tasks during the event to earn rewards and Friend Coins. Redeem your Friend Coins for an eligible skin. 5v5 gets a shake-up with a different way to play every week! Bang Bang Mode is now",
+   "gambarSejak": "2026-12-24T18:11:10.829Z",
+   "ai": true
+  },
+  {
+   "id": "1585719276927586384",
+   "waktu": "2026-12-24T18:00:10.115Z",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585718745324585030",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "MLBB × SpongeBob SquarePants collab items are making a LIMITED-TIME RETURN! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and",
    "ai": true
   }
  ]

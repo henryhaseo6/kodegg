@@ -4953,3 +4953,22 @@ Kode:
 - **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 - **LUFFY** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-24 18:25 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 6 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WORLD14** · +1 Shadow Army — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **WORLD15** · +1 Shadow Army — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Shadow Army · 589 pemain · [deskripsi](https://www.roblox.com/games/136585124998723/)
+Versi 2026-12-24 18:11 UTC · berubah +1/−1 baris
+  + `🎁 CODES: WORLD1RESTART2, WORLD12, SORRYFORRESTART, WORLD13, WORLD14, WORLD15`
+  − `🎁 CODES: WORLD1RESTART2, WORLD12, SORRYFORRESTART, WORLD13`
+Kode:
+- **WORLD1RESTART2** — ada di ARSIP (expired) di sumber → tidak tampil
+- **WORLD12** — ada di ARSIP (expired) di sumber → tidak tampil
+- **SORRYFORRESTART** — ada di ARSIP (expired) di sumber → tidak tampil
+- **WORLD13** — ada di ARSIP (expired) di sumber → tidak tampil
+- BARU · **WORLD14** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **WORLD15** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

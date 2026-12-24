@@ -1,9 +1,24 @@
 {
- "updatedAt": "2026-12-24T18:21:38.606Z",
+ "updatedAt": "2026-12-24T18:26:01.331Z",
  "v": 1,
  "versi": 5,
  "update": {
   "1-anime-destroy-planet": [
+   {
+    "id": "1585718880729860618",
+    "waktu": "2026-12-24T18:00:42.398Z",
+    "url": "https://www.roblox.com/events/1995058835250872918",
+    "jenis": "event",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Christmas Admin Abuse: hujan hadiah dan Living Planet",
+     "en": "Christmas Admin Abuse: gift rain and the Living Planet"
+    },
+    "isi": {
+     "id": "Event satu jam di malam Natal: Santa terbang di atas map dan menurunkan hujan hadiah, serta Living Planet bangun lagi. Di akhir event, pintu ke NEW WORLD akan terbuka.",
+     "en": "A one-hour event on Christmas Eve: Santa flies over the map and makes it rain gifts, and the Living Planet wakes up again. At the very end, a door opens to a NEW WORLD."
+    }
+   },
    {
     "id": "1583906912658172730",
     "waktu": "2026-12-19T18:00:35.545Z",
@@ -2280,6 +2295,23 @@
     }
    }
   ],
+  "elemental-dungeons": [
+   {
+    "id": "1585718818293241326",
+    "waktu": "2026-12-24T18:00:27.512Z",
+    "url": "https://www.roblox.com/events/1725448361124954890",
+    "jenis": "jadwal",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Sanguine Update rilis 24 Desember",
+     "en": "Sanguine Update launches on 24 December"
+    },
+    "isi": {
+     "id": "Sanguine, element baru di Elemental Dungeons, hadir pada 24 Desember.",
+     "en": "Sanguine, a new element in Elemental Dungeons, arrives on 24 December."
+    }
+   }
+  ],
   "elemental-magic-arena": [
    {
     "id": "1583483977728209837",
@@ -3407,6 +3439,20 @@
    }
   ],
   "knife-duels": [
+   {
+    "id": "1585723964838354100",
+    "waktu": "2026-12-24T18:20:54.544Z",
+    "url": "https://www.roblox.com/events/7201835817002730137",
+    "jenis": "update",
+    "judul": {
+     "id": "Secret Update: case, exclusive bundle, dan knife type baru",
+     "en": "Secret Update: new case, exclusive bundles and knife type"
+    },
+    "isi": {
+     "id": "Secret Update membawa satu case baru, 2 exclusive bundle baru, dan satu knife type baru.",
+     "en": "The Secret Update brings a new case, 2 new exclusive bundles and a new knife type."
+    }
+   },
    {
     "id": "1584276831824581930",
     "waktu": "2026-12-20T18:30:31.147Z",
@@ -4536,6 +4582,23 @@
      ]
     },
     "besar": true
+   }
+  ],
+  "pets-universe": [
+   {
+    "id": "1585718843211853369",
+    "waktu": "2026-12-24T18:00:33.453Z",
+    "url": "https://www.roblox.com/events/9082818337349698167",
+    "jenis": "event",
+    "sampai": "2026-12-24",
+    "judul": {
+     "id": "Event Natal: Alpha Presents gratis dari Advent Calendar",
+     "en": "Christmas event: free Alpha Presents from the Advent Calendar"
+    },
+    "isi": {
+     "id": "Present 24 Desember di Advent Calendar berisi 3 Alpha Presents, 100 Presents, 100 Festive Keys, 5 Festive Potions, 3 Santa Dice, dan boost. Selama event, Santa datang tiap jam dan menjatuhkan hadiah.",
+     "en": "The December 24 Present in the Advent Calendar gives 3 Alpha Presents, 100 Presents, 100 Festive Keys, 5 Festive Potions, 3 Santa Dice and boosts. During the event, Santa visits hourly and drops gifts."
+    }
    }
   ],
   "petsim99": [
@@ -8287,7 +8350,13 @@
   "1585715567904428092": "d6314ccc71c0",
   "1585719276927586384": "c493d9b1d13c",
   "1585723840666013737": "8ce655a13584",
-  "1585723705529471009": "cc889ac2d0ba"
+  "1585723705529471009": "cc889ac2d0ba",
+  "1585718730502236829": "419ab88fd8ec",
+  "1585718771413940338": "3436bf385b6a",
+  "1585723964838354100": "52dec258d52b",
+  "1585718843211853369": "48130a4af8c2",
+  "1585718818293241326": "12d40ae9c935",
+  "1585718880729860618": "2474c61f95da"
  },
  "ditahan": []
 }
