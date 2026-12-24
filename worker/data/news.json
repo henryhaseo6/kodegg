@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-24T07:01:51.226Z",
+  "updatedAt": "2026-12-24T08:01:42.141Z",
   "counts": {
     "active": 110,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "[Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event!",
+        "id": "[Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event!"
+      },
+      "excerpt": {
+        "en": "It's time to shine a spotlight on the Honkai: Star Rail × Zenless Zone Zero Collaboration! Create original art, memes, or discussions focused on the Honkai: Star Rail × Zenless Zon",
+        "id": "It's time to shine a spotlight on the Honkai: Star Rail × Zenless Zone Zero Collaboration! Create original art, memes, or discussions focused on the Honkai: Star Rail × Zenless Zon"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/21/3e1286c4e2398874bf0c2b4080f498f9_6476015781092971938.jpg",
+      "url": "https://www.hoyolab.com/article/47929156",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T08:00:02.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -166,22 +182,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
-        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
-      },
-      "excerpt": {
-        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
-        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
-      "url": "https://www.hoyolab.com/article/47913649",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -194,6 +194,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
       "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -1076,22 +1092,6 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5919",
       "source": "Wuthering Waves",
       "publishedAt": "2026-12-14T09:33:31.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
-        "id": "Radio Pengembang | Tukar Karakter Pilihan Gratis dan Preview Pembaruan Gameplay"
-      },
-      "excerpt": {
-        "en": "A brand-new volume of the Developer Radio is here~ Come check out all the latest updates!",
-        "id": "Volume baru Radio Pengembang telah hadir~ Ayo lihat ada informasi baru apa saja!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
-      "url": "https://www.hoyolab.com/article/47788144",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-14T04:00:06.000Z"
     },
     {
       "game": "gi",

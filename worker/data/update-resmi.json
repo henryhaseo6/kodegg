@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T07:11:33.138Z",
+ "updatedAt": "2026-12-24T08:07:42.900Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -515,6 +515,21 @@
    }
   ],
   "anime-dimensions": [
+   {
+    "id": "1585567847689305170",
+    "waktu": "2026-12-24T08:00:33.315Z",
+    "url": "https://www.roblox.com/events/8842621343492080273",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Christmas Part 3 dan 2X Event",
+     "en": "Christmas Part 3 and 2X Event"
+    },
+    "isi": {
+     "id": "2X Event berlangsung mulai 24 Desember sampai 4 Januari.",
+     "en": "The 2X Event runs from 24 December to 4 January."
+    }
+   },
    {
     "id": "1583227457421533971",
     "waktu": "2026-12-17T21:00:40.793Z",
@@ -1103,6 +1118,22 @@
     "isi": {
      "id": "Tiga kendaraan baru akan hadir di game dan bisa dijelajahi di map. Update Vehicles ini menghadirkan ketiga kendaraan tersebut.",
      "en": "Three new vehicles are arriving in the game and can be explored on the map. The Vehicles Update brings all three vehicles."
+    }
+   }
+  ],
+  "build-a-muay-thai-gym": [
+   {
+    "id": "1585462078696295547",
+    "waktu": "2026-12-24T01:00:16.022Z",
+    "url": "https://www.roblox.com/events/8109480272361292555",
+    "jenis": "update",
+    "judul": {
+     "id": "XMAS Update: Christmas Banana Tree dan 4 fighter eksklusif",
+     "en": "XMAS Update: Christmas Banana Tree and 4 exclusive fighters"
+    },
+    "isi": {
+     "id": "Christmas Banana Tree yang limited bisa dibuka, dengan 4 Christmas fighter eksklusif untuk dikoleksi. Snowman, Cookie, Elf, dan Santa juga hadir.",
+     "en": "The limited Christmas Banana Tree can be opened, with 4 exclusive Christmas fighters to collect. Snowman, Cookie, Elf and Santa are also featured."
     }
    }
   ],
@@ -7312,7 +7343,10 @@
   "1585552667613464161": "552db92fcab1",
   "1585554405959909259": "fd7426fe7c42",
   "1585552099301654609": "277f183d18a2",
-  "1585553174138191993": "3e7ca7529315"
+  "1585553174138191993": "3e7ca7529315",
+  "1585567847689305170": "5d1301d3eeb4",
+  "1585463369589164938": "93eb67a83a0c",
+  "1585462078696295547": "b47a813aba5f"
  },
  "ditahan": []
 }

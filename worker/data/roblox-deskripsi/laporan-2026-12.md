@@ -4624,3 +4624,60 @@ Kode:
 - **350KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Diambil dari 'RECENT CODES (PRESS P IN GAME)', yaitu kode terbaru yang masih berlaku. '360K LIKES FOR NEXT CODE' adalah target like, bukan kode. Tidak ada hadiah yang disebut.
 
+## 2026-12-24 08:07 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 4 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **233Kp69** · Arise-Shadow Hunt — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2026Christmas** · Reborn Skills Master — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Slayer Blade · 77 pemain · [deskripsi](https://www.roblox.com/games/15744137588/)
+Versi 2026-12-24 08:01 UTC · berubah +8/−5 baris
+  + `Update Preview – December 24, 2026`
+  + `Christmas Event: new weapons, new equipment, new fruits, new mounts`
+  + `Increased Holiday Buffs`
+  + `Left-side UI optimization; Dragon Ball, gacha, and other bug fixes`
+  + `World 7 and World 13 Machines: added higher-tier accessories`
+  + `Price optimization for various machine items`
+  + `Preview for December 31 or January 7:`
+  + `Higher-tier tower climb and related machines, pet equipment`
+  − `December 17, 2026 Update (CODE: V51121)`
+  − `1.New Season Pass & Return Pass`
+  − `2.Map teleport and function menu quick-access optimization`
+  − `Estimated for December 24 or 31:`
+  − `Christmas event, new tower climb adjustments, increased reward multipliers, and other suitable player suggestions`
+Kode: tidak ada
+Catatan AI: Kode welcome, updascension, dan GladGame termasuk 'Previous game codes' sehingga sudah tidak berlaku. 'New like code' hanya berupa target like (1000 dan 2000 likes), bukan kode yang ditulis.
+
+### Arise-Shadow Hunt · 187 pemain · [deskripsi](https://www.roblox.com/games/115317601829407/)
+Versi 2026-12-24 08:01 UTC · berubah +1/−1 baris
+  + `December 24, 2026 Update (CODE: 233Kp69)`
+  − `Update Preview – December 21, 2026 (Code: 5JhKp69)`
+Kode:
+- BARU · **233Kp69** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Dream Car Collection · 529 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-24 08:01 UTC · berubah +1/−2 baris
+  + `🚨 ADMIN ABUSE + UPDATE TODAY!`
+  − `🍀X5 SECRET LUCK FOR 24 HOURS!`
+  − `(make up for update delay :p)`
+Kode:
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Reborn Skills Master · 19 pemain · [deskripsi](https://www.roblox.com/games/111286862556527/)
+Versi 2026-12-24 08:01 UTC · berubah +5/−6 baris
+  + `December 24, 2026 Update (CODE: 2026Christmas)`
+  + `Map teleport and function menu quick-access optimization`
+  + `Christmas event update`
+  + `Added 9 new halos`
+  + `Left-side UI optimization`
+  − `December 17, 2026 Update (CODE: sG1H369)`
+  − `1.New Season Pass & Return Pass`
+  − `2.Dragon Ball Event (find Dragon Balls on maps, upgrade stats, and earn rewards)`
+  − `3.Accessory Gacha tier and pity optimization`
+  − `Estimated for December 24 or 31:`
+  − `Dragon Ball, teleport optimization, increased reward multipliers, and other suitable player suggestions`
+Kode:
+- **welcome** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **2026Christmas** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

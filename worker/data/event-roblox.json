@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T07:07:54.378Z",
+ "updatedAt": "2026-12-24T08:07:42.902Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -414,14 +414,6 @@
     "judul": "Update 3",
     "mulai": "2026-12-24T14:00:00.000Z",
     "akhir": "2026-12-25T14:00:00.000Z"
-   }
-  ],
-  "anime-dimensions": [
-   {
-    "id": "8842621343492080273",
-    "judul": "CHRISTMAS PART 3",
-    "mulai": "2026-12-24T08:00:33.315Z",
-    "akhir": "2027-01-04T08:00:33.315Z"
    }
   ],
   "anime-expeditions": [
@@ -1272,6 +1264,14 @@
     "judul": "Customer Quests!",
     "mulai": "2026-12-24T18:00:38.187Z",
     "akhir": "2026-12-27T18:00:38.187Z"
+   }
+  ],
+  "cookie-playground": [
+   {
+    "id": "8695586744896193184",
+    "judul": "50 NEW TOYS!",
+    "mulai": "2027-01-02T17:00:57.521Z",
+    "akhir": "2027-01-16T17:00:57.521Z"
    }
   ],
   "country-battles": [
@@ -3602,6 +3602,14 @@
     "judul": "CHRISTMAS PARTY",
     "mulai": "2026-12-26T14:00:47.061Z",
     "akhir": "2026-12-26T15:30:47.061Z"
+   }
+  ],
+  "the-woods": [
+   {
+    "id": "3622184312560026272",
+    "judul": "HUGE UPDATE",
+    "mulai": "2026-12-24T18:00:08.350Z",
+    "akhir": "2027-01-29T18:00:08.350Z"
    }
   ],
   "throw-a-coin": [
