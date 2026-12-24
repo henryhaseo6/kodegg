@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:48:26.160Z",
+ "updatedAt": "2026-12-24T11:01:21.450Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,7 +29,7 @@
   "1583710403215630387": "1585607465217695925",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585606841641996420",
+  "1584114733475438642": "1585613280481910825",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585607853132218472",
   "1584636479571886150": "1585533062534664276",
@@ -13395,6 +13395,21 @@
     }
    ],
    "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1769875140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
+   "ai": true
+  },
+  {
+   "id": "1585613280481910825",
+   "waktu": "2026-12-24T11:00:34.208Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585613149917155380",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136054285959897360) Ver. 3.9 Mane's Bulletin | Discord Community Leaderboard Results Thank you to Timekeepers for",
    "ai": true
   }
  ]

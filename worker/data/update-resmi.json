@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:53:40.335Z",
+ "updatedAt": "2026-12-24T11:07:05.607Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1166,6 +1166,22 @@
     "isi": {
      "id": "Update 10 menambahkan gamemode baru, fitur quality of life, dan beberapa rework.",
      "en": "Update 10 adds a brand new gamemode, quality of life features, and some reworks."
+    }
+   }
+  ],
+  "build-an-engine": [
+   {
+    "id": "1585613006439321866",
+    "waktu": "2026-12-24T11:00:00.000Z",
+    "url": "https://www.roblox.com/events/6914516082801902355",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update bawa 3 engine baru",
+     "en": "Christmas Update brings 3 new engines"
+    },
+    "isi": {
+     "id": "Build an Engine akan mendapat tiga engine baru dan beberapa fitur kecil. Engine favorit bisa di-tune, diuji di dyno, dan dipakai balapan melawan teman.",
+     "en": "Build an Engine is getting three new engines along with a few smaller features. You can tune your favorite, put it on the dyno, and race your friends."
     }
    }
   ],
@@ -7456,7 +7472,9 @@
   "1585604797766307923": "0ff6b3828aa7",
   "1585607853132218472": "1228e40a6845",
   "1585606978099486864": "bcae059cd68e",
-  "1585607465217695925": "b75f4aaf3752"
+  "1585607465217695925": "b75f4aaf3752",
+  "1585613006439321866": "8585488da69b",
+  "1585613280481910825": "28e79925075f"
  },
  "ditahan": []
 }
