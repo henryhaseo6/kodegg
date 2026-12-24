@@ -184,7 +184,7 @@ export const GAMES = {
     // ke feed KodeGG (src/sources/discord-resmi.mjs) — pengumuman kuponnya
     // menyebut kode + "expires on <t:…>" sendiri, jadi ada sumber yang jujur lagi.
     codeSource: "redeemtracker",
-    redeemUrl: "https://coupon.kakaogames.com/guardiantales/en/",
+    redeemUrl: null, // halaman kupon lama milik Kakao Games; Kong Studios (penerbit sejak 27 Okt 2026) belum mengumumkan yang baru
     genres: ["action", "adventure", "rpg"],
     appleId: "com.kakaogames.gdts",
     androidId: "com.kakaogames.gdts",

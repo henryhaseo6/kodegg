@@ -53,6 +53,7 @@ import { RIWAYAT_KINGSHOT } from "./riwayat-kingshot.mjs";
 import { RIWAYAT_WUWA } from "./riwayat-wuwa.mjs";
 import { RIWAYAT_E7 } from "./riwayat-e7.mjs";
 import { RIWAYAT_SXS } from "./riwayat-sxs.mjs";
+import { RIWAYAT_GTALES } from "./riwayat-gtales.mjs";
 import { RIWAYAT_NIKKE } from "./riwayat-nikke.mjs";
 import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
@@ -740,15 +741,8 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-09-27T03:01:39Z", id: "1553602496390373496", mati: true,
       teks: "HoYoLAB Vyn's Birthday Event\n\nSend your birthday wishes to Vyn in the comment section to get a FREE Profile Page Background Image, redemption code for S-Chips, & more!\n\nJoin Now>>\nhttps://hoyo.link/wZOYqQ0BD\n\nRedeem HBDVyn2026 Rewards>>\nhttps://hoyo.link/6mzNbCpd6" },
   ].map(({ id, ...e }) => ({ game: "tot", platform: "mobile", server: "Tears of Themis Official Server #twitter-announcements", url: `https://discord.com/channels/836849831413547019/836849832236154973/${id}`, ...e })),
-  // Guardian Tales — #news
-  ...[
-    { waktu: "2025-11-28T10:18:44Z", id: "1443908966429229138",
-      teks: "Coupon Code Sighted\n\nClaim \"GTBF2025\" to receive 10 Summon Controllers and 10 Selectable Summon Controllers\n\nMake haste! It expires on <t:1764687540:F>\n\nhttps://kg.games/GTcoupon" },
-    { waktu: "2025-07-22T10:01:19Z", id: "1397156549817798677",
-      teks: "From now until <t:1755529140:F>, you can redeem the \"GT5forever\" code in-game or here https://coupon.kakaogames.com/guardiantales/en/" },
-    { waktu: "2024-12-23T14:04:52Z", id: "1320754001767174285",
-      teks: "Thanks to everyone for tuning in to our Christmas Special Livestream\n\nHere's another code for all of you:\n**specialxmastream**\nhttps://kg.games/ActiveCodes\nMobile: EU, NA, LA, OC, and SEA.\nExpires on <t:1735657140:F>" },
-  ].map(({ id, ...e }) => ({ game: "gtales", platform: "mobile", server: "Guardian Tales Official #news", url: `https://discord.com/channels/685074259910852633/685130472224849932/${id}`, ...e })),
+  // Guardian Tales — #news, ekspor lengkap 24 Des 2026 (riwayat-gtales.mjs)
+  ...RIWAYAT_GTALES,
   // Diablo Immortal — #announcements (server KOMUNITAS → sumber "Discord komunitas")
   ...[
     { waktu: "2026-11-20T22:14:24Z", id: "1573461538684145684", mati: true,
