@@ -1235,6 +1235,8 @@ export const PENGUMUMAN_MANUAL = [
     // Dicocokkan dengan teks utuh event-nya 24 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
     { game: "rensselaer-county", nama: "Rensselaer County", event: "5730040511794905753", waktu: "2026-12-23T23:30:01Z", teks: "CODE: CHRISTMAS26", kode: [{ code: "CHRISTMAS26" }] },
     { game: "monster-forest", nama: "Monster Forest", event: "8191226136871699092", waktu: "2026-12-24T09:50:05Z", teks: "December 24, 2026 Update (CODE: 2026Christmas)", kode: [{ code: "2026Christmas" }] },
+    // Dicocokkan dengan teks utuh event-nya 25 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
+    { game: "decorate-a-cake", nama: "Decorate a Cake", event: "979208251690320473", waktu: "2026-12-24T20:00:49Z", teks: "LIMITED Christmas Party\nCode: XMAS", kode: [{ code: "XMAS" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
