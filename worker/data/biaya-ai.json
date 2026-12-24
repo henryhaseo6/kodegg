@@ -56,11 +56,13 @@
    "update-codes:kode": 0.096786
   },
   "2026-12-24": {
-   "update-codes:entri": 0.009734,
+   "update-codes:entri": 0.034288,
    "update-codes:ringkasan": 0.007448,
-   "update-codes:periksa": 0.006888,
-   "update-codes:catatan": 0.001609,
-   "update-codes:saring": 0.001205
+   "update-codes:periksa": 0.015556,
+   "update-codes:catatan": 0.003252,
+   "update-codes:saring": 0.00238,
+   "update-codes:deskripsi": 0.001107,
+   "update-codes:panduan": 0.031032
   }
  }
 }

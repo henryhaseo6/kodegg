@@ -4539,3 +4539,53 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** project-wheelie (game baru dipantau / potret pertama)
 
+## 2026-12-24 01:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 4 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **STRONGEST** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ABSOLUTEZERO** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SWITCHER** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Doomsday Defense · 2097 pemain · [deskripsi](https://www.roblox.com/games/123470341560169/)
+Versi 2026-12-24 01:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode secara umum tanpa menuliskan kode apa pun.
+
+### Jujutsu Ragdoll · 6377 pemain · [deskripsi](https://www.roblox.com/games/73856467901047/)
+Versi 2026-12-24 01:01 UTC · berubah +13/−12 baris
+  + `STRONGEST : $500 + 2x XP & cash, 15 min`
+  + `ABSOLUTEZERO : $600`
+  + `SWITCHER : $400 + 2x XP & cash, 15 min`
+  + `❄️ WINTER UPDATE: 3 NEW FIGHTERS`
+  + `🔴 TOMORROW'S STRONGEST: every punch is a Black Flash`
+  + `🧊 ABSOLUTE ZERO: freeze everyone, then shatter the ice`
+  + `👏 SWITCHER: clap and trade places (Early Access)`
+  + `🌃 NIGHT PARADE: endless waves, new monsters and giant bosses`
+  + `🦘 Double jump, dash and your own keys`
+  + `💥 Real ragdoll physics: dummies fly and smash through walls`
+  + `👊 18 fighters, plus weapons like the tri-staff and cleaver`
+  + `☝️ Find all 20 Cursed Relics on your way to the Cursed King!`
+  − `DELAY : $500 + 2x XP & cash, 15 min (sorry for the wait!)`
+  − `DEFENSEATTORNEY : $600`
+  − `LIGHTNINGGOD : $500 + 2x XP & cash, 15 min`
+  − `SHRINE : $400 + 2x XP & cash, 15 min`
+  − `⚖️ COURT & STORM UPDATE`
+  − `⚖️ New fighter DEFENSE ATTORNEY`
+  − `⚡ New fighter LIGHTNING GOD`
+  − `🔪 VESSEL: REWORK`
+  − `💥 Real ragdoll physics: dummies fly apart and smash through walls`
+  − `👊 13 fighters, plus weapons like the tri-staff and cleaver`
+  − `☝️ Eat all 20 Cursed Relics to become the Cursed King!`
+  − `👹 Map bosses, a caged boss and the Night Parade event`
+Kode:
+- BARU · **STRONGEST** — hadiah: $500 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **ABSOLUTEZERO** — hadiah: $600 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SWITCHER** — hadiah: $400 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHRISTMAS** — hadiah: $400 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### The Woods · 2223 pemain · [deskripsi](https://www.roblox.com/games/74839905851803/)
+Versi 2026-12-24 01:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis, deskripsi hanya menyebut kode ada di tab CODES.
+

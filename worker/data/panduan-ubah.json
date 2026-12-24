@@ -711,6 +711,34 @@
    "pada": "2026-12-23T16:18:03.461Z",
    "sebab": "ditulis",
    "diputus": "2026-12-23T18:16:20.461Z"
+  },
+  {
+   "id": "12e99fd1fa",
+   "kunci": [
+    "baris",
+    "Golden Presents and the holiday guns",
+    "North Pole Raid"
+   ],
+   "bagian": "Golden Presents and the holiday guns",
+   "nama": "North Pole Raid",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Tiap kemenangan bisa menjatuhkan 1, dan kemenangan pertama hari itu pasti memberi 1.",
+    "en": "Every win can drop 1, and your first win of the day always gives 1."
+   },
+   "kutipan": "• Every raid win can drop one, and your first North Pole win each day gives one for sure",
+   "alasan": "Golden Presents bisa jatuh dari kemenangan raid mana pun, bukan cuma North Pole; jaminan harian tetap khusus North Pole.",
+   "baru": {
+    "id": "Tiap kemenangan raid bisa menjatuhkan 1, dan kemenangan pertama hari itu di North Pole pasti memberi 1.",
+    "en": "Every raid win can drop 1, and your first North Pole win of the day always gives 1."
+   },
+   "game": "operation-z-day",
+   "pesan": "1585454661463627896",
+   "waktu": "2026-12-24T00:30:47.616Z",
+   "url": "https://www.roblox.com/events/1616418928158966373",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-24T01:06:57.208Z"
   }
  ],
  "dibaca": {
@@ -931,6 +959,7 @@
   "1585392088034578643": "1a786ec88c58",
   "1585441527994523774": "0b58378d9b18",
   "1585443987584450754": "d2b52482da4a",
-  "1585446999619492736": "4df671c9c6e0"
+  "1585446999619492736": "4df671c9c6e0",
+  "1585454661463627896": "37e226bd96e5"
  }
 }

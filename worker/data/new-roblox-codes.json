@@ -1,5 +1,16 @@
 {
-  "generatedAt": "2026-12-24T00:03:33.206Z",
+  "generatedAt": "2026-12-24T01:01:53.952Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "the-woods",
+      "count": 1,
+      "fresh": []
+    },
+    {
+      "game": "doomsday-defense",
+      "count": 6,
+      "fresh": []
+    }
+  ]
 }

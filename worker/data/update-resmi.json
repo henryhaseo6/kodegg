@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T00:15:38.276Z",
+ "updatedAt": "2026-12-24T01:06:52.010Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3830,17 +3830,36 @@
    {
     "id": "1584855977298231400",
     "waktu": "2026-12-22T08:48:41.788Z",
-    "url": "https://discord.com/channels/741281919135907991/1580542446713053204/1584855187091103745",
-    "jenis": "jadwal",
+    "url": "https://www.roblox.com/events/1616418928158966373",
+    "jenis": "update",
     "sampai": "2026-12-24",
     "judul": {
-     "id": "Jadwal update 24 Desember",
-     "en": "Update scheduled for 24 December"
+     "id": "Holiday Mega Update Pt. 2",
+     "en": "Holiday Mega Update Pt. 2"
     },
     "isi": {
-     "id": "Update dijadwalkan rilis pada 24 Desember 2026 pukul 00:30 UTC.",
-     "en": "The update is scheduled for 24 December 2026 at 00:30 UTC."
-    }
+     "id": "Raid baru THE NORTH POLE untuk 20 pemain dan satu set holiday gun baru di event shop. Raid dan event shop tersedia sampai 3 Januari.",
+     "en": "A new raid, THE NORTH POLE, for up to 20 players, and a new set of holiday guns in the event shop. The raid and the event shop are available until January 3."
+    },
+    "rincian": {
+     "id": [
+      "THE NORTH POLE: raid baru untuk sampai 20 pemain, di Nightmare dan Extinction",
+      "Holiday gun: satu set holiday gun baru di event shop",
+      "Mythic Implants: Mythic Implant baru untuk operator",
+      "Golden Presents: tiap kemenangan raid bisa drop satu, dan kemenangan pertama di North Pole tiap hari pasti memberi satu",
+      "Golden Presents: dipakai untuk membeli holiday gun terkuat",
+      "Batas waktu: raid dan event shop tersedia sampai 3 Januari"
+     ],
+     "en": [
+      "THE NORTH POLE: a new raid for up to 20 players, on Nightmare and Extinction",
+      "Holiday guns: a whole set of new holiday guns in the event shop",
+      "Mythic Implants: new Mythic Implants for your operators",
+      "Golden Presents: every raid win can drop one, and your first North Pole win each day gives one for sure",
+      "Golden Presents: spend them on the strongest holiday guns",
+      "Time limit: the raid and the event shop are available until January 3"
+     ]
+    },
+    "besar": true
    }
   ],
   "petsim99": [
@@ -7123,7 +7142,8 @@
   "1585445732562181348": "3f7b665e93ad",
   "1585439368259713392": "442d37d11fee",
   "1585439479958306326": "13d9b6ace5ff",
-  "1585446999619492736": "4df671c9c6e0"
+  "1585446999619492736": "4df671c9c6e0",
+  "1585454661463627896": "37e226bd96e5"
  },
  "ditahan": []
 }

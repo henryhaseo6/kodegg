@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-24T00:15:38.284Z",
+ "updatedAt": "2026-12-24T01:06:52.015Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1585454661463627896",
+   "game": "operation-z-day",
+   "waktu": "2026-12-24T00:30:47.616Z",
+   "url": "https://www.roblox.com/events/1616418928158966373",
+   "poin": [
+    {
+     "no": "mendatang2",
+     "bagian": "Yang akan datang",
+     "teks": "Event Natal sampai 4 Januari, 06.00 WIB — Slay Bells, event shop, dan raid North Pole berakhir bersamaan. Belanjakan bells-mu sebelum itu.",
+     "jenis": "berubah",
+     "kutipan": "The raid and the event shop are only here until January 3!",
+     "alasan": "Catatan menulis event Natal, termasuk raid North Pole dan event shop, berakhir 4 Januari 06.00 WIB, tapi pengumuman ini bilang raid dan event shop cuma sampai 3 Januari."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -227,6 +244,7 @@
   "1585392088034578643": "1a786ec88c58",
   "1585441527994523774": "0b58378d9b18",
   "1585443987584450754": "d2b52482da4a",
-  "1585446999619492736": "4df671c9c6e0"
+  "1585446999619492736": "4df671c9c6e0",
+  "1585454661463627896": "37e226bd96e5"
  }
 }
