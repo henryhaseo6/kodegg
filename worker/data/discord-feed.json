@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:01:19.911Z",
+ "updatedAt": "2026-12-24T17:12:24.721Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -30,7 +30,7 @@
   "1583710403215630387": "1585656579523477576",
   "1583839939781599292": "1585670929055482120",
   "1584088213268594859": "1585678023129170021",
-  "1584114733475438642": "1585687131538329713",
+  "1584114733475438642": "1585706694556520551",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585684666218717239",
   "1584636479571886150": "1585670338895679554",
@@ -38,90 +38,6 @@
   "1585613661584494734": "1585660937979953315"
  },
  "pesan": [
-  {
-   "id": "1582830352529883259",
-   "waktu": "2026-12-16T18:42:43.609000+00:00",
-   "jenis": "follow",
-   "server": "Nosniy Games #updates",
-   "kandidat": []
-  },
-  {
-   "id": "1582843493087314095",
-   "waktu": "2026-12-16T19:34:56.562000+00:00",
-   "jenis": "follow",
-   "server": "Toilet Tower Defense #〔🎉〕announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1582844846929084510",
-   "waktu": "2026-12-16T19:40:19.343000+00:00",
-   "jenis": "follow",
-   "server": "BIG Games #📢｜game-news",
-   "kandidat": []
-  },
-  {
-   "id": "1582846154301898834",
-   "waktu": "2026-12-16T19:45:31.045000+00:00",
-   "jenis": "follow",
-   "server": "Dress To Impress ❄ #📣・announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1582846222299959423",
-   "waktu": "2026-12-16T19:45:47.257000+00:00",
-   "jenis": "follow",
-   "server": "Dress To Impress ❄ #🔍・sneak-peeks",
-   "kandidat": []
-  },
-  {
-   "id": "1582846319167545377",
-   "waktu": "2026-12-16T19:46:10.352000+00:00",
-   "jenis": "follow",
-   "server": "Dress To Impress ❄ #🖊・change-logs",
-   "kandidat": []
-  },
-  {
-   "id": "1582846940117467240",
-   "waktu": "2026-12-16T19:48:38.398000+00:00",
-   "jenis": "follow",
-   "server": "Dress To Impress ❄ #🎟・codes",
-   "kandidat": []
-  },
-  {
-   "id": "1582848903806586914",
-   "waktu": "2026-12-16T19:56:26.578000+00:00",
-   "jenis": "follow",
-   "server": "Genshin Impact Official #genshin-twitter",
-   "kandidat": []
-  },
-  {
-   "id": "1582850479636086908",
-   "waktu": "2026-12-16T20:02:42.285000+00:00",
-   "jenis": "follow",
-   "server": "Honkai: Star Rail Official #twitter-feed",
-   "kandidat": []
-  },
-  {
-   "id": "1582850546803679416",
-   "waktu": "2026-12-16T20:02:58.299000+00:00",
-   "jenis": "follow",
-   "server": "Honkai: Star Rail Official #redemption-codes",
-   "kandidat": []
-  },
-  {
-   "id": "1582851358460219515",
-   "waktu": "2026-12-16T20:06:11.813000+00:00",
-   "jenis": "follow",
-   "server": "Whiteout Survival #🎁giftcodes",
-   "kandidat": []
-  },
-  {
-   "id": "1582851973798035588",
-   "waktu": "2026-12-16T20:08:38.521000+00:00",
-   "jenis": "follow",
-   "server": "Whiteout Survival #📱social_media_feed",
-   "kandidat": []
-  },
   {
    "id": "1582854999698968678",
    "waktu": "2026-12-16T20:20:39.952000+00:00",
@@ -14101,6 +14017,199 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# Update 31 🫟 **Venom Rework** 🫟 - Venom has been reworked, with new M1s and skills. - Venom has two transformations. The three-headed Hydra Form is granted by default, and the fast new Crawler Form can be unlocked with new Fruit Shards in the Hidden Abilities menu. 🐉 **Dragon",
+   "ai": true
+  },
+  {
+   "id": "1585705986524713084",
+   "waktu": "2026-12-24T16:35:34.731Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1585697457621180558",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "season 0 is wrapping up currently so a here are some cool hidden stats for everyone",
+   "ai": true
+  },
+  {
+   "id": "1585706027314061322",
+   "waktu": "2026-12-24T16:35:39.890Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1585697479259717662",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "",
+   "gambarSejak": "2026-12-24T17:12:24.688Z"
+  },
+  {
+   "id": "1585706059719508018",
+   "waktu": "2026-12-24T16:35:41.385Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1585697485530075237",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "",
+   "gambarSejak": "2026-12-24T17:12:24.688Z"
+  },
+  {
+   "id": "1585706094045429825",
+   "waktu": "2026-12-24T16:38:47.305Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1585698265335333018",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1579718541110935583> ^^ also new ranked upd tmrw (BIG) and super duper cool big upd on saturday!",
+   "ai": true
+  },
+  {
+   "id": "1585706175809196083",
+   "waktu": "2026-12-24T16:00:35.058Z",
+   "game": "adoptme",
+   "platform": "roblox",
+   "server": "Adopt Me!",
+   "url": "https://discord.com/channels/602275027802652673/602277125105385475/1585688650954440758",
+   "channelAsal": "Adopt Me! #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**🎄 Christmas Celebrations! 🎄** 🦄 Adopt an Aurelicorn! 🎁 Unwrap your presents! 😇 Adopt an Angelic Mistletroll & more! http://go.playadopt.me/ https://www.playadopt.me/news/christmas-celebrations-notes [DAY 24 🎁] Adopt Me! Join millions playing this social roleplay simulator",
+   "ai": true
+  },
+  {
+   "id": "1585706249662500962",
+   "waktu": "2026-12-24T16:11:17.231Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585691344423096380",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hey Crusaders, As a some of you know we’ve been working on an Anime Simulator together with Daireb ( Guy who made Anime Champions and Anime Fighters ) and it’s releasing really soon! https://youtu.be/os5SXwoMF68 ||@everyone|| Anime Legends | Official Release Trailer Available on ",
+   "ai": true
+  },
+  {
+   "id": "1585706284097732750",
+   "waktu": "2026-12-24T16:12:28.650Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585691643976093941",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "We’re releasing a Christmas event really soon and we aren’t letting this game affect Anime Crusaders",
+   "ai": true
+  },
+  {
+   "id": "1585706369292439553",
+   "waktu": "2026-12-24T16:14:33.107Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585692165986721854",
+   "channelAsal": "Anime Crusaders X #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The discord is: discord.gg/animelegendssim",
+   "ai": true
+  },
+  {
+   "id": "1585706427312381965",
+   "waktu": "2026-12-24T16:05:05.955Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381660977598575/1585689787178815590",
+   "channelAsal": "Anime Crusaders X #sub-anncs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Chats have officially been locked for Christmas, use this time to spend time with friends, family, and anyone else special to you MERRY CHRISTMAS EVERYONE <a:SCCUTEchristmas:853895541045198888> <@&1399428872151502958> -# You are not muted, please don't create tickets about this",
+   "ai": true
+  },
+  {
+   "id": "1585706518622507062",
+   "waktu": "2026-12-24T16:09:16.837Z",
+   "game": "mechanic-legends-wffi",
+   "platform": "roblox",
+   "server": "Mechanic Legends",
+   "url": "https://discord.com/channels/1491314257126756352/1555382928861696113/1585690839454060615",
+   "channelAsal": "Mechanic Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "candycane",
+     "reward": "in game cash + candy canes",
+     "endsAt": null
+    },
+    {
+     "code": "TheBestGift",
+     "reward": "in game cash + candy canes",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**MERRY CHRISTMAS EVERYONE** I hope everyone has an enjoyable Christmas today the 24th and the 25th depending on where you are. And remember to use codes \"candycane\" and \"TheBestGift\" for some in game cash and candy canes! Merry Christmas from the **Mechanic Legends** team.",
+   "ai": true
+  },
+  {
+   "id": "1585706631856005270",
+   "waktu": "2026-12-24T16:23:02.955Z",
+   "game": "my-avatar",
+   "platform": "roblox",
+   "server": "My Avatar",
+   "url": "https://discord.com/channels/1420886937463554120/1420888708634251334/1585694304444350605",
+   "channelAsal": "My Avatar #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone The ruby member christmas gifts have just dropped (a day early!) every ruby member gets a free 250 point gift that can be given to anyone! This is also a new perk given to all ruby members when you rank up to ruby (replacing the mystery christmas gift). Merry Christmas ",
+   "ai": true
+  },
+  {
+   "id": "1585706694556520551",
+   "waktu": "2026-12-24T16:59:14.429Z",
+   "game": "project-bikelife",
+   "platform": "roblox",
+   "server": "Project Bikelife",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1585703412266307597",
+   "channelAsal": "Project Bikelife #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎄 CHRISTMAS LAST TO LEAVE VC - THIS IS JUST A REMINDER @everyone This is a friendly reminder that our **30,000 ROBUX Last to Leave VC Event** begins tonight at midnight! - **Event Starts:** <t:1798174800:F> (<t:1798174800:R>) - **VC Closes:** Approximately <t:1798175700:t> Ple",
    "ai": true
   }
  ]
