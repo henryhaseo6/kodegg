@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-24T17:18:04.841Z",
+ "updatedAt": "2026-12-24T17:28:22.725Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1585709077093286050",
+   "game": "shinobi-origins",
+   "waktu": "2026-12-24T17:20:55.043Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1585708867436806225",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Christmas Update, 25 Desember 05.00 WIB — Halaman event resminya menyebut event Natal, boss baru, dan item eksklusif.",
+     "jenis": "berubah",
+     "kutipan": "CHRISTMAS UPDATE DROPS IN: 24 December 2026 23:00 UTC",
+     "alasan": "Catatan tulis Christmas Update 25 Desember 05.00 WIB, tapi pengumuman ini 24 Desember 23:00 UTC, setara 25 Desember 06.00 WIB."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -315,6 +332,17 @@
   "1585706369292439553": "74a82d98987b",
   "1585706518622507062": "a6a1cef06f69",
   "1585706631856005270": "90460208583e",
-  "1585706694556520551": "1f7a15e80631"
+  "1585706694556520551": "1f7a15e80631",
+  "1585707012891869286": "2796dc4ff125",
+  "1585707048270827652": "81a3f4f8076e",
+  "1585707089584459946": "e657519134e3",
+  "1585707121951903746": "bcc9801d4453",
+  "1585707162553032858": "f9128c664bcb",
+  "1585707197805891725": "fb9498c30e31",
+  "1585707248284340317": "f595aba6a643",
+  "1585707375770206218": "09ac26b27b0a",
+  "1585707499137405038": "753485628fbd",
+  "1585709077093286050": "5bde7bf1b1b2",
+  "1585706842989010995": "f227073d45b7"
  }
 }
