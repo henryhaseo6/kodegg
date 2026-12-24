@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:22:17.821Z",
+ "updatedAt": "2026-12-24T10:48:26.160Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -20,18 +20,18 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585569841538932872",
-  "1582830229150499087": "1585593068718137438",
+  "1582830229150499087": "1585604797766307923",
   "1583047144301006979": "1585516895807995929",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585583139722629142",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585487713388470366",
-  "1583710403215630387": "1585602791211139144",
+  "1583710403215630387": "1585607465217695925",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585601371967856642",
+  "1584114733475438642": "1585606841641996420",
   "1584467313623699549": "1584487821291556946",
-  "1584487925129805874": "1585602933670551664",
+  "1584487925129805874": "1585607853132218472",
   "1584636479571886150": "1585533062534664276",
   "1584951581517021235": "1585588365133348987"
  },
@@ -13215,23 +13215,13 @@
    "server": "NTE Global Official",
    "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1585600632931356833",
    "channelAsal": "NTE Global Official #gift-code",
-   "kode": [
-    {
-     "code": "WINTERGIFTNTE",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "WINTERGIFTNTE",
-     "status": "baru"
-    }
-   ],
+   "kandidat": [],
    "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1769875140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# <@&1584822706744860816>",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585601302619103315",
@@ -13271,7 +13261,7 @@
    "kandidat": [
     {
      "kode": "XMAS2026",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "🎄 **Merry Christmas 2026, Adventurers! **🎅 @everyone As the festive holiday season begins, we’ve prepared a little Christmas gift for you! Use the gift code below to claim your present in The Legend of Neverland! 💎 🎁 Gift Code: **XMAS2026** Thank you for being part of our jou",
@@ -13316,6 +13306,96 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Official Media https://www.youtube.com/shorts/pz4dUQ693bg Slices of Life | Nitsa \"That's everything on the shopping list.\" \"Hmm... this shop might be worth investigating too.\" #NTE #NevernesstoEverness #Nitsa #shorts"
+  },
+  {
+   "id": "1585604797766307923",
+   "waktu": "2026-12-24T10:27:22.900000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1585507691303014560",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135948583224353069 The Secret to Becoming a Better Maid? Never Stop Learning! #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon #Danica As Head Maid of Zapolyarny Palace, Danica has her hands full keeping the palace spotless and orderly, h"
+  },
+  {
+   "id": "1585606812420415601",
+   "waktu": "2026-12-24T10:30:34.351Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585605600769998914",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136046731930554465)",
+   "dihapus": true
+  },
+  {
+   "id": "1585606841641996420",
+   "waktu": "2026-12-24T10:31:35.004Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585605855166988383",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136046964085240120) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2136046731930554465) Christmas Mak",
+   "dihapus": true
+  },
+  {
+   "id": "1585606978099486864",
+   "waktu": "2026-12-24T10:36:02.732000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585605600769998914",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136046731930554465)"
+  },
+  {
+   "id": "1585607465217695925",
+   "waktu": "2026-12-24T10:37:58.870000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585605855166988383",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136046964085240120) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2136046731930554465) Christmas Makeover in the"
+  },
+  {
+   "id": "1585607853132218472",
+   "waktu": "2026-12-24T10:39:31.356000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1585600632931356833",
+   "channelAsal": "NTE Global Official #🏷┆gift-code",
+   "kode": [
+    {
+     "code": "WINTERGIFTNTE",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "WINTERGIFTNTE",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1769875140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
+   "ai": true
   }
  ]
 }
