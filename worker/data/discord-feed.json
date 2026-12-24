@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:52:14.498Z",
+ "updatedAt": "2026-12-24T19:07:52.728Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,70 +31,15 @@
   "1583710403215630387": "1585656579523477576",
   "1583839939781599292": "1585670929055482120",
   "1584088213268594859": "1585678023129170021",
-  "1584114733475438642": "1585729173610041528",
+  "1584114733475438642": "1585734938987073547",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585684666218717239",
   "1584636479571886150": "1585731777572507773",
   "1584951581517021235": "1585633607408680971",
   "1585613661584494734": "1585708560719810591",
-  "1585708586577952921": "1585714435690078341"
+  "1585708586577952921": "1585733052099723357"
  },
  "pesan": [
-  {
-   "id": "1583078021307433163",
-   "waktu": "2026-12-17T11:06:52.447000+00:00",
-   "jenis": "follow",
-   "game": "tot",
-   "platform": "mobile",
-   "server": "Tears of Themis Official Server #twitter-공지사항",
-   "kandidat": []
-  },
-  {
-   "id": "1583078600620646514",
-   "waktu": "2026-12-17T11:09:10.566000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1583076552449466489",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kuota": 1,
-   "bahasa": "ko",
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2133517563166650632) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2133502520500834423) Version 4.0 Merchandise"
-  },
-  {
-   "id": "1583079455772119241",
-   "waktu": "2026-12-17T11:12:34.450000+00:00",
-   "jenis": "follow",
-   "game": "diablo",
-   "platform": "mobile",
-   "server": "Diablo Immortal #📢announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1583085533293445281",
-   "waktu": "2026-12-17T11:36:43.444000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1583084096840802398",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kuota": 1,
-   "bahasa": "ko",
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2133525118634586472) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2133502550905418183) Snow's Blessing Merchan"
-  },
-  {
-   "id": "1583089910146142270",
-   "waktu": "2026-12-17T11:54:06.967000+00:00",
-   "jenis": "follow",
-   "game": "evade",
-   "platform": "roblox",
-   "server": "Evade #announcements",
-   "kandidat": []
-  },
   {
    "id": "1583091165048340682",
    "waktu": "2026-12-17T11:59:06.159000+00:00",
@@ -14604,6 +14549,75 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Friend Fest Event Guide #3 is here! Last chance to claim bonuses! A new event is coming: From 12/24 to 12/30, join [Battle Privileges] for rank-up bonuses like Star Protection, Double Star-Raising Points, and Double Protection Points. Enjoy All Heroes Free Trial and 100 Skins Fre"
+  },
+  {
+   "id": "1585732617297461309",
+   "waktu": "2026-12-24T18:50:55.463Z",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156736066934558740/1585731518440145161",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Next 4 waves market rotations will have a mythic cosmetic 👀 .. and yes ALL 3 mythic cosmetics WILL appear!",
+   "ai": true
+  },
+  {
+   "id": "1585732649241280683",
+   "waktu": "2026-12-24T18:51:06.652Z",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156736066934558740/1585731565369958462",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Consider it your Christmas present from me <:yay:1266155792055271484> 🎁",
+   "ai": true
+  },
+  {
+   "id": "1585733052099723357",
+   "waktu": "2026-12-24T18:57:01.116000+00:00",
+   "jenis": "follow",
+   "game": "gtales",
+   "platform": "mobile",
+   "server": "Guardian Tales Official #news",
+   "kandidat": []
+  },
+  {
+   "id": "1585734853444378797",
+   "waktu": "2026-12-24T19:03:38.304Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1585734718026948699",
+   "channelAsal": "Half Punch #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🔥 SNEAK PEEKS **📅 Next Update Arriving: <t:1798311600:F>** **🗺️ A BRAND-NEW MAP + A SECRET EVENT are coming in the next update!** **❤️ If this post reaches 300+ reactions , I'll ask Gwen to reveal even MORE sneak peeks!** **👀 The next update is going to be INSANE, so stay t",
+   "ai": true
+  },
+  {
+   "id": "1585734938987073547",
+   "waktu": "2026-12-24T19:04:08.123Z",
+   "game": "adoptme",
+   "platform": "roblox",
+   "server": "Adopt Me!",
+   "url": "https://discord.com/channels/602275027802652673/602277125105385475/1585734843096899596",
+   "channelAsal": "Adopt Me! #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here We’re seeing your messages about images for new Christmas content in the game not loading, especially the stickers in your profile that makes them currently unusable. This is a Roblox issue, we’ve filed a bug report with them and are in contact with their staff in the hopes",
+   "ai": true
   }
  ]
 }
