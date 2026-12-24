@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:41:44.053Z",
+ "updatedAt": "2026-12-24T12:45:16.138Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4568,6 +4568,23 @@
     }
    }
   ],
+  "racket-rivals": [
+   {
+    "id": "1585635668104200699",
+    "waktu": "2026-12-24T12:30:02.962Z",
+    "url": "https://www.roblox.com/events/4402638756123902621",
+    "jenis": "event",
+    "sampai": "2027-01-09",
+    "judul": {
+     "id": "Vault Rescue: rebut kembali Gift Vault milik Santa",
+     "en": "Vault Rescue: recover Santa's stolen Gift Vault"
+    },
+    "isi": {
+     "id": "Bertarung melewati vault rooms untuk menyelamatkan Gift Vault milik Santa yang dicuri. Kalahkan boss untuk mendapatkan hadiah Christmas eksklusif.",
+     "en": "Fight through the vault rooms to rescue Santa's stolen Gift Vault. Beat the boss to earn exclusive Christmas rewards."
+    }
+   }
+  ],
   "ragdoll-craft-sandbox": [
    {
     "id": "1583937067606446485",
@@ -7622,7 +7639,8 @@
   "1585631864893214754": "e7739e66ddca",
   "1585635025561591929": "36b2e227eea6",
   "1585636955373445185": "7c14619418b3",
-  "1585636996200665140": "9c052674ecae"
+  "1585636996200665140": "9c052674ecae",
+  "1585635668104200699": "79dfb2b8f123"
  },
  "ditahan": []
 }

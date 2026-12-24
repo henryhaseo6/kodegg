@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:01:18.944Z",
+ "updatedAt": "2026-12-24T12:32:09.864Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -27,15 +27,15 @@
   "1583072703068373043": "1585583139722629142",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585487713388470366",
-  "1583710403215630387": "1585614656817602803",
+  "1583710403215630387": "1585633210539442210",
   "1583839939781599292": "1585464564647198910",
   "1584088213268594859": "1585304124927254719",
-  "1584114733475438642": "1585628264234360934",
+  "1584114733475438642": "1585635025561591929",
   "1584467313623699549": "1584487821291556946",
   "1584487925129805874": "1585622669364039747",
   "1584636479571886150": "1585533062534664276",
-  "1584951581517021235": "1585588365133348987",
-  "1585613661584494734": "1585613760473858182"
+  "1584951581517021235": "1585633607408680971",
+  "1585613661584494734": "1585628652253614188"
  },
  "pesan": [
   {
@@ -13540,6 +13540,134 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**🤠 Buffalo Rock Alliance | Better Together!** Goldrunners, Round 1 is in full swing! Whether you're exploring the New Fed on your own or with an old friend, take on bounties to earn Bounty Points and help unlock exciting community prizes, including Nintendo Switch 2 and PlaySta",
+   "ai": true
+  },
+  {
+   "id": "1585628538911072357",
+   "waktu": "2026-12-24T12:01:43.230000+00:00",
+   "jenis": "follow",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade #announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585628562348711994",
+   "waktu": "2026-12-24T12:01:48.818000+00:00",
+   "jenis": "follow",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade #news",
+   "kandidat": []
+  },
+  {
+   "id": "1585628652253614188",
+   "waktu": "2026-12-24T12:02:10.253000+00:00",
+   "jenis": "follow",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade #change-log",
+   "kandidat": []
+  },
+  {
+   "id": "1585631782206963848",
+   "waktu": "2026-12-24T12:02:26.361Z",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games",
+   "url": "https://discord.com/channels/741281919135907991/1580542446713053204/1585628719815336090",
+   "channelAsal": "jCaffie's Games #sub-announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "||@everyone|| Merry Christmas! Enjoy your Christmas, we still have an upcoming update after Christmas day! 🎄",
+   "ai": true
+  },
+  {
+   "id": "1585631864893214754",
+   "waktu": "2026-12-24T12:02:28.738Z",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1585628729785188444",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273290802333444&set=a.122128992728333444&type=3 ! 🛷 If Santa could leave ONE Kingshot gift under your tree, what would you ask for? 📮 Drop your wish Kingshot just posted a photo on Facebook! Pos",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1585631948821237873",
+   "waktu": "2026-12-24T12:00:55.635Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1585628339283038271",
+   "channelAsal": "Reverse: 1999 #📢community-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# :lion_face: Ver. 3.9 Mane's Bulletin | Discord Community Leaderboard Results Thank you to Timekeepers for your enthusiastic participation. Every score is a testament to your skill and passion. Congratulations to everyone who made it onto the leaderboard! We also look forward to",
+   "dihapus": true
+  },
+  {
+   "id": "1585633210539442210",
+   "waktu": "2026-12-24T12:20:17.033000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1585628339283038271",
+   "channelAsal": "Reverse: 1999 #📢community-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# :lion_face: Ver. 3.9 Mane's Bulletin | Discord Community Leaderboard Results Thank you to Timekeepers for your enthusiastic participation. Every score is a testament to your skill and passion. Congratulations to everyone who made it onto the leaderboard! We also look forward to"
+  },
+  {
+   "id": "1585633607408680971",
+   "waktu": "2026-12-24T12:21:51.654000+00:00",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1585628729785188444",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273290802333444&set=a.122128992728333444&type=3 ! 🛷 If Santa could leave ONE Kingshot gift under your tree, what would you ask for? 📮 Drop your wish Kingshot just posted a photo on Facebook! Pos"
+  },
+  {
+   "id": "1585634614766997506",
+   "waktu": "2026-12-24T12:17:50.586Z",
+   "game": null,
+   "platform": "roblox",
+   "server": "Vikings Community",
+   "url": "https://discord.com/channels/445330765891371040/565265744133226504/1585632596296212491",
+   "channelAsal": "Vikings Community #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "sebab": "server Vikings Community menaungi beberapa game dan pesan ini tak menyebut yang mana",
+   "kandidat": [],
+   "cuplikan": "It's that time of the year again, I would like to wish everyone a **Merry Christmas** and hope all your wishes are gonna come through this beautiful time of the year! I would also like to thank the entire **Moderation Team** for the time they have devoted into making our game wha",
+   "ai": true
+  },
+  {
+   "id": "1585635025561591929",
+   "waktu": "2026-12-24T12:21:16.769Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1470326648351096904/1585633461090127896",
+   "channelAsal": "Toilet Tower Defense #value-list-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "✅ Item updated: Witch camerawoman Shiny value: 15m -> 13.5m ✅ Item updated: Owner cameraman Shiny value: 40m -> 25m ✅ Item updated: Titan trap man Shiny value: 7.5m - 10m -> 5m ✅ Item updated: Swat titan cameraman Shiny value: 3m -> 2.5m",
    "ai": true
   }
  ]
