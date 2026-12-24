@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:31:36.864Z",
+ "updatedAt": "2026-12-24T12:41:44.053Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -428,6 +428,23 @@
    }
   ],
   "anime-crusaders": [
+   {
+    "id": "1585636955373445185",
+    "waktu": "2026-12-24T12:29:23.338Z",
+    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635501908430898",
+    "jenis": "event",
+    "kode": [
+     "MERRYCHRISTMASEVEAC"
+    ],
+    "judul": {
+     "id": "Boost currency 250%",
+     "en": "250% currency boost"
+    },
+    "isi": {
+     "id": "Boost currency 250% aktif khusus akhir pekan Natal dan disebut sebagai boost besar terakhir dari developer.",
+     "en": "A 250% currency boost is active only for the Christmas weekend, and the developer calls it the final major boost."
+    }
+   },
    {
     "id": "1584215207050223818",
     "waktu": "2026-12-20T14:22:32.435Z",
@@ -7603,7 +7620,9 @@
   "1585633210539442210": "1c37baa5c8f9",
   "1585631782206963848": "a67011e03493",
   "1585631864893214754": "e7739e66ddca",
-  "1585635025561591929": "36b2e227eea6"
+  "1585635025561591929": "36b2e227eea6",
+  "1585636955373445185": "7c14619418b3",
+  "1585636996200665140": "9c052674ecae"
  },
  "ditahan": []
 }
