@@ -36,8 +36,8 @@ export default {
     },
     {
       sampai: "2026-12-26T13:00:00Z",
-      id: ["Buka Kotak Santa sebelum 26 Desember, 20:00 WIB", "Kotak Santa sudah tidak dibagikan lagi. Kalau masih punya, buka di area pohon Natal sebelum waktunya habis."],
-      en: ["Open your Santa Boxes before 26 December, 20:00 Thai time", "Santa Boxes are no longer being given out. Open any you still have at the Christmas tree plaza before the time runs out."],
+      id: ["Buka Kotak Santa lama sebelum 26 Desember, 20:00 WIB", "Ini Kotak Santa yang berhenti dibagikan sejak 19 Desember, bukan Kotak merah Santa yang baru. Kalau masih punya, buka di area pohon Natal sebelum waktunya habis."],
+      en: ["Open your old Santa Boxes before 26 December, 20:00 Thai time", "These are the Santa Boxes that stopped being given out on 19 December, not the new Santa's red box. Open any you still have at the Christmas tree plaza before the time runs out."],
     },
     {
       sampai: "2026-12-31T13:00:00Z",
@@ -155,7 +155,7 @@ export default {
       id: ["Update 25 Desember: hadiah Natal dan Kotak Pak Daeng", "Ada kepingan salju, surat hadiah untuk semua pemain, dan hoki x3 seharian. Event Natalnya sendiri berjalan sampai 31 Desember, 20:00 WIB."],
       en: ["25 December update: Christmas gifts and Uncle Daeng's Boxes", "It brings snowflakes, gifts by mail for every player and a day of x3 luck. The Christmas event itself runs until 31 December, 20:00 Thai time."] },
     { waktu: "2026-12-24T09:05:21Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1585584155041996891", rincian: {
-        id: ["Cara pakai: berdiri di perahumu sendiri, pakai tiket mancing otomatis, lalu tekan Auto. Fitur ini sudah aktif dari awal", "Mematikan: ketuk kartu mancing otomatis di layar, lalu matikan \"Ember penuh → peti perahu\"", "Ember dan peti sama-sama penuh: Auto berhenti dan ada bunyi. Jual ikannya, lalu tekan Auto lagi"],
+        id: ["Cara pakai: berdiri di perahumu sendiri, pakai tiket mancing otomatis, lalu tekan Auto. Fitur ini sudah aktif", "Mematikan: ketuk kartu mancing otomatis di layar, lalu matikan \"Ember penuh → peti perahu\"", "Ember dan peti sama-sama penuh: Auto berhenti dan ada bunyi. Jual ikannya, lalu tekan Auto lagi"],
         en: ["How to use it: stand on your own boat, use an auto-fishing ticket, then press Auto. It is already on", "Turning it off: tap the auto-fishing card on your screen, then switch off \"Bucket full → boat crate\"", "Bucket and crate both full: Auto stops and plays a sound. Sell your fish, then press Auto again"] },
       id: ["Mancing otomatis lanjut saat ember penuh", "Ikan berikutnya langsung masuk ke peti di perahumu. Ini hanya berlaku di perahu sendiri."],
       en: ["Auto-fishing keeps going with a full bucket", "Your next fish go straight into your boat's crate. It only works on your own boat."] },
