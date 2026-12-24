@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T08:01:42.141Z",
+  "updatedAt": "2026-12-24T09:01:41.079Z",
   "counts": {
-    "active": 110,
+    "active": 108,
     "archived": 200
   },
   "articles": [
@@ -86,22 +86,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
-        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
-      },
-      "excerpt": {
-        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
-        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
-      "url": "https://www.hoyolab.com/article/47926822",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -114,6 +98,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
       "url": "https://www.hoyolab.com/article/47926823",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
+        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
+      },
+      "excerpt": {
+        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
+        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
+      "url": "https://www.hoyolab.com/article/47926822",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
@@ -244,6 +244,22 @@
       "url": "https://www.hoyolab.com/article/47905815",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-22T10:03:06.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Post-Lament Anthropocene: Enemies—Polemos",
+        "id": "Post-Lament Anthropocene: Enemies—Polemos"
+      },
+      "excerpt": {
+        "en": "An aggregate of the lingering frequencies of those who died in the Resonator War, manifesting in a form assembled from cold weaponry.",
+        "id": "An aggregate of the lingering frequencies of those who died in the Resonator War, manifesting in a form assembled from cold weaponry."
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6070",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-22T08:25:52.000Z"
     },
     {
       "game": "wuwa",
@@ -774,22 +790,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Maintenance Announcement and New Events Preview",
-        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
-      },
-      "excerpt": {
-        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
-        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
-      "url": "https://www.hoyolab.com/article/47821414",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -802,6 +802,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
       "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Maintenance Announcement and New Events Preview",
+        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
+      },
+      "excerpt": {
+        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
+        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "url": "https://www.hoyolab.com/article/47821414",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -1716,7 +1732,9 @@
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5828",
       "source": "Wuthering Waves",
       "publishedAt": "2026-11-25T09:46:24.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1731,7 +1749,8 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/w86l5m8qhkkawh0szr-1795510575151.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5813",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-24T08:57:53.000Z"
+      "publishedAt": "2026-11-24T08:57:53.000Z",
+      "archivedAt": "2026-12-24T09:01:41.079Z"
     },
     {
       "game": "wuwa",
@@ -1747,7 +1766,8 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/a02j8hpwh2qajzpup1-1796105473488.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5811",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-24T08:44:08.000Z"
+      "publishedAt": "2026-11-24T08:44:08.000Z",
+      "archivedAt": "2026-12-24T09:01:41.079Z"
     },
     {
       "game": "wuwa",
@@ -1763,10 +1783,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/kda4mgsk45jb5la599-1795508467724.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5810",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-24T08:31:26.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-24T08:31:26.000Z",
+      "archivedAt": "2026-12-24T09:01:41.079Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -5115,57 +5134,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-10T06:52:48.000Z",
       "archivedAt": "2026-08-09T07:02:29.308Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Tidal Photography: Land of Xuanfang Photo Challenge is now underway!",
-        "id": "Tidal Photography: Land of Xuanfang Photo Challenge is now underway!"
-      },
-      "excerpt": {
-        "en": "Duration: From now until 2026-08-19 23:59 (UTC+8) With the new region [Mengzhou: Land of Xuanfang] available for exploration, Tidal Photography - Land of Xuanfang Photo Challenge i",
-        "id": "Duration: From now until 2026-08-19 23:59 (UTC+8) With the new region [Mengzhou: Land of Xuanfang] available for exploration, Tidal Photography - Land of Xuanfang Photo Challenge i"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783612800000/kujdl4313hg9zhdulq-1783657112102.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5125",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-10T04:19:03.000Z",
-      "archivedAt": "2026-08-09T05:01:58.540Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "V3.5 Wuthering Waves Battle Rush",
-        "id": "V3.5 Wuthering Waves Battle Rush"
-      },
-      "excerpt": {
-        "en": "Dear Rovers, The Wuthering Waves Battle Rush is now live! Record and share your most exciting battle moments with the hashtags #WutheringWaves and #WuwaBattle on X (Twitter)/YouTub",
-        "id": "Dear Rovers, The Wuthering Waves Battle Rush is now live! Record and share your most exciting battle moments with the hashtags #WutheringWaves and #WuwaBattle on X (Twitter)/YouTub"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783612800000/ibnptw7i0ptumayce2-1783643814378.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5111",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-10T00:32:13.000Z",
-      "archivedAt": "2026-08-09T01:01:39.092Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Wuthering Waves Fan Creation Event \"Blade of Past Resounds, Lingering Dream Hymns\" is now live!",
-        "id": "Wuthering Waves Fan Creation Event \"Blade of Past Resounds, Lingering Dream Hymns\" is now live!"
-      },
-      "excerpt": {
-        "en": "Dear Rovers, Wuthering Waves Fan Creation Event \"The Dream Not Dreamed\" is now live! Post your work with hashtags #WutheringWaves and #WuWaFanart on X (Twitter)/Instagram/Facebook ",
-        "id": "Dear Rovers, Wuthering Waves Fan Creation Event \"The Dream Not Dreamed\" is now live! Post your work with hashtags #WutheringWaves and #WuWaFanart on X (Twitter)/Instagram/Facebook "
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783526400000/sf0j9vyopzcaazaz45-1783583807727.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5094",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-09T08:02:45.000Z",
-      "archivedAt": "2026-08-08T09:01:20.851Z"
     }
   ]
 }

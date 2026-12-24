@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T09:11:52.497Z",
+ "updatedAt": "2026-12-24T09:14:09.269Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2339,6 +2339,22 @@
     "isi": {
      "id": "Kelas dapat berevolusi menjadi bentuk legendaris dengan kemampuan dan kekuatan baru. Mode True Ranked PvP hadir untuk menguji build dan naik papan peringkat di arena.",
      "en": "Classes can evolve into a legendary form with new abilities and power. True Ranked PvP lets you test your build and climb the leaderboard in the arena."
+    }
+   }
+  ],
+  "forgotten": [
+   {
+    "id": "1585582837796112086",
+    "waktu": "2026-12-24T09:00:07.235Z",
+    "url": "https://www.roblox.com/events/6109640220295168651",
+    "jenis": "update",
+    "judul": {
+     "id": "Fright Before Doomsday: killer, survivor, dan map baru",
+     "en": "Fright Before Doomsday: new killer, survivor and maps"
+    },
+    "isi": {
+     "id": "Bertema Halloween dan Christmas, isinya juga mencakup kembalinya Noel, skin Halloween dan Christmas, serta lobby dan musik baru.",
+     "en": "With a Halloween and Christmas theme, it also brings the return of Noel, Halloween and Christmas skins, and a new lobby and music."
     }
    }
   ],
@@ -7425,7 +7441,9 @@
   "1585569841538932872": "bdb06c049789",
   "1585583422703800422": "bc2333c4b5a5",
   "1585584531400822866": "aeb32445523c",
-  "1585585315681275994": "eee435d8dcfd"
+  "1585585315681275994": "eee435d8dcfd",
+  "1585341342497534920": "b145e64e3021",
+  "1585582837796112086": "62598926dc9f"
  },
  "ditahan": []
 }
