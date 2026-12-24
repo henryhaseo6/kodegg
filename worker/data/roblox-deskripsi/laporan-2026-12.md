@@ -5138,3 +5138,43 @@ Kode:
 - BARU · **CASECLOSED** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Dua kode dari baris 'CODE:' diambil; tidak ada hadiah yang disebut.
 
+## 2026-12-24 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 11 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **XMAS25** · Drop An Egg To The Core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Huss Training · 515 pemain · [deskripsi](https://www.roblox.com/games/140112576570538/)
+Versi 2026-12-24 23:01 UTC · berubah +2/−2 baris
+  + `🌍 Reach Rank 12 to unlock World 2!`
+  + `🪐 Reach Rank 20 to unlock World 3!`
+  − `🌍 Reach Rank 20 to unlock World 2!`
+  − `🪐 Reach Rank 35 to unlock World 3!`
+Kode:
+- **UPDATE4** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1MVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CUTSCENES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WORLD3** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **GETHUSSING** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Drop An Egg To The Core · 3595 pemain · [deskripsi](https://www.roblox.com/games/126736795799098/)
+Versi 2026-12-24 23:01 UTC · berubah +1/−1 baris
+  + `・XMAS25`
+  − `・XMAS24`
+Kode:
+- **1000LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **100LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **core** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **release** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **XMAS25** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Target 10000 likes tidak diambil sebagai kode.
+
+### Jailbreak · 9818 pemain · [deskripsi](https://www.roblox.com/games/606849621/)
+Versi 2026-12-24 23:01 UTC · berubah +1/−1 baris
+  + `+ LIMITED Stardust Vehicle! Dec 22-28`
+  − `+ LIMITED Stardust Vehicle!`
+Kode:
+- **winter26** — hadiah: free 15,000 cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+**Tanpa kode & tanpa catatan (2):** Cabin Crew Simulator (berubah +1/−1 baris) · Shinobi Origins (berubah +1/−1 baris)
+

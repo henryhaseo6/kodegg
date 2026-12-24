@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T22:51:46.063Z",
+ "updatedAt": "2026-12-24T23:06:47.611Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1384,16 +1384,16 @@
    {
     "id": "1585789835866669057",
     "waktu": "2026-12-24T22:42:02.004Z",
-    "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1585789678928535577",
+    "url": "https://www.roblox.com/events/5413664042912973473",
     "jenis": "update",
-    "sampai": "2027-01-01",
+    "sampai": "2027-01-07",
     "judul": {
      "id": "THE SANTA'S WORKSHOP UPDATE",
      "en": "THE SANTA'S WORKSHOP UPDATE"
     },
     "isi": {
-     "id": "Santa's Workshop adalah data center terpisah di North Pole yang dibuka lewat pintu merah di street atau tombol H, setelah AI model pertamamu selesai.",
-     "en": "Santa's Workshop is a separate data center at the North Pole, reached through the red door on the street or with H, once your first AI model is finished."
+     "id": "Santa's Workshop adalah data center terpisah di North Pole yang dibuka lewat pintu merah di street atau tombol H, setelah AI model pertamamu selesai. Terbuka sampai 7 Januari.",
+     "en": "Santa's Workshop is a separate data center at the North Pole, opened through the red door on the street or the H key, after you finish your first AI model. It is open until January 7."
     },
     "rincian": {
      "id": [
@@ -1407,14 +1407,14 @@
       "Perbaikan: Sell all menjual semuanya sekaligus, mesin yang berhenti karena panas atau supply hilang menyala lagi sendiri, delivery tidak menumpuk jadi menara, dan supplier contract bisa diakhiri"
      ],
      "en": [
-      "Santa's Workshop: your own data center, separate from your main save, and your base keeps earning while you're inside",
+      "Santa's Workshop: its own data center, separate from your main save, and your base keeps earning while you are inside",
       "Halls: four halls to fill with gift machines, from the Mailroom to the Sleigh Hall",
       "Elves: can be hired and keep working for a few hours after you leave",
-      "Lost letters: read them and pick the right gift for each kid",
+      "Lost letters: read the letters and pick the right gift for each kid",
       "Bells: ring four bells for exclusive prizes on your main base: Elf Lantern lights, Evergreen graphics cards and a numbered Nice List",
       "Stockings: eight stockings to open along the way",
-      "Santa's shop: Santa stops at the new roundabout on the street with exclusive numbered parts, 5 minutes out of every 10, until January 1",
-      "Fixes: Sell all sells everything at once, machines stopped by heat or a lost supply restart by themselves, deliveries no longer stack into towers, and supplier contracts can be ended"
+      "Santa's shop: Santa stops at a new roundabout on the street with numbered exclusive parts, 5 minutes out of every 10, until January 1",
+      "Fixes: Sell all sells everything at once, machines that stopped from heat or lost supply restart on their own, deliveries no longer pile into towers, and supplier contracts can be ended"
      ]
     },
     "besar": true
@@ -2013,6 +2013,21 @@
   ],
   "death-order-simon-says": [
    {
+    "id": "1585794412649902801",
+    "waktu": "2026-12-24T23:00:50.611Z",
+    "url": "https://www.roblox.com/events/2906077717950759504",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Duo Cash Cup: turnamen ranked berpasangan selama 3 jam",
+     "en": "Duo Cash Cup: a 3-hour ranked competition for pairs"
+    },
+    "isi": {
+     "id": "5 match duo ranked pertama dihitung, dan posisi teratas di papan mendapat hadiah. Gratis tanpa pendaftaran, tetapi perlu rank (3 placement matches) dan akun Roblox berumur 30 hari.",
+     "en": "Your first 5 duo ranked matches count, and the top of the board wins prizes. It is free with no sign-up, but you need a rank (3 placement matches) and a Roblox account 30 days old."
+    }
+   },
+   {
     "id": "1584178782145836284",
     "waktu": "2026-12-20T12:00:54.282Z",
     "url": "https://www.roblox.com/events/2807742070886892083",
@@ -2556,6 +2571,21 @@
     "isi": {
      "id": "Lebih dari 60 kosmetik bertema musim dingin, 7+ map Winter, dan quest baru untuk item eksotis. Gamepass kembali ke Evade pada 25 Desember.",
      "en": "More than 60 winter-themed cosmetics, 7+ Winter maps, and new quests for exotic items. Gamepasses return to Evade on 25 December."
+    }
+   },
+   {
+    "id": "1585794320886996319",
+    "waktu": "2021-05-02T21:51:44.052Z",
+    "url": "https://www.roblox.com/events/838533241855148631",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Gifting Season",
+     "en": "Gifting Season"
+    },
+    "isi": {
+     "id": "Semua gamepass kembali tersedia sementara selama satu minggu. Gamepass bisa dibeli sendiri atau dihadiahkan ke pemain lain.",
+     "en": "All gamepasses are back temporarily for one week. You can buy any gamepass for yourself or gift it to other players."
     }
    }
   ],
@@ -3731,6 +3761,22 @@
     "isi": {
      "id": "Update ini mendesain ulang map, menambahkan mainan dan alat baru, memperbaiki bug, serta konten baru.",
      "en": "This update redesigns the map, adds new toys and tools, fixes bugs, and adds new content."
+    }
+   }
+  ],
+  "link-start": [
+   {
+    "id": "1585794269841680716",
+    "waktu": "2026-12-24T23:00:16.563Z",
+    "url": "https://www.roblox.com/events/8547512054286779020",
+    "jenis": "update",
+    "judul": {
+     "id": "Sword skill tree dan Guild Base di Link Start",
+     "en": "Sword skill trees and Guild Base in Link Start"
+    },
+    "isi": {
+     "id": "Sword skill kini dibuka lewat skill tree, dengan tree unik untuk tiap jenis senjata. Guild bisa memiliki keep sendiri, dibeli Commander atau Vice Commander dari Heathcliff di Granzam seharga 50.000 Col.",
+     "en": "Sword skills are now unlocked through skill trees, with a unique tree for every weapon type. Guilds can own a keep, bought by the Commander or Vice Commander from Heathcliff in Granzam for 50,000 Col."
     }
    }
   ],
@@ -5820,6 +5866,33 @@
   ],
   "shinobi-origins": [
    {
+    "id": "1585794310468279004",
+    "waktu": "2026-12-24T23:00:26.249Z",
+    "url": "https://www.roblox.com/events/6916661355481269008",
+    "jenis": "update",
+    "judul": {
+     "id": "CHRISTMAS UPDATE",
+     "en": "CHRISTMAS UPDATE"
+    },
+    "isi": {
+     "id": "CHRISTMAS UPDATE membawa CHRISTIMAS EVENT, boss baru, dan item eksklusif baru.",
+     "en": "The CHRISTMAS UPDATE adds the CHRISTIMAS EVENT, a new boss, and new exclusive items."
+    },
+    "rincian": {
+     "id": [
+      "Event: CHRISTIMAS EVENT",
+      "Boss: ada boss baru",
+      "Item: ada item eksklusif baru"
+     ],
+     "en": [
+      "Event: CHRISTIMAS EVENT",
+      "Boss: a new boss is added",
+      "Items: new exclusive items are added"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1585006167149772954",
     "waktu": "2026-12-22T18:47:40.587Z",
     "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
@@ -7657,9 +7730,7 @@
   "1583272768526275405": "5419598da7ec",
   "1583604773684144877": "0c6f63ea1316",
   "1582910442626968590": "c5520a1e66c3",
-  "1582532737792276077": "a3541c79add3",
   "1583521891187498534": "b7e398a7cbb3",
-  "1582532843341917282": "079b5db552bb",
   "1583272637563019483": "31179ce9aa98",
   "1583499196471096919": "7bdb3b4991e4",
   "1583589860223480969": "d5cdb4e3c8e5",
@@ -7687,7 +7758,6 @@
   "1583515464431634167": "0b8c2025471b",
   "1583574712930850371": "f1ae6a3a5e03",
   "1583876564897202676": "31b6c3373e96",
-  "1582532933217578274": "7b6b8acaffc4",
   "1583876794485367894": "906a48d6ca10",
   "1583876646787012633": "acbc8523cfc9",
   "1583881401873203476": "15952f087835",
@@ -8638,7 +8708,13 @@
   "1585767881114503423": "2e9d5c704562",
   "1585703710687116340": "08d9ee498080",
   "1585789835866669057": "4c88d0b50667",
-  "1585789754350379023": "2aaf289e5769"
+  "1585789754350379023": "2aaf289e5769",
+  "1585794442056428075": "e478c7aaeeba",
+  "1585794269841680716": "8d0b8b991bb4",
+  "1585794412649902801": "fe8558431e4b",
+  "1585794310468279004": "bd46a79bb693",
+  "1585794320886996319": "660598092b85",
+  "1585787653301814926": "d67b392e727f"
  },
  "ditahan": []
 }

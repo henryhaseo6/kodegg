@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T22:07:08.513Z",
+ "updatedAt": "2026-12-24T23:06:47.616Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1322,12 +1322,6 @@
   ],
   "death-order-simon-says": [
    {
-    "id": "2906077717950759504",
-    "judul": "DUO CASH CUP",
-    "mulai": "2026-12-24T23:00:50.611Z",
-    "akhir": "2026-12-25T02:00:50.611Z"
-   },
-   {
     "id": "3028583636996850450",
     "judul": "2X CASH WEEKEND",
     "mulai": "2026-12-26T16:00:05.212Z",
@@ -1338,6 +1332,12 @@
     "judul": "UPDATE COUNTDOWN",
     "mulai": "2026-12-26T16:00:17.009Z",
     "akhir": "2026-12-28T16:00:17.009Z"
+   },
+   {
+    "id": "822885551368700467",
+    "judul": "GRAND CASH CUP",
+    "mulai": "2026-12-26T20:00:09.674Z",
+    "akhir": "2026-12-26T23:30:09.674Z"
    }
   ],
   "deep-fishing": [
@@ -1493,9 +1493,15 @@
   "dragon-arena": [
    {
     "id": "8119935903467700833",
-    "judul": "BIGGEST UPDATE",
+    "judul": "NEW ELEMENT & GAME-MODE",
     "mulai": "2026-12-25T17:00:44.538Z",
     "akhir": "2027-01-01T17:00:44.538Z"
+   },
+   {
+    "id": "5086633509882298977",
+    "judul": "HAPPY NEW YEAR EVENT",
+    "mulai": "2027-01-01T17:00:11.875Z",
+    "akhir": "2027-01-08T17:00:11.875Z"
    }
   ],
   "dragon-generations": [
@@ -1604,14 +1610,6 @@
     "judul": "HUSS HUSS HUSS",
     "mulai": "2026-12-25T15:00:27.015Z",
     "akhir": "2026-12-27T15:00:27.015Z"
-   }
-  ],
-  "evade": [
-   {
-    "id": "838533241855148631",
-    "judul": "ALL GAMEPASSES RETURN",
-    "mulai": "2026-12-24T23:00:28.733Z",
-    "akhir": "2026-12-31T23:00:28.733Z"
    }
   ],
   "evomon": [
@@ -2083,7 +2081,7 @@
     "id": "2558342330866336400",
     "judul": "Sky Manipulation Innate",
     "mulai": "2027-01-01T19:30:06.691Z",
-    "akhir": "2027-01-07T19:30:06.691Z"
+    "akhir": "2027-01-03T19:30:06.691Z"
    }
   ],
   "jujutsu-ragdoll": [
@@ -2165,12 +2163,6 @@
    }
   ],
   "link-start": [
-   {
-    "id": "8547512054286779020",
-    "judul": "SKILLTREES + GUILD BASE",
-    "mulai": "2026-12-24T23:00:16.563Z",
-    "akhir": "2026-12-24T23:30:16.563Z"
-   },
    {
     "id": "3087064344238883411",
     "judul": "Christmas Eve - 2X DROPS",
@@ -2434,7 +2426,7 @@
    {
     "id": "7052190548322550428",
     "judul": "Winter Update",
-    "mulai": "2026-12-24T23:00:42.117Z",
+    "mulai": "2026-12-25T01:00:42.117Z",
     "akhir": "2026-12-31T20:00:42.117Z"
    },
    {
@@ -2582,12 +2574,6 @@
   ],
   "plants-vs-brainrots": [
    {
-    "id": "8202927572634436165",
-    "judul": "CHRISTMAS ADMIN ABUSE",
-    "mulai": "2026-12-24T23:00:57.622Z",
-    "akhir": "2026-12-24T23:30:57.622Z"
-   },
-   {
     "id": "1807890318803206772",
     "judul": "CHRISTMAS ADMIN ABUSE",
     "mulai": "2026-12-25T23:00:57.622Z",
@@ -2598,6 +2584,12 @@
     "judul": "NEW YEAR 2027",
     "mulai": "2026-12-26T23:00:57.622Z",
     "akhir": "2027-01-02T22:45:57.622Z"
+   },
+   {
+    "id": "4385322819792274006",
+    "judul": "NEXT UPDATE",
+    "mulai": "2027-01-02T23:00:26.341Z",
+    "akhir": "2027-01-09T22:45:26.341Z"
    }
   ],
   "poly-loot": [
@@ -3026,12 +3018,6 @@
   ],
   "shinobi-origins": [
    {
-    "id": "6916661355481269008",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-24T23:00:26.249Z",
-    "akhir": "2026-12-25T00:00:26.249Z"
-   },
-   {
     "id": "1577047812957405785",
     "judul": "HAPPY NEW YEAR!",
     "mulai": "2026-12-28T11:00:14.253Z",
@@ -3318,7 +3304,7 @@
    {
     "id": "1737751113649750610",
     "judul": "2 NEW POWERS + MORE",
-    "mulai": "2026-12-26T16:15:20.454Z",
+    "mulai": "2026-12-24T23:30:20.454Z",
     "akhir": "2026-12-27T22:15:20.454Z"
    }
   ],

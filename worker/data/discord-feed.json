@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T22:01:18.892Z",
+ "updatedAt": "2026-12-24T23:01:23.071Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,7 +22,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585569841538932872",
-  "1582830229150499087": "1585711480215572522",
+  "1582830229150499087": "1585789754350379023",
   "1583047144301006979": "1585625650167943259",
   "1583056298260439101": "1585136953974587433",
   "1583072703068373043": "1585583139722629142",
@@ -32,7 +32,7 @@
   "1583839939781599292": "1585670929055482120",
   "1584088213268594859": "1585747026501701674",
   "1584114733475438642": "1585760820237963368",
-  "1584467313623699549": "1584487821291556946",
+  "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1585684666218717239",
   "1584636479571886150": "1585761338402148485",
   "1584951581517021235": "1585633607408680971",
@@ -40,32 +40,6 @@
   "1585708586577952921": "1585733052099723357"
  },
  "pesan": [
-  {
-   "id": "1583120134229459027",
-   "waktu": "2026-12-17T13:54:12.950000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1447549667188674621/1582729135489417268",
-   "channelAsal": "Wuthering Waves Official #th-twitter",
-   "kode": [],
-   "bahasa": "th",
-   "kandidat": [],
-   "cuplikan": "สวัสดี Rover! **WW_TH_Official** โพสต์ทวีตใหม่แล้ว! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_TH_Official/status/2133155299234316611> งานเลี้ยงแห่งความลุ่มหลง จงมัวเมาไป ในงานเลี้ยงที่อาบย้อมด้วยสีแดงฉานและความละโมบ เนื้อเรื่องประจำปีบทใหม่ \"Wuthering Waves: เพลิ"
-  },
-  {
-   "id": "1583120150369140949",
-   "waktu": "2026-12-17T13:54:16.798000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1447549667188674621/1582729133723484346",
-   "channelAsal": "Wuthering Waves Official #th-twitter",
-   "kode": [],
-   "bahasa": "th",
-   "kandidat": [],
-   "cuplikan": "สวัสดี Rover! **WW_TH_Official** โพสต์ทวีตใหม่แล้ว! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_TH_Official/status/2133140178428686729> พรีวิวพื้นที่ใหม่ 1 | \"สหพันธรัฐใหม่: เทือกเขาบัฟฟาโล\" จะเปิดเร็วๆ นี้! มาดูฉากและเกมเพลย์ในพื้นที่ใหม่กันเถอะ! ดูรายละเอียดเพิ่ม"
-  },
   {
    "id": "1583120151187038210",
    "waktu": "2026-12-17T13:54:16.993000+00:00",
@@ -14737,6 +14711,30 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "👭 Tons of Friend Fest social features are now live! 👍 When your squad gets together, every epic match moment is worth celebrating with a like! 💬 Tag your Friend Fest buddy and share a selfie of you two or a screenshot of your squad in action in the [comments](<https://www.face"
+  },
+  {
+   "id": "1585789754350379023",
+   "waktu": "2026-12-24T22:42:19.986000+00:00",
+   "game": "petsim99",
+   "platform": "roblox",
+   "server": "BIG Games",
+   "url": "https://discord.com/channels/349051257702580224/371150675393904640/1585609446351183932",
+   "channelAsal": "BIG Games #📢｜game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## Your PS99 Recap 2026 is live! 🎁 ### **Watch your year:** https://db.biggames.io/recap 🐾 your rarest pets of 2026 📅 every update you played 🔥 your stats, ranked against every player 🏆 your best event results ✨ the archetype only you could earn **Post your results in <#3711"
+  },
+  {
+   "id": "1585789835866669057",
+   "waktu": "2026-12-24T22:42:39.421000+00:00",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1585789678928535577",
+   "channelAsal": "Build an AI #📢┃announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## 🎅 THE SANTA'S WORKSHOP UPDATE IS OUT NOW! Santa needs an AI that gets every gift to the right kid, and you're building it. Finish your first AI model, then go through the red door on the street or press H. * 🏭 Santa's Workshop: your own data center at the North Pole, separat"
   }
  ]
 }
