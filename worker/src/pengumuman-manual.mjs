@@ -56,6 +56,7 @@ import { RIWAYAT_NIKKE } from "./riwayat-nikke.mjs";
 import { RIWAYAT_TRENCH } from "./riwayat-trench.mjs";
 import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
+import { RIWAYAT_RIVALS } from "./riwayat-rivals.mjs";
 
 export const PENGUMUMAN_MANUAL = [
   // Adopt Me! — #announcements, semua kode yang pernah diumumkan di sana (ekspor pemilik situs 20 Des 2026).
@@ -116,6 +117,8 @@ export const PENGUMUMAN_MANUAL = [
   ...RIWAYAT_VOLI,
   // Restaurant Tycoon 3 & 2: riwayat-ultraw.mjs.
   ...RIWAYAT_ULTRAW,
+  // RIVALS (Roblox) — #codes Discord resmi Nosniy Games, sejak rilis (ekspor pemilik situs 24 Des 2026).
+  ...RIWAYAT_RIVALS,
   // Chop a Tree and Grow an Egg — #codes & #announcements (ekspor pemilik situs 21 Des 2026). Tak satu pun menulis batas
   // waktu. Hadiah SANTA dari pengumuman 5 Des, yang menyebutnya bersama METEOR.
   { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-11-30T14:21:37Z", server: "Chop a Tree and Grow an Egg #codes", url: "https://discord.com/channels/1576877261209206834/1576877913523888231/1576966439624122369", dariTeks: true,

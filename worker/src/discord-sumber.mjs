@@ -275,6 +275,10 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  // RIVALS: servernya juga memuat Treasure Quest dan Super Golf, jadi `game` sengaja tidak dikunci di channel-channel ini.
+  "1343344587258724362": { guildId: "170261767480410112", nama: "announcements" },
+  "652632653895565362": { guildId: "170261767480410112", nama: "codes" },
+  "554317618916360192": { guildId: "170261767480410112", nama: "updates" },
   "586706702649524234": { guildId: "586704051148816385", nama: "announcements" }, // Blox Fruits
   "586709988978851841": { guildId: "586704051148816385", nama: "game-updates" },
   "587000520791818251": { guildId: "586704051148816385", nama: "server-announcements" },
