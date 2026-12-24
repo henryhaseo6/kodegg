@@ -1,37 +1,10 @@
 {
-  "updatedAt": "2026-12-24T15:22:23.342Z",
+  "updatedAt": "2026-12-24T16:01:44.641Z",
   "counts": {
-    "active": 60,
+    "active": 59,
     "archived": 200
   },
   "events": [
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": "Announcements",
-      "title": {
-        "en": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
-        "id": "Penjelasan Perubahan Nama Beberapa Ikatan di \"Adegan Pembuka: Kedatangan sang Kesatria\""
-      },
-      "subtitle": {
-        "en": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
-        "id": "Penjelasan Perubahan Nama Beberapa Ikatan di \"Adegan Pembuka: Kedatangan sang Kesatria\""
-      },
-      "desc": {
-        "en": "Dear Proxies, Recently, we've noticed Proxies have expressed concern and dissatisfaction with the naming and design of a certain bond in \"Opening Act: Enter the Knight.\" This was originally designed to provide a richer combat experience. We sincerely apologize for any inconvenience caused by our lack of foresight. Urgent revisions to the affected content have now been completed. Thank you for your understanding and support. We hope you will continue to support Zenless Zone Zero.",
-        "id": "Dear Proxy: Belakangan ini, kami menyadari bahwa para Proxy telah menyampaikan kekhawatiran dan ketidakpuasan atas penamaan serta desain beberapa Ikatan dalam gameplay \"Adegan Pembuka: Kedatangan sang Kesatria\". Desain efek tersebut pada awalnya dimaksudkan untuk memberikan pengalaman pertarungan yang lebih beragam. Kami memohon maaf sebesar-besarnya atas ketidaknyamanan yang dialami para Proxy yang disebabkan atas kurangnya pertimbangan dari pihak kami. Saat ini, konten terkait telah selesai direvisi secara darurat. Terima kasih atas pengertian dan dukungan dari para Proxy. Kami juga berharap kalian dapat terus mendukung Zenless Zone Zero."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/3e6444562860797ca4b0d82c239dd8fc_3332466310042551308_transformed.png",
-      "startsAt": "2026-12-02T16:00:00.000Z",
-      "endsAt": "2026-12-24T15:59:00.000Z",
-      "postedAt": "2026-12-02T16:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
-    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",

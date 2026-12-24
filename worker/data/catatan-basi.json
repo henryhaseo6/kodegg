@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-24T15:35:35.925Z",
+ "updatedAt": "2026-12-24T16:07:41.629Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1585690192508410204",
+   "game": "adoptme",
+   "waktu": "2026-12-24T16:06:42.593Z",
+   "url": "https://www.playadopt.me/news/christmas-celebrations-notes",
+   "poin": [
+    {
+     "no": "angka2.ket",
+     "bagian": "Pet Natal 2026 dan harganya",
+     "teks": "Dibeli dengan Gingerbread, dari catatan rilis 5, 11, dan 18 Desember. Pet yang hanya dijual dengan Robux tidak dimuat di sini.",
+     "jenis": "tambahan",
+     "kutipan": "Angelic Mistletroll - 75,000 Gingerbread - Ultra Rare",
+     "alasan": "Daftar pet Gingerbread belum memuat Angelic Mistletroll, yang menurut pengumuman ini harganya 75.000 Gingerbread dan rarity Ultra Rare."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -301,6 +318,10 @@
   "1585666591184392294": "0ac44a74f933",
   "1585670391349649551": "246ca5ef3f18",
   "1585670929055482120": "ca5646743292",
-  "1585674962977423373": "80ea57e8886c"
+  "1585674962977423373": "80ea57e8886c",
+  "1585690192508410204": "9a6ab2b4891b",
+  "1585687131538329713": "a90e15c6fd5a",
+  "1585684388899717291": "aa93e40fc782",
+  "1585684666218717239": "e40ce6b8ddd7"
  }
 }

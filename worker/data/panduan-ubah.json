@@ -801,6 +801,63 @@
    "pada": "2026-12-24T12:16:10.391Z",
    "sebab": "ditutup",
    "diputus": "2026-12-24T12:45:25.932Z"
+  },
+  {
+   "id": "c148ca7180",
+   "kunci": [
+    "baris",
+    "Christmas 2026 pets and their prices",
+    "Clockwork Mouse"
+   ],
+   "bagian": "Christmas 2026 pets and their prices",
+   "nama": "Clockwork Mouse",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "4.500 Gingerbread, Common.",
+    "en": "4,500 Gingerbread, Common."
+   },
+   "kutipan": "🧚 Angelic Mistletroll - 75,000 Gingerbread - Ultra Rare",
+   "alasan": "Pet Christmas baru Angelic Mistletroll dijual 75.000 Gingerbread dan belum ada di tabel.",
+   "baru": {
+    "id": "75.000 Gingerbread, Ultra Rare.",
+    "en": "75,000 Gingerbread, Ultra Rare.",
+    "nama": "Angelic Mistletroll"
+   },
+   "game": "adoptme",
+   "pesan": "1585690192508410204",
+   "waktu": "2026-12-24T16:06:42.593Z",
+   "url": "https://www.playadopt.me/news/christmas-celebrations-notes",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-24T16:08:00.432Z"
+  },
+  {
+   "id": "f455af6174",
+   "kunci": [
+    "baris",
+    "Christmas event 2026",
+    "Free fruit"
+   ],
+   "bagian": "Christmas event 2026",
+   "nama": "Free fruit",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Satu buah tiap jam di dekat pohon besar pada hari Natal. Kamu harus ada di sana saat dibagikan.",
+    "en": "One fruit every hour next to the big tree on Christmas. You have to be there when it is handed out."
+   },
+   "kutipan": "Starting December 25, a giant present lands on Christmas Island, giving everyone standing there a free fruit every hour.",
+   "alasan": "Free fruit tadinya di dekat pohon besar, sekarang dari hadiah raksasa di Christmas Island.",
+   "baru": {
+    "id": "Satu buah tiap jam di Christmas Island pada hari Natal. Kamu harus berdiri di sana saat dibagikan.",
+    "en": "One fruit every hour on Christmas Island on Christmas. You have to be standing there when it is handed out."
+   },
+   "game": "bloxfruits",
+   "pesan": "1585687131538329713",
+   "waktu": "2026-12-24T15:53:54.583Z",
+   "url": "https://discord.com/channels/586704051148816385/586709988978851841/1585686971240685702",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-24T16:08:00.432Z"
   }
  ],
  "dibaca": {
@@ -1095,6 +1152,10 @@
   "1585666591184392294": "0ac44a74f933",
   "1585670391349649551": "246ca5ef3f18",
   "1585670929055482120": "ca5646743292",
-  "1585674962977423373": "80ea57e8886c"
+  "1585674962977423373": "80ea57e8886c",
+  "1585690192508410204": "9a6ab2b4891b",
+  "1585687131538329713": "a90e15c6fd5a",
+  "1585684388899717291": "aa93e40fc782",
+  "1585684666218717239": "e40ce6b8ddd7"
  }
 }
