@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T06:22:42.913Z",
+ "updatedAt": "2026-12-25T06:42:23.866Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -21,7 +21,7 @@
   "1585708586577952921"
  ],
  "lastIds": {
-  "1582806347139907654": "1585569841538932872",
+  "1582806347139907654": "1585905811534905367",
   "1582830229150499087": "1585896378020794368",
   "1583047144301006979": "1585901501757390878",
   "1583056298260439101": "1585837891274145852",
@@ -31,7 +31,7 @@
   "1583710403215630387": "1585887760495935551",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585820773468217499",
-  "1584114733475438642": "1585902086795690179",
+  "1584114733475438642": "1585908407595044875",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1585904631068889184",
   "1584636479571886150": "1585866538316202082",
@@ -40,67 +40,6 @@
   "1585708586577952921": "1585904310087319554"
  },
  "pesan": [
-  {
-   "id": "1583469056751570944",
-   "waktu": "2026-12-18T13:00:42.562000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583466082402959544",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Our Trade Api ( anti dupe ) is down we're bring it back i apologize for the issues with redeeming bundles",
-   "ai": true
-  },
-  {
-   "id": "1583479085340958902",
-   "waktu": "2026-12-18T13:40:33.564000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583475708087509195",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "kode": [
-    {
-     "code": "MAJORBUGFIXESCHRISTMAS",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
-   "kandidat": [
-    {
-     "kode": "MAJORBUGFIXESCHRISTMAS",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "Our Trading api is coming back online you should be able to use bundles, we also fixed some other bugs Use Code: `MAJORBUGFIXESCHRISTMAS` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders",
-   "ai": true
-  },
-  {
-   "id": "1583479721704947804",
-   "waktu": "2026-12-18T13:43:05.285000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583477031243616259",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "( It takes a minute MAX for your bundles to get scanned in the lobby )"
-  },
-  {
-   "id": "1583490668553314336",
-   "waktu": "2026-12-18T14:26:35.217000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1583478427183222804",
-   "channelAsal": "Whiteout Survival #📱social_media_feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1163005963010201&set=a.244977714813035&type=3 Santa’s looking a little familiar… 🎅👀 Nice try, but that white beard isn’t fooling us! 🎁 Who’s p Santa’s looking a little familiar… 🎅👀 Nice try, but t"
-  },
   {
    "id": "1583504576567320719",
    "waktu": "2026-12-18T15:21:51.146000+00:00",
@@ -14979,6 +14918,78 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2136280780254879915> Voice of Hethereau | Business as Usual \"Hey, stop it! I told you not to hang random stuff on my horns...\" \"Aww, come on, Taya, just this once! I'll take it off right after we snap a photo!\" \"Hang the ribbon a"
+  },
+  {
+   "id": "1585905811534905367",
+   "waktu": "2026-12-25T06:18:26.027Z",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1585904535845601332",
+   "channelAsal": "Ragdoll Soccer #sub-announcements",
+   "kode": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "500 coins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1582806347139907654",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Use code CHRISTMAS (active today only) for 500 coins. Thank you all for playing! We have really good updates on the way. Ragdoll Weekend League starts on Saturday 👀",
+   "ai": true
+  },
+  {
+   "id": "1585908284236501120",
+   "waktu": "2026-12-25T06:32:05.483Z",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1585907972893184033",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "500 coins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "CHRISTMAS - 500 coins (only active today)",
+   "ai": true
+  },
+  {
+   "id": "1585908349378105489",
+   "waktu": "2026-12-25T06:30:06.608Z",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1585907474295296050",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Sword x Staff Christmas Fan Art Contest Now Live! Trees aglow, presents tucked away, reindeer and snowmen ready... Kanstein's Christmas Eve awaits your magic! 🎄 Draw your favorite characters in their Christmas best, capture a heartwarming moment at the party, or bring a sweet ",
+   "ai": true
+  },
+  {
+   "id": "1585908407595044875",
+   "waktu": "2026-12-25T06:30:08.059Z",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1585907480381095957",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Go to our official social media platforms ➜ https://linktr.ee/swordxstaffofficial Sword x Staff Official: X, Facebook | Linktree Linktree. Make your link do more.",
+   "ai": true
   }
  ]
 }
