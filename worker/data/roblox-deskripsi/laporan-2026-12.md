@@ -5497,3 +5497,21 @@ Versi 2026-12-25 10:03 UTC · berubah +3/−0 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang diumumkan untuk diketik; 'FREE HUSS HUSS HUSS EMOTE' dan 'Free rewards' hanya ajakan hadiah tanpa kode, sedangkan 'Like & Favorite' adalah ajakan bukan kode.
 
+## 2026-12-25 11:02 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 5 kode · 0 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Survive Dr Doom · 2302 pemain · [deskripsi](https://www.roblox.com/games/96834120797459/)
+Versi 2026-12-25 10:58 UTC · berubah +2/−2 baris
+  + `CODES: HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES`
+  + `⭐ Like and join the group for a FREE SPIN, plus 1 free spin every 10 minutes! ⭐`
+  − `CODES: DOOMSMAS, HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES`
+  − `⭐ Like and join the group for a FREE SPIN, plus 1 free spin every 10 minutes! ⭐ Doomsday Inspired`
+Kode:
+- **HAPPYHOLIDAYS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KRAMPUS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE5!** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE5-15MIN** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **2.5KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: UPDATE5
+Catatan AI: Tanda seru pada UPDATE5! menempel langsung di daftar CODES sehingga disalin dengan tanda serunya; versi tanpa ! dimasukkan ke ragu. Tidak ada hadiah yang disebut untuk kode-kode ini.
+
