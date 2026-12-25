@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:58:37.385Z",
+ "updatedAt": "2026-12-25T17:07:09.567Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -126,6 +126,20 @@
   ],
   "1-gun-forge": [
    {
+    "id": "1586065991270711249",
+    "waktu": "2026-12-25T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/5918630225522066007",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas: Toy Factory dan Nutcracker",
+     "en": "Christmas update: Toy Factory and Nutcracker"
+    },
+    "isi": {
+     "id": "Toy Factory baru ada di setiap world, gun berbalut Christmas lights memberi 2.5x damage, dan rune bisa dipasang di pet. Kalahkan Nutcracker di stage untuk mendapatkan gun miliknya.",
+     "en": "A new Toy Factory is in every world, guns wrapped in Christmas lights deal 2.5x damage, and runes can go on pets. Beat the Nutcracker in stages to get his gun."
+    }
+   },
+   {
     "id": "1585341215540173050",
     "waktu": "2026-12-23T17:00:00.000Z",
     "url": "https://www.roblox.com/events/6256974142644552242",
@@ -240,6 +254,20 @@
   ],
   "1-power-per-click": [
    {
+    "id": "1586066033733759261",
+    "waktu": "2026-12-25T17:00:10.124Z",
+    "url": "https://www.roblox.com/events/4311314710145401501",
+    "jenis": "update",
+    "judul": {
+     "id": "WORLD 18 dengan MOON dari CHEESE dan alien GLORP",
+     "en": "WORLD 18 with a CHEESE MOON and the alien GLORP"
+    },
+    "isi": {
+     "id": "Area baru ini dibuka setelah ADMIN ABUSE dan menghadirkan GLORP, alien bermata satu. Pemain yang bertahan sampai akhir ADMIN ABUSE mendapat title gratis dan gamepass gratis selama 7 hari.",
+     "en": "The new area opens after the ADMIN ABUSE and features GLORP, a one-eyed alien. Players who stay until the ADMIN ABUSE ends get a free title and a free gamepass for 7 days."
+    }
+   },
+   {
     "id": "1583861615500181614",
     "waktu": "2026-12-19T15:00:35.861Z",
     "url": "https://www.roblox.com/events/6182735468986237561",
@@ -352,6 +380,21 @@
    }
   ],
   "adoptme": [
+   {
+    "id": "1586066231747038087",
+    "waktu": "2026-12-25T17:00:57.334Z",
+    "url": "https://www.roblox.com/events/7717326850457993817",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Admin Abuse: Xmas Day Free Pet",
+     "en": "Admin Abuse: Xmas Day Free Pet"
+    },
+    "isi": {
+     "id": "Admin Abuse khusus Hari Natal: Santa datang ke Adoption Island dan membagikan satu pet gratis untuk semua pemain.",
+     "en": "A special Christmas Day Admin Abuse: Santa comes to Adoption Island and gives every player a free pet."
+    }
+   },
    {
     "id": "1585690192508410204",
     "waktu": "2026-12-24T16:06:42.593Z",
@@ -3255,6 +3298,22 @@
     }
    }
   ],
+  "firefighting-sim": [
+   {
+    "id": "1586066116353367191",
+    "waktu": "2026-12-25T17:00:29.822Z",
+    "url": "https://www.roblox.com/events/5392541547598316175",
+    "jenis": "update",
+    "judul": {
+     "id": "CHRISTMAS UPDATE menambah call dan Midmounts",
+     "en": "CHRISTMAS UPDATE adds more calls and Midmounts"
+    },
+    "isi": {
+     "id": "Firefighting Sim mendapat lebih banyak call serta Midmounts dalam update ini.",
+     "en": "Firefighting Sim gets more calls as well as Midmounts in this update."
+    }
+   }
+  ],
   "firework-ragdoll": [
    {
     "id": "1584918547263261578",
@@ -3469,6 +3528,22 @@
     "isi": {
      "id": "Selama akhir pekan, pemain mendapat 2x Time saat melintasi jembatan kaca. Item baru TV Head, Dragon Helmet, dan Frog Hat tampil di showcase.",
      "en": "Over the weekend, players earn 2x Time while crossing the glass bridge. New items TV Head, Dragon Helmet, and Frog Hat are shown in the showcase."
+    }
+   }
+  ],
+  "funky-friday": [
+   {
+    "id": "1586066210855505439",
+    "waktu": "2026-12-25T17:00:52.353Z",
+    "url": "https://www.roblox.com/events/1586840667135541844",
+    "jenis": "update",
+    "judul": {
+     "id": "Bikini Horrors - Part 2 membawa cutscene tambahan",
+     "en": "Bikini Horrors - Part 2 brings more cutscenes"
+    },
+    "isi": {
+     "id": "Bagian kedua dari update Bikini Horrors ini menambahkan lebih banyak cutscene.",
+     "en": "The second part of the Bikini Horrors update adds more cutscenes."
     }
    }
   ],
@@ -7421,6 +7496,21 @@
   ],
   "steal-a-wild-horse": [
    {
+    "id": "1586066188659123584",
+    "waktu": "2026-12-25T17:00:47.061Z",
+    "url": "https://www.roblox.com/events/7271559505578689155",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Event portal Giant Tree di hub",
+     "en": "Giant Tree portal event in the hub"
+    },
+    "isi": {
+     "id": "Sebuah portal baru terbuka di hub. Panjat pohon raksasanya dan rancang kuda buatanmu sendiri.",
+     "en": "A new portal opens in the hub. Climb the giant tree and design your own horse."
+    }
+   },
+   {
     "id": "1585703710687116340",
     "waktu": "2026-12-24T17:00:25.578Z",
     "url": "https://www.roblox.com/events/5329381032772895332",
@@ -10577,7 +10667,17 @@
   "1586058466429900861": "6bb479e9359b",
   "1586058682381119159": "94afb324fb47",
   "1586058679025802339": "b7e398a7cbb3",
-  "1586058679680140914": "b4eabf0aad5c"
+  "1586058679680140914": "b4eabf0aad5c",
+  "1586066065568585701": "687cbc07859e",
+  "1586066032660671258": "5b3046816bad",
+  "1586066070300064520": "21e346c18424",
+  "1586066187471726270": "68903de12cae",
+  "1586066210855505439": "0339a64a2df7",
+  "1586066188659123584": "6ec805f55410",
+  "1586066116353367191": "45d2f5f2a43d",
+  "1586065991270711249": "ef1e4499736b",
+  "1586066033733759261": "778b12c545dd",
+  "1586066231747038087": "2ee7063201e9"
  },
  "ditahan": []
 }
