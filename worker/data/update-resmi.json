@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:06:56.093Z",
+ "updatedAt": "2026-12-25T19:11:57.556Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -376,6 +376,22 @@
     "isi": {
      "id": "Mode baru Whiteout menantang pemain untuk bertahan hidup di musim dingin. Update ini juga menambahkan class, item, dan perbaikan kualitas hidup baru.",
      "en": "The new Whiteout mode challenges players to survive the winter. The update also adds a new class, items, and quality-of-life improvements."
+    }
+   }
+  ],
+  "ability-craft": [
+   {
+    "id": "1586096799884771444",
+    "waktu": "2026-12-25T19:01:19.071Z",
+    "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1586096521907146803",
+    "jenis": "update",
+    "judul": {
+     "id": "Season 1 Ranked sudah rilis",
+     "en": "Season 1 Ranked is out"
+    },
+    "isi": {
+     "id": "Mode Ranked di Ability Craft kini sudah memasuki Season 1.",
+     "en": "Ranked in Ability Craft has now moved into Season 1."
     }
    }
   ],
@@ -8501,6 +8517,20 @@
      "id": "Event Holy Flower Fairy Selection Pool berlangsung dari 18 Desember 2026 00:00 sampai 24 Desember 2026 23:59 (waktu server). Scarlet Bloom, Nightshade, Peony, dan Poinsettia hadir di event ini. Event tidak berlaku di semua server.",
      "en": "The Holy Flower Fairy Selection Pool runs from December 18, 2026 00:00 to December 24, 2026 23:59 (server time). Scarlet Bloom, Nightshade, Peony, and Poinsettia are featured in this event. The event does not apply to all servers."
     }
+   },
+   {
+    "id": "1584359099846369320",
+    "waktu": "2026-12-18T02:19:00.612Z",
+    "url": "https://discord.com/channels/961211379472293908/961502735050629120/1583307567868940339",
+    "jenis": "update",
+    "judul": {
+     "id": "Weekly Patch Note 22/12",
+     "en": "Weekly Patch Note 22/12"
+    },
+    "isi": {
+     "id": "Skill Lv. 5 Flower Fairy Peony yang salah tampil terkunci setelah mencapai 13 Stars sudah diperbaiki. Skill itu sebenarnya sudah terbuka dan berfungsi normal.",
+     "en": "The Flower Fairy Peony Lv. 5 skill that wrongly showed as locked after reaching 13 Stars has been fixed. The skill was actually unlocked and worked normally."
+    }
    }
   ],
   "toilet-masters-tower-defense": [
@@ -10843,7 +10873,12 @@
   "1586096403968284588": "e46c3fc4fabc",
   "1586096288746427429": "60e02dfba753",
   "1586096325454659233": "f1f363593331",
-  "1586096404698202691": "22c04fbcdb34"
+  "1586096404698202691": "22c04fbcdb34",
+  "1586098097451303043": "a5973ad3d2b4",
+  "1586096799884771444": "c5a2bd3b8afb",
+  "1586096971624485026": "00c5db23e1cc",
+  "1586096681915514894": "77d1fe063cd7",
+  "1584359099846369320": "19b1e2b056b8"
  },
  "ditahan": []
 }
