@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:42:01.458Z",
+ "updatedAt": "2026-12-25T09:12:32.551Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2345,6 +2345,22 @@
     "isi": {
      "id": "Event enemies hadir untuk waktu terbatas dan memberi seasonal rewards saat dikalahkan. Lawan Garuri untuk mendapatkan skill miliknya; ada juga balance changes.",
      "en": "Event enemies appear for a limited time and give seasonal rewards when defeated. Battle Garuri to acquire his skills; there are also balance changes."
+    }
+   }
+  ],
+  "dragon-generations": [
+   {
+    "id": "1585856107501935953",
+    "waktu": "2026-12-25T03:05:59.810Z",
+    "url": "https://www.roblox.com/events/4292761796758078224",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: Christmas Event dan 3 karakter anime baru",
+     "en": "Christmas Update: Christmas Event and 3 new anime characters"
+    },
+    "isi": {
+     "id": "DBOG Christmas Update membawa Christmas Event baru serta tambahan konten berupa 3 karakter anime baru.",
+     "en": "The DBOG Christmas Update brings a new Christmas Event, plus added content consisting of 3 new anime characters."
     }
    }
   ],
@@ -5627,6 +5643,33 @@
   ],
   "r1999": [
    {
+    "id": "1585945329189130341",
+    "waktu": "2026-12-25T09:00:21.322Z",
+    "url": "https://discord.com/channels/928141101846650890/929226112368783431/1585945284746285157",
+    "jenis": "event",
+    "sampai": "2027-01-28",
+    "judul": {
+     "id": "Xmas Special Event: Just One More Sip",
+     "en": "Xmas Special Event: Just One More Sip"
+    },
+    "isi": {
+     "id": "Ikut misi kecil Lilya di event ini untuk mendapat Clear Drop x60, dan bagikan skormu di Discord untuk kesempatan menang Clear Drop x90.",
+     "en": "Join Lilya on her little mission in this event to earn Clear Drop x60, and share your score on Discord for a chance to win Clear Drop x90."
+    },
+    "rincian": {
+     "id": [
+      "Hadiah: Clear Drop x60 dari misi Lilya",
+      "Giveaway: bagikan skor di Discord untuk kesempatan menang Clear Drop x90",
+      "Batas klaim hadiah: sampai 28 Januari 2027 pukul 09:59 UTC"
+     ],
+     "en": [
+      "Reward: Clear Drop x60 from Lilya's mission",
+      "Giveaway: share your score on Discord for a chance to win Clear Drop x90",
+      "Reward claim period: until 28 January 2027 09:59 UTC"
+     ]
+    }
+   },
+   {
     "id": "1585856891689504768",
     "waktu": "2026-12-25T03:00:42.546Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585854776799666259",
@@ -8436,7 +8479,31 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1585756509168990440",
+   "waktu": "2026-12-24T20:30:13.717Z",
+   "game": "cabin-crew-simulator",
+   "platform": "roblox",
+   "server": "Cabin Crew Simulator (event Roblox)",
+   "url": "https://www.roblox.com/events/8622120427522753121",
+   "situs": true,
+   "event": true,
+   "cuplikan": "🎄 Major Holiday Update Planes, airport & more! 🎄 Merry Christmas everyone! The major holiday update is now released! ✈️ What's new? - New airport: Singapore Changi with a Skytrain! - New legacy aircraft: B707-320! - New aircraft variant: A330-900neo! - Limited-time holiday event: save Christmas wi",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "skytrain",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    },
+    {
+     "code": "sleigh",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -9532,7 +9599,7 @@
   "1585758286085365982": "ca7a907f5d26",
   "1585760787602083954": "5945e41c778d",
   "1585760820237963368": "13d3f8238ebd",
-  "1585756509168990440": "23c9b7441299",
+  "1585756509168990440": "3327234fcfc3",
   "1585756605197932994": "4fb656f76e29",
   "1585764247185569015": "59411a88f941",
   "1585779128567908508": "1431be610187",
@@ -9673,7 +9740,11 @@
   "1585929010679128109": "022676813754",
   "1585928879783018578": "4ffdbc4bbb87",
   "1585938499738279977": "90ecef5dd13f",
-  "1585938425385713716": "d59ae42a5d3b"
+  "1585938425385713716": "d59ae42a5d3b",
+  "1585856107501935953": "842fd1d1057d",
+  "1585945195315600484": "531f4b2c752f",
+  "1585945329189130341": "6762634e570a",
+  "1585945425167515682": "1f6638b3c0a1"
  },
  "ditahan": []
 }

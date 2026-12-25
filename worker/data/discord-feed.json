@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:01:19.249Z",
+ "updatedAt": "2026-12-25T09:01:23.048Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,13 +25,13 @@
   "1582830229150499087": "1585896378020794368",
   "1583047144301006979": "1585901501757390878",
   "1583056298260439101": "1585837891274145852",
-  "1583072703068373043": "1585854641218781188",
+  "1583072703068373043": "1585945270523265164",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585840092788957185",
   "1583710403215630387": "1585887760495935551",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585820773468217499",
-  "1584114733475438642": "1585929010679128109",
+  "1584114733475438642": "1585945425167515682",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1585904631068889184",
   "1584636479571886150": "1585866538316202082",
@@ -40,78 +40,6 @@
   "1585708586577952921": "1585918763344072735"
  },
  "pesan": [
-  {
-   "id": "1583665566026178671",
-   "waktu": "2026-12-19T02:01:34.024000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1042524130597146715/1583465178786300088",
-   "channelAsal": "Wuthering Waves Official #de-twitter",
-   "kode": [],
-   "bahasa": "de",
-   "kandidat": [],
-   "cuplikan": "Hallo Rover! **WW_DE_Official** hat einen neuen Tweet gepostet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_DE_Official/status/2133872402958373252> Die neue 5-Sterne-Waffe „Verlangen des Albtraums“ wird bald verfügbar sein Nach dem Update auf Version 4.0 ~ 14.01.20"
-  },
-  {
-   "id": "1583665608153894939",
-   "waktu": "2026-12-19T02:01:44.068000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1523720406882844672/1583465186478653572",
-   "channelAsal": "Wuthering Waves Official #pt-twitter",
-   "kode": [],
-   "bahasa": "pt",
-   "kandidat": [],
-   "cuplikan": "Olá Rovers! **WW_BR_Official_** acabou de publicar um novo Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_BR_Official_/status/2133864872895291765> Antropoceno Pós-Lamento: Armas - Desejo do Pesadelo A fumaça da pólvora se dissipa facilmente; o abismo do desejo "
-  },
-  {
-   "id": "1583665720275771503",
-   "waktu": "2026-12-19T02:02:10.800000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1447549667188674621/1583467491248705691",
-   "channelAsal": "Wuthering Waves Official #th-twitter",
-   "kode": [],
-   "bahasa": "th",
-   "kandidat": [],
-   "cuplikan": "สวัสดี Rover! **WW_TH_Official** โพสต์ทวีตใหม่แล้ว! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_TH_Official/status/2133864932496298365> \"บันทึกยุคหลังอาดูรการณ์: สรรพศัสตรา\" —— ตัณหาแห่งฝันร้าย ควันปืนจางหายได้ง่ายดาย ทว่ากิเลสตัณหายากที่จะถมให้เต็ม เธอก้าวสู่ปลักโ"
-  },
-  {
-   "id": "1583665726420422849",
-   "waktu": "2026-12-19T02:02:12.265000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1523720406882844672/1583465188353642589",
-   "channelAsal": "Wuthering Waves Official #pt-twitter",
-   "kode": [],
-   "bahasa": "pt",
-   "kandidat": [],
-   "cuplikan": "Olá Rovers! **WW_BR_Official_** acabou de publicar um novo Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_BR_Official_/status/2133872400077136035> Nova arma de 5 Estrelas ''Desejo do Pesadelo'' está chegando em breve Após a atualização da Versão 4.0 - 14/01/202"
-  },
-  {
-   "id": "1583665845140201584",
-   "waktu": "2026-12-19T02:02:40.570000+00:00",
-   "game": "tot",
-   "platform": "mobile",
-   "server": "Tears of Themis Official Server",
-   "url": "https://discord.com/channels/836849831413547019/1167368130683748433/1583665795588821122",
-   "channelAsal": "Tears of Themis Official Server #twitter-アナウンスメント",
-   "kode": [
-    {
-     "code": "V5D1YHJDRA",
-     "reward": null,
-     "endsAt": "2027-01-17T14:59:59.000Z"
-    }
-   ],
-   "bahasa": "ja",
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/TearsofThemisJP/status/2134106443858989537 暖冬のギフト・Day2 冷え込む夜に温かいココアを。カレらからのギフトもお忘れなく～ Day2: ステラウェハ×80、法理の論III×30 交換コード: V5D1YHJDRA 期限: 2027/1/17 23:59 交換へ: https://hoyo.link/uLC2pI5fF #未定事件簿 ``💖7 🔁0``",
-   "ai": true
-  },
   {
    "id": "1583665846822109194",
    "waktu": "2026-12-19T02:02:40.971000+00:00",
@@ -15049,6 +14977,80 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "🫟 ☠️ VENOM UPDATE OUT NOW!! https://www.roblox.com/games/2753915549/Blox-Fruits @everyone @Member [🫟] Blox Fruits Welcome to Blox Fruits! Become a master swordsman or a powerful blox fruit user as you train to become the strongest player to ever live. You can choose to fight ag"
+  },
+  {
+   "id": "1585938425385713716",
+   "waktu": "2026-12-25T08:25:19.339Z",
+   "game": "rivals",
+   "platform": "roblox",
+   "server": "Nosniy Games",
+   "url": "https://discord.com/channels/170261767480410112/1343344587258724362/1585936468390715518",
+   "channelAsal": "Nosniy Games #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Merry Christmas and Happy Holidays to those that celebrate! Take the time to enjoy your day regardless of how you spend it. The server will stay open but staff will not be as available. If there are rule breaks, expect harsher punishments. If this becomes an issue, I will start c",
+   "ai": true
+  },
+  {
+   "id": "1585938499738279977",
+   "waktu": "2026-12-25T08:20:40.232Z",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/587000520791818251/1585935297730973727",
+   "channelAsal": "Blox Fruits #server-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "4 MILLION discord members on Christmas! What a wonderful memory! Merry Christmas, everyone! 🎄❤",
+   "ai": true
+  },
+  {
+   "id": "1585945270523265164",
+   "waktu": "2026-12-25T09:00:17.931000+00:00",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official",
+   "url": "https://discord.com/channels/1318390752849432607/1323542124284874794/1585945208204558462",
+   "channelAsal": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
+   "kode": [],
+   "wilayah": "KR",
+   "bahasa": "ko",
+   "kandidat": [],
+   "cuplikan": "안녕하세요. 모험가님! <일곱 개의 대죄: Grand Cross> 공식 SNS 채널에 등록된 새로운 소식을 확인해 보세요! https://www.youtube.com/post/UgkxRt0m1j-6JNvjKpLiHyK_0K98lCC4718T"
+  },
+  {
+   "id": "1585945329189130341",
+   "waktu": "2026-12-25T09:00:21.322Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/929226112368783431/1585945284746285157",
+   "channelAsal": "Reverse: 1999 #📢announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎄 Xmas Special Event · Just One More Sip Before the Xmas party, Drake has been tasked with keeping an eye on Lilya and Regulus so the drinks make it there untouched. But Lilya is already waiting for her chance to sneak just one little sip...! Join Lilya on her little mission t",
+   "ai": true
+  },
+  {
+   "id": "1585945425167515682",
+   "waktu": "2026-12-25T09:00:34.201Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1585945338764857508",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2136386483623952501 【Merry Christmas】 Jingle bells, Jingle bells 🔔 The ”First Christmas” Project was a complete success! Commander, come join us and enjoy the Christmas party together🎄 What Christmas gift are you wishing for the most? Tonight",
+   "ai": true
   }
  ]
 }

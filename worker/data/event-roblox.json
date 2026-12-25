@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:06:53.396Z",
+ "updatedAt": "2026-12-25T09:12:32.557Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -285,7 +285,7 @@
   "a-dusty-trip": [
    {
     "id": "1759834351977235213",
-    "judul": "NEXT UPDATE",
+    "judul": "NEW YEARS QUEST",
     "mulai": "2026-12-27T06:00:27.843Z",
     "akhir": "2027-01-03T05:45:27.843Z"
    },
@@ -966,6 +966,12 @@
   ],
   "capybaras-vs-plants": [
    {
+    "id": "2403621762448360087",
+    "judul": "Christmas (3x Luck/Money)",
+    "mulai": "2026-12-25T15:00:31.654Z",
+    "akhir": "2026-12-26T04:55:31.654Z"
+   },
+   {
     "id": "4834388808908800599",
     "judul": "Capymas Event Finale",
     "mulai": "2026-12-26T15:00:31.654Z",
@@ -1458,14 +1464,6 @@
     "akhir": "2027-01-08T17:00:11.875Z"
    }
   ],
-  "dragon-generations": [
-   {
-    "id": "4292761796758078224",
-    "judul": "DBOG Christmas Update",
-    "mulai": "2026-12-31T04:13:59.810Z",
-    "akhir": "2027-01-26T16:13:59.810Z"
-   }
-  ],
   "draw-to-score": [
    {
     "id": "6178696915331449528",
@@ -1600,7 +1598,7 @@
    {
     "id": "5392541547598316175",
     "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-25T16:00:29.822Z",
+    "mulai": "2026-12-25T17:00:29.822Z",
     "akhir": "2026-12-31T16:00:29.822Z"
    }
   ],
@@ -2808,6 +2806,14 @@
     "judul": "SAITAMA",
     "mulai": "2026-12-31T20:00:01.506Z",
     "akhir": "2027-01-01T23:26:01.506Z"
+   }
+  ],
+  "roll-a-fisherman": [
+   {
+    "id": "3897539313105240851",
+    "judul": "Update + Admin Abuse",
+    "mulai": "2026-12-27T20:00:34.928Z",
+    "akhir": "2026-12-27T20:30:34.928Z"
    }
   ],
   "roll-a-stickman": [
