@@ -104,3 +104,13 @@ node worker/video/upload-manual.mjs _video-out/2026-07-21-wos.mp4 --privacy unli
 Privacy default `public` (ikut `YT_PRIVACY` bila diset). Video yang sukses dipindah ke
 subfolder `terkirim/` supaya perintah aman diulang. Script ini **tidak** kena batas 5/hari —
 batas sebenarnya cuma kuota API YouTube (~6 upload/hari, dipakai bareng bot).
+
+## Video menunggu dicek editor (sejak 25 Des 2026)
+
+Video kode baru dibuat sesudah sesi editor memeriksa kode, hadiah, dan masa berlakunya. Halaman situs dan notifikasi tidak ikut menunggu.
+
+- `worker/data/video-tunggu.json`: antrean, ditulis bot tiap run sebelum data disimpan (`node worker/make-videos.mjs --antre`).
+- `worker/data/video-izin.json`: putusan editor per kode. Bot hanya membacanya. Hadiah atau tanggal yang berubah sesudah disetujui diperiksa lagi.
+- Kode yang ditahan tidak ikut di video. Kode yang tak kunjung diperiksa dilepas dari antrean sesudah 4 hari.
+- Video `--game=`, Top 50, dan rangkuman harian tidak menunggu. Rangkuman harian melewati kode yang ditahan.
+- Mematikannya: isi Variable GitHub `VIDEO_TUNGGU_EDITOR` dengan `0`. Run berikutnya kembali menerbitkan video langsung, termasuk yang sedang menunggu.
