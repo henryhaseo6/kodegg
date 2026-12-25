@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:13:06.475Z",
+ "updatedAt": "2026-12-25T17:41:52.809Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4888,6 +4888,22 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
+    }
+   }
+  ],
+  "mlbb": [
+   {
+    "id": "1586074771177865429",
+    "waktu": "2026-12-25T17:30:16.991Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586073612283019374",
+    "jenis": "event",
+    "judul": {
+     "id": "StarLight Januari: Lukas \"Wildfang Reckoner\"",
+     "en": "January StarLight: Lukas \"Wildfang Reckoner\""
+    },
+    "isi": {
+     "id": "Skin eksklusif StarLight bulan Januari, Lukas \"Wildfang Reckoner\", tersedia mulai 1 Januari, bersama Trail Effect dan Sacred Statue eksklusif.",
+     "en": "The January StarLight exclusive skin, Lukas \"Wildfang Reckoner\", is available from 1 January, along with an exclusive Trail Effect and Sacred Statue."
     }
    }
   ],
@@ -10678,7 +10694,9 @@
   "1586065991270711249": "ef1e4499736b",
   "1586066033733759261": "778b12c545dd",
   "1586066231747038087": "2ee7063201e9",
-  "1586067256004321483": "37cbddfc6beb"
+  "1586067256004321483": "37cbddfc6beb",
+  "1586074771177865429": "1c8d0c1370ff",
+  "1586075908673114183": "6ff2696a17b2"
  },
  "ditahan": []
 }
