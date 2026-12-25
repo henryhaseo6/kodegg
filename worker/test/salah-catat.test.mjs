@@ -67,3 +67,16 @@ test("Mobile Legends: hadiah milik Adventure dikosongkan tanpa membuang kodenya,
   const d = [{ game: "mlbb", code: "se237hey1", reward: h }, { game: "mlbb", code: "ada", reward: "100 Diamonds" }, { game: "lain", code: "x", reward: h }, { game: "mlbb", code: "E8BESLBQZLZUD" }, { game: "afkj", code: "E8BESLBQZLZUD" }];
   assert.deepEqual(buangSalahCatat(d).map((c) => [c.game, c.code, c.reward ?? null]), [["mlbb", "se237hey1", null], ["mlbb", "ada", "100 Diamonds"], ["lain", "x", h], ["afkj", "E8BESLBQZLZUD", null]]);
 });
+
+test("Huss Valley: kode dari halaman Escape Huss Valley dan halaman Den lama dibuang, kode gamenya sendiri tetap", () => {
+  const k = (code, ...url) => ({ game: "escape-huss-valley", code, sourceUrls: Object.fromEntries(url.map((u, i) => [i, u])) });
+  const d = [
+    k("LARP", "https://rocodes.gg/codes/escape-huss-valley"), k("RACES", "https://robloxden.com/game-codes/escape-huss-valley"),
+    k("500LIKES", "https://robloxden.com/game-codes/huss-valley"), k("CANDY", "https://rocodes.gg/codes/huss-valley"),
+    k("ITSGYMTIME", "https://robloxden.com/game-codes/huss-valley-3v9n"), k("HUSSMASS"),
+    // Dicatat juga halaman yang benar → tetap; halaman yang sama di game lain → tak disentuh.
+    k("HUSSYORK", "https://robloxden.com/game-codes/huss-valley", "https://rocodes.gg/codes/huss-valley"),
+    { ...k("LARP", "https://rocodes.gg/codes/escape-huss-valley"), game: "escape-huss" },
+  ];
+  assert.deepEqual(buangSalahCatat(d).map((c) => `${c.game}:${c.code}`), ["escape-huss-valley:CANDY", "escape-huss-valley:ITSGYMTIME", "escape-huss-valley:HUSSMASS", "escape-huss-valley:HUSSYORK", "escape-huss:LARP"]);
+});
