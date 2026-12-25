@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:12:06.409Z",
+ "updatedAt": "2026-12-25T18:15:19.485Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1527,6 +1527,21 @@
    }
   ],
   "bluelock": [
+   {
+    "id": "1586081177982009696",
+    "waktu": "2026-12-25T18:00:20.794Z",
+    "url": "https://www.roblox.com/events/8695411316319453831",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Santa Black Market membawa kembali semua BLR LIMITEDS",
+     "en": "Santa Black Market brings back all BLR LIMITEDS"
+    },
+    "isi": {
+     "id": "Semua BLR LIMITEDS tersedia lagi dan dirotasi setiap 15 menit.",
+     "en": "All BLR LIMITEDS are available again, rotating every 15 minutes."
+    }
+   },
    {
     "id": "1583906887802982771",
     "waktu": "2026-12-19T18:00:29.619Z",
@@ -3882,6 +3897,21 @@
   ],
   "growagarden": [
    {
+    "id": "1586081118367525517",
+    "waktu": "2026-12-25T18:00:06.581Z",
+    "url": "https://www.roblox.com/events/3628266526343299681",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "XMAS ADMIN ABUSE hadir pada Christmas Day",
+     "en": "XMAS ADMIN ABUSE set for Christmas Day"
+    },
+    "isi": {
+     "id": "Grow a Garden mengadakan ADMIN ABUSE bertema Natal pada Christmas Day.",
+     "en": "Grow a Garden is holding a Christmas ADMIN ABUSE on Christmas Day."
+    }
+   },
+   {
     "id": "1581423104507673246",
     "waktu": "2026-12-12T21:30:49.535Z",
     "url": "https://www.roblox.com/events/4206968263883752073",
@@ -4957,6 +4987,21 @@
    }
   ],
   "murder-duels": [
+   {
+    "id": "1586079862924798107",
+    "waktu": "2026-12-25T17:55:07.260Z",
+    "url": "https://www.roblox.com/events/6794370766291993196",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Hadiah gratis Christmas 2026 di Murder Duels",
+     "en": "Free Christmas 2026 gifts in Murder Duels"
+    },
+    "isi": {
+     "id": "Hadiah gratis dibagikan kepada pemain, tergantung pada performa mereka di Murder Duels sepanjang tahun ini, 2026.",
+     "en": "Free gifts are being given out to players, depending on how they performed in Murder Duels during the year 2026."
+    }
+   },
    {
     "id": "1584661880042027773",
     "waktu": "2026-12-21T20:00:33.796Z",
@@ -10696,7 +10741,14 @@
   "1586074771177865429": "1c8d0c1370ff",
   "1586075908673114183": "6ff2696a17b2",
   "1586081705909813290": "703f55a6b298",
-  "1586081770309160961": "886555d6656d"
+  "1586081770309160961": "886555d6656d",
+  "1586081159278904472": "1ab8eddcf695",
+  "1586081090765389655": "661eb34f01eb",
+  "1586081195623308373": "f2eee4f91efc",
+  "1586081177982009696": "db6d75443ea6",
+  "1586079862924798107": "d596a00cafed",
+  "1586081118367525517": "f5248bcc4061",
+  "1586081323654050877": "c9c4adf3dc29"
  },
  "ditahan": []
 }
