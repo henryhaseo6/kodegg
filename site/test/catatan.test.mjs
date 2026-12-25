@@ -186,7 +186,8 @@ test("Shinobi Origins: 36 kode resmi ada di riwayat update, dan angkanya sama di
   const { RIWAYAT_SHINOBI } = await import("../../worker/src/riwayat-shinobi.mjs");
   const c = Object.fromEntries(semuaCatatan())["shinobi-origins"], ditulis = c.update.flatMap((u) => u.kode), resmi = RIWAYAT_SHINOBI.flatMap((p) => p.kode.map((k) => k.code));
   assert.equal(new Set(ditulis).size, ditulis.length, "tiap kode sekali saja");
-  assert.deepEqual([...ditulis].sort(), [...resmi].sort());
+  // Kode 23 dan 24 Des dibaca bot langsung dari #codes (80KDC di pengumuman-manual.mjs), jadi tak ada di riwayat.
+  assert.deepEqual([...ditulis].sort(), [...resmi, "10MVISITS", "80KDC", "500KVISITS", "60KLIKES", "MERRYCHRISTMAS", "SNOWNOW", "ICEKINGANDSANTA", "LOVEYALL"].sort());
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);

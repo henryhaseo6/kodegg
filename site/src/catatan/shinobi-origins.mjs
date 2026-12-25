@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Shinobi Origins (Roblox, Anime Core Studio). Bahan: #change-logs, #updates, #announcements, dan
-// #codes Discord resminya (7 sampai 22 Des 2026 18.47 UTC, diekspor dan diteruskan pemilik situs; kodenya di
+// #codes Discord resminya (7 sampai 25 Des 2026 00.51 UTC, diekspor dan diteruskan pemilik situs; kodenya di
 // worker/src/riwayat-shinobi.mjs), serta event dan deskripsi resminya di Roblox (API publik, 21 Des 2026).
 //
 // Nama jurus, boss, bloodline, dan item verbatim. Developer menulis satu nama dengan beberapa ejaan (Suzanu/Susanoo/
@@ -22,17 +22,12 @@ export default {
       "Bloodline rarities and Spin pity, boss drops, how to enter the Kuromu Raid, unlocking Suzanu, and PvP rules.",
     ),
   },
-  diperbarui: "2026-12-24T18:17:00Z",
+  diperbarui: "2026-12-25T03:16:00Z",
   ringkas: t(
-    "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, dan Update 1 menyusul enam hari kemudian. Kodenya kebanyakan memberi Spins dan 2x Luck.",
-    "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, and Update 1 followed six days later. Most codes give Spins and 2x Luck.",
+    "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, lalu disusul Update 1 enam hari kemudian dan Christmas Update pada 25 Desember. Kodenya kebanyakan memberi Spins dan 2x Luck.",
+    "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, Update 1 followed six days later, and the Christmas Update on 24 December. Most codes give Spins and 2x Luck.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-25T02:00:00Z",
-      id: ["Christmas Update, 25 Desember 06.00 WIB", "Jamnya dari pengumuman developer pada 24 Desember, satu jam sesudah event-nya mulai di Roblox. Halaman event resminya menyebut event Natal, boss baru, dan item eksklusif."],
-      en: ["Christmas Update, 24 December 23:00 UTC", "The time comes from the developer's 24 December announcement, one hour after the event starts on Roblox. The official event page lists a Christmas event, a new boss and exclusive items."],
-    },
     {
       sampai: "2026-12-28T23:00:00Z",
       id: ["Event Tahun Baru, 28 Desember 18.00 WIB", "Sudah dijadwalkan di halaman event resminya sampai 29 Desember pukul 06.00 WIB. Isinya belum diumumkan."],
@@ -55,11 +50,11 @@ export default {
   angka: [
     {
       judul: t("Semua Bloodline dan rarity-nya", "Every Bloodline and its rarity"),
-      ket: t("Dari log rilis dan catatan Update 1 developer. Peluang pastinya bisa dilihat di Bloodline Rarity List di dalam game.", "From the developer's release log and Update 1 notes. The exact odds are in the Bloodline Rarity List inside the game."),
+      ket: t("Dari log rilis, catatan Update 1, dan Christmas Update. Peluang pastinya bisa dilihat di Bloodline Rarity List di dalam game.", "From the release log and the Update 1 and Christmas Update notes. The exact odds are in the Bloodline Rarity List inside the game."),
       baris: [
         { nama: "Mythic", id: "Akuma Itochi, Akuma Sazuke, dan Akuma Obuto. Peluang ketiganya digabung 0,5% sejak hotfix 19 Desember.", en: "Akuma Itochi, Akuma Sazuke and Akuma Obuto. Together they have a 0.5% chance since the 19 December hotfix." },
         { nama: "Legendary", id: "Golden Sand.", en: "Golden Sand." },
-        { nama: "Epic", id: "Byakugen. Gentle Palm menguras Chakra musuh.", en: "Byakugen. Gentle Palm drains the enemy's Chakra." },
+        { nama: "Epic", id: "Byakugen dan Snow. Gentle Palm dari Byakugen menguras Chakra musuh. Snow datang di Christmas Update dengan peluang 2%. Jurusnya memunculkan duri salju, mengubur musuh dalam maelstrom, membekukan mereka, dan memanggil Snow Golem yang ikut bertarung.", en: "Byakugen and Snow. Byakugen's Gentle Palm drains the enemy's Chakra. Snow arrived in the Christmas Update with a 2% chance. It raises snow spikes, buries enemies in a maelstrom, freezes them in ice and brings a Snow Golem to fight next to you." },
         { nama: "Rare", id: "Lava dan Mokuto. Wood Bind dari Mokuto membuat musuh menerima 10% damage tambahan.", en: "Lava and Mokuto. Mokuto's Wood Bind makes enemies take 10% extra damage." },
         { nama: "Uncommon", id: "Hoyoto.", en: "Hoyoto." },
         { nama: "Common", id: "Saara.", en: "Saara." },
@@ -90,7 +85,7 @@ export default {
     },
     {
       judul: t("Semua boss dan drop-nya", "Every boss and its drops"),
-      ket: t("Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.", "Levels come from the 13 December release log, drops from notes up to 20 December 2026. Drops are rolled separately for each player, and 2x Drops counts."),
+      ket: t("Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Santa, Ice King, dan Raza dari Christmas Update. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.", "Levels come from the 13 December release log, drops from notes up to 20 December 2026. Santa, Ice King and Raza come from the Christmas Update. Drops are rolled separately for each player, and 2x Drops counts."),
       baris: [
         { nama: "Kisumo", id: "Level 11.", en: "Level 11." },
         { nama: "Zaruto", id: "Level 30. Peluang 35% memberi Kuromu Chakra, kunci ke Kuromu Raid. Berubah ke wujud One-Tail saat health-nya 50%.", en: "Level 30. Has a 35% chance to give the Kuromu Chakra, the key to the Kuromu Raid. Turns into his One-Tail form at 50% health." },
@@ -102,6 +97,19 @@ export default {
         { nama: "Obuto", id: "Rank S, level 125 sampai 150. Gonpai, outfit, mask, dan Purple Cloak. Dia bisa menarikmu ke Kamui Dimension miliknya.", en: "Rank S, level 125 to 150. Gonpai, his outfit, mask and Purple Cloak. He can pull you into his own Kamui Dimension." },
         { nama: "Minado", id: "Ada di Grass Village. Kaijin dan Flash Cloak.", en: "Found in the Grass Village. Kaijin and Flash Cloak." },
         { nama: "Saara", id: "Dilawan lewat misi Desert Warden. Outfit dan gourd-nya.", en: "Fought through the Desert Warden's mission. His outfit and gourd." },
+        { nama: "Santa", id: "Misi level 200 sampai 240. Menyerang dengan kado yang meledak dan candy cane raksasa. Menjatuhkan kado yang warnanya mengikuti rarity.", en: "Mission for levels 200 to 240. Attacks with exploding presents and giant candy canes. Drops presents colored by rarity." },
+        { nama: "Ice King", id: "Misi level 240 sampai 275 di Sand Village. Kata developer, ini boss tersulit di gamenya. Juga menjatuhkan kado.", en: "Mission for levels 240 to 275 in the Sand Village. The developer calls him the hardest boss in the game. Also drops presents." },
+        { nama: "Raza", id: "Ada di Sand Village. Ayah Saara dan ahli Bloodline Snow.", en: "Found in the Sand Village. Saara's father and master of the Snow Bloodline." },
+      ],
+    },
+    {
+      judul: t("Event Natal: Candy Canes, kado, dan 2x Drops", "Christmas event: Candy Canes, presents and 2x Drops"),
+      ket: t("Dari catatan Christmas Update. Sebagian item hanya ada selama event, tapi tanggal berakhirnya belum disebut.", "From the Christmas Update notes. Some items are only available during the event, but the notes do not say when it ends."),
+      baris: [
+        { nama: "Candy Canes", id: "Didapat dari boss dan musuh. Tukar di Elf Shop dengan boost, outfit, dan senjata.", en: "Drop from bosses and enemies. Trade them at the Elf Shop for boosts, outfits and weapons." },
+        { nama: t("Kado", "Presents"), id: "Dari Santa dan Ice King. Pegang satu, lalu klik untuk membukanya.", en: "From Santa and the Ice King. Hold one and click to open it." },
+        { nama: t("Kuromu dan Shikaku versi salju", "Snow versions of Kuromu and Shikaku"), id: "Glacier Kuromu dan Snow Shikaku bisa muncul di raid, dengan peluang 5% memberi skin saljunya. Skin itu tetap milikmu sesudah Natal.", en: "Glacier Kuromu and Snow Shikaku can show up in raids, with a 5% chance to drop their snow skin. It stays yours after Christmas." },
+        { nama: t("2x Drops akhir pekan", "Weekend 2x Drops"), id: "Berlaku untuk semua pemain tiap Jumat sampai Minggu (waktu EST), setiap minggu. Timer 2x Drops milikmu berhenti dulu selama itu.", en: "On for everyone from Friday to Sunday (EST), every week. Your own 2x Drops timer pauses while it runs." },
       ],
     },
     {
@@ -156,11 +164,14 @@ export default {
     },
     {
       judul: t("Naik level, misi, dan ninja rank", "Levelling, missions and ninja ranks"),
-      ket: t("Dari catatan 13 sampai 19 Desember 2026.", "From the notes between 13 and 19 December 2026."),
+      ket: t("Dari catatan 13 sampai 19 Desember 2026, ditambah Christmas Update.", "From the notes between 13 and 19 December 2026, plus the Christmas Update."),
       baris: [
-        { nama: t("Level maksimal", "Level cap"), id: "200 sejak Update 1. Sebelumnya 75 saat rilis, lalu 100.", en: "200 since Update 1. It was 75 at release, then 100." },
+        { nama: t("Level maksimal", "Level cap"), id: "275 sejak Christmas Update. Sebelumnya 75 saat rilis, lalu 100, lalu 200.", en: "275 since the Christmas Update. It was 75 at release, then 100, then 200." },
+        { nama: t("Batas stat", "Stat cap"), id: "225 sejak Christmas Update, naik dari 150.", en: "225 since the Christmas Update, up from 150." },
         { nama: "HP", id: "Mulai dari 100, lalu bertambah 7 tiap level.", en: "Starts at 100 and grows by 7 every level." },
         { nama: t("Misi", "Missions"), id: "Rank F sampai S, dan bisa dibagikan ke party. XP satu misi dibatasi 1,2 bar level, atau 2 untuk misi Special.", en: "Rank F to S, and you can share them with your party. One mission gives at most 1.2 level bars of XP, or 2 for Special missions." },
+        { nama: t("Misi level 200 sampai 275", "Missions from level 200 to 275"), id: "Christmas Update menambah 19 misi rank A di rentang ini.", en: "The Christmas Update added 19 rank A missions in this range." },
+        { nama: t("Misi tanpa bertarung", "Missions without fighting"), id: "Ada 20, dari rank F sampai A: mengantar surat, menjinakkan kunai, berpatroli, dan menangkap anak kucing yang bisa teleport.", en: "There are 20, from rank F to A: deliver letters, defuse kunai, run patrols and catch kittens that teleport." },
         { nama: "Ninja rank", id: "Academy Student, Chunin, Jonin, ANBO, lalu Sanin, masing-masing dengan ujian. ANBO dan Sanin tidak lagi meminta misi S.", en: "Academy Student, Chunin, Jonin, ANBO, then Sanin, each with an exam. ANBO and Sanin no longer need S missions." },
         { nama: "Sand Village", id: "Terbuka untuk semua pemain, tapi disarankan mulai level 100.", en: "Open to every player, but level 100 is recommended." },
         { nama: "Titles", id: "Didapat dari rank, misi, boss, waktu bermain, dan PvP. Pasang sampai 3 sekaligus untuk buff-nya.", en: "Earned from ranks, missions, bosses, playtime and PvP. Equip up to 3 at once for their buffs." },
@@ -168,12 +179,16 @@ export default {
       ],
     },
     {
-      judul: t("Senjata Mythic dan Forge", "Mythic weapons and the Forge"),
-      ket: t("Dari log rilis dan Update 1.", "From the release log and Update 1."),
+      judul: t("Senjata Mythic, senjata Natal, dan Forge", "Mythic weapons, Christmas weapons and the Forge"),
+      ket: t("Dari log rilis, Update 1, dan Christmas Update. Di PC, skill senjata dipakai dengan klik kanan + E.", "From the release log, Update 1 and the Christmas Update. On PC, weapon skills are on right click + E."),
       baris: [
         { nama: "Gonpai", id: "War fan Mythic dari Obuto. Combo M1 5 pukulan yang ditutup hembusan angin, ditambah skill Great Tornado.", en: "A Mythic war fan from Obuto. A 5-hit M1 combo that ends in a gust of wind, plus the Great Tornado skill." },
         { nama: "Kaijin", id: "Kunai Mythic dari Minado. Pukulan ke-5 disertai dash, dan Flash Mark membuatmu teleport ke kunai yang dilempar.", en: "A Mythic kunai from Minado. The 5th hit comes with a dash, and Flash Mark teleports you to the thrown kunai." },
         { nama: t("Penembus guard", "Guard breakers"), id: "Cleaversword, Shark Sword, dan Blood Scythe lebih cepat mematahkan guard musuh.", en: "Cleaversword, Shark Sword and Blood Scythe break an enemy's guard faster." },
+        { nama: "Blood Scythe", id: "Sejak Christmas Update punya skill Ritual Slash, putaran penuh yang mencuri nyawa.", en: "Since the Christmas Update it has a skill, Ritual Slash, a full spin that steals life." },
+        { nama: "Ice Scythe (Unique Limited)", id: "Patahkan 6 seal-nya untuk membangkitkan kekuatan penuhnya. Pada 25 Desember developer berjanji menaikkan peluang drop-nya.", en: "Break its 6 seals to wake its full power. On 25 December the developer promised to raise its drop rate." },
+        { nama: "Ice Katana (Limited)", id: "Combo cepat dan Frost Crescent, tebasan yang melesat melintasi medan.", en: "A fast combo and Frost Crescent, a slash that flies across the field." },
+        { nama: "Candy Cane Sword (Limited)", id: "Menjatuhkan kado yang meledak di kepala target.", en: "Drops an exploding present on your target's head." },
         { nama: "Forge", id: "Naikkan senjata sampai +8 di Blacksmith.", en: "Upgrade a weapon up to +8 at the Blacksmith." },
       ],
     },
@@ -191,7 +206,7 @@ export default {
     },
     {
       judul: t("Aturan PvP", "PvP rules"),
-      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember dan aturan Kamui dari Update 1 Patch 2.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch and the Kamui rules from Update 1 Patch 2."),
+      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember, aturan Kamui dari Update 1 Patch 2, dan friendly fire dari Christmas Update.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch, the Kamui rules from Update 1 Patch 2 and friendly fire from the Christmas Update."),
       baris: [
         { nama: t("Saat baru masuk", "When you join"), id: "PvP langsung aktif.", en: "PvP is on by default." },
         { nama: t("Sesudah dikalahkan pemain", "After another player beats you"), id: "Kamu terlindungi dari PvP selama 30 menit.", en: "You get 30 minutes of PvP protection." },
@@ -199,10 +214,15 @@ export default {
         { nama: "Grass Village", id: "Seluruh desa dari gerbang ke dalam adalah safe zone. Pemain tidak bisa saling memukul, tapi NPC tetap menyerang.", en: "The whole village, from the gate in, is a safe zone. Players cannot hit each other, but NPCs still attack." },
         { nama: "Kamui Dimension", id: "Bisa membawa party-mu, bahkan dari dalam safe zone, tapi pemain di luar party tetap tertinggal. Boss dan NPC di dalam safe zone juga bisa ikut ditarik, karena safe zone hanya melindungi pemain.", en: "Takes your party with you, even inside a safe zone, but players outside your party stay behind. Bosses and NPCs inside a safe zone can be taken too, because the safe zone only protects players." },
         { nama: t("Portal Kamui", "Kamui portal"), id: "Hanya party-mu atau pemain dengan PvP aktif yang bisa ikut masuk.", en: "Only your party or players with PvP on can follow you through it." },
+        { nama: "Friendly fire", id: "Anggota party dan clan tidak lagi saling memukul tanpa sengaja. Mau bertarung? Kalian berdua harus menyalakan Friendly fire di SETTINGS.", en: "Party and clan members no longer hit each other by accident. Want to fight? Both of you turn on Friendly fire in SETTINGS." },
       ],
     },
   ],
   lain: [
+    {
+      id: ["Peta desa, Inventory, dan Loadouts", "Sejak Christmas Update, peta desa bisa mencari NPC atau boss mana pun. Tekan TRACK untuk menandainya di dunia game. Inventory ada di sebelah hotbar (tombol ` di PC), tempat kamu menyeret skill dan item ke slot. Loadouts menyimpan 3 set lengkap secara gratis. Developer akan mengembalikan UI lama, jadi letaknya bisa berubah."],
+      en: ["Village map, Inventory and Loadouts", "Since the Christmas Update, the village map finds any NPC or boss. Press TRACK to mark it in the world. The Inventory sits next to the hotbar (the ` key on PC), and you drag skills and items from it to your slots. Loadouts save 3 full sets for free. The developer is bringing back the old UI, so their place on screen may change."],
+    },
     {
       id: ["Efek Suzanu terlalu ramai di layar?", "Buka tab Graphics di pengaturan. Di sana ada pilihan untuk mengurangi efek dan opacity Suzanu, termasuk milik pemain lain yang mengganggumu. Dua pengaturan lain bisa meringankan perangkat yang lemah: jarak pohon yang digambar dan sembunyikan jutsu pemain lain."],
       en: ["Suzanu effects too much on your screen?", "Open the Graphics tab in the settings. It has options to lower Suzanu effects and opacity if they bother you. Two more settings help weaker devices: tree rendering distance and hiding other players' jutsus."],
@@ -219,6 +239,30 @@ export default {
     en: ["Summarised from the announcements and change logs on the", "official Shinobi Origins Discord"],
   },
   update: [
+    { waktu: "2026-12-25T00:31:00Z", kode: [],
+      id: ["UI lama akan kembali", "Developer menanggapi masukan pemain soal Christmas Update. Shutdown untuk menerapkan perubahannya diumumkan 20 menit kemudian, tanpa jam pasti."],
+      en: ["The old UI is coming back", "The developer responded to player feedback on the Christmas Update. A shutdown to apply the changes was announced 20 minutes later, without an exact time."],
+      rincian: {
+        id: ["UI: yang lama dikembalikan, dan yang baru tetap bisa dipilih di pengaturan", "Ice Scythe: peluang drop-nya akan dinaikkan supaya lebih mudah didapat", "Item Natal lainnya: juga akan dibuat lebih mudah didapat", "Bug: semua yang dilaporkan komunitas akan diperbaiki"],
+        en: ["UI: the old one returns, and the new one stays as an option in the settings", "Ice Scythe: its drop rate will go up so it is easier to get", "Other Christmas items: will also be easier to get", "Bugs: everything the community reported will be fixed"],
+      } },
+    { waktu: "2026-12-24T23:07:00Z", besar: true, kode: ["MERRYCHRISTMAS", "SNOWNOW", "ICEKINGANDSANTA", "LOVEYALL"],
+      id: ["Christmas Update: Bloodline Snow dan level 275", "Kedua desa tertutup salju, boss dan senjata baru datang, dan batas level naik ke 275."],
+      en: ["Christmas Update: Snow Bloodline and level 275", "Both villages are covered in snow, new bosses and weapons arrived, and the level cap went up to 275."],
+      rincian: {
+        id: ["Event Natal: kumpulkan Candy Canes dari boss dan musuh, lalu tukar di Elf Shop", "2x Drops: untuk semua pemain tiap Jumat sampai Minggu (waktu EST), setiap minggu", "Boss: Santa, Ice King, dan Raza, ditambah Glacier Kuromu dan Snow Shikaku di raid", "Bloodline: Snow, rarity Epic, dengan peluang 2%", "Senjata Limited: Ice Scythe, Ice Katana, dan Candy Cane Sword", "Blood Scythe: skill baru Ritual Slash", "Outfit: Santa, Elf, Snowman, Ice King, dan Boreal, ditambah tombol HAT dan HAIR", "Level: batasnya naik dari 200 ke 275, dan batas stat dari 150 ke 225", "Misi: 19 misi rank A baru untuk level 200 sampai 275, dan 20 misi tanpa bertarung. Penunjuk misi tidak lagi mengulang misi yang sama", "Tampilan: HUD dan menu baru, peta desa dengan TRACK, Inventory, dan 3 Loadouts gratis", "Party dan clan: anggota tidak lagi saling memukul, kecuali keduanya menyalakan Friendly fire", "Perbaikan bug: antara lain Spiral Gale, Kamuy, Sand Spikes, dan Spirit Bomb"],
+        en: ["Christmas event: collect Candy Canes from bosses and enemies, then trade them at the Elf Shop", "2x Drops: on for everyone from Friday to Sunday (EST), every week", "Bosses: Santa, Ice King and Raza, plus Glacier Kuromu and Snow Shikaku in raids", "Bloodline: Snow, Epic rarity, with a 2% chance", "Limited weapons: Ice Scythe, Ice Katana and Candy Cane Sword", "Blood Scythe: a new skill, Ritual Slash", "Outfits: Santa, Elf, Snowman, Ice King and Boreal, plus HAT and HAIR buttons", "Level: the cap went from 200 to 275, and the stat cap from 150 to 225", "Missions: 19 new rank A missions for levels 200 to 275, and 20 missions without fighting. The mission trail no longer repeats the same one", "Interface: a new HUD and menus, a village map with TRACK, an Inventory and 3 free Loadouts", "Party and clan: members no longer hit each other unless both turn on Friendly fire", "Bug fixes: Spiral Gale, Kamuy, Sand Spikes and Spirit Bomb, among others"],
+      } },
+    { waktu: "2026-12-23T21:20:00Z", kode: ["10MVISITS", "80KDC", "500KVISITS", "60KLIKES"],
+      id: ["Empat kode baru", "10MVISITS dibagikan beberapa jam lebih dulu. Tiga kode lainnya cuma berlaku satu hari."],
+      en: ["Four new codes", "10MVISITS came out a few hours earlier. The other three lasted only one day."] },
+    { waktu: "2026-12-22T18:47:00Z", kode: [],
+      id: ["Update 1 Patch 2", "Beberapa wujud terbuka lebih cepat, Itochi punya Mangekyou terkuat, dan Shikaku mendapat lebih banyak health."],
+      en: ["Update 1 Patch 2", "Some forms unlock sooner, Itochi has the strongest Mangekyou, and the Shikaku has more health."],
+      rincian: {
+        id: ["Mastery: bar di layar mengikuti mode yang aktif. Klik untuk melihat level yang membuka tiap wujud", "Wujud: Six Tails terbuka di Mastery 80 (sebelumnya 100), Blood Form di 35 (sebelumnya 40), dan Hybrid Form di 60 (sebelumnya 100)", "Mangekyou Itochi: +120 Ninjutsu, +60 Taijutsu, +300 chakra, dan +125 health", "Mangekyou Sazuke: +40 Ninjutsu, +25 Taijutsu, +250 chakra, dan +100 health", "Shikaku: Chakra Form +140 health, Blood Form +355, dan Hybrid Form +410", "Kamui Dimension: bisa membawa party-mu lagi, bahkan di dalam safe zone", "Ikon: baru untuk kepalan Suzanu dan kelima elemen"],
+        en: ["Mastery: the bar on your screen follows the mode you have on. Click it to see the level that unlocks each form", "Forms: Six Tails unlocks at Mastery 80 (was 100), the Blood Form at 35 (was 40) and the Hybrid Form at 60 (was 100)", "Mangekyou Itochi: +120 Ninjutsu, +60 Taijutsu, +300 chakra and +125 health", "Mangekyou Sazuke: +40 Ninjutsu, +25 Taijutsu, +250 chakra and +100 health", "Shikaku: Chakra Form +140 health, Blood Form +355 and Hybrid Form +410", "Kamui Dimension: takes your party again, even inside a safe zone", "Icons: new ones for the Suzanu fists and all five elements"],
+      } },
     { waktu: "2026-12-22T15:42:00Z", besar: true, kode: ["9MVISITS", "400KFAV", "50KLIKES", "60KDC"],
       id: ["Mastery untuk Kuromu, Shikaku, dan Suzanu", "Ketiga jalurnya pindah dari skill tree ke Mastery, Grass Village jadi safe zone, dan memakai dua mode sekaligus di-nerf."],
       en: ["Mastery for Kuromu, Shikaku and Suzanu", "All three paths moved from the skill tree to Mastery, the Grass Village became a safe zone, and using two modes at once was nerfed."],
