@@ -4,7 +4,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { API_LIKE, KODE_LIKE, gabungLike, hitungKodeLike } from "./src/kode-like.mjs";
+import { API_LIKE, KODE_LIKE, UMUR_LIKE, gabungLike, hitungKodeLike, kodeLikeHabis } from "./src/kode-like.mjs";
 
 const BERKAS = resolve(dirname(fileURLToPath(import.meta.url)), "data/like-roblox.json");
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -24,9 +24,9 @@ async function ambil(url, coba = 3) {
 
 const lama = await readFile(BERKAS, "utf8").then(JSON.parse).catch(() => null);
 try {
-  const baru = gabungLike(lama, await ambil(API_LIKE(Object.values(KODE_LIKE).map((a) => a.universeId))));
+  const baru = gabungLike(lama, await ambil(API_LIKE(Object.values({ ...KODE_LIKE, ...UMUR_LIKE }).map((a) => a.universeId))));
   await writeFile(BERKAS, JSON.stringify(baru, null, 1) + "\n");
-  for (const [id, g] of Object.entries(baru.game)) console.log(`[like] ${id}: ${g.like} like (${g.waktu}) → ${hitungKodeLike(g.like, KODE_LIKE[id])?.kode ?? "belum ada kode"}`);
+  for (const [id, g] of Object.entries(baru.game)) console.log(`[like] ${id}: ${g.like} like (${g.waktu}) → ${UMUR_LIKE[id] ? `${[...kodeLikeHabis(baru)].filter((k) => k.startsWith(`${id}:`)).length} kode like sudah lewat batasnya` : hitungKodeLike(g.like, KODE_LIKE[id])?.kode ?? "belum ada kode"}`);
 } catch (e) {
   console.log(`::warning title=Jumlah like Roblox::gagal dibaca (${e.message}), angka lama dipertahankan`);
 }
