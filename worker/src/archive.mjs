@@ -59,6 +59,7 @@
 
 import { codeKey } from "./normalize.mjs";
 import { kunciKode } from "./deskripsi-kode.mjs";
+import { kunciDicabut, waktuMassal, TENGGANG_DICABUT_MS } from "./kode-dicabut.mjs";
 
 /**
  * @param {object[]} freshActive   kode aktif run ini (sudah dedup & difilter)
@@ -78,11 +79,13 @@ import { kunciKode } from "./deskripsi-kode.mjs";
  *   sendiri; cross-check editorial batal). Tanpa entri → ikut `tarikan`.
  * @param {Map<string,string>} [opts.diumumkan] kunci kode → waktu pengumuman resmi
  *   terbarunya. Diumumkan ulang SESUDAH diarsip → hidup lagi walau vonisnya diingat.
+ * @param {Set<string>} [opts.dicabut] kode yang dicabut developer dari deskripsinya (kodeDicabut):
+ *   tenggang "hilang"-nya cuma 12 jam, kecuali hilangnya massal.
  * @param {{ci?: boolean}} opt       ci=true → kunci kode case-INsensitive (jalur
  *   mobile/gacha: sumber menulis kode sama dg kapitalisasi beda). JANGAN untuk
  *   Roblox — di sana kapitalisasi bagian dari kode. Lihat codeKey di normalize.
  */
-export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set(), tenggangHilangMs = 0, tarikan = new Map(), tarikanVonis = new Map(), diumumkan = new Map() } = {}) {
+export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now, { ci = false, sumberBaru = new Set(), pensiun = new Set(), tenggangHilangMs = 0, dicabut = new Set(), tarikan = new Map(), tarikanVonis = new Map(), diumumkan = new Map() } = {}) {
   const K = (item) => codeKey(item, ci);
   const prevActive = prev.active ?? [];
   const prevArchive = prev.archive ?? [];
@@ -306,7 +309,10 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
   // tenggang, dihitung dari `hilangSejak`; muncul lagi di sumber → normal lagi;
   // tenggang habis → baru diarsip "hilang" (dengan hilangSejak tetap tercatat,
   // supaya tak dihidupkan lagi oleh langkah di bawah).
-  const dalamTenggang = (sejak) => tenggangHilangMs > 0 && nowMs - (Date.parse(sejak ?? "") || 0) < tenggangHilangMs;
+  // Yang juga dicabut developernya dari deskripsi resmi: tenggangnya 12 jam (kode-dicabut.mjs).
+  const massal = dicabut.size ? waktuMassal([...prevActive, ...prevArchive]) : new Set();
+  const lamaTenggang = (item, sejak) => (dicabut.has(kunciDicabut(item.game, item.code)) && !massal.has(sejak) ? Math.min(tenggangHilangMs, TENGGANG_DICABUT_MS) : tenggangHilangMs);
+  const dalamTenggang = (item, sejak) => tenggangHilangMs > 0 && nowMs - (Date.parse(sejak ?? "") || 0) < lamaTenggang(item, sejak);
   const tahanHilang = (item, sejak) => {
     active.push({ ...item, fetchedAt: item.fetchedAt ?? now, hilangSejak: sejak, srcCheck: true });
     activeKeys.add(K(item));
@@ -319,7 +325,7 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
     for (const [key, item] of [...archiveByKey]) {
       if (item.expiredBy !== "hilang" || activeKeys.has(key) || vonis.has(key) || !covered.has(item.game)) continue;
       const sejak = item.hilangSejak ?? item.expiredAt;
-      if (!dalamTenggang(sejak) || kedaluwarsa(item)) continue;
+      if (!dalamTenggang(item, sejak) || kedaluwarsa(item)) continue;
       const { status: _st, expiredAt: _ea, expiredBy: _eb, ...sisa } = item;
       archiveByKey.delete(key);
       tahanHilang(sisa, sejak);
@@ -368,7 +374,7 @@ export function mergeWithPrevious(freshActive, freshArchive, prev, covered, now,
     if (kedaluwarsa(item)) { addToArchive(tandaiKedaluwarsa(item)); continue; }
     if (tenggangHilangMs > 0) {
       const sejak = item.hilangSejak ?? now;
-      if (dalamTenggang(sejak)) { tahanHilang(item, sejak); continue; }
+      if (dalamTenggang(item, sejak)) { tahanHilang(item, sejak); continue; }
       const { srcCheck: _sc, ...sisa } = item;
       addToArchive({ ...sisa, hilangSejak: sejak });
       continue;
