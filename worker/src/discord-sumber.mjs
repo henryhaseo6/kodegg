@@ -230,6 +230,9 @@ export const SERVER_RESMI = [
   // Survive Dr Doom (25 Des 2026): #announcements menaut place 96834120797459 dan grup Highlands St (41864646), pemilik gamenya di
   // Roblox, dan papan kodenya "Updates by itself from the game". Undangan ini kedaluwarsa 11 Jan 2027: minta yang permanen.
   { guildId: "1579728667465224235", game: "survive-dr-doom", platform: "roblox", server: "Survive Dr. Doom", invite: "https://discord.gg/fHZJuBbpH" },
+  // Road to Area 51 (25 Des 2026): isi #update-log sama kata demi kata dengan event resminya di Roblox (grup Road to Area 51, 51718762).
+  // Undangannya yang disebut developer satu-satunya yang resmi (#announcements, 13 Des 2026), karena banyak server tiruan.
+  { guildId: "1575963981313474720", game: "road-to-area-51", platform: "roblox", server: "Road to Area 51", invite: "https://discord.gg/area51roblox" },
   // Skibidi Tower Defense (25 Des 2026): deskripsi server "The official discord server", 64 ribu anggota, #announcements menaut place
   // 15444929588 dan event resminya, jadwal Doomsday-nya cocok. Undangannya permanen (API undangan).
   { guildId: "1178626048821313586", game: "skibidi-tower-defense", platform: "roblox", server: "Skibidi Tower Defense", invite: "https://discord.gg/YaCnRPvBzH" },
@@ -284,6 +287,9 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  "1575966903778672691": { guildId: "1575963981313474720", nama: "announcements" }, // Road to Area 51
+  "1575966904517009739": { guildId: "1575963981313474720", nama: "update-log" },
+  "1583501237045825577": { guildId: "1575963981313474720", nama: "community-news" },
   "1178627714748522536": { guildId: "1178626048821313586", nama: "announcements" }, // Skibidi Tower Defense
   "1182757236687245362": { guildId: "1178626048821313586", nama: "sub-news" },
   "1444946783057743903": { guildId: "1178626048821313586", nama: "update-log" },

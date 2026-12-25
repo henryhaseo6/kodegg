@@ -1044,6 +1044,26 @@ test("Skibidi Tower Defense: 14 kode resmi tercatat, superbased dan CHRISTMAS202
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Road to Area 51: 9 kode resmi aktif, 3 kode pertama mati, XMASSNOW bukan kode sendiri, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const id = "road-to-area-51", c = catatanGame(id), manual = pesanManual().filter((p) => p.game === id), resmi = [...new Set(manual.flatMap((p) => p.kode.map((k) => k.code)))];
+  assert.equal(resmi.length, 12);
+  const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T14:00:00Z"), manual }).aktif.get(id).map((k) => k.code);
+  assert.deepEqual([...aktif].sort(), ["100KLAUNCH", "100M", "HAPPYXMAS", "MERRYXMAS", "NORTHPOLE", "THANKYOU", "UPD51", "XMASFLAG", "XMASPT1"]);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "XMASSMOKE"].sort());
+  assert.ok(c.ejaan[0].kode === "XMASSMOKE" && c.ejaan[0].id.includes("XMASSNOW") && c.ejaan[0].en.includes("XMASSNOW"));
+  const ending = c.tabel[0], ikon = ending.data.en.map((r) => ending.ikon.url(r[0]));
+  assert.equal(new Set(ikon).size, 5);
+  for (const b of [...ikon, ...c.update.flatMap((u) => (u.gambar ? [u.gambar.src] : []))]) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
+  assert.equal(c.angka[1].baris.length, 22, "jumlah class di judulnya");
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
+
 test("Doomsday Defense: sepuluh kode resmi aktif dengan hadiah dari sumber lain, tanpa halaman sendiri, dan angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
