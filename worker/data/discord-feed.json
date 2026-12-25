@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:22:48.655Z",
+ "updatedAt": "2026-12-25T18:42:22.561Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586086161536000082",
+  "1584114733475438642": "1586090023676154071",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,82 +42,6 @@
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584115472972910622",
-   "waktu": "2026-12-18T19:47:39.109Z",
-   "game": "100-days-at-sea",
-   "platform": "roblox",
-   "server": "100 Days at Sea",
-   "url": "https://discord.com/channels/1440719174899990612/1470118919258767381/1583571467172577332",
-   "channelAsal": "100 Days at Sea #updates",
-   "kode": [
-    {
-     "code": "MERRYXMAS",
-     "reward": "Dragon Egg",
-     "endsAt": null
-    }
-   ],
-   "gambar": 1,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "MERRYXMAS",
-     "status": "aktif"
-    }
-   ],
-   "cuplikan": "<:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370><:Line:1563251352342241370> We have j",
-   "ai": true,
-   "gambarSejak": "2026-12-20T08:21:58.346Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-20T08:27:13.129Z",
-    "gambar": 1,
-    "jejak": [
-     "SPECIMEN FILE",
-     "25-XII",
-     "SANTA GLAWSIS",
-     "COMING",
-     "the only photograph. 0300 hrs, 25 Dec",
-     "do not enlarge",
-     "DO NOT SPLM BEFORE 25.KII",
-     "ONT",
-     "INMINT NOTICE",
-     "SPEC",
-     "OBJ",
-     "EN:",
-     "T CL",
-     "25-XII",
-     "S:",
-     "FT",
-     "m",
-     "T",
-     "SIC",
-     "rtly",
-     "TING:Day",
-     "0300 hrs,",
-     "nautical",
-     "the nearest island. Bells reported",
-     "efore contact.",
-     "ISCRI",
-     "ION: Tall. Red coat.",
-     "Leaves no tracks on the deck.",
-     "SPEC L PROCEDURES:",
-     "not remain on deck after dark,",
-     "24 DeC.",
-     "not leave stockings unattended",
-     "f you hear bells,",
-     "Cookies are NOT an",
-     "effective deterrent.",
-     "NCIDENT LOG: 3 rafts",
-     "Survivors: [DATA EXPUNGED]",
-     "Gifts recovered:",
-     "it's alrendy aboard",
-     "GLASSIFIED"
-    ]
-   }
-  },
   {
    "id": "1584115618083242006",
    "waktu": "2026-12-06T09:48:12.861Z",
@@ -15524,6 +15448,47 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Merry Christmas everyone! 🎄 A new Voxel Wars update just dropped, live now! ❄️ **What's new:** - New map: Brinewell - New ocean wave system - New weapon class: Carbines, with five guns: ZK-205, QL-192, BC-10, SW-553 and MC-68 - New jet: VF-18, a two seater attack jet - A Battle ",
+   "ai": true
+  },
+  {
+   "id": "1586090023676154071",
+   "waktu": "2026-12-25T18:34:55.930Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586089881732382872",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "UPDATE_101",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "MERRY_CHRISTMAS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "LEAD_FEET_IS_BACK",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": null
+    },
+    {
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Normal Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ABILITY_SPINS_2026",
+     "reward": "4 Ability Spins",
+     "endsAt": "2026-12-25T19:04:17.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NEW CODES - UPDATE_101 = 5 Lucky Style Spins - MERRY_CHRISTMAS = 5 Lucky Style Spins - LEAD_FEET_IS_BACK = 5 Lucky Ability Spins - SPINS_TEST_CODE = 5 Normal Style Spins ## Temporary code - ABILITY_SPINS_2026 = 4 Ability Spins (Expires in <t:1798225457:R>)",
    "ai": true
   }
  ]
