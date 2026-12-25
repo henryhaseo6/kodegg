@@ -6,6 +6,8 @@ const SALAH_CATAT = {
   // Hamsters), dicatat redeem-code-tracker juga di game ini. Arsip AFK Journey tetap memuatnya.
   tlon: ["Launch", "Open", "Type", "Enjoy", "CourageAndFriendship", "HALLOWEEN2026"],
   isekai: ["Open", "Select", "Paste", "Enjoy"],
+  // Kode afiliasi di tautan toko resminya (store.centurygames.com/wos?code=…), bukan kode hadiah (25 Des 2026).
+  wos: ["636b53121e"],
   // Salinan 504980102FKGOVNS yang angka depannya hilang (hadiahnya sama; kode aslinya habis 13 Mei 2026). Dicatat satu situs.
   nte: ["04980102FKGOVNS"],
   // "Crates" & "REVERT2 achievements" = potongan kalimat; LAYERS100K = salah ketik PLAYERS100K (hadiah dan tanggalnya
