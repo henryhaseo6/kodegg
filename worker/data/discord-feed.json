@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:03:52.228Z",
+ "updatedAt": "2026-12-25T12:01:32.412Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,13 +22,13 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585955233865928766",
-  "1582830229150499087": "1585896378020794368",
-  "1583047144301006979": "1585901501757390878",
+  "1582830229150499087": "1585984175721152609",
+  "1583047144301006979": "1585989457448796285",
   "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585945270523265164",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585954604246634549",
-  "1583710403215630387": "1585974134658179114",
+  "1583710403215630387": "1585978036237639750",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585966104671690753",
   "1584114733475438642": "1585975701675319438",
@@ -37,81 +37,9 @@
   "1584636479571886150": "1585957332075028515",
   "1584951581517021235": "1585951229916483588",
   "1585613661584494734": "1585929125326098487",
-  "1585708586577952921": "1585959064410792008"
+  "1585708586577952921": "1585981228279136297"
  },
  "pesan": [
-  {
-   "id": "1583709564791034020",
-   "waktu": "2026-12-19T04:56:24.147000+00:00",
-   "jenis": "follow",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global #🆕▸update-patch-note",
-   "kandidat": []
-  },
-  {
-   "id": "1583709604641116245",
-   "waktu": "2026-12-19T04:56:33.648000+00:00",
-   "jenis": "follow",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global #💻▸developer-feedback",
-   "kandidat": []
-  },
-  {
-   "id": "1583709687831072780",
-   "waktu": "2026-12-19T04:56:53.482000+00:00",
-   "jenis": "follow",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global #❓▸faq",
-   "kandidat": []
-  },
-  {
-   "id": "1583709688078274753",
-   "waktu": "2026-12-19T04:56:53.541000+00:00",
-   "jenis": "follow",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global #🎡┇event",
-   "kandidat": []
-  },
-  {
-   "id": "1583709717862023292",
-   "waktu": "2026-12-19T04:57:00.642000+00:00",
-   "jenis": "follow",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global #🎁┇random-giveaway",
-   "kandidat": []
-  },
-  {
-   "id": "1583709740096290878",
-   "waktu": "2026-12-19T04:57:05.943000+00:00",
-   "jenis": "follow",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global #⛺▸social-media-links",
-   "kandidat": []
-  },
-  {
-   "id": "1583710304754335759",
-   "waktu": "2026-12-19T04:59:20.568000+00:00",
-   "jenis": "follow",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999 #📢announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1583710444965732353",
-   "waktu": "2026-12-19T04:59:53.997000+00:00",
-   "jenis": "follow",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999 #📢community-news",
-   "kandidat": []
-  },
   {
    "id": "1583710550096093235",
    "waktu": "2026-12-19T05:00:19.062000+00:00",
@@ -15105,7 +15033,92 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136416677395046483) 🎄 Xmas Special Event · Just One More Sip Before the Xmas party, Drake has been tasked with k",
-   "ai": true
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1585978036237639750",
+   "waktu": "2026-12-25T11:10:29.886000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585975588508803195",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136416677395046483) 🎄 Xmas Special Event · Just One More Sip Before the Xmas party, Drake has been tasked with keeping an ey"
+  },
+  {
+   "id": "1585980987572101345",
+   "waktu": "2026-12-25T11:22:13.539000+00:00",
+   "jenis": "follow",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense #「📢」announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1585981056849543283",
+   "waktu": "2026-12-25T11:22:30.056000+00:00",
+   "jenis": "follow",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense #「📣」sub-news",
+   "kandidat": []
+  },
+  {
+   "id": "1585981162235498652",
+   "waktu": "2026-12-25T11:22:55.182000+00:00",
+   "jenis": "follow",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense #「💻」update-log",
+   "kandidat": []
+  },
+  {
+   "id": "1585981228279136297",
+   "waktu": "2026-12-25T11:23:10.928000+00:00",
+   "jenis": "follow",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense #「🎫」codes",
+   "kandidat": []
+  },
+  {
+   "id": "1585984175721152609",
+   "waktu": "2026-12-25T11:34:53.653000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/951972846807167011/1585975476747509811",
+   "channelAsal": "Zenless Zone Zero Official #announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Announcement <:Zenless_Zone_Zero_logo:1251425250281783316> Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide! ### **Dear Proxies,** The official Zenless Zone Zero Discord server has officially surpassed **1,000,000 members worldwide!** 🎉 Thanks to ever"
+  },
+  {
+   "id": "1585989457037889589",
+   "waktu": "2026-12-25T11:55:52.817000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585976218472153138",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136416666019889458 Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide! Dear Proxies, The official Zenless Zone Zero Discord server has officially surpassed 1,000,000 members worldwide! Thanks to every Proxy for your co"
+  },
+  {
+   "id": "1585989457448796285",
+   "waktu": "2026-12-25T11:55:52.915000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585962358944305213",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136401616911933839 The Finality of the Day | Video Archive Sharing The Version 3.4 Video Archive wallpapers are now available to download! Feel free to download & use them, Proxies! ▼ More Wallpapers https://hoyo.link/Q5YnMBaGa —Welcome to New"
   }
  ]
 }

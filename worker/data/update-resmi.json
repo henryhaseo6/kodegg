@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:11:35.574Z",
+ "updatedAt": "2026-12-25T12:14:09.878Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -881,6 +881,23 @@
     }
    }
   ],
+  "arrow-a-dragon": [
+   {
+    "id": "1585378459659473245",
+    "waktu": "2026-12-23T19:27:59.690Z",
+    "url": "https://www.roblox.com/events/9182125698584806036",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "RIFT EVENT: 5 ANOMALY dragon baru dari rift",
+     "en": "RIFT EVENT: 5 new ANOMALY dragons from the rifts"
+    },
+    "isi": {
+     "id": "Tiap jam pada menit :30, sebuah rift muncul dan mengeluarkan dua rift dragon; hingga 6 pemain berebut tiap dragon. Rift dragon yang dipasang di Rift Slot memberi +200% hingga +400% money.",
+     "en": "Every hour at :30, a giant rift opens and two rift dragons break out, with up to 6 players fighting for each one. A rift dragon placed in the new Rift Slot gives +200% up to +400% money."
+    }
+   }
+  ],
   "ascendia-online": [
    {
     "id": "1585923044432551997",
@@ -1437,6 +1454,22 @@
     }
    }
   ],
+  "build-a-plane": [
+   {
+    "id": "1585864672031437226",
+    "waktu": "2026-12-25T03:40:01.753Z",
+    "url": "https://www.roblox.com/events/4467350538647896674",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: 9 blok North Pole baru dan Christmas Crate",
+     "en": "Christmas Update: 9 new North Pole blocks and a Christmas Crate"
+    },
+    "isi": {
+     "id": "Tangkap 3 toy di daftar (berganti tiap 2 jam) untuk 150 Candy Canes; boost permanen hingga +20% cash dan +10% speed. Pakai Candy Canes di Small Gift, Big Gift, dan Santa's Sack untuk 9 blok North Pole baru. Christmas Crate hanya ada 5.000.",
+     "en": "Catch the 3 toys on the list (new every 2 hours) for 150 Candy Canes, with permanent boosts up to +20% cash and +10% speed. Spend Candy Canes on Small Gift, Big Gift and Santa's Sack for 9 new North Pole blocks. Only 5,000 Christmas Crates exist."
+    }
+   }
+  ],
   "build-a-steal-an-egg": [
    {
     "id": "1582517624363993516",
@@ -1588,6 +1621,21 @@
    }
   ],
   "car-crushers-2": [
+   {
+    "id": "1585990685566517371",
+    "waktu": "2026-12-25T12:00:45.721Z",
+    "url": "https://www.roblox.com/events/3501014867540836913",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Christmas Opening: 12 mobil eksklusif dan gift baru",
+     "en": "Christmas Opening: 12 exclusive cars and new gifts"
+    },
+    "isi": {
+     "id": "Dibuka pada Christmas Day, dengan hingga 5 gift baru untuk dibuka dan 12 mobil eksklusif dari Christmas Shop. Gift bisa mulai dikumpulkan di event Week 1 dan Week 2.",
+     "en": "Unlocks on Christmas Day with up to 5 new gifts to open and 12 exclusive cars from the Christmas Shop. Gifts can be collected in the Week 1 and Week 2 events."
+    }
+   },
    {
     "id": "1585335080686562119",
     "waktu": "2026-12-23T16:35:37.337Z",
@@ -9789,7 +9837,12 @@
   "1585984175721152609": "f4f78a85d6c7",
   "1585991400414257294": "a7e291db09fe",
   "1585989457448796285": "85cb98428b88",
-  "1585989457037889589": "96f8833d7ead"
+  "1585989457037889589": "96f8833d7ead",
+  "1583884248116007009": "3714af5151c2",
+  "1585990593341988545": "12c818936374",
+  "1585864672031437226": "c14b1a0ca24e",
+  "1585378459659473245": "870a40ffa443",
+  "1585990685566517371": "265b8b150207"
  },
  "ditahan": []
 }
