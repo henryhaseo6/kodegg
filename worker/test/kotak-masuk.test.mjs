@@ -110,6 +110,20 @@ test("tempelan: nama game di baris pertama, tautan pesan, dan kepala pesan beris
   assert.equal(baca([kirim(0, { content: "Code: `A1B2C3`" })])[0].sebab, "tempelan tanpa nama game");
 });
 
+test("beberapa pesan pendek disalin sekaligus: nama pengirim dibuang di semua baris, jadwal tetap", () => {
+  const teks = (isi) => bacaTempelan(isi, nama).teks;
+  assert.equal(teks("OVERKILL\nSiDev — 02:45\nadded two powers\n[02:46]USE CODE `A1B2C3`\nSiDev — 02:54\nWinter Event — 19:00\nSiDev — Today at 03:10\nok"),
+    "added two powers\nUSE CODE `A1B2C3`\nWinter Event — 19:00\nok");
+  assert.equal(teks("RT3\nSiDev — 12/24/26, 2:45 AM\nsatu\nSiDev — 2:54 AM\ndua"), "satu\ndua", "nama dikenal dari kepala bertanggal");
+  assert.equal(teks("RT3\nSiDev — Kemarin pukul 02.45\nsatu\nSiDev — 02.54\ndua"), "satu\ndua", "Discord berbahasa Indonesia");
+  assert.equal(teks("RT3\nSiDev\nBOT\n — 2:45 AM\nsatu\nSiDev\nBOT\n — 2:54 AM\ndua"), "satu\ndua", "nama berlabel tersalin beberapa baris");
+  assert.equal(teks("RT3\nJadwal:\n[19:00] Admin Abuse\nWinter Event — 5:00 PM"), "Jadwal:\n[19:00] Admin Abuse\nWinter Event — 5:00 PM", "tanpa kepala pesan, isinya tak disentuh");
+  assert.equal(teks("RT3\nSiDev — 02:45\nCode `A1B2C3` — today only\nBig update — today at 5 PM"), "Code `A1B2C3` — today only\nBig update — today at 5 PM", "kalimat biasa bukan kepala pesan");
+  assert.deepEqual(bacaTempelan("SiDev — 12/19/26, 5:30 PM\nTrench Decay\nisi", nama).label, { game: "trench-decay", platform: "roblox" }, "nama game sesudah kepala pesan");
+  assert.equal(teks("RT3\nPesta Natal\nmap baru\n— 19:00"), "Pesta Natal\nmap baru\n— 19:00");
+  assert.equal(teks("RT3\nUpdate besok:\nmap baru\nkode baru\nboss baru\n— 19:00"), "Update besok:\nmap baru\nkode baru\nboss baru\n— 19:00");
+});
+
 test("tempelan panjang (.txt) ikut terbaca; gagal diunduh tak menghentikan apa pun", async () => {
   const L = [kirim(0, { content: "Trench Decay", attachments: [{ filename: "message.txt", content_type: "text/plain; charset=utf-8", size: 90, url: "https://cdn/t" }] })];
   await lengkapiBerkas(L, { fetchImpl: async () => ({ ok: true, text: async () => "Big update!\nCode: `LONGONE1`" }) });
