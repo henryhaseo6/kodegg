@@ -970,7 +970,8 @@ test("Evade: satu kode resmi aktif, kode mati tetap mati, gambarnya ada, dan ang
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const c = catatanGame("evade"), manual = pesanManual().filter((p) => p.game === "evade"), resmi = new Set(manual.flatMap((p) => p.kode.map((k) => k.code)));
   assert.equal(resmi.size, 23);
-  for (const k of c.update.flatMap((u) => u.kode)) assert.ok(resmi.has(k), k);
+  const dibacaBot = ["HAPPYXMAS26"]; // #change-log 25 Des 2026: masuk lewat bot, jadi tak ada di daftar manual
+  for (const k of c.update.flatMap((u) => u.kode)) assert.ok(resmi.has(k) || dibacaBot.includes(k), k);
   const h = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-24T13:00:00Z"), manual });
   assert.deepEqual(h.aktif.get("evade").map((k) => [k.code, k.reward, !!k.cekKuota]), [["WINTERISHERE2026", "300 Tokens & 15 Points", false]]);
   assert.equal(h.mati.filter((k) => k.game === "evade").length, 22);

@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Evade (Roblox, grup Hexagon Development Community 5693735). Bahan: #change-log, #announcements, #news, dan forum
 // #faq Discord resminya (sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta
-// deskripsi, badge, dan event resminya di Roblox (API publik, 24 Des 2026).
+// deskripsi, badge, dan event resminya di Roblox (API publik, 24 Des 2026). Christmas Mini-Update: #change-log 25 Des 2026 00.27 UTC.
 //
 // Angka alat dari rebalance 15 Feb 2026; backend game ditulis ulang 18 Jul 2026 dan changelog sesudahnya tak menyebut angka itu lagi.
 // Batas deployable: 3 (dikembalikan 29 Jul 2026). Perbaikan jump pad dan speed pad dengan palu dihapus sehari sesudah diperkenalkan
@@ -26,17 +26,12 @@ export default {
   },
   gambarMilik: "Hexagon Development Community",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-24T13:00:00Z",
+  diperbarui: "2026-12-25T05:18:00Z",
   ringkas: t(
     "Evade adalah game horor parkour di Roblox dari Hexagon Development Community. Kamu bertahan hidup dari kejaran Nextbots dengan bergerak cepat, memakai alat, dan menghidupkan kembali teman yang tumbang. Gamenya rilis 4 Agustus 2022 dan sudah dikunjungi lebih dari 9,6 miliar kali.",
     "Evade is a horror parkour game on Roblox by Hexagon Development Community. You survive the Nextbots chasing you by moving fast, using tools and reviving teammates who go down. It was released on 4 August 2022 and has passed 9.6 billion visits.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-25T23:00:00Z",
-      id: ["Dua mode mini baru di hari Natal", "Developer menambah dua mode mini yang lebih santai, tier battlepass yang kembali, dan misi mingguan baru. Update Natalnya dijadwalkan 25 Desember pukul 06.00 WIB."],
-      en: ["Two new mini-gamemodes for Christmas", "The developers are adding two calmer mini-gamemodes, returning battlepass tiers and new weekly missions. The Christmas update is planned for 24 December, 23:00 UTC."],
-    },
     {
       sampai: "2027-01-18T23:00:00Z",
       id: ["Winter Event berakhir", "Winter Event berjalan sampai 18 Januari. Halaman event resminya mencantumkan pukul 23.00 UTC, atau 19 Januari pukul 06.00 WIB. Pakai Stars kamu sebelum itu."],
@@ -155,10 +150,13 @@ export default {
         { nama: "Stars", id: "Muncul di sekitar map. Dipakai untuk membeli kosmetik musim dingin di battlepass.", en: "Spawn around the map. Spend them on Winter cosmetics in the battlepass." },
         { nama: "Cookies & Milk", id: "Juga muncul di map. Memberi kecepatan, lompatan lebih tinggi, atau kebal untuk sementara.", en: "Also spawn around the map. They give speed, higher jumps or invulnerability for a while." },
         { nama: "Quests", id: "Quest baru memberi kosmetik exotic.", en: "New quests give exotic cosmetics." },
+        { nama: "Freeze Tag", id: "Mode event sejak 25 Desember. Taggers membekukan pemain dengan pedang es, dan menang kalau semua Survivors beku.", en: "An event gamemode since 25 December. Taggers freeze players with an ice sword and win if every Survivor is frozen." },
+        { nama: "Exploding Presents", id: "Hot Potato versi Natal. Kado dibagikan acak dan meledak setelah 12 detik, jadi jangan jadi pemegang terakhir.", en: "The Christmas version of Hot Potato. Presents are handed out at random and explode after 12 seconds, so don't be the last one holding it." },
+        { nama: t("Main kedua mode itu", "Playing those two modes"), id: "Pilih di mode browser, atau tunggu muncul acak di special round. Keduanya tidak memengaruhi streak.", en: "Pick them in the mode browser, or wait for them to show up in special rounds. Neither affects your streak." },
         { nama: t("Batas tiket harian", "Daily ticket cap"), id: "Naik dari 1.000 menjadi 1.500 per hari sejak 23 Desember.", en: "Raised from 1,000 to 1,500 per day on 23 December." },
         { nama: "Power-up", id: "Tiap power-up kini juga memberi 1 tiket saat dibuka.", en: "Each power-up now also gives 1 ticket when unlocked." },
         { nama: t("Misi kecepatan", "Speed mission"), id: "Targetnya turun dari 55 menjadi 53 studs per detik, jadi bhop dengan kecepatan penuh sudah cukup.", en: "The target went from 55 down to 53 studs per second, so bhopping at full speed is enough." },
-        { nama: t("Map musim dingin", "Winter maps"), id: "Lebih dari 7 map bertema musim dingin, dan lebih dari 60 kosmetik serta emote.", en: "More than 7 Winter-themed maps, and more than 60 cosmetics and emotes." },
+        { nama: t("Map musim dingin", "Winter maps"), id: "Lebih dari 7 map bertema musim dingin, dan lebih dari 60 kosmetik serta emote. Arctic Town dan Frozen Facade ditambahkan 25 Desember.", en: "More than 7 Winter-themed maps, and more than 60 cosmetics and emotes. Arctic Town and Frozen Facade were added on 25 December." },
       ],
     },
     {
@@ -260,6 +258,13 @@ export default {
     en: ["Summarised from the update notes on the", "official Evade Discord"],
   },
   update: [
+    { waktu: "2026-12-25T00:28:00Z", besar: true, kode: ["HAPPYXMAS26"],
+      id: ["Christmas Mini-Update", "Dua mode event baru, dua map baru, dan tiket yang lebih sering muncul. Kodenya memberi beberapa tiket."],
+      en: ["Christmas Mini-Update", "Two new event gamemodes, two new maps and tickets that spawn more often. The code gives some tickets."],
+      rincian: {
+        id: ["Mode: Freeze Tag dan Exploding Presents, di mode browser dan secara acak di special round", "Map: Arctic Town dan Frozen Facade", "Battlepass: misi minggu ke-2 dan tier lanjutannya sudah terbuka", "Special round: sebagian sekarang butuh jumlah pemain tertentu untuk dibeli, seperti Imposter, Freeze Tag, dan Exploding Presents", "Leaderboard: pemain di menu sekarang tertulis MENU, bukan DEAD", "Perbaikan: hitbox di tangga, dan pemain beda tim yang bisa dihidupkan kembali"],
+        en: ["Modes: Freeze Tag and Exploding Presents, in the mode browser and at random in special rounds", "Maps: Arctic Town and Frozen Facade", "Battlepass: week 2 missions and the later tiers are out", "Special rounds: some now need a certain number of players to purchase, such as Imposter, Freeze Tag and Exploding Presents", "Leaderboard: players in the menu now show MENU instead of DEAD", "Fixes: hitboxes on ladders, and being able to revive players on another team"],
+      } },
     { waktu: "2026-12-23T03:46:00Z", kode: [],
       id: ["Batas tiket harian naik", "Tiket bisa dikumpulkan sampai 1.500 per hari, dari sebelumnya 1.000. Tiap power-up juga memberi 1 tiket."],
       en: ["Higher daily ticket cap", "You can now collect up to 1,500 tickets per day instead of 1,000. Each power-up also gives 1 ticket."] },
