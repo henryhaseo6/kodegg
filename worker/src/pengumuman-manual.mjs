@@ -254,6 +254,9 @@ export const PENGUMUMAN_MANUAL = [
   // hadiah yang benar menang atas bacaan feed yang memasukkan TheBestGift ke hadiah CANDYCANE.
   { game: "mechanic-legends-wffi", platform: "roblox", waktu: "2026-12-22T11:03:35Z", server: "Mechanic Legends #announcements", url: "https://discord.com/channels/1491314257126756352/1502177517770117251/1584889129538289746", dariTeks: true,
     teks: "Use the Code CANDYCANE for 2,500 Candy Canes, and also TheBestGift for $40,000 CASH!", kode: [{ code: "CANDYCANE", reward: "2,500 Candy Canes" }, { code: "TheBestGift", reward: "$40,000 CASH" }] },
+  // Ucapan Natal menyebut dua kode yang sama tanpa angka, jadi hadiah dan ejaan dari pengumuman 22 Des dipertahankan.
+  { game: "mechanic-legends-wffi", platform: "roblox", waktu: "2026-12-24T16:09:18Z", server: "Mechanic Legends #sub-announcements", url: "https://discord.com/channels/1491314257126756352/1555382928861696113/1585690839454060615", dariTeks: true,
+    teks: "And remember to use codes \"candycane\" and \"TheBestGift\" for some in game cash and candy canes!", kode: [{ code: "CANDYCANE", reward: "2,500 Candy Canes" }, { code: "TheBestGift", reward: "$40,000 CASH" }] },
   // Project Bikelife — #update-log, #announcement, dan #codes (ekspor pemilik situs 21 Des 2026). #codes berisi satu pesan bot game yang
   // terus diedit ("Active Codes"): pada 21 Des hanya tercantum 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion, jadi semua kode lain `mati` (OBLOXKZ dan
   // NEWYORK di situs lain masih tercatat aktif). Mr2MuchMotion tak pernah diumumkan dan hadiahnya

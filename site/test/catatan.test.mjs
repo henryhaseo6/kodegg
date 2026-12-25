@@ -397,7 +397,7 @@ test("Mechanic Legends: 2 kode update Natal aktif, 7 kode lama mati menurut daft
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord, batasSemuaMati } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "mechanic-legends-wffi", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
-  const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  const resmi = [...new Set(manual.flatMap((p) => p.kode.map((k) => k.code)))]; // dua kode Natal diumumkan dua kali
   assert.equal(resmi.length, 9);
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.filter((k) => !["delaylegends", "newupdatewhodis"].includes(k)).sort());
   const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T12:00:00Z"), manual });
