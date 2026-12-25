@@ -2,7 +2,7 @@
 // resminya (4 sampai 21 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta deskripsi,
 // badge, dan event resminya di Roblox (API publik, 22 Des 2026). Ditambah catatan update 24 Des 2026 (#updates) serta jumlah kunjungan,
 // badge Prestige, dan event Roblox yang dibaca 25 Des 2026, lalu patch susulan 24 Des 23.52 UTC (#updates) dan 25 Des (diteruskan pemilik
-// situs sekitar 03.03 UTC).
+// situs sekitar 03.03 UTC), dan patch 25 Des 04.50 UTC (#updates). Bomb Site juga ditulis "bombsight", Storm juga "stormfront".
 //
 // Balance-nya berubah hampir tiap hari, jadi hanya angka TERAKHIR yang dipakai, dan yang sudah ditarik lagi ditinggalkan (resep Serum V
 // 10 Des, syarat pity 15 serum yang dinaikkan beberapa jam kemudian, perlindungan level 15 dan 20 sebelum menjadi 8).
@@ -27,7 +27,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-25T04:32:00Z",
+  diperbarui: "2026-12-25T05:18:00Z",
   ringkas: t(
     "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 2,4 juta kali.",
     "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 2.4 million visits.",
@@ -54,8 +54,8 @@ export default {
       kolom: { id: ["Power", "Kemampuan", "Yang perlu diingat"], en: ["Power", "Abilities", "Good to know"] },
       data: {
         id: [
-          ["Bomb Site", "Terbang, bertarung di udara, menukik, meledak (cooldown 20 detik), direct hit, dan human missile. Bisa mengangkat mobil dan membuka paksa pintu berat seperti bank vault", "Legendary baru sejak 24 Desember, dari Serum V dan V-1. Lebih tahan damage sesaat setelah menukik, tapi terbang lebih lambat saat HP rendah. Satu kemampuan lagi menyusul"],
-          ["Storm", "Lightning bolt dan beam. Beam-nya bisa mengambil, mengayun, dan melempar helikopter dan boat kecil", "Epic baru sejak 24 Desember, setingkat dengan Telekinesis"],
+          ["Bomb Site", "Terbang, bertarung di udara, menukik, meledak (cooldown 20 detik), direct hit, dan human missile. Bisa mengangkat mobil dan membuka paksa pintu berat seperti bank vault", "Legendary baru sejak 24 Desember, dari Serum V dan V-1. Lebih tahan damage sesaat setelah menukik, tapi terbang lebih lambat saat HP rendah. Sejak 25 Desember grab dan dive slam-nya lebih jarang menjatuhkan pemain ber-HP rendah dalam sekali serang. Satu kemampuan lagi menyusul"],
+          ["Storm", "Lightning bolt, stormquake, dan beam. Beam-nya bisa mengambil, mengayun, dan melempar helikopter dan boat kecil", "Juga disebut Stormfront. Epic baru sejak 24 Desember, setingkat dengan Telekinesis. Combo penuhnya sedikit dilemahkan 25 Desember"],
           ["Homelander", "Terbang, laser mata, X-ray, neck grab yang bisa melempar lawan, dan Uproot dari genetics lab", "Juga disebut the Patriot. Pukulan berat bisa menghentikan laser atau menjatuhkannya saat terbang. X-ray menyala sampai 20 detik dan bisa dimatikan lebih cepat"],
           ["Soldier Boy", "Radiation blast, perisai yang bisa dilempar dan memantul, serta lunge dan slam. Chest blast-nya bisa diarahkan ke atas", "Juga disebut Soldier Man. Perisainya punya 580 HP dan pulih sendiri. Radiasinya mengambil 1 level power lawan"],
           ["Telekinesis", "Mengangkat bangunan dan tubuh, terbang di atas batu, dan Upheaval yang bisa mengangkat mobil", "Infinity terbuka di power level 5 dan aktif sendiri. Upheaval dibuka di genetics lab"],
@@ -65,8 +65,8 @@ export default {
           ["Translucent", "Menyerang dari belakang", "Serangan dari belakang +15%, dengan damage lebih ke anggota tubuh dan bleed"],
         ],
         en: [
-          ["Bomb Site", "Flight, air combat, a dive, an explosion (20-second cooldown), direct hit and human missile. Can lift cars and rip open heavy doors like the bank vault", "A new legendary since 24 December, from Serum V and V-1. Resists damage for a moment after a dive, but flies slower on low HP. One more ability is on the way"],
-          ["Storm", "Lightning bolts and a beam. The beam can grab, swing and throw helicopters and small boats", "A new epic since 24 December, on the same tier as Telekinesis"],
+          ["Bomb Site", "Flight, air combat, a dive, an explosion (20-second cooldown), direct hit and human missile. Can lift cars and rip open heavy doors like the bank vault", "A new legendary since 24 December, from Serum V and V-1. Resists damage for a moment after a dive, but flies slower on low HP. Since 25 December his grab and dive slam one-shot low-HP players less often. One more ability is on the way"],
+          ["Storm", "Lightning bolts, stormquake and a beam. The beam can grab, swing and throw helicopters and small boats", "Also called Stormfront. A new epic since 24 December, on the same tier as Telekinesis. Her full combo was toned down a bit on 25 December"],
           ["Homelander", "Flight, laser eyes, X-ray, a neck grab that can throw people, and Uproot from the genetics lab", "Also called the Patriot. Heavy hits can cancel his laser or knock him out of the air. X-ray is a toggle that lasts up to 20 seconds"],
           ["Soldier Boy", "Radiation blast, a shield that can be thrown and ricochets, plus a lunge and a slam. His chest blast can be aimed upwards", "Also called Soldier Man. His shield has 580 HP and repairs itself. His radiation takes 1 power level from others"],
           ["Telekinesis", "Lifts buildings and bodies, rides rocks, and Upheaval, which can lift cars", "Infinity unlocks at power level 5 and works passively. Upheaval is unlocked at the genetics lab"],
@@ -218,6 +218,13 @@ export default {
     en: ["Summarised from the announcements on the", "official SUPES Discord"],
   },
   update: [
+    { waktu: "2026-12-25T04:51:08Z", kode: [],
+      id: ["Bomb Site dan Storm diseimbangkan", "Bomb Site lebih jarang menjatuhkan pemain ber-HP rendah dalam sekali serang, dan combo penuh Storm sedikit dilemahkan. Waktu diumumkan, patch ini baru ada di server baru."],
+      en: ["Bomb Site and Storm rebalanced", "Bomb Site one-shots low-HP players less often, and Storm's full combo was toned down a bit. When it was announced, the patch was only on new servers."],
+      rincian: {
+        id: ["Bomb Site: damage grab dan dive slam tidak lagi terlalu bergantung pada max HP scaling, tapi tetap terasa untuk supe yang tanky", "Bomb Site: damage lebih besar saat menabrak pesawat, helikopter, dan sejenisnya", "Bomb Site: dive tidak lagi 0 damage saat terhalang benda kecil, mobil, atau dinding yang bisa hancur, dan terbang menembus seseorang sekarang mengenainya", "Storm: beam extras, slam, dan hold time dikurangi, dan stormquake tidak lagi sepenuhnya mengabaikan supe resistance", "Storm: satu masalah pada damage-nya ke supe diperbaiki", "Tutorial: sedikit diperbaiki"],
+        en: ["Bomb Site: grab and dive slam damage relies less on max HP scaling, but still hurts tanky supes", "Bomb Site: more damage when ramming into planes, helicopters and the like", "Bomb Site: the dive no longer does 0 damage when small props, cars or breakable walls are in the way, and flying straight through someone now hits them", "Storm: beam extras, slams and hold time were cut back, and stormquake no longer completely ignores supe resistance", "Storm: a problem with her damage against supes was fixed", "Tutorial: improved a bit"],
+      } },
     { waktu: "2026-12-25T03:03:34Z", kode: [],
       id: ["Storm dan cybernetics diperkuat", "Pemain tanpa power jadi jauh lebih tahan, dan Storm bisa melempar helikopter. Tombol yang bentrok sekarang ditandai di Settings."],
       en: ["Storm and cybernetics buffed", "Players without a power are much tankier, and Storm can throw helicopters. Settings now highlights keys that clash."],
