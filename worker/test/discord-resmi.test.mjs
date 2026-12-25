@@ -274,3 +274,22 @@ test("syarat level di baris kodenya tetap ikut di teks hadiah", () => {
   const feed = { pesan: [{ id: "1", waktu: new Date(Date.now() - 864e5).toISOString(), game: "anime-pixel-legends", platform: "roblox", server: "X", cuplikan: teks, kode: [{ code: "PIXELMAS", reward: "50K gems", endsAt: null }] }] };
   assert.equal(kodeDiscord(feed, { platform: "roblox", manual: [] }).aktif.get("anime-pixel-legends")[0].reward, "50K gems. LEVEL REQ: 25");
 });
+
+// Volleyball Legends, 25 Des 2026: kode 10 menit diumumkan dua kali, yang kedua tanpa batas yang terbaca.
+test("diumumkan lagi tanpa masa berlaku: batas lama tetap dipakai, juga sesudah lewat", async () => {
+  const { kodeDiscord } = await import("../src/sources/discord-resmi.mjs");
+  const p = (waktu, k) => ({ platform: "roblox", game: "volleyballlegends", waktu, cuplikan: "", kode: [{ code: "KILAT10", reward: null, endsAt: null, ...k }] });
+  const pertama = p("2026-12-25T16:42:52Z", { reward: "2 Lucky Style Spins", endsAt: "2026-12-25T16:52:52Z" });
+  const kedua = p("2026-12-25T16:43:08Z", {});
+  const baca = (pesan, now) => kodeDiscord({ pesan }, { platform: "roblox", manual: [], now: Date.parse(now) });
+  const hidup = baca([pertama, kedua], "2026-12-25T16:45:00Z").aktif.get("volleyballlegends");
+  assert.equal(hidup.length, 1);
+  assert.equal(hidup[0].endsAt, "2026-12-25T16:52:52Z");
+  const habis = baca([pertama, kedua], "2026-12-25T17:20:00Z");
+  assert.equal(habis.aktif.get("volleyballlegends")?.length ?? 0, 0, "tak hidup lagi");
+  assert.equal(habis.mati.length, 1);
+  assert.equal(habis.mati[0].reward, "2 Lucky Style Spins", "hadiahnya ikut terbawa");
+  // Diumumkan lagi SESUDAH batasnya lewat, atau dinyatakan permanen → memang hidup.
+  assert.equal(baca([pertama, p("2026-12-25T18:00:00Z", {})], "2026-12-25T19:00:00Z").aktif.get("volleyballlegends")?.length, 1);
+  assert.equal(baca([pertama, p("2026-12-25T16:43:08Z", { permanen: true })], "2026-12-25T19:00:00Z").aktif.get("volleyballlegends")?.length, 1);
+});

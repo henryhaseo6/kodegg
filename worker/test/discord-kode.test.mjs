@@ -537,3 +537,10 @@ test("batas waktu tanpa kata expires: \"1 DAY ONLY\", \"(3 Day Limit)\", \"Code 
   for (const t of ["Use code `XMAS2026` for 50 Spins!\n\nLimited banner\n3 days only", "XMAS2026 - 2x Luck (30 minutes only)", "Use code XMAS2026 for 2 hours of 2x Luck", "Use code `XMAS2026` for 50 Spins!\nClover Rivals: limited banner, 15 days only", "Use code `XMAS2026` for 50 Spins!\n\nThe bundle is on sale for 1 week only", "XMAS2026 - 50 Spins\nIn-game for 36 hours only: Santa outfit"])
     assert.deepEqual(k(t), { XMAS2026: null }, t);
 });
+
+test("masa berlaku: stempel Discord sesudah \"expires in\" terbaca, milik event tidak", async () => {
+  const { kodeDariPengumuman } = await import("../src/discord-kode.mjs");
+  const akhir = (teks) => kodeDariPengumuman(teks, "2026-12-25T16:43:08.283Z").kode.map((k) => [k.code, k.endsAt]);
+  assert.deepEqual(akhir("FINE!\n\nUSE CODE\nYOU_ALREADY_GOT_25_LUCKY_SPINS\n\n\nEXPIRES in <t:1798217670:R>"), [["YOU_ALREADY_GOT_25_LUCKY_SPINS", "2026-12-25T16:54:30.000Z"]]);
+  assert.deepEqual(akhir("Use code SNOWFALL26 for 2 spins!\nThe Christmas event ends in <t:1798779600:R>"), [["SNOWFALL26", null]]);
+});

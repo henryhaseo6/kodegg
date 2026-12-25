@@ -108,6 +108,7 @@ function nilai(p, m, pesan, zonaBawaan) {
 const AKHIR = /(?:\b(?:until|till|til|thru|through|before|by|no\s+later\s+than|expires?|expiring|expired?|expir(?:y|ation)|ends?|ending|closes|deadline|valid(?:ity)?|redeemable|usable|good|last\s+(?:day|chance)|cut-?off|period|duration|lasts?)\b|⏰|⌛|⏳|~)(?:[\s*_`]+(?:date|time|period|on|at|is|of|the|until|till|to|by|day|this|coming))*[\s*_`:：–—\-,.()|~>»"'“”\[\]→➜▶►]*$/iu;
 // Penanda akhir untuk durasi ("in 3 days", "for 48 hours").
 const AKHIR_RELATIF = /\b(?:(?:expires?|expiring|ends?|ending|gone|disappears?|deleted|removed|disabled|leaves?|leaving|closes?)\s+(?:in|within|after)|(?:available|valid|active|lasts?|last|up|works?|working|live|usable|redeemable|good)\s+(?:only\s+)?(?:for|within)|(?:redeem|use|claim|enter)\b[^\n.!?]{0,40}\b(?:within|in)|you(?:'ll|\s+only)?\s+have|only\s+(?:lasts?|for)|within|duration|valid(?:ity)?(?:\s+period)?|expiry|expires?)(?:\s+(?:the\s+next|next|only|just|about|around|roughly|approximately|approx\.?|less\s+than|under|exactly|another|a\s+total\s+of|the))*[\s*_`:：~(]*$/i;
+const AKHIR_STEMPEL = /\b(?:expires?|expiring|ends?|ending|gone|disappears?|deleted|removed|disabled|closes?)\s+(?:in|within|after)[\s*_`:：~(]*$/i;
 const AWAL = /\b(?:from|starting|starts?|begins?|beginning|since|launch(?:es|ing)?|releas(?:es?|ing)|opens?|go(?:es|ing)?\s+live|live|arriv(?:es|ing)|coming|posted|updated?|as\s+of|between)(?:\s+(?:on|at|the|date|time))*[\s*_`:：(]*$/i;
 const DARI = /\b(?:from|between|redeem\w*|available|active|valid)\b[^\n]{0,12}$/i;
 const PEMISAH_RENTANG = /^[\s*_`)]*(?:[-–—~〜～]|valid\s+until:?|to|through|thru|until|till|→|->|and)[\s*_`(]*$/i;
@@ -188,7 +189,8 @@ export function semuaBerlaku(teks, waktuPesan, { zona = 0, kode = [], asing = fa
       if (/\b(?:retweet|repost|giveaway|raffle|winners?|follow(?:\s+us|\s+@|ers)?|entr(?:y|ies)|participate)\b|抽選|抽獎|抽奖|フォロー|リポスト|リツイート|추첨|리트윗|팔로우|โปรดติดตาม|sorteo|sorteio|tirage|gewinnspiel|verlosung|undian/iu.test(bagian) && !kode.some((k) => bagian.toLowerCase().includes(String(k).toLowerCase()))) continue;
     }
     const rentang = !!d.dari || d.rentangPendek;
-    const tanda = d.relatif ? depan.match(AKHIR_RELATIF) : depan.match(AKHIR) ?? (rentang ? depan.match(DARI) : null);
+    // Stempel juga ditulis seperti durasi: "EXPIRES in <t:…:R>" (Volleyball Legends, 25 Des 2026).
+    const tanda = d.relatif ? depan.match(AKHIR_RELATIF) : depan.match(AKHIR) ?? (d.tepat ? depan.match(AKHIR_STEMPEL) : null) ?? (rentang ? depan.match(DARI) : null);
     if (!tanda) continue;
     if (!rentang && AWAL.test(depan)) continue;
     // 2. Apakah KODE yang berakhir?
