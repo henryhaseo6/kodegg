@@ -39317,7 +39317,7 @@
   "personalize": {
    "tulis": "Personalize",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-25",
    "awal": true
   },
   "workshop": {
@@ -52250,7 +52250,7 @@
   "complex": {
    "tulis": "complex",
    "pertama": 1785997647571,
-   "terakhir": "2026-08-29",
+   "terakhir": "2026-12-25",
    "awal": true
   },
   "layouts": {
@@ -52322,7 +52322,7 @@
   "riots": {
    "tulis": "riots",
    "pertama": 1785997647571,
-   "terakhir": "2026-09-15",
+   "terakhir": "2026-12-25",
    "awal": true
   },
   "breaches": {
@@ -52390,6 +52390,51 @@
   "warned": {
    "tulis": "warned",
    "pertama": 1797984819435,
+   "terakhir": "2026-12-25"
+  },
+  "operational": {
+   "tulis": "operational",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "individual": {
+   "tulis": "individual",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "enormous": {
+   "tulis": "enormous",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "complexes": {
+   "tulis": "complexes",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "operations": {
+   "tulis": "operations",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "additional": {
+   "tulis": "additional",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "eight": {
+   "tulis": "eight",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "capable": {
+   "tulis": "capable",
+   "pertama": 1798180407276,
+   "terakhir": "2026-12-25"
+  },
+  "anomalous": {
+   "tulis": "anomalous",
+   "pertama": 1798180407276,
    "terakhir": "2026-12-25"
   }
  },
@@ -65151,7 +65196,7 @@
   "personalize": {
    "tulis": "personalize",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-25"
   },
   "quadratech": {
    "tulis": "QuadraTech",
@@ -76241,7 +76286,7 @@
   "personalize": {
    "tulis": "Personalize",
    "pertama": 1787841050167,
-   "terakhir": "2026-11-07"
+   "terakhir": "2026-12-25"
   },
   "schemes": {
    "tulis": "schemes",
@@ -111854,6 +111899,11 @@
   "experiencing": {
    "tulis": "experiencing",
    "pertama": 1797606807161,
+   "terakhir": "2026-12-25"
+  },
+  "christmas26": {
+   "tulis": "CHRISTMAS26",
+   "pertama": 1798180407276,
    "terakhir": "2026-12-25"
   }
  },

@@ -5387,3 +5387,37 @@ Versi 2026-12-25 06:02 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi berisi pengumuman update dan deskripsi game tanpa kode redeem.
 
+## 2026-12-25 06:34 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CHRISTMAS26** · Southwest Florida — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### SCP Architect X · 508 pemain · [deskripsi](https://www.roblox.com/games/14823220100/)
+Versi 2026-12-25 06:23 UTC · berubah +9/−7 baris
+  + `Build your own SCP Foundation facility.`
+  + `Start with an empty site and turn it into a fully operational containment complex. Design secure chambers, hire scientists, manage security,`
+  + `🏗️ BUILD — Design your facility exactly how you want, from individual containment chambers to enormous underground complexes.`
+  + `🧪 RESEARCH — Conduct SCP experiments, earn income, and expand your operations.`
+  + `🚨 CONTAIN — Respond to breaches, riots, and threats to your facility.`
+  + `👥 ROLEPLAY — Open your own facility as a roleplay server and invite your friends.`
+  + `💰 OFFLINE EARNINGS — Earn additional income while you're away, with the full bonus available after eight hours.`
+  + `Every facility is different. Every decision is yours.`
+  + `Can you build a site capable of containing the anomalous?`
+  − `The game where you build your own secure containment facility to contain top secret anomalies!`
+  − `Play as an administrator of your foundation, build walls, containment chambers, and personalize your SCP facility!`
+  − `Hire scientists to conduct experiments on SCPs and make a profit!`
+  − `Receive bonus income for containing breaches in containment!`
+  − `Open up your SCP Facility as your very own roleplay server! Attach to your own Roblox group and contain the SCPs!`
+  − `You earn profits offline! But be warned you may come back to a disaster!`
+  − `Roblox Plus users get x2 gems!`
+Kode: tidak ada
+Catatan AI: Teks tidak menyebut kode redeem apa pun.
+
+### Southwest Florida · 1752 pemain · [deskripsi](https://www.roblox.com/games/5104202731/)
+Versi 2026-12-25 06:23 UTC · berubah +1/−0 baris
+  + `✨Merry Christmas, Happy Holidays, and Happy New Year! Enjoy a 20% discount sale on ALL gamepasses and in-game money purchases until January `
+Kode:
+- BARU · **CHRISTMAS26** — hadiah: $150,000 in-game cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode CHRISTMAS26 diambil dari kalimat ajakan 'use code'. Hadiah dipotong dari '$150,000 in-game cash' dan tanda seru penutup kalimat tidak disalin.
+
