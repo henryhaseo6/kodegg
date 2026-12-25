@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:07:28.510Z",
+ "updatedAt": "2026-12-25T16:11:46.009Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3601,6 +3601,21 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1586051598801698877",
+    "waktu": "2026-12-25T16:01:05.163Z",
+    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586051165089697933",
+    "jenis": "jadwal",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Live Event di lobby",
+     "en": "Live Event in the lobby"
+    },
+    "isi": {
+     "id": "Live Event diadakan di lobby pada 25 Desember 2026 pukul 23:00 UTC (6pm EST) dan memberi hadiah gratis.",
+     "en": "A Live Event is held in the lobby on 25 December 2026 at 23:00 UTC (6pm EST) and gives free rewards."
+    }
+   },
    {
     "id": "1585853276409172160",
     "waktu": "2026-12-25T02:24:24.865Z",
@@ -10542,7 +10557,9 @@
   "1586050987687640996": "a1bbd27d045f",
   "1586051030372766247": "de9e39a716eb",
   "1586050917319437278": "d4a35f4ebee0",
-  "1586049054255878155": "6a6209833af3"
+  "1586049054255878155": "6a6209833af3",
+  "1586051598801698877": "552a6e89d7c2",
+  "1586051647283659043": "0ca87e45abbf"
  },
  "ditahan": []
 }
