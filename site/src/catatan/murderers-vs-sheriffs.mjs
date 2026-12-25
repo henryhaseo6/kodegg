@@ -4,6 +4,7 @@
 // bundle, mode, dan rank verbatim, termasuk "Nightfange" dan "Shadowcrest Piecer Knife". Jam "EST" di event
 // dibaca sebagai jam New York. Halaman situs memakai tanggal WIB, sedangkan update keluar Sabtu 20:00/21:00 UTC,
 // jadi tabel menyebut bulan atau nama update, bukan tanggal. Harga Robux tak ditulis. Tak ada yang diuji di game.
+// Limited stock Natal: event Roblox 6934143280185737847, dibaca 25 Des 2026.
 const t = (id, en) => ({ id, en });
 // Semua senjata bertingkat Ancient yang disebut di event, terbaru dulu.
 const ANCIENT = [
@@ -44,20 +45,25 @@ export default {
   halaman: {
     topik: { id: "Senjata Ancient, Ranked & Event", en: "Ancient Weapons, Ranked & Events" },
     update: {
-      id: "Update Murderers VS Sheriffs dari 2025 sampai Advent 2026: event, Ranked, Infection, Clan Battle, crafting, dan bundle terbatas. Diringkas dari event Roblox dan Discord resminya.",
-      en: "Murderers VS Sheriffs updates from 2025 to Advent 2026: events, Ranked, Infection, the Clan Battle, crafting and limited bundles. Summarised from its official Roblox events and Discord.",
+      id: "Update Murderers VS Sheriffs dari 2025 sampai Natal 2026: event, Ranked, Infection, Clan Battle, crafting, dan bundle terbatas. Diringkas dari event Roblox dan Discord resminya.",
+      en: "Murderers VS Sheriffs updates from 2025 to Christmas 2026: events, Ranked, Infection, the Clan Battle, crafting and limited bundles. Summarised from its official Roblox events and Discord.",
     },
     panduan: {
       id: "Hadiah ELFECTION, asal semua senjata Ancient, cara kerja Ranked, isi crate, jam limited stock, dan aturan ban.",
       en: "ELFECTION rewards, where every Ancient weapon came from, how Ranked works, crate contents, stock times and ban rules.",
     },
   },
-  diperbarui: "2026-12-20T02:43:00Z",
+  diperbarui: "2026-12-25T15:23:00Z",
   ringkas: {
     id: "Murderers VS Sheriffs adalah game duel di Roblox dari MVS Duels Community. Kamu bertarung dengan pisau dan pistol, dari 1v1 sampai pertandingan tim. Gamenya dibuat Februari 2025 dan sudah dikunjungi 2,2 miliar kali. Kodenya jarang keluar dan biasanya memberi coins, jadi kebanyakan senjata didapat dari event, crate, dan Ranked.",
     en: "Murderers VS Sheriffs is a duelling game on Roblox by MVS Duels Community. You fight with knives and guns, from 1v1s up to team matches. It was created in February 2025 and has passed 2.2 billion visits. Codes are rare and usually give coins, so most weapons come from events, crates and Ranked.",
   },
   mendatang: [
+    {
+      sampai: "2026-12-25T23:00:00Z",
+      id: ["Limited stock Natal, 26 Desember", "Naughty & Nice Dual Wield keluar pukul 02.00, Animated Voidfrost Gun pukul 04.00, dan Crown of Winter Sniper pukul 06.00 WIB. Jumlahnya terbatas, dan yang sudah habis tidak kembali lagi."],
+      en: ["Christmas limited stock, 25 December", "The Naughty & Nice Dual Wield drops at 19:00, the Animated Voidfrost Gun at 21:00 and the Crown of Winter Sniper at 23:00 UTC. Stock is limited, and once they sell out they are gone forever."],
+    },
     {
       sampai: "2027-01-09T21:00:00Z",
       id: ["ELFECTION, 20 Desember sampai 10 Januari", "Mode Infection versi Natal dengan 10 tier hadiah. Sudah dimulai, dan berakhir 10 Januari sekitar pukul 04.00 WIB."],
@@ -134,11 +140,12 @@ export default {
     },
     {
       judul: t("Jam limited stock keluar", "When limited stock drops"),
-      ket: t("Item dengan jumlah terbatas, yang habis begitu stoknya terjual. Sejak Juli jamnya selalu sama.", "Items with a fixed number available, gone once they sell out. The time has been the same since July."),
+      ket: t("Item dengan jumlah terbatas, yang habis begitu stoknya terjual. Dari Juli sampai November jamnya selalu sama. Natal punya jadwal sendiri.", "Items with a fixed number available, gone once they sell out. The time was the same from July to November. Christmas has its own schedule."),
       baris: [
+        { nama: t("Natal 2026", "Christmas 2026"), id: "Lima senjata. Pada 25 Desember: Jingleblast Pistol pukul 06.00 dan Peppermint Katana pukul 22.00 WIB. Pada 26 Desember: Naughty & Nice Dual Wield pukul 02.00, Animated Voidfrost Gun pukul 04.00, dan Crown of Winter Sniper pukul 06.00 WIB.", en: "Five weapons. On 24 December: Jingleblast Pistol at 23:00 UTC. On 25 December: Peppermint Katana at 15:00, Naughty & Nice Dual Wield at 19:00, Animated Voidfrost Gun at 21:00 and Crown of Winter Sniper at 23:00 UTC." },
         { nama: t("Jam biasanya", "Usual time"), id: "Minggu pukul 05.00 WIB, 1 sampai 2 jam sesudah update.", en: "Saturday at 22:00 UTC, 1 to 2 hours after the update." },
-        { nama: t("Yang pernah ada", "So far"), id: "Juni, Juli, Agustus, September, Oktober, dan November 2026, masing-masing sekali. Set Valk di bulan Mei juga stoknya terbatas.", en: "June, July, August, September, October and November 2026, once each. The Valk set in May was limited stock too." },
-        { nama: t("Yang terakhir", "Most recent"), id: "Akhir November, senjata beranimasi pertama di gamenya.", en: "Late November, the first animated weapon in the game." },
+        { nama: t("Yang pernah ada", "So far"), id: "Juni, Juli, Agustus, September, Oktober, dan November 2026, masing-masing sekali, lalu lima senjata di Natal 2026. Set Valk di bulan Mei juga stoknya terbatas.", en: "June, July, August, September, October and November 2026, once each, then five weapons for Christmas 2026. The Valk set in May was limited stock too." },
+        { nama: t("Senjata beranimasi", "Animated weapons"), id: "Yang pertama di gamenya keluar akhir November, lalu Animated Voidfrost Gun di Natal 2026.", en: "The first one in the game came in late November, followed by the Animated Voidfrost Gun for Christmas 2026." },
       ],
     },
     {
@@ -183,6 +190,13 @@ export default {
     en: ["Summarised from Murderers VS Sheriffs' official events on its", "Roblox game page"],
   },
   update: [
+    { waktu: "2026-12-25T15:00:26Z", kode: [], url: "https://www.roblox.com/events/6934143280185737847",
+      rincian: {
+        id: ["Senjata: Jingleblast Pistol, Peppermint Katana, Naughty & Nice Dual Wield, Animated Voidfrost Gun, dan Crown of Winter Sniper", "Jam: tiap senjata punya jam rilis sendiri. Tiga yang terakhir keluar 26 Desember dini hari sampai pagi WIB", "Stok: jumlahnya terbatas, dan yang sudah habis tidak kembali lagi"],
+        en: ["Weapons: the Jingleblast Pistol, Peppermint Katana, Naughty & Nice Dual Wield, Animated Voidfrost Gun and Crown of Winter Sniper", "Times: each weapon has its own release time. The last three drop on the evening of 25 December UTC", "Stock: the number is limited, and once they sell out they are gone forever"],
+      },
+      id: ["Limited stock Natal", "Lima senjata berstok terbatas untuk Natal, masing-masing dengan jam rilisnya sendiri."],
+      en: ["Christmas limited stock drops", "Five limited stock weapons for Christmas, each released at its own time."] },
     { waktu: "2026-12-19T21:00:00Z", kode: [], besar: true,
       rincian: {
         id: ["Mode Elfection: bertahan dari kawanan elf, atau ikut mengubah pemain lain jadi elf sebelum waktunya habis", "Hadiah: 10 tier quest, dengan Merry Majesty Gun (Ancient) di tier terakhir", "Squishy Bundle: Squishot Gun, Squishsplitter Axe, dan Squishy Death Effect, waktunya terbatas", "Durasi: 3 minggu"],
