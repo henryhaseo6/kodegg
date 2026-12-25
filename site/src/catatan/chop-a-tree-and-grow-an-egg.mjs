@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk Chop a Tree and Grow an Egg (Roblox, CloudyHouse Studio). Bahan: #announcements, #updates, #events,
 // #codes, dan #tips-and-guides Discord resminya (30 Nov sampai 19 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya
 // di worker/src/pengumuman-manual.mjs), serta deskripsi dan event resminya di Roblox (API publik, 21 Des 2026).
+// Update 25 Des 2026 (Galaxy Graveyard) dari #updates; bagian "QOL & IMPROVEMENTS" di pesannya kosong.
 //
 // Yang berubah ditulis versi terakhirnya: cash dihapus dari Market 14 Des (Update 14 masih menyebut Cash or Points), dan
 // akhir event Natal jadi 2 Jan di pengumuman 19 Des (sebelumnya 7 Jan, yang masih tertulis di deskripsi gamenya).
@@ -19,24 +20,29 @@ export default {
   halaman: {
     topik: t("Mutation, Giant Egg & Event Natal", "Mutations, Giant Egg & Christmas"),
     update: t(
-      "Update Chop a Tree and Grow an Egg sejak event Natal dimulai: Update 12, 13, 14, Christmas Update, dan patch di antaranya, beserta kodenya.",
-      "Chop a Tree and Grow an Egg updates since the Christmas event began: Updates 12, 13 and 14, the Christmas Update and the patches in between, with codes.",
+      "Update Chop a Tree and Grow an Egg sejak event Natal dimulai: Update 12, 13, 14, Christmas Update, Galaxy Graveyard, dan patch di antaranya, beserta kodenya.",
+      "Chop a Tree and Grow an Egg updates since the Christmas event began: Updates 12, 13 and 14, the Christmas Update, Galaxy Graveyard and the patches in between, with codes.",
     ),
     panduan: t(
       "Peluang dan boost semua mutation, cara ikut Giant Egg, isi event Natal, aturan Market, dan pengaturan untuk HP lemah.",
       "Odds and boost of every mutation, how the Giant Egg works, the Christmas event, Market rules and settings for weak phones.",
     ),
   },
-  diperbarui: "2026-12-21T07:03:00Z",
+  diperbarui: "2026-12-25T14:22:00Z",
   ringkas: t(
     "Chop a Tree and Grow an Egg adalah simulator di Roblox dari CloudyHouse Studio. Kamu menebang pohon buah, membawa buahnya pulang sebelum dicuri, lalu memberikannya ke telur supaya menetas jadi pet yang lebih bagus. Gamenya dibuat November 2026 dan sudah dikunjungi 67 juta kali. Semua kodenya memberi boost Strength dan Cash sementara.",
     "Chop a Tree and Grow an Egg is a Roblox simulator by CloudyHouse Studio. You chop fruit trees, run the fruit home before someone steals it, then feed it to your egg so it hatches into a better pet. The game was created in November 2026 and has passed 67 million visits. Every code gives a temporary Strength and Cash boost.",
   ),
   mendatang: [
     {
+      sampai: "2026-12-26T13:00:00Z",
+      id: ["Save the Snowman berakhir 26 Desember 20.00 WIB", "Event ini cuma 24 jam. Susun keenam bagian tubuh Puddles sebelum itu untuk mendapat Jolly Chestnut. Admin Abuse Natal ketiga dijadwalkan mulai di jam yang sama."],
+      en: ["Save the Snowman ends on 26 December at 13:00 UTC", "The event lasts only 24 hours. Rebuild all 6 parts of Puddles before then to get the Jolly Chestnut. The third Christmas Admin Abuse is scheduled to start at the same time."],
+    },
+    {
       sampai: "2026-12-30T15:00:00Z",
-      id: ["Event XMAS, mulai 25 Desember 20.00 WIB", "Terjadwal di halaman Roblox resminya sampai 30 Desember. Christmas Present dari Giant Christmas Tree juga baru bisa dibuka tanggal 25."],
-      en: ["XMAS event, from 25 December 13:00 UTC", "Scheduled on the official Roblox page until 30 December. The Christmas Present from the Giant Christmas Tree also opens on the 25th."],
+      id: ["Event XMAS sampai 30 Desember", "Itu jadwal di halaman Roblox resminya, mulai 25 Desember. Christmas Present dari Giant Christmas Tree juga dijadwalkan bisa dibuka sejak tanggal 25."],
+      en: ["XMAS event until 30 December", "That is the schedule on the official Roblox page, starting on 25 December. The Christmas Present from the Giant Christmas Tree was also set to open from the 25th."],
     },
     {
       sampai: "2027-01-02T23:59:00Z",
@@ -56,8 +62,10 @@ export default {
   angka: [
     {
       judul: t("Semua mutation, peluang, dan boost-nya", "Every mutation, its odds and its boost"),
-      ket: t("Dari channel tips Discord resminya, terakhir diedit 7 Desember 2026. Boost ditulis sebagai pengali.", "From the tips channel on the official Discord, last edited on 7 December 2026. The boost is a multiplier."),
+      ket: t("Dari channel tips Discord resminya, terakhir diedit 7 Desember 2026. Aurora dan Jolly dari update 25 Desember. Boost ditulis sebagai pengali.", "From the tips channel on the official Discord, last edited on 7 December 2026. Aurora and Jolly come from the 25 December update. The boost is a multiplier."),
       baris: [
+        { nama: "Aurora", id: "150x Cash, dan bisa digabung dengan mutation lain. Eksklusif dari Cosmic Aurora Whale, yang stoknya hanya 2.500.", en: "150x Cash, and it stacks with other mutations. Exclusive to the Cosmic Aurora Whale, limited to 2,500." },
+        { nama: "Jolly", id: "75x Cash. Dari Jolly Chestnut, hadiah menyelesaikan Save the Snowman.", en: "75x Cash. From the Jolly Chestnut, the reward for finishing Save the Snowman." },
         ...MUTASI.map(([nama, n, x]) => ({ nama, id: `Boost ${x.replace(".", ",")}x. Peluang 1 banding ${n.replace(",", ".")}.`, en: `${x}x boost. Odds of 1 in ${n}.` })),
         { nama: "Giant", id: "Boost 150% sampai 1.000%. Peluang 1 banding 33.", en: "150% to 1,000% boost. Odds of 1 in 33." },
         { nama: "Bloom, Nebula, Candy Cane", id: "Datang di Christmas Update, dan angkanya belum diumumkan.", en: "Arrived in the Christmas Update, with no numbers announced yet." },
@@ -87,11 +95,20 @@ export default {
       ],
     },
     {
+      judul: t("Cara menyelesaikan Save the Snowman", "How to finish Save the Snowman"),
+      ket: t("Dari update 25 Desember 2026. Event ini berakhir 26 Desember jam 20.00 WIB.", "From the 25 December 2026 update. The event ends on 26 December at 13:00 UTC."),
+      baris: [
+        { nama: t("1. Kumpulkan Snow", "1. Collect Snow"), id: "Tebang Snowy Trees di semua zona. Pohon yang bercahaya memberi Snow tambahan.", en: "Chop Snowy Trees across every zone. Glowing trees grant extra Snow." },
+        { nama: t("2. Susun Puddles", "2. Rebuild Puddles"), id: "Ada 6 bagian tubuh. Hadiahnya antara lain 2x Strength Potion baru, Cash, dan Void Chestnut.", en: "He has 6 body parts. Rewards include new 2x Strength Potions, Cash and a Void Chestnut." },
+        { nama: t("3. Hadiah akhirnya", "3. The final reward"), id: "Jolly Chestnut, yang memberi mutation Jolly senilai 75x Cash.", en: "The Jolly Chestnut, which grants the Jolly mutation worth 75x Cash." },
+      ],
+    },
+    {
       judul: t("Isi event Natal", "What the Christmas event has"),
       ket: t("Dari Update 12 dan Christmas Update, 19 Desember 2026.", "From Update 12 and the Christmas Update on 19 December 2026."),
       baris: [
         { nama: "Lucky Wheel", id: "Satu putaran gratis tiap jam, dengan 2 sleigh mount yang bisa dimenangkan.", en: "One free spin every hour, with 2 sleigh mounts to win." },
-        { nama: "Giant Christmas Tree", id: "Tebang bersama satu server untuk boost x2 dan Christmas Present, yang bisa dibuka 25 Desember.", en: "Chop it with the whole server for x2 boosts and a Christmas Present, which opens on 25 December." },
+        { nama: "Giant Christmas Tree", id: "Tebang bersama satu server untuk boost x2 dan Christmas Present, yang bisa dibuka mulai 25 Desember.", en: "Chop it with the whole server for x2 boosts and a Christmas Present, which opens from 25 December." },
         { nama: "Sleigh Crash & Santa's Night", id: "Salah satunya muncul tiap 3 jam.", en: "One of them happens every 3 hours." },
         { nama: "Gift", id: "Buka di pen untuk mendapat Chestnut yang bermutasi.", en: "Open them in your pen for a mutated Chestnut." },
         { nama: "The Goblin", id: "Masukkan kunci ke potnya, dan kamu mendapat pet dengan cash sampai +50%.", en: "Put a key in his pot to get a pet with up to +50% cash." },
@@ -123,12 +140,14 @@ export default {
     },
     {
       judul: t("Zona dan pet yang datang belakangan", "Later zones and pets"),
-      ket: t("Dari catatan Update 13, 14, dan Christmas Update.", "From the notes of Update 13, 14 and the Christmas Update."),
+      ket: t("Dari catatan Update 13, 14, Christmas Update, dan update 25 Desember.", "From the notes of Update 13, 14, the Christmas Update and the 25 December update."),
       baris: [
         { nama: "Update 13", id: "Thunder Peaks, Abyssal Reef, Ember Wastes, Frozen Throne, dan Cosmic Gate, masing-masing dengan buah dan telur baru.", en: "Thunder Peaks, Abyssal Reef, Ember Wastes, Frozen Throne and Cosmic Gate, each with a new fruit and egg." },
         { nama: "Cosmic", id: "Rarity baru dengan Void Megalodon, Nebula Serpent, Solar Scarab, Eclipse Dragon, Aurora Mantis, dan Galaxy Colossus.", en: "A new rarity with Void Megalodon, Nebula Serpent, Solar Scarab, Eclipse Dragon, Aurora Mantis and Galaxy Colossus." },
         { nama: "Gen 2", id: "Zona Mechanical 23 sampai 25, dengan Brass Acorn, Neon Avocado, Iron Pinecone, serta telur Steam, Neon, dan Mecha.", en: "Mechanical zones 23 to 25, with Brass Acorn, Neon Avocado, Iron Pinecone, plus the Steam, Neon and Mecha eggs." },
         { nama: "Christmas Update", id: "3 zona lagi, 3 buah dan telur, 18 pet Gen 2, dan incubator sampai level 45.", en: "3 more zones, 3 fruits and eggs, 18 Gen 2 pets, and incubators up to level 45." },
+        { nama: "Galaxy Graveyard", id: "Zona sesudah Quantum Core, dengan buah Gravity Papaya. Quantum Egg berevolusi jadi Black Hole Egg, dan ada 6 pet baru, termasuk Planetback Turtle, Starlure Anglerfish, dan Cosmic Black Hole Cyclops.", en: "The zone beyond Quantum Core, with the Gravity Papaya fruit. The Quantum Egg evolves into the Black Hole Egg, and there are 6 new pets, including the Planetback Turtle, Starlure Anglerfish and Cosmic Black Hole Cyclops." },
+        { nama: t("Latihan dan incubator", "Training and incubator"), id: "Sejak 25 Desember ada 2 level latihan baru, Planet Crusher dan Galaxy Breaker, dan incubator bisa sampai Level 46.", en: "Since 25 December there are 2 new training levels, Planet Crusher and Galaxy Breaker, and the incubator goes up to Level 46." },
       ],
     },
     {
@@ -161,6 +180,16 @@ export default {
     en: ["Summarised from the announcements on the", "official Chop a Tree and Grow an Egg Discord"],
   },
   update: [
+    { waktu: "2026-12-25T13:45:00Z", besar: true, kode: [], url: "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
+      id: ["Galaxy Graveyard & Save the Snowman", "Zona baru sesudah Quantum Core, bersama event 24 jam yang berakhir 26 Desember jam 20.00 WIB."],
+      en: ["Galaxy Graveyard & Save the Snowman", "A new zone beyond Quantum Core, together with a 24-hour event that ends on 26 December at 13:00 UTC."],
+      rincian: {
+        id: ["Galaxy Graveyard: buah Gravity Papaya, Black Hole Egg, dan 6 pet baru", "Save the Snowman: tebang Snowy Trees dan susun 6 bagian tubuh Puddles", "Jolly: mutation baru senilai 75x Cash, dari Jolly Chestnut", "Latihan: Planet Crusher dan Galaxy Breaker", "Incubator: sekarang sampai Level 46", "Cosmic Aurora Whale: +90% Cash Boost untuk seluruh pen dan mutation Aurora senilai 150x Cash, stoknya 2.500"],
+        en: ["Galaxy Graveyard: the Gravity Papaya fruit, the Black Hole Egg and 6 new pets", "Save the Snowman: chop Snowy Trees and rebuild all 6 parts of Puddles", "Jolly: a new mutation worth 75x Cash, from the Jolly Chestnut", "Training: Planet Crusher and Galaxy Breaker", "Incubator: now up to Level 46", "Cosmic Aurora Whale: +90% Cash Boost for your entire pen and the Aurora mutation worth 150x Cash, limited to 2,500"],
+      } },
+    { waktu: "2026-12-24T13:00:00Z", kode: [], url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1585642488406999141",
+      id: ["Christmas Admin Abuse", "Admin Abuse tiga hari berturut-turut, 24 sampai 26 Desember, mulai jam 20.00 WIB. Hari pertama dengan 2x P."],
+      en: ["Christmas Admin Abuse", "Admin Abuse three days in a row, 24 to 26 December, starting at 13:00 UTC. The first day came with 2x P."] },
     { waktu: "2026-12-19T15:11:00Z", besar: true, kode: ["CHRISTMAS"],
       id: ["Christmas Update", "Update terbesarnya sejauh ini, dengan acara Natal baru, 3 zona, dan Primal Titan."],
       en: ["Christmas Update", "Its biggest update so far, with new Christmas activities, 3 zones and the Primal Titans."],
