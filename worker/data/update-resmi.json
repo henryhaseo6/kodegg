@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:11:19.249Z",
+ "updatedAt": "2026-12-25T15:32:22.700Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1337,32 +1337,35 @@
    {
     "id": "1586035931918523743",
     "waktu": "2026-12-25T15:00:33.292Z",
-    "url": "https://www.roblox.com/events/4524210022277841477",
+    "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1586041037455884339",
     "jenis": "update",
+    "sampai": "2027-01-01",
     "judul": {
-     "id": "XMAS Update",
-     "en": "XMAS Update"
+     "id": "V9: FREEZETAG dan SNOWY CITADEL",
+     "en": "V9: FREEZETAG and SNOWY CITADEL"
     },
     "isi": {
-     "id": "XMAS Update sudah rilis dengan New Lobby Map, New Items, New Perks, New Limiteds, New Stickers, dan New Map. Developer menyebut masih ada isi lain yang tidak dirinci.",
-     "en": "The XMAS Update is out with a New Lobby Map, New Items, New Perks, New Limiteds, New Stickers and a New Map. The developer says there is more that was not detailed."
+     "id": "Mode baru FREEZETAG dan map SNOWY CITADEL, dengan skin Limited Redemption, item Natal, gadget, emote, dan lobby baru.",
+     "en": "A new FREEZETAG mode and the SNOWY CITADEL map, with the Redemption Limited skin, Christmas items, gadgets, emotes and a new lobby."
     },
     "rincian": {
      "id": [
-      "New Lobby Map: lobby baru",
-      "New Items: item baru",
-      "New Perks: perk baru",
-      "New Limiteds: Limited baru",
-      "New Stickers: sticker baru",
-      "New Map: map baru"
+      "SNOWY CITADEL: versi besar untuk double trouble (juga di ronde infected dan chaos), dan versi classic yang lebih kecil (juga di ronde anarchy, pass the blindfold, dan freezetag)",
+      "Redemption: skin LIMITED baru untuk shotgun, 70.000 tix. Memakai kedua slot, jadi bat ikut menjadi cross",
+      "Natal: skin CHRISTMAS LIMITED snowball cannon (shotgun, 30.000 tix) dan candy cane (bat, 20.000 tix). Redemption, snowball cannon, dan candy cane hanya ada di Shop sampai 1 Januari pukul 12:00 AM (UTC+1)",
+      "Gadget: SNOWBALL (hider, 5.000 tix) dengan 2 snowball di inventory yang kembali satu per satu (30s tiap satu), SPINBALL (hider, 15.000 tix), dan ENGINEER'S TREASURE (hider, 10.000 tix)",
+      "Emote: SPINNIN' SPINNIN' (3.000 tix), TRIPLE BAKA (2.000 tix), dan AURA FARMER (2.500 tix)",
+      "Stiker dan lobby: 9 stiker baru (jadi 62 untuk dikoleksi), lobby diremaster penuh, dan leaderboard baru untuk level, kills, deaths, dan blind man pushes",
+      "Perbaikan: infected, murderer, redemption, dan keybinds VR, serta beberapa perbaikan lain"
      ],
      "en": [
-      "New Lobby Map: a new lobby",
-      "New Items: new items",
-      "New Perks: new perks",
-      "New Limiteds: new Limiteds",
-      "New Stickers: new stickers",
-      "New Map: a new map"
+      "SNOWY CITADEL: a big version for double trouble (also in infected and chaos rounds), and a smaller classic version (also in anarchy, pass the blindfold and freezetag rounds)",
+      "Redemption: a new LIMITED skin for the shotgun, 70,000 tix. It takes both slots, so your bat becomes the cross too",
+      "Christmas: CHRISTMAS LIMITED skins snowball cannon (shotgun, 30,000 tix) and candy cane (bat, 20,000 tix). Redemption, snowball cannon and candy cane are only in the shop until January 1st, 12:00 AM (UTC+1)",
+      "Gadgets: SNOWBALL (hiders, 5,000 tix) with 2 snowballs in your inventory that come back one by one (30s each), SPINBALL (hiders, 15,000 tix) and ENGINEER'S TREASURE (hiders, 10,000 tix)",
+      "Emotes: SPINNIN' SPINNIN' (3,000 tix), TRIPLE BAKA (2,000 tix) and AURA FARMER (2,500 tix)",
+      "Stickers and lobby: 9 new stickers (62 to collect now), a full lobby remaster, and new leaderboards for level, kills, deaths and blind man pushes",
+      "Fixes: infected, murderer, redemption and VR keybinds, plus several other fixes"
      ]
     },
     "besar": true
@@ -10315,7 +10318,8 @@
   "1586035881381655040": "60640de6027e",
   "1586035905591107456": "4a3903dae5ac",
   "1586035931918523743": "23318e39b212",
-  "1586035904382972035": "2b863ab1abc2"
+  "1586035904382972035": "2b863ab1abc2",
+  "1586041386044498011": "3db7ea9fb857"
  },
  "ditahan": []
 }
