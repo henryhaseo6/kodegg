@@ -758,8 +758,10 @@ async function main() {
     }
   }
   // Untuk kode yang hanya ada di situs editorial (kode-editorial.mjs): yang sedang tampil & yang sudah diarsip.
-  const editorialLama = {}, arsipKode = {};
-  for (const c of prev.active ?? []) if (c.editorial) (editorialLama[c.game] ??= []).push(c);
+  // `tercatat` = kode RoCodes/Den yang tampil run lalu. Yang baru hilang dari sana sedang menjalani masa tenggang (archive.mjs):
+  // situs editorial tak menghidupkannya sebagai kartu kedua (Fisch SuperSecretMikuCode249, 25 Des 2026).
+  const editorialLama = {}, arsipKode = {}, tercatat = {};
+  for (const c of prev.active ?? []) (c.editorial ? (editorialLama[c.game] ??= []).push(c) : (tercatat[c.game] ??= []).push(...[c.code, c.altCode].filter(Boolean)));
   for (const c of prev.archive ?? []) if (!ujiHidup.has(`${c.game}:${String(c.code).toLowerCase()}`)) (arsipKode[c.game] ??= []).push(...[c.code, c.altCode].filter(Boolean));
   let seksiPakai = 0, seksiCadangan = 0;
   const bawaan = (id, sumber, cadangan) => {
@@ -1178,7 +1180,7 @@ async function main() {
       langkahBeebom = halamanBeebom?.langkah ?? [];
       // Calon kode editorial disaring dengan yang sudah kita kenal, supaya yang tersimpan cuma segelintir.
       const primer = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
-      const e = kodeEditorialAktif({ calon: (edSaja ? calonEditorial(ketat, [], { utama: "Beebom" }) : calonEditorial(ketat, [...primer, ...(arsipKode[id] ?? [])])), primer, arsip: arsipKode[id] })
+      const e = kodeEditorialAktif({ calon: (edSaja ? calonEditorial(ketat, [], { utama: "Beebom" }) : calonEditorial(ketat, [...primer, ...(arsipKode[id] ?? [])])), primer: [...primer, ...(tercatat[id] ?? [])], arsip: arsipKode[id] })
         .map(({ code, reward, sources, sourceUrls }) => ({ code, reward, sources, sourceUrls }));
       const h = hadiahEditorial(ketat, primer, [...active, ...archive].filter((c) => !isGeneric(c.reward)).map((c) => c.code));
       xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired], ...(e.length ? { e } : {}), ...(Object.keys(h).length ? { h } : {}) };
@@ -1220,7 +1222,7 @@ async function main() {
     // awal: jam ragunya berjalan, jadi cek-mandek mengarsipkannya sesudah 7 hari (kode-editorial.mjs).
     const vonisEditorial = new Set([...xExpired, ...matiKetat, ...(discordMati[id] ?? [])].map(kunciKode));
     const primerKode = [...active, ...archive].flatMap((c) => [c.code, c.altCode]).filter(Boolean);
-    for (const c of kodeEditorialAktif({ calon: xHasil?.e, lama: editorialLama[id], primer: primerKode, arsip: arsipKode[id], resmi })) {
+    for (const c of kodeEditorialAktif({ calon: xHasil?.e, lama: editorialLama[id], primer: [...primerKode, ...(tercatat[id] ?? [])], arsip: arsipKode[id], resmi })) {
       // Divonis expired oleh satu situs saja, atau oleh developernya di Discord: calon baru tak ditampilkan, yang sudah tampil diarsipkan.
       if (vonisEditorial.has(kunciKode(c.code)) && !(editorialLama[id] ?? []).some((l) => l.code === c.code)) continue;
       active.push(c);

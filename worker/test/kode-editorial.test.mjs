@@ -186,7 +186,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   writeFileSync(join(dir, "tiruan.mjs"), TIRUAN);
   const now = new Date(T0).toISOString();
   const biasa = (code) => ({ game: "contoh", gameName: "Contoh", source: "RoCodes.gg", sources: ["RoCodes.gg"], code, firstSeenAt: now, fetchedAt: now });
-  writeFileSync(join(data, "roblox-codes.json"), JSON.stringify({ games: { contoh: { name: "Contoh", slug: "contoh", rocodesSlug: "contoh", universeId: 77, players: 9000, roAt: 1 } }, active: [biasa("LAMA1"), biasa("LAMA2")], archive: [] }));
+  writeFileSync(join(data, "roblox-codes.json"), JSON.stringify({ games: { contoh: { name: "Contoh", slug: "contoh", rocodesSlug: "contoh", universeId: 77, players: 9000, roAt: 1 } }, active: [biasa("LAMA1"), biasa("LAMA2"), biasa("BaruHilang"), biasa("SamaPersis")], archive: [] }));
 
   const B = "https://beebom.com/ninja-tiruan-codes/", RO = `https://rocodes.gg/codes/${ID}`;
   const game = {
@@ -208,7 +208,7 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
     "https://beebom.com/salah-orang-codes/": beebom([["SALAH1", "x"]]),
     "https://rocodes.gg/sitemap-codes.xml": "<url><loc>https://rocodes.gg/codes/contoh</loc><lastmod>2026-12-01</lastmod></url>",
     "https://rocodes.gg/codes/contoh": rocodes("Contoh", 77, 7, [["LAMA1", null], ["LAMA2", null]]),
-    "https://beebom.com/contoh-codes/": `<script>{"dateModified":"${new Date(T0 - HARI).toISOString()}"}</script>${beebom([["LAMA1", "3 Gems, 5x Luck"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["SATUSITUS", "x"], ["RAGU1", "x"], ["Shop", "x"]])}`,
+    "https://beebom.com/contoh-codes/": `<script>{"dateModified":"${new Date(T0 - HARI).toISOString()}"}</script>${beebom([["LAMA1", "3 Gems, 5x Luck"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["SATUSITUS", "x"], ["RAGU1", "x"], ["Shop", "x"], ["BARUHILANG", "x"], ["SamaPersis", "x"]])}`,
     "https://techwiser.com/roblox-contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["CUMATECHWISER", "x"]], ["RAGU1"]),
     "https://www.pockettactics.com/contoh/codes": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["RAGU1", "x"]]),
   };
@@ -238,7 +238,9 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   // Deskripsi calon yang menyebut kode antre dibaca AI; yang tidak, tidak.
   assert.deepEqual([!!r.desk["build-an-army"], !!r.desk["salah-orang"], !!r.desk.sepi], [true, false, false]);
   // Game biasa: 2 situs, atau bertanda NEW di Beebom; tanpa bantahan situs mana pun.
-  assert.deepEqual(Object.keys(r.contoh), ["LAMA1", "LAMA2", "DUASITUS", "SATUSITUS"]);
+  assert.deepEqual(Object.keys(r.contoh), ["LAMA1", "LAMA2", "DUASITUS", "SATUSITUS", "BaruHilang", "SamaPersis"]);
+  // Yang baru hilang dari RoCodes tetap satu kartu milik RoCodes dalam masa tenggangnya, walau Beebom masih memajangnya.
+  for (const k of ["BaruHilang", "SamaPersis"]) assert.deepEqual([r.contoh[k].source, r.contoh[k].editorial, !!r.contoh[k].hilangSejak, r.contoh[k].srcCheck], ["RoCodes.gg", undefined, true, true], k);
   assert.deepEqual([r.contoh.SATUSITUS.check, r.contoh.SATUSITUS.bulk, r.contoh.SATUSITUS.verified, r.contoh.SATUSITUS.sources], [true, true, false, ["Beebom"]]);
   assert.deepEqual([r.contoh.DUASITUS.check, r.contoh.DUASITUS.editorial, r.contoh.LAMA1.check], [true, true, undefined]);
   // Hadiah yang tak dirinci RoCodes diisi dari artikel yang sudah dibaca; yang artikelnya pun tak merinci tetap kosong.

@@ -144,7 +144,7 @@ export function calonEditorial(situs, kenal = [], { utama = null } = {}) {
  * @param {object} o
  * @param {object[]} o.calon    hasil calonEditorial (run ini atau yang tersimpan)
  * @param {object[]} o.lama     kode `editorial` game ini yang sedang tampil
- * @param {string[]} o.primer   semua kode RoCodes/Den run ini (aktif maupun arsip)
+ * @param {string[]} o.primer   semua kode RoCodes/Den run ini (aktif maupun arsip) + yang tampil run lalu
  * @param {string[]} o.arsip    semua kode game ini di arsip kita
  * @param {string[]} o.resmi    kode yang sekarang ditulis developer
  */
