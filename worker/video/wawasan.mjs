@@ -131,6 +131,12 @@ export function siklusRilis(riwayat, { nowMs = Date.now(), minGelombang = 5, mak
   // pertanyaannya "kode terbaru umurnya berapa hari", dan itu yang dilihat
   // penonton di kartu kode.
   const terakhirMs = Date.parse(semuaTgl[semuaTgl.length - 1]);
+  // Ada kode aktif TANPA tanggal rilis yang baru kita lihat sesudah rilis bertanggal terakhir → "yang terakhir N hari
+  // lalu" pasti salah, dan jaraknya pun tak lengkap: diam saja. 25 Des 2026: Genshin menyebut 9 hari padahal kartunya
+  // memajang kode baru 24 Des; Epic Seven 96 hari. firstSeenAt di sini hanya MEMBATALKAN, tak pernah jadi tanggal rilis.
+  const adaYangLebihBaru = (riwayat ?? []).some((c) => c && !c.date && c.bulk !== true && !c.expiredAt && c.status !== "expired"
+    && Date.parse(c.firstSeenAt ?? "") - terakhirMs > HARI);
+  if (adaYangLebihBaru) return null;
   const hariSejak = Math.floor((nowMs - terakhirMs) / HARI);
   return {
     // Yang DIPAKAI menghitung, bukan seluruh riwayat: angka di layar harus
