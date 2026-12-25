@@ -4,7 +4,7 @@
   "roblox:run-a-paris-cafe": {
    "nama": "Run a Paris Café",
    "slug": "run-a-paris-cafe",
-   "pemain": 3287,
+   "pemain": 3508,
    "jenis": "baru",
    "sejak": "2026-12-25T09:12:45.082Z",
    "kode": [
@@ -14,26 +14,13 @@
      "baru": true,
      "resmi": true,
      "s": "01709ecf95",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…\udfc6 Earn achievements and closing-time stars\n🏠 Live in the flat upstairs and find Sofia's letters\n🐈 Meet Minou the café cat and the regulars\n\nPlay hands-on, or keep it quick with Classic. No rush. Just you, the café, and the smell of fresh bread. 🥐\n\n🎁 CODE: 1MVISITS\n\nJoin our community for more codes!\n\nLike & Favourite the game <3\n\n[Beta] Updates and fixes all the time."
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "350KVISITS",
      "reward": null,
      "s": "5053033c2c",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -43,6 +30,227 @@
      "firstSeenAt": "2026-12-25T09:02:02.864Z",
      "resmi": true,
      "date": "2026-12-25T09:02:02.864Z"
+    }
+   ]
+  },
+  "mobile:wos": {
+   "nama": "Whiteout Survival",
+   "slug": "whiteout-survival",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-25T09:44:10.240Z",
+   "kode": [
+    {
+     "code": "HappyXmas26",
+     "reward": null,
+     "endsAt": "2026-12-30T23:59:00.000Z",
+     "baru": true,
+     "s": "b8bf797af6",
+     "bukti": {
+      "sumber": [
+       "memuplay",
+       "whiteoutredeem"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Winter26",
+     "reward": null,
+     "s": "5e54d0b22d",
+     "bukti": {
+      "sumber": [
+       "memuplay",
+       "whiteoutredeem"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "gogoWOS",
+     "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+     "s": "b1dc3e3e7c",
+     "bukti": {
+      "sumber": [
+       "beebom",
+       "whiteoutredeem"
+      ],
+      "hadiahSumber": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HappyXmas26",
+     "game": "wos",
+     "gameName": "Whiteout Survival",
+     "reward": "",
+     "endsAt": "2026-12-30T23:59:00.000Z"
+    }
+   ]
+  },
+  "roblox:cabin-crew-simulator": {
+   "nama": "Cabin Crew Simulator",
+   "slug": "cabin-crew-simulator",
+   "pemain": 2058,
+   "jenis": "baru",
+   "sejak": "2026-12-25T09:44:10.240Z",
+   "kode": [
+    {
+     "code": "skytrain",
+     "reward": "a total of $6,000 Skybux (skytrain + sleigh)",
+     "baru": true,
+     "resmi": true,
+     "s": "f1d17b9923",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Cabin Crew Simulator (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-24T20:30:13Z",
+        "url": "https://www.roblox.com/events/8622120427522753121",
+        "teks": "Use codes \"skytrain\" and \"sleigh\" for a total of $6,000 Skybux!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "sleigh",
+     "reward": "a total of $6,000 Skybux (skytrain + sleigh)",
+     "baru": true,
+     "resmi": true,
+     "s": "2c9885346f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Cabin Crew Simulator (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-24T20:30:13Z",
+        "url": "https://www.roblox.com/events/8622120427522753121",
+        "teks": "Use codes \"skytrain\" and \"sleigh\" for a total of $6,000 Skybux!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "thanksgiving",
+     "reward": "Skybux",
+     "s": "fc390f5a33",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Skybux",
+      "resmi": []
+     }
+    },
+    {
+     "code": "airbus",
+     "reward": "Skybux",
+     "s": "ec275808a5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Skybux",
+      "resmi": []
+     }
+    },
+    {
+     "code": "5years",
+     "reward": "$5,000",
+     "s": "c7cd01788e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "$5,000",
+      "resmi": []
+     }
+    },
+    {
+     "code": "tristar",
+     "reward": "Skybux",
+     "s": "dffd185f14",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Skybux",
+      "resmi": []
+     }
+    },
+    {
+     "code": "capetown",
+     "reward": "Skybux",
+     "s": "1cd8e3abef",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Skybux",
+      "resmi": []
+     }
+    },
+    {
+     "code": "1776",
+     "reward": "1,776 Skybux",
+     "s": "17f9bf7882",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,776 Skybux",
+      "resmi": []
+     }
+    },
+    {
+     "code": "runway",
+     "reward": "Skybux",
+     "s": "579f1957aa",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Skybux",
+      "resmi": []
+     }
+    },
+    {
+     "code": "legacy",
+     "reward": "Skybux",
+     "s": "92ae7ed2ff",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Skybux",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "skytrain",
+     "reward": "a total of $6,000 Skybux (skytrain + sleigh)",
+     "sejak": "2026-12-24T20:30:13.000Z",
+     "resmi": true,
+     "date": "2026-12-24T20:30:13.000Z"
+    },
+    {
+     "code": "sleigh",
+     "reward": "a total of $6,000 Skybux (skytrain + sleigh)",
+     "sejak": "2026-12-24T20:30:13.000Z",
+     "resmi": true,
+     "date": "2026-12-24T20:30:13.000Z"
     }
    ]
   }

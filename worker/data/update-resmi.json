@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T09:41:59.936Z",
+ "updatedAt": "2026-12-25T09:43:56.755Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5658,6 +5658,21 @@
     }
    },
    {
+    "id": "1585954604246634549",
+    "waktu": "2026-12-25T09:00:21.322Z",
+    "url": "https://discord.com/channels/928141101846650890/929226112368783431/1585945284746285157",
+    "jenis": "event",
+    "sampai": "2027-01-28",
+    "judul": {
+     "id": "Xmas Special Event: Just One More Sip",
+     "en": "Xmas Special Event: Just One More Sip"
+    },
+    "isi": {
+     "id": "Bantu Lilya menjalankan misinya untuk mendapat Clear Drop x60, dan bagikan skormu di Discord untuk kesempatan memenangkan Clear Drop x90.",
+     "en": "Join Lilya on her mission to earn Clear Drop x60, and share your score on Discord for a chance to win Clear Drop x90."
+    }
+   },
+   {
     "id": "1585856891689504768",
     "waktu": "2026-12-25T03:00:42.546Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585854776799666259",
@@ -8467,31 +8482,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1585756509168990440",
-   "waktu": "2026-12-24T20:30:13.717Z",
-   "game": "cabin-crew-simulator",
-   "platform": "roblox",
-   "server": "Cabin Crew Simulator (event Roblox)",
-   "url": "https://www.roblox.com/events/8622120427522753121",
-   "situs": true,
-   "event": true,
-   "cuplikan": "🎄 Major Holiday Update Planes, airport & more! 🎄 Merry Christmas everyone! The major holiday update is now released! ✈️ What's new? - New airport: Singapore Changi with a Skytrain! - New legacy aircraft: B707-320! - New aircraft variant: A330-900neo! - Limited-time holiday event: save Christmas wi",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "skytrain",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    },
-    {
-     "code": "sleigh",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
