@@ -5352,3 +5352,17 @@ Versi 2026-12-25 05:02 UTC · berubah +4/−0 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak memuat kode redeem yang bisa diketik; daftar 'How to earn wishes' dan event 2X-MAS hanya menjelaskan cara mendapat hadiah, bukan kode.
 
+## 2026-12-25 05:17 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SORRY** · pentolan — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BETA** · pentolan — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### pentolan · 0 pemain
+Versi 2026-12-25 05:13 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **SORRY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BETA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Teks 'REDEEM CODE: SORRY and BETA' disebut sebagai dua kode; kata 'and' diperlakukan sebagai pemisah. Tidak ada hadiah yang disebut untuk kode ini. Hadiah Rp100.000 pada bagian 'Beta Tester Reward' diberikan untuk bermain, bukan untuk kode, sehingga tidak dicatat.
+
