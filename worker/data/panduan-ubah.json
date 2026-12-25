@@ -1159,6 +1159,64 @@
    "pada": "2026-12-25T14:38:02.194Z",
    "sebab": "ditutup",
    "diputus": "2026-12-25T15:34:40.939Z"
+  },
+  {
+   "id": "c674e2a650",
+   "kunci": [
+    "baris",
+    "Hider gadgets",
+    "Speaker & Glue"
+   ],
+   "bagian": "Hider gadgets",
+   "nama": "Speaker & Glue",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Tempelkan speaker di dinding atau punggung orang, lalu putar musiknya dari ponselmu.",
+    "en": "Stick a speaker on a wall or someone's back, then play music on it from your phone."
+   },
+   "kutipan": "SPINBALL (hiders, 15,000 tix)",
+   "alasan": "Ada gadget Hider baru, Spinball seharga 15,000 tix, yang belum ada di tabel.",
+   "baru": {
+    "id": "15,000.",
+    "en": "15,000.",
+    "nama": "Spinball"
+   },
+   "game": "blind-but-dangerous",
+   "pesan": "1586041386044498011",
+   "waktu": "2026-12-25T15:20:50.547Z",
+   "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1586041037455884339",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-25T16:07:51.481Z"
+  },
+  {
+   "id": "b6a3173e2e",
+   "kunci": [
+    "baris",
+    "Limited skins",
+    "Scythe"
+   ],
+   "bagian": "Limited skins",
+   "nama": "Scythe",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Bat, 15,000 coins. Limited pertama, dijual 3 hari sejak 3 November.",
+    "en": "Bat, 15,000 coins. The first Limited, on sale for 3 days from 3 November."
+   },
+   "kutipan": "new LIMITED skin for the shotgun : redemption (70,000 tix)",
+   "alasan": "Ada skin Limited shotgun baru, Redemption 70,000 tix, yang belum tercatat.",
+   "baru": {
+    "id": "Shotgun, 70,000 tix. Dijual sampai 1 Januari, 12:00 (UTC+1).",
+    "en": "Shotgun, 70,000 tix. On sale until 1 January, 12:00 AM (UTC+1).",
+    "nama": "Redemption"
+   },
+   "game": "blind-but-dangerous",
+   "pesan": "1586041386044498011",
+   "waktu": "2026-12-25T15:20:50.547Z",
+   "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1586041037455884339",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-25T16:07:51.481Z"
   }
  ],
  "dibaca": {
@@ -1657,6 +1715,9 @@
   "1586035931918523743": "23318e39b212",
   "1586034016388124714": "67d44fdb53ff",
   "1586035905591107456": "4a3903dae5ac",
-  "1586035904382972035": "2b863ab1abc2"
+  "1586035904382972035": "2b863ab1abc2",
+  "1586041386044498011": "3db7ea9fb857",
+  "1586049054255878155": "6a6209833af3",
+  "1586050917319437278": "d4a35f4ebee0"
  }
 }

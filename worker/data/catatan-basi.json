@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:11:19.256Z",
+ "updatedAt": "2026-12-25T16:07:28.517Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,42 +36,34 @@
    ]
   },
   {
-   "id": "1586026555962818744",
-   "game": "mechanic-legends-wffi",
-   "waktu": "2026-12-25T14:22:44.666Z",
-   "url": "https://discord.com/channels/1491314257126756352/1569478213246255104/1586026416611528746",
+   "id": "1586041386044498011",
+   "game": "blind-but-dangerous",
+   "waktu": "2026-12-25T15:20:50.547Z",
+   "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1586041037455884339",
    "poin": [
     {
-     "no": "angka2.ket",
-     "bagian": "Mesin yang cocok untuk tiap mobil",
-     "teks": "Tabel resmi developer, 29 Oktober, ditambah mesin rotary dari update 7 Desember. Mobil yang rilis sesudahnya belum ada di tabel itu.",
+     "no": "angka1.ket",
+     "bagian": "Mode permainan",
+     "teks": "Dari update log resmi, 24 Oktober sampai 11 Desember. Mode dan map dipilih lewat voting sebelum ronde.",
      "jenis": "tambahan",
-     "kutipan": "Mizora MT7 (stock 1.3L Twin-Rotor): 1.6L Inline-4, 2.6L Inline-6, 5.7L V8",
-     "alasan": "Catatan belum punya baris MT7 di tabel mesin, sekarang ada: stock 1.3L Twin-Rotor bisa ganti ke 1.6L, 2.6L, dan 5.7L V8."
-    }
-   ]
-  },
-  {
-   "id": "1586035904382972035",
-   "game": "murderers-vs-sheriffs",
-   "waktu": "2026-12-25T15:00:26.727Z",
-   "url": "https://www.roblox.com/events/6934143280185737847",
-   "poin": [
-    {
-     "no": "angka8.3",
-     "bagian": "Jam limited stock keluar",
-     "teks": "Yang terakhir: Akhir November, senjata beranimasi pertama di gamenya.",
-     "jenis": "berubah",
-     "kutipan": "Celebrate the holidays with 5 exclusive limited stock weapons coming to Murderers vs Sheriffs this Christmas Eve and Christmas Day!",
-     "alasan": "Catatan bilang yang terakhir akhir November, tapi sekarang ada 5 senjata limited stock di Natal, 24 dan 25 Desember."
+     "kutipan": "NEW MODE : FREEZETAG",
+     "alasan": "Daftar mode di catatan belum memuat Freezetag, yang sekarang ditambah dengan syarat minimal 4 pemain dan 7 map."
     },
     {
-     "no": "angka8.2",
-     "bagian": "Jam limited stock keluar",
-     "teks": "Yang pernah ada: Juni, Juli, Agustus, September, Oktober, dan November 2026, masing-masing sekali. Set Valk di bulan Mei juga stoknya terbatas.",
+     "no": "angka2.ket",
+     "bagian": "Gadget untuk Hider",
+     "teks": "Harga saat pertama dijual, jadi bisa berbeda dengan Shop sekarang. Sebelum pertengahan November harganya ditulis dalam coins.",
      "jenis": "tambahan",
-     "kutipan": "Each weapon will release at a specific time with a limited amount of stock available.",
-     "alasan": "Daftar yang pernah ada berhenti di November, sekarang ada drop Desember 2026 yang belum tercatat."
+     "kutipan": "new christmas gadget : SNOWBALL (hiders, 5,000 tix)",
+     "alasan": "Daftar gadget Hider belum punya Snowball, Spinball, dan Engineer's Treasure, yang sekarang ada dengan harganya masing-masing."
+    },
+    {
+     "no": "angka6.ket",
+     "bagian": "Skin Limited",
+     "teks": "Setelah tanggalnya lewat, skin ini tidak dijual lagi. Developer berencana membuat sistem tukar antar pemain suatu saat nanti.",
+     "jenis": "tambahan",
+     "kutipan": "new LIMITED skin for the shotgun : redemption (70,000 tix)",
+     "alasan": "Daftar skin Limited belum memuat Redemption, Snowball Cannon, dan Candy Cane, yang sekarang dijual dengan harga tix masing-masing."
     }
    ]
   }
@@ -578,6 +570,9 @@
   "1586035931918523743": "23318e39b212",
   "1586034016388124714": "67d44fdb53ff",
   "1586035905591107456": "4a3903dae5ac",
-  "1586035904382972035": "2b863ab1abc2"
+  "1586035904382972035": "2b863ab1abc2",
+  "1586041386044498011": "3db7ea9fb857",
+  "1586049054255878155": "6a6209833af3",
+  "1586050917319437278": "d4a35f4ebee0"
  }
 }

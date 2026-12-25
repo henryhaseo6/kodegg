@@ -5605,3 +5605,41 @@ Versi 2026-12-25 15:02 UTC · berubah +6/−7 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem yang diumumkan; changelog dan ajakan join grup saja, jadi tidak ada entri kode.
 
+## 2026-12-25 16:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SANTA** · Eat 1 Million Cookies — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LEOPARD26** · Mount RNG — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Eat 1 Million Cookies · 9887 pemain · [deskripsi](https://www.roblox.com/games/128798909540153/)
+Versi 2026-12-25 16:02 UTC · berubah +7/−8 baris
+  + `🎁 Use code "SANTA" in the Shop for a GIFT!`
+  + `~ UPDATE 4 ~`
+  + `🎄 Christmas Events END January 2nd`
+  + `⭐ ADMIN HOURS: THREE 3x Admin Hours throughout Christmas Day!`
+  + `🎅 Santa is MISSING! Talk to the elves in spawn to find him!`
+  + `🌌 NEW Void Class, the best class yet!`
+  + `❓ CHAPTER 2 JANUARY 2nd, ARE YOU READY?!`
+  − `🎁 Use code "MERRYXMAS" in the Shop for a GIFT!`
+  − `~ UPDATE 3 ~`
+  − `⭐ ADMIN HOUR: Everything 3x, ONLY FOR AN HOUR.`
+  − `🎄 CHRISTMAS PART 2`
+  − `⚔️ NAUGHTY VS NICE EVENT`
+  − `❄️ SNOW PASS`
+  − `🎅 Santa's Coming December 25th...`
+  − `🔨 Tons of fixes!`
+Kode:
+- BARU · **SANTA** — hadiah: GIFT — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Mount RNG · 1561 pemain · [deskripsi](https://www.roblox.com/games/133341016381877/)
+Versi 2026-12-25 16:02 UTC · berubah +2/−2 baris
+  + `🐆 SECRET CODE: LEOPARD26`
+  + `🎄 UPDATE 60 IS LIVE! 🎄`
+  − `🎄 UPDATE 59 IS LIVE! 🎄`
+  − `📅 Version 58`
+Kode:
+- BARU · **LEOPARD26** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (1):** Jungle Life (berubah +4/−3 baris)
+

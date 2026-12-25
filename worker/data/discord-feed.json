@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:22:14.782Z",
+ "updatedAt": "2026-12-25T16:01:22.123Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586038247442612267",
+  "1584114733475438642": "1586049054255878155",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,27 +42,6 @@
   "1586003492919709857": "1586019191775830027"
  },
  "pesan": [
-  {
-   "id": "1583933636829384795",
-   "waktu": "2026-12-19T19:46:47.084000+00:00",
-   "jenis": "follow",
-   "game": "restaurant-tycoon-3",
-   "platform": "roblox",
-   "server": "Ultraw Games #updates",
-   "kandidat": []
-  },
-  {
-   "id": "1583936217597214841",
-   "waktu": "2026-12-19T19:57:02.387000+00:00",
-   "game": "petsim99",
-   "platform": "roblox",
-   "server": "BIG Games",
-   "url": "https://discord.com/channels/349051257702580224/371150675393904640/1583674969936892087",
-   "channelAsal": "BIG Games #📢｜game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "✨ **TITANIC ARCANE MIRACLE CAT!** 🎄 1 in ??,???,???,??? 🎁 🎅 Your luckiest Christmas yet? 🎲"
-  },
   {
    "id": "1583976808464916595",
    "waktu": "2026-12-19T22:38:20.004000+00:00",
@@ -15381,6 +15360,36 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "XMASUPDATE",
+   "ai": true
+  },
+  {
+   "id": "1586041386044498011",
+   "waktu": "2026-12-25T15:20:50.547Z",
+   "game": "blind-but-dangerous",
+   "platform": "roblox",
+   "server": "nexus",
+   "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1586041037455884339",
+   "channelAsal": "nexus #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "UPDATE LOG V9 | december 25th, 2026 ## NEW MODE : FREEZETAG the blind man can SEE (no blindfold) and only has his bat his bat doesn't kill : it freezes hiders in an ice cube touch a frozen hider to unfreeze them (wait 1s after they get frozen) everyone frozen at the same time = b",
+   "ai": true
+  },
+  {
+   "id": "1586049054255878155",
+   "waktu": "2026-12-25T15:51:55.412Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586048859266613359",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- cybernetics are now weak to swimming in water - buffed storm (added m1 dash, buffed beam/spear/stormquake, stronger against cybernetics and shields, fixed damage to v planes) - fixed switching melee weapons mid combo resetting the m1 chain - buffed sandevistan durability - buff",
    "ai": true
   }
  ]

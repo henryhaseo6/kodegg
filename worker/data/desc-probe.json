@@ -5740,6 +5740,12 @@
    "tulis": "CONTINUES",
    "pertama": 1797879958763,
    "terakhir": "2026-12-21"
+  },
+  "25th": {
+   "tulis": "25th",
+   "pertama": 1798214768620,
+   "terakhir": "2026-12-25",
+   "sudahPunya": true
   }
  },
  "bloxstrike": {
@@ -7760,7 +7766,7 @@
   "25th": {
    "tulis": "25th",
    "pertama": 1790384637141,
-   "terakhir": "2026-10-03"
+   "terakhir": "2026-12-25"
   },
   "thingamabob": {
    "tulis": "Thingamabob",
@@ -71105,6 +71111,11 @@
    "tulis": "counting",
    "pertama": 1791813910880,
    "terakhir": "2026-12-25"
+  },
+  "leopard26": {
+   "tulis": "LEOPARD26",
+   "pertama": 1798214768620,
+   "terakhir": "2026-12-25"
   }
  },
  "forgotten": {
@@ -88037,6 +88048,16 @@
   "collars": {
    "tulis": "collars",
    "pertama": 1797955487092,
+   "terakhir": "2026-12-25"
+  },
+  "orangutan": {
+   "tulis": "Orangutan",
+   "pertama": 1798214768620,
+   "terakhir": "2026-12-25"
+  },
+  "vines": {
+   "tulis": "vines",
+   "pertama": 1798214768620,
    "terakhir": "2026-12-25"
   }
  },
@@ -115031,6 +115052,11 @@
    "tulis": "milk",
    "pertama": 1797879958763,
    "terakhir": "2026-12-21"
+  },
+  "elves": {
+   "tulis": "elves",
+   "pertama": 1798214768620,
+   "terakhir": "2026-12-25"
   }
  },
  "pixel-zombie-arena": {

@@ -1,10 +1,161 @@
 {
  "v": 1,
  "game": {
+  "mobile:isekai": {
+   "nama": "Isekai: Slow Life",
+   "slug": "isekai-slow-life",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-25T16:08:21.440Z",
+   "kode": [
+    {
+     "code": "MERRYVILLAGE2026",
+     "reward": "Fairy Bottle x40, Focus Candy x100, Flower Necklace x10",
+     "endsAt": "2027-01-31T23:59:00.000Z",
+     "baru": true,
+     "s": "5753f8cb4a",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "memuplay"
+      ],
+      "hadiahSumber": "Fairy Bottle x40, Focus Candy x100, Flower Necklace x10",
+      "resmi": []
+     }
+    },
+    {
+     "code": "isekaitreat",
+     "reward": "Diamonds x300, Fairy Bottle x5",
+     "endsAt": "2027-01-31T23:59:00.000Z",
+     "s": "fd2454aec1",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "memuplay"
+      ],
+      "hadiahSumber": "Diamonds x300, Fairy Bottle x5",
+      "resmi": []
+     }
+    },
+    {
+     "code": "saitama",
+     "reward": "Crystals x300, Focus Candy x50",
+     "endsAt": "2026-12-31T23:59:00.000Z",
+     "s": "a359d718c6",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "memuplay"
+      ],
+      "hadiahSumber": "Crystals x300, Focus Candy x50",
+      "resmi": []
+     }
+    },
+    {
+     "code": "djdbzd",
+     "reward": "Crystals x200, Focus Candy x5",
+     "endsAt": "2027-01-01T23:59:00.000Z",
+     "s": "4656ee6d7d",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "memuplay"
+      ],
+      "hadiahSumber": "Crystals x200, Focus Candy x5",
+      "resmi": []
+     }
+    },
+    {
+     "code": "garou",
+     "reward": "Crystals x300, Flower Necklaces x10",
+     "endsAt": "2026-12-31T23:59:00.000Z",
+     "s": "4e8acb22ac",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "memuplay"
+      ],
+      "hadiahSumber": "Crystals x300, Flower Necklaces x10",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ISEKAIHARVEST",
+     "reward": "Crystals x1500, Fairy Bottles x10",
+     "endsAt": "2026-12-30T23:59:00.000Z",
+     "s": "55ded50be4",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "memuplay"
+      ],
+      "hadiahSumber": "Crystals x1500, Fairy Bottles x10",
+      "resmi": []
+     }
+    },
+    {
+     "code": "terribletornado",
+     "reward": "Crystals x300, Fairy Bottles x5",
+     "endsAt": "2026-12-31T23:59:00.000Z",
+     "s": "8147a0ad2c",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "memuplay"
+      ],
+      "hadiahSumber": "Crystals x300, Fairy Bottles x5",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYVILLAGE2026",
+     "game": "isekai",
+     "gameName": "Isekai: Slow Life",
+     "reward": "Fairy Bottle x40, Focus Candy x100, Flower Necklace x10",
+     "endsAt": "2027-01-31T23:59:00.000Z"
+    }
+   ]
+  },
+  "roblox:eat-1-million-cookies": {
+   "nama": "Eat 1 Million Cookies",
+   "slug": "eat-1-million-cookies",
+   "pemain": 9887,
+   "jenis": "baru",
+   "sejak": "2026-12-25T16:08:21.440Z",
+   "kode": [
+    {
+     "code": "SANTA",
+     "reward": "GIFT",
+     "baru": true,
+     "resmi": true,
+     "s": "990a3bd5be",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🍪 Welcome to Eat 1 Million Cookies! \n\n🎁 Use code \"SANTA\" in the Shop for a GIFT!\n\n~ UPDATE 4 ~\n🎄 Christmas Events END January 2nd\n⭐ ADMIN HOURS: THREE 3x Admin Hours throughout Christmas Day!\n🎅 Santa is MISSING! Talk to the elves in spawn to find him!\n🌌 NEW Void Class, the best class yet!\n❓ CHAPTER 2 JANUARY 2n…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SANTA",
+     "reward": "GIFT",
+     "firstSeenAt": "2026-12-25T16:02:02.933Z",
+     "resmi": true,
+     "date": "2026-12-25T16:02:02.933Z"
+    }
+   ]
+  },
   "roblox:blind-but-dangerous": {
    "nama": "Blind But Dangerous",
    "slug": "blind-but-dangerous",
-   "pemain": 2808,
+   "pemain": 2791,
    "jenis": "baru",
    "sejak": "2026-12-25T15:34:41.718Z",
    "kode": [
@@ -88,10 +239,78 @@
     }
    ]
   },
+  "roblox:mount-rng": {
+   "nama": "Mount RNG",
+   "slug": "mount-rng",
+   "pemain": 1561,
+   "jenis": "baru",
+   "sejak": "2026-12-25T16:08:21.440Z",
+   "kode": [
+    {
+     "code": "LEOPARD26",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d6190cc5df",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🐲 MOUNT RNG 🐲\nRoll for 600+ unique mounts, explore wild islands, and battle fierce beasts!\n\n🐆 SECRET CODE: LEOPARD26 \n\n🎄 UPDATE 60 IS LIVE! 🎄\nNew content drops EVERY 2 WEEKS, so there's always something fresh to roll for!\n\n🎲 HOW TO PLAY 🎲\n- Roll for mounts, from common steeds to ultra-rare legends\n- Move across islands and discover new areas\n- Fight enemies and prove yo…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ICECOLD2026",
+     "reward": null,
+     "s": "bba928f90d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMAS2026",
+     "reward": null,
+     "s": "e882b134ec",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "RICCY",
+     "reward": "Rice Shower Anime",
+     "s": "1cac4eb63f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Rice Shower Anime",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "LEOPARD26",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T16:02:02.933Z",
+     "resmi": true,
+     "date": "2026-12-25T16:02:02.933Z"
+    }
+   ]
+  },
   "roblox:demon-soul-simulator": {
    "nama": "Demon Soul Simulator",
    "slug": "demon-soul-simulator",
-   "pemain": 1057,
+   "pemain": 993,
    "jenis": "baru",
    "sejak": "2026-12-25T15:34:41.718Z",
    "kode": [
