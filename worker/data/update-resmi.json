@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:31:59.380Z",
+ "updatedAt": "2026-12-25T00:43:42.854Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1144,6 +1144,20 @@
    }
   ],
   "blockspin": [
+   {
+    "id": "1585816901261795615",
+    "waktu": "2026-12-25T00:30:12.314Z",
+    "url": "https://www.roblox.com/events/6611063991842243343",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Day Update: Booster job dan uang semua job naik 20%",
+     "en": "Christmas Day Update: Booster job and 20% more money from all jobs"
+    },
+    "isi": {
+     "id": "Di Booster job, pemain bisa boost mobil lalu menjualnya di garage untuk mendapat uang. Ada juga Car crate berisi Vintage cars (pakai Robux), Livery crate berisi skin mobil, P90 di crate, serta DOUBLE XP AND MONEY untuk Fishing.",
+     "en": "In the Booster job, players boost cars and sell them at the garages for cash. There is also a Car crate with Vintage cars (for Robux), a Livery crate with car skins, the P90 in crates, and DOUBLE XP AND MONEY for Fishing."
+    }
+   },
    {
     "id": "1583219777848897004",
     "waktu": "2026-12-17T20:30:09.840Z",
@@ -7936,7 +7950,6 @@
   "1582789496897257111": "26171945a9ce",
   "1583574822897526680": "cb948cfe5997",
   "1583891904553193175": "ba77abcac098",
-  "1582547844311687433": "befa7e349a23",
   "1583884195770833190": "9c765ca2ff10",
   "1583891664077360641": "0490b6b0d739",
   "1583891664077029194": "dd6377716e3a",
@@ -8071,7 +8084,6 @@
   "1583861465088399725": "6516a19b1bdb",
   "1583952166912908373": "f2eee4f91efc",
   "1583594946429964582": "dafaee2d2168",
-  "1582555438514334844": "3eee54e0689d",
   "1583574636196240681": "049a0adc9cd5",
   "1583574632975265280": "8818c2cf4d42",
   "1583876747852526783": "6ec35bb42247",
@@ -8862,7 +8874,8 @@
   "1585809319876738115": "5129fdd922db",
   "1585809299866370332": "dbd685a2c946",
   "1585813190015455273": "b80def338ce2",
-  "1585815568869494809": "e4d15ccce77f"
+  "1585815568869494809": "e4d15ccce77f",
+  "1585816901261795615": "4de4f034ee44"
  },
  "ditahan": []
 }
