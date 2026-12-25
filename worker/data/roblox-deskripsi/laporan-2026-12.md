@@ -5256,3 +5256,25 @@ Kode:
 - BARU · **5KLIKES** — hadiah: 1,500 coins + 2 free pack — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - BARU · **MERRYCHRISTMAS** — hadiah: 3,500 coins + 5 free pack — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-25 03:33 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **150K** · Corsa Legends — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Climb Waterslide and Slide · 128 pemain · [deskripsi](https://www.roblox.com/games/139617346573330/)
+Versi 2026-12-25 03:22 UTC · berubah +1/−1 baris
+  + `WORLD 13 IS HERE`
+  − `WORLD 6 IS HERE`
+Kode:
+- **CCU MONEY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: CCU MONEY disalin apa adanya sebagai satu kode karena ditulis dengan spasi setelah label Code. Hadiah tidak disebutkan.
+
+### Corsa Legends · 947 pemain · [deskripsi](https://www.roblox.com/games/122720857080780/)
+Versi 2026-12-25 03:22 UTC · berubah +1/−1 baris
+  + `✨Thank you for 150,000 likes! Code "150K". New code at 160,000 likes.`
+  − `✨Thank you for 140,000 likes! Code "140K". New code at 150,000 likes.`
+Kode:
+- BARU · **150K** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 150K diambil sebagai kode karena ditulis sebagai Code "150K" untuk target 150.000 likes yang sudah tercapai. Target 160,000 likes tidak diambil sebagai kode, dan hadiah tidak disebutkan.
+

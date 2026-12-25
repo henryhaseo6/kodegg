@@ -1,33 +1,8 @@
 {
- "updatedAt": "2026-12-25T03:13:13.722Z",
+ "updatedAt": "2026-12-25T03:33:38.700Z",
  "v": 1,
  "versi": 1,
- "temuan": [
-  {
-   "id": "1585854180709371989",
-   "game": "shinobi-origins",
-   "waktu": "2026-12-24T23:07:12.578Z",
-   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585796014734843965",
-   "poin": [
-    {
-     "no": "angka1.3",
-     "bagian": "Semua Bloodline dan rarity-nya",
-     "teks": "Epic: Byakugen. Gentle Palm menguras Chakra musuh.",
-     "jenis": "tambahan",
-     "kutipan": "NEW BLOODLINE: SNOW ・ EPIC",
-     "alasan": "Catatan Epic cuma berisi Byakugen, sekarang ada Snow juga di rarity Epic dengan peluang 2% di spin Bloodline."
-    },
-    {
-     "no": "angka4.ket",
-     "bagian": "Semua boss dan drop-nya",
-     "teks": "Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.",
-     "jenis": "tambahan",
-     "kutipan": "Santa *(lv 200-240 mission)*: exploding presents and giant candy canes",
-     "alasan": "Daftar boss di catatan belum ada Santa, Ice King, atau Raza, padahal sekarang ketiganya sudah muncul di pengumuman."
-    }
-   ]
-  }
- ],
+ "temuan": [],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -417,6 +392,12 @@
   "1585853841176264735": "6f6ae4eb58b1",
   "1585854180709371989": "eb38ea15b2d4",
   "1585853927407222939": "0edb1fa1b978",
-  "1585854055303872596": "17537f2531c1"
+  "1585854055303872596": "17537f2531c1",
+  "1585855916551708793": "4b80c3884d88",
+  "1585857790176534529": "5f0b53a611e3",
+  "1585856891689504768": "324078bfa37d",
+  "1585860047764848965": "a0021e6d0d78",
+  "1585855493404885093": "9dc9349392c1",
+  "1585855568717807658": "b205075c493c"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:31:54.507Z",
+ "updatedAt": "2026-12-25T03:33:38.695Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7669,6 +7669,21 @@
   ],
   "wanted": [
    {
+    "id": "1585862239280295327",
+    "waktu": "2026-12-25T03:30:21.740Z",
+    "url": "https://www.roblox.com/events/3296923932952756824",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Santa's Blessing: Lucky spawns dan rare vaults ditingkatkan",
+     "en": "Santa's Blessing: more Lucky spawns and rare vaults"
+    },
+    "isi": {
+     "id": "Selama Santa's Blessing, kemunculan Lucky spawns dan rare vaults ditingkatkan sampai masa Christmas berakhir.",
+     "en": "During Santa's Blessing, Lucky spawns and rare vaults are increased until Christmas ends."
+    }
+   },
+   {
     "id": "1583907014361417745",
     "waktu": "2026-12-19T18:00:59.793Z",
     "url": "https://www.roblox.com/events/7804819026405884567",
@@ -9196,7 +9211,8 @@
   "1585860047764848965": "a0021e6d0d78",
   "1585861313052151948": "b9abf3fb4dc9",
   "1585860792870379593": "ad9675486600",
-  "1585860884784353281": "48fb721c6b94"
+  "1585860884784353281": "48fb721c6b94",
+  "1585862239280295327": "d4306985d21e"
  },
  "ditahan": []
 }
