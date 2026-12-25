@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:32:31.628Z",
+ "updatedAt": "2026-12-25T04:52:47.096Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -23,7 +23,7 @@
  "lastIds": {
   "1582806347139907654": "1585569841538932872",
   "1582830229150499087": "1585830148438098071",
-  "1583047144301006979": "1585861782788898829",
+  "1583047144301006979": "1585881795948322913",
   "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585854641218781188",
   "1583100724567609525": "1584285119391338707",
@@ -40,18 +40,6 @@
   "1585708586577952921": "1585733052099723357"
  },
  "pesan": [
-  {
-   "id": "1583340360162082908",
-   "waktu": "2026-12-18T04:29:18.904000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1523720406882844672/1583311858008330291",
-   "channelAsal": "Wuthering Waves Official #pt-twitter",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Olá Rovers! **WW_BR_Official_** acabou de publicar um novo Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_BR_Official_/status/2133744061005869413> A Nova Federação Chama Ⅳ \"Temos o mesmo objetivo, então vamos seguir lado a lado por enquanto.\" Wuthering Waves: E"
-  },
   {
    "id": "1583340360309018687",
    "waktu": "2026-12-18T04:29:18.939000+00:00",
@@ -14874,6 +14862,22 @@
    "kandidat": [],
    "cuplikan": "## 📢 NOBLE CARS ARE LEAVING DRIVING EMPIRE'S DEALERSHIP Hello everyone, starting **January 1, 2027**, Noble cars will no longer be available to purchase. **If you already own one, or purchase one before January 1, don't worry!** Your Noble cars will stay in your inventory. If yo",
    "ai": true
+  },
+  {
+   "id": "1585881795948322913",
+   "waktu": "2026-12-25T04:48:04.413000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585871760723677215",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1583047144301006979",
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136310972088308096 Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement Dear Proxies, The Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program will begin on December 30 at 19:30 (UTC+8)! Dawn breaks over Roscaelife",
+   "ai": true,
+   "gambarSejak": "2026-12-25T04:52:47.059Z"
   }
  ]
 }
