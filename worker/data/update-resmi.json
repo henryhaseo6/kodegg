@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:41:50.374Z",
+ "updatedAt": "2026-12-25T16:52:09.347Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7680,36 +7680,36 @@
    {
     "id": "1586049054255878155",
     "waktu": "2026-12-25T15:51:55.412Z",
-    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586048859266613359",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586059331072163871",
     "jenis": "update",
     "judul": {
      "id": "Storm diperkuat, cybernetics lemah di air",
      "en": "Storm buffed, cybernetics weak to water"
     },
     "isi": {
-     "id": "Storm mendapat m1 dash dan lebih kuat melawan cybernetics dan shield, sedangkan cybernetics sekarang lemah terhadap air. Banyak perbaikan bug dan pengaturan baru juga masuk.",
-     "en": "Storm gets an m1 dash and is stronger against cybernetics and shields, while cybernetics are now weak to swimming in water. Many bug fixes and new settings are included too."
+     "id": "Storm mendapat m1 dash dan lebih kuat melawan cybernetics dan shield. Damage dari air ke cybernetics dikurangi banyak, dan shield cybernetic di-unnerf.",
+     "en": "Storm gets an m1 dash and is stronger against cybernetics and shields. Water damage to cybernetics was nerfed hard, and the shield cybernetic was unnerfed."
     },
     "rincian": {
      "id": [
       "Storm: ditambah m1 dash, beam, spear, dan stormquake diperkuat, lebih kuat melawan cybernetics dan shield, dan damage ke v planes diperbaiki",
-      "Cybernetics: sekarang lemah terhadap berenang di air, dan durability sandevistan diperkuat",
+      "Air: cybernetics lemah terhadap berenang di air, tapi damage-nya di-nerf: harus di air lebih dari 30 detik dan damage total jauh lebih kecil",
+      "Cybernetics: durability sandevistan diperkuat, dan shield cybernetic di-unnerf",
       "Patriot dan gorilla arms: damage laser eyes ke helikopter naik, dan gorilla arms bisa melepaskan diri dari neck grab Patriot",
       "Gerakan: biaya stamina lompat biasa diturunkan",
       "Settings: toggle untuk mematikan sandevistan replay dan melewati starter kit saat spawn",
       "Senjata: senjata kosong otomatis reload saat dikeluarkan, dan menu kustomisasi gunsmith dipindah ke bawah agar tidak tertutup chat",
-      "Tampilan dan kontrol: Santa dan sleigh-nya terlihat menembus dinding di x-ray dan thermal, cooldown heavy attack dan flight terlihat, dan ada center aim dot di mobile dan console",
-      "Perbaikan: pergantian melee weapon saat combo tidak lagi mereset m1 chain, friendly fire crew sekarang butuh kedua pemain menyalakannya, outfit Supe Slayer dipakai bersama di semua slot karakter, dan banyak bug lain"
+      "Tampilan dan perbaikan: Santa dan sleigh-nya terlihat di x-ray dan thermal, ada center aim dot di mobile dan console, pergantian melee weapon saat combo tidak lagi mereset m1 chain, dan banyak bug lain"
      ],
      "en": [
-      "Storm: added m1 dash, buffed beam, spear and stormquake, stronger against cybernetics and shields, and fixed damage to v planes",
-      "Cybernetics: now weak to swimming in water, and sandevistan durability was buffed",
-      "Patriot and gorilla arms: laser eyes do more damage on helicopters, and gorilla arms can break out of Patriot's neck grab",
-      "Movement: stamina cost on normal jumps was lowered",
-      "Settings: toggles to disable sandevistan replays and skip starter kit on spawn",
-      "Guns: empty guns auto reload when pulled out, and the gunsmith customization menu was moved down so chat doesn't cover it",
-      "Display and controls: Santa and his sleigh show through walls in x-ray and thermal, heavy attack and flight cooldowns are visible, and mobile and console get a center aim dot",
-      "Fixes: switching melee weapons mid combo no longer resets the m1 chain, crew friendly fire now needs both players to have it on, the Supe Slayer outfit is shared across all character slots, and many other bugs"
+      "Storm: added an m1 dash, buffed beam, spear and stormquake, stronger against cybernetics and shields, and fixed damage to v planes",
+      "Water: cybernetics are weak to swimming in water, but it was nerfed: you must be in water for more than 30 seconds and take a lot less damage overall",
+      "Cybernetics: sandevistan durability buffed, and the shield cybernetic was unnerfed",
+      "Patriot and gorilla arms: laser eyes deal more damage to helicopters, and gorilla arms can break free from Patriot's neck grab",
+      "Movement: the stamina cost of a normal jump was lowered",
+      "Settings: toggles to turn off the sandevistan replay and skip the starter kit on spawn",
+      "Guns: empty guns auto reload when pulled out, and the gunsmith customization menu moved down so chat doesn't cover it",
+      "Visuals and fixes: Santa and his sleigh show through walls in x-ray and thermal, a center aim dot on mobile and console, switching melee weapons mid combo no longer resets the m1 chain, and many other bugs"
      ]
     }
    },
@@ -8711,6 +8711,37 @@
    }
   ],
   "volleyballlegends": [
+   {
+    "id": "1586061438575972374",
+    "waktu": "2026-12-25T16:19:46.990Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586055870372905163",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "AKARI + JINKO Returns",
+     "en": "AKARI + JINKO Returns"
+    },
+    "isi": {
+     "id": "AKARI dan JINKO kembali sampai 26 Desember 2026 pukul 16:30 UTC, dan Santa serta elf bisa muncul di akhir match Ranked dan Ice Fishing.",
+     "en": "AKARI and JINKO are back until 26 December 2026 16:30 UTC, and Santa and the elves can show up at the end of Ranked and Ice Fishing matches."
+    },
+    "rincian": {
+     "id": [
+      "AKARI dan JINKO: kembali selama 24 jam, sampai 26 Desember 2026 pukul 16:30 UTC",
+      "SANTA & THE ELVES IN RANKED: di akhir match Ranked atau Ice Fishing ada peluang kecil Santa atau elf datang membawa hadiah untuk SEMUA pemain di match itu",
+      "Hadiah Santa: 100 LUCKY STYLE SPINS dan sebuah keepsake",
+      "Hadiah elf: sampai 5 Lucky Style Spins",
+      "Quest XMAS PRESENT #1: main 60 menit (AFK termasuk) untuk mendapat 15 Lucky Style Spins, selain 5 Lucky Style Spins gratis"
+     ],
+     "en": [
+      "AKARI and JINKO: back for 24 hours only, until 26 December 2026 16:30 UTC",
+      "SANTA & THE ELVES IN RANKED: at the end of a Ranked or Ice Fishing match there is a small chance Santa or the elves show up with gifts for EVERY player in the match",
+      "Santa's gift: 100 LUCKY STYLE SPINS plus a keepsake",
+      "Elves' gift: up to 5 Lucky Style Spins",
+      "XMAS PRESENT #1 quest: play for 60 mins (AFK included) to get 15 Lucky Style Spins, on top of 5 free Lucky Style Spins"
+     ]
+    }
+   },
    {
     "id": "1586008271637184543",
     "waktu": "2026-12-25T13:05:14.702Z",
@@ -10575,7 +10606,14 @@
   "1586060970810155062": "dedd99d25507",
   "1586061007636275352": "42dd84da55c3",
   "1586061051621806132": "7726cf6984cd",
-  "1586061179447681188": "ff9c9e77864e"
+  "1586061179447681188": "ff9c9e77864e",
+  "1586062720975773807": "5f032b60092d",
+  "1586061438575972374": "3284f7237e51",
+  "1586061335735828521": "f958bfbda979",
+  "1586061370305282119": "0075f5022dc1",
+  "1586062788910907475": "7b25e5ac7dc0",
+  "1586061748073660459": "333e3b09da2f",
+  "1586061806391132285": "b2925b70b79a"
  },
  "ditahan": []
 }
