@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:22:01.667Z",
+ "updatedAt": "2026-12-25T00:31:59.380Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7117,6 +7117,35 @@
   ],
   "trench-decay": [
    {
+    "id": "1585815568869494809",
+    "waktu": "2026-12-25T00:23:42.124Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585815264685989929",
+    "jenis": "event",
+    "kode": [
+     "MERRYCHRISTMAS"
+    ],
+    "judul": {
+     "id": "Hadiah Natal gratis 24 jam",
+     "en": "Free Christmas gifts for 24 hours"
+    },
+    "isi": {
+     "id": "Selama 24 jam, semua gift dan pintu advent calendar yang tersisa bisa dibuka gratis tanpa batas, dan ada kode untuk medals dan snowflakes.",
+     "en": "For 24 hours, all remaining gifts and advent calendar doors can be opened for free with no limitations, and a code gives medals and snowflakes."
+    },
+    "rincian": {
+     "id": [
+      "Gift: semua gift yang tersisa gratis dibuka, tanpa batas",
+      "Advent calendar: semua pintu yang tersisa gratis dibuka, tanpa batas",
+      "Kode: dapat 2500 medals dan 1000 snowflakes"
+     ],
+     "en": [
+      "Gifts: all remaining gifts are free to open, with no limitations",
+      "Advent calendar: all remaining doors are free to open, with no limitations",
+      "Code: gives 2500 medals and 1000 snowflakes"
+     ]
+    }
+   },
+   {
     "id": "1585464279006576644",
     "waktu": "2026-12-24T01:08:38.344Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585464185586843712",
@@ -8832,7 +8861,8 @@
   "1585809299866286184": "3367a481bcbc",
   "1585809319876738115": "5129fdd922db",
   "1585809299866370332": "dbd685a2c946",
-  "1585813190015455273": "b80def338ce2"
+  "1585813190015455273": "b80def338ce2",
+  "1585815568869494809": "e4d15ccce77f"
  },
  "ditahan": []
 }
