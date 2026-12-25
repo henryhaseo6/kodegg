@@ -53,7 +53,7 @@ const baca = async (p, awal) => {
 };
 
 /** game → Map(kode huruf kecil → "aktif" | "arsip") dari data mobile & Roblox. */
-export async function kodeKita() {
+export async function kodeKita(data = DATA) {
   const peta = new Map();
   peta.arsipPada = new Map(); // "game:kode" → ms masuk arsip (kode yang diumumkan lagi sesudahnya, lihat kodeNyasar)
   const catat = (c, status) => {
@@ -64,14 +64,16 @@ export async function kodeKita() {
     if (status === "arsip") peta.arsipPada.set(`${c.game}:${k}`, Date.parse(c.expiredAt ?? "") || 0);
     peta.set(c.game, m);
   };
-  const mobile = await baca(resolve(DATA, "codes.json"), { active: [], archive: [] });
+  const mobile = await baca(resolve(data, "codes.json"), { active: [], archive: [] });
   for (const c of mobile.active ?? []) catat(c, "aktif");
   for (const c of mobile.archive ?? []) catat(c, "arsip");
   peta.nama = petaNama(); // nama game di kotak-masuk
   try {
-    const rb = bacaRoblox(DATA);
+    const rb = bacaRoblox(data);
     peta.nama = petaNama(rb.games ?? {});
-    for (const c of rb.active ?? []) catat(c, "aktif");
+    // Kode yang baru dicatat situs editorial (CEK DULU, kode-editorial.mjs) belum dianggap dikenal: pengumuman
+    // developernya tetap berita baru, supaya situs langsung dideploy dan labelnya hilang.
+    for (const c of rb.active ?? []) if (!c.editorial) catat(c, "aktif");
     for (const c of rb.archive ?? []) catat(c, "arsip");
     // Place ID tiap game Roblox — penanda pengumuman yang menautkan game LAIN.
     peta.tempat = new Map(Object.entries(rb.games ?? {}).map(([id, g]) => [id, new Set([g.rootPlaceId, g.placeId].filter(Boolean).map(String))]));

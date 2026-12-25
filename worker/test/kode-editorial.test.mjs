@@ -62,9 +62,42 @@ test("game tanpa RoCodes/Den: Beebom saja cukup, tapi yang tak dicatatnya atau d
   assert.deepEqual(calonEditorial([situs("lain", ["A111"]), situs("lain2", ["A111"])], [], { utama: "Beebom" }), [], "tanpa artikel Beebom tak ada bukti gamenya sama");
 });
 
+test("tanda NEW: hanya dipercaya di artikel yang diperbarui ≤7 hari", () => {
+  const h = (tgl) => `<script>{"dateModified":"${tgl}"}</script>${beebom([["XMAS2026", "5 Gems"]]).replace("</ul>\n  <h3>", "<li><strong>LAMA1</strong>: 3 Gems</li></ul>\n  <h3>")}`;
+  const now = Date.parse("2026-12-25T12:00:00Z"), tanda = (x) => bacaKetat(x, now).aktif.map((c) => [c.code, c.baru]);
+  assert.deepEqual(tanda(h("2026-12-24T03:00:00+05:30")), [["XMAS2026", true], ["LAMA1", undefined]]);
+  assert.deepEqual(tanda(h("2026-12-17T00:00:00Z")), [["XMAS2026", undefined], ["LAMA1", undefined]], "artikelnya sudah lama tak disentuh");
+  assert.deepEqual(tanda(beebom([["XMAS2026", "5 Gems"]])), [["XMAS2026", undefined]], "tanggalnya tak terbaca");
+  assert.deepEqual(bacaKetat(h("2026-12-24T00:00:00Z"), now).aktif[0].reward, "5 Gems", "tandanya tak ikut jadi hadiah");
+});
+
+test("satu situs saja: cukup untuk kode bertanda NEW di Beebom pada game yang terbukti sama", () => {
+  const satu = (name, aktif, mati = []) => ({ ...situs(name, ["KENAL1", "KENAL2"], mati), aktif: [...situs(name, ["KENAL1", "KENAL2"]).aktif, ...aktif] });
+  const baru = (code) => ({ code, reward: null, baru: true }), kenal = ["KENAL1", "KENAL2"];
+  const ambil = (s, k = kenal) => calonEditorial(s, k).map((c) => c.code);
+  assert.deepEqual(ambil([satu("Beebom", [baru("XMAS2026"), { code: "TANPATANDA", reward: null }])]), ["XMAS2026"]);
+  assert.deepEqual(calonEditorial([satu("Beebom", [baru("XMAS2026")])], kenal)[0].sources, ["Beebom"]);
+  assert.deepEqual(ambil([satu("Techwiser", [baru("XMAS2026")])]), [], "tanda NEW situs lain belum pernah diukur");
+  assert.deepEqual(ambil([satu("Beebom", [baru("XMAS2026")]), situs("Techwiser", [], ["xmas2026"])]), [], "dibantah satu situs");
+  assert.deepEqual(ambil([satu("Beebom", ["new", "Codes", "SHOP", "redeem"].map(baru))]), [], "kata halaman bukan kode");
+  assert.deepEqual(ambil([satu("Beebom", [baru("XMAS2026")])], ["LAIN1", "LAIN2"]), [], "game lain bernama sama");
+  assert.deepEqual(ambil([satu("Beebom", [baru("XMAS2026")])], ["KENAL1"]), [], "satu kode yang sama belum membuktikan gamenya");
+  assert.deepEqual(ambil([satu("Beebom", [baru("XMAS2026")])], []), [], "game tanpa kode yang kita kenal");
+});
+
 test("kode yang juga ditulis developer: tanpa CEK DULU", () => {
   const [a, b] = kodeEditorialAktif({ calon: [{ code: "PRESENT", sources: ["Beebom"] }, { code: "WINTER1", sources: ["Beebom"] }], resmi: ["present"] });
   assert.deepEqual([a.check, a.resmi, b.check, b.resmi], [undefined, true, true, undefined]);
+});
+
+test("kode situs editorial belum dianggap dikenal: pengumuman resminya tetap memicu deploy cepat", async (t) => {
+  const { kodeKita, kodeResmiBaru } = await import("../baca-discord.mjs");
+  const dir = mkdtempSync(join(tmpdir(), "kodegg-kenal-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  writeFileSync(join(dir, "roblox-codes.json"), JSON.stringify({ games: { g: { name: "G" } }, active: [{ game: "g", code: "XMAS2026", editorial: true, check: true, sources: ["Beebom"] }, { game: "g", code: "LAMA1", sources: ["RoCodes.gg"] }], archive: [] }));
+  const kita = await kodeKita(dir);
+  assert.deepEqual([...kita.get("g").keys()], ["lama1"]);
+  assert.deepEqual(kodeResmiBaru([{ game: "g", kode: [{ code: "XMAS2026" }, { code: "LAMA1" }] }], kita), ["g:XMAS2026"]);
 });
 
 test("langkah redeem diambil dari bagiannya saja", () => {
@@ -175,8 +208,8 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
     "https://beebom.com/salah-orang-codes/": beebom([["SALAH1", "x"]]),
     "https://rocodes.gg/sitemap-codes.xml": "<url><loc>https://rocodes.gg/codes/contoh</loc><lastmod>2026-12-01</lastmod></url>",
     "https://rocodes.gg/codes/contoh": rocodes("Contoh", 77, 7, [["LAMA1", null], ["LAMA2", null]]),
-    "https://beebom.com/contoh-codes/": beebom([["LAMA1", "3 Gems, 5x Luck"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["SATUSITUS", "x"], ["RAGU1", "x"]]),
-    "https://techwiser.com/roblox-contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"]], ["RAGU1"]),
+    "https://beebom.com/contoh-codes/": `<script>{"dateModified":"${new Date(T0 - HARI).toISOString()}"}</script>${beebom([["LAMA1", "3 Gems, 5x Luck"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["SATUSITUS", "x"], ["RAGU1", "x"], ["Shop", "x"]])}`,
+    "https://techwiser.com/roblox-contoh-codes/": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["DUASITUS", "Gems"], ["CUMATECHWISER", "x"]], ["RAGU1"]),
     "https://www.pockettactics.com/contoh/codes": beebom([["LAMA1", "x"], ["LAMA2", "x"], ["RAGU1", "x"]]),
   };
   // Discord resmi: masa berlaku yang sudah lewat menang atas Beebom; yang masih berlaku menguatkannya.
@@ -204,8 +237,9 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   assert.deepEqual(r.mati.filter((m) => m.game === ID), [], "belum terbit bukan slug mati");
   // Deskripsi calon yang menyebut kode antre dibaca AI; yang tidak, tidak.
   assert.deepEqual([!!r.desk["build-an-army"], !!r.desk["salah-orang"], !!r.desk.sepi], [true, false, false]);
-  // Aturan 2 situs untuk game biasa: yang mengenal gamenya, tanpa bantahan situs mana pun.
-  assert.deepEqual(Object.keys(r.contoh), ["LAMA1", "LAMA2", "DUASITUS"]);
+  // Game biasa: 2 situs, atau bertanda NEW di Beebom; tanpa bantahan situs mana pun.
+  assert.deepEqual(Object.keys(r.contoh), ["LAMA1", "LAMA2", "DUASITUS", "SATUSITUS"]);
+  assert.deepEqual([r.contoh.SATUSITUS.check, r.contoh.SATUSITUS.bulk, r.contoh.SATUSITUS.verified, r.contoh.SATUSITUS.sources], [true, true, false, ["Beebom"]]);
   assert.deepEqual([r.contoh.DUASITUS.check, r.contoh.DUASITUS.editorial, r.contoh.LAMA1.check], [true, true, undefined]);
   // Hadiah yang tak dirinci RoCodes diisi dari artikel yang sudah dibaca; yang artikelnya pun tak merinci tetap kosong.
   assert.deepEqual([r.contoh.LAMA1.reward, r.contoh.LAMA2.reward ?? null], ["3 Gems, 5x Luck", null]);
@@ -246,4 +280,5 @@ test("bot: game ramai tanpa RoCodes/Den masuk sendiri, disaring, diambil alih Ro
   r = await jalan(13 * HARI);
   assert.equal(r.aktif.SHINOBI, undefined);
   assert.deepEqual(Object.keys(r.army), ["PRESENT"]);
+  assert.deepEqual(Object.keys(r.contoh), ["LAMA1", "LAMA2"], "kode satu situs di game biasa ikut diarsipkan, walau halamannya masih memajangnya");
 });
