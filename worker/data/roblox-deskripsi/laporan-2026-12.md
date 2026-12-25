@@ -5849,3 +5849,39 @@ Versi 2026-12-25 21:01 UTC · game baru dipantau / potret pertama
 Kode:
 - BARU · **CHRISTMAS** — hadiah: 10,000 coins + 2x luck for 30 minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-25 22:07 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 4 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **HOHOHO** · Snatch a Seed — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SANTA** · Snatch a Seed — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NORTHPOLE** · Zombie Air Force — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SAVECHRISTMAS** · Zombie Air Force — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Greenville · 18014 pemain · [deskripsi](https://www.roblox.com/games/891852901/)
+Versi 2026-12-25 22:02 UTC · berubah +2/−2 baris
+  + `🎄 CHECK OUT THE PORTAL AT SPAWN TO TRAVEL TO THE NORTH POLE AND HELP SANTA!`
+  + `🔥 Added the 2025 Pagani Utopia Roadster! This vehicle has over 300 parts of customization!`
+  − `‼️We are introducing NEW Volkswagen cars DAILY as part of our Christmas advent calendar!`
+  − `🔢 Added the ability to buy multiple of the same vehicle & trim!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diketik; hanya ajakan ke portal dan changelog.
+
+### Snatch a Seed · 98 pemain · [deskripsi](https://www.roblox.com/games/121180020176396/)
+Versi 2026-12-25 22:02 UTC · berubah +1/−1 baris
+  + `🏷️ Codes: HOHOHO, SANTA`
+  − `🏷️ Codes: SMUGGLER, CONTRABAND`
+Kode:
+- BARU · **HOHOHO** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SANTA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode disebut setelah label Codes tanpa hadiah yang dinyatakan.
+
+### Zombie Air Force · 332 pemain · [deskripsi](https://www.roblox.com/games/73810139314608/)
+Versi 2026-12-25 22:02 UTC · berubah +1/−1 baris
+  + `Use codes "NORTHPOLE" and "SAVECHRISTMAS" without quotes in the store for free gifts!`
+  − `Use codes "TORNCITY" and "HARRIER" without quotes in the store for free gifts!`
+Kode:
+- BARU · **NORTHPOLE** — hadiah: free gifts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SAVECHRISTMAS** — hadiah: free gifts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah 'free gifts' diambil dari kalimat yang menyebut hadiah untuk kedua kode.
+

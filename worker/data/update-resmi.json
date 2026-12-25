@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T21:13:35.533Z",
+ "updatedAt": "2026-12-25T22:07:27.003Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2653,6 +2653,22 @@
     "isi": {
      "id": "Event CHRISTMAS WORLD menghadirkan banyak Fish Rods baru dan hal lainnya.",
      "en": "The CHRISTMAS WORLD event brings many new Fish Rods and more."
+    }
+   }
+  ],
+  "demon-soul-simulator": [
+   {
+    "id": "1586035897596774154",
+    "waktu": "2026-12-25T15:00:25.109Z",
+    "url": "https://www.roblox.com/events/8755393903842165296",
+    "jenis": "update",
+    "judul": {
+     "id": "New Episode menghadirkan Dungeon Mode",
+     "en": "New Episode brings Dungeon Mode"
+    },
+    "isi": {
+     "id": "Konten barunya mencakup menjelajah berbagai map, menyelamatkan swordsmen yang terjebak, membasmi demon sebanyak mungkin, dan mengumpulkan ore untuk membuka karakter baru.",
+     "en": "New content includes traveling between different maps, rescuing trapped swordsmen, slaying as many demons as possible, and collecting ores to unlock new characters."
     }
    }
   ],
@@ -9311,6 +9327,21 @@
   ],
   "world-zero": [
    {
+    "id": "1586141488742830066",
+    "waktu": "2026-12-25T22:00:00.000Z",
+    "url": "https://www.roblox.com/events/8779852495032418831",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Christmas Event Week 3: Challenge Mode Boss dan quest baru",
+     "en": "Christmas Event Week 3: Challenge Mode Boss and new quests"
+    },
+    "isi": {
+     "id": "Pemain bisa melawan boss dalam Challenge Mode dan mengerjakan quest baru di minggu ketiga event Natal ini.",
+     "en": "Players can take on a Challenge Mode boss fight and complete new quests in the third week of this Christmas event."
+    }
+   },
+   {
     "id": "1583604773684144877",
     "waktu": "2026-12-18T22:00:00.000Z",
     "url": "https://www.roblox.com/events/2103672361199599763",
@@ -9622,7 +9653,6 @@
   "1583550718890082469": "8fff53d103e2",
   "1583550745142104096": "e2b73fbaee89",
   "1583567162088493127": "5341a5a32d3c",
-  "1582876839666524223": "d9ee9b3d5843",
   "1583400287345967148": "7e86fe904d89",
   "1583400287345967147": "d36f4a6fe14b",
   "1583420129239244835": "a108a156f0b3",
@@ -9793,7 +9823,6 @@
   "1583906882412847102": "5cfdf76e1660",
   "1583905365782237764": "cd03e714d92a",
   "1583604965237306562": "4d50a18d91f9",
-  "1582872455482379235": "11b8c390864c",
   "1583906769871158613": "b36b339a2c34",
   "1583574764428094903": "c0ca5e69e770",
   "1583860423865028171": "1a28d12174aa",
@@ -9809,7 +9838,6 @@
   "1583529355241250742": "dd86a5f086ac",
   "1583906887802982771": "ef3d9584882a",
   "1583918154718390449": "7e7cb4e33d99",
-  "1582880194409873362": "fb3345529672",
   "1583921996406904071": "cadee3ede1b3",
   "1583529400380312268": "d6eee5642f80",
   "1583899313174741622": "fec38427d76d",
@@ -11007,7 +11035,10 @@
   "1586066188688876414": "77e87f797dbe",
   "1586126405283392226": "1f61e5b522e6",
   "1586126498543670884": "582b7b7abee8",
-  "1586126582736238664": "12e5920286c3"
+  "1586126582736238664": "12e5920286c3",
+  "1586141560113247176": "e44ac734a91f",
+  "1586141488742830066": "0c9d59b0c7a6",
+  "1586035897596774154": "875596de5fe8"
  },
  "ditahan": []
 }
