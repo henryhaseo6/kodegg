@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:07:27.003Z",
+ "updatedAt": "2026-12-25T22:41:39.155Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5983,6 +5983,20 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1586150652621627556",
+    "waktu": "2026-12-25T22:36:18.158Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586150624599220445",
+    "jenis": "update",
+    "judul": {
+     "id": "Update v7.9.3: Voidweaver Buff",
+     "en": "Update v7.9.3: Voidweaver Buff"
+    },
+    "isi": {
+     "id": "Q, E and R milik Voidweaver kini memberi 18% lebih banyak damage ke boss dan big zombie. Blast terakhir Void Realm memukul 45% lebih keras.",
+     "en": "Voidweaver's Q, E and R now deal 18% more damage to bosses and big zombies. The final blast of Void Realm hits 45% harder."
+    }
+   },
+   {
     "id": "1586001658415026321",
     "waktu": "2026-12-25T12:44:07.164Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586001596809093272",
@@ -11038,7 +11052,8 @@
   "1586126582736238664": "12e5920286c3",
   "1586141560113247176": "e44ac734a91f",
   "1586141488742830066": "0c9d59b0c7a6",
-  "1586035897596774154": "875596de5fe8"
+  "1586035897596774154": "875596de5fe8",
+  "1586150652621627556": "b77925ddedae"
  },
  "ditahan": []
 }
