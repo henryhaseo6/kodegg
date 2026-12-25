@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:07:28.517Z",
+ "updatedAt": "2026-12-25T16:58:37.391Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,38 +32,6 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
-    }
-   ]
-  },
-  {
-   "id": "1586041386044498011",
-   "game": "blind-but-dangerous",
-   "waktu": "2026-12-25T15:20:50.547Z",
-   "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1586041037455884339",
-   "poin": [
-    {
-     "no": "angka1.ket",
-     "bagian": "Mode permainan",
-     "teks": "Dari update log resmi, 24 Oktober sampai 11 Desember. Mode dan map dipilih lewat voting sebelum ronde.",
-     "jenis": "tambahan",
-     "kutipan": "NEW MODE : FREEZETAG",
-     "alasan": "Daftar mode di catatan belum memuat Freezetag, yang sekarang ditambah dengan syarat minimal 4 pemain dan 7 map."
-    },
-    {
-     "no": "angka2.ket",
-     "bagian": "Gadget untuk Hider",
-     "teks": "Harga saat pertama dijual, jadi bisa berbeda dengan Shop sekarang. Sebelum pertengahan November harganya ditulis dalam coins.",
-     "jenis": "tambahan",
-     "kutipan": "new christmas gadget : SNOWBALL (hiders, 5,000 tix)",
-     "alasan": "Daftar gadget Hider belum punya Snowball, Spinball, dan Engineer's Treasure, yang sekarang ada dengan harganya masing-masing."
-    },
-    {
-     "no": "angka6.ket",
-     "bagian": "Skin Limited",
-     "teks": "Setelah tanggalnya lewat, skin ini tidak dijual lagi. Developer berencana membuat sistem tukar antar pemain suatu saat nanti.",
-     "jenis": "tambahan",
-     "kutipan": "new LIMITED skin for the shotgun : redemption (70,000 tix)",
-     "alasan": "Daftar skin Limited belum memuat Redemption, Snowball Cannon, dan Candy Cane, yang sekarang dijual dengan harga tix masing-masing."
     }
    ]
   }
@@ -573,6 +541,16 @@
   "1586035904382972035": "2b863ab1abc2",
   "1586041386044498011": "3db7ea9fb857",
   "1586049054255878155": "6a6209833af3",
-  "1586050917319437278": "d4a35f4ebee0"
+  "1586050917319437278": "d4a35f4ebee0",
+  "1586062720975773807": "5f032b60092d",
+  "1586062788910907475": "7b25e5ac7dc0",
+  "1586061179447681188": "ff9c9e77864e",
+  "1586051598801698877": "552a6e89d7c2",
+  "1586051647283659043": "0ca87e45abbf",
+  "1586060970810155062": "dedd99d25507",
+  "1586061007636275352": "42dd84da55c3",
+  "1586061051621806132": "7726cf6984cd",
+  "1586061748073660459": "333e3b09da2f",
+  "1586061806391132285": "b2925b70b79a"
  }
 }
