@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T09:43:56.755Z",
+ "updatedAt": "2026-12-25T10:01:27.219Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -771,6 +771,21 @@
    }
   ],
   "ant-evolution": [
+   {
+    "id": "1585959078785341783",
+    "waktu": "2026-12-25T09:55:10.077Z",
+    "url": "https://www.roblox.com/events/6080235432034042487",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Hadiah gratis, Krampus pack, dan admin abuse di Hari Natal",
+     "en": "Free present, Krampus pack and admin abuse on Christmas Day"
+    },
+    "isi": {
+     "id": "Pada Christmas Day, semua pemain bisa mendapat Christmas present gratis. Krampus pack juga hadir, bersama admin abuse.",
+     "en": "On Christmas Day, all players can get a free Christmas present. The Krampus pack also drops, and there is admin abuse."
+    }
+   },
    {
     "id": "1585657163983424806",
     "waktu": "2026-12-24T13:55:27.979Z",
@@ -5438,6 +5453,20 @@
   ],
   "power-lifters": [
    {
+    "id": "1585960480269999342",
+    "waktu": "2026-12-25T10:00:44.217Z",
+    "url": "https://www.roblox.com/events/3764627202874933912",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update Part 2: 2x Luck untuk Armwrestling",
+     "en": "Christmas Update Part 2: 2x Luck for Armwrestling"
+    },
+    "isi": {
+     "id": "Bagian kedua Christmas Update membawa 2x Luck untuk Armwrestling yang berlaku selama 1 hari.",
+     "en": "Part 2 of the Christmas Update brings 2x Luck for Armwrestling, which lasts for 1 day."
+    }
+   },
+   {
     "id": "1583990015909544343",
     "waktu": "2026-12-19T23:30:48.904Z",
     "url": "https://www.roblox.com/events/3394731575561290392",
@@ -6735,6 +6764,23 @@
     "isi": {
      "id": "Konten baru untuk musim liburan ini mencakup kendaraan baru, body kit, wheels, dan lainnya.",
      "en": "New vehicles, body kits, wheels, and more are added for the holiday season."
+    }
+   }
+  ],
+  "speed-boat-tsunami": [
+   {
+    "id": "1585960294810528038",
+    "waktu": "2026-12-25T10:00:00.000Z",
+    "url": "https://www.roblox.com/events/7968346497607664181",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "2x Weekend: 2x Speed, Wins, dan Coins",
+     "en": "2x Weekend: 2x Speed, Wins and Coins"
+    },
+    "isi": {
+     "id": "Selama 2x Weekend, pemain mendapat 2x Speed, Wins, dan Coins. Ada juga Power Hours.",
+     "en": "During 2x Weekend, players get 2x Speed, Wins and Coins. There are also Power Hours."
     }
    }
   ],
@@ -8754,7 +8800,6 @@
   "1583967321897862145": "b9ab1b3f8c62",
   "1583536843629175274": "4b48884435d3",
   "1583891707601537169": "bbf875105fe1",
-  "1582698850924901282": "fe703a1cfadf",
   "1583967335965498880": "6c266c1c4e0e",
   "1583689268558048589": "9011bd9a7fb6",
   "1583499202129599754": "57021e880af7",
@@ -9729,7 +9774,11 @@
   "1585953152971182102": "b11279a30015",
   "1585955105079951431": "36ad9b76533c",
   "1585954604246634549": "e08eceb5ebfa",
-  "1585955233865928766": "c1cf9d6d4f57"
+  "1585955233865928766": "c1cf9d6d4f57",
+  "1585960294809609363": "9b6458127633",
+  "1585960480269999342": "734d2c86588e",
+  "1585959078785341783": "0f11cebd5150",
+  "1585960294810528038": "a8151fd2149d"
  },
  "ditahan": []
 }
