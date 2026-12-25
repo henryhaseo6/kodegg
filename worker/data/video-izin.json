@@ -1,6 +1,17 @@
 {
  "v": 1,
  "game": {
+  "mobile:wos": {
+   "pada": "2026-12-25T10:22:37.978Z",
+   "ok": [
+    "b8bf797af6",
+    "5e54d0b22d",
+    "b1dc3e3e7c"
+   ],
+   "tahan": {
+    "b7f71a36e9": "636b53121e"
+   }
+  },
   "roblox:1-huss-per-click": {
    "pada": "2026-12-25T08:15:37.740Z",
    "ok": [
@@ -21,6 +32,22 @@
     "067257fd27",
     "44c9d0b78f",
     "bff7316782"
+   ],
+   "tahan": {}
+  },
+  "roblox:cabin-crew-simulator": {
+   "pada": "2026-12-25T10:22:37.978Z",
+   "ok": [
+    "f1d17b9923",
+    "2c9885346f",
+    "fc390f5a33",
+    "ec275808a5",
+    "c7cd01788e",
+    "dffd185f14",
+    "1cd8e3abef",
+    "17f9bf7882",
+    "579f1957aa",
+    "92ae7ed2ff"
    ],
    "tahan": {}
   },
@@ -68,6 +95,15 @@
     "ff38d5665e",
     "4a467ebe65",
     "a789d12f89"
+   ],
+   "tahan": {}
+  },
+  "roblox:survive-dr-doom": {
+   "pada": "2026-12-25T10:22:37.978Z",
+   "ok": [
+    "5354a75d60",
+    "df3ff2e44e",
+    "d599720216"
    ],
    "tahan": {}
   },
