@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Shinobi Origins (Roblox, Anime Core Studio). Bahan: #change-logs, #updates, #announcements, dan
-// #codes Discord resminya (7 sampai 25 Des 2026 00.51 UTC, diekspor dan diteruskan pemilik situs; kodenya di
+// #codes Discord resminya (7 sampai 25 Des 2026 07.54 UTC, diekspor dan diteruskan pemilik situs; kodenya di
 // worker/src/riwayat-shinobi.mjs), serta event dan deskripsi resminya di Roblox (API publik, 21 Des 2026).
 //
 // Nama jurus, boss, bloodline, dan item verbatim. Developer menulis satu nama dengan beberapa ejaan (Suzanu/Susanoo/
@@ -22,7 +22,7 @@ export default {
       "Bloodline rarities and Spin pity, boss drops, how to enter the Kuromu Raid, unlocking Suzanu, and PvP rules.",
     ),
   },
-  diperbarui: "2026-12-25T03:16:00Z",
+  diperbarui: "2026-12-25T08:16:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, lalu disusul Update 1 enam hari kemudian dan Christmas Update pada 25 Desember. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, Update 1 followed six days later, and the Christmas Update on 24 December. Most codes give Spins and 2x Luck.",
@@ -58,7 +58,7 @@ export default {
         { nama: "Rare", id: "Lava dan Mokuto. Wood Bind dari Mokuto membuat musuh menerima 10% damage tambahan.", en: "Lava and Mokuto. Mokuto's Wood Bind makes enemies take 10% extra damage." },
         { nama: "Uncommon", id: "Hoyoto.", en: "Hoyoto." },
         { nama: "Common", id: "Saara.", en: "Saara." },
-        { nama: "Immortal", id: "Datang di Update 1, tapi catatannya tidak menyebut rarity-nya. Curse Connection menandai target setelah 5 pukulan, atau 4 dengan Blood Bond di skill tree. Ritual memantulkan 60% damage yang kamu terima.", en: "Arrived in Update 1, but the notes do not name its rarity. Curse Connection marks a target after 5 hits, or 4 with Blood Bond from the skill tree. Ritual reflects 60% of the damage you take." },
+        { nama: "Immortal", id: "Datang di Update 1, tapi catatannya tidak menyebut rarity-nya. Curse Connection menandai target setelah 5 pukulan, atau 4 dengan Blood Bond di skill tree. Ritual memantulkan 60% damage yang kamu terima. Terhadap boss, Curse Connection sekarang dihitung 6% dari current health, maksimal 2.750 (Christmas Patch).", en: "Arrived in Update 1, but the notes do not name its rarity. Curse Connection marks a target after 5 hits, or 4 with Blood Bond from the skill tree. Ritual reflects 60% of the damage you take. On bosses, Curse Connection now counts 6% of current health, up to 2,750 (Christmas Patch)." },
       ],
     },
     {
@@ -85,7 +85,7 @@ export default {
     },
     {
       judul: t("Semua boss dan drop-nya", "Every boss and its drops"),
-      ket: t("Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Santa, Ice King, dan Raza dari Christmas Update. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.", "Levels come from the 13 December release log, drops from notes up to 20 December 2026. Santa, Ice King and Raza come from the Christmas Update. Drops are rolled separately for each player, and 2x Drops counts."),
+      ket: t("Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Santa, Ice King, dan Raza dari Christmas Update dan Christmas Patch 25 Desember. Sejak patch itu, semua boss jauh lebih jarang memakai skill. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.", "Levels come from the 13 December release log, drops from notes up to 20 December 2026. Santa, Ice King and Raza come from the Christmas Update and the 25 December Christmas Patch. Since that patch, every boss uses its skills much less often. Drops are rolled separately for each player, and 2x Drops counts."),
       baris: [
         { nama: "Kisumo", id: "Level 11.", en: "Level 11." },
         { nama: "Zaruto", id: "Level 30. Peluang 35% memberi Kuromu Chakra, kunci ke Kuromu Raid. Berubah ke wujud One-Tail saat health-nya 50%.", en: "Level 30. Has a 35% chance to give the Kuromu Chakra, the key to the Kuromu Raid. Turns into his One-Tail form at 50% health." },
@@ -97,16 +97,17 @@ export default {
         { nama: "Obuto", id: "Rank S, level 125 sampai 150. Gonpai, outfit, mask, dan Purple Cloak. Dia bisa menarikmu ke Kamui Dimension miliknya.", en: "Rank S, level 125 to 150. Gonpai, his outfit, mask and Purple Cloak. He can pull you into his own Kamui Dimension." },
         { nama: "Minado", id: "Ada di Grass Village. Kaijin dan Flash Cloak.", en: "Found in the Grass Village. Kaijin and Flash Cloak." },
         { nama: "Saara", id: "Dilawan lewat misi Desert Warden. Outfit dan gourd-nya.", en: "Fought through the Desert Warden's mission. His outfit and gourd." },
-        { nama: "Santa", id: "Misi level 200 sampai 240. Menyerang dengan kado yang meledak dan candy cane raksasa. Menjatuhkan kado yang warnanya mengikuti rarity.", en: "Mission for levels 200 to 240. Attacks with exploding presents and giant candy canes. Drops presents colored by rarity." },
-        { nama: "Ice King", id: "Misi level 240 sampai 275 di Sand Village. Kata developer, ini boss tersulit di gamenya. Juga menjatuhkan kado.", en: "Mission for levels 240 to 275 in the Sand Village. The developer calls him the hardest boss in the game. Also drops presents." },
+        { nama: "Santa", id: "Misi level 200 sampai 240. Menyerang dengan kado yang meledak dan candy cane raksasa. Menjatuhkan kado yang warnanya mengikuti rarity dan 1.000 sampai 2.000 Candy Canes. Health-nya turun dari 50.000 ke 10.000, dan tetap naik kalau lebih banyak pemain ikut bertarung.", en: "Mission for levels 200 to 240. Attacks with exploding presents and giant candy canes. Drops presents colored by rarity and 1,000 to 2,000 Candy Canes. His health went from 50,000 down to 10,000, and it still grows with more players fighting." },
+        { nama: "Ice King", id: "Misi level 240 sampai 275 di Sand Village. Saat rilis, developer menyebutnya boss tersulit di gamenya. Health-nya kemudian turun dari 70.000 ke 20.000, dan tetap naik kalau lebih banyak pemain ikut bertarung. Menjatuhkan kado, 1.000 sampai 5.000 Candy Canes, dan Ice Scythe dengan peluang 1%.", en: "Mission for levels 240 to 275 in the Sand Village. At launch the developer called him the hardest boss in the game. His health has since gone from 70,000 down to 20,000, and it still grows with more players fighting. Drops presents, 1,000 to 5,000 Candy Canes and the Ice Scythe at a 1% chance." },
         { nama: "Raza", id: "Ada di Sand Village. Ayah Saara dan ahli Bloodline Snow.", en: "Found in the Sand Village. Saara's father and master of the Snow Bloodline." },
+        { nama: t("Membatalkan skill boss Natal", "Cancelling Christmas boss skills"), id: "Santa, Ice King, dan Raza membuat hand sign sebelum memakai skill. Pukul mereka dengan stunning attack untuk membatalkannya.", en: "Santa, Ice King and Raza make hand signs before a skill. Hit them with a stunning attack to cancel it." },
       ],
     },
     {
       judul: t("Event Natal: Candy Canes, kado, dan 2x Drops", "Christmas event: Candy Canes, presents and 2x Drops"),
-      ket: t("Dari catatan Christmas Update. Sebagian item hanya ada selama event, tapi tanggal berakhirnya belum disebut.", "From the Christmas Update notes. Some items are only available during the event, but the notes do not say when it ends."),
+      ket: t("Dari catatan Christmas Update dan Christmas Patch. Sebagian item hanya ada selama event, tapi tanggal berakhirnya belum disebut.", "From the Christmas Update and Christmas Patch notes. Some items are only available during the event, but the notes do not say when it ends."),
       baris: [
-        { nama: "Candy Canes", id: "Didapat dari boss dan musuh. Tukar di Elf Shop dengan boost, outfit, dan senjata.", en: "Drop from bosses and enemies. Trade them at the Elf Shop for boosts, outfits and weapons." },
+        { nama: "Candy Canes", id: "Santa memberi 1.000 sampai 2.000, Ice King 1.000 sampai 5.000, dan musuh lain 5 sampai 30. Kode SNOWY memberi 25.000. Tukar di Elf Shop dengan boost, outfit, dan senjata.", en: "Santa drops 1,000 to 2,000, the Ice King 1,000 to 5,000, and other enemies 5 to 30. The code SNOWY gives 25,000. Trade them at the Elf Shop for boosts, outfits and weapons." },
         { nama: t("Kado", "Presents"), id: "Dari Santa dan Ice King. Pegang satu, lalu klik untuk membukanya.", en: "From Santa and the Ice King. Hold one and click to open it." },
         { nama: t("Kuromu dan Shikaku versi salju", "Snow versions of Kuromu and Shikaku"), id: "Glacier Kuromu dan Snow Shikaku bisa muncul di raid, dengan peluang 5% memberi skin saljunya. Skin itu tetap milikmu sesudah Natal.", en: "Glacier Kuromu and Snow Shikaku can show up in raids, with a 5% chance to drop their snow skin. It stays yours after Christmas." },
         { nama: t("2x Drops akhir pekan", "Weekend 2x Drops"), id: "Berlaku untuk semua pemain tiap Jumat sampai Minggu (waktu EST), setiap minggu. Timer 2x Drops milikmu berhenti dulu selama itu.", en: "On for everyone from Friday to Sunday (EST), every week. Your own 2x Drops timer pauses while it runs." },
@@ -117,7 +118,7 @@ export default {
       ket: t("Dari catatan Update 1 dan patch sesudahnya. Developer menulis Shikaku dan Shukako untuk beast yang sama.", "From the Update 1 notes and later patches. The developer writes both Shikaku and Shukako for the same beast."),
       baris: [
         { nama: t("Masuk Kuromu Raid", "Entering the Kuromu Raid"), id: "Capai level 100, kalahkan Zaruto sampai dapat Kuromu Chakra, lalu bawa ke NPC di gua. Gerbangnya terbuka lewat quest itu.", en: "Reach level 100, beat Zaruto until you get the Kuromu Chakra, then bring it to the NPC at the cave. That quest opens the gate." },
-        { nama: t("Hadiah Kuromu Raid", "Kuromu Raid rewards"), id: "Ryo, Spins, dan peluang 1,45% untuk Kuromu Mode. Health Kuromu dibatasi 200.000.", en: "Ryo, Spins and a 1.45% chance at the Kuromu Mode. Kuromu's health is capped at 200,000." },
+        { nama: t("Hadiah Kuromu Raid", "Kuromu Raid rewards"), id: "Ryo, Spins, dan peluang 1,45% untuk Kuromu Mode. Health Kuromu dibatasi 200.000. Sejak Christmas Patch, pukulan Kuromu dan Glacier Kuromu lebih lemah dan mereka hampir tidak heal.", en: "Ryo, Spins and a 1.45% chance at the Kuromu Mode. Kuromu's health is capped at 200,000. Since the Christmas Patch, Kuromu and Glacier Kuromu hit less hard and barely heal." },
         { nama: t("Masuk Shikaku Raid", "Entering the Shikaku Raid"), id: "Kalahkan Saara dari misi Desert Warden. Ada 40% peluang beast-nya bangun di Sand Arena.", en: "Defeat Saara from the Desert Warden's mission. There is a 40% chance the beast awakens in the Sand Arena." },
         { nama: t("Hadiah Shikaku Raid", "Shikaku Raid rewards"), id: "Peluang 2,5% untuk Shikaku Mode. Mode ini langsung memberi Chakra Form, sedangkan Blood Form terbuka di Mastery 35 dan Hybrid Form di Mastery 60.", en: "A 2.5% chance at the Shikaku Mode. It comes with the Chakra Form, while the Blood Form unlocks at Mastery 35 and the Hybrid Form at Mastery 60." },
         { nama: "PvP", id: "Mati di dalam arena raid yang sedang berjalan.", en: "Turned off inside an active raid arena." },
@@ -180,13 +181,13 @@ export default {
     },
     {
       judul: t("Senjata Mythic, senjata Natal, dan Forge", "Mythic weapons, Christmas weapons and the Forge"),
-      ket: t("Dari log rilis, Update 1, dan Christmas Update. Di PC, skill senjata dipakai dengan klik kanan + E.", "From the release log, Update 1 and the Christmas Update. On PC, weapon skills are on right click + E."),
+      ket: t("Dari log rilis, Update 1, Christmas Update, dan Christmas Patch. Di PC, skill senjata dipakai dengan klik kanan + E.", "From the release log, Update 1, the Christmas Update and the Christmas Patch. On PC, weapon skills are on right click + E."),
       baris: [
         { nama: "Gonpai", id: "War fan Mythic dari Obuto. Combo M1 5 pukulan yang ditutup hembusan angin, ditambah skill Great Tornado.", en: "A Mythic war fan from Obuto. A 5-hit M1 combo that ends in a gust of wind, plus the Great Tornado skill." },
         { nama: "Kaijin", id: "Kunai Mythic dari Minado. Pukulan ke-5 disertai dash, dan Flash Mark membuatmu teleport ke kunai yang dilempar.", en: "A Mythic kunai from Minado. The 5th hit comes with a dash, and Flash Mark teleports you to the thrown kunai." },
         { nama: t("Penembus guard", "Guard breakers"), id: "Cleaversword, Shark Sword, dan Blood Scythe lebih cepat mematahkan guard musuh.", en: "Cleaversword, Shark Sword and Blood Scythe break an enemy's guard faster." },
         { nama: "Blood Scythe", id: "Sejak Christmas Update punya skill Ritual Slash, putaran penuh yang mencuri nyawa.", en: "Since the Christmas Update it has a skill, Ritual Slash, a full spin that steals life." },
-        { nama: "Ice Scythe (Unique Limited)", id: "Patahkan 6 seal-nya untuk membangkitkan kekuatan penuhnya. Pada 25 Desember developer berjanji menaikkan peluang drop-nya.", en: "Break its 6 seals to wake its full power. On 25 December the developer promised to raise its drop rate." },
+        { nama: "Ice Scythe (Unique Limited)", id: "Patahkan 6 seal-nya untuk membangkitkan kekuatan penuhnya. Peluang drop dari Ice King naik dari 0,1% ke 1%, dan weapon bonus-nya dari +150% ke +200% (di 150 Weapon point).", en: "Break its 6 seals to wake its full power. Its drop chance from the Ice King rose from 0.1% to 1%, and its weapon bonus from +150% to +200% (at 150 Weapon points)." },
         { nama: "Ice Katana (Limited)", id: "Combo cepat dan Frost Crescent, tebasan yang melesat melintasi medan.", en: "A fast combo and Frost Crescent, a slash that flies across the field." },
         { nama: "Candy Cane Sword (Limited)", id: "Menjatuhkan kado yang meledak di kepala target.", en: "Drops an exploding present on your target's head." },
         { nama: "Forge", id: "Naikkan senjata sampai +8 di Blacksmith.", en: "Upgrade a weapon up to +8 at the Blacksmith." },
@@ -206,11 +207,12 @@ export default {
     },
     {
       judul: t("Aturan PvP", "PvP rules"),
-      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember, aturan Kamui dari Update 1 Patch 2, dan friendly fire dari Christmas Update.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch, the Kamui rules from Update 1 Patch 2 and friendly fire from the Christmas Update."),
+      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember, aturan Kamui dari Update 1 Patch 2, friendly fire dari Christmas Update, dan bonus senjata dari Christmas Patch.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch, the Kamui rules from Update 1 Patch 2, friendly fire from the Christmas Update and weapon bonuses from the Christmas Patch."),
       baris: [
         { nama: t("Saat baru masuk", "When you join"), id: "PvP langsung aktif.", en: "PvP is on by default." },
         { nama: t("Sesudah dikalahkan pemain", "After another player beats you"), id: "Kamu terlindungi dari PvP selama 30 menit.", en: "You get 30 minutes of PvP protection." },
         { nama: t("Selama bertarung", "While fighting"), id: "Health tidak pulih sendiri, dan kamu tidak bisa pindah server.", en: "Health does not regenerate, and you cannot hop servers." },
+        { nama: t("Bonus senjata", "Weapon bonuses"), id: "Cuma dihitung setengah terhadap pemain.", en: "They count only half against players." },
         { nama: "Grass Village", id: "Seluruh desa dari gerbang ke dalam adalah safe zone. Pemain tidak bisa saling memukul, tapi NPC tetap menyerang.", en: "The whole village, from the gate in, is a safe zone. Players cannot hit each other, but NPCs still attack." },
         { nama: "Kamui Dimension", id: "Bisa membawa party-mu, bahkan dari dalam safe zone, tapi pemain di luar party tetap tertinggal. Boss dan NPC di dalam safe zone juga bisa ikut ditarik, karena safe zone hanya melindungi pemain.", en: "Takes your party with you, even inside a safe zone, but players outside your party stay behind. Bosses and NPCs inside a safe zone can be taken too, because the safe zone only protects players." },
         { nama: t("Portal Kamui", "Kamui portal"), id: "Hanya party-mu atau pemain dengan PvP aktif yang bisa ikut masuk.", en: "Only your party or players with PvP on can follow you through it." },
@@ -220,8 +222,12 @@ export default {
   ],
   lain: [
     {
-      id: ["Peta desa, Inventory, dan Loadouts", "Sejak Christmas Update, peta desa bisa mencari NPC atau boss mana pun. Tekan TRACK untuk menandainya di dunia game. Inventory ada di sebelah hotbar (tombol ` di PC), tempat kamu menyeret skill dan item ke slot. Loadouts menyimpan 3 set lengkap secara gratis. Developer akan mengembalikan UI lama, jadi letaknya bisa berubah."],
-      en: ["Village map, Inventory and Loadouts", "Since the Christmas Update, the village map finds any NPC or boss. Press TRACK to mark it in the world. The Inventory sits next to the hotbar (the ` key on PC), and you drag skills and items from it to your slots. Loadouts save 3 full sets for free. The developer is bringing back the old UI, so their place on screen may change."],
+      id: ["Peta desa, Inventory, dan Loadouts", "Sejak Christmas Update, peta desa bisa mencari NPC atau boss mana pun. Tekan TRACK untuk menandainya di dunia game. Inventory ada di sebelah hotbar (tombol ` di PC), tempat kamu menyeret skill dan item ke slot. Loadouts menyimpan 3 set lengkap secara gratis."],
+      en: ["Village map, Inventory and Loadouts", "Since the Christmas Update, the village map finds any NPC or boss. Press TRACK to mark it in the world. The Inventory sits next to the hotbar (the ` key on PC), and you drag skills and items from it to your slots. Loadouts save 3 full sets for free."],
+    },
+    {
+      id: ["Mau tampilan lama?", "Nyalakan Old interface di SETTINGS > VIDEO & AUDIO, di bawah fast mode. Kamu juga ditanya sekali saat masuk. Di controller, tekan View atau R3 di menu mana pun untuk memunculkan kursor. Gerakkan dengan stick, lalu tekan A (✕ di PlayStation) untuk klik."],
+      en: ["Prefer the old look?", "Turn on Old interface in SETTINGS > VIDEO & AUDIO, below fast mode. You are also asked once when you join. On controller, press View or R3 on any menu to get a cursor. Move it with the stick and press A (✕ on PlayStation) to click."],
     },
     {
       id: ["Efek Suzanu terlalu ramai di layar?", "Buka tab Graphics di pengaturan. Di sana ada pilihan untuk mengurangi efek dan opacity Suzanu, termasuk milik pemain lain yang mengganggumu. Dua pengaturan lain bisa meringankan perangkat yang lemah: jarak pohon yang digambar dan sembunyikan jutsu pemain lain."],
