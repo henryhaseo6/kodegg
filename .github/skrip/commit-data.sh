@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
-# Menyimpan data hasil run update-codes ke main. Dipanggil DUA kali per run (20 Des 2026):
-#   commit-data.sh data    sesudah data & ringkasan selesai, SEBELUM video → kode baru tayang tanpa
-#                          menunggu ±5 menit pekerjaan YouTube
-#   commit-data.sh video   sesudah video & playlist → catatan unggahan
+# Menyimpan data hasil run bot ke main:
+#   commit-data.sh data    update-codes.yml, sesudah data & ringkasan selesai
+#   commit-data.sh video   buat-video.yml, sesudah video & playlist → catatan unggahan
 #
 # Env: LANGSUNG (1 = deploy lewat deploy-situs.yml, lihat mode-deploy.sh), DISCORD_KODE_BARU,
 #      DESKRIPSI_BARU, GITHUB_OUTPUT, JAM_UTC (hanya untuk tes).

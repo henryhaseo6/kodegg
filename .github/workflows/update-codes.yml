@@ -24,6 +24,9 @@ on:
 
 # Cukup satu run sekaligus — TAPI JANGAN dibatalkan, ANTREKAN.
 #
+# (Sejak 25 Des 2026 videonya dibuat buat-video.yml; catatan di bawah sebabnya
+# kedua workflow tetap mengantre.)
+#
 # Dulu cancel-in-progress: true. Masalahnya run ini MENGUPLOAD VIDEO di tengah
 # jalan, sedangkan video-state.json baru di-commit di akhir. Kalau run dibunuh
 # setelah mengupload tapi sebelum commit, video-video itu jadi HANTU: sudah
@@ -241,7 +244,7 @@ jobs:
 
       # DATA DISIMPAN DI SINI, sebelum alarm dan video (20 Des 2026). Dulu satu commit di akhir run:
       # kode baru ikut menunggu ±5 menit pekerjaan YouTube yang tak ada hubungannya dengan situs.
-      # Catatan unggahan video tetap di-commit di akhir (langkah "Simpan catatan video & playlist").
+      # Videonya sendiri dibuat buat-video.yml, yang meng-commit catatannya sendiri.
       # Balasan email pemilik situs ("ya"/"tidak") untuk usulan perubahan Panduan diterapkan sebelum data
       # disimpan, jadi tayang di deploy run ini juga. Lihat worker/panduan.mjs.
       - name: Balasan persetujuan Panduan
@@ -261,12 +264,15 @@ jobs:
         env:
           VIDEO_TUNGGU_EDITOR: ${{ vars.VIDEO_TUNGGU_EDITOR || '1' }}
         run: |
-          # Catatan video dari run sebelumnya bisa lebih baru daripada checkout run ini (alasannya di
-          # langkah Auto-video di bawah).
+          # Catatan video ditulis buat-video.yml, yang bisa selesai selagi run ini menarik data: baca yang
+          # terbaru, lalu kembalikan. Run ini tak boleh ikut meng-commit-nya (-X theirs bisa menghapus
+          # catatan unggahan yang masuk di antaranya).
+          CATATAN="worker/data/video-state.json worker/data/video-harian.json worker/data/pending-videos.json"
           git fetch -q origin main || true
-          git checkout -q origin/main -- worker/data/video-state.json worker/data/video-harian.json worker/data/video-tunggu.json 2>/dev/null || true
+          git checkout -q origin/main -- $CATATAN 2>/dev/null || true
           git show origin/main:worker/data/video-izin.json > "$RUNNER_TEMP/video-izin.json" 2>/dev/null && export VIDEO_IZIN="$RUNNER_TEMP/video-izin.json"
-          node worker/make-videos.mjs --antre
+          node worker/make-videos.mjs --antre || echo "antrean video gagal disusun, lanjut"
+          git checkout -q HEAD -- $CATATAN
 
       - name: Simpan data
         id: simpan_data
@@ -283,6 +289,14 @@ jobs:
         run: |
           if [ "$MINTA" = "1" ]; then gh workflow run deploy-situs.yml --ref main || echo "::warning::gagal meminta deploy langsung"; fi
           gh workflow run push-notify.yml --ref main || echo "::warning::gagal memicu push-notify"
+
+      # Video dibuat workflow sendiri (buat-video.yml), jadi run ini tak tertahan render & unggahan. Alat
+      # editor memicunya begitu putusannya tersimpan; yang di sini cadangannya, dan satu-satunya pemicu
+      # kalau VIDEO_TUNGGU_EDITOR = 0. Sesudah data tersimpan: ia membaca data dari main.
+      - name: Buat video yang sudah disetujui (buat-video)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run buat-video.yml --ref main -f asal=bot || echo "::warning::gagal memicu buat-video"
 
       # Kode yang tak terbaca dengan yakin → GitHub Issue berlabel cek-kode (email ke pemilik)
       # untuk dicek manual: pengumuman Discord (game tak jelas, bacaan OCR ragu/gagal, kandidat
@@ -363,192 +377,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DEPLOY_LANGSUNG: ${{ vars.DEPLOY_LANGSUNG }}
         run: node worker/alarm-deploy.mjs || true
-
-      # Auto-video YouTube: kode baru run ini → Short (maks 3/hari, Unlisted).
-      # Aman-dilewati bila YT belum di-set. video-state.json ikut commit kedua di bawah.
-      # Lihat DEPLOY-YOUTUBE.md.
-      - name: Auto-video YouTube (kode baru → Shorts)
-        env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          # Multi-project (opsional) — nambah kuota query saat game makin banyak.
-          # Kosong = diabaikan (rotasi cuma aktif bila project ke-2+ terisi).
-          YT_CLIENT_ID_2: ${{ secrets.YT_CLIENT_ID_2 }}
-          YT_CLIENT_SECRET_2: ${{ secrets.YT_CLIENT_SECRET_2 }}
-          YT_REFRESH_TOKEN_2: ${{ secrets.YT_REFRESH_TOKEN_2 }}
-          YT_CLIENT_ID_3: ${{ secrets.YT_CLIENT_ID_3 }}
-          YT_CLIENT_SECRET_3: ${{ secrets.YT_CLIENT_SECRET_3 }}
-          YT_REFRESH_TOKEN_3: ${{ secrets.YT_REFRESH_TOKEN_3 }}
-          # Kosong = pakai default make-videos.mjs (public). Isi hanya bila mau
-          # override, mis. YT_PRIVACY=unlisted saat menahan buat review.
-          YT_PRIVACY: ${{ vars.YT_PRIVACY || secrets.YT_PRIVACY }}
-          # JANGAN taruh angka default di sini — nilai workflow menang atas default
-          # di kode, jadi angka usang tersangkut diam-diam (kejadian: kode sudah 30,
-          # workflow masih memaksa 3 → video jatuh ke manual dengan alasan "kuota
-          # harian"). Kosong = pakai default make-videos.mjs.
-          VIDEO_MAX_PER_DAY: ${{ vars.VIDEO_MAX_PER_DAY }}
-          # VIDEO_SKIP_PLAYLIST=1 → video tetap diupload TAPI playlist tak dibuat
-          # lewat API. Dipakai saat sengaja menambah banyak game sekaligus, supaya
-          # jatah playlist baru YouTube (~10/hari) tersisa untuk game yang benar-
-          # benar dapat kode baru. Daftar video yang perlu playlist manual dicetak
-          # di log + ringkasan run. Hapus variabelnya begitu kuota pulih.
-          VIDEO_SKIP_PLAYLIST: ${{ vars.VIDEO_SKIP_PLAYLIST }}
-          # Database pemain di R2 — dibaca src/player-series.mjs untuk grafik 24
-          # jam di video LANDSCAPE (render-wide). Belum terpakai: renderWide belum
-          # tersambung ke make-videos.mjs. Dipasang sekarang karena kalau tidak,
-          # jebakan yang persis sama menunggu di jalur otomatis: seriesPemain
-          # memulangkan null tanpa kunci, renderWide menyembunyikan pita statistik
-          # tanpa error, dan videonya terbit kekurangan isi tanpa ada yang tahu.
-          # Itu sudah terjadi sekali pada upload manual 9 Agu 2026.
-          WORKER_URL: ${{ secrets.WORKER_URL }}
-          TRIGGER_KEY: ${{ secrets.TRIGGER_KEY }}
-          # FORMAT VIDEO. Kosong = landscape (bawaan sejak 10 Agu 2026). Isi
-          # "short" untuk kembali ke Shorts vertikal — kode Shorts tetap utuh,
-          # yang bercabang cuma titik render. Kembali ke Shorts karena itu tak
-          # butuh commit maupun deploy: ubah variabelnya di GitHub, run
-          # berikutnya sudah memakainya lagi.
-          VIDEO_FORMAT: ${{ vars.VIDEO_FORMAT }}
-          # 1 = video menunggu putusan sesi editor (worker/video/antre-cek.mjs), 0 = terbit langsung.
-          VIDEO_TUNGGU_EDITOR: ${{ vars.VIDEO_TUNGGU_EDITOR || '1' }}
-          # BAHASA UTAMA VIDEO (17 Des 2026): id = format asal (Indonesia besar),
-          # en = Inggris-utama untuk semua game, uji = separuh game Inggris (tetap per
-          # game). Bahasa lain selalu ikut sebagai terjemahan judul/deskripsi. Game di
-          # ROBLOX_BAHASA_ID (worker/src/roblox-games.mjs) selalu Indonesia.
-          # Bawaan 'uji' sejak 17 Des 2026 (uji 2 minggu, keputusan pemilik situs);
-          # Variable VIDEO_BAHASA di GitHub menimpanya (id / en / uji).
-          VIDEO_BAHASA: ${{ vars.VIDEO_BAHASA || 'uji' }}
-          VO_VOICE_EN: ${{ vars.VO_VOICE_EN }}
-          # LATAR VIDEO untuk video Roblox landscape. Klipnya TIDAK di repo (27 MB
-          # biner akan menempel di riwayat git selamanya) melainkan aset rilis
-          # bertag `aset-latar`, diunduh di langkah terpisah di bawah.
-          #
-          # Kosongkan Variable LATAR_VIDEO_AKTIF untuk mematikannya seketika —
-          # tanpa deploy, tanpa revert. Itu sengaja: ini perubahan tampilan yang
-          # kena ke SEMUA video Roblox, jadi jalan mundurnya harus semurah
-          # mengubah satu variabel.
-          LATAR_VIDEO_AKTIF: ${{ vars.LATAR_VIDEO_AKTIF }}
-          # `gh release download` butuh token; langkah ini sebelumnya tak punya.
-          GH_TOKEN: ${{ github.token }}
-          # Blur & peredup SUDAH DIPANGGANG ke dalam klipnya (lihat catatan rilis
-          # aset), jadi di sini nol — kalau tidak, latarnya diblur & digelapkan
-          # dua kali.
-          LATAR_BLUR: "0"
-          LATAR_REDUP: "0"
-          LATAR_ART: ${{ vars.LATAR_ART || '0.5' }}
-          LATAR_ART_BLUR: ${{ vars.LATAR_ART_BLUR || '0' }}
-          LATAR_KARTU: ${{ vars.LATAR_KARTU || '0.62' }}
-          PYTHON: python3
-        run: |
-          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "YT belum di-set — lewati auto-video (lihat DEPLOY-YOUTUBE.md)."; exit 0; fi
-          # Unduh klip latar HANYA bila dinyalakan & belum ada. Gagal unduh TIDAK
-          # menggagalkan run: LATAR_VIDEO dibiarkan kosong dan videonya terbit
-          # dengan latar lama — kehilangan latar jauh lebih ringan daripada
-          # kehilangan videonya.
-          if [ -n "$LATAR_VIDEO_AKTIF" ]; then
-            if [ ! -f _aset/latar-roblox-v1.mp4 ]; then
-              mkdir -p _aset
-              gh release download aset-latar -p 'latar-roblox-v1.mp4' -D _aset --clobber                 && echo "klip latar diunduh ($(du -h _aset/latar-roblox-v1.mp4 | cut -f1))"                 || echo "[!] unduh klip latar gagal — lanjut dengan latar lama"
-            fi
-            [ -f _aset/latar-roblox-v1.mp4 ] && export LATAR_VIDEO="$PWD/_aset/latar-roblox-v1.mp4"
-          fi
-          # TARIK ULANG STATE VIDEO tepat sebelum memutuskan apa yang dibuat.
-          #
-          # actions/checkout jalan di awal job, dan itu terlalu dini: run yang
-          # mengantre di belakang run lain memulai checkout beberapa DETIK setelah
-          # run sebelumnya push, sehingga ref yang diambilnya masih yang lama.
-          # Terukur 9 Agu 2026 — run A push 06:41:42, run B mulai 06:41:47, dan
-          # keduanya membaca "slot upload 38/65" yang sama. B lalu menyusun daftar
-          # borongan yang identik dan membuat 8 video ganda. Kejadian yang sama
-          # 8 Agu (9 video ganda), jadi ini bukan kebetulan sekali lewat.
-          #
-          # gabung-state.mjs menyelamatkan CATATANNYA setelah kejadian, tapi tak
-          # bisa mencegah kerjanya terulang — pada saat ia jalan, videonya sudah
-          # telanjur terunggah. Satu-satunya tempat yang menutup balapan ini
-          # adalah DI SINI, sesaat sebelum daftar disusun.
-          git fetch -q origin main || true
-          git checkout -q origin/main -- worker/data/video-state.json worker/data/video-harian.json 2>/dev/null || true
-          # Putusan editor TERBARU, dibaca dari luar repo: sesi editor menulisnya langsung ke main, dan
-          # kalau berkasnya ikut di-commit run ini, rebase bisa mengembalikan versi lamanya.
-          git show origin/main:worker/data/video-izin.json > "$RUNNER_TEMP/video-izin.json" 2>/dev/null && export VIDEO_IZIN="$RUNNER_TEMP/video-izin.json"
-          node -e "const s=require('./worker/data/video-state.json');console.log('state video terbaru: '+s.date+' · '+s.todayCount+' terpakai')" || true
-          # Cek dulu ADA kerja video (pakai fs saja, TANPA deps berat). Sebagian
-          # besar run tak punya video baru → lewati install (~15-30 dtk) & render,
-          # hemat menit Actions. make-videos --check exit 1 bila tak ada kerja.
-          if ! node worker/make-videos.mjs --check; then
-            echo "tak ada kerja video — lewati install deps & render."
-            exit 0
-          fi
-          pip install --quiet --disable-pip-version-check edge-tts || pip3 install --quiet edge-tts
-          npm install @napi-rs/canvas @ffmpeg-installer/ffmpeg googleapis --no-save --no-audit --no-fund
-          node worker/make-videos.mjs || echo "auto-video gagal, lanjut"
-
-      # Sinkron peta game→playlist YouTube (dibaca situs utk tautan "Video di
-      # YouTube" per game). SELALU jalan bila YT di-set — BUKAN cuma saat ada
-      # video baru. Kenapa terpisah dari blok video di atas: playlist bisa dibuat
-      # MANUAL (video upload-manual utk game gede), di jam yang tak ada video
-      # otomatis. Kalau sync nebeng blok video, jam-jam itu ke-skip → tombol tak
-      # pernah muncul. googleapis di-install di sini; bila blok video di atas
-      # sudah memasangnya (jam ada video baru), install ini jadi no-op cepat.
-      - name: Sync playlist YouTube (peta game→playlist)
-        env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: |
-          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "YT belum di-set — lewati sync playlist."; exit 0; fi
-          npm install googleapis --no-save --no-audit --no-fund
-          node worker/fetch-yt-playlists.mjs || echo "sync playlist gagal, lanjut"
-
-      # Video di atas kuota upload otomatis → Release harian (gampang dicari &
-      # diambil satuan) + artifact per-run sbg cadangan. Keduanya dibersihkan
-      # setelah 14 hari; kode redeem biasanya basi jauh sebelum itu.
-      - name: Ringkas & rilis video manual
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          shopt -s nullglob
-          files=(_video-out/*.mp4)
-          if [ ${#files[@]} -eq 0 ]; then echo "tak ada video manual run ini."; exit 0; fi
-          # slug game (buang prefix tanggal) → dipakai utk nama artifact & ringkasan
-          slugs=$(printf '%s\n' "${files[@]}" | xargs -n1 basename | sed 's/\.mp4$//; s/^[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}-//')
-          echo "ART_NAME=shorts-$(date -u +%F)-${#files[@]}video-$(echo "$slugs" | head -2 | paste -sd- -)" >> "$GITHUB_ENV"
-          {
-            echo "### 🎬 ${#files[@]} video siap upload manual"
-            echo "$slugs" | sed 's/^/- /'
-          } >> "$GITHUB_STEP_SUMMARY"
-          TAG="videos-$(date -u +%F)"
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" \
-            --title "Video Shorts $(date -u +%F)" \
-            --notes "Video KodeGG yang lewat kuota upload otomatis — siap diupload manual. Tiap video punya .jpg (thumbnail) dan .txt (judul/deskripsi/tag)."
-          gh release upload "$TAG" _video-out/* --clobber
-          # buang rilis lebih tua dari 14 hari biar halaman Releases tak menumpuk
-          for tag in $(gh release list --limit 100 --json tagName -q '.[].tagName' | grep '^videos-' || true); do
-            d="${tag#videos-}"
-            if [ $(( ( $(date -u +%s) - $(date -u -d "$d" +%s) ) / 86400 )) -gt 14 ]; then
-              gh release delete "$tag" --yes --cleanup-tag || true
-            fi
-          done
-
-      - name: Simpan video sisa sbg artifact (cadangan)
-        if: ${{ env.ART_NAME != '' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ env.ART_NAME }}
-          path: _video-out/
-          if-no-files-found: ignore
-          retention-days: 14
-
-      # Catatan video & playlist. Aturan commit/deploy: .github/skrip/commit-data.sh
-      - name: Simpan catatan video & playlist
-        id: simpan_video
-        run: bash .github/skrip/commit-data.sh video
-
-      - name: Tombol playlist baru → deploy langsung
-        if: steps.simpan_video.outputs.minta_deploy == '1'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy-situs.yml --ref main || echo "::warning::gagal meminta deploy langsung"
 
       # Workflow terpisah, bukan job di sini (18 Des 2026): mesin macOS GitHub sering penuh
       # (4 dari 9 job menunggu 15 menit lalu dibatalkan), dan selama menunggu run ini belum
