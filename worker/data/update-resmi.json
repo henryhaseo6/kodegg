@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:17:58.379Z",
+ "updatedAt": "2026-12-25T14:31:52.568Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -753,6 +753,46 @@
    }
   ],
   "anime-pixel-legends": [
+   {
+    "id": "1586026724750004386",
+    "waktu": "2026-12-25T14:23:26.628Z",
+    "url": "https://discord.com/channels/1571332677007704127/1571333480300945448/1586026592612913203",
+    "jenis": "update",
+    "kode": [
+     "MERRYCHRISTMAS"
+    ],
+    "judul": {
+     "id": "PIXELMAS UPDATE",
+     "en": "PIXELMAS UPDATE"
+    },
+    "isi": {
+     "id": "Update 25 Desember membawa 12 fighter terbatas bertema Masks and Reapers, dan Krampus yang bisa didapat dari ketiga tingkat Krampus raid.",
+     "en": "The 25 December update adds 12 new limited fighters in Masks and Reapers, and Krampus, obtainable from all three Krampus raid difficulties."
+    },
+    "rincian": {
+     "id": [
+      "Pixelmas: 12 Days of Free Presents, Christmas Bingo dengan tantangan dan hadiah harian, hadiah server Santa's Sleigh, dan Welcome Back rewards",
+      "Title: title eksklusif Pixelmas 2026",
+      "Masks and Reapers: 12 fighter terbatas baru",
+      "Divine dan Secret: Divine baru Masked Sovereign, Secret baru Stitched Scythemaster",
+      "Mythics: Twilight Wing dan Mask Maker",
+      "Team-Up: Mask and Maker",
+      "Krampus: fighter Mythic Support terbatas, didapat dari ketiga tingkat Krampus raid",
+      "Puppet Strings: ability baru yang mengendalikan musuh, termasuk boss"
+     ],
+     "en": [
+      "Pixelmas: 12 Days of Free Presents, Christmas Bingo with daily challenges and rewards, Santa's Sleigh server-wide rewards and Welcome Back rewards",
+      "Title: an exclusive Pixelmas 2026 title",
+      "Masks and Reapers: 12 new limited fighters",
+      "Divine and Secret: new Divine Masked Sovereign, new Secret Stitched Scythemaster",
+      "Mythics: Twilight Wing and Mask Maker",
+      "Team-Up: Mask and Maker",
+      "Krampus: a limited Mythic Support fighter, obtainable from all three Krampus raid difficulties",
+      "Puppet Strings: a new ability that controls enemies, including bosses"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586022831651557510",
     "waktu": "2026-12-25T14:03:58.078Z",
@@ -10174,7 +10214,9 @@
   "1586022831651557510": "3212264c01eb",
   "1586022860617555969": "0c497fb9a426",
   "1586022773262909481": "236a6dbacb84",
-  "1586023401951568116": "f59a107ad736"
+  "1586023401951568116": "f59a107ad736",
+  "1586026555962818744": "412893d6c6f7",
+  "1586026724750004386": "2261666ce530"
  },
  "ditahan": []
 }
