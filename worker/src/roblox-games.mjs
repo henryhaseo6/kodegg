@@ -178,6 +178,12 @@ export const ROBLOX_HOWTO_PIN = {
 // kalimat penghubungnya saja; nama akun/developer TIDAK diterjemahkan.
 // Keyed by game id.
 export const ROBLOX_REDEEM_NOTE = {
+  // #common-questions (8 Des 2026) dan papan kode #codes (25 Des 2026) di Discord resminya.
+  "survive-dr-doom": {
+    en: "Press CODES in the lobby and type a code in. Some codes need you to be in our Roblox group. Update codes work after 10 minutes of play.",
+    id: "Tekan CODES di lobby, lalu ketik kodenya. Sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya. Kode update baru bisa dipakai sesudah kamu bermain 10 menit.",
+    links: [{ label: "Highlands St", url: "https://www.roblox.com/communities/41864646" }],
+  },
   // Sumber: robloxden.com/game-codes/rivals (dicek 3 Agu 2026). Ketiga akun
   // diverifikasi ada di Roblox: Nosniy Games (communities/3461453),
   // SenseiWarrior (users/15941965), Nosniy (users/20349956).

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { KODE_LIKE, gabungLike, hitungKodeLike, tulisKodeLike } from "../src/kode-like.mjs";
+import { KODE_LIKE, UMUR_LIKE, gabungLike, hitungKodeLike, kodeLikeHabis, tulisKodeLike } from "../src/kode-like.mjs";
 
 const A = KODE_LIKE["blind-but-dangerous"];
 
@@ -26,4 +26,14 @@ test("jawaban kosong atau janggal mempertahankan angka dan jam lama", () => {
   for (const j of [null, {}, { data: [] }, { data: [{ id: 1, upVotes: 5 }] }, { data: [{ id: A.universeId, upVotes: 0 }] }]) assert.deepEqual(gabungLike(lama, j, { waktu }), lama);
   assert.deepEqual(gabungLike(lama, { data: [{ id: A.universeId, upVotes: 29720, downVotes: 1 }] }, { waktu }).game["blind-but-dangerous"], { like: 29720, waktu });
   assert.deepEqual(gabungLike(null, null).game, {});
+});
+
+test("kode like Survive Dr Doom mati tepat di batas like yang ditulis papan resminya", () => {
+  const habis = (like) => kodeLikeHabis({ game: { "survive-dr-doom": { like, waktu: "2026-12-25T09:00:00Z" } } });
+  const ada = (like, k) => habis(like).has(`survive-dr-doom:${k}`);
+  assert.deepEqual([ada(11999, "10klikes"), ada(12000, "10klikes"), ada(12999, "11klikes"), ada(13000, "11klikes")], [false, true, false, true]);
+  assert.deepEqual([ada(11183, "9klikes"), ada(11183, "8klikes"), ada(11183, "2.5klikes"), ada(11183, "goodluck")], [true, true, true, false]);
+  for (const d of [null, {}, { game: {} }, { game: { "survive-dr-doom": { like: "11183" } } }]) assert.equal(kodeLikeHabis(d).size, 0);
+  assert.equal(habis(99999).has("blind-but-dangerous:1500likes"), false); // aturannya sendiri: KODE_LIKE
+  assert.ok(gabungLike(null, { data: [{ id: UMUR_LIKE["survive-dr-doom"].universeId, upVotes: 11183 }] }).game["survive-dr-doom"]);
 });

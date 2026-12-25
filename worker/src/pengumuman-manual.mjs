@@ -372,6 +372,19 @@ export const PENGUMUMAN_MANUAL = [
   // dicari pemain di lobby dan hurufnya tak pernah ditulis di Discord, jadi TIDAK dicatat.
   { game: "ability-craft", platform: "roblox", waktu: "2026-12-19T19:23:43Z", server: "Ability Craft #codes", url: "https://discord.com/channels/1574625832016678944/1578183676036915230/1583927835167555776", dariTeks: true, berlaku: "2026-12-26T19:12:00Z",
     teks: "As promised, use code `HYPE26` for 5 free Hype Packs!\nredeem hype packs in the Shop", kode: [{ code: "HYPE26", reward: "5 Hype Packs" }] },
+  // Survive Dr Doom — #updates dan #codes (ekspor pemilik situs 25 Des 2026). #codes punya papan "ACTIVE CODES" yang diisi sendiri oleh
+  // gamenya, dan pada 25 Des isinya hanya tiga kode di bawah → matikanSumber: kode lain yang masih dicatat Den (UPDATE4!, UPDATE4-15MIN,
+  // 6KLIKES, 7KLIKES, 8KLIKES) mati. Kode Holiday Update dinyatakan mati 24 Des ("Older update and holiday codes have expired"), walau
+  // deskripsi Roblox-nya masih memajang sebagian. Batas like tiap kode (12.000 dan 13.000) dijaga UMUR_LIKE di kode-like.mjs.
+  { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-18T18:59:46Z", server: "Survive Dr. Doom #updates", url: "https://discord.com/channels/1579728667465224235/1579749134636810310/1583559420120539157", dariTeks: true,
+    teks: "CODES: UPDATE5! • UPDATE5-15MIN • HAPPYHOLIDAYS • KRAMPUS • DOOMSMAS • LATVERIA", kode: ["UPDATE5!", "UPDATE5-15MIN", "HAPPYHOLIDAYS", "KRAMPUS", "DOOMSMAS", "LATVERIA"].map((code) => ({ code, endsAt: "2026-12-24T10:07:04Z" })) },
+  { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-24T10:07:04Z", server: "Survive Dr. Doom #updates", url: "https://discord.com/channels/1579728667465224235/1579749134636810310/1585599687337971753", dariTeks: true,
+    teks: "He leaves December 25 at midnight EST, when Christmas Day ends.\nUse code GOODLUCK for 5 FREE Lucky Spins (ends when Ultron leaves)", kode: [{ code: "GOODLUCK", reward: "5 Lucky Spins", endsAt: "2026-12-26T05:00:00Z" }] },
+  { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-25T06:22:37Z", server: "Survive Dr. Doom #codes", url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1585905592252375162", dariTeks: true, matikanSumber: true,
+    teks: "ACTIVE CODES\n`GOODLUCK` — 5 Lucky Spins\nends <t:1798261200:f>", kode: [{ code: "GOODLUCK", reward: "5 Lucky Spins", endsAt: "2026-12-26T05:00:00Z" }] },
+  // Lanjutan papan yang sama, dipisah supaya tanggal GOODLUCK tidak menempel ke kode like.
+  { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-25T06:22:37Z", server: "Survive Dr. Doom #codes", url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1585905592252375162", dariTeks: true,
+    teks: "`11KLIKES` — 3 Lucky Spins\nlike goal: 11,000 likes, ends at 13,000 likes\n\n`10KLIKES` — 3 Lucky Spins\nlike goal: 10,000 likes, ends at 12,000 likes", kode: [{ code: "11KLIKES", reward: "3 Lucky Spins" }, { code: "10KLIKES", reward: "3 Lucky Spins" }] },
   // Get A Grip — #codes dan #game-updates (ekspor pemilik situs 24 Des 2026). Developernya tak pernah menulis masa berlaku, tapi tiap kode
   // di #codes DICORET saat kode update berikutnya keluar: jam edit pesannya dipakai sebagai akhir masa berlaku. Coretan tak ikut di ekspor;
   // screenshot #codes dari pemilik situs (24 Des 2026) memastikan semuanya sudah dicoret. CHRISTMAS hanya ada di #game-updates.

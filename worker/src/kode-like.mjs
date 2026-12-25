@@ -17,6 +17,26 @@ export const KODE_LIKE = {
   "blind-but-dangerous": { universeId: 10771991516, langkah: 500, mulai: 1500 },
 };
 
+/**
+ * Kode like yang diumumkan satu per satu, tapi MATI begitu like-nya bertambah `hidup` dari angka di namanya.
+ * Survive Dr Doom, papan "ACTIVE CODES" di #codes Discord resminya (25 Des 2026): "`11KLIKES` … ends at 13,000 likes",
+ * "`10KLIKES` … ends at 12,000 likes". Deskripsinya juga pernah menulis 2.5KLIKES, jadi langkahnya 500.
+ */
+export const UMUR_LIKE = {
+  "survive-dr-doom": { universeId: 10774961084, langkah: 500, mulai: 500, hidup: 2000 },
+};
+
+/** Kunci "game:kode huruf kecil" semua kode like yang batasnya sudah lewat menurut data/like-roblox.json. Murni. */
+export function kodeLikeHabis(data, aturan = UMUR_LIKE) {
+  const habis = new Set();
+  for (const [id, a] of Object.entries(aturan)) {
+    const like = data?.game?.[id]?.like;
+    if (!Number.isInteger(like)) continue;
+    for (let n = a.mulai; n + a.hidup <= like; n += a.langkah) for (const k of new Set([tulisKodeLike(n), `${n / 1000}KLIKES`])) habis.add(`${id}:${k.toLowerCase()}`);
+  }
+  return habis;
+}
+
 /** 29500 → "29500LIKES", 30000 → "30KLIKES". Murni. */
 export const tulisKodeLike = (n) => (n % 1000 === 0 ? `${n / 1000}KLIKES` : `${n}LIKES`);
 
@@ -37,7 +57,7 @@ export const API_LIKE = (ids) => `https://games.roblox.com/v1/games/votes?univer
  * Jawaban API → data baru. Game yang tak terjawab atau angkanya janggal mempertahankan catatan
  * lamanya (lengkap dengan jamnya, jadi situs tahu angkanya sudah tua). Murni.
  */
-export function gabungLike(lama, jawaban, { aturan = KODE_LIKE, waktu = new Date().toISOString() } = {}) {
+export function gabungLike(lama, jawaban, { aturan = { ...KODE_LIKE, ...UMUR_LIKE }, waktu = new Date().toISOString() } = {}) {
   const like = new Map((jawaban?.data ?? []).map((x) => [String(x.id), x.upVotes]));
   const game = {};
   for (const [id, a] of Object.entries(aturan)) {

@@ -12,6 +12,7 @@ import { resolve, dirname } from "node:path";
 import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
 import { petaVote, matiOlehVote } from "../../../worker/src/vote-kuota.mjs";
+import { kodeLikeHabis } from "../../../worker/src/kode-like.mjs";
 import { kodeDiscord, pengumumanPertama, batasSemuaMati, matiBersama, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { hadiahTanpaCatatan } from "../../../worker/src/hadiah-den.mjs";
@@ -145,12 +146,13 @@ const DESK_DIR = resolve(DATA_DIR, "roblox-deskripsi");
 const FEED_DISCORD = resolve(DATA_DIR, "discord-feed.json");
 // Kode berkuota yang diarsipkan vote ✕ massal (worker/baca-vote-kuota.mjs).
 const VOTE_KUOTA = resolve(DATA_DIR, "vote-kuota.json");
+// Kode like yang batas like-nya sudah lewat (Survive Dr Doom), dari jumlah like yang dibaca bot tiap jam.
+const LIKE = process.env.KODEGG_LIKE ?? resolve(DATA_DIR, "like-roblox.json");
+const likeHabis = async () => kodeLikeHabis(await readJson(LIKE).catch(() => null));
 const kodeDivote = async () => {
-  try {
-    return petaVote((await readJson(VOTE_KUOTA)).mati);
-  } catch {
-    return new Map();
-  }
+  const vote = await readJson(VOTE_KUOTA).then((j) => petaVote(j.mati), () => new Map());
+  for (const k of await likeHabis()) vote.set(k, null);
+  return vote;
 };
 
 // VONIS MATI DARI DISCORD RESMI MENANG (17 Des 2026). Kode yang dinyatakan mati
@@ -161,7 +163,7 @@ const kodeDivote = async () => {
 // masih "aktif" di Den). Kode itu lalu tampil di arsip lewat arsipDiscordPerGame.
 // Server komunitas (sumber biasa) tak ikut memvonis. Pengumuman ulang yang lebih
 // baru menghidupkan lagi (kodeDiscord).
-const matiResmi = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => {
+const matiResmi = memoOnFiles([FEED_DISCORD, VOTE_KUOTA, LIKE], async () => {
   let feed = null;
   try {
     feed = await readJson(FEED_DISCORD);
@@ -176,10 +178,13 @@ const matiResmi = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => {
   const batas = batasSemuaMati({ platform: "roblox" });
   const hidup = new Set([...aktif, ...lama].flatMap(([g, d]) => (batas.has(g) ? d.map(kunci) : [])));
   const bersama = (c) => matiBersama(c, batas) && !hidup.has(kunci(c));
-  return { mati: (c) => kode.has(kunci(c)) || bersama(c), bersama, batas, pertama: pengumumanPertama(feed, { platform: "roblox" }) };
+  // Kapan kode itu mati menurut Discord resminya (ms), 0 bila tidak dinyatakan mati. Vote dan batas like tak ikut.
+  const pada = new Map(mati.filter((k) => !k.komunitas && !k.divote).map((k) => [kunci(k), Date.parse(k.matiSejak ?? k.endsAt ?? "") || 0]));
+  const matiPada = (game, code) => pada.get(kunci({ game, code })) ?? (batas.has(game) && !hidup.has(kunci({ game, code })) ? batas.get(game) : 0);
+  return { mati: (c) => kode.has(kunci(c)) || bersama(c), bersama, matiPada, batas, pertama: pengumumanPertama(feed, { platform: "roblox" }) };
 });
 // Kode sumber yang mati bersama semua kode gamenya, sebagai entri arsip (sumber & hadiahnya tetap).
-const arsipBersama = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA], async () => {
+const arsipBersama = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA, LIKE], async () => {
   const { bersama, batas } = await matiResmi();
   const per = Object.create(null);
   if (!batas.size) return per;
@@ -200,7 +205,7 @@ const lengkapiResmi = (c, pertama) => {
   const akhir = Date.parse(r.endsAt ?? ""), dicatat = Date.parse(c.expiredAt ?? "");
   return { ...c, ...(c.status === "expired" && dicatat - akhir > 0 && dicatat - akhir <= 30 * 864e5 ? { expiredAt: r.endsAt } : {}), ...(telat > 0 && telat <= 30 * 864e5 ? { date: r.date } : {}), ...(c.reward || !r.reward ? {} : { reward: r.reward }) };
 };
-const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA], async () => {
+const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA, LIKE], async () => {
   let raw;
   try {
     raw = await readJson(CACHE);
@@ -221,7 +226,7 @@ const DESK = [CACHE, resolve(DATA_DIR, DIR_ARSIP), resolve(DESK_DIR, "kode-ai.js
 // ("habis"). Ikut tampil di arsip halaman game supaya arsip jadi database lengkap,
 // walau sumber kode Roblox (RoCodes/Den) tak pernah mencatatnya (Native Southerner
 // NOSLEEP). Kode "habis" yang masih dicatat aktif sumber lain tak ikut.
-const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => {
+const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA, LIKE], async () => {
   let feed = null;
   try {
     feed = await readJson(FEED_DISCORD);
@@ -229,8 +234,8 @@ const arsipDiscordPerGame = memoOnFiles([FEED_DISCORD, VOTE_KUOTA], async () => 
     /* belum ada feed → hanya pengumuman manual */
   }
   const { mati, habis } = kodeDiscord(feed, { platform: "roblox", divote: await kodeDivote() });
-  const per = Object.create(null);
-  for (const [k, oleh] of [...mati.map((k) => [k, k.divote ? "vote" : "sumber"]), ...habis.map((k) => [k, "kuota"])]) {
+  const per = Object.create(null), like = await likeHabis();
+  for (const [k, oleh] of [...mati.map((k) => [k, k.divote && !like.has(`${k.game}:${String(k.code).toLowerCase()}`) ? "vote" : "sumber"]), ...habis.map((k) => [k, "kuota"])]) {
     const sumber = k.komunitas ? DISCORD_KOMUNITAS : DISCORD_RESMI;
     (per[k.game] ??= []).push({
       game: k.game, code: k.code, reward: k.reward ?? null, status: "expired", expiredBy: oleh,
@@ -292,6 +297,9 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
     else if (c.expiredBy === "hilang") { (hilangPer[c.game] ??= new Map()).set(String(c.code).toLowerCase(), c); lenyap.push(c); }
   }
   const massal = hilangMassal(lenyap);
+  // Deskripsi sering lupa diperbarui: kode yang sudah dinyatakan mati di Discord resminya SESUDAH kode itu ditulis
+  // di deskripsi tidak tampil lagi (Survive Dr Doom, 24 Des 2026: "Older update and holiday codes have expired").
+  const { matiPada } = await matiResmi();
   for (const [g, h] of Object.entries(ai?.hasil ?? {})) {
     const teks = terkini?.game?.[g]?.teks;
     if (!teks || !raw.games?.[g]) continue;
@@ -310,6 +318,7 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       if (!munculUtuh(teks, k.kode)) { arsipkan(k, terkini.game[g].sejak); continue; } // sudah dihapus pengembang, AI belum membaca ulang
       const { jenis, cocok } = golongkanKode(k.kode, aktifPer[g], arsipPer[g]);
       if (jenis === "arsip") continue;
+      if (matiPada(g, k.kode) > (Date.parse(k.sejak ?? "") || Infinity)) continue;
       const mirip = jenis === "baru" ? kodeMirip(k.kode, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       // Di-✕ ramai-ramai oleh pemain dan tak ada sumber lain yang mencatatnya aktif →
