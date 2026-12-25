@@ -1044,6 +1044,28 @@ test("Skibidi Tower Defense: 14 kode resmi tercatat, superbased dan CHRISTMAS202
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Fish for Secret Animals: 16 kode resmi aktif dengan ejaan aslinya, tabel lengkap, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const id = "fish-for-secret-animals", c = catatanGame(id), manual = pesanManual().filter((p) => p.game === id);
+  const d = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T14:00:00Z"), manual });
+  const aktif = [...d.aktif.get(id), ...d.lama.get(id)]; // 4 kode pertama lewat 30 hari: pengumumannya tinggal mengonfirmasi catatan sumber lain
+  assert.deepEqual([d.aktif.get(id).length, d.lama.get(id).length], [12, 4]);
+  assert.equal(aktif.find((k) => k.code === "FISHFORANIMALS").reward, "3 Rainbow Worms and 1 Jackpot Bait");
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), aktif.map((k) => k.code).sort());
+  for (const e of c.ejaan) assert.ok(aktif.some((k) => k.code === e.kode), e.kode);
+  assert.deepEqual(c.tabel.map((x) => x.data.en.length), [36, 18, 5]);
+  assert.deepEqual(c.tabel[0].data.id[2], ["Gold Rod", "$1.700, x1,61"]);
+  assert.equal(c.angka[0].baris.length, 11, "jumlah mutation di deskripsi panduannya");
+  const ikon = c.tabel[2].data.en.map((r) => c.tabel[2].ikon.url(r[0]));
+  for (const b of [...ikon, ...c.update.flatMap((u) => (u.gambar ? [u.gambar.src] : []))]) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
+
 test("Road to Area 51: 9 kode resmi aktif, 3 kode pertama mati, XMASSNOW bukan kode sendiri, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
