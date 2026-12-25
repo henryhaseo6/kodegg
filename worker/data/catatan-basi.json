@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T07:06:51.790Z",
+ "updatedAt": "2026-12-25T07:48:19.222Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,22 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1585923044432551997",
+   "game": "ascendia-online",
+   "waktu": "2026-12-25T07:31:46.018Z",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Event Natal mundur, jamnya belum pasti — Halaman event Roblox-nya sekarang menulis 25 Desember pukul 19.00 WIB sampai 26 Desember pukul 23.00 WIB. Tapi di Discord developer lalu menulis \"tomorrow around 7pm gmt\" (02.00 WIB) tanpa tanggal, dan bahwa updatenya masih dikerjakan untuk membereskan bug. Isinya dungeon Natal dengan boss dan senjata eksklusif, dan kode baru dijanjikan bersamanya.",
+     "jenis": "berubah",
+     "kutipan": "The XMAS Floor Update drops 25 December 2026 20:00 UTC",
+     "alasan": "Catatan masih bilang jamnya belum pasti (halaman Roblox 25 Des 19.00 WIB), sekarang disebut 20.00 UTC, yaitu 03.00 WIB 26 Des."
     }
    ]
   }
@@ -469,6 +485,11 @@
   "1585914854466654249": "f69f636004e1",
   "1585914889548075053": "78d61333fce4",
   "1585914921017679983": "59b5c14f0610",
-  "1585915044300988627": "41b3d3486017"
+  "1585915044300988627": "41b3d3486017",
+  "1585923044432551997": "b4ea10d52336",
+  "1585923427984744490": "4cd445bbd5ff",
+  "1585923464827768893": "ba0c74f7c425",
+  "1585923661230243864": "2fead5976fd3",
+  "1585918763344072735": "6c2b08ebfa1b"
  }
 }
