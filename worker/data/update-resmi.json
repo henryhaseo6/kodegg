@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T07:21:38.069Z",
+ "updatedAt": "2026-12-25T07:42:22.244Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -852,6 +852,21 @@
    }
   ],
   "ascendia-online": [
+   {
+    "id": "1585923044432551997",
+    "waktu": "2026-12-25T07:31:46.018Z",
+    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850",
+    "jenis": "jadwal",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Floor Update Natal membawa dungeon dengan boss eksklusif",
+     "en": "Christmas Floor Update brings a dungeon with an exclusive boss"
+    },
+    "isi": {
+     "id": "Floor Update bertema Natal dijadwalkan rilis pada 25 Desember 2026. Isinya dungeon Natal dengan boss dan weapon eksklusif.",
+     "en": "The Christmas-themed Floor Update is scheduled for 25 December 2026. It includes a Christmas dungeon with an exclusive boss and weapon."
+    }
+   },
    {
     "id": "1585130390471966777",
     "waktu": "2026-12-22T21:33:34.351Z",
@@ -9594,7 +9609,11 @@
   "1585914854466654249": "f69f636004e1",
   "1585914889548075053": "78d61333fce4",
   "1585914921017679983": "59b5c14f0610",
-  "1585918763344072735": "6c2b08ebfa1b"
+  "1585918763344072735": "6c2b08ebfa1b",
+  "1585923464827768893": "ba0c74f7c425",
+  "1585923044432551997": "b4ea10d52336",
+  "1585923661230243864": "2fead5976fd3",
+  "1585923427984744490": "4cd445bbd5ff"
  },
  "ditahan": []
 }
