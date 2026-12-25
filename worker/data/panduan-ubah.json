@@ -1093,9 +1093,68 @@
    "pesan": "1586017828580888658",
    "waktu": "2026-12-25T13:45:14.452Z",
    "url": "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "angka lamanya tak disebut developer",
-   "pada": "2026-12-25T13:58:20.862Z"
+   "pada": "2026-12-25T13:58:20.862Z",
+   "sebab": "ditutup",
+   "diputus": "2026-12-25T14:38:31.578Z"
+  },
+  {
+   "id": "fd6aed2951",
+   "kunci": [
+    "baris",
+    "Which engines fit each car",
+    "Nisho Zenith Apex-R"
+   ],
+   "bagian": "Which engines fit each car",
+   "nama": "Nisho Zenith Apex-R",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Bawaan 3.8L twin-turbo V6. Bisa diganti 1.3L Twin-Rotor.",
+    "en": "Comes with a 3.8L twin-turbo V6. Takes a 1.3L Twin-Rotor."
+   },
+   "kutipan": "Nisho Zenith Apex-R (stock 3.8L V6): 1.3L Twin-Rotor, 1.6L Inline-4, 2.6L Inline-6, 5.7L V8",
+   "alasan": "Apex-R sekarang bisa dipasang 1.6L Inline-4, 2.6L Inline-6, dan 5.7L V8, bukan cuma Twin-Rotor.",
+   "baru": {
+    "id": "Bawaan 3.8L twin-turbo V6. Bisa diganti 1.3L Twin-Rotor, 1.6L Inline-4, 2.6L Inline-6, atau 5.7L V8.",
+    "en": "Comes with a 3.8L twin-turbo V6. Takes a 1.3L Twin-Rotor, 1.6L Inline-4, 2.6L Inline-6, or 5.7L V8."
+   },
+   "game": "mechanic-legends-wffi",
+   "pesan": "1586026555962818744",
+   "waktu": "2026-12-25T14:22:44.666Z",
+   "url": "https://discord.com/channels/1491314257126756352/1569478213246255104/1586026416611528746",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-25T14:38:02.194Z"
+  },
+  {
+   "id": "f1e22c15b8",
+   "kunci": [
+    "baris",
+    "Which engines fit each car",
+    "Vendetta XR"
+   ],
+   "bagian": "Which engines fit each car",
+   "nama": "Vendetta XR",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Bawaan 5.7L V8. Bisa diganti 1.6L Inline-4 atau 2.6L Inline-6.",
+    "en": "Comes with a 5.7L V8. Takes a 1.6L Inline-4 or 2.6L Inline-6."
+   },
+   "kutipan": "Mizora MT7 (stock 1.3L Twin-Rotor): 1.6L Inline-4, 2.6L Inline-6, 5.7L V8",
+   "alasan": "Mizora MT7 belum ada di tabel, padahal sudah ada daftar mesin yang cocok.",
+   "baru": {
+    "id": "Bawaan 1.3L Twin-Rotor. Bisa diganti 1.6L Inline-4, 2.6L Inline-6, atau 5.7L V8.",
+    "en": "Comes with a 1.3L Twin-Rotor. Takes a 1.6L Inline-4, 2.6L Inline-6, or 5.7L V8.",
+    "nama": "Mizora MT7"
+   },
+   "game": "mechanic-legends-wffi",
+   "pesan": "1586026555962818744",
+   "waktu": "2026-12-25T14:22:44.666Z",
+   "url": "https://discord.com/channels/1491314257126756352/1569478213246255104/1586026416611528746",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-25T14:38:02.194Z"
   }
  ],
  "dibaca": {
@@ -1588,6 +1647,8 @@
   "1586022860617555969": "0c497fb9a426",
   "1586022773262909481": "236a6dbacb84",
   "1586021356405792849": "38a7461c770b",
-  "1586023401951568116": "f59a107ad736"
+  "1586023401951568116": "f59a107ad736",
+  "1586026724750004386": "2261666ce530",
+  "1586026555962818744": "412893d6c6f7"
  }
 }

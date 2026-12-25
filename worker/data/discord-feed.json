@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:12:27.979Z",
+ "updatedAt": "2026-12-25T14:32:26.430Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,8 +31,8 @@
   "1583708059933614231": "1585954604246634549",
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
-  "1584088213268594859": "1585966104671690753",
-  "1584114733475438642": "1586022860617555969",
+  "1584088213268594859": "1586025449321140345",
+  "1584114733475438642": "1586026724750004386",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,36 +42,6 @@
   "1586003492919709857": "1586019191775830027"
  },
  "pesan": [
-  {
-   "id": "1583892769787740334",
-   "waktu": "2026-12-19T17:04:23.622000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583720521256673341",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134121556515184781> New Challenge Cycle for \"Endstate Matrix\" Coming Soon! After the Version 4.0 update, Endstate Matrix will enter its third"
-  },
-  {
-   "id": "1583900763204223138",
-   "waktu": "2026-12-19T17:36:09.401000+00:00",
-   "jenis": "follow",
-   "game": "volleyballlegends",
-   "platform": "roblox",
-   "server": "Volleyball Legends #「📢」announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1583900808142127228",
-   "waktu": "2026-12-19T17:36:20.115000+00:00",
-   "jenis": "follow",
-   "game": "volleyballlegends",
-   "platform": "roblox",
-   "server": "Volleyball Legends #「📣」sub-announcements",
-   "kandidat": []
-  },
   {
    "id": "1583927547081785365",
    "waktu": "2026-12-19T19:22:35.175000+00:00",
@@ -6977,7 +6947,7 @@
    "kandidat": [
     {
      "kode": "SKYHIGH59",
-     "status": "aktif"
+     "status": "baru"
     }
    ],
    "cuplikan": "<@&1579072161619116207> Thank you guys for 10k members!!! **New Features in this patch:** - Growth stages now give __permanent__ training boosts, this should help with the midgame and lessening the Ascension grind ⚡ - Stamina current AFK kick prevention (No need for autoclickers ",
@@ -15179,7 +15149,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1170263618951102&set=a.244977714813035&type=3 Clarification Regarding Rumors of State of Power Gameplay Changes We have recently noticed rumors c Clarification Regarding Rumors of State of Power Gamepl",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586017679905394850",
@@ -15335,6 +15306,54 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Also... we've got a little Christmas code for you all! MERRYCHRISTMAS - 250,000 Gems (Level 25+) - 25,000 Ore - 2,500 Crest Tokens",
+   "ai": true
+  },
+  {
+   "id": "1586025449321140345",
+   "waktu": "2026-12-25T14:18:54.046000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1586015142867632188",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1170263618951102&set=a.244977714813035&type=3 Clarification Regarding Rumors of State of Power Gameplay Changes We have recently noticed rumors c Clarification Regarding Rumors of State of Power Gamepl"
+  },
+  {
+   "id": "1586026555962818744",
+   "waktu": "2026-12-25T14:22:44.666Z",
+   "game": "mechanic-legends-wffi",
+   "platform": "roblox",
+   "server": "Mechanic Legends",
+   "url": "https://discord.com/channels/1491314257126756352/1569478213246255104/1586026416611528746",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**🔧 Engine Swaps: which cars take which engines** Stock engine only: Avelin Speedster, Avelin Vektor GT, Avelin Vektor GT Aero, Brawler Venom, Brawler Venom ATK, Falken Crest, Falken R64 Turbo, Falken Strada GT, Falken Veloce GT, Ferrucna Taurino, Hudson LM, Hoshin Pei, Nisho Z6",
+   "ai": true
+  },
+  {
+   "id": "1586026724750004386",
+   "waktu": "2026-12-25T14:23:26.628Z",
+   "game": "anime-pixel-legends",
+   "platform": "roblox",
+   "server": "Anime Pixel Legends",
+   "url": "https://discord.com/channels/1571332677007704127/1571333480300945448/1586026592612913203",
+   "channelAsal": "Anime Pixel Legends #update-log",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "250K Gems + 25K Ore + 2,500 Crest Tokens",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**🎄 DECEMBER 25 — PIXELMAS UPDATE** 🎁 Pixelmas - 12 Days of Free Presents - Christmas Bingo with daily challenges and rewards - Santa's Sleigh server-wide rewards - Welcome Back rewards - Exclusive Pixelmas 2026 title 🎭 Masks and Reapers - 12 new limited fighters - New Divine ",
    "ai": true
   }
  ]

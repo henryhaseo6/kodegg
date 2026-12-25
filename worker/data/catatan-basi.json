@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:17:58.384Z",
+ "updatedAt": "2026-12-25T14:37:43.205Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -64,6 +64,22 @@
      "jenis": "tambahan",
      "kutipan": "Comes with the exclusive Aurora mutation, granting 150x Cash and stacking with other mutations!",
      "alasan": "Catatan belum punya mutation Aurora dengan boost 150x Cash; peluangnya belum disebut, jadi belum bisa dilengkapi."
+    }
+   ]
+  },
+  {
+   "id": "1586026555962818744",
+   "game": "mechanic-legends-wffi",
+   "waktu": "2026-12-25T14:22:44.666Z",
+   "url": "https://discord.com/channels/1491314257126756352/1569478213246255104/1586026416611528746",
+   "poin": [
+    {
+     "no": "angka2.ket",
+     "bagian": "Mesin yang cocok untuk tiap mobil",
+     "teks": "Tabel resmi developer, 29 Oktober, ditambah mesin rotary dari update 7 Desember. Mobil yang rilis sesudahnya belum ada di tabel itu.",
+     "jenis": "tambahan",
+     "kutipan": "Mizora MT7 (stock 1.3L Twin-Rotor): 1.6L Inline-4, 2.6L Inline-6, 5.7L V8",
+     "alasan": "Catatan belum punya baris MT7 di tabel mesin, sekarang ada: stock 1.3L Twin-Rotor bisa ganti ke 1.6L, 2.6L, dan 5.7L V8."
     }
    ]
   }
@@ -564,6 +580,8 @@
   "1586022860617555969": "0c497fb9a426",
   "1586022773262909481": "236a6dbacb84",
   "1586021356405792849": "38a7461c770b",
-  "1586023401951568116": "f59a107ad736"
+  "1586023401951568116": "f59a107ad736",
+  "1586026724750004386": "2261666ce530",
+  "1586026555962818744": "412893d6c6f7"
  }
 }
