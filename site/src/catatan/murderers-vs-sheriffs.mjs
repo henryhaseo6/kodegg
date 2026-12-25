@@ -90,7 +90,7 @@ export default {
     },
     {
       judul: t("Yang lain selama Natal 2026", "Everything else for Christmas 2026"),
-      ket: t("Dari dua update Desember sebelum ELFECTION.", "From the two December updates before ELFECTION."),
+      ket: t("Dari dua update Desember sebelum ELFECTION. Limited stock Natal ada di tabelnya sendiri.", "From the two December updates before ELFECTION. Christmas limited stock has its own table."),
       baris: [
         { nama: "Advent Calendar", id: "14 hari hadiah, termasuk Krampus Flintlock (Mythic), Golden Chime (Mythic), dan Polaris Wish (Ancient).", en: "14 days of rewards, including the Krampus Flintlock (Mythic), Golden Chime (Mythic) and Polaris Wish (Ancient)." },
         { nama: "Christmas Event Pass", id: "25 hadiah, termasuk Build a Snowman Emote, Evergreen Snowglass Gun, Snowball Launcher Gun, dan Krampus Blade (Ancient).", en: "25 rewards, including the Build a Snowman Emote, Evergreen Snowglass Gun, Snowball Launcher Gun and Krampus Blade (Ancient)." },
