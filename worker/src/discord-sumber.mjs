@@ -230,6 +230,9 @@ export const SERVER_RESMI = [
   // Survive Dr Doom (25 Des 2026): #announcements menaut place 96834120797459 dan grup Highlands St (41864646), pemilik gamenya di
   // Roblox, dan papan kodenya "Updates by itself from the game". Undangan ini kedaluwarsa 11 Jan 2027: minta yang permanen.
   { guildId: "1579728667465224235", game: "survive-dr-doom", platform: "roblox", server: "Survive Dr. Doom", invite: "https://discord.gg/fHZJuBbpH" },
+  // Doomsday Defense (25 Des 2026): kode, waktu update, dan nama event di #annoucements cocok dengan event resminya di Roblox (grup
+  // Average Anime Tower Defense, 639876171), dan semua kode #codes jalan di gamenya menurut Den. Undangannya permanen (API undangan).
+  { guildId: "1580292175906869372", game: "doomsday-defense", platform: "roblox", server: "Doomsday Defense", invite: "https://discord.gg/rKG6DBgQ8b" },
   // Get A Grip (24 Des 2026): server studionya, Intermediate Studios, bernama sama dengan grup pemilik gamenya di Roblox (33026353).
   // #announcements menaut place 76145207802145 dan grup itu, dan update 18 Des cocok dengan event resminya. Undangannya permanen,
   // dicek lewat API undangan Discord. Servernya juga memuat game lain studio ini.
@@ -278,6 +281,9 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  "1580407051983786115": { guildId: "1580292175906869372", nama: "annoucements" }, // Doomsday Defense (ejaan channel-nya memang begitu)
+  "1580407034581491712": { guildId: "1580292175906869372", nama: "codes" },
+  "1584247412925538344": { guildId: "1580292175906869372", nama: "updatelog" },
   "1551691084508307609": { guildId: "1551684901907210300", nama: "announcements" }, // Huss Valley
   "1551691086504923206": { guildId: "1551684901907210300", nama: "game-updates" },
   "1557013246823895061": { guildId: "1551684901907210300", nama: "sub-announcements" },

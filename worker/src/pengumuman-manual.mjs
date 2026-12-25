@@ -372,6 +372,20 @@ export const PENGUMUMAN_MANUAL = [
   // dicari pemain di lobby dan hurufnya tak pernah ditulis di Discord, jadi TIDAK dicatat.
   { game: "ability-craft", platform: "roblox", waktu: "2026-12-19T19:23:43Z", server: "Ability Craft #codes", url: "https://discord.com/channels/1574625832016678944/1578183676036915230/1583927835167555776", dariTeks: true, berlaku: "2026-12-26T19:12:00Z",
     teks: "As promised, use code `HYPE26` for 5 free Hype Packs!\nredeem hype packs in the Shop", kode: [{ code: "HYPE26", reward: "5 Hype Packs" }] },
+  // Doomsday Defense — #codes (ekspor pemilik situs 25 Des 2026). Isinya cuma kode, tanpa hadiah dan masa berlaku. Pesan teratasnya
+  // "These will expire next update!" tak menyebut kode yang mana: jadi catatan di halamannya, bukan endsAt. Update 3 dijadwalkan 30 Des
+  // 17.00 UTC → cek kode lama sesudah itu.
+  ...[
+    { waktu: "2026-12-23T23:38:52Z", id: "1585441597812646110", kode: ["2kCCU"] },
+    { waktu: "2026-12-23T17:06:57Z", id: "1585342964798857289", kode: ["1kCCU"] },
+    { waktu: "2026-12-23T17:00:53Z", id: "1585341439670227198", kode: ["Christmas!", "2x!"] },
+    { waktu: "2026-12-20T17:37:12Z", id: "1584263413755027478", kode: ["ChristmasSoon!", "PATCH"] },
+    { waktu: "2026-12-19T22:21:28Z", id: "1583972565926281389", kode: ["NEWLOBBY", "AllAges"] },
+    { waktu: "2026-12-17T04:50:57Z", id: "1582983419686821900", kode: ["UpdateOne", "DoIwannaknow"] },
+  ].map(({ waktu, id, kode }) => ({
+    game: "doomsday-defense", platform: "roblox", waktu, server: "Doomsday Defense #codes", dariTeks: true,
+    url: `https://discord.com/channels/1580292175906869372/1580407034581491712/${id}`, teks: kode.join("\n"), kode: kode.map((code) => ({ code })),
+  })),
   // Survive Dr Doom — #updates dan #codes (ekspor pemilik situs 25 Des 2026). #codes punya papan "ACTIVE CODES" yang diisi sendiri oleh
   // gamenya, dan pada 25 Des isinya hanya tiga kode di bawah → matikanSumber: kode lain yang masih dicatat Den (UPDATE4!, UPDATE4-15MIN,
   // 6KLIKES, 7KLIKES, 8KLIKES) mati. Kode Holiday Update dinyatakan mati 24 Des ("Older update and holiday codes have expired"), walau
