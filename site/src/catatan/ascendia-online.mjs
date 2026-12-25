@@ -19,16 +19,18 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-24T05:18:00Z",
+  diperbarui: "2026-12-25T05:18:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
-      sampai: "2026-12-26T16:00:00Z",
-      id: ["Event Natal, 25 Desember 07.00 WIB", "Ada dungeon Natal dengan boss dan senjata eksklusif. Di halaman event Roblox-nya, event ini berakhir 26 Desember pukul 23.00 WIB."],
-      en: ["Christmas event, 25 December 00:00 UTC", "It brings a Christmas dungeon with an exclusive boss and weapon. On its Roblox event page it ends on 26 December at 16:00 UTC."],
+      // Halaman event Roblox (diubah 25 Des 00.26 UTC): 25 Des 12.00 sampai 26 Des 16.00 UTC. Sesudahnya, 00.28 UTC, developer menulis
+      // "update tomorrow around 7pm gmt" tanpa tanggal, lalu 00.44 bahwa updatenya masih dikerjakan. Tanggalnya tidak ditebak.
+      sampai: "2026-12-27T00:00:00Z",
+      id: ["Event Natal mundur, jamnya belum pasti", "Halaman event Roblox-nya sekarang menulis 25 Desember pukul 19.00 WIB sampai 26 Desember pukul 23.00 WIB. Tapi di Discord developer lalu menulis \"tomorrow around 7pm gmt\" (02.00 WIB) tanpa tanggal, karena bug-nya masih diperbaiki. Isinya dungeon Natal dengan boss dan senjata eksklusif, dan kode baru dijanjikan bersamanya."],
+      en: ["Christmas event delayed, time not certain", "Its Roblox event page now says 25 December, 12:00 UTC to 26 December, 16:00 UTC. On Discord the developer then wrote \"tomorrow around 7pm gmt\" (19:00 UTC) without a date, as bugs are still being fixed. It brings a Christmas dungeon with an exclusive boss and weapon, and new codes are promised with it."],
     },
     {
       sampai: "2026-12-24T14:38:00Z",
