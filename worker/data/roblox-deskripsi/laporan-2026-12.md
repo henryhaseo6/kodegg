@@ -5643,3 +5643,20 @@ Kode:
 
 **Tanpa kode & tanpa catatan (1):** Jungle Life (berubah +4/−3 baris)
 
+## 2026-12-25 17:47 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Tower Defense Simulator · 84044 pemain · [deskripsi](https://www.roblox.com/games/3260590327/)
+Versi 2026-12-25 17:42 UTC · berubah +5/−2 baris
+  + `Version 2.25.0`
+  + `🎁 The Christmas Incident: part 2 of our Christmas event`
+  + `☃️ 30 waves in the dead of winter`
+  + `🔥 Deploy campfires to warm up your freezing troops`
+  + `🎄 New 40 tier battlepass and The Incident crate`
+  − `Version 2.23.0`
+  − `⚡Tower Refresh: Electroshocker`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis. Ajakan join grup untuk $100 tidak dihitung sebagai kode.
+
+**Tanpa kode & tanpa catatan (1):** Enter Brainrot (game baru dipantau / potret pertama)
+

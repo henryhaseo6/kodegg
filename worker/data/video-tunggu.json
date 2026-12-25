@@ -4,30 +4,24 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 172205,
+   "pemain": 154177,
    "jenis": "baru",
    "sejak": "2026-12-25T16:58:58.461Z",
    "kode": [
     {
-     "code": "YOU_ALREADY_GOT_25_LUCKY_SPINS",
-     "reward": null,
+     "code": "KEEP_ON_SPINNING",
+     "reward": "2 Lucky Style Spins",
      "baru": true,
      "resmi": true,
-     "s": "ced1651930",
+     "s": "4042d4ad36",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-25T16:43:08.283Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586061747822002299",
-        "teks": "<@&1331080233956147200>\nFINE!\n\nUSE CODE\nYOU_ALREADY_GOT_25_LUCKY_SPINS\n\n\nEXPIRES in <t:1798217670:R>"
-       },
-       {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-25T16:42:52.455Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586061681434566657",
-        "teks": "YOU_ALREADY_GOT_25_LUCKY_SPINS = 2 Lucky Style Spins (EXPIRES IN 10 MINUTES)"
+        "waktu": "2026-12-25T17:28:49.081Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586073243561754705",
+        "teks": "# NEW CODES\n\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins\nSPINS_TEST_CODE = 5 Normal Style Spins\nKEEP_ON_SPINNING = 2 Lucky Style Spins"
        }
       ]
      }
@@ -66,363 +60,129 @@
     {
      "code": "SPINS_TEST_CODE",
      "reward": "5 Normal Style Spins",
-     "sejak": "2026-12-25T12:59:33.566Z",
+     "sejak": "2026-12-25T17:28:49.081Z",
      "resmi": true,
-     "date": "2026-12-25T12:59:33.566Z"
+     "date": "2026-12-25T17:28:49.081Z"
     },
     {
-     "code": "YOU_ALREADY_GOT_25_LUCKY_SPINS",
-     "reward": "",
-     "sejak": "2026-12-25T16:43:08.283Z",
+     "code": "KEEP_ON_SPINNING",
+     "reward": "2 Lucky Style Spins",
+     "sejak": "2026-12-25T17:28:49.081Z",
      "resmi": true,
-     "date": "2026-12-25T16:43:08.283Z"
+     "date": "2026-12-25T17:28:49.081Z"
     }
    ]
   },
-  "roblox:voxel-wars": {
-   "nama": "Voxel Wars",
-   "slug": "voxel-wars",
-   "pemain": 39723,
-   "jenis": "baru",
-   "sejak": "2026-12-25T16:58:58.461Z",
-   "kode": [
-    {
-     "code": "CHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "65d9527232",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes",
-        "waktu": "2026-12-25T16:28:29.296Z",
-        "url": "https://discord.com/channels/1568452897853677630/1570934295105904660/1586058061083181109",
-        "teks": "CHRISTMAS"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HOLIDAY",
-     "reward": "1 Holiday Crate",
-     "resmi": true,
-     "s": "b6add23316",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes (dimasukkan manual)",
-        "waktu": "2026-12-14T12:01:00Z",
-        "teks": "HOLIDAY"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CLANS",
-     "reward": "1 Warcry Weapon Skin",
-     "resmi": true,
-     "s": "6fb91d0d9a",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes (dimasukkan manual)",
-        "waktu": "2026-12-10T12:29:00Z",
-        "teks": "CLANS"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HIGHTIDE",
-     "reward": "Outfit",
-     "resmi": true,
-     "s": "7e46cd5dd0",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Outfit",
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes (dimasukkan manual)",
-        "waktu": "2026-11-28T15:58:00Z",
-        "teks": "HIGHTIDE"
-       }
-      ]
-     }
-    },
-    {
-     "code": "FREESCRAP",
-     "reward": "500 Scrap",
-     "resmi": true,
-     "s": "b3cbba5a53",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Scrap",
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes (dimasukkan manual)",
-        "waktu": "2026-11-19T11:05:00Z",
-        "teks": "new code\nFREESCRAP"
-       }
-      ]
-     }
-    },
-    {
-     "code": "WARFRONT",
-     "reward": "1 Weapon Crate",
-     "resmi": true,
-     "s": "b3f7e0d616",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Weapon Crate",
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes (dimasukkan manual)",
-        "waktu": "2026-11-18T10:06:00Z",
-        "teks": "Use code \"WARFRONT\" for a surprise"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWFIT",
-     "reward": "Outfit Crate",
-     "s": "6e496bcaa9",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Outfit Crate",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "CHRISTMAS",
-     "reward": "",
-     "sejak": "2026-12-25T16:28:29.296Z",
-     "resmi": true,
-     "date": "2026-12-25T16:28:29.296Z"
-    }
-   ]
-  },
-  "roblox:jungle-life": {
-   "nama": "Jungle Life",
-   "slug": "jungle-life",
-   "pemain": 1625,
-   "jenis": "baru",
-   "sejak": "2026-12-25T16:58:58.461Z",
-   "kode": [
-    {
-     "code": "KINGLOUIE",
-     "reward": "free coins",
-     "baru": true,
-     "resmi": true,
-     "s": "792558eb1e",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Jungle Life (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-25T16:00:00Z",
-        "url": "https://www.roblox.com/events/7055630523357594197",
-        "teks": "Code KINGLOUIE for free coins"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ANACONDA",
-     "reward": "300 Coins",
-     "s": "13885d9218",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "300 Coins",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…grow up in the wild jungle.\n\n🍖 Hunt prey or forage, and find water to survive\n🐾 Team up with friends as a pack, troop or family\n🍼 Raise a family: babies spawn at their mother\n🦧 Swing through the jungle as an Orangutan\n🐍 Swim and constrict prey as a giant Anaconda\n🦜 Fly as a Macaw and build a nest\n🎨 Unlock skins and custom looks for your animals\n🏅 Complete quests and earn badges\n\nPlay as a Tiger, Jaguar, Gorilla, Orangutan, Anaconda, Giant Panda, Asian Elephant, Okapi, Capybara or Macaw!\n\n👥 Join the NOYO group for…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DUMBO",
-     "reward": "750 Coins",
-     "s": "e7965c960e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "750 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "KUNGFU",
-     "reward": "Coins",
-     "s": "0e6c76b57c",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "JAGUAR",
-     "reward": "350 Coins",
-     "s": "bf6efb192d",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "350 Coins",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🦧 NEW: Orangutan! Swing on vines, climb trees and grab enemies to throw them away!\n\n🐅 Jungle Life is a rainforest animal survival game on Roblox! Be born as a baby tiger, gorilla, jaguar or capybara and grow up in the wild jungle.\n\n🍖 Hunt prey or forage, and find water to survive\n🐾 Team up with friends as a pack, troop or family\n🍼 Raise a family: babies spawn at their mother\n🦧 Swing through the jungle as an Orangutan\n🐍 Swim and constrict…"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "KINGLOUIE",
-     "reward": "free coins",
-     "sejak": "2026-12-25T16:00:00.000Z",
-     "resmi": true,
-     "date": "2026-12-25T16:00:00.000Z"
-    }
-   ]
-  },
-  "roblox:demon-soul-simulator": {
-   "nama": "Demon Soul Simulator",
-   "slug": "demon-soul-simulator",
-   "pemain": 985,
-   "jenis": "baru",
-   "sejak": "2026-12-25T15:34:41.718Z",
-   "kode": [
-    {
-     "code": "x26ginger24",
-     "reward": "24 Gingerbread Men",
-     "baru": true,
-     "resmi": true,
-     "s": "5c2604aef8",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to play Demon Soul Simulator!\n\n⚔️ FIGHT MOBS & COLLECT SOULS!\n🎲 ROLL FOR RARE DEMON SLAYER HEROES!\n⚡ UNLOCK CRAZY BREATHING TECHNIQUES!\n💥 UPGRADE & DOMINATE THE BOSSES!\n\n🎄 Christmas Codes:\n🍪 x26ginger24 → 24 Gingerbread Men\n🎁 x26mythic10 → 10 Mythical Chests\n⏰ Ends Jan 12, 00:00 UTC\nJoin dc group to get more code !\n\nTags:\n🏷️  #DemonSlayer #Simulator #Anime #Gacha #RPG #Grind"
-       }
-      ]
-     }
-    },
-    {
-     "code": "x26mythic10",
-     "reward": "10 Mythical Chests",
-     "baru": true,
-     "resmi": true,
-     "s": "12ae47bb7b",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to play Demon Soul Simulator!\n\n⚔️ FIGHT MOBS & COLLECT SOULS!\n🎲 ROLL FOR RARE DEMON SLAYER HEROES!\n⚡ UNLOCK CRAZY BREATHING TECHNIQUES!\n💥 UPGRADE & DOMINATE THE BOSSES!\n\n🎄 Christmas Codes:\n🍪 x26ginger24 → 24 Gingerbread Men\n🎁 x26mythic10 → 10 Mythical Chests\n⏰ Ends Jan 12, 00:00 UTC\nJoin dc group to get more code !\n\nTags:\n🏷️  #DemonSlayer #Simulator #Anime #Gacha #RPG #Grind"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "x26ginger24",
-     "reward": "24 Gingerbread Men",
-     "firstSeenAt": "2026-12-25T09:02:02.864Z",
-     "resmi": true,
-     "date": "2026-12-25T09:02:02.864Z"
-    },
-    {
-     "code": "x26mythic10",
-     "reward": "10 Mythical Chests",
-     "firstSeenAt": "2026-12-25T09:02:02.864Z",
-     "resmi": true,
-     "date": "2026-12-25T09:02:02.864Z"
-    }
-   ]
-  },
-  "roblox:sneak-out-with-friends": {
-   "nama": "SNEAK OUT WITH FRIENDS!",
-   "slug": "sneak-out-with-friends",
-   "pemain": 2230,
+  "roblox:enter-brainrot": {
+   "nama": "Enter Brainrot",
+   "slug": "enter-brainrot",
+   "pemain": 2126,
    "jenis": "susulan",
-   "sejak": "2026-12-25T16:58:58.461Z",
+   "sejak": "2026-12-25T17:47:45.268Z",
    "kode": [
     {
-     "code": "SNEAKY",
-     "reward": null,
-     "resmi": true,
-     "s": "0ea9015576",
+     "code": "Steak",
+     "reward": "1 Mystery Box",
+     "s": "6fdc3dd8e4",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ract your family, and team up with friends to pull off the ultimate escape.\n\n🔥 **50+ LEVELS TO CONQUER**\n🕵️ **DON'T GET CAUGHT!**\n🎒 **UNLOCK SPECIAL CLASSES**\n👥 **ESCAPE WITH YOUR FRIENDS**\n\n**THE PARTY WON'T WAIT FOREVER. CAN YOU MAKE IT OUT?**\n\nCODES: 🚨SNEAKY, PARTYTIME AND LIGHTSOUT🚨"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Mystery Box",
+      "resmi": []
+     }
+    }
+   ]
+  },
+  "roblox:car-soccer": {
+   "nama": "Car Soccer",
+   "slug": "car-soccer",
+   "pemain": 2024,
+   "jenis": "susulan",
+   "sejak": "2026-12-25T17:47:45.268Z",
+   "kode": [
+    {
+     "code": "SEASON1YAY",
+     "reward": "10,000 Credits",
+     "s": "6a749c12d6",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10,000 Credits",
+      "resmi": []
      }
     },
     {
-     "code": "PARTYTIME",
-     "reward": null,
-     "resmi": true,
-     "s": "a516afbb7f",
+     "code": "EMOTESET",
+     "reward": "4 Emotes",
+     "s": "97dba9ba41",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…r family, and team up with friends to pull off the ultimate escape.\n\n🔥 **50+ LEVELS TO CONQUER**\n🕵️ **DON'T GET CAUGHT!**\n🎒 **UNLOCK SPECIAL CLASSES**\n👥 **ESCAPE WITH YOUR FRIENDS**\n\n**THE PARTY WON'T WAIT FOREVER. CAN YOU MAKE IT OUT?**\n\nCODES: 🚨SNEAKY, PARTYTIME AND LIGHTSOUT🚨"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "4 Emotes",
+      "resmi": []
      }
     },
     {
-     "code": "LIGHTSOUT",
-     "reward": null,
-     "resmi": true,
-     "s": "272588dd99",
+     "code": "HAPPYTHANKSGIVING",
+     "reward": "25,000 Credits and an Emote",
+     "s": "a185c29bea",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…team up with friends to pull off the ultimate escape.\n\n🔥 **50+ LEVELS TO CONQUER**\n🕵️ **DON'T GET CAUGHT!**\n🎒 **UNLOCK SPECIAL CLASSES**\n👥 **ESCAPE WITH YOUR FRIENDS**\n\n**THE PARTY WON'T WAIT FOREVER. CAN YOU MAKE IT OUT?**\n\nCODES: 🚨SNEAKY, PARTYTIME AND LIGHTSOUT🚨"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25,000 Credits and an Emote",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BIGUPDATE",
+     "reward": "3,000 Credits",
+     "s": "a03a53f3c4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3,000 Credits",
+      "resmi": []
+     }
+    },
+    {
+     "code": "JOINTHEGROUP",
+     "reward": "6,000 Credits",
+     "s": "cc0817f38a",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "6,000 Credits",
+      "resmi": []
+     }
+    },
+    {
+     "code": "OVERHAUL",
+     "reward": "2,500 Credits",
+     "s": "7aceabd6b9",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "2,500 Credits",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SEASON1",
+     "reward": "5,000 Credits",
+     "s": "611fd5ba91",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5,000 Credits",
+      "resmi": []
      }
     }
    ]

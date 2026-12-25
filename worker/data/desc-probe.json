@@ -2161,6 +2161,26 @@
    "tulis": "Effect",
    "pertama": 1797617718349,
    "terakhir": "2026-12-25"
+  },
+  "incident": {
+   "tulis": "Incident",
+   "pertama": 1798220824813,
+   "terakhir": "2026-12-25"
+  },
+  "campfires": {
+   "tulis": "campfires",
+   "pertama": 1798220824813,
+   "terakhir": "2026-12-25"
+  },
+  "warm": {
+   "tulis": "warm",
+   "pertama": 1798220824813,
+   "terakhir": "2026-12-25"
+  },
+  "freezing": {
+   "tulis": "freezing",
+   "pertama": 1798220824813,
+   "terakhir": "2026-12-25"
   }
  },
  "mini-war": {
@@ -117570,6 +117590,18 @@
   "value": {
    "tulis": "value",
    "pertama": 1798184866254,
+   "terakhir": "2026-12-25"
+  }
+ },
+ "enter-brainrot": {
+  "habitat": {
+   "tulis": "habitat",
+   "pertama": 1798220824813,
+   "terakhir": "2026-12-25"
+  },
+  "monkeyman": {
+   "tulis": "MonkeyMan",
+   "pertama": 1798220824813,
    "terakhir": "2026-12-25"
   }
  }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:01:21.931Z",
+ "updatedAt": "2026-12-25T17:42:26.517Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586062788910907475",
+  "1584114733475438642": "1586075908673114183",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,42 +42,6 @@
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584092955977978012",
-   "waktu": "2026-12-20T06:19:51.729000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584089250062667789",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134483936751284589> NTE Nitsa Character PV | Doing My Best Finish the arrest. Write up the work reports. And do my very best to help out my senpais in ETD-6! I've still got a lot to learn, but I'm ready to take on every challeng"
-  },
-  {
-   "id": "1584092957857030194",
-   "waktu": "2026-12-20T06:19:52.177000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584089251258310687",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134483937472766174> ▼ HD Version https://t.co/C9ZZiH4UPZ NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters Nitsa &amp; Ellie. Download today &gt;&gt; https://t.co/vTlT0Z6330 #NTE #Ne"
-  },
-  {
-   "id": "1584093692879183914",
-   "waktu": "2026-12-20T06:22:47.420000+00:00",
-   "game": "gi",
-   "platform": "mobile",
-   "server": "Genshin Impact Official",
-   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584058155980169267",
-   "channelAsal": "Genshin Impact Official #genshin-twitter",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2134499037495591372 \"This love... all along, it was mine.\" | The Tsaritsa's Recollection #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon When love is only spoken of, it's easy to wonder if it's nothing more than a fantasy we in"
-  },
   {
    "id": "1584098445260628013",
    "waktu": "2026-12-20T06:41:40.476000+00:00",
@@ -15399,7 +15363,7 @@
     {
      "code": "YOU_ALREADY_GOT_25_LUCKY_SPINS",
      "reward": null,
-     "endsAt": null
+     "endsAt": "2026-12-25T16:54:30.000Z"
     }
    ],
    "kanal": "1584114733475438642",
@@ -15455,6 +15419,77 @@
    "platform": "mobile",
    "server": "AFK Arena #hero-profile",
    "kandidat": []
+  },
+  {
+   "id": "1586067256004321483",
+   "waktu": "2026-12-25T17:04:18.982Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1579629444715515935/1586067077519642871",
+   "channelAsal": "Ability Craft #server-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1579718513826865232> I should point something out regarding the Moderator Application here clearly: # DO NOT USE AI IN YOUR MODERATOR APPLICATION!!! We know whether it's AI or not, and doing so will leave you staff blacklisted. Heck, we've already found one that was made by AI",
+   "ai": true
+  },
+  {
+   "id": "1586074771177865429",
+   "waktu": "2026-12-25T17:30:16.991Z",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586073612283019374",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The January StarLight exclusive skin - Lukas \"Wildfang Reckoner\" will be available on 01/01! The exclusive Trail Effect and Sacred Statue will also make their debut! Tap the video to check out more about StarLight Membership! https://youtu.be/xkrWnw4v9L0 <:b9:853296952643944652> ",
+   "ai": true
+  },
+  {
+   "id": "1586075908673114183",
+   "waktu": "2026-12-25T17:28:49.081Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586073243561754705",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "UPDATE_101",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "MERRY_CHRISTMAS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "LEAD_FEET_IS_BACK",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": null
+    },
+    {
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Normal Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "KEEP_ON_SPINNING",
+     "reward": "2 Lucky Style Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NEW CODES UPDATE_101 = 5 Lucky Style Spins MERRY_CHRISTMAS = 5 Lucky Style Spins LEAD_FEET_IS_BACK = 5 Lucky Ability Spins SPINS_TEST_CODE = 5 Normal Style Spins KEEP_ON_SPINNING = 2 Lucky Style Spins",
+   "ai": true
   }
  ]
 }
