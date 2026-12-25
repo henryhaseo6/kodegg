@@ -1034,8 +1034,8 @@ test("Skibidi Tower Defense: 14 kode resmi tercatat, superbased dan CHRISTMAS202
   assert.equal(aktif.CHRISTMAS2026, "1,000 Snowflakes");
   for (const e of c.ejaan) assert.ok(e.kode in aktif, e.kode);
   const unit = c.tabel[0], potret = unit.data.en.map((r) => unit.ikon.url(r[0])).filter(Boolean);
-  assert.equal(potret.length, 41);
-  assert.equal(new Set(potret).size, 41);
+  assert.equal(potret.length, 43);
+  assert.equal(new Set(potret).size, 43);
   for (const b of potret) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");

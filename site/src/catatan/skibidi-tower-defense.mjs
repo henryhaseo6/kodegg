@@ -11,9 +11,9 @@ const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/skibidi-tower-defense/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 
 // Render unit dari lampiran #announcements. File-nya tak bernama, jadi dicocokkan dengan daftar unit di pengumuman yang sama (jumlah,
-// urutan, dan cirinya). Yang tak bisa dipastikan (Large/Guardian Clockman, Elf TV Man/Woman) dan yang memuat wajah (Upgraded DJ Toilet)
-// dibiarkan tanpa gambar. Ejaan "Cukcoo" di pengumumannya ditulis Cuckoo.
-const TANPA_GAMBAR = new Set(["Large Clockman", "Guardian Clockman", "Elf TV Man", "Elf TV Woman", "Upgraded DJ Toilet"]);
+// dan cirinya). 16 di antaranya dicek ke nama file di wiki pemain (Fandom, 25 Des 2026), termasuk Guardian (palu) dan Large (meriam) yang
+// mudah tertukar. Yang tak bisa dipastikan (Elf TV Man/Woman) dan yang memuat wajah (Upgraded DJ Toilet) dibiarkan tanpa gambar. Ejaan "Cukcoo" di pengumumannya ditulis Cuckoo.
+const TANPA_GAMBAR = new Set(["Elf TV Man", "Elf TV Woman", "Upgraded DJ Toilet"]);
 const potret = (nama) => (TANPA_GAMBAR.has(nama) ? null : `/assets/catatan/skibidi-tower-defense/unit/${nama.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.webp`);
 const UNIT = [
   ["Upgraded Titan Rocketman", "Tahun Baru 2025", "New Year 2025"],
