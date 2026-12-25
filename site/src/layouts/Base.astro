@@ -4,6 +4,7 @@ import { ADS, adsOn } from "../lib/ads.mjs";
 // Token warna dipindah apa adanya dari wrapper .dc.html agar visual identik.
 import { otherLang } from "../lib/i18n.mjs";
 import AppHitung from "../components/AppHitung.astro";
+import { bahasaApp } from "../lib/bahasa-app.mjs";
 import HitungAnonim from "../components/HitungAnonim.astro";
 import "../styles/fonts.css"; // @font-face self-hosted (public/fonts/*.woff2)
 
@@ -66,6 +67,9 @@ const locale = lang === "id" ? "id_ID" : "en_US";
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:image:alt" content={title} />
+
+    {/* Aplikasi dibuka dalam bahasa yang terakhir dipilih. Di <head> supaya beranda bahasa lama tak sempat tampil. */}
+    <script is:inline set:html={`(${bahasaApp})(window)`} />
 
     {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
 
