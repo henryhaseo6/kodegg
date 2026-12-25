@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:43:42.858Z",
+ "updatedAt": "2026-12-25T01:06:50.267Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -596,6 +596,14 @@
     "judul": "XMAS EVENT",
     "mulai": "2026-12-25T12:00:24.326Z",
     "akhir": "2026-12-26T16:00:24.326Z"
+   }
+  ],
+  "asylum-life": [
+   {
+    "id": "4561177089799225999",
+    "judul": "Upcoming Content",
+    "mulai": "2026-12-25T21:30:10.962Z",
+    "akhir": "2026-12-29T00:00:10.962Z"
    }
   ],
   "avataria-life": [
@@ -1999,7 +2007,7 @@
   "hypershot": [
    {
     "id": "2151415096597938807",
-    "judul": "FREE HUGE GIFT!",
+    "judul": "INSANE BOSS BATTLE & GIFT",
     "mulai": "2026-12-25T16:30:57.425Z",
     "akhir": "2027-01-01T07:00:57.425Z"
    }
@@ -3164,7 +3172,7 @@
    {
     "id": "2333949522580996792",
     "judul": "STEEL BLOCK RUN",
-    "mulai": "2026-12-25T01:05:40.517Z",
+    "mulai": "2026-12-25T02:05:40.517Z",
     "akhir": "2027-01-01T01:05:40.517Z"
    }
   ],
