@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:01:43.394Z",
+  "updatedAt": "2026-12-25T18:23:20.509Z",
   "counts": {
     "active": 108,
     "archived": 200
@@ -278,22 +278,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -306,6 +290,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -800,7 +800,7 @@
         "en": "Greetings, Captains! v9.2 \"Alone in the Vast Beyond\" is coming soon, along with the new AstralOp \"Vita\", Divine Key \"Feather-Decked Terminal\", and more! Participate in the bonuses ",
         "id": "Halo, Kapten! v9.2 \"Jelajah Cakrawala dalam Kesendirian\" akan segera di-update! Konten AstralOp baru \"Vita\", Divine Key \"Feather-Decked Terminal\", dan lainnya akan segera hadir! Ik"
       },
-      "image": null,
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/16/be5a39cdb6a6df9b846cd9f705f7643d_6981076055594608091.png",
       "url": "https://www.hoyolab.com/article/47858469",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-18T11:00:02.000Z"

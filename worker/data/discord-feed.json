@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:01:17.813Z",
+ "updatedAt": "2026-12-25T18:22:48.655Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586075908673114183",
+  "1584114733475438642": "1586086161536000082",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,42 +42,6 @@
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584098445260628013",
-   "waktu": "2026-12-20T06:41:40.476000+00:00",
-   "jenis": "follow",
-   "game": "trench-decay",
-   "platform": "roblox",
-   "server": "TRENCH: DECAY #📝・update-log",
-   "kandidat": []
-  },
-  {
-   "id": "1584101302240026647",
-   "waktu": "2026-12-20T06:53:01.633000+00:00",
-   "game": "hsr",
-   "platform": "mobile",
-   "server": "Honkai: Star Rail Official",
-   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1584058523778547813",
-   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2134499037617266725 \"🎁Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\" 📺:https://t.co/ygJYE4BCVw \"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, prof"
-  },
-  {
-   "id": "1584115360360038531",
-   "waktu": "2026-12-20T05:21:12.059Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584078193411760139",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone Added Monarch Race; Rebalanced Floor 3",
-   "ai": true
-  },
   {
    "id": "1584115472972910622",
    "waktu": "2026-12-18T19:47:39.109Z",
@@ -15489,6 +15453,77 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# NEW CODES UPDATE_101 = 5 Lucky Style Spins MERRY_CHRISTMAS = 5 Lucky Style Spins LEAD_FEET_IS_BACK = 5 Lucky Ability Spins SPINS_TEST_CODE = 5 Normal Style Spins KEEP_ON_SPINNING = 2 Lucky Style Spins",
+   "ai": true
+  },
+  {
+   "id": "1586081705909813290",
+   "waktu": "2026-12-25T17:48:32.304Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1130183265513394176/1586078206358851769",
+   "channelAsal": "Toilet Tower Defense #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "almost 1,000 camera tokens found today/yesterday so far.. 😨 (before today about 1,000 were found, about 2,000 total now!)",
+   "ai": true
+  },
+  {
+   "id": "1586081770309160961",
+   "waktu": "2026-12-25T18:02:06.328Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586081620622839819",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "UPDATE_101",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "MERRY_CHRISTMAS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "LEAD_FEET_IS_BACK",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": null
+    },
+    {
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Normal Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "PLEASE_GIMME_AKARI",
+     "reward": "3 Lucky Style Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NEW CODES UPDATE_101 = 5 Lucky Style Spins MERRY_CHRISTMAS = 5 Lucky Style Spins LEAD_FEET_IS_BACK = 5 Lucky Ability Spins SPINS_TEST_CODE = 5 Normal Style Spins PLEASE_GIMME_AKARI = 3 Lucky Style Spins",
+   "ai": true
+  },
+  {
+   "id": "1586086161536000082",
+   "waktu": "2026-12-25T18:19:39.786Z",
+   "game": "voxel-wars",
+   "platform": "roblox",
+   "server": "Voxel Wars",
+   "url": "https://discord.com/channels/1568452897853677630/1568453075440635954/1586086039146201250",
+   "channelAsal": "Voxel Wars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Merry Christmas everyone! 🎄 A new Voxel Wars update just dropped, live now! ❄️ **What's new:** - New map: Brinewell - New ocean wave system - New weapon class: Carbines, with five guns: ZK-205, QL-192, BC-10, SW-553 and MC-68 - New jet: VF-18, a two seater attack jet - A Battle ",
    "ai": true
   }
  ]
