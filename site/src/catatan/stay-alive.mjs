@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk STAY ALIVE (Roblox, grup definitely not larpers 407506657). Bahan: #announcements, #update-logs, #information, dan
 // #links Discord resminya (21 Okt sampai 13 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs),
 // dua video resmi di #announcements (sabotage 12 Nov, trailer 13 Des), serta deskripsi dan badge resminya di Roblox (22 Des 2026).
+// Ditambah catatan update v0.3.0 dari #update-logs (25 Des 2026 03.47 UTC) dan jumlah kunjungan yang dibaca hari itu.
 //
 // "Bone" di #update-logs adalah Bon. Kecepatannya berubah lima kali; yang dipakai angka terakhir (9 Nov), yang oleh developer disebut
 // sementara. Nama misi dan hadiah Alum-nya serta "MONSTER IS BLINDED FOR 13S" dibaca dari layar di trailer resmi.
@@ -11,28 +12,33 @@ const gbr = (nama, id, en) => ({ src: `/assets/catatan/stay-alive/${nama}.webp`,
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Class, Misi & Teknik Slide", "Classes, Quests & Slide Tech"),
+    topik: t("Mortalis, Class & Event Natal", "Mortalis, Classes & Christmas Event"),
     update: t(
-      "Semua update STAY ALIVE: Pumpkin Rabbit, mode The Hunter, map Pool dan Mansion, sabotage, serta kode yang dirilis bersamanya.",
-      "Every STAY ALIVE update: Pumpkin Rabbit, The Hunter mode, the Pool and Mansion maps, sabotages, and the codes that came along.",
+      "Semua update STAY ALIVE: Mortalis dan Christmas Market, Pumpkin Rabbit, The Hunter, map Pool dan Mansion, dan kode yang dirilis bersamanya.",
+      "Every STAY ALIVE update: Mortalis and the Christmas Market, Pumpkin Rabbit, The Hunter, the Pool and Mansion maps, and the codes that came along.",
     ),
     panduan: t(
-      "Cara bertahan dari Bon di STAY ALIVE: semua class yang diumumkan, misi dan hadiah Alum, blackout, dan cara Launch Hop.",
-      "How to survive Bon in STAY ALIVE: the announced classes, quests and Alum rewards, blackouts, and how to do a Launch Hop.",
+      "Cara bertahan di STAY ALIVE: tiga wujud Mortalis, Snowflakes, semua class yang diumumkan, misi, blackout, dan Launch Hop.",
+      "How to survive in STAY ALIVE: the three forms of Mortalis, Snowflakes, all announced classes, quests, blackouts, Launch Hop.",
     ),
   },
   gambarMilik: "definitely not larpers",
   gambarAsal: t("dari halaman resminya di Roblox dan video resmi di Discord-nya", "comes from its official Roblox page and the official videos on its Discord"),
-  diperbarui: "2026-12-22T07:29:21Z",
+  diperbarui: "2026-12-25T04:32:00Z",
   ringkas: t(
-    "STAY ALIVE adalah game horor petak umpet di Roblox dari grup definitely not larpers. Tiap ronde kamu muncul di titik acak, lalu bertahan selama mungkin dari Bon the Rabbit dan Pumpkin Rabbit, dua monster dari The Walten Files. Kamu selalu bisa respawn, dan makin lama bertahan, makin besar hadiahnya. Rilis akhir Oktober 2026, gamenya sudah dikunjungi lebih dari 15 juta kali.",
-    "STAY ALIVE is a horror hide and seek game on Roblox by the group definitely not larpers. Each round you spawn at a random point and survive as long as you can against Bon the Rabbit and Pumpkin Rabbit, two monsters from The Walten Files. You can always respawn, and the longer you last, the bigger the rewards. Released in late October 2026, it has already passed 15 million visits.",
+    "STAY ALIVE adalah game horor petak umpet di Roblox dari grup definitely not larpers. Tiap ronde kamu muncul di titik acak, lalu bertahan selama mungkin dari Bon the Rabbit dan Pumpkin Rabbit, dua monster dari The Walten Files, dan sejak 25 Desember juga dari Mortalis. Kamu selalu bisa respawn, dan makin lama bertahan, makin besar hadiahnya. Rilis akhir Oktober 2026, gamenya sudah dikunjungi lebih dari 16 juta kali.",
+    "STAY ALIVE is a horror hide and seek game on Roblox by the group definitely not larpers. Each round you spawn at a random point and survive as long as you can against Bon the Rabbit and Pumpkin Rabbit, two monsters from The Walten Files, and since 25 December also Mortalis. You can always respawn, and the longer you last, the bigger the rewards. Released in late October 2026, it has already passed 16 million visits.",
   ),
   mendatang: [
     {
       sampai: "2027-01-01T00:00:00Z",
       id: ["Kode berakhir 31 Desember", "Developer menulis semua kode habis pada 31 Desember 2026, tanpa menyebut jamnya. Tukar HUNTER, P.RABBIT, dan MORT....TY sebelum hari itu."],
       en: ["Codes end on 31 December", "The developer wrote that all codes expire on 31 December 2026, without giving a time. Redeem HUNTER, P.RABBIT and MORT....TY before that day."],
+    },
+    {
+      sampai: "2027-01-15T00:00:00Z",
+      id: ["Event Natal sampai sekitar 14 Januari", "Developer menulis tanggalnya dengan kata mungkin. Pada tanggal yang sama, class Jester tidak lagi bisa dibeli dengan Snowflakes."],
+      en: ["The Christmas event runs until about 14 January", "The developer marked the date with a maybe. That is also the last day to buy the Jester class with Snowflakes."],
     },
   ],
   ejaan: [
@@ -47,19 +53,25 @@ export default {
   tabel: [
     {
       judul: t("Class yang sudah diumumkan", "Classes announced so far"),
-      ket: t("Dari pengumuman resmi, 10 November sampai 13 Desember. Daftar lengkapnya ada di shop dalam game.", "From the official announcements, 10 November to 13 December. The full list is in the in-game shop."),
+      ket: t("Dari pengumuman resmi, 10 November sampai 25 Desember. Daftar lengkapnya ada di shop dalam game, yang sekarang juga menjelaskan tiap class.", "From the official announcements, 10 November to 25 December. The full list is in the in-game shop, which now describes each class too."),
       kolom: { id: ["Class", "Yang diketahui", "Sejak"], en: ["Class", "What is known", "Since"] },
       data: {
         id: [
+          ["Jester", "Membuka surprise box acak yang mengubah stat-nya. Punya 5 tool eksklusif. Bisa dibeli dengan Snowflakes sampai 14 Januari", "25 Des"],
+          ["Warrior", "Memakai battle axe untuk menjatuhkan monster yang menyerang. Bisa juga menghancurkan barikade", "25 Des"],
           ["Ranger", "Membawa Fire Gun yang bisa menghentikan monster. Di trailer resminya, monster buta selama 13 detik", "13 Des"],
-          ["Guard", "Night vision menyala otomatis saat blackout. Cooldown ping 30 detik", "–"],
+          ["Guard", "Diperkuat 25 Desember: ping lebih baik, lebih cepat tanpa penalti, mendeteksi pintu keluar lebih awal, dan punya Beeper pendeteksi monster. Night vision menyala otomatis saat blackout", "–"],
+          ["Scout", "Upgrade keduanya menambah kecepatan gerak. Sebelum 25 Desember upgrade itu tidak bekerja dengan benar", "–"],
           ["Builder", "Satu-satunya class yang tidak bisa melihat dalam gelap saat blackout", "–"],
           ["Explorer", "Kemampuannya tidak dijelaskan di pengumuman", "21 Nov"],
           ["Clockmaker", "Kemampuannya tidak dijelaskan di pengumuman", "21 Nov"],
         ],
         en: [
+          ["Jester", "Opens random surprise boxes that change his stats. Has 5 exclusive tools. Can be bought with Snowflakes until 14 January", "25 Dec"],
+          ["Warrior", "Uses a battle axe to knock down attacking monsters. Can also destroy barricades", "25 Dec"],
           ["Ranger", "Carries a Fire Gun that can stun the monster. In the official trailer the monster is blinded for 13 seconds", "13 Dec"],
-          ["Guard", "Night vision switches on by itself during a blackout. 30-second ping cooldown", "–"],
+          ["Guard", "Buffed on 25 December: better ping, more speed with no penalty, early exit detection, and a Beeper that detects monsters. Night vision switches on by itself during a blackout", "–"],
+          ["Scout", "The second upgrade raises movement speed. Before 25 December it did not work correctly", "–"],
           ["Builder", "The only class that cannot see in the dark during a blackout", "–"],
           ["Explorer", "The announcement does not explain its abilities", "21 Nov"],
           ["Clockmaker", "The announcement does not explain its abilities", "21 Nov"],
@@ -88,8 +100,32 @@ export default {
   ],
   angka: [
     {
+      judul: t("Mortalis dan tiga wujudnya", "Mortalis and his three forms"),
+      ket: t("Dari catatan update resmi 25 Desember. Tiap wujud punya animasi, suara, dan jumpscare sendiri.", "From the official update notes of 25 December. Each form has its own animations, sounds and jumpscares."),
+      baris: [
+        { nama: "The Mimic", id: "Menyamar sebagai pemain dan meniru gerakannya.", en: "Disguises himself as a player and imitates their movements." },
+        { nama: "Peekaboo", id: "Bernyanyi dengan mata tertutup. Diamlah saat dia di dekatmu.", en: "Sings with his eyes closed. Stay still when he is near." },
+        { nama: "The Acrobat", id: "Melompat dan berguling liar menembus kerumunan.", en: "Jumps and rolls wildly through the crowd." },
+        { nama: "Santa", id: "Saat pintu keluar terbuka, Mortalis berubah jadi Santa. Tertangkap olehnya memberi 10 Snowflakes.", en: "When the exits open, Mortalis turns into Santa. Getting caught by him gives you 10 Snowflakes." },
+      ],
+    },
+    {
+      judul: t("Event Natal dan Snowflakes", "Christmas event and Snowflakes"),
+      ket: t("Dari catatan update resmi 25 Desember. Berakhir sekitar 14 Januari.", "From the official update notes of 25 December. It ends around 14 January."),
+      baris: [
+        { nama: t("Ronde event", "Event rounds"), id: "Tiap ronde kedua adalah ronde event selama 7 menit.", en: "Every second round is an event round lasting 7 minutes." },
+        { nama: t("Mengumpulkan kado", "Collecting gifts"), id: "Ambil kado yang jatuh, lalu antar ke Gift Booth untuk mendapat Snowflakes.", en: "Pick up falling gifts and bring them to the Gift Booth for Snowflakes." },
+        { nama: t("Tas", "Bag"), id: "Bisa di-upgrade sampai muat 5 kado.", en: "Can be upgraded to carry up to 5 gifts." },
+        { nama: t("Tugas", "Tasks"), id: "Memberi Snowflakes tambahan.", en: "Give extra Snowflakes." },
+        { nama: t("Belanja Snowflakes", "Spending Snowflakes"), id: "Beli hadiah berisi emote eksklusif, atau class Jester.", en: "Buy presents with exclusive emotes, or the Jester class." },
+        { nama: "Emote Common", id: "Snow Angel, Cursed Gift, Snowball, Mittens, dan Countdown.", en: "Snow Angel, Cursed Gift, Snowball, Mittens and Countdown." },
+        { nama: "Emote Rare", id: "Ice Skater, Carol, Snowman, Living Tree, dan Midnight.", en: "Ice Skater, Carol, Snowman, Living Tree and Midnight." },
+        { nama: "Emote Legendary", id: "Sled Ride, Reindeer, dan Frozen King. Kereta luncurnya benar-benar bisa dinaiki, dan bola salju dari Snowball bisa dilempar.", en: "Sled Ride, Reindeer and Frozen King. You can actually ride the sled, and throw the snowballs from Snowball." },
+      ],
+    },
+    {
       judul: t("Bon dalam angka", "Bon in numbers"),
-      ket: t("Angka terakhir dari catatan update resmi. Pumpkin Rabbit belum punya angka resmi.", "The latest figures from the official update logs. Pumpkin Rabbit has no official numbers yet."),
+      ket: t("Angka terakhir dari catatan update resmi. Pumpkin Rabbit dan Mortalis belum punya angka resmi.", "The latest figures from the official update logs. Pumpkin Rabbit and Mortalis have no official numbers yet."),
       baris: [
         { nama: t("Kecepatan", "Speed"), id: "31, sedangkan sprint-mu 32,5. Jadi kamu sedikit lebih cepat selama stamina ada. Developer menyebut angka 9 November ini sementara.", en: "31, while your sprint is 32.5. You are slightly faster as long as you have stamina. The developer called these 9 November values temporary." },
         { nama: t("Ganti target", "Switching targets"), id: "Tiap 3 detik, dulu 6 detik.", en: "Every 3 seconds, down from 6." },
@@ -129,11 +165,12 @@ export default {
     },
     {
       judul: t("Item, map, dan mode", "Items, maps and modes"),
-      ket: t("Yang disebut di pengumuman resmi sampai 13 Desember.", "Named in the official announcements up to 13 December."),
+      ket: t("Yang disebut di pengumuman resmi sampai 25 Desember.", "Named in the official announcements up to 25 December."),
       baris: [
         { nama: "Blink", id: "Memindahkanmu ke tempat acak di map.", en: "Teleports you to a random spot on the map." },
         { nama: "Enduro", id: "Memulihkan stamina.", en: "Restores your stamina." },
         { nama: "Map", id: "Mansion, Pool, dan Sewers termasuk yang disebut. Sejak Desember ada juga versi musim dinginnya.", en: "Mansion, Pool and Sewers are among those named. Winter versions arrived in December." },
+        { nama: "Christmas Market", id: "Map event bersalju sejak 25 Desember, dengan musik, kabut, dan lagu escape sendiri.", en: "A snowy event map since 25 December, with its own music, fog and escape themes." },
         { nama: "The Hunter", id: "Mode petak umpet sejak awal Desember. Pesan developernya: ini bukan kejar-kejaran, jadi bersembunyilah.", en: "A hide and seek mode since early December. The developer's advice: this is not tag, so hide." },
         { nama: t("Isi server", "Server size"), id: "Paling banyak 12 pemain. Ada juga server khusus voice chat.", en: "Up to 12 players. There is also a dedicated voice chat server." },
       ],
@@ -170,6 +207,13 @@ export default {
     en: ["Summarised from the announcements on the", "official STAY ALIVE Discord"],
   },
   update: [
+    { waktu: "2026-12-25T03:47:13Z", besar: true, kode: [],
+      id: ["Mortalis dan Christmas Market", "Update v0.3.0 membawa monster ketiga dengan tiga wujud, event Natal, serta class Jester dan Warrior."],
+      en: ["Mortalis and the Christmas Market", "Update v0.3.0 brings a third monster with three forms, a Christmas event, and the Jester and Warrior classes."],
+      rincian: {
+        id: ["Mortalis: The Mimic, Peekaboo, dan The Acrobat, lalu berubah jadi Santa saat pintu keluar terbuka", "Event: antar kado ke Gift Booth untuk Snowflakes di ronde event 7 menit", "Emote: 13 emote terbatas", "Jester: surprise box acak dan 5 tool eksklusif", "Warrior: battle axe untuk menjatuhkan monster dan menghancurkan barikade", "Guard: ping lebih baik, lebih cepat, dan Beeper pendeteksi monster", "Scout: upgrade kedua kini benar-benar menambah kecepatan", "Tampilan: menu, shop, dan inventory baru, dengan penjelasan class dan statistik pemain", "Send Gifts: kirim class atau emote ke teman", "Pengaturan: grafis untuk perangkat lemah, efek emote pemain lain, dan volume terpisah"],
+        en: ["Mortalis: The Mimic, Peekaboo and The Acrobat, then Santa once the exits open", "Event: bring gifts to the Gift Booth for Snowflakes in 7-minute event rounds", "Emotes: 13 limited ones", "Jester: random surprise boxes and 5 exclusive tools", "Warrior: a battle axe that knocks down monsters and destroys barricades", "Guard: better ping, more speed, and a Beeper that detects monsters", "Scout: the second upgrade now really adds speed", "Interface: a new menu, shop and inventory, with class descriptions and player stats", "Send Gifts: send classes or emotes to friends", "Settings: graphics for weaker devices, other players' emote effects, and separate volumes"],
+      } },
     { waktu: "2026-12-13T16:49:55Z", besar: true, kode: ["HUNTER", "P.RABBIT", "MORT....TY"],
       id: ["Pumpkin Rabbit dan class Ranger", "Monster kedua hadir, hasil voting pemain di bulan November. Ranger membawa Fire Gun untuk menghentikan monster."],
       en: ["Pumpkin Rabbit and the Ranger class", "The second monster is here, picked by player vote in November. Ranger brings a Fire Gun that stuns the monster."],
