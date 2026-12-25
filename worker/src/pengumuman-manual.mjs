@@ -398,6 +398,22 @@ export const PENGUMUMAN_MANUAL = [
     return { game: "skibidi-tower-defense", platform: "roblox", waktu, server: `Skibidi Tower Defense #${n}`, dariTeks: true, url: `https://discord.com/channels/1178626048821313586/${k}/${id}`, teks,
       kode: kode.map(([code, reward = null]) => ({ code, reward })) };
   }),
+  // Fish for Secret Animals — #〔🏷️〕codes (ekspor pemilik situs 25 Des 2026). Developer tak menulis hadiah maupun masa berlaku. Ejaannya
+  // persis dari postingan ("Update4", "GhostSea", "Pirates"). `masihAktif`: Beebom (24 Des), TechWiser, dan RoCodes (25 Des) masih mencatat
+  // keenam belasnya aktif; hanya satu situs yang menulis TREASURY mati 9 Des (disebut di catatannya). Hadiah FISHFORANIMALS dari empat situs
+  // yang sepakat (RoCodes cuma mencatat Jackpot Bait-nya); hadiah lain dibiarkan mengikuti pelacak.
+  ...[
+    { waktu: "2026-11-20T07:04:07Z", id: "1573232457862484110", teks: "FISHFORANIMALS", hadiah: { FISHFORANIMALS: "3 Rainbow Worms and 1 Jackpot Bait" } },
+    { waktu: "2026-11-21T15:25:39Z", id: "1573721061550465178", teks: "UPDATE3\nANOMALYSEA\nTREASURY" },
+    { waktu: "2026-11-28T20:42:15Z", id: "1576337450673115319", teks: "Update4\nGhostSea\nPirates" },
+    { waktu: "2026-12-06T15:21:21Z", id: "1579155798657859676", teks: "UPDATE5\nFROZEN\nLEGENDS" },
+    { waktu: "2026-12-12T14:05:42Z", id: "1581311088597803131", teks: "UPDATE6\nMEGAFISH\nKRAKEN" },
+    { waktu: "2026-12-20T02:35:52Z", id: "1584036589359726654", teks: "SANTA\nCHRISTMAS\nSNOWDAY" },
+  ].map(({ waktu, id, teks, hadiah = {} }) => ({
+    game: "fish-for-secret-animals", platform: "roblox", server: "Fish for Secret Animals #codes", dariTeks: true, masihAktif: "2026-12-25T13:20:00Z", waktu, teks,
+    url: `https://discord.com/channels/1572449401169772596/1573232393190514728/${id}`,
+    kode: teks.split("\n").map((code) => ({ code, ...(hadiah[code] ? { reward: hadiah[code] } : {}) })),
+  })),
   // Road to Area 51 — #announcements (ekspor pemilik situs 25 Des 2026). Developernya tak menulis hadiah maupun masa berlaku. Tiga kode
   // 6 Des sudah dicatat mati oleh tiga situs lain. Pengumuman 19 Des menulis XMASSNOW, tapi enam situs mencatat XMASSMOKE (knalpot salju)
   // di tempat yang sama: kemungkinan salah ketik, jadi XMASSNOW tidak dijadikan kode sendiri, cuma disebut di catatan ejaannya.

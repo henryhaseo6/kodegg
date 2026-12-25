@@ -404,6 +404,24 @@ export const LANGKAH_MANUAL = {
       "Copy it EXACTLY — Roblox codes are case-sensitive",
     ],
   },
+  // Dua screenshot dari dalam game (Beebom 24 Des 2026, Bloxodes 22 Nov): ikon gerigi ada di deretan ikon kiri atas, dan baris Codes
+  // baru terlihat sesudah menu Settings digulir ke bawah.
+  "fish-for-secret-animals": {
+    id: [
+      "Jalankan Fish for Secret Animals di Roblox dan tunggu sampai masuk sepenuhnya",
+      "Ketuk ikon gerigi (Settings) di deretan ikon kiri atas layar",
+      "Gulir menu Settings ke bawah sampai baris Codes",
+      "Tempel kodenya di kolom \"Enter code\", lalu tekan REDEEM",
+      "Salin PERSIS — kode Roblox peka huruf besar/kecil",
+    ],
+    en: [
+      "Launch Fish for Secret Animals on Roblox and wait until you are fully in-game",
+      "Tap the gear icon (Settings) in the row of icons at the top left of the screen",
+      "Scroll down in the Settings menu to the Codes row",
+      "Paste the code into the \"Enter code\" box, then press REDEEM",
+      "Copy it EXACTLY — Roblox codes are case-sensitive",
+    ],
+  },
   // Tiga screenshot dari dalam game, 23 Des 2026: tombol REWARDS, tab CODES, dan kolomnya ("Each code works once per account").
   "anime-pixel-legends": {
     id: [
