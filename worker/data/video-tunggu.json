@@ -84,17 +84,17 @@
    ],
    "titip": [
     {
-     "code": "636b53121e",
-     "game": "wos",
-     "gameName": "Whiteout Survival",
-     "reward": "",
-     "endsAt": "2026-12-30T23:59:59.000Z"
-    },
-    {
      "code": "HappyXmas26",
      "reward": "",
      "date": "2026-12-25T09:37:57.653Z",
      "firstSeenAt": "2026-12-25T09:01:42.932Z",
+     "endsAt": "2026-12-30T23:59:59.000Z"
+    },
+    {
+     "code": "636b53121e",
+     "reward": "",
+     "date": "2026-12-25T09:37:57.653Z",
+     "firstSeenAt": "2026-12-25T09:52:39.962Z",
      "endsAt": "2026-12-30T23:59:59.000Z"
     }
    ]
@@ -102,7 +102,7 @@
   "roblox:survive-dr-doom": {
    "nama": "Survive Dr Doom",
    "slug": "survive-dr-doom",
-   "pemain": 2186,
+   "pemain": 2216,
    "jenis": "baru",
    "sejak": "2026-12-25T10:01:42.533Z",
    "kode": [
@@ -196,7 +196,7 @@
   "roblox:cabin-crew-simulator": {
    "nama": "Cabin Crew Simulator",
    "slug": "cabin-crew-simulator",
-   "pemain": 2105,
+   "pemain": 2086,
    "jenis": "baru",
    "sejak": "2026-12-25T09:44:10.240Z",
    "kode": [

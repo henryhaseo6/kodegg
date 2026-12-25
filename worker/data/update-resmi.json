@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:01:27.219Z",
+ "updatedAt": "2026-12-25T10:08:20.609Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4194,6 +4194,21 @@
    }
   ],
   "mechanic-legends-wffi": [
+   {
+    "id": "1585960596405489725",
+    "waktu": "2026-12-25T10:00:16.558Z",
+    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1585960364258885643",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Christmas Exclusive Auction digelar 27 Desember 2026",
+     "en": "Christmas Exclusive Auction set for 27 December 2026"
+    },
+    "isi": {
+     "id": "Lelang dimulai 27 Desember 2026 pukul 01:00 UTC, berisi kejutan dan mobil eksklusif, mungkin juga kendaraan one-off. Siapkan uang dalam game untuk ikut menawar.",
+     "en": "The auction is on 27 December 2026 at 01:00 UTC, with exclusive surprises and cars, and maybe a one-off vehicle. Have your cash ready for bidding."
+    }
+   },
    {
     "id": "1585225147651068027",
     "waktu": "2026-12-23T09:18:09.137Z",
@@ -9778,7 +9793,9 @@
   "1585960294809609363": "9b6458127633",
   "1585960480269999342": "734d2c86588e",
   "1585959078785341783": "0f11cebd5150",
-  "1585960294810528038": "a8151fd2149d"
+  "1585960294810528038": "a8151fd2149d",
+  "1585960596405489725": "a72a4b09157b",
+  "1585960664810135696": "fa8df0cfb802"
  },
  "ditahan": []
 }
