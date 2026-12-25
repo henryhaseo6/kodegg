@@ -30,7 +30,7 @@ export default {
       "Arena Portal and Rift times, the Candy Cane Drive, how to get Candy Canes, the Christmas Pass, Daily Quests and every stage.",
     ),
   },
-  diperbarui: "2026-12-25T14:22:00Z",
+  diperbarui: "2026-12-25T14:30:00Z",
   ringkas: t(
     "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 255 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
     "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 255 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
@@ -38,8 +38,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-27T13:00:00Z",
-      id: ["Event Natal berakhir 27 Desember 20.00 WIB", "Kumpulkan minimal 1.000 Candy Cane sebelum itu supaya kebagian hadiah Candy Cane Drive. Christmas Pass dan Christmas Dice juga berakhir tanggal 27, lalu ada event live dan Admin Abuse berikutnya."],
-      en: ["The Christmas event ends on 27 December at 13:00 UTC", "Earn at least 1,000 Candy Canes before then to receive the Candy Cane Drive reward. The Christmas Pass and Christmas Dice also end on the 27th, followed by the next live event and Admin Abuse."],
+      id: ["Event Natal berakhir 27 Desember 20.00 WIB", "Kumpulkan minimal 1.000 Candy Cane sebelum itu supaya kebagian hadiah Candy Cane Drive kalau target bersamanya tercapai. Christmas Pass dan Christmas Dice juga berakhir tanggal 27. Event berikutnya, Golden Week + AA!, dijadwalkan mulai di jam yang sama."],
+      en: ["The Christmas event ends on 27 December at 13:00 UTC", "Earn at least 1,000 Candy Canes before then to receive the Candy Cane Drive reward if the shared goal is reached. The Christmas Pass and Christmas Dice also end on the 27th. The next event, Golden Week + AA!, is scheduled to start at the same time."],
     },
   ],
   ejaan: [
@@ -52,10 +52,10 @@ export default {
   angka: [
     {
       judul: t("Jadwal yang berulang tiap 30 menit", "What repeats every 30 minutes"),
-      ket: t("Dari catatan Update 2 sampai 4, Desember 2026.", "From the notes of Update 2 to 4, December 2026."),
+      ket: t("Dari catatan Update 2 sampai 4 dan pengumuman 25 Desember 2026.", "From the notes of Update 2 to 4 and the 25 December 2026 announcement."),
       baris: [
         { nama: "Arena Portal", id: "Terbuka di menit ke-15 dan ke-45 tiap jam, selama 5 menit.", en: "Opens at :15 and :45 every hour, for 5 minutes." },
-        { nama: "The Rift", id: "Retakan di langit di atas stage Snow, tiap 30 menit. Tembak untuk masuk ke Candy Cane Mine, yang di catatan Update 4 bernama Goblin Mine.", en: "A tear in the sky above the Snow stage, every 30 minutes. Shoot it to enter the Candy Cane Mine, called the Goblin Mine in the Update 4 notes." },
+        { nama: "The Rift", id: "Retakan di langit di atas stage Snow, tiap 30 menit. Tembak untuk masuk ke tambangnya. Pengumuman 25 Desember menyebut Candy Cane Mine, catatan Update 4 menyebut Goblin Mine.", en: "A tear in the sky above the Snow stage, every 30 minutes. Shoot it to enter the mine. The 25 December announcement says Candy Cane Mine, the Update 4 notes say Goblin Mine." },
         { nama: "Blizzard", id: "Tiap 30 menit selama 5 menit. 3 stage sesudah Snow membeku, dan chat menyebut stage mana yang kena.", en: "Every 30 minutes for 5 minutes. It freezes 3 stages past the Snow, and the chat says which ones got hit." },
         { nama: "Golden Sun", id: "Sudah digantikan Blizzard sejak Update 2.", en: "Replaced by the Blizzard since Update 2." },
       ],
@@ -74,10 +74,10 @@ export default {
       judul: t("Cara mengumpulkan Candy Cane", "How to collect Candy Canes"),
       ket: t("Mata uang event Natal. Dari catatan Update 3, 4, dan pengumuman 25 Desember.", "The Christmas event currency. From the notes of Update 3 and 4 and the 25 December announcement."),
       baris: [
-        { nama: "Arena Portal", id: "Tiap musuh yang kamu kalahkan memberi Candy Cane. Pengumuman 25 Desember menyebutnya Gun Game, dan portalnya ada di spawn.", en: "Every enemy you defeat gives Candy Canes. The 25 December announcement calls it the Gun Game, and its portal is at spawn." },
+        { nama: "Arena Portal", id: "Tiap musuh yang kamu kalahkan memberi Candy Cane. Pengumuman 25 Desember menulis Gun Game: masuk lewat portal di spawn tiap 30 menit dan kalahkan musuh.", en: "Every enemy you defeat gives Candy Canes. The 25 December announcement lists a Gun Game: enter the portal at spawn every 30 minutes and defeat enemies." },
         { nama: "Nutcracker", id: "Boss yang muncul tiap 5 wave. Kalau kalah, semua yang ada di arena mendapat 500 Candy Cane.", en: "A boss that shows up every 5 waves. Beat him and everyone in the arena gets 500 Candy Canes." },
-        { nama: "Candy Cane Mine", id: "Tembak rift di atas Snow, lelehkan shard, lalu pakai Candy Cane Press. Di catatan Update 4 namanya masih Goblin Mine, dan caranya mengisi karung lalu meluncur turun.", en: "Shoot the rift above Snow, melt shards, then use the Candy Cane Press. The Update 4 notes still called it the Goblin Mine, where you filled a sack and slid back down." },
-        { nama: "Christmas Pass", id: "Naikkan tier-nya lewat quest per jam dan harian.", en: "Raise its tier through hourly and daily quests." },
+        { nama: "Candy Cane Mine", id: "Tembak rift di atas Snow, lelehkan shard, lalu pakai Candy Cane Press. Catatan Update 4 menulis rift ini menuju Goblin Mine, tempat kamu mengisi karung lalu meluncur turun.", en: "Shoot the rift above Snow, melt shards, then use the Candy Cane Press. The Update 4 notes said this rift led to the Goblin Mine, where you filled a sack and slid back down." },
+        { nama: "Christmas Pass", id: "Naikkan tier-nya lewat quest per jam dan harian, lalu klaim hadiah Candy Cane-nya.", en: "Raise its tier through hourly and daily quests, then claim its Candy Cane rewards." },
         { nama: "Candy Cane Shop", id: "Tempat membelanjakannya, termasuk untuk Aurora Egg.", en: "Where you spend them, including on the Aurora Egg." },
       ],
     },
