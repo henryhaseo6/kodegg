@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:07:10.843Z",
+ "updatedAt": "2026-12-25T14:11:52.688Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -753,6 +753,20 @@
    }
   ],
   "anime-pixel-legends": [
+   {
+    "id": "1586022831651557510",
+    "waktu": "2026-12-25T14:03:58.078Z",
+    "url": "https://discord.com/channels/1571332677007704127/1571333424977944608/1586021691358969987",
+    "jenis": "update",
+    "judul": {
+     "id": "Krampus unit dan banner",
+     "en": "Krampus unit and banner"
+    },
+    "isi": {
+     "id": "Unit Krampus dan banner terbatas sudah tersedia bersama event Pixelmas. Raid Owl Empress dan rework Guild dijadwalkan rilis di hari berikutnya.",
+     "en": "The Krampus unit and a limited banner are available alongside the Pixelmas event. The Owl Empress raid and Guild rework are scheduled to release the next day."
+    }
+   },
    {
     "id": "1583876796012126640",
     "waktu": "2026-12-19T16:00:55.177Z",
@@ -10157,7 +10171,11 @@
   "1586020926003528870": "6f62fb145d37",
   "1586020932349823893": "e6906ac8832a",
   "1586020909092443728": "d26c2aafa64b",
-  "1586019471787823148": "17a6bdb59d71"
+  "1586019471787823148": "17a6bdb59d71",
+  "1586021356405792849": "38a7461c770b",
+  "1586022831651557510": "3212264c01eb",
+  "1586022860617555969": "0c497fb9a426",
+  "1586022773262909481": "236a6dbacb84"
  },
  "ditahan": []
 }
