@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:42:22.561Z",
+ "updatedAt": "2026-12-25T19:01:18.319Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586090023676154071",
+  "1584114733475438642": "1586091910597054619",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,68 +42,6 @@
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584115618083242006",
-   "waktu": "2026-12-06T09:48:12.861Z",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki",
-   "url": "https://discord.com/channels/1245702850340978751/1253227663263531018/1579071959407271967",
-   "channelAsal": "Infinity Nikki #redeem-codes",
-   "kode": [
-    {
-     "code": "ABIRTHDAYSONGFORNIKKI",
-     "reward": null,
-     "endsAt": "2026-12-31T15:59:00.000Z"
-    },
-    {
-     "code": "BIRTHDAYCAKEFORNIKKI",
-     "reward": null,
-     "endsAt": "2026-12-31T15:59:00.000Z"
-    },
-    {
-     "code": "BELLSRINGFORNIKKISBDAY",
-     "reward": null,
-     "endsAt": "2026-12-31T15:59:00.000Z"
-    },
-    {
-     "code": "EVERYFRAMEHAPPYNIKKI",
-     "reward": null,
-     "endsAt": "2026-12-31T15:59:00.000Z"
-    },
-    {
-     "code": "AWINTERWITHNIKKI",
-     "reward": null,
-     "endsAt": "2026-12-31T15:59:00.000Z"
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "ABIRTHDAYSONGFORNIKKI",
-     "status": "aktif"
-    },
-    {
-     "kode": "BIRTHDAYCAKEFORNIKKI",
-     "status": "aktif"
-    },
-    {
-     "kode": "BELLSRINGFORNIKKISBDAY",
-     "status": "aktif"
-    },
-    {
-     "kode": "EVERYFRAMEHAPPYNIKKI",
-     "status": "aktif"
-    },
-    {
-     "kode": "AWINTERWITHNIKKI",
-     "status": "aktif"
-    }
-   ],
-   "cuplikan": "<@&1252771673053069374> <:_:1337792953661259826>︱NEW REDEEM CODE Redeem the code either through the [redeem code website](https://infinitynikki.infoldgames.com/proj/redeem_code.html) or directly in-game. ⸻ <:_:1337967905714999337> **Expires: <t:1798732740:f>** 126 <:_:14099760543",
-   "ai": true
-  },
   {
    "id": "1584115812271263887",
    "waktu": "2026-12-18T02:19:00.612Z",
@@ -15489,6 +15427,52 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# NEW CODES - UPDATE_101 = 5 Lucky Style Spins - MERRY_CHRISTMAS = 5 Lucky Style Spins - LEAD_FEET_IS_BACK = 5 Lucky Ability Spins - SPINS_TEST_CODE = 5 Normal Style Spins ## Temporary code - ABILITY_SPINS_2026 = 4 Ability Spins (Expires in <t:1798225457:R>)",
+   "ai": true
+  },
+  {
+   "id": "1586091910597054619",
+   "waktu": "2026-12-25T18:42:30.223Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586091787175469132",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "UPDATE_101",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "MERRY_CHRISTMAS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "LEAD_FEET_IS_BACK",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": null
+    },
+    {
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Normal Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ABILITY_SPINS_2026",
+     "reward": "4 Ability Spins",
+     "endsAt": "2026-12-25T19:04:17.000Z"
+    },
+    {
+     "code": "ABILITY_LUCK_2026",
+     "reward": "4 Lucky Ability Spins",
+     "endsAt": "2026-12-25T19:10:17.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NEW CODES - UPDATE_101 = 5 Lucky Style Spins - MERRY_CHRISTMAS = 5 Lucky Style Spins - LEAD_FEET_IS_BACK = 5 Lucky Ability Spins - SPINS_TEST_CODE = 5 Normal Style Spins ## Temporary code - ABILITY_SPINS_2026 = 4 Ability Spins (Expires in <t:1798225457:R>) - ABILITY_LUCK_2026 =",
    "ai": true
   }
  ]

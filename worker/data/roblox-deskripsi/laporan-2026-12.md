@@ -5709,3 +5709,58 @@ Kode:
 - **CRASH** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode 100 LIKES adalah target like, bukan kode redeem; seharusnya tidak diambil.
 
+## 2026-12-25 19:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 10 kode · 4 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CHRISTMAS2026** · Hyper Goal — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR2027** · Hyper Goal — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **YACHT** · Hyper Goal — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SNOWDAY** · TruckNg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Hyper Goal · 4504 pemain · [deskripsi](https://www.roblox.com/games/134033829554817/)
+Versi 2026-12-25 19:01 UTC · berubah +2/−2 baris
+  + `🎨 40 balls, 26 goal explosions, 10 knockouts and 17 emotes`
+  + `🎟️ Codes: CHRISTMAS2026, NEWYEAR2027, YACHT, GOALBOMB, KICKOFF, RELEASE`
+  − `🎨 33 balls, 24 goal explosions, 10 knockouts and 17 emotes`
+  − `🎟️ Codes: GOALBOMB, KICKOFF, RELEASE`
+Kode:
+- BARU · **CHRISTMAS2026** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEAR2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **YACHT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **GOALBOMB** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KICKOFF** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Daftar kode di baris 'Codes:' diambil seluruhnya; tidak ada hadiah yang disebut untuk kode-kode ini.
+
+### TruckNg · 7776 pemain · [deskripsi](https://www.roblox.com/games/81307032316558/)
+Versi 2026-12-25 19:01 UTC · berubah +9/−14 baris
+  + `🎄 CHRISTMAS EVENT until January 12: 14 free gifts, 12 tasks and a snowy new map`
+  + `🐉 NEW: the fire-breathing Firedrake, Buzzsaw, Bullhorn, a shark truck and 2 cars`
+  + `🚛 80+ VEHICLES: from a free Box Truck to semis, fire trucks, snow plows and a supercar`
+  + `🗺️ 5 MAPS: desert canyon, crash island, mountain road, coastal freeway and Christmas Town`
+  + `🚓 REALISTIC with police chases, or CASUAL without`
+  + `🏁 Races, Crash Frenzy and the giant IRONJAW`
+  + `🎁 Free Cash every day. Play 20 minutes for a free Monster Truck, 1 hour for a Fire Engine`
+  + `Still in early development, so expect some bugs. Tell us in SETTINGS > SEND FEEDBACK. We read every one!`
+  + `CODES: SNOWDAY, CHRISTMAS, 100LIKES, TRUCKS, CRASH`
+  − `🎄 CHRISTMAS`
+  − `🚛 35+ TRUCKS: start in a free Box Truck and work up to semis, tankers, fire trucks, SWAT rigs and a wrecking ball crane`
+  − `🗺️ 4 MAPS: a desert canyon, a crash island, a snowy mountain road and a busy coastal freeway`
+  − `🏁 EVENTS: races, Crash Frenzy and the giant IRONJAW`
+  − `🔧 UPGRADES: more speed, stronger brakes and sharper steering`
+  − `🎬 REPLAYS: watch your crash again`
+  − `🎁 DAILY STREAK: free Cash every day you play, with big bonuses on days 7, 14 and 21`
+  − `⏱️ Play 20 minutes for a free Monster Truck, and an hour for a free Fire Engine`
+  − `Game is still in early development, expect many bugs! Report them and we will try to fix as fast as possible!`
+  − `Code -`
+  − `"CHRISTMAS"`
+  − `"100 LIKES"`
+Kode:
+- BARU · **SNOWDAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **TRUCKS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CRASH** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: 100LIKES
+Catatan AI: 100LIKES ditempatkan di ragu karena berbentuk target like, bukan kode yang jelas; kode lain di daftar CODES diambil. Tidak ada hadiah yang disebut untuk kode-kode ini.
+

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:54:36.411Z",
+ "updatedAt": "2026-12-25T19:06:56.093Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2734,6 +2734,23 @@
     }
    }
   ],
+  "dragon-adventures": [
+   {
+    "id": "1586096374809340877",
+    "waktu": "2026-12-25T19:00:44.000Z",
+    "url": "https://www.roblox.com/events/2531328768257819199",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Live Event MEGA DROP: Rodger's Airdrop",
+     "en": "MEGA DROP Live Event: Rodger's Airdrop"
+    },
+    "isi": {
+     "id": "Present di Rodger's Airdrop bisa menjatuhkan Legacy Tokens, Developer Dragons, dan Token untuk redeem gamepass apa pun gratis, termasuk LUCKY EGG. Drop 1 pukul 11am PST, Drop 2 pukul 8pm PST.",
+     "en": "Presents in Rodger's Airdrop can drop Legacy Tokens, Developer Dragons, and Tokens that redeem any gamepass for free, including LUCKY EGG. Drop 1 is at 11am PST and Drop 2 at 8pm PST."
+    }
+   }
+  ],
   "dragon-ball-rage": [
    {
     "id": "1585399276740548934",
@@ -4112,6 +4129,20 @@
    }
   ],
   "hyper-goal": [
+   {
+    "id": "1586096403968284588",
+    "waktu": "2026-12-25T19:00:50.952Z",
+    "url": "https://www.roblox.com/events/2285824171967644304",
+    "jenis": "update",
+    "judul": {
+     "id": "Yacht map baru, UI dirombak, dan Practice Range",
+     "en": "New yacht map, UI overhaul, and Practice Range"
+    },
+    "isi": {
+     "id": "Update konten ini akan membawa yacht map, efek ability yang dirombak, shop dan inventory baru, leaderboards, Practice Range, serta AFK Lobby dengan free coins dan progressive luck boosts. Ada juga bug fixes dan anti-cheat.",
+     "en": "The content update will bring a yacht map, reworked ability effects, a redesigned shop and inventory, new leaderboards, a Practice Range, and an AFK Lobby with free coins and progressive luck boosts. Bug fixes and anti-cheat too."
+    }
+   },
    {
     "id": "1583559625528423430",
     "waktu": "2026-12-18T19:00:35.841Z",
@@ -5807,6 +5838,23 @@
     "isi": {
      "id": "Event Natal memberi hadiah gratis dari SANTA, akses ke SANTA'S WORKSHOP, luck RAINBOW, MEGA PRESENT untuk seluruh server, dan dekorasi pohon. Login pada CHRISTMAS DAY juga memberi hadiah gratis.",
      "en": "The Christmas event offers free gifts from SANTA, access to SANTA'S WORKSHOP, RAINBOW luck, a MEGA PRESENT for the whole server, and tree decorating. Logging in on CHRISTMAS DAY also gives a free gift."
+    }
+   }
+  ],
+  "phonk-slap": [
+   {
+    "id": "1586096325454659233",
+    "waktu": "2026-12-25T19:00:32.233Z",
+    "url": "https://www.roblox.com/events/2412343676167652002",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Full Xmas Event dengan gift baru",
+     "en": "Full Xmas Event with new gifts"
+    },
+    "isi": {
+     "id": "Salju turun di Phonk Slap, dengan gift baru untuk dibuka dan kejutan yang belum diungkap. Event ini hanya ada sampai 5 Januari.",
+     "en": "Snow is falling on Phonk Slap, with new gifts to unwrap and surprises yet to be revealed. The event is only here until 5 January."
     }
    }
   ],
@@ -8192,6 +8240,23 @@
     }
    }
   ],
+  "throw-a-coin": [
+   {
+    "id": "1586096288746427429",
+    "waktu": "2026-12-25T19:00:23.481Z",
+    "url": "https://www.roblox.com/events/8300126685586653853",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Christmas Day Admin Abuse ronde 2",
+     "en": "Christmas Day Admin Abuse round 2"
+    },
+    "isi": {
+     "id": "Pada Christmas Day, admin mengambil alih semua server untuk ronde 2. Pemain bisa mendapat boost dan kejutan sambil melempar coin.",
+     "en": "On Christmas Day, the admins take over every server for round 2. Players can get boosts and surprises while throwing coins."
+    }
+   }
+  ],
   "throw-an-egg-into-space": [
    {
     "id": "1586008111657918557",
@@ -9339,6 +9404,23 @@
     }
    }
   ],
+  "zombie-air-force": [
+   {
+    "id": "1586096404698202691",
+    "waktu": "2026-12-25T19:00:51.126Z",
+    "url": "https://www.roblox.com/events/4916523592975516276",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Winter Event: Christmas Warbond dan misi Natal",
+     "en": "Winter Event: Christmas Warbond and Christmas mission"
+    },
+    "isi": {
+     "id": "Ada Christmas Warbond, Christmas mission bercerita yang mirip HOLLOW NIGHT, serta Infantry EXO suit yang meningkatkan mobilitas dan kemampuan saat berjalan kaki.",
+     "en": "Includes the Christmas Warbond, a narrative Christmas mission similar to HOLLOW NIGHT, and an Infantry EXO suit that enhances your mobility and abilities on foot."
+    }
+   }
+  ],
   "zombie-castle-defense": [
    {
     "id": "1585371483654760295",
@@ -9675,7 +9757,6 @@
   "1583514401544784802": "6eb0501ba172",
   "1583861465088991031": "99183f9bc33f",
   "1583514176717015001": "60ebc10b5cac",
-  "1582823567497585916": "950ebe54e268",
   "1583906912658172730": "e7f8b7cddc89",
   "1583982261043472828": "2c14af534099",
   "1583967343556758441": "645c3d726c3e",
@@ -9718,7 +9799,6 @@
   "1582849864835747035": "f4deefe7fb50",
   "1583997445065574632": "244ed767f4a2",
   "1583958388985911101": "69d55a4fb3f5",
-  "1582819599974938641": "ea5cafb1e9b5",
   "1583891678862653492": "2c7c1ba189c8",
   "1584026267811053589": "83a23ce93733",
   "1583574700750072848": "c8126f82de74",
@@ -10755,7 +10835,15 @@
   "1586081323654050877": "c9c4adf3dc29",
   "1586086161536000082": "af84766db05d",
   "1586090023676154071": "1727c692649e",
-  "1586091910597054619": "38201609b1a6"
+  "1586091910597054619": "38201609b1a6",
+  "1586096273999157829": "778aa1a2a79c",
+  "1586096323508780471": "59d3b2a4bb08",
+  "1586096374809340877": "fb7a6bba41fa",
+  "1586096251878448628": "3021b5b3229a",
+  "1586096403968284588": "e46c3fc4fabc",
+  "1586096288746427429": "60e02dfba753",
+  "1586096325454659233": "f1f363593331",
+  "1586096404698202691": "22c04fbcdb34"
  },
  "ditahan": []
 }

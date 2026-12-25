@@ -4,25 +4,25 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 138889,
+   "pemain": 134674,
    "jenis": "baru",
    "sejak": "2026-12-25T18:54:48.380Z",
    "kode": [
     {
-     "code": "ABILITY_SPINS_2026",
-     "reward": "4 Ability Spins",
-     "endsAt": "2026-12-25T19:04:17.000Z",
+     "code": "ABILITY_LUCK_2026",
+     "reward": "4 Lucky Ability Spins",
+     "endsAt": "2026-12-25T19:10:17.000Z",
      "baru": true,
      "resmi": true,
-     "s": "25f2f4d25c",
+     "s": "778467e347",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-25T18:34:55.930Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586089881732382872",
-        "teks": "# NEW CODES\n\n- UPDATE_101 = 5 Lucky Style Spins\n- MERRY_CHRISTMAS = 5 Lucky Style Spins\n- LEAD_FEET_IS_BACK = 5 Lucky Ability Spins\n- SPINS_TEST_CODE = 5 Normal Style Spins\n\n## Temporary code\n- ABILITY_SPINS_2026 = 4 Ability Spins (Expires in <t:1798225457:R>)"
+        "waktu": "2026-12-25T18:42:30.223Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586091787175469132",
+        "teks": "…EW CODES\n\n- UPDATE_101 = 5 Lucky Style Spins\n- MERRY_CHRISTMAS = 5 Lucky Style Spins\n- LEAD_FEET_IS_BACK = 5 Lucky Ability Spins\n- SPINS_TEST_CODE = 5 Normal Style Spins\n\n## Temporary code\n- ABILITY_SPINS_2026 = 4 Ability Spins (Expires in <t:1798225457:R>)\n- ABILITY_LUCK_2026 = 4 Lucky Ability Spins (Expires in <t:1798225817:R>)"
        }
       ]
      }
@@ -101,17 +101,321 @@
     {
      "code": "SPINS_TEST_CODE",
      "reward": "5 Normal Style Spins",
-     "sejak": "2026-12-25T18:34:55.930Z",
+     "sejak": "2026-12-25T18:42:30.223Z",
      "resmi": true,
-     "date": "2026-12-25T18:34:55.930Z"
+     "date": "2026-12-25T18:42:30.223Z"
     },
     {
-     "code": "ABILITY_SPINS_2026",
-     "reward": "4 Ability Spins",
-     "sejak": "2026-12-25T18:34:55.930Z",
-     "endsAt": "2026-12-25T19:04:17.000Z",
+     "code": "ABILITY_LUCK_2026",
+     "reward": "4 Lucky Ability Spins",
+     "sejak": "2026-12-25T18:42:30.223Z",
+     "endsAt": "2026-12-25T19:10:17.000Z",
      "resmi": true,
-     "date": "2026-12-25T18:34:55.930Z"
+     "date": "2026-12-25T18:42:30.223Z"
+    }
+   ]
+  },
+  "roblox:truckng": {
+   "nama": "TruckNg",
+   "slug": "truckng",
+   "pemain": 7776,
+   "jenis": "baru",
+   "sejak": "2026-12-25T19:07:08.178Z",
+   "kode": [
+    {
+     "code": "SNOWDAY",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d5bd67e9f1",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…JAW\n🎁 Free Cash every day. Play 20 minutes for a free Monster Truck, 1 hour for a Fire Engine\n🚜 Join our group to drive the Bulldozer for free!\n\nStill in early development, so expect some bugs. Tell us in SETTINGS > SEND FEEDBACK. We read every one!\n\nCODES: SNOWDAY, CHRISTMAS, 100LIKES, TRUCKS, CRASH"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": null,
+     "resmi": true,
+     "s": "65d9527232",
+     "putusan": "ok"
+    },
+    {
+     "code": "TRUCKS",
+     "reward": null,
+     "resmi": true,
+     "s": "a014a909d2",
+     "putusan": "ok"
+    },
+    {
+     "code": "CRASH",
+     "reward": null,
+     "resmi": true,
+     "s": "bac186ef60",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "SNOWDAY",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T19:01:53.235Z",
+     "resmi": true,
+     "date": "2026-12-25T19:01:53.235Z"
+    }
+   ]
+  },
+  "roblox:hyper-goal": {
+   "nama": "Hyper Goal",
+   "slug": "hyper-goal",
+   "pemain": 4504,
+   "jenis": "baru",
+   "sejak": "2026-12-25T19:07:08.178Z",
+   "kode": [
+    {
+     "code": "CHRISTMAS2026",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "e882b134ec",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…🎯 Practice pitch to train\n🎁 Daily rewards, quests, gifts, packs and a free Lucky Wheel\n\n🎮 Controls\nPC: Click kick • E dive • Space jump • R ability • B emotes\nPhone, tablet: buttons on the screen\nController: X kick • B dive • A jump • Y ability\n\n🎟️ Codes: CHRISTMAS2026, NEWYEAR2027, YACHT, GOALBOMB, KICKOFF, RELEASE\n\n🛡️ Cheating = ban. Wrong ban? Write in our community!\n\nHave fun! 💣"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "bf8a4d012e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…ch to train\n🎁 Daily rewards, quests, gifts, packs and a free Lucky Wheel\n\n🎮 Controls\nPC: Click kick • E dive • Space jump • R ability • B emotes\nPhone, tablet: buttons on the screen\nController: X kick • B dive • A jump • Y ability\n\n🎟️ Codes: CHRISTMAS2026, NEWYEAR2027, YACHT, GOALBOMB, KICKOFF, RELEASE\n\n🛡️ Cheating = ban. Wrong ban? Write in our community!\n\nHave fun! 💣"
+       }
+      ]
+     }
+    },
+    {
+     "code": "YACHT",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "fb6509ff39",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…\udf81 Daily rewards, quests, gifts, packs and a free Lucky Wheel\n\n🎮 Controls\nPC: Click kick • E dive • Space jump • R ability • B emotes\nPhone, tablet: buttons on the screen\nController: X kick • B dive • A jump • Y ability\n\n🎟️ Codes: CHRISTMAS2026, NEWYEAR2027, YACHT, GOALBOMB, KICKOFF, RELEASE\n\n🛡️ Cheating = ban. Wrong ban? Write in our community!\n\nHave fun! 💣"
+       }
+      ]
+     }
+    },
+    {
+     "code": "GOALBOMB",
+     "reward": null,
+     "resmi": true,
+     "s": "87c8457f15",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…rewards, quests, gifts, packs and a free Lucky Wheel\n\n🎮 Controls\nPC: Click kick • E dive • Space jump • R ability • B emotes\nPhone, tablet: buttons on the screen\nController: X kick • B dive • A jump • Y ability\n\n🎟️ Codes: CHRISTMAS2026, NEWYEAR2027, YACHT, GOALBOMB, KICKOFF, RELEASE\n\n🛡️ Cheating = ban. Wrong ban? Write in our community!\n\nHave fun! 💣"
+       }
+      ]
+     }
+    },
+    {
+     "code": "KICKOFF",
+     "reward": null,
+     "resmi": true,
+     "s": "65685dc0f4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…quests, gifts, packs and a free Lucky Wheel\n\n🎮 Controls\nPC: Click kick • E dive • Space jump • R ability • B emotes\nPhone, tablet: buttons on the screen\nController: X kick • B dive • A jump • Y ability\n\n🎟️ Codes: CHRISTMAS2026, NEWYEAR2027, YACHT, GOALBOMB, KICKOFF, RELEASE\n\n🛡️ Cheating = ban. Wrong ban? Write in our community!\n\nHave fun! 💣"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RELEASE",
+     "reward": null,
+     "resmi": true,
+     "s": "be100323b2",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…ifts, packs and a free Lucky Wheel\n\n🎮 Controls\nPC: Click kick • E dive • Space jump • R ability • B emotes\nPhone, tablet: buttons on the screen\nController: X kick • B dive • A jump • Y ability\n\n🎟️ Codes: CHRISTMAS2026, NEWYEAR2027, YACHT, GOALBOMB, KICKOFF, RELEASE\n\n🛡️ Cheating = ban. Wrong ban? Write in our community!\n\nHave fun! 💣"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRISTMAS2026",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T19:01:53.235Z",
+     "resmi": true,
+     "date": "2026-12-25T19:01:53.235Z"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T19:01:53.235Z",
+     "resmi": true,
+     "date": "2026-12-25T19:01:53.235Z"
+    },
+    {
+     "code": "YACHT",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T19:01:53.235Z",
+     "resmi": true,
+     "date": "2026-12-25T19:01:53.235Z"
+    }
+   ]
+  },
+  "roblox:heavyweight-fishing": {
+   "nama": "Heavyweight Fishing",
+   "slug": "heavyweight-fishing",
+   "pemain": 4308,
+   "jenis": "baru",
+   "sejak": "2026-12-25T19:07:08.178Z",
+   "kode": [
+    {
+     "code": "WeekluUPD5",
+     "reward": "Free Rewards (NEW, require level 100)",
+     "baru": true,
+     "s": "7bc031a4f1",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Free Rewards (NEW, require level 100)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SONic",
+     "reward": "Free Rewards (require level 20)",
+     "baru": true,
+     "s": "433214ab9a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Free Rewards (require level 20)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SmallGift",
+     "reward": "Free Rewards (NEW, require level 200)",
+     "baru": true,
+     "s": "e8bdfb3981",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Free Rewards (NEW, require level 200)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WaitForPEAK2",
+     "reward": "Free Rewards (NEW, require level 500)",
+     "s": "64705e67a2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Free Rewards (NEW, require level 500)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WeeklyUPD5",
+     "reward": "Free Rewards (Requires Level 100 to redeem)",
+     "s": "2df111f1c2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Free Rewards (Requires Level 100 to redeem)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "85MVisits",
+     "reward": "Free Rewards (NEW, require level 100)",
+     "s": "4510431654",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Free Rewards (NEW, require level 100)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Baits",
+     "reward": "Rewards (requires Level 500)",
+     "s": "8f51f1d745",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Rewards (requires Level 500)",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SmallGift",
+     "reward": "Free Rewards (NEW, require level 200)",
+     "date": "2026-12-24T17:33:48.135Z",
+     "firstSeenAt": "2026-12-24T17:53:42.466Z"
+    },
+    {
+     "code": "SONic",
+     "reward": "Free Rewards (require level 20)",
+     "date": "2026-12-24T17:34:01.591Z",
+     "firstSeenAt": "2026-12-24T17:53:42.466Z"
+    },
+    {
+     "code": "WeekluUPD5",
+     "reward": "Free Rewards (NEW, require level 100)",
+     "denSejak": "2026-12-25T16:57:16.429Z",
+     "firstSeenAt": "2026-12-25T19:01:53.235Z",
+     "date": "2026-12-25T16:57:16.429Z"
     }
    ]
   }
