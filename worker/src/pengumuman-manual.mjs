@@ -1147,7 +1147,10 @@ export const PENGUMUMAN_MANUAL = [
   // "lasts 3 days" / "lasts a week" → tanggal panel yang dipakai ("Dates are estimated"). Panel menulis semua kode
   // dengan huruf besar; ejaan pengumumannya dipertahankan. Subaru, Rework, FLOOR3HYPE, dan TUSKDUNGEON tak
   // tercantum lagi di bagian mana pun → `cek` (MUNGKIN HABIS), bukan mati.
+  // 25 Des 07.31 UTC: kedua kode sudah terbaca bot, tapi "these codes last 1 week" di akhir pesannya terlewat.
   ...[
+    { waktu: "2026-12-25T07:31:46Z", kanal: "announcements", url: "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850", berlaku: "2027-01-01T07:31:46Z",
+      teks: "CODES\nXMAS - 25 Race Spins\nUPDATESOON - 5 Race Spins + 2 Blessing Spins\n(More codes on Update; these codes last 1 week)", kode: [{ code: "XMAS", reward: "25 Race Spins" }, { code: "UPDATESOON", reward: "5 Race Spins + 2 Blessing Spins" }] },
     { waktu: "2026-12-22T14:54:14Z", kanal: "codes", url: "https://discord.com/channels/1571014994550849537/1576350805097844777/1584947177304621087",
       teks: "Limited-Time Codes\nDates are estimated. Codes may expire before the end of the day.\nAURAFIXMONDAY - 3x Drop Rate (25 Minutes)\nLOVEYAGUYS - 15 Race & 15 Lineage Spins\nKANESRIGHTABTDATDOE - 30 Race, 15 Lineage & 3 Blessing Spins\nSMALLDELAY - 3x Drop Rate (30 Minutes)\nSUBSCRIBETOIAMILB - 40 Race Spins\nANUBIS - 3 Blessing Spins\nFLOOR3NEW - 3x Drop Rate (20 Minutes)\nLOVEUGUYS - 5 Race & 5 Lineage Spins\nFORTHECOM - 5 Race & 5 Lineage Spins\nANUBISFIX - 5 Race Spins, 5 Lineage Spins & 1 Blessing Spin",
       kode: [
