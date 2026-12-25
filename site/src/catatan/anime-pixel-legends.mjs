@@ -3,7 +3,8 @@
 // 19 Des 2026), deskripsi resmi & API Roblox. Nama unit, item, mode, dan angka verbatim; kalau sebuah
 // angka berubah di update berikutnya, yang dipakai yang TERBARU. Gambar tier list milik developer:
 // ditulis ulang sebagai teks, tak diunggah. Tiga gambar cara menukar dan tabel hadiah gratis: screenshot
-// pemilik situs dari dalam game, 23 Des 2026 (dipotong supaya nama pemain di chat tak ikut).
+// pemilik situs dari dalam game, 23 Des 2026 (dipotong supaya nama pemain di chat tak ikut). Ditambah #announcements, #codes, dan
+// #update-log 25 Des 2026, serta event Roblox "GUILD REWORK!".
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -17,12 +18,17 @@ export default {
       en: "The official tier list, summon prices, pity, raid drop rates and auction rules for Anime Pixel Legends.",
     },
   },
-  diperbarui: "2026-12-23T17:36:00Z",
+  diperbarui: "2026-12-25T16:38:00Z",
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
   },
   mendatang: [
+    {
+      sampai: "2026-12-27T16:00:00Z",
+      id: ["Raid Owl Empress dan Guild rework, 26 Desember 23.00 WIB", "Keduanya diumumkan developer pada 25 Desember, bersama beberapa perbaikan kenyamanan. Jamnya dari event Guild rework di Roblox."],
+      en: ["Owl Empress raid and Guild rework, 26 December 16:00 UTC", "Both were announced by the developer on 25 December, along with some quality of life improvements. The time comes from the Guild rework event on Roblox."],
+    },
     {
       sampai: "2027-01-02T23:59:00Z",
       id: ["Event Pixelmas sampai 2 Januari", "Kerjakan quest harian untuk mengumpulkan Frost Shards, lalu tukar di Pixelmas Event Shop atau pakai untuk membuka Frost Crystals."],
@@ -35,12 +41,13 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "MERRYCHRISTMAS", id: "MERRY dan CHRISTMAS disambung tanpa spasi", en: "MERRY and CHRISTMAS joined together, no space" },
     { kode: "PIXELMAS", id: "PIXEL dan MAS disambung, huruf besar semua", en: "PIXEL and MAS joined together, all capitals" },
     { kode: "CONTRACTQUEEN", id: "CONTRACT dan QUEEN disambung tanpa spasi", en: "CONTRACT and QUEEN joined together, no space" },
   ],
   ditolak: {
-    id: "Cek levelmu dulu: PIXELMAS dan CONTRACTQUEEN butuh level 25, dan sejak 7 Desember kode lain juga bisa punya syarat level. Semua kode yang keluar sebelum 6 Desember 2026 sudah dinyatakan mati oleh developer, termasuk RELEASE, THANK YOU, dan PIXELLEGENDS yang waktu peluncuran disebut tanpa batas waktu.",
-    en: "Check your level first: PIXELMAS and CONTRACTQUEEN need level 25, and since 7 December other codes can have a level requirement too. The developer has declared every code released before 6 December 2026 expired, including RELEASE, THANK YOU, and PIXELLEGENDS, which were announced with no expiry at launch.",
+    id: "Cek levelmu dulu: MERRYCHRISTMAS, PIXELMAS, dan CONTRACTQUEEN butuh level 25, dan sejak 7 Desember kode lain juga bisa punya syarat level. Semua kode yang keluar sebelum 6 Desember 2026 sudah dinyatakan mati oleh developer, termasuk RELEASE, THANK YOU, dan PIXELLEGENDS yang waktu peluncuran disebut tanpa batas waktu.",
+    en: "Check your level first: MERRYCHRISTMAS, PIXELMAS and CONTRACTQUEEN need level 25, and since 7 December other codes can have a level requirement too. The developer has declared every code released before 6 December 2026 expired, including RELEASE, THANK YOU, and PIXELLEGENDS, which were announced with no expiry at launch.",
   },
   tier: {
     judul: { id: "Tier list resmi dari developer", en: "Official tier list from the developer" },
@@ -96,9 +103,13 @@ export default {
     },
     {
       judul: { id: "Event Pixelmas dan hadiahnya", en: "The Pixelmas event and its rewards" },
-      ket: { id: "Dari 19 Desember sampai 2 Januari. Semuanya berputar di sekitar Frost Shards.", en: "From 19 December to 2 January. Everything revolves around Frost Shards." },
+      ket: { id: "Dari 19 Desember sampai 2 Januari, dengan tambahan pada 25 Desember. Kebanyakan berputar di sekitar Frost Shards.", en: "From 19 December to 2 January, with additions on 25 December. Most of it revolves around Frost Shards." },
       baris: [
         { nama: "Krampus Raid", id: "Raid terbatas dengan tingkat Normal, Nightmare, dan Blizzard. Memberi Ore, XP Scrolls, dan Frost Shards, dengan peluang Secret Weapon Glacier Leash.", en: "A limited raid on Normal, Nightmare and Blizzard. It gives Ore, XP Scrolls and Frost Shards, with a chance at the Secret Weapon Glacier Leash." },
+        { nama: "Krampus", id: "Fighter Mythic Support terbatas sejak 25 Desember, bisa didapat dari ketiga tingkat Krampus Raid. Ability-nya, Puppet Strings, mengendalikan musuh, termasuk boss.", en: "A limited Mythic Support fighter since 25 December, obtainable from all three Krampus Raid difficulties. His Puppet Strings ability controls enemies, including bosses." },
+        { nama: "12 Days of Free Presents", id: "Hadiah gratis, ditambah pada 25 Desember bersama Welcome Back rewards.", en: "Free presents, added on 25 December along with Welcome Back rewards." },
+        { nama: "Christmas Bingo", id: "Tantangan dan hadiah harian.", en: "Daily challenges and rewards." },
+        { nama: "Santa's Sleigh", id: "Hadiah untuk satu server.", en: "Server-wide rewards." },
         { nama: "Pixelmas Event Shop", id: "Tukar Frost Shards dengan skin Divine Yule King, skin pet Santa Saw Pup, Mythic Tokens, dan lainnya.", en: "Spend Frost Shards on the Divine Yule King skin, the Santa Saw Pup pet skin, Mythic Tokens and more." },
         { nama: "Frost Crystals", id: "Dibuka dengan Frost Shards. Salah satu isinya Winter Egg.", en: "Opened with Frost Shards. One of the possible rewards is the Winter Egg." },
         { nama: "Winter Egg", id: "Berisi 8 pet musim dingin, termasuk Secret Aurora Wolf. Isinya dijamin Mythic atau lebih tinggi.", en: "Holds 8 winter pets, including the Secret Aurora Wolf. Every hatch is guaranteed Mythic or higher." },
@@ -164,6 +175,13 @@ export default {
     en: ["Summarised from the update-log and announcements channels on the", "official Anime Pixel Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-25T14:23:26Z", kode: ["MERRYCHRISTMAS"], besar: true,
+      rincian: {
+        id: ["Masks and Reapers: 12 fighter terbatas baru", "Divine dan Secret: Masked Sovereign (Divine) dan Stitched Scythemaster (Secret)", "Mythic: Twilight Wing dan Mask Maker, dengan Team-Up Mask and Maker", "Krampus: fighter Mythic Support terbatas dari ketiga tingkat Krampus Raid", "Pixelmas: 12 Days of Free Presents, Christmas Bingo, Santa's Sleigh, dan Welcome Back rewards", "Title: Pixelmas 2026"],
+        en: ["Masks and Reapers: 12 new limited fighters", "Divine and Secret: Masked Sovereign (Divine) and Stitched Scythemaster (Secret)", "Mythics: Twilight Wing and Mask Maker, with the Team-Up Mask and Maker", "Krampus: a limited Mythic Support fighter from all three Krampus Raid difficulties", "Pixelmas: 12 Days of Free Presents, Christmas Bingo, Santa's Sleigh and Welcome Back rewards", "Title: Pixelmas 2026"],
+      },
+      id: ["Masks and Reapers dan Krampus", "Update Hari Natal: 12 fighter terbatas baru, Krampus sebagai fighter, dan lebih banyak hadiah Pixelmas."],
+      en: ["Masks and Reapers, and Krampus", "The Christmas Day update: 12 new limited fighters, Krampus as a fighter, and more Pixelmas rewards."] },
     { waktu: "2026-12-19T16:00:00Z", kode: ["PIXELMAS"], besar: true,
       rincian: {
         id: ["Krampus Raid: tingkat Normal, Nightmare, dan Blizzard, dengan Secret Weapon Glacier Leash", "Pixelmas: quest harian dan toko event sampai 2 Januari", "Frost Crystals: salah satu isinya Winter Egg, yang berisi 8 pet", "PvP Ranked Arena: terbuka di level 25, season 28 hari", "Auction House: penawaran jual dan beli yang tetap jalan saat kamu offline", "Skin: 5 skin Natal dalam Snowfall Skin Set"],
