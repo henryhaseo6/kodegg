@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:06:49.406Z",
+ "updatedAt": "2026-12-25T23:31:46.880Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1362,6 +1362,36 @@
     "isi": {
      "id": "Update Natal menambahkan 18 skin baru, pembaruan map, dan event untuk merayakan musim Natal.",
      "en": "The Christmas update adds 18 new skins, map updates, and events to celebrate the holiday season."
+    }
+   }
+  ],
+  "bee-swarm-simulator": [
+   {
+    "id": "1586163542992752709",
+    "waktu": "2026-12-25T17:44:08.560Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586077100136202331",
+    "jenis": "update",
+    "judul": {
+     "id": "Quest Galentines Spirit Bear bisa diklaim di server versi 628+",
+     "en": "Spirit Bear's Galentines quest is claimable on version 628+ servers"
+    },
+    "isi": {
+     "id": "Quest itu tetap aktif tetapi tidak terlihat di server lama. Bug quest lama Sun Bear yang membuat NPC tidak memberi quest juga diperbaiki di versi 628+.",
+     "en": "The quest stays active but is invisible on older servers. The bug where Sun Bear's old quests stopped NPCs from giving quests is also fixed on version 628+."
+    }
+   },
+   {
+    "id": "1586163444980260924",
+    "waktu": "2026-12-25T15:07:53.920Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586037780046156060",
+    "jenis": "event",
+    "judul": {
+     "id": "Soft launch Beesmas membawa NPC decoration quests dan gift boxes",
+     "en": "Beesmas soft launch brings NPC decoration quests and gift boxes"
+    },
+    "isi": {
+     "id": "Isinya mencakup catalog dan konten update baru. Bee Bear awalnya hanya punya 3 quest, dengan quest tambahan yang sedang dikerjakan.",
+     "en": "It includes the catalog and new update content. Bee Bear has only 3 quests at first, with more being worked on."
     }
    }
   ],
@@ -11103,7 +11133,10 @@
   "1586156588237118484": "c6b5d04de1e7",
   "1586156590686868700": "147b9a4fc991",
   "1586156799592458164": "a4532d78dd53",
-  "1586156698183126580": "a13dda7737a5"
+  "1586156698183126580": "a13dda7737a5",
+  "1586163463892508717": "3d7926ba946c",
+  "1586163444980260924": "2ee06ed10f4b",
+  "1586163542992752709": "3951a15f19b3"
  },
  "ditahan": []
 }
