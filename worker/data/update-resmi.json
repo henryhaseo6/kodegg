@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:54:18.776Z",
+ "updatedAt": "2026-12-25T13:06:59.922Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -80,6 +80,20 @@
    }
   ],
   "1-bow-forge": [
+   {
+    "id": "1586005644925140611",
+    "waktu": "2026-12-25T13:00:12.310Z",
+    "url": "https://www.roblox.com/events/5588832623974810174",
+    "jenis": "update",
+    "judul": {
+     "id": "World 4: Everfrost dibuka pada Hari Natal",
+     "en": "World 4: Everfrost opens on Christmas Day"
+    },
+    "isi": {
+     "id": "Ada 24 stages baru, monster dan boss baru, Loot untuk di-forge, bows baru, egg baru, 12 rebirths tambahan, dan Frost Tower untuk didaki.",
+     "en": "It adds 24 new stages, new monsters and bosses, new Loot to forge, new bows, a new egg, 12 more rebirths and the Frost Tower to climb."
+    }
+   },
    {
     "id": "1585477196301986733",
     "waktu": "2026-12-24T02:00:20.340Z",
@@ -1018,6 +1032,20 @@
   ],
   "asylum-life": [
    {
+    "id": "1585990539777015067",
+    "waktu": "2026-12-25T12:00:10.962Z",
+    "url": "https://www.roblox.com/events/4561177089799225999",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Day Update menyempurnakan Anomalous Santa",
+     "en": "Christmas Day Update improves Anomalous Santa"
+    },
+    "isi": {
+     "id": "Anomalous Santa mendapat penyempurnaan, dan ada tambahan anomalous skins sebagai hadiah karena mengalahkan Santa.",
+     "en": "Anomalous Santa gets improvements, and more anomalous skins are added as a reward for defeating Santa."
+    }
+   },
+   {
     "id": "1583627422925788850",
     "waktu": "2026-12-18T23:30:00.000Z",
     "url": "https://www.roblox.com/events/5345996242931155612",
@@ -1540,6 +1568,23 @@
      ]
     },
     "besar": true
+   }
+  ],
+  "build-an-army": [
+   {
+    "id": "1586005614361075916",
+    "waktu": "2026-12-25T13:00:05.023Z",
+    "url": "https://www.roblox.com/events/3596443238491357758",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Christmas Admin Abuse membawa limited units dan OP boosts",
+     "en": "Christmas Admin Abuse brings limited units and OP boosts"
+    },
+    "isi": {
+     "id": "Dalam event ini akan dibagikan beberapa limited units dan OP boosts untuk membantu memperbesar army kamu.",
+     "en": "This event will drop some limited units and OP boosts to help you grow your army."
+    }
    }
   ],
   "build-an-engine": [
@@ -2284,6 +2329,21 @@
    }
   ],
   "deep-fishing": [
+   {
+    "id": "1586005768686363676",
+    "waktu": "2026-12-25T13:00:41.817Z",
+    "url": "https://www.roblox.com/events/3764858325433451095",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Christmas Admin Abuses berisi 4 round admin abuse",
+     "en": "Christmas Admin Abuses brings 4 rounds of admin abuse"
+    },
+    "isi": {
+     "id": "Round 2, 3, dan 4 berjarak 3, 6, dan 9 jam dari Round 1. Ada Huge luck boosts, Boss spawns, Chest drops, dan Christmas surprises.",
+     "en": "Rounds 2, 3 and 4 come 3, 6 and 9 hours after Round 1. Expect Huge luck boosts, Boss spawns, Chest drops and Christmas surprises."
+    }
+   },
    {
     "id": "1581702255080601154",
     "waktu": "2026-12-13T16:00:04.218Z",
@@ -3196,6 +3256,20 @@
    }
   ],
   "garden-tower-defense": [
+   {
+    "id": "1586005631205219866",
+    "waktu": "2026-12-25T13:00:09.039Z",
+    "url": "https://www.roblox.com/events/4895144272340320857",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Gift Hunt hadir dengan 12 unit baru",
+     "en": "Christmas Gift Hunt arrives with 12 new units"
+    },
+    "isi": {
+     "id": "Update ini membawa Christmas Day FREE UNIT CHANCE, Secret Santa Mystery Unit, dan PvP Mode Season 14.",
+     "en": "The update brings the Christmas Day FREE UNIT CHANCE, Secret Santa Mystery Unit, and PvP Mode Season 14."
+    }
+   },
    {
     "id": "1583831363478985429",
     "waktu": "2026-12-19T13:00:23.217Z",
@@ -6233,6 +6307,22 @@
     }
    }
   ],
+  "robong-megabonk": [
+   {
+    "id": "1586005623463081165",
+    "waktu": "2026-12-25T13:00:07.193Z",
+    "url": "https://www.roblox.com/events/5507958714598032127",
+    "jenis": "update",
+    "judul": {
+     "id": "CRAZY MAPS UPDATE mengubah aturan di tengah run",
+     "en": "CRAZY MAPS UPDATE changes the rules mid-run"
+    },
+    "isi": {
+     "id": "Di tengah run, aturan kini berubah. Map Castle, City, Arena, dan Desert punya kejutan masing-masing. Bisa dimainkan solo atau bersama hingga 3 teman.",
+     "en": "Halfway through a run, the rules now change. The Castle, City, Arena and Desert maps each have their own surprise. Play solo or with up to 3 friends."
+    }
+   }
+  ],
   "rocitizens": [
    {
     "id": "1583903211503478064",
@@ -7461,6 +7551,23 @@
     "isi": {
      "id": "Versi 3.2 menambahkan 2 New Chests (Knight & Royal), 8 New Exclusives, 4 New Secrets, 3 New Quest Tanks, 3 Extra Stat Points, dan perubahan balancing besar.",
      "en": "Version 3.2 adds 2 New Chests (Knight & Royal), 8 New Exclusives, 4 New Secrets, 3 New Quest Tanks, 3 Extra Stat Points, and huge balancing changes."
+    }
+   }
+  ],
+  "the-button-room": [
+   {
+    "id": "1585884847666079818",
+    "waktu": "2026-12-25T05:00:11.999Z",
+    "url": "https://www.roblox.com/events/5699896364845105745",
+    "jenis": "event",
+    "sampai": "2027-01-31",
+    "judul": {
+     "id": "Christmas event berisi hadiah eksklusif dan tantangan harian",
+     "en": "Christmas event offers exclusive rewards and daily challenges"
+    },
+    "isi": {
+     "id": "Pemain bisa mendapatkan banyak hadiah eksklusif baru dan menjalani tantangan harian bersama teman selama event berlangsung.",
+     "en": "Players can earn plenty of new, exclusive rewards and take on daily challenges with friends while the event runs."
     }
    }
   ],
@@ -8696,7 +8803,6 @@
   "1583727126652391455": "616ac465fc5c",
   "1583746316293644341": "57ec7fe1f079",
   "1583746314326507631": "bbf3a6ecbe67",
-  "1582729003008343534": "4c574b4b1047",
   "1583773989707186310": "d4ae042d4afb",
   "1583795766970032209": "2d9cb662f9f1",
   "1583799720500003009": "518e49df32ca",
@@ -9111,7 +9217,6 @@
   "1584505841569239082": "af4791bfe837",
   "1584507918202441791": "9022eb503979",
   "1584507612198731943": "e1e05a00feb5",
-  "1582729153126960843": "75a71b1b948e",
   "1584510973534797845": "c3eaccba40fc",
   "1584513488540940768": "5bfd2d8cd738",
   "1584537200442482700": "d1965ad8819b",
@@ -9883,7 +9988,16 @@
   "1585998164899532921": "7267f71402ee",
   "1586000022107853002": "a1093108f4d8",
   "1586001658415026321": "efcbbe8c8cc6",
-  "1586001964695975486": "10ce01544085"
+  "1586001964695975486": "10ce01544085",
+  "1586005614361075916": "7066c9ae4968",
+  "1586005631205219866": "b4e7936cb393",
+  "1585990539777015067": "8e3c7ef06992",
+  "1586005644925140611": "ab58f3691a00",
+  "1585884847666079818": "5cecea867c47",
+  "1586005623463081165": "2283dac72cfe",
+  "1586005768686363676": "7f1ea1e8c695",
+  "1586005781042886941": "96b90cec0aa7",
+  "1586004084375425226": "311f883457de"
  },
  "ditahan": []
 }

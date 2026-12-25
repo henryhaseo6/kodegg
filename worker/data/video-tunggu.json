@@ -1,10 +1,226 @@
 {
  "v": 1,
  "game": {
+  "roblox:1-bow-forge": {
+   "nama": "+1 Bow Forge",
+   "slug": "1-bow-forge",
+   "pemain": 1572,
+   "jenis": "baru",
+   "sejak": "2026-12-25T13:07:12.100Z",
+   "kode": [
+    {
+     "code": "EVERFROST",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "34e70a8738",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🏹 SHOOT = +1 DAMAGE! 🔥\n🔄 Rebirth = +1 ARROW every shot\n\n⚒️ Forge your Loot into bows\n💀 Fight through hordes of monsters\n🗼 Climb the Spire for rare drops\n🐺 Roll Kin for huge boosts\n💤 Earn while offline\n\n🎁 CODE: EVERFROST\n\n👍 Like & ⭐ Favorite for updates!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "TESTCODE",
+     "reward": "15 Coins and 135 EXP",
+     "s": "ddc5f1b9fa",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "15 Coins and 135 EXP",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "EVERFROST",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T13:02:04.489Z",
+     "resmi": true,
+     "date": "2026-12-25T13:02:04.489Z"
+    }
+   ]
+  },
+  "roblox:dream-car-collection": {
+   "nama": "Dream Car Collection",
+   "slug": "dream-car-collection",
+   "pemain": 979,
+   "jenis": "baru",
+   "sejak": "2026-12-25T13:07:12.100Z",
+   "kode": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "Free Gamepass",
+     "baru": true,
+     "resmi": true,
+     "s": "fdbf68e426",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🚨🎄Christmas Event all day!\n🎁 CODE \"CHRISTMAS\" -> Free Gamepass!\n\n👋 Welcome to Dream Car Collection! \n\n💵 CARS EARN AND CRATES GROW WHILE OFFLINE 🤑 \n\n🏁Race for all-or-nothing with friends!\n🪞120+ Shiny, Realistic Cars \n🏎️Realistic Open World Driving [ALPHA]\n🧼ASMR Ca…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LARP",
+     "reward": "3 Crate Roll Luck Potions",
+     "resmi": true,
+     "s": "76bc8df2e2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3 Crate Roll Luck Potions",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…dits\n\n🏁━━━🏎️💨━━━━🏎️💨━━━🏁\n\nHOW TO PLAY: \n🍀Spawn lucky crates and buy one\n🏎️Place & Open for a car  \n💎Add to collection to start earning $$$\n🧗Keep going to get your dream cars!\n\n[BETA] -> expect big updates and bugs as the game is new!\n🤫ps. use code \"LARP\" for a luck boost!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SPINCHRISTMAS",
+     "reward": "1 reward spin with a 1% chance at a Dream Car Container",
+     "s": "730bb4245a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 reward spin with a 1% chance at a Dream Car Container",
+      "resmi": []
+     }
+    },
+    {
+     "code": "LASTLAP",
+     "reward": "1 free Race Car Pack at Rebirth 16+ or 5,000 Gems at Rebirth 15 and below",
+     "s": "59d01212d5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 free Race Car Pack at Rebirth 16+ or 5,000 Gems at Rebirth 15 and below",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CARSMASDISCORD",
+     "reward": "Reward Spin (1% 10,000 Gems chance)",
+     "s": "e121ee5d50",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Reward Spin (1% 10,000 Gems chance)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SLEIGHBELLS",
+     "reward": "Reward Spins (1% Race Car Pack chance)",
+     "s": "2456eaedc1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Reward Spins (1% Race Car Pack chance)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SECRETGLOW",
+     "reward": "Hazard Stripes Underglow",
+     "s": "97fee70d25",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Hazard Stripes Underglow",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BLACKICE",
+     "reward": "Blackmarket Pack",
+     "s": "daa45cacf7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Blackmarket Pack",
+      "resmi": []
+     }
+    },
+    {
+     "code": "COOKIES",
+     "reward": "500 Cookies",
+     "s": "dd6425d217",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "500 Cookies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HOLYGEMS",
+     "reward": "5,000 Gems",
+     "s": "86fa561da9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5,000 Gems",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "Free Gamepass",
+     "firstSeenAt": "2026-12-25T13:02:04.489Z",
+     "resmi": true,
+     "date": "2026-12-25T13:02:04.489Z"
+    }
+   ]
+  },
+  "roblox:tumble-dash": {
+   "nama": "Tumble Dash",
+   "slug": "tumble-dash",
+   "pemain": 2068,
+   "jenis": "susulan",
+   "sejak": "2026-12-25T13:07:12.100Z",
+   "kode": [
+    {
+     "code": "TUMBLEDASH2M",
+     "reward": "30 Coins and 1 Storm Sigil",
+     "s": "7ac4e69fdb",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "30 Coins and 1 Storm Sigil",
+      "resmi": []
+     }
+    }
+   ]
+  },
   "roblox:drive-a-bed-downhill": {
    "nama": "Drive a Bed Downhill",
    "slug": "drive-a-bed-downhill",
-   "pemain": 2147,
+   "pemain": 2050,
    "jenis": "susulan",
    "sejak": "2026-12-25T12:54:30.616Z",
    "kode": [

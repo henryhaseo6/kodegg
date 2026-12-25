@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:54:18.785Z",
+ "updatedAt": "2026-12-25T13:06:59.931Z",
  "v": 1,
  "jadwal": {
   "1-anime-eyes": [
@@ -47,12 +47,6 @@
    }
   ],
   "1-bow-forge": [
-   {
-    "id": "5588832623974810174",
-    "judul": "World 4: Everfrost",
-    "mulai": "2026-12-25T13:00:12.310Z",
-    "akhir": "2026-12-27T15:00:12.310Z"
-   },
    {
     "id": "8149775142183109280",
     "judul": "Admin Abuse (Time 2)",
@@ -602,14 +596,6 @@
     "akhir": "2026-12-26T16:00:24.326Z"
    }
   ],
-  "asylum-life": [
-   {
-    "id": "4561177089799225999",
-    "judul": "Upcoming Content",
-    "mulai": "2026-12-25T21:30:10.962Z",
-    "akhir": "2026-12-29T00:00:10.962Z"
-   }
-  ],
   "avataria-life": [
    {
     "id": "3071099226627899971",
@@ -820,12 +806,6 @@
   ],
   "brainrot-tower-defense": [
    {
-    "id": "8609822332118237849",
-    "judul": "Christmas Part III",
-    "mulai": "2026-12-25T13:00:40.119Z",
-    "akhir": "2027-01-01T00:00:40.119Z"
-   },
-   {
     "id": "5507595523674210935",
     "judul": "New Year Event",
     "mulai": "2027-01-01T13:00:51.459Z",
@@ -903,12 +883,6 @@
    }
   ],
   "build-an-army": [
-   {
-    "id": "3596443238491357758",
-    "judul": "CHRISTMAS ADMIN ABUSE",
-    "mulai": "2026-12-25T13:00:05.023Z",
-    "akhir": "2026-12-25T15:00:05.023Z"
-   },
    {
     "id": "9153098596074259215",
     "judul": "UPDATE",
@@ -1120,12 +1094,6 @@
   ],
   "chop-a-tree-and-grow-an-egg": [
    {
-    "id": "3022711051530666597",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-25T13:00:44.763Z",
-    "akhir": "2026-12-29T15:00:44.763Z"
-   },
-   {
     "id": "170642369557955122",
     "judul": "Christmas Admin Abuse #3",
     "mulai": "2026-12-26T13:00:51.449Z",
@@ -1293,12 +1261,6 @@
    }
   ],
   "deep-fishing": [
-   {
-    "id": "3764858325433451095",
-    "judul": "Christmas Admin Abuses",
-    "mulai": "2026-12-25T13:00:41.817Z",
-    "akhir": "2026-12-25T22:00:41.817Z"
-   },
    {
     "id": "2720719370247602957",
     "judul": "CRYSTAL and FISH",
@@ -1738,12 +1700,6 @@
   ],
   "garden-tower-defense": [
    {
-    "id": "4895144272340320857",
-    "judul": "Christmas Gift Hunt",
-    "mulai": "2026-12-25T13:00:09.039Z",
-    "akhir": "2026-12-31T18:00:09.039Z"
-   },
-   {
     "id": "3003774128103752337",
     "judul": "x2 Candy Canes Event",
     "mulai": "2026-12-26T12:00:18.799Z",
@@ -1930,6 +1886,14 @@
     "judul": "Winter Event W4!",
     "mulai": "2027-01-01T21:00:57.000Z",
     "akhir": "2027-01-08T22:00:57.000Z"
+   }
+  ],
+  "hots-rng": [
+   {
+    "id": "870774946998125131",
+    "judul": "Christmas Event 2026",
+    "mulai": "2026-12-30T14:30:23.397Z",
+    "akhir": "2027-01-25T14:30:23.397Z"
    }
   ],
   "how-to-train-your-dragon": [
@@ -2304,6 +2268,12 @@
     "judul": "UPDATE 5",
     "mulai": "2026-12-25T16:00:15.157Z",
     "akhir": "2026-12-29T18:58:15.157Z"
+   },
+   {
+    "id": "4588631964938011215",
+    "judul": "UPDATE 6",
+    "mulai": "2027-01-02T10:53:41.204Z",
+    "akhir": "2027-01-05T11:53:41.204Z"
    }
   ],
   "naramo-nuclear-plant": [
@@ -2778,14 +2748,6 @@
     "akhir": "2026-12-28T22:28:32.227Z"
    }
   ],
-  "robong-megabonk": [
-   {
-    "id": "5507958714598032127",
-    "judul": "CRAZY MAPS UPDATE",
-    "mulai": "2026-12-25T13:00:07.193Z",
-    "akhir": "2027-01-01T13:00:07.193Z"
-   }
-  ],
   "rogue-piece": [
    {
     "id": "3775950485450785328",
@@ -3065,12 +3027,6 @@
    }
   ],
   "snipe-for-animals": [
-   {
-    "id": "6742175503259664993",
-    "judul": "CHRISTMAS DAY!",
-    "mulai": "2026-12-25T13:00:38.128Z",
-    "akhir": "2026-12-27T13:00:38.128Z"
-   },
    {
     "id": "4156254318915355222",
     "judul": "Golden Week + AA!",
