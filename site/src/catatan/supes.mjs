@@ -2,7 +2,7 @@
 // resminya (4 sampai 21 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta deskripsi,
 // badge, dan event resminya di Roblox (API publik, 22 Des 2026). Ditambah catatan update 24 Des 2026 (#updates) serta jumlah kunjungan,
 // badge Prestige, dan event Roblox yang dibaca 25 Des 2026, lalu patch susulan 24 Des 23.52 UTC (#updates) dan 25 Des (diteruskan pemilik
-// situs sekitar 03.03 UTC), dan patch 25 Des 04.50 UTC (#updates). Bomb Site juga ditulis "bombsight", Storm juga "stormfront".
+// situs sekitar 03.03 UTC), dan patch 25 Des 04.50 serta 15.51 UTC (#updates). Bomb Site juga ditulis "bombsight", Storm juga "stormfront".
 //
 // Balance-nya berubah hampir tiap hari, jadi hanya angka TERAKHIR yang dipakai, dan yang sudah ditarik lagi ditinggalkan (resep Serum V
 // 10 Des, syarat pity 15 serum yang dinaikkan beberapa jam kemudian, perlindungan level 15 dan 20 sebelum menjadi 8).
@@ -27,7 +27,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-25T05:18:00Z",
+  diperbarui: "2026-12-25T16:38:00Z",
   ringkas: t(
     "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 2,4 juta kali.",
     "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 2.4 million visits.",
@@ -55,7 +55,7 @@ export default {
       data: {
         id: [
           ["Bomb Site", "Terbang, bertarung di udara, menukik, meledak (cooldown 20 detik), direct hit, dan human missile. Bisa mengangkat mobil dan membuka paksa pintu berat seperti bank vault", "Legendary baru sejak 24 Desember, dari Serum V dan V-1. Lebih tahan damage sesaat setelah menukik, tapi terbang lebih lambat saat HP rendah. Sejak 25 Desember grab dan dive slam-nya lebih jarang menjatuhkan pemain ber-HP rendah dalam sekali serang. Satu kemampuan lagi menyusul"],
-          ["Storm", "Lightning bolt, stormquake, dan beam. Beam-nya bisa mengambil, mengayun, dan melempar helikopter dan boat kecil", "Juga disebut Stormfront. Epic baru sejak 24 Desember, setingkat dengan Telekinesis. Combo penuhnya sedikit dilemahkan 25 Desember"],
+          ["Storm", "M1 dash, lightning bolt, spear, stormquake, dan beam. Beam-nya bisa mengambil, mengayun, dan melempar helikopter dan boat kecil", "Juga disebut Stormfront. Epic baru sejak 24 Desember, setingkat dengan Telekinesis. Combo penuhnya sempat dilemahkan 25 Desember, lalu beam, spear, dan stormquake-nya diperkuat di hari yang sama. Lebih kuat melawan cybernetics dan perisai"],
           ["Homelander", "Terbang, laser mata, X-ray, neck grab yang bisa melempar lawan, dan Uproot dari genetics lab", "Juga disebut the Patriot. Pukulan berat bisa menghentikan laser atau menjatuhkannya saat terbang. X-ray menyala sampai 20 detik dan bisa dimatikan lebih cepat"],
           ["Soldier Boy", "Radiation blast, perisai yang bisa dilempar dan memantul, serta lunge dan slam. Chest blast-nya bisa diarahkan ke atas", "Juga disebut Soldier Man. Perisainya punya 580 HP dan pulih sendiri. Radiasinya mengambil 1 level power lawan"],
           ["Telekinesis", "Mengangkat bangunan dan tubuh, terbang di atas batu, dan Upheaval yang bisa mengangkat mobil", "Infinity terbuka di power level 5 dan aktif sendiri. Upheaval dibuka di genetics lab"],
@@ -66,7 +66,7 @@ export default {
         ],
         en: [
           ["Bomb Site", "Flight, air combat, a dive, an explosion (20-second cooldown), direct hit and human missile. Can lift cars and rip open heavy doors like the bank vault", "A new legendary since 24 December, from Serum V and V-1. Resists damage for a moment after a dive, but flies slower on low HP. Since 25 December his grab and dive slam one-shot low-HP players less often. One more ability is on the way"],
-          ["Storm", "Lightning bolts, stormquake and a beam. The beam can grab, swing and throw helicopters and small boats", "Also called Stormfront. A new epic since 24 December, on the same tier as Telekinesis. Her full combo was toned down a bit on 25 December"],
+          ["Storm", "An m1 dash, lightning bolts, a spear, stormquake and a beam. The beam can grab, swing and throw helicopters and small boats", "Also called Stormfront. A new epic since 24 December, on the same tier as Telekinesis. Her full combo was toned down on 25 December, then her beam, spear and stormquake were buffed the same day. Stronger against cybernetics and shields"],
           ["Homelander", "Flight, laser eyes, X-ray, a neck grab that can throw people, and Uproot from the genetics lab", "Also called the Patriot. Heavy hits can cancel his laser or knock him out of the air. X-ray is a toggle that lasts up to 20 seconds"],
           ["Soldier Boy", "Radiation blast, a shield that can be thrown and ricochets, plus a lunge and a slam. His chest blast can be aimed upwards", "Also called Soldier Man. His shield has 580 HP and repairs itself. His radiation takes 1 power level from others"],
           ["Telekinesis", "Lifts buildings and bodies, rides rocks, and Upheaval, which can lift cars", "Infinity unlocks at power level 5 and works passively. Upheaval is unlocked at the genetics lab"],
@@ -133,11 +133,12 @@ export default {
         { nama: t("Tempatnya", "Where"), id: "Lab di dalam sewers. Kamu bisa memasang penanda arah ke sana dari map. Penjaganya membiarkan supe masuk selama tidak memulai perkelahian.", en: "The lab inside the sewers. You can set a waypoint to it from the map. Its security lets supes in unless they start fighting." },
         { nama: t("Bahan", "Materials"), id: "Isi ulang dead power cell di power box, yang sekarang juga ada di dalam lab. Bagiannya dari loot, toko, dan misi.", en: "Charge dead power cells at power boxes, and the lab now has one inside. Parts come from loot, shops and missions." },
         { nama: t("Pilihan", "Options"), id: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan, dan gorilla arms. Ada juga speedster heart, yang ditulis developer \"for the train\".", en: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan and gorilla arms. There is also a speedster heart, which the developer lists as \"for the train\"." },
-        { nama: "Sandevistan", id: "Punya slow-mo bullets dan replay, tapi pemakaiannya dibatasi strain.", en: "Has slow-mo bullets and a replay, but strain limits its use." },
-        { nama: "Gorilla arms", id: "Bisa membuka paksa pintu di semua mark dan mengangkat mobil di mk 3.", en: "Can rip open doors at every mark and lift cars at mk 3." },
+        { nama: "Sandevistan", id: "Punya slow-mo bullets dan replay, tapi pemakaiannya dibatasi strain. Replay-nya bisa dimatikan di Settings.", en: "Has slow-mo bullets and a replay, but strain limits its use. You can turn the replays off in Settings." },
+        { nama: "Gorilla arms", id: "Bisa membuka paksa pintu di semua mark dan mengangkat mobil di mk 3. Juga bisa melepaskanmu dari neck grab Homelander.", en: "Can rip open doors at every mark and lift cars at mk 3. They also let you break out of Homelander's neck grab." },
         { nama: "Leg braces", id: "Charged super jump terbuka sejak mk 1.", en: "The charged super jump unlocks at mk 1." },
         { nama: "Heart pump", id: "Menambah HP maksimal dan mempercepat regen. Sejak 25 Desember jantung dan implan lain juga memberi lebih banyak HP dan ketahanan damage.", en: "Adds max HP and speeds up regen. Since 25 December your heart and other implants also give more HP and damage resistance." },
         { nama: "Shield generator", id: "Menahan peluru dengan setengah kekuatan menurut catatan awalnya. Diperkuat lagi 25 Desember, tanpa angka.", en: "Blocks bullets at half strength according to the earlier notes. Buffed again on 25 December, without numbers." },
+        { nama: t("Kelemahan", "Weakness"), id: "Sejak 25 Desember cybernetics lemah saat kamu berenang di air.", en: "Since 25 December, cybernetics are weak to swimming in water." },
         { nama: t("Mod arm cannon", "Arm cannon mods"), id: "Immunity breaker dan seeker pod.", en: "Immunity breaker and seeker pod." },
         { nama: t("Kalau rusak", "When it breaks"), id: "Implan yang mencapai 0% tidak hancur saat kamu mati. Ia mati sampai diperbaiki di Sarah. Sejak 24 Desember perbaikannya lebih murah dan implan jauh lebih awet saat kamu mati.", en: "An implant at 0% is not destroyed when you die. It stays offline until you repair it at Sarah's. Since 24 December repairs are cheaper and dying wears implants down much less." },
       ],
@@ -218,6 +219,13 @@ export default {
     en: ["Summarised from the announcements on the", "official SUPES Discord"],
   },
   update: [
+    { waktu: "2026-12-25T15:51:55Z", kode: [],
+      id: ["Storm diperkuat, cybernetics lemah di air", "Storm mendapat m1 dash, senjata kosong terisi ulang sendiri, dan banyak bug diperbaiki."],
+      en: ["Storm buffed, cybernetics weak in water", "Storm gets an m1 dash, empty guns reload by themselves, and many bugs were fixed."],
+      rincian: {
+        id: ["Storm: m1 dash baru, beam, spear, dan stormquake diperkuat, dan lebih kuat melawan cybernetics dan perisai. Damage-nya ke V plane juga diperbaiki", "Cybernetics: lemah saat berenang di air, tapi sandevistan lebih awet", "Homelander: laser matanya lebih merusak helikopter, dan gorilla arms bisa lepas dari neck grab-nya", "Lompat biasa: memakai lebih sedikit stamina", "Settings: replay sandevistan bisa dimatikan, dan starter kit saat spawn bisa dilewati", "Senjata: yang kosong otomatis diisi ulang saat dikeluarkan", "Tampilan: cooldown pukulan berat dan terbang kini terlihat, dan mobile serta console mendapat titik bidik di tengah layar", "Santa: dia dan keretanya terlihat menembus dinding di X-ray dan thermal", "Supe Slayer: outfit-nya dipakai bersama di semua slot karakter", "Crew: friendly fire baru aktif kalau kedua pemain menyalakannya", "Combo: berganti senjata melee tidak lagi mengulang rantai M1"],
+        en: ["Storm: a new m1 dash, a stronger beam, spear and stormquake, and better results against cybernetics and shields. Her damage to V planes was fixed too", "Cybernetics: weak to swimming in water, but the sandevistan is more durable", "Homelander: his laser eyes do more damage to helicopters, and gorilla arms can break out of his neck grab", "Normal jumps: cost less stamina", "Settings: sandevistan replays can be turned off, and the starter kit on spawn can be skipped", "Guns: empty ones reload automatically when you pull them out", "Display: heavy attack and flight cooldowns are now visible, and mobile and console get a center aim dot", "Santa: he and his sleigh show through walls in X-ray and thermal", "Supe Slayer: the outfit is shared across all character slots", "Crew: friendly fire only works when both players have it on", "Combos: switching melee weapons no longer resets the M1 chain"],
+      } },
     { waktu: "2026-12-25T04:51:08Z", kode: [],
       id: ["Bomb Site dan Storm diseimbangkan", "Bomb Site lebih jarang menjatuhkan pemain ber-HP rendah dalam sekali serang, dan combo penuh Storm sedikit dilemahkan. Waktu diumumkan, patch ini baru ada di server baru."],
       en: ["Bomb Site and Storm rebalanced", "Bomb Site one-shots low-HP players less often, and Storm's full combo was toned down a bit. When it was announced, the patch was only on new servers."],
