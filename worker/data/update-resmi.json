@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:11:52.688Z",
+ "updatedAt": "2026-12-25T14:17:58.379Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8412,24 +8412,25 @@
    {
     "id": "1586008271637184543",
     "waktu": "2026-12-25T13:05:14.702Z",
-    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586006913248788530",
+    "url": "https://www.roblox.com/events/6925188938925736588",
     "jenis": "event",
+    "sampai": "2026-12-26",
     "judul": {
      "id": "MERRY CHRISTMAS Gift",
      "en": "MERRY CHRISTMAS Gift"
     },
     "isi": {
-     "id": "Ada hadiah Natal di dalam game berupa 5 FREE LUCKY STYLE SPINS yang bisa diklaim saat login.",
-     "en": "A Christmas gift is waiting in-game: 5 FREE LUCKY STYLE SPINS, claimable when you log in."
+     "id": "Ada hadiah Natal di dalam game berupa 20 FREE LUCKY STYLE SPINS: 5 bisa diklaim gratis, 15 lagi dari menyelesaikan quest.",
+     "en": "There is a Christmas gift in the game of 20 FREE LUCKY STYLE SPINS: 5 can be claimed for free and 15 more come from completing the quest."
     },
     "rincian": {
      "id": [
-      "Hadiah: 5 FREE LUCKY STYLE SPINS, klaim setelah login",
-      "Bonus: main selama 60 menit (AFK termasuk) memberi 15 Lucky Style Spin tambahan"
+      "Klaim gratis: 5 Lucky Style Spin bisa diklaim tanpa syarat",
+      "Quest: selesaikan quest untuk mendapat 15 Lucky Style Spin lagi"
      ],
      "en": [
-      "Gift: 5 FREE LUCKY STYLE SPINS, claim them after logging in",
-      "Bonus: play for 60 mins (AFK included) to get 15 more Lucky Style Spins"
+      "Free claim: 5 Lucky Style Spins can be claimed for free",
+      "Quest: complete the quest to get 15 more Lucky Style Spins"
      ]
     }
    },
@@ -9199,7 +9200,6 @@
   "1583574632975265280": "8818c2cf4d42",
   "1583876747852526783": "6ec35bb42247",
   "1582849864835747035": "f4deefe7fb50",
-  "1582759344024725311": "af79db74957b",
   "1583997445065574632": "244ed767f4a2",
   "1583958388985911101": "69d55a4fb3f5",
   "1582819599974938641": "ea5cafb1e9b5",
@@ -9231,8 +9231,6 @@
   "1584103277430198656": "ccc3a6329743",
   "1583921996726482205": "306e7abcb893",
   "1583529276211506803": "16bdd0f8d29b",
-  "1582759368913497059": "6f567f160a0a",
-  "1582759368914186944": "8206cc74ad44",
   "1584048099289004771": "280a5c19c796",
   "1583574805943983131": "255843c1352b",
   "1584115472972910622": "8147aa82f63f",
@@ -10175,7 +10173,8 @@
   "1586021356405792849": "38a7461c770b",
   "1586022831651557510": "3212264c01eb",
   "1586022860617555969": "0c497fb9a426",
-  "1586022773262909481": "236a6dbacb84"
+  "1586022773262909481": "236a6dbacb84",
+  "1586023401951568116": "f59a107ad736"
  },
  "ditahan": []
 }
