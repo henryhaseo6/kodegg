@@ -427,8 +427,12 @@ function hadiahBlok(baris, i, kodeLain = []) {
   return null;
 }
 
+// "Official Store: https://store.centurygames.com/wos?code=636b53121e" = kode afiliasi toko. Di bawah "Gift code: HappyXmas26"
+// ia ikut terbaca dan tayang sebagai kode aktif (Whiteout Survival, 25 Des 2026), jadi ekor tautan toko dibuang sebelum dibaca.
+const TAUTAN_TOKO = /(https?:\/\/(?:(?:store|shop|pay)\.|[^\s/?)>\]]+\/(?:store|shop|pay)\b)[^\s?)>\]]*)\?[^\s)>\]]*/gi;
 export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   const siap = siapkanTeks(teks, asal);
+  siap.s = siap.s.replace(TAUTAN_TOKO, "$1");
   const bahasa = siap.bahasa;
   const semuaLamaMati = MATI_SEMUA.test(siap.s);
   const dipisah = pisahMati(siap.s), { mati, toko } = dipisah;

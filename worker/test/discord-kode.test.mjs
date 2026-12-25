@@ -389,6 +389,12 @@ test("Practical Basketball: mention channel di belakang kode, daftar hadiah berp
   assert.deepEqual(k("Use code **XMAS26** (expires in 3 days)", "2026-12-01T00:00:00Z"), [["XMAS26", null, "2026-12-04T00:00:00.000Z"]]);
 });
 
+test("kode di tautan toko tak ikut terbaca di bawah kode aslinya (Whiteout Survival, 25 Des 2026)", () => {
+  const t = "Merry Christmas, Chiefs!\n\nGift code: HappyXmas26\nValid until: December 30, 23:59 (UTC+0)\nRedemption page: https://wos-giftcode.centurygame.com/\n\n=============================\nJoin us on Discord: https://discord.gg/whiteoutsurvival\nOfficial Store:   https://store.centurygames.com/wos?code=636b53121e\n#whiteoutsurvival";
+  const r = kodeDariPengumuman(t, { asal: "Whiteout Survival #social_media_feed", waktu: "2026-12-25T09:37:57Z" });
+  assert.deepEqual(r.kode.map((k) => [k.code, k.endsAt]), [["HappyXmas26", "2026-12-30T23:59:59.000Z"]]);
+});
+
 test("kata 'code' di dalam TAUTAN (toko afiliasi WOS ?code=) bukan konteks kode — gambar tak dikirim ke OCR", () => {
   const t = "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1161987093112088 Supreme Chief Party\n\nJoin us on Discord: https://discord.gg/whiteoutsurvival\nOfficial Store: https://store.centurygames.com/wos?code=636b53121e\n#whiteoutsurvival";
   const r = kodeDariPengumuman(t, { asal: "Whiteout Survival #📱social_media_feed" });
