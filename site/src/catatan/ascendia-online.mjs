@@ -29,8 +29,8 @@ export default {
       // Pengumuman 25 Des 07.31 UTC menulis 20:00 UTC, tapi semenit kemudian (07.32) developer mengirim 19:00 UTC dengan
       // keterangan "update time ^". Event resminya di Roblox juga 19:00 UTC sampai 26 Des 16:00 UTC (dibaca 25 Des sesudah 08 UTC).
       sampai: "2026-12-26T16:00:00Z",
-      id: ["XMAS Floor Update, 26 Desember 02.00 WIB", "Di halaman event Roblox-nya, event ini berlangsung sampai 26 Desember pukul 23.00 WIB. Isinya dungeon Natal dengan boss dan senjata eksklusif. Kode lain dijanjikan saat updatenya keluar, dan satu kode 30 race spin kalau lebih dari 5.000 orang ikut sebelum update."],
-      en: ["XMAS Floor Update, 25 December 19:00 UTC", "Its Roblox event page runs it until 26 December, 16:00 UTC. It brings a Christmas dungeon with an exclusive boss and weapon. More codes are promised when the update lands, plus a 30 race spin code if more than 5,000 people participate before the update."],
+      id: ["XMAS Floor Update, 26 Desember 02.00 WIB", "Di halaman event Roblox-nya, event ini berlangsung sampai 26 Desember pukul 23.00 WIB. Isinya dungeon Natal dengan boss dan senjata eksklusif. Kode lain dijanjikan saat updatenya keluar, dan satu kode 30 race spin kalau 5.000 orang atau lebih ikut berpartisipasi sebelum update."],
+      en: ["XMAS Floor Update, 25 December 19:00 UTC", "Its Roblox event page runs it until 26 December, 16:00 UTC. It brings a Christmas dungeon with an exclusive boss and weapon. More codes are promised when the update lands, plus a 30 race spin code if 5,000 or more people participate before the update."],
     },
     {
       sampai: "2027-01-01T07:31:00Z",
