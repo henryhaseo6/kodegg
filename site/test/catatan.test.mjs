@@ -1002,6 +1002,26 @@ test("Survive Dr Doom: sembilan kode resmi, hanya tiga yang aktif, gambarnya ada
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Huss Valley: 18 kode resmi semuanya tercatat, HUSSMASS aktif, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const c = catatanGame("escape-huss-valley"), manual = pesanManual().filter((p) => p.game === "escape-huss-valley"), kode = manual.flatMap((p) => p.kode);
+  assert.equal(kode.length, 18);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), kode.map((k) => k.code).sort());
+  assert.ok(kode.every((k) => !k.endsAt), "tak ada tanggal berakhir yang disebut developer");
+  const hadiah = Object.fromEntries(kode.map((k) => [k.code, k.reward]));
+  assert.equal(hadiah.HUSSMASS, null);
+  assert.equal(hadiah.HUSSYORK, "100 Gems");
+  const aktif = (kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T11:00:00Z"), manual }).aktif.get("escape-huss-valley") ?? []).map((k) => k.code);
+  for (const k of ["HUSSMASS", "ITSCHRISTMAS", "ADVENT", "THANKSGIVING"]) assert.ok(aktif.includes(k), k);
+  for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
+
 test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");

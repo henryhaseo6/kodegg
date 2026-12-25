@@ -858,26 +858,30 @@ export const PENGUMUMAN_MANUAL = [
   // Pengumumannya cuma berisi kodenya; hadiahnya dari Roblox Den, dilihat masih aktif di browser hari itu.
   { game: "anime-crusaders", platform: "roblox", waktu: "2026-12-19T16:09:00Z", server: "Anime Crusaders X #「😀」codes", url: null, masihAktif: "2026-12-19T17:24:00Z", teks: "SORRYFORRANDOMRESTART\n\n@Code Campers", dariTeks: true, kode: [{ code: "SORRYFORRANDOMRESTART", reward: "1,500 Snowflakes and 35 Trait Remnant" }] },
   // Huss Valley (Roblox) — #announcements & #game-updates, sebelum di-Follow (17 Des
-  // 2026). Semua kodenya sudah ada di data (RoCodes/Den); entri ini mencatat
-  // pengumuman resminya (bagian yang relevan). "BOSSISHERE!" sengaja tak dimasukkan
-  // (tanda seru kode/kalimat tak jelas; sumber sudah mengarsipkannya).
+  // 2026). Entri ini mencatat pengumuman resminya (bagian yang relevan). Dicocokkan dengan ekspor
+  // pemilik situs 25 Des 2026: Follow-nya tak pernah mengirim apa pun. Hadiah yang ditulis di `kode` = thread
+  // "CODES" di #faq resminya (terakhir diedit 5 Des 2026). "BOSSISHERE!" dengan tanda seru: sama di RoCodes dan Den.
   ...[
+    { waktu: "2026-12-25T09:51:38Z", id: "1585958192939147366", kanal: "a", dariTeks: true, kode: [{ code: "HUSSMASS" }],
+      teks: "## CHRISTMAS CODE\nUse code HUSSMASS for some extra stocking stuffers from the Huss Valley team!" },
     { waktu: "2026-12-05T18:04:56Z", id: "1578834576955015240", kanal: "a",
-      teks: "🎁 **NEW: Christmas Emote Crate**\nReplaces the Gym Emote Crate. Snow Angel, Jingle Bop, Candy Cane Twirl, Nutcracker March and more 🎄\n\n🏰 **NEW: Clan Hall + 10 New Clan Levels**\nYour clan finally has a home, and clan levels now go up to **20**.\n\n🎟️ **NEW CODE**\nRedeem **ITSCHRISTMAS** for free rewards @everyone!" },
+      teks: "🎁 **NEW: Christmas Emote Crate**\nReplaces the Gym Emote Crate. Snow Angel, Jingle Bop, Candy Cane Twirl, Nutcracker March and more 🎄\n\n🏰 **NEW: Clan Hall + 10 New Clan Levels**\nYour clan finally has a home, and clan levels now go up to **20**.\n\n🎟️ **NEW CODE**\nRedeem **ITSCHRISTMAS** for free rewards @everyone!", dariTeks: true, kode: [{ code: "ITSCHRISTMAS", reward: "Christmas Emote Crate" }] },
     { waktu: "2026-12-01T20:13:26Z", id: "1577417364796870802", kanal: "a",
       teks: "• Rewards include new Christmas knives, emotes, coins, gems, Ability Tokens and wheel spins\n\n🕘 A new door opens every day at <t:1796238000:t>. Find the calendar at the Christmas tree in the lobby!\n\n❄️ **SNOW DAY BUNDLE: OUT NOW**\n• **Snow Shovel** (LEGENDARY knife) with its own **Snowfall** kill effect\n• 💎 **+500 Gems** and 🪙 **+100 Ability Tokens**\n\n🎁 **FREE CODE:** Redeem `ADVENT` for a **15-minute Gem & Coin Booster**!\n\nSee you in the snow @everyone 🏔️" },
     { waktu: "2026-11-26T20:07:30Z", id: "1575603930287579157", kanal: "a",
-      teks: "💛 **Gifting for good**\n**All proceeds from gifting go to charity.**\n\n🍗 **The Turkey Bundle**\n• **Turkey Leg knife** – catch a runner and serve them up as a turkey dinner\n\n🎁 **Code**\nRedeem `THANKSGIVING` in game for a free reward." },
+      teks: "💛 **Gifting for good**\n**All proceeds from gifting go to charity.**\n\n🍗 **The Turkey Bundle**\n• **Turkey Leg knife** – catch a runner and serve them up as a turkey dinner\n\n🎁 **Code**\nRedeem `THANKSGIVING` in game for a free reward.", dariTeks: true, kode: [{ code: "THANKSGIVING", reward: "50 Gems + 500 Coins" }] },
     { waktu: "2026-11-24T20:14:15Z", id: "1574880855845765131", kanal: "a",
-      teks: "🏒 **Slapshot Hockey Stick Bundle**\nHit the ice and take your shot.\n• **Hockey Stick** weapon\n• **5,000 Coins!**\n• **50 Ability tokens!**\n\n🎁 **FREE CODE**\nRedeem `HUSSHUSSHUSS` in-game for a reward!\n\nBoth bundles are limited — grab them before they're gone." },
+      teks: "🏒 **Slapshot Hockey Stick Bundle**\nHit the ice and take your shot.\n• **Hockey Stick** weapon\n• **5,000 Coins!**\n• **50 Ability tokens!**\n\n🎁 **FREE CODE**\nRedeem `HUSSHUSSHUSS` in-game for a reward!\n\nBoth bundles are limited — grab them before they're gone.", dariTeks: true, kode: [{ code: "HUSSHUSSHUSS", reward: "2x 20 Minutes Coin Boost" }] },
     { waktu: "2026-11-21T18:01:41Z", id: "1573760329685672091", kanal: "a",
       teks: "🚲 **Getaway Bundle (Limited, until Dec 5)**\n• Baseball Bat: a Legendary weapon. Get caught by it and you're WASTED.\n• Bike Hop emote, its own hero cutscene, 50 ability tokens and 5,000 coins.\n\n🛠️ **Also New**\n• The Spin Wheel now has the Spring Box ability (1%) and Lifeline x3 (12%).\n\nWatch your back out there. 🤠\n\nOh, and here's a code for free gems:\n`BOUNTYTIME`" },
     { waktu: "2026-11-14T18:14:36Z", id: "1571226863999656177", kanal: "a",
-      teks: "⛸️ **Ice Skate Bundle (Limited)**\n• Ice Skate: a Legendary exclusive weapon\n• Triple Axel emote\n\n🗡️ **New in the Shop: Icicle**\n\nSee you on the ice! ❄️\n\nOh, and here's a code for free gems:\n`HUSSYORK`" },
+      teks: "⛸️ **Ice Skate Bundle (Limited)**\n• Ice Skate: a Legendary exclusive weapon\n• Triple Axel emote\n\n🗡️ **New in the Shop: Icicle**\n\nSee you on the ice! ❄️\n\nOh, and here's a code for free gems:\n`HUSSYORK`", dariTeks: true, kode: [{ code: "HUSSYORK", reward: "100 Gems" }] },
     { waktu: "2026-11-10T20:03:41Z", id: "1569804763254489129", kanal: "a",
-      teks: "🏅 **NEW: Badges**\nCollect **10 new badges** for catches, wins, level milestones, playing with friends and meeting the devs!\n\n⚖️ **Ranked Balance Adjustments**\nWe've made balance changes to Ranked based on the preseason week and your feedback.\n\n🎁 Oh, and here's a code for some **free gems and coins:** `SPIKEIT` 👀\n\n@everyone" },
+      teks: "🏅 **NEW: Badges**\nCollect **10 new badges** for catches, wins, level milestones, playing with friends and meeting the devs!\n\n⚖️ **Ranked Balance Adjustments**\nWe've made balance changes to Ranked based on the preseason week and your feedback.\n\n🎁 Oh, and here's a code for some **free gems and coins:** `SPIKEIT` 👀\n\n@everyone", dariTeks: true, kode: [{ code: "SPIKEIT", reward: "50 Gems + 500 Coins" }] },
     { waktu: "2026-11-07T18:11:53Z", id: "1568689467437621469", kanal: "a",
       teks: "📦 **New Cases**\nAll three are packed with brand new items:\n• **Basic Case**\n• **Premium Case**\n\n🏋️ **New Map: The Gym**\n\n*Use code \"ITSGYMTIME\" for a free emote crate! also Rufus leash is finally fixed!*\n\n**See you in the Valley** 🔪" },
+    { waktu: "2026-10-31T17:00:55Z", id: "1566134891324637226", kanal: "g", dariTeks: true, kode: [{ code: "BOSSISHERE!", reward: "a free key and candy" }],
+      teks: "New code for those that are here! - BOSSISHERE! For a free key and candy!" },
     { waktu: "2026-10-27T19:09:25Z", id: "1564717678579417180", kanal: "g",
       teks: "💀 **NEW: Hallowreaper Bundle**\n🔪 **Hallowreaper** knife\n• 10 Ghost Keys\n• 2,000 candy\n\n🎁 **FREE CODE:** `GhostKey`\nRedeem it for **1 Ghost Key** and **250 candy**. Go flip your first card!" },
     { waktu: "2026-10-24T17:11:20Z", id: "1563600798020149259", kanal: "g",

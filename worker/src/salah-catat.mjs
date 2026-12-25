@@ -26,6 +26,16 @@ const MILIK_GAME_LAIN = {
   "restaurant-tycoon-3": ["builder26", "BikeRide", "Bugs2026", "christmasmiracle"],
   "restaurant-tycoon-2": ["UltrawEats", "grass99", "horse2026", "vip123", "heart5", "gift123", "snowball", "bacon", "thanks5", "outrage", "spotlight", "birthday", "spook1", "10million", "RT3", "EarlyBird"],
 };
+// Halaman sumber milik game LAIN yang pernah tersambung ke game itu: semua kodenya dibuang, kecuali yang juga dicatat halaman yang
+// benar. Huss Valley dibuat 31 Agu 2026 (universe 10764627709); "Escape Huss Valley" (10520859168, mata uang Huss Coins) dan
+// halaman Den lama "huss-valley" (Jul 2026) game berbeda, 33 kodenya masuk ke arsip Huss Valley (25 Des 2026).
+const HALAMAN_GAME_LAIN = {
+  "escape-huss-valley": ["https://rocodes.gg/codes/escape-huss-valley", "https://robloxden.com/game-codes/escape-huss-valley", "https://robloxden.com/game-codes/huss-valley"],
+};
+const dariGameLain = (c) => {
+  const lain = HALAMAN_GAME_LAIN[c.game], url = Object.values(c.sourceUrls ?? {});
+  return !!lain && url.length > 0 && url.every((u) => lain.includes(u));
+};
 // Item milik game lain di teks hadiah: "Miracle Summon Scroll" = tiket summon Mobile Legends: Adventure, tapi PocketGamer &
 // Dexerto menuliskannya di lima kode Bang Bang (22 Des 2026). Kodenya belum terbukti salah, jadi cuma hadiahnya yang dikosongkan.
 const HADIAH_GAME_LAIN = { mlbb: /\bSummon Scrolls?\b/i };
@@ -54,5 +64,5 @@ function tanpaTombol(daftar, dikenal) {
 /** Murni: daftar tanpa entri salah catat; hadiah yang bukan hadiah dikosongkan. `dikenal` = entri lain (mis. arsip) pembanding "…Copy". */
 export const buangSalahCatat = (daftar, dikenal = []) =>
   tanpaTombol(daftar ?? [], dikenal ?? [])
-    .filter((c) => !KUNCI.has(`${c.game}:${c.code}`) && !KUNCI_LAIN.has(`${c.game}:${String(c.code).toLowerCase()}`))
+    .filter((c) => !dariGameLain(c) && !KUNCI.has(`${c.game}:${c.code}`) && !KUNCI_LAIN.has(`${c.game}:${String(c.code).toLowerCase()}`))
     .map((c) => (BUKAN_HADIAH.test(c.reward ?? "") || HADIAH_GAME_LAIN[c.game]?.test(c.reward ?? "") ? { ...c, reward: null } : c));
