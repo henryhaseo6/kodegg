@@ -5774,3 +5774,24 @@ Versi 2026-12-25 19:13 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya mengajak bergabung ke komunitas untuk kode, tanpa kode yang ditulis.
 
+## 2026-12-25 19:47 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MERRYCHRISTMAS** · Block Tower — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Block Tower · 5337 pemain · [deskripsi](https://www.roblox.com/games/138940214958285/)
+Versi 2026-12-25 19:42 UTC · berubah +2/−0 baris
+  + `Use code MERRYCHRISTMAS for an exclusive skin and coins.`
+  + `Valid until the 26th.`
+Kode:
+- BARU · **MERRYCHRISTMAS** — hadiah: an exclusive skin and coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode berlaku sampai tanggal 26, dan hari ini 25 Desember 2026, sehingga masih aktif.
+
+### SCP Architect X · 1045 pemain · [deskripsi](https://www.roblox.com/games/14823220100/)
+Versi 2026-12-25 19:42 UTC · berubah +1/−1 baris
+  + `💰 OFFLINE EARNINGS — Earn additional income while you're away.`
+  − `💰 OFFLINE EARNINGS — Earn additional income while you're away, with the full bonus available after eight hours.`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem.
+
