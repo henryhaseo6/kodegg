@@ -122,6 +122,11 @@ export const PENGUMUMAN_MANUAL = [
   // Volleyball Legends — #codes (channel biasa, tak bisa di-Follow; yang di-Follow cuma announcements).
   // Copasan & screenshot pemilik situs 19 Des 2026, dilihat masih aktif di browser hari itu.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-19T16:41:00Z", server: "Volleyball Legends #「⚡」codes", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins" },
+  // Kode 10 menit, 25 Des: #codes 16.42.52 UTC menulis hadiahnya ("= 2 Lucky Style Spins (EXPIRES IN 10 MINUTES)"), #sub-announcements
+  // 16.43.08 UTC cuma stempel berakhirnya (1798217670 = 16.54.30 UTC). Bot mengambil yang kedua tanpa hadiah dan tanpa batas waktu, jadi
+  // kodenya tampil aktif sesudah habis. Entri ini satu detik sesudahnya supaya yang dipakai yang lengkap.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T16:43:09Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1586061747822002299", dariTeks: true,
+    teks: "FINE!\n\nUSE CODE\nYOU_ALREADY_GOT_25_LUCKY_SPINS\n\n\nEXPIRES in <t:1798217670:R>", kode: [{ code: "YOU_ALREADY_GOT_25_LUCKY_SPINS", reward: "2 Lucky Style Spins", endsAt: "2026-12-25T16:54:30Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-12T16:31:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 100 IS NOW!\nNEW CODES\nUPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins" },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-05T16:30:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 99 IS NOW!\nNEW CODES\nUPDATE_99 = 5 Lucky Style Spins\nSEASON_21 = 5 Lucky Style Spins\nLET_IT_SNOW = 5 Lucky Ability Spins" },
