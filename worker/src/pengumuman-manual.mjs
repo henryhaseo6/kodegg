@@ -372,6 +372,32 @@ export const PENGUMUMAN_MANUAL = [
   // dicari pemain di lobby dan hurufnya tak pernah ditulis di Discord, jadi TIDAK dicatat.
   { game: "ability-craft", platform: "roblox", waktu: "2026-12-19T19:23:43Z", server: "Ability Craft #codes", url: "https://discord.com/channels/1574625832016678944/1578183676036915230/1583927835167555776", dariTeks: true, berlaku: "2026-12-26T19:12:00Z",
     teks: "As promised, use code `HYPE26` for 5 free Hype Packs!\nredeem hype packs in the Shop", kode: [{ code: "HYPE26", reward: "5 Hype Packs" }] },
+  // Skibidi Tower Defense — #announcements, #sub-news, #update-log (ekspor pemilik situs 25 Des 2026; #codes belum diekspor). "superbased"
+  // cuma tertulis di Story Instagram denisbased, yang ditautkan developer di #sub-news sebagai "EXCLUSIVE 1000 SNOWFLAKE CODE"; Story-nya
+  // difoto pemilik situs 25 Des 2026 ±11.40 UTC, 5 jam sesudah tayang. Tak ada masa berlaku yang disebut.
+  ...[
+    { waktu: "2026-12-25T05:52:04Z", kanal: "s", id: "1585897903891808346", kode: [["superbased", "1000 Snowflakes"]],
+      teks: "EXCLUSIVE 1000 SNOWFLAKE CODE: https://www.instagram.com/denisbased\nI'm posting a code on my instagram story for 1k snowflakes, so give a brotha a follow\n[Instagram Story] superbased" },
+    { waktu: "2026-12-24T18:11:12Z", kanal: "a", id: "1585721527377330298", kode: [["CHRISTMAS2026", "1,000 Snowflakes"]],
+      teks: "MERRY CHRISTMAS EVERYONE!\nUSE CODE CHRISTMAS2026 FOR 1,000 SNOWFLAKES!" },
+    { waktu: "2025-12-21T18:26:23Z", kanal: "u", id: "1452366654410461234", kode: [["SORRY", "2500 gems"]],
+      teks: "also i added a code, SORRY which gives u 2500 gems cause i mistyped coins instead of gems" },
+    { waktu: "2025-04-26T03:47:00Z", kanal: "a", id: "1365534750638342214", kode: [["FINALHOUR", "500 gems"]], teks: "In the meantime, use code FINALHOUR for 500 gems" },
+    { waktu: "2025-04-08T21:24:00Z", kanal: "a", id: "1359277815559618722", kode: [["sinisterguy", "Sinister Guy"]],
+      teks: "Just an update, make sure to grab the sinister guy now using this code:\n`sinisterguy`\nremember, he is a very sinister guy so you can only get him until <t:1744167600:f>" },
+    { waktu: "2025-04-05T20:39:00Z", kanal: "a", id: "1358179199298310284", kode: [["LASTDELAY", "gems"]], teks: "In the meantime: use code LASTDELAY for some gems!" },
+    { waktu: "2025-03-26T23:47:00Z", kanal: "a", id: "1354602785227800687", kode: [["0404", "Clovers"]],
+      teks: "In the meantime, use code 0404 to get a bunch of clovers for the event before it goes away." },
+    { waktu: "2025-03-02T02:43:00Z", kanal: "a", id: "1345587208983150612", kode: [["thankyou"], ["weareback"]],
+      teks: 'I got two codes, "thankyou" and "weareback". You may enter codes using the codes tab in the rewards menu. You must have a certain amount of wins in-game before redeeming.' },
+    { waktu: "2024-09-27T07:30:00Z", kanal: "a", id: "1289126907882901555", kode: [["400klikes"], ["sinister"]], teks: "New Codes\n* `400klikes`\n* `sinister`" },
+    { waktu: "2024-06-29T13:18:00Z", kanal: "a", id: "1256599760404615200", kode: [["1MILMEMBERS", "50 gems"], ["G4L4XY3V3NT", "50 gems"], ["BUGSFIXED", "50 gems"]],
+      teks: "New Codes\n* 1MILMEMBERS - 50 gems\n* G4L4XY3V3NT - 50 gems\n* BUGSFIXED - 50 gems" },
+  ].map(({ waktu, kanal, id, kode, teks }) => {
+    const [k, n] = { a: ["1178627714748522536", "announcements"], s: ["1182757236687245362", "sub-news"], u: ["1444946783057743903", "update-log"] }[kanal];
+    return { game: "skibidi-tower-defense", platform: "roblox", waktu, server: `Skibidi Tower Defense #${n}`, dariTeks: true, url: `https://discord.com/channels/1178626048821313586/${k}/${id}`, teks,
+      kode: kode.map(([code, reward = null]) => ({ code, reward })) };
+  }),
   // Doomsday Defense — #codes (ekspor pemilik situs 25 Des 2026). Isinya cuma kode, tanpa hadiah dan masa berlaku. Pesan teratasnya
   // "These will expire next update!" tak menyebut kode yang mana: jadi catatan di halamannya, bukan endsAt. Update 3 dijadwalkan 30 Des
   // 17.00 UTC → cek kode lama sesudah itu.
