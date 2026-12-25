@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-25T10:57:59.890Z",
+  "updatedAt": "2026-12-25T11:04:21.807Z",
   "counts": {
     "active": 108,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide!",
+        "id": "Discord resmi Zenless Zone Zero telah mencapai lebih dari satu juta anggota di seluruh dunia!"
+      },
+      "excerpt": {
+        "en": "Dear Proxies, The official Zenless Zone Zero Discord server has officially surpassed 1,000,000 members worldwide! Thanks to every Proxy for your company and support, and here's hop",
+        "id": "Dear Proxy: Server Discord Resmi Zenless Zone Zero telah mencapai lebih dari 1.000.000 anggota di seluruh dunia! Terima kasih kepada setiap Proxy atas kebersamaan dan dukungannya s"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/c009d688a804328ba09528def0bd682b_8998113080399344329.png",
+      "url": "https://www.hoyolab.com/article/47942553",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-25T11:00:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -166,22 +182,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
-        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
-      },
-      "excerpt": {
-        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
-        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
-      "url": "https://www.hoyolab.com/article/47926822",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -194,6 +194,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
       "url": "https://www.hoyolab.com/article/47926823",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
+        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
+      },
+      "excerpt": {
+        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
+        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
+      "url": "https://www.hoyolab.com/article/47926822",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
@@ -582,22 +598,6 @@
       "publishedAt": "2026-12-20T07:00:03.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
-      },
-      "excerpt": {
-        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
-        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
-      "url": "https://www.hoyolab.com/article/47881217",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-20T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -610,6 +610,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
       "url": "https://www.hoyolab.com/article/47881218",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
+      },
+      "excerpt": {
+        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
+        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
+      "url": "https://www.hoyolab.com/article/47881217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-20T04:00:04.000Z"
     },
@@ -870,22 +886,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Maintenance Announcement and New Events Preview",
-        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
-      },
-      "excerpt": {
-        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
-        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
-      "url": "https://www.hoyolab.com/article/47821414",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -898,6 +898,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
       "url": "https://www.hoyolab.com/article/47821413",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Maintenance Announcement and New Events Preview",
+        "id": "Pengumuman Maintenance v9.2 dan Preview Event Baru"
+      },
+      "excerpt": {
+        "en": "SEA Dear Captain, to provide a better gaming experience, Hyperion will undergo server maintenance from 10:00 to 16:00, DEC 24 (UTC+8). Hyperion will be updated to v9.2 Alone in the",
+        "id": "Dear Kapten, untuk memberikan pengalaman bermain yang lebih baik, Hyperion akan menjalani maintenance untuk update pada 24 Desember 09:00 - 15:00 WIB. Hyperion akan di-update ke v9"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "url": "https://www.hoyolab.com/article/47821414",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -1508,22 +1524,6 @@
       "url": "https://www.hoyolab.com/article/47646126",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-03T10:15:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Robin's outfit, Cosmic Beat, is now available!",
-        "id": "Robin's outfit, Cosmic Beat, is now available!"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-03/transcoded/142128064569273798656_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47646007",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T10:00:03.000Z"
     },
     {
       "game": "zzz",
