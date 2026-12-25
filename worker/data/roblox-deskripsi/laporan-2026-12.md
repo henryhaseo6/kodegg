@@ -5515,3 +5515,37 @@ Kode:
 Ragu: UPDATE5
 Catatan AI: Tanda seru pada UPDATE5! menempel langsung di daftar CODES sehingga disalin dengan tanda serunya; versi tanpa ! dimasukkan ke ragu. Tidak ada hadiah yang disebut untuk kode-kode ini.
 
+## 2026-12-25 12:54 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **DEJP2027** · Driving Experience Japan — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYCHRISTMAS2026** · Driving Experience Japan — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SNOWJAPAN** · Driving Experience Japan — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Driving Experience Japan · 0 pemain · [deskripsi](https://www.roblox.com/games/15570520070/)
+Versi 2026-12-25 12:42 UTC · berubah +9/−9 baris
+  + `[DRIVING EXPERIENCE: JAPAN (DEJP) UPDATE CHANGELOGS V1.6]`
+  + `- 24 New Cars`
+  + `- New Car Maintenance`
+  + `- New SandoAutos Marketplace`
+  + `- New Christmas Event`
+  + `- New Luckybox UI`
+  + `- DEJP2027`
+  + `- MERRYCHRISTMAS2026`
+  + `- SNOWJAPAN`
+  − `[DRIVING EXPERIENCE: JAPAN (DEJP) UPDATE CHANGELOGS V1.5]`
+  − `- 27 New Cars`
+  − `- New 2nd Anniversary DEJP Calendar Reward`
+  − `- New Luckybox Reward`
+  − `- Small Improvement for Minigames UI`
+  − `- DEJPDEC2026`
+  − `- DEJP2NDANNIVERSARY`
+  − `- SANTAKLAUS`
+  − `- LOADSAMONE`
+Kode:
+- BARU · **DEJP2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MERRYCHRISTMAS2026** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SNOWJAPAN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah tidak disebut di deskripsi, jadi kolom hadiah dikosongkan.
+

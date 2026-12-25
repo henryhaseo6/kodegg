@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:22:19.217Z",
+ "updatedAt": "2026-12-25T12:42:18.202Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,84 +31,15 @@
   "1583710403215630387": "1585978036237639750",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585966104671690753",
-  "1584114733475438642": "1585995906719809547",
+  "1584114733475438642": "1586000022107853002",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1585904631068889184",
   "1584636479571886150": "1585957332075028515",
-  "1584951581517021235": "1585951229916483588",
+  "1584951581517021235": "1585998346819076188",
   "1585613661584494734": "1585929125326098487",
   "1585708586577952921": "1585981228279136297"
  },
  "pesan": [
-  {
-   "id": "1583727126555791423",
-   "waktu": "2026-12-19T06:06:11.198000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1583720841042985081",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134106451870089714> Leisure Time | Nitsa \"Today, I followed the Bureau's field manual to the letter. No commotion caused.\" \"But it's not good enough. I need to do better!\" NTE V1.6 \"Crimson Vows and Final Bows\" launches December"
-  },
-  {
-   "id": "1583727126652391455",
-   "waktu": "2026-12-19T06:06:11.221000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1583720842401943584",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134136651458752712> Nitsa Outfit | Stillwater Reverie Nitsa's costume for the Pukaland stage play. In the sunless depths, the deep-sea princess imagined the world on land a thousand times over, yet nothing compared to the wonder"
-  },
-  {
-   "id": "1583737831887736868",
-   "waktu": "2026-12-19T06:48:43.548000+00:00",
-   "jenis": "follow",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki #game-news",
-   "kandidat": []
-  },
-  {
-   "id": "1583737853765091474",
-   "waktu": "2026-12-19T06:48:48.764000+00:00",
-   "jenis": "follow",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki #newsfeed",
-   "kandidat": []
-  },
-  {
-   "id": "1583737860182376501",
-   "waktu": "2026-12-19T06:48:50.294000+00:00",
-   "jenis": "follow",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki #redeem-codes",
-   "kandidat": []
-  },
-  {
-   "id": "1583737887449551024",
-   "waktu": "2026-12-19T06:48:56.795000+00:00",
-   "jenis": "follow",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki #game-suggestions",
-   "kandidat": []
-  },
-  {
-   "id": "1583737911273193476",
-   "waktu": "2026-12-19T06:49:02.475000+00:00",
-   "jenis": "follow",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki #top-up-center",
-   "kandidat": []
-  },
   {
    "id": "1583746314326507631",
    "waktu": "2026-12-19T07:22:25.919000+00:00",
@@ -15060,25 +14991,12 @@
    "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1585991161326076106",
    "channelAsal": "Kingshot #📱▏social_media_feed",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273409650333444&set=a.122128992728333444&type=3 ! 🎄 Merry Christmas! ✨ 🎅 Looks like Santa was scrolling through wish list after all! He left a little Kingshot just posted a photo on Facebook! Po",
    "ai": true,
-   "gambarSejak": "2026-12-25T12:22:19.137Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "endsAt": "2026-12-29T23:59:59.000Z",
-    "tanpaKode": true,
-    "waktu": "2026-12-25T12:45:40.034Z",
-    "gambar": 1,
-    "jejak": [
-     "KingshO+",
-     "MERRY CHRISTMAS!"
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1585994721267028081",
@@ -15151,6 +15069,114 @@
    "kandidat": [],
    "cuplikan": "i want to make a few corrections incase youre in a server with decent players, for tip 3 detective is an active detriment for you if you become an infected, because with the detective perk you can confirm one another by asking the exact time the blood bag was drank, but the infec",
    "ai": true
+  },
+  {
+   "id": "1585997396872269857",
+   "waktu": "2026-12-25T12:24:41.223Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576012662171631747/1585996706497962087",
+   "channelAsal": "Deceive #tips-and-guides",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "tip 8 is in my experience just not true, since this will just put more pressure on them and any competent player will just use the basic strategy of voting out the accuser and the accused to guarantee getting an infected out (unless there is a troller or whatever)",
+   "ai": true
+  },
+  {
+   "id": "1585997430795800618",
+   "waktu": "2026-12-25T12:26:15.074Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576012662171631747/1585997100137578539",
+   "channelAsal": "Deceive #tips-and-guides",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "for tip 10 yes this is true but you need to keep that in mind so i personally always have the mindset that i should get the important items (scanner and syringe) (shotgun isnt THAT good), to try and outweigh the odds more",
+   "ai": true
+  },
+  {
+   "id": "1585998136357163065",
+   "waktu": "2026-12-25T12:28:37.261Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576012662171631747/1585997696513081375",
+   "channelAsal": "Deceive #tips-and-guides",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "yes there are some exceptions incase there is someone cleared but even then, cleared people can be bricks",
+   "ai": true
+  },
+  {
+   "id": "1585998164899532921",
+   "waktu": "2026-12-25T12:29:57.060Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576012662171631747/1585998031214612671",
+   "channelAsal": "Deceive #tips-and-guides",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "oh yeah to add onto this, NEVER use your tracker on a person 1st round its almost always a waste, in the same reasoning never place down the electro traps. The only scenario you should track someone 1st round is if you REALLY think its them and watch them through walls to see the",
+   "ai": true
+  },
+  {
+   "id": "1585998346819076188",
+   "waktu": "2026-12-25T12:31:12.306000+00:00",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1585991161326076106",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584951581517021235",
+   "kandidat": [],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273409650333444&set=a.122128992728333444&type=3 ! 🎄 Merry Christmas! ✨ 🎅 Looks like Santa was scrolling through wish list after all! He left a little Kingshot just posted a photo on Facebook! Po",
+   "ai": true,
+   "gambarSejak": "2026-12-25T12:42:18.156Z"
+  },
+  {
+   "id": "1585999955338989599",
+   "waktu": "2026-12-25T12:37:14.248Z",
+   "game": "chop-a-tree-and-grow-an-egg",
+   "platform": "roblox",
+   "server": "Chop a Tree and Grow an Egg",
+   "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1585999864913727590",
+   "channelAsal": "Chop a Tree and Grow an Egg #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "I can’t compete with Stripes’s awesome video above, but join us for admin abuse <t:1798203600:R> if you like presents!! Happy holidays everyone!! We hope to see you there! @everyone",
+   "ai": true
+  },
+  {
+   "id": "1586000022107853002",
+   "waktu": "2026-12-25T12:36:08.653Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224241003209429084/1585999589788622943",
+   "channelAsal": "NTE Global Official #community-events",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🎄 NTE Discord Holiday Giveaways Are Here! Closing out the year with a week of daily server raffles. Every day during the event, we'll draw 10 lucky Appraisers on the NTE Discord to receive an in-game holiday gift! <#1585995551730696296> 🎁 Schedule Dec 25, 2026 – Dec 31, 2026 1 ",
+   "ai": true,
+   "gambarSejak": "2026-12-25T12:42:18.156Z"
   }
  ]
 }

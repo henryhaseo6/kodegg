@@ -1,237 +1,24 @@
 {
  "v": 1,
  "game": {
-  "roblox:sailor-piece": {
-   "nama": "Sailor Piece",
-   "slug": "sailor-piece",
-   "pemain": 2256,
-   "jenis": "baru",
-   "sejak": "2026-12-25T12:14:18.671Z",
+  "roblox:drive-a-bed-downhill": {
+   "nama": "Drive a Bed Downhill",
+   "slug": "drive-a-bed-downhill",
+   "pemain": 2147,
+   "jenis": "susulan",
+   "sejak": "2026-12-25T12:54:30.616Z",
    "kode": [
     {
-     "code": "DARKSANTA",
-     "reward": null,
-     "baru": true,
-     "s": "f02e827848",
-     "putusan": "ok"
-    },
-    {
-     "code": "BIGBUGFIXX",
-     "reward": null,
-     "s": "11f429d322",
-     "putusan": "ok"
-    },
-    {
-     "code": "TRADINGISFIXED",
-     "reward": null,
-     "s": "6dddf326fb",
-     "putusan": "ok"
-    },
-    {
-     "code": "RIMURUUPDATE",
-     "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates",
-     "s": "d9bd076d21",
-     "putusan": "ok"
-    },
-    {
-     "code": "DEMONLORDUPDATE",
-     "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.For level 12,500+ only",
-     "s": "f3f8e9137d",
-     "putusan": "ok"
-    },
-    {
-     "code": "PROMISECODEFROMDEVS",
-     "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.You must be level 12,500 or above to claim this code",
-     "s": "8133931b54",
-     "putusan": "ok"
-    },
-    {
-     "code": "LEGENDARYSUPERSAIYAN",
-     "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.You must be level 12,500 or above to claim this code",
-     "s": "1a77415658",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "DARKSANTA",
-     "reward": "",
-     "denSejak": "2026-12-25T04:02:21.078Z",
-     "firstSeenAt": "2026-12-25T12:02:08.362Z",
-     "lemah": true,
-     "date": "2026-12-25T04:02:21.078Z"
-    }
-   ]
-  },
-  "roblox:grimoires-era-62y4": {
-   "nama": "Grimoires Era",
-   "slug": "grimoires-era-62y4",
-   "pemain": 2081,
-   "jenis": "baru",
-   "sejak": "2026-12-25T12:34:44.996Z",
-   "kode": [
-    {
-     "code": "EsquentaRelease",
-     "reward": null,
-     "baru": true,
-     "s": "7eed0fa57c",
+     "code": "RELEASE",
+     "reward": "375 Cash",
+     "s": "d7d3640305",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
+      "hadiahSumber": "375 Cash",
       "resmi": []
      }
-    },
-    {
-     "code": "NewCaps1516",
-     "reward": null,
-     "baru": true,
-     "s": "4540ecb8b0",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "Update01",
-     "reward": null,
-     "baru": true,
-     "s": "dea05cf615",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "FarmTime",
-     "reward": null,
-     "baru": true,
-     "s": "ef3094bc35",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "KrampusForLowLevel",
-     "reward": "Likely rewards: Grimoire Spins",
-     "baru": true,
-     "s": "e3e2374701",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: Grimoire Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Update1.2!",
-     "reward": "3 Stats Reset",
-     "s": "479d9b9e66",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3 Stats Reset",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Update1.1!",
-     "reward": "20 Grimoire Spins",
-     "s": "4d569771c6",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "20 Grimoire Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HotFixUP1",
-     "reward": "10 Grimoire Spins, 10 Race Spins and 10 Lineage Spins",
-     "s": "2c5d2195af",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "10 Grimoire Spins, 10 Race Spins and 10 Lineage Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "AntiMagicFix",
-     "reward": "3 Stats Reset",
-     "s": "da8b0545af",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3 Stats Reset",
-      "resmi": []
-     }
-    },
-    {
-     "code": "5KFavs",
-     "reward": "30 Grimoire Spins and 10 Race Spins",
-     "s": "83c22f1249",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "30 Grimoire Spins and 10 Race Spins",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "EsquentaRelease",
-     "reward": "",
-     "denSejak": "2026-12-23T19:57:24.637Z",
-     "firstSeenAt": "2026-12-25T10:03:12.314Z",
-     "lemah": true,
-     "date": "2026-12-23T19:57:24.637Z"
-    },
-    {
-     "code": "NewCaps1516",
-     "reward": "",
-     "denSejak": "2026-12-23T19:57:24.637Z",
-     "firstSeenAt": "2026-12-24T08:01:52.415Z",
-     "lemah": true,
-     "date": "2026-12-23T19:57:24.637Z"
-    },
-    {
-     "code": "Update01",
-     "reward": "",
-     "denSejak": "2026-12-23T19:57:24.637Z",
-     "firstSeenAt": "2026-12-24T21:01:50.809Z",
-     "lemah": true,
-     "date": "2026-12-23T19:57:24.637Z"
-    },
-    {
-     "code": "FarmTime",
-     "reward": "",
-     "denSejak": "2026-12-23T19:57:24.637Z",
-     "firstSeenAt": "2026-12-24T08:01:52.415Z",
-     "lemah": true,
-     "date": "2026-12-23T19:57:24.637Z"
-    },
-    {
-     "code": "KrampusForLowLevel",
-     "reward": "Likely rewards: Grimoire Spins",
-     "denSejak": "2026-12-23T19:57:24.637Z",
-     "firstSeenAt": "2026-12-24T08:01:52.415Z",
-     "lemah": true,
-     "date": "2026-12-23T19:57:24.637Z"
     }
    ]
   }
