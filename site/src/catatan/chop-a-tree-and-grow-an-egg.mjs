@@ -28,7 +28,7 @@ export default {
       "Odds and boost of every mutation, how the Giant Egg works, the Christmas event, Market rules and settings for weak phones.",
     ),
   },
-  diperbarui: "2026-12-25T14:22:00Z",
+  diperbarui: "2026-12-25T14:30:00Z",
   ringkas: t(
     "Chop a Tree and Grow an Egg adalah simulator di Roblox dari CloudyHouse Studio. Kamu menebang pohon buah, membawa buahnya pulang sebelum dicuri, lalu memberikannya ke telur supaya menetas jadi pet yang lebih bagus. Gamenya dibuat November 2026 dan sudah dikunjungi 67 juta kali. Semua kodenya memberi boost Strength dan Cash sementara.",
     "Chop a Tree and Grow an Egg is a Roblox simulator by CloudyHouse Studio. You chop fruit trees, run the fruit home before someone steals it, then feed it to your egg so it hatches into a better pet. The game was created in November 2026 and has passed 67 million visits. Every code gives a temporary Strength and Cash boost.",
@@ -40,9 +40,9 @@ export default {
       en: ["Save the Snowman ends on 26 December at 13:00 UTC", "The event lasts only 24 hours. Rebuild all 6 parts of Puddles before then to get the Jolly Chestnut. The third Christmas Admin Abuse is scheduled to start at the same time."],
     },
     {
-      sampai: "2026-12-30T15:00:00Z",
-      id: ["Event XMAS sampai 30 Desember", "Itu jadwal di halaman Roblox resminya, mulai 25 Desember. Christmas Present dari Giant Christmas Tree juga dijadwalkan bisa dibuka sejak tanggal 25."],
-      en: ["XMAS event until 30 December", "That is the schedule on the official Roblox page, starting on 25 December. The Christmas Present from the Giant Christmas Tree was also set to open from the 25th."],
+      sampai: "2026-12-29T15:00:00Z",
+      id: ["Event CHRISTMAS UPDATE sampai 29 Desember 22.00 WIB", "Itu jadwal di halaman Roblox resminya, mulai 25 Desember. Christmas Present dari Giant Christmas Tree juga dijadwalkan bisa dibuka sejak tanggal 25."],
+      en: ["CHRISTMAS UPDATE event until 29 December, 15:00 UTC", "That is the schedule on the official Roblox page, starting on 25 December. The Christmas Present from the Giant Christmas Tree was also set to open from the 25th."],
     },
     {
       sampai: "2027-01-02T23:59:00Z",
@@ -188,8 +188,8 @@ export default {
         en: ["Galaxy Graveyard: the Gravity Papaya fruit, the Black Hole Egg and 6 new pets", "Save the Snowman: chop Snowy Trees and rebuild all 6 parts of Puddles", "Jolly: a new mutation worth 75x Cash, from the Jolly Chestnut", "Training: Planet Crusher and Galaxy Breaker", "Incubator: now up to Level 46", "Cosmic Aurora Whale: +90% Cash Boost for your entire pen and the Aurora mutation worth 150x Cash, limited to 2,500"],
       } },
     { waktu: "2026-12-24T13:00:00Z", kode: [], url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1585642488406999141",
-      id: ["Christmas Admin Abuse", "Admin Abuse tiga hari berturut-turut, 24 sampai 26 Desember, mulai jam 20.00 WIB. Hari pertama dengan 2x P."],
-      en: ["Christmas Admin Abuse", "Admin Abuse three days in a row, 24 to 26 December, starting at 13:00 UTC. The first day came with 2x P."] },
+      id: ["Christmas Admin Abuse", "Admin Abuse tiga hari berturut-turut, 24 sampai 26 Desember, mulai jam 20.00 WIB, dengan DOUBLE $P."],
+      en: ["Christmas Admin Abuse", "Admin Abuse three days in a row, 24 to 26 December, starting at 13:00 UTC, with DOUBLE $P."] },
     { waktu: "2026-12-19T15:11:00Z", besar: true, kode: ["CHRISTMAS"],
       id: ["Christmas Update", "Update terbesarnya sejauh ini, dengan acara Natal baru, 3 zona, dan Primal Titan."],
       en: ["Christmas Update", "Its biggest update so far, with new Christmas activities, 3 zones and the Primal Titans."],
