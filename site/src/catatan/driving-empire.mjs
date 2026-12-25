@@ -7,6 +7,7 @@
 // Harga Tuning Kit dan syarat fuse berasal dari bagan resmi Mei 2025, belum ada pengumuman yang mengubahnya.
 // Kendaraan baru 23 Des 2026 (Huayra R Evo) cuma terlihat di forum pemain, tidak ditulis di #updates.
 // Sengaja TIDAK ditulis: harga Robux, giveaway, nama pemenang dan staf, lelucon April Mop, art kendaraan Batman (lisensi pihak ketiga).
+// Mobil Noble keluar dari dealership: #announcements 25 Des 2026.
 // Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/driving-empire/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
@@ -25,12 +26,17 @@ export default {
   },
   gambarMilik: "Voldex",
   gambarAsal: t("dari pengumuman resminya di Discord dan event resminya di Roblox", "comes from its official Discord announcements and Roblox events"),
-  diperbarui: "2026-12-24T15:40:00Z",
+  diperbarui: "2026-12-25T05:18:00Z",
   ringkas: t(
     "Driving Empire adalah game balap dan simulasi mengemudi di Roblox dari Voldex, dengan lebih dari 300 mobil dan kapal di kota Wayfort. Kamu mengumpulkan uang lewat balapan dan job, membeli kendaraan, lalu menyetelnya dengan part dari Tuning Kit. Game ini rilis tahun 2019, sudah melewati 3,5 miliar kunjungan, dan mencetak rekor 104 ribu pemain bersamaan saat Winterfest 2026.",
     "Driving Empire is a racing and driving simulation game on Roblox by Voldex, with more than 300 cars and boats in the city of Wayfort. You earn cash from races and jobs, buy vehicles and tune them with parts from Tuning Kits. It launched in 2019, has passed 3.5 billion visits and set a record of 104K concurrent players during Winterfest 2026.",
   ),
   mendatang: [
+    {
+      sampai: "2027-01-01T08:00:00Z",
+      id: ["Mobil Noble dijual sampai 31 Desember", "Mulai 1 Januari 2027 mobil Noble tidak bisa dibeli lagi. Yang sudah kamu punya tetap ada di inventory. Developer tidak menyebut zona waktunya."],
+      en: ["Noble cars are sold until 31 December", "From 1 January 2027 you can no longer buy Noble cars. The ones you already own stay in your inventory. The developers did not name a time zone."],
+    },
     {
       sampai: "2027-01-01T18:00:00Z",
       id: ["Winterfest 2026 sampai 2 Januari", "Event resminya di Roblox berakhir 2 Januari pukul 01.00 WIB. Kumpulkan dan tukarkan present sebelum itu."],
@@ -151,7 +157,7 @@ export default {
       judul: t("Mobil murah pilihan pemain", "Budget cars players recommend"),
       ket: t("Dari thread tune 21 Desember 2026. Keduanya bisa dibeli dengan uang game tanpa pass.", "From a tuning thread on 21 December 2026. Both cost in-game cash and need no pass."),
       baris: [
-        { nama: "Noble M500", id: "$220.000. Disebut cocok untuk pemula karena grip dan durasi nitronya bagus. Kelemahannya rem. Bisa dipakai juga untuk Delivery.", en: "$220,000. Called great for beginners thanks to its grip and nitro duration. The brakes are its weak spot. Works for Delivery too." },
+        { nama: "Noble M500", id: "$220.000. Disebut cocok untuk pemula karena grip dan durasi nitronya bagus. Kelemahannya rem. Bisa dipakai juga untuk Delivery. Hanya bisa dibeli sampai 31 Desember 2026.", en: "$220,000. Called great for beginners thanks to its grip and nitro duration. The brakes are its weak spot. Works for Delivery too. Only on sale until 31 December 2026." },
         { nama: "De Tomaso P72", id: "$1.100.000. Lebih cepat di jalan lurus, tapi rem dan kecepatannya di tikungan di bawah Noble.", en: "$1,100,000. Faster on straights, but its brakes and cornering speed are behind the Noble." },
       ],
     },
