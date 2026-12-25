@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:06:55.893Z",
+ "updatedAt": "2026-12-25T02:11:41.780Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6926,6 +6926,31 @@
   ],
   "tlon": [
    {
+    "id": "1585840092788957185",
+    "waktu": "2026-12-25T01:55:37.306Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1585838397036040252",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Refreshed Wind Flower Fairy Selection Pool",
+     "en": "Refreshed Wind Flower Fairy Selection Pool"
+    },
+    "isi": {
+     "id": "Event Refreshed Wind Flower Fairy Selection Pool berlangsung dari 25 Desember 2026 pukul 00:00 sampai 31 Desember 2026 pukul 23:59 (waktu server). Event tidak berlaku di semua server.",
+     "en": "The Refreshed Wind Flower Fairy Selection Pool runs from 25 December 2026 00:00 to 31 December 2026 23:59 (server time). The event is not applied to all servers."
+    },
+    "rincian": {
+     "id": [
+      "Isi: Almond Blossom, Tranquil Balloon Flower, Edelweiss, Soapberry, dan Spring Radiance - Camellia hadir di event ini",
+      "Server: event tidak berlaku di semua server, detailnya ada di halaman event di dalam game"
+     ],
+     "en": [
+      "Lineup: Almond Blossom, Tranquil Balloon Flower, Edelweiss, Soapberry and Spring Radiance - Camellia are in this event",
+      "Servers: the event is not applied to all servers, and more details are on the event page in game"
+     ]
+    }
+   },
+   {
     "id": "1585838853615517766",
     "waktu": "2026-12-25T01:40:11.827Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1585834515295764490",
@@ -8907,7 +8932,8 @@
   "1585798552809077543": "7202245c5470",
   "1585811993100284945": "7c31ae92e3b6",
   "1585839646326723135": "f573d64672ee",
-  "1585838853615517766": "69b16d9f477a"
+  "1585838853615517766": "69b16d9f477a",
+  "1585840092788957185": "31e8cb1ab945"
  },
  "ditahan": []
 }
