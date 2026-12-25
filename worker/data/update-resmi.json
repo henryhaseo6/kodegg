@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T09:22:08.204Z",
+ "updatedAt": "2026-12-25T09:41:59.936Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5643,7 +5643,7 @@
   ],
   "r1999": [
    {
-    "id": "1585945329189130341",
+    "id": "1585954604246634549",
     "waktu": "2026-12-25T09:00:21.322Z",
     "url": "https://discord.com/channels/928141101846650890/929226112368783431/1585945284746285157",
     "jenis": "event",
@@ -5653,20 +5653,8 @@
      "en": "Xmas Special Event: Just One More Sip"
     },
     "isi": {
-     "id": "Ikut misi kecil Lilya di event ini untuk mendapat Clear Drop x60, dan bagikan skormu di Discord untuk kesempatan menang Clear Drop x90.",
-     "en": "Join Lilya on her little mission in this event to earn Clear Drop x60, and share your score on Discord for a chance to win Clear Drop x90."
-    },
-    "rincian": {
-     "id": [
-      "Hadiah: Clear Drop x60 dari misi Lilya",
-      "Giveaway: bagikan skor di Discord untuk kesempatan menang Clear Drop x90",
-      "Batas klaim hadiah: sampai 28 Januari 2027 pukul 09:59 UTC"
-     ],
-     "en": [
-      "Reward: Clear Drop x60 from Lilya's mission",
-      "Giveaway: share your score on Discord for a chance to win Clear Drop x90",
-      "Reward claim period: until 28 January 2027 09:59 UTC"
-     ]
+     "id": "Bantu Lilya menjalankan misinya untuk mendapat Clear Drop x60, dan bagikan skormu di Discord untuk kesempatan memenangkan Clear Drop x90.",
+     "en": "Join Lilya on her mission to earn Clear Drop x60, and share your score on Discord for a chance to win Clear Drop x90."
     }
    },
    {
@@ -9745,7 +9733,12 @@
   "1585945195315600484": "531f4b2c752f",
   "1585945329189130341": "6762634e570a",
   "1585945425167515682": "1f6638b3c0a1",
-  "1585946785195495425": "d314268208c1"
+  "1585946785195495425": "d314268208c1",
+  "1585955116131815526": "60a0b7b639fc",
+  "1585953152971182102": "b11279a30015",
+  "1585955105079951431": "36ad9b76533c",
+  "1585954604246634549": "e08eceb5ebfa",
+  "1585955233865928766": "c1cf9d6d4f57"
  },
  "ditahan": []
 }
