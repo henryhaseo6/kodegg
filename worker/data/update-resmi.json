@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:41:39.155Z",
+ "updatedAt": "2026-12-25T23:06:49.406Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2535,6 +2535,21 @@
    }
   ],
   "death-order-simon-says": [
+   {
+    "id": "1586156698183126580",
+    "waktu": "2026-12-25T23:00:26.213Z",
+    "url": "https://www.roblox.com/events/3420297865784853148",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Squad Cash Cup: turnamen ranked untuk squad dengan hadiah",
+     "en": "Squad Cash Cup: a ranked squad competition with prizes"
+    },
+    "isi": {
+     "id": "Cup dibuka selama dua setengah jam, gratis tanpa daftar; 8 match squad ranked pertama dihitung, +1 per pemain yang kamu lampaui bertahan dan +10 untuk menang. Perlu rank (3 placement match) dan akun Roblox berumur 30 hari.",
+     "en": "The cup is open for two and a half hours, free with no sign-up; your first 8 squad ranked matches count, with +1 per player you outlast and +10 for a win. You need a rank (3 placement matches) and a 30-day-old Roblox account."
+    }
+   },
    {
     "id": "1585794412649902801",
     "waktu": "2026-12-24T23:00:50.611Z",
@@ -5501,6 +5516,21 @@
    }
   ],
   "nfl-universe-football": [
+   {
+    "id": "1586156590686868700",
+    "waktu": "2026-12-25T23:00:00.584Z",
+    "url": "https://www.roblox.com/events/7039186182657409658",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Christmas Event 2026 dengan advent calendar dan item tambahan",
+     "en": "Christmas Event 2026 with an advent calendar and more items"
+    },
+    "isi": {
+     "id": "Christmas Event kali ini membawa lebih banyak item, advent calendar, serta konten spesial eksklusif Christmas.",
+     "en": "This Christmas Event brings more items, an advent calendar and special Christmas-exclusive content."
+    }
+   },
    {
     "id": "1583623831245895112",
     "waktu": "2026-12-18T23:15:43.677Z",
@@ -9061,6 +9091,22 @@
     }
    }
   ],
+  "untitled-wheelie-game": [
+   {
+    "id": "1586156799592458164",
+    "waktu": "2026-12-25T23:00:50.391Z",
+    "url": "https://www.roblox.com/events/2712844003054846637",
+    "jenis": "update",
+    "judul": {
+     "id": "Mini Big Update: New Ebike, New Job, dan Cop AI dirombak",
+     "en": "Mini Big Update: New Ebike, New Job and revamped Cop AI"
+    },
+    "isi": {
+     "id": "Update ini akan hadir sekitar 30 menit setelah Christmas Event berakhir, membawa New Modes (2 player AI cop mode), New Ebike, New Job, Cop AI yang dirombak, dan banyak perbaikan.",
+     "en": "Due around 30 minutes after the Christmas Event ends, this update brings New Modes (2 player AI cop mode), a New Ebike, a New Job, revamped Cop AI and lots of fixes."
+    }
+   }
+  ],
   "volleyballlegends": [
    {
     "id": "1586061438575972374",
@@ -9799,7 +9845,6 @@
   "1583876709001213065": "4d7827002ab5",
   "1583876564582476816": "55cb6f44202a",
   "1583876713262985075": "b8271bb16bb1",
-  "1582887580684071271": "0d5bf34e7a33",
   "1583483977728209837": "5aacaf95e2ff",
   "1583846599896299405": "7af2e48bf2ef",
   "1583876583104589466": "f8979a34d433",
@@ -11053,7 +11098,12 @@
   "1586141560113247176": "e44ac734a91f",
   "1586141488742830066": "0c9d59b0c7a6",
   "1586035897596774154": "875596de5fe8",
-  "1586150652621627556": "b77925ddedae"
+  "1586150652621627556": "b77925ddedae",
+  "1586156829921090718": "58e1013c1dc6",
+  "1586156588237118484": "c6b5d04de1e7",
+  "1586156590686868700": "147b9a4fc991",
+  "1586156799592458164": "a4532d78dd53",
+  "1586156698183126580": "a13dda7737a5"
  },
  "ditahan": []
 }

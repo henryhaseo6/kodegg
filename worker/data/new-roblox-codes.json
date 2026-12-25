@@ -1,48 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:02:06.751Z",
-  "codes": [
-    {
-      "game": "a-bizarre-run",
-      "gameName": "A Bizarre Run",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/a-bizarre-run"
-      },
-      "code": "MERRYCHRISTMAS",
-      "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-      "date": "2026-12-25T21:15:05.582Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-25T22:02:06.751Z",
-      "fetchedAt": "2026-12-25T22:02:06.751Z"
-    },
-    {
-      "game": "a-bizarre-run",
-      "gameName": "A Bizarre Run",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/a-bizarre-run"
-      },
-      "code": "UPDATE7",
-      "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-      "date": "2026-12-25T21:15:05.412Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-25T22:02:06.751Z",
-      "fetchedAt": "2026-12-25T22:02:06.751Z"
-    }
-  ],
-  "bulkGames": [
-    {
-      "game": "height-rng",
-      "count": 0,
-      "fresh": []
-    }
-  ]
+  "generatedAt": "2026-12-25T23:01:52.725Z",
+  "codes": [],
+  "bulkGames": []
 }

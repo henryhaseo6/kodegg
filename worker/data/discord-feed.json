@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:01:23.294Z",
+ "updatedAt": "2026-12-25T23:01:17.381Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1584088213268594859": "1586025449321140345",
   "1584114733475438642": "1586105710327103630",
   "1584467313623699549": "1585789835866669057",
-  "1584487925129805874": "1586004084375425226",
+  "1584487925129805874": "1586150652621627556",
   "1584636479571886150": "1586096681915514894",
   "1584951581517021235": "1585998346819076188",
   "1585613661584494734": "1586019471787823148",
@@ -42,21 +42,6 @@
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584136979413602416",
-   "waktu": "2026-12-20T08:44:09.678Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584129270048104479",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "The code for the movie night will be posted later today guys.",
-   "ai": true
-  },
   {
    "id": "1584137948885028887",
    "waktu": "2026-12-20T09:17:54.092Z",
@@ -15596,6 +15581,18 @@
    ],
    "cuplikan": "Another code: XMAS for X3 drop for 1 hour!!!",
    "ai": true
+  },
+  {
+   "id": "1586150652621627556",
+   "waktu": "2026-12-25T22:36:24.839000+00:00",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586150624599220445",
+   "channelAsal": "Pixel Zombie Arena #announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**Update v7.9.3: Voidweaver Buff** 🌌 • Q, E and R: 18% more damage to bosses and big zombies • Void Realm: the final blast hits 45% harder"
   }
  ]
 }
