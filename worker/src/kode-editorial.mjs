@@ -4,7 +4,11 @@
 // ramai yang belum punya halaman di keduanya (Shinobi Origins, 27 ribu pemain, 21 Des 2026). Kodenya
 // boleh tampil dengan syarat ketat, karena daftar "aktif" situs editorial sering memuat kode mati:
 //   1. minimal 2 situs mencantumkannya aktif (tiap situs dihitung sekali). Untuk game yang belum dicatat
-//      RoCodes/Den cukup Beebom (keputusan pemilik situs 21 Des 2026), karena jarang ada situs keduanya;
+//      RoCodes/Den cukup Beebom (keputusan pemilik situs 21 Des 2026), karena jarang ada situs keduanya.
+//      Sejak 25 Des 2026 Beebom saja juga cukup untuk game lain, HANYA untuk kode yang ditandainya "NEW" di
+//      artikel yang diperbarui ≤7 hari. Diukur di 120 halaman: kode bertanda NEW yang kita kenal 78% masih
+//      hidup, yang tak bertanda 55%. Dari 58 kode yang ditambahkannya 18–25 Des tanpa RoCodes/Den, 15
+//      belakangan terbukti tertulis di Discord resminya;
 //   2. tak ada di daftar expired situs mana pun;
 //   3. belum tercatat di RoCodes/Den maupun arsip kita;
 //   4. tampil CEK DULU, tanpa BARU dan tanpa notifikasi (`bulk`);
@@ -13,6 +17,10 @@
 import { kunciKode, kodeMirip } from "./deskripsi-kode.mjs";
 
 const MIN_SITUS = 2;
+const SITUS_CEPAT = "Beebom"; // satu-satunya yang tanda NEW-nya sudah diukur
+const NEW_HARI = 7;
+// Kata halaman yang bukan kode. Satu situs saja tak punya pembanding, jadi salah baca harus berhenti di sini.
+const KATA_HALAMAN = new Set(["new", "latest", "code", "codes", "active", "working", "expired", "redeem", "shop", "launch", "open", "type", "enjoy", "enter", "click", "note", "free", "reward", "rewards"]);
 const HALAMAN_BASI_HARI = 60; // sama dengan sources/editorial.mjs: daftar aktif halaman tua tak dipercaya
 const KODE = /^[A-Za-z0-9_!.\-?&+$#@*]{3,60}$/; // tanpa spasi: judul langkah bertebal ("Kuromu Chakra") bukan kode
 
@@ -38,12 +46,15 @@ function jenisJudul(judul) {
 /**
  * Daftar kode satu halaman editorial, dibaca ketat: hanya <li> yang DIBUKA teks tebal, di bawah judul
  * daftar aktif / expired. Teks tebal di bagian lain (langkah redeem, FAQ) tak pernah terbaca. Murni.
- * @returns {{aktif:{code:string,reward:string|null}[], mati:string[]}}
+ * `baru` = situsnya menandai kode itu "NEW" dan artikelnya diperbarui ≤7 hari.
+ * @returns {{aktif:{code:string,reward:string|null,baru?:true}[], mati:string[]}}
  */
 export function bacaKetat(html, now = Date.now()) {
   const h = String(html ?? "").replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ");
   const judul = [...h.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)];
   const aktif = new Map(), mati = new Set();
+  const diubah = Date.parse(String(html ?? "").match(/"dateModified"\s*:\s*"([^"]+)"/)?.[1] ?? "");
+  const segar = now - diubah <= NEW_HARI * 864e5; // tanggal tak terbaca = tidak segar
   judul.forEach((j, i) => {
     const jenis = jenisJudul(j[2]);
     if (!jenis) return;
@@ -53,11 +64,11 @@ export function bacaKetat(html, now = Date.now()) {
       const code = m ? teks(m[2]).replace(/\s*:$/, "") : polos;
       if (!code || !KODE.test(code)) continue;
       if (jenis === "mati") { mati.add(code); continue; }
-      const reward = teks(m[3]).replace(/\(\s*(new|latest)?\s*!?\)/gi, "").replace(/^[\s:–—-]+/, "").trim();
-      if (!aktif.has(code)) aktif.set(code, { code, reward: reward && reward.length <= 200 ? reward : null });
+      const sisa = teks(m[3]);
+      const reward = sisa.replace(/\(\s*(new|latest)?\s*!?\)/gi, "").replace(/^[\s:–—-]+/, "").trim();
+      if (!aktif.has(code)) aktif.set(code, { code, reward: reward && reward.length <= 200 ? reward : null, ...(segar && /\(\s*new\s*!?\s*\)/i.test(sisa) ? { baru: true } : {}) });
     }
   });
-  const diubah = Date.parse(String(html ?? "").match(/"dateModified"\s*:\s*"([^"]+)"/)?.[1] ?? "");
   const basi = diubah && now - diubah > HALAMAN_BASI_HARI * 864e5;
   return { aktif: basi ? [] : [...aktif.values()], mati: [...mati] };
 }
@@ -103,14 +114,18 @@ export function hadiahEditorial(situs, kenal = [], sudah = []) {
  * @param {{name:string, url:string, aktif:{code:string,reward:string|null}[], mati:string[]}[]} situs
  * `utama` = situs yang artikelnya sudah terbukti membahas game ini, untuk game tanpa RoCodes/Den: kode yang
  * dicatatnya cukup satu suara, dan kode yang tak dicatatnya tak dipakai.
+ * Tanpa `utama`: minimal 2 situs, atau kode bertanda NEW di Beebom (syarat 1). Untuk yang kedua gamenya harus
+ * terbukti sama lewat 2 kode yang kita kenal, tanpa kelonggaran untuk game yang baru punya satu kode.
  * @returns {{code:string, reward:string|null, sources:string[], sourceUrls:Record<string,string>}[]}
  */
 export function calonEditorial(situs, kenal = [], { utama = null } = {}) {
   const mati = new Set(situs.flatMap((s) => s.mati.map(kunciKode)));
-  const peta = new Map();
+  const peta = new Map(), cepat = new Set();
+  const terbuktiSama = new Set([...kenal].map(kunciKode)).size >= 2;
   for (const s of situsSegame(situs, kenal)) {
     for (const c of s.aktif) {
       const k = kunciKode(c.code);
+      if (c.baru && s.name === SITUS_CEPAT && terbuktiSama && !KATA_HALAMAN.has(c.code.toLowerCase())) cepat.add(k);
       const e = peta.get(k) ?? { code: c.code, reward: null, sources: [], sourceUrls: {} };
       if (e.sources.includes(s.name)) continue;
       e.sources.push(s.name);
@@ -119,7 +134,7 @@ export function calonEditorial(situs, kenal = [], { utama = null } = {}) {
       peta.set(k, e);
     }
   }
-  return [...peta].filter(([k, e]) => (utama ? e.sources.includes(utama) : e.sources.length >= MIN_SITUS) && !mati.has(k)).map(([, e]) => e);
+  return [...peta].filter(([k, e]) => (utama ? e.sources.includes(utama) : e.sources.length >= MIN_SITUS || cepat.has(k)) && !mati.has(k)).map(([, e]) => e);
 }
 
 /**
