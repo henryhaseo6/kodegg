@@ -685,7 +685,7 @@ async function buildCandidates(state) {
   }
 
   // ROBLOX — KODE FRESH (window-based, dicek TIAP run, bukan sekali saat impor).
-  // Game mana pun dg kode ber-tanggal ≤48 jam & pemain ≥ FRESH_MIN → video "KODE
+  // Game mana pun dg kode ber-tanggal ≤48 jam & PUNCAK pemain ≥ FRESH_MIN → video "KODE
   // BARU". Tahan thd (a) fluktuasi jumlah pemain real-time (game di ambang 2K bisa
   // turun saat jam tidur → dulu one-shot bikin ketinggalan permanen), dan (b) drop
   // RENDER_MAX. Dedup: game yg sudah punya playlist (= sudah ada video) dilewati —
@@ -700,7 +700,9 @@ async function buildCandidates(state) {
     // hilang dari new-roblox-codes.json (per-run) & game-nya punya playlist → mandek.
     // Sekarang game-punya-playlist TETAP disurvei; yg semua kodenya sudah divideokan
     // di-buang oleh filter posted (baris ~302), jadi tak ada video dobel.
-    if ((g.players ?? 0) < FRESH_MIN_PLAYERS) continue;
+    // Puncak, bukan pemain sesaat (25 Des 2026): kode Den tanpa tanda NEW hanya punya jalur ini. +1 Anime Destroy
+    // Planet (puncak 4.804) dan Unread (4.443) di bawah 2.000 di setiap run, jadi 7 kodenya tak pernah dapat video.
+    if (puncakPemain(g) < FRESH_MIN_PLAYERS) continue;
     const active = rb.active.filter((c) => c.game === id);
     // "fresh" = baru RILIS dlm 48j (c.date = tgl rilis dari sumber). JANGAN pakai
     // firstSeenAt: game archive-dump (mis. project-baki-3 194 kode, one-fruit 126)
