@@ -652,6 +652,13 @@ export const PENGUMUMAN_MANUAL = [
     teks: "twinkling encounter with Erika! You can redeem the coupon once per account until <t:1791558000:F> (your local time).\nOfficial News: https://forum.nexon.com/bluearchive-en/board_view?board=3028&thread=3537353\nHow do I use a coupon code? >> https://forum.nexon.com/bluearchive-en/board_view?board=3221&thread=2121095 (Android & Steam PC Sensei can use in-game app to redeem. For iOS (even Android & Steam PC) Sensei, must use the website linked as instructed)",
     kode: [{ code: "KIRAKIRAERIKA", reward: "Pyroxene ×300" }],
   },
+  // Kodenya ada di gambar dan sudah dibaca bot, tapi hadiahnya (di teks) terlewat.
+  {
+    game: "ba", platform: "mobile", waktu: "2026-12-25T01:53:34.633Z", server: "Blue Archive Official(GL) #game-news",
+    url: "https://discord.com/channels/890474004094263357/909652005612560425/1585827359536193536",
+    teks: "We've also prepared a Christmas celebration gift for you, so be sure to check out the coupon code below and claim your 300 Pyroxenes!\nYou can redeem the coupon once per account until <t:1798729200:F> (your local time).",
+    kode: [{ code: "SNOWYTEAPARTY26", reward: "Pyroxene ×300" }],
+  },
   // คนใต้เนทีฟ (Native Southerner, Roblox) — #🎁โค้ด-codes-kod: channel BIASA,
   // tak bisa di-Follow. Screenshot pemilik situs 17 Des 2026 (waktu lokal GMT+4).
   // Pengumuman multibahasa (TH/EN/MY/ID): teks = bagian EN-nya; yang hanya
@@ -1231,6 +1238,10 @@ export const PENGUMUMAN_MANUAL = [
     { game: "monster-forest", nama: "Monster Forest", event: "8191226136871699092", waktu: "2026-12-24T09:50:05Z", teks: "December 24, 2026 Update (CODE: 2026Christmas)", kode: [{ code: "2026Christmas" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
     { game: "decorate-a-cake", nama: "Decorate a Cake", event: "979208251690320473", waktu: "2026-12-24T20:00:49Z", teks: "LIMITED Christmas Party\nCode: XMAS", kode: [{ code: "XMAS" }] },
+    // Dicocokkan dengan teks utuh event-nya 25 Des 2026. Bot cuma menemukan "holiday"; "2027" di kalimat yang sama juga kode.
+    { game: "build-your-own-idol-group", nama: "Build Your Own Idol Group", event: "6877297021496197731", waktu: "2026-12-25T04:15:06Z", teks: "Use Codes: 'holiday' & '2027' for Coins & Gems!", kode: [{ code: "holiday", reward: "Coins & Gems" }, { code: "2027", reward: "Coins & Gems" }] },
+    // 750K mirip target like, tapi developer menulisnya sebagai kode di event ini dan di deskripsi gamenya. Dua kode lainnya dibaca bot dari deskripsi.
+    { game: "arrow-a-dragon", nama: "Arrow a Dragon", event: "9182125698584806036", waktu: "2026-12-23T19:27:59Z", teks: "Codes: UPDATE, XMAS, 750K", kode: [{ code: "750K" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
