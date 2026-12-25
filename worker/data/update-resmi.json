@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:15:19.485Z",
+ "updatedAt": "2026-12-25T18:22:09.872Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8964,30 +8964,34 @@
    {
     "id": "1586050917319437278",
     "waktu": "2026-12-25T16:00:06.090Z",
-    "url": "https://www.roblox.com/events/2224945397844017717",
+    "url": "https://discord.com/channels/1568452897853677630/1568453075440635954/1586086039146201250",
     "jenis": "update",
     "judul": {
      "id": "XMAS UPDATE",
      "en": "XMAS UPDATE"
     },
     "isi": {
-     "id": "Update ini membawa map baru Brinewell, carbine baru, jet dua kursi, Battle Pass, dan hadiah Holiday gratis.",
-     "en": "This update adds the new map Brinewell, new carbines, a two-seater jet, a Battle Pass, and a free holiday present."
+     "id": "Update ini membawa map Brinewell, kelas senjata Carbines, jet VF-18, Battle Pass, dan shotgun TB-12.",
+     "en": "This update adds the Brinewell map, the Carbines weapon class, the VF-18 jet, a Battle Pass, and the TB-12 shotgun."
     },
     "rincian": {
      "id": [
-      "Map baru: BRINEWELL",
-      "Senjata baru: carbine baru",
-      "Kendaraan baru: jet dua kursi",
-      "Battle Pass: BATTLE PASS ditambahkan",
-      "Hadiah: FREE HOLIDAY PRESENT gratis"
+      "Map baru: Brinewell, dengan sistem ombak laut yang baru",
+      "Carbines: kelas senjata baru dengan lima senjata, yaitu ZK-205, QL-192, BC-10, SW-553, dan MC-68",
+      "Senjata baru: shotgun TB-12",
+      "Jet: VF-18, attack jet dua kursi",
+      "Battle Pass: banyak hadiah free dan premium",
+      "Profil: background baru untuk profil pemain",
+      "Hadiah: semua pemain mendapat hadiah kecil, bisa diambil lewat patch notes"
      ],
      "en": [
-      "New map: BRINEWELL",
-      "New guns: new carbines",
-      "New vehicle: a two-seater jet",
-      "Battle Pass: a BATTLE PASS is added",
-      "Gift: a FREE HOLIDAY PRESENT"
+      "New map: Brinewell, with a new ocean wave system",
+      "Carbines: a new weapon class with five guns: ZK-205, QL-192, BC-10, SW-553 and MC-68",
+      "New gun: the TB-12 shotgun",
+      "Jet: VF-18, a two seater attack jet",
+      "Battle Pass: many free and premium rewards",
+      "Player profile: new backgrounds",
+      "Gift: every player gets a small gift, obtainable in the patch notes"
      ]
     },
     "besar": true
@@ -10748,7 +10752,8 @@
   "1586081177982009696": "db6d75443ea6",
   "1586079862924798107": "d596a00cafed",
   "1586081118367525517": "f5248bcc4061",
-  "1586081323654050877": "c9c4adf3dc29"
+  "1586081323654050877": "c9c4adf3dc29",
+  "1586086161536000082": "af84766db05d"
  },
  "ditahan": []
 }
