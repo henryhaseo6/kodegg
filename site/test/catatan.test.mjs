@@ -346,10 +346,11 @@ test("Blind But Dangerous: 22 kode resmi ada di riwayat update, tiga masih aktif
   const id = "blind-but-dangerous", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
   const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
   assert.equal(resmi.length, 22);
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  // XMASUPDATE (25 Des) dibaca bot langsung dari #codes, jadi tak ada di daftar manual.
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "XMASUPDATE"].sort());
   const { aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T00:00:00Z"), manual });
   assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["10MVISITS", "LONGTIMENOSEE", "UPDATEYIPEE"]);
-  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  for (const e of c.ejaan) assert.ok([...resmi, "XMASUPDATE"].includes(e.kode), e.kode);
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);

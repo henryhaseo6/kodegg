@@ -3,7 +3,7 @@
 // daftar badge dan event resminya di Roblox (API publik, 24 dan 25 Des 2026), serta potret unit dari situs resminya, toilettowerdefense.com.
 //
 // Nilai trading diisi "Value List Contributors" di server resmi, bukan developer: selalu tulis tanggalnya. Tabelnya memuat unit bernilai
-// tertinggi yang diperbarui 13–21 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu.
+// tertinggi yang diperbarui 19–25 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu. Pesan 25 Des 09.17 UTC sudah masuk.
 // Sengaja TIDAK ditulis: harga Robux, jumlah akun yang diblokir, nama staf, dan "New code: Rimzula. Use to feel sadness" (7 Des 2026,
 // ditulis seorang anggota tim, tanpa hadiah). Angka DPS dari situs resminya juga tidak dipakai: dari sebelum Rebalance Update.
 // Tak ada yang diuji di dalam game.
@@ -35,7 +35,7 @@ export default {
   },
   gambarMilik: "Telanthric Development",
   gambarAsal: t("dari event resminya di Roblox dan situs resminya", "comes from its official Roblox events and website"),
-  diperbarui: "2026-12-25T06:16:00Z",
+  diperbarui: "2026-12-25T16:38:00Z",
   ringkas: t(
     "Toilet Tower Defense adalah tower defense dari Telanthric di Roblox: pasang Cameraman, Speakerman, dan TV Man untuk menahan gelombang toilet. Update dan kode rutin kembali sejak November 2026, setelah sekitar 3 tahun tanpa kode. Kodenya memberi boost, biasanya 2x luck untuk summon.",
     "Toilet Tower Defense is a Roblox tower defense game by Telanthric: place Cameramen, Speakermen and TV Men to hold back waves of toilets. Regular updates and codes returned in November 2026 after about 3 years without codes. Codes give boosts, usually 2x luck for summons.",
@@ -86,17 +86,21 @@ export default {
       ket: t("Dalam gem (m = juta, k = ribu), dari channel nilai di Discord resminya. Itu patokan para trader, bukan harga dari developer, dan bisa berubah tiap hari. Nilainya untuk unit biasa tanpa tanda duped.", "In gems (m = million, k = thousand), from the value channel on the official Discord. It is a guide by traders, not a price set by the developer, and it can change daily. Values are for normal units without a duped tag."),
       kolom: { id: ["Unit", "Nilai", "Diperbarui"], en: ["Unit", "Value", "Updated"] },
       data: dua([
-        ["Golden Speakerman Titan", "15m", tgl(13)],
-        ["Telanthric Titan", "8m", tgl(14)],
+        ["Golden Speakerman Titan", "12m", tgl(25)],
+        ["Telanthric Titan", "10m–10.5m", tgl(25)],
         ["Nuke Titan TV Man", "7m–7.5m", tgl(21)],
-        ["Titan Speakerman 3.0", "6.5m", tgl(21)],
-        ["Frost Speakerman Titan", "5m–5.5m", tgl(21)],
-        ["Upgraded Titan Clockman", "5m–5.5m", tgl(20)],
+        ["Upgraded Titan Clockman", "6m–6.5m", tgl(25)],
+        ["Frost Speakerman Titan", "6m", tgl(25)],
+        ["Titan Speakerman 3.0", "5.5m–6m", tgl(25)],
+        ["Hacked Juggernaut Titan", "5m", tgl(25)],
         ["Titan Cactus Man", "5m", tgl(20)],
-        ["Hacked Juggernaut Titan", "4m–4.5m", tgl(21)],
-        ["Titan Infected Speakerman", "2.25m–2.5m", tgl(16)],
+        ["Titan Infected Speakerman", "3.5m–4m", tgl(25)],
+        ["Titan Colossus Maximus", "3.5m", tgl(25)],
         ["Upgraded Titan Drilldragon", "2m–2.5m", tgl(21)],
+        ["Komodo Titan Speakerman", "1.5m–2m", tgl(25)],
+        ["Chrono Clockman", "1.5m", tgl(25)],
         ["Jeffrey", "1m", tgl(21)],
+        ["Engineer Speakerman", "650k–700k", tgl(25)],
         ["Clone Titan TV Man", "625k–650k", tgl(21)],
         ["Titan Forcefield Man", "500k–550k", tgl(21)],
         ["Titan Krampus", "500k", tgl(19)],

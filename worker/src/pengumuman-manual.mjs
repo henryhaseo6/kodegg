@@ -88,6 +88,10 @@ export const PENGUMUMAN_MANUAL = [
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-19T16:02:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "PIXELMAS - 50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25" },
+  // MERRYCHRISTMAS diumumkan tiga kali pada 25 Des. Syarat levelnya cuma ada di #codes ("LEVEL REQ: 25"), sedangkan #update-log yang terbit
+  // paling akhir (14.23.26 UTC) tidak menulisnya. Isi entri ini dari #codes (14.07 UTC); waktunya sedetik sesudah #update-log supaya ia yang dipakai.
+  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-25T14:23:27Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1586022515539579032", dariTeks: true,
+    teks: "MERRYCHRISTMAS - 250K gems, 25,000 ORE, 2,500 crest tokens. LEVEL REQ: 25", kode: [{ code: "MERRYCHRISTMAS", reward: "250K gems, 25,000 ORE, 2,500 crest tokens. LEVEL REQ: 25" }] },
   // Toilet Tower Defense — #update-logs dan #announcements (ekspor pemilik situs 24 Des 2026). Kode 2023 semuanya dicabut 31 Agu 2023,
   // bersamaan dengan trading ("Sadly, with trading, we have to remove codes"). MondayLuck "only works today" (30 Nov, tanggal New York).
   // ChristmasEve diumumkan di bawah "for today AND christmas day", tapi developernya tak menulis kodenya mati kapan → tanpa tanggal.
@@ -983,6 +987,11 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-04T00:08:05Z", id: "1578201188971585559", teks: "**WELCOMEBACK** - 500 coins" },
     { waktu: "2026-12-18T19:03:17Z", id: "1583560305647165634", teks: "**LEAGUESOON** - 500 coins" },
   ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", masihAktif: "2026-12-18T19:05:00Z", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
+  // CHRISTMAS (25 Des) "active today only", tanpa zona waktu. Batasnya = akhir 25 Desember di waktu Pasifik (UTC-8), zona paling akhir di
+  // Amerika Serikat daratan, supaya kodenya tidak diarsipkan selagi mungkin masih jalan. Bot tak membaca batas harinya. Diumumkan dua kali
+  // (#codes 06.32 UTC, #sub-announcements tercatat 09.30.16 UTC di feed); entri ini sesudah yang terakhir, supaya batasnya yang dipakai.
+  { game: "ragdoll-soccer", platform: "roblox", waktu: "2026-12-25T09:30:17Z", server: "Ragdoll Soccer #📣〡sub-announcements", url: "https://discord.com/channels/1567118206815051927/1567261147118440499/1585904535845601332", dariTeks: true,
+    teks: "Use code CHRISTMAS (active today only) for 500 coins. Thank you all for playing! We have really good updates on the way. Ragdoll Weekend League starts on Saturday 👀", kode: [{ code: "CHRISTMAS", reward: "500 coins", endsAt: "2026-12-26T08:00:00Z" }] },
   // Project Delta — kode di #announcements (terbit sebelum Follow tersambung) dan di judul patch 0.62,
   // disalin pemilik situs 19 Des 2026. Developer menulis halloween2026 dengan huruf kecil; situs lain
   // mencatat HALLOWEEN2026. `masihAktif`: halaman Den yang dibuka di browser hari itu masih mencatat
@@ -1352,6 +1361,9 @@ export const PENGUMUMAN_MANUAL = [
     { game: "arrow-a-dragon", nama: "Arrow a Dragon", event: "9182125698584806036", waktu: "2026-12-23T19:27:59Z", teks: "Codes: UPDATE, XMAS, 750K", kode: [{ code: "750K" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026. $6,000 Skybux itu jumlah untuk kedua kode; bagian tiap kode tak disebut.
     { game: "cabin-crew-simulator", nama: "Cabin Crew Simulator", event: "8622120427522753121", waktu: "2026-12-24T20:30:13Z", teks: 'Use codes "skytrain" and "sleigh" for a total of $6,000 Skybux!', kode: [{ code: "skytrain", reward: "a total of $6,000 Skybux (skytrain + sleigh)" }, { code: "sleigh", reward: "a total of $6,000 Skybux (skytrain + sleigh)" }] },
+    // Dicocokkan dengan teks utuh event-nya 25 Des 2026. Bot cuma menemukan HAPPYHOLIDAYS; SNOWDAY di kalimat yang sama juga kode, dan hadiahnya "each".
+    { game: "anime-zero", nama: "Anime Zero", event: "8850601796807295585", waktu: "2026-12-25T15:30:00Z", teks: "Codes HAPPYHOLIDAYS and SNOWDAY, each for 25 Lucky Spins, 25 Trait Crystals, 500 Gems and 50,000 Coins.", kode: [{ code: "HAPPYHOLIDAYS", reward: "25 Lucky Spins, 25 Trait Crystals, 500 Gems and 50,000 Coins" }, { code: "SNOWDAY", reward: "25 Lucky Spins, 25 Trait Crystals, 500 Gems and 50,000 Coins" }] },
+    { game: "jungle-life", nama: "Jungle Life", event: "7055630523357594197", waktu: "2026-12-25T16:00:00Z", teks: "Code KINGLOUIE for free coins", kode: [{ code: "KINGLOUIE", reward: "free coins" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
