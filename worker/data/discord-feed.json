@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:01:27.211Z",
+ "updatedAt": "2026-12-25T15:22:14.782Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586034188245803119",
+  "1584114733475438642": "1586038247442612267",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,15 +42,6 @@
   "1586003492919709857": "1586019191775830027"
  },
  "pesan": [
-  {
-   "id": "1583933631305486452",
-   "waktu": "2026-12-19T19:46:45.767000+00:00",
-   "jenis": "follow",
-   "game": "restaurant-tycoon-3",
-   "platform": "roblox",
-   "server": "Ultraw Games #news",
-   "kandidat": []
-  },
   {
    "id": "1583933636829384795",
    "waktu": "2026-12-19T19:46:47.084000+00:00",
@@ -15369,6 +15360,27 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "## FAQ: How Much Does Each Speed Multiplier Cost Through Gift? **A: Speed Multiplier Prices (WITH PLUS 10% DISCOUNT)** - 2X - 3 Robux - 4X - 9 Robux - 8X - 27 Robux - 16X - 54 Robux - 32X - 90 Robux - 64X - 135 Robux - 128X - 207 Robux - 256X - 270 Robux - 512X - 450 Robux - 1024",
+   "ai": true
+  },
+  {
+   "id": "1586038247442612267",
+   "waktu": "2026-12-25T15:04:45.489Z",
+   "game": "blind-but-dangerous",
+   "platform": "roblox",
+   "server": "nexus",
+   "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1586036989709262949",
+   "channelAsal": "nexus #codes",
+   "kode": [
+    {
+     "code": "XMASUPDATE",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "XMASUPDATE",
    "ai": true
   }
  ]

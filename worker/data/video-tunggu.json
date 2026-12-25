@@ -1,225 +1,78 @@
 {
  "v": 1,
  "game": {
-  "roblox:unread": {
-   "nama": "Unread",
-   "slug": "unread",
-   "pemain": 997,
+  "roblox:blind-but-dangerous": {
+   "nama": "Blind But Dangerous",
+   "slug": "blind-but-dangerous",
+   "pemain": 2808,
    "jenis": "baru",
-   "sejak": "2026-12-25T14:38:31.972Z",
+   "sejak": "2026-12-25T15:34:41.718Z",
    "kode": [
     {
-     "code": "SNOWDAY",
+     "code": "XMASUPDATE",
      "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "d5bd67e9f1",
+     "s": "589f6d896a",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
+      "sumber": [],
       "resmi": [
        {
-        "asal": "deskripsi game di Roblox",
-        "teks": "❄️ WINTER UPDATE ❄️\n40 New Cases\n\nCODE: SNOWDAY & CASECLOSED [MORE IN COMMUNITY CHANNEL]"
+        "asal": "nexus #codes",
+        "waktu": "2026-12-25T15:04:45.489Z",
+        "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1586036989709262949",
+        "teks": "XMASUPDATE"
        }
       ]
      }
     },
     {
-     "code": "CASECLOSED",
+     "code": "10MVISITS",
      "reward": null,
-     "baru": true,
      "resmi": true,
-     "s": "ca0e4dbf56",
+     "s": "9a649c7c47",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
+      "sumber": [],
       "resmi": [
        {
-        "asal": "deskripsi game di Roblox",
-        "teks": "❄️ WINTER UPDATE ❄️\n40 New Cases\n\nCODE: SNOWDAY & CASECLOSED [MORE IN COMMUNITY CHANNEL]"
+        "asal": "nexus #codes (dimasukkan manual)",
+        "waktu": "2026-12-17T18:12:00Z",
+        "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1583185022846894262",
+        "teks": "10MVISITS"
        }
       ]
      }
     },
     {
-     "code": "FOOTPRINTS",
-     "reward": null,
-     "baru": true,
-     "s": "5fc65d822a",
+     "code": "UPDATEYIPEE",
+     "reward": "1,000 Tix",
+     "resmi": true,
+     "s": "7f90e87bef",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "NAUGHTYLIST",
-     "reward": null,
-     "baru": true,
-     "s": "ba8d3b1ef0",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "COCOA",
-     "reward": null,
-     "baru": true,
-     "s": "423622223f",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE",
-     "reward": null,
-     "s": "49eac8c204",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
+      "sumber": [],
       "resmi": [
        {
-        "asal": "deskripsi game di Roblox",
-        "teks": "❄️ WINTER UPDATE ❄️\n40 New Cases\n\nCODE: SNOWDAY & CASECLOSED [MORE IN COMMUNITY CHANNEL]"
+        "asal": "nexus #updates (dimasukkan manual)",
+        "waktu": "2026-12-11T18:06:00Z",
+        "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1581009362141446155",
+        "teks": "## CODES\nnew code : UPDATEYIPEE (1,000 tix)"
        }
       ]
      }
     },
     {
-     "code": "LILY",
-     "reward": null,
-     "s": "68d7f573a5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "SNOWDAY",
-     "reward": "",
-     "denSejak": "2026-12-25T06:40:18.003Z",
-     "firstSeenAt": "2026-12-25T08:01:53.955Z",
+     "code": "LONGTIMENOSEE",
+     "reward": "1,000 Tix",
      "resmi": true,
-     "date": "2026-12-24T22:01:59.382Z"
-    },
-    {
-     "code": "CASECLOSED",
-     "reward": "",
-     "denSejak": "2026-12-25T06:40:18.003Z",
-     "firstSeenAt": "2026-12-25T08:01:53.955Z",
-     "resmi": true,
-     "date": "2026-12-24T22:01:59.382Z"
-    },
-    {
-     "code": "FOOTPRINTS",
-     "reward": "",
-     "denSejak": "2026-12-25T06:40:18.003Z",
-     "firstSeenAt": "2026-12-25T08:01:53.955Z",
-     "lemah": true,
-     "date": "2026-12-25T06:40:18.003Z"
-    },
-    {
-     "code": "NAUGHTYLIST",
-     "reward": "",
-     "denSejak": "2026-12-25T06:40:18.003Z",
-     "firstSeenAt": "2026-12-25T08:01:53.955Z",
-     "lemah": true,
-     "date": "2026-12-25T06:40:18.003Z"
-    },
-    {
-     "code": "COCOA",
-     "reward": "",
-     "denSejak": "2026-12-25T06:40:18.003Z",
-     "firstSeenAt": "2026-12-25T08:01:53.955Z",
-     "lemah": true,
-     "date": "2026-12-25T06:40:18.003Z"
-    }
-   ]
-  },
-  "roblox:1-anime-destroy-planet": {
-   "nama": "+1 Anime Destroy Planet",
-   "slug": "1-anime-destroy-planet",
-   "pemain": 924,
-   "jenis": "baru",
-   "sejak": "2026-12-25T14:38:31.972Z",
-   "kode": [
-    {
-     "code": "SORRYFORDELAY",
-     "reward": null,
-     "baru": true,
-     "s": "565bb0dfbb",
+     "s": "7597b50661",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "TYFOR15KCCU",
-     "reward": null,
-     "baru": true,
-     "s": "de8d416b77",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "TRAITS",
-     "reward": null,
-     "baru": true,
-     "s": "a9aa6995fa",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "MINIUPDATE",
-     "reward": null,
-     "baru": true,
-     "s": "544cbe2ea4",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "BLACKHOLE",
-     "reward": "Likely rewards: Boosters",
-     "resmi": true,
-     "s": "4e9d360cb4",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: Boosters",
+      "sumber": [],
       "resmi": [
        {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…n to the Sun\n⚔️ Unlock anime attacks: blades, beams, dragons & more\n🥚 Hatch pets & disciples, Common to SECRET\n🔁 Rebirth for huge multipliers\n🌌 5 worlds to conquer, more coming soon!\n🎁 Daily rewards, codes & free gifts\n\nCodes : PLANET, CHIBILOVER, UPDATE, BLACKHOLE\n\n\n👍 LIKE + ⭐ FAVORITE for new worlds & codes!"
+        "asal": "nexus #updates (dimasukkan manual)",
+        "waktu": "2026-12-05T19:41:00Z",
+        "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1578858769226661979",
+        "teks": "## CODES\nnew code : LONGTIMENOSEE (1,000 tix)\nREWORKTIME, AISLOPLOVER and MAGIKALGIRL expired"
        }
       ]
      }
@@ -227,87 +80,68 @@
    ],
    "titip": [
     {
-     "code": "SORRYFORDELAY",
+     "code": "XMASUPDATE",
      "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
-    },
-    {
-     "code": "TYFOR15KCCU",
-     "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
-    },
-    {
-     "code": "TRAITS",
-     "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
-    },
-    {
-     "code": "MINIUPDATE",
-     "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
+     "sejak": "2026-12-25T15:04:45.489Z",
+     "resmi": true,
+     "date": "2026-12-25T15:04:45.489Z"
     }
    ]
   },
-  "roblox:highway-racing": {
-   "nama": "Highway Racing",
-   "slug": "highway-racing",
-   "pemain": 2089,
-   "jenis": "susulan",
-   "sejak": "2026-12-25T14:38:31.972Z",
+  "roblox:demon-soul-simulator": {
+   "nama": "Demon Soul Simulator",
+   "slug": "demon-soul-simulator",
+   "pemain": 1057,
+   "jenis": "baru",
+   "sejak": "2026-12-25T15:34:41.718Z",
    "kode": [
     {
-     "code": "HIGHWAY",
-     "reward": "$15000",
+     "code": "x26ginger24",
+     "reward": "24 Gingerbread Men",
+     "baru": true,
      "resmi": true,
-     "s": "134cc8c608",
+     "s": "5c2604aef8",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "$15000",
+      "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "🛣️ The highway is yours. Floor it past 300 MPH, thread the gaps between traffic and see how long you can keep the run alive without a scratch!\n\n💰 Code: HIGHWAY\n\n🏎️ 60 cars, from cheap hatchbacks to 1,200 HP hypercars\n🔥 Score points for close calls: near misses build your…"
+        "teks": "Welcome to play Demon Soul Simulator!\n\n⚔️ FIGHT MOBS & COLLECT SOULS!\n🎲 ROLL FOR RARE DEMON SLAYER HEROES!\n⚡ UNLOCK CRAZY BREATHING TECHNIQUES!\n💥 UPGRADE & DOMINATE THE BOSSES!\n\n🎄 Christmas Codes:\n🍪 x26ginger24 → 24 Gingerbread Men\n🎁 x26mythic10 → 10 Mythical Chests\n⏰ Ends Jan 12, 00:00 UTC\nJoin dc group to get more code !\n\nTags:\n🏷️  #DemonSlayer #Simulator #Anime #Gacha #RPG #Grind"
        }
       ]
      }
     },
     {
-     "code": "Secret",
-     "reward": "30K Cash",
-     "s": "40d71b8655",
+     "code": "x26mythic10",
+     "reward": "10 Mythical Chests",
+     "baru": true,
+     "resmi": true,
+     "s": "12ae47bb7b",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "30K Cash",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to play Demon Soul Simulator!\n\n⚔️ FIGHT MOBS & COLLECT SOULS!\n🎲 ROLL FOR RARE DEMON SLAYER HEROES!\n⚡ UNLOCK CRAZY BREATHING TECHNIQUES!\n💥 UPGRADE & DOMINATE THE BOSSES!\n\n🎄 Christmas Codes:\n🍪 x26ginger24 → 24 Gingerbread Men\n🎁 x26mythic10 → 10 Mythical Chests\n⏰ Ends Jan 12, 00:00 UTC\nJoin dc group to get more code !\n\nTags:\n🏷️  #DemonSlayer #Simulator #Anime #Gacha #RPG #Grind"
+       }
+      ]
      }
+    }
+   ],
+   "titip": [
+    {
+     "code": "x26ginger24",
+     "reward": "24 Gingerbread Men",
+     "firstSeenAt": "2026-12-25T09:02:02.864Z",
+     "resmi": true,
+     "date": "2026-12-25T09:02:02.864Z"
     },
     {
-     "code": "GOAL",
-     "reward": "$50000 Cash and X2 Cash 10 Min",
-     "s": "0514d3e47f",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "$50000 Cash and X2 Cash 10 Min",
-      "resmi": []
-     }
+     "code": "x26mythic10",
+     "reward": "10 Mythical Chests",
+     "firstSeenAt": "2026-12-25T09:02:02.864Z",
+     "resmi": true,
+     "date": "2026-12-25T09:02:02.864Z"
     }
    ]
   }
