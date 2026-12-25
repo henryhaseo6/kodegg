@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:13:13.717Z",
+ "updatedAt": "2026-12-25T03:21:47.687Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5417,6 +5417,20 @@
   ],
   "r1999": [
    {
+    "id": "1585856891689504768",
+    "waktu": "2026-12-25T03:00:42.546Z",
+    "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585854776799666259",
+    "jenis": "event",
+    "judul": {
+     "id": "The Greatest Chord",
+     "en": "The Greatest Chord"
+    },
+    "isi": {
+     "id": "Event Regulus ini membagikan Free Garment bernama The Greatest Chord.",
+     "en": "This Regulus event gives out a Free Garment called The Greatest Chord."
+    }
+   },
+   {
     "id": "1585508845852299356",
     "waktu": "2026-12-24T04:00:29.004Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585507431629201460",
@@ -6723,6 +6737,38 @@
    }
   ],
   "supes": [
+   {
+    "id": "1585855493404885093",
+    "waktu": "2026-12-25T03:03:33.398Z",
+    "url": null,
+    "jenis": "update",
+    "judul": {
+     "id": "Patch keybind, Storm, dan cybernetics",
+     "en": "Keybind, Storm and cybernetics patch"
+    },
+    "isi": {
+     "id": "Keybind yang bentrok sekarang ditandai di settings, Storm bisa mengangkat helikopter dan boat kecil, dan cybernetics non-supe jauh lebih tanky.",
+     "en": "Conflicting keybinds are now highlighted in settings, Storm can lift helicopters and small boats, and non-supe cybernetics are much tankier."
+    },
+    "rincian": {
+     "id": [
+      "Keybind: grab dan strong punch Patriot tidak lagi aktif bersamaan, dan settings menandai keybind yang bentrok beserta move yang memakai tombol sama",
+      "Storm: lightning bolt dan beam kini mengenai helicopter, boat, dan sleigh Santa, dan beam-nya bisa mengambil, mengayun, dan melempar helicopter serta boat kecil",
+      "Cybernetics non-supe: HP dan damage resistance naik di heart dan implant, death save heart yang diperkuat dan limb durability lebih baik, dan heart pump memberi max HP serta regen lebih cepat",
+      "Buff: shield generator, arm cannon, supe jammer, gorilla arms, dan leg braces, dengan charged super jump terbuka di mk 1 leg braces",
+      "Gorilla arms: bisa membuka pintu di semua mark dan mengangkat mobil di mk 3",
+      "Lainnya: costume Bombsight dari show dan spinoff ditambahkan, console settings punya toggle classic shift lock, dan stashed item terpisah per karakter"
+     ],
+     "en": [
+      "Keybinds: Patriot's grab and strong punch no longer trigger together, and settings now highlights conflicting keybinds and the move that shares the key",
+      "Storm: lightning bolts and beam now hit helicopters, boats and Santa's sleigh, and the beam can grab, swing and throw helicopters and small boats",
+      "Non-supe cybernetics: more HP and damage resistance across the heart and implants, a better reinforced heart death save and limb durability, and the heart pump now gives max HP and faster regen",
+      "Buffs: shield generator, arm cannon, supe jammer, gorilla arms and leg braces, with charged super jump now unlocked at mk 1 leg braces",
+      "Gorilla arms: can rip open doors at all marks and lift cars at mk 3",
+      "Other: Bombsight costumes from the show and spinoff were added, console settings has a classic shift lock toggle, and stashed items are separate per character"
+     ]
+    }
+   },
    {
     "id": "1585854810924646521",
     "waktu": "2026-12-24T23:52:10.645Z",
@@ -9110,7 +9156,11 @@
   "1585854684923568287": "fc83bc144038",
   "1585854810924646521": "af7af529d57a",
   "1585853433779458092": "0c635dadc906",
-  "1585854308904210507": "7432a9d4d46e"
+  "1585854308904210507": "7432a9d4d46e",
+  "1585857790176534529": "5f0b53a611e3",
+  "1585855493404885093": "9dc9349392c1",
+  "1585856891689504768": "324078bfa37d",
+  "1585855568717807658": "b205075c493c"
  },
  "ditahan": []
 }
