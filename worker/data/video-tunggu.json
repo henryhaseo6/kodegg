@@ -1,287 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:skibidi-tower-defense": {
-   "nama": "Skibidi Tower Defense",
-   "slug": "skibidi-tower-defense",
-   "pemain": 18124,
-   "jenis": "baru",
-   "sejak": "2026-12-25T12:14:18.671Z",
-   "kode": [
-    {
-     "code": "superbased",
-     "reward": "1000 Snowflakes",
-     "baru": true,
-     "resmi": true,
-     "s": "2de646fa4c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Skibidi Tower Defense #sub-news (dimasukkan manual)",
-        "waktu": "2026-12-25T05:52:04Z",
-        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1585897903891808346",
-        "teks": "EXCLUSIVE 1000 SNOWFLAKE CODE: https://www.instagram.com/denisbased\nI'm posting a code on my instagram story for 1k snowflakes, so give a brotha a follow\n[Instagram Story] superbased"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS2026",
-     "reward": "1,000 Snowflakes",
-     "baru": true,
-     "resmi": true,
-     "s": "d158bcd7d8",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Skibidi Tower Defense #announcements (dimasukkan manual)",
-        "waktu": "2026-12-24T18:11:12Z",
-        "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1585721527377330298",
-        "teks": "MERRY CHRISTMAS EVERYONE!\nUSE CODE CHRISTMAS2026 FOR 1,000 SNOWFLAKES!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SORRY",
-     "reward": "2500 gems",
-     "resmi": true,
-     "s": "543af73059",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "200 Gems",
-      "resmi": [
-       {
-        "asal": "Skibidi Tower Defense #update-log (dimasukkan manual)",
-        "waktu": "2025-12-21T18:26:23Z",
-        "url": "https://discord.com/channels/1178626048821313586/1444946783057743903/1452366654410461234",
-        "teks": "also i added a code, SORRY which gives u 2500 gems cause i mistyped coins instead of gems"
-       }
-      ]
-     }
-    },
-    {
-     "code": "FOLLOWSTRAIN",
-     "reward": "500 Snowflakes",
-     "s": "ca2347c3ca",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Snowflakes",
-      "resmi": []
-     }
-    },
-    {
-     "code": "KINGCLOCKMAN",
-     "reward": "750 Snowflakes",
-     "s": "2f285d8137",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "750 Snowflakes",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHRISTMASUPDATE",
-     "reward": "250 Snowflakes",
-     "s": "dbaa1a9c69",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "250 Snowflakes",
-      "resmi": []
-     }
-    },
-    {
-     "code": "2KREACTIONS",
-     "reward": "200 Gems",
-     "s": "49d951ed0a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "200 Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "StrainOnTop",
-     "reward": "150 Gems",
-     "s": "e28d83234d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "150 Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHRISTMASHYPE",
-     "reward": "250 Gems",
-     "s": "0bbbd8d421",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "250 Gems",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "CHRISTMAS2026",
-     "reward": "1,000 Snowflakes",
-     "sejak": "2026-12-24T18:11:12.000Z",
-     "resmi": true,
-     "date": "2026-12-24T18:11:12.000Z"
-    },
-    {
-     "code": "superbased",
-     "reward": "1000 Snowflakes",
-     "sejak": "2026-12-25T05:52:04.000Z",
-     "resmi": true,
-     "date": "2026-12-25T05:52:04.000Z"
-    }
-   ]
-  },
-  "roblox:parkour-fighting-game": {
-   "nama": "Parkour Fighting Game",
-   "slug": "parkour-fighting-game",
-   "pemain": 3330,
-   "jenis": "baru",
-   "sejak": "2026-12-25T12:14:18.671Z",
-   "kode": [
-    {
-     "code": "CHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "s": "65d9527232",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "EVIL",
-     "reward": null,
-     "baru": true,
-     "s": "0ce8466bf1",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "SMALLPATCH",
-     "reward": "Likely rewards: 10 Rolls",
-     "baru": true,
-     "s": "29c56873e7",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 10 Rolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "3KLIKES",
-     "reward": "Likely rewards: 5 Rolls",
-     "baru": true,
-     "s": "ff7374da85",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Rolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "1KLIKES",
-     "reward": "Likely rewards: 5 Rolls",
-     "s": "b754954943",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Rolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "2KLIKES",
-     "reward": "Likely rewards: 5 Rolls",
-     "s": "3525657317",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Rolls",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "CHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-25T11:20:16.013Z",
-     "firstSeenAt": "2026-12-25T12:02:08.362Z",
-     "lemah": true,
-     "date": "2026-12-25T11:20:16.013Z"
-    },
-    {
-     "code": "EVIL",
-     "reward": "",
-     "denSejak": "2026-12-25T11:20:16.013Z",
-     "firstSeenAt": "2026-12-25T12:02:08.362Z",
-     "lemah": true,
-     "date": "2026-12-25T11:20:16.013Z"
-    },
-    {
-     "code": "SMALLPATCH",
-     "reward": "Likely rewards: 10 Rolls",
-     "denSejak": "2026-12-23T20:23:21.370Z",
-     "firstSeenAt": "2026-12-23T21:01:53.981Z",
-     "lemah": true,
-     "date": "2026-12-23T20:23:21.370Z"
-    },
-    {
-     "code": "3KLIKES",
-     "reward": "Likely rewards: 5 Rolls",
-     "denSejak": "2026-12-23T20:23:21.370Z",
-     "firstSeenAt": "2026-12-23T21:01:53.981Z",
-     "lemah": true,
-     "date": "2026-12-23T20:23:21.370Z"
-    }
-   ]
-  },
   "roblox:sailor-piece": {
    "nama": "Sailor Piece",
    "slug": "sailor-piece",
-   "pemain": 2304,
+   "pemain": 2256,
    "jenis": "baru",
    "sejak": "2026-12-25T12:14:18.671Z",
    "kode": [
@@ -290,142 +13,43 @@
      "reward": null,
      "baru": true,
      "s": "f02e827848",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "GEAR5UPDATE",
-     "reward": "Rewards.To use this code, you must be at least level 12,500 in-game",
-     "resmi": true,
-     "s": "adc55171ac",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Rewards.To use this code, you must be at least level 12,500 in-game",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⭐ Join our community server to stay up to date with news, updates, and exclusive reward codes!\n\n⚓ Sailor Piece\nMax Level: 25000\n\nNEW CODES: \nGEAR5UPDATE\nLUFFYUPDATE\nTHANKYOUFORWAITING\n\nDive into an action-packed bandit-beater adventure filled with progression, challenges, and fast-paced combat. Train your character, grow stronger, and take on tougher enemies as you climb toward the max level.\n\n💻 PC Support\n\ud83d…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "LUFFYUPDATE",
-     "reward": "Rewards.To use this code, you must be at least level 12,500 in-game",
-     "resmi": true,
-     "s": "7344d9b9b5",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Rewards.To use this code, you must be at least level 12,500 in-game",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⭐ Join our community server to stay up to date with news, updates, and exclusive reward codes!\n\n⚓ Sailor Piece\nMax Level: 25000\n\nNEW CODES: \nGEAR5UPDATE\nLUFFYUPDATE\nTHANKYOUFORWAITING\n\nDive into an action-packed bandit-beater adventure filled with progression, challenges, and fast-paced combat. Train your character, grow stronger, and take on tougher enemies as you climb toward the max level.\n\n💻 PC Support\n📱 Mobile Sup…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "THANKYOUFORWAITING",
-     "reward": "Rewards.To use this code, you must be at least level 12,500 in-game",
-     "resmi": true,
-     "s": "a8ddef54bb",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Rewards.To use this code, you must be at least level 12,500 in-game",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⭐ Join our community server to stay up to date with news, updates, and exclusive reward codes!\n\n⚓ Sailor Piece\nMax Level: 25000\n\nNEW CODES: \nGEAR5UPDATE\nLUFFYUPDATE\nTHANKYOUFORWAITING\n\nDive into an action-packed bandit-beater adventure filled with progression, challenges, and fast-paced combat. Train your character, grow stronger, and take on tougher enemies as you climb toward the max level.\n\n💻 PC Support\n📱 Mobile Support\n🎮 Console Sup…"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "BIGBUGFIXX",
      "reward": null,
      "s": "11f429d322",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "TRADINGISFIXED",
      "reward": null,
      "s": "6dddf326fb",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "RIMURUUPDATE",
      "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates",
      "s": "d9bd076d21",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "DEMONLORDUPDATE",
      "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.For level 12,500+ only",
      "s": "f3f8e9137d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.For level 12,500+ only",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "PROMISECODEFROMDEVS",
      "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.You must be level 12,500 or above to claim this code",
      "s": "8133931b54",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.You must be level 12,500 or above to claim this code",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "LEGENDARYSUPERSAIYAN",
      "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.You must be level 12,500 or above to claim this code",
      "s": "1a77415658",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, and 8 Cosmetic Crates.You must be level 12,500 or above to claim this code",
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -439,52 +63,175 @@
     }
    ]
   },
-  "roblox:strike-back": {
-   "nama": "Strike Back",
-   "slug": "strike-back",
-   "pemain": 2093,
-   "jenis": "susulan",
-   "sejak": "2026-12-25T12:14:18.671Z",
+  "roblox:grimoires-era-62y4": {
+   "nama": "Grimoires Era",
+   "slug": "grimoires-era-62y4",
+   "pemain": 2081,
+   "jenis": "baru",
+   "sejak": "2026-12-25T12:34:44.996Z",
    "kode": [
     {
-     "code": "STRIKEBACK",
-     "reward": "Skeleton Chest",
-     "s": "464d730fb7",
+     "code": "EsquentaRelease",
+     "reward": null,
+     "baru": true,
+     "s": "7eed0fa57c",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "Skeleton Chest",
+      "resmi": []
+     }
+    },
+    {
+     "code": "NewCaps1516",
+     "reward": null,
+     "baru": true,
+     "s": "4540ecb8b0",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Update01",
+     "reward": null,
+     "baru": true,
+     "s": "dea05cf615",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "FarmTime",
+     "reward": null,
+     "baru": true,
+     "s": "ef3094bc35",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "KrampusForLowLevel",
+     "reward": "Likely rewards: Grimoire Spins",
+     "baru": true,
+     "s": "e3e2374701",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: Grimoire Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Update1.2!",
+     "reward": "3 Stats Reset",
+     "s": "479d9b9e66",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3 Stats Reset",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Update1.1!",
+     "reward": "20 Grimoire Spins",
+     "s": "4d569771c6",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "20 Grimoire Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HotFixUP1",
+     "reward": "10 Grimoire Spins, 10 Race Spins and 10 Lineage Spins",
+     "s": "2c5d2195af",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10 Grimoire Spins, 10 Race Spins and 10 Lineage Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "AntiMagicFix",
+     "reward": "3 Stats Reset",
+     "s": "da8b0545af",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3 Stats Reset",
+      "resmi": []
+     }
+    },
+    {
+     "code": "5KFavs",
+     "reward": "30 Grimoire Spins and 10 Race Spins",
+     "s": "83c22f1249",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "30 Grimoire Spins and 10 Race Spins",
       "resmi": []
      }
     }
-   ]
-  },
-  "roblox:1-shrink-worm-escape": {
-   "nama": "+1 Worm Evolution",
-   "slug": "1-shrink-worm-escape",
-   "pemain": 2047,
-   "jenis": "susulan",
-   "sejak": "2026-12-25T12:14:18.671Z",
-   "kode": [
+   ],
+   "titip": [
     {
-     "code": "WORM",
-     "reward": "+50 Wins",
-     "resmi": true,
-     "s": "47115fa582",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "+50 Wins",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🐛 Walk to SHRINK! 🕳️ Squeeze through holes! 🏆 Escape 15 worlds!\n\n⚡ Every step = +1 Shrink\n🐛 Unlock worms with huge multipliers\n🔄 Rebirth to shrink faster\n😱 One wrong move = back to start!\n\n🎟️ Code: WORM\n👍 Like + join the group for a FREE reward!"
-       }
-      ]
-     }
+     "code": "EsquentaRelease",
+     "reward": "",
+     "denSejak": "2026-12-23T19:57:24.637Z",
+     "firstSeenAt": "2026-12-25T10:03:12.314Z",
+     "lemah": true,
+     "date": "2026-12-23T19:57:24.637Z"
+    },
+    {
+     "code": "NewCaps1516",
+     "reward": "",
+     "denSejak": "2026-12-23T19:57:24.637Z",
+     "firstSeenAt": "2026-12-24T08:01:52.415Z",
+     "lemah": true,
+     "date": "2026-12-23T19:57:24.637Z"
+    },
+    {
+     "code": "Update01",
+     "reward": "",
+     "denSejak": "2026-12-23T19:57:24.637Z",
+     "firstSeenAt": "2026-12-24T21:01:50.809Z",
+     "lemah": true,
+     "date": "2026-12-23T19:57:24.637Z"
+    },
+    {
+     "code": "FarmTime",
+     "reward": "",
+     "denSejak": "2026-12-23T19:57:24.637Z",
+     "firstSeenAt": "2026-12-24T08:01:52.415Z",
+     "lemah": true,
+     "date": "2026-12-23T19:57:24.637Z"
+    },
+    {
+     "code": "KrampusForLowLevel",
+     "reward": "Likely rewards: Grimoire Spins",
+     "denSejak": "2026-12-23T19:57:24.637Z",
+     "firstSeenAt": "2026-12-24T08:01:52.415Z",
+     "lemah": true,
+     "date": "2026-12-23T19:57:24.637Z"
     }
    ]
   }

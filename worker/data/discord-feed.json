@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:01:32.412Z",
+ "updatedAt": "2026-12-25T12:22:19.217Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,7 +22,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585955233865928766",
-  "1582830229150499087": "1585984175721152609",
+  "1582830229150499087": "1585995381643419710",
   "1583047144301006979": "1585989457448796285",
   "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585945270523265164",
@@ -31,7 +31,7 @@
   "1583710403215630387": "1585978036237639750",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585966104671690753",
-  "1584114733475438642": "1585975701675319438",
+  "1584114733475438642": "1585995906719809547",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1585904631068889184",
   "1584636479571886150": "1585957332075028515",
@@ -40,75 +40,6 @@
   "1585708586577952921": "1585981228279136297"
  },
  "pesan": [
-  {
-   "id": "1583710550096093235",
-   "waktu": "2026-12-19T05:00:19.062000+00:00",
-   "jenis": "follow",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999 #twitter-feed",
-   "kandidat": []
-  },
-  {
-   "id": "1583715114912321580",
-   "waktu": "2026-12-19T05:18:27.399000+00:00",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki",
-   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1583680492941877398",
-   "channelAsal": "Infinity Nikki #newsfeed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Dear Stylists, Thank you all for your incredible submissions to the Tales Woven in Time Fan Creation Event! We're excited to announce the First Prize Winning Entries along with the full winners list below. We will contact the winners via the UID provided in the submission forms w"
-  },
-  {
-   "id": "1583721819867979801",
-   "waktu": "2026-12-19T05:45:05.985000+00:00",
-   "game": "zzz",
-   "platform": "mobile",
-   "server": "Zenless Zone Zero Official",
-   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1583696267987656774",
-   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2134136641359090139 Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero The sound of a hundred thousand heartbeats will remember it all for me My dearest love A hundred thousand times I deliberately avoided my gaze Why are we drifting away again"
-  },
-  {
-   "id": "1583725935407140874",
-   "waktu": "2026-12-19T06:01:27.206000+00:00",
-   "game": "hsr",
-   "platform": "mobile",
-   "server": "Honkai: Star Rail Official",
-   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1583681117754757172",
-   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2134121544083271692 \"Traveler from the Film Reel\" Version 4.8 Preview Greetings, Trailblazer! Let's take a look at the new events coming in Version 4.8! Learn more:https://hoyo.link/34DJALM4p #HonkaiStarRail #StarRail ``💖66 🔁9``"
-  },
-  {
-   "id": "1583725935910330382",
-   "waktu": "2026-12-19T06:01:27.326000+00:00",
-   "game": "hsr",
-   "platform": "mobile",
-   "server": "Honkai: Star Rail Official",
-   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1583697415524065300",
-   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2134136643929944499 Planarcadia \"Beauty\" Accumulation (99/100) There's no shortage of beauty in Planarcadia, so it's another day of being the \"eyes\" that discover beauty! — A wispae insisting on building its aesthetic sense daily Learn "
-  },
-  {
-   "id": "1583725948933771264",
-   "waktu": "2026-12-19T06:01:30.431000+00:00",
-   "game": "hsr",
-   "platform": "mobile",
-   "server": "Honkai: Star Rail Official",
-   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1583711304672088105",
-   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2134151743806058575 Version 4.8 \"Nameless Honor\" Update Hello, Trailblazers! During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny."
-  },
   {
    "id": "1583727126555791423",
    "waktu": "2026-12-19T06:06:11.198000+00:00",
@@ -15119,6 +15050,95 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136401616911933839 The Finality of the Day | Video Archive Sharing The Version 3.4 Video Archive wallpapers are now available to download! Feel free to download & use them, Proxies! ▼ More Wallpapers https://hoyo.link/Q5YnMBaGa —Welcome to New"
+  },
+  {
+   "id": "1585991400414257294",
+   "waktu": "2026-12-25T12:02:39.151Z",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1585991161326076106",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273409650333444&set=a.122128992728333444&type=3 ! 🎄 Merry Christmas! ✨ 🎅 Looks like Santa was scrolling through wish list after all! He left a little Kingshot just posted a photo on Facebook! Po",
+   "ai": true,
+   "gambarSejak": "2026-12-25T12:22:19.137Z"
+  },
+  {
+   "id": "1585994721267028081",
+   "waktu": "2026-12-25T12:07:13.666Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992312725446777",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136401574251639178> Wuthering Waves V4.0 Content Submission Event Now Live! Share your experiences and adventures in the new version through ",
+   "ai": true
+  },
+  {
+   "id": "1585995109449867286",
+   "waktu": "2026-12-25T12:07:14.157Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992314785112156",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136409116365226315> Unwrap Your Surprise! 🎁 It's the season of giving, and everyone's gathered for a little gift exchange! From sweet treats",
+   "ai": true
+  },
+  {
+   "id": "1585995111521587294",
+   "waktu": "2026-12-25T12:07:14.445Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992315992940616",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136416681039892728> Notice on the Fix Schedule for the \"Starpaths Intertwined\" Journey Points Calculation Issue Dear Rovers, Following the la",
+   "ai": true
+  },
+  {
+   "id": "1585995381643419710",
+   "waktu": "2026-12-25T12:19:25.353000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585947269780217938",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2136386465844125924 Winner Announcement The event has ended~ Thank you very much for your participation. Congratulations, lucky Trailblazers! Winners need to fill in their information in the Google sheet before 2027/01/01 23:59 (UTC+8)."
+  },
+  {
+   "id": "1585995906719809547",
+   "waktu": "2026-12-25T12:19:20.679Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1576012662171631747/1585995362039107646",
+   "channelAsal": "Deceive #tips-and-guides",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "i want to make a few corrections incase youre in a server with decent players, for tip 3 detective is an active detriment for you if you become an infected, because with the detective perk you can confirm one another by asking the exact time the blood bag was drank, but the infec",
+   "ai": true
   }
  ]
 }
