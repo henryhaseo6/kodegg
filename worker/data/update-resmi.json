@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:11:46.981Z",
+ "updatedAt": "2026-12-25T00:14:05.788Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -436,6 +436,21 @@
    }
   ],
   "adventure-time-rpg": [
+   {
+    "id": "1585809415893116197",
+    "waktu": "2026-12-25T00:00:27.663Z",
+    "url": "https://www.roblox.com/events/6473919305571500699",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "judul": {
+     "id": "Hadiah Christmas dari sekitar Ooo sudah bisa dibuka",
+     "en": "Christmas presents collected around Ooo can now be opened"
+    },
+    "isi": {
+     "id": "Festive presents yang dikumpulkan di Ooo bisa dibuka mulai 25 Desember sampai 30 Desember. Ada 15 presents yang bisa dikumpulkan dan dibuka sebagai hadiah gratis.",
+     "en": "Festive presents collected around Ooo can be opened from 25 December until 30 December. There are 15 presents to collect and open as free gifts."
+    }
+   },
    {
     "id": "1585416948215723685",
     "waktu": "2026-12-23T22:00:56.077Z",
@@ -3766,6 +3781,21 @@
   ],
   "link-start": [
    {
+    "id": "1585808257883873242",
+    "waktu": "2026-12-24T23:55:51.572Z",
+    "url": "https://www.roblox.com/events/3087064344238883411",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Empowered Nicholas muncul di Myujen dengan title Christmas Eve",
+     "en": "Empowered Nicholas arrives in Myujen with a Christmas Eve title"
+    },
+    "isi": {
+     "id": "Nicholas the Renegade muncul pukul 00:00 UTC (25 Desember 08:00 di Manila). Pemain yang ada di game saat itu mendapat title Christmas Eve. Selama 24 jam, monster bertopi Santa menjatuhkan candy canes dua kali lipat.",
+     "en": "Nicholas the Renegade drops in at 00:00 UTC (8 am, 25 December in Manila). Players in the game then get a Christmas Eve title. For 24 hours, monsters in Santa hats drop twice the candy canes."
+    }
+   },
+   {
     "id": "1585794269841680716",
     "waktu": "2026-12-24T23:00:16.563Z",
     "url": "https://www.roblox.com/events/8547512054286779020",
@@ -4269,6 +4299,22 @@
       "Replaces: this perk replaces the mystery christmas gift"
      ]
     }
+   },
+   {
+    "id": "1585809319876738115",
+    "waktu": "2021-12-23T18:48:55.892Z",
+    "url": "https://www.roblox.com/events/923648386473787971",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "New Year Outfit Contest",
+     "en": "New Year Outfit Contest"
+    },
+    "isi": {
+     "id": "Ikutkan outfit musim dingin terbaikmu ke lomba. 2.500 outfit dengan favorit terbanyak di akhir event mendapat Points untuk menukar satu UGC gratis di point store.",
+     "en": "Enter your best winter outfits into the contest. The 2,500 most favourited outfits at the end of the event earn Points to claim a free UGC of their choice from the point store."
+    },
+    "besar": true
    }
   ],
   "my-jail-cell": [
@@ -4887,27 +4933,34 @@
    {
     "id": "1585810063870656644",
     "waktu": "2026-12-25T00:02:18.327Z",
-    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585809880051089459",
+    "url": "https://www.roblox.com/events/3250784192931431069",
     "jenis": "event",
     "sampai": "2027-01-01",
     "judul": {
-     "id": "Christmas tree di Camp",
-     "en": "The Christmas tree at Camp"
+     "id": "Christmas Tree Rush",
+     "en": "Christmas Tree Rush"
     },
     "isi": {
-     "id": "Selama 24 jam pertama, setiap zombie yang dikalahkan pemain mana pun mengisi Christmas tree besar di Camp. Pohonnya turun pada 1 Januari 2027 pukul 00:00 UTC.",
-     "en": "For its first 24 hours, every zombie anyone defeats fills the big Christmas tree at Camp. The tree comes down on 1 January 2027 at 00:00 UTC."
+     "id": "Selama 24 jam pada 25 Desember, setiap zombie yang dikalahkan pemain mana pun mengisi satu Christmas tree raksasa di Camp, dan semua zombie memakai Santa hat.",
+     "en": "For 24 hours on December 25, every zombie defeated by any player fills one giant Christmas tree at Camp, and every zombie wears a Santa hat."
     },
     "rincian": {
      "id": [
+      "Gingerbread: setiap run pada 25 Desember memberi Gingerbread dua kali lipat",
+      "Hadiah pohon: item dan outfit liburan terbuka seiring pohon terisi sampai bintang di puncak",
       "Hadiah: kunjungi Camp selama pohon berdiri dan kamu mendapat semua 20 gift, yaitu crate, egg, boost, dan 7 Christmas-only look",
-      "Kostum: bisa berdandan jadi snowman atau reindeer dari kepala sampai kaki"
+      "Kostum: bisa berdandan jadi snowman atau reindeer dari kepala sampai kaki",
+      "Batas waktu: pohon turun pada 1 Januari 2027 pukul 00:00 UTC"
      ],
      "en": [
-      "Gifts: visit Camp while the tree is up and all 20 gifts are yours: crates, eggs, boosts and 7 Christmas-only looks",
-      "Costumes: dress up as a snowman or a reindeer, from head to toe"
+      "Gingerbread: every run on December 25 pays twice the Gingerbread",
+      "Tree rewards: holiday items and outfits unlock as the tree fills, all the way to the star",
+      "Rewards: visit Camp while the tree stands and you get all 20 gifts: crates, eggs, boosts and 7 Christmas-only looks",
+      "Outfits: dress up as a snowman or reindeer from head to toe",
+      "Deadline: the tree comes down on January 1, 2027 at 00:00 UTC"
      ]
-    }
+    },
+    "besar": true
    },
    {
     "id": "1585583422703800422",
@@ -8740,7 +8793,16 @@
   "1585794310468279004": "bd46a79bb693",
   "1585794320886996319": "660598092b85",
   "1585787653301814926": "d67b392e727f",
-  "1585810063870656644": "976bdfe79f78"
+  "1585810063870656644": "976bdfe79f78",
+  "1585809522596626218": "d751f75cad2f",
+  "1585808209846409469": "e0274b8290ff",
+  "1585809464509111386": "8a4fd4756479",
+  "1585809326977862450": "49f261738692",
+  "1585808257883873242": "19114ce29fd4",
+  "1585809415893116197": "130a733f93ae",
+  "1585809299866286184": "3367a481bcbc",
+  "1585809319876738115": "5129fdd922db",
+  "1585809299866370332": "dbd685a2c946"
  },
  "ditahan": []
 }

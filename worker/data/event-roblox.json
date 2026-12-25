@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T23:06:47.616Z",
+ "updatedAt": "2026-12-25T00:14:05.793Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -80,8 +80,8 @@
    {
     "id": "3742297801818768138",
     "judul": "WORLD 9 EXPANSION + AA",
-    "mulai": "2026-12-25T18:00:18.758Z",
-    "akhir": "2027-01-01T17:55:18.758Z"
+    "mulai": "2027-01-01T18:00:18.758Z",
+    "akhir": "2027-01-08T17:55:18.758Z"
    }
   ],
   "1-gun-forge": [
@@ -186,8 +186,14 @@
    {
     "id": "4311314710145401501",
     "judul": "ADMIN ABUSE + WORLD 18!!",
-    "mulai": "2026-12-25T15:00:10.124Z",
+    "mulai": "2026-12-25T17:00:10.124Z",
     "akhir": "2027-01-09T16:00:10.124Z"
+   },
+   {
+    "id": "620811458680324768",
+    "judul": "ADMIN ABUSE + WORLD 19!!",
+    "mulai": "2027-01-01T15:00:56.958Z",
+    "akhir": "2027-01-15T16:00:56.958Z"
    }
   ],
   "1-solo-hunter-evolution": [
@@ -306,12 +312,6 @@
   ],
   "adventure-time-rpg": [
    {
-    "id": "6473919305571500699",
-    "judul": "Christmas Day",
-    "mulai": "2026-12-25T00:00:27.663Z",
-    "akhir": "2026-12-30T23:55:27.663Z"
-   },
-   {
     "id": "3158943159726244472",
     "judul": "Adventure Time Update 14",
     "mulai": "2026-12-31T00:00:56.077Z",
@@ -343,7 +343,7 @@
   "animal-ragdoll": [
    {
     "id": "1755845248713622185",
-    "judul": "UPDATE",
+    "judul": "Christmas Event",
     "mulai": "2026-12-25T18:00:08.455Z",
     "akhir": "2027-01-02T20:00:08.455Z"
    }
@@ -590,14 +590,6 @@
     "akhir": "2026-12-25T15:35:58.225Z"
    }
   ],
-  "ascendia-online": [
-   {
-    "id": "7194628697496879700",
-    "judul": "XMAS EVENT",
-    "mulai": "2026-12-25T00:00:24.326Z",
-    "akhir": "2026-12-26T16:00:24.326Z"
-   }
-  ],
   "avataria-life": [
    {
     "id": "3071099226627899971",
@@ -752,7 +744,7 @@
    {
     "id": "6611063991842243343",
     "judul": "CHRISTMAS DAY UPDATE",
-    "mulai": "2026-12-25T00:00:12.314Z",
+    "mulai": "2026-12-25T00:30:12.314Z",
     "akhir": "2027-01-01T09:00:12.314Z"
    }
   ],
@@ -1380,12 +1372,6 @@
   ],
   "detective-duck": [
    {
-    "id": "7831688292283318865",
-    "judul": "ADVENT CALENDAR DAY 25",
-    "mulai": "2026-12-24T23:55:40.119Z",
-    "akhir": "2026-12-25T23:55:40.119Z"
-   },
-   {
     "id": "4772421389189775921",
     "judul": "X2 QUACKS FRIDAY",
     "mulai": "2026-12-25T16:00:00.000Z",
@@ -1396,6 +1382,12 @@
     "judul": "[SPACESHIP] WEEKLY CASE",
     "mulai": "2026-12-26T16:00:48.905Z",
     "akhir": "2026-12-27T16:00:48.905Z"
+   },
+   {
+    "id": "3067010857358721804",
+    "judul": "TRADER WEDNESDAY",
+    "mulai": "2026-12-30T16:00:00.000Z",
+    "akhir": "2026-12-31T16:00:00.000Z"
    }
   ],
   "dig-the-desert": [
@@ -1612,14 +1604,6 @@
     "akhir": "2026-12-27T15:00:27.015Z"
    }
   ],
-  "evomon": [
-   {
-    "id": "407421537979859625",
-    "judul": "Weekend Events",
-    "mulai": "2026-12-25T00:00:39.254Z",
-    "akhir": "2026-12-28T00:00:39.254Z"
-   }
-  ],
   "exoria": [
    {
     "id": "196611451696317030",
@@ -1803,9 +1787,21 @@
   "garden-tower-defense": [
    {
     "id": "4895144272340320857",
-    "judul": "Festive Gift Hunt",
+    "judul": "Christmas Gift Hunt",
     "mulai": "2026-12-25T13:00:09.039Z",
     "akhir": "2026-12-31T18:00:09.039Z"
+   },
+   {
+    "id": "3003774128103752337",
+    "judul": "x2 Candy Canes Event",
+    "mulai": "2026-12-26T12:00:18.799Z",
+    "akhir": "2026-12-26T18:00:18.799Z"
+   },
+   {
+    "id": "6323943551975686807",
+    "judul": "New Year's Event",
+    "mulai": "2027-01-01T13:00:18.799Z",
+    "akhir": "2027-01-08T18:00:18.799Z"
    }
   ],
   "get-tall-and-fall": [
@@ -2164,12 +2160,6 @@
   ],
   "link-start": [
    {
-    "id": "3087064344238883411",
-    "judul": "Christmas Eve - 2X DROPS",
-    "mulai": "2026-12-24T23:55:51.572Z",
-    "akhir": "2026-12-26T00:00:51.572Z"
-   },
-   {
     "id": "397099684937728636",
     "judul": "Black Iron Dungeon",
     "mulai": "2027-01-02T23:00:54.083Z",
@@ -2318,14 +2308,6 @@
     "akhir": "2027-01-01T23:00:34.587Z"
    }
   ],
-  "my-avatar": [
-   {
-    "id": "923648386473787971",
-    "judul": "New Year Outfit Contest",
-    "mulai": "2026-12-25T00:00:04.771Z",
-    "akhir": "2027-01-01T00:00:04.771Z"
-   }
-  ],
   "my-dino-life": [
    {
     "id": "7813958786336555644",
@@ -2424,12 +2406,6 @@
   ],
   "off-roading-epic": [
    {
-    "id": "7052190548322550428",
-    "judul": "Winter Update",
-    "mulai": "2026-12-25T01:00:42.117Z",
-    "akhir": "2026-12-31T20:00:42.117Z"
-   },
-   {
     "id": "1258920939733779024",
     "judul": "Future Update",
     "mulai": "2026-12-31T20:00:02.958Z",
@@ -2480,14 +2456,6 @@
     "judul": "Big Update v5.0",
     "mulai": "2027-01-01T14:00:16.401Z",
     "akhir": "2027-01-01T15:00:16.401Z"
-   }
-  ],
-  "parkour-fighting-game": [
-   {
-    "id": "376133686923493972",
-    "judul": "CHRISTMAS CONTENT EVENT",
-    "mulai": "2026-12-25T00:00:53.103Z",
-    "akhir": "2026-12-28T00:00:53.103Z"
    }
   ],
   "pets-universe": [
@@ -2551,12 +2519,6 @@
    }
   ],
   "pixel-zombie-arena": [
-   {
-    "id": "3250784192931431069",
-    "judul": "Christmas Tree Rush",
-    "mulai": "2026-12-25T00:00:00.000Z",
-    "akhir": "2027-01-01T00:00:00.000Z"
-   },
    {
     "id": "5727266511989637773",
     "judul": "Season 4 Wolf Moon",
@@ -3208,7 +3170,7 @@
    {
     "id": "2333949522580996792",
     "judul": "STEEL BLOCK RUN",
-    "mulai": "2026-12-25T00:05:40.517Z",
+    "mulai": "2026-12-25T01:05:40.517Z",
     "akhir": "2027-01-01T01:05:40.517Z"
    }
   ],
@@ -3298,14 +3260,6 @@
     "judul": "Season 3!",
     "mulai": "2026-12-25T03:00:25.119Z",
     "akhir": "2027-01-07T00:00:25.119Z"
-   }
-  ],
-  "supes": [
-   {
-    "id": "1737751113649750610",
-    "judul": "2 NEW POWERS + MORE",
-    "mulai": "2026-12-24T23:30:20.454Z",
-    "akhir": "2026-12-27T22:15:20.454Z"
    }
   ],
   "survive-a-million-monkeys": [
@@ -3468,14 +3422,6 @@
     "judul": "The Christmas Incident",
     "mulai": "2026-12-25T17:00:18.842Z",
     "akhir": "2027-01-01T17:00:18.842Z"
-   }
-  ],
-  "trade-squishy-dumplings": [
-   {
-    "id": "426289652312441517",
-    "judul": "Christmas Concert",
-    "mulai": "2026-12-25T00:00:06.464Z",
-    "akhir": "2026-12-26T00:00:06.464Z"
    }
   ],
   "trading-tycoon": [

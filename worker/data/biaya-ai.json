@@ -73,7 +73,13 @@
   "2026-12-25": {
    "discord-cepat:saring": 0.000169,
    "discord-cepat:entri": 0.04511,
-   "discord-cepat:periksa": 0.006858
+   "discord-cepat:periksa": 0.006858,
+   "update-codes:deskripsi": 0.000756,
+   "update-codes:entri": 0.063598,
+   "update-codes:ringkasan": 0.031084,
+   "update-codes:periksa": 0.0228,
+   "update-codes:catatan": 0.001815,
+   "update-codes:saring": 0.001291
   }
  }
 }
