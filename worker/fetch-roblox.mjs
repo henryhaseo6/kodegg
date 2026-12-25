@@ -33,6 +33,7 @@ import { scoutRoCodes } from "./src/rocodes-scout.mjs";
 import { sapuIdentitas, petaUid, petaPlace, sambungUlang } from "./src/uid-map.mjs";
 import { deteksiMiss, auditBadgeBaru } from "./src/miss-detector.mjs";
 import { vonisMati, vonisHidup } from "./src/uji-vonis.mjs";
+import { kodeDicabut } from "./src/kode-dicabut.mjs";
 import { bacaSeksi, catatSeksi, susunUlang, simpanSeksi, bawaanSumber } from "./src/seksi-sumber.mjs";
 import { catatDeskripsi, laporanDeskripsi } from "./src/desc-probe.mjs";
 import { bacaTerkini, DIR_DESKRIPSI, simpanDeskripsi } from "./src/deskripsi-db.mjs";
@@ -1747,6 +1748,7 @@ async function main() {
     // Kode yang lenyap dari halaman sumber tanpa vonis expired ditahan 7 hari
     // dengan CEK DULU sebelum diarsip "hilang" — lihat archive.mjs.
     tenggangHilangMs: Number(process.env.TENGGANG_HILANG_HARI || 7) * 864e5,
+    dicabut: kodeDicabut(kodeAi),
   });
   const mergedGames = { ...(prev.games ?? {}), ...games };
   // PURGE game DUPLIKAT yg nyangkut di prev.games (universeId sama, slug beda
