@@ -1038,6 +1038,34 @@
    "pada": "2026-12-25T06:12:12.137Z",
    "sebab": "ditulis",
    "diputus": "2026-12-25T06:34:30.842Z"
+  },
+  {
+   "id": "963c5bcb00",
+   "kunci": [
+    "baris",
+    "Mythic weapons, Christmas weapons and the Forge",
+    "Ice Scythe (Unique Limited)"
+   ],
+   "bagian": "Mythic weapons, Christmas weapons and the Forge",
+   "nama": "Ice Scythe (Unique Limited)",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Patahkan 6 seal-nya untuk membangkitkan kekuatan penuhnya. Pada 25 Desember developer berjanji menaikkan peluang drop-nya.",
+    "en": "Break its 6 seals to wake its full power. On 25 December the developer promised to raise its drop rate."
+   },
+   "kutipan": "Ice Scythe drop from the Ice King: 0.1% ➜ 1%",
+   "alasan": "Janji menaikkan peluang drop sudah terlaksana, dari 0,1% jadi 1%.",
+   "baru": {
+    "id": "Patahkan 6 seal-nya untuk membangkitkan kekuatan penuhnya. Peluang drop dari Ice King naik dari 0,1% ke 1%.",
+    "en": "Break its 6 seals to wake its full power. Its drop chance from the Ice King rose from 0.1% to 1%."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585928958577352776",
+   "waktu": "2026-12-25T07:40:47.362Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585925261306757212",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-25T08:07:02.749Z"
   }
  ],
  "dibaca": {
@@ -1472,6 +1500,11 @@
   "1585923464827768893": "ba0c74f7c425",
   "1585923661230243864": "2fead5976fd3",
   "1585923044432551997": "b4ea10d52336",
-  "1585918763344072735": "6c2b08ebfa1b"
+  "1585918763344072735": "6c2b08ebfa1b",
+  "1585928848044851323": "2612992c95f8",
+  "1585929010679128109": "022676813754",
+  "1585928879783018578": "4ffdbc4bbb87",
+  "1585928908694622291": "1c09328b77b1",
+  "1585928958577352776": "f19f0d8b2054"
  }
 }

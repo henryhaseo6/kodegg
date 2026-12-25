@@ -1,9 +1,24 @@
 {
- "updatedAt": "2026-12-25T07:42:22.244Z",
+ "updatedAt": "2026-12-25T08:06:53.392Z",
  "v": 1,
  "versi": 5,
  "update": {
   "1-anime-destroy-planet": [
+   {
+    "id": "1585930238444469506",
+    "waktu": "2026-12-25T08:00:34.004Z",
+    "url": "https://www.roblox.com/events/2933144781953565455",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Christmas Admin Abuse 2 digelar pada Hari Natal",
+     "en": "Christmas Admin Abuse 2 takes place on Christmas Day"
+    },
+    "isi": {
+     "id": "Selama satu jam, SANTA terbang di atas map dan menurunkan hujan hadiah yang bisa diambil pemain. LIVING PLANET juga akan bangun lagi.",
+     "en": "For one hour, SANTA flies over the map and makes it rain gifts that players can grab. The LIVING PLANET will also wake up again."
+    }
+   },
    {
     "id": "1585718880729860618",
     "waktu": "2026-12-24T18:00:42.398Z",
@@ -1234,21 +1249,6 @@
      "id": "Ketuk ikon kompas untuk teleport ke North Pole dan ambil buah gratis yang dibagikan tiap jam.",
      "en": "Tap the compass indicator to teleport to the North Pole and grab the free fruit given out every hour."
     }
-   },
-   {
-    "id": "1585666591184392294",
-    "waktu": "2026-12-24T14:31:37.490Z",
-    "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585666263571759176",
-    "jenis": "update",
-    "judul": {
-     "id": "VENOM UPDATE",
-     "en": "VENOM UPDATE"
-    },
-    "isi": {
-     "id": "VENOM UPDATE sudah rilis di Blox Fruits.",
-     "en": "The VENOM UPDATE has been released in Blox Fruits."
-    },
-    "besar": true
    }
   ],
   "bloxng": [
@@ -1958,6 +1958,21 @@
    }
   ],
   "creatures-of-sonaria": [
+   {
+    "id": "1585930322313583008",
+    "waktu": "2026-12-25T08:00:54.000Z",
+    "url": "https://www.roblox.com/events/5572318619653374572",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Mega Aurora berlangsung sepanjang hari pada 25 Desember",
+     "en": "Mega Aurora runs all day on 25 December"
+    },
+    "isi": {
+     "id": "Peluang Aurora Mutation lebih tinggi daripada aurora biasa, dan drop mata uang Candy Cane dari semua sumber ditingkatkan.",
+     "en": "Aurora Mutation chances are higher than during the regular aurora, and Candy Cane currency drops are boosted from every source."
+    }
+   },
    {
     "id": "1585767881114503423",
     "waktu": "2026-12-24T21:15:25.000Z",
@@ -6308,6 +6323,42 @@
   ],
   "shinobi-origins": [
    {
+    "id": "1585928958577352776",
+    "waktu": "2026-12-25T07:40:47.362Z",
+    "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585925261306757212",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Patch",
+     "en": "Christmas Patch"
+    },
+    "isi": {
+     "id": "Drop Candy Canes dan Ice Scythe dinaikkan, boss Natal di-nerf, dan UI lama bisa dinyalakan lagi lewat pengaturan.",
+     "en": "Candy Canes and Ice Scythe drops go up, the Christmas bosses are nerfed, and the old UI can be turned on again in the settings."
+    },
+    "rincian": {
+     "id": [
+      "Candy Canes: Santa drop 1.000 sampai 2.000, Ice King drop 1.000 sampai 5.000, musuh lain 5 sampai 30 (sebelumnya 5 sampai 15, peluang 50%)",
+      "Ice Scythe: drop dari Ice King naik dari 0.1% ke 1%, dan weapon bonus dari +150% ke +200% (di 150 Weapon point)",
+      "Buff: Curse Connection (Immortal) pada boss jadi 6% dari current health, maksimal 2.750 (sebelumnya 3% dari max health, maksimal 400)",
+      "Combo: musuh dan boss tidak lagi bisa membalas di tengah basic combo",
+      "Health boss: Santa dari 50.000 ke 10.000 dan Ice King dari 70.000 ke 20.000, tetap naik kalau lebih banyak pemain bertarung",
+      "Nerf boss: skill dipakai jauh lebih jarang, Ice King, Santa, dan Raza membuat hand sign sebelum skill dan bisa dibatalkan dengan stunning attack, dan Ice King serta Santa kehilangan hyperarmor tanpa batas",
+      "Raid Kuromu dan Glacier Kuromu: pukulannya lebih lemah dan hampir tidak heal. Weapon bonus kini hanya setengah terhadap pemain",
+      "Perbaikan bug: Winter Fangs (Snow), Mastery misi level 200 sampai 275, dan target misi di Sand Village"
+     ],
+     "en": [
+      "Candy Canes: Santa drops 1,000 to 2,000, Ice King drops 1,000 to 5,000, other enemies 5 to 30 (was 5 to 15, 50% chance)",
+      "Ice Scythe: the drop from the Ice King goes from 0.1% to 1%, and the weapon bonus from +150% to +200% (at 150 Weapon points)",
+      "Buffs: Curse Connection (Immortal) on bosses is now 6% of current health, up to 2,750 (was 3% of max health, up to 400)",
+      "Combat: enemies and bosses can no longer hit back in the middle of your basic combo",
+      "Boss health: Santa goes from 50,000 to 10,000 and Ice King from 70,000 to 20,000, and both still grow with more players fighting",
+      "Boss nerfs: skills are used much less often, Ice King, Santa and Raza make hand signs before a skill that a stunning attack can cancel, and Ice King and Santa lost their endless hyperarmor",
+      "Kuromu and Glacier Kuromu raid: they hit less hard and barely heal. Weapon bonuses now count only half against players",
+      "Bug fixes: Winter Fangs (Snow), Mastery from level 200 to 275 missions, and mission targets in the Sand Village"
+     ]
+    }
+   },
+   {
     "id": "1585794310468279004",
     "waktu": "2026-12-24T23:00:26.249Z",
     "url": "https://www.roblox.com/events/6916661355481269008",
@@ -8702,7 +8753,6 @@
   "1583877846421007257": "46c59ac4a357",
   "1583650140504352570": "4afa1c7d828f",
   "1582902847060709906": "003fe7786fae",
-  "1582668605030692806": "34357600e763",
   "1583455143742913410": "92e3663e11ac",
   "1583680492602128641": "3fa12e828932",
   "1583514272628040219": "5f3153369dfd",
@@ -9613,7 +9663,15 @@
   "1585923464827768893": "ba0c74f7c425",
   "1585923044432551997": "b4ea10d52336",
   "1585923661230243864": "2fead5976fd3",
-  "1585923427984744490": "4cd445bbd5ff"
+  "1585923427984744490": "4cd445bbd5ff",
+  "1585930322313583008": "b1a2b98c4d7a",
+  "1585930238444469506": "6b5293e3d12a",
+  "1585929125326098487": "a98e97bb850c",
+  "1585928848044851323": "2612992c95f8",
+  "1585928958577352776": "f19f0d8b2054",
+  "1585928908694622291": "1c09328b77b1",
+  "1585929010679128109": "022676813754",
+  "1585928879783018578": "4ffdbc4bbb87"
  },
  "ditahan": []
 }
