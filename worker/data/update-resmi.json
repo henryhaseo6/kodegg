@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:52:12.338Z",
+ "updatedAt": "2026-12-25T05:06:57.827Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1190,6 +1190,21 @@
    }
   ],
   "bloxfruits": [
+   {
+    "id": "1585884936786483665",
+    "waktu": "2026-12-25T05:00:33.247Z",
+    "url": "https://www.roblox.com/events/6317664776765964908",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Buah gratis tiap jam saat Natal",
+     "en": "Free Fruit Every Hour at Christmas"
+    },
+    "isi": {
+     "id": "Ketuk ikon kompas untuk teleport ke North Pole dan ambil buah gratis yang dibagikan tiap jam.",
+     "en": "Tap the compass indicator to teleport to the North Pole and grab the free fruit given out every hour."
+    }
+   },
    {
     "id": "1585666591184392294",
     "waktu": "2026-12-24T14:31:37.490Z",
@@ -4962,6 +4977,23 @@
     }
    }
   ],
+  "oaklands": [
+   {
+    "id": "1585884883811583005",
+    "waktu": "2026-12-25T05:00:20.617Z",
+    "url": "https://www.roblox.com/events/5624401516097045090",
+    "jenis": "event",
+    "sampai": "2027-01-11",
+    "judul": {
+     "id": "Christmas gifts 2026 sudah bisa dibuka",
+     "en": "2026 Christmas gifts can now be opened"
+    },
+    "isi": {
+     "id": "Pemain Oaklands kini dapat membuka Christmas gifts 2026 mereka.",
+     "en": "Oaklands players are now able to open their 2026 Christmas gifts."
+    }
+   }
+  ],
   "ocean-life": [
    {
     "id": "1584963728179836156",
@@ -6860,6 +6892,38 @@
    }
   ],
   "supes": [
+   {
+    "id": "1585883627965653023",
+    "waktu": "2026-12-25T04:50:59.923Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585882532090613831",
+    "jenis": "update",
+    "judul": {
+     "id": "Bombsights dan Stormfront disesuaikan",
+     "en": "Bombsights and Stormfront adjusted"
+    },
+    "isi": {
+     "id": "Grab dan dive slam bombsights tidak lagi terlalu bergantung pada max hp, dan full combo burst stormfronts di-nerf sedikit. Perubahan ini hanya berlaku di server baru untuk sekarang.",
+     "en": "Bombsights grab and dive slam now rely less on max hp scaling, and the stormfronts full combo burst was nerfed a bit. For now the changes only apply to new servers."
+    },
+    "rincian": {
+     "id": [
+      "Bombsights: grab dan dive slam kini lebih sedikit bergantung pada max hp scaling, jadi pemain dengan hp rendah lebih jarang kena one shot dan damage ke supe yang tanky tetap bagus",
+      "Bombsights: damage saat menabrak plane, helicopter, dan sejenisnya diperkuat",
+      "Stormfronts: full combo burst di-nerf sedikit lewat beam extras, slams, hold time, dan stormquake tidak lagi sepenuhnya mengabaikan supe resistance",
+      "Perbaikan: dive bombsights yang 0 damage saat terhalang small prop, car, atau breakable wall, dan terbang menembus seseorang kini mengenainya. Satu masalah damage stormfronts ke supe juga diperbaiki",
+      "Tutorial: sedikit diperbaiki",
+      "Server: perubahan hanya di server baru untuk sekarang"
+     ],
+     "en": [
+      "Bombsights: grab and dive slam damage relies less on max hp scaling, so low hp players get one shot less often and damage to tanky supes stays good",
+      "Bombsights: damage on ramming into planes, helicopters and similar is buffed",
+      "Stormfronts: the full combo burst was nerfed a bit through beam extras, slams, hold time, and stormquake no longer completely ignores supe resistance",
+      "Fixes: bombsights dive doing 0 damage when blocked by small props, cars or breakable walls, and flying straight through someone now hits them. An issue with stormfronts damaging supes was also fixed",
+      "Tutorial: improved a bit",
+      "Servers: changes are on new servers only for now"
+     ]
+    }
+   },
    {
     "id": "1585855493404885093",
     "waktu": "2026-12-25T03:03:33.398Z",
@@ -9379,7 +9443,12 @@
   "1585877100177653901": "3b18ad8caae0",
   "1585876579622584453": "a3e2f853d22f",
   "1585873498944663047": "03261e393fac",
-  "1585881795948322913": "0178a80e5af2"
+  "1585881795948322913": "0178a80e5af2",
+  "1585884992843017357": "c7a21d1de536",
+  "1585884883811583005": "89ab052186c0",
+  "1585884936786483665": "0552d40f4c3e",
+  "1585883627965653023": "96ea540bda93",
+  "1585883656269078623": "db9a5aaed28a"
  },
  "ditahan": []
 }

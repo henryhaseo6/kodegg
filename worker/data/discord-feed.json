@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:52:47.096Z",
+ "updatedAt": "2026-12-25T05:01:21.461Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,7 +31,7 @@
   "1583710403215630387": "1585860220490350635",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585820773468217499",
-  "1584114733475438642": "1585877100177653901",
+  "1584114733475438642": "1585883656269078623",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1585857790176534529",
   "1584636479571886150": "1585866538316202082",
@@ -40,32 +40,6 @@
   "1585708586577952921": "1585733052099723357"
  },
  "pesan": [
-  {
-   "id": "1583340360309018687",
-   "waktu": "2026-12-18T04:29:18.939000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1211121799870419055/1583318055230906470",
-   "channelAsal": "Wuthering Waves Official #kr-공식유튜브",
-   "kode": [],
-   "bahasa": "ko",
-   "kandidat": [],
-   "cuplikan": "안녕하세요, 방랑자 여러분! 명조:워더링 웨이브에서 방금 새로운 영상을 올렸어요! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=nzz8byxf1fk 공명자 전투 모션 | 안나 ｢욕망은 내게 굴복해.｣ CV: 안나——이슬 ✅ 다운로드하기: https://wutheringwaves.onelink.me/jkoc/kr ✅『명조:워더링 웨이브』 공식 커뮤니티 ▶네이버 라운지 https://game.naver.com/lounge/Wu"
-  },
-  {
-   "id": "1583340368093519905",
-   "waktu": "2026-12-18T04:29:20.795000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1197145162141409310/1583322618268749886",
-   "channelAsal": "Wuthering Waves Official #kr-공식트위터",
-   "kode": [],
-   "bahasa": "ko",
-   "kandidat": [],
-   "cuplikan": "안녕하세요, 방랑자 여러분! **WW_KR_Official** 이 방금 새로운 트윗을 올렸어요! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_KR_Official/status/2133759162760798551> 공명자 전투 모션 | 안나 ｢욕망은 내게 굴복해.｣ #명조 #명조워더링웨이브 #신연방 #명조연간대형스토리 #명조4ꓸ0 #안나 https://t.co/lOEOhPkefc"
-  },
   {
    "id": "1583340372577357938",
    "waktu": "2026-12-18T04:29:21.864000+00:00",
@@ -14899,6 +14873,36 @@
      "ЗDAISTUAMEUEn"
     ]
    }
+  },
+  {
+   "id": "1585883627965653023",
+   "waktu": "2026-12-25T04:50:59.923Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585882532090613831",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- reworked bombsights grab and dive slam damage so it relies less on max hp scaling (less one shots on low hp players and still does gud damage to tanky supes overall) - fixed bombsights dive doing 0 damage when small props, cars or breakable walls were in the way and flying stra",
+   "ai": true
+  },
+  {
+   "id": "1585883656269078623",
+   "waktu": "2026-12-25T04:51:07.145Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585882562382004235",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "new servers only for now",
+   "ai": true
   }
  ]
 }
