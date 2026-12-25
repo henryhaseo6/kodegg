@@ -1245,6 +1245,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "build-your-own-idol-group", nama: "Build Your Own Idol Group", event: "6877297021496197731", waktu: "2026-12-25T04:15:06Z", teks: "Use Codes: 'holiday' & '2027' for Coins & Gems!", kode: [{ code: "holiday", reward: "Coins & Gems" }, { code: "2027", reward: "Coins & Gems" }] },
     // 750K mirip target like, tapi developer menulisnya sebagai kode di event ini dan di deskripsi gamenya. Dua kode lainnya dibaca bot dari deskripsi.
     { game: "arrow-a-dragon", nama: "Arrow a Dragon", event: "9182125698584806036", waktu: "2026-12-23T19:27:59Z", teks: "Codes: UPDATE, XMAS, 750K", kode: [{ code: "750K" }] },
+    // Dicocokkan dengan teks utuh event-nya 25 Des 2026. $6,000 Skybux itu jumlah untuk kedua kode; bagian tiap kode tak disebut.
+    { game: "cabin-crew-simulator", nama: "Cabin Crew Simulator", event: "8622120427522753121", waktu: "2026-12-24T20:30:13Z", teks: 'Use codes "skytrain" and "sleigh" for a total of $6,000 Skybux!', kode: [{ code: "skytrain", reward: "a total of $6,000 Skybux (skytrain + sleigh)" }, { code: "sleigh", reward: "a total of $6,000 Skybux (skytrain + sleigh)" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
