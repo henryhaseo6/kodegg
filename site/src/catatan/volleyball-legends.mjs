@@ -18,7 +18,7 @@ export default {
       en: "Win rates for every style, the Christmas schedule, when each style was last back, pity, Masteries and controls.",
     },
   },
-  diperbarui: "2026-12-25T16:38:00Z",
+  diperbarui: "2026-12-25T17:30:00Z",
   ringkas: {
     id: "Volleyball Legends adalah game voli di Roblox dari Volleyball Game Group. Kamu memutar spin untuk mendapat style dan ability, lalu bertanding biasa atau di Ranked. Gamenya rilis Januari 2025 dengan nama Haikyuu Legends, dan sudah dikunjungi 4,3 miliar kali. Kodenya memberi lucky spin, dan baru bisa dipakai mulai level 15.",
     en: "Volleyball Legends is a volleyball game on Roblox by Volleyball Game Group. You use spins to get styles and abilities, then play casual matches or Ranked. It launched in January 2025 as Haikyuu Legends and has passed 4.3 billion visits. Its codes give lucky spins, and you need level 15 to use them.",
@@ -58,7 +58,7 @@ export default {
         { nama: "TIMESKIP KYAMO & TIMESKIP HINTO", id: "Sampai 23 Desember, 23.30 WIB.", en: "Until 23 December, 16:30 UTC." },
         { nama: "KAZANA", id: "23 sampai 25 Desember, 23.30 WIB. Cuma 48 jam.", en: "23 to 25 December, 16:30 UTC. For 48 hours only." },
         { nama: "AKARI & JINKO", id: "25 sampai 26 Desember, 23.30 WIB. Cuma 24 jam.", en: "25 to 26 December, 16:30 UTC. For 24 hours only." },
-        { nama: { id: "Hadiah Santa", en: "Santa's gifts" }, id: "Ada peluang kecil Santa atau Elves menjatuhkan hadiah di akhir tiap pertandingan Ranked. Santa bisa memberi sampai 100 Lucky Style Spins.", en: "There is a small chance that Santa or Elves drop gifts at the end of each Ranked match. Santa can give up to 100 Lucky Style Spins." },
+        { nama: { id: "Hadiah Santa", en: "Santa's gifts" }, id: "Sampai 1 Januari, 12.00 WIB. Ada peluang kecil Santa atau Elves datang di akhir pertandingan Ranked atau Ice Fishing, dan semua pemain di pertandingan itu mendapat hadiah. Santa memberi 100 Lucky Style Spins plus kenang-kenangan, dan Elves sampai 5 Lucky Style Spins.", en: "Until 1 January, 05:00 UTC. There is a small chance that Santa or the Elves turn up at the end of a Ranked or Ice Fishing match, with gifts for every player in it. Santa gives 100 Lucky Style Spins plus a keepsake, and the Elves up to 5 Lucky Style Spins." },
         { nama: "Update 102", id: "26 Desember, 23.30 WIB. Isinya belum diumumkan.", en: "26 December, 16:30 UTC. Its contents have not been announced." },
         { nama: { id: "Hadiah harian", en: "Daily gifts" }, id: "Satu hadiah gratis dan satu hadiah quest tiap hari, 25 sampai 31 Desember.", en: "One free gift and one quest gift every day, 25 to 31 December." },
         { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "Ganti tiap hari pada 26, 27, 28, 29, dan 30 Desember, pukul 23.30 WIB.", en: "A new one on 26, 27, 28, 29 and 30 December, at 16:30 UTC." },
