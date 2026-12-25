@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T06:41:52.016Z",
+ "updatedAt": "2026-12-25T07:06:51.785Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6507,6 +6507,36 @@
     }
    }
   ],
+  "sneak-out-with-friends": [
+   {
+    "id": "1585009136599643056",
+    "waktu": "2026-12-22T19:00:26.211Z",
+    "url": "https://www.roblox.com/events/9011275476620149310",
+    "jenis": "update",
+    "judul": {
+     "id": "Big Update: level baru dan rework gameplay",
+     "en": "Big Update: new levels and gameplay rework"
+    },
+    "isi": {
+     "id": "Pemain mendapat level baru, dan gameplay juga mengalami rework.",
+     "en": "Players get new levels, and the gameplay has also been reworked."
+    }
+   },
+   {
+    "id": "1583921980078695973",
+    "waktu": "2026-12-19T19:00:27.898Z",
+    "url": "https://www.roblox.com/events/2437678441145959033",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: level dan dekorasi baru",
+     "en": "Christmas Update: new levels and decorations"
+    },
+    "isi": {
+     "id": "Update bertema Natal ini menambahkan level serta dekorasi baru ke dalam game.",
+     "en": "This Christmas-themed update adds fresh levels and decorations to the game."
+    }
+   }
+  ],
   "snipe-for-animals": [
    {
     "id": "1585310583366877235",
@@ -9557,7 +9587,13 @@
   "1585905811534905367": "64ee28964bc8",
   "1585908284236501120": "df8c398f75ca",
   "1585908349378105489": "6c2b08ebfa1b",
-  "1585908407595044875": "ca56c54417ef"
+  "1585908407595044875": "ca56c54417ef",
+  "1585009136599643056": "b14e210e1be2",
+  "1583921980078695973": "3be5d0e31b51",
+  "1585915044300988627": "41b3d3486017",
+  "1585914854466654249": "f69f636004e1",
+  "1585914889548075053": "78d61333fce4",
+  "1585914921017679983": "59b5c14f0610"
  },
  "ditahan": []
 }

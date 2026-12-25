@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T06:11:50.461Z",
+ "updatedAt": "2026-12-25T07:06:51.789Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -16,6 +16,12 @@
     "judul": "CHRISTMAS",
     "mulai": "2026-12-25T15:00:00.035Z",
     "akhir": "2026-12-26T17:00:00.035Z"
+   },
+   {
+    "id": "3001381853583245905",
+    "judul": "CHRISTMAS UPD",
+    "mulai": "2026-12-25T22:00:00.035Z",
+    "akhir": "2026-12-27T12:00:00.035Z"
    }
   ],
   "1-anime-speed": [
