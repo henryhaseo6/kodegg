@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:06:59.922Z",
+ "updatedAt": "2026-12-25T13:11:49.100Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7638,6 +7638,20 @@
   ],
   "throw-an-egg-into-space": [
    {
+    "id": "1586008111657918557",
+    "waktu": "2026-12-25T13:09:38.317Z",
+    "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1586008018930241587",
+    "jenis": "event",
+    "judul": {
+     "id": "LIVE EVENT + 2 ADMIN ABUSES",
+     "en": "LIVE EVENT + 2 ADMIN ABUSES"
+    },
+    "isi": {
+     "id": "Event dimulai 25 Desember 2026 pukul 14:00 UTC, dengan dua admin abuse. Ada sesuatu yang terjadi pada golden egg, dan semua yang bertahan sampai akhir mendapat gift.",
+     "en": "The event starts on 25 December 2026 at 14:00 UTC, with 2 admin abuses. Something is going on with the golden egg, and everyone who stays until the end gets a gift."
+    }
+   },
+   {
     "id": "1585642655856205946",
     "waktu": "2026-12-24T12:57:34.665Z",
     "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1585656446597734613",
@@ -8278,6 +8292,30 @@
    }
   ],
   "volleyballlegends": [
+   {
+    "id": "1586008271637184543",
+    "waktu": "2026-12-25T13:05:14.702Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586006913248788530",
+    "jenis": "event",
+    "judul": {
+     "id": "MERRY CHRISTMAS Gift",
+     "en": "MERRY CHRISTMAS Gift"
+    },
+    "isi": {
+     "id": "Ada hadiah Natal di dalam game berupa 5 FREE LUCKY STYLE SPINS yang bisa diklaim saat login.",
+     "en": "A Christmas gift is waiting in-game: 5 FREE LUCKY STYLE SPINS, claimable when you log in."
+    },
+    "rincian": {
+     "id": [
+      "Hadiah: 5 FREE LUCKY STYLE SPINS, klaim setelah login",
+      "Bonus: main selama 60 menit (AFK termasuk) memberi 15 Lucky Style Spin tambahan"
+     ],
+     "en": [
+      "Gift: 5 FREE LUCKY STYLE SPINS, claim them after logging in",
+      "Bonus: play for 60 mins (AFK included) to get 15 more Lucky Style Spins"
+     ]
+    }
+   },
    {
     "id": "1585333721148481049",
     "waktu": "2026-12-23T16:30:13.198Z",
@@ -9997,7 +10035,11 @@
   "1586005623463081165": "2283dac72cfe",
   "1586005768686363676": "7f1ea1e8c695",
   "1586005781042886941": "96b90cec0aa7",
-  "1586004084375425226": "311f883457de"
+  "1586004084375425226": "311f883457de",
+  "1586008340566249583": "80a132584011",
+  "1586008111657918557": "2c724050b7a0",
+  "1586008271637184543": "2e243c2c7c57",
+  "1586008230063116309": "a26f2939ca8e"
  },
  "ditahan": []
 }
