@@ -1004,7 +1004,8 @@ test("SUPES: sembilan kode resmi, yang lewat seminggu diragukan, gambarnya ada, 
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const c = catatanGame("supes"), manual = pesanManual().filter((p) => p.game === "supes"), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
   assert.equal(resmi.length, 9);
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  // BOMBSITE dan XMAS (24 Des) dibaca bot langsung dari #updates, jadi tak ada di daftar manual.
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "BOMBSITE", "XMAS"].sort());
   const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T09:00:00Z"), manual }).aktif.get("supes");
   assert.deepEqual(aktif.filter((k) => !k.cekKuota).map((k) => k.code).sort(), ["2500LIKES", "7000LIKES", "CHRISTMAS", "ROKA"]);
   for (const u of [...c.update, ...c.mendatang]) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
