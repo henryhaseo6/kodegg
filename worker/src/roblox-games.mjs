@@ -178,6 +178,11 @@ export const ROBLOX_HOWTO_PIN = {
 // kalimat penghubungnya saja; nama akun/developer TIDAK diterjemahkan.
 // Keyed by game id.
 export const ROBLOX_REDEEM_NOTE = {
+  // Angka 5 dari Roblox Den; developer menulis "a certain amount of wins in-game" (#announcements, 2 Mar 2025).
+  "skibidi-tower-defense": {
+    en: "You need at least 5 wins before you can redeem codes.",
+    id: "Kamu harus menang minimal 5 kali dulu sebelum bisa menukar kode.",
+  },
   // #common-questions (8 Des 2026) dan papan kode #codes (25 Des 2026) di Discord resminya.
   "survive-dr-doom": {
     en: "Press CODES in the lobby and type a code in. Some codes need you to be in our Roblox group. Update codes work after 10 minutes of play.",
