@@ -5421,3 +5421,23 @@ Kode:
 - BARU · **CHRISTMAS26** — hadiah: $150,000 in-game cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode CHRISTMAS26 diambil dari kalimat ajakan 'use code'. Hadiah dipotong dari '$150,000 in-game cash' dan tanda seru penutup kalimat tidak disalin.
 
+## 2026-12-25 07:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CHRISTMAS** · +1 Avengers Evolution — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LUCKY** · pull-a-seed — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Avengers Evolution · 1272 pemain · [deskripsi](https://www.roblox.com/games/110268718861848/)
+Versi 2026-12-25 07:02 UTC · berubah +1/−1 baris
+  + `🎁 USE CODE 'CHRISTMAS' IN THE STORE FOR A FREE GODLY REWARD!`
+  − `🎁 USE CODE '8000LIKES' IN THE STORE FOR A FREE GODLY REWARD!`
+Kode:
+- BARU · **CHRISTMAS** — hadiah: A FREE GODLY REWARD — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### pull-a-seed · 0 pemain
+Versi 2026-12-25 07:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **LUCKY** — hadiah: LUCKY SEED — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: NEXT CODE AT 1K LIKES adalah target like, bukan kode.
+
