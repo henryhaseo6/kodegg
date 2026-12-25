@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T06:11:51.658Z",
+ "updatedAt": "2026-12-25T06:11:50.456Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -499,6 +499,21 @@
    }
   ],
   "anime-champions-x": [
+   {
+    "id": "1585897380249630065",
+    "waktu": "2026-12-25T05:50:00.000Z",
+    "url": "https://www.roblox.com/events/4208903805609312906",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "King Yeti menyerang Champion City tiap jam di Christmas Day",
+     "en": "King Yeti attacks Champion City every hour on Christmas Day"
+    },
+    "isi": {
+     "id": "Kalahkan bersama seluruh server untuk peluang 1 in 400 mendapat Champion Token tiap menang, serta peluang mendapat mount eksklusif Blizzard.",
+     "en": "Beat him with your whole server for a 1 in 400 chance at a Champion Token each win, plus a chance at the exclusive Blizzard mount."
+    }
+   },
    {
     "id": "1585673404416480215",
     "waktu": "2026-12-24T15:00:00.000Z",
@@ -1747,6 +1762,21 @@
    }
   ],
   "club-roblox": [
+   {
+    "id": "1585899896832248834",
+    "waktu": "2026-12-25T06:00:00.000Z",
+    "url": "https://www.roblox.com/events/5670483892904264460",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Christmas Showcase dibuka dengan Christmas teddy gratis",
+     "en": "Christmas Showcase opens with a free Christmas teddy"
+    },
+    "isi": {
+     "id": "Buka hadiah di panggung Town plaza untuk mendapat Christmas teddy, satu untuk setiap pemain. Showcase berlangsung sampai 4 Januari pukul 08:00 UTC.",
+     "en": "Unwrap the present on the Town plaza stage to get a Christmas teddy, one for everyone. The showcase runs until 4 January at 08:00 UTC."
+    }
+   },
    {
     "id": "1583861465088991031",
     "waktu": "2026-12-19T15:00:00.000Z",
@@ -5096,6 +5126,23 @@
     "besar": true
    }
   ],
+  "pentolan": [
+   {
+    "id": "1585507635434817061",
+    "waktu": "2026-12-24T04:01:17.595Z",
+    "url": "https://www.roblox.com/events/4729165045599175234",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Christmas Event: ambil Quest dari Santa",
+     "en": "Christmas Event: take a Quest from Santa"
+    },
+    "isi": {
+     "id": "Ambil Quest dari Santa dan klaim hadiahmu.",
+     "en": "Pick up Santa's Quest and claim your gifts."
+    }
+   }
+  ],
   "pets-universe": [
    {
     "id": "1585718843211853369",
@@ -5114,6 +5161,21 @@
    }
   ],
   "petsim99": [
+   {
+    "id": "1585899896832758866",
+    "waktu": "2026-12-25T06:00:00.000Z",
+    "url": "https://www.roblox.com/events/3164742402407793314",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Hadiah Christmas Day",
+     "en": "Christmas Day Gift"
+    },
+    "isi": {
+     "id": "Main pada 25 Desember dan hadiah Huge masuk ke mailbox. Hadiahnya bisa juga berupa Titanic atau Gargantuan.",
+     "en": "Play on December 25 and a Huge gift lands in your mailbox. The gift may also be a Titanic or Gargantuan."
+    }
+   },
    {
     "id": "1584026267811053589",
     "waktu": "2026-12-19T17:33:43.591Z",
@@ -8278,27 +8340,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1585873498944663047",
-   "waktu": "2026-12-25T04:15:06.253Z",
-   "game": "build-your-own-idol-group",
-   "platform": "roblox",
-   "server": "Build Your Own Idol Group (event Roblox)",
-   "url": "https://www.roblox.com/events/6877297021496197731",
-   "situs": true,
-   "event": true,
-   "cuplikan": "⭐🎄FINAL YEAR mini UPDATE 2026-27 mini UPDATE Hey IDOLS! 💗 Celebrate our little end-of-year gift with this mini update! Our biggest update yet, PART 2 : OPEN WORLD, is coming in 2027. Stay tuned! ✨ ADDED Group card cropping, repositioning and preview. Studio categories (Solo, Collabs, etc.). Japane",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "holiday",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -9500,7 +9542,12 @@
   "1585902010522280068": "2e26f4a54f90",
   "1585902055355056170": "e2d3a6054662",
   "1585902086795690179": "517a7090d497",
-  "1585901836643082312": "aa13abc65332"
+  "1585901836643082312": "aa13abc65332",
+  "1585432046539754680": "81799dae24a7",
+  "1585897380249630065": "e714af5ee535",
+  "1585899896832248834": "37bbb926fe52",
+  "1585507635434817061": "77e469163ff1",
+  "1585899896832758866": "84e4c9f35b6e"
  },
  "ditahan": []
 }

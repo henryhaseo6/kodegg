@@ -982,6 +982,58 @@
    "pada": "2026-12-25T03:13:55.265Z",
    "sebab": "ditulis",
    "diputus": "2026-12-25T03:34:01.575Z"
+  },
+  {
+   "id": "0036353cd1",
+   "kunci": [
+    "ket",
+    "Christmas tree quests"
+   ],
+   "bagian": "Christmas tree quests",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Bicara dengan Elf Camerawoman di dekat pohon Natal. Berakhir 25 Desember.",
+    "en": "Talk to the Elf Camerawoman by the Christmas tree. Ends on 25 December."
+   },
+   "kutipan": "If you miss opening them, they can still be opened until the end of the Christmas event (January 6th).",
+   "alasan": "Panduan bilang tanggal berakhir event belum diumumkan, sekarang disebut 6 Januari, dan hadiah pohon masih bisa dibuka sampai itu.",
+   "baru": {
+    "id": "Bicara dengan Elf Camerawoman di dekat pohon Natal. Berakhir 25 Desember. Hadiah di bawah pohon masih bisa dibuka sampai event Natal berakhir pada 6 Januari.",
+    "en": "Talk to the Elf Camerawoman by the Christmas tree. Ends on 25 December. Gifts under the tree can still be opened until the Christmas event ends on 6 January."
+   },
+   "game": "toilet-tower-defense",
+   "pesan": "1585894215458492589",
+   "waktu": "2026-12-25T05:26:56.514Z",
+   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1585891577489002587",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-25T06:12:12.137Z"
+  },
+  {
+   "id": "61cea305db",
+   "kunci": [
+    "ket",
+    "Christmas crates and pass"
+   ],
+   "bagian": "Christmas crates and pass",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Presents dipakai di Christmas Shop. Peluang isi dua crate ini tidak diumumkan, dan tanggal berakhirnya event juga belum.",
+    "en": "Presents are spent in the Christmas Shop. The chances in these two crates were not announced, and neither was the end of the event."
+   },
+   "kutipan": "If you miss opening them, they can still be opened until the end of the Christmas event (January 6th).",
+   "alasan": "Tanggal berakhirnya event yang tadinya belum diumumkan sekarang jelas: 6 Januari.",
+   "baru": {
+    "id": "Presents dipakai di Christmas Shop. Peluang isi dua crate ini tidak diumumkan. Event berakhir 6 Januari.",
+    "en": "Presents are spent in the Christmas Shop. The chances in these two crates were not announced. The event ends on 6 January."
+   },
+   "game": "toilet-tower-defense",
+   "pesan": "1585894215458492589",
+   "waktu": "2026-12-25T05:26:56.514Z",
+   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1585891577489002587",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-25T06:12:12.137Z"
   }
  ],
  "dibaca": {
@@ -1390,6 +1442,12 @@
   "1585886377734836306": "fa3038d6ba97",
   "1585886407497486367": "4b60d694a87a",
   "1585886472022659103": "6590264260f2",
-  "1585887760495935551": "8182243186c7"
+  "1585887760495935551": "8182243186c7",
+  "1585896489131970702": "534da0fa82eb",
+  "1585896572728770592": "dad813b7da94",
+  "1585900110917931199": "89aba08320e1",
+  "1585899896832758866": "84e4c9f35b6e",
+  "1585894215458492589": "b5419814358d",
+  "1585896378020794368": "4a8cb2cb7eb1"
  }
 }

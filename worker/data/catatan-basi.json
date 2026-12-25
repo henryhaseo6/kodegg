@@ -1,21 +1,37 @@
 {
- "updatedAt": "2026-12-25T05:18:01.468Z",
+ "updatedAt": "2026-12-25T06:11:50.462Z",
  "v": 1,
  "versi": 1,
  "temuan": [
   {
-   "id": "1585877100177653901",
-   "game": "driving-empire",
-   "waktu": "2026-12-25T03:52:37.960Z",
-   "url": "https://discord.com/channels/706613146156138557/706630209566146612/1585867843793068053",
+   "id": "1585896378020794368",
+   "game": "zzz",
+   "waktu": "2026-12-25T05:18:16.971Z",
+   "url": "https://discord.com/channels/951972846152859699/951972846807167011/1585889398367457290",
    "poin": [
     {
-     "no": "angka4.1",
-     "bagian": "Mobil murah pilihan pemain",
-     "teks": "Noble M500: $220.000. Disebut cocok untuk pemula karena grip dan durasi nitronya bagus. Kelemahannya rem. Bisa dipakai juga untuk Delivery.",
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Siaran Versi 3.5 pada 30 Desember, 18.30 WIB — Satu kode eksklusif dibagikan di tengah siaran Versi 3.5 \"In Our Times\". Kode siaran sebelumnya cuma berlaku sekitar dua hari, jadi langsung tukarkan.",
      "jenis": "berubah",
-     "kutipan": "starting January 1, 2027, Noble cars will no longer be available to purchase.",
-     "alasan": "Catatan bilang Noble M500 bisa dibeli pakai uang game, tapi pengumuman bilang mobil Noble tidak bisa dibeli lagi mulai 1 Januari 2027."
+     "kutipan": "will start on 30 December 2026 11:00 UTC",
+     "alasan": "Catatan menulis siaran 30 Desember pukul 18.30 WIB, tapi pengumuman ini menyebut 11:00 UTC, yang sama dengan 18.00 WIB."
+    }
+   ]
+  },
+  {
+   "id": "1585894215458492589",
+   "game": "toilet-tower-defense",
+   "waktu": "2026-12-25T05:26:56.514Z",
+   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1585891577489002587",
+   "poin": [
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Dua Admin Abuse saat Natal — Yang pertama mulai 26 Desember pukul 01.00 WIB selama satu jam. Yang kedua menyusul di hari yang sama untuk zona waktu lain, jamnya belum diumumkan.",
+     "jenis": "berubah",
+     "kutipan": "1 PM EST and 11 PM EST",
+     "alasan": "Catatan bilang jam Admin Abuse kedua belum diumumkan, sekarang disebut 11 PM EST, sekitar 11.00 WIB 26 Desember."
     }
    ]
   }
@@ -432,6 +448,12 @@
   "1585886377734836306": "fa3038d6ba97",
   "1585886407497486367": "4b60d694a87a",
   "1585886472022659103": "6590264260f2",
-  "1585887760495935551": "8182243186c7"
+  "1585887760495935551": "8182243186c7",
+  "1585896489131970702": "534da0fa82eb",
+  "1585896572728770592": "dad813b7da94",
+  "1585900110917931199": "89aba08320e1",
+  "1585899896832758866": "84e4c9f35b6e",
+  "1585894215458492589": "b5419814358d",
+  "1585896378020794368": "4a8cb2cb7eb1"
  }
 }
