@@ -156,7 +156,12 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       // (`mati`: kupon "first 5,000 only" yang sudah berbulan-bulan lewat).
       const olehVote = matiOlehVote(divote, g, k.code, p.waktu); // diumumkan ulang sesudah itu → hidup lagi
       if (olehVote) item.divote = true;
-      const lewat = (k.endsAt && Date.parse(k.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati || olehVote;
+      // Diumumkan lagi tanpa masa berlaku SELAGI yang lama masih berlaku → batas & hadiah yang lama tetap dipakai, juga
+      // sesudah batasnya lewat. Tanpa ini kodenya mati lalu hidup lagi (Volleyball Legends, 25 Des 2026: kode 10 menit
+      // yang diumumkan dua kali). Diumumkan sesudah batas itu lewat = memang dihidupkan lagi oleh developernya.
+      const dulu = !k.endsAt && !k.permanen ? mati.find((x) => x.game === g && x.code.toLowerCase() === k.code.toLowerCase() && !x.divote && Date.parse(x.endsAt ?? "") > t) : null;
+      if (dulu) { item.endsAt = dulu.endsAt; item.reward ??= dulu.reward; }
+      const lewat = (item.endsAt && Date.parse(item.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati || olehVote;
       // Pengumuman yang lebih baru menang: buang entri lama kode yang sama —
       // tapi hadiah & masa berlaku resminya dipakai bila yang baru tak menyebutnya
       // (Infinity Nikki: tweet menyebut "Reward: Diamond 126", pesan Pear-Pal
