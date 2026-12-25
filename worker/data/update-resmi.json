@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:41:42.158Z",
+ "updatedAt": "2026-12-25T13:52:12.649Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1823,6 +1823,42 @@
    }
   ],
   "chop-a-tree-and-grow-an-egg": [
+   {
+    "id": "1586017828580888658",
+    "waktu": "2026-12-25T13:45:14.452Z",
+    "url": "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
+    "jenis": "update",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "GALAXY GRAVEYARD & SAVE THE SNOWMAN UPDATE",
+     "en": "GALAXY GRAVEYARD & SAVE THE SNOWMAN UPDATE"
+    },
+    "isi": {
+     "id": "Zona baru Galaxy Graveyard hadir di balik Quantum Core, bersama event Save the Snowman yang berakhir 26 Desember pukul 1 PM UTC.",
+     "en": "The new Galaxy Graveyard zone opens beyond Quantum Core, along with the Save the Snowman event, which ends on 26 December at 1 PM UTC."
+    },
+    "rincian": {
+     "id": [
+      "Galaxy Graveyard: zona baru dengan buah Gravity Papaya, dan Quantum Egg bisa berevolusi menjadi Black Hole Egg",
+      "Pet: 6 pet baru, termasuk Planetback Turtle, Starlure Anglerfish, dan Cosmic Black Hole Cyclops",
+      "Save the Snowman: tebang Snowy Trees di semua zona untuk mengumpulkan Snow dan menyusun 6 bagian tubuh Puddles",
+      "Hadiah event: 2x Strength Potion baru, Cash, dan Void Chestnut; menyelesaikan semuanya memberi Jolly Chestnut dengan Jolly mutation senilai 75x Cash",
+      "Training: 2 level baru, Planet Crusher dan Galaxy Breaker",
+      "Incubator: bisa di-upgrade sampai Level 46 untuk lebih banyak XP",
+      "Aurora Whale: Cosmic Aurora Whale memberi +90% Cash Boost untuk seluruh pen, dengan Aurora mutation senilai 150x Cash, stok hanya 2.500"
+     ],
+     "en": [
+      "Galaxy Graveyard: a new zone with the Gravity Papaya fruit, and the Quantum Egg can evolve into the Black Hole Egg",
+      "Pets: 6 new pets, including the Planetback Turtle, Starlure Anglerfish and Cosmic Black Hole Cyclops",
+      "Save the Snowman: chop Snowy Trees in every zone to collect Snow and rebuild all 6 parts of Puddles",
+      "Event rewards: new 2x Strength Potions, Cash and a Void Chestnut; finishing everything gives the Jolly Chestnut with the Jolly mutation worth 75x Cash",
+      "Training: 2 new levels, Planet Crusher and Galaxy Breaker",
+      "Incubator: can be upgraded to Level 46 for more XP",
+      "Aurora Whale: the Cosmic Aurora Whale gives a +90% Cash Boost to your entire pen, with the Aurora mutation worth 150x Cash, limited to 2,500"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1585643421220218065",
     "waktu": "2026-12-24T13:00:51.449Z",
@@ -6816,6 +6852,40 @@
   ],
   "snipe-for-animals": [
    {
+    "id": "1586017679905394850",
+    "waktu": "2026-12-25T13:44:45.058Z",
+    "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
+    "jenis": "update",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "CHRISTMAS UPDATE - CANDY CANE DRIVE",
+     "en": "CHRISTMAS UPDATE - CANDY CANE DRIVE"
+    },
+    "isi": {
+     "id": "Semua server bekerja sama mengumpulkan 10 BILLION Candy Cane, dengan hadiah Peppermint Mutation di 50% dan Peppermint Sabertooth di 100%.",
+     "en": "All servers work together to collect 10 BILLION Candy Canes, with the Peppermint Mutation at 50% and the Peppermint Sabertooth at 100%."
+    },
+    "rincian": {
+     "id": [
+      "Candy Cane Drive: target 10 BILLION Candy Cane dari semua server. Perlu minimal 1.000 Candy Cane selama event untuk dapat hadiah, dan hanya yang didapat selama Drive yang dihitung",
+      "Hadiah 50% (5B): Santa datang dan menjatuhkan presents ke hewan, mengubahnya jadi Peppermint Mutation (15x Money)",
+      "Hadiah 100% (10B): Peppermint Sabertooth eksklusif",
+      "Cara dapat Candy Cane: Candy Cane Mine (tembak rift di atas Snow tiap 30 menit, lalu melt shards dan pakai Candy Cane Press), Gun Game (masuk portal di spawn tiap 30 menit), dan quest di Christmas Pass",
+      "Christmas Presents: present berkedip muncul di stage, hadiahnya antara lain Lucky Snipes, Mystery Eggs, Aurora Eggs, Rainbow Eggs, Christmas Eggs, 100x Luck, dan tangkapan Rainbow yang dijamin",
+      "Skin Shop: skin senjata berganti tiap hari, termasuk Candy Cane Sniper (LIMITED) yang bisa di-level up untuk membuka Gift Wrap Scope, Peppermint Aura, animasi, bullet, dan kill effect"
+     ],
+     "en": [
+      "Candy Cane Drive: a target of 10 BILLION Candy Canes across all servers. You need at least 1,000 Candy Canes during the event to get the reward, and only those earned during the Drive count",
+      "50% (5B) reward: Santa arrives and drops presents on animals, turning them into the Peppermint Mutation (15x Money)",
+      "100% (10B) reward: the exclusive Peppermint Sabertooth",
+      "Getting Candy Canes: Candy Cane Mine (shoot the rift above Snow every 30 minutes, then melt shards and use the Candy Cane Press), Gun Game (enter the portal at spawn every 30 minutes) and Christmas Pass quests",
+      "Christmas Presents: flashing presents appear across the stages, with rewards including Lucky Snipes, Mystery Eggs, Aurora Eggs, Rainbow Eggs, Christmas Eggs, 100x Luck and guaranteed Rainbow catches",
+      "Skin Shop: gun skins rotate every day, including the LIMITED Candy Cane Sniper, which can be leveled up to unlock the Gift Wrap Scope, Peppermint Aura, animations, bullets and kill effects"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1585310583366877235",
     "waktu": "2026-12-23T14:48:29.480Z",
     "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1585308120299737203",
@@ -10012,7 +10082,11 @@
   "1586008230063116309": "a26f2939ca8e",
   "1586010037472731221": "a26f2939ca8e",
   "1586010805181091871": "bfc3d0718bbb",
-  "1586014456343953484": "59ee0e473369"
+  "1586014456343953484": "59ee0e473369",
+  "1586017749359005817": "a38fbca40abb",
+  "1586017440431739032": "7117e491c774",
+  "1586017828580888658": "92275b7b13d0",
+  "1586017679905394850": "30cee12c3da5"
  },
  "ditahan": []
 }
