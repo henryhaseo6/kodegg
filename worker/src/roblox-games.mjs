@@ -178,6 +178,12 @@ export const ROBLOX_HOWTO_PIN = {
 // kalimat penghubungnya saja; nama akun/developer TIDAK diterjemahkan.
 // Keyed by game id.
 export const ROBLOX_REDEEM_NOTE = {
+  // "make sure you've joined our Roblox group, liked the game, and entered a new server (or your Private Gym)" (#announcements, 3 Nov 2026).
+  "practical-basketball": {
+    en: "You must join the Practical's Games group on Roblox and like the game. If a new code fails, enter a new server or your Private Gym.",
+    id: "Kamu harus bergabung dengan grup Roblox Practical's Games dan memberi like pada gamenya. Kalau kode baru ditolak, masuk ke server baru atau Private Gym milikmu.",
+    links: [{ label: "Practical's Games", url: "https://www.roblox.com/communities/16701350" }],
+  },
   // "be sure to be in a new server and in the group to use" (#announcements, 6 Des 2026); "Must join group to redeem codes." (#update-log).
   "road-to-area-51": {
     en: "You must join the Road to Area 51 group on Roblox to redeem codes. If a new code fails, try a new server.",
