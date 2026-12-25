@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk Snipe For Animals (Roblox, Marde Studios). Bahan: #announcements, #sub-announcements, #codes, dan
 // #official-links Discord resminya (21 Nov sampai 19 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026).
+// Ditambah #sub-announcements 23 Des dan Candy Cane Drive dari #announcements 25 Des 2026.
 //
 // Yang sudah selesai ditulis sebagai sudah selesai: Golden Sun digantikan Blizzard (Update 2), dan Frost Machine pergi 19 Des.
 // Nama hewan, senjata, telur, stage, dan rarity verbatim. "8 AM New York time" = 13.00 UTC di musim dingin = 20.00 WIB.
@@ -21,15 +22,15 @@ export default {
   halaman: {
     topik: t("Arena Portal, The Rift & Event Natal", "Arena Portal, The Rift & Christmas"),
     update: t(
-      "Semua update Snipe For Animals sejak dibuat November 2026: Alien Planet, Blizzard, Christmas Update, dan XMAS P2, beserta kodenya.",
-      "Every Snipe For Animals update since it was created in November 2026: Alien Planet, Blizzard, the Christmas Update and XMAS P2, with the codes.",
+      "Semua update Snipe For Animals sejak dibuat November 2026: Alien Planet, Blizzard, Christmas Update, XMAS P2, dan Candy Cane Drive, beserta kodenya.",
+      "Every Snipe For Animals update since it was created in November 2026: Alien Planet, Blizzard, the Christmas Update, XMAS P2 and the Candy Cane Drive, with the codes.",
     ),
     panduan: t(
-      "Jadwal Arena Portal dan The Rift, cara mengumpulkan Candy Cane, isi Christmas Pass, Daily Quest, dan semua stage.",
-      "Arena Portal and Rift times, how to collect Candy Canes, the Christmas Pass, Daily Quests and every stage.",
+      "Jadwal Arena Portal dan The Rift, Candy Cane Drive, cara dapat Candy Cane, Christmas Pass, Daily Quest, dan semua stage.",
+      "Arena Portal and Rift times, the Candy Cane Drive, how to get Candy Canes, the Christmas Pass, Daily Quests and every stage.",
     ),
   },
-  diperbarui: "2026-12-22T12:41:00Z",
+  diperbarui: "2026-12-25T14:30:00Z",
   ringkas: t(
     "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 255 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
     "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 255 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
@@ -37,8 +38,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-27T13:00:00Z",
-      id: ["Event CHRISTMAS DAY!, mulai 25 Desember 20.00 WIB", "Terjadwal di halaman Roblox resminya sampai 27 Desember. Christmas Pass dan Christmas Dice juga berakhir tanggal 27."],
-      en: ["CHRISTMAS DAY! event, from 25 December 13:00 UTC", "Scheduled on the official Roblox page until 27 December. The Christmas Pass and Christmas Dice also end on the 27th."],
+      id: ["Event Natal berakhir 27 Desember 20.00 WIB", "Kumpulkan minimal 1.000 Candy Cane sebelum itu supaya kebagian hadiah Candy Cane Drive kalau target bersamanya tercapai. Christmas Pass dan Christmas Dice juga berakhir tanggal 27. Event berikutnya, Golden Week + AA!, dijadwalkan mulai di jam yang sama."],
+      en: ["The Christmas event ends on 27 December at 13:00 UTC", "Earn at least 1,000 Candy Canes before then to receive the Candy Cane Drive reward if the shared goal is reached. The Christmas Pass and Christmas Dice also end on the 27th. The next event, Golden Week + AA!, is scheduled to start at the same time."],
     },
   ],
   ejaan: [
@@ -51,23 +52,43 @@ export default {
   angka: [
     {
       judul: t("Jadwal yang berulang tiap 30 menit", "What repeats every 30 minutes"),
-      ket: t("Dari catatan Update 2 sampai 4, Desember 2026.", "From the notes of Update 2 to 4, December 2026."),
+      ket: t("Dari catatan Update 2 sampai 4 dan pengumuman 25 Desember 2026.", "From the notes of Update 2 to 4 and the 25 December 2026 announcement."),
       baris: [
         { nama: "Arena Portal", id: "Terbuka di menit ke-15 dan ke-45 tiap jam, selama 5 menit.", en: "Opens at :15 and :45 every hour, for 5 minutes." },
-        { nama: "The Rift", id: "Retakan di langit di atas stage Snow, tiap 30 menit. Tembak untuk masuk ke Goblin Mine.", en: "A tear in the sky above the Snow stage, every 30 minutes. Shoot it to enter the Goblin Mine." },
+        { nama: "The Rift", id: "Retakan di langit di atas stage Snow, tiap 30 menit. Tembak untuk masuk ke tambangnya. Pengumuman 25 Desember menyebut Candy Cane Mine, catatan Update 4 menyebut Goblin Mine.", en: "A tear in the sky above the Snow stage, every 30 minutes. Shoot it to enter the mine. The 25 December announcement says Candy Cane Mine, the Update 4 notes say Goblin Mine." },
         { nama: "Blizzard", id: "Tiap 30 menit selama 5 menit. 3 stage sesudah Snow membeku, dan chat menyebut stage mana yang kena.", en: "Every 30 minutes for 5 minutes. It freezes 3 stages past the Snow, and the chat says which ones got hit." },
         { nama: "Golden Sun", id: "Sudah digantikan Blizzard sejak Update 2.", en: "Replaced by the Blizzard since Update 2." },
       ],
     },
     {
-      judul: t("Cara mengumpulkan Candy Cane", "How to collect Candy Canes"),
-      ket: t("Mata uang event Natal. Dari catatan Update 3 dan 4.", "The Christmas event currency. From the notes of Update 3 and 4."),
+      judul: t("Candy Cane Drive dan hadiahnya", "The Candy Cane Drive and its rewards"),
+      ket: t("Dari pengumuman 25 Desember 2026. Semua server mengumpulkan bersama selama 48 jam.", "From the 25 December 2026 announcement. All servers collect together for 48 hours."),
       baris: [
-        { nama: "Arena Portal", id: "Tiap musuh yang kamu kalahkan memberi Candy Cane.", en: "Every enemy you defeat gives Candy Canes." },
+        { nama: t("Targetnya", "The goal"), id: "10 miliar Candy Cane dari semua server.", en: "10 billion Candy Canes across all servers." },
+        { nama: t("50% (5 miliar)", "50% (5 billion)"), id: "Santa datang dan menjatuhkan present ke hewan, yang mengubahnya jadi Peppermint Mutation (15x Money).", en: "Santa arrives and drops presents on animals, turning them into the Peppermint Mutation (15x Money)." },
+        { nama: t("100% (10 miliar)", "100% (10 billion)"), id: "Membuka Peppermint Sabertooth yang eksklusif.", en: "Unlocks the exclusive Peppermint Sabertooth." },
+        { nama: t("Syaratnya", "The requirement"), id: "Dapatkan minimal 1.000 Candy Cane selama event. Yang dihitung cuma yang didapat selama Drive, dan membelanjakannya tidak mengurangi progresmu.", en: "Earn at least 1,000 Candy Canes during the event. Only those earned during the Drive count, and spending them does not lower your progress." },
+      ],
+    },
+    {
+      judul: t("Cara mengumpulkan Candy Cane", "How to collect Candy Canes"),
+      ket: t("Mata uang event Natal. Dari catatan Update 3, 4, dan pengumuman 25 Desember.", "The Christmas event currency. From the notes of Update 3 and 4 and the 25 December announcement."),
+      baris: [
+        { nama: "Arena Portal", id: "Tiap musuh yang kamu kalahkan memberi Candy Cane. Pengumuman 25 Desember menulis Gun Game: masuk lewat portal di spawn tiap 30 menit dan kalahkan musuh.", en: "Every enemy you defeat gives Candy Canes. The 25 December announcement lists a Gun Game: enter the portal at spawn every 30 minutes and defeat enemies." },
         { nama: "Nutcracker", id: "Boss yang muncul tiap 5 wave. Kalau kalah, semua yang ada di arena mendapat 500 Candy Cane.", en: "A boss that shows up every 5 waves. Beat him and everyone in the arena gets 500 Candy Canes." },
-        { nama: "Goblin Mine", id: "Panjat gunungnya, isi karungmu, lalu meluncur turun untuk menukarnya.", en: "Climb the mountain, fill your sack, then slide back down to cash in." },
-        { nama: "Christmas Pass", id: "Naikkan tier-nya lewat quest per jam dan harian.", en: "Raise its tier through hourly and daily quests." },
+        { nama: "Candy Cane Mine", id: "Tembak rift di atas Snow, lelehkan shard, lalu pakai Candy Cane Press. Catatan Update 4 menulis rift ini menuju Goblin Mine, tempat kamu mengisi karung lalu meluncur turun.", en: "Shoot the rift above Snow, melt shards, then use the Candy Cane Press. The Update 4 notes said this rift led to the Goblin Mine, where you filled a sack and slid back down." },
+        { nama: "Christmas Pass", id: "Naikkan tier-nya lewat quest per jam dan harian, lalu klaim hadiah Candy Cane-nya.", en: "Raise its tier through hourly and daily quests, then claim its Candy Cane rewards." },
         { nama: "Candy Cane Shop", id: "Tempat membelanjakannya, termasuk untuk Aurora Egg.", en: "Where you spend them, including on the Aurora Egg." },
+      ],
+    },
+    {
+      judul: t("Christmas Presents dan Skin Shop", "Christmas Presents and the Skin Shop"),
+      ket: t("Dari pengumuman 25 Desember 2026.", "From the 25 December 2026 announcement."),
+      baris: [
+        { nama: "Christmas Presents", id: "Present berkedip yang muncul di berbagai stage. Tembak untuk hadiah gratis, antara lain Lucky Snipe, Mystery Egg, Aurora Egg, Rainbow Egg, dan Christmas Egg.", en: "Flashing presents that appear across the stages. Snipe them for free rewards, including Lucky Snipes, Mystery Eggs, Aurora Eggs, Rainbow Eggs and Christmas Eggs." },
+        { nama: t("Boost dari present", "Boosts from presents"), id: "Bisa juga dapat 100x Luck, tangkapan Rainbow yang dijamin, dan boost lain.", en: "You can also get 100x Luck, guaranteed Rainbow catches and other boosts." },
+        { nama: "Skin Shop", id: "Skin senjata yang berganti tiap hari.", en: "Gun skins that rotate every day." },
+        { nama: "Candy Cane Sniper", id: "Skin terbatas. Naikkan levelnya dengan menembak hewan untuk membuka Gift Wrap Scope, Peppermint Aura, serta animasi, peluru, dan kill effect khusus.", en: "A limited skin. Level it up by sniping animals to unlock its Gift Wrap Scope, Peppermint Aura, and custom animations, bullets and kill effects." },
       ],
     },
     {
@@ -97,6 +118,7 @@ export default {
       baris: [
         { nama: "Titanic", id: "Ukuran terbesar, x40. Hanya 1 dari 15.000 tangkapan.", en: "The biggest size, x40. Only 1 in 15,000 catches." },
         { nama: "Frost", id: "Mutation dengan x15 cash. Dulu hanya didapat dari Frost Machine.", en: "A mutation worth x15 cash. It only came from the Frost Machine." },
+        { nama: "Peppermint", id: "Mutation dengan 15x Money, dari present yang dijatuhkan Santa di Candy Cane Drive.", en: "A mutation worth 15x Money, from the presents Santa drops in the Candy Cane Drive." },
         { nama: "ASCENDED & INFINITE", id: "Dua rarity terbaru. Ada 4 hewan seperti ini di Subzero.", en: "The two newest rarities. There are 4 such animals in Subzero." },
       ],
     },
@@ -141,6 +163,16 @@ export default {
     en: ["Summarised from the announcements on the", "official Snipe For Animals Discord"],
   },
   update: [
+    { waktu: "2026-12-25T13:44:00Z", besar: true, kode: [], url: "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
+      id: ["Christmas Update: Candy Cane Drive", "Semua server punya 48 jam untuk mengumpulkan 10 miliar Candy Cane bersama."],
+      en: ["Christmas Update: Candy Cane Drive", "All servers have 48 hours to collect 10 billion Candy Canes together."],
+      rincian: {
+        id: ["Hadiah 50%: Peppermint Mutation (15x Money) dari present Santa", "Hadiah 100%: Peppermint Sabertooth", "Syarat: minimal 1.000 Candy Cane selama event", "Christmas Presents: tembak present berkedip di berbagai stage untuk hadiah gratis", "Skin Shop: skin senjata berganti tiap hari, termasuk Candy Cane Sniper yang terbatas", "Natal berakhir: 27 Desember, bersama event live dan Admin Abuse berikutnya"],
+        en: ["50% reward: the Peppermint Mutation (15x Money) from Santa's presents", "100% reward: the Peppermint Sabertooth", "Requirement: at least 1,000 Candy Canes during the event", "Christmas Presents: snipe flashing presents across the stages for free rewards", "Skin Shop: gun skins rotate every day, including the limited Candy Cane Sniper", "Christmas ends: 27 December, with the next live event and Admin Abuse"],
+      } },
+    { waktu: "2026-12-23T14:48:00Z", kode: [], url: "https://discord.com/channels/1573670144268574863/1573674630286151742/1585308120299737203",
+      id: ["Frost Giant King Mystery lebih langka", "Hewan di Subzero ini jadi sekitar 3x lebih langka dan penghasilannya melebihi Frost Hydra. Yang sudah ditangkap sebelumnya menjadi Legacy Frost King eksklusif dengan penghasilan aslinya."],
+      en: ["Frost Giant King Mystery is rarer", "This Subzero animal is now around 3x as rare and earns more than a Frost Hydra. Ones caught before become exclusive Legacy Frost Kings with their original earnings."] },
     { waktu: "2026-12-22T00:23:00Z", kode: ["GUNDRIP"], url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1584728082130935869",
       id: ["Kode GUNDRIP", "Memberi 2x Money selama 5 menit. Developer tidak menulis batas waktunya."],
       en: ["The GUNDRIP code", "It gives 2x Money for 5 minutes. The developer did not give an end date."] },
