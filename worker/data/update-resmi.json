@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:11:46.009Z",
+ "updatedAt": "2026-12-25T16:41:50.374Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3604,16 +3604,26 @@
    {
     "id": "1586051598801698877",
     "waktu": "2026-12-25T16:01:05.163Z",
-    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586051165089697933",
-    "jenis": "jadwal",
-    "sampai": "2026-12-25",
+    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586053209238151393",
+    "jenis": "event",
+    "sampai": "2026-12-26",
     "judul": {
      "id": "Live Event di lobby",
      "en": "Live Event in the lobby"
     },
     "isi": {
-     "id": "Live Event diadakan di lobby pada 25 Desember 2026 pukul 23:00 UTC (6pm EST) dan memberi hadiah gratis.",
-     "en": "A Live Event is held in the lobby on 25 December 2026 at 23:00 UTC (6pm EST) and gives free rewards."
+     "id": "Live Event di lobby diadakan tiga kali pada 25 Desember 2026 pukul 17:00 UTC, 23:00 UTC, dan 26 Desember 2026 pukul 04:59 UTC. Mengikuti ketiganya memberi hadiah gratis setiap kali.",
+     "en": "The Live Event in the lobby runs three times, on 25 December 2026 at 17:00 UTC, 23:00 UTC, and on 26 December 2026 at 04:59 UTC. Attending all three gives free rewards each time."
+    },
+    "rincian": {
+     "id": [
+      "Sesi 3: 26 Desember 2026 pukul 04:59 UTC",
+      "Hadiah: ikut ketiganya memberi hadiah setiap kali"
+     ],
+     "en": [
+      "Session 3: 26 December 2026 at 04:59 UTC",
+      "Rewards: attending all three gives rewards each time"
+     ]
     }
    },
    {
@@ -10559,7 +10569,13 @@
   "1586050917319437278": "d4a35f4ebee0",
   "1586049054255878155": "6a6209833af3",
   "1586051598801698877": "552a6e89d7c2",
-  "1586051647283659043": "0ca87e45abbf"
+  "1586051647283659043": "0ca87e45abbf",
+  "1586061251325333708": "1606b463d00a",
+  "1586061282551930911": "f647f26482f8",
+  "1586060970810155062": "dedd99d25507",
+  "1586061007636275352": "42dd84da55c3",
+  "1586061051621806132": "7726cf6984cd",
+  "1586061179447681188": "ff9c9e77864e"
  },
  "ditahan": []
 }
