@@ -18,7 +18,7 @@ Settings → Environment variables (Production):
 | `PUBLIC_ADSENSE_SLOT_SIDE` | ID unit iklan "samping" (display, kotak) |
 
 Lalu deploy ulang (retry deployment terakhir sudah cukup). Hasilnya otomatis:
-- tag AdSense dan `<meta name="google-adsense-account">` dimuat di semua halaman, kecuali 404 & Favorit
+- tag AdSense dan `<meta name="google-adsense-account">` dimuat hanya di beranda dan halaman game yang punya catatan tulisan kita (lihat "Halaman yang boleh beriklan")
 - `/ads.txt` berisi `google.com, pub-…, DIRECT, f08c47fec0942fa0`
 - Kebijakan Privasi berganti ke versi yang menjelaskan iklan & cookie
 
@@ -29,7 +29,17 @@ Untuk verifikasi awal, cukup `PUBLIC_ADSENSE_CLIENT` dulu. Kedua ID unit bisa di
 - **Blocking controls → Sensitive categories**: blokir **Gambling & Betting**. Situs harus bersih dari judol (lihat CLAUDE.md).
 - **Auto ads** (kalau dinyalakan): matikan format **Anchor ads**, karena bertabrakan dengan nav bawah HP. Format lain boleh.
 
+## Halaman yang boleh beriklan (25 Des 2026)
+
+Google melarang kode iklan di halaman yang dibuat otomatis atau minim isi asli, dan permohonan pertama ditolak
+dengan petunjuk soal konten. Jadi kode & slot iklan mati, kecuali halamannya menulis `iklan` pada `<Base>`
+dan `<AdSlot>`: beranda, halaman kode game yang punya catatan, dan halaman Update/Panduan/Event/Hero/Karakter-nya.
+Game baru yang diberi catatan ikut otomatis. Mau menambah halaman daftar nanti: tulis `iklan` di keduanya.
+
 ## Letak slot (manual, maks 2 per halaman)
+
+Slot di halaman daftar sudah terpasang, tapi baru tampil kalau halamannya diberi `iklan`.
+
 - **Kode, game, Roblox per game:** satu di bawah daftar kode, satu di sidebar.
 - **Beranda:** setelah "Baru masuk" dan di kolom kanan.
 - **Berita:** di bawah daftar dan di panel baca.

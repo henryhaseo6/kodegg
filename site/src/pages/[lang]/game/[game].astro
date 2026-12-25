@@ -215,7 +215,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
 
 ---
 
-<Base lang={lang} title={meta.title} description={meta.desc} paths={{ id: `/id/game/${game}/`, en: `/en/game/${game}/` }} jsonLd={jsonLd} ogImage={`/assets/og/games/${gid}.png`}>
+<Base lang={lang} title={meta.title} description={meta.desc} paths={{ id: `/id/game/${game}/`, en: `/en/game/${game}/` }} jsonLd={jsonLd} ogImage={`/assets/og/games/${gid}.png`} iklan={!!catatan}>
   <Header lang={lang} active={null} paths={{ id: `/id/game/${game}/`, en: `/en/game/${game}/` }} />
   <Breadcrumb
     items={[
@@ -357,7 +357,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
           {!pensiun && <LaporKode lang={lang} g={`game/${game}`} />}
         </section>
 
-        <AdSlot kind="inline" lang={lang} />
+        <AdSlot kind="inline" lang={lang} iklan={!!catatan} />
 
         <!-- EVENT & BANNER — baris bisa diklik → modal detail -->
         {gameEvents.length > 0 && (
@@ -448,7 +448,7 @@ const archRows = gameArchive.map((c) => ({ code: c.code, reward: c.reward, dead:
         )}
 
         <CodeInsights lang={lang} name={gameMeta.name} active={gameCodes} archive={gameArchive} side />
-        <AdSlot kind="side" lang={lang} />
+        <AdSlot kind="side" lang={lang} iklan={!!catatan} />
         <RelatedGames lang={lang} title={id ? "Game serupa" : "Similar games"} items={related} side />
       </aside>
     </div>
