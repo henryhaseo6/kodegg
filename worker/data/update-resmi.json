@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:06:59.481Z",
+ "updatedAt": "2026-12-25T04:31:56.053Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2384,6 +2384,29 @@
    }
   ],
   "driving-empire": [
+   {
+    "id": "1585877100177653901",
+    "waktu": "2026-12-25T03:52:37.960Z",
+    "url": "https://discord.com/channels/706613146156138557/706630209566146612/1585867843793068053",
+    "jenis": "jadwal",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Noble cars keluar dari dealership",
+     "en": "Noble cars leaving the dealership"
+    },
+    "isi": {
+     "id": "Mulai 1 Januari 2027, Noble car tidak bisa dibeli lagi di dealership Driving Empire. Noble car yang sudah dimiliki tetap ada di inventory.",
+     "en": "Starting 1 January 2027, Noble cars can no longer be purchased from the Driving Empire dealership. Noble cars you already own stay in your inventory."
+    },
+    "rincian": {
+     "id": [
+      "Inventory: Noble car yang dimiliki atau dibeli sebelum 1 Januari 2027 tetap di inventory"
+     ],
+     "en": [
+      "Inventory: Noble cars you own or buy before 1 January 2027 stay in your inventory"
+     ]
+    }
+   },
    {
     "id": "1583612973836935190",
     "waktu": "2026-12-18T21:44:09.252Z",
@@ -7465,6 +7488,20 @@
   ],
   "trench-decay": [
    {
+    "id": "1585876922842357920",
+    "waktu": "2026-12-25T03:43:22.727Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585865514977337355",
+    "jenis": "update",
+    "judul": {
+     "id": "Harga The Swiss Stakes",
+     "en": "The Swiss Stakes price"
+    },
+    "isi": {
+     "id": "The Swiss Stakes sekarang menjadi set khusus Warbond yang dibeli dengan medals, dan harganya turun kalau kamu sudah punya sebagian isi set.",
+     "en": "The Swiss Stakes is now a Warbond only set bought with medals, and it gets cheaper if you already own parts of the set."
+    }
+   },
+   {
     "id": "1585861313052151948",
     "waktu": "2026-12-25T03:26:08.623Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585861177630662728",
@@ -9301,7 +9338,12 @@
   "1585866538316202082": "903f10e6fef0",
   "1585794304302595035": "632351d6a353",
   "1585832128955790486": "7951812e7dc9",
-  "1585783020215503837": "e12f6de5e1e3"
+  "1585783020215503837": "e12f6de5e1e3",
+  "1585876922842357920": "ddd1d31585e0",
+  "1585876855083237410": "d5fd3be4f85a",
+  "1585876960779706539": "d668b1204779",
+  "1585877100177653901": "3b18ad8caae0",
+  "1585876579622584453": "a3e2f853d22f"
  },
  "ditahan": []
 }
