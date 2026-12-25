@@ -15540,7 +15540,42 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "",
-   "gambarSejak": "2026-12-25T19:42:28.609Z"
+   "gambarSejak": "2026-12-25T19:42:28.609Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "waktu": "2026-12-25T19:58:47.260Z",
+    "gambar": 1,
+    "ragu": [
+     {
+      "teks": null,
+      "alasan": "pola kode game belum cukup untuk memeriksa hasil OCR, dan tak ada kode di bawah label COUPON CODE"
+     }
+    ],
+    "jejak": [
+     "Inventory",
+     "Skills",
+     "Controls",
+     "Keys and mouse",
+     "bameplay",
+     "Aiming and combat",
+     "Camera & Display",
+     "Camera and effects",
+     "Audio",
+     "Volume levels",
+     "Interlace",
+     "HUD size and readouts",
+     "Titles",
+     "Eam and wear titles",
+     "Codes",
+     "Redeem rewards",
+     "Hide others' shadows",
+     "Other Monarchs' raised-",
+     "Version a787 (bulld O)",
+     "Back to menu",
+     "Restore defaults"
+    ]
+   }
   },
   {
    "id": "1586105710327103630",
