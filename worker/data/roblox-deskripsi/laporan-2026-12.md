@@ -5829,3 +5829,23 @@ Kode:
 - BARU · **XMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - **FINALE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-25 21:13 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 3 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **1mvisits** · Clean the Graveyard — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1klikes** · Clean the Graveyard — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CHRISTMAS** · height-rng — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Clean the Graveyard · 1937 pemain · [deskripsi](https://www.roblox.com/games/139539344918255/)
+Versi 2026-12-25 21:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **1mvisits** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **1klikes** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Tanda kutip melengkung di akhir '1mvisits’ tidak dianggap bagian dari kode, sehingga kode disalin sebagai 1mvisits.
+
+### height-rng · 0 pemain
+Versi 2026-12-25 21:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **CHRISTMAS** — hadiah: 10,000 coins + 2x luck for 30 minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

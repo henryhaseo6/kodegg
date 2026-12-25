@@ -117694,5 +117694,33 @@
    "pertama": 1798220824813,
    "terakhir": "2026-12-25"
   }
+ },
+ "clean-the-graveyard": {
+  "graveyard": {
+   "tulis": "Graveyard",
+   "pertama": 1798233166823,
+   "terakhir": "2026-12-25"
+  },
+  "scrub": {
+   "tulis": "Scrub",
+   "pertama": 1798233166823,
+   "terakhir": "2026-12-25"
+  },
+  "graves": {
+   "tulis": "graves",
+   "pertama": 1798233166823,
+   "terakhir": "2026-12-25"
+  },
+  "grave": {
+   "tulis": "grave",
+   "pertama": 1798233166823,
+   "terakhir": "2026-12-25"
+  },
+  "1klikes": {
+   "tulis": "1klikes",
+   "pertama": 1798233166823,
+   "terakhir": "2026-12-25",
+   "sudahPunya": true
+  }
  }
 }

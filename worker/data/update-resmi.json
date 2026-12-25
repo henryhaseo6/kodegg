@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T20:07:01.996Z",
+ "updatedAt": "2026-12-25T21:13:35.533Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1986,6 +1986,23 @@
     }
    }
   ],
+  "case-paradise": [
+   {
+    "id": "1586126582736238664",
+    "waktu": "2026-12-25T21:00:46.131Z",
+    "url": "https://www.roblox.com/events/8853911331907175186",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Christmas case terbatas 24 jam dan exchange reward baru",
+     "en": "Limited 24 hour Christmas case and a new exchange reward"
+    },
+    "isi": {
+     "id": "Christmas case tersedia terbatas selama 24 jam. Ada juga admin abuse dan exchange reward baru.",
+     "en": "The Christmas case is limited to 24 hours. There is also admin abuse and a new exchange reward."
+    }
+   }
+  ],
   "case-simulator-rng": [
    {
     "id": "1583906853216548486",
@@ -3561,6 +3578,21 @@
    }
   ],
   "for-glory": [
+   {
+    "id": "1586126498543670884",
+    "waktu": "2026-12-25T21:00:26.058Z",
+    "url": "https://www.roblox.com/events/5227613010618614409",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Krampus Finale di event Christmas Siege",
+     "en": "Krampus Finale in the Christmas Siege event"
+    },
+    "isi": {
+     "id": "Lawan Krampus Boss di finale Santa's Siege Christmas dan buka reward baru. Selesaikan stage untuk mendapat hingga 100 Christmas pulls.",
+     "en": "Challenge the Krampus Boss in the Santa's Siege Christmas finale and unlock new rewards. Clear stages to earn up to 100 Christmas pulls."
+    }
+   },
    {
     "id": "1582079724749517462",
     "waktu": "2026-12-14T17:00:00.000Z",
@@ -9098,6 +9130,22 @@
     }
    }
   ],
+  "vox-seas": [
+   {
+    "id": "1586126405283392226",
+    "waktu": "2026-12-25T21:00:03.823Z",
+    "url": "https://www.roblox.com/events/2205417348001825391",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update hadir dengan Christmas Island",
+     "en": "Christmas Update arrives with Christmas Island"
+    },
+    "isi": {
+     "id": "Selesaikan quest spesial di Christmas Event untuk mendapat reward eksklusif. Ada juga item bertema Natal dan area musim dingin Christmas Island.",
+     "en": "Complete special quests in the Christmas Event to earn exclusive rewards. There are also festive items and a winter-themed area, Christmas Island."
+    }
+   }
+  ],
   "voxel-wars": [
    {
     "id": "1586050917319437278",
@@ -10951,7 +10999,15 @@
   "1586111527152178501": "35e32550129e",
   "1586111521003140787": "f2ad4b90f6e1",
   "1586111394510655148": "12696c536964",
-  "1585985272393894982": "51a1a2ec95c9"
+  "1585985272393894982": "51a1a2ec95c9",
+  "1586126552553813576": "09441917b691",
+  "1586126490557955643": "f9cc8f8164b7",
+  "1586127717315996222": "51bd46e7ff90",
+  "1586126483884468962": "f038585b26cd",
+  "1586066188688876414": "77e87f797dbe",
+  "1586126405283392226": "1f61e5b522e6",
+  "1586126498543670884": "582b7b7abee8",
+  "1586126582736238664": "12e5920286c3"
  },
  "ditahan": []
 }

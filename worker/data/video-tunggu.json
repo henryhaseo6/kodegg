@@ -4,7 +4,7 @@
   "roblox:fisch": {
    "nama": "Fisch",
    "slug": "fisch",
-   "pemain": 308521,
+   "pemain": 293849,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -102,7 +102,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 115409,
+   "pemain": 103365,
    "jenis": "baru",
    "sejak": "2026-12-25T19:29:33.752Z",
    "kode": [
@@ -225,7 +225,7 @@
   "roblox:animeadventures": {
    "nama": "Anime Adventures",
    "slug": "anime-adventures",
-   "pemain": 66944,
+   "pemain": 65508,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -357,7 +357,7 @@
   "roblox:basketballzero": {
    "nama": "Basketball Zero",
    "slug": "basketball-zero",
-   "pemain": 31885,
+   "pemain": 22117,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -482,7 +482,7 @@
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 9810,
+   "pemain": 10298,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
@@ -512,7 +512,10 @@
      "resmi": true,
      "s": "e6d5ae410d",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "5 Race Spins + 2 Blessing Spins",
       "resmi": [
        {
         "asal": "Ascendia Online #announcements",
@@ -531,7 +534,10 @@
      "resmi": true,
      "s": "d2de15866c",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "25 Race Spins",
       "resmi": [
        {
         "asal": "Ascendia Online #announcements",
@@ -607,7 +613,9 @@
      "sejak": "2026-12-25T07:31:46.018Z",
      "endsAt": "2027-01-01T07:31:46Z",
      "resmi": true,
-     "date": "2026-12-25T07:31:46.018Z"
+     "date": "2026-12-25T07:31:46.000Z",
+     "firstSeenAt": "2026-12-25T21:01:57.056Z",
+     "bulk": true
     },
     {
      "code": "XMAS",
@@ -615,7 +623,9 @@
      "sejak": "2026-12-25T07:31:46.018Z",
      "endsAt": "2027-01-01T07:31:46Z",
      "resmi": true,
-     "date": "2026-12-25T07:31:46.018Z"
+     "date": "2026-12-25T07:31:46.000Z",
+     "firstSeenAt": "2026-12-25T21:01:57.056Z",
+     "bulk": true
     },
     {
      "code": "MOVIE3",
@@ -626,10 +636,133 @@
     }
    ]
   },
+  "roblox:animon": {
+   "nama": "Anímon",
+   "slug": "animon",
+   "pemain": 7057,
+   "jenis": "baru",
+   "sejak": "2026-12-25T21:13:39.684Z",
+   "kode": [
+    {
+     "code": "MARINEFORD",
+     "reward": "100 Jewels",
+     "baru": true,
+     "s": "5b06608a24",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Jewels",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HAPPYHOLIDAYS",
+     "reward": "100 Jewels",
+     "baru": true,
+     "s": "4133fba768",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Jewels",
+      "resmi": []
+     }
+    },
+    {
+     "code": "NOTDELAYED",
+     "reward": "1000 Money, 25 Jewels",
+     "s": "15e9f9e7d5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1000 Money, 25 Jewels",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FIRSTTRAINERS",
+     "reward": "200 Jewels",
+     "s": "84c22c64ba",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "200 Jewels",
+      "resmi": []
+     }
+    },
+    {
+     "code": "RELEASE",
+     "reward": "100 Jewels, 1k Berries",
+     "s": "56371283ec",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100 Jewels, 1k Berries",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Sukuna!",
+     "reward": "100 Jewels",
+     "s": "5a60a5c5d1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100 Jewels",
+      "resmi": []
+     }
+    },
+    {
+     "code": "DawnIsland!",
+     "reward": "100 Jewels",
+     "s": "71a2803006",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100 Jewels",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HOLIDAYS",
+     "reward": "100 Jewels",
+     "s": "6c6a0c1c21",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100 Jewels",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "MARINEFORD",
+     "reward": "100 Jewels",
+     "denSejak": "2026-12-25T20:49:32.261Z",
+     "firstSeenAt": "2026-12-25T21:01:57.056Z",
+     "date": "2026-12-25T20:49:32.261Z"
+    },
+    {
+     "code": "HAPPYHOLIDAYS",
+     "reward": "100 Jewels",
+     "denSejak": "2026-12-25T20:49:32.261Z",
+     "firstSeenAt": "2026-12-25T21:01:57.056Z",
+     "date": "2026-12-25T20:49:32.261Z"
+    }
+   ]
+  },
   "roblox:1-huss-per-click": {
    "nama": "+1 Huss Per Click",
    "slug": "1-huss-per-click",
-   "pemain": 6868,
+   "pemain": 5499,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -709,7 +842,7 @@
   "roblox:block-tower": {
    "nama": "Block Tower",
    "slug": "block-tower",
-   "pemain": 5004,
+   "pemain": 4063,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
