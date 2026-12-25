@@ -5572,3 +5572,15 @@ Kode:
 - BARU · **CHRISTMAS** — hadiah: Free Gamepass — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-25 13:24 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Garden Tower Defense · 20666 pemain · [deskripsi](https://www.roblox.com/games/108533757090220/)
+Versi 2026-12-25 13:19 UTC · berubah +1/−1 baris
+  + `December 25th - 🎁 Christmas Gift Hunt, Christmas Day FREE UNIT CHANCE, Secret Santa Mystery Unit, 12 NEW Units, PvP Mode Season 14 and MORE`
+  − `December 19th - 🎅 Festive Frenzy CONTINUES, Freeze Mode, Santa's Showdown Survival Mode, Endless Mode, Elf Gnomestoker, Peppermintnado and `
+Kode: tidak ada
+Catatan AI: UPDATE AT 1.5M LIKES adalah target like, bukan kode.
+
+**Tanpa kode & tanpa catatan (1):** Asylum Life (berubah +4/−4 baris)
+

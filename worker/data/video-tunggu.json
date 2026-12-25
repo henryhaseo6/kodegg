@@ -4,7 +4,7 @@
   "roblox:1-bow-forge": {
    "nama": "+1 Bow Forge",
    "slug": "1-bow-forge",
-   "pemain": 1572,
+   "pemain": 1966,
    "jenis": "baru",
    "sejak": "2026-12-25T13:07:12.100Z",
    "kode": [
@@ -14,27 +14,13 @@
      "baru": true,
      "resmi": true,
      "s": "34e70a8738",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏹 SHOOT = +1 DAMAGE! 🔥\n🔄 Rebirth = +1 ARROW every shot\n\n⚒️ Forge your Loot into bows\n💀 Fight through hordes of monsters\n🗼 Climb the Spire for rare drops\n🐺 Roll Kin for huge boosts\n💤 Earn while offline\n\n🎁 CODE: EVERFROST\n\n👍 Like & ⭐ Favorite for updates!"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "TESTCODE",
      "reward": "15 Coins and 135 EXP",
      "s": "ddc5f1b9fa",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "15 Coins and 135 EXP",
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -50,7 +36,7 @@
   "roblox:dream-car-collection": {
    "nama": "Dream Car Collection",
    "slug": "dream-car-collection",
-   "pemain": 979,
+   "pemain": 1358,
    "jenis": "baru",
    "sejak": "2026-12-25T13:07:12.100Z",
    "kode": [
@@ -60,130 +46,62 @@
      "baru": true,
      "resmi": true,
      "s": "fdbf68e426",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🚨🎄Christmas Event all day!\n🎁 CODE \"CHRISTMAS\" -> Free Gamepass!\n\n👋 Welcome to Dream Car Collection! \n\n💵 CARS EARN AND CRATES GROW WHILE OFFLINE 🤑 \n\n🏁Race for all-or-nothing with friends!\n🪞120+ Shiny, Realistic Cars \n🏎️Realistic Open World Driving [ALPHA]\n🧼ASMR Ca…"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "LARP",
      "reward": "3 Crate Roll Luck Potions",
      "resmi": true,
      "s": "76bc8df2e2",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3 Crate Roll Luck Potions",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…dits\n\n🏁━━━🏎️💨━━━━🏎️💨━━━🏁\n\nHOW TO PLAY: \n🍀Spawn lucky crates and buy one\n🏎️Place & Open for a car  \n💎Add to collection to start earning $$$\n🧗Keep going to get your dream cars!\n\n[BETA] -> expect big updates and bugs as the game is new!\n🤫ps. use code \"LARP\" for a luck boost!"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "SPINCHRISTMAS",
      "reward": "1 reward spin with a 1% chance at a Dream Car Container",
      "s": "730bb4245a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 reward spin with a 1% chance at a Dream Car Container",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "LASTLAP",
      "reward": "1 free Race Car Pack at Rebirth 16+ or 5,000 Gems at Rebirth 15 and below",
      "s": "59d01212d5",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 free Race Car Pack at Rebirth 16+ or 5,000 Gems at Rebirth 15 and below",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "CARSMASDISCORD",
      "reward": "Reward Spin (1% 10,000 Gems chance)",
      "s": "e121ee5d50",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Reward Spin (1% 10,000 Gems chance)",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "SLEIGHBELLS",
      "reward": "Reward Spins (1% Race Car Pack chance)",
      "s": "2456eaedc1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Reward Spins (1% Race Car Pack chance)",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "SECRETGLOW",
      "reward": "Hazard Stripes Underglow",
      "s": "97fee70d25",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Hazard Stripes Underglow",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "BLACKICE",
      "reward": "Blackmarket Pack",
      "s": "daa45cacf7",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Blackmarket Pack",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "COOKIES",
      "reward": "500 Cookies",
      "s": "dd6425d217",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "500 Cookies",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "HOLYGEMS",
      "reward": "5,000 Gems",
      "s": "86fa561da9",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "5,000 Gems",
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -196,45 +114,114 @@
     }
    ]
   },
-  "roblox:tumble-dash": {
-   "nama": "Tumble Dash",
-   "slug": "tumble-dash",
-   "pemain": 2068,
-   "jenis": "susulan",
-   "sejak": "2026-12-25T13:07:12.100Z",
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 69688,
+   "jenis": "baru",
+   "sejak": "2026-12-25T13:24:32.771Z",
    "kode": [
     {
-     "code": "TUMBLEDASH2M",
-     "reward": "30 Coins and 1 Storm Sigil",
-     "s": "7ac4e69fdb",
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Normal Style Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "674b4cc47c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-25T12:59:33.566Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586005482420572181",
+        "teks": "# NEW CODES\n\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins\nSPINS_TEST_CODE = 5 Normal Style Spins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "UPDATE_101",
+     "reward": "5 Lucky Style Spins",
+     "resmi": true,
+     "s": "fd34e0631d",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "RoCodes.gg"
       ],
-      "hadiahSumber": "30 Coins and 1 Storm Sigil",
-      "resmi": []
+      "hadiahSumber": "5 Lucky Style Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-25T12:59:33.566Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586005482420572181",
+        "teks": "# NEW CODES\n\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins\nSPINS_TEST_CODE = 5 Normal Style Spins"
+       },
+       {
+        "asal": "Volleyball Legends #「⚡」codes (dimasukkan manual)",
+        "waktu": "2026-12-19T16:41:00Z",
+        "teks": "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRY_CHRISTMAS",
+     "reward": "5 Lucky Style Spins",
+     "resmi": true,
+     "s": "f1b4fb3312",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Lucky Style Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-25T12:59:33.566Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586005482420572181",
+        "teks": "# NEW CODES\n\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins\nSPINS_TEST_CODE = 5 Normal Style Spins"
+       },
+       {
+        "asal": "Volleyball Legends #「⚡」codes (dimasukkan manual)",
+        "waktu": "2026-12-19T16:41:00Z",
+        "teks": "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LEAD_FEET_IS_BACK",
+     "reward": "5 Lucky Ability Spins",
+     "resmi": true,
+     "s": "674bb3700e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Lucky Ability Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-25T12:59:33.566Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586005482420572181",
+        "teks": "# NEW CODES\n\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins\nSPINS_TEST_CODE = 5 Normal Style Spins"
+       },
+       {
+        "asal": "Volleyball Legends #「⚡」codes (dimasukkan manual)",
+        "waktu": "2026-12-19T16:41:00Z",
+        "teks": "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins"
+       }
+      ]
      }
     }
-   ]
-  },
-  "roblox:drive-a-bed-downhill": {
-   "nama": "Drive a Bed Downhill",
-   "slug": "drive-a-bed-downhill",
-   "pemain": 2050,
-   "jenis": "susulan",
-   "sejak": "2026-12-25T12:54:30.616Z",
-   "kode": [
+   ],
+   "titip": [
     {
-     "code": "RELEASE",
-     "reward": "375 Cash",
-     "s": "d7d3640305",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "375 Cash",
-      "resmi": []
-     }
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Normal Style Spins",
+     "sejak": "2026-12-25T12:59:33.566Z",
+     "resmi": true,
+     "date": "2026-12-25T12:59:33.566Z"
     }
    ]
   }
