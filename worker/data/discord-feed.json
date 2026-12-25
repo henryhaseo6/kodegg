@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T07:01:24.740Z",
+ "updatedAt": "2026-12-25T07:42:55.310Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,111 +31,15 @@
   "1583710403215630387": "1585887760495935551",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585820773468217499",
-  "1584114733475438642": "1585915044300988627",
+  "1584114733475438642": "1585923661230243864",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1585904631068889184",
   "1584636479571886150": "1585866538316202082",
   "1584951581517021235": "1585904168831418564",
   "1585613661584494734": "1585832962186805248",
-  "1585708586577952921": "1585904310087319554"
+  "1585708586577952921": "1585918763344072735"
  },
  "pesan": [
-  {
-   "id": "1583567162088493127",
-   "waktu": "2026-12-18T19:30:32.697000+00:00",
-   "game": "driving-empire",
-   "platform": "roblox",
-   "server": "Driving Empire Community",
-   "url": "https://discord.com/channels/706613146156138557/706630209566146612/1583561704866971842",
-   "channelAsal": "Driving Empire Community #announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Announcement Ping 📣 We have temporarily disabled races for the time being as we look into an issue, we will report here once they are back up."
-  },
-  {
-   "id": "1583568156855771187",
-   "waktu": "2026-12-18T19:34:29.868000+00:00",
-   "game": "driving-empire",
-   "platform": "roblox",
-   "server": "Driving Empire Community",
-   "url": "https://discord.com/channels/706613146156138557/706630209566146612/1583563182017089598",
-   "channelAsal": "Driving Empire Community #announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@everyone"
-  },
-  {
-   "id": "1583584815297339548",
-   "waktu": "2026-12-18T20:40:41.550000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583580413538996387",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "kode": [
-    {
-     "code": "MAJORSNOWFLAKEBOOST",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
-   "kandidat": [
-    {
-     "kode": "MAJORSNOWFLAKEBOOST",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "# Major Weekend Event We've activated a **+50%** boost on the snowflake currency ( Only for the weekend so make full use of it NOW! ) Use Code: ``MAJORSNOWFLAKEBOOST`` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders ||@everyone||",
-   "ai": true
-  },
-  {
-   "id": "1583585066968158422",
-   "waktu": "2026-12-18T20:41:41.553000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583580748550639719",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "This event stacks ontop of the Weekend Event"
-  },
-  {
-   "id": "1583598468411432981",
-   "waktu": "2026-12-18T21:34:56.706000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1583594586872225947",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hey guys check <#1583589661882974369> we're hosting a 250k Robux giveaway"
-  },
-  {
-   "id": "1583602456833826977",
-   "waktu": "2026-12-18T21:50:47.620000+00:00",
-   "game": "attack-on-titan-revolution",
-   "platform": "roblox",
-   "server": "Attack on Titan Revolution [AoTR]",
-   "url": "https://discord.com/channels/1035306790222561414/1156739228235993088/1583520348169707652",
-   "channelAsal": "Attack on Titan Revolution [AoTR] #📣︱announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Event will release on Sunday"
-  },
-  {
-   "id": "1583612973836935190",
-   "waktu": "2026-12-18T22:32:35.069000+00:00",
-   "game": "driving-empire",
-   "platform": "roblox",
-   "server": "Driving Empire Community",
-   "url": "https://discord.com/channels/706613146156138557/706630209566146612/1583600785957191691",
-   "channelAsal": "Driving Empire Community #announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello @everyone, we have taken away the surplus cash earned from the Winterfest races and the races are back to their normal reward values. Those who earned the surplus will be greeted with a message upon joining the game with the amount being taken from their wallets. The races "
-  },
   {
    "id": "1583622542361370772",
    "waktu": "2026-12-18T23:10:36.383000+00:00",
@@ -15001,6 +14905,128 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136310978216415310> TO ANNA: A Letter with a Lingering Scent of Plants I hope this letter reaches you safely. I also hope you stay safe and h",
+   "ai": true
+  },
+  {
+   "id": "1585918763344072735",
+   "waktu": "2026-12-25T07:14:58.127000+00:00",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1585916989916971019",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# Sword x Staff Christmas Fan Art Contest Now Live! Trees aglow, presents tucked away, reindeer and snowmen ready... Kanstein's Christmas Eve awaits your magic! 🎄 Draw your favorite characters in their Christmas best, capture a heartwarming moment at the party, or bring a sweet "
+  },
+  {
+   "id": "1585920910785912832",
+   "waktu": "2026-12-25T07:07:55.309Z",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1585916989916971019",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Sword x Staff Christmas Fan Art Contest Now Live! Trees aglow, presents tucked away, reindeer and snowmen ready... Kanstein's Christmas Eve awaits your magic! 🎄 Draw your favorite characters in their Christmas best, capture a heartwarming moment at the party, or bring a sweet ",
+   "dihapus": true
+  },
+  {
+   "id": "1585923044432551997",
+   "waktu": "2026-12-25T07:31:46.018Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [
+    {
+     "code": "UPDATESOON",
+     "reward": "5 Race Spins + 2 Blessing Spins",
+     "endsAt": null
+    },
+    {
+     "code": "XMAS",
+     "reward": "25 Race Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "XMAS",
+     "status": "baru"
+    },
+    {
+     "kode": "UPDATESOON",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "# 🎄❄️ XMAS FLOOR UPDATE ❄️🎄 The **XMAS Floor Update** drops <t:1798228800:F> ⏰ 🎁 That's <t:1798228800:R>! 🔔 **Hit \"Notify Me\" on the event so you don't miss it:** https://www.roblox.com/events/7194628697496879700 ## 🎟️ CODES 🎅 `XMAS` - **25 Race Spins** 🧬 ⏳ `UPDATESOON` - ",
+   "ai": true
+  },
+  {
+   "id": "1585923427984744490",
+   "waktu": "2026-12-25T07:32:10.468Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585923093296189441",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "if we can get 5k+ people to participate before the update I'll drop a 30 race spin code",
+   "ai": true
+  },
+  {
+   "id": "1585923464827768893",
+   "waktu": "2026-12-25T07:32:46.072Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585923242630062171",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<t:1798225200:t>",
+   "ai": true
+  },
+  {
+   "id": "1585923515125731390",
+   "waktu": "2026-12-25T07:32:50.801Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585923262465052808",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "update time ^",
+   "ai": true
+  },
+  {
+   "id": "1585923661230243864",
+   "waktu": "2026-12-25T07:34:11.974Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585923602929291309",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "the time is auto converted for u",
    "ai": true
   }
  ]
