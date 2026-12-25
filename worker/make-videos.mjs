@@ -18,6 +18,8 @@ import { gameSlug } from "./src/games.mjs";
 import { bacaRoblox, bacaArsip } from "./src/roblox-store.mjs";
 import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } from "./video/pending-thumbs.mjs";
 import { saringSusulan } from "./video/susulan.mjs";
+import { kunciGame, pilahIzin, segarkanMobile, segarkanRoblox, susunAntrean, titipan, titipanPromo, titipanSemua } from "./video/antre-cek.mjs";
+import { pembuatBukti } from "./video/bukti-kode.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
@@ -37,6 +39,13 @@ const TMP = resolve(HERE, "../_video-tmp");
 const STATE_PATH = resolve(DATA, "video-state.json");
 const PENDING_PL = resolve(DATA, "pending-playlists.json"); // playlist gagal (rate-limit) → retry run berikutnya
 const PENDING_VID = resolve(DATA, "pending-videos.json"); // kandidat yg tak muat RENDER_MAX → antri run berikutnya
+// CEK EDITOR (video/antre-cek.mjs): "1" = video menunggu putusan sesi editor. Saklarnya Variable
+// VIDEO_TUNGGU_EDITOR di GitHub; "0" = terbit langsung seperti sebelum 25 Des 2026.
+const TUNGGU_EDITOR = process.env.VIDEO_TUNGGU_EDITOR === "1";
+const TUNGGU_PATH = resolve(DATA, "video-tunggu.json");
+// Workflow mengisi VIDEO_IZIN dengan salinan TERBARU dari main; berkas di repo tak disentuh run ini.
+const IZIN_PATH = process.env.VIDEO_IZIN || resolve(DATA, "video-izin.json");
+const SUSULAN_ANTRE = 10; // game susulan yang dititipkan ke editor sekaligus
 // Batas UPLOAD otomatis/hari. Diukur ULANG 3 Agu 2026 dari Google Cloud console:
 // 47 upload = 9.810 unit → ~209 unit/video EFEKTIF (termasuk thumbnail, playlist,
 // sync per jam), bukan ~188 seperti perkiraan 23 Jul. Artinya langit-langit nyata
@@ -252,6 +261,7 @@ const hariPT = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_
 // mau menahan (mis. saat menguji).
 const PRIVACY = process.env.YT_PRIVACY || "public";
 const DRY_RUN = process.env.DRY_RUN === "1"; // render + simpan lokal, TANPA upload
+const ANTRE = process.argv.includes("--antre"); // susun antrean cek editor saja (video/antre-cek.mjs)
 const CHECK = process.argv.includes("--check"); // cek ADA kerja video? exit 0=ada, 1=tidak (tanpa deps berat)
 const REVIEW = resolve(HERE, "../_video-review");
 const OUTDIR = resolve(HERE, "../_video-out"); // video utk upload manual (di-artifact-kan CI)
@@ -712,14 +722,14 @@ async function buildCandidates(state) {
   // pemain yang sama dengan jalur kode-baru.
   // Gabungkan kode resmi (Discord / deskripsi) ke kandidat game-nya, atau buat
   // kandidat baru. Mengembalikan "game:KODE" yang benar-benar ditambahkan.
-  const masukkanResmi = (id, kode0) => {
+  const masukkanResmi = (id, kode0, { gerbang = true } = {}) => {
     const g = rb.games[id]; if (!g) return [];
     const kode = kode0.filter((c) => !checkSet.has(chkKey(id, c.code)) && !(c.ejaan && checkSet.has(chkKey(id, c.ejaan)))); // sumber menandai CEK DULU
     if (!kode.length) return [];
     const active = rb.active.filter((c) => c.game === id);
     const ada = out.find((c) => c.platform === "ROBLOX" && c.id === id);
     if (ada) {
-      perkayaKeterangan(ada.newCodes, new Map(kode.map((k) => [`${id}:${k.code.toLowerCase()}`, ketKode(k)])), () => id);
+      if (gerbang) perkayaKeterangan(ada.newCodes, new Map(kode.map((k) => [`${id}:${k.code.toLowerCase()}`, ketKode(k)])), () => id);
       const sudah = new Set(ada.newCodes.map((n) => String(n.code).toLowerCase()));
       const tambahan = kode.filter((c) => !sudah.has(c.code.toLowerCase()) && !(c.ejaan && sudah.has(c.ejaan.toLowerCase())));
       if (!tambahan.length) return [];
@@ -727,7 +737,7 @@ async function buildCandidates(state) {
       ada.activeCount = countAll(active, ada.newCodes);
       return tambahan.map((c) => `${id}:${c.code}`);
     }
-    if (puncakPemain(g) < KODEBARU_MIN_PEAK) return [];
+    if (gerbang && puncakPemain(g) < KODEBARU_MIN_PEAK) return [];
     out.push({
       platform: "ROBLOX", id, name: g.name, displayName: namaKartu(id, g), slug: g.slug ?? id, players: g.players ?? 0, redeemNote: g.redeemNote ?? null, alias: g.alias ?? null,
       iconPath: resolve(ASSETS_ROBLOX, `${id}.png`), rank: g.players ?? 0,
@@ -749,13 +759,20 @@ async function buildCandidates(state) {
   } catch (e) { console.log(`[deskripsi] kode deskripsi tak terbaca: ${e.message}`); }
   if (dariDesk.length) console.log(`[deskripsi] ${dariDesk.length} kode resmi deskripsi (≤48 jam) masuk kandidat video: ${dariDesk.slice(0, 8).join(", ")}${dariDesk.length > 8 ? ", …" : ""}`);
 
+  // ROBLOX — KODE YANG MENUNGGU EDITOR sejak run sebelumnya. Jalur di atas cuma melihat kode run ini
+  // atau ≤48 jam; tanpa titipan, video yang menunggu lebih lama (Mac mati) hilang tanpa jejak.
+  // Sudah lolos gerbang pemain waktu masuk antrean, jadi tak digerbang lagi.
+  const antrean = readJSON(TUNGGU_PATH, null);
+  for (const [id, kode] of titipan(antrean, "ROBLOX", nowMs)) masukkanResmi(id, kode, { gerbang: false });
+
   // ROBLOX — game BARU masuk pantauan TANPA kode fresh (semua backfill lama) →
   // video "SEMUA KODE" hanya bila besar (≥ BULK_MIN); isinya kode lama, kurang
   // layak diumbar utk game sepi. One-shot (bulkGames); drop-nya ditangkap antrian.
-  for (const { game: id } of rbNewFile.bulkGames ?? []) {
+  const titipSemua = new Set(titipanSemua(antrean, nowMs));
+  for (const id of new Set([...(rbNewFile.bulkGames ?? []).map((b) => b.game), ...titipSemua])) {
     const g = rb.games[id]; if (!g) continue;
     if (rbNewByGame[id] || ytpl[id] || out.some((c) => c.id === id)) continue;
-    if ((g.players ?? 0) < BULK_MIN_PLAYERS) continue;
+    if ((g.players ?? 0) < BULK_MIN_PLAYERS && !titipSemua.has(id)) continue;
     const active = rb.active.filter((c) => c.game === id);
     if (active.length === 0) continue;
     out.push({
@@ -816,6 +833,19 @@ async function buildCandidates(state) {
       newCodes: freshCodes, activeCount: countAll(active, freshCodes, true), fetchedAt: mNewFile.generatedAt,
     });
   }
+  // MOBILE — kode yang menunggu editor sejak run sebelumnya, disamakan dengan data terkini.
+  for (const [id, kode] of titipan(antrean, "MOBILE", nowMsM)) {
+    const active = mc.active.filter((c) => c.game === id), ada = out.find((c) => c.platform === "MOBILE" && c.id === id);
+    const sudah = new Set((ada?.newCodes ?? []).map((n) => String(n.code).toLowerCase()));
+    const tambah = segarkanMobile(kode, active).filter((c) => !sudah.has(String(c.code).toLowerCase())).map((c) => ({ code: c.code, reward: c.reward ?? "", ...umurKode(c), ...ketKode(c) }));
+    if (!tambah.length) continue;
+    if (ada) { ada.newCodes = [...ada.newCodes, ...tambah]; ada.activeCount = countAll(active, ada.newCodes, true); continue; }
+    out.push({
+      platform: "MOBILE", id, name: catById[id]?.name ?? active[0]?.gameName ?? id, slug: gameSlug(id), players: 0,
+      iconPath: resolve(ASSETS_GAMES, `${id}.png`), rank: 1e9,
+      newCodes: tambah, activeCount: countAll(active, tambah, true), fetchedAt: mNewFile.generatedAt,
+    });
+  }
   // Dedup by universeId: buang kandidat ROBLOX yg universeId-nya SUDAH punya
   // video/playlist di id LAIN (kasus flip-flop nama → id baru, mis. dog-race vs
   // roblox-dog-race). Cegah Short & playlist DOBEL — 1 game = 1 seri video.
@@ -846,7 +876,7 @@ async function buildCandidates(state) {
     // Roblox: hadiah, ejaan, dan jumlah kodenya diambil dari halaman game (video/halaman-game.mjs).
     const hal = mobile ? null : await halaman(c.slug);
     if (hal) {
-      const semula = c.newCodes;
+      const semula = c.newCodes.some((n) => n.titipan) ? perkayaKeterangan(segarkanRoblox(c.newCodes, hal), infoDiscord(), () => c.id) : c.newCodes;
       const hidup = samakanKode(semula, hal);
       c.newCodes = benarBaru(hidup, (nc) => !sudahTercakup(state, c, nc));
       if (!hidup.length) console.log(`  ⏭ skip ${c.id}: kode barunya sudah mati atau diragukan di halaman (${semula.slice(0, 5).map((n) => n.code).join(", ")})`);
@@ -855,6 +885,7 @@ async function buildCandidates(state) {
       c.activeCount = jumlahAktif(c.newCodes, hal);
     }
     siap.push(c);
+    c.kodeResmi = [...new Set([...aktif, ...c.newCodes].filter((n) => n.resmi).map((n) => n.code))]; // ditulis developer; petunjuk untuk editor
     c.allCodes = [...new Set([...kodeAktif, ...[...aktif, ...c.newCodes].flatMap((n) => (n.ejaan ? [n.code, n.ejaan] : [n.code]))])];
     // KARTU & DESKRIPSI disusun di sini, sesudah semua jalur (sumber, Discord,
     // deskripsi) selesai menambah kode — kode PEMICU paling depan (video/urutan-kode.mjs).
@@ -1054,7 +1085,7 @@ async function buildBacklog(state, batas) {
       // duplikat (A Dusty Trip, Build A Boat For Treasure, My Avatar, Realistic
       // Street Soccer, Tower Defense Simulator).
       allCodes: [...new Set([...pilih.tandai, ...active.flatMap((c) => (c.ejaan ? [c.code, c.ejaan] : [c.code]))])],
-      allMode: true, backlog: true,
+      allMode: true, backlog: true, kodeResmi: active.filter((c) => c.resmi).map((c) => c.code),
       // SENGAJA TANPA tandaiBaru — video borongan TIDAK BOLEH memasang badge/[NEW]
       // (keputusan 12 Agu 2026). Alasannya bukan estetika: game borongan justru
       // yang baru MASUK pantauan kita, jadi kode lamanya berulang kali ber-firstSeen
@@ -1120,7 +1151,8 @@ function buildPromoCandidate(state, now) {
   const promo = rb.promo ?? {};
   const active = promo.active ?? [];
   if (active.length === 0) return null;
-  const baru = active.filter((c) => c.firstSeenAt === promo.updatedAt && !state.posted[`promo:${c.code}`]);
+  const titip = titipanPromo(readJSON(TUNGGU_PATH, null)); // kode promo yang masih menunggu editor
+  const baru = active.filter((c) => (c.firstSeenAt === promo.updatedAt || titip.has(String(c.code).toLowerCase())) && !state.posted[`promo:${c.code}`]);
   const perluRekap = state.promoMonth !== bulanWIB(now);
   if (baru.length === 0 && !perluRekap) return null; // tak ada kode baru & rekap bulan ini sudah
   const allMode = baru.length === 0; // rekap = "semua kode aktif"; ada baru = "kode baru"
@@ -1131,6 +1163,55 @@ function buildPromoCandidate(state, now) {
     newCodes: baru, activeCount: active.length, fetchedAt: promo.updatedAt, allMode,
     displayCodes: pickDisplay(baru, active), descCodes: pickDisplay(baru, active, false, DESC_MAX),
   };
+}
+
+/**
+ * Semua kandidat video run ini (antrean + kode baru + promo), dipilah menurut putusan editor.
+ * `siap` boleh dirender; `tunggu` belum diperiksa. Saklar mati → semuanya `siap`.
+ */
+async function kumpulkanKandidat(state, now) {
+  const fresh = await buildCandidates(state);
+  // Vertikal PROMO Roblox: video tiap bulan (rekap) ATAU saat ada kode promo baru.
+  const promoC = buildPromoCandidate(state, now);
+  if (promoC) fresh.unshift(promoC);
+  // ANTRIAN VIDEO: kandidat yg run lalu tak muat RENDER_MAX. Sinyal "kode baru"
+  // sekali-jalan (bulkGames & new-codes cuma ada di run impor) → yg ke-drop hilang
+  // permanen kalau tak diantrikan. Diproses DULUAN biar tak keburu basi.
+  const pending = readJSON(PENDING_VID, []).map((d) => ({ ...d, iconPath: iconFor(d) }));
+  const seen = new Set();
+  const semua = [...pending, ...fresh].filter((c) => {
+    if (seen.has(c.id)) return false; // dedup: antrian menang atas fresh (lebih lama)
+    seen.add(c.id);
+    return c.isPromo || c.newCodes.some((nc) => !sudahTercakup(state, c, nc)); // buang yg semua kodenya sudah divideokan
+  });
+  // PRIORITAS slot upload (kuota API ~45/hari): game player TERBESAR duluan → game
+  // gede (mis. RIVALS 241K) tak kebuang ke manual saat hari rame. Promo tetap depan.
+  semua.sort((a, b) => (b.isPromo ? 1 : 0) - (a.isPromo ? 1 : 0) || (b.rank ?? b.players ?? 0) - (a.rank ?? a.players ?? 0)); // rank: mobile=1e9 (prioritas), roblox=players
+  const { lolos, tunggu, batal } = pilah(state, semua);
+  return { siap: lolos, tunggu, batal, jumlahPending: pending.length, jumlahFresh: fresh.length };
+}
+
+let _izin = null;
+const izinEditor = () => (_izin ??= readJSON(IZIN_PATH, { game: {} }));
+const pilah = (state, kandidat) => (TUNGGU_EDITOR ? pilahIzin(kandidat, izinEditor(), (c, nc) => !sudahTercakup(state, c, nc)) : { lolos: kandidat, tunggu: [], batal: [] });
+
+/** Game susulan yang sudah boleh terbit (`siap`, paling banyak `batas`) dan yang masih menunggu editor. */
+async function kumpulkanSusulan(state, batas, kecuali = []) {
+  if (!TUNGGU_EDITOR) return { siap: saringSusulan(await buildBacklog(state, batas), kecuali), tunggu: [] };
+  const { lolos, tunggu } = pilah(state, saringSusulan(await buildBacklog(state, Infinity), kecuali));
+  return { siap: lolos.slice(0, Math.max(0, batas)), tunggu: tunggu.slice(0, SUSULAN_ANTRE) };
+}
+
+/** Tulis antrean editor. Yang sudah disetujui tapi belum terbit ikut, supaya kodenya tetap dititipkan. */
+function tulisAntrean(kandidat, now) {
+  const bukti = kandidat.length ? pembuatBukti({
+    feed: readJSON(resolve(DATA, "discord-feed.json"), null), teks: readJSON(resolve(DATA, "discord-teks.json"), {}).teks,
+    deskripsi: readJSON(resolve(DATA, "roblox-deskripsi", "terkini.json"), {}).game,
+    roblox: readJSON(resolve(DATA, "roblox-codes.json"), {}).active, mobile: readJSON(resolve(DATA, "codes.json"), {}).active,
+  }) : null;
+  const isi = JSON.stringify(TUNGGU_EDITOR ? susunAntrean(kandidat, readJSON(TUNGGU_PATH, null), izinEditor(), +now, bukti) : { v: 1, game: {} }, null, 1) + "\n";
+  let lama = null; try { lama = readFileSync(TUNGGU_PATH, "utf8"); } catch { /* belum ada */ }
+  if (isi !== lama) writeFileSync(TUNGGU_PATH, isi);
 }
 
 async function main() {
@@ -1158,17 +1239,28 @@ async function main() {
   // Mode --check: tentukan ADA kerja video/playlist tanpa render/upload/deps berat.
   // Dipakai CI utk melewati install deps video (canvas/ffmpeg/edge-tts) & render
   // pada run tanpa video (hemat menit Actions). Exit 0=ada kerja, 1=tidak.
+  // Mode --antre: hanya menyusun antrean editor. Dipanggil sebelum data disimpan, supaya antreannya
+  // sudah ada di main waktu sesi editor berikutnya jalan. Tanpa render, tanpa API apa pun.
+  if (ANTRE) {
+    // Saklar mati: antreannya dibiarkan, supaya yang sedang menunggu ikut diterbitkan langkah video.
+    if (!TUNGGU_EDITOR) { console.log("antrean cek editor: mati (VIDEO_TUNGGU_EDITOR)"); return; }
+    const k = await kumpulkanKandidat(state, now), semua = [...k.siap, ...k.tunggu];
+    const s = BACKLOG_OFF ? { tunggu: [] } : await kumpulkanSusulan(state, 0, semua);
+    tulisAntrean([...semua, ...s.tunggu], now);
+    console.log(`antrean cek editor: ${k.tunggu.length} video menunggu, ${s.tunggu.length} susulan menunggu, ${k.siap.length} sudah disetujui, ${k.batal.length} ditahan${k.tunggu.length ? ` — ${k.tunggu.slice(0, 8).map((c) => c.name).join(", ")}` : ""}`);
+    return;
+  }
+
   if (CHECK) {
-    const cands = (await buildCandidates(state)).filter((c) => c.newCodes.some((nc) => !sudahTercakup(state, c, nc)));
-    const promoC = buildPromoCandidate(state, now);
-    const pv = readJSON(PENDING_VID, []).length, pp = readJSON(PENDING_PL, []).length;
+    const { siap, tunggu } = await kumpulkanKandidat(state, now);
+    const pp = readJSON(PENDING_PL, []).length;
     // Susulan WAJIB ikut dihitung. Tanpa ini CI menyimpulkan "tak ada kerja" lalu
     // melewati install deps video — dan itu terjadi justru di malam sepi, yaitu
     // malam yang kuotanya paling banyak tersisa dan paling butuh borongan.
     const bl = !BACKLOG_OFF && jamPT(now) >= BACKLOG_HOUR_PT && batasHarian(state) - state.todayCount > 0
-      ? (await buildBacklog(state, RENDER_MAX)).length : 0;
-    const kerja = cands.length + (promoC ? 1 : 0) + pv + pp + bl;
-    console.log(`cek video: ${kerja} unit (fresh ${cands.length}, promo ${promoC ? 1 : 0}, antri-vid ${pv}, antri-pl ${pp}, susulan ${bl})`);
+      ? (await kumpulkanSusulan(state, RENDER_MAX, siap)).siap.length : 0;
+    const kerja = siap.length + pp + bl;
+    console.log(`cek video: ${kerja} unit (video ${siap.length}, antri-pl ${pp}, susulan ${bl}; menunggu editor ${tunggu.length})`);
     process.exit(kerja > 0 ? 0 : 1);
   }
 
@@ -1253,23 +1345,8 @@ async function main() {
   }
 
   const tanpaPlaylist = []; // VIDEO_SKIP_PLAYLIST: dibuatkan playlist manual
-  const fresh = await buildCandidates(state);
-  // Vertikal PROMO Roblox: video tiap bulan (rekap) ATAU saat ada kode promo baru.
-  const promoC = buildPromoCandidate(state, now);
-  if (promoC) fresh.unshift(promoC);
-  // ANTRIAN VIDEO: kandidat yg run lalu tak muat RENDER_MAX. Sinyal "kode baru"
-  // sekali-jalan (bulkGames & new-codes cuma ada di run impor) → yg ke-drop hilang
-  // permanen kalau tak diantrikan. Diproses DULUAN biar tak keburu basi.
-  const pending = readJSON(PENDING_VID, []).map((d) => ({ ...d, iconPath: iconFor(d) }));
-  const seen = new Set();
-  let candidates = [...pending, ...fresh].filter((c) => {
-    if (seen.has(c.id)) return false; // dedup: antrian menang atas fresh (lebih lama)
-    seen.add(c.id);
-    return c.isPromo || c.newCodes.some((nc) => !sudahTercakup(state, c, nc)); // buang yg semua kodenya sudah divideokan
-  });
-  // PRIORITAS slot upload (kuota API ~45/hari): game player TERBESAR duluan → game
-  // gede (mis. RIVALS 241K) tak kebuang ke manual saat hari rame. Promo tetap depan.
-  candidates.sort((a, b) => (b.isPromo ? 1 : 0) - (a.isPromo ? 1 : 0) || (b.rank ?? b.players ?? 0) - (a.rank ?? a.players ?? 0)); // rank: mobile=1e9 (prioritas), roblox=players
+  const kumpulan = await kumpulkanKandidat(state, now);
+  const candidates = kumpulan.siap;
   let remaining = batasHarian(state) - state.todayCount;
   // Plafon habis, tapi harinya masih panjang. Batas channel YouTube itu jendela
   // BERGULIR, bukan penanggalan — yang ditolak pukul 06:00 sering diterima lagi
@@ -1310,7 +1387,8 @@ async function main() {
   // Angka dalam kurung = kandidat MENTAH sebelum disaring, jadi sengaja tak
   // menjumlah ke angka pertama. Ditulis eksplisit "dari" supaya tak terbaca
   // sebagai penjumlahan yang meleset.
-  console.log(`kandidat: ${candidates.length} perlu video (dari ${pending.length} antrean + ${fresh.length} terdeteksi; sisanya sudah divideokan) | slot upload hari ini: ${Math.max(0, remaining)}/${batasHarian(state)}`);
+  if (TUNGGU_EDITOR) console.log(`cek editor: ${kumpulan.tunggu.length} video menunggu diperiksa${kumpulan.tunggu.length ? ` (${kumpulan.tunggu.slice(0, 8).map((c) => c.name).join(", ")})` : ""}, ${kumpulan.batal.length} ditahan`);
+  console.log(`kandidat: ${candidates.length} perlu video (dari ${kumpulan.jumlahPending} antrean + ${kumpulan.jumlahFresh} terdeteksi; sisanya sudah divideokan${TUNGGU_EDITOR ? " atau menunggu editor" : ""}) | slot upload hari ini: ${Math.max(0, remaining)}/${batasHarian(state)}`);
   // BORONGAN SUSULAN di jam terakhir sebelum kuota reset. Ditaruh SETELAH sort
   // supaya selalu di buntut: kode baru tak boleh kalah oleh susulan, betapa pun
   // ramai game-nya. Slot yang diisi = sisa kuota hari ini, dipotong RENDER_MAX.
@@ -1337,7 +1415,7 @@ async function main() {
     // field di record KODE dan di entri log). Himpunannya selalu kosong, jadi
     // semua lolos. Pindah ke video/susulan.mjs supaya ada tesnya + alarm bila
     // field identitas berganti nama lagi.
-    const susulan = saringSusulan(await buildBacklog(state, muat), candidates);
+    const susulan = (await kumpulkanSusulan(state, muat, [...candidates, ...kumpulan.tunggu])).siap;
     if (susulan.length) {
       candidates.push(...susulan);
       console.log(`borongan susulan (jam ${jamPT(now)} PT, sisa kuota ${remaining}): +${susulan.length} game belum pernah ada videonya — ${susulan.slice(0, 3).map((c) => `${c.name} (${c.players})`).join(", ")}${susulan.length > 3 ? ", …" : ""}`);
@@ -1345,6 +1423,11 @@ async function main() {
       console.log(`borongan susulan: tak ada game tersisa yang memenuhi syarat (≥${BACKLOG_MIN_PLAYERS} pemain, belum ada video).`);
     }
   }
+  // Ditulis sebelum merender (run bisa dibatalkan di tengah) dan sekali lagi di akhir tanpa yang sudah terbit.
+  const terbit = new Set();
+  const susulanTunggu = TUNGGU_EDITOR && !BACKLOG_OFF ? (await kumpulkanSusulan(state, 0, [...candidates, ...kumpulan.tunggu])).tunggu : [];
+  const simpanAntrean = () => { if (!DRY_RUN) tulisAntrean([...candidates.filter((c) => !c.backlog && !terbit.has(kunciGame(c))), ...kumpulan.tunggu, ...susulanTunggu], now); };
+  if (TUNGGU_EDITOR) simpanAntrean();
   if (candidates.length === 0) { console.log("tak ada kode baru → tak ada video."); writeFileSync(PENDING_VID, "[]\n"); return; }
   const canUpload = ytConfigured() && !DRY_RUN;
   if (!canUpload && !DRY_RUN) console.log("YT belum di-set (YT_CLIENT_ID/SECRET/REFRESH_TOKEN) — semua video dirender utk upload manual. Lihat DEPLOY-YOUTUBE.md.");
@@ -1589,6 +1672,7 @@ async function main() {
         simpanManual("YT belum di-set");
       }
       // Mark posted KECUALI ke-antri retry gara2 kuota (biar diulang run berikut).
+      if (!quotaManual) terbit.add(kunciGame(c));
       if (!quotaManual) for (const code of c.allCodes ?? c.newCodes.map((n) => n.code)) tandaiPosted(state, ck(c.id, code, c.platform));
       if (!quotaManual && c.isPromo) {
         // Rekap bulan ini beres + semua kode promo saat ini ditandai (jangan
@@ -1637,7 +1721,7 @@ async function main() {
       })();
       const muatSebelumReset = Math.max(0, Math.floor((kePT00 - perVideo) / Math.max(0.2, perVideo)));
       const jatah = Math.min(remaining, RENDER_MAX, muatWaktu, muatSebelumReset);
-      const lanjut = jatah > 0 ? await buildBacklog(state, jatah) : [];
+      const lanjut = jatah > 0 ? (await kumpulkanSusulan(state, jatah, kumpulan.tunggu)).siap : [];
       if (lanjut.length) {
         gelombang += 1;
         picks = lanjut;
@@ -1651,6 +1735,7 @@ async function main() {
   if (!DRY_RUN) {
     const seenP = new Set(), merged = [...requeue, ...overflow].filter((c) => !seenP.has(c.id) && seenP.add(c.id));
     writeFileSync(PENDING_VID, JSON.stringify(merged.map(({ iconPath, ...d }) => d), null, 2) + "\n");
+    simpanAntrean();
     if (requeue.length) console.log(`(${requeue.length} game diantrikan retry — kuota upload habis run ini)`);
   }
   if (!DRY_RUN) {

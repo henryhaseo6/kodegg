@@ -251,6 +251,23 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node worker/panduan.mjs setujui
 
+      # ANTREAN CEK EDITOR (25 Des 2026): video kode baru menunggu diperiksa sesi editor dulu, lihat
+      # worker/video/antre-cek.mjs. Disusun SEBELUM data disimpan supaya antreannya sudah ada di main
+      # waktu sesi editor berikutnya jalan. Situs & notifikasi tak ikut menunggu. Mematikannya: isi
+      # Variable VIDEO_TUNGGU_EDITOR = 0 di GitHub (video terbit langsung seperti dulu).
+      - name: Susun antrean video untuk dicek editor
+        timeout-minutes: 3
+        continue-on-error: true
+        env:
+          VIDEO_TUNGGU_EDITOR: ${{ vars.VIDEO_TUNGGU_EDITOR || '1' }}
+        run: |
+          # Catatan video dari run sebelumnya bisa lebih baru daripada checkout run ini (alasannya di
+          # langkah Auto-video di bawah).
+          git fetch -q origin main || true
+          git checkout -q origin/main -- worker/data/video-state.json worker/data/video-harian.json worker/data/video-tunggu.json 2>/dev/null || true
+          git show origin/main:worker/data/video-izin.json > "$RUNNER_TEMP/video-izin.json" 2>/dev/null && export VIDEO_IZIN="$RUNNER_TEMP/video-izin.json"
+          node worker/make-videos.mjs --antre
+
       - name: Simpan data
         id: simpan_data
         run: bash .github/skrip/commit-data.sh data
@@ -392,6 +409,8 @@ jobs:
           # butuh commit maupun deploy: ubah variabelnya di GitHub, run
           # berikutnya sudah memakainya lagi.
           VIDEO_FORMAT: ${{ vars.VIDEO_FORMAT }}
+          # 1 = video menunggu putusan sesi editor (worker/video/antre-cek.mjs), 0 = terbit langsung.
+          VIDEO_TUNGGU_EDITOR: ${{ vars.VIDEO_TUNGGU_EDITOR || '1' }}
           # BAHASA UTAMA VIDEO (17 Des 2026): id = format asal (Indonesia besar),
           # en = Inggris-utama untuk semua game, uji = separuh game Inggris (tetap per
           # game). Bahasa lain selalu ikut sebagai terjemahan judul/deskripsi. Game di
@@ -449,6 +468,9 @@ jobs:
           # adalah DI SINI, sesaat sebelum daftar disusun.
           git fetch -q origin main || true
           git checkout -q origin/main -- worker/data/video-state.json worker/data/video-harian.json 2>/dev/null || true
+          # Putusan editor TERBARU, dibaca dari luar repo: sesi editor menulisnya langsung ke main, dan
+          # kalau berkasnya ikut di-commit run ini, rebase bisa mengembalikan versi lamanya.
+          git show origin/main:worker/data/video-izin.json > "$RUNNER_TEMP/video-izin.json" 2>/dev/null && export VIDEO_IZIN="$RUNNER_TEMP/video-izin.json"
           node -e "const s=require('./worker/data/video-state.json');console.log('state video terbaru: '+s.date+' · '+s.todayCount+' terpakai')" || true
           # Cek dulu ADA kerja video (pakai fs saja, TANPA deps berat). Sebagian
           # besar run tak punya video baru → lewati install (~15-30 dtk) & render,

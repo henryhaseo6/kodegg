@@ -1,0 +1,142 @@
+// Antrean cek editor: video kode baru tak boleh terbit sebelum SETIAP kode yang tampil diputuskan.
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { kutip, pembuatBukti } from "../video/bukti-kode.mjs";
+import { UMUR_MS, kodeDitahan, kodeTampil, kunciGame, pilahIzin, segarkanMobile, segarkanRoblox, sidik, susunAntrean, terapkanPutusan, titipan, titipanPromo, titipanSemua } from "../video/antre-cek.mjs";
+
+const T = Date.parse("2026-12-25T12:00:00Z");
+const k = (code, reward = "", x = {}) => ({ code, reward, ...x });
+const kandidat = (x = {}) => {
+  const baru = x.newCodes ?? [k("XMAS", "3x Luck")], tampil = x.displayCodes ?? [...baru, k("LAMA", "100 Gems")];
+  return { platform: "ROBLOX", id: "ascendia-online", name: "Ascendia", slug: "ascendia-online", players: 5000, newCodes: baru, displayCodes: tampil, descCodes: tampil.slice(0, 8), activeCount: 5, allCodes: ["XMAS", "LAMA", "TUA"], ...x };
+};
+const G = "roblox:ascendia-online";
+const izinDari = (c, putusan) => terapkanPutusan(null, susunAntrean([c], null, null, T), [{ game: kunciGame(c), ...putusan }], T).izin;
+
+test("belum diperiksa → menunggu, juga kalau baru sebagian yang diperiksa", () => {
+  const c = kandidat();
+  assert.deepEqual(pilahIzin([c], null).tunggu, [c]);
+  assert.deepEqual(pilahIzin([c], { game: {} }).tunggu, [c]);
+  const sebagian = izinDari(c, { ok: ["XMAS"] });
+  assert.equal(pilahIzin([c], sebagian).lolos.length, 0);
+  assert.equal(pilahIzin([c], sebagian).tunggu.length, 1);
+});
+
+test("semua kode yang tampil disetujui → terbit apa adanya", () => {
+  const c = kandidat(), r = pilahIzin([c], izinDari(c, { ok: "semua" }));
+  assert.deepEqual(r, { lolos: [c], tunggu: [], batal: [] });
+});
+
+test("isi berubah sesudah disetujui → diperiksa lagi", () => {
+  const c = kandidat(), izin = izinDari(c, { ok: "semua" });
+  for (const ubah of [{ reward: "1x Luck" }, { endsAt: "2026-12-26T00:00:00Z" }, { kuota: true, kuotaJumlah: 500 }, { code: "Xmas" }]) {
+    const baru = { ...k("XMAS", "3x Luck"), ...ubah };
+    assert.equal(pilahIzin([kandidat({ newCodes: [baru] })], izin).tunggu.length, 1, JSON.stringify(ubah));
+  }
+  // Spasi, detik, dan catatan restart bukan perubahan isi.
+  const sama = k("XMAS", " 3x  Luck ", { tungguRestart: "restart" });
+  assert.equal(pilahIzin([kandidat({ newCodes: [sama] })], izin).lolos.length, 1);
+  assert.equal(sidik(k("A", "x", { endsAt: "2026-12-26T00:00:10Z" })), sidik(k("A", "x", { endsAt: "2026-12-26T00:00:59.000Z" })));
+});
+
+test("izin satu game atau platform tak berlaku untuk yang lain", () => {
+  const izin = izinDari(kandidat(), { ok: "semua" });
+  assert.equal(pilahIzin([kandidat({ id: "lain" })], izin).tunggu.length, 1);
+  assert.equal(pilahIzin([kandidat({ platform: "MOBILE" })], izin).tunggu.length, 1);
+});
+
+test("kode yang ditahan keluar dari kartu, deskripsi, jumlah, dan catatan sudah-divideokan", () => {
+  const c = kandidat({ newCodes: [k("XMAS", "3x Luck"), k("SALAH", "?")] }), izin = izinDari(c, { ok: "semua", tahan: ["SALAH"] });
+  const [x] = pilahIzin([{ ...c, allCodes: [...c.allCodes, "SALAH"] }], izin).lolos;
+  assert.deepEqual([x.newCodes, x.displayCodes, x.descCodes].map((L) => L.map((n) => n.code)), [["XMAS"], ["XMAS", "LAMA"], ["XMAS", "LAMA"]]);
+  assert.equal(x.activeCount, 4);
+  assert.ok(!x.allCodes.includes("SALAH"));
+});
+
+test("semua kode baru ditahan → tak ada video; video semua-kode tetap terbit tanpa yang ditahan", () => {
+  const c = kandidat(), izin = izinDari(c, { ok: ["LAMA"], tahan: ["XMAS"] });
+  const r = pilahIzin([c], izin);
+  assert.deepEqual([r.lolos.length, r.tunggu.length, r.batal.length], [0, 0, 1]);
+  assert.equal(pilahIzin([kandidat({ allMode: true })], izin).lolos.length, 1);
+  // Sisa kode barunya sudah pernah divideokan → sama saja tak ada video.
+  const dua = kandidat({ newCodes: [k("XMAS", "3x Luck"), k("PERNAH")] });
+  assert.equal(pilahIzin([dua], izinDari(dua, { ok: "semua", tahan: ["XMAS"] }), (_, nc) => nc.code !== "PERNAH").batal.length, 1);
+});
+
+test("kandidat tanpa kartu kode tak pernah dianggap sudah diperiksa", () => {
+  assert.equal(pilahIzin([kandidat({ displayCodes: [], descCodes: [] })], null).lolos.length, 0);
+});
+
+test("antrean: memuat semua kode yang tampil, putusannya, dan jam masuk yang bertahan", () => {
+  const c = kandidat({ descCodes: [k("XMAS", "3x Luck"), k("CUMADESKRIPSI")] });
+  assert.deepEqual(kodeTampil(c).map((x) => x.code), ["XMAS", "LAMA", "CUMADESKRIPSI"]);
+  const a = susunAntrean([c], null, null, T), izin = terapkanPutusan(null, a, [{ game: G, ok: ["XMAS"] }], T).izin;
+  const b = susunAntrean([c], a, izin, T + 36e5);
+  assert.equal(b.game[G].sejak, a.game[G].sejak);
+  assert.deepEqual(b.game[G].kode.map((x) => [x.code, !!x.baru, x.putusan]), [["XMAS", true, "ok"], ["LAMA", false, undefined], ["CUMADESKRIPSI", false, undefined]]);
+});
+
+test("titipan: kode baru tetap terbawa sesudah lewat 48 jam, dibuang kalau basi atau terlalu lama", () => {
+  const mobile = kandidat({ platform: "MOBILE", id: "nikke", newCodes: [k("HIDUP", "", { endsAt: "2026-12-30T00:00:00Z" }), k("BASI", "", { endsAt: "2026-12-26T00:00:00Z" })] });
+  const a = susunAntrean([kandidat(), mobile, kandidat({ id: "susulan", backlog: true, allMode: true }), kandidat({ id: "besar", allMode: true })], null, null, T);
+  const nanti = T + 60 * 36e5; // 60 jam kemudian
+  assert.deepEqual(titipan(a, "ROBLOX", nanti).map(([id, L]) => [id, L.map((x) => x.code)]), [["ascendia-online", ["XMAS"]]]);
+  assert.deepEqual(titipan(a, "MOBILE", nanti).map(([id, L]) => [id, L.map((x) => x.code)]), [["nikke", ["HIDUP"]]]);
+  assert.deepEqual(titipanSemua(a, nanti), ["besar"]);
+  assert.deepEqual([...titipan(a, "ROBLOX", T + UMUR_MS + 1), ...titipanSemua(a, T + UMUR_MS + 1)], []);
+  assert.deepEqual(titipan(null, "ROBLOX"), []);
+  // Penanda `titipan` cuma untuk run itu, tak ikut tersimpan lagi.
+  const lagi = susunAntrean([kandidat({ newCodes: titipan(a, "ROBLOX", nanti)[0][1] })], a, null, nanti);
+  assert.equal(lagi.game[G].titip[0].titipan, undefined);
+});
+
+test("titipan disamakan dengan data terkini, bukan data waktu masuk antrean", () => {
+  assert.deepEqual(segarkanMobile([k("xmas", "lama"), k("MATI")], [k("XMAS", "baru"), k("LAIN")]), [k("XMAS", "baru")]);
+  const hal = { cari: (c) => (c === "ADA" ? { nasib: "tampil" } : null) };
+  const [ada, tiada, biasa] = segarkanRoblox([{ ...k("ADA", "lama", { endsAt: "2026-12-26" }), titipan: true }, { ...k("TIADA", "lama", { endsAt: "2026-12-26" }), titipan: true }, k("BARU", "x")], hal);
+  assert.deepEqual(ada, k("ADA", ""));
+  assert.deepEqual(tiada, k("TIADA", "lama", { endsAt: "2026-12-26" }));
+  assert.deepEqual(biasa, k("BARU", "x"));
+});
+
+test("promo: kode yang menunggu tetap dikenali", () => {
+  const p = kandidat({ id: "roblox-promo", isPromo: true, newCodes: [k("Promo1")] });
+  assert.ok(titipanPromo(susunAntrean([p], null, null, T)).has("promo1"));
+  assert.equal(titipanPromo(null).size, 0);
+});
+
+test("putusan: menolak game atau kode yang tak ada di antrean, dan putusan ganda", () => {
+  const a = susunAntrean([kandidat()], null, null, T), coba = (p) => () => terapkanPutusan(null, a, [p], T);
+  assert.throws(coba({ game: "roblox:lain", ok: "semua" }), /tidak ada di antrean/);
+  assert.throws(coba({ game: G, ok: ["xmas"] }), /tidak ada di antrean/);
+  assert.throws(coba({ game: G, ok: ["XMAS"], tahan: ["XMAS"] }), /sekaligus/);
+  assert.throws(coba({ game: G, ok: "semua", tahan: ["TYPO"] }), /tidak ada di antrean/);
+});
+
+test("putusan bisa diubah, dan kode yang ditahan terbaca video rangkuman harian", () => {
+  const c = kandidat(), a = susunAntrean([c], null, null, T);
+  let { izin, hasil } = terapkanPutusan(null, a, [{ game: G, ok: "semua", tahan: ["XMAS"] }], T);
+  assert.deepEqual(hasil, { ok: 1, tahan: 1 });
+  assert.ok(kodeDitahan(izin).get(G).has("xmas"));
+  izin = terapkanPutusan(izin, a, [{ game: G, ok: ["XMAS"] }], T).izin;
+  assert.equal(kodeDitahan(izin).size, 0);
+  assert.equal(pilahIzin([c], izin).lolos.length, 1);
+});
+
+test("bukti: kutipan pengumuman resmi game itu saja, kode sebagai kata utuh", () => {
+  const p = (id, game, waktu, x = {}) => ({ id, game, platform: "roblox", waktu, channelAsal: "A #codes", url: `https://discord.com/${id}`, ...x });
+  const bukti = pembuatBukti({
+    feed: { pesan: [p("1", "ascendia-online", "2026-12-24"), p("2", "ascendia-online", "2026-12-25"), p("3", "lain", "2026-12-25"), p("4", "ascendia-online", "2026-12-25", { dihapus: true })] },
+    teks: { 1: "Use code xmas for 3x Luck", 2: "XMAS2026 is another code", 3: "XMAS here too", 4: "XMAS deleted" },
+    deskripsi: { "ascendia-online": { teks: "Code: XMAS!" } },
+    roblox: [{ game: "ascendia-online", code: "XMAS", sources: ["Roblox Den"], reward: "Likely rewards: Luck" }],
+  });
+  const b = bukti("ROBLOX", "ascendia-online", "XMAS");
+  assert.deepEqual(b.resmi.map((r) => r.teks), ["Use code xmas for 3x Luck", "Code: XMAS!"]);
+  assert.deepEqual([b.sumber, b.hadiahSumber], [["Roblox Den"], "Likely rewards: Luck"]);
+  assert.deepEqual(bukti("MOBILE", "ascendia-online", "XMAS"), { sumber: [], resmi: [] });
+  assert.equal(kutip("a".repeat(900) + " KODE " + "b".repeat(900), "KODE", 10), "…aaaaaaaaa KODE bbbbbbbbb…");
+  // Kode yang sudah diputuskan tak membawa bukti lagi.
+  const c = kandidat({ kodeResmi: ["XMAS"] }), a = susunAntrean([c], null, izinDari(c, { ok: ["LAMA"] }), T, bukti);
+  assert.deepEqual(a.game[G].kode.map((x) => [x.code, !!x.resmi, !!x.bukti]), [["XMAS", true, true], ["LAMA", false, false]]);
+});
