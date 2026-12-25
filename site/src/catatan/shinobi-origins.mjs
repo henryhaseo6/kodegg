@@ -104,7 +104,7 @@ export default {
     },
     {
       judul: t("Event Natal: Candy Canes, kado, dan 2x Drops", "Christmas event: Candy Canes, presents and 2x Drops"),
-      ket: t("Dari catatan Christmas Update. Tanggal berakhir event-nya belum disebut.", "From the Christmas Update notes. They do not say when the event ends."),
+      ket: t("Dari catatan Christmas Update. Sebagian item hanya ada selama event, tapi tanggal berakhirnya belum disebut.", "From the Christmas Update notes. Some items are only available during the event, but the notes do not say when it ends."),
       baris: [
         { nama: "Candy Canes", id: "Didapat dari boss dan musuh. Tukar di Elf Shop dengan boost, outfit, dan senjata.", en: "Drop from bosses and enemies. Trade them at the Elf Shop for boosts, outfits and weapons." },
         { nama: t("Kado", "Presents"), id: "Dari Santa dan Ice King. Pegang satu, lalu klik untuk membukanya.", en: "From Santa and the Ice King. Hold one and click to open it." },
@@ -187,7 +187,7 @@ export default {
         { nama: t("Penembus guard", "Guard breakers"), id: "Cleaversword, Shark Sword, dan Blood Scythe lebih cepat mematahkan guard musuh.", en: "Cleaversword, Shark Sword and Blood Scythe break an enemy's guard faster." },
         { nama: "Blood Scythe", id: "Sejak Christmas Update punya skill Ritual Slash, putaran penuh yang mencuri nyawa.", en: "Since the Christmas Update it has a skill, Ritual Slash, a full spin that steals life." },
         { nama: "Ice Scythe (Unique Limited)", id: "Patahkan 6 seal-nya untuk membangkitkan kekuatan penuhnya. Pada 25 Desember developer berjanji menaikkan peluang drop-nya.", en: "Break its 6 seals to wake its full power. On 25 December the developer promised to raise its drop rate." },
-        { nama: "Ice Katana (Limited)", id: "Combo cepat dan Frost Crescent, tebasan yang melesat melintasi arena.", en: "A fast combo and Frost Crescent, a slash that flies across the field." },
+        { nama: "Ice Katana (Limited)", id: "Combo cepat dan Frost Crescent, tebasan yang melesat melintasi medan.", en: "A fast combo and Frost Crescent, a slash that flies across the field." },
         { nama: "Candy Cane Sword (Limited)", id: "Menjatuhkan kado yang meledak di kepala target.", en: "Drops an exploding present on your target's head." },
         { nama: "Forge", id: "Naikkan senjata sampai +8 di Blacksmith.", en: "Upgrade a weapon up to +8 at the Blacksmith." },
       ],
@@ -206,7 +206,7 @@ export default {
     },
     {
       judul: t("Aturan PvP", "PvP rules"),
-      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember aturan Kamui dari Update 1 Patch 2, dan friendly fire dari Christmas Update.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch, the Kamui rules from Update 1 Patch 2 and friendly fire from the Christmas Update."),
+      ket: t("Dari Update 1, 19 Desember 2026, ditambah safe zone dari patch 22 Desember, aturan Kamui dari Update 1 Patch 2, dan friendly fire dari Christmas Update.", "From Update 1 on 19 December 2026, plus the safe zone from the 22 December patch, the Kamui rules from Update 1 Patch 2 and friendly fire from the Christmas Update."),
       baris: [
         { nama: t("Saat baru masuk", "When you join"), id: "PvP langsung aktif.", en: "PvP is on by default." },
         { nama: t("Sesudah dikalahkan pemain", "After another player beats you"), id: "Kamu terlindungi dari PvP selama 30 menit.", en: "You get 30 minutes of PvP protection." },
@@ -220,8 +220,8 @@ export default {
   ],
   lain: [
     {
-      id: ["Peta desa, Inventory, dan Loadouts", "Sejak Christmas Update, peta desa bisa mencari NPC atau boss mana pun. Tekan TRACK untuk menandainya di dunia game. Inventory ada di sebelah hotbar (tombol ` di PC), tempat kamu menyeret skill dan item ke slot. Loadouts menyimpan 3 set lengkap secara gratis."],
-      en: ["Village map, Inventory and Loadouts", "Since the Christmas Update, the village map finds any NPC or boss. Press TRACK to mark it in the world. The Inventory sits next to the hotbar (the ` key on PC), and you drag skills and items from it to your slots. Loadouts save 3 full sets for free."],
+      id: ["Peta desa, Inventory, dan Loadouts", "Sejak Christmas Update, peta desa bisa mencari NPC atau boss mana pun. Tekan TRACK untuk menandainya di dunia game. Inventory ada di sebelah hotbar (tombol ` di PC), tempat kamu menyeret skill dan item ke slot. Loadouts menyimpan 3 set lengkap secara gratis. Developer akan mengembalikan UI lama, jadi letaknya bisa berubah."],
+      en: ["Village map, Inventory and Loadouts", "Since the Christmas Update, the village map finds any NPC or boss. Press TRACK to mark it in the world. The Inventory sits next to the hotbar (the ` key on PC), and you drag skills and items from it to your slots. Loadouts save 3 full sets for free. The developer is bringing back the old UI, so their place on screen may change."],
     },
     {
       id: ["Efek Suzanu terlalu ramai di layar?", "Buka tab Graphics di pengaturan. Di sana ada pilihan untuk mengurangi efek dan opacity Suzanu, termasuk milik pemain lain yang mengganggumu. Dua pengaturan lain bisa meringankan perangkat yang lemah: jarak pohon yang digambar dan sembunyikan jutsu pemain lain."],
@@ -240,7 +240,7 @@ export default {
   },
   update: [
     { waktu: "2026-12-25T00:31:00Z", kode: [],
-      id: ["UI lama akan kembali", "Developer mendengar masukan pemain soal Christmas Update. Shutdown untuk menerapkan perubahannya diumumkan 20 menit kemudian, tanpa jam pasti."],
+      id: ["UI lama akan kembali", "Developer menanggapi masukan pemain soal Christmas Update. Shutdown untuk menerapkan perubahannya diumumkan 20 menit kemudian, tanpa jam pasti."],
       en: ["The old UI is coming back", "The developer responded to player feedback on the Christmas Update. A shutdown to apply the changes was announced 20 minutes later, without an exact time."],
       rincian: {
         id: ["UI: yang lama dikembalikan, dan yang baru tetap bisa dipilih di pengaturan", "Ice Scythe: peluang drop-nya akan dinaikkan supaya lebih mudah didapat", "Item Natal lainnya: juga akan dibuat lebih mudah didapat", "Bug: semua yang dilaporkan komunitas akan diperbaiki"],
@@ -250,9 +250,12 @@ export default {
       id: ["Christmas Update: Bloodline Snow dan level 275", "Kedua desa tertutup salju, boss dan senjata baru datang, dan batas level naik ke 275."],
       en: ["Christmas Update: Snow Bloodline and level 275", "Both villages are covered in snow, new bosses and weapons arrived, and the level cap went up to 275."],
       rincian: {
-        id: ["Event Natal: kumpulkan Candy Canes dari boss dan musuh, lalu tukar di Elf Shop", "2x Drops: untuk semua pemain tiap Jumat sampai Minggu (waktu EST), setiap minggu", "Boss: Santa, Ice King, dan Raza, ditambah Glacier Kuromu dan Snow Shikaku di raid", "Bloodline: Snow, rarity Epic, dengan peluang 2%", "Senjata Limited: Ice Scythe, Ice Katana, dan Candy Cane Sword", "Blood Scythe: skill baru Ritual Slash", "Outfit: Santa, Elf, Snowman, Ice King, dan Boreal, ditambah tombol HAT dan HAIR", "Level: batasnya naik dari 200 ke 275, dan batas stat dari 150 ke 225", "Misi: 19 misi rank A baru untuk level 200 sampai 275, dan 20 misi tanpa bertarung", "Tampilan: HUD dan menu baru, peta desa dengan TRACK, Inventory, dan 3 Loadouts gratis", "Party dan clan: anggota tidak lagi saling memukul, kecuali keduanya menyalakan Friendly fire", "Perbaikan bug: antara lain Spiral Gale, Kamuy, Sand Spikes, dan Spirit Bomb"],
-        en: ["Christmas event: collect Candy Canes from bosses and enemies, then trade them at the Elf Shop", "2x Drops: on for everyone from Friday to Sunday (EST), every week", "Bosses: Santa, Ice King and Raza, plus Glacier Kuromu and Snow Shikaku in raids", "Bloodline: Snow, Epic rarity, with a 2% chance", "Limited weapons: Ice Scythe, Ice Katana and Candy Cane Sword", "Blood Scythe: a new skill, Ritual Slash", "Outfits: Santa, Elf, Snowman, Ice King and Boreal, plus HAT and HAIR buttons", "Level: the cap went from 200 to 275, and the stat cap from 150 to 225", "Missions: 19 new rank A missions for levels 200 to 275, and 20 missions without fighting", "Interface: a new HUD and menus, a village map with TRACK, an Inventory and 3 free Loadouts", "Party and clan: members no longer hit each other unless both turn on Friendly fire", "Bug fixes: Spiral Gale, Kamuy, Sand Spikes and Spirit Bomb, among others"],
+        id: ["Event Natal: kumpulkan Candy Canes dari boss dan musuh, lalu tukar di Elf Shop", "2x Drops: untuk semua pemain tiap Jumat sampai Minggu (waktu EST), setiap minggu", "Boss: Santa, Ice King, dan Raza, ditambah Glacier Kuromu dan Snow Shikaku di raid", "Bloodline: Snow, rarity Epic, dengan peluang 2%", "Senjata Limited: Ice Scythe, Ice Katana, dan Candy Cane Sword", "Blood Scythe: skill baru Ritual Slash", "Outfit: Santa, Elf, Snowman, Ice King, dan Boreal, ditambah tombol HAT dan HAIR", "Level: batasnya naik dari 200 ke 275, dan batas stat dari 150 ke 225", "Misi: 19 misi rank A baru untuk level 200 sampai 275, dan 20 misi tanpa bertarung. Penunjuk misi tidak lagi mengulang misi yang sama", "Tampilan: HUD dan menu baru, peta desa dengan TRACK, Inventory, dan 3 Loadouts gratis", "Party dan clan: anggota tidak lagi saling memukul, kecuali keduanya menyalakan Friendly fire", "Perbaikan bug: antara lain Spiral Gale, Kamuy, Sand Spikes, dan Spirit Bomb"],
+        en: ["Christmas event: collect Candy Canes from bosses and enemies, then trade them at the Elf Shop", "2x Drops: on for everyone from Friday to Sunday (EST), every week", "Bosses: Santa, Ice King and Raza, plus Glacier Kuromu and Snow Shikaku in raids", "Bloodline: Snow, Epic rarity, with a 2% chance", "Limited weapons: Ice Scythe, Ice Katana and Candy Cane Sword", "Blood Scythe: a new skill, Ritual Slash", "Outfits: Santa, Elf, Snowman, Ice King and Boreal, plus HAT and HAIR buttons", "Level: the cap went from 200 to 275, and the stat cap from 150 to 225", "Missions: 19 new rank A missions for levels 200 to 275, and 20 missions without fighting. The mission trail no longer repeats the same one", "Interface: a new HUD and menus, a village map with TRACK, an Inventory and 3 free Loadouts", "Party and clan: members no longer hit each other unless both turn on Friendly fire", "Bug fixes: Spiral Gale, Kamuy, Sand Spikes and Spirit Bomb, among others"],
       } },
+    { waktu: "2026-12-23T21:20:00Z", kode: ["10MVISITS", "80KDC", "500KVISITS", "60KLIKES"],
+      id: ["Empat kode baru", "10MVISITS dibagikan beberapa jam lebih dulu. Tiga kode lainnya cuma berlaku satu hari."],
+      en: ["Four new codes", "10MVISITS came out a few hours earlier. The other three lasted only one day."] },
     { waktu: "2026-12-22T18:47:00Z", kode: [],
       id: ["Update 1 Patch 2", "Beberapa wujud terbuka lebih cepat, Itochi punya Mangekyou terkuat, dan Shikaku mendapat lebih banyak health."],
       en: ["Update 1 Patch 2", "Some forms unlock sooner, Itochi has the strongest Mangekyou, and the Shikaku has more health."],
