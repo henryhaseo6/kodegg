@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:33:38.695Z",
+ "updatedAt": "2026-12-25T03:52:03.591Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6447,6 +6447,43 @@
     }
    }
   ],
+  "stay-alive": [
+   {
+    "id": "1585866538316202082",
+    "waktu": "2026-12-25T03:47:12.626Z",
+    "url": "https://discord.com/channels/710812797025386516/1547251322674348163/1585866479243366440",
+    "jenis": "update",
+    "judul": {
+     "id": "NEW YEAR UPDATE v0.3.0",
+     "en": "NEW YEAR UPDATE v0.3.0"
+    },
+    "isi": {
+     "id": "Monster baru Mortalis, map Christmas Market, class Jester dan Warrior, serta 13 emote terbatas. Event musim dingin berakhir 14 Januari (kemungkinan).",
+     "en": "New monster Mortalis, the Christmas Market map, the Jester and Warrior classes, and 13 limited emotes. The winter event ends January 14 (maybe)."
+    },
+    "rincian": {
+     "id": [
+      "Monster: Mortalis punya tiga bentuk, The Mimic, Peekaboo, dan The Acrobat. Saat exit terbuka ia menjadi Santa, dan tertangkap memberi 10 Snowflakes",
+      "Event: tiap ronde kedua adalah event round selama 7 menit. Kumpulkan gift yang jatuh, antar ke Gift Booth untuk Snowflakes, dan upgrade bag sampai 5 gift",
+      "Emote: 13 emote terbatas, 5 Common, 5 Rare, dan 3 Legendary. Snowball dan Sled Ride bisa benar-benar dipakai",
+      "Class baru: Jester membuka surprise box yang mengubah statnya dan punya 5 tool eksklusif. Warrior memakai battle axe untuk menjatuhkan monster dan menghancurkan barricade",
+      "Jester: tersedia dengan Snowflakes sampai 14 Januari atau dengan Robux",
+      "Guard dan Scout: Guard mendapat buff ping, speed, deteksi exit lebih awal, dan Beeper pendeteksi monster, tanpa speed penalty. Upgrade kedua Scout kini menambah kecepatan gerak",
+      "Lainnya: menu, shop, dan inventory didesain ulang dengan 3D scene, ada fitur Send Gifts, pengaturan grafis baru, opsi mengurangi efek emote pemain lain, dan volume terpisah untuk ambient dan escape music"
+     ],
+     "en": [
+      "Monster: Mortalis has three forms, The Mimic, Peekaboo and The Acrobat. When exits open he becomes Santa, and getting caught gives 10 Snowflakes",
+      "Event: every second round is an event round lasting 7 minutes. Collect falling gifts, deliver them to the Gift Booth for Snowflakes, and upgrade your bag to carry up to 5 gifts",
+      "Emotes: 13 limited emotes, 5 Common, 5 Rare and 3 Legendary. You can actually throw snowballs and ride the sled",
+      "New classes: Jester opens surprise boxes that change his stats and has 5 exclusive tools. Warrior uses a battle axe to knock down monsters and destroy barricades",
+      "Jester: available for Snowflakes until January 14 or for Robux",
+      "Guard and Scout: Guard gets a buff to ping, speed, early exit detection and a monster-detecting Beeper, with no speed penalty. Scout's second upgrade now increases movement speed",
+      "Other: redesigned menu, shop and inventory with 3D scenes, Send Gifts, new graphics settings, options to reduce other players' emote effects, and separate volume for ambient sounds and escape music"
+     ]
+    },
+    "besar": true
+   }
+  ],
   "steal-a-dumpling": [
    {
     "id": "1583823914533562250",
@@ -9212,7 +9249,8 @@
   "1585861313052151948": "b9abf3fb4dc9",
   "1585860792870379593": "ad9675486600",
   "1585860884784353281": "48fb721c6b94",
-  "1585862239280295327": "d4306985d21e"
+  "1585862239280295327": "d4306985d21e",
+  "1585866538316202082": "903f10e6fef0"
  },
  "ditahan": []
 }
