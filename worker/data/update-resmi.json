@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:41:42.972Z",
+ "updatedAt": "2026-12-25T12:51:53.845Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5347,6 +5347,34 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1586001658415026321",
+    "waktu": "2026-12-25T12:44:07.164Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586001596809093272",
+    "jenis": "update",
+    "judul": {
+     "id": "Update v7.9.2: Balance & Fixes",
+     "en": "Update v7.9.2: Balance & Fixes"
+    },
+    "isi": {
+     "id": "Di Clan Boss, Ultimate kini membunuh setiap zombie yang terkena, kecuali boss, apa pun class-nya. Dark Star milik Voidweaver juga terbang melewati objek dan mendarat di tempat kamu membidik.",
+     "en": "In the Clan Boss, Ultimates now kill every zombie they hit except the boss, whatever your class. The Voidweaver's Dark Star also flies over objects and lands where you aim."
+    },
+    "rincian": {
+     "id": [
+      "Clan Boss: Ultimates membunuh setiap zombie yang terkena, kecuali boss, apa pun class-nya",
+      "Voidweaver: Dark Star terbang melewati objek dan mendarat di tempat kamu membidik",
+      "Titan: menekan Dash tepat setelah mendarat kini berfungsi",
+      "Bug: Nyx tidak lagi tertinggal di tempat yang salah setelah lag spike"
+     ],
+     "en": [
+      "Clan Boss: Ultimates kill every zombie they hit, except the boss, whatever your class",
+      "Voidweaver: Dark Star flies over objects and lands where you aim",
+      "Titan: pressing Dash right after you land now works",
+      "Bug: Nyx no longer stays in the wrong place after a lag spike"
+     ]
+    }
+   },
+   {
     "id": "1585813190015455273",
     "waktu": "2026-12-25T00:15:01.350Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585813080401776763",
@@ -9853,7 +9881,8 @@
   "1585997430795800618": "47554e12ee2d",
   "1585998136357163065": "7048f6f8ea26",
   "1585998164899532921": "7267f71402ee",
-  "1586000022107853002": "a1093108f4d8"
+  "1586000022107853002": "a1093108f4d8",
+  "1586001658415026321": "efcbbe8c8cc6"
  },
  "ditahan": []
 }
