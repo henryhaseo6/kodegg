@@ -87,7 +87,8 @@ export const catatanGame = (id) => {
 export const semuaCatatan = () => Object.keys(CATATAN).map((id) => [id, catatanGame(id)]);
 
 const BARU_MS = 30 * 864e5;
-const LEVEL = /(?:at least level|level req:?)\s*(\d+)/i; // tulisan Roblox Den & developer
+const LEVEL = /(?:at least level|level req:?)\s*(\d[\d,]*)/i; // tulisan developer
+const LEVEL_SYARAT = /\blevel\s*(\d[\d,]*)/i; // kalimat syarat Roblox Den
 
 /**
  * Kode aktif diurutkan menurut peluangnya masih jalan, dari data yang sama dengan kartunya. Murni.
@@ -97,7 +98,7 @@ const LEVEL = /(?:at least level|level req:?)\s*(\d+)/i; // tulisan Roblox Den &
 export function urutanKode(kartu, now = Date.now()) {
   const baru = [], wajar = [], ragu = [], level = [];
   for (const c of kartu) {
-    const l = Number(LEVEL.exec(c.reward ?? "")?.[1]) || 0;
+    const l = Number((LEVEL_SYARAT.exec(c.syarat ?? "") ?? LEVEL.exec(c.reward ?? ""))?.[1].replace(/,/g, "")) || 0;
     if (l) level.push(l);
     const resmi = Math.max(c.dariDiscord ? Date.parse(c.discordSejak ?? "") || 0 : 0, c.dariDeskripsi ? Date.parse(c.deskripsiSejak ?? "") || 0 : 0);
     // Yang kartunya berbadge CEK DULU tetap di kelompok ragu walau resmi & baru, supaya jumlah dan

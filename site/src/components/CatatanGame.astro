@@ -17,6 +17,7 @@ const id = lang === "id";
 const tr = t(lang);
 const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
 const { baru, wajar, ragu, level } = urutanKode(kode);
+const angkaLevel = (n) => n.toLocaleString("en-US");
 const ada = new Set(kode.map((x) => x.code));
 const ejaan = c.ejaan.filter((x) => ada.has(x.kode));
 // Kode di riwayat update yang sudah tak ada di daftar aktif: dicoret, biar tak dicoba.
@@ -81,8 +82,8 @@ const langkah = [
     {level && (
       <p>
         {id
-          ? `${level.jumlah} kode meminta level minimal, ${level.min === level.maks ? `yaitu level ${level.min}` : `dari level ${level.min} sampai ${level.maks}`}. Syaratnya tertulis di kolom hadiah.`
-          : `${level.jumlah} code${level.jumlah === 1 ? " has" : "s have"} a minimum level, ${level.min === level.maks ? `level ${level.min}` : `from level ${level.min} to ${level.maks}`}. The requirement is written in the reward column.`}
+          ? `${level.jumlah} kode meminta level minimal, ${level.min === level.maks ? `yaitu level ${angkaLevel(level.min)}` : `dari level ${angkaLevel(level.min)} sampai ${angkaLevel(level.maks)}`}. Syaratnya tertulis di kolom hadiah.`
+          : `${level.jumlah} code${level.jumlah === 1 ? " has" : "s have"} a minimum level, ${level.min === level.maks ? `level ${angkaLevel(level.min)}` : `from level ${angkaLevel(level.min)} to ${angkaLevel(level.maks)}`}. The requirement is written in the reward column.`}
       </p>
     )}
     {!tutup && c.ditolak && <p>{c.ditolak[lang]}</p>}

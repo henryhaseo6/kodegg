@@ -8,6 +8,22 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ASSETS = resolve(HERE, "assets");
 const PY = process.env.PYTHON || "python";
 
+/**
+ * Coba lagi dengan jeda. Layanan suaranya kadang memutus sambungan ("close code 1006") lalu pulih sendiri: 25 Des 2026
+ * Run a Paris Café gagal 09.21 dan jadi 09.45. Dulu percobaan keduanya langsung, tanpa jeda, jadi gagal di gangguan yang sama.
+ */
+export async function cobaUlang(kerja, { jeda = [5, 20, 45], tidur = (d) => new Promise((r) => setTimeout(r, d * 1000)), catat = console.log } = {}) {
+  for (let i = 0; ; i++) {
+    try {
+      return await kerja();
+    } catch (e) {
+      if (i >= jeda.length) throw e;
+      catat(`  ↻ suara gagal (percobaan ${i + 1}/${jeda.length + 1}), coba lagi ${jeda[i]} detik lagi`);
+      await tidur(jeda[i]);
+    }
+  }
+}
+
 function run(cmd, args) {
   return new Promise((res, rej) => {
     const p = spawn(cmd, args, { stdio: ["ignore", "ignore", "pipe"] });
@@ -75,7 +91,13 @@ export async function makeVO({ name, activeCount, allMode = false, isPromo = fal
   // bayar suara yang lebih baik, video yang terbit dengan suara robot adalah
   // kegagalan yang tak terlihat sampai ada yang menontonnya.
   if (!fn) throw new Error(`VO_MESIN "${mesin}" tak dikenal (ada: ${Object.keys(MESIN).join(", ")})`);
-  return fn(naskah, outPath, bahasa === "en" ? SUARA_EN : null);
+  try {
+    return await cobaUlang(() => fn(naskah, outPath, bahasa === "en" ? SUARA_EN : null));
+  } catch (e) {
+    // Naskahnya dicatat: kalau yang gagal selalu video yang sama, isinya yang perlu diperiksa.
+    console.log(`  naskah yang gagal disuarakan (${bahasa}, ${naskah.length} huruf): ${naskah}`);
+    throw e;
+  }
 }
 
 /** Mux: video bisu + VO + ding + musik → MP4 final (audio ter-mix, voice di atas). */

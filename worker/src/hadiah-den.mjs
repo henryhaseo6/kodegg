@@ -14,3 +14,25 @@ export function hadiahTanpaCatatan(r) {
   if (x === String(r ?? "").trim()) return r || null; // tak ada catatan → apa adanya
   return /^(?:likely rewards?:?)?$/i.test(x) ? null : x.replace(/[.\s]+$/, "");
 }
+
+// SYARAT YANG NEMPEL DI HADIAH (25 Des 2026). Den menaruh syarat tiap kode di kotak <div class="notice"> di bawah
+// hadiahnya, dan parser lama menggabung keduanya: "Rewards.To use this code, you must be at least level 12,500 in-game"
+// (Sailor Piece), plus tulisan tombolnya sendiri ("…3 Soul Vials.Show more"). 442 kode aktif di data.
+const AWAL_SYARAT = /^(?:You|To|In order to|This|Requires?|Must|Only|For level|Reach|One of|Join|Make sure|If you|Can only|Community Server|Travel|Mastery|Forum|Don't|Do not) /;
+const GENERIK = /^(?:(?:redeem|use) (?:this )?codes? (?:for|to get) )?(?:free\s+)?(?:in-?game\s+)?rewards?$/i;
+
+/**
+ * Teks hadiah tersimpan → hadiah dan syaratnya. Hanya dipisah di titik yang menempel ke kalimat syarat (tanpa spasi),
+ * jejak penggabungan tadi; "500 Gems. Level 10+" yang memang ditulis sumbernya begitu tak disentuh. Murni.
+ * @returns {{ hadiah: string|null, syarat: string|null }}
+ */
+export function pisahSyarat(r) {
+  const x = String(r ?? "").replace(/\.?\s*Show more(?=\s*$)/, "").replace(/\.?\s*Show more(?=[A-Z])/, ".");
+  const m = [...x.matchAll(/\.(?=[A-Z])/g)].find((t) => AWAL_SYARAT.test(x.slice(t.index + 1)));
+  if (!m) return { hadiah: x === String(r ?? "") ? r || null : x.trim() || null, syarat: null };
+  const hadiah = x.slice(0, m.index).trim();
+  return { hadiah: !hadiah || GENERIK.test(hadiah) ? null : hadiah, syarat: rapiSyarat(x.slice(m.index + 1)) };
+}
+
+/** Kalimat syarat → rapi: tanda ** dan titik penutupnya dibuang, dan baris yang menempel diberi spasi. */
+export const rapiSyarat = (t) => String(t ?? "").replace(/\*\*/g, "").replace(/([a-z0-9)])\.(?=[A-Z][a-z]+ )/g, "$1. ").replace(/\s+/g, " ").replace(/[.\s]+$/, "").trim() || null;
