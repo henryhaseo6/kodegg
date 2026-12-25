@@ -53,7 +53,7 @@ import { discoverPopularWithCodes, discoverTopGames, inferGenres } from "./src/r
 import { mergeWithPrevious } from "./src/archive.mjs";
 import { bacaRoblox, tulisRoblox, ringkasUkuran } from "./src/roblox-store.mjs";
 import { pilihUniverse, halamanSama, periksaDen, kodeSumberLain } from "./src/identitas-roblox.mjs";
-import { hadiahTanpaCatatan } from "./src/hadiah-den.mjs";
+import { hadiahTanpaCatatan, pisahSyarat } from "./src/hadiah-den.mjs";
 import { buangSalahCatat } from "./src/salah-catat.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -208,7 +208,10 @@ function mergeCodes(perSource) {
         if (!it.sources.includes(name)) it.sources.push(name);
         it.sourceUrls[name] = url;
         // Simpanan dari halaman Den yang dilewati masih bisa memuat catatan status Den.
-        const hadiah = hadiahTanpaCatatan(c.reward);
+        // Simpanan lama juga masih memuat syarat yang nempel di hadiahnya (pisahSyarat). Field `syarat` cuma dipercaya dari
+        // Den: objek tersimpan yang sama ikut lewat sisi RoCodes, jadi syarat yang sudah dicabut Den akan menempel terus.
+        const { hadiah, syarat } = pisahSyarat(hadiahTanpaCatatan(c.reward));
+        it.syarat ??= (name === "Roblox Den" ? c.syarat : null) ?? syarat ?? undefined;
         if ((!it.reward || isGeneric(it.reward)) && hadiah && !isGeneric(hadiah)) it.reward = hadiah;
         if (!it.date && c.date) it.date = c.date;
         // Jam kode ditemukan Den — SENGAJA field sendiri, bukan `date`: ia memberi badge BARU,
@@ -1315,7 +1318,7 @@ async function main() {
     // Terjadi pada `altCode` 5 Agu 2026: merge-nya benar, tapi 0 dari 5.929 kode
     // membawanya sampai ke data. Kalau menambah field baru di mergeCodes,
     // TAMBAHKAN JUGA DI SINI.
-    const mk = (c, extra) => ({ game: id, gameName: name, source: c.sources[0], sources: c.sources, sourceUrls: c.sourceUrls, code: c.code, ...(c.altCode ? { altCode: c.altCode } : {}), reward: c.reward, date: c.date, ...(c.denSejak ? { denSejak: c.denSejak } : {}), ...(c.srcNew ? { srcNew: true } : {}), ...(c.srcNewAt > 0 ? { srcNewAt: c.srcNewAt } : {}), ...(c.editorial ? { editorial: true, bulk: true } : {}), ...extra });
+    const mk = (c, extra) => ({ game: id, gameName: name, source: c.sources[0], sources: c.sources, sourceUrls: c.sourceUrls, code: c.code, ...(c.altCode ? { altCode: c.altCode } : {}), reward: c.reward, ...(c.syarat ? { syarat: c.syarat } : {}), date: c.date, ...(c.denSejak ? { denSejak: c.denSejak } : {}), ...(c.srcNew ? { srcNew: true } : {}), ...(c.srcNewAt > 0 ? { srcNewAt: c.srcNewAt } : {}), ...(c.editorial ? { editorial: true, bulk: true } : {}), ...extra });
 
     const fActive = [];
     const archFromActive = [];

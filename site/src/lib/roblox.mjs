@@ -16,7 +16,7 @@ import { kodeLikeHabis } from "../../../worker/src/kode-like.mjs";
 import { mungkinHabis } from "./mungkin-habis.mjs";
 import { kodeDiscord, pengumumanPertama, batasSemuaMati, matiBersama, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
-import { hadiahTanpaCatatan } from "../../../worker/src/hadiah-den.mjs";
+import { hadiahTanpaCatatan, pisahSyarat } from "../../../worker/src/hadiah-den.mjs";
 import { ROBLOX_REDEEM_NOTE } from "../../../worker/src/roblox-games.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 import { hilangMassal, nasibHilang } from "./hilang.mjs";
@@ -84,10 +84,11 @@ function shape(item, games, resmi = null) {
   const srcNewMs = Number(item.srcNewAt) || 0;
   const bukti = srcNewMs && firstSeenMs ? Math.min(srcNewMs, firstSeenMs) : srcNewMs || firstSeenMs;
   const newMs = dateMs || (item.bulk || !item.srcNew ? 0 : bukti);
-  const hadiah = hadiahTanpaCatatan(item.reward); // catatan status Den bukan hadiah
+  const { hadiah, syarat } = pisahSyarat(hadiahTanpaCatatan(item.reward)); // catatan status dan syarat Den bukan hadiah
   return {
     ...item, // termasuk source/sources/sourceUrls dari worker (RoCodes &/atau Roblox Den)
     reward: hadiah,
+    syarat: item.syarat ?? syarat,
     date,
     name: g.name ?? item.gameName ?? "—",
     icon: robloxIconUrl(item.game),

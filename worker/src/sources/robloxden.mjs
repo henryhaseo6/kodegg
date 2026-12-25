@@ -9,7 +9,7 @@
 // reward di `<p class="codes-list__description">`. Nama dari <title>, placeId
 // dari link play (roblox.com/games/<placeId>) → bisa di-resolve ke universeId.
 
-import { hadiahTanpaCatatan } from "../hadiah-den.mjs";
+import { hadiahTanpaCatatan, pisahSyarat, rapiSyarat } from "../hadiah-den.mjs";
 import { decodeEntities } from "../normalize.mjs";
 
 // Identitas JUJUR, bukan menyamar sebagai Chrome. Menyamarkan crawler
@@ -139,6 +139,19 @@ function reward(raw) {
 }
 
 /**
+ * Hadiah + syarat satu baris kode. Den menaruh hadiahnya di .code-description__content dan syaratnya di kotak
+ * .notice di bawahnya; diambil terpisah, supaya "…must be at least level 12,500" tak ikut tertulis sebagai hadiah.
+ */
+export function isiBaris(sel) {
+  if (sel == null) return { reward: null, syarat: null };
+  // Hadiah pendek ditulis langsung di selnya, yang panjang dibungkus .code-description__content + tombol "Show more".
+  const isi = sel.match(/code-description__content[^>]*>([\s\S]*?)<\/div>/i)?.[1] ?? sel.split(/<div[^>]*class="notice\b|<button\b/i)[0];
+  const syarat = [...sel.matchAll(/<div[^>]*class="notice\b[^"]*"[\s\S]*?<p[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => rapiSyarat(clean(m[1]))).filter(Boolean).join(". ") || null;
+  const lama = pisahSyarat(reward(isi)); // jaga-jaga markupnya berubah lagi
+  return { reward: lama.hadiah, syarat: syarat ?? lama.syarat };
+}
+
+/**
  * Tarik kode 1 game dari Roblox Den.
  * @returns {Promise<{active,archive,meta}>} meta: {name, placeId}
  */
@@ -194,7 +207,8 @@ export async function fetchRobloxDen(slug) {
     // dengan tanggal RoCodes / deskripsi game (diukur 18 Des 2026).
     const temu = m[2] === "false" ? Date.parse(after.match(/data-found-at="([^"]+)"/i)?.[1] ?? "") : NaN;
     const denSejak = temu > 0 && temu <= Date.now() ? new Date(temu).toISOString() : null;
-    const item = { code, reward: reward(rw), date: null, endsAt: null, ...(check ? { check: true } : {}), ...(srcNew ? { srcNew: true } : {}), ...(denSejak ? { denSejak } : {}) };
+    const { reward: hadiah, syarat } = isiBaris(rw);
+    const item = { code, reward: hadiah, ...(syarat ? { syarat } : {}), date: null, endsAt: null, ...(check ? { check: true } : {}), ...(srcNew ? { srcNew: true } : {}), ...(denSejak ? { denSejak } : {}) };
     if (m[2] === "false") active.push(item);
     else archive.push(item);
   }
