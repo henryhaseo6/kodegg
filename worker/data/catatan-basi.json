@@ -1,8 +1,33 @@
 {
- "updatedAt": "2026-12-25T03:33:38.700Z",
+ "updatedAt": "2026-12-25T04:06:59.486Z",
  "v": 1,
  "versi": 1,
- "temuan": [],
+ "temuan": [
+  {
+   "id": "1585866538316202082",
+   "game": "stay-alive",
+   "waktu": "2026-12-25T03:47:12.626Z",
+   "url": "https://discord.com/channels/710812797025386516/1547251322674348163/1585866479243366440",
+   "poin": [
+    {
+     "no": "ringkas",
+     "bagian": "Ringkasan",
+     "teks": "STAY ALIVE adalah game horor petak umpet di Roblox dari grup definitely not larpers. Tiap ronde kamu muncul di titik acak, lalu bertahan selama mungkin dari Bon the Rabbit dan Pumpkin Rabbit, dua monster dari The Walten Files. Kamu selalu bisa respawn, dan makin lama bertahan, makin besar hadiahnya. Rilis akhir Oktober 2026, gamenya sudah dikunjungi lebih dari 15 juta kali.",
+     "jenis": "tambahan",
+     "kutipan": "NEW MONSTER: MORTALIS",
+     "alasan": "Catatan cuma menyebut dua monster, Bon the Rabbit dan Pumpkin Rabbit; sekarang ada Mortalis juga."
+    },
+    {
+     "no": "angka5.3",
+     "bagian": "Item, map, dan mode",
+     "teks": "Map: Mansion, Pool, dan Sewers termasuk yang disebut. Sejak Desember ada juga versi musim dinginnya.",
+     "jenis": "tambahan",
+     "kutipan": "Explore the snowy Christmas Market with unique music, fog and escape themes.",
+     "alasan": "Catatan cuma menyebut Mansion, Pool, dan Sewers; sekarang ada map baru Christmas Market."
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583584815297339548": "264b9dd883a3",
   "1583847899563823249": "1f264a751b0c",
@@ -398,6 +423,9 @@
   "1585856891689504768": "324078bfa37d",
   "1585860047764848965": "a0021e6d0d78",
   "1585855493404885093": "9dc9349392c1",
-  "1585855568717807658": "b205075c493c"
+  "1585855568717807658": "b205075c493c",
+  "1585860792870379593": "ad9675486600",
+  "1585866538316202082": "903f10e6fef0",
+  "1585861313052151948": "b9abf3fb4dc9"
  }
 }

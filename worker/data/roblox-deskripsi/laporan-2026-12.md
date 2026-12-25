@@ -5278,3 +5278,21 @@ Kode:
 - BARU · **150K** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: 150K diambil sebagai kode karena ditulis sebagai Code "150K" untuk target 150.000 likes yang sudah tercapai. Target 160,000 likes tidak diambil sebagai kode, dan hadiah tidak disebutkan.
 
+## 2026-12-25 04:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CHRISTMAS** · truckng — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **TRUCKS** · truckng — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CRASH** · truckng — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **100 LIKES** · truckng — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### truckng · 0 pemain
+Versi 2026-12-25 04:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **CHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **TRUCKS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CRASH** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **100 LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: "100 LIKES" ada di daftar Code tetapi berbentuk target like, jadi masuk ragu dan tidak diambil sebagai kode. CHRISTMAS, TRUCKS, dan CRASH diambil dari daftar Code. Tidak ada hadiah yang disebut untuk kode-kode ini.
+

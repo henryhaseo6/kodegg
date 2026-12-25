@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-25T03:22:48.762Z",
+  "updatedAt": "2026-12-25T04:01:46.026Z",
   "counts": {
     "active": 109,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement",
+        "id": "Pengumuman Acara Khusus Pra-Rilis V3.5 \"Pada Masa Kita\" | Zenless Zone Zero"
+      },
+      "excerpt": {
+        "en": "Dear Proxies, The Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program will begin on December 30 at 19:30 (UTC+8)! Dawn breaks over Roscaelifer once again, and to commemora",
+        "id": "Dear Proxy: Acara Khusus Pra-Rilis Zenless Zone Zero V3.5 \"Pada Masa Kita\" akan resmi dimulai pada 30 Desember 19:30 (UTC+8)! Fajar kembali menyingsing di Roscaelifer! Untuk meraya"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/0/15ffa4325c9b7d21ba068fe2969c8284_6690210109530344023.png",
+      "url": "https://www.hoyolab.com/article/47938925",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-25T04:00:06.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -134,22 +150,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
-        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
-      },
-      "excerpt": {
-        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
-        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
-      "url": "https://www.hoyolab.com/article/47926823",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -162,6 +162,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
       "url": "https://www.hoyolab.com/article/47926822",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
+        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
+      },
+      "excerpt": {
+        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
+        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
+      "url": "https://www.hoyolab.com/article/47926823",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
@@ -838,22 +854,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
-        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
-      },
-      "excerpt": {
-        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
-        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
-      "url": "https://www.hoyolab.com/article/47821413",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -866,6 +866,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
       "url": "https://www.hoyolab.com/article/47821414",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
+        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
+      },
+      "excerpt": {
+        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
+        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
+      "url": "https://www.hoyolab.com/article/47821413",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -1524,22 +1540,6 @@
       "url": "https://www.hoyolab.com/article/47633104",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-02T09:22:01.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Behind-the-Scenes | Sleepwalkerboo",
-        "id": "Behind-the-Scenes | Sleepwalkerboo"
-      },
-      "excerpt": {
-        "en": "May Roscaelifer shine eternal!",
-        "id": "May Roscaelifer shine eternal!"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-02/transcoded/142127975041657786368_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47630002",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T04:45:02.000Z"
     },
     {
       "game": "tot",

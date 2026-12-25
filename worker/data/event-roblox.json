@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:33:38.699Z",
+ "updatedAt": "2026-12-25T04:06:59.485Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -352,7 +352,7 @@
    {
     "id": "222903774281335404",
     "judul": "Holiday Event - Part 5!",
-    "mulai": "2026-12-25T07:00:05.668Z",
+    "mulai": "2026-12-25T19:00:05.668Z",
     "akhir": "2026-12-31T19:00:05.668Z"
    }
   ],
@@ -688,7 +688,7 @@
    {
     "id": "159255793521263264",
     "judul": "Roof Unlocks + Ruby Drop!",
-    "mulai": "2026-12-25T04:00:16.314Z",
+    "mulai": "2026-12-25T04:30:16.314Z",
     "akhir": "2027-01-01T05:00:16.314Z"
    }
   ],
@@ -953,8 +953,8 @@
   "build-your-own-idol-group": [
    {
     "id": "6877297021496197731",
-    "judul": null,
-    "mulai": "2026-12-25T16:00:06.253Z",
+    "judul": "FINAL YEAR mini UPDATE",
+    "mulai": "2026-12-25T04:15:06.253Z",
     "akhir": "2027-01-08T22:55:06.253Z"
    }
   ],
@@ -1556,14 +1556,6 @@
     "akhir": "2026-12-26T15:15:39.716Z"
    }
   ],
-  "dueling-grounds": [
-   {
-    "id": "8338543200216154891",
-    "judul": "Christmas 2026",
-    "mulai": "2026-12-25T20:00:42.879Z",
-    "akhir": "2026-12-31T20:00:42.879Z"
-   }
-  ],
   "dummy-defense": [
    {
     "id": "8356425771096605315",
@@ -1584,6 +1576,14 @@
     "judul": "CHAPTER 2 UPDATE",
     "mulai": "2027-01-02T17:00:27.201Z",
     "akhir": "2027-01-09T16:55:27.201Z"
+   }
+  ],
+  "element-arena": [
+   {
+    "id": "6623306910707876449",
+    "judul": "Magma Element",
+    "mulai": "2026-12-30T23:00:40.125Z",
+    "akhir": "2027-01-05T15:00:40.125Z"
    }
   ],
   "elemental-magic-arena": [
@@ -1608,6 +1608,14 @@
     "judul": "UPDATE 12",
     "mulai": "2026-12-31T23:00:04.645Z",
     "akhir": "2027-01-07T23:02:04.645Z"
+   }
+  ],
+  "fabled-legacy": [
+   {
+    "id": "2062321478402641",
+    "judul": "Fractal Glacier Release!",
+    "mulai": "2027-01-02T17:00:57.566Z",
+    "akhir": "2027-01-09T17:00:57.566Z"
    }
   ],
   "fall-for-brainrots": [

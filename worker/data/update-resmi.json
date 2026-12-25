@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:52:03.591Z",
+ "updatedAt": "2026-12-25T04:06:59.481Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2446,6 +2446,23 @@
     }
    }
   ],
+  "dueling-grounds": [
+   {
+    "id": "1585832128955790486",
+    "waktu": "2026-12-25T01:30:42.879Z",
+    "url": "https://www.roblox.com/events/8338543200216154891",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Christmas 2026 membawa Sun Warrior Battlepass",
+     "en": "Christmas 2026 brings the Sun Warrior Battlepass"
+    },
+    "isi": {
+     "id": "Event Christmas 2026 juga menghadirkan konten baru, Daily Login Rewards, dan Gifting.",
+     "en": "The Christmas 2026 event also brings new content, Daily Login Rewards, and Gifting."
+    }
+   }
+  ],
   "dummy-counter-your-friends": [
    {
     "id": "1583958493294633673",
@@ -4135,6 +4152,38 @@
      ]
     },
     "besar": true
+   }
+  ],
+  "mechs-vs-kaijus-ragdoll": [
+   {
+    "id": "1585783020215503837",
+    "waktu": "2026-12-24T22:15:34.443Z",
+    "url": "https://www.roblox.com/events/8520400551851197071",
+    "jenis": "update",
+    "judul": {
+     "id": "REVAMPED UPDATE PART 1 menghadirkan PvP Arena",
+     "en": "REVAMPED UPDATE PART 1 adds PvP Arena"
+    },
+    "isi": {
+     "id": "PvP Arena punya 1v1, 2v2, dan free for all di 3 island. Bangunan dan pertarungan dirombak, dan kaiju bisa dihancurkan berkeping-keping. Boss Rush dan Nightmare menyusul di part berikutnya.",
+     "en": "PvP Arena has 1v1, 2v2, and free for all on 3 islands. Buildings and fighting are revamped, and kaiju can be knocked to pieces. Boss Rush and Nightmare are coming in the next part."
+    }
+   }
+  ],
+  "meme-defense": [
+   {
+    "id": "1585794304302595035",
+    "waktu": "2026-12-24T23:00:24.779Z",
+    "url": "https://www.roblox.com/events/4099550831381185155",
+    "jenis": "update",
+    "judul": {
+     "id": "Rilis resmi Meme Defense: 50+ Units dan 5 Story Maps",
+     "en": "Meme Defense official release: 50+ Units and 5 Story Maps"
+    },
+    "isi": {
+     "id": "Tersedia 70+ Items, 2 Raid Maps, Competitive Gamemodes, dan Limited time Gamemodes. Characters bisa di-upgrade untuk mendapat Passives dan Abilities baru.",
+     "en": "There are 70+ Items, 2 Raid Maps, Competitive Gamemodes, and Limited time Gamemodes. Characters can be upgraded to gain new Passives and Abilities."
+    }
    }
   ],
   "military-tycoon": [
@@ -8252,7 +8301,6 @@
   "1583182222977270796": "0682bbdbfdc5",
   "1583182098121167349": "b90a08b0e117",
   "1583816305780491115": "9257332993e3",
-  "1582598281148873880": "310fb85bd14a",
   "1583891874371483531": "7db43cf8bd03",
   "1583514185101288838": "82c367bfb11d",
   "1583891702203659096": "c6f583d71974",
@@ -9250,7 +9298,10 @@
   "1585860792870379593": "ad9675486600",
   "1585860884784353281": "48fb721c6b94",
   "1585862239280295327": "d4306985d21e",
-  "1585866538316202082": "903f10e6fef0"
+  "1585866538316202082": "903f10e6fef0",
+  "1585794304302595035": "632351d6a353",
+  "1585832128955790486": "7951812e7dc9",
+  "1585783020215503837": "e12f6de5e1e3"
  },
  "ditahan": []
 }
