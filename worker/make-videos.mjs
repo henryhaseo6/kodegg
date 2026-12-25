@@ -18,7 +18,7 @@ import { gameSlug } from "./src/games.mjs";
 import { bacaRoblox, bacaArsip } from "./src/roblox-store.mjs";
 import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } from "./video/pending-thumbs.mjs";
 import { saringSusulan } from "./video/susulan.mjs";
-import { kunciGame, pilahIzin, segarkanMobile, segarkanRoblox, susunAntrean, titipan, titipanPromo, titipanSemua } from "./video/antre-cek.mjs";
+import { pilahIzin, segarkanMobile, segarkanRoblox, susunAntrean, titipan, titipanPromo, titipanSemua } from "./video/antre-cek.mjs";
 import { pembuatBukti } from "./video/bukti-kode.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
@@ -1239,7 +1239,7 @@ async function main() {
   // Mode --check: tentukan ADA kerja video/playlist tanpa render/upload/deps berat.
   // Dipakai CI utk melewati install deps video (canvas/ffmpeg/edge-tts) & render
   // pada run tanpa video (hemat menit Actions). Exit 0=ada kerja, 1=tidak.
-  // Mode --antre: hanya menyusun antrean editor. Dipanggil sebelum data disimpan, supaya antreannya
+  // Mode --antre: hanya menyusun antrean editor (satu-satunya penulisnya). Dipanggil sebelum data disimpan, supaya antreannya
   // sudah ada di main waktu sesi editor berikutnya jalan. Tanpa render, tanpa API apa pun.
   if (ANTRE) {
     // Saklar mati: antreannya dibiarkan, supaya yang sedang menunggu ikut diterbitkan langkah video.
@@ -1423,11 +1423,9 @@ async function main() {
       console.log(`borongan susulan: tak ada game tersisa yang memenuhi syarat (≥${BACKLOG_MIN_PLAYERS} pemain, belum ada video).`);
     }
   }
-  // Ditulis sebelum merender (run bisa dibatalkan di tengah) dan sekali lagi di akhir tanpa yang sudah terbit.
-  const terbit = new Set();
-  const susulanTunggu = TUNGGU_EDITOR && !BACKLOG_OFF ? (await kumpulkanSusulan(state, 0, [...candidates, ...kumpulan.tunggu])).tunggu : [];
-  const simpanAntrean = () => { if (!DRY_RUN) tulisAntrean([...candidates.filter((c) => !c.backlog && !terbit.has(kunciGame(c))), ...kumpulan.tunggu, ...susulanTunggu], now); };
-  if (TUNGGU_EDITOR) simpanAntrean();
+  // Antrean editor TIDAK ditulis di sini, hanya di --antre (update-codes): render berjalan bersamaan
+  // dengan run bot, dan versi lama antreannya bisa menimpa kode yang baru masuk. Yang sudah terbit
+  // gugur sendiri di --antre berikutnya lewat state.posted.
   if (candidates.length === 0) { console.log("tak ada kode baru → tak ada video."); writeFileSync(PENDING_VID, "[]\n"); return; }
   const canUpload = ytConfigured() && !DRY_RUN;
   if (!canUpload && !DRY_RUN) console.log("YT belum di-set (YT_CLIENT_ID/SECRET/REFRESH_TOKEN) — semua video dirender utk upload manual. Lihat DEPLOY-YOUTUBE.md.");
@@ -1672,7 +1670,6 @@ async function main() {
         simpanManual("YT belum di-set");
       }
       // Mark posted KECUALI ke-antri retry gara2 kuota (biar diulang run berikut).
-      if (!quotaManual) terbit.add(kunciGame(c));
       if (!quotaManual) for (const code of c.allCodes ?? c.newCodes.map((n) => n.code)) tandaiPosted(state, ck(c.id, code, c.platform));
       if (!quotaManual && c.isPromo) {
         // Rekap bulan ini beres + semua kode promo saat ini ditandai (jangan
@@ -1735,7 +1732,6 @@ async function main() {
   if (!DRY_RUN) {
     const seenP = new Set(), merged = [...requeue, ...overflow].filter((c) => !seenP.has(c.id) && seenP.add(c.id));
     writeFileSync(PENDING_VID, JSON.stringify(merged.map(({ iconPath, ...d }) => d), null, 2) + "\n");
-    simpanAntrean();
     if (requeue.length) console.log(`(${requeue.length} game diantrikan retry — kuota upload habis run ini)`);
   }
   if (!DRY_RUN) {
