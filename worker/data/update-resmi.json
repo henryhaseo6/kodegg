@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:11:42.653Z",
+ "updatedAt": "2026-12-25T15:11:19.249Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -934,6 +934,21 @@
   ],
   "army-commander-tycoon": [
    {
+    "id": "1586034778204301420",
+    "waktu": "2026-12-25T14:55:58.225Z",
+    "url": "https://www.roblox.com/events/7965684886929539850",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Event Christmas Invasion: pasukan Santa menyerbu pulau",
+     "en": "Christmas Invasion event: Santa's army attacks the island"
+    },
+    "isi": {
+     "id": "Semua yang ikut bertempur mendapat Gold dan seragam Christmas khusus event. Jadwalnya serentak di semua server: 25 Desember 15:00 dan 23:00 UTC, serta 26 Desember 11:00 UTC.",
+     "en": "Everyone who fights earns Gold and an event-only Christmas army uniform. All servers fight at the same time: 25 December 15:00 and 23:00 UTC, and 26 December 11:00 UTC."
+    }
+   },
+   {
     "id": "1583860423865028171",
     "waktu": "2026-12-19T14:55:51.753Z",
     "url": "https://www.roblox.com/events/3415572619169235616",
@@ -1316,6 +1331,41 @@
      "id": "Advent Calendar hadir selama 12 hari dengan kotak hadiah bertema Natal, skin van, Krampus, dan event spesial.",
      "en": "The Advent Calendar runs for 12 days with XMAS themed gift boxes, van skins, Krampus, and a special event."
     }
+   }
+  ],
+  "blind-but-dangerous": [
+   {
+    "id": "1586035931918523743",
+    "waktu": "2026-12-25T15:00:33.292Z",
+    "url": "https://www.roblox.com/events/4524210022277841477",
+    "jenis": "update",
+    "judul": {
+     "id": "XMAS Update",
+     "en": "XMAS Update"
+    },
+    "isi": {
+     "id": "XMAS Update sudah rilis dengan New Lobby Map, New Items, New Perks, New Limiteds, New Stickers, dan New Map. Developer menyebut masih ada isi lain yang tidak dirinci.",
+     "en": "The XMAS Update is out with a New Lobby Map, New Items, New Perks, New Limiteds, New Stickers and a New Map. The developer says there is more that was not detailed."
+    },
+    "rincian": {
+     "id": [
+      "New Lobby Map: lobby baru",
+      "New Items: item baru",
+      "New Perks: perk baru",
+      "New Limiteds: Limited baru",
+      "New Stickers: sticker baru",
+      "New Map: map baru"
+     ],
+     "en": [
+      "New Lobby Map: a new lobby",
+      "New Items: new items",
+      "New Perks: new perks",
+      "New Limiteds: new Limiteds",
+      "New Stickers: new stickers",
+      "New Map: a new map"
+     ]
+    },
+    "besar": true
    }
   ],
   "blockspin": [
@@ -4775,6 +4825,33 @@
   ],
   "murderers-vs-sheriffs": [
    {
+    "id": "1586035904382972035",
+    "waktu": "2026-12-25T15:00:26.727Z",
+    "url": "https://www.roblox.com/events/6934143280185737847",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Limited Stock Drops",
+     "en": "Limited Stock Drops"
+    },
+    "isi": {
+     "id": "Lima senjata bundle berstok terbatas dirilis pada 24 dan 25 Desember, masing-masing di jam tertentu. Kalau stoknya habis, senjatanya tidak akan kembali.",
+     "en": "Five limited stock bundle weapons release on 24 and 25 December, each at a set time. Once sold out, they are gone forever."
+    },
+    "rincian": {
+     "id": [
+      "25 Desember: Naughty & Nice Dual Wield pukul 2:00 PM EST, Animated Voidfrost Gun pukul 4:00 PM EST, dan Crown of Winter Sniper pukul 6:00 PM EST",
+      "Sebelumnya: Jingleblast Pistol pada 24 Desember pukul 6:00 PM EST dan Peppermint Katana pada 25 Desember pukul 10:00 AM EST",
+      "Stok: tiap senjata punya jumlah stok terbatas dan tidak akan dijual lagi setelah habis"
+     ],
+     "en": [
+      "25 December: Naughty & Nice Dual Wield at 2:00 PM EST, Animated Voidfrost Gun at 4:00 PM EST, and Crown of Winter Sniper at 6:00 PM EST",
+      "Earlier drops: Jingleblast Pistol on 24 December at 6:00 PM EST and Peppermint Katana on 25 December at 10:00 AM EST",
+      "Stock: each weapon has a limited amount and will not return once sold out"
+     ]
+    }
+   },
+   {
     "id": "1583952133240181003",
     "waktu": "2026-12-19T21:00:16.972Z",
     "url": "https://www.roblox.com/events/4651179781203821157",
@@ -6922,6 +6999,20 @@
    }
   ],
   "slime-card-collection": [
+   {
+    "id": "1586035881381655040",
+    "waktu": "2026-12-25T15:00:21.243Z",
+    "url": "https://www.roblox.com/events/8500411883845714698",
+    "jenis": "update",
+    "judul": {
+     "id": "Volcano Pack, Jurassic Pack, dan 2 Slime Boss baru",
+     "en": "New Volcano Pack, Jurassic Pack and 2 Slime Bosses"
+    },
+    "isi": {
+     "id": "Santa menerjang map setiap jam, hanya selama akhir pekan Christmas.",
+     "en": "Santa crashes into the map every hour, during Christmas weekend only."
+    }
+   },
    {
     "id": "1583499196471096919",
     "waktu": "2026-12-18T15:00:28.431Z",
@@ -10218,7 +10309,13 @@
   "1586026555962818744": "412893d6c6f7",
   "1586026724750004386": "2261666ce530",
   "1586028242535222260": "0fcbb18fede2",
-  "1586034016388124714": "67d44fdb53ff"
+  "1586034016388124714": "67d44fdb53ff",
+  "1586035850876285962": "5e1ec192b8ae",
+  "1586034778204301420": "bfb039088d2d",
+  "1586035881381655040": "60640de6027e",
+  "1586035905591107456": "4a3903dae5ac",
+  "1586035931918523743": "23318e39b212",
+  "1586035904382972035": "2b863ab1abc2"
  },
  "ditahan": []
 }

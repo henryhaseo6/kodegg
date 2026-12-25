@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:37:43.205Z",
+ "updatedAt": "2026-12-25T15:11:19.256Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,38 +36,6 @@
    ]
   },
   {
-   "id": "1586017679905394850",
-   "game": "snipe-for-animals",
-   "waktu": "2026-12-25T13:44:45.058Z",
-   "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
-   "poin": [
-    {
-     "no": "angka2.3",
-     "bagian": "Cara mengumpulkan Candy Cane",
-     "teks": "Goblin Mine: Panjat gunungnya, isi karungmu, lalu meluncur turun untuk menukarnya.",
-     "jenis": "berubah",
-     "kutipan": "Candy Cane Mine — Shoot the rift above Snow every 30 minutes, melt shards and use the Candy Cane Press!",
-     "alasan": "Catatan bilang Goblin Mine ditukar dengan panjat gunung lalu meluncur turun, sedangkan pesan ini menyebut shard dilelehkan di Candy Cane Press."
-    }
-   ]
-  },
-  {
-   "id": "1586017828580888658",
-   "game": "chop-a-tree-and-grow-an-egg",
-   "waktu": "2026-12-25T13:45:14.452Z",
-   "url": "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
-   "poin": [
-    {
-     "no": "angka1.16",
-     "bagian": "Semua mutation, peluang, dan boost-nya",
-     "teks": "Bloom, Nebula, Candy Cane: Datang di Christmas Update, dan angkanya belum diumumkan.",
-     "jenis": "tambahan",
-     "kutipan": "Comes with the exclusive Aurora mutation, granting 150x Cash and stacking with other mutations!",
-     "alasan": "Catatan belum punya mutation Aurora dengan boost 150x Cash; peluangnya belum disebut, jadi belum bisa dilengkapi."
-    }
-   ]
-  },
-  {
    "id": "1586026555962818744",
    "game": "mechanic-legends-wffi",
    "waktu": "2026-12-25T14:22:44.666Z",
@@ -80,6 +48,30 @@
      "jenis": "tambahan",
      "kutipan": "Mizora MT7 (stock 1.3L Twin-Rotor): 1.6L Inline-4, 2.6L Inline-6, 5.7L V8",
      "alasan": "Catatan belum punya baris MT7 di tabel mesin, sekarang ada: stock 1.3L Twin-Rotor bisa ganti ke 1.6L, 2.6L, dan 5.7L V8."
+    }
+   ]
+  },
+  {
+   "id": "1586035904382972035",
+   "game": "murderers-vs-sheriffs",
+   "waktu": "2026-12-25T15:00:26.727Z",
+   "url": "https://www.roblox.com/events/6934143280185737847",
+   "poin": [
+    {
+     "no": "angka8.3",
+     "bagian": "Jam limited stock keluar",
+     "teks": "Yang terakhir: Akhir November, senjata beranimasi pertama di gamenya.",
+     "jenis": "berubah",
+     "kutipan": "Celebrate the holidays with 5 exclusive limited stock weapons coming to Murderers vs Sheriffs this Christmas Eve and Christmas Day!",
+     "alasan": "Catatan bilang yang terakhir akhir November, tapi sekarang ada 5 senjata limited stock di Natal, 24 dan 25 Desember."
+    },
+    {
+     "no": "angka8.2",
+     "bagian": "Jam limited stock keluar",
+     "teks": "Yang pernah ada: Juni, Juli, Agustus, September, Oktober, dan November 2026, masing-masing sekali. Set Valk di bulan Mei juga stoknya terbatas.",
+     "jenis": "tambahan",
+     "kutipan": "Each weapon will release at a specific time with a limited amount of stock available.",
+     "alasan": "Daftar yang pernah ada berhenti di November, sekarang ada drop Desember 2026 yang belum tercatat."
     }
    ]
   }
@@ -582,6 +574,10 @@
   "1586021356405792849": "38a7461c770b",
   "1586023401951568116": "f59a107ad736",
   "1586026724750004386": "2261666ce530",
-  "1586026555962818744": "412893d6c6f7"
+  "1586026555962818744": "412893d6c6f7",
+  "1586035931918523743": "23318e39b212",
+  "1586034016388124714": "67d44fdb53ff",
+  "1586035905591107456": "4a3903dae5ac",
+  "1586035904382972035": "2b863ab1abc2"
  }
 }

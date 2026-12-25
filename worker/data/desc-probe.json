@@ -19960,7 +19960,7 @@
   "phase": {
    "tulis": "phase",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-18",
+   "terakhir": "2026-12-25",
    "awal": true
   },
   "subjected": {
@@ -38761,7 +38761,7 @@
   "phase": {
    "tulis": "phase",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-18",
+   "terakhir": "2026-12-25",
    "awal": true
   },
   "subject": {
@@ -88989,7 +88989,7 @@
   "office": {
    "tulis": "office",
    "pertama": 1791824739985,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-25"
   },
   "desks": {
    "tulis": "desks",
@@ -97699,7 +97699,7 @@
   "office": {
    "tulis": "office",
    "pertama": 1793934323685,
-   "terakhir": "2026-12-04"
+   "terakhir": "2026-12-25"
   },
   "storms": {
    "tulis": "storms",
@@ -104962,6 +104962,11 @@
    "tulis": "Snowball",
    "pertama": 1798045568674,
    "terakhir": "2026-12-25"
+  },
+  "office": {
+   "tulis": "Office",
+   "pertama": 1798211425172,
+   "terakhir": "2026-12-25"
   }
  },
  "ant-evolution": {
@@ -112191,6 +112196,11 @@
   "customized": {
    "tulis": "customized",
    "pertama": 1797646055819,
+   "terakhir": "2026-12-25"
+  },
+  "phase": {
+   "tulis": "PHASE",
+   "pertama": 1798211425172,
    "terakhir": "2026-12-25"
   }
  },

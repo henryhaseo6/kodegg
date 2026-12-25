@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:32:26.430Z",
+ "updatedAt": "2026-12-25T15:01:27.211Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586026724750004386",
+  "1584114733475438642": "1586034188245803119",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,24 +42,6 @@
   "1586003492919709857": "1586019191775830027"
  },
  "pesan": [
-  {
-   "id": "1583927547081785365",
-   "waktu": "2026-12-19T19:22:35.175000+00:00",
-   "jenis": "follow",
-   "game": "murderers-vs-sheriffs",
-   "platform": "roblox",
-   "server": "[DUELS] Murderers vs Sheriffs Community #📢｜game-news",
-   "kandidat": []
-  },
-  {
-   "id": "1583927597920686163",
-   "waktu": "2026-12-19T19:22:47.296000+00:00",
-   "jenis": "follow",
-   "game": "murderers-vs-sheriffs",
-   "platform": "roblox",
-   "server": "[DUELS] Murderers vs Sheriffs Community #📢｜server-news",
-   "kandidat": []
-  },
   {
    "id": "1583933631305486452",
    "waktu": "2026-12-19T19:46:45.767000+00:00",
@@ -15354,6 +15336,39 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**🎄 DECEMBER 25 — PIXELMAS UPDATE** 🎁 Pixelmas - 12 Days of Free Presents - Christmas Bingo with daily challenges and rewards - Santa's Sleigh server-wide rewards - Welcome Back rewards - Exclusive Pixelmas 2026 title 🎭 Masks and Reapers - 12 new limited fighters - New Divine ",
+   "ai": true
+  },
+  {
+   "id": "1586034016388124714",
+   "waktu": "2026-12-25T14:33:14.542Z",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1584577257781985310/1586029058502950933",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# FINAL INTERNATIONAL GENERAL VERDICT We have determined that our staff is **not capable** of moderating <#1584894567109365771>, as per confirmation from various staff. Because of that, we will be archiving the channel in: # <t:1798295400:R>.",
+   "ai": true
+  },
+  {
+   "id": "1586034188245803119",
+   "waktu": "2026-12-18T08:57:16.411Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1571863831632674836/1583407794114003007",
+   "channelAsal": null,
+   "kode": [],
+   "bukanKode": [
+    "DISCOUNT"
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "## FAQ: How Much Does Each Speed Multiplier Cost Through Gift? **A: Speed Multiplier Prices (WITH PLUS 10% DISCOUNT)** - 2X - 3 Robux - 4X - 9 Robux - 8X - 27 Robux - 16X - 54 Robux - 32X - 90 Robux - 64X - 135 Robux - 128X - 207 Robux - 256X - 270 Robux - 512X - 450 Robux - 1024",
    "ai": true
   }
  ]

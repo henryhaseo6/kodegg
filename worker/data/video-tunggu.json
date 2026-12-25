@@ -1,119 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:1-anime-destroy-planet": {
-   "nama": "+1 Anime Destroy Planet",
-   "slug": "1-anime-destroy-planet",
-   "pemain": 965,
-   "jenis": "baru",
-   "sejak": "2026-12-25T14:38:31.972Z",
-   "kode": [
-    {
-     "code": "SORRYFORDELAY",
-     "reward": null,
-     "baru": true,
-     "s": "565bb0dfbb",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "TYFOR15KCCU",
-     "reward": null,
-     "baru": true,
-     "s": "de8d416b77",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "TRAITS",
-     "reward": null,
-     "baru": true,
-     "s": "a9aa6995fa",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "MINIUPDATE",
-     "reward": null,
-     "baru": true,
-     "s": "544cbe2ea4",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "BLACKHOLE",
-     "reward": "Likely rewards: Boosters",
-     "resmi": true,
-     "s": "4e9d360cb4",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: Boosters",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…n to the Sun\n⚔️ Unlock anime attacks: blades, beams, dragons & more\n🥚 Hatch pets & disciples, Common to SECRET\n🔁 Rebirth for huge multipliers\n🌌 5 worlds to conquer, more coming soon!\n🎁 Daily rewards, codes & free gifts\n\nCodes : PLANET, CHIBILOVER, UPDATE, BLACKHOLE\n\n\n👍 LIKE + ⭐ FAVORITE for new worlds & codes!"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "SORRYFORDELAY",
-     "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
-    },
-    {
-     "code": "TYFOR15KCCU",
-     "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
-    },
-    {
-     "code": "TRAITS",
-     "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
-    },
-    {
-     "code": "MINIUPDATE",
-     "reward": "",
-     "denSejak": "2026-12-24T03:53:45.067Z",
-     "firstSeenAt": "2026-12-24T04:01:51.388Z",
-     "lemah": true,
-     "date": "2026-12-24T03:53:45.067Z"
-    }
-   ]
-  },
   "roblox:unread": {
    "nama": "Unread",
    "slug": "unread",
-   "pemain": 891,
+   "pemain": 997,
    "jenis": "baru",
    "sejak": "2026-12-25T14:38:31.972Z",
    "kode": [
@@ -260,10 +151,119 @@
     }
    ]
   },
+  "roblox:1-anime-destroy-planet": {
+   "nama": "+1 Anime Destroy Planet",
+   "slug": "1-anime-destroy-planet",
+   "pemain": 924,
+   "jenis": "baru",
+   "sejak": "2026-12-25T14:38:31.972Z",
+   "kode": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": null,
+     "baru": true,
+     "s": "565bb0dfbb",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "TYFOR15KCCU",
+     "reward": null,
+     "baru": true,
+     "s": "de8d416b77",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "TRAITS",
+     "reward": null,
+     "baru": true,
+     "s": "a9aa6995fa",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MINIUPDATE",
+     "reward": null,
+     "baru": true,
+     "s": "544cbe2ea4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "BLACKHOLE",
+     "reward": "Likely rewards: Boosters",
+     "resmi": true,
+     "s": "4e9d360cb4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: Boosters",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…n to the Sun\n⚔️ Unlock anime attacks: blades, beams, dragons & more\n🥚 Hatch pets & disciples, Common to SECRET\n🔁 Rebirth for huge multipliers\n🌌 5 worlds to conquer, more coming soon!\n🎁 Daily rewards, codes & free gifts\n\nCodes : PLANET, CHIBILOVER, UPDATE, BLACKHOLE\n\n\n👍 LIKE + ⭐ FAVORITE for new worlds & codes!"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "",
+     "denSejak": "2026-12-24T03:53:45.067Z",
+     "firstSeenAt": "2026-12-24T04:01:51.388Z",
+     "lemah": true,
+     "date": "2026-12-24T03:53:45.067Z"
+    },
+    {
+     "code": "TYFOR15KCCU",
+     "reward": "",
+     "denSejak": "2026-12-24T03:53:45.067Z",
+     "firstSeenAt": "2026-12-24T04:01:51.388Z",
+     "lemah": true,
+     "date": "2026-12-24T03:53:45.067Z"
+    },
+    {
+     "code": "TRAITS",
+     "reward": "",
+     "denSejak": "2026-12-24T03:53:45.067Z",
+     "firstSeenAt": "2026-12-24T04:01:51.388Z",
+     "lemah": true,
+     "date": "2026-12-24T03:53:45.067Z"
+    },
+    {
+     "code": "MINIUPDATE",
+     "reward": "",
+     "denSejak": "2026-12-24T03:53:45.067Z",
+     "firstSeenAt": "2026-12-24T04:01:51.388Z",
+     "lemah": true,
+     "date": "2026-12-24T03:53:45.067Z"
+    }
+   ]
+  },
   "roblox:highway-racing": {
    "nama": "Highway Racing",
    "slug": "highway-racing",
-   "pemain": 2000,
+   "pemain": 2089,
    "jenis": "susulan",
    "sejak": "2026-12-25T14:38:31.972Z",
    "kode": [
@@ -294,6 +294,18 @@
        "Roblox Den"
       ],
       "hadiahSumber": "30K Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "GOAL",
+     "reward": "$50000 Cash and X2 Cash 10 Min",
+     "s": "0514d3e47f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "$50000 Cash and X2 Cash 10 Min",
       "resmi": []
      }
     }
