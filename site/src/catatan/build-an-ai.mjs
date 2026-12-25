@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Build an AI (Roblox, grup dog go brrrrr). Bahan: #announcements Discord resminya (4 sampai 21 Des
 // 2026) dan #faq, diekspor pemilik situs 21 Des 2026 (kodenya di worker/src/pengumuman-manual.mjs); deskripsi dan event
-// resminya di Roblox (API publik, 21 Des 2026); "Rocket Update Guide" buatan pemain yang ditautkan di #faq; dan jawaban
+// resminya di Roblox (API publik, 21 Des 2026; event Santa's Workshop dan jumlah kunjungan 25 Des 2026); #announcements 24 Des 2026; "Rocket Update Guide" buatan pemain yang ditautkan di #faq; dan jawaban
 // yang berulang di #community-help. Yang dua terakhir selalu disebut dari pemain, tanpa nama selain penulis panduannya.
 //
 // Panduan roket itu menulis total 930,4B. Bahan baku dari supplier (202,7B) dihitung dua kali: angka yang sama muncul lagi
@@ -21,16 +21,26 @@ export default {
       "Rocket Program steps and costs, choosing suppliers, lowering Risk, and how to get an A grade on your AI's test.",
     ),
   },
-  diperbarui: "2026-12-21T07:38:00Z",
+  diperbarui: "2026-12-25T05:18:00Z",
   ringkas: t(
-    "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 39 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
-    "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 39 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
+    "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
+    "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
   ),
   mendatang: [
     {
       sampai: "2026-12-28T08:00:00Z",
       id: ["Rocket Program Part 2, 27 Desember 00.00 WIB", "Developer menjanjikan data center di luar angkasa. Menurut panduan pemain, roketmu bisa meledak saat diluncurkan, jadi turunkan dulu Risk-nya."],
       en: ["Rocket Program Part 2, 26 December 17:00 UTC", "The developer promises a data center in space. According to a player guide, your rocket can explode at launch, so lower its Risk first."],
+    },
+    {
+      sampai: "2027-01-02T00:00:00Z",
+      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor."],
+      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts."],
+    },
+    {
+      sampai: "2027-01-08T00:00:00Z",
+      id: ["Santa's Workshop sampai 7 Januari", "Data center terpisah di North Pole, terbuka sesudah AI model pertamamu selesai. Hadiah dari empat bell-nya bisa dipakai di base utamamu."],
+      en: ["Santa's Workshop until 7 January", "A separate data center at the North Pole that opens once you finish your first AI model. Its four bells give prizes for your main base."],
     },
     {
       sampai: "2027-01-04T23:59:00Z",
@@ -99,6 +109,7 @@ export default {
         { nama: t("Tanya dulu", "Ask first"), id: "Tiap bahan punya 3 supplier awal, dan kamu bisa mengajukan 3 pertanyaan. Hindari yang mengelak.", en: "Each material starts with 3 suppliers, and you can ask 3 questions. Avoid anyone who dodges them." },
         { nama: "Warranty", id: "Pilih yang memberi garansi, supaya barang cacat bisa dikembalikan.", en: "Choose one with a warranty, so faulty parts can go back." },
         { nama: "Audit", id: "Butuh sekitar 15 menit. Hasil terbaik Sound Shop, masih aman It will do, dan hindari I would not buy.", en: "Takes about 15 minutes. Sound Shop is the best result, It will do is fine, and avoid I would not buy." },
+        { nama: "Contract", id: "Sejak 24 Desember contract dengan supplier bisa diakhiri.", en: "Since 24 December you can end a supplier contract." },
         { nama: "New quotes", id: "Kalau ketiganya jelek, minta penawaran baru dari papan program.", en: "If all of them look bad, ask for new quotes on the program board." },
       ],
     },
@@ -131,6 +142,19 @@ export default {
         { nama: "Cabler", id: "Memasang semua kabel. Kalau pod power, coolant loop, atau fiber belum siap, rack-nya dilewati dan alasannya disebut.", en: "Plugs in every cable. If pod power, the coolant loop or fiber is not ready, the rack is skipped and they say why." },
         { nama: "Recycler", id: "Membuang kardus dan kemasan kosong.", en: "Clears away empty boxes and packaging." },
         { nama: "Engineer", id: "Membuat dan memeriksa section roket di bawah Rhea.", en: "Builds and inspects rocket sections under Rhea." },
+      ],
+    },
+    {
+      judul: "Santa's Workshop",
+      ket: t("Event Natal sampai 7 Januari 2027, dari pengumuman developer 24 Desember 2026.", "The Christmas event, open until 7 January 2027. From the developer's post on 24 December 2026."),
+      baris: [
+        { nama: t("Cara masuk", "How to get in"), id: "Selesaikan AI model pertamamu, lalu lewat pintu merah di jalan atau tekan H.", en: "Finish your first AI model, then go through the red door on the street or press H." },
+        { nama: t("Base utamamu", "Your main base"), id: "Tetap menghasilkan selama kamu di dalam. Workshop-nya terpisah dari save utamamu.", en: "Keeps earning while you are inside. The workshop is separate from your main save." },
+        { nama: "Gift machine", id: "Isi empat hall, dari Mailroom sampai Sleigh Hall.", en: "Fill four halls with them, from the Mailroom to the Sleigh Hall." },
+        { nama: "Elf", id: "Bisa direkrut, dan tetap bekerja beberapa jam setelah kamu keluar.", en: "You can hire elves, and they keep working for a few hours after you leave." },
+        { nama: "Lost letters", id: "Baca suratnya, lalu pilih hadiah yang tepat untuk tiap anak.", en: "Read each letter and pick the right gift for that kid." },
+        { nama: t("Empat bell", "Four bells"), id: "Bunyikan untuk hadiah eksklusif di base utamamu: Elf Lantern lights, Evergreen graphics cards, dan Nice List bernomor.", en: "Ring them for exclusive prizes on your main base: Elf Lantern lights, Evergreen graphics cards and a numbered Nice List." },
+        { nama: "Stocking", id: "Ada delapan yang bisa dibuka sepanjang jalan.", en: "There are eight to open along the way." },
       ],
     },
     {
