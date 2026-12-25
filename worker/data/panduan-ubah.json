@@ -887,9 +887,11 @@
    "pesan": "1585750191393341514",
    "waktu": "2026-12-24T19:45:13.683Z",
    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-24T20:18:18.377Z"
+   "pada": "2026-12-24T20:18:18.377Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-25T03:14:20.187Z"
   },
   {
    "id": "3af0493330",
@@ -915,9 +917,67 @@
    "pesan": "1585750191393341514",
    "waktu": "2026-12-24T19:45:13.683Z",
    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
+   "status": "basi",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-24T20:18:18.377Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-25T03:14:20.187Z"
+  },
+  {
+   "id": "14b889851f",
+   "kunci": [
+    "baris",
+    "Levelling, missions and ninja ranks",
+    "Level cap"
+   ],
+   "bagian": "Levelling, missions and ninja ranks",
+   "nama": "Level cap",
+   "jenis": "berubah",
+   "lama": {
+    "id": "200 sejak Update 1. Sebelumnya 75 saat rilis, lalu 100.",
+    "en": "200 since Update 1. It was 75 at release, then 100."
+   },
+   "kutipan": "Max level 200 ➜ 275, stat cap 150 ➜ 225",
+   "alasan": "Level cap naik dari 200 ke 275 di Christmas Update.",
+   "baru": {
+    "id": "275 sejak Christmas Update. Sebelumnya 75 saat rilis, lalu 100, lalu 200.",
+    "en": "275 since the Christmas Update. It was 75 at release, then 100, then 200."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585854180709371989",
+   "waktu": "2026-12-24T23:07:12.578Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585796014734843965",
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-24T20:18:18.377Z"
+   "pada": "2026-12-25T03:13:55.265Z"
+  },
+  {
+   "id": "779d2644ff",
+   "kunci": [
+    "baris",
+    "Mythic weapons and the Forge",
+    "Guard breakers"
+   ],
+   "bagian": "Mythic weapons and the Forge",
+   "nama": "Guard breakers",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Cleaversword, Shark Sword, dan Blood Scythe lebih cepat mematahkan guard musuh.",
+    "en": "Cleaversword, Shark Sword and Blood Scythe break an enemy's guard faster."
+   },
+   "kutipan": "Blood Scythe has a skill now: Ritual Slash, a full spin that steals life",
+   "alasan": "Blood Scythe sekarang punya skill Ritual Slash, sebelumnya tidak disebut.",
+   "baru": {
+    "id": "Cleaversword, Shark Sword, dan Blood Scythe lebih cepat mematahkan guard musuh. Blood Scythe punya skill Ritual Slash, putaran penuh yang mencuri nyawa.",
+    "en": "Cleaversword, Shark Sword and Blood Scythe break an enemy's guard faster. Blood Scythe has a skill, Ritual Slash, a full spin that steals life."
+   },
+   "game": "shinobi-origins",
+   "pesan": "1585854180709371989",
+   "waktu": "2026-12-24T23:07:12.578Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585796014734843965",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-25T03:13:55.265Z"
   }
  ],
  "dibaca": {
@@ -1282,6 +1342,27 @@
   "1585815568869494809": "e4d15ccce77f",
   "1585838853615517766": "69b16d9f477a",
   "1585842389795217408": "8bad873af0ba",
-  "1585840092788957185": "31e8cb1ab945"
+  "1585840092788957185": "31e8cb1ab945",
+  "1585852416862068819": "0c0ef66b61d2",
+  "1585852501372960821": "c99d68153df8",
+  "1585852531890978817": "4ec6c893847d",
+  "1585852557794742375": "3dd4610fe960",
+  "1585852708408262801": "da441f5b2d4e",
+  "1585852761130410036": "ea9779f06803",
+  "1585852788917805199": "4e74cfbca00d",
+  "1585852936435671142": "31172a42be9b",
+  "1585853030710911126": "16771a78999d",
+  "1585853330322628691": "53fe35c122cc",
+  "1585853186177106021": "e2f08e998678",
+  "1585844812735713322": "05daeb3f01b5",
+  "1585853239109230744": "ffdb14e01512",
+  "1585853276409172160": "8a3c0f10310f",
+  "1585853376787120289": "3b825334c326",
+  "1585853433779458092": "0c635dadc906",
+  "1585854308904210507": "7432a9d4d46e",
+  "1585853841176264735": "6f6ae4eb58b1",
+  "1585853927407222939": "0edb1fa1b978",
+  "1585854055303872596": "17537f2531c1",
+  "1585854180709371989": "eb38ea15b2d4"
  }
 }

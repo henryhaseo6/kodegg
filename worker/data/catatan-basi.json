@@ -1,53 +1,29 @@
 {
- "updatedAt": "2026-12-25T02:24:31.942Z",
+ "updatedAt": "2026-12-25T03:13:13.722Z",
  "v": 1,
  "versi": 1,
  "temuan": [
   {
-   "id": "1585750191393341514",
-   "game": "supes",
-   "waktu": "2026-12-24T19:45:13.683Z",
-   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
+   "id": "1585854180709371989",
+   "game": "shinobi-origins",
+   "waktu": "2026-12-24T23:07:12.578Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585796014734843965",
    "poin": [
     {
-     "no": "angka4.3",
-     "bagian": "Cybernetics untuk non-supe",
-     "teks": "Pilihan: Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, dan leg braces.",
+     "no": "angka1.3",
+     "bagian": "Semua Bloodline dan rarity-nya",
+     "teks": "Epic: Byakugen. Gentle Palm menguras Chakra musuh.",
      "jenis": "tambahan",
-     "kutipan": "added new cybernetics: sandevistan (with slow-mo bullets, replay and strain limits), gorilla arms, and a speedster heart for the train",
-     "alasan": "Catatan daftar pilihan cybernetics cuma enam, sekarang ditambah sandevistan, gorilla arms, dan speedster heart."
+     "kutipan": "NEW BLOODLINE: SNOW ・ EPIC",
+     "alasan": "Catatan Epic cuma berisi Byakugen, sekarang ada Snow juga di rarity Epic dengan peluang 2% di spin Bloodline."
     },
     {
-     "no": "angka7.5",
-     "bagian": "Event dan boss di map",
-     "teks": "Wanted 5: Bintang tertinggi mendatangkan supe dan militer. Di bintang 4, polisi ikut masuk ke sewers.",
-     "jenis": "berubah",
-     "kutipan": "reworked the wanted system up to 6 stars with swat breaching your home",
-     "alasan": "Catatan bilang bintang tertinggi itu 5, sekarang wanted system naik sampai 6 bintang."
-    }
-   ]
-  },
-  {
-   "id": "1585813190015455273",
-   "game": "pixel-zombie-arena",
-   "waktu": "2026-12-25T00:15:01.350Z",
-   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585813080401776763",
-   "poin": [
-    {
-     "no": "angka2.ket",
-     "bagian": "Clan Boss: Cinder Dragon",
-     "teks": "Satu naga untuk seluruh clan sepanjang minggu. Direset tiap Jumat pukul 07.00 WIB.",
-     "jenis": "berubah",
-     "kutipan": "The Clan Boss now changes every week, and this week it's Nyx, the Void Witch.",
-     "alasan": "Catatan bilang bossnya satu naga, Cinder Dragon, untuk sepanjang minggu; sekarang bossnya berganti tiap minggu dan minggu ini Nyx."
-    },
-    {
-     "no": "angka2.8",
-     "bagian": "Clan Boss: Cinder Dragon",
-     "teks": "Clan Shop: Stoknya ganti tiap 15 menit. Selain Dragon Slayer, ada Dragonbone Bow, Quake Hammer, serta pet Mimic dan Lava Salamander.",
+     "no": "angka4.ket",
+     "bagian": "Semua boss dan drop-nya",
+     "teks": "Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.",
      "jenis": "tambahan",
-     "kutipan": "Also in the Clan Shop: the Void Raven and Void Moth pets, the Void Staff, Nyx's Grimoire and 5 void outfits",
-     "alasan": "Catatan cuma menyebut Dragonbone Bow, Quake Hammer, Mimic, dan Lava Salamander di Clan Shop; sekarang ada Voidweaver, Void Raven, Void Moth, dan lainnya."
+     "kutipan": "Santa *(lv 200-240 mission)*: exploding presents and giant candy canes",
+     "alasan": "Daftar boss di catatan belum ada Santa, Ice King, atau Raza, padahal sekarang ketiganya sudah muncul di pengumuman."
     }
    ]
   }
@@ -420,6 +396,27 @@
   "1585815568869494809": "e4d15ccce77f",
   "1585838853615517766": "69b16d9f477a",
   "1585842389795217408": "8bad873af0ba",
-  "1585840092788957185": "31e8cb1ab945"
+  "1585840092788957185": "31e8cb1ab945",
+  "1585852416862068819": "0c0ef66b61d2",
+  "1585852501372960821": "c99d68153df8",
+  "1585852531890978817": "4ec6c893847d",
+  "1585852557794742375": "3dd4610fe960",
+  "1585852708408262801": "da441f5b2d4e",
+  "1585852761130410036": "ea9779f06803",
+  "1585852788917805199": "4e74cfbca00d",
+  "1585852936435671142": "31172a42be9b",
+  "1585853030710911126": "16771a78999d",
+  "1585853330322628691": "53fe35c122cc",
+  "1585853186177106021": "e2f08e998678",
+  "1585844812735713322": "05daeb3f01b5",
+  "1585853239109230744": "ffdb14e01512",
+  "1585853276409172160": "8a3c0f10310f",
+  "1585853376787120289": "3b825334c326",
+  "1585853433779458092": "0c635dadc906",
+  "1585854308904210507": "7432a9d4d46e",
+  "1585853841176264735": "6f6ae4eb58b1",
+  "1585854180709371989": "eb38ea15b2d4",
+  "1585853927407222939": "0edb1fa1b978",
+  "1585854055303872596": "17537f2531c1"
  }
 }

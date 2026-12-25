@@ -5239,3 +5239,20 @@ Kode:
 - BARU · **CHRISTMAS26** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Enam kode diambil dari daftar 'Current Codes'. Tidak ada hadiah yang disebut per kode, sehingga hadiah dikosongkan. 'Next Code at 150,000 Likes' adalah target like, bukan kode.
 
+## 2026-12-25 03:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **5KLIKES** · Pixel Smash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYCHRISTMAS** · Pixel Smash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Pixel Smash · 1815 pemain · [deskripsi](https://www.roblox.com/games/136156773542124/)
+Versi 2026-12-25 03:02 UTC · berubah +2/−2 baris
+  + `🎉CODE: 5KLIKES for 1,500 coins + 2 free pack!`
+  + `🎉CODE: MERRYCHRISTMAS for 3,500 coins + 5 free pack!`
+  − `🎉CODE: 2KLIKES for 1500 coins + 3 free packs!`
+  − `🎉CODE: ADVENT for 550 coins + 2 free packs!`
+Kode:
+- BARU · **5KLIKES** — hadiah: 1,500 coins + 2 free pack — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MERRYCHRISTMAS** — hadiah: 3,500 coins + 5 free pack — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

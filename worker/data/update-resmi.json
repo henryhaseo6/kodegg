@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:12:14.130Z",
+ "updatedAt": "2026-12-25T03:13:13.717Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2588,29 +2588,29 @@
      "en": "Christmas Mini-Update"
     },
     "isi": {
-     "id": "Dua mode event baru, Freeze Tag dan Exploding Presents, hadir di mode browser bersama 2 map baru. Semua gamepass kembali dijual sampai 1 Januari.",
-     "en": "Two new event gamemodes, Freeze Tag and Exploding Presents, are in the mode browser along with 2 new maps. All gamepasses return for purchase until 1 January."
+     "id": "Dua mode event baru, Freeze Tag dan Exploding Presents, hadir di mode browser, dan semua gamepass kembali dijual sampai 1 Januari.",
+     "en": "Two new event gamemodes, Freeze Tag and Exploding Presents, are in the mode browser, and all gamepasses return for sale until 1 January."
     },
     "rincian": {
      "id": [
-      "Freeze Tag: Taggers melawan Survivors, Taggers memegang ice sword dan bisa membekukan pemain, Taggers menang kalau semua survivor beku",
-      "Exploding Presents: versi Natal dari Hot Potato, present dibagikan acak saat round dan meledak setelah 12 detik",
+      "Freeze Tag: Taggers melawan Survivors, Taggers punya ice sword untuk membekukan pemain, dan Taggers menang kalau semua survivor beku",
+      "Exploding Presents: present dibagikan acak saat round dan meledak setelah 12 detik",
       "Streak: kedua mode tidak memengaruhi streak",
-      "Gamepass: semua gamepass kembali sampai 1 Januari, termasuk Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set, dan Eclipse Set",
-      "Map: Arctic Town oleh Sirdui dan Frozen Facade oleh Salmen777",
-      "Ticket: spawn-rate ticket kembali di-buff",
-      "Special round: beberapa special round kini punya syarat jumlah pemain untuk dibeli, misalnya Imposter, Freeze Tag, dan Exploding Presents",
-      "Perbaikan: hitbox di ladder, revive pemain beda tim, HUD away from Nextbot spawn di Social Space, dan leaderboard menampilkan MENU untuk pemain di menu"
+      "Gamepass: semua kembali sampai 1 Januari, termasuk Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set, dan Eclipse Set",
+      "Map: 2 map baru, Arctic Town dan Frozen Facade",
+      "Ticket: spawn rate Ticket dinaikkan lagi",
+      "Special round: beberapa special round kini punya syarat jumlah pemain untuk dibeli, seperti Imposter, Freeze Tag, dan Exploding Presents",
+      "Perbaikan: hitbox di ladder, revive pemain beda tim, dan HUD away from Nextbot spawn di Social Space"
      ],
      "en": [
-      "Freeze Tag: Taggers versus Survivors, Taggers get an ice sword and can freeze players, Taggers win if all survivors are frozen",
-      "Exploding Presents: the Christmas version of Hot Potato, presents are given out randomly during the round and explode after 12 seconds",
-      "Streak: neither gamemode affects your streak",
-      "Gamepasses: all gamepasses return until 1 January, including Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set and Eclipse Set",
-      "Maps: Arctic Town by Sirdui and Frozen Facade by Salmen777",
-      "Tickets: Ticket spawn-rate buffed further",
+      "Freeze Tag: Taggers versus Survivors, Taggers get an ice sword to freeze players, and Taggers win if all survivors are frozen",
+      "Exploding Presents: presents are given out randomly during the round and explode after 12 seconds",
+      "Streak: neither mode affects your streak",
+      "Gamepasses: all return until 1 January, including Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set and Eclipse Set",
+      "Maps: 2 new maps, Arctic Town and Frozen Facade",
+      "Tickets: Ticket spawn rate buffed further",
       "Special rounds: some special rounds now have player requirements to purchase, such as Imposter, Freeze Tag and Exploding Presents",
-      "Fixes: ladder hitbox detection, reviving players on another team, away from Nextbot spawn HUD in Social Space, and the leaderboard showing MENU for players in the menu"
+      "Fixes: hitbox detection on ladders, reviving players on another team, and the away from Nextbot spawn HUD in Social Space"
      ]
     },
     "besar": true
@@ -2692,6 +2692,20 @@
    }
   ],
   "fbi-raid-defense": [
+   {
+    "id": "1585854709745892741",
+    "waktu": "2026-12-25T03:00:26.559Z",
+    "url": "https://www.roblox.com/events/6704075446987915936",
+    "jenis": "update",
+    "judul": {
+     "id": "MECH MAYHEM: special round dan guns baru",
+     "en": "MECH MAYHEM: new special round and guns"
+    },
+    "isi": {
+     "id": "Hadapi teknologi mech eksperimental FBI di special round baru. Ada juga unique guns, operators, dan map baru.",
+     "en": "Defend against experimental FBI mech technology in a new special round. There are also new unique guns, operators, and maps."
+    }
+   },
    {
     "id": "1583695440849977390",
     "waktu": "2026-12-19T04:00:16.737Z",
@@ -3077,24 +3091,12 @@
     "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585845642943533269",
     "jenis": "update",
     "judul": {
-     "id": "Krampus nerf dan Skull hat",
-     "en": "Krampus nerf and Skull hat"
+     "id": "Krampus kena nerf dan drop skull hat naik",
+     "en": "Krampus nerfed and skull hat drop increased"
     },
     "isi": {
-     "id": "Krampus di-nerf, dan pemain yang pernah menamatkan dread 84 mendapat skull hat gratis. Drop skull hat juga dinaikkan.",
-     "en": "Krampus was nerfed, and anyone who beat dread 84 before this gets the skull hat for free. The skull hat drop rate was also increased."
-    },
-    "rincian": {
-     "id": [
-      "Krampus: di-nerf",
-      "Bell phase: bell menyembuhkan pemain sedikit",
-      "Skull hat: pemain yang menamatkan dread 84 sebelum update ini mendapatkannya gratis, dan drop-nya dinaikkan"
-     ],
-     "en": [
-      "Krampus: nerfed",
-      "Bell phase: bells heal you slightly",
-      "Skull hat: anyone who beat dread 84 before this update gets it for free, and its drop was increased"
-     ]
+     "id": "Bell di Bell phase kini sedikit memulihkan HP-mu. Pemain yang sudah mengalahkan dread 84 sebelum perubahan ini akan mendapat skull hat gratis.",
+     "en": "Bells in the Bell phase now heal you slightly. Anyone who beat dread 84 before this change will get the skull hat for free."
     }
    },
    {
@@ -3750,6 +3752,21 @@
    }
   ],
   "kizuna": [
+   {
+    "id": "1585853376787120289",
+    "waktu": "2026-12-24T23:16:28.784Z",
+    "url": "https://discord.com/channels/1534551286375120979/1534697065165361194/1585798347631886406",
+    "jenis": "jadwal",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Jadwal rilis update Class of '26",
+     "en": "Class of '26 update release time"
+    },
+    "isi": {
+     "id": "Class of '26 rilis 26 December 2026 pukul 21:30 UTC. Developer menyebutnya update terbesar Kizuna sejauh ini, yang mengarah ke graduation Tahun Baru.",
+     "en": "Class of '26 drops on 26 December 2026 at 21:30 UTC. The developer calls it Kizuna's biggest update yet, leading into the New Year's graduation."
+    }
+   },
    {
     "id": "1581445545984201354",
     "waktu": "2026-12-12T23:00:00.000Z",
@@ -5973,6 +5990,20 @@
   ],
   "sailor-piece": [
    {
+    "id": "1585847286738104192",
+    "waktu": "2026-12-25T02:30:56.776Z",
+    "url": "https://www.roblox.com/events/9185400524409799287",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: A Frozen Adventure",
+     "en": "Christmas Update: A Frozen Adventure"
+    },
+    "isi": {
+     "id": "Update musiman Natal ini membawa hadiah liburan eksklusif, tantangan baru, kejutan sepanjang event, dan konten waktu terbatas.",
+     "en": "This seasonal holiday update brings exclusive holiday rewards, new challenges, surprises throughout the event, and limited-time content."
+    }
+   },
+   {
     "id": "1583689268558048589",
     "waktu": "2026-12-19T03:35:45.148Z",
     "url": "https://www.roblox.com/events/6888991583583208076",
@@ -6663,6 +6694,20 @@
   ],
   "superstar-baseball": [
    {
+    "id": "1585854703705859698",
+    "waktu": "2026-12-25T03:00:25.119Z",
+    "url": "https://www.roblox.com/events/2594039563657806603",
+    "jenis": "update",
+    "judul": {
+     "id": "Season 3: season pass dan Styles baru",
+     "en": "Season 3: new season pass and Styles"
+    },
+    "isi": {
+     "id": "Season 3 menghadirkan season 3 pass yang serba baru, Styles baru, dan banyak cosmetics baru.",
+     "en": "Season 3 brings a whole new season 3 pass, new Styles, and tons of new cosmetics."
+    }
+   },
+   {
     "id": "1581868535461544071",
     "waktu": "2026-12-14T03:00:48.550Z",
     "url": "https://www.roblox.com/events/8973220014607958614",
@@ -6678,6 +6723,42 @@
    }
   ],
   "supes": [
+   {
+    "id": "1585854810924646521",
+    "waktu": "2026-12-24T23:52:10.645Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585807331248054283",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch Bomb Site, Patriot, dan slot karakter",
+     "en": "Bomb Site, Patriot and character slots patch"
+    },
+    "isi": {
+     "id": "Slot karakter jadi sampai 10 dan mobil, rumah, serta livery dipakai bersama di semua slot. Bomb Site mendapat air combat dan sedikit nerf, Patriot diperkuat.",
+     "en": "Character slots go up to 10, and cars, homes and liveries are shared across all slots. Bomb Site gets air combat and a small nerf, and Patriot is buffed."
+    },
+    "rincian": {
+     "id": [
+      "Slot: sampai 10 character slot, slot 3 bisa dibeli dengan gems, dan pemilik slot 3 dari Robux dapat slot berikutnya gratis",
+      "Berbagi: mobil, rumah, dan livery dipakai di semua slot, duplikat rumah atau mobil diganti cash",
+      "Keybind: keybind per power bisa diatur di settings",
+      "Prestige: ada halaman quick guide untuk prestige dan genetics lab, penanda ke Dezer untuk pemain yang bisa prestige, dan syarat unlock Uproot turun ke prestige 1",
+      "Bomb Site: air combat baru, bisa mengangkat mobil dan membuka pintu berat seperti bank vault dan sub-level 4 blast door, cooldown ledakan jadi 20s, dan HP naik sedikit",
+      "Nerf Bomb Site: damage human missile dan direct hit ke supe berkurang, jadi tidak bisa 1 shot Soldier Boy atau Patriot dari HP penuh",
+      "Patriot dan gorilla arms: Patriot terbang lebih cepat di luar combat dan x-ray jadi toggle sampai 20s, gorilla arms damage naik dan cooldown heavy turun",
+      "Perbaikan: bug console, PvP paksa di bawah level 8 untuk pemain prestige, XP cap misi setelah prestige, keybind custom, dan Soldier Boy di kereta"
+     ],
+     "en": [
+      "Slots: up to 10 character slots, slot 3 can be bought with gems, and anyone who bought slot 3 with Robux gets the next slot free",
+      "Sharing: cars, homes and liveries are shared across all slots, and duplicate homes or cars are refunded in cash",
+      "Keybinds: keybinds can be customized per power in settings",
+      "Prestige: quick guide pages for prestiging and the genetics lab, a marker to Dezer for players who can prestige, and the Uproot unlock requirement lowered to prestige 1",
+      "Bomb Site: new air combat, can lift cars and rip open heavy doors like the bank vault and sub-level 4 blast door, explosion cooldown lowered to 20s, and a slight HP buff",
+      "Bomb Site nerf: human missile and direct hit damage against supes is lowered, so he can no longer 1 shot Soldier Boy or Patriot from full",
+      "Patriot and gorilla arms: Patriot flies faster out of combat and x-ray becomes a toggle up to 20s, gorilla arms damage is up and heavy cooldown is lower",
+      "Fixes: console bugs, forced PvP under level 8 for prestiged players, mission XP caps after prestiging, custom keybinds, and Soldier Boy on the train"
+     ]
+    }
+   },
    {
     "id": "1585750191393341514",
     "waktu": "2026-12-24T19:45:13.683Z",
@@ -9016,7 +9097,20 @@
   "1585853239109230744": "ffdb14e01512",
   "1585853276409172160": "8a3c0f10310f",
   "1585852531890978817": "4ec6c893847d",
-  "1585852557794742375": "3dd4610fe960"
+  "1585852557794742375": "3dd4610fe960",
+  "1585853841176264735": "6f6ae4eb58b1",
+  "1585854180709371989": "eb38ea15b2d4",
+  "1585847286738104192": "1d5869df17de",
+  "1585854709745892741": "1cac2d933dc6",
+  "1585854703705859698": "290fdc84c0ba",
+  "1585853376787120289": "3b825334c326",
+  "1585853927407222939": "0edb1fa1b978",
+  "1585854055303872596": "17537f2531c1",
+  "1585854559278993428": "1a87cf2e87c5",
+  "1585854684923568287": "fc83bc144038",
+  "1585854810924646521": "af7af529d57a",
+  "1585853433779458092": "0c635dadc906",
+  "1585854308904210507": "7432a9d4d46e"
  },
  "ditahan": []
 }
