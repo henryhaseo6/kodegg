@@ -42,6 +42,17 @@ test("siklus rilis: firstSeenAt TIDAK dianggap tanggal rilis", () => {
   assert.deepEqual(kodeBaru(riwayat, { nowMs: NOW }), []);
 });
 
+test("siklus rilis: ada kode baru tanpa tanggal rilis → diam, bukan 'yang terakhir 9 hari lalu'", () => {
+  const riwayat = ["2026-06-01", "2026-06-10", "2026-06-20", "2026-07-01", "2026-07-10", "2026-07-20"].map((d, i) => ({ code: `K${i}`, date: d, firstSeenAt: `${d}T05:00:00Z` }));
+  const nowMs = Date.parse("2026-07-29T12:00:00Z"), siklus = (x) => siklusRilis([...riwayat, { code: "BARU", date: null, ...x }], { nowMs });
+  assert.equal(siklusRilis(riwayat, { nowMs }).hariSejak, 9);
+  assert.equal(siklus({ firstSeenAt: "2026-07-28T13:00:00Z" }), null);
+  // Yang tak membuktikan ada rilis lebih baru: terlihat di hari rilis terakhir, impor massal, atau sudah mati saat dicatat.
+  for (const x of [{ firstSeenAt: "2026-07-20T20:00:00Z" }, { firstSeenAt: "2026-07-28T13:00:00Z", bulk: true }, { firstSeenAt: "2026-07-28T13:00:00Z", expiredAt: "2026-07-28T13:00:00Z" }, {}]) {
+    assert.equal(siklus(x)?.hariSejak, 9, JSON.stringify(x));
+  }
+});
+
 test("siklus rilis: kode bulk & tanggal masa depan dibuang", () => {
   // Tanggal masa depan bukan teori: r1999 menyimpan kode ber-date 2026-12-26
   // (salah parse sumber). Satu tanggal liar cukup merusak median.
