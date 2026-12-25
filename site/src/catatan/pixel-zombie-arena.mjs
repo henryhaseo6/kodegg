@@ -55,7 +55,7 @@ export default {
   tabel: [
     {
       judul: t("Hadiah mingguan Clan Boss Ranking", "Weekly Clan Boss Ranking rewards"),
-      ket: t("Berlaku mulai hasil Jumat, 25 Desember 2026. Clan Tokens masuk sekitar 10 sampai 20 menit setelah pukul 07.00 WIB.", "Starts with the results of Friday, 25 December 2026. The Clan Tokens arrive about 10 to 20 minutes after 00:00 UTC."),
+      ket: t("Berlaku mulai hasil Jumat, 25 Desember 2026. Clan Tokens masuk sekitar 10 sampai 20 menit setelah pukul 07.00 WIB. Di hasil 25 Desember, clan #1 mendapat 2.800 per anggota.", "Starts with the results of Friday, 25 December 2026. The Clan Tokens arrive about 10 to 20 minutes after 00:00 UTC. In the 25 December results, the #1 clan got 2,800 per member."),
       kolom: { id: ["Peringkat", "Clan Tokens"], en: ["Rank", "Clan Tokens"] },
       data: [["#1", "2,800"], ["#2", "2,100"], ["#3", "1,600"], ["#4–10", "1,200"], ["#11–25", "900"], ["#26–50", "750"], ["#51–100", "600"], ["#101–200", "500"], ["#201–500", "400"], ["#501+", "300"]],
     },
@@ -88,9 +88,9 @@ export default {
         { nama: "Boss Rewards", id: "Sampai 9 hadiah dari total damage clan. Kamu harus ikut minimal 1 run minggu itu untuk mengambilnya.", en: "Up to 9 rewards from your clan's total damage. You must do at least 1 run that week to claim them." },
         { nama: "Dragon Slayer", id: "Class dari Clan Shop ini memberi 50% damage lebih besar ke naga. Kamu tidak bisa terluka saat Dragon Thrust dan 1 detik setelah mendarat dari Dragonfall.", en: "This class from the Clan Shop deals 50% more damage to dragons. You can't be hurt during Dragon Thrust, or for 1 second after landing from Dragonfall." },
         { nama: "Voidweaver", id: "Class Legendary dari Clan Shop, 3.000 Clan Tokens. Memberi 50% damage lebih besar ke Nyx. Void bolt-nya mengejar zombie, dark star menarik mereka, dan ada void beam raksasa.", en: "A Legendary class from the Clan Shop for 3,000 Clan Tokens. It deals 50% more damage to Nyx. Its void bolts chase zombies, a dark star pulls them in, and it has a giant void beam." },
-        { nama: "Clan Shop", id: "Stoknya ganti tiap 15 menit. Tekan Try it untuk mencoba class sebelum membelinya.", en: "New stock every 15 minutes. Press Try it to play a class before you buy it." },
+        { nama: "Clan Shop", id: "Bagian New Stock ganti tiap 15 menit. Tekan Try it untuk mencoba class sebelum membelinya.", en: "The New Stock section changes every 15 minutes. Press Try it to play a class before you buy it." },
         { nama: t("Barang sejak 11 Desember", "Items from 11 December"), id: "Class Dragon Slayer, Dragonbone Bow, Quake Hammer, serta pet Mimic dan Lava Salamander.", en: "The Dragon Slayer class, the Dragonbone Bow, the Quake Hammer, and the Mimic and Lava Salamander pets." },
-        { nama: t("Barang baru 25 Desember", "New on 25 December"), id: "Class Voidweaver, Void Staff, Nyx's Grimoire, pet Void Raven dan Void Moth, serta 5 void outfit.", en: "The Voidweaver class, the Void Staff, Nyx's Grimoire, the Void Raven and Void Moth pets, and 5 void outfits." },
+        { nama: t("Diumumkan 25 Desember", "Announced on 25 December"), id: "Class Voidweaver, Void Staff, Nyx's Grimoire, pet Void Raven dan Void Moth, serta 5 void outfit.", en: "The Voidweaver class, the Void Staff, Nyx's Grimoire, the Void Raven and Void Moth pets, and 5 void outfits." },
       ],
     },
     {
