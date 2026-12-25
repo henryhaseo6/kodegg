@@ -58,7 +58,7 @@ export default {
         { nama: "Rare", id: "Lava dan Mokuto. Wood Bind dari Mokuto membuat musuh menerima 10% damage tambahan.", en: "Lava and Mokuto. Mokuto's Wood Bind makes enemies take 10% extra damage." },
         { nama: "Uncommon", id: "Hoyoto.", en: "Hoyoto." },
         { nama: "Common", id: "Saara.", en: "Saara." },
-        { nama: "Immortal", id: "Datang di Update 1, tapi catatannya tidak menyebut rarity-nya. Curse Connection menandai target setelah 5 pukulan, atau 4 dengan Blood Bond di skill tree. Ritual memantulkan 60% damage yang kamu terima. Terhadap boss, Curse Connection sekarang dihitung 6% dari current health, maksimal 2.750 (Christmas Patch).", en: "Arrived in Update 1, but the notes do not name its rarity. Curse Connection marks a target after 5 hits, or 4 with Blood Bond from the skill tree. Ritual reflects 60% of the damage you take. On bosses, Curse Connection now counts 6% of current health, up to 2,750 (Christmas Patch)." },
+        { nama: "Immortal", id: "Datang di Update 1, tapi catatannya tidak menyebut rarity-nya. Curse Connection menandai target setelah 5 pukulan, atau 4 dengan Blood Bond di skill tree. Ritual memantulkan 60% damage yang kamu terima. Christmas Patch menaikkan Curse Connection terhadap boss, dari 3% max health (maksimal 400) ke 6% current health (maksimal 2.750).", en: "Arrived in Update 1, but the notes do not name its rarity. Curse Connection marks a target after 5 hits, or 4 with Blood Bond from the skill tree. Ritual reflects 60% of the damage you take. The Christmas Patch raised Curse Connection on bosses from 3% of max health (up to 400) to 6% of current health (up to 2,750)." },
       ],
     },
     {
@@ -85,7 +85,7 @@ export default {
     },
     {
       judul: t("Semua boss dan drop-nya", "Every boss and its drops"),
-      ket: t("Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Santa, Ice King, dan Raza dari Christmas Update dan Christmas Patch 25 Desember. Sejak patch itu, semua boss jauh lebih jarang memakai skill. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.", "Levels come from the 13 December release log, drops from notes up to 20 December 2026. Santa, Ice King and Raza come from the Christmas Update and the 25 December Christmas Patch. Since that patch, every boss uses its skills much less often. Drops are rolled separately for each player, and 2x Drops counts."),
+      ket: t("Level dari log rilis 13 Desember, drop dari catatan sampai 20 Desember 2026. Santa, Ice King, dan Raza dari Christmas Update dan Christmas Patch 25 Desember. Sejak patch itu, boss jauh lebih jarang memakai skill. Drop diundi terpisah untuk tiap pemain, dan 2x Drops ikut berlaku.", "Levels come from the 13 December release log, drops from notes up to 20 December 2026. Santa, Ice King and Raza come from the Christmas Update and the 25 December Christmas Patch. Since that patch, bosses use their skills much less often. Drops are rolled separately for each player, and 2x Drops counts."),
       baris: [
         { nama: "Kisumo", id: "Level 11.", en: "Level 11." },
         { nama: "Zaruto", id: "Level 30. Peluang 35% memberi Kuromu Chakra, kunci ke Kuromu Raid. Berubah ke wujud One-Tail saat health-nya 50%.", en: "Level 30. Has a 35% chance to give the Kuromu Chakra, the key to the Kuromu Raid. Turns into his One-Tail form at 50% health." },
@@ -98,7 +98,7 @@ export default {
         { nama: "Minado", id: "Ada di Grass Village. Kaijin dan Flash Cloak.", en: "Found in the Grass Village. Kaijin and Flash Cloak." },
         { nama: "Saara", id: "Dilawan lewat misi Desert Warden. Outfit dan gourd-nya.", en: "Fought through the Desert Warden's mission. His outfit and gourd." },
         { nama: "Santa", id: "Misi level 200 sampai 240. Menyerang dengan kado yang meledak dan candy cane raksasa. Menjatuhkan kado yang warnanya mengikuti rarity dan 1.000 sampai 2.000 Candy Canes. Health-nya turun dari 50.000 ke 10.000, dan tetap naik kalau lebih banyak pemain ikut bertarung.", en: "Mission for levels 200 to 240. Attacks with exploding presents and giant candy canes. Drops presents colored by rarity and 1,000 to 2,000 Candy Canes. His health went from 50,000 down to 10,000, and it still grows with more players fighting." },
-        { nama: "Ice King", id: "Misi level 240 sampai 275 di Sand Village. Saat rilis, developer menyebutnya boss tersulit di gamenya. Health-nya kemudian turun dari 70.000 ke 20.000, dan tetap naik kalau lebih banyak pemain ikut bertarung. Menjatuhkan kado, 1.000 sampai 5.000 Candy Canes, dan Ice Scythe dengan peluang 1%.", en: "Mission for levels 240 to 275 in the Sand Village. At launch the developer called him the hardest boss in the game. His health has since gone from 70,000 down to 20,000, and it still grows with more players fighting. Drops presents, 1,000 to 5,000 Candy Canes and the Ice Scythe at a 1% chance." },
+        { nama: "Ice King", id: "Misi level 240 sampai 275 di Sand Village. Saat Christmas Update keluar, developer menyebutnya boss tersulit di gamenya. Health-nya kemudian turun dari 70.000 ke 20.000, dan tetap naik kalau lebih banyak pemain ikut bertarung. Menjatuhkan kado, 1.000 sampai 5.000 Candy Canes, dan Ice Scythe dengan peluang 1%.", en: "Mission for levels 240 to 275 in the Sand Village. When the Christmas Update came out, the developer called him the hardest boss in the game. His health has since gone from 70,000 down to 20,000, and it still grows with more players fighting. Drops presents, 1,000 to 5,000 Candy Canes and the Ice Scythe at a 1% chance." },
         { nama: "Raza", id: "Ada di Sand Village. Ayah Saara dan ahli Bloodline Snow.", en: "Found in the Sand Village. Saara's father and master of the Snow Bloodline." },
         { nama: t("Membatalkan skill boss Natal", "Cancelling Christmas boss skills"), id: "Santa, Ice King, dan Raza membuat hand sign sebelum memakai skill. Pukul mereka dengan stunning attack untuk membatalkannya.", en: "Santa, Ice King and Raza make hand signs before a skill. Hit them with a stunning attack to cancel it." },
       ],
@@ -246,11 +246,11 @@ export default {
   },
   update: [
     { waktu: "2026-12-25T00:31:00Z", kode: [],
-      id: ["UI lama akan kembali", "Developer menanggapi masukan pemain soal Christmas Update. Shutdown untuk menerapkan perubahannya diumumkan 20 menit kemudian, tanpa jam pasti."],
-      en: ["The old UI is coming back", "The developer responded to player feedback on the Christmas Update. A shutdown to apply the changes was announced 20 minutes later, without an exact time."],
+      id: ["Janji sesudah masukan pemain", "Developer menanggapi masukan pemain soal Christmas Update. Perubahannya datang di Christmas Patch pada hari yang sama."],
+      en: ["Promises after player feedback", "The developer responded to player feedback on the Christmas Update. The changes arrived in the Christmas Patch later that day."],
       rincian: {
-        id: ["UI: yang lama dikembalikan, dan yang baru tetap bisa dipilih di pengaturan", "Ice Scythe: peluang drop-nya akan dinaikkan supaya lebih mudah didapat", "Item Natal lainnya: juga akan dibuat lebih mudah didapat", "Bug: semua yang dilaporkan komunitas akan diperbaiki"],
-        en: ["UI: the old one returns, and the new one stays as an option in the settings", "Ice Scythe: its drop rate will go up so it is easier to get", "Other Christmas items: will also be easier to get", "Bugs: everything the community reported will be fixed"],
+        id: ["UI: developer berjanji mengembalikan yang lama. Sejak Christmas Patch, yang lama bisa dinyalakan di pengaturan", "Ice Scythe: dijanjikan lebih mudah didapat, dan peluang drop-nya naik di patch itu", "Item Natal lainnya: dijanjikan lebih mudah didapat juga", "Bug: developer berjanji memperbaiki semua yang dilaporkan komunitas"],
+        en: ["UI: the developer promised to bring the old one back. Since the Christmas Patch, you can turn it on in the settings", "Ice Scythe: promised to be easier to get, and its drop rate went up in that patch", "Other Christmas items: promised to be easier to get too", "Bugs: the developer promised to fix everything the community reported"],
       } },
     { waktu: "2026-12-24T23:07:00Z", besar: true, kode: ["MERRYCHRISTMAS", "SNOWNOW", "ICEKINGANDSANTA", "LOVEYALL"],
       id: ["Christmas Update: Bloodline Snow dan level 275", "Kedua desa tertutup salju, boss dan senjata baru datang, dan batas level naik ke 275."],
