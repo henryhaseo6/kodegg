@@ -58,8 +58,35 @@ const cari = (baris, nama) => {
 };
 const TAUTAN = /^<?https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/channels\/(\d+)\/(\d+)(?:\/(\d+))?>?$/;
 // "Nama — 12/19/26, 5:30 PM": kepala pesan yang ikut tersalin dari Discord. Memuat nama orang.
-const KEPALA = /^.{1,60}\s—\s*(?:(?:today|yesterday)\b.*|\d{1,2}\/\d{1,2}\/\d{2,4},?\s+\d{1,2}:\d{2}(?:\s?[AP]M)?)$/i;
-const KEPALA_JAM = /^.{1,60}\s—\s*\d{1,2}:\d{2}(?:\s?[AP]M)?$/i;
+const JAM = String.raw`\d{1,2}[:.]\d{2}(?:\s?[AP]M)?`;
+const TANGGAL = String.raw`(?:today|yesterday|hari ini|kemarin)(?:\s+(?:at|pukul))?\s+${JAM}|\d{1,2}\/\d{1,2}\/\d{2,4},?\s+${JAM}`;
+const KEPALA = new RegExp(`^(.{1,60}?)\\s—\\s*(?:${TANGGAL})$`, "i");
+const KEPALA_JAM = new RegExp(`^(.{1,60}?)\\s—\\s*${JAM}$`, "i");
+// Nama yang punya label (BOT, tag server) tersalin beberapa baris: "Nama", "BOT", "— 5:30 PM".
+const KEPALA_PISAH = new RegExp(`^—\\s*(?:${TANGGAL}|${JAM})$`, "i");
+const LABEL = /^\[?[\p{Lu}\p{N}]{2,8}\]?$/u;
+const JAM_DEPAN = new RegExp(`^\\s*\\[${JAM}\\]\\s*`, "i"); // "[02:46]isi": pesan sambungan orang yang sama
+
+/**
+ * Buang kepala pesan. "Winter Event — 5:00 PM" berbentuk sama dengan kepala pesan hari ini, jadi yang
+ * cuma berisi jam dibuang bila ada di baris pertama, atau bila namanya sudah muncul di kepala lain.
+ */
+function buangKepala(baris) {
+  const awal = Math.max(baris.findIndex((b) => b.trim()), 0), orang = new Set(), pisah = new Set();
+  const nama = (b, re) => re.exec(b.trim())?.[1]?.trim() ?? null;
+  for (const b of baris) if (nama(b, KEPALA)) orang.add(nama(b, KEPALA));
+  if (nama(baris[awal] ?? "", KEPALA_JAM)) orang.add(nama(baris[awal], KEPALA_JAM));
+  const p = baris.findIndex((b) => KEPALA_PISAH.test(b.trim()));
+  if (p > awal && p - awal <= 3 && baris.slice(awal + 1, p).every((b) => LABEL.test(b.trim()))) { orang.add(baris[awal].trim()); for (const b of baris.slice(awal, p)) pisah.add(b.trim()); }
+  if (!orang.size) return baris;
+  const jadi = [];
+  for (const b of baris) {
+    if (KEPALA_PISAH.test(b.trim())) { while (jadi.length && (pisah.has(jadi.at(-1).trim()) || orang.has(jadi.at(-1).trim()))) jadi.pop(); continue; }
+    if (nama(b, KEPALA) || orang.has(nama(b, KEPALA_JAM))) continue;
+    jadi.push(b.replace(JAM_DEPAN, ""));
+  }
+  return jadi;
+}
 
 /** Pesan tanpa kalimat berarti (cuma sebutan, emoji, tautan): isinya pasti di gambarnya. */
 export const tanpaIsi = (teks) => String(teks ?? "").replace(/<a?:\w+:\d+>|<[@#][&!]?\d+>|@everyone|@here|https?:\/\/\S+|\s+/g, "").length < 15;
@@ -71,13 +98,17 @@ export function bacaTempelan(isi, nama) {
   baris = baris.filter((b) => {
     const t = !ref && TAUTAN.exec(b.trim());
     if (t) ref = { guild_id: t[1], channel_id: t[2], ...(t[3] ? { message_id: t[3] } : {}) };
-    return !t && !KEPALA.test(b.trim());
+    return !t;
   });
-  while (baris.length && !baris[0].trim()) baris.shift();
-  label = cari(baris[0]?.replace(/^(?:game|untuk|for)\s*:\s*/i, "").replace(/[*_#:]+/g, " ") ?? "", nama);
-  if (label) baris.shift();
-  while (baris.length && !baris[0].trim()) baris.shift();
-  if (KEPALA_JAM.test(baris[0]?.trim() ?? "")) baris.shift();
+  // Nama game ada di baris pertama, sebelum atau tepat sesudah kepala pesan.
+  const ambilLabel = () => {
+    while (baris.length && !baris[0].trim()) baris.shift();
+    label = cari(baris[0]?.replace(/^(?:game|untuk|for)\s*:\s*/i, "").replace(/[*_#:]+/g, " ") ?? "", nama);
+    if (label) baris.shift();
+  };
+  ambilLabel();
+  baris = buangKepala(baris);
+  if (!label) ambilLabel();
   return { teks: baris.join("\n").trim(), label, ref };
 }
 
