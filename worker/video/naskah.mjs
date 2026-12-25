@@ -26,11 +26,23 @@
  *  membuatnya terdengar seperti orang bercerita. Di atas sepuluh biarkan angka. */
 const kata = (n) => ["nol", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan", "sepuluh"][n] ?? String(n);
 
+/** "25,000" → "25 ribu". Koma adalah tanda desimal di bahasa Indonesia: suaranya membaca "25,000" sebagai
+ *  "dua puluh lima koma nol nol nol" (video Shinobi Origins 25 Des 2026, didengar pemilik situs). Ditulis dengan
+ *  kata seperti jumlahUcap, karena bentuk itu sudah terbukti dibaca benar. Hanya pemisah ribuan yang utuh
+ *  (kelompok tiga angka); "1,5" dan daftar "1, 2" dibiarkan. Tulisan di layar tetap verbatim. */
+function angkaUcap(n) {
+  const juta = Math.floor(n / 1e6), ribu = Math.floor(n / 1e3) % 1e3, sisa = n % 1e3;
+  if (juta >= 1e3) return String(n);
+  return [juta ? `${juta} juta` : "", ribu ? (ribu === 1 ? "seribu" : `${ribu} ribu`) : "", sisa ? String(sisa) : ""].filter(Boolean).join(" ");
+}
+const ribuanUcap = (s) => s.replace(/(?<![\d.,])(\$\s?)?(\d{1,3}(?:,\d{3})+)(?!\d|,\d|\.\d)(x(?![\p{L}\d]))?/giu,
+  (_, dolar, angka, kali) => `${angkaUcap(Number(angka.replace(/,/g, "")))}${dolar ? " dolar" : ""}${kali ? " kali" : ""}`);
+
 /** Reward mentah → enak diucapkan. "Bling ×20000" dibaca TTS sebagai "Bling kali
  *  20000"; tanda ×  harus jadi kata, dan pemisah "·" jadi jeda koma. */
 function rewardUcap(teks) {
   if (!teks) return null;
-  return String(teks)
+  return ribuanUcap(String(teks))
     // Penanda kali BOLEH BERTUMPUK di data lama ("Invite Letters ×x20", 110 kode
     // dari sumber redeemtracker sebelum diperbaiki 13 Agu 2026), jadi `+` bukan
     // hiasan — tanpa itu keluarannya "kali sebanyak 20".

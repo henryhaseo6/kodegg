@@ -20,6 +20,7 @@ import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } f
 import { saringSusulan } from "./video/susulan.mjs";
 import { pilahIzin, segarkanMobile, segarkanRoblox, susunAntrean, titipan, titipanPromo, titipanSemua } from "./video/antre-cek.mjs";
 import { pembuatBukti } from "./video/bukti-kode.mjs";
+import { PENGUMUMAN_MANUAL } from "./src/pengumuman-manual.mjs";
 import { susunNaskah } from "./video/naskah.mjs";
 import { siklusRilis, kodeSekarat, kodeBaru, kedalamanArsip, ringkasWawasan } from "./video/wawasan.mjs";
 import { diragukan, diragukanMobile } from "./video/saring-kode.mjs";
@@ -1206,7 +1207,7 @@ async function kumpulkanSusulan(state, batas, kecuali = []) {
 function tulisAntrean(kandidat, now) {
   const bukti = kandidat.length ? pembuatBukti({
     feed: readJSON(resolve(DATA, "discord-feed.json"), null), teks: readJSON(resolve(DATA, "discord-teks.json"), {}).teks,
-    deskripsi: readJSON(resolve(DATA, "roblox-deskripsi", "terkini.json"), {}).game,
+    deskripsi: readJSON(resolve(DATA, "roblox-deskripsi", "terkini.json"), {}).game, manual: PENGUMUMAN_MANUAL,
     roblox: readJSON(resolve(DATA, "roblox-codes.json"), {}).active, mobile: readJSON(resolve(DATA, "codes.json"), {}).active,
   }) : null;
   const isi = JSON.stringify(TUNGGU_EDITOR ? susunAntrean(kandidat, readJSON(TUNGGU_PATH, null), izinEditor(), +now, bukti) : { v: 1, game: {} }, null, 1) + "\n";

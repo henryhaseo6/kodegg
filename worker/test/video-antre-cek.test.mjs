@@ -1,7 +1,7 @@
 // Antrean cek editor: video kode baru tak boleh terbit sebelum SETIAP kode yang tampil diputuskan.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { kutip, pembuatBukti } from "../video/bukti-kode.mjs";
+import { barisBatas, kutip, pembuatBukti } from "../video/bukti-kode.mjs";
 import { UMUR_MS, kodeDitahan, kodeTampil, kunciGame, pilahIzin, segarkanMobile, segarkanRoblox, sidik, susunAntrean, terapkanPutusan, titipan, titipanPromo, titipanSemua } from "../video/antre-cek.mjs";
 
 const T = Date.parse("2026-12-25T12:00:00Z");
@@ -139,4 +139,37 @@ test("bukti: kutipan pengumuman resmi game itu saja, kode sebagai kata utuh", ()
   // Kode yang sudah diputuskan tak membawa bukti lagi.
   const c = kandidat({ kodeResmi: ["XMAS"] }), a = susunAntrean([c], null, izinDari(c, { ok: ["LAMA"] }), T, bukti);
   assert.deepEqual(a.game[G].kode.map((x) => [x.code, !!x.resmi, !!x.bukti]), [["XMAS", true, true], ["LAMA", false, false]]);
+});
+
+test("bukti: pengumuman yang dimasukkan manual ikut dikutip, tanpa menggandakan pesan feed", () => {
+  const url = "https://discord.com/1";
+  const bukti = pembuatBukti({
+    feed: { pesan: [{ id: "1", game: "shinobi-origins", platform: "roblox", waktu: "2026-12-24", channelAsal: "S #codes", url, kode: [{ code: "XMAS" }] }] },
+    teks: { 1: "Code XMAS: 5 Spins. Teks utuhnya." },
+    manual: [
+      { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-24", server: "S #codes", url, teks: "XMAS ringkas", kode: [{ code: "XMAS" }] },
+      { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-20", server: "S #codes", url: "https://discord.com/2", teks: "SUZANOAWAITED\n+75 Spins", kode: [{ code: "SUZANOAWAITED" }] },
+      { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-21", server: "S #codes", url: "https://discord.com/3", teks: "", kode: [{ code: "GAMBAR", reward: "3 Spins" }] },
+      { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-22", server: "S #codes", url: "https://discord.com/4", teks: "OLD is expired", mati: true, kode: [{ code: "OLD" }] },
+    ],
+  });
+  const r = (c) => bukti("ROBLOX", "shinobi-origins", c).resmi;
+  assert.deepEqual(r("XMAS").map((x) => x.teks), ["Code XMAS: 5 Spins. Teks utuhnya."]);
+  assert.deepEqual(r("SUZANOAWAITED").map((x) => [x.asal, x.teks, x.url]), [["S #codes (dimasukkan manual)", "SUZANOAWAITED\n+75 Spins", "https://discord.com/2"]]);
+  assert.equal(r("GAMBAR")[0].teks, "GAMBAR — 3 Spins (dari gambar atau tempelan)");
+  assert.match(r("OLD")[0].asal, /ditandai mati/);
+});
+
+test("bukti: batas waktu atau kuota di ujung pesan ikut dikutip, milik kode lain tidak", () => {
+  const isi = `CODES\n\`XMAS\` - 25 Race Spins\n${"Selamat Natal. ".repeat(40)}\n\`LAIN\` expires in 2 hours\n(More codes on Update; these codes last 1 week)\nFirst 5,000 players only!`;
+  const bukti = pembuatBukti({
+    feed: { pesan: [{ id: "1", game: "ascendia-online", platform: "roblox", waktu: "2026-12-25", kode: [{ code: "XMAS" }, { code: "LAIN" }] }] }, teks: { 1: isi },
+  });
+  const t = bukti("ROBLOX", "ascendia-online", "XMAS").resmi[0].teks;
+  assert.match(t, /\n\[batas waktu\/kuota di pesan yang sama\] \(More codes on Update; these codes last 1 week\) · First 5,000 players only!$/);
+  assert.doesNotMatch(t, /2 hours/);
+  // Yang sudah ada di kutipan tak diulang, dan kalimat biasa bukan batas.
+  assert.deepEqual(barisBatas("XMAS valid until Friday", "XMAS valid until Friday"), []);
+  assert.deepEqual(barisBatas("Don't miss your last chance!\nOur last 3 updates were big\nThanks for 100 likes", ""), []);
+  for (const b of ["Expires in 3 days", "Valid until 2027/01/17", "1 Day only.", "lasts 3 days", "Codes work until Sunday", "100,000 uses per code", "Berlaku sampai 3 Januari"]) assert.deepEqual(barisBatas(b, ""), [b]);
 });
