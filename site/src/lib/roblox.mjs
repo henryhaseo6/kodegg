@@ -13,6 +13,7 @@ import { berkasArsip, DIR_ARSIP } from "../../../worker/src/roblox-store.mjs";
 import { munculUtuh, golongkanKode, kodeMirip, kunciKode } from "../../../worker/src/deskripsi-kode.mjs";
 import { petaVote, matiOlehVote } from "../../../worker/src/vote-kuota.mjs";
 import { kodeLikeHabis } from "../../../worker/src/kode-like.mjs";
+import { mungkinHabis } from "./mungkin-habis.mjs";
 import { kodeDiscord, pengumumanPertama, batasSemuaMati, matiBersama, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { hadiahTanpaCatatan } from "../../../worker/src/hadiah-den.mjs";
@@ -101,6 +102,7 @@ function shape(item, games, resmi = null) {
     // 16 Des 2026: alone & target-practice-simulator 52 hari, mmv 43 hari, dulu
     // tetap tampil AKTIF). Gangguan sesaat (< 14 hari) tak mengubah apa pun.
     ...(basi ? { srcCheck: true } : {}),
+    ...(item.status !== "expired" && mungkinHabis(item.game, item.code, date) ? { cekKuota: true } : {}),
     search: `${g.name ?? ""} ${item.code ?? ""} ${hadiah ?? ""}`.toLowerCase(),
   };
 }
@@ -546,7 +548,7 @@ function kartuResmi(id, g, active, daftar) {
       dariDiscord: k.dari === "discord" || !!k.urlDiscord,
       urlDiscord: k.urlDiscord ?? null,
       // Kode berkuota lewat masa aktifnya (TINGKAT_KUOTA) → CEK DULU.
-      cekKuota: !!k.cekKuota,
+      cekKuota: !!k.cekKuota || mungkinHabis(id, k.code, k.sejak),
       tungguRestart: k.tungguRestart ?? null,
       batas: k.batas ?? null, // kuota kodenya (angka) / true = terbatas tanpa angka
       deskripsiSejak: k.sejak,
@@ -934,7 +936,7 @@ export async function loadRobloxGame(slug) {
     // cross-check: chip ini berdiri di kepala halaman sebagai janji, dan
     // menghitung kode yang salah satu sumbernya ragukan membuat janji itu
     // lebih besar dari buktinya. Kartunya sendiri sudah menampilkan CEK DULU.
-    verifiedCount: active.filter((c) => c.verified && !c.srcCheck).length,
+    verifiedCount: active.filter((c) => c.verified && !c.srcCheck && !c.cekKuota).length,
     howTo: Array.isArray(g.howTo) ? g.howTo : [],
     // Syarat redeem (mis. RIVALS wajib follow developer-nya dulu). Bilingual
     // {en,id} dari registry manual worker/src/roblox-games.mjs.
