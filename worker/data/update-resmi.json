@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:21:47.687Z",
+ "updatedAt": "2026-12-25T03:31:54.507Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7379,6 +7379,37 @@
   ],
   "trench-decay": [
    {
+    "id": "1585861313052151948",
+    "waktu": "2026-12-25T03:26:08.623Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585861177630662728",
+    "jenis": "event",
+    "judul": {
+     "id": "The Golden Stallion Warbond",
+     "en": "The Golden Stallion Warbond"
+    },
+    "isi": {
+     "id": "Warbond baru The Golden Stallion tersedia di supporter event, dengan cara mendapatkan yang lebih mudah dan tersedia sampai sekitar Januari.",
+     "en": "A new Warbond, The Golden Stallion, is available in the supporter events, with a more lenient way to earn it and available until around January."
+    },
+    "rincian": {
+     "id": [
+      "Warbond: The Golden Stallion, berdasarkan Goldship di Umamusume, dan seluruh Warbond ditawarkan di supporter event",
+      "Cara mendapatkan: lebih longgar, jadi semua kosmetik bisa didapat dengan cepat",
+      "Waktu event: Event Sign ups +2 hours, Daily missions +1-3 hours, Weekly Missions +5 hours",
+      "Harga: Warbond berubah kalau kamu punya item X",
+      "Batas waktu: kemungkinan sampai setelah Desember, mungkin pertengahan Januari"
+     ],
+     "en": [
+      "Warbond: The Golden Stallion, based on Goldship in Umamusume, and the entire Warbond is offered in the supporter events",
+      "How to earn: more lenient, so you can get all the cosmetics quickly",
+      "Event time: Event Sign ups +2 hours, Daily missions +1-3 hours, Weekly Missions +5 hours",
+      "Price: the Warbond price changes if you own X item",
+      "Duration: probably until after December, maybe mid January"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1585815568869494809",
     "waktu": "2026-12-25T00:23:42.124Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585815264685989929",
@@ -9160,7 +9191,12 @@
   "1585857790176534529": "5f0b53a611e3",
   "1585855493404885093": "9dc9349392c1",
   "1585856891689504768": "324078bfa37d",
-  "1585855568717807658": "b205075c493c"
+  "1585855568717807658": "b205075c493c",
+  "1585861782788898829": "c36ef6fcbe34",
+  "1585860047764848965": "a0021e6d0d78",
+  "1585861313052151948": "b9abf3fb4dc9",
+  "1585860792870379593": "ad9675486600",
+  "1585860884784353281": "48fb721c6b94"
  },
  "ditahan": []
 }
