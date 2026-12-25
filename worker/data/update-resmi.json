@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:57:50.480Z",
+ "updatedAt": "2026-12-25T14:07:10.843Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1074,6 +1074,22 @@
     "isi": {
      "id": "Winter Event akan dirilis pada 20 Desember 2026 pukul 17:00 UTC, berisi Winter Crate dan 2 Titan Skins.",
      "en": "The Winter Event will be released on 20 December 2026 at 17:00 UTC, featuring a Winter Crate and 2 Titan Skins."
+    }
+   }
+  ],
+  "avataria-life": [
+   {
+    "id": "1586020820143803302",
+    "waktu": "2026-12-25T14:00:30.364Z",
+    "url": "https://www.roblox.com/events/3071099226627899971",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas 2027 PART 2 membawa Hospital dan item gratis baru",
+     "en": "Christmas 2027 PART 2 brings Hospital and new free items"
+    },
+    "isi": {
+     "id": "Isi update ini mencakup Hospital, New Daily Shop Items, New Free Items, dan perbaikan bug.",
+     "en": "The update includes Hospital, New Daily Shop Items, New Free Items, and bug fixes."
     }
    }
   ],
@@ -2785,6 +2801,20 @@
   ],
   "elemental-magic-arena": [
    {
+    "id": "1586020757841211617",
+    "waktu": "2026-12-25T14:00:15.510Z",
+    "url": "https://www.roblox.com/events/8934552344434180881",
+    "jenis": "update",
+    "judul": {
+     "id": "Winter Event Part 2 membawa Santa Element terbatas",
+     "en": "Winter Event Part 2 brings a limited Santa Element"
+    },
+    "isi": {
+     "id": "Bagian kedua event musim dingin ini menghadirkan element baru, termasuk kabar tentang Limited Santa Element, serta konten lainnya.",
+     "en": "The second part of the winter event adds a new element, features a new Limited Santa Element, and includes more content."
+    }
+   },
+   {
     "id": "1583483977728209837",
     "waktu": "2026-12-18T14:00:00.000Z",
     "url": "https://www.roblox.com/events/3180037930406249043",
@@ -2879,11 +2909,10 @@
   ],
   "evade": [
    {
-    "id": "1585853186177106021",
+    "id": "1586019471787823148",
     "waktu": "2026-12-25T00:27:54.201Z",
     "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1585816321973813349",
     "jenis": "update",
-    "sampai": "2027-01-01",
     "kode": [
      "HAPPYXMAS26"
     ],
@@ -2892,29 +2921,29 @@
      "en": "Christmas Mini-Update"
     },
     "isi": {
-     "id": "Dua mode event baru, Freeze Tag dan Exploding Presents, hadir di mode browser, dan semua gamepass kembali dijual sampai 1 Januari.",
-     "en": "Two new event gamemodes, Freeze Tag and Exploding Presents, are in the mode browser, and all gamepasses return for sale until 1 January."
+     "id": "Dua mode event baru dan dua map baru hadir, dan ticket lebih sering muncul. Semua gamepass kembali dijual sampai 1 Januari.",
+     "en": "Two new event gamemodes and two new maps are out, and tickets spawn more often. All gamepasses are back for purchase until 1 January."
     },
     "rincian": {
      "id": [
-      "Freeze Tag: Taggers melawan Survivors, Taggers punya ice sword untuk membekukan pemain, dan Taggers menang kalau semua survivor beku",
-      "Exploding Presents: present dibagikan acak saat round dan meledak setelah 12 detik",
-      "Streak: kedua mode tidak memengaruhi streak",
-      "Gamepass: semua kembali sampai 1 Januari, termasuk Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set, dan Eclipse Set",
-      "Map: 2 map baru, Arctic Town dan Frozen Facade",
-      "Ticket: spawn rate Ticket dinaikkan lagi",
-      "Special round: beberapa special round kini punya syarat jumlah pemain untuk dibeli, seperti Imposter, Freeze Tag, dan Exploding Presents",
-      "Perbaikan: hitbox di ladder, revive pemain beda tim, dan HUD away from Nextbot spawn di Social Space"
+      "Mode: Freeze Tag dan Exploding Presents, di mode browser dan secara acak di special round, tidak memengaruhi streak",
+      "Freeze Tag: Taggers memakai ice sword untuk membekukan pemain, dan menang kalau semua Survivors beku",
+      "Exploding Presents: present diberikan acak ke pemain selama ronde dan meledak setelah 12 detik",
+      "Map: Arctic Town dan Frozen Facade",
+      "Gamepass: semua kembali dan bisa dibeli atau dihadiahkan sampai 1 Januari",
+      "Special round: sebagian sekarang butuh jumlah pemain tertentu untuk dibeli, seperti Imposter, Freeze Tag, dan Exploding Presents",
+      "Battlepass: misi minggu ke-2 dan tier lanjutannya sudah terbuka",
+      "Perbaikan: hitbox di tangga, leaderboard menampilkan MENU bukan DEAD, dan pemain beda tim tidak bisa lagi dihidupkan kembali"
      ],
      "en": [
-      "Freeze Tag: Taggers versus Survivors, Taggers get an ice sword to freeze players, and Taggers win if all survivors are frozen",
-      "Exploding Presents: presents are given out randomly during the round and explode after 12 seconds",
-      "Streak: neither mode affects your streak",
-      "Gamepasses: all return until 1 January, including Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set and Eclipse Set",
-      "Maps: 2 new maps, Arctic Town and Frozen Facade",
-      "Tickets: Ticket spawn rate buffed further",
-      "Special rounds: some special rounds now have player requirements to purchase, such as Imposter, Freeze Tag and Exploding Presents",
-      "Fixes: hitbox detection on ladders, reviving players on another team, and the away from Nextbot spawn HUD in Social Space"
+      "Modes: Freeze Tag and Exploding Presents, in the mode browser and at random in special rounds, and they do not affect your streak",
+      "Freeze Tag: Taggers use an ice sword to freeze players and win if all Survivors are frozen",
+      "Exploding Presents: presents are given to random players during the round and explode after 12 seconds",
+      "Maps: Arctic Town and Frozen Facade",
+      "Gamepasses: all have returned and can be purchased or gifted until 1 January",
+      "Special rounds: some now need a certain number of players to purchase, such as Imposter, Freeze Tag and Exploding Presents",
+      "Battlepass: week 2 missions and the later tiers are out",
+      "Fixes: hitboxes on ladders, the leaderboard shows MENU instead of DEAD, and players on another team can no longer be revived"
      ]
     },
     "besar": true
@@ -6153,6 +6182,23 @@
     }
    }
   ],
+  "reincarnated": [
+   {
+    "id": "1586020926003528870",
+    "waktu": "2026-12-25T14:00:55.603Z",
+    "url": "https://www.roblox.com/events/4754988917292401423",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "judul": {
+     "id": "Hadiah Winter Event dan relic Black Friday sudah bisa dibuka",
+     "en": "Winter Event gifts and Black Friday relics can now be opened"
+    },
+    "isi": {
+     "id": "Setiap hadiah dari Gift Shop memberi item baru, dan pemilik relic mendapat item serta perk eksklusif. Winter Event berlanjut setelah Natal; Cheer dari Appraisals di Santa's Workshop bisa dipakai di Gift Shop.",
+     "en": "Each Gift Shop gift opens into a new item, and relic owners get exclusive items and perks. The Winter Event continues after Christmas; Cheer from Appraisals in Santa's Workshop can be spent in the Gift Shop."
+    }
+   }
+  ],
   "rensselaer-county": [
    {
     "id": "1585439368259713392",
@@ -6719,6 +6765,23 @@
     "isi": {
      "id": "Update ini menambahkan Enchantments, New Pen Skins, dan Admin Abuse. Pengumuman juga menyebut fitur tambahan lainnya tanpa rincian.",
      "en": "This update adds Enchantments, New Pen Skins, and Admin Abuse. The announcement also mentions additional features without details."
+    }
+   }
+  ],
+  "shrek-in-the-backrooms": [
+   {
+    "id": "1586020834814923610",
+    "waktu": "2026-12-25T14:00:33.862Z",
+    "url": "https://www.roblox.com/events/6542376432350397010",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Shrekmas: hadapi final Boss entity dan buka hadiah",
+     "en": "Shrekmas: face the final Boss entity and open presents"
+    },
+    "isi": {
+     "id": "Di Shrekmas saat Natal, pemain bisa bertahan melawan final Boss entity dan membuka hadiah mereka.",
+     "en": "During Shrekmas at Christmas, players can try to survive the final Boss entity and open their presents."
     }
    }
   ],
@@ -10085,7 +10148,16 @@
   "1586017749359005817": "a38fbca40abb",
   "1586017440431739032": "7117e491c774",
   "1586017828580888658": "92275b7b13d0",
-  "1586017679905394850": "30cee12c3da5"
+  "1586017679905394850": "30cee12c3da5",
+  "1586020697585549113": "e9b37e005d7d",
+  "1586020780801118570": "d2c05efcaca9",
+  "1586020820143803302": "1dc8b9cb061c",
+  "1586020757841211617": "d124c530114a",
+  "1586020834814923610": "ca61e6cf2b42",
+  "1586020926003528870": "6f62fb145d37",
+  "1586020932349823893": "e6906ac8832a",
+  "1586020909092443728": "d26c2aafa64b",
+  "1586019471787823148": "17a6bdb59d71"
  },
  "ditahan": []
 }

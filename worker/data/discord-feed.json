@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:52:47.182Z",
+ "updatedAt": "2026-12-25T14:01:26.016Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -37,35 +37,11 @@
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
   "1584951581517021235": "1585998346819076188",
-  "1585613661584494734": "1585929125326098487",
+  "1585613661584494734": "1586019471787823148",
   "1585708586577952921": "1586003308101894236",
-  "1586003492919709857": "1586006601339244568"
+  "1586003492919709857": "1586019191775830027"
  },
  "pesan": [
-  {
-   "id": "1583881401873203476",
-   "waktu": "2026-12-19T16:19:13.300000+00:00",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global",
-   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1583876654835572846",
-   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "🚂 Mount: Orient Express is back! 🚂 Event Time: 20/12/2026 00:00 - 26/12/2026 23:59 (server time) Ride the rails of wonder! #steamtrain #rider #tlon 📌Notes: 1. The event is not applied for all servers. 2. Please check more details on the event page in game."
-  },
-  {
-   "id": "1583890660774248570",
-   "waktu": "2026-12-19T16:56:00.794000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1583720520103231692",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134106443590631485> The New Federation Beckons III \"Meow?\" Wuthering Waves: Embers of the Everbright—Chapter of the Year Arrives in 3 Days. O"
-  },
   {
    "id": "1583890751467687968",
    "waktu": "2026-12-19T16:56:22.417000+00:00",
@@ -12701,23 +12677,13 @@
    "server": "Evade",
    "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1585816321973813349",
    "channelAsal": "Evade #change-log",
-   "kode": [
-    {
-     "code": "HAPPYXMAS26",
-     "reward": "some tickets",
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "HAPPYXMAS26",
-     "status": "baru"
-    }
-   ],
+   "kandidat": [],
    "cuplikan": "# 🎅 Christmas Mini-Update 🎄 # **Ho ho ho! Merry Christmas (Eve) everyone!! We hope you are spending a lovely time with family and friends, and exchanging gifts! A mini-update has been published to Evade, which includes the following content:** **- Introducing two new event game",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585853239109230744",
@@ -15312,6 +15278,39 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# 🎄 GALAXY GRAVEYARD & SAVE THE SNOWMAN UPDATE @everyone 🎅 **MERRY CHRISTMAS EVERYONE!** ❤️ 🔎 **WHAT'S NEW?** 🌌 **(NEW ZONE) GALAXY GRAVEYARD** > Explore Galaxy Graveyard, a mysterious new zone beyond Quantum Core! > Discover the new Gravity Papaya fruit and evolve your Quant",
+   "ai": true
+  },
+  {
+   "id": "1586019191775830027",
+   "waktu": "2026-12-25T13:54:02.131000+00:00",
+   "jenis": "follow",
+   "game": "jujutsu-shenanigans",
+   "platform": "roblox",
+   "server": "the z's #updates",
+   "kandidat": []
+  },
+  {
+   "id": "1586019471787823148",
+   "waktu": "2026-12-25T13:55:08.891000+00:00",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade",
+   "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1585816321973813349",
+   "channelAsal": "Evade #change-log",
+   "kode": [
+    {
+     "code": "HAPPYXMAS26",
+     "reward": "some tickets",
+     "endsAt": null
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "HAPPYXMAS26",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "# 🎅 Christmas Mini-Update 🎄 # **Ho ho ho! Merry Christmas (Eve) everyone!! We hope you are spending a lovely time with family and friends, and exchanging gifts! A mini-update has been published to Evade, which includes the following content:** **- Introducing two new event game",
    "ai": true
   }
  ]
