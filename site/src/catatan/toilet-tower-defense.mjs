@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Toilet Tower Defense (Roblox, Telanthric Development). Bahan: #update-logs, #announcements, dan #value-list-updates
-// Discord resminya (16 Jul 2023 sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026; kodenya di worker/src/pengumuman-manual.mjs),
-// daftar badge dan event resminya di Roblox (API publik, 24 Des 2026), serta potret unit dari situs resminya, toilettowerdefense.com.
+// Discord resminya (16 Jul 2023 sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026, ditambah #update-logs 25 Des 2026; kodenya di worker/src/pengumuman-manual.mjs),
+// daftar badge dan event resminya di Roblox (API publik, 24 dan 25 Des 2026), serta potret unit dari situs resminya, toilettowerdefense.com.
 //
 // Nilai trading diisi "Value List Contributors" di server resmi, bukan developer: selalu tulis tanggalnya. Tabelnya memuat unit bernilai
 // tertinggi yang diperbarui 13–21 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu.
@@ -35,7 +35,7 @@ export default {
   },
   gambarMilik: "Telanthric Development",
   gambarAsal: t("dari event resminya di Roblox dan situs resminya", "comes from its official Roblox events and website"),
-  diperbarui: "2026-12-24T11:22:00Z",
+  diperbarui: "2026-12-25T06:16:00Z",
   ringkas: t(
     "Toilet Tower Defense adalah tower defense dari Telanthric di Roblox: pasang Cameraman, Speakerman, dan TV Man untuk menahan gelombang toilet. Update dan kode rutin kembali sejak November 2026, setelah sekitar 3 tahun tanpa kode. Kodenya memberi boost, biasanya 2x luck untuk summon.",
     "Toilet Tower Defense is a Roblox tower defense game by Telanthric: place Cameramen, Speakermen and TV Men to hold back waves of toilets. Regular updates and codes returned in November 2026 after about 3 years without codes. Codes give boosts, usually 2x luck for summons.",
@@ -43,23 +43,33 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-26T05:00:00Z",
-      id: ["2x Coins sampai Hari Natal", "Pada 24 dan 25 Desember, semua Coins dobel dan peluang Camera Token naik 5 kali lipat. Kode ChristmasEve diumumkan bersamanya, jadi pakai sebelum Natal lewat."],
-      en: ["2x Coins until Christmas Day", "On 24 and 25 December all Coins are doubled and the Camera Token chance is 5 times higher. The code ChristmasEve was announced with it, so use it before Christmas is over."],
+      id: ["Boost Natal sampai 26 Desember, 12.00 WIB", "Semua Coins dobel dan peluang Camera Token naik 5 kali lipat. Setelah itu, 2x Coins tiap akhir pekan tetap berlaku seperti biasa. Kode ChristmasEve diumumkan bersamanya, jadi pakai sebelum Natal lewat."],
+      en: ["Christmas boosts until 26 December, 05:00 UTC", "All Coins are doubled and the Camera Token chance is 5 times higher. After that, the usual 2x Coins weekend still applies. The code ChristmasEve was announced with it, so use it before Christmas is over."],
     },
     {
       sampai: "2026-12-26T05:00:00Z",
-      id: ["Hadiah di bawah pohon dibuka 25 Desember", "Mulai pukul 22.00 WIB, semua hadiah dari quest Elf Camerawoman bisa dibuka. Quest-nya berakhir di hari yang sama, jadi selesaikan dulu."],
-      en: ["Open your tree gifts on 25 December", "From 15:00 UTC you can open every gift you earned from the Elf Camerawoman. Her quests end that same day, so finish them first."],
+      id: ["Hadiah di bawah pohon dibuka 25 Desember", "Mulai pukul 22.00 WIB, semua hadiah dari quest Elf Camerawoman bisa dibuka. Quest-nya berakhir di hari yang sama, jadi selesaikan dulu. Hadiah yang terlewat masih bisa dibuka sampai event Natal berakhir pada 6 Januari."],
+      en: ["Open your tree gifts on 25 December", "From 15:00 UTC you can open every gift you earned from the Elf Camerawoman. Her quests end that same day, so finish them first. Gifts you miss can still be opened until the Christmas event ends on 6 January."],
     },
     {
       sampai: "2026-12-26T05:00:00Z",
-      id: ["Dua Admin Abuse saat Natal", "Yang pertama mulai 26 Desember pukul 01.00 WIB selama satu jam. Yang kedua menyusul di hari yang sama untuk zona waktu lain, jamnya belum diumumkan."],
-      en: ["Two Admin Abuse events at Christmas", "The first starts on 25 December at 18:00 UTC and lasts an hour. A second one follows later that day for other time zones, with no time announced yet."],
+      id: ["Dua Admin Abuse saat Natal", "Mulai 26 Desember pukul 01.00 WIB dan pukul 11.00 WIB, masing-masing satu jam. Di keduanya ada unit gratis rahasia dan kode."],
+      en: ["Two Admin Abuse events at Christmas", "They start on 25 December at 18:00 UTC and 26 December at 04:00 UTC, one hour each. Both have a secret free unit and codes."],
+    },
+    {
+      sampai: "2026-12-29T18:00:00Z",
+      id: ["TTD REWIND mulai 27 Desember, 01.00 WIB", "Event resminya di Roblox menjanjikan mode lama kembali, sampai 30 Desember pukul 01.00 WIB. Developer juga menjanjikan \"The REAL update\" pada Sabtu, 26 Desember waktu New York."],
+      en: ["TTD REWIND starts on 26 December, 18:00 UTC", "The official Roblox event promises old modes coming back, until 29 December at 18:00 UTC. The developer also promised \"The REAL update\" for Saturday, 26 December."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
       id: ["Pakai Camera Token sebelum tahun baru", "Camera Token hangus di akhir 2026. Tekan Use di kartunya di shop untuk mengklaim unit exclusive, game pass, pack, dan crate secara gratis."],
       en: ["Use your Camera Token before New Year", "Camera Tokens expire at the end of 2026. Press Use on its card in the shop to claim exclusive units, game passes, packs and crates for free."],
+    },
+    {
+      sampai: "2027-01-07T05:00:00Z",
+      id: ["Event Natal berakhir 6 Januari", "Itu juga batas terakhir membuka hadiah di bawah pohon. Developer tidak menyebut jamnya."],
+      en: ["The Christmas event ends on 6 January", "That is also your last chance to open the gifts under the tree. The developer gave no time of day."],
     },
   ],
   ejaan: [
@@ -115,6 +125,7 @@ export default {
       data: dua([
         ["Futuristic Titan Speakerman", "190,000", t("7 Nov", "7 Nov")],
         ["Komodo", "180,000", t("7 Nov", "7 Nov")],
+        ["Aurora Titan TV Man", "180,000", tgl(25)],
         ["Futuristic Titan Cameraman", "170,000", t("7 Nov", "7 Nov")],
         ["Astro Boss Toilet", "150,000", tgl(12)],
         ["Viking Speakerman", "135,000", tgl(19)],
@@ -136,7 +147,7 @@ export default {
     },
     {
       judul: t("Crate dan Christmas Pass", "Christmas crates and pass"),
-      ket: t("Presents dipakai di Christmas Shop. Peluang isi dua crate ini tidak diumumkan, dan tanggal berakhirnya event juga belum.", "Presents are spent in the Christmas Shop. The chances in these two crates were not announced, and neither was the end of the event."),
+      ket: t("Presents dipakai di Christmas Shop. Peluang isi dua crate ini tidak diumumkan. Event Natal berakhir 6 Januari.", "Presents are spent in the Christmas Shop. The chances in these two crates were not announced. The Christmas event ends on 6 January."),
       baris: [
         { nama: "Snow Crate", id: "100 Presents. Isinya Jolly Cameraman, Festive Speakerman, Snowboard Cameraman, Snowglobe TV Man, atau Titan Yeti TV Man (Ultimate).", en: "100 Presents. Holds Jolly Cameraman, Festive Speakerman, Snowboard Cameraman, Snowglobe TV Man or Titan Yeti TV Man (Ultimate)." },
         { nama: "Krampus Crate", id: "500 Presents. Isinya Coal Cameraman, Krampus Cameraman, Titan Yeti TV Man, atau Titan Krampus (Celestial).", en: "500 Presents. Holds Coal Cameraman, Krampus Cameraman, Titan Yeti TV Man or Titan Krampus (Celestial)." },
@@ -147,7 +158,7 @@ export default {
     },
     {
       judul: t("Quest pohon Natal", "Christmas tree quests"),
-      ket: t("Bicara dengan Elf Camerawoman di dekat pohon Natal. Berakhir 25 Desember.", "Talk to the Elf Camerawoman by the Christmas tree. Ends on 25 December."),
+      ket: t("Bicara dengan Elf Camerawoman di dekat pohon Natal. Quest-nya berakhir 25 Desember, tapi hadiah di bawah pohon masih bisa dibuka sampai event Natal berakhir pada 6 Januari.", "Talk to the Elf Camerawoman by the Christmas tree. The quests end on 25 December, but gifts under the tree can still be opened until the Christmas event ends on 6 January."),
       baris: [
         { nama: t("Hadiah", "Gifts"), id: "Tiap quest yang selesai menaruh satu hadiah di bawah pohon.", en: "Every quest you finish puts one gift under the tree." },
         { nama: t("Naikkan levelnya", "Level them up"), id: "Terus bermain setelah mendapat hadiah. Level 2 memberi 1,5x isi, level 3 memberi 2x.", en: "Keep playing after you earn a gift. Level 2 gives 1.5x the reward, level 3 gives 2x." },
@@ -163,6 +174,7 @@ export default {
         { nama: "Astro Mode", id: "Difficulty tersulit, 1.500 Coins kalau menang. Developer menyarankan unit Godly ke atas.", en: "The hardest difficulty, 1,500 Coins for a win. The developer recommends Godly units or better." },
         { nama: "AFK Farm", id: "Coins per menitnya naik sesuai mode tersulit yang pernah kamu menangkan, sampai +10 untuk Astro Mode.", en: "Coins per minute rise with the hardest mode you have beaten, up to +10 for Astro Mode." },
         { nama: "2x Coins Boost", id: "Menggandakan seluruh hasil AFK Farm. Kode ChristmasEve memberi boost 2x Coins.", en: "Doubles everything the AFK Farm gives. The code ChristmasEve includes a 2x Coins boost." },
+        { nama: "Santa Gift Drops", id: "Tiap jam Santa TV Man terbang lewat dan melempar hadiah untuk semua pemain: 200 Coins, 100 Gems, atau 5 Toilet Shards. Ada sejak 25 Desember.", en: "Every hour Santa TV Man flies over and throws everyone a gift: 200 Coins, 100 Gems or 5 Toilet Shards. Added on 25 December." },
       ],
     },
     {
@@ -252,6 +264,13 @@ export default {
     en: ["Summarised from the update notes on the", "official Toilet Tower Defense Discord"],
   },
   update: [
+    { waktu: "2026-12-25T05:26:56Z", besar: true, kode: [],
+      id: ["Christmas Day Mini-Update", "Hadiah di bawah pohon Natal dibuka, Santa TV Man membagikan hadiah tiap jam, dan ada dua Admin Abuse dalam sehari."],
+      en: ["Christmas Day Mini-Update", "The gifts under the Christmas tree open, Santa TV Man throws gifts every hour, and there are two Admin Abuse events in one day."],
+      rincian: {
+        id: ["Aurora Titan TV Man: exclusive yang hanya tersedia 24 jam, 180.000 DPS di level maksimal, dan satu-satunya unit yang bisa mengenai Astro Toilet tersembunyi", "Christmas Pack: hanya 24 jam, berisi 250 Toilet Shards, 1.000 Gems, 5.000 Coins, dan 3 Speaker Scientist Crate", "Santa Gift Drops: 200 Coins, 100 Gems, atau 5 Toilet Shards", "Advent Calendar: 25 Desember adalah hari terakhirnya", "Trading: sebagian trade tidak lagi batal saat kedua pihak memasang banyak item", "Shiny Engineer Speakerman: boost +10% miliknya diperbaiki, dan diskon maksimalnya sekarang 27,5%", "Lain-lain: portal Natal baru"],
+        en: ["Aurora Titan TV Man: an exclusive available for 24 hours only, 180,000 DPS at max level, and the only unit that can hit hidden Astro Toilets", "Christmas Pack: 24 hours only, with 250 Toilet Shards, 1,000 Gems, 5,000 Coins and 3 Speaker Scientist Crates", "Santa Gift Drops: 200 Coins, 100 Gems or 5 Toilet Shards", "Advent Calendar: 25 December is its last day", "Trading: some trades no longer cancel when both sides add lots of items", "Shiny Engineer Speakerman: its +10% boost was fixed, and the max discount is now 27.5%", "Other: a new Christmas portal"],
+      } },
     { waktu: "2026-12-24T10:55:35Z", besar: true, kode: ["ChristmasEve"],
       id: ["2x Coins dan kode ChristmasEve", "Untuk 24 dan 25 Desember: Coins dobel, peluang Camera Token 5x, dan kode baru dengan boost 2x luck serta 2x Coins."],
       en: ["2x Coins and the ChristmasEve code", "For 24 and 25 December: double Coins, a 5x Camera Token chance and a new code with 2x luck and 2x Coins boosts."],
