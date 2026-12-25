@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:06:59.485Z",
+ "updatedAt": "2026-12-25T04:37:55.428Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -250,6 +250,14 @@
     "judul": "Christmas ADMIN ABUSE",
     "mulai": "2026-12-25T17:00:34.528Z",
     "akhir": "2026-12-25T18:00:34.528Z"
+   }
+  ],
+  "1-venom-evolution": [
+   {
+    "id": "2201491510495674949",
+    "judul": "WORLD 7 + ADMIN ABUSE",
+    "mulai": "2026-12-27T14:00:45.115Z",
+    "akhir": "2027-01-03T14:00:45.115Z"
    }
   ],
   "100-miles-down-the-river": [
@@ -684,14 +692,6 @@
     "akhir": "2027-01-01T23:48:53.748Z"
    }
   ],
-  "be-npc-or-die": [
-   {
-    "id": "159255793521263264",
-    "judul": "Roof Unlocks + Ruby Drop!",
-    "mulai": "2026-12-25T04:30:16.314Z",
-    "akhir": "2027-01-01T05:00:16.314Z"
-   }
-  ],
   "beatball": [
    {
     "id": "8554095246879884047",
@@ -948,14 +948,6 @@
     "judul": null,
     "mulai": "2026-12-25T16:00:05.941Z",
     "akhir": "2026-12-28T15:41:05.941Z"
-   }
-  ],
-  "build-your-own-idol-group": [
-   {
-    "id": "6877297021496197731",
-    "judul": "FINAL YEAR mini UPDATE",
-    "mulai": "2026-12-25T04:15:06.253Z",
-    "akhir": "2027-01-08T22:55:06.253Z"
    }
   ],
   "cameraman-tower-defense": [

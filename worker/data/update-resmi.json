@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:31:56.053Z",
+ "updatedAt": "2026-12-25T04:37:55.421Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1466,6 +1466,20 @@
    }
   ],
   "build-your-own-idol-group": [
+   {
+    "id": "1585873498944663047",
+    "waktu": "2026-12-25T04:15:06.253Z",
+    "url": "https://www.roblox.com/events/6877297021496197731",
+    "jenis": "update",
+    "judul": {
+     "id": "FINAL YEAR mini UPDATE: versi lagu baru dan perbaikan bug",
+     "en": "FINAL YEAR mini UPDATE: new song versions and bug fixes"
+    },
+    "isi": {
+     "id": "Menambah versi Japanese, Instrumental, Acoustic, dan Christmas, Studio categories, Interactive Interviews, serta memperbaiki crash layar hitam di PC dan Awards yang macet. PART 2 : OPEN WORLD akan hadir pada 2027.",
+     "en": "Adds Japanese, Instrumental, Acoustic and Christmas versions, Studio categories and Interactive Interviews, and fixes PC black-screen crashes and stuck Awards. PART 2 : OPEN WORLD is coming in 2027."
+    }
+   },
    {
     "id": "1583515464431634167",
     "waktu": "2026-12-18T16:05:07.015Z",
@@ -8165,7 +8179,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1585873498944663047",
+   "waktu": "2026-12-25T04:15:06.253Z",
+   "game": "build-your-own-idol-group",
+   "platform": "roblox",
+   "server": "Build Your Own Idol Group (event Roblox)",
+   "url": "https://www.roblox.com/events/6877297021496197731",
+   "situs": true,
+   "event": true,
+   "cuplikan": "⭐🎄FINAL YEAR mini UPDATE 2026-27 mini UPDATE Hey IDOLS! 💗 Celebrate our little end-of-year gift with this mini update! Our biggest update yet, PART 2 : OPEN WORLD, is coming in 2027. Stay tuned! ✨ ADDED Group card cropping, repositioning and preview. Studio categories (Solo, Collabs, etc.). Japane",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "holiday",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -9343,7 +9377,8 @@
   "1585876855083237410": "d5fd3be4f85a",
   "1585876960779706539": "d668b1204779",
   "1585877100177653901": "3b18ad8caae0",
-  "1585876579622584453": "a3e2f853d22f"
+  "1585876579622584453": "a3e2f853d22f",
+  "1585873498944663047": "03261e393fac"
  },
  "ditahan": []
 }

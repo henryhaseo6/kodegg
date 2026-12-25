@@ -5296,3 +5296,37 @@ Kode:
 - BARU · **100 LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: "100 LIKES" ada di daftar Code tetapi berbentuk target like, jadi masuk ragu dan tidak diambil sebagai kode. CHRISTMAS, TRUCKS, dan CRASH diambil dari daftar Code. Tidak ada hadiah yang disebut untuk kode-kode ini.
 
+## 2026-12-25 04:37 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 3 kode · 3 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE** · arrow-a-dragon — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMAS** · arrow-a-dragon — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMAS** · SUPES — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### arrow-a-dragon · 0 pemain
+Versi 2026-12-25 04:33 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **UPDATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: 750K
+Catatan AI: 750K ditulis sebagai bagian daftar kode, tetapi bentuknya menyerupai target like atau kunjungan sehingga tidak dimasukkan ke kode.
+
+### SUPES · 4478 pemain · [deskripsi](https://www.roblox.com/games/83200528182906/)
+Versi 2026-12-25 04:33 UTC · berubah +3/−2 baris
+  + `🎄 NEW CODE: XMAS`
+  + `New Code @ 15000 LIKES (Previous: 7000LIKES)`
+  + `NEW UPDATE: Bomb Site & Storm powers, Vigil Express Train Heist, Raid Sub-Level 4, Prestige I-V, Gene Lab & Christmas Event!`
+  − `New Code @ 15000 LIKES`
+  − `Last like goal code: 7000LIKES`
+Kode:
+- BARU · **XMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode 7000LIKES tidak diambil karena disebut sebagai kode sebelumnya (Previous).
+
+### Undertale Adventures TD · 9 pemain · [deskripsi](https://www.roblox.com/games/18512318831/)
+Versi 2026-12-25 04:33 UTC · berubah +1/−1 baris
+  + `🎉The Fatal Error/Xmas/Trading update is now live! We hope you all enjoy!🎉`
+  − `🎉The True Lab update is now live! We hope you all enjoy!🎉`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode yang bisa diketik; 'Xmas' hanya bagian nama update.
+

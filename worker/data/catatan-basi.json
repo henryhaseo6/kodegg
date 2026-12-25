@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:06:59.486Z",
+ "updatedAt": "2026-12-25T04:37:55.429Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -24,6 +24,22 @@
      "jenis": "tambahan",
      "kutipan": "Explore the snowy Christmas Market with unique music, fog and escape themes.",
      "alasan": "Catatan cuma menyebut Mansion, Pool, dan Sewers; sekarang ada map baru Christmas Market."
+    }
+   ]
+  },
+  {
+   "id": "1585877100177653901",
+   "game": "driving-empire",
+   "waktu": "2026-12-25T03:52:37.960Z",
+   "url": "https://discord.com/channels/706613146156138557/706630209566146612/1585867843793068053",
+   "poin": [
+    {
+     "no": "angka4.1",
+     "bagian": "Mobil murah pilihan pemain",
+     "teks": "Noble M500: $220.000. Disebut cocok untuk pemula karena grip dan durasi nitronya bagus. Kelemahannya rem. Bisa dipakai juga untuk Delivery.",
+     "jenis": "berubah",
+     "kutipan": "starting January 1, 2027, Noble cars will no longer be available to purchase.",
+     "alasan": "Catatan bilang Noble M500 bisa dibeli pakai uang game, tapi pengumuman bilang mobil Noble tidak bisa dibeli lagi mulai 1 Januari 2027."
     }
    ]
   }
@@ -426,6 +442,11 @@
   "1585855568717807658": "b205075c493c",
   "1585860792870379593": "ad9675486600",
   "1585866538316202082": "903f10e6fef0",
-  "1585861313052151948": "b9abf3fb4dc9"
+  "1585861313052151948": "b9abf3fb4dc9",
+  "1585876579622584453": "a3e2f853d22f",
+  "1585877100177653901": "3b18ad8caae0",
+  "1585876855083237410": "d5fd3be4f85a",
+  "1585876922842357920": "ddd1d31585e0",
+  "1585876960779706539": "d668b1204779"
  }
 }
