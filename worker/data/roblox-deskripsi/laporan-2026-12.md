@@ -5795,3 +5795,37 @@ Versi 2026-12-25 19:42 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem.
 
+## 2026-12-25 20:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 7 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **3MIL** · +1 Huss Per Click — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **4MIL** · +1 Huss Per Click — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMAS** · +1 Huss Per Click — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMAS** · Collect Cat Cards — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Huss Per Click · 6868 pemain · [deskripsi](https://www.roblox.com/games/84930993664702/)
+Versi 2026-12-25 20:02 UTC · berubah +1/−1 baris
+  + `🎁 NEW CODES: 3MIL, 4MIL, XMAS`
+  − `🎁 NEW CODES: 2MIL`
+Kode:
+- BARU · **3MIL** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **4MIL** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Animatronic Nights · 454 pemain · [deskripsi](https://www.roblox.com/games/17559596992/)
+Versi 2026-12-25 20:02 UTC · berubah +1/−1 baris
+  + `🥳 Update 49 - Winter event Part 5 is now here!`
+  − `🥳 Update 48 - Winter event Part 4 is now here!`
+Kode:
+- **WINTER2026** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Collect Cat Cards · 285 pemain · [deskripsi](https://www.roblox.com/games/78842730158876/)
+Versi 2026-12-25 20:02 UTC · berubah +1/−1 baris
+  + `XMAS`
+  − `CHRISTMAS`
+Kode:
+- **UPDATE13** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **FINALE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

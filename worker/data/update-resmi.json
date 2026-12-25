@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:41:57.453Z",
+ "updatedAt": "2026-12-25T20:07:01.996Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2893,6 +2893,21 @@
   ],
   "drive-a-kukirin": [
    {
+    "id": "1586111527152178501",
+    "waktu": "2026-12-25T20:00:56.600Z",
+    "url": "https://www.roblox.com/events/5465354567730463298",
+    "jenis": "update",
+    "sampai": "2027-02-05",
+    "judul": {
+     "id": "Pedal Bike Update: Pedal Pass Season 3 dan sepeda Bomma 29 ST",
+     "en": "Pedal Bike Update: Pedal Pass Season 3 and the Bomma 29 ST bike"
+    },
+    "isi": {
+     "id": "Level 25 Pedal Pass Season 3 memberi Bomma 29 ST; pass berakhir 5 Februari. 72V Conversion Kit mengubahnya jadi sepeda listrik 100 km/h. Christmas Wish: satu skuter setengah harga sampai 1 Januari.",
+     "en": "Level 25 of Pedal Pass Season 3 gives the Bomma 29 ST; the pass ends 5 February. The 72V Conversion Kit turns it into a 100 km/h electric bike. Christmas Wish: one scooter at half price until 1 January."
+    }
+   },
+   {
     "id": "1583937152021489972",
     "waktu": "2026-12-19T20:00:45.171Z",
     "url": "https://www.roblox.com/events/3418705109459272272",
@@ -5016,6 +5031,20 @@
    }
   ],
   "mugen": [
+   {
+    "id": "1586111394510655148",
+    "waktu": "2026-12-25T20:00:24.976Z",
+    "url": "https://www.roblox.com/events/7872045379773137532",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas: Mythic Ice Style dan Ice Boss kembali",
+     "en": "Christmas update: Mythic Ice Style and the return of the Ice Boss"
+    },
+    "isi": {
+     "id": "Ada juga cinematic Awakening baru, kosmetik musiman terbatas, tambahan konten End-of-Year Event Pass, peningkatan combat, serta perbaikan untuk console dan mobile.",
+     "en": "Also included are a new cinematic Awakening, limited seasonal cosmetics, more End-of-Year Event Pass content, combat improvements, and console and mobile fixes."
+    }
+   },
    {
     "id": "1583958388985911101",
     "waktu": "2026-12-19T21:25:08.458Z",
@@ -9215,6 +9244,23 @@
     }
    }
   ],
+  "win-a-world-championship": [
+   {
+    "id": "1585985272393894982",
+    "waktu": "2026-12-25T11:39:15.120Z",
+    "url": "https://www.roblox.com/events/2937155046068060793",
+    "jenis": "event",
+    "sampai": "2027-01-10",
+    "judul": {
+     "id": "Christmas Event menghadirkan Holiday Cards baru",
+     "en": "Christmas Event adds new Holiday Cards"
+    },
+    "isi": {
+     "id": "Pilih mystery box lewat petunjuk Position, Nation Flag, dan Year di atasnya. Dari yang tidak kamu pilih, Santa mengambil kartu terbaiknya.",
+     "en": "Pick a mystery box using the Position, Nation Flag and Year clues on top. From the ones you don't pick, Santa steals the best card."
+    }
+   }
+  ],
   "world-zero": [
    {
     "id": "1583604773684144877",
@@ -9840,7 +9886,6 @@
   "1583574636196240681": "049a0adc9cd5",
   "1583574632975265280": "8818c2cf4d42",
   "1583876747852526783": "6ec35bb42247",
-  "1582849864835747035": "f4deefe7fb50",
   "1583997445065574632": "244ed767f4a2",
   "1583958388985911101": "69d55a4fb3f5",
   "1583891678862653492": "2c7c1ba189c8",
@@ -10899,7 +10944,14 @@
   "1586104886812999781": "9c56e3019d6b",
   "1586105407783567434": "d04f865328a8",
   "1586105001351057419": "1241236f7e4a",
-  "1586105710327103630": "55b712185a57"
+  "1586105710327103630": "55b712185a57",
+  "1586111342639758782": "0c7350ce33f2",
+  "1586111526895751181": "d2a8453dc3b6",
+  "1586111313527390035": "abc59140f310",
+  "1586111527152178501": "35e32550129e",
+  "1586111521003140787": "f2ad4b90f6e1",
+  "1586111394510655148": "12696c536964",
+  "1585985272393894982": "51a1a2ec95c9"
  },
  "ditahan": []
 }

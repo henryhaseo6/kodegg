@@ -1,10 +1,108 @@
 {
  "v": 1,
  "game": {
+  "roblox:fisch": {
+   "nama": "Fisch",
+   "slug": "fisch",
+   "pemain": 308521,
+   "jenis": "baru",
+   "sejak": "2026-12-25T20:07:06.347Z",
+   "kode": [
+    {
+     "code": "ImSoGreen",
+     "reward": null,
+     "baru": true,
+     "s": "4b43aae576",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "ImSoRed",
+     "reward": null,
+     "baru": true,
+     "s": "7618c4ba31",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MerryChristmas",
+     "reward": "500 Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and 🎅 Title",
+     "baru": true,
+     "resmi": true,
+     "s": "8b99b28c50",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "500 Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and 🎅 Title",
+      "resmi": [
+       {
+        "asal": "Fisch #updates (dimasukkan manual)",
+        "waktu": "2026-12-24T17:01:22Z",
+        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585703948164005921",
+        "teks": "Fisch\nCODE: MerryChristmas"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MerryFischmas3",
+     "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
+     "resmi": true,
+     "s": "d0a4b54e31",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
+      "resmi": [
+       {
+        "asal": "Fisch #updates (dimasukkan manual)",
+        "waktu": "2026-12-12T16:59:58Z",
+        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1581354942004985947",
+        "teks": "Fisch\nCODE: MerryFischmas3"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "MerryChristmas",
+     "reward": "500 Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and 🎅 Title",
+     "date": "2026-12-24T17:01:22.000Z",
+     "denSejak": "2026-12-23T11:52:32.941Z",
+     "firstSeenAt": "2026-12-24T17:53:42.466Z",
+     "resmi": true
+    },
+    {
+     "code": "ImSoGreen",
+     "reward": "",
+     "denSejak": "2026-12-25T13:55:14.015Z",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "date": "2026-12-25T13:55:14.015Z"
+    },
+    {
+     "code": "ImSoRed",
+     "reward": "",
+     "denSejak": "2026-12-25T13:55:14.015Z",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "date": "2026-12-25T13:55:14.015Z"
+    }
+   ]
+  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 123680,
+   "pemain": 115409,
    "jenis": "baru",
    "sejak": "2026-12-25T19:29:33.752Z",
    "kode": [
@@ -34,21 +132,15 @@
      }
     },
     {
-     "code": "SPINS_TEST_CODE",
-     "reward": "5 Normal Style Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "674b4cc47c",
-     "putusan": "ok"
-    },
-    {
      "code": "PLEASE_GIMME_AKARI",
      "reward": "3 Lucky Style Spins",
      "baru": true,
      "resmi": true,
      "s": "0a25d8ea9b",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
@@ -58,6 +150,14 @@
        }
       ]
      }
+    },
+    {
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Normal Style Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "674b4cc47c",
+     "putusan": "ok"
     },
     {
      "code": "KEEP_ON_SPINNING",
@@ -91,18 +191,19 @@
    ],
    "titip": [
     {
+     "code": "PLEASE_GIMME_AKARI",
+     "reward": "3 Lucky Style Spins",
+     "denSejak": "2026-12-25T15:19:32.638Z",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "resmi": true,
+     "date": "2026-12-25T18:02:06.328Z"
+    },
+    {
      "code": "KEEP_ON_SPINNING",
      "reward": "2 Lucky Style Spins",
      "sejak": "2026-12-25T17:28:49.081Z",
      "resmi": true,
      "date": "2026-12-25T17:28:49.081Z"
-    },
-    {
-     "code": "PLEASE_GIMME_AKARI",
-     "reward": "3 Lucky Style Spins",
-     "sejak": "2026-12-25T18:02:06.328Z",
-     "resmi": true,
-     "date": "2026-12-25T18:02:06.328Z"
     },
     {
      "code": "SPINS_TEST_CODE",
@@ -121,10 +222,267 @@
     }
    ]
   },
+  "roblox:animeadventures": {
+   "nama": "Anime Adventures",
+   "slug": "anime-adventures",
+   "pemain": 66944,
+   "jenis": "baru",
+   "sejak": "2026-12-25T20:07:06.347Z",
+   "kode": [
+    {
+     "code": "CHRISTMAS26",
+     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "baru": true,
+     "s": "485438408f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Free 2000 Gems and 25 Star Remnants",
+      "resmi": []
+     }
+    },
+    {
+     "code": "MATCHMAKINGFIX1226",
+     "reward": "rewards (level 20+)",
+     "s": "ca196ba194",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "rewards (level 20+)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "NIGHTMAREARENA",
+     "reward": "rewards (level 20+)",
+     "s": "9eef329a25",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "rewards (level 20+)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SORRY4SHUTDOWN",
+     "reward": "rewards (level 20+)",
+     "s": "ee0caadfc5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "rewards (level 20+)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SWORDSMITH",
+     "reward": "rewards (level 20+)",
+     "s": "9a51e1e302",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "rewards (level 20+)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "2MILLIONFAVES",
+     "reward": "Star Remnant and 2,000 Gems",
+     "s": "0805ff9c22",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Star Remnant and 2,000 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CELESTIALCOMPASSU21",
+     "reward": "Celestial Compass (Update 21)",
+     "s": "2b203db6a0",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Celestial Compass (Update 21)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SUMMERCOMEBACK",
+     "reward": "Rewards (Requires Level 20+)",
+     "s": "8dd702bced",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Rewards (Requires Level 20+)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "AACOMEBACK",
+     "reward": "25 Star Remnants, 5 Star Fruit Capsules",
+     "s": "fe0394eb3d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Star Remnants, 5 Star Fruit Capsules",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRISTMAS26",
+     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "denSejak": "2026-12-25T19:52:53.403Z",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "date": "2026-12-25T19:52:53.403Z"
+    }
+   ]
+  },
+  "roblox:basketballzero": {
+   "nama": "Basketball Zero",
+   "slug": "basketball-zero",
+   "pemain": 31885,
+   "jenis": "baru",
+   "sejak": "2026-12-25T20:07:06.347Z",
+   "kode": [
+    {
+     "code": "Grinch",
+     "reward": null,
+     "baru": true,
+     "s": "db6af260ce",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "15GRINCH",
+     "reward": null,
+     "baru": true,
+     "s": "ad5b9ec9b9",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "WINTERPASS",
+     "reward": "10 Lucky Spins, 10,000 Cash",
+     "s": "f9d3537ecb",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10 Lucky Spins, 10,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "15WINTERPASS",
+     "reward": "10 Lucky Spins, 50,000 Cash",
+     "s": "bdac92e2d8",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10 Lucky Spins, 50,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "GHOUL",
+     "reward": "10 Lucky Spins, 10,000 Cash",
+     "s": "dee37f20f9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10 Lucky Spins, 10,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "15GHOUL",
+     "reward": "10 Lucky Spins, 50,000 Cash",
+     "s": "64f224a966",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10 Lucky Spins, 50,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "15LUH",
+     "reward": "10 Lucky Spins, 50,000 Cash",
+     "s": "b6bdb536b7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10 Lucky Spins, 50,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "15FALL",
+     "reward": "50K, 10 Lucky Spins",
+     "s": "216d6a5643",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50K, 10 Lucky Spins",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "Grinch",
+     "reward": "",
+     "denSejak": "2026-12-25T18:17:29.133Z",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "lemah": true,
+     "date": "2026-12-25T18:17:29.133Z"
+    },
+    {
+     "code": "15GRINCH",
+     "reward": "",
+     "denSejak": "2026-12-25T18:17:29.133Z",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "lemah": true,
+     "date": "2026-12-25T18:17:29.133Z"
+    }
+   ]
+  },
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 9433,
+   "pemain": 9810,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
@@ -268,10 +626,90 @@
     }
    ]
   },
+  "roblox:1-huss-per-click": {
+   "nama": "+1 Huss Per Click",
+   "slug": "1-huss-per-click",
+   "pemain": 6868,
+   "jenis": "baru",
+   "sejak": "2026-12-25T20:07:06.347Z",
+   "kode": [
+    {
+     "code": "3MIL",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "e39cfff88b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🏀 Welcome to +1 Huss Per Click!\n\n🎁 NEW CODES: 3MIL, 4MIL, XMAS\n\n👆 Every Click gives you +1 Huss\n🔥 Beat the opponents on every court to earn Wins\n🏀 Buy better Basketballs for more Huss per click\n⚔️ Battle other players in 1v1 Huss Battles\n🔁 Rebirth to unlock new AFK Courts\n🏷️ Unlock Titles that boost your…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "4MIL",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "b77f75d2dd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🏀 Welcome to +1 Huss Per Click!\n\n🎁 NEW CODES: 3MIL, 4MIL, XMAS\n\n👆 Every Click gives you +1 Huss\n🔥 Beat the opponents on every court to earn Wins\n🏀 Buy better Basketballs for more Huss per click\n⚔️ Battle other players in 1v1 Huss Battles\n🔁 Rebirth to unlock new AFK Courts\n🏷️ Unlock Titles that boost your Huss…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "1b2657145e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🏀 Welcome to +1 Huss Per Click!\n\n🎁 NEW CODES: 3MIL, 4MIL, XMAS\n\n👆 Every Click gives you +1 Huss\n🔥 Beat the opponents on every court to earn Wins\n🏀 Buy better Basketballs for more Huss per click\n⚔️ Battle other players in 1v1 Huss Battles\n🔁 Rebirth to unlock new AFK Courts\n🏷️ Unlock Titles that boost your Huss and Wi…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "3MIL",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "resmi": true,
+     "date": "2026-12-25T20:02:06.526Z"
+    },
+    {
+     "code": "4MIL",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "resmi": true,
+     "date": "2026-12-25T20:02:06.526Z"
+    },
+    {
+     "code": "XMAS",
+     "reward": "",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
+     "resmi": true,
+     "date": "2026-12-25T20:02:06.526Z"
+    }
+   ]
+  },
   "roblox:block-tower": {
    "nama": "Block Tower",
    "slug": "block-tower",
-   "pemain": 5337,
+   "pemain": 5004,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
