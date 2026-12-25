@@ -1,6 +1,16 @@
 {
  "v": 1,
  "game": {
+  "mobile:kingshot": {
+   "pada": "2026-12-25T14:20:47.839Z",
+   "ok": [
+    "47074343da",
+    "761f4fb079",
+    "a5f1b36cf6",
+    "417d53ee5a"
+   ],
+   "tahan": {}
+  },
   "mobile:wos": {
    "pada": "2026-12-25T10:22:37.978Z",
    "ok": [
@@ -31,6 +41,14 @@
    "pada": "2026-12-25T12:21:17.264Z",
    "ok": [
     "47115fa582"
+   ],
+   "tahan": {}
+  },
+  "roblox:anime-pixel-legends": {
+   "pada": "2026-12-25T14:20:47.839Z",
+   "ok": [
+    "482bcb17f4",
+    "98325cd692"
    ],
    "tahan": {}
   },
@@ -112,6 +130,15 @@
    ],
    "tahan": {}
   },
+  "roblox:half-punch": {
+   "pada": "2026-12-25T14:20:47.839Z",
+   "ok": [
+    "9610a5fd7b",
+    "dde53360fa",
+    "5a2d200cc4"
+   ],
+   "tahan": {}
+  },
   "roblox:parkour-fighting-game": {
    "pada": "2026-12-25T12:21:17.264Z",
    "ok": [
@@ -129,6 +156,16 @@
    "ok": [
     "0383eaec79",
     "43fca4355b"
+   ],
+   "tahan": {}
+  },
+  "roblox:practical-basketball": {
+   "pada": "2026-12-25T14:20:47.839Z",
+   "ok": [
+    "c7c8b5a123",
+    "ccc5adc7a2",
+    "10e0a45f75",
+    "79549e644d"
    ],
    "tahan": {}
   },
@@ -212,6 +249,13 @@
    ],
    "tahan": {}
   },
+  "roblox:the-woods": {
+   "pada": "2026-12-25T14:20:47.839Z",
+   "ok": [
+    "3a9f657f9c"
+   ],
+   "tahan": {}
+  },
   "roblox:truckng": {
    "pada": "2026-12-25T08:15:37.740Z",
    "ok": [
@@ -248,6 +292,16 @@
     "adb242f21b",
     "641d9d9a26",
     "d8cfa92288"
+   ],
+   "tahan": {}
+  },
+  "roblox:volleyballlegends": {
+   "pada": "2026-12-25T14:20:47.839Z",
+   "ok": [
+    "674b4cc47c",
+    "fd34e0631d",
+    "f1b4fb3312",
+    "674bb3700e"
    ],
    "tahan": {}
   }
