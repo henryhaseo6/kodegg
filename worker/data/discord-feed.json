@@ -15418,7 +15418,41 @@
    "kandidat": [],
    "cuplikan": "@everyone",
    "ai": true,
-   "gambarSejak": "2026-12-25T19:22:25.825Z"
+   "gambarSejak": "2026-12-25T19:22:25.825Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2026-12-25T19:30:34.726Z",
+    "gambar": 1,
+    "jejak": [
+     "Floors",
+     "Pick a floor to see its servers",
+     "Floor l",
+     "Sylvian Forest",
+     "Unsealed",
+     "View servers",
+     "*Floor 2",
+     "The Tundra",
+     "Unsealed",
+     "View servers",
+     "Floor 3",
+     "The Hollow Sands",
+     "Unsealed",
+     "View servers",
+     "Christmas Event",
+     "Krampus's wood",
+     "*",
+     "You are here",
+     "Showing servers",
+     "Christmas Event servers",
+     "Refresh",
+     "Back to Beacons",
+     "Show: All servers",
+     "Reading the server list...",
+     "Sort: Best ping"
+    ]
+   }
   },
   {
    "id": "1586100834754891969",
