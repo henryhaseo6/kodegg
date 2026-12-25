@@ -20,7 +20,7 @@ import "../styles/fonts.css"; // @font-face self-hosted (public/fonts/*.woff2)
 // diarahkan ke /id/ lewat hreflang="id", dan "/" memilih bahasa sesuai
 // pengunjungnya (functions/index.js). Dulu "id", sehingga pencari dari negara lain dikirim
 // ke halaman berbahasa Indonesia.
-const { lang, title, description, path, paths, jsonLd = [], noindex = false, ogImage: ogImageProp, defaultLang = "en", noAds = false } = Astro.props;
+const { lang, title, description, path, paths, jsonLd = [], noindex = false, ogImage: ogImageProp, defaultLang = "en", iklan = false } = Astro.props;
 const other = otherLang(lang);
 // Cloudflare Pages (build.format "directory") menyajikan versi BER-trailing-slash
 // sebagai 200 & me-redirect non-slash → slash (308). Maka canonical/hreflang/og
@@ -88,11 +88,11 @@ const locale = lang === "id" ? "id_ID" : "en_US";
     <link rel="preload" href="/fonts/space-grotesk-700-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/jetbrains-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin />
       {
-      /* Google AdSense — hanya bila ID publisher di-set (lib/ads.mjs). Tidak di
-         halaman noAds (404 & Favorit): iklan di halaman error/tanpa konten
-         melanggar kebijakan AdSense. Persetujuan cookie (EEA/UK) diatur lewat
+      /* Google AdSense — hanya bila ID publisher di-set (lib/ads.mjs). Hanya
+         di halaman yang meminta (`iklan`), yaitu yang isinya kita tulis sendiri;
+         aturannya di lib/ads.mjs. Persetujuan cookie (EEA/UK) diatur lewat
          "Privacy & messaging" di dashboard AdSense dan ikut tag ini. */
-      adsOn && !noAds && (
+      adsOn && iklan && (
         <>
           <meta name="google-adsense-account" content={ADS.client} />
           <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`} crossorigin="anonymous"></script>

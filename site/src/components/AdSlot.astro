@@ -3,11 +3,12 @@
 // atau "side" (sidebar, kotak/vertikal). Tinggi DIPESAN di muka supaya halaman
 // tak "loncat" saat iklan muncul (CLS); slot yang tak terisi disembunyikan.
 import { ADS, adsOn } from "../lib/ads.mjs";
-const { kind = "inline", lang = "id", class: cls } = Astro.props;
+// iklan: halamannya boleh beriklan (aturan di lib/ads.mjs). Harus sama dengan `iklan` pada <Base>.
+const { kind = "inline", lang = "id", class: cls, iklan = false } = Astro.props;
 const id = lang === "id";
 const slot = ADS.slots[kind];
 const live = adsOn && !!slot;
-const show = live || ADS.preview;
+const show = iklan && (live || ADS.preview);
 ---
 
 {
