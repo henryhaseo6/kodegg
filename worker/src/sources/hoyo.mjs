@@ -45,7 +45,12 @@ const seria = {
 };
 
 // --- Adapter 2: api.ennead.cc/mihoyo ---
-// Bentuk: { active: [{ code, rewards: ["Stellar Jade x100", …] }] }, rewards = array
+// Bentuk: { active: [{ code, variants: ["…"], rewards: ["Stellar Jade x100", …] }] }, rewards = array.
+// `variants` muncul 25 Des 2026: kode lain dengan hadiah sama, yang dulu berdiri sendiri di `active`.
+// Tanpa dibaca, 7 kode Genshin yang masih aktif masuk arsip karena dikira hilang dari sumber.
+const semuaKode = (c) => [...new Set([c.code, ...(Array.isArray(c.variants) ? c.variants : [])]
+  .filter((k) => typeof k === "string" && k.trim())
+  .map((k) => k.trim()))];
 const ennead = {
   name: "ennead",
   label: "ennead.cc",
@@ -54,15 +59,13 @@ const ennead = {
   async fetch(gameKey, ua) {
     const data = await getJSON(`https://api.ennead.cc/mihoyo/${gameKey}/codes`, ua);
     const rows = data.active ?? [];
-    const hidup = rows
-      .filter((c) => c.code)
-      .map((c) => ({
-        code: String(c.code).trim(),
-        // Sudah berupa daftar string dari sumber → gabung apa adanya (verbatim).
-        reward: Array.isArray(c.rewards) ? c.rewards.join(" · ") || null : normalizeReward(c.rewards),
-      }));
+    const hidup = rows.flatMap((c) => {
+      // Sudah berupa daftar string dari sumber → gabung apa adanya (verbatim).
+      const reward = Array.isArray(c.rewards) ? c.rewards.join(" · ") || null : normalizeReward(c.rewards);
+      return semuaKode(c).map((code) => ({ code, reward }));
+    });
     // Daftar matinya ikut dibaca sejak 24 Des 2026, dipakai vonisPenyedia (vonis-mobile.mjs).
-    hidup.mati = (data.inactive ?? []).filter((c) => c.code).map((c) => String(c.code).trim());
+    hidup.mati = (data.inactive ?? []).flatMap(semuaKode);
     return hidup;
   },
 };

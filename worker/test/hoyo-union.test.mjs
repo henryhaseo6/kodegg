@@ -62,3 +62,33 @@ test("union: seria mati → tetap dapat kode dari ennead, game ter-cover", async
   assert.equal(r.failed, 2, "hi3 dan tot yang gagal total");
   assert.ok(r.items.some((c) => c.code === "BBB"));
 });
+
+// 25 Des 2026: ennead.cc memindahkan kode berhadiah sama ke `variants` milik satu kode utama.
+test("ennead: kode di `variants` ikut dibaca, aktif maupun mati", async () => {
+  const { fetchHoyo } = await import(`../src/sources/hoyo.mjs?u=${Date.now()}varian`);
+  const r = await withFetch(
+    {
+      "game=genshin": { codes: [{ code: "PJ2KEBRAYSRM", status: "OK", rewards: "Primogem*60" }] },
+      "genshin/codes": {
+        active: [
+          { code: "PJ2KEBRAYSRM", variants: ["QYJWQVRI39BE", " KHTQ9H12ZRJO ", "PJ2KEBRAYSRM", null], rewards: ["Primogem ×60", "Adventurer's Experience ×5"] },
+          { code: "ANASTASYA", variants: [], rewards: ["Mora ×20000"] },
+        ],
+        inactive: [{ code: "MATI1", variants: ["MATI2"] }, { code: "MATI3" }],
+      },
+      "game=hkrpg": { codes: [] },
+      "starrail/codes": { active: [] },
+      "game=nap": { codes: [] },
+      "zenless/codes": { active: [] },
+      "game=honkai3rd": { codes: [] },
+      "game=tot": { codes: [] },
+    },
+    () => fetchHoyo({ userAgent: UA }),
+  );
+  const gi = r.items.filter((c) => c.game === "gi");
+  assert.deepEqual(gi.map((c) => c.code).sort(), ["ANASTASYA", "KHTQ9H12ZRJO", "PJ2KEBRAYSRM", "QYJWQVRI39BE"], "varian ikut, tanpa dobel atau isian kosong");
+  const v = gi.find((c) => c.code === "QYJWQVRI39BE");
+  assert.equal(v.reward, "Primogem ×60 · Adventurer's Experience ×5", "varian memakai hadiah kode utamanya");
+  assert.equal(v.source, "ennead.cc");
+  assert.deepEqual(r.mati.filter((m) => m.game === "gi").map((m) => m.code), ["MATI1", "MATI2", "MATI3"]);
+});
