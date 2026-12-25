@@ -21,16 +21,16 @@ export default {
   },
   diperbarui: "2026-12-25T05:18:00Z",
   ringkas: {
-    id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 1,2 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
-    en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 1.2 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
+    id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 3 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
+    en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 3 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
       // Halaman event Roblox (diubah 25 Des 00.26 UTC): 25 Des 12.00 sampai 26 Des 16.00 UTC. Sesudahnya, 00.28 UTC, developer menulis
       // "update tomorrow around 7pm gmt" tanpa tanggal, lalu 00.44 bahwa updatenya masih dikerjakan. Tanggalnya tidak ditebak.
       sampai: "2026-12-27T00:00:00Z",
-      id: ["Event Natal mundur, jamnya belum pasti", "Halaman event Roblox-nya sekarang menulis 25 Desember pukul 19.00 WIB sampai 26 Desember pukul 23.00 WIB. Tapi di Discord developer lalu menulis \"tomorrow around 7pm gmt\" (02.00 WIB) tanpa tanggal, karena bug-nya masih diperbaiki. Isinya dungeon Natal dengan boss dan senjata eksklusif, dan kode baru dijanjikan bersamanya."],
-      en: ["Christmas event delayed, time not certain", "Its Roblox event page now says 25 December, 12:00 UTC to 26 December, 16:00 UTC. On Discord the developer then wrote \"tomorrow around 7pm gmt\" (19:00 UTC) without a date, as bugs are still being fixed. It brings a Christmas dungeon with an exclusive boss and weapon, and new codes are promised with it."],
+      id: ["Event Natal mundur, jamnya belum pasti", "Halaman event Roblox-nya sekarang menulis 25 Desember pukul 19.00 WIB sampai 26 Desember pukul 23.00 WIB. Tapi di Discord developer lalu menulis \"tomorrow around 7pm gmt\" (02.00 WIB) tanpa tanggal, dan bahwa updatenya masih dikerjakan untuk membereskan bug. Isinya dungeon Natal dengan boss dan senjata eksklusif, dan kode baru dijanjikan bersamanya."],
+      en: ["Christmas event delayed, time not certain", "Its Roblox event page now says 25 December, 12:00 UTC to 26 December, 16:00 UTC. On Discord the developer then wrote \"tomorrow around 7pm gmt\" (19:00 UTC) without a date, and that they were still working on the update to fix bugs. It brings a Christmas dungeon with an exclusive boss and weapon, and new codes are promised with it."],
     },
     {
       sampai: "2026-12-24T14:38:00Z",
@@ -346,8 +346,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. Kode drop rate lain jangan ditunda: SmallDelay (30 menit) berakhir sekitar 24 Desember, dan FLOOR3NEW (20 menit) sekitar 26 Desember."],
-      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. Don't wait with the other drop rate codes: SmallDelay (30 minutes) ends around 24 December and FLOOR3NEW (20 minutes) around 26 December."],
+      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. FLOOR3NEW (20 menit) jangan ditunda, karena berakhir sekitar 26 Desember."],
+      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. Don't wait with FLOOR3NEW (20 minutes), as it ends around 26 December."],
     },
     {
       soal: "update",

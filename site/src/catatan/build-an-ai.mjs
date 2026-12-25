@@ -38,14 +38,14 @@ export default {
       en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts."],
     },
     {
-      sampai: "2027-01-08T00:00:00Z",
-      id: ["Santa's Workshop sampai 7 Januari", "Data center terpisah di North Pole, terbuka sesudah AI model pertamamu selesai. Hadiah dari empat bell-nya bisa dipakai di base utamamu."],
-      en: ["Santa's Workshop until 7 January", "A separate data center at the North Pole that opens once you finish your first AI model. Its four bells give prizes for your main base."],
-    },
-    {
       sampai: "2027-01-04T23:59:00Z",
       id: ["Christmas Pack sampai 4 Januari", "Lampu dan server bertema Natal untuk semua gedungmu."],
       en: ["Christmas Pack until 4 January", "Festive lights and a festive server for every building you own."],
+    },
+    {
+      sampai: "2027-01-08T00:00:00Z",
+      id: ["Santa's Workshop sampai 7 Januari", "Data center terpisah di North Pole, terbuka sesudah AI model pertamamu selesai. Hadiah dari empat bell-nya bisa dipakai di base utamamu."],
+      en: ["Santa's Workshop until 7 January", "A separate data center at the North Pole that opens once you finish your first AI model. Its four bells give prizes for your main base."],
     },
   ],
   ejaan: [
@@ -150,11 +150,11 @@ export default {
       baris: [
         { nama: t("Cara masuk", "How to get in"), id: "Selesaikan AI model pertamamu, lalu lewat pintu merah di jalan atau tekan H.", en: "Finish your first AI model, then go through the red door on the street or press H." },
         { nama: t("Base utamamu", "Your main base"), id: "Tetap menghasilkan selama kamu di dalam. Workshop-nya terpisah dari save utamamu.", en: "Keeps earning while you are inside. The workshop is separate from your main save." },
-        { nama: "Gift machine", id: "Isi empat hall, dari Mailroom sampai Sleigh Hall.", en: "Fill four halls with them, from the Mailroom to the Sleigh Hall." },
+        { nama: "Gift machine", id: "Isi empat hall dengan mesin ini, dari Mailroom sampai Sleigh Hall.", en: "Fill four halls with them, from the Mailroom to the Sleigh Hall." },
         { nama: "Elf", id: "Bisa direkrut, dan tetap bekerja beberapa jam setelah kamu keluar.", en: "You can hire elves, and they keep working for a few hours after you leave." },
         { nama: "Lost letters", id: "Baca suratnya, lalu pilih hadiah yang tepat untuk tiap anak.", en: "Read each letter and pick the right gift for that kid." },
         { nama: t("Empat bell", "Four bells"), id: "Bunyikan untuk hadiah eksklusif di base utamamu: Elf Lantern lights, Evergreen graphics cards, dan Nice List bernomor.", en: "Ring them for exclusive prizes on your main base: Elf Lantern lights, Evergreen graphics cards and a numbered Nice List." },
-        { nama: "Stocking", id: "Ada delapan yang bisa dibuka sepanjang jalan.", en: "There are eight to open along the way." },
+        { nama: "Stocking", id: "Ada delapan yang bisa dibuka selama kamu mengerjakannya.", en: "There are eight to open along the way." },
       ],
     },
     {

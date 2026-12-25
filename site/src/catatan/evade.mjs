@@ -145,7 +145,7 @@ export default {
   angka: [
     {
       judul: t("Winter Event 2026", "Winter Event 2026"),
-      ket: t("Berjalan sampai 18 Januari 2027, menurut pengumuman resmi 18 Desember.", "Runs until 18 January 2027, according to the official 18 December announcement."),
+      ket: t("Berjalan sampai 18 Januari 2027. Dari pengumuman resmi 18 sampai 25 Desember.", "Runs until 18 January 2027. From the official announcements of 18 to 25 December."),
       baris: [
         { nama: "Stars", id: "Muncul di sekitar map. Dipakai untuk membeli kosmetik musim dingin di battlepass.", en: "Spawn around the map. Spend them on Winter cosmetics in the battlepass." },
         { nama: "Cookies & Milk", id: "Juga muncul di map. Memberi kecepatan, lompatan lebih tinggi, atau kebal untuk sementara.", en: "Also spawn around the map. They give speed, higher jumps or invulnerability for a while." },
@@ -262,8 +262,8 @@ export default {
       id: ["Christmas Mini-Update", "Dua mode event baru, dua map baru, dan tiket yang lebih sering muncul. Kodenya memberi beberapa tiket."],
       en: ["Christmas Mini-Update", "Two new event gamemodes, two new maps and tickets that spawn more often. The code gives some tickets."],
       rincian: {
-        id: ["Mode: Freeze Tag dan Exploding Presents, di mode browser dan secara acak di special round", "Map: Arctic Town dan Frozen Facade", "Battlepass: misi minggu ke-2 dan tier lanjutannya sudah terbuka", "Special round: sebagian sekarang butuh jumlah pemain tertentu untuk dibeli, seperti Imposter, Freeze Tag, dan Exploding Presents", "Leaderboard: pemain di menu sekarang tertulis MENU, bukan DEAD", "Perbaikan: hitbox di tangga, dan pemain beda tim yang bisa dihidupkan kembali"],
-        en: ["Modes: Freeze Tag and Exploding Presents, in the mode browser and at random in special rounds", "Maps: Arctic Town and Frozen Facade", "Battlepass: week 2 missions and the later tiers are out", "Special rounds: some now need a certain number of players to purchase, such as Imposter, Freeze Tag and Exploding Presents", "Leaderboard: players in the menu now show MENU instead of DEAD", "Fixes: hitboxes on ladders, and being able to revive players on another team"],
+        id: ["Mode: Freeze Tag dan Exploding Presents, di mode browser dan secara acak di special round", "Map: Arctic Town dan Frozen Facade", "Battlepass: misi minggu ke-2 dan tier lanjutannya sudah terbuka", "Special round: sebagian sekarang butuh jumlah pemain tertentu untuk dibeli, seperti Imposter, Freeze Tag, dan Exploding Presents", "Leaderboard: pemain di menu sekarang tertulis MENU, bukan DEAD", "Perbaikan: hitbox di tangga, dan pemain beda tim tidak bisa lagi dihidupkan kembali"],
+        en: ["Modes: Freeze Tag and Exploding Presents, in the mode browser and at random in special rounds", "Maps: Arctic Town and Frozen Facade", "Battlepass: week 2 missions and the later tiers are out", "Special rounds: some now need a certain number of players to purchase, such as Imposter, Freeze Tag and Exploding Presents", "Leaderboard: players in the menu now show MENU instead of DEAD", "Fixes: hitboxes on ladders, and players on another team can no longer be revived"],
       } },
     { waktu: "2026-12-23T03:46:00Z", kode: [],
       id: ["Batas tiket harian naik", "Tiket bisa dikumpulkan sampai 1.500 per hari, dari sebelumnya 1.000. Tiap power-up juga memberi 1 tiket."],
