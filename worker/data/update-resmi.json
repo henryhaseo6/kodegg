@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T23:06:47.611Z",
+ "updatedAt": "2026-12-25T00:11:46.981Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4885,6 +4885,31 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1585810063870656644",
+    "waktu": "2026-12-25T00:02:18.327Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585809880051089459",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Christmas tree di Camp",
+     "en": "The Christmas tree at Camp"
+    },
+    "isi": {
+     "id": "Selama 24 jam pertama, setiap zombie yang dikalahkan pemain mana pun mengisi Christmas tree besar di Camp. Pohonnya turun pada 1 Januari 2027 pukul 00:00 UTC.",
+     "en": "For its first 24 hours, every zombie anyone defeats fills the big Christmas tree at Camp. The tree comes down on 1 January 2027 at 00:00 UTC."
+    },
+    "rincian": {
+     "id": [
+      "Hadiah: kunjungi Camp selama pohon berdiri dan kamu mendapat semua 20 gift, yaitu crate, egg, boost, dan 7 Christmas-only look",
+      "Kostum: bisa berdandan jadi snowman atau reindeer dari kepala sampai kaki"
+     ],
+     "en": [
+      "Gifts: visit Camp while the tree is up and all 20 gifts are yours: crates, eggs, boosts and 7 Christmas-only looks",
+      "Costumes: dress up as a snowman or a reindeer, from head to toe"
+     ]
+    }
+   },
+   {
     "id": "1585583422703800422",
     "waktu": "2026-12-24T09:01:53.016Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585583281473196114",
@@ -8714,7 +8739,8 @@
   "1585794412649902801": "fe8558431e4b",
   "1585794310468279004": "bd46a79bb693",
   "1585794320886996319": "660598092b85",
-  "1585787653301814926": "d67b392e727f"
+  "1585787653301814926": "d67b392e727f",
+  "1585810063870656644": "976bdfe79f78"
  },
  "ditahan": []
 }
