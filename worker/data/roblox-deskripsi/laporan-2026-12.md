@@ -5217,3 +5217,25 @@ Versi 2026-12-25 00:33 UTC · berubah +1/−22 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem dalam deskripsi.
 
+## 2026-12-25 02:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 6 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CHRISTMAS26** · Fabled Legacy — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Fabled Legacy · 196 pemain · [deskripsi](https://www.roblox.com/games/11872917490/)
+Versi 2026-12-25 02:01 UTC · berubah +3/−2 baris
+  + `🌟 Current Version - 15.4.2`
+  + `• 3x Experience Boost & 2x Luck Boost for Christmas! 🎁`
+  + `💎 Current Codes: 145KLIKES, SLEEPY, DREAMS, NIGHTMARES, MINDLESS, CHRISTMAS26 - Next Code at 150,000 Likes`
+  − `🌟 Current Version - 15.4.0`
+  − `💎 Current Codes: 145KLIKES, SLEEPY, DREAMS, NIGHTMARES, MINDLESS - Next Code at 150,000 Likes`
+Kode:
+- **145KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **SLEEPY** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **DREAMS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NIGHTMARES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MINDLESS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **CHRISTMAS26** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Enam kode diambil dari daftar 'Current Codes'. Tidak ada hadiah yang disebut per kode, sehingga hadiah dikosongkan. 'Next Code at 150,000 Likes' adalah target like, bukan kode.
+

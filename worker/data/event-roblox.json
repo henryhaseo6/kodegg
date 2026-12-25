@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:06:50.267Z",
+ "updatedAt": "2026-12-25T02:06:55.897Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -682,7 +682,7 @@
    {
     "id": "159255793521263264",
     "judul": "Roof Unlocks + Ruby Drop!",
-    "mulai": "2026-12-25T03:00:16.314Z",
+    "mulai": "2026-12-25T04:00:16.314Z",
     "akhir": "2027-01-01T05:00:16.314Z"
    }
   ],
@@ -770,6 +770,14 @@
     "judul": "UPDATE 7 + ADMIN ABUSE",
     "mulai": "2026-12-26T18:00:00.000Z",
     "akhir": "2027-01-02T18:00:00.000Z"
+   }
+  ],
+  "bloxstrike": [
+   {
+    "id": "5062522838477570611",
+    "judul": "RANKED UPDATE!",
+    "mulai": "2027-01-02T20:00:23.197Z",
+    "akhir": "2027-01-16T20:00:23.197Z"
    }
   ],
   "blue-lock-farm": [
@@ -866,14 +874,6 @@
     "judul": "CHRISTMAS ADMIN ABUSE",
     "mulai": "2026-12-26T18:00:00.072Z",
     "akhir": "2026-12-26T18:30:00.072Z"
-   }
-  ],
-  "build-a-mosque": [
-   {
-    "id": "7801073637185946265",
-    "judul": "Golden Rebirth",
-    "mulai": "2026-12-25T02:00:35.160Z",
-    "akhir": "2026-12-31T14:00:35.160Z"
    }
   ],
   "build-a-pet-factory": [
@@ -2410,6 +2410,18 @@
     "judul": "CHRISTMAS GIFTS OPEN",
     "mulai": "2026-12-25T05:00:20.617Z",
     "akhir": "2027-01-11T04:55:20.617Z"
+   },
+   {
+    "id": "2465812271861990157",
+    "judul": "HOOFER CLAUS RETURNS",
+    "mulai": "2026-12-25T17:00:32.477Z",
+    "akhir": "2026-12-25T17:15:32.477Z"
+   },
+   {
+    "id": "4411162251967464203",
+    "judul": "HOOFER CLAUS RETURNS",
+    "mulai": "2026-12-26T17:00:32.477Z",
+    "akhir": "2026-12-26T17:15:32.477Z"
    }
   ],
   "off-roading-epic": [
@@ -2608,6 +2620,14 @@
     "akhir": "2027-01-02T19:00:24.887Z"
    }
   ],
+  "project-mirror-labyrinth": [
+   {
+    "id": "7589676714823910057",
+    "judul": "Miracle at District 20",
+    "mulai": "2026-12-29T23:00:59.007Z",
+    "akhir": "2027-01-12T23:00:59.007Z"
+   }
+  ],
   "pull-a-lucky-fish": [
    {
     "id": "567804574335894115",
@@ -2794,6 +2814,14 @@
     "judul": "Next Update",
     "mulai": "2026-12-26T16:00:02.000Z",
     "akhir": "2027-01-09T16:00:00.000Z"
+   }
+  ],
+  "roblox-cat-battles": [
+   {
+    "id": "2565547896309154387",
+    "judul": "Winterfest Part 2",
+    "mulai": "2026-12-26T16:00:04.416Z",
+    "akhir": "2026-12-30T20:00:04.416Z"
    }
   ],
   "roblox-go-fishing": [
@@ -3172,7 +3200,7 @@
    {
     "id": "2333949522580996792",
     "judul": "STEEL BLOCK RUN",
-    "mulai": "2026-12-25T02:05:40.517Z",
+    "mulai": "2026-12-25T02:35:40.517Z",
     "akhir": "2027-01-01T01:05:40.517Z"
    }
   ],

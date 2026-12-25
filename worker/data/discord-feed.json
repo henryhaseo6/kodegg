@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:01:31.650Z",
+ "updatedAt": "2026-12-25T02:01:20.543Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,12 +22,12 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585569841538932872",
-  "1582830229150499087": "1585789754350379023",
+  "1582830229150499087": "1585830148438098071",
   "1583047144301006979": "1585625650167943259",
-  "1583056298260439101": "1585136953974587433",
+  "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585583139722629142",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1585643469064634481",
+  "1583708059933614231": "1585838853615517766",
   "1583710403215630387": "1585656579523477576",
   "1583839939781599292": "1585815569746104365",
   "1584088213268594859": "1585820773468217499",
@@ -36,75 +36,10 @@
   "1584487925129805874": "1585813190015455273",
   "1584636479571886150": "1585761338402148485",
   "1584951581517021235": "1585633607408680971",
-  "1585613661584494734": "1585708560719810591",
+  "1585613661584494734": "1585832962186805248",
   "1585708586577952921": "1585733052099723357"
  },
  "pesan": [
-  {
-   "id": "1583120188281462885",
-   "waktu": "2026-12-17T13:54:25.837000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1048811945815445514/1582994508478681222",
-   "channelAsal": "Wuthering Waves Official #fr-twitter",
-   "kode": [],
-   "bahasa": "fr",
-   "kandidat": [],
-   "cuplikan": "Bonjour Nomades! **WW_FR_Official** vient de publier un nouveau Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_FR_Official/status/2133396777403662514> « L'Anthropocène Postlamental : Étoiles Liées » Vitrine de Résonateurs | Anna « Les fleurs éclosent et se fane"
-  },
-  {
-   "id": "1583120203103998117",
-   "waktu": "2026-12-17T13:54:29.371000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1523720406882844672/1582726040420221091",
-   "channelAsal": "Wuthering Waves Official #pt-twitter",
-   "kode": [],
-   "bahasa": "pt",
-   "kandidat": [],
-   "cuplikan": "Olá Rovers! **WW_BR_Official_** acabou de publicar um novo Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_BR_Official_/status/2133155195706364327> Banquetes do Desejo Deixe-se levar por intermináveis banquetes carmesins de pura ganância. Wuthering Waves: Embers"
-  },
-  {
-   "id": "1583120211513712650",
-   "waktu": "2026-12-17T13:54:31.376000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1447549667188674621/1583062339320815617",
-   "channelAsal": "Wuthering Waves Official #th-twitter",
-   "kode": [],
-   "bahasa": "th",
-   "kandidat": [],
-   "cuplikan": "สวัสดี Rover! **WW_TH_Official** โพสต์ทวีตใหม่แล้ว! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_TH_Official/status/2133502603946598597> พรีวิวพื้นที่ใหม่ 2 | \"แกนมายาข่ายสวรรค์\" จะเปิดเร็วๆ นี้! มาดูภารกิจและมอนสเตอร์ในพื้นที่ใหม่กันเถอะ! ✦ดูรายละเอียดเพิ่มเติม▼ ht"
-  },
-  {
-   "id": "1583120223769465057",
-   "waktu": "2026-12-17T13:54:34.298000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1523720406882844672/1583098498708938763",
-   "channelAsal": "Wuthering Waves Official #pt-twitter",
-   "kode": [],
-   "bahasa": "pt",
-   "kandidat": [],
-   "cuplikan": "Olá Rovers! **WW_BR_Official_** acabou de publicar um novo Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_BR_Official_/status/2133517563883642946> Senhora de Éden Aumente a aposta para que seu sonho de vaidade e ilusão não se dissipe. Wuthering Waves: Embers of"
-  },
-  {
-   "id": "1583120253796487472",
-   "waktu": "2026-12-17T13:54:41.457000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/1048811945815445514/1582994506960076831",
-   "channelAsal": "Wuthering Waves Official #fr-twitter",
-   "kode": [],
-   "bahasa": "fr",
-   "kandidat": [],
-   "cuplikan": "Bonjour Nomades! **WW_FR_Official** vient de publier un nouveau Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_FR_Official/status/2133381677489561616> La Nouvelle Fédération vous appelle Ⅴ « Il est temps d'y aller. » Wuthering Waves : Embers of the Everbright —"
-  },
   {
    "id": "1583120281755721953",
    "waktu": "2026-12-17T13:54:48.123000+00:00",
@@ -13252,7 +13187,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# Update 31 🫟 **Venom Rework** 🫟 - Venom has been reworked, with new M1s and skills. - Venom has two transformations. The three-headed Hydra Form is granted by default, and the fast new Crawler Form can be unlocked with new Fruit Shards in the Hidden Abilities menu. 🐉 **Dragon",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585705986524713084",
@@ -14742,6 +14678,70 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Merry Christmas! <:yaay:1499612859095580773>"
+  },
+  {
+   "id": "1585830148438098071",
+   "waktu": "2026-12-25T01:22:50.687000+00:00",
+   "game": "dresstoimpress",
+   "platform": "roblox",
+   "server": "Dress To Impress ❄️",
+   "url": "https://discord.com/channels/1151211652256112650/1320073645648777357/1585772997971542148",
+   "channelAsal": "Dress To Impress ❄ #📣・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## Happy Holidays! <a:z01_snowfall:1579054164682608680> @· announcements ping · There's an in-game sale for those that want to do some last minute shopping <a:000039_ashoe:1471935862123004008> ~ Ends <t:1798743600>!"
+  },
+  {
+   "id": "1585832962186805248",
+   "waktu": "2026-12-25T01:34:01.537000+00:00",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586709988978851841/1585686971240685702",
+   "channelAsal": "Blox Fruits #game-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# Update 31 🫟 **Venom Rework** 🫟 - Venom has been reworked, with new M1s and skills. - Venom has two transformations. The three-headed Hydra Form is granted by default, and the fast new Crawler Form can be unlocked with new Fruit Shards in the Hidden Abilities menu. 🐉 **Dragon"
+  },
+  {
+   "id": "1585837882508054639",
+   "waktu": "2026-12-25T01:53:34.633000+00:00",
+   "game": "ba",
+   "platform": "mobile",
+   "server": "Blue Archive Official(GL)",
+   "url": "https://discord.com/channels/890474004094263357/909652005612560425/1585827359536193536",
+   "channelAsal": "Blue Archive Official(GL) #game-news",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1583056298260439101",
+   "kandidat": [],
+   "cuplikan": "@Schale news Sensei, it's the exciting Christmas season! 🎄 We hope your day is as bright and sparkling as Christmas itself, and filled with warm laughter! [1] Log in to Blue Archive during the event period to receive 300 Pyroxenes as a gift, so be sure to check your mailbox! [2]",
+   "gambarSejak": "2026-12-25T02:01:20.513Z",
+   "ai": true
+  },
+  {
+   "id": "1585837891274145852",
+   "waktu": "2026-12-25T01:53:36.723000+00:00",
+   "game": "ba",
+   "platform": "mobile",
+   "server": "Blue Archive Official(GL)",
+   "url": "https://discord.com/channels/890474004094263357/909652005612560425/1585827408139915365",
+   "channelAsal": "Blue Archive Official(GL) #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": ""
+  },
+  {
+   "id": "1585838853615517766",
+   "waktu": "2026-12-25T01:57:26.163000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1585834515295764490",
+   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "💂 Gacha: The Nutcracker Set is back! 💂 Event Time: 25/12/2026 00:00 - 30/12/2026 04:59 (server time) Classics never go out of style. #nutcracker #gacha #costume 📌Notes: 1. The event is not applied to all servers. 2. Please check more details on the event page in game."
   }
  ]
 }

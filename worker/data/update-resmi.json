@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:31:37.222Z",
+ "updatedAt": "2026-12-25T02:06:55.893Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1191,20 +1191,6 @@
   ],
   "bloxfruits": [
    {
-    "id": "1585687131538329713",
-    "waktu": "2026-12-24T15:53:54.583Z",
-    "url": "https://discord.com/channels/586704051148816385/586709988978851841/1585686971240685702",
-    "jenis": "update",
-    "judul": {
-     "id": "Update 31: Venom Rework, Dragon North Form, dan Relics",
-     "en": "Update 31: Venom Rework, Dragon North Form and Relics"
-    },
-    "isi": {
-     "id": "Flame, Ice, Dark, dan Light di-rework dengan VFX dan upgrade baru. Sea exploration diperbarui, ada Lairs dengan tantangan PvE berwaktu, subclass Chef, serta Fruit Shards untuk membuka form dan ability baru.",
-     "en": "Flame, Ice, Dark and Light are reworked with new VFX and upgrades. Sea exploration is updated, with Lairs offering timed PvE challenges, a Chef subclass and Fruit Shards that unlock new forms and abilities."
-    }
-   },
-   {
     "id": "1585666591184392294",
     "waktu": "2026-12-24T14:31:37.490Z",
     "url": "https://discord.com/channels/586704051148816385/586706702649524234/1585666263571759176",
@@ -1318,6 +1304,20 @@
    }
   ],
   "build-a-mosque": [
+   {
+    "id": "1585839646326723135",
+    "waktu": "2026-12-25T02:00:35.160Z",
+    "url": "https://www.roblox.com/events/7801073637185946265",
+    "jenis": "update",
+    "judul": {
+     "id": "Golden Rebirth dan rebirth tambahan di Build A Mosque",
+     "en": "Golden Rebirth and more rebirths in Build A Mosque"
+    },
+    "isi": {
+     "id": "Progresi Golden Rebirth kini hadir sebagai rebirth milestone baru. Ada juga progresi rebirth tambahan untuk melanjutkan perkembanganmu.",
+     "en": "Golden Rebirth progression arrives as a new rebirth milestone. There is also more rebirth progression to keep your progress going."
+    }
+   },
    {
     "id": "1585122441012300177",
     "waktu": "2026-12-23T02:30:40.088Z",
@@ -4825,6 +4825,20 @@
   ],
   "off-roading-epic": [
    {
+    "id": "1585811993100284945",
+    "waktu": "2026-12-25T00:10:42.117Z",
+    "url": "https://www.roblox.com/events/7052190548322550428",
+    "jenis": "update",
+    "judul": {
+     "id": "Salju di longcreek dan opsi ban whitewall baru",
+     "en": "Snow in longcreek and new whitewall tire options"
+    },
+    "isi": {
+     "id": "Tersedia opsi ban thin whitewall dan whitewall redline baru untuk 220 kendaraan. Kustomisasi warna kendaraan juga ditingkatkan, disertai perbaikan bug.",
+     "en": "New thin whitewall and whitewall redline tire options are available for 220 vehicles. Vehicle color customization has also been improved, along with bug fixes."
+    }
+   },
+   {
     "id": "1583574700750072848",
     "waktu": "2026-12-18T20:00:30.054Z",
     "url": "https://www.roblox.com/events/5546741248974520970",
@@ -6912,6 +6926,21 @@
   ],
   "tlon": [
    {
+    "id": "1585838853615517766",
+    "waktu": "2026-12-25T01:40:11.827Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1585834515295764490",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "judul": {
+     "id": "Gacha: The Nutcracker Set",
+     "en": "Gacha: The Nutcracker Set"
+    },
+    "isi": {
+     "id": "Gacha The Nutcracker Set kembali dari 25 Desember 2026 pukul 00:00 sampai 30 Desember 2026 pukul 04:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "Gacha: The Nutcracker Set is back from 25 December 2026 at 00:00 until 30 December 2026 at 04:59 (server time). The event does not apply to all servers."
+    }
+   },
+   {
     "id": "1584970017957478603",
     "waktu": "2026-12-22T16:00:09.082Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1584963766272004155",
@@ -7874,7 +7903,6 @@
   "1583514208904562194": "98eddcef311e",
   "1583559714183667174": "28c5777e8ed2",
   "1583574577807447827": "34dfe3979c52",
-  "1582569932729190861": "f47e1b3d76e9",
   "1583521924179750888": "f8a8041c6103",
   "1583272768526275405": "5419598da7ec",
   "1583604773684144877": "0c6f63ea1316",
@@ -8004,7 +8032,6 @@
   "1583952133240181003": "c20cfefe8e51",
   "1583946392064762164": "8735851c69ea",
   "1583635165988383476": "edf280010002",
-  "1582565592304177259": "3f82bd722118",
   "1583514353666526441": "48e8ddbc7062",
   "1583612348617245163": "6fec22641815",
   "1583605011815480536": "f851a5dcb07b",
@@ -8875,7 +8902,12 @@
   "1585813190015455273": "b80def338ce2",
   "1585815568869494809": "e4d15ccce77f",
   "1585816901261795615": "4de4f034ee44",
-  "1585830148438098071": "952d2bc74df2"
+  "1585830148438098071": "952d2bc74df2",
+  "1585837882508054639": "f27f226e444c",
+  "1585798552809077543": "7202245c5470",
+  "1585811993100284945": "7c31ae92e3b6",
+  "1585839646326723135": "f573d64672ee",
+  "1585838853615517766": "69b16d9f477a"
  },
  "ditahan": []
 }
