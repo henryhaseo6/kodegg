@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:01:18.319Z",
+ "updatedAt": "2026-12-25T19:12:34.947Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,181 +32,16 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
-  "1584114733475438642": "1586091910597054619",
+  "1584114733475438642": "1586098097451303043",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
-  "1584636479571886150": "1586012887229407253",
+  "1584636479571886150": "1586096681915514894",
   "1584951581517021235": "1585998346819076188",
   "1585613661584494734": "1586019471787823148",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584115812271263887",
-   "waktu": "2026-12-18T02:19:00.612Z",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global",
-   "url": "https://discord.com/channels/961211379472293908/961502735050629120/1583307567868940339",
-   "channelAsal": "The Legend of Neverland Global #update-patch-note",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "**[Weekly Patch Note 22/12]** - Fixed the issue where Flower Fairy Peony's Lv. 5 skill incorrectly displayed as locked after reaching 13 Stars (the skill was actually unlocked and functioned normally). - Fixed some minor bugs and localization issues.",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1584115915480367167",
-   "waktu": "2026-12-18T09:20:02.821Z",
-   "game": "native-southerner",
-   "platform": "roblox",
-   "server": "คนใต้เนทีฟ",
-   "url": "https://discord.com/channels/1570993525959565333/1576843229330935899/1583413525252939827",
-   "channelAsal": null,
-   "kode": [
-    {
-     "code": "HIWCODE",
-     "reward": null,
-     "endsAt": "2026-12-25T09:15:00.000Z"
-    }
-   ],
-   "kuota": 2,
-   "kuotaJumlah": 50000,
-   "bahasa": "th",
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🍜 หิวโค้ดกันนักใช่มั้ย! เดฟจัดให้แล้ว ขอบคุณทุกคนที่เล่น คนใต้เนทีฟ 🫶 รับโค้ดไปเลย เฉพาะ 50,000 คนแรก ใครไวได้ก่อน ``` HIWCODE ``` 🎣 ตั๋วตกปลาออโต้ 2 ชม. 4 ใบ 🌴 บัตรบก ×2 นาน 1 ชม. 🌊 บัตรทะเล ×2 นาน 1 ชม. 🔓 บัตรประกันตัว 10 ใบ ⏰ ตั๋วออโต้กับบัตร ×2 นับเวลาต่อแม้ออกจากเกม ใช",
-   "ai": true
-  },
-  {
-   "id": "1584116008631926805",
-   "waktu": "2026-12-16T17:28:40.212Z",
-   "game": "project-delta",
-   "platform": "roblox",
-   "server": "Vikings Community",
-   "url": "https://discord.com/channels/445330765891371040/565265744133226504/1582811715572203702",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "### Santa Claus is coming to Project Delta! From today until Christmas, a few lucky players who run into me in-game may get free gifts!",
-   "ai": true
-  },
-  {
-   "id": "1584116068400496692",
-   "waktu": "2026-12-06T18:43:14.261Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1577330197944991804/1579206602437697757",
-   "channelAsal": "Throw An Egg Into Space #codes",
-   "kode": [
-    {
-     "code": "70KLIKES",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "## OTHER ACTIVE CODES ・METEOR ・70KLIKES",
-   "ai": true
-  },
-  {
-   "id": "1584116145521295473",
-   "waktu": "2026-12-18T16:00:32.679Z",
-   "game": "restaurant-tycoon-2",
-   "platform": "roblox",
-   "server": "Ultraw Games",
-   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1583514313782464574",
-   "channelAsal": null,
-   "kode": [
-    {
-     "code": "presents2026",
-     "reward": "250 Snowflakes",
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "presents2026",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "<@&1577477286125379624> **Restaurant Tycoon 2 Update - Christmas Drop!** 🎄 🔥 **FEATURES** - ❄️ **New Winter Shop items are here!** Spend your snowflakes on 11 new Christmas decorations - 🦌 A Rocking Reindeer, a Toy Train Set and an Iced Gingerbread Pillar - 🎄 Four tree orname",
-   "ai": true
-  },
-  {
-   "id": "1584116247854055445",
-   "waktu": "2026-12-19T16:02:36.333Z",
-   "game": "anime-pixel-legends",
-   "platform": "roblox",
-   "server": "Anime Pixel Legends",
-   "url": "https://discord.com/channels/1571332677007704127/1571333509480587365/1583877220290797752",
-   "channelAsal": "Anime Pixel Legends #codes",
-   "kode": [
-    {
-     "code": "PIXELMAS",
-     "reward": "50K gems + 15,000 ORE + 500 crest tokens",
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "PIXELMAS - 50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25",
-   "ai": true
-  },
-  {
-   "id": "1584116574967570493",
-   "waktu": "2026-12-15T10:09:41.844Z",
-   "game": null,
-   "platform": "roblox",
-   "server": "Ultraw Games",
-   "url": "https://discord.com/channels/285276870159630338/285280162294005760/1582338856584347699",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "sebab": "server Ultraw Games menaungi beberapa game dan pesan ini tak menyebut yang mana",
-   "kandidat": [],
-   "cuplikan": "Thanks all for participating 🙂 Winners - please refer to ⁠https://discord.com/channels/285276870159630338/334046532359815178/1577639100549435442 for your prizes! You will be contacted to receive them. See you all next time, no idea what the theme will be!!",
-   "ai": true
-  },
-  {
-   "id": "1584116654923718728",
-   "waktu": "2026-12-11T16:00:30.701Z",
-   "game": "restaurant-tycoon-2",
-   "platform": "roblox",
-   "server": "Ultraw Games",
-   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1580977590427058178",
-   "channelAsal": null,
-   "kode": [
-    {
-     "code": "snowball2027",
-     "reward": "250 Snowflakes",
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "snowball2027",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "<@&1577477286125379624> **Restaurant Tycoon 2 Update - Santa's Sleigh!** 🛷 🔥 **FEATURES** - 🎅 **Santa's sleigh is flying over town!** Santa and his reindeer fly over the map dropping presents, and a Santa pin shows you where he is - 🎁 Click or tap presents to pick them up, ca",
-   "ai": true
-  },
   {
    "id": "1584117087704584193",
    "waktu": "2026-12-20T07:53:23.486Z",
@@ -14574,7 +14409,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://youtu.be/uEdoKZ3xJbY Woven Dawn | Hero Bonds Spotlight: Time to Shine, Wonders! | Mobile... Starlight lights the stage, and laughter sparks imagination. Step into the spotlight, where every act of courage is met with applause and joy. Raise the curtain on Whimsical Wonder",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586010037472731221",
@@ -15473,6 +15309,139 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# NEW CODES - UPDATE_101 = 5 Lucky Style Spins - MERRY_CHRISTMAS = 5 Lucky Style Spins - LEAD_FEET_IS_BACK = 5 Lucky Ability Spins - SPINS_TEST_CODE = 5 Normal Style Spins ## Temporary code - ABILITY_SPINS_2026 = 4 Ability Spins (Expires in <t:1798225457:R>) - ABILITY_LUCK_2026 =",
+   "ai": true
+  },
+  {
+   "id": "1586096681915514894",
+   "waktu": "2026-12-25T19:01:57.220000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586005661253378161",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Starlight lights the stage, and laughter sparks imagination. Step into the spotlight, where every act of courage is met with applause and joy. Raise the curtain on Whimsical Wonders and join the heroes for a magical show full of surprises! https://youtu.be/uEdoKZ3xJbY <:b9:853296"
+  },
+  {
+   "id": "1586096799884771444",
+   "waktu": "2026-12-25T19:01:19.071Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1586096521907146803",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Season 1 Ranked is out <@&1579718541110935583>",
+   "ai": true
+  },
+  {
+   "id": "1586096831174148146",
+   "waktu": "2026-12-25T19:01:29.189Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1586096564345118820",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "",
+   "gambarSejak": "2026-12-25T19:12:34.913Z"
+  },
+  {
+   "id": "1586096872756347013",
+   "waktu": "2026-12-25T19:01:29.691Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1586096566450786325",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Go crazy",
+   "ai": true
+  },
+  {
+   "id": "1586096971624485026",
+   "waktu": "2026-12-25T19:02:49.620Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586096901697179801",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "restarting servers now",
+   "ai": true
+  },
+  {
+   "id": "1586097001194459192",
+   "waktu": "2026-12-25T19:02:51.972Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586096911562313852",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "hopefully 0 bugs",
+   "ai": true
+  },
+  {
+   "id": "1586097031615877201",
+   "waktu": "2026-12-25T19:02:53.716Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586096918876921898",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "lets gooo",
+   "ai": true
+  },
+  {
+   "id": "1586098097451303043",
+   "waktu": "2026-12-25T19:07:18.336Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578183676036915230/1586098028773900389",
+   "channelAsal": "Ability Craft #codes",
+   "kode": [
+    {
+     "code": "Christmas",
+     "reward": "4 MYTHIC Hype Packs",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "Christmas",
+     "status": "baru"
+    },
+    {
+     "kode": "MYTHIC",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "Merry Christmas everyone!! 🎄 , use code `Christmas` for 4 **MYTHIC** Hype Packs!! -# redeem hype packs in the Shop ||<@&1579718606944735334>||",
    "ai": true
   }
  ]
