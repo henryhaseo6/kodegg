@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:21:49.379Z",
+ "updatedAt": "2026-12-25T19:41:57.453Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1074,6 +1074,20 @@
    }
   ],
   "ascendia-online": [
+   {
+    "id": "1586105407783567434",
+    "waktu": "2026-12-25T19:35:35.342Z",
+    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586105146532692009",
+    "jenis": "update",
+    "judul": {
+     "id": "Akses Floor level 15+ dan Hide Shadows",
+     "en": "Level 15+ Floor access and Hide Shadows"
+    },
+    "isi": {
+     "id": "Setelah restart, pemain level 15 ke atas bisa masuk ke floor, dan setting baru untuk menyembunyikan shadow sudah ditambahkan.",
+     "en": "After the restart, players level 15 and above can join the floor, and a new setting to hide shadows has been added."
+    }
+   },
    {
     "id": "1585923044432551997",
     "waktu": "2026-12-25T07:31:46.018Z",
@@ -10881,7 +10895,11 @@
   "1584359099846369320": "19b1e2b056b8",
   "1586100864186060831": "e9b297e19111",
   "1586100834754891969": "d60fe2a8adb2",
-  "1586101054049620069": "26bcd22a4b70"
+  "1586101054049620069": "26bcd22a4b70",
+  "1586104886812999781": "9c56e3019d6b",
+  "1586105407783567434": "d04f865328a8",
+  "1586105001351057419": "1241236f7e4a",
+  "1586105710327103630": "55b712185a57"
  },
  "ditahan": []
 }
