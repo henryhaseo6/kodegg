@@ -1,5 +1,6 @@
 // Catatan KodeGG untuk Pixel Zombie Arena (Roblox, OMG - One More Games). Bahan: patch notes v7.8.5 (22 Des 2026) dan 70 pengumuman di #announcements Discord
 // resminya (26 Nov sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
+// ditambah pengumuman Discord 24 dan 25 Des 2026 (v7.8.6, pohon Natal, dan Clan Boss Nyx),
 // beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
 //
 // Angka yang berubah di update berikutnya memakai yang terbaru: Saved Runs (v7.1 lalu 15 Des), Dragon Slayer +50% (v6.7),
@@ -20,7 +21,7 @@ export default {
       "Clan rules and rewards, the Clan Boss, all three raids, Weapon Reforge, the Gift Tower, crate guarantees and wave 100+.",
     ),
   },
-  diperbarui: "2026-12-23T02:59:00Z",
+  diperbarui: "2026-12-25T02:31:00Z",
   ringkas: t(
     "Pixel Zombie Arena adalah game bertahan dari gelombang zombie di Roblox, dibuat OMG - One More Games. Kamu bisa main sendiri atau berempat, memilih class, lalu menahan zombie di tiga map: Rooftops, Cargo Ship, dan Subway. Gamenya dibuat 29 September 2026 dan sudah dikunjungi 26 juta kali.",
     "Pixel Zombie Arena is a zombie wave defense game on Roblox by OMG - One More Games. Play solo or in a squad of four, pick a class, then hold the line on three maps: Rooftops, Cargo Ship and Subway. The game was created on 29 September 2026 and has passed 26 million visits.",
@@ -33,6 +34,11 @@ export default {
     },
     {
       sampai: "2027-01-01T00:00:00Z",
+      id: ["20 kado pohon Natal, sampai 1 Januari pukul 07.00 WIB", "Kunjungi camp selama pohonnya masih berdiri untuk mendapat semuanya: crate, egg, boost, dan 7 tampilan khusus Natal."],
+      en: ["20 Christmas tree gifts, until 1 January at 00:00 UTC", "Visit camp while the tree is still up to get them all: crates, eggs, boosts and 7 Christmas-only looks."],
+    },
+    {
+      sampai: "2027-01-01T00:00:00Z",
       id: ["Enam kode dan Season 3 habis 1 Januari, 07.00 WIB", "Gift Tower dan event Natal berakhir di waktu yang sama. Tukarkan kodenya dan buka crate-mu sebelum itu."],
       en: ["Six codes and Season 3 end on 1 January, 00:00 UTC", "The Gift Tower and the Christmas event end at the same time. Redeem your codes and open your crates before then."],
     },
@@ -40,7 +46,7 @@ export default {
   ejaan: [
     { kode: "PHARAOH", id: "huruf A dulu baru O: PHARAOH, bukan PHAROAH", en: "the A comes before the O: PHARAOH, not PHAROAH" },
     { kode: "COZYSHELTER", id: "COZY dengan huruf Z", en: "COZY is spelled with a Z" },
-    { kode: "CINDERDRAGON", id: "nama Clan Boss-nya, Cinder Dragon, disambung", en: "the name of the Clan Boss, Cinder Dragon, without a space" },
+    { kode: "CINDERDRAGON", id: "nama Clan Boss pertama, Cinder Dragon, disambung", en: "the name of the first Clan Boss, Cinder Dragon, without a space" },
   ],
   ditolak: t(
     "Kotak kodenya ada di Settings, paling bawah, dan hanya bisa dibuka saat kamu di camp. Kalau tertulis kodenya tidak ada, keluar lalu masuk lagi supaya kamu pindah ke server baru. Tiap kode cuma bisa dipakai sekali per akun.",
@@ -70,9 +76,10 @@ export default {
       ],
     },
     {
-      judul: t("Clan Boss: Cinder Dragon", "Clan Boss: Cinder Dragon"),
-      ket: t("Satu naga untuk seluruh clan sepanjang minggu. Direset tiap Jumat pukul 07.00 WIB.", "One dragon shared by the whole clan all week. It resets every Friday at 00:00 UTC."),
+      judul: t("Clan Boss dan Clan Shop", "The Clan Boss and the Clan Shop"),
+      ket: t("Satu boss untuk seluruh clan sepanjang minggu. Direset tiap Jumat pukul 07.00 WIB, dan sejak 25 Desember 2026 bossnya berganti tiap minggu.", "One boss shared by the whole clan all week. It resets every Friday at 00:00 UTC, and since 25 December 2026 the boss changes every week."),
       baris: [
+        { nama: "Nyx, the Void Witch", id: "Boss untuk minggu yang dimulai 25 Desember 2026. Nyx punya 3 form, dan damage clan-mu memunculkan form berikutnya. Boss pertama, sejak 11 Desember, adalah Cinder Dragon.", en: "The boss for the week starting 25 December 2026. Nyx has 3 forms, and your clan's damage brings out the next one. The first boss, from 11 December, was the Cinder Dragon." },
         { nama: t("Tiap run", "Each run"), id: "2 menit, dengan 6 anggota clan paling banyak.", en: "2 minutes, with up to 6 clan members." },
         { nama: t("Jatah harian", "Daily runs"), id: "3 run gratis, ditambah 3 lagi seharga 50 Clan Tokens per run. Latihan selalu gratis dan tidak dihitung.", en: "3 free runs, plus 3 more for 50 Clan Tokens each. Practice is always free and does not count." },
         { nama: t("Batas damage", "Damage limit"), id: "Satu run menghitung sampai 200M damage, naik dari 100M di v7.8.5.", en: "One run counts up to 200M damage, up from 100M since v7.8.5." },
@@ -80,7 +87,10 @@ export default {
         { nama: t("Boss kalah saat kamu bertarung", "Boss beaten during your run"), id: "Kalau clan-mu mengalahkan boss mingguan di tengah run-mu, jatah run itu dikembalikan.", en: "If your clan defeats the weekly boss during your run, you get that try back." },
         { nama: "Boss Rewards", id: "Sampai 9 hadiah dari total damage clan. Kamu harus ikut minimal 1 run minggu itu untuk mengambilnya.", en: "Up to 9 rewards from your clan's total damage. You must do at least 1 run that week to claim them." },
         { nama: "Dragon Slayer", id: "Class dari Clan Shop ini memberi 50% damage lebih besar ke naga. Kamu tidak bisa terluka saat Dragon Thrust dan 1 detik setelah mendarat dari Dragonfall.", en: "This class from the Clan Shop deals 50% more damage to dragons. You can't be hurt during Dragon Thrust, or for 1 second after landing from Dragonfall." },
-        { nama: "Clan Shop", id: "Stoknya ganti tiap 15 menit. Selain Dragon Slayer, ada Dragonbone Bow, Quake Hammer, serta pet Mimic dan Lava Salamander.", en: "New stock every 15 minutes. Besides Dragon Slayer it has the Dragonbone Bow, the Quake Hammer, and the Mimic and Lava Salamander pets." },
+        { nama: "Voidweaver", id: "Class Legendary dari Clan Shop, 3.000 Clan Tokens. Memberi 50% damage lebih besar ke Nyx. Void bolt-nya mengejar zombie, dark star menarik mereka, dan ada void beam raksasa.", en: "A Legendary class from the Clan Shop for 3,000 Clan Tokens. It deals 50% more damage to Nyx. Its void bolts chase zombies, a dark star pulls them in, and it has a giant void beam." },
+        { nama: "Clan Shop", id: "Stoknya ganti tiap 15 menit. Tekan Try it untuk mencoba class sebelum membelinya.", en: "New stock every 15 minutes. Press Try it to play a class before you buy it." },
+        { nama: t("Barang sejak 11 Desember", "Items from 11 December"), id: "Class Dragon Slayer, Dragonbone Bow, Quake Hammer, serta pet Mimic dan Lava Salamander.", en: "The Dragon Slayer class, the Dragonbone Bow, the Quake Hammer, and the Mimic and Lava Salamander pets." },
+        { nama: t("Barang baru 25 Desember", "New on 25 December"), id: "Class Voidweaver, Void Staff, Nyx's Grimoire, pet Void Raven dan Void Moth, serta 5 void outfit.", en: "The Voidweaver class, the Void Staff, Nyx's Grimoire, the Void Raven and Void Moth pets, and 5 void outfits." },
       ],
     },
     {
