@@ -1,7 +1,12 @@
 {
- "dicoba": "2026-12-25T12:22:35.746Z",
+ "dicoba": "2026-12-25T13:32:28.683Z",
  "gagal": null,
  "kartu": [
+  {
+   "code": "SANTAHEARD",
+   "status": "active",
+   "terakhir": "2026-12-25T12:36:00.000Z"
+  },
   {
    "code": "KS27TGS",
    "status": "active",
@@ -113,5 +118,5 @@
    "terakhir": "2026-10-12T12:01:00.000Z"
   }
  ],
- "dibaca": "2026-12-25T12:22:35.746Z"
+ "dibaca": "2026-12-25T13:32:28.683Z"
 }

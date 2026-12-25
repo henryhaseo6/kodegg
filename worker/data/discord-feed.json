@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:18:58.077Z",
+ "updatedAt": "2026-12-25T13:32:17.600Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,51 +32,16 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585966104671690753",
-  "1584114733475438642": "1586010037472731221",
+  "1584114733475438642": "1586010805181091871",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
-  "1584636479571886150": "1586005045898510367",
+  "1584636479571886150": "1586012887229407253",
   "1584951581517021235": "1585998346819076188",
   "1585613661584494734": "1585929125326098487",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586006601339244568"
  },
  "pesan": [
-  {
-   "id": "1583840040109473834",
-   "waktu": "2026-12-19T13:34:51.887000+00:00",
-   "jenis": "follow",
-   "game": "illegal-soccer",
-   "platform": "roblox",
-   "server": "Repotted #update-log",
-   "kandidat": []
-  },
-  {
-   "id": "1583847899563823249",
-   "waktu": "2026-12-19T14:06:05.727000+00:00",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1583847765945876521",
-   "channelAsal": "Throw An Egg Into Space #「📢」announcements",
-   "kode": [],
-   "gambar": 1,
-   "kanal": "1583710403215630387",
-   "kandidat": [],
-   "cuplikan": "@everyone https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space JOIN ADMIN ABUSE x UPDATE Throw An Egg Into Space Welcome to Throw An Egg Into Space! How to Play: 🥚 Throw your egg as high as you can 🎯 Tap the meter at the top for a PERFECT throw 🐣 Every egg land",
-   "ai": true,
-   "gambarSejak": "2026-12-19T14:33:07.475Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-19T14:44:18.070Z",
-    "gambar": 1,
-    "jejak": [
-     "NOW"
-    ]
-   }
-  },
   {
    "id": "1583860676793864195",
    "waktu": "2026-12-19T14:56:52.056000+00:00",
@@ -11842,7 +11807,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "MLBB × SpongeBob SquarePants collab items are making a LIMITED-TIME RETURN! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1585723705529471009",
@@ -15275,6 +15241,48 @@
    "kandidat": [],
    "cuplikan": "# NEW CODES UPDATE_101 = 5 Lucky Style Spins MERRY_CHRISTMAS = 5 Lucky Style Spins LEAD_FEET_IS_BACK = 5 Lucky Ability Spins SPINS_TEST_CODE = 5 Normal Style Spins",
    "ai": true
+  },
+  {
+   "id": "1586010805181091871",
+   "waktu": "2026-12-25T13:18:46.380Z",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1277590118164598845/1586010317672943696",
+   "channelAsal": "Kingshot #giveaway-n-code",
+   "kode": [
+    {
+     "code": "SANTAHEARD",
+     "reward": null,
+     "endsAt": "2026-12-29T23:59:59.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "SANTAHEARD",
+     "status": "baru"
+    },
+    {
+     "kode": "VIP777Copy",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@here Merry Christmas! 🎁 Gift Code: `SANTAHEARD` 📅 Valid Until: December 29, 23:59 (UTC+0) 🔗 Redeem on Website: https://ks-giftcode.centurygame.com/ 🕹️ Check All available codes: https://kingshotwiki.com/giftcodes/ 🎯 Kingshot Official Store: https://store.centurygames.com/ki",
+   "ai": true
+  },
+  {
+   "id": "1586012887229407253",
+   "waktu": "2026-12-25T13:28:59.010000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585718745324585030",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "MLBB × SpongeBob SquarePants collab items are making a LIMITED-TIME RETURN! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and"
   }
  ]
 }
