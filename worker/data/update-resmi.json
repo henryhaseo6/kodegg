@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:52:05.651Z",
+ "updatedAt": "2026-12-25T03:12:14.130Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1089,7 +1089,7 @@
    {
     "id": "1585311288710660097",
     "waktu": "2026-12-23T14:59:28.583Z",
-    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
+    "url": "https://discord.com/channels/1526292902312022036/1552802378170769550/1585766281955770428",
     "jenis": "update",
     "kode": [
      "Christmas 2026"
@@ -1099,8 +1099,8 @@
      "en": "UPDATE 6: ELBAF"
     },
     "isi": {
-     "id": "Dua pulau baru, Netherwing Pass, Guild Hall, dan level maksimal naik ke 2.500. Aura Pass berakhir 24 jam setelah pengumuman ini.",
-     "en": "Two new islands, the Netherwing Pass, Guild Halls, and the max level rising to 2,500. The Aura Pass ends 24 hours after this announcement."
+     "id": "Dua pulau baru, Netherwing Pass, Guild Hall, dan level maksimal naik ke 2.500. Battle pass baru sudah bisa dicek di dalam game.",
+     "en": "Two new islands, the Netherwing Pass, the Guild Hall and a level cap raised to 2,500. The new battle pass can already be checked in-game."
     },
     "rincian": {
      "id": [
@@ -1116,11 +1116,11 @@
      "en": [
       "Islands: Elbaf, home of Gunko and the boss Leopard Lucci, with drops traded at the Elbaf Merchant for new weapons and accessories",
       "Shura Island: a PvP island where defeating other players earns Adventure Tags to trade at the PvP Merchant",
-      "Weapons and powers: Ragnir and Rytha from the Elbaf Merchant, and a Lightsaber hidden near the Floating Village",
-      "Netherwing Pass: 200 reward levels, Goddess of Death guaranteed within 300 keys from the Netherwing Chest, Moon Fox free at level 50, Starsong Phantom premium at level 50",
-      "Guild Halls: a customizable space of your own, a guild bank for Gold donations, hall upgrades, Blacksmith, Spell Smith, Potion Shop and Librarian NPCs, and weekly leaderboards with rewards for the top 3",
-      "World Boss: the Abyss Dragon now spawns every 3 hours, at the same time in every server",
-      "Levels: max level raised to 2,500, and the Librarian has an Index of every item in the game",
+      "Weapons and powers: Ragnir and Rytha from the Elbaf Merchant, and a hidden Lightsaber near the Floating Village",
+      "Netherwing Pass: 200 reward levels, Goddess of Death guaranteed within 300 keys from the Netherwing Chest, a free Moon Fox at level 50 and a premium Starsong Phantom at level 50",
+      "Guild Hall: a decorable space of your own, a guild bank for Gold donations, hall upgrades, the NPCs Blacksmith, Spell Smith, Potion Shop and Librarian, and a weekly leaderboard with rewards for the top 3",
+      "World Boss: Abyss Dragon now spawns every 3 hours, at the same time on every server",
+      "Levels: the cap rises to 2,500, and the Librarian has an Index of every item in the game",
       "Other changes: over 10 new accessories, Void Hunter, Severed Fate, Eternal Verse and Deep Sea Visitor added to the Store, Elven Mage buffed, and the tutorial and icons updated"
      ]
     },
@@ -2575,6 +2575,47 @@
   ],
   "evade": [
    {
+    "id": "1585853186177106021",
+    "waktu": "2026-12-25T00:27:54.201Z",
+    "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1585816321973813349",
+    "jenis": "update",
+    "sampai": "2027-01-01",
+    "kode": [
+     "HAPPYXMAS26"
+    ],
+    "judul": {
+     "id": "Christmas Mini-Update",
+     "en": "Christmas Mini-Update"
+    },
+    "isi": {
+     "id": "Dua mode event baru, Freeze Tag dan Exploding Presents, hadir di mode browser bersama 2 map baru. Semua gamepass kembali dijual sampai 1 Januari.",
+     "en": "Two new event gamemodes, Freeze Tag and Exploding Presents, are in the mode browser along with 2 new maps. All gamepasses return for purchase until 1 January."
+    },
+    "rincian": {
+     "id": [
+      "Freeze Tag: Taggers melawan Survivors, Taggers memegang ice sword dan bisa membekukan pemain, Taggers menang kalau semua survivor beku",
+      "Exploding Presents: versi Natal dari Hot Potato, present dibagikan acak saat round dan meledak setelah 12 detik",
+      "Streak: kedua mode tidak memengaruhi streak",
+      "Gamepass: semua gamepass kembali sampai 1 Januari, termasuk Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set, dan Eclipse Set",
+      "Map: Arctic Town oleh Sirdui dan Frozen Facade oleh Salmen777",
+      "Ticket: spawn-rate ticket kembali di-buff",
+      "Special round: beberapa special round kini punya syarat jumlah pemain untuk dibeli, misalnya Imposter, Freeze Tag, dan Exploding Presents",
+      "Perbaikan: hitbox di ladder, revive pemain beda tim, HUD away from Nextbot spawn di Social Space, dan leaderboard menampilkan MENU untuk pemain di menu"
+     ],
+     "en": [
+      "Freeze Tag: Taggers versus Survivors, Taggers get an ice sword and can freeze players, Taggers win if all survivors are frozen",
+      "Exploding Presents: the Christmas version of Hot Potato, presents are given out randomly during the round and explode after 12 seconds",
+      "Streak: neither gamemode affects your streak",
+      "Gamepasses: all gamepasses return until 1 January, including Glorp Cat Set, Lunar New Year Set, Festive Characters, Cat Set, Bee Set, Dog Set and Eclipse Set",
+      "Maps: Arctic Town by Sirdui and Frozen Facade by Salmen777",
+      "Tickets: Ticket spawn-rate buffed further",
+      "Special rounds: some special rounds now have player requirements to purchase, such as Imposter, Freeze Tag and Exploding Presents",
+      "Fixes: ladder hitbox detection, reviving players on another team, away from Nextbot spawn HUD in Social Space, and the leaderboard showing MENU for players in the menu"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1585149766306631721",
     "waktu": "2026-12-23T03:46:47.983Z",
     "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1585141600151928958",
@@ -3030,6 +3071,32 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1585853276409172160",
+    "waktu": "2026-12-25T02:24:24.865Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585845642943533269",
+    "jenis": "update",
+    "judul": {
+     "id": "Krampus nerf dan Skull hat",
+     "en": "Krampus nerf and Skull hat"
+    },
+    "isi": {
+     "id": "Krampus di-nerf, dan pemain yang pernah menamatkan dread 84 mendapat skull hat gratis. Drop skull hat juga dinaikkan.",
+     "en": "Krampus was nerfed, and anyone who beat dread 84 before this gets the skull hat for free. The skull hat drop rate was also increased."
+    },
+    "rincian": {
+     "id": [
+      "Krampus: di-nerf",
+      "Bell phase: bell menyembuhkan pemain sedikit",
+      "Skull hat: pemain yang menamatkan dread 84 sebelum update ini mendapatkannya gratis, dan drop-nya dinaikkan"
+     ],
+     "en": [
+      "Krampus: nerfed",
+      "Bell phase: bells heal you slightly",
+      "Skull hat: anyone who beat dread 84 before this update gets it for free, and its drop was increased"
+     ]
+    }
+   },
    {
     "id": "1585227067086209025",
     "waktu": "2026-12-23T09:26:03.898Z",
@@ -8937,7 +9004,19 @@
   "1585844812735713322": "05daeb3f01b5",
   "1585842389795217408": "8bad873af0ba",
   "1585852416862068819": "0c0ef66b61d2",
-  "1585852501372960821": "c99d68153df8"
+  "1585852501372960821": "c99d68153df8",
+  "1585855916551708793": "4b80c3884d88",
+  "1585853330322628691": "53fe35c122cc",
+  "1585852936435671142": "31172a42be9b",
+  "1585852708408262801": "da441f5b2d4e",
+  "1585852761130410036": "ea9779f06803",
+  "1585852788917805199": "4e74cfbca00d",
+  "1585853030710911126": "16771a78999d",
+  "1585853186177106021": "e2f08e998678",
+  "1585853239109230744": "ffdb14e01512",
+  "1585853276409172160": "8a3c0f10310f",
+  "1585852531890978817": "4ec6c893847d",
+  "1585852557794742375": "3dd4610fe960"
  },
  "ditahan": []
 }
