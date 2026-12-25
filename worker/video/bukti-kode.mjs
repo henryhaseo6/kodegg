@@ -22,19 +22,50 @@ export function kutip(teks, code, sisi = SISI) {
   return `${a ? "…" : ""}${teks.slice(a, b).trim()}${b < teks.length ? "…" : ""}`;
 }
 
+// Masa berlaku atau kuota yang ditulis untuk SEMUA kode sering ada di ujung pesan ("these codes last 1 week",
+// Ascendia Online 25 Des 2026), di luar kutipan. Barisnya ikut dikutip supaya editor melihatnya.
+const SATUAN = "(?:hours?|hrs?|days?|weeks?|months?|jam|hari|minggu|bulan)", JUMLAH = "(?:\\d+|an?|one|two|three|few)";
+const BATAS = new RegExp([
+  "\\bexpir\\w*", "\\bvalid(?:ity)?\\s+(?:for|until|till|through|period|only)\\b", "\\bkedaluwarsa\\b", "\\bberlaku\\s+(?:sampai|hingga|selama)\\b",
+  `\\blast(?:s|ing)?\\s+(?:(?:for|only|just|about|around|up|to)\\s+)*${JUMLAH}\\s*${SATUAN}\\b`, `\\b${JUMLAH}\\s*${SATUAN}\\s+only\\b`, `\\bonly\\s+(?:for\\s+)?${JUMLAH}\\s*${SATUAN}\\b`,
+  "\\b(?:first|only)\\s+[\\d.,]+k?\\s+(?:players?|people|users?|redeems?|redemptions?)\\b", "\\b[\\d.,]+k?\\s+(?:uses|redemptions|redeems)\\b",
+  "\\b(?:codes?|coupons?|redeem\\w*)\\b.*\\b(?:until|till|ends?|limited|while\\s+supplies)\\b",
+].join("|"), "i");
+
+/** Baris batas waktu/kuota di luar kutipan, tanpa baris milik kode lain. Paling banyak tiga. */
+export function barisBatas(teks, kutipan, kodeLain = []) {
+  const inti = String(kutipan ?? "").replace(/^…|…$/g, "");
+  return String(teks ?? "").split("\n").map((b) => b.trim())
+    .filter((b) => b && BATAS.test(b) && !inti.includes(b) && !kodeLain.some((k) => letakKode(b, k) >= 0))
+    .slice(0, 3).map((b) => (b.length > 200 ? `${b.slice(0, 200)}…` : b));
+}
+
 /**
- * @param {{feed?: object, teks?: Record<string,string>, deskripsi?: Record<string,{teks:string}>, roblox?: object[], mobile?: object[]}} data
+ * @param {{feed?: object, teks?: Record<string,string>, deskripsi?: Record<string,{teks:string}>, manual?: object[], roblox?: object[], mobile?: object[]}} data
  * @returns {(platform: string, id: string, code: string) => {sumber: string[], hadiahSumber?: string, resmi: object[]}}
- *   `resmi` = dua pengumuman terbaru yang menyebut kodenya + deskripsi gamenya
+ *   `resmi` = dua pengumuman terbaru yang menyebut kodenya + deskripsi gamenya. `manual` = PENGUMUMAN_MANUAL:
+ *   pengumuman dari export dan tempelan, yang tak pernah lewat feed. Teksnya bisa ringkasan, jadi ditandai.
  */
-export function pembuatBukti({ feed, teks = {}, deskripsi = {}, roblox = [], mobile = [] }) {
+export function pembuatBukti({ feed, teks = {}, deskripsi = {}, manual = [], roblox = [], mobile = [] }) {
   const pesan = new Map(), catatan = new Map();
-  for (const p of feed?.pesan ?? []) if (p.game && !p.dihapus) { const k = `${p.platform === "roblox" ? "ROBLOX" : "MOBILE"}:${p.game}`; pesan.set(k, [...(pesan.get(k) ?? []), p]); }
+  const taruh = (p) => { const k = `${p.platform === "roblox" ? "ROBLOX" : "MOBILE"}:${p.game}`; if (!pesan.has(k)) pesan.set(k, []); pesan.get(k).push(p); };
+  for (const p of feed?.pesan ?? []) if (p.game && !p.dihapus) taruh(p);
+  for (const p of manual) if (p.game) taruh({ ...p, manual: true, channelAsal: `${p.server ?? "Discord"} (dimasukkan manual${p.mati ? ", kodenya ditandai mati" : ""})` });
   for (const [pf, L] of [["ROBLOX", roblox], ["MOBILE", mobile]]) for (const c of L) catatan.set(`${pf}:${c.game}:${kecil(c.code)}`, c);
   return (platform, id, code) => {
     const ada = (p) => ((p.kode ?? []).some((k) => kecil(k.code) === kecil(code)) ? 1 : 0);
+    const isi = (p) => {
+      const semua = p.manual ? p.teks ?? "" : teks[p.id] ?? p.cuplikan ?? "", milik = (p.kode ?? []).find((k) => kecil(k.code) === kecil(code));
+      // Kode yang dibaca dari gambar pengumumannya tak ada di teksnya.
+      const t = kutip(semua, code) ?? (p.manual && milik ? `${[milik.code, milik.reward].filter(Boolean).join(" — ")} (dari gambar atau tempelan)${semua ? ` · ${semua.slice(0, SISI)}` : ""}` : null);
+      if (!t) return null;
+      const batas = barisBatas(semua, t, (p.kode ?? []).map((k) => k.code).filter((k) => kecil(k) !== kecil(code)));
+      return batas.length ? `${t}\n[batas waktu/kuota di pesan yang sama] ${batas.join(" · ")}` : t;
+    };
     const resmi = (pesan.get(`${platform}:${id}`) ?? [])
-      .map((p) => ({ p, t: kutip(teks[p.id] ?? p.cuplikan ?? "", code) })).filter((x) => x.t)
+      .map((p) => ({ p, t: isi(p) })).filter((x) => x.t)
+      // Pesan yang sama dari feed dan dari masukan manual: teks feed yang utuh, jadi feed yang dipakai.
+      .filter((x, _i, L) => !x.p.manual || !x.p.url || !L.some((y) => !y.p.manual && y.p.url === x.p.url))
       // Pengumuman yang kodenya terbaca bot di depan: kode "Christmas" juga cocok di pengumuman lagu Natal.
       .sort((a, b) => ada(b.p) - ada(a.p) || String(b.p.waktu).localeCompare(String(a.p.waktu))).slice(0, 2)
       .map(({ p, t }) => ({ asal: p.channelAsal ?? p.server ?? "Discord", waktu: p.waktu, ...(p.url ? { url: p.url } : {}), teks: t }));
