@@ -100,8 +100,8 @@ function fmtPlayers(n) {
         <h1>{id ? "Kode Roblox terbaru" : "Latest Roblox codes"}</h1>
         <p>
           {id
-            ? `Kode aktif untuk ${games.length} game Roblox populer — ditarik otomatis dari RoCodes.gg dan diperbarui cepat. Cari game, lalu klik untuk lihat semua kode + cara redeem.`
-            : `Active codes for ${games.length} popular Roblox games — auto-pulled from RoCodes.gg and refreshed fast. Search a game, then click for all its codes + how to redeem.`}
+            ? `Kode aktif untuk ${games.length.toLocaleString("id-ID")} game Roblox populer. Tiap jam kami membandingkan Discord resmi developer, deskripsi resmi game, dan beberapa situs pelacak kode. Cari game, lalu klik untuk lihat semua kode dan cara redeem.`
+            : `Active codes for ${games.length.toLocaleString("en-GB")} popular Roblox games. Every hour we compare developers' official Discords, official game descriptions and several code trackers. Search for a game, then click it to see all its codes and how to redeem them.`}
         </p>
       </div>
       <div class="rb-stats">
