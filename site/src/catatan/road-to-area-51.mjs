@@ -1,0 +1,318 @@
+// Catatan KodeGG untuk Road to Area 51 (Roblox, grup Road to Area 51 51718762). Bahan: #announcements dan #update-log Discord resminya
+// (5 sampai 24 Des 2026, diekspor pemilik situs 25 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta deskripsi, badge, dan
+// event resminya di Roblox (API publik, 25 Des 2026).
+//
+// Developer hampir tak menulis cara bermain, jadi class, upgrade, boss, dan jalur akhir cerita dirangkum dari panduan pemain yang
+// dicocokkan satu sama lain dan dengan badge resmi (tautannya di `panduan`). Yang cuma ada di satu sumber ditandai di `ket`-nya.
+// Sengaja TIDAK ditulis: harga Robux, peluang crate berbayar, lowongan moderator dan content creator, kode pintu lab (berubah tiap run),
+// peluang muncul Krampus (tak ada sumber yang pasti). Tak ada yang diuji di dalam game.
+const t = (id, en) => ({ id, en });
+const gambar = (nama, id, en) => ({ src: `/assets/catatan/road-to-area-51/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
+
+// Badge resmi tiap akhir cerita (nama badge → file ikonnya).
+const BADGE = { Overseer: "made-it-out", Mothership: "took-the-city-back", "Grey Matter": "moonshot", "The Mountain": "moved-the-mountain", "North Pole": "home-for-christmas" };
+const badge = (nama) => (BADGE[nama] ? `/assets/catatan/road-to-area-51/badge/${BADGE[nama]}.webp` : null);
+
+export default {
+  halaman: {
+    topik: t("Ending, Class & Boss", "Endings, Classes & Bosses"),
+    update: t(
+      "Update Road to Area 51 terbaru: mode Road to the North Pole, event Natal, class baru, dan riwayat patch sejak rilis.",
+      "The latest Road to Area 51 updates: the Road to the North Pole mode, the Christmas event, new classes and past patches.",
+    ),
+    panduan: t(
+      "Panduan Road to Area 51: cara ke tiap ending, 22 class, upgrade truk, titik lemah boss, dan mode North Pole.",
+      "Road to Area 51 guide: how to reach every ending, all 22 classes, truck upgrades, boss weak spots and North Pole mode.",
+    ),
+  },
+  gambarMilik: "Road to Area 51",
+  gambarAsal: t("dari halaman, badge, dan event resminya di Roblox", "comes from its official Roblox page, badges and events"),
+  diperbarui: "2026-12-25T13:08:00Z",
+  ringkas: t(
+    "Road to Area 51 adalah game bertahan hidup di Roblox untuk 1 sampai 4 pemain. Kalian naik truk bak terbuka sejauh 51 mil, dari kota pertanian sampai gurun alien, sambil mencari loot, menjaga bensin, dan melawan monster raksasa. Stamps dari kode dipakai untuk membeli class dan kendaraan.",
+    "Road to Area 51 is a survival game on Roblox for 1 to 4 players. You ride an old flatbed truck for 51 miles, from farm towns to the alien desert, while you search for loot, keep the tank full and fight giant monsters. Stamps from codes buy classes and vehicles.",
+  ),
+  mendatang: [
+    {
+      sampai: "2026-12-28T14:00:51Z",
+      id: ["2X Stamps dan crate gratis tiap jam, sampai 28 Desember pukul 21.00 WIB", "Event resminya mulai 25 Desember pukul 21.00 WIB. Crate dibagikan sekali tiap jam selama akhir pekan Natal."],
+      en: ["2X Stamps and a free crate every hour, until 28 December at 14:00 UTC", "The official event starts on 25 December at 14:00 UTC. A crate is given away once an hour over the Christmas weekend."],
+    },
+    {
+      sampai: "2026-12-31T22:00:06Z",
+      id: ["Mode Road to the North Pole, sampai 1 Januari pukul 05.00 WIB", "Itu jam berakhir event resminya. Developer menyebut mode ini terbatas."],
+      en: ["Road to the North Pole mode, until 31 December at 22:00 UTC", "That is when the official event ends. The developer calls this a limited time mode."],
+    },
+    {
+      sampai: "2026-12-31T22:00:42Z",
+      id: ["NYE CELEBRATION!, 1 Januari pukul 05.00 WIB", "Isinya belum diumumkan. Satu event lagi dijadwalkan 2 Januari pukul 05.00 WIB, dengan gambar bertuliskan 2027."],
+      en: ["NYE CELEBRATION!, 31 December at 22:00 UTC", "The developer has not said what is in it. Another event is set for 1 January at 22:00 UTC, with 2027 on its banner."],
+    },
+  ],
+  ejaan: [
+    { kode: "XMASSMOKE", id: "di pengumuman Discord-nya tertulis XMASSNOW. Kalau salah satu ditolak, coba yang satunya", en: "the Discord announcement spells it XMASSNOW. If one is rejected, try the other" },
+    { kode: "100KLAUNCH", id: "100K dan LAUNCH disambung tanpa spasi", en: "100K and LAUNCH joined together, no space" },
+  ],
+  ditolak: t(
+    "Pastikan kamu sudah bergabung dengan grup Roblox-nya dan berada di server yang baru. Developer menulis kedua syarat itu saat membagikan kode pertamanya.",
+    "Make sure you have joined the Roblox group and are in a new server. The developer gave both conditions with the first codes.",
+  ),
+  tier: {
+    judul: t("Class terbaik menurut 4 tier list pemain", "Best classes according to 4 player tier lists"),
+    ket: t(
+      "Ini pendapat pemain, bukan daftar resmi. Kami bandingkan 4 tier list yang terbit 11 sampai 23 Desember 2026. S berarti class itu ada di dua tingkat teratas pada semua daftar yang menilainya, dan A pada 3 dari 4 daftar.",
+      "This is player opinion, not an official list. We compared 4 tier lists published between 11 and 23 December 2026. S means the class sits in the top two tiers of every list that rates it, and A means 3 of the 4 lists.",
+    ),
+    daftar: [
+      { nama: t("Semua peran", "All roles"), S: "Medic, Trucker, Sharpshooter, Rocket Scientist, Speedster", A: "Grey, Tinfoil, Juggernaut, Scavenger" },
+    ],
+    bawah: t(
+      "Medic paling murah di antara class S, jadi cocok untuk pembelian pertama. Lazarus dan Hustler terbelah, masing-masing 2 daftar di atas dan 2 di bawah. Rocket Scientist dan Speedster baru dinilai 2 daftar. Class dari update 24 Desember belum dinilai sama sekali.",
+      "Medic is the cheapest of the S classes, which makes it a good first buy. Lazarus and Hustler split the lists, with 2 rating them high and 2 rating them lower. Rocket Scientist and Speedster are only rated by 2 lists. The classes from the 24 December update are not rated yet.",
+    ),
+  },
+  tabel: [
+    {
+      judul: t("Semua ending dan badge-nya", "Every ending and its badge"),
+      ket: t(
+        "Ikon dan jumlahnya dari badge resmi di Roblox, 25 Desember 2026. Badge The Mountain dan North Pole baru dibuat 24 Desember, jadi angkanya masih kecil.",
+        "Icons and counts come from the official Roblox badges on 25 December 2026. The Mountain and North Pole badges were only created on 24 December, so their counts are still low.",
+      ),
+      kolom: { id: ["Ending", "Syarat dan badge"], en: ["Ending", "Requirement and badge"] },
+      ikon: { url: badge, kolom: [0] },
+      data: {
+        id: [
+          ["Overseer", "Tanpa syarat. Didapat 6,7 juta kali."],
+          ["Mothership", "Peledak dan 90 mph. Didapat 274 ribu kali."],
+          ["Grey Matter", "Class Rocket Scientist. Didapat 1,2 juta kali."],
+          ["The Mountain", "Class Grey. Didapat 136 ribu kali."],
+          ["North Pole", "Mode North Pole. Didapat 239 ribu kali."],
+        ],
+        en: [
+          ["Overseer", "Nothing special. Earned 6.7 million times."],
+          ["Mothership", "Explosive and 90 mph. Earned 274 thousand times."],
+          ["Grey Matter", "Rocket Scientist class. Earned 1.2 million times."],
+          ["The Mountain", "Grey class. Earned 136 thousand times."],
+          ["North Pole", "North Pole mode. Earned 239 thousand times."],
+        ],
+      },
+    },
+  ],
+  angka: [
+    {
+      judul: t("Cara mencapai tiap ending", "How to reach each ending"),
+      ket: t(
+        "Dirangkum dari panduan pemain sampai 24 Desember 2026. Mulailah dari Overseer, karena ending itu membuka class Grey yang dibutuhkan untuk The Mountain.",
+        "Summarised from player guides up to 24 December 2026. Start with the Overseer, because that ending unlocks the Grey class you need for The Mountain.",
+      ),
+      baris: [
+        { nama: "Overseer", id: "Ikuti jalan raya sampai Area 51 tanpa berbelok. Tembak 3 power relay di halaman depan, turun dengan lift S4, dan tahan serangan di lab. Overseer baru bisa dilukai setelah core di sekeliling ruangan hancur, dan ia bangkit sekali lagi setelah tampak kalah.", en: "Follow the highway to Area 51 and ignore every turn. Shoot the 3 power relays in the front yard, take the S4 lift down and hold the lab. The Overseer can only be hurt once the cores around the room are broken, and it gets up once more after it seems beaten." },
+        { nama: "Mothership", id: "Belok kiri di papan \"City Road closed\" sesudah Timber Ridge. Barikadenya harus diledakkan, misalnya dengan roket Rocket Scientist. Sesudah itu lompati jembatan putus dengan kecepatan minimal 90 mph sambil menahan boost.", en: "Turn left at the \"City Road closed\" sign after Timber Ridge. The barricade has to be blown up, for example with a Rocket Scientist's rocket. Then jump the broken bridge at 90 mph or more while holding boost." },
+        { nama: t("Crash (gagal)", "Crash (failure)"), id: "Jalurnya sama dengan Mothership, tapi truknya jatuh di jembatan putus karena terlalu pelan. Ending ini tidak punya badge, dan ada pemain yang tidak menganggapnya ending.", en: "Same route as the Mothership, but the truck is too slow and falls at the broken bridge. This one has no badge, and some players don't count it as an ending." },
+        { nama: "Grey Matter", id: "Belok di roket raksasa dekat safe zone terakhir, lalu minta Rocket Scientist di timmu menyalakan panel peluncuran. Di bulan, belanja dulu di Halfmoon, kalahkan Thaw, dan hancurkan 4 pilar sebelum menembak otaknya.", en: "Turn off at the giant rocket near the last safe zone and have your Rocket Scientist start the launch panel. On the moon, shop at Halfmoon, beat the Thaw and break the 4 pillars before you shoot the brain." },
+        { nama: "The Mountain", id: "Belok di gunung berapi dekat safe zone terakhir. Satu pemain ber-class Grey harus memindai wajahnya di gerbang. Sesudah melewati Roller dan Siphon, tembak lengan dan kaki boss All Hands, bukan badannya.", en: "Turn off at the volcano near the last safe zone. One player with the Grey class has to scan their face at the gate. After the Roller and the Siphon, shoot the arms and legs of the All Hands boss, not its body." },
+      ],
+    },
+    {
+      judul: t("Semua 22 class dan kemampuannya", "All 22 classes and what they do"),
+      ket: t(
+        "Dari kartu class di dalam game, dicatat pemain 10 sampai 24 Desember 2026. Kamu membawa satu class tiap run.",
+        "From the class cards in the game, noted by players between 10 and 24 December 2026. You bring one class per run.",
+      ),
+      baris: [
+        { nama: t("Survivor (gratis)", "Survivor (free)"), id: "Class awal tanpa kemampuan khusus.", en: "The starting class, with no perks." },
+        { nama: "Medic (75 Stamps)", id: "Menyembuhkan dan membangkitkan teman 2x lebih cepat. Mulai dengan 2 First Aid.", en: "Heals and revives 2x faster. Starts with 2 First Aid kits." },
+        { nama: "Mechanic (75 Stamps)", id: "Upgrade workbench 25% lebih murah, ditambah 25 scrap tiap run.", en: "Workbench upgrades cost 25% less, plus 25 scrap every run." },
+        { nama: "Scavenger (175 Stamps)", id: "Melihat loot menembus dinding. Mulai dengan Crowbar dan 5 slot tas tambahan.", en: "Sees loot through walls. Starts with a Crowbar and 5 extra backpack slots." },
+        { nama: "Firebug (175 Stamps)", id: "3 Molotov yang terisi lagi. Apinya menular antar musuh dan membakar 2x lebih kuat.", en: "3 Molotovs that refill. Fire spreads between enemies and burns 2x as hard." },
+        { nama: "Hustler (250 Stamps)", id: "Menjual barang 1,5x lebih mahal di Trading Post, ditambah $100 tiap run.", en: "Sells items for 1.5x at the Trading Post, plus $100 every run." },
+        { nama: "Trucker (250 Stamps)", id: "Truk 30% lebih irit dan kecepatan puncaknya +10%. Dapat Gas Can tiap run.", en: "The truck uses 30% less fuel and its top speed goes up 10%. Gets a Gas Can every run." },
+        { nama: "Sharpshooter (250 Stamps)", id: "Damage headshot +25%, bidikan stabil, dan Scout Rifle dengan scope 4x.", en: "Headshot damage +25%, a steady scope and a Scout Rifle with a 4x scope." },
+        { nama: "Tinfoil (250 Stamps)", id: "Menemukan alien tech untuk dijual, melihat alien menembus dinding, dan menerima damage 25% lebih kecil dari alien.", en: "Finds alien tech to sell, sees aliens through walls and takes 25% less damage from them." },
+        { nama: "Vampire (375 Stamps)", id: "Serangannya memulihkan darah dan larinya cepat di malam hari, tapi terbakar sinar matahari.", en: "Hits restore health and it is fast at night, but it burns in sunlight." },
+        { nama: "Speedster (400 Stamps)", id: "Kecepatan truk +10%, lari dan reload lebih cepat, tapi bensin 20% lebih boros.", en: "Truck speed +10%, faster sprint and reload, but 20% more fuel used." },
+        { nama: "Juggernaut (500 Stamps)", id: "Damage yang diterima turun 50% dan tidak bisa terpental, tapi 10% lebih lambat.", en: "Takes 50% less damage and can't be knocked back, but moves 10% slower." },
+        { nama: "Lazarus (500 Stamps)", id: "Bangkit sendiri sekali tiap run dengan gelombang kejut.", en: "Gets back up on its own once per run, with a shockwave." },
+        { nama: "Rocket Scientist (750 Stamps)", id: "RPG-7 dengan 4 roket tiap run dan ledakan 50% lebih luas. Satu-satunya class yang bisa meluncurkan roket ke bulan.", en: "An RPG-7 with 4 rockets every run and a 50% bigger blast. The only class that can launch the rocket to the moon." },
+        { nama: "Hotshot (750 Stamps)", id: "Damage pistol +25% dan pelurunya memantul ke zombie kedua, tapi darah maksimalnya 20% lebih kecil.", en: "Pistol damage +25% and shots bounce to a second zombie, but 20% less maximum health." },
+        { nama: t("Foreman (1.000 Stamps)", "Foreman (1,000 Stamps)"), id: "Damage +15% sesudah mil ke-26, dan tiap pukulan ke-3 menghantam lebih keras.", en: "Damage +15% after mile 26, and every 3rd hit slams." },
+        { nama: t("Cowboy (1.000 Stamps)", "Cowboy (1,000 Stamps)"), id: "Dari update 24 Desember. Kami belum punya data kemampuannya.", en: "From the 24 December update. We don't have its perks yet." },
+        { nama: t("Yeti (1.500 Stamps)", "Yeti (1,500 Stamps)"), id: "Dari update 24 Desember. Lemparan bola saljunya mengubah musuh jadi manusia salju.", en: "From the 24 December update. Its snowballs turn enemies into snowmen." },
+        { nama: "Grey", id: "Terbuka setelah menamatkan ending Overseer. Alien mengabaikanmu sampai kamu menyerang, dan kamu bisa melihat dalam gelap.", en: "Unlocks after you beat the Overseer ending. Aliens ignore you until you attack, and you can see in the dark." },
+        { nama: "Astronaut", id: "Terbuka setelah menamatkan ending Grey Matter di bulan. Punya Jetpack dan Moon Hammer.", en: "Unlocks after you beat the Grey Matter ending on the moon. Comes with a Jetpack and a Moon Hammer." },
+        { nama: "Santa", id: "Terbuka setelah menamatkan mode North Pole. Snowflake Tokens 1,5x, darah +15%, dan damage +10%.", en: "Unlocks after you beat North Pole mode. 1.5x Snowflake Tokens, +15% health and +10% damage." },
+        { nama: "Swordsman", id: "Dari update 24 Desember. Didapat dari crate Natal, bukan dibeli dengan Stamps.", en: "From the 24 December update. It comes from a Christmas crate and can't be bought with Stamps." },
+      ],
+    },
+    {
+      judul: t("Upgrade truk di workbench", "Truck upgrades at the workbench"),
+      ket: t(
+        "Harga scrap yang dilihat pemain di dalam game, Desember 2026. Harga Steel Ram dan Trailer Gun dari mode North Pole. Class Mechanic membayar 25% lebih murah.",
+        "Scrap prices players saw in the game, December 2026. Steel Ram and Trailer Gun prices are from North Pole mode. The Mechanic class pays 25% less.",
+      ),
+      baris: [
+        { nama: "Bed Gun (20 scrap)", id: "Minigun di bak truk.", en: "A minigun on the truck bed." },
+        { nama: "Front Armor (20 scrap)", id: "Menerobos rongsokan dan mendorong zombie.", en: "Plows through wrecks and shoves zombies." },
+        { nama: "Spare Drums (25 scrap)", id: "Tangki bensin +25%.", en: "Fuel tank +25%." },
+        { nama: "Blower (35 scrap)", id: "Kecepatan puncak +8 mph.", en: "Top speed +8 mph." },
+        { nama: "Tow Trailer (40 scrap)", id: "Bak kedua yang ditarik truk.", en: "A second bed towed behind the truck." },
+        { nama: "Jerry Cans (40 scrap)", id: "Tangki bensin +25%, butuh Spare Drums.", en: "Fuel tank +25%, needs Spare Drums." },
+        { nama: "Roof Gun (45 scrap)", id: "Menembak dari atap, butuh Bed Gun.", en: "Lets you shoot from the roof, needs Bed Gun." },
+        { nama: "Steel Ram (55 scrap)", id: "2 scrap tiap musuh yang ditabrak, butuh Front Armor.", en: "2 scrap for each enemy you run over, needs Front Armor." },
+        { nama: "Flood Lights (60 scrap)", id: "Lampu sorot untuk malam hari.", en: "Floodlights for the night." },
+        { nama: "Boost Tanks (70 scrap)", id: "Kecepatan puncak +6 mph, butuh Blower.", en: "Top speed +6 mph, needs Blower." },
+        { nama: "Trailer Gun (75 scrap)", id: "Senjata untuk menjaga bagian belakang, butuh Tow Trailer.", en: "A gun that covers the rear, needs Tow Trailer." },
+      ],
+    },
+    {
+      judul: t("Kendaraan di Garage yang dibeli dengan Stamps", "Garage vehicles you buy with Stamps"),
+      ket: t(
+        "Dibandingkan dengan Old Faithful, truk awal yang gratis. Dicatat pemain 10 Desember 2026, jadi kendaraan dari Update 1 dan update Natal belum ada. Bensin plus berarti lebih irit.",
+        "Compared with Old Faithful, the free starter truck. Players noted these on 10 December 2026, so vehicles from Update 1 and the Christmas updates are missing. A plus for fuel means better economy.",
+      ),
+      baris: [
+        { nama: "Skoolie (200 Stamps)", id: "Kecepatan -5%, akselerasi -5%, bensin +28%.", en: "Speed -5%, acceleration -5%, fuel +28%." },
+        { nama: "Tractor (250 Stamps)", id: "Kecepatan -14%, akselerasi +30%, bensin +11%.", en: "Speed -14%, acceleration +30%, fuel +11%." },
+        { nama: "Engine 51 (300 Stamps)", id: "Kecepatan +6%, akselerasi +10%, bensin +5%.", en: "Speed +6%, acceleration +10%, fuel +5%." },
+        { nama: "Bulwark (400 Stamps)", id: "Kecepatan +12%, akselerasi -16%, bensin +16%.", en: "Speed +12%, acceleration -16%, fuel +16%." },
+        { nama: "Dune Runner (500 Stamps)", id: "Kecepatan +16%, akselerasi +22%, bensin -23%.", en: "Speed +16%, acceleration +22%, fuel -23%." },
+      ],
+    },
+    {
+      judul: t("Boss di jalan dan titik lemahnya", "Road bosses and their weak spots"),
+      ket: t(
+        "Dari panduan pemain dan kartu Index di dalam game, Desember 2026. Boss yang muncul berganti tiap run. Warna merah di jalan menandai tempat serangan berikutnya.",
+        "From player guides and the in-game Index cards, December 2026. The bosses you meet change from run to run. Red marks on the road show where the next attack lands.",
+      ),
+      baris: [
+        { nama: "Lamplighter", id: "Hollow Pines, saat berkabut. Jauhi lingkaran cahayanya dan tembak lampunya.", en: "Hollow Pines, in fog. Stay out of its circle of light and shoot the lamp." },
+        { nama: "Ironback", id: "Hollow Pines, saat udara cerah. Hindari terjangannya, lalu tembak bagian oranye yang menyala di perut. Isi bensin dulu supaya truk tidak mogok di sampingnya.", en: "Hollow Pines, in clear weather. Dodge the charge, then shoot the glowing orange belly. Fill up first so the truck doesn't stall next to it." },
+        { nama: "Nest", id: "Pom bensin penuh telur merah sesudah Timber Ridge. Tembak pompanya, bukan telurnya.", en: "A gas station covered in red eggs after Timber Ridge. Shoot the pumps, not the eggs." },
+        { nama: "Stiltwalker", id: "Sagebrush Flats. Jalan lurus, hindari kakinya, dan tembak tengkoraknya. Tembakan di sana juga membuatnya melepas teman yang ditangkap.", en: "Sagebrush Flats. Drive straight, avoid its legs and shoot the skull. Hits there also make it drop a captured teammate." },
+        { nama: "Krampus", id: "Sagebrush Flats, terbatas sejak update 19 Desember. Siapkan medkit dan peluru minigun, dan jangan pernah diam di tempat.", en: "Sagebrush Flats, for a limited time since the 19 December update. Bring medkits and minigun ammo, and never stand still." },
+        { nama: "Patient Zero", id: "Jalan tanah sesudah Copper Junction. Tembak lubang di wajahnya dan hindari mobil yang dilemparnya.", en: "The dirt road after Copper Junction. Shoot the holes in its face and dodge the cars it throws." },
+        { nama: "Grinning Man", id: "Jalan raya sesudah Copper Junction. Ia hanya bergerak saat tidak dilihat, jadi minta satu orang terus mengawasinya.", en: "The highway after Copper Junction. It only moves when nobody is looking, so have one player keep watching it." },
+        { nama: "Sand Worm", id: "Antara Rachel dan Last Chance. Pindah jalur saat muncul tulisan \"THE GROUND IS MOVING\", lalu tembak mulutnya.", en: "Between Rachel and Last Chance. Change lanes when \"THE GROUND IS MOVING\" appears, then shoot its mouth." },
+        { nama: "Harvester", id: "City Road, jalur ke Mothership. Tembak core hijau di badannya dan jangan tabrak mobil yang dilemparnya.", en: "City Road, on the way to the Mothership. Shoot its green cores and don't ram the cars it throws." },
+        { nama: "Mothman", id: "City Road. Pindah jalur saat satu lajur penuh berwarna merah. Kalau ia hinggap di truk, tembak sampai lepas.", en: "City Road. Change lanes when a whole lane turns red. If it lands on the truck, shoot it off." },
+      ],
+    },
+    {
+      judul: t("Mode Road to the North Pole", "Road to the North Pole mode"),
+      ket: t(
+        "Dari catatan update resmi dan satu panduan pemain, 24 Desember 2026. Mode ini terbatas selama event Natal.",
+        "From the official update notes and one player guide, 24 December 2026. This mode is limited to the Christmas event.",
+      ),
+      baris: [
+        { nama: t("Cara masuk", "How to start"), id: "Dekati truk di lobby, lalu pilih North Pole di bagian Modes. Catatan update-nya tidak menyebut syarat class atau level.", en: "Walk up to a truck in the lobby and pick North Pole under Modes. The update notes don't ask for a class or level." },
+        { nama: t("Kota yang dilewati", "Towns on the way"), id: "Snowbell, Tinselwood, Icicle Harbor, lalu Mistletoe Market. Isi bensin di semuanya dan bawa beberapa gas can sebagai cadangan.", en: "Snowbell, Tinselwood, Icicle Harbor and then Mistletoe Market. Fill up in all of them and carry a few gas cans as a reserve." },
+        { nama: t("Elf Crewmates", "Elf Crewmates"), id: "Cari papan hijau bertuliskan Help atau Free. Satu run muat 4 elf, dan mereka ikut menembak sampai boss terakhir.", en: "Look for green signs that say Help or Free. A run fits 4 elves, and they shoot alongside you up to the final boss." },
+        { nama: t("Boss di jalan", "Bosses on the road"), id: "Krampus: tembak mulutnya. Frostbitten: tembak wajahnya. Snow Serpent: terus melaju sampai ia menyerah.", en: "Krampus: shoot the mouth. Frostbitten: shoot the face. Snow Serpent: keep driving until it gives up." },
+        { nama: "Mecha Santa", id: "Boss terakhir di bengkel Santa. Tembak bola emas di mulutnya saat rahangnya terbuka dan bar darahnya kuning. Saat bar-nya merah, tembakan hampir tidak terasa.", en: "The final boss in Santa's workshop. Shoot the golden ball in its mouth while the jaw is open and the health bar is yellow. While the bar is red, shots barely hurt it." },
+        { nama: t("Hadiah", "Rewards"), id: "Kemenangan pertama membuka class Santa. Snowflake Tokens dari sini bisa ditabung untuk Arctic Crawler, yang harganya 10.000.", en: "Your first win unlocks the Santa class. Save the Snowflake Tokens you earn here for the Arctic Crawler, which costs 10,000." },
+      ],
+    },
+    {
+      judul: t("Bensin, uang, dan Stamps", "Fuel, cash and Stamps"),
+      ket: t(
+        "Dari catatan update resmi dan panduan pemain, Desember 2026.",
+        "From the official update notes and player guides, December 2026.",
+      ),
+      baris: [
+        { nama: t("Bensin", "Fuel"), id: "Ambil gas can di sepanjang jalan dan sedot mobil kosong dengan truk parkir di dekatnya. Keduanya gratis. Pompa di Elder Creek menjual $1,04 per unit.", en: "Pick up gas cans along the road and siphon abandoned cars with the truck parked close by. Both are free. The pump in Elder Creek charges $1.04 per unit." },
+        { nama: "Cash", id: "Dari menjual loot di Trading Post. Di Last Chance, safe zone terakhir, pakai untuk peluru dan medkit, bukan bensin.", en: "From selling loot at the Trading Post. At Last Chance, the last safe zone, spend it on ammo and medkits, not fuel." },
+        { nama: "Scrap", id: "Dari rongsokan mobil dan monster raksasa. Dipakai di workbench truk.", en: "From wrecked cars and giant monsters. You spend it at the truck's workbench." },
+        { nama: "Stamps", id: "Tersimpan antar run. Didapat dari bermain, daily quests dekat Garage, kartu Index untuk monster yang pernah kamu temui, dan kode.", en: "Kept between runs. You earn them by playing, from the daily quests near the Garage, from Index cards for monsters you have met, and from codes." },
+        { nama: t("Crew NPC", "NPC crew"), id: "Selamatkan minimal 1 NPC di awal perjalanan. Ia menembakkan senjata truk selagi kamu menyetir.", en: "Rescue at least 1 NPC early in the run. They fire the truck's gun while you drive." },
+      ],
+    },
+  ],
+  lain: [
+    {
+      soal: "kode",
+      id: ["Hadiah UPD51 tercatat berbeda", "Developer tidak menulis hadiahnya. Sebagian daftar kode mencatat Stamps (25 atau 50), sebagian lagi bendera untuk truk."],
+      en: ["Lists disagree on the UPD51 reward", "The developer never said what it gives. Some code lists say Stamps (25 or 50), others say a flag for your truck."],
+    },
+    {
+      soal: "kode",
+      id: ["Sebagian kode hanya ada di lobby", "Saat gamenya melewati 5 ribu like pada 8 Desember, developer menaruh kode khusus di papan like di lobby, bukan di Discord. Cek papan itu setiap kali kamu masuk."],
+      en: ["Some codes only appear in the lobby", "When the game passed 5 thousand likes on 8 December, the developer put a special code on the like sign in the lobby, not on Discord. Check that sign whenever you join."],
+    },
+    {
+      id: ["SNOWFLAKE SHOWER tiap hari pukul 05.00 WIB", "Selama event Natal, Snowflake Tokens turun di lobby setiap hari pada jam itu. Token juga didapat dari musuh Natal, dan dipakai untuk memutar roda hadiah terbatas."],
+      en: ["SNOWFLAKE SHOWER every day at 5 PM EST (22:00 UTC)", "During the Christmas event, Snowflake Tokens fall in the lobby at that time every day. Christmas enemies drop them too, and they spin the limited time reward wheel."],
+    },
+    {
+      id: ["Hanya ada satu Discord resmi", "Developer memperingatkan pada 13 Desember bahwa banyak server meniru namanya. Menurut mereka, satu-satunya undangan resmi adalah discord.gg/area51roblox."],
+      en: ["There is only one official Discord", "On 13 December the developer warned that many servers are impersonating the game. They say the only official invite is discord.gg/area51roblox."],
+    },
+  ],
+  panduan: {
+    judul: t("Panduan lengkap dari pemain", "Full guides by players"),
+    ket: t(
+      "Fakta di halaman ini kami cocokkan dengan panduan berikut. Semuanya berbahasa Inggris dan punya screenshot tiap langkahnya.",
+      "We checked the facts on this page against these guides. They come with screenshots of the steps.",
+    ),
+    daftar: [
+      { nama: "How to get all five endings", url: "https://cixgaming.com/articles/road-to-area-51-endings/", oleh: "cixgaming", waktu: "2026-12", id: "tiap belokan dan langkah boss terakhirnya", en: "every turn-off and the final boss steps" },
+      { nama: "Every boss and monster", url: "https://cixgaming.com/articles/road-to-area-51-all-bosses/", oleh: "cixgaming", waktu: "2026-12", id: "semua monster raksasa ditambah 14 musuh kecil", en: "every giant plus 14 smaller enemies" },
+      { nama: "Road to the North Pole", url: "https://cixgaming.com/articles/road-to-area-51-north-pole/", oleh: "cixgaming", waktu: "2026-12", id: "cara membebaskan tiap elf dan fase Mecha Santa", en: "how to free each elf and the Mecha Santa phases" },
+      { nama: "Classes and Vehicles", url: "https://allthings.how/road-to-area-51-classes-and-vehicles-every-stamp-price-and-truck-stat/", oleh: "All Things How", waktu: "2026-12", id: "kartu class dan panel Specs tiap truk", en: "class cards and the Specs panel of each truck" },
+    ],
+  },
+  gambar: [],
+  sumberUpdate: {
+    url: "https://discord.gg/area51roblox",
+    id: ["Dirangkum dari pengumuman di", "Discord resmi Road to Area 51"],
+    en: ["Summarised from the announcements on the", "official Road to Area 51 Discord"],
+  },
+  update: [
+    { waktu: "2026-12-25T14:00:51Z", diumumkan: "2026-12-24T22:01:44Z", kode: [],
+      gambar: gambar("natal", "Gambar event resmi: tiga alien hijau bertopi Santa di sekitar pohon Natal, dengan kado beterbangan di gurun", "Official event image: three green aliens in Santa hats around a Christmas tree, with presents flying over the desert"),
+      id: ["2X Stamps dan crate gratis", "Selama akhir pekan Natal, Stamps menjadi 2X dan crate gratis dibagikan tiap jam."],
+      en: ["2X Stamps and free crates", "Over the Christmas weekend, Stamps are 2X and a free crate is given away every hour."],
+      rincian: {
+        id: ["Crate gratis: sekali tiap jam", "2X Stamps: berlaku sepanjang akhir pekan Natal"],
+        en: ["Free crate: once every hour", "2X Stamps: all Christmas weekend long"],
+      } },
+    { waktu: "2026-12-24T22:01:00Z", besar: true, kode: ["MERRYXMAS", "NORTHPOLE"],
+      gambar: gambar("north-pole", "Gambar event resmi Road to the North Pole: tiga alien hijau bertopi Santa mengintip dari balik pagar permen di padang salju", "Official Road to the North Pole event image: three green aliens in Santa hats peeking over a candy cane fence in the snow"),
+      id: ["Road to the North Pole", "Mode terbatas di map musim dingin untuk menyelamatkan Santa, ditambah 4 class baru. XMASFLAG dibagikan lagi bersama dua kode baru."],
+      en: ["Road to the North Pole", "A limited time mode on a winter map to save Santa, plus 4 new classes. XMASFLAG was shared again alongside two new codes."],
+      rincian: {
+        id: ["Mode North Pole: bantu Elf Crewmates melintasi map musim dingin sampai Kutub Utara", "4 class baru: Yeti, Swordsman, Cowboy, dan Santa", "Crate Natal terbatas dengan hadiah baru", "Arctic Crawler: kendaraan yang didapat dengan Snowflake Tokens", "3 kendaraan baru di Garage: Night Runner, High Command, dan Candy Cruiser", "4 bundle Natal baru", "Banyak perbaikan bug dan kenyamanan bermain"],
+        en: ["North Pole mode: help the Elf Crewmates cross the winter map all the way to the North Pole", "4 new classes: Yeti, Swordsman, Cowboy and Santa", "Limited time Christmas crates with new rewards", "Arctic Crawler: a vehicle you earn with Snowflake Tokens", "3 new vehicles in the garage: Night Runner, High Command and Candy Cruiser", "4 new Christmas bundles", "Massive quality of life improvements and bug fixes"],
+      } },
+    { waktu: "2026-12-19T22:02:00Z", besar: true, kode: ["XMASPT1", "XMASFLAG", "XMASSMOKE", "HAPPYXMAS", "100M"],
+      id: ["Road to Area 51 Christmas pt 1", "Event Natal dengan Snowflake Tokens, daily quests, ending baru, dan 3 class baru. Gamenya juga melewati 100 juta kunjungan."],
+      en: ["Road to Area 51 Christmas pt 1", "The Christmas event with Snowflake Tokens, daily quests, a new ending and 3 new classes. The game also passed 100 million visits."],
+      rincian: {
+        id: ["Ending baru: developer hanya menulis \"NEW ENDING???\", dan pemain menemukan The Mountain", "3 class baru: Foreman, Hotshot, dan Astronaut", "Daily quests: hadiahnya Stamps", "Advent Calendar: hadiah gratis tiap hari", "Musuh Natal terbatas: menjatuhkan Snowflake Tokens untuk roda hadiah", "Crewmate baru yang bisa diselamatkan", "Giant baru untuk dikalahkan", "2 kendaraan Natal di Garage: ToyTruck dan FrostLine51", "Pohon Natal dekat toko: NPC-nya memberi hadiah gratis", "Banyak bug diperbaiki"],
+        en: ["New ending: the developer only wrote \"NEW ENDING???\", and players found The Mountain", "3 new classes: Foreman, Hotshot and Astronaut", "Daily quests: they pay Stamps", "Advent Calendar: free rewards every day", "Limited time Christmas enemies: they drop Snowflake Tokens for the reward wheel", "A new crewmate to rescue", "A new giant to defeat", "2 Christmas vehicles in the garage: ToyTruck and FrostLine51", "Christmas tree near the shops: its NPC gives free rewards", "Many bug fixes"],
+      } },
+    { waktu: "2026-12-12T22:01:00Z", besar: true, kode: ["100KLAUNCH", "THANKYOU", "UPD51"],
+      id: ["Road to Area 51 Update 1", "Lobby dirombak total, vehicle customization, 2 class baru, dan ending baru. Hari itu juga gamenya melewati 100 ribu pemain bersamaan."],
+      en: ["Road to Area 51 Update 1", "A fully reworked lobby, vehicle customization, 2 new classes and new endings. That same day the game passed 100 thousand players at once."],
+      rincian: {
+        id: ["Ending baru: dirahasiakan developer, tapi badge Took the City Back dan Moonshot dibuat pada hari yang sama", "2 class baru: menurut pemain, Rocket Scientist dan Speedster", "Vehicle customization: ada tempat parkir untuk memamerkannya", "Hovercraft offroad", "Lobby: tata letak dan tampilannya baru semua", "Crate baru dengan item yang lebih baik", "Kendaraan baru di Garage", "Loot Mythical", "Banyak peningkatan gameplay"],
+        en: ["New endings: the developer kept them secret, but the Took the City Back and Moonshot badges were created that same day", "2 new classes: Rocket Scientist and Speedster, according to players", "Vehicle customization: with a parking lot for showing off", "Offroad hovercraft", "Lobby: a brand new layout and visuals", "A new crate with improved items", "New vehicles in the garage", "Mythical loot", "Tons of gameplay enhancements"],
+      } },
+    { waktu: "2026-12-08T20:50:00Z", kode: [],
+      id: ["Perbaikan bug dan Potato mode", "Patch kecil untuk server baru, terutama untuk performa."],
+      en: ["Bug fixes and Potato mode", "A small patch for new servers, mostly about performance."],
+      rincian: {
+        id: ["Potato mode: tersedia di semua perangkat", "Solo run: keluar lalu masuk lagi sudah diperbaiki", "Tampilan inspect kendaraan yang baru", "Performa ditingkatkan", "Cosmic Racer: posisi crew dan upgrade scrap diperbaiki", "Bug kecil lain diperbaiki"],
+        en: ["Potato mode: on all devices", "Solo runs: leaving and rejoining is fixed", "A new inspect look for vehicles", "Performance improvements", "Cosmic Racer: crew member and scrap upgrade placement fixed", "Other minor bug fixes"],
+      } },
+    { waktu: "2026-12-08T02:41:00Z", kode: [],
+      id: ["Kode khusus 5 ribu like", "Developer menaruh kode khusus di papan like di lobby. Target berikutnya saat itu 7.500 like."],
+      en: ["A special code for 5 thousand likes", "The developer put a special code on the like sign in the lobby. The next goal at the time was 7,500 likes."] },
+    { waktu: "2026-12-06T21:15:00Z", besar: true, kode: ["LAUNCH30", "OGFLAG", "MORESTAMPS"],
+      id: ["Release Patch 1", "Patch pertama sesudah gamenya melewati 30 ribu pemain, dengan lebih dari 50 perbaikan bug dan tiga kode pertama."],
+      en: ["Release Patch 1", "The first patch after the game passed 30 thousand players, with over 50 bug fixes and the first three codes."],
+      rincian: {
+        id: ["Index: boss dan musuh yang kamu temui tercatat, dengan hadiahnya", "Mobil sport terbatas dengan boost dan turret tersembunyi", "Konsol: sekarang didukung", "Mobile: kontrolnya lebih baik dan bisa diatur", "Lebih dari 50 perbaikan bug dan kenyamanan bermain"],
+        en: ["Index: tracks the bosses and enemies you meet, with rewards", "A limited sports car with a boost and a hidden turret", "Console: now supported", "Mobile: better controls that you can customize", "Over 50 bug fixes and quality of life changes"],
+      } },
+  ],
+};

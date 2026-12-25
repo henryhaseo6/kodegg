@@ -178,6 +178,12 @@ export const ROBLOX_HOWTO_PIN = {
 // kalimat penghubungnya saja; nama akun/developer TIDAK diterjemahkan.
 // Keyed by game id.
 export const ROBLOX_REDEEM_NOTE = {
+  // "be sure to be in a new server and in the group to use" (#announcements, 6 Des 2026); "Must join group to redeem codes." (#update-log).
+  "road-to-area-51": {
+    en: "You must join the Road to Area 51 group on Roblox to redeem codes. If a new code fails, try a new server.",
+    id: "Kamu harus bergabung dengan grup Roblox Road to Area 51 dulu. Kalau kode baru ditolak, coba masuk ke server yang baru.",
+    links: [{ label: "Road to Area 51", url: "https://www.roblox.com/communities/51718762" }],
+  },
   // Angka 5 dari Roblox Den; developer menulis "a certain amount of wins in-game" (#announcements, 2 Mar 2025).
   "skibidi-tower-defense": {
     en: "You need at least 5 wins before you can redeem codes.",

@@ -398,6 +398,19 @@ export const PENGUMUMAN_MANUAL = [
     return { game: "skibidi-tower-defense", platform: "roblox", waktu, server: `Skibidi Tower Defense #${n}`, dariTeks: true, url: `https://discord.com/channels/1178626048821313586/${k}/${id}`, teks,
       kode: kode.map(([code, reward = null]) => ({ code, reward })) };
   }),
+  // Road to Area 51 — #announcements (ekspor pemilik situs 25 Des 2026). Developernya tak menulis hadiah maupun masa berlaku. Tiga kode
+  // 6 Des sudah dicatat mati oleh tiga situs lain. Pengumuman 19 Des menulis XMASSNOW, tapi enam situs mencatat XMASSMOKE (knalpot salju)
+  // di tempat yang sama: kemungkinan salah ketik, jadi XMASSNOW tidak dijadikan kode sendiri, cuma disebut di catatan ejaannya.
+  // `masihAktif` kode 24 Des: RoCodes dan Beebom masih mencatatnya aktif 25 Des; Den menghapusnya karena menyajikan halaman kosong ke bot.
+  ...[
+    { waktu: "2026-12-06T21:17:12Z", id: "1579245351699746849", mati: true, kode: ["LAUNCH30", "OGFLAG", "MORESTAMPS"], teks: "We have some codes for you guys to use be sure to be in a new server and in the group to use:\n\nLAUNCH30\n\nOGFLAG\n\nMORESTAMPS" },
+    { waktu: "2026-12-12T22:01:10Z", id: "1581430740351058133", kode: ["100KLAUNCH", "THANKYOU", "UPD51"], teks: "We have some codes for you guys to say thank you for all of the support so far!\n\n100KLAUNCH\nTHANKYOU\nUPD51" },
+    { waktu: "2026-12-19T22:01:58Z", id: "1583967658033025116", kode: ["XMASPT1", "XMASFLAG", "HAPPYXMAS", "100M"], teks: "We have some codes for you guys to say thank you for all of the support so far!\n\nXMASPT1\nXMASFLAG\nXMASSNOW\nHAPPYXMAS\n100M" },
+    { waktu: "2026-12-24T22:01:41Z", id: "1585779525005082755", masihAktif: "2026-12-25T11:57:00Z", kode: ["MERRYXMAS", "NORTHPOLE", "XMASFLAG"], teks: "We have some codes for you guys to say thank you for all of the support so far!\n\nMERRYXMAS\nNORTHPOLE\nXMASFLAG" },
+  ].map(({ id, kode, ...e }) => ({
+    game: "road-to-area-51", platform: "roblox", server: "Road to Area 51 #announcements", dariTeks: true, ...e,
+    url: `https://discord.com/channels/1575963981313474720/1575966903778672691/${id}`, kode: kode.map((code) => ({ code })),
+  })),
   // Doomsday Defense — #codes (ekspor pemilik situs 25 Des 2026). Isinya cuma kode, tanpa hadiah dan masa berlaku. Pesan teratasnya
   // "These will expire next update!" tak menyebut kode yang mana: jadi catatan di halamannya, bukan endsAt. Update 3 dijadwalkan 30 Des
   // 17.00 UTC → cek kode lama sesudah itu.
