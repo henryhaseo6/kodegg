@@ -1094,14 +1094,30 @@ export const PENGUMUMAN_MANUAL = [
   ].map(({ id, ...e }) => ({ game: "attack-on-titan-revolution", platform: "roblox", server: "Attack on Titan Revolution [AoTR] #announcements", url: `https://discord.com/channels/1035306790222561414/1156739228235993088/${id}`, ...e })),
   // Kode lamanya yang sudah mati: riwayat-aotr.mjs.
   ...RIWAYAT_AOTR,
-  // Practical Basketball (Roblox) — Practical's Games #announcements, sebelum Follow
-  // tersambung (17 Des 2026). Dari 13 kode di screenshot (#announcements + #updates,
-  // 31 Okt–6 Des) hanya dua ini yang masih dicatat aktif sumber; sisanya sudah di arsip.
+  // Practical Basketball (Roblox) — Practical's Games #announcements (A) dan #updates (U), ekspor pemilik situs 25 Des 2026; Follow-nya baru
+  // tersambung hari itu, dan Den maupun RoCodes belum mencatat ketiga kode Natalnya. `masihAktif`: BloxArchive dan GachaPocket (25 Des) mencatat
+  // keempat kode Desember aktif. Hadiah CHRISTMAS2026 dan XMASUPDATE dari dua daftar itu (developer tak menulisnya); hadiah RELEASE,
+  // SORRYFORINCONVENIENCE, dan 100KCCUPLS dari Den. `mati`: ditandai Expired oleh Den, tanggalnya lewat (SORRYFORBUGS), atau dilaporkan gagal
+  // pemain. 500KMEMBERS masih diperdebatkan, jadi MUNGKIN HABIS.
   ...[
-    { waktu: "2026-12-06T04:03:23Z", id: "1578985183086903380", teks: "@everyone\n\nCode: **QUICKUPDATE** - 15,000 Coins" },
-    { waktu: "2026-11-03T02:35:01Z", id: "1567004144055881902",
-      teks: "@everyone\n\n# Thank You for 100K Likes & 500K Group Members!\nWe've officially reached 100,000 Likes and 500,000 Group Members! To celebrate these milestones, we're releasing two new codes as a thank you for your continued support!\n\nCode: **100KLIKES**\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Reputation\n- Basketballs Banner\n\nCode: **500KMEMBERS**\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Badge EXP\n- Scheme Banner\n\nWe appreciate everyone's continued support of Practical Basketball. Thank you for helping us reach these milestones, and we look forward to bringing you more updates and content!\n\n**IMPORTANT:** To redeem these codes, make sure you've joined our Roblox group, liked the game, and entered a new server (or your Private Gym)" },
-  ].map(({ id, ...e }) => ({ game: "practical-basketball", platform: "roblox", server: "Practical's Games #announcements", url: `https://discord.com/channels/1060059704925098054/1060071649870884885/${id}`, ...e })),
+    { waktu: "2026-12-25T04:20:00Z", id: "1585874864378486885", masihAktif: "2026-12-25T13:40:00Z", teks: "Code: XMAS2026\n\n30,000 Coins\n100 Tickets\n2x Coins, Badges, Rep (5 Games Each)", kode: { XMAS2026: "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)" } },
+    { waktu: "2026-12-19T00:05:00Z", id: "1583636393438089217", masihAktif: "2026-12-25T13:40:00Z", teks: "Code: CHRISTMAS2026\nCode: XMASUPDATE", kode: { CHRISTMAS2026: "15,000 Coins", XMASUPDATE: "15,000 Coins" } },
+    { waktu: "2026-12-06T04:03:23Z", id: "1578985183086903380", masihAktif: "2026-12-25T13:40:00Z", teks: "Code: QUICKUPDATE - 15,000 Coins", kode: { QUICKUPDATE: "15,000 Coins" } },
+    { waktu: "2026-11-27T01:09:00Z", id: "1575679986382405633", mati: true, teks: "Code:THANKSGIVINGDAY\n20,000 coins", kode: { THANKSGIVINGDAY: "20,000 Coins" } },
+    { waktu: "2026-11-20T23:09:00Z", id: "1573475317778088200", kanal: "updates", mati: true, teks: "Code: THANKSGIVING2026 – 15,000 Coins and 2x Badge XP for 3 games\nCode: NEWPARK - 10K Coins", kode: { THANKSGIVING2026: "15,000 Coins and 2x Badge XP for 3 games", NEWPARK: "10K Coins" } },
+    { waktu: "2026-11-19T04:47:00Z", id: "1572835663911329843", mati: true, teks: "Code: SORRYFORINCONVENIENCE", kode: { SORRYFORINCONVENIENCE: "5,000 Coins" } },
+    { waktu: "2026-11-15T04:02:00Z", id: "1571374810854858843", kanal: "updates", mati: true, teks: "Code: YOUGOTMAIL – 7,500 Coins and Blueprint Banner\nCode: WEGUARDPOST – 7,500 Coins and 2x Badge XP for 5 games", kode: { YOUGOTMAIL: "7,500 Coins and Blueprint Banner", WEGUARDPOST: "7,500 Coins and 2x Badge XP for 5 games" } },
+    { waktu: "2026-11-07T00:45:00Z", id: "1568426249318174912", kanal: "updates", mati: true, teks: "Code: 100KCCUPLS", kode: { "100KCCUPLS": "10,000 Coins and 50 Tickets" } },
+    { waktu: "2026-11-03T02:35:01Z", id: "1567004144055881902", mati: true, teks: "Code: 100KLIKES\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Reputation\n- Basketballs Banner", kode: { "100KLIKES": "5,000 Coins, 25 Tickets, 5 Games of 2x Reputation, Basketballs Banner" } },
+    { waktu: "2026-11-03T02:35:01Z", id: "1567004144055881902", cek: true, teks: "Code: 500KMEMBERS\n- 5,000 Coins\n- 25 Tickets\n- 5 Games of 2x Badge EXP\n- Scheme Banner", kode: { "500KMEMBERS": "5,000 Coins, 25 Tickets, 5 Games of 2x Badge EXP, Scheme Banner" } },
+    { waktu: "2026-11-01T14:04:00Z", id: "1566452789679366275", kanal: "updates", mati: true, berlaku: "2026-11-05T00:00:00Z", teks: "Added code \"SORRYFORBUGS\" for 10,000 Coins (Applied in new servers) (Valid until 11/4/26)", kode: { SORRYFORBUGS: "10,000 Coins" } },
+    { waktu: "2026-10-31T16:39:00Z", id: "1566129464201707602", kanal: "updates", mati: true, teks: "Added code 100M (10K Coins, 50 Tickets, 3 2x Coin Tokens, and a free banner)", kode: { "100M": "10K Coins, 50 Tickets, 3 2x Coin Tokens, and a free banner" } },
+    { waktu: "2026-10-30T22:00:00Z", id: "1565847776535904286", mati: true, teks: "Make sure to redeem the code `RELEASE` for some free rewards!", kode: { RELEASE: "5,000 Coins and 2x Coins Boost (2 Games)" } },
+  ].map(({ id, kanal = "announcements", cek, kode, ...e }) => ({
+    game: "practical-basketball", platform: "roblox", server: `Practical's Games #${kanal}`, dariTeks: true, ...e,
+    url: `https://discord.com/channels/1060059704925098054/${kanal === "updates" ? "1060071831622668358" : "1060071649870884885"}/${id}`,
+    kode: Object.entries(kode).map(([code, reward]) => ({ code, reward, ...(cek ? { cek: true } : {}) })),
+  })),
   // The Legend of Neverland — #random-giveaway, sebelum Follow tersambung (screenshot
   // pemilik situs 18 Des 2026: 42 pengumuman berkode di #important, #official-news,
   // #event, #random-giveaway, Sep 2022–Nov 2026). Yang masih berlaku GOBBLE26 dan XMAS2026 (forward 24 Des 2026);

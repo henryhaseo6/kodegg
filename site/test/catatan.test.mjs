@@ -1044,6 +1044,30 @@ test("Skibidi Tower Defense: 14 kode resmi tercatat, superbased dan CHRISTMAS202
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Practical Basketball: 4 kode Desember aktif, 500KMEMBERS mungkin habis, sisanya mati, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
+  const id = "practical-basketball", c = catatanGame(id), manual = pesanManual().filter((p) => p.game === id);
+  const d = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T15:00:00Z"), manual });
+  assert.deepEqual(d.aktif.get(id).map((k) => k.code).sort(), ["CHRISTMAS2026", "QUICKUPDATE", "XMAS2026", "XMASUPDATE"]);
+  assert.equal(d.aktif.get(id).find((k) => k.code === "XMAS2026").reward, "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)");
+  const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  assert.equal(resmi.length, 16);
+  assert.deepEqual(manual.filter((p) => p.kode.some((k) => k.cek)).flatMap((p) => p.kode.map((k) => k.code)), ["500KMEMBERS"]);
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  assert.equal(c.angka.find((a) => a.judul.en.startsWith("All 18 takeovers")).baris.length, 18);
+  const syarat = c.angka.filter((a) => a.judul.en.startsWith("Badge requirements"));
+  assert.equal(syarat.reduce((n, a) => n + a.baris.length, 0), 27, "jumlah badge di deskripsi panduannya");
+  const ikon = c.tabel[0].data.en.map((r) => c.tabel[0].ikon.url(r[0])).filter(Boolean);
+  assert.equal(ikon.length, 4);
+  for (const b of [...ikon, ...c.update.flatMap((u) => (u.gambar ? [u.gambar.src] : []))]) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+});
+
 test("Fish for Secret Animals: 16 kode resmi aktif dengan ejaan aslinya, tabel lengkap, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
