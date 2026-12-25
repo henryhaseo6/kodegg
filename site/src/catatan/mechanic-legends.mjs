@@ -30,8 +30,8 @@ export default {
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
   diperbarui: "2026-12-25T15:23:00Z",
   ringkas: t(
-    "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya memberi uang game, dan biasanya muncul saat ada update baru.",
-    "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes give in-game cash and usually arrive with a new update.",
+    "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya biasanya memberi uang game, dan muncul saat ada update baru.",
+    "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes usually give in-game cash and arrive with a new update.",
   ),
   mendatang: [
     {
@@ -75,7 +75,7 @@ export default {
     },
     {
       judul: t("Mesin yang cocok untuk tiap mobil", "Which engines fit each car"),
-      ket: t("Tabel resmi developer, 25 Desember. Takumi Tenrai Circuit belum ada di tabel itu.", "The developer's own table from 25 December. The Takumi Tenrai Circuit is not in it yet."),
+      ket: t("Tabel resmi developer, 25 Desember. Takumi Tenrai Circuit dan Takumi S320 tidak ada di tabel itu.", "The developer's own table from 25 December. The Takumi Tenrai Circuit and Takumi S320 are not in it."),
       baris: [
         swap("Akiro XNR", I6, I4, V8),
         swap("Avelin B10", "5.2L V10", I4, I6, V8),
@@ -104,7 +104,7 @@ export default {
         { nama: "Avelin Vektor GT", id: "Hanya di Christmas Junkyard, sejak 22 Desember. Supercar 2007 dengan mesin 5.4L V8. Developer menyebutnya Epic, dengan perkiraan nilai sekitar $400k.", en: "Only in the Christmas Junkyard, since 22 December. A 2007 supercar with a 5.4L V8. The developer calls it an Epic, with an estimated value of about $400k." },
         { nama: "Avelin Vektor GT Aero", id: "SUPER RARE sejak 22 Desember. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan menjadi hadiah paling langka di Christmas Auction Garage. Mesinnya 5.4L V8.", en: "SUPER RARE, added on 22 December. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and is the rarest prize in the Christmas Auction Garage. It has a 5.4L V8." },
         { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan bisa muncul dalam 2 warna Natal.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and can come in 2 Christmas colors." },
-        { nama: "Takumi Tenrai Circuit", id: "Dijual di exclusive shop untuk waktu terbatas, sejak 25 Desember. Developer tidak menyebut kapan mobil ini keluar dari sana.", en: "In the exclusive shop for a limited time, since 25 December. The developer has not said when it leaves." },
+        { nama: "Takumi Tenrai Circuit", id: "Ada di exclusive shop untuk waktu terbatas, diumumkan 25 Desember. Developer tidak menyebut kapan mobil ini keluar dari sana.", en: "In the exclusive shop for a limited time, announced on 25 December. The developer has not said when it leaves." },
         { nama: "Avelin Vektor Speedster", id: "Hanya di Store, dan keluar dari sana 27 Desember (WIB). Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang bisa dicat warna sendiri.", en: "Only in the Store, and it leaves on 27 December (UTC). A 2009 supercar with no roof, in 4 colorways, with a helmet you can paint its own color." },
         { nama: "Tahara Tracer", id: "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.", en: "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors." },
         { nama: "Nisho Zenith Apex-R", id: "Junkyard dan Auction Garage. Versi Apex-R NSM SUPER RARE.", en: "Junkyard and Auction Garages. The Apex-R NSM version is SUPER RARE." },
@@ -219,7 +219,7 @@ export default {
   update: [
     { waktu: "2026-12-25T14:22:44Z", kode: [], url: "https://discord.com/channels/1491314257126756352/1569478213246255104/1586026416611528746",
       id: ["Tabel engine swap yang baru", "Developer membagikan daftar baru mobil dan mesin yang cocok, sekarang termasuk mobil yang keluar sesudah Oktober."],
-      en: ["New engine swap table", "The developer shared a new list of cars and the engines that fit them, now with the cars released after October."],
+      en: ["New engine swap table", "The developer shared a new list of cars and the engines that fit them, now including cars released after October."],
       rincian: {
         id: ["Mizora MT7: bisa memakai 1.6L Inline-4, 2.6L Inline-6, atau 5.7L V8", "Nisho Revela S: bisa memakai 2.6L Inline-6, 5.7L V8, atau 1.3L Twin-Rotor", "Nisho Zenith Apex-R: selain 1.3L Twin-Rotor, juga 1.6L Inline-4, 2.6L Inline-6, dan 5.7L V8", "Hanya mesin bawaan: 18 mobil, termasuk Brawler Venom, Hoshin Pei, dan Takumi Tenrai"],
         en: ["Mizora MT7: takes the 1.6L Inline-4, 2.6L Inline-6 or 5.7L V8", "Nisho Revela S: takes the 2.6L Inline-6, 5.7L V8 or 1.3L Twin-Rotor", "Nisho Zenith Apex-R: besides the 1.3L Twin-Rotor, also the 1.6L Inline-4, 2.6L Inline-6 and 5.7L V8", "Stock engine only: 18 cars, including the Brawler Venom, Hoshin Pei and Takumi Tenrai"],
