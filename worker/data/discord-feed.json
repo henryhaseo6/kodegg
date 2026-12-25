@@ -14989,7 +14989,19 @@
    "kandidat": [],
    "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273409650333444&set=a.122128992728333444&type=3 ! 🎄 Merry Christmas! ✨ 🎅 Looks like Santa was scrolling through wish list after all! He left a little Kingshot just posted a photo on Facebook! Po",
    "ai": true,
-   "gambarSejak": "2026-12-25T12:42:18.156Z"
+   "gambarSejak": "2026-12-25T12:42:18.156Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "endsAt": "2026-12-29T23:59:59.000Z",
+    "tanpaKode": true,
+    "waktu": "2026-12-25T13:30:36.156Z",
+    "gambar": 1,
+    "jejak": [
+     "KingshO+",
+     "MERRY CHRISTMAS!"
+    ]
+   }
   },
   {
    "id": "1585999955338989599",
@@ -15066,7 +15078,29 @@
    "kandidat": [],
    "cuplikan": "🎄 NTE Discord Holiday Giveaways Are Here! Closing out the year with a week of daily server raffles. Every day during the event, we'll draw 10 lucky Appraisers on the NTE Discord to receive an in-game holiday gift! <#1585995551730696296> 🎁 Schedule Dec 25, 2026 – Dec 31, 2026 1 ",
    "gambarSejak": "2026-12-25T13:01:23.135Z",
-   "ai": true
+   "ai": true,
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "endsAt": "2027-01-23T15:59:59.000Z",
+    "tanpaKode": true,
+    "waktu": "2026-12-25T13:30:51.044Z",
+    "gambar": 1,
+    "jejak": [
+     "NTE",
+     "NEVERNESS TOEVERNESS",
+     "NEVER",
+     "SS",
+     "TO",
+     "N",
+     "ESS",
+     "NTE Discord Holiday",
+     "Giveaways Aré Here",
+     "Schedule: Dec 25, 2026 - Dec 31, 2026",
+     "© Hotta Studio, a Perfect World Company.",
+     "777"
+    ]
+   }
   },
   {
    "id": "1586004743522881573",
