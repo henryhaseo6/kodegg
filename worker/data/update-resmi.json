@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:18:01.460Z",
+ "updatedAt": "2026-12-25T05:42:34.504Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7439,6 +7439,41 @@
   ],
   "toilet-tower-defense": [
    {
+    "id": "1585894215458492589",
+    "waktu": "2026-12-25T05:26:56.514Z",
+    "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1585891577489002587",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Day Mini-Update",
+     "en": "Christmas Day Mini-Update"
+    },
+    "isi": {
+     "id": "Aurora Titan TV Man hanya tersedia 24 jam dan jadi satu-satunya unit yang bisa memukul Astro Toilet tersembunyi. Ada juga dua Admin Abuse pada 1 PM EST dan 11 PM EST.",
+     "en": "Aurora Titan TV Man is only available for 24 hours and is the only unit that can hit hidden Astro Toilets. There are also two Admin Abuses at 1 PM EST and 11 PM EST."
+    },
+    "rincian": {
+     "id": [
+      "Aurora Titan TV Man: unit eksklusif baru, hanya 24 jam, 180.000 DPS di level maksimal",
+      "Christmas Pack: hanya 24 jam, isinya 250 Toilet Shards, 1.000 Gems, 5.000 Coins, dan 3 Speaker Scientist Crate",
+      "Admin Abuse: pada 1 PM EST dan 11 PM EST, dengan unit gratis rahasia dan kode di keduanya",
+      "Hadiah pohon Natal: bisa dibuka mulai 10 AM EST, lalu quest hadiahnya berakhir. Yang terlewat masih bisa dibuka sampai event Christmas berakhir pada 6 Januari",
+      "Santa Gift Drops: tiap jam Santa TV Man terbang lewat dan melempar hadiah berisi 200 Coins, 100 Gems, atau 5 Toilet Shards",
+      "Boost: 2x Coins dan 5x Camera Token Luck sampai tengah malam",
+      "Perbaikan: portal Christmas baru, trade yang batal saat item banyak di kedua sisi, dan boost +10% Shiny Engineer Speakerman (diskon maksimal sekarang 27,5%)"
+     ],
+     "en": [
+      "Aurora Titan TV Man: new exclusive unit, 24 hours only, 180,000 DPS at max level",
+      "Christmas Pack: 24 hours only, contains 250 Toilet Shards, 1,000 Gems, 5,000 Coins and 3 Speaker Scientist Crates",
+      "Admin Abuse: at 1 PM EST and 11 PM EST, with a secret free unit and codes in both",
+      "Christmas tree gifts: can be opened starting 10 AM EST, then the gift questline ends. Missed gifts can still be opened until the Christmas event ends on January 6",
+      "Santa Gift Drops: every hour Santa TV Man flies over and throws gifts with 200 Coins, 100 Gems or 5 Toilet Shards",
+      "Boosts: 2x Coins and 5x Camera Token Luck until midnight",
+      "Fixes: new Christmas portal, trades cancelling with many items on both sides, and the Shiny Engineer Speakerman +10% boost (max discount is now 27.5%)"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1581370091923156125",
     "waktu": "2026-12-12T18:00:10.350Z",
     "url": "https://www.roblox.com/events/5234978243423109682",
@@ -9454,7 +9489,8 @@
   "1585886619272216679": "decaceaf16dd",
   "1585886315566858322": "9ec2d902337c",
   "1585886407497486367": "4b60d694a87a",
-  "1585887760495935551": "8182243186c7"
+  "1585887760495935551": "8182243186c7",
+  "1585894215458492589": "b5419814358d"
  },
  "ditahan": []
 }
