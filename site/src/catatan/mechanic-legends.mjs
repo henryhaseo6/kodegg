@@ -1,8 +1,9 @@
 // Catatan KodeGG untuk Mechanic Legends (Roblox, grup Wrench Work 229375011). Bahan: #announcements, #sub-announcements, dan
 // #game-codes Discord resminya (22 Okt sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
-// dan API publik Roblox (hari yang sama). Update Natal: pengumuman lengkap 22 Des 2026 11:03 UTC, penjelasan Christmas Junkyard 12:17 UTC (peluang mobil dari gambar layar game di pesan itu); akhir event-nya dari halaman event Roblox. Update kecil 23 Des 2026: pengumuman 09:18 UTC.
+// dan API publik Roblox (hari yang sama). Update Natal: pengumuman lengkap 22 Des 2026 11:03 UTC, penjelasan Christmas Junkyard 12:17 UTC (peluang mobil dari gambar layar game di pesan itu); akhir event-nya dari halaman event Roblox. Update kecil 23 Des 2026: pengumuman 09:18 UTC. Tabel mesin baru dan Takumi Tenrai Circuit: pengumuman 25 Des 2026, 14:22 dan 10:00 UTC.
 //
-// Tabel engine swap = tabel resmi 29 Okt + kecocokan 1.3L Twin-Rotor dari update 7 Des. Tabel "Mobil pertama" BUKAN dari developer:
+// Tabel engine swap = tabel resmi 25 Des, menggantikan yang 29 Okt. Di sana "Nisho Revala S", "Tahara Traser", "Reizan Tenrai", dan "Avelin Speedster";
+// dipakai nama dari pengumuman update-nya (Nisho Revela S, Tahara Tracer, Takumi Tenrai, Avelin Vektor Speedster). Tabel "Mobil pertama" BUKAN dari developer:
 // faktanya dari tiga panduan pemain di web yang isinya cocok, ditulis ulang. Batas $250,000 untuk High-End Buyer cuma dari satu panduan
 // (developer menyebut pembelinya, bukan batasnya). Sengaja TIDAK ditulis: harga Robux, nama staf dan tester, lowongan, aturan server.
 // Tak ada yang diuji di dalam game.
@@ -27,10 +28,10 @@ export default {
   },
   gambarMilik: "Wrench Work",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-24T05:18:00Z",
+  diperbarui: "2026-12-25T15:23:00Z",
   ringkas: t(
-    "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya memberi uang game, dan biasanya muncul saat ada update baru.",
-    "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes give in-game cash and usually arrive with a new update.",
+    "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya biasanya memberi uang game, dan muncul saat ada update baru.",
+    "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes usually give in-game cash and arrive with a new update.",
   ),
   mendatang: [
     {
@@ -40,8 +41,8 @@ export default {
     },
     {
       sampai: "2027-01-01T04:00:00Z",
-      id: ["Christmas Auction, 27 Desember pukul 08.00 WIB", "Jamnya dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Mobil yang dilelang belum diumumkan."],
-      en: ["Christmas Auction, 27 December 01:00 UTC", "The time is from its Roblox event page, until 1 January 04:00 UTC. The cars up for auction have not been announced yet."],
+      id: ["Christmas Auction, 27 Desember pukul 08.00 WIB", "Jamnya dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Developer menjanjikan mobil eksklusif, dan mungkin satu kendaraan one-off, tanpa menyebut nama mobilnya."],
+      en: ["Christmas Auction, 27 December 01:00 UTC", "The time is from its Roblox event page, until 1 January 04:00 UTC. The developer promises exclusive cars, and maybe a one-off vehicle, without naming them."],
     },
     {
       sampai: "2026-12-31T17:00:00Z",
@@ -49,7 +50,9 @@ export default {
       en: ["The Christmas Event ends on 31 December at 17:00 UTC", "The date is from its Roblox event page. The top 250 on the Candy Cane Leaderboard when it ends win the Christmas Go-Kart."],
     },
   ],
-  ejaan: [],
+  ejaan: [
+    { kode: "CANDYCANE", id: "huruf besar semua di pengumuman update 22 Desember, tapi candycane di ucapan Natal 24 Desember. Kalau satu ditolak, coba yang satunya", en: "all capitals in the 22 December update post, but candycane in the 24 December Christmas message. If one is rejected, try the other" },
+  ],
   ditolak: t(
     "Yang diumumkan developer sejak 22 Desember hanya CANDYCANE dan TheBestGift. Tujuh kode sebelumnya sudah ditandai mati di daftar resminya, termasuk ROLLRACE dan sorryforthewait.",
     "The only codes announced since 22 December are CANDYCANE and TheBestGift. The seven earlier codes are marked as inactive on the official list, including ROLLRACE and sorryforthewait.",
@@ -72,7 +75,7 @@ export default {
     },
     {
       judul: t("Mesin yang cocok untuk tiap mobil", "Which engines fit each car"),
-      ket: t("Tabel resmi developer, 29 Oktober, ditambah mesin rotary dari update 7 Desember. Mobil yang rilis sesudahnya belum ada di tabel itu.", "The developer's own table from 29 October, plus the rotary engine from the 7 December update. Cars released later are not in it yet."),
+      ket: t("Tabel resmi developer, 25 Desember. Takumi Tenrai Circuit dan Takumi S320 tidak ada di tabel itu.", "The developer's own table from 25 December. The Takumi Tenrai Circuit and Takumi S320 are not in it."),
       baris: [
         swap("Akiro XNR", I6, I4, V8),
         swap("Avelin B10", "5.2L V10", I4, I6, V8),
@@ -83,12 +86,14 @@ export default {
         swap("Fujiro RXT", I4, I6, V8),
         swap("Hoshin Metro", I4, I6, V8),
         swap("Mizora Miora", I4, I6, V8, ROT),
+        swap("Mizora MT7", ROT, I4, I6, V8),
         swap("Mizora MT8", I6, I4, V8, ROT),
         swap("Nisho Zenith R", I6, I4, V8, ROT),
-        swap("Nisho Zenith Apex-R", "3.8L twin-turbo V6", ROT),
+        swap("Nisho Zenith Apex-R", "3.8L twin-turbo V6", ROT, I4, I6, V8),
+        swap("Nisho Revela S", I4, I6, V8, ROT),
         swap("Tahara Strata", I6, I4, V8, ROT),
         swap("Vendetta XR", V8, I4, I6),
-        { nama: t("Hanya mesin bawaan", "Stock engine only"), id: "Falken Crest, Falken R64 Turbo, Ferrucna Taurino, Hudson LM, dan Nisho Z630.", en: "Falken Crest, Falken R64 Turbo, Ferrucna Taurino, Hudson LM and Nisho Z630." },
+        { nama: t("Hanya mesin bawaan", "Stock engine only"), id: "Avelin Vektor Speedster, Avelin Vektor GT, Avelin Vektor GT Aero, Brawler Venom, Brawler Venom ATK, Falken Crest, Falken R64 Turbo, Falken Strada GT, Falken Veloce GT, Ferrucna Taurino, Hudson LM, Hoshin Pei, Nisho Z630, Takumi Tenrai, Tahara Tracer, Vendetta Capo, Varenza Prisma Evoluzione, dan Varenza Prisma Evoluzione GT-S.", en: "Avelin Vektor Speedster, Avelin Vektor GT, Avelin Vektor GT Aero, Brawler Venom, Brawler Venom ATK, Falken Crest, Falken R64 Turbo, Falken Strada GT, Falken Veloce GT, Ferrucna Taurino, Hudson LM, Hoshin Pei, Nisho Z630, Takumi Tenrai, Tahara Tracer, Vendetta Capo, Varenza Prisma Evoluzione and Varenza Prisma Evoluzione GT-S." },
         { nama: "V10 & V12", id: "Belum bisa dipasang di mobil lain. Developer bilang ukurannya yang membuat sulit.", en: "They cannot go into other cars yet. The developer says their size is what makes it hard." },
       ],
     },
@@ -99,6 +104,7 @@ export default {
         { nama: "Avelin Vektor GT", id: "Hanya di Christmas Junkyard, sejak 22 Desember. Supercar 2007 dengan mesin 5.4L V8. Developer menyebutnya Epic, dengan perkiraan nilai sekitar $400k.", en: "Only in the Christmas Junkyard, since 22 December. A 2007 supercar with a 5.4L V8. The developer calls it an Epic, with an estimated value of about $400k." },
         { nama: "Avelin Vektor GT Aero", id: "SUPER RARE sejak 22 Desember. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan menjadi hadiah paling langka di Christmas Auction Garage. Mesinnya 5.4L V8.", en: "SUPER RARE, added on 22 December. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and is the rarest prize in the Christmas Auction Garage. It has a 5.4L V8." },
         { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan bisa muncul dalam 2 warna Natal.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and can come in 2 Christmas colors." },
+        { nama: "Takumi Tenrai Circuit", id: "Ada di exclusive shop untuk waktu terbatas, diumumkan 25 Desember. Developer tidak menyebut kapan mobil ini keluar dari sana.", en: "In the exclusive shop for a limited time, announced on 25 December. The developer has not said when it leaves." },
         { nama: "Avelin Vektor Speedster", id: "Hanya di Store, dan keluar dari sana 27 Desember (WIB). Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang bisa dicat warna sendiri.", en: "Only in the Store, and it leaves on 27 December (UTC). A 2009 supercar with no roof, in 4 colorways, with a helmet you can paint its own color." },
         { nama: "Tahara Tracer", id: "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.", en: "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors." },
         { nama: "Nisho Zenith Apex-R", id: "Junkyard dan Auction Garage. Versi Apex-R NSM SUPER RARE.", en: "Junkyard and Auction Garages. The Apex-R NSM version is SUPER RARE." },
@@ -211,6 +217,16 @@ export default {
     en: ["Summarised from the announcements on the", "official Mechanic Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-25T14:22:44Z", kode: [], url: "https://discord.com/channels/1491314257126756352/1569478213246255104/1586026416611528746",
+      id: ["Tabel engine swap yang baru", "Developer membagikan daftar baru mobil dan mesin yang cocok, sekarang termasuk mobil yang keluar sesudah Oktober."],
+      en: ["New engine swap table", "The developer shared a new list of cars and the engines that fit them, now including cars released after October."],
+      rincian: {
+        id: ["Mizora MT7: bisa memakai 1.6L Inline-4, 2.6L Inline-6, atau 5.7L V8", "Nisho Revela S: bisa memakai 2.6L Inline-6, 5.7L V8, atau 1.3L Twin-Rotor", "Nisho Zenith Apex-R: selain 1.3L Twin-Rotor, juga 1.6L Inline-4, 2.6L Inline-6, dan 5.7L V8", "Hanya mesin bawaan: 18 mobil, termasuk Brawler Venom, Hoshin Pei, dan Takumi Tenrai"],
+        en: ["Mizora MT7: takes the 1.6L Inline-4, 2.6L Inline-6 or 5.7L V8", "Nisho Revela S: takes the 2.6L Inline-6, 5.7L V8 or 1.3L Twin-Rotor", "Nisho Zenith Apex-R: besides the 1.3L Twin-Rotor, also the 1.6L Inline-4, 2.6L Inline-6 and 5.7L V8", "Stock engine only: 18 cars, including the Brawler Venom, Hoshin Pei and Takumi Tenrai"],
+      } },
+    { waktu: "2026-12-25T10:00:16Z", kode: [], url: "https://discord.com/channels/1491314257126756352/1502177517770117251/1585960364258885643",
+      id: ["Takumi Tenrai Circuit dan lelang Natal", "Takumi Tenrai Circuit ada di exclusive shop untuk waktu terbatas. Christmas Exclusive Auction dimulai 27 Desember pukul 08.00 WIB, dengan mobil eksklusif dan mungkin satu kendaraan one-off."],
+      en: ["Takumi Tenrai Circuit and the Christmas auction", "The Takumi Tenrai Circuit is in the exclusive shop for a limited time. The Christmas Exclusive Auction starts on 27 December at 01:00 UTC, with exclusive cars and maybe a one-off vehicle."] },
     { waktu: "2026-12-23T09:18:09Z", kode: [], url: "https://discord.com/channels/1491314257126756352/1502177517770117251/1585224987755684013",
       id: ["Small Christmas Update", "Elf job membayar hampir 40% lebih banyak Candy Canes, dan mobil langka 3x lebih mungkin muncul di Christmas Junkyard. Avelin Vektor Speedster keluar dari Store 27 Desember pukul 07.00 WIB."],
       en: ["Small Christmas Update", "Elf jobs pay almost 40% more Candy Canes, and rare cars are 3x as likely in the Christmas Junkyard. The Avelin Vektor Speedster leaves the Store on 27 December at 00:00 UTC."],
