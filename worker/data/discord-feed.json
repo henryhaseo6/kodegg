@@ -15066,7 +15066,19 @@
    "kandidat": [],
    "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273409650333444&set=a.122128992728333444&type=3 ! 🎄 Merry Christmas! ✨ 🎅 Looks like Santa was scrolling through wish list after all! He left a little Kingshot just posted a photo on Facebook! Po",
    "ai": true,
-   "gambarSejak": "2026-12-25T12:22:19.137Z"
+   "gambarSejak": "2026-12-25T12:22:19.137Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "endsAt": "2026-12-29T23:59:59.000Z",
+    "tanpaKode": true,
+    "waktu": "2026-12-25T12:45:40.034Z",
+    "gambar": 1,
+    "jejak": [
+     "KingshO+",
+     "MERRY CHRISTMAS!"
+    ]
+   }
   },
   {
    "id": "1585994721267028081",
