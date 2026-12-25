@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:32:43.538Z",
+  "updatedAt": "2026-12-25T13:53:10.228Z",
   "counts": {
     "active": 108,
     "archived": 200
@@ -598,22 +598,6 @@
       "publishedAt": "2026-12-20T07:00:03.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
-      },
-      "excerpt": {
-        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
-        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
-      "url": "https://www.hoyolab.com/article/47881217",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-20T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -626,6 +610,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
       "url": "https://www.hoyolab.com/article/47881218",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
+      },
+      "excerpt": {
+        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
+        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
+      "url": "https://www.hoyolab.com/article/47881217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-20T04:00:04.000Z"
     },

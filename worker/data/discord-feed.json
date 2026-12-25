@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:32:17.600Z",
+ "updatedAt": "2026-12-25T13:52:47.182Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -23,7 +23,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1585955233865928766",
-  "1582830229150499087": "1585995381643419710",
+  "1582830229150499087": "1586014456343953484",
   "1583047144301006979": "1585989457448796285",
   "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585945270523265164",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586008144759492650",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1585966104671690753",
-  "1584114733475438642": "1586010805181091871",
+  "1584114733475438642": "1586017828580888658",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586004084375425226",
   "1584636479571886150": "1586012887229407253",
@@ -42,54 +42,6 @@
   "1586003492919709857": "1586006601339244568"
  },
  "pesan": [
-  {
-   "id": "1583860676793864195",
-   "waktu": "2026-12-19T14:56:52.056000+00:00",
-   "jenis": "follow",
-   "game": "100-days-at-sea",
-   "platform": "roblox",
-   "server": "100 Days at Sea #announcements🎉",
-   "kandidat": []
-  },
-  {
-   "id": "1583860703125708902",
-   "waktu": "2026-12-19T14:56:58.334000+00:00",
-   "jenis": "follow",
-   "game": "100-days-at-sea",
-   "platform": "roblox",
-   "server": "100 Days at Sea #updates📢",
-   "kandidat": []
-  },
-  {
-   "id": "1583865575984333051",
-   "waktu": "2026-12-19T15:16:20.114000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1583840815900528642",
-   "channelAsal": "Whiteout Survival #📱social_media_feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1164036946240436&set=a.244977714813035&type=3 After logging into the game, what’s the first thing you do everyday? 👀 🌲Gather resources 📋 Compl After logging into the game, what’s the first thing you"
-  },
-  {
-   "id": "1583867203344670721",
-   "waktu": "2026-12-19T15:22:48.107000+00:00",
-   "jenis": "follow",
-   "game": "fish-it",
-   "platform": "roblox",
-   "server": "Fish It! #📢┃game-updates",
-   "kandidat": []
-  },
-  {
-   "id": "1583867763104161954",
-   "waktu": "2026-12-19T15:25:01.564000+00:00",
-   "jenis": "follow",
-   "game": "fish-it",
-   "platform": "roblox",
-   "server": "Fish It! #🌠┃leaks",
-   "kandidat": []
-  },
   {
    "id": "1583881401873203476",
    "waktu": "2026-12-19T16:19:13.300000+00:00",
@@ -15262,7 +15214,7 @@
    "kandidat": [
     {
      "kode": "SANTAHEARD",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "VIP777Copy",
@@ -15283,6 +15235,84 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "MLBB × SpongeBob SquarePants collab items are making a LIMITED-TIME RETURN! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and"
+  },
+  {
+   "id": "1586014456343953484",
+   "waktu": "2026-12-25T13:35:13.116000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585991349646270570",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2136431765908492322 Astral Glamor | Astra Yao \"Music is magic!\" #HonkaiStarRail #StarRail #AstraYao ``💖40 🔁10``"
+  },
+  {
+   "id": "1586017440431739032",
+   "waktu": "2026-12-25T13:37:56.796Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1586015142867632188",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1170263618951102&set=a.244977714813035&type=3 Clarification Regarding Rumors of State of Power Gameplay Changes We have recently noticed rumors c Clarification Regarding Rumors of State of Power Gamepl",
+   "ai": true
+  },
+  {
+   "id": "1586017679905394850",
+   "waktu": "2026-12-25T13:44:45.058Z",
+   "game": "snipe-for-animals",
+   "platform": "roblox",
+   "server": "Snipe For Animals",
+   "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
+   "channelAsal": "Snipe For Animals #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎄 CHRISTMAS UPDATE — CANDY CANE DRIVE (12/25/2026) @everyone ### 🎁 MERRY CHRISTMAS EVERYONE! We've got some Christmas presents for you all! ❤️ ### 🍬 (NEW) CANDY CANE DRIVE > Work together across **ALL SERVERS** to collect **10 BILLION Candy Canes** in just **48 HOURS!** > 🎅",
+   "ai": true
+  },
+  {
+   "id": "1586017749359005817",
+   "waktu": "2026-12-25T13:41:42.429Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1586016089241034833",
+   "channelAsal": "Half Punch #codes",
+   "kode": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "1x Ultra Token",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎟️ NEW REDEEM CODE: ** CHRISTMAS ** **Rewards : 1x Ultra Token** <@&1580908034077622272>",
+   "ai": true
+  },
+  {
+   "id": "1586017828580888658",
+   "waktu": "2026-12-25T13:45:14.452Z",
+   "game": "chop-a-tree-and-grow-an-egg",
+   "platform": "roblox",
+   "server": "Chop a Tree and Grow an Egg",
+   "url": "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
+   "channelAsal": "Chop a Tree and Grow an Egg #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎄 GALAXY GRAVEYARD & SAVE THE SNOWMAN UPDATE @everyone 🎅 **MERRY CHRISTMAS EVERYONE!** ❤️ 🔎 **WHAT'S NEW?** 🌌 **(NEW ZONE) GALAXY GRAVEYARD** > Explore Galaxy Graveyard, a mysterious new zone beyond Quantum Core! > Discover the new Gravity Papaya fruit and evolve your Quant",
+   "ai": true
   }
  ]
 }

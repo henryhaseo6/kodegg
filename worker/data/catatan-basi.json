@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:37:47.752Z",
+ "updatedAt": "2026-12-25T13:57:50.488Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,38 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586017679905394850",
+   "game": "snipe-for-animals",
+   "waktu": "2026-12-25T13:44:45.058Z",
+   "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
+   "poin": [
+    {
+     "no": "angka2.3",
+     "bagian": "Cara mengumpulkan Candy Cane",
+     "teks": "Goblin Mine: Panjat gunungnya, isi karungmu, lalu meluncur turun untuk menukarnya.",
+     "jenis": "berubah",
+     "kutipan": "Candy Cane Mine — Shoot the rift above Snow every 30 minutes, melt shards and use the Candy Cane Press!",
+     "alasan": "Catatan bilang Goblin Mine ditukar dengan panjat gunung lalu meluncur turun, sedangkan pesan ini menyebut shard dilelehkan di Candy Cane Press."
+    }
+   ]
+  },
+  {
+   "id": "1586017828580888658",
+   "game": "chop-a-tree-and-grow-an-egg",
+   "waktu": "2026-12-25T13:45:14.452Z",
+   "url": "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
+   "poin": [
+    {
+     "no": "angka1.16",
+     "bagian": "Semua mutation, peluang, dan boost-nya",
+     "teks": "Bloom, Nebula, Candy Cane: Datang di Christmas Update, dan angkanya belum diumumkan.",
+     "jenis": "tambahan",
+     "kutipan": "Comes with the exclusive Aurora mutation, granting 150x Cash and stacking with other mutations!",
+     "alasan": "Catatan belum punya mutation Aurora dengan boost 150x Cash; peluangnya belum disebut, jadi belum bisa dilengkapi."
     }
    ]
   }
@@ -520,6 +552,11 @@
   "1586008111657918557": "2c724050b7a0",
   "1586010037472731221": "a26f2939ca8e",
   "1586008271637184543": "2e243c2c7c57",
-  "1586010805181091871": "bfc3d0718bbb"
+  "1586010805181091871": "bfc3d0718bbb",
+  "1586017828580888658": "92275b7b13d0",
+  "1586017749359005817": "a38fbca40abb",
+  "1586014456343953484": "59ee0e473369",
+  "1586017679905394850": "30cee12c3da5",
+  "1586017440431739032": "7117e491c774"
  }
 }

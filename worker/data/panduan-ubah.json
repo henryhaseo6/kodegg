@@ -1068,6 +1068,34 @@
    "pada": "2026-12-25T08:07:02.749Z",
    "sebab": "ditulis",
    "diputus": "2026-12-25T09:12:44.664Z"
+  },
+  {
+   "id": "e847b3a529",
+   "kunci": [
+    "baris",
+    "Later zones and pets",
+    "Christmas Update"
+   ],
+   "bagian": "Later zones and pets",
+   "nama": "Christmas Update",
+   "jenis": "berubah",
+   "lama": {
+    "id": "3 zona lagi, 3 buah dan telur, 18 pet Gen 2, dan incubator sampai level 45.",
+    "en": "3 more zones, 3 fruits and eggs, 18 Gen 2 pets, and incubators up to level 45."
+   },
+   "kutipan": "Upgrade your Incubator to Level 46 for even more XP!",
+   "alasan": "Batas level incubator naik dari 45 jadi 46.",
+   "baru": {
+    "id": "3 zona lagi, 3 buah dan telur, 18 pet Gen 2, dan incubator sampai level 46.",
+    "en": "3 more zones, 3 fruits and eggs, 18 Gen 2 pets, and incubators up to level 46."
+   },
+   "game": "chop-a-tree-and-grow-an-egg",
+   "pesan": "1586017828580888658",
+   "waktu": "2026-12-25T13:45:14.452Z",
+   "url": "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
+   "status": "menunggu",
+   "kurang": "angka lamanya tak disebut developer",
+   "pada": "2026-12-25T13:58:20.862Z"
   }
  ],
  "dibaca": {
@@ -1548,6 +1576,11 @@
   "1586008111657918557": "2c724050b7a0",
   "1586008271637184543": "2e243c2c7c57",
   "1586010037472731221": "a26f2939ca8e",
-  "1586010805181091871": "bfc3d0718bbb"
+  "1586010805181091871": "bfc3d0718bbb",
+  "1586017828580888658": "92275b7b13d0",
+  "1586017749359005817": "a38fbca40abb",
+  "1586014456343953484": "59ee0e473369",
+  "1586017679905394850": "30cee12c3da5",
+  "1586017440431739032": "7117e491c774"
  }
 }

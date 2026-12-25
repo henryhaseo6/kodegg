@@ -71,9 +71,9 @@
    "titip": [
     {
      "code": "SANTAHEARD",
-     "game": "kingshot",
-     "gameName": "Kingshot",
      "reward": "",
+     "date": "2026-12-25T13:18:46.380Z",
+     "firstSeenAt": "2026-12-25T13:32:28.633Z",
      "endsAt": "2026-12-29T23:59:59.000Z"
     }
    ]
@@ -81,7 +81,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 77095,
+   "pemain": 86247,
    "jenis": "baru",
    "sejak": "2026-12-25T13:24:32.771Z",
    "kode": [
@@ -189,10 +189,86 @@
     }
    ]
   },
+  "roblox:half-punch": {
+   "nama": "Half Punch",
+   "slug": "half-punch",
+   "pemain": 20728,
+   "jenis": "baru",
+   "sejak": "2026-12-25T13:58:36.992Z",
+   "kode": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "1x Ultra Token",
+     "baru": true,
+     "resmi": true,
+     "s": "9610a5fd7b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Half Punch #codes",
+        "waktu": "2026-12-25T13:41:42.429Z",
+        "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1586016089241034833",
+        "teks": "# 🎟️ NEW REDEEM CODE:\n** CHRISTMAS **\n**Rewards : 1x Ultra Token**\n<@&1580908034077622272>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "GWENISTHEGOAT",
+     "reward": "1x Ultra Token",
+     "resmi": true,
+     "s": "dde53360fa",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Ultra Token x1",
+      "resmi": [
+       {
+        "asal": "Half Punch #codes (dimasukkan manual)",
+        "waktu": "2026-12-19T21:08:01Z",
+        "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1583954083197493459",
+        "teks": "NEW REDEEM CODE:\nGWENISTHEGOAT\nRewards : 1x Ultra Token"
+       }
+      ]
+     }
+    },
+    {
+     "code": "100MVISITS",
+     "reward": "Double Earned Tokens x3",
+     "resmi": true,
+     "s": "5a2d200cc4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Double Earned Tokens x3",
+      "resmi": [
+       {
+        "asal": "Half Punch #codes (dimasukkan manual)",
+        "waktu": "2026-12-13T19:47:51Z",
+        "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1581759581116178526",
+        "teks": "NEW REDEEM CODE:\n100MVISITS"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "1x Ultra Token",
+     "sejak": "2026-12-25T13:41:42.429Z",
+     "resmi": true,
+     "date": "2026-12-25T13:41:42.429Z"
+    }
+   ]
+  },
   "roblox:the-woods": {
    "nama": "The Woods",
    "slug": "the-woods",
-   "pemain": 2014,
+   "pemain": 2044,
    "jenis": "susulan",
    "sejak": "2026-12-25T13:37:55.915Z",
    "kode": [
