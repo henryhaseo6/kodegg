@@ -1,8 +1,7 @@
 {
  "date": "2026-12-24",
- "todayCount": 39,
+ "todayCount": 40,
  "posted": {
-  "anime-astral-simulator:MINIUPDATE24.5": true,
   "anime-astral-simulator:MAGICARMORS": true,
   "anime-astral-simulator:EXCHANGEKEYS": true,
   "anime-astral-simulator:FEARTEST": true,
@@ -4001,9 +4000,18 @@
   "mechs-vs-kaijus-ragdoll:KRAMPUS": true,
   "racket-rivals:GREMLIN": true,
   "racket-rivals:VAULT": true,
-  "trench-decay:MERRYCHRISTMAS": true
+  "trench-decay:MERRYCHRISTMAS": true,
+  "ba:snowyteaparty26": true
  },
  "log": [
+  {
+   "at": "2026-12-25T02:25:08.003Z",
+   "game": "ba",
+   "name": "Blue Archive",
+   "videoId": "LY-H-cq_Bqo",
+   "title": "Blue Archive Codes (December 2026) 🎁 New Codes — Updated December 25, 2026 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-25T00:44:33.207Z",
    "game": "trench-decay",
@@ -6394,14 +6402,6 @@
    "name": "Anime Brawlers Simulator",
    "videoId": "6GF0XXybPNM",
    "title": "Anime Brawlers Simulator Codes (November 2026) 🎁 Kode Terbaru Update 23 November 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-11-23T04:05:56.327Z",
-   "game": "beyond-nen",
-   "name": "Beyond Nen",
-   "videoId": "4zEYoOe1li8",
-   "title": "Beyond Nen Codes (November 2026) 🎁 Kode Terbaru Update 23 November 2026 — KodeGG",
    "mode": "upload"
   }
  ],
