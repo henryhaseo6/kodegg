@@ -1,4 +1,4 @@
-// Catatan KodeGG untuk Voxel Wars (Roblox). Bahan: wiki dan catatan patch di situs resminya, voxelwars.gg
+// Catatan KodeGG untuk Voxel Wars (Roblox). XMAS UPDATE = #announcements, #codes, dan event resminya di Roblox (25 Des 2026). Bahan lain: wiki dan catatan patch di situs resminya, voxelwars.gg
 // (103 halaman dibaca 19 Des 2026, robots.txt mengizinkan), ditambah channel #announcements, #codes, dan
 // #patchlog di Discord resminya (disalin pemilik situs hari yang sama). Semua angka dari wiki itu, patch 0.5;
 // "kill tercepat" = kolom Time to kill di tabel perbandingannya. Nama senjata, map, dan mode verbatim.
@@ -8,24 +8,24 @@ export default {
   halaman: {
     topik: { id: "Senjata, Level & Map", en: "Weapons, Levels & Maps" },
     update: {
-      id: "Update Voxel Wars dari patch 0.1 sampai yang terbaru: map, senjata, mode, dan kode baru. Diringkas dari catatan patch dan Discord resminya.",
-      en: "Voxel Wars updates from patch 0.1 to the latest one: new maps, weapons, modes and codes. Summarised from the official patch notes and Discord.",
+      id: "Update Voxel Wars dari patch 0.1 sampai XMAS UPDATE: map, senjata, mode, dan kode baru. Diringkas dari catatan patch dan Discord resminya.",
+      en: "Voxel Wars updates from patch 0.1 to the XMAS UPDATE: new maps, weapons, modes and codes. Summarised from the official patch notes and Discord.",
     },
     panduan: {
       id: "Level, harga Scrap, dan angka 41 senjata, 14 gear, 8 kendaraan, dan 12 map, dari wiki resminya.",
       en: "Levels, Scrap prices and numbers for 41 guns, 14 gear items, 8 vehicles and 12 maps, from the official wiki.",
     },
   },
-  diperbarui: "2026-12-19T08:39:00Z",
+  diperbarui: "2026-12-26T07:20:00Z",
   ringkas: {
-    id: "Voxel Wars adalah game perang 15 lawan 15 di Roblox dari Voxel Front, dan semua bangunannya bisa dihancurkan. Discord resminya dibuka 7 November 2026, dan patch 0.1 sampai 0.5 keluar antara 21 November dan 13 Desember. Developer sudah mengumumkan lima kode, semuanya tanpa batas waktu.",
-    en: "Voxel Wars is a 15v15 war game on Roblox by Voxel Front where every building can be destroyed. Its official Discord opened on 7 November 2026, and patches 0.1 to 0.5 came out between 21 November and 13 December. The developer has announced five codes so far, none with an end date.",
+    id: "Voxel Wars adalah game perang 15 lawan 15 di Roblox dari Voxel Front, dan semua bangunannya bisa dihancurkan. Discord resminya dibuka 7 November 2026, dan patch 0.1 sampai 0.5 keluar antara 21 November dan 13 Desember, disusul XMAS UPDATE pada 25 Desember. Developer sudah mengumumkan enam kode, semuanya tanpa batas waktu.",
+    en: "Voxel Wars is a 15v15 war game on Roblox by Voxel Front where every building can be destroyed. Its official Discord opened on 7 November 2026, and patches 0.1 to 0.5 came out between 21 November and 13 December, followed by the XMAS UPDATE on 25 December. The developer has announced six codes so far, none with an end date.",
   },
   mendatang: [
     {
       sampai: "2027-01-15T00:00:00Z",
-      id: ["Holiday Crate hilang 15 Januari", "Isinya 41 skin Natal, satu untuk tiap senjata. Setiap match yang kamu cetak score punya peluang 5% memberi satu crate gratis."],
-      en: ["Holiday Crate leaves on 15 January", "It holds 41 holiday skins, one for every gun. Every match you score in has a 5% chance to give you a free crate."],
+      id: ["Holiday Crate hilang 15 Januari", "Isinya 41 skin Natal, satu untuk tiap senjata yang ada di patch 0.5. Setiap match yang kamu cetak score punya peluang 5% memberi satu crate gratis."],
+      en: ["Holiday Crate leaves on 15 January", "It holds 41 holiday skins, one for every gun in patch 0.5. Every match you score in has a 5% chance to give you a free crate."],
     },
   ],
   ejaan: [
@@ -37,6 +37,22 @@ export default {
     en: "Copy the code exactly, all capitals and no spaces. The developer gave none of the codes an end date, so a rejection can also mean you have already redeemed it.",
   },
   angka: [
+    {
+      judul: { id: "Yang baru di XMAS UPDATE", en: "New in the XMAS UPDATE" },
+      ket: {
+        id: "Dari pengumuman resmi XMAS UPDATE. Level, harga, dan damage-nya belum ada di wiki resmi waktu dicek 26 Desember. Tabel lain di halaman ini masih memakai angka patch 0.5.",
+        en: "From the official XMAS UPDATE announcement. Levels, prices and damage were not on the official wiki when we checked on 26 December. The other tables on this page still use patch 0.5 numbers.",
+      },
+      baris: [
+        { nama: "Brinewell", id: "Map baru. Update ini juga membawa sistem ombak laut yang baru.", en: "A new map. The update also brings a new ocean wave system." },
+        { nama: "Carbine", id: "Kelas senjata baru dengan lima senjata: ZK-205, QL-192, BC-10, SW-553, dan MC-68.", en: "A new weapon class with five guns: ZK-205, QL-192, BC-10, SW-553 and MC-68." },
+        { nama: "TB-12", id: "Shotgun baru.", en: "A new shotgun." },
+        { nama: "VF-18", id: "Attack jet baru dengan dua kursi.", en: "A new attack jet with two seats." },
+        { nama: "Battle Pass", id: "Punya hadiah gratis dan premium.", en: "Has free and premium rewards." },
+        { nama: { id: "Hadiah Natal gratis", en: "Free holiday present" }, id: "Untuk semua pemain. Kata developer, ambilnya lewat patch notes. Isinya tidak disebut.", en: "For every player. The developer says you get it in the patch notes, but not what is inside." },
+        { nama: { id: "Profil pemain", en: "Player profile" }, id: "Sekarang ada pilihan background.", en: "Backgrounds are now available." },
+      ],
+    },
     {
       judul: { id: "Senjata dengan kill tercepat", en: "Fastest-killing guns" },
       ket: {
@@ -56,8 +72,8 @@ export default {
     {
       judul: { id: "Level dan harga semua senjata", en: "Level and price of every gun" },
       ket: {
-        id: "Level yang dibutuhkan, lalu harganya dalam Scrap. Membuka ke-41 senjata butuh level 31 dan total 37.875 Scrap.",
-        en: "The level you need, then the price in Scrap. Unlocking all 41 guns takes level 31 and 37,875 Scrap in total.",
+        id: "Level yang dibutuhkan, lalu harganya dalam Scrap. Membuka ke-41 senjata butuh level 31 dan total 37.875 Scrap. Carbine dan TB-12 dari XMAS UPDATE belum dihitung.",
+        en: "The level you need, then the price in Scrap. Unlocking all 41 guns takes level 31 and 37,875 Scrap in total. The Carbines and the TB-12 from the XMAS UPDATE are not counted yet.",
       },
       baris: [
         { nama: "Assault Rifle", id: "VR-30 gratis. K-433 level 2 (100), GX-36 level 7 (600), SK-556 level 10 (850), RN-545 level 12 (1.000), MX-65 level 17 (1.200), BT-762 level 20 (1.400), KA-4 level 30 (1.900).", en: "VR-30 free. K-433 level 2 (100), GX-36 level 7 (600), SK-556 level 10 (850), RN-545 level 12 (1,000), MX-65 level 17 (1,200), BT-762 level 20 (1,400), KA-4 level 30 (1,900)." },
@@ -110,8 +126,8 @@ export default {
     {
       judul: { id: "Kendaraan dan upgrade-nya", en: "Vehicles and their upgrades" },
       ket: {
-        id: "Lima kendaraan gratis, tiga pesawat pribadi dibeli dengan Scrap. Upgrade terbuka lewat level kendaraannya sendiri, terpisah dari level karaktermu.",
-        en: "Five vehicles are free and three personal aircraft cost Scrap. Upgrades open with the vehicle's own level, separate from your character level.",
+        id: "Lima kendaraan gratis, tiga pesawat pribadi dibeli dengan Scrap. Upgrade terbuka lewat level kendaraannya sendiri, terpisah dari level karaktermu. VF-18 dari XMAS UPDATE belum ada di daftar ini.",
+        en: "Five vehicles are free and three personal aircraft cost Scrap. Upgrades open with the vehicle's own level, separate from your character level. The VF-18 from the XMAS UPDATE is not on this list yet.",
       },
       baris: [
         { nama: "Humvee", id: "Gratis, kecepatan 58. Minigun di level 5, Rocket Launcher di level 12.", en: "Free, top speed 58. Minigun at level 5, Rocket Launcher at level 12." },
@@ -127,8 +143,8 @@ export default {
     {
       judul: { id: "12 map dan modenya", en: "All 12 maps and their modes" },
       ket: {
-        id: "Map dan mode berikutnya dipilih lewat voting setiap ronde selesai. Dalam kurung: titik yang diperebutkan di King of the Hill.",
-        en: "The next map and mode are voted on after every round. In brackets: the point you fight over in King of the Hill.",
+        id: "Map dan mode berikutnya dipilih lewat voting setiap ronde selesai. Dalam kurung: titik yang diperebutkan di King of the Hill. Mode untuk Brinewell, map baru dari XMAS UPDATE, belum ditulis di wiki resmi.",
+        en: "The next map and mode are voted on after every round. In brackets: the point you fight over in King of the Hill. The official wiki does not list modes for Brinewell, the new XMAS UPDATE map, yet.",
       },
       baris: [
         { nama: "Saltpan", id: "Domination, King of the Hill (pumping plant), Hardpoint, Team Deathmatch, Capture the Flag.", en: "Domination, King of the Hill (pumping plant), Hardpoint, Team Deathmatch, Capture the Flag." },
@@ -142,7 +158,7 @@ export default {
         { nama: "Kestrel Gorge", id: "Domination, King of the Hill (church), Team Deathmatch.", en: "Domination, King of the Hill (church), Team Deathmatch." },
         { nama: "Cinder Wash", id: "Domination, King of the Hill (depot), Team Deathmatch.", en: "Domination, King of the Hill (depot), Team Deathmatch." },
         { nama: "Ironfield", id: "King of the Hill (command post) dan Gun Game.", en: "King of the Hill (command post) and Gun Game." },
-        { nama: "Icelock", id: "Domination dan Team Deathmatch. Map terbaru, dari patch 0.5.", en: "Domination and Team Deathmatch. The newest map, from patch 0.5." },
+        { nama: "Icelock", id: "Domination dan Team Deathmatch. Hadir di patch 0.5.", en: "Domination and Team Deathmatch. Added in patch 0.5." },
       ],
     },
     {
@@ -176,8 +192,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode baru keluar", "Tiga kode terakhir muncul di sekitar patch: HIGHTIDE di hari patch 0.3, CLANS empat hari setelah patch 0.4, dan HOLIDAY sehari setelah patch 0.5."],
-      en: ["When new codes come out", "The last three codes arrived around a patch: HIGHTIDE on the day of patch 0.3, CLANS four days after patch 0.4, and HOLIDAY a day after patch 0.5."],
+      id: ["Kapan kode baru keluar", "Empat kode terakhir muncul di sekitar update: HIGHTIDE di hari patch 0.3, CLANS empat hari setelah patch 0.4, HOLIDAY sehari setelah patch 0.5, dan CHRISTMAS di hari XMAS UPDATE."],
+      en: ["When new codes come out", "The last four codes arrived around an update: HIGHTIDE on the day of patch 0.3, CLANS four days after patch 0.4, HOLIDAY a day after patch 0.5, and CHRISTMAS on the day of the XMAS UPDATE."],
     },
     {
       soal: "kode",
@@ -189,8 +205,8 @@ export default {
       en: ["Your first purchase", "Save 100 Scrap for the K-433 at level 2. It kills in 0.32 seconds against 0.37 for the starting VR-30, and no other paid gun is cheaper."],
     },
     {
-      id: ["Total untuk membuka semuanya", "Semua senjata, gear, dan scorestreak butuh 49.175 Scrap. Itu belum termasuk upgrade kendaraan dan tiga pesawat pribadi."],
-      en: ["What everything costs", "Every gun, gear item and scorestreak adds up to 49,175 Scrap. Vehicle upgrades and the three personal aircraft come on top."],
+      id: ["Total untuk membuka semuanya", "Semua senjata, gear, dan scorestreak di patch 0.5 butuh 49.175 Scrap. Itu belum termasuk upgrade kendaraan, tiga pesawat pribadi, dan barang baru dari XMAS UPDATE."],
+      en: ["What everything costs", "Every gun, gear item and scorestreak in patch 0.5 adds up to 49,175 Scrap. Vehicle upgrades, the three personal aircraft and the new XMAS UPDATE items come on top."],
     },
     {
       id: ["Menghancurkan tank", "Dua C4 atau dua Landmine cukup untuk satu tank. Dari jauh pakai Javelin, tapi tank dan IFV bisa memasang asap yang membuat misil tidak bisa mengunci selama 7 sampai 9 detik."],
@@ -219,6 +235,13 @@ export default {
     en: ["Summarised from the announcements on the official Discord and the", "patch notes on voxelwars.gg"],
   },
   update: [
+    { waktu: "2026-12-25T16:28:29Z", kode: ["CHRISTMAS"], besar: true, url: "https://discord.com/channels/1568452897853677630/1568453075440635954/1586086039146201250",
+      rincian: {
+        id: ["Map baru: Brinewell", "Laut: sistem ombak baru", "Carbine: kelas senjata baru berisi ZK-205, QL-192, BC-10, SW-553, dan MC-68", "Shotgun baru: TB-12", "Jet baru: VF-18, attack jet dua kursi", "Battle Pass: banyak hadiah gratis dan premium", "Profil: background untuk profil pemain", "Hadiah: semua pemain mendapat satu hadiah kecil lewat patch notes"],
+        en: ["New map: Brinewell", "Ocean: a new wave system", "Carbines: a new weapon class with the ZK-205, QL-192, BC-10, SW-553 and MC-68", "New shotgun: TB-12", "New jet: VF-18, a two-seater attack jet", "Battle Pass: many free and premium rewards", "Profiles: backgrounds for your player profile", "Gift: every player gets a little gift in the patch notes"],
+      },
+      id: ["XMAS UPDATE", "Map Brinewell, kelas senjata Carbine, jet dua kursi, dan Battle Pass. Kode CHRISTMAS keluar di hari yang sama."],
+      en: ["XMAS UPDATE", "The Brinewell map, the Carbine weapon class, a two-seater jet and a Battle Pass. The code CHRISTMAS came out the same day."] },
     { waktu: "2026-12-14T12:01:00Z", kode: ["HOLIDAY"],
       id: ["Kode Natal", "Kode HOLIDAY diumumkan sehari setelah patch 0.5, tanpa batas waktu."],
       en: ["Holiday code", "The code HOLIDAY was announced a day after patch 0.5, with no end date."] },
