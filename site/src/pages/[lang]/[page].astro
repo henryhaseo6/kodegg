@@ -20,7 +20,7 @@ import { SLUGS, PAGE_KEYS, langPaths, route } from "../../lib/routes.mjs";
 import { loadCatalog } from "../../lib/catalog.mjs";
 import { loadRobloxSavedCards } from "../../lib/roblox.mjs";
 import { loadCodes } from "../../lib/codes.mjs";
-import { loadPanduan } from "../../lib/daftar-panduan.mjs";
+import { loadPanduan, urutTerbaru } from "../../lib/daftar-panduan.mjs";
 import { loadFeed } from "../../lib/feed.mjs";
 import { monthYear } from "../../lib/seo.mjs";
 import { adsOn } from "../../lib/ads.mjs";
@@ -57,7 +57,7 @@ if (key === "discover") {
     : `Active redeem codes for ${my}: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, and more. Auto-updated hourly, with an archive of expired codes.`;
 } else if (key === "guides") {
   Comp = PanduanPage;
-  data = await loadPanduan();
+  data = urutTerbaru(await loadPanduan());
   title = id ? "Panduan Game Roblox & Mobile: Tier List, Build, Boss | KodeGG" : "Roblox & Mobile Game Guides: Tier Lists, Builds, Bosses | KodeGG";
   desc = id
     ? `Panduan ${data.length} game Roblox dan mobile: tier list, build, boss, peluang, dan biaya upgrade. Cari nama game atau topiknya, langsung ke bagian yang kamu butuhkan.`

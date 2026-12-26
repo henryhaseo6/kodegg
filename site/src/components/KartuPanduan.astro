@@ -1,11 +1,11 @@
 ---
 // Satu kartu panduan (lib/daftar-panduan.mjs) di beranda dan di halaman semua panduan.
-// `lengkap` = dengan isi panduannya: tiga bagian pertama terlihat, sisanya dimunculkan pencarian halamannya.
+// `lengkap` = dengan isi panduannya: tiga topik pertama, sisanya diambil pencarian halamannya dari /cari-panduan.json.
 const { lang, g, lengkap = false, tingkat = "h3" } = Astro.props;
 const id = lang === "id", Judul = tingkat;
 const LAIN = { event: id ? "Event" : "Events", hero: id ? "Hero" : "Heroes", karakter: id ? "Karakter" : "Characters" };
 const tgl = new Date(g.ubah).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month: "short" });
-const TAMPIL = 3;
+const TAMPIL = 3, JENIS = g.platform === "roblox" ? "Roblox" : "Mobile";
 ---
 
 <article class:list={["kd", { "kd-l": lengkap }]}>
@@ -17,11 +17,11 @@ const TAMPIL = 3;
   {lengkap && (
     <>
       <ul class="kd-i">
-        {g.isi.map((x, i) => <li hidden={i >= TAMPIL}><a href={`${g.tautan[lang]}#${x.j}`}>{x[lang]}</a></li>)}
+        {g.isi.slice(0, TAMPIL).map((x) => <li><a href={`${g.tautan[lang]}#${x.j}`}>{x[lang]}</a></li>)}
       </ul>
       {g.kelas.length > 0 && <p class="kd-k"><span>{id ? "Build tiap class:" : "Builds for each class:"}</span> {g.kelas.map((k, i) => <>{i > 0 && ", "}<a href={k.tautan[lang]}>{k.nama}</a></>)}</p>}
       <p class="kd-f">
-        <span>{id ? `${g.isi.length} topik, diperbarui ${tgl}` : `${g.isi.length} topics, updated ${tgl}`}</span>
+        <span>{id ? `${JENIS}, ${g.isi.length} topik, diperbarui ${tgl}` : `${JENIS}, ${g.isi.length} topics, updated ${tgl}`}</span>
         {g.halaman.map((h) => <a href={h.tautan[lang]}>{LAIN[h.kunci]}</a>)}
       </p>
     </>
@@ -38,7 +38,6 @@ const TAMPIL = 3;
   .kd-t { display: block; margin-top: 3px; padding: 0 14px; font-size: 14px; line-height: 1.45; color: #b7c1cd; }
   .kd-i { margin: 0; padding: 2px 14px 12px; list-style: none; font-size: 14px; line-height: 1.4; }
   .kd-i li { padding: 4px 0; }
-  .kd-i li[hidden] { display: none; }
   .kd-i a, .kd-k a, .kd-f a { color: var(--acc2); text-decoration: none; }
   .kd-i a:hover, .kd-k a:hover, .kd-f a:hover { text-decoration: underline; }
   .kd-k { margin: 0; padding: 0 14px 12px; font-size: 14px; line-height: 1.6; color: #b7c1cd; }
