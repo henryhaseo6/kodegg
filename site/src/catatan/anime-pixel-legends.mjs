@@ -160,7 +160,7 @@ export default {
       baris: [
         { nama: "Pet Skins", id: "Menambah HP dan ATK pet: Rare 2%, Epic 4%, Legendary 6%, Mythic 8%. Dibuka dengan Pet Capsule Tokens.", en: "Boost your pet's HP and ATK: Rare 2%, Epic 4%, Legendary 6%, Mythic 8%. Opened with Pet Capsule Tokens." },
         { nama: "Food", id: "10 makanan dari 30 bahan, menguatkan seluruh tim. Makanan yang sama bisa ditumpuk: tiap satu menambah 1 jam, paling lama 5 jam.", en: "10 foods from 30 ingredients that buff your whole team. The same food stacks: each one adds 1 hour, up to 5 hours." },
-        { nama: "Guild", id: "Sampai 60 anggota. Sejak Guild rework 26 Desember, guild bisa naik sampai Level 75, dengan 15 Guild Skills di tiga skill tree dan Daily Guild Quests. Hadiah check-in juga ditingkatkan.", en: "Up to 60 members. Since the Guild rework on 26 December, guilds can progress up to Level 75, with 15 Guild Skills across three skill trees and Daily Guild Quests. Check-in rewards were improved too." },
+        { nama: "Guild", id: "Sampai 60 anggota, rank D sampai X. Sejak Guild rework 26 Desember, guild bisa naik sampai Level 75, dengan 15 Guild Skills di tiga skill tree dan Daily Guild Quests. Hadiah check-in juga ditingkatkan.", en: "Up to 60 members, ranked D to X. Since the Guild rework on 26 December, guilds can progress up to Level 75, with 15 Guild Skills across three skill trees and Daily Guild Quests. Check-in rewards were improved too." },
         { nama: "Reaper Season", id: "Mulai 26 Desember, dengan Guild Pass 30 tier yang hadiahnya bisa diulang.", en: "Started on 26 December, with a 30-tier Guild Pass and repeatable rewards." },
         { nama: "Friend Boost", id: "Sampai +20% gems.", en: "Up to +20% gems." },
       ],
