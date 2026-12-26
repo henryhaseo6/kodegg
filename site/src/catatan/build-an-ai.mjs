@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Build an AI (Roblox, grup dog go brrrrr). Bahan: #announcements Discord resminya (4 sampai 21 Des
 // 2026) dan #faq, diekspor pemilik situs 21 Des 2026 (kodenya di worker/src/pengumuman-manual.mjs); deskripsi dan event
-// resminya di Roblox (API publik, 21 Des 2026; event Santa's Workshop dan jumlah kunjungan 25 Des 2026); #announcements 24 Des 2026; "Rocket Update Guide" buatan pemain yang ditautkan di #faq; dan jawaban
+// resminya di Roblox (API publik, 21 Des 2026; event Santa's Workshop dan jumlah kunjungan 25 Des 2026); #announcements 24 dan 26 Des 2026; "Rocket Update Guide" buatan pemain yang ditautkan di #faq; dan jawaban
 // yang berulang di #community-help. Yang dua terakhir selalu disebut dari pemain, tanpa nama selain penulis panduannya.
 //
 // Panduan roket itu menulis total 930,4B. Bahan baku dari supplier (202,7B) dihitung dua kali: angka yang sama muncul lagi
@@ -11,31 +11,26 @@ const t = (id, en) => ({ id, en });
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Rocket Program, Grade A & Desert Hall", "Rocket Program, Grade A & Desert Hall"),
+    topik: t("Space Data Center, Rocket Program & Grade A", "Space Data Center, Rocket Program & Grade A"),
     update: t(
-      "Semua update Build an AI sejak Desember 2026: Big Warehouse, Desert Site, dan Rocket Program, lengkap dengan perbaikan bug dan kodenya.",
-      "Every Build an AI update since December 2026: the Big Warehouse, the Desert Site and the Rocket Program, with bug fixes and codes.",
+      "Semua update Build an AI sejak Desember 2026: Big Warehouse, Desert Site, Rocket Program, dan Space Data Center, lengkap dengan kodenya.",
+      "Every Build an AI update since December 2026: the Big Warehouse, Desert Site, Rocket Program and Space Data Center, with codes.",
     ),
     panduan: t(
       "Langkah Rocket Program, perkiraan biayanya, cara memilih supplier dan menurunkan Risk, sampai cara mendapat grade A.",
       "Rocket Program steps and costs, choosing suppliers, lowering Risk, and how to get an A grade on your AI's test.",
     ),
   },
-  diperbarui: "2026-12-25T05:18:00Z",
+  diperbarui: "2026-12-26T09:22:00Z",
   ringkas: t(
     "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
     "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-28T08:00:00Z",
-      id: ["Rocket Program Part 2, 27 Desember 00.00 WIB", "Developer menjanjikan data center di luar angkasa. Menurut panduan pemain, roketmu bisa meledak saat diluncurkan, jadi turunkan dulu Risk-nya."],
-      en: ["Rocket Program Part 2, 26 December 17:00 UTC", "The developer promises a data center in space. According to a player guide, your rocket can explode at launch, so lower its Risk first."],
-    },
-    {
       sampai: "2027-01-02T00:00:00Z",
-      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor."],
-      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts."],
+      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun."],
+      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts. Since 26 December he stops in the desert too."],
     },
     {
       sampai: "2027-01-04T23:59:00Z",
@@ -58,7 +53,7 @@ export default {
   ),
   angka: [
     {
-      judul: t("Dari garasi sampai landasan roket", "From the garage to the launch range"),
+      judul: t("Dari garasi sampai luar angkasa", "From the garage to space"),
       ket: t("Urutan besarnya, dari deskripsi gamenya dan catatan update developer.", "The big steps, from the game description and the developer's update notes."),
       baris: [
         { nama: "Garage", id: "Rakit komputer pertamamu dengan tangan, lalu latih AI untuk mulai menghasilkan Cash.", en: "Put your first computer together by hand, then train your AI to start earning Cash." },
@@ -67,6 +62,7 @@ export default {
         { nama: "Big warehouse", id: "60 bay dengan server berpendingin cairan yang dirakit sendiri.", en: "60 bays with liquid-cooled servers you build by hand." },
         { nama: "Desert Hall", id: "Latih Frontier (Gen 7) dulu, lalu beli lahannya. Dibangun dalam 7 fase, juga saat kamu offline, dan muat 120 bay.", en: "Train Frontier (Gen 7) first, then buy the land. It is built in 7 phases, even while you are offline, and holds 120 bays." },
         { nama: "Launch range", id: "Latih Hivemind (Gen 8) dan buka Desert Hall, lalu beli lahan di belakangnya.", en: "Train Hivemind (Gen 8) and open your Desert Hall, then buy the land behind it." },
+        { nama: "Space station", id: "Luncurkan roketmu dengan cargo. Penerbangan pertama yang berhasil membawa core station-nya.", en: "Launch your rocket with cargo. The first good flight brings the station's core." },
       ],
     },
     {
@@ -81,14 +77,28 @@ export default {
     },
     {
       judul: t("Langkah Rocket Program", "Rocket Program steps"),
-      ket: t("Dari catatan update 19 Desember 2026, dilengkapi panduan pemain yang ditautkan di FAQ resminya.", "From the 19 December 2026 update notes, filled in with the player guide linked in the official FAQ."),
+      ket: t("Dari catatan update 19 dan 26 Desember 2026, dilengkapi panduan pemain yang ditautkan di FAQ resminya.", "From the 19 and 26 December 2026 update notes, filled in with the player guide linked in the official FAQ."),
       baris: [
         { nama: t("1. Bangun launch range", "1. Build the launch range"), id: "Arlo menggambar rancangannya, Bedrock Builders yang membangun.", en: "Arlo draws the plans and Bedrock Builders build it." },
         { nama: t("2. Rekrut Rhea Calder", "2. Hire Rhea Calder"), id: "Chief engineer ini ada di pintu lab, di research floor. Engineer lain direkrut lewat tab CREW.", en: "The chief engineer waits at the lab door on the research floor. Other engineers are hired on the CREW tab." },
         { nama: t("3. Pilih supplier", "3. Pick suppliers"), id: "Temui wakilnya di research lounge untuk Carbon, Superalloy, Titanium, dan Wiring.", en: "Meet their reps in the research lounge for Carbon, Superalloy, Titanium and Wiring." },
         { nama: t("4. Pesan 6 section", "4. Order the 6 sections"), id: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage, dan payload bay, lewat papan program Rhea.", en: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage and payload bay, from Rhea's program board." },
         { nama: t("5. Pasang flight computer", "5. Fit the flight computers"), id: "Rakit 3 server node dengan tangan dan pasang di avionics ring.", en: "Build 3 server nodes by hand and fit them in the avionics ring." },
-        { nama: t("6. Periksa dan uji", "6. Inspect and test"), id: "Inspeksi tiap section, uji mesinnya, lalu static fire di landasan.", en: "Inspect every section, test fire the engines, then do a full static fire at the pad." },
+        { nama: t("6. Periksa dan uji", "6. Inspect and test"), id: "Inspeksi tiap section, uji mesinnya, lalu full static fire di pad.", en: "Inspect every section, test fire the engines, then do a full static fire at the pad." },
+        { nama: t("7. Isi cargo dan luncurkan", "7. Load cargo and launch"), id: "Sesudah lolos full static fire, isi cargo bay dengan forklift, lalu kirim roketnya dari pad.", en: "Once it passes a full static fire, load the cargo bay with the forklift and send it up from the pad." },
+      ],
+    },
+    {
+      judul: t("Data center di luar angkasa", "Your data center in space"),
+      ket: t("Dari catatan update 26 Desember 2026.", "From the 26 December 2026 update notes."),
+      baris: [
+        { nama: "Station", id: "Penerbangan cargo pertama yang berhasil membawa core. Tiap penerbangan sesudahnya membuat station-mu makin besar.", en: "The first good cargo flight brings the core. Every flight after that makes your station bigger." },
+        { nama: "Crew capsule", id: "Naik kapsul ini dari launch range untuk pergi ke station dan berjalan di dalamnya.", en: "Ride it up from your launch range to visit the station and walk around inside." },
+        { nama: "Solar wing", id: "Buka dengan tangan. Di orbit semua dayamu berasal dari matahari.", en: "Open them by hand. In orbit all your power comes from the sun." },
+        { nama: "Radiator", id: "Buka dengan tangan juga. Panas hanya bisa keluar lewat radiator.", en: "Open these by hand too. Heat only leaves through radiators." },
+        { nama: "Corbel Z8", id: "Server baru yang hanya jalan di luar angkasa. Kirim dengan roket, pasang di rack, lalu colokkan.", en: "A new server that only runs in space. Fly them up, rack them and plug them in." },
+        { nama: "Starmind (Gen 10)", id: "AI model yang hanya bisa dilatih di orbit.", en: "An AI model that only trains in orbit." },
+        { nama: t("Kalau penerbangannya gagal", "If a flight is lost"), id: "Cargo-nya ikut hilang, dan laporannya menjelaskan penyebabnya.", en: "Its cargo is lost too, and the report tells you why." },
       ],
     },
     {
