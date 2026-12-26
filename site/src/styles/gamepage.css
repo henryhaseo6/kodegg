@@ -15,6 +15,13 @@
 .gp-gbr figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .gp-gbr figcaption a:hover { color: #fff; }
 .ada-gambar .gp-acts > * { background-color: var(--bg); }
+/* HP dan tablet: gambar selebar layar di atas, judul dan kotak angkanya di bawah gambar. */
+@media (max-width: 1100px) {
+  .gp-hero.ada-gambar { min-height: 0; padding-top: min(42vw, 310px); }
+  .gp-gbr { width: 100%; }
+  .gp-gbr img { height: min(54vw, 400px); -webkit-mask-image: none; mask-image: none; }
+  .gp-gbr::after { inset: min(21.6vw, 160px) 0 auto; height: calc(min(32.4vw, 240px) + 1px); }
+}
 .gp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
 .gp-yt svg { color: #ff3355; }
 .gp-notice { max-width: 900px; margin: 18px 20px 0; padding: 14px 18px; border: 1px solid rgba(255, 177, 60, 0.45); background: rgba(255, 177, 60, 0.07); }
@@ -94,10 +101,7 @@
   .gp-ttl { display: contents; }
   .gp-ttl h1 { grid-column: 2; }
   .gp-hero .kotak-angka, .gp-acts { grid-column: 1 / -1; }
-  .gp-hero.ada-gambar { min-height: 0; padding-top: min(42vw, 230px); padding-bottom: 28px; align-items: center; }
-  .gp-gbr { width: 100%; }
-  .gp-gbr img { height: min(54vw, 300px); -webkit-mask-image: none; mask-image: none; }
-  .gp-gbr::after { inset: min(21.6vw, 120px) 0 auto; height: calc(min(32.4vw, 180px) + 1px); }
+  .gp-hero.ada-gambar { align-items: center; }
   .gp-acts > * { flex: 1 1 auto; }
   .gp-sh, .gp-sisa { padding-left: 14px; padding-right: 14px; }
   .gp-hint { display: none; }

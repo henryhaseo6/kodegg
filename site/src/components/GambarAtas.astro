@@ -7,6 +7,6 @@ const teks = ket ?? (milik ? (id ? `Gambar resmi, milik ${milik}` : `Official ar
 ---
 
 <figure class="gp-gbr">
-  <img src={gambar.src} srcset={gambar.besar && `${gambar.src} ${gambar.lebar}w, ${gambar.besar} 1200w`} sizes="(max-width: 760px) 100vw, 768px" width={gambar.lebar} height={gambar.tinggi} fetchpriority="high" style={`object-position: center ${gambar.posisi ?? 30}%`} alt={alt ?? (id ? `Gambar resmi ${nama}` : `Official ${nama} artwork`)} />
+  <img src={gambar.src} srcset={gambar.besar && `${gambar.src} ${gambar.lebar}w, ${gambar.besar} 1200w`} sizes="(max-width: 1100px) 100vw, 768px" width={gambar.lebar} height={gambar.tinggi} fetchpriority="high" style={`object-position: center ${gambar.posisi ?? 30}%`} alt={alt ?? (id ? `Gambar resmi ${nama}` : `Official ${nama} artwork`)} />
   <figcaption>{href ? <a href={href}>{teks}</a> : teks}</figcaption>
 </figure>
