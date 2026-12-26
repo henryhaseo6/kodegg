@@ -6604,3 +6604,35 @@ Kode:
 - BARU · **200KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode aktif diambil dari baris 'Current Active Codes'. 'Next code at 210000 Likes' adalah target like, bukan kode.
 
+## 2026-12-26 22:16 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Dragon Soul · 3225 pemain · [deskripsi](https://www.roblox.com/games/8246874626/)
+Versi 2026-12-26 22:11 UTC · berubah +13/−14 baris
+  + `🐉 Shenron Soul PRE-SALE is live! Plus Fu Soul & new Soul Skins!`
+  + `❄️ Winter Event in Frozen Village: holiday minigames, festive outfits & Advent Calendar!`
+  + `✅ Play with friends = +10% Zenkai Souls, -1hr wish CD, up to x5 XP ✅`
+  + `🦍 Unlock APE Form with the Sayen Tail!`
+  + `- E: lock on target`
+  + `- R: transform (hold to revert)`
+  + `- Click: punch`
+  + `- C: charge ki | V: ki blast`
+  + `- F: block attacks`
+  + `- Double Space: fly (Shift faster, Ctrl descend)`
+  + `- Q after moves: teleport behind target`
+  + `Open world anime RPG, adventure & fighting game!`
+  − `❄️ Winter advent calendar is available in Frozen Village!`
+  − `⚠️ Fusion is out. Unlock it with a friend of a similar Power Level as you.`
+  − `✅ Play with friends = get +10% Zenkai Souls, -1hr CD wishes, up to x5 XP ✅`
+  − `UNLOCK APE Form by getting the Sayen Tail 🦍`
+  − `- E to lock on a target`
+  − `- R to transform / hold R to de-transform`
+  − `- Click to punch`
+  − `- C to charge ki`
+  − `- F to block attacks`
+  − `- Double space to fly (shift to fly faster, control to descend)`
+  − `- V to ki blast`
+  − `- Q after using moves to teleport behind your target`
+Kode:
+- **apementor** — hadiah: 7 dragon balls — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

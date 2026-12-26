@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:11:51.580Z",
+ "updatedAt": "2026-12-26T22:16:30.117Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4766,6 +4766,20 @@
    }
   ],
   "growagarden": [
+   {
+    "id": "1586496452896356044",
+    "waktu": "2026-12-26T21:30:30.049Z",
+    "url": "https://www.roblox.com/events/8407652871308444431",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Part 4: penutup event Christmas 2026",
+     "en": "Christmas Part 4: the finale of the Christmas 2026 event"
+    },
+    "isi": {
+     "id": "Ada aktivitas baru yang bisa diikuti, ditambah plants, pets, rewards, dan perubahan QOL.",
+     "en": "There is a brand new activity to take part in, along with new plants, pets, rewards and QOL changes."
+    }
+   },
    {
     "id": "1586081118367525517",
     "waktu": "2026-12-25T18:00:06.581Z",
@@ -12939,7 +12953,14 @@
   "1586488854717354782": "46e2bb57ed42",
   "1586502764551471116": "a046235fda69",
   "1586502823280123966": "0d97294f5dbc",
-  "1586502848714121480": "2d865ba33ec2"
+  "1586502848714121480": "2d865ba33ec2",
+  "1586503915564794553": "a21e96ca0c0b",
+  "1586492696204243824": "b16a3e92e21d",
+  "1586504058615958441": "645c3d726c3e",
+  "1586504065725421870": "1d9d8efd75db",
+  "1586496452896356044": "d02a857f8cd3",
+  "1586066001769582980": "b4ef59811cc6",
+  "1586496326861760847": "768af8d23ec2"
  },
  "ditahan": []
 }
