@@ -4,6 +4,7 @@
 import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
+import KepalaHalaman from "../../../components/KepalaHalaman.astro";
 import Footer from "../../../components/Footer.astro";
 import RobloxNav from "../../../components/RobloxNav.astro";
 import "../../../styles/roblox.css";
@@ -95,21 +96,19 @@ const SectionHead = "font-family:'Space Grotesk',sans-serif; font-weight:700; fo
   <Header lang={lang} active={null} paths={{ id: "/id/roblox/promo-codes/", en: "/en/roblox/promo-codes/" }} />
   <RobloxNav lang={lang} active="promo" />
   <main id="main" class="rb">
-    <section class="rb-top">
-      <div>
-        <span class="rb-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "ROBLOX · ITEM AVATAR GRATIS" : "ROBLOX · FREE AVATAR ITEMS"}</span>
-        <h1>{id ? "Kode Promo Roblox" : "Roblox Promo Codes"}</h1>
-        <p>
-          {id
-            ? "Kode PLATFORM Roblox untuk item avatar gratis — ditukar di roblox.com/promocodes (bukan di dalam game). Diverifikasi dari RoCodes & Roblox Den."
-            : "Roblox PLATFORM codes for free avatar items — redeemed at roblox.com/promocodes (not inside a game). Verified from RoCodes & Roblox Den."}
-        </p>
-      </div>
-      <div class="rb-stats">
-        <span><b>{promo.active.length}</b>{id ? "aktif" : "active"}</span>
-        <span><b>{promo.archive.length}</b>{id ? "arsip" : "archived"}</span>
-      </div>
-    </section>
+    <KepalaHalaman
+      lang={lang}
+      banner="promo"
+      ungu
+      chip="ROBLOX"
+      judul={id ? "Kode Promo Roblox" : "Roblox Promo Codes"}
+      ket={id
+        ? "Kode PLATFORM Roblox untuk item avatar gratis — ditukar di roblox.com/promocodes (bukan di dalam game). Diverifikasi dari RoCodes & Roblox Den."
+        : "Roblox PLATFORM codes for free avatar items — redeemed at roblox.com/promocodes (not inside a game). Verified from RoCodes & Roblox Den."}
+    >
+      <span><b>{promo.active.length}</b>{id ? "aktif" : "active"}</span>
+      <span><b>{promo.archive.length}</b>{id ? "arsip" : "archived"}</span>
+    </KepalaHalaman>
     <div class="rb-body">
       <div class="rb-main">
         <div class="rb-sh">

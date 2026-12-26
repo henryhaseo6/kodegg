@@ -1,9 +1,10 @@
 ---
-// Bagian atas halaman utama (beranda, kode, Roblox, panduan, update, jelajah). Modelnya sama dengan
+// Bagian atas halaman utama dan halaman daftar (kalender, kode minggu ini, promo, genre). Modelnya sama dengan
 // halaman panduan game (GambarAtas), tapi gambarnya gabungan beberapa game populer: scripts/buat-banner-halaman.mjs.
 // Slot "judul" mengganti isi h1; slot bawaan = baris angka/tombol di bawah penjelasan.
 import game from "../data/banner-halaman.json";
-const { lang, banner, judul, ket, chip, ungu = false } = Astro.props;
+const { lang, judul, ket, chip, ungu = false } = Astro.props;
+const banner = game[Astro.props.banner] ? Astro.props.banner : "roblox"; // genre baru yang belum punya banner
 const id = lang === "id", nama = new Intl.ListFormat(id ? "id-ID" : "en-GB").format(game[banner]);
 const src = `/assets/banner/${banner}`;
 ---
@@ -26,7 +27,7 @@ const src = `/assets/banner/${banner}`;
   .kh-gbr { position: absolute; z-index: -1; top: 0; right: 0; bottom: 0; width: min(64%, 900px); margin: 0; }
   .kh-gbr img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent 6%, rgba(0, 0, 0, 0.22) 24%, #000 52%); mask-image: linear-gradient(90deg, transparent 6%, rgba(0, 0, 0, 0.22) 24%, #000 52%); }
   .kh-gbr::after { content: ""; position: absolute; inset: 55% 0 -1px; background: linear-gradient(transparent, var(--bg)); }
-  .kh-gbr figcaption { position: absolute; z-index: 1; top: 0; right: 0; padding: 3px 8px; background: rgba(9, 12, 18, 0.88); font-family: var(--mono); font-size: 11px; color: var(--muted); }
+  .kh-gbr figcaption { position: absolute; z-index: 1; right: 10px; bottom: 5px; font-family: var(--mono); font-size: 9.5px; line-height: 1.3; color: var(--muted); text-shadow: 0 0 4px var(--bg), 0 0 2px var(--bg); }
   .kh-isi { min-width: 0; max-width: min(620px, 56%); display: flex; flex-direction: column; gap: 10px; }
   .kh h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
   .kh h1 span { color: var(--acc); }
@@ -37,9 +38,11 @@ const src = `/assets/banner/${banner}`;
   .kh-chip { padding: 2px 8px; border: 1px solid var(--kh); font-size: 11px; font-weight: 700; color: var(--kh); background: var(--bg); }
   .kh-rbx { font-weight: 700; color: var(--rbx); text-decoration: none; }
   @media (max-width: 760px) {
-    .kh { min-height: 0; padding: min(36vw, 240px) 14px 14px; }
-    .kh-gbr { left: 0; bottom: auto; width: 100%; height: min(44vw, 300px); }
-    .kh-gbr img { -webkit-mask-image: none; mask-image: none; }
+    .kh { display: block; min-height: 0; padding: min(36vw, 240px) 14px 26px; }
+    /* Gambar di atas judul; keterangannya di pojok kanan bawah header, bukan di atas gambar. */
+    .kh-gbr { position: static; }
+    .kh-gbr img { position: absolute; z-index: -1; top: 0; left: 0; height: min(44vw, 300px); -webkit-mask-image: none; mask-image: none; }
+    .kh-gbr::after { z-index: -1; inset: min(24vw, 165px) 0 auto; height: calc(min(20vw, 135px) + 1px); }
     .kh-isi { max-width: none; }
     .kh p { font-size: 14.5px; }
   }
