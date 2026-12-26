@@ -71,11 +71,43 @@
    ],
    "tahan": {}
   },
+  "roblox:a-bizarre-run": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "2bc0e54cd2",
+    "8f134f61a6",
+    "1dc5d0851c",
+    "2d4002b354",
+    "3b55c2cd38",
+    "f7ddc530b2",
+    "2bc14ff3e3",
+    "e0ac8167a4",
+    "d98aeaab87",
+    "4ac8bb6f91"
+   ],
+   "tahan": {}
+  },
   "roblox:ability-craft": {
    "pada": "2026-12-25T19:21:05.553Z",
    "ok": [
     "5beb8d6fb9",
     "26c98373df"
+   ],
+   "tahan": {}
+  },
+  "roblox:anime-final-quest": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "153df04542",
+    "49a1c9cab1",
+    "6c49991848",
+    "9fe20389f3",
+    "168f6139fa",
+    "6b1e36fe5c",
+    "0590968a03",
+    "78cf67610e",
+    "bb02f0ba75",
+    "3cb684932e"
    ],
    "tahan": {}
   },
@@ -157,6 +189,13 @@
     "9a649c7c47",
     "7f90e87bef",
     "7597b50661"
+   ],
+   "tahan": {}
+  },
+  "roblox:block-tower": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "349220dae0"
    ],
    "tahan": {}
   },
@@ -283,12 +322,29 @@
     "7bc031a4f1": "WeekluUPD5"
    }
   },
+  "roblox:height-rng": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "cd6ca36387"
+   ],
+   "tahan": {}
+  },
   "roblox:highway-racing": {
    "pada": "2026-12-25T15:20:36.054Z",
    "ok": [
     "134cc8c608",
     "40d71b8655",
     "0514d3e47f"
+   ],
+   "tahan": {}
+  },
+  "roblox:hunty-zombies": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "3de5229af9",
+    "0062e82ddf",
+    "bb9b086a72",
+    "e61f806911"
    ],
    "tahan": {}
   },
@@ -301,6 +357,13 @@
     "87c8457f15",
     "65685dc0f4",
     "be100323b2"
+   ],
+   "tahan": {}
+  },
+  "roblox:ishin": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "b60e816c1c"
    ],
    "tahan": {}
   },
@@ -342,6 +405,22 @@
    "ok": [
     "0383eaec79",
     "43fca4355b"
+   ],
+   "tahan": {}
+  },
+  "roblox:pixel-blade": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "86b9348cdf",
+    "f8fb36c5eb",
+    "0126ca9b8f",
+    "7c7fc1377a",
+    "29f7086f0f",
+    "ec7b6bea96",
+    "6746d4f608",
+    "dce719e4d3",
+    "2280a4aadd",
+    "e9cddbcaf3"
    ],
    "tahan": {}
   },
@@ -444,10 +523,38 @@
    ],
    "tahan": {}
   },
+  "roblox:survive-zombie-arena": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "fbe1a9e681",
+    "ca44b458a3",
+    "9bb0d83c54",
+    "9acf5dac9d",
+    "f5f2ac897e",
+    "bd85fe29df",
+    "99474f79b8",
+    "1a18c2d4ed",
+    "0c057b0d91",
+    "0df26bfb8f"
+   ],
+   "tahan": {}
+  },
   "roblox:the-woods": {
    "pada": "2026-12-25T14:20:47.839Z",
    "ok": [
     "3a9f657f9c"
+   ],
+   "tahan": {}
+  },
+  "roblox:throw-an-egg-into-space": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "26b4de64b7",
+    "283c684e88",
+    "1905641e46",
+    "c4e3d50539",
+    "57dd51c75f",
+    "65f8a36171"
    ],
    "tahan": {}
   },
@@ -504,8 +611,17 @@
    ],
    "tahan": {}
   },
+  "roblox:volleyball-spike-evolved": {
+   "pada": "2026-12-26T02:36:57.602Z",
+   "ok": [
+    "377cfbb110",
+    "86b9348cdf",
+    "789465b1b5"
+   ],
+   "tahan": {}
+  },
   "roblox:volleyballlegends": {
-   "pada": "2026-12-25T18:21:01.695Z",
+   "pada": "2026-12-26T02:36:57.602Z",
    "ok": [
     "674b4cc47c",
     "fd34e0631d",
@@ -513,7 +629,9 @@
     "674bb3700e",
     "4042d4ad36"
    ],
-   "tahan": {}
+   "tahan": {
+    "0a25d8ea9b": "PLEASE_GIMME_AKARI"
+   }
   },
   "roblox:voxel-wars": {
    "pada": "2026-12-25T17:21:26.824Z",
