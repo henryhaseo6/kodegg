@@ -16,16 +16,17 @@ export default {
       en: "Charybdis boss times, how to craft the Withering and Voidspire Rods, SECRET fish locations, charms and halo colors.",
     },
   },
-  diperbarui: "2026-12-24T19:19:00Z",
+  diperbarui: "2026-12-26T03:24:00Z",
   ringkas: {
     id: "Fish It! adalah game memancing di Roblox dari Fish Atelier. Kamu menjelajahi pulau, mengumpulkan rod, dan memburu ikan dengan lebih dari 1 juta variasi. Gamenya ada sejak Oktober 2024 dan sudah dikunjungi 4,8 miliar kali. Kebanyakan kodenya memberi kosmetik, dan baru bisa ditukar mulai level 10.",
     en: "Fish It! is a Roblox fishing game by Fish Atelier. You explore islands, collect rods and hunt fish with more than 1 million variations. It has been around since October 2024 and has passed 4.8 billion visits. Most of its codes give cosmetics, and you need level 10 to redeem them.",
   },
   mendatang: [
     {
-      sampai: "2026-12-26T03:00:00Z",
-      id: ["Christmas Admin Event, 26 Desember 09.00 WIB", "Event resminya di Roblox menulis +200K Luck dan X2 Mutations selama satu jam. Yang hadir juga mendapat satu Christmas Spin gratis."],
-      en: ["Christmas Admin Event, 26 December 02:00 UTC", "The official Roblox event lists +200K Luck and X2 Mutations for one hour. Everyone who attends also gets a free Christmas Spin."],
+      // "tomorrows 200k luck event", ditulis developer 26 Des 02.23 UTC tanpa jam.
+      sampai: "2026-12-28T05:00:00Z",
+      id: ["Christmas Spin gratis dibagikan di event 200k luck berikutnya", "Spin ini tadinya untuk yang hadir di Christmas Admin Event 26 Desember, tapi developer salah memilih event-nya. Pada 26 Desember pukul 09.23 WIB mereka menulis spin-nya diberikan di event 200k luck besok, tanpa menyebut jamnya."],
+      en: ["The free Christmas Spin moves to the next 200k luck event", "It was meant for everyone at the 26 December Christmas Admin Event, but the developer picked the wrong event by mistake. On 26 December at 02:23 UTC they wrote that it will be awarded at tomorrow's 200k luck event, without giving a time."],
     },
     {
       sampai: "2026-12-26T08:00:00Z",

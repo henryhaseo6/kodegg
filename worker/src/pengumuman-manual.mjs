@@ -1233,7 +1233,9 @@ export const PENGUMUMAN_MANUAL = [
   // "lasts 3 days" dihitung sejak pengumumannya terbit. SMALLFIX cuma berlaku 2 jam, dan 1MLIKES
   // salah ketik yang langsung diganti 1MVISITS → keduanya untuk arsip. HOTFIX1 tanpa tanggal; sejak
   // 17 Des tak lagi ada di Roblox Den, jadi badge CEK DULU datang dari sana.
+  // 25KLIKES terbit sesudah Follow tersambung tapi tak pernah masuk feed: disalin dari ekspor #announcement 25 Des 2026.
   ...[
+    { waktu: "2026-12-20T19:35:00Z", kanal: "announcement", url: "https://discord.com/channels/1487106852025270385/1487107095747629077/1584293097947406358", berlaku: "2026-12-24T19:35:00Z", teks: "Code: 25KLIKES (lasts 4 days)\nNext code at 35K likes!", kode: ["25KLIKES"] },
     { waktu: "2026-12-19T18:04:00Z", kanal: "announcement", berlaku: "2026-12-23T18:04:00Z", teks: "Code: 20KLIKES (lasts 4 days)\nNext code at 25K likes!", kode: ["20KLIKES"] },
     { waktu: "2026-12-18T05:22:00Z", kanal: "announcement", berlaku: "2026-12-22T05:22:00Z", teks: "Code: 16KLIKES (lasts 4 days)\nNext code at 20K likes!", kode: ["16KLIKES"] },
     { waktu: "2026-12-16T15:22:00Z", kanal: "announcement", berlaku: "2026-12-19T15:22:00Z", teks: "Code: 12KLIKES (lasts 3 days)\nNext code at 16K likes!", kode: ["12KLIKES"] },
@@ -1297,6 +1299,8 @@ export const PENGUMUMAN_MANUAL = [
     // Tempelan pemilik situs 26 Des 02.35 UTC. Baris ini ada di antara "restart with fixes now!" (25 Des 19.45 UTC) dan pesan Zeus
     // 20.40 UTC, jadi jamnya kira-kira. Bot tak menangkap hadiah XMAS4LIFE karena hadiahnya di baris berikutnya.
     { waktu: "2026-12-25T20:00:00Z", kanal: "announcements", teks: "code: XMAS4LIFE\n15 race 15 lineage 5 blessings", kode: [{ code: "XMAS4LIFE", reward: "15 Race, 15 Lineage & 5 Blessing Spins" }] },
+    // Gambar panel kode, 25 Des 19.50 UTC (dibaca OCR; ejaan dan hadiah XMAS4LIFE di gambar yang sama cocok dengan teks developernya).
+    { waktu: "2026-12-25T19:50:42Z", kanal: "announcements", url: "https://discord.com/channels/1571014994550849537/1571795957987934249/1586108953337532551", teks: "XMAS2GOOD\n3x Drops 60 min\n131, no limit", kode: [{ code: "XMAS2GOOD", reward: "3x Drops 60 min", batas: null }] },
     { waktu: "2026-12-25T20:00:00Z", kanal: "announcements", mati: true, teks: "also the code: xmas doesnt work stop spamming please", kode: [{ code: "XMAS", reward: "25 Race Spins", endsAt: "2026-12-25T20:00:00Z" }] },
     { waktu: "2026-12-22T14:54:14Z", kanal: "codes", url: "https://discord.com/channels/1571014994550849537/1576350805097844777/1584947177304621087",
       teks: "No Expiration\n500CCU - 10 Race, 10 Lineage & 3 Blessing Spins\n400CCU - 5 Race Spins\nFADE - 3x Drop Rate (1 Hour)\nWHODECIDEDTHAT - 2 Blessing Spins\nWRATH - 3 Blessing Spins\nSUNSHINE - 5 Race & 5 Lineage Spins",
