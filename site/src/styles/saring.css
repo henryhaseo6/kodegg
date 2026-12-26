@@ -1,0 +1,57 @@
+/* Baris saringan yang sama di semua halaman daftar: kolom cari, kelompok tombol menyambung, pilihan, dan jumlah hasil.
+   Dipakai lewat GrupSaring.astro dan KotakCari.astro. Tombol aktif = .on (warnanya --sr, ungu di halaman Roblox). */
+.saring { --sr: var(--acc); max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
+.saring[hidden] { display: none; }
+.saring h2 { margin: 0 6px 0 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 18px; color: #fff; }
+.rb .saring { --sr: var(--rbx); }
+.sr-cari { box-sizing: border-box; height: 38px; border: 1px solid var(--line3); border-radius: 0; background-color: var(--surface); color: var(--txt); font-family: var(--mono); font-size: 13px; }
+.sr-cari { flex: 1 1 200px; max-width: 520px; display: flex; align-items: center; gap: 9px; padding: 0 12px; }
+.sr-cari:focus-within { border-color: var(--sr, var(--acc)); }
+.sr-cari svg { flex: none; color: var(--sr, var(--acc)); }
+.sr-cari input { flex: 1; min-width: 0; padding: 0; border: 0; outline: none; background: transparent; color: inherit; font: inherit; }
+.sr-cari input::placeholder { color: var(--faint); }
+/* Garis tiap tombol saling menimpa 1px, jadi tetap menyambung kalau turun baris. */
+.sr-grup { display: flex; flex-wrap: wrap; padding: 0 1px 1px 0; }
+.sr-b { box-sizing: border-box; min-height: 38px; margin: 0 -1px -1px 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 13px; border: 1px solid var(--line3); border-radius: 0; background: none; color: var(--txt); font-family: var(--mono); font-size: 12px; text-transform: uppercase; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.sr-b[hidden] { display: none; }
+.sr-b small { font-size: 11.5px; color: var(--muted); }
+.sr-b.kuning, .sr-b.kuning small { color: var(--warn); }
+.sr-b.redup { color: var(--muted); }
+.sr-b:hover { background: var(--surface2); }
+.sr-b:focus-visible { position: relative; z-index: 1; }
+.sr-b.on, .sr-b.on:hover { background: var(--sr, var(--acc)); border-color: var(--sr, var(--acc)); color: #0b0f08; font-weight: 700; }
+.sr-b.on small { color: inherit; }
+.sr-n { margin-left: auto; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+/* Dropdown: <select> bening menutupi tulisan dan panahnya. */
+.sr-pilih { box-sizing: border-box; position: relative; min-width: 150px; height: 38px; display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 12px; border: 1px solid var(--line3); background: var(--surface); color: var(--txt); font-family: var(--mono); font-size: 12px; text-transform: uppercase; }
+.sr-pilih [data-kini] { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sr-pilih svg { flex: none; color: var(--muted); }
+.sr-pilih.ubah { border-color: var(--sr, var(--acc)); color: var(--sr, var(--acc)); font-weight: 700; }
+.sr-pilih:hover { background: var(--surface2); }
+.sr-pilih:focus-within { outline: 2px solid var(--sr, var(--acc)); outline-offset: 1px; }
+.sr-pilih select { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; font-size: 16px; }
+.sr-pilih option { background: #121927; color: #f3f6fb; }
+.sr-pilih.ganti { display: none; }
+.sr-grup.selalu { display: none; }
+.sr-grup.selalu + .sr-pilih { display: inline-flex; min-width: 170px; }
+/* Kelompok dengan dua pilihan atau lebih jadi dropdown begitu bilahnya bisa jadi dua baris. */
+@media (max-width: 1000px) {
+  .sr-grup.lipat { display: none; }
+  .sr-grup.lipat + .sr-pilih { display: inline-flex; }
+}
+@media (max-width: 1340px) {
+  .rapat .sr-grup.lipat { display: none; }
+  .rapat .sr-grup.lipat + .sr-pilih { display: inline-flex; }
+}
+@media (max-width: 760px) {
+  .saring { gap: 9px; padding: 12px 14px; }
+  .sr-cari { flex: 1 1 100%; max-width: none; }
+  /* Dropdown berjejer membagi satu baris. */
+  .saring .sr-pilih, .saring .sr-grup + .sr-pilih { flex: 1 1 0; min-width: 0; }
+  .sr-pilih, .sr-b { height: 40px; }
+  .sr-n { flex: 1 1 100%; }
+  /* 16px: iPhone memperbesar layar kalau tulisan kolom cari lebih kecil dari itu. */
+  .sr-cari { height: 42px; font-size: 16px; }
+  .sr-cari input::placeholder { font-size: 13.5px; }
+  .sr-n { order: 9; margin-left: 0; }
+}

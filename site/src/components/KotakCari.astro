@@ -1,0 +1,11 @@
+---
+// Kolom cari di baris saringan. Atribut data-* dari halamannya diteruskan ke <input>.
+import "../styles/saring.css";
+const { label: teks, ...sisa } = Astro.props;
+const label = teks[0].toUpperCase() + teks.slice(1);
+---
+
+<label class="sr-cari">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.500"></circle><path d="M15.500 15.500L21 21"></path></svg>
+  <input type="search" autocomplete="off" aria-label={label} placeholder={label} {...sisa} />
+</label>

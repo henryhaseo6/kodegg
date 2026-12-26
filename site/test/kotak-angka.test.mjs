@@ -17,7 +17,7 @@ test("semua kepala halaman memakai kotak angka yang sama", () => {
 });
 
 test("tiap ikon yang dipakai ada", () => {
-  const ada = new Set([...isi("components/UbinAngka.astro").matchAll(/^ {2}(\w+): "M/gm)].map((m) => m[1]));
+  const ada = new Set([...readFileSync(new URL("lib/ikon-angka.mjs", akar), "utf8").matchAll(/^ {2}(\w+): "M/gm)].map((m) => m[1]));
   const dipakai = berkas.flatMap(([f, s]) => [...s.matchAll(/ikon: "(\w+)"/g)].map((m) => [f, m[1]]));
   assert.ok(dipakai.length > 20);
   for (const [f, k] of dipakai) assert.ok(ada.has(k), `${f}: ikon ${k} tidak ada`);

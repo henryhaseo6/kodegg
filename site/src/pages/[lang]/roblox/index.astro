@@ -9,6 +9,8 @@ import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
 import KepalaHalaman from "../../../components/KepalaHalaman.astro";
+import GrupSaring from "../../../components/GrupSaring.astro";
+import KotakCari from "../../../components/KotakCari.astro";
 import Footer from "../../../components/Footer.astro";
 import Breadcrumb from "../../../components/Breadcrumb.astro";
 import RobloxNav from "../../../components/RobloxNav.astro";
@@ -108,27 +110,12 @@ function fmtPlayers(n) {
 
     <div class="rb-body">
       <section class="rb-main" aria-label={id ? "Daftar game Roblox" : "Roblox games"}>
-        <div class="rb-ctl">
-          <label class="kp-search">
-            <span aria-hidden="true">›</span>
-            <input data-search type="search" autocomplete="off" aria-label={id ? "Cari game Roblox" : "Search Roblox games"} placeholder={id ? "cari game Roblox…" : "search Roblox games…"} />
-          </label>
-          <span class="rb-chips" role="group" aria-label={id ? "Urutkan" : "Sort by"}>
-            {sorts.map(([v, label], i) => (
-              <button type="button" class:list={["kp-chip", { on: i === 0 }]} data-sort-btn={v} aria-pressed={i === 0 ? "true" : "false"}>{label}</button>
-            ))}
-          </span>
+        <div class="saring rapat">
+          <KotakCari label={id ? "cari game Roblox…" : "search Roblox games…"} data-search />
+          <GrupSaring label={id ? "Urutkan" : "Sort by"} pilihan={sorts.map(([v, label], i) => ({ label, on: i === 0, "data-sort-btn": v }))} />
+          {genreFilters.length > 0 && <GrupSaring label="Genre" semua={id ? "Semua genre" : "All genres"} pilihan={[{ label: id ? "Semua" : "All", on: true, "data-genre": "all" }, ...genreFilters.map((k) => ({ label: RGENRE[k] ?? k, "data-genre": k }))]} />}
+          <span class="sr-n"><span data-count>{fmtN(games.length)}</span> {id ? "game" : "games"}</span>
         </div>
-        {genreFilters.length > 0 && (
-          <div class="rb-ctl rb-chips" role="group" aria-label="Genre">
-            <button class="kp-chip on gg-rchip" data-genre="all" type="button" aria-pressed="true">{id ? "Semua" : "All"}</button>
-            {genreFilters.map((k) => (
-              <button class="kp-chip gg-rchip" data-genre={k} type="button" aria-pressed="false">{RGENRE[k] ?? k}</button>
-            ))}
-            <span class="gp-fill"></span>
-            <span class="rb-count"><span data-count>{games.length}</span> {id ? "game" : "games"}</span>
-          </div>
-        )}
         <div class="rb-head" aria-hidden="true"><span>#</span><span>GAME</span><span title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}>{id ? "PEMAIN" : "PLAYERS"}</span><span>GENRE</span><span>{id ? "KODE" : "CODES"}</span><span>✓</span></div>
         <div data-grid>
           {halaman1.map((g, i) => (
@@ -221,7 +208,7 @@ function fmtPlayers(n) {
       if (!grid) return;
       const searchEl = document.querySelector("[data-search]");
       const sortBtns = Array.from(document.querySelectorAll("[data-sort-btn]"));
-      const chips = Array.from(document.querySelectorAll(".gg-rchip"));
+      const chips = Array.from(document.querySelectorAll(".sr-b[data-genre]"));
       const countEl = document.querySelector("[data-count]");
       const emptyEl = document.querySelector("[data-empty]");
       const pager = document.querySelector("[data-pager]");
@@ -296,7 +283,7 @@ function fmtPlayers(n) {
         if (state.page > total) state.page = total;
         const start = (state.page - 1) * PAGE;
         grid.innerHTML = shown.slice(start, start + PAGE).map((g, i) => rowHtml(g, start + i)).join("");
-        if (countEl) countEl.textContent = String(shown.length);
+        if (countEl) countEl.textContent = new Intl.NumberFormat(LANG === "id" ? "id-ID" : "en-GB").format(shown.length);
         if (emptyEl) { emptyEl.textContent = emptyEl.dataset.teks || emptyEl.textContent; emptyEl.style.display = shown.length ? "none" : "block"; }
         pager.innerHTML = "";
         if (total <= 1) return;

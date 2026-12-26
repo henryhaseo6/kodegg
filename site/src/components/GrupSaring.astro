@@ -1,0 +1,58 @@
+---
+// Sekelompok tombol saringan yang menyambung. Satu isi = { label, n?, on?, href?, nada?, …atribut data-* }; dengan href jadi tautan.
+// Dua pilihan atau lebih: di HP dan tablet tampil sebagai dropdown (bilah .rapat: juga di laptop kecil). Lebih dari 8 pilihan: dropdown di semua layar, supaya tidak jadi dua baris.
+// `semua` = tulisan pilihan pertama di dropdown ("Semua genre"); `kosong` = pilihan tambahan untuk kelompok yang boleh tidak dipilih.
+import PilihSaring from "./PilihSaring.astro";
+interface Pilihan { label: string; n?: number | string | false; on?: boolean; href?: string; nada?: "kuning" | "redup" | false; [atribut: string]: unknown }
+interface Props { label: string; pilihan: (Pilihan | false)[]; nav?: boolean; semua?: string; kosong?: string; [atribut: string]: unknown }
+const { label, pilihan, nav, semua, kosong, ...sisa } = Astro.props;
+const Bungkus = nav ? "nav" : "div";
+const isi = pilihan.filter((p) => !!p) as Pilihan[];
+const lipat = isi.length > 1;
+const teks = (p: Pilihan, i: number) => i === 0 && semua ? semua : p.label + (p.n !== undefined && p.n !== false ? ` (${p.n})` : "");
+const kini = isi.findIndex((p) => p.on);
+---
+
+<Bungkus class:list={["sr-grup", { lipat, selalu: isi.length > 8 }]} role={nav ? undefined : "group"} aria-label={label} {...sisa}>
+  {isi.map(({ label: l, n, on, href, nada, ...a }) => href
+    ? <a class:list={["sr-b", nada, { on }]} href={href} aria-current={on ? "page" : undefined} {...a}>{l}{n !== undefined && n !== false && <small>{n}</small>}</a>
+    : <button type="button" class:list={["sr-b", nada, { on }]} aria-pressed={on ? "true" : "false"} {...a}>{l}{n !== undefined && n !== false && <small>{n}</small>}</button>)}
+</Bungkus>
+{lipat && (
+  <PilihSaring label={label} kini={kini < 0 ? kosong ?? label : teks(isi[kini], kini)} kelas="ganti" data-ganti data-semua={semua}>
+    {kosong && <option value="">{kosong}</option>}
+    {isi.map((p, i) => !p.hidden && <option value={i} selected={i === kini}>{teks(p, i)}</option>)}
+  </PilihSaring>
+)}
+
+<script>
+  // Dropdown hanya menekan tombol/tautan yang sama, jadi logika tiap halaman tetap satu. Perubahan pada tombol disalin balik ke dropdown.
+  for (const kotak of document.querySelectorAll<HTMLElement>("[data-ganti]")) {
+    const grup = kotak.previousElementSibling as HTMLElement;
+    const pilih = kotak.querySelector("select")!;
+    const tombol = [...grup.children] as HTMLElement[];
+    const kosong = pilih.querySelector<HTMLOptionElement>('option[value=""]')?.text;
+    const tulis = (b: HTMLElement, i: number) => {
+      if (i === 0 && kotak.dataset.semua) return kotak.dataset.semua;
+      const n = b.querySelector("small")?.textContent, l = (b.firstChild?.textContent ?? "").trim();
+      return n ? `${l} (${n})` : l;
+    };
+    const samakan = () => {
+      const isi = tombol.map((b, i) => ({ b, i })).filter(({ b }) => !b.hidden).map(({ b, i }) => new Option(tulis(b, i), String(i)));
+      if (kosong) isi.unshift(new Option(kosong, ""));
+      if (isi.map((o) => o.text).join("|") !== [...pilih.options].map((o) => o.text).join("|")) pilih.replaceChildren(...isi);
+      const kini = tombol.findIndex((b) => b.classList.contains("on"));
+      pilih.value = kini < 0 ? "" : String(kini);
+      kotak.querySelector("[data-kini]")!.textContent = pilih.selectedOptions[0]?.text ?? "";
+      kotak.classList.toggle("ubah", pilih.selectedIndex > 0);
+    };
+    pilih.addEventListener("change", () => {
+      const b = pilih.value === "" ? grup.querySelector<HTMLElement>(".on") : tombol[Number(pilih.value)];
+      if (b && !(pilih.value !== "" && b.classList.contains("on"))) b.click();
+      samakan();
+    });
+    new MutationObserver(samakan).observe(grup, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ["class", "hidden"] });
+    addEventListener("pageshow", samakan);
+    samakan();
+  }
+</script>

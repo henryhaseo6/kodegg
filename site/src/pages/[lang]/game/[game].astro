@@ -25,6 +25,7 @@ import CodeInsights from "../../../components/CodeInsights.astro";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
 import KotakAngka from "../../../components/KotakAngka.astro";
+import GrupSaring from "../../../components/GrupSaring.astro";
 import GambarAtas from "../../../components/GambarAtas.astro";
 import { gambarKode } from "../../../lib/banner-event.mjs";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
@@ -363,13 +364,13 @@ const sampul = gambarKode(gid);
               <h2 id="gp-ev">{id ? "Event & banner" : "Events & banners"} <span class="gp-n">({gameEvents.length})</span></h2>
               <span class="gp-hint">{id ? "waktu lokalmu" : "your local time"} · <span data-kg-zone>GMT+7</span></span>
               <span class="gp-fill"></span>
-              <a class="kp-chip" href={route("calendar", lang)}>{id ? "KALENDER →" : "CALENDAR →"}</a>
+              <GrupSaring nav label={id ? "Kalender" : "Calendar"} pilihan={[{ label: id ? "Kalender" : "Calendar", href: route("calendar", lang) }]} />
               {nBanner > 0 && nBanner < gameEvents.length && (
-                <span class="gp-chips" role="group" aria-label="Filter">
-                  <button type="button" class="kp-chip on" data-ev-filter="all" aria-pressed="true">{id ? "SEMUA" : "ALL"}</button>
-                  <button type="button" class="kp-chip" data-ev-filter="event" aria-pressed="false">EVENT · {gameEvents.length - nBanner}</button>
-                  <button type="button" class="kp-chip" data-ev-filter="banner" aria-pressed="false">BANNER · {nBanner}</button>
-                </span>
+                <GrupSaring label="Filter" pilihan={[
+                  { label: id ? "Semua" : "All", on: true, "data-ev-filter": "all" },
+                  { label: "Event", n: gameEvents.length - nBanner, "data-ev-filter": "event" },
+                  { label: "Banner", n: nBanner, "data-ev-filter": "banner" },
+                ]} />
               )}
             </div>
             <div class="er-head" aria-hidden="true"><span>{id ? "JENIS" : "TYPE"}</span><span>{id ? "JUDUL" : "TITLE"}</span><span>{id ? "PERIODE" : "PERIOD"}</span><span>STATUS</span></div>

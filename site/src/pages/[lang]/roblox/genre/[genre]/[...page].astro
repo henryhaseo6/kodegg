@@ -10,6 +10,7 @@ import AdSlot from "../../../../../components/AdSlot.astro";
 import Base from "../../../../../layouts/Base.astro";
 import Header from "../../../../../components/Header.astro";
 import KepalaHalaman from "../../../../../components/KepalaHalaman.astro";
+import GrupSaring from "../../../../../components/GrupSaring.astro";
 import Footer from "../../../../../components/Footer.astro";
 import RobloxNav from "../../../../../components/RobloxNav.astro";
 import Breadcrumb from "../../../../../components/Breadcrumb.astro";
@@ -128,14 +129,9 @@ function fmtPlayers(n) {
 
     <div class="rb-body">
       <section class="rb-main" aria-label={id ? `Game Roblox ${label}` : `Roblox ${label} games`}>
-        <nav class="rb-ctl rb-chips gh-genres" aria-label="Genre">
-          <a class="kp-chip" href={robloxHome(lang)}>{id ? "Semua" : "All"}</a>
-          {hubs.map((h) => (
-            <a class:list={["kp-chip", { on: h.slug === slug }]} href={genreHubPath(lang, h.slug)} aria-current={h.slug === slug ? "page" : undefined}>
-              {h.label} <small>{h.games.length}</small>
-            </a>
-          ))}
-        </nav>
+        <div class="saring">
+          <GrupSaring nav label="Genre" semua={id ? "Semua genre" : "All genres"} pilihan={[{ label: id ? "Semua" : "All", href: robloxHome(lang) }, ...hubs.map((h) => ({ label: h.label, n: h.games.length, on: h.slug === slug, href: genreHubPath(lang, h.slug) }))]} />
+        </div>
         <div class="rb-head" aria-hidden="true"><span>#</span><span>GAME</span><span>{id ? "PEMAIN" : "PLAYERS"}</span><span>GENRE</span><span>{id ? "KODE" : "CODES"}</span><span>✓</span></div>
         <div>
           {games.map((g, i) => (
@@ -191,8 +187,6 @@ function fmtPlayers(n) {
 </Base>
 
 <style>
-  .gh-genres a { text-decoration: none; }
-  .gh-genres small { color: var(--faint); font-weight: 400; margin-left: 2px; }
   .gh-pager a,
   .gh-pager span.on {
     display: inline-flex;

@@ -7,6 +7,8 @@ import Footer from "./Footer.astro";
 import Header from "./Header.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
 import KartuPanduan from "./KartuPanduan.astro";
+import GrupSaring from "./GrupSaring.astro";
+import KotakCari from "./KotakCari.astro";
 import { langPaths } from "../lib/routes.mjs";
 import { CARI_V } from "../lib/cariIndeks.mjs";
 
@@ -31,20 +33,13 @@ const terbaru = data[0]?.ubah;
     { n: jumlah("roblox"), label: id ? "game Roblox" : "Roblox games", ikon: "game", nada: "ungu" },
     { n: jumlah("mobile"), label: id ? "game mobile" : "mobile games", ikon: "mobile" },
   ]} />
-<div class="pd" data-pd data-per={PER} data-isi={`/cari-panduan.json?v=${CARI_V}`}>
-
-  <div class="pd-alat">
-    <label class="pd-cari">
-      <span class="pd-lb">{id ? "Cari panduan" : "Search the guides"}</span>
-      <input type="search" data-pd-cari autocomplete="off" placeholder={id ? "nama game atau topik, misalnya tier list" : "a game or a topic, such as tier list"} />
-    </label>
-    <div class="pd-pilih" role="group" aria-label={id ? "Jenis game" : "Game type"}>
-      {pilih.map(([k, l, n]) => <button type="button" data-pd-grup={k} aria-pressed={k === "semua" ? "true" : "false"}>{l} <span>{n}</span></button>)}
-    </div>
-    <div class="pd-kata" role="group" aria-label={id ? "Topik yang sering dicari" : "Popular topics"}>
-      {kata.map((k) => <button type="button" data-pd-kata={k.toLowerCase()} aria-pressed="false">{k}</button>)}
-    </div>
+<div data-pd data-per={PER} data-isi={`/cari-panduan.json?v=${CARI_V}`}>
+  <div class="saring">
+    <KotakCari label={id ? "cari game atau topik" : "search a game or topic"} data-pd-cari />
+    <GrupSaring label={id ? "Jenis game" : "Game type"} semua={id ? "Semua game" : "All games"} pilihan={pilih.map(([k, label, n]) => ({ label, n, on: k === "semua", "data-pd-grup": k }))} />
+    <GrupSaring label={id ? "Topik yang sering dicari" : "Popular topics"} kosong={id ? "Semua topik" : "All topics"} pilihan={kata.map((k) => ({ label: k, "data-pd-kata": k.toLowerCase() }))} />
   </div>
+  <div class="pd">
   <p class="pd-hasil" data-pd-hasil role="status" hidden data-satu={id ? "1 game cocok" : "1 game matches"} data-banyak={id ? "{n} game cocok" : "{n} games match"} data-kosong={id ? "Belum ada panduan yang cocok. Coba nama game atau kata lain." : "No guide matches yet. Try a game name or another word."} data-grup={id ? "Tidak ada yang cocok di pilihan ini. Coba tekan Semua." : "Nothing matches in this group. Try All."}></p>
 
   <section aria-labelledby="pd-daftar">
@@ -58,27 +53,18 @@ const terbaru = data[0]?.ubah;
     </div>
   </section>
   <noscript><style is:inline>.pd-daftar > li[hidden] { display: block !important; }</style></noscript>
+  </div>
 </div>
 </main>
 <Footer lang={lang} updatedAt={terbaru} />
 
 <style>
   .pd { max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 24px 20px 10px; font-family: "Satoshi", system-ui, sans-serif; }
-  .pd-alat { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; }
-  .pd-cari { flex: 1 1 320px; max-width: 520px; }
-  .pd-lb { display: block; margin-bottom: 6px; font-size: 14px; color: var(--muted); }
-  .pd-cari input { box-sizing: border-box; width: 100%; height: 44px; padding: 0 14px; border: 1px solid var(--line2); border-radius: 0; background: var(--surface); color: var(--txt); font: inherit; font-size: 16px; outline: none; }
-  .pd-cari input:focus { border-color: var(--acc); }
-  .pd-cari input::placeholder { color: var(--faint); font-size: min(16px, calc((100vw - 73px) / 17.4)); }
-  .pd-pilih, .pd-kata { display: flex; }
   .pd button { height: 44px; padding: 0 14px; border: 1px solid var(--line2); background: transparent; color: var(--txt); font: inherit; font-size: 15px; cursor: pointer; white-space: nowrap; }
-  .pd button + button { margin-left: -1px; }
-  .pd button span { color: var(--muted); }
   .pd button:hover { background: var(--surface2); }
-  .pd button[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: #0b0f08; font-weight: 700; }
-  .pd button[aria-pressed="true"] span { color: inherit; }
-  .pd-hasil { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
-  .pd section { margin-top: 30px; }
+  .pd-hasil { margin: 0; font-size: 15px; color: var(--muted); }
+  .pd-hasil + section { margin-top: 0; }
+  .pd-hasil:not([hidden]) + section { margin-top: 24px; }
   .pd h2 { margin: 0 0 14px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 22px; color: #fff; }
   .pd-daftar { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
   .pd [hidden] { display: none; }
@@ -86,8 +72,6 @@ const terbaru = data[0]?.ubah;
   .pd-lagi p { margin: 0 0 10px; font-size: 15px; color: var(--muted); }
   @media (max-width: 760px) {
     .pd { padding: 18px 14px 6px; }
-    .pd-pilih, .pd-kata { width: 100%; overflow-x: auto; scrollbar-width: none; }
-    .pd-pilih button { flex: 1; }
     .pd-daftar { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   }
 </style>
@@ -145,8 +129,8 @@ const terbaru = data[0]?.ubah;
       hasil.textContent = n === 0 ? (grup === "semua" ? hasil.dataset.kosong! : hasil.dataset.grup!) : n === 1 ? hasil.dataset.satu! : hasil.dataset.banyak!.replace("{n}", String(n));
       lagi.hidden = n <= batas;
       hitung.textContent = hitung.dataset.teks!.replace("{n}", String(Math.min(batas, n))).replace("{t}", String(n));
-      for (const t of semua("[data-pd-kata]")) t.setAttribute("aria-pressed", String(t.dataset.pdKata === q));
-      for (const t of semua("[data-pd-grup]")) t.setAttribute("aria-pressed", String(t.dataset.pdGrup === grup));
+      for (const t of semua("[data-pd-kata]")) t.setAttribute("aria-pressed", String(t.classList.toggle("on", t.dataset.pdKata === q)));
+      for (const t of semua("[data-pd-grup]")) t.setAttribute("aria-pressed", String(t.classList.toggle("on", t.dataset.pdGrup === grup)));
       // Penanda yang masih di layar sesudah kartunya bertambah harus dilaporkan lagi oleh pengamatnya.
       if (!lagi.hidden) { pengamat?.unobserve(lagi); pengamat?.observe(lagi); }
     };
