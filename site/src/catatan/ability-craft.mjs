@@ -24,8 +24,8 @@ export default {
     },
     {
       sampai: "2027-01-08T19:01:00Z",
-      id: ["Season 1 Ranked sampai sekitar 8 Januari", "Dimulai 25 Desember. Gambar dari developer hari itu menulis \"13 days left\", jadi season ini lebih panjang dari Season 0."],
-      en: ["Ranked Season 1 runs until around 8 January", "It began on 25 December. The developer's image that day read \"13 days left\", so this season is longer than Season 0."],
+      id: ["Season 1 Ranked berakhir sekitar 8 atau 9 Januari", "Dimulai 26 Desember, 02.01 WIB. Tanggal akhirnya dihitung dari tulisan \"13 days left\" di gambar developer saat season ini dibuka."],
+      en: ["Ranked Season 1 ends around 7 or 8 January", "It began on 25 December, 19:01 UTC. The end date is worked out from the \"13 days left\" in the developer's image when the season opened."],
     },
     {
       sampai: "2026-12-27T06:00:00Z",
@@ -35,6 +35,7 @@ export default {
   ],
   ejaan: [
     { kode: "HYPE26", id: "HYPE huruf besar semua, langsung disambung angka 26", en: "HYPE in capitals, followed directly by the number 26" },
+    { kode: "Christmas", id: "C huruf besar, sisanya huruf kecil", en: "a capital C, the rest in lowercase" },
   ],
   ditolak: t(
     "Kotak kodenya ada di Shop, tombol di kiri bawah layar. Gulir sampai paling bawah untuk menemukannya.",
@@ -91,7 +92,7 @@ export default {
         { nama: "Hits", id: "Sampai 3 pack sehari, cukup dengan mengumpulkan Hits.", en: "Up to 3 packs a day, just by earning Hits." },
         { nama: t("Menang", "Winning"), id: "Kemenangan di Rivals dan Ranked punya peluang memberi pack tambahan.", en: "Rivals and Ranked wins have a chance to give more." },
         { nama: "Ranked", id: "Sampai 10 pack di akhir season, menurut rank terbaikmu.", en: "Up to 10 packs at the end of a season, based on your best rank." },
-        { nama: t("Kode", "Codes"), id: "HYPE26 memberi 5 pack.", en: "HYPE26 gives 5 packs." },
+        { nama: t("Kode", "Codes"), id: "HYPE26 memberi 5 pack, dan Christmas memberi 4 pack MYTHIC.", en: "HYPE26 gives 5 packs, and Christmas gives 4 MYTHIC packs." },
       ],
     },
     {
