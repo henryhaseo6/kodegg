@@ -7,59 +7,90 @@ const dua = (data) => ({ id: data.map((r) => r.map((x) => lokal(x.id ?? x))), en
 const slug = (n) => n.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-");
 // Di game, ikon versi Huge, Titanic, dan Gargantuan dari satu pet tidak sama, jadi nama berkasnya memakai nama lengkap.
 export const urlPet = (n) => `/assets/catatan/pet-simulator-99-pet/${slug(n)}.webp`;
-const ikon = { url: urlPet, kolom: [0] };
+// Pet dari Update 108: ikonnya belum diunduh. Hapus namanya dari sini begitu berkasnya ada.
+const TANPA_IKON = new Set([
+  "Gargantuan Santa Dominus", "Titanic Snowman Yeti", "Titanic Yulemare Horse", "Titanic Sleigh Cat", "Titanic Festive Elf", "Huge Frostfire Bison", "Huge Smoresman",
+  "Huge Foxfire Fennec", "Huge Yulehowl Wolf", "Huge Festive Cardinal", "Huge Silver Moose", "Huge Gingerbread Cat", "Huge Gingerbread Corgi",
+]);
+const ikon = { url: (n) => (TANPA_IKON.has(n) ? null : urlPet(n)), kolom: [0] };
 
-const telur = t("Roll di Christmas RNG Egg, atau dari Mega Chest", "Roll the Christmas RNG Egg, or the Mega Chest");
+const telurLama = t("Roll di Christmas RNG Egg, atau dari Mega Chest", "Roll the Christmas RNG Egg, or the Mega Chest");
+const telur = t("Roll di Christmas RNG Egg", "Roll the Christmas RNG Egg"), beku = t("Frozen Pets dan Evil Santa", "Frozen Pets and Evil Santa"), tanpaPeluang = t("Peluangnya tidak ditulis", "Odds not stated");
 
 export const EVENT = {
   judul: t("Pet terbatas di event Natal dan cara mendapatnya", "Limited Christmas pets and how to get them"),
   ket: t(
-    "Dari catatan Update 106 dan 107. Peluangnya adalah peluang dasar, sebelum bonus Luck. Pet hasil roll di tabel ini punya nomor seri.",
-    "From the notes of Updates 106 and 107. Odds are base odds, before any Luck bonus. The rolled pets in this table come with a serial number.",
+    "Dari catatan Update 108. Dua baris terakhir sudah ada sejak update sebelumnya dan masih bisa didapat. Huge atau lebih langka dari hasil roll punya nomor seri.",
+    "From the notes of Update 108. The last two rows date from earlier updates and can still be earned. A rolled Huge or better comes with a serial number.",
   ),
   kolom: { id: ["Pet", "Cara mendapat", "Peluang atau syarat"], en: ["Pet", "How to get it", "Odds or requirement"] },
+  ikon,
+  data: dua([
+    ["Gargantuan Santa Dominus", t("Christmas RNG Egg, Frozen Pets, Evil Santa, Most Smashed, dan Most Rolls", "Christmas RNG Egg, Frozen Pets, Evil Santa, Most Smashed and Most Rolls"), t("Peringkat 1-3 di leaderboard. Peluang lainnya tidak ditulis", "Ranks 1-3 on a leaderboard. Other odds not stated")],
+    ["Titanic Snowman Yeti", telur, tanpaPeluang],
+    ["Titanic Yulemare Horse", beku, tanpaPeluang],
+    ["Titanic Sleigh Cat", t("Most Smashed dan Most Rolls", "Most Smashed and Most Rolls"), t("Peringkat 4-1,003", "Ranks 4-1,003")],
+    ["Titanic Festive Elf", "PSX Classic Leaderboard", t("Peringkat 1-600", "Ranks 1-600")],
+    ["Huge Frostfire Bison", telur, tanpaPeluang],
+    ["Huge Smoresman", telur, tanpaPeluang],
+    ["Huge Foxfire Fennec", telur, tanpaPeluang],
+    ["Huge Yulehowl Wolf", beku, tanpaPeluang],
+    ["Huge Festive Cardinal", t("Selesaikan Christmas Tree", "Finish a Christmas Tree"), t("Rebirth pohonnya untuk mencoba lagi", "Rebirth your tree to try again")],
+    ["Huge Silver Moose", t("Most Smashed dan Most Rolls", "Most Smashed and Most Rolls"), t("Peringkat 1,004-10,000", "Ranks 1,004-10,000")],
+    ["Huge Gingerbread Cat", t("Gingerbread Chest di PSX Classic", "Gingerbread Chest in PSX Classic"), t("Beri minimal 10% damage", "Deal at least 10% damage")],
+    ["Huge Gingerbread Corgi", "PSX Classic Leaderboard", t("Peringkat 601-6,000", "Ranks 601-6,000")],
+    ["Huge Jolly Husky", "Winter Pass", t("Tier terakhir minggu ke-2. Waktunya ditambah 1 minggu di Update 108, dan progres minggu ke-2 tetap tersimpan", "Last tier of week 2. Update 108 added 1 more week, and your week 2 progress is kept")],
+    ["Huge Festive Agony", t("Egg of Many Gifts di PSX Classic", "Egg of Many Gifts in PSX Classic"), tanpaPeluang],
+  ]),
+};
+
+/** Pet dari dua update Natal sebelumnya. Leaderboard dan League-nya sudah tutup. */
+export const EVENT_LAMA = {
+  judul: t("Pet dari Christmas RNG sebelum Update 108", "Christmas RNG pets from before Update 108"),
+  ket: t(
+    "Dari catatan Update 106 dan 107. RNG Leaderboards dan RNG League sudah selesai. Catatan Update 108 tidak menyebut apakah pet lainnya masih bisa didapat. Peluangnya adalah peluang dasar, sebelum bonus Luck.",
+    "From the notes of Updates 106 and 107. The RNG Leaderboards and RNG League are over. The notes of Update 108 do not say whether the other pets can still be earned. Odds are base odds, before any Luck bonus.",
+  ),
+  kolom: EVENT.kolom,
   ikon,
   data: dua([
     ["Gargantuan Wonderland Mammoth", t("Christmas RNG Egg, RNG League, dan RNG Leaderboards", "Christmas RNG Egg, RNG League and RNG Leaderboards"), t("1 banding 200,000,000,000 setelah dibuka di Upgrade Tree", "1 in 200,000,000,000 once unlocked on the Upgrade Tree")],
     ["Titanic Arcane Miracle Cat", t("Roll di Christmas RNG Egg", "Roll the Christmas RNG Egg"), t("1 banding 60,000,000,000", "1 in 60,000,000,000")],
     ["Titanic Nice Cat", "RNG Leaderboards", t("Peringkat 4-1,003", "Ranks 4-1,003")],
     ["Titanic Candycane", "RNG League", t("Peringkat 2-100", "Ranks 2-100")],
-    ["Huge Gumdrop Penguin", telur, t("1 banding 725,000,000", "1 in 725,000,000")],
-    ["Huge Wishful Pegasus", telur, t("1 banding 1,250,000,000", "1 in 1,250,000,000")],
-    ["Huge Enchanted Stag", telur, t("1 banding 2,250,000,000", "1 in 2,250,000,000")],
+    ["Huge Gumdrop Penguin", telurLama, t("1 banding 725,000,000", "1 in 725,000,000")],
+    ["Huge Wishful Pegasus", telurLama, t("1 banding 1,250,000,000", "1 in 1,250,000,000")],
+    ["Huge Enchanted Stag", telurLama, t("1 banding 2,250,000,000", "1 in 2,250,000,000")],
     ["Huge Baker Crocodile", "Santa's Sleigh", t("1 pemain di tiap server, tiap 2 jam", "1 player in every server, every 2 hours")],
     ["Huge Holly Hedgehog", t("Selesaikan Christmas Tree", "Finish a Christmas Tree"), t("Peluangnya naik tiap kali pohonnya di-rebirth", "Better odds each time you rebirth the tree")],
-    ["Huge Jolly Husky", "Winter Pass", t("Tier terakhir minggu ke-2", "Last tier of week 2")],
     ["Huge Krampus Hound", "RNG Leaderboards", t("Peringkat 1,004-10,000", "Ranks 1,004-10,000")],
     ["Huge Candycane Kraken", "RNG League", t("Peringkat 101-5,000", "Ranks 101-5,000")],
-    ["Huge Festive Agony", t("Egg of Many Gifts di PSX Classic", "Egg of Many Gifts in PSX Classic"), t("Peluangnya tidak ditulis", "Odds not stated")],
   ]),
 };
 
 export const HADIAH = {
-  judul: t("Hadiah RNG Leaderboards dan RNG League", "RNG Leaderboard and RNG League prizes"),
+  judul: t("Hadiah leaderboard Save Christmas dan PSX Classic", "Save Christmas and PSX Classic leaderboard prizes"),
   ket: t(
-    "RNG League dimainkan berempat dan skornya ditutup 25 Desember. Dua papan RNG Leaderboards (Most RNG Points dan Most Rolls) ditutup 26 Desember, dengan hadiah yang sama.",
-    "The RNG League is for teams of 4 and stops scoring on 25 December. The two RNG Leaderboards (Most RNG Points and Most Rolls) end on 26 December, with the same prizes.",
+    "Most Smashed dan Most Rolls adalah dua papan terpisah dengan hadiah yang sama. Di PSX Classic, tiap Gingerbread Chest yang kamu beri minimal 10% damage bernilai 1 poin, dan hadiahnya masuk ke PS99. Tanggal tutup papannya tidak ditulis di catatan Update 108.",
+    "Most Smashed and Most Rolls are two separate boards with the same prizes. In PSX Classic, each Gingerbread Chest you deal at least 10% damage to is worth 1 point, and prizes land in PS99. The notes of Update 108 do not say when the boards close.",
   ),
-  kolom: { id: ["Kontes", "Peringkat", "Hadiah"], en: ["Contest", "Rank", "Prize"] },
+  kolom: { id: ["Papan", "Peringkat", "Hadiah"], en: ["Board", "Rank", "Prize"] },
   data: dua([
-    ["RNG Leaderboards", "1-3", "Gargantuan Wonderland Mammoth"],
-    ["RNG Leaderboards", "4-6", "Rainbow Shiny Titanic Nice Cat"],
-    ["RNG Leaderboards", "7-13", "Golden Shiny Titanic Nice Cat"],
-    ["RNG Leaderboards", "14-103", "Rainbow Titanic Nice Cat"],
-    ["RNG Leaderboards", "104-253", "Shiny Titanic Nice Cat"],
-    ["RNG Leaderboards", "254-503", "Golden Titanic Nice Cat"],
-    ["RNG Leaderboards", "504-1,003", "Titanic Nice Cat"],
-    ["RNG Leaderboards", "1,004-10,000", "Huge Krampus Hound"],
-    ["RNG League", "1", "Gargantuan Wonderland Mammoth"],
-    ["RNG League", "2-3", "Rainbow Shiny Titanic Candycane"],
-    ["RNG League", "4-10", "Rainbow Titanic Candycane"],
-    ["RNG League", "11-25", "Golden Titanic Candycane"],
-    ["RNG League", "26-100", "Titanic Candycane"],
-    ["RNG League", "101-500", "Rainbow Huge Candycane Kraken"],
-    ["RNG League", "501-2,000", "Golden Huge Candycane Kraken"],
-    ["RNG League", "2,001-5,000", "Huge Candycane Kraken"],
+    ["Most Smashed / Most Rolls", "1-3", "Gargantuan Santa Dominus"],
+    ["Most Smashed / Most Rolls", "4-6", "Rainbow Shiny Titanic Sleigh Cat"],
+    ["Most Smashed / Most Rolls", "7-13", "Golden Shiny Titanic Sleigh Cat"],
+    ["Most Smashed / Most Rolls", "14-103", "Rainbow Titanic Sleigh Cat"],
+    ["Most Smashed / Most Rolls", "104-253", "Shiny Titanic Sleigh Cat"],
+    ["Most Smashed / Most Rolls", "254-503", "Golden Titanic Sleigh Cat"],
+    ["Most Smashed / Most Rolls", "504-1,003", "Titanic Sleigh Cat"],
+    ["Most Smashed / Most Rolls", "1,004-10,000", "Huge Silver Moose"],
+    ["PSX Classic", "1-2", "Rainbow Shiny Titanic Festive Elf"],
+    ["PSX Classic", "3-6", "Golden Shiny Titanic Festive Elf"],
+    ["PSX Classic", "7-60", "Rainbow Titanic Festive Elf"],
+    ["PSX Classic", "61-150", "Shiny Titanic Festive Elf"],
+    ["PSX Classic", "151-300", "Golden Titanic Festive Elf"],
+    ["PSX Classic", "301-600", "Titanic Festive Elf"],
+    ["PSX Classic", "601-6,000", "Huge Gingerbread Corgi"],
   ]),
 };
 
@@ -68,12 +99,13 @@ const clan = (n) => t(`Clan peringkat 1 di ${n}`, `The #1 clan in the ${n}`);
 export const GARGANTUAN = {
   judul: t("Semua Gargantuan dari event, Desember 2025 sampai sekarang", "Every event Gargantuan since December 2025"),
   ket: t(
-    "Dari catatan Update 72 sampai 107. Gargantuan yang hanya ada di paket berbayar atau dibagikan saat Admin Abuse tidak dimasukkan. Sebagian besar event-nya sudah selesai.",
-    "From the notes of Updates 72 to 107. Gargantuans found only in paid packs or handed out during Admin Abuse are left out. Most of these events have ended.",
+    "Dari catatan Update 72 sampai 108. Gargantuan yang hanya ada di paket berbayar atau dibagikan saat Admin Abuse tidak dimasukkan. Sebagian besar event-nya sudah selesai.",
+    "From the notes of Updates 72 to 108. Gargantuans found only in paid packs or handed out during Admin Abuse are left out. Most of these events have ended.",
   ),
   kolom: { id: ["Gargantuan", "Update", "Cara mendapatnya waktu itu"], en: ["Gargantuan", "Update", "How it was obtained"] },
   ikon,
   data: dua([
+    ["Gargantuan Santa Dominus", "108", t("Christmas RNG Egg, Frozen Pets, Evil Santa, dan leaderboard", "Christmas RNG Egg, Frozen Pets, Evil Santa and leaderboards")],
     ["Gargantuan Wonderland Mammoth", "106, 107", t("Christmas RNG Egg, leaderboard, dan RNG League", "Christmas RNG Egg, leaderboards and the RNG League")],
     ["Gargantuan Comet Pony", "106", clan("Mystical Clan Battle")],
     ["Gargantuan Party Agony", "105", t("Anniversary Gift", "Anniversary Gift")],
@@ -107,10 +139,14 @@ export const GARGANTUAN = {
 
 export const TITANIC = {
   judul: t("Titanic dari event sejak Oktober 2026", "Event Titanics since October 2026"),
-  ket: t("Dari catatan Update 96 sampai 107, yang terbaru di atas. Titanic dari paket berbayar tidak dimasukkan.", "From the notes of Updates 96 to 107, newest first. Titanics from paid packs are left out."),
+  ket: t("Dari catatan Update 96 sampai 108, yang terbaru di atas. Titanic dari paket berbayar tidak dimasukkan.", "From the notes of Updates 96 to 108, newest first. Titanics from paid packs are left out."),
   kolom: { id: ["Titanic", "Update", "Cara mendapatnya"], en: ["Titanic", "Update", "How to get it"] },
   ikon,
   data: dua([
+    ["Titanic Snowman Yeti", "108", "Christmas RNG Egg"],
+    ["Titanic Yulemare Horse", "108", beku],
+    ["Titanic Sleigh Cat", "108", t("Leaderboard Most Smashed dan Most Rolls", "Most Smashed and Most Rolls leaderboards")],
+    ["Titanic Festive Elf", "108", "PSX Classic Leaderboard"],
     ["Titanic Arcane Miracle Cat", "107", "Christmas RNG Egg"],
     ["Titanic Nice Cat", "107", "RNG Leaderboards"],
     ["Titanic Candycane", "107", "RNG League"],
@@ -153,4 +189,4 @@ export const TITANIC = {
   ]),
 };
 
-export const BERIKON = [...new Set([EVENT, GARGANTUAN, TITANIC].flatMap((x) => x.data.en.map((r) => r[0])))];
+export const BERIKON = [...new Set([EVENT, EVENT_LAMA, GARGANTUAN, TITANIC].flatMap((x) => x.data.en.map((r) => r[0])))].filter((n) => !TANPA_IKON.has(n));

@@ -1,33 +1,47 @@
 // Catatan KodeGG untuk Pet Simulator 99 (Roblox, BIG Games). Bahan: catatan update resmi di www.biggames.io/post/pet-simulator-99-update-<n>
-// (Update 72 sampai 107, dibaca penuh 23 Des 2026), FAQ resminya (www.biggames.io/faq/pet-simulator-99), dan jadwal event di
+// (Update 72 sampai 108; 72-107 dibaca penuh 23 Des 2026, 108 pada 26 Des), FAQ resminya (www.biggames.io/faq/pet-simulator-99), dan jadwal event di
 // halaman Roblox gamenya. robots.txt biggames.io mengizinkan semua halaman kecuali /api/ dan /api-v2/, jadi dua itu tidak dibaca.
 //
 // Update baru terbit tiap Sabtu 11.00 waktu Central (17:00 UTC di musim dingin, 16:00 UTC saat daylight saving). Postingan
 // resminya cuma menulis tanggal, jadi `waktu` = tengah hari UTC supaya tanggalnya sama dengan situs resminya. `diumumkan` di entri
 // teratas = jam pengumumannya di Discord, batas untuk menyembunyikan ringkasan otomatis update yang sama. Untuk memperbarui: baca
 // post/pet-simulator-99-update-<n berikutnya>, tambah satu entri (pindahkan `diumumkan`), dan ganti tabel EVENT/HADIAH.
+// Update 108: `diumumkan` = jam mulai event Roblox-nya. Gambar update dan ikon pet barunya belum dipasang (BELUM_BERGAMBAR, TANPA_IKON).
 // Sengaja TIDAK ditulis: Forever Pack dan paket Robux lain, giveaway, harga, Admin Abuse, nama pemain dan staf. Tak ada yang
 // diuji di dalam game.
-import { EVENT, GARGANTUAN, HADIAH, TITANIC } from "./pet-simulator-99-tabel.mjs";
+import { EVENT, EVENT_LAMA, GARGANTUAN, HADIAH, TITANIC } from "./pet-simulator-99-tabel.mjs";
 
 const t = (id, en) => ({ id, en });
 /** Satu update resmi. r = pasangan rincian [id, en]. */
+const BELUM_BERGAMBAR = new Set([108]);
 const versi = (n, tanggal, nama, ketId, ketEn, r, diumumkan) => ({
   waktu: `${tanggal}T12:00:00Z`,
   ...(diumumkan && { diumumkan }),
   besar: true,
   kode: [],
   url: `https://www.biggames.io/post/pet-simulator-99-update-${n}`,
-  gambar: {
+  ...(!BELUM_BERGAMBAR.has(n) && { gambar: {
     src: `/assets/catatan/pet-simulator-99/${n}.webp`, besar: `/assets/catatan/pet-simulator-99/${n}-1200.webp`, lebar: 768, tinggi: 432,
     id: `Gambar resmi Pet Simulator 99 Update ${n}, ${nama}`, en: `Official art for Pet Simulator 99 Update ${n}, ${nama}`,
-  },
+  } }),
   id: [`${nama} (Update ${n})`, ketId],
   en: [`${nama} (Update ${n})`, ketEn],
   rincian: { id: r.map((x) => x[0]), en: r.map((x) => x[1]) },
 });
 
 const UPDATE = [
+  versi(108, "2026-12-26", "Save Christmas!", "Kejar Evil Santa menuruni gunung dengan sled, dan selamatkan pet yang ia bekukan.", "Chase Evil Santa down the mountain on a sled and rescue the pets he froze.", [
+    ["Night Sled: ambil sled di Santa's Workshop. Tiap pet yang kamu roll menambah tenaganya", "Night Sled: grab a sled in Santa's Workshop. Every pet you roll powers it up"],
+    ["Frozen Pets: hancurkan Evil Snowmen untuk membebaskan pet, bisa sampai Gargantuan Santa Dominus", "Frozen Pets: smash Evil Snowmen to free pets, up to the Gargantuan Santa Dominus"],
+    ["Evil Santa: dilawan bersama saat langit gelap, dengan loot dari Mega RNG Chest", "Evil Santa: fought as a team when the sky goes dark, with loot from the Mega RNG Chest"],
+    ["Sled Upgrades: 9 upgrade dan 12 sled. RNG Coins semua orang direset", "Sled Upgrades: 9 upgrades and 12 sleds. Everyone's RNG Coins were reset"],
+    ["Giga Dice: dibuat dari 32 Mega Lucky Dice II dan 1B RNG Coins, untuk 4 roll berikutnya", "Giga Dice: made from 32 Mega Lucky Dice II and 1B RNG Coins, for your next 4 rolls"],
+    ["Pet baru di Christmas RNG Egg: Elf Cat, Jolly Moose, dan Greedy Goblin, masing-masing dengan aura sendiri", "New pets in the Christmas RNG Egg: Elf Cat, Jolly Moose and Greedy Goblin, each with its own aura"],
+    ["Winter Pass: diperpanjang 1 minggu dengan 22 hadiah baru", "Winter Pass: 1 more week with 22 fresh prizes"],
+    ["PSX Classic: Candy Cane di Spawn World, 5 Christmas Quests, dan Gingerbread Chest", "PSX Classic: Candy Canes in Spawn World, 5 Christmas Quests and the Gingerbread Chest"],
+    ["Trade: sampai 125 stack di tiap sisi, dan Trading Terminal mengingat 16 pencarian", "Trading: up to 125 stacks on each side, and the Trading Terminal remembers 16 searches"],
+    ["Clan battle: Silver Medal untuk peringkat 2-10, dan Bronze Medal untuk 11-50", "Clan battles: Silver Medals for places 2-10 and Bronze Medals for 11-50"],
+  ], "2026-12-26T17:01:00Z"),
   versi(107, "2026-12-19", "Christmas Luck!", "Santa's Workshop dibuka di event Natal, lengkap dengan Mega Present yang memberi Luck ke satu server.", "Santa's Workshop opened in the Christmas event, with a Mega Present that gives Luck to the whole server.", [
     ["Mega Present: terisi saat satu server memecah barang di Workshop, lalu memberi Present Roll dengan x100 Luck", "Mega Present: fills as the server breaks things in the Workshop, then gives a Present Roll with x100 Luck"],
     ["Server Luck: x1,5, x2, lalu x3 kalau Mega Present terus dipecahkan tepat waktu", "Server Luck: x1.5, x2, then x3 if the Mega Present keeps popping in time"],
@@ -36,7 +50,7 @@ const UPDATE = [
     ["Santa's Sleigh: lewat tiap 2 jam dan membagikan dice, ornament, dan satu Huge Baker Crocodile per server", "Santa's Sleigh: passes every 2 hours with dice, an ornament and one Huge Baker Crocodile per server"],
     ["Dice baru: Lucky Dice III (+20.000% Luck selama 5 menit) dan Icey Dice (10x Roll Speed selama 1 menit)", "New dice: Lucky Dice III (+20,000% Luck for 5 minutes) and Icey Dice (10x Roll Speed for 1 minute)"],
     ["PSX Classic: dunia Natal 2021 dibuka, dengan Jolly Egg dan Egg of Many Gifts", "PSX Classic: the 2021 Christmas world is open, with the Jolly Egg and the Egg of Many Gifts"],
-  ], "2026-12-19T17:34:00Z"),
+  ]),
   versi(106, "2026-12-12", "Christmas RNG!", "Event Natal dimulai. Kamu me-roll pet Natal, memakai auranya, dan membuka zone lewat Upgrade Tree.", "The Christmas event began. You roll Christmas pets, wear their auras and open zones through the Upgrade Tree.", [
     ["Christmas RNG Egg: 12 pet Natal yang juga bisa keluar sebagai Golden, Rainbow, atau Shiny", "Christmas RNG Egg: 12 Christmas pets that can also roll as Golden, Rainbow or Shiny"],
     ["Nomor seri: tiap Huge, Titanic, dan Gargantuan hasil roll punya nomor sendiri, mulai dari #1", "Serial numbers: every rolled Huge, Titanic and Gargantuan gets its own number, starting at #1"],
@@ -241,8 +255,8 @@ export default {
   halaman: {
     topik: t("Event, Luck & Pet Langka", "Events, Luck & Rare Pets"),
     update: t(
-      "Semua update Pet Simulator 99 tahun 2026, dari Lucky Raid sampai Christmas Luck, dari catatan resmi BIG Games.",
-      "Every Pet Simulator 99 update of 2026, from Lucky Raid to Christmas Luck, from the official BIG Games notes.",
+      "Semua update Pet Simulator 99 tahun 2026, dari Lucky Raid sampai Save Christmas, dari catatan resmi BIG Games.",
+      "Every Pet Simulator 99 update of 2026, from Lucky Raid to Save Christmas, from the official BIG Games notes.",
     ),
     panduan: t(
       "Cara mendapat Huge, Titanic, dan Gargantuan, sumber Luck event Natal, hadiah leaderboard, dan aturan kode.",
@@ -251,21 +265,21 @@ export default {
   },
   gambarMilik: "BIG Games",
   gambarAsal: t("dari situs resmi BIG Games", "comes from the official BIG Games website"),
-  diperbarui: "2026-12-23T11:04:00Z",
+  diperbarui: "2026-12-26T20:26:00Z",
   ringkas: t(
-    "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 107. Sekarang event Natalnya, Christmas RNG, masih berjalan.",
-    "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update comes out every Saturday, and there have been 107 since December 2023. Its Christmas event, Christmas RNG, is running now.",
+    "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 108. Event Natalnya masih berjalan, sekarang dengan Save Christmas: kejar Evil Santa menuruni gunung dengan sled.",
+    "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update comes out every Saturday, and there have been 108 since December 2023. Its Christmas event is still running, now with Save Christmas: chase Evil Santa down the mountain on a sled.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T06:00:00Z",
-      id: ["Hadiah Natal gratis pada 25 Desember", "Main pada 25 Desember dan hadiahnya masuk ke mailbox. Tiap hadiah pasti berisi Huge, atau mungkin Titanic atau Gargantuan. Skor RNG League juga ditutup hari itu."],
-      en: ["A free Christmas gift on 25 December", "Play on 25 December and a gift lands in your mailbox. Every gift holds a Huge, or maybe a Titanic or Gargantuan. The RNG League also stops scoring that day."],
+      sampai: "2027-01-02T17:00:00Z",
+      id: ["Event Save Christmas terjadwal sampai 3 Januari, 00.00 WIB", "Event resminya di Roblox mulai bersamaan dengan Update 108 dan selesai di jam itu. Winter Pass juga diperpanjang satu minggu di Update 108, untuk yang belum mendapat Huge Jolly Husky."],
+      en: ["The Save Christmas event is scheduled until 2 January, 17:00 UTC", "The official Roblox event started together with Update 108 and ends at that time. The Winter Pass also got one more week in Update 108, if you still need the Huge Jolly Husky."],
     },
     {
-      sampai: "2026-12-26T17:00:00Z",
-      id: ["Update 108 terbit Sabtu, 26 Desember", "Jamnya 11.00 waktu Central, atau 27 Desember pukul 00.00 WIB. Event Roblox-nya berjudul \"CHRISTMAS IS OVER?!\". Dua RNG Leaderboards berakhir pada 26 Desember juga."],
-      en: ["Update 108 arrives Saturday, 26 December", "It comes out at 11:00 AM Central Time, or 27 December at 00:00 in Jakarta. Its Roblox event is called \"CHRISTMAS IS OVER?!\". Both RNG Leaderboards end on 26 December too."],
+      sampai: "2027-01-08T17:00:00Z",
+      id: ["Natal di PSX Classic sampai 9 Januari, 00.00 WIB", "Menurut event resminya di Roblox. Isinya Candy Cane, Christmas Quests, dan Gingerbread Chest."],
+      en: ["Christmas in PSX Classic until 8 January, 17:00 UTC", "According to its official Roblox event. It has Candy Canes, Christmas Quests and the Gingerbread Chest."],
     },
     {
       sampai: "2027-01-01T00:00:00Z",
@@ -275,20 +289,36 @@ export default {
   ],
   ejaan: [],
   ditolak: t(
-    "Menurut FAQ resminya, Pet Simulator 99 hanya punya dua jenis kode: merch code yang datang bersama barang resmi BIG Games, dan promo code dari kampanye bersama kreator. Tidak ada kode di catatan Update 72 sampai 107. Situs yang menjanjikan kode pet atau diamond gratis bukan milik BIG Games, jadi jangan pernah mengetik password atau mengunduh apa pun demi kode.",
-    "According to the official FAQ, Pet Simulator 99 only has two kinds of codes: merch codes that come with official BIG Games merch, and promo codes from campaigns with creators. The notes of Updates 72 to 107 contain no codes. Sites that promise free codes for pets or diamonds do not belong to BIG Games, so never type your password or download anything to get a code.",
+    "Menurut FAQ resminya, Pet Simulator 99 hanya punya dua jenis kode: merch code yang datang bersama barang resmi BIG Games, dan promo code dari kampanye bersama kreator. Tidak ada kode di catatan Update 72 sampai 108. Situs yang menjanjikan kode pet atau diamond gratis bukan milik BIG Games, jadi jangan pernah mengetik password atau mengunduh apa pun demi kode.",
+    "According to the official FAQ, Pet Simulator 99 only has two kinds of codes: merch codes that come with official BIG Games merch, and promo codes from campaigns with creators. The notes of Updates 72 to 108 contain no codes. Sites that promise free codes for pets or diamonds do not belong to BIG Games, so never type your password or download anything to get a code.",
   ),
-  tabel: [EVENT, HADIAH, GARGANTUAN, TITANIC],
+  tabel: [EVENT, HADIAH, EVENT_LAMA, GARGANTUAN, TITANIC],
   angka: [
     {
+      judul: t("Save Christmas: cara main event sled", "Save Christmas: how the sled event works"),
+      ket: t("Dari catatan resmi Update 108, 26 Desember 2026.", "From the official notes of Update 108, 26 December 2026."),
+      baris: [
+        { nama: "Night Sled", id: "Ambil sled di Santa's Workshop, lalu selamatkan sebanyak mungkin pet dalam satu run. Tiap Night sedikit lebih sulit.", en: "Grab a sled in Santa's Workshop and save as many pets as you can in a single run. Each Night gets a little tougher." },
+        { nama: t("Roll di jalan", "Rolling on the run"), id: "Tiap pet hasil roll menambah tenaga sled, dan pet yang lebih langka membawamu lebih jauh. Pakai dice sejak awal supaya cepat sepanjang jalan. Kalau menabrak, pet-nya tetap milikmu.", en: "Every pet you roll powers up your sled, and rarer pets take you further. Use dice early to go faster the whole ride. If you crash, you still keep the pets." },
+        { nama: t("Rintangan", "Obstacles"), id: "Makin banyak yang kamu hancurkan, makin banyak loot. Hadiah besar menambah Power, dan rekor jarak baru memberi 2x Coins untuk run itu.", en: "The more you smash, the more loot you get. Big presents add Power, and a new distance record gives 2x Coins for that ride." },
+        { nama: "Boost", id: "Simpan untuk rintangan yang sulit: kamu cuma butuh setengah Power untuk menembusnya. Terus menghancurkan rintangan membuatnya lebih lama.", en: "Save it for a tough obstacle: you only need half the Power to smash through. Keep smashing to make it last longer." },
+        { nama: "Santa Charge", id: "Perhatikan saat Santa terbang lewat. Efeknya 4x Power sampai run selesai.", en: "Watch for it when Santa flies by. It gives 4x Power for the rest of your ride." },
+        { nama: "Frozen Pets", id: "Hancurkan Evil Snowmen untuk membebaskan pet. Bisa berisi Huge Yulehowl Wolf, Titanic Yulemare Horse, atau Gargantuan Santa Dominus.", en: "Smash Evil Snowmen to free them. You could save a Huge Yulehowl Wolf, a Titanic Yulemare Horse or the Gargantuan Santa Dominus." },
+        { nama: "Evil Santa", id: "Datang saat langit gelap. Lawan bersama-sama untuk loot dari Mega RNG Chest dan peluang Huge, Titanic, atau Gargantuan.", en: "Comes when the sky goes dark. Team up for loot from the Mega RNG Chest and a chance at a Huge, Titanic or Gargantuan." },
+        { nama: "Rescue Mittens", id: "Menaikkan luck untuk penyelamatan berikutnya. Ghost Mittens memberi lebih banyak luck lagi.", en: "Boost your luck on your next rescue. Ghost Mittens give even more luck." },
+        { nama: "Sled Upgrades", id: "Belanjakan hasil run untuk 9 upgrade, dan kumpulkan 12 sled sambil naik level.", en: "Spend your ride earnings on 9 upgrades, and collect 12 sleds as you level up." },
+        { nama: "Elf Trader", id: "Tukar satu Huge dari Christmas RNG dengan 3 Mega Lucky Dice. Atau tukar 10 Huge dan satu Elf Token dengan Workshop Roll, yang berisi Mega Lucky Dice II, Giga Dice, atau Titanic. Elf Token bisa jatuh dari Mega RNG Chest. Pet yang ditukar tidak kembali.", en: "Swap one Christmas RNG Huge for 3 Mega Lucky Dice. Or trade 10 Huges and an Elf Token for a Workshop Roll, which holds Mega Lucky Dice II, Giga Dice or a Titanic. Elf Tokens can drop from the Mega RNG Chest. The Elf keeps the pets you trade." },
+      ],
+    },
+    {
       judul: t("Yang dikerjakan di event Christmas RNG", "What to do in the Christmas RNG event"),
-      ket: t("Urutan yang masuk akal menurut catatan Update 106 dan 107.", "A sensible order, based on the notes of Updates 106 and 107."),
+      ket: t("Urutan yang masuk akal menurut catatan Update 106 dan 107. Update 108 mereset RNG Coins dan memberi upgrade sled, dan catatannya tidak menyebut apakah Upgrade Tree dan zone di sini masih sama.", "A sensible order, based on the notes of Updates 106 and 107. Update 108 reset RNG Coins and added sled upgrades, and its notes do not say whether the Upgrade Tree and zones here are still the same."),
       baris: [
         { nama: t("1. Roll telur", "1. Roll the egg"), id: "Tiap roll memberi RNG Coins, dan pet yang lebih langka memberi lebih banyak.", en: "Every roll pays RNG Coins, and rarer pets pay more." },
         { nama: "2. Upgrade Tree", id: "Belanjakan RNG Coins untuk Luck, roll lebih cepat, Auto Roll, dan Double Roll. Peluang Huge, Titanic, dan Gargantuan juga dibuka di sini.", en: "Spend RNG Coins on Luck, faster rolls, Auto Roll and Double Roll. Your Huge, Titanic and Gargantuan chances unlock here too." },
         { nama: t("3. Buka zone", "3. Open zones"), id: "Tempatkan pet di zone. Mereka mengumpulkan enchant, potion, dan ingredient, dan hasilnya bisa diambil kapan saja.", en: "Place pets in a zone. They collect enchants, potions and ingredients for you to claim any time." },
         { nama: "4. Santa's Workshop", id: "Gratis dimasuki dari hub. Pecahkan semuanya untuk mengisi Mega Present dan mencari Workshop Key.", en: "Free to enter from the hub. Break everything to fill the Mega Present and find Workshop Keys." },
-        { nama: "5. Christmas Tree", id: "Gantung ornament sampai pohonnya selesai, lalu rebirth pohonnya untuk peluang Huge Holly Hedgehog yang lebih baik.", en: "Hang ornaments until the tree is finished, then rebirth it for a better shot at the Huge Holly Hedgehog." },
+        { nama: "5. Christmas Tree", id: "Gantung ornament sampai pohonnya selesai, lalu rebirth pohonnya untuk mencoba lagi. Sejak Update 108, pohonnya bisa berisi Huge Festive Cardinal.", en: "Hang ornaments until the tree is finished, then rebirth it to try again. Since Update 108, a Huge Festive Cardinal could be hiding in it." },
         { nama: "6. The Elf", id: "Bersembunyi di tempat baru tiap hari.", en: "Hides somewhere new every day." },
         { nama: "7. Hidden Presents", id: "Hadiah kecil di seluruh dunia event. Tiap satu menaikkan peluang Golden, Rainbow, dan Shiny sampai event selesai.", en: "Little presents all over the event world. Each one makes Golden, Rainbow and Shiny pets more likely until the event ends." },
       ],
@@ -315,6 +345,7 @@ export default {
         { nama: "Lucky Dice III", id: "+20.000% Luck selama 5 menit. Dibuat di Dice Table.", en: "+20,000% Luck for 5 minutes. Made at the Dice Table." },
         { nama: "Mega Lucky Dice", id: "+1.000.000% Luck untuk 1 roll.", en: "+1,000,000% Luck for 1 roll." },
         { nama: "Mega Lucky Dice II", id: "+10.000.000% Luck untuk 1 roll.", en: "+10,000,000% Luck for 1 roll." },
+        { nama: "Giga Dice", id: "Luck GIGA untuk 4 roll berikutnya. Gabungkan 32 Mega Lucky Dice II dengan 1B RNG Coins di Dice Table. Mega RNG Chest juga bisa menjatuhkannya.", en: "GIGA luck for your next 4 rolls. Combine 32 Mega Lucky Dice II with 1B RNG Coins at the Dice Table. The Mega RNG Chest can drop them too." },
         { nama: "Icey Dice", id: "10x Roll Speed selama 1 menit, dan menembus batas kecepatan roll. Dibuat di Dice Table.", en: "10x Roll Speed for 1 minute, and it breaks the roll speed cap. Made at the Dice Table." },
       ],
     },
@@ -363,6 +394,8 @@ export default {
         { nama: t("Pulang pertama kali", "First trip home"), id: "100.000 Diamonds dan 10 Mini Chest.", en: "100,000 Diamonds and 10 Mini Chests." },
         { nama: "Classic Legend", id: "Capai Heavens Gate dan main 72 jam.", en: "Reach Heavens Gate and play for 72 hours." },
         { nama: t("Event Natal 2021", "2021 Christmas event"), id: "Masuk lewat meriam di Spawn. Ada Jolly Egg, Golden Jolly Egg, dan Egg of Many Gifts.", en: "Take the cannon at Spawn. It has the Jolly Egg, the Golden Jolly Egg and the Egg of Many Gifts." },
+        { nama: "Christmas Quests", id: "Bantu Santa Paws menyelesaikan 5 quest untuk Santa's Sleigh Hoverboard. Yang pertama: hancurkan 100 Candy Cane di Spawn World, dengan minimal 10% damage ke masing-masing.", en: "Help Santa Paws finish 5 quests for Santa's Sleigh Hoverboard. The first one: smash 100 Candy Canes in Spawn World, dealing at least 10% damage to each." },
+        { nama: "Gingerbread Chest", id: "Lihat chat untuk menemukannya. Beri minimal 10% damage untuk ikut mendapat loot, dengan peluang Huge Gingerbread Cat yang kembarannya juga masuk ke PS99.", en: "Watch chat to find it. Deal at least 10% damage to get in on the loot, with a shot at the Huge Gingerbread Cat, whose twin also lands in PS99." },
       ],
     },
     {
