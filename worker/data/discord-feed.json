@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:01:20.806Z",
+ "updatedAt": "2026-12-26T18:22:20.477Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,7 +22,7 @@
   "1586003492919709857"
  ],
  "lastIds": {
-  "1582806347139907654": "1586163542992752709",
+  "1582806347139907654": "1586447130418217125",
   "1582830229150499087": "1586326232923115766",
   "1583047144301006979": "1586249413544902686",
   "1583056298260439101": "1585837891274145852",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586433042572910664",
+  "1584114733475438642": "1586447898248482991",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586434184677695650",
@@ -42,158 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584548864080347187",
-   "waktu": "2026-12-21T12:08:55.732Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584543189359141067",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "please ** DO NOT ** continue to spam in <#1563856515784245328> and just take the loss, maybe you’ll get the next one",
-   "ai": true
-  },
-  {
-   "id": "1584549086948892764",
-   "waktu": "2026-12-21T08:37:48.814Z",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
-   "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [
-    {
-     "code": "CHRISTMASSPIRITRUKIA",
-     "reward": "70% currency boost",
-     "endsAt": null
-    }
-   ],
-   "gambar": 1,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "CHRISTMASSPIRITRUKIA",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "# Snowflake Currency boost To help out with the grind we've activated a **70%** currency boost that's only available for the next 4 days Use Code: `CHRISTMASSPIRITRUKIA` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusaders ||@everyone || [❄️CHRISTMAS🎁] Anime C",
-   "ai": true,
-   "gambarSejak": "2026-12-21T12:42:07.855Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-21T12:52:58.734Z",
-    "gambar": 1,
-    "jejak": [
-     "AUNUUMEO",
-     "CRUSADERS"
-    ]
-   }
-  },
-  {
-   "id": "1584549175335329813",
-   "waktu": "2026-12-21T08:40:37.423Z",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490767651705044",
-   "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!",
-   "dihapus": true
-  },
-  {
-   "id": "1584568474842308800",
-   "waktu": "2026-12-21T13:46:29.714Z",
-   "game": "build-an-army",
-   "platform": "roblox",
-   "server": "Guff Inco.",
-   "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1584567742739120311",
-   "channelAsal": "Guff Inco. #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "1 Inverted Mammoth Win an inverted Mammoth in Build an Army! Ends: <t:1797947189:R> (<t:1797947189:f>) Hosted by: <@397449848603017226> Entries: **24** Winners: **5**",
-   "ai": true
-  },
-  {
-   "id": "1584568506899501220",
-   "waktu": "2026-12-21T13:48:34.126Z",
-   "game": "build-an-army",
-   "platform": "roblox",
-   "server": "Guff Inco.",
-   "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1584568264561004555",
-   "channelAsal": "Guff Inco. #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone Thank you so much for 1000 members on the discord ❤️. As a thanks there is a HUGE giveaway make sure to enter since 5 people are winning this one!",
-   "ai": true
-  },
-  {
-   "id": "1584579112876638249",
-   "waktu": "2026-12-21T14:25:42.656Z",
-   "game": "build-an-ai",
-   "platform": "roblox",
-   "server": "Build an AI",
-   "url": "https://discord.com/channels/1578094177370243194/1584577257781985310/1584577611693301793",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "something wicked this way comes.. 👀",
-   "ai": true
-  },
-  {
-   "id": "1584579910259970152",
-   "waktu": "2026-12-21T14:33:27.495Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584579561369116763",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Guys, we know about the issues with the chat and slowmode. We are working on it, please be patient. You're not muted, it's a problem with specific users.",
-   "ai": true
-  },
-  {
-   "id": "1584580188858097715",
-   "waktu": "2026-12-21T14:34:59.368Z",
-   "game": "build-an-ai",
-   "platform": "roblox",
-   "server": "Build an AI",
-   "url": "https://discord.com/channels/1578094177370243194/1584577257781985310/1584579946712539271",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# Mod Application Results The following members have been accepted to join our Moderation Team: <@966703723189526578> <@667560016332455957> <@987083291016462446> <@649617482746691624> <@1424534107345522762> <@329997260626853888> <@304086405775097857> <@1532759046996889611> <@1345",
-   "ai": true
-  },
-  {
-   "id": "1584587365635194982",
-   "waktu": "2026-12-21T15:04:28.177000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Towers of Fortune #📢│announcements",
-   "kandidat": []
-  },
   {
    "id": "1584587392176885762",
    "waktu": "2026-12-21T15:04:34.505000+00:00",
@@ -16014,6 +15862,153 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "The January Exquisite Collection event is coming soon! The brand-new Collector skin Ixia \"Gilded Warden\" will be available! Tap the video for a sneak peek at its visual effects. Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day usin"
+  },
+  {
+   "id": "1586444045692178525",
+   "waktu": "2026-12-26T17:05:57.825Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586429879962837165",
+   "channelAsal": "Fisch #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "no code but get on rn and ill globally give some relics n stuff",
+   "ai": true
+  },
+  {
+   "id": "1586444133436760268",
+   "waktu": "2026-12-26T17:47:58.307Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586440451630833765",
+   "channelAsal": "Fisch #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "oh yeah fallen divinity has custom ui now",
+   "ai": true
+  },
+  {
+   "id": "1586444299229470790",
+   "waktu": "2026-12-26T17:52:40.572Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586441635535790256",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1331080233956147200> will give y'all another code <t:1798308263:R>",
+   "ai": true
+  },
+  {
+   "id": "1586444992195469343",
+   "waktu": "2026-12-26T18:04:56.560Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586444722493202495",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "SANTA_FORGOT_MY_SPINS",
+     "reward": null,
+     "endsAt": "2026-12-26T18:34:23.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "NEW CODE! ``` SANTA_FORGOT_MY_SPINS ``` USE IT BEFORE IT EXPIRES <t:1798310063:R>",
+   "ai": true
+  },
+  {
+   "id": "1586445052551364670",
+   "waktu": "2026-12-26T18:06:06.139Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586445014328803469",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "SANTA_FORGOT_MY_SPINS",
+     "reward": "3 Lucky Style Spins",
+     "endsAt": "2026-12-26T18:34:23.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODE SANTA_FORGOT_MY_SPINS = 3 Lucky Style Spins (Expires <t:1798310063:R>)",
+   "ai": true
+  },
+  {
+   "id": "1586445653217906691",
+   "waktu": "2026-12-26T18:07:43.681Z",
+   "game": "escape-huss-valley",
+   "platform": "roblox",
+   "server": "Huss Valley",
+   "url": "https://discord.com/channels/1551684901907210300/1551691084508307609/1586445423449604099",
+   "channelAsal": "Huss Valley #announcements",
+   "kode": [],
+   "kanal": "1582806347139907654",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🐉 THE DRAGON POLE IS HERE@everyone!! 🐉, ## 🐉 DRAGON POLE BUNDLE Available until **January 2nd at 10 AM PT!** Get a **Legendary Knife, TWO new abilities, an exclusive emote, custom cutscenes and 500 Gems** all in ONE bundle! ### 🪄 DRAGON POLE (LEGENDARY KNIFE) Comes with the",
+   "ai": true
+  },
+  {
+   "id": "1586445714525786135",
+   "waktu": "2026-12-26T18:07:03.084Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1586445253173583973",
+   "channelAsal": "Toilet Tower Defense #update-logs",
+   "kode": [],
+   "kanal": "1582806347139907654",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# ⏪ 2026 Rewind Event @everyone ## ⏰ Rewind Event - Walk through the new Rewind portal in the lobby! - 4 old event modes are back: - 🐰 Easter 2024 (Easy, 10 waves) - 🦀 Summer 2024 (Medium, 20 waves) - 😈 Christmas 2024 (Hard, 30 waves) - 🎃 Halloween 2023 (Nightmare, 40 waves) ",
+   "ai": true
+  },
+  {
+   "id": "1586447130418217125",
+   "waktu": "2026-12-26T18:11:36.891Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1586446401603379351",
+   "channelAsal": "Toilet Tower Defense #update-logs",
+   "kode": [],
+   "kanal": "1582806347139907654",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "mb both halloween maps were named the same thing in the maps folder so it loads either one 😭 fixing it rn",
+   "ai": true
+  },
+  {
+   "id": "1586447898248482991",
+   "waktu": "2026-12-26T18:16:29.658Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1586447629557039166",
+   "channelAsal": "Toilet Tower Defense #update-logs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "dw, ohio mode and clock map will come back soon enough",
+   "ai": true
   }
  ]
 }
