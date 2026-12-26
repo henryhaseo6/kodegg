@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:29:08.599Z",
+ "updatedAt": "2026-12-26T11:01:20.316Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,82 +29,19 @@
   "1583072703068373043": "1585945270523265164",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585954604246634549",
-  "1583710403215630387": "1586325225027412112",
+  "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586325779468386337",
+  "1584114733475438642": "1586337800532533251",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586325701928288369",
+  "1584636479571886150": "1586334500139311115",
   "1584951581517021235": "1586205165084483618",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584467163811418122",
-   "waktu": "2026-12-21T07:06:49.829000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462889379434550",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2133079685307216314 【A.C.P.U.! HO HO HOLD IT! Story Event OST - Go! On! - Full Ver.】 GODDESS OF VICTORY: NIKKE Story Event A.C.P.U.! HO HO HOLD IT! OST - \"Go! On!\" Full Ver. official release! 🎉 [#NIKKEOST](<https://twitter.com/hashtag/NIKKEOST"
-  },
-  {
-   "id": "1584467165543923725",
-   "waktu": "2026-12-21T07:06:50.242000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462906186141768",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2133744064273027221 【NIKKE New Year Special Livestream】 Join us on December 27 at 19:00 (UTC+9) on the official YouTube channel for our New Year Special Livestream \"New Year Messages from the Ark\" ✨ Mark your calendars, Commanders! Livestream l"
-  },
-  {
-   "id": "1584467171075956756",
-   "waktu": "2026-12-21T07:06:51.561000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462914490998825",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2133474784772300800/vid/avc1/1920x1080/LcNbSlkhHz95ifud.mp4)"
-  },
-  {
-   "id": "1584467353692020869",
-   "waktu": "2026-12-21T07:07:35.100000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Snipe For Animals #「📢」announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584467379872604231",
-   "waktu": "2026-12-21T07:07:41.342000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Snipe For Animals #「📣」sub-announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584467402878623836",
-   "waktu": "2026-12-21T07:07:46.827000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Snipe For Animals #「🎁」codes",
-   "kandidat": []
-  },
   {
    "id": "1584468868422828032",
    "waktu": "2026-12-21T07:13:36.240000+00:00",
@@ -15579,7 +15516,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "[Friend Fest] It's all about playing with friends! Battle Privileges run from 12/24 to 12/30! 👇 [12/24] Star Protection ×1 & Triple Star-raising Points for Teaming Up ×1 [12/25] Team Star Protection ×1 & Triple Star-raising Points for Teaming Up ×1 [12/26] Team Star Protection ×",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586317050987684002",
@@ -15783,7 +15721,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "♾️ Whimsical Moments | Cicia Street News 🎙️ A pink-haired traveler has recently become the talk of Cicia! Curious about all the buzz, our reporter took to the streets for a special interview. Along the way, they met a mysterious guest and heard plenty of enthusiastic reactions f",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586325779468386337",
@@ -15811,6 +15750,97 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2136673356510290282 Looking Ahead: The Journey Continues #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon The battle against the Heavenly Principles has drawn to a close for now, and you and your twin are preparing to set out together... T"
+  },
+  {
+   "id": "1586330138264469607",
+   "waktu": "2026-12-26T10:25:51.393Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1470326648351096904/1586329189689069571",
+   "channelAsal": "Toilet Tower Defense #value-list-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "✅ Item Updated: Owner Cameraman Value: 400k - 450k -> 250k - 300k Demand: 4/10 -> 3/10 Shiny Value: 20m -> 10m ✅ Item updated: Admin Crate Value: 1k - 1.5k -> 500 ✅ Item updated: Clone Titan Tv Man Value: 625k - 650k -> 500k",
+   "ai": true
+  },
+  {
+   "id": "1586331345406398486",
+   "waktu": "2026-12-26T10:33:49.934Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1470326648351096904/1586331196835766366",
+   "channelAsal": "Toilet Tower Defense #value-list-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "✅ Item Updated: Titan Krampus Value: 500k -> 400k - 425k ✅ Item updated: Krampus Crate Value: 2k - 3.5k -> 1k - 1.5k ✅ Item updated: Large Forcefield Cameraman Value: 125k -> 255k - 265k Shiny Value: N/A -> 750k - 800k",
+   "ai": true
+  },
+  {
+   "id": "1586334500139311115",
+   "waktu": "2026-12-26T10:46:57.503000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586315898040361023",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "[Friend Fest] It's all about playing with friends! Battle Privileges run from 12/24 to 12/30! 👇 [12/24] Star Protection ×1 & Triple Star-raising Points for Teaming Up ×1 [12/25] Team Star Protection ×1 & Triple Star-raising Points for Teaming Up ×1 [12/26] Team Star Protection ×"
+  },
+  {
+   "id": "1586335733654757480",
+   "waktu": "2026-12-26T10:51:51.596000+00:00",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1586322996073857088",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "♾️ Whimsical Moments | Cicia Street News 🎙️ A pink-haired traveler has recently become the talk of Cicia! Curious about all the buzz, our reporter took to the streets for a special interview. Along the way, they met a mysterious guest and heard plenty of enthusiastic reactions f"
+  },
+  {
+   "id": "1586337762871746561",
+   "waktu": "2026-12-26T10:59:06.427Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1571863831632674836/1586337557468287087",
+   "channelAsal": "Steal an Anime Pack #faq",
+   "kode": [],
+   "bukanKode": [
+    "YES!",
+    "MIDDLEMAN",
+    "AVOID",
+    "GETTING",
+    "SCAMMED"
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "FAQ Q: CAN WE TRADE OR SELL UNITS FOR SPEED MULTIPLIER? A: YES! AS LONG AS YOU USE A MIDDLEMAN (MM), YOU CAN AVOID GETTING SCAMMED. Q: HOW DOES IT WORK? A: 1. The middleman (either me or Rocket) will hold the units/items being traded. 2. The other person will gift you the agreed ",
+   "ai": true
+  },
+  {
+   "id": "1586337800532533251",
+   "waktu": "2026-12-26T10:59:24.608Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1571863831632674836/1586337633724923905",
+   "channelAsal": "Steal an Anime Pack #faq",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "this is my new account guys so just dm me here ty!",
+   "ai": true
   }
  ]
 }

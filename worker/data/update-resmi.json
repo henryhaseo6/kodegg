@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:41:44.495Z",
+ "updatedAt": "2026-12-26T11:06:49.372Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2854,6 +2854,22 @@
     }
    }
   ],
+  "defend-your-plushie": [
+   {
+    "id": "1586337907650606968",
+    "waktu": "2026-12-26T11:00:29.917Z",
+    "url": "https://www.roblox.com/events/3998772415265112627",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Patch ditambahkan",
+     "en": "Christmas Patch added"
+    },
+    "isi": {
+     "id": "Developer sudah menambahkan Christmas Patch baru ke dalam game.",
+     "en": "The developers have added a new Christmas Patch to the game."
+    }
+   }
+  ],
   "demon-soul-simulator": [
    {
     "id": "1586035897596774154",
@@ -5348,37 +5364,6 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
-    }
-   }
-  ],
-  "mlbb": [
-   {
-    "id": "1586317012198498408",
-    "waktu": "2026-12-26T09:33:02.417Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586315898040361023",
-    "jenis": "event",
-    "sampai": "2026-12-30",
-    "judul": {
-     "id": "Friend Fest Battle Privileges",
-     "en": "Friend Fest Battle Privileges"
-    },
-    "isi": {
-     "id": "Battle Privileges untuk naik rank berlangsung 24 sampai 30 Desember, dengan bonus Star Protection, Star-raising Points, dan free trial.",
-     "en": "Battle Privileges for ranking up run from 24 to 30 December, with Star Protection, Star-raising Points bonuses, and free trials."
-    },
-    "rincian": {
-     "id": [
-      "24 Desember: Star Protection ×1 dan Triple Star-raising Points for Teaming Up ×1",
-      "25 dan 26 Desember: Team Star Protection ×1 dan Triple Star-raising Points for Teaming Up ×1 tiap hari",
-      "27 Desember: Double Star-raising Points ×1 dan Double Protection Points ×1",
-      "28 sampai 30 Desember: 100 Skins Free Trial dan All Heroes Free Trial"
-     ],
-     "en": [
-      "24 December: Star Protection ×1 and Triple Star-raising Points for Teaming Up ×1",
-      "25 and 26 December: Team Star Protection ×1 and Triple Star-raising Points for Teaming Up ×1 each day",
-      "27 December: Double Star-raising Points ×1 and Double Protection Points ×1",
-      "28 to 30 December: 100 Skins Free Trial and All Heroes Free Trial"
-     ]
     }
    }
   ],
@@ -10318,7 +10303,6 @@
   "1583725935910330382": "91c1da1e7ea2",
   "1583725948933771264": "3121bfedca05",
   "1583715114912321580": "8062a4e22136",
-  "1583071821358563382": "d7785cd1297c",
   "1583078600620646514": "13b18e2f3a6f",
   "1583085533293445281": "5a60c5700bf3",
   "1583721819867979801": "c64ebc44a043",
@@ -10529,7 +10513,6 @@
   "1583982305394497721": "1a99d0d5adad",
   "1583604905552612230": "d94af2439871",
   "1583891774907591276": "f768b51c8337",
-  "1583070626338311229": "1bdbfa528176",
   "1583967317292630378": "795c68d9a7cc",
   "1583990015909544343": "79d6d02f6be5",
   "1583967379711923874": "0ad7427b3c61",
@@ -11726,7 +11709,11 @@
   "1586325779468386337": "4bf422e7671c",
   "1586326232923115766": "adb7e4ec94b4",
   "1586330138264469607": "45d2bdc5370d",
-  "1586331345406398486": "1e559608364c"
+  "1586331345406398486": "1e559608364c",
+  "1586337947153554754": "43ffd92e1f82",
+  "1586337907650606968": "3a1fb719b6a2",
+  "1586337762871746561": "a8d9df857140",
+  "1586337800532533251": "682ae27804fb"
  },
  "ditahan": []
 }
