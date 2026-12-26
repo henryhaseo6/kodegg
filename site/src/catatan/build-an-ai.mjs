@@ -6,7 +6,18 @@
 // Panduan roket itu menulis total 930,4B. Bahan baku dari supplier (202,7B) dihitung dua kali: angka yang sama muncul lagi
 // di rincian tiap section. Di sini totalnya 727,7B. Batas level Risk-nya perkiraan penulisnya, dan disebut begitu.
 // Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
-const t = (id, en) => ({ id, en });
+//
+// 26 Des 2026 (malam UTC): tiga halaman per topik (build-an-ai-{roket,luncur,station}.mjs) dari screenshot dan klip pemain di
+// #community-help, ekspor pemilik situs. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
+import { t } from "./build-an-ai-gambar.mjs";
+import { luncur } from "./build-an-ai-luncur.mjs";
+import { roket } from "./build-an-ai-roket.mjs";
+import { station } from "./build-an-ai-station.mjs";
+
+const halaman = (slug, nama, bagian, kelas) => ({
+  ...bagian, soal: "kelas",
+  kelas: { slug, nama, gambar: `/assets/catatan/build-an-ai/kartu-${slug}.webp`, ...kelas, utama: { src: `/assets/catatan/build-an-ai/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
+});
 
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
@@ -17,11 +28,11 @@ export default {
       "Every Build an AI update since December 2026: the Big Warehouse, Desert Site, Rocket Program and Space Data Center, with codes.",
     ),
     panduan: t(
-      "Langkah Rocket Program, perkiraan biayanya, cara memilih supplier dan menurunkan Risk, sampai cara mendapat grade A.",
-      "Rocket Program steps and costs, choosing suppliers, lowering Risk, and how to get an A grade on your AI's test.",
+      "Cara membuat roket, memuat cargo, mendaratkan booster, membangun Space Data Center, dan mendapat grade A.",
+      "How to build the rocket, load cargo, land the booster, set up your Space Data Center and get an A grade.",
     ),
   },
-  diperbarui: "2026-12-26T09:22:00Z",
+  diperbarui: "2026-12-26T18:55:00Z",
   ringkas: t(
     "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
     "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
@@ -29,8 +40,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-02T00:00:00Z",
-      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun."],
-      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts. Since 26 December he stops in the desert too."],
+      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun. Server Corbel E8 Candy Cane hilang lebih dulu, 27 Desember pukul 07.00 WIB."],
+      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts. Since 26 December he stops in the desert too. The Corbel E8 Candy Cane server goes first, on 27 December at 00:00 UTC."],
     },
     {
       sampai: "2027-01-04T23:59:00Z",
@@ -51,7 +62,55 @@ export default {
     "Kotak kodenya ada di Settings (tombol M), tab GAME. Di console, geser ke bawah dengan stik kanan. Tidak satu pun kodenya diumumkan dengan batas waktu, jadi periksa dulu ejaannya. Kode boost tidak menambah waktu lagi kalau boost-mu sudah mencapai 3 jam.",
     "The code box is in Settings (the M key), under the GAME tab. On console, scroll down with the right stick. None of the codes were announced with an end date, so check the spelling first. Boost codes add no more time once your boost has reached 3 hours.",
   ),
+  kreditGambar: t(
+    "Screenshot di halaman ini diambil pemain dan dibagikan di Discord resmi Build an AI. Gambar gamenya milik dog go brrrrr. Ketuk gambar untuk ukuran penuh.",
+    "The screenshots on this page were taken by players and shared on the official Build an AI Discord. The game art belongs to dog go brrrrr. Tap a picture to see it at full size.",
+  ),
+  kelas: {
+    topik: true,
+    judul: t("Panduan roket dan station", "Rocket and station guides"),
+    ket: t("Tiga halaman bergambar untuk tahap akhir game: membuat roketnya, menerbangkannya, lalu membangun data center di orbit.", "Three illustrated pages for the late game: building the rocket, flying it, then building your data center in orbit."),
+  },
   angka: [
+    halaman("rocket", "Rocket Program", roket, {
+      judul: t("Panduan Rocket Program Build an AI", "Build an AI Rocket Program Guide"),
+      topik: t("Desain, Supplier & Risk", "Designs, Suppliers & Risk"),
+      kartu: t("Pilih desain, rekrut engineer, dan turunkan Risk.", "Pick designs, hire engineers and lower Risk."),
+      ringkas: t("Semua desain roket Build an AI, engineer, supplier, flight computer, dan cara menurunkan Risk, dengan gambar.", "Every Build an AI rocket design, engineers, suppliers, flight computers and how to lower Risk, with pictures."),
+      utama: { posisi: 50, ...t("Roket di launch pad", "The rocket on the launch pad") },
+      fakta: [
+        [t("Syarat", "Needs"), t("Hivemind (Gen 8) dan Desert Hall", "Hivemind (Gen 8) and the Desert Hall")],
+        [t("Section", "Sections"), t("6, masing-masing dengan 3 desain", "6, each with 3 designs")],
+        [t("Engineer", "Engineers"), t("Paling banyak 12", "12 at most")],
+        [t("Biaya", "Cost"), t("Sekitar $728B dari lahan sampai roket pertama, menurut seorang pemain", "About $728B from land to first rocket, according to one player")],
+      ],
+    }),
+    halaman("launch", "Launch & Landing", luncur, {
+      judul: t("Panduan Launch & Landing Build an AI", "Build an AI Launch & Landing Guide"),
+      topik: t("Memuat Cargo & Landing Pad", "Load Cargo & Landing Pad"),
+      kartu: t("Muat cargo, luncurkan, dan daratkan booster.", "Load cargo, launch and land the booster."),
+      ringkas: t("Cara memuat cargo, membaca papan LAUNCH, membangun dan memperbaiki landing pad, dan refurbish booster.", "How to load cargo, read the LAUNCH panel, build and repair the landing pad, and refurbish the booster."),
+      utama: { posisi: 75, ...t("Roket sesudah lepas landas", "The rocket after lift-off") },
+      fakta: [
+        [t("Muatan", "Capacity"), t("8 pallet dengan desain standar, 5 dengan Glider", "8 pallets with the standard designs, 5 with the Glider")],
+        [t("Propellant", "Propellant"), t("$10B sekali terbang dengan desain standar", "$10B a launch with the standard designs")],
+        [t("Mendarat", "Landing"), t("Mulai dari 60, paling tinggi 98 dari 100", "Starts at 60, 98 in 100 at best")],
+        [t("Lama terbang", "Flight time"), t("Kurang dari 2 menit", "Under 2 minutes")],
+      ],
+    }),
+    halaman("space-station", "Space Data Center", station, {
+      judul: t("Panduan Space Data Center Build an AI", "Build an AI Space Data Center Guide"),
+      topik: t("Core Kit, Z8 & Starmind", "Core Kit, Z8 & Starmind"),
+      kartu: t("Kirim core kit, pasang Corbel Z8, dan latih Starmind.", "Send the core kit, rack Corbel Z8 and train Starmind."),
+      ringkas: t("Isi core kit, cara naik ke station, kebutuhan tiap can, harga part, Corbel Z8, dan melatih Starmind.", "What the core kit holds, how to reach the station, what each can needs, part prices, Corbel Z8 and Starmind."),
+      utama: { posisi: 0, ...t("Solar wing dan radiator di orbit", "Solar wings and radiators in orbit") },
+      fakta: [
+        [t("Core kit", "Core kit"), t("$81B, 8 pallet, satu penerbangan", "$81B, 8 pallets, one flight")],
+        [t("Satu can", "One can"), t("3 server module, 3 solar wing, 2 radiator, 32 server", "3 server modules, 3 solar wings, 2 radiators, 32 servers")],
+        [t("Ukuran penuh", "Full size"), t("6 can dan 192 server", "6 cans and 192 servers")],
+        [t("AI model", "AI model"), t("Starmind (Gen 10)", "Starmind (Gen 10)")],
+      ],
+    }),
     {
       judul: t("Dari garasi sampai luar angkasa", "From the garage to space"),
       ket: t("Urutan besarnya, dari deskripsi gamenya dan catatan update developer.", "The big steps, from the game description and the developer's update notes."),
@@ -61,8 +120,8 @@ export default {
         { nama: "Small warehouse", id: "Server rack pertama. Row B perlu listrik 144 kW dari Brightwire.", en: "Your first server racks. Row B needs the 144 kW service from Brightwire." },
         { nama: "Big warehouse", id: "60 bay dengan server berpendingin cairan yang dirakit sendiri.", en: "60 bays with liquid-cooled servers you build by hand." },
         { nama: "Desert Hall", id: "Latih Frontier (Gen 7) dulu, lalu beli lahannya. Dibangun dalam 7 fase, juga saat kamu offline, dan muat 120 bay.", en: "Train Frontier (Gen 7) first, then buy the land. It is built in 7 phases, even while you are offline, and holds 120 bays." },
-        { nama: "Launch range", id: "Latih Hivemind (Gen 8) dan buka Desert Hall, lalu beli lahan di belakangnya.", en: "Train Hivemind (Gen 8) and open your Desert Hall, then buy the land behind it." },
-        { nama: "Space station", id: "Luncurkan roketmu dengan cargo. Penerbangan pertama yang berhasil membawa core station-nya.", en: "Launch your rocket with cargo. The first good flight brings the station's core." },
+        { nama: "Launch range", kelas: "rocket", id: "Latih Hivemind (Gen 8) dan buka Desert Hall, lalu beli lahan di belakangnya.", en: "Train Hivemind (Gen 8) and open your Desert Hall, then buy the land behind it." },
+        { nama: "Space station", kelas: "space-station", id: "Kirim core kit dengan roketmu. Station-mu berdiri kira-kira satu menit sesudah cargo dilepas.", en: "Send the core kit up on your rocket. Your station stands about a minute after the cargo is released." },
       ],
     },
     {
@@ -77,23 +136,25 @@ export default {
     },
     {
       judul: t("Langkah Rocket Program", "Rocket Program steps"),
-      ket: t("Dari catatan update 19 dan 26 Desember 2026, dilengkapi panduan pemain yang ditautkan di FAQ resminya.", "From the 19 and 26 December 2026 update notes, filled in with the player guide linked in the official FAQ."),
+      ket: t("Dari catatan update 19 dan 26 Desember 2026, dilengkapi panduan dan screenshot pemain di Discord resminya.", "From the 19 and 26 December 2026 update notes, filled in with player guides and screenshots from the official Discord."),
       baris: [
         { nama: t("1. Bangun launch range", "1. Build the launch range"), id: "Arlo menggambar rancangannya, Bedrock Builders yang membangun.", en: "Arlo draws the plans and Bedrock Builders build it." },
-        { nama: t("2. Rekrut Rhea Calder", "2. Hire Rhea Calder"), id: "Chief engineer ini ada di pintu lab, di research floor. Engineer lain direkrut lewat tab CREW.", en: "The chief engineer waits at the lab door on the research floor. Other engineers are hired on the CREW tab." },
+        { nama: t("2. Rekrut Rhea Calder", "2. Hire Rhea Calder"), id: "Chief engineer ini ada di lantai 3 Desert Hall, di ujung koridor sebelah lift. Engineer lain direkrut lewat tab CREW.", en: "The chief engineer is on floor 3 of the Desert Hall, at the end of the corridor by the lift. Other engineers are hired on the CREW tab." },
         { nama: t("3. Pilih supplier", "3. Pick suppliers"), id: "Temui wakilnya di research lounge untuk Carbon, Superalloy, Titanium, dan Wiring.", en: "Meet their reps in the research lounge for Carbon, Superalloy, Titanium and Wiring." },
-        { nama: t("4. Pesan 6 section", "4. Order the 6 sections"), id: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage, dan payload bay, lewat papan program Rhea.", en: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage and payload bay, from Rhea's program board." },
-        { nama: t("5. Pasang flight computer", "5. Fit the flight computers"), id: "Rakit 3 server node dengan tangan dan pasang di avionics ring.", en: "Build 3 server nodes by hand and fit them in the avionics ring." },
+        { nama: t("4. Pesan 6 section", "4. Order the 6 sections"), kelas: "rocket", id: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage, dan payload bay, lewat papan program Rhea. Tiap section punya 3 desain.", en: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage and payload bay, from Rhea's program board. Each one has 3 designs." },
+        { nama: t("5. Pasang flight computer", "5. Fit the flight computers"), id: "Rakit 3 server node dengan tangan, lalu tekan E di avionics ring untuk memasangnya.", en: "Build 3 server nodes by hand, then press E at the avionics ring to fit them." },
         { nama: t("6. Periksa dan uji", "6. Inspect and test"), id: "Inspeksi tiap section, uji mesinnya, lalu full static fire di pad.", en: "Inspect every section, test fire the engines, then do a full static fire at the pad." },
-        { nama: t("7. Isi cargo dan luncurkan", "7. Load cargo and launch"), id: "Sesudah lolos full static fire, isi cargo bay dengan forklift, lalu kirim roketnya dari pad.", en: "Once it passes a full static fire, load the cargo bay with the forklift and send it up from the pad." },
+        { nama: t("7. Pesan landing pad", "7. Order the landing pad"), id: "Dari Arlo di lantai 1 Desert Hall. Tanpa ini booster-mu tidak kembali.", en: "From Arlo on floor 1 of the Desert Hall. Without it your booster does not come back." },
+        { nama: t("8. Muat cargo", "8. Load the cargo"), kelas: "launch", id: "Bawa roketnya kembali ke assembly building, karena cargo tidak bisa dimuat di pad. Tekan Load di tab Flights.", en: "Bring the rocket back to the assembly building, because cargo cannot be loaded on the pad. Press Load on the Flights tab." },
+        { nama: t("9. Luncurkan", "9. Launch"), id: "Gulung lagi ke pad, lalu luncurkan dari launch control.", en: "Roll it out to the pad again, then launch from launch control." },
       ],
     },
     {
       judul: t("Data center di luar angkasa", "Your data center in space"),
       ket: t("Dari catatan update 26 Desember 2026.", "From the 26 December 2026 update notes."),
       baris: [
-        { nama: "Station", id: "Penerbangan cargo pertama yang berhasil membawa core. Tiap penerbangan sesudahnya membuat station-mu makin besar.", en: "The first good cargo flight brings the core. Every flight after that makes your station bigger." },
-        { nama: "Crew capsule", id: "Naik kapsul ini dari launch range untuk pergi ke station dan berjalan di dalamnya.", en: "Ride it up from your launch range to visit the station and walk around inside." },
+        { nama: "Station", kelas: "space-station", id: "Dimulai dari core kit, yang harus kamu kirim sendiri. Tiap penerbangan sesudahnya membuat station-mu makin besar.", en: "It starts with the core kit, which you have to send up yourself. Every flight after that makes your station bigger." },
+        { nama: "Crew capsule", id: "Muncul sesudah core kit sampai di orbit. Naik kapsul ini dari launch range untuk pergi ke station dan berjalan di dalamnya.", en: "It appears once the core kit is in orbit. Ride it up from your launch range to visit the station and walk around inside." },
         { nama: "Solar wing", id: "Buka dengan tangan. Di orbit semua dayamu berasal dari matahari.", en: "Open them by hand. In orbit all your power comes from the sun." },
         { nama: "Radiator", id: "Buka dengan tangan juga. Panas hanya bisa keluar lewat radiator.", en: "Open these by hand too. Heat only leaves through radiators." },
         { nama: "Corbel Z8", id: "Server baru yang hanya jalan di luar angkasa. Kirim dengan roket, pasang di rack, lalu colokkan.", en: "A new server that only runs in space. Fly them up, rack them and plug them in." },
@@ -109,6 +170,7 @@ export default {
         { nama: t("Engineer", "Engineers"), id: "33,5B, termasuk Rhea 5B.", en: "33.5B, including 5B for Rhea." },
         { nama: t("Roketnya", "The rocket"), id: "370,7B, sudah termasuk bahan baku dan perbaikan sekitar 30B.", en: "370.7B, with materials and about 30B of repairs included." },
         { nama: "Total", id: "Sekitar 728B. Panduan aslinya menulis 930B, karena bahan bakunya terhitung dua kali.", en: "About 728B. The original guide says 930B because it counts the materials twice." },
+        { nama: t("Belum termasuk", "Not included"), kelas: "launch", id: "Core kit $81B, landing pad sekitar $50B, propellant mulai $10B tiap peluncuran, dan refurbish booster mulai $8B.", en: "The $81B core kit, a landing pad for about $50B, propellant from $10B a launch, and booster refurbishing from $8B." },
         { nama: t("Waktu", "Time"), id: "10 sampai 12 jam kalau uangnya sudah cukup.", en: "10 to 12 hours if you already have the money." },
       ],
     },
@@ -118,7 +180,7 @@ export default {
       baris: [
         { nama: t("Tanya dulu", "Ask first"), id: "Tiap bahan punya 3 supplier awal, dan kamu bisa mengajukan 3 pertanyaan. Hindari yang mengelak.", en: "Each material starts with 3 suppliers, and you can ask 3 questions. Avoid anyone who dodges them." },
         { nama: "Warranty", id: "Pilih yang memberi garansi, supaya barang cacat bisa dikembalikan.", en: "Choose one with a warranty, so faulty parts can go back." },
-        { nama: "Audit", id: "Butuh sekitar 15 menit. Hasil terbaik Sound Shop, masih aman It will do, dan hindari I would not buy.", en: "Takes about 15 minutes. Sound Shop is the best result, It will do is fine, and avoid I would not buy." },
+        { nama: "Audit", id: "Biayanya $2B dan butuh 15 menit. Hasil terbaik Sound Shop, masih aman It will do, dan hindari I would not buy.", en: "Costs $2B and takes 15 minutes. Sound Shop is the best result, It will do is fine, and avoid I would not buy." },
         { nama: "Contract", id: "Sejak 24 Desember contract dengan supplier bisa diakhiri.", en: "Since 24 December you can end a supplier contract." },
         { nama: "New quotes", id: "Kalau ketiganya jelek, minta penawaran baru dari papan program.", en: "If all of them look bad, ask for new quotes on the program board." },
       ],
@@ -129,19 +191,20 @@ export default {
       baris: [
         { nama: "Built", id: "Section-nya sudah selesai dibuat engineer.", en: "Your engineers have finished the section." },
         { nama: "Inspected", id: "Sudah diperiksa. Mengulang inspeksi adalah cara utama menurunkan Risk.", en: "It has been checked. Repeating inspections is the main way to lower Risk." },
-        { nama: "By hand", id: "Cari 3 titik bertanda ? kuning di tiap section dan periksa sendiri.", en: "Find the 3 spots with a yellow ? on each section and check them yourself." },
-        { nama: "Fired", id: "Sudah diuji nyala. Payload bay dan upper stage tidak bisa diuji sendiri.", en: "It has been test fired. The payload bay and upper stage cannot be tested on their own." },
+        { nama: "By hand", id: "Cari titik bertanda ? kuning dan periksa sendiri. Payload bay punya 3, avionics ring punya 4.", en: "Find the spots with a yellow ? and check them yourself. The payload bay has 3 and the avionics ring has 4." },
+        { nama: "Fired", id: "Sudah diuji nyala. Hanya mesinnya yang bisa di test stand. Payload bay dan upper stage tidak bisa diuji.", en: "It has been test fired. Only the engines go on the test stand. The payload bay and upper stage cannot be fired." },
         { nama: "Risk", id: "Low 0 sampai 5, Some 5 sampai 15, High 15 sampai 34, dan Very High 35 ke atas.", en: "Low is 0 to 5, Some is 5 to 15, High is 15 to 34 and Very High is 35 and up." },
         { nama: "Static fire", id: "Bisa gagal dan meledakkan roketmu, jadi jangan dicoba selagi Risk-nya tinggi.", en: "It can fail and blow up your rocket, so do not try it while Risk is high." },
       ],
     },
     {
       judul: t("Flight computer yang tidak mau terpasang", "When a flight computer will not fit"),
-      ket: t("Masalah yang paling sering ditanyakan pemain sejak Rocket Program.", "The problem players ask about most since the Rocket Program."),
+      ket: t("Salah satu masalah yang paling sering ditanyakan pemain sejak Rocket Program.", "One of the problems players ask about most since the Rocket Program."),
       baris: [
         { nama: t("Harus rakitan sendiri", "It has to be hand-built"), id: "Server node siap pakai tidak diterima.", en: "Ready-built server nodes are not accepted." },
-        { nama: t("Cara gampangnya", "The easy way"), id: "Beli satu node siap pakai dan satu chassis kosong, lalu pindahkan semua isinya.", en: "Buy one ready-built node and one empty chassis, then move every part across." },
-        { nama: "Corbel N4", id: "Kalau tertulis belum selesai, coba node N4. Node berpendingin cairan sering bermasalah menurut pemain.", en: "If it says unfinished, try an N4 node. Players report that liquid-cooled ones often cause trouble." },
+        { nama: t("Cara gampangnya", "The easy way"), id: "Menurut seorang pemain: beli node siap pakai, cabut semua part-nya, lalu pasang lagi semuanya di node yang sama.", en: "One player's way: buy a ready-built node, take every part out, then put them all back in the same node." },
+        { nama: t("Tekan E", "Press E"), kelas: "rocket", id: "Mengeklik tidak memasukkannya. Dekati avionics ring, lalu tekan E.", en: "Clicking does not put it in. Go up to the avionics ring and press E." },
+        { nama: t("Tertulis belum selesai", "It says unfinished"), id: "Periksa juga power supply-nya. Dua pemain ternyata melupakan part itu.", en: "Check the power supply too. Two players turned out to have left it out." },
       ],
     },
     {
@@ -198,7 +261,7 @@ export default {
   panduan: {
     ket: t("Panduan ini ditautkan developer di channel FAQ Discord resminya.", "The developer links this guide in the FAQ channel on the official Discord."),
     daftar: [
-      { nama: "Build an AI: Rocket Update Guide", url: "https://docs.google.com/document/d/1qFfwpufLtvOaKRar7-GfTr5OwrHSV0oS8P7m6cbr_as/edit", oleh: "k3rmitthefr0gg", waktu: "2026-12",
+      { nama: "Build an AI: Rocket Update Guide", url: "https://docs.google.com/document/d/1qFfwpufLtvOaKRar7-GfTr5OwrHSV0oS8P7m6cbr_as/edit", oleh: "k3rmitthefr0gg", waktu: "2026-12", kelas: ["rocket"],
         id: "biaya tiap tahap, supplier, Readiness, dan lokasi uji mesin, lengkap dengan gambar", en: "costs of every stage, suppliers, Readiness and test locations, with pictures" },
     ],
   },

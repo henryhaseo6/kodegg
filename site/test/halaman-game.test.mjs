@@ -131,7 +131,7 @@ test("halaman per class: alamat, judul, ringkasan, kartu, dan tautan antarhalama
     // Kartu di Panduan memakai penanda lama build-nya, jadi tautan #warrior-build yang sudah beredar tetap sampai.
     const j = [...isiPanduan(c, "id").map((x) => x.j), ...semua.map((a) => jangkar(a.judul.en))];
     assert.equal(new Set(j).size, j.length, `${id}: penanda kembar`);
-    assert.equal(isiPanduan(c, "en")[0].j, JANGKAR_KELAS);
+    assert.equal(isiPanduan(c, "en")[0].j, c.kelas.topik ? "topic-guides" : JANGKAR_KELAS);
     for (const a of semua) {
       const k = a.kelas, di = `${id} ${k.slug}`;
       assert.match(k.slug, /^[a-z0-9-]+$/);
@@ -142,7 +142,7 @@ test("halaman per class: alamat, judul, ringkasan, kartu, dan tautan antarhalama
       for (const l of ["id", "en"]) {
         assert.ok(k.ringkas[l].length <= 125, `${di} ${l}: ${k.ringkas[l].length} huruf`); // meta description bersama tanggalnya
         assert.ok(k.kartu[l].length <= 65, `${di} ${l}: ${k.kartu[l].length} huruf`);
-        for (const x of [k.topik, k.solo, k.party, k.ras, k.heirloom]) assert.ok(x[l].trim(), di);
+        for (const x of c.kelas.topik ? [k.judul, k.topik, ...k.fakta.flat()] : [k.topik, k.solo, k.party, k.ras, k.heirloom]) assert.ok(x[l].trim(), di);
       }
       assert.deepEqual(isiKelas(a, "id").map((x) => x.j), isiKelas(a, "en").map((x) => x.j), di);
       assert.ok(isiKelas(a, "en").every((x) => !["isi-halaman", "player-guides", "main"].includes(x.j)), di);

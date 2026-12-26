@@ -2,6 +2,8 @@
 // Halaman build satu class: /{lang}/{dasar}/{panduan|guide}/{class}/ (lib/halaman-game.mjs, `kelasGame`).
 // Tiap baris bagian class di src/catatan/ jadi satu bagian di sini. Ringkasannya dari data `kelas`, stat singkatnya
 // dari tabel stat di Panduan (baris dengan `kelas` yang sama), jadi angkanya tak ditulis dua kali.
+// Dipakai juga untuk halaman per topik (Build an AI): `kelas.judul` menggantikan "Build X", dan `kelas.fakta` = [[label, isi]]
+// menggantikan Solo/Party/Ras/Heirloom.
 import Base from "../layouts/Base.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
@@ -36,12 +38,13 @@ const N = game.nama;
 const tgl = (iso, month) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month, year: "numeric" });
 const ubah = [c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
 
-const h1 = id ? `Build ${k.nama} ${N}` : `${N} ${k.nama} Build`;
+const topik = Boolean(k.judul);
+const h1 = k.judul?.[lang] ?? (id ? `Build ${k.nama} ${N}` : `${N} ${k.nama} Build`);
 const title = judulPas([`${h1}: ${k.topik[lang]} | KodeGG`, `${h1}: ${k.topik[lang]}`, `${h1} | KodeGG`, h1]);
 const desc = judulPas([`${k.ringkas[lang]} ${id ? "Diperbarui" : "Updated"} ${tgl(ubah, "long")}.`, k.ringkas[lang]], 160);
 
-const tabelStat = menurutSoal(c.angka, "panduan").find((a) => a.baris.some((b) => b.kelas === slug)), stat = tabelStat?.baris.find((b) => b.kelas === slug);
-const fakta = [["Solo", k.solo], ["Party", k.party], [id ? "Stat" : "Stats", stat], [id ? "Ras" : "Race", k.ras], ["Heirloom", k.heirloom]].filter(([, x]) => x);
+const tabelStat = topik ? null : menurutSoal(c.angka, "panduan").find((a) => a.baris.some((b) => b.kelas === slug)), stat = tabelStat?.baris.find((b) => b.kelas === slug);
+const fakta = k.fakta ? k.fakta.map(([nama, x]) => [nama[lang], x]) : [["Solo", k.solo], ["Party", k.party], [id ? "Stat" : "Stats", stat], [id ? "Ras" : "Race", k.ras], ["Heirloom", k.heirloom]].filter(([, x]) => x);
 const asal = k.asal && semua.find((a) => a.kelas.nama === k.asal), turunan = semua.filter((a) => a.kelas.asal === k.nama);
 const dariPemain = (c.panduan?.daftar ?? []).filter((p) => (p.kelas ?? []).includes(slug));
 // Bagian Panduan yang berlaku untuk semua class (boss, belanja, ras, …) ditautkan di bawah, tak disalin ke 13 halaman.
@@ -91,18 +94,18 @@ const jsonLd = [
           {dariPemain.length > 0 && (
             <section id="player-guides">
               <h2>{id ? `Panduan ${k.nama} dari pemain` : `${k.nama} guides by players`}</h2>
-              <p>{id ? "Tautan Discord baru terbuka kalau kamu sudah bergabung di server resminya." : "The Discord links only open once you have joined the official server."}</p>
+              {dariPemain.some((p) => p.url.includes("discord")) && <p>{id ? "Tautan Discord baru terbuka kalau kamu sudah bergabung di server resminya." : "The Discord links only open once you have joined the official server."}</p>}
               <ul class="hk-daftar">
                 {dariPemain.map((p) => <li><a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a>{id ? " oleh " : " by "}{p.oleh[lang] ?? p.oleh}, {p[lang]}.</li>)}
               </ul>
             </section>
           )}
           <section>
-            <h2>{id ? "Berlaku untuk semua class" : "For every class"}</h2>
+            <h2>{topik ? (id ? `Bagian lain di panduan ${N}` : `More in the ${N} guide`) : id ? "Berlaku untuk semua class" : "For every class"}</h2>
             <ul class="hk-daftar">{umum.map((x) => <li><a href={x.href}>{x.h}</a></li>)}</ul>
           </section>
           <section>
-            <h2>{id ? "Build class lain" : "Other class builds"}</h2>
+            <h2>{topik ? (id ? "Topik lain" : "Other topics") : id ? "Build class lain" : "Other class builds"}</h2>
             <KartuKelas lang={lang} dasar={game.dasar} kelas={semua.filter((a) => a !== bagian)} />
           </section>
           <a class="hk-naik" href="#isi-halaman">{id ? "Daftar isi" : "Contents"}</a>

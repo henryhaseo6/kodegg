@@ -49,6 +49,7 @@ async function muat() {
       ubah: [c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1),
       isi: id.map((x, i) => ({ j: x.j, id: x.h, en: en[i].h })),
       halaman: subGame(g.id).filter((k) => ["event", "hero", "karakter"].includes(k)).map((k) => ({ kunci: k, tautan: subPaths(g.dasar, k) })),
+      topikan: Boolean(c.kelas?.topik),
       kelas: kelasGame(c).map((a) => ({ nama: a.kelas.nama, tautan: kelasPaths(g.dasar, a.kelas.slug) })),
     };
   });

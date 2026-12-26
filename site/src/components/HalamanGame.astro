@@ -16,7 +16,7 @@ import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
 import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
-import { isiPanduan as daftarIsi, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
+import { isiPanduan as daftarIsi, jangkar, jangkarKelas, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
 import { catatanGame } from "../lib/catatan.mjs";
 import { bannerUpdate } from "../lib/banner-event.mjs";
 import { loadPanduan, panduanLain } from "../lib/daftar-panduan.mjs";
@@ -208,7 +208,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
           {sub === "panduan" && (
             <>
               {c.kelas && (
-                <section id={JANGKAR_KELAS}>
+                <section id={jangkarKelas(c)}>
                   <h2>{c.kelas.judul[lang]}</h2>
                   <p>{c.kelas.ket[lang]}</p>
                   <KartuKelas lang={lang} dasar={game.dasar} kelas={kelasGame(c)} penanda />
@@ -216,7 +216,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
               )}
               <nav class="hg-lompat" aria-label={id ? "Isi halaman" : "On this page"}>
                 <span>{id ? "Isi halaman" : "On this page"}</span>
-                {isiPanduan.filter((x) => x.j !== JANGKAR_KELAS).map((x) => <a href={`#${x.j}`}>{x.h}</a>)}
+                {isiPanduan.filter((x) => x.j !== jangkarKelas(c)).map((x) => <a href={`#${x.j}`}>{x.h}</a>)}
               </nav>
               {c.kreditGambar && <p class="hg-sumber">{c.kreditGambar[lang]}</p>}
               {c.tier && (
