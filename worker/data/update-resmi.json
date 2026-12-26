@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T21:12:03.011Z",
+ "updatedAt": "2026-12-26T21:14:37.116Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6087,6 +6087,31 @@
     "isi": {
      "id": "Mode Elfection, versi Natal dari Infection, berjalan selama 3 minggu dengan 10 tingkat hadiah quest. Paket Squishies terbatas berisi Squishot Gun, Squishsplitter Axe, dan Squishy Death Effect.",
      "en": "Elfection, a festive twist on Infection, runs for 3 weeks with 10 tiers of quest rewards. The limited Squishy bundle includes the Squishot Gun, Squishsplitter Axe, and Squishy Death Effect."
+    }
+   },
+   {
+    "id": "1586488854717354782",
+    "waktu": "2026-10-29T21:33:45.932Z",
+    "url": "https://www.roblox.com/events/1565478778285720171",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Aurora Bundle",
+     "en": "Aurora Bundle"
+    },
+    "isi": {
+     "id": "Aurora Bundle tersedia untuk waktu terbatas, dan pemain yang masuk game 26 Desember sampai 2 Januari 2027 mendapat Free Gift.",
+     "en": "The Aurora Bundle is available for a limited time, and players who join the game from 26 December to 2 January 2027 get a Free Gift."
+    },
+    "rincian": {
+     "id": [
+      "Isi bundle: Aurora's Wish Knife, Aurora's Whisper Gun, dan Aurora Effect",
+      "Free Gift: masuk ke game antara 26 Desember dan 2 Januari 2027 untuk mengklaimnya"
+     ],
+     "en": [
+      "Bundle contents: Aurora's Wish Knife, Aurora's Whisper Gun and Aurora Effect",
+      "Free Gift: join the game between 26 December and 2 January 2027 to claim it"
+     ]
     }
    }
   ],
@@ -12906,7 +12931,12 @@
   "1586474323823304715": "4c2e00c11680",
   "1586474153719111812": "5eec1ea26ba6",
   "1586479265304813720": "1e27dc966034",
-  "1586486904621244568": "db45273409c8"
+  "1586486904621244568": "db45273409c8",
+  "1586491503668035954": "87cc50133c4a",
+  "1586487729255136693": "6a378a255e78",
+  "1586488629004945386": "64657f9ffcae",
+  "1586488831359009068": "a37855cfdceb",
+  "1586488854717354782": "46e2bb57ed42"
  },
  "ditahan": []
 }

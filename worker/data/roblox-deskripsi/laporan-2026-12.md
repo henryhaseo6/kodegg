@@ -6543,3 +6543,64 @@ Kode:
 - **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 - **LUFFY** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-26 21:14 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 8 kode · 7 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SJWUPDATE** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ARISE** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SHADOWMONARCH** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **DOUBLEDUNGEON** · Anime Nexus RNG X — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ASGARD** · throw-powers-for-superheroes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **DOOMISHERE** · throw-powers-for-superheroes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **200KLIKES** · Young Street Ontario — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Anime Nexus RNG X · 1430 pemain · [deskripsi](https://www.roblox.com/games/85829558919037/)
+Versi 2026-12-26 21:02 UTC · berubah +20/−17 baris
+  + `⚔️ Anime Nexus RNG X: the anime RNG tower defense! 🎲`
+  + `🗡️ UPDATE 8: HUNTER UPDATE 🗡️`
+  + `🌀 GATES: E to S Rank, up to 4 players, farm them nonstop`
+  + `💊 GATE CAPSULE: jackpots and a new hunter to pull`
+  + `❗ SUN JIN WU QUEST: evolve him, reach Lv. 100, unlock and unequip him, sell him from your Inventory, answer YES. He becomes the E Rank Hunte`
+  + `🌑 SHADOW EXTRACTION: keep your loot or lose it`
+  + `🏰 DEMON CASTLE: 100 floors`
+  + `🚪 DOUBLE DUNGEON: 20 waves and a secret boss`
+  + `🐜 ISLAND RIFT: 15 waves of ants`
+  + `🤖 NEW EVENT: THE DOOMSDAY`
+  + `📈 LIMIT BREAK: units up to Lv. 150`
+  + `🐉 MOUNTS: ride an ant or fly on a dragon`
+  − `⚔️ Anime Nexus RNG - the Anime RNG Tower Defense! 🎲`
+  − `🎄 UPDATE 7: XMAS UPDATE 🎄`
+  − `🥊 RING OUT: knock 50 fighters off the ring, Roku (Blue) is the last one standing`
+  − `🐉 ROKU: evolve him up to Roku (Ultra Instinct), the new Nexus`
+  − `✨ NEW UNITS: Vegetable (Ego), Gorhan (Ultimate), Acorn and Magical Girl`
+  − `❄️ CHRISTMAS ASSAULT: a new mode, 3 stages on a snowy island`
+  − `🔮 WISH BALLS: find all 7 and make a wish to the dragon`
+  − `⚔️ TRIALS: Ultra Instinct, Ultra Ego and Beast`
+  − `💥 SPIRIT BOMB: every server fills it together, every hour`
+  − `🎅 CHRISTMAS GACHA: new Christmas skins`
+  − `🍀 NEW TRAITS: Lucky, Gambler and Blessed`
+  − `🌨️ CHRISTMAS WEATHERS: Snowstorm, Frost Moon and North Star`
+Kode:
+- BARU · **SJWUPDATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **ARISE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SHADOWMONARCH** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **DOUBLEDUNGEON** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah kode tidak disebutkan di deskripsi. Quest Sun Jin Wu bukan kode.
+
+### throw-powers-for-superheroes · 0 pemain
+Versi 2026-12-26 21:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **ASGARD** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **DOOMISHERE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah kode tidak disebutkan di deskripsi.
+
+### Young Street Ontario · 5579 pemain · [deskripsi](https://www.roblox.com/games/139439863257440/)
+Versi 2026-12-26 21:02 UTC · berubah +1/−1 baris
+  + `✨ Current Active Codes: "190KLIKES" & "200KLIKES"`
+  − `✨ Current Active Codes: "180KLIKES" & "190KLIKES"`
+Kode:
+- **190KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **200KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode aktif diambil dari baris 'Current Active Codes'. 'Next code at 210000 Likes' adalah target like, bukan kode.
+

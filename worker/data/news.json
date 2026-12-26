@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:43:02.019Z",
+  "updatedAt": "2026-12-26T21:01:56.529Z",
   "counts": {
     "active": 106,
     "archived": 200
@@ -342,22 +342,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -370,6 +354,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -662,22 +662,6 @@
       "publishedAt": "2026-12-20T07:00:03.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
-      },
-      "excerpt": {
-        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
-        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
-      "url": "https://www.hoyolab.com/article/47881217",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-20T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -690,6 +674,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
       "url": "https://www.hoyolab.com/article/47881218",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
+      },
+      "excerpt": {
+        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
+        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
+      "url": "https://www.hoyolab.com/article/47881217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-20T04:00:04.000Z"
     },

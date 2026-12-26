@@ -1,38 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:stand-out": {
-   "nama": "STAND OUT",
-   "slug": "stand-out",
-   "pemain": 44276,
-   "jenis": "baru",
-   "sejak": "2026-12-26T20:08:09.740Z",
-   "kode": [
-    {
-     "code": "300KLIKESWOWREALEU",
-     "reward": null,
-     "baru": true,
-     "s": "d5869a0d12",
-     "putusan": "ok"
-    },
-    {
-     "code": "THANKFULFORSTANDOUT",
-     "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
-     "s": "c2be4f8ed9",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "300KLIKESWOWREALEU",
-     "reward": "",
-     "denSejak": "2026-12-26T16:52:33.028Z",
-     "firstSeenAt": "2026-12-26T20:02:05.794Z",
-     "lemah": true,
-     "date": "2026-12-26T16:52:33.028Z"
-    }
-   ]
-  },
   "roblox:half-punch": {
    "nama": "Half Punch",
    "slug": "half-punch",
@@ -820,10 +788,368 @@
     }
    ]
   },
+  "roblox:young-street-ontario": {
+   "nama": "Young Street Ontario",
+   "slug": "young-street-ontario",
+   "pemain": 5579,
+   "jenis": "baru",
+   "sejak": "2026-12-26T21:14:55.308Z",
+   "kode": [
+    {
+     "code": "200KLIKES",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "e8af938dcf",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "✨ Next code at 210000 Likes! (New codes will be added in content updates)\n✨ Current Active Codes: \"190KLIKES\" & \"200KLIKES\"\n\n🌍 Welcome to Young Street, Ontario, also known as YSO! Inspired by the real Yonge Street in Ontario, Canada, YSO is a detailed driving and role-playing game where you can explore the map, drive and customize vehicles, work different jobs, drift, race and m…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "190KLIKES",
+     "reward": null,
+     "resmi": true,
+     "s": "bae231e078",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "✨ Next code at 210000 Likes! (New codes will be added in content updates)\n✨ Current Active Codes: \"190KLIKES\" & \"200KLIKES\"\n\n🌍 Welcome to Young Street, Ontario, also known as YSO! Inspired by the real Yonge Street in Ontario, Canada, YSO is a detailed driving and role-playing game where you can explore the map, drive and customize vehicles, work different jobs, dri…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "180klikes",
+     "reward": null,
+     "s": "897266b179",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "170klikes",
+     "reward": null,
+     "s": "d0ce401fed",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "160klikes",
+     "reward": null,
+     "s": "71384f457a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "200KLIKES",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T21:02:00.175Z",
+     "resmi": true,
+     "date": "2026-12-26T21:02:00.175Z"
+    }
+   ]
+  },
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 2741,
+   "jenis": "baru",
+   "sejak": "2026-12-26T21:14:55.308Z",
+   "kode": [
+    {
+     "code": "13KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "1fd339bdcd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2026-12-26T20:52:01.277Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586486769203937462",
+        "teks": "<@&1579747315252592731> 🎉 We hit **13,000 likes**! New code: **`13KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "ccd3b56193",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "71b8926dc9",
+     "putusan": "ok"
+    },
+    {
+     "code": "YUKON100",
+     "reward": "5 Lucky Spins",
+     "endsAt": "2026-12-27T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "d7dc111122",
+     "putusan": "ok"
+    },
+    {
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "26367502da",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-26T13:50:37.951Z",
+     "firstSeenAt": "2026-12-26T14:02:10.982Z",
+     "resmi": true,
+     "date": "2026-12-26T02:30:09.359Z"
+    },
+    {
+     "code": "13KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2026-12-26T20:52:01.277Z",
+     "resmi": true,
+     "date": "2026-12-26T20:52:01.277Z"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "sejak": "2026-12-26T20:52:01.277Z",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:01:57.911Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "sejak": "2026-12-26T20:52:01.277Z",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:01:57.911Z"
+    },
+    {
+     "code": "YUKON100",
+     "reward": "5 Lucky Spins",
+     "sejak": "2026-12-26T20:52:01.277Z",
+     "endsAt": "2026-12-27T19:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:01:57.911Z"
+    }
+   ]
+  },
+  "roblox:anime-nexus-rng-x": {
+   "nama": "Anime Nexus RNG X",
+   "slug": "anime-nexus-rng-x",
+   "pemain": 1430,
+   "jenis": "baru",
+   "sejak": "2026-12-26T21:14:55.308Z",
+   "kode": [
+    {
+     "code": "SJWUPDATE",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "510238d6e1",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…100 floors\n🚪 DOUBLE DUNGEON: 20 waves and a secret boss\n🐜 ISLAND RIFT: 15 waves of ants\n🤖 NEW EVENT: THE DOOMSDAY\n📈 LIMIT BREAK: units up to Lv. 150\n🐉 MOUNTS: ride an ant or fly on a dragon\n🍀 6 new traits, 6 relics\n🎟️ HUNTER PASS: 100 levels\n\n🎁 CODES: SJWUPDATE, ARISE, SHADOWMONARCH, DOUBLEDUNGEON\n\n🎲 Roll anime units from Common to Nexus\n🛡️ Place, upgrade and survive\n⚔️ Raids, Rifts and giant bosses\n🍀 Boost your luck with potions and rebirths\n\n⭐ Like and favorite so you never miss an update!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ARISE",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "2219d6e777",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…🚪 DOUBLE DUNGEON: 20 waves and a secret boss\n🐜 ISLAND RIFT: 15 waves of ants\n🤖 NEW EVENT: THE DOOMSDAY\n📈 LIMIT BREAK: units up to Lv. 150\n🐉 MOUNTS: ride an ant or fly on a dragon\n🍀 6 new traits, 6 relics\n🎟️ HUNTER PASS: 100 levels\n\n🎁 CODES: SJWUPDATE, ARISE, SHADOWMONARCH, DOUBLEDUNGEON\n\n🎲 Roll anime units from Common to Nexus\n🛡️ Place, upgrade and survive\n⚔️ Raids, Rifts and giant bosses\n🍀 Boost your luck with potions and rebirths\n\n⭐ Like and favorite so you never miss an update!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SHADOWMONARCH",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "aeecb8cd50",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…LE DUNGEON: 20 waves and a secret boss\n🐜 ISLAND RIFT: 15 waves of ants\n🤖 NEW EVENT: THE DOOMSDAY\n📈 LIMIT BREAK: units up to Lv. 150\n🐉 MOUNTS: ride an ant or fly on a dragon\n🍀 6 new traits, 6 relics\n🎟️ HUNTER PASS: 100 levels\n\n🎁 CODES: SJWUPDATE, ARISE, SHADOWMONARCH, DOUBLEDUNGEON\n\n🎲 Roll anime units from Common to Nexus\n🛡️ Place, upgrade and survive\n⚔️ Raids, Rifts and giant bosses\n🍀 Boost your luck with potions and rebirths\n\n⭐ Like and favorite so you never miss an update!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DOUBLEDUNGEON",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "58efa457df",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…waves and a secret boss\n🐜 ISLAND RIFT: 15 waves of ants\n🤖 NEW EVENT: THE DOOMSDAY\n📈 LIMIT BREAK: units up to Lv. 150\n🐉 MOUNTS: ride an ant or fly on a dragon\n🍀 6 new traits, 6 relics\n🎟️ HUNTER PASS: 100 levels\n\n🎁 CODES: SJWUPDATE, ARISE, SHADOWMONARCH, DOUBLEDUNGEON\n\n🎲 Roll anime units from Common to Nexus\n🛡️ Place, upgrade and survive\n⚔️ Raids, Rifts and giant bosses\n🍀 Boost your luck with potions and rebirths\n\n⭐ Like and favorite so you never miss an update!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "TEMPESTUPDATE",
+     "reward": null,
+     "s": "b1ce714098",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "XMASUPDATE",
+     "reward": "Tons of Rewards",
+     "s": "1f0c174671",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Tons of Rewards",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ULTRAINSTINCT",
+     "reward": "Tons of Rewards",
+     "s": "0ed6afbdd0",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Tons of Rewards",
+      "resmi": []
+     }
+    },
+    {
+     "code": "RINGOUT",
+     "reward": "Tons of Rewards",
+     "s": "5fc35f5a99",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Tons of Rewards",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SPIRITBOMB",
+     "reward": "Tons of Rewards",
+     "s": "096e6aeacb",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Tons of Rewards",
+      "resmi": []
+     }
+    },
+    {
+     "code": "DEMONLORD",
+     "reward": null,
+     "s": "433789cb23",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SJWUPDATE",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T21:02:00.175Z",
+     "resmi": true,
+     "date": "2026-12-26T21:02:00.175Z"
+    },
+    {
+     "code": "ARISE",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T21:02:00.175Z",
+     "resmi": true,
+     "date": "2026-12-26T21:02:00.175Z"
+    },
+    {
+     "code": "SHADOWMONARCH",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T21:02:00.175Z",
+     "resmi": true,
+     "date": "2026-12-26T21:02:00.175Z"
+    },
+    {
+     "code": "DOUBLEDUNGEON",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T21:02:00.175Z",
+     "resmi": true,
+     "date": "2026-12-26T21:02:00.175Z"
+    }
+   ]
+  },
   "roblox:ragdoll-craft-sandbox": {
    "nama": "Ragdoll Craft Sandbox",
    "slug": "ragdoll-craft-sandbox",
-   "pemain": 737,
+   "pemain": 692,
    "jenis": "baru",
    "sejak": "2026-12-26T20:47:53.656Z",
    "kode": [

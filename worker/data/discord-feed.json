@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:42:36.647Z",
+ "updatedAt": "2026-12-26T21:01:23.898Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586479265304813720",
+  "1584114733475438642": "1586486904621244568",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586434184677695650",
@@ -42,15 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584636605996470277",
-   "waktu": "2026-12-21T18:20:07.994000+00:00",
-   "jenis": "follow",
-   "game": "mlbb",
-   "platform": "mobile",
-   "server": "Mobile Legends: Bang Bang #official-news",
-   "kandidat": []
-  },
   {
    "id": "1584639007093170329",
    "waktu": "2026-12-21T18:29:17.946Z",
@@ -16109,6 +16100,68 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://www.tiktok.com/t/ZPFbwk9cY/ Watch the full video now! TikTok · slimemently",
+   "ai": true
+  },
+  {
+   "id": "1586486904621244568",
+   "waktu": "2026-12-26T20:52:01.277Z",
+   "game": "survive-dr-doom",
+   "platform": "roblox",
+   "server": "Survive Dr. Doom",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586486769203937462",
+   "channelAsal": "Survive Dr. Doom #codes",
+   "kode": [
+    {
+     "code": "13KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": null
+    },
+    {
+     "code": "YUKON100",
+     "reward": "5 Lucky Spins",
+     "endsAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "13KLIKES",
+     "status": "baru"
+    },
+    {
+     "kode": "ODINBROTHERS",
+     "status": "baru"
+    },
+    {
+     "kode": "UPDATE6-15MIN",
+     "status": "baru"
+    },
+    {
+     "kode": "YUKON100",
+     "status": "baru"
+    },
+    {
+     "kode": "12KLIKES",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "<@&1579747315252592731> 🎉 We hit **13,000 likes**! New code: **`13KLIKES`** — 3 Lucky Spins 🔑 ACTIVE CODES **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin *ends <t:1798916400:R>* **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins",
    "ai": true
   }
  ]
