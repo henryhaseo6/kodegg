@@ -12,6 +12,7 @@ import AdSlot from "./AdSlot.astro";
 import BarisJalan from "./BarisJalan.astro";
 import Header from "./Header.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
+import UbinAngka from "./UbinAngka.astro";
 import Footer from "./Footer.astro";
 import CodeRow from "./CodeRow.astro";
 import KartuPanduan from "./KartuPanduan.astro";
@@ -62,12 +63,12 @@ const favPool = [
 ];
 
 const stats = [
-  { n: fmtNum(codes.counts.active), label: id ? "kode mobile aktif" : "active mobile codes", href: route("codes", lang) },
-  { n: fmtNum(roblox?.counts?.active ?? 0), label: id ? "kode Roblox aktif" : "active Roblox codes", href: robloxHome(lang), rbx: true },
-  { n: fmtNum(catalog.games.length), label: id ? "game mobile" : "mobile games", href: route("discover", lang) },
-  { n: fmtNum(roblox?.gamesCount ?? 0), label: id ? "game Roblox" : "Roblox games", href: robloxHome(lang), rbx: true },
-  { n: fmtNum(panduan?.jumlah ?? 0), label: id ? "panduan game" : "game guides", href: route("guides", lang) },
-  { n: fmtNum(nKabar), label: id ? "update & event" : "updates & events", href: route("news", lang) },
+  { n: fmtNum(codes.counts.active), label: id ? "kode mobile aktif" : "active mobile codes", ikon: "kode", href: route("codes", lang) },
+  { n: fmtNum(roblox?.counts?.active ?? 0), label: id ? "kode Roblox aktif" : "active Roblox codes", ikon: "kode", href: robloxHome(lang), nada: "ungu" },
+  { n: fmtNum(catalog.games.length), label: id ? "game mobile" : "mobile games", ikon: "mobile", href: route("discover", lang) },
+  { n: fmtNum(roblox?.gamesCount ?? 0), label: id ? "game Roblox" : "Roblox games", ikon: "game", href: robloxHome(lang), nada: "ungu" },
+  { n: fmtNum(panduan?.jumlah ?? 0), label: id ? "panduan game" : "game guides", ikon: "panduan", href: route("guides", lang) },
+  { n: fmtNum(nKabar), label: id ? "update & event" : "updates & events", ikon: "update", href: route("news", lang) },
 ];
 const promoCode = promo?.active?.[0] ?? null;
 
@@ -141,12 +142,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       </section>
     )}
     <div class="hp-stats" data-jalan>
-      {stats.map((s) => (
-        <a href={s.href} class:list={{ rbx: s.rbx }}>
-          <b>{s.n}</b>
-          <span>{s.label}</span>
-        </a>
-      ))}
+      {stats.map((s) => <UbinAngka {...s} />)}
     </div>
   </section>
 
@@ -281,12 +277,8 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   /* 13.6 = lebar tulisannya dalam em, 166px = sisa isi kotak: di layar sesempit apa pun tak terpotong. */
   .hp-search input::placeholder { color: var(--faint); font-size: min(14px, calc((100vw - 166px) / 13.6)); }
   .hp-stats { border: 1px solid var(--line3); }
-  .hp-stats a { flex: 1 0 auto; display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; text-decoration: none; border-right: 1px solid var(--line3); }
-  .hp-stats a:last-child { border-right: 0; }
-  .hp-stats b { font-family: "Space Grotesk", sans-serif; font-size: 24px; color: var(--acc); }
-  .hp-stats a.rbx b { color: var(--rbx); }
-  .hp-stats span { font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; color: var(--faint); }
-  .hp-stats a:hover { background: #0a0d11; }
+  .hp-stats .ubin-angka { flex: 1 0 auto; border-right: 1px solid var(--line3); white-space: nowrap; }
+  .hp-stats .ubin-angka:last-child { border-right: 0; }
   .hp-since { display: flex; align-items: center; gap: 8px; align-self: flex-start; max-width: 100%; box-sizing: border-box; padding: 8px 12px; border-left: 3px solid var(--acc); background: rgba(203, 255, 70, 0.06); font-size: 12px; color: var(--txt); text-decoration: none; }
   .hp-since[hidden] { display: none; }
   .hp-since b { color: var(--acc); }
@@ -428,9 +420,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   @media (max-width: 760px) {
     .hp-hero { padding: 16px 14px; gap: 12px; }
     .hp .kh p { display: none; }
-    .hp-stats a { padding: 8px 14px; }
-    .hp-stats b { font-size: 18px; }
-    .hp-stats span { font-size: 10px; letter-spacing: 0.04em; }
     .hp-chips, .hp-ending .hp-list { margin: 0 -14px; padding: 0 14px; }
     .hp-rows > .kr:nth-child(n + 9) { display: none; }
     .hp-allrow { padding-left: 14px; padding-right: 14px; }

@@ -1,15 +1,16 @@
 ---
 // Bagian atas halaman utama dan halaman daftar (kalender, kode minggu ini, promo, genre). Modelnya sama dengan
 // halaman panduan game (GambarAtas), tapi gambarnya gabungan beberapa game populer: scripts/buat-banner-halaman.mjs.
-// Slot "judul" mengganti isi h1; slot bawaan = baris angka/tombol di bawah penjelasan.
+// angka = kotak-kotak di bawah penjelasan (KotakAngka); slot "judul" mengganti isi h1; slot bawaan = tombol di bawah angkanya.
+import KotakAngka from "./KotakAngka.astro";
 import game from "../data/banner-halaman.json";
-const { lang, judul, ket, chip, ungu = false } = Astro.props;
+const { lang, judul, ket, jenis, angka = [] } = Astro.props;
 const banner = game[Astro.props.banner] ? Astro.props.banner : "roblox"; // genre baru yang belum punya banner
 const id = lang === "id", nama = new Intl.ListFormat(id ? "id-ID" : "en-GB").format(game[banner]);
 const src = `/assets/banner/${banner}`;
 ---
 
-<section class:list={["kh", { ungu }]}>
+<section class="kh">
   <figure class="kh-gbr">
     <img src={`${src}-800.webp`} srcset={`${src}-800.webp 800w, ${src}.webp 1600w`} sizes="(max-width: 760px) 100vw, 900px" width="1600" height="640" fetchpriority="high" alt={id ? `Potongan gambar resmi dari ${nama}` : `Collage of official artwork from ${nama}`} />
     <figcaption>{id ? "Gambar resmi dari developer tiap game" : "Official artwork from each game's developer"}</figcaption>
@@ -17,26 +18,26 @@ const src = `/assets/banner/${banner}`;
   <div class="kh-isi">
     <h1><slot name="judul">{judul}</slot></h1>
     <p>{ket}</p>
-    <div class="kh-meta">{chip && <span class="kh-chip">{chip}</span>}<slot /></div>
+    {angka.length > 0 && <KotakAngka jenis={jenis} isi={angka} />}
+    {Astro.slots.has("default") && <div class="kh-meta"><slot /></div>}
   </div>
 </section>
 
 <style is:global>
-  .kh { position: relative; isolation: isolate; overflow: hidden; max-width: 1440px; min-height: 290px; margin: 0 auto; box-sizing: border-box; display: flex; align-items: flex-end; padding: 28px 20px 20px; border-bottom: 1px solid var(--line); --kh: var(--acc); }
-  .kh.ungu { --kh: var(--rbx); }
+  .kh { position: relative; isolation: isolate; overflow: hidden; max-width: 1440px; min-height: 290px; margin: 0 auto; box-sizing: border-box; display: flex; align-items: flex-end; padding: 28px 20px 20px; border-bottom: 1px solid var(--line); }
   .kh-gbr { position: absolute; z-index: -1; top: 0; right: 0; bottom: 0; width: min(64%, 900px); margin: 0; }
   .kh-gbr img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent 6%, rgba(0, 0, 0, 0.22) 24%, #000 52%); mask-image: linear-gradient(90deg, transparent 6%, rgba(0, 0, 0, 0.22) 24%, #000 52%); }
   .kh-gbr::after { content: ""; position: absolute; inset: 55% 0 -1px; background: linear-gradient(transparent, var(--bg)); }
   .kh-gbr figcaption { position: absolute; z-index: 1; right: 10px; bottom: 5px; font-family: var(--mono); font-size: 9.5px; line-height: 1.3; color: var(--muted); text-shadow: 0 0 4px var(--bg), 0 0 2px var(--bg); }
-  .kh-isi { min-width: 0; max-width: min(620px, 56%); display: flex; flex-direction: column; gap: 10px; }
-  .kh h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
+  .kh-isi { min-width: 0; max-width: min(850px, max(68%, 600px)); display: flex; flex-direction: column; gap: 10px; }
+  .kh h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-shadow: 0 0 10px var(--bg), 0 0 3px var(--bg); }
   .kh h1 span { color: var(--acc); }
-  .kh p { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: #b7c1cd; text-shadow: 0 0 6px var(--bg), 0 0 2px var(--bg); }
+  .kh p { max-width: 620px; margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: #b7c1cd; text-shadow: 0 0 6px var(--bg), 0 0 2px var(--bg); }
   .kh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
-  .kh-meta:empty { display: none; }
-  .kh-meta b { margin-right: 5px; font-family: "Space Grotesk", sans-serif; font-size: 20px; color: var(--kh); }
-  .kh-chip { padding: 2px 8px; border: 1px solid var(--kh); font-size: 11px; font-weight: 700; color: var(--kh); background: var(--bg); }
-  .kh-rbx { font-weight: 700; color: var(--rbx); text-decoration: none; }
+  .kh .kotak-angka { margin-top: 6px; }
+  @media (max-width: 1000px) {
+    .kh p { max-width: 56vw; }
+  }
   @media (max-width: 760px) {
     .kh { display: block; min-height: 0; padding: min(36vw, 240px) 14px 26px; }
     /* Gambar di atas judul; keterangannya di pojok kanan bawah header, bukan di atas gambar. */
@@ -44,6 +45,6 @@ const src = `/assets/banner/${banner}`;
     .kh-gbr img { position: absolute; z-index: -1; top: 0; left: 0; height: min(44vw, 300px); -webkit-mask-image: none; mask-image: none; }
     .kh-gbr::after { z-index: -1; inset: min(24vw, 165px) 0 auto; height: calc(min(20vw, 135px) + 1px); }
     .kh-isi { max-width: none; }
-    .kh p { font-size: 14.5px; }
+    .kh p { max-width: none; font-size: 14.5px; }
   }
 </style>

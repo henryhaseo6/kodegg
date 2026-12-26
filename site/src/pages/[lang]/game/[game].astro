@@ -24,6 +24,7 @@ import EventModal from "../../../components/EventModal.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
+import KotakAngka from "../../../components/KotakAngka.astro";
 import GambarAtas from "../../../components/GambarAtas.astro";
 import { gambarKode } from "../../../lib/banner-event.mjs";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
@@ -225,16 +226,16 @@ const sampul = gambarKode(gid);
       {gameMeta.cover && <img class="gp-cover" class:list={{ "gp-mute": pensiun }} src={gameMeta.cover} alt={gameMeta.name} width="60" height="60" onerror="this.style.display='none'" />}
       <div class="gp-ttl">
         <h1>{id ? `Kode Redeem ${gameMeta.name}` : `${gameMeta.name} Redeem Codes`}</h1>
-        <span class="gp-sub">
-          {pensiun
-            ? <span class="gp-warn">{id ? `tidak lagi dipantau${pensiunSejak ? ` sejak ${pensiunSejak}` : ""}` : `no longer tracked${pensiunSejak ? ` since ${pensiunSejak}` : ""}`}</span>
-            : <span><b>{gameCodes.length}</b> {id ? "kode aktif" : "active codes"}</span>}
-          {gameEvents.length > 0 && <span> · {gameEvents.length} {id ? "event & banner" : "events & banners"}</span>}
-          {gameMeta.genreLabels?.length ? <span> · {gameMeta.genreLabels.join(" · ")}</span> : null}
-          {gameMeta.rating ? (
-            <span title={gameMeta.ratingCount ? (id ? `Rating App Store dari ${new Intl.NumberFormat("id-ID").format(gameMeta.ratingCount)} penilaian` : `App Store rating from ${new Intl.NumberFormat("en-GB").format(gameMeta.ratingCount)} ratings`) : undefined}> · ★ {gameMeta.rating} App Store</span>
-          ) : null}
-        </span>
+        <KotakAngka jenis="mobile" isi={[
+          pensiun
+            ? pensiunSejak
+              ? { n: pensiunSejak, label: id ? "tak dipantau sejak" : "not tracked since", ikon: "waktu", nada: "kuning", teks: true }
+              : { n: id ? "Tak dipantau lagi" : "No longer tracked", label: "status", ikon: "waktu", nada: "kuning", teks: true }
+            : { n: gameCodes.length, label: id ? "kode aktif" : gameCodes.length === 1 ? "active code" : "active codes", ikon: "kode" },
+          gameEvents.length > 0 && { n: gameEvents.length, label: id ? "event & banner" : "events & banners", ikon: "event" },
+          gameMeta.rating && { n: gameMeta.rating, label: "App Store", ikon: "bintang", ket: gameMeta.ratingCount ? (id ? `Rating App Store dari ${new Intl.NumberFormat("id-ID").format(gameMeta.ratingCount)} penilaian` : `App Store rating from ${new Intl.NumberFormat("en-GB").format(gameMeta.ratingCount)} ratings`) : undefined },
+          gameMeta.genreLabels?.length > 0 && { daftar: gameMeta.genreLabels.map((label) => ({ label })), label: "genre", ikon: "genre" },
+        ]} />
       </div>
       <div class="gp-acts">
         <button class="kg-btn gp-fav" data-fav={gid} type="button" aria-pressed="false" aria-label={id ? "Simpan ke favorit" : "Save to favorites"}>

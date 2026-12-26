@@ -7,13 +7,15 @@ import Breadcrumb from "./Breadcrumb.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import { t } from "../lib/i18n.mjs";
-import { langPaths } from "../lib/routes.mjs";
+import { langPaths, robloxHome } from "../lib/routes.mjs";
 import { GENRE_LABEL } from "../lib/catalog.mjs";
 import { loadCodes } from "../lib/codes.mjs";
+import { loadRobloxCatalog } from "../lib/roblox.mjs";
 import { JANGKAR_POPULER } from "../lib/populer.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
+const nRoblox = (await loadRobloxCatalog()).filter((g) => !g.hilang).length;
 const PAGE = 30; // baris tabel per halaman
 const id = lang === "id";
 const activeBy = {};
@@ -31,10 +33,10 @@ const sorts = [
 <Header lang={lang} active="discover" paths={langPaths("discover")} />
 <Breadcrumb lang={lang} items={[{ label: tr("nav.discover") }]} />
 <main id="main" class="jl">
-  <KepalaHalaman lang={lang} banner="jelajah" judul={tr("cat.title")} ket={tr("cat.desc")}>
-    <span><b>{data.games.length}</b>{id ? "game mobile" : "mobile games"}</span>
-    <a href={`/${lang}/roblox/`} class="kh-rbx">{id ? "Semua game Roblox" : "All Roblox games"} →</a>
-  </KepalaHalaman>
+  <KepalaHalaman lang={lang} banner="jelajah" judul={tr("cat.title")} ket={tr("cat.desc")} angka={[
+    { n: fmtNum(data.games.length), label: id ? "game mobile" : "mobile games", ikon: "mobile" },
+    { n: fmtNum(nRoblox), label: id ? "game Roblox" : "Roblox games", ikon: "game", nada: "ungu", href: robloxHome(lang) },
+  ]} />
   {data.populer?.length > 0 && (
     <section class="jl-pop" id={JANGKAR_POPULER} aria-labelledby="jl-pop-j">
       <h2 id="jl-pop-j">{id ? "Paling banyak dibuka minggu ini" : "Most opened this week"}</h2>

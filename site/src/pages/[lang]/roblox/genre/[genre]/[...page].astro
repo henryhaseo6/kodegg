@@ -113,17 +113,17 @@ function fmtPlayers(n) {
     <KepalaHalaman
       lang={lang}
       banner={`genre-${slug}`}
-      ungu
-      chip={label.toUpperCase()}
+      jenis="roblox"
       judul={id ? `Kode Roblox ${label}` : `Roblox ${label} codes`}
       ket={id
         ? `Kode aktif ${my} untuk ${hub.games.length} game Roblox bergenre ${label}, diurutkan dari yang paling banyak dimainkan sekarang. Klik game untuk lihat semua kodenya dan cara redeem.`
         : `Active ${my} codes for ${hub.games.length} Roblox ${label} games, sorted by how many people are playing right now. Click a game for all its codes and how to redeem them.`}
-    >
-      {[[hub.games.length, id ? "game" : "games"], [totalKode, id ? "kode aktif" : "active codes"], [`${pageNo}/${total}`, id ? "halaman" : "page"]].map(([n, lb]) => (
-        <span><b>{typeof n === "number" ? nf.format(n) : n}</b>{lb}</span>
-      ))}
-    </KepalaHalaman>
+      angka={[
+        { n: nf.format(hub.games.length), label: id ? "game" : "games", ikon: "game" },
+        { n: nf.format(totalKode), label: id ? "kode aktif" : "active codes", ikon: "kode" },
+        total > 1 && { n: `${pageNo}/${total}`, label: id ? "halaman" : "page", ikon: "halaman" },
+      ]}
+    />
     <RobloxNav lang={lang} genre />
 
     <div class="rb-body">

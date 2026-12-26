@@ -7,6 +7,7 @@ import Header from "./Header.astro";
 import Footer from "./Footer.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import AdSlot from "./AdSlot.astro";
+import KotakAngka from "./KotakAngka.astro";
 import GambarAtas from "./GambarAtas.astro";
 import GameTutup from "./GameTutup.astro";
 import IsiBaris from "./IsiBaris.astro";
@@ -62,7 +63,7 @@ const jsonLd = [
       {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
       <div class="gp-ttl">
         <h1>{h1}</h1>
-        <span class="gp-sub"><span class="gp-tag">{game.tag}</span>{" "}{id ? "diperbarui " : "updated "}<time datetime={ubah}>{tgl(ubah, "short")}</time></span>
+        <KotakAngka jenis={game.roblox ? "roblox" : "mobile"} isi={[{ n: tgl(ubah, "short"), waktu: ubah, label: id ? "diperbarui" : "updated", ikon: "waktu", teks: true }]} />
       </div>
     </section>
     <TabGame lang={lang} dasar={game.dasar} aktif="panduan" kode={game.jumlahKode ?? kode.length} update={riwayat.length} sub={subGame(game.id)} />

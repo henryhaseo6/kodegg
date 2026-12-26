@@ -100,16 +100,16 @@ const SectionHead = "font-family:'Space Grotesk',sans-serif; font-weight:700; fo
     <KepalaHalaman
       lang={lang}
       banner="promo"
-      ungu
-      chip="ROBLOX"
+      jenis="roblox"
       judul={id ? "Kode Promo Roblox" : "Roblox Promo Codes"}
       ket={id
         ? "Kode PLATFORM Roblox untuk item avatar gratis — ditukar di roblox.com/promocodes (bukan di dalam game). Diverifikasi dari RoCodes & Roblox Den."
         : "Roblox PLATFORM codes for free avatar items — redeemed at roblox.com/promocodes (not inside a game). Verified from RoCodes & Roblox Den."}
-    >
-      <span><b>{promo.active.length}</b>{id ? "aktif" : "active"}</span>
-      <span><b>{promo.archive.length}</b>{id ? "arsip" : "archived"}</span>
-    </KepalaHalaman>
+      angka={[
+        { n: promo.active.length, label: id ? "kode aktif" : promo.active.length === 1 ? "active code" : "active codes", ikon: "kode" },
+        { n: promo.archive.length, label: id ? "kode diarsip" : "archived codes", ikon: "arsip" },
+      ]}
+    />
     <RobloxNav lang={lang} active="promo" />
     <div class="rb-body">
       <div class="rb-main">
