@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:12:45.866Z",
+ "updatedAt": "2026-12-26T12:33:59.932Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,22 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586353564350152745",
+   "game": "restaurant-tycoon-3",
+   "waktu": "2026-12-26T12:00:05.494Z",
+   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1586352904707768381",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Update berikutnya 26 Desember, 23.00 WIB — Isinya masih dirahasiakan. Kali ini jatuh di hari Sabtu, bukan Jumat seperti biasanya.",
+     "jenis": "berubah",
+     "kutipan": "ULTRAW DJ UPDATE! Live 26 December 2026 16:00 UTC",
+     "alasan": "Catatan bilang isi update 26 Desember masih dirahasiakan, tapi sekarang sudah diumumkan: ada Ultraw DJ dan band show."
     }
    ]
   }
@@ -642,6 +658,8 @@
   "1586330138264469607": "45d2bdc5370d",
   "1586331345406398486": "1e559608364c",
   "1586344580775813225": "fbb428cf8e6d",
-  "1586338951382310924": "40face6ab3f5"
+  "1586338951382310924": "40face6ab3f5",
+  "1586357546480967821": "716ef674ba30",
+  "1586353564350152745": "15422906e5c3"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:01:24.070Z",
+ "updatedAt": "2026-12-26T12:22:08.914Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,59 +32,16 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586338951382310924",
+  "1584114733475438642": "1586353639713415179",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586344580775813225",
-  "1584951581517021235": "1586205165084483618",
+  "1584636479571886150": "1586354553404526645",
+  "1584951581517021235": "1586357546480967821",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584476299785670760",
-   "waktu": "2026-12-21T07:37:56.744Z",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584474994220732477",
-   "channelAsal": "Whiteout Survival #📱social_media_feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1165809559396508&set=a.244977714813035&type=3 Ice crystals sparkle and snowflakes swirl as the state gets ready for Wintertide Celebration! Come t Ice crystals sparkle and snowflakes swirl as the state",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1584476670616666145",
-   "waktu": "2026-12-21T07:44:36.428000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Triple Fox Games #📢announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584476713226870850",
-   "waktu": "2026-12-21T07:44:46.587000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Triple Fox Games #📢sub-announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584479191234117717",
-   "waktu": "2026-12-21T07:54:37.390000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Grow Wings! #📢︱announcements",
-   "kandidat": []
-  },
   {
    "id": "1584479216458670193",
    "waktu": "2026-12-21T07:54:43.404000+00:00",
@@ -15493,39 +15450,12 @@
    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586316435683156021",
    "channelAsal": "Mobile Legends: Bang Bang #official-news",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The higher your farm level, the more you can do! 🌾✨ The limited-time Friend Fest mini-game [Farm Pals] ends on 01/17! Level up to unlock more crop types. Plant Gold Crops to boost your income! Your crops can randomly turn into Hero-Mutated Crops worth twice as much! Collect crop",
    "ai": true,
-   "gambarSejak": "2026-12-26T09:42:40.760Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "endsAt": "2027-01-17T23:59:59.000Z",
-    "waktu": "2026-12-26T10:10:22.701Z",
-    "gambar": 1,
-    "jejak": [
-     "MMONDE",
-     "BÁNG",
-     "FRIEND",
-     "FEST",
-     "X AVATAR",
-     "THE LAST AIRBENDER.",
-     "BUILD YOUR GALLERY",
-     "GET FRIEND COINS",
-     "REDEEM FOR",
-     "FREE",
-     "AVATAR",
-     "Zilong \"Aang\"",
-     "COLLAB SKIN",
-     "FARMPALSU",
-     "Until 01/17",
-     "©2026 Viacom International Inc. All Rights Reserved. Nickelodeon, Nickelodeon Avatar: The Last Airbender and all related titles,",
-     "logos and characters are trademarks of Viacom International Inc. © Moonton. All rights reserved."
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1586317128158543973",
@@ -15858,6 +15788,71 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136763955116679297> [Invitation... ACCEPTED] Fresh air, clear skies. Fancy a drive later? #NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0"
+  },
+  {
+   "id": "1586353564350152745",
+   "waktu": "2026-12-26T12:00:05.494Z",
+   "game": "restaurant-tycoon-3",
+   "platform": "roblox",
+   "server": "Ultraw Games",
+   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1586352904707768381",
+   "channelAsal": "Ultraw Games #updates",
+   "kode": [
+    {
+     "code": "ultrawdj",
+     "reward": "10 free Diamonds",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone <@&1577477224133828740> Restaurant Tycoon 3 Update Release Notes - v0.8.41 **🎧 ULTRAW DJ UPDATE! Live <t:1798300800:R> ** - Book the Ultraw DJ for your stage from the Music menu for $17,500! - 4 brand new tracks: Wavetable, Galaxy, Stardust and Astro - The DJ dances be",
+   "ai": true
+  },
+  {
+   "id": "1586353639713415179",
+   "waktu": "2026-12-26T12:02:37.994Z",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1586353544339136594",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273526116333444&set=a.122128992728333444&type=3 ! ✨ The Town got a Christmas glow-up! 💫 💬What do you think of the Wish Echo Town Skin? Got a favori Kingshot just posted a photo on Facebook! Post",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1586354553404526645",
+   "waktu": "2026-12-26T12:06:38.574000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586316435683156021",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584636479571886150",
+   "kandidat": [],
+   "cuplikan": "The higher your farm level, the more you can do! 🌾✨ The limited-time Friend Fest mini-game [Farm Pals] ends on 01/17! Level up to unlock more crop types. Plant Gold Crops to boost your income! Your crops can randomly turn into Hero-Mutated Crops worth twice as much! Collect crop",
+   "ai": true,
+   "gambarSejak": "2026-12-26T12:22:08.886Z"
+  },
+  {
+   "id": "1586357546480967821",
+   "waktu": "2026-12-26T12:18:32.179000+00:00",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1586353544339136594",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273526116333444&set=a.122128992728333444&type=3 ! ✨ The Town got a Christmas glow-up! 💫 💬What do you think of the Wish Echo Town Skin? Got a favori Kingshot just posted a photo on Facebook! Post"
   }
  ]
 }

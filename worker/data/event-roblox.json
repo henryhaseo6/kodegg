@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:12:45.865Z",
+ "updatedAt": "2026-12-26T12:33:59.932Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -2314,14 +2314,6 @@
     "akhir": "2027-01-03T17:00:00.000Z"
    }
   ],
-  "racket-rivals": [
-   {
-    "id": "5129004378553975551",
-    "judul": "NEW YEAR PACK",
-    "mulai": "2026-12-26T12:30:55.577Z",
-    "akhir": "2027-01-09T12:30:55.577Z"
-   }
-  ],
   "ragdoll-craft-sandbox": [
    {
     "id": "6317705502920933971",
@@ -3126,6 +3118,1512 @@
     "judul": "NEW YEAR'S UPDATE!",
     "mulai": "2027-01-01T20:00:09.410Z",
     "akhir": "2027-01-08T20:00:09.410Z"
+   }
+  ]
+ },
+ "jalan": {
+  "1-anime-speed": [
+   {
+    "id": "6828494668341314167",
+    "judul": "QUESTS & REWARDS",
+    "mulai": "2026-12-23T16:00:22.867Z",
+    "akhir": "2026-12-28T17:00:22.867Z"
+   }
+  ],
+  "1-assassin-leveling": [
+   {
+    "id": "8754272755880428302",
+    "judul": "Christmas UPD + World 10",
+    "mulai": "2026-12-20T20:00:41.521Z",
+    "akhir": "2026-12-31T22:00:41.521Z"
+   }
+  ],
+  "1-huss-training": [
+   {
+    "id": "2146061492408156809",
+    "judul": "UPDATE 4",
+    "mulai": "2026-12-20T16:00:25.794Z",
+    "akhir": "2027-02-13T14:00:25.794Z"
+   }
+  ],
+  "1-power-per-click": [
+   {
+    "id": "7187911418373603890",
+    "judul": "WORLD 16 ADMIN ABUSE",
+    "mulai": "2026-12-12T15:00:08.570Z",
+    "akhir": "2026-12-26T16:00:08.570Z"
+   },
+   {
+    "id": "6182735468986237561",
+    "judul": "CHRISTMAS ADMIN ABUSE",
+    "mulai": "2026-12-19T15:00:35.861Z",
+    "akhir": "2027-01-02T16:00:35.861Z"
+   },
+   {
+    "id": "4311314710145401501",
+    "judul": "ADMIN ABUSE + WORLD 18!!",
+    "mulai": "2026-12-25T17:00:10.124Z",
+    "akhir": "2027-01-09T16:00:10.124Z"
+   }
+  ],
+  "1-spider-arm": [
+   {
+    "id": "47161703231783509",
+    "judul": "North Pole Delivery",
+    "mulai": "2026-12-19T14:00:35.249Z",
+    "akhir": "2027-01-03T14:00:35.249Z"
+   }
+  ],
+  "100-days-at-sea": [
+   {
+    "id": "1706898082414854778",
+    "judul": "XMAS UPDATE",
+    "mulai": "2026-12-18T20:00:41.685Z",
+    "akhir": "2027-01-04T20:00:41.685Z"
+   }
+  ],
+  "100-miles-down-the-river": [
+   {
+    "id": "343433674980721265",
+    "judul": "NEXT UPDATE",
+    "mulai": "2026-12-19T16:00:25.685Z",
+    "akhir": "2026-12-26T16:00:25.685Z"
+   }
+  ],
+  "a-dusty-trip": [
+   {
+    "id": "6800889687316759091",
+    "judul": "CHRISTMAS",
+    "mulai": "2026-12-19T22:30:06.802Z",
+    "akhir": "2026-12-27T05:45:06.802Z"
+   }
+  ],
+  "ability-craft": [
+   {
+    "id": "2107077497842696764",
+    "judul": "ADMIN ABUSE + UPDATE",
+    "mulai": "2026-12-19T19:00:00.000Z",
+    "akhir": "2026-12-26T18:00:00.000Z"
+   }
+  ],
+  "adoptme": [
+   {
+    "id": "3103746525229089417",
+    "judul": "ADOPT ME NEW UPDATE!",
+    "mulai": "2026-12-24T16:05:22.818Z",
+    "akhir": "2027-01-01T15:45:22.818Z"
+   }
+  ],
+  "airdrop-arena": [
+   {
+    "id": "5375370983528071950",
+    "judul": "Christmas Airdrop Rush",
+    "mulai": "2026-12-19T03:00:52.797Z",
+    "akhir": "2027-01-15T03:00:52.797Z"
+   }
+  ],
+  "animal-ragdoll": [
+   {
+    "id": "1755845248713622185",
+    "judul": "Christmas Event [NOW!!]",
+    "mulai": "2026-12-25T18:00:08.455Z",
+    "akhir": "2027-01-02T20:00:08.455Z"
+   }
+  ],
+  "anime-champions-x": [
+   {
+    "id": "4325502478249493140",
+    "judul": "Champion Tokens",
+    "mulai": "2026-12-24T15:00:00.000Z",
+    "akhir": "2026-12-27T23:59:00.000Z"
+   }
+  ],
+  "anime-dimensions": [
+   {
+    "id": "8842621343492080273",
+    "judul": "CHRISTMAS PART 3",
+    "mulai": "2026-12-24T08:00:33.315Z",
+    "akhir": "2027-01-04T08:00:33.315Z"
+   },
+   {
+    "id": "4417685793219412619",
+    "judul": "CHRISTMAS UPDATE PART 2",
+    "mulai": "2026-12-17T21:00:40.793Z",
+    "akhir": "2027-01-19T08:00:40.793Z"
+   }
+  ],
+  "animon": [
+   {
+    "id": "755695663095874123",
+    "judul": "Christmas + Marineford",
+    "mulai": "2026-12-25T16:00:43.703Z",
+    "akhir": "2026-12-31T17:00:43.703Z"
+   }
+  ],
+  "anomaly-cafe": [
+   {
+    "id": "8190828094435754649",
+    "judul": "HOLIDAY SALE",
+    "mulai": "2026-12-19T14:30:49.504Z",
+    "akhir": "2026-12-26T14:30:49.504Z"
+   },
+   {
+    "id": "4247404920323572363",
+    "judul": "GIFTING SEASON",
+    "mulai": "2026-12-25T14:30:51.694Z",
+    "akhir": "2027-01-02T14:30:51.694Z"
+   }
+  ],
+  "arise-crossover": [
+   {
+    "id": "3965874490417742475",
+    "judul": "Christmas: Krampus Night",
+    "mulai": "2026-12-19T15:00:00.000Z",
+    "akhir": "2026-12-26T14:00:00.000Z"
+   }
+  ],
+  "arrow-a-dragon": [
+   {
+    "id": "9182125698584806036",
+    "judul": "RIFT EVENT: New Dragons",
+    "mulai": "2026-12-23T19:27:59.690Z",
+    "akhir": "2026-12-31T19:00:59.690Z"
+   }
+  ],
+  "ascendia-online": [
+   {
+    "id": "7194628697496879700",
+    "judul": "XMAS EVENT",
+    "mulai": "2026-12-25T19:00:24.326Z",
+    "akhir": "2026-12-26T16:00:24.326Z"
+   }
+  ],
+  "attack-on-titan-revolution": [
+   {
+    "id": "5668349216580305528",
+    "judul": "Winter Event",
+    "mulai": "2026-12-20T17:00:41.504Z",
+    "akhir": "2027-01-03T17:00:41.504Z"
+   }
+  ],
+  "baddies": [
+   {
+    "id": "5691127480608490256",
+    "judul": "CHRISTMAS ADMIN ABUSE",
+    "mulai": "2026-12-25T18:00:16.335Z",
+    "akhir": "2026-12-26T22:00:16.335Z"
+   }
+  ],
+  "baddies-brawl": [
+   {
+    "id": "6368048161153483352",
+    "judul": "CHRISTMAS EVENT",
+    "mulai": "2026-12-18T19:00:50.444Z",
+    "akhir": "2027-01-08T13:00:50.444Z"
+   }
+  ],
+  "basketballzero": [
+   {
+    "id": "3322368440167170641",
+    "judul": "NEW SANTA STYLE + MORE",
+    "mulai": "2026-12-24T17:30:31.772Z",
+    "akhir": "2026-12-29T07:00:31.772Z"
+   },
+   {
+    "id": "1956376065532363412",
+    "judul": "NEW GRINCH STYLE + MORE",
+    "mulai": "2026-12-25T17:30:35.505Z",
+    "akhir": "2026-12-31T23:58:35.505Z"
+   }
+  ],
+  "become-a-billionaire": [
+   {
+    "id": "4839816320358941454",
+    "judul": "Christmas Event + AA",
+    "mulai": "2026-12-19T15:00:56.400Z",
+    "akhir": "2026-12-26T15:00:56.400Z"
+   }
+  ],
+  "berry-avenue": [
+   {
+    "id": "8140392230211945011",
+    "judul": "Christmas 2026",
+    "mulai": "2026-12-06T18:00:03.286Z",
+    "akhir": "2027-01-03T18:00:03.286Z"
+   }
+  ],
+  "blade-odyssey": [
+   {
+    "id": "4435426599376126530",
+    "judul": "ELBAF UPDATE",
+    "mulai": "2026-12-23T16:02:08.691Z",
+    "akhir": "2026-12-27T17:02:08.691Z"
+   },
+   {
+    "id": "4692274249180774996",
+    "judul": "NEW BATTLEPASS",
+    "mulai": "2026-12-24T22:06:14.199Z",
+    "akhir": "2026-12-27T23:06:14.199Z"
+   }
+  ],
+  "blind-but-dangerous": [
+   {
+    "id": "4524210022277841477",
+    "judul": "XMAS Update",
+    "mulai": "2026-12-25T15:00:33.292Z",
+    "akhir": "2026-12-31T15:00:33.292Z"
+   }
+  ],
+  "blockspin": [
+   {
+    "id": "6611063991842243343",
+    "judul": "CHRISTMAS DAY UPDATE",
+    "mulai": "2026-12-25T00:30:12.314Z",
+    "akhir": "2027-01-01T09:00:12.314Z"
+   }
+  ],
+  "bloxfruits": [
+   {
+    "id": "6317664776765964908",
+    "judul": "Free Fruit Every Hour",
+    "mulai": "2026-12-25T05:00:33.247Z",
+    "akhir": "2026-12-27T03:00:33.247Z"
+   },
+   {
+    "id": "5718913046485795411",
+    "judul": "Venom Fruit Rework",
+    "mulai": "2026-12-24T14:00:47.299Z",
+    "akhir": "2027-01-04T05:00:47.299Z"
+   }
+  ],
+  "bloxng": [
+   {
+    "id": "1559499607310991971",
+    "judul": "Update 6",
+    "mulai": "2026-12-19T18:00:33.754Z",
+    "akhir": "2026-12-26T18:00:33.754Z"
+   }
+  ],
+  "bloxstrike": [
+   {
+    "id": "405945842262999696",
+    "judul": "Christmas Update!",
+    "mulai": "2026-12-19T22:00:45.879Z",
+    "akhir": "2026-12-31T20:00:45.879Z"
+   }
+  ],
+  "bluelock": [
+   {
+    "id": "8695411316319453831",
+    "judul": "Santa Black Market!",
+    "mulai": "2026-12-25T18:00:20.794Z",
+    "akhir": "2026-12-26T17:55:20.794Z"
+   }
+  ],
+  "build-a-ball": [
+   {
+    "id": "2989897231745811104",
+    "judul": "CHRISTMAS PRESENTS AND",
+    "mulai": "2026-12-22T08:00:29.381Z",
+    "akhir": "2027-01-02T00:00:29.381Z"
+   }
+  ],
+  "build-a-plane": [
+   {
+    "id": "4467350538647896674",
+    "judul": "CHRISTMAS UPDATE!!",
+    "mulai": "2026-12-25T03:40:01.753Z",
+    "akhir": "2027-01-01T19:30:01.753Z"
+   }
+  ],
+  "build-a-striker": [
+   {
+    "id": "3873853433255690876",
+    "judul": "NEW GAMEMODE + MORE / AA",
+    "mulai": "2026-12-19T14:00:57.065Z",
+    "akhir": "2026-12-26T13:55:57.065Z"
+   }
+  ],
+  "build-a-tower-defense": [
+   {
+    "id": "1769302912273613363",
+    "judul": "Christmas",
+    "mulai": "2026-11-28T18:00:24.974Z",
+    "akhir": "2027-01-10T11:00:24.974Z"
+   }
+  ],
+  "build-an-ai": [
+   {
+    "id": "5413664042912973473",
+    "judul": "UPD + Santa's Workshop",
+    "mulai": "2026-12-24T22:33:59.057Z",
+    "akhir": "2027-01-08T00:00:59.057Z"
+   }
+  ],
+  "build-your-waterpark": [
+   {
+    "id": "2664347439022080782",
+    "judul": "Winter Event",
+    "mulai": "2026-12-18T16:00:40.806Z",
+    "akhir": "2027-01-03T16:00:40.806Z"
+   }
+  ],
+  "capybaras-vs-plants": [
+   {
+    "id": "6450283968605586104",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-13T15:00:57.345Z",
+    "akhir": "2027-01-02T15:00:57.345Z"
+   }
+  ],
+  "car-dealership-tycoon": [
+   {
+    "id": "5560888447371182667",
+    "judul": "CHRISTMAS PT.3",
+    "mulai": "2026-12-23T14:00:56.930Z",
+    "akhir": "2027-01-09T14:00:56.930Z"
+   }
+  ],
+  "chop-a-tree-and-grow-an-egg": [
+   {
+    "id": "3022711051530666597",
+    "judul": "CHRISTMAS UPDATE",
+    "mulai": "2026-12-25T13:00:44.763Z",
+    "akhir": "2026-12-29T15:00:44.763Z"
+   }
+  ],
+  "climb-keyboard-dumpling-tower": [
+   {
+    "id": "8183247630955053719",
+    "judul": "Cat Paw Hunt",
+    "mulai": "2026-11-11T22:18:05.168Z",
+    "akhir": "2026-12-31T10:59:05.168Z"
+   }
+  ],
+  "combat-arena": [
+   {
+    "id": "2917150275693314646",
+    "judul": "Update 12.0",
+    "mulai": "2026-12-26T00:30:39.720Z",
+    "akhir": "2027-01-04T18:00:39.720Z"
+   }
+  ],
+  "cook-and-sell": [
+   {
+    "id": "786050233193857644",
+    "judul": "Holiday + New Recipes!",
+    "mulai": "2026-12-22T22:00:42.581Z",
+    "akhir": "2027-01-05T18:00:42.581Z"
+   }
+  ],
+  "cookie-playground": [
+   {
+    "id": "8487302905259491980",
+    "judul": "Cookie Shop!",
+    "mulai": "2026-12-15T20:00:21.973Z",
+    "akhir": "2026-12-31T20:00:21.973Z"
+   },
+   {
+    "id": "6684419459767206516",
+    "judul": "Christmas Countdown",
+    "mulai": "2026-12-19T17:00:03.290Z",
+    "akhir": "2027-01-02T17:00:03.290Z"
+   }
+  ],
+  "creatures-of-sonaria": [
+   {
+    "id": "7927753451146838634",
+    "judul": "WINTER EVENT WEEK 3",
+    "mulai": "2026-12-24T21:15:25.000Z",
+    "akhir": "2026-12-28T21:30:25.000Z"
+   }
+  ],
+  "criminal-simulator": [
+   {
+    "id": "6344492273012703830",
+    "judul": "Christmas Map",
+    "mulai": "2026-12-19T23:00:29.020Z",
+    "akhir": "2026-12-31T08:00:29.020Z"
+   }
+  ],
+  "dandy-s-world": [
+   {
+    "id": "6346124169257812582",
+    "judul": "New Weekly Quests!",
+    "mulai": "2026-12-23T20:00:15.497Z",
+    "akhir": "2027-01-01T20:00:15.497Z"
+   },
+   {
+    "id": "629883480181965428",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-11T20:00:28.260Z",
+    "akhir": "2027-01-15T20:00:28.260Z"
+   }
+  ],
+  "deagle-arena": [
+   {
+    "id": "2524870947226387065",
+    "judul": "WINTER UPDATE #3",
+    "mulai": "2026-12-19T14:00:27.907Z",
+    "akhir": "2026-12-26T14:00:27.907Z"
+   }
+  ],
+  "decorate-a-cake": [
+   {
+    "id": "4395372685272679187",
+    "judul": "Christmas Update!",
+    "mulai": "2026-12-13T20:00:00.000Z",
+    "akhir": "2026-12-27T08:00:00.000Z"
+   },
+   {
+    "id": "979208251690320473",
+    "judul": "LIMITED Christmas Party",
+    "mulai": "2026-12-24T20:00:49.113Z",
+    "akhir": "2026-12-27T20:00:49.113Z"
+   }
+  ],
+  "deep-clean-asmr": [
+   {
+    "id": "45277366475424363",
+    "judul": "HUGE CHRISTMAS UPDATE",
+    "mulai": "2026-12-13T21:05:13.142Z",
+    "akhir": "2026-12-26T17:00:13.142Z"
+   }
+  ],
+  "destroy-planets-for-powers": [
+   {
+    "id": "6911111420618867348",
+    "judul": "CHRISTMAS UPD + AA",
+    "mulai": "2026-12-25T16:00:33.044Z",
+    "akhir": "2026-12-28T14:00:33.044Z"
+   }
+  ],
+  "dont-trust-your-friends": [
+   {
+    "id": "7295141464019960441",
+    "judul": "UPDATE 4",
+    "mulai": "2026-12-21T20:00:40.627Z",
+    "akhir": "2026-12-26T20:00:40.627Z"
+   }
+  ],
+  "doomsday-defense": [
+   {
+    "id": "1503480519929758345",
+    "judul": "Christmas Event!",
+    "mulai": "2026-12-23T17:00:30.269Z",
+    "akhir": "2026-12-30T17:00:30.269Z"
+   }
+  ],
+  "dragon-adventures": [
+   {
+    "id": "5803290887154958979",
+    "judul": "Winter Week 3!",
+    "mulai": "2026-12-25T21:00:38.935Z",
+    "akhir": "2026-12-26T21:00:38.935Z"
+   }
+  ],
+  "dresstoimpress": [
+   {
+    "id": "7400047326986896146",
+    "judul": "Winter Update",
+    "mulai": "2026-12-12T16:15:29.405Z",
+    "akhir": "2026-12-31T16:00:29.405Z"
+   }
+  ],
+  "drill-to-earths-core": [
+   {
+    "id": "269132645980570281",
+    "judul": "Drillmas",
+    "mulai": "2026-12-19T13:00:22.431Z",
+    "akhir": "2027-01-16T13:00:22.431Z"
+   }
+  ],
+  "driving-empire": [
+   {
+    "id": "7599672171323064989",
+    "judul": "WINTERFEST 2026",
+    "mulai": "2026-12-23T18:00:58.637Z",
+    "akhir": "2027-01-01T18:00:58.637Z"
+   }
+  ],
+  "drop-an-egg-to-the-core": [
+   {
+    "id": "1731517681584177730",
+    "judul": "NEW ZONES + XMAS UPDATE",
+    "mulai": "2026-12-20T01:06:10.780Z",
+    "akhir": "2026-12-26T22:59:10.780Z"
+   }
+  ],
+  "dubai-rp": [
+   {
+    "id": "4666850091135533666",
+    "judul": "MEGA UPDATE!",
+    "mulai": "2026-12-19T18:45:15.861Z",
+    "akhir": "2026-12-31T17:00:15.861Z"
+   }
+  ],
+  "dummy-counter-your-friends": [
+   {
+    "id": "6141660786545394292",
+    "judul": "DCYF COMPLETE REWORK",
+    "mulai": "2026-12-19T21:25:33.327Z",
+    "akhir": "2026-12-26T21:30:33.327Z"
+   }
+  ],
+  "eat-1-million-cookies": [
+   {
+    "id": "1237325409656373841",
+    "judul": "SANTA'S COMING",
+    "mulai": "2026-12-25T16:00:23.122Z",
+    "akhir": "2027-01-02T16:55:23.122Z"
+   }
+  ],
+  "escape-huss-valley": [
+   {
+    "id": "2691076433090052674",
+    "judul": "HUSS HUSS HUSS",
+    "mulai": "2026-12-25T15:00:27.015Z",
+    "akhir": "2026-12-27T15:00:27.015Z"
+   }
+  ],
+  "evade": [
+   {
+    "id": "838533241855148631",
+    "judul": "ALL GAMEPASSES RETURN",
+    "mulai": "2026-12-24T23:00:28.733Z",
+    "akhir": "2026-12-31T23:00:28.733Z"
+   },
+   {
+    "id": "4348324777335849617",
+    "judul": "Lovely Set",
+    "mulai": "2026-12-18T23:00:01.191Z",
+    "akhir": "2027-01-01T23:00:01.191Z"
+   },
+   {
+    "id": "8949136970301440595",
+    "judul": "Winter Event",
+    "mulai": "2026-12-18T23:00:22.979Z",
+    "akhir": "2027-01-18T23:00:22.979Z"
+   }
+  ],
+  "find-the-anomaly": [
+   {
+    "id": "5469463685751767676",
+    "judul": "UPDATE 2: CHRISTMAS",
+    "mulai": "2026-12-18T17:30:11.428Z",
+    "akhir": "2027-01-15T15:00:11.428Z"
+   }
+  ],
+  "fisch": [
+   {
+    "id": "3934954371988718352",
+    "judul": "Fischmas",
+    "mulai": "2026-12-12T17:00:36.171Z",
+    "akhir": "2027-01-09T17:00:36.171Z"
+   }
+  ],
+  "gakuran": [
+   {
+    "id": "3302939538336383629",
+    "judul": "Festive Spirits",
+    "mulai": "2026-12-19T21:10:05.365Z",
+    "akhir": "2026-12-26T21:05:05.365Z"
+   }
+  ],
+  "garden-tower-defense": [
+   {
+    "id": "3003774128103752337",
+    "judul": "x2 Candy Canes Event",
+    "mulai": "2026-12-26T12:00:18.799Z",
+    "akhir": "2026-12-26T18:00:18.799Z"
+   },
+   {
+    "id": "4895144272340320857",
+    "judul": "Christmas Gift Hunt",
+    "mulai": "2026-12-25T13:00:09.039Z",
+    "akhir": "2026-12-31T18:00:09.039Z"
+   }
+  ],
+  "ghost-driver": [
+   {
+    "id": "1048771746173420098",
+    "judul": "Holiday Drop 1 of 3",
+    "mulai": "2026-12-24T17:10:05.967Z",
+    "akhir": "2026-12-31T19:00:05.967Z"
+   }
+  ],
+  "greenville": [
+   {
+    "id": "7294560295754793617",
+    "judul": "CHRISTMAS EVENT!",
+    "mulai": "2026-12-25T21:00:24.154Z",
+    "akhir": "2026-12-31T22:00:24.154Z"
+   }
+  ],
+  "grimwilds": [
+   {
+    "id": "3990839791924150850",
+    "judul": "Christmas Update",
+    "mulai": "2026-12-21T23:00:25.878Z",
+    "akhir": "2027-01-04T23:00:25.878Z"
+   }
+  ],
+  "grow-wings": [
+   {
+    "id": "3639271688415347466",
+    "judul": "XMAS FUN!!!",
+    "mulai": "2026-12-19T15:00:57.134Z",
+    "akhir": "2026-12-26T15:00:57.134Z"
+   }
+  ],
+  "growagarden": [
+   {
+    "id": "867546892226134634",
+    "judul": "CHRISTMAS PART 3",
+    "mulai": "2026-12-19T21:30:46.839Z",
+    "akhir": "2026-12-26T21:00:46.839Z"
+   }
+  ],
+  "half-punch": [
+   {
+    "id": "1819115800282399294",
+    "judul": "WINTER UPDATE",
+    "mulai": "2026-12-13T19:00:11.987Z",
+    "akhir": "2027-01-10T19:00:11.987Z"
+   }
+  ],
+  "highway-legends": [
+   {
+    "id": "8779690023103627863",
+    "judul": "BODYKITS + WINTER",
+    "mulai": "2026-12-25T19:00:57.487Z",
+    "akhir": "2026-12-28T19:00:57.487Z"
+   }
+  ],
+  "how-to-train-your-dragon": [
+   {
+    "id": "4530039509280227906",
+    "judul": "Snoggletog Week 2",
+    "mulai": "2026-12-25T12:00:54.389Z",
+    "akhir": "2027-01-01T21:00:54.389Z"
+   },
+   {
+    "id": "6550268345552339608",
+    "judul": "Snoggletog Week 1",
+    "mulai": "2026-12-18T21:00:40.165Z",
+    "akhir": "2027-01-08T21:00:40.165Z"
+   },
+   {
+    "id": "5079607279970550544",
+    "judul": "HTTYD 2 TRAILER",
+    "mulai": "2026-12-10T18:00:49.587Z",
+    "akhir": "2027-01-08T21:00:49.587Z"
+   }
+  ],
+  "hypershot": [
+   {
+    "id": "2151415096597938807",
+    "judul": "INSANE BOSS BATTLE & GIFT",
+    "mulai": "2026-12-25T16:30:57.425Z",
+    "akhir": "2027-01-01T07:00:57.425Z"
+   },
+   {
+    "id": "5614153566372627060",
+    "judul": "Christmas Event!",
+    "mulai": "2026-12-19T01:00:11.928Z",
+    "akhir": "2027-01-05T05:05:11.928Z"
+   }
+  ],
+  "ice-fishing-simulator": [
+   {
+    "id": "2175913220754244163",
+    "judul": "The Christmas Update",
+    "mulai": "2026-12-15T00:15:11.297Z",
+    "akhir": "2026-12-27T12:00:11.297Z"
+   }
+  ],
+  "illegal-soccer": [
+   {
+    "id": "7052070248637399614",
+    "judul": "Giftsplosion!",
+    "mulai": "2026-12-17T18:10:59.558Z",
+    "akhir": "2027-01-01T06:10:59.558Z"
+   },
+   {
+    "id": "8546261311475024434",
+    "judul": "Item Restock!",
+    "mulai": "2026-12-12T15:00:40.834Z",
+    "akhir": "2027-01-02T15:00:40.834Z"
+   }
+  ],
+  "jailbreak": [
+   {
+    "id": "3021728894918197891",
+    "judul": "STARDUST VEHICLE",
+    "mulai": "2026-12-22T16:55:27.334Z",
+    "akhir": "2026-12-28T17:00:27.334Z"
+   },
+   {
+    "id": "3531800201534767727",
+    "judul": "The 2026 Winter Update",
+    "mulai": "2026-12-22T17:00:36.187Z",
+    "akhir": "2027-01-05T18:00:36.187Z"
+   }
+  ],
+  "jujutsu-shenanigans": [
+   {
+    "id": "7213428969358623372",
+    "judul": "UPDATE",
+    "mulai": "2026-12-25T22:00:17.016Z",
+    "akhir": "2027-01-01T22:00:17.016Z"
+   }
+  ],
+  "killstreak": [
+   {
+    "id": "6166302356001653392",
+    "judul": "Christmas Chaos",
+    "mulai": "2026-12-24T15:00:53.025Z",
+    "akhir": "2027-01-04T22:00:53.025Z"
+   },
+   {
+    "id": "5310599984211690051",
+    "judul": "KILLSTREAK x TanqR",
+    "mulai": "2026-12-23T20:00:57.705Z",
+    "akhir": "2027-01-23T20:00:57.705Z"
+   }
+  ],
+  "knife-duels": [
+   {
+    "id": "7201835817002730137",
+    "judul": "SECRET UPDATE",
+    "mulai": "2026-12-24T18:20:54.544Z",
+    "akhir": "2026-12-26T18:20:54.544Z"
+   }
+  ],
+  "knife-vs-gun-duels": [
+   {
+    "id": "7427617608201011811",
+    "judul": "CHRISTMAS UPDATE!",
+    "mulai": "2026-12-11T19:00:18.843Z",
+    "akhir": "2026-12-31T19:00:18.843Z"
+   },
+   {
+    "id": "5407840639859688016",
+    "judul": "NEW RARITY?!",
+    "mulai": "2026-12-24T19:00:54.571Z",
+    "akhir": "2026-12-31T19:00:54.571Z"
+   }
+  ],
+  "last-letter": [
+   {
+    "id": "8016674335393710681",
+    "judul": "Christmas Update",
+    "mulai": "2026-12-19T23:00:07.338Z",
+    "akhir": "2027-01-09T17:00:07.338Z"
+   }
+  ],
+  "last-stop": [
+   {
+    "id": "5546342803096863316",
+    "judul": "Next Update",
+    "mulai": "2026-12-19T15:15:02.038Z",
+    "akhir": "2026-12-26T14:55:02.038Z"
+   },
+   {
+    "id": "5226109636303782516",
+    "judul": "Next BIG Update",
+    "mulai": "2026-12-24T14:10:53.108Z",
+    "akhir": "2027-01-02T14:55:53.108Z"
+   }
+  ],
+  "malam-sama-kembar": [
+   {
+    "id": "4057390952384430865",
+    "judul": "New Ending!",
+    "mulai": "2026-12-20T13:00:32.275Z",
+    "akhir": "2026-12-26T15:45:32.275Z"
+   }
+  ],
+  "malam-sama-opah": [
+   {
+    "id": "4112151600429138483",
+    "judul": "SURVIVAL MODE",
+    "mulai": "2026-12-05T14:30:59.175Z",
+    "akhir": "2026-12-31T15:58:59.175Z"
+   }
+  ],
+  "mechanic-legends-wffi": [
+   {
+    "id": "3729242458717029130",
+    "judul": "CHRISTMAS EVENT",
+    "mulai": "2026-12-20T20:00:14.938Z",
+    "akhir": "2026-12-31T17:00:14.938Z"
+   }
+  ],
+  "meme-defense": [
+   {
+    "id": "4099550831381185155",
+    "judul": "Meme Defense Release",
+    "mulai": "2026-12-24T23:00:24.779Z",
+    "akhir": "2026-12-28T22:24:24.779Z"
+   }
+  ],
+  "mini-war": [
+   {
+    "id": "679229715967509144",
+    "judul": "CHRISTMAS EVENT",
+    "mulai": "2026-12-24T19:00:57.098Z",
+    "akhir": "2026-12-26T15:00:57.098Z"
+   }
+  ],
+  "mount-rng": [
+   {
+    "id": "8008704489288762111",
+    "judul": "NEW UPDATE",
+    "mulai": "2026-12-25T16:57:07.596Z",
+    "akhir": "2026-12-27T17:57:07.596Z"
+   }
+  ],
+  "murder-duels": [
+   {
+    "id": "6794370766291993196",
+    "judul": "FREE GIFTS",
+    "mulai": "2026-12-25T17:55:07.260Z",
+    "akhir": "2026-12-27T22:00:07.260Z"
+   },
+   {
+    "id": "8002137292932252433",
+    "judul": "SEASON 3",
+    "mulai": "2026-12-21T20:00:33.796Z",
+    "akhir": "2026-12-31T21:00:33.796Z"
+   }
+  ],
+  "murder-mystery-2": [
+   {
+    "id": "2703420835546399367",
+    "judul": "Christmas 2026",
+    "mulai": "2026-12-18T20:00:00.000Z",
+    "akhir": "2027-01-18T20:00:10.958Z"
+   }
+  ],
+  "murder-mystery-duels": [
+   {
+    "id": "6993506995770884880",
+    "judul": "XMAS PT 2",
+    "mulai": "2026-12-19T19:00:34.573Z",
+    "akhir": "2027-01-12T01:00:34.573Z"
+   }
+  ],
+  "murderers-vs-sheriffs": [
+   {
+    "id": "4651179781203821157",
+    "judul": "ELFECTION + SQUISHIES",
+    "mulai": "2026-12-19T21:00:16.972Z",
+    "akhir": "2026-12-26T21:00:16.972Z"
+   }
+  ],
+  "my-avatar": [
+   {
+    "id": "923648386473787971",
+    "judul": "New Year Outfit Contest",
+    "mulai": "2026-12-25T00:00:04.771Z",
+    "akhir": "2027-01-01T00:00:04.771Z"
+   }
+  ],
+  "nfl-universe-football": [
+   {
+    "id": "7039186182657409658",
+    "judul": "CHRISTMAS 2026 🏻",
+    "mulai": "2026-12-25T23:00:00.584Z",
+    "akhir": "2026-12-31T04:55:00.584Z"
+   },
+   {
+    "id": "5460225701546426963",
+    "judul": "THE CHRISTMAS EVENT",
+    "mulai": "2026-12-11T22:30:34.919Z",
+    "akhir": "2027-01-01T04:55:34.919Z"
+   },
+   {
+    "id": "4798028186944406287",
+    "judul": "SEASON 3: COLD SNAP",
+    "mulai": "2026-12-18T23:15:43.677Z",
+    "akhir": "2027-01-04T04:55:43.677Z"
+   }
+  ],
+  "nights99": [
+   {
+    "id": "2841170468698980947",
+    "judul": "CHRISTMAS WEEK 2",
+    "mulai": "2026-12-22T18:30:50.041Z",
+    "akhir": "2026-12-29T09:55:50.041Z"
+   }
+  ],
+  "notoriety": [
+   {
+    "id": "4403594745379684943",
+    "judul": "AA12 & Shade Pack",
+    "mulai": "2026-12-22T17:00:57.751Z",
+    "akhir": "2026-12-27T07:55:57.751Z"
+   },
+   {
+    "id": "8387710862753923673",
+    "judul": "Card Shop Heist!",
+    "mulai": "2026-12-24T02:00:57.751Z",
+    "akhir": "2027-01-01T07:55:57.751Z"
+   },
+   {
+    "id": "3557359263194153627",
+    "judul": "HEISTMAS",
+    "mulai": "2026-12-21T17:00:57.751Z",
+    "akhir": "2027-01-03T07:55:57.751Z"
+   }
+  ],
+  "operation-z-day": [
+   {
+    "id": "5259668531647218313",
+    "judul": "The Holiday Mega Update",
+    "mulai": "2026-12-12T00:30:03.122Z",
+    "akhir": "2027-01-03T23:00:03.122Z"
+   },
+   {
+    "id": "1616418928158966373",
+    "judul": "Holiday Mega Update Pt. 2",
+    "mulai": "2026-12-24T00:30:47.616Z",
+    "akhir": "2027-01-03T23:00:47.616Z"
+   }
+  ],
+  "petsim99": [
+   {
+    "id": "3164742402407793314",
+    "judul": "CHRISTMAS DAY GIFT!",
+    "mulai": "2026-12-25T06:00:00.000Z",
+    "akhir": "2026-12-26T16:00:00.000Z"
+   },
+   {
+    "id": "3751005519043756604",
+    "judul": "CHRISTMAS LUCK!",
+    "mulai": "2026-12-19T17:00:00.000Z",
+    "akhir": "2026-12-26T17:00:00.000Z"
+   },
+   {
+    "id": "2032802048392692490",
+    "judul": "PSX CLASSIC!",
+    "mulai": "2026-12-19T17:00:00.000Z",
+    "akhir": "2026-12-26T17:00:00.000Z"
+   }
+  ],
+  "pinkie-promise": [
+   {
+    "id": "7693753623198696079",
+    "judul": "CHRISTMAS UPDATE",
+    "mulai": "2026-12-21T20:00:45.961Z",
+    "akhir": "2027-01-03T20:00:45.961Z"
+   }
+  ],
+  "pixel-zombie-arena": [
+   {
+    "id": "3835497118984962691",
+    "judul": "Season 3 Deep Freeze",
+    "mulai": "2026-12-04T00:00:00.000Z",
+    "akhir": "2027-01-01T00:00:00.000Z"
+   },
+   {
+    "id": "3250784192931431069",
+    "judul": "Christmas Tree Rush",
+    "mulai": "2026-12-25T00:00:00.000Z",
+    "akhir": "2027-01-01T00:00:00.000Z"
+   }
+  ],
+  "plants-vs-brainrots": [
+   {
+    "id": "8758203728321970960",
+    "judul": "SANTA'S ARRIVAL",
+    "mulai": "2026-12-19T23:00:37.541Z",
+    "akhir": "2026-12-26T22:45:37.541Z"
+   }
+  ],
+  "practical-basketball": [
+   {
+    "id": "6110108455633289778",
+    "judul": "Christmas Event 2026",
+    "mulai": "2026-12-18T23:00:39.406Z",
+    "akhir": "2027-01-01T17:00:39.406Z"
+   }
+  ],
+  "primal-pursuit": [
+   {
+    "id": "8044814478470152977",
+    "judul": "RPG + Christmas Skins",
+    "mulai": "2026-12-22T00:00:32.193Z",
+    "akhir": "2026-12-28T04:55:32.193Z"
+   },
+   {
+    "id": "7703198600752398994",
+    "judul": "Christmas Event 2026",
+    "mulai": "2026-12-12T00:00:31.186Z",
+    "akhir": "2027-01-04T06:00:31.186Z"
+   }
+  ],
+  "prison-pump": [
+   {
+    "id": "2513461734243697254",
+    "judul": "Christmas 2026",
+    "mulai": "2026-12-01T09:00:31.245Z",
+    "akhir": "2027-01-04T09:00:31.245Z"
+   }
+  ],
+  "project-delta": [
+   {
+    "id": "8590283801756435095",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-11T21:00:51.000Z",
+    "akhir": "2026-12-30T22:00:51.000Z"
+   },
+   {
+    "id": "3217375976650572339",
+    "judul": "XMAS Skinpack",
+    "mulai": "2026-12-16T01:27:54.690Z",
+    "akhir": "2026-12-31T21:00:54.690Z"
+   }
+  ],
+  "racket-rivals": [
+   {
+    "id": "4402638756123902621",
+    "judul": "VAULT RESCUE!",
+    "mulai": "2026-12-24T12:30:02.962Z",
+    "akhir": "2027-01-09T12:30:02.962Z"
+   },
+   {
+    "id": "5129004378553975551",
+    "judul": "NEW YEAR PACK",
+    "mulai": "2026-12-26T12:30:55.577Z",
+    "akhir": "2027-01-09T12:30:55.577Z"
+   }
+  ],
+  "ragdoll-restaurant": [
+   {
+    "id": "1535678858217521761",
+    "judul": "UPDATE #4",
+    "mulai": "2026-12-23T22:00:00.000Z",
+    "akhir": "2027-01-01T01:00:00.000Z"
+   }
+  ],
+  "ragdoll-soccer": [
+   {
+    "id": "8164351945639854641",
+    "judul": "WINTER EVENT",
+    "mulai": "2026-12-18T19:00:55.919Z",
+    "akhir": "2027-01-04T07:00:55.919Z"
+   }
+  ],
+  "raise-the-biggest-family": [
+   {
+    "id": "3636835300101194328",
+    "judul": "New Update!",
+    "mulai": "2026-12-19T15:00:56.431Z",
+    "akhir": "2026-12-26T17:00:56.431Z"
+   }
+  ],
+  "realistic-street-soccer": [
+   {
+    "id": "7831938082313208481",
+    "judul": "Daily Gifts",
+    "mulai": "2026-12-24T07:07:08.557Z",
+    "akhir": "2027-01-11T04:55:08.557Z"
+   }
+  ],
+  "rebirth-champions-ultimate": [
+   {
+    "id": "7884627147132895897",
+    "judul": "Update 91",
+    "mulai": "2026-12-18T19:00:54.961Z",
+    "akhir": "2026-12-27T18:00:54.961Z"
+   }
+  ],
+  "retro-tower-defense": [
+   {
+    "id": "293447658249519667",
+    "judul": "GIFTSPLOSION EVENT",
+    "mulai": "2026-12-04T17:00:32.612Z",
+    "akhir": "2026-12-26T17:00:32.612Z"
+   },
+   {
+    "id": "8481543686371541647",
+    "judul": "DOOMBRINGER",
+    "mulai": "2026-12-22T17:00:33.151Z",
+    "akhir": "2026-12-29T17:00:33.151Z"
+   }
+  ],
+  "ride-an-egg": [
+   {
+    "id": "6580786420978418229",
+    "judul": "Santa's Gift Run",
+    "mulai": "2026-12-18T00:00:38.816Z",
+    "akhir": "2027-01-10T00:00:38.816Z"
+   }
+  ],
+  "ride-storm": [
+   {
+    "id": "2354207614371496609",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-19T18:00:28.334Z",
+    "akhir": "2027-01-05T18:00:28.334Z"
+   }
+  ],
+  "risky-pirates": [
+   {
+    "id": "7756015388468576913",
+    "judul": "Christmas Update!",
+    "mulai": "2026-12-19T15:40:06.586Z",
+    "akhir": "2027-01-01T04:55:06.586Z"
+   }
+  ],
+  "rivals": [
+   {
+    "id": "8627987553812480558",
+    "judul": "Giftsplosion",
+    "mulai": "2026-12-17T18:00:41.000Z",
+    "akhir": "2026-12-31T18:00:41.000Z"
+   },
+   {
+    "id": "8780362138716471913",
+    "judul": "RIVALSMAS",
+    "mulai": "2026-12-12T02:00:34.000Z",
+    "akhir": "2027-01-09T02:00:30.000Z"
+   },
+   {
+    "id": "1929231146154066485",
+    "judul": "RIVALS joins ENC27!",
+    "mulai": "2026-12-16T16:30:38.380Z",
+    "akhir": "2027-01-22T21:00:38.380Z"
+   }
+  ],
+  "road-to-area-51": [
+   {
+    "id": "5476600394134192895",
+    "judul": "Free Crates + 2X Stamps",
+    "mulai": "2026-12-25T14:00:51.571Z",
+    "akhir": "2026-12-28T14:00:51.571Z"
+   },
+   {
+    "id": "261949649728963346",
+    "judul": "Road to the North Pole",
+    "mulai": "2026-12-24T22:00:06.602Z",
+    "akhir": "2026-12-31T22:00:06.602Z"
+   }
+  ],
+  "run-a-sari-sari-store": [
+   {
+    "id": "1538095359155372660",
+    "judul": "Christmas Part 4",
+    "mulai": "2026-12-15T12:00:35.901Z",
+    "akhir": "2027-01-05T15:59:35.901Z"
+   }
+  ],
+  "runaways": [
+   {
+    "id": "7096688977532551749",
+    "judul": "ADVENT CALENDAR",
+    "mulai": "2026-12-07T17:00:46.778Z",
+    "akhir": "2027-01-01T22:00:46.778Z"
+   },
+   {
+    "id": "20154625596457738",
+    "judul": "ROPE + ARMORED TRUCK",
+    "mulai": "2026-12-25T17:00:46.778Z",
+    "akhir": "2027-01-01T22:00:46.778Z"
+   }
+  ],
+  "slap-battles": [
+   {
+    "id": "4109616899625714264",
+    "judul": "CHRISTMAS!",
+    "mulai": "2026-12-25T17:00:15.629Z",
+    "akhir": "2027-01-08T17:00:15.629Z"
+   }
+  ],
+  "slap-volleyball": [
+   {
+    "id": "5110376024770741003",
+    "judul": "CHRISTMAS RESCUE!",
+    "mulai": "2026-12-19T18:00:00.000Z",
+    "akhir": "2026-12-26T18:00:00.000Z"
+   }
+  ],
+  "sneaky-thief": [
+   {
+    "id": "3379381899987386967",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-26T06:36:00.000Z",
+    "akhir": "2027-01-12T00:00:00.000Z"
+   }
+  ],
+  "snipe-for-animals": [
+   {
+    "id": "6742175503259664993",
+    "judul": "CHRISTMAS DAY!",
+    "mulai": "2026-12-25T13:00:38.128Z",
+    "akhir": "2026-12-27T13:00:38.128Z"
+   }
+  ],
+  "sols-rng": [
+   {
+    "id": "7576446943252054603",
+    "judul": "「Ado’s TAKEOVER」",
+    "mulai": "2026-11-28T08:00:10.358Z",
+    "akhir": "2027-01-23T07:59:10.358Z"
+   }
+  ],
+  "sonic-speed-simulator": [
+   {
+    "id": "8014559314115166817",
+    "judul": "NUTCRACKER METAL SONIC",
+    "mulai": "2026-12-19T00:00:46.090Z",
+    "akhir": "2027-01-01T22:00:46.090Z"
+   },
+   {
+    "id": "1387571883446239852",
+    "judul": "SUPER EVENT",
+    "mulai": "2026-12-23T17:00:09.512Z",
+    "akhir": "2027-01-08T23:00:09.512Z"
+   },
+   {
+    "id": "2950608698900349707",
+    "judul": "SUPER HOLIDAY",
+    "mulai": "2026-12-11T23:00:19.517Z",
+    "akhir": "2027-01-08T23:00:19.517Z"
+   }
+  ],
+  "sorcerer-tower-defense": [
+   {
+    "id": "8163434431774851723",
+    "judul": "Christmas Update!",
+    "mulai": "2026-12-23T16:00:20.316Z",
+    "akhir": "2026-12-30T18:00:20.316Z"
+   }
+  ],
+  "squid-game-x": [
+   {
+    "id": "3624548651942150709",
+    "judul": "Christmas Event?",
+    "mulai": "2026-12-24T15:15:52.766Z",
+    "akhir": "2026-12-31T03:54:52.766Z"
+   }
+  ],
+  "stack-a-butter-squishy": [
+   {
+    "id": "2082742329929761330",
+    "judul": "CHRISTMAS PART 3",
+    "mulai": "2026-12-19T19:00:00.000Z",
+    "akhir": "2026-12-26T18:00:00.000Z"
+   }
+  ],
+  "stand-out": [
+   {
+    "id": "2333949522580996792",
+    "judul": "STEEL BLOCK RUN",
+    "mulai": "2026-12-25T02:35:40.517Z",
+    "akhir": "2027-01-01T01:05:40.517Z"
+   }
+  ],
+  "steal-kpop-eggs": [
+   {
+    "id": "9145433780341834508",
+    "judul": "CHRISTMAS",
+    "mulai": "2026-11-28T13:00:13.730Z",
+    "akhir": "2026-12-26T13:00:13.730Z"
+   }
+  ],
+  "steal-with-spider-arms": [
+   {
+    "id": "543473591684039313",
+    "judul": "WINTER UPDATE PART 2",
+    "mulai": "2026-12-19T16:00:35.810Z",
+    "akhir": "2026-12-26T16:00:35.810Z"
+   }
+  ],
+  "street-soccer-pro": [
+   {
+    "id": "8982566593454277393",
+    "judul": "XMAS UPDATE",
+    "mulai": "2026-12-07T01:11:24.472Z",
+    "akhir": "2027-01-08T02:11:24.472Z"
+   }
+  ],
+  "super-league-soccer": [
+   {
+    "id": "1288845239840277114",
+    "judul": "UPDATE",
+    "mulai": "2026-12-24T17:50:10.940Z",
+    "akhir": "2026-12-27T10:00:10.940Z"
+   }
+  ],
+  "supes": [
+   {
+    "id": "1737751113649750610",
+    "judul": "2 NEW POWERS + MORE",
+    "mulai": "2026-12-25T00:00:00.000Z",
+    "akhir": "2026-12-27T22:15:20.454Z"
+   }
+  ],
+  "survive-dr-doom": [
+   {
+    "id": "5589707204071654157",
+    "judul": "Update 5: DOOMSDAY",
+    "mulai": "2026-12-18T19:00:31.341Z",
+    "akhir": "2026-12-26T19:00:31.341Z"
+   }
+  ],
+  "survive-the-apocalypse": [
+   {
+    "id": "6066339565409534620",
+    "judul": "CHRISTMAS DAY AA + SANTA",
+    "mulai": "2026-12-25T16:00:45.138Z",
+    "akhir": "2026-12-26T16:00:45.138Z"
+   },
+   {
+    "id": "5470028911920415389",
+    "judul": "CHRISTMAS EVENT",
+    "mulai": "2026-12-19T16:00:01.493Z",
+    "akhir": "2027-01-09T16:00:01.493Z"
+   }
+  ],
+  "teddy": [
+   {
+    "id": "3256894911808668305",
+    "judul": "Teddy [ CHRISTMAS EVENT]",
+    "mulai": "2026-12-08T23:00:34.215Z",
+    "akhir": "2027-01-10T20:00:34.215Z"
+   }
+  ],
+  "the-forge": [
+   {
+    "id": "2102583307163271842",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-19T18:00:37.803Z",
+    "akhir": "2027-01-08T18:00:37.803Z"
+   }
+  ],
+  "the-phone": [
+   {
+    "id": "3274676778322494071",
+    "judul": "CHRISTMAS UPDATE",
+    "mulai": "2026-12-03T22:45:28.680Z",
+    "akhir": "2027-01-01T05:55:28.680Z"
+   }
+  ],
+  "throw-an-egg-into-space": [
+   {
+    "id": "7712504572108997375",
+    "judul": "DRAGON UPDATE OUT NOW!",
+    "mulai": "2026-12-25T14:00:57.116Z",
+    "akhir": "2027-01-01T10:00:57.116Z"
+   }
+  ],
+  "tower-defense-simulator": [
+   {
+    "id": "457034238334730898",
+    "judul": "The Christmas Incident",
+    "mulai": "2026-12-25T17:00:18.842Z",
+    "akhir": "2027-01-01T17:00:18.842Z"
+   }
+  ],
+  "tower-defense-x": [
+   {
+    "id": "5572833440964936280",
+    "judul": "Xenon Invasion",
+    "mulai": "2026-12-23T21:00:41.526Z",
+    "akhir": "2027-01-31T20:00:41.526Z"
+   }
+  ],
+  "train-your-pigeons": [
+   {
+    "id": "1784735245348766315",
+    "judul": "Update",
+    "mulai": "2026-12-26T12:00:49.851Z",
+    "akhir": "2026-12-26T13:00:49.851Z"
+   }
+  ],
+  "trench-decay": [
+   {
+    "id": "1660728735120360204",
+    "judul": "Maps and Mayhem",
+    "mulai": "2026-12-24T00:00:20.890Z",
+    "akhir": "2027-01-01T16:18:20.890Z"
+   },
+   {
+    "id": "485985931487216239",
+    "judul": "Merry Christmas!",
+    "mulai": "2026-12-19T00:00:27.036Z",
+    "akhir": "2027-01-01T21:43:27.036Z"
+   }
+  ],
+  "truckng": [
+   {
+    "id": "1688165624412504642",
+    "judul": "CHRISTMAS PART 2",
+    "mulai": "2026-12-25T18:30:14.096Z",
+    "akhir": "2026-12-26T20:00:14.096Z"
+   }
+  ],
+  "turbo-soccer": [
+   {
+    "id": "8513416902077448825",
+    "judul": "Christmas Event",
+    "mulai": "2026-12-19T17:00:19.926Z",
+    "akhir": "2027-01-01T22:00:19.926Z"
+   }
+  ],
+  "untitled-boxing-game": [
+   {
+    "id": "2645556153876087447",
+    "judul": "??? SHINY",
+    "mulai": "2026-12-25T03:20:02.375Z",
+    "akhir": "2026-12-31T18:50:02.375Z"
+   },
+   {
+    "id": "7277400886855467600",
+    "judul": "EAGLE STYLE",
+    "mulai": "2026-12-26T03:00:30.960Z",
+    "akhir": "2026-12-31T21:25:30.960Z"
+   },
+   {
+    "id": "7861985615382971032",
+    "judul": "UBGmas",
+    "mulai": "2026-12-17T18:00:27.088Z",
+    "akhir": "2027-01-02T22:00:27.088Z"
+   }
+  ],
+  "volleyballlegends": [
+   {
+    "id": "215610399417041570",
+    "judul": "AKARI AND JINKO!!!",
+    "mulai": "2026-12-25T16:30:56.781Z",
+    "akhir": "2026-12-26T14:32:56.781Z"
+   }
+  ],
+  "voxel-wars": [
+   {
+    "id": "2224945397844017717",
+    "judul": "XMAS UPDATE!",
+    "mulai": "2026-12-25T16:00:06.090Z",
+    "akhir": "2026-12-29T17:30:06.090Z"
+   }
+  ],
+  "wanted": [
+   {
+    "id": "7804819026405884567",
+    "judul": "2026 Holiday Update",
+    "mulai": "2026-12-19T18:00:59.793Z",
+    "akhir": "2027-01-09T18:00:59.793Z"
+   }
+  ],
+  "would-you-rather-mix-outfit-tower": [
+   {
+    "id": "4239330980015506034",
+    "judul": "NEW YEAR MAP",
+    "mulai": "2026-12-22T20:00:50.288Z",
+    "akhir": "2027-01-10T20:00:50.288Z"
    }
   ]
  }

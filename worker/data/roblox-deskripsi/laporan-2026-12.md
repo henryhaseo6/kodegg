@@ -6106,3 +6106,64 @@ Kode:
 - BARU · **MERPATI100** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Empat kode dipisah koma pada baris 'CODE : ...'. Hadiah tidak disebut dalam deskripsi.
 
+## 2026-12-26 12:33 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Build A Striker · 179 pemain · [deskripsi](https://www.roblox.com/games/98256320592611/)
+Versi 2026-12-26 12:22 UTC · berubah +15/−11 baris
+  + `⚽ Build the ultimate Blue Lock striker, one part at a time!`
+  + `🎲 Roll a random team, from First Selection to the Pros, and get a random player`
+  + `🧠 Pick ONE of their 10 attributes: Shooting, Speed, Dribbling, Passing, Physical, Defense, Vision, IQ, Ego or Weapon`
+  + `🏆 10 rounds, 10 choices. How high can your overall go?`
+  + `🌟 CAREER: take your striker through Blue Lock and control them in real matches`
+  + `🧪 Mix the right player attributes for CHEMISTRY boosts`
+  + `🔥 Finish quests to unlock AWAKENED forms`
+  + `📋 Roll and fuse COACHES for bonuses`
+  + `🃏 Open packs for WEAPON CARDS`
+  + `🌳 Level up your EGO and SKILL TREE`
+  + `👥 Build a full 11-player SQUAD`
+  + `🎨 Collect shinies, prismatics, titles, celebrations and goal effects`
+  − `⚽Build the ultimate striker, one part at a time! ⚽`
+  − `🎲 Roll a random team, from First Selection all the way up to Pros`
+  − `🛡️Get a random player from that team`
+  − `🧠 Choose ONE of their 10 attributes: Shooting, Speed, Dribbling, Passing, Physical, Defense, Vision, IQ, Ego or Weapon`
+  − `🏆10 rounds. Climb the LEADERBOARD and prove you're the #1 Egoist!`
+  − `👍 Like the game + favorite ⭐ to help support the game!`
+  − `⚠️ DISCLAIMER: This fan-made, unofficial game was created by huge Blue Lock fans as a tribute to the anime and to share our passion with the`
+  − `Tags: soccer, football, build a soccer squad, soccer squad, football squad,`
+  − `squad builder, soccer game, football game, world cup, world cup 2026,`
+  − `collect players, soccer legends, football legends, roll, rng, best team,`
+  − `ultimate squad, soccer simulator, football simulator, sports, blue lock`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya mengajak bergabung ke server komunitas untuk kode, tanpa kode yang disebutkan.
+
+### The Portal · 748 pemain · [deskripsi](https://www.roblox.com/games/122003435349029/)
+Versi 2026-12-26 12:22 UTC · berubah +10/−4 baris
+  + `🌀 The Portal is a slow paced MMORPG, and not an easy game. Run your own farm, craft your gear, and team up against bosses.`
+  + `⚔️ Gameplay`
+  + `Choose a job: Warrior, Defender, Archer, Enchanter or Cleric`
+  + `Manage your resources: grow crops, raise animals, smelt ore`
+  + `Upgrade your gear, but a failed high upgrade can destroy it`
+  + `Solve puzzles in the main story`
+  + `Form a party, join a guild, trade with players`
+  + `📖 Your mother is missing. She left a letter and asked you to show it to no one.`
+  + `⚠️ DISCLAIMER (Last update 26/12/2026)`
+  + `3D: 17 of 2575 are AI (0.66%) | 2D: 16 of 316 are AI (5.06%)`
+  − `🧙 Slow-paced MMORPG. Progress is earned, not rushed. Not an easy game, and that's on purpose.`
+  − `📖 You never met your father, and your mother raised you alone. Then a portal opened in Dewdrop Village and a beast came through. When the f`
+  − `⚠️ DISCLAIMER (Last audit Nov 30,2026)`
+  − `3D: 102 of 2435 are AI (4.19%) | 2D: 17 of 279 are AI (5.74%)`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem dalam deskripsi.
+
+### Tiny Snipers · 3670 pemain · [deskripsi](https://www.roblox.com/games/76740361051685/)
+Versi 2026-12-26 12:22 UTC · berubah +2/−2 baris
+  + `🎄 CHRISTMAS UPDATE: Construction Site map, Snowball Fight, Candy Canes, Present Hunt`
+  + `🗺️ 9 maps`
+  − `🎄 CHRISTMAS UPDATE: Snowball Fight, Candy Canes, Present Hunt, Winter Woods map`
+  − `🗺️ 8 maps: Living Room, Dollhouse, Attic, Garden, Kitchen, Office, Arcade Hall, Winter Woods`
+Kode:
+- **TINYSNIPERS** — hadiah: 500 Coins, case — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **THANKYOU** — hadiah: 250 Coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: THANKYOU memiliki syarat level 5+ yang tidak dicatat dalam kolom hadiah.
+

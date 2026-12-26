@@ -35494,7 +35494,7 @@
   "earned": {
    "tulis": "earned",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-12",
+   "terakhir": "2026-12-26",
    "awal": true
   },
   "availability": {
@@ -45822,6 +45822,31 @@
    "tulis": "audit",
    "pertama": 1788775480097,
    "terakhir": "2026-12-26"
+  },
+  "archer": {
+   "tulis": "Archer",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "enchanter": {
+   "tulis": "Enchanter",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "cleric": {
+   "tulis": "Cleric",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "failed": {
+   "tulis": "failed",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "asked": {
+   "tulis": "asked",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
   }
  },
  "clover-origins": {
@@ -51160,7 +51185,7 @@
   "earned": {
    "tulis": "earned",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-12",
+   "terakhir": "2026-12-26",
    "awal": true
   },
   "sometimes": {
@@ -99287,6 +99312,43 @@
    "tulis": "tribute",
    "pertama": 1794690416120,
    "terakhir": "2026-12-26"
+  },
+  "overall": {
+   "tulis": "overall",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "chemistry": {
+   "tulis": "CHEMISTRY",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26",
+   "sudahPunya": true
+  },
+  "awakened": {
+   "tulis": "AWAKENED",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26",
+   "sudahPunya": true
+  },
+  "coaches": {
+   "tulis": "COACHES",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "11-player": {
+   "tulis": "11-player",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "prismatics": {
+   "tulis": "prismatics",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
+  },
+  "midfielder": {
+   "tulis": "MIDFIELDER",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
   }
  },
  "green-peak": {
@@ -105098,6 +105160,11 @@
    "tulis": "Office",
    "pertama": 1798211425172,
    "terakhir": "2026-12-26"
+  },
+  "construction": {
+   "tulis": "Construction",
+   "pertama": 1798288403241,
+   "terakhir": "2026-12-26"
   }
  },
  "ant-evolution": {
@@ -108499,6 +108566,11 @@
   "given": {
    "tulis": "given",
    "pertama": 1795802794762,
+   "terakhir": "2026-12-26"
+  },
+  "earned": {
+   "tulis": "earned",
+   "pertama": 1798288403241,
    "terakhir": "2026-12-26"
   }
  },
