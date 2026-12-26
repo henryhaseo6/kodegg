@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:01:17.381Z",
+ "updatedAt": "2026-12-26T00:01:25.626Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,7 +22,7 @@
   "1586003492919709857"
  ],
  "lastIds": {
-  "1582806347139907654": "1585955233865928766",
+  "1582806347139907654": "1586163542992752709",
   "1582830229150499087": "1586014456343953484",
   "1583047144301006979": "1585989457448796285",
   "1583056298260439101": "1585837891274145852",
@@ -42,57 +42,6 @@
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584137948885028887",
-   "waktu": "2026-12-20T09:17:54.092Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855180477374484/1584137761055572019",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Hey @everyone, I just woke up and ive heard your complaints, ive also noticed unacceptable behavior of certain moderators and staff members during my absence 🤦‍♂️ I'll personally make sure those involved are punished accordingly As an apology, I'll start by fixing the shop resto",
-   "ai": true
-  },
-  {
-   "id": "1584146692159311913",
-   "waktu": "2026-12-20T09:53:23.433000+00:00",
-   "game": "fish-it",
-   "platform": "roblox",
-   "server": "Fish It!",
-   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1584033007805927476",
-   "channelAsal": "Fish It! #📢┃game-updates",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "WINTER CAVERN + YETI BOSS UPDATE @everyone 🎫 **Golden Ticket Quest** Talk to the **Conductor** at the station, but a gust of wind steals his **Golden Ticket**! Chase it around the village to unlock the train! 🚂 **Christmas Train** Ride the **Christmas Train** into the brand new"
-  },
-  {
-   "id": "1584146692331151403",
-   "waktu": "2026-12-20T09:53:23.474000+00:00",
-   "game": "fish-it",
-   "platform": "roblox",
-   "server": "Fish It!",
-   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1584028355110379603",
-   "channelAsal": "Fish It! #📢┃game-updates",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Working on publishing..."
-  },
-  {
-   "id": "1584146693778051112",
-   "waktu": "2026-12-20T09:53:23.819000+00:00",
-   "game": "fish-it",
-   "platform": "roblox",
-   "server": "Fish It!",
-   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1584063354958516337",
-   "channelAsal": "Fish It! #📢┃game-updates",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Announcement Notifications - Fixed Christmas Island and Yeti's Cavern wrongly counting as withering rod progression islands - Added 2 trade booth spots to the top of the stairs in Trade Plaza"
-  },
   {
    "id": "1584148516220047382",
    "waktu": "2026-12-20T09:57:27.084Z",
@@ -15593,6 +15542,54 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "**Update v7.9.3: Voidweaver Buff** 🌌 • Q, E and R: 18% more damage to bosses and big zombies • Void Realm: the final blast hits 45% harder"
+  },
+  {
+   "id": "1586163444980260924",
+   "waktu": "2026-12-25T23:27:14.775000+00:00",
+   "game": "bee-swarm-simulator",
+   "platform": "roblox",
+   "server": "Bee Swarm Simulator",
+   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586037780046156060",
+   "channelAsal": "Bee Swarm Simulator #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Within the next hour I plan to do a soft launch of Beesmas. What will be included: NPC decoration quests, catalog, gift boxes, new update content. Bee Bear will have only 3 quests for now, but I'm working on them and plan to push more tonight and tomorrow."
+  },
+  {
+   "id": "1586163450957267124",
+   "waktu": "2026-12-25T23:27:16.200000+00:00",
+   "game": "bee-swarm-simulator",
+   "platform": "roblox",
+   "server": "Bee Swarm Simulator",
+   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586053251315404861",
+   "channelAsal": "Bee Swarm Simulator #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@everyone https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator"
+  },
+  {
+   "id": "1586163463892508717",
+   "waktu": "2026-12-25T23:27:19.284000+00:00",
+   "game": "bee-swarm-simulator",
+   "platform": "roblox",
+   "server": "Bee Swarm Simulator",
+   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586038884796473497",
+   "channelAsal": "Bee Swarm Simulator #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "I'll delay the Honeyday Event until tomorrow morning (Saturday), and I'll try to time it with the reboot that adds more Bee Bear quests."
+  },
+  {
+   "id": "1586163542992752709",
+   "waktu": "2026-12-25T23:27:38.143000+00:00",
+   "game": "bee-swarm-simulator",
+   "platform": "roblox",
+   "server": "Bee Swarm Simulator",
+   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586077100136202331",
+   "channelAsal": "Bee Swarm Simulator #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "In servers version 628+, you can claim Spirit Bear's Galentines quest (will be invisible if you go to an older server but still active). Also, the bug with Sun Bear's old quests causing NPCs to not give quests is fixed there."
   }
  ]
 }

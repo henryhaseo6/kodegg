@@ -5893,3 +5893,26 @@ Versi 2026-12-25 23:01 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut kode ada di server komunikasi tanpa menuliskannya, jadi tidak ada kode yang bisa disalin.
 
+## 2026-12-26 00:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Death Order Simon Says · 1219 pemain · [deskripsi](https://www.roblox.com/games/18666738837/)
+Versi 2026-12-26 00:02 UTC · berubah +9/−6 baris
+  + `You were driving home. Now you're in a prison with 35 other players, and a voice on the speaker says: "Simon says crouch." You crouch. Whoev`
+  + `"Jump."`
+  + `You don't move. He didn't say "Simon says".`
+  + `That's how you stay alive in Death Order. Every day Simon has new games for you: deadly obbies, musical chairs, hide and seek, a maze, a min`
+  + `Nobody has ever seen who Simon is.`
+  + `- 15+ deadly games, a different mix every match`
+  + `- Play solo, as a duo or as a squad`
+  + `- Ranked seasons and five cash cups a week`
+  + `- Host your own match and build your own obby`
+  − `The deadliest game of Simon Says you will ever play.`
+  − `36 inmates walk in. One walks out. Simon gives the orders, and every round is a different deadly minigame: obbies, races, musical chairs, hi`
+  − `- Solos, Duos and Squads: parties of 1, 2 or 4, and your party plays together`
+  − `- 15+ deadly minigames, a different mix every match`
+  − `- Ranked seasons and daily cups`
+  − `Every control can be changed in Settings: Mobile HUD Editor, PC Keybinds and Controller Binds.`
+Kode:
+- **RELEASE** — hadiah: 1,000 Cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

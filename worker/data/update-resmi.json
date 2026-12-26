@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:11:51.262Z",
+ "updatedAt": "2026-12-26T00:12:54.116Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2013,6 +2013,37 @@
     "isi": {
      "id": "Christmas Update ini membawa lebih dari 32 card baru dan card rework, banyak QOL, rework hampir semua UI lama, weather vfx untuk setiap weather, serta Inversion Weather baru.",
      "en": "This Christmas Update brings over 32 new cards and card reworks, tons of QOL, reworks of almost all old UI, weather vfx for every weather, and the new Inversion Weather."
+    }
+   }
+  ],
+  "cars-overboard": [
+   {
+    "id": "1586171801900753644",
+    "waktu": "2026-12-26T00:00:27.220Z",
+    "url": "https://www.roblox.com/events/8444646991016886946",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Admin Abuse sehari penuh dengan hadiah tiap 2 menit",
+     "en": "All-day Admin Abuse with rewards every 2 minutes"
+    },
+    "isi": {
+     "id": "Berlangsung 26 Desember 00:00 GMT sampai 27 Desember 00:00 PST. Coins, spins, crates, dan revives turun tiap 2 menit di lobby, Practice, dan live matches.",
+     "en": "Runs from 26 December 00:00 GMT until 27 December 00:00 PST. Coins, spins, crates and revives drop every 2 minutes in the lobby, Practice and live matches."
+    }
+   },
+   {
+    "id": "1586169355924720059",
+    "waktu": "2026-12-25T23:50:44.054Z",
+    "url": "https://www.roblox.com/events/1850507067339702886",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: 6-7 Challenge dan lima map baru",
+     "en": "Christmas Update: 6-7 Challenge and five new maps"
+    },
+    "isi": {
+     "id": "Dorong 67 mobil ke luar kapal dalam match, lalu selesaikan lompatan di Practice untuk mendapatkan Splitline 67. Ada juga Crown Rush, Color Shift, dan lima map baru.",
+     "en": "Push 67 cars overboard in matches, then complete the jump in Practice to claim Splitline 67. There are also Crown Rush, Color Shift and five new maps."
     }
    }
   ],
@@ -5175,14 +5206,14 @@
     "waktu": "2026-12-25T17:55:07.260Z",
     "url": "https://www.roblox.com/events/6794370766291993196",
     "jenis": "event",
-    "sampai": "2026-12-27",
+    "sampai": "2026-12-31",
     "judul": {
-     "id": "Hadiah gratis Christmas 2026 di Murder Duels",
-     "en": "Free Christmas 2026 gifts in Murder Duels"
+     "id": "Gift Elf hadir di lobby membawa 6 hadiah Natal",
+     "en": "Gift Elf arrives in the lobby with 6 Christmas gifts"
     },
     "isi": {
-     "id": "Hadiah gratis dibagikan kepada pemain, tergantung pada performa mereka di Murder Duels sepanjang tahun ini, 2026.",
-     "en": "Free gifts are being given out to players, depending on how they performed in Murder Duels during the year 2026."
+     "id": "Semua hadiah terbuka 27 Desember pukul 2 PM EST, dan yang terlewat bisa dibeli dengan Coins. Santa quests 2x dan reset tiap 12 jam, bukan 24 jam, hingga 31 Desember.",
+     "en": "All gifts open on December 27 at 2 PM EST, and missed ones can be bought with Coins. Santa quests are 2x and reset every 12 hours instead of 24 until December 31."
     }
    },
    {
@@ -8455,6 +8486,40 @@
   ],
   "throw-an-egg-into-space": [
    {
+    "id": "1586020932349823893",
+    "waktu": "2026-12-25T14:00:57.116Z",
+    "url": "https://www.roblox.com/events/7712504572108997375",
+    "jenis": "update",
+    "kode": [
+     "YINYANG"
+    ],
+    "judul": {
+     "id": "DRAGON UPDATE",
+     "en": "DRAGON UPDATE"
+    },
+    "isi": {
+     "id": "Ada 5 DRAGON WORLDS dengan 30 pet baru, YIN & YANG PETS yang lebih langka dari Dark Matter, dan event STARFALL.",
+     "en": "There are 5 DRAGON WORLDS with 30 new pets, YIN & YANG PETS that are rarer than Dark Matter, and the STARFALL event."
+    },
+    "rincian": {
+     "id": [
+      "5 DRAGON WORLDS: lempar ke ??? dan seekor dragon menangkap egg-mu, dengan 30 pet baru",
+      "YIN & YANG PETS: lebih langka dari Dark Matter dan menghasilkan x50",
+      "STARFALL: masuk lewat gate, tangkap bintang yang jatuh, dan menangkan present",
+      "STARFALL: ronde baru setiap 30 menit",
+      "NEW MAP: 6 pemain per server"
+     ],
+     "en": [
+      "5 DRAGON WORLDS: throw into ??? and a dragon grabs your egg, with 30 new pets",
+      "YIN & YANG PETS: rarer than Dark Matter, and they earn x50",
+      "STARFALL: go through the gate, catch falling stars and win presents",
+      "STARFALL: a new round every 30 minutes",
+      "NEW MAP: 6 players a server"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586008111657918557",
     "waktu": "2026-12-25T13:09:38.317Z",
     "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1586008018930241587",
@@ -9744,7 +9809,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1586020932349823893",
+   "waktu": "2026-12-25T14:00:57.116Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space (event Roblox)",
+   "url": "https://www.roblox.com/events/7712504572108997375",
+   "situs": true,
+   "event": true,
+   "cuplikan": "🐉 DRAGON UPDATE OUT NOW! 5 DRAGON WORLDS+STARFALL 🐉 5 DRAGON WORLDS - Throw into ??? and a dragon grabs your egg! - 30 new pets! ☯️ YIN & YANG PETS - Rarer than Dark Matter, and they earn x50! 🌠 STARFALL - Go through the gate, catch falling stars, win presents! - A new round every 30 minutes! 🗺️",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "YINYANG",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -11032,7 +11117,7 @@
   "1586020757841211617": "d124c530114a",
   "1586020834814923610": "ca61e6cf2b42",
   "1586020926003528870": "6f62fb145d37",
-  "1586020932349823893": "e6906ac8832a",
+  "1586020932349823893": "fcd70ccbaab4",
   "1586020909092443728": "d26c2aafa64b",
   "1586019471787823148": "17a6bdb59d71",
   "1586021356405792849": "38a7461c770b",
@@ -11099,7 +11184,7 @@
   "1586081090765389655": "661eb34f01eb",
   "1586081195623308373": "f2eee4f91efc",
   "1586081177982009696": "db6d75443ea6",
-  "1586079862924798107": "d596a00cafed",
+  "1586079862924798107": "744f50559eb5",
   "1586081118367525517": "f5248bcc4061",
   "1586081323654050877": "c9c4adf3dc29",
   "1586086161536000082": "af84766db05d",
@@ -11152,7 +11237,11 @@
   "1586163463892508717": "3d7926ba946c",
   "1586163444980260924": "2ee06ed10f4b",
   "1586163542992752709": "3951a15f19b3",
-  "1586173842806546498": "faadc1ad8a30"
+  "1586173842806546498": "faadc1ad8a30",
+  "1586171759462599205": "a014456f6449",
+  "1586160421974203531": "87b12599077c",
+  "1586171801900753644": "9235493653b0",
+  "1586169355924720059": "17d2a0f7597c"
  },
  "ditahan": []
 }
