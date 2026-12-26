@@ -17,6 +17,7 @@ import { LANGS } from "../../../../../lib/i18n.mjs";
 import { loadRobloxGenreHubs, loadRobloxHome } from "../../../../../lib/roblox.mjs";
 import { RGENRE_LABEL, HUB_PER_PAGE, genreHubPath } from "../../../../../lib/robloxGenres.mjs";
 import { robloxHome } from "../../../../../lib/routes.mjs";
+import { MAKS_DESKRIPSI } from "../../../../../lib/deskripsi-meta.mjs";
 import { monthYear } from "../../../../../lib/seo.mjs";
 
 export async function getStaticPaths() {
@@ -47,15 +48,15 @@ const nf = new Intl.NumberFormat(id ? "id-ID" : "en-GB");
 const hal = pageNo > 1 ? (id ? ` — Hal. ${pageNo}` : ` — Page ${pageNo}`) : "";
 
 const paths = { id: genreHubPath("id", slug, pageNo), en: genreHubPath("en", slug, pageNo) };
-const contoh = hub.games.slice(0, 3).map((g) => g.name).join(", ");
+const nama = hub.games.map((g) => g.name).filter((n) => n.length <= 30).slice(0, 3); // tiga contoh, dikurangi bila tak muat
 const meta = id
   ? {
       title: judulPas([`Kode Roblox ${label} ${my}${hal} — ${hub.games.length} Game | KodeGG`, `Kode Roblox ${label} ${my}${hal} | KodeGG`, `Kode Roblox ${label} ${my}${hal}`]),
-      desc: `Kode aktif ${my} untuk ${hub.games.length} game Roblox ${label} (${contoh}, dll). ${nf.format(totalKode)} kode, diurutkan dari game paling ramai, diperbarui tiap jam.`,
+      desc: [3, 2, 1].map((n) => `${nf.format(totalKode)} kode aktif ${my} untuk ${hub.games.length} game Roblox ${label}: ${nama.slice(0, n).join(", ")}, dan lainnya. Diurutkan dari yang paling ramai.`).find((d, i) => i === 2 || d.length <= MAKS_DESKRIPSI),
     }
   : {
       title: judulPas([`Roblox ${label} Game Codes ${my}${hal} — ${hub.games.length} Games | KodeGG`, `Roblox ${label} Game Codes ${my}${hal} | KodeGG`, `Roblox ${label} Game Codes ${my}${hal}`]),
-      desc: `Active ${my} codes for ${hub.games.length} Roblox ${label} games (${contoh}, and more). ${nf.format(totalKode)} codes, sorted by most played, updated hourly.`,
+      desc: [3, 2, 1].map((n) => `${nf.format(totalKode)} active ${my} codes for ${hub.games.length} Roblox ${label} games: ${nama.slice(0, n).join(", ")} and more. Sorted by most played, updated hourly.`).find((d, i) => i === 2 || d.length <= MAKS_DESKRIPSI),
     };
 
 const site = Astro.site.href.replace(/\/$/, "");

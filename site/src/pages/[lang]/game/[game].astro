@@ -38,7 +38,7 @@ import { redeemInfo } from "../../../lib/redeem.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
 import { loadCodes, archiveDeathDate, pisahResmi } from "../../../lib/codes.mjs";
 import { kreditWajib } from "../../../lib/kredit.mjs";
-import { deskripsiKode } from "../../../lib/deskripsi-meta.mjs";
+import { deskripsiKode, kodeContoh } from "../../../lib/deskripsi-meta.mjs";
 import BuktiCek from "../../../components/BuktiCek.astro";
 import { ytPlaylistUrl } from "../../../lib/ytPlaylists.mjs";
 import { loadEvents } from "../../../lib/events.mjs";
@@ -142,7 +142,7 @@ const terbaru = kodeTampil.filter((c) => c.rankMs > 0 && !c.check && !c.srcCheck
 const meta = {
   title: judulKodeMobile({ lang, nama: gameMeta.name, my, aktif: kodeTampil.length > 0, sebutan: rd.sebutan }),
   desc: deskripsiKode({
-    lang, nama: gameMeta.name, redeem: true, sebutan: rd.sebutan, aktif: kodeTampil.length, resmi: resmi.length, arsip: gameArchive.length,
+    lang, nama: gameMeta.name, redeem: true, sebutan: rd.sebutan, aktif: kodeTampil.length, resmi: resmi.length, arsip: gameArchive.length, contoh: kodeContoh(kodeTampil, kreditWajib),
     terbaru: terbaru ? { code: terbaru.code, reward: terbaru.reward, ms: terbaru.rankMs } : null,
   }),
 };
