@@ -1394,6 +1394,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "jungle-life", nama: "Jungle Life", event: "7055630523357594197", waktu: "2026-12-25T16:00:00Z", teks: "Code KINGLOUIE for free coins", kode: [{ code: "KINGLOUIE", reward: "free coins" }] },
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 28 Des 06:00 UTC, tanggal berakhir kodenya tak disebut.
     { game: "twisted", nama: "Twisted", event: "4469644387195945561", waktu: "2026-12-25T22:30:51Z", teks: 'Use promo code "XMAS26" for $15K!', kode: [{ code: "XMAS26", reward: "$15K" }] },
+    // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 30 Des 12:00 UTC, tanggal berakhir kodenya tak disebut.
+    { game: "raise-an-ant-colony", nama: "Raise an Ant Colony", event: "7249103602736824994", waktu: "2026-12-26T12:00:56Z", teks: 'Use code: "JUNGLE" for 400 DNA!', kode: [{ code: "JUNGLE", reward: "400 DNA" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
