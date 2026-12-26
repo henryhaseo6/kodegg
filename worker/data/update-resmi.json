@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:18:10.129Z",
+ "updatedAt": "2026-12-26T16:51:55.071Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -676,6 +676,23 @@
     "isi": {
      "id": "Currency boost 250% aktif hanya selama akhir pekan, dan developer menyebut ini boost besar terakhir mereka.",
      "en": "A 250% currency boost is active only for the weekend, and the developers call it their final major boost."
+    }
+   },
+   {
+    "id": "1584549086948892764",
+    "waktu": "2026-12-21T08:37:48.814Z",
+    "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
+    "jenis": "event",
+    "kode": [
+     "CHRISTMASSPIRITRUKIA"
+    ],
+    "judul": {
+     "id": "Snowflake Currency boost 70%",
+     "en": "Snowflake Currency boost 70%"
+    },
+    "isi": {
+     "id": "Boost currency Snowflake 70% aktif selama 4 hari. Kalau boost belum aktif di run kamu, join ulang.",
+     "en": "A 70% Snowflake currency boost is active for 4 days. If the boost is not active in your run, rejoin."
     }
    },
    {
@@ -10103,6 +10120,47 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1586426154917691434",
+    "waktu": "2026-12-26T16:29:06.142Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+    "jenis": "update",
+    "sampai": "2027-01-09",
+    "kode": [
+     "DAILY_RETURNS",
+     "ENCHO_IS_BACK",
+     "BYE_2026",
+     "SERVERS_ARE_SUFFERING"
+    ],
+    "judul": {
+     "id": "Update 102",
+     "en": "Update 102"
+    },
+    "isi": {
+     "id": "ENCHO dan HIDARI kembali sampai 27 Desember 2026 pukul 16:30 UTC, bersama 3 bundle baru dan hadiah Xmas Present baru.",
+     "en": "ENCHO and HIDARI are back until 27 December 2026 16:30 UTC, along with 3 new bundles and a new Xmas present."
+    },
+    "rincian": {
+     "id": [
+      "ENCHO dan HIDARI: kembali sampai 27 Desember 2026 pukul 16:30 UTC",
+      "Gingerbread Bundle: Gingerbread Dance score effect, Gingerbread ball, dan Gingerbread player card, sampai 31 Desember 2026 pukul 16:30 UTC",
+      "Nutcracker Bundle: The Nutcracker score effect, Walnut ball, The Nutcracker jersey, dan Ratking Creeping player card, stok hanya 5k",
+      "The Classics Revisited Bundle: score effect [Supernova], [Time Stopper], dan [Moon Beam] dengan tampilan baru, stok hanya 5k, sampai 9 Januari 2027 pukul 16:30 UTC",
+      "Krampus bundle: tetap tersedia",
+      "2X Lucky: lanjut tanpa henti sampai 1 Januari 2027 pukul 05:00 UTC",
+      "Xmas Present: 500 Gems gratis, dan quest Win 10 Ranked Games untuk 10 Lucky Style Spins"
+     ],
+     "en": [
+      "ENCHO and HIDARI: back until 27 December 2026 16:30 UTC",
+      "Gingerbread Bundle: Gingerbread Dance score effect, Gingerbread ball and Gingerbread player card, until 31 December 2026 16:30 UTC",
+      "Nutcracker Bundle: The Nutcracker score effect, Walnut ball, The Nutcracker jersey and Ratking Creeping player card, only 5k in stock",
+      "The Classics Revisited Bundle: [Supernova], [Time Stopper] and [Moon Beam] score effects with a new look, only 5k in stock, until 9 January 2027 16:30 UTC",
+      "Krampus bundle: stays available",
+      "2X Lucky: continues non-stop until 1 January 2027 05:00 UTC",
+      "Xmas Present: 500 Gems for free, and a quest to Win 10 Ranked Games for 10 Lucky Style Spins"
+     ]
+    }
+   },
+   {
     "id": "1586061438575972374",
     "waktu": "2026-12-25T16:19:46.990Z",
     "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586055870372905163",
@@ -12311,7 +12369,12 @@
   "1586411718219923487": "f9128c664bcb",
   "1586413285748693705": "dad225d76f74",
   "1586413736678264933": "a36ab3fbd829",
-  "1586413631795626047": "592a0e708c37"
+  "1586413631795626047": "592a0e708c37",
+  "1584549086948892764": "6aa00acfbf8c",
+  "1584499952187478098": "4c37026d3ee4",
+  "1586426154917691434": "01c26d76f03a",
+  "1586426111087083644": "75b1b25dbbfe",
+  "1586426031705694281": "f8dfe7b2eb43"
  },
  "ditahan": []
 }
