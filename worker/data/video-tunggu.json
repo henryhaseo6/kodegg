@@ -1,50 +1,172 @@
 {
  "v": 1,
  "game": {
-  "roblox:draw-to-score": {
-   "nama": "Draw to Score!",
-   "slug": "draw-to-score",
-   "pemain": 2069,
+  "roblox:stand-out": {
+   "nama": "STAND OUT",
+   "slug": "stand-out",
+   "pemain": 44276,
    "jenis": "baru",
-   "sejak": "2026-12-26T15:15:59.680Z",
+   "sejak": "2026-12-26T20:08:09.740Z",
    "kode": [
     {
-     "code": "4KLIKES",
-     "reward": "FREE LUCKY SPINS",
+     "code": "300KLIKESWOWREALEU",
+     "reward": null,
      "baru": true,
-     "resmi": true,
-     "s": "b5ad765d65",
+     "s": "d5869a0d12",
      "putusan": "ok"
     },
     {
-     "code": "2V2",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "4afb55bcd4",
-     "putusan": "ok"
-    },
-    {
-     "code": "APOLOGY",
-     "reward": "Likely rewards: 10 Lucky Spins",
-     "s": "e158e2ccd3",
+     "code": "THANKFULFORSTANDOUT",
+     "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
+     "s": "c2be4f8ed9",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "4KLIKES",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2026-12-26T15:01:57.372Z",
+     "code": "300KLIKESWOWREALEU",
+     "reward": "",
+     "denSejak": "2026-12-26T16:52:33.028Z",
+     "firstSeenAt": "2026-12-26T20:02:05.794Z",
+     "lemah": true,
+     "date": "2026-12-26T16:52:33.028Z"
+    }
+   ]
+  },
+  "roblox:half-punch": {
+   "nama": "Half Punch",
+   "slug": "half-punch",
+   "pemain": 34948,
+   "jenis": "baru",
+   "sejak": "2026-12-26T20:17:56.616Z",
+   "kode": [
+    {
+     "code": "SECRETLAB",
+     "reward": "1x Ultra Token",
+     "baru": true,
      "resmi": true,
-     "date": "2026-12-26T15:01:57.372Z"
+     "s": "5eebfdc04c",
+     "putusan": "ok"
     },
     {
-     "code": "2V2",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2026-12-26T15:01:57.372Z",
+     "code": "CHRISTMAS",
+     "reward": "1x Ultra Token",
+     "baru": true,
      "resmi": true,
-     "date": "2026-12-26T15:01:57.372Z"
+     "s": "9610a5fd7b",
+     "putusan": "ok"
+    },
+    {
+     "code": "GWENISTHEGOAT",
+     "reward": "1x Ultra Token",
+     "resmi": true,
+     "s": "dde53360fa",
+     "putusan": "ok"
+    },
+    {
+     "code": "100MVISITS",
+     "reward": "Double Earned Tokens x3",
+     "resmi": true,
+     "s": "5a2d200cc4",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "1x Ultra Token",
+     "sejak": "2026-12-25T13:41:42.429Z",
+     "resmi": true,
+     "date": "2026-12-25T13:41:42.429Z",
+     "firstSeenAt": "2026-12-26T03:01:57.206Z",
+     "bulk": true
+    },
+    {
+     "code": "SECRETLAB",
+     "reward": "1x Ultra Token",
+     "sejak": "2026-12-26T20:02:02.639Z",
+     "resmi": true,
+     "date": "2026-12-26T20:02:02.639Z"
+    }
+   ]
+  },
+  "roblox:saber-simulator": {
+   "nama": "Saber Simulator",
+   "slug": "saber-simulator",
+   "pemain": 1843,
+   "jenis": "baru",
+   "sejak": "2026-12-26T20:08:09.740Z",
+   "kode": [
+    {
+     "code": "HAPPYHOLIDAYS26",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "47235483c6",
+     "putusan": "ok"
+    },
+    {
+     "code": "DASHINGSNOW",
+     "reward": null,
+     "s": "8ffe329674",
+     "putusan": "ok"
+    },
+    {
+     "code": "HOLIDAY26",
+     "reward": null,
+     "s": "b586dbbf06",
+     "putusan": "ok"
+    },
+    {
+     "code": "BLACKFRIDAY26",
+     "reward": null,
+     "s": "bedec13012",
+     "putusan": "ok"
+    },
+    {
+     "code": "TURKEYTURKEY",
+     "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+     "s": "8fd444833b",
+     "putusan": "ok"
+    },
+    {
+     "code": "FRIDAYTHE13TH",
+     "reward": "35 Void Charms",
+     "s": "538c216938",
+     "putusan": "ok"
+    },
+    {
+     "code": "LEAVESSS",
+     "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+     "s": "db278b04c4",
+     "putusan": "ok"
+    },
+    {
+     "code": "BALLOON",
+     "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+     "s": "985bd0c668",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAUNTEDHOUSE31",
+     "reward": "31 Shiny, Rainbow, and Void Charms",
+     "s": "74d5f2a70b",
+     "putusan": "ok"
+    },
+    {
+     "code": "JACKOLANTERN",
+     "reward": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+     "s": "5f14293cbf",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYHOLIDAYS26",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T20:02:05.794Z",
+     "resmi": true,
+     "date": "2026-12-26T20:02:05.794Z"
     }
    ]
   },
@@ -698,452 +820,139 @@
     }
    ]
   },
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 117998,
+  "roblox:ragdoll-craft-sandbox": {
+   "nama": "Ragdoll Craft Sandbox",
+   "slug": "ragdoll-craft-sandbox",
+   "pemain": 737,
    "jenis": "baru",
-   "sejak": "2026-12-26T20:08:09.740Z",
+   "sejak": "2026-12-26T20:47:53.656Z",
    "kode": [
     {
-     "code": "MOM_SAID_KEEP_SPINNING",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2026-12-27T07:53:24.000Z",
+     "code": "UPDATE6",
+     "reward": "1,000 coins",
      "baru": true,
      "resmi": true,
-     "s": "4063d80f8f",
+     "s": "ced932fb12",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-26T19:54:23.894Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586472267888463894",
-        "teks": "# TEMPORARY CODE\n\nMOM_SAID_KEEP_SPINNING = 5 Lucky Style Spins (Expires <t:1798358004:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-26T19:53:26.690Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586472027957755926",
-        "teks": "<@&1331080233956147200> \nLAST CODE! 5 LUCKY STYLE SPINS\n```\nMOM_SAID_KEEP_SPINNING\n```\nUSE IT BEFORE IT EXPIRES <t:1798358004:R>"
+        "asal": "Ragdoll Craft Sandbox (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-26T20:00:14Z",
+        "url": "https://www.roblox.com/events/6317705502920933971",
+        "teks": "Use code UPDATE6 for 1,000 coins."
        }
       ]
      }
     },
     {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "baru": true,
+     "code": "UPDATE5",
+     "reward": "1,000 coins",
      "resmi": true,
-     "s": "e2cfb3f747",
-     "putusan": "ok"
-    },
-    {
-     "code": "BYE_2026",
-     "reward": "5 Lucky Ability Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "326bb7724e",
-     "putusan": "ok"
-    },
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "26d191d375",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE_101",
-     "reward": "5 Lucky Style Spins",
-     "resmi": true,
-     "s": "fd34e0631d",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRY_CHRISTMAS",
-     "reward": "5 Lucky Style Spins",
-     "resmi": true,
-     "s": "f1b4fb3312",
-     "putusan": "ok"
-    },
-    {
-     "code": "LEAD_FEET_IS_BACK",
-     "reward": "5 Lucky Ability Spins",
-     "resmi": true,
-     "s": "674bb3700e",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "denSejak": "2026-12-26T16:52:37.522Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "resmi": true,
-     "date": "2026-12-26T16:29:06.142Z"
-    },
-    {
-     "code": "BYE_2026",
-     "reward": "5 Lucky Ability Spins",
-     "denSejak": "2026-12-26T16:52:37.522Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "resmi": true,
-     "date": "2026-12-26T16:29:06.142Z"
-    },
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "denSejak": "2026-12-26T16:52:37.522Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "resmi": true,
-     "date": "2026-12-26T16:29:06.142Z"
-    },
-    {
-     "code": "MOM_SAID_KEEP_SPINNING",
-     "reward": "5 Lucky Style Spins",
-     "sejak": "2026-12-26T19:54:23.894Z",
-     "endsAt": "2026-12-27T07:53:24.000Z",
-     "resmi": true,
-     "date": "2026-12-26T19:54:23.894Z"
-    }
-   ]
-  },
-  "roblox:stand-out": {
-   "nama": "STAND OUT",
-   "slug": "stand-out",
-   "pemain": 44276,
-   "jenis": "baru",
-   "sejak": "2026-12-26T20:08:09.740Z",
-   "kode": [
-    {
-     "code": "300KLIKESWOWREALEU",
-     "reward": null,
-     "baru": true,
-     "s": "d5869a0d12",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "THANKFULFORSTANDOUT",
-     "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
-     "s": "c2be4f8ed9",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "300KLIKESWOWREALEU",
-     "reward": "",
-     "denSejak": "2026-12-26T16:52:33.028Z",
-     "firstSeenAt": "2026-12-26T20:02:05.794Z",
-     "lemah": true,
-     "date": "2026-12-26T16:52:33.028Z"
-    }
-   ]
-  },
-  "roblox:half-punch": {
-   "nama": "Half Punch",
-   "slug": "half-punch",
-   "pemain": 34948,
-   "jenis": "baru",
-   "sejak": "2026-12-26T20:17:56.616Z",
-   "kode": [
-    {
-     "code": "SECRETLAB",
-     "reward": "1x Ultra Token",
-     "baru": true,
-     "resmi": true,
-     "s": "5eebfdc04c",
+     "s": "522b7dc6ad",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Half Punch #codes",
-        "waktu": "2026-12-26T20:02:02.639Z",
-        "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1586474192004448447",
-        "teks": "🎟️ NEW REDEEM CODE:\nSECRETLAB\nReward : 1x Ultra Token  @everyone"
+        "asal": "Ragdoll Craft Sandbox (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-19T20:00:25Z",
+        "url": "https://www.roblox.com/events/2576792011761910338",
+        "teks": "Use code UPDATE5 for 1,000 coins."
        }
       ]
      }
     },
     {
-     "code": "CHRISTMAS",
-     "reward": "1x Ultra Token",
-     "baru": true,
+     "code": "2.5KLIKES",
+     "reward": "1,250 free coins",
      "resmi": true,
-     "s": "9610a5fd7b",
-     "putusan": "ok"
-    },
-    {
-     "code": "GWENISTHEGOAT",
-     "reward": "1x Ultra Token",
-     "resmi": true,
-     "s": "dde53360fa",
-     "putusan": "ok"
-    },
-    {
-     "code": "100MVISITS",
-     "reward": "Double Earned Tokens x3",
-     "resmi": true,
-     "s": "5a2d200cc4",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "CHRISTMAS",
-     "reward": "1x Ultra Token",
-     "sejak": "2026-12-25T13:41:42.429Z",
-     "resmi": true,
-     "date": "2026-12-25T13:41:42.429Z",
-     "firstSeenAt": "2026-12-26T03:01:57.206Z",
-     "bulk": true
-    },
-    {
-     "code": "SECRETLAB",
-     "reward": "1x Ultra Token",
-     "sejak": "2026-12-26T20:02:02.639Z",
-     "resmi": true,
-     "date": "2026-12-26T20:02:02.639Z"
-    }
-   ]
-  },
-  "roblox:saber-simulator": {
-   "nama": "Saber Simulator",
-   "slug": "saber-simulator",
-   "pemain": 1843,
-   "jenis": "baru",
-   "sejak": "2026-12-26T20:08:09.740Z",
-   "kode": [
-    {
-     "code": "HAPPYHOLIDAYS26",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "47235483c6",
+     "s": "da17bd5220",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "…the shop. \n📈 Try to get to the top of the leaderboards!\n\nChange Log 🛠️\n🎄 Winter Event Pt 4\n🐶 Hatch Weekend (+1 Pet Hatch at Once)\n🥚 New Event Egg & Pets (New Secret)\n👥 New Classes (Snow Goddess & Frost Dragon)\n⚔️ New Sabers (Noel Starblade)\n🎁 New code \"HAPPYHOLIDAYS26\" \nTo see more detailed information, go to the #change-logs channel in our community!\n\nJoin the group HD Games. for an in-game reward:\n💰 20% Extra Coins\n⚡ Chat Tag\n👑 Name Tag \n\nMade by HD Games"
+        "teks": "A blocky ragdoll sandbox with 150+ mobs. Spawn anything, then launch it, blow it up and watch it fall apart chunk by chunk. Play solo or with friends!\n\n🎁 Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000! New code at 3K likes!\n\n🧟 150+ mobs: zombies, skeletons, dinosaurs, horror creatures, farm animals and more\n🧱 3D injuries: every hit carves real chunks out of the body\n💥 Guns, TNT, nukes, rockets and an orbital ra…"
        }
       ]
      }
     },
     {
-     "code": "DASHINGSNOW",
-     "reward": null,
-     "s": "8ffe329674",
+     "code": "2KLIKES",
+     "reward": "1,000",
+     "resmi": true,
+     "s": "dcc1a9101d",
      "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "A blocky ragdoll sandbox with 150+ mobs. Spawn anything, then launch it, blow it up and watch it fall apart chunk by chunk. Play solo or with friends!\n\n🎁 Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000! New code at 3K likes!\n\n🧟 150+ mobs: zombies, skeletons, dinosaurs, horror creatures, farm animals and more\n🧱 3D injuries: every hit carves real chunks out of the body\n💥 Guns, TNT, nukes, rockets and an orbital railgun\n🔥 Burn, freeze, shock, mel…"
+       }
+      ]
      }
     },
     {
-     "code": "HOLIDAY26",
-     "reward": null,
-     "s": "b586dbbf06",
+     "code": "UPDATE4",
+     "reward": "1,000 free coins",
+     "resmi": true,
+     "s": "299d93c163",
      "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ragdoll Craft Sandbox (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-12T20:00:55Z",
+        "url": "https://www.roblox.com/events/7954013297062314558",
+        "teks": "Use code UPDATE4 for 1,000 free coins!"
+       }
+      ]
      }
     },
     {
-     "code": "BLACKFRIDAY26",
-     "reward": null,
-     "s": "bedec13012",
+     "code": "1.5KLIKES",
+     "reward": "4 Field Glasses and 1 Ballstic Helmet",
+     "s": "7ac4275ea1",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "TURKEYTURKEY",
-     "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
-     "s": "8fd444833b",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
        "Roblox Den"
       ],
-      "hadiahSumber": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+      "hadiahSumber": "4 Field Glasses and 1 Ballstic Helmet",
       "resmi": []
      }
     },
     {
-     "code": "FRIDAYTHE13TH",
-     "reward": "35 Void Charms",
-     "s": "538c216938",
+     "code": "1KLIKES",
+     "reward": "500 Coins",
+     "s": "0491b94326",
      "bukti": {
       "sumber": [
-       "RoCodes.gg",
        "Roblox Den"
       ],
-      "hadiahSumber": "35 Void Charms",
+      "hadiahSumber": "500 Coins",
       "resmi": []
      }
     },
     {
-     "code": "LEAVESSS",
-     "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
-     "s": "db278b04c4",
+     "code": "RELEASE",
+     "reward": "250 Free Coins",
+     "s": "62f6bae011",
      "bukti": {
       "sumber": [
-       "RoCodes.gg",
        "Roblox Den"
       ],
-      "hadiahSumber": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
-      "resmi": []
-     }
-    },
-    {
-     "code": "BALLOON",
-     "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
-     "s": "985bd0c668",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HAUNTEDHOUSE31",
-     "reward": "31 Shiny, Rainbow, and Void Charms",
-     "s": "74d5f2a70b",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "31 Shiny, Rainbow, and Void Charms",
-      "resmi": []
-     }
-    },
-    {
-     "code": "JACKOLANTERN",
-     "reward": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
-     "s": "5f14293cbf",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+      "hadiahSumber": "250 Free Coins",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "HAPPYHOLIDAYS26",
-     "reward": "",
-     "firstSeenAt": "2026-12-26T20:02:05.794Z",
+     "code": "UPDATE6",
+     "reward": "1,000 coins",
+     "sejak": "2026-12-26T20:00:14.000Z",
      "resmi": true,
-     "date": "2026-12-26T20:02:05.794Z"
-    }
-   ]
-  },
-  "roblox:jujutsu-civilization": {
-   "nama": "Jujutsu Civilization",
-   "slug": "jujutsu-civilization",
-   "pemain": 5859,
-   "jenis": "susulan",
-   "sejak": "2026-12-26T19:07:30.909Z",
-   "kode": [
-    {
-     "code": "BALANCING",
-     "reward": "Likely rewards: 10 Gene Rerolls",
-     "s": "37b6d2fa22",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 10 Gene Rerolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "LITTLEDELAY!",
-     "reward": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
-     "s": "9ad500af51",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "10KLIKES!",
-     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
-     "s": "11d9683999",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRYFORDELAY!",
-     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
-     "s": "40a8027f9e",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "Likely rewards: 75 Gene Rerolls and 15 Pick Rerolls",
-     "s": "dfe5a9048d",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 75 Gene Rerolls and 15 Pick Rerolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "DomainsSoon",
-     "reward": "Likely rewards: 5 Gene Rerolls",
-     "s": "c8729ff497",
-     "putusan": "ok"
-    },
-    {
-     "code": "KENJAKU",
-     "reward": "Likely rewards: 25 Gene Rerolls and 10 Pick Rerolls",
-     "s": "9ff55532f9",
-     "putusan": "ok"
-    },
-    {
-     "code": "2000CCU!",
-     "reward": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
-     "s": "8e6f52049e",
-     "putusan": "ok"
-    },
-    {
-     "code": "1KLIKES",
-     "reward": "Likely rewards: 5 Pick Rerolls",
-     "s": "8cc1a2f207",
-     "putusan": "ok"
+     "date": "2026-12-26T20:00:14.000Z"
     }
    ]
   }

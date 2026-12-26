@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:12:25.684Z",
+ "updatedAt": "2026-12-26T20:42:36.647Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586474323823304715",
+  "1584114733475438642": "1586479265304813720",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586434184677695650",
@@ -42,15 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584636566972670017",
-   "waktu": "2026-12-21T18:19:58.690000+00:00",
-   "jenis": "follow",
-   "game": "mlbb",
-   "platform": "mobile",
-   "server": "Mobile Legends: Bang Bang #announcements",
-   "kandidat": []
-  },
   {
    "id": "1584636605996470277",
    "waktu": "2026-12-21T18:20:07.994000+00:00",
@@ -5506,19 +5497,18 @@
    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585443819279622194",
    "channelAsal": "TRENCH: DECAY #📢・announcements",
    "kode": [],
-   "gambar": 1,
-   "kanal": "1583839939781599292",
    "kandidat": [],
-   "cuplikan": "@Enlisted THE STORY IS OUT! ENJOY THE MASSIVE NEW LORE DROP AND CONTENT! ***GET YOUR FLAMETHROWERS TODAY!!!*** https://www.roblox.com/games/127608823846098/TRENCH-DECAY HOP IN THE GAME AND ILL RELEASE CODES IN <#1514007778140618883> [🔥FLAMETHROWERS] TRENCH: DECAY TRENCH: DECAY i",
+   "cuplikan": "@Enlisted THE STORY IS OUT! ENJOY THE MASSIVE NEW LORE DROP AND CONTENT! ***GET YOUR FLAMETHROWERS TODAY!!!*** https://www.roblox.com/games/127608823846098/TRENCH-DECAY HOP IN THE GAME AND ILL RELEASE CODES IN <#1514007778140618883>",
    "ai": true,
-   "gambarSejak": "2026-12-23T23:52:30.200Z",
    "ocr": {
     "selesai": true,
     "versi": 2,
     "tanpaKode": true,
     "waktu": "2026-12-24T00:18:06.431Z",
     "gambar": 1
-   }
+   },
+   "gambar": 1,
+   "kanal": "1583839939781599292"
   },
   {
    "id": "1585444120917446689",
@@ -5687,7 +5677,7 @@
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "<@&1511906922201350186> THE STORY IS OUT! ENJOY THE MASSIVE NEW LORE DROP AND CONTENT! ***GET YOUR FLAMETHROWERS TODAY!!!*** https://www.roblox.com/games/127608823846098/TRENCH-DECAY HOP IN THE GAME AND ILL RELEASE CODES IN <#1514007778140618883> [🔥FLAMETHROWERS] TRENCH: DECAY T",
+   "cuplikan": "<@&1511906922201350186> THE STORY IS OUT! ENJOY THE MASSIVE NEW LORE DROP AND CONTENT! ***GET YOUR FLAMETHROWERS TODAY!!!*** https://www.roblox.com/games/127608823846098/TRENCH-DECAY HOP IN THE GAME AND ILL RELEASE CODES IN <#1514007778140618883>",
    "dihapus": true
   },
   {
@@ -7231,7 +7221,7 @@
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space @everyoneJOIN NOW!!!!!! Throw An Egg Into Space Welcome to Throw An Egg Into Space! How to Play: 🥚 Throw your egg as high as you can 🎯 Tap the meter at the top for a PERFECT throw 🐣 Every egg lands and hatche",
+   "cuplikan": "https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space @everyoneJOIN NOW!!!!!!",
    "ai": true
   },
   {
@@ -7318,8 +7308,7 @@
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "🫟 ☠️ VENOM UPDATE OUT NOW!! https://www.roblox.com/games/2753915549/Blox-Fruits @everyone <@&587328173037846539> [🫟] Blox Fruits Welcome to Blox Fruits! Become a master swordsman or a powerful blox fruit user as you train to become the strongest player to ever live. You can cho",
-   "ai": true,
+   "cuplikan": "🫟 ☠️ VENOM UPDATE OUT NOW!! https://www.roblox.com/games/2753915549/Blox-Fruits @everyone <@&587328173037846539>",
    "dihapus": true
   },
   {
@@ -8722,25 +8711,12 @@
    "server": "SUPES",
    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745514614497321",
    "channelAsal": "SUPES #updates",
-   "kode": [
-    {
-     "code": "7000LIKES",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
-   "gambar": 1,
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "7000LIKES",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "https://www.roblox.com/games/83200528182906/SUPES SUPES [🎅UPDATE] New Code @ 15000 LIKES Last like goal code: 7000LIKES Powers are obtained by using Serum V << WELCOME TO SUPES, This is a open world fighting game where you fight to survive in the city. Gear yourself up, buy a ca",
+   "kandidat": [],
+   "cuplikan": "https://www.roblox.com/games/83200528182906/SUPES",
    "ai": true,
-   "gambarSejak": "2026-12-24T20:12:33.281Z",
    "ocr": {
     "selesai": true,
     "versi": 2,
@@ -8749,7 +8725,8 @@
     "jejak": [
      "SPES"
     ]
-   }
+   },
+   "gambar": 1
   },
   {
    "id": "1585750408582791181",
@@ -10861,7 +10838,7 @@
    "channelAsal": "Blox Fruits #announcements",
    "kode": [],
    "kandidat": [],
-   "cuplikan": "🫟 ☠️ VENOM UPDATE OUT NOW!! https://www.roblox.com/games/2753915549/Blox-Fruits @everyone @Member [🫟] Blox Fruits Welcome to Blox Fruits! Become a master swordsman or a powerful blox fruit user as you train to become the strongest player to ever live. You can choose to fight ag"
+   "cuplikan": "🫟 ☠️ VENOM UPDATE OUT NOW!! https://www.roblox.com/games/2753915549/Blox-Fruits @everyone @Member"
   },
   {
    "id": "1585938425385713716",
@@ -15868,58 +15845,11 @@
    "server": "Survive Dr. Doom",
    "url": "https://discord.com/channels/1579728667465224235/1579749106127998977/1586458760459722955",
    "channelAsal": "Survive Dr. Doom #announcements",
-   "kode": [
-    {
-     "code": "HAPPYHOLIDAYS",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "KRAMPUS",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "UPDATE5!",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "UPDATE5-15MIN",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "2.5KLIKES",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "HAPPYHOLIDAYS",
-     "status": "arsip"
-    },
-    {
-     "kode": "KRAMPUS",
-     "status": "arsip"
-    },
-    {
-     "kode": "UPDATE5!",
-     "status": "arsip"
-    },
-    {
-     "kode": "UPDATE5-15MIN",
-     "status": "arsip"
-    },
-    {
-     "kode": "2.5KLIKES",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "@everyone ODINBROTHERS UPDATE OUT NOW! https://www.roblox.com/games/96834120797459/Survive-Dr-Doom <#1579749134636810310> <#1579749191628882000> [❄️] Survive Dr Doom 💀 SURVIVE DR. DOOM 💀 🚨UPDATE 5 Added SOLSTICE, added WILDCARD, NEW BATTLEPASS, NEW LOBBY, NEW MAP, EXCLUSIVE SK",
+   "kandidat": [],
+   "cuplikan": "@everyone ODINBROTHERS UPDATE OUT NOW! https://www.roblox.com/games/96834120797459/Survive-Dr-Doom <#1579749134636810310> <#1579749191628882000>",
    "ai": true
   },
   {
@@ -16164,6 +16094,21 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Wait for your serv to restart.",
+   "ai": true
+  },
+  {
+   "id": "1586479265304813720",
+   "waktu": "2026-12-26T20:20:15.147Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1585784820246782042/1586478774315393110",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://www.tiktok.com/t/ZPFbwk9cY/ Watch the full video now! TikTok · slimemently",
    "ai": true
   }
  ]
