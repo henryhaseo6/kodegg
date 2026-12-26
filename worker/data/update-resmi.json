@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T04:06:52.148Z",
+ "updatedAt": "2026-12-26T04:12:24.429Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8369,6 +8369,40 @@
   ],
   "supes": [
    {
+    "id": "1586233582152720385",
+    "waktu": "2026-12-26T03:53:21.807Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586230415566446733",
+    "jenis": "update",
+    "judul": {
+     "id": "Spider diperkuat, shield dan sandevistan dilemahkan",
+     "en": "Spider buffed, shield and sandevistan nerfed"
+    },
+    "isi": {
+     "id": "Spider diperkuat banyak, sedangkan shield generator, supe jammer, dan sandevistan dilemahkan. Peluru kini tertahan bulletproof windows dari kedua sisi.",
+     "en": "Spider got a big buff, while the shield generator, supe jammer and sandevistan were nerfed. Bulletproof windows now stop bullets from both sides."
+    },
+    "rincian": {
+     "id": [
+      "Spider: lebih tanky, pukulan lebih keras dengan short dash, swinging jauh lebih murah, web shot lebih cepat dan besar, web bomb lebih besar dengan cooldown lebih singkat",
+      "Shield generator: lebih cepat rusak, penyembuhan lebih lambat, dan regen lebih lama",
+      "Supe jammer: lock on dan cooldown lebih lama, powers mati lebih singkat, tidak bisa mengunci orang yang ada di tanah",
+      "Sandevistan: jeda antar burst lebih lama, memperlambat supe lebih sedikit, lebih cepat overheat, dan memukul pemain menambah panas lebih banyak",
+      "Supe Slayer: tidak bisa dipakai di sandevistan, dan ada jeda 4 detik antara supe jamming seseorang dan memperlambat waktu. Mengambil Supe Slayer kedua kini menanyakan isi ulang nyawa atau tukar",
+      "Lainnya: dive bombsight memakai jauh lebih sedikit hp, animasi dan sfx super jump soldier man dibuat ulang, setting keep kit bandage ditambahkan, dan stash crate otomatis digeledah kecuali lockpick ada di tangan",
+      "Perbaikan: menembak menembus dinding, minigun keluar dari kepala, korblox rusak di classic avatars, pintu home vault macet, stomp di console, web dan afterimage di slow time, dan klakson ambiance"
+     ],
+     "en": [
+      "Spider: tankier, harder punches with a short dash, much cheaper swinging, faster and bigger web shots, a bigger web bomb with a shorter cooldown",
+      "Shield generator: breaks faster, heals slower and takes longer to regen",
+      "Supe jammer: longer lock on and cooldown, powers are off for less time, cannot lock onto people on the ground",
+      "Sandevistan: longer wait between bursts, slows supes less, overheats faster and hitting players heats it up more",
+      "Supe Slayer: cannot be used in sandevistan, and there is a 4 second wait between supe jamming someone and slowing time. Picking up a second one now asks whether to replenish lives or swap",
+      "Other: bombsight's dive costs far less hp, soldier man's super jump animations and sfx were reworked, a keep kit bandage setting was added, and stash crates are searched by default unless a lockpick is in your hand",
+      "Fixes: shooting through walls, minigun shots coming out of your head, korblox broken with classic avatars, stuck home vault doors, stomping on console, webs and afterimages in slow time, and car horn spam in ambiance"
+     ]
+    }
+   },
+   {
     "id": "1586049054255878155",
     "waktu": "2026-12-25T15:51:55.412Z",
     "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586059331072163871",
@@ -11533,7 +11567,8 @@
   "1586226406831034429": "41b51c3f0321",
   "1586231411654795408": "1e85c09cb6ad",
   "1586176873300589712": "778a8fa64171",
-  "1586232318598352490": "8b6d4036b4c0"
+  "1586232318598352490": "8b6d4036b4c0",
+  "1586233582152720385": "cf0cf7c2eeb3"
  },
  "ditahan": []
 }
