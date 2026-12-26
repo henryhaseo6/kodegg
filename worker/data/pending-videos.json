@@ -1,6 +1,78 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "draw-to-score",
+    "name": "Draw to Score!",
+    "displayName": "[SEASON 1] Draw to Score!",
+    "slug": "draw-to-score",
+    "players": 2069,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2069,
+    "newCodes": [
+      {
+        "code": "4KLIKES",
+        "reward": "FREE LUCKY SPINS",
+        "firstSeenAt": "2026-12-26T15:01:57.372Z",
+        "resmi": true,
+        "date": "2026-12-26T15:01:57.372Z"
+      },
+      {
+        "code": "2V2",
+        "reward": "FREE LUCKY SPINS",
+        "firstSeenAt": "2026-12-26T15:01:57.372Z",
+        "resmi": true,
+        "date": "2026-12-26T15:01:57.372Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-26T15:22:46.026Z",
+    "kodeResmi": [
+      "4KLIKES",
+      "2V2"
+    ],
+    "allCodes": [
+      "APOLOGY",
+      "4KLIKES",
+      "2V2"
+    ],
+    "displayCodes": [
+      {
+        "code": "4KLIKES",
+        "reward": "FREE LUCKY SPINS",
+        "isNew": true
+      },
+      {
+        "code": "2V2",
+        "reward": "FREE LUCKY SPINS",
+        "isNew": true
+      },
+      {
+        "code": "APOLOGY",
+        "reward": "Likely rewards: 10 Lucky Spins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "4KLIKES",
+        "reward": "FREE LUCKY SPINS",
+        "isNew": true
+      },
+      {
+        "code": "2V2",
+        "reward": "FREE LUCKY SPINS",
+        "isNew": true
+      },
+      {
+        "code": "APOLOGY",
+        "reward": "Likely rewards: 10 Lucky Spins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "retro-tower-defense",
     "name": "Retro Tower Defense",
     "displayName": "Retro Tower Defense",
