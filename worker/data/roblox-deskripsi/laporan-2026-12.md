@@ -6048,3 +6048,61 @@ Versi 2026-12-26 09:43 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut 'redeem codes' secara umum tanpa kode yang diumumkan, jadi tidak ada kode yang diambil.
 
+## 2026-12-26 12:12 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 8 kode · 5 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE10** · Toilet Masters Tower Defense — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **FUSION** · Train Your Pigeons — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CYBORG** · Train Your Pigeons — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERPATI50** · Train Your Pigeons — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERPATI100** · Train Your Pigeons — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Height RNG · 3722 pemain · [deskripsi](https://www.roblox.com/games/81184490179594/)
+Versi 2026-12-26 12:02 UTC · berubah +1/−1 baris
+  + `🎲 51 rarities, from a 1-stud Common to the 1-in-10-trillion ALPHA at over 30,000 studs tall`
+  − `🎲 51 rarities, from a 1-stud Common to the 1-in-100-billion ABSOLUTE at almost 10,000 studs tall`
+Kode:
+- **CHRISTMAS** — hadiah: 10,000 coins + 2x luck for 30 minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Pentolan · 5523 pemain · [deskripsi](https://www.roblox.com/games/115968176356639/)
+Versi 2026-12-26 12:02 UTC · berubah +1/−1 baris
+  + `🌐 Game language: Indonesian and English`
+  − `🌐 Game language: Indonesian`
+Kode:
+- **SORRY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BETA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari baris 'REDEEM CODE: SORRY and BETA'. Hadiah tidak disebut untuk kedua kode ini.
+
+### Toilet Masters Tower Defense · 10619 pemain · [deskripsi](https://www.roblox.com/games/78656041389908/)
+Versi 2026-12-26 12:02 UTC · berubah +8/−7 baris
+  + `🎈 UPDATE 10: 10M PARTY! You got us to 10 million visits, thank you! Build an army of Cameramen, Speakermen and TV Men and stop the toilets `
+  + `🎉 Pop balloons in any mode until January 23. 10 balloons make a 10M Crate, and Jubilee Titan Speakerman might be inside!`
+  + `❄️ Season 2: Deep Freeze has 50 new tiers. Chill Larry and Crimson Ice Camerawoman are free!`
+  + `🦾 New Godly! Injured Titan Cameraman 2.0 swaps his arm mid-battle: saw, acid cannon or claw.`
+  + `🔁 Macro: record a match you've beaten and it replays by itself.`
+  + `📜 13 new quests every day, plus big weekly ones.`
+  + `🚀 Win 15 matches by January 1, 4 PM UTC to get White Noise TV Man.`
+  + `🎟️ Code UPDATE10 in the Shop: 150 Coins and x2 Coins for 30 minutes!`
+  − `💥 RAID UPDATE! G-Toilet 5.0 is on YOUR side! Place and upgrade Cameramen, Speakermen and TV Men to defend your base against the Astro fleet`
+  − `🚀 Take on Juggernaut's Assault solo or with up to 3 friends. Battle 13 types of Astro enemies across 5 acts!`
+  − `🔥 Can you survive 80 waves in Act 5 and beat Juggernaut and two Destructors?`
+  − `🛡️ Soundwave and Explosive attacks deal 30% more damage against Astro Armor.`
+  − `⚡ 2 of the 12 new units are Godly! Summon G-Toilet 5.0 and clear Act 4 or 5 for a chance to get Juggernaut Astro Toilet.`
+  − `🛒 Spend Astro Cores on Astro Tech upgrades and G-Squad Crates.`
+  − `🎟️ Redeem RAIDS and ADMINABUSE in the Shop by December 31 (UTC) for 150 Coins each!`
+Kode:
+- BARU · **UPDATE10** — hadiah: 150 Coins and x2 Coins for 30 minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Tanda seru di akhir kalimat dianggap tanda baca kalimat, bukan bagian dari kode atau hadiah.
+
+### Train Your Pigeons · 7585 pemain · [deskripsi](https://www.roblox.com/games/123343012235169/)
+Versi 2026-12-26 12:02 UTC · berubah +1/−1 baris
+  + `CODE : FUSION, CYBORG, MERPATI50, MERPATI100`
+  − `CODE : SKYBOUND`
+Kode:
+- BARU · **FUSION** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CYBORG** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MERPATI50** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MERPATI100** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Empat kode dipisah koma pada baris 'CODE : ...'. Hadiah tidak disebut dalam deskripsi.
+

@@ -1,4 +1,142 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:toilet-masters-tower-defense": {
+   "nama": "Toilet Masters Tower Defense",
+   "slug": "toilet-masters-tower-defense",
+   "pemain": 10619,
+   "jenis": "baru",
+   "sejak": "2026-12-26T12:12:53.487Z",
+   "kode": [
+    {
+     "code": "UPDATE10",
+     "reward": "150 Coins and x2 Coins for 30 minutes",
+     "baru": true,
+     "resmi": true,
+     "s": "c02060caa6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…Cameraman 2.0 swaps his arm mid-battle: saw, acid cannon or claw.\n🔁 Macro: record a match you've beaten and it replays by itself.\n📜 13 new quests every day, plus big weekly ones.\n🚀 Win 15 matches by January 1, 4 PM UTC to get White Noise TV Man.\n\n🎟️ Code UPDATE10 in the Shop: 150 Coins and x2 Coins for 30 minutes!\n\n✨ Collect Shiny units, trade with friends and see how far you can go in Endless.\n👥 Join our group for a free coin chest in the lobby every day!\n👍 Like and ⭐ favorite the game!\n\n🎨 All assets in this game…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "UPDATE10",
+     "reward": "150 Coins and x2 Coins for 30 minutes",
+     "firstSeenAt": "2026-12-26T12:02:00.856Z",
+     "resmi": true,
+     "date": "2026-12-26T12:02:00.856Z"
+    }
+   ]
+  },
+  "roblox:train-your-pigeons": {
+   "nama": "Train Your Pigeons",
+   "slug": "train-your-pigeons",
+   "pemain": 7585,
+   "jenis": "baru",
+   "sejak": "2026-12-26T12:12:53.487Z",
+   "kode": [
+    {
+     "code": "FUSION",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "996dfec97d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…pigeons and unique cosmetics.\n🌟 Customize your pigeons with stylish flight trails.\n🏆 Become a legendary pigeon racer!\n\nEvery pigeon has its own story. Every race is a new adventure.\n\nCan your pigeons reach the top and become the legends of Skybound?\nCODE : FUSION, CYBORG, MERPATI50, MERPATI100\nThis game is still under development and is in beta."
+       }
+      ]
+     }
+    },
+    {
+     "code": "CYBORG",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "e1d5f073b2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…and unique cosmetics.\n🌟 Customize your pigeons with stylish flight trails.\n🏆 Become a legendary pigeon racer!\n\nEvery pigeon has its own story. Every race is a new adventure.\n\nCan your pigeons reach the top and become the legends of Skybound?\nCODE : FUSION, CYBORG, MERPATI50, MERPATI100\nThis game is still under development and is in beta."
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERPATI50",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "eb0cd7ec14",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…que cosmetics.\n🌟 Customize your pigeons with stylish flight trails.\n🏆 Become a legendary pigeon racer!\n\nEvery pigeon has its own story. Every race is a new adventure.\n\nCan your pigeons reach the top and become the legends of Skybound?\nCODE : FUSION, CYBORG, MERPATI50, MERPATI100\nThis game is still under development and is in beta."
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERPATI100",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "92443df0a8",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…cs.\n🌟 Customize your pigeons with stylish flight trails.\n🏆 Become a legendary pigeon racer!\n\nEvery pigeon has its own story. Every race is a new adventure.\n\nCan your pigeons reach the top and become the legends of Skybound?\nCODE : FUSION, CYBORG, MERPATI50, MERPATI100\nThis game is still under development and is in beta."
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "FUSION",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T12:02:00.856Z",
+     "resmi": true,
+     "date": "2026-12-26T12:02:00.856Z"
+    },
+    {
+     "code": "CYBORG",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T12:02:00.856Z",
+     "resmi": true,
+     "date": "2026-12-26T12:02:00.856Z"
+    },
+    {
+     "code": "MERPATI50",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T12:02:00.856Z",
+     "resmi": true,
+     "date": "2026-12-26T12:02:00.856Z"
+    },
+    {
+     "code": "MERPATI100",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T12:02:00.856Z",
+     "resmi": true,
+     "date": "2026-12-26T12:02:00.856Z"
+    }
+   ]
+  }
+ }
 }

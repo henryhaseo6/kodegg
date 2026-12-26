@@ -1,26 +1,11 @@
 {
- "dicoba": "2026-12-26T10:29:22.601Z",
+ "dicoba": "2026-12-26T12:01:37.559Z",
  "gagal": null,
  "kartu": [
   {
    "code": "SANTAHEARD",
    "status": "active",
    "terakhir": "2026-12-26T08:38:00.000Z"
-  },
-  {
-   "code": "KS27TGS",
-   "status": "active",
-   "terakhir": "2026-12-23T11:46:00.000Z"
-  },
-  {
-   "code": "FORTHEKINGDOM",
-   "status": "active",
-   "terakhir": "2026-12-23T11:47:00.000Z"
-  },
-  {
-   "code": "VIP777",
-   "status": "active",
-   "terakhir": "2026-12-23T11:47:00.000Z"
   },
   {
    "code": "WINTER1220",
@@ -78,9 +63,19 @@
    "terakhir": "2026-11-30T01:17:00.000Z"
   },
   {
+   "code": "KS27TGS",
+   "status": "unknown",
+   "terakhir": "2026-12-23T11:46:00.000Z"
+  },
+  {
    "code": "11OFFICIALSTORE08",
    "status": "unknown",
    "terakhir": "2026-11-08T12:07:00.000Z"
+  },
+  {
+   "code": "FORTHEKINGDOM",
+   "status": "unknown",
+   "terakhir": "2026-12-23T11:47:00.000Z"
   },
   {
    "code": "KS1104",
@@ -113,10 +108,15 @@
    "terakhir": "2026-10-13T06:33:00.000Z"
   },
   {
+   "code": "VIP777",
+   "status": "unknown",
+   "terakhir": "2026-12-23T11:47:00.000Z"
+  },
+  {
    "code": "Kingshot888",
    "status": "unknown",
    "terakhir": "2026-10-12T12:01:00.000Z"
   }
  ],
- "dibaca": "2026-12-26T10:29:22.601Z"
+ "dibaca": "2026-12-26T12:01:37.559Z"
 }

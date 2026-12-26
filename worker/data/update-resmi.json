@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:12:04.533Z",
+ "updatedAt": "2026-12-26T12:12:45.860Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2041,6 +2041,22 @@
     "isi": {
      "id": "Update-nya sudah rilis: bandara Singapore Changi dengan Skytrain, legacy aircraft B707-320, varian A330-900neo, evakuasi dari 9 natural disasters, event liburan terbatas menyelamatkan Natal bersama Santa, dan in-flight event Land the Plane.",
      "en": "The update is out: Singapore Changi airport with a Skytrain, the B707-320 legacy aircraft, the A330-900neo variant, 9 natural disasters to evacuate from, a limited-time holiday event to save Christmas with Santa, and the Land the Plane in-flight event."
+    }
+   }
+  ],
+  "camper-van": [
+   {
+    "id": "1586342494391157462",
+    "waktu": "2026-12-26T11:18:43.481Z",
+    "url": "https://www.roblox.com/events/4492806479834907282",
+    "jenis": "update",
+    "judul": {
+     "id": "New Year Update: Trailer Building dan New Destination",
+     "en": "New Year Update: Trailer Building and New Destination"
+    },
+    "isi": {
+     "id": "Pembaruan Trailer Building menghadirkan storage baru. Update ini juga menambah New Destination.",
+     "en": "The Trailer Building changes bring new storage. The update also adds a New Destination."
     }
    }
   ],
@@ -7062,6 +7078,20 @@
   ],
   "raise-an-ant-colony": [
    {
+    "id": "1586353118260826100",
+    "waktu": "2026-12-26T12:00:56.409Z",
+    "url": "https://www.roblox.com/events/7249103602736824994",
+    "jenis": "update",
+    "judul": {
+     "id": "New Jungle Map, boss baru, dan Secret Dungeon",
+     "en": "New Jungle Map, a new boss and Secret Dungeon"
+    },
+    "isi": {
+     "id": "Update ini juga menambah New Species, Limited Cosmetics, 2 Mystery Quests, dan 2 secret titles, disertai perbaikan bug dan pathfinding yang lebih baik.",
+     "en": "The update also adds New Species, Limited Cosmetics, 2 Mystery Quests and 2 secret titles, along with bug fixes and improved pathfinding."
+    }
+   },
+   {
     "id": "1583816280517961261",
     "waktu": "2026-12-19T12:00:27.159Z",
     "url": "https://www.roblox.com/events/4760095256976950015",
@@ -8167,6 +8197,22 @@
     "besar": true
    }
   ],
+  "steal-a-balut": [
+   {
+    "id": "1586352950765491068",
+    "waktu": "2026-12-26T12:00:16.475Z",
+    "url": "https://www.roblox.com/events/6624727927380640511",
+    "jenis": "update",
+    "judul": {
+     "id": "Pasko sa Baguio: zone baru dan New Years Egg",
+     "en": "Pasko sa Baguio: a new zone and New Years Egg"
+    },
+    "isi": {
+     "id": "Update ini akan menghadirkan zone baru dengan 12 pet baru dan guard baru. Ada juga New Years Egg berisi 6 pet yang bisa ditunggangi.",
+     "en": "The update will add a new zone with 12 new pets and a new guard. There is also the New Years Egg with 6 pets you can ride."
+    }
+   }
+  ],
   "steal-a-dumpling": [
    {
     "id": "1583823914533562250",
@@ -9217,6 +9263,20 @@
    }
   ],
   "toilet-masters-tower-defense": [
+   {
+    "id": "1586352981598521243",
+    "waktu": "2026-12-26T12:00:23.826Z",
+    "url": "https://www.roblox.com/events/5290689507193127511",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 10 Season 2: Deep Freeze bawa 8 unit baru",
+     "en": "Update 10 Season 2: Deep Freeze brings 8 new units"
+    },
+    "isi": {
+     "id": "Ada Season Pass 50 tier dan Godly baru Injured Titan Cameraman 2.0 di banner. 10M Crate berpeluang didapat dengan memenangkan match, dan 65 unit lama mendapat efek serangan serta model baru.",
+     "en": "There is a 50-tier Season Pass and a new Godly, Injured Titan Cameraman 2.0, on the banner. Winning matches gives a chance at the 10M Crate, and 65 older units get new attack effects and models."
+    }
+   },
    {
     "id": "1583484013359138724",
     "waktu": "2026-12-18T14:00:08.495Z",
@@ -10301,7 +10361,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1586353118260826100",
+   "waktu": "2026-12-26T12:00:56.409Z",
+   "game": "raise-an-ant-colony",
+   "platform": "roblox",
+   "server": "Raise an Ant Colony (event Roblox)",
+   "url": "https://www.roblox.com/events/7249103602736824994",
+   "situs": true,
+   "event": true,
+   "cuplikan": "NEW UPDATE NEW MAP + NEW BOSS With this new update we bring: -New Jungle Map! 🦜 -Secret Dungeon! 🙈 -New Species! 👀 -Limited Cosmetics! 👒 -2 New Mystery Quests! 🔎 -2 New secret titles! 📌 Improvements: -Quality of life additions -Bug fixes 🐛 -Improved pathfinding Thanks for all the feedback and",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "JUNGLE",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -11795,7 +11875,12 @@
   "1586344580775813225": "fbb428cf8e6d",
   "1584500751160447097": "840d657a9b73",
   "1586353564350152745": "15422906e5c3",
-  "1586353639713415179": "716ef674ba30"
+  "1586353639713415179": "716ef674ba30",
+  "1586353079082104218": "77e87f797dbe",
+  "1586352981598521243": "3a6b265547fb",
+  "1586353118260826100": "810415dfa78a",
+  "1586352950765491068": "f79977cc1185",
+  "1586342494391157462": "2d947aa19aa3"
  },
  "ditahan": []
 }
