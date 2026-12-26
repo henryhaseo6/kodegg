@@ -4,7 +4,7 @@
 // angka berubah di update berikutnya, yang dipakai yang TERBARU. Gambar tier list milik developer:
 // ditulis ulang sebagai teks, tak diunggah. Tiga gambar cara menukar dan tabel hadiah gratis: screenshot
 // pemilik situs dari dalam game, 23 Des 2026 (dipotong supaya nama pemain di chat tak ikut). Ditambah #announcements, #codes, dan
-// #update-log 25 Des 2026, serta event Roblox "GUILD REWORK!".
+// #update-log 25 dan 26 Des 2026, serta event Roblox "GUILD REWORK!".
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -18,17 +18,12 @@ export default {
       en: "The official tier list, summon prices, pity, raid drop rates and auction rules for Anime Pixel Legends.",
     },
   },
-  diperbarui: "2026-12-25T16:38:00Z",
+  diperbarui: "2026-12-26T17:47:00Z",
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
   },
   mendatang: [
-    {
-      sampai: "2026-12-27T16:00:00Z",
-      id: ["Raid Owl Empress dan Guild rework, 26 Desember 23.00 WIB", "Keduanya diumumkan developer pada 25 Desember, bersama beberapa perbaikan kenyamanan. Jamnya dari event Guild rework di Roblox."],
-      en: ["Owl Empress raid and Guild rework, 26 December 16:00 UTC", "Both were announced by the developer on 25 December, along with some quality of life improvements. The time comes from the Guild rework event on Roblox."],
-    },
     {
       sampai: "2027-01-02T23:59:00Z",
       id: ["Event Pixelmas sampai 2 Januari", "Kerjakan quest harian untuk mengumpulkan Frost Shards, lalu tukar di Pixelmas Event Shop atau pakai untuk membuka Frost Crystals."],
@@ -41,6 +36,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "MASKSANDREAPERS", id: "MASKS, AND, dan REAPERS disambung tanpa spasi", en: "MASKS, AND and REAPERS joined together, no spaces" },
     { kode: "MERRYCHRISTMAS", id: "MERRY dan CHRISTMAS disambung tanpa spasi", en: "MERRY and CHRISTMAS joined together, no space" },
     { kode: "PIXELMAS", id: "PIXEL dan MAS disambung, huruf besar semua", en: "PIXEL and MAS joined together, all capitals" },
     { kode: "CONTRACTQUEEN", id: "CONTRACT dan QUEEN disambung tanpa spasi", en: "CONTRACT and QUEEN joined together, no space" },
@@ -130,9 +126,9 @@ export default {
       ket: { id: "Jumlah dan waktu dari update log resmi.", en: "Counts and timers from the official update log." },
       baris: [
         { nama: "World Boss", id: "Muncul tiap 6 jam dan bertahan 1 jam. Satu boss dengan 1 BILLION HP untuk semua server. Isi loot bag tergantung damage-mu, dengan tambahan untuk 10 besar.", en: "Shows up every 6 hours and stays for 1 hour. One boss with 1 BILLION HP for every server. Loot bags depend on your damage, with extra for the top 10." },
-        { nama: "Twin Devils", id: "Dua boss sekaligus. Kalau salah satunya di bawah 30% HP, keduanya menyatu. Semua drop-nya LIMITED.", en: "Two bosses at once. When one drops below 30% HP they fuse. All their drops are LIMITED." },
+        { nama: "Owl Empress", id: "Raid dua fase yang menggantikan Twin Devils sejak 26 Desember, dengan lima equipment baru dan Secret Mask of the Owl Empress.", en: "A two-phase raid that replaced Twin Devils on 26 December, with five new equipment pieces and the Secret Mask of the Owl Empress." },
         { nama: "Elemental Rush", id: "5 boss, masing-masing 3 kemenangan per hari. Elemental Keys membuka boss mana pun kapan saja dan bisa di-trade.", en: "5 bosses, 3 wins a day each. Elemental Keys let you fight any of them anytime and can be traded." },
-        { nama: "Guild Boss", id: "Bertingkat NORMAL, HARD, dan NIGHTMARE, sampai 3 Guild Loot Bag per hari. Semua anggota dapat loot, juga yang tidak ikut menyerang.", en: "Comes in NORMAL, HARD and NIGHTMARE, with up to 3 Guild Loot Bags a day. Every member gets loot, even without attacking." },
+        { nama: "Guild Boss", id: "Bertingkat NORMAL, HARD, dan NIGHTMARE, sampai 3 Guild Loot Bag per hari. Semua anggota dapat loot, juga yang tidak ikut menyerang. Guild rework 26 Desember menambah Weekly Guild Bosses.", en: "Comes in NORMAL, HARD and NIGHTMARE, with up to 3 Guild Loot Bags a day. Every member gets loot, even without attacking. The 26 December Guild rework added Weekly Guild Bosses." },
         { nama: "Boss Rush", id: "AUTO CONTINUE lanjut sendiri setelah 15 detik kalau tidak ada yang menjawab.", en: "AUTO CONTINUE moves on by itself after 15 seconds if nobody answers." },
       ],
     },
@@ -164,7 +160,8 @@ export default {
       baris: [
         { nama: "Pet Skins", id: "Menambah HP dan ATK pet: Rare 2%, Epic 4%, Legendary 6%, Mythic 8%. Dibuka dengan Pet Capsule Tokens.", en: "Boost your pet's HP and ATK: Rare 2%, Epic 4%, Legendary 6%, Mythic 8%. Opened with Pet Capsule Tokens." },
         { nama: "Food", id: "10 makanan dari 30 bahan, menguatkan seluruh tim. Makanan yang sama bisa ditumpuk: tiap satu menambah 1 jam, paling lama 5 jam.", en: "10 foods from 30 ingredients that buff your whole team. The same food stacks: each one adds 1 hour, up to 5 hours." },
-        { nama: "Guild", id: "Sampai 60 anggota, rank D sampai X. Daily check-in memberi 10 Guild Tokens.", en: "Up to 60 members, ranked D to X. A daily check-in gives 10 Guild Tokens." },
+        { nama: "Guild", id: "Sampai 60 anggota, rank D sampai X. Sejak Guild rework 26 Desember, guild bisa naik sampai Level 75, dengan 15 Guild Skills di tiga skill tree dan Daily Guild Quests. Hadiah check-in juga ditingkatkan.", en: "Up to 60 members, ranked D to X. Since the Guild rework on 26 December, guilds can progress up to Level 75, with 15 Guild Skills across three skill trees and Daily Guild Quests. Check-in rewards were improved too." },
+        { nama: "Reaper Season", id: "Mulai 26 Desember, dengan Guild Pass 30 tier yang hadiahnya bisa diulang.", en: "Started on 26 December, with a 30-tier Guild Pass and repeatable rewards." },
         { nama: "Friend Boost", id: "Sampai +20% gems.", en: "Up to +20% gems." },
       ],
     },

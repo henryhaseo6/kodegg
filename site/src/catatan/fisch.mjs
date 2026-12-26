@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Fisch (Roblox, Fisching). Bahan: #updates, #announcements, #sub-announcements, dan #qa-alerts Discord resminya
-// (sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026; kodenya di worker/src/riwayat-fisch.mjs), serta event dan galeri resminya di
+// (sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026, ditambah #updates 26 Des 2026; kodenya di worker/src/riwayat-fisch.mjs), serta event dan galeri resminya di
 // Roblox (API publik, 24 Des 2026).
 //
 // Wiki resminya (fischipedia.org) melarang bot dan berlisensi CC BY-NC-SA: cuma ditaut, tidak disalin. Tidak ada tier list atau angka
@@ -26,7 +26,7 @@ export default {
   },
   gambarMilik: "Fisching",
   gambarAsal: t("dari event dan galeri resminya di Roblox", "comes from its official Roblox events and gallery"),
-  diperbarui: "2026-12-24T18:04:00Z",
+  diperbarui: "2026-12-26T17:47:00Z",
   ringkas: t(
     "Fisch adalah game memancing dan petualangan di Roblox dari Fisching. Kamu menangkap ikan langka, mengumpulkan rod, dan menjelajahi pulau sampai dasar laut. Game ini genap berusia dua tahun pada Oktober 2026, sudah melewati 5,3 miliar kunjungan, dan mendapat update hampir setiap Sabtu. Event yang sedang berjalan adalah Fischmas 3.",
     "Fisch is a fishing and adventure game on Roblox by Fisching. You catch rare fish, collect rods and explore everything from islands to the sea floor. It turned two in October 2026, has passed 5.3 billion visits and gets an update almost every Saturday. The current event is Fischmas 3.",
@@ -163,6 +163,7 @@ export default {
         { nama: "Idol Taiga", id: "Jinakkan di Skycrest dengan Firefly saat Tropical Squall, setelah Idol Favor cukup.", en: "Tame it in Skycrest with Fireflies during a Tropical Squall, once you have enough Idol Favor." },
         { nama: "Budling", id: "Antar Budling melewati jembatan di Living Garden tanpa menyentuh air.", en: "Escort Budling across the bridges of the Living Garden without touching water." },
         { nama: "Miso", id: "Kucing Nate, dari quest Nate di Sunstone.", en: "Nate's cat, from Nate's quest in Sunstone." },
+        { nama: "Him", id: "Serahkan ikan \"Him\" ke Divine Hunter. Bisa sejak update 26 Desember.", en: "Offer the \"Him\" fish to the Divine Hunter. Possible since the 26 December update." },
       ],
     },
     {
