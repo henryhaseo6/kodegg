@@ -139,12 +139,12 @@ export default {
     },
     {
       judul: t("Season 3: Deep Freeze", "Season 3: Deep Freeze"),
-      ket: t("4 Desember 2026 sampai 1 Januari 2027.", "4 December 2026 to 1 January 2027."),
+      ket: t("4 Desember 2026 sampai 1 Januari 2027. Bonus 2x Season XP berhenti Senin, 28 Desember pukul 15.00 WIB.", "4 December 2026 to 1 January 2027. The 2x Season XP bonus ends on Monday, 28 December at 08:00 UTC."),
       baris: [
         { nama: "Season Pass", id: "40 tier, lalu 60 hadiah bonus gratis untuk semua pemain.", en: "40 tiers, then 60 bonus rewards that are free for everyone." },
         { nama: "Frostbreaker", id: "Class Legendary dengan Frozen Orb dan Frost Wyrm. Ultimate-nya membekukan semua zombie di map.", en: "A Legendary class with a Frozen Orb and a Frost Wyrm. Its Ultimate freezes every zombie on the map." },
         { nama: "Frost Star Egg", id: "5 pet musim dingin: Snowman, Penguin, Husky Pup, Yeti Cub, dan Glacier Drake.", en: "5 winter pets: Snowman, Penguin, Husky Pup, Yeti Cub and Glacier Drake." },
-        { nama: t("Akhir pekan terakhir", "The final weekend"), id: "2x Season XP dari tiap run dan quest, sampai Senin, 28 Desember 2026 pukul 15.00 WIB.", en: "2x Season XP from every run and from quests, until Monday, 28 December 2026 at 08:00 UTC." },
+        { nama: t("Akhir pekan terakhir", "The final weekend"), id: "2x Season XP dari tiap run dan quest, sampai Senin, 28 Desember 2026.", en: "2x Season XP from every run and from quests, until Monday, 28 December 2026." },
       ],
     },
     {
