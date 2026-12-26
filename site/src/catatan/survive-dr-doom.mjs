@@ -1,11 +1,12 @@
 // Catatan KodeGG untuk Survive Dr Doom (Roblox, grup Highlands St 41864646). Bahan: #announcements, #updates, #codes, dan
-// #common-questions Discord resminya (8 sampai 25 Des 2026, diekspor pemilik situs 25 Des 2026; kodenya di
-// worker/src/pengumuman-manual.mjs), serta deskripsi dan event resminya di Roblox (API publik, 25 Des 2026).
+// #common-questions Discord resminya (8 sampai 26 Des 2026: ekspor pemilik situs 25 Des 2026, lalu pengumuman yang dibaca bot; kodenya di
+// worker/src/pengumuman-manual.mjs), serta deskripsi dan event resminya di Roblox (API publik, 26 Des 2026).
 //
 // Peluang spin, pity, dan level Solstice dibaca dari screenshot layar CLASSES yang dipasang developer di #common-questions 20 Des;
 // update 24 Des menulis "Cleaner spin odds" tanpa angka, jadi tanggalnya ditulis di halaman. Bonus class level dari update 12 Des;
 // Solstice di screenshot itu punya bonus sendiri.
 // Update 12 Des berjudul "UPDATE 5" di Discord, tapi event Roblox-nya "Update 4" dan kode UPDATE5! baru keluar 18 Des: ditulis Update 4.
+// Kartu Roblox di pengumuman Update 6 masih memuat deskripsi Update 5, jadi kode di kartu itu sudah mati (24 Des).
 // Jam: tengah malam EST = 05.00 UTC, 2 PM EST = 19.00 UTC. Akhir North Pole Village = 14 hari dari 18 Des, hitungan kami.
 // Sengaja TIDAK ditulis: harga Robux dan pass berbayar, ajakan mengikuti akun demi kode. Gambar galeri yang memuat karakter lain
 // tak dipakai. Tak ada yang diuji di dalam game.
@@ -17,8 +18,8 @@ export default {
   halaman: {
     topik: t("Class, Peluang Spin & Mode", "Classes, Spin Odds & Modes"),
     update: t(
-      "Update Survive Dr Doom terbaru: Ultron kembali, rework class, Holiday Update dengan Solstice, dan mode spesial.",
-      "The latest Survive Dr Doom updates: Ultron's return, the class reworks, the Holiday Update with Solstice and special modes.",
+      "Update Survive Dr Doom terbaru: Update 6 dengan God of Stories dan Allfather, mode Incursion, map Asgard, dan rework class.",
+      "The latest Survive Dr Doom updates: Update 6 with God of Stories and Allfather, the Incursion mode, the Asgard map and class reworks.",
     ),
     panduan: t(
       "Peluang spin dan pity Survive Dr Doom, jurus tiap class, bonus level, mode spesial, map, dan cara menghadapi Doom.",
@@ -27,54 +28,60 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-26T03:24:00Z",
+  diperbarui: "2026-12-26T19:25:00Z",
   ringkas: t(
-    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 2,3 juta kali. Kodenya memberi Lucky Spin.",
-    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 2.3 million visits. Its codes give Lucky Spins.",
+    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 2,7 juta kali. Kodenya memberi Lucky Spin.",
+    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 2.7 million visits. Its codes give Lucky Spins.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T05:00:00Z",
-      id: ["Ultron dan kode GOODLUCK berakhir", "Keduanya selesai 26 Desember pukul 12.00 WIB, tepat saat Hari Natal berakhir di waktu EST. Tukarkan GOODLUCK sebelum itu untuk 5 Lucky Spin."],
-      en: ["Ultron and the GOODLUCK code end", "Both end on 26 December at 05:00 UTC, when Christmas Day ends in EST. Redeem GOODLUCK before then for 5 Lucky Spins."],
-    },
-    {
-      sampai: "2026-12-26T19:00:00Z",
-      id: ["Solstice keluar dari spin", "Class terbatas ini pergi 27 Desember pukul 02.00 WIB. Yang sudah kamu dapat tetap milikmu."],
-      en: ["Solstice leaves the spins", "The limited class leaves on 26 December at 19:00 UTC. If you already own him, you keep him."],
+      sampai: "2026-12-27T19:00:00Z",
+      id: ["Kode YUKON100 hanya sampai 28 Desember, 02.00 WIB", "Kode ini memberi 5 Lucky Spin dan berlaku sehari saja."],
+      en: ["The YUKON100 code ends on 27 December, 19:00 UTC", "It gives 5 Lucky Spins and lasts for one day only."],
     },
     {
       sampai: "2027-01-02T19:00:00Z",
-      id: ["God of Stories, mulai 27 Desember 02.00 WIB", "Event berikutnya sudah terjadwal di halaman Roblox resminya, dengan nama God of Stories Loki. Isinya belum diumumkan."],
-      en: ["God of Stories, from 26 December 19:00 UTC", "The next event is already scheduled on the official Roblox page under the name God of Stories Loki. Its contents have not been announced."],
+      id: ["God of Stories dan Allfather sampai 3 Januari, 02.00 WIB", "Setelah itu kedua class terbatas ini tidak lagi keluar dari spin. Kode ODINBROTHERS dan UPDATE6-15MIN berakhir di jam yang sama."],
+      en: ["God of Stories and Allfather until 2 January, 19:00 UTC", "After that these two limited classes leave the spins. The codes ODINBROTHERS and UPDATE6-15MIN end at the same time."],
+    },
+    {
+      sampai: "2027-01-02T19:00:00Z",
+      id: ["Mad Titan, mulai 3 Januari 02.00 WIB", "Event berikutnya sudah terjadwal di halaman Roblox resminya dengan nama ini. Isinya belum diumumkan."],
+      en: ["Mad Titan, from 2 January 19:00 UTC", "The next event is already scheduled on the official Roblox page under this name. Its contents have not been announced."],
     },
   ],
   ejaan: [
+    { kode: "ODINBROTHERS", id: "ODIN dan BROTHERS disambung tanpa spasi", en: "ODIN and BROTHERS joined with no space" },
+    { kode: "UPDATE6-15MIN", id: "UPDATE6, tanda hubung, lalu 15MIN, tanpa spasi", en: "UPDATE6, a hyphen, then 15MIN, with no spaces" },
+    { kode: "YUKON100", id: "YUKON lalu angka 100, tanpa spasi", en: "YUKON then the number 100, with no space" },
     { kode: "12KLIKES", id: "angka 12, huruf K, lalu LIKES tanpa spasi", en: "the number 12, the letter K, then LIKES with no space" },
     { kode: "11KLIKES", id: "angka 11, huruf K, lalu LIKES tanpa spasi", en: "the number 11, the letter K, then LIKES with no space" },
-    { kode: "GOODLUCK", id: "GOOD dan LUCK disambung tanpa spasi", en: "GOOD and LUCK joined with no space" },
   ],
   ditolak: t(
-    "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Kode update baru bisa dipakai sesudah kamu bermain 10 menit, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
-    "Like codes in this game die quickly: each one ends once the game gains 2,000 likes past the number in its name. Update codes only work after 10 minutes of play, and some codes need you to be in the Roblox group.",
+    "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
+    "Like codes in this game die quickly: each one ends once the game gains 2,000 likes past the number in its name. Since Update 6 you must be level 5 to redeem codes. UPDATE6-15MIN also asks you to stay 15 minutes in one server, and some codes need you to be in the Roblox group.",
   ),
   tabel: [
     {
       judul: t("Peluang spin biasa", "Normal spin odds"),
-      ket: t("Dari layar CLASSES yang dibagikan developer 20 Desember 2026. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. Odds can change after an update."),
+      ket: t("Dari layar CLASSES yang dibagikan developer 20 Desember 2026. Dua class terbatasnya dari catatan Update 6, 26 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
       kolom: { id: ["Rarity", "Peluang"], en: ["Rarity", "Chance"] },
       data: {
-        id: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1,3%"], ["Mythical", "0,5%"], ["Cosmic", "0,1%"], ["Solstice", "0,1%, terbatas"]],
-        en: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1.3%"], ["Mythical", "0.5%"], ["Cosmic", "0.1%"], ["Solstice", "0.1%, limited"]],
+        id: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1,3%"], ["Mythical", "0,5%"], ["Cosmic", "0,1%"], ["God of Stories", "0,1%, terbatas"], ["Allfather", "0,1%, terbatas"]],
+        en: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1.3%"], ["Mythical", "0.5%"], ["Cosmic", "0.1%"], ["God of Stories", "0.1%, limited"], ["Allfather", "0.1%, limited"]],
       },
     },
     {
       judul: t("Jurus tiap class", "What each class does"),
-      ket: t("Hanya class yang dijelaskan di catatan update resmi, 12 sampai 24 Desember 2026.", "Only the classes explained in the official update notes, 12 to 24 December 2026."),
+      ket: t("Hanya class yang dijelaskan di catatan update resmi, 12 sampai 26 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
       kolom: { id: ["Class", "Jurus"], en: ["Class", "Moves"] },
       data: {
         id: [
-          ["Solstice", "Terbatas. Sun Fists, Comet, Sun Lance, Supernova. Isi meter dengan damage, lalu tekan Z sekali per ronde untuk The Void"],
+          ["God of Stories", "Terbatas. Plot Twist, Unwrite, Full Stop, World Tree. Di level 3: Timeline Crash"],
+          ["Allfather", "Terbatas. Storm Cleave, Lightning Rush, Godbolt, Thunder Rift. Di level 3: Storm King"],
+          ["Arch Sorcerer", "Mandala Discs, dan Sling Ring yang membuat Doom jatuh lewat trapdoor. Di level 3: Infinite Selves dan Portal Storm"],
+          ["Overmind", "Legion Strike di tombol X, tanpa pukulan klik kiri lagi. Drone bertahan dua kali lebih lama sejak Update 6"],
+          ["Solstice", "Terbatas, sudah keluar dari spin 26 Desember. Sun Fists, Comet, Sun Lance, Supernova. Isi meter dengan damage, lalu tekan Z sekali per ronde untuk The Void"],
           ["Chaos Witch", "Mythical. M1 Hex Bolts, tahan Q untuk Chaos Grip, tahan R untuk Scarlet Nova"],
           ["Wildcard", "Rare. Q Grand Finale, R Vanishing Act, F Full Deck"],
           ["Size Shifter", "Ant Rush: mengecil, menerjang, lalu uppercut. Giant Man: membesar, menginjak, lalu menendang Doom melintasi map"],
@@ -84,7 +91,11 @@ export default {
           ["Ring Master", "Tahan Ring Shield untuk menangkis dari semua sisi sampai pecah"],
         ],
         en: [
-          ["Solstice", "Limited. Sun Fists, Comet, Sun Lance, Supernova. Fill the meter with damage, then press Z once a round for The Void"],
+          ["God of Stories", "Limited. Plot Twist, Unwrite, Full Stop, World Tree. At level 3: Timeline Crash"],
+          ["Allfather", "Limited. Storm Cleave, Lightning Rush, Godbolt, Thunder Rift. At level 3: Storm King"],
+          ["Arch Sorcerer", "Mandala Discs, and a Sling Ring that drops Doom through a trapdoor. At level 3: Infinite Selves and Portal Storm"],
+          ["Overmind", "Legion Strike on X, with no more left click punch. Drones last twice as long since Update 6"],
+          ["Solstice", "Limited, left the spins on 26 December. Sun Fists, Comet, Sun Lance, Supernova. Fill the meter with damage, then press Z once a round for The Void"],
           ["Chaos Witch", "Mythical. M1 Hex Bolts, hold Q for Chaos Grip, hold R for Scarlet Nova"],
           ["Wildcard", "Rare. Q Grand Finale, R Vanishing Act, F Full Deck"],
           ["Size Shifter", "Ant Rush: shrink, race in, then uppercut. Giant Man: grow, stomp, then boot Doom across the map"],
@@ -99,12 +110,12 @@ export default {
   angka: [
     {
       judul: t("Lucky Spin, pity, dan spin gratis", "Lucky Spins, pity and free spins"),
-      ket: t("Dari layar CLASSES 20 Desember, update 24 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 December update and the official game description."),
+      ket: t("Dari layar CLASSES 20 Desember, update 24 dan 26 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
       baris: [
         { nama: "Lucky Spin", id: "Selalu memberi Epic atau lebih tinggi, dengan peluang Mythical 10x.", en: "Always gives Epic or better, with 10x Mythical luck." },
         { nama: t("Pity Mythic", "Mythic pity"), id: "Hitungannya sampai 400.", en: "The counter goes up to 400." },
         { nama: t("Pity Cosmic", "Cosmic pity"), id: "Hitungannya sampai 600.", en: "The counter goes up to 600." },
-        { nama: "Ultron", id: "0,1% di spin biasa dan 2% di Lucky Spin, sampai Hari Natal berakhir.", en: "0.1% on a normal spin and 2% on a Lucky Spin, until Christmas Day ends." },
+        { nama: t("God of Stories dan Allfather", "God of Stories and Allfather"), id: "0,1% di spin biasa dan 2% di Lucky Spin, sampai 2 Januari siang waktu EST.", en: "0.1% on a normal spin and 2% on a Lucky Spin, until the afternoon of 2 January EST." },
         { nama: t("Class terbatas", "Limited classes"), id: "Tidak bisa dobel: class terbatas yang sudah kamu punya tidak akan keluar lagi.", en: "No duplicates: you can't roll a limited class you already own." },
         { nama: t("Spin gratis", "Free spins"), id: "1 spin tiap 10 menit, ditambah 1 spin kalau kamu memberi like dan bergabung dengan grupnya.", en: "1 spin every 10 minutes, plus 1 spin for liking the game and joining the group." },
       ],
@@ -117,6 +128,9 @@ export default {
         { nama: "LV 2", id: "-10% Cooldown.", en: "-10% Cooldowns." },
         { nama: "LV 3", id: "Satu jurus baru untuk class itu.", en: "One new move for that class." },
         { nama: "Solstice", id: "Punya bonusnya sendiri: Burning Lance, Nova yang memperlambat Doom, lalu jurus Second Sun.", en: "Has its own bonuses: Burning Lance, a Nova that slows Doom, then the Second Sun move." },
+        { nama: "God of Stories", id: "Jurus level 3: Timeline Crash.", en: "Level 3 move: Timeline Crash." },
+        { nama: "Allfather", id: "Jurus level 3: Storm King.", en: "Level 3 move: Storm King." },
+        { nama: "Arch Sorcerer", id: "Jurus level 3: Infinite Selves dan Portal Storm.", en: "Level 3 moves: Infinite Selves and Portal Storm." },
         { nama: "Wildcard", id: "Jurus level 3: Wild Ride.", en: "Level 3 move: Wild Ride." },
         { nama: "Chaos Witch", id: "Jurus level 3: The Hex.", en: "Level 3 move: The Hex." },
         { nama: "Visor", id: "Jurus level 3: Optic Boost, pengganti Death Spin.", en: "Level 3 move: Optic Boost, which replaced Death Spin." },
@@ -124,33 +138,45 @@ export default {
     },
     {
       judul: t("Menghadapi Dr. Doom", "Facing Dr. Doom"),
-      ket: t("Kekuatannya menurut catatan update resmi sampai 24 Desember 2026.", "His abilities according to the official update notes up to 24 December 2026."),
+      ket: t("Kekuatannya menurut catatan update resmi sampai 26 Desember 2026.", "His abilities according to the official update notes up to 26 December 2026."),
       baris: [
         { nama: "Health", id: "Maksimal 3.000, dan disesuaikan otomatis supaya peluang menang kedua pihak mendekati 50/50.", en: "3,000 at most, and auto-balanced to aim for a 50/50 win rate." },
-        { nama: "Lifesteal", id: "Makin kuat class yang ia kalahkan, makin banyak health yang ia dapat.", en: "The stronger the class he defeats, the more he heals." },
+        { nama: "Lifesteal", id: "Makin kuat class yang ia kalahkan, makin banyak health yang ia dapat. Sejak Update 6 jumlahnya tinggal setengah.", en: "The stronger the class he defeats, the more he heals. Since Update 6 he heals half as much." },
+        { nama: t("Pukulan ketiga", "Third punch"), id: "Tidak lagi menghentikan jurus yang sedang kamu pakai, sejak Update 6.", en: "No longer knocks you out of a move, since Update 6." },
+        { nama: t("Waktu ronde", "Round time"), id: "Kill tidak lagi menambah waktu, sejak Update 6.", en: "Kills no longer add extra time, since Update 6." },
         { nama: "Scrying Eye", id: "Mata hidup yang ia lempar. Mata ini menampakkan survivor di balik tembok dan mengejar dengan sinar.", en: "A living eye he throws. It reveals survivors through walls and chases them with a beam." },
         { nama: "Sentinel", id: "Pengganti Doombot. Lebih mudah dihindari, tapi pukulannya lebih sakit dan bisa mencengkeram.", en: "They replaced the Doombots. Easier to dodge, but they hit harder and can grab." },
         { nama: "Stun", id: "Doom tidak bisa lagi mengabaikan stun.", en: "Doom can no longer shrug off stuns." },
         { nama: t("Ancang-ancang", "Wind-ups"), id: "Sebagian jurusnya kini punya jeda lebih lama sebelum mengenai, jadi perhatikan gerakannya.", en: "Some of his moves now take longer to wind up, so watch for them." },
         { nama: t("Peti", "Chests"), id: "Buka peti untuk perlengkapan dan lemparan: frag, stun, dan smoke.", en: "Open chests for gear and throwables: frag, stun and smoke." },
-        { nama: t("Giliran jadi Doom", "Your turn as Doom"), id: "Peluangmu naik tiap ronde selama belum terpilih, dan persentase di layar adalah peluang aslinya.", en: "Your chance goes up every round you are not picked, and the % on screen is the real one." },
+        { nama: t("Giliran jadi Doom", "Your turn as Doom"), id: "Peluangmu naik tiap ronde selama belum terpilih, dan persentase di layar adalah peluang aslinya. Tidak mau jadi Doom? Nyalakan setting Survivor Only.", en: "Your chance goes up every round you are not picked, and the % on screen is the real one. Don't want to be Doom? Turn on the Survivor Only setting." },
       ],
     },
     {
       judul: t("Mode spesial tiap ronde ketiga", "Special modes every third round"),
-      ket: t("Dari update 12 Desember 2026. Developer hanya menyebut nama modenya, tanpa penjelasan angka.", "From the 12 December 2026 update. The developer only lists the mode names, with no numbers."),
+      ket: t("Dari update 12 dan 26 Desember 2026. Untuk sebagian besar mode, developer hanya menyebut namanya.", "From the 12 and 26 December 2026 updates. For most modes the developer only gives the name."),
       baris: [
         { nama: t("Kapan muncul", "When they appear"), id: "Tiap ronde ketiga, satu mode diundi ke salah satu map di voting.", en: "Every third round, one mode is rolled onto a map in the vote." },
         { nama: t("Dengan nama Doom", "Named after Doom"), id: "Doom Free For All dan Super Doom.", en: "Doom Free For All and Super Doom." },
         { nama: t("Mode lainnya", "The other modes"), id: "Free For All, Speed Rush, Moon Gravity, Double Damage, Vampire, Second Wind, Hero Shuffle, dan Ability Rush.", en: "Free For All, Speed Rush, Moon Gravity, Double Damage, Vampire, Second Wind, Hero Shuffle and Ability Rush." },
+        { nama: "Incursion", id: "Mode baru dari Update 6, tanpa Doom. Dua tim bertarung sementara Earth kedua jatuh ke map. Kapan mode ini muncul tidak dijelaskan.", en: "New in Update 6, with no Doom. Two teams fight while a second Earth falls on the map. When it appears was not explained." },
       ],
     },
     {
-      judul: t("Sembilan map yang ada", "The nine maps"),
-      ket: t("Semuanya dibuat ulang 22 Desember 2026, dengan lebih banyak benda yang bisa dihancurkan.", "All of them were remade on 22 December 2026, with more things to break."),
+      judul: t("Sepuluh map yang ada", "The ten maps"),
+      ket: t("Sembilan map lamanya dibuat ulang 22 Desember 2026, dengan lebih banyak benda yang bisa dihancurkan. Asgard menyusul 26 Desember.", "The nine older maps were remade on 22 December 2026, with more things to break. Asgard followed on 26 December."),
       baris: [
         { nama: t("Map tetap", "Permanent maps"), id: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad, dan Golden City.", en: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad and Golden City." },
-        { nama: "North Pole Village", id: "Map terbatas yang selalu muncul di voting. Hadir 14 hari sejak 18 Desember, jadi menurut hitungan kami sampai sekitar 1 Januari.", en: "A limited map that is always in the vote. It is here for 14 days from 18 December, so by our count until around 1 January." },
+        { nama: "Asgard", id: "Map baru dari Update 6.", en: "The new map from Update 6." },
+        { nama: "North Pole Village", id: "Map terbatas. Sejak Update 6 tidak lagi muncul di setiap voting. Hadir 14 hari sejak 18 Desember, jadi menurut hitungan kami sampai sekitar 1 Januari.", en: "A limited map. Since Update 6 it is no longer in every map vote. It is here for 14 days from 18 December, so by our count until around 1 January." },
+      ],
+    },
+    {
+      judul: t("Skin crate Update 6", "Update 6 skin crates"),
+      ket: t("Dari catatan update 26 Desember 2026. Tiap crate hanya ada 5.000, dan tidak kembali setelah habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
+      baris: [
+        { nama: "Mischief Crate", id: "15 skin, yang tertinggi Midnight King.", en: "15 skins, with Midnight King as the top one." },
+        { nama: "Thunder Crate", id: "15 skin, sebagian dengan jurus baru. Yang tertinggi God Slayer.", en: "15 skins, some with new moves. The top one is God Slayer." },
       ],
     },
     {
@@ -186,6 +212,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Survive Dr. Doom Discord"],
   },
   update: [
+    { waktu: "2026-12-26T19:00:50Z", besar: true, kode: ["ODINBROTHERS", "UPDATE6-15MIN", "YUKON100"], url: "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
+      id: ["Update 6: God of Stories", "Dua class terbatas baru, mode Incursion tanpa Doom, map Asgard, dan rework untuk Arch Sorcerer serta Overmind."],
+      en: ["Update 6: God of Stories", "Two new limited classes, the Incursion mode without a Doom, the Asgard map, and reworks for Arch Sorcerer and Overmind."],
+      rincian: {
+        id: ["God of Stories dan Allfather: 0,1% di spin biasa dan 2% di Lucky Spin, sampai 2 Januari waktu EST", "Skin crate: Mischief Crate dan Thunder Crate, masing-masing 15 skin dan hanya 5.000 yang tersedia", "Incursion: dua tim bertarung sementara Earth kedua jatuh ke map", "Arch Sorcerer: Mandala Discs dan Sling Ring, lalu Infinite Selves dan Portal Storm di level 3", "Overmind: Legion Strike di tombol X, dan drone bertahan dua kali lebih lama", "Dr Doom: pukulan ketiganya tidak lagi menghentikan jurusmu, kill tidak menambah waktu, dan kill memulihkan setengah dari sebelumnya", "Emote: Walk of Fate dan Call the Thunder", "Survivor Only: setting baru supaya kamu tidak pernah terpilih jadi Doom", "Kode: sekarang butuh level 5", "North Pole Village: tidak lagi muncul di setiap voting map"],
+        en: ["God of Stories and Allfather: 0.1% on a normal spin and 2% on a Lucky Spin, until 2 January EST", "Skin crates: Mischief Crate and Thunder Crate, 15 skins each and only 5,000 of each available", "Incursion: two teams fight while a second Earth falls on the map", "Arch Sorcerer: Mandala Discs and Sling Ring, then Infinite Selves and Portal Storm at level 3", "Overmind: Legion Strike on X, and drones last twice as long", "Dr Doom: his third punch no longer knocks you out of a move, kills give no extra time, and kills heal him half as much", "Emotes: Walk of Fate and Call the Thunder", "Survivor Only: a new setting so you are never picked as Doom", "Codes: now need level 5", "North Pole Village: no longer in every map vote"],
+      } },
     { waktu: "2026-12-26T02:30:00Z", kode: ["12KLIKES"], url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486",
       id: ["12.000 like tercapai", "Kode baru memberi 3 Lucky Spin dan berlaku sampai gamenya mencapai 14.000 like."],
       en: ["12,000 likes reached", "The new code gives 3 Lucky Spins and lasts until the game reaches 14,000 likes."] },

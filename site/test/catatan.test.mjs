@@ -1026,10 +1026,14 @@ test("Survive Dr Doom: sepuluh kode resmi, hanya kode like yang tersisa, gambarn
   const { kodeDiscord, batasSemuaMati, matiBersama } = await import("../../worker/src/sources/discord-resmi.mjs");
   const c = catatanGame("survive-dr-doom"), manual = pesanManual().filter((p) => p.game === "survive-dr-doom"), resmi = [...new Set(manual.flatMap((p) => p.kode.map((k) => k.code)))];
   assert.equal(resmi.length, 10);
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  const dibacaBot = ["ODINBROTHERS", "UPDATE6-15MIN", "YUKON100"]; // #codes 26 Des 2026: masuk lewat bot, jadi tak ada di daftar manual
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, ...dibacaBot].sort());
   const aktif = (now) => (kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual }).aktif.get("survive-dr-doom") ?? []).map((k) => k.code).sort();
   assert.deepEqual(aktif("2026-12-26T02:31:00Z"), ["10KLIKES", "11KLIKES", "12KLIKES", "GOODLUCK"]);
   assert.deepEqual(aktif("2026-12-26T05:01:00Z"), ["10KLIKES", "11KLIKES", "12KLIKES"]);
+  // Kartu Roblox lama di pengumuman Update 6 tak boleh menghidupkan lagi kode Holiday Update.
+  const kartu = { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-26T19:00:43.472Z", kode: ["HAPPYHOLIDAYS", "KRAMPUS", "UPDATE5!", "UPDATE5-15MIN"].map((code) => ({ code })) };
+  assert.deepEqual(kodeDiscord({ pesan: [kartu] }, { platform: "roblox", now: Date.parse("2026-12-26T20:00:00Z"), manual }).aktif.get("survive-dr-doom").map((k) => k.code).sort(), ["10KLIKES", "11KLIKES", "12KLIKES"]);
   const batas = batasSemuaMati({ platform: "roblox", manual });
   assert.equal(matiBersama({ game: "survive-dr-doom", firstSeenAt: "2026-12-23T21:01:53Z" }, batas), true); // 8KLIKES di Den
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
