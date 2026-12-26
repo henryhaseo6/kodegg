@@ -27,6 +27,8 @@
 //             (dariTeks: true). Hadiah verbatim dari pengumumannya.
 //   berlaku   (opsional) akhir masa berlaku ISO bila teksnya tak terbaca pembaca
 //             tanggal (mis. Thai "หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง" = 20 Des 20:30 UTC+7)
+//   permanen  (opsional, per kode) tak punya tanggal berakhir, walau bot terlanjur menempelkan tanggal
+//             kode lain di pengumuman yang sama → tanggal dari bot itu dibuang
 //   segeraMati (opsional) kuota kecil tanpa angka di teks (= tingkat 1); kuota
 //             berangka dibaca otomatis (tingkatKuota, discord-kode.mjs)
 //   cek       (opsional, per kode) kemungkinan besar sudah habis menurut sumber resmi lain →
@@ -476,6 +478,9 @@ export const PENGUMUMAN_MANUAL = [
   // Lanjutan papan yang sama, dipisah supaya tanggal GOODLUCK tidak menempel ke kode like.
   { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-25T06:22:37Z", server: "Survive Dr. Doom #codes", url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1585905592252375162", dariTeks: true,
     teks: "`11KLIKES` — 3 Lucky Spins\nlike goal: 11,000 likes, ends at 13,000 likes\n\n`10KLIKES` — 3 Lucky Spins\nlike goal: 10,000 likes, ends at 12,000 likes", kode: [{ code: "11KLIKES", reward: "3 Lucky Spins" }, { code: "10KLIKES", reward: "3 Lucky Spins" }] },
+  // Papan 26 Des: "ends <t:1798261200:R>" cuma milik GOODLUCK, tapi bot menempelkannya juga ke dua kode like → permanen; batas like-nya tetap UMUR_LIKE.
+  { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-26T02:30:10Z", server: "Survive Dr. Doom #codes", url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486", dariTeks: true,
+    teks: "`12KLIKES` — 3 Lucky Spins\nlike goal: 12,000 likes, ends at 14,000 likes\n\n`11KLIKES` — 3 Lucky Spins\nlike goal: 11,000 likes, ends at 13,000 likes", kode: [{ code: "12KLIKES", reward: "3 Lucky Spins", permanen: true }, { code: "11KLIKES", reward: "3 Lucky Spins", permanen: true }] },
   // Get A Grip — #codes dan #game-updates (ekspor pemilik situs 24 Des 2026). Developernya tak pernah menulis masa berlaku, tapi tiap kode
   // di #codes DICORET saat kode update berikutnya keluar: jam edit pesannya dipakai sebagai akhir masa berlaku. Coretan tak ikut di ekspor;
   // screenshot #codes dari pemilik situs (24 Des 2026) memastikan semuanya sudah dicoret. CHRISTMAS hanya ada di #game-updates.
@@ -1397,7 +1402,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
     if (p.kode) {
       const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu, p.server, p.kode.map((k) => k.code));
-      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.batas !== undefined ? { batas: k.batas } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
+      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.permanen ? { permanen: true } : {}), ...(k.batas !== undefined ? { batas: k.batas } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
     }
     return {
       id: `manual-${i}`,
