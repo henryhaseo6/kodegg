@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:12:42.864Z",
+ "updatedAt": "2026-12-26T15:15:41.090Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -977,6 +977,20 @@
    }
   ],
   "arise-crossover": [
+   {
+    "id": "1586398180147301303",
+    "waktu": "2026-12-26T15:00:00.000Z",
+    "url": "https://www.roblox.com/events/7463975132233597584",
+    "jenis": "update",
+    "judul": {
+     "id": "Raid baru The Frozen Throne melawan Frost Sovereign",
+     "en": "New raid The Frozen Throne against the Frost Sovereign"
+    },
+    "isi": {
+     "id": "Raid gratis untuk party 1 sampai 4 pemain dengan 3 phase, tiap phase jadi checkpoint. Kemenangan pertama memberi Frost Sovereign shadow, title Throne Breaker, dan throne aura.",
+     "en": "A free raid for parties of 1 to 4 with 3 phases, each one a checkpoint. Your first win grants the Frost Sovereign shadow, the Throne Breaker title and the throne aura."
+    }
+   },
    {
     "id": "1583861465088399725",
     "waktu": "2026-12-19T15:00:00.000Z",
@@ -2471,6 +2485,20 @@
   ],
   "convenience-store-in-korea-asmr": [
    {
+    "id": "1586286357884801635",
+    "waktu": "2026-12-26T07:35:39.495Z",
+    "url": "https://www.roblox.com/events/2261924884800209489",
+    "jenis": "update",
+    "judul": {
+     "id": "Recipes untuk memasak hidangan baru",
+     "en": "Recipes for cooking new dishes"
+    },
+    "isi": {
+     "id": "Pemain kini bisa membuka recipes dan memasak hidangan baru.",
+     "en": "Players can now unlock recipes and cook new dishes."
+    }
+   },
+   {
     "id": "1585547677369074583",
     "waktu": "2026-12-24T06:40:24.336Z",
     "url": "https://www.roblox.com/events/7997970488500552238",
@@ -3179,6 +3207,22 @@
     "isi": {
      "id": "Visual semua spell dan seluruh UI telah didesain ulang dalam update game ini.",
      "en": "The visuals of all spells and the whole UI have been redesigned in this game update."
+    }
+   }
+  ],
+  "draw-to-score": [
+   {
+    "id": "1586390744200885187",
+    "waktu": "2026-12-26T14:30:27.132Z",
+    "url": "https://www.roblox.com/events/6178696915331449528",
+    "jenis": "update",
+    "judul": {
+     "id": "Gamemode 2v2 dan secret style baru",
+     "en": "New 2v2 gamemode and secret style"
+    },
+    "isi": {
+     "id": "Pemain bisa mengajak teman bermain di gamemode 2v2 yang baru. Ada juga secret style baru yang bisa dibuka dengan grind.",
+     "en": "Players can bring a friend into the new 2v2 gamemode. There is also a new secret style to unlock by grinding."
     }
    }
   ],
@@ -7151,6 +7195,21 @@
   ],
   "ragdoll-soccer": [
    {
+    "id": "1586398239320957636",
+    "waktu": "2026-12-26T15:00:14.108Z",
+    "url": "https://www.roblox.com/events/1796267530636100210",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "Ragdoll Weekend League #1",
+     "en": "Ragdoll Weekend League #1"
+    },
+    "isi": {
+     "id": "Klub bermain sampai 15 pertandingan dalam satu akhir pekan, dan 50 klub teratas mendapat hadiah. Juara 1 mendapat 20.000 bank coin, 10.000 coin untuk tiap anggota, dan player card eksklusif.",
+     "en": "Clubs play up to 15 matches over one weekend, and the top 50 clubs win prizes. 1st place earns 20,000 bank coins, 10,000 coins for every member, and an exclusive player card."
+    }
+   },
+   {
     "id": "1584769481601712169",
     "waktu": "2026-12-22T01:57:53.359Z",
     "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1584751804086882326",
@@ -7226,6 +7285,20 @@
    }
   ],
   "raise-the-biggest-family": [
+   {
+    "id": "1586398345281212282",
+    "waktu": "2026-12-26T15:00:39.371Z",
+    "url": "https://www.roblox.com/events/4857377062612239103",
+    "jenis": "update",
+    "judul": {
+     "id": "Fireworks Update: rancang pertunjukan kembang api di halaman",
+     "en": "Fireworks Update: build your own fireworks show in your yard"
+    },
+    "isi": {
+     "id": "Pilih kembang api, warna, dan urutannya, lalu tekan START SHOW. Tiap 30 menit ada kembang api di jalan dengan coins untuk semua yang hadir, dan ada pakaian pesta serta furnitur New Year untuk dibuka.",
+     "en": "Pick fireworks, colors and order, then press START SHOW. Every 30 minutes fireworks light up the street with coins for everyone there, and party outfits and New Year furniture can be unlocked."
+    }
+   },
    {
     "id": "1583861701777598678",
     "waktu": "2026-12-19T15:00:56.431Z",
@@ -8933,6 +9006,22 @@
     }
    }
   ],
+  "survive-the-swarm": [
+   {
+    "id": "1586398356283645809",
+    "waktu": "2026-12-26T15:00:41.994Z",
+    "url": "https://www.roblox.com/events/6950751506234737214",
+    "jenis": "update",
+    "judul": {
+     "id": "Class Necromancer dan 13 senjata baru",
+     "en": "Necromancer class and 13 new weapons"
+    },
+    "isi": {
+     "id": "Class Necromancer yang sudah lama ditunggu kini hadir, bersama 13 senjata baru.",
+     "en": "The long-awaited Necromancer class has arrived, along with 13 new weapons."
+    }
+   }
+  ],
   "survive-your-ideas": [
    {
     "id": "1583905365782237764",
@@ -10538,7 +10627,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1586398180147301303",
+   "waktu": "2026-12-26T15:00:00.000Z",
+   "game": "arise-crossover",
+   "platform": "roblox",
+   "server": "Arise Crossover (event Roblox)",
+   "url": "https://www.roblox.com/events/7463975132233597584",
+   "situs": true,
+   "event": true,
+   "cuplikan": "Christmas: Frozen Throne 👑 Raid: Frost Sovereign ❄️ Part 3 of 4 of Monarchs' Winter: The Frozen Throne! 🏰 NEW RAID: The Frozen Throne. Parties of 1 to 4, free entry, as many tries as you want. The Frost Sovereign scales with your party's strength. ⚔️ 3 phases: Rising Cold, Mirror of Ice and Shrink",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "FROZENTHRONE",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -12060,7 +12169,13 @@
   "1586392948411465820": "f6bd3013d4e6",
   "1584495326822400002": "e2c4c17a027a",
   "1586400218130288682": "fa1d13cba49a",
-  "1586400152422318223": "9411c502ffd9"
+  "1586400152422318223": "9411c502ffd9",
+  "1586398180147301303": "ce3c6639c389",
+  "1586390744200885187": "4ba03709a5cd",
+  "1586398345281212282": "c42d54c5c9d0",
+  "1586286357884801635": "3b2a478db0bd",
+  "1586398356283645809": "5dc8c271b6c9",
+  "1586398239320957636": "104d06613858"
  },
  "ditahan": []
 }

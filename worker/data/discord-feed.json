@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:01:44.303Z",
+ "updatedAt": "2026-12-26T15:01:22.790Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,8 +31,8 @@
   "1583708059933614231": "1585954604246634549",
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
-  "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586378420596772865",
+  "1584088213268594859": "1586386811641528366",
+  "1584114733475438642": "1586392948411465820",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586379769648390316",
@@ -42,54 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584486994631856170",
-   "waktu": "2026-12-21T08:22:37.407Z",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486237736275970",
-   "channelAsal": "Whiteout Survival #patch-notes",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1584487032066146355",
-   "waktu": "2026-12-21T08:23:00.878Z",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486336180654091",
-   "channelAsal": "Whiteout Survival #patch-notes",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "7. Event Mission Optimization: Chief Gear and Chief Charm missions in Alliance Showdown, Armament Competition, King of Icefield, Hall of Chiefs, State of Power, and Alliance Mobilization will now track spending of specified upgrade materials instead of increases in Chief Gear and",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1584487064840446016",
-   "waktu": "2026-12-21T08:23:21.561Z",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486422931443804",
-   "channelAsal": "Whiteout Survival #patch-notes",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "15. Task List Optimization: The Task List now jumps to the next task scheduled for today. Chiefs can also add supported events to their phone's calendar to get reminders. 16. Alliance Vote Optimization: The details screen for a completed vote now has a \"Reinitiate\" button. R4 and",
-   "ai": true,
-   "dihapus": true
-  },
   {
    "id": "1584487094242386042",
    "waktu": "2026-12-21T08:23:26.608Z",
@@ -14535,7 +14487,7 @@
    "kandidat": [
     {
      "kode": "12KLIKES",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "GOODLUCK",
@@ -15035,7 +14987,7 @@
    "kandidat": [
     {
      "kode": "12KLIKES",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "11KLIKES",
@@ -15887,7 +15839,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1171268362183961&set=a.244977714813035&type=3 A big round of applause for our creative Chiefs! 👏 You filled our anniversary avatar frame contest A big round of applause for our creative Chiefs! 👏 You",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586379769648390316",
@@ -15900,6 +15853,48 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "The MLBB × SpongeBob SquarePants collab skin event is ending soon! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and use Shel"
+  },
+  {
+   "id": "1586386811641528366",
+   "waktu": "2026-12-26T14:14:49.537000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1586377550412652605",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1171268362183961&set=a.244977714813035&type=3 A big round of applause for our creative Chiefs! 👏 You filled our anniversary avatar frame contest A big round of applause for our creative Chiefs! 👏 You"
+  },
+  {
+   "id": "1586389386671693937",
+   "waktu": "2026-12-26T13:48:42.270Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1579629444715515935/1586380238047416435",
+   "channelAsal": "Ability Craft #server-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1579718513826865232> **reminder:** this is your LAST CHANCE to apply! staff applications will officially close tomorrow, so make sure to submit yours before the deadline. late applications will not be accepted if you don't have any evidence to support your experiences, kindly ",
+   "ai": true
+  },
+  {
+   "id": "1586392948411465820",
+   "waktu": "2026-12-26T14:25:39.261Z",
+   "game": "fish-for-secret-animals",
+   "platform": "roblox",
+   "server": "Fish for Secret Animals",
+   "url": "https://discord.com/channels/1572449401169772596/1572450685600006165/1586389536781508689",
+   "channelAsal": "Fish for Secret Animals #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "[UPDATE 8 IS COMING](https://ro.blox.com/Ebh5?pid=share&is_retargeting=true&af_dp=roblox%3A%2F%2Fnavigation%2Fevent_details%3Feventid%3D5743707847856882319&af_web_dp=https%3A%2F%2Fwww.roblox.com%2Fevents%2F5743707847856882319) COME JOIN FISH FOR SECRET ANIMALS LAST <t:1798297200:",
+   "ai": true
   }
  ]
 }
