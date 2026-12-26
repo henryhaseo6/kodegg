@@ -12,7 +12,7 @@ const ids = (d) => d.map((x) => x.id);
 const rbx = [1, 2, 3, 4, 5, 6, 7].map((n) => g(`r${n}`, "roblox", 100 - n)), mob = [1, 2, 3].map((n) => g(`m${n}`, "mobile", -n));
 
 test("urutan: panduan unggulan dulu, lalu yang teramai", () => {
-  assert.deepEqual(ids(urutPanduan([g("a", "roblox", 5), g("b", "roblox", 50), g("grimwilds", "roblox", 1)])), ["grimwilds", "b", "a"]);
+  assert.deepEqual(ids(urutPanduan([g("a", "roblox", 5), g("b", "roblox", 50), g("build-an-ai", "roblox", 3), g("grimwilds", "roblox", 1)])), ["grimwilds", "build-an-ai", "b", "a"]);
 });
 
 test("halaman semua panduan: yang terakhir diperbarui di atas, Roblox dan mobile digabung", () => {
@@ -43,7 +43,7 @@ test("daftar asli: semua game berhalaman ikut, lengkap dua bahasa, tautannya ada
   assert.ok(semua.length >= 50 && semua.length <= [...semuaCatatan()].filter(([id]) => punyaHalaman(id)).length, `${semua.length} panduan`);
   assert.ok(kurang.length <= 10, `tak dipajang: ${kurang}`);
   assert.equal(ada.size, semua.length, "tak ada yang dobel");
-  assert.equal(semua[0].id, "grimwilds");
+  assert.deepEqual(ids(semua.slice(0, 2)), ["grimwilds", "build-an-ai"]);
   assert.ok(semua[0].kelas.length >= 13, "tautan build tiap class");
   for (const x of semua) {
     assert.match(x.tautan.id, /^\/id\/(roblox|game)\/[a-z0-9-]+\/panduan\/$/, x.id);

@@ -6,12 +6,12 @@ import { gambarAtas } from "./gambar-atas.mjs";
 import { isiPanduan, kelasGame, kelasPaths, punyaHalaman, subGame, subPaths } from "./halaman-game.mjs";
 import { loadRobloxCatalog } from "./roblox.mjs";
 
-/** Panduan paling lengkap, selalu di depan. */
-const UNGGULAN = ["grimwilds"];
+/** Panduan paling lengkap, selalu di depan menurut urutan ini. */
+const UNGGULAN = ["grimwilds", "build-an-ai"];
 
 /** Unggulan dulu, lalu yang teramai. `ramai` cuma sebanding di platform yang sama. Murni. */
 export const urutPanduan = (daftar) => {
-  const u = (g) => (UNGGULAN.includes(g.id) ? 0 : 1);
+  const u = (g) => (UNGGULAN.indexOf(g.id) + 1 || UNGGULAN.length + 1);
   return [...daftar].sort((a, b) => u(a) - u(b) || b.ramai - a.ramai);
 };
 
