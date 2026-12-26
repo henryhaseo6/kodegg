@@ -29,8 +29,8 @@ export default {
       "Every Toilet Tower Defense update since the comeback: the rebalance, Astro Mode, Episodes 80 to 83, the Christmas event and Rewind.",
     ),
     panduan: t(
-      "Nilai trading unit Toilet Tower Defense, peluang crate, unit dengan DPS tertinggi, serta cara main event Rewind dan Natal 2026.",
-      "Toilet Tower Defense trading values, crate chances, the highest DPS units and how the Rewind and 2026 Christmas events work.",
+      "Nilai trading unit Toilet Tower Defense, peluang crate, unit dengan DPS tertinggi, dan event Rewind serta Natal.",
+      "Toilet Tower Defense trading values, crate chances, the highest DPS units and the Rewind and Christmas events.",
     ),
   },
   gambarMilik: "Telanthric Development",
