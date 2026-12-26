@@ -6636,3 +6636,19 @@ Versi 2026-12-26 22:11 UTC · berubah +13/−14 baris
 Kode:
 - **apementor** — hadiah: 7 dragon balls — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-26 23:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **eggsplease** · Speed Boat Tsunami — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Speed Boat Tsunami · 18 pemain · [deskripsi](https://www.roblox.com/games/75654987823652/)
+Versi 2026-12-26 23:02 UTC · berubah +2/−1 baris
+  + `🎁 Code: eggsplease`
+  + `[New code at 25K Likes]`
+  − `[New code at 20K Likes]`
+Kode:
+- **bitporters** — TERKONFIRMASI — sumber lain menulisnya BITPORTERS → Kode resmi, BITPORTERS jadi ejaan lain
+- **oof** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **eggsplease** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

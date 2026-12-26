@@ -544,6 +544,72 @@
     }
    ]
   },
+  "roblox:ragdoll-craft-sandbox": {
+   "nama": "Ragdoll Craft Sandbox",
+   "slug": "ragdoll-craft-sandbox",
+   "pemain": 686,
+   "jenis": "baru",
+   "sejak": "2026-12-26T20:47:53.656Z",
+   "kode": [
+    {
+     "code": "UPDATE6",
+     "reward": "1,000 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "ced932fb12",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE5",
+     "reward": "1,000 coins",
+     "resmi": true,
+     "s": "522b7dc6ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "2.5KLIKES",
+     "reward": "1,250 free coins",
+     "resmi": true,
+     "s": "da17bd5220",
+     "putusan": "ok"
+    },
+    {
+     "code": "2KLIKES",
+     "reward": "1,000 free coins",
+     "resmi": true,
+     "s": "19a9bb71f3",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE4",
+     "reward": "1,000 free coins",
+     "resmi": true,
+     "s": "299d93c163",
+     "putusan": "ok"
+    },
+    {
+     "code": "1KLIKES",
+     "reward": "500 Coins",
+     "s": "0491b94326",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "250 Free Coins",
+     "s": "62f6bae011",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "UPDATE6",
+     "reward": "1,000 coins",
+     "sejak": "2026-12-26T20:00:14.000Z",
+     "resmi": true,
+     "date": "2026-12-26T20:00:14.000Z"
+    }
+   ]
+  },
   "roblox:corsa-legends": {
    "nama": "Corsa Legends",
    "slug": "corsa-legends",
@@ -931,210 +997,13 @@
     }
    ]
   },
-  "roblox:ragdoll-craft-sandbox": {
-   "nama": "Ragdoll Craft Sandbox",
-   "slug": "ragdoll-craft-sandbox",
-   "pemain": 686,
-   "jenis": "baru",
-   "sejak": "2026-12-26T20:47:53.656Z",
-   "kode": [
-    {
-     "code": "UPDATE6",
-     "reward": "1,000 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "ced932fb12",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ragdoll Craft Sandbox (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-26T20:00:14Z",
-        "url": "https://www.roblox.com/events/6317705502920933971",
-        "teks": "Use code UPDATE6 for 1,000 coins."
-       }
-      ]
-     }
-    },
-    {
-     "code": "UPDATE5",
-     "reward": "1,000 coins",
-     "resmi": true,
-     "s": "522b7dc6ad",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ragdoll Craft Sandbox (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-19T20:00:25Z",
-        "url": "https://www.roblox.com/events/2576792011761910338",
-        "teks": "Use code UPDATE5 for 1,000 coins."
-       }
-      ]
-     }
-    },
-    {
-     "code": "2.5KLIKES",
-     "reward": "1,250 free coins",
-     "resmi": true,
-     "s": "da17bd5220",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ragdoll Craft Sandbox (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-13T03:06:35Z",
-        "teks": "Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000!"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "A blocky ragdoll sandbox with 150+ mobs. Spawn anything, then launch it, blow it up and watch it fall apart chunk by chunk. Play solo or with friends!\n\n🎁 Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000! New code at 3K likes!\n\n🧟 150+ mobs: zombies, skeletons, dinosaurs, horror creatures, farm animals and more\n🧱 3D injuries: every hit carves real chunks out of the body\n💥 Guns, TNT, nukes, rockets and an orbital ra…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2KLIKES",
-     "reward": "1,000 free coins",
-     "resmi": true,
-     "s": "19a9bb71f3",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ragdoll Craft Sandbox (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-13T03:06:35Z",
-        "teks": "Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000!"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "A blocky ragdoll sandbox with 150+ mobs. Spawn anything, then launch it, blow it up and watch it fall apart chunk by chunk. Play solo or with friends!\n\n🎁 Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000! New code at 3K likes!\n\n🧟 150+ mobs: zombies, skeletons, dinosaurs, horror creatures, farm animals and more\n🧱 3D injuries: every hit carves real chunks out of the body\n💥 Guns, TNT, nukes, rockets and an orbital railgun\n🔥 Burn, freeze, shock, mel…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "UPDATE4",
-     "reward": "1,000 free coins",
-     "resmi": true,
-     "s": "299d93c163",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ragdoll Craft Sandbox (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-12T20:00:55Z",
-        "url": "https://www.roblox.com/events/7954013297062314558",
-        "teks": "Use code UPDATE4 for 1,000 free coins!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "1.5KLIKES",
-     "reward": "4 Field Glasses and 1 Ballstic Helmet",
-     "s": "7ac4275ea1",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "4 Field Glasses and 1 Ballstic Helmet",
-      "resmi": []
-     }
-    },
-    {
-     "code": "1KLIKES",
-     "reward": "500 Coins",
-     "s": "0491b94326",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "RELEASE",
-     "reward": "250 Free Coins",
-     "s": "62f6bae011",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "250 Free Coins",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "UPDATE6",
-     "reward": "1,000 coins",
-     "sejak": "2026-12-26T20:00:14.000Z",
-     "resmi": true,
-     "date": "2026-12-26T20:00:14.000Z"
-    }
-   ]
-  },
-  "roblox:throw-powers-for-superheroes": {
-   "nama": "Throw Powers for Superheroes",
-   "slug": "throw-powers-for-superheroes",
-   "pemain": 14433,
-   "jenis": "susulan",
-   "sejak": "2026-12-26T22:16:41.986Z",
-   "kode": [
-    {
-     "code": "ASGARD",
-     "reward": null,
-     "resmi": true,
-     "s": "2a8b2e926e",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⚡ Welcome to Throw Powers for Heroes!\n\nCodes: ASGARD; DOOMISHERE.\n\nHow to Play:\n💥 Throw powers as far as you can\n🦸 Attract and collect heroes from different zones\n💰 Earn money from your heroes\n🔥 Buy stronger powers to attract rarer heroes\n💪 Train on training bars to gain Throw Power\n🌌 Reach new zones with…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DOOMISHERE",
-     "reward": null,
-     "resmi": true,
-     "s": "41afffa1b7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⚡ Welcome to Throw Powers for Heroes!\n\nCodes: ASGARD; DOOMISHERE.\n\nHow to Play:\n💥 Throw powers as far as you can\n🦸 Attract and collect heroes from different zones\n💰 Earn money from your heroes\n🔥 Buy stronger powers to attract rarer heroes\n💪 Train on training bars to gain Throw Power\n🌌 Reach new zones with stronger an…"
-       }
-      ]
-     }
-    }
-   ]
-  },
   "roblox:jujutsu-civilization": {
    "nama": "Jujutsu Civilization",
    "slug": "jujutsu-civilization",
-   "pemain": 5814,
+   "pemain": 5722,
    "jenis": "susulan",
    "sejak": "2026-12-26T22:16:41.986Z",
    "kode": [
-    {
-     "code": "BALANCING",
-     "reward": "Likely rewards: 10 Gene Rerolls and 5 Pick Rerolls",
-     "s": "2a64b14416",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 10 Gene Rerolls and 5 Pick Rerolls",
-      "resmi": []
-     }
-    },
     {
      "code": "LITTLEDELAY!",
      "reward": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
@@ -1142,16 +1011,22 @@
      "putusan": "ok"
     },
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": "Likely rewards: 75 Gene Rerolls and 15 Pick Rerolls",
-     "s": "dfe5a9048d",
+     "code": "BALANCING",
+     "reward": "Likely rewards: 10 Gene Rerolls and 5 Pick Rerolls",
+     "s": "2a64b14416",
      "putusan": "ok"
     },
     {
-     "code": "2000CCU!",
-     "reward": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
-     "s": "8e6f52049e",
-     "putusan": "ok"
+     "code": "MERRYCHRISTMAS",
+     "reward": "Likely rewards: 75 Gene Rerolls and 30 Pick Rerolls",
+     "s": "412e4c4862",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 75 Gene Rerolls and 30 Pick Rerolls",
+      "resmi": []
+     }
     },
     {
      "code": "KENJAKU",
@@ -1160,9 +1035,9 @@
      "putusan": "ok"
     },
     {
-     "code": "DomainsSoon",
-     "reward": "Likely rewards: 5 Gene Rerolls",
-     "s": "c8729ff497",
+     "code": "2000CCU!",
+     "reward": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
+     "s": "8e6f52049e",
      "putusan": "ok"
     },
     {

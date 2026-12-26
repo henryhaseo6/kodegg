@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:16:30.117Z",
+ "updatedAt": "2026-12-26T23:07:32.310Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2593,6 +2593,23 @@
     "isi": {
      "id": "Ada 5 picnic teddy untuk dikumpulkan, satu berbeda tiap jam. Picnic berlangsung 15 menit setiap jam dan bisa dicek di papan WHAT'S ON.",
      "en": "There are 5 picnic teddies to collect, one different each hour. The picnic runs for 15 minutes every hour and can be checked on the WHAT'S ON board."
+    }
+   }
+  ],
+  "collect-cat-cards": [
+   {
+    "id": "1586066029040269254",
+    "waktu": "2026-12-25T17:00:09.005Z",
+    "url": "https://www.roblox.com/events/3228288112683778657",
+    "jenis": "event",
+    "sampai": "2027-01-09",
+    "judul": {
+     "id": "Christmas Finale: lawan Snow Mech dan Purrfect Presents",
+     "en": "Christmas Finale: Snow Mech battle and Purrfect Presents"
+    },
+    "isi": {
+     "id": "Lawan Meowstein’s Snow Mech dengan Tower team untuk Cash, packs, dan exclusive cats. Ada 20 tier Purrfect Presents sampai 9 Januari, dan Rockstar Rally diperpanjang sampai 2 Januari.",
+     "en": "Battle Meowstein’s Snow Mech with your Tower team for Cash, packs, and exclusive cats. The 20 Purrfect Presents tiers run until January 9, and Rockstar Rally is extended to January 2."
     }
    }
   ],
@@ -7203,6 +7220,20 @@
   ],
   "plants-vs-brainrots": [
    {
+    "id": "1586519217786749088",
+    "waktu": "2026-12-26T23:00:57.622Z",
+    "url": "https://www.roblox.com/events/2015671937411449499",
+    "jenis": "update",
+    "judul": {
+     "id": "Update New Years bawa event dan season baru",
+     "en": "New Years update brings a new event and season"
+    },
+    "isi": {
+     "id": "Event barunya punya reward track dan event shop. Ada juga season baru serta kembalinya sebagian OG rewards, plants, brainrots, dan lainnya.",
+     "en": "The new event has a reward track and an event shop. There is also a new season, plus the return of some OG rewards, plants, brainrots, and more."
+    }
+   },
+   {
     "id": "1583982418502448805",
     "waktu": "2026-12-19T23:00:37.541Z",
     "url": "https://www.roblox.com/events/8758203728321970960",
@@ -11268,6 +11299,22 @@
     }
    }
   ],
+  "young-street-ontario": [
+   {
+    "id": "1586487729255136693",
+    "waktu": "2026-12-26T20:55:50.171Z",
+    "url": "https://www.roblox.com/events/9206390313992716916",
+    "jenis": "update",
+    "judul": {
+     "id": "House Revamp phase 1: 35 rumah dan kustomisasi gratis",
+     "en": "House Revamp phase 1: 35 houses and free customization"
+    },
+    "isi": {
+     "id": "Ada 3 house types baru dan 35 rumah di map yang bisa diklaim dan dikustomisasi gratis. Garasi rumah bisa dipakai mengkustomisasi kendaraan, dan ada New Year's ball drop serta countdown.",
+     "en": "There are 3 new house types and 35 houses across the map that you can claim and customize for free. House garages let you customize vehicles, and a New Year's ball drop and countdown are added."
+    }
+   }
+  ],
   "zombie-air-force": [
    {
     "id": "1586096404698202691",
@@ -11424,7 +11471,6 @@
   "1583831363478985429": "604b1ccc58b6",
   "1583514347869948038": "1ada568edd3f",
   "1583559710044253159": "de7e6ed5e0e0",
-  "1583227457421533971": "a3a48c14cb5d",
   "1583574574694938276": "9f6536eef2c0",
   "1583559475200782088": "3a4570c3914c",
   "1583605022003504837": "887b13f86899",
@@ -11562,7 +11608,6 @@
   "1583650316812100626": "2617cebb5284",
   "1583906853216548486": "9f5fbf82bdd4",
   "1583882998897244833": "02a1714f694f",
-  "1583242385817985388": "9fb737f0cac2",
   "1583616321453999685": "4ff12e4c11a7",
   "1583959808258775577": "36fe83cdfbee",
   "1583958493294633673": "51c51019342c",
@@ -12947,7 +12992,7 @@
   "1586479265304813720": "1e27dc966034",
   "1586486904621244568": "db45273409c8",
   "1586491503668035954": "87cc50133c4a",
-  "1586487729255136693": "6a378a255e78",
+  "1586487729255136693": "84f44da8dee9",
   "1586488629004945386": "64657f9ffcae",
   "1586488831359009068": "a37855cfdceb",
   "1586488854717354782": "46e2bb57ed42",
@@ -12960,7 +13005,9 @@
   "1586504065725421870": "1d9d8efd75db",
   "1586496452896356044": "d02a857f8cd3",
   "1586066001769582980": "b4ef59811cc6",
-  "1586496326861760847": "768af8d23ec2"
+  "1586496326861760847": "768af8d23ec2",
+  "1586519217786749088": "eb66581a0b19",
+  "1586066029040269254": "3fea160f867a"
  },
  "ditahan": []
 }
