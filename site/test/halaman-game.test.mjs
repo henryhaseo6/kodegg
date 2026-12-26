@@ -1,6 +1,9 @@
 // Halaman Update & Panduan per game (src/lib/halaman-game.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { existsSync, readFileSync } from "node:fs";
+import { gambarGaleri, gambarKode } from "../src/lib/banner-event.mjs";
 import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiKelas, isiPanduan, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
 import { catatanGame, semuaCatatan } from "../src/lib/catatan.mjs";
 
@@ -148,4 +151,18 @@ test("halaman per class: alamat, judul, ringkasan, kartu, dan tautan antarhalama
   }
   // Nama baris yang sama tetap dapat penanda berbeda.
   assert.deepEqual(isiKelas({ baris: [{ nama: "Solo" }, { nama: { id: "Sendiri", en: "Solo" } }] }, "id").map((x) => [x.j, x.h]), [["solo", "Solo"], ["solo-2", "Sendiri"]]);
+});
+
+test("gambar halaman kode: tiap game bercatatan punya, dan beda dari gambar di Panduan", () => {
+  const galeri = JSON.parse(readFileSync("src/data/galeri-game.json", "utf8")), kode = JSON.parse(readFileSync("src/data/gambar-kode.json", "utf8"));
+  const sidik = (src) => createHash("sha1").update(readFileSync(`public${src}`)).digest("hex");
+  for (const [id, c] of semuaCatatan()) {
+    const g = gambarKode(id);
+    assert.ok(g, `${id}: belum ada di data/gambar-kode.json`);
+    assert.ok(existsSync(`public${g.src}`) && (!g.besar || existsSync(`public${g.besar}`)), `${id}: berkas gambar tak ada`);
+    assert.notEqual(kode[id].asal, `roblox:${galeri[id]}`, `${id}: sama dengan gambar Panduan`);
+    const panduan = gambarGaleri(id) ?? c.gambarAtas;
+    if (panduan) assert.notEqual(sidik(g.src), sidik(panduan.src), id);
+  }
+  assert.equal(gambarKode("tak-ada"), null);
 });

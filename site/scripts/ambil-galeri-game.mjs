@@ -3,6 +3,8 @@
 // Gambarnya = galeri yang dipasang developer di halaman gamenya, lewat API publik Roblox. Yang mana dari galerinya dipilih
 // dengan mata: src/data/galeri-game.json = { game: ID aset }. Hindari yang penuh panah, angka clickbait, atau "???".
 // Untuk melihat pilihan satu game: node site/scripts/ambil-galeri-game.mjs --daftar <game>
+// Gambar halaman KODE (harus beda dari yang di atas): node site/scripts/ambil-galeri-game.mjs --kode <game> <ID aset> [posisi 0-100]
+// → assets/kode/<game>.webp + data/gambar-kode.json. posisi = bagian mana yang tampil saat dipotong melebar (0 atas, 100 bawah).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -17,6 +19,16 @@ const arg = process.argv.slice(2);
 if (arg[0] === "--daftar") {
   const r = await (await ambil(`https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds=${games[arg[1]].universeId}&countPerUniverse=10&defaults=true&size=768x432&format=Png&isCircular=false`)).json();
   for (const t of r.data[0].thumbnails) console.log(t.targetId, t.imageUrl);
+} else if (arg[0] === "--kode") {
+  const [, g, a, posisi] = arg, F = join(SITUS, "src/data/gambar-kode.json");
+  if (!games[g] || !/^\d+$/.test(a ?? "")) throw new Error("pakai: --kode <game> <ID aset> [posisi]");
+  if (String(pilih[g]) === a) throw new Error(`${a} sudah dipakai di halaman Panduan`);
+  const t = (await (await ambil(`https://thumbnails.roblox.com/v1/assets?assetIds=${a}&size=768x432&format=Png`)).json()).data[0];
+  if (t?.state !== "Completed") throw new Error(`gambar ${a} tak tersedia`);
+  const r = await sharp(Buffer.from(await (await ambil(t.imageUrl)).arrayBuffer())).resize(768, 432, { fit: "cover" }).webp({ quality: 78 }).toFile(join(SITUS, "public/assets/kode", `${g}.webp`));
+  const data = { ...JSON.parse(readFileSync(F, "utf8")), [g]: { asal: `roblox:${a}`, ...(posisi && { posisi: Number(posisi) }) } };
+  writeFileSync(F, JSON.stringify(Object.fromEntries(Object.entries(data).sort(([x], [y]) => x.localeCompare(y))), null, 1) + "\n");
+  console.log(`${g}: ${Math.round(r.size / 1024)} KB`);
 } else {
   mkdirSync(D, { recursive: true });
   const mau = Object.entries(pilih).filter(([g]) => (arg.length ? arg.includes(g) : !existsSync(join(D, `${g}.webp`))));
