@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:45:19.912Z",
+ "updatedAt": "2026-12-26T01:07:24.479Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3286,6 +3286,23 @@
     "isi": {
      "id": "Operator 6★ [Rossi] tampil sebagai Rate-UP di [Precious Scarlet] RE-Factor Headhunting #1, dan senjata 6★ [Lupine Scarlet (Sword)] memiliki peluang lebih tinggi di [Scarlet Claws Issue] RE-Factor Issue #1. Tersedia mulai 16 Desember 2026 pukul 12:00 waktu server sampai sebelum update versi dan maintenance.",
      "en": "6★ operator [Rossi] is Rate-UP in [Precious Scarlet] RE-Factor Headhunting #1, and the 6★ weapon [Lupine Scarlet (Sword)] has an increased chance in [Scarlet Claws Issue] RE-Factor Issue #1. Available from Dec. 16, 2026 at 12:00 (server time) until before the version update and maintenance."
+    }
+   }
+  ],
+  "enter-brainrot": [
+   {
+    "id": "1586066217763364667",
+    "waktu": "2026-12-25T17:00:54.000Z",
+    "url": "https://www.roblox.com/events/8856270288216392280",
+    "jenis": "event",
+    "sampai": "2027-01-15",
+    "judul": {
+     "id": "Karakter baru Strawberry Elephant rilis di Hari Natal",
+     "en": "New character Strawberry Elephant releases on Christmas Day"
+    },
+    "isi": {
+     "id": "Selama event, kumpulkan gifts dari strawberry colander untuk dibuka.",
+     "en": "During the event, collect gifts from the strawberry colander to open."
     }
    }
   ],
@@ -11225,7 +11242,10 @@
   "1586160421974203531": "87b12599077c",
   "1586171801900753644": "9235493653b0",
   "1586169355924720059": "17d2a0f7597c",
-  "1586179010361167962": "a727a67b557e"
+  "1586179010361167962": "a727a67b557e",
+  "1586186799544713405": "a449dd35392d",
+  "1586066133298123610": "ca61e6cf2b42",
+  "1586066217763364667": "3932aeaaff62"
  },
  "ditahan": []
 }

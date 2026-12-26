@@ -5916,3 +5916,11 @@ Versi 2026-12-26 00:02 UTC · berubah +9/−6 baris
 Kode:
 - **RELEASE** — hadiah: 1,000 Cash — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-26 01:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### jujutsu-civilization · 0 pemain
+Versi 2026-12-26 01:02 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode ada di Community Server tanpa menuliskannya, jadi tidak ada kode yang bisa disalin.
+
