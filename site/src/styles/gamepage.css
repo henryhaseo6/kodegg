@@ -9,6 +9,13 @@
 .gp-sub b { color: var(--acc); }
 .gp-warn { color: var(--warn); }
 .gp-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+/* Gambar resmi di belakang judul halaman kode (GambarKode.astro): kanan di komputer, di atas judul di HP. */
+.gp-hero.ada-gambar { position: relative; isolation: isolate; overflow: hidden; min-height: 260px; align-items: flex-end; }
+.gp-gbr { position: absolute; z-index: -1; top: 0; right: 0; bottom: 0; width: min(60%, 768px); margin: 0; }
+.gp-gbr img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%); mask-image: linear-gradient(90deg, transparent, #000 45%); }
+.gp-gbr::after { content: ""; position: absolute; inset: 40% 0 -1px; background: linear-gradient(transparent, var(--bg)); }
+.gp-gbr figcaption { position: absolute; z-index: 1; top: 0; right: 0; padding: 3px 8px; background: rgba(9, 12, 18, 0.88); font-size: 11px; color: var(--muted); }
+.ada-gambar .gp-acts > * { background-color: var(--bg); }
 .gp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
 .gp-yt svg { color: #ff3355; }
 .gp-notice { max-width: 900px; margin: 18px 20px 0; padding: 14px 18px; border: 1px solid rgba(255, 177, 60, 0.45); background: rgba(255, 177, 60, 0.07); }
@@ -84,6 +91,10 @@
 @media (max-width: 760px) {
   .gp-hero { padding: 16px 14px; }
   .gp-cover { width: 48px; height: 48px; }
+  .gp-hero.ada-gambar { min-height: 0; padding-top: min(42vw, 230px); align-items: center; }
+  .ada-gambar .gp-ttl { flex-basis: 220px; }
+  .gp-gbr { left: 0; width: 100%; bottom: auto; height: min(54vw, 300px); }
+  .gp-gbr img { -webkit-mask-image: none; mask-image: none; }
   .gp-acts { width: 100%; }
   .gp-acts > * { flex: 1 1 auto; }
   .gp-sh, .gp-sisa { padding-left: 14px; padding-right: 14px; }

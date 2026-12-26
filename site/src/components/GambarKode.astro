@@ -1,0 +1,10 @@
+---
+// Gambar resmi di belakang judul halaman kode. Pasang sebagai anak pertama .gp-hero.ada-gambar.
+const { lang, nama, gambar, milik } = Astro.props;
+const id = lang === "id";
+---
+
+<figure class="gp-gbr">
+  <img src={gambar.src} srcset={gambar.besar && `${gambar.src} 768w, ${gambar.besar} 1200w`} sizes="(max-width: 760px) 100vw, 768px" width={gambar.lebar} height={gambar.tinggi} fetchpriority="high" style={`object-position: center ${gambar.posisi}%`} alt={id ? `Gambar resmi ${nama}` : `Official ${nama} artwork`} />
+  <figcaption>{id ? `Gambar resmi, milik ${milik ?? "developer gamenya"}` : `Official artwork by ${milik ?? "the game's developer"}`}</figcaption>
+</figure>

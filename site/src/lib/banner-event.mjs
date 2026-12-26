@@ -51,6 +51,17 @@ export function gambarGaleri(game) {
   return galeri[game] ? { src: `/assets/galeri/${game}.webp`, lebar: 768, tinggi: 432 } : null;
 }
 
+let kode;
+/**
+ * Gambar resmi di bagian atas halaman KODE (user 26 Des 2026: "gambar halaman kode, update sama guide itu beda2").
+ * Dipilih dengan mata, beda dari gambarGaleri/gambarAtas; asalnya tercatat di data/gambar-kode.json. Atau null.
+ */
+export function gambarKode(game) {
+  kode ??= (() => { try { return JSON.parse(readFileSync(resolve(process.cwd(), "src/data/gambar-kode.json"), "utf8")); } catch { return {}; } })();
+  const g = kode[game], src = `/assets/kode/${game}`;
+  return g ? { src: `${src}.webp`, besar: g.besar ? `${src}-1200.webp` : null, lebar: 768, tinggi: 432, posisi: g.posisi ?? 30 } : null; // posisi = % dari atas saat dipotong melebar
+}
+
 let peta;
 /** @returns {{src:string, url:string|null, judul:string}|null} */
 export function bannerUpdate(game, waktu) {
