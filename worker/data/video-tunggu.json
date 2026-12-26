@@ -1,142 +1,298 @@
 {
  "v": 1,
  "game": {
-  "roblox:azure-latch": {
-   "nama": "Azure Latch",
-   "slug": "azure-latch",
-   "pemain": 20246,
-   "jenis": "baru",
-   "sejak": "2026-12-26T06:13:57.280Z",
+  "roblox:warzone": {
+   "nama": "Infection Gunfight",
+   "slug": "warzone",
+   "pemain": 16189,
+   "jenis": "semua",
+   "sejak": "2026-12-26T07:06:48.621Z",
    "kode": [
     {
-     "code": "LATCHMAS",
+     "code": "SPOOKY2025",
+     "reward": "50k Gems And 5 Luxury Spin Keys",
+     "s": "8a456e4ecb",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50k Gems And 5 Luxury Spin Keys",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ND1001REW",
+     "reward": "50k Gems And 10 Luxury Spin Keys",
+     "s": "5ab5408843",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50k Gems And 10 Luxury Spin Keys",
+      "resmi": []
+     }
+    },
+    {
+     "code": "summer",
+     "reward": "10,000 Credits",
+     "s": "b2b8693542",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10,000 Credits",
+      "resmi": []
+     }
+    },
+    {
+     "code": "5000gems",
+     "reward": "5k Gems",
+     "s": "4e8793f45c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5k Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "2025",
+     "reward": "5k Gems",
+     "s": "601d44111f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5k Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "PVEMODE",
+     "reward": "PVE Starter Pack",
+     "s": "a2b3ea1c77",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "PVE Starter Pack",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SEASON2",
+     "reward": "[Awakened] M82A1 – Judgement For 1 Day",
+     "s": "f77eba8e2d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "[Awakened] M82A1 – Judgement For 1 Day",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FREELUXURY",
+     "reward": "30k Gems",
+     "s": "076857ad3b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "30k Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TRYTHIS",
+     "reward": "Random S-Rank Weapon (3 days)",
+     "s": "38772a305b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Random S-Rank Weapon (3 days)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BANANA",
+     "reward": "Banana SMG",
+     "s": "c4adfccf86",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Banana SMG",
+      "resmi": []
+     }
+    }
+   ]
+  },
+  "roblox:license-plate-generator": {
+   "nama": "License Plate Generator",
+   "slug": "license-plate-generator",
+   "pemain": 2224,
+   "jenis": "baru",
+   "sejak": "2026-12-26T07:06:48.621Z",
+   "kode": [
+    {
+     "code": "MANDARIN",
      "reward": null,
      "baru": true,
-     "s": "f7752b8aa5",
+     "resmi": true,
+     "s": "7b9ac8b52e",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…down the rarest ones!\n\n💎 6 rarities — all the way up to the legendary “A777AA 77”\n⭐ 34 special series like AMP — rarer and pricier in their own regions\n🚀 Level up luck and speed, turn on auto-roll and auto-sell\n🏆 And climb to the top of the leaderboard 🏆\n\nMANDARIN — New Year's event code!\n\n🎁 100 rolls — and your next plate is epic!\n👥 Join the group for a bonus: 10% faster rolls!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "winter",
+     "reward": "Money Potion IV",
+     "s": "17bb6ce1f2",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MANDARIN",
+     "reward": "",
+     "denSejak": "2026-12-25T19:29:18.530Z",
+     "firstSeenAt": "2026-12-26T04:02:00.796Z",
+     "resmi": true,
+     "date": "2026-12-25T19:29:18.530Z"
+    }
+   ]
+  },
+  "roblox:twisted": {
+   "nama": "Twisted",
+   "slug": "twisted",
+   "pemain": 1352,
+   "jenis": "baru",
+   "sejak": "2026-12-26T07:06:48.621Z",
+   "kode": [
+    {
+     "code": "XMAS26",
+     "reward": "$15K",
+     "baru": true,
+     "resmi": true,
+     "s": "2060ec63c5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Twisted (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-25T22:30:51Z",
+        "url": "https://www.roblox.com/events/4469644387195945561",
+        "teks": "Use promo code \"XMAS26\" for $15K!"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "XMAS26",
+     "reward": "$15K",
+     "sejak": "2026-12-25T22:30:51.000Z",
+     "resmi": true,
+     "date": "2026-12-25T22:30:51.000Z"
+    }
+   ]
+  },
+  "roblox:mukbang-students": {
+   "nama": "Mukbang Students",
+   "slug": "mukbang-students",
+   "pemain": 1284,
+   "jenis": "baru",
+   "sejak": "2026-12-26T07:06:48.621Z",
+   "kode": [
+    {
+     "code": "XMAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "1b2657145e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🍔 NEW: SNACK BOOK\nCollect every snack. Golden, giant and rainbow ones hide in the drawers.\n🍎 Teacher Ticket: finish 3 classes and get a turn as teacher the next day\n🎁 Code: XMAS\n\n🍟 SNEAK SNACKS. DON'T GET CAUGHT. 🍟\n\nOne player is the TEACHER. Everyone else hides in a class full of NPC students... and the teacher has no idea which ones are real.\n\n📚 STUDENTS\nSnack, text and pass notes the second the teacher turns to write on the boa…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SNITCH",
+     "reward": null,
+     "resmi": true,
+     "s": "f06b7d9743",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Mukbang Students (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-14T09:12:10Z",
+        "url": "https://www.roblox.com/events/5331129620091765297",
+        "teks": "Code: SNITCH"
+       }
+      ]
+     }
+    },
+    {
+     "code": "release",
+     "reward": "50 Gems and 250 Gold",
+     "s": "53462c7cab",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Gems and 250 Gold",
       "resmi": []
      }
     },
     {
-     "code": "AARIN2",
-     "reward": "200 Candies",
-     "s": "634e97f953",
+     "code": "mukbang",
+     "reward": "25 Gems",
+     "s": "2550b57399",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "200 Candies",
+      "hadiahSumber": "25 Gems",
       "resmi": []
      }
     },
     {
-     "code": "SIKEE",
-     "reward": "300 Candies",
-     "s": "f03c3eb8ed",
+     "code": "LIGHTSOUT",
+     "reward": "40 Gems and 300 Gold",
+     "s": "53c524d2d8",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "300 Candies",
-      "resmi": []
-     }
-    },
-    {
-     "code": "AARIN67",
-     "reward": "400 Candies",
-     "s": "b10dafe09f",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "400 Candies",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WOOOPY",
-     "reward": "500 Candies",
-     "s": "9f61d7df7c",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Candies",
-      "resmi": []
-     }
-    },
-    {
-     "code": "BambamBoom",
-     "reward": "2,000 Candies",
-     "s": "f326ac3898",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2,000 Candies",
-      "resmi": []
-     }
-    },
-    {
-     "code": "10MOREMINS",
-     "reward": "Random MVP",
-     "s": "a34d00ee73",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Random MVP",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WOWZIE",
-     "reward": "1,000 Candies",
-     "s": "32df386612",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,000 Candies",
-      "resmi": []
-     }
-    },
-    {
-     "code": "AARIN1",
-     "reward": "100 Candies",
-     "s": "67212c7fa3",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Candies",
-      "resmi": []
-     }
-    },
-    {
-     "code": "YOENJOYTHISCODE",
-     "reward": "Random MVP",
-     "s": "e433c1484e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Random MVP",
+      "hadiahSumber": "40 Gems and 300 Gold",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "LATCHMAS",
+     "code": "XMAS",
      "reward": "",
-     "denSejak": "2026-12-24T10:54:55.703Z",
-     "firstSeenAt": "2026-12-26T06:01:55.071Z",
-     "lemah": true,
-     "date": "2026-12-24T10:54:55.703Z"
+     "firstSeenAt": "2026-12-26T07:01:51.706Z",
+     "resmi": true,
+     "date": "2026-12-26T07:01:51.706Z"
     }
    ]
   }

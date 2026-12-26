@@ -5977,3 +5977,20 @@ Versi 2026-12-26 04:02 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang ditulis. 'NEXT CODE AT 45K LIKES' adalah target like, dan 'LIKE the game for FREE CODES' serta 'Join the community' hanya ajakan tanpa kode.
 
+## 2026-12-26 07:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **XMAS** · Mukbang Students — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Mukbang Students · 1284 pemain · [deskripsi](https://www.roblox.com/games/92386212135518/)
+Versi 2026-12-26 07:01 UTC · berubah +4/−0 baris
+  + `🍔 NEW: SNACK BOOK`
+  + `Collect every snack. Golden, giant and rainbow ones hide in the drawers.`
+  + `🍎 Teacher Ticket: finish 3 classes and get a turn as teacher the next day`
+  + `🎁 Code: XMAS`
+Kode:
+- BARU · **XMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (1):** Infection Gunfight (game baru dipantau / potret pertama)
+
