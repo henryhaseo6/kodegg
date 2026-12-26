@@ -84,7 +84,7 @@ export default {
         { nama: t("3. Pilih supplier", "3. Pick suppliers"), id: "Temui wakilnya di research lounge untuk Carbon, Superalloy, Titanium, dan Wiring.", en: "Meet their reps in the research lounge for Carbon, Superalloy, Titanium and Wiring." },
         { nama: t("4. Pesan 6 section", "4. Order the 6 sections"), id: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage, dan payload bay, lewat papan program Rhea.", en: "Avionics ring, booster engine bay, landing legs, booster tanks, upper stage and payload bay, from Rhea's program board." },
         { nama: t("5. Pasang flight computer", "5. Fit the flight computers"), id: "Rakit 3 server node dengan tangan dan pasang di avionics ring.", en: "Build 3 server nodes by hand and fit them in the avionics ring." },
-        { nama: t("6. Periksa dan uji", "6. Inspect and test"), id: "Inspeksi tiap section, uji mesinnya, lalu static fire di landasan.", en: "Inspect every section, test fire the engines, then do a full static fire at the pad." },
+        { nama: t("6. Periksa dan uji", "6. Inspect and test"), id: "Inspeksi tiap section, uji mesinnya, lalu full static fire di pad.", en: "Inspect every section, test fire the engines, then do a full static fire at the pad." },
         { nama: t("7. Isi cargo dan luncurkan", "7. Load cargo and launch"), id: "Sesudah lolos full static fire, isi cargo bay dengan forklift, lalu kirim roketnya dari pad.", en: "Once it passes a full static fire, load the cargo bay with the forklift and send it up from the pad." },
       ],
     },
@@ -98,7 +98,7 @@ export default {
         { nama: "Radiator", id: "Buka dengan tangan juga. Panas hanya bisa keluar lewat radiator.", en: "Open these by hand too. Heat only leaves through radiators." },
         { nama: "Corbel Z8", id: "Server baru yang hanya jalan di luar angkasa. Kirim dengan roket, pasang di rack, lalu colokkan.", en: "A new server that only runs in space. Fly them up, rack them and plug them in." },
         { nama: "Starmind (Gen 10)", id: "AI model yang hanya bisa dilatih di orbit.", en: "An AI model that only trains in orbit." },
-        { nama: t("Kalau roketnya gagal", "If a flight is lost"), id: "Cargo-nya ikut hilang, dan laporannya menjelaskan penyebabnya.", en: "Its cargo is lost too, and the report tells you why." },
+        { nama: t("Kalau penerbangannya gagal", "If a flight is lost"), id: "Cargo-nya ikut hilang, dan laporannya menjelaskan penyebabnya.", en: "Its cargo is lost too, and the report tells you why." },
       ],
     },
     {
