@@ -18,7 +18,7 @@ import { feedPayload } from "../lib/feedPayload.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { loadRobloxGame } from "../lib/roblox.mjs";
 
-const { lang, codes, catalog, feed, updates = [], roblox, promo } = Astro.props;
+const { lang, codes, catalog, feed, updates = [], roblox, promo, mingguIni } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const L = (p) => `/${lang}${p}${p.endsWith("/") ? "" : "/"}`;
@@ -89,7 +89,14 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     <!-- Judul + deskripsi di baris sendiri selebar hero: memanjang ke samping
          dulu, baru turun ke baris berikutnya kalau memang tidak muat. -->
     <div class="hp-hero-top">
-      <span class="hp-kicker"><span class="kp-dot" aria-hidden="true"></span>{id ? "OTOMATIS · DIPERBARUI TIAP JAM" : "AUTOMATED · UPDATED HOURLY"}</span>
+      {/* Angka asli dari halaman "kode minggu ini" (7 hari terakhir), bukan slogan. */}
+      {mingguIni?.totalKode > 0 && (
+        <a class="hp-minggu" href={L("/roblox/codes-this-week")}>
+          <b>+{fmtNum(mingguIni.totalKode)}</b>
+          <span>{id ? "kode Roblox baru minggu ini" : "new Roblox codes this week"}<i>{id ? ` dari ${fmtNum(mingguIni.totalGame)} game` : ` from ${fmtNum(mingguIni.totalGame)} games`}</i></span>
+          <span class="hp-panah" aria-hidden="true">→</span>
+        </a>
+      )}
       <h1>{id ? "Kode redeem game online & Roblox " : "Redeem codes for online games & Roblox, "}<span>{id ? "terbaru hari ini." : "updated today."}</span></h1>
       <p>
         {id
@@ -157,7 +164,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
         )}
       </section>
 
-      <AdSlot kind="inline" lang={lang} class="o1" />
+      <AdSlot kind="inline" lang={lang} class="o1" iklan />
 
       <!-- UPDATE GAME TERBARU: tiap baris menaut ke halaman gamenya (lib/update-beranda.mjs) -->
       {updates.length > 0 && (
@@ -249,7 +256,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
         </section>
       )}
 
-      <AdSlot kind="side" lang={lang} class="o5" />
+      <AdSlot kind="side" lang={lang} class="o5" iklan />
 
       <!-- KODE PROMO ROBLOX + YOUTUBE -->
       <section class="hp-p o8" aria-labelledby="hp-promo">
@@ -282,7 +289,12 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 40px; padding: 26px 20px 22px; border-bottom: 1px solid var(--line); }
   .hp-hero-top { flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
   .hp-hero-l { flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-  .hp-kicker { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
+  .hp-minggu { display: flex; align-items: stretch; align-self: flex-start; max-width: 100%; border: 1px solid rgba(203, 255, 70, 0.4); background: rgba(203, 255, 70, 0.06); font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; color: #fff; text-decoration: none; }
+  .hp-minggu b { display: flex; align-items: center; padding: 6px 10px; background: var(--acc); color: #0b0d06; font-family: "Space Grotesk", sans-serif; font-size: 15px; font-weight: 700; }
+  .hp-minggu span { padding: 6px 0 6px 11px; }
+  .hp-minggu i { font-style: normal; color: var(--muted); }
+  .hp-minggu .hp-panah { padding: 6px 11px; color: var(--acc); }
+  .hp-minggu:hover { border-color: var(--acc); background: rgba(203, 255, 70, 0.12); }
   .hp-hero h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: wrap; }
   .hp-hero h1 span { color: var(--acc); }
   /* Judul EN ±10% lebih panjang dari ID: dari tablet ke atas ukurannya
@@ -442,7 +454,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   }
   @media (max-width: 760px) {
     .hp-hero { padding: 16px 14px; gap: 12px; }
-    .hp-hero p { display: none; }
+    .hp-hero p, .hp-minggu i { display: none; }
     .hp-stats a { padding: 8px 6px; }
     .hp-stats b { font-size: 16px; }
     .hp-stats span { font-size: 8.5px; letter-spacing: 0.04em; }

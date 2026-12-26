@@ -71,19 +71,34 @@
    "update-codes:kode": 0.029314
   },
   "2026-12-25": {
-   "discord-cepat:saring": 0.017638,
-   "discord-cepat:entri": 1.102096,
-   "discord-cepat:periksa": 0.232696,
-   "update-codes:deskripsi": 0.015134,
-   "update-codes:entri": 0.793097,
-   "update-codes:ringkasan": 0.454734,
-   "update-codes:periksa": 0.277982,
-   "update-codes:catatan": 0.130285,
-   "update-codes:saring": 0.094746,
-   "discord-cepat:kode": 0.249328,
-   "update-codes:panduan": 0.67048,
-   "discord-cepat:ringkasan": 0.09205,
+   "discord-cepat:saring": 0.021739,
+   "discord-cepat:entri": 1.358796,
+   "discord-cepat:periksa": 0.307202,
+   "update-codes:deskripsi": 0.021963,
+   "update-codes:entri": 0.826051,
+   "update-codes:ringkasan": 0.721856,
+   "update-codes:periksa": 0.358908,
+   "update-codes:catatan": 0.158509,
+   "update-codes:saring": 0.115203,
+   "discord-cepat:kode": 0.328958,
+   "update-codes:panduan": 1.02729,
+   "discord-cepat:ringkasan": 0.130224,
    "update-codes:kode": 0.080358
+  },
+  "2026-12-26": {
+   "discord-cepat:saring": 0.007096,
+   "discord-cepat:entri": 0.5139,
+   "discord-cepat:periksa": 0.137052,
+   "update-codes:deskripsi": 0.004702,
+   "update-codes:entri": 0.098646,
+   "update-codes:ringkasan": 0.120608,
+   "update-codes:periksa": 0.062934,
+   "update-codes:catatan": 0.043405,
+   "update-codes:panduan": 0.259812,
+   "update-codes:saring": 0.030567,
+   "discord-cepat:kode": 0.068842,
+   "update-codes:kode": 0.035426,
+   "discord-cepat:ringkasan": 0.02897
   }
  }
 }

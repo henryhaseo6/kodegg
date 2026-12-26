@@ -1,10 +1,74 @@
 {
-  "updatedAt": "2026-12-25T16:01:54.255Z",
+  "updatedAt": "2026-12-26T07:01:44.716Z",
   "counts": {
-    "active": 108,
+    "active": 106,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Unarchived Agent Footage | Kafka",
+        "id": "Video Agen Non-Arsip: Kafka"
+      },
+      "excerpt": {
+        "en": "\"The game we call 'destiny' has only just begun.\"",
+        "id": "\"Permainan yang disebut sebagai 'takdir' baru saja dimulai.\""
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/0/bed47fe89908255c17f1434e36ebbb0e_7694854000584093824.jpeg",
+      "url": "https://www.hoyolab.com/article/47950272",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:30:08.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Trailblaze Memoir | Before Heading to Terra Innominata",
+        "id": "Catatan Perintisan | Sebelum Menuju Terra Innominata"
+      },
+      "excerpt": {
+        "en": "\"The conductor hereby announces the navigation meeting's voting results: Everyone voted in favor!\" \"Well, as the acting Navigator, will you do the honors and mark the next destinat",
+        "id": "\"Kondektur mengumumkan hasil pemungutan suara dalam rapat navigasi: Semua orang menyetujuinya, pom!\" \"Kalau begitu, sebagai 'navigator' sementara, bersediakah kamu menandai destina"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/24/ac07716047e9036bc225c745bcc740ee_1913701422890180787.jpg",
+      "url": "https://www.hoyolab.com/article/47950055",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Ridu Tour: Vlog Edition",
+        "id": "\"Tur Ridu - Edisi Vlog\""
+      },
+      "excerpt": {
+        "en": "\"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! ",
+        "id": "\"Mari kita sambut bintang baru Ridu — Nona Kafka dan Nona Robin! Mereka hadir membawakan video pendek menjelajahi kota yang luar biasa untuk kita!\" \"Perjalanan mereka masih berlanj"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/cdf94e1ec421273056babd1313055028_4919240892449199835.png",
+      "url": "https://www.hoyolab.com/article/47950054",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Looking Ahead: The Journey Continues",
+        "id": "Melihat ke Depan: Perjalanan Akan Terus Berlanjut"
+      },
+      "excerpt": {
+        "en": "The battle against the Heavenly Principles has drawn to a close for now, and you and your twin are preparing to set out together... But before you set out, there are still distant ",
+        "id": "Pertarungan melawan Prinsip Langit telah berakhir, dan perjalananmu bersama saudara kembarmu kini memasuki tahap persiapan .... Dan sebelum berangkat, Teyvat juga masih punya tempa"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/0/8178ab396bf7f8aba92f61ab036eeaf3_2245606387858218126.jpeg",
+      "url": "https://www.hoyolab.com/article/47950053",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -182,22 +246,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
-        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
-      },
-      "excerpt": {
-        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
-        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
-      "url": "https://www.hoyolab.com/article/47926823",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -210,6 +258,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
       "url": "https://www.hoyolab.com/article/47926822",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
+        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
+      },
+      "excerpt": {
+        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
+        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
+      },
+      "image": null,
+      "url": "https://www.hoyolab.com/article/47926823",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
@@ -278,22 +342,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -306,6 +354,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -886,22 +950,6 @@
       "publishedAt": "2026-12-16T13:43:05.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
-        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
-      },
-      "excerpt": {
-        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
-        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
-      "url": "https://www.hoyolab.com/article/47821413",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T10:00:02.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -914,6 +962,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
       "url": "https://www.hoyolab.com/article/47821414",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-16T10:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
+        "id": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3"
+      },
+      "excerpt": {
+        "en": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7",
+        "id": "Event Duration December 16, 2026 11:00 (UTC+8) – January 26, 2027 23:59 (UTC+8) How do I gain earnings after participating in the Incentive Program? During Genshin Impact Version 7"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
+      "url": "https://www.hoyolab.com/article/47821413",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-16T10:00:02.000Z"
     },
@@ -1014,22 +1078,6 @@
       "publishedAt": "2026-12-16T04:00:06.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Character Preview | Ellen",
-        "id": "Preview Karakter | Ellen"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Ellen (Destruction: Ice) and the Light Cone \"No Shifts on Rainy Days\" (Destruction)!",
-        "id": "Halo, Trailblazer~ Hari ini kami akan membawakan preview karakter \"Ellen (Destruction: Ice)\" dan Light Cone \"No Shifts on Rainy Days (Destruction)\"!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/5414cab1bf5ae0e322b118142dfd81eb_6245175744182520197.jpg",
-      "url": "https://www.hoyolab.com/article/47809826",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T03:00:11.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -1124,22 +1172,6 @@
       "url": "https://www.hoyolab.com/article/47800870",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-15T09:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Participate in \"Raiment Collection: Valor Unbound\" to Obtain the \"Frostline Carver\" Manekin Cosmetics Set of Your Choice",
-        "id": "\"Apresiasi Adibusana: Keberanian Tanpa Batas\": Ikuti untuk Mendapatkan Set Kostum Manekin \"Frostline Carver\" Pilihan"
-      },
-      "excerpt": {
-        "en": "〓Event Duration〓 After the Version 7.3 update – 2027/01/27 05:59 〓Event Rewards〓 A \"Frostline Carver\" Manekin Cosmetics Set of your choice and Geodes of Replication 〓Eligibility〓 A",
-        "id": "〓 Waktu Event 〓 Setelah update Versi 7.3 - 2027/01/27 05:59 〓 Hadiah Event 〓 Satu Set Kostum Manekin \"Frostline Carver\" pilihan sendiri dan Geode of Replication 〓 Syarat Partisipas"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/4c5a61021b43650566ac999904e2ac7a_6586316570618661072.jpg",
-      "url": "https://www.hoyolab.com/article/47800507",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-15T08:00:07.000Z"
     },
     {
       "game": "wuwa",
@@ -1497,38 +1529,6 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
-        "en": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part I)",
-        "id": "Pengenalan Update Gameplay V3.4 \"Labirin Misterius\" (Bagian 1)"
-      },
-      "excerpt": {
-        "en": "Hello, Proxies! In this issue, we'll be introducing the season updates for Enigma of the Labyrinth in Version 3.4, along with the latest combat updates. Let's dive in!",
-        "id": "Halo, Proxy! Edisi ini akan memperkenalkan pembaruan musim \"Labirin Misterius\" versi 3.4 serta pembaruan terkait gameplay pertarungan. Mari kita simak bersama!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/cb8662ce5c249538b1e775882739d3d1_4325078808736206049.jpeg",
-      "url": "https://www.hoyolab.com/article/47646255",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T10:30:07.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The outfit, Sunbringer: Moonlit Promenade, is now available!",
-        "id": "The outfit, Sunbringer: Moonlit Promenade, is now available!"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-03/transcoded/142128322218168668160_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47646126",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T10:15:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
         "en": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
         "id": "Penjelasan & Solusi Terkait Masalah Pembelian Outfit Sunbringer \"Kelana Malam Berseri\""
       },
@@ -1700,7 +1700,9 @@
       "url": "https://www.hoyolab.com/article/47610256",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-30T11:10:05.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1715,7 +1717,8 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/eo5beajldj5ct7edf2-1795662787982.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-26T03:25:33.000Z"
+      "publishedAt": "2026-11-26T03:25:33.000Z",
+      "archivedAt": "2026-12-26T04:01:50.355Z"
     },
     {
       "game": "tot",
@@ -1731,10 +1734,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/23/50ce6d1581e369930589aa1f9a752d4b_8213222483947072924.jpg",
       "url": "https://www.hoyolab.com/article/47567417",
       "source": "HoYoLAB",
-      "publishedAt": "2026-11-26T02:00:03.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-26T02:00:03.000Z",
+      "archivedAt": "2026-12-26T02:01:52.828Z"
+    },
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -5100,40 +5102,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-12T05:00:05.000Z",
       "archivedAt": "2026-08-11T05:02:03.808Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"In Ravages Does the Whistle Sound\" Mission Description",
-        "id": "Penjelasan Misi \"Gema Peluit di Ambang Kesunyian\""
-      },
-      "excerpt": {
-        "en": "The Navigator charts a course to the apocalypse. A mournful whistle howls, and only those of the Trailblaze can find a path to survival across the realm of death... ▌Availability P",
-        "id": "Navigator memetakan rute menuju akhir zaman. Suara peluit yang memilukan bergema, hanya mereka yang merintis yang dapat menemukan jalan keselamatan untuk melintasi alam kematian .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/09/1370f316c9c0ba38b82157cda455dee4_6616134283834125202.png",
-      "url": "https://www.hoyolab.com/article/45810418",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-11T05:00:06.000Z",
-      "archivedAt": "2026-08-10T05:02:11.225Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "Post-Lament Anthropocene: Comprehensive Mirror for Historian — Land of Xuanfang",
-        "id": "Post-Lament Anthropocene: Comprehensive Mirror for Historian — Land of Xuanfang"
-      },
-      "excerpt": {
-        "en": "The Land of Xuanfang lies wedged between Jinzhou and Mengzhou, its formidable Xuanfang Hold containing much of the chaos unleashed by the Norfall Barrens' TD Outbreak. Xuanfang Hol",
-        "id": "The Land of Xuanfang lies wedged between Jinzhou and Mengzhou, its formidable Xuanfang Hold containing much of the chaos unleashed by the Norfall Barrens' TD Outbreak. Xuanfang Hol"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1783612800000/dne2e6vht6gel0ndih-1783677681633.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5132",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-10T07:42:49.000Z",
-      "archivedAt": "2026-08-09T08:01:45.905Z"
     }
   ]
 }

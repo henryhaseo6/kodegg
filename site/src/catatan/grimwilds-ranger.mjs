@@ -1,0 +1,398 @@
+// Build Ranger untuk halaman panduan Grimwilds. Bahan: utas #builds "Ranger/Archer 103" (Neqris, disunting
+// sampai 26 Desember) dan utas "Cooking up" (dibuka Ymer2) dengan obrolan sampai 25 Desember.
+// Teks efek dari tooltip di screenshot pemain. Oath of Blood versi lama sengaja tidak dipakai (dirombak 21 Desember).
+import { g, t } from "./grimwilds-gambar.mjs";
+
+export const ranger = {
+  judul: t("Build Ranger (archer)", "Ranger build (archer)"),
+  ket: t(
+    "Class pemanah: tandai musuh, lalu habisi dengan satu tembakan besar. Digabung dari panduan Neqris versi 26 Desember dan hampir 8.000 pesan di dua utas Ranger terbesar.",
+    "The archer class: mark your enemies, then finish them with one big shot. Combined from Neqris's guide in its 26 December version and almost 8,000 messages in the two largest Ranger threads.",
+  ),
+  baris: [
+    {
+      nama: t("Cara kerjanya", "How it works"),
+      id: "Semua berputar di Marked, tanda merah di musuh. Ranger lemah di awal dan jadi salah satu class terkuat begitu skill tree dan oath-nya terbuka.",
+      en: "Everything runs on Marked, the red sign on an enemy. Ranger is weak early, and becomes one of the strongest classes once its tree and oaths are open.",
+      butir: {
+        id: [
+          "Quick Shot, Fall Back, dan Arrow Rain memasang Mark, paling banyak 3 per musuh.",
+          "Aimed Shot dan Marked for Death menghabiskan Mark itu untuk damage besar. Pakai keduanya cuma waktu Mark-nya penuh.",
+          "Boss membuang semua efek buruk di beberapa titik HP, termasuk Mark. Habiskan Mark sebelum titik itu, jangan disimpan.",
+          "Arrow Rain terbuka di level 6 dan Marked for Death di level 8 dalam satu run, jadi bagian hutan memang terasa paling berat.",
+        ],
+        en: [
+          "Quick Shot, Fall Back and Arrow Rain put Marks on enemies, up to 3 on each.",
+          "Aimed Shot and Marked for Death spend those Marks for big damage. Only use them when the Marks are full.",
+          "Bosses clear every harmful effect at certain points of their health, Marks included. Spend your Marks before that instead of saving them.",
+          "Arrow Rain opens at level 6 and Marked for Death at level 8 within a run, so the forest is the hardest part.",
+        ],
+      },
+    },
+    {
+      nama: t("Quiver, fitur yang sering terlewat", "The quiver, which many players miss"),
+      id: "Setiap musuh yang Mark-nya penuh memberimu satu panah acak, sampai 3. Klik quiver kecil di antara bar HP dan mana, pilih panahnya, lalu pakai skill. Skill itu mendapat efek panahnya. Bear Trap tidak bisa diisi panah.",
+      en: "Every enemy that reaches full Marks gives you one random arrow, up to 3. Click the small quiver between the health and mana bars, pick an arrow, then use a skill. That skill gets the arrow's effect. Bear Trap can't take arrows.",
+      butir: {
+        id: [
+          "Untuk Aimed Shot dan Marked for Death: Cluster (3 tembakan ke target acak, masing-masing 30%) atau Grudge (makin keras kalau targetnya baru memberi banyak damage).",
+          "Untuk Arrow Rain: Hamstring (memundurkan giliran tiap musuh 1 langkah, atau 2 langkah kalau dipakai ke satu target) atau Explosive (40% ke musuh di sekitar target).",
+          "Untuk Fall Back: Decoy (menahan satu serangan) atau Tether, karena damage Fall Back paling kecil.",
+          "Phantasmal kelihatan kuat, tapi kurang bagus di tembakan besar: panah pertamanya sudah menghabiskan Mark, jadi gemanya mengenai musuh tanpa Mark. Pengecualiannya kalau boon Pin-mu sudah rank 3.",
+          "Bounty memberi 2 panah kalau targetnya mati sebelum giliranmu berikutnya.",
+        ],
+        en: [
+          "For Aimed Shot and Marked for Death: Cluster (3 shots at random targets, 30% each) or Grudge (hits harder if the target has just dealt a lot of damage).",
+          "For Arrow Rain: Hamstring (pushes each enemy's turn back by 1, or by 2 with a single-target skill) or Explosive (40% to enemies around the target).",
+          "For Fall Back: Decoy (blocks one attack) or Tether, because Fall Back does the least damage.",
+          "Phantasmal looks strong but is poor on big shots: the first arrow already spends the Marks, so the echo hits an unmarked enemy. The exception is when your Pin boon is at rank 3.",
+          "Bounty gives you 2 arrows if its target dies before your next turn.",
+        ],
+      },
+      foto: [
+        g("ranger-quiver", "Tombol quiver ada di antara bar HP dan MP", "The quiver button sits between the HP and MP bars"),
+        g("ranger-quiver-text", "Penjelasan quiver di dalam game", "The in-game text about the quiver", true),
+      ],
+    },
+    {
+      nama: t("Urutan skill tree", "Skill tree order"),
+      id: "Oath dari Dread Seal selalu didahulukan, sesudah itu node. Urutan ini dari Neqris, dengan warna di gambar pertama:",
+      en: "Dread Seal oaths always come first, then the nodes. This order is from Neqris, with the colours of the first picture:",
+      langkah: {
+        id: [
+          "Merah, level 1 sampai 6: kiri (Quarry). Satu Quick Shot langsung mengisi Mark penuh di turn 1 dan memberimu panah.",
+          "Oranye, level 7 sampai 12: kanan (Volley) sampai Arrow Rain turun 5 kali per pemakaian.",
+          "Kuning, level 13 sampai 16: kanan bawah (Footwork) sampai Hit and Run. Sesudah Fall Back, Arrow Rain berikutnya tidak memakai mana.",
+          "Hijau, level 17 sampai 19: node awal Long Draw di kiri atas.",
+          "Biru, level 19 ke atas: sisanya bebas. Kejar pasif besarnya satu per satu: Exposed, node Steady Aim di cabang Long Draw (menambah 15% crit damage ke pasif bawaanmu), Predator, dan cabang Wayfarer.",
+        ],
+        en: [
+          "Red, level 1 to 6: the left (Quarry). A single Quick Shot fills an enemy's Marks on turn 1 and gives you an arrow.",
+          "Orange, level 7 to 12: the right (Volley) until Arrow Rain falls 5 times per cast.",
+          "Yellow, level 13 to 16: the lower right (Footwork) up to Hit and Run. After Fall Back, your next Arrow Rain costs no mana.",
+          "Green, level 17 to 19: the first Long Draw nodes at the upper left.",
+          "Blue, level 19 and up: the rest in any order. Go for the big passives one at a time: Exposed, the Steady Aim node in the Long Draw branch (it adds 15% crit damage to the passive you already have), Predator and the Wayfarer branch.",
+        ],
+      },
+      foto: [
+        g("ranger-tree-order", "Urutan warna dari Neqris: merah, oranye, kuning, hijau, biru. Oath VI di gambar masih Patient Hunter, sekarang dia memakai Deadeye", "Neqris's colour order: red, orange, yellow, green, blue. Oath VI in the picture is still Patient Hunter, they now use Deadeye", true),
+        g("ranger-tree", "Skill tree penuh dari Ranger lain di utas terbesarnya, dengan 9 oath", "The full tree of another Ranger in the largest thread, with 9 oaths", true),
+        g("ranger-tree-left", "Dua node kiri yang mengisi Mark penuh di turn 1", "The two nodes on the left that fill Marks on turn 1", true),
+        g("ranger-tree-footwork", "Jalur ke Hit and Run (1) dan ke Volley (2). Ranger ini mengambil Hit and Run lebih dulu", "The routes to Hit and Run (1) and to Volley (2). This Ranger takes Hit and Run first", true),
+      ],
+    },
+    {
+      nama: t("Node penting dan yang dilewati", "Nodes to know, and nodes to skip"),
+      id: "Beberapa pasif yang perlu kamu tahu, lalu yang sebaiknya dilewati:",
+      en: "Some passives you should know, then what to skip:",
+      butir: {
+        id: [
+          "Exposed: musuh dengan Mark penuh tidak bisa dodge atau block, jadi tembakan besarmu pasti kena.",
+          "Steady Aim, pasif bawaan class ini: 15% crit chance lebih ke musuh yang kamu tembak di turn sebelumnya. Tembak dulu target yang mau dihabisi. Ini salah satu alasan banyak pemain tidak menaruh poin di Dex.",
+          "Sesudah Arrow Rain, cuma musuh paling kanan yang dihitung sebagai musuh yang kamu tembak.",
+          "Survivalist: pertama kali HP-mu turun di bawah setengah, kamu jadi Evasive dan pulih 14% HP, ditambah 0,3% per poin Dex. Ini satu-satunya heal bawaan class ini, dan cuma jalan di dalam fight.",
+          "Wayfarer (bawah): Rare terjamin di tiap camp, dan kartu yang kamu bakar diganti kartu dengan rarity yang sama atau lebih tinggi. Neqris mengambilnya karena Ranger butuh banyak boon tertentu.",
+          "Cabang kiri tetap dipakai walau Quick Shot jarang keluar sesudah level 6. Tanpa cabang itu, hutan di Dread tinggi terlalu berat.",
+          "Kebanyakan melewati dua keystone-nya. Single Quarry cuma untung di boss: menambah 15% ke satu musuh, tapi memotong 15% ke yang lain, jadi merugikan Arrow Rain.",
+          "Lewati juga cabang Bear Trap dan In Stride.",
+        ],
+        en: [
+          "Exposed: enemies with full Marks can't dodge or block, so your big shots always land.",
+          "Steady Aim, a passive every Ranger already has: 15% more crit chance against the enemy you shot on your last turn. Shoot the target you want to kill one turn earlier. It is one reason many players put no points into Dex.",
+          "After Arrow Rain, only the enemy furthest to the right counts as the one you shot.",
+          "Survivalist: the first time you drop below half health, you become Evasive and heal 14% of your health, plus 0.3% per point of Dex. It is the only healing built into the class, and it only works inside a fight.",
+          "Wayfarer (bottom): a guaranteed Rare at every camp, and a card you burn is replaced with one of the same rarity or better. Neqris takes it because Ranger needs many specific boons.",
+          "Keep the left branch even though you rarely use Quick Shot after level 6. Without it the forest at high Dread is too hard.",
+          "Most players skip both keystones. Single Quarry only pays off on bosses: it adds 15% to one enemy but takes 15% off all the others, which hurts Arrow Rain.",
+          "Skip the Bear Trap branch and In Stride too.",
+        ],
+      },
+      foto: [
+        g("ranger-steady-aim", "Pasif Steady Aim", "The Steady Aim passive"),
+        g("ranger-survivalist", "Pasif Survivalist di cabang Footwork", "The Survivalist passive in the Footwork branch"),
+      ],
+    },
+    {
+      nama: t("Oath dari Dread Seal", "Dread Seal Oaths"),
+      id: "Urutan yang dipakai pemain Dread tinggi, dari Dread 5 sampai 60. Lompatan terbesar ada di III, V, VI, VIII, dan IX.",
+      en: "The order high Dread Rangers use, from Dread 5 to 60. The biggest jumps are III, V, VI, VIII and IX.",
+      butir: {
+        id: [
+          "I Oath of Might (+3% damage), II Fleet Oath (+5% dodge), IV Oath of Ruin (+6% damage).",
+          "III Piercing Shot: Aimed Shot memantul ke satu musuh lain sebesar 50%.",
+          "V Oath of the Hawk. Neqris menyebutnya salah satu lompatan besar, tapi isinya belum pernah dibagikan.",
+          "VI Deadeye: tiap Headshot (Marked for Death ke musuh dengan Mark penuh) mengembalikan 15 mana. Neqris pindah ke sini sesudah Christmas Update karena mana jadi lebih langka. Patient Hunter (Mark bertahan 5 turn, bukan 3) adalah pilihan lamanya.",
+          "VII Oath of the Bead: Aimed Shot dapat +10% crit chance ke musuh dengan Mark penuh.",
+          "VIII Oath of the Squall: Arrow Rain mengembalikan 2 mana untuk tiap Mark yang ditempelkannya.",
+          "IX Oath of the Endless Quiver: Arrow Rain siap 1 turn lebih cepat, jadi bisa dipakai hampir tiap turn. Alternatifnya Oath of the Talon, 4% crit damage per Mark.",
+        ],
+        en: [
+          "I Oath of Might (+3% damage), II Fleet Oath (+5% dodge), IV Oath of Ruin (+6% damage).",
+          "III Piercing Shot: Aimed Shot bounces to another enemy for 50%.",
+          "V Oath of the Hawk. Neqris calls it one of the big jumps, but nobody has shared its text yet.",
+          "VI Deadeye: every Headshot (Marked for Death on an enemy with full Marks) restores 15 mana. Neqris switched to it after the Christmas Update because mana got scarcer. Patient Hunter (Marks last 5 turns instead of 3) was the earlier pick.",
+          "VII Oath of the Bead: Aimed Shot gets +10% crit chance against an enemy with full Marks.",
+          "VIII Oath of the Squall: Arrow Rain gives back 2 mana for every Mark it applies.",
+          "IX Oath of the Endless Quiver: Arrow Rain is ready 1 turn sooner, so you can use it almost every turn. The alternative is Oath of the Talon, 4% crit damage per Mark.",
+        ],
+      },
+      foto: [g("ranger-oath-6", "Pilihan Oath VI: Patient Hunter atau Deadeye", "The Oath VI choice: Patient Hunter or Deadeye")],
+    },
+    {
+      nama: t("Oath Shrine", "Shrine oath"),
+      id: "Sejak Oath of Blood dirombak, Neqris menyebut empat pilihan: Hollow Crown, Gilded Hand, Torrent, atau Tithe.",
+      en: "Since Oath of Blood was reworked, Neqris names four picks: Hollow Crown, Gilded Hand, Torrent or Tithe.",
+      butir: {
+        id: [
+          "Hollow Crown (350 Rune): musuh dengan HP terbanyak menerima 30% damage lebih dari semua hero, tapi memukul 25% lebih sakit.",
+          "Gilded Hand: 1% damage lebih untuk tiap 20 gold yang kamu bawa, paling banyak 25%. Harganya, kamu kehilangan 4% gold untuk tiap 10% HP yang hilang. Angka ini dari 19-20 Desember.",
+          "Jangan tertukar dengan Oath of the Hunt, yang tidak cocok untuk Ranger.",
+        ],
+        en: [
+          "Hollow Crown (350 Runes): the enemy with the most health takes 30% more damage from every hero, but hits 25% harder.",
+          "Gilded Hand: 1% more damage for every 20 gold you carry, up to 25%. The price: you lose 4% of your gold for every 10% health you lose. This number is from 19-20 December.",
+          "Don't confuse it with Oath of the Hunt, which doesn't suit Ranger.",
+        ],
+      },
+    },
+    { nama: t("Ras", "Race"), id: "Kitsune untuk solo, Hellsworn untuk damage di party. Tanpa ras Mythic, Corvin paling bagus: 20% damage lebih ke musuh di bawah setengah HP. Pilih varian Goose untuk party, Gobblevein untuk solo karena sedikit menyembuhkan. Sesudah itu Felari, Feyborn, atau Human.", en: "Kitsune for solo, Hellsworn for damage in a party. Without a Mythic race, Corvin is best: 20% more damage to enemies below half health. Take the Goose variant for parties, Gobblevein for solo because it heals a little. After those, Felari, Feyborn or Human." },
+    {
+      nama: t("Stat", "Stats"),
+      id: "Jangan taruh poin di Dex. 5 Dex yang terlihat di screenshot pemain datang dari skill tree. Bagi poinnya ke Str dan Con, tergantung cara mainmu:",
+      en: "Never put points into Dex. The 5 Dex you see in players' screenshots comes from the skill tree. Split your points between Str and Con, depending on how you play:",
+      butir: {
+        id: [
+          "Party: 2 Str untuk setiap 1 Con.",
+          "Solo: 2 Con untuk setiap 1 Str. Pemain yang menamatkan Dread 60 solo tanggal 22 Desember punya hampir 200 HP dan cuma sekitar 8 Str.",
+          "Patokan HP dari Neqris: tidak ada satu crit pun yang langsung membunuhmu. Pemain lain mengejar 100 HP di boss pertama, lalu 150 sampai 200 di boss terakhir mulai Dread 40.",
+          "Contoh untuk party di Dread 84, level 17: 31 Str, 18 Con, 5 Dex, dengan 228 HP.",
+          "Di atas 20 Con, tiap poinnya menambah HP lebih sedikit.",
+          "Crit damage di atas sekitar 138% cuma dihitung kira-kira setengahnya. Dodge mulai dipotong di 25% dan berhenti di 50%.",
+        ],
+        en: [
+          "Party: 2 Str for every 1 Con.",
+          "Solo: 2 Con for every 1 Str. The player who cleared Dread 60 solo on 22 December had almost 200 health and only about 8 Str.",
+          "Neqris's rule for health: no single crit may kill you. Another player aims for 100 health at the first boss, then 150 to 200 at the last one from Dread 40.",
+          "An example for a party at Dread 84, level 17: 31 Str, 18 Con, 5 Dex, with 228 health.",
+          "Above 20, each point of Con adds less health.",
+          "Crit damage beyond about 138% counts for roughly half. Dodge softens at 25% and stops at 50%.",
+        ],
+      },
+      foto: [g("stat-strength", "Yang didapat dari satu poin Strength", "What one point of Strength gives"), g("stat-dexterity", "Yang didapat dari satu poin Dexterity", "What one point of Dexterity gives")],
+    },
+    {
+      nama: t("Urutan skill", "Skill order"),
+      id: "Jawaban yang paling sering muncul, sebelum dan sesudah Christmas Update. Sebelum level 6, pakai Quick Shot sampai Mark penuh, lalu Aimed Shot.",
+      en: "The answer that comes up most, before and after the Christmas Update. Before level 6, use Quick Shot until the Marks are full, then Aimed Shot.",
+      langkah: {
+        id: ["Fall Back (10 mana). Kamu lebih susah kena. Dengan node Hit and Run, Arrow Rain berikutnya gratis.", "Arrow Rain tanpa biaya. Tanpa node itu harganya 25 mana.", "Aimed Shot (15 mana) ke musuh dengan Mark penuh, lebih baik lagi kalau tembakannya mematikan.", "Ulangi. Hindari Focus, kecuali untuk mengisi mana Marked for Death."],
+        en: ["Fall Back (10 mana). You are harder to hit. With the Hit and Run node, your next Arrow Rain is free.", "The free Arrow Rain. Without that node it costs 25 mana.", "Aimed Shot (15 mana) on an enemy with full Marks, ideally when it kills.", "Repeat. Avoid Focus, except to charge mana for Marked for Death."],
+      },
+    },
+    {
+      nama: t("Menyiapkan Marked for Death", "Setting up Marked for Death"),
+      id: "Harganya 50 mana. Saran Neqris tanggal 25 Desember: pakai cuma kalau kamu punya Apex dan Storm of Arrows, atau kalau ada beberapa musuh untuk mengembalikan manamu. Selain itu, Aimed Shot lebih hemat.",
+      en: "It costs 50 mana. Neqris's advice of 25 December: only use it with Apex and Storm of Arrows, or when there are several enemies to win your mana back from. Otherwise Aimed Shot is cheaper.",
+      langkah: {
+        id: ["Mark target penuh, dan HP-nya di bawah 50%, lebih baik lagi di bawah 30%.", "Target sedang Vulnerable atau Soaked.", "Cluster atau Grudge sudah terpasang.", "Kamu menembak target yang sama di turn sebelumnya, supaya Steady Aim aktif."],
+        en: ["The target has full Marks and is below 50% health, or better, below 30%.", "The target is Vulnerable or Soaked.", "Cluster or Grudge is loaded.", "You shot the same target last turn, so Steady Aim is active."],
+      },
+    },
+    {
+      nama: t("Lawan boss di Dread 50 ke atas", "Bosses from Dread 50"),
+      id: "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan ward itu menghapus Mark-mu. Habiskan Mark sebelum titik ward berikutnya.",
+      en: "From Dread 50, bosses put up a ward at around 66% and 33% health, and it clears your Marks. Spend your Marks before the next ward point.",
+      butir: {
+        id: [
+          "Pembukaan Neqris: Fall Back dengan Parting Shot (dua panah), Arrow Rain, Aimed Shot, supaya boss sampai ke titik ward-nya di turn 3. Lalu ulangi.",
+          "Panah kedua Parting Shot tidak keluar kalau panah pertamanya kena ward, di-dodge, atau meleset.",
+          "Pukulan ketiga: Widowmaker mengulang tiap pukulan ketiga, dan kalung Wyrmtooth Charm membuatnya 40% lebih sakit. Sebagian pemain mengatur supaya pukulan ketiganya jatuh di Aimed Shot. Neqris sudah berhenti memakainya, karena ward dan dodge musuh sering mengacaukan hitungannya.",
+          "Aimed Shot atau Marked for Death terlambat siap? Kemungkinan besar kamu kena Poison.",
+        ],
+        en: [
+          "Neqris's opening: Fall Back with Parting Shot (two arrows), Arrow Rain, Aimed Shot, so the boss reaches its ward point on turn 3. Then repeat.",
+          "Parting Shot's second arrow doesn't come if the first one hits a ward, is dodged or misses.",
+          "The third hit: Widowmaker repeats every third hit, and the Wyrmtooth Charm necklace makes it deal 40% more. Some players arrange their hits so the third one is an Aimed Shot. Neqris gave up on it, because enemy wards and dodges keep ruining the count.",
+          "Is Aimed Shot or Marked for Death not ready in time? You are most likely Poisoned.",
+        ],
+      },
+      foto: [g("wyrmtooth-charm", "Wyrmtooth Charm dari Murkwyrm di Hollow", "Wyrmtooth Charm from the Murkwyrm in the Hollow")],
+    },
+    {
+      nama: t("Boon yang dicari", "Boons to look for"),
+      id: "Satu run memberi sekitar 25 sampai 30 boon, tapi kamu cuma bisa menandai 10 kartu. Tandai Legendary, Rare, dan Relic saja. Urutan Neqris per 24-26 Desember:",
+      en: "A run gives about 25 to 30 boons, but you can only mark 10 cards. Mark Legendary, Rare and Relic cards only. Neqris's order as of 24-26 December:",
+      butir: {
+        id: [
+          "Legendary: Storm of Arrows paling utama. Arrow Rain jadi selalu menambah Mark (biasanya cuma 50%) dan memukul dua kali lipat ke musuh dengan Mark penuh. Sesudahnya Rootlight Crown: +4% damage dan HP untuk tiap Relic, sampai 20%.",
+          "Legendary tambahan: Twin Fates, Apex, Quarry's End, Taproot, Encore, Juggernaut, Relentless. Apex menaikkan batas Mark dari 3 ke 5, dan baru berguna kalau kamu sudah punya Storm of Arrows.",
+          "Rare: Wayfarer's Luck, Drain Touch, Pass Through, dan Parting Shot. Lalu Cloudburst dan Staggering Blow, sesudahnya Opportunist, Riptide, Blightcaller.",
+          "Relic: Glowshot, lalu Drowned Bell, lalu Deep Wound.",
+          "Common: Patient Draw paling dulu, karena rank 3 memberi 12% damage per Mark yang dipakai. Lalu Pin, Thickened Skin untuk HP, True Strike, dan Wicked Edge.",
+        ],
+        en: [
+          "Legendary: Storm of Arrows above all. Arrow Rain then always adds a Mark (normally only 50%) and deals double to enemies with full Marks. Next is Rootlight Crown: +4% damage and health for every Relic, up to 20%.",
+          "Other Legendaries: Twin Fates, Apex, Quarry's End, Taproot, Encore, Juggernaut, Relentless. Apex raises the Mark limit from 3 to 5, and is only useful once you have Storm of Arrows.",
+          "Rare: Wayfarer's Luck, Drain Touch, Pass Through and Parting Shot. Then Cloudburst and Staggering Blow, after those Opportunist, Riptide, Blightcaller.",
+          "Relic: Glowshot, then Drowned Bell, then Deep Wound.",
+          "Common: Patient Draw first, because rank 3 gives 12% damage per Mark spent. Then Pin, Thickened Skin for health, True Strike and Wicked Edge.",
+        ],
+      },
+      foto: [
+        g("ranger-legendaries", "Rootlight Crown, Wildgrowth, Glowshot, dan Apex", "Rootlight Crown, Wildgrowth, Glowshot and Apex", true),
+        g("ranger-boons-reliquary", "Cloudburst, Parting Shot, Pass Through, dan Glowshot di Reliquary", "Cloudburst, Parting Shot, Pass Through and Glowshot in the Reliquary", true),
+        g("ranger-boon-choice", "Contoh pilihan: Split Shot, Drain Touch, atau Juggernaut", "An example choice: Split Shot, Drain Touch or Juggernaut", true),
+      ],
+    },
+    {
+      nama: t("Lantern of Vael, pengganti Oath of Blood", "Lantern of Vael, the replacement for Oath of Blood"),
+      id: "Kartu bargain ini membuat semua skill tidak memakai mana. Gantinya, tiap skill memakan 1% HP maksimalmu untuk setiap 3 mana. Neqris menyebutnya cara untuk kembali sekuat dulu.",
+      en: "This bargain card makes all your skills cost no mana. In return, each skill takes 1% of your max health for every 3 mana. Neqris calls it the way back to the old strength.",
+      butir: {
+        id: [
+          "Beli dulu di Runekeeper: 900 Rune, terbuka sesudah kamu gugur di 15 run. Sesudah itu kartunya bisa muncul di Hollow, tapi sangat jarang.",
+          "Bargain tidak bisa ditandai di Deck of Fortune.",
+          "Dengan kartu ini dan Oath IX, lewati Fall Back: bergantian saja antara Arrow Rain dan Aimed Shot.",
+          "Kamu butuh lifesteal yang cukup. Ada pemain yang menganggap membayar dengan HP terlalu berisiko di Dread tinggi.",
+          "Bargain lain yang bagus: Drowned Oath, +10% crit chance dan +30% crit damage, tapi kamu selalu Soaked dan menerima lebih banyak damage.",
+        ],
+        en: [
+          "Buy it first at the Runekeeper: 900 Runes, unlocked after you fall in 15 runs. After that the card can appear in the Hollow, but very rarely.",
+          "Bargains can't be marked at the Deck of Fortune.",
+          "With this card and Oath IX, skip Fall Back: just alternate Arrow Rain and Aimed Shot.",
+          "You need enough lifesteal. One player finds paying with health too risky at high Dread.",
+          "Another good bargain: Drowned Oath, +10% crit chance and +30% crit damage, but you are always Soaked and take more damage.",
+        ],
+      },
+      foto: [g("lantern-of-vael", "Lantern of Vael", "Lantern of Vael"), g("drowned-oath", "Drowned Oath", "Drowned Oath")],
+    },
+    { nama: t("Boon untuk di-burn", "Boons to burn"), id: "Kill Order, Foreseen, Scavenger, Tripline, Sapwell Draught, Spelunker's Haul, Moored, Second Helping, Thornmail, dan Snare Field. Kalau solo, bakar juga Hunter's Call dan Hunting Party, karena dua-duanya cuma bekerja lewat teman. Foreseen baru ikut muncul di draft sesudah kamu membunuh 10 Thornseer.", en: "Kill Order, Foreseen, Scavenger, Tripline, Sapwell Draught, Spelunker's Haul, Moored, Second Helping, Thornmail and Snare Field. When you play solo, burn Hunter's Call and Hunting Party too, because both only work through allies. Foreseen only joins your drafts once you have killed 10 Thornseers." },
+    {
+      nama: t("Senjata", "Weapon"),
+      id: "Busur adalah hal pertama yang dibuat, karena base damage-nya lompatan terbesar di awal.",
+      en: "A bow is the first thing to get, because base damage is the biggest early jump.",
+      butir: {
+        id: [
+          "Di hutan, dari yang terbaik: Hog-Caller (Goblin Fort), Packcaller (sarang Alpha), Wellmouth Longbow (HexMaw).",
+          "Yang bisa dibuat tanpa drop boss: Fangstring Shortbow, Hornback Recurve, lalu Stagbone Bow.",
+          "Packcaller baru sejak Christmas Update, dari Blood Moon Wolf. Tiap Mark yang penuh memanggil serigala: 8 damage dan 1 Bleed.",
+          "Widowmaker di Hollow: tiap pukulan ketiga memukul lagi sebesar setengahnya. Cocok dengan Arrow Rain yang memukul berkali-kali.",
+          "Ribstring dari The Bone Court: Aimed Shot yang memakai 3 Mark jadi 25% lebih sakit dan mengenai musuh lain sebesar 30%.",
+          "Di Dread tinggi pendapat pemain terbelah, jadi pakai yang kamu dapat duluan.",
+        ],
+        en: [
+          "In the forest, best first: Hog-Caller (Goblin Fort), Packcaller (the Alpha's den), Wellmouth Longbow (HexMaw).",
+          "What you can craft without a boss drop: Fangstring Shortbow, Hornback Recurve, then Stagbone Bow.",
+          "Packcaller is new since the Christmas Update, from the Blood Moon Wolf. Every time an enemy reaches full Marks, a wolf bites it for 8 damage and 1 Bleed.",
+          "Widowmaker in the Hollow: every third hit strikes again for half its damage. It fits Arrow Rain, which lands many hits.",
+          "Ribstring from The Bone Court: an Aimed Shot that spends 3 Marks deals 25% more and hits every other enemy for 30%.",
+          "At high Dread players are split, so use whichever you find first.",
+        ],
+      },
+      foto: [g("packcaller", "Packcaller, busur baru dari Blood Moon Wolf", "Packcaller, the new bow from the Blood Moon Wolf"), g("widowmaker", "Widowmaker", "Widowmaker"), g("ribstring", "Ribstring", "Ribstring")],
+    },
+    {
+      nama: t("Armor dan aksesori", "Armor and accessories"),
+      id: "Urutan yang disarankan: busur, dua Iron Stud untuk HP, sumber lifesteal, baru sesudah itu gear damage.",
+      en: "The suggested order: a bow, two Iron Studs for health, a source of lifesteal, and only then damage gear.",
+      butir: {
+        id: [
+          "Badan: Falconer's Leathers. Pakai raven feather untuk ini dulu, baru Hawkeye Hood. Sable selalu menjatuhkan raven feather.",
+          "Kepala: The Unworthy Crown dari Sable adalah yang terbaik, tapi sangat langka. Serangan pertamamu tiap fight pasti crit, dan musuh yang kena crit menerima 10% damage lebih. Tanpa itu, Hawkeye Hood.",
+          "Lifesteal: Plunderer's Purse (Waystation), Hollowheart Charm, Orehide Girdle, atau Leechhide Girdle (3%, dari leech di Hollow).",
+          "Anting: satu Nightshade Drop dan satu Alphafang. Bahan Nightshade dari toko atau Hedgewood. Cadangannya Lurelight Charm.",
+          "Cincin: dua Emerald Ring. Sunken Signet lebih bagus tapi jarang jatuh. Gloom-Eye Ring cuma kalau musuh sering Vulnerable.",
+          "Kalung untuk damage: Wyrmtooth Charm, atau kalung dari Sable (12% damage lebih) atau Goblin King (15% selama kamu memegang 300 gold atau lebih). Punggung: Packleader's Cloak, atau Crayback di Hollow kalau ingin lebih awet. Koreksi Neqris 25 Desember: jubah dari Waystation paling kuat melawan banyak musuh, dan jubah Goblin King menahan satu pukulan mematikan per fight.",
+          "Gilded Hourglass (sabuk dari toko): sekali per fight, gerakan yang harusnya mengakhiri turn-mu tidak mengakhirinya.",
+          "Sepatu tidak terlalu penting: Delver's Treads atau Bearpaw Treads.",
+        ],
+        en: [
+          "Chest: Falconer's Leathers. Spend raven feathers on it before the Hawkeye Hood. Sable always drops raven feathers.",
+          "Head: The Unworthy Crown from Sable is the best, but very rare. Your first attack each fight always crits, and enemies you crit take 10% more damage. Without it, the Hawkeye Hood.",
+          "Lifesteal: Plunderer's Purse (the Waystation), Hollowheart Charm, Orehide Girdle or Leechhide Girdle (3%, from leeches in the Hollow).",
+          "Earrings: one Nightshade Drop and one Alphafang. Nightshade materials come from the shop or Hedgewood. The fallback is the Lurelight Charm.",
+          "Rings: two Emerald Rings. Sunken Signet is better but rarely drops. The Gloom-Eye Ring only if enemies are often Vulnerable.",
+          "Necklace for damage: Wyrmtooth Charm, or the necklace from Sable (12% more damage) or the Goblin King (15% while you hold 300 gold or more). Back: Packleader's Cloak, or Crayback in the Hollow for more survival. Neqris's correction of 25 December: the Waystation back is the strongest against many enemies, and the Goblin King's cape stops one killing blow per fight.",
+          "Gilded Hourglass (a belt from the shop): once per fight, the move that would end your turn doesn't.",
+          "Boots matter little: Delver's Treads or Bearpaw Treads.",
+        ],
+      },
+      foto: [g("unworthy-crown", "The Unworthy Crown dari Sable", "The Unworthy Crown from Sable"), g("falconers-leathers", "Falconer's Leathers", "Falconer's Leathers"), g("gilded-hourglass", "Gilded Hourglass", "Gilded Hourglass")],
+    },
+    {
+      nama: t("Bonus senjata dari The Hungry Edge", "A weapon bonus from The Hungry Edge"),
+      id: "Event ini muncul di Hollow. Pilih pedangnya (Reach for it), bukan memecahkan batunya. Kamu melawan Rootbound yang memegang pedang itu, dan kalau dia mati dalam 5 ronde, senjatamu mendapat Hungering: 8% damage lebih. Risikonya, turn tanpa pukulan memakan 4% HP dan senjatanya tidak bisa dilepas.",
+      en: "This event shows up in the Hollow. Take the sword (Reach for it) instead of breaking the stone. You fight the Rootbound who wields it, and if he dies within 5 rounds your weapon gains Hungering: 8% more damage. The catch: a turn without a hit costs you 4% health, and you can't take the weapon off.",
+      foto: [g("hungry-edge", "Event The Hungry Edge", "The Hungry Edge event")],
+    },
+    {
+      nama: "Heirloom",
+      id: "Fletcher's Satchel (350 Rune, level 10): mulai setiap fight dengan 1 panah acak di quiver, tapi Initiative turun 10. Semua yang menjawab di utasnya memilih ini. Di sebagian boss, panahnya pernah tidak keluar.",
+      en: "Fletcher's Satchel (350 Runes, level 10): start each fight with 1 random arrow in your quiver, at the cost of 10 Initiative. Everyone who answers in the thread picks it. On some bosses the arrow has been missing.",
+      foto: [g("ranger-heirlooms", "Tiga heirloom Ranger di Runekeeper", "The three Ranger heirlooms at the Runekeeper")],
+    },
+    {
+      nama: "Solo",
+      id: "Menurut Neqris Ranger bukan class solo, apalagi untuk pemain baru. Pemain lain merasa solo lebih gampang karena HP musuhnya lebih kecil. Yang pasti, Dread 60 masih bisa ditamatkan sendirian sesudah update: 22 Desember, dalam 1 jam 17 menit.",
+      en: "Neqris says Ranger isn't a solo class, least of all for new players. Others find solo easier because enemies have less health. What is certain: Dread 60 can still be cleared alone after the update, on 22 December in 1 hour 17 minutes.",
+      butir: {
+        id: [
+          "Cari lifesteal sebelum hutan selesai. Tanpa itu run solo biasanya gagal.",
+          "Sewa Priest di tavern. Sewanya permanen. Pilih yang punya oath Wide Mercy, lalu atur perannya ke support.",
+          "Ambil semua vow kecuali yang menaikkan damage musuh.",
+          "Fokus satu musuh dulu, dan Guard di turn pertama kalau tembakan pembukanya mengarah ke kamu.",
+          "Beli upgrade camp: Lectern, Shrine of Oaths, lalu Deck of Fortune.",
+        ],
+        en: [
+          "Get lifesteal before the forest ends. Without it a solo run usually fails.",
+          "Hire a Priest mercenary at the tavern. The hire is permanent. Pick one with the Wide Mercy oath, then set its role to support.",
+          "Take every vow except the ones that raise enemy damage.",
+          "Focus one enemy at a time, and Guard on the first turn if the opening shot is aimed at you.",
+          "Camp purchases first: Lectern, Shrine of Oaths, then Deck of Fortune.",
+        ],
+      },
+    },
+    { nama: "Party", id: "Paling bersinar di sini. Arrow Rain mengenai semua musuh sekaligus, dan buff Priest serta Bard mengalikan tembakan besarmu. Pasangan yang disebut menamatkan Dread 84: Priest dan Berserker, atau Wizard dan Paladin. Boon Hunter's Call berguna untuk tim, bukan untuk kamu.", en: "This is where the class shines. Arrow Rain hits every enemy at once, and Priest and Bard buffs multiply your big shots. Teams reported to clear Dread 84: Priest and Berserker, or Wizard and Paladin. The Hunter's Call boon helps the team, not you." },
+    {
+      nama: t("Musuh dan encounter", "Enemies and encounters"),
+      id: "Dari pemain yang sudah hafal jalannya:",
+      en: "From players who know the roads well:",
+      butir: {
+        id: [
+          "The Waystation memberi Plunderer's Purse, tapi di Dread tinggi berat sekali untuk Ranger. Punya busur dan Falconer's Leathers dulu. Bunuh satu per satu.",
+          "Hindari Hatchery dan The Wounded Elk sebelum level 6, karena kamu belum punya Arrow Rain.",
+          "The Lampless: bunuh lebih dulu, karena dia menempelkan Mark ke kamu.",
+          "Hanging Dark berat untuk Ranger. Ambil hanya kalau mengincar Gloom-Eye Ring.",
+          "Di Hollow, trial dan stronghold memberi drop, XP, dan draft boon yang bagus. Yang dilewati cuma Rootwarren dan Thorn Garden.",
+          "Membunuh Relic Runner memberi 8 HP, senilai 4 poin Con.",
+          "Simpan burn dan reroll untuk draft dari Sable, atau biarkan draft itu terbuka sampai camp di Hollow.",
+          "Magister Vael: waktu badainya datang, berdiri di dalam cahaya dan jauh dari dia. Bear Trap berguna di sini untuk menunda serangan besarnya.",
+        ],
+        en: [
+          "The Waystation gives Plunderer's Purse, but at high Dread it is very hard for a Ranger. Get a bow and Falconer's Leathers first. Kill them one by one.",
+          "Avoid the Hatchery and The Wounded Elk before level 6, because you don't have Arrow Rain yet.",
+          "The Lampless: kill it first, because it puts a Mark on you.",
+          "Hanging Dark is rough for Ranger. Only go there if you want the Gloom-Eye Ring.",
+          "In the Hollow, trials and strongholds give good drops, XP and boon drafts. Only skip the Rootwarren and the Thorn Garden.",
+          "Killing a Relic Runner gives 8 health, worth 4 points of Con.",
+          "Save burns and rerolls for Sable's draft, or leave that draft open until a camp in the Hollow.",
+          "Magister Vael: when his storm comes, stay inside the light and far from him. Bear Trap is useful here, to delay his big attack.",
+        ],
+      },
+    },
+    {
+      nama: t("Kesalahan umum", "Common mistakes"),
+      id: "Yang paling sering dikoreksi di utasnya:",
+      en: "What gets corrected most in the thread:",
+      butir: {
+        id: ["Tidak pernah membuka quiver, lalu heran damage-nya kecil.", "Menembakkan Aimed Shot di turn 2 padahal musuhnya tidak mati.", "Menaruh poin di Dex sampai 15.", "Mengandalkan dodge. Build dengan dodge hampir 50% pun tetap sering kena."],
+        en: ["Never opening the quiver, then wondering why the damage is low.", "Firing Aimed Shot on turn 2 when it doesn't kill.", "Putting points into Dex up to 15.", "Relying on dodge. Even builds with almost 50% dodge still get hit a lot."],
+      },
+    },
+    {
+      nama: t("Sejak Christmas Update", "Since the Christmas Update"),
+      id: "Hunter's Call 4% → 2% per Mark. Oath of Blood tidak lagi menukar HP dengan mana, jadi biasanya kamu membuka dengan Fall Back di turn 1 dan memakai Arrow Rain di turn 2. Pengganti yang sebenarnya adalah bargain Lantern of Vael. Kalau panduan lain menyuruh memakai Oath of Blood, itu sebelum update. Vow Ring jadi separuhnya. Dua Alphafang tidak lagi dihitung sebagai satu set.",
+      en: "Hunter's Call 4% → 2% per Mark. Oath of Blood no longer trades health for mana, so you usually open with Fall Back on turn 1 and use Arrow Rain on turn 2. The real replacement is the bargain Lantern of Vael. If another guide tells you to take Oath of Blood, it was written before the update. Vow Ring was halved. Two Alphafangs no longer count as a set.",
+    },
+  ],
+};

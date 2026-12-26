@@ -1,0 +1,482 @@
+// Build Priest untuk halaman panduan Grimwilds. Bahan: utas #builds "Priesty priest" (girolon, disunting 16 Desember dan
+// dicek penulisnya lagi 22 Desember), "dps priest" (otoerqotoroyo, 16-24 Desember), serta utas Priest lain sampai 25
+// Desember. Teks efek dari tooltip di screenshot pemain. Panduan "20 Strength" sengaja dilewati: ditulis setengah bercanda.
+import { g, t } from "./grimwilds-gambar.mjs";
+
+export const priest = {
+  judul: t("Build Priest", "Priest build"),
+  ket: t(
+    "Penyembuh utama di party, dan kunci tim di Dread tinggi. Bagian healer dari girolon, yang mengecek ulang panduannya sesudah Christmas Update dan bilang tidak banyak yang berubah. Bagian DPS dari otoerqotoroyo, sampai 24 Desember. Dilengkapi dari panduan Creeper_Boy13th, 0penromee, dan FoldedMaster.",
+    "The party's main healer, and what holds a team together at high Dread. The healer part is by girolon, who checked the guide again after the Christmas Update and said not much had changed. The DPS part is by otoerqotoroyo, up to 24 December. Completed with the guides by Creeper_Boy13th, 0penromee and FoldedMaster.",
+  ),
+  baris: [
+    {
+      nama: t("Healer atau DPS", "Healer or DPS"),
+      id: "Healer untuk hampir semua party, terutama selagi skill tree dan oath-mu belum lengkap. DPS sesudah level 25 dengan semua oath terbuka, atau kalau tim sudah aman. Build DPS juga ikut menamatkan Dread 84 berempat pada 24 Desember.",
+      en: "Healer for almost any party, above all while your skill tree and oaths are incomplete. DPS from level 25 with every oath open, or when the team is already safe. A DPS build was also part of a four-player Dread 84 clear on 24 December.",
+    },
+    {
+      nama: t("Cara kerjanya: Mercy dan Wrath", "How it works: Mercy and Wrath"),
+      id: "Priest punya dua aspect, dan skill yang kamu pakai menentukan aspect-nya.",
+      en: "Priest has two aspects, and the skill you use decides which one you are in.",
+      butir: {
+        id: [
+          "Mercy, sisi penyembuh: Mend, Bless, dan Condemn versi Mercy.",
+          "Wrath, sisi damage: Smite dan Condemn versi Wrath.",
+          "Healer tinggal di Mercy hampir sepanjang fight. Node Conviction menguatkanmu selama tidak berpindah, jadi bolak-balik membuang bonus itu.",
+        ],
+        en: [
+          "Mercy, the healing side: Mend, Bless and the Mercy version of Condemn.",
+          "Wrath, the damage side: Smite and the Wrath version of Condemn.",
+          "A healer stays in Mercy for almost the whole fight. The Conviction node strengthens you as long as you don't switch, so going back and forth throws that bonus away.",
+        ],
+      },
+    },
+    {
+      nama: t("Skill dan kegunaannya", "Skills and what they do"),
+      id: "Yang paling sering terlewat adalah Radiance.",
+      en: "The one people forget most is Radiance.",
+      butir: {
+        id: [
+          "Mend (15 mana, 5 lebih murah di Mercy dengan node-nya): heal utama, sekaligus mengisi Bless.",
+          "Radiance (25 mana): menyembuhkan semua teman, dan membutakan musuh sesudah kamu mengambil node Blinding Radiance. Pakai sesering mungkin, karena butanya bisa menyelamatkan run.",
+          "Bless: menaikkan damage dan membersihkan efek buruk. Bisa satu untuk tiap teman, atau ketiganya ke satu orang yang mau memukul besar.",
+          "Condemn (15 mana): pengisi kalau tidak ada yang perlu disembuhkan.",
+          "Dawnbreak (terbuka di level 8): simpan untuk waktu ada teman yang hampir mati.",
+        ],
+        en: [
+          "Mend (15 mana, 5 cheaper in Mercy with the right node): your main heal, which also charges Bless.",
+          "Radiance (25 mana): heals every ally, and blinds enemies once you have taken the Blinding Radiance node. Use it as often as you can, because the blind can save a run.",
+          "Bless: raises damage and clears harmful effects. Put one on each ally, or all three on whoever is about to hit big.",
+          "Condemn (15 mana): a filler when nobody needs healing.",
+          "Dawnbreak (opens at level 8): save it for the moment an ally is about to die.",
+        ],
+      },
+      foto: [g("priest-skill-bar", "Bar skill Priest. Angka di bawah skill adalah biaya mananya, kecuali Bless: 1/3 berarti kamu punya 1 dari 3 Blessing", "The Priest skill bar. The number under each skill is its mana cost, except for Bless: 1/3 means you hold 1 of 3 Blessings", true)],
+    },
+    {
+      nama: t("Urutan skill healer", "Healer skill order"),
+      id: "Di boss pun tetap begini. Jangan diam di Dawnbreak.",
+      en: "Keep to this against bosses too. Don't sit in Dawnbreak.",
+      langkah: {
+        id: ["Focus di turn pertama. Kalau mana cukup dan ada yang terluka, langsung Mend.", "Mend.", "Radiance.", "Mend.", "Bless, lalu ulangi dari Mend."],
+        en: ["Focus on the first turn. With enough mana and someone hurt, go straight to Mend.", "Mend.", "Radiance.", "Mend.", "Bless, then repeat from Mend."],
+      },
+      butir: {
+        id: [
+          "Lawan musuh yang memukul keras: kalau sudah punya node Blinding Radiance, buka dengan Radiance supaya mereka buta dulu.",
+          "Radiance tidak mengeluarkanmu dari Mercy. Di Mercy dia menyembuhkan dan memberi ward, di Wrath dia memberi damage.",
+          "Tidak ada heal yang siap? Focus. Dengan node Vigil, Focus juga menyembuhkan.",
+          "Waktu semua aman, pakai Condemn, lalu kembali ke Mend.",
+          "Mana kurang di awal fight: ambil Common Catch Your Breath dua kali.",
+          "Punya Encore dan Gilded Hourglass? Pakai Radiance dan Bless sekaligus di turn 1.",
+        ],
+        en: [
+          "Against enemies that hit hard: once you have the Blinding Radiance node, open with Radiance so they are blind first.",
+          "Radiance doesn't take you out of Mercy. In Mercy it heals and gives ward, in Wrath it deals damage.",
+          "No heal ready? Focus. With the Vigil node, Focus heals too.",
+          "When everyone is safe, use Condemn, then go back to Mend.",
+          "Short on mana at the start of a fight: take the Common Catch Your Breath twice.",
+          "Have Encore and the Gilded Hourglass? Use Radiance and Bless together on turn 1.",
+        ],
+      },
+    },
+    {
+      nama: t("Skill tree healer", "Healer skill tree"),
+      id: "Urutan girolon: Ceaseless Prayer dulu, lalu Dread 15 seal, lalu kejar Blinding Radiance. Untuk sisanya, gambar pertama menunjukkan urutan dari pemain lain di utas yang sama.",
+      en: "girolon's order: Ceaseless Prayer first, then the Dread 15 seal, then rush Blinding Radiance. For the rest, the first picture shows the order another player in the same thread recommends.",
+      butir: {
+        id: [
+          "Ceaseless Prayer: Mend siap lebih cepat dengan biaya mana sedikit lebih mahal.",
+          "Blinding Radiance (Dawnfire): serangan musuh yang buta punya peluang 35% untuk meleset. Wajib lawan musuh yang memukul keras.",
+          "Mending: Quiet Mercy membuat Mend lebih murah di Mercy, Lingering Grace membuatnya terus menyembuhkan 2 turn lagi, dan Saving Grace menyelamatkan teman yang seharusnya mati, sekali per camp.",
+          "Afterglow: ambil Lightbearer dan Reflected Glow untuk ward, lalu Devotion supaya mana-mu tidak habis.",
+          "Satu node Scourge untuk 15% heal, dan Aegis di cabang Blessing supaya Bless mengurangi 15% damage.",
+          "Conviction (Chains): heal naik sampai 30% selama kamu tetap di Mercy.",
+          "Poin sisa: Vigil (Focus menyembuhkan semua teman 3% HP), atau Absolution (15 mana kembali waktu musuh yang kamu Condemn mati).",
+        ],
+        en: [
+          "Ceaseless Prayer: Mend is ready sooner, for slightly more mana.",
+          "Blinding Radiance (Dawnfire): attacks of a blinded enemy have a 35% chance to miss. A must against enemies that hit hard.",
+          "Mending: Quiet Mercy makes Mend cheaper in Mercy, Lingering Grace keeps it healing for 2 more turns, and Saving Grace saves an ally who would have died, once per camp.",
+          "Afterglow: take Lightbearer and Reflected Glow for ward, then Devotion so you don't run out of mana.",
+          "One Scourge node for 15% healing, and Aegis in the Blessing branch so Bless cuts damage by 15%.",
+          "Conviction (Chains): up to 30% more healing as long as you stay in Mercy.",
+          "Spare points: Vigil (Focus heals every ally for 3% of their health), or Absolution (15 mana back when an enemy you Condemned dies).",
+        ],
+      },
+      foto: [
+        g("priest-tree-order", "Urutan jalur 1 sampai 4 dari pemain lain di utasnya, 20 Desember", "The order of the routes, 1 to 4, from another player in the thread, 20 December"),
+        g("priest-tree", "Skill tree healer penuh dengan 9 oath. Oath VIII di gambar masih Stillness, sekarang kebanyakan memakai Penance", "The full healer tree with all 9 oaths. Oath VIII in the picture is still Stillness, most now use Penance", true),
+        g("priest-vigil", "Tooltip Vigil, node di cabang Blessing", "The Vigil tooltip, a node in the Blessing branch"),
+      ],
+    },
+    {
+      nama: t("Oath healer", "Healer oaths"),
+      id: "Oath tiap Dread Seal, dari I sampai IX: Vigor, Mercy, Wide Mercy, Iron, Dawn, Unbroken Faith, Plenty, Penance, Dawnlight.",
+      en: "The oath for each Dread Seal, from I to IX: Vigor, Mercy, Wide Mercy, Iron, Dawn, Unbroken Faith, Plenty, Penance, Dawnlight.",
+      butir: {
+        id: [
+          "Penance (VIII) membuat musuh memberi 10% damage lebih sedikit. Build girolon memakai Stillness, tapi tiga build dari 24 dan 25 Desember memilih Penance.",
+          "Wide Mercy (III): Mend juga menyembuhkan teman lain yang tidak kamu pilih. Build Arch Priest menggantinya dengan Binding Chains.",
+          "Dawn (V): heal-mu memberi ward yang lebih besar.",
+          "Unbroken Faith (VI): heal 25% lebih besar.",
+          "Plenty (VII): kamu bisa menyimpan 4 Blessing, bukan 3, dan mulai tiap fight dengan 2.",
+          "Dawnlight (IX): bentuk Dawnbreak bertahan 1 turn lebih lama, tapi cooldown-nya juga lebih panjang.",
+        ],
+        en: [
+          "Penance (VIII) makes enemies deal 10% less damage. girolon's build uses Stillness, but three builds from 24 and 25 December pick Penance.",
+          "Wide Mercy (III): Mend also heals allies you didn't target. The Arch Priest build swaps it for Binding Chains.",
+          "Dawn (V): your heals give more ward.",
+          "Unbroken Faith (VI): 25% more healing.",
+          "Plenty (VII): you can hold 4 Blessings instead of 3, and start each fight with 2.",
+          "Dawnlight (IX): the Dawnbreak form lasts 1 turn longer, but its cooldown is longer too.",
+        ],
+      },
+    },
+    {
+      nama: t("Pilihan kedua: Arch Priest", "Second opinion: Arch Priest"),
+      id: "Build healer dan support dari Creeper_Boy13th, 24 Desember. Lebih banyak debuff daripada build girolon, dan tidak untuk DPS. Urutan jalurnya sama dengan angka di gambar:",
+      en: "A healing and support build by Creeper_Boy13th, 24 December. It uses more debuffs than girolon's build and isn't meant for DPS. The order of the routes matches the numbers in the picture:",
+      langkah: {
+        id: [
+          "Blessing.",
+          "Mending.",
+          "Afterglow, dan Ceaseless Prayer di tengah (3.1).",
+          "Node pertama Scourge.",
+          "Dawnfire, sampai Blinding Radiance.",
+          "Chains.",
+          "Jalur samping terakhir di Dawnfire.",
+        ],
+        en: [
+          "Blessing.",
+          "Mending.",
+          "Afterglow, and Ceaseless Prayer in the middle (3.1).",
+          "The first Scourge node.",
+          "Dawnfire, up to Blinding Radiance.",
+          "Chains.",
+          "The last side route in Dawnfire.",
+        ],
+      },
+      butir: {
+        id: [
+          "Rotasi: Mend, Radiance, lalu debuff seperti Condemn. Kalau Blessing sudah siap: Bless, Mend, Radiance.",
+          "Common: Tender Mercies tiga kali, Mutual Aid, Bedside Manner. Rare: Brimming, Lingering Care, Shared Light, Purge.",
+          "Legendary: Choir setiap kali muncul, lalu Everlasting Glow. Relic: Psalm of the Deep, lalu Wildgrowth, Rootpulse, atau Lifewell.",
+          "Shrine of Oaths: Oath of the Sun cuma di hutan, sesudahnya Torrent, Tithe, lalu Apothecary.",
+        ],
+        en: [
+          "Rotation: Mend, Radiance, then a debuff such as Condemn. When your Blessings are ready: Bless, Mend, Radiance.",
+          "Common: Tender Mercies three times, Mutual Aid, Bedside Manner. Rare: Brimming, Lingering Care, Shared Light, Purge.",
+          "Legendary: Choir whenever you see it, then Everlasting Glow. Relic: Psalm of the Deep, then Wildgrowth, Rootpulse or Lifewell.",
+          "Shrine of Oaths: Oath of the Sun only in the forest, after that Torrent, Tithe, then Apothecary.",
+        ],
+      },
+      foto: [g("priest-tree-arch", "Urutan Arch Priest, 1 sampai 7, ditandai penulisnya", "The Arch Priest order, 1 to 7, marked by its author", true)],
+    },
+    {
+      nama: t("Ras", "Race"),
+      id: "Semua ras bisa. Kalau punya roll, kejar yang ini:",
+      en: "Any race works. If you have rolls to spend, look for these:",
+      butir: {
+        id: [
+          "Kitsune: pilihan pertama untuk healer dan DPS, karena menyembuhkan tanpa mana selagi heal-mu belum siap.",
+          "Runemend: heal terbaik untuk tim.",
+          "Cerythian: Gemstag atau Yulestag untuk berdua, Gemcrowned untuk party penuh. Gemcrowned menyimpan lebih sedikit gem dan memberi ward lebih kecil, tapi mengenai semua musuh. Yulestag cuma ada sampai 11 Januari.",
+          "Duskborn: sedikit lebih banyak damage.",
+          "Hellsworn: untuk Priest DPS yang bisa menyerang dari awal run.",
+        ],
+        en: [
+          "Kitsune: the first choice for healers and DPS, because it heals without mana while your own heals recover.",
+          "Runemend: the best healing for the team.",
+          "Cerythian: Gemstag or Yulestag for a duo, Gemcrowned for a full party. Gemcrowned holds fewer gems and gives less ward, but it hits every enemy. Yulestag is only available until 11 January.",
+          "Duskborn: slightly more damage.",
+          "Hellsworn: for a DPS Priest who can attack from the start of the run.",
+        ],
+      },
+    },
+    {
+      nama: t("Stat", "Stats"),
+      id: "Con di atas 20 menambah HP lebih sedikit, jadi build healer terbaru berhenti di sana dan menaruh sisanya ke Faith.",
+      en: "Con above 20 adds less health, so the newest healer builds stop there and put the rest into Faith.",
+      butir: {
+        id: [
+          "Healer, cara paling sederhana: Faith ke 20, Con ke 20, sisanya Faith. girolon menaruh sisanya ke Con.",
+          "Arch Priest: 10 Con di hutan dan sisanya Faith, lalu 15-20 Con di Hollow dan sisanya Faith.",
+          "Healer yang tahan, dari 0penromee: 2 Faith untuk setiap 1 Con sepanjang run. Akhirnya sekitar 25-30 Faith, 15 Con atau lebih, dan 150 HP.",
+          "Dread rendah: boleh lebih banyak Faith, karena HP belum terlalu penting.",
+          "DPS: 2 Con untuk setiap 1 Faith di hutan. Berhenti di 9 Con kalau support tim bagus, atau 19 Con untuk run yang berat. Sesudah itu hanya Faith.",
+        ],
+        en: [
+          "Healer, the simplest way: Faith to 20, Con to 20, the rest into Faith. girolon puts the rest into Con.",
+          "Arch Priest: 10 Con in the forest and the rest Faith, then 15 to 20 Con in the Hollow and the rest Faith.",
+          "Sturdy healer, from 0penromee: 2 Faith for every 1 Con for the whole run. It ends at about 25 to 30 Faith, 15 Con or more and 150 health.",
+          "Low Dread: more Faith is fine, because health matters less there.",
+          "DPS: 2 Con for every 1 Faith in the forest. Stop at 9 Con with good support in the team, or at 19 Con for hard runs. After that only Faith.",
+        ],
+      },
+    },
+    {
+      nama: t("Boon healer", "Healer boons"),
+      id: "Urutan dari girolon, dengan pendapat dua build yang lebih baru:",
+      en: "girolon's order, with the views of two newer builds:",
+      butir: {
+        id: [
+          "Relic: Psalm of the Deep, kata ketiganya. Jangan ambil Twin Aspect, karena berlawanan dengan Conviction.",
+          "Legendary: Twofold Light, Encore, Font of Life, Choir, Everlasting Glow. Arch Priest menaruh Choir paling atas, lalu Everlasting Glow, yang memberi ward besar.",
+          "Rare: Shared Light, Purifying Touch, Lingering Care, Purge, Judging Light, Cleansing Fire. Brimming dan Abiding Light juga bagus.",
+          "Common untuk heal: Tender Mercies, Mutual Aid, Brighter Glow, Benediction, Fervent Blessing, Steady Faith.",
+          "Common lain: Searing Light, lalu yang menambah HP seperti Thickened Skin dan Stonehide.",
+          "Lewati di build healer: Even Scales, Turning Tides, Hallowed Ground, Wrathful Eye, Harsh Light.",
+          "Dread Relic: Vow Ring atau Crown of Thorns supaya lebih tahan, Grave Wax supaya debuff-mu lebih lama.",
+        ],
+        en: [
+          "Relic: Psalm of the Deep, all three agree. Don't take Twin Aspect, because it works against Conviction.",
+          "Legendary: Twofold Light, Encore, Font of Life, Choir, Everlasting Glow. Arch Priest puts Choir at the top, then Everlasting Glow, which gives a lot of ward.",
+          "Rare: Shared Light, Purifying Touch, Lingering Care, Purge, Judging Light, Cleansing Fire. Brimming and Abiding Light are good too.",
+          "Common for healing: Tender Mercies, Mutual Aid, Brighter Glow, Benediction, Fervent Blessing, Steady Faith.",
+          "Other Commons: Searing Light, then health boons such as Thickened Skin and Stonehide.",
+          "Skip in a healing build: Even Scales, Turning Tides, Hallowed Ground, Wrathful Eye, Harsh Light.",
+          "Dread Relic: Vow Ring or Crown of Thorns to be sturdier, Grave Wax to make your debuffs last longer.",
+        ],
+      },
+      foto: [g("priest-choir", "Choir, 23 Desember: Radiance mengenai sekali lagi dengan kekuatan 25%", "Choir, 23 December: Radiance hits a second time at 25% strength")],
+    },
+    {
+      nama: t("Gear healer", "Healer gear"),
+      id: "Cari HP, Healing, dan Faith. Buat armor dulu, dada sebelum helm.",
+      en: "Look for health, Healing and Faith. Craft the armor first, chest before helmet.",
+      butir: {
+        id: [
+          "Hutan: Lightkeeper helm dan armor, Pilgrim's Psalter, Iron Stud atau Amber Drop, Deepvein Pendant atau Delver Lamp, Packleader's Cloak atau Peanut's Pelt, Delver's Treads, cincin Amber.",
+          "Belt: Rootbound Belt (+9% Healing dan +6% Mana Regen), pilihan kedua build terbaru. girolon menyarankan Wardstone Talisman.",
+          "Party bertiga atau lebih: ganti senjata hutan ke Lunar Blessings dari Alpha Wolf, kata Creeper_Boy13th.",
+          "Hollow: Lampbearer helm dan armor. Dengan dua bagian, Mend juga memberi targetnya 3 Warded. Bahannya dari Stillwater Wraith, atau beli di Trader.",
+          "Anting Veinglass. Senjata: Oriel's Psalter, Testament of the Heart Tree, atau Book of Royal Decree.",
+          "Senjata akhir: Monarch's Testament (bahan dari boss terakhir hutan) atau The Verdict (bahan dari boss di Hollow).",
+          "Satu Twinroot Ring dengan Amber Ring atau Severed Tether. Menurut Creeper_Boy13th, Twinroot kedua tidak menambah apa-apa. 0penromee tetap menyarankan dua.",
+        ],
+        en: [
+          "Forest: Lightkeeper helmet and armor, Pilgrim's Psalter, Iron Studs or Amber Drops, Deepvein Pendant or Delver Lamp, Packleader's Cloak or Peanut's Pelt, Delver's Treads, Amber rings.",
+          "Belt: Rootbound Belt (+9% Healing and +6% Mana Regen), the pick of both newer builds. girolon recommends Wardstone Talisman.",
+          "Party of three or more: change your forest weapon to Lunar Blessings from the Alpha Wolf, says Creeper_Boy13th.",
+          "Hollow: Lampbearer helmet and armor. With two pieces, Mend also gives its target 3 Warded. The materials come from Stillwater Wraiths, or from the Trader.",
+          "Veinglass earrings. Weapon: Oriel's Psalter, Testament of the Heart Tree or the Book of Royal Decree.",
+          "Final weapon: Monarch's Testament (materials from the last forest boss) or The Verdict (materials from a boss in the Hollow).",
+          "One Twinroot Ring with an Amber Ring or Severed Tether. According to Creeper_Boy13th, a second Twinroot adds nothing. 0penromee still recommends two.",
+        ],
+      },
+      foto: [g("priest-lampbearers-veil", "Lampbearer's Veil dengan bonus set dan bahannya", "Lampbearer's Veil with its set bonus and materials")],
+    },
+    {
+      nama: "Heirloom",
+      id: "Ambil yang pertama, untuk healer dan DPS. Belinya di Runekeeper.",
+      en: "Take the first one, as a healer and as DPS. You buy them from the Runekeeper.",
+      butir: {
+        id: [
+          "Glowkeeper's Censer (level 10, 350 Rune): waktu ward Afterglow di teman pecah, dia mendapat Blessing. Gantinya, tiap heal memberi ward 1 lebih sedikit. Node Lightbearer atau satu boon ward sudah menutup kekurangan itu.",
+          "Saint's Knucklebone (level 18, 600 Rune): heal-mu membersihkan satu efek buruk, tapi Mend 10% lebih lemah.",
+          "Chainwarden's Rosary (level 25, 900 Rune): kalau musuh yang terkena Condemn mati, rantainya pindah ke musuh terdekat, tapi Condemn 5 mana lebih mahal.",
+        ],
+        en: [
+          "Glowkeeper's Censer (level 10, 350 Runes): when your Afterglow ward on an ally breaks, they gain a Blessing. In return, each heal wards 1 less. The Lightbearer node or a single ward boon makes up for that.",
+          "Saint's Knucklebone (level 18, 600 Runes): your heals clear one harmful effect, but Mend heals 10% less.",
+          "Chainwarden's Rosary (level 25, 900 Runes): when a Condemned enemy dies, its chains move to the nearest enemy, but Condemn costs 5 more mana.",
+        ],
+      },
+      foto: [g("priest-heirlooms", "Tiga heirloom Priest dengan efek, kekurangan, dan level pembukanya", "The three Priest heirlooms with their effects, drawbacks and unlock levels", true)],
+    },
+    {
+      nama: t("Bertahan di Dread tinggi", "Surviving at high Dread"),
+      id: "Tim bergantung padamu, jadi kamu sendiri harus tetap hidup. Dari 0penromee (Dread 55 ke atas) dan otoerqotoroyo (Dread 84):",
+      en: "The team depends on you, so you have to stay alive yourself. From 0penromee (Dread 55 and up) and otoerqotoroyo (Dread 84):",
+      butir: {
+        id: [
+          "Kurangi serangan musuh: butakan dengan Blinding Radiance (peluang meleset 35%), dan ambil Oath of Penance (damage musuh turun 10%).",
+          "Jaga Blessing di semua teman. Dengan node Aegis dan heirloom Glowkeeper's Censer, pengurangan 15% damage itu hampir selalu ada.",
+          "Klik bar HP di kiri layar untuk memberi Bless ke beberapa teman satu per satu.",
+          "Tumpuk ward dari Oath of the Dawn, Afterglow, dan Reflected Glow. Saving Grace menahan satu pukulan mematikan per camp.",
+          "HP tambahan: tandai Thickened Skin di Lectern sampai tiga tingkat (total 18% HP), buat Iron Stud secepatnya, dan bunuh relic runner di Shrine Robbers untuk 8 HP.",
+          "Ambil juga Vow Ring, Crown of Thorns, Taproot, dan Rootlight Crown kalau ketemu.",
+          "Selesaikan quest lilin di Oriel, dan simpan potion-nya sampai fight terakhir. HP tambahannya sangat besar.",
+        ],
+        en: [
+          "Weaken enemy attacks: blind them with Blinding Radiance (35% chance to miss), and take Oath of Penance (enemies deal 10% less damage).",
+          "Keep a Blessing on every ally. With the Aegis node and the Glowkeeper's Censer heirloom, that 15% damage reduction is there almost all the time.",
+          "Click the health bars on the left of the screen to Bless several allies one by one.",
+          "Stack ward from Oath of the Dawn, Afterglow and Reflected Glow. Saving Grace stops one deadly hit per camp.",
+          "Extra health: mark all three ranks of Thickened Skin at the Lectern (18% health in total), craft Iron Studs as soon as you can, and kill the relic runner in Shrine Robbers for 8 health.",
+          "Also take Vow Ring, Crown of Thorns, Taproot and Rootlight Crown when you see them.",
+          "Finish the candle quest at Oriel and keep the potion until the last fight. It gives a huge amount of extra health.",
+        ],
+      },
+    },
+    {
+      nama: t("Build DPS", "The DPS build"),
+      id: "Dari otoerqotoroyo. Versi ini menamatkan Dread 84 dengan ending Krampus pada 24 Desember, bersama Ranger, Rogue, dan Mistwalker, dalam 3:13:02. Priest-nya memberi 148.007 damage dan 10.643 heal.",
+      en: "By otoerqotoroyo. This version cleared Dread 84 with the Krampus ending on 24 December, together with a Ranger, a Rogue and a Mistwalker, in 3:13:02. The Priest dealt 148,007 damage and healed 10,643.",
+      butir: {
+        id: [
+          "Oath: Vigor, Mercy, Wide Mercy, Iron, Judgment, Unbroken Faith, Brand, Penance, Zenith.",
+          "Tree: keystone Wrathful Light, cabang Tempo sampai habis, Chains, Dawnfire, node pertama Scourge, Mending, dan Aegis di cabang Blessing.",
+          "Boon heal secukupnya: Abiding Light, Shared Light, Mutual Aid, Brimming. Legendary heal seperti Font of Life boleh dilewati.",
+          "Tandai Unbound Chains di camp. Legendary ini merantai semua musuh sekaligus.",
+          "Boon damage: penulisnya sengaja tidak membagikan daftar sesudah update. Di daftar lamanya ada Turning Tides, Twin Aspect, Psalm of the Deep, Choir, dan Wrathful Eye. Twin Aspect sejak itu dilemahkan.",
+          "Rare baru dengan syarat, seperti Grim Tally atau Blightcaller, menambah lebih banyak daripada Common yang sama untuk kedua kalinya.",
+          "Dread Relic: Vow Ring, lalu Crown of Thorns, lalu Grave Wax. Hindari Bargain, kecuali ada teman yang bisa memberimu ward.",
+        ],
+        en: [
+          "Oaths: Vigor, Mercy, Wide Mercy, Iron, Judgment, Unbroken Faith, Brand, Penance, Zenith.",
+          "Tree: the Wrathful Light keystone, the whole Tempo branch, Chains, Dawnfire, the first Scourge node, Mending, and Aegis in the Blessing branch.",
+          "Just enough healing boons: Abiding Light, Shared Light, Mutual Aid, Brimming. You can skip Legendary healing boons such as Font of Life.",
+          "Mark Unbound Chains at camp. This Legendary chains every enemy at once.",
+          "Damage boons: the author chose not to share a list since the update. The older list has Turning Tides, Twin Aspect, Psalm of the Deep, Choir and Wrathful Eye. Twin Aspect has been weakened since.",
+          "A new Rare with a condition, such as Grim Tally or Blightcaller, adds more than a second copy of the same Common.",
+          "Dread Relic: Vow Ring, then Crown of Thorns, then Grave Wax. Avoid Bargains, unless a teammate can ward you.",
+        ],
+      },
+      foto: [g("priest-tree-dps", "Skill tree DPS dari run Dread 84, 24 Desember", "The DPS tree from the Dread 84 run, 24 December", true)],
+    },
+    {
+      nama: t("Cara main build DPS", "How to play the DPS build"),
+      id: "Kamu mulai sebagai healer dan baru jadi DPS di tengah Hollow. Di bawah sekitar Dread 60, kamu boleh jadi DPS sepanjang run.",
+      en: "You start as a healer and only become DPS around the middle of the Hollow. Below about Dread 60 you can play DPS for the whole run.",
+      langkah: {
+        id: [
+          "Hutan: main sebagai healer. Beri Bless lebih awal, sebelum Radiance terbuka.",
+          "Sembuhkan setiap kali ada kesempatan, walau itu membuang satu turn damage. Rantai musuh dengan Condemn.",
+          "Begitu heal terasa cukup, berhenti mengambil boon heal dan kumpulkan boon damage.",
+          "Pertengahan Hollow: pindah ke Wrath untuk menyerang. Di Mercy hampir semua damage-mu hilang.",
+          "Bolak-balik Mercy dan Wrath kalau punya Turning Tides, supaya bonusnya terus aktif.",
+        ],
+        en: [
+          "Forest: play as a healer. Bless early, before Radiance opens.",
+          "Heal at every chance, even when it costs a turn of damage. Chain enemies with Condemn.",
+          "Once your healing feels sufficient, stop taking healing boons and collect damage boons.",
+          "Middle of the Hollow: go to Wrath to attack. In Mercy you lose almost all of your damage.",
+          "Move between Mercy and Wrath if you have Turning Tides, so its bonus stays active.",
+        ],
+      },
+      butir: {
+        id: [
+          "Boleh menyerang lebih awal kalau party punya Paladin atau Wizard yang membekukan musuh.",
+          "Magister bisa menarikmu keluar dari Wrath, jadi masuk Wrath tepat sebelum memukul.",
+          "Gear run berat: pakai set Lightkeeper secepatnya, dan simpan set Inquisitor di tas sampai kamu mulai menyerang.",
+          "Gear hutan lain: Wardstone Codex, cincin dan anting Amber, Rootbound Belt, Delver's Treads, Peanut's Pelt.",
+          "Gear Hollow: Monarch's Testament, set Bonebinder (armor-nya menambah 20% holy damage ke musuh yang terkena Condemn), Gloom-Eye Ring (damage ke musuh Vulnerable naik 25%), dua Veinglass Stud, Deepvein Pendant.",
+        ],
+        en: [
+          "You can attack earlier if the party has a Paladin or a Wizard who freezes enemies.",
+          "Magister can pull you out of Wrath, so enter Wrath right before you hit.",
+          "Gear for hard runs: wear the Lightkeeper set as soon as you can, and keep the Inquisitor set in your bag until you start attacking.",
+          "Other forest gear: Wardstone Codex, Amber rings and earrings, Rootbound Belt, Delver's Treads, Peanut's Pelt.",
+          "Hollow gear: Monarch's Testament, the Bonebinder set (its armor adds 20% holy damage against Condemned enemies), Gloom-Eye Ring (25% more damage to Vulnerable enemies), two Veinglass Studs, Deepvein Pendant.",
+        ],
+      },
+    },
+    {
+      nama: t("Build burst untuk Dread rendah", "Burst build for low Dread"),
+      id: "Dari FoldedMaster, 22 Desember. Damage besar dan cepat ke banyak musuh, tapi hampir tanpa heal, jadi beri tahu timmu dulu. Hasil yang dibagikan baru Dread 20. Butuh level 30 dan Dread 35 seal.",
+      en: "By FoldedMaster, 22 December. Big, quick damage to groups but almost no healing, so tell your team first. The only shared result is Dread 20. You need level 30 and the Dread 35 seal.",
+      butir: {
+        id: [
+          "Oath: Might, Wrath, Wide Mercy, Ruin, Judgment, Unbroken Faith. Stat: 10 Con, sisanya Faith.",
+          "Turn 1: Smite, atau Condemn kalau punya Encore, supaya masuk Wrath. Turn 2: Radiance. Kalau mana belum cukup, Smite lagi.",
+          "Di boss, pakai Dawnbreak untuk 30% damage tambahan.",
+          "Boon wajib: Zealot's Brand, Avenging Light, dan Wrathful Eye masing-masing tiga kali, lalu Choir, Searing Light, Dawn Prayer, Judging Light, Sunbearer.",
+        ],
+        en: [
+          "Oaths: Might, Wrath, Wide Mercy, Ruin, Judgment, Unbroken Faith. Stats: 10 Con, the rest into Faith.",
+          "Turn 1: Smite, or Condemn if you have Encore, to enter Wrath. Turn 2: Radiance. If you lack the mana, Smite again.",
+          "Against bosses, use Dawnbreak for 30% more damage.",
+          "Boons you need: Zealot's Brand, Avenging Light and Wrathful Eye three times each, then Choir, Searing Light, Dawn Prayer, Judging Light, Sunbearer.",
+        ],
+      },
+    },
+    {
+      nama: "Solo",
+      id: "Bisa, tapi pelan. Di Dread tinggi belum ada bukti tamat solo yang dibagikan.",
+      en: "Possible, but slow. At high Dread nobody has shared proof of a solo clear yet.",
+      butir: {
+        id: [
+          "Seorang pemain menamatkan Dread 20 sendirian dengan versi damage dan kesulitan di Dread 30.",
+          "Sebelum update, seorang pemain Rogue menyebut ada Priest yang menamatkan Dread 70 sendirian, tapi tanpa gambar atau build.",
+          "Kuncinya terus menyembuhkan diri supaya ward tetap ada, ditambah lifesteal dari Hollowheart Charm dan Orehide Girdle atau Plunderer's Purse.",
+        ],
+        en: [
+          "One player cleared Dread 20 alone with the damage version and struggled at Dread 30.",
+          "Before the update a Rogue player mentioned a Priest who cleared Dread 70 alone, but without a picture or a build.",
+          "The key is to keep healing yourself so the ward stays up, plus lifesteal from Hollowheart Charm and Orehide Girdle or Plunderer's Purse.",
+        ],
+      },
+    },
+    {
+      nama: "Party",
+      id: "Yang paling sering disarankan:",
+      en: "What players recommend most:",
+      butir: {
+        id: [
+          "Paladin: dia menahan musuh, kamu menyembuhkan. Untuk Priest DPS, Paladin juga membuatmu bisa menyerang lebih awal.",
+          "Rogue: turn pertama Radiance supaya musuh buta, turn kedua Bless ke Rogue lalu biarkan dia memukul. Menurut seorang pemain Rogue sebelum update, pasangan ini bisa menamatkan Dread 84.",
+          "Party terbaik untuk Priest DPS menurut otoerqotoroyo: Paladin, Bard, dan satu class damage bebas.",
+        ],
+        en: [
+          "Paladin: they hold the enemies, you heal. For a DPS Priest, a Paladin also lets you attack earlier.",
+          "Rogue: Radiance on the first turn to blind the enemies, Bless on the Rogue on the second, then let them hit. A Rogue player said before the update that this pair can clear Dread 84.",
+          "The best party for a DPS Priest according to otoerqotoroyo: a Paladin, a Bard and any one damage class.",
+        ],
+      },
+    },
+    {
+      nama: t("Tips boss", "Boss tip"),
+      id: "Selesaikan quest lilin di Oriel dan simpan potion-nya, minimal sampai Magister dan kalau bisa sampai fight terakhir. HP tambahannya begitu besar sehingga satu pukulan hampir tidak bisa membunuhmu. (otoerqotoroyo)",
+      en: "Finish the candle quest at Oriel and keep the potion, at least until Magister and if possible until the last fight. It gives so much extra health that a single hit can hardly kill you. (otoerqotoroyo)",
+    },
+    {
+      nama: t("Kesalahan umum", "Common mistakes"),
+      id: "Yang paling sering dikoreksi:",
+      en: "What gets corrected most:",
+      butir: {
+        id: [
+          "Bolak-balik Mercy dan Wrath sebagai healer sampai bonus Conviction hilang.",
+          "Lupa Radiance karena sibuk dengan Mend.",
+          "Terus menaikkan Faith tanpa Con, lalu mati karena HP kurang.",
+          "Memakai Dawnbreak terlalu cepat.",
+          "Main DPS di Dread tinggi sebelum level 25 atau sebelum semua oath terbuka.",
+        ],
+        en: [
+          "Going back and forth between Mercy and Wrath as a healer and losing the Conviction bonus.",
+          "Forgetting Radiance because you are busy with Mend.",
+          "Raising only Faith without any Con, then dying from low health.",
+          "Using Dawnbreak too early.",
+          "Playing DPS at high Dread before level 25 or before every oath is open.",
+        ],
+      },
+    },
+    {
+      nama: t("Sejak Christmas Update", "Since the Christmas Update"),
+      id: "Sisi damage paling banyak berubah:",
+      en: "The damage side changed the most:",
+      butir: {
+        id: [
+          "Twin Aspect: pukulan kedua Radiance turun dari 100% ke 50% damage.",
+          "Shared Light turun dari 40% ke 25%.",
+          "Font of Life sekarang mengalirkan 30% heal yang berlebih ke teman yang paling terluka.",
+          "Kindled Ring membuat Radiance versi Wrath 5 mana lebih murah, bukan memotong cooldown.",
+          "Even Scales: skill berikutnya sesudah pindah aspect 15% lebih kuat, menggantikan heal dari Smite.",
+          "Condemn versi Wrath cuma menyimpan damage dari pukulan langsung.",
+          "Twinroot Ring tidak lagi membagi heal. Sekarang, sekali per fight, kamu atau teman yang turun di bawah 35% HP mendapat ward 12% HP.",
+        ],
+        en: [
+          "Twin Aspect: the second Radiance hit dropped from 100% to 50% damage.",
+          "Shared Light dropped from 40% to 25%.",
+          "Font of Life now passes 30% of overhealing to your most wounded ally.",
+          "Kindled Ring makes Wrath Radiance cost 5 less mana instead of cutting its cooldown.",
+          "Even Scales: your next spell after changing aspect is 15% stronger, replacing the healing from Smite.",
+          "Wrath Condemn only stores damage from direct hits.",
+          "Twinroot Ring no longer shares healing. Now, once per fight, you or an ally who drops below 35% health gets a ward worth 12% of max health.",
+        ],
+      },
+    },
+  ],
+};

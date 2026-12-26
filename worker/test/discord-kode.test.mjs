@@ -516,6 +516,26 @@ test("daftar kode berkolom tanggal: tiap kode dapat tanggalnya sendiri, yang ful
   assert.deepEqual(s.kode.map((k) => [k.code, k.endsAt]), [["WINTER26", null], ["FROST26", null]]);
 });
 
+test("tanggal di bawah satu kode tak menempel ke kode di blok lain (papan Survive Dr Doom, 26 Des 2026)", () => {
+  const w = "2026-12-26T02:30:09.359Z", asal = "Survive Dr. Doom #codes", akhir = "2026-12-26T05:00:00.000Z";
+  const k = (t) => Object.fromEntries(kodeDariPengumuman(t, { asal, waktu: w }).kode.map((x) => [x.code, x.endsAt]));
+  const good = "**`GOODLUCK`** — 5 Lucky Spins\n*ends <t:1798261200:R>*";
+  const like = "**`12KLIKES`** — 3 Lucky Spins\n*like goal: 12,000 likes, ends at 14,000 likes*\n\n**`11KLIKES`** — 3 Lucky Spins\n*like goal: 11,000 likes, ends at 13,000 likes*";
+  const papan = `<@&1579747315252592731> 🎉 We hit **12,000 likes**! New code: **\`12KLIKES\`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n${good}\n\n${like}\n👍 Next like goal\n**13,000 likes** unlocks a new code. Like the game to get there!`;
+  const benar = { GOODLUCK: akhir, "12KLIKES": null, "11KLIKES": null };
+  assert.deepEqual(k(papan), benar);
+  for (const [c, t] of Object.entries(benar)) assert.equal(tanggalBerlaku(papan, w, asal, [c]), t, `${c} (jalur kode dari AI)`);
+  assert.deepEqual(kodeDariPengumuman(papan, { asal, waktu: w }).kode.map((x) => x.reward), ["3 Lucky Spins", "5 Lucky Spins", "3 Lucky Spins"]);
+  assert.deepEqual(k(`ACTIVE CODES\n${like}\n\n${good}`), benar, "kode bertanggalnya ditaruh paling bawah");
+  // Kode baru bertanggal, disusul daftar kode lama tanpa tanggal.
+  assert.deepEqual(k("NEW CODE\nSNOW2026 - 5 Spins\nExpires <t:1798261200:f>\n\nOTHER CODES\nFOREVER10K - 10 Spins"), { SNOW2026: akhir, FOREVER10K: null });
+  // Nama kode yang jadi bagian nama kode lain tidak ikut.
+  assert.deepEqual(k("ACTIVE CODES\n12KLIKES - 5 Spins\nends <t:1798261200:R>\n\n2KLIKES - 3 Spins\nends at 4,000 likes"), { "12KLIKES": akhir, "2KLIKES": null });
+  // Satu tanggal di ujung pesan tetap berlaku untuk semua kode.
+  assert.deepEqual(k("NEW CODES\nSNOW2026 - 5 Spins\n\nFROST2026 - 3 Spins\nExpires <t:1798261200:f>"), { SNOW2026: akhir, FROST2026: akhir });
+  assert.deepEqual(k("NEW CODES\nSNOW2026 - 5 Spins\nFROST2026 - 3 Spins\n\nAll codes expire <t:1798261200:f>"), { SNOW2026: akhir, FROST2026: akhir });
+});
+
 test("batas waktu tanpa kata expires: \"1 DAY ONLY\", \"(3 Day Limit)\", \"Code Limit: 3 Days\"", () => {
   const w = "2026-12-22T15:42:45.740Z", asal = "Shinobi Origins #codes";
   const k = (t) => Object.fromEntries(kodeDariPengumuman(t, { asal, waktu: w }).kode.map((x) => [x.code, x.endsAt]));
@@ -536,4 +556,11 @@ test("batas waktu tanpa kata expires: \"1 DAY ONLY\", \"(3 Day Limit)\", \"Code 
   // Yang berbatas waktu bukan kodenya.
   for (const t of ["Use code `XMAS2026` for 50 Spins!\n\nLimited banner\n3 days only", "XMAS2026 - 2x Luck (30 minutes only)", "Use code XMAS2026 for 2 hours of 2x Luck", "Use code `XMAS2026` for 50 Spins!\nClover Rivals: limited banner, 15 days only", "Use code `XMAS2026` for 50 Spins!\n\nThe bundle is on sale for 1 week only", "XMAS2026 - 50 Spins\nIn-game for 36 hours only: Santa outfit"])
     assert.deepEqual(k(t), { XMAS2026: null }, t);
+});
+
+test("masa berlaku: stempel Discord sesudah \"expires in\" terbaca, milik event tidak", async () => {
+  const { kodeDariPengumuman } = await import("../src/discord-kode.mjs");
+  const akhir = (teks) => kodeDariPengumuman(teks, "2026-12-25T16:43:08.283Z").kode.map((k) => [k.code, k.endsAt]);
+  assert.deepEqual(akhir("FINE!\n\nUSE CODE\nYOU_ALREADY_GOT_25_LUCKY_SPINS\n\n\nEXPIRES in <t:1798217670:R>"), [["YOU_ALREADY_GOT_25_LUCKY_SPINS", "2026-12-25T16:54:30.000Z"]]);
+  assert.deepEqual(akhir("Use code SNOWFALL26 for 2 spins!\nThe Christmas event ends in <t:1798779600:R>"), [["SNOWFALL26", null]]);
 });

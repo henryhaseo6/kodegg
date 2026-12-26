@@ -201,6 +201,39 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
   assert.match(baris("Boons worth taking", "Font of Life").en, /30% of overhealing/);
   assert.match(baris("Boons worth taking", "Oath of Blood").en, /restore 15%/);
   assert.equal(c.update[0].kode[0], "25KLIKES", "entri tulisan terakhir sebelum Christmas Update, yang diringkas otomatis");
+  // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
+  const build = c.angka.filter((t) => t.soal === "kelas");
+  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Warrior", "Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard", "Brawler", "Devourer"]);
+  for (const t of build) assert.deepEqual(t.baris.filter((b) => b.nama.en === "Since the Christmas Update" || b.nama.en === "Race").length, 2, t.judul.en);
+  assert.match(baris("Stormslinger build", "Since the Christmas Update").en, /half mana/);
+  const stat = c.angka.find((t) => t.judul.en === "Recommended stats for each class").baris;
+  assert.deepEqual(stat.map((b) => b.nama), build.map((t) => t.kelas.nama), "ringkasan stat memuat class yang sama");
+  assert.deepEqual(stat.map((b) => b.kelas), build.map((t) => t.kelas.slug));
+  assert.deepEqual(build.map((t) => t.kelas.asal && `${t.kelas.nama} (${t.kelas.asal})`).filter(Boolean).sort(), c.angka.find((t) => t.judul.en === "How to unlock the subclasses").baris.map((b) => b.nama).sort(), "tiap subclass punya cara membukanya");
+});
+
+test("Butir, langkah, dan gambar di Panduan: lengkap di dua bahasa, dan filenya sesuai ukuran yang ditulis", async () => {
+  const { existsSync } = await import("node:fs"), sharp = (await import("sharp")).default;
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  let gambar = 0;
+  for (const [id, c] of semuaCatatan()) for (const bagian of c.angka ?? []) for (const b of bagian.baris) {
+    const di = `${id}: ${b.nama.en ?? b.nama}`;
+    for (const d of [b.butir, b.langkah].filter(Boolean)) {
+      assert.ok(d.id.length > 1 && d.id.length === d.en.length, di);
+      d.id.forEach((x, i) => { assert.ok(x.trim() && d.en[i].trim(), di); assert.equal(n(x), n(d.en[i]), `${di}: ${x}`); });
+    }
+    for (const g of b.foto ?? []) {
+      assert.ok(g.id.trim() && g.en.trim(), `${di}: keterangan ${g.src}`);
+      assert.equal(n(g.id), n(g.en), `${di}: ${g.id}`);
+      const f = new URL("../public" + g.src, import.meta.url);
+      assert.ok(existsSync(f), g.src);
+      const m = await sharp(f.pathname).metadata();
+      assert.deepEqual([g.lebar, g.tinggi], [m.width, m.height], g.src);
+      gambar++;
+    }
+  }
+  assert.ok(gambar > 220, String(gambar));
+  assert.ok(Object.fromEntries(semuaCatatan()).grimwilds.kreditGambar.en.includes("Goated Industries"));
 });
 
 test("Chop a Tree and Grow an Egg: 7 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
@@ -346,10 +379,11 @@ test("Blind But Dangerous: 22 kode resmi ada di riwayat update, tiga masih aktif
   const id = "blind-but-dangerous", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
   const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
   assert.equal(resmi.length, 22);
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  // XMASUPDATE (25 Des) dibaca bot langsung dari #codes, jadi tak ada di daftar manual.
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "XMASUPDATE"].sort());
   const { aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T00:00:00Z"), manual });
   assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["10MVISITS", "LONGTIMENOSEE", "UPDATEYIPEE"]);
-  for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
+  for (const e of c.ejaan) assert.ok([...resmi, "XMASUPDATE"].includes(e.kode), e.kode);
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
@@ -983,16 +1017,16 @@ test("Evade: satu kode resmi aktif, kode mati tetap mati, gambarnya ada, dan ang
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
-test("Survive Dr Doom: sembilan kode resmi, hanya tiga yang aktif, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+test("Survive Dr Doom: sepuluh kode resmi, hanya kode like yang tersisa, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord, batasSemuaMati, matiBersama } = await import("../../worker/src/sources/discord-resmi.mjs");
   const c = catatanGame("survive-dr-doom"), manual = pesanManual().filter((p) => p.game === "survive-dr-doom"), resmi = [...new Set(manual.flatMap((p) => p.kode.map((k) => k.code)))];
-  assert.equal(resmi.length, 9);
+  assert.equal(resmi.length, 10);
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
   const aktif = (now) => (kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual }).aktif.get("survive-dr-doom") ?? []).map((k) => k.code).sort();
-  assert.deepEqual(aktif("2026-12-25T10:00:00Z"), ["10KLIKES", "11KLIKES", "GOODLUCK"]);
-  assert.deepEqual(aktif("2026-12-26T05:01:00Z"), ["10KLIKES", "11KLIKES"]);
+  assert.deepEqual(aktif("2026-12-26T02:31:00Z"), ["10KLIKES", "11KLIKES", "12KLIKES", "GOODLUCK"]);
+  assert.deepEqual(aktif("2026-12-26T05:01:00Z"), ["10KLIKES", "11KLIKES", "12KLIKES"]);
   const batas = batasSemuaMati({ platform: "roblox", manual });
   assert.equal(matiBersama({ game: "survive-dr-doom", firstSeenAt: "2026-12-23T21:01:53Z" }, batas), true); // 8KLIKES di Den
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:11:46.009Z",
+ "updatedAt": "2026-12-26T07:06:32.563Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -126,6 +126,20 @@
   ],
   "1-gun-forge": [
    {
+    "id": "1586065991270711249",
+    "waktu": "2026-12-25T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/5918630225522066007",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas: Toy Factory dan Nutcracker",
+     "en": "Christmas update: Toy Factory and Nutcracker"
+    },
+    "isi": {
+     "id": "Toy Factory baru ada di setiap world, gun berbalut Christmas lights memberi 2.5x damage, dan rune bisa dipasang di pet. Kalahkan Nutcracker di stage untuk mendapatkan gun miliknya.",
+     "en": "A new Toy Factory is in every world, guns wrapped in Christmas lights deal 2.5x damage, and runes can go on pets. Beat the Nutcracker in stages to get his gun."
+    }
+   },
+   {
     "id": "1585341215540173050",
     "waktu": "2026-12-23T17:00:00.000Z",
     "url": "https://www.roblox.com/events/6256974142644552242",
@@ -240,6 +254,20 @@
   ],
   "1-power-per-click": [
    {
+    "id": "1586066033733759261",
+    "waktu": "2026-12-25T17:00:10.124Z",
+    "url": "https://www.roblox.com/events/4311314710145401501",
+    "jenis": "update",
+    "judul": {
+     "id": "WORLD 18 dengan MOON dari CHEESE dan alien GLORP",
+     "en": "WORLD 18 with a CHEESE MOON and the alien GLORP"
+    },
+    "isi": {
+     "id": "Area baru ini dibuka setelah ADMIN ABUSE dan menghadirkan GLORP, alien bermata satu. Pemain yang bertahan sampai akhir ADMIN ABUSE mendapat title gratis dan gamepass gratis selama 7 hari.",
+     "en": "The new area opens after the ADMIN ABUSE and features GLORP, a one-eyed alien. Players who stay until the ADMIN ABUSE ends get a free title and a free gamepass for 7 days."
+    }
+   },
+   {
     "id": "1583861615500181614",
     "waktu": "2026-12-19T15:00:35.861Z",
     "url": "https://www.roblox.com/events/6182735468986237561",
@@ -351,7 +379,38 @@
     }
    }
   ],
+  "ability-craft": [
+   {
+    "id": "1586096799884771444",
+    "waktu": "2026-12-25T19:01:19.071Z",
+    "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1586096521907146803",
+    "jenis": "update",
+    "judul": {
+     "id": "Season 1 Ranked sudah rilis",
+     "en": "Season 1 Ranked is out"
+    },
+    "isi": {
+     "id": "Mode Ranked di Ability Craft kini sudah memasuki Season 1.",
+     "en": "Ranked in Ability Craft has now moved into Season 1."
+    }
+   }
+  ],
   "adoptme": [
+   {
+    "id": "1586066231747038087",
+    "waktu": "2026-12-25T17:00:57.334Z",
+    "url": "https://www.roblox.com/events/7717326850457993817",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Admin Abuse: Xmas Day Free Pet",
+     "en": "Admin Abuse: Xmas Day Free Pet"
+    },
+    "isi": {
+     "id": "Admin Abuse khusus Hari Natal: Santa datang ke Adoption Island dan membagikan satu pet gratis untuk semua pemain.",
+     "en": "A special Christmas Day Admin Abuse: Santa comes to Adoption Island and gives every player a free pet."
+    }
+   },
    {
     "id": "1585690192508410204",
     "waktu": "2026-12-24T16:06:42.593Z",
@@ -1016,6 +1075,54 @@
   ],
   "ascendia-online": [
    {
+    "id": "1586210778460201033",
+    "waktu": "2026-12-26T02:35:19.956Z",
+    "url": null,
+    "jenis": "update",
+    "kode": [
+     "XMAS4LIFE",
+     "LASTXMASRESTART",
+     "ZEUSXMAS",
+     "ZeusFix"
+    ],
+    "judul": {
+     "id": "Restart dengan perbaikan Krampus",
+     "en": "Restart with Krampus fixes"
+    },
+    "isi": {
+     "id": "Health Krampus dibagi dua sehingga damage yang dibutuhkan jadi 600k, dan accessory di-buff.",
+     "en": "Krampus's health was halved so the required damage is now 600k, and accessories were buffed."
+    },
+    "rincian": {
+     "id": [
+      "Krampus: health dibagi dua, damage yang dibutuhkan 600k",
+      "Damage boss: berbasis persen, dan pemain di bawah level 130 memberi minimal 2.5k damage",
+      "Accessory: di-buff",
+      "Perbaikan kecil: ada beberapa perbaikan kecil, termasuk hat yang membuat karakter botak"
+     ],
+     "en": [
+      "Krampus: health halved, required damage is 600k",
+      "Boss damage: percent based, and players under level 130 deal a minimum of 2.5k damage",
+      "Accessories: buffed",
+      "Small fixes: several small fixes, including hats making characters bald"
+     ]
+    }
+   },
+   {
+    "id": "1586105407783567434",
+    "waktu": "2026-12-25T19:35:35.342Z",
+    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586105146532692009",
+    "jenis": "update",
+    "judul": {
+     "id": "Akses Floor level 15+ dan Hide Shadows",
+     "en": "Level 15+ Floor access and Hide Shadows"
+    },
+    "isi": {
+     "id": "Setelah restart, pemain level 15 ke atas bisa masuk ke floor, dan setting baru untuk menyembunyikan shadow sudah ditambahkan.",
+     "en": "After the restart, players level 15 and above can join the floor, and a new setting to hide shadows has been added."
+    }
+   },
+   {
     "id": "1585923044432551997",
     "waktu": "2026-12-25T07:31:46.018Z",
     "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850",
@@ -1292,6 +1399,36 @@
     }
    }
   ],
+  "bee-swarm-simulator": [
+   {
+    "id": "1586163542992752709",
+    "waktu": "2026-12-25T17:44:08.560Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586077100136202331",
+    "jenis": "update",
+    "judul": {
+     "id": "Quest Galentines Spirit Bear bisa diklaim di server versi 628+",
+     "en": "Spirit Bear's Galentines quest is claimable on version 628+ servers"
+    },
+    "isi": {
+     "id": "Quest itu tetap aktif tetapi tidak terlihat di server lama. Bug quest lama Sun Bear yang membuat NPC tidak memberi quest juga diperbaiki di versi 628+.",
+     "en": "The quest stays active but is invisible on older servers. The bug where Sun Bear's old quests stopped NPCs from giving quests is also fixed on version 628+."
+    }
+   },
+   {
+    "id": "1586163444980260924",
+    "waktu": "2026-12-25T15:07:53.920Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586037780046156060",
+    "jenis": "event",
+    "judul": {
+     "id": "Soft launch Beesmas membawa NPC decoration quests dan gift boxes",
+     "en": "Beesmas soft launch brings NPC decoration quests and gift boxes"
+    },
+    "isi": {
+     "id": "Isinya mencakup catalog dan konten update baru. Bee Bear awalnya hanya punya 3 quest, dengan quest tambahan yang sedang dikerjakan.",
+     "en": "It includes the catalog and new update content. Bee Bear has only 3 quests at first, with more being worked on."
+    }
+   }
+  ],
   "beyond-nen": [
    {
     "id": "1581828138622042313",
@@ -1309,6 +1446,40 @@
    }
   ],
   "blade-odyssey": [
+   {
+    "id": "1586210911947853845",
+    "waktu": "2026-12-25T23:47:55.745Z",
+    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1586168649985687675",
+    "jenis": "update",
+    "judul": {
+     "id": "UPDATE 6.1: HOTFIX",
+     "en": "UPDATE 6.1: HOTFIX"
+    },
+    "isi": {
+     "id": "Perbaikan untuk Starsong Phantom, Goddess of Death, Dungeon Tower, dan questline Gambler. Target gold quest Gambler juga diturunkan.",
+     "en": "Fixes for Starsong Phantom, Goddess of Death, the Dungeon Tower and the Gambler questline. The Gambler quest gold goals were also lowered."
+    },
+    "rincian": {
+     "id": [
+      "Starsong Phantom: ada penyesuaian, dan Exostrider (B) tidak lagi mengunci camera atau bentrok dengan Shift Lock Roblox. Di console dan mobile, tekan Aim untuk mematikan lock-nya",
+      "Goddess of Death: cutscene V tidak lagi terpotong atau merusak camera di controller, dan kill saat cutscene tidak lagi mengurangi cooldown",
+      "Dungeon Tower: floor panel lebih kecil dan tidak lagi menutupi tombol skill",
+      "Gambler: The Big Pot sekarang butuh 1M Gold (sebelumnya 5M), quest 32 butuh 500K, dan quest 5 butuh 150K. Gold yang sudah didapat tetap dihitung",
+      "Store: Mastery Share, VIP, dan Mastery Boost sekarang tampil sebagai sudah dimiliki saat diterima sebagai gift",
+      "Console: menu bisa diklik lagi dengan X, bukan R2",
+      "Masih diselidiki: laporan mob tak terlihat di Dungeon Tower"
+     ],
+     "en": [
+      "Starsong Phantom: received some adjustments, and Exostrider (B) no longer locks your camera or conflicts with Roblox's Shift Lock. On console and mobile, press Aim to turn its lock off",
+      "Goddess of Death: the V cutscene no longer gets cut off or breaks the camera on controllers, and kills during it no longer reduce its cooldown",
+      "Dungeon Tower: the floor panel is smaller and no longer covers your skill buttons",
+      "Gambler questline: The Big Pot now needs 1M Gold (was 5M), quest 32 needs 500K and quest 5 needs 150K. Gold you already earned still counts",
+      "Store: Mastery Share, VIP and Mastery Boost now show as owned when you receive them as gifts",
+      "Console: you can click menus with X again instead of R2",
+      "Still investigating: reports of invisible mobs in the Dungeon Tower"
+     ]
+    }
+   },
    {
     "id": "1585311288710660097",
     "waktu": "2026-12-23T14:59:28.583Z",
@@ -1484,6 +1655,21 @@
    }
   ],
   "bluelock": [
+   {
+    "id": "1586081177982009696",
+    "waktu": "2026-12-25T18:00:20.794Z",
+    "url": "https://www.roblox.com/events/8695411316319453831",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Santa Black Market membawa kembali semua BLR LIMITEDS",
+     "en": "Santa Black Market brings back all BLR LIMITEDS"
+    },
+    "isi": {
+     "id": "Semua BLR LIMITEDS tersedia lagi dan dirotasi setiap 15 menit.",
+     "en": "All BLR LIMITEDS are available again, rotating every 15 minutes."
+    }
+   },
    {
     "id": "1583906887802982771",
     "waktu": "2026-12-19T18:00:29.619Z",
@@ -1898,6 +2084,54 @@
     }
    }
   ],
+  "cars-overboard": [
+   {
+    "id": "1586171801900753644",
+    "waktu": "2026-12-26T00:00:27.220Z",
+    "url": "https://www.roblox.com/events/8444646991016886946",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Admin Abuse sehari penuh dengan hadiah tiap 2 menit",
+     "en": "All-day Admin Abuse with rewards every 2 minutes"
+    },
+    "isi": {
+     "id": "Berlangsung 26 Desember 00:00 GMT sampai 27 Desember 00:00 PST. Coins, spins, crates, dan revives turun tiap 2 menit di lobby, Practice, dan live matches.",
+     "en": "Runs from 26 December 00:00 GMT until 27 December 00:00 PST. Coins, spins, crates and revives drop every 2 minutes in the lobby, Practice and live matches."
+    }
+   },
+   {
+    "id": "1586169355924720059",
+    "waktu": "2026-12-25T23:50:44.054Z",
+    "url": "https://www.roblox.com/events/1850507067339702886",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: 6-7 Challenge dan lima map baru",
+     "en": "Christmas Update: 6-7 Challenge and five new maps"
+    },
+    "isi": {
+     "id": "Dorong 67 mobil ke luar kapal dalam match, lalu selesaikan lompatan di Practice untuk mendapatkan Splitline 67. Ada juga Crown Rush, Color Shift, dan lima map baru.",
+     "en": "Push 67 cars overboard in matches, then complete the jump in Practice to claim Splitline 67. There are also Crown Rush, Color Shift and five new maps."
+    }
+   }
+  ],
+  "case-paradise": [
+   {
+    "id": "1586126582736238664",
+    "waktu": "2026-12-25T21:00:46.131Z",
+    "url": "https://www.roblox.com/events/8853911331907175186",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Christmas case terbatas 24 jam dan exchange reward baru",
+     "en": "Limited 24 hour Christmas case and a new exchange reward"
+    },
+    "isi": {
+     "id": "Christmas case tersedia terbatas selama 24 jam. Ada juga admin abuse dan exchange reward baru.",
+     "en": "The Christmas case is limited to 24 hours. There is also admin abuse and a new exchange reward."
+    }
+   }
+  ],
   "case-simulator-rng": [
    {
     "id": "1583906853216548486",
@@ -2257,6 +2491,23 @@
     }
    }
   ],
+  "crazy-8-ball": [
+   {
+    "id": "1586201886720951966",
+    "waktu": "2026-12-26T02:00:00.000Z",
+    "url": "https://www.roblox.com/events/6344168983543022188",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "CHRISTMAS ADMIN ABUSE EVENT dengan blocks dan money gratis",
+     "en": "CHRISTMAS ADMIN ABUSE EVENT with free blocks and money"
+    },
+    "isi": {
+     "id": "CHRISTMAS ADMIN ABUSE EVENT menghadirkan blocks dan money gratis untuk pemain.",
+     "en": "The CHRISTMAS ADMIN ABUSE EVENT brings free blocks and money to players."
+    }
+   }
+  ],
   "creatures-of-sonaria": [
    {
     "id": "1585930322313583008",
@@ -2431,6 +2682,21 @@
   ],
   "death-order-simon-says": [
    {
+    "id": "1586156698183126580",
+    "waktu": "2026-12-25T23:00:26.213Z",
+    "url": "https://www.roblox.com/events/3420297865784853148",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Squad Cash Cup: turnamen ranked untuk squad dengan hadiah",
+     "en": "Squad Cash Cup: a ranked squad competition with prizes"
+    },
+    "isi": {
+     "id": "Cup dibuka selama dua setengah jam, gratis tanpa daftar; 8 match squad ranked pertama dihitung, +1 per pemain yang kamu lampaui bertahan dan +10 untuk menang. Perlu rank (3 placement match) dan akun Roblox berumur 30 hari.",
+     "en": "The cup is open for two and a half hours, free with no sign-up; your first 8 squad ranked matches count, with +1 per player you outlast and +10 for a win. You need a rank (3 placement matches) and a 30-day-old Roblox account."
+    }
+   },
+   {
     "id": "1585794412649902801",
     "waktu": "2026-12-24T23:00:50.611Z",
     "url": "https://www.roblox.com/events/2906077717950759504",
@@ -2548,6 +2814,22 @@
     "isi": {
      "id": "Event CHRISTMAS WORLD menghadirkan banyak Fish Rods baru dan hal lainnya.",
      "en": "The CHRISTMAS WORLD event brings many new Fish Rods and more."
+    }
+   }
+  ],
+  "demon-soul-simulator": [
+   {
+    "id": "1586035897596774154",
+    "waktu": "2026-12-25T15:00:25.109Z",
+    "url": "https://www.roblox.com/events/8755393903842165296",
+    "jenis": "update",
+    "judul": {
+     "id": "New Episode menghadirkan Dungeon Mode",
+     "en": "New Episode brings Dungeon Mode"
+    },
+    "isi": {
+     "id": "Konten barunya mencakup menjelajah berbagai map, menyelamatkan swordsmen yang terjebak, membasmi demon sebanyak mungkin, dan mengumpulkan ore untuk membuka karakter baru.",
+     "en": "New content includes traveling between different maps, rescuing trapped swordsmen, slaying as many demons as possible, and collecting ores to unlock new characters."
     }
    }
   ],
@@ -2676,6 +2958,23 @@
     }
    }
   ],
+  "dragon-adventures": [
+   {
+    "id": "1586096374809340877",
+    "waktu": "2026-12-25T19:00:44.000Z",
+    "url": "https://www.roblox.com/events/2531328768257819199",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Live Event MEGA DROP: Rodger's Airdrop",
+     "en": "MEGA DROP Live Event: Rodger's Airdrop"
+    },
+    "isi": {
+     "id": "Present di Rodger's Airdrop bisa menjatuhkan Legacy Tokens, Developer Dragons, dan Token untuk redeem gamepass apa pun gratis, termasuk LUCKY EGG. Drop 1 pukul 11am PST, Drop 2 pukul 8pm PST.",
+     "en": "Presents in Rodger's Airdrop can drop Legacy Tokens, Developer Dragons, and Tokens that redeem any gamepass for free, including LUCKY EGG. Drop 1 is at 11am PST and Drop 2 at 8pm PST."
+    }
+   }
+  ],
   "dragon-ball-rage": [
    {
     "id": "1585399276740548934",
@@ -2787,6 +3086,21 @@
    }
   ],
   "drive-a-kukirin": [
+   {
+    "id": "1586111527152178501",
+    "waktu": "2026-12-25T20:00:56.600Z",
+    "url": "https://www.roblox.com/events/5465354567730463298",
+    "jenis": "update",
+    "sampai": "2027-02-05",
+    "judul": {
+     "id": "Pedal Bike Update: Pedal Pass Season 3 dan sepeda Bomma 29 ST",
+     "en": "Pedal Bike Update: Pedal Pass Season 3 and the Bomma 29 ST bike"
+    },
+    "isi": {
+     "id": "Level 25 Pedal Pass Season 3 memberi Bomma 29 ST; pass berakhir 5 Februari. 72V Conversion Kit mengubahnya jadi sepeda listrik 100 km/h. Christmas Wish: satu skuter setengah harga sampai 1 Januari.",
+     "en": "Level 25 of Pedal Pass Season 3 gives the Bomma 29 ST; the pass ends 5 February. The 72V Conversion Kit turns it into a 100 km/h electric bike. Christmas Wish: one scooter at half price until 1 January."
+    }
+   },
    {
     "id": "1583937152021489972",
     "waktu": "2026-12-19T20:00:45.171Z",
@@ -3030,6 +3344,22 @@
     }
    }
   ],
+  "encounters-smash-battles": [
+   {
+    "id": "1586176873300589712",
+    "waktu": "2026-12-26T00:20:36.336Z",
+    "url": "https://www.roblox.com/events/7626064389378015897",
+    "jenis": "update",
+    "judul": {
+     "id": "Champion baru Grandmaster sudah rilis",
+     "en": "New champion Grandmaster is out"
+    },
+    "isi": {
+     "id": "Bergelar The Uncrowned King, champion ini digambarkan sebagai tentara bayaran legendaris yang menguasai segala bentuk pertarungan dan tidak terikat pada kerajaan mana pun.",
+     "en": "Titled The Uncrowned King, this champion is described as a legendary mercenary who has mastered every form of combat and is bound to no kingdom."
+    }
+   }
+  ],
   "endfield": [
    {
     "id": "1584782534246543210",
@@ -3057,6 +3387,23 @@
     "isi": {
      "id": "Operator 6★ [Rossi] tampil sebagai Rate-UP di [Precious Scarlet] RE-Factor Headhunting #1, dan senjata 6★ [Lupine Scarlet (Sword)] memiliki peluang lebih tinggi di [Scarlet Claws Issue] RE-Factor Issue #1. Tersedia mulai 16 Desember 2026 pukul 12:00 waktu server sampai sebelum update versi dan maintenance.",
      "en": "6★ operator [Rossi] is Rate-UP in [Precious Scarlet] RE-Factor Headhunting #1, and the 6★ weapon [Lupine Scarlet (Sword)] has an increased chance in [Scarlet Claws Issue] RE-Factor Issue #1. Available from Dec. 16, 2026 at 12:00 (server time) until before the version update and maintenance."
+    }
+   }
+  ],
+  "enter-brainrot": [
+   {
+    "id": "1586066217763364667",
+    "waktu": "2026-12-25T17:00:54.000Z",
+    "url": "https://www.roblox.com/events/8856270288216392280",
+    "jenis": "event",
+    "sampai": "2027-01-15",
+    "judul": {
+     "id": "Karakter baru Strawberry Elephant rilis di Hari Natal",
+     "en": "New character Strawberry Elephant releases on Christmas Day"
+    },
+    "isi": {
+     "id": "Selama event, kumpulkan gifts dari strawberry colander untuk dibuka.",
+     "en": "During the event, collect gifts from the strawberry colander to open."
     }
    }
   ],
@@ -3255,6 +3602,22 @@
     }
    }
   ],
+  "firefighting-sim": [
+   {
+    "id": "1586066116353367191",
+    "waktu": "2026-12-25T17:00:29.822Z",
+    "url": "https://www.roblox.com/events/5392541547598316175",
+    "jenis": "update",
+    "judul": {
+     "id": "CHRISTMAS UPDATE menambah call dan Midmounts",
+     "en": "CHRISTMAS UPDATE adds more calls and Midmounts"
+    },
+    "isi": {
+     "id": "Firefighting Sim mendapat lebih banyak call serta Midmounts dalam update ini.",
+     "en": "Firefighting Sim gets more calls as well as Midmounts in this update."
+    }
+   }
+  ],
   "firework-ragdoll": [
    {
     "id": "1584918547263261578",
@@ -3319,31 +3682,31 @@
    {
     "id": "1585657619987697745",
     "waktu": "2026-12-24T06:45:33.895Z",
-    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1585584871529521296",
-    "jenis": "update",
+    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1586207716190330983",
+    "jenis": "event",
     "sampai": "2026-12-26",
     "judul": {
      "id": "Aktivitas Natal dan Christmas Bundle",
      "en": "Christmas activities and Christmas Bundle"
     },
     "isi": {
-     "id": "Ada Christmas Admin Event, Christmas Card 2026, Jolly Mutation, dan Christmas Bundle yang di-buff dengan pet Baby Yeti.",
-     "en": "There is a Christmas Admin Event, the 2026 Christmas Card, the Jolly Mutation, and a Christmas Bundle buffed with the Baby Yeti pet."
+     "id": "Ada Christmas Admin Event dengan +200K Luck dan X2 Mutations, Christmas Card 2026, Jolly Mutation, dan Christmas Bundle yang kini berisi pet Baby Yeti.",
+     "en": "There is a Christmas Admin Event with +200K Luck and X2 Mutations, the 2026 Christmas Card, the Jolly Mutation, and a Christmas Bundle that now includes the Baby Yeti pet."
     },
     "rincian": {
      "id": [
-      "Christmas Admin Event: peserta mendapat Christmas Spin gratis, pada 26 December 2026 02:00 UTC",
+      "Christmas Admin Event: +200K Luck dan X2 Mutations pada 26 December 2026 02:00 UTC",
       "2026 Christmas Card: item spesial dari dev berisi hadiah bonus, login pada hari Natal, tersedia 25 December 2026 05:00 UTC sampai 26 December 2026 08:00 UTC",
       "Christmas Bundle: kini berisi pet Baby Yeti yang memancing untukmu, pembeli sebelumnya juga mendapatkannya",
       "Jolly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 December 2026 17:00 UTC sampai 26 December 2026 08:00 UTC, memberi ikan topi Santa dan warna pink/merah",
       "Perbaikan kenyamanan: menu dialog NPC dan menu skin crate dibuat ulang"
      ],
      "en": [
-      "Christmas Admin Event: attendees get a free Christmas Spin, on 26 December 2026 02:00 UTC",
+      "Christmas Admin Event: +200K Luck and X2 Mutations on 26 December 2026 02:00 UTC",
       "2026 Christmas Card: a special item from the devs with bonus rewards, log in on Christmas day, available 25 December 2026 05:00 UTC until 26 December 2026 08:00 UTC",
-      "Christmas Bundle: now includes the Baby Yeti pet that fishes for you, previous buyers get it too",
-      "Jolly Mutation: a limited mutation for Mythic+ fish, available 24 December 2026 17:00 UTC until 26 December 2026 08:00 UTC, gives fish a Santa hat and a pink/red color scheme",
-      "Quality of life: the NPC dialogue menu and skin crate menu were remade"
+      "Christmas Bundle: now includes the Baby Yeti pet that fishes for you, and previous buyers get it too",
+      "Jolly Mutation: a limited mutation for Mythic+ fish, available 24 December 2026 17:00 UTC until 26 December 2026 08:00 UTC, giving fish a Santa hat and a pink/red color scheme",
+      "Quality of life: the NPC dialogue menu and the skin crate menu were remade"
      ]
     }
    },
@@ -3426,6 +3789,35 @@
   ],
   "for-glory": [
    {
+    "id": "1586217018750297661",
+    "waktu": "2026-12-26T03:00:07.757Z",
+    "url": "https://www.roblox.com/events/8181315878632161877",
+    "jenis": "update",
+    "judul": {
+     "id": "Dungeons Update menghadirkan mode Dungeons",
+     "en": "Dungeons Update brings the new Dungeons mode"
+    },
+    "isi": {
+     "id": "Pemain bisa bertarung di ruang-ruang bawah tanah, melawan monster dan boss dungeon, serta mendapatkan loot langka dan harta karun.",
+     "en": "Players can fight through underground chambers, battle dungeon monsters and bosses, and claim rare loot and treasure."
+    }
+   },
+   {
+    "id": "1586126498543670884",
+    "waktu": "2026-12-25T21:00:26.058Z",
+    "url": "https://www.roblox.com/events/5227613010618614409",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Krampus Finale di event Christmas Siege",
+     "en": "Krampus Finale in the Christmas Siege event"
+    },
+    "isi": {
+     "id": "Lawan Krampus Boss di finale Santa's Siege Christmas dan buka reward baru. Selesaikan stage untuk mendapat hingga 100 Christmas pulls.",
+     "en": "Challenge the Krampus Boss in the Santa's Siege Christmas finale and unlock new rewards. Clear stages to earn up to 100 Christmas pulls."
+    }
+   },
+   {
     "id": "1582079724749517462",
     "waktu": "2026-12-14T17:00:00.000Z",
     "url": "https://www.roblox.com/events/3875228276983202412",
@@ -3469,6 +3861,22 @@
     "isi": {
      "id": "Selama akhir pekan, pemain mendapat 2x Time saat melintasi jembatan kaca. Item baru TV Head, Dragon Helmet, dan Frog Hat tampil di showcase.",
      "en": "Over the weekend, players earn 2x Time while crossing the glass bridge. New items TV Head, Dragon Helmet, and Frog Hat are shown in the showcase."
+    }
+   }
+  ],
+  "funky-friday": [
+   {
+    "id": "1586066210855505439",
+    "waktu": "2026-12-25T17:00:52.353Z",
+    "url": "https://www.roblox.com/events/1586840667135541844",
+    "jenis": "update",
+    "judul": {
+     "id": "Bikini Horrors - Part 2 membawa cutscene tambahan",
+     "en": "Bikini Horrors - Part 2 brings more cutscenes"
+    },
+    "isi": {
+     "id": "Bagian kedua dari update Bikini Horrors ini menambahkan lebih banyak cutscene.",
+     "en": "The second part of the Bikini Horrors update adds more cutscenes."
     }
    }
   ],
@@ -3600,20 +4008,61 @@
     }
    }
   ],
+  "greenville": [
+   {
+    "id": "1586126490557955643",
+    "waktu": "2026-12-25T21:00:24.154Z",
+    "url": "https://www.roblox.com/events/7294560295754793617",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Event Christmas: bantu Santa menyelamatkan Christmas",
+     "en": "Christmas event: help Santa save Christmas"
+    },
+    "isi": {
+     "id": "Santa membutuhkan bantuan pemain tahun ini, dengan tugas menyelamatkan Christmas.",
+     "en": "Santa needs players' help this year, with the task of saving Christmas."
+    }
+   }
+  ],
   "grimwilds": [
+   {
+    "id": "1586211492028747839",
+    "waktu": "2026-12-25T23:00:38.266Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1586156748736176209",
+    "jenis": "update",
+    "judul": {
+     "id": "Shop UI dan bundle vanity",
+     "en": "Shop UI and vanity bundle"
+    },
+    "isi": {
+     "id": "Shop UI dirombak sedikit, dan ada bundle baru berisi satu vanity item yang hanya tersedia selama 1 minggu.",
+     "en": "The Shop UI was overhauled a bit, and a new bundle with a vanity item is available for only 1 week."
+    }
+   },
    {
     "id": "1586051598801698877",
     "waktu": "2026-12-25T16:01:05.163Z",
-    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586051165089697933",
-    "jenis": "jadwal",
-    "sampai": "2026-12-25",
+    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586053209238151393",
+    "jenis": "event",
+    "sampai": "2026-12-26",
     "judul": {
      "id": "Live Event di lobby",
      "en": "Live Event in the lobby"
     },
     "isi": {
-     "id": "Live Event diadakan di lobby pada 25 Desember 2026 pukul 23:00 UTC (6pm EST) dan memberi hadiah gratis.",
-     "en": "A Live Event is held in the lobby on 25 December 2026 at 23:00 UTC (6pm EST) and gives free rewards."
+     "id": "Live Event di lobby diadakan tiga kali pada 25 Desember 2026 pukul 17:00 UTC, 23:00 UTC, dan 26 Desember 2026 pukul 04:59 UTC. Mengikuti ketiganya memberi hadiah gratis setiap kali.",
+     "en": "The Live Event in the lobby runs three times, on 25 December 2026 at 17:00 UTC, 23:00 UTC, and on 26 December 2026 at 04:59 UTC. Attending all three gives free rewards each time."
+    },
+    "rincian": {
+     "id": [
+      "Sesi 3: 26 Desember 2026 pukul 04:59 UTC",
+      "Hadiah: ikut ketiganya memberi hadiah setiap kali"
+     ],
+     "en": [
+      "Session 3: 26 December 2026 at 04:59 UTC",
+      "Rewards: attending all three gives rewards each time"
+     ]
     }
    },
    {
@@ -3796,6 +4245,21 @@
    }
   ],
   "growagarden": [
+   {
+    "id": "1586081118367525517",
+    "waktu": "2026-12-25T18:00:06.581Z",
+    "url": "https://www.roblox.com/events/3628266526343299681",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "XMAS ADMIN ABUSE hadir pada Christmas Day",
+     "en": "XMAS ADMIN ABUSE set for Christmas Day"
+    },
+    "isi": {
+     "id": "Grow a Garden mengadakan ADMIN ABUSE bertema Natal pada Christmas Day.",
+     "en": "Grow a Garden is holding a Christmas ADMIN ABUSE on Christmas Day."
+    }
+   },
    {
     "id": "1581423104507673246",
     "waktu": "2026-12-12T21:30:49.535Z",
@@ -3998,6 +4462,20 @@
   ],
   "hyper-goal": [
    {
+    "id": "1586096403968284588",
+    "waktu": "2026-12-25T19:00:50.952Z",
+    "url": "https://www.roblox.com/events/2285824171967644304",
+    "jenis": "update",
+    "judul": {
+     "id": "Yacht map baru, UI dirombak, dan Practice Range",
+     "en": "New yacht map, UI overhaul, and Practice Range"
+    },
+    "isi": {
+     "id": "Update konten ini akan membawa yacht map, efek ability yang dirombak, shop dan inventory baru, leaderboards, Practice Range, serta AFK Lobby dengan free coins dan progressive luck boosts. Ada juga bug fixes dan anti-cheat.",
+     "en": "The content update will bring a yacht map, reworked ability effects, a redesigned shop and inventory, new leaderboards, a Practice Range, and an AFK Lobby with free coins and progressive luck boosts. Bug fixes and anti-cheat too."
+    }
+   },
+   {
     "id": "1583559625528423430",
     "waktu": "2026-12-18T19:00:35.841Z",
     "url": "https://www.roblox.com/events/1658213006143783511",
@@ -4172,6 +4650,34 @@
    }
   ],
   "jujutsu-shenanigans": [
+   {
+    "id": "1586213231880577025",
+    "waktu": "2026-12-25T22:03:11.853Z",
+    "url": "https://discord.com/channels/866699859813859349/1223753648564080690/1586142293432340593",
+    "jenis": "update",
+    "judul": {
+     "id": "Node NPC di Skill Builder, Lighting Block, dan perubahan Roulette",
+     "en": "Skill Builder NPC nodes, Lighting Block and Roulette changes"
+    },
+    "isi": {
+     "id": "Skill Builder mendapat node NPC dan NPC Command, sedangkan Build Mode mendapat Lighting Block serta playstyle Receptionist untuk NPC Block. Di Roulette, EOJ kini memunculkan curses dalam wave.",
+     "en": "Skill Builder gets the NPC and NPC Command nodes, while Build Mode gets the Lighting Block and a Receptionist playstyle for the NPC Block. In Roulette, EOJ now summons curses in waves."
+    }
+   },
+   {
+    "id": "1586213110144966808",
+    "waktu": "2026-12-25T22:02:57.245Z",
+    "url": "https://discord.com/channels/866699859813859349/1223753648564080690/1586142232161951900",
+    "jenis": "update",
+    "judul": {
+     "id": "V1.88: move Nirvana Hired Hunter dan perubahan balance",
+     "en": "V1.88: Hired Hunter move Nirvana and balance changes"
+    },
+    "isi": {
+     "id": "Hired Hunter mendapat move Nirvana serta variant Colossal Strike dan Nimble Strike untuk Whiplash. Shop menambah 8 emote baru dan sejumlah skin, dengan item christmas dan winter terbatas waktu. Cooldown Special Sky Bender naik dari 8 ke 15 detik.",
+     "en": "Hired Hunter gets the Nirvana move plus Colossal Strike and Nimble Strike variants for Whiplash. The shop adds 8 new emotes and several skins, with christmas and winter items limited-time. Sky Bender's Special cooldown rises from 8 to 15 seconds."
+    }
+   },
    {
     "id": "1581430630389505887",
     "waktu": "2026-12-12T22:00:43.845Z",
@@ -4825,6 +5331,20 @@
   ],
   "mugen": [
    {
+    "id": "1586111394510655148",
+    "waktu": "2026-12-25T20:00:24.976Z",
+    "url": "https://www.roblox.com/events/7872045379773137532",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas: Mythic Ice Style dan Ice Boss kembali",
+     "en": "Christmas update: Mythic Ice Style and the return of the Ice Boss"
+    },
+    "isi": {
+     "id": "Ada juga cinematic Awakening baru, kosmetik musiman terbatas, tambahan konten End-of-Year Event Pass, peningkatan combat, serta perbaikan untuk console dan mobile.",
+     "en": "Also included are a new cinematic Awakening, limited seasonal cosmetics, more End-of-Year Event Pass content, combat improvements, and console and mobile fixes."
+    }
+   },
+   {
     "id": "1583958388985911101",
     "waktu": "2026-12-19T21:25:08.458Z",
     "url": "https://www.roblox.com/events/4755880442830389829",
@@ -4856,6 +5376,21 @@
    }
   ],
   "murder-duels": [
+   {
+    "id": "1586079862924798107",
+    "waktu": "2026-12-25T17:55:07.260Z",
+    "url": "https://www.roblox.com/events/6794370766291993196",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Gift Elf hadir di lobby membawa 6 hadiah Natal",
+     "en": "Gift Elf arrives in the lobby with 6 Christmas gifts"
+    },
+    "isi": {
+     "id": "Semua hadiah terbuka 27 Desember pukul 2 PM EST, dan yang terlewat bisa dibeli dengan Coins. Santa quests 2x dan reset tiap 12 jam, bukan 24 jam, hingga 31 Desember.",
+     "en": "All gifts open on December 27 at 2 PM EST, and missed ones can be bought with Coins. Santa quests are 2x and reset every 12 hours instead of 24 until December 31."
+    }
+   },
    {
     "id": "1584661880042027773",
     "waktu": "2026-12-21T20:00:33.796Z",
@@ -5218,6 +5753,21 @@
   ],
   "nfl-universe-football": [
    {
+    "id": "1586156590686868700",
+    "waktu": "2026-12-25T23:00:00.584Z",
+    "url": "https://www.roblox.com/events/7039186182657409658",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Christmas Event 2026 dengan advent calendar dan item tambahan",
+     "en": "Christmas Event 2026 with an advent calendar and more items"
+    },
+    "isi": {
+     "id": "Christmas Event kali ini membawa lebih banyak item, advent calendar, serta konten spesial eksklusif Christmas.",
+     "en": "This Christmas Event brings more items, an advent calendar and special Christmas-exclusive content."
+    }
+   },
+   {
     "id": "1583623831245895112",
     "waktu": "2026-12-18T23:15:43.677Z",
     "url": "https://www.roblox.com/events/4798028186944406287",
@@ -5547,6 +6097,43 @@
   ],
   "operation-z-day": [
    {
+    "id": "1586211580490809345",
+    "waktu": "2026-12-26T00:29:50.786Z",
+    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586179198832218225",
+    "jenis": "update",
+    "judul": {
+     "id": "THE DESCENT",
+     "en": "THE DESCENT"
+    },
+    "isi": {
+     "id": "Mode baru The Descent untuk 1 sampai 4 pemain level 10 ke atas, dengan lantai yang makin sulit sampai floor 50 untuk saat ini.",
+     "en": "The new THE DESCENT mode for 1 to 4 players at level 10 and up, with floors that get harder up to floor 50 for now."
+    },
+    "rincian": {
+     "id": [
+      "THE DESCENT: tiap floor punya zombie sendiri dan boss menjatuhkan crate",
+      "Checkpoint: ada tiap 5 floor, kamu punya 3 percobaan di satu floor sebelum kembali ke checkpoint terakhir, dan bisa mulai dari checkpoint mana pun yang sudah dicapai",
+      "Ult: terisi lewat timer di dalam mode ini, bukan dari kill",
+      "Mythic skin: OUTLAW untuk SLAMFIRE, GRIM REAPER untuk PARADOX, FALLEN ANGEL untuk AEGIS, MINOTAUR untuk BEHEMOTH, KITSUNE untuk RONIN, OVERLORD untuk DYNAMO",
+      "ASTRAL: 15 MYTHIC skin tampil lebih bagus saat kamu ASTRAL",
+      "Leaderboard: papan besar di lobby menampilkan 10 squad terdalam, title top 5 bercahaya dan bergerak, plus title dan nameplate baru untuk GAUNTLET wave 200 dan 250 dan DESCENT floor 25 dan 50",
+      "PARADOX: HEXLINK dan HEX DART sekarang membagi damage seluruh squad",
+      "Pemain baru: pembukaan baru dengan terbang naik helikopter"
+     ],
+     "en": [
+      "THE DESCENT: every floor has its own zombies and bosses drop crates",
+      "Checkpoints: one every 5 floors, you get 3 tries on a floor before going back to your last checkpoint, and you can start from any checkpoint you've reached",
+      "Ult: charges on a timer in the mode, not from kills",
+      "Mythic skins: OUTLAW for SLAMFIRE, GRIM REAPER for PARADOX, FALLEN ANGEL for AEGIS, MINOTAUR for BEHEMOTH, KITSUNE for RONIN, OVERLORD for DYNAMO",
+      "ASTRAL: 15 MYTHIC skins get an upgraded look when you go ASTRAL",
+      "Leaderboards: a giant board in the lobby shows the 10 deepest squads, top 5 titles glow and move, plus new titles and nameplates for GAUNTLET waves 200 and 250 and DESCENT floors 25 and 50",
+      "PARADOX: HEXLINK and HEX DART now spread your whole squad's damage",
+      "New players: a new opening where you fly in by helicopter"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1584855977298231400",
     "waktu": "2026-12-22T08:48:41.788Z",
     "url": "https://discord.com/channels/741281919135907991/741281919320195127/1585464884081197091",
@@ -5664,6 +6251,23 @@
     }
    }
   ],
+  "phonk-slap": [
+   {
+    "id": "1586096325454659233",
+    "waktu": "2026-12-25T19:00:32.233Z",
+    "url": "https://www.roblox.com/events/2412343676167652002",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Full Xmas Event dengan gift baru",
+     "en": "Full Xmas Event with new gifts"
+    },
+    "isi": {
+     "id": "Salju turun di Phonk Slap, dengan gift baru untuk dibuka dan kejutan yang belum diungkap. Event ini hanya ada sampai 5 Januari.",
+     "en": "Snow is falling on Phonk Slap, with new gifts to unwrap and surprises yet to be revealed. The event is only here until 5 January."
+    }
+   }
+  ],
   "pinkie-promise": [
    {
     "id": "1584661931066098415",
@@ -5681,6 +6285,63 @@
    }
   ],
   "pixel-zombie-arena": [
+   {
+    "id": "1586253584490823886",
+    "waktu": "2026-12-26T05:25:04.075Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586253493751119893",
+    "jenis": "update",
+    "judul": {
+     "id": "Update v7.9.4: Quick Fixes",
+     "en": "Update v7.9.4: Quick Fixes"
+    },
+    "isi": {
+     "id": "Teman di squad yang masih loading kini tetap aman sampai layarnya muncul, dan efek sisa Voidweaver tidak lagi menetap di layar. Server baru sudah memuat perbaikan ini; kalau belum terlihat, join ulang.",
+     "en": "A squad friend who is still loading stays safe until their screen is up, and leftover Voidweaver effects no longer stay on the screen. New servers have it now; rejoin if you don't see it yet."
+    },
+    "rincian": {
+     "id": [
+      "Squads: teman yang masih loading tetap aman sampai layarnya muncul",
+      "Voidweaver: efek sisa tidak lagi menetap di layar",
+      "Harga: harga di luar Shop kini menampilkan harga yang sebenarnya",
+      "Clan Boss: lift memberi tahu saat boss akan berganti"
+     ],
+     "en": [
+      "Squads: a friend who is still loading stays safe until their screen is up",
+      "Voidweaver: leftover effects no longer stay on the screen",
+      "Prices: prices outside the Shop now show your real price",
+      "Clan Boss: the lift tells you when the boss is about to change"
+     ]
+    }
+   },
+   {
+    "id": "1586173842806546498",
+    "waktu": "2026-12-26T00:08:24.272Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586173802801270969",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "Weekend Event: 2x Season XP",
+     "en": "Weekend Event: 2x Season XP"
+    },
+    "isi": {
+     "id": "Di akhir pekan terakhir Season 3, setiap run dan quest memberi 2x Season XP sampai 28 Desember 2026 pukul 08:00 UTC. Season 3 berakhir 1 Januari 2027 pukul 00:00 UTC.",
+     "en": "On the final weekend of Season 3, every run and quest gives 2x Season XP until 28 December 2026 08:00 UTC. Season 3 ends on 1 January 2027 at 00:00 UTC."
+    }
+   },
+   {
+    "id": "1586150652621627556",
+    "waktu": "2026-12-25T22:36:18.158Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586150624599220445",
+    "jenis": "update",
+    "judul": {
+     "id": "Update v7.9.3: Voidweaver Buff",
+     "en": "Update v7.9.3: Voidweaver Buff"
+    },
+    "isi": {
+     "id": "Q, E and R milik Voidweaver kini memberi 18% lebih banyak damage ke boss dan big zombie. Blast terakhir Void Realm memukul 45% lebih keras.",
+     "en": "Voidweaver's Q, E and R now deal 18% more damage to bosses and big zombies. The final blast of Void Realm hits 45% harder."
+    }
+   },
    {
     "id": "1586001658415026321",
     "waktu": "2026-12-25T12:44:07.164Z",
@@ -5922,6 +6583,23 @@
    }
   ],
   "practical-basketball": [
+   {
+    "id": "1586212466210119854",
+    "waktu": "2026-12-26T02:42:02.347Z",
+    "url": null,
+    "jenis": "event",
+    "kode": [
+     "PBXMAS2026"
+    ],
+    "judul": {
+     "id": "Present drops di semua server",
+     "en": "Present drops across all servers"
+    },
+    "isi": {
+     "id": "Present drop sedang berlangsung di semua server, dan pengumumannya menyebut waktu xx:12.",
+     "en": "Present drops are happening across all servers, and the announcement mentions the time xx:12."
+    }
+   },
    {
     "id": "1583620038459312665",
     "waktu": "2026-12-18T23:00:39.406Z",
@@ -7244,6 +7922,23 @@
     }
    }
   ],
+  "sols-rng": [
+   {
+    "id": "1586247272818578086",
+    "waktu": "2026-12-26T05:00:20.889Z",
+    "url": "https://www.roblox.com/events/3199380767316771378",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Konser ketiga Ado’s TAKEOVER - Part 3 di Sol's RNG",
+     "en": "Third Ado’s TAKEOVER - Part 3 concert in Sol's RNG"
+    },
+    "isi": {
+     "id": "Konser dijadwalkan pada 26 Desember 2026 pukul 2:00 PM JST. Jam mulainya tiga jam lebih awal daripada dua konser sebelumnya.",
+     "en": "The concert is set for 26 December 2026 at 2:00 PM JST. It starts three hours earlier than the previous two concerts."
+    }
+   }
+  ],
   "sonic-speed-simulator": [
    {
     "id": "1583635165988383476",
@@ -7410,6 +8105,21 @@
    }
   ],
   "steal-a-wild-horse": [
+   {
+    "id": "1586066188659123584",
+    "waktu": "2026-12-25T17:00:47.061Z",
+    "url": "https://www.roblox.com/events/7271559505578689155",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Event portal Giant Tree di hub",
+     "en": "Giant Tree portal event in the hub"
+    },
+    "isi": {
+     "id": "Sebuah portal baru terbuka di hub. Panjat pohon raksasanya dan rancang kuda buatanmu sendiri.",
+     "en": "A new portal opens in the hub. Climb the giant tree and design your own horse."
+    }
+   },
    {
     "id": "1585703710687116340",
     "waktu": "2026-12-24T17:00:25.578Z",
@@ -7668,38 +8378,100 @@
   ],
   "supes": [
    {
+    "id": "1586274583160422462",
+    "waktu": "2026-12-26T06:48:20.690Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586274451073540137",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan radio mobil dan gorilla arms",
+     "en": "Car radio fix and gorilla arms change"
+    },
+    "isi": {
+     "id": "Radio mobil sudah bisa dibuka di console, dan gorilla arms kini membantu lepas dari grab bombsight. Halloween mask yang dimiliki muncul lagi di gunshop.",
+     "en": "The car radio now opens on console, and gorilla arms now help you break out of bombsight's grab. Owned halloween masks no longer disappear from the gunshop."
+    },
+    "rincian": {
+     "id": [
+      "Gorilla arms: kini membantu lepas dari grab bombsight juga",
+      "Grab di atas air: orang lepas setelah 1.5s, seperti homelanmder",
+      "Radio mobil: tidak bisa dibuka di console (dpad right), sudah diperbaiki",
+      "Halloween mask: yang sudah dimiliki tidak lagi hilang dari gunshop"
+     ],
+     "en": [
+      "Gorilla arms: now help you break out of bombsight's grab too",
+      "Grab over water: the person breaks out after 1.5s, like homelanmder",
+      "Car radio: not opening on console (dpad right) was fixed",
+      "Halloween masks: owned ones no longer disappear from the gunshop"
+     ]
+    }
+   },
+   {
+    "id": "1586233582152720385",
+    "waktu": "2026-12-26T03:53:21.807Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586230415566446733",
+    "jenis": "update",
+    "judul": {
+     "id": "Spider diperkuat, shield dan sandevistan dilemahkan",
+     "en": "Spider buffed, shield and sandevistan nerfed"
+    },
+    "isi": {
+     "id": "Spider diperkuat banyak, sedangkan shield generator, supe jammer, dan sandevistan dilemahkan. Peluru kini tertahan bulletproof windows dari kedua sisi.",
+     "en": "Spider got a big buff, while the shield generator, supe jammer and sandevistan were nerfed. Bulletproof windows now stop bullets from both sides."
+    },
+    "rincian": {
+     "id": [
+      "Spider: lebih tanky, pukulan lebih keras dengan short dash, swinging jauh lebih murah, web shot lebih cepat dan besar, web bomb lebih besar dengan cooldown lebih singkat",
+      "Shield generator: lebih cepat rusak, penyembuhan lebih lambat, dan regen lebih lama",
+      "Supe jammer: lock on dan cooldown lebih lama, powers mati lebih singkat, tidak bisa mengunci orang yang ada di tanah",
+      "Sandevistan: jeda antar burst lebih lama, memperlambat supe lebih sedikit, lebih cepat overheat, dan memukul pemain menambah panas lebih banyak",
+      "Supe Slayer: tidak bisa dipakai di sandevistan, dan ada jeda 4 detik antara supe jamming seseorang dan memperlambat waktu. Mengambil Supe Slayer kedua kini menanyakan isi ulang nyawa atau tukar",
+      "Lainnya: dive bombsight memakai jauh lebih sedikit hp, animasi dan sfx super jump soldier man dibuat ulang, setting keep kit bandage ditambahkan, dan stash crate otomatis digeledah kecuali lockpick ada di tangan",
+      "Perbaikan: menembak menembus dinding, minigun keluar dari kepala, korblox rusak di classic avatars, pintu home vault macet, stomp di console, web dan afterimage di slow time, dan klakson ambiance"
+     ],
+     "en": [
+      "Spider: tankier, harder punches with a short dash, much cheaper swinging, faster and bigger web shots, a bigger web bomb with a shorter cooldown",
+      "Shield generator: breaks faster, heals slower and takes longer to regen",
+      "Supe jammer: longer lock on and cooldown, powers are off for less time, cannot lock onto people on the ground",
+      "Sandevistan: longer wait between bursts, slows supes less, overheats faster and hitting players heats it up more",
+      "Supe Slayer: cannot be used in sandevistan, and there is a 4 second wait between supe jamming someone and slowing time. Picking up a second one now asks whether to replenish lives or swap",
+      "Other: bombsight's dive costs far less hp, soldier man's super jump animations and sfx were reworked, a keep kit bandage setting was added, and stash crates are searched by default unless a lockpick is in your hand",
+      "Fixes: shooting through walls, minigun shots coming out of your head, korblox broken with classic avatars, stuck home vault doors, stomping on console, webs and afterimages in slow time, and car horn spam in ambiance"
+     ]
+    }
+   },
+   {
     "id": "1586049054255878155",
     "waktu": "2026-12-25T15:51:55.412Z",
-    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586048859266613359",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586059331072163871",
     "jenis": "update",
     "judul": {
      "id": "Storm diperkuat, cybernetics lemah di air",
      "en": "Storm buffed, cybernetics weak to water"
     },
     "isi": {
-     "id": "Storm mendapat m1 dash dan lebih kuat melawan cybernetics dan shield, sedangkan cybernetics sekarang lemah terhadap air. Banyak perbaikan bug dan pengaturan baru juga masuk.",
-     "en": "Storm gets an m1 dash and is stronger against cybernetics and shields, while cybernetics are now weak to swimming in water. Many bug fixes and new settings are included too."
+     "id": "Storm mendapat m1 dash dan lebih kuat melawan cybernetics dan shield. Damage dari air ke cybernetics dikurangi banyak, dan shield cybernetic di-unnerf.",
+     "en": "Storm gets an m1 dash and is stronger against cybernetics and shields. Water damage to cybernetics was nerfed hard, and the shield cybernetic was unnerfed."
     },
     "rincian": {
      "id": [
       "Storm: ditambah m1 dash, beam, spear, dan stormquake diperkuat, lebih kuat melawan cybernetics dan shield, dan damage ke v planes diperbaiki",
-      "Cybernetics: sekarang lemah terhadap berenang di air, dan durability sandevistan diperkuat",
+      "Air: cybernetics lemah terhadap berenang di air, tapi damage-nya di-nerf: harus di air lebih dari 30 detik dan damage total jauh lebih kecil",
+      "Cybernetics: durability sandevistan diperkuat, dan shield cybernetic di-unnerf",
       "Patriot dan gorilla arms: damage laser eyes ke helikopter naik, dan gorilla arms bisa melepaskan diri dari neck grab Patriot",
       "Gerakan: biaya stamina lompat biasa diturunkan",
       "Settings: toggle untuk mematikan sandevistan replay dan melewati starter kit saat spawn",
       "Senjata: senjata kosong otomatis reload saat dikeluarkan, dan menu kustomisasi gunsmith dipindah ke bawah agar tidak tertutup chat",
-      "Tampilan dan kontrol: Santa dan sleigh-nya terlihat menembus dinding di x-ray dan thermal, cooldown heavy attack dan flight terlihat, dan ada center aim dot di mobile dan console",
-      "Perbaikan: pergantian melee weapon saat combo tidak lagi mereset m1 chain, friendly fire crew sekarang butuh kedua pemain menyalakannya, outfit Supe Slayer dipakai bersama di semua slot karakter, dan banyak bug lain"
+      "Tampilan dan perbaikan: Santa dan sleigh-nya terlihat di x-ray dan thermal, ada center aim dot di mobile dan console, pergantian melee weapon saat combo tidak lagi mereset m1 chain, dan banyak bug lain"
      ],
      "en": [
-      "Storm: added m1 dash, buffed beam, spear and stormquake, stronger against cybernetics and shields, and fixed damage to v planes",
-      "Cybernetics: now weak to swimming in water, and sandevistan durability was buffed",
-      "Patriot and gorilla arms: laser eyes do more damage on helicopters, and gorilla arms can break out of Patriot's neck grab",
-      "Movement: stamina cost on normal jumps was lowered",
-      "Settings: toggles to disable sandevistan replays and skip starter kit on spawn",
-      "Guns: empty guns auto reload when pulled out, and the gunsmith customization menu was moved down so chat doesn't cover it",
-      "Display and controls: Santa and his sleigh show through walls in x-ray and thermal, heavy attack and flight cooldowns are visible, and mobile and console get a center aim dot",
-      "Fixes: switching melee weapons mid combo no longer resets the m1 chain, crew friendly fire now needs both players to have it on, the Supe Slayer outfit is shared across all character slots, and many other bugs"
+      "Storm: added an m1 dash, buffed beam, spear and stormquake, stronger against cybernetics and shields, and fixed damage to v planes",
+      "Water: cybernetics are weak to swimming in water, but it was nerfed: you must be in water for more than 30 seconds and take a lot less damage overall",
+      "Cybernetics: sandevistan durability buffed, and the shield cybernetic was unnerfed",
+      "Patriot and gorilla arms: laser eyes deal more damage to helicopters, and gorilla arms can break free from Patriot's neck grab",
+      "Movement: the stamina cost of a normal jump was lowered",
+      "Settings: toggles to turn off the sandevistan replay and skip the starter kit on spawn",
+      "Guns: empty guns auto reload when pulled out, and the gunsmith customization menu moved down so chat doesn't cover it",
+      "Visuals and fixes: Santa and his sleigh show through walls in x-ray and thermal, a center aim dot on mobile and console, switching melee weapons mid combo no longer resets the m1 chain, and many other bugs"
      ]
     }
    },
@@ -8031,7 +8803,65 @@
     }
    }
   ],
+  "throw-a-coin": [
+   {
+    "id": "1586096288746427429",
+    "waktu": "2026-12-25T19:00:23.481Z",
+    "url": "https://www.roblox.com/events/8300126685586653853",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Christmas Day Admin Abuse ronde 2",
+     "en": "Christmas Day Admin Abuse round 2"
+    },
+    "isi": {
+     "id": "Pada Christmas Day, admin mengambil alih semua server untuk ronde 2. Pemain bisa mendapat boost dan kejutan sambil melempar coin.",
+     "en": "On Christmas Day, the admins take over every server for round 2. Players can get boosts and surprises while throwing coins."
+    }
+   }
+  ],
   "throw-an-egg-into-space": [
+   {
+    "id": "1586020932349823893",
+    "waktu": "2026-12-25T14:00:57.116Z",
+    "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1586178994808819784",
+    "jenis": "update",
+    "kode": [
+     "YINYANG",
+     "110KLIKES"
+    ],
+    "judul": {
+     "id": "DRAGON UPDATE",
+     "en": "DRAGON UPDATE"
+    },
+    "isi": {
+     "id": "Ada 5 DRAGON WORLDS dengan 30 pet baru, YIN & YANG pets yang lebih langka dari dark matter, dan STARFALL setiap 30 menit.",
+     "en": "There are 5 DRAGON WORLDS with 30 new pets, YIN & YANG pets rarer than dark matter, and STARFALL every 30 minutes."
+    },
+    "rincian": {
+     "id": [
+      "5 DRAGON WORLDS: lempar ke ??? dan seekor dragon bisa menangkap egg-mu",
+      "Konten baru: 30 pet baru, 10 bars baru, 2 trails baru",
+      "FAT KING DRAGON: king pet baru yang bisa didapat di ???",
+      "YIN & YANG pets: lebih langka dari dark matter dan menghasilkan x50",
+      "STARFALL: setiap 30 menit, masuk lewat gate, tangkap bintang, dan menangkan present",
+      "Egg: bisa berubah sesaat sebelum menetas, yang paling langka punya scene sendiri",
+      "Map baru: 6 pemain per server",
+      "Lain-lain: trade sampai 20 pet sekaligus, 2 limited pet di shop (Eye of Winter dan Arctic Mech), menu lebih rapi"
+     ],
+     "en": [
+      "5 DRAGON WORLDS: throw into ??? and a dragon can grab your egg",
+      "New content: 30 new pets, 10 new bars, 2 new trails",
+      "FAT KING DRAGON: a new king pet to earn in ???",
+      "YIN & YANG pets: rarer than dark matter and they earn x50",
+      "STARFALL: every 30 minutes, go through the gate, catch stars and win presents",
+      "Eggs: can change right before they hatch, the rarest ones get their own scene",
+      "New map: 6 players a server",
+      "Other: trade up to 20 pets at once, 2 limited pets in the shop (Eye of Winter and Arctic Mech), cleaner menus"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586008111657918557",
     "waktu": "2026-12-25T13:09:38.317Z",
@@ -8274,6 +9104,20 @@
     "isi": {
      "id": "Event Holy Flower Fairy Selection Pool berlangsung dari 18 Desember 2026 00:00 sampai 24 Desember 2026 23:59 (waktu server). Scarlet Bloom, Nightshade, Peony, dan Poinsettia hadir di event ini. Event tidak berlaku di semua server.",
      "en": "The Holy Flower Fairy Selection Pool runs from December 18, 2026 00:00 to December 24, 2026 23:59 (server time). Scarlet Bloom, Nightshade, Peony, and Poinsettia are featured in this event. The event does not apply to all servers."
+    }
+   },
+   {
+    "id": "1584359099846369320",
+    "waktu": "2026-12-18T02:19:00.612Z",
+    "url": "https://discord.com/channels/961211379472293908/961502735050629120/1583307567868940339",
+    "jenis": "update",
+    "judul": {
+     "id": "Weekly Patch Note 22/12",
+     "en": "Weekly Patch Note 22/12"
+    },
+    "isi": {
+     "id": "Skill Lv. 5 Flower Fairy Peony yang salah tampil terkunci setelah mencapai 13 Stars sudah diperbaiki. Skill itu sebenarnya sudah terbuka dan berfungsi normal.",
+     "en": "The Flower Fairy Peony Lv. 5 skill that wrongly showed as locked after reaching 13 Stars has been fixed. The skill was actually unlocked and worked normally."
     }
    }
   ],
@@ -8668,6 +9512,23 @@
     }
    }
   ],
+  "twisted": [
+   {
+    "id": "1586149255775877764",
+    "waktu": "2026-12-25T22:30:51.805Z",
+    "url": "https://www.roblox.com/events/4469644387195945561",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "HIGH RISK Weekend di semua server",
+     "en": "HIGH RISK Weekend across all servers"
+    },
+    "isi": {
+     "id": "Selama HIGH RISK Weekend, HIGH RISK berlaku di semua server.",
+     "en": "During HIGH RISK Weekend, HIGH RISK is in effect on all servers."
+    }
+   }
+  ],
   "typical-colors-2": [
    {
     "id": "1582532737792276077",
@@ -8700,7 +9561,54 @@
     }
    }
   ],
+  "untitled-wheelie-game": [
+   {
+    "id": "1586156799592458164",
+    "waktu": "2026-12-25T23:00:50.391Z",
+    "url": "https://www.roblox.com/events/2712844003054846637",
+    "jenis": "update",
+    "judul": {
+     "id": "Mini Big Update: New Ebike, New Job, dan Cop AI dirombak",
+     "en": "Mini Big Update: New Ebike, New Job and revamped Cop AI"
+    },
+    "isi": {
+     "id": "Update ini akan hadir sekitar 30 menit setelah Christmas Event berakhir, membawa New Modes (2 player AI cop mode), New Ebike, New Job, Cop AI yang dirombak, dan banyak perbaikan.",
+     "en": "Due around 30 minutes after the Christmas Event ends, this update brings New Modes (2 player AI cop mode), a New Ebike, a New Job, revamped Cop AI and lots of fixes."
+    }
+   }
+  ],
   "volleyballlegends": [
+   {
+    "id": "1586061438575972374",
+    "waktu": "2026-12-25T16:19:46.990Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586055870372905163",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "AKARI + JINKO Returns",
+     "en": "AKARI + JINKO Returns"
+    },
+    "isi": {
+     "id": "AKARI dan JINKO kembali sampai 26 Desember 2026 pukul 16:30 UTC, dan Santa serta elf bisa muncul di akhir match Ranked dan Ice Fishing.",
+     "en": "AKARI and JINKO are back until 26 December 2026 16:30 UTC, and Santa and the elves can show up at the end of Ranked and Ice Fishing matches."
+    },
+    "rincian": {
+     "id": [
+      "AKARI dan JINKO: kembali selama 24 jam, sampai 26 Desember 2026 pukul 16:30 UTC",
+      "SANTA & THE ELVES IN RANKED: di akhir match Ranked atau Ice Fishing ada peluang kecil Santa atau elf datang membawa hadiah untuk SEMUA pemain di match itu",
+      "Hadiah Santa: 100 LUCKY STYLE SPINS dan sebuah keepsake",
+      "Hadiah elf: sampai 5 Lucky Style Spins",
+      "Quest XMAS PRESENT #1: main 60 menit (AFK termasuk) untuk mendapat 15 Lucky Style Spins, selain 5 Lucky Style Spins gratis"
+     ],
+     "en": [
+      "AKARI and JINKO: back for 24 hours only, until 26 December 2026 16:30 UTC",
+      "SANTA & THE ELVES IN RANKED: at the end of a Ranked or Ice Fishing match there is a small chance Santa or the elves show up with gifts for EVERY player in the match",
+      "Santa's gift: 100 LUCKY STYLE SPINS plus a keepsake",
+      "Elves' gift: up to 5 Lucky Style Spins",
+      "XMAS PRESENT #1 quest: play for 60 mins (AFK included) to get 15 Lucky Style Spins, on top of 5 free Lucky Style Spins"
+     ]
+    }
+   },
    {
     "id": "1586008271637184543",
     "waktu": "2026-12-25T13:05:14.702Z",
@@ -8768,34 +9676,54 @@
     }
    }
   ],
+  "vox-seas": [
+   {
+    "id": "1586126405283392226",
+    "waktu": "2026-12-25T21:00:03.823Z",
+    "url": "https://www.roblox.com/events/2205417348001825391",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update hadir dengan Christmas Island",
+     "en": "Christmas Update arrives with Christmas Island"
+    },
+    "isi": {
+     "id": "Selesaikan quest spesial di Christmas Event untuk mendapat reward eksklusif. Ada juga item bertema Natal dan area musim dingin Christmas Island.",
+     "en": "Complete special quests in the Christmas Event to earn exclusive rewards. There are also festive items and a winter-themed area, Christmas Island."
+    }
+   }
+  ],
   "voxel-wars": [
    {
     "id": "1586050917319437278",
     "waktu": "2026-12-25T16:00:06.090Z",
-    "url": "https://www.roblox.com/events/2224945397844017717",
+    "url": "https://discord.com/channels/1568452897853677630/1568453075440635954/1586086039146201250",
     "jenis": "update",
     "judul": {
      "id": "XMAS UPDATE",
      "en": "XMAS UPDATE"
     },
     "isi": {
-     "id": "Update ini membawa map baru Brinewell, carbine baru, jet dua kursi, Battle Pass, dan hadiah Holiday gratis.",
-     "en": "This update adds the new map Brinewell, new carbines, a two-seater jet, a Battle Pass, and a free holiday present."
+     "id": "Update ini membawa map Brinewell, kelas senjata Carbines, jet VF-18, Battle Pass, dan shotgun TB-12.",
+     "en": "This update adds the Brinewell map, the Carbines weapon class, the VF-18 jet, a Battle Pass, and the TB-12 shotgun."
     },
     "rincian": {
      "id": [
-      "Map baru: BRINEWELL",
-      "Senjata baru: carbine baru",
-      "Kendaraan baru: jet dua kursi",
-      "Battle Pass: BATTLE PASS ditambahkan",
-      "Hadiah: FREE HOLIDAY PRESENT gratis"
+      "Map baru: Brinewell, dengan sistem ombak laut yang baru",
+      "Carbines: kelas senjata baru dengan lima senjata, yaitu ZK-205, QL-192, BC-10, SW-553, dan MC-68",
+      "Senjata baru: shotgun TB-12",
+      "Jet: VF-18, attack jet dua kursi",
+      "Battle Pass: banyak hadiah free dan premium",
+      "Profil: background baru untuk profil pemain",
+      "Hadiah: semua pemain mendapat hadiah kecil, bisa diambil lewat patch notes"
      ],
      "en": [
-      "New map: BRINEWELL",
-      "New guns: new carbines",
-      "New vehicle: a two-seater jet",
-      "Battle Pass: a BATTLE PASS is added",
-      "Gift: a FREE HOLIDAY PRESENT"
+      "New map: Brinewell, with a new ocean wave system",
+      "Carbines: a new weapon class with five guns: ZK-205, QL-192, BC-10, SW-553 and MC-68",
+      "New gun: the TB-12 shotgun",
+      "Jet: VF-18, a two seater attack jet",
+      "Battle Pass: many free and premium rewards",
+      "Player profile: new backgrounds",
+      "Gift: every player gets a small gift, obtainable in the patch notes"
      ]
     },
     "besar": true
@@ -8910,7 +9838,39 @@
     }
    }
   ],
+  "win-a-world-championship": [
+   {
+    "id": "1585985272393894982",
+    "waktu": "2026-12-25T11:39:15.120Z",
+    "url": "https://www.roblox.com/events/2937155046068060793",
+    "jenis": "event",
+    "sampai": "2027-01-10",
+    "judul": {
+     "id": "Christmas Event menghadirkan Holiday Cards baru",
+     "en": "Christmas Event adds new Holiday Cards"
+    },
+    "isi": {
+     "id": "Pilih mystery box lewat petunjuk Position, Nation Flag, dan Year di atasnya. Dari yang tidak kamu pilih, Santa mengambil kartu terbaiknya.",
+     "en": "Pick a mystery box using the Position, Nation Flag and Year clues on top. From the ones you don't pick, Santa steals the best card."
+    }
+   }
+  ],
   "world-zero": [
+   {
+    "id": "1586141488742830066",
+    "waktu": "2026-12-25T22:00:00.000Z",
+    "url": "https://www.roblox.com/events/8779852495032418831",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Christmas Event Week 3: Challenge Mode Boss dan quest baru",
+     "en": "Christmas Event Week 3: Challenge Mode Boss and new quests"
+    },
+    "isi": {
+     "id": "Pemain bisa melawan boss dalam Challenge Mode dan mengerjakan quest baru di minggu ketiga event Natal ini.",
+     "en": "Players can take on a Challenge Mode boss fight and complete new quests in the third week of this Christmas event."
+    }
+   },
    {
     "id": "1583604773684144877",
     "waktu": "2026-12-18T22:00:00.000Z",
@@ -9143,6 +10103,23 @@
     }
    }
   ],
+  "zombie-air-force": [
+   {
+    "id": "1586096404698202691",
+    "waktu": "2026-12-25T19:00:51.126Z",
+    "url": "https://www.roblox.com/events/4916523592975516276",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Winter Event: Christmas Warbond dan misi Natal",
+     "en": "Winter Event: Christmas Warbond and Christmas mission"
+    },
+    "isi": {
+     "id": "Ada Christmas Warbond, Christmas mission bercerita yang mirip HOLLOW NIGHT, serta Infantry EXO suit yang meningkatkan mobilitas dan kemampuan saat berjalan kaki.",
+     "en": "Includes the Christmas Warbond, a narrative Christmas mission similar to HOLLOW NIGHT, and an Infantry EXO suit that enhances your mobility and abilities on foot."
+    }
+   }
+  ],
   "zombie-castle-defense": [
    {
     "id": "1585371483654760295",
@@ -9192,46 +10169,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1586050891776875123",
-   "waktu": "2026-12-25T16:00:00.000Z",
-   "game": "jungle-life",
-   "platform": "roblox",
-   "server": "Jungle Life (event Roblox)",
-   "url": "https://www.roblox.com/events/7055630523357594197",
-   "situs": true,
-   "event": true,
-   "cuplikan": "🦧 Orangutan New Animal Release! 🦧 The Orangutan comes to Jungle Life! 🌿 Climb the trees, swing on vines and leap from tree to tree 💪 Grab enemies and hurl them away with your Arm Fling 🦍 Gorilla: new Chest Beat attack 🐼 Giant Panda now 20,000 coins, owners get 15,000 back 🌈 12 skins to collec",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "KINGLOUIE",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
-   "id": "1586043342028985070",
-   "waktu": "2026-12-25T15:30:00.000Z",
-   "game": "anime-zero",
-   "platform": "roblox",
-   "server": "Anime Zero (event Roblox)",
-   "url": "https://www.roblox.com/events/8850601796807295585",
-   "situs": true,
-   "event": true,
-   "cuplikan": "Holiday Gifts Free gift every day Free gift every day until Jan 2, just join the Lobby. Claim 7 of the 10 and you get the Year's End 2026 Title. Dec 27 is the last day you can start and still get it. The Lobby is full of snow (PC and console for now). Say hi to Daidai and Yuzu, and don't stand on th",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "HAPPYHOLIDAYS",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -9245,21 +10183,17 @@
   "1583550718890082469": "8fff53d103e2",
   "1583550745142104096": "e2b73fbaee89",
   "1583567162088493127": "5341a5a32d3c",
-  "1582876839666524223": "d9ee9b3d5843",
   "1583400287345967148": "7e86fe904d89",
   "1583400287345967147": "d36f4a6fe14b",
   "1583420129239244835": "a108a156f0b3",
   "1583412687076073513": "31e37d7a5b94",
   "1583448072577486909": "63fec90f37fa",
   "1583461949327278215": "c0ddece71404",
-  "1583000179236282390": "c0d4d7797657",
-  "1583000178233970773": "550d351f60c2",
   "1583036090766598155": "b83cb431b790",
   "1583460541647691779": "5167cea7a6de",
   "1583313073329147970": "f05f90d5e0ac",
   "1583336333571792997": "6a41e5f75912",
   "1583346290031599717": "31d049b37a88",
-  "1582978646782644400": "1d259201f236",
   "1583111510119419987": "3f141bfe96a9",
   "1583108478946255009": "eaeccd583a6a",
   "1583110601381646459": "434efa3285c4",
@@ -9328,7 +10262,6 @@
   "1583799720500003009": "518e49df32ca",
   "1583574639694171951": "d707e5d97cda",
   "1583182159807457494": "942ac98a1fb2",
-  "1582797111710187892": "de5794d34cea",
   "1583620060495662826": "a56dbcc21947",
   "1583619969559537362": "b8f6c70cb538",
   "1583619878173591178": "38deafc26b11",
@@ -9352,14 +10285,12 @@
   "1583607309220458627": "8b73e659922c",
   "1583847899563823249": "1f264a751b0c",
   "1583846482644553325": "6a8f9f8732e4",
-  "1582804691107911798": "e46ed7d958aa",
   "1583514208904562194": "98eddcef311e",
   "1583559714183667174": "28c5777e8ed2",
   "1583574577807447827": "34dfe3979c52",
   "1583521924179750888": "f8a8041c6103",
   "1583272768526275405": "5419598da7ec",
   "1583604773684144877": "0c6f63ea1316",
-  "1582910442626968590": "c5520a1e66c3",
   "1583521891187498534": "b7e398a7cbb3",
   "1583272637563019483": "31179ce9aa98",
   "1583499196471096919": "7bdb3b4991e4",
@@ -9380,7 +10311,6 @@
   "1583876709001213065": "4d7827002ab5",
   "1583876564582476816": "55cb6f44202a",
   "1583876713262985075": "b8271bb16bb1",
-  "1582887580684071271": "0d5bf34e7a33",
   "1583483977728209837": "5aacaf95e2ff",
   "1583846599896299405": "7af2e48bf2ef",
   "1583876583104589466": "f8979a34d433",
@@ -9418,7 +10348,6 @@
   "1583906882412847102": "5cfdf76e1660",
   "1583905365782237764": "cd03e714d92a",
   "1583604965237306562": "4d50a18d91f9",
-  "1582872455482379235": "11b8c390864c",
   "1583906769871158613": "b36b339a2c34",
   "1583574764428094903": "c0ca5e69e770",
   "1583860423865028171": "1a28d12174aa",
@@ -9434,7 +10363,6 @@
   "1583529355241250742": "dd86a5f086ac",
   "1583906887802982771": "ef3d9584882a",
   "1583918154718390449": "7e7cb4e33d99",
-  "1582880194409873362": "fb3345529672",
   "1583921996406904071": "cadee3ede1b3",
   "1583529400380312268": "d6eee5642f80",
   "1583899313174741622": "fec38427d76d",
@@ -9489,11 +10417,9 @@
   "1583952171690163335": "583608f770e6",
   "1583823914533562250": "12c818936374",
   "1583891664077264145": "765e584b46eb",
-  "1582804500480315470": "40fbd191d478",
   "1583650316812100626": "2617cebb5284",
   "1583906853216548486": "9f5fbf82bdd4",
   "1583882998897244833": "02a1714f694f",
-  "1582912922605769707": "64b42b2e7729",
   "1583242385817985388": "9fb737f0cac2",
   "1583616321453999685": "4ff12e4c11a7",
   "1583959808258775577": "36fe83cdfbee",
@@ -9521,7 +10447,6 @@
   "1583514401544784802": "6eb0501ba172",
   "1583861465088991031": "99183f9bc33f",
   "1583514176717015001": "60ebc10b5cac",
-  "1582823567497585916": "950ebe54e268",
   "1583906912658172730": "e7f8b7cddc89",
   "1583982261043472828": "2c14af534099",
   "1583967343556758441": "645c3d726c3e",
@@ -9543,7 +10468,6 @@
   "1583989968928932975": "40a39454f7ff",
   "1583877846421007257": "46c59ac4a357",
   "1583650140504352570": "4afa1c7d828f",
-  "1582902847060709906": "003fe7786fae",
   "1583455143742913410": "92e3663e11ac",
   "1583680492602128641": "3fa12e828932",
   "1583514272628040219": "5f3153369dfd",
@@ -9561,10 +10485,8 @@
   "1583574636196240681": "049a0adc9cd5",
   "1583574632975265280": "8818c2cf4d42",
   "1583876747852526783": "6ec35bb42247",
-  "1582849864835747035": "f4deefe7fb50",
   "1583997445065574632": "244ed767f4a2",
   "1583958388985911101": "69d55a4fb3f5",
-  "1582819599974938641": "ea5cafb1e9b5",
   "1583891678862653492": "2c7c1ba189c8",
   "1584026267811053589": "83a23ce93733",
   "1583574700750072848": "c8126f82de74",
@@ -10095,7 +11017,6 @@
   "1583876787745175525": "beb5ac347d9f",
   "1583514365553241663": "d497e2dd3fa0",
   "1583271476692552704": "77fba0d3c06d",
-  "1582909056938303988": "53ff6d8c83ee",
   "1585416803445058900": "f5d166a4b0e1",
   "1585416898555031025": "5b066b6cb1a5",
   "1585416758465710625": "4c673b0712b7",
@@ -10529,7 +11450,7 @@
   "1586020757841211617": "d124c530114a",
   "1586020834814923610": "ca61e6cf2b42",
   "1586020926003528870": "6f62fb145d37",
-  "1586020932349823893": "e6906ac8832a",
+  "1586020932349823893": "fcd70ccbaab4",
   "1586020909092443728": "d26c2aafa64b",
   "1586019471787823148": "17a6bdb59d71",
   "1586021356405792849": "38a7461c770b",
@@ -10559,7 +11480,157 @@
   "1586050917319437278": "d4a35f4ebee0",
   "1586049054255878155": "6a6209833af3",
   "1586051598801698877": "552a6e89d7c2",
-  "1586051647283659043": "0ca87e45abbf"
+  "1586051647283659043": "0ca87e45abbf",
+  "1586061251325333708": "1606b463d00a",
+  "1586061282551930911": "f647f26482f8",
+  "1586060970810155062": "dedd99d25507",
+  "1586061007636275352": "42dd84da55c3",
+  "1586061051621806132": "7726cf6984cd",
+  "1586061179447681188": "ff9c9e77864e",
+  "1586062720975773807": "5f032b60092d",
+  "1586061438575972374": "3284f7237e51",
+  "1586061335735828521": "f958bfbda979",
+  "1586061370305282119": "0075f5022dc1",
+  "1586062788910907475": "7b25e5ac7dc0",
+  "1586061748073660459": "333e3b09da2f",
+  "1586061806391132285": "b2925b70b79a",
+  "1586058466429900861": "6bb479e9359b",
+  "1586058682381119159": "94afb324fb47",
+  "1586058679025802339": "b7e398a7cbb3",
+  "1586058679680140914": "b4eabf0aad5c",
+  "1586066065568585701": "687cbc07859e",
+  "1586066032660671258": "5b3046816bad",
+  "1586066070300064520": "21e346c18424",
+  "1586066187471726270": "68903de12cae",
+  "1586066210855505439": "0339a64a2df7",
+  "1586066188659123584": "6ec805f55410",
+  "1586066116353367191": "45d2f5f2a43d",
+  "1586065991270711249": "ef1e4499736b",
+  "1586066033733759261": "778b12c545dd",
+  "1586066231747038087": "2ee7063201e9",
+  "1586067256004321483": "37cbddfc6beb",
+  "1586074771177865429": "1c8d0c1370ff",
+  "1586075908673114183": "6ff2696a17b2",
+  "1586081705909813290": "703f55a6b298",
+  "1586081770309160961": "886555d6656d",
+  "1586081159278904472": "1ab8eddcf695",
+  "1586081090765389655": "661eb34f01eb",
+  "1586081195623308373": "f2eee4f91efc",
+  "1586081177982009696": "db6d75443ea6",
+  "1586079862924798107": "744f50559eb5",
+  "1586081118367525517": "f5248bcc4061",
+  "1586081323654050877": "c9c4adf3dc29",
+  "1586086161536000082": "af84766db05d",
+  "1586090023676154071": "1727c692649e",
+  "1586091910597054619": "38201609b1a6",
+  "1586096273999157829": "778aa1a2a79c",
+  "1586096323508780471": "59d3b2a4bb08",
+  "1586096374809340877": "fb7a6bba41fa",
+  "1586096251878448628": "3021b5b3229a",
+  "1586096403968284588": "e46c3fc4fabc",
+  "1586096288746427429": "60e02dfba753",
+  "1586096325454659233": "f1f363593331",
+  "1586096404698202691": "22c04fbcdb34",
+  "1586098097451303043": "a5973ad3d2b4",
+  "1586096799884771444": "c5a2bd3b8afb",
+  "1586096971624485026": "00c5db23e1cc",
+  "1586096681915514894": "77d1fe063cd7",
+  "1584359099846369320": "19b1e2b056b8",
+  "1586100864186060831": "e9b297e19111",
+  "1586100834754891969": "d60fe2a8adb2",
+  "1586101054049620069": "26bcd22a4b70",
+  "1586104886812999781": "9c56e3019d6b",
+  "1586105407783567434": "d04f865328a8",
+  "1586105001351057419": "1241236f7e4a",
+  "1586105710327103630": "55b712185a57",
+  "1586111342639758782": "0c7350ce33f2",
+  "1586111526895751181": "d2a8453dc3b6",
+  "1586111313527390035": "abc59140f310",
+  "1586111527152178501": "35e32550129e",
+  "1586111521003140787": "f2ad4b90f6e1",
+  "1586111394510655148": "12696c536964",
+  "1585985272393894982": "51a1a2ec95c9",
+  "1586126552553813576": "09441917b691",
+  "1586126490557955643": "3762aa6ecabd",
+  "1586127717315996222": "51bd46e7ff90",
+  "1586126483884468962": "f038585b26cd",
+  "1586066188688876414": "77e87f797dbe",
+  "1586126405283392226": "1f61e5b522e6",
+  "1586126498543670884": "582b7b7abee8",
+  "1586126582736238664": "12e5920286c3",
+  "1586141560113247176": "e44ac734a91f",
+  "1586141488742830066": "0c9d59b0c7a6",
+  "1586035897596774154": "875596de5fe8",
+  "1586150652621627556": "b77925ddedae",
+  "1586156829921090718": "58e1013c1dc6",
+  "1586156588237118484": "c6b5d04de1e7",
+  "1586156590686868700": "147b9a4fc991",
+  "1586156799592458164": "a4532d78dd53",
+  "1586156698183126580": "a13dda7737a5",
+  "1586163463892508717": "3d7926ba946c",
+  "1586163444980260924": "2ee06ed10f4b",
+  "1586163542992752709": "3951a15f19b3",
+  "1586173842806546498": "faadc1ad8a30",
+  "1586171759462599205": "a014456f6449",
+  "1586160421974203531": "87b12599077c",
+  "1586171801900753644": "9235493653b0",
+  "1586169355924720059": "17d2a0f7597c",
+  "1586179010361167962": "a727a67b557e",
+  "1586186799544713405": "a449dd35392d",
+  "1586066133298123610": "ca61e6cf2b42",
+  "1586066217763364667": "3932aeaaff62",
+  "1586191318776811595": "4f95fa1140ea",
+  "1586201886720951966": "6e54652ff46b",
+  "1586202033520892044": "2b42ab748b7a",
+  "1586205165084483618": "3d01bfd6a05a",
+  "1586210911947853845": "c7434b1024aa",
+  "1586210968512364637": "1c4e30f82a47",
+  "1586211199362797640": "42b33f852590",
+  "1586211492028747839": "93e920399957",
+  "1586210641327431791": "7bc793c08868",
+  "1586210778460201033": "4f8d05ade570",
+  "1586212160487301182": "475887cc9824",
+  "1586211580490809345": "7730d459c78c",
+  "1586211252873469992": "c5b953bb82fc",
+  "1586211287564681382": "28e58f8819a1",
+  "1586211519350186040": "3542108bd1d8",
+  "1586211628582699009": "c5bc1fe1a146",
+  "1586212654794547282": "1f2c56fef2fd",
+  "1586212694342508595": "b665760fd5b2",
+  "1586212576314921013": "078b77346f41",
+  "1586212603334762617": "fcc45ba32c69",
+  "1586212787246342326": "00c0e45d0c9a",
+  "1586212466210119854": "16fec4816628",
+  "1586213110144966808": "d413b192b6b1",
+  "1586213231880577025": "15d121caead7",
+  "1586212843760648457": "221fab0d0cff",
+  "1586212919610441750": "5f4da0ab958a",
+  "1586212952049193031": "08b642945f72",
+  "1586212983300816956": "29b5741fbfb2",
+  "1586213737193545819": "6a5d923ca487",
+  "1586219234055163946": "745a1f2bb6dc",
+  "1586217591955918859": "db056991a3b5",
+  "1586218524584583323": "af9a9b33e86c",
+  "1586213612903604235": "f01a991631d7",
+  "1586217018750297661": "4c318f55c873",
+  "1586214114777108623": "af9a9b33e86c",
+  "1586220956412543210": "8f2b516f7c30",
+  "1586226406831034429": "41b51c3f0321",
+  "1586231411654795408": "1e85c09cb6ad",
+  "1586176873300589712": "778a8fa64171",
+  "1586232318598352490": "8b6d4036b4c0",
+  "1586233582152720385": "cf0cf7c2eeb3",
+  "1586242058958540933": "05766b3b23e4",
+  "1586243947041398857": "d4b84d7c3b74",
+  "1586247272818578086": "30ad466c28ac",
+  "1586247269890531432": "1a68c0dd285e",
+  "1586249413544902686": "0b7e6c2b4b4e",
+  "1586250521612918800": "2ea1fee1b308",
+  "1586253584490823886": "5a4eb338edba",
+  "1586149255775877764": "2e5e46d0a08b",
+  "1586267443259773011": "fe3cbedaa6e4",
+  "1586274583160422462": "36f4b91b6de6",
+  "1586271344394732867": "7c4a86b5eb5d"
  },
  "ditahan": []
 }

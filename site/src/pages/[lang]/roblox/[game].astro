@@ -66,6 +66,7 @@ const lain = g.hilangSejak ? [] : g.lain;
 const kodeTerakhir = g.hilangSejak ? [...g.resmi, ...g.lain].filter((c) => c.code) : []; // masih tercatat aktif saat gamenya tutup
 const semuaKode = [...resmi, ...lain].filter((c) => c.code);
 const catatan = catatanGame(g.id); // game tutup pun tetap memakai catatannya, sebagai arsip
+const iklan = !!catatan && g.indexable; // lib/ads.mjs
 const updateResmi = g.hilangSejak ? [] : await loadUpdateGame(g.id, catatan);
 const jadwalEvent = g.hilangSejak ? [] : await loadJadwal(g.id);
 const kodeLike = g.hilangSejak ? null : await loadKodeLike(g.id, semuaKode);
@@ -275,7 +276,7 @@ const archRows = [
 ];
 ---
 
-<Base lang={lang} title={meta.title} description={meta.desc} paths={robloxGamePaths(slug)} jsonLd={jsonLd} noindex={!g.indexable} ogImage={existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png"}>
+<Base lang={lang} title={meta.title} description={meta.desc} paths={robloxGamePaths(slug)} jsonLd={jsonLd} noindex={!g.indexable} iklan={iklan} ogImage={existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png"}>
   <Header lang={lang} active={null} paths={robloxGamePaths(slug)} />
   <Breadcrumb
     items={[
@@ -389,7 +390,7 @@ const archRows = [
           <LaporKode lang={lang} g={`roblox/${slug}`} rbx />
         </section>}
 
-        <AdSlot kind="inline" lang={lang} />
+        <AdSlot kind="inline" lang={lang} iklan={iklan} />
 
         <JadwalEvent lang={lang} daftar={jadwalEvent} />
 
@@ -451,7 +452,7 @@ const archRows = [
           </span>
         </section>
         {!g.hilangSejak && <CodeInsights lang={lang} name={g.name} active={kodeStatistik} archive={arsipStatistik} accent="var(--acc2)" side />}
-        <AdSlot kind="side" lang={lang} />
+        <AdSlot kind="side" lang={lang} iklan={iklan} />
         <RelatedGames lang={lang} title={id ? "Game Roblox serupa" : "Similar Roblox games"} items={related} accent="var(--acc2)" side />
       </aside>
     </div>

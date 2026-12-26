@@ -1,366 +1,298 @@
 {
  "v": 1,
  "game": {
-  "mobile:isekai": {
-   "nama": "Isekai: Slow Life",
-   "slug": "isekai-slow-life",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-25T16:08:21.440Z",
+  "roblox:warzone": {
+   "nama": "Infection Gunfight",
+   "slug": "warzone",
+   "pemain": 16189,
+   "jenis": "semua",
+   "sejak": "2026-12-26T07:06:48.621Z",
    "kode": [
     {
-     "code": "MERRYVILLAGE2026",
-     "reward": "Fairy Bottle x40, Focus Candy x100, Flower Necklace x10",
-     "endsAt": "2027-01-31T23:59:00.000Z",
-     "baru": true,
-     "s": "5753f8cb4a",
-     "bukti": {
-      "sumber": [
-       "gameguide",
-       "memuplay"
-      ],
-      "hadiahSumber": "Fairy Bottle x40, Focus Candy x100, Flower Necklace x10",
-      "resmi": []
-     }
-    },
-    {
-     "code": "isekaitreat",
-     "reward": "Diamonds x300, Fairy Bottle x5",
-     "endsAt": "2027-01-31T23:59:00.000Z",
-     "s": "fd2454aec1",
-     "bukti": {
-      "sumber": [
-       "gameguide",
-       "memuplay"
-      ],
-      "hadiahSumber": "Diamonds x300, Fairy Bottle x5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "saitama",
-     "reward": "Crystals x300, Focus Candy x50",
-     "endsAt": "2026-12-31T23:59:00.000Z",
-     "s": "a359d718c6",
-     "bukti": {
-      "sumber": [
-       "gameguide",
-       "memuplay"
-      ],
-      "hadiahSumber": "Crystals x300, Focus Candy x50",
-      "resmi": []
-     }
-    },
-    {
-     "code": "djdbzd",
-     "reward": "Crystals x200, Focus Candy x5",
-     "endsAt": "2027-01-01T23:59:00.000Z",
-     "s": "4656ee6d7d",
-     "bukti": {
-      "sumber": [
-       "gameguide",
-       "memuplay"
-      ],
-      "hadiahSumber": "Crystals x200, Focus Candy x5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "garou",
-     "reward": "Crystals x300, Flower Necklaces x10",
-     "endsAt": "2026-12-31T23:59:00.000Z",
-     "s": "4e8acb22ac",
-     "bukti": {
-      "sumber": [
-       "gameguide",
-       "memuplay"
-      ],
-      "hadiahSumber": "Crystals x300, Flower Necklaces x10",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ISEKAIHARVEST",
-     "reward": "Crystals x1500, Fairy Bottles x10",
-     "endsAt": "2026-12-30T23:59:00.000Z",
-     "s": "55ded50be4",
-     "bukti": {
-      "sumber": [
-       "gameguide",
-       "memuplay"
-      ],
-      "hadiahSumber": "Crystals x1500, Fairy Bottles x10",
-      "resmi": []
-     }
-    },
-    {
-     "code": "terribletornado",
-     "reward": "Crystals x300, Fairy Bottles x5",
-     "endsAt": "2026-12-31T23:59:00.000Z",
-     "s": "8147a0ad2c",
-     "bukti": {
-      "sumber": [
-       "gameguide",
-       "memuplay"
-      ],
-      "hadiahSumber": "Crystals x300, Fairy Bottles x5",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYVILLAGE2026",
-     "game": "isekai",
-     "gameName": "Isekai: Slow Life",
-     "reward": "Fairy Bottle x40, Focus Candy x100, Flower Necklace x10",
-     "endsAt": "2027-01-31T23:59:00.000Z"
-    }
-   ]
-  },
-  "roblox:eat-1-million-cookies": {
-   "nama": "Eat 1 Million Cookies",
-   "slug": "eat-1-million-cookies",
-   "pemain": 9887,
-   "jenis": "baru",
-   "sejak": "2026-12-25T16:08:21.440Z",
-   "kode": [
-    {
-     "code": "SANTA",
-     "reward": "GIFT",
-     "baru": true,
-     "resmi": true,
-     "s": "990a3bd5be",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🍪 Welcome to Eat 1 Million Cookies! \n\n🎁 Use code \"SANTA\" in the Shop for a GIFT!\n\n~ UPDATE 4 ~\n🎄 Christmas Events END January 2nd\n⭐ ADMIN HOURS: THREE 3x Admin Hours throughout Christmas Day!\n🎅 Santa is MISSING! Talk to the elves in spawn to find him!\n🌌 NEW Void Class, the best class yet!\n❓ CHAPTER 2 JANUARY 2n…"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "SANTA",
-     "reward": "GIFT",
-     "firstSeenAt": "2026-12-25T16:02:02.933Z",
-     "resmi": true,
-     "date": "2026-12-25T16:02:02.933Z"
-    }
-   ]
-  },
-  "roblox:blind-but-dangerous": {
-   "nama": "Blind But Dangerous",
-   "slug": "blind-but-dangerous",
-   "pemain": 2791,
-   "jenis": "baru",
-   "sejak": "2026-12-25T15:34:41.718Z",
-   "kode": [
-    {
-     "code": "XMASUPDATE",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "589f6d896a",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "nexus #codes",
-        "waktu": "2026-12-25T15:04:45.489Z",
-        "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1586036989709262949",
-        "teks": "XMASUPDATE"
-       }
-      ]
-     }
-    },
-    {
-     "code": "10MVISITS",
-     "reward": null,
-     "resmi": true,
-     "s": "9a649c7c47",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "nexus #codes (dimasukkan manual)",
-        "waktu": "2026-12-17T18:12:00Z",
-        "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1583185022846894262",
-        "teks": "10MVISITS"
-       }
-      ]
-     }
-    },
-    {
-     "code": "UPDATEYIPEE",
-     "reward": "1,000 Tix",
-     "resmi": true,
-     "s": "7f90e87bef",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "nexus #updates (dimasukkan manual)",
-        "waktu": "2026-12-11T18:06:00Z",
-        "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1581009362141446155",
-        "teks": "## CODES\nnew code : UPDATEYIPEE (1,000 tix)"
-       }
-      ]
-     }
-    },
-    {
-     "code": "LONGTIMENOSEE",
-     "reward": "1,000 Tix",
-     "resmi": true,
-     "s": "7597b50661",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "nexus #updates (dimasukkan manual)",
-        "waktu": "2026-12-05T19:41:00Z",
-        "url": "https://discord.com/channels/1562633089761415239/1562857877297954987/1578858769226661979",
-        "teks": "## CODES\nnew code : LONGTIMENOSEE (1,000 tix)\nREWORKTIME, AISLOPLOVER and MAGIKALGIRL expired"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMASUPDATE",
-     "reward": "",
-     "sejak": "2026-12-25T15:04:45.489Z",
-     "resmi": true,
-     "date": "2026-12-25T15:04:45.489Z"
-    }
-   ]
-  },
-  "roblox:mount-rng": {
-   "nama": "Mount RNG",
-   "slug": "mount-rng",
-   "pemain": 1561,
-   "jenis": "baru",
-   "sejak": "2026-12-25T16:08:21.440Z",
-   "kode": [
-    {
-     "code": "LEOPARD26",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "d6190cc5df",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🐲 MOUNT RNG 🐲\nRoll for 600+ unique mounts, explore wild islands, and battle fierce beasts!\n\n🐆 SECRET CODE: LEOPARD26 \n\n🎄 UPDATE 60 IS LIVE! 🎄\nNew content drops EVERY 2 WEEKS, so there's always something fresh to roll for!\n\n🎲 HOW TO PLAY 🎲\n- Roll for mounts, from common steeds to ultra-rare legends\n- Move across islands and discover new areas\n- Fight enemies and prove yo…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ICECOLD2026",
-     "reward": null,
-     "s": "bba928f90d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHRISTMAS2026",
-     "reward": null,
-     "s": "e882b134ec",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "RICCY",
-     "reward": "Rice Shower Anime",
-     "s": "1cac4eb63f",
+     "code": "SPOOKY2025",
+     "reward": "50k Gems And 5 Luxury Spin Keys",
+     "s": "8a456e4ecb",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "Rice Shower Anime",
+      "hadiahSumber": "50k Gems And 5 Luxury Spin Keys",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ND1001REW",
+     "reward": "50k Gems And 10 Luxury Spin Keys",
+     "s": "5ab5408843",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50k Gems And 10 Luxury Spin Keys",
+      "resmi": []
+     }
+    },
+    {
+     "code": "summer",
+     "reward": "10,000 Credits",
+     "s": "b2b8693542",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10,000 Credits",
+      "resmi": []
+     }
+    },
+    {
+     "code": "5000gems",
+     "reward": "5k Gems",
+     "s": "4e8793f45c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5k Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "2025",
+     "reward": "5k Gems",
+     "s": "601d44111f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5k Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "PVEMODE",
+     "reward": "PVE Starter Pack",
+     "s": "a2b3ea1c77",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "PVE Starter Pack",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SEASON2",
+     "reward": "[Awakened] M82A1 – Judgement For 1 Day",
+     "s": "f77eba8e2d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "[Awakened] M82A1 – Judgement For 1 Day",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FREELUXURY",
+     "reward": "30k Gems",
+     "s": "076857ad3b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "30k Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TRYTHIS",
+     "reward": "Random S-Rank Weapon (3 days)",
+     "s": "38772a305b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Random S-Rank Weapon (3 days)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BANANA",
+     "reward": "Banana SMG",
+     "s": "c4adfccf86",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Banana SMG",
+      "resmi": []
+     }
+    }
+   ]
+  },
+  "roblox:license-plate-generator": {
+   "nama": "License Plate Generator",
+   "slug": "license-plate-generator",
+   "pemain": 2224,
+   "jenis": "baru",
+   "sejak": "2026-12-26T07:06:48.621Z",
+   "kode": [
+    {
+     "code": "MANDARIN",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "7b9ac8b52e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…down the rarest ones!\n\n💎 6 rarities — all the way up to the legendary “A777AA 77”\n⭐ 34 special series like AMP — rarer and pricier in their own regions\n🚀 Level up luck and speed, turn on auto-roll and auto-sell\n🏆 And climb to the top of the leaderboard 🏆\n\nMANDARIN — New Year's event code!\n\n🎁 100 rolls — and your next plate is epic!\n👥 Join the group for a bonus: 10% faster rolls!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "winter",
+     "reward": "Money Potion IV",
+     "s": "17bb6ce1f2",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MANDARIN",
+     "reward": "",
+     "denSejak": "2026-12-25T19:29:18.530Z",
+     "firstSeenAt": "2026-12-26T04:02:00.796Z",
+     "resmi": true,
+     "date": "2026-12-25T19:29:18.530Z"
+    }
+   ]
+  },
+  "roblox:twisted": {
+   "nama": "Twisted",
+   "slug": "twisted",
+   "pemain": 1352,
+   "jenis": "baru",
+   "sejak": "2026-12-26T07:06:48.621Z",
+   "kode": [
+    {
+     "code": "XMAS26",
+     "reward": "$15K",
+     "baru": true,
+     "resmi": true,
+     "s": "2060ec63c5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Twisted (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-25T22:30:51Z",
+        "url": "https://www.roblox.com/events/4469644387195945561",
+        "teks": "Use promo code \"XMAS26\" for $15K!"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "XMAS26",
+     "reward": "$15K",
+     "sejak": "2026-12-25T22:30:51.000Z",
+     "resmi": true,
+     "date": "2026-12-25T22:30:51.000Z"
+    }
+   ]
+  },
+  "roblox:mukbang-students": {
+   "nama": "Mukbang Students",
+   "slug": "mukbang-students",
+   "pemain": 1284,
+   "jenis": "baru",
+   "sejak": "2026-12-26T07:06:48.621Z",
+   "kode": [
+    {
+     "code": "XMAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "1b2657145e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🍔 NEW: SNACK BOOK\nCollect every snack. Golden, giant and rainbow ones hide in the drawers.\n🍎 Teacher Ticket: finish 3 classes and get a turn as teacher the next day\n🎁 Code: XMAS\n\n🍟 SNEAK SNACKS. DON'T GET CAUGHT. 🍟\n\nOne player is the TEACHER. Everyone else hides in a class full of NPC students... and the teacher has no idea which ones are real.\n\n📚 STUDENTS\nSnack, text and pass notes the second the teacher turns to write on the boa…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SNITCH",
+     "reward": null,
+     "resmi": true,
+     "s": "f06b7d9743",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Mukbang Students (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-14T09:12:10Z",
+        "url": "https://www.roblox.com/events/5331129620091765297",
+        "teks": "Code: SNITCH"
+       }
+      ]
+     }
+    },
+    {
+     "code": "release",
+     "reward": "50 Gems and 250 Gold",
+     "s": "53462c7cab",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Gems and 250 Gold",
+      "resmi": []
+     }
+    },
+    {
+     "code": "mukbang",
+     "reward": "25 Gems",
+     "s": "2550b57399",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "LIGHTSOUT",
+     "reward": "40 Gems and 300 Gold",
+     "s": "53c524d2d8",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "40 Gems and 300 Gold",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "LEOPARD26",
+     "code": "XMAS",
      "reward": "",
-     "firstSeenAt": "2026-12-25T16:02:02.933Z",
+     "firstSeenAt": "2026-12-26T07:01:51.706Z",
      "resmi": true,
-     "date": "2026-12-25T16:02:02.933Z"
-    }
-   ]
-  },
-  "roblox:demon-soul-simulator": {
-   "nama": "Demon Soul Simulator",
-   "slug": "demon-soul-simulator",
-   "pemain": 993,
-   "jenis": "baru",
-   "sejak": "2026-12-25T15:34:41.718Z",
-   "kode": [
-    {
-     "code": "x26ginger24",
-     "reward": "24 Gingerbread Men",
-     "baru": true,
-     "resmi": true,
-     "s": "5c2604aef8",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to play Demon Soul Simulator!\n\n⚔️ FIGHT MOBS & COLLECT SOULS!\n🎲 ROLL FOR RARE DEMON SLAYER HEROES!\n⚡ UNLOCK CRAZY BREATHING TECHNIQUES!\n💥 UPGRADE & DOMINATE THE BOSSES!\n\n🎄 Christmas Codes:\n🍪 x26ginger24 → 24 Gingerbread Men\n🎁 x26mythic10 → 10 Mythical Chests\n⏰ Ends Jan 12, 00:00 UTC\nJoin dc group to get more code !\n\nTags:\n🏷️  #DemonSlayer #Simulator #Anime #Gacha #RPG #Grind"
-       }
-      ]
-     }
-    },
-    {
-     "code": "x26mythic10",
-     "reward": "10 Mythical Chests",
-     "baru": true,
-     "resmi": true,
-     "s": "12ae47bb7b",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to play Demon Soul Simulator!\n\n⚔️ FIGHT MOBS & COLLECT SOULS!\n🎲 ROLL FOR RARE DEMON SLAYER HEROES!\n⚡ UNLOCK CRAZY BREATHING TECHNIQUES!\n💥 UPGRADE & DOMINATE THE BOSSES!\n\n🎄 Christmas Codes:\n🍪 x26ginger24 → 24 Gingerbread Men\n🎁 x26mythic10 → 10 Mythical Chests\n⏰ Ends Jan 12, 00:00 UTC\nJoin dc group to get more code !\n\nTags:\n🏷️  #DemonSlayer #Simulator #Anime #Gacha #RPG #Grind"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "x26ginger24",
-     "reward": "24 Gingerbread Men",
-     "firstSeenAt": "2026-12-25T09:02:02.864Z",
-     "resmi": true,
-     "date": "2026-12-25T09:02:02.864Z"
-    },
-    {
-     "code": "x26mythic10",
-     "reward": "10 Mythical Chests",
-     "firstSeenAt": "2026-12-25T09:02:02.864Z",
-     "resmi": true,
-     "date": "2026-12-25T09:02:02.864Z"
+     "date": "2026-12-26T07:01:51.706Z"
     }
    ]
   }

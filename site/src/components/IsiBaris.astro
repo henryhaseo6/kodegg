@@ -1,0 +1,43 @@
+---
+// Isi satu baris panduan (`angka[].baris[]` di src/catatan/): teks, warna, butir, langkah bernomor, gambar, dan
+// tanggal perubahan dari bot. Dipakai halaman Panduan (HalamanGame) dan halaman per class (HalamanKelas).
+interface Props { lang: "id" | "en"; b: any }
+const { lang, b } = Astro.props;
+const id = lang === "id";
+const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month: "short", year: "numeric" });
+---
+
+{b[lang]}
+{b.warna && <ul class="ib-warna">{b.warna.map(([n, rgb]) => <li><span style={`background:rgb(${rgb})`}></span>{n}{" "}<code>{rgb.replaceAll(",", ", ")}</code></li>)}</ul>}
+{b.butir && <ul class="ib-butir">{b.butir[lang].map((x) => <li>{x}</li>)}</ul>}
+{b.langkah && <ol class="ib-butir">{b.langkah[lang].map((x) => <li>{x}</li>)}</ol>}
+{b.foto && (
+  <div class="ib-gal">
+    {b.foto.map((g) => (
+      <figure class:list={[{ penuh: g.penuh }]} style={g.penuh ? undefined : `max-width:${Math.min(g.lebar, 300)}px`}>
+        <a href={g.src} target="_blank" rel="noopener"><img src={g.src} alt={g[lang]} width={g.lebar} height={g.tinggi} loading="lazy" decoding="async" /></a>
+        <figcaption>{g[lang]}</figcaption>
+      </figure>
+    ))}
+  </div>
+)}
+{b.ubah && <span class="ib-ubah">{id ? "Diperbarui" : "Updated"} {tgl(b.ubah.waktu)}{b.ubah.url && <>{", "}<a href={b.ubah.url} target="_blank" rel="noopener nofollow">{b.ubah.halaman ? (id ? "sumbernya" : "source") : id ? "pengumuman resmi" : "official announcement"}</a></>}</span>}
+
+<style>
+  a { color: var(--tautan, var(--acc2)); }
+  code { font-family: var(--mono); font-size: 13px; overflow-wrap: anywhere; }
+  .ib-warna { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px 18px; margin: 8px 0 4px; padding: 0; list-style: none; font-size: 15px; color: var(--txt); }
+  .ib-warna li { display: flex; align-items: center; gap: 8px; }
+  .ib-warna span { flex: none; width: 22px; height: 22px; border: 1px solid #57626f; border-radius: 4px; }
+  .ib-warna code { margin-left: auto; color: var(--muted); }
+  .ib-butir { margin: 8px 0 4px; padding-left: 20px; }
+  .ib-butir li { margin: 0 0 6px; }
+  .ib-gal { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px; margin: 12px 0 4px; }
+  .ib-gal figure { flex: 1 1 220px; min-width: 0; margin: 0; }
+  .ib-gal .penuh { flex-basis: 100%; }
+  .ib-gal a { display: block; }
+  .ib-gal img { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid var(--line3); background: var(--surface); }
+  .ib-gal a:hover img { border-color: var(--acc); }
+  .ib-gal figcaption { margin-top: 5px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+  .ib-ubah { display: block; margin-top: 4px; font-size: 13px; color: var(--faint); }
+</style>

@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk Blind But Dangerous (Roblox, grup nεхus). Bahan: #updates, #announcements, #codes, dan pos tanya jawab
 // developer di #faq Discord resminya (22 Okt sampai 17 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
-// worker/src/pengumuman-manual.mjs), serta deskripsi, badge, dan event resminya di Roblox (API publik, 21 Des 2026).
+// worker/src/pengumuman-manual.mjs), serta deskripsi, badge, dan event resminya di Roblox (API publik, 21 Des 2026). Ditambah
+// update log V9 dan kode XMASUPDATE, 25 Des 2026.
 //
 // Update 13 dan 17 Nov tidak dirinci di Discord ("go play the game and check the update log"): isinya cuma dari event Roblox,
 // badge yang dibuat hari itu, dan pengumuman 16 Nov. Harga barang = harga saat rilis; mata uangnya berganti dari coins ke tix
@@ -14,8 +15,8 @@ export default {
   halaman: {
     topik: t("Mode, Gadget & Badge", "Modes, Gadgets & Badges"),
     update: t(
-      "Semua update Blind But Dangerous: Pass the Blindfold, event musim dingin, Infected, skin Limited, dan kodenya.",
-      "Every Blind But Dangerous update: Pass the Blindfold, the winter event, Infected, Limited skins, and the codes.",
+      "Semua update Blind But Dangerous: Freezetag, Snowy Citadel, event musim dingin, Infected, skin Limited, dan kodenya.",
+      "Every Blind But Dangerous update: Freezetag, Snowy Citadel, the winter event, Infected, Limited skins, and the codes.",
     ),
     panduan: t(
       "Semua mode, gadget Hider dan Blind Man, cara mengumpulkan tix, hadiah badge, skin Limited, dan aturan ban.",
@@ -24,7 +25,7 @@ export default {
   },
   gambarMilik: "nεхus",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-21T17:46:00Z",
+  diperbarui: "2026-12-25T16:38:00Z",
   ringkas: t(
     "Blind But Dangerous adalah game petak umpet di Roblox dari grup nεхus. Satu pemain menjadi Blind Man yang bersenjata tapi matanya tertutup, jadi ia berburu lewat suara. Pemain lain menjadi Hider dan harus diam. Satu server berisi paling banyak 8 pemain. Gamenya rilis 22 Oktober 2026 dan sudah dikunjungi lebih dari 10 juta kali. Kodenya memberi tix, mata uang yang dulu bernama coins.",
     "Blind But Dangerous is a Roblox hide and seek game by the nεхus group. One player is the Blind Man, armed but blindfolded, who hunts by sound. Everyone else is a Hider and has to stay quiet. A server holds up to 8 players. The game was released on 22 October 2026 and has passed 10 million visits. Its codes give tix, the currency that used to be called coins.",
@@ -32,11 +33,17 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-31T23:00:00Z",
+      id: ["Tiga skin Limited sampai 1 Januari pukul 06.00 WIB", "Redemption dan Snowball Cannon untuk shotgun, dan Candy Cane untuk bat. Setelah itu ketiganya hilang dari Shop."],
+      en: ["Three Limited skins until 31 December, 23:00 UTC", "Redemption and Snowball Cannon for the shotgun, and Candy Cane for the bat. After that all three leave the shop."],
+    },
+    {
+      sampai: "2026-12-31T23:00:00Z",
       id: ["Stiker Natal sampai 1 Januari pukul 06.00 WIB", "Stiker Limited I GOT A PRESENT!! dijual 500 tix, lalu hilang dari Shop."],
       en: ["Christmas sticker until 31 December, 23:00 UTC", "The Limited sticker I GOT A PRESENT!! costs 500 tix, then leaves the shop."],
     },
   ],
   ejaan: [
+    { kode: "XMASUPDATE", id: "XMAS dan UPDATE disambung, tanpa spasi", en: "XMAS and UPDATE joined together, no space" },
     { kode: "UPDATEYIPEE", id: "YIPEE dengan satu P dan dua E, tanpa spasi", en: "YIPEE with one P and two Es, no space" },
     { kode: "LONGTIMENOSEE", id: "satu kata, tanpa spasi", en: "one word, no spaces" },
     { kode: "10MVISITS", id: "angka 10 lalu huruf M, bukan 1OM", en: "the number 10 followed by M, not 1OM" },
@@ -48,13 +55,14 @@ export default {
   angka: [
     {
       judul: t("Mode permainan", "Game modes"),
-      ket: t("Dari update log resmi, 24 Oktober sampai 11 Desember. Mode dan map dipilih lewat voting sebelum ronde.", "From the official update logs, 24 October to 11 December. Players vote on the mode and map before a round."),
+      ket: t("Dari update log resmi, 24 Oktober sampai 25 Desember. Mode dan map dipilih lewat voting sebelum ronde.", "From the official update logs, 24 October to 25 December. Players vote on the mode and map before a round."),
       baris: [
         { nama: t("Mode biasa", "Normal mode"), id: "Satu Blind Man melawan semua Hider. Makin sering jadi Hider, makin besar peluangmu jadi Blind Man. Setelah terpilih, peluangnya turun lagi ke sekitar 1%.", en: "One Blind Man against all Hiders. Every round as a Hider raises your chance to be the Blind Man. Once picked, it drops back to about 1%." },
         { nama: "Anarchy", id: "Semua pemain jadi Blind Man, tanpa tim. Hanya ada shotgun dan bat. Butuh minimal 4 pemain, dan yang terakhir hidup menang.", en: "Everyone is the Blind Man, with no teams. Shotgun and bat only. Needs at least 4 players, and the last one standing wins." },
         { nama: "Double Trouble", id: "Ada dua Blind Man dalam satu ronde.", en: "Two Blind Men in the same round." },
         { nama: "Infected", id: "Hider yang terbunuh bangkit sebagai Infected setelah 5 detik. Setelah 1 menit 55 detik, semua Infected bisa melihat dan Hider yang tersisa mendapat bat. Bertahan 1 menit 20 detik lagi untuk menang.", en: "A killed Hider comes back as Infected after 5 seconds. After 1 minute 55 seconds every Infected can see and the remaining Hiders get a bat. Survive another 1 minute 20 seconds to win." },
         { nama: "Pass the Blindfold", id: "Blind Man harus memukul seseorang untuk mengoper penutup matanya sebelum ia meledak. Waktunya tidak terlihat, tapi bunyi bipnya makin cepat. Butuh minimal 3 pemain.", en: "The Blind Man has to hit someone to pass the blindfold before exploding. Nobody sees the timer, but the beep gets faster. Needs at least 3 players." },
+        { nama: "Freezetag", id: "Blind Man bisa melihat, tapi hanya membawa bat. Pukulannya tidak membunuh, melainkan membekukan Hider di dalam es. Sentuh Hider yang beku untuk membebaskannya, paling cepat 1 detik setelah ia beku. Blind Man menang kalau semua Hider beku bersamaan, dan Hider menang kalau bertahan 2 menit 30 detik. Ada 7 map, dan butuh minimal 4 pemain.", en: "The Blind Man can see, but only has his bat. It does not kill: it freezes Hiders in an ice cube. Touch a frozen Hider to free them, from 1 second after they freeze. The Blind Man wins if everyone is frozen at the same time, and Hiders win by surviving 2 minutes 30 seconds. It has 7 maps and needs at least 4 players." },
         { nama: "Murderer", id: "Peranmu ditunjukkan lewat kartu di awal ronde. Terinspirasi dari mode Murder di Garry's Mod.", en: "A card shows your role at the start of the round. Inspired by the Murder mode from Garry's Mod." },
         { nama: "Randomizer", id: "Tambahan untuk satu ronde: semua pemain mendapat gadget dan passive acak, termasuk yang belum dimiliki. Hadiah tix menjadi 1.25x.", en: "A round modifier: everyone gets a random gadget and passive, even ones they do not own. Tix rewards are 1.25x." },
         { nama: "Bot", id: "Muncul kalau pemainnya kurang dari 3. Bisa dimatikan di pengaturan.", en: "They appear when there are fewer than 3 players. You can turn them off in the settings." },
@@ -73,6 +81,9 @@ export default {
         { nama: "Firecracker", id: "3,500. Blind Man pusing dan tuli selama 2 detik. Ada 3 per ronde. Jangan dipegang lebih dari 3 detik setelah menyala.", en: "3,500. Leaves the Blind Man dizzy and deaf for 2 seconds. You get 3 per round. Do not hold it for more than 3 seconds once lit." },
         { nama: "Pearce Wannabe", id: "5,000. Retas kulkas, TV, atau microwave supaya berisik. Blind Man harus mematikannya sendiri.", en: "5,000. Hack the fridge, TV or microwave to make noise. The Blind Man has to go and turn them off." },
         { nama: "Clearly doesn't want to be mercy", id: "6,000. Jam yang memutar waktumu mundur 3 detik, lengkap dengan darahmu saat itu. Bisa dipakai 3 kali per ronde.", en: "6,000. A watch that takes you 3 seconds back in time, with the health you had then. Works 3 times per round." },
+        { nama: "Snowball", id: "5,000. Gadget Natal. Kamu mulai dengan 2 bola salju, dan masing-masing kembali setelah 30 detik. Tahan klik untuk membidik.", en: "5,000. A Christmas gadget. You start with 2 snowballs, and each comes back after 30 seconds. Hold click to aim." },
+        { nama: "Engineer's Treasure", id: "10,000. Baru sejak 25 Desember. Update log-nya tidak menjelaskan efeknya.", en: "10,000. New since 25 December. The update log does not explain what it does." },
+        { nama: "Spinball", id: "15,000. Baru sejak 25 Desember. Kalau emote SPINNIN' SPINNIN' dipakai bersama gadget ini, kamu berputar bersama bolanya.", en: "15,000. New since 25 December. Use the SPINNIN' SPINNIN' emote with this gadget and you spin with the ball." },
         { nama: "The Exception", id: "Bertukar tempat dengan Hider lain, atau menukar dua Hider. Jatahnya 3 kali per ronde dengan jeda 20 detik.", en: "Swap places with another Hider, or make two of them swap. You get 3 uses per round with a 20 second cooldown." },
         { nama: "Funky Stim", id: "Suntikkan ke pemain terdekat supaya ia menari.", en: "Inject the closest player to make them dance." },
         { nama: "Speaker & Glue", id: "Tempelkan speaker di dinding atau punggung orang, lalu putar musiknya dari ponselmu.", en: "Stick a speaker on a wall or someone's back, then play music on it from your phone." },
@@ -129,6 +140,9 @@ export default {
       judul: t("Skin Limited", "Limited skins"),
       ket: t("Setelah tanggalnya lewat, skin ini tidak dijual lagi. Developer berencana membuat sistem tukar antar pemain suatu saat nanti.", "Once the date passes, these skins are gone from the shop. The developer plans to add player trading at some point."),
       baris: [
+        { nama: "Redemption", id: "Shotgun, 70,000 tix. Dijual sampai tepat pergantian tahun (UTC+1). Skin ini memakai kedua slot, jadi bat-mu ikut berubah menjadi salib.", en: "Shotgun, 70,000 tix. On sale until the year changes (UTC+1). It takes both slots, so your bat becomes the cross too." },
+        { nama: "Snowball Cannon", id: "Shotgun, 30,000 tix. Skin Natal, dijual sampai tepat pergantian tahun (UTC+1).", en: "Shotgun, 30,000 tix. A Christmas skin, on sale until the year changes (UTC+1)." },
+        { nama: "Candy Cane", id: "Bat, 20,000 tix. Skin Natal, dijual sampai tepat pergantian tahun (UTC+1).", en: "Bat, 20,000 tix. A Christmas skin, on sale until the year changes (UTC+1)." },
         { nama: "Raygun", id: "Shotgun, 30,000 tix. Dijual sampai 19 Desember.", en: "Shotgun, 30,000 tix. On sale until 19 December." },
         { nama: "Mjolnir", id: "Bat, 30,000 tix. Dijual sampai 19 Desember.", en: "Bat, 30,000 tix. On sale until 19 December." },
         { nama: "Dash's Knives", id: "Shotgun, 25,000 tix. Dijual sampai 12 Desember.", en: "Shotgun, 25,000 tix. On sale until 12 December." },
@@ -170,6 +184,13 @@ export default {
     en: ["Summarised from the update logs on the", "official Blind But Dangerous Discord"],
   },
   update: [
+    { waktu: "2026-12-25T15:20:50Z", besar: true, kode: ["XMASUPDATE"],
+      id: ["V9: Freezetag dan Snowy Citadel", "Mode baru, map baru, tiga skin Limited, dan lobby yang dirombak penuh. Developer menyebut senjata Hellsing akan datang di update berikutnya."],
+      en: ["V9: Freezetag and Snowy Citadel", "A new mode, a new map, three Limited skins and a fully remastered lobby. The developer says Hellsing guns are coming in the next update."],
+      rincian: {
+        id: ["Freezetag: Blind Man bisa melihat dan membekukan Hider dengan bat, di 7 map", "Snowy Citadel: versi besar untuk Double Trouble, Infected, dan chaos, serta versi classic yang lebih kecil untuk Anarchy, Pass the Blindfold, dan Freezetag", "Limited: Redemption 70,000 tix, Snowball Cannon 30,000 tix, dan Candy Cane 20,000 tix", "Gadget Hider: Snowball 5,000 tix, Engineer's Treasure 10,000 tix, dan Spinball 15,000 tix", "Emote: SPINNIN' SPINNIN' 3,000 tix, TRIPLE BAKA 2,000 tix, dan AURA FARMER 2,500 tix", "Stiker: 9 yang baru, jadi ada 62", "Lobby: leaderboard baru untuk level, kill, kematian, dan jumlah mendorong Blind Man", "Perbaikan: di Infected, pemain tidak bisa lagi dibunuh setelah ronde selesai", "VR: menu keybinds sekarang menampilkan tombol VR yang benar"],
+        en: ["Freezetag: the Blind Man can see and freezes Hiders with his bat, on 7 maps", "Snowy Citadel: a big version for Double Trouble, Infected and chaos, and a smaller classic version for Anarchy, Pass the Blindfold and Freezetag", "Limiteds: Redemption for 70,000 tix, Snowball Cannon for 30,000 tix and Candy Cane for 20,000 tix", "Hider gadgets: Snowball for 5,000 tix, Engineer's Treasure for 10,000 tix and Spinball for 15,000 tix", "Emotes: SPINNIN' SPINNIN' for 3,000 tix, TRIPLE BAKA for 2,000 tix and AURA FARMER for 2,500 tix", "Stickers: 9 new ones, for 62 in total", "Lobby: new leaderboards for level, kills, deaths and Blind Man pushes", "Fixes: in Infected, players can no longer be killed after the round ends", "VR: the keybinds menu now shows the right VR keys"],
+      } },
     { waktu: "2026-12-17T18:12:00Z", kode: ["10MVISITS"],
       id: ["10 juta kunjungan", "Developer merayakannya dengan satu kode baru."],
       en: ["10 million visits", "The developer celebrated with a new code."] },

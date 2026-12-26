@@ -27,6 +27,8 @@
 //             (dariTeks: true). Hadiah verbatim dari pengumumannya.
 //   berlaku   (opsional) akhir masa berlaku ISO bila teksnya tak terbaca pembaca
 //             tanggal (mis. Thai "หมดเขต 20 ธ.ค. 2 ทุ่มครึ่ง" = 20 Des 20:30 UTC+7)
+//   permanen  (opsional, per kode) tak punya tanggal berakhir, walau bot terlanjur menempelkan tanggal
+//             kode lain di pengumuman yang sama → tanggal dari bot itu dibuang
 //   segeraMati (opsional) kuota kecil tanpa angka di teks (= tingkat 1); kuota
 //             berangka dibaca otomatis (tingkatKuota, discord-kode.mjs)
 //   cek       (opsional, per kode) kemungkinan besar sudah habis menurut sumber resmi lain →
@@ -88,6 +90,10 @@ export const PENGUMUMAN_MANUAL = [
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-06T08:40:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "Old codes are expired @everyone" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-16T00:01:13Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1582548115989209261", teks: "CONTRACTQUEEN - 50K gems, 500 crest tokens. LEVEL REQ: 25" },
   { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-19T16:02:00Z", server: "Anime Pixel Legends #🎁・codes", url: null, teks: "PIXELMAS - 50K gems, 15,000 ORE, 500 crest tokens. LEVEL REQ: 25" },
+  // MERRYCHRISTMAS diumumkan tiga kali pada 25 Des. Syarat levelnya cuma ada di #codes ("LEVEL REQ: 25"), sedangkan #update-log yang terbit
+  // paling akhir (14.23.26 UTC) tidak menulisnya. Isi entri ini dari #codes (14.07 UTC); waktunya sedetik sesudah #update-log supaya ia yang dipakai.
+  { game: "anime-pixel-legends", platform: "roblox", waktu: "2026-12-25T14:23:27Z", server: "Anime Pixel Legends #🎁・codes", url: "https://discord.com/channels/1571332677007704127/1571333509480587365/1586022515539579032", dariTeks: true,
+    teks: "MERRYCHRISTMAS - 250K gems, 25,000 ORE, 2,500 crest tokens. LEVEL REQ: 25", kode: [{ code: "MERRYCHRISTMAS", reward: "250K gems, 25,000 ORE, 2,500 crest tokens. LEVEL REQ: 25" }] },
   // Toilet Tower Defense — #update-logs dan #announcements (ekspor pemilik situs 24 Des 2026). Kode 2023 semuanya dicabut 31 Agu 2023,
   // bersamaan dengan trading ("Sadly, with trading, we have to remove codes"). MondayLuck "only works today" (30 Nov, tanggal New York).
   // ChristmasEve diumumkan di bawah "for today AND christmas day", tapi developernya tak menulis kodenya mati kapan → tanpa tanggal.
@@ -118,7 +124,22 @@ export const PENGUMUMAN_MANUAL = [
   // Volleyball Legends — #codes (channel biasa, tak bisa di-Follow; yang di-Follow cuma announcements).
   // Copasan & screenshot pemilik situs 19 Des 2026, dilihat masih aktif di browser hari itu.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-19T16:41:00Z", server: "Volleyball Legends #「⚡」codes", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "NEW CODES\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins" },
+  // Kode 10 menit, 25 Des: #codes 16.42.52 UTC menulis hadiahnya ("= 2 Lucky Style Spins (EXPIRES IN 10 MINUTES)"), #sub-announcements
+  // 16.43.08 UTC cuma stempel berakhirnya (1798217670 = 16.54.30 UTC). Bot mengambil yang kedua tanpa hadiah dan tanpa batas waktu, jadi
+  // kodenya tampil aktif sesudah habis. Entri ini satu detik sesudahnya supaya yang dipakai yang lengkap.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T16:43:09Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1586061747822002299", dariTeks: true,
+    teks: "FINE!\n\nUSE CODE\nYOU_ALREADY_GOT_25_LUCKY_SPINS\n\n\nEXPIRES in <t:1798217670:R>", kode: [{ code: "YOU_ALREADY_GOT_25_LUCKY_SPINS", reward: "2 Lucky Style Spins", endsAt: "2026-12-25T16:54:30Z" }] },
+  // Kode terakhir 25 Des: #sub-announcements 19.19 UTC menulis "5 FREE Lucky Style Spins", daftar #codes 19.31 UTC menulis hadiah yang sama
+  // tanpa angkanya, dan bot memakai yang kedua. Satu detik sesudah daftar itu, supaya jumlahnya ikut tercatat (1798246886 = 26 Des 01.01.26 UTC).
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T19:31:20Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1586100979537813515", dariTeks: true,
+    teks: "Use the final code:\n\nGOOD_LUCK_SPINNING\nFor 5 FREE Lucky Style Spins!\n\nIt'll expire <t:1798246886:R>", kode: [{ code: "GOOD_LUCK_SPINNING", reward: "5 Lucky Style Spins", endsAt: "2026-12-26T01:01:26Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
+  // Dua kode 25 Des yang cuma sekali tertulis di #codes: KEEP_ON_SPINNING (17.28 UTC) sudah tak ada di daftar 18.02 dan sesudahnya,
+  // PLEASE_GIMME_AKARI (18.02 UTC) tak ada di daftar 18.34 sampai 19.46. Developer tak menulisnya mati, jadi MUNGKIN HABIS.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T17:28:50Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1586073243561754705", dariTeks: true,
+    teks: "KEEP_ON_SPINNING = 2 Lucky Style Spins", kode: [{ code: "KEEP_ON_SPINNING", reward: "2 Lucky Style Spins", cek: true }] },
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T18:02:07Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1586081620622839819", dariTeks: true,
+    teks: "PLEASE_GIMME_AKARI  = 3 Lucky Style Spins", kode: [{ code: "PLEASE_GIMME_AKARI", reward: "3 Lucky Style Spins", cek: true }] },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-12T16:31:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 100 IS NOW!\nNEW CODES\nUPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins" },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-05T16:30:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 99 IS NOW!\nNEW CODES\nUPDATE_99 = 5 Lucky Style Spins\nSEASON_21 = 5 Lucky Style Spins\nLET_IT_SNOW = 5 Lucky Ability Spins" },
   ...RIWAYAT_VOLI,
@@ -457,6 +478,9 @@ export const PENGUMUMAN_MANUAL = [
   // Lanjutan papan yang sama, dipisah supaya tanggal GOODLUCK tidak menempel ke kode like.
   { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-25T06:22:37Z", server: "Survive Dr. Doom #codes", url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1585905592252375162", dariTeks: true,
     teks: "`11KLIKES` — 3 Lucky Spins\nlike goal: 11,000 likes, ends at 13,000 likes\n\n`10KLIKES` — 3 Lucky Spins\nlike goal: 10,000 likes, ends at 12,000 likes", kode: [{ code: "11KLIKES", reward: "3 Lucky Spins" }, { code: "10KLIKES", reward: "3 Lucky Spins" }] },
+  // Papan 26 Des: "ends <t:1798261200:R>" cuma milik GOODLUCK, tapi bot menempelkannya juga ke dua kode like → permanen; batas like-nya tetap UMUR_LIKE.
+  { game: "survive-dr-doom", platform: "roblox", waktu: "2026-12-26T02:30:10Z", server: "Survive Dr. Doom #codes", url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486", dariTeks: true,
+    teks: "`12KLIKES` — 3 Lucky Spins\nlike goal: 12,000 likes, ends at 14,000 likes\n\n`11KLIKES` — 3 Lucky Spins\nlike goal: 11,000 likes, ends at 13,000 likes", kode: [{ code: "12KLIKES", reward: "3 Lucky Spins", permanen: true }, { code: "11KLIKES", reward: "3 Lucky Spins", permanen: true }] },
   // Get A Grip — #codes dan #game-updates (ekspor pemilik situs 24 Des 2026). Developernya tak pernah menulis masa berlaku, tapi tiap kode
   // di #codes DICORET saat kode update berikutnya keluar: jam edit pesannya dipakai sebagai akhir masa berlaku. Coretan tak ikut di ekspor;
   // screenshot #codes dari pemilik situs (24 Des 2026) memastikan semuanya sudah dicoret. CHRISTMAS hanya ada di #game-updates.
@@ -983,6 +1007,11 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-04T00:08:05Z", id: "1578201188971585559", teks: "**WELCOMEBACK** - 500 coins" },
     { waktu: "2026-12-18T19:03:17Z", id: "1583560305647165634", teks: "**LEAGUESOON** - 500 coins" },
   ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", masihAktif: "2026-12-18T19:05:00Z", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
+  // CHRISTMAS (25 Des) "active today only", tanpa zona waktu. Batasnya = akhir 25 Desember di waktu Pasifik (UTC-8), zona paling akhir di
+  // Amerika Serikat daratan, supaya kodenya tidak diarsipkan selagi mungkin masih jalan. Bot tak membaca batas harinya. Diumumkan dua kali
+  // (#codes 06.32 UTC, #sub-announcements tercatat 09.30.16 UTC di feed); entri ini sesudah yang terakhir, supaya batasnya yang dipakai.
+  { game: "ragdoll-soccer", platform: "roblox", waktu: "2026-12-25T09:30:17Z", server: "Ragdoll Soccer #📣〡sub-announcements", url: "https://discord.com/channels/1567118206815051927/1567261147118440499/1585904535845601332", dariTeks: true,
+    teks: "Use code CHRISTMAS (active today only) for 500 coins. Thank you all for playing! We have really good updates on the way. Ragdoll Weekend League starts on Saturday 👀", kode: [{ code: "CHRISTMAS", reward: "500 coins", endsAt: "2026-12-26T08:00:00Z" }] },
   // Project Delta — kode di #announcements (terbit sebelum Follow tersambung) dan di judul patch 0.62,
   // disalin pemilik situs 19 Des 2026. Developer menulis halloween2026 dengan huruf kecil; situs lain
   // mencatat HALLOWEEN2026. `masihAktif`: halaman Den yang dibuka di browser hari itu masih mencatat
@@ -1209,7 +1238,9 @@ export const PENGUMUMAN_MANUAL = [
   // "lasts 3 days" dihitung sejak pengumumannya terbit. SMALLFIX cuma berlaku 2 jam, dan 1MLIKES
   // salah ketik yang langsung diganti 1MVISITS → keduanya untuk arsip. HOTFIX1 tanpa tanggal; sejak
   // 17 Des tak lagi ada di Roblox Den, jadi badge CEK DULU datang dari sana.
+  // 25KLIKES terbit sesudah Follow tersambung tapi tak pernah masuk feed: disalin dari ekspor #announcement 25 Des 2026.
   ...[
+    { waktu: "2026-12-20T19:35:00Z", kanal: "announcement", url: "https://discord.com/channels/1487106852025270385/1487107095747629077/1584293097947406358", berlaku: "2026-12-24T19:35:00Z", teks: "Code: 25KLIKES (lasts 4 days)\nNext code at 35K likes!", kode: ["25KLIKES"] },
     { waktu: "2026-12-19T18:04:00Z", kanal: "announcement", berlaku: "2026-12-23T18:04:00Z", teks: "Code: 20KLIKES (lasts 4 days)\nNext code at 25K likes!", kode: ["20KLIKES"] },
     { waktu: "2026-12-18T05:22:00Z", kanal: "announcement", berlaku: "2026-12-22T05:22:00Z", teks: "Code: 16KLIKES (lasts 4 days)\nNext code at 20K likes!", kode: ["16KLIKES"] },
     { waktu: "2026-12-16T15:22:00Z", kanal: "announcement", berlaku: "2026-12-19T15:22:00Z", teks: "Code: 12KLIKES (lasts 3 days)\nNext code at 16K likes!", kode: ["12KLIKES"] },
@@ -1270,6 +1301,12 @@ export const PENGUMUMAN_MANUAL = [
         { code: "FORTHECOM", reward: "5 Race & 5 Lineage Spins", endsAt: "2026-12-27T14:38:00Z" },
         { code: "ANUBISFIX", reward: "5 Race Spins, 5 Lineage Spins & 1 Blessing Spin", endsAt: "2026-12-28T14:38:00Z" },
       ] },
+    // Tempelan pemilik situs 26 Des 02.35 UTC. Baris ini ada di antara "restart with fixes now!" (25 Des 19.45 UTC) dan pesan Zeus
+    // 20.40 UTC, jadi jamnya kira-kira. Bot tak menangkap hadiah XMAS4LIFE karena hadiahnya di baris berikutnya.
+    { waktu: "2026-12-25T20:00:00Z", kanal: "announcements", teks: "code: XMAS4LIFE\n15 race 15 lineage 5 blessings", kode: [{ code: "XMAS4LIFE", reward: "15 Race, 15 Lineage & 5 Blessing Spins" }] },
+    // Gambar panel kode, 25 Des 19.50 UTC (dibaca OCR; ejaan dan hadiah XMAS4LIFE di gambar yang sama cocok dengan teks developernya).
+    { waktu: "2026-12-25T19:50:42Z", kanal: "announcements", url: "https://discord.com/channels/1571014994550849537/1571795957987934249/1586108953337532551", teks: "XMAS2GOOD\n3x Drops 60 min\n131, no limit", kode: [{ code: "XMAS2GOOD", reward: "3x Drops 60 min", batas: null }] },
+    { waktu: "2026-12-25T20:00:00Z", kanal: "announcements", mati: true, teks: "also the code: xmas doesnt work stop spamming please", kode: [{ code: "XMAS", reward: "25 Race Spins", endsAt: "2026-12-25T20:00:00Z" }] },
     { waktu: "2026-12-22T14:54:14Z", kanal: "codes", url: "https://discord.com/channels/1571014994550849537/1576350805097844777/1584947177304621087",
       teks: "No Expiration\n500CCU - 10 Race, 10 Lineage & 3 Blessing Spins\n400CCU - 5 Race Spins\nFADE - 3x Drop Rate (1 Hour)\nWHODECIDEDTHAT - 2 Blessing Spins\nWRATH - 3 Blessing Spins\nSUNSHINE - 5 Race & 5 Lineage Spins",
       kode: [{ code: "500CCU", reward: "10 Race, 10 Lineage & 3 Blessing Spins" }, { code: "400CCU", reward: "5 Race Spins" }, { code: "FADE", reward: "3x Drop Rate (1 Hour)" }, { code: "WhoDecidedThat", reward: "2 Blessing Spins" }, { code: "Wrath", reward: "3 Blessing Spins" }, { code: "Sunshine", reward: "5 Race & 5 Lineage Spins" }] },
@@ -1352,6 +1389,11 @@ export const PENGUMUMAN_MANUAL = [
     { game: "arrow-a-dragon", nama: "Arrow a Dragon", event: "9182125698584806036", waktu: "2026-12-23T19:27:59Z", teks: "Codes: UPDATE, XMAS, 750K", kode: [{ code: "750K" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026. $6,000 Skybux itu jumlah untuk kedua kode; bagian tiap kode tak disebut.
     { game: "cabin-crew-simulator", nama: "Cabin Crew Simulator", event: "8622120427522753121", waktu: "2026-12-24T20:30:13Z", teks: 'Use codes "skytrain" and "sleigh" for a total of $6,000 Skybux!', kode: [{ code: "skytrain", reward: "a total of $6,000 Skybux (skytrain + sleigh)" }, { code: "sleigh", reward: "a total of $6,000 Skybux (skytrain + sleigh)" }] },
+    // Dicocokkan dengan teks utuh event-nya 25 Des 2026. Bot cuma menemukan HAPPYHOLIDAYS; SNOWDAY di kalimat yang sama juga kode, dan hadiahnya "each".
+    { game: "anime-zero", nama: "Anime Zero", event: "8850601796807295585", waktu: "2026-12-25T15:30:00Z", teks: "Codes HAPPYHOLIDAYS and SNOWDAY, each for 25 Lucky Spins, 25 Trait Crystals, 500 Gems and 50,000 Coins.", kode: [{ code: "HAPPYHOLIDAYS", reward: "25 Lucky Spins, 25 Trait Crystals, 500 Gems and 50,000 Coins" }, { code: "SNOWDAY", reward: "25 Lucky Spins, 25 Trait Crystals, 500 Gems and 50,000 Coins" }] },
+    { game: "jungle-life", nama: "Jungle Life", event: "7055630523357594197", waktu: "2026-12-25T16:00:00Z", teks: "Code KINGLOUIE for free coins", kode: [{ code: "KINGLOUIE", reward: "free coins" }] },
+    // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 28 Des 06:00 UTC, tanggal berakhir kodenya tak disebut.
+    { game: "twisted", nama: "Twisted", event: "4469644387195945561", waktu: "2026-12-25T22:30:51Z", teks: 'Use promo code "XMAS26" for $15K!', kode: [{ code: "XMAS26", reward: "$15K" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
 ];
 
@@ -1362,7 +1404,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
     const undangan = SERVER_RESMI.find((s) => s.game === p.game)?.invite ?? null;
     if (p.kode) {
       const endsAt = p.berlaku ?? tanggalBerlaku(p.teks, p.waktu, p.server, p.kode.map((k) => k.code));
-      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.batas !== undefined ? { batas: k.batas } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
+      r.kode = p.kode.map((k) => ({ code: k.code, reward: k.reward ?? null, endsAt: k.endsAt ?? endsAt, ...(p.dariTeks ? {} : { dariGambar: true }), ...(k.cek ? { cek: true } : {}), ...(k.permanen ? { permanen: true } : {}), ...(k.batas !== undefined ? { batas: k.batas } : {}), ...(k.game && k.game !== p.game ? { game: k.game } : {}) }));
     }
     return {
       id: `manual-${i}`,

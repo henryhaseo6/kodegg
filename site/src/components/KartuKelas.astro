@@ -1,0 +1,35 @@
+---
+// Kartu halaman per class (lib/halaman-game.mjs, `kelasGame`): di Panduan, dan di bawah tiap halaman class.
+import { jangkar, kelasPaths } from "../lib/halaman-game.mjs";
+interface Props { lang: "id" | "en"; dasar: string; kelas: any[]; /** Pasang penanda lama (#warrior-build), dari waktu semua build masih satu halaman. */ penanda?: boolean }
+const { lang, dasar, kelas, penanda = false } = Astro.props;
+---
+
+<ul class="kk">
+  {kelas.map((a) => (
+    <li id={penanda ? jangkar(a.judul.en) : undefined}>
+      <a href={kelasPaths(dasar, a.kelas.slug)[lang]}>
+        <img src={a.kelas.gambar} alt="" width="480" height="270" loading="lazy" decoding="async" />
+        <b>{a.kelas.nama}</b>
+        {a.kelas.asal && <small>{lang === "id" ? `Subclass ${a.kelas.asal}` : `${a.kelas.asal} subclass`}</small>}
+        <span>{a.kelas.kartu[lang]}</span>
+      </a>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .kk { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .kk li { scroll-margin-top: 76px; }
+  .kk a { display: block; box-sizing: border-box; height: 100%; padding-bottom: 12px; border: 1px solid var(--line3); background: var(--surface); color: var(--txt); text-decoration: none; }
+  .kk a:hover, .kk li:target a { border-color: var(--acc); }
+  .kk img { display: block; width: 100%; height: auto; margin-bottom: 10px; }
+  .kk b, .kk small, .kk span { display: block; padding: 0 12px; }
+  .kk b { font-family: "Space Grotesk", sans-serif; font-size: 17px; line-height: 1.3; color: #fff; }
+  .kk small { font-size: 13px; line-height: 1.5; color: var(--muted); }
+  .kk span { margin-top: 4px; font-size: 14px; line-height: 1.45; color: #b7c1cd; }
+  @media (max-width: 760px) {
+    .kk { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .kk b, .kk small, .kk span { padding: 0 10px; }
+  }
+</style>

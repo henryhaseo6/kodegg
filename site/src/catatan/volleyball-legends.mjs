@@ -4,7 +4,7 @@
 // statistik di situs resminya vbl.gg (dibaca 19 Des 2026, filter bawaan). Nama style, ability, dan mode
 // verbatim. Update 67 (25 Apr 2026) tak ada di salinan Discord, jadi isinya dari event Roblox-nya.
 // TSO = TIMESKIP OKAZU, TSK = TIMESKIP KYAMO, TSH = TIMESKIP HINTO. Harga Robux, nama staf, dan pemenang
-// tak ditulis. Tak ada yang kami uji di dalam game.
+// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 25 Des 2026, serta event Roblox "AKARI AND JINKO!!!".
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -18,16 +18,21 @@ export default {
       en: "Win rates for every style, the Christmas schedule, when each style was last back, pity, Masteries and controls.",
     },
   },
-  diperbarui: "2026-12-23T17:15:00Z",
+  diperbarui: "2026-12-25T17:30:00Z",
   ringkas: {
     id: "Volleyball Legends adalah game voli di Roblox dari Volleyball Game Group. Kamu memutar spin untuk mendapat style dan ability, lalu bertanding biasa atau di Ranked. Gamenya rilis Januari 2025 dengan nama Haikyuu Legends, dan sudah dikunjungi 4,3 miliar kali. Kodenya memberi lucky spin, dan baru bisa dipakai mulai level 15.",
     en: "Volleyball Legends is a volleyball game on Roblox by Volleyball Game Group. You use spins to get styles and abilities, then play casual matches or Ranked. It launched in January 2025 as Haikyuu Legends and has passed 4.3 billion visits. Its codes give lucky spins, and you need level 15 to use them.",
   },
   mendatang: [
     {
-      sampai: "2026-12-25T16:30:00Z",
-      id: ["KAZANA sampai 25 Desember, 23.30 WIB", "Cuma 48 jam. Sesudah itu style yang kembali berganti tiap hari sampai 30 Desember, dan namanya masih dirahasiakan."],
-      en: ["KAZANA until 25 December, 16:30 UTC", "For 48 hours only. After that a different style returns each day until 30 December, and the names are still a secret."],
+      sampai: "2026-12-26T16:30:00Z",
+      id: ["AKARI dan JINKO sampai 26 Desember, 23.30 WIB", "Keduanya kembali selama 24 jam saja. Sesudah itu style-nya berganti tiap hari sampai 30 Desember, dan namanya masih dirahasiakan."],
+      en: ["AKARI and JINKO until 26 December, 16:30 UTC", "Both are back for 24 hours only. After that the style changes every day until 30 December, and the names are still a secret."],
+    },
+    {
+      sampai: "2026-12-31T23:59:00Z",
+      id: ["Hadiah Natal tiap hari sampai 31 Desember", "Satu hadiah gratis dan satu hadiah quest setiap hari. Pada 25 Desember isinya 5 Lucky Style Spins gratis, ditambah 15 kalau kamu bermain 60 menit. Waktu AFK ikut dihitung."],
+      en: ["Christmas gifts every day until 31 December", "One free gift and one quest gift each day. On 25 December that means 5 free Lucky Style Spins, plus 15 more for playing 60 minutes. AFK time counts."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
@@ -37,6 +42,7 @@ export default {
   ],
   ejaan: [
     { kode: "UPDATE_101", id: "ada garis bawah di antara UPDATE dan 101", en: "with an underscore between UPDATE and 101" },
+    { kode: "SPINS_TEST_CODE", id: "tiga kata, dipisah garis bawah", en: "three words, separated by underscores" },
     { kode: "MERRY_CHRISTMAS", id: "dua kata, dipisah garis bawah", en: "two words, separated by an underscore" },
     { kode: "LEAD_FEET_IS_BACK", id: "empat kata, semuanya dipisah garis bawah", en: "four words, all separated by underscores" },
   ],
@@ -51,7 +57,11 @@ export default {
       baris: [
         { nama: "TIMESKIP KYAMO & TIMESKIP HINTO", id: "Sampai 23 Desember, 23.30 WIB.", en: "Until 23 December, 16:30 UTC." },
         { nama: "KAZANA", id: "23 sampai 25 Desember, 23.30 WIB. Cuma 48 jam.", en: "23 to 25 December, 16:30 UTC. For 48 hours only." },
-        { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "Ganti tiap hari pada 25, 26, 27, 28, 29, dan 30 Desember, pukul 23.30 WIB.", en: "A new one on 25, 26, 27, 28, 29 and 30 December, at 16:30 UTC." },
+        { nama: "AKARI & JINKO", id: "25 sampai 26 Desember, 23.30 WIB. Cuma 24 jam.", en: "25 to 26 December, 16:30 UTC. For 24 hours only." },
+        { nama: { id: "Hadiah Santa", en: "Santa's gifts" }, id: "Sampai 1 Januari, 12.00 WIB. Ada peluang kecil Santa atau Elves datang di akhir pertandingan Ranked atau Ice Fishing, dan semua pemain di pertandingan itu mendapat hadiah. Santa memberi 100 Lucky Style Spins plus kenang-kenangan, dan Elves sampai 5 Lucky Style Spins.", en: "Until 1 January, 05:00 UTC. There is a small chance that Santa or the Elves turn up at the end of a Ranked or Ice Fishing match, with gifts for every player in it. Santa gives 100 Lucky Style Spins plus a keepsake, and the Elves up to 5 Lucky Style Spins." },
+        { nama: "Update 102", id: "26 Desember, 23.30 WIB. Isinya belum diumumkan.", en: "26 December, 16:30 UTC. Its contents have not been announced." },
+        { nama: { id: "Hadiah harian", en: "Daily gifts" }, id: "Satu hadiah gratis dan satu hadiah quest tiap hari, 25 sampai 31 Desember.", en: "One free gift and one quest gift every day, 25 to 31 December." },
+        { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "Ganti tiap hari pada 26, 27, 28, 29, dan 30 Desember, pukul 23.30 WIB.", en: "A new one on 26, 27, 28, 29 and 30 December, at 16:30 UTC." },
         { nama: "2X Lucky", id: "Sampai 1 Januari, 12.00 WIB, tanpa jeda.", en: "Until 1 January, 05:00 UTC, without a break." },
         { nama: { id: "3 bundle Natal", en: "3 Christmas bundles" }, id: "Sampai 26 Desember, 23.30 WIB.", en: "Until 26 December, 16:30 UTC." },
         { nama: "LEAD FEET", id: "Ada di daftar ability sampai 9 Januari, menggantikan MAGNETIC PULL.", en: "In the ability pool until 9 January, replacing MAGNETIC PULL." },
@@ -74,6 +84,8 @@ export default {
       judul: { id: "Kapan tiap style terakhir kembali", en: "When each style was last available" },
       ket: { id: "Style terbatas kembali bergiliran, biasanya 1 atau 2 minggu. Style yang sudah kamu dapat tetap jadi milikmu.", en: "Limited styles return in turns, usually for 1 or 2 weeks. Once you have a style, you keep it." },
       baris: [
+        { nama: "AKARI", id: "25 sampai 26 Desember 2026, selama 24 jam. Sebelumnya 2 sampai 9 Mei 2026.", en: "25 to 26 December 2026, for 24 hours. Before that, 2 to 9 May 2026." },
+        { nama: "JINKO", id: "25 sampai 26 Desember 2026, selama 24 jam. Sebelumnya 3 sampai 17 Oktober 2026.", en: "25 to 26 December 2026, for 24 hours. Before that, 3 to 17 October 2026." },
         { nama: "KAZANA", id: "23 sampai 25 Desember 2026, selama 48 jam. Sebelumnya 16 Mei 2026.", en: "23 to 25 December 2026, for 48 hours. Before that, 16 May 2026." },
         { nama: "TIMESKIP KYAMO", id: "19 sampai 23 Desember 2026. Sebelumnya 26 September sampai 10 Oktober 2026.", en: "19 to 23 December 2026. Before that, 26 September to 10 October 2026." },
         { nama: "TIMESKIP HINTO", id: "12 sampai 23 Desember 2026. Sebelumnya 25 April 2026.", en: "12 to 23 December 2026. Before that, 25 April 2026." },
@@ -84,7 +96,6 @@ export default {
         { nama: "TIMESKIP OKAZU", id: "31 Oktober sampai 14 November 2026. Sebelumnya 28 Desember 2025.", en: "31 October to 14 November 2026. Before that, 28 December 2025." },
         { nama: "KIJO", id: "24 Oktober sampai 7 November 2026. Sebelumnya 20 Juni 2026.", en: "24 October to 7 November 2026. Before that, 20 June 2026." },
         { nama: "MAMORI", id: "17 Oktober 2026, rilis pertamanya.", en: "17 October 2026, its first release." },
-        { nama: "JINKO", id: "3 sampai 17 Oktober 2026. Sebelumnya 7 Februari 2026.", en: "3 to 17 October 2026. Before that, 7 February 2026." },
         { nama: "RONIN", id: "12 September 2026, selama 2 minggu. Sebelumnya 21 Februari 2026.", en: "12 September 2026, for 2 weeks. Before that, 21 February 2026." },
         { nama: "HAKKA", id: "5 September 2026, selama 2 minggu. Sebelumnya 25 Desember 2025.", en: "5 September 2026, for 2 weeks. Before that, 25 December 2025." },
         { nama: "SHIRO", id: "29 Agustus 2026, rilis pertamanya.", en: "29 August 2026, its first release." },
@@ -96,7 +107,6 @@ export default {
         { nama: "ENCHO", id: "27 Juni sampai 4 Juli 2026. Sebelumnya 28 Maret 2026.", en: "27 June to 4 July 2026. Before that, 28 March 2026." },
         { nama: "KUMO", id: "13 sampai 27 Juni 2026, rilis pertamanya.", en: "13 to 27 June 2026, its first release." },
         { nama: "IBARA", id: "23 Mei 2026, rilis pertamanya.", en: "23 May 2026, its first release." },
-        { nama: "AKARI", id: "2 sampai 9 Mei 2026. Sebelumnya 24 Januari 2026.", en: "2 to 9 May 2026. Before that, 24 January 2026." },
       ],
     },
     {
@@ -315,6 +325,12 @@ export default {
     en: ["Summarised from the announcements on the", "official Volleyball Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-25T13:05:14Z", kode: ["SPINS_TEST_CODE"],
+      id: ["Hadiah Hari Natal", "5 Lucky Style Spins gratis, ditambah 15 kalau bermain 60 menit, termasuk waktu AFK. Kode barunya memberi 5 Normal Style Spins."],
+      en: ["Christmas Day gifts", "5 free Lucky Style Spins, plus 15 more for playing 60 minutes, AFK time included. The new code gives 5 Normal Style Spins."] },
+    { waktu: "2026-12-23T16:30:13Z", kode: [],
+      id: ["KAZANA kembali 48 jam", "Tersedia sampai 25 Desember, lalu digantikan AKARI dan JINKO selama 24 jam."],
+      en: ["KAZANA returns for 48 hours", "Available until 25 December, then replaced by AKARI and JINKO for 24 hours."] },
     { waktu: "2026-12-19T21:00:00Z", kode: [],
       id: ["Hotfix 101.1.0", "Mag Pull yang terlanjur didapat sesudah ability itu keluar dari pool diganti menjadi LEAD FEET. Cek lagi di server baru."],
       en: ["Hotfix 101.1.0", "Mag Pull rolls made after it left the pool are granted as LEAD FEET instead. Check again in a new server."] },
