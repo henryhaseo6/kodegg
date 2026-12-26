@@ -157,7 +157,7 @@ const SectionHead = "font-family:'Space Grotesk',sans-serif; font-weight:700; fo
       </div>
       <aside class="rb-side">
         <div class="rb-blk">
-          <h2 class="rb-lbl" style="margin:0; font-weight:400;">{id ? "Cara redeem kode promo Roblox" : "How to redeem Roblox promo codes"}</h2>
+          <h2 class="rb-lbl">{id ? "Cara redeem kode promo Roblox" : "How to redeem Roblox promo codes"}</h2>
           <ol>{redeemSteps[lang].map((x) => <li>{x}</li>)}</ol>
           <a class="kg-btn-acc" href={REDEEM_URL} target="_blank" rel="noopener nofollow">{id ? "BUKA ROBLOX.COM/PROMOCODES ↗" : "OPEN ROBLOX.COM/PROMOCODES ↗"}</a>
           <p class="rb-note">{id ? "Kode promo beda dengan kode game: kode game ditukar di dalam game masing-masing." : "Promo codes differ from game codes: game codes are redeemed inside each game."}</p>

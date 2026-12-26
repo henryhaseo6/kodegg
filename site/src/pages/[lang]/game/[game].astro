@@ -436,7 +436,7 @@ const sampul = gambarKode(gid);
 
         {nextEvent && (
           <a class="gp-blk gp-next" href="#event">
-            <span class="gp-lbl">{nextEvent.type === "banner" ? (id ? "BANNER" : "BANNER") : "EVENT"}</span>
+            <span class="gp-lbl kecil">{nextEvent.type === "banner" ? (id ? "BANNER" : "BANNER") : "EVENT"}</span>
             <b>{nextEvent.title}</b>
             <span class="gp-next-t" data-next-start={nextEvent.startsAt ?? ""} data-next-end={nextEvent.endsAt ?? ""}>
               <span data-next-label>{Date.parse(nextEvent.startsAt ?? "") > nowMs ? (id ? "mulai dalam " : "starts in ") : (id ? "berakhir dalam " : "ends in ")}</span>
