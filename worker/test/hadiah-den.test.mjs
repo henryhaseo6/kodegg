@@ -41,3 +41,11 @@ test("baris Roblox Den: hadiah dan kotak syaratnya dibaca terpisah", () => {
   assert.deepEqual(isiBaris(`This code credits your account with <strong>50 Wins</strong>.${kotak}`), { reward: "50 Wins", syarat: "You must have 500,000 Rolls to use this code" });
   assert.deepEqual(isiBaris(undefined), { reward: null, syarat: null });
 });
+
+test("hadiah yang angkanya kehilangan nama barang dibuang, syaratnya tetap", () => {
+  const kosong = { hadiah: null, syarat: null };
+  assert.deepEqual(pisahSyarat("50, 40,000,400, and the Uru (MASTER)"), kosong);
+  assert.deepEqual(pisahSyarat("40 and 3,000"), kosong);
+  assert.deepEqual(pisahSyarat("50, 40,000,400, and the Uru (MASTER).You must be at least level 100 to use this code"), { hadiah: null, syarat: "You must be at least level 100 to use this code" });
+  for (const r of ["50K, 10 Lucky Spins", "35,000, a Quantum Sprinkler and an Epic Egg", "1,000,000", "50 Stardust, 4000 Gems", "5,000 Cash, and 5,000 Style Currency", "10,000 Style Coins and 15,000 Cash"]) assert.deepEqual(pisahSyarat(r), { hadiah: r, syarat: null });
+});
