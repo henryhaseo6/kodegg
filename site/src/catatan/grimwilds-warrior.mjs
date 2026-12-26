@@ -467,6 +467,39 @@ export const warrior = {
       },
     },
     {
+      nama: t("Contoh di fight: tiga turn sampai Whirlwind", "In a real fight: three turns to Whirlwind"),
+      id: "Dari klip mewtwo1690, 19 Desember, dengan alasannya untuk tiap turn. Lawannya Grim Huntsman (480 HP) dan serigalanya.",
+      en: "From a clip by mewtwo1690, 19 December, with their reason for each turn. The enemies are the Grim Huntsman (480 health) and his wolf.",
+      langkah: {
+        id: [
+          "Turn 1, Focus. Aman, karena serangan pertama ke Warrior selalu kena block. Tooltip Focus menulis kamu menerima 25% damage lebih selama 1 turn.",
+          "Turn 2, Guard. Peluang block naik 100% untuk 1 turn. Serangan yang kamu tahan mengisi mana sampai 55 dari 55 dan Grit sampai 40.",
+          "Turn 3, Whirlwind Slashes. Mana turun dari 55 ke 5, damage-nya 40% lebih besar dari Grit, dan kedua musuh mati.",
+        ],
+        en: [
+          "Turn 1, Focus. It is safe, because the first attack on a Warrior is always blocked. The Focus tooltip says you take 25% more damage for 1 turn.",
+          "Turn 2, Guard. Block chance goes up by 100% for 1 turn. The attacks you hold off fill your mana to 55 of 55 and your Grit to 40.",
+          "Turn 3, Whirlwind Slashes. Mana drops from 55 to 5, Grit makes it deal 40% more damage, and both enemies die.",
+        ],
+      },
+      butir: {
+        id: [
+          "Aturan mewtwo1690: jangan pakai Whirlwind kalau Grit atau mana-mu masih rendah, karena hasilnya kecil.",
+          "Sebelum Guard, perkirakan dulu berapa mana yang akan masuk dari block, supaya tidak ada yang terbuang.",
+        ],
+        en: [
+          "mewtwo1690's rule: don't use Whirlwind while your Grit or mana is low, because it does very little then.",
+          "Before you Guard, estimate how much mana the blocks will bring in, so none of it goes to waste.",
+        ],
+      },
+      foto: [
+        g("warrior-turn-1", "Turn 1: Focus", "Turn 1: Focus"),
+        g("warrior-turn-2", "Turn 2: Guard, serangan musuh hampir tidak terasa", "Turn 2: Guard, the enemy attacks barely hurt"),
+        g("warrior-grit", "Grit sesudah Guard: 40% damage lebih", "Grit after the Guard: 40% more damage"),
+        g("warrior-turn-3", "Turn 3: Whirlwind Slashes", "Turn 3: Whirlwind Slashes"),
+      ],
+    },
+    {
       nama: t("Urutan skill lawan boss", "Skill order against bosses"),
       id: "Untuk level 8 ke atas. SinonPFS menulisnya sebagai urutan umum, dan urutan ini paling berguna lawan boss:",
       en: "For level 8 and up. SinonPFS wrote it as a general order, and it is most useful against bosses:",

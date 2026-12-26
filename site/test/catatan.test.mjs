@@ -233,6 +233,9 @@ test("Butir, langkah, dan gambar di Panduan: lengkap di dua bahasa, dan filenya 
     }
   }
   assert.ok(gambar > 220, String(gambar));
+  // Tips tambahan ditulis sesudah langkahnya, jadi komponennya harus memakai urutan di catatan, bukan urutan tetap.
+  const isi = (await import("node:fs")).readFileSync(new URL("../src/components/IsiBaris.astro", import.meta.url), "utf8");
+  assert.match(isi, /Object\.keys\(b\)\.filter\(\(k\) => \(k === "butir" \|\| k === "langkah"\)/);
   assert.ok(Object.fromEntries(semuaCatatan()).grimwilds.kreditGambar.en.includes("Goated Industries"));
 });
 

@@ -4,13 +4,16 @@
 interface Props { lang: "id" | "en"; b: any }
 const { lang, b } = Astro.props;
 const id = lang === "id";
+// Butir dan langkah tampil sesuai urutan menulisnya di catatan: tips tambahan biasanya ditulis sesudah langkahnya.
+const daftar = Object.keys(b).filter((k) => (k === "butir" || k === "langkah") && b[k]);
 const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month: "short", year: "numeric" });
 ---
 
 {b[lang]}
 {b.warna && <ul class="ib-warna">{b.warna.map(([n, rgb]) => <li><span style={`background:rgb(${rgb})`}></span>{n}{" "}<code>{rgb.replaceAll(",", ", ")}</code></li>)}</ul>}
-{b.butir && <ul class="ib-butir">{b.butir[lang].map((x) => <li>{x}</li>)}</ul>}
-{b.langkah && <ol class="ib-butir">{b.langkah[lang].map((x) => <li>{x}</li>)}</ol>}
+{daftar.map((k) => k === "langkah"
+  ? <ol class="ib-butir">{b.langkah[lang].map((x) => <li>{x}</li>)}</ol>
+  : <ul class="ib-butir">{b.butir[lang].map((x) => <li>{x}</li>)}</ul>)}
 {b.foto && (
   <div class="ib-gal">
     {b.foto.map((g) => (

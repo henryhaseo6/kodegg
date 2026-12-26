@@ -240,7 +240,7 @@ export const rogue = {
         en: [
           "Mark Deep Sheath at the Deck of Fortune. Marking Legendaries needs tier II.",
           "Keep your burns and rerolls for boon drafts from bosses, where Legendaries show up far more often. In the forest those are the mine boss, the Yeti and the zone's last boss. In the Hollow it is every boss.",
-          "Burn every wrong Legendary in that draft. With Ash Reading the replacement has at least the same rarity.",
+          "Burn every wrong Legendary in that draft. With Ash Reading the replacement usually has at least the same rarity, but it can also be a Bargain.",
           "If it still doesn't show up, leave the draft open until the next camp and use the Lectern's reroll.",
         ],
       },
@@ -286,6 +286,32 @@ export const rogue = {
           "Only spread knives when you are sure something will die. If in doubt, put them all on one enemy.",
         ],
       },
+    },
+    {
+      nama: t("Cara membagi pisau ke beberapa musuh", "How to split your knives between enemies"),
+      id: "Fan of Blades tidak langsung terlempar waktu kamu klik. Kamu bisa membagi pisaunya dulu ke beberapa musuh, dan beberapa pemain di diskusi baru tahu ini belakangan.",
+      en: "Fan of Blades does not fly off as soon as you click it. You can split the knives between several enemies first, and some players in the thread only found this out late.",
+      langkah: {
+        id: [
+          "Klik Fan of Blades. Di atas bar skill muncul tulisan send knives (0 of 6).",
+          "Klik musuh satu kali untuk tiap pisau. Di atas musuhnya tertulis nomor pisau terakhir yang kamu kirim ke dia, misalnya Knife 4 of 6.",
+          "Klik Fan of Blades sekali lagi untuk melempar semuanya.",
+        ],
+        en: [
+          "Click Fan of Blades. The line send knives (0 of 6) appears above the skill bar.",
+          "Click an enemy once for each knife. The text above it shows the number of the last knife you sent there, for example Knife 4 of 6.",
+          "Click Fan of Blades once more to throw them all.",
+        ],
+      },
+      butir: {
+        id: ["Saran zutokaka tanggal 25 Desember: kirim hampir semua pisau ke target pertama, dan sisakan satu untuk musuh yang terlalu jauh untuk kena pantulan.", "Contoh di gambar, dari klip zutokaka 4 Desember: enam pisau dibagi ke tiga musuh yang sudah penuh Bleed. Ketiganya mati dalam satu lemparan. Angka damage-nya dari sebelum Christmas Update."],
+        en: ["zutokaka's advice of 25 December: send nearly all your knives to the first target, and keep one for an enemy too far away to be hit by a bounce.", "The example in the pictures, from a clip by zutokaka on 4 December: six knives split between three enemies that already carry Bleed. All three die in one throw. The damage numbers are from before the Christmas Update."],
+      },
+      foto: [
+        g("rogue-knives-bar", "Tulisan di atas bar skill waktu membagi pisau", "The line above the skill bar while you split the knives"),
+        g("rogue-knives-1", "Nomor pisau di atas tiap musuh", "The knife number above each enemy"),
+        g("rogue-knives-2", "Hasilnya: Hemorrhage di semua musuh sekaligus", "The result: Hemorrhages on every enemy at once"),
+      ],
     },
     { nama: t("Sebelum level 6", "Before level 6"), id: "Kamu belum punya Fan of Blades, jadi ulangi saja Stealth dan Backstab. Kalau tetap memakai jalur Bleed: Focus, Pin Pointed Strikes, lalu Backstab.", en: "You don't have Fan of Blades yet, so just loop Stealth and Backstab. If you are on the Bleed path anyway: Focus, Pin Pointed Strikes, then Backstab." },
     {

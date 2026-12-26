@@ -1,7 +1,7 @@
 // Build Paladin untuk halaman panduan Grimwilds. Bahan: utas #builds "General Paladin Guide" (normalperson2_u, 15
 // Desember), "Jane Paladin's", "Solo Paladin Build (Dps)", "Build By Sumire_l", dan obrolannya sampai
 // 25 Desember. Ditambah dari ekspor ketiga: "Paladin Solo Build" (SecLiQ, dengan Google Doc-nya), "Paladin Horse build"
-// (WeRT_1080), dan utas tank Kyluvia, sampai 26 Desember.
+// (WeRT_1080), dan utas tank Kyluvia, sampai 26 Desember. Contoh fight dari klip 80shinyonly di utas Horse build.
 // Teks efek dari tooltip di screenshot pemain, perubahan angka dari catatan patch resmi 3, 16, dan 21 Desember.
 import { g, t } from "./grimwilds-gambar.mjs";
 
@@ -43,16 +43,18 @@ export const paladin = {
           "Zeal untuk menyerang: skill holy-mu memasang Holy Flame, dan skill penutup meledakkannya.",
           "Aegis untuk bertahan: musuh lebih sering mengincarmu, damage yang kamu terima turun, dan skill-mu menyembuhkan tim.",
           "Pindah ke Aegis langsung menyembuhkan orang yang paling terluka di tim, bisa teman atau kamu sendiri, sebesar 6% HP maksimalnya, ditambah 0,3% untuk setiap poin Faith-mu.",
+          "Warna pedangnya menunjukkan stance: emas berarti Zeal, perak berarti Aegis. Angka Threat-mu 100 di Zeal dan 200 di Aegis.",
           "Teruslah berpindah, apa pun peranmu. Heal, ward, dan bonus damage keluar waktu kamu berpindah, bukan waktu diam di satu stance.",
         ],
         en: [
           "Zeal is for attacking: your holy skills put Holy Flame on enemies, and your finishers set it off.",
           "Aegis is for defending: enemies target you more often, you take less damage, and your skills heal the team.",
           "Switching to Aegis at once heals whoever is most wounded in the team, an ally or yourself, for 6% of their max health, plus 0.3% for each point of your Faith.",
+          "The colour of the sword shows your stance: gold means Zeal, silver means Aegis. Your Threat reads 100 in Zeal and 200 in Aegis.",
           "Keep switching, whatever your role. The heal, the ward and the damage bonus come from the switch, not from sitting in one stance.",
         ],
       },
-      foto: [g("paladin-skill-bar", "Pedang di tengah atas adalah tombol pindah stance. Angka di bawah skill adalah biaya mananya", "The sword at the top centre switches your stance. The number under each skill is its mana cost", true)],
+      foto: [g("paladin-skill-bar", "Pedang di tengah atas adalah tombol pindah stance. Angka di bawah skill adalah biaya mananya", "The sword at the top centre switches your stance. The number under each skill is its mana cost", true), g("paladin-stance-zeal", "Pedang emas: kamu di Zeal", "Gold sword: you are in Zeal"), g("paladin-stance-aegis", "Pedang perak: kamu di Aegis", "Silver sword: you are in Aegis")],
     },
     {
       nama: t("Guard untuk pindah stance", "Switching with Guard"),
@@ -541,6 +543,54 @@ export const paladin = {
           "Save Rebuke for the turn before a big hit.",
         ],
       },
+      foto: [g("paladin-final-judgement", "Tooltip Final Judgement, 25 Desember", "Final Judgement tooltip, 25 December"), g("paladin-rebuke", "Tooltip Rebuke, 25 Desember", "Rebuke tooltip, 25 December")],
+    },
+    {
+      nama: t("Contoh di fight: Oriel dan Sable, solo", "In a real fight: Oriel and Sable, solo"),
+      id: "Dari klip 80shinyonly, 25 Desember: boss akhir zona pertama di Dread 43, sendirian. Selesai dalam 10 ronde, dan HP-nya penuh di akhir. Dia level 9 dengan 16 Str, 15 Con, 4 Faith, 138 HP, dan boon Paragon. Urutannya sama dengan siklus di atas:",
+      en: "From a clip by 80shinyonly, 25 December: the boss at the end of the first zone, alone at Dread 43. It took 10 rounds and ended at full health. The character is level 9 with 16 Str, 15 Con, 4 Faith, 138 health and the Paragon boon. The order is the cycle above:",
+      langkah: {
+        id: [
+          "Pindah dua kali (mana naik dari 10 ke 20), lalu Smiting Blow gratis ke Grim Huntsman, anak buah Oriel.",
+          "Consecrate, 25 mana. Oriel turun dari 540 ke 489 HP.",
+          "Pindah dua kali, lalu Rebuke gratis. Oriel turun dari 472 ke 384, dan serangannya 20% lebih lemah selama 2 turn.",
+          "Smiting Blow biasa, 15 mana. Oriel turun dari 379 ke 278.",
+          "Masuk Zeal, lalu Final Judgement dengan 8 Holy Flame di Oriel: 152,6 dan 290,1 damage. Sisa 271 HP-nya habis.",
+          "Sable masuk, dan siklusnya diulang. Pindah dua kali, Smiting Blow gratis: Sable turun dari 574 ke 438.",
+          "Consecrate: dari 433 ke 340.",
+          "Masuk Zeal, Rebuke gratis: dari 340 ke 225. Kali ini dia tidak balik ke Aegis.",
+          "Final Judgement: dari 217 ke 30, dan Sable masuk Last Stand.",
+          "Guard. Setelah itu Last Stand selesai dan fight-nya menang.",
+        ],
+        en: [
+          "Double switch (mana goes from 10 to 20), then a free Smiting Blow on the Grim Huntsman, Oriel's helper.",
+          "Consecrate, 25 mana. Oriel drops from 540 to 489 health.",
+          "Double switch, then a free Rebuke. Oriel drops from 472 to 384 and hits 20% weaker for 2 turns.",
+          "A normal Smiting Blow, 15 mana. Oriel drops from 379 to 278.",
+          "Enter Zeal, then Final Judgement with 8 Holy Flame on Oriel: 152.6 and 290.1 damage. That takes the last 271 health.",
+          "Sable enters and the cycle starts again. Double switch, free Smiting Blow: Sable drops from 574 to 438.",
+          "Consecrate: from 433 to 340.",
+          "Enter Zeal, free Rebuke: from 340 to 225. This time there is no switch back to Aegis.",
+          "Final Judgement: from 217 to 30, and Sable enters his Last Stand.",
+          "Guard. After that the Last Stand is over and the fight is won.",
+        ],
+      },
+      butir: {
+        id: [
+          "Passive Tempered mengembalikan 5 mana tiap pindah stance, jadi pindah dua kali memberi 10. Itu yang membayar Consecrate dan Final Judgement.",
+          "Di ronde 7 dia tetap menyerang walau Sable mengumumkan Kneel, dan HP-nya tetap penuh. Kalau HP-mu kecil, turuti saja larangannya.",
+        ],
+        en: [
+          "The Tempered passive gives back 5 mana per stance switch, so a double switch gives 10. That is what pays for Consecrate and Final Judgement.",
+          "In round 7 the attack goes through although Sable has called Kneel, and the health bar stays full. If you have little health, follow the rule instead.",
+        ],
+      },
+      foto: [
+        g("paladin-fight-consecrate", "Ronde 2: Consecrate mengenai semua musuh dan memberimu heal", "Round 2: Consecrate hits every enemy and heals you"),
+        g("paladin-fight-rebuke", "Ronde 3: Rebuke gratis setelah pindah dua kali", "Round 3: a free Rebuke after the double switch"),
+        g("paladin-fight-oriel", "Ronde 5: Final Judgement meledakkan 8 Holy Flame", "Round 5: Final Judgement sets off 8 Holy Flame"),
+        g("sable-last-stand", "Ronde 9: Sable tinggal 30 HP dan masuk Last Stand", "Round 9: Sable is down to 30 health and enters his Last Stand"),
+      ],
     },
     {
       nama: "Party",
