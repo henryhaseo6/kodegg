@@ -293,7 +293,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
         ) : isiPanduan.length > 0 && (
           <section class="gp-blk">
             <h2 class="gp-lbl">{id ? `Di Panduan ${N}` : `In the ${N} guide`}</h2>
-            <ul class="hg-k3">{isiPanduan.slice(0, 6).map((x) => <li><a href={`${subPaths(game.dasar, "panduan")[lang]}#${x.j}`}>{x.h}</a></li>)}</ul>
+            <ul class="hg-k3 hg-baris">{isiPanduan.slice(0, 6).map((x) => <li><a href={`${subPaths(game.dasar, "panduan")[lang]}#${x.j}`}>{x.h}</a></li>)}</ul>
           </section>
         )}
         <AdSlot kind="side" lang={lang} iklan />
@@ -326,7 +326,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   .hg-fg img { display: block; width: 100%; height: auto; border: 1px solid var(--line3); }
   .hg-fg figcaption { margin-top: 4px; font-size: 13px; font-weight: 400; color: var(--muted); }
   .hg-lompat { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: baseline; margin: 18px 0; font-size: 14px; }
-  .hg-lompat > span { flex-basis: 100%; color: var(--muted); }
+  .hg-lompat > span { flex-basis: 100%; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 15px; color: #fff; }
   .hg-isi .hg-lompat a { padding: 4px 10px; border: 1px solid var(--line3); color: var(--txt); text-decoration: none; }
   .hg-isi .hg-lompat a:hover { border-color: var(--acc); color: #fff; }
   .hg-isi .hg-sumber { font-size: 14px; color: var(--muted); }
@@ -361,6 +361,9 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   .hg-k3 code { display: block; font-family: var(--mono); font-size: 13.5px; font-weight: 700; color: #fff; overflow-wrap: anywhere; }
   .hg-k3 a { color: var(--txt); text-decoration: none; }
   .hg-k3 a:hover { color: var(--acc); }
+  .hg-baris { gap: 6px; }
+  .hg-baris li { display: flex; gap: 8px; }
+  .hg-baris li::before { content: "›"; flex: none; font-weight: 700; color: var(--gp-garis, var(--acc)); }
   .hg-k3 span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13px; color: var(--muted); }
   .hg-semua { text-align: center; text-decoration: none; }
   @media (max-width: 760px) {
