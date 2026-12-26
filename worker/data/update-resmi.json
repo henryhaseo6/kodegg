@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:08:02.460Z",
+ "updatedAt": "2026-12-26T16:11:59.588Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -828,6 +828,44 @@
    }
   ],
   "anime-pixel-legends": [
+   {
+    "id": "1586413631795626047",
+    "waktu": "2026-12-26T16:00:13.646Z",
+    "url": "https://discord.com/channels/1571332677007704127/1571333480300945448/1586413336877207725",
+    "jenis": "update",
+    "kode": [
+     "MASKSANDREAPERS"
+    ],
+    "judul": {
+     "id": "Guild Rework",
+     "en": "Guild Rework"
+    },
+    "isi": {
+     "id": "Guild naik sampai Level 75 dengan 15 Guild Skills, ada Reaper Season dengan Guild Pass, Owl Empress Raid menggantikan Twin Devils, dan Awakening Stones menggantikan Mythic medals.",
+     "en": "Guilds now level up to 75 with 15 Guild Skills, Reaper Season adds a Guild Pass, the Owl Empress Raid replaces Twin Devils, and Awakening Stones replace Mythic medals."
+    },
+    "rincian": {
+     "id": [
+      "Guilds: progression sampai Level 75, 15 Guild Skills dalam tiga skill tree, Daily Guild Quests, dan check-in rewards yang lebih baik",
+      "Guild lainnya: Guild-wide boosts, shared equipment, Weekly Guild Bosses, rankings kompetitif, dan Guild Shop yang dirombak",
+      "Reaper Season: Guild Pass 30 tier dengan reward yang bisa diulang",
+      "Reaper Season baru: Mythic Dragonfire Brawler, pet Secret Reaper Raven, Reaper equipment set, dan Reaper Chests dengan Absolute Despair",
+      "Owl Empress Raid: raid dua fase yang menggantikan Twin Devils, dengan 5 equipment baru dan Secret Mask of the Owl Empress",
+      "Awakening Stones: menggantikan Mythic medals, didapat dari Raids dan Infinite Mode",
+      "Awakening: awakening Masks and Reapers terbuka, plus reward koleksi Pet, Charm, dan Equipment yang baru"
+     ],
+     "en": [
+      "Guilds: progression up to Level 75, 15 Guild Skills across three skill trees, Daily Guild Quests and improved check-in rewards",
+      "More guild changes: Guild-wide boosts, shared equipment, Weekly Guild Bosses, competitive rankings and a reworked Guild Shop",
+      "Reaper Season: a 30-tier Guild Pass with repeatable rewards",
+      "New in Reaper Season: Mythic Dragonfire Brawler, Secret Reaper Raven pet, Reaper equipment set and Reaper Chests featuring Absolute Despair",
+      "Owl Empress Raid: a two-phase raid replacing Twin Devils, with five new equipment pieces and the Secret Mask of the Owl Empress",
+      "Awakening Stones: replace Mythic medals and are farmed through Raids and Infinite Mode",
+      "Awakenings: Masks and Reapers awakenings unlocked, plus new Pet, Charm and Equipment collection rewards"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586026724750004386",
     "waktu": "2026-12-25T14:23:26.628Z",
@@ -12283,7 +12321,9 @@
   "1586413279641733500": "4ee5ddea9613",
   "1586413279641928697": "aa592af86bf0",
   "1586411718219923487": "f9128c664bcb",
-  "1586413285748693705": "dad225d76f74"
+  "1586413285748693705": "dad225d76f74",
+  "1586413736678264933": "a36ab3fbd829",
+  "1586413631795626047": "592a0e708c37"
  },
  "ditahan": []
 }
