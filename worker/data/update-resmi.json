@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:12:11.336Z",
+ "updatedAt": "2026-12-26T18:15:44.822Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -187,6 +187,20 @@
    }
   ],
   "1-huss-training": [
+   {
+    "id": "1586435948991443956",
+    "waktu": "2026-12-26T17:30:04.794Z",
+    "url": "https://www.roblox.com/events/7096417296589128258",
+    "jenis": "update",
+    "judul": {
+     "id": "UPDATE 5: RANKED DUELS, TRADING, dan WORLD 4",
+     "en": "UPDATE 5: RANKED DUELS, TRADING and WORLD 4"
+    },
+    "isi": {
+     "id": "Pemain mendapat RANKED DUELS dengan reward, fitur TRADING, dan WORLD 4. Ada pula aura baru serta perbaikan bug.",
+     "en": "Players get RANKED DUELS with rewards, TRADING and WORLD 4. New auras and bug fixes are included too."
+    }
+   },
    {
     "id": "1584239060636789089",
     "waktu": "2026-12-20T16:00:25.794Z",
@@ -1756,6 +1770,20 @@
    }
   ],
   "bluelock": [
+   {
+    "id": "1586443597350823471",
+    "waktu": "2026-12-26T18:00:28.305Z",
+    "url": "https://www.roblox.com/events/2419513988189651555",
+    "jenis": "update",
+    "judul": {
+     "id": "Master Style baru untuk Chris Prince",
+     "en": "New Master Style for Chris Prince"
+    },
+    "isi": {
+     "id": "MASTER Chris Prince Style hadir sebagai Master Style baru dalam rangka Christmas.",
+     "en": "MASTER Chris Prince Style arrives as a new Master Style for Christmas."
+    }
+   },
    {
     "id": "1586081177982009696",
     "waktu": "2026-12-25T18:00:20.794Z",
@@ -3761,6 +3789,22 @@
       "Advent Calendar: stays open to catch up on missed days",
       "Bug fixes: mouse getting locked when selecting a Runner or choosing between Chicken and Hero, and the Heroes vs Anime arrow pointing to the wrong place in The Gym"
      ]
+    },
+    "besar": true
+   },
+   {
+    "id": "1586443596780282164",
+    "waktu": "2026-12-26T18:00:28.169Z",
+    "url": "https://www.roblox.com/events/8893392042118480490",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "SUPERHEROES vs ANIME",
+     "en": "SUPERHEROES vs ANIME"
+    },
+    "isi": {
+     "id": "Pilih Team Anime atau Team Superheroes untuk membela Huss Valley di event Anime vs Superheroes. Hadiahnya knife, ability, dan emote bertema Heroes.",
+     "en": "Pick Team Anime or Team Superheroes to defend Huss Valley in the Anime vs Superheroes event. Rewards are knives, abilities and emotes inspired by the Heroes."
     },
     "besar": true
    },
@@ -8364,6 +8408,21 @@
   ],
   "slap-volleyball": [
    {
+    "id": "1586443478631193650",
+    "waktu": "2026-12-26T18:00:00.000Z",
+    "url": "https://www.roblox.com/events/7147622138116178585",
+    "jenis": "update",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "NEW YEAR UPDATE: mode harian dan 2X COINS",
+     "en": "NEW YEAR UPDATE: daily modes and 2X COINS"
+    },
+    "isi": {
+     "id": "Hingga 2 Januari, SNOWBALL, MEGA MITTENS, dan GIFT DROP bergantian tiap hari pukul 1 PM ET lewat PLAY. Ada 2X COINS sementara dan NEW YEAR EDITION dengan golden dragon saat mencetak poin.",
+     "en": "Until January 2, SNOWBALL, MEGA MITTENS and GIFT DROP rotate daily at 1 PM ET under PLAY. There are temporary 2X COINS and a NEW YEAR EDITION golden dragon when you score."
+    }
+   },
+   {
     "id": "1583906763571721888",
     "waktu": "2026-12-19T18:00:00.000Z",
     "url": "https://www.roblox.com/events/5110376024770741003",
@@ -11042,27 +11101,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1586050988757558299",
-   "waktu": "2026-12-25T16:00:23.122Z",
-   "game": "eat-1-million-cookies",
-   "platform": "roblox",
-   "server": "Eat 1 Million Cookies (event Roblox)",
-   "url": "https://www.roblox.com/events/1237325409656373841",
-   "situs": true,
-   "event": true,
-   "cuplikan": "SANTA IS HERE! 🎅 SAVE SANTA + ADMIN HOURS! 🎄 Christmas Events END January 2nd ⭐ 3X ADMIN HOURS ALL WEEKEND: Live countdown in-game! 🎅 Santa is MISSING! Talk to the elves in spawn to find him! 🌌 NEW Void Class, the best class yet! - Think you can roll it? ❓ CHAPTER 2 JANUARY 2nd, ARE YOU READY?! ",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "10MVISITS",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583278864787046412": "6049c514c1d8",
   "1583462037894336583": "042b03d59d0c",
@@ -12632,7 +12671,15 @@
   "1586444045692178525": "105647c5ba48",
   "1586444299229470790": "a783df47b2bd",
   "1586444992195469343": "913751ef78f5",
-  "1586445052551364670": "0bdbc9ada26c"
+  "1586445052551364670": "0bdbc9ada26c",
+  "1586443478631329740": "31d129a13f36",
+  "1586443645194857484": "9f7ddcbd554d",
+  "1586443568275748486": "9f5fbf82bdd4",
+  "1586443597350823471": "36666116c7ae",
+  "1586443478631193650": "3f6eeab34a5b",
+  "1586435948991443956": "11d5e197c20b",
+  "1586443711519423932": "573657f24280",
+  "1586443596780282164": "e96f6a460bea"
  },
  "ditahan": []
 }

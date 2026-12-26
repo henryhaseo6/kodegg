@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:22:50.201Z",
+ "updatedAt": "2026-12-26T18:01:20.806Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -35,28 +35,13 @@
   "1584114733475438642": "1586433042572910664",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586432383551414429",
+  "1584636479571886150": "1586434184677695650",
   "1584951581517021235": "1586357546480967821",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584548821029883919",
-   "waktu": "2026-12-21T12:05:07.145Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584542230595768362",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "It's just common sense not everyone will get it 😂",
-   "ai": true
-  },
   {
    "id": "1584548864080347187",
    "waktu": "2026-12-21T12:08:55.732Z",
@@ -15834,7 +15819,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The January Exquisite Collection event is coming soon! The brand-new Collector skin Ixia \"Gilded Warden\" will be available! Tap the video for a sneak peek at its visual effects. Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day usin",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586426532589600962",
@@ -16016,6 +16002,18 @@
    "kandidat": [],
    "cuplikan": "### 🏅 FREE 2X MONEY > `GOLDENWEEK` → 2x Money for 5 min!",
    "ai": true
+  },
+  {
+   "id": "1586434184677695650",
+   "waktu": "2026-12-26T17:23:04.149000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586413336809967657",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The January Exquisite Collection event is coming soon! The brand-new Collector skin Ixia \"Gilded Warden\" will be available! Tap the video for a sneak peek at its visual effects. Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day usin"
   }
  ]
 }

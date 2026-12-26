@@ -1,6 +1,313 @@
 {
  "v": 1,
  "game": {
+  "roblox:anime-pixel-legends": {
+   "nama": "Anime Pixel Legends",
+   "slug": "anime-pixel-legends",
+   "pemain": 1255872,
+   "jenis": "baru",
+   "sejak": "2026-12-26T16:18:27.556Z",
+   "kode": [
+    {
+     "code": "MASKSANDREAPERS",
+     "reward": "100K Gems + 1,500 Awakening Stones",
+     "baru": true,
+     "resmi": true,
+     "s": "cd86eba39c",
+     "putusan": "ok"
+    },
+    {
+     "code": "CONTRACTQUEEN",
+     "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
+     "resmi": true,
+     "s": "98325cd692",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MASKSANDREAPERS",
+     "reward": "100K Gems + 1,500 Awakening Stones",
+     "sejak": "2026-12-26T16:13:01.081Z",
+     "resmi": true,
+     "date": "2026-12-26T16:13:01.081Z"
+    }
+   ]
+  },
+  "roblox:snipe-for-animals": {
+   "nama": "Snipe For Animals",
+   "slug": "snipe-for-animals",
+   "pemain": 150595,
+   "jenis": "baru",
+   "sejak": "2026-12-26T17:29:34.054Z",
+   "kode": [
+    {
+     "code": "GOLDENWEEK",
+     "reward": "2x Money for 5 min",
+     "baru": true,
+     "resmi": true,
+     "s": "c25ddc3e4d",
+     "putusan": "ok"
+    },
+    {
+     "code": "CANDYCANES",
+     "reward": "2x Training for 5 min",
+     "baru": true,
+     "resmi": true,
+     "s": "eab6dee53d",
+     "putusan": "ok"
+    },
+    {
+     "code": "GUNDRIP",
+     "reward": "2x Money for 5 minutes",
+     "resmi": true,
+     "s": "328e4472e5",
+     "putusan": "ok"
+    },
+    {
+     "code": "KING",
+     "reward": "2x Training for 5 minutes",
+     "resmi": true,
+     "s": "b5d5deb952",
+     "putusan": "ok"
+    },
+    {
+     "code": "R4NG3",
+     "reward": "2x Training for 5 minutes",
+     "resmi": true,
+     "s": "d3aef8d30c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "CANDYCANES",
+     "reward": "2x Training for 5 min",
+     "sejak": "2026-12-26T17:17:56.196Z",
+     "resmi": true,
+     "date": "2026-12-26T17:17:56.196Z"
+    },
+    {
+     "code": "GOLDENWEEK",
+     "reward": "2x Money for 5 min",
+     "sejak": "2026-12-26T17:18:19.700Z",
+     "resmi": true,
+     "date": "2026-12-26T17:18:19.700Z"
+    }
+   ]
+  },
+  "roblox:fish-for-secret-animals": {
+   "nama": "Fish for Secret Animals",
+   "slug": "fish-for-secret-animals",
+   "pemain": 12936,
+   "jenis": "baru",
+   "sejak": "2026-12-26T15:35:13.462Z",
+   "kode": [
+    {
+     "code": "ROCKET",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "c71269a46d",
+     "putusan": "ok"
+    },
+    {
+     "code": "FIREWORKS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "72d8df925e",
+     "putusan": "ok"
+    },
+    {
+     "code": "SPARKLER",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "a612f452de",
+     "putusan": "ok"
+    },
+    {
+     "code": "BOOM",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "e1a6fd86c2",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANTA",
+     "reward": "10 AA Tokens",
+     "resmi": true,
+     "s": "2477da66a8",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "3 Presents Baits",
+     "resmi": true,
+     "s": "35964c9e83",
+     "putusan": "ok"
+    },
+    {
+     "code": "SNOWDAY",
+     "reward": "1 Jackpot Bait",
+     "resmi": true,
+     "s": "867208a5a8",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6",
+     "reward": "3 Rainbow Worms",
+     "resmi": true,
+     "s": "a367496dec",
+     "putusan": "ok"
+    },
+    {
+     "code": "MEGAFISH",
+     "reward": "1 Jackpot Bait",
+     "resmi": true,
+     "s": "6dd0551929",
+     "putusan": "ok"
+    },
+    {
+     "code": "KRAKEN",
+     "reward": "2 Neptune's Pearls",
+     "resmi": true,
+     "s": "fe21e7bcd0",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "ROCKET",
+     "reward": "",
+     "sejak": "2026-12-26T15:04:47.029Z",
+     "resmi": true,
+     "date": "2026-12-26T15:04:47.029Z"
+    },
+    {
+     "code": "FIREWORKS",
+     "reward": "",
+     "sejak": "2026-12-26T15:04:47.029Z",
+     "resmi": true,
+     "date": "2026-12-26T15:04:47.029Z"
+    },
+    {
+     "code": "SPARKLER",
+     "reward": "",
+     "sejak": "2026-12-26T15:04:47.029Z",
+     "resmi": true,
+     "date": "2026-12-26T15:04:47.029Z"
+    },
+    {
+     "code": "BOOM",
+     "reward": "",
+     "sejak": "2026-12-26T15:04:47.029Z",
+     "resmi": true,
+     "date": "2026-12-26T15:04:47.029Z"
+    }
+   ]
+  },
+  "roblox:arise-crossover": {
+   "nama": "Arise Crossover",
+   "slug": "arise-crossover",
+   "pemain": 2354,
+   "jenis": "baru",
+   "sejak": "2026-12-26T15:35:13.462Z",
+   "kode": [
+    {
+     "code": "FROZENTHRONE",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "ea8ee99f1e",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRYMONARCHS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "cd27573fc8",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERFALLS",
+     "reward": "Gems, Cash, Tickets, and more",
+     "resmi": true,
+     "s": "e390af2cb1",
+     "putusan": "ok"
+    },
+    {
+     "code": "HEAVENSGATE",
+     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+     "resmi": true,
+     "s": "c47779479a",
+     "putusan": "ok"
+    },
+    {
+     "code": "FINALARISE",
+     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+     "resmi": true,
+     "s": "aaf35a3801",
+     "putusan": "ok"
+    },
+    {
+     "code": "FINALMONARCH",
+     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+     "resmi": true,
+     "s": "ed1d849efc",
+     "putusan": "ok"
+    },
+    {
+     "code": "ARCHITECT",
+     "reward": "250 Tickets, 1,250 Soul Candy, 4 Legendary Cores, 4 Potion Bundles, 10 Spins, Gems Packs, and a Cash Pack",
+     "resmi": true,
+     "s": "024e8f97bc",
+     "putusan": "ok"
+    },
+    {
+     "code": "LABYRINTH",
+     "reward": "1,000 Soul Candy, 3 Ultimate Rank Up Runes, 150 Mythical Dust, 3 Arise Potions, and 3 Gems Pack 2",
+     "resmi": true,
+     "s": "b3d71b4285",
+     "putusan": "ok"
+    },
+    {
+     "code": "ECLIPSE",
+     "reward": "3 Halloween Keys, 1,000 Soul Candies, 1 Gems Pack 3, 1 Cash Pack 3, 3 Legendary Core, 1 Spin 5x, and 4 Potion Bundle",
+     "resmi": true,
+     "s": "6723944944",
+     "putusan": "ok"
+    },
+    {
+     "code": "TOTALECLIPSE",
+     "reward": "800 Soul Candies, 3 Double Dungeon Runes, 2 Gems Pack 2, 2 Cash pack 2, and 3 Weapon Potions",
+     "resmi": true,
+     "s": "677787029c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "FROZENTHRONE",
+     "reward": "",
+     "denSejak": "2026-12-26T15:43:18.906Z",
+     "firstSeenAt": "2026-12-26T16:53:16.000Z",
+     "resmi": true,
+     "date": "2026-12-26T15:00:00.000Z"
+    },
+    {
+     "code": "MERRYMONARCHS",
+     "reward": "",
+     "denSejak": "2026-12-26T15:43:18.906Z",
+     "firstSeenAt": "2026-12-26T16:53:16.000Z",
+     "resmi": true,
+     "date": "2026-12-26T15:00:00.000Z"
+    }
+   ]
+  },
   "roblox:draw-to-score": {
    "nama": "Draw to Score!",
    "slug": "draw-to-score",
@@ -45,6 +352,95 @@
      "firstSeenAt": "2026-12-26T15:01:57.372Z",
      "resmi": true,
      "date": "2026-12-26T15:01:57.372Z"
+    }
+   ]
+  },
+  "roblox:anime-fighters-simulator": {
+   "nama": "Anime Fighters",
+   "slug": "anime-fighters-simulator",
+   "pemain": 865,
+   "jenis": "baru",
+   "sejak": "2026-12-26T15:35:13.462Z",
+   "kode": [
+    {
+     "code": "CLANSHOP",
+     "reward": null,
+     "baru": true,
+     "s": "82154ad8a8",
+     "putusan": "ok"
+    },
+    {
+     "code": "CLANS",
+     "reward": "Boss Rush Tokens",
+     "s": "a046244910",
+     "putusan": "ok"
+    },
+    {
+     "code": "BOSSRUSH",
+     "reward": "Boss Rush Tokens",
+     "s": "d66d455f33",
+     "putusan": "ok"
+    },
+    {
+     "code": "SKINMASTER",
+     "reward": "Illusion Tickets",
+     "s": "b5ce4c7803",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHAOSKINGDOM",
+     "reward": null,
+     "s": "31255c490f",
+     "putusan": "ok"
+    },
+    {
+     "code": "SWORDSANCTUM",
+     "reward": null,
+     "s": "c5c7943fc4",
+     "putusan": "ok"
+    },
+    {
+     "code": "NEONCITY",
+     "reward": "Boosts, Tokens, Gear, and Many Other Rewards",
+     "s": "ac04068d8d",
+     "putusan": "ok"
+    },
+    {
+     "code": "TEMPEST",
+     "reward": null,
+     "s": "d1b09c56f2",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORNOCODEHALLOWEEN!",
+     "reward": null,
+     "s": "ab8ff01ea4",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAPPYHALLOWEEN!",
+     "reward": null,
+     "s": "932c524bc5",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "anime-fighters-simulator",
+     "gameName": "Anime Fighters",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-fighters"
+     },
+     "code": "CLANSHOP",
+     "date": "2026-12-26T15:04:10.406Z",
+     "verified": false,
+     "firstSeenAt": "2026-12-26T15:22:46.026Z",
+     "fetchedAt": "2026-12-26T15:22:46.026Z",
+     "reward": ""
     }
    ]
   },
@@ -497,6 +893,79 @@
     }
    ]
   },
+  "roblox:1-huss-training": {
+   "nama": "+1 Huss Training",
+   "slug": "1-huss-training",
+   "pemain": 526,
+   "jenis": "baru",
+   "sejak": "2026-12-26T16:59:58.543Z",
+   "kode": [
+    {
+     "code": "UPDATE5",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d9ae1a5cb0",
+     "putusan": "ok"
+    },
+    {
+     "code": "TRADING",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "5460728145",
+     "putusan": "ok"
+    },
+    {
+     "code": "DUELS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "2d34d4d2df",
+     "putusan": "ok"
+    },
+    {
+     "code": "CUTSCENES",
+     "reward": null,
+     "resmi": true,
+     "s": "54061c54e8",
+     "putusan": "ok"
+    },
+    {
+     "code": "GETHUSSING",
+     "reward": null,
+     "resmi": true,
+     "s": "4b7bd800d5",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "UPDATE5",
+     "reward": "",
+     "denSejak": "2026-12-26T17:00:24.857Z",
+     "firstSeenAt": "2026-12-26T17:02:04.656Z",
+     "resmi": true,
+     "date": "2026-12-26T16:53:16.000Z"
+    },
+    {
+     "code": "TRADING",
+     "reward": "",
+     "denSejak": "2026-12-26T17:00:24.857Z",
+     "firstSeenAt": "2026-12-26T17:02:04.656Z",
+     "resmi": true,
+     "date": "2026-12-26T16:53:16.000Z"
+    },
+    {
+     "code": "DUELS",
+     "reward": "",
+     "denSejak": "2026-12-26T17:00:24.857Z",
+     "firstSeenAt": "2026-12-26T17:02:04.656Z",
+     "resmi": true,
+     "date": "2026-12-26T16:53:16.000Z"
+    }
+   ]
+  },
   "roblox:the-vampire-legacies-2": {
    "nama": "The Vampire Legacies 2",
    "slug": "the-vampire-legacies-2",
@@ -536,73 +1005,51 @@
     }
    ]
   },
-  "roblox:anime-pixel-legends": {
-   "nama": "Anime Pixel Legends",
-   "slug": "anime-pixel-legends",
-   "pemain": 1255872,
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 144135,
    "jenis": "baru",
-   "sejak": "2026-12-26T16:18:27.556Z",
+   "sejak": "2026-12-26T16:59:58.543Z",
    "kode": [
     {
-     "code": "MASKSANDREAPERS",
-     "reward": "100K Gems + 1,500 Awakening Stones",
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
      "baru": true,
      "resmi": true,
-     "s": "cd86eba39c",
+     "s": "e2cfb3f747",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Style Spins",
       "resmi": [
        {
-        "asal": "Anime Pixel Legends #codes",
-        "waktu": "2026-12-26T16:13:01.081Z",
-        "url": "https://discord.com/channels/1571332677007704127/1571333509480587365/1586416555733024809",
-        "teks": "MASKSANDREAPERS — 100K Gems, 1,500 Awakening Stones"
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-26T16:29:37.776Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
+        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\n# TEMPORARY CODE\nSERVERS_ARE_SUFFERING = 5 Lucky Style Spins (Expires <t:1798303500:R>)"
        },
        {
-        "asal": "Anime Pixel Legends #update-log",
-        "waktu": "2026-12-26T16:00:13.646Z",
-        "url": "https://discord.com/channels/1571332677007704127/1571333480300945448/1586413336877207725",
-        "teks": "…nt pieces\n- New Secret Mask of the Owl Empress\n💎 Progression\n- Awakening Stones replace Mythic medals\n- Farm Awakening Stones through Raids and Infinite Mode\n- Masks and Reapers awakenings unlocked\n- New Pet, Charm and Equipment collection rewards\n🎁 Codes\n- MASKSANDREAPERS — 100K Gems, 1,500 Awakening Stones\n\n\n<@&1577812744399224963>"
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2026-12-26T16:29:06.142Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+        "teks": "…s!\n\n## 2X LUCKY CONTINUES\nThe **2X Lucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky sp…\n[batas waktu/kuota di pesan yang sama] Expires <t:1798303500:R>!"
        }
       ]
      }
     },
     {
-     "code": "CONTRACTQUEEN",
-     "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
-     "resmi": true,
-     "s": "98325cd692",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MASKSANDREAPERS",
-     "reward": "100K Gems + 1,500 Awakening Stones",
-     "sejak": "2026-12-26T16:13:01.081Z",
-     "resmi": true,
-     "date": "2026-12-26T16:13:01.081Z"
-    }
-   ]
-  },
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 176092,
-   "jenis": "baru",
-   "sejak": "2026-12-26T16:59:58.543Z",
-   "kode": [
-    {
      "code": "BYE_2026",
      "reward": "5 Lucky Ability Spins",
-     "endsAt": "2027-01-09T16:30:00.000Z",
      "baru": true,
      "resmi": true,
-     "s": "f1e262567d",
+     "s": "326bb7724e",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Ability Spins",
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
@@ -622,37 +1069,9 @@
     {
      "code": "ENCHO_IS_BACK",
      "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-09T16:30:00.000Z",
      "baru": true,
      "resmi": true,
-     "s": "16ab9da334",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-26T16:29:37.776Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
-        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\n# TEMPORARY CODE\nSERVERS_ARE_SUFFERING = 5 Lucky Style Spins (Expires <t:1798303500:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #announcements",
-        "waktu": "2026-12-26T16:29:06.142Z",
-        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
-        "teks": "…ucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-09T16:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "3f3ae90610",
+     "s": "26d191d375",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -669,7 +1088,7 @@
         "asal": "Volleyball Legends #announcements",
         "waktu": "2026-12-26T16:29:06.142Z",
         "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
-        "teks": "…s!\n\n## 2X LUCKY CONTINUES\nThe **2X Lucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky sp…\n[batas waktu/kuota di pesan yang sama] Expires <t:1798303500:R>!"
+        "teks": "…ucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
        }
       ]
      }
@@ -698,11 +1117,18 @@
    ],
    "titip": [
     {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "denSejak": "2026-12-26T16:52:37.522Z",
+     "firstSeenAt": "2026-12-26T16:53:16.000Z",
+     "resmi": true,
+     "date": "2026-12-26T16:29:06.142Z"
+    },
+    {
      "code": "BYE_2026",
      "reward": "5 Lucky Ability Spins",
      "denSejak": "2026-12-26T16:52:37.522Z",
      "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "endsAt": "2027-01-09T16:30:00.000Z",
      "resmi": true,
      "date": "2026-12-26T16:29:06.142Z"
     },
@@ -711,1036 +1137,8 @@
      "reward": "5 Lucky Style Spins",
      "denSejak": "2026-12-26T16:52:37.522Z",
      "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "endsAt": "2027-01-09T16:30:00.000Z",
      "resmi": true,
      "date": "2026-12-26T16:29:06.142Z"
-    },
-    {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "denSejak": "2026-12-26T16:52:37.522Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "endsAt": "2027-01-09T16:30:00.000Z",
-     "resmi": true,
-     "date": "2026-12-26T16:29:06.142Z"
-    }
-   ]
-  },
-  "roblox:snipe-for-animals": {
-   "nama": "Snipe For Animals",
-   "slug": "snipe-for-animals",
-   "pemain": 150595,
-   "jenis": "baru",
-   "sejak": "2026-12-26T17:29:34.054Z",
-   "kode": [
-    {
-     "code": "GOLDENWEEK",
-     "reward": "2x Money for 5 min",
-     "baru": true,
-     "resmi": true,
-     "s": "c25ddc3e4d",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Snipe For Animals #codes",
-        "waktu": "2026-12-26T17:18:19.700Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1586432991612371136",
-        "teks": "### 🏅 FREE 2X MONEY\n> `GOLDENWEEK` → 2x Money for 5 min!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CANDYCANES",
-     "reward": "2x Training for 5 min",
-     "baru": true,
-     "resmi": true,
-     "s": "eab6dee53d",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Snipe For Animals #codes",
-        "waktu": "2026-12-26T17:17:56.196Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1586432893029322828",
-        "teks": "### 🎯 FREE 2X TRAINING\n> `CANDYCANES` → 2x Training for 5 min!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "GUNDRIP",
-     "reward": "2x Money for 5 minutes",
-     "resmi": true,
-     "s": "328e4472e5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Money (5 Minutes)",
-      "resmi": [
-       {
-        "asal": "Snipe For Animals #codes",
-        "waktu": "2026-12-22T00:23:37.604Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1584728082130935869",
-        "teks": "### 🔫 FREE 2X MONEY\n> `GUNDRIP` → 2x Money for 5 min!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "KING",
-     "reward": "2x Training for 5 minutes",
-     "resmi": true,
-     "s": "b5d5deb952",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2 Training (5 Minutes)",
-      "resmi": [
-       {
-        "asal": "Snipe For Animals #codes (dimasukkan manual)",
-        "waktu": "2026-12-19T10:10:00Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1583788485838512245",
-        "teks": "FREE 2X TRAINING\n`KING` → 2x Training for 5 min!"
-       },
-       {
-        "asal": "Snipe For Animals #sub-announcements",
-        "waktu": "2026-12-23T14:48:29.480Z",
-        "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1585308120299737203",
-        "teks": "The Frost Giant King Mystery in Subzero is now around 3× as rare and earns more than a Frost Hydra! All previously caught ones will become exclusive Legacy Frost Kings with their original earnings!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "R4NG3",
-     "reward": "2x Training for 5 minutes",
-     "resmi": true,
-     "s": "d3aef8d30c",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Training (5 Minutes)",
-      "resmi": [
-       {
-        "asal": "Snipe For Animals #codes (dimasukkan manual)",
-        "waktu": "2026-11-29T15:11:41Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1576616651212849225",
-        "teks": "FREE 2X TRAINING\n`R4NG3` → 2x Training for 5 min!"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "CANDYCANES",
-     "reward": "2x Training for 5 min",
-     "sejak": "2026-12-26T17:17:56.196Z",
-     "resmi": true,
-     "date": "2026-12-26T17:17:56.196Z"
-    },
-    {
-     "code": "GOLDENWEEK",
-     "reward": "2x Money for 5 min",
-     "sejak": "2026-12-26T17:18:19.700Z",
-     "resmi": true,
-     "date": "2026-12-26T17:18:19.700Z"
-    }
-   ]
-  },
-  "roblox:fish-for-secret-animals": {
-   "nama": "Fish for Secret Animals",
-   "slug": "fish-for-secret-animals",
-   "pemain": 12936,
-   "jenis": "baru",
-   "sejak": "2026-12-26T15:35:13.462Z",
-   "kode": [
-    {
-     "code": "ROCKET",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "c71269a46d",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes",
-        "waktu": "2026-12-26T15:04:47.029Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1586399384034091240",
-        "teks": "``BOOM``\n``ROCKET``\n``FIREWORKS``\n``SPARKLER``"
-       }
-      ]
-     }
-    },
-    {
-     "code": "FIREWORKS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "72d8df925e",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes",
-        "waktu": "2026-12-26T15:04:47.029Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1586399384034091240",
-        "teks": "``BOOM``\n``ROCKET``\n``FIREWORKS``\n``SPARKLER``"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SPARKLER",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "a612f452de",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes",
-        "waktu": "2026-12-26T15:04:47.029Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1586399384034091240",
-        "teks": "``BOOM``\n``ROCKET``\n``FIREWORKS``\n``SPARKLER``"
-       }
-      ]
-     }
-    },
-    {
-     "code": "BOOM",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "e1a6fd86c2",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes",
-        "waktu": "2026-12-26T15:04:47.029Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1586399384034091240",
-        "teks": "``BOOM``\n``ROCKET``\n``FIREWORKS``\n``SPARKLER``"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SANTA",
-     "reward": "10 AA Tokens",
-     "resmi": true,
-     "s": "2477da66a8",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "10 AA Tokens",
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes (dimasukkan manual)",
-        "waktu": "2026-12-20T02:35:52Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1584036589359726654",
-        "teks": "SANTA\nCHRISTMAS\nSNOWDAY"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "3 Presents Baits",
-     "resmi": true,
-     "s": "35964c9e83",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "3 Presents Baits",
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes (dimasukkan manual)",
-        "waktu": "2026-12-20T02:35:52Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1584036589359726654",
-        "teks": "SANTA\nCHRISTMAS\nSNOWDAY"
-       },
-       {
-        "asal": "Fish for Secret Animals #announcement",
-        "waktu": "2026-12-26T14:25:39.261Z",
-        "url": "https://discord.com/channels/1572449401169772596/1572450685600006165/1586389536781508689",
-        "teks": "…oblox%3A%2F%2Fnavigation%2Fevent_details%3Feventid%3D5743707847856882319&af_web_dp=https%3A%2F%2Fwww.roblox.com%2Fevents%2F5743707847856882319)\n\nCOME JOIN FISH FOR SECRET ANIMALS LAST <t:1798297200:R> CYA THERE DON'T MISS IT! <a:Cool_Doge:1584594549110481018>\nCHRISTMAS ADMIN ABUSE - [4x WEEKEND] Fish for Secret Animals!\n???"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SNOWDAY",
-     "reward": "1 Jackpot Bait",
-     "resmi": true,
-     "s": "867208a5a8",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Jackpot Bait",
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes (dimasukkan manual)",
-        "waktu": "2026-12-20T02:35:52Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1584036589359726654",
-        "teks": "SANTA\nCHRISTMAS\nSNOWDAY"
-       }
-      ]
-     }
-    },
-    {
-     "code": "UPDATE6",
-     "reward": "3 Rainbow Worms",
-     "resmi": true,
-     "s": "a367496dec",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "3 Rainbow Worms",
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes (dimasukkan manual)",
-        "waktu": "2026-12-12T14:05:42Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1581311088597803131",
-        "teks": "UPDATE6\nMEGAFISH\nKRAKEN"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MEGAFISH",
-     "reward": "1 Jackpot Bait",
-     "resmi": true,
-     "s": "6dd0551929",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Jackpot Bait",
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes (dimasukkan manual)",
-        "waktu": "2026-12-12T14:05:42Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1581311088597803131",
-        "teks": "UPDATE6\nMEGAFISH\nKRAKEN"
-       }
-      ]
-     }
-    },
-    {
-     "code": "KRAKEN",
-     "reward": "2 Neptune's Pearls",
-     "resmi": true,
-     "s": "fe21e7bcd0",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2 Neptune's Pearls",
-      "resmi": [
-       {
-        "asal": "Fish for Secret Animals #codes (dimasukkan manual)",
-        "waktu": "2026-12-12T14:05:42Z",
-        "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1581311088597803131",
-        "teks": "UPDATE6\nMEGAFISH\nKRAKEN"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "ROCKET",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    },
-    {
-     "code": "FIREWORKS",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    },
-    {
-     "code": "SPARKLER",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    },
-    {
-     "code": "BOOM",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    }
-   ]
-  },
-  "roblox:arise-crossover": {
-   "nama": "Arise Crossover",
-   "slug": "arise-crossover",
-   "pemain": 2354,
-   "jenis": "baru",
-   "sejak": "2026-12-26T15:35:13.462Z",
-   "kode": [
-    {
-     "code": "FROZENTHRONE",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "ea8ee99f1e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Arise Crossover (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-26T15:00:00Z",
-        "url": "https://www.roblox.com/events/7463975132233597584",
-        "teks": "Codes FROZENTHRONE and MERRYMONARCHS. Join at 15:00 UTC!"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ift for every hunter until January 6\n\nYou wake up and discover an incredible power: turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MERRYMONARCHS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "cd27573fc8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Arise Crossover (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-26T15:00:00Z",
-        "url": "https://www.roblox.com/events/7463975132233597584",
-        "teks": "Codes FROZENTHRONE and MERRYMONARCHS. Join at 15:00 UTC!"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…hunter until January 6\n\nYou wake up and discover an incredible power: turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVE…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "WINTERFALLS",
-     "reward": "Gems, Cash, Tickets, and more",
-     "resmi": true,
-     "s": "e390af2cb1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Gems, Cash, Tickets, and more",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ake up and discover an incredible power: turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    },
-    {
-     "code": "HEAVENSGATE",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "c47779479a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…scover an incredible power: turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    },
-    {
-     "code": "FINALARISE",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "aaf35a3801",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…redible power: turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    },
-    {
-     "code": "FINALMONARCH",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "ed1d849efc",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…r: turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    },
-    {
-     "code": "ARCHITECT",
-     "reward": "250 Tickets, 1,250 Soul Candy, 4 Legendary Cores, 4 Potion Bundles, 10 Spins, Gems Packs, and a Cash Pack",
-     "resmi": true,
-     "s": "024e8f97bc",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "250 Tickets, 1,250 Soul Candy, 4 Legendary Cores, 4 Potion Bundles, 10 Spins, Gems Packs, and a Cash Pack",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…nemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    },
-    {
-     "code": "LABYRINTH",
-     "reward": "1,000 Soul Candy, 3 Ultimate Rank Up Runes, 150 Mythical Dust, 3 Arise Potions, and 3 Gems Pack 2",
-     "resmi": true,
-     "s": "b3d71b4285",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,000 Soul Candy, 3 Ultimate Rank Up Runes, 150 Mythical Dust, 3 Arise Potions, and 3 Gems Pack 2",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    },
-    {
-     "code": "ECLIPSE",
-     "reward": "3 Halloween Keys, 1,000 Soul Candies, 1 Gems Pack 3, 1 Cash Pack 3, 3 Legendary Core, 1 Spin 5x, and 4 Potion Bundle",
-     "resmi": true,
-     "s": "6723944944",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3 Halloween Keys, 1,000 Soul Candies, 1 Gems Pack 3, 1 Cash Pack 3, 3 Legendary Core, 1 Spin 5x, and 4 Potion Bundle",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    },
-    {
-     "code": "TOTALECLIPSE",
-     "reward": "800 Soul Candies, 3 Double Dungeon Runes, 2 Gems Pack 2, 2 Cash pack 2, and 3 Weapon Potions",
-     "resmi": true,
-     "s": "677787029c",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "800 Soul Candies, 3 Double Dungeon Runes, 2 Gems Pack 2, 2 Cash pack 2, and 3 Weapon Potions",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ht by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, MONARCHSNIGHT, SOULCANDY, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "FROZENTHRONE",
-     "reward": "",
-     "denSejak": "2026-12-26T15:43:18.906Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "resmi": true,
-     "date": "2026-12-26T15:00:00.000Z"
-    },
-    {
-     "code": "MERRYMONARCHS",
-     "reward": "",
-     "denSejak": "2026-12-26T15:43:18.906Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "resmi": true,
-     "date": "2026-12-26T15:00:00.000Z"
-    }
-   ]
-  },
-  "roblox:anime-fighters-simulator": {
-   "nama": "Anime Fighters",
-   "slug": "anime-fighters-simulator",
-   "pemain": 865,
-   "jenis": "baru",
-   "sejak": "2026-12-26T15:35:13.462Z",
-   "kode": [
-    {
-     "code": "CLANSHOP",
-     "reward": null,
-     "baru": true,
-     "s": "82154ad8a8",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "CLANS",
-     "reward": "Boss Rush Tokens",
-     "s": "a046244910",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Boss Rush Tokens",
-      "resmi": []
-     }
-    },
-    {
-     "code": "BOSSRUSH",
-     "reward": "Boss Rush Tokens",
-     "s": "d66d455f33",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Boss Rush Tokens",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SKINMASTER",
-     "reward": "Illusion Tickets",
-     "s": "b5ce4c7803",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Illusion Tickets",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHAOSKINGDOM",
-     "reward": null,
-     "s": "31255c490f",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "SWORDSANCTUM",
-     "reward": null,
-     "s": "c5c7943fc4",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "NEONCITY",
-     "reward": "Boosts, Tokens, Gear, and Many Other Rewards",
-     "s": "ac04068d8d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Boosts, Tokens, Gear, and Many Other Rewards",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TEMPEST",
-     "reward": null,
-     "s": "d1b09c56f2",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "SORRYFORNOCODEHALLOWEEN!",
-     "reward": null,
-     "s": "ab8ff01ea4",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "HAPPYHALLOWEEN!",
-     "reward": null,
-     "s": "932c524bc5",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "game": "anime-fighters-simulator",
-     "gameName": "Anime Fighters",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/anime-fighters"
-     },
-     "code": "CLANSHOP",
-     "date": "2026-12-26T15:04:10.406Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-26T15:22:46.026Z",
-     "fetchedAt": "2026-12-26T15:22:46.026Z",
-     "reward": ""
-    }
-   ]
-  },
-  "roblox:1-huss-training": {
-   "nama": "+1 Huss Training",
-   "slug": "1-huss-training",
-   "pemain": 526,
-   "jenis": "baru",
-   "sejak": "2026-12-26T16:59:58.543Z",
-   "kode": [
-    {
-     "code": "UPDATE5",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "d9ae1a5cb0",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Training!\nIn this town nobody locks in except you. While everyone is out partying, you have been training to become the top 1 husser.\n\n🎁 CODES (join the group to redeem!):\n⭐ UPDATE5\n⭐ TRADING\n⭐ CUTSCENES\n⭐ DUELS\n⭐ GETHUSSING\n\nHow to Play:\n👟 Huss for stronger shots and shoot from further away\n🎯 Time your shot and shoot within the green range for the perfect accuracy\n💰 Earn cash from every shot and buy upgrades for stronger husses\n🚧 Un…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "TRADING",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "5460728145",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Training!\nIn this town nobody locks in except you. While everyone is out partying, you have been training to become the top 1 husser.\n\n🎁 CODES (join the group to redeem!):\n⭐ UPDATE5\n⭐ TRADING\n⭐ CUTSCENES\n⭐ DUELS\n⭐ GETHUSSING\n\nHow to Play:\n👟 Huss for stronger shots and shoot from further away\n🎯 Time your shot and shoot within the green range for the perfect accuracy\n💰 Earn cash from every shot and buy upgrades for stronger husses\n🚧 Unlock 40 zo…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DUELS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "2d34d4d2df",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Training!\nIn this town nobody locks in except you. While everyone is out partying, you have been training to become the top 1 husser.\n\n🎁 CODES (join the group to redeem!):\n⭐ UPDATE5\n⭐ TRADING\n⭐ CUTSCENES\n⭐ DUELS\n⭐ GETHUSSING\n\nHow to Play:\n👟 Huss for stronger shots and shoot from further away\n🎯 Time your shot and shoot within the green range for the perfect accuracy\n💰 Earn cash from every shot and buy upgrades for stronger husses\n🚧 Unlock 40 zones across 4 worlds…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CUTSCENES",
-     "reward": null,
-     "resmi": true,
-     "s": "54061c54e8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Training!\nIn this town nobody locks in except you. While everyone is out partying, you have been training to become the top 1 husser.\n\n🎁 CODES (join the group to redeem!):\n⭐ UPDATE5\n⭐ TRADING\n⭐ CUTSCENES\n⭐ DUELS\n⭐ GETHUSSING\n\nHow to Play:\n👟 Huss for stronger shots and shoot from further away\n🎯 Time your shot and shoot within the green range for the perfect accuracy\n💰 Earn cash from every shot and buy upgrades for stronger husses\n🚧 Unlock 40 zones across 4…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "GETHUSSING",
-     "reward": null,
-     "resmi": true,
-     "s": "4b7bd800d5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Training!\nIn this town nobody locks in except you. While everyone is out partying, you have been training to become the top 1 husser.\n\n🎁 CODES (join the group to redeem!):\n⭐ UPDATE5\n⭐ TRADING\n⭐ CUTSCENES\n⭐ DUELS\n⭐ GETHUSSING\n\nHow to Play:\n👟 Huss for stronger shots and shoot from further away\n🎯 Time your shot and shoot within the green range for the perfect accuracy\n💰 Earn cash from every shot and buy upgrades for stronger husses\n🚧 Unlock 40 zones across 4 worlds\n🔥 Collect ra…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "WORLD3",
-     "reward": null,
-     "s": "35449a18c5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE4",
-     "reward": null,
-     "s": "7fb4f234b9",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "1MVISITS",
-     "reward": null,
-     "s": "01709ecf95",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "UPDATE5",
-     "reward": "",
-     "denSejak": "2026-12-26T17:00:24.857Z",
-     "firstSeenAt": "2026-12-26T17:02:04.656Z",
-     "resmi": true,
-     "date": "2026-12-26T16:53:16.000Z"
-    },
-    {
-     "code": "TRADING",
-     "reward": "",
-     "denSejak": "2026-12-26T17:00:24.857Z",
-     "firstSeenAt": "2026-12-26T17:02:04.656Z",
-     "resmi": true,
-     "date": "2026-12-26T16:53:16.000Z"
-    },
-    {
-     "code": "DUELS",
-     "reward": "",
-     "denSejak": "2026-12-26T17:00:24.857Z",
-     "firstSeenAt": "2026-12-26T17:02:04.656Z",
-     "resmi": true,
-     "date": "2026-12-26T16:53:16.000Z"
-    }
-   ]
-  },
-  "roblox:state-connect": {
-   "nama": "State Connect",
-   "slug": "state-connect",
-   "pemain": 2171,
-   "jenis": "susulan",
-   "sejak": "2026-12-26T16:59:58.543Z",
-   "kode": [
-    {
-     "code": "WHOLEWORLD",
-     "reward": "50 Gems, 15 Minutes of X2 Money, and 15 Minutes of X2 XP",
-     "s": "7f9bb44ae5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Gems, 15 Minutes of X2 Money, and 15 Minutes of X2 XP",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHLOES CROSSROADS",
-     "reward": "50 Gems, 2x Money (15 Minutes), and 2x XP (15 Minutes)",
-     "s": "be72c68374",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Gems, 2x Money (15 Minutes), and 2x XP (15 Minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "DEATHKINGS DEPOT",
-     "reward": "50 Gems and 2x XP (15 Minutes)",
-     "s": "72d2fd97de",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Gems and 2x XP (15 Minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "GLOOMIS GREAT WALL",
-     "reward": "25 Gems and 2x Money (15 Minutes)",
-     "s": "d2a6d2e16b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "25 Gems and 2x Money (15 Minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WELCOME",
-     "reward": "50 Gems and x2 XP (15 minutes)",
-     "s": "5e7e67fea9",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Gems and x2 XP (15 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "EUROPE",
-     "reward": "50 Gems and x2 XP (15 minutes)",
-     "s": "e66a5f9f3e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Gems and x2 XP (15 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "AUTOBUILD",
-     "reward": "40 Gems and x2 Money (15 minutes)",
-     "s": "6360379a1f",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "40 Gems and x2 Money (15 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SOUTH AMERICA",
-     "reward": "50 Gems and x2 Money (15 minutes)",
-     "s": "4d6b5802c3",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Gems and x2 Money (15 minutes)",
-      "resmi": []
-     }
-    }
-   ]
-  },
-  "roblox:a-lions-pride": {
-   "nama": "A Lion's Pride",
-   "slug": "a-lions-pride",
-   "pemain": 2164,
-   "jenis": "susulan",
-   "sejak": "2026-12-26T16:18:27.556Z",
-   "kode": [
-    {
-     "code": "100kgroupmembers",
-     "reward": "Golden Leaf Necklace",
-     "s": "582843c46d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Golden Leaf Necklace",
-      "resmi": []
-     }
     }
    ]
   }
