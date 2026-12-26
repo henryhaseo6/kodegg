@@ -132,6 +132,12 @@ export const PENGUMUMAN_MANUAL = [
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T19:31:20Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1586100979537813515", dariTeks: true,
     teks: "Use the final code:\n\nGOOD_LUCK_SPINNING\nFor 5 FREE Lucky Style Spins!\n\nIt'll expire <t:1798246886:R>", kode: [{ code: "GOOD_LUCK_SPINNING", reward: "5 Lucky Style Spins", endsAt: "2026-12-26T01:01:26Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
+  // Dua kode 25 Des yang cuma sekali tertulis di #codes: KEEP_ON_SPINNING (17.28 UTC) sudah tak ada di daftar 18.02 dan sesudahnya,
+  // PLEASE_GIMME_AKARI (18.02 UTC) tak ada di daftar 18.34 sampai 19.46. Developer tak menulisnya mati, jadi MUNGKIN HABIS.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T17:28:50Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1586073243561754705", dariTeks: true,
+    teks: "KEEP_ON_SPINNING = 2 Lucky Style Spins", kode: [{ code: "KEEP_ON_SPINNING", reward: "2 Lucky Style Spins", cek: true }] },
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T18:02:07Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1586081620622839819", dariTeks: true,
+    teks: "PLEASE_GIMME_AKARI  = 3 Lucky Style Spins", kode: [{ code: "PLEASE_GIMME_AKARI", reward: "3 Lucky Style Spins", cek: true }] },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-12T16:31:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 100 IS NOW!\nNEW CODES\nUPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins" },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-05T16:30:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 99 IS NOW!\nNEW CODES\nUPDATE_99 = 5 Lucky Style Spins\nSEASON_21 = 5 Lucky Style Spins\nLET_IT_SNOW = 5 Lucky Ability Spins" },
   ...RIWAYAT_VOLI,
@@ -1288,6 +1294,10 @@ export const PENGUMUMAN_MANUAL = [
         { code: "FORTHECOM", reward: "5 Race & 5 Lineage Spins", endsAt: "2026-12-27T14:38:00Z" },
         { code: "ANUBISFIX", reward: "5 Race Spins, 5 Lineage Spins & 1 Blessing Spin", endsAt: "2026-12-28T14:38:00Z" },
       ] },
+    // Tempelan pemilik situs 26 Des 02.35 UTC. Baris ini ada di antara "restart with fixes now!" (25 Des 19.45 UTC) dan pesan Zeus
+    // 20.40 UTC, jadi jamnya kira-kira. Bot tak menangkap hadiah XMAS4LIFE karena hadiahnya di baris berikutnya.
+    { waktu: "2026-12-25T20:00:00Z", kanal: "announcements", teks: "code: XMAS4LIFE\n15 race 15 lineage 5 blessings", kode: [{ code: "XMAS4LIFE", reward: "15 Race, 15 Lineage & 5 Blessing Spins" }] },
+    { waktu: "2026-12-25T20:00:00Z", kanal: "announcements", mati: true, teks: "also the code: xmas doesnt work stop spamming please", kode: [{ code: "XMAS", reward: "25 Race Spins", endsAt: "2026-12-25T20:00:00Z" }] },
     { waktu: "2026-12-22T14:54:14Z", kanal: "codes", url: "https://discord.com/channels/1571014994550849537/1576350805097844777/1584947177304621087",
       teks: "No Expiration\n500CCU - 10 Race, 10 Lineage & 3 Blessing Spins\n400CCU - 5 Race Spins\nFADE - 3x Drop Rate (1 Hour)\nWHODECIDEDTHAT - 2 Blessing Spins\nWRATH - 3 Blessing Spins\nSUNSHINE - 5 Race & 5 Lineage Spins",
       kode: [{ code: "500CCU", reward: "10 Race, 10 Lineage & 3 Blessing Spins" }, { code: "400CCU", reward: "5 Race Spins" }, { code: "FADE", reward: "3x Drop Rate (1 Hour)" }, { code: "WhoDecidedThat", reward: "2 Blessing Spins" }, { code: "Wrath", reward: "3 Blessing Spins" }, { code: "Sunshine", reward: "5 Race & 5 Lineage Spins" }] },
