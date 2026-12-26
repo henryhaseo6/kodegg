@@ -47,6 +47,8 @@
 .rb-tile:hover { border-color: var(--rbx); }
 .rb-tile svg { color: var(--rbx); flex: none; }
 .rb-tile span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+/* Panahnya selebar panah saja, sisanya untuk tulisan. */
+.rb-tile > span[aria-hidden] { flex: none; }
 .rb-tile b { font-size: 12.5px; }
 .rb-tile small { font-family: "Satoshi", system-ui, sans-serif; font-size: 12.5px; color: var(--muted); line-height: 1.4; }
 .rb-mini { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: center; padding: 8px 0; border-top: 1px solid #10141a; }
