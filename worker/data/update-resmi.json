@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:07:09.458Z",
+ "updatedAt": "2026-12-26T08:11:46.076Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1873,6 +1873,43 @@
    }
   ],
   "build-an-ai": [
+   {
+    "id": "1586294402022641778",
+    "waktu": "2026-12-26T08:06:51.479Z",
+    "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1586294209554681909",
+    "jenis": "update",
+    "judul": {
+     "id": "THE SPACE DATA CENTER UPDATE",
+     "en": "THE SPACE DATA CENTER UPDATE"
+    },
+    "isi": {
+     "id": "Roketmu sekarang bisa membawa cargo ke orbit untuk membangun station sendiri, dan Gen 10, Starmind hanya bisa dilatih di orbit.",
+     "en": "Your rocket can now carry cargo to orbit to build your own station, and Gen 10, Starmind only trains in orbit."
+    },
+    "rincian": {
+     "id": [
+      "Peluncuran: lolos full static fire, isi cargo bay dengan forklift, lalu kirim dari pad",
+      "Station: penerbangan cargo pertama yang berhasil membawa core, dan tiap penerbangan berikutnya membuatnya makin besar",
+      "Crew capsule: naik dari launch range dan berjalan di dalam station",
+      "Daya dan panas: solar wing dan radiator dibuka manual, di orbit semua daya dari matahari dan panas hanya keluar lewat radiator",
+      "Corbel Z8: server baru yang hanya jalan di luar angkasa",
+      "Gagal: roket masih bisa gagal, dan kalau penerbangan hilang, cargo-nya ikut hilang",
+      "Dekorasi: tiga rocket paint (Midnight Gold, Glowline, Daybreak) dan sepuluh decor baru",
+      "Perbaikan: INBOUND selalu menampilkan supplier delivery yang ditahan, dan shared company terbuka lagi setelah server restart"
+     ],
+     "en": [
+      "Launch: pass a full static fire, load the cargo bay with the forklift and send it up from the pad",
+      "Station: the first good cargo flight brings the core, and every flight after that makes it bigger",
+      "Crew capsule: ride up from your launch range and walk around inside",
+      "Power and heat: open the solar wings and radiators by hand; in orbit all power comes from the sun and heat only leaves through radiators",
+      "Corbel Z8: a new server that only runs in space",
+      "Failures: rockets still fail, and if a flight is lost, so is its cargo",
+      "Cosmetics: three rocket paints (Midnight Gold, Glowline, Daybreak) and ten new decor pieces",
+      "Fixes: held supplier deliveries always show in INBOUND, and a shared company opens again after a server restart"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1585789835866669057",
     "waktu": "2026-12-24T22:42:02.004Z",
@@ -11632,7 +11669,8 @@
   "1586274583160422462": "36f4b91b6de6",
   "1586271344394732867": "6dbe445060fc",
   "1586292639039496207": "d603bd0c815d",
-  "1586292744119394338": "e28871bbb3d9"
+  "1586292744119394338": "e28871bbb3d9",
+  "1586294402022641778": "c60491edc64a"
  },
  "ditahan": []
 }
