@@ -43,6 +43,9 @@
 .gp-sisa[hidden] { display: none; }
 .gp-lbl { display: block; margin: 0; font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); text-transform: uppercase; }
 .gp-sisa .gp-lbl { display: inline; }
+.gp-rbx { --gp-garis: var(--rbx); }
+/* Judul blok di kolom samping: putih tebal dengan garis warna halaman. */
+.gp-side .gp-lbl:not(.kecil) { padding-left: 10px; border-left: 3px solid var(--gp-garis, var(--acc)); font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; line-height: 1.25; letter-spacing: 0; text-transform: none; color: #fff; }
 .gp-sisa b { font-size: 13.5px; color: var(--acc); }
 .gp-its { display: flex; flex-wrap: wrap; gap: 5px 16px; }
 .gp-it { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; white-space: nowrap; }

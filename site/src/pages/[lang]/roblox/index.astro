@@ -158,7 +158,7 @@ function fmtPlayers(n) {
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
               <span>
                 <b>{id ? `KODE MINGGU INI · ${mingguIni.totalKode}` : `CODES THIS WEEK · ${mingguIni.totalKode}`}</b>
-                <small>{id ? `Rilis 7 hari terakhir dari ${mingguIni.totalGame} game, lengkap dengan tanggalnya` : `Released in the last 7 days across ${mingguIni.totalGame} games, each with its date`}</small>
+                <small>{id ? `Rilis 7 hari terakhir dari ${mingguIni.totalGame} game` : `From ${mingguIni.totalGame} games in the last 7 days`}</small>
               </span>
               <span aria-hidden="true">→</span>
             </a>
@@ -167,7 +167,7 @@ function fmtPlayers(n) {
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
             <span>
               <b>{id ? `KODE PROMO · ${promo.active.length} AKTIF` : `PROMO CODES · ${promo.active.length} ACTIVE`}</b>
-              <small>{id ? "Kode platform untuk item avatar gratis — ditukar di roblox.com, bukan di dalam game" : "Platform codes for free avatar items — redeemed on roblox.com, not inside a game"}</small>
+              <small>{id ? "Item avatar gratis di roblox.com" : "Free avatar items on roblox.com"}</small>
             </span>
             <span aria-hidden="true">→</span>
           </a>
