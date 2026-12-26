@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:12:54.116Z",
+ "updatedAt": "2026-12-26T00:32:20.759Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8488,33 +8488,40 @@
    {
     "id": "1586020932349823893",
     "waktu": "2026-12-25T14:00:57.116Z",
-    "url": "https://www.roblox.com/events/7712504572108997375",
+    "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1586178994808819784",
     "jenis": "update",
     "kode": [
-     "YINYANG"
+     "YINYANG",
+     "110KLIKES"
     ],
     "judul": {
      "id": "DRAGON UPDATE",
      "en": "DRAGON UPDATE"
     },
     "isi": {
-     "id": "Ada 5 DRAGON WORLDS dengan 30 pet baru, YIN & YANG PETS yang lebih langka dari Dark Matter, dan event STARFALL.",
-     "en": "There are 5 DRAGON WORLDS with 30 new pets, YIN & YANG PETS that are rarer than Dark Matter, and the STARFALL event."
+     "id": "Ada 5 DRAGON WORLDS dengan 30 pet baru, YIN & YANG pets yang lebih langka dari dark matter, dan STARFALL setiap 30 menit.",
+     "en": "There are 5 DRAGON WORLDS with 30 new pets, YIN & YANG pets rarer than dark matter, and STARFALL every 30 minutes."
     },
     "rincian": {
      "id": [
-      "5 DRAGON WORLDS: lempar ke ??? dan seekor dragon menangkap egg-mu, dengan 30 pet baru",
-      "YIN & YANG PETS: lebih langka dari Dark Matter dan menghasilkan x50",
-      "STARFALL: masuk lewat gate, tangkap bintang yang jatuh, dan menangkan present",
-      "STARFALL: ronde baru setiap 30 menit",
-      "NEW MAP: 6 pemain per server"
+      "5 DRAGON WORLDS: lempar ke ??? dan seekor dragon bisa menangkap egg-mu",
+      "Konten baru: 30 pet baru, 10 bars baru, 2 trails baru",
+      "FAT KING DRAGON: king pet baru yang bisa didapat di ???",
+      "YIN & YANG pets: lebih langka dari dark matter dan menghasilkan x50",
+      "STARFALL: setiap 30 menit, masuk lewat gate, tangkap bintang, dan menangkan present",
+      "Egg: bisa berubah sesaat sebelum menetas, yang paling langka punya scene sendiri",
+      "Map baru: 6 pemain per server",
+      "Lain-lain: trade sampai 20 pet sekaligus, 2 limited pet di shop (Eye of Winter dan Arctic Mech), menu lebih rapi"
      ],
      "en": [
-      "5 DRAGON WORLDS: throw into ??? and a dragon grabs your egg, with 30 new pets",
-      "YIN & YANG PETS: rarer than Dark Matter, and they earn x50",
-      "STARFALL: go through the gate, catch falling stars and win presents",
-      "STARFALL: a new round every 30 minutes",
-      "NEW MAP: 6 players a server"
+      "5 DRAGON WORLDS: throw into ??? and a dragon can grab your egg",
+      "New content: 30 new pets, 10 new bars, 2 new trails",
+      "FAT KING DRAGON: a new king pet to earn in ???",
+      "YIN & YANG pets: rarer than dark matter and they earn x50",
+      "STARFALL: every 30 minutes, go through the gate, catch stars and win presents",
+      "Eggs: can change right before they hatch, the rarest ones get their own scene",
+      "New map: 6 players a server",
+      "Other: trade up to 20 pets at once, 2 limited pets in the shop (Eye of Winter and Arctic Mech), cleaner menus"
      ]
     },
     "besar": true
@@ -11241,7 +11248,8 @@
   "1586171759462599205": "a014456f6449",
   "1586160421974203531": "87b12599077c",
   "1586171801900753644": "9235493653b0",
-  "1586169355924720059": "17d2a0f7597c"
+  "1586169355924720059": "17d2a0f7597c",
+  "1586179010361167962": "a727a67b557e"
  },
  "ditahan": []
 }
