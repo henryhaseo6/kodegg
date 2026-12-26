@@ -201,6 +201,13 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
   assert.match(baris("Boons worth taking", "Font of Life").en, /30% of overhealing/);
   assert.match(baris("Boons worth taking", "Oath of Blood").en, /restore 15%/);
   assert.equal(c.update[0].kode[0], "25KLIKES", "entri tulisan terakhir sebelum Christmas Update, yang diringkas otomatis");
+  // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
+  const build = c.angka.filter((t) => / build\b/.test(t.judul.en) && !/^Most/.test(t.judul.en));
+  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard"]);
+  for (const t of build) assert.deepEqual(t.baris.filter((b) => b.nama.en === "Since the Christmas Update" || b.nama.en === "Race").length, 2, t.judul.en);
+  assert.match(baris("Stormslinger build", "Since the Christmas Update").en, /half mana/);
+  const stat = c.angka.find((t) => t.judul.en === "Recommended stats for each class").baris.map((b) => b.nama);
+  assert.deepEqual(stat, build.map((t) => t.judul.en.split(" build")[0]), "ringkasan stat memuat class yang sama");
 });
 
 test("Chop a Tree and Grow an Egg: 7 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
