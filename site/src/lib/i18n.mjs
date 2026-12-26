@@ -143,7 +143,7 @@ const DICT = {
     "foot.updated": "Terakhir diperbarui",
     "foot.sources": "Sumber data",
     "foot.disclaimer":
-      "KodeGG bukan situs resmi dan tidak berafiliasi dengan HoYoverse atau penerbit game mana pun. Seluruh nama game, item, dan aset adalah milik pemiliknya masing-masing.",
+      "KodeGG adalah situs independen untuk pemain game Roblox dan mobile. Kami tidak berafiliasi dengan dan tidak didukung oleh Roblox Corporation maupun developer atau penerbit game mana pun. Nama game, gambar, dan merek dagang adalah milik pemiliknya masing-masing.",
     "foot.attribution": "Data giveaway disediakan oleh GamerPower.",
   },
   en: {
@@ -277,7 +277,7 @@ const DICT = {
     "foot.updated": "Last updated",
     "foot.sources": "Data sources",
     "foot.disclaimer":
-      "KodeGG is an unofficial site and is not affiliated with HoYoverse or any game publisher. All game names, items, and assets belong to their respective owners.",
+      "KodeGG is an independent site for Roblox and mobile game players. We are not affiliated with or endorsed by Roblox Corporation or any game developer or publisher. Game names, artwork, and trademarks belong to their respective owners.",
     "foot.attribution": "Giveaway data provided by GamerPower.",
   },
 };
