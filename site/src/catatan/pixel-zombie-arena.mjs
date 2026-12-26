@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Pixel Zombie Arena (Roblox, OMG - One More Games). Bahan: patch notes v7.8.5 (22 Des 2026) dan 70 pengumuman di #announcements Discord
 // resminya (26 Nov sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
-// ditambah pengumuman Discord 24 dan 25 Des 2026 (v7.8.6, pohon Natal, dan Clan Boss Nyx),
+// ditambah pengumuman Discord 24 sampai 26 Des 2026 (v7.8.6, pohon Natal, Clan Boss Nyx, dan akhir pekan terakhir Season 3),
 // beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
 //
 // Angka yang berubah di update berikutnya memakai yang terbaru: Saved Runs (v7.1 lalu 15 Des), Dragon Slayer +50% (v6.7),
@@ -21,21 +21,21 @@ export default {
       "Clan rules and rewards, the Clan Boss, all three raids, Weapon Reforge, the Gift Tower, crate guarantees and wave 100+.",
     ),
   },
-  diperbarui: "2026-12-25T02:31:00Z",
+  diperbarui: "2026-12-26T02:37:00Z",
   ringkas: t(
     "Pixel Zombie Arena adalah game bertahan dari gelombang zombie di Roblox, dibuat OMG - One More Games. Kamu bisa main sendiri atau berempat, memilih class, lalu menahan zombie di tiga map: Rooftops, Cargo Ship, dan Subway. Gamenya dibuat 29 September 2026 dan sudah dikunjungi 26 juta kali.",
     "Pixel Zombie Arena is a zombie wave defense game on Roblox by OMG - One More Games. Play solo or in a squad of four, pick a class, then hold the line on three maps: Rooftops, Cargo Ship and Subway. The game was created on 29 September 2026 and has passed 26 million visits.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T00:00:00Z",
-      id: ["Christmas Tree Rush, 25 Desember mulai 07.00 WIB", "Selama 24 jam, tiap zombie yang dikalahkan semua pemain mengisi satu pohon raksasa di camp. Gingerbread dari pertandingan juga jadi 2x."],
-      en: ["Christmas Tree Rush, 25 December from 00:00 UTC", "For 24 hours, every zombie any player defeats fills one giant tree at camp. Matches also pay 2x Gingerbread."],
+      sampai: "2026-12-28T08:00:00Z",
+      id: ["2x Season XP sampai Senin, 28 Desember pukul 15.00 WIB", "Berlaku untuk tiap run dan quest di akhir pekan terakhir Season 3. Lihat tab Weekend di Events, di camp."],
+      en: ["2x Season XP until Monday, 28 December at 08:00 UTC", "It applies to every run and to quests on the final weekend of Season 3. See the Weekend tab in Events at camp."],
     },
     {
       sampai: "2027-01-01T00:00:00Z",
-      id: ["20 kado pohon Natal, sampai 1 Januari pukul 07.00 WIB", "Kunjungi camp selama pohonnya masih berdiri untuk mendapat semuanya: crate, egg, boost, dan 7 tampilan khusus Natal."],
-      en: ["20 Christmas tree gifts, until 1 January at 00:00 UTC", "Visit camp while the tree is still up to get them all: crates, eggs, boosts and 7 Christmas-only looks."],
+      id: ["20 kado pohon Natal, sampai 1 Januari pukul 07.00 WIB", "Bintang di puncaknya sudah menyala. Kunjungi camp selama pohonnya masih berdiri untuk mendapat semuanya: crate, egg, boost, dan 7 tampilan khusus Natal."],
+      en: ["20 Christmas tree gifts, until 1 January at 00:00 UTC", "The star on top is lit. Visit camp while the tree is still up to get them all: crates, eggs, boosts and 7 Christmas-only looks."],
     },
     {
       sampai: "2027-01-01T00:00:00Z",
@@ -144,7 +144,7 @@ export default {
         { nama: "Season Pass", id: "40 tier, lalu 60 hadiah bonus gratis untuk semua pemain.", en: "40 tiers, then 60 bonus rewards that are free for everyone." },
         { nama: "Frostbreaker", id: "Class Legendary dengan Frozen Orb dan Frost Wyrm. Ultimate-nya membekukan semua zombie di map.", en: "A Legendary class with a Frozen Orb and a Frost Wyrm. Its Ultimate freezes every zombie on the map." },
         { nama: "Frost Star Egg", id: "5 pet musim dingin: Snowman, Penguin, Husky Pup, Yeti Cub, dan Glacier Drake.", en: "5 winter pets: Snowman, Penguin, Husky Pup, Yeti Cub and Glacier Drake." },
-        { nama: t("Akhir pekan terakhir", "The final weekend"), id: "26 Desember, dengan Season XP 2x.", en: "26 December, with 2x Season XP." },
+        { nama: t("Akhir pekan terakhir", "The final weekend"), id: "2x Season XP dari tiap run dan quest, sampai Senin, 28 Desember 2026 pukul 15.00 WIB.", en: "2x Season XP from every run and from quests, until Monday, 28 December 2026 at 08:00 UTC." },
       ],
     },
     {
