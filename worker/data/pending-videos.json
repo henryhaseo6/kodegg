@@ -1,61 +1,6 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "anime-pixel-legends",
-    "name": "Anime Pixel Legends",
-    "displayName": "Anime Pixel Legends",
-    "slug": "anime-pixel-legends",
-    "players": 1255872,
-    "redeemNote": null,
-    "alias": null,
-    "rank": 1255872,
-    "newCodes": [
-      {
-        "code": "MASKSANDREAPERS",
-        "reward": "100K Gems + 1,500 Awakening Stones",
-        "sejak": "2026-12-26T16:13:01.081Z",
-        "resmi": true,
-        "date": "2026-12-26T16:13:01.081Z"
-      }
-    ],
-    "activeCount": 2,
-    "fetchedAt": "2026-12-26T17:23:17.784Z",
-    "kodeResmi": [
-      "MASKSANDREAPERS",
-      "CONTRACTQUEEN"
-    ],
-    "allCodes": [
-      "PIXELMAS",
-      "CONTRACTQUEEN",
-      "MASKSANDREAPERS"
-    ],
-    "displayCodes": [
-      {
-        "code": "MASKSANDREAPERS",
-        "reward": "100K Gems + 1,500 Awakening Stones",
-        "isNew": true
-      },
-      {
-        "code": "CONTRACTQUEEN",
-        "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "MASKSANDREAPERS",
-        "reward": "100K Gems + 1,500 Awakening Stones",
-        "isNew": true
-      },
-      {
-        "code": "CONTRACTQUEEN",
-        "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "ROBLOX",
     "id": "snipe-for-animals",
     "name": "Snipe For Animals",
     "displayName": "Snipe For Animals",
@@ -147,6 +92,130 @@
       {
         "code": "R4NG3",
         "reward": "2x Training for 5 minutes",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "volleyballlegends",
+    "name": "Volleyball Legends",
+    "displayName": "[XMAS] Volleyball Legends",
+    "slug": "volleyball-legends",
+    "players": 144135,
+    "redeemNote": {
+      "en": "To use codes in Volleyball Legends, you must first be at least level 15 in-game.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 144135,
+    "newCodes": [
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "denSejak": "2026-12-26T16:52:37.522Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true,
+        "date": "2026-12-26T16:29:06.142Z"
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "denSejak": "2026-12-26T16:52:37.522Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true,
+        "date": "2026-12-26T16:29:06.142Z"
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "denSejak": "2026-12-26T16:52:37.522Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true,
+        "date": "2026-12-26T16:29:06.142Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2026-12-26T18:01:59.233Z",
+    "kodeResmi": [
+      "DAILY_RETURNS",
+      "ENCHO_IS_BACK",
+      "BYE_2026",
+      "UPDATE_101",
+      "MERRY_CHRISTMAS",
+      "LEAD_FEET_IS_BACK"
+    ],
+    "allCodes": [
+      "UPDATE_101",
+      "MERRY_CHRISTMAS",
+      "LEAD_FEET_IS_BACK",
+      "SERVERS_ARE_SUFFERING",
+      "DAILY_RETURNS",
+      "BYE_2026",
+      "ENCHO_IS_BACK"
+    ],
+    "displayCodes": [
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "isNew": true
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE_101",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false
+      },
+      {
+        "code": "MERRY_CHRISTMAS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false
+      },
+      {
+        "code": "LEAD_FEET_IS_BACK",
+        "reward": "5 Lucky Ability Spins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "isNew": true
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE_101",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false
+      },
+      {
+        "code": "MERRY_CHRISTMAS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false
+      },
+      {
+        "code": "LEAD_FEET_IS_BACK",
+        "reward": "5 Lucky Ability Spins",
         "isNew": false
       }
     ]
