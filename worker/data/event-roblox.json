@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:07:09.461Z",
+ "updatedAt": "2026-12-26T09:12:46.007Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -484,6 +484,14 @@
     "judul": "Next Backpacking Update!",
     "mulai": "2027-01-08T20:23:28.245Z",
     "akhir": "2027-01-29T01:23:28.245Z"
+   }
+  ],
+  "backrooms": [
+   {
+    "id": "4806168655524135693",
+    "judul": "STORY CAMPAIGN",
+    "mulai": "2026-12-30T16:00:34.692Z",
+    "akhir": "2027-01-04T00:00:34.692Z"
    }
   ],
   "baddies-brawl": [
@@ -1534,6 +1542,12 @@
     "judul": "CHRISTMAS PART 4",
     "mulai": "2026-12-26T21:30:30.049Z",
     "akhir": "2027-01-02T21:00:30.049Z"
+   },
+   {
+    "id": "5692560364242338423",
+    "judul": "WATERING WEDNESDAY",
+    "mulai": "2026-12-30T22:00:30.049Z",
+    "akhir": "2026-12-30T22:30:30.049Z"
    },
    {
     "id": "7095729555119407718",
@@ -2830,6 +2844,14 @@
     "judul": "CHRISTMAS PARTY",
     "mulai": "2026-12-26T14:00:47.061Z",
     "akhir": "2026-12-26T15:30:47.061Z"
+   }
+  ],
+  "the-presentation-experience": [
+   {
+    "id": "1511094124267307682",
+    "judul": "2X Passive Points",
+    "mulai": "2026-12-26T16:00:02.680Z",
+    "akhir": "2026-12-27T16:00:02.680Z"
    }
   ],
   "the-woods": [

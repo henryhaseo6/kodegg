@@ -6013,3 +6013,30 @@ Versi 2026-12-26 08:02 UTC · game baru dipantau / potret pertama
 Kode:
 - BARU · **SKYBOUND** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-26 09:12 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Infection Gunfight · 105 pemain · [deskripsi](https://www.roblox.com/games/17840058476/)
+Versi 2026-12-26 09:02 UTC · berubah +10/−7 baris
+  + `Welcome to Infection Gunfight, an intense FPS game of Humans vs. Zombies.`
+  + `Survive as a human until the end or eliminate all zombies, or infect every human as a zombie!`
+  + `⭐Get ready for the ultimate zombie chase!`
+  + `💰Earn points to unlock new weapons, skins, and zombies!`
+  + `🏆Show off your rank and climb the leaderboard!`
+  + `🎮 Available on Desktop, Phones, Tablets, XBOX, & PlayStation!`
+  + `💸 Premium Benefits: CREDITS & XP BOOST! 💸`
+  + `✨ Redeem CODES and SOCIAL REWARDS!✨`
+  + `⚠️Exploiters will be permanently banned with no second chances!`
+  + `Tag: Zombie,Infection,Zombie vs Human,Zombie Escape,FPS,Duel,Battleground,Zombie Mode,TPS,Shooter,Rivals,Arena,Shooter,Gunfight`
+  − `🧟 Welcome to Last Warzone!`
+  − `The world is falling apart, but you refuse to give up!`
+  − `How to Play:`
+  − `🔫 Fight through waves of enemies`
+  − `➕ Choose gates to grow your army`
+  − `💥 Shoot obstacles in your path`
+  − `💰 Collect coins to upgrade your weapons`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut bahwa kode bisa ditebus ("Redeem CODES") tanpa menuliskan kode apa pun.
+
+**Tanpa kode & tanpa catatan (2):** Build an AI (berubah +1/−1 baris) · RoBeats (berubah +1/−1 baris)
+

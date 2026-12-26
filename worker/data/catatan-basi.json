@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:07:09.462Z",
+ "updatedAt": "2026-12-26T09:12:46.008Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,22 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586294402022641778",
+   "game": "build-an-ai",
+   "waktu": "2026-12-26T08:06:51.479Z",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1586294209554681909",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Rocket Program Part 2, 27 Desember 00.00 WIB — Developer menjanjikan data center di luar angkasa. Menurut panduan pemain, roketmu bisa meledak saat diluncurkan, jadi turunkan dulu Risk-nya.",
+     "jenis": "berubah",
+     "kutipan": "THE SPACE DATA CENTER UPDATE IS OUT NOW!",
+     "alasan": "Catatan menjadwalkan Rocket Program Part 2 pada 27 Desember 00.00 WIB, tapi pengumuman ini menyebut update data center luar angkasa sudah rilis sekarang."
     }
    ]
   }
@@ -617,6 +633,12 @@
   "1586270315556900867": "fe3cbedaa6e4",
   "1586274583160422462": "36f4b91b6de6",
   "1586292744119394338": "e28871bbb3d9",
-  "1586292639039496207": "d603bd0c815d"
+  "1586292639039496207": "d603bd0c815d",
+  "1586294402022641778": "c60491edc64a",
+  "1586295982369406998": "c257e736e918",
+  "1586303291854299269": "1637ad8c9235",
+  "1586307067583397929": "80a3de309976",
+  "1586300118275981342": "8bc9d2f88131",
+  "1586295636956024928": "5579e4db6223"
  }
 }
