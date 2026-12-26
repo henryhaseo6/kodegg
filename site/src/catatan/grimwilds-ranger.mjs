@@ -190,6 +190,32 @@ export const ranger = {
       },
     },
     {
+      nama: t("Contoh di fight: duel solo sampai menang", "In a real fight: a solo duel to the win"),
+      id: "Dari klip seorang pemain, 22 Desember: Ranger level 10 (level di dalam run) dengan 108 HP melawan The Stormslinger, 717 HP. Urutannya cocok untuk boss tunggal lain juga.",
+      en: "From a player's clip, 22 December: a level 10 Ranger (level within the run) with 108 health against The Stormslinger, 717 health. The order also fits other bosses that fight alone.",
+      langkah: {
+        id: [
+          "Mana Tonic, lalu Fall Back: 71,4 damage, dan tembakan balasan boss berikutnya meleset.",
+          "Marked for Death dengan Mark penuh: 299,8 damage. HP boss turun ke 343.",
+          "Boss memanggil badai dan menyerang dua kali per turn. HP Ranger turun dari 108 ke 35, jadi masuk ke tahap ini dengan HP penuh.",
+          "Arrow Rain gratis dari Fall Back: Mark terisi lagi, HP boss turun ke 123, dan lifesteal mengembalikan sebagian HP.",
+          "Aimed Shot dengan Mark penuh: 463,7 damage, dan fight selesai dengan sisa 45 HP.",
+        ],
+        en: [
+          "Mana Tonic, then Fall Back: 71.4 damage, and the boss's next shot misses.",
+          "Marked for Death with full Marks: 299.8 damage. The boss drops to 343.",
+          "The boss calls the storm and attacks twice per turn. The Ranger falls from 108 health to 35, so enter this part with full health.",
+          "The free Arrow Rain from Fall Back: the Marks fill up again, the boss drops to 123, and lifesteal gives some health back.",
+          "Aimed Shot with full Marks: 463.7 damage, and the fight ends with 45 health left.",
+        ],
+      },
+      foto: [
+        g("ranger-duel-2", "Marked for Death: 299,8", "Marked for Death: 299.8"),
+        g("ranger-duel-3", "Arrow Rain gratis waktu badai", "The free Arrow Rain during the storm"),
+        g("ranger-duel-4", "Aimed Shot penutup: 463,7", "The finishing Aimed Shot: 463.7"),
+      ],
+    },
+    {
       nama: t("Menyiapkan Marked for Death", "Setting up Marked for Death"),
       id: "Harganya 50 mana. Saran Neqris tanggal 25 Desember: pakai cuma kalau kamu punya Apex dan Storm of Arrows, atau kalau ada beberapa musuh untuk mengembalikan manamu. Selain itu, Aimed Shot lebih hemat.",
       en: "It costs 50 mana. Neqris's advice of 25 December: only use it with Apex and Storm of Arrows, or when there are several enemies to win your mana back from. Otherwise Aimed Shot is cheaper.",

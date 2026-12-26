@@ -39,20 +39,20 @@ export const priest = {
       butir: {
         id: [
           "Mend (15 mana, 5 lebih murah di Mercy dengan node-nya): heal utama, sekaligus mengisi Bless.",
-          "Radiance (25 mana): menyembuhkan semua teman, dan membutakan musuh sesudah kamu mengambil node Blinding Radiance. Pakai sesering mungkin, karena butanya bisa menyelamatkan run.",
-          "Bless: menaikkan damage dan membersihkan efek buruk. Bisa satu untuk tiap teman, atau ketiganya ke satu orang yang mau memukul besar.",
+          "Radiance (25 mana): di Mercy menyembuhkan semua teman sebesar 7% HP maksimal mereka, ditambah 0,15% per poin Faith. Di Wrath damage-nya lebih besar dan musuh kena Seared 2 turn. Pakai sesering mungkin, karena dengan node Blinding Radiance musuh jadi buta dan itu bisa menyelamatkan run.",
+          "Bless (5 mana per Blessing): 20% damage lebih, dan satu efek buruk hilang. Bisa satu untuk tiap teman, atau ditumpuk ke satu orang yang mau memukul besar: tiap tambahan memberi 10% lagi, tapi masa berlakunya memendek. Satu Blessing bertahan 3 turn, dua 2 turn, tiga 1 turn.",
           "Condemn (15 mana): pengisi kalau tidak ada yang perlu disembuhkan.",
           "Dawnbreak (terbuka di level 8): simpan untuk waktu ada teman yang hampir mati.",
         ],
         en: [
           "Mend (15 mana, 5 cheaper in Mercy with the right node): your main heal, which also charges Bless.",
-          "Radiance (25 mana): heals every ally, and blinds enemies once you have taken the Blinding Radiance node. Use it as often as you can, because the blind can save a run.",
-          "Bless: raises damage and clears harmful effects. Put one on each ally, or all three on whoever is about to hit big.",
+          "Radiance (25 mana): in Mercy it heals every ally for 7% of their max health, plus 0.15% per point of Faith. In Wrath it hits harder and leaves enemies Seared for 2 turns. Use it as often as you can, because the Blinding Radiance node makes enemies blind, and that can save a run.",
+          "Bless (5 mana per Blessing): 20% more damage, and one harmful effect is removed. Put one on each ally, or stack them on whoever is about to hit big: each extra one adds 10%, but they run out sooner. One Blessing lasts 3 turns, two last 2 turns, three last 1 turn.",
           "Condemn (15 mana): a filler when nobody needs healing.",
           "Dawnbreak (opens at level 8): save it for the moment an ally is about to die.",
         ],
       },
-      foto: [g("priest-skill-bar", "Bar skill Priest. Angka di bawah skill adalah biaya mananya, kecuali Bless: 1/3 berarti kamu punya 1 dari 3 Blessing", "The Priest skill bar. The number under each skill is its mana cost, except for Bless: 1/3 means you hold 1 of 3 Blessings", true)],
+      foto: [g("priest-skill-bar", "Bar skill Priest. Angka di bawah skill adalah biaya mananya, kecuali Bless: 1/3 berarti kamu punya 1 dari 3 Blessing", "The Priest skill bar. The number under each skill is its mana cost, except for Bless: 1/3 means you hold 1 of 3 Blessings", true), g("priest-radiance", "Tooltip Radiance, 25 Desember", "Radiance tooltip, 25 December"), g("priest-bless", "Tooltip Bless, 25 Desember", "Bless tooltip, 25 December")],
     },
     {
       nama: t("Urutan skill healer", "Healer skill order"),

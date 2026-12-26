@@ -73,6 +73,41 @@ export const soulwarden = {
       ],
     },
     {
+      nama: t("Contoh di fight: Soul Imbue melawan Sable", "In a real fight: Soul Imbue on Sable"),
+      id: "Dari klip sailzers, 22 Desember. Pale Reaper sudah keluar dan Sable masih penuh, 633 HP. Satu serangan gratis cukup untuk menghabiskannya.",
+      en: "From a clip by sailzers, 22 December. The Pale Reaper is already out and Sable is still at full health, 633. One free attack is enough to empty it.",
+      langkah: {
+        id: [
+          "Turn pertama: Soul Imbue ke diri sendiri, 12 mana.",
+          "Turn berikutnya: Ghastly Assault ke Sable, tanpa mana.",
+          "Serangan itu kena tiga kali: 185,5, lalu 220,6, lalu 235. HP Sable turun ke 448, ke 227, lalu habis, dan dia masuk Last Stand.",
+        ],
+        en: [
+          "First turn: Soul Imbue on yourself, 12 mana.",
+          "Next turn: Ghastly Assault on Sable, no mana.",
+          "That attack lands three times: 185.5, then 220.6, then 235. Sable drops to 448, to 227, then to zero, and enters his Last Stand.",
+        ],
+      },
+      butir: {
+        id: [
+          "Menurut tooltip-nya, serangan berikutnya diikuti bayangan sebesar 50% damage-nya, atau 25% per pukulan kalau kena lebih dari satu musuh.",
+          "Tiap musuh yang kena mendapat 1 Soul Chain, dan summon-mu ikut memukul target dengan kekuatan penuh.",
+          "Efeknya bertahan 2 turn, dan cooldown-nya 3 turn.",
+        ],
+        en: [
+          "According to its tooltip, your next attack is followed by an afterimage for 50% of its damage, or 25% of each hit when it strikes more than one enemy.",
+          "Each enemy hit gains 1 Soul Chain, and your summons strike the target at full power too.",
+          "The effect lasts 2 turns, and the cooldown is 3 turns.",
+        ],
+      },
+      foto: [
+        g("soulwarden-soul-imbue", "Tooltip Soul Imbue", "The Soul Imbue tooltip"),
+        g("soulwarden-imbue-1", "Pukulan pertama: Sable tinggal 448 HP", "First hit: Sable is down to 448 health"),
+        g("soulwarden-imbue-2", "Pukulan kedua, 220,6: tinggal 227", "Second hit, 220.6: 227 left"),
+        g("soulwarden-imbue-3", "Pukulan ketiga, 235, menghabiskan sisanya", "The third hit, 235, takes the rest"),
+      ],
+    },
+    {
       nama: t("Urutan skill tree", "Skill tree order"),
       id: "Nomor di gambar adalah urutan cabang untuk solo. Untuk party, seorang pemain senior menyarankan 1, 2, 5, 6, 3, 4, karena Grave Lord dan cabang Vanguard terutama berguna untuk bertahan sendirian.",
       en: "The numbers in the picture are the branch order for solo. For a party, one veteran player suggests 1, 2, 5, 6, 3, 4, because Grave Lord and the Vanguard branch mostly help you survive alone.",
@@ -188,13 +223,21 @@ export const soulwarden = {
           "Bakar: Mana Mantle, Chains Without End, dan semua boon Rend, karena build ini tidak memakai Rend.",
           "Relentless tidak buruk, cuma kurang mendesak. Bakar kalau kamu butuh kartu yang lebih baik.",
           "Watchful Dead dilaporkan tidak bekerja.",
+          "Contoh di gambar, dari klip sailzers 18 Desember: tiga kali bakar di satu draft mengubah Rootlight Crown menjadi Two Graves. Penggantinya bisa juga Bargain, dan itu boleh dibakar lagi.",
         ],
         en: [
           "Burn: Mana Mantle, Chains Without End, and every Rend boon, because this build does not use Rend.",
           "Relentless is not bad, only less urgent. Burn it when you need a better card.",
           "Watchful Dead is reported as not working.",
+          "The example in the pictures, from a clip by sailzers on 18 December: three burns in one draft turn Rootlight Crown into Two Graves. A replacement can also be a Bargain, and you can burn that too.",
         ],
       },
+      foto: [
+        g("ash-reading-1", "1. Rootlight Crown di kanan dibakar", "1. Rootlight Crown on the right gets burned"),
+        g("ash-reading-2", "2. Gantinya Pact of Ash, sebuah Bargain. Dibakar lagi", "2. Its replacement is Pact of Ash, a Bargain. Burned again"),
+        g("ash-reading-3", "3. Gantinya Everbound. Dibakar lagi", "3. The next one is Everbound. Burned again"),
+        g("ash-reading-4", "4. Two Graves keluar, kartu yang paling dicari", "4. Two Graves shows up, the most wanted card"),
+      ],
     },
     {
       nama: t("Oath dari Dread Seal", "Dread Seal Oaths"),

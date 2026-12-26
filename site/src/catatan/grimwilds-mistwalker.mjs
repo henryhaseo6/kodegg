@@ -126,7 +126,11 @@ export const mistwalker = {
           "Once you have Wisp Blade, look for Waltz of Blades (Legendary): each dodge adds 1 thrust to your next Flicker, up to 3 extra.",
         ],
       },
-      foto: [g("mistwalker-wisp-blade", "Kartu Wisp Blade", "The Wisp Blade card")],
+      foto: [
+        g("mistwalker-wisp-blade", "Kartu Wisp Blade", "The Wisp Blade card"),
+        g("mistwalker-flicker-1", "Flicker ke musuh yang terkena Haunt: tiap tusukan memicu wisp", "Flicker on a Haunted enemy: every thrust sets off the wisp"),
+        g("mistwalker-flicker-2", "Musuh di sebelahnya ikut kena, dan HP-mu pulih. Klip yeqiuge, sebelum Christmas Update", "Enemies next to it are hit too, and you heal. A clip by yeqiuge, from before the Christmas Update"),
+      ],
     },
     {
       nama: t("Urutan skill tree", "Skill tree order"),

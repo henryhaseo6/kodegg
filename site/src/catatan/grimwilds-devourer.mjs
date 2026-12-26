@@ -201,6 +201,35 @@ export const devourer = {
       },
     },
     {
+      nama: t("Contoh di fight: satu Great Kindling penuh", "In a real fight: one full Great Kindling"),
+      id: "Dari klip vastwilt, 24 Desember, sesudah rework. Targetnya Silt Crayback, champion dengan sisa 1.520 HP, dan Witchburn-nya sudah penuh. Biayanya cuma 10 mana.",
+      en: "From a clip by vastwilt, 24 December, after the rework. The target is a Silt Crayback, a champion with 1,520 health left, and its Witchburn is already full. It costs just 10 mana.",
+      langkah: {
+        id: [
+          "Ayunan palu datang satu per satu, masing-masing sekitar 81 sampai 337 damage. HP Crayback turun ke 1.058 sesudah dua ayunan.",
+          "Tinju penutup: 1.433,5 damage. Lebih besar dari semua ayunannya digabung.",
+          "Witchburn terbakar sekali lagi: 627 damage, lalu padam.",
+          "Musuhnya mati, jadi node Hammerfall langsung mengisi ulang Great Kindling untuk musuh berikutnya.",
+        ],
+        en: [
+          "The hammer swings land one by one, about 81 to 337 damage each. The Crayback is down to 1,058 after two swings.",
+          "The finishing punch: 1,433.5 damage. That is more than all the swings together.",
+          "The Witchburn burns once more: 627 damage, then it goes out.",
+          "The enemy dies, so the Hammerfall node makes Great Kindling ready again at once for the next one.",
+        ],
+      },
+      butir: {
+        id: ["Pelajarannya: tunggu sampai stack penuh.", "Tinju penutup dan bakaran terakhir ikut besar kalau stack-nya banyak, dan di situlah sebagian besar damage-nya."],
+        en: ["The lesson: wait for full stacks.", "The finishing punch and the last burn both grow with the number of stacks, and that is where most of the damage is."],
+      },
+      foto: [
+        g("devourer-swing-1", "Sebelum: pilih target yang Witchburn-nya penuh", "Before: pick the target with full Witchburn"),
+        g("devourer-swing-2", "Dua ayunan pertama: 228,6 dan 232,9", "The first two swings: 228.6 and 232.9"),
+        g("devourer-swing-3", "Ayunan berikutnya sampai 337,4. Angka hijau dari lifesteal", "Later swings reach 337.4. The green numbers are lifesteal"),
+        g("devourer-swing-4", "Tinju 1.433,5 dan bakaran 627", "The punch for 1,433.5 and the burn for 627"),
+      ],
+    },
+    {
       nama: t("Supaya tidak mati oleh Hexflame", "How not to die to your own Hexflame"),
       id: "Banyak pemain baru mati oleh apinya sendiri. Jangan pakai Hexflame sebelum kamu punya salah satu dari ini:",
       en: "Many new players die to their own fire. Don't use Hexflame before you have one of these:",
