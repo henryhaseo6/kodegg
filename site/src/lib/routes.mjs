@@ -5,6 +5,7 @@
 export const SLUGS = {
   discover: { id: "jelajah", en: "discover" },
   codes: { id: "kode-redeem", en: "codes" },
+  guides: { id: "panduan", en: "guides" },
   news: { id: "berita", en: "news" },
   saved: { id: "favorit", en: "saved" },
   about: { id: "tentang", en: "about" },

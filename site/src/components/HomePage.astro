@@ -1,13 +1,14 @@
 ---
 // Beranda — tampilan "Konsol" (Des 2026), acuan desain K10 (desktop) & K19
 // (HP). Isinya ringkasan yang menaut ke halaman penuh:
-//   kiri : kode baru masuk (mobile) · kode Roblox terbaru · update game terbaru · game trending
+//   kiri : kode baru masuk (mobile) · kode Roblox terbaru · panduan · update game terbaru · game trending
 //   kanan: berakhir segera · game kamu (favorit) · Roblox teramai · kode promo · YouTube
 // Di HP kedua kolom dilebur jadi satu urutan (display: contents + order).
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
 import CodeRow from "./CodeRow.astro";
+import KartuPanduan from "./KartuPanduan.astro";
 import UpdateRow from "./UpdateRow.astro";
 import FeedModal from "./FeedModal.astro";
 import CopyScript from "./CopyScript.astro";
@@ -18,7 +19,7 @@ import { feedPayload } from "../lib/feedPayload.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { loadRobloxGame } from "../lib/roblox.mjs";
 
-const { lang, codes, catalog, feed, updates = [], roblox, promo, mingguIni } = Astro.props;
+const { lang, codes, catalog, feed, updates = [], panduan, roblox, promo, mingguIni } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const L = (p) => `/${lang}${p}${p.endsWith("/") ? "" : "/"}`;
@@ -165,6 +166,14 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       </section>
 
       <AdSlot kind="inline" lang={lang} class="o1" iklan />
+
+      <!-- PANDUAN (lib/daftar-panduan.mjs) -->
+      {panduan?.pilihan.length > 0 && (
+        <section class="hp-p o4" aria-labelledby="hp-panduan">
+          <div class="hp-ph"><h2 id="hp-panduan">{id ? "Panduan game" : "Game guides"}</h2><a href={route("guides", lang)}>{id ? `semua ${panduan.jumlah} panduan` : `all ${panduan.jumlah} guides`} →</a></div>
+          <ul class="hp-pd">{panduan.pilihan.map((g) => <li><KartuPanduan lang={lang} g={g} /></li>)}</ul>
+        </section>
+      )}
 
       <!-- UPDATE GAME TERBARU: tiap baris menaut ke halaman gamenya (lib/update-beranda.mjs) -->
       {updates.length > 0 && (
@@ -383,6 +392,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-col { min-width: 0; }
   .hp-side { border-left: 1px solid var(--line); background: var(--bg2); }
   .hp-p { border-bottom: 1px solid var(--line); }
+  .hp-pd { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 2px 20px 18px; list-style: none; }
   .hp-ph { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 14px 20px 10px; }
   .hp-ph h2 { margin: 0; flex: 1; font-family: var(--mono); font-weight: 700; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--txt); }
   .hp-ph h2.hp-warn { color: var(--warn); }
@@ -462,6 +472,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     .hp-rows > .kr:nth-child(n + 9) { display: none; }
     .hp-allrow { padding-left: 14px; padding-right: 14px; }
     /* Berakhir segera → strip geser horizontal (satu baris, bukan 6). */
+    .hp-pd { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 2px 14px 16px; }
     .o2 .hp-list { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 0 14px 12px; }
     .o2 .hp-list li { flex: 0 0 80%; min-width: 0; }
     .o2 .hp-row { height: 100%; border: 1px solid rgba(255, 177, 60, 0.4); padding: 10px 12px; }

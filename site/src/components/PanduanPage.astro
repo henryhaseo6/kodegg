@@ -1,0 +1,127 @@
+---
+// Semua panduan game: Roblox lalu mobile, dengan pencarian sampai ke isi panduannya ("tier list", "boss").
+// Tanpa JavaScript semua kartunya tetap tampil; skripnya cuma menyaring.
+import Breadcrumb from "./Breadcrumb.astro";
+import Footer from "./Footer.astro";
+import Header from "./Header.astro";
+import KartuPanduan from "./KartuPanduan.astro";
+import { langPaths } from "../lib/routes.mjs";
+
+const { lang, data } = Astro.props;
+const id = lang === "id";
+const topik = data.reduce((n, g) => n + g.isi.length, 0);
+const f = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
+const grup = [
+  { k: "roblox", judul: id ? "Panduan game Roblox" : "Roblox game guides", isi: data.filter((g) => g.platform === "roblox") },
+  { k: "mobile", judul: id ? "Panduan game mobile" : "Mobile game guides", isi: data.filter((g) => g.platform === "mobile") },
+];
+const pilih = [["semua", id ? "Semua" : "All", data.length], ["roblox", "Roblox", grup[0].isi.length], ["mobile", "Mobile", grup[1].isi.length]];
+// Kata yang ada di banyak judul bagian; ditekan = mengisi kolom cari.
+const kata = id ? ["Tier list", "Build", "Boss", "Peluang", "Pity", "Event"] : ["Tier list", "Build", "Boss", "Odds", "Pity", "Event"];
+const terbaru = data.map((g) => g.ubah).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
+---
+
+<Header lang={lang} active="guides" paths={langPaths("guides")} />
+<Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, { label: id ? "Panduan" : "Guides" }]} />
+<main id="main" class="pd" data-pd>
+  <h1>{id ? "Semua panduan game" : "All game guides"}</h1>
+  <p class="pd-awal">{id
+    ? `${data.length} game dengan ${f(topik)} topik: tier list, build, boss, peluang, dan biaya upgrade. Isinya dirangkum dari catatan resmi developer dan pemain di Discord gamenya.`
+    : `${data.length} games and ${f(topik)} topics: tier lists, builds, bosses, odds and upgrade costs. Put together from the developers' official notes and the players on each game's Discord.`}</p>
+
+  <div class="pd-alat">
+    <label class="pd-cari">
+      <span class="pd-lb">{id ? "Cari panduan" : "Search the guides"}</span>
+      <input type="search" data-pd-cari autocomplete="off" placeholder={id ? "nama game atau topik, misalnya tier list" : "a game or a topic, such as tier list"} />
+    </label>
+    <div class="pd-pilih" role="group" aria-label={id ? "Jenis game" : "Game type"}>
+      {pilih.map(([k, l, n]) => <button type="button" data-pd-grup={k} aria-pressed={k === "semua" ? "true" : "false"}>{l} <span>{n}</span></button>)}
+    </div>
+    <div class="pd-kata" role="group" aria-label={id ? "Topik yang sering dicari" : "Popular topics"}>
+      {kata.map((k) => <button type="button" data-pd-kata={k.toLowerCase()} aria-pressed="false">{k}</button>)}
+    </div>
+  </div>
+  <p class="pd-hasil" data-pd-hasil role="status" hidden data-satu={id ? "1 game cocok" : "1 game matches"} data-banyak={id ? "{n} game cocok" : "{n} games match"} data-kosong={id ? "Belum ada panduan yang cocok. Coba nama game atau kata lain." : "No guide matches yet. Try a game name or another word."} data-grup={id ? "Tidak ada yang cocok di pilihan ini. Coba tekan Semua." : "Nothing matches in this group. Try All."}></p>
+
+  {grup.map((x) => (
+    <section data-pd-bagian={x.k} aria-labelledby={`pd-${x.k}`}>
+      <h2 id={`pd-${x.k}`}>{x.judul}</h2>
+      <ul class="pd-daftar">
+        {x.isi.map((g) => <li data-pd-kartu data-nama={`${g.nama} ${g.topik[lang]} ${g.kelas.map((k) => k.nama).join(" ")}`.toLowerCase()}><KartuPanduan lang={lang} g={g} lengkap /></li>)}
+      </ul>
+    </section>
+  ))}
+</main>
+<Footer lang={lang} updatedAt={terbaru} />
+
+<style>
+  .pd { max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 24px 20px 10px; font-family: "Satoshi", system-ui, sans-serif; }
+  .pd h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 42px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; }
+  .pd-awal { margin: 10px 0 20px; max-width: 760px; font-size: 16px; line-height: 1.6; color: #b7c1cd; }
+  .pd-alat { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; }
+  .pd-cari { flex: 1 1 320px; max-width: 520px; }
+  .pd-lb { display: block; margin-bottom: 6px; font-size: 14px; color: var(--muted); }
+  .pd-cari input { box-sizing: border-box; width: 100%; height: 44px; padding: 0 14px; border: 1px solid var(--line2); border-radius: 0; background: var(--surface); color: var(--txt); font: inherit; font-size: 16px; outline: none; }
+  .pd-cari input:focus { border-color: var(--acc); }
+  .pd-cari input::placeholder { color: var(--faint); }
+  .pd-pilih, .pd-kata { display: flex; }
+  .pd button { height: 44px; padding: 0 14px; border: 1px solid var(--line2); background: transparent; color: var(--txt); font: inherit; font-size: 15px; cursor: pointer; white-space: nowrap; }
+  .pd button + button { margin-left: -1px; }
+  .pd button span { color: var(--muted); }
+  .pd button:hover { background: var(--surface2); }
+  .pd button[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: #0b0f08; font-weight: 700; }
+  .pd button[aria-pressed="true"] span { color: inherit; }
+  .pd-hasil { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
+  .pd section { margin-top: 30px; }
+  .pd h2 { margin: 0 0 14px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 22px; color: #fff; }
+  .pd-daftar { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+  .pd [hidden] { display: none; }
+  @media (max-width: 760px) {
+    .pd { padding: 18px 14px 6px; }
+    .pd-pilih, .pd-kata { width: 100%; overflow-x: auto; scrollbar-width: none; }
+    .pd-pilih button { flex: 1; }
+    .pd-daftar { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  }
+</style>
+
+<script>
+  const akar = document.querySelector<HTMLElement>("[data-pd]");
+  if (akar) {
+    const TAMPIL = 3; // sama dengan KartuPanduan.astro
+    const semua = <T extends HTMLElement>(s: string, e: ParentNode = akar) => [...e.querySelectorAll<T>(s)];
+    const cari = akar.querySelector<HTMLInputElement>("[data-pd-cari]")!, hasil = akar.querySelector<HTMLElement>("[data-pd-hasil]")!;
+    const bagian = semua("[data-pd-bagian]").map((el) => ({
+      el, grup: el.dataset.pdBagian,
+      kartu: semua("[data-pd-kartu]", el).map((k) => ({ el: k, nama: k.dataset.nama ?? "", isi: semua(".kd-i li", k).map((li) => ({ li, teks: (li.textContent ?? "").toLowerCase() })) })),
+    }));
+    let grup = "semua";
+    const saring = () => {
+      const q = cari.value.toLowerCase().trim(), kata = q.split(/\s+/).filter(Boolean);
+      const ada = (s: string) => kata.every((k) => s.includes(k));
+      let n = 0;
+      for (const b of bagian) {
+        let di = 0;
+        for (const k of b.kartu) {
+          // Bagian panduan yang cocok ditampilkan di kartunya, jadi "boss" langsung menunjuk bagian boss-nya.
+          const cocok = kata.length ? k.isi.filter((x) => ada(x.teks)) : [];
+          const lolos = (grup === "semua" || grup === b.grup) && (!kata.length || cocok.length > 0 || ada(`${k.nama} ${k.isi.map((x) => x.teks).join(" ")}`));
+          k.el.hidden = !lolos;
+          if (!lolos) continue;
+          di++;
+          const tampil = new Set((cocok.length ? cocok : k.isi).slice(0, cocok.length ? 6 : TAMPIL));
+          for (const x of k.isi) x.li.hidden = !tampil.has(x);
+        }
+        b.el.hidden = di === 0;
+        n += di;
+      }
+      hasil.hidden = !kata.length;
+      hasil.textContent = n === 0 ? (grup === "semua" ? hasil.dataset.kosong! : hasil.dataset.grup!) : n === 1 ? hasil.dataset.satu! : hasil.dataset.banyak!.replace("{n}", String(n));
+      for (const t of semua<HTMLButtonElement>("[data-pd-kata]")) t.setAttribute("aria-pressed", String(t.dataset.pdKata === q));
+      for (const t of semua<HTMLButtonElement>("[data-pd-grup]")) t.setAttribute("aria-pressed", String(t.dataset.pdGrup === grup));
+    };
+    cari.addEventListener("input", saring);
+    for (const t of semua<HTMLButtonElement>("[data-pd-grup]")) t.addEventListener("click", () => { grup = t.dataset.pdGrup!; saring(); });
+    for (const t of semua<HTMLButtonElement>("[data-pd-kata]")) t.addEventListener("click", () => { cari.value = t.getAttribute("aria-pressed") === "true" ? "" : t.dataset.pdKata!; saring(); });
+    if (cari.value) saring(); // browser mengembalikan isi kolom sesudah tombol Kembali
+  }
+</script>

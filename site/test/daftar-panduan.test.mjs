@@ -1,0 +1,62 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+import { loadPanduan, panduanBeranda, panduanLain, urutPanduan } from "../src/lib/daftar-panduan.mjs";
+import { semuaCatatan } from "../src/lib/catatan.mjs";
+import { gameBerhalaman, punyaHalaman } from "../src/lib/halaman-game.mjs";
+import { langPaths } from "../src/lib/routes.mjs";
+import { isiSitemap } from "../src/lib/sitemap.mjs";
+
+const g = (id, platform, ramai) => ({ id, platform, ramai });
+const ids = (d) => d.map((x) => x.id);
+const rbx = [1, 2, 3, 4, 5, 6, 7].map((n) => g(`r${n}`, "roblox", 100 - n)), mob = [1, 2, 3].map((n) => g(`m${n}`, "mobile", -n));
+
+test("urutan: panduan unggulan dulu, lalu yang teramai", () => {
+  assert.deepEqual(ids(urutPanduan([g("a", "roblox", 5), g("b", "roblox", 50), g("grimwilds", "roblox", 1)])), ["grimwilds", "b", "a"]);
+});
+
+test("beranda: enam panduan, dua di antaranya game mobile", () => {
+  assert.deepEqual(ids(panduanBeranda([...rbx, ...mob])), ["r1", "r2", "r3", "r4", "m1", "m2"]);
+  assert.deepEqual(ids(panduanBeranda(rbx)), ["r1", "r2", "r3", "r4", "r5", "r6"]);
+  assert.deepEqual(ids(panduanBeranda([...rbx.slice(0, 3), ...mob])), ["r1", "r2", "r3", "m1", "m2", "m3"]);
+  assert.deepEqual(panduanBeranda([]), []);
+});
+
+test("panduan lain: platform yang sama, memutar, tanpa game itu sendiri", () => {
+  assert.deepEqual(ids(panduanLain([...rbx, ...mob], "r2", 3)), ["r3", "r4", "r5"]);
+  assert.deepEqual(ids(panduanLain([...rbx, ...mob], "r6", 3)), ["r7", "r1", "r2"]);
+  assert.deepEqual(ids(panduanLain([...rbx, ...mob], "m3", 5)), ["m1", "m2"]);
+  assert.deepEqual(ids(panduanLain([...rbx, ...mob], "tak-ada", 2)), ["r1", "r2"], "game yang tak dipajang tetap dapat saran");
+});
+
+test("daftar asli: semua game berhalaman ikut, lengkap dua bahasa, tautannya ada", async () => {
+  const semua = await loadPanduan(), ada = new Set(ids(semua));
+  const seharusnya = (await gameBerhalaman()).map((x) => x.id ?? x);
+  const kurang = seharusnya.filter((id) => !ada.has(id));
+  assert.ok(semua.length >= 50 && semua.length <= [...semuaCatatan()].filter(([id]) => punyaHalaman(id)).length, `${semua.length} panduan`);
+  assert.ok(kurang.length <= 10, `tak dipajang: ${kurang}`);
+  assert.equal(ada.size, semua.length, "tak ada yang dobel");
+  assert.equal(semua[0].id, "grimwilds");
+  assert.ok(semua[0].kelas.length >= 13, "tautan build tiap class");
+  for (const x of semua) {
+    assert.match(x.tautan.id, /^\/id\/(roblox|game)\/[a-z0-9-]+\/panduan\/$/, x.id);
+    assert.match(x.tautan.en, /^\/en\/(roblox|game)\/[a-z0-9-]+\/guide\/$/, x.id);
+    assert.ok(x.isi.length >= 5 && x.isi.every((i) => i.id && i.en && i.j), `${x.id}: isi panduan`);
+    assert.ok(x.topik.id && x.topik.en && Date.parse(x.ubah), x.id);
+    assert.ok(existsSync(new URL(`../public${x.gambar.src}`, import.meta.url)), `${x.id}: ${x.gambar.src}`);
+  }
+});
+
+test("halaman semua panduan: di sitemap, menu, footer, dan beranda", async () => {
+  assert.deepEqual(langPaths("guides"), { id: "/id/panduan/", en: "/en/guides/" });
+  const e = (await isiSitemap()).halaman.filter((x) => x.paths.en === "/en/guides/");
+  assert.equal(e.length, 1);
+  assert.ok(e[0].sidik && e[0].lastmod <= new Date().toISOString().slice(0, 10));
+  const baca = (f) => readFileSync(new URL(`../src/components/${f}.astro`, import.meta.url), "utf8");
+  assert.match(baca("Footer"), /route\("guides", lang\)/);
+  assert.equal(baca("Header").match(/page: "guides"/g).length, 2, "menu atas dan nav bawah");
+  assert.match(baca("HomePage"), /aria-labelledby="hp-panduan"/);
+  assert.match(baca("HalamanGame"), /route\("guides", lang\)/);
+  const tampil = (f) => +baca(f).match(/const TAMPIL = (\d+)/)[1];
+  assert.equal(tampil("KartuPanduan"), tampil("PanduanPage"), "jumlah topik yang terlihat sama sebelum dan sesudah menyaring");
+});
