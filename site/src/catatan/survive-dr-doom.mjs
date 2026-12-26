@@ -6,7 +6,7 @@
 // update 24 Des menulis "Cleaner spin odds" tanpa angka, jadi tanggalnya ditulis di halaman. Bonus class level dari update 12 Des;
 // Solstice di screenshot itu punya bonus sendiri.
 // Update 12 Des berjudul "UPDATE 5" di Discord, tapi event Roblox-nya "Update 4" dan kode UPDATE5! baru keluar 18 Des: ditulis Update 4.
-// Kartu Roblox di pengumuman Update 6 masih memuat deskripsi Update 5, jadi kode di kartu itu sudah mati (24 Des).
+// Kartu Roblox di pengumuman Update 6 masih memuat deskripsi Update 5, jadi kode di kartu itu sudah mati (24 Des; 2.5KLIKES lewat batas like-nya).
 // Jam: tengah malam EST = 05.00 UTC, 2 PM EST = 19.00 UTC. Akhir North Pole Village = 14 hari dari 18 Des, hitungan kami.
 // Sengaja TIDAK ditulis: harga Robux dan pass berbayar, ajakan mengikuti akun demi kode. Gambar galeri yang memuat karakter lain
 // tak dipakai. Tak ada yang diuji di dalam game.
@@ -58,8 +58,8 @@ export default {
     { kode: "11KLIKES", id: "angka 11, huruf K, lalu LIKES tanpa spasi", en: "the number 11, the letter K, then LIKES with no space" },
   ],
   ditolak: t(
-    "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
-    "Like codes in this game die quickly: each one ends once the game gains 2,000 likes past the number in its name. Since Update 6 you must be level 5 to redeem codes. UPDATE6-15MIN also asks you to stay 15 minutes in one server, and some codes need you to be in the Roblox group.",
+    "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus player level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
+    "Like codes in this game die quickly: each one ends once the game gains 2,000 likes past the number in its name. Since Update 6 you must be player level 5 to redeem codes. UPDATE6-15MIN also asks you to stay 15 minutes in one server, and some codes need you to be in the Roblox group.",
   ),
   tabel: [
     {
@@ -126,7 +126,7 @@ export default {
       baris: [
         { nama: "LV 1", id: "+5% Damage.", en: "+5% Damage." },
         { nama: "LV 2", id: "-10% Cooldown.", en: "-10% Cooldowns." },
-        { nama: "LV 3", id: "Satu jurus baru untuk class itu.", en: "One new move for that class." },
+        { nama: "LV 3", id: "Jurus baru untuk class itu.", en: "A new move for that class." },
         { nama: "Solstice", id: "Punya bonusnya sendiri: Burning Lance, Nova yang memperlambat Doom, lalu jurus Second Sun.", en: "Has its own bonuses: Burning Lance, a Nova that slows Doom, then the Second Sun move." },
         { nama: "God of Stories", id: "Jurus level 3: Timeline Crash.", en: "Level 3 move: Timeline Crash." },
         { nama: "Allfather", id: "Jurus level 3: Storm King.", en: "Level 3 move: Storm King." },
@@ -173,7 +173,7 @@ export default {
     },
     {
       judul: t("Skin crate Update 6", "Update 6 skin crates"),
-      ket: t("Dari catatan update 26 Desember 2026. Tiap crate hanya ada 5.000, dan tidak kembali setelah habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
+      ket: t("Dari catatan update 26 Desember 2026. Tiap crate hanya ada 5.000 dan hilang begitu habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
       baris: [
         { nama: "Mischief Crate", id: "15 skin, yang tertinggi Midnight King.", en: "15 skins, with Midnight King as the top one." },
         { nama: "Thunder Crate", id: "15 skin, sebagian dengan jurus baru. Yang tertinggi God Slayer.", en: "15 skins, some with new moves. The top one is God Slayer." },
@@ -216,15 +216,15 @@ export default {
       id: ["Update 6: God of Stories", "Dua class terbatas baru, mode Incursion tanpa Doom, map Asgard, dan rework untuk Arch Sorcerer serta Overmind."],
       en: ["Update 6: God of Stories", "Two new limited classes, the Incursion mode without a Doom, the Asgard map, and reworks for Arch Sorcerer and Overmind."],
       rincian: {
-        id: ["God of Stories dan Allfather: 0,1% di spin biasa dan 2% di Lucky Spin, sampai 2 Januari waktu EST", "Skin crate: Mischief Crate dan Thunder Crate, masing-masing 15 skin dan hanya 5.000 yang tersedia", "Incursion: dua tim bertarung sementara Earth kedua jatuh ke map", "Arch Sorcerer: Mandala Discs dan Sling Ring, lalu Infinite Selves dan Portal Storm di level 3", "Overmind: Legion Strike di tombol X, dan drone bertahan dua kali lebih lama", "Dr Doom: pukulan ketiganya tidak lagi menghentikan jurusmu, kill tidak menambah waktu, dan kill memulihkan setengah dari sebelumnya", "Emote: Walk of Fate dan Call the Thunder", "Survivor Only: setting baru supaya kamu tidak pernah terpilih jadi Doom", "Kode: sekarang butuh level 5", "North Pole Village: tidak lagi muncul di setiap voting map"],
-        en: ["God of Stories and Allfather: 0.1% on a normal spin and 2% on a Lucky Spin, until 2 January EST", "Skin crates: Mischief Crate and Thunder Crate, 15 skins each and only 5,000 of each available", "Incursion: two teams fight while a second Earth falls on the map", "Arch Sorcerer: Mandala Discs and Sling Ring, then Infinite Selves and Portal Storm at level 3", "Overmind: Legion Strike on X, and drones last twice as long", "Dr Doom: his third punch no longer knocks you out of a move, kills give no extra time, and kills heal him half as much", "Emotes: Walk of Fate and Call the Thunder", "Survivor Only: a new setting so you are never picked as Doom", "Codes: now need level 5", "North Pole Village: no longer in every map vote"],
+        id: ["God of Stories dan Allfather: 0,1% di spin biasa dan 2% di Lucky Spin, sampai 2 Januari waktu EST", "Skin crate: Mischief Crate dan Thunder Crate, masing-masing 15 skin dan hanya 5.000 yang tersedia", "Incursion: dua tim bertarung sementara Earth kedua jatuh ke map", "Arch Sorcerer: Mandala Discs dan Sling Ring, lalu Infinite Selves dan Portal Storm di level 3", "Overmind: Legion Strike di tombol X, dan drone bertahan dua kali lebih lama", "Dr Doom: pukulan ketiganya tidak lagi menghentikan jurusmu, kill tidak menambah waktu, dan kill memulihkan setengah dari sebelumnya", "Emote: Walk of Fate di Premium Bundle, dan Call the Thunder di Standard Bundle", "Survivor Only: setting baru supaya kamu tidak pernah terpilih jadi Doom", "Kode: sekarang butuh player level 5", "North Pole Village: tidak lagi muncul di setiap voting map"],
+        en: ["God of Stories and Allfather: 0.1% on a normal spin and 2% on a Lucky Spin, until 2 January EST", "Skin crates: Mischief Crate and Thunder Crate, 15 skins each and only 5,000 of each available", "Incursion: two teams fight while a second Earth falls on the map", "Arch Sorcerer: Mandala Discs and Sling Ring, then Infinite Selves and Portal Storm at level 3", "Overmind: Legion Strike on X, and drones last twice as long", "Dr Doom: his third punch no longer knocks you out of a move, kills give no extra time, and kills heal him half as much", "Emotes: Walk of Fate in the Premium Bundle and Call the Thunder in the Standard Bundle", "Survivor Only: a new setting so you are never picked as Doom", "Codes: now need player level 5", "North Pole Village: no longer in every map vote"],
       } },
     { waktu: "2026-12-26T02:30:00Z", kode: ["12KLIKES"], url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486",
       id: ["12.000 like tercapai", "Kode baru memberi 3 Lucky Spin dan berlaku sampai gamenya mencapai 14.000 like."],
       en: ["12,000 likes reached", "The new code gives 3 Lucky Spins and lasts until the game reaches 14,000 likes."] },
     { waktu: "2026-12-25T06:22:00Z", kode: ["11KLIKES", "10KLIKES"],
-      id: ["11.000 like tercapai", "Kode baru memberi 3 Lucky Spin. Papan kode resminya hanya mencantumkan tiga kode aktif."],
-      en: ["11,000 likes reached", "The new code gives 3 Lucky Spins. The official code board lists only three active codes."] },
+      id: ["11.000 like tercapai", "Kode baru memberi 3 Lucky Spin. Papan kode resminya saat itu hanya mencantumkan tiga kode aktif."],
+      en: ["11,000 likes reached", "The new code gives 3 Lucky Spins. The official code board listed only three active codes at the time."] },
     { waktu: "2026-12-24T10:07:00Z", besar: true, kode: ["GOODLUCK"],
       id: ["Ultron Is Back", "Ultron kembali ke spin sampai Hari Natal berakhir, bersama Sentinel dan penyeimbangan class."],
       en: ["Ultron Is Back", "Ultron returned to the spins until Christmas Day ends, along with Sentinels and class balancing."],
