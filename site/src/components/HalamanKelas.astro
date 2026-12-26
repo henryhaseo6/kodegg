@@ -1,0 +1,157 @@
+---
+// Halaman build satu class: /{lang}/{dasar}/{panduan|guide}/{class}/ (lib/halaman-game.mjs, `kelasGame`).
+// Tiap baris bagian class di src/catatan/ jadi satu bagian di sini. Ringkasannya dari data `kelas`, stat singkatnya
+// dari tabel stat di Panduan (baris dengan `kelas` yang sama), jadi angkanya tak ditulis dua kali.
+import Base from "../layouts/Base.astro";
+import Header from "./Header.astro";
+import Footer from "./Footer.astro";
+import Breadcrumb from "./Breadcrumb.astro";
+import AdSlot from "./AdSlot.astro";
+import GameTutup from "./GameTutup.astro";
+import IsiBaris from "./IsiBaris.astro";
+import KartuKelas from "./KartuKelas.astro";
+import TabGame from "./TabGame.astro";
+import "../styles/gamepage.css";
+import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
+import { catatanGame } from "../lib/catatan.mjs";
+import { judulPas } from "../lib/judul.mjs";
+
+interface Props {
+  lang: "id" | "en"; kelas: string;
+  /** Sama dengan `game` di HalamanGame.astro. */
+  game: { id: string; nama: string; ikon: string; dasar: string; tag: string; jejak: { label: string; href: string }[]; og: string; roblox?: boolean; tutup?: string | null; jumlahKode?: number };
+  kode: any[];
+}
+const { lang, kelas: slug, game, kode } = Astro.props;
+const id = lang === "id";
+const c = catatanGame(game.id), semua = kelasGame(c), bagian = semua.find((a) => a.kelas.slug === slug), k = bagian.kelas;
+const isi = isiKelas(bagian, lang);
+const riwayat = await riwayatGame(game.id);
+const paths = kelasPaths(game.dasar, slug), panduan = subPaths(game.dasar, "panduan")[lang], kodePath = `/${lang}/${game.dasar}/`;
+const site = Astro.site.href.replace(/\/$/, "");
+const N = game.nama;
+
+const tgl = (iso, month) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month, year: "numeric" });
+const ubah = [c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
+
+const h1 = id ? `Build ${k.nama} ${N}` : `${N} ${k.nama} Build`;
+const title = judulPas([`${h1}: ${k.topik[lang]} | KodeGG`, `${h1}: ${k.topik[lang]}`, `${h1} | KodeGG`, h1]);
+const desc = judulPas([`${k.ringkas[lang]} ${id ? "Diperbarui" : "Updated"} ${tgl(ubah, "long")}.`, k.ringkas[lang]], 160);
+
+const tabelStat = menurutSoal(c.angka, "panduan").find((a) => a.baris.some((b) => b.kelas === slug)), stat = tabelStat?.baris.find((b) => b.kelas === slug);
+const fakta = [["Solo", k.solo], ["Party", k.party], [id ? "Stat" : "Stats", stat], [id ? "Ras" : "Race", k.ras], ["Heirloom", k.heirloom]].filter(([, x]) => x);
+const asal = k.asal && semua.find((a) => a.kelas.nama === k.asal), turunan = semua.filter((a) => a.kelas.asal === k.nama);
+const dariPemain = (c.panduan?.daftar ?? []).filter((p) => (p.kelas ?? []).includes(slug));
+// Bagian Panduan yang berlaku untuk semua class (boss, belanja, ras, …) ditautkan di bawah, tak disalin ke 13 halaman.
+const umum = menurutSoal(c.angka, "panduan").filter((a) => a !== tabelStat).map((a) => ({ href: `${panduan}#${jangkar(a.judul.en)}`, h: a.judul[lang] }));
+
+const jejak = [...game.jejak, { label: N, href: kodePath }, { label: id ? "Panduan" : "Guide", href: panduan }];
+const jsonLd = [
+  { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ label: "KodeGG", href: `/${lang}/` }, ...jejak, { label: h1, href: paths[lang] }].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.label, item: `${site}${x.href}` })) },
+  { "@context": "https://schema.org", "@type": "Article", headline: h1, description: desc, inLanguage: lang, dateModified: ubah, mainEntityOfPage: `${site}${paths[lang]}`, image: `${site}${game.og}`, about: { "@type": "VideoGame", name: N }, author: { "@type": "Organization", name: "KodeGG", url: `${site}/` }, publisher: { "@type": "Organization", name: "KodeGG", url: `${site}/` } },
+];
+---
+
+<Base lang={lang} title={title} description={desc} paths={paths} jsonLd={jsonLd} ogImage={game.og} iklan>
+  <Header lang={lang} active={null} paths={paths} />
+  <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...jejak, { label: k.nama }]} />
+  <main id="main" class:list={["gp", "hk", { "gp-rbx": game.roblox }]}>
+    <section class="gp-hero">
+      {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
+      <div class="gp-ttl">
+        <h1>{h1}</h1>
+        <span class="gp-sub"><span class="gp-tag">{game.tag}</span>{" "}{id ? "diperbarui " : "updated "}<time datetime={ubah}>{tgl(ubah, "short")}</time></span>
+      </div>
+    </section>
+    <TabGame lang={lang} dasar={game.dasar} aktif="panduan" kode={game.jumlahKode ?? kode.length} update={riwayat.length} sub={subGame(game.id)} />
+    {game.tutup && <GameTutup lang={lang} nama={N} sejak={game.tutup} />}
+
+    <div class="gp-body">
+      <div class="gp-main">
+        <div class="hk-isi">
+          <p class="hk-awal">{bagian.ket[lang]}</p>
+          <dl class="hk-fakta">
+            {fakta.map(([nama, x]) => <div><dt>{nama}</dt><dd>{x[lang]}</dd></div>)}
+          </dl>
+          {asal && <p>{id ? "Subclass dari" : "A subclass of"}{" "}<a href={kelasPaths(game.dasar, asal.kelas.slug)[lang]}>{asal.kelas.nama}</a>. {id ? "Cara membukanya ada di" : "How to unlock it is in"}{" "}<a href={`${panduan}#how-to-unlock-the-subclasses`}>{id ? "panduan utama" : "the main guide"}</a>.</p>}
+          {turunan.length > 0 && <p>{id ? "Subclass-nya" : "Its subclass is"}{" "}{turunan.map((a) => <a href={kelasPaths(game.dasar, a.kelas.slug)[lang]}>{a.kelas.nama}</a>)}.</p>}
+
+          <nav id="isi-halaman" class="hk-lompat" aria-label={id ? "Isi halaman" : "On this page"}>
+            <span>{id ? "Isi halaman" : "On this page"}</span>
+            {isi.map((x) => <a href={`#${x.j}`}>{x.h}</a>)}
+          </nav>
+          <div>{/* Wadah tombol "Daftar isi": menempel di bawah layar baru sesudah daftar isinya lewat. */}
+          {c.kreditGambar && <p class="hk-sumber">{c.kreditGambar[lang]}</p>}
+
+          {isi.map((x) => <section id={x.j}><h2>{x.h}</h2><div class="hk-b"><IsiBaris lang={lang} b={x.b} /></div></section>)}
+
+          {dariPemain.length > 0 && (
+            <section id="player-guides">
+              <h2>{id ? `Panduan ${k.nama} dari pemain` : `${k.nama} guides by players`}</h2>
+              <p>{id ? "Tautan Discord baru terbuka kalau kamu sudah bergabung di server resminya." : "The Discord links only open once you have joined the official server."}</p>
+              <ul class="hk-daftar">
+                {dariPemain.map((p) => <li><a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a>{id ? " oleh " : " by "}{p.oleh[lang] ?? p.oleh}, {p[lang]}.</li>)}
+              </ul>
+            </section>
+          )}
+          <section>
+            <h2>{id ? "Berlaku untuk semua class" : "For every class"}</h2>
+            <ul class="hk-daftar">{umum.map((x) => <li><a href={x.href}>{x.h}</a></li>)}</ul>
+          </section>
+          <section>
+            <h2>{id ? "Build class lain" : "Other class builds"}</h2>
+            <KartuKelas lang={lang} dasar={game.dasar} kelas={semua.filter((a) => a !== bagian)} />
+          </section>
+          <a class="hk-naik" href="#isi-halaman">{id ? "Daftar isi" : "Contents"}</a>
+          </div>
+        </div>
+        <AdSlot kind="inline" lang={lang} iklan />
+      </div>
+
+      <aside class="gp-side">
+        <section class="gp-blk">
+          <h2 class="gp-lbl">{id ? "Kode terbaru" : "Latest codes"}</h2>
+          {kode.length > 0
+            ? <ul class="hk-k3">{kode.slice(0, 4).map((x) => <li><code>{x.code}</code>{x.reward && <span>{x.reward}</span>}</li>)}</ul>
+            : <p class="gp-note">{id ? "Belum ada kode aktif saat ini." : "No active codes right now."}</p>}
+          <a class="kg-btn-acc hk-semua" href={kodePath}>{kode.length ? (id ? `LIHAT ${kode.length} KODE AKTIF` : `SEE ${kode.length} ACTIVE CODES`) : id ? "LIHAT HALAMAN KODE" : "SEE THE CODE PAGE"}</a>
+        </section>
+        <AdSlot kind="side" lang={lang} iklan />
+      </aside>
+    </div>
+  </main>
+  <Footer lang={lang} updatedAt={ubah} />
+</Base>
+
+<style>
+  .hk-isi { --tautan: var(--acc2); max-width: 860px; padding: 22px 20px 30px; font-family: "Satoshi", system-ui, sans-serif; font-size: 16px; line-height: 1.65; color: #b7c1cd; }
+  .gp-rbx .hk-isi { --tautan: var(--rbx); }
+  .hk-isi a { color: var(--tautan); }
+  .hk-isi p { margin: 0 0 14px; }
+  .hk-awal { font-size: 17px; color: var(--txt); }
+  .hk-isi h2 { margin: 34px 0 10px; font-family: "Space Grotesk", sans-serif; font-size: 22px; line-height: 1.3; color: #fff; }
+  .hk-isi [id] { scroll-margin-top: 76px; }
+  .hk-fakta { margin: 18px 0; border: 1px solid var(--line3); background: var(--surface); }
+  .hk-fakta > div { display: grid; grid-template-columns: 110px 1fr; gap: 2px 16px; padding: 10px 16px; }
+  .hk-fakta > div + div { border-top: 1px solid var(--line3); }
+  .hk-fakta dt { color: var(--muted); }
+  .hk-fakta dd { margin: 0; color: #fff; }
+  .hk-lompat { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: baseline; margin: 18px 0; font-size: 14px; }
+  .hk-lompat > span { flex-basis: 100%; color: var(--muted); }
+  .hk-isi .hk-lompat a { padding: 4px 10px; border: 1px solid var(--line3); color: var(--txt); text-decoration: none; }
+  .hk-isi .hk-lompat a:hover { border-color: var(--acc); color: #fff; }
+  .hk-isi .hk-sumber { font-size: 14px; color: var(--muted); }
+  .hk-daftar { margin: 0; padding-left: 20px; }
+  .hk-daftar li { margin: 0 0 6px; }
+  .hk-isi .hk-naik { position: sticky; bottom: 20px; z-index: 5; display: block; width: fit-content; margin: 24px 0 0 auto; padding: 7px 14px; border: 1px solid var(--line3); background: var(--surface); font-size: 14px; font-weight: 700; color: #fff; text-decoration: none; }
+  .hk-isi .hk-naik:hover { border-color: var(--acc); }
+  .hk-k3 { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; line-height: 1.45; }
+  .hk-k3 code { display: block; font-family: var(--mono); font-size: 13.5px; font-weight: 700; color: #fff; overflow-wrap: anywhere; }
+  .hk-k3 span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13px; color: var(--muted); }
+  .hk-semua { text-align: center; text-decoration: none; }
+  @media (max-width: 760px) {
+    .hk-isi { padding: 18px 14px 24px; }
+    .hk-fakta > div { grid-template-columns: 84px 1fr; padding: 10px 12px; }
+    .hk-isi .hk-naik { bottom: 72px; }
+  }
+</style>

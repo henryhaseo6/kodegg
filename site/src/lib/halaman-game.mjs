@@ -70,8 +70,30 @@ export const menurutSoal = (daftar, soal) => [daftar ?? []].flat().filter((x) =>
 /** Isi halaman Event per kelompok: [{ kunci, judul, bagian: angka[] }]. Bagiannya tetap di `angka`, jadi ikut dijaga alarm catatan basi. */
 export const kelompokEvent = (c) => c.event.kelompok.map((k) => ({ ...k, bagian: menurutSoal(c.angka, "event").filter((a) => a.grup === k.kunci) }));
 
+/**
+ * HALAMAN PER CLASS (26 Des 2026, Grimwilds; baru ada rutenya untuk Roblox). Build ke-13 class dulu satu halaman
+ * sepanjang 300 layar HP. Bagiannya tetap di `angka` dengan `soal: "kelas"`, jadi ikut dijaga alarm catatan basi
+ * dan perubahan panduan dari bot; data halamannya ada di `kelas` bagian itu (src/catatan/grimwilds-kelas.mjs).
+ */
+export const kelasGame = (c) => menurutSoal(c?.angka, "kelas");
+export const JANGKAR_KELAS = "class-builds";
+/** "roblox/x", "warrior" → /id/roblox/x/panduan/warrior/ dan /en/roblox/x/guide/warrior/ */
+export const kelasPaths = (dasar, slug) => Object.fromEntries(Object.entries(subPaths(dasar, "panduan")).map(([l, p]) => [l, `${p}${slug}/`]));
+/** Isi satu halaman class: tiap baris jadi bagian sendiri, dengan penanda #tautan yang unik. */
+export function isiKelas(bagian, lang) {
+  const pakai = new Set();
+  return bagian.baris.map((b) => {
+    const dasar = jangkar(b.nama.en ?? b.nama) || "bagian";
+    let j = dasar;
+    for (let n = 2; pakai.has(j); n++) j = `${dasar}-${n}`;
+    pakai.add(j);
+    return { j, h: b.nama[lang] ?? b.nama, b };
+  });
+}
+
 /** Daftar isi halaman Panduan, urut seperti tampilannya: [{ j: penanda, h: judul }]. */
 export const isiPanduan = (c, lang) => [
+  c.kelas && { j: JANGKAR_KELAS, h: c.kelas.judul[lang] },
   c.tier && { j: jangkar(c.tier.judul.en), h: c.tier.judul[lang] },
   ...[...(c.tabel ?? []), ...menurutSoal(c.angka, "panduan")].map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang] })),
   ...menurutSoal(c.lain, "panduan").map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0] })),

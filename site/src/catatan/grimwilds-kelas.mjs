@@ -1,0 +1,149 @@
+// Satu halaman per class untuk Grimwilds (26 Des 2026): alamat, judul, kartu, dan ringkasan di atasnya.
+// Isi lengkapnya tetap di modul class masing-masing (grimwilds-<class>.mjs); yang di sini diringkas dari baris
+// "Race", "Heirloom", "Solo", dan "Party" di modul itu. Kalau baris itu berubah, ringkasannya ikut diubah.
+// Kartunya potongan skill tree dari screenshot pemain (public/assets/catatan/grimwilds/kelas-<class>.webp).
+import { bard } from "./grimwilds-bard.mjs";
+import { berserker } from "./grimwilds-berserker.mjs";
+import { brawler, devourer } from "./grimwilds-devourer.mjs";
+import { mistwalker } from "./grimwilds-mistwalker.mjs";
+import { paladin } from "./grimwilds-paladin.mjs";
+import { priest } from "./grimwilds-priest.mjs";
+import { ranger } from "./grimwilds-ranger.mjs";
+import { rogue } from "./grimwilds-rogue.mjs";
+import { soulwarden } from "./grimwilds-soulwarden.mjs";
+import { stormslinger } from "./grimwilds-stormslinger.mjs";
+import { warrior } from "./grimwilds-warrior.mjs";
+import { wizard } from "./grimwilds-wizard.mjs";
+import { t } from "./grimwilds-gambar.mjs";
+
+/** Bagian build satu class + data halamannya. `asal` = class yang harus dimainkan dulu untuk membuka subclass ini. */
+const halaman = (nama, bagian, kelas) => {
+  const slug = nama.toLowerCase();
+  return { ...bagian, soal: "kelas", kelas: { slug, nama, gambar: `/assets/catatan/grimwilds/kelas-${slug}.webp`, ...kelas } };
+};
+
+export const kelas = [
+  halaman("Warrior", warrior, {
+    kartu: t("Block mengisi mana, lalu dihabiskan dalam satu putaran besar.", "Blocks fill your mana, then one big spin spends it."),
+    topik: t("Whirlwind & Retribution", "Whirlwind & Retribution"),
+    ringkas: t("Dua build Warrior, Whirlwind dan Retribution: stat, urutan skill tree, oath, boon, gear, dan urutan skill.", "Two Warrior builds, Whirlwind and Retribution: stats, skill tree order, oaths, boons, gear and skill order."),
+    solo: t("Bisa, dengan merc Priest. Kebanyakan run gagal di area pertama.", "Possible with a Priest merc. Most failed runs end in the first area."),
+    party: t("Tank atau DPS. Warrior DPS cocok dengan Paladin, Rogue, dan Bard.", "Tank or DPS. A DPS Warrior goes well with Paladin, Rogue and Bard."),
+    ras: t("Stoneborn di awal, Hellsworn untuk damage.", "Stoneborn early on, Hellsworn for damage."),
+    heirloom: t("Grandsire's Whetstone sampai sekitar level 30, lalu Reaver's Spur untuk Whirlwind.", "Grandsire's Whetstone until about level 30, then Reaver's Spur for Whirlwind."),
+  }),
+  halaman("Rogue", rogue, {
+    kartu: t("Class stealth dengan Bleed, pisau, dan crit besar.", "The stealth class, with Bleed, knives and big crits."),
+    topik: t("Coiled & Floodgate", "Coiled & Floodgate"),
+    ringkas: t("Dua build Rogue, Coiled dan Floodgate: skill tree, stat, boon, gear tiap area, dan urutan skill.", "Two Rogue builds, Coiled and Floodgate: skill trees, stats, boons, gear for each area and skill order."),
+    solo: t("Pakai Coiled dengan mercenary Priest atau Paladin. Lebih lemah dari class lain sampai Dread 30.", "Play Coiled with a Priest or Paladin mercenary. Weaker than other classes until Dread 30."),
+    party: t("Floodgate, kalau tim sudah punya penyerang lain. Partner terbaiknya Priest atau Paladin.", "Floodgate, once the team has another damage dealer. The best partner is a Priest or Paladin."),
+    ras: t("Kitsune untuk solo dan Dread tinggi, Corvin untuk Floodgate di party.", "Kitsune for solo and high Dread, Corvin for Floodgate in a party."),
+    heirloom: t("Surgeon's Roll (level 25). Kedua build disusun di sekitarnya.", "Surgeon's Roll (level 25). Both builds are made around it."),
+  }),
+  halaman("Mistwalker", mistwalker, {
+    asal: "Rogue",
+    kartu: t("Menghindar, lalu membalas serangan dengan Riposte.", "Dodges attacks, then answers them with Riposte."),
+    topik: t("Skill Tree Solo & Party", "Solo & Party Skill Tree"),
+    ringkas: t("Build Mistwalker solo dan party: skill tree, oath, target dodge dan block, boon, gear, dan urutan skill.", "Solo and party Mistwalker builds: skill tree, oaths, dodge and block targets, boons, gear and skill order."),
+    solo: t("Salah satu pilihan solo terbaik. Utamakan Con.", "One of the best solo picks. Put Con first."),
+    party: t("Support dan penyerang kedua. Hindari teman yang memakai Taunt.", "Support and second attacker. Avoid allies who taunt."),
+    ras: t("Kitsune untuk solo, Hellsworn untuk damage, Jadescale Wyrmkin untuk party.", "Kitsune for solo, Hellsworn for damage, Jadescale Wyrmkin for a party."),
+    heirloom: t("Cracked Fencing Mask (level 25) atau tanpa heirloom. Pemain belum sepakat.", "Cracked Fencing Mask (level 25) or none at all. Players don't agree yet."),
+  }),
+  halaman("Berserker", berserker, {
+    asal: "Warrior",
+    kartu: t("Makin penuh Rage, makin sakit pukulannya.", "The fuller the Rage, the harder it hits."),
+    topik: t("Build Solo & Party", "Solo & Party Builds"),
+    ringkas: t("Build Berserker solo dan party yang terpisah: stat, skill tree, oath, heirloom, gear, boon, dan urutan skill.", "Separate solo and party Berserker builds: stats, skill tree, oaths, heirloom, gear, boons and skill order."),
+    solo: t("Reckless Slashes dengan lifesteal dan banyak HP. Untuk berdua juga pakai build ini.", "Reckless Slashes with lifesteal and a lot of health. Use this build for a duo too."),
+    party: t("Wrathfall dengan hampir semua poin di Str, kalau ada Priest atau Paladin.", "Wrathfall with nearly every point in Str, if you have a Priest or Paladin."),
+    ras: t("Hellsworn. Kitsune kalau butuh membersihkan debuff.", "Hellsworn. Kitsune if you need to clear debuffs."),
+    heirloom: t("Hrolf's Torc untuk solo, Bearsark War-Horn untuk party.", "Hrolf's Torc for solo, Bearsark War-Horn for a party."),
+  }),
+  halaman("Paladin", paladin, {
+    asal: "Priest",
+    kartu: t("Tank yang menyembuhkan tim, atau penyerang dengan api suci.", "A tank that heals the team, or an attacker with holy fire."),
+    topik: t("Tank, DPS & Solo Dread 84", "Tank, DPS & Solo Dread 84"),
+    ringkas: t("Build Paladin tank, DPS, dan solo Dread 84: skill tree, dua stance, Holy Flame, boon, gear, dan heirloom.", "Tank, DPS and solo Dread 84 Paladin builds: skill tree, the two stances, Holy Flame, boons, gear and heirloom."),
+    solo: t("Salah satu class solo terkuat. Main sebagai DPS.", "One of the strongest solo classes. Play it as DPS."),
+    party: t("Tank kalau tim belum punya. Cocok dengan Priest, Wizard, atau Stormslinger.", "Tank if the team has none. Goes well with a Priest, Wizard or Stormslinger."),
+    ras: t("Kitsune (Tenko), lalu Runemend. Hellsworn untuk damage.", "Kitsune (Tenko), then Runemend. Hellsworn for damage."),
+    heirloom: t("Twin-Sun Medallion untuk tank dan pemula, Sunforged Pommel (level 25) untuk DPS.", "Twin-Sun Medallion for tanks and beginners, Sunforged Pommel (level 25) for DPS."),
+  }),
+  halaman("Ranger", ranger, {
+    kartu: t("Pemanah yang menandai musuh, lalu menghabisinya.", "An archer that marks enemies, then finishes them off."),
+    topik: t("Stat, Boon & Gear Pemanah", "Archer Stats, Boons & Gear"),
+    ringkas: t("Build Ranger pemanah: urutan skill tree, isi quiver, stat, urutan skill, boon, senjata, dan armor.", "The Ranger archer build: skill tree order, the quiver, stats, skill order, boons, weapons and armor."),
+    solo: t("Pendapat pemain terbelah. Dapatkan lifesteal sebelum hutan selesai, dan sewa mercenary Priest.", "Players disagree. Get lifesteal before the forest ends, and hire a Priest mercenary."),
+    party: t("Di sinilah class ini bersinar. Arrow Rain mengenai semua musuh sekaligus.", "This is where the class shines. Arrow Rain hits every enemy at once."),
+    ras: t("Kitsune untuk solo, Hellsworn untuk party. Tanpa ras Mythic, Corvin.", "Kitsune for solo, Hellsworn for a party. Without a Mythic race, Corvin."),
+    heirloom: t("Fletcher's Satchel (level 10).", "Fletcher's Satchel (level 10)."),
+  }),
+  halaman("Stormslinger", stormslinger, {
+    asal: "Ranger",
+    kartu: t("Memakai pistol dan mengejar beberapa giliran per ronde.", "Uses pistols and aims for several turns each round."),
+    topik: t("Build Fisik & Hybrid", "Physical & Hybrid Builds"),
+    ringkas: t("Build Stormslinger fisik, HP, dan hybrid: Discharge, skill tree, stat, oath, boon, gear, dan urutan skill.", "Physical, health and hybrid Stormslinger builds: Discharge, skill tree, stats, oaths, boons, gear and skill order."),
+    solo: t("Kuat, terutama dengan build fisik.", "Strong, above all with the physical build."),
+    party: t("Hybrid paling kuat di sini. Mistwalker adalah partner yang paling dipuji.", "Hybrid is at its best here. Mistwalker is the partner players praise most."),
+    ras: t("Hellsworn untuk damage, Kitsune untuk solo dan build HP.", "Hellsworn for damage, Kitsune for solo and the health build."),
+    heirloom: t("Tin Weathervane (level 18), atau Hair-Trigger Spring (level 25) kalau sering kehabisan mana.", "Tin Weathervane (level 18), or Hair-Trigger Spring (level 25) if you keep running out of mana."),
+  }),
+  halaman("Wizard", wizard, {
+    kartu: t("Menabung mana untuk satu ledakan besar.", "Saves up mana for one big burst."),
+    topik: t("Stat, Oath & Boon Mage", "Mage Stats, Oaths & Boons"),
+    ringkas: t("Build Wizard (mage): Overcharge, urutan skill lawan boss, skill tree, oath, boon, gear, dan heirloom.", "The Wizard (mage) build: Overcharge, skill order against bosses, skill tree, oaths, boons, gear and heirloom."),
+    solo: t("Sulit sebelum punya banyak oath. Di bawah Dread 30-40, ajak partner.", "Hard until you have many oaths. Below Dread 30 to 40, bring a partner."),
+    party: t("Damage besar dalam satu waktu. Paladin adalah partner terbaik.", "Big damage all at once. Paladin is the best partner."),
+    ras: t("Hellsworn, Corvin, atau Runeborn untuk damage. Cerythian atau Kitsune untuk bertahan.", "Hellsworn, Corvin or Runeborn for damage. Cerythian or Kitsune to survive."),
+    heirloom: t("Ley-Bound Codex (level 25), yang paling mudah dan paling populer.", "Ley-Bound Codex (level 25), the easiest and most popular pick."),
+  }),
+  halaman("Soulwarden", soulwarden, {
+    asal: "Wizard",
+    kartu: t("Bertarung lewat dua summon yang bisa digabung.", "Fights through two summons that can merge."),
+    topik: t("Skill Tree, Ult & Boon", "Skill Tree, Ult & Boons"),
+    ringkas: t("Build Soulwarden: urutan skill tree, cara memakai ult di turn pertama, stat, boon, oath, heirloom, dan gear.", "The Soulwarden build: skill tree order, using the ult on turn one, stats, boons, oaths, heirloom and gear."),
+    solo: t("Lemah di awal. Mulai sekitar Dread 45-50 kamu butuh Two Graves dan banyak Con.", "Weak early on. From about Dread 45 to 50 you need Two Graves and plenty of Con."),
+    party: t("Penyerang kedua yang mengurangi damage ke tim. Partner terbaiknya Paladin, lalu Priest.", "A second attacker who cuts the team's damage taken. The best partner is Paladin, then Priest."),
+    ras: t("Cerythian atau Runemend untuk bertahan, Hellsworn untuk damage. Jangan Kitsune.", "Cerythian or Runemend to survive, Hellsworn for damage. Not Kitsune."),
+    heirloom: t("Coffin Nail (level 25), kenaikan damage terbesar class ini.", "Coffin Nail (level 25), the biggest damage jump this class gets."),
+  }),
+  halaman("Priest", priest, {
+    kartu: t("Penyembuh utama tim, dengan build DPS sebagai pilihan.", "The team's main healer, with a DPS build as an option."),
+    topik: t("Panduan Healer & DPS", "Healer & DPS Guide"),
+    ringkas: t("Build Priest healer dan DPS: Mercy dan Wrath, urutan skill, skill tree, oath, boon, gear, dan heirloom.", "Healer and DPS Priest builds: Mercy and Wrath, skill order, skill tree, oaths, boons, gear and heirloom."),
+    solo: t("Bisa, tapi lambat.", "Possible, but slow."),
+    party: t("Healer untuk hampir semua party. Paladin dan Rogue partner yang bagus.", "Healer for almost any party. Paladin and Rogue are good partners."),
+    ras: t("Kitsune, lalu Runemend. Hellsworn untuk DPS.", "Kitsune, then Runemend. Hellsworn for DPS."),
+    heirloom: t("Glowkeeper's Censer (level 10), untuk healer dan DPS.", "Glowkeeper's Censer (level 10), as a healer and as DPS."),
+  }),
+  halaman("Bard", bard, {
+    kartu: t("Menguatkan teman dan melemahkan musuh lewat lagu.", "Strengthens allies and weakens enemies with songs."),
+    topik: t("Urutan Lagu, Skill Tree & Stat", "Song Order, Skill Tree & Stats"),
+    ringkas: t("Build Bard: isi ketiga alat musik, urutan lagu, siapa yang diberi buff, skill tree, stat, oath, dan boon.", "The Bard build: all three instruments, the song order, who gets each buff, skill tree, stats, oaths and boons."),
+    solo: t("Hampir tidak bisa, kecuali di Dread rendah.", "Barely possible, except at low Dread."),
+    party: t("Support. Paladin partner terbaik, dan penyerang dengan satu pukulan besar paling diuntungkan.", "Support. Paladin is the best partner, and attackers with one big hit gain the most."),
+    ras: t("Runemend, lalu Kitsune atau Cerythian.", "Runemend, then Kitsune or Cerythian."),
+    heirloom: t("Tuning Fork, yang pertama di daftar.", "Tuning Fork, the first in the list."),
+  }),
+  halaman("Brawler", brawler, {
+    kartu: t("Menabung Momentum untuk satu pukulan, Haymaker.", "Builds Momentum for one punch, Haymaker."),
+    topik: t("Haymaker, Stat & Gear", "Haymaker, Stats & Gear"),
+    ringkas: t("Build Brawler: skill tree, stat, urutan skill, boon, gear, dan cara mengalahkan Ember Eater sendirian.", "The Brawler build: skill tree, stats, skill order, boons, gear and how to beat the Ember Eater alone."),
+    solo: t("Paling enak berdua atau bertiga. Kalau tetap solo, tambah Con.", "Plays best in a group of two or three. If you go solo, add more Con."),
+    party: t("Damage ke satu musuh. Lemah di pertarungan panjang dan lawan kelompok.", "Damage to a single enemy. Weak in long fights and against groups."),
+    ras: t("Hellsworn. Revenant untuk melawan Ember Eater sendirian.", "Hellsworn. Revenant for the solo fight against the Ember Eater."),
+    heirloom: t("Loaded Wraps (level 10) supaya lebih mudah memberi Daze, Sparring Pads (level 18) untuk party.", "Loaded Wraps (level 10) to Daze more easily, Sparring Pads (level 18) for a party."),
+  }),
+  halaman("Devourer", devourer, {
+    asal: "Brawler",
+    kartu: t("Menumpuk Witchburn, lalu meledakkannya sekaligus.", "Stacks Witchburn, then spends it all at once."),
+    topik: t("Great Kindling & Inferno", "Great Kindling & Inferno"),
+    ringkas: t("Build Devourer versi baru: tiga jalur skill tree, stat, urutan skill, boon, oath, heirloom, dan gear.", "The reworked Devourer build: three skill tree paths, stats, skill order, boons, oaths, heirloom and gear."),
+    solo: t("Lebih sulit daripada di party. Kebanyakan pemain nyaman sampai sekitar Dread 40-50.", "Harder than in a party. Most players feel comfortable up to about Dread 40 to 50."),
+    party: t("Sangat kuat. Partner terbaiknya Priest, Paladin, dan Bard.", "Very strong. The best partners are Priest, Paladin and Bard."),
+    ras: t("Hellsworn kalau ada Priest atau tim besar, Kitsune atau Cerythian untuk solo dan berdua.", "Hellsworn with a Priest or a bigger team, Kitsune or Cerythian for solo and duo."),
+    heirloom: t("Bellows Charm (level 10) atau Coven Ember (level 18), tergantung skill tree-mu.", "Bellows Charm (level 10) or Coven Ember (level 18), depending on your skill tree."),
+  }),
+];
