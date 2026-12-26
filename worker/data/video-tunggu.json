@@ -1,334 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 95212,
-   "jenis": "baru",
-   "sejak": "2026-12-26T03:13:47.351Z",
-   "kode": [
-    {
-     "code": "PLEASE_GIMME_AKARI",
-     "reward": "3 Lucky Style Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "0a25d8ea9b",
-     "putusan": "tahan"
-    },
-    {
-     "code": "SPINS_TEST_CODE",
-     "reward": "5 Style Spins",
-     "endsAt": "2026-12-26T05:00:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "2e6c000e17",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-25T19:46:42.559Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586107945043628033",
-        "teks": "# NEW CODES\n\n- UPDATE_101 = 5 Lucky Style Spins\n- MERRY_CHRISTMAS = 5 Lucky Style Spins\n- LEAD_FEET_IS_BACK = 5 Lucky Ability Spins\n\n# TEMPORARY CODES\n- SPINS_TEST_CODE = 5 Style Spins (Expires <t:1798261200:R>)\n- GOOD_LUCK_SPINNING = Lucky Style Spins (Expires <t:1798246886:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-25T19:31:19.511Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586104073499971700",
-        "teks": "# NEW CODES\n\n- UPDATE_101 = 5 Lucky Style Spins\n- MERRY_CHRISTMAS = 5 Lucky Style Spins\n- LEAD_FEET_IS_BACK = 5 Lucky Ability Spins\n- SPINS_TEST_CODE = 5 Normal Style Spins\n\n# TEMPORARY CODE\n- GOOD_LUCK_SPINNING = Lucky Style Spins (Expires <t:1798246886:R>)"
-       }
-      ]
-     }
-    },
-    {
-     "code": "KEEP_ON_SPINNING",
-     "reward": "2 Lucky Style Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "4042d4ad36",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE_101",
-     "reward": "5 Lucky Style Spins",
-     "resmi": true,
-     "s": "fd34e0631d",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRY_CHRISTMAS",
-     "reward": "5 Lucky Style Spins",
-     "resmi": true,
-     "s": "f1b4fb3312",
-     "putusan": "ok"
-    },
-    {
-     "code": "LEAD_FEET_IS_BACK",
-     "reward": "5 Lucky Ability Spins",
-     "resmi": true,
-     "s": "674bb3700e",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "PLEASE_GIMME_AKARI",
-     "reward": "3 Lucky Style Spins",
-     "denSejak": "2026-12-25T15:19:32.638Z",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "resmi": true,
-     "date": "2026-12-25T18:02:06.328Z"
-    },
-    {
-     "code": "KEEP_ON_SPINNING",
-     "reward": "2 Lucky Style Spins",
-     "sejak": "2026-12-25T17:28:49.081Z",
-     "resmi": true,
-     "date": "2026-12-25T17:28:49.081Z"
-    },
-    {
-     "code": "SPINS_TEST_CODE",
-     "reward": "5 Style Spins",
-     "sejak": "2026-12-25T19:46:42.559Z",
-     "endsAt": "2026-12-26T05:00:00.000Z",
-     "resmi": true,
-     "date": "2026-12-25T19:46:42.559Z"
-    }
-   ]
-  },
-  "roblox:practical-basketball": {
-   "nama": "Practical Basketball",
-   "slug": "practical-basketball",
-   "pemain": 64182,
-   "jenis": "baru",
-   "sejak": "2026-12-26T02:50:51.467Z",
-   "kode": [
-    {
-     "code": "PBXMAS2026",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "6a8b3cffbc",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Practical's Games",
-        "waktu": "2026-12-26T02:42:02.347000+00:00",
-        "teks": "Go in game NOW ❗\nxx:12\nPRESENT DROPS HAVE BEGAN ACROSS ALL SERVERS\nJolly Yung 🎅🎄 [tir], Role icon, Owner — 3:18 AM\n@everyone \nCode: PBXMAS2026"
-       },
-       {
-        "asal": "Practical's Games #announcements",
-        "waktu": "2026-12-25T23:18:09.971Z",
-        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1586161159906656298",
-        "teks": "@everyone \nCode: **PBXMAS2026**"
-       }
-      ]
-     }
-    },
-    {
-     "code": "XMAS2026",
-     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
-     "baru": true,
-     "resmi": true,
-     "s": "c7c8b5a123",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS2026",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "ccc5adc7a2",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASUPDATE",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "10e0a45f75",
-     "putusan": "ok"
-    },
-    {
-     "code": "QUICKUPDATE",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "79549e644d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMAS2026",
-     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
-     "sejak": "2026-12-25T04:20:00.000Z",
-     "resmi": true,
-     "date": "2026-12-25T04:20:00.000Z",
-     "firstSeenAt": "2026-12-25T15:02:02.386Z",
-     "bulk": true
-    },
-    {
-     "code": "PBXMAS2026",
-     "reward": "",
-     "sejak": "2026-12-26T02:42:02.347Z",
-     "resmi": true,
-     "date": "2026-12-26T02:42:02.347Z"
-    }
-   ]
-  },
-  "roblox:shinobi-origins": {
-   "nama": "Shinobi Origins",
-   "slug": "shinobi-origins",
-   "pemain": 30090,
-   "jenis": "baru",
-   "sejak": "2026-12-26T02:50:51.467Z",
-   "kode": [
-    {
-     "code": "CANDYSHUTDOWN",
-     "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
-     "baru": true,
-     "resmi": true,
-     "s": "d93c8175a7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Shinobi Origins #codes",
-        "waktu": "2026-12-25T21:15:21.385Z",
-        "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1586130253816930425",
-        "teks": "## CANDYSHUTDOWN\n\n- _+30 Spins, 15 Min 2x Drop, 15K Candy and 1 Stat reset!_\n\n<@&1573915974573232249>"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SNOWY",
-     "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
-     "baru": true,
-     "resmi": true,
-     "s": "63dabde8a2",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "100 SPINS + 15 MIN 2X LUCK",
-     "baru": true,
-     "resmi": true,
-     "s": "7769d59599",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWNOW",
-     "reward": "30 SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "bb6293875b",
-     "putusan": "ok"
-    },
-    {
-     "code": "ICEKINGANDSANTA",
-     "reward": "2X DROP - 3 HOURS",
-     "baru": true,
-     "resmi": true,
-     "s": "f57d697983",
-     "putusan": "ok"
-    },
-    {
-     "code": "LOVEYALL",
-     "reward": "2X XP 20 MINUTES",
-     "baru": true,
-     "resmi": true,
-     "s": "fe16788759",
-     "putusan": "ok"
-    },
-    {
-     "code": "10MVISITS",
-     "reward": "2x Drops for 1 Hour",
-     "resmi": true,
-     "s": "164f6be93c",
-     "putusan": "ok"
-    },
-    {
-     "code": "BUGFIX",
-     "reward": "75 Spins, 15 minutes of 2x Drops",
-     "resmi": true,
-     "s": "1f8bfc3da5",
-     "putusan": "ok"
-    },
-    {
-     "code": "THELASTSHUTDOWN",
-     "reward": "100 Spins, 20 minutes of all buffs",
-     "resmi": true,
-     "s": "ff38d5665e",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUZANOAWAITED",
-     "reward": "75 Spins, 3 Skill Tree Resets",
-     "resmi": true,
-     "s": "4a467ebe65",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "100 SPINS + 15 MIN 2X LUCK",
-     "sejak": "2026-12-24T23:01:53.329Z",
-     "resmi": true,
-     "date": "2026-12-24T23:01:53.329Z",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
-     "bulk": true
-    },
-    {
-     "code": "SNOWNOW",
-     "reward": "30 SPINS",
-     "sejak": "2026-12-24T23:01:53.329Z",
-     "resmi": true,
-     "date": "2026-12-24T23:01:53.329Z",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
-     "bulk": true
-    },
-    {
-     "code": "ICEKINGANDSANTA",
-     "reward": "2X DROP - 3 HOURS",
-     "sejak": "2026-12-24T23:01:53.329Z",
-     "resmi": true,
-     "date": "2026-12-24T23:01:53.329Z",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
-     "bulk": true
-    },
-    {
-     "code": "LOVEYALL",
-     "reward": "2X XP 20 MINUTES",
-     "sejak": "2026-12-24T23:01:53.329Z",
-     "resmi": true,
-     "date": "2026-12-24T23:01:53.329Z",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
-     "bulk": true
-    },
-    {
-     "code": "SNOWY",
-     "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
-     "sejak": "2026-12-25T07:50:04.918Z",
-     "resmi": true,
-     "date": "2026-12-25T07:50:04.918Z",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
-     "bulk": true
-    },
-    {
-     "code": "CANDYSHUTDOWN",
-     "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
-     "sejak": "2026-12-25T21:15:21.385Z",
-     "resmi": true,
-     "date": "2026-12-25T21:15:21.385Z"
-    }
-   ]
-  },
   "roblox:grimwilds": {
    "nama": "Grimwilds",
    "slug": "grimwilds",
-   "pemain": 15066,
+   "pemain": 15737,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -449,18 +125,6 @@
        }
       ]
      }
-    },
-    {
-     "code": "25KLIKES",
-     "reward": "Likely rewards: Variant Rerolls and 10 Race Rerolls",
-     "s": "50928d7cd8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: Variant Rerolls and 10 Race Rerolls",
-      "resmi": []
-     }
     }
    ],
    "titip": [
@@ -483,16 +147,16 @@
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 10358,
+   "pemain": 10209,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
     {
      "code": "XMAS4LIFE",
-     "reward": null,
+     "reward": "15 Race, 15 Lineage & 5 Blessing Spins",
      "baru": true,
      "resmi": true,
-     "s": "0b310c6c88",
+     "s": "84ca8c129c",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -500,6 +164,11 @@
         "asal": "Ascendia Online",
         "waktu": "2026-12-26T02:35:19.956000+00:00",
         "teks": "restart with fixes now!\ncode: XMAS4LIFE\n15 race 15 lineage 5 blessings\nmode codes through out the day\nImage\nthe boss does % based damage and u do a min of 2.5k damage for the under lvl 130\n@everyone restarting servers now health of krampus is halfed required damage is 600k \naccessorys buffed\n@every…"
+       },
+       {
+        "asal": "Ascendia Online #announcements (dimasukkan manual)",
+        "waktu": "2026-12-25T20:00:00Z",
+        "teks": "code: XMAS4LIFE\n15 race 15 lineage 5 blessings"
        }
       ]
      }
@@ -556,6 +225,24 @@
      }
     },
     {
+     "code": "XMAS2GOOD",
+     "reward": "3x Drops 60 min",
+     "baru": true,
+     "resmi": true,
+     "s": "e7cd6ffeef",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ascendia Online #announcements (dimasukkan manual)",
+        "waktu": "2026-12-25T19:50:42Z",
+        "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586108953337532551",
+        "teks": "XMAS2GOOD\n3x Drops 60 min\n131, no limit"
+       }
+      ]
+     }
+    },
+    {
      "code": "MOVIE3",
      "reward": "20 Race Spins + 5 Lineage & Blessing spins",
      "baru": true,
@@ -571,15 +258,6 @@
      "resmi": true,
      "s": "e6d5ae410d",
      "putusan": "ok"
-    },
-    {
-     "code": "XMAS",
-     "reward": "25 Race Spins",
-     "endsAt": "2027-01-01T07:31:46Z",
-     "baru": true,
-     "resmi": true,
-     "s": "d2de15866c",
-     "putusan": "tahan"
     },
     {
      "code": "IBYISGOATED",
@@ -617,16 +295,6 @@
      "bulk": true
     },
     {
-     "code": "XMAS",
-     "reward": "25 Race Spins",
-     "sejak": "2026-12-25T07:31:46.018Z",
-     "endsAt": "2027-01-01T07:31:46Z",
-     "resmi": true,
-     "date": "2026-12-25T07:31:46.000Z",
-     "firstSeenAt": "2026-12-25T21:01:57.056Z",
-     "bulk": true
-    },
-    {
      "code": "MOVIE3",
      "reward": "20 Race Spins + 5 Lineage & Blessing spins",
      "sejak": "2026-12-25T19:21:36.284Z",
@@ -634,8 +302,15 @@
      "date": "2026-12-25T19:21:36.284Z"
     },
     {
+     "code": "XMAS2GOOD",
+     "reward": "3x Drops 60 min",
+     "sejak": "2026-12-25T19:50:42.000Z",
+     "resmi": true,
+     "date": "2026-12-25T19:50:42.000Z"
+    },
+    {
      "code": "XMAS4LIFE",
-     "reward": "",
+     "reward": "15 Race, 15 Lineage & 5 Blessing Spins",
      "sejak": "2026-12-26T02:35:19.956Z",
      "resmi": true,
      "date": "2026-12-26T02:35:19.956Z"
@@ -663,258 +338,115 @@
     }
    ]
   },
-  "roblox:operation-z-day": {
-   "nama": "Operation Z-Day",
-   "slug": "operation-z-day",
-   "pemain": 8547,
+  "roblox:volleyball-spike-evolved": {
+   "nama": "Volleyball Spike Evolved",
+   "slug": "volleyball-spike-evolved",
+   "pemain": 4510,
    "jenis": "baru",
-   "sejak": "2026-12-26T02:50:51.467Z",
+   "sejak": "2026-12-26T04:07:02.934Z",
    "kode": [
     {
-     "code": "DESCENT",
-     "reward": null,
+     "code": "WHITESTORM",
+     "reward": "750 Snowflake Tokens and 5 Lucky Spins",
      "baru": true,
-     "resmi": true,
-     "s": "5c8ba79aef",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes",
-        "waktu": "2026-12-26T00:28:02.052Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1586178742768763063",
-        "teks": "DESCENT"
-       },
-       {
-        "asal": "jCaffie's Games #sub-announcement",
-        "waktu": "2026-12-26T00:27:29.406Z",
-        "url": "https://discord.com/channels/741281919135907991/1580542446713053204/1586178605841522829",
-        "teks": "||@everyone||\n\nNEW CODES: CHRISTMAS2026, DESCENT"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS2026",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "e882b134ec",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes",
-        "waktu": "2026-12-26T00:27:59.212Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1586178730857070715",
-        "teks": "CHRISTMAS2026"
-       },
-       {
-        "asal": "jCaffie's Games #sub-announcement",
-        "waktu": "2026-12-26T00:27:29.406Z",
-        "url": "https://discord.com/channels/741281919135907991/1580542446713053204/1586178605841522829",
-        "teks": "||@everyone||\n\nNEW CODES: CHRISTMAS2026, DESCENT"
-       }
-      ]
-     }
-    },
-    {
-     "code": "15KDC",
-     "reward": "x2 Elite Implants",
-     "resmi": true,
-     "s": "73e244f9da",
+     "s": "303545a65c",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-21T03:13:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1584408401549463634",
-        "teks": "NEW CODE 15KDC x2 Elite Implants"
-       }
-      ]
+      "hadiahSumber": "750 Snowflake Tokens and 5 Lucky Spins",
+      "resmi": []
      }
     },
     {
-     "code": "1MFAVORITES",
-     "reward": "1 Mythic Implant Case and 1 Elite Implant Case",
+     "code": "MERRYCHRISTMAS",
+     "reward": "1,000 Snowflake Tokens, 5 Lucky Spins and 1,500 Gems",
+     "baru": true,
      "resmi": true,
-     "s": "86253aee7f",
+     "s": "68f026f106",
      "bukti": {
       "sumber": [
-       "Beebom"
+       "Roblox Den"
       ],
-      "hadiahSumber": "1 Mythic Implant Case and 1 Elite Implant Case",
+      "hadiahSumber": "1,000 Snowflake Tokens, 5 Lucky Spins and 1,500 Gems",
       "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-17T03:39:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1582965514173550667",
-        "teks": "1MFAVORITES\n1MILLY"
-       }
-      ]
-     }
-    },
-    {
-     "code": "1MILLY",
-     "reward": "1 Mythic Crate",
-     "resmi": true,
-     "s": "c998dd5fe7",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "1 Mythic Crate",
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-17T03:39:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1582965514173550667",
-        "teks": "1MFAVORITES\n1MILLY"
-       }
-      ]
-     }
-    },
-    {
-     "code": "LITTLEGIFT",
-     "reward": "Elite Implant Case, a Mutagen Vault, and 10,000 Credits",
-     "resmi": true,
-     "s": "86c105a17e",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "Elite Implant Case, a Mutagen Vault, and 10,000 Credits",
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-14T04:06:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581885063149396049",
-        "teks": "Sorry for the back to back restarts, heres a code:\nLITTLEGIFT"
-       },
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server figh…"
+        "teks": "🎁 CODES: MERRYCHRISTMAS, WINTER2026\n👍 NEW CODES SOON!\n\n🏐 MAKE YOUR OWN SPIKER!\nStart as a rookie and build the spiker nobody can block.\n\n🎯 Roll traits & mix abilities to create your own build\n⚡ Play Solo Story mode, Coliseum Bosses, or Online PvP\n🏆 Grind Ranked matches and climb…"
        }
       ]
      }
     },
     {
-     "code": "HAPPYHOLIDAYS",
-     "reward": "1 Mythic Crate",
+     "code": "WINTER2026",
+     "reward": "1,000 Gems and 5 Lucky Spins",
+     "baru": true,
      "resmi": true,
-     "s": "d994e77604",
+     "s": "2aabb8de02",
      "bukti": {
       "sumber": [
-       "Beebom"
+       "Roblox Den"
       ],
-      "hadiahSumber": "1 Mythic Crate",
+      "hadiahSumber": "1,000 Gems and 5 Lucky Spins",
       "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-12T00:33:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581106505053110293",
-        "teks": "HAPPYHOLIDAYS\nILIKEZOMBIES\n70KEVENT"
-       },
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server fights one weekly war to li…"
+        "teks": "🎁 CODES: MERRYCHRISTMAS, WINTER2026\n👍 NEW CODES SOON!\n\n🏐 MAKE YOUR OWN SPIKER!\nStart as a rookie and build the spiker nobody can block.\n\n🎯 Roll traits & mix abilities to create your own build\n⚡ Play Solo Story mode, Coliseum Bosses, or Online PvP\n🏆 Grind Ranked matches and climb the global…"
        }
       ]
      }
     },
     {
-     "code": "ILIKEZOMBIES",
-     "reward": "1 Implant Case and 10,000 Credits",
-     "resmi": true,
-     "s": "ed2d7b449d",
+     "code": "BLACKFLASH",
+     "reward": "500 Snowflake Tokens and 2,000 Gems",
+     "baru": true,
+     "s": "b267207c35",
      "bukti": {
       "sumber": [
-       "Beebom"
+       "Roblox Den"
       ],
-      "hadiahSumber": "1 Implant Case and 10,000 Credits",
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-12T00:33:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581106505053110293",
-        "teks": "HAPPYHOLIDAYS\nILIKEZOMBIES\n70KEVENT"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server fights one weekly war to liberate THE HEAR…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "70KEVENT",
-     "reward": "2 Mutagen Vaults",
-     "resmi": true,
-     "s": "f528f0960e",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "2 Mutagen Vaults",
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-12T00:33:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581106505053110293",
-        "teks": "HAPPYHOLIDAYS\nILIKEZOMBIES\n70KEVENT"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server fights one weekly war to liberate THE HEARTLAND. 4 ne…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "PREXMAS",
-     "reward": "10,000 Credits and 2 Mutagen Vaults",
-     "resmi": true,
-     "s": "043747351b",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "10,000 Credits and 2 Mutagen Vaults",
-      "resmi": [
-       {
-        "asal": "jCaffie's Games #codes (dimasukkan manual)",
-        "waktu": "2026-12-09T02:42:00Z",
-        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1580051942791712862",
-        "teks": "PREXMAS"
-       }
-      ]
+      "hadiahSumber": "500 Snowflake Tokens and 2,000 Gems",
+      "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "CHRISTMAS2026",
-     "reward": "",
-     "sejak": "2026-12-26T00:27:59.212Z",
-     "resmi": true,
-     "date": "2026-12-26T00:27:59.212Z"
+     "code": "WHITESTORM",
+     "reward": "750 Snowflake Tokens and 5 Lucky Spins",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T04:02:00.796Z",
+     "date": "2026-12-26T01:42:53.724Z"
     },
     {
-     "code": "DESCENT",
-     "reward": "",
-     "sejak": "2026-12-26T00:28:02.052Z",
+     "code": "BLACKFLASH",
+     "reward": "500 Snowflake Tokens and 2,000 Gems",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "date": "2026-12-26T01:42:53.724Z"
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "1,000 Snowflake Tokens, 5 Lucky Spins and 1,500 Gems",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
      "resmi": true,
-     "date": "2026-12-26T00:28:02.052Z"
+     "date": "2026-12-26T01:42:53.724Z"
+    },
+    {
+     "code": "WINTER2026",
+     "reward": "1,000 Gems and 5 Lucky Spins",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "resmi": true,
+     "date": "2026-12-26T01:42:53.724Z"
     }
    ]
   },
   "roblox:survive-dr-doom": {
    "nama": "Survive Dr Doom",
    "slug": "survive-dr-doom",
-   "pemain": 3456,
+   "pemain": 3462,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -1007,7 +539,7 @@
   "roblox:license-plate-generator": {
    "nama": "License Plate Generator",
    "slug": "license-plate-generator",
-   "pemain": 1906,
+   "pemain": 1886,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -1018,7 +550,9 @@
      "resmi": true,
      "s": "3686bc3532",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
@@ -1044,9 +578,10 @@
     {
      "code": "MANDARIN",
      "reward": "100 rolls",
-     "firstSeenAt": "2026-12-26T02:44:07.641Z",
+     "denSejak": "2026-12-25T19:29:18.530Z",
+     "firstSeenAt": "2026-12-26T04:02:00.796Z",
      "resmi": true,
-     "date": "2026-12-26T02:44:07.641Z"
+     "date": "2026-12-25T19:29:18.530Z"
     }
    ]
   }

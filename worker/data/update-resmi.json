@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T03:41:48.469Z",
+ "updatedAt": "2026-12-26T04:06:52.148Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3378,6 +3378,22 @@
     "isi": {
      "id": "Santa menjatuhkan hadiah di sekitar map, ada sledding di resort baru di High Rock Park, dan pekerjaan menebang serta mengantar pohon di Mills Family Tree Farm untuk mendapat uang.",
      "en": "Santa is dropping presents around the map, there is sledding at the new resort in High Rock Park, and a job at Mills Family Tree Farm pays you to chop and deliver trees."
+    }
+   }
+  ],
+  "encounters-smash-battles": [
+   {
+    "id": "1586176873300589712",
+    "waktu": "2026-12-26T00:20:36.336Z",
+    "url": "https://www.roblox.com/events/7626064389378015897",
+    "jenis": "update",
+    "judul": {
+     "id": "Champion baru Grandmaster sudah rilis",
+     "en": "New champion Grandmaster is out"
+    },
+    "isi": {
+     "id": "Bergelar The Uncrowned King, champion ini digambarkan sebagai tentara bayaran legendaris yang menguasai segala bentuk pertarungan dan tidak terikat pada kerajaan mana pun.",
+     "en": "Titled The Uncrowned King, this champion is described as a legendary mercenary who has mastered every form of combat and is bound to no kingdom."
     }
    }
   ],
@@ -11514,7 +11530,10 @@
   "1586217018750297661": "4c318f55c873",
   "1586214114777108623": "af9a9b33e86c",
   "1586220956412543210": "8f2b516f7c30",
-  "1586226406831034429": "41b51c3f0321"
+  "1586226406831034429": "41b51c3f0321",
+  "1586231411654795408": "1e85c09cb6ad",
+  "1586176873300589712": "778a8fa64171",
+  "1586232318598352490": "8b6d4036b4c0"
  },
  "ditahan": []
 }

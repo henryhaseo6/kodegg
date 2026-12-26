@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-26T03:01:49.392Z",
+  "updatedAt": "2026-12-26T04:01:50.355Z",
   "counts": {
-    "active": 107,
+    "active": 106,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Trailblaze Memoir | Before Heading to Terra Innominata",
+        "id": "Catatan Perintisan | Sebelum Menuju Terra Innominata"
+      },
+      "excerpt": {
+        "en": "\"The conductor hereby announces the navigation meeting's voting results: Everyone voted in favor!\" \"Well, as the acting Navigator, will you do the honors and mark the next destinat",
+        "id": "\"Kondektur mengumumkan hasil pemungutan suara dalam rapat navigasi: Semua orang menyetujuinya, pom!\" \"Kalau begitu, sebagai 'navigator' sementara, bersediakah kamu menandai destina"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/24/ac07716047e9036bc225c745bcc740ee_1913701422890180787.jpg",
+      "url": "https://www.hoyolab.com/article/47950055",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Ridu Tour: Vlog Edition",
+        "id": "\"Tur Ridu - Edisi Vlog\""
+      },
+      "excerpt": {
+        "en": "\"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! ",
+        "id": "\"Mari kita sambut bintang baru Ridu — Nona Kafka dan Nona Robin! Mereka hadir membawakan video pendek menjelajahi kota yang luar biasa untuk kita!\" \"Perjalanan mereka masih berlanj"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/cdf94e1ec421273056babd1313055028_4919240892449199835.png",
+      "url": "https://www.hoyolab.com/article/47950054",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Looking Ahead: The Journey Continues",
+        "id": "Melihat ke Depan: Perjalanan Akan Terus Berlanjut"
+      },
+      "excerpt": {
+        "en": "The battle against the Heavenly Principles has drawn to a close for now, and you and your twin are preparing to set out together... But before you set out, there are still distant ",
+        "id": "Pertarungan melawan Prinsip Langit telah berakhir, dan perjalananmu bersama saudara kembarmu kini memasuki tahap persiapan .... Dan sebelum berangkat, Teyvat juga masih punya tempa"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/0/8178ab396bf7f8aba92f61ab036eeaf3_2245606387858218126.jpeg",
+      "url": "https://www.hoyolab.com/article/47950053",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:05.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -278,22 +326,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -306,6 +338,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -1014,22 +1062,6 @@
       "publishedAt": "2026-12-16T04:00:06.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Character Preview | Ellen",
-        "id": "Preview Karakter | Ellen"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Ellen (Destruction: Ice) and the Light Cone \"No Shifts on Rainy Days\" (Destruction)!",
-        "id": "Halo, Trailblazer~ Hari ini kami akan membawakan preview karakter \"Ellen (Destruction: Ice)\" dan Light Cone \"No Shifts on Rainy Days (Destruction)\"!"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/5414cab1bf5ae0e322b118142dfd81eb_6245175744182520197.jpg",
-      "url": "https://www.hoyolab.com/article/47809826",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-16T03:00:11.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -1124,22 +1156,6 @@
       "url": "https://www.hoyolab.com/article/47800870",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-15T09:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Participate in \"Raiment Collection: Valor Unbound\" to Obtain the \"Frostline Carver\" Manekin Cosmetics Set of Your Choice",
-        "id": "\"Apresiasi Adibusana: Keberanian Tanpa Batas\": Ikuti untuk Mendapatkan Set Kostum Manekin \"Frostline Carver\" Pilihan"
-      },
-      "excerpt": {
-        "en": "〓Event Duration〓 After the Version 7.3 update – 2027/01/27 05:59 〓Event Rewards〓 A \"Frostline Carver\" Manekin Cosmetics Set of your choice and Geodes of Replication 〓Eligibility〓 A",
-        "id": "〓 Waktu Event 〓 Setelah update Versi 7.3 - 2027/01/27 05:59 〓 Hadiah Event 〓 Satu Set Kostum Manekin \"Frostline Carver\" pilihan sendiri dan Geode of Replication 〓 Syarat Partisipas"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/4c5a61021b43650566ac999904e2ac7a_6586316570618661072.jpg",
-      "url": "https://www.hoyolab.com/article/47800507",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-15T08:00:07.000Z"
     },
     {
       "game": "wuwa",
@@ -1513,22 +1529,6 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
-        "en": "The outfit, Sunbringer: Moonlit Promenade, is now available!",
-        "id": "The outfit, Sunbringer: Moonlit Promenade, is now available!"
-      },
-      "excerpt": {
-        "en": "",
-        "id": ""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-03/transcoded/142128322218168668160_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47646126",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-03T10:15:03.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
         "en": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
         "id": "Penjelasan & Solusi Terkait Masalah Pembelian Outfit Sunbringer \"Kelana Malam Berseri\""
       },
@@ -1700,7 +1700,9 @@
       "url": "https://www.hoyolab.com/article/47610256",
       "source": "HoYoLAB",
       "publishedAt": "2026-11-30T11:10:05.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
@@ -1715,10 +1717,9 @@
       "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/eo5beajldj5ct7edf2-1795662787982.jpg",
       "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
       "source": "Wuthering Waves",
-      "publishedAt": "2026-11-26T03:25:33.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-11-26T03:25:33.000Z",
+      "archivedAt": "2026-12-26T04:01:50.355Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -5101,23 +5102,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-12T05:00:05.000Z",
       "archivedAt": "2026-08-11T05:02:03.808Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"In Ravages Does the Whistle Sound\" Mission Description",
-        "id": "Penjelasan Misi \"Gema Peluit di Ambang Kesunyian\""
-      },
-      "excerpt": {
-        "en": "The Navigator charts a course to the apocalypse. A mournful whistle howls, and only those of the Trailblaze can find a path to survival across the realm of death... ▌Availability P",
-        "id": "Navigator memetakan rute menuju akhir zaman. Suara peluit yang memilukan bergema, hanya mereka yang merintis yang dapat menemukan jalan keselamatan untuk melintasi alam kematian .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/09/1370f316c9c0ba38b82157cda455dee4_6616134283834125202.png",
-      "url": "https://www.hoyolab.com/article/45810418",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-11T05:00:06.000Z",
-      "archivedAt": "2026-08-10T05:02:11.225Z"
     }
   ]
 }
