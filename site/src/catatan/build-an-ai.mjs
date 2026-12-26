@@ -7,9 +7,12 @@
 // di rincian tiap section. Di sini totalnya 727,7B. Batas level Risk-nya perkiraan penulisnya, dan disebut begitu.
 // Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
 //
-// 26 Des 2026 (malam UTC): halaman per topik (build-an-ai-{santa,roket,luncur,station}.mjs) dari screenshot dan klip pemain di
+// 26 Des 2026 (malam UTC): halaman per topik (build-an-ai-{santa,awal,gurun,latih,roket,luncur,station}.mjs) dari screenshot dan klip pemain di
 // #community-help, ekspor pemilik situs. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
 import { t } from "./build-an-ai-gambar.mjs";
+import { awal } from "./build-an-ai-awal.mjs";
+import { gurun } from "./build-an-ai-gurun.mjs";
+import { latih } from "./build-an-ai-latih.mjs";
 import { luncur } from "./build-an-ai-luncur.mjs";
 import { roket } from "./build-an-ai-roket.mjs";
 import { santa } from "./build-an-ai-santa.mjs";
@@ -29,11 +32,11 @@ export default {
       "Every Build an AI update since December 2026: the Big Warehouse, Desert Site, Rocket Program and Space Data Center, with codes.",
     ),
     panduan: t(
-      "Cara membuat roket, memuat cargo, mendaratkan booster, membangun Space Data Center, dan mendapat grade A.",
-      "How to build the rocket, load cargo, land the booster, set up your Space Data Center and get an A grade.",
+      "Dari PC pertama sampai Desert Hall, cara mendapat grade A, membuat roket, dan membangun Space Data Center.",
+      "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-26T19:38:00Z",
+  diperbarui: "2026-12-26T20:35:00Z",
   ringkas: t(
     "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
     "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
@@ -70,7 +73,7 @@ export default {
   kelas: {
     topik: true,
     judul: t("Panduan per topik", "Guides by topic"),
-    ket: t("Halaman bergambar untuk event Natal dan tahap akhir game: membuat roketnya, menerbangkannya, lalu membangun data center di orbit.", "Illustrated pages for the Christmas event and the late game: building the rocket, flying it, then building your data center in orbit."),
+    ket: t("Halaman bergambar untuk tiap tahap game, dari PC pertama di garage sampai data center di orbit, ditambah event Natal.", "Illustrated pages for every stage of the game, from the first PC in the garage to your data center in orbit, plus the Christmas event."),
   },
   angka: [
     halaman("santas-workshop", "Santa's Workshop", santa, {
@@ -84,6 +87,45 @@ export default {
         [t("Syarat", "Needs"), t("AI model pertamamu selesai", "Your first finished AI model")],
         [t("Hall", "Halls"), t("Mailroom, List Room, Sorting Floor, Sleigh Hall", "Mailroom, List Room, Sorting Floor, Sleigh Hall")],
         [t("Bell", "Bells"), t("32K, 8M, 290M, dan 2.2B gift", "32K, 8M, 290M and 2.2B gifts")],
+      ],
+    }),
+    halaman("early-game", "Early Game", awal, {
+      judul: t("Panduan Awal Game Build an AI", "Build an AI Early Game Guide"),
+      topik: t("PC Pertama, City Loft & Server", "First PC, City Loft & Servers"),
+      kartu: t("PC pertama, loft yang kepanasan, dan rack pertama.", "First PC, an overheating loft and your first racks."),
+      ringkas: t("Merakit PC pertama, mendinginkan City loft, belanjaan server Corbel N4, kabel network, dan Row B.", "Building the first PC, cooling the City loft, the Corbel N4 parts list, network wiring and Row B."),
+      utama: { posisi: 45, ...t("Meja garage dengan PC pertama", "The garage bench with the first PC") },
+      fakta: [
+        [t("Garage", "Garage"), t("3,600 W", "3,600 W")],
+        [t("City loft", "City loft"), t("$25,000, 14,400 W", "$25,000, 14,400 W")],
+        [t("Small Warehouse", "Small Warehouse"), t("$750,000, 72,000 W, 8 rack", "$750,000, 72,000 W, 8 racks")],
+        [t("Server pertama", "First server"), t("Corbel N4, dirakit dengan tangan", "Corbel N4, built by hand")],
+      ],
+    }),
+    halaman("desert-hall", "Desert Hall & Crew", gurun, {
+      judul: t("Panduan Desert Hall & Crew Build an AI", "Build an AI Desert Hall & Crew Guide"),
+      topik: t("Fiber, Technician & Pod", "Fiber, Technicians & Pods"),
+      kartu: t("Big Warehouse, Desert Hall, fiber, dan kru.", "Big Warehouse, Desert Hall, fiber and crew."),
+      ringkas: t("Biaya tiap pod, membangun Desert Hall, memasang fiber, harga Corbel A8 dan E8, dan memakai Technician.", "What each pod costs, building the Desert Hall, laying fiber, Corbel A8 and E8 prices, and using Technicians."),
+      utama: { posisi: 20, ...t("Desert Hall dari luar", "The Desert Hall from outside") },
+      fakta: [
+        [t("Big Warehouse", "Big Warehouse"), t("$120M atau $200M, 60 bay", "$120M or $200M, 60 bays")],
+        [t("Lahan gurun", "Desert land"), t("$10B, sesudah Gen 7", "$10B, after Gen 7")],
+        [t("Bangunan", "Building"), t("$22B bahan, sekitar $3.44B upah", "$22B materials, about $3.44B wages")],
+        [t("Ukuran", "Size"), t("120 bay di 6 pod", "120 bays in 6 pods")],
+      ],
+    }),
+    halaman("training", "Training & Income", latih, {
+      judul: t("Panduan Training & Income Build an AI", "Build an AI Training & Income Guide"),
+      topik: t("Grade A, Demand Full & Contract", "Grade A, Demand Full & Contracts"),
+      kartu: t("Grade A, demand full, contract, dan co-op.", "Grade A, demand full, contracts and co-op."),
+      ringkas: t("Cara mendapat grade A, arti \"demand full\", pendapatan tiap tahap, contract, offline, dan main bareng teman.", "How to get an A grade, what \"demand full\" means, income at each stage, contracts, offline and co-op."),
+      utama: { posisi: 0, ...t("Training Study Buddy menjelang selesai", "Study Buddy close to the end of training") },
+      fakta: [
+        [t("AI model", "AI models"), t("10, dari Chatterbox sampai Starmind", "10, from Chatterbox to Starmind")],
+        [t("Grade A", "Grade A"), t("Ditentukan di 2 menit terakhir", "Decided in the last 2 minutes")],
+        [t("Offline", "Offline"), t("5%, paling lama 8 jam", "5%, for 8 hours at most")],
+        [t("Contract", "Contracts"), t("2 sekaligus", "2 at a time")],
       ],
     }),
     halaman("rocket", "Rocket Program", roket, {
@@ -127,25 +169,25 @@ export default {
     }),
     {
       judul: t("Dari garasi sampai luar angkasa", "From the garage to space"),
-      ket: t("Urutan besarnya, dari deskripsi gamenya dan catatan update developer.", "The big steps, from the game description and the developer's update notes."),
+      ket: t("Urutan besarnya, dari deskripsi gamenya, catatan update developer, dan screenshot pemain.", "The big steps, from the game description, the developer's update notes and player screenshots."),
       baris: [
-        { nama: "Garage", id: "Rakit komputer pertamamu dengan tangan, lalu latih AI untuk mulai menghasilkan Cash.", en: "Put your first computer together by hand, then train your AI to start earning Cash." },
-        { nama: "City loft", id: "Tempat kedua. Jangan sampai breaker turun atau ruangannya kepanasan.", en: "Your second place. Do not trip the breaker or let the room overheat." },
-        { nama: "Small warehouse", id: "Server rack pertama. Row B perlu listrik 144 kW dari Brightwire.", en: "Your first server racks. Row B needs the 144 kW service from Brightwire." },
-        { nama: "Big warehouse", id: "60 bay dengan server berpendingin cairan yang dirakit sendiri.", en: "60 bays with liquid-cooled servers you build by hand." },
-        { nama: "Desert Hall", id: "Latih Frontier (Gen 7) dulu, lalu beli lahannya. Dibangun dalam 7 fase, juga saat kamu offline, dan muat 120 bay.", en: "Train Frontier (Gen 7) first, then buy the land. It is built in 7 phases, even while you are offline, and holds 120 bays." },
+        { nama: "Garage", kelas: "early-game", id: "Rakit komputer pertamamu dengan tangan, lalu latih AI untuk mulai menghasilkan Cash.", en: "Put your first computer together by hand, then train your AI to start earning Cash." },
+        { nama: "City loft", kelas: "early-game", id: "$25,000. Panas adalah masalah utamanya: buka pintu balkon dan hadapkan kipas ke luar.", en: "$25,000. Heat is the main problem: open the balcony door and point the fans outside." },
+        { nama: "Small Warehouse", kelas: "early-game", id: "$750,000. Server rack pertama. Row B perlu listrik 144 kW dari Brightwire.", en: "$750,000. Your first server racks. Row B needs the 144 kW service from Brightwire." },
+        { nama: "Big Warehouse", kelas: "desert-hall", id: "$120M atau $200M, tergantung save-mu. 60 bay untuk server berpendingin cairan. Hanya yang pertama harus dirakit dengan tangan.", en: "$120M or $200M, depending on your save. 60 bays for liquid-cooled servers. Only the first one has to be built by hand." },
+        { nama: "Desert Hall", kelas: "desert-hall", id: "Latih Frontier (Gen 7) dulu, lalu beli lahannya seharga $10B. Dibangun dalam 7 fase, juga saat kamu offline, dan muat 120 bay.", en: "Train Frontier (Gen 7) first, then buy the land for $10B. It is built in 7 phases, even while you are offline, and holds 120 bays." },
         { nama: "Launch range", kelas: "rocket", id: "Latih Hivemind (Gen 8) dan buka Desert Hall, lalu beli lahan di belakangnya.", en: "Train Hivemind (Gen 8) and open your Desert Hall, then buy the land behind it." },
         { nama: "Space station", kelas: "space-station", id: "Kirim core kit dengan roketmu. Station-mu berdiri kira-kira satu menit sesudah cargo dilepas.", en: "Send the core kit up on your rocket. Your station stands about a minute after the cargo is released." },
       ],
     },
     {
       judul: t("Cara mendapat grade A saat melatih AI", "How to get an A grade when training your AI"),
-      ket: t("Jawaban yang paling sering muncul dari pemain di Discord resminya, bukan dari developer.", "The answer that comes up most from players on the official Discord, not from the developer."),
+      ket: t("Dari jawaban pemain di Discord resminya dan layar Terminal di screenshot mereka.", "From players' answers on the official Discord and the Terminal screens in their screenshots."),
       baris: [
-        { nama: t("Hadir di akhir", "Be there at the end"), id: "Pastikan kamu ada di game pada 2 menit terakhir training.", en: "Make sure you are in the game for the last 2 minutes of training." },
-        { nama: t("Bereskan tugasnya", "Fix the problem"), id: "Breaker akan turun atau satu kabel lepas, dan gamenya menunjukkan tempatnya.", en: "A breaker trips or a cable slips out, and the game shows you where." },
+        { nama: t("Hadir di akhir", "Be there at the end"), kelas: "training", id: "Masuk ke game sekitar 5 menit sebelum training selesai. Kalau kamu offline, hasilnya B.", en: "Be in the game about 5 minutes before training ends. If you are offline, you get a B." },
+        { nama: t("Bereskan gangguannya", "Fix the fault"), kelas: "training", id: "Di 2 menit terakhir satu breaker turun, satu kabel lepas, atau satu node mati. Terminal menyebut tempatnya.", en: "In the last 2 minutes a breaker trips, a cable slips out or a node goes off. The Terminal names the place." },
         { nama: t("Batas waktunya", "Time limit"), id: "Kalau beres dalam 30 detik, nilainya A. Kalau tidak, biasanya B.", en: "Fix it within 30 seconds for an A. Otherwise it is usually a B." },
-        { nama: t("Kenapa penting", "Why it matters"), id: "Grade menaikkan batas pendapatanmu, dan tidak bisa diulang sampai generasi berikutnya.", en: "The grade raises your income cap, and you cannot redo it until the next generation." },
+        { nama: t("Kenapa penting", "Why it matters"), id: "Grade A menaikkan pendapatanmu sekitar 10%, dan tidak bisa diulang sampai Gen berikutnya.", en: "An A raises your income by about 10%, and you cannot redo it until the next gen." },
       ],
     },
     {
@@ -225,8 +267,8 @@ export default {
       judul: t("Kru yang bisa kamu rekrut", "The crew you can hire"),
       ket: t("Dari tab CREW di aplikasi Sites, menurut catatan 11 sampai 21 Desember 2026.", "From the CREW tab in the Sites app, based on notes from 11 to 21 December 2026."),
       baris: [
-        { nama: "Technician", id: "Mengisi rack, mengganti server lama dengan yang baru, dan tetap bekerja saat kamu offline.", en: "Fills racks, swaps old servers for newer ones, and keeps working while you are offline." },
-        { nama: "Cabler", id: "Memasang semua kabel. Kalau pod power, coolant loop, atau fiber belum siap, rack-nya dilewati dan alasannya disebut.", en: "Plugs in every cable. If pod power, the coolant loop or fiber is not ready, the rack is skipped and they say why." },
+        { nama: "Technician", kelas: "desert-hall", id: "Mengisi rack di Desert Hall dan mengganti server lama. Tetap bekerja saat kamu offline, dengan gaji penuh. Paling banyak 4.", en: "Fills racks in the Desert Hall and swaps old servers. Keeps working while you are offline, at full wages. 4 at most." },
+        { nama: "Cabler", kelas: "desert-hall", id: "Memasang semua kabel rack, kecuali fiber drum. Kalau pod power, coolant loop, atau fiber belum siap, rack-nya dilewati dan alasannya disebut.", en: "Plugs in every rack cable, except the fiber drum. If pod power, the coolant loop or fiber is not ready, the rack is skipped and they say why." },
         { nama: "Recycler", id: "Membuang kardus dan kemasan kosong.", en: "Clears away empty boxes and packaging." },
         { nama: "Engineer", id: "Membuat dan memeriksa section roket di bawah Rhea.", en: "Builds and inspects rocket sections under Rhea." },
       ],
@@ -254,16 +296,16 @@ export default {
   ].map((a) => (typeof a.judul === "string" ? { ...a, judul: t(a.judul, a.judul) } : a)),
   lain: [
     {
-      id: ["Contract: pendapatanmu turun dulu", "Contract di aplikasi Mail menyewakan compute-mu yang menganggur. Selama berjalan pendapatanmu berkurang, dan bayarannya datang di akhir. Sejak 21 Desember bayaran per jamnya tertulis, jadi bandingkan dulu dengan pendapatanmu. Beberapa pemain menilai contract kurang menguntungkan di tahap akhir."],
-      en: ["Contracts: your income drops first", "Contracts in the Mail app rent out your spare compute. Your income goes down while one runs, and the pay comes at the end. Since 21 December they show their pay per hour, so compare it with your income first. Some players find contracts less worthwhile late in the game."],
+      id: ["Contract: baca Bonus income-nya", "Contract di aplikasi Mail menyewakan sebagian compute-mu. Kalau demand sudah penuh dan compute-mu masih banyak yang menganggur, hasilnya tambahan bersih. Kalau tidak, pendapatanmu turun dulu dan bayarannya datang di akhir. Bandingkan \"Bonus income\", bukan \"Pays\". Contract tetap dibayar penuh saat kamu offline."],
+      en: ["Contracts: read the Bonus income", "Contracts in the Mail app rent out part of your compute. If demand is full and you have plenty of spare compute, they are pure extra. If not, your income drops first and the pay comes at the end. Compare \"Bonus income\", not \"Pays\". Contracts still pay in full while you are offline."],
     },
     {
-      id: ["Kehabisan uang dan tidak ada server yang jalan?", "Gamenya memberi starter kit gratis. Kamu juga bisa menjual hampir semua barang, dan komputer utuh yang dimasukkan ke bin bernilai 75% dari harganya. Kunci barang yang tidak mau terjual dengan ikon gembok di halaman Sell."],
-      en: ["Out of money with nothing running?", "The game gives you a free starter kit. You can also sell almost anything, and a whole computer dropped in the bin pays 75% of its value. Lock the things you want to keep with the padlock on the Sell page."],
+      id: ["Kehabisan uang dan tidak ada server yang jalan?", "Gamenya memberi starter kit gratis. Kamu juga bisa menjual hampir semua barang, dan komputer utuh yang dimasukkan ke bin bernilai 75% dari harganya. Node server dihargai jauh lebih rendah. Kunci barang yang tidak mau terjual dengan ikon gembok di halaman Sell."],
+      en: ["Out of money with nothing running?", "The game gives you a free starter kit. You can also sell almost anything, and a whole computer dropped in the bin pays 75% of its value. Server nodes give far less. Lock the things you want to keep with the padlock on the Sell page."],
     },
     {
-      id: ["Main bareng teman", "Co-op membuat sampai 4 teman menjalankan satu perusahaan. Kamu juga bisa membagikan save-mu supaya mereka melanjutkannya sendiri. Untuk mencoba dari awal tanpa kehilangan progres, pakai salah satu dari 3 save slot, dan slot yang tidak dipakai tetap menghasilkan."],
-      en: ["Playing with friends", "Co-op lets up to 4 friends run one company. You can also share your save so they can keep playing it on their own. To start over without losing progress, use one of the 3 save slots, and parked slots keep earning."],
+      id: ["Main bareng teman", "Co-op membuat sampai 4 teman menjalankan satu perusahaan. Atur izinnya di aplikasi Access. Kamu juga bisa membagikan save-mu supaya mereka melanjutkannya sendiri. Untuk mencoba dari awal tanpa kehilangan progres, pakai salah satu dari 3 save slot, dan slot yang tidak dipakai tetap menghasilkan."],
+      en: ["Playing with friends", "Co-op lets up to 4 friends run one company. Set their permissions in the Access app. You can also share your save so they can keep playing it on their own. To start over without losing progress, use one of the 3 save slots, and parked slots keep earning."],
     },
     {
       id: ["Lag di gedung besar?", "Buka Settings, tab PERFORMANCE: satu tombol membuat gamenya lebih mulus di HP dan gedung besar. Pengaturan pintu rack dan Crate display juga membantu."],
