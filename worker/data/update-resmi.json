@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:31:45.214Z",
+ "updatedAt": "2026-12-26T20:41:59.859Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -407,6 +407,20 @@
      "id": "Mode Ranked di Ability Craft kini sudah memasuki Season 1.",
      "en": "Ranked in Ability Craft has now moved into Season 1."
     }
+   },
+   {
+    "id": "1585855916551708793",
+    "waktu": "2026-12-25T02:57:49.005Z",
+    "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1585854048916209765",
+    "jenis": "update",
+    "judul": {
+     "id": "Anti-cheat baru Ability Craft memeriksa gerakan pemain",
+     "en": "Ability Craft's new anti-cheat checks player movement"
+    },
+    "isi": {
+     "id": "Server kini memeriksa gerakan semua pemain agar cheater jauh lebih sulit terbang, speed, atau teleport. Developer meminta laporan jika ada lag, karakter tertarik balik, tersangkut, atau move yang tidak berfungsi.",
+     "en": "The server now checks how everyone moves, making it much harder for cheaters to fly, speed or teleport. The developer wants reports of lag, getting pulled back, getting stuck or a move not working."
+    }
    }
   ],
   "adoptme": [
@@ -688,8 +702,8 @@
      "en": "Currency Boost 250%"
     },
     "isi": {
-     "id": "Currency boost 250% aktif hanya selama akhir pekan, dan developer menyebut ini boost besar terakhir mereka.",
-     "en": "A 250% currency boost is active only for the weekend, and the developers call it their final major boost."
+     "id": "Currency boost 250% aktif hanya selama akhir pekan Natal ini, dan developer menyebut ini boost besar terakhir mereka.",
+     "en": "A 250% currency boost is active only for this Christmas weekend, and the developers call it their final major boost."
     }
    },
    {
@@ -12132,7 +12146,7 @@
   "1585431812506060572": "299b0e5ae712",
   "1585434196678156308": "d44f33f06ade",
   "1585441527994523774": "0b58378d9b18",
-  "1585443987584450754": "d2b52482da4a",
+  "1585443987584450754": "d8c34190b3de",
   "1585445732562181348": "3f7b665e93ad",
   "1585439368259713392": "442d37d11fee",
   "1585439479958306326": "13d9b6ace5ff",
@@ -12223,7 +12237,7 @@
   "1585643421220218065": "692e9a84ffc3",
   "1585642655856205946": "5f4f696a0952",
   "1585642778870808647": "0b67fa5bcee1",
-  "1585643432045576371": "0a1fe6df77c8",
+  "1585643432045576371": "ce43ff773419",
   "1585648413708390513": "16b221195c1d",
   "1585647075847062161": "f219fc2ad7fe",
   "1585648544805691617": "5fe1c9d3ee0b",
@@ -12386,7 +12400,7 @@
   "1585842389795217408": "8bad873af0ba",
   "1585852416862068819": "0c0ef66b61d2",
   "1585852501372960821": "c99d68153df8",
-  "1585855916551708793": "4b80c3884d88",
+  "1585855916551708793": "1632d5379f1a",
   "1585853330322628691": "53fe35c122cc",
   "1585852936435671142": "31172a42be9b",
   "1585852708408262801": "da441f5b2d4e",
@@ -12398,7 +12412,7 @@
   "1585853276409172160": "8a3c0f10310f",
   "1585852531890978817": "4ec6c893847d",
   "1585852557794742375": "3dd4610fe960",
-  "1585853841176264735": "6f6ae4eb58b1",
+  "1585853841176264735": "ce289ab5ccf2",
   "1585854180709371989": "eb38ea15b2d4",
   "1585847286738104192": "1d5869df17de",
   "1585854709745892741": "1cac2d933dc6",
@@ -12679,7 +12693,7 @@
   "1586163463892508717": "3d7926ba946c",
   "1586163444980260924": "2ee06ed10f4b",
   "1586163542992752709": "3951a15f19b3",
-  "1586173842806546498": "faadc1ad8a30",
+  "1586173842806546498": "84f0b3daa248",
   "1586171759462599205": "a014456f6449",
   "1586160421974203531": "87b12599077c",
   "1586171801900753644": "9235493653b0",
@@ -12889,7 +12903,7 @@
   "1586457391392890884": "a781e5ccfb69",
   "1586457328725524573": "195ab218e338",
   "1586459576566284289": "c9ce1df24765",
-  "1586459534589825148": "183ffac3e8fa",
+  "1586459534589825148": "29f124a6f6c2",
   "1586459641687052289": "6226cdcef874",
   "1586473892547975300": "ee44a713f264",
   "1586473789717143190": "3beb18c48f2d",
