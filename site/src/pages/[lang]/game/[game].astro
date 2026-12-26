@@ -3,7 +3,7 @@
 // karakter. Di-generate untuk tiap game berkode × bahasa. Bagus untuk SEO
 // ("genshin impact kode redeem"). Template untuk semua game.
 import { ikonDipakai } from "../../../lib/ikon-hadiah.mjs";
-import { judulPas } from "../../../lib/judul.mjs";
+import { judulKodeMobile } from "../../../lib/judul.mjs";
 import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
@@ -136,25 +136,15 @@ faqs.push({
 });
 
 const my = monthYear(lang);
-// Jangan klaim "(Masih Aktif)" bila yang ada cuma kode basi — daftarnya justru
-// belum bisa dipastikan masih berlaku.
-const klaimAktif = gameCodes.length > 0 || gameBasi.length === 0;
-// Ada kode aktif → deskripsi berisi faktanya (lib/deskripsi-meta.mjs); selain itu teks umum.
+// Judul dan deskripsi berisi faktanya (lib/judul.mjs, lib/deskripsi-meta.mjs). Kode basi tak dihitung aktif.
 const kodeTampil = gameCodes.filter((c) => c.code);
 const terbaru = kodeTampil.filter((c) => c.rankMs > 0 && !c.check && !c.srcCheck && !c.cekKuota).sort((a, b) => b.rankMs - a.rankMs)[0];
-const descKode = kodeTampil.length === 0 ? null : deskripsiKode({
-  lang, nama: gameMeta.name, redeem: true, sebutan: rd.sebutan, aktif: kodeTampil.length, resmi: resmi.length, arsip: gameArchive.length,
-  terbaru: terbaru ? { code: terbaru.code, reward: terbaru.reward, ms: terbaru.rankMs } : null,
-});
-// Game yang punya nama sendiri untuk kode redeem (NIKKE: "CD Key"): judulnya memuat dua-duanya.
-const sebut = rd.sebutan ? (id ? ` & ${rd.sebutan}` : ` & ${rd.sebutan}s`) : "";
 const meta = {
-  title: id
-    ? judulPas([sebut && `Kode Redeem${sebut} ${gameMeta.name} ${my} — KodeGG`, sebut && `Kode Redeem${sebut} ${gameMeta.name} ${my}`, `Kode Redeem ${gameMeta.name} ${my}${klaimAktif ? " (Masih Aktif)" : ""} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my} — KodeGG`, `Kode Redeem ${gameMeta.name} ${my}`, `Kode ${gameMeta.name} ${my}`])
-    : judulPas([sebut && `${gameMeta.name} Redeem Codes${sebut} ${my} — KodeGG`, sebut && `${gameMeta.name} Redeem Codes${sebut} ${my}`, `${gameMeta.name} Redeem Codes ${my}${klaimAktif ? " (Active)" : ""} — KodeGG`, `${gameMeta.name} Redeem Codes ${my} — KodeGG`, `${gameMeta.name} Redeem Codes ${my}`, `${gameMeta.name} Codes ${my}`]),
-  desc: descKode ?? (id
-    ? `Kode redeem${sebut} ${gameMeta.name} terbaru ${my} yang masih aktif + event berlangsung. Dicek tiap jam, kode mati diarsipkan.`
-    : `Latest active ${gameMeta.name} redeem codes${sebut} for ${my} plus live events. Checked hourly; expired codes are archived.`),
+  title: judulKodeMobile({ lang, nama: gameMeta.name, my, aktif: kodeTampil.length > 0, sebutan: rd.sebutan }),
+  desc: deskripsiKode({
+    lang, nama: gameMeta.name, redeem: true, sebutan: rd.sebutan, aktif: kodeTampil.length, resmi: resmi.length, arsip: gameArchive.length,
+    terbaru: terbaru ? { code: terbaru.code, reward: terbaru.reward, ms: terbaru.rankMs } : null,
+  }),
 };
 
 const site = Astro.site.href.replace(/\/$/, "");

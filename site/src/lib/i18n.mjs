@@ -19,12 +19,9 @@ const DICT = {
     "nav.news": "Update & Event",
 
     "page.live": "LIVE · DIPERBARUI TIAP JAM",
-    "page.title": "Semua kode redeem",
+    "page.title": "Semua kode redeem game mobile",
     "page.desc":
-      "Kode aktif ditarik langsung dari sumber resmi tiap jam. Kode kadaluarsa tidak dihapus — diarsipkan jadi database lengkap.",
-    "page.metaTitle": "Kode Redeem Game Online Terbaru — KodeGG",
-    "page.metaDesc":
-      "Kumpulan kode redeem aktif Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, dan Honkai Impact 3rd. Diperbarui otomatis tiap jam, lengkap dengan arsip kode kadaluarsa.",
+      "Kode aktif dikumpulkan tiap jam dari Discord resmi developer dan situs pencatat kode. Kode yang sudah mati tetap ada di arsip. Kode Roblox ada di halaman Roblox.",
 
     "stat.active": "kode aktif",
     "stat.games": "game",
@@ -74,12 +71,12 @@ const DICT = {
     "how.note":
       "Kode punya batas wilayah dan level akun. Kalau ditolak, kemungkinan kode sudah habis kuota atau tidak berlaku di server kamu.",
 
-    "cat.metaTitle": "Jelajah Game Online — Database Game | KodeGG",
+    "cat.metaTitle": "Game Roblox & Mobile Populer: Kode & Panduan | KodeGG",
     "cat.metaDesc":
-      "Jelajahi game online & live-service populer: gacha/RPG, MOBA, battle royale, strategi. Cari, filter genre, dan lihat kode redeem tiap game di KodeGG.",
-    "cat.title": "Jelajah game online",
+      "Game Roblox dan mobile yang paling banyak dibuka di KodeGG minggu ini, lengkap dengan jumlah kode aktif dan panduannya. Bisa dicari menurut genre.",
+    "cat.title": "Game Roblox & mobile populer",
     "cat.desc":
-      "Database game online & live-service. Cari, saring per genre, dan buka kode redeem tiap game.",
+      "Game yang paling banyak dibuka dan dicari pengunjung KodeGG dalam 7 hari terakhir, lalu daftar semua game mobile yang bisa disaring menurut genre.",
     "cat.search": "Cari nama game…",
     "cat.all": "Semua",
     "cat.sortPop": "Populer",
@@ -158,12 +155,9 @@ const DICT = {
     "nav.news": "Updates & Events",
 
     "page.live": "LIVE · UPDATED HOURLY",
-    "page.title": "All redeem codes",
+    "page.title": "All mobile game redeem codes",
     "page.desc":
-      "Active codes pulled straight from official sources every hour. Expired codes aren't deleted — they're archived into a full database.",
-    "page.metaTitle": "Latest Online Game Redeem Codes — KodeGG",
-    "page.metaDesc":
-      "Active redeem codes for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, and Honkai Impact 3rd. Auto-updated hourly, with a full archive of expired codes.",
+      "Active codes collected every hour from developers' official Discords and code trackers. Expired codes stay in the archive. Roblox codes have their own page.",
 
     "stat.active": "active codes",
     "stat.games": "games",
@@ -212,12 +206,12 @@ const DICT = {
     "how.note":
       "Codes are region- and level-gated. If one is rejected, it's likely out of quota or invalid on your server.",
 
-    "cat.metaTitle": "Browse Online Games — Game Database | KodeGG",
+    "cat.metaTitle": "Popular Roblox & Mobile Games: Codes & Guides | KodeGG",
     "cat.metaDesc":
-      "Browse popular online & live-service games: gacha/RPG, MOBA, battle royale, strategy. Search, filter by genre, and find redeem codes for each game on KodeGG.",
-    "cat.title": "Browse online games",
+      "The Roblox and mobile games people open most on KodeGG this week, with active code counts and guides. Search the list or filter it by genre.",
+    "cat.title": "Popular Roblox & mobile games",
     "cat.desc":
-      "A database of online & live-service games. Search, filter by genre, and jump to each game's redeem codes.",
+      "The games KodeGG visitors opened and searched for most in the last 7 days, followed by every mobile game, which you can filter by genre.",
     "cat.search": "Search game name…",
     "cat.all": "All",
     "cat.sortPop": "Popular",

@@ -44,11 +44,11 @@ const PATHS = { id: "/id/roblox/codes-this-week/", en: "/en/roblox/codes-this-we
 const meta = id
   ? {
       title: `Kode Roblox Minggu Ini (${my}) — ${data.totalKode} Kode Baru | KodeGG`,
-      desc: `Semua kode Roblox yang masuk daftar sumber dalam 7 hari terakhir: ${data.totalKode} kode dari ${data.totalGame} game, lengkap dengan tanggal terdaftarnya. Diperbarui otomatis tiap jam dari ${data.katalogGame} game yang dipantau.`,
+      desc: `${data.totalKode} kode Roblox baru dari ${data.totalGame} game dalam 7 hari terakhir, lengkap dengan tanggal terdaftarnya. Diperbarui tiap jam.`,
     }
   : {
       title: `Roblox Game Codes This Week (${my}) — ${data.totalKode} New Codes | KodeGG`,
-      desc: `All Roblox codes listed by our sources in the last 7 days: ${data.totalKode} codes across ${data.totalGame} games, each with the date it was listed. Auto-updated every hour from ${data.katalogGame} tracked games.`,
+      desc: `${data.totalKode} new Roblox codes across ${data.totalGame} games from the last 7 days, each with the date it was listed. Updated every hour.`,
     };
 
 const site = Astro.site.href.replace(/\/$/, "");
