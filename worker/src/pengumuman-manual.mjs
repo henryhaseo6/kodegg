@@ -127,6 +127,10 @@ export const PENGUMUMAN_MANUAL = [
   // kodenya tampil aktif sesudah habis. Entri ini satu detik sesudahnya supaya yang dipakai yang lengkap.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T16:43:09Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1586061747822002299", dariTeks: true,
     teks: "FINE!\n\nUSE CODE\nYOU_ALREADY_GOT_25_LUCKY_SPINS\n\n\nEXPIRES in <t:1798217670:R>", kode: [{ code: "YOU_ALREADY_GOT_25_LUCKY_SPINS", reward: "2 Lucky Style Spins", endsAt: "2026-12-25T16:54:30Z" }] },
+  // Kode terakhir 25 Des: #sub-announcements 19.19 UTC menulis "5 FREE Lucky Style Spins", daftar #codes 19.31 UTC menulis hadiah yang sama
+  // tanpa angkanya, dan bot memakai yang kedua. Satu detik sesudah daftar itu, supaya jumlahnya ikut tercatat (1798246886 = 26 Des 01.01.26 UTC).
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T19:31:20Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1586100979537813515", dariTeks: true,
+    teks: "Use the final code:\n\nGOOD_LUCK_SPINNING\nFor 5 FREE Lucky Style Spins!\n\nIt'll expire <t:1798246886:R>", kode: [{ code: "GOOD_LUCK_SPINNING", reward: "5 Lucky Style Spins", endsAt: "2026-12-26T01:01:26Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-12T16:31:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 100 IS NOW!\nNEW CODES\nUPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins" },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-05T16:30:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 99 IS NOW!\nNEW CODES\nUPDATE_99 = 5 Lucky Style Spins\nSEASON_21 = 5 Lucky Style Spins\nLET_IT_SNOW = 5 Lucky Ability Spins" },
