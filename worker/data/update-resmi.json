@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:07:12.218Z",
+ "updatedAt": "2026-12-26T19:12:05.137Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9399,6 +9399,52 @@
     }
    }
   ],
+  "survive-dr-doom": [
+   {
+    "id": "1586459576566284289",
+    "waktu": "2026-12-26T19:00:50.408Z",
+    "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
+    "jenis": "update",
+    "kode": [
+     "HAPPYHOLIDAYS",
+     "KRAMPUS",
+     "UPDATE5!",
+     "UPDATE5-15MIN",
+     "2.5KLIKES"
+    ],
+    "judul": {
+     "id": "UPDATE 6: GOD OF STORIES",
+     "en": "UPDATE 6: GOD OF STORIES"
+    },
+    "isi": {
+     "id": "Update 6 membawa dua limited class baru, mode Incursion, dan map Asgard. Dua limited class tersedia sampai 2 Januari jam 2 PM EST.",
+     "en": "Update 6 adds two new limited classes, the Incursion mode, and the Asgard map. The two limited classes are available until 2 January at 2 PM EST."
+    },
+    "rincian": {
+     "id": [
+      "Limited class: God of Stories dan Allfather, 0,1% di spin biasa dan 2% di Lucky Spin, sampai 2 Januari jam 2 PM EST",
+      "Skin Crate: Mischief Crate (15 skin, top skin Midnight King) dan Thunder Crate (15 skin, top skin God Slayer), masing-masing hanya 5.000 yang tersedia",
+      "Mode: Incursion tanpa Doom, dua tim bertarung saat Earth kedua jatuh di map",
+      "Map: Asgard",
+      "Rework: Arch Sorcerer mendapat Mandala Discs dan Sling Ring; Overmind memakai Legion Strike di X dan drone bertahan dua kali lebih lama",
+      "Dr Doom: pukulan ketiga tidak lagi menjatuhkan survivor dari jurus, tidak ada waktu tambahan untuk kill, dan kill menyembuhkannya setengah dari sebelumnya",
+      "Store: Premium Bundle berisi emote Walk of Fate, Standard Bundle berisi emote Call the Thunder",
+      "Lain-lain: setting Survivor Only agar tidak terpilih jadi Doom, kode butuh level 5, dan North Pole Village tidak lagi selalu ada di voting map"
+     ],
+     "en": [
+      "Limited classes: God of Stories and Allfather, 0.1% on a normal spin and 2% on a Lucky Spin, until 2 January at 2 PM EST",
+      "Skin Crates: Mischief Crate (15 skins, top skin Midnight King) and Thunder Crate (15 skins, top skin God Slayer), only 5,000 of each available",
+      "Mode: Incursion has no Doom, two teams fight while a second Earth falls on the map",
+      "Map: Asgard",
+      "Reworks: Arch Sorcerer gets Mandala Discs and Sling Ring; Overmind uses Legion Strike on X and its drones last twice as long",
+      "Dr Doom: his third punch no longer knocks you out of a move, kills give no extra time, and kills heal him half as much",
+      "Store: Premium Bundle has the Walk of Fate emote, Standard Bundle has the Call the Thunder emote",
+      "Other: a Survivor Only setting so you are never picked as Doom, codes need level 5, and North Pole Village is no longer in every map vote"
+     ]
+    },
+    "besar": true
+   }
+  ],
   "survive-the-night": [
    {
     "id": "1583865301111286882",
@@ -12737,7 +12783,10 @@
   "1586458621985412642": "18f346795a9b",
   "1586458813303663946": "12a473556221",
   "1586457391392890884": "a781e5ccfb69",
-  "1586457328725524573": "195ab218e338"
+  "1586457328725524573": "195ab218e338",
+  "1586459576566284289": "c9ce1df24765",
+  "1586459534589825148": "183ffac3e8fa",
+  "1586459641687052289": "6226cdcef874"
  },
  "ditahan": []
 }
