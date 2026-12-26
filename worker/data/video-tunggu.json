@@ -539,7 +539,7 @@
   "roblox:anime-pixel-legends": {
    "nama": "Anime Pixel Legends",
    "slug": "anime-pixel-legends",
-   "pemain": 1248161,
+   "pemain": 1242906,
    "jenis": "baru",
    "sejak": "2026-12-26T16:18:27.556Z",
    "kode": [
@@ -552,6 +552,12 @@
      "bukti": {
       "sumber": [],
       "resmi": [
+       {
+        "asal": "Anime Pixel Legends #codes",
+        "waktu": "2026-12-26T16:13:01.081Z",
+        "url": "https://discord.com/channels/1571332677007704127/1571333509480587365/1586416555733024809",
+        "teks": "MASKSANDREAPERS — 100K Gems, 1,500 Awakening Stones"
+       },
        {
         "asal": "Anime Pixel Legends #update-log",
         "waktu": "2026-12-26T16:00:13.646Z",
@@ -573,46 +579,19 @@
     {
      "code": "MASKSANDREAPERS",
      "reward": "100K Gems + 1,500 Awakening Stones",
-     "sejak": "2026-12-26T16:00:13.646Z",
+     "sejak": "2026-12-26T16:13:01.081Z",
      "resmi": true,
-     "date": "2026-12-26T16:00:13.646Z"
+     "date": "2026-12-26T16:13:01.081Z"
     }
    ]
   },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 192951,
+   "pemain": 184304,
    "jenis": "baru",
    "sejak": "2026-12-26T16:59:58.543Z",
    "kode": [
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-09T16:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "16ab9da334",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-26T16:29:37.776Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
-        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\n# TEMPORARY CODE\nSERVERS_ARE_SUFFERING = 5 Lucky Style Spins (Expires <t:1798303500:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #announcements",
-        "waktu": "2026-12-26T16:29:06.142Z",
-        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
-        "teks": "…ucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
-       }
-      ]
-     }
-    },
     {
      "code": "BYE_2026",
      "reward": "5 Lucky Ability Spins",
@@ -641,6 +620,33 @@
      }
     },
     {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "16ab9da334",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-26T16:29:37.776Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
+        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\n# TEMPORARY CODE\nSERVERS_ARE_SUFFERING = 5 Lucky Style Spins (Expires <t:1798303500:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2026-12-26T16:29:06.142Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+        "teks": "…ucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
+       }
+      ]
+     }
+    },
+    {
      "code": "DAILY_RETURNS",
      "reward": "5 Lucky Style Spins",
      "endsAt": "2027-01-09T16:30:00.000Z",
@@ -651,6 +657,7 @@
       "sumber": [
        "Roblox Den"
       ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Style Spins",
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
@@ -691,8 +698,8 @@
    ],
    "titip": [
     {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
      "denSejak": "2026-12-26T16:52:37.522Z",
      "firstSeenAt": "2026-12-26T16:53:16.000Z",
      "endsAt": "2027-01-09T16:30:00.000Z",
@@ -700,8 +707,8 @@
      "date": "2026-12-26T16:29:06.142Z"
     },
     {
-     "code": "BYE_2026",
-     "reward": "5 Lucky Ability Spins",
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
      "denSejak": "2026-12-26T16:52:37.522Z",
      "firstSeenAt": "2026-12-26T16:53:16.000Z",
      "endsAt": "2027-01-09T16:30:00.000Z",
@@ -722,7 +729,7 @@
   "roblox:fish-for-secret-animals": {
    "nama": "Fish for Secret Animals",
    "slug": "fish-for-secret-animals",
-   "pemain": 13677,
+   "pemain": 13618,
    "jenis": "baru",
    "sejak": "2026-12-26T15:35:13.462Z",
    "kode": [
@@ -959,7 +966,7 @@
   "roblox:arise-crossover": {
    "nama": "Arise Crossover",
    "slug": "arise-crossover",
-   "pemain": 2482,
+   "pemain": 2408,
    "jenis": "baru",
    "sejak": "2026-12-26T15:35:13.462Z",
    "kode": [
@@ -1182,7 +1189,7 @@
   "roblox:anime-fighters-simulator": {
    "nama": "Anime Fighters",
    "slug": "anime-fighters-simulator",
-   "pemain": 855,
+   "pemain": 844,
    "jenis": "baru",
    "sejak": "2026-12-26T15:35:13.462Z",
    "kode": [
@@ -1330,7 +1337,7 @@
   "roblox:1-huss-training": {
    "nama": "+1 Huss Training",
    "slug": "1-huss-training",
-   "pemain": 524,
+   "pemain": 495,
    "jenis": "baru",
    "sejak": "2026-12-26T16:59:58.543Z",
    "kode": [
@@ -1341,7 +1348,9 @@
      "resmi": true,
      "s": "d9ae1a5cb0",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
@@ -1357,7 +1366,9 @@
      "resmi": true,
      "s": "5460728145",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
@@ -1373,7 +1384,9 @@
      "resmi": true,
      "s": "2d34d4d2df",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
@@ -1454,21 +1467,24 @@
     {
      "code": "UPDATE5",
      "reward": "",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
+     "denSejak": "2026-12-26T17:00:24.857Z",
+     "firstSeenAt": "2026-12-26T17:02:04.656Z",
      "resmi": true,
      "date": "2026-12-26T16:53:16.000Z"
     },
     {
      "code": "TRADING",
      "reward": "",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
+     "denSejak": "2026-12-26T17:00:24.857Z",
+     "firstSeenAt": "2026-12-26T17:02:04.656Z",
      "resmi": true,
      "date": "2026-12-26T16:53:16.000Z"
     },
     {
      "code": "DUELS",
      "reward": "",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
+     "denSejak": "2026-12-26T17:00:24.857Z",
+     "firstSeenAt": "2026-12-26T17:02:04.656Z",
      "resmi": true,
      "date": "2026-12-26T16:53:16.000Z"
     }
@@ -1477,7 +1493,7 @@
   "roblox:a-lions-pride": {
    "nama": "A Lion's Pride",
    "slug": "a-lions-pride",
-   "pemain": 2237,
+   "pemain": 2203,
    "jenis": "susulan",
    "sejak": "2026-12-26T16:18:27.556Z",
    "kode": [
@@ -1499,7 +1515,7 @@
   "roblox:state-connect": {
    "nama": "State Connect",
    "slug": "state-connect",
-   "pemain": 2113,
+   "pemain": 2180,
    "jenis": "susulan",
    "sejak": "2026-12-26T16:59:58.543Z",
    "kode": [

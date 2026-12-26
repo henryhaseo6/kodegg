@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:59:08.202Z",
+ "updatedAt": "2026-12-26T17:07:36.291Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -949,6 +949,23 @@
     "isi": {
      "id": "Ada skin Natal dan Krampus Raid baru, quest harian dengan Frost Crystals, Ranked Arena baru dengan hadiah eksklusif, serta pet musim dingin dan Pet Charms baru.",
      "en": "New Christmas skins and a Krampus Raid, daily quests with Frost Crystals, a new Ranked Arena with exclusive rewards, winter pets and new Pet Charms."
+    }
+   }
+  ],
+  "anime-ragdoll": [
+   {
+    "id": "1586428534833671998",
+    "waktu": "2026-12-26T17:00:37.121Z",
+    "url": "https://www.roblox.com/events/6690092336826942090",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Christmas event dengan Frost Captain gratis",
+     "en": "Christmas event with a free Frost Captain"
+    },
+    "isi": {
+     "id": "Bertarunglah di snow map, buka Snow Gift milikmu, dan kumpulkan Snowflakes untuk membuka Frost Captain secara gratis.",
+     "en": "Fight on the snow map, open your Snow Gift and collect Snowflakes to unlock the Frost Captain for free."
     }
    }
   ],
@@ -2683,6 +2700,23 @@
     "isi": {
      "id": "Update ini menambahkan Limited Case baru, drop Advent Calendar, dan Themed Trading Hub Map bertema musim dingin.",
      "en": "This update adds a new Limited Case, Advent Calendar drops, and a themed Trading Hub map for winter."
+    }
+   }
+  ],
+  "cowboy-duels": [
+   {
+    "id": "1586428441774601159",
+    "waktu": "2026-12-26T17:00:14.934Z",
+    "url": "https://www.roblox.com/events/2871216033079886493",
+    "jenis": "update",
+    "sampai": "2027-02-06",
+    "judul": {
+     "id": "Battle Pass Season 3 dan map indoor baru Museum",
+     "en": "Battle Pass Season 3 and the new indoor Museum map"
+    },
+    "isi": {
+     "id": "Battle Pass Season 3 punya 40 tiers, dengan set Cactus di Free track dan Dynamite di Plus track, berakhir 6 Februari. Set limited Blood Skeleton dan Hood berakhir 2 Januari. Ada juga delapan Battle Pass emotes baru.",
+     "en": "Battle Pass Season 3 has 40 tiers, with the Cactus set on the Free track and Dynamite on the Plus track, and ends February 6. The limited Blood Skeleton and Hood sets end January 2. There are also eight new Battle Pass emotes."
     }
    }
   ],
@@ -6647,6 +6681,35 @@
      "id": "Event Natal memberi hadiah gratis dari SANTA, akses ke SANTA'S WORKSHOP, luck RAINBOW, MEGA PRESENT untuk seluruh server, dan dekorasi pohon. Login pada CHRISTMAS DAY juga memberi hadiah gratis.",
      "en": "The Christmas event offers free gifts from SANTA, access to SANTA'S WORKSHOP, RAINBOW luck, a MEGA PRESENT for the whole server, and tree decorating. Logging in on CHRISTMAS DAY also gives a free gift."
     }
+   },
+   {
+    "id": "1586428379136378635",
+    "waktu": "2025-02-13T00:15:32.108Z",
+    "url": "https://www.roblox.com/events/1339389460804141716",
+    "jenis": "update",
+    "judul": {
+     "id": "PSX Classic: Christmas Part 2",
+     "en": "PSX Classic: Christmas Part 2"
+    },
+    "isi": {
+     "id": "Christmas Part 2 hadir di PSX Classic, dengan CANDY CANES di Spawn, QUESTS, SLEIGH, dan GINGERBREAD CHEST.",
+     "en": "Christmas Part 2 is in PSX Classic, with CANDY CANES at Spawn, QUESTS, a SLEIGH and a GINGERBREAD CHEST."
+    },
+    "rincian": {
+     "id": [
+      "Spawn: CANDY CANES ada di seluruh area Spawn",
+      "Quest: selesaikan QUESTS untuk naik SLEIGH",
+      "GINGERBREAD CHEST: ada isinya yang belum diumumkan",
+      "Papan peringkat: juara teratas mendapat TITANIC"
+     ],
+     "en": [
+      "Spawn: CANDY CANES are all over Spawn",
+      "Quests: finish the QUESTS to ride the SLEIGH",
+      "GINGERBREAD CHEST: its contents were not announced",
+      "Leaderboard: the top player gets a TITANIC"
+     ]
+    },
+    "besar": true
    }
   ],
   "phonk-slap": [
@@ -8861,6 +8924,20 @@
    }
   ],
   "supernations": [
+   {
+    "id": "1586428439005666147",
+    "waktu": "2026-12-26T17:00:14.274Z",
+    "url": "https://www.roblox.com/events/4710220685201507089",
+    "jenis": "update",
+    "judul": {
+     "id": "Mythic Anomaly, Necromancer, dan kuda yang bisa ditunggangi",
+     "en": "Anomaly and Necromancer Mythics, plus rideable horses"
+    },
+    "isi": {
+     "id": "Anomaly bisa membuat portal dan Necromancer membangkitkan pasukan undead. Ada juga AI dan UI yang diperbarui, perubahan map, rebalance genes, traits baru, Performance Mode di Settings → Options, serta banyak perbaikan bug.",
+     "en": "Anomaly can create portals and Necromancer raises an undead army. There are also AI and UI updates, map changes, rebalanced genes, new traits, Performance Mode in Settings → Options, and numerous bug fixes."
+    }
+   },
    {
     "id": "1583937089609813056",
     "waktu": "2026-12-19T20:00:30.291Z",
@@ -12430,7 +12507,21 @@
   "1586424846320318579": "e33c95c36efb",
   "1586426392193798156": "99566ae112fd",
   "1586420910829798437": "0c3c0feddb52",
-  "1586426240586350684": "e70f6ebdfeed"
+  "1586426240586350684": "e70f6ebdfeed",
+  "1586426827629527121": "576b97276dc4",
+  "1586428535625485116": "29926fd9583f",
+  "1586428586347577372": "4629e800a71e",
+  "1586428462011321998": "042d3bead467",
+  "1586428379136446936": "33eefdb29e56",
+  "1586428489966362395": "f768b51c8337",
+  "1586428439005666147": "8875ff84897c",
+  "1586428441774601159": "c5d5d78ad673",
+  "1586428534833671998": "26df5dcd95d4",
+  "1586428511962247683": "58b6a268107c",
+  "1586426532589600962": "cb3db7ae0d9d",
+  "1586428379136378635": "5db9a86b8004",
+  "1586428379136274681": "785f40bed1c2",
+  "1586426658943148045": "4b61b332538c"
  },
  "ditahan": []
 }

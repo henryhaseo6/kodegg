@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:52:33.454Z",
+ "updatedAt": "2026-12-26T17:01:21.472Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586426392193798156",
+  "1584114733475438642": "1586426827629527121",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586422537804320922",
@@ -42,45 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584506969291759721",
-   "waktu": "2026-12-21T09:30:18.984Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1584503273224798291",
-   "channelAsal": "Reverse: 1999 #📢community-news",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# :tada: Celebrate the New Year Together: Indonesia Watch Party Calling all Timekeepers in Indonesia! Our Indonesian community creators from Mundur:1999 are hosting their very first watch party for Reverse: 1999's New Year Fan Creation Special Program, \"The First Chiming\"! Join f",
-   "dihapus": true
-  },
-  {
-   "id": "1584507612198731943",
-   "waktu": "2026-12-21T09:47:33.476000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1584503273224798291",
-   "channelAsal": "Reverse: 1999 #📢community-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "# :tada: Celebrate the New Year Together: Indonesia Watch Party Calling all Timekeepers in Indonesia! Our Indonesian community creators from Mundur:1999 are hosting their very first watch party for Reverse: 1999's New Year Fan Creation Special Program, \"The First Chiming\"! Join f"
-  },
-  {
-   "id": "1584507918202441791",
-   "waktu": "2026-12-21T09:48:46.433000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584500252411564146",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134906715518980489> Version 1.6 PC Pre-Download Available PC pre-download for Version 1.6, \"Crimson Vows and Final Bows\", is now available! Appraisers can download part of the update ahead of time and get into the game faster on"
-  },
   {
    "id": "1584510973534797845",
    "waktu": "2026-12-21T10:00:54.881000+00:00",
@@ -15959,6 +15920,57 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The January Exquisite Collection event is coming soon! The brand-new Collector skin Ixia \"Gilded Warden\" will be available! Tap the video for a sneak peek at its visual effects. Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day usin",
+   "ai": true
+  },
+  {
+   "id": "1586426532589600962",
+   "waktu": "2026-12-26T16:02:25.810Z",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds",
+   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586413891213201471",
+   "channelAsal": "Grimwilds #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "If anyone didn't get the banner trim/title from the Jade Emperor bundle, join a new server or private server and you should be given the items back. Sorry for the inconvenience!",
+   "ai": true
+  },
+  {
+   "id": "1586426658943148045",
+   "waktu": "2026-12-26T16:13:01.081Z",
+   "game": "anime-pixel-legends",
+   "platform": "roblox",
+   "server": "Anime Pixel Legends",
+   "url": "https://discord.com/channels/1571332677007704127/1571333509480587365/1586416555733024809",
+   "channelAsal": "Anime Pixel Legends #codes",
+   "kode": [
+    {
+     "code": "MASKSANDREAPERS",
+     "reward": "100K Gems + 1,500 Awakening Stones",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "MASKSANDREAPERS — 100K Gems, 1,500 Awakening Stones",
+   "ai": true
+  },
+  {
+   "id": "1586426827629527121",
+   "waktu": "2026-12-26T16:53:43.123Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1586426798399430747",
+   "channelAsal": "Half Punch #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**The update drops in just 3 HOURS!** **No Admin Abuse this time — the update itself is already PEAK!** **Featuring the BEST MAP we've ever had!** **Get ready, this one's going to be INSANE! 🚀**",
    "ai": true
   }
  ]
