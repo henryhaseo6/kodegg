@@ -7,11 +7,12 @@
 // di rincian tiap section. Di sini totalnya 727,7B. Batas level Risk-nya perkiraan penulisnya, dan disebut begitu.
 // Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
 //
-// 26 Des 2026 (malam UTC): tiga halaman per topik (build-an-ai-{roket,luncur,station}.mjs) dari screenshot dan klip pemain di
+// 26 Des 2026 (malam UTC): halaman per topik (build-an-ai-{santa,roket,luncur,station}.mjs) dari screenshot dan klip pemain di
 // #community-help, ekspor pemilik situs. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
 import { t } from "./build-an-ai-gambar.mjs";
 import { luncur } from "./build-an-ai-luncur.mjs";
 import { roket } from "./build-an-ai-roket.mjs";
+import { santa } from "./build-an-ai-santa.mjs";
 import { station } from "./build-an-ai-station.mjs";
 
 const halaman = (slug, nama, bagian, kelas) => ({
@@ -32,7 +33,7 @@ export default {
       "How to build the rocket, load cargo, land the booster, set up your Space Data Center and get an A grade.",
     ),
   },
-  diperbarui: "2026-12-26T18:55:00Z",
+  diperbarui: "2026-12-26T19:38:00Z",
   ringkas: t(
     "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
     "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
@@ -50,8 +51,8 @@ export default {
     },
     {
       sampai: "2027-01-08T00:00:00Z",
-      id: ["Santa's Workshop sampai 7 Januari", "Data center terpisah di North Pole, terbuka sesudah AI model pertamamu selesai. Hadiah dari empat bell-nya bisa dipakai di base utamamu."],
-      en: ["Santa's Workshop until 7 January", "A separate data center at the North Pole that opens once you finish your first AI model. Its four bells give prizes for your main base."],
+      id: ["Santa's Workshop sampai 7 Januari", "Data center terpisah di North Pole, terbuka sesudah AI model pertamamu selesai. Mulai 29 Desember hall 1 sampai 3 bekerja dua kali lebih cepat, dan bell masih bisa dibunyikan 7 hari sesudah tutup."],
+      en: ["Santa's Workshop until 7 January", "A separate data center at the North Pole that opens once you finish your first AI model. From 29 December halls 1 to 3 work twice as fast, and bells can still be rung for 7 days after it closes."],
     },
   ],
   ejaan: [
@@ -68,10 +69,23 @@ export default {
   ),
   kelas: {
     topik: true,
-    judul: t("Panduan roket dan station", "Rocket and station guides"),
-    ket: t("Tiga halaman bergambar untuk tahap akhir game: membuat roketnya, menerbangkannya, lalu membangun data center di orbit.", "Three illustrated pages for the late game: building the rocket, flying it, then building your data center in orbit."),
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman bergambar untuk event Natal dan tahap akhir game: membuat roketnya, menerbangkannya, lalu membangun data center di orbit.", "Illustrated pages for the Christmas event and the late game: building the rocket, flying it, then building your data center in orbit."),
   },
   angka: [
+    halaman("santas-workshop", "Santa's Workshop", santa, {
+      judul: t("Panduan Santa's Workshop Build an AI", "Build an AI Santa's Workshop Guide"),
+      topik: t("Lost Letters, Elf & Bell", "Lost Letters, Elves & Bells"),
+      kartu: t("Jawaban lost letters, urutan upgrade, dan hadiah bell.", "Lost letter answers, upgrade order and bell prizes."),
+      ringkas: t("Jawaban 29 lost letters, urutan upgrade mesin, tiap elf, syarat empat bell, dan isi Santa's shop.", "Answers to 29 lost letters, the machine upgrade order, every elf, what the four bells need, and Santa's shop."),
+      utama: { posisi: 50, ...t("Mailroom di Santa's Workshop", "The Mailroom in Santa's Workshop") },
+      fakta: [
+        [t("Terbuka", "Open"), t("Sampai 8 Januari 2027, 07.00 WIB", "Until 8 January 2027, 00:00 UTC")],
+        [t("Syarat", "Needs"), t("AI model pertamamu selesai", "Your first finished AI model")],
+        [t("Hall", "Halls"), t("Mailroom, List Room, Sorting Floor, Sleigh Hall", "Mailroom, List Room, Sorting Floor, Sleigh Hall")],
+        [t("Bell", "Bells"), t("32K, 8M, 290M, dan 2.2B gift", "32K, 8M, 290M and 2.2B gifts")],
+      ],
+    }),
     halaman("rocket", "Rocket Program", roket, {
       judul: t("Panduan Rocket Program Build an AI", "Build an AI Rocket Program Guide"),
       topik: t("Desain, Supplier & Risk", "Designs, Suppliers & Risk"),
@@ -219,15 +233,13 @@ export default {
     },
     {
       judul: "Santa's Workshop",
-      ket: t("Event Natal sampai 7 Januari 2027, dari pengumuman developer 24 Desember 2026.", "The Christmas event, open until 7 January 2027. From the developer's post on 24 December 2026."),
+      ket: t("Event Natal sampai 7 Januari 2027. Jawaban lost letters dan angka tiap mesin ada di halaman khususnya.", "The Christmas event, open until 7 January 2027. Lost letter answers and machine numbers are on its own page."),
       baris: [
-        { nama: t("Cara masuk", "How to get in"), id: "Selesaikan AI model pertamamu, lalu lewat pintu merah di jalan atau tekan H.", en: "Finish your first AI model, then go through the red door on the street or press H." },
-        { nama: t("Base utamamu", "Your main base"), id: "Tetap menghasilkan selama kamu di dalam. Workshop-nya terpisah dari save utamamu.", en: "Keeps earning while you are inside. The workshop is separate from your main save." },
-        { nama: "Gift machine", id: "Isi empat hall dengan mesin ini, dari Mailroom sampai Sleigh Hall.", en: "Fill four halls with them, from the Mailroom to the Sleigh Hall." },
-        { nama: "Elf", id: "Bisa direkrut, dan tetap bekerja beberapa jam setelah kamu keluar.", en: "You can hire elves, and they keep working for a few hours after you leave." },
-        { nama: "Lost letters", id: "Baca suratnya, lalu pilih hadiah yang tepat untuk tiap anak.", en: "Read each letter and pick the right gift for that kid." },
-        { nama: t("Empat bell", "Four bells"), id: "Bunyikan untuk hadiah eksklusif di base utamamu: Elf Lantern lights, Evergreen graphics cards, dan Nice List bernomor.", en: "Ring them for exclusive prizes on your main base: Elf Lantern lights, Evergreen graphics cards and a numbered Nice List." },
-        { nama: "Stocking", id: "Ada delapan yang bisa dibuka selama kamu mengerjakannya.", en: "There are eight to open along the way." },
+        { nama: t("Cara masuk", "How to get in"), kelas: "santas-workshop", id: "Selesaikan AI model pertamamu, lalu lewat pintu merah di jalan atau tekan H.", en: "Finish your first AI model, then go through the red door on the street or press H." },
+        { nama: t("Urutan upgrade", "Upgrade order"), kelas: "santas-workshop", id: "Isi semua bay, naikkan semua mesin ke level 25, rekrut elf hall itu, lalu kejar level 50 satu per satu.", en: "Fill every bay, take all machines to level 25, hire that hall's elf, then go for level 50 one machine at a time." },
+        { nama: "Elf", kelas: "santas-workshop", id: "Ada tujuh. Empat di antaranya membuat satu hall bekerja dua kali lebih cepat.", en: "There are seven. Four of them make one hall work twice as fast." },
+        { nama: "Lost letters", kelas: "santas-workshop", id: "Pilih hadiah yang benar-benar diminta anaknya. Jawaban yang salah hanya dibayar seperempat.", en: "Pick the gift the child really asks for. A wrong answer pays only a quarter." },
+        { nama: t("Empat bell", "Four bells"), kelas: "santas-workshop", id: "Hadiahnya Elf Lantern lights, dua kartu Varro Evergreen 8800, server Corbel E8 Evergreen, dan The Nice List, masing-masing dengan Cash.", en: "They give Elf Lantern lights, two Varro Evergreen 8800 cards, a Corbel E8 Evergreen server and The Nice List, each with Cash." },
       ],
     },
     {
