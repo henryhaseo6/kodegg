@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:18:32.109Z",
+ "updatedAt": "2026-12-26T20:07:44.234Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3435,6 +3435,20 @@
   ],
   "drive-a-kukirin": [
    {
+    "id": "1586473773673808703",
+    "waktu": "2026-12-26T20:00:22.901Z",
+    "url": "https://www.roblox.com/events/4075803745942897272",
+    "jenis": "update",
+    "judul": {
+     "id": "Update ekonomi: harga baru, perbaikan bug, dan admin abuse",
+     "en": "Economy update: new prices, bug fixes and admin abuse"
+    },
+    "isi": {
+     "id": "Harga scooter sampai KuKirin G4 tetap, sedangkan scooter teratas dan performance parts jadi lebih mahal. Bug yang dilaporkan pemain diperbaiki, disertai admin abuse kecil.",
+     "en": "Scooters up to the KuKirin G4 keep their price, while the top scooters and performance parts cost more. Player-reported bugs get fixed, alongside a small admin abuse."
+    }
+   },
+   {
     "id": "1586111527152178501",
     "waktu": "2026-12-25T20:00:56.600Z",
     "url": "https://www.roblox.com/events/5465354567730463298",
@@ -4770,6 +4784,20 @@
   ],
   "half-punch": [
    {
+    "id": "1586473862370168986",
+    "waktu": "2026-12-26T19:33:29.555Z",
+    "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1586467006809641152",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 3.0: map Secret Lab dan voting map baru",
+     "en": "Update 3.0: Secret Lab map and revamped map voting"
+    },
+    "isi": {
+     "id": "Map Secret Lab kini bisa dijelajahi, dan voting map memberi 3 map acak untuk dipilih. Sebuah cinematic khusus juga diputar saat Zombie Apocalypse Secret Event.",
+     "en": "The Secret Lab map is now available to explore, and map voting gives 3 random maps to choose from. A special cinematic also played during the Zombie Apocalypse Secret Event."
+    }
+   },
+   {
     "id": "1585734853444378797",
     "waktu": "2026-12-24T19:03:38.304Z",
     "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1585734718026948699",
@@ -5993,6 +6021,20 @@
   ],
   "murderers-vs-sheriffs": [
    {
+    "id": "1586474005693730959",
+    "waktu": "2026-12-26T19:37:05.783Z",
+    "url": "https://discord.com/channels/1292354248213925918/1292508108316217467/1586467913735610389",
+    "jenis": "update",
+    "judul": {
+     "id": "Minor update: Limited stock",
+     "en": "Minor update: Limited stock"
+    },
+    "isi": {
+     "id": "Jumlah Limited stock diturunkan berdasarkan permintaan pemain.",
+     "en": "Limited stock quantities have been lowered based on demand."
+    }
+   },
+   {
     "id": "1586035904382972035",
     "waktu": "2026-12-25T15:00:26.727Z",
     "url": "https://www.roblox.com/events/6934143280185737847",
@@ -6270,6 +6312,22 @@
     "isi": {
      "id": "Durian Cutting kembali: petik durian, seberangi jembatan, lalu parkir di sand circle. Pilih satu durian dan ikuti glowing seam untuk membelahnya, siapa tahu ada special seed di dalamnya.",
      "en": "Durian Cutting is back: harvest your durians, cross the bridge and park in the sand circle. Pick one and follow the glowing seam to crack it open, as there may be a special seed inside."
+    }
+   }
+  ],
+  "nba-heroes": [
+   {
+    "id": "1586466336845152719",
+    "waktu": "2026-12-26T19:30:49.823Z",
+    "url": "https://www.roblox.com/events/7369929240455807643",
+    "jenis": "update",
+    "judul": {
+     "id": "Pemain G.O.A.T dan ABILITIES baru untuk NBA:H",
+     "en": "G.O.A.T player and new ABILITIES for NBA:H"
+    },
+    "isi": {
+     "id": "Drop ini membawa pemain G.O.A.T baru, ABILITIES yang benar-benar baru, dan perubahan balancing. ADMIN ABUSE juga masuk dalam daftarnya.",
+     "en": "This drop brings a new G.O.A.T player, brand new ABILITIES, and balancing updates. ADMIN ABUSE is also on the list."
     }
    }
   ],
@@ -6708,6 +6766,23 @@
      ]
     },
     "besar": true
+   }
+  ],
+  "penny-to-billionaire": [
+   {
+    "id": "1586428437488122885",
+    "waktu": "2026-12-26T17:00:13.912Z",
+    "url": "https://www.roblox.com/events/6436367971435807307",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Boss Hour: uang 4x untuk semua selama 2 jam",
+     "en": "Boss Hour: 4x money for everyone for 2 hours"
+    },
+    "isi": {
+     "id": "Bermain saat Boss Hour memberi tiket untuk Golden Penny, Silver Penny, atau Bronze Penny, dengan pemenang dipilih setiap 12 menit. Wajib bergabung di grup KnD Games, dan tiket tidak bisa dibeli.",
+     "en": "Playing during Boss Hour earns tickets for the Golden, Silver or Bronze Penny, with winners picked every 12 minutes. You must be in the KnD Games group, and tickets cannot be bought."
+    }
    }
   ],
   "pentolan": [
@@ -7497,6 +7572,20 @@
    }
   ],
   "ragdoll-craft-sandbox": [
+   {
+    "id": "1586473738609520163",
+    "waktu": "2026-12-26T20:00:14.541Z",
+    "url": "https://www.roblox.com/events/6317705502920933971",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 6: boss Frostmaw, King Ghidorah, dan Rodan",
+     "en": "Update 6: Frostmaw boss, King Ghidorah and Rodan"
+    },
+    "isi": {
+     "id": "Frostmaw hadir sebagai boss fight, bersama titan baru King Ghidorah dan Rodan. Ada juga mob baru Grottol dan Lantern dari Mowzie's Mobs, serta dinosaurus Euoplocephalus.",
+     "en": "Frostmaw arrives as a boss fight, along with new titans King Ghidorah and Rodan. There are also new mobs Grottol and Lantern from Mowzie's Mobs, plus the Euoplocephalus dinosaur."
+    }
+   },
    {
     "id": "1583937067606446485",
     "waktu": "2026-12-19T20:00:25.045Z",
@@ -11192,7 +11281,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1586473738609520163",
+   "waktu": "2026-12-26T20:00:14.541Z",
+   "game": "ragdoll-craft-sandbox",
+   "platform": "roblox",
+   "server": "Ragdoll Craft Sandbox (event Roblox)",
+   "url": "https://www.roblox.com/events/6317705502920933971",
+   "situs": true,
+   "event": true,
+   "cuplikan": "Update 6 Frostmaw + King Ghidorah Christmas, part 2. Frostmaw, a giant beast of ice and snow, arrives as a boss fight. New titans: King Ghidorah and Rodan. New mobs from Mowzie's Mobs: Grottol and Lantern, plus the Euoplocephalus dinosaur. Use code UPDATE6 for 1,000 coins.",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "UPDATE6",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583278864787046412": "6049c514c1d8",
   "1583462037894336583": "042b03d59d0c",
@@ -12543,7 +12652,7 @@
   "1586105407783567434": "d04f865328a8",
   "1586105001351057419": "1241236f7e4a",
   "1586105710327103630": "55b712185a57",
-  "1586111342639758782": "0c7350ce33f2",
+  "1586111342639758782": "c1c743dfe49d",
   "1586111526895751181": "d2a8453dc3b6",
   "1586111313527390035": "abc59140f310",
   "1586111527152178501": "35e32550129e",
@@ -12781,7 +12890,24 @@
   "1586457328725524573": "195ab218e338",
   "1586459576566284289": "c9ce1df24765",
   "1586459534589825148": "183ffac3e8fa",
-  "1586459641687052289": "6226cdcef874"
+  "1586459641687052289": "6226cdcef874",
+  "1586473892547975300": "ee44a713f264",
+  "1586473789717143190": "3beb18c48f2d",
+  "1586473782376255148": "12696c536964",
+  "1586473737820662998": "2bfef549723d",
+  "1586473862370168986": "23ea3e58f723",
+  "1586473813100249573": "c4defec391cf",
+  "1586473773673808703": "6cc5a6733591",
+  "1586428437488122885": "71e7cb1a6848",
+  "1586473718195507106": "861311ae515d",
+  "1586473738609520163": "2ef9a1876f9d",
+  "1586466336845152719": "15f32acbae6f",
+  "1586413279642472343": "aa592af86bf0",
+  "1586473782003551839": "6a0136fe583f",
+  "1584646739418419233": "6ce39a00715f",
+  "1586474005693730959": "c769a69b4826",
+  "1586473811082084454": "936476c1c0b5",
+  "1586473747903287419": "af2325ffca71"
  },
  "ditahan": []
 }

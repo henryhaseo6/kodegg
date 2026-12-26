@@ -1392,9 +1392,66 @@
    "pesan": "1586459576566284289",
    "waktu": "2026-12-26T19:00:50.408Z",
    "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-26T19:18:47.332Z"
+   "pada": "2026-12-26T19:18:47.332Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-26T20:08:08.937Z"
+  },
+  {
+   "id": "932a343270",
+   "kunci": [
+    "baris",
+    "Weapons and maps",
+    "Other maps"
+   ],
+   "bagian": "Weapons and maps",
+   "nama": "Other maps",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Arena, Rooftops, dan Hell Cage.",
+    "en": "Arena, Rooftops and Hell Cage."
+   },
+   "kutipan": "NEW MAP: SECRET LAB – Explore the newly added Map!",
+   "alasan": "Ada map baru Secret Lab, jadi daftar Other maps ditambah dari tiga map jadi empat.",
+   "baru": {
+    "id": "Arena, Rooftops, Hell Cage, dan Secret Lab.",
+    "en": "Arena, Rooftops, Hell Cage and Secret Lab.",
+    "nama": "Secret Lab"
+   },
+   "game": "half-punch",
+   "pesan": "1586473862370168986",
+   "waktu": "2026-12-26T19:33:29.555Z",
+   "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1586467006809641152",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-26T20:07:57.439Z"
+  },
+  {
+   "id": "1d2c2e4006",
+   "kunci": [
+    "ket",
+    "Weapons and maps"
+   ],
+   "bagian": "Weapons and maps",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Senjata datang di Update 3. Map dipilih lewat voting.",
+    "en": "Weapons arrived in Update 3. Maps are picked by vote."
+   },
+   "kutipan": "MAP VOTING – Map voting has been revamped! You'll now get 3 random maps to choose from.",
+   "alasan": "Voting map diperbarui, sekarang pemain memilih dari 3 map acak.",
+   "baru": {
+    "id": "Senjata datang di Update 3. Map dipilih lewat voting, dengan 3 map acak sebagai pilihan.",
+    "en": "Weapons arrived in Update 3. Maps are picked by vote, from 3 random maps."
+   },
+   "game": "half-punch",
+   "pesan": "1586473862370168986",
+   "waktu": "2026-12-26T19:33:29.555Z",
+   "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1586467006809641152",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-26T20:07:57.439Z"
   }
  ],
  "dibaca": {
@@ -2047,6 +2104,10 @@
   "1586451265020371068": "a54aaa54e511",
   "1586459641687052289": "6226cdcef874",
   "1586459534589825148": "183ffac3e8fa",
-  "1586459576566284289": "c9ce1df24765"
+  "1586459576566284289": "c9ce1df24765",
+  "1586473862370168986": "23ea3e58f723",
+  "1586474005693730959": "c769a69b4826",
+  "1586473811082084454": "936476c1c0b5",
+  "1586473747903287419": "af2325ffca71"
  }
 }

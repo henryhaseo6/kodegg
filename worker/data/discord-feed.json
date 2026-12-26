@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:12:52.015Z",
+ "updatedAt": "2026-12-26T20:01:25.576Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586459641687052289",
+  "1584114733475438642": "1586474005693730959",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586434184677695650",
@@ -42,67 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584617384763727905",
-   "waktu": "2026-12-21T16:53:10.079Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1584614720474980393",
-   "channelAsal": "Shinobi Origins #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone # 🎉 **60,000 MEMBERS! THANK YOU ALL!** 🇺🇸 We want to take a moment to thank everyone who has been with us since the very beginning, supporting us and helping us make both the server and the game better every single day. ❤️ We're incredibly happy with everything we've",
-   "ai": true
-  },
-  {
-   "id": "1584617519509930075",
-   "waktu": "2026-12-21T16:17:46.178Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1584605812188516373",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Members 15001",
-   "ai": true
-  },
-  {
-   "id": "1584617558810566791",
-   "waktu": "2026-12-21T16:18:05.048Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1584605891335032935",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "THANk YOU ALL FOR THE SUPPORT ❤️🫡",
-   "ai": true
-  },
-  {
-   "id": "1584628658633445537",
-   "waktu": "2026-12-21T17:44:18.981Z",
-   "game": "attack-on-titan-revolution",
-   "platform": "roblox",
-   "server": "Attack on Titan Revolution [AoTR]",
-   "url": "https://discord.com/channels/1035306790222561414/1156739290374619157/1584627592382775418",
-   "channelAsal": "Attack on Titan Revolution [AoTR] #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "## Wave Changes: - Increased the chances of any Epic+ cosmetic showing up in the \"Waves\" Market - Shard milestones are now given every 5 waves up to wave 100 (after clearing the wave) - Lowered the rate at which Gold turns into Shards at the end of a run - (Gem rewards are unchan",
-   "ai": true,
-   "dihapus": true
-  },
   {
    "id": "1584629306532040736",
    "waktu": "2026-12-21T17:51:07.666000+00:00",
@@ -16034,19 +15973,19 @@
    "kandidat": [
     {
      "kode": "HAPPYHOLIDAYS",
-     "status": "aktif"
+     "status": "arsip"
     },
     {
      "kode": "KRAMPUS",
-     "status": "aktif"
+     "status": "arsip"
     },
     {
      "kode": "UPDATE5!",
-     "status": "aktif"
+     "status": "arsip"
     },
     {
      "kode": "UPDATE5-15MIN",
-     "status": "aktif"
+     "status": "arsip"
     },
     {
      "kode": "2.5KLIKES",
@@ -16131,6 +16070,80 @@
     }
    ],
    "cuplikan": "<@&1579747315252592731> 🔑 New code: **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin 🔑 New code: **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins 🔑 New code: **`YUKON100`** — 5 Lucky Spins 🔑 ACTIVE CODES **`ODI",
+   "ai": true
+  },
+  {
+   "id": "1586473747903287419",
+   "waktu": "2026-12-26T19:54:23.894Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586472267888463894",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "MOM_SAID_KEEP_SPINNING",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-27T07:53:24.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODE MOM_SAID_KEEP_SPINNING = 5 Lucky Style Spins (Expires <t:1798358004:R>)",
+   "ai": true
+  },
+  {
+   "id": "1586473811082084454",
+   "waktu": "2026-12-26T19:53:26.690Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586472027957755926",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "MOM_SAID_KEEP_SPINNING",
+     "reward": "5 LUCKY STYLE SPINS",
+     "endsAt": "2026-12-27T07:53:24.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1331080233956147200> LAST CODE! 5 LUCKY STYLE SPINS ``` MOM_SAID_KEEP_SPINNING ``` USE IT BEFORE IT EXPIRES <t:1798358004:R>",
+   "ai": true
+  },
+  {
+   "id": "1586473862370168986",
+   "waktu": "2026-12-26T19:33:29.555Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1586467006809641152",
+   "channelAsal": "Half Punch #update",
+   "kode": [],
+   "gambar": 4,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🥊 HALF PUNCH – UPDATE 3.0 **A brand-new update is here! 🔥** ### 🆕 What's New? - 🗺️ **NEW MAP: SECRET LAB** – Explore the newly added Map! - 🧟 **ZOMBIE APOCALYPSE SECRET EVENT** – A special cinematic was played during the Zombie Apocalypse Secret Event! ( RIP Those Who Miss",
+   "gambarSejak": "2026-12-26T20:01:25.529Z",
+   "ai": true
+  },
+  {
+   "id": "1586474005693730959",
+   "waktu": "2026-12-26T19:37:05.783Z",
+   "game": "murderers-vs-sheriffs",
+   "platform": "roblox",
+   "server": "[DUELS] Murderers vs Sheriffs Community",
+   "url": "https://discord.com/channels/1292354248213925918/1292508108316217467/1586467913735610389",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Minor update: Limited stock quantities lowered based on demand. Check them out if you have any that you wanted to pick up before selling out! Happy holidays ❤️",
    "ai": true
   }
  ]

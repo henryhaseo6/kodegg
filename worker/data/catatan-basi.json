@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:18:32.126Z",
+ "updatedAt": "2026-12-26T20:07:44.243Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,50 +36,18 @@
    ]
   },
   {
-   "id": "1586445714525786135",
-   "game": "toilet-tower-defense",
-   "waktu": "2026-12-26T18:07:03.084Z",
-   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1586445253173583973",
+   "id": "1586473862370168986",
+   "game": "half-punch",
+   "waktu": "2026-12-26T19:33:29.555Z",
+   "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1586467006809641152",
    "poin": [
     {
-     "no": "mendatang4",
+     "no": "mendatang1",
      "bagian": "Yang akan datang",
-     "teks": "TTD REWIND mulai 27 Desember, 01.00 WIB — Event resminya di Roblox menjanjikan mode lama kembali, sampai 30 Desember pukul 01.00 WIB. Developer juga menjanjikan \"The REAL update\" pada Sabtu, 26 Desember waktu New York.",
+     "teks": "Update berikutnya 27 Desember, 02.00 WIB — Developer menjanjikan satu map baru dan satu event rahasia. Jam yang sama tercatat di event resminya di Roblox.",
      "jenis": "berubah",
-     "kutipan": "Ends Sat Jan 16 at 1 PM EST",
-     "alasan": "Catatan bilang event Rewind sampai 30 Desember pukul 01.00 WIB, tapi pengumuman ini menyebut berakhir Sabtu 16 Januari pukul 1 PM EST."
-    }
-   ]
-  },
-  {
-   "id": "1586459576566284289",
-   "game": "survive-dr-doom",
-   "waktu": "2026-12-26T19:00:50.408Z",
-   "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
-   "poin": [
-    {
-     "no": "mendatang3",
-     "bagian": "Yang akan datang",
-     "teks": "God of Stories, mulai 27 Desember 02.00 WIB — Event berikutnya sudah terjadwal di halaman Roblox resminya, dengan nama God of Stories Loki. Isinya belum diumumkan.",
-     "jenis": "berubah",
-     "kutipan": "God of Stories: Plot Twist, Unwrite, Full Stop, World Tree, LV 3 Timeline Crash",
-     "alasan": "Catatan bilang isi God of Stories belum diumumkan, tapi pesan ini sudah menyebut class God of Stories dengan jurusnya."
-    },
-    {
-     "no": "angka4.3",
-     "bagian": "Mode spesial tiap ronde ketiga",
-     "teks": "Mode lainnya: Free For All, Speed Rush, Moon Gravity, Double Damage, Vampire, Second Wind, Hero Shuffle, dan Ability Rush.",
-     "jenis": "tambahan",
-     "kutipan": "NEW MODE: INCURSION",
-     "alasan": "Daftar mode lainnya hanya berisi 8 mode, sekarang ada mode baru Incursion yang tanpa Doom."
-    },
-    {
-     "no": "angka5.1",
-     "bagian": "Sembilan map yang ada",
-     "teks": "Map tetap: Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad, dan Golden City.",
-     "jenis": "tambahan",
-     "kutipan": "NEW MAP: ASGARD",
-     "alasan": "Catatan menyebut sembilan map tetap, sekarang ada map baru Asgard yang belum tercatat."
+     "kutipan": "A brand-new update is here!",
+     "alasan": "Catatan menjadwalkan update 27 Desember 02.00 WIB, tetapi pengumuman ini menyebut update sudah rilis di 26 Desember."
     }
    ]
   }
@@ -740,6 +708,10 @@
   "1586451265020371068": "a54aaa54e511",
   "1586459641687052289": "6226cdcef874",
   "1586459534589825148": "183ffac3e8fa",
-  "1586459576566284289": "c9ce1df24765"
+  "1586459576566284289": "c9ce1df24765",
+  "1586473862370168986": "23ea3e58f723",
+  "1586474005693730959": "c769a69b4826",
+  "1586473811082084454": "936476c1c0b5",
+  "1586473747903287419": "af2325ffca71"
  }
 }

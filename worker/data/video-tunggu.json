@@ -1,119 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:fish-for-secret-animals": {
-   "nama": "Fish for Secret Animals",
-   "slug": "fish-for-secret-animals",
-   "pemain": 12936,
-   "jenis": "baru",
-   "sejak": "2026-12-26T15:35:13.462Z",
-   "kode": [
-    {
-     "code": "ROCKET",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "c71269a46d",
-     "putusan": "ok"
-    },
-    {
-     "code": "FIREWORKS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "72d8df925e",
-     "putusan": "ok"
-    },
-    {
-     "code": "SPARKLER",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "a612f452de",
-     "putusan": "ok"
-    },
-    {
-     "code": "BOOM",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "e1a6fd86c2",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTA",
-     "reward": "10 AA Tokens",
-     "resmi": true,
-     "s": "2477da66a8",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "3 Presents Baits",
-     "resmi": true,
-     "s": "35964c9e83",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWDAY",
-     "reward": "1 Jackpot Bait",
-     "resmi": true,
-     "s": "867208a5a8",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE6",
-     "reward": "3 Rainbow Worms",
-     "resmi": true,
-     "s": "a367496dec",
-     "putusan": "ok"
-    },
-    {
-     "code": "MEGAFISH",
-     "reward": "1 Jackpot Bait",
-     "resmi": true,
-     "s": "6dd0551929",
-     "putusan": "ok"
-    },
-    {
-     "code": "KRAKEN",
-     "reward": "2 Neptune's Pearls",
-     "resmi": true,
-     "s": "fe21e7bcd0",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "ROCKET",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    },
-    {
-     "code": "FIREWORKS",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    },
-    {
-     "code": "SPARKLER",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    },
-    {
-     "code": "BOOM",
-     "reward": "",
-     "sejak": "2026-12-26T15:04:47.029Z",
-     "resmi": true,
-     "date": "2026-12-26T15:04:47.029Z"
-    }
-   ]
-  },
   "roblox:arise-crossover": {
    "nama": "Arise Crossover",
    "slug": "arise-crossover",
@@ -910,311 +797,335 @@
     }
    ]
   },
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 3725,
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 119166,
    "jenis": "baru",
-   "sejak": "2026-12-26T19:07:30.909Z",
+   "sejak": "2026-12-26T20:08:09.740Z",
    "kode": [
     {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "MOM_SAID_KEEP_SPINNING",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-27T07:53:24.000Z",
      "baru": true,
      "resmi": true,
-     "s": "ccd3b56193",
+     "s": "4063d80f8f",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-26T19:00:39.186Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586458742482796576",
-        "teks": "<@&1579747315252592731> 🔑 New code: **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n🔑 New code: **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n🔑 New code: **`YUKON100`** — 5 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 L…"
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-26T19:54:23.894Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586472267888463894",
+        "teks": "# TEMPORARY CODE\n\nMOM_SAID_KEEP_SPINNING = 5 Lucky Style Spins (Expires <t:1798358004:R>)"
        },
        {
-        "asal": "Survive Dr. Doom #announcements",
-        "waktu": "2026-12-26T19:00:43.472Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749106127998977/1586458760459722955",
-        "teks": "@everyone ODINBROTHERS UPDATE OUT NOW! https://www.roblox.com/games/96834120797459/Survive-Dr-Doom\n\n<#1579749134636810310> \n<#1579749191628882000>\n[❄️] Survive Dr Doom\n💀 SURVIVE DR. DOOM 💀 🚨UPDATE 5 Added SOLSTICE, added WILDCARD, NEW BATTLEPASS, NEW LOBBY, NEW MAP, EXCLUSIVE SK…"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "💀 SURVIVE DR. DOOM  💀\n\n🚨UPDATE 6 Added GOD OF STORIES, ALLFATHER, NEW SKIN CRATES, INCURSION, NEW MAP ASGARD, class reworks for ARCH SORCERER and OVERMIND, and Fixed Bugs\nCODES: ODINBROTHERS, UPDATE6-15MIN, YUKON100, 12KLIKES, 11KLIKES\n\n❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗\n\n🎭 Become Dr. Doom – One player takes the throne and hunts the whole server.\n🏃 Survive the Round – Team up, fight back and last the full round, or take Doom down.\n📦…"
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-26T19:53:26.690Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586472027957755926",
+        "teks": "<@&1331080233956147200> \nLAST CODE! 5 LUCKY STYLE SPINS\n```\nMOM_SAID_KEEP_SPINNING\n```\nUSE IT BEFORE IT EXPIRES <t:1798358004:R>"
        }
       ]
      }
     },
     {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
      "baru": true,
      "resmi": true,
-     "s": "71b8926dc9",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-26T19:00:39.186Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586458742482796576",
-        "teks": "<@&1579747315252592731> 🔑 New code: **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n🔑 New code: **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n🔑 New code: **`YUKON100`** — 5 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,00…"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "💀 SURVIVE DR. DOOM  💀\n\n🚨UPDATE 6 Added GOD OF STORIES, ALLFATHER, NEW SKIN CRATES, INCURSION, NEW MAP ASGARD, class reworks for ARCH SORCERER and OVERMIND, and Fixed Bugs\nCODES: ODINBROTHERS, UPDATE6-15MIN, YUKON100, 12KLIKES, 11KLIKES\n\n❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗\n\n🎭 Become Dr. Doom – One player takes the throne and hunts the whole server.\n🏃 Survive the Round – Team up, fight back and last the full round, or take Doom down.\n📦 Open Chests –…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "YUKON100",
-     "reward": "5 Lucky Spins",
-     "endsAt": "2026-12-27T19:00:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "d7dc111122",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-26T19:00:39.186Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586458742482796576",
-        "teks": "<@&1579747315252592731> 🔑 New code: **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n🔑 New code: **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n🔑 New code: **`YUKON100`** — 5 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "💀 SURVIVE DR. DOOM  💀\n\n🚨UPDATE 6 Added GOD OF STORIES, ALLFATHER, NEW SKIN CRATES, INCURSION, NEW MAP ASGARD, class reworks for ARCH SORCERER and OVERMIND, and Fixed Bugs\nCODES: ODINBROTHERS, UPDATE6-15MIN, YUKON100, 12KLIKES, 11KLIKES\n\n❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗\n\n🎭 Become Dr. Doom – One player takes the throne and hunts the whole server.\n🏃 Survive the Round – Team up, fight back and last the full round, or take Doom down.\n📦 Open Chests – Grab gear…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HAPPYHOLIDAYS",
-     "reward": "Likely rewards: 10 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "4ca7486d7b",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #announcements",
-        "waktu": "2026-12-26T19:00:43.472Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749106127998977/1586458760459722955",
-        "teks": "…w.roblox.com/games/96834120797459/Survive-Dr-Doom\n\n<#1579749134636810310> \n<#1579749191628882000>\n[❄️] Survive Dr Doom\n💀 SURVIVE DR. DOOM 💀 🚨UPDATE 5 Added SOLSTICE, added WILDCARD, NEW BATTLEPASS, NEW LOBBY, NEW MAP, EXCLUSIVE SKINS, and Fixed Bugs CODES: HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES ❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗ 🎭 Become Dr. Doom – One player takes the throne and hunts the whole server. 🏃 S…\nPlaying\n2,425\nVisits\n2,731,721\nMax Players\n12"
-       },
-       {
-        "asal": "Survive Dr. Doom #updates (dimasukkan manual)",
-        "waktu": "2026-12-18T18:59:46Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1583559420120539157",
-        "teks": "CODES: UPDATE5! • UPDATE5-15MIN • HAPPYHOLIDAYS • KRAMPUS • DOOMSMAS • LATVERIA"
-       }
-      ]
-     }
-    },
-    {
-     "code": "KRAMPUS",
-     "reward": "Likely rewards: 2 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "94e5a045a2",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #announcements",
-        "waktu": "2026-12-26T19:00:43.472Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749106127998977/1586458760459722955",
-        "teks": "…mes/96834120797459/Survive-Dr-Doom\n\n<#1579749134636810310> \n<#1579749191628882000>\n[❄️] Survive Dr Doom\n💀 SURVIVE DR. DOOM 💀 🚨UPDATE 5 Added SOLSTICE, added WILDCARD, NEW BATTLEPASS, NEW LOBBY, NEW MAP, EXCLUSIVE SKINS, and Fixed Bugs CODES: HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES ❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗ 🎭 Become Dr. Doom – One player takes the throne and hunts the whole server. 🏃 S…\nPlaying\n2,425\nVisits\n2,731,721\nMax Players\n12"
-       },
-       {
-        "asal": "Survive Dr. Doom #updates (dimasukkan manual)",
-        "waktu": "2026-12-18T18:59:46Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1583559420120539157",
-        "teks": "CODES: UPDATE5! • UPDATE5-15MIN • HAPPYHOLIDAYS • KRAMPUS • DOOMSMAS • LATVERIA"
-       }
-      ]
-     }
-    },
-    {
-     "code": "UPDATE5!",
-     "reward": "Likely rewards: 3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "75b91324fc",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #announcements",
-        "waktu": "2026-12-26T19:00:43.472Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749106127998977/1586458760459722955",
-        "teks": "…120797459/Survive-Dr-Doom\n\n<#1579749134636810310> \n<#1579749191628882000>\n[❄️] Survive Dr Doom\n💀 SURVIVE DR. DOOM 💀 🚨UPDATE 5 Added SOLSTICE, added WILDCARD, NEW BATTLEPASS, NEW LOBBY, NEW MAP, EXCLUSIVE SKINS, and Fixed Bugs CODES: HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES ❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗ 🎭 Become Dr. Doom – One player takes the throne and hunts the whole server. 🏃 S…\nPlaying\n2,425\nVisits\n2,731,721\nMax Players\n12"
-       },
-       {
-        "asal": "Survive Dr. Doom #updates (dimasukkan manual)",
-        "waktu": "2026-12-18T18:59:46Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1583559420120539157",
-        "teks": "CODES: UPDATE5! • UPDATE5-15MIN • HAPPYHOLIDAYS • KRAMPUS • DOOMSMAS • LATVERIA"
-       }
-      ]
-     }
-    },
-    {
-     "code": "UPDATE5-15MIN",
-     "reward": "Likely rewards: 4 Lucky Spins, Class Spins and Daily Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "e470c94742",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #announcements",
-        "waktu": "2026-12-26T19:00:43.472Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749106127998977/1586458760459722955",
-        "teks": "…Survive-Dr-Doom\n\n<#1579749134636810310> \n<#1579749191628882000>\n[❄️] Survive Dr Doom\n💀 SURVIVE DR. DOOM 💀 🚨UPDATE 5 Added SOLSTICE, added WILDCARD, NEW BATTLEPASS, NEW LOBBY, NEW MAP, EXCLUSIVE SKINS, and Fixed Bugs CODES: HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES ❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗ 🎭 Become Dr. Doom – One player takes the throne and hunts the whole server. 🏃 S…\nPlaying\n2,425\nVisits\n2,731,721\nMax Players\n12"
-       },
-       {
-        "asal": "Survive Dr. Doom #updates (dimasukkan manual)",
-        "waktu": "2026-12-18T18:59:46Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1583559420120539157",
-        "teks": "CODES: UPDATE5! • UPDATE5-15MIN • HAPPYHOLIDAYS • KRAMPUS • DOOMSMAS • LATVERIA"
-       }
-      ]
-     }
-    },
-    {
-     "code": "12KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "26367502da",
+     "s": "e2cfb3f747",
      "putusan": "ok"
     },
     {
-     "code": "11KLIKES",
-     "reward": "3 Lucky Spins",
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
      "baru": true,
      "resmi": true,
-     "s": "df3ff2e44e",
+     "s": "326bb7724e",
+     "putusan": "ok"
+    },
+    {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "26d191d375",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE_101",
+     "reward": "5 Lucky Style Spins",
+     "resmi": true,
+     "s": "fd34e0631d",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRY_CHRISTMAS",
+     "reward": "5 Lucky Style Spins",
+     "resmi": true,
+     "s": "f1b4fb3312",
+     "putusan": "ok"
+    },
+    {
+     "code": "LEAD_FEET_IS_BACK",
+     "reward": "5 Lucky Ability Spins",
+     "resmi": true,
+     "s": "674bb3700e",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "12KLIKES",
-     "reward": "3 Lucky Spins",
-     "denSejak": "2026-12-26T13:50:37.951Z",
-     "firstSeenAt": "2026-12-26T14:02:10.982Z",
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "denSejak": "2026-12-26T16:52:37.522Z",
+     "firstSeenAt": "2026-12-26T16:53:16.000Z",
      "resmi": true,
-     "date": "2026-12-26T02:30:09.359Z"
+     "date": "2026-12-26T16:29:06.142Z"
     },
     {
-     "code": "11KLIKES",
-     "reward": "3 Lucky Spins",
-     "denSejak": "2026-12-25T11:50:29.309Z",
-     "firstSeenAt": "2026-12-25T12:02:08.362Z",
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "denSejak": "2026-12-26T16:52:37.522Z",
+     "firstSeenAt": "2026-12-26T16:53:16.000Z",
      "resmi": true,
-     "date": "2026-12-25T06:22:37.000Z"
+     "date": "2026-12-26T16:29:06.142Z"
     },
     {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "sejak": "2026-12-26T19:00:39.186Z",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "denSejak": "2026-12-26T16:52:37.522Z",
+     "firstSeenAt": "2026-12-26T16:53:16.000Z",
      "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
+     "date": "2026-12-26T16:29:06.142Z"
     },
     {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "sejak": "2026-12-26T19:00:39.186Z",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "MOM_SAID_KEEP_SPINNING",
+     "reward": "5 Lucky Style Spins",
+     "sejak": "2026-12-26T19:54:23.894Z",
+     "endsAt": "2026-12-27T07:53:24.000Z",
      "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
+     "date": "2026-12-26T19:54:23.894Z"
+    }
+   ]
+  },
+  "roblox:stand-out": {
+   "nama": "STAND OUT",
+   "slug": "stand-out",
+   "pemain": 44123,
+   "jenis": "baru",
+   "sejak": "2026-12-26T20:08:09.740Z",
+   "kode": [
+    {
+     "code": "300KLIKESWOWREALEU",
+     "reward": null,
+     "baru": true,
+     "s": "d5869a0d12",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
     },
     {
-     "code": "YUKON100",
-     "reward": "5 Lucky Spins",
-     "sejak": "2026-12-26T19:00:39.186Z",
-     "endsAt": "2026-12-27T19:00:00.000Z",
+     "code": "THANKFULFORSTANDOUT",
+     "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
+     "s": "c2be4f8ed9",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "300KLIKESWOWREALEU",
+     "reward": "",
+     "denSejak": "2026-12-26T16:52:33.028Z",
+     "firstSeenAt": "2026-12-26T20:02:05.794Z",
+     "lemah": true,
+     "date": "2026-12-26T16:52:33.028Z"
+    }
+   ]
+  },
+  "roblox:saber-simulator": {
+   "nama": "Saber Simulator",
+   "slug": "saber-simulator",
+   "pemain": 1869,
+   "jenis": "baru",
+   "sejak": "2026-12-26T20:08:09.740Z",
+   "kode": [
+    {
+     "code": "HAPPYHOLIDAYS26",
+     "reward": null,
+     "baru": true,
      "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
+     "s": "47235483c6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…the shop. \n📈 Try to get to the top of the leaderboards!\n\nChange Log 🛠️\n🎄 Winter Event Pt 4\n🐶 Hatch Weekend (+1 Pet Hatch at Once)\n🥚 New Event Egg & Pets (New Secret)\n👥 New Classes (Snow Goddess & Frost Dragon)\n⚔️ New Sabers (Noel Starblade)\n🎁 New code \"HAPPYHOLIDAYS26\" \nTo see more detailed information, go to the #change-logs channel in our community!\n\nJoin the group HD Games. for an in-game reward:\n💰 20% Extra Coins\n⚡ Chat Tag\n👑 Name Tag \n\nMade by HD Games"
+       }
+      ]
+     }
     },
     {
-     "code": "HAPPYHOLIDAYS",
-     "reward": "Likely rewards: 10 Lucky Spins",
-     "sejak": "2026-12-26T19:00:43.472Z",
-     "resmi": true,
-     "date": "2026-12-26T19:00:43.472Z"
+     "code": "DASHINGSNOW",
+     "reward": null,
+     "s": "8ffe329674",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
     },
     {
-     "code": "KRAMPUS",
-     "reward": "Likely rewards: 2 Lucky Spins",
-     "sejak": "2026-12-26T19:00:43.472Z",
-     "resmi": true,
-     "date": "2026-12-26T19:00:43.472Z"
+     "code": "HOLIDAY26",
+     "reward": null,
+     "s": "b586dbbf06",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
     },
     {
-     "code": "UPDATE5!",
-     "reward": "Likely rewards: 3 Lucky Spins",
-     "sejak": "2026-12-26T19:00:43.472Z",
-     "resmi": true,
-     "date": "2026-12-26T19:00:43.472Z"
+     "code": "BLACKFRIDAY26",
+     "reward": null,
+     "s": "bedec13012",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
     },
     {
-     "code": "UPDATE5-15MIN",
-     "reward": "Likely rewards: 4 Lucky Spins, Class Spins and Daily Spins",
-     "sejak": "2026-12-26T19:00:43.472Z",
+     "code": "TURKEYTURKEY",
+     "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+     "s": "8fd444833b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FRIDAYTHE13TH",
+     "reward": "35 Void Charms",
+     "s": "538c216938",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "35 Void Charms",
+      "resmi": []
+     }
+    },
+    {
+     "code": "LEAVESSS",
+     "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+     "s": "db278b04c4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BALLOON",
+     "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+     "s": "985bd0c668",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HAUNTEDHOUSE31",
+     "reward": "31 Shiny, Rainbow, and Void Charms",
+     "s": "74d5f2a70b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "31 Shiny, Rainbow, and Void Charms",
+      "resmi": []
+     }
+    },
+    {
+     "code": "JACKOLANTERN",
+     "reward": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+     "s": "5f14293cbf",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYHOLIDAYS26",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T20:02:05.794Z",
      "resmi": true,
-     "date": "2026-12-26T19:00:43.472Z"
+     "date": "2026-12-26T20:02:05.794Z"
     }
    ]
   },
   "roblox:jujutsu-civilization": {
    "nama": "Jujutsu Civilization",
    "slug": "jujutsu-civilization",
-   "pemain": 5148,
+   "pemain": 5715,
    "jenis": "susulan",
    "sejak": "2026-12-26T19:07:30.909Z",
    "kode": [
     {
-     "code": "LITTLEDELAY!",
-     "reward": null,
-     "s": "7c772c7614",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
      "code": "BALANCING",
-     "reward": "Likely rewards: 10 Gene Rerolls, Gene Rolls and 5 Pick Rolls",
-     "s": "da43d9bea1",
+     "reward": "Likely rewards: 10 Gene Rerolls",
+     "s": "37b6d2fa22",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "Likely rewards: 10 Gene Rerolls, Gene Rolls and 5 Pick Rolls",
+      "hadiahSumber": "Likely rewards: 10 Gene Rerolls",
       "resmi": []
      }
     },
     {
-     "code": "10KLIKES!",
-     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
-     "s": "11d9683999",
+     "code": "LITTLEDELAY!",
+     "reward": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
+     "s": "9ad500af51",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
+      "hadiahSumber": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
       "resmi": []
      }
     },
@@ -1222,23 +1133,23 @@
      "code": "SORRYFORDELAY!",
      "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
      "s": "40a8027f9e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
-      "resmi": []
-     }
+     "putusan": "ok"
+    },
+    {
+     "code": "10KLIKES!",
+     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
+     "s": "11d9683999",
+     "putusan": "ok"
     },
     {
      "code": "MERRYCHRISTMAS",
-     "reward": "Likely rewards: 75 Gene Rerolls",
-     "s": "70fdeb8dc9",
+     "reward": "Likely rewards: 75 Gene Rerolls and 15 Pick Rerolls",
+     "s": "dfe5a9048d",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "Likely rewards: 75 Gene Rerolls",
+      "hadiahSumber": "Likely rewards: 75 Gene Rerolls and 15 Pick Rerolls",
       "resmi": []
      }
     },
@@ -1246,97 +1157,25 @@
      "code": "2000CCU!",
      "reward": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
      "s": "8e6f52049e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "KENJAKU",
-     "reward": "Likely rewards: 25 Gene Rerolls and 10 Pick Rerolls",
-     "s": "9ff55532f9",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 25 Gene Rerolls and 10 Pick Rerolls",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "DomainsSoon",
      "reward": "Likely rewards: 5 Gene Rerolls",
      "s": "c8729ff497",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Gene Rerolls",
-      "resmi": []
-     }
+     "putusan": "ok"
+    },
+    {
+     "code": "KENJAKU",
+     "reward": "Likely rewards: 25 Gene Rerolls and 10 Pick Rerolls",
+     "s": "9ff55532f9",
+     "putusan": "ok"
     },
     {
      "code": "1KLIKES",
      "reward": "Likely rewards: 5 Pick Rerolls",
      "s": "8cc1a2f207",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Pick Rerolls",
-      "resmi": []
-     }
-    }
-   ]
-  },
-  "roblox:penny-to-billionaire": {
-   "nama": "Penny to Billionaire",
-   "slug": "penny-to-billionaire",
-   "pemain": 2137,
-   "jenis": "susulan",
-   "sejak": "2026-12-26T19:07:30.909Z",
-   "kode": [
-    {
-     "code": "LAUNCH",
-     "reward": null,
-     "resmi": true,
-     "s": "3f7eb66343",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…York and Monaco\n🚗 COLLECT supercars, private jets and mega yachts\n🎁 CLAIM a reward every day: day 7 is the big one\n👑 CLIMB the rich list and become the richest player in the world\n\nPlay on your phone like a real app, or on PC with a full dashboard.\n\nCodes: LAUNCH\n\nAll companies, brands and money in this game are made up.\n\nMade by KnD Games."
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "roblox:furry-infection-game": {
-   "nama": "Furry Infection",
-   "slug": "furry-infection-game",
-   "pemain": 2059,
-   "jenis": "susulan",
-   "sejak": "2026-12-26T19:19:10.128Z",
-   "kode": [
-    {
-     "code": "LIKE",
-     "reward": "100 in-game cash",
-     "s": "74e8ff88f1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 in-game cash",
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ]
   }
