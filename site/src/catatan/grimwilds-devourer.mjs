@@ -445,7 +445,7 @@ export const brawler = {
       id: "Hellsworn paling disarankan. Sesudahnya Wyrmkin, Runeborn, Revenant, dan Felari. Untuk solo lawan Ember Eater, pakai Revenant.",
       en: "Hellsworn is the top pick. After that Wyrmkin, Runeborn, Revenant and Felari. For the solo fight against the Ember Eater, use Revenant.",
     },
-    { nama: t("Stat", "Stats"), id: "2 Str untuk setiap 1 Con sampai sekitar 12 Con, sisanya Str. Kalau solo, balik jadi 1 Str untuk setiap 2 Con. Dex paling banyak 5 menurut ashergaming11. Usahakan punya minimal 9 Con sebelum Oriel.", en: "2 Str for every 1 Con until about 12 Con, the rest into Str. For solo, reverse it to 1 Str for every 2 Con. Dex at 5 at most, according to ashergaming11. Try to have at least 9 Con before Oriel." },
+    { nama: t("Stat", "Stats"), id: "2 Str untuk setiap 1 Con sampai sekitar 12 Con, sisanya Str, kalau ada tank lain atau Priest yang bagus di timmu. Di akhir run, ashergaming11 ingin punya 12 sampai 20 Con. Kalau solo, balik jadi 1 Str untuk setiap 2 Con. Dex tidak perlu. ashergaming11 menyebutnya stat jebakan pada 24 Desember. Usahakan punya minimal 9 Con sebelum Oriel.", en: "2 Str for every 1 Con until about 12 Con, the rest into Str, if your team has another tank or a good Priest. By the end of a run, ashergaming11 wants 12 to 20 Con. For solo, reverse it to 1 Str for every 2 Con. You don't need Dex. ashergaming11 called it a bait stat on 24 December. Try to have at least 9 Con before Oriel." },
     {
       nama: t("Urutan skill lawan musuh biasa", "Skill order in normal fights"),
       id: "Kalau kamu yang sedang diincar, dahulukan Slip Counter.",
@@ -470,7 +470,7 @@ export const brawler = {
           "Legendary: Champion, Title Fight, Prizefighter, Juggernaut, Relentless, Encore.",
           "Knockout (terbuka di Brawler level 20): Haymaker ke musuh Dazed pasti crit. Baru muncul di pilihan kalau kamu sudah punya Loaded Glove dan Dirty Boxing di run yang sama.",
           "Jangan bergantung pada Knockout. Menurut dua pemain, boon ini mestinya tidak bisa didapat lagi: sisa masa tes yang lolos ke versi rilis. Mereka mengira akan segera ditambal. Per 26 Desember masih bisa didapat, dan belum ada catatan resminya.",
-          "Showboat cuma untuk Brawler yang jadi tank, karena menarik perhatian musuh.",
+          "Showboat terutama untuk Brawler yang jadi tank, karena menarik perhatian musuh. Untuk solo ashergaming11 juga menilainya lumayan, karena kamu mendapat ward 5% max HP.",
         ],
         en: [
           "Common: Warmed Up, Whetstone Oil, Callused Hands, Payback, Loaded Glove, Keep Swinging, Crowd Pleaser, Thickened Skin.",
@@ -479,7 +479,7 @@ export const brawler = {
           "Legendary: Champion, Title Fight, Prizefighter, Juggernaut, Relentless, Encore.",
           "Knockout (unlocks at Brawler level 20): Haymaker on a Dazed enemy always crits. It only shows up once you have Loaded Glove and Dirty Boxing in the same run.",
           "Don't rely on Knockout. Two players say you should not be able to get it anymore: a leftover from testing that slipped into the release version. They expect a patch soon. As of 26 December you can still get it, and there is no official note about it.",
-          "Showboat is only for a Brawler who tanks, because it draws the enemy's attention.",
+          "Showboat is mainly for a Brawler who tanks, because it draws the enemy's attention. ashergaming11 also calls it decent for solo, where it gives you a ward of 5% of your max health.",
         ],
       },
       foto: [
@@ -495,15 +495,15 @@ export const brawler = {
       butir: {
         id: [
           "Oath III: Glass Jaw, memperkuat Uppercut.",
-          "Oath V (Dread 25): Oath of the Knockout, memperbesar Haymaker selama Momentum penuh.",
-          "Oath VI (Dread 30): Heavyweight.",
+          "Oath V (Dread 25): Oath of the Knockout. Haymaker jadi 4 sampai 5% lebih kuat untuk setiap Momentum, menurut ashergaming11.",
+          "Oath VI (Dread 30): Heavyweight. Semua skill jadi 4 sampai 5% lebih kuat untuk setiap Momentum. Ini oath yang paling disarankan ashergaming11.",
           "Oath VII (Dread 40), solo: Oath of the Cutman, karena Slip Counter jadi menyembuhkanmu.",
           "Oath VII di party: Oath of the Haymaker, untuk crit. Di sana sudah ada teman yang menjaga HP-mu.",
         ],
         en: [
           "Oath III: Glass Jaw, which improves Uppercut.",
-          "Oath V (Dread 25): Oath of the Knockout, which makes Haymaker bigger while Momentum is full.",
-          "Oath VI (Dread 30): Heavyweight.",
+          "Oath V (Dread 25): Oath of the Knockout. Haymaker gets 4 to 5% stronger for every Momentum, according to ashergaming11.",
+          "Oath VI (Dread 30): Heavyweight. Every skill gets 4 to 5% stronger for each Momentum. This is the oath ashergaming11 recommends most.",
           "Oath VII (Dread 40), solo: Oath of the Cutman, because Slip Counter then heals you.",
           "Oath VII in a party: Oath of the Haymaker, for the crits. There you have allies to keep you healthy.",
         ],
@@ -542,22 +542,22 @@ export const brawler = {
       },
       butir: {
         id: [
-          "Temui dia sebelum ultimate-mu terbuka. ashergaming11 masih level 7 di run itu, dengan 12 Str, 14 Con, dan 105 HP.",
+          "Dia menunggu di Hedgewood, di Grimwood. Temui dia sebelum ultimate-mu, Limitbreaker, terbuka. ashergaming11 masih level 7 di run itu, dengan 12 Str, 14 Con, dan 105 HP.",
           "Habisi secepat mungkin. Kalau fight-nya berlarut, serangan palunya akan membunuhmu.",
           "Siapkan Deck of Fortune dan ras Revenant, yang bisa bangkit sekali per zona. Lifesteal membantu, tapi tidak wajib.",
           "Cari Stubborn: peluang 8% menepis efek buruk. Api Ember Eater termasuk efek buruk, dan heal-nya datang dari situ.",
           "Jangan pilih vow yang menambah damage musuh. Kalau mau membawa potion, ganti Spoiled Supplies dengan Troll's Toll.",
           "Sesudah menang, jangan langsung keluar. Masuk ke satu fight dan Focus sampai kalah, atau akhiri run dari api unggun. Kalau keluar begitu saja, run-nya bisa tidak dihitung.",
-          "ashergaming11 menyarankan sudah menamatkan Dread 30. Pemain lain berhasil waktu baru menamatkan Dread 20, tanpa Deck of Fortune, dan ada juga yang menang dengan bantuan merc.",
+          "Run-nya sendiri harus Dread 25. ashergaming11 menyarankan sudah menamatkan Dread 30. Pemain lain berhasil waktu baru menamatkan Dread 20, tanpa Deck of Fortune, dan ada juga yang menang dengan bantuan merc.",
         ],
         en: [
-          "Meet it before your ultimate opens. ashergaming11 was still level 7 in that run, with 12 Str, 14 Con and 105 health.",
+          "It waits at the Hedgewood in the Grimwood. Meet it before your ultimate, Limitbreaker, opens. ashergaming11 was still level 7 in that run, with 12 Str, 14 Con and 105 health.",
           "Finish it as fast as you can. If the fight drags on, its hammer attack will kill you.",
           "Bring the Deck of Fortune and the Revenant race, which can revive once per zone. Lifesteal helps, but you don't need it.",
           "Look for Stubborn: an 8% chance to shrug off a harmful effect. The Ember Eater's flames are one, and it heals from them.",
           "Don't take vows that raise enemy damage. If you want to carry potions, swap Spoiled Supplies for Troll's Toll.",
           "After you win, don't just leave. Enter a fight and Focus until you lose, or end the run from the campfire. If you simply leave, the run may not count.",
-          "ashergaming11 suggests having cleared Dread 30. Another player did it with only Dread 20 cleared and no Deck of Fortune, and someone else won with the help of a merc.",
+          "The run itself has to be Dread 25. ashergaming11 suggests having cleared Dread 30. Another player did it with only Dread 20 cleared and no Deck of Fortune, and someone else won with the help of a merc.",
         ],
       },
       foto: [

@@ -36,7 +36,7 @@ export const warrior = {
       butir: {
         id: [
           "Strike: gratis, tapi lemah. Cuma untuk menghabisi musuh yang HP-nya tinggal sedikit.",
-          "Charged Strike: 12 physical damage dan membuat target Vulnerable selama 2 turn. Cooldown 1 turn.",
+          "Charged Strike: 12 physical damage dan membuat target Vulnerable selama 2 turn, artinya target menerima damage lebih besar. Cooldown 1 turn.",
           "Defensive Strike (15 mana): Taunt selama 2 turn. Peluangmu diserang naik, tapi tidak pasti.",
           "Second Wind (20 mana): kedua panduan tidak menjelaskannya, jadi baca tooltip-nya di dalam game.",
           "Whirlwind Slashes (20 mana, level 6): 20 mana pertama memberi 2 tebasan, lalu sisa mana-mu ikut habis jadi tebasan tambahan. Mengenai target dan musuh di sebelahnya.",
@@ -44,7 +44,7 @@ export const warrior = {
         ],
         en: [
           "Strike: free, but weak. Only for finishing enemies with very little health left.",
-          "Charged Strike: 12 physical damage, and it leaves the target Vulnerable for 2 turns. The cooldown is 1 turn.",
+          "Charged Strike: 12 physical damage, and it leaves the target Vulnerable for 2 turns, which means it takes more damage. The cooldown is 1 turn.",
           "Defensive Strike (15 mana): Taunt for 2 turns. You are more likely to be attacked, but it is not certain.",
           "Second Wind (20 mana): neither guide explains it, so read its tooltip in the game.",
           "Whirlwind Slashes (20 mana, level 6): the first 20 mana gives 2 slashes, then the rest of your mana is spent on extra slashes. It hits your target and the enemies beside it.",
@@ -140,13 +140,13 @@ export const warrior = {
       butir: {
         id: [
           "Awal: Stoneborn, karena menerima 10% damage lebih sedikit. Pakai sampai sekitar level 30.",
-          "Terbaik untuk damage: Hellsworn, varian apa pun. Kedua penulis memilihnya.",
+          "Terbaik untuk damage: Hellsworn, varian apa pun. Kedua penulis menyarankannya, walaupun keduanya belum punya ras ini sampai 25 Desember.",
           "Dread 84 dan tank: Runeborn varian Runeward. Ward gratisnya menahan 2-3 serangan sebelum pecah.",
           "Pilihan bagus lain: Kitsune untuk bertahan, lalu Vespertil, Revenant, dan Cerythian.",
         ],
         en: [
           "Early: Stoneborn, because it takes 10% less damage. Use it until about level 30.",
-          "Best for damage: Hellsworn, any variant. Both authors pick it.",
+          "Best for damage: Hellsworn, any variant. Both authors recommend it, although neither of them had it yet by 25 December.",
           "Dread 84 and tanks: Runeborn, the Runeward variant. Its free ward holds 2 to 3 attacks before it breaks.",
           "Other good picks: Kitsune for defence, then Vespertil, Revenant and Cerythian.",
         ],
@@ -223,7 +223,7 @@ export const warrior = {
         id: [
           "I Oath of Might (+3% damage), II Keen Oath (+5% crit chance), dan IV Oath of Ruin (+6% damage).",
           "III Unyielding Charge: Charged Strike berbiaya 10 mana dan tidak bisa di-dodge. Serangannya masih bisa meleset.",
-          "V: Oath of the Bulwark enak di awal, karena tiap block membalas setengah damage yang kamu block. Nanti ganti ke Oath of the Warlord, yang memicu Warrior's Spirit sekali lagi waktu HP-mu tinggal seperempat.",
+          "V: Oath of the Bulwark enak di awal, karena tiap block membalas setengah damage yang kamu block. Nanti ganti ke Oath of the Warlord, yang memicu Warrior's Spirit sekali lagi waktu HP-mu tinggal seperempat. Isi Warrior's Spirit belum pernah dibagikan, jadi baca tooltip-nya di dalam game.",
           "VI Onslaught: 20% damage lebih ke musuh di atas setengah HP. Kata mewtwo1690, solo terasa sulit sampai oath ini terbuka di Dread 30.",
           "VII: Oath of the Blade, 20% crit damage lebih ke musuh Vulnerable. mewtwo1690 memakai Oath of the Wall, yang memasang Sundered 2 turn ke penyerangmu selama Taunt.",
           "VIII: Oath of Slaughter di party, damage naik 5% per kill sampai 15%. Oath of the Anvil kalau solo, Grit terisi 25% lebih cepat dari block selama Taunt.",
@@ -232,7 +232,7 @@ export const warrior = {
         en: [
           "I Oath of Might (+3% damage), II Keen Oath (+5% crit chance) and IV Oath of Ruin (+6% damage).",
           "III Unyielding Charge: Charged Strike costs 10 mana and can't be dodged. It can still miss.",
-          "V: Oath of the Bulwark is nice early, because each block strikes back for half the damage you blocked. Later change to Oath of the Warlord, which triggers Warrior's Spirit once more when you are down to a quarter of your health.",
+          "V: Oath of the Bulwark is nice early, because each block strikes back for half the damage you blocked. Later change to Oath of the Warlord, which triggers Warrior's Spirit once more when you are down to a quarter of your health. Nobody has shared what Warrior's Spirit does, so read its tooltip in the game.",
           "VI Onslaught: 20% more damage to enemies above half health. mewtwo1690 says solo feels hard until this oath opens at Dread 30.",
           "VII: Oath of the Blade, 20% more crit damage against Vulnerable enemies. mewtwo1690 uses Oath of the Wall, which puts Sundered on your attackers for 2 turns while you Taunt.",
           "VIII: Oath of Slaughter in a party, damage goes up 5% per kill to a maximum of 15%. Oath of the Anvil when solo, blocks build 25% more Grit while you Taunt.",
@@ -290,8 +290,8 @@ export const warrior = {
     },
     {
       nama: t("Boon Common", "Common boons"),
-      id: "Yang pertama paling penting untuk kedua build:",
-      en: "The first one matters most for both builds:",
+      id: "Yang pertama paling penting untuk kedua build. Angka Deep Well, Sawtooth, Thickened Skin, Iron Grip, Steady Hands, dan Catch Your Breath di bawah ini untuk rank 3. Satu kartu memberi sepertiganya:",
+      en: "The first one matters most for both builds. The numbers for Deep Well, Sawtooth, Thickened Skin, Iron Grip, Steady Hands and Catch Your Breath below are for rank 3. One card gives a third of that:",
       butir: {
         id: [
           "Cleaving Arc: tebasan tambahan Whirlwind lebih murah 3 mana, sampai paling rendah 5. Ambil dua kali. Lebih dari itu percuma karena sudah kena batas.",
@@ -319,8 +319,8 @@ export const warrior = {
     },
     {
       nama: t("Boon Rare, Relic, dan Legendary", "Rare, Relic and Legendary boons"),
-      id: "Drain Touch paling dulu. Lifesteal 4% itu sangat menolong di awal.",
-      en: "Drain Touch comes first. Its 4% lifesteal helps a great deal early on.",
+      id: "Drain Touch paling dulu. Kartu pertama memberi 2% lifesteal, dan kartu kedua menaikkannya jadi 4%. Itu sangat menolong di awal.",
+      en: "Drain Touch comes first. The first card gives 2% lifesteal and the second raises it to 4%. That helps a great deal early on.",
       butir: {
         id: [
           "Rare di hutan: Opportunist, Grim Tally, Fracture, Piercing Strikes, Sweeping Blow, dan Shoulder to Shoulder.",
@@ -353,14 +353,14 @@ export const warrior = {
       butir: {
         id: [
           "Lantern of Vael: skill dibayar dengan HP, bukan mana. Menurut SinonPFS ini Bargain terbaik untuk kebanyakan build.",
-          "Drowned Oath: +10% crit chance dan +30% crit damage. Harganya dodge separuh dan 10% damage lebih yang kamu terima. Kata mewtwo1690 tetap layak, karena Warrior mengandalkan block.",
+          "Drowned Oath: +10% crit chance dan +30% crit damage. Harganya dodge separuh, dan 10% damage lebih yang kamu terima dalam keadaan tertentu. Syaratnya terpotong di gambar, jadi baca kartunya. Kata mewtwo1690 tetap layak, karena Warrior mengandalkan block.",
           "Spendthrift: jangan untuk build Whirlwind dengan mana besar. Biaya skill turun 40%, tapi regen mana ikut turun 40% dan tebasan tambahan tidak ikut lebih murah.",
           "Whirling Edge (class level 20): Whirlwind mendapat 10% crit chance, dan tiap crit mengembalikan 3 mana. Pancing dengan Honed Strike dan Cleaving Arc.",
           "Heavy Hand dan Shatterguard memancing satu boon lagi di class level 20. Kata seorang pemain, isinya Charged Strike pasti crit ke musuh Vulnerable.",
         ],
         en: [
           "Lantern of Vael: you pay for skills with health instead of mana. SinonPFS calls it the best Bargain for most builds.",
-          "Drowned Oath: +10% crit chance and +30% crit damage. The price is halved dodge and 10% more damage taken. mewtwo1690 still finds it worth it, because a Warrior relies on blocking.",
+          "Drowned Oath: +10% crit chance and +30% crit damage. The price is halved dodge, and 10% more damage taken in a certain situation. The condition is cut off in the pictures, so read the card. mewtwo1690 still finds it worth it, because a Warrior relies on blocking.",
           "Spendthrift: not for a Whirlwind build with a big mana bar. Skill costs drop 40%, but mana regen also drops 40% and the extra slashes don't get cheaper.",
           "Whirling Edge (class level 20): Whirlwind gets 10% crit chance, and each crit gives back 3 mana. Lead into it with Honed Strike and Cleaving Arc.",
           "Heavy Hand and Shatterguard lead to one more boon at class level 20. One player says it makes Charged Strike always crit Vulnerable enemies.",
@@ -377,7 +377,7 @@ export const warrior = {
           "Armor: Ironbound Plate, dengan +15 HP, +3% block chance, dan 4 mana tiap kali kamu block. Reforge sampai dapat awalan yang bagus. Wardstone untuk membuatnya kadang didapat di gua tambang.",
           "Shield: Trollhide Bulwark dari troll di jembatan. Threat +200 menarik serangan ke kamu, dan 50% damage yang kamu block kembali ke penyerang. Kalau peranmu DPS, jaga supaya Threat-mu tidak terlalu tinggi.",
           "Senjata: jangan bertahan dengan pedang awal. Boss Waystation bisa menjatuhkan pedang yang bagus untuk solo maupun party.",
-          "Helm: Silt-Shell Helm, atau Highwayman's Hat dari Waystation sebagai pengganti sementara.",
+          "Helm: Highwayman's Hat dari Waystation. Silt-Shell Helm biasanya baru didapat di area kedua, kecuali kamu bertemu musuh Rootbound lebih awal.",
           "Kalung: Fang Charm untuk HP, atau Pilgrim's Locket untuk mana.",
         ],
         en: [
@@ -385,7 +385,7 @@ export const warrior = {
           "Armor: Ironbound Plate, with +15 health, +3% block chance and 4 mana every time you block. Reforge it until you get a good prefix. The Wardstone you need for it sometimes comes from the mine cave.",
           "Shield: Trollhide Bulwark from the troll at the bridge. Its +200 Threat draws attacks to you, and 50% of the damage you block goes back to the attacker. If your role is DPS, keep your Threat from getting too high.",
           "Weapon: don't stay on the starter sword. The Waystation boss can drop a sword that is good both solo and in a party.",
-          "Helmet: Silt-Shell Helm, or the Highwayman's Hat from the Waystation as a stopgap.",
+          "Helmet: the Highwayman's Hat from the Waystation. The Silt-Shell Helm normally comes in the second area, unless you meet Rootbound enemies earlier.",
           "Necklace: Fang Charm for health, or Pilgrim's Locket for mana.",
         ],
       },
@@ -406,7 +406,7 @@ export const warrior = {
           "Punggung: Crayback Shell Cloak, +10% block amount dan +6% block chance.",
           "Belt: Leechhide Girdle atau Orehide Girdle. Sepatu: Rootbreaker Greaves, supaya kamu tidak bisa kena Rooted atau Dazed.",
           "Cincin: Emerald Ring untuk crit damage.",
-          "SinonPFS menyarankan Wyrmscale Coif dan armor Wyrmscale dulu, lalu Hollowheart Charm. Slot lain menurutnya tidak wajib.",
+          "SinonPFS menyarankan Wyrmscale Coif dan armor Wyrmscale dulu. Sisanya menurut dia tidak wajib, termasuk Hollowheart Charm di daftarnya.",
         ],
         en: [
           "Weapon: Thornheart Blade, 16 damage and +12% crit damage. An attacker you block is Rooted for 1 turn.",
@@ -415,7 +415,7 @@ export const warrior = {
           "Back: Crayback Shell Cloak, +10% block amount and +6% block chance.",
           "Belt: Leechhide Girdle or Orehide Girdle. Boots: Rootbreaker Greaves, so you can't be Rooted or Dazed.",
           "Ring: Emerald Ring for crit damage.",
-          "SinonPFS suggests the Wyrmscale Coif and Wyrmscale armor first, then the Hollowheart Charm. They treat the other slots as optional.",
+          "SinonPFS suggests the Wyrmscale Coif and Wyrmscale armor first. They call the rest optional, including the Hollowheart Charm on their list.",
         ],
       },
       foto: [g("warrior-thornheart-blade", "Thornheart Blade", "Thornheart Blade")],
@@ -468,8 +468,8 @@ export const warrior = {
     },
     {
       nama: t("Urutan skill lawan boss", "Skill order against bosses"),
-      id: "Untuk level 8 ke atas, dari panduan SinonPFS:",
-      en: "For level 8 and up, from the guide by SinonPFS:",
+      id: "Untuk level 8 ke atas. SinonPFS menulisnya sebagai urutan umum, dan urutan ini paling berguna lawan boss:",
+      en: "For level 8 and up. SinonPFS wrote it as a general order, and it is most useful against bosses:",
       langkah: {
         id: ["Mana Tonic.", "Guard.", "Whirlwind Slashes dengan mana penuh.", "Guard, lalu Charged Strike. Ulangi sampai boss di sekitar 40% HP.", "Guard, lalu Retribution."],
         en: ["Mana Tonic.", "Guard.", "Whirlwind Slashes with full mana.", "Guard, then Charged Strike. Repeat until the boss is at about 40% health.", "Guard, then Retribution."],
@@ -496,14 +496,14 @@ export const warrior = {
           "Sewa merc Priest. mewtwo1690 bilang merc apa pun membantu, dan Priest pilihan pertamanya.",
           "Beli Deck of Fortune lebih awal, karena build ini bergantung pada beberapa boon tertentu.",
           "Tamatkan Dread 20 dulu sebelum Dread 25. Lompatan dari 15 ke 25 paling berat, sesudahnya lebih mudah.",
-          "Vow untuk Dread 25: mewtwo1690 tidak memakai Gilded Hunt, Sharpened Fangs, Elder Wilds, Cold Embers II, dan Spoiled Supplies.",
+          "Vow untuk Dread 25: mewtwo1690 tidak memakai Gilded Hunt, Sharpened Fangs, Elder Wilds, dan Cold Embers II. Kalau totalmu belum sampai 25, dia menyarankan menambah Waning Light dan Spoiled Supplies.",
           "Oath VIII diganti ke Anvil, dan boon Cyclone boleh dilewati.",
         ],
         en: [
           "Hire a Priest merc. mewtwo1690 says any merc helps, and Priest is their first choice.",
           "Buy the Deck of Fortune early, because this build depends on a few certain boons.",
           "Clear Dread 20 before Dread 25. The jump from 15 to 25 is the hardest, after that it gets easier.",
-          "Vows for Dread 25: mewtwo1690 leaves out Gilded Hunt, Sharpened Fangs, Elder Wilds, Cold Embers II and Spoiled Supplies.",
+          "Vows for Dread 25: mewtwo1690 leaves out Gilded Hunt, Sharpened Fangs, Elder Wilds and Cold Embers II. If your total falls short of 25, they suggest adding Waning Light and Spoiled Supplies.",
           "Change oath VIII to Anvil, and you can skip the Cyclone boon.",
         ],
       },
@@ -514,13 +514,13 @@ export const warrior = {
       en: "Bring allies who are strong early, because Warrior damage comes later.",
       butir: {
         id: [
-          "Untuk Warrior DPS, tim SinonPFS biasanya Priest, Soulwarden, dan Rogue. Paladin, Rogue, dan Bard juga bagus.",
+          "Untuk Warrior DPS, SinonPFS lebih suka Paladin, Rogue, dan Bard.",
           "Untuk Warrior tank: Priest, Soulwarden, dan satu DPS. SinonPFS menghindari Stormslinger dan Berserker di sini.",
           "Pakai Defensive Strike kalau temanmu ditandai. Di turn berikutnya Taunt masih aktif, jadi Guard dan panen mana dari semua serangan itu.",
           "Trollhide Bulwark hampir wajib di party, supaya serangan datang ke kamu.",
         ],
         en: [
-          "For a DPS Warrior, SinonPFS usually plays with Priest, Soulwarden and Rogue. Paladin, Rogue and Bard is good too.",
+          "For a DPS Warrior, SinonPFS prefers Paladin, Rogue and Bard.",
           "For a tank Warrior: Priest, Soulwarden and one DPS. SinonPFS avoids Stormslinger and Berserker here.",
           "Use Defensive Strike when an ally is marked. On the next turn the Taunt is still active, so Guard and collect mana from all those attacks.",
           "Trollhide Bulwark is close to required in a party, so the attacks come to you.",
@@ -557,7 +557,7 @@ export const warrior = {
       butir: {
         id: [
           "Waystation: boss terbaik untuk Warrior karena pedangnya, dan polanya mudah dibaca. Tapi kalau diambil terlalu cepat tanpa Whirlwind, mewtwo1690 menaksir peluang kalahnya 70%.",
-          "Gua tambang: banyak Iron dan Emerald. Sejak 21 Desember boss-nya Ironsnout. Banyak run berakhir di sini karena pemain mengambilnya terlalu cepat.",
+          "Gua tambang: banyak Iron dan Emerald. Sejak 21 Desember boss-nya Ironsnout. Seorang pemain bercerita kebanyakan run awalnya berakhir di sini, karena dia melawannya sebelum Whirlwind terbuka.",
           "Troll di jembatan: bahan untuk Trollhide Bulwark.",
           "Tithe-Keeper: mangkuknya mengarah ke pemain yang paling banyak menerima damage, dan itu biasanya kamu. Guard sebelum dia menagih.",
           "Thornseer cuma dengan build yang bagus, dan Tithe Hold cuma kalau kamu sudah mahir.",
@@ -565,7 +565,7 @@ export const warrior = {
         ],
         en: [
           "Waystation: the best boss for a Warrior because of its sword, and its patterns are easy to read. If you take it too early without Whirlwind, though, mewtwo1690 puts the chance of losing at 70%.",
-          "The mine cave: plenty of Iron and Emeralds. Since 21 December its boss is Ironsnout. Many runs end here because players take it too early.",
+          "The mine cave: plenty of Iron and Emeralds. Since 21 December its boss is Ironsnout. One player says most of their early runs ended here, because they fought it before Whirlwind was open.",
           "The troll at the bridge: material for the Trollhide Bulwark.",
           "Tithe-Keeper: the bowl turns to the player who has taken the most damage, which is usually you. Guard before it collects.",
           "Thornseer only with a good build, and the Tithe Hold only once you know the class well.",

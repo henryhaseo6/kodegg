@@ -284,8 +284,8 @@ export const mistwalker = {
     },
     {
       nama: t("Oath di Shrine of Oaths", "Oaths at the Shrine of Oaths"),
-      id: "Ini oath yang kamu pilih di camp dan berlaku untuk satu run. Pilih menurut keadaan run-mu:",
-      en: "These are the oaths you pick at camp, and they last for one run. Choose by how your run is going:",
+      id: "Kamu memilih oath ini di camp, dan efeknya bertahan sampai camp berikutnya. Pilih menurut keadaan run-mu:",
+      en: "You pick these oaths at camp, and each one holds until the next camp. Choose by how your run is going:",
       butir: {
         id: [
           "Lifesteal masih kecil: Oath of the Tithe. Bayar 6% max HP sebelum bertindak, dan tiap Mark memberi +3% damage dan 1,5% lifesteal, sampai 3 Mark. Membayarnya tidak mengakhiri giliran.",

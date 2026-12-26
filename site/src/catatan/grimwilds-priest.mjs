@@ -39,20 +39,20 @@ export const priest = {
       butir: {
         id: [
           "Mend (15 mana, 5 lebih murah di Mercy dengan node-nya): heal utama, sekaligus mengisi Bless.",
-          "Radiance (25 mana): menyembuhkan semua teman dan membutakan musuh. Pakai sesering mungkin, karena butanya bisa menyelamatkan run.",
+          "Radiance (25 mana): menyembuhkan semua teman, dan membutakan musuh sesudah kamu mengambil node Blinding Radiance. Pakai sesering mungkin, karena butanya bisa menyelamatkan run.",
           "Bless: menaikkan damage dan membersihkan efek buruk. Bisa satu untuk tiap teman, atau ketiganya ke satu orang yang mau memukul besar.",
           "Condemn (15 mana): pengisi kalau tidak ada yang perlu disembuhkan.",
           "Dawnbreak (terbuka di level 8): simpan untuk waktu ada teman yang hampir mati.",
         ],
         en: [
           "Mend (15 mana, 5 cheaper in Mercy with the right node): your main heal, which also charges Bless.",
-          "Radiance (25 mana): heals every ally and blinds enemies. Use it as often as you can, because the blind can save a run.",
+          "Radiance (25 mana): heals every ally, and blinds enemies once you have taken the Blinding Radiance node. Use it as often as you can, because the blind can save a run.",
           "Bless: raises damage and clears harmful effects. Put one on each ally, or all three on whoever is about to hit big.",
           "Condemn (15 mana): a filler when nobody needs healing.",
           "Dawnbreak (opens at level 8): save it for the moment an ally is about to die.",
         ],
       },
-      foto: [g("priest-skill-bar", "Bar skill Priest. Angka di bawah skill adalah biaya mananya", "The Priest skill bar. The number under each skill is its mana cost", true)],
+      foto: [g("priest-skill-bar", "Bar skill Priest. Angka di bawah skill adalah biaya mananya, kecuali Bless: 1/3 berarti kamu punya 1 dari 3 Blessing", "The Priest skill bar. The number under each skill is its mana cost, except for Bless: 1/3 means you hold 1 of 3 Blessings", true)],
     },
     {
       nama: t("Urutan skill healer", "Healer skill order"),
@@ -64,7 +64,7 @@ export const priest = {
       },
       butir: {
         id: [
-          "Lawan musuh yang memukul keras: buka dengan Radiance supaya mereka buta dulu.",
+          "Lawan musuh yang memukul keras: kalau sudah punya node Blinding Radiance, buka dengan Radiance supaya mereka buta dulu.",
           "Radiance tidak mengeluarkanmu dari Mercy. Di Mercy dia menyembuhkan dan memberi ward, di Wrath dia memberi damage.",
           "Tidak ada heal yang siap? Focus. Dengan node Vigil, Focus juga menyembuhkan.",
           "Waktu semua aman, pakai Condemn, lalu kembali ke Mend.",
@@ -72,7 +72,7 @@ export const priest = {
           "Punya Encore dan Gilded Hourglass? Pakai Radiance dan Bless sekaligus di turn 1.",
         ],
         en: [
-          "Against enemies that hit hard: open with Radiance so they are blind first.",
+          "Against enemies that hit hard: once you have the Blinding Radiance node, open with Radiance so they are blind first.",
           "Radiance doesn't take you out of Mercy. In Mercy it heals and gives ward, in Wrath it deals damage.",
           "No heal ready? Focus. With the Vigil node, Focus heals too.",
           "When everyone is safe, use Condemn, then go back to Mend.",
@@ -240,7 +240,7 @@ export const priest = {
           "Dread Relic: Vow Ring or Crown of Thorns to be sturdier, Grave Wax to make your debuffs last longer.",
         ],
       },
-      foto: [g("priest-choir", "Choir, 23 Desember: Radiance mengenai dua kali", "Choir, 23 December: Radiance hits twice")],
+      foto: [g("priest-choir", "Choir, 23 Desember: Radiance mengenai sekali lagi dengan kekuatan 25%", "Choir, 23 December: Radiance hits a second time at 25% strength")],
     },
     {
       nama: t("Gear healer", "Healer gear"),
@@ -284,7 +284,7 @@ export const priest = {
           "Chainwarden's Rosary (level 25, 900 Runes): when a Condemned enemy dies, its chains move to the nearest enemy, but Condemn costs 5 more mana.",
         ],
       },
-      foto: [g("priest-heirlooms", "Tiga heirloom Priest dengan efek dan harganya", "The three Priest heirlooms with their effects and costs", true)],
+      foto: [g("priest-heirlooms", "Tiga heirloom Priest dengan efek, kekurangan, dan level pembukanya", "The three Priest heirlooms with their effects, drawbacks and unlock levels", true)],
     },
     {
       nama: t("Bertahan di Dread tinggi", "Surviving at high Dread"),
@@ -395,8 +395,20 @@ export const priest = {
     },
     {
       nama: "Solo",
-      id: "Bisa, tapi pelan. Seorang pemain menamatkan Dread 20 sendirian dengan versi damage dan kesulitan di Dread 30. Belum ada yang membagikan tamat solo di Dread tinggi. Kuncinya terus menyembuhkan diri supaya ward tetap ada, ditambah lifesteal dari Hollowheart Charm dan Orehide Girdle atau Plunderer's Purse.",
-      en: "Possible, but slow. One player cleared Dread 20 alone with the damage version and struggled at Dread 30. Nobody has shared a solo clear at high Dread yet. The key is to keep healing yourself so the ward stays up, plus lifesteal from Hollowheart Charm and Orehide Girdle or Plunderer's Purse.",
+      id: "Bisa, tapi pelan. Di Dread tinggi belum ada bukti tamat solo yang dibagikan.",
+      en: "Possible, but slow. At high Dread nobody has shared proof of a solo clear yet.",
+      butir: {
+        id: [
+          "Seorang pemain menamatkan Dread 20 sendirian dengan versi damage dan kesulitan di Dread 30.",
+          "Sebelum update, seorang pemain Rogue menyebut ada Priest yang menamatkan Dread 70 sendirian, tapi tanpa gambar atau build.",
+          "Kuncinya terus menyembuhkan diri supaya ward tetap ada, ditambah lifesteal dari Hollowheart Charm dan Orehide Girdle atau Plunderer's Purse.",
+        ],
+        en: [
+          "One player cleared Dread 20 alone with the damage version and struggled at Dread 30.",
+          "Before the update a Rogue player mentioned a Priest who cleared Dread 70 alone, but without a picture or a build.",
+          "The key is to keep healing yourself so the ward stays up, plus lifesteal from Hollowheart Charm and Orehide Girdle or Plunderer's Purse.",
+        ],
+      },
     },
     {
       nama: "Party",
