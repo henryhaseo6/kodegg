@@ -1001,12 +1001,13 @@ export const PENGUMUMAN_MANUAL = [
   // "I will be deleting expired codes from this list now, so any code you ever see
   // here will be active". Per 18 Des 2026 19:05 UTC yang tertera hanya tiga kode ini, jadi
   // ketiganya `masihAktif` walau Den menandai dua yang lama CHECK. KIT & WELCOME (masih aktif di
-  // RoCodes/Den, berbadge CEK DULU) sudah tak ada di sana.
+  // RoCodes/Den, berbadge CEK DULU) sudah tak ada di sana. Dilihat lagi 26 Des 2026 (screenshot pemilik situs): ketiganya masih
+  // tertera, padahal LEAGUESOON baru diarsipkan karena 7 hari hilang dari Den.
   ...[
     { waktu: "2026-11-27T18:18:02Z", id: "1575938771294224546", teks: "**GOAT7** - 500 coins" },
     { waktu: "2026-12-04T00:08:05Z", id: "1578201188971585559", teks: "**WELCOMEBACK** - 500 coins" },
     { waktu: "2026-12-18T19:03:17Z", id: "1583560305647165634", teks: "**LEAGUESOON** - 500 coins" },
-  ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", masihAktif: "2026-12-18T19:05:00Z", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
+  ].map(({ id, ...e }) => ({ game: "ragdoll-soccer", platform: "roblox", server: "Ragdoll Soccer #codes", masihAktif: "2026-12-26T12:28:00Z", url: `https://discord.com/channels/1567118206815051927/1567261261505495040/${id}`, ...e })),
   // CHRISTMAS (25 Des) "active today only", tanpa zona waktu. Batasnya = akhir 25 Desember di waktu Pasifik (UTC-8), zona paling akhir di
   // Amerika Serikat daratan, supaya kodenya tidak diarsipkan selagi mungkin masih jalan. Bot tak membaca batas harinya. Diumumkan dua kali
   // (#codes 06.32 UTC, #sub-announcements tercatat 09.30.16 UTC di feed); entri ini sesudah yang terakhir, supaya batasnya yang dipakai.

@@ -14,7 +14,7 @@ export default {
       en: "Every mode, club rules, how goalkeeping works, useful settings, and Ragdoll Weekend League points.",
     },
   },
-  diperbarui: "2026-12-26T07:16:00Z",
+  diperbarui: "2026-12-26T12:32:00Z",
   ringkas: {
     id: "Ragdoll Soccer adalah game sepak bola berbasis fisika di Roblox dari Ragdoll Athletics. Ada quickplay 4v4, pertandingan 8v8 dengan wasit, kartu, offside, dan VAR, lalu Clubs dan Ranked. Kodenya memberi coins yang bisa dipakai sendiri atau disetor ke bank klub.",
     en: "Ragdoll Soccer is a physics-based soccer game on Roblox by Ragdoll Athletics. It has 4v4 quickplay, 8v8 matches with referees, cards, offsides and VAR, plus Clubs and Ranked. Its codes give coins that you can spend yourself or deposit into your club bank.",
@@ -31,8 +31,8 @@ export default {
     { kode: "WELCOMEBACK", id: "satu kata, berbeda dengan kode lama WELCOME", en: "one word, not the same as the older code WELCOME" },
   ],
   ditolak: {
-    id: "Admin game ini menghapus kode yang sudah mati dari channel kode di Discord resminya. Pada 18 Desember 2026 isinya tinggal GOAT7, WELCOMEBACK, dan LEAGUESOON. KIT dan WELCOME tidak ada lagi di sana, jadi kemungkinan besar sudah mati. CHRISTMAS keluar 25 Desember dan hanya berlaku hari itu. Kolom kodenya ada di Shop, tab Codes.",
-    en: "The game's admin deletes expired codes from the code channel on the official Discord. On 18 December 2026 it only listed GOAT7, WELCOMEBACK and LEAGUESOON. KIT and WELCOME are no longer there, so they have most likely expired. CHRISTMAS came out on 25 December and was only valid that day. The code box is in the Shop, under the Codes tab.",
+    id: "Admin game ini menghapus kode yang sudah mati dari channel kode di Discord resminya. Pada 26 Desember 2026 GOAT7, WELCOMEBACK, dan LEAGUESOON masih ada di sana. KIT dan WELCOME tidak ada lagi di sana, jadi kemungkinan besar sudah mati. CHRISTMAS keluar 25 Desember dan hanya berlaku hari itu, walau tulisannya masih ada di channel. Kolom kodenya ada di Shop, tab Codes.",
+    en: "The game's admin deletes expired codes from the code channel on the official Discord. On 26 December 2026 it still listed GOAT7, WELCOMEBACK and LEAGUESOON. KIT and WELCOME are no longer there, so they have most likely expired. CHRISTMAS came out on 25 December and was only valid that day, although the post is still in the channel. The code box is in the Shop, under the Codes tab.",
   },
   angka: [
     {
