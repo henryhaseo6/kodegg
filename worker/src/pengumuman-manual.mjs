@@ -1409,6 +1409,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "arise-crossover", nama: "Arise Crossover", event: "7463975132233597584", waktu: "2026-12-26T15:00:00Z", teks: "Codes FROZENTHRONE and MERRYMONARCHS. Join at 15:00 UTC!", kode: [{ code: "FROZENTHRONE" }, { code: "MERRYMONARCHS" }] },
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: hadiahnya cuma ditulis "a GIFT", tanggal berakhir kodenya tak disebut.
     { game: "eat-1-million-cookies", nama: "Eat 1 Million Cookies", event: "1237325409656373841", waktu: "2026-12-25T16:00:23Z", teks: 'Use code "SANTA" & "10MVISITS" in the Shop for a GIFT!', kode: [{ code: "SANTA" }, { code: "10MVISITS" }] },
+    // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 2 Jan 20:00 UTC, tanggal berakhir kodenya tak disebut.
+    { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "6317705502920933971", waktu: "2026-12-26T20:00:14Z", teks: "Use code UPDATE6 for 1,000 coins.", kode: [{ code: "UPDATE6", reward: "1,000 coins" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Deskripsi resmi game di Roblox, dicocokkan dengan teks utuhnya 26 Des 2026. Tanpa url, supaya di situs tetap disebut "deskripsi resmi".
   ...[
