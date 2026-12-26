@@ -5,7 +5,7 @@ import { LANGS, t } from "../../lib/i18n.mjs";
 import { loadCodes } from "../../lib/codes.mjs";
 import { loadFeed } from "../../lib/feed.mjs";
 import { loadCatalog } from "../../lib/catalog.mjs";
-import { loadRobloxCatalog, loadRobloxHome, loadRobloxPromo, loadRobloxThisWeek } from "../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxHome, loadRobloxPromo } from "../../lib/roblox.mjs";
 import { loadUpdateBeranda } from "../../lib/update-beranda.mjs";
 import { loadPanduan, panduanBeranda } from "../../lib/daftar-panduan.mjs";
 import { langPaths, route } from "../../lib/routes.mjs";
@@ -17,7 +17,7 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const tr = t(lang);
-const [codes, feed, catalog, roblox, promo, semuaRoblox, mingguIni] = await Promise.all([loadCodes(), loadFeed(lang), loadCatalog(), loadRobloxHome(8), loadRobloxPromo(), loadRobloxCatalog(), loadRobloxThisWeek(7)]);
+const [codes, feed, catalog, roblox, promo, semuaRoblox] = await Promise.all([loadCodes(), loadFeed(lang), loadCatalog(), loadRobloxHome(8), loadRobloxPromo(), loadRobloxCatalog()]);
 const updates = await loadUpdateBeranda({ mobile: catalog.games.filter((g) => g.hasCodes && !g.pensiun), roblox: semuaRoblox, kodeMobile: codes.active });
 const semuaPanduan = await loadPanduan();
 
@@ -60,5 +60,5 @@ const jsonLd = [
 ---
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={langPaths("home")} jsonLd={jsonLd} iklan>
-  <HomePage lang={lang} codes={codes} catalog={catalog} feed={feed} updates={updates} panduan={{ pilihan: panduanBeranda(semuaPanduan), jumlah: semuaPanduan.length }} roblox={roblox} promo={promo} mingguIni={mingguIni} />
+  <HomePage lang={lang} codes={codes} catalog={catalog} feed={feed} updates={updates} panduan={{ pilihan: panduanBeranda(semuaPanduan), jumlah: semuaPanduan.length }} roblox={roblox} promo={promo} />
 </Base>

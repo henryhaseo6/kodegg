@@ -1,10 +1,13 @@
 ---
 // Beranda — tampilan "Konsol" (Des 2026), acuan desain K10 (desktop) & K19
 // (HP). Isinya ringkasan yang menaut ke halaman penuh:
-//   kiri : kode baru masuk (mobile) · kode Roblox terbaru · panduan · update game terbaru · game trending
-//   kanan: berakhir segera · game kamu (favorit) · Roblox teramai · kode promo · YouTube
+//   kiri : kode baru masuk (mobile) · kode Roblox terbaru
+//   kanan: berakhir segera · game kamu (favorit) · kode promo · YouTube
+//   bawah, selebar halaman: panduan · update game terbaru · Roblox teramai
+// Game populer dan Berakhir segera = satu baris yang berjalan sendiri (BarisJalan.astro).
 // Di HP kedua kolom dilebur jadi satu urutan (display: contents + order).
 import AdSlot from "./AdSlot.astro";
+import BarisJalan from "./BarisJalan.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
 import CodeRow from "./CodeRow.astro";
@@ -19,7 +22,7 @@ import { feedPayload } from "../lib/feedPayload.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { loadRobloxGame } from "../lib/roblox.mjs";
 
-const { lang, codes, catalog, feed, updates = [], panduan, roblox, promo, mingguIni } = Astro.props;
+const { lang, codes, catalog, feed, updates = [], panduan, roblox, promo } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const L = (p) => `/${lang}${p}${p.endsWith("/") ? "" : "/"}`;
@@ -37,14 +40,13 @@ function fmtPlayers(n) {
   if (n >= 1e3) return Math.round(n / 1e3) + "K";
   return String(n);
 }
-const trending = [...catalog.games].sort((a, b) => a.pop - b.pop).slice(0, 8);
 const slugOf = Object.fromEntries(catalog.games.map((g) => [g.id, g.slug]));
 
 // Berakhir segera: event/banner yang masih berjalan, paling cepat selesai dulu.
 const ending = feed.items
   .filter((it) => it.kind === "event" && Date.parse(it.endsAt ?? "") > nowMs && Date.parse(it.startsAt ?? "") <= nowMs)
   .sort((a, b) => Date.parse(a.endsAt) - Date.parse(b.endsAt))
-  .slice(0, 6);
+  .slice(0, 10);
 
 // Game kamu: daftar kecil semua game (mobile + Roblox teramai) untuk dicocokkan
 // dengan favorit di localStorage oleh skrip — HTML statis tak tahu favoritmu.
@@ -65,10 +67,10 @@ const promoCode = promo?.active?.[0] ?? null;
 
 // Pintasan di bawah kolom cari: game POPULER (statis, untuk pengunjung baru);
 // skrip menggantinya dengan "Game kamu" bila ada favorit di perangkat ini.
-const popular = [
-  ...trending.filter((g) => g.hasCodes).slice(0, 6).map((g) => ({ n: g.name, i: g.cover ?? "", h: L(`/game/${g.slug}`), c: activeBy[g.id] ?? 0 })),
-  ...trendingRoblox.filter((g) => g.codeCount > 0).slice(0, 2).map((g) => ({ n: g.name, i: g.icon, h: `${L("/roblox/")}${g.slug}/`, c: g.codeCount, r: 1 })),
-];
+const popMobile = catalog.games.filter((g) => g.hasCodes && activeBy[g.id]).sort((a, b) => a.pop - b.pop).slice(0, 10).map((g) => ({ n: g.name, i: g.cover ?? "", h: L(`/game/${g.slug}`), c: activeBy[g.id] ?? 0 }));
+const popRoblox = trendingRoblox.filter((g) => g.codeCount > 0).slice(0, 5).map((g) => ({ n: g.name, i: g.icon, h: `${L("/roblox/")}${g.slug}/`, c: g.codeCount, r: 1 }));
+// Selang-seling dua mobile, satu Roblox, supaya keduanya terlihat sejak awal.
+const popular = popMobile.flatMap((g, i) => (i % 2 && popRoblox[(i - 1) / 2] ? [g, popRoblox[(i - 1) / 2]] : [g]));
 // Kapan tiap kode aktif pertama kali tercatat, per game → badge "+N baru sejak
 // kunjunganmu" (dihitung di browser terhadap waktu kunjungan sebelumnya).
 const seen = {};
@@ -90,14 +92,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     <!-- Judul + deskripsi di baris sendiri selebar hero: memanjang ke samping
          dulu, baru turun ke baris berikutnya kalau memang tidak muat. -->
     <div class="hp-hero-top">
-      {/* Angka asli dari halaman "kode minggu ini" (7 hari terakhir), bukan slogan. */}
-      {mingguIni?.totalKode > 0 && (
-        <a class="hp-minggu" href={L("/roblox/codes-this-week")}>
-          <b>+{fmtNum(mingguIni.totalKode)}</b>
-          <span>{id ? "kode Roblox baru minggu ini" : "new Roblox codes this week"}<i>{id ? ` dari ${fmtNum(mingguIni.totalGame)} game` : ` from ${fmtNum(mingguIni.totalGame)} games`}</i></span>
-          <span class="hp-panah" aria-hidden="true">→</span>
-        </a>
-      )}
       <h1>{id ? "Kode redeem game online & Roblox " : "Redeem codes for online games & Roblox, "}<span>{id ? "terbaru hari ini." : "updated today."}</span></h1>
       <p>
         {id
@@ -114,7 +108,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       <a class="hp-since" data-hp-since href={route("codes", lang)} hidden></a>
       <div class="hp-quick">
         <span class="hp-qlb"><span data-quick-lb>{id ? "GAME POPULER" : "POPULAR GAMES"}</span><a href={route("saved", lang)} data-quick-manage hidden>{id ? "kelola" : "manage"} →</a></span>
-        <div class="hp-chips" data-quick>
+        <div class="hp-chips" data-quick data-jalan>
           {popular.map((g) => (
             <a class:list={["hp-chip", { rbx: g.r }]} href={g.h}>
               {g.i && <img src={g.i} alt={g.n} aria-hidden="true" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />}
@@ -166,42 +160,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       </section>
 
       <AdSlot kind="inline" lang={lang} class="o1" iklan />
-
-      <!-- PANDUAN (lib/daftar-panduan.mjs) -->
-      {panduan?.pilihan.length > 0 && (
-        <section class="hp-p o4" aria-labelledby="hp-panduan">
-          <div class="hp-ph"><h2 id="hp-panduan">{id ? "Panduan game" : "Game guides"}</h2><a href={route("guides", lang)}>{id ? `semua ${panduan.jumlah} panduan` : `all ${panduan.jumlah} guides`} →</a></div>
-          <ul class="hp-pd">{panduan.pilihan.map((g) => <li><KartuPanduan lang={lang} g={g} /></li>)}</ul>
-        </section>
-      )}
-
-      <!-- UPDATE GAME TERBARU: tiap baris menaut ke halaman gamenya (lib/update-beranda.mjs) -->
-      {updates.length > 0 && (
-        <section class="hp-p o6" aria-labelledby="hp-update">
-          <div class="hp-ph"><h2 id="hp-update">{id ? "Update game terbaru" : "Latest game updates"}</h2><a href={route("news", lang)}>{id ? "berita & event" : "news & events"} →</a></div>
-          <div class="hp-feed">{updates.map((u) => <UpdateRow u={u} lang={lang} />)}</div>
-        </section>
-      )}
-
-      <!-- GAME TRENDING (mobile) -->
-      <section class="hp-p o7" aria-labelledby="hp-trend">
-        <div class="hp-ph"><h2 id="hp-trend">{id ? "Game trending" : "Trending games"}</h2><a href={route("discover", lang)}>{id ? "jelajah semua" : "browse all"} →</a></div>
-        <ul class="hp-trend">
-          {trending.map((g) => (
-            <li>
-              <span class="hp-ic">{g.cover && <img src={g.cover} alt={g.name} aria-hidden="true" width="40" height="40" loading="lazy" decoding="async" onerror="this.style.display='none'" />}</span>
-              <span class="hp-tx">
-                {g.hasCodes ? <a href={L(`/game/${g.slug}`)}>{g.name}</a> : <span>{g.name}</span>}
-                <small>{(g.genreLabels ?? []).slice(0, 2).join(" · ")}{g.rating ? ` · ★ ${g.rating}` : ""}</small>
-              </span>
-              {g.hasActiveCodes ? <b class="hp-has">{activeBy[g.id] ?? 0} {id ? "kode" : "codes"}</b> : <span class="hp-none">{tr("cat.browseOnly")}</span>}
-              <button class="hp-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={id ? "Favorit" : "Save"}>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"></path></svg>
-              </button>
-            </li>
-          ))}
-        </ul>
-      </section>
     </div>
 
     <div class="hp-col hp-side">
@@ -209,7 +167,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       {ending.length > 0 && (
         <section class="hp-p o2" aria-labelledby="hp-end">
           <div class="hp-ph"><h2 id="hp-end" class="hp-warn">{id ? "Berakhir segera" : "Ending soon"}</h2><a href={route("news", lang)}>{id ? "semua event" : "all events"} →</a></div>
-          <ul class="hp-list">
+          <ul class="hp-list" data-jalan>
             {ending.map((it) => (
               <li>
                 <button type="button" class="hp-row" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
@@ -237,34 +195,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
         <script type="application/json" data-hp-seen set:html={JSON.stringify(seen)} />
       </section>
 
-      <!-- ROBLOX TERAMAI -->
-      {trendingRoblox.length > 0 && (
-        <section class="hp-p o5" aria-labelledby="hp-hot">
-          <div class="hp-ph"><h2 id="hp-hot">{id ? "Roblox teramai" : "Most-played Roblox"}</h2><a href={robloxHome(lang)} class="rbx">{fmtNum(roblox?.gamesCount ?? 0)} game →</a></div>
-          <ol class="hp-list hp-hot">
-            {trendingRoblox.map((g, i) => (
-              <li>
-                <a class="hp-row" href={`${L("/roblox/")}${g.slug}/`}>
-                  <span class="hp-rank">{String(i + 1).padStart(2, "0")}</span>
-                  <span class="hp-ic sm"><img src={g.icon} alt={g.name} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
-                  <span class="hp-tx">
-                    <span class="hp-t">{g.name}</span>
-                    {g.players ? (
-                      <small class="hp-live" title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}>
-                        <i aria-hidden="true"></i><b>{fmtPlayers(g.players)}</b> {id ? "sedang main" : "playing now"}
-                      </small>
-                    ) : (
-                      <small>{g.genre}</small>
-                    )}
-                  </span>
-                  {g.codeCount > 0 ? <b class="hp-rbxn">{g.codeCount} {id ? "kode" : "codes"}</b> : <span class="hp-none">{id ? "0 kode" : "0 codes"}</span>}
-                </a>
-              </li>
-            ))}
-          </ol>
-        </section>
-      )}
-
       <AdSlot kind="side" lang={lang} class="o5" iklan />
 
       <!-- KODE PROMO ROBLOX + YOUTUBE -->
@@ -286,24 +216,66 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
         </a>
       </section>
     </div>
+
+    <!-- Di komputer bagian ini selebar halaman, di bawah kedua kolom. -->
+    <div class="hp-col hp-penuh">
+      <!-- PANDUAN (lib/daftar-panduan.mjs) -->
+      {panduan?.pilihan.length > 0 && (
+        <section class="hp-p o4" aria-labelledby="hp-panduan">
+          <div class="hp-ph"><h2 id="hp-panduan">{id ? "Panduan game" : "Game guides"}</h2><a href={route("guides", lang)}>{id ? `semua ${panduan.jumlah} panduan` : `all ${panduan.jumlah} guides`} →</a></div>
+          <ul class="hp-pd">{panduan.pilihan.map((g) => <li><KartuPanduan lang={lang} g={g} /></li>)}</ul>
+        </section>
+      )}
+
+      <!-- UPDATE GAME TERBARU: tiap baris menaut ke halaman gamenya (lib/update-beranda.mjs) -->
+      {updates.length > 0 && (
+        <section class="hp-p o6" aria-labelledby="hp-update">
+          <div class="hp-ph"><h2 id="hp-update">{id ? "Update game terbaru" : "Latest game updates"}</h2><a href={route("news", lang)}>{id ? "berita & event" : "news & events"} →</a></div>
+          <div class="hp-feed">{updates.map((u) => <UpdateRow u={u} lang={lang} />)}</div>
+        </section>
+      )}
+
+      <!-- ROBLOX TERAMAI -->
+      {trendingRoblox.length > 0 && (
+        <section class="hp-p o7" aria-labelledby="hp-hot">
+          <div class="hp-ph"><h2 id="hp-hot">{id ? "Roblox teramai" : "Most-played Roblox"}</h2><a href={robloxHome(lang)} class="rbx">{id ? `semua ${fmtNum(roblox?.gamesCount ?? 0)} game` : `all ${fmtNum(roblox?.gamesCount ?? 0)} games`} →</a></div>
+          <ol class="hp-list hp-hot">
+            {trendingRoblox.map((g, i) => (
+              <li>
+                <a class="hp-row" href={`${L("/roblox/")}${g.slug}/`}>
+                  <span class="hp-rank">{String(i + 1).padStart(2, "0")}</span>
+                  <span class="hp-ic"><img src={g.icon} alt={g.name} aria-hidden="true" width="40" height="40" loading="lazy" onerror="this.style.display='none'" /></span>
+                  <span class="hp-tx">
+                    <span class="hp-t">{g.name}</span>
+                    {g.players ? (
+                      <small class="hp-live" title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}>
+                        <i aria-hidden="true"></i><b>{fmtPlayers(g.players)}</b> {id ? "sedang main" : "playing now"}
+                      </small>
+                    ) : (
+                      <small>{g.genre}</small>
+                    )}
+                  </span>
+                  {g.codeCount > 0 ? <b class="hp-rbxn">{g.codeCount} {id ? "kode" : "codes"}</b> : <span class="hp-none">{id ? "0 kode" : "0 codes"}</span>}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+    </div>
   </div>
 </main>
 <FeedModal lang={lang} />
 <Footer lang={lang} updatedAt={codes.updatedAt} />
 <CopyScript />
 <CountdownScript lang={lang} />
+<BarisJalan />
 
 <style is:global>
   .hp { font-family: var(--mono); }
   .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 40px; padding: 26px 20px 22px; border-bottom: 1px solid var(--line); }
   .hp-hero-top { flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
   .hp-hero-l { flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-  .hp-minggu { display: flex; align-items: stretch; align-self: flex-start; max-width: 100%; border: 1px solid rgba(203, 255, 70, 0.4); background: rgba(203, 255, 70, 0.06); font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; color: #fff; text-decoration: none; }
-  .hp-minggu b { display: flex; align-items: center; padding: 6px 10px; background: var(--acc); color: #0b0d06; font-family: "Space Grotesk", sans-serif; font-size: 15px; font-weight: 700; }
-  .hp-minggu span { padding: 6px 0 6px 11px; }
-  .hp-minggu i { font-style: normal; color: var(--muted); }
-  .hp-minggu .hp-panah { padding: 6px 11px; color: var(--acc); }
-  .hp-minggu:hover { border-color: var(--acc); background: rgba(203, 255, 70, 0.12); }
   .hp-hero h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: wrap; }
   .hp-hero h1 span { color: var(--acc); }
   /* Judul EN ±10% lebih panjang dari ID: dari tablet ke atas ukurannya
@@ -334,7 +306,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-qlb { display: flex; gap: 12px; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
   .hp-qlb a { color: var(--acc); text-decoration: none; letter-spacing: 0; }
   .hp-qlb a[hidden] { display: none; }
-  .hp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hp-chips { gap: 6px; }
   .hp-chip { flex: none; display: flex; align-items: center; gap: 7px; padding: 5px 9px 5px 6px; border: 1px solid var(--line3); text-decoration: none; color: var(--txt); font-size: 12px; white-space: nowrap; }
   .hp-chip img { width: 20px; height: 20px; border-radius: 5px; }
   .hp-chip b { font-size: 11px; color: var(--acc); }
@@ -392,6 +364,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-col { min-width: 0; }
   .hp-side { border-left: 1px solid var(--line); background: var(--bg2); }
   .hp-p { border-bottom: 1px solid var(--line); }
+  .hp-penuh { grid-column: 1 / -1; border-top: 1px solid var(--line); }
   .hp-pd { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 2px 20px 18px; list-style: none; }
   .hp-ph { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 14px 20px 10px; }
   .hp-ph h2 { margin: 0; flex: 1; font-family: var(--mono); font-weight: 700; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--txt); }
@@ -402,9 +375,9 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-fill { flex: 1; }
   .hp-ph h2:has(+ .hp-tag) { flex: 0 1 auto; }
   .hp-tag { font-size: 10px; font-weight: 700; color: var(--rbx); border: 1px solid rgba(169, 148, 255, 0.5); padding: 1px 6px; }
-  .hp-feed { border-top: 1px solid #10141a; padding-bottom: 6px; }
-  .hp-trend { list-style: none; margin: 0; padding: 0 0 6px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
-  .hp-trend li { min-width: 0; display: flex; align-items: center; gap: 11px; padding: 9px 20px; border-top: 1px solid #10141a; }
+  .hp-feed { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 560px), 1fr)); border-top: 1px solid #10141a; padding-bottom: 6px; }
+  .hp-hot { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .hp-hot li { min-width: 0; }
   .hp-ic { width: 36px; height: 36px; flex: none; overflow: hidden; background: var(--surface2); }
   .hp-ic img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 8px; }
   .hp-ic.sm { width: 26px; height: 26px; }
@@ -415,10 +388,12 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-tx small { font-size: 10.5px; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .hp-has { font-size: 11px; color: var(--acc); white-space: nowrap; }
   .hp-none { font-size: 10.5px; color: var(--faint); white-space: nowrap; }
-  .hp-fav { cursor: pointer; flex: none; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line3); color: var(--muted); }
-  .hp-fav:hover, .hp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
   .hp-list { list-style: none; margin: 0; padding: 0 0 8px; }
   .hp-row { width: 100%; box-sizing: border-box; display: flex; align-items: center; gap: 10px; padding: 8px 20px; background: none; border: 0; border-top: 1px solid #10141a; text-align: left; cursor: pointer; text-decoration: none; color: var(--txt); font-family: var(--mono); }
+  /* Berakhir segera: satu baris kartu yang berjalan. */
+  .o2 .hp-list { gap: 8px; padding: 0 20px 14px; }
+  .o2 .hp-list li { flex: 1 0 min(80%, 300px); min-width: 0; }
+  .o2 .hp-list .hp-row { height: 100%; border: 1px solid rgba(255, 177, 60, 0.4); padding: 10px 12px; }
   .hp-row:hover { background: #0a0d11; }
   .hp-row:hover .hp-t { color: var(--acc); }
   .hp-left { font-size: 11.5px; color: var(--warn); white-space: nowrap; }
@@ -453,6 +428,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   @media (max-width: 1100px) {
     .hp-grid { grid-template-columns: minmax(0, 1fr); }
     .hp-side { border-left: 0; background: transparent; }
+    .hp-hot { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   /* HP: dua kolom dilebur jadi satu urutan sesuai desain K19. */
   @media (max-width: 900px) {
@@ -464,20 +440,17 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   }
   @media (max-width: 760px) {
     .hp-hero { padding: 16px 14px; gap: 12px; }
-    .hp-hero p, .hp-minggu i { display: none; }
+    .hp-hero p { display: none; }
     .hp-stats a { padding: 8px 6px; }
     .hp-stats b { font-size: 16px; }
     .hp-stats span { font-size: 8.5px; letter-spacing: 0.04em; }
-    .hp-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 0 14px; }
+    .hp-chips { margin: 0 -14px; padding: 0 14px; }
     .hp-rows > .kr:nth-child(n + 9) { display: none; }
     .hp-allrow { padding-left: 14px; padding-right: 14px; }
-    /* Berakhir segera → strip geser horizontal (satu baris, bukan 6). */
     .hp-pd { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 2px 14px 16px; }
-    .o2 .hp-list { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 0 14px 12px; }
-    .o2 .hp-list li { flex: 0 0 80%; min-width: 0; }
-    .o2 .hp-row { height: 100%; border: 1px solid rgba(255, 177, 60, 0.4); padding: 10px 12px; }
-    .hp-ph, .hp-row, .hp-trend li { padding-left: 14px; padding-right: 14px; }
-    .hp-trend { grid-template-columns: minmax(0, 1fr); }
+    .o2 .hp-list { padding: 0 14px 12px; }
+    .hp-ph, .hp-row { padding-left: 14px; padding-right: 14px; }
+    .hp-hot { grid-template-columns: minmax(0, 1fr); }
     .hp-promo, .hp-yt { margin-left: 14px; margin-right: 14px; }
   }
 </style>
@@ -550,15 +523,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       const mine = [...set].map((k) => by.get(k)).filter(Boolean);
       const lb = document.querySelector("[data-quick-lb]");
       const mg = document.querySelector("[data-quick-manage]");
-      box.dataset.orig ??= box.innerHTML;
-      lb.dataset.orig ??= lb.textContent;
-      if (!mine.length) {
-        // Favorit dihapus semua → kembali ke game populer.
-        box.innerHTML = box.dataset.orig;
-        lb.textContent = lb.dataset.orig;
-        if (mg) mg.hidden = true;
-        return;
-      }
+      if (!mine.length) return;
       lb.textContent = id ? "GAME KAMU" : "YOUR GAMES";
       if (mg) mg.hidden = false;
       box.innerHTML =
@@ -582,23 +547,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       });
     }
 
-    // Tombol favorit (★) — sinkron dengan Jelajah/Favorit/halaman game.
-    for (const btn of document.querySelectorAll("[data-fav]")) {
-      const paint = (on) => {
-        btn.setAttribute("aria-pressed", String(on));
-        btn.querySelector("svg")?.setAttribute("fill", on ? "currentColor" : "none");
-      };
-      paint(set.has(btn.dataset.fav));
-      btn.addEventListener("click", () => {
-        const fid = btn.dataset.fav;
-        if (set.has(fid)) set.delete(fid); else set.add(fid);
-        localStorage.setItem(KEY, JSON.stringify([...set]));
-        window.dispatchEvent(new Event("kodegg:fav"));
-        paint(set.has(fid));
-        renderMine();
-        renderQuick();
-      });
-    }
     renderMine();
     renderQuick();
   })();
